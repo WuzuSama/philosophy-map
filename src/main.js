@@ -232,7 +232,7 @@ function setMode(mode) {
   else locateHome();
 }
 
-function zoom(multiplier, screen = centerOf(camera.area)) {
+function zoom(multiplier, screen = centerOf(camera.area), duration = 220) {
   tracked = null;
   camera.zoomBy(multiplier, screen, (world, before, after) => {
     let nearest;
@@ -248,7 +248,7 @@ function zoom(multiplier, screen = centerOf(camera.area)) {
     if (!nearest) return { x: 0, y: 0 };
     const next = positionRoot(nearest.id, after);
     return { x: next.x - nearest.point.x, y: next.y - nearest.point.y };
-  });
+  }, duration);
 }
 
 function closePanel() {

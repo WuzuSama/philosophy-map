@@ -544,7 +544,7 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
     const curve = edge.kind === "history" ? 0.11 : edge.kind === "theme-work" ? 0.06 : 0.04;
     const c = { x: (a.x + b.x) / 2 - (b.y - a.y) * curve, y: (a.y + b.y) / 2 + (b.x - a.x) * curve };
     const d = `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} Q ${c.x.toFixed(1)} ${c.y.toFixed(1)} ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
-
+    group.style.opacity = (item.reveal ?? 1).toFixed(3);
     group.children[0].setAttribute("d", d);
     if (edge.kind === "work-section") return;
 
@@ -587,6 +587,10 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
 
     for (const node of ordered) {
       const button = nodeElements.get(node.id);
+      if ((node.reveal ?? 1) < 0.48 && !node.selected) {
+        button.classList.remove("has-label");
+        continue;
+      }
       const text = displayLabel(node);
       const width = Math.min(185, Math.max(30, Array.from(text).length * 12.6));
       const height = 18;
@@ -673,7 +677,8 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
     }, (polygon, region) => {
       polygon.setAttribute("points", region.outline.map(p => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(" "));
       polygon.classList.toggle("is-active", region.active);
-      polygon.setAttribute("fill-opacity", region.active ? "0.18" : region.kind === "domain" ? "0.10" : "0.075");
+      const baseAlpha = region.active ? 0.18 : region.kind === "domain" ? 0.10 : 0.075;
+      polygon.setAttribute("fill-opacity", (baseAlpha * (region.reveal ?? 1)).toFixed(4));
     });
 
     // 2. Precision Hairline Orbits (distinct styling for theme inner ring, work outer ring, section ring)
@@ -700,6 +705,7 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
       orbit.setAttribute("cx", item.screen.x.toFixed(1));
       orbit.setAttribute("cy", item.screen.y.toFixed(1));
       orbit.setAttribute("r", (item.radius * snapshot.scale).toFixed(1));
+      orbit.style.opacity = (item.reveal ?? 1).toFixed(3);
     });
 
     // 3. Baroque Astrolabe Focus Reticle
@@ -729,6 +735,7 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
       return button;
     }, (button, region) => {
       button.style.setProperty("--tone", domains.get(region.id)?.tone ?? "#d6b26f");
+      button.style.opacity = (region.reveal ?? 1).toFixed(3);
       const y = Math.max(snapshot.area.top + 14, region.center.y - (region.kind === "domain" ? 36 : 28));
       position(button, { x: region.center.x, y });
       button.setAttribute("aria-pressed", String(region.active));
@@ -768,22 +775,26 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
     // 7. Pure Celestial Nodes (Zero Rectangles)
     sync(nodeElements, snapshot.nodes, node => node.id, makeNode, (button, node) => {
       position(button, node.screen);
+      const reveal = node.reveal ?? 1;
+      button.style.opacity = reveal.toFixed(3);
+      button.style.pointerEvents = reveal > 0.35 ? "auto" : "none";
       button.classList.toggle("is-picked", node.selected);
       button.classList.toggle("is-link-endpoint", node.highlighted);
       button.classList.toggle("star-landmark", node.landmark && node.kind === "person");
-      const diameter = computeGlyphDiameter(node, snapshot);
+      const diameter = computeGlyphDiameter(node, snapshot) * (0.62 + 0.38 * reveal);
       const glyph = button.querySelector(".star-glyph");
-      glyph.style.width = diameter + "px";
-      glyph.style.height = diameter + "px";
+      glyph.style.width = diameter.toFixed(1) + "px";
+      glyph.style.height = diameter.toFixed(1) + "px";
       const hitSize = Math.max(20, diameter + 10);
-      button.style.width = hitSize + "px";
-      button.style.height = hitSize + "px";
+      button.style.width = hitSize.toFixed(1) + "px";
+      button.style.height = hitSize.toFixed(1) + "px";
     });
     labelNodes(snapshot, [...regionBoxes, ...remoteBoxes]);
 
     // 8. Chronological Hairline Ticks (kept safely above bottom controls!)
     const timeY = snapshot.size.height - 72;
     time.style.setProperty("--time-y", timeY + "px");
+    time.style.opacity = (snapshot.ovAlpha ?? 1).toFixed(3);
     time.hidden = !snapshot.ticks.length;
     let lastX = -Infinity;
     const ticks = snapshot.ticks.filter(tick => {

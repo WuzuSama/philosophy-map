@@ -305,7 +305,6 @@ select:focus-visible,
   justify-content: center;
   pointer-events: auto;
   border-radius: 50%;
-  transition: opacity 0.25s ease;
 }
 
 .star-node.is-dimmed {

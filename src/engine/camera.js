@@ -2,21 +2,34 @@ import { mixPoint } from "./layout.js";
 
 export const SYSTEM_ZOOM = 5.4;
 export const SECTION_ZOOM = 18;
-export const SYSTEM_FOCUS = 6;
+export const SYSTEM_FOCUS = 6.2;
 export const SECTION_FOCUS = 22;
 const MIN_ZOOM = 1;
 const MAX_ZOOM = 30;
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
+const smooth = t => t * t * (3 - 2 * t);
+const easeOutCubic = t => 1 - (1 - t) ** 3;
 
 export function semanticLevel(zoom) {
   if (zoom >= SECTION_ZOOM) return 2;
   return zoom >= SYSTEM_ZOOM ? 1 : 0;
 }
 
-const smooth = t => t * t * (3 - 2 * t);
-
 export function expandMix(zoom) {
-  return smooth(clamp((zoom - 2.5) / (SYSTEM_ZOOM - 2.5), 0, 1));
+  return smooth(clamp((zoom - 2.2) / (SYSTEM_ZOOM - 2.2), 0, 1));
+}
+
+// Continuous opacity/scale reveal curves so celestial tiers bloom smoothly instead of popping.
+export function overviewFade(zoom) {
+  return 1 - smooth(clamp((zoom - 2.4) / (4.8 - 2.4), 0, 1));
+}
+
+export function systemReveal(zoom) {
+  return smooth(clamp((zoom - 3.0) / (5.6 - 3.0), 0, 1));
+}
+
+export function sectionReveal(zoom) {
+  return smooth(clamp((zoom - 11.5) / (19.0 - 11.5), 0, 1));
 }
 
 export const centerOf = box => ({ x: (box.left + box.right) / 2, y: (box.top + box.bottom) / 2 });
@@ -59,12 +72,12 @@ export function createCamera(invalidate, { reducedMotion = () => false } = {}) {
     return { x: world.x - offset.x, y: world.y - offset.y, zoom, unit };
   }
 
-  function fly(next, duration = 360) {
+  function fly(next, duration = 420, easing = "smooth") {
     if (!duration || reducedMotion()) {
       flight = null;
       pose = next;
     } else {
-      flight = { from: pose, to: next, start: performance.now(), duration };
+      flight = { from: { ...pose }, to: next, start: performance.now(), duration, easing };
     }
     invalidate();
   }
@@ -72,7 +85,7 @@ export function createCamera(invalidate, { reducedMotion = () => false } = {}) {
   function tick(now) {
     if (!flight) return false;
     const t = clamp((now - flight.start) / flight.duration, 0, 1);
-    const fraction = smooth(t);
+    const fraction = flight.easing === "out" ? easeOutCubic(t) : smooth(t);
     const { from, to } = flight;
     const between = key => from[key] * (to[key] / from[key]) ** fraction;
     pose = { ...mixPoint(from, to, fraction), zoom: between("zoom"), unit: between("unit") };
@@ -93,16 +106,20 @@ export function createCamera(invalidate, { reducedMotion = () => false } = {}) {
     );
   }
 
-  function locate(positionAtZoom, zoom, unit = pose.unit, duration) {
+  function locate(positionAtZoom, zoom, unit = pose.unit, duration = 460) {
     const target = clamp(zoom, MIN_ZOOM, MAX_ZOOM);
-    fly(centered(positionAtZoom(target), target, unit), duration);
+    fly(centered(positionAtZoom(target), target, unit), duration, "smooth");
   }
 
-  function zoomBy(multiplier, screen, shiftAnchor) {
-    const zoom = clamp(pose.zoom * multiplier, MIN_ZOOM, MAX_ZOOM);
-    const world = unproject(screen);
-    const shift = shiftAnchor(world, pose.zoom, zoom);
-    fly(centered({ x: world.x + shift.x, y: world.y + shift.y }, zoom, pose.unit, screen), 0);
+  function zoomBy(multiplier, screen, shiftAnchor, duration = 220) {
+    // Accumulate smoothly from active flight target so rapid wheel ticks feel fluid instead of jerky.
+    const base = flight ? flight.to : pose;
+    const targetZoom = clamp(base.zoom * multiplier, MIN_ZOOM, MAX_ZOOM);
+    if (Math.abs(targetZoom - base.zoom) < 1e-4) return;
+    const world = unproject(screen, base);
+    const shift = shiftAnchor(world, base.zoom, targetZoom);
+    const target = centered({ x: world.x + shift.x, y: world.y + shift.y }, targetZoom, base.unit, screen);
+    fly(target, duration, "out");
   }
 
   function pan(dx, dy) {
@@ -138,7 +155,9 @@ export function bindCameraInput(viewport, { zoom, pan, home }) {
   viewport.addEventListener("wheel", event => {
     event.preventDefault();
     const step = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? viewport.clientHeight : 1;
-    zoom(Math.exp(clamp(-event.deltaY * step * .0018, -.5, .5)), local(event));
+    // Gentle logarithmic wheel factor with smooth eased glide
+    const factor = Math.exp(clamp(-event.deltaY * step * .00165, -.38, .38));
+    zoom(factor, local(event), 210);
   }, { passive: false });
 
   viewport.addEventListener("pointerdown", event => {
@@ -160,7 +179,7 @@ export function bindCameraInput(viewport, { zoom, pan, home }) {
     suppressClick = true;
     if (!viewport.hasPointerCapture(event.pointerId)) viewport.setPointerCapture(event.pointerId);
     pan(dx, dy);
-    if (next.gap && previous.gap) zoom(next.gap / previous.gap, next);
+    if (next.gap && previous.gap) zoom(next.gap / previous.gap, next, 0);
     previous = next;
   });
 
@@ -184,8 +203,8 @@ export function bindCameraInput(viewport, { zoom, pan, home }) {
   viewport.addEventListener("keydown", event => {
     const arrows = { ArrowLeft: [65, 0], ArrowRight: [-65, 0], ArrowUp: [0, 65], ArrowDown: [0, -65] };
     if (Object.hasOwn(arrows, event.key)) pan(...arrows[event.key]);
-    else if (event.key === "+" || event.key === "=") zoom(1.45);
-    else if (event.key === "-") zoom(1 / 1.45);
+    else if (event.key === "+" || event.key === "=") zoom(1.42, undefined, 260);
+    else if (event.key === "-") zoom(1 / 1.42, undefined, 260);
     else if (event.key === "Home") home();
     else return;
     event.preventDefault();
