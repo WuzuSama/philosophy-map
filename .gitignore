@@ -1,0 +1,17 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Node / Build caches
+node_modules/
+npm-debug.log*
+*.log
+
+# Local scratch & temp archives (never store offline backups inside repo)
+.tmp/
+tmp/
+*.bak
+*.backup

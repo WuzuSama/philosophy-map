@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b101b">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="description" content="在哲学地图中切换历史脉络与哲学结构，探索人物、思想传统、主题、作品与章段。">
+  <title>西方思想史 · 哲学地图</title>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="history-atlas.css?v=6">
+  <link rel="stylesheet" href="aquinas.css?v=5">
+  <link rel="stylesheet" href="visual-refresh.css?v=7">
+  <script defer src="work-catalogue.js?v=3"></script>
+  <script defer src="traditions.js?v=3"></script>
+  <script defer src="atlas-layout.js?v=1"></script>
+  <script defer src="structure-layout.js?v=5"></script>
+  <script defer src="history-atlas.js?v=25"></script>
+  <script defer src="work-map.js?v=3"></script>
+  <script defer src="app.js?v=25"></script>
+</head>
+<body>
+  <main class="atlas" id="atlas" data-level="0">
+    <canvas class="sky" id="sky" aria-hidden="true"></canvas>
+    <section id="map-panel" class="map-panel" aria-label="西方思想史图谱">
+      <div id="viewport" tabindex="0" role="region" aria-label="哲学地图。滚轮、双指或加减键缩放，拖动或方向键平移，Home 键返回全景。"></div>
+    </section>
+
+    <header class="masthead">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">φ</span>
+        <div><h1>哲学地图</h1><p id="brand-scope">西方思想史</p></div>
+      </div>
+      <div class="top-actions">
+        <button id="open-search" type="button" class="control search-trigger" aria-controls="reading-panel" aria-expanded="false">
+          <span class="glass" aria-hidden="true"></span><span class="search-word">搜索<span class="search-wide">人物、主题或作品</span></span><kbd>/</kbd>
+        </button>
+        <button id="index-tab" type="button" class="control" aria-controls="reading-panel" aria-expanded="false">图谱索引</button>
+      </div>
+    </header>
+
+    <div class="map-navigation">
+      <section id="history-nav" aria-label="历史与结构分类">
+        <nav id="era-nav" class="era-nav" aria-label="切换历史时期"></nav>
+        <nav id="structure-nav" class="era-nav structure-nav" aria-label="切换哲学问题领域" hidden></nav>
+        <div class="map-context">
+          <div class="view-switch" role="group" aria-label="切换图谱布局">
+            <button id="mode-history" type="button" aria-pressed="true">历史</button>
+            <button id="mode-structure" type="button" aria-pressed="false">结构</button>
+          </div>
+          <button id="open-traditions" type="button" class="control tradition-trigger" aria-controls="reading-panel" aria-expanded="false"><span class="cluster-icon" aria-hidden="true"></span>思想传统</button>
+          <button id="clear-school" class="filter-chip" type="button" hidden></button>
+          <p id="map-count" class="map-count" aria-live="polite"></p>
+        </div>
+      </section>
+      <section id="reading-nav" class="reader-nav" aria-label="星图层级" hidden>
+        <div class="layer-header">
+          <nav id="layer-path" class="layer-path" aria-label="当前位置"></nav>
+          <button id="back-to-layer" class="control" type="button" hidden>上一视角</button>
+        </div>
+        <div class="layer-meta">
+          <p id="level-indicator" class="visually-hidden" aria-live="polite"></p>
+          <ol id="level-guide" class="level-guide" aria-label="节点层级图例" hidden></ol>
+        </div>
+      </section>
+      <section id="comparison-tools" class="comparison-tools" aria-label="当前对读" hidden>
+        <button id="comparison-open" class="comparison-title" type="button" aria-controls="reading-panel" aria-expanded="false"></button>
+        <div class="comparison-route">
+          <button id="comparison-from" class="comparison-end" type="button"></button>
+          <span class="comparison-wire" aria-hidden="true"></span>
+          <button id="comparison-to" class="comparison-end" type="button"></button>
+        </div>
+        <div class="comparison-actions">
+          <button id="comparison-fit" type="button">两端同屏</button>
+          <button id="comparison-clear" type="button" aria-label="取消固定对读">×</button>
+        </div>
+      </section>
+    </div>
+
+    <div id="map-empty" class="map-empty" role="status" hidden>
+      <p>这组时代与思想传统暂无收录人物。</p>
+      <button id="empty-reset" class="control" type="button">清除筛选</button>
+    </div>
+
+    <footer class="map-footer">
+      <div class="map-legend" id="map-legend" aria-label="连线图例"></div>
+      <div class="map-tools" aria-label="图谱视图控制">
+        <button id="line-switch" class="control mode-toggle" type="button" aria-pressed="false">主线</button>
+        <div class="zoom-tools">
+          <button id="zoom-out" type="button" aria-label="缩小">−</button>
+          <output id="zoom-value" aria-label="当前缩放比例">100%</output>
+          <button id="zoom-in" type="button" aria-label="放大">+</button>
+          <button id="reset" type="button" class="reset" aria-label="返回全景">全景</button>
+        </div>
+      </div>
+    </footer>
+
+    <aside id="reading-panel" class="sheet" aria-labelledby="panel-title" data-open="false" inert>
+      <div class="sheet-heading">
+        <button id="panel-back" class="text-button" type="button" hidden>返回</button>
+        <div class="sheet-heading-text">
+          <div id="panel-kicker" class="sheet-kicker" hidden></div>
+          <h2 id="panel-title" tabindex="-1"></h2>
+        </div>
+        <button id="close-panel" class="dismiss" type="button" aria-label="关闭面板">×</button>
+      </div>
+      <div id="panel-body" class="sheet-body"></div>
+    </aside>
+  </main>
+  <noscript>请启用 JavaScript 查看人物图谱。</noscript>
+</body>
+</html>
+
