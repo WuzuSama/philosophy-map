@@ -47,23 +47,6 @@ function clip(a, b, box) {
   return { a: mixPoint(a, b, start), b: mixPoint(a, b, end), start, end };
 }
 
-function hull(points) {
-  const sorted = [...points].sort((a, b) => a.x - b.x || a.y - b.y);
-  function half(path) {
-    const result = [];
-    for (const p of path) {
-      while (result.length > 1) {
-        const [a, b] = result.slice(-2);
-        if ((b.x - a.x) * (p.y - a.y) > (b.y - a.y) * (p.x - a.x)) break;
-        result.pop();
-      }
-      result.push(p);
-    }
-    return result.slice(0, -1);
-  }
-  return [...half(sorted), ...half(sorted.reverse())];
-}
-
 export function makeSnapshot({ graph, layout, state, camera, positionRoot, landmarks }) {
   const { pose, size, area } = camera;
   const { mode, selected, region: activeRegion, mainOnly } = state.value;
@@ -179,12 +162,20 @@ export function makeSnapshot({ graph, layout, state, camera, positionRoot, landm
       const members = region.personIds.filter(id => included.has(id)).map(id => points.get(id).screen);
       if (!members.length) continue;
       const center = centroid(members);
-      const padding = Math.max(16, Math.min(72, (region.radius || 24) * scale * .68));
-      const samples = members.flatMap(p => Array.from({ length: 8 }, (_, index) => {
-        const angle = index * Math.PI / 4;
-        return { x: p.x + padding * Math.cos(angle), y: p.y + padding * Math.sin(angle) };
-      }));
-      regions.push({ ...region, center, outline: hull(samples), reveal: ovAlpha, active: activeRegion === region.id });
+      // Compute soft elliptical cloud spread in O(n) without expensive per-frame convex hulls
+      let maxDx = 38;
+      let maxDy = 32;
+      for (const m of members) {
+        const dx = Math.abs(m.x - center.x);
+        const dy = Math.abs(m.y - center.y);
+        if (dx > maxDx) maxDx = dx;
+        if (dy > maxDy) maxDy = dy;
+      }
+      const pad = Math.max(28, Math.min(82, (region.radius || 24) * scale * 0.72));
+      regions.push({
+        ...region, center, rx: maxDx + pad, ry: maxDy + pad * 0.85,
+        reveal: ovAlpha, active: activeRegion === region.id,
+      });
     }
   }
 

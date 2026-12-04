@@ -72,6 +72,10 @@ function overviewBounds() {
   return boundsOf([...layout().overviewPositions.values()], 14);
 }
 
+function baseUnit() {
+  return camera.fitUnit(overviewBounds());
+}
+
 function overviewUnit() {
   const bounds = overviewBounds();
   const unit = camera.fitUnit(bounds);
@@ -97,15 +101,18 @@ function positionNode(node, zoom) {
   return nodePosition(layout(), node, rootPosition(layout(), node.personId, zoom), zoom);
 }
 
-function nodeZoom(node) {
-  if (node.depth === 2 || node.kind === "work" && node.record.sections.length) return SECTION_FOCUS;
-  return SYSTEM_FOCUS;
+function nodeZoom(node, preserveHigher = false) {
+  const minTarget = (node.depth === 2 || node.kind === "work" && node.record.sections.length)
+    ? SECTION_FOCUS
+    : SYSTEM_FOCUS;
+  return preserveHigher ? Math.max(camera.pose.zoom, minTarget) : minTarget;
 }
 
-function locateNode(id, duration) {
+function locateNode(id, duration, preserveHigher = false) {
   const node = graph.nodes.get(id);
   tracked = { kind: "node", id };
-  camera.locate(zoom => positionNode(node, zoom), nodeZoom(node), overviewUnit(), duration);
+  // Use stable full-frame baseUnit so opening/closing the reading sheet never shrinks the cosmos.
+  camera.locate(zoom => positionNode(node, zoom), nodeZoom(node, preserveHigher), baseUnit(), duration);
 }
 
 function filtersFor(ids) {
@@ -123,7 +130,8 @@ function selectNode(id, nested = false) {
   const node = graph.nodes.get(id);
   state.select(id, { kind: "node", id }, nested, filtersFor([node.personId]));
   measure();
-  locateNode(id);
+  // Never zoom out when clicking a node that the user has already zoomed closer to inspect.
+  locateNode(id, undefined, true);
 }
 
 function selectEdge(id, nested = false) {
@@ -174,13 +182,13 @@ function fitPeople(ids, duration) {
 
 function refocus(duration) {
   if (!tracked) return invalidate();
-  if (tracked.kind === "node") return locateNode(tracked.id, duration);
+  if (tracked.kind === "node") return locateNode(tracked.id, duration, true);
   if (tracked.kind === "people") return fitPeople(tracked.ids, duration);
   if (tracked.kind === "edge") return fitEdge(tracked.edge, duration);
   if (tracked.kind === "edge-end") {
     const { id, zoom } = tracked;
     return camera.locate(value => positionNode(graph.nodes.get(id), value), zoom,
-      overviewUnit(), duration);
+      baseUnit(), duration);
   }
   locateHome(duration);
 }

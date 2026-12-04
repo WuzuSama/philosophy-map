@@ -160,92 +160,9 @@ select:focus-visible,
 .chart-time { z-index: 2; }
 
 /* ==========================================================================
-   Nebula Clouds, Orbits, Astrolabe Reticle & Connections (SVG)
+   Edges & Hyperlanes (SVG) — Crisp Hover & Reliable Click Hit-Testing
    ========================================================================== */
 
-.region-cloud {
-  transition: opacity 0.35s ease;
-  pointer-events: none;
-}
-
-.region-cloud.is-active {
-  opacity: 0.92;
-}
-
-.orbit-track {
-  fill: none;
-  pointer-events: none;
-  transition: stroke-opacity 0.25s ease;
-}
-
-.orbit-track--theme {
-  stroke: var(--gold);
-  stroke-opacity: 0.22;
-  stroke-width: 0.75px;
-  stroke-dasharray: 2 5;
-}
-
-.orbit-track--work {
-  stroke: var(--celadon);
-  stroke-opacity: 0.19;
-  stroke-width: 0.7px;
-}
-
-.orbit-track--section {
-  stroke: var(--gold-bright);
-  stroke-opacity: 0.22;
-  stroke-width: 0.65px;
-  stroke-dasharray: 1.5 4;
-}
-
-/* Baroque Astrolabe Focus Reticle (only floats around active/hovered star system) */
-.astrolabe-reticle {
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 0.35s ease;
-}
-
-.astrolabe-reticle.is-visible {
-  opacity: 1;
-}
-
-.astrolabe-ring-outer {
-  fill: none;
-  stroke: var(--gold);
-  stroke-opacity: 0.42;
-  stroke-width: 0.9px;
-}
-
-.astrolabe-ring-inner {
-  fill: none;
-  stroke: var(--gold-bright);
-  stroke-opacity: 0.24;
-  stroke-width: 0.6px;
-  stroke-dasharray: 3 4;
-}
-
-.astrolabe-tick {
-  stroke: var(--gold);
-  stroke-opacity: 0.48;
-  stroke-width: 0.75px;
-}
-
-.astrolabe-tick--major {
-  stroke: var(--gold-bright);
-  stroke-opacity: 0.72;
-  stroke-width: 1px;
-}
-
-.astrolabe-numeral {
-  fill: rgba(235, 206, 148, 0.62);
-  font-family: var(--font-serif);
-  font-size: 9px;
-  letter-spacing: 0.08em;
-  text-anchor: middle;
-  dominant-baseline: central;
-}
-
-/* Edges & Hyperlanes — Fix hit testing reliably */
 .edge-group {
   pointer-events: none;
 }
@@ -299,12 +216,12 @@ select:focus-visible,
   position: absolute;
   left: 0;
   top: 0;
-  transform: translate(calc(var(--x, 0px) - 50%), calc(var(--y, 0px) - 50%));
   display: flex;
   align-items: center;
   justify-content: center;
   pointer-events: auto;
   border-radius: 50%;
+  will-change: transform, opacity;
 }
 
 .star-node.is-dimmed {
@@ -424,7 +341,6 @@ select:focus-visible,
   position: absolute;
   left: 0;
   top: 0;
-  transform: translate(calc(var(--x, 0px) - 50%), calc(var(--y, 0px) - 50%));
   pointer-events: auto;
   padding: 2px 8px;
   font-family: var(--font-serif);
@@ -434,7 +350,7 @@ select:focus-visible,
   color: color-mix(in srgb, var(--tone, #d6b26f) 76%, #f5ebd4);
   text-shadow: 0 1px 10px rgba(3, 8, 16, 0.96);
   opacity: 0.8;
-  transition: opacity 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  transition: color 0.2s ease;
   white-space: nowrap;
 }
 
@@ -465,7 +381,6 @@ select:focus-visible,
   position: absolute;
   left: 0;
   top: 0;
-  transform: translate(calc(var(--x, 0px) - 50%), calc(var(--y, 0px) - 50%));
   pointer-events: auto;
   display: inline-flex;
   align-items: center;
@@ -510,7 +425,6 @@ select:focus-visible,
   position: absolute;
   left: 0;
   top: 0;
-  transform: translate(calc(var(--x, 0px) - 50%), calc(var(--y, 0px) - 18px));
   font-family: var(--font-mono);
   font-size: 10.5px;
   letter-spacing: 0.05em;

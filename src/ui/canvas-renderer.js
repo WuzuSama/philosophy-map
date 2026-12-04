@@ -22,6 +22,7 @@ export const lineStyles = {
 };
 
 const SVG_NS = "http://www.w3.org/2000/svg";
+const GLYPH_BASE = 40; // Fixed DOM box size; scaled purely on GPU via transform: scale() — zero layout reflow!
 const svg = tag => document.createElementNS(SVG_NS, tag);
 const dom = (tag, className) => Object.assign(document.createElement(tag), { className });
 const setAttr = (element, attrs) => {
@@ -29,9 +30,8 @@ const setAttr = (element, attrs) => {
   return element;
 };
 
-function position(element, point) {
-  element.style.setProperty("--x", point.x.toFixed(2) + "px");
-  element.style.setProperty("--y", point.y.toFixed(2) + "px");
+function placeGpu(element, x, y) {
+  element.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) translate(-50%, -50%)`;
 }
 
 function sync(cache, items, key, create, update) {
@@ -49,15 +49,25 @@ function sync(cache, items, key, create, update) {
   }
 }
 
+function hexToRgb(hex) {
+  const clean = (hex || "#95adc9").replace("#", "");
+  const num = parseInt(clean.length === 3 ? clean.replace(/(.)/g, "$1$1") : clean, 16);
+  return [(num >> 16) & 255, (num >> 8) & 255, num & 255];
+}
+
 /* ==========================================================================
-   Offscreen Baked Deep-Space Nebula & 2.5D Parallax Starfield
+   Hardware-Accelerated Canvas Layer:
+   Deep-Space Nebula + 2.5D Parallax Stars + Region Clouds + Orbits + Baroque Astrolabe Reticle
+   (Zero SVG feGaussianBlur, zero per-frame DOM orbit churn!)
    ========================================================================== */
 
-function createSkyLayer(canvas) {
+function createCosmosCanvas(canvas, domains) {
   let baked = null;
   let stars = [];
   let bakedWidth = 0;
   let bakedHeight = 0;
+  let reticleAlpha = 0;
+  let reticleState = null;
 
   function seededRandom(initial) {
     let seed = initial >>> 0;
@@ -80,7 +90,6 @@ function createSkyLayer(canvas) {
     const ctx = offscreen.getContext("2d");
     const rand = seededRandom(847291);
 
-    // Base deep Prussian night gradient
     const base = ctx.createRadialGradient(bw * 0.48, bh * 0.45, 40, bw * 0.5, bh * 0.5, Math.max(bw, bh) * 0.65);
     base.addColorStop(0, "#0b192c");
     base.addColorStop(0.52, "#060e1c");
@@ -88,7 +97,7 @@ function createSkyLayer(canvas) {
     ctx.fillStyle = base;
     ctx.fillRect(0, 0, bw, bh);
 
-    // Subtle painterly cosmic dust clouds along a sweeping diagonal galactic band
+    // Painterly cosmic dust filaments (baked once per resize!)
     const clouds = [
       { x: 0.22, y: 0.34, rx: 0.28, ry: 0.16, rot: -0.35, color: [198, 154, 86], alpha: 0.085 },
       { x: 0.36, y: 0.44, rx: 0.32, ry: 0.18, rot: -0.25, color: [88, 140, 168], alpha: 0.075 },
@@ -98,7 +107,6 @@ function createSkyLayer(canvas) {
       { x: 0.18, y: 0.72, rx: 0.25, ry: 0.14, rot: 0.18, color: [128, 104, 156], alpha: 0.055 },
     ];
 
-    // Layer multiple softly jittered wisps to form organic nebula filaments (never cartoon circles)
     for (const cloud of clouds) {
       const [r, g, b] = cloud.color;
       for (let wisp = 0; wisp < 7; wisp++) {
@@ -121,7 +129,6 @@ function createSkyLayer(canvas) {
       }
     }
 
-    // Subtle dark dust lanes to give authentic depth to the Milky Way band
     for (let lane = 0; lane < 5; lane++) {
       const cx = bw * (0.24 + lane * 0.14 + (rand() - 0.5) * 0.05);
       const cy = bh * (0.36 + lane * 0.06 + (rand() - 0.5) * 0.06);
@@ -141,12 +148,10 @@ function createSkyLayer(canvas) {
       ctx.restore();
     }
 
-    // Fine background dust stars (power-law magnitude distribution)
-    const dustCount = Math.round(Math.min(1300, Math.max(460, (bw * bh) / 1750)));
+    const dustCount = Math.round(Math.min(1250, Math.max(460, (bw * bh) / 1800)));
     for (let index = 0; index < dustCount; index++) {
       const x = rand() * bw;
       const y = rand() * bh;
-      // Gently bias ~35% of stars toward the diagonal galactic plane
       const bias = index % 3 === 0 ? 0.22 : 0;
       const py = bias ? y * (1 - bias) + (bh * (0.30 + 0.36 * (x / bw))) * bias : y;
       const mag = rand();
@@ -163,7 +168,7 @@ function createSkyLayer(canvas) {
       ctx.fill();
     }
 
-    // Whisper-thin Baroque celestial meridian arcs etched into the deep background
+    // Etched celestial meridian arcs
     ctx.save();
     ctx.strokeStyle = "rgba(214, 178, 111, 0.055)";
     ctx.lineWidth = 1;
@@ -186,9 +191,8 @@ function createSkyLayer(canvas) {
 
     baked = offscreen;
 
-    // Foreground parallax micro-stars (lighter drift layer for 2.5D depth)
     const nearRand = seededRandom(193847);
-    const nearCount = Math.round(Math.min(180, Math.max(70, (width * height) / 11000)));
+    const nearCount = Math.round(Math.min(160, Math.max(60, (width * height) / 12000)));
     stars = Array.from({ length: nearCount }, (_, i) => ({
       x: nearRand(),
       y: nearRand(),
@@ -198,7 +202,63 @@ function createSkyLayer(canvas) {
     }));
   }
 
-  function render({ width, height }, pose = { x: 0, y: 0, zoom: 1 }) {
+  function drawAstrolabeReticle(ctx, x, y, radius, alpha) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.globalAlpha = alpha;
+
+    // Outer brass degree ring
+    ctx.strokeStyle = "rgba(214, 178, 111, 0.45)";
+    ctx.lineWidth = 0.95;
+    ctx.beginPath();
+    ctx.arc(0, 0, radius, 0, Math.PI * 2);
+    ctx.stroke();
+
+    // Inner dashed ecliptic ring
+    ctx.strokeStyle = "rgba(244, 216, 155, 0.25)";
+    ctx.lineWidth = 0.65;
+    ctx.setLineDash([3, 4]);
+    ctx.beginPath();
+    ctx.arc(0, 0, radius * 0.88, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    // 72 engraved degree ticks
+    const tickShort = Math.max(3, radius * 0.036);
+    const tickLong = Math.max(6, radius * 0.072);
+    for (let i = 0; i < 72; i++) {
+      const a = (i * Math.PI * 2) / 72;
+      const major = i % 6 === 0;
+      const cos = Math.cos(a);
+      const sin = Math.sin(a);
+      const r2 = radius + (major ? tickLong : tickShort);
+      ctx.strokeStyle = major ? "rgba(244, 216, 155, 0.72)" : "rgba(214, 178, 111, 0.44)";
+      ctx.lineWidth = major ? 1 : 0.7;
+      ctx.beginPath();
+      ctx.moveTo(cos * radius, sin * radius);
+      ctx.lineTo(cos * r2, sin * r2);
+      ctx.stroke();
+    }
+
+    // Classical cardinal Roman numerals when ring is large enough
+    if (radius >= 52) {
+      const nDist = radius + tickLong + 11;
+      ctx.fillStyle = "rgba(236, 206, 148, 0.68)";
+      ctx.font = `500 ${Math.min(13, Math.max(9.5, radius * 0.07))}px "Noto Serif SC", Georgia, serif`;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("XII", 0, -nDist);
+      ctx.fillText("III", nDist, 0);
+      ctx.fillText("VI", 0, nDist);
+      ctx.fillText("IX", -nDist, 0);
+    }
+
+    ctx.restore();
+  }
+
+  function render(snapshot) {
+    const { width, height } = snapshot.size;
+    const pose = snapshot.pose || { x: 0, y: 0, zoom: 1 };
     const ratio = Math.min(devicePixelRatio || 1, 2);
     const targetW = Math.round(width * ratio);
     const targetH = Math.round(height * ratio);
@@ -209,17 +269,16 @@ function createSkyLayer(canvas) {
       canvas.width = targetW;
       canvas.height = targetH;
     }
+
     const ctx = canvas.getContext("2d");
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
 
-    // Subtle bounded parallax offset driven by camera pose
+    // 1. Baked deep-space nebula + gentle 2.5D parallax
     const px = Math.max(-135, Math.min(135, -pose.x * 0.14));
     const py = Math.max(-135, Math.min(135, -pose.y * 0.14));
-    const ox = (width - bakedWidth) / 2 + px;
-    const oy = (height - bakedHeight) / 2 + py;
-    ctx.drawImage(baked, ox, oy);
+    ctx.drawImage(baked, (width - bakedWidth) / 2 + px, (height - bakedHeight) / 2 + py);
 
-    // Second closer star layer for gentle 2.5D depth when panning
+    // 2. Closer parallax micro-stars
     const wrap = (value, max) => ((value % max) + max) % max;
     const shiftX = -pose.x * 0.32;
     const shiftY = -pose.y * 0.32;
@@ -233,13 +292,88 @@ function createSkyLayer(canvas) {
       ctx.fill();
     }
     ctx.globalAlpha = 1;
+
+    // 3. Soft hardware-accelerated domain/tradition nebula glows (replaces slow SVG feGaussianBlur!)
+    if (snapshot.regions.length) {
+      for (const region of snapshot.regions) {
+        const reveal = region.reveal ?? 1;
+        if (reveal <= 0.01) continue;
+        const tone = domains.get(region.id)?.tone ?? "#9bb2cc";
+        const [r, g, b] = hexToRgb(tone);
+        const alpha = (region.active ? 0.22 : region.kind === "domain" ? 0.14 : 0.07) * reveal;
+        ctx.save();
+        ctx.translate(region.center.x, region.center.y);
+        ctx.scale(1, Math.max(0.45, Math.min(2.2, region.ry / Math.max(1, region.rx))));
+        const grad = ctx.createRadialGradient(0, 0, 0, 0, 0, region.rx);
+        grad.addColorStop(0, `rgba(${r}, ${g}, ${b}, ${alpha.toFixed(4)})`);
+        grad.addColorStop(0.55, `rgba(${r}, ${g}, ${b}, ${(alpha * 0.42).toFixed(4)})`);
+        grad.addColorStop(1, `rgba(${r}, ${g}, ${b}, 0)`);
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.arc(0, 0, region.rx, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+    }
+
+    // 4. Precision Hairline Orbits drawn directly on Canvas (zero SVG DOM elements!)
+    if (snapshot.orbits.length) {
+      const minThemeRadiusByOwner = new Map();
+      for (const orbit of snapshot.orbits) {
+        if (orbit.depth === 1) {
+          const prev = minThemeRadiusByOwner.get(orbit.nodeId);
+          if (prev === undefined || orbit.radius < prev) minThemeRadiusByOwner.set(orbit.nodeId, orbit.radius);
+        }
+      }
+      for (const orbit of snapshot.orbits) {
+        const reveal = orbit.reveal ?? 1;
+        const screenR = orbit.radius * snapshot.scale;
+        if (reveal <= 0.01 || screenR < 2) continue;
+        ctx.save();
+        if (orbit.depth === 1) {
+          const isInner = Math.abs(orbit.radius - minThemeRadiusByOwner.get(orbit.nodeId)) < 0.01;
+          ctx.strokeStyle = isInner
+            ? `rgba(214, 178, 111, ${(0.24 * reveal).toFixed(3)})`
+            : `rgba(138, 194, 207, ${(0.20 * reveal).toFixed(3)})`;
+          ctx.lineWidth = isInner ? 0.8 : 0.75;
+          if (isInner) ctx.setLineDash([2, 5]);
+        } else {
+          ctx.strokeStyle = `rgba(244, 216, 155, ${(0.25 * reveal).toFixed(3)})`;
+          ctx.lineWidth = 0.7;
+          ctx.setLineDash([1.5, 4]);
+        }
+        ctx.beginPath();
+        ctx.arc(orbit.screen.x, orbit.screen.y, screenR, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.restore();
+      }
+    }
+
+    // 5. Baroque Astrolabe Focus Reticle around active/hovered philosopher system
+    const activeNode = snapshot.nodes.find(node => node.selected)
+      || snapshot.nodes.find(node => node.highlighted && node.kind === "person")
+      || snapshot.nodes.find(node => node.highlighted);
+    const personNode = activeNode ? snapshot.nodes.find(node => node.id === activeNode.personId) : null;
+
+    if (personNode) {
+      const sysOrbits = snapshot.orbits.filter(orbit => orbit.nodeId === personNode.id && orbit.depth === 1);
+      const maxOrbit = sysOrbits.reduce((max, item) => Math.max(max, item.radius * snapshot.scale), 0);
+      const radius = snapshot.sysAlpha > 0.25 && maxOrbit > 36 ? maxOrbit + 28 : 34;
+      reticleState = { x: personNode.screen.x, y: personNode.screen.y, radius };
+      reticleAlpha = 1;
+    } else {
+      reticleAlpha = 0;
+    }
+    if (reticleAlpha > 0.01 && reticleState) {
+      drawAstrolabeReticle(ctx, reticleState.x, reticleState.y, reticleState.radius, reticleAlpha);
+    }
   }
 
   return { render };
 }
 
 /* ==========================================================================
-   Engraved Baroque Celestial Node Glyphs (Pure Vector, Zero Rectangles)
+   Engraved Baroque Celestial Node Glyphs (Bold, Crisp, Generous Proportions)
    ========================================================================== */
 
 function createGlyphSvg(node) {
@@ -248,157 +382,115 @@ function createGlyphSvg(node) {
 
   if (node.kind === "person") {
     if (node.landmark) {
-      // Engraved 8-point Baroque Gilded Star
       icon.append(
-        setAttr(svg("circle"), { cx: 0, cy: 0, r: 15, fill: "var(--tone)", "fill-opacity": "0.14" }),
+        setAttr(svg("circle"), { cx: 0, cy: 0, r: 17, fill: "var(--tone)", "fill-opacity": "0.18" }),
         setAttr(svg("polygon"), {
-          points: "0,-15 2.4,-4.2 10.5,-10.5 4.2,-2.4 15,0 4.2,2.4 10.5,10.5 2.4,4.2 0,15 -2.4,4.2 -10.5,10.5 -4.2,2.4 -15,0 -4.2,-2.4 -10.5,-10.5 -2.4,-4.2",
+          points: "0,-17 2.8,-4.8 12,-12 4.8,-2.8 17,0 4.8,2.8 12,12 2.8,4.8 0,17 -2.8,4.8 -12,12 -4.8,2.8 -17,0 -4.8,-2.8 -12,-12 -2.8,-4.8",
           fill: "var(--tone)",
           stroke: "#fff7e2",
-          "stroke-opacity": "0.55",
-          "stroke-width": "0.6",
+          "stroke-opacity": "0.62",
+          "stroke-width": "0.65",
         }),
-        setAttr(svg("circle"), { cx: 0, cy: 0, r: 2.8, fill: "#fffaf0" }),
+        setAttr(svg("circle"), { cx: 0, cy: 0, r: 3.4, fill: "#fffaf0" }),
       );
     } else {
-      // Refined 4-point classical starlet
       icon.append(
-        setAttr(svg("circle"), { cx: 0, cy: 0, r: 11, fill: "var(--tone)", "fill-opacity": "0.14" }),
+        setAttr(svg("circle"), { cx: 0, cy: 0, r: 14, fill: "var(--tone)", "fill-opacity": "0.16" }),
         setAttr(svg("polygon"), {
-          points: "0,-11 2.2,-2.2 11,0 2.2,2.2 0,11 -2.2,2.2 -11,0 -2.2,-2.2",
+          points: "0,-14.5 3.0,-3.0 14.5,0 3.0,3.0 0,14.5 -3.0,3.0 -14.5,0 -3.0,-3.0",
           fill: "var(--tone)",
         }),
-        setAttr(svg("circle"), { cx: 0, cy: 0, r: 3.1, fill: "#fff8ea" }),
+        setAttr(svg("circle"), { cx: 0, cy: 0, r: 3.8, fill: "#fff8ea" }),
       );
     }
     return icon;
   }
 
   if (node.kind === "theme") {
-    // Double engraved astrolabe diamond (Core Philosophical Question Star)
     icon.append(
       setAttr(svg("polygon"), {
-        points: "0,-13 13,0 0,13 -13,0",
+        points: "0,-15.5 15.5,0 0,15.5 -15.5,0",
         fill: "#0b1524",
-        "fill-opacity": "0.86",
+        "fill-opacity": "0.9",
         stroke: "var(--tone)",
-        "stroke-width": "1.35",
+        "stroke-width": "1.6",
       }),
       setAttr(svg("polygon"), {
-        points: "0,-8.5 8.5,0 0,8.5 -8.5,0",
+        points: "0,-10 10,0 0,10 -10,0",
         fill: "none",
         stroke: "#f6dfb0",
-        "stroke-opacity": "0.55",
-        "stroke-width": "0.8",
+        "stroke-opacity": "0.62",
+        "stroke-width": "0.95",
       }),
-      setAttr(svg("circle"), { cx: 0, cy: 0, r: 2.8, fill: "#f9e8c3" }),
+      setAttr(svg("circle"), { cx: 0, cy: 0, r: 3.6, fill: "#f9e8c3" }),
     );
     return icon;
   }
 
   if (node.kind === "work") {
     if (node.maturity === "deep") {
-      // Engraved Ringed Saturn-like Work Planet (has real chapters/volumes)
       icon.append(
         setAttr(svg("ellipse"), {
-          cx: 0, cy: 0, rx: 17.5, ry: 5.5,
+          cx: 0, cy: 0, rx: 18.5, ry: 6.2,
           transform: "rotate(-22)",
-          fill: "none", stroke: "#e6c381", "stroke-width": "1.25", "stroke-opacity": "0.78",
+          fill: "none", stroke: "#e6c381", "stroke-width": "1.45", "stroke-opacity": "0.84",
         }),
         setAttr(svg("circle"), {
-          cx: 0, cy: 0, r: 9.2,
-          fill: "#0c192a", stroke: "#e6c381", "stroke-width": "1.35",
+          cx: 0, cy: 0, r: 10.6,
+          fill: "#0c192a", stroke: "#e6c381", "stroke-width": "1.55",
         }),
         setAttr(svg("path"), {
-          d: "M -4 -7.8 A 8.8 8.8 0 0 1 5.5 6.8 A 6.4 8.5 0 0 0 -4 -7.8 Z",
-          fill: "#d9ba7f", "fill-opacity": "0.55",
+          d: "M -4.5 -8.8 A 10 10 0 0 1 6.4 7.8 A 7.2 9.6 0 0 0 -4.5 -8.8 Z",
+          fill: "#dfbe82", "fill-opacity": "0.62",
         }),
         setAttr(svg("ellipse"), {
-          cx: 0, cy: 0, rx: 17.5, ry: 5.5,
+          cx: 0, cy: 0, rx: 18.5, ry: 6.2,
           transform: "rotate(-22)",
-          fill: "none", stroke: "#f8e2b2", "stroke-width": "1.1",
-          "stroke-dasharray": "28 36", "stroke-dashoffset": "-2",
+          fill: "none", stroke: "#f8e2b2", "stroke-width": "1.25",
+          "stroke-dasharray": "30 38", "stroke-dashoffset": "-2",
         }),
       );
     } else if (node.maturity === "guided") {
-      // Classical Engraved Lunar-Phase Medallion (guided description/notes)
       icon.append(
         setAttr(svg("circle"), {
-          cx: 0, cy: 0, r: 9.5,
-          fill: "#0b1726", stroke: "#9ac9d8", "stroke-width": "1.3",
+          cx: 0, cy: 0, r: 11.5,
+          fill: "#0b1726", stroke: "#9ac9d8", "stroke-width": "1.5",
         }),
         setAttr(svg("path"), {
-          d: "M 0 -9 A 9 9 0 1 1 0 9 A 4.8 9 0 1 0 0 -9 Z",
-          fill: "#d7c39a", "fill-opacity": "0.72",
+          d: "M 0 -10.8 A 10.8 10.8 0 1 1 0 10.8 A 5.6 10.8 0 1 0 0 -10.8 Z",
+          fill: "#dec99e", "fill-opacity": "0.78",
         }),
       );
     } else {
-      // Honest Minimal Celestial Body (catalog entry)
       icon.append(
         setAttr(svg("circle"), {
-          cx: 0, cy: 0, r: 7.5,
-          fill: "#091321", stroke: "#8aa8bc", "stroke-width": "1.2", "stroke-opacity": "0.85",
+          cx: 0, cy: 0, r: 9.8,
+          fill: "#091321", stroke: "#91b2c8", "stroke-width": "1.5", "stroke-opacity": "0.9",
         }),
-        setAttr(svg("circle"), { cx: 0, cy: 0, r: 2.2, fill: "#b8ccd9" }),
+        setAttr(svg("circle"), { cx: 0, cy: 0, r: 3.4, fill: "#c8dce8" }),
       );
     }
     return icon;
   }
 
-  // Volume & Chapter Satellites (Level 2)
+  // Enlarged, clearly legible Volume & Chapter Satellites (Level 2)
   if (node.kind === "volume") {
     icon.append(
-      setAttr(svg("circle"), { cx: 0, cy: 0, r: 7.2, fill: "#0a1626", stroke: "#f0d396", "stroke-width": "1.2" }),
-      setAttr(svg("circle"), { cx: 0, cy: 0, r: 2.6, fill: "#f6e2b4" }),
+      setAttr(svg("circle"), { cx: 0, cy: 0, r: 14.5, fill: "#f0d396", "fill-opacity": "0.14" }),
+      setAttr(svg("circle"), { cx: 0, cy: 0, r: 10.5, fill: "#0a1626", stroke: "#f2d699", "stroke-width": "1.7" }),
+      setAttr(svg("circle"), { cx: 0, cy: 0, r: 4.2, fill: "#faebc4" }),
     );
   } else {
     icon.append(
+      setAttr(svg("circle"), { cx: 0, cy: 0, r: 14, fill: "#9ed2e0", "fill-opacity": "0.14" }),
       setAttr(svg("polygon"), {
-        points: "0,-7.5 7.5,0 0,7.5 -7.5,0",
-        fill: "#0b1829", stroke: "#9ed2e0", "stroke-width": "1.25",
+        points: "0,-11.5 11.5,0 0,11.5 -11.5,0",
+        fill: "#0b1829", stroke: "#a8dbe8", "stroke-width": "1.7",
       }),
-      setAttr(svg("circle"), { cx: 0, cy: 0, r: 2.1, fill: "#e6f5fa" }),
+      setAttr(svg("circle"), { cx: 0, cy: 0, r: 3.6, fill: "#edf8fc" }),
     );
   }
   return icon;
-}
-
-/* ==========================================================================
-   Baroque Astrolabe Focus Reticle (Floats Elegantly Around Active System)
-   ========================================================================== */
-
-function createAstrolabeReticle() {
-  const group = setAttr(svg("g"), { class: "astrolabe-reticle", "aria-hidden": "true" });
-  const outer = setAttr(svg("circle"), { class: "astrolabe-ring-outer", cx: 0, cy: 0, r: 100 });
-  const inner = setAttr(svg("circle"), { class: "astrolabe-ring-inner", cx: 0, cy: 0, r: 88 });
-  const ticks = svg("g");
-  for (let i = 0; i < 72; i++) {
-    const angle = (i * Math.PI * 2) / 72;
-    const major = i % 6 === 0;
-    const r1 = 100;
-    const r2 = major ? 108 : 104;
-    ticks.append(setAttr(svg("line"), {
-      class: major ? "astrolabe-tick astrolabe-tick--major" : "astrolabe-tick",
-      x1: (Math.cos(angle) * r1).toFixed(2),
-      y1: (Math.sin(angle) * r1).toFixed(2),
-      x2: (Math.cos(angle) * r2).toFixed(2),
-      y2: (Math.sin(angle) * r2).toFixed(2),
-    }));
-  }
-  const numerals = svg("g");
-  const marks = [
-    ["XII", 0, -114],
-    ["III", 114, 0],
-    ["VI", 0, 114],
-    ["IX", -114, 0],
-  ];
-  for (const [text, x, y] of marks) {
-    const label = setAttr(svg("text"), { class: "astrolabe-numeral", x, y });
-    label.textContent = text;
-    numerals.append(label);
-  }
-  group.append(outer, inner, ticks, numerals);
-  return group;
 }
 
 /* ==========================================================================
@@ -406,23 +498,12 @@ function createAstrolabeReticle() {
    ========================================================================== */
 
 export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion, onHover, onBackground }) {
-  const skyLayer = createSkyLayer(sky);
+  const domains = new Map(graph.data.layouts.structure.domains.map(domain => [domain.id, domain]));
+  const cosmosCanvas = createCosmosCanvas(sky, domains);
 
   const art = setAttr(svg("svg"), { class: "chart-art" });
-  const defs = svg("defs");
-
-  // Soft Gaussian blur filter for genuine nebulous domain/tradition clouds
-  const blurFilter = setAttr(svg("filter"), { id: "nebula-soft", x: "-30%", y: "-30%", width: "160%", height: "160%" });
-  blurFilter.append(setAttr(svg("feGaussianBlur"), { stdDeviation: "24" }));
-  defs.append(blurFilter);
-
-  const clouds = svg("g");
-  const tracks = svg("g");
-  const reticleLayer = svg("g");
-  const astrolabeReticle = createAstrolabeReticle();
-  reticleLayer.append(astrolabeReticle);
   const wires = svg("g");
-  art.append(defs, clouds, tracks, reticleLayer, wires);
+  art.append(wires);
 
   const zones = dom("div", "chart-zones");
   const stars = dom("div", "chart-stars");
@@ -437,13 +518,10 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
 
   const nodeElements = new Map();
   const edgeElements = new Map();
-  const trackElements = new Map();
-  const cloudElements = new Map();
   const zoneElements = new Map();
   const timeElements = new Map();
   const remoteElements = new Map();
 
-  const domains = new Map(graph.data.layouts.structure.domains.map(domain => [domain.id, domain]));
   const overviewTraditions = new Set(graph.data.layouts.history.overviewTraditionIds);
   const compactTraditions = new Set(graph.data.layouts.history.compactTraditionIds);
 
@@ -466,6 +544,23 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
     return node.label;
   }
 
+  function computeGlyphDiameter(node, snapshot) {
+    if (node.kind === "person") {
+      const sysBoost = snapshot.sysAlpha ?? 0;
+      const base = node.landmark ? 24 : 16;
+      const expanded = node.landmark ? 38 : 29;
+      return base + (expanded - base) * sysBoost;
+    }
+    if (node.kind === "theme") return 26;
+    if (node.kind === "work") {
+      const secBoost = snapshot.secAlpha ?? 0;
+      const base = node.maturity === "deep" ? 34 : node.maturity === "guided" ? 26 : 22;
+      return base + (node.maturity === "deep" ? 8 : 3) * secBoost;
+    }
+    // Generous, crisp volume & chapter satellites
+    return 24;
+  }
+
   function makeNode(node) {
     const button = dom("button", "star-node star-" + node.kind);
     button.type = "button";
@@ -479,9 +574,14 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
     const tone = nodeColor(node);
     button.style.setProperty("--tone", tone);
     button.style.setProperty("--raw-tone", tone);
+    button.style.width = GLYPH_BASE + "px";
+    button.style.height = GLYPH_BASE + "px";
 
     const visual = dom("span", "star-visual");
-    visual.append(createGlyphSvg(node));
+    const glyph = createGlyphSvg(node);
+    glyph.style.width = GLYPH_BASE + "px";
+    glyph.style.height = GLYPH_BASE + "px";
+    visual.append(glyph);
 
     const label = dom("span", "star-label");
     label.setAttribute("aria-hidden", "true");
@@ -550,23 +650,10 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
 
     const angle = Math.atan2(b.y - c.y, b.x - c.x);
     const showArrow = edge.kind === "history" && item.end === 1 && (item.highlighted || Math.hypot(b.x - a.x, b.y - a.y) > 36);
-    const tip = { x: b.x - 9 * Math.cos(angle), y: b.y - 9 * Math.sin(angle) };
+    const tip = { x: b.x - 10 * Math.cos(angle), y: b.y - 10 * Math.sin(angle) };
     const wing = offset => `${(tip.x - 5.5 * Math.cos(angle + offset)).toFixed(1)} ${(tip.y - 5.5 * Math.sin(angle + offset)).toFixed(1)}`;
     group.children[1].setAttribute("d", showArrow ? `M ${wing(0.52)} L ${tip.x.toFixed(1)} ${tip.y.toFixed(1)} L ${wing(-0.52)}` : "");
     group.children[2].setAttribute("d", d);
-  }
-
-  function computeGlyphDiameter(node, snapshot) {
-    if (node.kind === "person") {
-      if (snapshot.level >= 1) return node.landmark ? 30 : 24;
-      return node.landmark ? 18 : 12;
-    }
-    if (node.kind === "theme") return snapshot.level === 2 ? 15 : 18;
-    if (node.kind === "work") {
-      const base = node.maturity === "deep" ? 24 : node.maturity === "guided" ? 18 : 14;
-      return snapshot.level === 2 ? base * 1.18 : base;
-    }
-    return 12;
   }
 
   function labelNodes(snapshot, preOccupied) {
@@ -595,9 +682,8 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
       const width = Math.min(185, Math.max(30, Array.from(text).length * 12.6));
       const height = 18;
       const { x, y } = node.screen;
-      const offset = Math.round(computeGlyphDiameter(node, snapshot) * 0.56) + 6;
+      const offset = Math.round(computeGlyphDiameter(node, snapshot) * 0.56) + 7;
 
-      // 4-directional label placement: below, above, right, left
       const candidates = [
         [0, offset],
         [0, -(offset + height)],
@@ -634,87 +720,14 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
     }
   }
 
-  function updateAstrolabeReticle(snapshot) {
-    // Identify active philosopher system (hovered or selected)
-    const activeNode = snapshot.nodes.find(node => node.selected)
-      || snapshot.nodes.find(node => node.highlighted && node.kind === "person")
-      || snapshot.nodes.find(node => node.highlighted);
-
-    if (!activeNode) {
-      astrolabeReticle.classList.remove("is-visible");
-      return;
-    }
-
-    const personNode = snapshot.nodes.find(node => node.id === activeNode.personId);
-    if (!personNode) {
-      astrolabeReticle.classList.remove("is-visible");
-      return;
-    }
-
-    const systemOrbits = snapshot.orbits.filter(orbit => orbit.nodeId === personNode.id && orbit.depth === 1);
-    const maxOrbit = systemOrbits.reduce((max, item) => Math.max(max, item.radius * snapshot.scale), 0);
-    const radius = snapshot.level >= 1 && maxOrbit > 36 ? maxOrbit + 26 : 34;
-    const scaleFactor = radius / 100;
-
-    astrolabeReticle.setAttribute(
-      "transform",
-      `translate(${personNode.screen.x.toFixed(1)}, ${personNode.screen.y.toFixed(1)}) scale(${scaleFactor.toFixed(3)})`,
-    );
-    astrolabeReticle.classList.add("is-visible");
-  }
-
   function draw(snapshot) {
-    skyLayer.render(snapshot.size, snapshot.pose);
+    // 1. Single fast canvas pass: sky, parallax stars, domain clouds, orbits & astrolabe reticle
+    cosmosCanvas.render(snapshot);
 
-    // 1. Nebulous region clouds (with soft blur filter)
-    sync(cloudElements, snapshot.regions, region => region.id, region => {
-      const polygon = setAttr(svg("polygon"), { class: "region-cloud", filter: "url(#nebula-soft)" });
-      const tone = domains.get(region.id)?.tone ?? "#95adc9";
-      polygon.setAttribute("fill", tone);
-      polygon.setAttribute("fill-opacity", region.kind === "domain" ? "0.11" : "0.08");
-      clouds.append(polygon);
-      return polygon;
-    }, (polygon, region) => {
-      polygon.setAttribute("points", region.outline.map(p => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(" "));
-      polygon.classList.toggle("is-active", region.active);
-      const baseAlpha = region.active ? 0.18 : region.kind === "domain" ? 0.10 : 0.075;
-      polygon.setAttribute("fill-opacity", (baseAlpha * (region.reveal ?? 1)).toFixed(4));
-    });
-
-    // 2. Precision Hairline Orbits (distinct styling for theme inner ring, work outer ring, section ring)
-    const orbitsByOwner = new Map();
-    for (const orbit of snapshot.orbits) {
-      if (orbit.depth === 1) {
-        const list = orbitsByOwner.get(orbit.nodeId) || [];
-        list.push(orbit.radius);
-        orbitsByOwner.set(orbit.nodeId, list);
-      }
-    }
-
-    sync(trackElements, snapshot.orbits, item => `${item.nodeId}:${item.depth}:${item.radius}`, item => {
-      const orbit = svg("circle");
-      tracks.append(orbit);
-      return orbit;
-    }, (orbit, item) => {
-      let variant = "orbit-track--section";
-      if (item.depth === 1) {
-        const radii = orbitsByOwner.get(item.nodeId) || [item.radius];
-        variant = radii.length > 1 && item.radius === Math.min(...radii) ? "orbit-track--theme" : "orbit-track--work";
-      }
-      orbit.setAttribute("class", "orbit-track " + variant);
-      orbit.setAttribute("cx", item.screen.x.toFixed(1));
-      orbit.setAttribute("cy", item.screen.y.toFixed(1));
-      orbit.setAttribute("r", (item.radius * snapshot.scale).toFixed(1));
-      orbit.style.opacity = (item.reveal ?? 1).toFixed(3);
-    });
-
-    // 3. Baroque Astrolabe Focus Reticle
-    updateAstrolabeReticle(snapshot);
-
-    // 4. Edges & Historical Hyperlanes
+    // 2. Edges & Historical Hyperlanes
     sync(edgeElements, snapshot.edges, item => item.edge.id, makeEdge, updateEdge);
 
-    // 5. Region / Domain Celestial Inscriptions (placed first so node labels avoid them!)
+    // 3. Region / Domain Celestial Inscriptions
     const labelTraditions = snapshot.size.width < 840 ? compactTraditions : overviewTraditions;
     const shownRegions = snapshot.regions.filter(region => inside(region.center, snapshot.area, -28)
       && (region.kind === "domain" || region.active || labelTraditions.has(region.id)));
@@ -737,13 +750,13 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
       button.style.setProperty("--tone", domains.get(region.id)?.tone ?? "#d6b26f");
       button.style.opacity = (region.reveal ?? 1).toFixed(3);
       const y = Math.max(snapshot.area.top + 14, region.center.y - (region.kind === "domain" ? 36 : 28));
-      position(button, { x: region.center.x, y });
+      placeGpu(button, region.center.x, y);
       button.setAttribute("aria-pressed", String(region.active));
       const w = Array.from(region.label).length * 13 + 12;
       regionBoxes.push({ left: region.center.x - w / 2, right: region.center.x + w / 2, top: y - 10, bottom: y + 10 });
     });
 
-    // 6. Remote Off-Screen Relation Beacons (placed with vertical de-collision so labels avoid them too)
+    // 4. Remote Off-Screen Relation Beacons
     const placedRemotes = [];
     const remoteBoxes = [];
     sync(remoteElements, snapshot.remotes, item => item.node.id, ({ node }) => {
@@ -769,29 +782,25 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
       placedRemotes.push({ x, y });
       const w = Math.min(180, Array.from(displayLabel(item.node)).length * 12 + 34);
       remoteBoxes.push({ left: x - w / 2, right: x + w / 2, top: y - 14, bottom: y + 14 });
-      position(button, { x, y });
+      placeGpu(button, x, y);
     });
 
-    // 7. Pure Celestial Nodes (Zero Rectangles)
+    // 5. Pure Celestial Nodes — Zero width/height reflows! Pure GPU transform + scale!
     sync(nodeElements, snapshot.nodes, node => node.id, makeNode, (button, node) => {
-      position(button, node.screen);
+      placeGpu(button, node.screen.x, node.screen.y);
       const reveal = node.reveal ?? 1;
       button.style.opacity = reveal.toFixed(3);
       button.style.pointerEvents = reveal > 0.35 ? "auto" : "none";
       button.classList.toggle("is-picked", node.selected);
       button.classList.toggle("is-link-endpoint", node.highlighted);
       button.classList.toggle("star-landmark", node.landmark && node.kind === "person");
-      const diameter = computeGlyphDiameter(node, snapshot) * (0.62 + 0.38 * reveal);
-      const glyph = button.querySelector(".star-glyph");
-      glyph.style.width = diameter.toFixed(1) + "px";
-      glyph.style.height = diameter.toFixed(1) + "px";
-      const hitSize = Math.max(20, diameter + 10);
-      button.style.width = hitSize.toFixed(1) + "px";
-      button.style.height = hitSize.toFixed(1) + "px";
+      const diameter = computeGlyphDiameter(node, snapshot) * (0.65 + 0.35 * reveal);
+      const scale = Math.max(0.28, diameter / GLYPH_BASE);
+      button.firstElementChild.style.transform = `scale(${scale.toFixed(3)})`;
     });
     labelNodes(snapshot, [...regionBoxes, ...remoteBoxes]);
 
-    // 8. Chronological Hairline Ticks (kept safely above bottom controls!)
+    // 6. Chronological Hairline Ticks
     const timeY = snapshot.size.height - 72;
     time.style.setProperty("--time-y", timeY + "px");
     time.style.opacity = (snapshot.ovAlpha ?? 1).toFixed(3);
@@ -808,7 +817,7 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
       mark.textContent = tick.label;
       time.append(mark);
       return mark;
-    }, (mark, tick) => position(mark, { x: tick.x, y: timeY }));
+    }, (mark, tick) => placeGpu(mark, tick.x, timeY - 10));
   }
 
   return { draw };
