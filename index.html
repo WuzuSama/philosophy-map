@@ -3,18 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b101b">
+  <meta name="theme-color" content="#040912">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <meta name="description" content="在哲学地图中切换历史脉络与哲学结构，探索人物、思想传统、主题、作品与章段。">
+  <meta name="description" content="在单张无界多尺度哲学星图中切换历史脉络与哲学结构，探索人物恒星系、核心问题、著作行星、原著章段与跨人物历史关系。">
   <title>西方思想史 · 哲学地图</title>
-  <link rel="stylesheet" href="styles.css?v=5">
-  <link rel="stylesheet" href="history-atlas.css?v=7">
-  <link rel="stylesheet" href="visual-refresh.css?v=8">
+  <link rel="stylesheet" href="styles/atlas.css?v=1">
   <script src="generated/atlas-bundle.js?v=2"></script>
   <script type="module" src="src/main.js"></script>
 </head>
 <body>
-  <main class="atlas" id="atlas" data-level="0">
+  <main class="atlas" id="atlas" data-level="0" data-mode="history">
     <canvas class="sky" id="sky" aria-hidden="true"></canvas>
     <section id="map-panel" class="map-panel" aria-label="西方思想史图谱">
       <div id="viewport" tabindex="0" role="region" aria-label="哲学地图。滚轮、双指或加减键缩放，拖动或方向键平移，Home 键返回全景。"></div>
@@ -23,7 +21,10 @@
     <header class="masthead">
       <div class="brand">
         <span class="brand-mark" aria-hidden="true">φ</span>
-        <div><h1>哲学地图</h1><p id="brand-scope">西方思想史</p></div>
+        <div>
+          <h1>哲学地图</h1>
+          <p id="brand-scope">Atlas of Western Philosophy</p>
+        </div>
       </div>
       <div class="top-actions">
         <button id="open-search" type="button" class="control search-trigger" aria-controls="reading-panel" aria-expanded="false">
@@ -35,8 +36,6 @@
 
     <div class="map-navigation">
       <section id="history-nav" aria-label="历史与结构分类">
-        <nav id="era-nav" class="era-nav" aria-label="切换历史时期"></nav>
-        <nav id="structure-nav" class="era-nav structure-nav" aria-label="切换哲学问题领域" hidden></nav>
         <div class="map-context">
           <div class="view-switch" role="group" aria-label="切换图谱布局">
             <button id="mode-history" type="button" aria-pressed="true">历史</button>
@@ -45,8 +44,11 @@
           <button id="open-traditions" type="button" class="control tradition-trigger" aria-controls="reading-panel" aria-expanded="false"><span class="cluster-icon" aria-hidden="true"></span>思想传统</button>
           <button id="domain-filter" class="filter-chip" type="button" hidden></button>
           <button id="clear-school" class="filter-chip" type="button" hidden></button>
+          <span id="scale-badge" class="scale-badge" aria-hidden="true">银河全景</span>
           <p id="map-count" class="map-count" aria-live="polite"></p>
         </div>
+        <nav id="era-nav" class="era-nav" aria-label="切换历史时期"></nav>
+        <nav id="structure-nav" class="era-nav structure-nav" aria-label="切换哲学问题领域" hidden></nav>
       </section>
       <p id="level-indicator" class="visually-hidden" aria-live="polite"></p>
     </div>
@@ -69,14 +71,17 @@
       </div>
     </footer>
 
-    <aside id="reading-panel" class="sheet" aria-labelledby="panel-title" data-open="false" inert>
+    <aside id="reading-panel" class="sheet" aria-labelledby="panel-title" data-open="false" data-surface="parchment" inert>
       <div class="sheet-heading">
         <button id="panel-back" class="text-button" type="button" hidden>返回</button>
         <div class="sheet-heading-text">
           <div id="panel-kicker" class="sheet-kicker" hidden></div>
           <h2 id="panel-title" tabindex="-1"></h2>
         </div>
-        <button id="close-panel" class="dismiss" type="button" aria-label="关闭面板">×</button>
+        <div class="sheet-tools">
+          <button id="toggle-surface" class="surface-toggle" type="button" title="切换典籍纸页与夜墨外观">夜墨</button>
+          <button id="close-panel" class="dismiss" type="button" aria-label="关闭面板">×</button>
+        </div>
       </div>
       <div id="panel-body" class="sheet-body"></div>
     </aside>
@@ -84,4 +89,3 @@
   <noscript>请启用 JavaScript 查看人物图谱。</noscript>
 </body>
 </html>
-

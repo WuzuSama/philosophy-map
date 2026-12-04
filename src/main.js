@@ -58,8 +58,9 @@ function measure() {
   const y = navigation.getBoundingClientRect().bottom;
   const bottom = footer.getBoundingClientRect().top;
   const top = Math.min(y + 12, height - 1);
-  const frame = { left: 18, top, right: width - 18, bottom: Math.max(top + 1, bottom - 12) };
-  sheet.style.setProperty("--panel-clearance", Math.ceil(top + 62) + "px");
+  const frame = { left: 18, top, right: width - 18, bottom: Math.max(top + 1, bottom - 20) };
+  sheet.style.setProperty("--panel-top", Math.ceil(top + 2) + "px");
+  sheet.style.setProperty("--panel-bottom", Math.ceil(Math.max(58, height - bottom + 12)) + "px");
   const obstruction = sheet.inert ? null : {
     left: sheet.offsetLeft, top: sheet.offsetTop, right: sheet.offsetLeft + sheet.offsetWidth,
     bottom: sheet.offsetTop + sheet.offsetHeight,

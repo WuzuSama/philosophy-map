@@ -86,7 +86,8 @@ export function createHud({ graph, state, actions }) {
     const { record } = node;
     const sub = node.kind === "person" ? [record.latin, record.dates].join(" · ")
       : [owner ? graph.nodes.get(node.personId).label : "", record.year ?? record.location].filter(Boolean).join(" · ");
-    return row(node.label, sub, () => actions.selectNode(node.id, true), nodeLabels[node.kind]);
+    const displayTitle = node.kind === "work" ? `《${node.label}》` : node.label;
+    return row(displayTitle, sub, () => actions.selectNode(node.id, true), nodeLabels[node.kind]);
   }
 
   function edgeTitle(edge) {
@@ -288,13 +289,15 @@ export function createHud({ graph, state, actions }) {
     body.replaceChildren();
     if (entry.kind === "node") {
       const node = graph.nodes.get(entry.id);
-      title.textContent = node.label;
+      title.textContent = node.kind === "work" ? `《${node.label}》` : node.label;
       kicker.textContent = [node.depth && graph.nodes.get(node.personId).label, nodeLabels[node.kind]].filter(Boolean).join(" · ");
       kicker.hidden = false;
       ({ person: renderPerson, theme: renderTheme, work: renderWork, volume: renderSection, chapter: renderSection })[node.kind](node);
     } else if (entry.kind === "relation") {
       const edge = graph.edges.get(entry.id);
       title.textContent = edgeTitle(edge);
+      kicker.textContent = edge.kind === "history" ? `跨人物历史关系 · ${edge.type}` : "思想内部关联";
+      kicker.hidden = false;
       renderRelation(edge);
     } else {
       title.textContent = { search: "搜索", index: "图谱索引", traditions: "思想传统" }[entry.kind];
@@ -331,6 +334,21 @@ export function createHud({ graph, state, actions }) {
   get("line-switch").addEventListener("click", () => state.change({ mainOnly: !state.value.mainOnly }));
   get("close-panel").addEventListener("click", actions.closePanel);
   get("panel-back").addEventListener("click", actions.backPanel);
+
+  // Reading sheet surface switcher (Classical Parchment / Night Ink)
+  const surfaceButton = get("toggle-surface");
+  function applySurface(surface) {
+    panel.dataset.surface = surface;
+    surfaceButton.textContent = surface === "night" ? "纸页" : "夜墨";
+    try { localStorage.setItem("philosophy-atlas-surface", surface); } catch { /* ignore storage restrictions */ }
+  }
+  try {
+    const saved = localStorage.getItem("philosophy-atlas-surface");
+    if (saved === "night" || saved === "parchment") applySurface(saved);
+  } catch { /* ignore storage restrictions */ }
+  surfaceButton.addEventListener("click", () => {
+    applySurface(panel.dataset.surface === "night" ? "parchment" : "night");
+  });
   for (const [kind, trigger] of Object.entries(menuButtons)) {
     trigger.addEventListener("click", () => state.value.panel.at(-1)?.kind === kind ? actions.closePanel() : state.show({ kind }));
   }
@@ -374,6 +392,8 @@ export function createHud({ graph, state, actions }) {
     lastLevel = level;
     atlas.dataset.level = level;
     get("level-indicator").textContent = levelTitles[level];
+    const scaleBadge = get("scale-badge");
+    if (scaleBadge) scaleBadge.textContent = levelTitles[level];
     const keys = [["师承", "师承"], ["承接", "承接"], ["回应", "回应"], ["交往", "交往"]];
     if (level >= 1) keys.push(["theme-work", "问题与著作"], ["theme-relation", "相关问题"]);
     if (level === 2) keys.push(["work-section", "原著章段"]);

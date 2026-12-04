@@ -133,6 +133,6 @@ export function makeSnapshot({ graph, layout, state, camera, positionRoot, landm
   const ticks = level === 0 ? layout.ticks.map(tick => ({ ...tick, x: camera.project({ x: tick.x, y: 0 }).x }))
     .filter(tick => tick.x > 15 && tick.x < size.width - 15) : [];
 
-  return { mode, level, zoom: pose.zoom, scale, size, area, nodes, edges, regions, orbits, ticks,
+  return { mode, level, zoom: pose.zoom, pose, scale, size, area, nodes, edges, regions, orbits, ticks,
     remotes: Array.from(remotes.values()) };
 }
