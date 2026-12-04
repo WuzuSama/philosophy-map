@@ -34,8 +34,9 @@
      - 统一管理当前模式（历史/结构）、筛选（时代/领域/传统）、选中节点/连线、悬停高亮、阅读面板导航栈、搜索与四类索引（人物、核心问题、著作、真实分卷与章段）。
      - 面板与画布联动：点选某位人物内的「核心问题星核」，高亮它多对多关联的全部「著作行星」；点选某部「著作行星」，高亮它关联的全部「核心问题星核」以及指向该著作的跨人物历史关系。
 
-2. **清理旧版死代码与过时文件**：
-   - 彻底移除旧版遗留的 `state.concept`、`state.comparison`（若保留“两端同屏”能力请用干净的跨人物关系定位重写，不留旧 `learningEdge` / `question` 残留）、`aquinas.css`、旧 `work-map.js`、`atlas-layout.js`、`structure-layout.js`、`traditions.js`、`history-atlas.js`、`app.js` 等已被新模块替代的文件；
+2. **清理旧版死代码、阶段 1 临时兼容层与过时文件**：
+   - 彻底删除阶段 1 用于维持旧页面运行的临时兼容文件 `scripts/legacy-view.mjs`，让 `scripts/build-data.mjs` 直接导出纯净的 `window.philosophyAtlasData`；同步清理 `data/layouts.json` 与 `scripts/validate.mjs` 中仅服务旧单父树兼容层的 `catalogue.preferredThemes`、`catalogue.legacyVolumeIds`（保留有用的作者顺序或改由图模型直接排序）；
+   - 彻底移除旧版遗留的 `state.concept`、`state.comparison`（若保留“两端同屏”能力请用干净的跨人物关系定位重写，不留旧 `learningEdge` / `question` 残留）、`aquinas.css`、旧 `work-map.js`、`atlas-layout.js`、`structure-layout.js`、`history-atlas.js`、`app.js` 等已被新模块替代的文件；
    - 保持 UI 渲染接口（如 `src/ui/` 中的渲染器与 HUD）结构干净清晰、与引擎逻辑解耦，确保页面所有核心交互（历史/结构切换、筛选、搜索、索引、3 级缩放穿行相邻哲学家、跨人物连线查看、悬浮读本开关）全部正常工作。
 
 3. **扩充 `scripts/validate.mjs` 的几何不变量验证**：
