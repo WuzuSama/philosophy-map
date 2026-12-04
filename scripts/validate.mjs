@@ -2,6 +2,10 @@ import assert from "node:assert/strict";
 import { readFile, readdir } from "node:fs/promises";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { createGraph } from "../src/engine/graph-model.js";
+import { createSystems, SYSTEM_CLEARANCE } from "../src/engine/layout.js";
+import { layoutHistory } from "../src/engine/layout-history.js";
+import { layoutStructure } from "../src/engine/layout-structure.js";
 
 const dataDirectory = new URL("../data/", import.meta.url);
 
@@ -114,15 +118,15 @@ const layout = shape({
   history: shape({
     tracks: list(shape({ title: text, traditionIds: list(id, { nonempty: true }) }), { nonempty: true }),
     landmarkIds: list(id), overviewTraditionIds: list(id), compactTraditionIds: list(id),
-    personOrder: list(id), fallbackLanes: object,
   }),
   structure: shape({
+    landmarkAnchors: object,
     domains: list(shape({
       id, number: text, title: text, subtitle: text, description: text, tone: color,
       center: shape({ x: fraction, y: fraction }), traditionIds: list(id, { nonempty: true }),
     }), { nonempty: true }),
   }),
-  catalogue: shape({ authorOrder: list(id), preferredThemes: object, legacyVolumeIds: optional(list(text)) }),
+  catalogue: shape({ authorOrder: list(id) }),
 });
 
 function unique(values, path) {
@@ -146,9 +150,6 @@ const placeholderNames = new Set(["文本与阅读入口", "作品目录与版�
 
 function validatePeople(people) {
   const ownerByNode = new Map();
-  const worksById = new Map();
-  const themesById = new Map();
-  const chapterIds = new Set();
   for (const person of people) {
     const { id, works, themes, themeRelations } = person;
     for (const node of [person, ...themes, ...works, ...works.flatMap(work => work.sections)]) {
@@ -163,7 +164,6 @@ function validatePeople(people) {
     const themeIds = new Set(themes.map(theme => theme.id));
     const referencedWorks = new Set();
     for (const theme of themes) {
-      themesById.set(theme.id, theme);
       references(theme.workIds, workIds, theme.id + ".workIds");
       for (const workId of theme.workIds) referencedWorks.add(workId);
     }
@@ -175,13 +175,11 @@ function validatePeople(people) {
     }
     assert.equal(person.maturity, personMaturity(person), `${id}: person maturity`);
     for (const work of works) {
-      worksById.set(work.id, work);
       assert(referencedWorks.has(work.id), `${work.id}: no theme association`);
       unique(work.aliases, work.id + ".aliases");
       assert.equal(work.maturity, workMaturity(work), `${work.id}: work maturity`);
       checkReadingNote(work.readingNote, work.id);
       for (const section of work.sections) {
-        if (section.kind === "chapter") chapterIds.add(section.id);
         assert(!section.id.endsWith(":text") && !placeholderNames.has(section.name.trim()),
           `${section.id}: placeholder section`);
         checkReadingNote(section.readingNote, section.id);
@@ -189,7 +187,7 @@ function validatePeople(people) {
       }
     }
   }
-  return { ownerByNode, worksById, themesById, chapterIds };
+  return ownerByNode;
 }
 
 export function validateAtlas({ people, edges, traditions, layouts }) {
@@ -198,7 +196,7 @@ export function validateAtlas({ people, edges, traditions, layouts }) {
   list(tradition, { nonempty: true })(traditions, "traditions.json");
   layout(layouts, "layouts.json");
 
-  const { ownerByNode, worksById, themesById, chapterIds } = validatePeople(people);
+  const ownerByNode = validatePeople(people);
   const peopleIds = new Set(people.map(person => person.id));
   unique(edges.map(edge => edge.id), "edge ids");
   for (const edge of edges) {
@@ -234,20 +232,83 @@ export function validateAtlas({ people, edges, traditions, layouts }) {
   references(history.overviewTraditionIds, traditionIds, "history.overviewTraditionIds");
   references(history.compactTraditionIds, traditionIds, "history.compactTraditionIds");
   references(history.landmarkIds, peopleIds, "history.landmarkIds");
-  references(history.personOrder, peopleIds, "history.personOrder");
-  references(catalogue.authorOrder, peopleIds, "catalogue.authorOrder");
-  references(catalogue.legacyVolumeIds || [], chapterIds, "catalogue.legacyVolumeIds");
-  for (const [personId, lane] of Object.entries(history.fallbackLanes)) {
-    assert(peopleIds.has(personId), `history.fallbackLanes: unknown person ${personId}`);
-    fraction(lane, "history.fallbackLanes." + personId);
+  references(Object.keys(structure.landmarkAnchors), new Set(history.landmarkIds), "structure.landmarkAnchors");
+  for (const [id, point] of Object.entries(structure.landmarkAnchors)) {
+    shape({ x: fraction, y: fraction })(point, "structure.landmarkAnchors." + id);
   }
-  for (const [workId, themeId] of Object.entries(catalogue.preferredThemes)) {
-    assert(worksById.has(workId) && themesById.get(themeId)?.workIds.includes(workId),
-      `catalogue.preferredThemes: ${workId} has no association with ${themeId}`);
+  references(catalogue.authorOrder, peopleIds, "catalogue.authorOrder");
+}
+
+function checkSpacing(positions, radii, factor, label) {
+  const entries = [...positions];
+  let smallest = Infinity;
+  for (let i = 0; i < entries.length; i++) {
+    const [a, p] = entries[i];
+    assert(Number.isFinite(p.x) && Number.isFinite(p.y), `${label}: nonfinite position for ${a}`);
+    for (let j = i + 1; j < entries.length; j++) {
+      const [b, q] = entries[j];
+      const distance = Math.hypot(p.x - q.x, p.y - q.y);
+      const ratio = distance / (radii.get(a) + radii.get(b));
+      assert(ratio >= factor, `${label}: ${a} and ${b} have clearance ${ratio}, need ${factor}`);
+      smallest = Math.min(smallest, ratio);
+    }
+  }
+  return smallest;
+}
+
+function validateGeometry(data) {
+  const graph = createGraph(data);
+  const systems = createSystems(graph);
+  const radii = new Map();
+  for (const [id, { points, radius }] of systems) {
+    radii.set(id, radius);
+    const nodeRadii = new Map();
+    for (const [nodeId, point] of points) {
+      assert(Math.hypot(point.x, point.y) + point.radius <= radius, `${id}: incomplete envelope for ${nodeId}`);
+      nodeRadii.set(nodeId, point.radius);
+    }
+    checkSpacing(points, nodeRadii, 1, id);
+    const system = graph.systems.get(id);
+    for (const work of system.works) {
+      const sections = system.sectionsByWork.get(work.id);
+      assert.deepEqual(sections.map(section => section.id), work.record.sections.map(section => section.id));
+      assert(sections.every(section => section.depth === 2 && section.workId === work.id && points.has(section.id)));
+    }
+  }
+  for (const [mode, layout] of [["history", layoutHistory], ["structure", layoutStructure]]) {
+    const { overviewPositions, expandedPositions } = layout(graph, systems);
+    for (const positions of [overviewPositions, expandedPositions]) {
+      assert.deepEqual(new Set(positions.keys()), new Set(graph.systems.keys()), `${mode}: root coverage`);
+    }
+    const ratio = checkSpacing(expandedPositions, radii, SYSTEM_CLEARANCE, mode + " expanded");
+    console.log(`${mode}: all expanded system pairs pass, minimum clearance ${ratio.toFixed(5)}×.`);
+  }
+
+  for (const edge of graph.historyEdges) {
+    for (const level of [0, 1, 2]) {
+      const { from, to } = graph.resolveEdgeEndpoints(edge, level);
+      assert.equal(graph.nodes.get(from).personId, edge.fromPerson, edge.id);
+      assert.equal(graph.nodes.get(to).personId, edge.toPerson, edge.id);
+    }
+  }
+  for (const node of graph.nodes.values()) {
+    const toPerson = node.personId;
+    const edge = { fromPerson: node.personId, toPerson, fromNode: node.id };
+    const expected = [
+      node.personId,
+      node.workId ?? node.id,
+      node.kind === "theme" ? node.personId : node.id,
+    ];
+    expected.forEach((from, level) => {
+      assert.deepEqual(graph.resolveEdgeEndpoints(edge, level), { from, to: toPerson },
+        `${node.id}: relation endpoints at level ${level}`);
+    });
   }
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  validateAtlas(await readAtlas());
+  const data = await readAtlas();
+  validateAtlas(data);
+  validateGeometry(data);
   console.log("Atlas data passed schema and invariant validation.");
 }

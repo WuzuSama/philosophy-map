@@ -20,13 +20,15 @@ philosophy map/
 │   └── atlas-bundle.js         # scripts/build-data.mjs 生成的浏览器数据加载包
 ├── scripts/
 │   ├── build-data.mjs          # 从 data/ 编译生成 generated/atlas-bundle.js
-│   ├── validate.mjs            # Schema、引用闭环、重名、零占位节点、双布局完整性校验
-│   └── migrate-baseline.mjs    # 一次性迁移脚本（阶段 1 完成后即删除）
+│   └── validate.mjs            # 数据、图模型与双布局几何不变量校验
 ├── src/
+│   ├── main.js                 # 装配数据、引擎与浏览器界面
 │   ├── engine/                 # 【严密工程区】纯数据图模型、无碰撞多尺度布局、相机与交互状态机
 │   │   ├── graph-model.js      # 构建统一内存图（人物、主题、著作、章段、跨层连线索引）
 │   │   ├── layout-history.js   # 历史模式全景坐标 + 恒星系/卫星无碰撞排布
 │   │   ├── layout-structure.js # 结构模式人数加权星域 + 无碰撞多尺度排布
+│   │   ├── layout.js           # 共用轨道与圆形碰撞消解
+│   │   ├── scene.js            # 生成与 DOM 和样式解耦的渲染快照
 │   │   ├── camera.js           # 平滑相机、语义缩放层级、Safe-Area 侧栏避让
 │   │   └── state.js            # 统一应用状态（筛选、选中、悬浮窗栈、搜索索引）
 │   └── ui/                     # 【视觉与交互呈现区】
@@ -44,7 +46,7 @@ philosophy map/
 
 ## 2. 统一数据 Schema（彻底消除福柯特例与旧模型分裂）
 
-旧版存在两套模型并存（福柯用 `mapTopics`/`mapGuide`，其余 87 人用 `topics`/`relatedWorkIds`/5 元组 `readingNote`），并包含 274 个强行生成的 `:text` 占位章段和 164 个光杆空主题。新版统一为如下纯净模型：
+人物、核心问题、著作和章段使用同一套数据模型：
 
 ### 2.1 `data/people/<id>.json`（每位哲学家一份）
 
@@ -160,9 +162,9 @@ philosophy map/
 
 ### 2.3 `data/traditions.json` 与 `data/layouts.json`
 - `traditions.json`：结构化保存全部思想传统（`id`, `title`, `group`, `kind`, `description`, `source`, `aliases`, `members: [{ personId, role, primary }]`）。每人必须有且仅有一个 `primary: true` 传统。
-- `layouts.json`：保存历史模式各时代传统轨道顺序、结构模式九大问题领域与传统的唯一映射、地标人物列表。
+- `layouts.json`：保存历史模式各时代传统轨道顺序、结构模式九大问题领域与传统的唯一映射、地标人物列表与结构星图中的地标方位。
 
-双布局通过传统 ID 引用同一份传统目录。阶段 1 的 `layouts.catalogue` 保留旧目录的作者顺序、部分多主题著作在兼容视图里的单一轨道，以及原先按分卷展开的部分细读记录。完整多对多关联和章段类别分别由 `theme.workIds` 与 `section.kind` 定义。
+双布局通过传统 ID 引用同一份传统目录。`layouts.catalogue.authorOrder` 提供索引的作者顺序。完整多对多关联和章段类别分别由 `theme.workIds` 与 `section.kind` 定义。
 
 ---
 

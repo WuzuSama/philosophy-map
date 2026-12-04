@@ -116,35 +116,8 @@
 .chart-stars { z-index: 3; }
 .chart-beyond, .chart-time { z-index: 4; }
 
-.chart-art .domain-region .region-cloud { opacity: .62; }
-.chart-art .domain-region .region-rim {
-  opacity: .48;
-  stroke-width: 1.15px;
-  stroke-dasharray: 2 8;
-}
-.chart-art .domain-region.is-active .region-cloud { opacity: .90; }
-.chart-art .domain-region.is-active .region-rim {
-  opacity: .86;
-  stroke-width: 1.5px;
-  stroke-dasharray: 2 5;
-}
-.chart-art .school-cluster .region-cloud { opacity: .30; }
-.chart-art .school-cluster .region-rim {
-  opacity: .30;
-  stroke-width: .9px;
-  stroke-dasharray: 1 5;
-}
-.chart-art .school-cluster.is-active .region-rim { opacity: .82; stroke-width: 1.35px; }
-
 .star-dot {
   box-shadow: 0 0 0 2px color-mix(in srgb, var(--tone) 19%, transparent), 0 0 11px color-mix(in srgb, var(--tone) 58%, transparent);
-}
-.star-author .star-dot {
-  --symbol-size: 10px;
-  border-radius: 2px;
-  rotate: 45deg;
-  outline: 1px solid color-mix(in srgb, currentColor 60%, transparent);
-  outline-offset: 3px;
 }
 .star-landmark .star-dot { --symbol-size: 12px; }
 .star-name {
@@ -175,9 +148,7 @@
   border-color: color-mix(in srgb, var(--tone) 75%, white);
   background: rgba(23, 34, 39, .96);
 }
-#atlas[data-mode="structure"] .star-date { display: none; }
 #atlas[data-mode="structure"] .star-name { font-size: 13px; }
-#atlas[data-mode="structure"] .domain-region .region-rim { stroke-dasharray: 3 7; }
 
 .map-footer {
   padding-top: 9px;
@@ -269,23 +240,16 @@
   .view-switch button { min-height: 25px; padding-inline: 9px; font-size: 11px; }
   .map-count { font-size: 10px; }
   .zone-label { font-size: 10px; padding: 3px 5px; }
-  .sheet, .sheet[data-kind], .sheet[data-side] {
+  .sheet, .sheet[data-kind] {
     border-radius: 9px;
     border-color: rgba(195, 169, 123, .42);
   }
 }
 
 
-/* One continuous structural atlas: the camera changes scale, never the page. */
 .structure-nav { flex-wrap:wrap; gap:4px; max-width:min(1180px,calc(100vw - 2 * var(--gutter))); }
 .structure-nav .era-chip { min-height:29px; padding:4px 8px; font-size:12px; }
 .structure-nav .era-chip::before { width:6px; height:6px; }
-#atlas[data-mode="structure"] .chart-art .domain-region .region-rim,
-#atlas[data-mode="structure"] .chart-art .school-cluster .region-rim {
-  opacity:0 !important; stroke:transparent !important;
-}
-#atlas[data-mode="structure"] .chart-art .domain-region .region-cloud { opacity:.48; }
-#atlas[data-mode="structure"] .chart-art .school-cluster .region-cloud { opacity:.24; }
 #atlas[data-mode="structure"] .zone-label {
   min-height:0; padding:3px 0; border:0; border-radius:0;
   background:transparent; box-shadow:none; backdrop-filter:none;
@@ -295,19 +259,8 @@
 #atlas[data-mode="structure"] .zone-label[aria-pressed="true"] {
   border:0; background:transparent; text-decoration:underline;
 }
-.legend-domain-dot,.legend-school-dot {
-  display:inline-block; width:8px; height:8px; border-radius:50%;
-  background:#cbb47e; box-shadow:0 0 9px #cbb47e77;
-}
-.legend-school-dot { width:6px; height:6px; background:#9cb9c2; }
-#atlas[data-mode="structure"] .star-author .star-dot {
-  --symbol-size:10px; outline:1px solid color-mix(in srgb,var(--tone) 70%,transparent);
-  outline-offset:3px;
-}
 #atlas[data-mode="structure"] .star-node { transition: opacity .2s ease, filter .2s ease; }
 #atlas[data-mode="structure"] .map-footer { border-top:0; }
 @media (min-width:761px) {
   #atlas[data-mode="structure"] .structure-nav { max-width:calc(100vw - 2 * var(--gutter)); }
 }
-
-#atlas[data-mode="structure"] .legend-note { color:#819398; font-size:10px; letter-spacing:.01em; }

@@ -1,0 +1,193 @@
+import { mixPoint } from "./layout.js";
+
+export const SYSTEM_ZOOM = 5.4;
+export const SECTION_ZOOM = 18;
+export const SYSTEM_FOCUS = 6;
+export const SECTION_FOCUS = 22;
+const MIN_ZOOM = 1;
+const MAX_ZOOM = 30;
+const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
+
+export function semanticLevel(zoom) {
+  if (zoom >= SECTION_ZOOM) return 2;
+  return zoom >= SYSTEM_ZOOM ? 1 : 0;
+}
+
+const smooth = t => t * t * (3 - 2 * t);
+
+export function expandMix(zoom) {
+  return smooth(clamp((zoom - 2.5) / (SYSTEM_ZOOM - 2.5), 0, 1));
+}
+
+export const centerOf = box => ({ x: (box.left + box.right) / 2, y: (box.top + box.bottom) / 2 });
+
+export function safeArea(frame, obstruction) {
+  if (!obstruction) return frame;
+  const overlap = {
+    left: Math.max(frame.left, obstruction.left - 12),
+    top: Math.max(frame.top, obstruction.top - 12),
+    right: Math.min(frame.right, obstruction.right + 12),
+    bottom: Math.min(frame.bottom, obstruction.bottom + 12),
+  };
+  if (overlap.right <= overlap.left || overlap.bottom <= overlap.top) return frame;
+  const candidates = [
+    { ...frame, right: overlap.left }, { ...frame, left: overlap.right },
+    { ...frame, bottom: overlap.top }, { ...frame, top: overlap.bottom },
+  ];
+  return candidates.sort((a, b) =>
+    (b.right - b.left) * (b.bottom - b.top) - (a.right - a.left) * (a.bottom - a.top))[0];
+}
+
+export function createCamera(invalidate, { reducedMotion = () => false } = {}) {
+  let size = { width: 1, height: 1 };
+  let area = { left: 0, top: 0, right: 1, bottom: 1 };
+  let frame = area;
+  let pose = { x: 0, y: 0, zoom: 1, unit: 1 };
+  let flight = null;
+
+  const project = (point, view = pose) => ({
+    x: (point.x - view.x) * view.zoom * view.unit + size.width / 2,
+    y: (point.y - view.y) * view.zoom * view.unit + size.height / 2,
+  });
+  const unproject = (point, view = pose) => ({
+    x: view.x + (point.x - size.width / 2) / (view.zoom * view.unit),
+    y: view.y + (point.y - size.height / 2) / (view.zoom * view.unit),
+  });
+
+  function centered(world, zoom, unit, screen = centerOf(area)) {
+    const offset = unproject(screen, { x: 0, y: 0, zoom, unit });
+    return { x: world.x - offset.x, y: world.y - offset.y, zoom, unit };
+  }
+
+  function fly(next, duration = 360) {
+    if (!duration || reducedMotion()) {
+      flight = null;
+      pose = next;
+    } else {
+      flight = { from: pose, to: next, start: performance.now(), duration };
+    }
+    invalidate();
+  }
+
+  function tick(now) {
+    if (!flight) return false;
+    const t = clamp((now - flight.start) / flight.duration, 0, 1);
+    const fraction = smooth(t);
+    const { from, to } = flight;
+    const between = key => from[key] * (to[key] / from[key]) ** fraction;
+    pose = { ...mixPoint(from, to, fraction), zoom: between("zoom"), unit: between("unit") };
+    if (t === 1) flight = null;
+    return Boolean(flight);
+  }
+
+  function measure(dimensions, nextFrame, obstruction) {
+    size = dimensions;
+    frame = nextFrame;
+    area = safeArea(frame, obstruction);
+  }
+
+  function fitUnit(bounds, box = frame) {
+    return Math.min(
+      Math.max(1, box.right - box.left - 36) / Math.max(1, bounds.right - bounds.left),
+      Math.max(1, box.bottom - box.top - 36) / Math.max(1, bounds.bottom - bounds.top),
+    );
+  }
+
+  function locate(positionAtZoom, zoom, unit = pose.unit, duration) {
+    const target = clamp(zoom, MIN_ZOOM, MAX_ZOOM);
+    fly(centered(positionAtZoom(target), target, unit), duration);
+  }
+
+  function zoomBy(multiplier, screen, shiftAnchor) {
+    const zoom = clamp(pose.zoom * multiplier, MIN_ZOOM, MAX_ZOOM);
+    const world = unproject(screen);
+    const shift = shiftAnchor(world, pose.zoom, zoom);
+    fly(centered({ x: world.x + shift.x, y: world.y + shift.y }, zoom, pose.unit, screen), 0);
+  }
+
+  function pan(dx, dy) {
+    const scale = pose.zoom * pose.unit;
+    fly({ ...pose, x: pose.x - dx / scale, y: pose.y - dy / scale }, 0);
+  }
+
+  return {
+    measure, fitUnit, project, unproject, locate, zoomBy, pan, tick,
+    get pose() { return pose; },
+    get size() { return size; },
+    get area() { return area; },
+  };
+}
+
+export function bindCameraInput(viewport, { zoom, pan, home }) {
+  const contacts = new Map();
+  let suppressClick = false;
+  let previous;
+
+  function gesture() {
+    const [a, b] = contacts.values();
+    return b ? {
+      x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, gap: Math.hypot(a.x - b.x, a.y - b.y),
+    } : a;
+  }
+
+  function local(event) {
+    const box = viewport.getBoundingClientRect();
+    return { x: event.clientX - box.left, y: event.clientY - box.top };
+  }
+
+  viewport.addEventListener("wheel", event => {
+    event.preventDefault();
+    const step = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? viewport.clientHeight : 1;
+    zoom(Math.exp(clamp(-event.deltaY * step * .0018, -.5, .5)), local(event));
+  }, { passive: false });
+
+  viewport.addEventListener("pointerdown", event => {
+    if (event.button !== 0) return;
+    if (!contacts.size) suppressClick = false;
+    contacts.set(event.pointerId, local(event));
+    if (contacts.size > 1) suppressClick = true;
+    previous = gesture();
+  });
+
+  viewport.addEventListener("pointermove", event => {
+    const contact = contacts.get(event.pointerId);
+    if (!contact) return;
+    contacts.set(event.pointerId, local(event));
+    const next = gesture();
+    const dx = next.x - previous.x;
+    const dy = next.y - previous.y;
+    if (!suppressClick && Math.hypot(dx, dy) < 5) return;
+    suppressClick = true;
+    if (!viewport.hasPointerCapture(event.pointerId)) viewport.setPointerCapture(event.pointerId);
+    pan(dx, dy);
+    if (next.gap && previous.gap) zoom(next.gap / previous.gap, next);
+    previous = next;
+  });
+
+  function release(event) {
+    contacts.delete(event.pointerId);
+    previous = gesture();
+  }
+
+  viewport.addEventListener("pointerup", release);
+  viewport.addEventListener("pointercancel", release);
+  viewport.addEventListener("lostpointercapture", release);
+  viewport.addEventListener("pointerleave", event => {
+    if (!viewport.hasPointerCapture(event.pointerId)) release(event);
+  });
+  viewport.addEventListener("click", event => {
+    if (!suppressClick || event.detail === 0 && !event.pointerType) return;
+    suppressClick = false;
+    event.stopImmediatePropagation();
+  }, true);
+
+  viewport.addEventListener("keydown", event => {
+    const arrows = { ArrowLeft: [65, 0], ArrowRight: [-65, 0], ArrowUp: [0, 65], ArrowDown: [0, -65] };
+    if (Object.hasOwn(arrows, event.key)) pan(...arrows[event.key]);
+    else if (event.key === "+" || event.key === "=") zoom(1.45);
+    else if (event.key === "-") zoom(1 / 1.45);
+    else if (event.key === "Home") home();
+    else return;
+    event.preventDefault();
+  });
+}

@@ -7,16 +7,11 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <meta name="description" content="在哲学地图中切换历史脉络与哲学结构，探索人物、思想传统、主题、作品与章段。">
   <title>西方思想史 · 哲学地图</title>
-  <link rel="stylesheet" href="styles.css?v=4">
-  <link rel="stylesheet" href="history-atlas.css?v=6">
-  <link rel="stylesheet" href="aquinas.css?v=5">
-  <link rel="stylesheet" href="visual-refresh.css?v=7">
-  <script defer src="generated/atlas-bundle.js?v=1"></script>
-  <script defer src="atlas-layout.js?v=2"></script>
-  <script defer src="structure-layout.js?v=6"></script>
-  <script defer src="history-atlas.js?v=26"></script>
-  <script defer src="work-map.js?v=4"></script>
-  <script defer src="app.js?v=26"></script>
+  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="history-atlas.css?v=7">
+  <link rel="stylesheet" href="visual-refresh.css?v=8">
+  <script src="generated/atlas-bundle.js?v=2"></script>
+  <script type="module" src="src/main.js"></script>
 </head>
 <body>
   <main class="atlas" id="atlas" data-level="0">
@@ -32,7 +27,7 @@
       </div>
       <div class="top-actions">
         <button id="open-search" type="button" class="control search-trigger" aria-controls="reading-panel" aria-expanded="false">
-          <span class="glass" aria-hidden="true"></span><span class="search-word">搜索<span class="search-wide">人物、主题或作品</span></span><kbd>/</kbd>
+          <span class="glass" aria-hidden="true"></span><span class="search-word">搜索<span class="search-wide">人物、问题或著作</span></span><kbd>/</kbd>
         </button>
         <button id="index-tab" type="button" class="control" aria-controls="reading-panel" aria-expanded="false">图谱索引</button>
       </div>
@@ -48,32 +43,12 @@
             <button id="mode-structure" type="button" aria-pressed="false">结构</button>
           </div>
           <button id="open-traditions" type="button" class="control tradition-trigger" aria-controls="reading-panel" aria-expanded="false"><span class="cluster-icon" aria-hidden="true"></span>思想传统</button>
+          <button id="domain-filter" class="filter-chip" type="button" hidden></button>
           <button id="clear-school" class="filter-chip" type="button" hidden></button>
           <p id="map-count" class="map-count" aria-live="polite"></p>
         </div>
       </section>
-      <section id="reading-nav" class="reader-nav" aria-label="星图层级" hidden>
-        <div class="layer-header">
-          <nav id="layer-path" class="layer-path" aria-label="当前位置"></nav>
-          <button id="back-to-layer" class="control" type="button" hidden>上一视角</button>
-        </div>
-        <div class="layer-meta">
-          <p id="level-indicator" class="visually-hidden" aria-live="polite"></p>
-          <ol id="level-guide" class="level-guide" aria-label="节点层级图例" hidden></ol>
-        </div>
-      </section>
-      <section id="comparison-tools" class="comparison-tools" aria-label="当前对读" hidden>
-        <button id="comparison-open" class="comparison-title" type="button" aria-controls="reading-panel" aria-expanded="false"></button>
-        <div class="comparison-route">
-          <button id="comparison-from" class="comparison-end" type="button"></button>
-          <span class="comparison-wire" aria-hidden="true"></span>
-          <button id="comparison-to" class="comparison-end" type="button"></button>
-        </div>
-        <div class="comparison-actions">
-          <button id="comparison-fit" type="button">两端同屏</button>
-          <button id="comparison-clear" type="button" aria-label="取消固定对读">×</button>
-        </div>
-      </section>
+      <p id="level-indicator" class="visually-hidden" aria-live="polite"></p>
     </div>
 
     <div id="map-empty" class="map-empty" role="status" hidden>
