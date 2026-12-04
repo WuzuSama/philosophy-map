@@ -1,0 +1,124 @@
+{
+  "id": "popper",
+  "name": "卡尔·波普尔",
+  "shortName": "卡尔·波普尔",
+  "latin": "Karl Popper",
+  "aliases": [
+    "波普",
+    "波柏"
+  ],
+  "born": 1902,
+  "died": 1994,
+  "dates": "1902–1994",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/popper/",
+  "color": "#b4c594",
+  "featuredWorkTitles": [
+    "猜想与反驳",
+    "科学发现的逻辑"
+  ],
+  "themes": [
+    {
+      "id": "popper:boundary",
+      "title": "科学理论的经验风险",
+      "guide": "",
+      "workIds": [
+        "popper:work:conjectures"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "popper:testing",
+      "title": "反例与检验决定",
+      "guide": "",
+      "workIds": [
+        "popper:work:logic"
+      ],
+      "color": "#90c6bd"
+    },
+    {
+      "id": "popper:open-society",
+      "title": "开放社会与权力的可纠错性",
+      "guide": "",
+      "workIds": [
+        "popper:work:open-society"
+      ]
+    },
+    {
+      "id": "popper:historical-prediction",
+      "title": "历史规律、预测与知识增长",
+      "guide": "",
+      "workIds": [
+        "popper:work:poverty-historicism"
+      ]
+    },
+    {
+      "id": "popper:objective-knowledge",
+      "title": "客观知识、问题与三个世界",
+      "guide": "",
+      "workIds": [
+        "popper:work:three-worlds"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "popper:work:conjectures",
+      "title": "猜想与反驳",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第一章回顾划界难题及与爱因斯坦预测相联系的例子。",
+      "source": "https://www.inf.fu-berlin.de/lehre/WS05/19616-K/materials/PopperScience.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "popper:work:logic",
+      "title": "科学发现的逻辑",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第一编讨论划界和方法决定，§§19–22 区分理论的可证伪性与实践中的证伪。",
+      "catalog": "https://plato.stanford.edu/entries/popper/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "popper:work:open-society",
+      "title": "开放社会及其敌人",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/popper/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "popper:work:poverty-historicism",
+      "title": "历史决定论的贫困",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/popper/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "popper:work:three-worlds",
+      "title": "三个世界",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://tannerlectures.org/documents/three-worlds/",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

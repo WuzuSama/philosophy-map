@@ -1,0 +1,104 @@
+{
+  "id": "lenin",
+  "name": "列宁",
+  "shortName": "列宁",
+  "latin": "Vladimir Ilyich Lenin",
+  "aliases": [
+    "乌里扬诺夫",
+    "Vladimir Ulyanov"
+  ],
+  "born": 1870,
+  "died": 1924,
+  "dates": "1870–1924",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/archives/spr2024/entries/world-government/",
+  "additionalSources": [
+    {
+      "label": "SEP · 世界政府（马克思主义与国家消亡）",
+      "url": "https://plato.stanford.edu/archives/spr2024/entries/world-government/"
+    }
+  ],
+  "corpus": {
+    "note": "聚焦1917年的国家学说及1920年对各国条件的比较。认识论、帝国主义分析和不同时期的政党论述仍须分别研读。",
+    "references": [
+      {
+        "label": "SEP · 世界政府与马克思主义传统",
+        "url": "https://plato.stanford.edu/archives/spr2024/entries/world-government/"
+      }
+    ]
+  },
+  "color": "#deb09c",
+  "featuredWorkTitles": [
+    "国家与革命",
+    "共产主义运动中的“左派”幼稚病"
+  ],
+  "themes": [
+    {
+      "id": "lenin:class-state",
+      "title": "国家与阶级冲突",
+      "guide": "",
+      "workIds": [
+        "lenin:work:state"
+      ]
+    },
+    {
+      "id": "lenin:public-force",
+      "title": "专门武装与国家机关",
+      "guide": "",
+      "workIds": [
+        "lenin:work:state"
+      ]
+    },
+    {
+      "id": "lenin:commune",
+      "title": "公社与可撤换的代表",
+      "guide": "",
+      "workIds": [
+        "lenin:work:state"
+      ]
+    },
+    {
+      "id": "lenin:distribution",
+      "title": "平等尺度与分配的阶段",
+      "guide": "",
+      "workIds": [
+        "lenin:work:state"
+      ]
+    },
+    {
+      "id": "lenin:political-strategy",
+      "title": "国际运动与各国的具体条件",
+      "guide": "",
+      "workIds": [
+        "lenin:work:left-wing"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "lenin:work:state",
+      "title": "国家与革命",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "lenin:work:left-wing",
+      "title": "共产主义运动中的“左派”幼稚病",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/archive/lenin/works/1920/lwc/ch10.htm",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

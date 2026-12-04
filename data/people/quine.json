@@ -1,0 +1,112 @@
+{
+  "id": "quine",
+  "name": "威拉德·蒯因",
+  "shortName": "威拉德·蒯因",
+  "latin": "Willard Van Orman Quine",
+  "aliases": [
+    "奎因",
+    "蒯因"
+  ],
+  "born": 1908,
+  "died": 2000,
+  "dates": "1908–2000",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/quine/",
+  "color": "#b4c594",
+  "featuredWorkTitles": [
+    "经验主义的两个教条"
+  ],
+  "themes": [
+    {
+      "id": "quine:analytic",
+      "title": "分析性与同义性",
+      "guide": "",
+      "workIds": [
+        "quine:work:dogmas"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "quine:holism",
+      "title": "经验检验的范围",
+      "guide": "",
+      "workIds": [
+        "quine:work:dogmas"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "quine:ontology-and-quantifiers",
+      "title": "本体承诺与量词",
+      "guide": "",
+      "workIds": [
+        "quine:work:on-what-there-is"
+      ]
+    },
+    {
+      "id": "quine:translation-indeterminacy",
+      "title": "彻底翻译与指称的不确定性",
+      "guide": "",
+      "workIds": [
+        "quine:work:word-and-object"
+      ]
+    },
+    {
+      "id": "quine:naturalized-epistemology",
+      "title": "自然化认识论与经验研究",
+      "guide": "",
+      "workIds": [
+        "quine:work:epistemology-naturalized"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "quine:work:dogmas",
+      "title": "经验主义的两个教条",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "论文前半检验分析性的多种说明，后半讨论还原论与经验检验的单位。",
+      "source": "https://ditext.com/quine/quine.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "quine:work:on-what-there-is",
+      "title": "论何物存在",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.terbis.se/en/recommendations/on-what-there-is",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "quine:work:word-and-object",
+      "title": "语词和对象",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://mitpress.mit.edu/9780262518314/word-and-object/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "quine:work:epistemology-naturalized",
+      "title": "自然化的认识论",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://joelvelasco.net/teaching/4330/quine69-epistemologynaturalized.pdf",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

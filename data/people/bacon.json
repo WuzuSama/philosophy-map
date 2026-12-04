@@ -1,0 +1,95 @@
+{
+  "id": "bacon",
+  "name": "培根",
+  "shortName": "培根",
+  "latin": "Francis Bacon",
+  "aliases": [],
+  "born": 1561,
+  "died": 1626,
+  "dates": "1561–1626",
+  "era": "modern",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/francis-bacon/",
+  "color": "#a8b8e8",
+  "keywords": [
+    "归纳",
+    "实验"
+  ],
+  "featuredWorkTitles": [
+    "新工具",
+    "学术的进展"
+  ],
+  "themes": [
+    {
+      "id": "bacon:idols-topic",
+      "title": "妨碍自然研究的假象",
+      "guide": "",
+      "workIds": [
+        "bacon:work:organum"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "bacon:induction",
+      "title": "用实例排除解释",
+      "guide": "",
+      "workIds": [
+        "bacon:work:organum"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "bacon:kinds-of-learning",
+      "title": "记忆、想象与学问分类",
+      "guide": "",
+      "workIds": [
+        "bacon:work:catalogue-2"
+      ]
+    },
+    {
+      "id": "bacon:institutions-for-science",
+      "title": "协作、实验与学术制度",
+      "guide": "",
+      "workIds": [
+        "bacon:work:new-atlantis"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "bacon:work:organum",
+      "title": "新工具",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第一卷以格言批评匆忙概括，第二卷用热的研究展示表格、排除和初步判断。",
+      "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1432/Bacon_0415_EBk_v6.0.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "bacon:work:catalogue-2",
+      "title": "学术的进展",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.gutenberg.org/files/5500/5500-h/5500-h.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "bacon:work:new-atlantis",
+      "title": "新大西岛",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://en.wikisource.org/wiki/The_Harvard_Classics_Vol._3/The_New_Atlantis",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

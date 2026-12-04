@@ -1,0 +1,102 @@
+{
+  "id": "derrida",
+  "name": "雅克·德里达",
+  "shortName": "德里达",
+  "latin": "Jacques Derrida",
+  "aliases": [
+    "德希达",
+    "德里德"
+  ],
+  "born": 1930,
+  "died": 2004,
+  "dates": "1930–2004",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/derrida/",
+  "corpus": {
+    "note": "由早期结构与书写问题延伸到后来对法律和正义的思考；礼物、友爱与政治遗产等问题可沿专题书目续读。",
+    "references": [
+      {
+        "label": "SEP · 德里达的基本论证与后期问题",
+        "url": "https://plato.stanford.edu/entries/derrida/"
+      }
+    ]
+  },
+  "color": "#b0afdc",
+  "featuredWorkTitles": [
+    "书写与差异",
+    "哲学的边缘",
+    "法律的力量"
+  ],
+  "themes": [
+    {
+      "id": "derrida:center",
+      "title": "结构的中心与游戏",
+      "guide": "",
+      "workIds": [
+        "derrida:work:writing"
+      ]
+    },
+    {
+      "id": "derrida:bricolage",
+      "title": "自然与文化、修补术与批判语言",
+      "guide": "",
+      "workIds": [
+        "derrida:work:writing"
+      ]
+    },
+    {
+      "id": "derrida:differance",
+      "title": "延异与书写",
+      "guide": "",
+      "workIds": [
+        "derrida:work:margins"
+      ]
+    },
+    {
+      "id": "derrida:justice",
+      "title": "法律、规则与正义",
+      "guide": "",
+      "workIds": [
+        "derrida:work:law"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "derrida:work:writing",
+      "title": "书写与差异",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://lacanianworksexchange.net/wp-content/uploads/2023/05/19661019DerridaStruc.PDF.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "derrida:work:margins",
+      "title": "哲学的边缘",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://web.stanford.edu/class/history34q/readings/Derrida/Differance.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "derrida:work:law",
+      "title": "法律的力量",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://iberian-connections.yale.edu/wp-content/uploads/2022/01/derrida-force-of-law.pdf",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

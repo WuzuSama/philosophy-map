@@ -1,0 +1,174 @@
+{
+  "id": "schopenhauer",
+  "name": "叔本华",
+  "shortName": "叔本华",
+  "latin": "Arthur Schopenhauer",
+  "aliases": [],
+  "born": 1788,
+  "died": 1860,
+  "dates": "1788–1860",
+  "era": "nineteenth",
+  "maturity": "guided",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/schopenhauer/",
+  "color": "#a9c5df",
+  "keywords": [
+    "意志",
+    "表象",
+    "痛苦"
+  ],
+  "featuredWorkTitles": [
+    "作为意志和表象的世界"
+  ],
+  "themes": [
+    {
+      "id": "schopenhauer:body-representation",
+      "title": "表象、身体与意志",
+      "guide": "",
+      "workIds": [
+        "schopenhauer:work:will-representation"
+      ]
+    },
+    {
+      "id": "schopenhauer:suffering-aesthetics",
+      "title": "欲求、审美与同情",
+      "guide": "",
+      "workIds": [
+        "schopenhauer:work:basis-morality",
+        "schopenhauer:work:will-representation"
+      ],
+      "color": "#bfb0dc"
+    },
+    {
+      "id": "schopenhauer:kinds-of-ground",
+      "title": "充足理由律及其四种用法",
+      "guide": "",
+      "workIds": [
+        "schopenhauer:work:fourfold-root"
+      ]
+    },
+    {
+      "id": "schopenhauer:music-and-will",
+      "title": "音乐、表象与意志",
+      "guide": "",
+      "workIds": [
+        "schopenhauer:work:will-representation"
+      ]
+    },
+    {
+      "id": "schopenhauer:renunciation-and-freedom",
+      "title": "否定意志、禁欲与解脱",
+      "guide": "",
+      "workIds": [
+        "schopenhauer:work:will-representation"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "schopenhauer:work:will-representation",
+      "title": "作为意志和表象的世界",
+      "aliases": [
+        "The World as Will and Representation",
+        "The World as Will and Idea"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "四卷的论证交替从表象、意志、审美观看和生活伦理考察世界。",
+      "source": "https://en.wikisource.org/wiki/The_World_as_Will_and_Idea/Volume_1",
+      "readingNote": {
+        "title": "作为意志和表象的世界",
+        "summary": "四卷的论证交替从表象、意志、审美观看和生活伦理考察世界。",
+        "location": "§§1、18–22、34–38、56–58、68",
+        "closeReading": "把认识对象、主动运动和欲求的经验先分开，后考察哪一层的论证在审美和伦理中被调用。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "schopenhauer:work:will-representation:volume:1",
+          "kind": "chapter",
+          "name": "表象与意志",
+          "title": "《作为意志和表象的世界》表象与意志",
+          "location": "",
+          "text": "",
+          "reference": "https://en.wikisource.org/wiki/The_World_as_Will_and_Idea/Volume_1",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "表象与意志",
+            "summary": "从主体与对象开始，借身体给出通向意愿和行动的双重路径。",
+            "location": "第一、二卷 §§1–29",
+            "closeReading": "比较第1节的主客结构与第18节的身体例子，再看把个体经验推广到自然需要什么理由。",
+            "sources": []
+          }
+        },
+        {
+          "id": "schopenhauer:work:will-representation:volume:2",
+          "kind": "chapter",
+          "name": "审美暂歇与欲求",
+          "title": "《作为意志和表象的世界》审美暂歇与欲求",
+          "location": "",
+          "text": "",
+          "reference": "https://en.wikisource.org/wiki/The_World_as_Will_and_Idea/Volume_1",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "审美暂歇与欲求",
+            "summary": "从作品与审美观看推进到苦难、同情与拒绝不断追逐。",
+            "location": "第三、四卷 §§30–71",
+            "closeReading": "读第38节的审美暂歇及第57节的欲求循环，再比较第68节的禁欲如何在持续性上不同。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "schopenhauer:work:basis-morality",
+      "title": "论道德的基础",
+      "aliases": [
+        "On the Basis of Morality",
+        "道德的基础"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "批判康德道德根据的处理，再用同情解释不受自利驱动的行为。",
+      "source": "https://www.gutenberg.org/cache/epub/44929/pg44929-images.html",
+      "readingNote": {
+        "title": "论道德的基础",
+        "summary": "批判康德道德根据的处理，再用同情解释不受自利驱动的行为。",
+        "location": "第三部 §§15–18",
+        "closeReading": "把不伤害别人和积极伸出援手分开辨认。叔本华为两种行动找共同的根源，仍然赋予它们不同的要求。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "schopenhauer:work:basis-morality:volume:1",
+          "kind": "chapter",
+          "name": "伦理根据与同情的检验",
+          "title": "《论道德的基础》伦理根据与同情的检验",
+          "location": "",
+          "text": "",
+          "reference": "https://www.gutenberg.org/cache/epub/44929/pg44929-images.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "伦理根据与同情的检验",
+            "summary": "从对形式原则的质疑走向对行为动机的查验。",
+            "location": "第二部、第三部 §§13–18",
+            "closeReading": "比较同样提供帮助的两人，先辨别动机如何不同，再看何种现象能支持对其动机的判断。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "schopenhauer:work:fourfold-root",
+      "title": "充足理由律的四重根",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.gutenberg.org/cache/epub/50966/pg50966-images.html",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

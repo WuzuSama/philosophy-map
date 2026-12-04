@@ -1,0 +1,94 @@
+{
+  "id": "zeno-elea",
+  "name": "埃利亚的芝诺",
+  "shortName": "埃利亚的芝诺",
+  "latin": "Zeno of Elea",
+  "aliases": [
+    "爱利亚的芝诺",
+    "芝诺悖论"
+  ],
+  "born": -490,
+  "died": -430,
+  "dates": "约前490–约前430",
+  "era": "ancient",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/zeno-elea/",
+  "color": "#a8b8e8",
+  "featuredWorkTitles": [
+    "亚里士多德《物理学》的证词",
+    "柏拉图《巴门尼德篇》的见证"
+  ],
+  "themes": [
+    {
+      "id": "zeno-elea:motion",
+      "title": "运动与无限分割",
+      "guide": "",
+      "workIds": [
+        "zeno-elea:work:physics"
+      ],
+      "color": "#d9a8bc"
+    },
+    {
+      "id": "zeno-elea:plurality",
+      "title": "反证与多",
+      "guide": "",
+      "workIds": [
+        "zeno-elea:work:plato",
+        "zeno-elea:work:simplicius-zeno"
+      ],
+      "color": "#b4c594"
+    },
+    {
+      "id": "zeno-elea:instants-and-motion",
+      "title": "瞬间、静止与相对运动",
+      "guide": "",
+      "workIds": [
+        "zeno-elea:work:physics"
+      ]
+    },
+    {
+      "id": "zeno-elea:magnitude-division",
+      "title": "大小、部分与可分性",
+      "guide": "",
+      "workIds": [
+        "zeno-elea:work:simplicius-zeno"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "zeno-elea:work:physics",
+      "title": "亚里士多德《物理学》的证词",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第六卷第九章记录多个运动悖论，也包含亚里士多德自己的解答。",
+      "source": "https://classics.mit.edu/Aristotle/physics.6.vi.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "zeno-elea:work:plato",
+      "title": "柏拉图《巴门尼德篇》的见证",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "对话开场重构芝诺著作的辩护目的，属于柏拉图的文学与哲学见证。",
+      "source": "https://classics.mit.edu/Plato/parmenides.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "zeno-elea:work:simplicius-zeno",
+      "title": "辛普利基乌斯《物理学注》所引残篇",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

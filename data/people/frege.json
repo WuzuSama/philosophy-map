@@ -1,0 +1,124 @@
+{
+  "id": "frege",
+  "name": "弗雷格",
+  "shortName": "弗雷格",
+  "latin": "Gottlob Frege",
+  "aliases": [],
+  "born": 1848,
+  "died": 1925,
+  "dates": "1848–1925",
+  "era": "nineteenth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/frege/",
+  "color": "#b4c594",
+  "keywords": [
+    "意义与指称",
+    "逻辑主义"
+  ],
+  "featuredWorkTitles": [
+    "算术基础"
+  ],
+  "themes": [
+    {
+      "id": "frege:sense",
+      "title": "涵义与指称",
+      "guide": "",
+      "workIds": [
+        "frege:work:sense"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "frege:number",
+      "title": "数、概念与同一性",
+      "guide": "",
+      "workIds": [
+        "frege:work:foundations"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "frege:quantification-and-proof",
+      "title": "量化、推理与形式语言",
+      "guide": "",
+      "workIds": [
+        "frege:work:begriffsschrift"
+      ]
+    },
+    {
+      "id": "frege:function-concept-object",
+      "title": "函数、概念与对象",
+      "guide": "",
+      "workIds": [
+        "frege:work:function-concept"
+      ]
+    },
+    {
+      "id": "frege:thought-and-objectivity",
+      "title": "思想、真理与可共享性",
+      "guide": "",
+      "workIds": [
+        "frege:work:the-thought"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "frege:work:sense",
+      "title": "论涵义与指称",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "论文从同一性陈述的认识价值起步，继而区分表达式的涵义与指称。",
+      "source": "https://home.sandiego.edu/~baber/metaphysics/readings/Frege.SenseAndReference.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "frege:work:foundations",
+      "title": "算术基础",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "从数陈述的语境进入等数关系，再面对给数对象确定同一性条件的困难。",
+      "catalog": "https://plato.stanford.edu/entries/frege/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "frege:work:begriffsschrift",
+      "title": "概念文字",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://people.math.ethz.ch/~halorenz/4students/Literatur/FregeBegriffsschrift.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "frege:work:function-concept",
+      "title": "函数与概念",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://fitelson.org/proseminar/frege_fac.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "frege:work:the-thought",
+      "title": "思想",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.fitelson.org/125/Frege_thought.pdf",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

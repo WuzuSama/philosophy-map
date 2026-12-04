@@ -1,0 +1,81 @@
+{
+  "id": "scotus",
+  "name": "邓斯·司各脱",
+  "shortName": "邓斯·司各脱",
+  "latin": "John Duns Scotus",
+  "aliases": [
+    "邓斯·斯各脱",
+    "司各特"
+  ],
+  "born": 1266,
+  "died": 1308,
+  "dates": "约1265/66–1308",
+  "era": "medieval",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/duns-scotus/",
+  "color": "#e6bd86",
+  "featuredWorkTitles": [
+    "《命题集》评注（Ordinatio）"
+  ],
+  "themes": [
+    {
+      "id": "scotus:being",
+      "title": "存在概念的单义性",
+      "guide": "",
+      "workIds": [
+        "scotus:work:ordinatio"
+      ]
+    },
+    {
+      "id": "scotus:individual",
+      "title": "个体与共同本性",
+      "guide": "",
+      "workIds": [
+        "scotus:work:ordinatio"
+      ],
+      "color": "#90c6bd"
+    },
+    {
+      "id": "scotus:will-and-contingency",
+      "title": "意志、当下的可能性与自由",
+      "guide": "",
+      "workIds": [
+        "scotus:work:lectura"
+      ]
+    },
+    {
+      "id": "scotus:revelation-and-end",
+      "title": "自然知识与启示中的最终目的",
+      "guide": "",
+      "workIds": [
+        "scotus:work:ordinatio"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "scotus:work:ordinatio",
+      "title": "《命题集》评注（Ordinatio）",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "按卷、区别题和问题定位。神知识与个体化分别出现在第一卷和第二卷。",
+      "catalog": "https://plato.stanford.edu/entries/duns-scotus/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "scotus:work:lectura",
+      "title": "〈命题集〉讲稿（Lectura）",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/duns-scotus/",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

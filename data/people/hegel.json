@@ -1,0 +1,173 @@
+{
+  "id": "hegel",
+  "name": "黑格尔",
+  "shortName": "黑格尔",
+  "latin": "Georg Wilhelm Friedrich Hegel",
+  "aliases": [],
+  "born": 1770,
+  "died": 1831,
+  "dates": "1770–1831",
+  "era": "nineteenth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/hegel/",
+  "color": "#e6bd86",
+  "keywords": [
+    "精神",
+    "承认",
+    "自由"
+  ],
+  "featuredWorkTitles": [
+    "精神现象学",
+    "逻辑学",
+    "费希特与谢林哲学体系的差异"
+  ],
+  "themes": [
+    {
+      "id": "hegel:recognition-topic",
+      "title": "自我意识与承认",
+      "guide": "",
+      "workIds": [
+        "hegel:work:spirit"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "hegel:state",
+      "title": "市民社会与国家",
+      "guide": "",
+      "workIds": [
+        "hegel:work:right"
+      ]
+    },
+    {
+      "id": "hegel:systems",
+      "title": "哲学体系的起点",
+      "guide": "",
+      "workIds": [
+        "hegel:work:difference"
+      ],
+      "color": "#90c6bd"
+    },
+    {
+      "id": "hegel:phenomenological-method",
+      "title": "经验、感性确定性与辩证法",
+      "guide": "",
+      "workIds": [
+        "hegel:work:spirit"
+      ]
+    },
+    {
+      "id": "hegel:being-in-logic",
+      "title": "有、无、变易与规定",
+      "guide": "",
+      "workIds": [
+        "hegel:work:catalogue-2"
+      ]
+    },
+    {
+      "id": "hegel:world-history",
+      "title": "历史、自由与制度变迁",
+      "guide": "",
+      "workIds": [
+        "hegel:work:history-lectures"
+      ]
+    },
+    {
+      "id": "hegel:art-and-spirit",
+      "title": "艺术、宗教与精神的自我理解",
+      "guide": "",
+      "workIds": [
+        "hegel:work:aesthetics-lectures"
+      ]
+    },
+    {
+      "id": "hegel:philosophy-of-nature",
+      "title": "自然的层次与概念的解释",
+      "guide": "",
+      "workIds": [
+        "hegel:work:philosophy-nature"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "hegel:work:spirit",
+      "title": "精神现象学",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "「自我意识」章从欲望过渡到承认，继而展开主人与奴仆双方不同的经验。",
+      "source": "https://www.marxists.org/reference/archive/hegel/works/ph/phba.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "hegel:work:right",
+      "title": "法哲学原理",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "「国家」开篇从伦理生活整体讨论具体自由，以及家庭和市民社会相对于国家的位置。",
+      "source": "https://www.marxists.org/reference/archive/hegel/works/pr/prstate.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "hegel:work:difference",
+      "title": "费希特与谢林哲学体系的差异",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "早期体系比较，文本中的评价有其特定时间和争论背景。",
+      "source": "https://www.marxists.org/reference/archive/hegel/works/fs/ch03.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "hegel:work:catalogue-2",
+      "title": "逻辑学",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/reference/archive/hegel/works/hl/hlbeing.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "hegel:work:history-lectures",
+      "title": "历史哲学讲演录",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/reference/archive/hegel/works/hi/introduction.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "hegel:work:aesthetics-lectures",
+      "title": "美学讲演录",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/8/1250/files/2012/09/Hegels-Introduction-to-Aesthetics2-1z4cky6.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "hegel:work:philosophy-nature",
+      "title": "自然哲学（哲学全书第二部）",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://hegel-system.de/de/enz2.htm",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

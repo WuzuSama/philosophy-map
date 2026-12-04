@@ -1,0 +1,110 @@
+{
+  "id": "arendt",
+  "name": "汉娜·阿伦特",
+  "shortName": "汉娜·阿伦特",
+  "latin": "Hannah Arendt",
+  "aliases": [
+    "阿伦特",
+    "鄂兰",
+    "汉娜·阿兰特"
+  ],
+  "born": 1906,
+  "died": 1975,
+  "dates": "1906–1975",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/arendt/",
+  "color": "#90c6bd",
+  "featuredWorkTitles": [
+    "人的境况"
+  ],
+  "themes": [
+    {
+      "id": "arendt:plurality",
+      "title": "行动、言说和复数性",
+      "guide": "",
+      "workIds": [
+        "arendt:work:condition"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "arendt:power-topic",
+      "title": "共同行动与权力",
+      "guide": "",
+      "workIds": [
+        "arendt:work:condition"
+      ]
+    },
+    {
+      "id": "arendt:labor-work-world",
+      "title": "劳动、制作与共同世界",
+      "guide": "",
+      "workIds": [
+        "arendt:work:condition"
+      ]
+    },
+    {
+      "id": "arendt:statelessness-and-rights",
+      "title": "无国籍、归属与拥有权利",
+      "guide": "",
+      "workIds": [
+        "arendt:work:origins-totalitarianism"
+      ]
+    },
+    {
+      "id": "arendt:ideology-terror",
+      "title": "极权、意识形态与孤独",
+      "guide": "",
+      "workIds": [
+        "arendt:work:origins-totalitarianism"
+      ]
+    },
+    {
+      "id": "arendt:thinking-and-judgment",
+      "title": "思考、良知与判断",
+      "guide": "",
+      "workIds": [
+        "arendt:work:thinking-moral"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "arendt:work:condition",
+      "title": "人的境况",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第五章逐节讨论行动、言说、故事、公共空间和权力。以下按节号定位。",
+      "source": "https://wggc.yale.edu/sites/default/files/files/1987%20Arendt.pdf",
+      "catalog": "https://plato.stanford.edu/entries/arendt/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "arendt:work:origins-totalitarianism",
+      "title": "极权主义的起源",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://apls-ua.org/wp-content/uploads/2017/03/Arendt_Hannah_The_Origins_of_Totalitarianism_1962.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "arendt:work:thinking-moral",
+      "title": "思考与道德考量",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://jonudell.net/h/arendt.pdf",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "anaxagoras",
+  "name": "阿那克萨戈拉",
+  "shortName": "阿那克萨戈拉",
+  "latin": "Anaxagoras",
+  "aliases": [],
+  "born": -500,
+  "died": -428,
+  "dates": "约前500–约前428",
+  "era": "ancient",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/anaxagoras/",
+  "color": "#c0acda",
+  "featuredWorkTitles": [
+    "论自然（残篇）"
+  ],
+  "themes": [
+    {
+      "id": "anaxagoras:mixture",
+      "title": "一切之中有一切",
+      "guide": "",
+      "workIds": [
+        "anaxagoras:work:fragments"
+      ],
+      "color": "#b4c594"
+    },
+    {
+      "id": "anaxagoras:mind",
+      "title": "心灵与宇宙旋动",
+      "guide": "",
+      "workIds": [
+        "anaxagoras:work:fragments"
+      ]
+    },
+    {
+      "id": "anaxagoras:astronomy",
+      "title": "天体、照明与食象",
+      "guide": "",
+      "workIds": [
+        "anaxagoras:work:fragments"
+      ]
+    },
+    {
+      "id": "anaxagoras:perception-evidence",
+      "title": "感官的限度与不可见成分",
+      "guide": "",
+      "workIds": [
+        "anaxagoras:work:fragments"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "anaxagoras:work:fragments",
+      "title": "论自然（残篇）",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "以辛普利基乌斯等人的引文重建混合与旋动，按 DK 59 编号。",
+      "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

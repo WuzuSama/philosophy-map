@@ -1,0 +1,71 @@
+{
+  "id": "elisabeth",
+  "name": "波希米亚的伊丽莎白",
+  "shortName": "波希米亚的伊丽莎白",
+  "latin": "Elisabeth of Bohemia",
+  "aliases": [
+    "伊丽莎白公主",
+    "伊莉莎白",
+    "波希米亚公主"
+  ],
+  "born": 1618,
+  "died": 1680,
+  "dates": "1618–1680",
+  "era": "modern",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
+  "color": "#d9a8bc",
+  "featuredWorkTitles": [
+    "与笛卡尔通信"
+  ],
+  "themes": [
+    {
+      "id": "elisabeth:interaction",
+      "title": "非广延心灵如何动身",
+      "guide": "",
+      "workIds": [
+        "elisabeth:work:letters"
+      ]
+    },
+    {
+      "id": "elisabeth:passion",
+      "title": "疾病、激情与行动能力",
+      "guide": "",
+      "workIds": [
+        "elisabeth:work:letters"
+      ],
+      "color": "#b4c594"
+    },
+    {
+      "id": "elisabeth:virtue-and-happiness",
+      "title": "德性、幸福与对处境的认识",
+      "guide": "",
+      "workIds": [
+        "elisabeth:work:letters"
+      ]
+    },
+    {
+      "id": "elisabeth:princely-counsel",
+      "title": "君主建议与统治情势",
+      "guide": "",
+      "workIds": [
+        "elisabeth:work:letters"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "elisabeth:work:letters",
+      "title": "与笛卡尔通信",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "每封信分别标明写信者和月份；1643 年的往复与 1645 年的伦理讨论构成不同论证。",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/descartes1643.pdf",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

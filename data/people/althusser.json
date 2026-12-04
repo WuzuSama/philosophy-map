@@ -1,0 +1,90 @@
+{
+  "id": "althusser",
+  "name": "路易·阿尔都塞",
+  "shortName": "阿尔都塞",
+  "latin": "Louis Althusser",
+  "aliases": [
+    "阿尔杜塞",
+    "阿图塞"
+  ],
+  "born": 1918,
+  "died": 1990,
+  "dates": "1918–1990",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/althusser/",
+  "corpus": {
+    "note": "收录再生产、主体召唤和对拉康的重读。认识论断裂、结构因果性与晚期偶然相遇的唯物主义尚待补入。",
+    "references": [
+      {
+        "label": "SEP · 阿尔都塞的哲学发展",
+        "url": "https://plato.stanford.edu/entries/althusser/"
+      }
+    ]
+  },
+  "color": "#c4a6c8",
+  "featuredWorkTitles": [
+    "意识形态与意识形态国家机器",
+    "弗洛伊德与拉康"
+  ],
+  "themes": [
+    {
+      "id": "althusser:reproduction",
+      "title": "生产关系的再生产",
+      "guide": "",
+      "workIds": [
+        "althusser:work:isa"
+      ]
+    },
+    {
+      "id": "althusser:apparatus",
+      "title": "意识形态国家机器",
+      "guide": "",
+      "workIds": [
+        "althusser:work:isa"
+      ]
+    },
+    {
+      "id": "althusser:interpellation",
+      "title": "仪式与主体的召唤",
+      "guide": "",
+      "workIds": [
+        "althusser:work:isa"
+      ]
+    },
+    {
+      "id": "althusser:psychoanalysis",
+      "title": "重读弗洛伊德与拉康",
+      "guide": "",
+      "workIds": [
+        "althusser:work:fl"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "althusser:work:isa",
+      "title": "意识形态与意识形态国家机器",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "althusser:work:fl",
+      "title": "弗洛伊德与拉康",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://marx2mao.redspark.nu/Other/LPOE70.html",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

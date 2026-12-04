@@ -1,0 +1,128 @@
+{
+  "id": "engels",
+  "name": "弗里德里希·恩格斯",
+  "shortName": "恩格斯",
+  "latin": "Friedrich Engels",
+  "aliases": [
+    "恩格斯"
+  ],
+  "born": 1820,
+  "died": 1895,
+  "dates": "1820–1895",
+  "era": "nineteenth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/marx/",
+  "additionalSources": [
+    {
+      "label": "SEP · 马克思（合著、思想发展与作品）",
+      "url": "https://plato.stanford.edu/entries/marx/"
+    }
+  ],
+  "corpus": {
+    "note": "本批选取合著序言、国家形成、社会化生产与晚年通信。自然辩证法及其与马克思著作的关系尚待专门处理。",
+    "references": [
+      {
+        "label": "马克思、恩格斯 · 共同修订的序言",
+        "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm"
+      }
+    ]
+  },
+  "color": "#d4a08b",
+  "featuredWorkTitles": [
+    "社会主义从空想到科学的发展",
+    "家庭、私有制和国家的起源",
+    "致约瑟夫·布洛赫",
+    "共产党宣言"
+  ],
+  "themes": [
+    {
+      "id": "engels:social-production",
+      "title": "社会化生产与占有",
+      "guide": "",
+      "workIds": [
+        "engels:work:utopian"
+      ]
+    },
+    {
+      "id": "engels:state-formation",
+      "title": "公共权力与国家形成",
+      "guide": "",
+      "workIds": [
+        "engels:work:origin"
+      ]
+    },
+    {
+      "id": "engels:historical-causation",
+      "title": "历史解释与经济条件",
+      "guide": "",
+      "workIds": [
+        "engels:work:bloch"
+      ]
+    },
+    {
+      "id": "engels:social-appropriation",
+      "title": "生产资料国有化与社会占有",
+      "guide": "",
+      "workIds": [
+        "engels:work:utopian"
+      ]
+    },
+    {
+      "id": "engels:joint-authorship",
+      "title": "合著与历史经验",
+      "guide": "",
+      "workIds": [
+        "engels:work:manifesto"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "engels:work:utopian",
+      "title": "社会主义从空想到科学的发展",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/archive/marx/works/1880/soc-utop/ch03.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "engels:work:origin",
+      "title": "家庭、私有制和国家的起源",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/archive/marx/works/1884/origin-family/ch09.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "engels:work:bloch",
+      "title": "致约瑟夫·布洛赫",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/archive/marx/works/1890/letters/90_09_21b.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "engels:work:manifesto",
+      "title": "共产党宣言",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "作品共用同一份原文。这里从两人共同签署的1872年德文版序言进入，马克思的个人入口还可读第一章。",
+      "attribution": "马克思与恩格斯合著",
+      "source": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

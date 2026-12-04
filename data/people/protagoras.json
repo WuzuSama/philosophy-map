@@ -1,0 +1,91 @@
+{
+  "id": "protagoras",
+  "name": "普罗泰戈拉",
+  "shortName": "普罗泰戈拉",
+  "latin": "Protagoras",
+  "aliases": [],
+  "born": -490,
+  "died": -420,
+  "dates": "约前490–约前420",
+  "era": "ancient",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/sophists/",
+  "color": "#e6bd86",
+  "featuredWorkTitles": [
+    "柏拉图《泰阿泰德篇》的见证",
+    "柏拉图《普罗泰戈拉篇》的见证"
+  ],
+  "themes": [
+    {
+      "id": "protagoras:measure-topic",
+      "title": "人是尺度",
+      "guide": "",
+      "workIds": [
+        "protagoras:work:theaetetus"
+      ],
+      "color": "#b4c594"
+    },
+    {
+      "id": "protagoras:city",
+      "title": "政治德性与教育",
+      "guide": "",
+      "workIds": [
+        "protagoras:work:protagoras"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "protagoras:opposing-speeches",
+      "title": "对立论说与公共说服",
+      "guide": "",
+      "workIds": [
+        "protagoras:work:protagoras-fragments"
+      ]
+    },
+    {
+      "id": "protagoras:gods-and-limits",
+      "title": "关于神的知识限度",
+      "guide": "",
+      "workIds": [
+        "protagoras:work:protagoras-fragments"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "protagoras:work:theaetetus",
+      "title": "柏拉图《泰阿泰德篇》的见证",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "对话既转述尺度说，也安排为它辩护和反驳的发言。",
+      "source": "https://classics.mit.edu/Plato/theatu.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "protagoras:work:protagoras",
+      "title": "柏拉图《普罗泰戈拉篇》的见证",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "「大演说」把神话叙事和对惩罚、教育的论证连在一起。",
+      "catalog": "https://plato.stanford.edu/entries/sophists/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "protagoras:work:protagoras-fragments",
+      "title": "普罗泰戈拉残篇与传述",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/protagoras/",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

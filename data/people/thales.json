@@ -1,0 +1,103 @@
+{
+  "id": "thales",
+  "name": "泰勒斯",
+  "shortName": "泰勒斯",
+  "latin": "Thales of Miletus",
+  "aliases": [
+    "泰利斯",
+    "泰勒士"
+  ],
+  "born": -624,
+  "died": -546,
+  "dates": "约前624–约前546",
+  "era": "ancient",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/presocratics/",
+  "color": "#90c6bd",
+  "featuredWorkTitles": [
+    "亚里士多德《形而上学》的见证",
+    "亚里士多德《论灵魂》的见证"
+  ],
+  "themes": [
+    {
+      "id": "thales:origin",
+      "title": "水与本原",
+      "guide": "",
+      "workIds": [
+        "thales:work:metaphysics"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "thales:movement",
+      "title": "生命与运动",
+      "guide": "",
+      "workIds": [
+        "thales:work:soul"
+      ]
+    },
+    {
+      "id": "thales:earth-support",
+      "title": "大地的支撑与位置",
+      "guide": "",
+      "workIds": [
+        "thales:work:heavens-witness"
+      ]
+    },
+    {
+      "id": "thales:astronomical-knowledge",
+      "title": "天象观察与预测的见证",
+      "guide": "",
+      "workIds": [
+        "thales:work:herodotus-witness"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "thales:work:metaphysics",
+      "title": "亚里士多德《形而上学》的见证",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第一卷第三章从亚里士多德自己的原因学说回顾早期自然哲学。",
+      "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "thales:work:soul",
+      "title": "亚里士多德《论灵魂》的见证",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第一卷回顾早期思想家如何以运动作为有灵魂的标志。",
+      "catalog": "https://plato.stanford.edu/entries/presocratics/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "thales:work:heavens-witness",
+      "title": "亚里士多德《论天》的见证",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "卷二讨论大地的形状、位置与静止，并保存关于泰勒斯的古代见证。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "thales:work:herodotus-witness",
+      "title": "希罗多德《历史》的见证",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://classics.mit.edu/Herodotus/history.1.i.html",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "schelling",
+  "name": "谢林",
+  "shortName": "谢林",
+  "latin": "Friedrich Wilhelm Joseph von Schelling",
+  "aliases": [],
+  "born": 1775,
+  "died": 1854,
+  "dates": "1775–1854",
+  "era": "nineteenth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/schelling/",
+  "color": "#c0acda",
+  "keywords": [
+    "自然",
+    "自由",
+    "主体与客体"
+  ],
+  "featuredWorkTitles": [
+    "先验唯心论体系",
+    "论人类自由的本质",
+    "哲学书简"
+  ],
+  "themes": [
+    {
+      "id": "schelling:art-topic",
+      "title": "自觉与不自觉的活动",
+      "guide": "",
+      "workIds": [
+        "schelling:work:system",
+        "schelling:work:catalogue-3"
+      ],
+      "color": "#d9a8bc"
+    },
+    {
+      "id": "schelling:freedom",
+      "title": "自由、根据与恶",
+      "guide": "",
+      "workIds": [
+        "schelling:work:freedom"
+      ],
+      "color": "#b4c594"
+    },
+    {
+      "id": "schelling:natural-productivity",
+      "title": "自然的生产活动与组织",
+      "guide": "",
+      "workIds": [
+        "schelling:work:nature-ideas"
+      ]
+    },
+    {
+      "id": "schelling:positive-philosophy",
+      "title": "可能性、实存与实证哲学",
+      "guide": "",
+      "workIds": [
+        "schelling:work:revelation-philosophy"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "schelling:work:system",
+      "title": "先验唯心论体系",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "全书从自我意识的原则展开，第六大部分以艺术讨论哲学的凭证。",
+      "catalog": "https://plato.stanford.edu/entries/schelling/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "schelling:work:catalogue-3",
+      "title": "哲学书简",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "schelling:work:freedom",
+      "title": "论人类自由的本质",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "1809 年论文区分根据与存在，随后考察个体意志怎样改变它与普遍意志的次序。",
+      "catalog": "https://plato.stanford.edu/entries/schelling/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "schelling:work:nature-ideas",
+      "title": "自然哲学理念",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/schelling/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "schelling:work:revelation-philosophy",
+      "title": "启示哲学",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/schelling/",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

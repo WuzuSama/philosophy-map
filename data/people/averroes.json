@@ -1,0 +1,207 @@
+{
+  "id": "averroes",
+  "name": "阿威罗伊",
+  "shortName": "阿威罗伊",
+  "latin": "Ibn Rushd · Averroes",
+  "aliases": [
+    "伊本·鲁世德",
+    "阿威罗厄斯"
+  ],
+  "born": 1126,
+  "died": 1198,
+  "dates": "1126–1198",
+  "era": "medieval",
+  "maturity": "guided",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/ibn-rushd/",
+  "color": "#a9c5df",
+  "keywords": [
+    "理智",
+    "注疏"
+  ],
+  "featuredWorkTitles": [
+    "对《论灵魂》的大注疏"
+  ],
+  "themes": [
+    {
+      "id": "averroes:proof-interpretation",
+      "title": "证明、律法与经文解释",
+      "guide": "",
+      "workIds": [
+        "averroes:work:decisive-treatise"
+      ]
+    },
+    {
+      "id": "averroes:intellect-universal",
+      "title": "想象、理智与普遍知识",
+      "guide": "",
+      "workIds": [
+        "averroes:work:long-de-anima"
+      ],
+      "color": "#bfb0dc"
+    },
+    {
+      "id": "averroes:natural-causation",
+      "title": "自然因果、知识与反驳",
+      "guide": "",
+      "workIds": [
+        "averroes:work:incoherence-of-incoherence"
+      ]
+    },
+    {
+      "id": "averroes:eternity-creation",
+      "title": "永恒、创造与争论中的词义",
+      "guide": "",
+      "workIds": [
+        "averroes:work:decisive-treatise"
+      ]
+    },
+    {
+      "id": "averroes:political-education",
+      "title": "德性的教育与城邦角色",
+      "guide": "",
+      "workIds": [
+        "averroes:work:republic-commentary"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "averroes:work:decisive-treatise",
+      "title": "决定性论述",
+      "aliases": [
+        "决定性的论述",
+        "哲学与宗教的协调",
+        "Decisive Treatise",
+        "Faṣl al-maqāl"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "在法学的问法下说明哲学是否受到律法许可或要求，并讨论不同论证方式及解释资格。",
+      "source": "https://iberian-connections.yale.edu/wp-content/uploads/2019/08/Averroes-DecisiveTreatise.pdf",
+      "readingNote": {
+        "title": "决定性论述",
+        "summary": "在法学的问法下说明哲学是否受到律法许可或要求，并讨论不同论证方式及解释资格。",
+        "location": "§§1–10、11–18、24–30",
+        "closeReading": "从这是何种法学问题读起，再检查什么条件才允许解释。讨论解释资格时要看他把论证方式同不同读者如何联系。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "averroes:work:decisive-treatise:volume:1",
+          "kind": "chapter",
+          "name": "从律法的要求进入证明",
+          "title": "《决定性论述》从律法的要求进入证明",
+          "location": "",
+          "text": "",
+          "reference": "https://iberian-connections.yale.edu/wp-content/uploads/2019/08/Averroes-DecisiveTreatise.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "从律法的要求进入证明",
+            "summary": "由审视存在者的要求推进到推理及其技术。",
+            "location": "§§1–10",
+            "closeReading": "依次记录研究的目的、要求使用推理的经文理由和借用先人论证技术的理由。",
+            "sources": []
+          }
+        },
+        {
+          "id": "averroes:work:decisive-treatise:volume:2",
+          "kind": "chapter",
+          "name": "表义、解释与受众",
+          "title": "《决定性论述》表义、解释与受众",
+          "location": "",
+          "text": "",
+          "reference": "https://iberian-connections.yale.edu/wp-content/uploads/2019/08/Averroes-DecisiveTreatise.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "表义、解释与受众",
+            "summary": "解释怎样在证明与字面义之间发生，论证条件和读者资格如何改变。",
+            "location": "§§11–30",
+            "closeReading": "并读关于真理相契合的原则与限制传播解释的段落，分清内部解释是否成立和它能否公开。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "averroes:work:long-de-anima",
+      "title": "亚里士多德《论灵魂》大注",
+      "aliases": [
+        "Long Commentary on the De Anima",
+        "论灵魂大注",
+        "对《论灵魂》的大注疏"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "逐段解释感觉、想象、能动理智和质料理智。第三卷第五评注追问普遍的可理解内容如何与个体经验相连。",
+      "source": "https://revistas.ucm.es/index.php/ASHF/es/article/download/ASHF0505110065A/4708/5635",
+      "catalog": "https://plato.stanford.edu/entries/ibn-rushd/",
+      "readingNote": {
+        "title": "亚里士多德《论灵魂》大注",
+        "summary": "逐段解释感觉、想象、能动理智和质料理智。第三卷第五评注追问普遍的可理解内容如何与个体经验相连。",
+        "location": "第三卷第5、20评注",
+        "closeReading": "借亚里士多德《论灵魂》第三卷第4–5章检视阿威罗伊新增的回答。所链资料为带有拉丁文依据说明的西译选段。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "averroes:work:long-de-anima:volume:1",
+          "kind": "chapter",
+          "name": "可能接受一切形式的理智",
+          "title": "《亚里士多德《论灵魂》大注》可能接受一切形式的理智",
+          "location": "",
+          "text": "",
+          "reference": "https://revistas.ucm.es/index.php/ASHF/es/article/download/ASHF0505110065A/4708/5635",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "可能接受一切形式的理智",
+            "summary": "论证接受普遍可理解形式的能力何以需要独特的地位。",
+            "location": "第三卷第5评注",
+            "closeReading": "沿着对照可能理智与感觉器官的步骤，检查用「质料」时保留了何种接收作用，而它为什么无须是一块物质。",
+            "sources": []
+          }
+        },
+        {
+          "id": "averroes:work:long-de-anima:volume:2",
+          "kind": "chapter",
+          "name": "想象、普遍性与个体经验",
+          "title": "《亚里士多德《论灵魂》大注》想象、普遍性与个体经验",
+          "location": "",
+          "text": "",
+          "reference": "https://revistas.ucm.es/index.php/ASHF/es/article/download/ASHF0505110065A/4708/5635",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "想象、普遍性与个体经验",
+            "summary": "由个体的表象说明可理解内容形成的条件，再看能动理智的地位。",
+            "location": "第三卷第5、20评注",
+            "closeReading": "对照作为内容根据的个体表象和承载已成为普遍对象之形式的理智，写清解释中各自负责的关系。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "averroes:work:incoherence-of-incoherence",
+      "title": "不连贯的不连贯",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://muslimphilosophy.com/ir/tt/index.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "averroes:work:republic-commentary",
+      "title": "〈理想国〉评注",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://www.jstor.org/stable/10.7591/j.ctt1287cp4",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

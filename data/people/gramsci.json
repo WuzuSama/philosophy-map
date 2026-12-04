@@ -1,0 +1,78 @@
+{
+  "id": "gramsci",
+  "name": "安东尼奥·葛兰西",
+  "shortName": "葛兰西",
+  "latin": "Antonio Gramsci",
+  "aliases": [
+    "葛兰姆西",
+    "葛兰希"
+  ],
+  "born": 1891,
+  "died": 1937,
+  "dates": "1891–1937",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/gramsci/",
+  "corpus": {
+    "note": "以下问题依据英译专题选集定位；专题排列不同于手稿的札记本次序。现代君主、政党与民族—人民文化还可继续展开。",
+    "references": [
+      {
+        "label": "SEP · 葛兰西的监狱写作",
+        "url": "https://plato.stanford.edu/entries/gramsci/"
+      }
+    ]
+  },
+  "color": "#d3ab80",
+  "featuredWorkTitles": [
+    "狱中札记"
+  ],
+  "themes": [
+    {
+      "id": "gramsci:intellectuals",
+      "title": "知识分子的社会职能",
+      "guide": "",
+      "workIds": [
+        "gramsci:work:prison"
+      ]
+    },
+    {
+      "id": "gramsci:hegemony",
+      "title": "领导权、同意与强制",
+      "guide": "",
+      "workIds": [
+        "gramsci:work:prison"
+      ]
+    },
+    {
+      "id": "gramsci:position",
+      "title": "阵地战与市民社会",
+      "guide": "",
+      "workIds": [
+        "gramsci:work:prison"
+      ]
+    },
+    {
+      "id": "gramsci:common-sense",
+      "title": "常识、语言与哲学",
+      "guide": "",
+      "workIds": [
+        "gramsci:work:prison"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "gramsci:work:prison",
+      "title": "狱中札记",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://files.libcom.org/files/Gramsci%20-%20Selections%20from%20the%20Prison%20Notebooks.pdf",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

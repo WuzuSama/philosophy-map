@@ -1,0 +1,90 @@
+{
+  "id": "zeno-citium",
+  "name": "基提翁的芝诺",
+  "shortName": "基提翁的芝诺",
+  "latin": "Zeno of Citium",
+  "aliases": [
+    "基提乌姆的芝诺",
+    "芝诺（斯多葛）"
+  ],
+  "born": -334,
+  "died": -262,
+  "dates": "约前334–约前262",
+  "era": "ancient",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/stoicism/",
+  "color": "#a8b8e8",
+  "featuredWorkTitles": [
+    "第欧根尼·拉尔修《名哲言行录》第七卷"
+  ],
+  "themes": [
+    {
+      "id": "zeno-citium:telos",
+      "title": "合乎自然的生活",
+      "guide": "",
+      "workIds": [
+        "zeno-citium:work:lives"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "zeno-citium:action",
+      "title": "适当行动",
+      "guide": "",
+      "workIds": [
+        "zeno-citium:work:lives"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "zeno-citium:assent-and-knowledge",
+      "title": "表象、同意与确知",
+      "guide": "",
+      "workIds": [
+        "zeno-citium:work:academica-witness"
+      ]
+    },
+    {
+      "id": "zeno-citium:stoic-physics",
+      "title": "质料、主动原理与自然秩序",
+      "guide": "",
+      "workIds": [
+        "zeno-citium:work:lives"
+      ]
+    },
+    {
+      "id": "zeno-citium:stoic-citizenship",
+      "title": "城邦、共同规范与生活形式",
+      "guide": "",
+      "workIds": [
+        "zeno-citium:work:lives"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "zeno-citium:work:lives",
+      "title": "第欧根尼·拉尔修《名哲言行录》第七卷",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "将第七卷中具名归说与斯多葛通说分别标明。",
+      "source": "https://www.attalus.org/old/diogenes7a.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "zeno-citium:work:academica-witness",
+      "title": "西塞罗《学园派论辩》的见证",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.attalus.org/cicero/academica2c.html",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

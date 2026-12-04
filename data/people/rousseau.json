@@ -1,0 +1,403 @@
+{
+  "id": "rousseau",
+  "name": "卢梭",
+  "shortName": "卢梭",
+  "latin": "Jean-Jacques Rousseau",
+  "aliases": [],
+  "born": 1712,
+  "died": 1778,
+  "dates": "1712–1778",
+  "era": "modern",
+  "maturity": "guided",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/rousseau/",
+  "color": "#d0b09c",
+  "keywords": [
+    "公意",
+    "自由",
+    "不平等"
+  ],
+  "featuredWorkTitles": [
+    "社会契约论",
+    "爱弥儿"
+  ],
+  "themes": [
+    {
+      "id": "rousseau:natural-human",
+      "title": "自然人、怜悯与社会激情",
+      "guide": "",
+      "workIds": [
+        "rousseau:work:discourse-inequality",
+        "rousseau:work:emile"
+      ],
+      "color": "#d8b58c"
+    },
+    {
+      "id": "rousseau:inequality-dependence",
+      "title": "财产、依赖与制度性不平等",
+      "guide": "",
+      "workIds": [
+        "rousseau:work:discourse-inequality"
+      ],
+      "color": "#c3b1d8"
+    },
+    {
+      "id": "rousseau:general-will-sovereignty",
+      "title": "社会契约、公意与主权",
+      "guide": "",
+      "workIds": [
+        "rousseau:work:social-contract"
+      ],
+      "color": "#a8c5de"
+    },
+    {
+      "id": "rousseau:education-moral-life",
+      "title": "教育、感官与良知",
+      "guide": "",
+      "workIds": [
+        "rousseau:work:emile"
+      ],
+      "color": "#9fcbb9"
+    },
+    {
+      "id": "rousseau:culture-civil-religion",
+      "title": "文明风俗与公民宗教",
+      "guide": "",
+      "workIds": [
+        "rousseau:work:discourse-sciences-arts",
+        "rousseau:work:social-contract"
+      ],
+      "color": "#d5aabb"
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "rousseau:work:discourse-inequality",
+      "title": "论人类不平等的起源和基础",
+      "aliases": [
+        "论不平等的起源",
+        "第二篇论文",
+        "Second Discourse",
+        "Discourse on Inequality"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "借一条思想实验式的历史，考察怜悯、可完善性、相互比较、财产和制度怎样改变人之间的关系。",
+      "source": "https://files.ethz.ch/isn/125494/5019_Rousseau_Discourse_on_the_Origin_of_Inequality.pdf",
+      "readingNote": {
+        "title": "论人类不平等的起源和基础",
+        "summary": "借一条思想实验式的历史，考察怜悯、可完善性、相互比较、财产和制度怎样改变人之间的关系。",
+        "location": "第一部分关于怜悯与霍布斯，第二部分关于财产与制度",
+        "closeReading": "分别标出论证何时借助人可以具有的能力，何时借助财产、社会评价和法律等当时尚未确立的制度。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "rousseau:work:discourse-inequality:volume:1",
+          "kind": "chapter",
+          "name": "序言 · 搁置既成社会",
+          "title": "《论人类不平等的起源和基础》序言 · 搁置既成社会",
+          "location": "",
+          "text": "",
+          "reference": "https://files.ethz.ch/isn/125494/5019_Rousseau_Discourse_on_the_Origin_of_Inequality.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "序言 · 搁置既成社会",
+            "summary": "说明自然差异与政治不平等为何需要分开。",
+            "location": "序言及第一部分开头",
+            "closeReading": "辨认哪些叙述是对人的能力作假设，哪些是为了重新解释已知制度。查明条件顺序比把故事当作准确年表更重要。",
+            "sources": []
+          }
+        },
+        {
+          "id": "rousseau:work:discourse-inequality:volume:2",
+          "kind": "volume",
+          "name": "第一部分 · 自然人与怜悯",
+          "title": "《论人类不平等的起源和基础》第一部分 · 自然人与怜悯",
+          "location": "",
+          "text": "",
+          "reference": "https://files.ethz.ch/isn/125494/5019_Rousseau_Discourse_on_the_Origin_of_Inequality.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "第一部分 · 自然人与怜悯",
+            "summary": "讨论自保、怜悯、自由和可完善性，检验把社会激情投射到自然状态的做法。",
+            "location": "第一部分",
+            "closeReading": "沿着文中对霍布斯的点名反驳读，再比较自保与对痛苦的直接反感怎样一起限制冲突。",
+            "sources": []
+          }
+        },
+        {
+          "id": "rousseau:work:discourse-inequality:volume:3",
+          "kind": "volume",
+          "name": "第二部分 · 比较、财产与法律",
+          "title": "《论人类不平等的起源和基础》第二部分 · 比较、财产与法律",
+          "location": "",
+          "text": "",
+          "reference": "https://files.ethz.ch/isn/125494/5019_Rousseau_Discourse_on_the_Origin_of_Inequality.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "第二部分 · 比较、财产与法律",
+            "summary": "再现由定居和分工走到依赖、财产、制度与政治不平等的过程。",
+            "location": "第二部分",
+            "closeReading": "在圈地例子之后继续看冶金、农业与分工，再寻找富人建议为所有人立法的一段，检查由谁取得了哪些持久收益。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "rousseau:work:social-contract",
+      "title": "社会契约论",
+      "aliases": [
+        "Du contrat social",
+        "The Social Contract",
+        "社会契约"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "逐卷讨论正当结合的条件、作为共同意志的主权、受委托的政府以及维系公共生活的制度。",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/rousseau1762.pdf",
+      "readingNote": {
+        "title": "社会契约论",
+        "summary": "逐卷讨论正当结合的条件、作为共同意志的主权、受委托的政府以及维系公共生活的制度。",
+        "location": "第一卷第6、8章，第二卷第1、3–6章，第三卷第1、15章",
+        "closeReading": "把公约、立法、执行分别放到相应卷。每遇到主权、政府、人民三个词，就检查作者当时把哪种行动交给谁。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "rousseau:work:social-contract:volume:1",
+          "kind": "volume",
+          "name": "第一卷 · 合法结合与自由",
+          "title": "《社会契约论》第一卷 · 合法结合与自由",
+          "location": "",
+          "text": "",
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/rousseau1762book1.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "第一卷 · 合法结合与自由",
+            "summary": "从强力、奴役和服从的讨论走到社会公约。",
+            "location": "第1–9章",
+            "closeReading": "把第3章的事实力量与第6章的共同约定分开，再看第8章如何区分自然自由、公民自由和道德自由。",
+            "sources": []
+          }
+        },
+        {
+          "id": "rousseau:work:social-contract:volume:2",
+          "kind": "volume",
+          "name": "第二卷 · 公意与立法",
+          "title": "《社会契约论》第二卷 · 公意与立法",
+          "location": "",
+          "text": "",
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/rousseau1762book2.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "第二卷 · 公意与立法",
+            "summary": "从主权的性质和公意进入法律与立法者。",
+            "location": "第1–12章",
+            "closeReading": "按第1、3、4、6章分别问主权归谁、表决为什么会出错、一般的命令要满足什么条件，以及法律由谁建立。",
+            "sources": []
+          }
+        },
+        {
+          "id": "rousseau:work:social-contract:volume:3",
+          "kind": "volume",
+          "name": "第三卷 · 政府与主权者",
+          "title": "《社会契约论》第三卷 · 政府与主权者",
+          "location": "",
+          "text": "",
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/rousseau1762book3.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "第三卷 · 政府与主权者",
+            "summary": "辨认作为执行者的政府、政府形式及公民集会。",
+            "location": "第1–18章",
+            "closeReading": "先区分决定公共规则和落实具体措施。读第15章时，对照法律的集体认可与委托执行，理解卢梭为何反对出让立法。",
+            "sources": []
+          }
+        },
+        {
+          "id": "rousseau:work:social-contract:volume:4",
+          "kind": "volume",
+          "name": "第四卷 · 制度和公共信念",
+          "title": "《社会契约论》第四卷 · 制度和公共信念",
+          "location": "",
+          "text": "",
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/rousseau1762book4.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "第四卷 · 制度和公共信念",
+            "summary": "考察选举、公民会议的历史例子、监察和公民宗教。",
+            "location": "第1–9章",
+            "closeReading": "从第2章的表决过程接到第8章：共同体要怎样维持共同行动的条件，又会在何种情况下侵犯信念自由？",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "rousseau:work:emile",
+      "title": "爱弥儿",
+      "aliases": [
+        "Émile",
+        "Emile",
+        "爱弥儿，或论教育"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "以一项从幼年到成人的教育叙事考察感觉、依赖、感情、良知与公共生活。",
+      "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2256/Rousseau_1499_EBk_v6.0.pdf",
+      "readingNote": {
+        "title": "爱弥儿",
+        "summary": "以一项从幼年到成人的教育叙事考察感觉、依赖、感情、良知与公共生活。",
+        "location": "第一卷教育来源，第二卷消极教育，第四卷怜悯与良知",
+        "closeReading": "沿阶段分别问学习者能理解哪些条件，教育者控制哪些选择，社会评价在什么时候开始改变自主性的形成。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "rousseau:work:emile:volume:1",
+          "kind": "volume",
+          "name": "第一卷 · 教育的三个来源",
+          "title": "《爱弥儿》第一卷 · 教育的三个来源",
+          "location": "",
+          "text": "",
+          "reference": "https://dhspriory.org/kenny/PhilTexts/Rousseau/em_eng_bk1.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "第一卷 · 教育的三个来源",
+            "summary": "区分人的教导、人与事物打交道的后果、能力自身的发展。",
+            "location": "第一卷",
+            "closeReading": "先问教育者可直接安排什么，再看他怎样试图使三个来源在一个儿童身上协调。",
+            "sources": []
+          }
+        },
+        {
+          "id": "rousseau:work:emile:volume:2",
+          "kind": "volume",
+          "name": "第二卷 · 幼年与消极教育",
+          "title": "《爱弥儿》第二卷 · 幼年与消极教育",
+          "location": "",
+          "text": "",
+          "reference": "https://dhspriory.org/kenny/PhilTexts/Rousseau/em_eng_bk2.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "第二卷 · 幼年与消极教育",
+            "summary": "围绕身体、感觉和对事物的依赖设计尚未诉诸抽象教诲的学习。",
+            "location": "第二卷",
+            "closeReading": "留意避免过早教训同积极布置环境怎样并存。用儿童理解真实困难的段落检查体验所承担的论证作用。",
+            "sources": []
+          }
+        },
+        {
+          "id": "rousseau:work:emile:volume:3",
+          "kind": "volume",
+          "name": "第三卷 · 有用的知识和手艺",
+          "title": "《爱弥儿》第三卷 · 有用的知识和手艺",
+          "location": "",
+          "text": "",
+          "reference": "https://dhspriory.org/kenny/PhilTexts/Rousseau/em_eng_bk3.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "第三卷 · 有用的知识和手艺",
+            "summary": "考察动手、实用问题和学习怎样互相推动。",
+            "location": "第三卷",
+            "closeReading": "逐段追踪教育者怎样让需要先于知识。手艺实践检验学习者能否自我判断一项本领的用途。",
+            "sources": []
+          }
+        },
+        {
+          "id": "rousseau:work:emile:volume:4",
+          "kind": "volume",
+          "name": "第四卷 · 感情、怜悯与良知",
+          "title": "《爱弥儿》第四卷 · 感情、怜悯与良知",
+          "location": "",
+          "text": "",
+          "reference": "https://dhspriory.org/kenny/PhilTexts/Rousseau/em_eng_bk4.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "第四卷 · 感情、怜悯与良知",
+            "summary": "从青年人的自我关切、人与人比较转入道德判断和信仰。",
+            "location": "第四卷",
+            "closeReading": "先读自爱和自尊的对比，接读如何借想象理解别人遭受的痛苦，最后进到萨瓦牧师关于良知的告白。",
+            "sources": []
+          }
+        },
+        {
+          "id": "rousseau:work:emile:volume:5",
+          "kind": "volume",
+          "name": "第五卷 · 苏菲、家庭与社会",
+          "title": "《爱弥儿》第五卷 · 苏菲、家庭与社会",
+          "location": "",
+          "text": "",
+          "reference": "https://dhspriory.org/kenny/PhilTexts/Rousseau/em_eng_bk5.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "第五卷 · 苏菲、家庭与社会",
+            "summary": "把婚姻、两性教育和公民判断放入进入成人世界的过程。",
+            "location": "第五卷",
+            "closeReading": "可比较男女主动性、生活选择与依赖受到怎样不同的安排，再追问这些差别如何与《社会契约论》的平等公民身份形成张力。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "rousseau:work:discourse-sciences-arts",
+      "title": "论科学与艺术",
+      "aliases": [
+        "论科学和艺术",
+        "第一篇论文",
+        "Discourse on the Sciences and Arts"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "围绕学艺的繁荣能否改善风俗发问，考察外在礼仪、奢侈、荣誉和公共德性。",
+      "source": "https://fr.wikisource.org/wiki/Discours_sur_les_sciences_et_les_arts/%C3%89dition_Dupont_1823/Discours",
+      "readingNote": {
+        "title": "论科学与艺术",
+        "summary": "围绕学艺的繁荣能否改善风俗发问，考察外在礼仪、奢侈、荣誉和公共德性。",
+        "location": "第一部分关于礼貌和风俗，第二部分末段",
+        "closeReading": "把知识的方法与社会奖赏的安排放到两个问题中思考。对于学艺会产生何种公共效果，需结合动机、习惯与制度来判断。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "rousseau:work:discourse-sciences-arts:volume:1",
+          "kind": "volume",
+          "name": "第一部分 · 文明外观与品行",
+          "title": "《论科学与艺术》第一部分 · 文明外观与品行",
+          "location": "",
+          "text": "",
+          "reference": "https://fr.wikisource.org/wiki/Discours_sur_les_sciences_et_les_arts/%C3%89dition_Dupont_1823/Discours",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "第一部分 · 文明外观与品行",
+            "summary": "把更文雅的交往同能公开辨认一个人品行的条件分开。",
+            "location": "第一部分",
+            "closeReading": "从礼貌和整齐一致的举止读起，再看历史例证在回答什么。写下礼貌可以帮助什么，又可能掩盖什么。",
+            "sources": []
+          }
+        },
+        {
+          "id": "rousseau:work:discourse-sciences-arts:volume:2",
+          "kind": "volume",
+          "name": "第二部分 · 奖赏、奢侈与德性",
+          "title": "《论科学与艺术》第二部分 · 奖赏、奢侈与德性",
+          "location": "",
+          "text": "",
+          "reference": "https://fr.wikisource.org/wiki/Discours_sur_les_sciences_et_les_arts/%C3%89dition_Dupont_1823/Discours",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "第二部分 · 奖赏、奢侈与德性",
+            "summary": "追问社会的激励怎样影响研究、教育和公共服务。",
+            "location": "第二部分",
+            "closeReading": "看学艺被何种奖赏引导，及教育的内容如何随之改变。末段对少数有才力的学者保有位置。",
+            "sources": []
+          }
+        }
+      ]
+    }
+  ]
+}

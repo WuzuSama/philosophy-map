@@ -1,0 +1,88 @@
+{
+  "id": "wollstonecraft",
+  "name": "沃斯通克拉夫特",
+  "shortName": "沃斯通克拉夫特",
+  "latin": "Mary Wollstonecraft",
+  "aliases": [
+    "沃斯通克拉芙特",
+    "玛丽·沃斯通克拉夫特"
+  ],
+  "born": 1759,
+  "died": 1797,
+  "dates": "1759–1797",
+  "era": "modern",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/wollstonecraft/",
+  "color": "#90c6bd",
+  "keywords": [
+    "教育",
+    "性别平等",
+    "权利"
+  ],
+  "featuredWorkTitles": [
+    "女权辩护",
+    "人权辩护"
+  ],
+  "themes": [
+    {
+      "id": "wollstonecraft:education",
+      "title": "苏菲应该学会什么",
+      "guide": "",
+      "workIds": [
+        "wollstonecraft:work:rights"
+      ],
+      "color": "#a8b8e8"
+    },
+    {
+      "id": "wollstonecraft:virtue",
+      "title": "共同德性与公民教育",
+      "guide": "",
+      "workIds": [
+        "wollstonecraft:work:rights"
+      ],
+      "color": "#d9a8bc"
+    },
+    {
+      "id": "wollstonecraft:independence-and-work",
+      "title": "经济独立、职业与公民身份",
+      "guide": "",
+      "workIds": [
+        "wollstonecraft:work:rights"
+      ]
+    },
+    {
+      "id": "wollstonecraft:inheritance-and-rights",
+      "title": "继承、财产与政治权利",
+      "guide": "",
+      "workIds": [
+        "wollstonecraft:work:catalogue-2"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "wollstonecraft:work:rights",
+      "title": "女权辩护",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第三、五及十二章分别从德性、教育作者与公共教育探讨妇女地位。",
+      "source": "https://www.britlit.org/pub/5v9vgtqk/release/5",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "wollstonecraft:work:catalogue-2",
+      "title": "人权辩护",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.gutenberg.org/files/62757/62757-h/62757-h.htm",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

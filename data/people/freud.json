@@ -1,0 +1,128 @@
+{
+  "id": "freud",
+  "name": "西格蒙德·弗洛伊德",
+  "shortName": "弗洛伊德",
+  "latin": "Sigmund Freud",
+  "aliases": [
+    "佛洛伊德",
+    "弗洛依德"
+  ],
+  "born": 1856,
+  "died": 1939,
+  "dates": "1856–1939",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://iep.utm.edu/freud/",
+  "additionalSources": [
+    {
+      "label": "IEP · 弗洛伊德",
+      "url": "https://iep.utm.edu/freud/"
+    }
+  ],
+  "corpus": {
+    "note": "从梦、压抑和移情读到文明论及晚期女性气质讲演。梦的机制、心理结构、驱力理论和后继者的临床争论各有不同证据。",
+    "references": [
+      {
+        "label": "SEP · 精神分析女性主义对弗洛伊德的接受与批评",
+        "url": "https://plato.stanford.edu/archives/spr2016/entries/feminism-psychoanalysis/"
+      }
+    ]
+  },
+  "color": "#c0a7d1",
+  "featuredWorkTitles": [
+    "梦的解析",
+    "精神分析五讲",
+    "文明及其不满",
+    "精神分析引论新编"
+  ],
+  "themes": [
+    {
+      "id": "freud:dream-work",
+      "title": "梦的工作与凝缩",
+      "guide": "",
+      "workIds": [
+        "freud:work:dreams"
+      ]
+    },
+    {
+      "id": "freud:repression",
+      "title": "压抑与抵抗",
+      "guide": "",
+      "workIds": [
+        "freud:work:lectures"
+      ]
+    },
+    {
+      "id": "freud:transference",
+      "title": "移情与分析关系",
+      "guide": "",
+      "workIds": [
+        "freud:work:lectures"
+      ]
+    },
+    {
+      "id": "freud:civilization",
+      "title": "文明、攻击性与罪感",
+      "guide": "",
+      "workIds": [
+        "freud:work:civil"
+      ]
+    },
+    {
+      "id": "freud:femininity",
+      "title": "女性气质、主动与被动",
+      "guide": "",
+      "workIds": [
+        "freud:work:new-lectures"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "freud:work:dreams",
+      "title": "梦的解析",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://en.wikisource.org/wiki/The_Interpretation_of_Dreams_(Freud)/Chapter_6",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "freud:work:lectures",
+      "title": "精神分析五讲",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.lutecium.org/ftp/Freud/pdf/1910_five_lectures_on_psycho_analysis.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "freud:work:civil",
+      "title": "文明及其不满",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://web.english.upenn.edu/~cavitch/pdf-library/Freud_Civilization.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "freud:work:new-lectures",
+      "title": "精神分析引论新编",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "文本入口为第33讲〈女性气质〉英译。",
+      "source": "https://lacantoronto.ca/wp-content/uploads/2012/08/Femininity-Freud.pdf",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

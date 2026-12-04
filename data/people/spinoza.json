@@ -1,0 +1,341 @@
+{
+  "id": "spinoza",
+  "name": "斯宾诺莎",
+  "shortName": "斯宾诺莎",
+  "latin": "Baruch Spinoza",
+  "aliases": [],
+  "born": 1632,
+  "died": 1677,
+  "dates": "1632–1677",
+  "era": "modern",
+  "maturity": "guided",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/spinoza/",
+  "color": "#b9a9e7",
+  "keywords": [
+    "实体",
+    "情感",
+    "自由"
+  ],
+  "featuredWorkTitles": [
+    "伦理学",
+    "神学政治论",
+    "笛卡尔哲学原理"
+  ],
+  "themes": [
+    {
+      "id": "spinoza:substance",
+      "title": "实体、样式与自然秩序",
+      "guide": "",
+      "workIds": [
+        "spinoza:work:ethics",
+        "spinoza:catalog:%E7%AC%9B%E5%8D%A1%E5%B0%94%E5%93%B2%E5%AD%A6%E5%8E%9F%E7%90%86"
+      ],
+      "color": "#b7aee4"
+    },
+    {
+      "id": "spinoza:mind",
+      "title": "心灵、身体与同一事件",
+      "guide": "",
+      "workIds": [
+        "spinoza:work:ethics"
+      ],
+      "color": "#96c4d4"
+    },
+    {
+      "id": "spinoza:knowing",
+      "title": "感知、共同概念与充分认识",
+      "guide": "",
+      "workIds": [
+        "spinoza:work:ethics"
+      ],
+      "color": "#a6bfd1"
+    },
+    {
+      "id": "spinoza:affects",
+      "title": "自存努力、情感与自由",
+      "guide": "",
+      "workIds": [
+        "spinoza:work:letters",
+        "spinoza:work:ethics"
+      ],
+      "color": "#d0b397"
+    },
+    {
+      "id": "spinoza:public-life",
+      "title": "经文、公共权力与思想自由",
+      "guide": "",
+      "workIds": [
+        "spinoza:work:theological-political",
+        "spinoza:work:political"
+      ],
+      "color": "#cda7b9"
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "spinoza:work:ethics",
+      "title": "伦理学",
+      "aliases": [
+        "Ethica",
+        "几何学形式证明的伦理学"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "以几何学式的定义、命题和证明连接实体理论、认识、情感以及自由生活。理解自由的讨论要用到前几部对因果依赖与行动的区分。",
+      "source": "https://earlymoderntexts.com/assets/pdfs/spinoza1665.pdf",
+      "readingNote": {
+        "title": "从实体怎样成为解释起点，到人怎样行动",
+        "summary": "第一、二部解释何为自然以及人怎样属于自然。第三、四部考察情感怎样发生、为什么判断了更好的做法仍会被外因牵制，第五部回到理解怎样改变情感。",
+        "location": "第一部定义 3、5–7；第二部命题 7；第三部定义 1–3；第五部命题 3",
+        "closeReading": "遇到抽象命题可顺着它引的定义和前一部命题读。较顺的路径是把一个具体情感也写成有身体状态、观念、许多外在条件的事件，再问改进理解究竟改变哪一步。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "spinoza:work:ethics:volume:1",
+          "kind": "volume",
+          "name": "第一部 · 论神",
+          "title": "《伦理学》第一部 · 论神",
+          "location": "",
+          "text": "",
+          "reference": "https://earlymoderntexts.com/assets/pdfs/spinoza1665part1.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "为什么实体成为解释的起点",
+            "summary": "定义区分实体、属性与样式。证明由这些区分推到唯一的无限实体，随后考察事物如何由其本性推出。",
+            "location": "定义 3–7，命题 14–18、29 与附录",
+            "closeReading": "先区分一个对象要借别的东西才能被理解，以及它要由什么产生。附录把人的目的及人的解释方式放在一端，再问它们何以不能逐项用于整个自然。",
+            "sources": []
+          }
+        },
+        {
+          "id": "spinoza:work:ethics:volume:2",
+          "kind": "volume",
+          "name": "第二部 · 心灵的本性与起源",
+          "title": "《伦理学》第二部 · 心灵的本性与起源",
+          "location": "",
+          "text": "",
+          "reference": "https://earlymoderntexts.com/assets/pdfs/spinoza1665part2.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "身体与心灵怎样共同属于自然",
+            "summary": "本部讨论思想和广延两种属性，说明观念之间的次序，再以人的身体为心灵所关于的对象，逐渐走向感受、认识和意志。",
+            "location": "命题 7、13、16–17、38–40、48–49",
+            "closeReading": "从一次感知开始，依次分辨身体实际怎样变化、观念告诉我们多少、哪些共有特点可以让人获得更充分的认识。",
+            "sources": []
+          }
+        },
+        {
+          "id": "spinoza:work:ethics:volume:3",
+          "kind": "volume",
+          "name": "第三部 · 情感的起源与本性",
+          "title": "《伦理学》第三部 · 情感的起源与本性",
+          "location": "",
+          "text": "",
+          "reference": "https://earlymoderntexts.com/assets/pdfs/spinoza1665part3.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "情感为什么可以被自然地解释",
+            "summary": "作者把情感纳入同一因果秩序。行动和受动的区分先取决于原因，从自存努力逐步解释欲望、喜悦、悲伤及具体情感。",
+            "location": "序言，定义 1–3，命题 6–11、27",
+            "closeReading": "任选一次因预期而快乐的经历，考察实际上有哪些条件参与，所想的对象又自行承担了多少。再看为什么相似之人的感受可以改变我们自己的反应。",
+            "sources": []
+          }
+        },
+        {
+          "id": "spinoza:work:ethics:volume:4",
+          "kind": "volume",
+          "name": "第四部 · 人的受缚",
+          "title": "《伦理学》第四部 · 人的受缚",
+          "location": "",
+          "text": "",
+          "reference": "https://earlymoderntexts.com/assets/pdfs/spinoza1665part4.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "为什么懂得一些道理后仍会被情感牵引",
+            "summary": "人在可影响自己的诸条件中力量有限。知道某件事有益，与能产生足以胜过另一种情感的力量，应当分别说明。",
+            "location": "序言，命题 4、7、14、18、35–37",
+            "closeReading": "让短暂但近在眼前的所得和远处的长程利益竞争。解释人具体会怎样选择时，除分别判断结果，还要比较这些表象现在的力量。",
+            "sources": []
+          }
+        },
+        {
+          "id": "spinoza:work:ethics:volume:5",
+          "kind": "volume",
+          "name": "第五部 · 理智的力量与自由",
+          "title": "《伦理学》第五部 · 理智的力量与自由",
+          "location": "",
+          "text": "",
+          "reference": "https://earlymoderntexts.com/assets/pdfs/spinoza1665part5.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "理解怎样参与改变情感",
+            "summary": "序言批评笛卡尔对意志和松果腺的解释。正文讨论从更充分认识出发，如何改变受动情感以及重新组织对事物和自身的理解。",
+            "location": "序言，命题 3、6、10、23–24、42",
+            "closeReading": "先走完把一种情感认识得更清楚所需的步骤。再问这种改变与假定能从身体以外随手取消情感，有何不同的因果说明。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "spinoza:work:letters",
+      "title": "书信集",
+      "aliases": [
+        "Correspondence",
+        "斯宾诺莎书信集"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "通信中有以简明实例重新解释实体、方法和自由的论述。第 58 封信将被推动的石头作为比较对象，追问为什么人会意识到愿望却不了解其原因。",
+      "source": "https://earlymoderntexts.com/assets/pdfs/spinoza1661.pdf",
+      "readingNote": {
+        "title": "把书信中的例子放回所回答的质问",
+        "summary": "许多书信用来回应特定问题，表达方式和《伦理学》的证明体例有别。比较相近的句子时，需要找它们各自要澄清的术语和对方的要求。",
+        "location": "参看第 58 封信及《伦理学》第一部定义 7",
+        "closeReading": "将行动来自自身的本性与毫无原因的决定分开。再看用运动的石头所发现的困难，究竟是知道自己的所愿，还是知道这个愿望为何发生。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "spinoza:work:theological-political",
+      "title": "神学政治论",
+      "aliases": [
+        "TTP",
+        "Tractatus Theologico-Politicus"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "把经文的文献解释、自然规律、统治权和公开判断的边界逐段分开考察。文本讨论特定历史处境，也提供分析经文、语言与法律关系的办法。",
+      "source": "https://earlymoderntexts.com/assets/pdfs/spinoza1669.pdf",
+      "readingNote": {
+        "title": "解释经文、论自然与安排政治公共生活是哪些工作",
+        "summary": "作品从预言的来源、经文读法转到服从与政治安排，最后提出保护思考和言说的独立理由。许多结论还依赖对手究竟在声称什么。",
+        "location": "第 1–2、6–7、14、16、20 章",
+        "closeReading": "可从「一件事出乎预期」「一段经文将它理解为征兆」「这件事真的违反自然」三个判断起步。需要分别核对语境、文字和因果说明。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "spinoza:work:theological-political:volume:1",
+          "kind": "chapter",
+          "name": "第 1–3 章 · 预言与历史",
+          "title": "《神学政治论》第 1–3 章 · 预言与历史",
+          "location": "",
+          "text": "",
+          "reference": "https://earlymoderntexts.com/assets/pdfs/spinoza1669_1.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "预言如何具有实践上的权威",
+            "summary": "区分预言者的想象、经文面向的听众和对自然的理解。也讨论一个共同体所谓被选中的历史意义。",
+            "location": "第 1–3 章",
+            "closeReading": "比较经文中的道德劝告与描述事物原因的一般理论，辨认同一比喻在不同讲述场景能发挥什么作用。",
+            "sources": []
+          }
+        },
+        {
+          "id": "spinoza:work:theological-political:volume:2",
+          "kind": "chapter",
+          "name": "第 4–7 章 · 神法、奇迹和解释",
+          "title": "《神学政治论》第 4–7 章 · 神法、奇迹和解释",
+          "location": "",
+          "text": "",
+          "reference": "https://earlymoderntexts.com/assets/pdfs/spinoza1669_2.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "如何读不合日常预期的叙述",
+            "summary": "先讨论法律与礼仪，再比较奇事的自然原因、传述的用语和读者的预设。第七章提出用文献内部和历史资料解释经文。",
+            "location": "第 6–7 章",
+            "closeReading": "先问听众知道什么，再问作者希望达到什么效果。辨认术语的习惯用法后，再讨论一个自然事件为何被叙述成特别的征兆。",
+            "sources": []
+          }
+        },
+        {
+          "id": "spinoza:work:theological-political:volume:3",
+          "kind": "chapter",
+          "name": "第 8–11 章 · 文本和成书",
+          "title": "《神学政治论》第 8–11 章 · 文本和成书",
+          "location": "",
+          "text": "",
+          "reference": "https://earlymoderntexts.com/assets/pdfs/spinoza1669_3.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "怎样以内部证据辨认文本来源",
+            "summary": "作品比较叙述者的位置、重复以及篇章跨越的年代，并分别处理几类经文材料。",
+            "location": "第 8–10 章",
+            "closeReading": "留意叙述用现在时给出的习惯和叙述到的历史年代。用这一落差识别文字可能经过怎样的整理，而非先接受一个作者名字再解释所有差别。",
+            "sources": []
+          }
+        },
+        {
+          "id": "spinoza:work:theological-political:volume:4",
+          "kind": "chapter",
+          "name": "第 12–16 章 · 信仰、理由和权利",
+          "title": "《神学政治论》第 12–16 章 · 信仰、理由和权利",
+          "location": "",
+          "text": "",
+          "reference": "https://earlymoderntexts.com/assets/pdfs/spinoza1669_4.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "信仰权威和政治权利各自如何形成",
+            "summary": "讨论何为经文的核心实践要求，为什么哲学能保留自己凭理由判断的任务，再转到权利与实际力量的关系。",
+            "location": "第 14、16 章",
+            "closeReading": "在某句争论中分别找受赞许的行动、所主张的事实和具有执行力的安排。彼此可能有联系，但论证需要不同种类的依据。",
+            "sources": []
+          }
+        },
+        {
+          "id": "spinoza:work:theological-political:volume:5",
+          "kind": "chapter",
+          "name": "第 17–20 章 · 政治经验和思想自由",
+          "title": "《神学政治论》第 17–20 章 · 政治经验和思想自由",
+          "location": "",
+          "text": "",
+          "reference": "https://earlymoderntexts.com/assets/pdfs/spinoza1669_5.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "国家何以可以允许人保留自己的判断",
+            "summary": "考察历史政体及宗教事务的管理，再用人很难把真实判断全部交出来说明思想自由。行为和言说引发何种公共后果也必须分别审查。",
+            "location": "第 19–20 章",
+            "closeReading": "把服从一条共同规则、公开提出修改的理由、以行动破坏规则分开。这样才能看见作者的自由论述要解决何种维持共同生活的难题。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "spinoza:work:political",
+      "title": "政治论",
+      "aliases": [
+        "Tractatus Politicus",
+        "Political Treatise"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "晚年未完成之作，分析权利、公共权力以及在多种政体中让人合作的条件。自然权利在书中与实际能力一道理解。",
+      "source": "https://earlymoderntexts.com/assets/pdfs/spinoza1675.pdf",
+      "readingNote": {
+        "title": "从人的实际处境设计政治安排",
+        "summary": "国家为何需要稳定的制度，可以从人的力量有限、情感变化和能从合作获得帮助推出。作者把这些条件运用于君主制、贵族制和民主制的比较。",
+        "location": "第 1–3 章；末尾第 11 章",
+        "closeReading": "先看个体能实际做什么和怎样依靠他人，再观察让人协作的安排问的是哪一类稳定性。最后一章未完成，会留下制度上的进一步问题。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "spinoza:catalog:%E7%AC%9B%E5%8D%A1%E5%B0%94%E5%93%B2%E5%AD%A6%E5%8E%9F%E7%90%86",
+      "title": "笛卡尔哲学原理",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/spinoza/",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

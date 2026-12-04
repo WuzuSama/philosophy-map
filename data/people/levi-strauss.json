@@ -1,0 +1,98 @@
+{
+  "id": "levi-strauss",
+  "name": "克洛德·列维-斯特劳斯",
+  "shortName": "列维-斯特劳斯",
+  "latin": "Claude Lévi-Strauss",
+  "aliases": [
+    "列维·斯特劳斯",
+    "列维斯特劳斯",
+    "李维史陀",
+    "Claude Levi-Strauss"
+  ],
+  "born": 1908,
+  "died": 2009,
+  "dates": "1908–2009",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://oyc.yale.edu/english/engl-300/lecture-8",
+  "additionalSources": [
+    {
+      "label": "耶鲁公开课 · 符号学与结构主义",
+      "url": "https://oyc.yale.edu/english/engl-300/lecture-8"
+    }
+  ],
+  "corpus": {
+    "note": "亲属、婚姻禁令和神话各有文本入口。禁令一题限定于他人引述的章段；图腾分类和《神话学》的长程比较仍待展开。",
+    "references": [
+      {
+        "label": "耶鲁公开课 · 德里达对列维-斯特劳斯的阅读",
+        "url": "https://oyc.yale.edu/english/engl-300/lecture-10"
+      }
+    ]
+  },
+  "color": "#99bda9",
+  "featuredWorkTitles": [
+    "结构人类学",
+    "亲属关系的基本结构"
+  ],
+  "themes": [
+    {
+      "id": "levi-strauss:kinship",
+      "title": "亲属称谓与态度的系统",
+      "guide": "",
+      "workIds": [
+        "levi-strauss:work:anthro"
+      ]
+    },
+    {
+      "id": "levi-strauss:nature-culture",
+      "title": "自然、文化与婚姻禁令",
+      "guide": "",
+      "workIds": [
+        "levi-strauss:work:elementary"
+      ]
+    },
+    {
+      "id": "levi-strauss:myth-relations",
+      "title": "神话叙事与关系束",
+      "guide": "",
+      "workIds": [
+        "levi-strauss:work:anthro"
+      ]
+    },
+    {
+      "id": "levi-strauss:variants",
+      "title": "神话变体与比较",
+      "guide": "",
+      "workIds": [
+        "levi-strauss:work:anthro"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "levi-strauss:work:anthro",
+      "title": "结构人类学",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://subpixel.space/uploads/Levi-Strauss_Claude_Structural_Anthropology_1963.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "levi-strauss:work:elementary",
+      "title": "亲属关系的基本结构",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "亲属研究早期著作。此处的自然与文化问题从德里达演讲所引第一章段落进入。",
+      "catalog": "https://oyc.yale.edu/english/engl-300/lecture-10",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "peirce",
+  "name": "皮尔士",
+  "shortName": "皮尔士",
+  "latin": "Charles Sanders Peirce",
+  "aliases": [],
+  "born": 1839,
+  "died": 1914,
+  "dates": "1839–1914",
+  "era": "nineteenth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/peirce/",
+  "color": "#d9a8bc",
+  "keywords": [
+    "符号",
+    "探究"
+  ],
+  "featuredWorkTitles": [
+    "怎样使我们的观念清楚"
+  ],
+  "themes": [
+    {
+      "id": "peirce:inquiry",
+      "title": "怀疑与信念的固定",
+      "guide": "",
+      "workIds": [
+        "peirce:work:belief"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "peirce:meaning",
+      "title": "如何澄清一个观念",
+      "guide": "",
+      "workIds": [
+        "peirce:work:clear"
+      ],
+      "color": "#90c6bd"
+    },
+    {
+      "id": "peirce:signs-and-interpretants",
+      "title": "符号、对象与解释项",
+      "guide": "",
+      "workIds": [
+        "peirce:work:what-is-sign"
+      ]
+    },
+    {
+      "id": "peirce:abduction",
+      "title": "溯因、演绎与归纳",
+      "guide": "",
+      "workIds": [
+        "peirce:work:deduction-induction-hypothesis"
+      ]
+    },
+    {
+      "id": "peirce:continuity-and-habit",
+      "title": "连续性、偶然与习惯的形成",
+      "guide": "",
+      "workIds": [
+        "peirce:work:law-of-mind"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "peirce:work:belief",
+      "title": "信念的确定",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "论文比较固执、权威、先验偏好和科学方法，追问信念如何维持及修正。",
+      "source": "https://www.peirce.org/writings/p107.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "peirce:work:clear",
+      "title": "怎样使我们的观念清楚",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "提出实用准则，并以硬度、重量和实在等例子说明怎样运用。",
+      "source": "https://www.peirce.org/writings/p119.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "peirce:work:what-is-sign",
+      "title": "什么是符号？",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/reference/subject/philosophy/works/us/peirce1.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "peirce:work:deduction-induction-hypothesis",
+      "title": "演绎、归纳与假设",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_13/August_1878/Illustrations_of_the_Logic_of_Science_VI",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "peirce:work:law-of-mind",
+      "title": "心灵的法则",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://en.wikisource.org/wiki/The_Law_of_Mind",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "anaximander",
+  "name": "阿那克西曼德",
+  "shortName": "阿那克西曼德",
+  "latin": "Anaximander",
+  "aliases": [
+    "阿那克西曼陀",
+    "阿纳克西曼德"
+  ],
+  "born": -610,
+  "died": -546,
+  "dates": "约前610–约前546",
+  "era": "ancient",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/presocratics/",
+  "color": "#90c6bd",
+  "featuredWorkTitles": [
+    "残篇与证词"
+  ],
+  "themes": [
+    {
+      "id": "anaximander:order",
+      "title": "对立物的时序",
+      "guide": "",
+      "workIds": [
+        "anaximander:work:testimony"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "anaximander:earth",
+      "title": "大地的平衡",
+      "guide": "",
+      "workIds": [
+        "anaximander:work:testimony"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "anaximander:celestial-model",
+      "title": "天体与食象",
+      "guide": "",
+      "workIds": [
+        "anaximander:work:testimony"
+      ]
+    },
+    {
+      "id": "anaximander:life-origins",
+      "title": "生命起源与幼体存活",
+      "guide": "",
+      "workIds": [
+        "anaximander:work:testimony"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "anaximander:work:testimony",
+      "title": "残篇与证词",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "通行 DK 编号将直接引语和后人对学说的报道分开。",
+      "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

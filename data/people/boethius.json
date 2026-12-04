@@ -1,0 +1,89 @@
+{
+  "id": "boethius",
+  "name": "波爱修",
+  "shortName": "波爱修",
+  "latin": "Anicius Manlius Severinus Boethius",
+  "aliases": [
+    "波埃修",
+    "波伊提乌"
+  ],
+  "born": 480,
+  "died": 524,
+  "dates": "约480–约524",
+  "era": "medieval",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/boethius/",
+  "color": "#a8b8e8",
+  "featuredWorkTitles": [
+    "哲学的慰藉"
+  ],
+  "themes": [
+    {
+      "id": "boethius:fortune",
+      "title": "幸运与可失之物",
+      "guide": "",
+      "workIds": [
+        "boethius:work:consolation"
+      ]
+    },
+    {
+      "id": "boethius:foreknowledge",
+      "title": "永恒与自由",
+      "guide": "",
+      "workIds": [
+        "boethius:work:consolation"
+      ],
+      "color": "#d9a8bc"
+    },
+    {
+      "id": "boethius:complete-happiness",
+      "title": "各项善与完整的幸福",
+      "guide": "",
+      "workIds": [
+        "boethius:work:consolation"
+      ]
+    },
+    {
+      "id": "boethius:providence-and-evil",
+      "title": "恶的力量、天命与天意",
+      "guide": "",
+      "workIds": [
+        "boethius:work:consolation"
+      ]
+    },
+    {
+      "id": "boethius:musical-order",
+      "title": "音乐的比例与秩序",
+      "guide": "",
+      "workIds": [
+        "boethius:work:music"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "boethius:work:consolation",
+      "title": "哲学的慰藉",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "五卷对话以散文和诗交替，从个人失势谈到幸福、天意与自由。",
+      "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1178/Boethius_0543_EBk_v6.0.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "boethius:work:music",
+      "title": "音乐原理",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://la.wikisource.org/wiki/De_musica_%28Boethius%2C_ed._Migne%29",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

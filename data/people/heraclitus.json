@@ -1,0 +1,79 @@
+{
+  "id": "heraclitus",
+  "name": "赫拉克利特",
+  "shortName": "赫拉克利特",
+  "latin": "Heraclitus",
+  "aliases": [],
+  "born": -540,
+  "died": -480,
+  "dates": "约前540–前480",
+  "era": "ancient",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/heraclitus/",
+  "color": "#b4c594",
+  "keywords": [
+    "变化",
+    "逻各斯"
+  ],
+  "featuredWorkTitles": [
+    "残篇"
+  ],
+  "themes": [
+    {
+      "id": "heraclitus:flux",
+      "title": "变化中的同一",
+      "guide": "",
+      "workIds": [
+        "heraclitus:work:fragments"
+      ]
+    },
+    {
+      "id": "heraclitus:order",
+      "title": "对立与协调",
+      "guide": "",
+      "workIds": [
+        "heraclitus:work:fragments"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "heraclitus:logos-judgment",
+      "title": "共同的逻各斯与理解",
+      "guide": "",
+      "workIds": [
+        "heraclitus:work:fragments"
+      ]
+    },
+    {
+      "id": "heraclitus:cosmic-measure",
+      "title": "火、尺度与宇宙秩序",
+      "guide": "",
+      "workIds": [
+        "heraclitus:work:fragments"
+      ]
+    },
+    {
+      "id": "heraclitus:human-law",
+      "title": "行动、智慧与共同法则",
+      "guide": "",
+      "workIds": [
+        "heraclitus:work:fragments"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "heraclitus:work:fragments",
+      "title": "残篇",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "后人著作保存的语句。DK 编号可用来跨译本核查，个别残篇与后世转述须分别看待。",
+      "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

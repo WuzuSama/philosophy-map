@@ -1,0 +1,268 @@
+{
+  "id": "hume",
+  "name": "休谟",
+  "shortName": "休谟",
+  "latin": "David Hume",
+  "aliases": [],
+  "born": 1711,
+  "died": 1776,
+  "dates": "1711–1776",
+  "era": "modern",
+  "maturity": "guided",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/hume/",
+  "color": "#9ebce5",
+  "keywords": [
+    "因果",
+    "习惯",
+    "情感"
+  ],
+  "featuredWorkTitles": [
+    "人性论",
+    "人类理解研究"
+  ],
+  "themes": [
+    {
+      "id": "hume:perceptions",
+      "title": "印象、观念与联想",
+      "guide": "",
+      "workIds": [
+        "hume:work:treatise",
+        "hume:work:enquiry"
+      ],
+      "color": "#89bdd1"
+    },
+    {
+      "id": "hume:causation",
+      "title": "因果、信念与怀疑的边界",
+      "guide": "",
+      "workIds": [
+        "hume:work:enquiry"
+      ],
+      "color": "#9aaee1"
+    },
+    {
+      "id": "hume:personal-self",
+      "title": "知觉、自我与记忆",
+      "guide": "",
+      "workIds": [
+        "hume:work:treatise"
+      ],
+      "color": "#ada9d4"
+    },
+    {
+      "id": "hume:morality",
+      "title": "动机、责任与道德评价",
+      "guide": "",
+      "workIds": [
+        "hume:work:moral-enquiry",
+        "hume:work:treatise",
+        "hume:work:enquiry"
+      ],
+      "color": "#d2b38f"
+    },
+    {
+      "id": "hume:society",
+      "title": "正义惯例与服从理由",
+      "guide": "",
+      "workIds": [
+        "hume:work:original-contract",
+        "hume:work:moral-enquiry"
+      ],
+      "color": "#a6c39e"
+    },
+    {
+      "id": "hume:religion",
+      "title": "设计类比与自然神学的限度",
+      "guide": "",
+      "workIds": [
+        "hume:work:dialogues"
+      ],
+      "color": "#b7aecb"
+    },
+    {
+      "id": "hume:aesthetics",
+      "title": "感受、趣味与有经验的批评",
+      "guide": "",
+      "workIds": [
+        "hume:work:standard-taste"
+      ],
+      "color": "#cda6bb"
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "hume:work:treatise",
+      "title": "人性论",
+      "aliases": [
+        "A Treatise of Human Nature",
+        "人性的研究"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "全书三卷分别讨论知性、情感与道德。该书尝试用经验方法研究人在感知、相信、行动与评价时的活动。",
+      "source": "https://davidhume.org/texts/t/full",
+      "readingNote": {
+        "title": "先辨认心灵活动，再问它为何会将人引向某一种判断",
+        "summary": "知性卷研究观念与习惯，激情卷说明人如何得到可以促进行动的动机，道德卷再考察判断行动和性情可取需要哪些条件。",
+        "location": "I.3.6、I.4.6、II.3.3、III.1.1、III.2.2",
+        "closeReading": "试选择一种自己确信却还未能给出证明的信念，可观察它的来历、伴随的感受与形成判断的方式。再问该观察给了怎样的评价理由。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "hume:work:treatise:volume:1",
+          "kind": "volume",
+          "name": "第一卷 · 知性",
+          "title": "《人性论》第一卷 · 知性",
+          "location": "",
+          "text": "",
+          "reference": "https://davidhume.org/texts/t/1/full",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "心灵怎样从感知走到信念",
+            "summary": "由印象与观念、联想到因果推论，后面逐步检验外在对象、心灵本体和自我的观念。",
+            "location": "I.1.1、I.3.6、I.4.6",
+            "closeReading": "把回忆和我们对未来的预期并排。即使它们在行动中都很重要，造成一种较强的相信的理由仍要分别找。",
+            "sources": []
+          }
+        },
+        {
+          "id": "hume:work:treatise:volume:2",
+          "kind": "volume",
+          "name": "第二卷 · 情感",
+          "title": "《人性论》第二卷 · 情感",
+          "location": "",
+          "text": "",
+          "reference": "https://davidhume.org/texts/t/2/full",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "哪种心灵活动能够推动一个人",
+            "summary": "考察骄傲、卑下、爱、恨等情感怎样出现，并比较意愿、推理和欲望各在何处起作用。",
+            "location": "II.1.5、II.3.1–3",
+            "closeReading": "从一个已有目标的行动出发，区别帮助自己辨认手段与提供行动的动力。也可向后比较自由讨论所要求的条件。",
+            "sources": []
+          }
+        },
+        {
+          "id": "hume:work:treatise:volume:3",
+          "kind": "volume",
+          "name": "第三卷 · 道德",
+          "title": "《人性论》第三卷 · 道德",
+          "location": "",
+          "text": "",
+          "reference": "https://davidhume.org/texts/t/3/full",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "行动的理由和评价的理由怎样相接",
+            "summary": "本卷讨论赞许与谴责怎样产生，随后考察正义、财产规则以及其他德性的社会条件。",
+            "location": "III.1.1、III.2.2、III.3.1",
+            "closeReading": "分别记录某动作发生了什么、它对人有何后果、观察者在较稳定立场为何作何评价。此顺序有助于分辨事实、动机和规范判断。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "hume:work:enquiry",
+      "title": "人类理解研究",
+      "aliases": [
+        "An Enquiry concerning Human Understanding",
+        "人类悟性研究"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "以较短篇幅系统处理观念的来历、因果推断、习惯、自由以及怀疑能够怎样限制日常判断。",
+      "source": "https://davidhume.org/texts/e/full",
+      "readingNote": {
+        "title": "因果日常可用，为什么哲学仍需要追问它",
+        "summary": "从经验以外的事实怎样被推知入手，检验重复经验和对将来的信念如何发生关系。第七节再问必要联系的观念从哪里来。",
+        "location": "第 II、IV–V、VII–VIII、XII 节",
+        "closeReading": "先把日常相信的事实和推断以何种强度被证明分开。接着读习惯和必要联系，可以知道休谟在哪里解释相信形成的经过。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "hume:work:moral-enquiry",
+      "title": "道德原则研究",
+      "aliases": [
+        "An Enquiry concerning the Principles of Morals",
+        "道德原理研究"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "采用道德评价的用语和人们喜爱哪些性情的实例，考察有用、宜人、仁爱与正义，以及理解和情感的不同作用。",
+      "source": "https://davidhume.org/texts/m/full",
+      "readingNote": {
+        "title": "为什么评价规则还要看人怎样一同生活",
+        "summary": "话题从个别人的仁爱延伸到对正义规则的赞许，设想富足或极度匮乏等不同处境来检验规则的用途。",
+        "location": "第 II–III、V、IX 节及附录 I",
+        "closeReading": "解释一项制度为何形成和人为什么赞许它，可以用同一个社会条件互相说明。仍需分别列出常被接受的做法以及它使谁受益。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "hume:work:original-contract",
+      "title": "论原始契约",
+      "aliases": [
+        "Of the Original Contract",
+        "原始契约论"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "分别考察现实国家的起源、服从的理由、离开的可能性和人们默许的说法，检验能否用单一契约基础解释政治义务。",
+      "source": "https://davidhume.org/texts/empl2/oc",
+      "readingNote": {
+        "title": "怎样从政治史检验授权的推论",
+        "summary": "休谟先承认合意可有实际作用，再追问它能否解释许多长久存在的国家。服从政府所服务的共同利益也可能构成独立理由。",
+        "location": "论政府历史、离国条件及船上乘客各段",
+        "closeReading": "用现有公民怎样来到法制中、是否有能力离开、若无人遵守会失去什么构造三个独立问题。比较原文哪一段支持哪一个。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "hume:work:dialogues",
+      "title": "自然宗教对话录",
+      "aliases": [
+        "Dialogues concerning Natural Religion"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "以几位角色辩论世界是否可用设计者类比解释、经验支持什么范围的结论，以及苦难和不完善对自然神学提出什么困难。",
+      "source": "https://davidhume.org/texts/d/full",
+      "readingNote": {
+        "title": "每一轮对话正在限制哪一种推理",
+        "summary": "人物分别检验可见秩序对原因的支持、从有限世界能否推出完满属性，以及不好的经历提供什么反证。要先辨认说话者再概括论证。",
+        "location": "第 II、V、X–XI 部分",
+        "closeReading": "先允许一个作者认为牵涉相似性的案例，再检查从可见的局部世界走到世界整体和绝对属性时，多用了哪些前提。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "hume:work:standard-taste",
+      "title": "论趣味的标准",
+      "aliases": [
+        "Of the Standard of Taste",
+        "论品味的标准",
+        "论趣味标准"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "从个人感受有何差异出发，给出审美判断如何借练习、比较和偏见的减少获得较大的公信力，也分析仍可并存的差异。",
+      "source": "https://davidhume.org/texts/empl1/st",
+      "readingNote": {
+        "title": "什么让评价者的判断更值得考虑",
+        "summary": "休谟允许感受本身有所不同，也指出判断可以根据可发现的细节及经过比较后能否辨认关系而改进。",
+        "location": "论敏感度、实践、比较及真正批评者的段落",
+        "closeReading": "同一首诗经过重读会显出结构和词语的作用。对作品反应变了，接着看是哪些实践帮助人把握了原来忽略的东西。",
+        "sources": []
+      },
+      "sections": []
+    }
+  ]
+}

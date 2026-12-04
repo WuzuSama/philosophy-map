@@ -1,0 +1,121 @@
+{
+  "id": "husserl",
+  "name": "胡塞尔",
+  "shortName": "胡塞尔",
+  "latin": "Edmund Husserl",
+  "aliases": [],
+  "born": 1859,
+  "died": 1938,
+  "dates": "1859–1938",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/husserl/",
+  "color": "#a8b8e8",
+  "keywords": [
+    "意向性",
+    "还原"
+  ],
+  "featuredWorkTitles": [
+    "逻辑研究",
+    "笛卡尔式的沉思"
+  ],
+  "themes": [
+    {
+      "id": "husserl:reduction",
+      "title": "悬置与第一人称的出发点",
+      "guide": "",
+      "workIds": [
+        "husserl:work:meditations"
+      ],
+      "color": "#90c6bd"
+    },
+    {
+      "id": "husserl:other",
+      "title": "自己的身体与他人的身体",
+      "guide": "",
+      "workIds": [
+        "husserl:work:meditations"
+      ]
+    },
+    {
+      "id": "husserl:validity-and-psychology",
+      "title": "逻辑有效性与心理活动",
+      "guide": "",
+      "workIds": [
+        "husserl:work:catalogue-1"
+      ]
+    },
+    {
+      "id": "husserl:intentional-acts",
+      "title": "意向活动、对象与给予方式",
+      "guide": "",
+      "workIds": [
+        "husserl:work:catalogue-1"
+      ]
+    },
+    {
+      "id": "husserl:time-consciousness",
+      "title": "内时间意识、滞留与前摄",
+      "guide": "",
+      "workIds": [
+        "husserl:work:internal-time"
+      ]
+    },
+    {
+      "id": "husserl:life-world-and-science",
+      "title": "生活世界、数学化与科学",
+      "guide": "",
+      "workIds": [
+        "husserl:work:crisis"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "husserl:work:meditations",
+      "title": "笛卡尔式的沉思",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "从笛卡尔式的重新开始发展现象学方法，第五沉思再处理他人经验及共同世界。",
+      "catalog": "https://plato.stanford.edu/entries/husserl/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "husserl:work:catalogue-1",
+      "title": "逻辑研究",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/husserl/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "husserl:work:internal-time",
+      "title": "内时间意识现象学",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://www.jstor.org/stable/j.ctvh4zhv9",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "husserl:work:crisis",
+      "title": "欧洲科学的危机与先验现象学",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://nupress.northwestern.edu/9780810104587/crisis-of-european-sciences-and-transcendental-phenomenology/",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

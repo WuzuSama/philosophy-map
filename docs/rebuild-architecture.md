@@ -127,6 +127,8 @@ philosophy map/
 2. **零占位章段**：`work.sections` 仅存放**真实分卷（`kind: "volume"`）或真实章段细读（`kind: "chapter"`）**。如果一部作品只有简介和链接、没有真实分卷或章段，`sections` 必须为空数组 `[]`，其 `maturity` 标为 `"catalog"` 或 `"guided"`。
 3. **统一 `readingNote` 对象**：将旧版 5 元组数组 `[title, explanation, location, closeReading, sources]` 规范转换为具名字段对象，不再使用位置下标取值。
 
+阶段 1 也保留人物的 `keywords`、`featuredWorkTitles` 和 `additionalSources`（如有），以及人物和主题的既有色值。基线未单列的作品年份以空字符串表示。分卷和章段可用 `readingNote` 承载已有导读正文。编者按原著章段选编的细读标为 `chapter`。
+
 ### 2.2 `data/edges.json`（历史关系与跨星系细粒度连线）
 
 ```json
@@ -159,6 +161,8 @@ philosophy map/
 ### 2.3 `data/traditions.json` 与 `data/layouts.json`
 - `traditions.json`：结构化保存全部思想传统（`id`, `title`, `group`, `kind`, `description`, `source`, `aliases`, `members: [{ personId, role, primary }]`）。每人必须有且仅有一个 `primary: true` 传统。
 - `layouts.json`：保存历史模式各时代传统轨道顺序、结构模式九大问题领域与传统的唯一映射、地标人物列表。
+
+双布局通过传统 ID 引用同一份传统目录。阶段 1 的 `layouts.catalogue` 保留旧目录的作者顺序、部分多主题著作在兼容视图里的单一轨道，以及原先按分卷展开的部分细读记录。完整多对多关联和章段类别分别由 `theme.workIds` 与 `section.kind` 定义。
 
 ---
 

@@ -24,28 +24,12 @@
     [1400, .385], [1600, .495], [1700, .615], [1800, .75], [1900, .91], [1930, .964], [1960, 1]];
   const yearMarks = [-500, -300, 1, 600, 1000, 1400, 1500, 1600, 1700, 1800, 1900, 1950];
   const altYearMarks = [-500, 1, 1000, 1500, 1700, 1900];
-  const atlasLayout = window.philosophyAtlasLayout || { schoolLanes: {} };
-  const landmarkIds = new Set(("socrates plato aristotle epicurus augustine aquinas machiavelli erasmus " +
-    "descartes locke hume kant hegel marx nietzsche frege husserl wittgenstein heidegger sartre beauvoir").split(" "));
-  const overviewSchools = [
-    "前苏格拉底哲学", "毕达哥拉斯传统", "埃利亚学派", "智者传统",
-    "苏格拉底传统", "柏拉图传统", "亚里士多德传统", "古代原子论",
-    "伊壁鸠鲁学派", "斯多葛学派", "皮浪主义", "新柏拉图主义",
-    "教父哲学", "阿拉伯语逍遥学传统", "伊斯兰凯拉姆", "中世纪犹太哲学", "经院哲学",
-    "文艺复兴人文主义", "共和主义", "怀疑主义传统", "理性主义", "经验主义",
-    "社会契约传统", "启蒙思想", "德国观念论", "马克思主义传统",
-    "分析哲学", "现象学", "存在主义", "实用主义", "精神分析", "女性主义思想",
-  ];
-  const compactSchools = [
-    "柏拉图传统", "亚里士多德传统", "经院哲学", "理性主义",
-    "经验主义", "分析哲学", "现象学", "存在主义",
-  ];
-  const overviewEdges = new Set(("socrates:plato plato:aristotle democritus:epicurus epicurus:lucretius " +
-    "plotinus:augustine avicenna:aquinas erasmus:thomas-more machiavelli:guicciardini descartes:spinoza " +
-    "locke:berkeley berkeley:hume hume:kant kant:fichte fichte:schelling kant:hegel hegel:marx " +
-    "schopenhauer:nietzsche frege:russell russell:wittgenstein husserl:heidegger heidegger:sartre " +
-    "peirce:james james:dewey leibniz:nietzsche nietzsche:foucault marx:engels marx:lukacs " +
-    "engels:lenin freud:lacan saussure:lacan levi-strauss:derrida freud:marcuse foucault:butler").split(" "));
+  const atlasLayout = window.philosophyAtlasLayout;
+  const { traditions, layouts } = window.philosophyAtlasData;
+  const titles = new Map(traditions.map(({ id, title }) => [id, title]));
+  const landmarkIds = new Set(layouts.history.landmarkIds);
+  const overviewSchools = layouts.history.overviewTraditionIds.map(id => titles.get(id));
+  const compactSchools = layouts.history.compactTraditionIds.map(id => titles.get(id));
   const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
   const home = () => ({ x: .5, y: .5, z: 1, v: 1 });
   const zoomLimits = [5.3, 17.5, 52];
@@ -228,10 +212,9 @@
       era: person.era,
     }));
     const edges = data.edges.map((edge, index) => ({
-      ...edge, id: edge.from + ":" + edge.to, a: edge.from, b: edge.to,
+      ...edge, a: edge.from, b: edge.to,
       name: edgeLabel(edge, byId), arrow: true,
       curve: edge.type === "回应" ? -.16 : (index % 2 === 0 ? .10 : -.10),
-      main: overviewEdges.has(edge.from + ":" + edge.to),
     }));
     const regions = Array.from(taxonomy.schools.values(), (school, i) => {
       const ids = [...school.members.keys()];

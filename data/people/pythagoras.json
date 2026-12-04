@@ -1,0 +1,83 @@
+{
+  "id": "pythagoras",
+  "name": "毕达哥拉斯",
+  "shortName": "毕达哥拉斯",
+  "latin": "Pythagoras",
+  "aliases": [
+    "毕达哥拉"
+  ],
+  "born": -570,
+  "died": -490,
+  "dates": "约前570–约前490",
+  "era": "ancient",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/pythagoras/",
+  "color": "#90c6bd",
+  "featuredWorkTitles": [
+    "早期证词与诗歌残篇",
+    "亚里士多德论毕达哥拉斯派"
+  ],
+  "themes": [
+    {
+      "id": "pythagoras:life",
+      "title": "灵魂与生活方式",
+      "guide": "",
+      "workIds": [
+        "pythagoras:work:witness"
+      ],
+      "color": "#b4c594"
+    },
+    {
+      "id": "pythagoras:number-topic",
+      "title": "学派与数的解释",
+      "guide": "",
+      "workIds": [
+        "pythagoras:work:school",
+        "pythagoras:work:witness"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "pythagoras:discipline-custom",
+      "title": "仪式、沉默与生活训练",
+      "guide": "",
+      "workIds": [
+        "pythagoras:work:witness"
+      ]
+    },
+    {
+      "id": "pythagoras:teaching-community",
+      "title": "教师、追随者与传承",
+      "guide": "",
+      "workIds": [
+        "pythagoras:work:witness"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "pythagoras:work:witness",
+      "title": "早期证词与诗歌残篇",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "早期目击材料很少，色诺芬尼的讽刺诗和后世学派记载须分别看待。",
+      "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "pythagoras:work:school",
+      "title": "亚里士多德论毕达哥拉斯派",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "《形而上学》第一卷第五章明确以群体为叙述对象。",
+      "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

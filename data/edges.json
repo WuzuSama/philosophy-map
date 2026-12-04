@@ -1,0 +1,1870 @@
+[
+  {
+    "id": "heraclitus->plato",
+    "fromPerson": "heraclitus",
+    "toPerson": "plato",
+    "fromNode": null,
+    "toNode": "plato:catalog:%E5%85%8B%E6%8B%89%E5%BA%95%E9%B2%81",
+    "type": "回应",
+    "note": "柏拉图在《克拉底鲁》中用河流之喻呈现事物持续变动的看法，并在篇末追问这样的变化如何影响知识的可能性。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/heraclitus/#:~:text=like%20Plato%20in%20the%20Cratylus",
+    "reference": {
+      "label": "SEP · 赫拉克利特 §3.1",
+      "kind": "secondary",
+      "work": "克拉底鲁"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "socrates->plato",
+    "fromPerson": "socrates",
+    "toPerson": "plato",
+    "fromNode": null,
+    "toNode": null,
+    "type": "师承",
+    "note": "柏拉图追随苏格拉底，在对话中借苏格拉底的诘问考察德性与知识。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/plato/#:~:text=the%20lessons%20he%20learned%20from%20his%20teacher",
+    "reference": {
+      "label": "SEP · 柏拉图 §4",
+      "kind": "secondary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "plato->aristotle",
+    "fromPerson": "plato",
+    "toPerson": "aristotle",
+    "fromNode": null,
+    "toNode": null,
+    "type": "师承",
+    "note": "亚里士多德约十七岁到雅典，在柏拉图学园学习近二十年，直到柏拉图去世后离开。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/aristotle/#:~:text=to%20study%20in%20Plato%E2%80%99s%20Academy",
+    "reference": {
+      "label": "SEP · 亚里士多德 §1",
+      "kind": "secondary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "democritus->epicurus",
+    "fromPerson": "democritus",
+    "toPerson": "epicurus",
+    "fromNode": null,
+    "toNode": null,
+    "type": "承接",
+    "note": "伊壁鸠鲁沿用原子与虚空解释自然，重新说明原子的运动。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/epicurus/#:~:text=above%20all%20Democritus",
+    "reference": {
+      "label": "SEP · 伊壁鸠鲁 §3",
+      "kind": "secondary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "epicurus->lucretius",
+    "fromPerson": "epicurus",
+    "toPerson": "lucretius",
+    "fromNode": null,
+    "toNode": "lucretius:work:nature",
+    "type": "承接",
+    "note": "卢克莱修在《物性论》中阐述伊壁鸠鲁的原子论，并讨论对死亡的恐惧。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/lucretius/#:~:text=Lucretius%20writes%20in%20Latin%20verse",
+    "reference": {
+      "label": "SEP · 卢克莱修 §3–4",
+      "kind": "secondary",
+      "work": "物性论"
+    },
+    "additionalReference": {
+      "label": "卢克莱修 · 《物性论》IV.469–521 · 文本参照",
+      "kind": "primary",
+      "work": "物性论",
+      "url": "https://classics.mit.edu/Carus/nature_things.4.iv.html"
+    }
+  },
+  {
+    "id": "socrates->epictetus",
+    "fromPerson": "socrates",
+    "toPerson": "epictetus",
+    "fromNode": null,
+    "toNode": "epictetus:work:catalogue-1",
+    "type": "承接",
+    "note": "爱比克泰德用柏拉图笔下苏格拉底的言行说明人怎样坚持自己的判断。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/epictetus/#:~:text=The%20example%20of%20Socrates%20serves%20to%20remind",
+    "reference": {
+      "label": "SEP · 爱比克泰德 §4",
+      "kind": "secondary",
+      "work": "谈话录（阿里安记录）"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "plato->plotinus",
+    "fromPerson": "plato",
+    "toPerson": "plotinus",
+    "fromNode": null,
+    "toNode": "plotinus:work:enneads",
+    "type": "承接",
+    "note": "普罗提诺把太一与《理想国》的善及《巴门尼德》的“一”联系起来。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/plotinus/#:~:text=First%20Hypothesis%20of%20Plato%E2%80%99s%20Parmenides",
+    "reference": {
+      "label": "SEP · 普罗提诺 §7",
+      "kind": "secondary",
+      "work": "九章集"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "plotinus->augustine",
+    "fromPerson": "plotinus",
+    "toPerson": "augustine",
+    "fromNode": null,
+    "toNode": null,
+    "type": "承接",
+    "note": "奥古斯丁承接普罗提诺对感觉的理解，强调灵魂主动察觉身体的变化。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/augustine/#:~:text=active%20awareness%20of%20affections%20undergone%20by%20the%20body",
+    "reference": {
+      "label": "SEP · 奥古斯丁 §6",
+      "kind": "secondary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "aristotle->avicenna",
+    "fromPerson": "aristotle",
+    "toPerson": "avicenna",
+    "fromNode": null,
+    "toNode": "avicenna:catalog:%E6%B2%BB%E7%96%97%E8%AE%BA",
+    "type": "承接",
+    "note": "伊本·西那在《治疗论》中重新组织亚里士多德传统中的逻辑学、自然哲学和形而上学。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/ibn-sina/#:~:text=his%20major%20work%2C%20The%20Cure",
+    "reference": {
+      "label": "SEP · 伊本·西那 §1",
+      "kind": "secondary",
+      "work": "治疗论"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "aristotle->averroes",
+    "fromPerson": "aristotle",
+    "toPerson": "averroes",
+    "fromNode": null,
+    "toNode": "averroes:work:long-de-anima",
+    "type": "承接",
+    "note": "阿威罗伊在《论灵魂》的大注疏里接续亚里士多德对理智的讨论。他把理智理解为一种分离的能力，同时追问个别的人怎样能借它思想。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/ibn-rushd/#:~:text=as%20set%20out%20in%20the%20Long%20Commentary",
+    "reference": {
+      "label": "SEP · 阿威罗伊 §5 心理学",
+      "kind": "secondary",
+      "work": "对《论灵魂》的大注疏"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "avicenna->aquinas",
+    "fromPerson": "avicenna",
+    "toPerson": "aquinas",
+    "fromNode": null,
+    "toNode": "aquinas:work:summa",
+    "type": "承接",
+    "note": "阿奎那借用伊本·西那讨论的内感官，说明动物怎样辨识对自身有利或有害的事物。",
+    "main": true,
+    "source": "https://www.newadvent.org/summa/1078.htm#article4",
+    "reference": {
+      "label": "《神学大全》I，第 78 问，第 4 条",
+      "kind": "primary",
+      "work": "神学大全"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "averroes->aquinas",
+    "fromPerson": "averroes",
+    "toPerson": "aquinas",
+    "fromNode": null,
+    "toNode": "aquinas:work:intellect",
+    "type": "回应",
+    "note": "阿奎那在论理智统一性的著作中，反驳所有人共享同一可能理智的看法。",
+    "main": false,
+    "source": "https://isidore.co/aquinas/english/DeUnitateIntellectus.htm",
+    "reference": {
+      "label": "《论理智的统一性》第一章及第五章",
+      "kind": "primary",
+      "work": "论理智的统一性"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "lucretius->montaigne",
+    "fromPerson": "lucretius",
+    "toPerson": "montaigne",
+    "fromNode": null,
+    "toNode": "montaigne:work:essays",
+    "type": "承接",
+    "note": "蒙田在《为雷蒙·塞邦辩护》中借重卢克莱修和伊壁鸠鲁传统，考察世界是否只有一个，也借此追问人能对宇宙作出多确定的判断。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/montaigne/#:~:text=He%20owes%20his%20cosmological%20freedom",
+    "reference": {
+      "label": "SEP · 蒙田 §3",
+      "kind": "secondary",
+      "work": "随笔集"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "socrates->montaigne",
+    "fromPerson": "socrates",
+    "toPerson": "montaigne",
+    "fromNode": null,
+    "toNode": "montaigne:work:essays",
+    "type": "承接",
+    "note": "蒙田借苏格拉底不断发问的形象，说明交谈如何锻炼判断。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/montaigne/#:~:text=Socrates%20is%20always%20asking%20questions",
+    "reference": {
+      "label": "SEP · 蒙田 §3",
+      "kind": "secondary",
+      "work": "随笔集"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "machiavelli->rousseau",
+    "fromPerson": "machiavelli",
+    "toPerson": "rousseau",
+    "fromNode": null,
+    "toNode": "rousseau:work:social-contract",
+    "type": "回应",
+    "note": "卢梭在《社会契约论》第三卷第六章把《君主论》读作为人民揭示君主手段的书。",
+    "main": false,
+    "source": "https://earlymoderntexts.com/assets/pdfs/rousseau1762book3.pdf",
+    "reference": {
+      "label": "《社会契约论》第三卷第六章",
+      "kind": "primary",
+      "work": "社会契约论"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "plato->leibniz",
+    "fromPerson": "plato",
+    "toPerson": "leibniz",
+    "fromNode": null,
+    "toNode": "leibniz:work:new-essays",
+    "type": "承接",
+    "note": "莱布尼茨在《人类理解新论》开篇讨论观念起源时，将自己置于柏拉图一边，主张心灵具有先天倾向。",
+    "main": false,
+    "source": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book1.pdf#page=1",
+    "reference": {
+      "label": "《人类理解新论》序言",
+      "kind": "primary",
+      "work": "人类理解新论"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "aristotle->bacon",
+    "fromPerson": "aristotle",
+    "toPerson": "bacon",
+    "fromNode": null,
+    "toNode": "bacon:work:organum",
+    "type": "回应",
+    "note": "培根在《新工具》中质疑以三段论探究自然的传统，主张通过归纳逐步形成公理。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/francis-bacon/#:~:text=The%20aim%20of%20Bacon%E2%80%99s%20induction",
+    "reference": {
+      "label": "SEP · 培根 §4.2",
+      "kind": "secondary",
+      "work": "新工具"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "bacon->voltaire",
+    "fromPerson": "bacon",
+    "toPerson": "voltaire",
+    "fromNode": null,
+    "toNode": "voltaire:work:letters",
+    "type": "承接",
+    "note": "伏尔泰在《哲学通信》第十二篇推介培根，把他视作实验哲学的先驱。",
+    "main": false,
+    "source": "https://fr.wikisource.org/wiki/Lettres_philosophiques/Lettre_12",
+    "reference": {
+      "label": "《哲学通信》第十二篇",
+      "kind": "primary",
+      "work": "哲学通信"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "descartes->hobbes",
+    "fromPerson": "descartes",
+    "toPerson": "hobbes",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "霍布斯在《第一哲学沉思集》第三组反驳中追问，从“我思”能否判定思维者是非物质的。",
+    "main": false,
+    "source": "https://www.earlymoderntexts.com/assets/pdfs/descartes1642_2.pdf",
+    "reference": {
+      "label": "《第一哲学沉思集》第三组反驳，第 2 条",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "descartes->spinoza",
+    "fromPerson": "descartes",
+    "toPerson": "spinoza",
+    "fromNode": null,
+    "toNode": "spinoza:catalog:%E7%AC%9B%E5%8D%A1%E5%B0%94%E5%93%B2%E5%AD%A6%E5%8E%9F%E7%90%86",
+    "type": "承接",
+    "note": "斯宾诺莎在《笛卡尔哲学原理》中用定义、公理和命题重述笛卡尔的部分哲学。",
+    "main": true,
+    "source": "https://www.iliesi.cnr.it/spinoza/principia/principia_xhtml.html",
+    "reference": {
+      "label": "《笛卡尔哲学原理》正文",
+      "kind": "primary",
+      "work": "笛卡尔哲学原理"
+    },
+    "additionalReference": {
+      "label": "《伦理学》V，序言",
+      "kind": "primary",
+      "work": "伦理学",
+      "url": "https://earlymoderntexts.com/assets/pdfs/spinoza1665part5.pdf"
+    }
+  },
+  {
+    "id": "locke->leibniz",
+    "fromPerson": "locke",
+    "toPerson": "leibniz",
+    "fromNode": null,
+    "toNode": "leibniz:work:new-essays",
+    "type": "回应",
+    "note": "莱布尼茨在《人类理解新论》中回应洛克的《人类理解论》，为心灵具有先天倾向的主张辩护。",
+    "main": false,
+    "source": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book1.pdf#page=1",
+    "reference": {
+      "label": "《人类理解新论》序言",
+      "kind": "primary",
+      "work": "人类理解新论"
+    },
+    "additionalReference": {
+      "label": "原著 · 莱布尼茨《人类理智新论》序言、第一卷第1章",
+      "kind": "primary",
+      "work": "人类理智新论",
+      "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book1.pdf"
+    }
+  },
+  {
+    "id": "locke->berkeley",
+    "fromPerson": "locke",
+    "toPerson": "berkeley",
+    "fromNode": null,
+    "toNode": "berkeley:work:human-knowledge-principles",
+    "type": "回应",
+    "note": "贝克莱在《人类知识原理》导言中质疑洛克的抽象观念说，用三角形为例考察这种观念如何可能。",
+    "main": true,
+    "source": "https://en.wikisource.org/wiki/A_Treatise_Concerning_the_Principles_of_Human_Knowledge/Author%27s_Introduction",
+    "reference": {
+      "label": "《人类知识原理》导言 §10–16",
+      "kind": "primary",
+      "work": "人类知识原理"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "locke->voltaire",
+    "fromPerson": "locke",
+    "toPerson": "voltaire",
+    "fromNode": null,
+    "toNode": "voltaire:work:letters",
+    "type": "承接",
+    "note": "伏尔泰在《哲学通信》第十三篇介绍洛克对天赋观念的批评及对认识限度的考察。",
+    "main": false,
+    "source": "https://fr.wikisource.org/wiki/Lettres_philosophiques/Lettre_13",
+    "reference": {
+      "label": "《哲学通信》第十三篇",
+      "kind": "primary",
+      "work": "哲学通信"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "berkeley->hume",
+    "fromPerson": "berkeley",
+    "toPerson": "hume",
+    "fromNode": null,
+    "toNode": "hume:work:treatise",
+    "type": "承接",
+    "note": "休谟在《人性论》第一卷承接贝克莱对抽象观念的批评，讨论个别观念如何借词语获得一般意义。",
+    "main": true,
+    "source": "https://davidhume.org/texts/t/1/1/7",
+    "reference": {
+      "label": "《人性论》第一卷第一编第七节",
+      "kind": "primary",
+      "work": "人性论"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hobbes->rousseau",
+    "fromPerson": "hobbes",
+    "toPerson": "rousseau",
+    "fromNode": null,
+    "toNode": "rousseau:work:social-contract",
+    "type": "回应",
+    "note": "卢梭在《社会契约论》中承接主权问题，同时反对霍布斯让代表者行使主权的方案。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/rousseau/#:~:text=rejection%20of%20the%20notion%20of%20representative%20sovereignty",
+    "reference": {
+      "label": "SEP · 卢梭 §6",
+      "kind": "secondary",
+      "work": "社会契约论"
+    },
+    "additionalReference": {
+      "label": "原著 · 卢梭《论人类不平等的起源和基础》第一部分",
+      "kind": "primary",
+      "work": "论人类不平等的起源和基础",
+      "url": "https://files.ethz.ch/isn/125494/5019_Rousseau_Discourse_on_the_Origin_of_Inequality.pdf"
+    }
+  },
+  {
+    "id": "rousseau->wollstonecraft",
+    "fromPerson": "rousseau",
+    "toPerson": "wollstonecraft",
+    "fromNode": null,
+    "toNode": "wollstonecraft:work:rights",
+    "type": "回应",
+    "note": "沃斯通克拉夫特在《女权辩护》中批评《爱弥儿》中的女子教育，质疑把取悦男子当作培养女性的目的。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/wollstonecraft/#:~:text=most%20notably%20Rousseau%E2%80%99s%20Emile",
+    "reference": {
+      "label": "SEP · 沃斯通克拉夫特 §3",
+      "kind": "secondary",
+      "work": "女权辩护"
+    },
+    "additionalReference": {
+      "label": "《女权辩护》第五章第一节，论卢梭",
+      "kind": "primary",
+      "work": "女权辩护",
+      "url": "https://mural.uv.es/mgimar/chapter5.htm"
+    }
+  },
+  {
+    "id": "rousseau->kant",
+    "fromPerson": "rousseau",
+    "toPerson": "kant",
+    "fromNode": null,
+    "toNode": "kant:work:groundwork",
+    "type": "承接",
+    "note": "康德在《道德形而上学奠基》中提出由理性者普遍立法的目的王国。这一构想与卢梭对公意和共同立法的讨论有关。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/rousseau/#:~:text=the%20so%2Dcalled%20formula%20of%20the%20kingdom%20of%20ends",
+    "reference": {
+      "label": "SEP · 卢梭 §6",
+      "kind": "secondary",
+      "work": "道德形而上学奠基"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hume->kant",
+    "fromPerson": "hume",
+    "toPerson": "kant",
+    "fromNode": null,
+    "toNode": "kant:work:prolegomena",
+    "type": "回应",
+    "note": "康德在《未来形而上学导论》序言中回顾，休谟对因果必然性的追问改变了他的研究方向。",
+    "main": true,
+    "source": "https://korpora.org/kant/aa04/260.html",
+    "reference": {
+      "label": "《未来形而上学导论》序言，AA IV, 260",
+      "kind": "primary",
+      "work": "未来形而上学导论"
+    },
+    "additionalReference": {
+      "label": "《未来形而上学导论》序言 AA 4:257–260；§§27–30",
+      "kind": "primary",
+      "work": "未来形而上学导论",
+      "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1783_1.pdf"
+    }
+  },
+  {
+    "id": "kant->hegel",
+    "fromPerson": "kant",
+    "toPerson": "hegel",
+    "fromNode": null,
+    "toNode": "hegel:work:difference",
+    "type": "回应",
+    "note": "黑格尔在比较费希特与谢林的体系时，讨论如何把康德的先验观念论发展为系统哲学。",
+    "main": true,
+    "source": "https://www.marxists.org/reference/archive/hegel/works/fs/ch03.htm",
+    "reference": {
+      "label": "《费希特与谢林哲学体系的差异》比较章",
+      "kind": "primary",
+      "work": "费希特与谢林哲学体系的差异"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "kant->schopenhauer",
+    "fromPerson": "kant",
+    "toPerson": "schopenhauer",
+    "fromNode": null,
+    "toNode": "schopenhauer:work:will-representation",
+    "type": "承接",
+    "note": "叔本华从康德对认识限度的分析出发，追问能否用因果概念把经验之外的物自身当作感觉的原因。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/schopenhauer/#:~:text=as%20the%20cause%20of%20our%20sensations",
+    "reference": {
+      "label": "SEP · 叔本华 §3",
+      "kind": "secondary",
+      "work": "作为意志和表象的世界"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hegel->marx",
+    "fromPerson": "hegel",
+    "toPerson": "marx",
+    "fromNode": null,
+    "toNode": "marx:work:critique-hegel-state-book",
+    "type": "回应",
+    "note": "马克思在《黑格尔法哲学批判》中重新考察国家与市民社会的关系。",
+    "main": true,
+    "source": "https://www.marxists.org/archive/marx/works/1843/critique-hpr/ch03.htm",
+    "reference": {
+      "label": "《黑格尔法哲学批判》国家与市民社会的分离",
+      "kind": "primary",
+      "work": "黑格尔法哲学批判"
+    },
+    "additionalReference": {
+      "label": "原著 · 马克思对 §§261–262 的逐段评注",
+      "kind": "primary",
+      "work": "黑格尔法哲学批判",
+      "url": "https://www.marxists.org/archive/marx/works/1843/critique-hpr/ch01.htm"
+    }
+  },
+  {
+    "id": "hegel->kierkegaard",
+    "fromPerson": "hegel",
+    "toPerson": "kierkegaard",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "克尔凯郭尔在丹麦有关黑格尔哲学的论争中追问，抽象体系怎样面对一个具体的人正在经历的生存问题。争论也涉及丹麦的黑格尔主义者。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/kierkegaard/#:~:text=responding%20specifically%20to%20debates",
+    "reference": {
+      "label": "SEP · 克尔凯郭尔 §4",
+      "kind": "secondary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "schopenhauer->nietzsche",
+    "fromPerson": "schopenhauer",
+    "toPerson": "nietzsche",
+    "fromNode": null,
+    "toNode": "nietzsche:work:genealogy",
+    "type": "回应",
+    "note": "尼采在《论道德的谱系》中把叔本华的伦理学也纳入对禁欲理想的追问。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/nietzsche/#:~:text=in%20Schopenhauer%E2%80%99s%20ethics",
+    "reference": {
+      "label": "SEP · 尼采 §2",
+      "kind": "secondary",
+      "work": "论道德的谱系"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "kant->peirce",
+    "fromPerson": "kant",
+    "toPerson": "peirce",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "皮尔士从青年时期研读《纯粹理性批判》，并把康德留下的认识问题带进自己对逻辑和科学方法的讨论。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/peirce/#:~:text=and%20continuing%20with%20Kant%E2%80%99s%20Critique%20of%20Pure%20Reason",
+    "reference": {
+      "label": "SEP · 皮尔士 §1",
+      "kind": "secondary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "peirce->james",
+    "fromPerson": "peirce",
+    "toPerson": "james",
+    "fromNode": null,
+    "toNode": "james:work:pragmatism",
+    "type": "承接",
+    "note": "詹姆斯借用皮尔士以实践后果澄清观念的原则，又将它推广到真理问题。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/pragmatism/#:~:text=practical%20difference",
+    "reference": {
+      "label": "SEP · 实用主义 §2.2",
+      "kind": "secondary",
+      "work": "实用主义"
+    },
+    "additionalReference": {
+      "label": "詹姆斯 · 《实用主义》第二讲，实用方法与争议后果 · 文本参照",
+      "kind": "primary",
+      "work": "实用主义",
+      "url": "https://brocku.ca/MeadProject/James/James_1907/James_1907_02.html"
+    }
+  },
+  {
+    "id": "james->dewey",
+    "fromPerson": "james",
+    "toPerson": "dewey",
+    "fromNode": null,
+    "toNode": null,
+    "type": "承接",
+    "note": "杜威继承詹姆斯对学院哲学的批评，将探究的用途和价值放在实际经验与社会条件中考察。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/dewey/#:~:text=Following%20William%20James%2C%20Dewey%20thought%20philosophy",
+    "reference": {
+      "label": "SEP · 杜威，条目导言",
+      "kind": "secondary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "frege->russell",
+    "fromPerson": "frege",
+    "toPerson": "russell",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "罗素致信弗雷格，指出《算术基本规律》的体系会导出悖论。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/russell-paradox/#:~:text=Russell%20wrote%20to%20Frege%20with%20news%20of%20the%20paradox",
+    "reference": {
+      "label": "SEP · 罗素悖论 §2.4",
+      "kind": "secondary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "russell->wittgenstein",
+    "fromPerson": "russell",
+    "toPerson": "wittgenstein",
+    "fromNode": null,
+    "toNode": null,
+    "type": "师承",
+    "note": "维特根斯坦于1911年赴剑桥向罗素学习，两人围绕逻辑基础持续讨论。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/wittgenstein/#:~:text=During%20his%20years%20in%20Cambridge%2C%20from%201911%20to%201913",
+    "reference": {
+      "label": "SEP · 维特根斯坦 §1",
+      "kind": "secondary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "frege->wittgenstein",
+    "fromPerson": "frege",
+    "toPerson": "wittgenstein",
+    "fromNode": null,
+    "toNode": "wittgenstein:work:tractatus",
+    "type": "承接",
+    "note": "维特根斯坦在《逻辑哲学论》序言中明确提到弗雷格的著作推动了自己的思考，随后以命题、语言和逻辑为线索展开论证。",
+    "main": false,
+    "source": "https://en.wikisource.org/wiki/Tractatus_Logico-Philosophicus/Preface",
+    "reference": {
+      "label": "《逻辑哲学论》序言",
+      "kind": "primary",
+      "work": "逻辑哲学论"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "descartes->husserl",
+    "fromPerson": "descartes",
+    "toPerson": "husserl",
+    "fromNode": null,
+    "toNode": "husserl:work:meditations",
+    "type": "回应",
+    "note": "胡塞尔重访笛卡尔由第一人称出发的思路，重新提出意识与客观世界的关系问题。",
+    "main": false,
+    "source": "https://plato.stanford.edu/archives/spr2024/entries/husserl/#:~:text=Among%20those%20who%20influenced%20him%20in%20this%20regard",
+    "reference": {
+      "label": "SEP · 胡塞尔 §2 现象学方法（存档版）",
+      "kind": "secondary",
+      "work": "笛卡尔式的沉思"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "husserl->heidegger",
+    "fromPerson": "husserl",
+    "toPerson": "heidegger",
+    "fromNode": null,
+    "toNode": "heidegger:work:being",
+    "type": "师承",
+    "note": "海德格尔曾任胡塞尔的助手，与他合开现象学研讨班，并将《存在与时间》题献给他。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/heidegger/#:~:text=assistant%20in%201919",
+    "reference": {
+      "label": "SEP · 海德格尔 §1",
+      "kind": "secondary",
+      "work": "存在与时间"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "kierkegaard->heidegger",
+    "fromPerson": "kierkegaard",
+    "toPerson": "heidegger",
+    "fromNode": null,
+    "toNode": "heidegger:work:being",
+    "type": "承接",
+    "note": "海德格尔沿用克尔凯郭尔的“重复”，讨论人如何重新承担继承而来的生存可能。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/heidegger/#:~:text=Following%20Kierkegaard%2C%20Heidegger%20calls",
+    "reference": {
+      "label": "SEP · 海德格尔 §2.5",
+      "kind": "secondary",
+      "work": "存在与时间"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "heidegger->sartre",
+    "fromPerson": "heidegger",
+    "toPerson": "sartre",
+    "fromNode": null,
+    "toNode": "sartre:work:being",
+    "type": "回应",
+    "note": "萨特从海德格尔的“此在”出发，在《存在与虚无》中重新讨论人的自由。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/sartre/#:~:text=his%20gloss%20on%20Heidegger%E2%80%99s%20conception%20of%20Dasein",
+    "reference": {
+      "label": "SEP · 萨特，《存在与虚无》段落",
+      "kind": "secondary",
+      "work": "存在与虚无"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "husserl->sartre",
+    "fromPerson": "husserl",
+    "toPerson": "sartre",
+    "fromNode": null,
+    "toNode": null,
+    "type": "承接",
+    "note": "萨特专文讨论胡塞尔的意向性，用意识总是指向某物来说明意识与世界的联系。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/sartre/#:~:text=documents%20his%20enthusiastic%20discovery%20of%20intentionality",
+    "reference": {
+      "label": "SEP · 萨特，现象学段落",
+      "kind": "secondary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "husserl->beauvoir",
+    "fromPerson": "husserl",
+    "toPerson": "beauvoir",
+    "fromNode": null,
+    "toNode": null,
+    "type": "承接",
+    "note": "波伏瓦借用胡塞尔的意向性概念，讨论人在发现世界意义的同时怎样赋予它意义。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/beauvoir/#:~:text=The%20Husserl%20appealed%20to%20is%20the%20Husserl",
+    "reference": {
+      "label": "SEP · 波伏瓦 §5",
+      "kind": "secondary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hegel->beauvoir",
+    "fromPerson": "hegel",
+    "toPerson": "beauvoir",
+    "fromNode": null,
+    "toNode": "beauvoir:work:second",
+    "type": "承接",
+    "note": "波伏瓦改造黑格尔的主奴辩证法，在《第二性》中追问女性如何被置为他者，以及怎样理解承认的条件。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/beauvoir/#:~:text=Beauvoir%E2%80%99s%20notion%20of%20the%20Other%20is%20based",
+    "reference": {
+      "label": "SEP · 波伏瓦 §7",
+      "kind": "secondary",
+      "work": "第二性"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "erasmus->thomas-more",
+    "fromPerson": "erasmus",
+    "toPerson": "thomas-more",
+    "fromNode": null,
+    "toNode": null,
+    "type": "交往",
+    "note": "伊拉斯谟将《愚人颂》题献给莫尔。在题献信里，他用莫尔的姓氏和希腊语里表示愚蠢的词作双关，说明这篇讽刺为何以愚人为题。",
+    "main": true,
+    "source": "https://en.wikisource.org/wiki/The_Praise_of_Folly/Erasmus_of_Rotterdam_to_his_friend_Thomas_More",
+    "reference": {
+      "label": "《愚人颂》题献信",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "machiavelli->guicciardini",
+    "fromPerson": "machiavelli",
+    "toPerson": "guicciardini",
+    "fromNode": null,
+    "toNode": "guicciardini:work:discourses",
+    "type": "回应",
+    "note": "圭恰迪尼逐篇评议《论李维》。在评论第一卷第一篇时，他用早期罗马的建城条件检验马基雅维利对城市起源的区分。",
+    "main": true,
+    "source": "https://guicciardini.letteraturaoperaomnia.org/guicciardini_considerazioni_intorno_ai_discorsi_del_machiavelli.html#:~:text=Nel%20primo%20Discorso",
+    "reference": {
+      "label": "《论马基雅维利的〈论李维〉》第一卷第一篇",
+      "kind": "primary",
+      "work": "论马基雅维利的《论李维》"
+    },
+    "additionalReference": {
+      "label": "圭恰迪尼 · 《论马基雅维利的〈论李维〉》评 I.4 · 文本参照",
+      "kind": "primary",
+      "work": "论马基雅维利的《论李维》",
+      "url": "https://guicciardini.letteraturaoperaomnia.org/guicciardini_considerazioni_intorno_ai_discorsi_del_machiavelli.html"
+    }
+  },
+  {
+    "id": "plato->thomas-more",
+    "fromPerson": "plato",
+    "toPerson": "thomas-more",
+    "fromNode": null,
+    "toNode": "thomas-more:work:utopia",
+    "type": "回应",
+    "note": "莫尔借鉴柏拉图和西塞罗的对话形式，让《乌托邦》中的人物从不同立场讨论哲学能怎样进入城邦的政治生活。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/thomas-more/#:~:text=the%20dialogue%20forms%20of%20Plato%20and%20Cicero",
+    "reference": {
+      "label": "SEP · 托马斯·莫尔 §6",
+      "kind": "secondary",
+      "work": "乌托邦"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "kant->fichte",
+    "fromPerson": "kant",
+    "toPerson": "fichte",
+    "fromNode": null,
+    "toNode": "fichte:work:science",
+    "type": "承接",
+    "note": "费希特接受康德批判哲学对知识条件的追问，并试图从一个统一的哲学起点重建这套哲学。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/johann-fichte/#:~:text=new%2C%20more%20secure",
+    "reference": {
+      "label": "SEP《费希特》第 1 节",
+      "kind": "secondary",
+      "work": "全部知识学的基础"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "fichte->schelling",
+    "fromPerson": "fichte",
+    "toPerson": "schelling",
+    "fromNode": null,
+    "toNode": "schelling:work:catalogue-3",
+    "type": "回应",
+    "note": "早期谢林借费希特的自我与非我重新提出认识如何可能；在《哲学书简》中，他改问绝对者如何面对与之相对立的东西。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/schelling/#:~:text=his%20key%20worry%20about%20Fichte%E2%80%99s%20position",
+    "reference": {
+      "label": "SEP《谢林》第 2 节",
+      "kind": "secondary",
+      "work": "哲学书简"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "schelling->hegel",
+    "fromPerson": "schelling",
+    "toPerson": "hegel",
+    "fromNode": null,
+    "toNode": "hegel:work:difference",
+    "type": "回应",
+    "note": "黑格尔在这部早期著作中正面比较谢林和费希特怎样处理主体与客体的关系，并讨论谢林的原则为何走得更远。",
+    "main": false,
+    "source": "https://www.marxists.org/reference/archive/hegel/works/fs/ch03.htm",
+    "reference": {
+      "label": "《费希特与谢林哲学体系的差异》比较章",
+      "kind": "primary",
+      "work": "费希特与谢林哲学体系的差异"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "marx->engels",
+    "fromPerson": "marx",
+    "toPerson": "engels",
+    "fromNode": null,
+    "toNode": "engels:work:manifesto",
+    "type": "交往",
+    "note": "《共产党宣言》由两人合著。1872 年德文版序言仍由两人共同署名，并据巴黎公社的经验说明哪些实践判断需要调整。",
+    "main": true,
+    "source": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm",
+    "reference": {
+      "label": "马克思、恩格斯 · 1872 年德文版序言",
+      "kind": "primary",
+      "work": "共产党宣言"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "althusser->foucault",
+    "fromPerson": "althusser",
+    "toPerson": "foucault",
+    "fromNode": null,
+    "toNode": null,
+    "type": "师承",
+    "note": "福柯在巴黎高师受教于阿尔都塞。SEP 在生平与思想背景部分说明，福柯对马克思的兴趣受到这位老师阅读马克思的方式影响。两人的权力分析各有自己的对象。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/foucault/",
+    "reference": {
+      "label": "SEP · 福柯，生平与思想背景",
+      "kind": "secondary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "thales->aristotle",
+    "fromPerson": "thales",
+    "toPerson": "aristotle",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "亚里士多德在《形而上学》卷一第3章点名泰勒斯，并尝试重建他提出水为本原的理由。这是后世见证，泰勒斯的原著没有留存。",
+    "main": false,
+    "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+    "reference": {
+      "label": "《形而上学》I.3，983b",
+      "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+      "kind": "primary"
+    },
+    "additionalReference": null,
+    "title": "水为何被当作本原",
+    "label": "水为何被当作本原"
+  },
+  {
+    "id": "anaximander->aristotle",
+    "fromPerson": "anaximander",
+    "toPerson": "aristotle",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "《物理学》III.4 在讨论无穷是否有本原时点名阿那克西曼德。这段见证的措辞与如何还原早期学说仍有争议。",
+    "main": false,
+    "source": "https://classics.mit.edu/Aristotle/physics.3.iii.html",
+    "reference": {
+      "label": "《物理学》III.4，203b",
+      "url": "https://classics.mit.edu/Aristotle/physics.3.iii.html",
+      "kind": "primary"
+    },
+    "additionalReference": null,
+    "title": "论无穷时引述阿那克西曼德",
+    "label": "论无穷时引述阿那克西曼德"
+  },
+  {
+    "id": "pythagoras->heraclitus",
+    "fromPerson": "pythagoras",
+    "toPerson": "heraclitus",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "赫拉克利特在残篇 B40 点名毕达哥拉斯等四人，用他们的例子追问博学怎样通向理解。证词所及是这项批评及其指向。",
+    "main": false,
+    "source": "https://en.wikisource.org/wiki/Fragments_of_Heraclitus#Fragment_40",
+    "reference": {
+      "label": "赫拉克利特《残篇》DK 22 B40 · Burnet 英译",
+      "url": "https://en.wikisource.org/wiki/Fragments_of_Heraclitus#Fragment_40",
+      "kind": "primary"
+    },
+    "additionalReference": {
+      "label": "赫拉克利特 · 《残篇》DK 22 B40 · 残篇",
+      "kind": "primary",
+      "work": "残篇",
+      "url": "https://en.wikisource.org/wiki/Fragments_of_Heraclitus#Fragment_40"
+    },
+    "title": "博学足以使人理解吗",
+    "label": "博学足以使人理解吗"
+  },
+  {
+    "id": "parmenides->zeno-elea",
+    "fromPerson": "parmenides",
+    "toPerson": "zeno-elea",
+    "fromNode": null,
+    "toNode": null,
+    "type": "承接",
+    "note": "柏拉图《巴门尼德篇》让芝诺把自己的论证说成对反对巴门尼德者的反击。这条线依据柏拉图的叙述，传世的几种芝诺论证也有独立的问题。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/zeno-elea/",
+    "reference": {
+      "label": "SEP · 埃利亚的芝诺，《巴门尼德篇》128a–e",
+      "url": "https://plato.stanford.edu/entries/zeno-elea/",
+      "kind": "secondary"
+    },
+    "additionalReference": {
+      "label": "埃利亚的芝诺 · 《柏拉图《巴门尼德篇》的见证》127d–128d · 文本参照",
+      "kind": "primary",
+      "work": "柏拉图《巴门尼德篇》的见证",
+      "url": "https://classics.mit.edu/Plato/parmenides.html"
+    },
+    "title": "为一与多的争论辩护",
+    "label": "为一与多的争论辩护"
+  },
+  {
+    "id": "zeno-elea->aristotle",
+    "fromPerson": "zeno-elea",
+    "toPerson": "aristotle",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "亚里士多德在《物理学》VI.9 分别复述并回答二分、阿基里斯、飞矢与运动场论证，是重建芝诺运动悖论的重要见证。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/zeno-elea/",
+    "reference": {
+      "label": "SEP · 埃利亚的芝诺，《物理学》VI.9",
+      "url": "https://plato.stanford.edu/entries/zeno-elea/",
+      "kind": "secondary"
+    },
+    "additionalReference": null,
+    "title": "运动悖论如何论证",
+    "label": "运动悖论如何论证"
+  },
+  {
+    "id": "empedocles->aristotle",
+    "fromPerson": "empedocles",
+    "toPerson": "aristotle",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "《形而上学》卷一第3–4章区分物质来源与运动来源，用四根和爱争说明恩培多克勒的方案如何同时处理两类问题。",
+    "main": false,
+    "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+    "reference": {
+      "label": "《形而上学》I.3–4",
+      "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+      "kind": "primary"
+    },
+    "additionalReference": null,
+    "title": "四根与运动之因",
+    "label": "四根与运动之因"
+  },
+  {
+    "id": "anaxagoras->plato",
+    "fromPerson": "anaxagoras",
+    "toPerson": "plato",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "《斐多篇》97b–99d 让苏格拉底回忆阅读阿那克萨戈拉时的期待和失望，借此区分最好的理由与不可缺少的物质条件。",
+    "main": false,
+    "source": "https://classics.mit.edu/Plato/phaedo.html",
+    "reference": {
+      "label": "《斐多篇》97b–99d",
+      "url": "https://classics.mit.edu/Plato/phaedo.html",
+      "kind": "primary"
+    },
+    "additionalReference": null,
+    "title": "心灵能否解释事物为何如此",
+    "label": "心灵能否解释事物为何如此"
+  },
+  {
+    "id": "protagoras->plato",
+    "fromPerson": "protagoras",
+    "toPerson": "plato",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "《泰阿泰德篇》151e以后把人的尺度说同知识即感知联系起来，并先为普罗泰戈拉辩护，再检验这个主张的后果。",
+    "main": false,
+    "source": "https://classics.mit.edu/Plato/theatu.html",
+    "reference": {
+      "label": "《泰阿泰德篇》151e–171d",
+      "url": "https://classics.mit.edu/Plato/theatu.html",
+      "kind": "primary"
+    },
+    "additionalReference": null,
+    "title": "重构并检验尺度说",
+    "label": "重构并检验尺度说"
+  },
+  {
+    "id": "zeno-citium->epictetus",
+    "fromPerson": "zeno-citium",
+    "toPerson": "epictetus",
+    "fromNode": null,
+    "toNode": null,
+    "type": "承接",
+    "note": "基提翁的芝诺在雅典创立斯多亚学派。数百年后爱比克泰德在同一传统中把判断和选择发展为日常练习。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/stoicism/",
+    "reference": {
+      "label": "SEP · 斯多亚哲学",
+      "url": "https://plato.stanford.edu/entries/stoicism/",
+      "kind": "secondary"
+    },
+    "additionalReference": null,
+    "title": "斯多亚学派及其罗马时期实践",
+    "label": "斯多亚学派及其罗马时期实践"
+  },
+  {
+    "id": "sextus->montaigne",
+    "fromPerson": "sextus",
+    "toPerson": "montaigne",
+    "fromNode": null,
+    "toNode": null,
+    "type": "承接",
+    "note": "蒙田阅读塞克斯都，在《为雷蒙·塞邦辩护》中调用皮浪派论式来检验人类理性的自负。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/montaigne/",
+    "reference": {
+      "label": "SEP · 蒙田",
+      "url": "https://plato.stanford.edu/entries/montaigne/",
+      "kind": "secondary"
+    },
+    "additionalReference": null,
+    "title": "把古代怀疑论带入《随笔》",
+    "label": "把古代怀疑论带入《随笔》"
+  },
+  {
+    "id": "boethius->abelard",
+    "fromPerson": "boethius",
+    "toPerson": "abelard",
+    "fromNode": null,
+    "toNode": null,
+    "type": "承接",
+    "note": "阿伯拉尔在研习和评注传统逻辑文本时同波爱修斯的注疏争论，共相和语言解释由此进入他的论证。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/abelard/",
+    "reference": {
+      "label": "SEP · 阿伯拉尔，逻辑与形而上学",
+      "url": "https://plato.stanford.edu/entries/abelard/",
+      "kind": "secondary"
+    },
+    "additionalReference": null,
+    "title": "注疏传统中的逻辑问题",
+    "label": "注疏传统中的逻辑问题"
+  },
+  {
+    "id": "boethius->aquinas",
+    "fromPerson": "boethius",
+    "toPerson": "aquinas",
+    "fromNode": null,
+    "toNode": null,
+    "type": "承接",
+    "note": "阿奎那在对波爱修斯的评注中，专设问题讨论思辨科学怎样区分以及各种科学采用何种论证方法。",
+    "main": false,
+    "source": "https://www.corpusthomisticum.org/cbt.html",
+    "reference": {
+      "label": "阿奎那 · 《波爱修斯〈论三位一体〉注》",
+      "url": "https://www.corpusthomisticum.org/cbt.html",
+      "kind": "primary"
+    },
+    "additionalReference": null,
+    "title": "评注波爱修斯的《论三位一体》",
+    "label": "评注波爱修斯的《论三位一体》"
+  },
+  {
+    "id": "farabi->avicenna",
+    "fromPerson": "farabi",
+    "toPerson": "avicenna",
+    "fromNode": null,
+    "toNode": null,
+    "type": "承接",
+    "note": "阿维森纳在自传中叙述自己反复研读亚里士多德。阅读法拉比说明该书宗旨的著作后，他才理解了这本书所要处理的问题。",
+    "main": false,
+    "source": "https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/5/35446/files/2015/10/avicenna.pdf?bid=35446",
+    "reference": {
+      "label": "阿维森纳 · 自传",
+      "url": "https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/5/35446/files/2015/10/avicenna.pdf?bid=35446",
+      "kind": "primary"
+    },
+    "additionalReference": null,
+    "title": "怎样读懂《形而上学》的目的",
+    "label": "怎样读懂《形而上学》的目的"
+  },
+  {
+    "id": "farabi->maimonides",
+    "fromPerson": "farabi",
+    "toPerson": "maimonides",
+    "fromNode": null,
+    "toNode": null,
+    "type": "承接",
+    "note": "迈蒙尼德在给译者伊本·提本的信中推荐法拉比的著作。阅读建议留下了明确的接受证据。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/maimonides-islamic/",
+    "reference": {
+      "label": "SEP · 伊斯兰思想对迈蒙尼德的影响",
+      "url": "https://plato.stanford.edu/entries/maimonides-islamic/",
+      "kind": "secondary"
+    },
+    "additionalReference": null,
+    "title": "阿拉伯哲学著作的阅读与接受",
+    "label": "阿拉伯哲学著作的阅读与接受"
+  },
+  {
+    "id": "ghazali->averroes",
+    "fromPerson": "ghazali",
+    "toPerson": "averroes",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "加扎利在《哲学家的不连贯》中组织二十项批评，阿威罗伊又在《不连贯的不连贯》中逐项回应。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/al-ghazali/",
+    "reference": {
+      "label": "SEP · 加扎利",
+      "url": "https://plato.stanford.edu/entries/al-ghazali/",
+      "kind": "secondary"
+    },
+    "additionalReference": {
+      "label": "阿威罗伊 · 《不连贯的不连贯》第十七讨论，Van den Bergh 英译 I，第 318–320 页 · 文本参照",
+      "kind": "primary",
+      "work": "不连贯的不连贯",
+      "url": "https://muslimphilosophy.com/ir/tt/index.html"
+    },
+    "title": "《不连贯》与对它的反驳",
+    "label": "《不连贯》与对它的反驳"
+  },
+  {
+    "id": "anselm->hegel",
+    "fromPerson": "anselm",
+    "toPerson": "hegel",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "黑格尔在《哲学史讲演录》的经院哲学部分点名安瑟尔谟，重述并评价由思想过渡到存在的证明。",
+    "main": false,
+    "source": "https://www.marxists.org/reference/archive/hegel/works/hp/hpscholastic.htm",
+    "reference": {
+      "label": "《哲学史讲演录》· 安瑟尔谟",
+      "url": "https://www.marxists.org/reference/archive/hegel/works/hp/hpscholastic.htm",
+      "kind": "primary"
+    },
+    "additionalReference": null,
+    "title": "重读从思到存在的论证",
+    "label": "重读从思到存在的论证"
+  },
+  {
+    "id": "scotus->ockham",
+    "fromPerson": "scotus",
+    "toPerson": "ockham",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "司各脱把共同本性与个体化区分开来。奥卡姆在批评不同共相学说时，反对用实在事物中有别于个体的共同成分解释普遍谓述。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/medieval-haecceity/",
+    "reference": {
+      "label": "SEP · 中世纪的此性理论",
+      "url": "https://plato.stanford.edu/entries/medieval-haecceity/",
+      "kind": "secondary"
+    },
+    "additionalReference": null,
+    "title": "事物中是否有共同本性",
+    "label": "事物中是否有共同本性"
+  },
+  {
+    "id": "elisabeth->descartes",
+    "fromPerson": "elisabeth",
+    "toPerson": "descartes",
+    "fromNode": null,
+    "toNode": null,
+    "type": "交往",
+    "note": "伊丽莎白要求说明非广延的灵魂如何决定身体运动。笛卡尔在同年五月、六月的回信中区分理解身、心和二者结合所用的基本概念。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
+    "reference": {
+      "label": "SEP · 波希米亚的伊丽莎白，通信",
+      "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
+      "kind": "secondary"
+    },
+    "additionalReference": null,
+    "title": "1643 年的身心通信",
+    "label": "1643 年的身心通信"
+  },
+  {
+    "id": "pascal->voltaire",
+    "fromPerson": "pascal",
+    "toPerson": "voltaire",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "伏尔泰在《哲学通信》第二十五封逐条评论帕斯卡《思想录》，质疑他怎样描写人的处境及其悲惨。",
+    "main": false,
+    "source": "https://ebooks-bnr.com/ebooks/html/voltaire_lettres_philosophiques.htm#:~:text=Je%20vous%20envoie%20les%20remarques%20critiques",
+    "reference": {
+      "label": "《哲学通信》第二十五封 · 法文版",
+      "url": "https://ebooks-bnr.com/ebooks/html/voltaire_lettres_philosophiques.htm#:~:text=Je%20vous%20envoie%20les%20remarques%20critiques",
+      "kind": "primary"
+    },
+    "additionalReference": null,
+    "title": "致帕斯卡的第二十五封信",
+    "label": "致帕斯卡的第二十五封信"
+  },
+  {
+    "id": "montesquieu->hegel",
+    "fromPerson": "montesquieu",
+    "toPerson": "hegel",
+    "fromNode": null,
+    "toNode": null,
+    "type": "承接",
+    "note": "黑格尔在《法哲学原理》第3节及第261节附释点名孟德斯鸠，讨论法律与一个民族的制度和历史怎样相联。",
+    "main": false,
+    "source": "https://www.marxists.org/reference/archive/hegel/works/pr/philosophy-of-right.pdf",
+    "reference": {
+      "label": "《法哲学原理》§3、§261 附释",
+      "url": "https://www.marxists.org/reference/archive/hegel/works/pr/philosophy-of-right.pdf",
+      "kind": "primary"
+    },
+    "additionalReference": null,
+    "title": "法律应放回制度整体来理解",
+    "label": "法律应放回制度整体来理解"
+  },
+  {
+    "id": "bentham->mill",
+    "fromPerson": "bentham",
+    "toPerson": "mill",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "密尔在1838年的文章《边沁》中评价边沁分解制度和厘清术语的方法，也追问他的人的动机理论遗漏了什么。",
+    "main": false,
+    "source": "https://laits.utexas.edu/poltheory/jsmill/diss-disc/bentham/bentham.html",
+    "reference": {
+      "label": "密尔 · 《边沁》",
+      "url": "https://laits.utexas.edu/poltheory/jsmill/diss-disc/bentham/bentham.html",
+      "kind": "primary"
+    },
+    "additionalReference": null,
+    "title": "功利主义的分析方法及其局限",
+    "label": "功利主义的分析方法及其局限"
+  },
+  {
+    "id": "bentham->foucault",
+    "fromPerson": "bentham",
+    "toPerson": "foucault",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "福柯在《规训与惩罚》第三部分第三章分析边沁的环形监视方案，把建筑配置与持续自我约束的机制联系起来。",
+    "main": false,
+    "source": "https://web.colby.edu/pl422-spring22/files/2022/01/Foucault-Panopticism.pdf",
+    "reference": {
+      "label": "《规训与惩罚》· 全景敞视主义",
+      "url": "https://web.colby.edu/pl422-spring22/files/2022/01/Foucault-Panopticism.pdf",
+      "kind": "primary"
+    },
+    "additionalReference": null,
+    "title": "全景敞视如何成为纪律的模型",
+    "label": "全景敞视如何成为纪律的模型"
+  },
+  {
+    "id": "brentano->husserl",
+    "fromPerson": "brentano",
+    "toPerson": "husserl",
+    "fromNode": null,
+    "toNode": null,
+    "type": "师承",
+    "note": "胡塞尔在维也纳听布伦塔诺的课，随后发展出自己的意向性理论。这里既有可考的学习关系，也有后来对意向对象的重述。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/husserl/",
+    "reference": {
+      "label": "SEP · 胡塞尔，生平与思想起点",
+      "url": "https://plato.stanford.edu/entries/husserl/",
+      "kind": "secondary"
+    },
+    "additionalReference": null,
+    "title": "从描述心理学到意向性分析",
+    "label": "从描述心理学到意向性分析"
+  },
+  {
+    "id": "heidegger->arendt",
+    "fromPerson": "heidegger",
+    "toPerson": "arendt",
+    "fromNode": null,
+    "toNode": null,
+    "type": "师承",
+    "note": "阿伦特于1924年到马堡随海德格尔学习。她后来怎样从复数的人和公共行动出发，是另一层需要独立研读的问题。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/arendt/",
+    "reference": {
+      "label": "SEP · 阿伦特，生平",
+      "url": "https://plato.stanford.edu/entries/arendt/",
+      "kind": "secondary"
+    },
+    "additionalReference": null,
+    "title": "马堡的哲学学习",
+    "label": "马堡的哲学学习"
+  },
+  {
+    "id": "hume->popper",
+    "fromPerson": "hume",
+    "toPerson": "popper",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "波普尔直接接续休谟提出的归纳问题，用可受经验反驳的猜想说明科学怎样在缺乏归纳证明时继续工作。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/induction-problem/",
+    "reference": {
+      "label": "SEP · 归纳问题",
+      "url": "https://plato.stanford.edu/entries/induction-problem/",
+      "kind": "secondary"
+    },
+    "additionalReference": null,
+    "title": "归纳问题可否通过试错来处理",
+    "label": "归纳问题可否通过试错来处理"
+  },
+  {
+    "id": "kant->quine",
+    "fromPerson": "kant",
+    "toPerson": "quine",
+    "fromNode": null,
+    "toNode": null,
+    "type": "回应",
+    "note": "蒯因在《经验论的两个教条》开篇回顾康德对分析判断的说明，并检验借意义或同义性来划定界线能否成功。",
+    "main": false,
+    "source": "https://sidoli.w.waseda.jp/Quine_Two_Dogmas.pdf",
+    "reference": {
+      "label": "《经验论的两个教条》§1",
+      "url": "https://sidoli.w.waseda.jp/Quine_Two_Dogmas.pdf",
+      "kind": "primary"
+    },
+    "additionalReference": null,
+    "title": "分析与综合的界线",
+    "label": "分析与综合的界线"
+  },
+  {
+    "id": "kant->rawls",
+    "fromPerson": "kant",
+    "toPerson": "rawls",
+    "fromNode": null,
+    "toNode": null,
+    "type": "承接",
+    "note": "罗尔斯在《正义论》第40节把原初状态同自律的观念联系起来，并明确说明自己的程序怎样改写这一思想。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/original-position/further-topics.html",
+    "reference": {
+      "label": "SEP · 原初状态的康德式解释",
+      "url": "https://plato.stanford.edu/entries/original-position/further-topics.html",
+      "kind": "secondary"
+    },
+    "additionalReference": null,
+    "title": "给原初状态一种康德式解释",
+    "label": "给原初状态一种康德式解释"
+  },
+  {
+    "id": "aristotle->aquinas",
+    "fromPerson": "aristotle",
+    "toPerson": "aquinas",
+    "fromNode": null,
+    "toNode": "aquinas:work:summa",
+    "type": "承接",
+    "note": "《神学大全》第一部第 76 问第 1 条直接引用《论灵魂》第二卷第二章，以灵魂说明我们凭什么生活、感觉与理解。第 3 条援引第三章的图形类比，进一步论证同一个理性灵魂也具备营养和感觉的能力。",
+    "main": false,
+    "source": "https://www.newadvent.org/summa/1076.htm#article3",
+    "reference": {
+      "label": "《神学大全》第一部第 76 问第 3 条",
+      "kind": "primary",
+      "work": "神学大全"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "locke->hume",
+    "fromPerson": "locke",
+    "toPerson": "hume",
+    "fromNode": null,
+    "toNode": "hume:work:enquiry",
+    "type": "回应",
+    "note": "洛克检验人同意某些命题是否足以证明它们已经天赋。休谟在《人类理解研究》第二节末注点名洛克，借印象和观念的来源不同，重新划分「天赋」这个词可能指的内容。",
+    "main": false,
+    "source": "https://davidhume.org/texts/e/2",
+    "reference": {
+      "label": "《人类理解研究》第 II 节末注",
+      "kind": "primary",
+      "work": "人类理解研究"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "locke->kant",
+    "fromPerson": "locke",
+    "toPerson": "kant",
+    "fromNode": null,
+    "toNode": "kant:work:pure-critique",
+    "type": "回应",
+    "note": "《纯粹理性批判》B127–129 点名洛克及休谟。洛克解释人怎样从感觉和反省获得观念。康德进一步问一类概念以什么权利用于经验对象。取得某项观念的事实还不足以说明它的适用资格。",
+    "main": false,
+    "source": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_4.pdf",
+    "reference": {
+      "label": "《纯粹理性批判》A84–87／B116–119；B127–129",
+      "kind": "primary",
+      "work": "纯粹理性批判"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hobbes->spinoza",
+    "fromPerson": "hobbes",
+    "toPerson": "spinoza",
+    "fromNode": null,
+    "toNode": "spinoza:work:political",
+    "type": "回应",
+    "note": "斯宾诺莎在第50封信以自然权利是否及如何在政治联合中延续，回答与霍布斯的区别。并读霍布斯关于为和平互相放下权利的章节，可见双方各自保留何种自然能力。",
+    "main": false,
+    "source": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1661part3.pdf#page=28",
+    "reference": {
+      "label": "原著 · 斯宾诺莎《书信集》第50封，致雅里赫·耶勒斯",
+      "kind": "primary",
+      "work": "政治论"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "marx->lukacs",
+    "fromPerson": "marx",
+    "toPerson": "lukacs",
+    "fromNode": null,
+    "toNode": "lukacs:work:hcc",
+    "type": "承接",
+    "note": "卢卡奇开篇援引《资本论》对物的关系的分析，再问商品形式成为社会生活普遍形式后，劳动者怎样理解自己的活动。",
+    "main": true,
+    "source": "https://www.marxists.org/archive/lukacs/works/history/hcc05.htm",
+    "reference": {
+      "label": "卢卡奇 · 《历史与阶级意识》〈物化和无产阶级意识〉第一部分 §1，开篇引《资本论》 · 文本参照",
+      "kind": "primary",
+      "work": "历史与阶级意识"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "marx->althusser",
+    "fromPerson": "marx",
+    "toPerson": "althusser",
+    "fromNode": null,
+    "toNode": "althusser:work:isa",
+    "type": "承接",
+    "note": "马克思分析生产循环怎样延续资本与雇佣劳动的关系。阿尔都塞从马克思的再生产问题出发，把视野移向工资、学校及技能训练。",
+    "main": false,
+    "source": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm",
+    "reference": {
+      "label": "阿尔都塞 · 《意识形态与意识形态国家机器》〈论生产条件的再生产〉与〈劳动力的再生产〉 · 文本参照",
+      "kind": "primary",
+      "work": "意识形态与意识形态国家机器"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "engels->lenin",
+    "fromPerson": "engels",
+    "toPerson": "lenin",
+    "fromNode": null,
+    "toNode": "lenin:work:state",
+    "type": "承接",
+    "note": "列宁第一章摘引《家庭、私有制和国家的起源》，把与居民分离的公共武装作为辨认国家组织的关键。",
+    "main": true,
+    "source": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+    "reference": {
+      "label": "列宁 · 《国家与革命》第一章 §2「特殊的武装队伍、监狱等等」 · 文本参照",
+      "kind": "primary",
+      "work": "国家与革命"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "marx->lenin",
+    "fromPerson": "marx",
+    "toPerson": "lenin",
+    "fromNode": null,
+    "toNode": "lenin:work:state",
+    "type": "承接",
+    "note": "列宁第三章直接援引马克思的公社总结，把可撤换的代表和工人工资水准放入替换旧机关的论证。",
+    "main": false,
+    "source": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch03.htm",
+    "reference": {
+      "label": "列宁 · 《国家与革命》第三章 §§1–2，公社以什么替代旧机关 · 文本参照",
+      "kind": "primary",
+      "work": "国家与革命"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "lenin->gramsci",
+    "fromPerson": "lenin",
+    "toPerson": "gramsci",
+    "fromNode": null,
+    "toNode": "gramsci:work:prison",
+    "type": "承接",
+    "note": "葛兰西在英译选集页237–238明确以伊里奇指列宁，将统一战线解释为适应西欧条件的转向。列宁的第十章提供他本人对各国差异的论述，札记未在此逐字引这部书。",
+    "main": false,
+    "source": "https://files.libcom.org/files/Gramsci%20-%20Selections%20from%20the%20Prison%20Notebooks.pdf",
+    "reference": {
+      "label": "葛兰西 · 《狱中札记》英译选集〈国家与市民社会〉，“Political Struggle and Military War”，页238前后 · 文本参照",
+      "kind": "primary",
+      "work": "狱中札记"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "gramsci->althusser",
+    "fromPerson": "gramsci",
+    "toPerson": "althusser",
+    "fromNode": null,
+    "toNode": "althusser:work:isa",
+    "type": "承接",
+    "note": "阿尔都塞在论意识形态国家机器时点名葛兰西，把他对市民社会的研究列为先例；再按机构主要如何运作区分其作用。",
+    "main": false,
+    "source": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm",
+    "reference": {
+      "label": "阿尔都塞 · 《意识形态与意识形态国家机器》〈国家的意识形态机器〉，公私之分及葛兰西的注释 · 文本参照",
+      "kind": "primary",
+      "work": "意识形态与意识形态国家机器"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "leibniz->nietzsche",
+    "fromPerson": "leibniz",
+    "toPerson": "nietzsche",
+    "fromNode": null,
+    "toNode": "nietzsche:work:gay-science",
+    "type": "承接",
+    "note": "莱布尼茨用海涛阐释细小知觉。尼采明确称赞意识只是表象的一种状态；这足以证明对该论点的接受，不能据此推出他赞同整个单子论。",
+    "main": true,
+    "source": "https://www.nietzschemind.com/books/the-gay-science/read/de/fw-v-357/",
+    "reference": {
+      "label": "尼采 · 《快乐的科学》第五卷 §357「回到老问题：什么是德国的？」 · 文本参照",
+      "kind": "primary",
+      "work": "快乐的科学"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "lacan->althusser",
+    "fromPerson": "lacan",
+    "toPerson": "althusser",
+    "fromNode": null,
+    "toNode": "althusser:work:fl",
+    "type": "承接",
+    "note": "阿尔都塞在〈弗洛伊德与拉康〉中重读镜像阶段，把想象性认同置于已存在的语言和亲属关系中。",
+    "main": false,
+    "source": "https://marx2mao.redspark.nu/Other/LPOE70.html",
+    "reference": {
+      "label": "阿尔都塞 · 《弗洛伊德与拉康》〈弗洛伊德与拉康〉正文，讨论精神分析对象与文化秩序处 · 文本参照",
+      "kind": "primary",
+      "work": "弗洛伊德与拉康"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "freud->lacan",
+    "fromPerson": "freud",
+    "toPerson": "lacan",
+    "fromNode": null,
+    "toNode": "lacan:work:ecrits",
+    "type": "承接",
+    "note": "拉康直接讨论《梦的解析》的凝缩。对照弗洛伊德的多重决定与拉康的能指替代，可以看到这次重读在哪里增添了语言模型。",
+    "main": true,
+    "source": "https://web.english.upenn.edu/~cavitch/pdf-library/Lacan_Insistence_of_the_Letter_in_the_Unconscious.pdf",
+    "reference": {
+      "label": "拉康 · 《文集》〈无意识中文字的作用〉第二部分，讨论 Verdichtung 的段落 · 文本参照",
+      "kind": "primary",
+      "work": "文集"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "saussure->lacan",
+    "fromPerson": "saussure",
+    "toPerson": "lacan",
+    "fromNode": null,
+    "toNode": "lacan:work:ecrits",
+    "type": "回应",
+    "note": "拉康点名索绪尔，改写能指与所指的排列，并用门牌说明差异怎样组织人的位置。",
+    "main": true,
+    "source": "https://web.english.upenn.edu/~cavitch/pdf-library/Lacan_Insistence_of_the_Letter_in_the_Unconscious.pdf",
+    "reference": {
+      "label": "拉康 · 《文集》〈无意识中文字的作用，或自弗洛伊德以来的理性〉第一部分，车站与两扇门的例子 · 文本参照",
+      "kind": "primary",
+      "work": "文集"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "levi-strauss->lacan",
+    "fromPerson": "levi-strauss",
+    "toPerson": "lacan",
+    "fromNode": null,
+    "toNode": "lacan:work:ecrits",
+    "type": "承接",
+    "note": "拉康在1953年的报告里讨论亲属关系的基本结构，把婚姻规则与亲属命名联系起来，再追问个人能怎样认识自己的参与。列维-斯特劳斯端标明所引片段的来源。",
+    "main": false,
+    "source": "https://web.english.upenn.edu/~cavitch/pdf-library/Lacan_Function_and_Field_of_Speech.pdf#page=28",
+    "reference": {
+      "label": "拉康 · 《文集》〈精神分析中言语和语言的功能与领域〉第二部分，婚姻规则与亲属称谓段 · 文本参照",
+      "kind": "primary",
+      "work": "文集"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "levi-strauss->derrida",
+    "fromPerson": "levi-strauss",
+    "toPerson": "derrida",
+    "fromNode": null,
+    "toNode": "derrida:work:writing",
+    "type": "回应",
+    "note": "德里达引述《亲属关系的基本结构》的两个判准，转而追问批判者何以还须借用受质疑的工具。左端据演讲所引片段。",
+    "main": true,
+    "source": "https://lacanianworksexchange.net/wp-content/uploads/2023/05/19661019DerridaStruc.PDF.pdf",
+    "reference": {
+      "label": "德里达 · 《书写与差异》同篇，论列维-斯特劳斯的婚姻禁令与 bricolage · 文本参照",
+      "kind": "primary",
+      "work": "书写与差异"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "saussure->derrida",
+    "fromPerson": "saussure",
+    "toPerson": "derrida",
+    "fromNode": null,
+    "toNode": "derrida:work:margins",
+    "type": "回应",
+    "note": "德里达直接讨论索绪尔的符号价值，又追问任何当下的要素怎样依赖其他要素的痕迹。",
+    "main": false,
+    "source": "https://web.stanford.edu/class/history34q/readings/Derrida/Differance.html",
+    "reference": {
+      "label": "德里达 · 《哲学的边缘》〈延异〉开篇及讨论索绪尔的段落 · 文本参照",
+      "kind": "primary",
+      "work": "哲学的边缘"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "nietzsche->foucault",
+    "fromPerson": "nietzsche",
+    "toPerson": "foucault",
+    "fromNode": null,
+    "toNode": "foucault:map:prison:work:genealogy",
+    "type": "承接",
+    "note": "福柯在〈尼采、谱系学、历史〉§4 用惩罚的多种用途阐明涌现。与《道德谱系学》第二论文 §§12–13 对照，可核查他如何把用途的更替解释为力量关系。",
+    "main": true,
+    "source": "https://cla.csulb.edu/departments/philosophy/wp-content/uploads/2024/09/Foucault-1977-Nietzsche-Genealogy-History.pdf",
+    "reference": {
+      "label": "米歇尔·福柯 · 《尼采、谱系学、历史》〈尼采、谱系学、历史〉§§2–4，Herkunft 与 Entstehung · 文本参照",
+      "kind": "primary",
+      "work": "尼采、谱系学、历史"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "freud->beauvoir",
+    "fromPerson": "freud",
+    "toPerson": "beauvoir",
+    "fromNode": null,
+    "toNode": "beauvoir:work:second",
+    "type": "回应",
+    "note": "波伏瓦明确讨论弗洛伊德的女性发展理论。两端文本分别让人看见弗洛伊德对简单等同的保留、波伏瓦对价值前提的追问；此连线不要求她逐句引述第33讲。",
+    "main": false,
+    "source": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/2nd-sex/ch02.htm",
+    "reference": {
+      "label": "波伏瓦 · 《第二性》第一卷第一部第二章〈精神分析的观点〉 · 文本参照",
+      "kind": "primary",
+      "work": "第二性"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "beauvoir->butler",
+    "fromPerson": "beauvoir",
+    "toPerson": "butler",
+    "fromNode": null,
+    "toNode": "butler:work:acts",
+    "type": "承接",
+    "note": "巴特勒在1988年文章开篇引波伏瓦，着重分析反复实施的身体举动怎样形成连续身份的效果。",
+    "main": false,
+    "source": "https://web.stanford.edu/~eckert/Courses/l1562018/Readings/Butler1988.pdf",
+    "reference": {
+      "label": "巴特勒 · 《表演行为与性别构成》〈表演行为与性别构成〉页519–522，读波伏瓦 · 文本参照",
+      "kind": "primary",
+      "work": "表演行为与性别构成"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "foucault->butler",
+    "fromPerson": "foucault",
+    "toPerson": "butler",
+    "fromNode": null,
+    "toNode": "butler:work:bodies",
+    "type": "承接",
+    "note": "福柯分析性话语怎样被促成。《身体之重》导言点名福柯，并把生产性权力的问题引向身体的物质化。",
+    "main": true,
+    "source": "https://transreads.org/wp-content/uploads/2019/03/2019-03-18_5c8fdd9a4a735_judith-butler-bodies-that-matter-on-the-discursive-limits-of-sex-1.pdf",
+    "reference": {
+      "label": "巴特勒 · 《身体之重》导言开头，论福柯的规制性理想与物质化 · 文本参照",
+      "kind": "primary",
+      "work": "身体之重"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "freud->marcuse",
+    "fromPerson": "freud",
+    "toPerson": "marcuse",
+    "fromNode": null,
+    "toNode": "marcuse:work:eros",
+    "type": "回应",
+    "note": "弗洛伊德解释禁令如何转为内在权威。马尔库塞明确重读其文明理论，追问现实原则的具体历史形式。",
+    "main": true,
+    "source": "https://www.marxists.org/reference/archive/marcuse/works/eros-civilisation/ch01.htm",
+    "reference": {
+      "label": "马尔库塞 · 《爱欲与文明》第一章〈精神分析中隐藏的倾向〉 · 文本参照",
+      "kind": "primary",
+      "work": "爱欲与文明"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "machiavelli->elisabeth",
+    "fromPerson": "machiavelli",
+    "toPerson": "elisabeth",
+    "fromNode": null,
+    "toNode": "elisabeth:work:letters",
+    "type": "回应",
+    "note": "1646 年 10 月 10 日伊丽莎白明确答复关于《君主论》的讨论，回忆其准则，并把若干判断限定于特殊的政治处境。马基雅维利一侧提供原著中的方法入口，伊丽莎白一侧是对全书的回忆式评论。",
+    "main": false,
+    "source": "https://earlymoderntexts.com/assets/pdfs/descartes1643.pdf",
+    "reference": {
+      "label": "波希米亚的伊丽莎白 · 《与笛卡尔通信》1646 年 10 月 10 日，伊丽莎白论《君主论》 · 文本参照",
+      "kind": "primary",
+      "work": "与笛卡尔通信"
+    },
+    "additionalReference": null
+  }
+]

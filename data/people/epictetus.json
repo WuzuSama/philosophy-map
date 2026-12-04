@@ -1,0 +1,86 @@
+{
+  "id": "epictetus",
+  "name": "爱比克泰德",
+  "shortName": "爱比克泰德",
+  "latin": "Epictetus",
+  "aliases": [],
+  "born": 55,
+  "died": 135,
+  "dates": "约55–约135",
+  "era": "ancient",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/epictetus/",
+  "color": "#a8b8e8",
+  "keywords": [
+    "判断",
+    "意志",
+    "自由"
+  ],
+  "featuredWorkTitles": [
+    "谈话录（阿里安记录）",
+    "手册（阿里安编）"
+  ],
+  "themes": [
+    {
+      "id": "epictetus:agency",
+      "title": "判断和可支配之事",
+      "guide": "",
+      "workIds": [
+        "epictetus:work:manual"
+      ],
+      "color": "#d9a8bc"
+    },
+    {
+      "id": "epictetus:roles-topic",
+      "title": "处境中的义务",
+      "guide": "",
+      "workIds": [
+        "epictetus:work:manual",
+        "epictetus:work:catalogue-1"
+      ],
+      "color": "#b4c594"
+    },
+    {
+      "id": "epictetus:impressions-assent",
+      "title": "表象、同意与情感",
+      "guide": "",
+      "workIds": [
+        "epictetus:work:catalogue-1"
+      ]
+    },
+    {
+      "id": "epictetus:practice-training",
+      "title": "欲求、行动与同意的训练",
+      "guide": "",
+      "workIds": [
+        "epictetus:work:catalogue-1"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "epictetus:work:manual",
+      "title": "手册（阿里安编）",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "阿里安从教学材料编成的短则，从第一节区分可支配和不可支配之事。",
+      "source": "https://classics.mit.edu/Epictetus/epicench.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "epictetus:work:catalogue-1",
+      "title": "谈话录（阿里安记录）",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://classics.mit.edu/Epictetus/discourses.html",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "lucretius",
+  "name": "卢克莱修",
+  "shortName": "卢克莱修",
+  "latin": "Lucretius",
+  "aliases": [],
+  "born": -95,
+  "died": -55,
+  "dates": "约前95–前55",
+  "era": "ancient",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/lucretius/",
+  "color": "#90c6bd",
+  "keywords": [
+    "自然",
+    "死亡恐惧"
+  ],
+  "featuredWorkTitles": [
+    "物性论"
+  ],
+  "themes": [
+    {
+      "id": "lucretius:nature",
+      "title": "看不见的物体",
+      "guide": "",
+      "workIds": [
+        "lucretius:work:nature"
+      ],
+      "color": "#d9a8bc"
+    },
+    {
+      "id": "lucretius:mortality",
+      "title": "生前与死后的对称",
+      "guide": "",
+      "workIds": [
+        "lucretius:work:nature"
+      ],
+      "color": "#b4c594"
+    },
+    {
+      "id": "lucretius:swerve-and-agency",
+      "title": "原子偏斜与行动发端",
+      "guide": "",
+      "workIds": [
+        "lucretius:work:nature"
+      ]
+    },
+    {
+      "id": "lucretius:images-and-senses",
+      "title": "感知、物像与判断",
+      "guide": "",
+      "workIds": [
+        "lucretius:work:nature"
+      ]
+    },
+    {
+      "id": "lucretius:language-and-society",
+      "title": "语言、互助与文明的形成",
+      "guide": "",
+      "workIds": [
+        "lucretius:work:nature"
+      ]
+    },
+    {
+      "id": "lucretius:religious-fear",
+      "title": "宗教恐惧与自然解释",
+      "guide": "",
+      "workIds": [
+        "lucretius:work:nature"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "lucretius:work:nature",
+      "title": "物性论",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "六卷拉丁诗分述原子与虚空、心灵、宇宙和自然现象，以下按卷及通行行号定位。",
+      "source": "https://classics.mit.edu/Carus/nature_things.1.i.html",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

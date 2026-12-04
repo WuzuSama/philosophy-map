@@ -1,0 +1,120 @@
+{
+  "id": "anselm",
+  "name": "安瑟伦",
+  "shortName": "安瑟伦",
+  "latin": "Anselm of Canterbury",
+  "aliases": [],
+  "born": 1033,
+  "died": 1109,
+  "dates": "1033/34–1109",
+  "era": "medieval",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/anselm/",
+  "color": "#a8b8e8",
+  "featuredWorkTitles": [
+    "宣讲篇",
+    "论自由选择"
+  ],
+  "themes": [
+    {
+      "id": "anselm:argument",
+      "title": "从可理解到存在",
+      "guide": "",
+      "workIds": [
+        "anselm:work:proslogion"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "anselm:choice",
+      "title": "自由和意志的正直",
+      "guide": "",
+      "workIds": [
+        "anselm:work:choice"
+      ],
+      "color": "#90c6bd"
+    },
+    {
+      "id": "anselm:grades-of-goodness",
+      "title": "诸善、尺度与最高善",
+      "guide": "",
+      "workIds": [
+        "anselm:work:monologion"
+      ]
+    },
+    {
+      "id": "anselm:truth-rectitude",
+      "title": "真理、应有功能与正直",
+      "guide": "",
+      "workIds": [
+        "anselm:work:de-veritate"
+      ]
+    },
+    {
+      "id": "anselm:atonement",
+      "title": "亏欠、补偿与和解",
+      "guide": "",
+      "workIds": [
+        "anselm:work:cur-deus"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "anselm:work:proslogion",
+      "title": "宣讲篇",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "沿祈祷中的设问阅读第二至四章，注意设想一个名称与领会它所指的差异。",
+      "source": "https://courses.edx.org/c4x/MITx/24.00x/asset/AnselmProslogion2-5.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "anselm:work:choice",
+      "title": "论自由选择",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "对话从自由的定义进入持守正直的意志，以下按章定位。",
+      "catalog": "https://plato.stanford.edu/entries/anselm/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "anselm:work:monologion",
+      "title": "独白",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/anselm/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "anselm:work:de-veritate",
+      "title": "论真理",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "anselm:work:cur-deus",
+      "title": "神为何成为人",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://adfonteslibrary.org/work-anselm-cur-deus-homo",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

@@ -11,7 +11,6 @@
     const author = { ...record, person: people.get(record.id), mapGuide: record.guide,
       topics: record.topicIds.map(id => topics.get(id)),
       mapTopics: record.mapTopicIds?.map(id => topics.get(id)),
-      works: new Map(record.workIds.map(id => works.get(id)).map(work => [work.title, work])),
       catalogue: record.workIds.map(id => works.get(id)) };
     return [record.id, author];
   }));
@@ -53,16 +52,17 @@
       const radiusX = Math.min(.047 * spacing, root.x - .011, 1 - root.x - .011);
       const radiusY = Math.min(.061 * spacing, root.y - .014, 1 - root.y - .014);
       const activeTopics = author.mapTopics?.length ? author.mapTopics : author.topics;
-      regions.push({ id: root.id, label: author.shortName, tone: author.color,
+      regions.push({ id: root.id, label: author.shortName, tone: author.color ?? root.tone,
         ids: [root.id, ...activeTopics.map(topic => topic.id)], labelOnMap: false, rank: 0 });
       for (const [i, topic] of activeTopics.entries()) {
         const at = orbit(root, i, activeTopics.length, radiusX, radiusY);
-        const hub = add(topic.id, root, 1, "topic", topic.title, topic.title, topic.color, at, 45, topic.guide);
-        regions.push({ id: topic.id, label: topic.title, tone: topic.color,
+        const tone = topic.color ?? root.tone;
+        const hub = add(topic.id, root, 1, "topic", topic.title, topic.title, tone, at, 45, topic.guide);
+        regions.push({ id: topic.id, label: topic.title, tone,
           ids: [topic.id, ...topic.works.map(w => w.id)], labelOnMap: false, rank: 0 });
         for (const [j, work] of topic.works.entries()) {
           const point = orbit(hub, j, topic.works.length, .014, .017, .27);
-          add(work.id, hub, 2, "work", work.title, "《" + work.title + "》", topic.color, point,
+          add(work.id, hub, 2, "work", work.title, "《" + work.title + "》", tone, point,
             26, work.description);
         }
       }
@@ -89,8 +89,7 @@
     }
     for (const author of authors.values()) {
       for (const [a, b, label, note] of author.mapGuide?.relations || []) {
-        const prefix = author.person.id + ":map:";
-        edges.push({ id: prefix + a + "|" + b, a: prefix + a, b: prefix + b,
+        edges.push({ id: JSON.stringify([a, b, label]), a, b,
           type: "主题与作品", name: label + " · " + note, structure: true, guideRelation: true, curve: 0 });
       }
     }

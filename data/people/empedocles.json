@@ -1,0 +1,75 @@
+{
+  "id": "empedocles",
+  "name": "恩培多克勒",
+  "shortName": "恩培多克勒",
+  "latin": "Empedocles",
+  "aliases": [],
+  "born": -494,
+  "died": -434,
+  "dates": "约前494–约前434",
+  "era": "ancient",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/empedocles/",
+  "color": "#b4c594",
+  "featuredWorkTitles": [
+    "自然诗残篇"
+  ],
+  "themes": [
+    {
+      "id": "empedocles:elements",
+      "title": "四根与混合",
+      "guide": "",
+      "workIds": [
+        "empedocles:work:fragments"
+      ]
+    },
+    {
+      "id": "empedocles:forces",
+      "title": "爱与争",
+      "guide": "",
+      "workIds": [
+        "empedocles:work:fragments"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "empedocles:animals-origins",
+      "title": "身体组合与动物的形成",
+      "guide": "",
+      "workIds": [
+        "empedocles:work:fragments"
+      ]
+    },
+    {
+      "id": "empedocles:breathing-perception",
+      "title": "呼吸与感知的物质过程",
+      "guide": "",
+      "workIds": [
+        "empedocles:work:fragments"
+      ]
+    },
+    {
+      "id": "empedocles:purification-exile",
+      "title": "流亡、转生与净化",
+      "guide": "",
+      "workIds": [
+        "empedocles:work:fragments"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "empedocles:work:fragments",
+      "title": "自然诗残篇",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "早期诗作传存不全，现以通行残篇号定位四根和画家的比喻。",
+      "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

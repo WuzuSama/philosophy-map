@@ -821,11 +821,6 @@
     const item = readingNote(note);
     if (item) panelBody.append(item);
   }
-  function showWork(person, title, nested = true) {
-    const work = learning.authors.get(person.id)?.works.get(title);
-    if (work) showNodeInfo(work.id, nested);
-    else showPanel({ kind: "work", person, title }, nested);
-  }
   function renderProfile(person) {
     panelBody.append(el("p", "scope-tag", person.latin));
     const author = learning.authors.get(person.id);
@@ -864,31 +859,30 @@
     const from = world.byId.get(edge.a), to = world.byId.get(edge.b);
     panelBody.append(el("p", "intro-text", edge.note),
       group("人物", [personRow(from, () => selectPerson(from.id, true)), personRow(to, () => selectPerson(to.id, true))]));
-    if (edge.reference?.work && (learning.authors.get(to.id)?.works.has(edge.reference.work) || to.works.includes(edge.reference.work))) {
-      panelBody.append(row("《" + edge.reference.work + "》", to.name, () => showWork(to, edge.reference.work)));
+    const work = learning.works.get(edge.toNode);
+    if (work) {
+      panelBody.append(row("《" + work.title + "》", to.name, () => showNodeInfo(work.id, true)));
     }
     panelBody.append(group("关系依据", [link(edge.reference?.label || "关系参考资料", edge.source),
       ...(edge.additionalReference?.url ? [link(edge.additionalReference.label, edge.additionalReference.url)] : []),
       el("div", "source-line", referenceTypes[edge.reference?.kind] || "参考资料入口")]));
   }
-  function renderWork({ person, title, work }) {
-    if (work) {
-      if (work.attribution) panelBody.append(el("p", "scope-tag", work.attribution));
-      if (work.description) panelBody.append(el("p", "intro-text", work.description));
-      addReadingNote(work.readingNote);
-      const workParts = [...learning.parts.values()].filter(part => part.parentId === work.id);
-      const volumes = workParts.filter(part => part.volume);
-      const study = workParts.filter(part => !part.volume);
-      if (volumes.length) panelBody.append(group("原著分卷", volumes.map(part =>
-        row(part.name, part.readingNote?.[0] || part.note, () => showNodeInfo(part.id, true), "分卷"))));
-      if (study.length) panelBody.append(group("章段导读", study.map(part =>
-        row(part.name, part.location || part.title, () => showNodeInfo(part.id, true), "章段"))));
-      panelBody.append(refs("作品来源", [
-        { label: "原文或译本", url: work.source }, ...(work.additionalSources || []), { label: "版本和目录", url: work.catalog },
-      ]));
-      panelBody.append(locateButton(work.id));
-    }
-    const connections = related.get(person.id).filter(edge => edge.b === person.id && edge.reference?.work === title);
+  function renderWork({ person, work }) {
+    if (work.attribution) panelBody.append(el("p", "scope-tag", work.attribution));
+    if (work.description) panelBody.append(el("p", "intro-text", work.description));
+    addReadingNote(work.readingNote);
+    const workParts = [...learning.parts.values()].filter(part => part.parentId === work.id);
+    const volumes = workParts.filter(part => part.volume);
+    const study = workParts.filter(part => !part.volume);
+    if (volumes.length) panelBody.append(group("原著分卷", volumes.map(part =>
+      row(part.name, part.readingNote?.[0] || part.note, () => showNodeInfo(part.id, true), "分卷"))));
+    if (study.length) panelBody.append(group("章段导读", study.map(part =>
+      row(part.name, part.location || part.title, () => showNodeInfo(part.id, true), "章段"))));
+    panelBody.append(refs("作品来源", [
+      { label: "原文或译本", url: work.source }, ...(work.additionalSources || []), { label: "版本和目录", url: work.catalog },
+    ]));
+    panelBody.append(locateButton(work.id));
+    const connections = related.get(person.id).filter(edge => edge.b === person.id && edge.toNode === work.id);
     if (connections.length) panelBody.append(group("作品中的人物关系", connections.map(edge =>
       row(edge.name, edge.type, () => selectEdge(edge.id, true)))));
   }

@@ -3,62 +3,11 @@
 (() => {
   "use strict";
 
-  const domains = [
-    {
-      id: "existence", number: "01", title: "存在与世界", subtitle: "ONTOLOGY · METAPHYSICS",
-      description: "关于存在、实体、自然、因果与世界基本结构的讨论。这里是问题空间中的一个聚落，不代表人物只属于形而上学。",
-      tone: "#d9b77e", center: { x: 0.47, y: 0.49 },
-      schools: ["前苏格拉底哲学", "毕达哥拉斯传统", "埃利亚学派", "古代原子论", "柏拉图传统", "亚里士多德传统", "新柏拉图主义", "理性主义", "康德与后康德哲学", "德国观念论", "哲学悲观主义", "阿拉伯语逍遥学传统", "法国近代宗教哲学"]
-    },
-    {
-      id: "theology", number: "02", title: "神学与信仰", subtitle: "THEOLOGY · FAITH",
-      description: "神、创造、信仰、理性证明与宗教传统之间的哲学论辩。",
-      tone: "#b8a0cf", center: { x: 0.19, y: 0.24 },
-      schools: ["教父哲学", "晚古拉丁哲学", "伊斯兰凯拉姆", "中世纪犹太哲学", "经院哲学"]
-    },
-    {
-      id: "knowledge", number: "03", title: "认识与科学", subtitle: "EPISTEMOLOGY · SCIENCE",
-      description: "经验、怀疑、先天知识、认识限度、科学方法与解释。",
-      tone: "#83bdc5", center: { x: 0.45, y: 0.17 },
-      schools: ["智者传统", "皮浪主义", "怀疑主义传统", "实验哲学传统", "经验主义", "启蒙思想", "科学哲学", "描述心理学"]
-    },
-    {
-      id: "language", number: "04", title: "逻辑与语言", subtitle: "LOGIC · LANGUAGE",
-      description: "逻辑形式、意义、指称、符号系统、语言结构及其解构。",
-      tone: "#9faee0", center: { x: 0.77, y: 0.19 },
-      schools: ["分析哲学", "结构主义", "解构与后结构主义论争"]
-    },
-    {
-      id: "mind", number: "05", title: "心灵与意识", subtitle: "MIND · CONSCIOUSNESS",
-      description: "意识、身体、经验、主体、无意识与人的处境。",
-      tone: "#d4a2a4", center: { x: 0.89, y: 0.44 },
-      schools: ["近代身心论争", "精神分析", "现象学", "存在主义"]
-    },
-    {
-      id: "ethics", number: "06", title: "伦理与价值", subtitle: "ETHICS · VALUE",
-      description: "德性、幸福、义务、价值、生活方式与性别平等。",
-      tone: "#b6c38f", center: { x: 0.69, y: 0.84 },
-      schools: ["苏格拉底传统", "伊壁鸠鲁学派", "斯多葛学派", "功利主义", "女性主义思想"]
-    },
-    {
-      id: "politics", number: "07", title: "政治与共同体", subtitle: "POLITICS · SOCIETY",
-      description: "权力、自由、国家、正义、资本、制度与共同生活。",
-      tone: "#d29b76", center: { x: 0.24, y: 0.78 },
-      schools: ["共和主义", "社会契约传统", "二十世纪政治哲学", "马克思主义传统", "法兰克福学派与批判理论"]
-    },
-    {
-      id: "history", number: "08", title: "历史与批判", subtitle: "HISTORY · CRITIQUE",
-      description: "历史理解、知识形成、谱系研究与社会变迁。",
-      tone: "#a9b9ad", center: { x: 0.10, y: 0.52 },
-      schools: ["文艺复兴人文主义", "法国历史认识论与谱系学"]
-    },
-    {
-      id: "practice", number: "09", title: "实践与探究", subtitle: "PRACTICE · INQUIRY",
-      description: "从行动、实验和探究过程理解概念、知识及其实际后果。",
-      tone: "#c9b27c", center: { x: 0.86, y: 0.70 },
-      schools: ["实用主义"]
-    }
-  ];
+  const { traditions, layouts } = window.philosophyAtlasData;
+  const titles = new Map(traditions.map(({ id, title }) => [id, title]));
+  const domains = layouts.structure.domains.map(({ traditionIds, ...domain }) => ({
+    ...domain, schools: traditionIds.map(id => titles.get(id)),
+  }));
 
   const domainById = new Map(domains.map(domain => [domain.id, domain]));
   const schoolDomains = new Map();

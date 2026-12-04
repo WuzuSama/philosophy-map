@@ -1,0 +1,2731 @@
+{
+  "id": "aristotle",
+  "name": "亚里士多德",
+  "shortName": "亚里士多德",
+  "latin": "Aristotle",
+  "aliases": [],
+  "born": -384,
+  "died": -322,
+  "dates": "前384–前322",
+  "era": "ancient",
+  "maturity": "guided",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/aristotle/",
+  "corpus": {
+    "note": "作品索引以贝克尔编本的 45 项传世文集条目为底，加列《雅典政制》和残篇合集。归属有疑的作品在目录中注明。主要长篇作品有分卷文本入口。研读节点分别标出所用的原著章段。",
+    "references": [
+      {
+        "label": "SEP · 亚里士多德文集的文本传承与目录",
+        "url": "https://plato.stanford.edu/entries/aristotle-text/"
+      },
+      {
+        "label": "《亚里士多德全集》修订牛津译本目录（印第安纳大学图书馆）",
+        "url": "https://libraries.indiana.edu/aristotle-complete-works"
+      }
+    ]
+  },
+  "color": "#e6c18a",
+  "keywords": [
+    "实体",
+    "德性",
+    "形式与质料"
+  ],
+  "featuredWorkTitles": [
+    "范畴篇",
+    "解释篇",
+    "前分析篇",
+    "后分析篇",
+    "论题篇",
+    "辨谬篇",
+    "物理学",
+    "论天",
+    "论生成与消灭",
+    "气象学",
+    "论宇宙",
+    "机械问题",
+    "论风的位置与名称",
+    "形而上学",
+    "论不可分线",
+    "论麦里梭、色诺芬尼和高尔吉亚",
+    "论灵魂",
+    "论感觉及其对象",
+    "论记忆与回忆",
+    "论睡眠与觉醒",
+    "论梦",
+    "论梦中占兆",
+    "论气息",
+    "论颜色",
+    "论听觉对象",
+    "动物志",
+    "动物部分",
+    "动物运动",
+    "动物行进",
+    "动物生成",
+    "论寿夭",
+    "论青春、衰老、生死与呼吸",
+    "相术",
+    "论植物",
+    "奇闻录",
+    "问题集",
+    "尼各马可伦理学",
+    "欧德谟伦理学",
+    "大伦理学",
+    "论德性与恶习",
+    "残篇",
+    "政治学",
+    "雅典政制",
+    "经济学",
+    "修辞学",
+    "致亚历山大的修辞学",
+    "诗学"
+  ],
+  "themes": [
+    {
+      "id": "aristotle:logic",
+      "title": "逻辑与论证",
+      "guide": "",
+      "workIds": [
+        "aristotle:work:categories",
+        "aristotle:work:interpretation",
+        "aristotle:work:prior",
+        "aristotle:work:posterior",
+        "aristotle:work:topics",
+        "aristotle:work:refutations"
+      ],
+      "color": "#a8c8f1"
+    },
+    {
+      "id": "aristotle:nature",
+      "title": "自然与宇宙",
+      "guide": "",
+      "workIds": [
+        "aristotle:work:physics",
+        "aristotle:work:heavens",
+        "aristotle:work:generation",
+        "aristotle:work:meteorology",
+        "aristotle:work:universe",
+        "aristotle:work:mechanics",
+        "aristotle:work:winds"
+      ],
+      "color": "#9fceea"
+    },
+    {
+      "id": "aristotle:metaphysics",
+      "title": "存在与第一哲学",
+      "guide": "",
+      "workIds": [
+        "aristotle:work:metaphysics",
+        "aristotle:work:lines",
+        "aristotle:work:mxg"
+      ],
+      "color": "#d4b2eb"
+    },
+    {
+      "id": "aristotle:life",
+      "title": "灵魂、感觉与理智",
+      "guide": "",
+      "workIds": [
+        "aristotle:work:soul",
+        "aristotle:work:sense",
+        "aristotle:work:memory",
+        "aristotle:work:sleep",
+        "aristotle:work:dreams",
+        "aristotle:work:divination",
+        "aristotle:work:breath",
+        "aristotle:work:colours",
+        "aristotle:work:heard"
+      ],
+      "color": "#b4bbef"
+    },
+    {
+      "id": "aristotle:biology",
+      "title": "生物与生命活动",
+      "guide": "",
+      "workIds": [
+        "aristotle:work:animals",
+        "aristotle:work:parts",
+        "aristotle:work:motion",
+        "aristotle:work:gait",
+        "aristotle:work:reproduction",
+        "aristotle:work:longevity",
+        "aristotle:work:youth",
+        "aristotle:work:physiognomy",
+        "aristotle:work:plants",
+        "aristotle:work:marvellous",
+        "aristotle:work:problems"
+      ],
+      "color": "#9dd5bd"
+    },
+    {
+      "id": "aristotle:ethics",
+      "title": "善、德性与生活",
+      "guide": "",
+      "workIds": [
+        "aristotle:work:nicomachean",
+        "aristotle:work:eudemian",
+        "aristotle:work:great-ethics",
+        "aristotle:work:virtues",
+        "aristotle:work:fragments"
+      ],
+      "color": "#efbb87"
+    },
+    {
+      "id": "aristotle:politics",
+      "title": "城邦与政制",
+      "guide": "",
+      "workIds": [
+        "aristotle:work:politics",
+        "aristotle:work:athens",
+        "aristotle:work:economics"
+      ],
+      "color": "#e4a9b6"
+    },
+    {
+      "id": "aristotle:arts",
+      "title": "修辞与诗学",
+      "guide": "",
+      "workIds": [
+        "aristotle:work:rhetoric",
+        "aristotle:work:alexander",
+        "aristotle:work:poetics"
+      ],
+      "color": "#c9b3e5"
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "aristotle:work:categories",
+      "title": "范畴篇",
+      "aliases": [
+        "Categories"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "从所说的事物怎样归属于一个主体，说明实体与其他范畴的区别。",
+      "source": "https://classics.mit.edu/Aristotle/categories.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:interpretation",
+      "title": "解释篇",
+      "aliases": [
+        "De interpretatione"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "讨论名称、动词、肯定与否定，以及关于未来偶然事件的判断。",
+      "source": "https://classics.mit.edu/Aristotle/interpretation.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:prior",
+      "title": "前分析篇",
+      "aliases": [
+        "Prior Analytics"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "分析直言推理的式与格，并处理模态推理和还原。",
+      "source": "https://classics.mit.edu/Aristotle/prior.html",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "aristotle:work:prior:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《前分析篇》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/prior.1.i.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "什么是能够迫使结论成立的推论",
+            "summary": "开篇区别三段论、前提、项与结论。亚里士多德先检验直言命题怎样换位，再按中项在两个前提中的位置把推论分成不同式，并加入可能和必然的情况。",
+            "location": "第 1–7、8–22 章",
+            "closeReading": "以「所有甲是乙、所有乙是丙」为例，中项乙把甲与丙联系起来。调整乙在前提的位置后，不能凭表面相似断定结论保持有效，可试着构造反例。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:prior:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《前分析篇》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/prior.2.ii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "形式正确是否已说明事物的原因",
+            "summary": "本卷检验能否用同一组前提导出多种结论、前提为假时结论能否为真，也讨论归谬及归纳等运用。有效性首先约束前提和结论的关系。",
+            "location": "第 1–4、11–14、23–27 章",
+            "closeReading": "构造能得出真结论的假前提，可以看出推论有效并不使前提变真。第 23 章另以归纳作为考察，问怎样从各个例子追溯可通用于一类对象的关系。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:posterior",
+      "title": "后分析篇",
+      "aliases": [
+        "Posterior Analytics"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "研究科学证明、因果解释、定义，以及第一原理如何获得。",
+      "source": "https://classics.mit.edu/Aristotle/posterior.html",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "aristotle:work:posterior:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《后分析篇》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/posterior.1.i.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "从「某事是真的」到「为什么如此」",
+            "summary": "证明要求前提在相关意义上更先、更可知，并能说明结论的原因。亚里士多德进一步问第一原理如何不陷入无限证明，以及同样可推出的事实和解释何以不对等。",
+            "location": "第 2–3、6、13 章",
+            "closeReading": "第 13 章适合拿行星不闪烁与接近的例子比较。有时从结果能推出原因存在，更好的解释会说明那个原因怎样使结果发生。推出所得和解释方向可以相反。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:posterior:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《后分析篇》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/posterior.2.ii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "定义与探究的终点如何到达",
+            "summary": "卷二先分清问是否成立、因何成立、是否存在以及它是什么，再比较定义和证明的关系。末章沿感知、记忆和经验追问人如何掌握无需再次证明的起点。",
+            "location": "第 1–2、8–10、19 章",
+            "closeReading": "先问月食是什么，再看地球遮光如何说明这个现象。定义可以含原因，但这不意味着一个名词解释就能证明有这样的东西。末章关乎获得原理的过程。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:topics",
+      "title": "论题篇",
+      "aliases": [
+        "Topics"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "从被广泛接受的意见出发，训练提出、检验和回应辩题。",
+      "source": "https://classics.mit.edu/Aristotle/topics.html",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "aristotle:work:topics:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《论题篇》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/topics.1.i.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "怎样检验一个可争论的主张",
+            "summary": "亚里士多德区分从被认可的意见出发的辩证推论、从真实且首要的前提出发的证明，并解释这项训练对交谈及哲学探究的用途。随后区分定义、属、特有属性和偶性。",
+            "location": "第 1–5、10–14 章",
+            "closeReading": "问「勇敢是什么」和问「勇敢者有时会害怕吗」时，要检验的谓词关系不同。先辨清主张属于哪一种，再决定能用一个怎样的反例推翻它。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:topics:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《论题篇》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/topics.2.ii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "怎样检验一般属性主张",
+            "summary": "卷二提供多种检验偶性谓述的办法。若声称某属性可以归给一整类，就可从反例、词义区分或可同时承认的相反判断来检查。",
+            "location": "第 1–4、7–10 章",
+            "closeReading": "类别中的一个明确例外就足以动摇全称断言。针对结论的逆命题另需论证，不能只因原说法在本例成立就默认它也成立。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:topics:volume:3",
+          "kind": "volume",
+          "name": "第三卷",
+          "title": "《论题篇》第三卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/topics.3.iii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "比较哪一种东西更可取",
+            "summary": "本卷以比较问题为重心，给出持久性、选择者的判断、事物的目的等考察方向。好的辩论并非直接套用任何一个标准，还要问两个选项在哪一方面可比较。",
+            "location": "第 1–3 章",
+            "closeReading": "有的东西为别的对象而被选择，有的当作目标选择。两者通常用不同理由来判断。遇到情形变化时，再问此理由是否仍有支配地位。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:topics:volume:4",
+          "kind": "volume",
+          "name": "第四卷",
+          "title": "《论题篇》第四卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/topics.4.iv.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "什么能成为某物的属",
+            "summary": "卷四考察把一个谓词设为属需要满足什么条件，检验覆盖范围、层级以及能否说出对象究竟是哪类东西。",
+            "location": "第 1–3、5–6 章",
+            "closeReading": "如果提出的属只适用于种的一部分，范围就已经不够。若一物同时被置于两种不同属中，还需解释两者是否有上下位关系或是否混用同名。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:topics:volume:5",
+          "kind": "volume",
+          "name": "第五卷",
+          "title": "《论题篇》第五卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/topics.5.v.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "何谓一种事物的特有属性",
+            "summary": "卷五讨论描述某类事物的特有属性。一个属性即便可与所指对象互换，也可能只提供识别线索。它以自己的方式区别对象，与说明什么使对象成为此种有距离。",
+            "location": "第 1–4、7–9 章",
+            "closeReading": "先检查所提出的属性是否真正适用于全部实例，且能否排除相关他类，再问这项属性是否只是从更基本的特征间接获得。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:topics:volume:6",
+          "kind": "volume",
+          "name": "第六卷",
+          "title": "《论题篇》第六卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/topics.6.vi.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "一个定义会以哪些方式失败",
+            "summary": "卷六系统列出检验定义的任务，包括谓词能否覆盖对象、属是否合适、是否有本质说明以及表述能否比被定义词更使人理解。",
+            "location": "第 1–5、11–14 章",
+            "closeReading": "即使某词和定义总一起适用，也仍需检查解释次序。用被定义词的同义表述，或者以需靠它才能了解的词说明它，都能掩盖概念没有增加的情形。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:topics:volume:7",
+          "kind": "volume",
+          "name": "第七卷",
+          "title": "《论题篇》第七卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/topics.7.vii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "同一性与为定义辩护",
+            "summary": "这一卷从同一的判准和定义的检验入手，比较推翻乃至建立定义各需要什么理由。单纯证明几个表达总同用，还要继续考察本质关系。",
+            "location": "第 1–5 章",
+            "closeReading": "先检查以同一对象作替换后是否有归属发生冲突。接着问同样一套检验怎样帮助反驳一个定义，或为选择一项更合适的定义提供理由。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:topics:volume:8",
+          "kind": "volume",
+          "name": "第八卷",
+          "title": "《论题篇》第八卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/topics.8.viii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "把多个论点组织成问答",
+            "summary": "末卷考虑询问者怎样安排问题，回答者怎样承担所承认的前提，以及练习者如何处理歧义或恶意争胜。它把前面列举的论辩考察方法用于具体交谈。",
+            "location": "第 1–5、11、13–14 章",
+            "closeReading": "提问首先可以让双方同意若干有根据的前提，再展示结论如何随之发生。读者可以分开比较论证本身的坏处和参与者使用它的方式。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:refutations",
+      "title": "辨谬篇",
+      "aliases": [
+        "Sophistical Refutations"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "区分真正的反驳与表面反驳，分析语言和推论中的错误。",
+      "source": "https://classics.mit.edu/Aristotle/sophist_refut.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:physics",
+      "title": "物理学",
+      "aliases": [
+        "Physics"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "研究自然、原因、运动、连续、时间、地点和第一推动。",
+      "source": "https://classics.mit.edu/Aristotle/physics.html",
+      "readingNote": {
+        "title": "自然研究首先要澄清变化是什么",
+        "summary": "作品先给变化、自然物及不同的原因建立讨论框架，随后考察运动、无限、处所、时间、连续性与运动者，最后追问一直运动的解释。",
+        "location": "第一至二卷、第三卷第 1 章、第四卷第 10–14 章、第八卷",
+        "closeReading": "以筑房、朽坏或行走为例，分别标出什么在变、变化如何持续，何种东西发挥动力和目的作用。这些任务会用到各自的概念，不能仅用「有原因」概括。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "aristotle:work:physics:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《物理学》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/physics.1.i.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "在变化中寻找可保留的东西",
+            "summary": "自然研究要从较熟悉而含混的整体走到原则。卷一通过前人关于一与多的意见转向变化中的底层、获得的规定和原来缺乏的规定。",
+            "location": "第 1、5–9 章",
+            "closeReading": "「不懂音乐的人成为懂音乐的」可拆成已经存在的人和新得到的能力。分析为解释性质改变准备框架，之后仍须考察更彻底的发生是否使用同样的区分。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:physics:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《物理学》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/physics.2.ii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "自然物内部的变化原则与四类解释",
+            "summary": "卷二从自然物和人工制品的区别开始，接着说明质料、形式、发动者和目的各怎样回答「为什么」。偶然性与自然的目的说明需要再区分。",
+            "location": "第 1、3–6、8–9 章",
+            "closeReading": "一张床若朽坏或发芽，仍是木头的性质在起作用。床作为床的安排来自外部制作者。这个例子可同牙齿等自然构造的目的性争论对照。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:physics:volume:3",
+          "kind": "volume",
+          "name": "第三卷",
+          "title": "《物理学》第三卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/physics.3.iii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "运动如何同时涉及潜能和现实",
+            "summary": "运动是正在具有某种能力的东西在这能力意义下的现实活动。亚里士多德还区分潜在无限与已作为完成总体的无限，从而说明分割和计数如何可继续。",
+            "location": "第 1–3、4–8 章",
+            "closeReading": "一堆可造房的材料实际在被建造时，正实现可建构的能力。成品房子是进一步的结果。区分过程和完成有助于看清这里如何定义运动。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:physics:volume:4",
+          "kind": "volume",
+          "name": "第四卷",
+          "title": "《物理学》第四卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/physics.4.iv.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "位置、虚空和时间怎样与改变相关",
+            "summary": "卷四依次考察处所作为包围边界、作为无物处所的虚空能否说明运动，以及时间怎样依据运动中的先后变得可计量。",
+            "location": "第 1–5、6–9、10–14 章",
+            "closeReading": "时间不是某一个物体的这次运动，但人可用有序的运动察觉先后，计量另一物的改变。第 14 章还追问如果没有能够计数者，时间能在何种意义存在。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:physics:volume:5",
+          "kind": "volume",
+          "name": "第五卷",
+          "title": "《物理学》第五卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/physics.5.v.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "先区分不同变化，再比较运动",
+            "summary": "卷五重新分清生成、消灭及发生在原有事物上的运动，然后辨明连续、接触、相继等关系。讨论为什么两次相似的变化有时算作一个运动。",
+            "location": "第 1–4、5–6 章",
+            "closeReading": "事物可从一个状态到另一状态，或完全成为另一种东西。两个相似过程要合为一段连续的运动，不能中间间断或更换承担它的对象。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:physics:volume:6",
+          "kind": "volume",
+          "name": "第六卷",
+          "title": "《物理学》第六卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/physics.6.vi.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "连续体为何不是不可分点的堆积",
+            "summary": "用长度、时间和运动的可继续分割，讨论何时「正在变」、何时「已经变」。亚里士多德据此回应芝诺的悖论。",
+            "location": "第 1–3、5–6、9 章",
+            "closeReading": "不停可分不等于要先经过一个已经数清的无限系列。阿基里斯追龟的讨论适合比较一段过程有潜在的无尽分割，与每一步作为独立任务完成的区别。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:physics:volume:7",
+          "kind": "volume",
+          "name": "第七卷",
+          "title": "《物理学》第七卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/physics.7.vii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "运动者和被运动者怎样成组",
+            "summary": "卷七研究运动依赖运动者、运动中接触或同时关联的条件，以及不同事物的变化速度何时能比较。支持接下来追问整个系列如何获得解释。",
+            "location": "第 1–5 章",
+            "closeReading": "先定位哪一部分实际被推动，另一部分是否只是随它动。两个速度只有当考察的变化类型及衡量条件相容时，比较才有明确意义。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:physics:volume:8",
+          "kind": "volume",
+          "name": "第八卷",
+          "title": "《物理学》第八卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/physics.8.viii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "运动何以不会整个停下",
+            "summary": "末卷论证运动是否总存在，从自运动中的环节区分推动者与被推动者，追溯持续运动的首要解释，再看圆周运动在连续性上具有什么特点。",
+            "location": "第 1、4–6、8–10 章",
+            "closeReading": "区分「第一」指依赖关系中的起点，还是世界过去的某个日期。二者不能互换。这一区分可同阿奎那对创造和时间开端的不同问题并读。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:heavens",
+      "title": "论天",
+      "aliases": [
+        "De caelo"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "从自然运动区分天界与地界，讨论宇宙的结构。",
+      "source": "https://classics.mit.edu/Aristotle/heavens.html",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "aristotle:work:heavens:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《论天》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/heavens.1.i.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "圆周运动能否刻画一种天体",
+            "summary": "从自然方向与简单运动出发，区分由重轻支配的直线运动和圆周运动。作者由此论证天上有不同于地上四种要素的自然物体，再讨论整体宇宙及其持续性。",
+            "location": "第 1–4、8–9、10–12 章",
+            "closeReading": "第一步靠运动类型来区分物体，后一步需要额外说明这类物体为何不经历地上物的生成消灭。两处不能只凭一个圆的比拟合在一起。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:heavens:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《论天》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/heavens.2.ii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "天体和地球怎样被放在宇宙中",
+            "summary": "卷二由天体运动进入宇宙和地球的位置、形状及上与下的意义。作者利用相对可观察的现象，也采用古代天文学的设定来支持诸判断。",
+            "location": "第 2–3、8–9、13–14 章",
+            "closeReading": "第 14 章可对照地球投影、各地看到的星象与地心静止主张。这些证据各支持不同结论，证明球形不等于证明不旋转。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:heavens:volume:3",
+          "kind": "volume",
+          "name": "第三卷",
+          "title": "《论天》第三卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/heavens.3.iii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "地上的要素怎样生成和转化",
+            "summary": "从第一、二卷的天体转到地上要素。读者可看到一些解释尝试用数或形片说明物体，亚里士多德检验它们能否说明实际的变化关系。",
+            "location": "第 1–4、6–8 章",
+            "closeReading": "区分单独一种要素、看得见的复合物和用来说明转化的基本规定。几何形象有组织作用，要进一步说明何以产生不同自然性状。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:heavens:volume:4",
+          "kind": "volume",
+          "name": "第四卷",
+          "title": "《论天》第四卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/heavens.4.iv.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "什么是绝对重轻，什么是相对重轻",
+            "summary": "末卷比较经验中更轻或更重的东西，并以自然地点讨论某些东西为何朝一个方向运动。争论中的轻重还随承载环境和所比较对象变化。",
+            "location": "第 1–5 章",
+            "closeReading": "石在空气中下降、同体积木材能浮于水，要求分辨比较对象、所处媒介和被称为自然方向的各项条件。这是古代自然学的区分。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:generation",
+      "title": "论生成与消灭",
+      "aliases": [
+        "On Generation and Corruption"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "区分生成、消灭、性质变化与混合，讨论元素之间的转化。",
+      "source": "https://classics.mit.edu/Aristotle/gener_corr.html",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "aristotle:work:generation:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《论生成与消灭》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/gener_corr.1.i.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "从性质改变到产生另一种东西",
+            "summary": "卷一从意见分歧进入生成、毁灭、长大与变化的区分，再考察作用、受作用和混合。问题是说原物还在时究竟保留了什么。",
+            "location": "第 1–5、6–10 章",
+            "closeReading": "一种物体从冷变热可仍是同一种东西。若我们说新出现的已是另一种东西，就要交代不同层次的质料或规定怎样持续和被替换。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:generation:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《论生成与消灭》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/gener_corr.2.ii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "混合物的材料由什么构成",
+            "summary": "卷二用冷热干湿等可互变的规定来讨论四种要素，不把自然物体的变化看成互不改变的小块换位置。末尾又从地上持续变化问到更大运动的解释。",
+            "location": "第 1–5、7、10–11 章",
+            "closeReading": "观察同一材料何以失去一种性质而获得对立者，再追问要素间转化如何允许连续。有关持续生成的主张和对质性变化的说明依靠不同层次。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:meteorology",
+      "title": "气象学",
+      "aliases": [
+        "Meteorology"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "讨论气象、天地之间的变化以及部分物质性质。",
+      "source": "https://classics.mit.edu/Aristotle/meteorology.html",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "aristotle:work:meteorology:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《气象学》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/meteorology.1.i.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "怎样研究天空与地表之间的现象",
+            "summary": "本卷在天体规则性和更易变的地表附近现象之间划出范围，处理流星、彗星、蒸发、云、降水和河流等。蒸发物及受热过程贯串若干解释。",
+            "location": "第 1–3、6–7、9–14 章",
+            "closeReading": "雨和露等相似现象可以按发生位置、温度和材料状态分别说明。古代推定的机制宜同作者用于约束推定的观察一起读。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:meteorology:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《气象学》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/meteorology.2.ii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "海水、风和地震有哪些相似的解释线索",
+            "summary": "先考察海的性质和盐分，再论风、地震与雷电等变化。多处用地表下或上方的物质受热、移动与受阻作假设。",
+            "location": "第 1–3、4–8、9 章",
+            "closeReading": "风与震动不靠只找到一个共同名字来解释。作者用发生处所与阻碍判断类似材料为何产生不同结果，这也便于看清哪些假设缺少直接证据。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:meteorology:volume:3",
+          "kind": "volume",
+          "name": "第三卷",
+          "title": "《气象学》第三卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/meteorology.3.iii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "光的表象如何取决于观察的位置",
+            "summary": "本卷讨论旋风和与雷电相近的事件，也细谈光晕、虹等可见现象。观察者、光源和能反射的微小物质共同决定呈现的形状。",
+            "location": "第 1–3、4–6 章",
+            "closeReading": "虹的设问从不可能像拿起物体那样取得完整彩虹开始，转向何种相对位置会出现图样。古代对颜色的说明仍有自身的限度。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:meteorology:volume:4",
+          "kind": "volume",
+          "name": "第四卷",
+          "title": "《气象学》第四卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/meteorology.4.iv.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "冷热与材料能发生的变化",
+            "summary": "卷四分类加热、冷却、干燥等过程，并讨论物质为何坚硬、可熔、可扩展或可破碎。它同前三卷的大气现象研究在范围上有变化。",
+            "location": "第 1–4、5–9、12 章",
+            "closeReading": "阅读湿干、软硬及熔化时，应区分暂时遇水和材料内部能否被某种工艺改变。从工艺类比里找可观察差异，可以理解分类如何成形。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:universe",
+      "title": "论宇宙",
+      "aliases": [
+        "De mundo"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "以宇宙秩序和神的统摄为题，阅读时应留意它与《论天》的成书背景。",
+      "attribution": "传统文集收录 · 归属有疑",
+      "source": "https://aristotle.johnhboyer.com/DM/",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-text/#:~:text=De%20mundo",
+      "readingNote": {
+        "title": "一个远处的根据如何维持宇宙秩序",
+        "summary": "传世《论宇宙》先描写宇宙的各区域与现象，后借统治者通过层层组织影响远方事务的比拟，解释神的作用如何遍及宇宙。这部归属有疑的作品把局部变化的统一置于明显位置。",
+        "location": "第 1、5–7 章",
+        "closeReading": "先圈出宫廷比拟中谁在发起作用、谁执行、各种结果如何协调。它说明远处的根据无须逐项参与每次变化，仍需要另行说明局部变化采用的物理机制。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:mechanics",
+      "title": "机械问题",
+      "aliases": [
+        "Mechanica"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "古代力学问题集，涉及杠杆、圆周运动和机械装置。",
+      "attribution": "传统文集收录 · 归属有疑",
+      "source": "https://aristotle.johnhboyer.com/Mech/",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-text/#:~:text=Mechanica",
+      "readingNote": {
+        "title": "较小的力为什么可以推动较重的物体",
+        "summary": "传世短篇把杠杆、轮和绳索等效果整理成连续问题。开篇借圆来思考其中原因，尤其注意在一次转动中，两个离转轴远近不同的点会走过不同距离。",
+        "location": "开头及问题 1–3",
+        "closeReading": "画转轴、施力点和负载，再比较改变距离后两边各走多远。如此可辨认古代几何解释揭示了什么，又有何处须由现代力学另行刻画。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:winds",
+      "title": "论风的位置与名称",
+      "aliases": [
+        "Ventorum situs"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "古代风向及其地理称谓的传录，可与《气象学》合查。",
+      "attribution": "传统文集收录 · 归属有疑",
+      "source": "https://aristotle.johnhboyer.com/Vent/",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-text/#:~:text=Ventorum%20situs",
+      "readingNote": {
+        "title": "风的方向怎样同地方名称对应",
+        "summary": "短篇主要把方向、风和各地叫法配在一起。同一方向的风在不同地方可能拥有不同名字。共享名称有时也需要参照文本辨认具体方位。",
+        "location": "传世 Ventorum situs et nomina",
+        "closeReading": "将各处风名按方位画在同一张图上，标记哪里显现同义、哪里还须对照地名。和《气象学》第二卷论生风原因之处相比，可以读出两种资料所问的问题不同。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:metaphysics",
+      "title": "形而上学",
+      "aliases": [
+        "Metaphysics"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "从智慧及原因、存在作为存在、实体、潜能和现实，读到对第一实体的讨论。",
+      "source": "https://classics.mit.edu/Aristotle/metaphysics.html",
+      "readingNote": {
+        "title": "从寻找原因走到实体和实际活动",
+        "summary": "有的卷列问题，有的分辨常用词的多种含义，再集中解释实体、形式和能力。第一推动者在后面从持续运动提出。每一卷选择的起点影响结论的用途。",
+        "location": "Α.1–3、Γ.1–4、Ζ.17、Θ.6–8、Λ.6–7",
+        "closeReading": "用房子或自然生命作例，先问材料怎样成了一个有结构的对象，再问能够实行某项活动与其实行如何区分。最后回到首要原则，确定书中是在回答哪一组问题。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "aristotle:work:metaphysics:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《形而上学》第一卷",
+          "location": "",
+          "text": "",
+          "note": "传统卷号 Α",
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "智慧为何寻求根本的原因",
+            "summary": "卷首从感觉、记忆、经验走向技艺和求知，区分知道事实与知道使它成立的理由。随后回访前人对原因的解释，并检查理念作为范型能否负责说明生成。",
+            "location": "Α 第 1–3、6、9 章",
+            "closeReading": "亚里士多德点名《斐多篇》，追问形式已经存在而新的个体仍没有产生时，解释还缺什么。可以和卷首强调对「为什么」的要求并读。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:metaphysics:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《形而上学》第二卷",
+          "location": "",
+          "text": "",
+          "note": "传统卷号 α",
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.2.ii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "真理探究为什么既容易又困难",
+            "summary": "小 α 先谈前人的累积贡献，以及个别人难以独自穷尽真理。它随后反对在若干因果关系中无止境地向前追溯，也提醒读者方法须适合所研究的事物。",
+            "location": "α 第 1–3 章",
+            "closeReading": "「因的链条不能无限推进」所说的是解释能否完成。对材料不稳定的研究要求数学式精确，也会把方法和研究目标错配。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:metaphysics:volume:3",
+          "kind": "volume",
+          "name": "第三卷",
+          "title": "《形而上学》第三卷",
+          "location": "",
+          "text": "",
+          "note": "传统卷号 Β",
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.3.iii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "怎样让一门尚待建立的学问有明确问题",
+            "summary": "Β 卷列出关于原因、实体、普遍者和第一原则的疑难，并把相反的理由都展出来。这样读者才能清楚看到后续各卷尝试改变哪个前提。",
+            "location": "Β 第 1 章目录式提问及第 2–6 章展开",
+            "closeReading": "若一些基本原则可用于不同领域，究竟该由同一门学问还是各个具体学问考察？读这一卷宜记下疑问双方的理由，不能把其中一方先当成作者结论。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:metaphysics:volume:4",
+          "kind": "volume",
+          "name": "第四卷",
+          "title": "《形而上学》第四卷",
+          "location": "",
+          "text": "",
+          "note": "传统卷号 Γ",
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.4.iv.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "从多种存在含义来到共同的考察",
+            "summary": "Γ 卷说明存在有多种用法而围绕一个中心，再问基本的矛盾律如何得到辩护。要求否认者作出有确定含义的表达，是检验论辩能开始的条件。",
+            "location": "Γ 第 1–4、7 章",
+            "closeReading": "这不是从更确定的前提出发证明矛盾律的做法。论证请对方至少使一个表达对自己和别人有确定指向，进而检查他们能否在使用语言时全面取消区分。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:metaphysics:volume:5",
+          "kind": "volume",
+          "name": "第五卷",
+          "title": "《形而上学》第五卷",
+          "location": "",
+          "text": "",
+          "note": "传统卷号 Δ",
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.5.v.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "同一个词有多少不同的解释作用",
+            "summary": "Δ 卷整理原则、原因、要素、一、存在、实体、潜能等语汇的不同用法。它可以当作哲学讨论中的辨义资料，每个小节都给出需要区分的语境。",
+            "location": "Δ 第 1–3、6–8、12、30 章",
+            "closeReading": "在两个推理步骤里遇到同一个词时，可查它究竟是指成为某物的组成，令它发生的开端，还是用于说明为什么以它为目的。不同含义有相近处，也有不能互换的条件。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:metaphysics:volume:6",
+          "kind": "volume",
+          "name": "第六卷",
+          "title": "《形而上学》第六卷",
+          "location": "",
+          "text": "",
+          "note": "传统卷号 Ε",
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.6.vi.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "为什么形而上学和物理、数学各有对象",
+            "summary": "Ε 卷依对象是否可离、是否会变化来比较理论学科。在明确实在意义上的对象之后，还讨论偶然事件为何没有同样的科学把握方式，以及真假属于什么问题。",
+            "location": "Ε 第 1–4 章",
+            "closeReading": "研究一类对象时，可以抽离不少变化条件。问对象能否独立存在则是另一件事。严格依赖偶然相遇而发生的事也无法直接用必然规律推出。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:metaphysics:volume:7",
+          "kind": "volume",
+          "name": "第七卷",
+          "title": "《形而上学》第七卷",
+          "location": "",
+          "text": "",
+          "note": "传统卷号 Ζ",
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.7.vii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "什么最有资格被称为实体",
+            "summary": "Ζ 卷比较作为承担者的底层、事物的本质、普遍者和属等候选项，随后转向质料、形式和复合体如何进入实体的解释。",
+            "location": "Ζ 第 3–6、7–9、13、17 章",
+            "closeReading": "先问去掉一切规定后保留下来的东西能否独立被指明。再用「这些材料为什么成了这样一个整体」把形式当作要找的原因。后一个问题不是只替材料重新命名。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:metaphysics:volume:8",
+          "kind": "volume",
+          "name": "第八卷",
+          "title": "《形而上学》第八卷",
+          "location": "",
+          "text": "",
+          "note": "传统卷号 Η",
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.8.viii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "质料和形式为什么能共同构成一个东西",
+            "summary": "Η 卷承接实体讨论，从可感实体的质料出发，比较材料因结构、位置、配合等差异而成为某类事物，最后处理定义和复合实体的统一。",
+            "location": "Η 第 1–3、6 章",
+            "closeReading": "近接的质料能够成为确定的事物，形式使这种能力在一个对象中现实。比较铜与铜制球，可以看出为何不必再添加第三个东西把两者粘接。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:metaphysics:volume:9",
+          "kind": "volume",
+          "name": "第九卷",
+          "title": "《形而上学》第九卷",
+          "location": "",
+          "text": "",
+          "note": "传统卷号 Θ",
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.9.ix.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "能力什么时候成为活动",
+            "summary": "Θ 卷区分主动或被动能力、能容纳相反结果的理性能力，以及能力、进行中的活动和完成结果。末尾说明现实在定义、存在和某些时间意义上如何先于潜能。",
+            "location": "Θ 第 1–5、6、8 章",
+            "closeReading": "会建造与正在建造，建造活动与建好的房屋，各承担不同角色。从能否做某事来辨认能力时，常已借助有关该活动的说明。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:metaphysics:volume:10",
+          "kind": "volume",
+          "name": "第十卷",
+          "title": "《形而上学》第十卷",
+          "location": "",
+          "text": "",
+          "note": "传统卷号 Ι",
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.10.x.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "一个整体和一种度量为什么都叫「一」",
+            "summary": "Ι 卷考察连续体、整体、个体和定义上的不可分等不同统一方式，也讨论一怎样用于度量、差异和相反之间如何划界。",
+            "location": "Ι 第 1–4、7–8 章",
+            "closeReading": "一段连续的线之所以作为一个整体，和给长度选一个计量单位，是不同解释。将这区分带入同类差异与异类差异，可以看见「一」何时依靠比较条件。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:metaphysics:volume:11",
+          "kind": "volume",
+          "name": "第十一卷",
+          "title": "《形而上学》第十一卷",
+          "location": "",
+          "text": "",
+          "note": "传统卷号 Κ",
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.11.xi.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "把若干疑难和概念放进同一卷",
+            "summary": "Κ 卷重访首要学问能处理哪些原则、如何回应一些怀疑，也收入与《物理学》主题重叠的运动、无限和连续等段落。编排和来源需要结合文集研究谨慎看待。",
+            "location": "Κ 第 1–6、8–12 章",
+            "closeReading": "对照 Β、Γ 卷的疑难，再对照《物理学》第三到六卷。这里的重复可以用来识别问题走向，不足以单独判定整卷的成书过程。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:metaphysics:volume:12",
+          "kind": "volume",
+          "name": "第十二卷",
+          "title": "《形而上学》第十二卷",
+          "location": "",
+          "text": "",
+          "note": "传统卷号 Λ",
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.12.xii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "持续运动依赖怎样的第一解释",
+            "summary": "Λ 卷先区分可感实体及其变化原则，再追问解释永恒运动的实体应如何现实。讨论转及不动的推动者、思想活动及宇宙秩序。",
+            "location": "Λ 第 1–5、6–10 章",
+            "closeReading": "先由永恒运动要求有永远现实的解释，再看第 7 章如何使用所欲求和所理解的对象能推动的类比。它不能直接化约成第一推动者在很早以前碰了一下宇宙。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:metaphysics:volume:13",
+          "kind": "volume",
+          "name": "第十三卷",
+          "title": "《形而上学》第十三卷",
+          "location": "",
+          "text": "",
+          "note": "传统卷号 Μ",
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.13.xiii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "数学对象怎样成为可研究的对象",
+            "summary": "Μ 卷检验数学对象是否必须独立于可感事物而且真实存在，以及将普遍者设为分离形式会遇到哪些困难。它区分数学研究中抽出某个方面与额外肯定有一套独立存在的对应物。",
+            "location": "Μ 第 1–3、4–6、9–10 章",
+            "closeReading": "几何学问一个物体作为连续量具有何性质，不必同时研究它的颜色和重量。方法上的抽离仍需要和关于世界中存在什么的结论分开。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:metaphysics:volume:14",
+          "kind": "volume",
+          "name": "第十四卷",
+          "title": "《形而上学》第十四卷",
+          "location": "",
+          "text": "",
+          "note": "传统卷号 Ν",
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.14.xiv.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "数和相反原则能解释事物怎样来吗",
+            "summary": "Ν 卷继续检验把数、一个或对立因素设为实体和解释起点的方案。它追问数学关系能提供什么，是否足以交代存在、生成和善。",
+            "location": "Ν 第 1–3、4–6 章",
+            "closeReading": "如果一个所谓原则已经必须依托另一个主体才有其性质，它就很难承担整个解释的最初位置。由数学相似或比例推向因果结论需要补上额外理由。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:lines",
+      "title": "论不可分线",
+      "aliases": [
+        "De lineis insecabilibus"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "围绕线段是否可分，记录对不可分量说的批评。",
+      "attribution": "传统文集收录 · 归属有疑",
+      "source": "https://aristotle.johnhboyer.com/Lin/",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-text/#:~:text=De%20lineis%20insecabilibus",
+      "readingNote": {
+        "title": "如果长度由不能再分的小段组成",
+        "summary": "作者逐项检验支持不可分线的理由，包括完成无穷分割、量的单位和几何关系是否能用于最小长度。这是亚里士多德传统中的争论，作品归属有疑。",
+        "location": "Bekker 968a–972b，开篇的设题和接续的反驳",
+        "closeReading": "分别表述「一条线总还能分」和「它由无限多个已经划定的部分组成」。带着区分阅读几何反例，检验引入最小线后普通构图还能否实施。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:mxg",
+      "title": "论麦里梭、色诺芬尼和高尔吉亚",
+      "aliases": [
+        "De Melisso, Xenophane, Gorgia"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "传存三位早期思想家的若干论证及其批评，可用于追踪古代论辩。",
+      "attribution": "传统文集收录 · 归属有疑",
+      "source": "https://aristotle.johnhboyer.com/MXG/",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-text/#:~:text=De%20Melisso%2C%20Xenophane%2C%20Gorgia",
+      "readingNote": {
+        "title": "怎样区分被转述的古代主张和对它的检验",
+        "summary": "短篇分别整理麦里梭、色诺芬尼和高尔吉亚的观点，也提出针对推理的质问。高尔吉亚部分由是否有对象走向认识有无可能，最后问认知能不能借言语传达。",
+        "location": "第 1–2、3–4、5–6 章",
+        "closeReading": "分别标出文本把什么推论归给原来的作者、什么理由是转述后加以评议的。关于高尔吉亚的见证需要和其他古代材料比较，引用时应注明它的转述地位。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:soul",
+      "title": "论灵魂",
+      "aliases": [
+        "De anima"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "从灵魂作为有生命身体的形式谈起，区分营养、感觉、想象和理智。",
+      "source": "https://classics.mit.edu/Aristotle/soul.html",
+      "readingNote": {
+        "title": "从生命能力怎样进一步追问理智的界限",
+        "summary": "卷一明确需要解释的范围并检验前见。卷二从营养、感知等功能解释自然有机体的第一现实。卷三把想象、理智与行动联系起来，同时问某些智性活动是否需要专用器官。",
+        "location": "I.1–3、II.1–3、III.4–8",
+        "closeReading": "从植物与可感知的动物建立比较，掌握具有能力和正在活动的差别。再用这一区分读「理智可分离」，检查究竟是哪种活动、从什么条件脱离。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "aristotle:work:soul:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《论灵魂》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/soul.1.i.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "先问研究灵魂在研究什么",
+            "summary": "卷一讨论灵魂在自然研究中的位置，也检验前人以运动、元素配比等解释灵魂的方案。举愤怒为例，说明人们可以问它的行动指向，也可问相应的身体条件。",
+            "location": "第 1–3、4–5 章",
+            "closeReading": "读第三章对《蒂迈欧篇》的回应时，追踪思想是否真有大小和可度量位置。开篇对情感多种说明方式的区分，提示如何避免把灵魂简单当成一个移动部件。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:soul:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《论灵魂》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/soul.2.ii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "灵魂作为第一现实怎样属于生命体",
+            "summary": "卷二把灵魂理解为有组织的自然身体的第一现实，随后按营养、感知等能力的包含关系区分生命。后半讨论每种感觉怎样受其对象影响。",
+            "location": "第 1–3、5、12 章",
+            "closeReading": "会使用某项知识和正在使用，是能力已经成立与当下实际发动的差别。眼睛的例子把这一点放回身体，考察若不能实现视觉，它在何种意义仍是眼睛。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:soul:volume:3",
+          "kind": "volume",
+          "name": "第三卷",
+          "title": "《论灵魂》第三卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/soul.3.iii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "理智、想象与行动如何相接",
+            "summary": "卷三先处理感官之间的共同工作，再比较想象和思想，讨论理智各方面及它们可分离的含义。后段把欲求、判断和移动连到行动。",
+            "location": "第 1–3、4–5、7、9–11 章",
+            "closeReading": "由理智不像眼睛那样依靠某个专门感官，不能径直得出一切思想不需要感性形象。适合把第四至五章和第七章并读，核对不同说法各在回答什么。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:sense",
+      "title": "论感觉及其对象",
+      "aliases": [
+        "Sense and Sensibilia"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "在灵魂与身体结合的前提下讨论感官及其对象。",
+      "source": "https://classics.mit.edu/Aristotle/sense.html",
+      "readingNote": {
+        "title": "怎样从对象端的性质来到发生的感觉",
+        "summary": "《论感觉及其对象》处理颜色、味道、气味等对象之所以能够被感觉的条件，也问可否同时有多个感觉，以及一项可感性质能不能无限分成仍可感的部分。",
+        "location": "第 1–4、6–7 章",
+        "closeReading": "研究颜色时先说对象和媒介各有什么条件，随后再介绍器官怎样被影响。把面积继续分割并不保证看到分出的每一小块，这给区分物质可分性和感觉条件一个例子。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:memory",
+      "title": "论记忆与回忆",
+      "aliases": [
+        "On Memory and Reminiscence"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "从对过去的把握说明记忆，再讨论人如何主动找回记忆。",
+      "source": "https://classics.mit.edu/Aristotle/memory.html",
+      "readingNote": {
+        "title": "为什么一幅心像能指向已经过去的经历",
+        "summary": "正在出现的一幅图像可以作为当下之物被考虑，也可以被理解为之前所发生之事的印象。作者随后说明怎样运用顺序或联想唤回过去，因而可以分别描述正在找和已经记得。",
+        "location": "第 1–2 章",
+        "closeReading": "以一幅画像为例，分开它的眼前样子、被画的人、它唤起的具体经历。只有最后一步建立了同自己过去的联系。这个双重用法帮助解释记忆为何需要不止图像的出现。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:sleep",
+      "title": "论睡眠与觉醒",
+      "aliases": [
+        "On Sleep and Wake"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "讨论在什么能力中发生睡眠，以及睡眠与觉醒的原因。",
+      "source": "https://classics.mit.edu/Aristotle/sleep.html",
+      "readingNote": {
+        "title": "为什么会睡眠的动物也能再次醒来",
+        "summary": "作品考察具有感觉的动物如何需要睡眠、为什么睡觉会使多种感觉活动一并改变。用共同感知能力与身体条件把睡眠和觉醒安排在同一个持续的生命过程里。",
+        "location": "第 1–3 章",
+        "closeReading": "闭上眼仍然能听，睡眠却能同时改变感觉活动。先观察这一差别，再问解释应当寻找哪个共同条件，而不是在每个感觉器官上各找彼此无关的原因。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:dreams",
+      "title": "论梦",
+      "aliases": [
+        "On Dreams"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "用感官活动留下的影响说明梦境和醒时知觉的不同。",
+      "source": "https://classics.mit.edu/Aristotle/dreams.html",
+      "readingNote": {
+        "title": "眼前没有对象时为何还能出现图像",
+        "summary": "文中借感觉结束后留下来的运动、以及人在睡眠时受到的外来干扰较少，说明梦中为何能出现与知觉相近的表象。",
+        "location": "第 1–3 章",
+        "closeReading": "注视强光再移开视线，可以观察视觉余效。把这一例用于梦的形成之后，还需进一步说明人为什么会将梦里的图像当成眼前真实发生的感知。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:divination",
+      "title": "论梦中占兆",
+      "aliases": [
+        "On Divination in Sleep"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "分别考虑梦与后来事件之间的原因、征兆和巧合。",
+      "source": "https://classics.mit.edu/Aristotle/prophesying.html",
+      "readingNote": {
+        "title": "梦和实际事件恰好相合，能够说明什么",
+        "summary": "作者区分梦可能是事件的原因，可能是提示某事发生的征候，也可能碰巧和之后发生的事情对得上。由此可以比较在不同情况下吻合给出的理由是否相同。",
+        "location": "第 1–2 章",
+        "closeReading": "有时人未清楚注意到的身体变化可在梦里表现，那只支持梦有时会提供线索。若有人从许多无关梦里挑出一个吻合的例子，还要说明为什么巧合不足以解释。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:breath",
+      "title": "论气息",
+      "aliases": [
+        "De spiritu"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "讨论气息在生命活动中的作用，文本的作者归属须单独核对。",
+      "attribution": "传统文集收录 · 归属有疑",
+      "source": "https://aristotle.johnhboyer.com/Spir/",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-text/#:~:text=De%20spiritu",
+      "readingNote": {
+        "title": "体内气息被用来说明哪些活动",
+        "summary": "这部归属有疑的古代自然学作品追问气息如何存在于生命体内，以及体内气息同呼吸、维持生命和运动可能有何关联。古代气息概念涵盖的现象比日常所谓一次呼吸更多。",
+        "location": "开篇关于气息和身体组织的讨论",
+        "closeReading": "先标记作者何时说从外界引入的空气，何时又谈在体内原有的气。与其他呼吸著作并读时，也可把身体观察和用来联结它们的机制分开验证。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:colours",
+      "title": "论颜色",
+      "aliases": [
+        "De coloribus"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "古代颜色分类和混合的记录。",
+      "attribution": "传统文集收录 · 归属有疑",
+      "source": "https://aristotle.johnhboyer.com/Col/",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-text/#:~:text=De%20coloribus",
+      "readingNote": {
+        "title": "颜色怎样随媒介和混合发生变化",
+        "summary": "短篇给基本颜色与自然物成分和照明建立关系。后文还借植物在发育、干湿变化中颜色相异，说明为何外观会随条件改变。那套因果关系属于古代的理论尝试。",
+        "location": "第 1–2 章及后段关于植物的例子",
+        "closeReading": "先问文中要解释的是物体在日常条件下呈现的颜色，还是光线、背景、观看媒介造成的表现差别。记录具体情形以后才容易判断同一个色名的几处例子是否能相互支持。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:heard",
+      "title": "论听觉对象",
+      "aliases": [
+        "De audibilibus"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "讨论发声、声音差异和传播。",
+      "attribution": "传统文集收录 · 归属有疑",
+      "source": "https://aristotle.johnhboyer.com/Aud/",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-text/#:~:text=De%20audibilibus",
+      "readingNote": {
+        "title": "为什么相似的声音会显得不同",
+        "summary": "归属有疑的《论听觉对象》分别考察发声条件、声音的传递以及听得清晰与否等效果。它把音质差别接到发声物和听者之间的过程。",
+        "location": "Bekker 800a–804b",
+        "closeReading": "选一个声音，分别列谁发声、怎样的运动传出、听者得到什么效果。再读《论灵魂》卷二的听觉章节，可以把解释声音的形成与说明感知如何发生分别放到合适的位置。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:animals",
+      "title": "动物志",
+      "aliases": [
+        "History of Animals"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "比较动物的组成、活动及生活方式，整理后续解释所要说明的事实。",
+      "source": "https://classics.mit.edu/Aristotle/history_anim.html",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "aristotle:work:animals:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《动物志》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/history_anim.1.i.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "比较哪些特征之前，应怎样给动物分组",
+            "summary": "卷一主要区分同质的材料和由多种材料组成的部分，也从生境、行动和生活方式整理差异。随后以人的身体提供一组比较所用的名称。",
+            "location": "第 1–6 章及人身结构段落",
+            "closeReading": "不同动物的某种部分可能有相似用途而不是同一种材料。先看作者根据同一性、程度差或类比中的哪一项建立关系，再看实例是不是支持该归类。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:animals:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《动物志》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/history_anim.2.ii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "怎样比较构成动物的身体部位",
+            "summary": "卷二从人的身体过渡到多种动物，依次比较肢体、牙齿等可认出的结构。它关注同样的部位在不同动物中是否具有，位置、数目和形状为何不同。",
+            "location": "参看各类动物的肢体、牙齿和胎生动物的结构",
+            "closeReading": "先把「有没有」和「如果有，是什么形态」分开记录。中心问题是让后续关于原因的探究有一组可比较的事实。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:animals:volume:3",
+          "kind": "volume",
+          "name": "第三卷",
+          "title": "《动物志》第三卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/history_anim.3.iii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "血管、骨骼等为何需要不同观察方法",
+            "summary": "第三卷继续考察身体的部分，从关于血管的不同意见过渡到骨、骨髓、软骨、爪、角等材料。它也讨论组织可辨认的特征和动物之间的差异。",
+            "location": "参看血管描述及骨、角、毛等段落",
+            "closeReading": "看作者怎样把前人描述和可接触的动物材料对比。同一结构不容易在活着或死后都看清，方法差异会影响观察结果。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:animals:volume:4",
+          "kind": "volume",
+          "name": "第四卷",
+          "title": "《动物志》第四卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/history_anim.4.iv.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "没有红血的动物如何分组",
+            "summary": "卷四从乌贼类、甲壳类、贝类和昆虫等入手，比较软硬把在身体的哪一面、身体怎样分段以及各类动物的感觉和其他活动。",
+            "location": "第 1–8 章所列不同群组",
+            "closeReading": "将外硬内软与内硬外软并列后，再看坚硬部分可碎、可压或如何生长。使用当时「有血／无血」的分类时，须分别对待古代颜色判断和现代动物分类。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:animals:volume:5",
+          "kind": "volume",
+          "name": "第五卷",
+          "title": "《动物志》第五卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/history_anim.5.v.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "繁殖资料为什么仍按多种群组铺开",
+            "summary": "卷五开始系统列举动物不同的生成和繁殖方式，由贝类等转向甲壳类、昆虫、鱼和其他动物。它把同类中的相似和例外作为继续解释的根据。",
+            "location": "第 1 章定纲及后续各组的繁殖方式",
+            "closeReading": "比较卵从哪里出现、行为发生在何时以及哪些报告来自他人。作者的自然发生说属于古代解释，尽量同其记载的可观察行为区分。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:animals:volume:6",
+          "kind": "volume",
+          "name": "第六卷",
+          "title": "《动物志》第六卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/history_anim.6.vi.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "鸟的卵、孵化和出生可以怎样比较",
+            "summary": "本卷聚焦多种动物的繁殖资料，开头尤其记录鸟类下卵的频率、孵化与雏鸟发育，随后继续比较其他有血动物。",
+            "location": "第 1–3 章及后续各群繁殖段落",
+            "closeReading": "观察同类动物在季节和生活条件上的不同，避免把某一个例子扩大为所有群组的法则。关于蛋内变化的记载可与《动物生成》的解释比较。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:animals:volume:7",
+          "kind": "volume",
+          "name": "第七卷",
+          "title": "《动物志》第七卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/history_anim.7.vii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "人的发育怎样被放进比较材料",
+            "summary": "第七卷集中记录人从发育成熟到生殖过程的身体迹象，包含许多依据当时观察和医学意见而来的陈述。这卷的放置在不同编辑传统中会变化。",
+            "location": "开篇的成熟征象及后段出生资料",
+            "closeReading": "考察作者何时在报告差异、何时在提出为什么会如此。历史上关于人体的主张不作现代生理或临床结论使用。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:animals:volume:8",
+          "kind": "volume",
+          "name": "第八卷",
+          "title": "《动物志》第八卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/history_anim.8.viii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "动物怎样在不同生活条件下活动",
+            "summary": "本卷开头承认动物行为和某些心理趋向可作程度或类比比较。具体观察将饮食、生境及与季节有关的改变放在一起。",
+            "location": "第 1 章的比较方法及生活、饮食、迁徙各段",
+            "closeReading": "读关于行为的相似时，先问材料记录了什么动作，再问「类似人的能力」在推断中增加了什么。行为相似可能只支持有限的对照。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:animals:volume:9",
+          "kind": "volume",
+          "name": "第九卷",
+          "title": "《动物志》第九卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/history_anim.9.ix.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "关系和习性如何成为观察对象",
+            "summary": "继续描述动物的性情、学习、相互往来和谋生方式，包括筑巢、合作等案例。不同个体或不同来源的记述有时并排呈现。",
+            "location": "开篇的学习能力及鸟类、蜂群段落",
+            "closeReading": "区分一次见到的活动和稳定习性之间的差别。诸例也是对研究方法的练习：一个类比或轶事应当受到更多观察的检验。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:animals:volume:10",
+          "kind": "volume",
+          "name": "第十卷",
+          "title": "《动物志》第十卷",
+          "location": "",
+          "text": "",
+          "note": "归属有争议。此链接提供收录第十卷的旧译本全扫描。",
+          "reference": "https://www.vliz.be/imisdocs/publications/298626.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "关于生殖困难的附卷",
+            "summary": "有些传统把这篇单列的生殖论收在第十卷。主要英语网页的《动物志》只到第九卷。此处使用收录第十卷的历史扫描本作为对照，作者归属有争议。",
+            "location": "扫描本 Book X",
+            "closeReading": "先把本篇和前面按动物群组开展的调查分开看。手稿的分布、篇章独立性和条目主题都是版本问题，内容也不适合作为现代医学说明。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:parts",
+      "title": "动物部分",
+      "aliases": [
+        "Parts of Animals"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "从功能、形式和有条件的必要性说明身体部分。",
+      "source": "https://classics.mit.edu/Aristotle/parts_animals.html",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "aristotle:work:parts:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《动物部分》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/parts_animals.1.i.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "从「有哪些部分」来到「为什么有这些部分」",
+            "summary": "卷一把生物研究的两项任务分开，先辨认诸事实，然后追问结构形成和维持的原因。也讨论分类怎样同时考虑多个特征。",
+            "location": "第 1–5 章",
+            "closeReading": "比较锯的材料和它需要切割的工作，材料具有某性质可以是完成工作的条件。将这种必要性用到生物前，应先明确要解释的是哪一活动。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:parts:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《动物部分》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/parts_animals.2.ii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "材料、组织与器官怎样组成动物",
+            "summary": "第二卷将基本规定、可按同类再分的部分和由不同部位构成的器官放在一个序列中，考察血、骨等材料怎样参与可能的活动。",
+            "location": "第 1–4 章及后续讨论各种组织的段落",
+            "closeReading": "切开的骨仍可称为骨，切开的一段手却不能继续当完整的手使用。这是材料名称和器官功能依赖结构的区别。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:parts:volume:3",
+          "kind": "volume",
+          "name": "第三卷",
+          "title": "《动物部分》第三卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/parts_animals.3.iii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "如何从器官的用途解释差别",
+            "summary": "卷三逐项比较牙、嘴、胃和其他内脏等。某些部位在许多动物中处理共同任务，也可以因生活方式不同而被用作防御或捕食。",
+            "location": "第 1 章牙与口及后段内脏各节",
+            "closeReading": "尖的前牙和宽平的臼齿可承担不同工作。由此学习记录形态的多个功能，再问一项用途是普遍的还是只见于部分动物。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:parts:volume:4",
+          "kind": "volume",
+          "name": "第四卷",
+          "title": "《动物部分》第四卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/parts_animals.4.iv.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "不同动物如何解决相似的活动困难",
+            "summary": "末卷继续呈现多种有血和无血动物的器官，也看运动和其他活动如何因形态差异而可行。器官相近、作用相近和动物属类相近经常是不同判断。",
+            "location": "从卷首的卵生动物起，参看软体类和动物行动各段",
+            "closeReading": "即使两种动物不具有看起来同名的部分，也可比较如何完成对应工作。类比帮助说明问题，仍需要保留所用材料和运作方式的差别。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:motion",
+      "title": "动物运动",
+      "aliases": [
+        "Movement of Animals"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "追问动物自身运动的起点，以及认知与欲求如何引起行动。",
+      "source": "https://classics.mit.edu/Aristotle/motion_animals.html",
+      "readingNote": {
+        "title": "一个目标怎样通过判断走向身体移动",
+        "summary": "《动物运动》分别处理以什么为目标、怎样感知眼前处境及何时发起身体活动。它用实践推理说明一种有关目标的理由如何与动作相接。",
+        "location": "第 6–8 章",
+        "closeReading": "以「应当喝水」和「这就是水」来读，再观察需要补什么才能从知觉直接进入行动。冲突的欲望、手够不到原物等条件，可以帮助查明为什么推理活动并不总产生相同结果。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:gait",
+      "title": "动物行进",
+      "aliases": [
+        "Progression of Animals"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "比较动物的移动方式、身体部位和行走结构。",
+      "source": "https://classics.mit.edu/Aristotle/gait_anim.html",
+      "readingNote": {
+        "title": "为什么移步需要不同部位交替承担任务",
+        "summary": "动物通过可支撑身体、又可放开去向前移的部位完成运动。作者比较肢体位置、数目和屈伸方式，从身体安排辨认出少数可以并读的结构要求。",
+        "location": "支撑、屈伸和腿数的段落",
+        "closeReading": "把一步分成稳住身体和改变位置两个任务，然后对照同一部位在不同时刻做什么。可以比较两足和四足的共同条件，避免先用一种动物便推定所有动物怎样行动。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:reproduction",
+      "title": "动物生成",
+      "aliases": [
+        "Generation of Animals"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "从亲代、发育及生成原因组织古代生殖理论。",
+      "source": "https://aristotle.johnhboyer.com/GA/",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "aristotle:work:reproduction:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《动物生成》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://aristotle.johnhboyer.com/GA/book/1/",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "把哪些身体行动当作生成的原因",
+            "summary": "卷一从生殖部分和不同动物的区分出发，安排父母在生成中的不同角色，同时检验若干关于种子来自身体何处的解释。古代因果框架须与现代生物知识分开。",
+            "location": "第 1–4、17–23 章",
+            "closeReading": "区分提供某些生成条件和参与构造已形成的器官。可以先看作者提出何以识别原理，再判断古代性别分工假设使他遗漏了什么。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:reproduction:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《动物生成》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://aristotle.johnhboyer.com/GA/book/2/",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "胚胎发展为何区分活动和材料",
+            "summary": "卷二借技艺等例子思考运动怎样通过一层传给另一层，并问初期发育何以有次序，何时可以归于某种生命能力。",
+            "location": "第 1–3、4–6 章",
+            "closeReading": "还没有成熟结构的生命过程可以有一定的方向。用营养、感觉的差别来读各阶段，有助于辨认文中「有」一种能力可以是什么意思。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:reproduction:volume:3",
+          "kind": "volume",
+          "name": "第三卷",
+          "title": "《动物生成》第三卷",
+          "location": "",
+          "text": "",
+          "reference": "https://aristotle.johnhboyer.com/GA/book/3/",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "同一生成任务为何有不同实现方式",
+            "summary": "讨论转向卵生动物以及其他繁殖形式，关注哪里出现可发育的材料、如何供养，以及观察资料支持到何种地步。",
+            "location": "参看鸟卵、鱼和昆虫等不同组的段落",
+            "closeReading": "与卷二并读时，可以先把不同的物质条件对照清楚，再问在这些不同条件中，作者认为有什么共同的解释结构。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:reproduction:volume:4",
+          "kind": "volume",
+          "name": "第四卷",
+          "title": "《动物生成》第四卷",
+          "location": "",
+          "text": "",
+          "reference": "https://aristotle.johnhboyer.com/GA/book/4/",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "亲子相似和明显差异常要不同说明",
+            "summary": "卷四关注性别、同亲长的相似、人和动物的不同偏离以及多胎等状况。它尝试从一般生成模式解释为什么仍有个体差别，也会把当时的生理观念带入论证。",
+            "location": "第 1–4 章及卷末多胎各段",
+            "closeReading": "先检查对一个共同种类的解释，是否真的足以预测某个孩子的外观。文中加入的偶然组合、强弱和偏差往往回答另一个层次的问题。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:reproduction:volume:5",
+          "kind": "volume",
+          "name": "第五卷",
+          "title": "《动物生成》第五卷",
+          "location": "",
+          "text": "",
+          "reference": "https://aristotle.johnhboyer.com/GA/book/5/",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "哪些差异应当用构造条件解释",
+            "summary": "卷五讨论眼、声音、毛发等性质的差异，询问它们是否都可用用途来解释，有时转而用材料及发展条件。",
+            "location": "第 1–3 章及声音、毛发的讨论",
+            "closeReading": "用处相近而颜色不同的情形，提醒读者不能只用功能自动解释所有变异。比较《动物部分》会看到自然目的和具体材料条件各有范围。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:longevity",
+      "title": "论寿夭",
+      "aliases": [
+        "On Length and Shortness of Life"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "从生命类型和身体条件解释寿命长短。",
+      "source": "https://classics.mit.edu/Aristotle/longev_short.html",
+      "readingNote": {
+        "title": "为什么看一种动物的大小还不能判断寿命",
+        "summary": "作品比较多种动植物、个体和生活条件，追问物体的大小、耗损与湿热等条件能否各独立说明寿命差异。反例使完成这种比较不能只靠给一个因素排次序。",
+        "location": "开篇及长寿、短寿诸例",
+        "closeReading": "分别列出能保护身体持续、使机能耗损的条件。再找大小近似而寿命差异大的例子，了解作者需要几种不同的解释变量。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:youth",
+      "title": "论青春、衰老、生死与呼吸",
+      "aliases": [
+        "On Youth, Old Age, Life and Death, and Respiration"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "短论合集。讨论衰老、生命维持及呼吸的作用。",
+      "source": "https://classics.mit.edu/Aristotle/youth_old.html",
+      "readingNote": {
+        "title": "从幼年到衰老，生命条件发生了什么变化",
+        "summary": "传世文本把年龄变化、死亡及呼吸放在维持生命的问题下，用身体热量和冷却等古代设定比较不同生命阶段与死亡情形。",
+        "location": "由衰老与自然死亡过渡到呼吸的各段",
+        "closeReading": "分别写下文本提到的观察和它用来联结观察的机制。热和冷却的古代说明可以作为一种解释方案阅读，现时的生理事实需要独立来源。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:physiognomy",
+      "title": "相术",
+      "aliases": [
+        "Physiognomonica"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "由身体征象推测性格的古代材料。",
+      "attribution": "传统文集收录 · 归属有疑",
+      "source": "https://aristotle.johnhboyer.com/Phgn/",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-text/#:~:text=Physiognomonica",
+      "readingNote": {
+        "title": "由外观判断品格需要怎样的证据",
+        "summary": "传世《相术》收录以动作、外形与动物类比描述性情的尝试。它有助于观察古代分类怎样从可见现象走到对人的评价，也留下这一跨越能否成立的问题。",
+        "location": "第 1–3 章",
+        "closeReading": "把实际看见的一种姿势与断定某种性格分开写。同一外观可能有多种来由，只凭身体外形无法得到合宜的个体判断。这里的例子用于理解古代推论的限度。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:plants",
+      "title": "论植物",
+      "aliases": [
+        "De plantis"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "传为亚氏的植物研究，与现存动物著作的编纂史不同。",
+      "attribution": "传统文集收录 · 归属有疑",
+      "source": "https://aristotle.johnhboyer.com/Plant/",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-text/#:~:text=De%20plantis",
+      "readingNote": {
+        "title": "从哪些迹象可以辨认植物的生命活动",
+        "summary": "这部传世文本讨论植物如何获得养分、生长，以及它们在多大程度上具有动物活动。不同语言及回译形成的传本增加了读法上的难题。",
+        "location": "第一卷开篇；第二卷关于生长和环境的段落",
+        "closeReading": "列出营养、成长、繁殖分别给出怎样的可观察迹象，再判断由这些迹象能否推出感觉。仅用「生命」命名多类事物，还不能说明它们以相同方式活动。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:marvellous",
+      "title": "奇闻录",
+      "aliases": [
+        "De mirabilibus auscultationibus"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "汇录自然、地域和习俗中的奇异传闻。",
+      "attribution": "传统文集收录 · 归属有疑",
+      "source": "https://aristotle.johnhboyer.com/Mirab/",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-text/#:~:text=De%20mirabilibus%20auscultationibus",
+      "readingNote": {
+        "title": "为什么将奇异的报告留在文献里",
+        "summary": "《奇闻录》汇编动物、地理和各种少有的现象。条目里常有对异例或一地传闻的记录，整体是一批研究线索，需按具体条目检验证据。",
+        "location": "开篇动物条目及任一地理条目",
+        "closeReading": "区分叙述指出什么、来源有无交代、它与什么通常预期冲突。带着这几项问题读一则材料，可看出保存有待验证之事和自行提供证据的距离。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:problems",
+      "title": "问题集",
+      "aliases": [
+        "Problemata"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "以问答编排医学、音乐、数学及自然现象等问题。",
+      "attribution": "传统文集收录 · 归属有疑",
+      "source": "https://aristotle.johnhboyer.com/Prob/",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-text/#:~:text=Problemata",
+      "readingNote": {
+        "title": "怎样使用一组「为什么」的问答",
+        "summary": "《问题集》由多个领域的问题及候选说明组成，经历汇集和编排。一项条目往往先记录所要解释的东西，再从可能的物质、条件、关联提出解答。",
+        "location": "可择声音与听觉一组，连续比较几个条目",
+        "closeReading": "先忘掉题后给出的答案，试列能产生现象的条件。再检查原文的一个说明能否排除其他解释。不同条目各有传承，全集署名不能代替逐项归属判断。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:nicomachean",
+      "title": "尼各马可伦理学",
+      "aliases": [
+        "Nicomachean Ethics"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "从最高善进入德性、选择、正义、实践智慧和友爱，最后讨论沉思生活。",
+      "source": "https://classics.mit.edu/Aristotle/nicomachaen.html",
+      "readingNote": {
+        "title": "值得过的生活依靠哪些人的能力和公共条件",
+        "summary": "开篇以幸福和实际活动的关系提出方向。中间分析德性的养成、选择和明智，逐步进入友情、快乐、沉思和公共教育等场景。",
+        "location": "I.7、II.1–6、VI.5、IX.9、X.6–9",
+        "closeReading": "用一次同别人相处的选择检验，仅列一个人的品格是否足以解释好生活。友谊使相关活动能够共享，公共教育又涉及支持这些生活的实际安排。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "aristotle:work:nicomachean:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《尼各马可伦理学》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "幸福怎样成为对整个人生的判断",
+            "summary": "人的技艺、选择和行动似乎都指向某种善，于是要问有没有本身值得追求、能安排其他目标的善。亚里士多德将人的好生活关联到有理性的活动及德性，也讨论外在条件和完整的一生。",
+            "location": "第 1–5、7–10 章",
+            "closeReading": "他在功能论证中从人与植物及其他动物共享的活动中找出需要另行说明的活动。用「活得好」检验短暂愉快、拥有德性和实际运用德性的差别。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:nicomachean:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《尼各马可伦理学》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "像学手艺一样练习正义？",
+            "summary": "人通过实践形成品性，已形成的品性又改变行动时的感受和判断。中道要求按照实际处境处理恐惧、愤怒等，并由合适的理由而非固定数值决定。",
+            "location": "第 1–4、6、9 章",
+            "closeReading": "同一个捐赠金额对不同的人和场景未必合适。看行为是否符合德性，还需考虑此人知道什么、为何选择它以及这种选择是否稳定。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:nicomachean:volume:3",
+          "kind": "volume",
+          "name": "第三卷",
+          "title": "《尼各马可伦理学》第三卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.3.iii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "自愿决定如何受到处境限制",
+            "summary": "亚里士多德用强制和无知辨认哪些行为不出自人自己，再区别出于选择的行为、愿望及其审议的对象。后段用勇气和节制试验这些区分。",
+            "location": "第 1–5、6–12 章",
+            "closeReading": "风暴中丢下货物，脱离险境时人不想这样做，当时却为了活命作出选择。读者可分别评估压力、选择来源和第三方应怎样看待行动。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:nicomachean:volume:4",
+          "kind": "volume",
+          "name": "第四卷",
+          "title": "《尼各马可伦理学》第四卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.4.iv.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "德性怎样反映在日常交往",
+            "summary": "卷四用给予、支出、荣誉、愤怒、真诚、交谈等情境讨论不同品性。有些拟议的好行为要求人面对不同程度、对象和场合。",
+            "location": "第 1–3、5–9 章",
+            "closeReading": "大规模公共支出、一般的慷慨和追求适当荣誉，各有不同材料与评价尺度。辨认一个行动针对什么，才好了解德性表现为何随领域而变。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:nicomachean:volume:5",
+          "kind": "volume",
+          "name": "第五卷",
+          "title": "《尼各马可伦理学》第五卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.5.v.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "分配和纠正使用何种平等",
+            "summary": "卷五先区分广义的依法正义和狭义的特殊正义，再对比分配按比例评断与损害如何通过纠正恢复平衡，卷尾讨论普遍成文法适用的限度。",
+            "location": "第 1–5、7、10 章",
+            "closeReading": "分配奖物先问参与者在相关方面依据什么比例。纠正一宗损害则问如何抵消过失造成的得失。衡平适用于法律规则因概括性未覆盖到的个案。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:nicomachean:volume:6",
+          "kind": "volume",
+          "name": "第六卷",
+          "title": "《尼各马可伦理学》第六卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "实践智慧为什么不能只知道原则",
+            "summary": "卷六拆分技艺、科学、智慧等理性活动，并说明明智判断面对可以变化的行动情形。普遍规则与具体处境的辨认都参与决策。",
+            "location": "第 2–5、7–8、12–13 章",
+            "closeReading": "能背诵一种食物有益，只能帮助知道它是哪种食物、眼前合不合适的人。成熟的实践判断还要协调好的目的和实现的手段。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:nicomachean:volume:7",
+          "kind": "volume",
+          "name": "第七卷",
+          "title": "《尼各马可伦理学》第七卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.7.vii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "为什么知道应该怎样做，还是会失败",
+            "summary": "卷七先区分品格败坏、自制和不能自制，再追问受欲望影响时「知道」一条原则意味着什么。它进入快乐本身是否善及快乐如何与活动相关的问题。",
+            "location": "第 1–3、7–10、11–14 章",
+            "closeReading": "正在重复一句原则的人，未必在具体当刻把可见行动归到它之下。比较能够遇到欲望而依然遵从判断与压根认为欲望值得服从的两种情况。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:nicomachean:volume:8",
+          "kind": "volume",
+          "name": "第八卷",
+          "title": "《尼各马可伦理学》第八卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.8.viii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "朋友相处为何有不同的坚持理由",
+            "summary": "友情可能因实用、快乐或彼此的品性而维持，也涉及有无互相知道的善意、双方相处的时间以及平等怎样协调差异。",
+            "location": "第 1–6、7–10 章",
+            "closeReading": "友谊的对象不能只从一起做的事来确定。可以问便利消失后关系为何挺得住，然后比较在友伴的德性上得到的信任和共享活动。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:nicomachean:volume:9",
+          "kind": "volume",
+          "name": "第九卷",
+          "title": "《尼各马可伦理学》第九卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "朋友能使自我认识和好生活发生什么变化",
+            "summary": "第九卷处理关系中的义务冲突，什么时候关系会解体，以及真正的自爱为何可以同对朋友的关切相容。它也问一个自足的人为什么需要朋友。",
+            "location": "第 1–4、8–9、12 章",
+            "closeReading": "一个人借与相近且可靠的人共同活动，看见自己平时难辨的品性，也得到共同实行好的活动的机会。先确定「自足」在这里是否意味着孤立。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:nicomachean:volume:10",
+          "kind": "volume",
+          "name": "第十卷",
+          "title": "《尼各马可伦理学》第十卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.10.x.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "快乐怎样完成活动，幸福怎样需要城邦",
+            "summary": "卷十考察快乐和活动的关系，提出沉思生活的地位，也承认依品格德性而行动的生活。末尾转入立法教育，追问怎样创造人们能长期实行适当活动的条件。",
+            "location": "第 1–5、6–9 章",
+            "closeReading": "将快乐使某种活动更能持续的说法，同用快乐单独定义所有善的说法分开。沉思生活对无碍时间和外在条件的依赖，另有其政治含义。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:eudemian",
+      "title": "欧德谟伦理学",
+      "aliases": [
+        "Eudemian Ethics"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "以幸福及值得选择的生活为入口，与《尼各马可伦理学》有共通卷。",
+      "source": "https://en.wikisource.org/wiki/Eudemian_Ethics",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "aristotle:work:eudemian:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《欧德谟伦理学》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://en.wikisource.org/wiki/Eudemian_Ethics/Book_1",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "幸福的目标怎样成为可选生活",
+            "summary": "开篇区分为生活选择一个目标与发现实现它的条件，并检验以享乐、政治地位或哲学理解为重点的不同生活。",
+            "location": "第 1–5、7–8 章",
+            "closeReading": "列出一个人觉得人生值得过的条件，比统计行动时的愉悦更有助于找出他实际依赖的目标。可与《尼各马可伦理学》第一卷对完整人生的讨论并读。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:eudemian:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《欧德谟伦理学》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://en.wikisource.org/wiki/Eudemian_Ethics/Book_2",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "品性和选择为什么要从活动说明",
+            "summary": "本卷把幸福放在完整德性按活动实现的框架，进一步谈中道、自愿、理性选择和行动的起因。",
+            "location": "第 1–3、6–11 章",
+            "closeReading": "将行为实际发生的开端与人能够为其提出理由的开端区分。恰当评价行动时也需分别分析知识、欲求和受到的外部迫使。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:eudemian:volume:3",
+          "kind": "volume",
+          "name": "第三卷",
+          "title": "《欧德谟伦理学》第三卷",
+          "location": "",
+          "text": "",
+          "reference": "https://en.wikisource.org/wiki/Eudemian_Ethics/Book_3",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "同是德性，为何处理不同的情境",
+            "summary": "卷三分别观察勇敢、节制、温和等品性，比较过度、不及和适当反应在所惧、所乐或应当生气的对象上如何发生。",
+            "location": "第 1–7 章",
+            "closeReading": "比较外表相似的勇敢行动，至于出于经验、冲动、对羞耻的顾忌还是对事物的好判断，要靠语境辨认。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:eudemian:volume:4",
+          "kind": "volume",
+          "name": "第四卷",
+          "title": "《欧德谟伦理学》第四卷",
+          "location": "",
+          "text": "",
+          "note": "与《尼各马可伦理学》第五卷为共同卷。",
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.5.v.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "共同卷中的分配、交换与法律",
+            "summary": "《欧德谟伦理学》第四卷在常用传本中与《尼各马可伦理学》第五卷共用。以正义来分辨不同的平等要求，并在通则不能完全覆盖实际情况时讨论衡平。",
+            "location": "这里链接《尼各马可伦理学》第五卷，第 3–5、10 章",
+            "closeReading": "观察衡平怎样修正通则在例外场景的应用，再问它和说明公共分配比例究竟是否同一任务。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:eudemian:volume:5",
+          "kind": "volume",
+          "name": "第五卷",
+          "title": "《欧德谟伦理学》第五卷",
+          "location": "",
+          "text": "",
+          "note": "与《尼各马可伦理学》第六卷为共同卷。",
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "共同卷中的明智与其他理解能力",
+            "summary": "《欧德谟伦理学》第五卷常与《尼各马可伦理学》第六卷共用，比较知识、技艺、明智等对不同对象的把握。",
+            "location": "这里链接《尼各马可伦理学》第六卷，第 3–5、7–8 章",
+            "closeReading": "实践所面对的个别事需要经验辨认。合理的手段成为「明智」时，全盘也要看所指向的目的是否确实好。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:eudemian:volume:6",
+          "kind": "volume",
+          "name": "第六卷",
+          "title": "《欧德谟伦理学》第六卷",
+          "location": "",
+          "text": "",
+          "note": "与《尼各马可伦理学》第七卷为共同卷。",
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.7.vii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "共同卷中怎样解释行动失控",
+            "summary": "《欧德谟伦理学》第六卷常与《尼各马可伦理学》第七卷共用，集中研究失节、自制和快乐。它把行动和人能以何种方式掌握一个判断联系起来。",
+            "location": "这里链接《尼各马可伦理学》第七卷，第 1–3、11–14 章",
+            "closeReading": "在行动时实际上使用知道的准则，和只是在被问时能背出它，是两个不同的条件。区分它们能解释为什么「知道」仍可能与行动失败同现。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:eudemian:volume:7",
+          "kind": "volume",
+          "name": "第七卷",
+          "title": "《欧德谟伦理学》第七卷",
+          "location": "",
+          "text": "",
+          "reference": "https://en.wikisource.org/wiki/Eudemian_Ethics/Book_7",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "友谊怎样包含彼此认可的善意",
+            "summary": "卷七比较实用、愉快和好的品性在关系中的地位，以及亲密、自爱和共同生活如何相互支持。它也考察家庭或非平等关系中互惠可以取何种形式。",
+            "location": "第 1–4、6–10、12 章",
+            "closeReading": "一个相处得愉快的人是否真的愿对方成为更好的人，需观察关系持续时所选择的事。相似关系可能有多项理由，不宜凭一个标签穷尽。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:eudemian:volume:8",
+          "kind": "volume",
+          "name": "第八卷",
+          "title": "《欧德谟伦理学》第八卷",
+          "location": "",
+          "text": "",
+          "note": "此译本将第八卷编入第七卷第 13 至 15 节。",
+          "reference": "https://en.wikisource.org/wiki/Eudemian_Ethics/Book_7",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "好运与圆满品性各说明什么",
+            "summary": "卷末考察好结果有多少取决于通过理性和德性作出的选择，及人怎样对待天然有利的财富、身体或力量。至善并非无条件占有更多有利东西。",
+            "location": "第八卷第 1–3 章，所链接译本并作第七卷第 13–15 节",
+            "closeReading": "面对带来好结果的运气，仍应检查它能否指导后来选择。若某种有利资源妨碍更加值得追求的活动，也不能只按资源多少衡量生活。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:great-ethics",
+      "title": "大伦理学",
+      "aliases": [
+        "Magna moralia"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "传统文集中的伦理论述，可与其他两部伦理著作比较。",
+      "attribution": "传统文集收录 · 归属有疑",
+      "source": "https://aristotle.johnhboyer.com/MM/",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-text/#:~:text=Magna%20moralia",
+      "readingNote": {
+        "title": "同一伦理主题何以有不同说理顺序",
+        "summary": "《大伦理学》从人可以有目的的活动入手，考察品性、选择与判断，还处理友情和快乐。它和其他伦理文本共享若干主题，作品来源和归属仍须辨明。",
+        "location": "第一卷开篇；第二卷内关于快乐与友情的段落",
+        "closeReading": "用同一案例对照作品的推理。譬如一个人在外来压力下仍遵循判断，检验哪处先说品格、哪处先问当事人的选择条件。可以由此辨认讨论究竟在哪一点分开。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:virtues",
+      "title": "论德性与恶习",
+      "aliases": [
+        "On Virtues and Vices"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "简短列举德性、恶习及相应表现的传录。",
+      "attribution": "传统文集收录 · 归属有疑",
+      "source": "https://en.wikisource.org/wiki/Virtues_and_Vices",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-text/#:~:text=On%20Virtues%20and%20Vices",
+      "readingNote": {
+        "title": "一份德性分类怎样用于理解人的行动",
+        "summary": "短篇把德性和恶习放在不同能力下列举，交代许多常用名称。读者可以用它对照不同概念，还须查长篇论证才能掌握分类依据和例外。",
+        "location": "传世《论德性与恶习》的分类及后续定义",
+        "closeReading": "读某一项品性的描述时，看原文根据行为结果、选择还是行为对象给出区分。具体案例可用来查看分类边界，并保留篇章的传世归属问题。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:fragments",
+      "title": "残篇",
+      "aliases": [
+        "Fragments"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "可从《劝学篇》等散佚文本的引录与重构进入。此节点采用残篇合集口径。",
+      "attribution": "残篇与重构",
+      "catalog": "https://press.princeton.edu/books/hardcover/9780691016511/the-complete-works-of-aristotle-volume-two",
+      "readingNote": {
+        "title": "理解残篇需要哪些有关引文的材料",
+        "summary": "亚里士多德的有些对话和学术写作只由后人的引用、摘要和相关记载得知。不同编辑者对引文归属哪部作品，以及可以怎样恢复原语境，可能有不同判断。",
+        "location": "可查范围与资料缺口",
+        "closeReading": "目前可核对传世目录和部分选篇，尚缺可公开逐段核对的完整校勘本或可靠全译。这里保留版本入口。若要展开一段摘引，应先找出引文所在的后世著作及上下文。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:politics",
+      "title": "政治学",
+      "aliases": [
+        "Politics"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "讨论家庭和城邦、公民、政制比较、政体变动及公共教育。",
+      "source": "https://classics.mit.edu/Aristotle/politics.html",
+      "readingNote": {
+        "title": "如何从制度的目标回到环境与公民的实际参与",
+        "summary": "在城邦的目标之外，作者要求关注实际的环境和承受的条件。政制分类、争端以及理想生活能怎样实现，回答的并非同一类问题。",
+        "location": "I.2、III.6–7、IV.1、V.1、VII.1、VIII.1",
+        "closeReading": "先问谁能组织统治及服务谁的利益，然后看哪些人可以参加，争端如何影响制度稳定。这样可以把对政制的归类与对维持制度的条件连在一起。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "aristotle:work:politics:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《政治学》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/politics.1.one.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "城邦为什么以共同生活为目标",
+            "summary": "从家庭、村落向城邦的关系，考察生活的必需与活得好有什么不同。卷一并区分治家的活动、积累财富的追求以及不同形式的统治，为后面的制度讨论备好语汇。",
+            "location": "第 1–2、3–7、8–10 章",
+            "closeReading": "声音可表达苦乐，言语则让人争论何为合宜与正义。书中关于奴隶和家内等级的主张应放回古代制度与偏见阅读。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:politics:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《政治学》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/politics.2.two.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "理想制度为什么仍要经过经验检验",
+            "summary": "卷二对照《理想国》《法律篇》的制度与斯巴达、克里特、迦太基等实例。它问财产、家庭、公共生活和防止冲突之间的设计能否实现自称的目标。",
+            "location": "第 1–6、9–11 章",
+            "closeReading": "把假设共占财物后必然更团结，与参与者怎样照料、分担和避免争执分开。对制度的批评重在某条规则有何实际后果。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:politics:volume:3",
+          "kind": "volume",
+          "name": "第三卷",
+          "title": "《政治学》第三卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/politics.3.three.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "谁算公民，谁的善是政制的目的",
+            "summary": "本卷考察参与审判和审议怎样表明公民身份，并根据统治者人数和所服务的利益分辨政制。关于多人共同判断是否有价值，文本也给出条件性的论证。",
+            "location": "第 1–5、6–7、11 章",
+            "closeReading": "公民身份随宪制安排变动。评价政制时只数统治者不足以决定性质，还需要问利益为了共同体还是统治者自己。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:politics:volume:4",
+          "kind": "volume",
+          "name": "第四卷",
+          "title": "《政治学》第四卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/politics.4.four.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "怎样在既定条件下选择可行制度",
+            "summary": "本卷要求政治学既理解无阻碍情况下较好的制度，也研究现实可承担的制度和不同职位如何组织。它分析平民和富裕者的结构以及中间阶层可能维持的平衡。",
+            "location": "第 1、4–9、11、14–16 章",
+            "closeReading": "成员的生计与制度的动员能力会限制可行方案。分开审议机构、官职和法院，可以观察同一城邦是否在不同环节采用不同办法。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:politics:volume:5",
+          "kind": "volume",
+          "name": "第五卷",
+          "title": "《政治学》第五卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/politics.5.five.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "什么让政制发生党争和变化",
+            "summary": "第五卷从利益、地位以及各方自认平等却受到不公平对待的判断着手。争端可围绕同一政制中统治者变化，也可能使政制类型改变。",
+            "location": "第 1–4、8–9、10–11 章",
+            "closeReading": "把人说出的正义理由和实际发生的机会、恐惧或逐利区分。维持制度的措施还应考虑小变化怎样累积为大变化。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:politics:volume:6",
+          "kind": "volume",
+          "name": "第六卷",
+          "title": "《政治学》第六卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/politics.6.six.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "怎样把不同宪制原则变成操作安排",
+            "summary": "第六卷把前卷的制度类型细化成职位选择、公民参加、津贴和审判等组合。讨论民主制和寡头制时，各自原则在不同经济结构下有不同表现。",
+            "location": "第 1–5、6–8 章",
+            "closeReading": "相同的「由多数参加」原则可配上不同门槛与任职办法。先列可操作细节，再问它们怎样实际影响哪类人能长期任职。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:politics:volume:7",
+          "kind": "volume",
+          "name": "第七卷",
+          "title": "《政治学》第七卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/politics.7.seven.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "制度为何要先问何种生活最好",
+            "summary": "卷七把最好的城邦同最好的人生并列，比较实践与沉思的地位，然后从人口、地理、共同事务及教育安排推想较理想的条件。",
+            "location": "第 1–3、4–8、13–15 章",
+            "closeReading": "评价机构的尺度来自它要支持怎样的生活。争夺或征服可能能得到资源，但能否因此成为城邦的最终目标需另行论证。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:politics:volume:8",
+          "kind": "volume",
+          "name": "第八卷",
+          "title": "《政治学》第八卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/politics.8.eight.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "有闲暇时人需要什么公共教育",
+            "summary": "卷八延续理想城邦的条件，讨论公共教育与文字、体育、绘画和音乐的作用，把能享有闲暇和只会完成实用工作区分开。",
+            "location": "第 1–3、5–7 章",
+            "closeReading": "音乐可能用于训练对不同事物的情感、缓和情绪或作为闲暇实践。读者可以辨别作者什么时候用陶冶说明音乐，什么时候用它说明判断乐趣的能力。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:athens",
+      "title": "雅典政制",
+      "aliases": [
+        "Constitution of the Athenians"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "一部分记述雅典政制的历史变化，另一部分记述当时各机构的运行。",
+      "attribution": "亚氏学园传承",
+      "source": "https://classics.mit.edu/Aristotle/athenian_const.html",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "aristotle:work:athens:volume:1",
+          "kind": "volume",
+          "name": "译本第一部分",
+          "title": "《雅典政制》译本第一部分",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/athenian_const.1.1.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "债务、改革与民主制度的早期变化",
+            "summary": "此译本第一部分从早期贵族统治和债务问题开始，经过梭伦、僭主统治和克利斯提尼的改革。历次政治安排由不同的冲突推动。",
+            "location": "第 2–9、13–19、20–22 节",
+            "closeReading": "以土地、以人身为抵押的债务以及任职条件为线索，可检查政治身份如何随经济和组织改变。不同改革不宜只按民主程度放在一条线上。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:athens:volume:2",
+          "kind": "volume",
+          "name": "译本第二部分",
+          "title": "《雅典政制》译本第二部分",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/athenian_const.2.2.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "战争和权力移转怎样改写雅典制度",
+            "summary": "第二部分从波斯战争后战神山议事会恢复影响讲起，叙到民主制度变化、寡头政变和民主恢复，后半开始描述雅典执政方式。",
+            "location": "第 23–27、29–38、39–44 节",
+            "closeReading": "看政治势力合法改组时与战争中取得事实支配时所用的手段。赦免与重新建立共同生活的安排为检验制度韧性提供一例。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:athens:volume:3",
+          "kind": "volume",
+          "name": "译本第三部分",
+          "title": "《雅典政制》译本第三部分",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/athenian_const.3.3.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "雅典日常政务由哪些环节约束",
+            "summary": "第三部分集中记述公职、议事、资格审查和审判程序怎样运作。许多条目具体到由谁负责、能否申诉以及某种权力何时终止。",
+            "location": "译本第三部分，议事会、公职与陪审各段",
+            "closeReading": "一项裁决可以由议事会先作决定，又交由法庭复核。把初审、上诉和监督分别列清，能看到公民参与如何通过程序落实。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:economics",
+      "title": "经济学",
+      "aliases": [
+        "Oeconomica"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "围绕家政管理、财产和资源的古代文献，与《政治学》的家政讨论可以对看。",
+      "attribution": "传统文集收录 · 归属有疑",
+      "source": "https://aristotle.johnhboyer.com/Oec/",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-text/#:~:text=Oeconomica",
+      "readingNote": {
+        "title": "家户管理和不断增加财物怎样区分",
+        "summary": "传世《经济学》从管理家庭、协调事务及维持可用财物起步，随后收录不同共同体和管理者取得收入的方式。各篇的论述和材料贡献须分别考察。",
+        "location": "第一卷开篇；第二卷的收入分类与案例",
+        "closeReading": "分别问家户和公共权力需要安排何种生活，与取得财物的行动会在什么条件下受到共同目标的限制。可用《政治学》第一卷补充经营、积累与使用的区分。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:rhetoric",
+      "title": "修辞学",
+      "aliases": [
+        "Rhetoric"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "研究演说的说服手段、听众情感、风格和结构。",
+      "source": "https://classics.mit.edu/Aristotle/rhetoric.html",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "aristotle:work:rhetoric:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《修辞学》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/rhetoric.1.i.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "说服的能力如何与论辩相接",
+            "summary": "开篇把修辞看成在一定情形发现可用说服手段的能力，并辨认演说者品格、听者所处情感和话语中的推论。随后按听者承担的判断分为审议、法庭及展示演说。",
+            "location": "第 1–3、4、10–15 章",
+            "closeReading": "同一证据在关于未来决策和既往责任的演说里承担不同任务。区分谁在作判断、何时能检验及他们需要据此决定什么。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:rhetoric:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《修辞学》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/rhetoric.2.ii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "听众的情感如何改变判断",
+            "summary": "本卷依具体情感、对象及听众处境分类，又讨论怎样呈现可信品格，如何选择例证和修辞推论。情感的分析和论证材料的选择共同服务说服。",
+            "location": "第 1–4、12–17、19–24 章",
+            "closeReading": "以愤怒为例，先问人理解为谁轻视了自己，再问轻视落在什么方面以及能否期待补偿。事物看起来不同会改变判断，不能把情感看成毫无对象的噪音。",
+            "sources": []
+          }
+        },
+        {
+          "id": "aristotle:work:rhetoric:volume:3",
+          "kind": "volume",
+          "name": "第三卷",
+          "title": "《修辞学》第三卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Aristotle/rhetoric.3.iii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "同一套理由怎样说才清楚",
+            "summary": "卷三研究措辞及演说的安排，把隐喻、节奏、清晰自然和场合适宜放在一起比较。后段说明开头、叙事、论证和结尾分别承担什么工作。",
+            "location": "第 1–4、10–12、13–19 章",
+            "closeReading": "新的隐喻可以让人迅速认出事物间的关系。把注意放到听者究竟学到什么，而不是只评价措辞新奇，才能看懂作者为何重视这种技巧。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "aristotle:work:alexander",
+      "title": "致亚历山大的修辞学",
+      "aliases": [
+        "Rhetoric to Alexander"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "修辞实践手册，可与亚里士多德《修辞学》的论述比较。",
+      "attribution": "传统文集收录 · 归属有疑",
+      "source": "https://aristotle.johnhboyer.com/RhetAl/",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-text/#:~:text=Rhetoric%20to%20Alexander",
+      "readingNote": {
+        "title": "一篇演说的用意如何决定选择什么材料",
+        "summary": "归属有疑的《致亚历山大的修辞学》提供具体发言的分类，涉及赞同、反对、揭露和辩护也列出例证、证据及组织顺序等手段。",
+        "location": "演说各类别的开篇及后面的材料条目",
+        "closeReading": "拿同一个政策作为对象，写明自己希望听众作出怎样的判断。要支持或反驳一项已有指控，和向听众提出新建议，理由的次序和所需说明不会自动一样。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aristotle:work:poetics",
+      "title": "诗学",
+      "aliases": [
+        "Poetics"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "从模仿和情节组织出发，考察悲剧及史诗的构造。",
+      "source": "https://classics.mit.edu/Aristotle/poetics.html",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "pascal",
+  "name": "帕斯卡",
+  "shortName": "帕斯卡",
+  "latin": "Blaise Pascal",
+  "aliases": [],
+  "born": 1623,
+  "died": 1662,
+  "dates": "1623–1662",
+  "era": "modern",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/pascal/",
+  "color": "#90c6bd",
+  "featuredWorkTitles": [
+    "思想录"
+  ],
+  "themes": [
+    {
+      "id": "pascal:wager-topic",
+      "title": "赌注与实践选择",
+      "guide": "",
+      "workIds": [
+        "pascal:work:pensees"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "pascal:principles",
+      "title": "直观起点与推理",
+      "guide": "",
+      "workIds": [
+        "pascal:work:pensees"
+      ]
+    },
+    {
+      "id": "pascal:diversion-and-misery",
+      "title": "消遣、烦闷与人的处境",
+      "guide": "",
+      "workIds": [
+        "pascal:work:pensees"
+      ]
+    },
+    {
+      "id": "pascal:geometry-and-persuasion",
+      "title": "几何方法、定义与说服",
+      "guide": "",
+      "workIds": [
+        "pascal:work:geometrical-spirit"
+      ]
+    },
+    {
+      "id": "pascal:justice-and-force",
+      "title": "正义、强力与公共秩序",
+      "guide": "",
+      "workIds": [
+        "pascal:work:pensees"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "pascal:work:pensees",
+      "title": "思想录",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "未定稿札记在不同编本中次序不一，此处同时给出 Brunschvicg 与 Lafuma 编号。",
+      "source": "https://www.ccel.org/ccel/p/pascal/pensees/cache/pensees.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "pascal:work:geometrical-spirit",
+      "title": "论几何精神与说服的艺术",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://en.wikisource.org/wiki/Blaise_Pascal/Of_the_Geometrical_Spirit",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

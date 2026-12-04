@@ -1,0 +1,125 @@
+{
+  "id": "rawls",
+  "name": "约翰·罗尔斯",
+  "shortName": "约翰·罗尔斯",
+  "latin": "John Rawls",
+  "aliases": [
+    "罗尔斯",
+    "罗尔兹",
+    "罗尔斯正义论"
+  ],
+  "born": 1921,
+  "died": 2002,
+  "dates": "1921–2002",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/rawls/",
+  "color": "#90c6bd",
+  "featuredWorkTitles": [
+    "正义论"
+  ],
+  "themes": [
+    {
+      "id": "rawls:contract",
+      "title": "原初状态与无知之幕",
+      "guide": "",
+      "workIds": [
+        "rawls:work:theory"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "rawls:distribution",
+      "title": "平等自由与差别原则",
+      "guide": "",
+      "workIds": [
+        "rawls:work:theory"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "rawls:basic-structure-opportunity",
+      "title": "基本结构与公平的机会",
+      "guide": "",
+      "workIds": [
+        "rawls:work:theory"
+      ]
+    },
+    {
+      "id": "rawls:public-reason-and-pluralism",
+      "title": "公共理性、合理多元与合法性",
+      "guide": "",
+      "workIds": [
+        "rawls:work:public-reason",
+        "rawls:work:overlapping-consensus"
+      ]
+    },
+    {
+      "id": "rawls:civil-disobedience",
+      "title": "公民不服从、抗议与合法边界",
+      "guide": "",
+      "workIds": [
+        "rawls:work:theory"
+      ]
+    },
+    {
+      "id": "rawls:international-justice",
+      "title": "万民法、国际秩序与援助",
+      "guide": "",
+      "workIds": [
+        "rawls:work:law-of-peoples"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "rawls:work:theory",
+      "title": "正义论",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第一编由方法与原则进入原初状态。不同版次页码不一，以下以节号为主。",
+      "source": "https://laisve.lt/wp-content/uploads/2023/04/Rawls-A-Theory-of-Justice.pdf",
+      "catalog": "https://plato.stanford.edu/entries/rawls/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "rawls:work:public-reason",
+      "title": "公共理性观念再探",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://chicagounbound.uchicago.edu/uclrev/vol64/iss3/1/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "rawls:work:overlapping-consensus",
+      "title": "重叠共识的观念",
+      "aliases": [
+        "重叠共识"
+      ],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/rawls/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "rawls:work:law-of-peoples",
+      "title": "万民法",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/rawls/",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

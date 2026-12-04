@@ -1,0 +1,93 @@
+{
+  "id": "ockham",
+  "name": "奥卡姆的威廉",
+  "shortName": "奥卡姆的威廉",
+  "latin": "William of Ockham",
+  "aliases": [
+    "奥康",
+    "奥卡姆",
+    "威廉·奥卡姆"
+  ],
+  "born": 1287,
+  "died": 1347,
+  "dates": "约1287–1347",
+  "era": "medieval",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/ockham/",
+  "color": "#90c6bd",
+  "featuredWorkTitles": [
+    "逻辑大全"
+  ],
+  "themes": [
+    {
+      "id": "ockham:universals",
+      "title": "普遍词与个体",
+      "guide": "",
+      "workIds": [
+        "ockham:work:logic"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "ockham:supposition-topic",
+      "title": "词项在句中指代什么",
+      "guide": "",
+      "workIds": [
+        "ockham:work:logic"
+      ]
+    },
+    {
+      "id": "ockham:intuitive-cognition",
+      "title": "直观认识与偶然事实",
+      "guide": "",
+      "workIds": [
+        "ockham:work:sentences"
+      ]
+    },
+    {
+      "id": "ockham:jurisdiction-and-liberty",
+      "title": "教宗权力、管辖与自由",
+      "guide": "",
+      "workIds": [
+        "ockham:work:tyrannical-government"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "ockham:work:logic",
+      "title": "逻辑大全",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第一部分讨论词项、普遍者与指代理论，以下按章号定位。",
+      "source": "https://scholarworks.iu.edu/dspace/bitstream/handle/2022/18966/OCKHAM.pdf?isAllowed=y&sequence=1",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "ockham:work:sentences",
+      "title": "〈命题集〉评注",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/ockham/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "ockham:work:tyrannical-government",
+      "title": "论暴政简论",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://new.nlnrac.org/classical/late-medieval-transformations/documents/discourse.html",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "epicurus",
+  "name": "伊壁鸠鲁",
+  "shortName": "伊壁鸠鲁",
+  "latin": "Epicurus",
+  "aliases": [],
+  "born": -341,
+  "died": -270,
+  "dates": "前341–前270",
+  "era": "ancient",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/epicurus/",
+  "color": "#c0acda",
+  "keywords": [
+    "快乐",
+    "死亡",
+    "自然"
+  ],
+  "featuredWorkTitles": [
+    "致美诺伊克斯书",
+    "主要教说"
+  ],
+  "themes": [
+    {
+      "id": "epicurus:death",
+      "title": "死亡与恐惧",
+      "guide": "",
+      "workIds": [
+        "epicurus:work:letter"
+      ],
+      "color": "#a8b8e8"
+    },
+    {
+      "id": "epicurus:choice",
+      "title": "欲望与审慎",
+      "guide": "",
+      "workIds": [
+        "epicurus:work:letter"
+      ],
+      "color": "#d9a8bc"
+    },
+    {
+      "id": "epicurus:atoms-and-void",
+      "title": "原子、虚空与解释的单位",
+      "guide": "",
+      "workIds": [
+        "epicurus:work:herodotus-letter"
+      ]
+    },
+    {
+      "id": "epicurus:epistemic-criteria",
+      "title": "显现、意见与检验标准",
+      "guide": "",
+      "workIds": [
+        "epicurus:work:herodotus-letter",
+        "epicurus:work:catalogue-2"
+      ]
+    },
+    {
+      "id": "epicurus:gods-and-peace",
+      "title": "神、自然与宗教恐惧",
+      "guide": "",
+      "workIds": [
+        "epicurus:work:letter",
+        "epicurus:work:catalogue-2"
+      ]
+    },
+    {
+      "id": "epicurus:friendship-and-justice",
+      "title": "友爱、互助与正义约定",
+      "guide": "",
+      "workIds": [
+        "epicurus:work:catalogue-2"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "epicurus:work:letter",
+      "title": "致美诺伊克斯书",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "写给朋友的伦理学纲要，按传世节号区分死亡、欲望及选择的讨论。",
+      "source": "https://classics.mit.edu/Epicurus/menoec.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "epicurus:work:herodotus-letter",
+      "title": "致希罗多德书",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://emend.press/epicurus.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "epicurus:work:catalogue-2",
+      "title": "主要教说",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://emend.press/epicurus.html",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

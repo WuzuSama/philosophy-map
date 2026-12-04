@@ -1,0 +1,109 @@
+{
+  "id": "heidegger",
+  "name": "海德格尔",
+  "shortName": "海德格尔",
+  "latin": "Martin Heidegger",
+  "aliases": [],
+  "born": 1889,
+  "died": 1976,
+  "dates": "1889–1976",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/heidegger/",
+  "color": "#90c6bd",
+  "keywords": [
+    "此在",
+    "存在",
+    "时间"
+  ],
+  "featuredWorkTitles": [
+    "存在与时间"
+  ],
+  "themes": [
+    {
+      "id": "heidegger:world",
+      "title": "上手的器具与世界",
+      "guide": "",
+      "workIds": [
+        "heidegger:work:being"
+      ],
+      "color": "#d9a8bc"
+    },
+    {
+      "id": "heidegger:death",
+      "title": "先行与自己的可能性",
+      "guide": "",
+      "workIds": [
+        "heidegger:work:being"
+      ],
+      "color": "#b4c594"
+    },
+    {
+      "id": "heidegger:being-with",
+      "title": "共在、他人和常人",
+      "guide": "",
+      "workIds": [
+        "heidegger:work:being"
+      ]
+    },
+    {
+      "id": "heidegger:care-and-temporality",
+      "title": "操心、可能性与时间性",
+      "guide": "",
+      "workIds": [
+        "heidegger:work:being"
+      ]
+    },
+    {
+      "id": "heidegger:truth-disclosure",
+      "title": "真理、揭示与世界",
+      "guide": "",
+      "workIds": [
+        "heidegger:work:being"
+      ]
+    },
+    {
+      "id": "heidegger:technology-and-enframing",
+      "title": "技术、集置与资源化",
+      "guide": "",
+      "workIds": [
+        "heidegger:work:technology-question"
+      ]
+    },
+    {
+      "id": "heidegger:question-of-being",
+      "title": "存在、存在者与理解",
+      "guide": "",
+      "workIds": [
+        "heidegger:work:being"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "heidegger:work:being",
+      "title": "存在与时间",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "按节号定位。第一篇分析在世存在，第二篇把时间性和本真可能性引入研究。",
+      "source": "https://altair.pw/pub/lib/Martin%20Heidegger%20-%20Being%20and%20Time%20%28translated%20by%20Macquarrie%20%26%20Robinson%29.pdf",
+      "catalog": "https://plato.stanford.edu/entries/heidegger/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "heidegger:work:technology-question",
+      "title": "技术的追问",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://sites.uci.edu/art12aw17/files/2017/01/Heidegger_TheQuestionConcerningTechnology.pdf",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

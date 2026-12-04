@@ -1,0 +1,121 @@
+{
+  "id": "socrates",
+  "name": "苏格拉底",
+  "shortName": "苏格拉底",
+  "latin": "Socrates",
+  "aliases": [],
+  "born": -470,
+  "died": -399,
+  "dates": "约前470–前399",
+  "era": "ancient",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/socrates/",
+  "color": "#d9a8bc",
+  "keywords": [
+    "德性",
+    "诘问"
+  ],
+  "featuredWorkTitles": [],
+  "themes": [
+    {
+      "id": "socrates:exam",
+      "title": "受审与自我审查",
+      "guide": "",
+      "workIds": [
+        "socrates:work:apology"
+      ],
+      "color": "#a8b8e8"
+    },
+    {
+      "id": "socrates:definition",
+      "title": "追问德性的定义",
+      "guide": "",
+      "workIds": [
+        "socrates:work:euthyphro"
+      ]
+    },
+    {
+      "id": "socrates:civic-obligation",
+      "title": "法律、良知与城邦义务",
+      "guide": "",
+      "workIds": [
+        "socrates:work:crito-witness"
+      ]
+    },
+    {
+      "id": "socrates:harm-and-virtue",
+      "title": "行恶、受害与照顾灵魂",
+      "guide": "",
+      "workIds": [
+        "socrates:work:gorgias-witness"
+      ]
+    },
+    {
+      "id": "socrates:learning-through-elenchus",
+      "title": "诘问、困惑与继续学习",
+      "guide": "",
+      "workIds": [
+        "socrates:work:meno-witness"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "socrates:work:apology",
+      "title": "申辩篇（柏拉图记述）",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "柏拉图写下的法庭辩辞形象。读者可追问辩护中的论证，区分文本见证与逐字庭审记录。",
+      "source": "https://classics.mit.edu/Plato/apology.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "socrates:work:euthyphro",
+      "title": "游叙弗伦篇（柏拉图作）",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "苏格拉底与游叙弗伦讨论虔敬。对话提供论证的文本见证，结局仍留有问题。",
+      "source": "https://classics.mit.edu/Plato/euthyfro.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "socrates:work:crito-witness",
+      "title": "克里同篇（柏拉图作）",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://classics.mit.edu/Plato/crito.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "socrates:work:gorgias-witness",
+      "title": "高尔吉亚篇（柏拉图作）",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://classics.mit.edu/Plato/gorgias.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "socrates:work:meno-witness",
+      "title": "美诺篇（柏拉图作）",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://classics.mit.edu/Plato/meno.html",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

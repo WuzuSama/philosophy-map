@@ -1,0 +1,84 @@
+{
+  "id": "ghazali",
+  "name": "安萨里",
+  "shortName": "安萨里",
+  "latin": "Abū Ḥāmid al-Ghazālī",
+  "aliases": [
+    "加扎利",
+    "加札里",
+    "al-Ghazali"
+  ],
+  "born": 1058,
+  "died": 1111,
+  "dates": "约1058–1111",
+  "era": "medieval",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/al-ghazali/",
+  "color": "#b4c594",
+  "featuredWorkTitles": [
+    "哲学家的矛盾",
+    "迷途指津"
+  ],
+  "themes": [
+    {
+      "id": "ghazali:causal",
+      "title": "火与棉花",
+      "guide": "",
+      "workIds": [
+        "ghazali:work:incoherence"
+      ],
+      "color": "#90c6bd"
+    },
+    {
+      "id": "ghazali:certainty",
+      "title": "从怀疑寻找确信",
+      "guide": "",
+      "workIds": [
+        "ghazali:work:deliverance"
+      ],
+      "color": "#a8b8e8"
+    },
+    {
+      "id": "ghazali:created-world",
+      "title": "世界开端与神的意愿",
+      "guide": "",
+      "workIds": [
+        "ghazali:work:incoherence"
+      ]
+    },
+    {
+      "id": "ghazali:sufi-practice",
+      "title": "亲身体验与品格修炼",
+      "guide": "",
+      "workIds": [
+        "ghazali:work:deliverance"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "ghazali:work:incoherence",
+      "title": "哲学家的矛盾",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第十七讨论围绕通常被称为因果的联系，包含多轮答辩和备选论证。",
+      "catalog": "https://plato.stanford.edu/entries/al-ghazali/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "ghazali:work:deliverance",
+      "title": "迷途指津",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "自述求知经历及对不同学派的考察，开篇讨论感官与理性判断何以可信。",
+      "source": "https://www.ghazali.org/books/md/gz101.htm",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

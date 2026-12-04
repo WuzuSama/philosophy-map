@@ -1,0 +1,102 @@
+{
+  "id": "beauvoir",
+  "name": "波伏瓦",
+  "shortName": "波伏瓦",
+  "latin": "Simone de Beauvoir",
+  "aliases": [],
+  "born": 1908,
+  "died": 1986,
+  "dates": "1908–1986",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/beauvoir/",
+  "color": "#a8b8e8",
+  "keywords": [
+    "他者",
+    "自由",
+    "处境"
+  ],
+  "featuredWorkTitles": [
+    "第二性"
+  ],
+  "themes": [
+    {
+      "id": "beauvoir:other-topic",
+      "title": "谁有资格代表普遍的人",
+      "guide": "",
+      "workIds": [
+        "beauvoir:work:second"
+      ]
+    },
+    {
+      "id": "beauvoir:ethics",
+      "title": "自由与他人的自由",
+      "guide": "",
+      "workIds": [
+        "beauvoir:work:ambiguity"
+      ],
+      "color": "#d9a8bc"
+    },
+    {
+      "id": "beauvoir:body-and-becoming",
+      "title": "身体、处境与性别的形成",
+      "guide": "",
+      "workIds": [
+        "beauvoir:work:second"
+      ]
+    },
+    {
+      "id": "beauvoir:work-and-immanence",
+      "title": "职业、经济依赖与超越",
+      "guide": "",
+      "workIds": [
+        "beauvoir:work:second"
+      ]
+    },
+    {
+      "id": "beauvoir:age-and-exclusion",
+      "title": "老年、社会依赖与他者化",
+      "guide": "",
+      "workIds": [
+        "beauvoir:work:coming-of-age"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "beauvoir:work:second",
+      "title": "第二性",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "导言从「女人是什么」的设问进入主体和他者的非对称。",
+      "source": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/2nd-sex/introduction.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "beauvoir:work:ambiguity",
+      "title": "模糊性的道德",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "从人既是自由主体又处在给定世界的双重性，考察行动、压迫与解放。",
+      "source": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "beauvoir:work:coming-of-age",
+      "title": "论老年",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/beauvoir/",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "russell",
+  "name": "罗素",
+  "shortName": "罗素",
+  "latin": "Bertrand Russell",
+  "aliases": [],
+  "born": 1872,
+  "died": 1970,
+  "dates": "1872–1970",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/russell/",
+  "color": "#d9a8bc",
+  "keywords": [
+    "摹状词",
+    "逻辑主义"
+  ],
+  "featuredWorkTitles": [
+    "论指称"
+  ],
+  "themes": [
+    {
+      "id": "russell:description",
+      "title": "摹状词、存在与否定",
+      "guide": "",
+      "workIds": [
+        "russell:work:denoting"
+      ],
+      "color": "#90c6bd"
+    },
+    {
+      "id": "russell:paradox-topic",
+      "title": "集合原则的限制",
+      "guide": "",
+      "workIds": [
+        "russell:work:letter"
+      ],
+      "color": "#a8b8e8"
+    },
+    {
+      "id": "russell:acquaintance-and-description",
+      "title": "亲知、描述与经验根据",
+      "guide": "",
+      "workIds": [
+        "russell:work:problems"
+      ]
+    },
+    {
+      "id": "russell:logical-atomism",
+      "title": "事实、命题与逻辑分析",
+      "guide": "",
+      "workIds": [
+        "russell:work:atomism-lectures"
+      ]
+    },
+    {
+      "id": "russell:work-and-freedom",
+      "title": "经济权力、工作与自由",
+      "guide": "",
+      "workIds": [
+        "russell:work:roads-freedom"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "russell:work:denoting",
+      "title": "论指称",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "1905 年论文通过摹状词分析处理身份、空指称和否定的范围。",
+      "source": "https://dhspriory.org/kenny/PhilTexts/Russell/Denoting.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "russell:work:letter",
+      "title": "致弗雷格的信（1902）",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "1902 年 6 月 16 日罗素写信告知困难。后来常用集合语言重述，须与原信的函数措辞区别。",
+      "catalog": "https://plato.stanford.edu/entries/russell/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "russell:work:problems",
+      "title": "哲学问题",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.gutenberg.org/ebooks/5827",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "russell:work:atomism-lectures",
+      "title": "逻辑原子主义哲学",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://sites.ualberta.ca/~francisp/NewPhil448/RussellPhilLogicalAtomismPears.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "russell:work:roads-freedom",
+      "title": "通向自由之路",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.gutenberg.org/files/690/690-h/690-h.htm",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

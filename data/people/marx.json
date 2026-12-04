@@ -1,0 +1,266 @@
+{
+  "id": "marx",
+  "name": "马克思",
+  "shortName": "马克思",
+  "latin": "Karl Marx",
+  "aliases": [],
+  "born": 1818,
+  "died": 1883,
+  "dates": "1818–1883",
+  "era": "nineteenth",
+  "maturity": "guided",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/marx/",
+  "color": "#a9c5df",
+  "keywords": [
+    "历史唯物主义",
+    "资本",
+    "生产关系"
+  ],
+  "featuredWorkTitles": [
+    "资本论",
+    "黑格尔法哲学批判"
+  ],
+  "themes": [
+    {
+      "id": "marx:alienation-praxis",
+      "title": "异化劳动与实践",
+      "guide": "",
+      "workIds": [
+        "marx:work:manuscripts-1844",
+        "marx:work:feuerbach-theses",
+        "marx:work:critique-hegel-state-book"
+      ]
+    },
+    {
+      "id": "marx:commodity-production",
+      "title": "商品、劳动力与资本增殖",
+      "guide": "",
+      "workIds": [
+        "marx:work:capital-volume-one"
+      ],
+      "color": "#bfb0dc"
+    },
+    {
+      "id": "marx:material-history-and-ideas",
+      "title": "生产、社会关系与思想形态",
+      "guide": "",
+      "workIds": [
+        "marx:work:german-ideology"
+      ]
+    },
+    {
+      "id": "marx:capitalist-reproduction",
+      "title": "工资、积累与社会关系再生产",
+      "guide": "",
+      "workIds": [
+        "marx:work:capital-volume-one"
+      ]
+    },
+    {
+      "id": "marx:class-and-political-action",
+      "title": "社会阶级、组织与政治行动",
+      "guide": "",
+      "workIds": [
+        "marx:work:communist-manifesto",
+        "marx:work:commune"
+      ]
+    },
+    {
+      "id": "marx:distribution-and-needs",
+      "title": "平等、劳动贡献与需要",
+      "guide": "",
+      "workIds": [
+        "marx:work:gotha-critique"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "marx:work:manuscripts-1844",
+      "title": "1844年经济学哲学手稿",
+      "aliases": [
+        "Economic and Philosophic Manuscripts of 1844"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "在未完成的经济学笔记中追问，劳动产品和劳动活动如何取得独立于劳动者的力量。",
+      "source": "https://www.marxists.org/archive/marx/works/1844/epm/1st.htm",
+      "readingNote": {
+        "title": "1844年经济学哲学手稿",
+        "summary": "在未完成的经济学笔记中追问，劳动产品和劳动活动如何取得独立于劳动者的力量。",
+        "location": "第一手稿〈异化劳动〉",
+        "closeReading": "读这一早期文本时先理解失去对生产及产品控制是什么，再同《资本论》更具体的价值分析比较。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "marx:work:manuscripts-1844:volume:1",
+          "kind": "chapter",
+          "name": "异化劳动",
+          "title": "《1844年经济学哲学手稿》异化劳动",
+          "location": "",
+          "text": "",
+          "reference": "https://www.marxists.org/archive/marx/works/1844/epm/1st.htm",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "异化劳动",
+            "summary": "由产品属于谁过渡到对劳动活动、自我能力和人与人关系的影响。",
+            "location": "第一手稿〈异化劳动〉",
+            "closeReading": "依次记录产品、活动、人的共同能力和社会关系进入论证的次序，检验是否可以同时异化。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marx:work:feuerbach-theses",
+      "title": "关于费尔巴哈的提纲",
+      "aliases": [
+        "Theses on Feuerbach"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "以十一条提纲分别讨论实践、认识、环境怎样改变和人的社会关系。",
+      "source": "https://www.marxists.org/archive/marx/works/1845/theses/theses.htm",
+      "readingNote": {
+        "title": "关于费尔巴哈的提纲",
+        "summary": "以十一条提纲分别讨论实践、认识、环境怎样改变和人的社会关系。",
+        "location": "第1–3、6、8、11条",
+        "closeReading": "从文本对旧唯物主义的批评出发，检验所说的实践在每条中承担认识、社会解释还是政治行动的任务。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "marx:work:feuerbach-theses:volume:1",
+          "kind": "chapter",
+          "name": "实践、真理与社会关系",
+          "title": "《关于费尔巴哈的提纲》实践、真理与社会关系",
+          "location": "",
+          "text": "",
+          "reference": "https://www.marxists.org/archive/marx/works/1845/theses/theses.htm",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "实践、真理与社会关系",
+            "summary": "考察认识及行动是否被理解为人的能动实践。",
+            "location": "第1–3、6、8、11条",
+            "closeReading": "将检验认识、改变制度和改变行动者自身三件事放在不同条下读，最后看它们如何结合。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marx:work:critique-hegel-state-book",
+      "title": "黑格尔法哲学批判",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/archive/marx/works/1843/critique-hpr/ch01.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "marx:work:capital-volume-one",
+      "title": "资本论·第一卷",
+      "aliases": [
+        "Das Kapital",
+        "Capital, Volume One",
+        "资本论"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "从商品和交换进入剩余价值、积累和生产条件如何成为历史上的既成结构。",
+      "source": "https://www.marxists.org/archive/marx/works/1867-c1/index.htm",
+      "readingNote": {
+        "title": "资本论·第一卷",
+        "summary": "从商品和交换进入剩余价值、积累和生产条件如何成为历史上的既成结构。",
+        "location": "第1、6、7、10章",
+        "closeReading": "沿交换、劳动力取得、实际生产和工作日限制的次序读。各环节需要分别说明自己的条件。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "marx:work:capital-volume-one:volume:1",
+          "kind": "chapter",
+          "name": "商品与价值形式",
+          "title": "《资本论·第一卷》商品与价值形式",
+          "location": "",
+          "text": "",
+          "reference": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "商品与价值形式",
+            "summary": "以商品为入口解释不同的私人劳动怎样取得社会形式。",
+            "location": "第一篇，第1章",
+            "closeReading": "分开商品的可用性质、价值关系及交换中产生的外观。第1章第4节可作为再次回到具体实例的入口。",
+            "sources": []
+          }
+        },
+        {
+          "id": "marx:work:capital-volume-one:volume:2",
+          "kind": "chapter",
+          "name": "劳动力与剩余价值",
+          "title": "《资本论·第一卷》劳动力与剩余价值",
+          "location": "",
+          "text": "",
+          "reference": "https://www.marxists.org/archive/marx/works/1867-c1/index.htm",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "劳动力与剩余价值",
+            "summary": "追踪货币转化为资本的条件和劳动在生产过程中的两个计量。",
+            "location": "第二、三篇，第6–10章",
+            "closeReading": "先从劳动力怎样可以买卖读起，再对读劳动过程中的工资、工作日和实际增加的价值。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "marx:work:german-ideology",
+      "title": "德意志意识形态",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "marx:work:communist-manifesto",
+      "title": "共产党宣言",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "marx:work:commune",
+      "title": "法兰西内战",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/archive/marx/works/1871/civil-war-france/ch05.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "marx:work:gotha-critique",
+      "title": "哥达纲领批判",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

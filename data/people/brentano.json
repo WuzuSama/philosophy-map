@@ -1,0 +1,100 @@
+{
+  "id": "brentano",
+  "name": "布伦塔诺",
+  "shortName": "布伦塔诺",
+  "latin": "Franz Brentano",
+  "aliases": [
+    "布伦塔诺",
+    "布伦坦诺"
+  ],
+  "born": 1838,
+  "died": 1917,
+  "dates": "1838–1917",
+  "era": "nineteenth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/brentano/",
+  "color": "#d9a8bc",
+  "featuredWorkTitles": [
+    "从经验观点看心理学"
+  ],
+  "themes": [
+    {
+      "id": "brentano:directed",
+      "title": "意向性与对象",
+      "guide": "",
+      "workIds": [
+        "brentano:work:psychology"
+      ],
+      "color": "#a8b8e8"
+    },
+    {
+      "id": "brentano:perception",
+      "title": "内在感知与观察",
+      "guide": "",
+      "workIds": [
+        "brentano:work:psychology"
+      ]
+    },
+    {
+      "id": "brentano:affirmation-and-denial",
+      "title": "表象、判断与承认",
+      "guide": "",
+      "workIds": [
+        "brentano:work:psychology"
+      ]
+    },
+    {
+      "id": "brentano:normative-emotions",
+      "title": "情感的正当性与价值",
+      "guide": "",
+      "workIds": [
+        "brentano:work:right-and-wrong"
+      ]
+    },
+    {
+      "id": "brentano:late-reism",
+      "title": "存在承诺与晚期实体论",
+      "guide": "",
+      "workIds": [
+        "brentano:work:theory-categories"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "brentano:work:psychology",
+      "title": "从经验观点看心理学",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第二编第一章检验识别心理现象的标准，涉及意向性和内在感知。",
+      "source": "https://opessoa.fflch.usp.br/sites/opessoa.fflch.usp.br/files/Brentano-BkII-Ch1-par5and9-cut.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "brentano:work:right-and-wrong",
+      "title": "善恶知识的起源",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.gutenberg.org/files/49228/49228-h/49228-h.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "brentano:work:theory-categories",
+      "title": "范畴学说",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/brentano/",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

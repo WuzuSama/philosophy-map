@@ -1,0 +1,102 @@
+{
+  "id": "abelard",
+  "name": "阿伯拉尔",
+  "shortName": "阿伯拉尔",
+  "latin": "Peter Abelard",
+  "aliases": [],
+  "born": 1079,
+  "died": 1142,
+  "dates": "1079–1142",
+  "era": "medieval",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/abelard/",
+  "color": "#c0acda",
+  "featuredWorkTitles": [
+    "是与否",
+    "伦理学（认识你自己）"
+  ],
+  "themes": [
+    {
+      "id": "abelard:dialectic",
+      "title": "权威文本的分歧",
+      "guide": "",
+      "workIds": [
+        "abelard:work:sic"
+      ],
+      "color": "#90c6bd"
+    },
+    {
+      "id": "abelard:ethics",
+      "title": "意向与同意",
+      "guide": "",
+      "workIds": [
+        "abelard:work:ethics"
+      ],
+      "color": "#a8b8e8"
+    },
+    {
+      "id": "abelard:universals-and-status",
+      "title": "共相、语词与被共同述说",
+      "guide": "",
+      "workIds": [
+        "abelard:work:logica-ingredientibus"
+      ]
+    },
+    {
+      "id": "abelard:natural-law-dialogue",
+      "title": "自然律、成文法与信仰对话",
+      "guide": "",
+      "workIds": [
+        "abelard:work:collationes"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "abelard:work:sic",
+      "title": "是与否",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "序言说明如何处理看似矛盾的权威语句，并提示异文、语境和词义问题。",
+      "source": "https://sourcebooks.fordham.edu/source/Abelard-SicetNon-Prologue.asp",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "abelard:work:ethics",
+      "title": "伦理学（认识你自己）",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第一卷讨论缺点、诱惑、同意与罪，注意「同意」在意志分析中的位置。",
+      "catalog": "https://plato.stanford.edu/entries/abelard/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "abelard:work:logica-ingredientibus",
+      "title": "〈波菲利导论〉注疏",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/abelard/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "abelard:work:collationes",
+      "title": "哲学家、犹太人与基督徒的对话",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/abelard/",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

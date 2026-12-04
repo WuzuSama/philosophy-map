@@ -1,0 +1,80 @@
+{
+  "id": "plotinus",
+  "name": "普罗提诺",
+  "shortName": "普罗提诺",
+  "latin": "Plotinus",
+  "aliases": [],
+  "born": 204,
+  "died": 270,
+  "dates": "约204–270",
+  "era": "ancient",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/plotinus/",
+  "color": "#a8b8e8",
+  "keywords": [
+    "太一",
+    "理智",
+    "灵魂"
+  ],
+  "featuredWorkTitles": [
+    "九章集"
+  ],
+  "themes": [
+    {
+      "id": "plotinus:beauty-topic",
+      "title": "美与形式",
+      "guide": "",
+      "workIds": [
+        "plotinus:work:enneads"
+      ]
+    },
+    {
+      "id": "plotinus:principle",
+      "title": "统一与多样",
+      "guide": "",
+      "workIds": [
+        "plotinus:work:enneads"
+      ],
+      "color": "#d9a8bc"
+    },
+    {
+      "id": "plotinus:embodied-soul",
+      "title": "灵魂降入身体与内在活动",
+      "guide": "",
+      "workIds": [
+        "plotinus:work:enneads"
+      ]
+    },
+    {
+      "id": "plotinus:time-and-eternity",
+      "title": "永恒、时间与灵魂的生命",
+      "guide": "",
+      "workIds": [
+        "plotinus:work:enneads"
+      ]
+    },
+    {
+      "id": "plotinus:ascent-and-good",
+      "title": "德性、自我修整与上升",
+      "guide": "",
+      "workIds": [
+        "plotinus:work:enneads"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "plotinus:work:enneads",
+      "title": "九章集",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "由波菲利编为六组九篇，用组号、篇号及节号定位。",
+      "source": "https://ccel.org/ccel/plotinus/enneads.toc.html",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

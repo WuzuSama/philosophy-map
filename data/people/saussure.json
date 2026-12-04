@@ -1,0 +1,84 @@
+{
+  "id": "saussure",
+  "name": "费尔迪南·德·索绪尔",
+  "shortName": "索绪尔",
+  "latin": "Ferdinand de Saussure",
+  "aliases": [
+    "索绪耳",
+    "索叙尔"
+  ],
+  "born": 1857,
+  "died": 1913,
+  "dates": "1857–1913",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://oyc.yale.edu/english/engl-300/lecture-8",
+  "additionalSources": [
+    {
+      "label": "耶鲁公开课 · 符号学与结构主义",
+      "url": "https://oyc.yale.edu/english/engl-300/lecture-8"
+    }
+  ],
+  "corpus": {
+    "note": "随《普通语言学教程》的编次读符号、价值、共时和历时；该书身后据笔记编成。此处没有用后世归纳替代已佚的课堂原话。",
+    "references": [
+      {
+        "label": "《普通语言学教程》法文，含编者前言",
+        "url": "https://fr.wikisource.org/wiki/Cours_de_linguistique_g%C3%A9n%C3%A9rale/Texte_entier"
+      }
+    ]
+  },
+  "color": "#98c3cb",
+  "featuredWorkTitles": [
+    "普通语言学教程"
+  ],
+  "themes": [
+    {
+      "id": "saussure:sign",
+      "title": "符号、任意性与约定",
+      "guide": "",
+      "workIds": [
+        "saussure:work:course"
+      ]
+    },
+    {
+      "id": "saussure:value",
+      "title": "差异与语言价值",
+      "guide": "",
+      "workIds": [
+        "saussure:work:course"
+      ]
+    },
+    {
+      "id": "saussure:synchrony",
+      "title": "共时关系与历时变化",
+      "guide": "",
+      "workIds": [
+        "saussure:work:course"
+      ]
+    },
+    {
+      "id": "saussure:combination",
+      "title": "组合与联想关系",
+      "guide": "",
+      "workIds": [
+        "saussure:work:course"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "saussure:work:course",
+      "title": "普通语言学教程",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "巴利和薛施蔼等人据课程笔记编成的身后出版物。读时区分授课、听课记录与编者的安排。",
+      "source": "https://fr.wikisource.org/wiki/Cours_de_linguistique_g%C3%A9n%C3%A9rale/Texte_entier",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

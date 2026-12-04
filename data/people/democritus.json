@@ -1,0 +1,84 @@
+{
+  "id": "democritus",
+  "name": "德谟克利特",
+  "shortName": "德谟克利特",
+  "latin": "Democritus",
+  "aliases": [],
+  "born": -460,
+  "died": -370,
+  "dates": "约前460–前370",
+  "era": "ancient",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/democritus/",
+  "color": "#e6bd86",
+  "keywords": [
+    "原子与虚空",
+    "自然"
+  ],
+  "featuredWorkTitles": [
+    "残篇"
+  ],
+  "themes": [
+    {
+      "id": "democritus:atoms",
+      "title": "微观结构与变化",
+      "guide": "",
+      "workIds": [
+        "democritus:work:testimony"
+      ],
+      "color": "#b4c594"
+    },
+    {
+      "id": "democritus:senses",
+      "title": "感觉提供什么证据",
+      "guide": "",
+      "workIds": [
+        "democritus:work:fragments"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "democritus:worlds-necessity",
+      "title": "旋涡、世界形成与必然性",
+      "guide": "",
+      "workIds": [
+        "democritus:work:testimony",
+        "democritus:work:fragments"
+      ]
+    },
+    {
+      "id": "democritus:cheerfulness",
+      "title": "安适、节制与比较",
+      "guide": "",
+      "workIds": [
+        "democritus:work:fragments"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "democritus:work:testimony",
+      "title": "亚里士多德的原子论证词",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "《形而上学》回顾留基伯和德谟克利特的共同主张，是研究早期原子论的重要见证。",
+      "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "democritus:work:fragments",
+      "title": "残篇",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "关于味道、颜色及感官抗辩的语句用 DK 编号定位。",
+      "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

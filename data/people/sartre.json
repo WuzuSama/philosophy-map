@@ -1,0 +1,125 @@
+{
+  "id": "sartre",
+  "name": "萨特",
+  "shortName": "萨特",
+  "latin": "Jean-Paul Sartre",
+  "aliases": [],
+  "born": 1905,
+  "died": 1980,
+  "dates": "1905–1980",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/sartre/",
+  "color": "#c0acda",
+  "keywords": [
+    "自由",
+    "意识",
+    "处境"
+  ],
+  "featuredWorkTitles": [
+    "存在与虚无"
+  ],
+  "themes": [
+    {
+      "id": "sartre:freedom",
+      "title": "事实性、自欺和选择",
+      "guide": "",
+      "workIds": [
+        "sartre:work:being"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "sartre:other",
+      "title": "目光与为他存在",
+      "guide": "",
+      "workIds": [
+        "sartre:work:being"
+      ],
+      "color": "#90c6bd"
+    },
+    {
+      "id": "sartre:negation-and-absence",
+      "title": "否定、缺席与意识",
+      "guide": "",
+      "workIds": [
+        "sartre:work:being"
+      ]
+    },
+    {
+      "id": "sartre:choice-and-responsibility",
+      "title": "选择、价值与责任",
+      "guide": "",
+      "workIds": [
+        "sartre:work:humanism"
+      ]
+    },
+    {
+      "id": "sartre:seriality-and-praxis",
+      "title": "社会历史、序列与共同实践",
+      "guide": "",
+      "workIds": [
+        "sartre:work:critique-dialectical-reason"
+      ]
+    },
+    {
+      "id": "sartre:imagination-and-image",
+      "title": "想象、图像与不在场的对象",
+      "guide": "",
+      "workIds": [
+        "sartre:work:the-imaginary"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "sartre:work:being",
+      "title": "存在与虚无",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第一部分第二章以自欺分析人如何同时利用既成处境和超越既成处境的能力。",
+      "source": "https://dhspriory.org/kenny/PhilTexts/Sartre/BeingAndNothingness.pdf",
+      "catalog": "https://plato.stanford.edu/entries/sartre/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "sartre:work:humanism",
+      "title": "存在主义是一种人道主义",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "sartre:work:critique-dialectical-reason",
+      "title": "辩证理性批判",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/reference/archive/sartre/works/critic/collectives.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "sartre:work:the-imaginary",
+      "title": "想象物",
+      "aliases": [
+        "想象的现象学"
+      ],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://www.routledge.com/The-Imaginary-A-Phenomenological-Psychology-of-the-Imagination/Sartre/p/book/9780415567848",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

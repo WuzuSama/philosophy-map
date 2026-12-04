@@ -1,0 +1,143 @@
+{
+  "id": "dewey",
+  "name": "杜威",
+  "shortName": "杜威",
+  "latin": "John Dewey",
+  "aliases": [],
+  "born": 1859,
+  "died": 1952,
+  "dates": "1859–1952",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/dewey/",
+  "color": "#c0acda",
+  "keywords": [
+    "经验",
+    "教育",
+    "民主"
+  ],
+  "featuredWorkTitles": [
+    "经验与自然"
+  ],
+  "themes": [
+    {
+      "id": "dewey:inquiry",
+      "title": "疑难如何成为可检验的问题",
+      "guide": "",
+      "workIds": [
+        "dewey:work:thought"
+      ]
+    },
+    {
+      "id": "dewey:democracy",
+      "title": "民主作为共同生活",
+      "guide": "",
+      "workIds": [
+        "dewey:work:education"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "dewey:experience-and-nature",
+      "title": "经验、自然与哲学的方法",
+      "guide": "",
+      "workIds": [
+        "dewey:work:catalogue-1"
+      ]
+    },
+    {
+      "id": "dewey:aesthetic-integration",
+      "title": "艺术、完成感与审美经验",
+      "guide": "",
+      "workIds": [
+        "dewey:work:art-experience"
+      ]
+    },
+    {
+      "id": "dewey:public-and-consequences",
+      "title": "间接后果与公众的形成",
+      "guide": "",
+      "workIds": [
+        "dewey:work:public-problems"
+      ]
+    },
+    {
+      "id": "dewey:habit-and-conduct",
+      "title": "习惯、冲动与道德行动",
+      "guide": "",
+      "workIds": [
+        "dewey:work:human-nature-conduct"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "dewey:work:thought",
+      "title": "我们怎样思维",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "1910 年版第六章分析完整思维活动；后出的修订版章次不同。",
+      "source": "https://brocku.ca/MeadProject/Dewey/Dewey_1910a/Dewey_1910_f.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "dewey:work:education",
+      "title": "民主主义与教育",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第七章从社会联系的范围和可调整性评价教育与民主。",
+      "catalog": "https://plato.stanford.edu/entries/dewey/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "dewey:work:catalogue-1",
+      "title": "经验与自然",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://petergodfreysmith.com/wp-content/uploads/2015/08/Dewey-EN-1925-edition-chapter-1-scan-OCR.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "dewey:work:art-experience",
+      "title": "艺术即经验",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://people.wou.edu/~girodm/611/Dewey.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "dewey:work:public-problems",
+      "title": "公众及其问题",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.gutenberg.org/files/71000/71000-h/71000-h.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "dewey:work:human-nature-conduct",
+      "title": "人性与行为",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.loc.gov/item/22004249/",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

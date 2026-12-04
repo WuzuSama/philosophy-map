@@ -1,0 +1,103 @@
+{
+  "id": "voltaire",
+  "name": "伏尔泰",
+  "shortName": "伏尔泰",
+  "latin": "Voltaire",
+  "aliases": [],
+  "born": 1694,
+  "died": 1778,
+  "dates": "1694–1778",
+  "era": "modern",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/voltaire/",
+  "color": "#e6bd86",
+  "keywords": [
+    "宗教宽容",
+    "实验"
+  ],
+  "featuredWorkTitles": [
+    "哲学通信",
+    "论宽容"
+  ],
+  "themes": [
+    {
+      "id": "voltaire:experiment",
+      "title": "培根与实验哲学",
+      "guide": "",
+      "workIds": [
+        "voltaire:work:letters"
+      ],
+      "color": "#a8b8e8"
+    },
+    {
+      "id": "voltaire:plurality",
+      "title": "信仰、商业与宽容",
+      "guide": "",
+      "workIds": [
+        "voltaire:work:letters"
+      ],
+      "color": "#d9a8bc"
+    },
+    {
+      "id": "voltaire:toleration-and-justice",
+      "title": "宗派偏见、司法与宽容",
+      "guide": "",
+      "workIds": [
+        "voltaire:work:catalogue-2"
+      ]
+    },
+    {
+      "id": "voltaire:suffering-and-optimism",
+      "title": "灾难、恶与乐观主义",
+      "guide": "",
+      "workIds": [
+        "voltaire:work:lisbon-poem"
+      ]
+    },
+    {
+      "id": "voltaire:experience-and-soul",
+      "title": "经验哲学与身心问题",
+      "guide": "",
+      "workIds": [
+        "voltaire:work:letters"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "voltaire:work:letters",
+      "title": "哲学通信",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "亦译《英国书简》。以下按通行篇次定位宗教、培根和洛克。",
+      "source": "https://www.stephenhicks.org/wp-content/uploads/2023/08/Voltaire-Letters-on-England-text-full.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "voltaire:work:catalogue-2",
+      "title": "论宽容",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.gutenberg.org/cache/epub/64858/pg64858-images.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "voltaire:work:lisbon-poem",
+      "title": "里斯本灾难诗",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.gutenberg.org/cache/epub/64858/pg64858-images.html",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

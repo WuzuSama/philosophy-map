@@ -1,0 +1,181 @@
+{
+  "id": "machiavelli",
+  "name": "马基雅维利",
+  "shortName": "马基雅维利",
+  "latin": "Niccolò Machiavelli",
+  "aliases": [],
+  "born": 1469,
+  "died": 1527,
+  "dates": "1469–1527",
+  "era": "renaissance",
+  "maturity": "guided",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/machiavelli/",
+  "color": "#a9c5df",
+  "keywords": [
+    "自由",
+    "权力",
+    "政体"
+  ],
+  "featuredWorkTitles": [
+    "君主论",
+    "论李维"
+  ],
+  "themes": [
+    {
+      "id": "machiavelli:power-fortune",
+      "title": "新政权、声誉与时运",
+      "guide": "",
+      "workIds": [
+        "machiavelli:work:prince"
+      ]
+    },
+    {
+      "id": "machiavelli:republic-liberty",
+      "title": "共和自由与公民冲突",
+      "guide": "",
+      "workIds": [
+        "machiavelli:work:discourses"
+      ],
+      "color": "#bfb0dc"
+    },
+    {
+      "id": "machiavelli:arms-and-republic",
+      "title": "用兵、依赖与公民的武备",
+      "guide": "",
+      "workIds": [
+        "machiavelli:work:prince",
+        "machiavelli:work:discourses"
+      ]
+    },
+    {
+      "id": "machiavelli:religion-and-civic-order",
+      "title": "公民宗教、誓言与秩序",
+      "guide": "",
+      "workIds": [
+        "machiavelli:work:discourses"
+      ]
+    },
+    {
+      "id": "machiavelli:constitutional-change",
+      "title": "混合政制与制度腐化",
+      "guide": "",
+      "workIds": [
+        "machiavelli:work:discourses"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "machiavelli:work:prince",
+      "title": "君主论",
+      "aliases": [
+        "Il Principe",
+        "The Prince"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "按政权取得方式、统治判断与时运安排政治论证。",
+      "source": "https://www.marxists.org/reference/archive/machiavelli/works/prince/",
+      "readingNote": {
+        "title": "君主论",
+        "summary": "按政权取得方式、统治判断与时运安排政治论证。",
+        "location": "第6–7、15–19、25章",
+        "closeReading": "区分建立权威、市场般流通的名声与实质支持，检查哪些安排在有利条件消失时依旧可用。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "machiavelli:work:prince:volume:1",
+          "kind": "chapter",
+          "name": "新政权的不稳",
+          "title": "《君主论》新政权的不稳",
+          "location": "",
+          "text": "",
+          "reference": "https://www.marxists.org/reference/archive/machiavelli/works/prince/",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "新政权的不稳",
+            "summary": "比较继承、个人能力、他人力量与偶然机会。",
+            "location": "第1–11章",
+            "closeReading": "并读第6、7章，记录谁提供行动的工具，谁能在创始者失去支持时继续维持安排。",
+            "sources": []
+          }
+        },
+        {
+          "id": "machiavelli:work:prince:volume:2",
+          "kind": "chapter",
+          "name": "事实、名声与时运",
+          "title": "《君主论》事实、名声与时运",
+          "location": "",
+          "text": "",
+          "reference": "https://www.marxists.org/reference/archive/machiavelli/works/prince/",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "事实、名声与时运",
+            "summary": "进入品格、信任、民意及不可完全控制的情势。",
+            "location": "第15–19、25章",
+            "closeReading": "顺着第15章的读法进入第17–19章，再看第25章的洪水比喻如何要求提前行动。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "machiavelli:work:discourses",
+      "title": "论李维",
+      "aliases": [
+        "论李维罗马史前十卷",
+        "Discourses on Livy"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "借罗马上升、共和国法律与公民行动追问自由何以维持。",
+      "source": "https://rosenfels.org/pll-v5/pdf/Machiavelli_0076-02_EBk_v5.pdf",
+      "readingNote": {
+        "title": "论李维",
+        "summary": "借罗马上升、共和国法律与公民行动追问自由何以维持。",
+        "location": "第一卷第4–7、9章，第三卷第1章",
+        "closeReading": "把共和派对自由的条件拆成权力分配、处理争端的程序和政治共同体面对衰败的应对。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "machiavelli:work:discourses:volume:1",
+          "kind": "chapter",
+          "name": "制度怎样处理冲突",
+          "title": "《论李维》制度怎样处理冲突",
+          "location": "",
+          "text": "",
+          "reference": "https://rosenfels.org/pll-v5/pdf/Machiavelli_0076-02_EBk_v5.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "制度怎样处理冲突",
+            "summary": "将罗马不同集团的对抗转化为关于共和自由的论证。",
+            "location": "第一卷第2、4–7章",
+            "closeReading": "先列元老和平民追求的不同目标，再追踪保民官与公开控告怎样把冲突带回制度。",
+            "sources": []
+          }
+        },
+        {
+          "id": "machiavelli:work:discourses:volume:2",
+          "kind": "chapter",
+          "name": "非常行动与再建",
+          "title": "《论李维》非常行动与再建",
+          "location": "",
+          "text": "",
+          "reference": "https://rosenfels.org/pll-v5/pdf/Machiavelli_0076-02_EBk_v5.pdf",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "非常行动与再建",
+            "summary": "将创制制度的特殊权力与周期性恢复原则并读。",
+            "location": "第一卷第9章，第三卷第1章",
+            "closeReading": "在罗慕路斯一例里问特别权力留下了什么制度。第三卷则转向成熟共同体何以需要定期修复。",
+            "sources": []
+          }
+        }
+      ]
+    }
+  ]
+}

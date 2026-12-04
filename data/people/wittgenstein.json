@@ -1,0 +1,111 @@
+{
+  "id": "wittgenstein",
+  "name": "维特根斯坦",
+  "shortName": "维特根斯坦",
+  "latin": "Ludwig Wittgenstein",
+  "aliases": [],
+  "born": 1889,
+  "died": 1951,
+  "dates": "1889–1951",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/wittgenstein/",
+  "color": "#d9a8bc",
+  "keywords": [
+    "意义",
+    "语言游戏"
+  ],
+  "featuredWorkTitles": [
+    "逻辑哲学论",
+    "哲学研究"
+  ],
+  "themes": [
+    {
+      "id": "wittgenstein:picture-topic",
+      "title": "命题与可能事态",
+      "guide": "",
+      "workIds": [
+        "wittgenstein:work:tractatus"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "wittgenstein:rules",
+      "title": "语言游戏和规则",
+      "guide": "",
+      "workIds": [
+        "wittgenstein:work:investigations"
+      ],
+      "color": "#90c6bd"
+    },
+    {
+      "id": "wittgenstein:value-and-limits",
+      "title": "价值、伦理与语言的限度",
+      "guide": "",
+      "workIds": [
+        "wittgenstein:work:tractatus"
+      ]
+    },
+    {
+      "id": "wittgenstein:concept-and-resemblance",
+      "title": "普通概念与家族相似",
+      "guide": "",
+      "workIds": [
+        "wittgenstein:work:investigations"
+      ]
+    },
+    {
+      "id": "wittgenstein:private-language",
+      "title": "感觉、私人语言与正确标准",
+      "guide": "",
+      "workIds": [
+        "wittgenstein:work:investigations"
+      ]
+    },
+    {
+      "id": "wittgenstein:hinge-certainty",
+      "title": "怀疑、知识与相对稳定的背景",
+      "guide": "",
+      "workIds": [
+        "wittgenstein:work:on-certainty"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "wittgenstein:work:tractatus",
+      "title": "逻辑哲学论",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "命题以十进编号展开。第 2 与第 4 组说明图像、事实和真假的关系。",
+      "source": "https://people.umass.edu/klement/tlp/tlp.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "wittgenstein:work:investigations",
+      "title": "哲学研究",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第一部分用短节和对话展开，§2 的工地和 §§185–202 的规则讨论应分别阅读。",
+      "source": "https://danielwharris.com/teaching/364/readings/WittgensteinInvestigations.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "wittgenstein:work:on-certainty",
+      "title": "论确定性",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://www.wittgensteinnachlass.com/en/w-oc/",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

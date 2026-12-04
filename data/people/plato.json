@@ -1,0 +1,713 @@
+{
+  "id": "plato",
+  "name": "柏拉图",
+  "shortName": "柏拉图",
+  "latin": "Plato",
+  "aliases": [],
+  "born": -428,
+  "died": -347,
+  "dates": "约前428–前347",
+  "era": "ancient",
+  "maturity": "guided",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/plato/",
+  "color": "#c2abe7",
+  "keywords": [
+    "理念",
+    "正义"
+  ],
+  "featuredWorkTitles": [
+    "理想国",
+    "斐多",
+    "会饮",
+    "克拉底鲁"
+  ],
+  "themes": [
+    {
+      "id": "plato:inquiry",
+      "title": "诘问与探究",
+      "guide": "",
+      "workIds": [
+        "plato:work:apology",
+        "plato:work:euthyphro",
+        "plato:work:meno"
+      ],
+      "color": "#d7aa85"
+    },
+    {
+      "id": "plato:knowledge",
+      "title": "知识、意见与教育",
+      "guide": "",
+      "workIds": [
+        "plato:work:republic",
+        "plato:work:theaetetus"
+      ],
+      "color": "#92bed2"
+    },
+    {
+      "id": "plato:soul",
+      "title": "灵魂、欲望与存续",
+      "guide": "",
+      "workIds": [
+        "plato:work:phaedo",
+        "plato:work:phaedrus",
+        "plato:work:republic"
+      ],
+      "color": "#b6a5dd"
+    },
+    {
+      "id": "plato:forms",
+      "title": "形式、原因与宇宙",
+      "guide": "",
+      "workIds": [
+        "plato:work:parmenides",
+        "plato:work:timaeus",
+        "plato:work:phaedo"
+      ],
+      "color": "#aebccf"
+    },
+    {
+      "id": "plato:ethics",
+      "title": "欲望、说服与善的生活",
+      "guide": "",
+      "workIds": [
+        "plato:work:symposium",
+        "plato:work:gorgias",
+        "plato:work:apology"
+      ],
+      "color": "#d0aaab"
+    },
+    {
+      "id": "plato:politics",
+      "title": "正义、立法与共同体",
+      "guide": "",
+      "workIds": [
+        "plato:work:laws",
+        "plato:work:crito",
+        "plato:work:republic"
+      ],
+      "color": "#d8c58d"
+    },
+    {
+      "id": "plato:language-names",
+      "title": "名称是否揭示事物的本性",
+      "guide": "",
+      "workIds": [
+        "plato:catalog:%E5%85%8B%E6%8B%89%E5%BA%95%E9%B2%81"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "plato:work:apology",
+      "title": "苏格拉底的申辩",
+      "aliases": [
+        "申辩",
+        "Apology"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "苏格拉底在审判中说明自己的活动、对死亡的态度和他对雅典人的劝告。",
+      "source": "https://classics.mit.edu/Plato/apology.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "plato:work:euthyphro",
+      "title": "欧绪弗洛篇",
+      "aliases": [
+        "尤西弗罗篇",
+        "Euthyphro"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "在控诉与祭祀的讨论中逐步检验虔敬的定义。",
+      "source": "https://classics.mit.edu/Plato/euthyfro.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "plato:work:meno",
+      "title": "美诺篇",
+      "aliases": [
+        "Meno"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "从德性能否教授转入探究、回忆以及知识和正确信念的区别。",
+      "source": "https://classics.mit.edu/Plato/meno.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "plato:work:republic",
+      "title": "理想国",
+      "aliases": [
+        "国家篇",
+        "Republic",
+        "Politeia"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "通过灵魂与城邦的对应讨论正义、教育、知识与政制。",
+      "source": "https://classics.mit.edu/Plato/republic.html",
+      "readingNote": {
+        "title": "如何读出正义、教育和政制之间的联系",
+        "summary": "十卷先追问正义本身对行动者有什么好处，再借灵魂与城邦的结构解释它。论证进入公民教育、政治治理和政制怎样衰退，也检验不同欲望长久施展会发生什么。",
+        "location": "第二卷的挑战、第四卷的回答、第八至九卷的检验",
+        "closeReading": "从隐身戒指追到灵魂内部的秩序。再用僭主型人格追问：能主宰别人，却不能处理自己的欲望，是否达到了前面期待的好生活。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "plato:work:republic:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《理想国》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/republic.2.i.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "苏格拉底为什么没有直接回答正义的定义",
+            "summary": "开篇让三个回答依次遇到反例。刻法洛斯把正义与诚实、偿还联系起来，波勒马霍斯按朋友与敌人分配好坏，色拉叙马霍斯则说正义服务于强者。每一种回答都改变了问题的尺度。",
+            "location": "331c–335e、338c–354c",
+            "closeReading": "归还武器的反例检验规则能否脱离处境，医生和舵手的比喻则追问技艺究竟服务掌握者还是服务它的对象。到卷末，苏格拉底承认还缺少正义本身的说明。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:republic:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《理想国》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/republic.3.ii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "城邦为何成为考察正义的放大镜",
+            "summary": "格劳孔和阿德曼托斯要求说明在名声和赏罚都被拿掉后，正义为什么仍值得。苏格拉底请众人从生计和分工构想城邦，希望先在较大的尺度上辨认正义，再转回个人。",
+            "location": "357a–367e、368c–374e",
+            "closeReading": "隐身戒指隔绝外界惩罚。建城从彼此需要开始，需求扩张后出现战争和守卫者。前后的关联在于能否用共同活动说明原本只看到个人选择的问题。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:republic:volume:3",
+          "kind": "volume",
+          "name": "第三卷",
+          "title": "《理想国》第三卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/republic.4.iii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "教育怎样塑造守卫者",
+            "summary": "故事、节奏、合唱和体育共同改变人的趋向。对模仿哪些角色的限制，依赖于反复扮演某种性格会逐渐改变态度的判断。卷末转到守卫者的选拔、共同生活及城邦的创始故事。",
+            "location": "386a–403c、412b–417b",
+            "closeReading": "读模仿时可以区分故事说了什么、讲故事的人以什么角色说话、听众长期习得何种反应。保卫者不得积累私人财富的制度另有防止权力被私利利用的理由。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:republic:volume:4",
+          "kind": "volume",
+          "name": "第四卷",
+          "title": "《理想国》第四卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/republic.5.iv.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "一个同时想喝水又克制的人",
+            "summary": "这卷从城邦的智慧、勇敢、节制与正义，转到人心里相反趋向的冲突。欲望、理性和意气的区分为解释人的正义提供了材料，正义涉及活动之间如何维持秩序。",
+            "location": "427d–434c、436b–444a",
+            "closeReading": "口渴者的例子给相反趋向加上同一时间、同一方面的条件。莱昂提乌斯的羞怒进一步检验意气和欲望能否相互冲突。由差异推出若干能力，还要再说明能力如何照料整体。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:republic:volume:5",
+          "kind": "volume",
+          "name": "第五卷",
+          "title": "《理想国》第五卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/republic.6.v.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "共同制度与哲人治理为何引起争论",
+            "summary": "对话提出三组难题，从女性守卫者的教育、守卫者的家庭安排，推进到除非哲学与政治权力结合否则城邦难以止息的判断。第三组难题需要先说明哲人所理解的对象。",
+            "location": "451c–457b、462a–466d、473c–480a",
+            "closeReading": "卷末把只爱许多美的例子的人和能理解美本身的人区分开，并讨论知识与意见所及的对象。这为下一卷何种知识与治理相关作准备。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:republic:volume:6",
+          "kind": "volume",
+          "name": "第六卷",
+          "title": "《理想国》第六卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/republic.7.vi.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "善、太阳和线段的三种联系",
+            "summary": "苏格拉底先用船的比喻讨论哲人在现实城邦中为何看似无用，继而用太阳和线段说明善与认知条件的关系。太阳使看见成为可能的比喻，与假设如何被使用的认识区分连在一起。",
+            "location": "488a–489a、507b–511e",
+            "closeReading": "读线段时注意数学需要借可见图样推理，也先承认某些假设。辩证法把这些假设当作仍可追溯的出发点。对话给的是善的图像，关于善本身的充分说明仍被推迟。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:republic:volume:7",
+          "kind": "volume",
+          "name": "第七卷",
+          "title": "《理想国》第七卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/republic.8.vii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "洞穴中的转身与返回",
+            "summary": "洞穴寓言把受教写成整个灵魂逐步转向。算术、几何、天文学和辩证法随后作为教育次序来讨论。受过训练的人还须返回原先的共同体，参与判断和治理。",
+            "location": "514a–521b、521c–534e、539d–541b",
+            "closeReading": "逃出洞穴的人同留在洞穴的人看见的是不同对象，这解释了为何单次讲授不够。回到洞中眼睛一时不适也有政治含义，辨认真理并不会自动带来可被接受的权威。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:republic:volume:8",
+          "kind": "volume",
+          "name": "第八卷",
+          "title": "《理想国》第八卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/republic.9.viii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "政制如何从一种欲望失衡转为另一种",
+            "summary": "苏格拉底依次描绘荣誉政制、寡头制、民主制和僭主制，也把对应的人格作为比较对象。卷八的动力是某种善独占地位时，原本能约束它的力量逐步松手。",
+            "location": "543a–550c、550c–557a、562a–569c",
+            "closeReading": "以财富作为任职的尺度会怎样改变城邦和个人，和把自由推至排斥约束会怎样转出僭主，是两种不同的转化。对话提供一个评价模型，使用时宜区分修辞性的发生故事和实际历史。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:republic:volume:9",
+          "kind": "volume",
+          "name": "第九卷",
+          "title": "《理想国》第九卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/republic.10.ix.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "僭主为什么把欲望的自由变成受制",
+            "summary": "讨论把僭主型人格放在强烈、难以整合的欲望之下，再用三种论证比较正义生活能否更幸福。最后的多头兽、狮子与人的图像让人看见自己喂养的不同趋向。",
+            "location": "571a–576b、576c–588a、588b–592b",
+            "closeReading": "一个拥有外在权力的人仍可能时时恐惧且受欲望驱使。三种快乐的比较还问谁有经验和判断能力评估它们，对幸福的判断因此超出当下感受。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:republic:volume:10",
+          "kind": "volume",
+          "name": "第十卷",
+          "title": "《理想国》第十卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/republic.11.x.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "诗的模仿、灵魂与选择",
+            "summary": "卷十先重新考察模仿距离知识的层次及其对情感的影响，接着讨论灵魂的存续和正义所获的报偿，最后以厄尔的故事呈现选择何种生活的责任。",
+            "location": "595a–608b、608c–621d",
+            "closeReading": "床的例子要求区分可用物、制造所参照的对象和再现它的图像。末尾的选命场景又回到长期训练怎样影响选择。前段的诗歌批评与后段使用神话之间有张力，值得对照阅读。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "plato:work:theaetetus",
+      "title": "泰阿泰德篇",
+      "aliases": [
+        "Theaetetus",
+        "泰阿泰德"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "以助产式问答检验知识是知觉、真的判断或有说明的真判断等提议。",
+      "source": "https://classics.mit.edu/Plato/theatu.html",
+      "readingNote": {
+        "title": "反复失败的定义怎样推进知识问题",
+        "summary": "对话先后检验将知识认作知觉、真的判断或加了说明的真的判断。失败之处使读者能辨认，手上有一条真判断与掌握它凭什么成立，要求不同。",
+        "location": "151d–187a、187b–201c、201d–210b",
+        "closeReading": "法庭例子中，听众可能受正确说服而没有亲知。再读末段比较若干种「说明」，问指明对象的组成、能表达内容和能区别此对象，哪一项增加了合适的根据。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "plato:work:phaedo",
+      "title": "斐多篇",
+      "aliases": [
+        "Phaedo",
+        "斐多"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "以苏格拉底临终对话讨论灵魂、死亡以及形式如何参与解释。",
+      "source": "https://classics.mit.edu/Plato/phaedo.html",
+      "readingNote": {
+        "title": "同一场临终对话中怎样理解多套论证",
+        "summary": "对话先确定死亡指什么，随后依次讨论循环生成、回忆与相似性。西米亚斯和刻贝斯用不同反例提出更严格的要求，后半关于形式与原因的探索也因此获得理由。",
+        "location": "64c–67b、78b–88b、95a–107b",
+        "closeReading": "说死亡是身魂分离，还不能证明分离后灵魂继续存在。说灵魂可能比身体更持久，也不能回答它是否最终消灭。带着两层需求读后半段，能看出作者为什么事先展开多套论证。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "plato:work:phaedrus",
+      "title": "斐德罗篇",
+      "aliases": [
+        "Phaedrus",
+        "斐德若篇"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "从爱欲演说进入灵魂、自我运动、辩证法与书写问题。",
+      "source": "https://classics.mit.edu/Plato/phaedrus.html",
+      "readingNote": {
+        "title": "修辞为何需要了解听众怎样判断",
+        "summary": "前半的爱欲演说让说话者以不同方式理解欲望。后半追问修辞能否从灵魂和论题出发成为可说明的技艺，并比较口头探问与固定文字。",
+        "location": "244a–257b、259e–266c、270c–278b",
+        "closeReading": "想象同一段演说对两个人有不同效果，试到他们实际在意的对象中找原因。对文字能否答复追问的讨论还使读者回看柏拉图为什么用对话展示思考。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "plato:work:parmenides",
+      "title": "巴门尼德篇",
+      "aliases": [
+        "帕默尼德篇",
+        "Parmenides"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "让年轻苏格拉底的形式假说经受参与和无限回溯等诘问。",
+      "source": "https://classics.mit.edu/Plato/parmenides.html",
+      "readingNote": {
+        "title": "一种解释受诘问后，怎样继续练习",
+        "summary": "年轻的苏格拉底提出形式作为解释，随即被追问哪些事物有形式、个体怎样参与，以及人能否认识分离的形式。后半改用多组关于「一」的设定训练推演。",
+        "location": "130a–135d、137c 以后",
+        "closeReading": "区分前段指出一个假说碰到的困难和后段按两系列假设推导会得到什么。后段的结果随起点改变，不能随手抽出一句当作对话最终接受的学说。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "plato:work:timaeus",
+      "title": "蒂迈欧篇",
+      "aliases": [
+        "蒂迈欧",
+        "Timaeus"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "以宇宙的构成、时间和世界灵魂为主线讨论秩序如何出现在可变的世界。",
+      "source": "https://classics.mit.edu/Plato/timaeus.html",
+      "readingNote": {
+        "title": "关于宇宙的一种解释为何要留出不确定性",
+        "summary": "蒂迈欧先将始终可理解的模型与正在生成的世界区分，依次解释范型、世界灵魂、天体和时间。随后把材料与必然性纳入解释，补出仅理解目标仍无法说明的条件。",
+        "location": "27d–29d、34b–38c、47e–53c",
+        "closeReading": "先问有序构造想要解释何种活动，再看实际材料如何限制结果。天体秩序、时间度量和认知可以共享圆周的图像，仍需分别追踪此图像如何参与说明。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "plato:work:symposium",
+      "title": "会饮篇",
+      "aliases": [
+        "会饮",
+        "飨宴篇",
+        "Symposium"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "借一场宴会上的演说讨论爱欲及其通向美和善的路径。",
+      "source": "https://classics.mit.edu/Plato/symposium.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "plato:work:gorgias",
+      "title": "高尔吉亚篇",
+      "aliases": [
+        "Gorgias"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "探究说服的力量、正义和善的生活之间的关系。",
+      "source": "https://classics.mit.edu/Plato/gorgias.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "plato:work:laws",
+      "title": "法律篇",
+      "aliases": [
+        "法义",
+        "Laws"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "以立法对话考察制度、教育以及法律如何兼顾说服与约束。",
+      "source": "https://classics.mit.edu/Plato/laws.html",
+      "readingNote": {
+        "title": "德性教育如何落实到可实行的法律",
+        "summary": "这部对话讨论教育及立法目的，比较制度历史和建城条件。后半用具体法律组织义务、处罚和监督，又问谁可以理解全套法律的目的并维护它。",
+        "location": "第一至二卷的教育、第四卷的序言、第十二卷的守法安排",
+        "closeReading": "选一项目标，比较怎样从反复训练抵达明确理由，再写成可以实施的规则。法条中细小的制度安排可以帮助检验道德目标是否真的获得照料。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "plato:work:laws:volume:1",
+          "kind": "volume",
+          "name": "第一卷",
+          "title": "《法律篇》第一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/laws.1.i.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "法律应训练人怎样面对快乐和恐惧",
+            "summary": "雅典访客、克里特人克勒尼阿斯和斯巴达人墨吉洛斯从战争与勇敢谈到立法的目的。雅典访客主张教育必须照料人的全部德性，尤其是如何处理快乐、痛苦和诱惑。",
+            "location": "625c–638b、644d–650b",
+            "closeReading": "用提线木偶想象多种牵引力，检验理性判断在人的动机中怎样需要支持。酒席的讨论把平日难以观察的自制，通过可管理的情境呈现出来。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:laws:volume:2",
+          "kind": "volume",
+          "name": "第二卷",
+          "title": "《法律篇》第二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/laws.2.ii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "音乐与节庆怎样训练感觉",
+            "summary": "对话把幼年的快乐和痛苦视为道德训练最早接触的材料。歌舞和公共演出反复使人趋向某些行为。卷中考察音乐评判是否仅靠听众喜欢，以及教育里的感受与判断如何一起成熟。",
+            "location": "652a–657b、658e–660a、664b–672d",
+            "closeReading": "区分立即讨喜的演出和能让合适的人在合适的事情上感到快乐的演出。城市按年龄安排合唱，也让教育延伸到成人生活。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:laws:volume:3",
+          "kind": "volume",
+          "name": "第三卷",
+          "title": "《法律篇》第三卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/laws.3.iii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "从聚落和历史失败理解政制",
+            "summary": "洪水之后的聚居故事用来设想制度怎样从不同规模的人群中产生。雅典访客再比较政体的成功与败坏，尤其注意当统治者和被统治者都失去限度时，自由与权威之间如何失衡。",
+            "location": "676a–681d、691d–693e、694a–701e",
+            "closeReading": "从家长制的习惯走到多家联合，可以看出规则随共同体尺度改变。雅典与波斯的对照处理自由和服从的不同失衡，需同现代实际历史区分。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:laws:volume:4",
+          "kind": "volume",
+          "name": "第四卷",
+          "title": "《法律篇》第四卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/laws.4.iv.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "法条为何要给人听懂的理由",
+            "summary": "建城地点和可行条件的讨论接到政权应受法支配的要求，再以两种医生说明单独命令与先说明缘故之间的区别。立法者被要求尝试用序言预备接受规范的动机。",
+            "location": "704a–708d、713a–715d、719e–723d",
+            "closeReading": "自由人的医生同患者讨论病因，用说明和说服治疗。类比支持法条有强制力之外，城邦还可以向人陈述理由。它也留下说服不成时如何行动的问题。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:laws:volume:5",
+          "kind": "volume",
+          "name": "第五卷",
+          "title": "《法律篇》第五卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/laws.5.v.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "如何把共同善落实到土地和财富制度",
+            "summary": "对话在总序言之后审视财产、家庭和共同生活。作为较可行方案的城邦以固定户数与土地份额组织秩序，并用财产限制缓和过大的不均等。",
+            "location": "726a–734e、739a–745e",
+            "closeReading": "对比共同体最彻底的设想与新城的实际方案，考察各自允许什么形式的私人占有。土地的稳定和财富的可变须用不同的制度安排。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:laws:volume:6",
+          "kind": "volume",
+          "name": "第六卷",
+          "title": "《法律篇》第六卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/laws.6.vi.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "官职、监督与家庭安排",
+            "summary": "建城构想需要能够选任、轮替和约束公职人员的制度。本卷规定诸类官职与守法者的选择方式，也处理婚姻与家庭在政治共同体中的位置。",
+            "location": "751a–768e、770e–785b",
+            "closeReading": "观察选举如何在不同群体之间取怎样的代表和纳入条件。家庭法规与公共事务同样受新城的德性目标约束，同时把很多生活决定交给制度。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:laws:volume:7",
+          "kind": "volume",
+          "name": "第七卷",
+          "title": "《法律篇》第七卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/laws.7.vii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "教育从什么时候开始，又持续到哪里",
+            "summary": "从孕期、幼年活动、游戏和体育，转到学校、识字和算术等共同教育。这卷认为幼年游戏的改变可以影响后来人们所习惯的规则，也追问课程如何服务整个城市。",
+            "location": "788a–797e、804d–812a、817e–822d",
+            "closeReading": "同卷呈现两种训练：身体和习惯层面的安排，以及经由学习逐步取得的判断。把性别参与的安排与课程目标并读，可以看出哪类能力被设成公民共有。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:laws:volume:8",
+          "kind": "volume",
+          "name": "第八卷",
+          "title": "《法律篇》第八卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/laws.8.viii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "节庆、欲望与日常经济怎样受法约束",
+            "summary": "祭祀节庆、军事演练、饮食和性行为等规定将公民生活组织成按时反复的活动。卷末关于土地、市场及工艺的安排接续前卷对公民应当做什么的设定。",
+            "location": "828a–835d、835e–842a、842b–850d",
+            "closeReading": "注意立法如何使用赞誉、习惯和制度处罚。条文同时界定哪些劳动由公民或居民承担，显示这套实践的历史限制。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:laws:volume:9",
+          "kind": "volume",
+          "name": "第九卷",
+          "title": "《法律篇》第九卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/laws.9.ix.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "伤害、责任与惩罚的区别",
+            "summary": "卷九从冒犯严重的公共及宗教秩序转向杀伤等案件。立法者一边试图区分自愿、因冲动及意外发生的伤害，一边解释惩罚如何矫治灵魂和保全共同体。",
+            "location": "853a–864c、865a–881d",
+            "closeReading": "雅典访客区分造成损害和内在的不义，因而赔补与矫正承担不同任务。将这一原则放到后面的案件，可以看到单一原则如何面对责任程度的差异。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:laws:volume:10",
+          "kind": "volume",
+          "name": "第十卷",
+          "title": "《法律篇》第十卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/laws.10.x.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "立法者为何论证灵魂先于可见运动",
+            "summary": "对话先分别对待三种关于神的看法，再把自我运动的灵魂置于解释宇宙运动的次序中。卷末把这一神学论证同对不同不敬行为的法律回应联系起来。",
+            "location": "885b–888d、893b–899d、902b–909d",
+            "closeReading": "先区分推动别物的运动和能够开始自身运动的本原，再检查这个区分怎样被用于论证灵魂的优先性。这和后段对神关不关心个体的论证是两个步骤。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:laws:volume:11",
+          "kind": "volume",
+          "name": "第十一卷",
+          "title": "《法律篇》第十一卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/laws.11.xi.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "交易、继承与家内义务",
+            "summary": "在前几卷的制度上补入财产转让、交易、继承、监护与家庭义务。具体问题让规则遇到不在场的所有人、利益冲突和无法替自己主张的成员。",
+            "location": "913a–925e、926a–934c",
+            "closeReading": "从继承和孤儿监护切入，观察法律在尊重处置意愿和维持家户之间怎样取舍。条文之外经常有关于公平和照护的序言。",
+            "sources": []
+          }
+        },
+        {
+          "id": "plato:work:laws:volume:12",
+          "kind": "volume",
+          "name": "第十二卷",
+          "title": "《法律篇》第十二卷",
+          "location": "",
+          "text": "",
+          "reference": "https://classics.mit.edu/Plato/laws.12.xii.html",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "谁来守护和复查法律的目标",
+            "summary": "末卷讨论执行和监督、检查官员以及对外观察，并在结尾提出由经训练的人组成的夜间议事组织。制度需要不断考察不同德性怎样朝向同一个立法目标。",
+            "location": "941a–949e、951d–952d、961a–969d",
+            "closeReading": "读夜间议事组织时区分它应掌握的学识和它在城邦中究竟会有多大权力。文本强调训练、考察和守护，其制度细节留下解释空间。",
+            "sources": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "plato:work:crito",
+      "title": "克里同篇",
+      "aliases": [
+        "Crito"
+      ],
+      "year": "",
+      "maturity": "guided",
+      "description": "围绕苏格拉底是否应逃狱，检验应对不义和遵守城邦法律的理由。",
+      "source": "https://classics.mit.edu/Plato/crito.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "plato:catalog:%E5%85%8B%E6%8B%89%E5%BA%95%E9%B2%81",
+      "title": "克拉底鲁",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/plato/",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

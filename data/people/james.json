@@ -1,0 +1,132 @@
+{
+  "id": "james",
+  "name": "威廉·詹姆斯",
+  "shortName": "詹姆斯",
+  "latin": "William James",
+  "aliases": [],
+  "born": 1842,
+  "died": 1910,
+  "dates": "1842–1910",
+  "era": "nineteenth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/james/",
+  "color": "#d9a8bc",
+  "keywords": [
+    "经验",
+    "真理"
+  ],
+  "featuredWorkTitles": [
+    "实用主义"
+  ],
+  "themes": [
+    {
+      "id": "james:method",
+      "title": "实践差别与争论",
+      "guide": "",
+      "workIds": [
+        "james:work:pragmatism"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "james:truth",
+      "title": "观念怎样被验证",
+      "guide": "",
+      "workIds": [
+        "james:work:pragmatism"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "james:stream-and-self",
+      "title": "意识流、注意与自我",
+      "guide": "",
+      "workIds": [
+        "james:work:principles-psychology"
+      ]
+    },
+    {
+      "id": "james:belief-and-risk",
+      "title": "信念、证据与不得不选择",
+      "guide": "",
+      "workIds": [
+        "james:work:will-to-believe"
+      ]
+    },
+    {
+      "id": "james:radical-empiricism",
+      "title": "纯粹经验与被经验到的关系",
+      "guide": "",
+      "workIds": [
+        "james:work:world-pure-experience"
+      ]
+    },
+    {
+      "id": "james:religious-experience",
+      "title": "宗教经验与生命转变",
+      "guide": "",
+      "workIds": [
+        "james:work:varieties"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "james:work:pragmatism",
+      "title": "实用主义",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第二讲论实用方法，第六讲分析真理的验证过程。",
+      "source": "https://brocku.ca/MeadProject/James/James_1907/James_1907_02.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "james:work:principles-psychology",
+      "title": "心理学原理",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://psychclassics.yorku.ca/James/Principles/prin9.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "james:work:will-to-believe",
+      "title": "信仰的意志",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.gutenberg.org/files/26659/26659-h/26659-h.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "james:work:world-pure-experience",
+      "title": "纯粹经验的世界",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://psychclassics.yorku.ca/James/experience.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "james:work:varieties",
+      "title": "宗教经验之种种",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.gutenberg.org/files/621/621-h/621-h.html",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

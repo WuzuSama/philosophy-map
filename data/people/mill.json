@@ -1,0 +1,143 @@
+{
+  "id": "mill",
+  "name": "约翰·斯图亚特·密尔",
+  "shortName": "约翰·斯图亚特·密尔",
+  "latin": "John Stuart Mill",
+  "aliases": [
+    "穆勒",
+    "约翰·斯图尔特·密尔",
+    "J. S. Mill"
+  ],
+  "born": 1806,
+  "died": 1873,
+  "dates": "1806–1873",
+  "era": "nineteenth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/mill/",
+  "color": "#b4c594",
+  "featuredWorkTitles": [
+    "论自由",
+    "功利主义"
+  ],
+  "themes": [
+    {
+      "id": "mill:liberty",
+      "title": "伤害原则与言论自由",
+      "guide": "",
+      "workIds": [
+        "mill:work:liberty"
+      ]
+    },
+    {
+      "id": "mill:utility",
+      "title": "快乐的性质与评价者",
+      "guide": "",
+      "workIds": [
+        "mill:work:utility"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "mill:induction-and-cause",
+      "title": "归纳、因果与比较方法",
+      "guide": "",
+      "workIds": [
+        "mill:work:system-of-logic"
+      ]
+    },
+    {
+      "id": "mill:equality-and-marriage",
+      "title": "性别平等、婚姻与制度证据",
+      "guide": "",
+      "workIds": [
+        "mill:work:subjection"
+      ]
+    },
+    {
+      "id": "mill:representative-government",
+      "title": "代议制、参与与公民能力",
+      "guide": "",
+      "workIds": [
+        "mill:work:representative-government"
+      ]
+    },
+    {
+      "id": "mill:political-economy",
+      "title": "生产、财产与分配制度",
+      "guide": "",
+      "workIds": [
+        "mill:work:political-economy"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "mill:work:liberty",
+      "title": "论自由",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第一章界定社会强制的适用范围，第二章讨论异议对有理由的信念为何重要。",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/mill1859.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "mill:work:utility",
+      "title": "功利主义",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第二章回答把功利主义等同于低级享受的批评，并提出有经验者的偏好作为判据。",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/mill1863.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "mill:work:system-of-logic",
+      "title": "逻辑体系",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/mill1843book3_1.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "mill:work:subjection",
+      "title": "妇女的屈从地位",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.gutenberg.org/cache/epub/27083/pg27083-images.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "mill:work:representative-government",
+      "title": "代议制政府",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.gutenberg.org/files/5669/5669-h/5669-h.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "mill:work:political-economy",
+      "title": "政治经济学原理",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.gutenberg.org/cache/epub/30107/pg30107-images.html",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

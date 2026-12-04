@@ -1,0 +1,96 @@
+{
+  "id": "butler",
+  "name": "朱迪斯·巴特勒",
+  "shortName": "巴特勒",
+  "latin": "Judith Butler",
+  "aliases": [
+    "朱迪思·巴特勒",
+    "茱蒂丝·巴特勒"
+  ],
+  "born": 1956,
+  "died": null,
+  "dates": "1956–",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/feminist-power/",
+  "additionalSources": [
+    {
+      "label": "SEP · 女性主义论权力",
+      "url": "https://plato.stanford.edu/entries/feminist-power/"
+    }
+  ],
+  "corpus": {
+    "note": "从1988年论文和1993年著作细读行为、规范与物质化。《性别麻烦》、后期关于脆弱性和集会的著作仍需独立章段。",
+    "references": [
+      {
+        "label": "SEP · 女性主义论权力",
+        "url": "https://plato.stanford.edu/entries/feminist-power/"
+      }
+    ]
+  },
+  "color": "#d9a8c2",
+  "featuredWorkTitles": [
+    "表演行为与性别构成",
+    "身体之重"
+  ],
+  "themes": [
+    {
+      "id": "butler:embodiment",
+      "title": "身体处境与性别的形成",
+      "guide": "",
+      "workIds": [
+        "butler:work:acts"
+      ]
+    },
+    {
+      "id": "butler:public-sanctions",
+      "title": "公共场合与制裁",
+      "guide": "",
+      "workIds": [
+        "butler:work:acts"
+      ]
+    },
+    {
+      "id": "butler:materialization",
+      "title": "规范与身体的物质化",
+      "guide": "",
+      "workIds": [
+        "butler:work:bodies"
+      ]
+    },
+    {
+      "id": "butler:citation",
+      "title": "引述、排除与行动能力",
+      "guide": "",
+      "workIds": [
+        "butler:work:bodies"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "butler:work:acts",
+      "title": "表演行为与性别构成",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://web.stanford.edu/~eckert/Courses/l1562018/Readings/Butler1988.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "butler:work:bodies",
+      "title": "身体之重",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://transreads.org/wp-content/uploads/2019/03/2019-03-18_5c8fdd9a4a735_judith-butler-bodies-that-matter-on-the-discursive-limits-of-sex-1.pdf",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

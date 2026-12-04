@@ -1,0 +1,90 @@
+{
+  "id": "marcuse",
+  "name": "赫伯特·马尔库塞",
+  "shortName": "马尔库塞",
+  "latin": "Herbert Marcuse",
+  "aliases": [
+    "马库色",
+    "马尔库色"
+  ],
+  "born": 1898,
+  "died": 1979,
+  "dates": "1898–1979",
+  "era": "twentieth",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/marcuse/",
+  "corpus": {
+    "note": "从1955年和1964年两部作品进入。有关黑格尔的早期著述、审美维度和新左派政治可沿研究综述续读。",
+    "references": [
+      {
+        "label": "SEP · 马尔库塞与法兰克福学派",
+        "url": "https://plato.stanford.edu/entries/marcuse/"
+      }
+    ]
+  },
+  "color": "#ceada7",
+  "featuredWorkTitles": [
+    "爱欲与文明",
+    "单向度的人"
+  ],
+  "themes": [
+    {
+      "id": "marcuse:reality",
+      "title": "现实原则的历史条件",
+      "guide": "",
+      "workIds": [
+        "marcuse:work:eros"
+      ]
+    },
+    {
+      "id": "marcuse:surplus",
+      "title": "额外压抑与操作原则",
+      "guide": "",
+      "workIds": [
+        "marcuse:work:eros"
+      ]
+    },
+    {
+      "id": "marcuse:needs",
+      "title": "需要的形成与自由",
+      "guide": "",
+      "workIds": [
+        "marcuse:work:one"
+      ]
+    },
+    {
+      "id": "marcuse:technology",
+      "title": "技术合理性与社会选择",
+      "guide": "",
+      "workIds": [
+        "marcuse:work:one"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "marcuse:work:eros",
+      "title": "爱欲与文明",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/reference/archive/marcuse/works/eros-civilisation/ch01.htm",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "marcuse:work:one",
+      "title": "单向度的人",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://www.marxists.org/ebooks/marcuse/one-dimensional-man.pdf",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

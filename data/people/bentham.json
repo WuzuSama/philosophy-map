@@ -1,0 +1,101 @@
+{
+  "id": "bentham",
+  "name": "边沁",
+  "shortName": "边沁",
+  "latin": "Jeremy Bentham",
+  "aliases": [
+    "杰里米·边沁",
+    "班萨姆"
+  ],
+  "born": 1748,
+  "died": 1832,
+  "dates": "1748–1832",
+  "era": "modern",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/bentham/",
+  "color": "#b4c594",
+  "featuredWorkTitles": [
+    "道德与立法原理导论"
+  ],
+  "themes": [
+    {
+      "id": "bentham:utility",
+      "title": "功利原则和共同体",
+      "guide": "",
+      "workIds": [
+        "bentham:work:principles"
+      ],
+      "color": "#90c6bd"
+    },
+    {
+      "id": "bentham:calculation",
+      "title": "后果的比较",
+      "guide": "",
+      "workIds": [
+        "bentham:work:principles"
+      ],
+      "color": "#a8b8e8"
+    },
+    {
+      "id": "bentham:limits-of-punishment",
+      "title": "惩罚的代价与立法限度",
+      "guide": "",
+      "workIds": [
+        "bentham:work:principles"
+      ]
+    },
+    {
+      "id": "bentham:inspection-institutions",
+      "title": "监察、可见性与制度激励",
+      "guide": "",
+      "workIds": [
+        "bentham:work:panopticon"
+      ]
+    },
+    {
+      "id": "bentham:legal-language",
+      "title": "虚构实体与法律语言",
+      "guide": "",
+      "workIds": [
+        "bentham:work:ontology"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "bentham:work:principles",
+      "title": "道德与立法原理导论",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第一章界定功利原则和共同体利益，第四章给出估量苦乐的若干维度。",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/bentham1780.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "bentham:work:panopticon",
+      "title": "全景敞视监狱书信",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://en.wikisource.org/wiki/Panopticon_or_the_Inspection-House",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "bentham:work:ontology",
+      "title": "论本体论",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/bentham/",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

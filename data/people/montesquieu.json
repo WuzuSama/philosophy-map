@@ -1,0 +1,76 @@
+{
+  "id": "montesquieu",
+  "name": "孟德斯鸠",
+  "shortName": "孟德斯鸠",
+  "latin": "Charles-Louis de Secondat, Montesquieu",
+  "aliases": [],
+  "born": 1689,
+  "died": 1755,
+  "dates": "1689–1755",
+  "era": "modern",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/montesquieu/",
+  "color": "#90c6bd",
+  "featuredWorkTitles": [
+    "论法的精神"
+  ],
+  "themes": [
+    {
+      "id": "montesquieu:relations",
+      "title": "法律怎样适合处境",
+      "guide": "",
+      "workIds": [
+        "montesquieu:work:laws"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "montesquieu:liberty",
+      "title": "权力之间的制约",
+      "guide": "",
+      "workIds": [
+        "montesquieu:work:laws"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "montesquieu:regime-motives",
+      "title": "政体的结构与行动动机",
+      "guide": "",
+      "workIds": [
+        "montesquieu:work:laws"
+      ]
+    },
+    {
+      "id": "montesquieu:custom-general-spirit",
+      "title": "风俗、一般精神与立法",
+      "guide": "",
+      "workIds": [
+        "montesquieu:work:laws"
+      ]
+    },
+    {
+      "id": "montesquieu:commerce-and-mores",
+      "title": "商业交往、和平与尺度",
+      "guide": "",
+      "workIds": [
+        "montesquieu:work:laws"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "montesquieu:work:laws",
+      "title": "论法的精神",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第一卷说明法律的关系，第十一卷从宪制讨论政治自由。",
+      "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/837/Montesquieu_0171-01_EBk_v6.0.pdf",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

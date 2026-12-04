@@ -1,0 +1,185 @@
+{
+  "id": "aquinas",
+  "name": "托马斯·阿奎那",
+  "shortName": "阿奎那",
+  "latin": "Thomas Aquinas",
+  "aliases": [
+    "阿奎那",
+    "阿奎纳"
+  ],
+  "born": 1225,
+  "died": 1274,
+  "dates": "约1225–1274",
+  "era": "medieval",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/aquinas/",
+  "color": "#e8bd94",
+  "keywords": [
+    "自然法",
+    "意志",
+    "信仰与理性"
+  ],
+  "featuredWorkTitles": [
+    "神学大全",
+    "论存在者与本质",
+    "论自然原理",
+    "后分析篇注",
+    "论理智的统一性"
+  ],
+  "themes": [
+    {
+      "id": "aquinas:being",
+      "title": "上帝与创造",
+      "guide": "",
+      "workIds": [
+        "aquinas:work:summa"
+      ],
+      "color": "#dfb87e"
+    },
+    {
+      "id": "aquinas:life",
+      "title": "形式与灵魂",
+      "guide": "",
+      "workIds": [
+        "aquinas:work:being",
+        "aquinas:work:nature",
+        "aquinas:work:summa"
+      ],
+      "color": "#c49ada"
+    },
+    {
+      "id": "aquinas:knowing",
+      "title": "感觉与知识",
+      "guide": "",
+      "workIds": [
+        "aquinas:work:analytics",
+        "aquinas:work:intellect",
+        "aquinas:work:summa"
+      ],
+      "color": "#9ebeea"
+    },
+    {
+      "id": "aquinas:freedom",
+      "title": "意志与自由",
+      "guide": "",
+      "workIds": [
+        "aquinas:work:summa"
+      ],
+      "color": "#b0a6eb"
+    },
+    {
+      "id": "aquinas:ethics",
+      "title": "幸福与德性",
+      "guide": "",
+      "workIds": [
+        "aquinas:work:summa"
+      ],
+      "color": "#d5ac9c"
+    },
+    {
+      "id": "aquinas:law",
+      "title": "自然法与实践",
+      "guide": "",
+      "workIds": [
+        "aquinas:work:summa"
+      ],
+      "color": "#9fbad0"
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "aquinas:work:summa",
+      "title": "神学大全",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "按问题、条目、异议、答复与答辩组织的神学著作。图谱中的多个主题都可以回到这部作品。",
+      "source": "https://www.newadvent.org/summa/",
+      "readingNote": {
+        "title": "一个问题怎样通过异议、答复和答辩展开",
+        "summary": "《神学大全》的条目往往先提出有分量的反对理由，再列与之相对的根据，给出作者的主要说明，最后逐项回应异议。异议和答辩可以揭示作者保留了对方的哪项理由，又修订了什么前提。",
+        "location": "从 I，第 76 问第 1 条或 I–II，第 94 问第 4 条试读",
+        "closeReading": "在读主要答复之前，先写下异议的推理。再用答辩定位哪些前提需要限定。这样能看出整个人的理解活动、法律的普遍性各允许怎样的区分。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aquinas:work:being",
+      "title": "论存在者与本质",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "区分存在者与本质，并考察本质怎样涉及质料与形式。",
+      "source": "https://sourcebooks.fordham.edu/basis/aquinas-esse.asp",
+      "catalog": "https://plato.stanford.edu/entries/aquinas/",
+      "readingNote": {
+        "title": "名称、定义和一个东西实际存在是三个问题",
+        "summary": "阿奎那从「存在者」和「本质」的用法入手，考察复合实体的定义如何涉及质料和形式，以及为什么理解一个东西是什么，并没有解决它是否实际存在的问题。",
+        "location": "第 1–2 章及讨论存在与本质的后续段落",
+        "closeReading": "可以理解凤凰的描述，仍需另找实际存在的依据。这个例子先标出认识上的区分。书中关于受造物如何获得存在的结论，还需要进一步的形而上学论证。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aquinas:work:nature",
+      "title": "论自然原理",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "从潜能和现实出发解释质料、形式、生成与原因。",
+      "source": "https://www.corpusthomisticum.org/opn.html",
+      "readingNote": {
+        "title": "何物在改变，改变又是怎样开始的",
+        "summary": "短篇以质料、形式与缺失分析生成，接着说明不同种类的原因怎么参与。同一结果依靠的材料和过程为什么开始，分别要求对组成与活动作解释。",
+        "location": "第 1–4 章",
+        "closeReading": "铜是铜像的质料，给铜以确定构造的形式说明成品是什么。制作活动还须由技艺和目的来说明。把框架移到自然生成时，再辨认是内部能力还是外在制作者发挥作用。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aquinas:work:analytics",
+      "title": "后分析篇注",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "以亚里士多德《后分析篇》为线索说明科学知识和证明。",
+      "source": "https://www.corpusthomisticum.org/cpa1.html",
+      "additionalSources": [
+        {
+          "label": "拉丁原文 · 第二卷",
+          "url": "https://www.corpusthomisticum.org/cpa2.html"
+        }
+      ],
+      "readingNote": {
+        "title": "如何从已经知道的事实进一步认识原因",
+        "summary": "注释跟随《后分析篇》追问科学知识的条件，包括前提为何要为真、它们怎样给出原因，以及认识事实为何尚可推进到了解事实为什么成立。阿奎那在不同文本中反复使用这种区分。",
+        "location": "第一卷第 4 讲及卷中论事实与原因的证明",
+        "closeReading": "从烟可以断定有某种燃烧，还须另行解释燃烧为何会产生眼前的烟。根据已知结果推到原因，并不自动交付关于原因的完整认识。",
+        "sources": []
+      },
+      "sections": []
+    },
+    {
+      "id": "aquinas:work:intellect",
+      "title": "论理智的统一性",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "回应所有人共享一个可能理智的主张，论证理解怎样归于具体的人。",
+      "source": "https://isidore.co/aquinas/english/DeUnitateIntellectus.htm",
+      "readingNote": {
+        "title": "为什么可以说这一位人在理解",
+        "summary": "文本回应所有人共用一个可能理智的主张。阿奎那追问，若每个人的感性形象只是给一个外在理智使用，这个理智的活动怎样才能归于这个人。",
+        "location": "参看反驳以感性形象将单一理智连到个人的段落",
+        "closeReading": "分别说明谁拥有思考用到的形象、谁是实行思考活动的主体。一件东西可以为外界活动所用，这还不足以使那项活动变成这件东西自身的活动。",
+        "sources": []
+      },
+      "sections": []
+    }
+  ]
+}

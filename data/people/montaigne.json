@@ -1,0 +1,142 @@
+{
+  "id": "montaigne",
+  "name": "蒙田",
+  "shortName": "蒙田",
+  "latin": "Michel de Montaigne",
+  "aliases": [],
+  "born": 1533,
+  "died": 1592,
+  "dates": "1533–1592",
+  "era": "renaissance",
+  "maturity": "guided",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/montaigne/",
+  "color": "#a9c5df",
+  "keywords": [
+    "自我",
+    "判断",
+    "习俗"
+  ],
+  "featuredWorkTitles": [
+    "随笔集"
+  ],
+  "themes": [
+    {
+      "id": "montaigne:custom-cultural-judgment",
+      "title": "习俗、教育与文化判断",
+      "guide": "",
+      "workIds": [
+        "montaigne:work:essays"
+      ]
+    },
+    {
+      "id": "montaigne:skepticism-experience",
+      "title": "怀疑、自我与身体经验",
+      "guide": "",
+      "workIds": [
+        "montaigne:work:essays"
+      ],
+      "color": "#bfb0dc"
+    },
+    {
+      "id": "montaigne:death-and-habit",
+      "title": "死亡、习惯与日常生活",
+      "guide": "",
+      "workIds": [
+        "montaigne:work:essays"
+      ]
+    },
+    {
+      "id": "montaigne:friendship-and-individuality",
+      "title": "友爱、亲密与个人不可替代性",
+      "guide": "",
+      "workIds": [
+        "montaigne:work:essays"
+      ]
+    },
+    {
+      "id": "montaigne:religious-conflict",
+      "title": "良心自由与宗教冲突",
+      "guide": "",
+      "workIds": [
+        "montaigne:work:essays"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "montaigne:work:essays",
+      "title": "随笔集",
+      "aliases": [
+        "Essais",
+        "Essays",
+        "蒙田随笔"
+      ],
+      "year": "",
+      "maturity": "deep",
+      "description": "三个卷次并置古代著作、旅行见闻和个人经验，逐篇试验人如何认识自己、习惯、知识与行动。",
+      "source": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm",
+      "readingNote": {
+        "title": "随笔集",
+        "summary": "三个卷次并置古代著作、旅行见闻和个人经验，逐篇试验人如何认识自己、习惯、知识与行动。",
+        "location": "第一卷第23、26、31章，第二卷第12章，第三卷第2、13章",
+        "closeReading": "抓住作者自己的议论究竟如何在互相抵触的生活细节中改变。部分法译本对食人者篇另编号，可用篇名核对。",
+        "sources": []
+      },
+      "sections": [
+        {
+          "id": "montaigne:work:essays:volume:1",
+          "kind": "volume",
+          "name": "第一卷 · 习俗与判断",
+          "title": "《随笔集》第一卷 · 习俗与判断",
+          "location": "",
+          "text": "",
+          "reference": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "第一卷 · 习俗与判断",
+            "summary": "习俗、学习与文化差异可用来检验判断的起点。",
+            "location": "第23、26、31章等",
+            "closeReading": "把关于习惯养成的段落同食人者篇对读，再查看教育篇要求学童自己使用判断的理由。",
+            "sources": []
+          }
+        },
+        {
+          "id": "montaigne:work:essays:volume:2",
+          "kind": "volume",
+          "name": "第二卷 · 人的自负与怀疑",
+          "title": "《随笔集》第二卷 · 人的自负与怀疑",
+          "location": "",
+          "text": "",
+          "reference": "https://fr.wikisource.org/wiki/Essais/Livre_II/Chapitre_12",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "第二卷 · 人的自负与怀疑",
+            "summary": "借学术争论与人的感官限度考察知识的范围。",
+            "location": "第12章等",
+            "closeReading": "读动物比较后检视关于感觉差异、观察尺度和准则的各段，追踪怀疑分别挑战了哪些论证。",
+            "sources": []
+          }
+        },
+        {
+          "id": "montaigne:work:essays:volume:3",
+          "kind": "volume",
+          "name": "第三卷 · 变化与生活经验",
+          "title": "《随笔集》第三卷 · 变化与生活经验",
+          "location": "",
+          "text": "",
+          "reference": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm",
+          "editorialPassage": false,
+          "readingNote": {
+            "title": "第三卷 · 变化与生活经验",
+            "summary": "用自己如何改变、看待身体和处理习惯检验思考的作用。",
+            "location": "第2、13章等",
+            "closeReading": "先从《论悔恨》区分写下某一刻的自己和给出固定的人性模型，再读《论经验》中饮食及疾病的判断。",
+            "sources": []
+          }
+        }
+      ]
+    }
+  ]
+}

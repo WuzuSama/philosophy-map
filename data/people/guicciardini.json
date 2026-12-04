@@ -1,0 +1,103 @@
+{
+  "id": "guicciardini",
+  "name": "圭恰迪尼",
+  "shortName": "圭恰迪尼",
+  "latin": "Francesco Guicciardini",
+  "aliases": [
+    "古伊恰尔迪尼"
+  ],
+  "born": 1483,
+  "died": 1540,
+  "dates": "1483–1540",
+  "era": "renaissance",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://www.treccani.it/enciclopedia/francesco-guicciardini_%28Enciclopedia-machiavelliana%29/",
+  "additionalSources": [
+    {
+      "label": "作者目录参考资料",
+      "url": "https://academic.oup.com/reference/62416/reference-article-abstract/555952554"
+    }
+  ],
+  "color": "#a8b8e8",
+  "keywords": [
+    "政体",
+    "历史判断"
+  ],
+  "featuredWorkTitles": [
+    "论马基雅维利的《论李维》",
+    "政论与箴言"
+  ],
+  "themes": [
+    {
+      "id": "guicciardini:rome",
+      "title": "罗马历史的分类",
+      "guide": "",
+      "workIds": [
+        "guicciardini:work:discourses"
+      ],
+      "color": "#e6bd86"
+    },
+    {
+      "id": "guicciardini:judgment",
+      "title": "箴言与判断力",
+      "guide": "",
+      "workIds": [
+        "guicciardini:work:ricordi"
+      ],
+      "color": "#90c6bd"
+    },
+    {
+      "id": "guicciardini:particular-interest",
+      "title": "私利、职位与判断冲突",
+      "guide": "",
+      "workIds": [
+        "guicciardini:work:ricordi"
+      ]
+    },
+    {
+      "id": "guicciardini:florentine-government",
+      "title": "佛罗伦萨的混合治理",
+      "guide": "",
+      "workIds": [
+        "guicciardini:work:florentine-dialogue"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "guicciardini:work:discourses",
+      "title": "论马基雅维利的《论李维》",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "依《论李维》的卷与篇次逐项评议政制、建城和政治行动。",
+      "source": "https://guicciardini.letteraturaoperaomnia.org/guicciardini_considerazioni_intorno_ai_discorsi_del_machiavelli.html",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "guicciardini:work:ricordi",
+      "title": "政论与箴言",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "短则反思顾问经验、时势和审慎。此处采用通行 C 稿编号。",
+      "source": "https://moodle2.units.it/pluginfile.php/441202/mod_resource/content/1/GUICCIARDINI-RICORDI.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "guicciardini:work:florentine-dialogue",
+      "title": "佛罗伦萨政制对话",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://it.wikisource.org/wiki/Dialogo_del_reggimento_di_Firenze/Libro_secondo",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

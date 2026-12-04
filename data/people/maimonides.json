@@ -1,0 +1,80 @@
+{
+  "id": "maimonides",
+  "name": "迈蒙尼德",
+  "shortName": "迈蒙尼德",
+  "latin": "Moses Maimonides",
+  "aliases": [
+    "迈蒙尼德",
+    "迈蒙尼底",
+    "迈蒙尼德斯"
+  ],
+  "born": 1138,
+  "died": 1204,
+  "dates": "约1138–1204",
+  "era": "medieval",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/maimonides/",
+  "color": "#d9a8bc",
+  "featuredWorkTitles": [
+    "迷途指津"
+  ],
+  "themes": [
+    {
+      "id": "maimonides:names",
+      "title": "否定谓词",
+      "guide": "",
+      "workIds": [
+        "maimonides:work:guide"
+      ],
+      "color": "#b4c594"
+    },
+    {
+      "id": "maimonides:creation",
+      "title": "创造、永恒与解释",
+      "guide": "",
+      "workIds": [
+        "maimonides:work:guide"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "maimonides:reasons-of-law",
+      "title": "律法的理由与共同生活",
+      "guide": "",
+      "workIds": [
+        "maimonides:work:guide"
+      ]
+    },
+    {
+      "id": "maimonides:evil-and-providence",
+      "title": "祸害、选择与天意",
+      "guide": "",
+      "workIds": [
+        "maimonides:work:guide"
+      ]
+    },
+    {
+      "id": "maimonides:attention-perfection",
+      "title": "认识、专注与人的完善",
+      "guide": "",
+      "workIds": [
+        "maimonides:work:guide"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "maimonides:work:guide",
+      "title": "迷途指津",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "三部著作由语言的歧义进入神学和律法。章节跨译本可定位，希伯来译本与阿拉伯原作需区分。",
+      "source": "https://www.sefaria.org/Guide_for_the_Perplexed%2C_Part_1.58?lang=bi",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

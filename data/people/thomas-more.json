@@ -1,0 +1,85 @@
+{
+  "id": "thomas-more",
+  "name": "托马斯·莫尔",
+  "shortName": "托马斯·莫尔",
+  "latin": "Thomas More",
+  "aliases": [
+    "托马斯·摩尔",
+    "莫尔",
+    "摩尔"
+  ],
+  "born": 1478,
+  "died": 1535,
+  "dates": "1478–1535",
+  "era": "renaissance",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/thomas-more/",
+  "color": "#e6bd86",
+  "keywords": [
+    "政体",
+    "公共善",
+    "良心"
+  ],
+  "featuredWorkTitles": [
+    "乌托邦"
+  ],
+  "themes": [
+    {
+      "id": "thomas-more:counsel",
+      "title": "给君主进言",
+      "guide": "",
+      "workIds": [
+        "thomas-more:work:utopia"
+      ],
+      "color": "#c0acda"
+    },
+    {
+      "id": "thomas-more:property",
+      "title": "制度如何塑造欲望",
+      "guide": "",
+      "workIds": [
+        "thomas-more:work:utopia"
+      ]
+    },
+    {
+      "id": "thomas-more:work-and-leisure",
+      "title": "劳动分担、节制与余暇",
+      "guide": "",
+      "workIds": [
+        "thomas-more:work:utopia"
+      ]
+    },
+    {
+      "id": "thomas-more:toleration-and-citizenship",
+      "title": "宗教宽容与公民资格",
+      "guide": "",
+      "workIds": [
+        "thomas-more:work:utopia"
+      ]
+    },
+    {
+      "id": "thomas-more:utopian-dialogue",
+      "title": "政治劝说与虚构对话",
+      "guide": "",
+      "workIds": [
+        "thomas-more:work:utopia"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "thomas-more:work:utopia",
+      "title": "乌托邦",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "第一卷从进言与刑罚的争论展开，第二卷由旅行者描述岛上制度；结尾保留听者的异议。",
+      "source": "https://thomasmorestudies.org/wp-content/uploads/2023/05/CTMS-Utopia-2023.pdf",
+      "catalog": "https://plato.stanford.edu/entries/thomas-more/",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

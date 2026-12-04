@@ -1,0 +1,127 @@
+{
+  "id": "erasmus",
+  "name": "伊拉斯谟",
+  "shortName": "伊拉斯谟",
+  "latin": "Desiderius Erasmus",
+  "aliases": [
+    "伊拉斯姆斯"
+  ],
+  "born": 1469,
+  "died": 1536,
+  "dates": "约1469–1536",
+  "era": "renaissance",
+  "maturity": "catalog",
+  "summary": "",
+  "source": "https://plato.stanford.edu/entries/erasmus/",
+  "color": "#90c6bd",
+  "keywords": [
+    "讽刺",
+    "教育",
+    "自由意志"
+  ],
+  "featuredWorkTitles": [
+    "愚人颂",
+    "论自由意志"
+  ],
+  "themes": [
+    {
+      "id": "erasmus:folly",
+      "title": "从讽刺中辨认判断",
+      "guide": "",
+      "workIds": [
+        "erasmus:work:folly"
+      ]
+    },
+    {
+      "id": "erasmus:choice",
+      "title": "选择与神恩",
+      "guide": "",
+      "workIds": [
+        "erasmus:work:will"
+      ],
+      "color": "#a8b8e8"
+    },
+    {
+      "id": "erasmus:scripture-and-language",
+      "title": "经文、语言与读者",
+      "guide": "",
+      "workIds": [
+        "erasmus:work:paraclesis"
+      ]
+    },
+    {
+      "id": "erasmus:early-education",
+      "title": "儿童教育与习惯形成",
+      "guide": "",
+      "workIds": [
+        "erasmus:work:de-pueris"
+      ]
+    },
+    {
+      "id": "erasmus:ruler-and-common-good",
+      "title": "君主教育、公共善与战争",
+      "guide": "",
+      "workIds": [
+        "erasmus:work:christian-prince"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "erasmus:work:folly",
+      "title": "愚人颂",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "作品把赞美自身的演说交给人格化的「愚蠢」。题献给莫尔的书信还说明了此书的交往背景。",
+      "catalog": "https://plato.stanford.edu/entries/erasmus/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "erasmus:work:will",
+      "title": "论自由意志",
+      "aliases": [],
+      "year": "",
+      "maturity": "guided",
+      "description": "以经文解释展开的论辩，考察自由选择以及它同神恩的关系。",
+      "catalog": "https://plato.stanford.edu/entries/erasmus/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "erasmus:work:paraclesis",
+      "title": "劝读篇（新约前言）",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://christwiki.org/sources/erasmus-paraclesis/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "erasmus:work:de-pueris",
+      "title": "论儿童早期自由教育",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "catalog": "https://plato.stanford.edu/entries/erasmus/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "erasmus:work:christian-prince",
+      "title": "基督教君主的教育",
+      "aliases": [],
+      "year": "",
+      "maturity": "catalog",
+      "description": "",
+      "source": "https://readancienttexts.com/erasmus/institutio_principis_christiani/1",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}
