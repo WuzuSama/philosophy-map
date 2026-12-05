@@ -17,7 +17,8 @@ philosophy map/
 │   ├── traditions.json         # 思想传统多对多归属、分组与参考入口
 │   └── layouts.json            # 历史轨道顺序、九大问题领域映射与地标星等配置
 ├── generated/                  # 【自动编译产物，严禁手改】
-│   └── atlas-bundle.js         # scripts/build-data.mjs 生成的浏览器数据加载包
+│   ├── atlas-bundle.js         # scripts/build-data.mjs 编译的数据加载包
+│   └── atlas-app.js            # scripts/build-data.mjs 编译的离线静态应用包（支持 file:// 直开）
 ├── scripts/
 │   ├── build-data.mjs          # 从 data/ 编译生成 generated/atlas-bundle.js
 │   └── validate.mjs            # 数据、图模型与双布局几何不变量校验
