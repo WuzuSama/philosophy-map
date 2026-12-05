@@ -140,6 +140,11 @@ select:focus-visible,
   cursor: grabbing;
 }
 
+#viewport:focus,
+#viewport:focus-visible {
+  outline: none;
+}
+
 /* Canvas / SVG Layers */
 .chart-art,
 .chart-zones,
@@ -165,6 +170,12 @@ select:focus-visible,
 
 .edge-group {
   pointer-events: none;
+  outline: none;
+}
+
+.edge-group:focus,
+.edge-group:focus-visible {
+  outline: none;
 }
 
 .edge-group .connection {
@@ -202,7 +213,9 @@ select:focus-visible,
 .edge-group[data-strength="focus"] .connection,
 .edge-group[data-strength="focus"] .connection-arrow,
 .edge-group:hover .connection,
-.edge-group:hover .connection-arrow {
+.edge-group:hover .connection-arrow,
+.edge-group:focus-visible .connection,
+.edge-group:focus-visible .connection-arrow {
   stroke-opacity: 0.95;
   stroke-width: 1.65px;
   filter: drop-shadow(0 0 4px rgba(244, 216, 155, 0.45));
@@ -222,6 +235,17 @@ select:focus-visible,
   pointer-events: auto;
   border-radius: 50%;
   will-change: transform, opacity;
+  outline: none;
+}
+
+.star-node:focus,
+.star-node:focus-visible {
+  outline: none;
+}
+
+.star-node:focus-visible .star-glyph {
+  transform: scale(1.28);
+  filter: drop-shadow(0 0 10px var(--gold-bright));
 }
 
 .star-node.is-dimmed {
