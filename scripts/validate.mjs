@@ -297,7 +297,7 @@ function validateGeometry(data) {
     const expected = [
       node.personId,
       node.workId ?? node.id,
-      node.kind === "theme" ? node.personId : node.id,
+      node.id,
     ];
     expected.forEach((from, level) => {
       assert.deepEqual(graph.resolveEdgeEndpoints(edge, level), { from, to: toPerson },

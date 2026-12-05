@@ -90,8 +90,20 @@ export function createHud({ graph, state, actions }) {
     return row(displayTitle, sub, () => actions.selectNode(node.id, true), nodeLabels[node.kind]);
   }
 
+  function displayNodeTitle(node) {
+    if (!node) return "";
+    return node.kind === "work" ? `《${node.label}》` : node.label;
+  }
+
   function edgeTitle(edge) {
-    if (edge.title || edge.label) return edge.title ?? edge.label;
+    if (edge.title) return edge.title;
+    if (edge.kind !== "history") {
+      const a = displayNodeTitle(graph.nodes.get(edge.from));
+      const b = displayNodeTitle(graph.nodes.get(edge.to));
+      if (edge.kind === "theme-relation" && edge.label) return `${a} · ${edge.label} · ${b}`;
+      return `${a} → ${b}`;
+    }
+    if (edge.label) return edge.label;
     const a = graph.nodes.get(edge.fromPerson).label;
     const b = graph.nodes.get(edge.toPerson).label;
     if (edge.type === "师承") return b + "师从" + a;
@@ -187,8 +199,13 @@ export function createHud({ graph, state, actions }) {
 
   function renderRelation(edge) {
     const { from, to } = graph.resolveEdgeEndpoints(edge, 2);
-    const endpoints = [from, to].map(id => nodeRow(graph.nodes.get(id), true));
-    add(edge.note && element("p", "intro-text", edge.note),
+    const fromNode = graph.nodes.get(from);
+    const toNode = graph.nodes.get(to);
+    const endpoints = [fromNode, toNode].filter(Boolean).map(node => nodeRow(node, edge.kind === "history"));
+    const internalSummary = edge.kind === "theme-work"
+      ? (fromNode?.record?.guide || toNode?.record?.description || "核心问题与代表著作之间的多对多关联。")
+      : "";
+    add((edge.note || internalSummary) && element("p", "intro-text", edge.note || internalSummary),
       group("关系两端", endpoints),
       edge.kind === "history" && button("两端同屏", "control reader-launch", () => actions.fitEdge(edge)));
     if (edge.kind === "history") {
@@ -296,7 +313,13 @@ export function createHud({ graph, state, actions }) {
     } else if (entry.kind === "relation") {
       const edge = graph.edges.get(entry.id);
       title.textContent = edgeTitle(edge);
-      kicker.textContent = edge.kind === "history" ? `跨人物历史关系 · ${edge.type}` : "思想内部关联";
+      if (edge.kind === "history") {
+        kicker.textContent = `跨人物历史关系 · ${edge.type}`;
+      } else {
+        const owner = graph.nodes.get(graph.nodes.get(edge.from)?.personId)?.label;
+        const kindLabel = edge.kind === "theme-work" ? "问题与著作关联" : "核心问题关联";
+        kicker.textContent = [owner, kindLabel].filter(Boolean).join(" · ");
+      }
       kicker.hidden = false;
       renderRelation(edge);
     } else {

@@ -74,7 +74,6 @@ export function createGraph(data) {
     const node = nodes.get(nodeId);
     if (level === 0 || !node) return personId;
     if (node.depth === 2 && level === 1) return node.workId;
-    if (node.kind === "theme" && level === 2) return personId;
     return node.id;
   }
 

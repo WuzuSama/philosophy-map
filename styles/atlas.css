@@ -1350,11 +1350,26 @@ select:focus-visible,
   }
 
   .sheet {
-    top: max(var(--panel-top), 132px);
     left: var(--gutter);
     right: var(--gutter);
-    bottom: 64px;
+    bottom: var(--panel-bottom, 64px);
     width: auto;
+    transform: translateY(18px);
+  }
+
+  .sheet[data-open="true"] {
+    transform: translateY(0);
+  }
+
+  /* Reading sheet docks to the lower half on narrow screens so the focal star remains visible above it */
+  .sheet[data-kind="reading"] {
+    top: auto;
+    height: min(42dvh, 340px);
+  }
+
+  .sheet[data-kind="menu"] {
+    top: max(var(--panel-top), 132px);
+    height: auto;
   }
 }
 
