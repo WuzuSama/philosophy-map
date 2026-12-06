@@ -3,120 +3,75 @@
   "name": "弗雷格",
   "shortName": "弗雷格",
   "latin": "Gottlob Frege",
-  "aliases": [],
+  "aliases": [
+    "戈特洛布·弗雷格"
+  ],
   "born": 1848,
   "died": 1925,
   "dates": "1848–1925",
   "era": "nineteenth",
+  "domain": "language",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "现代数理逻辑与分析哲学的真正奠基人。弗雷格在《概念文字》中一举突破统治两千年的亚里士多德主谓逻辑，发明带量词的现代谓词逻辑；他在语言哲学中确立“涵义与指称”区分及语境原则，彻底开启 20 世纪哲学的“语言转向”。",
   "source": "https://plato.stanford.edu/entries/frege/",
-  "color": "#b4c594",
   "keywords": [
-    "意义与指称",
-    "逻辑主义"
-  ],
-  "featuredWorkTitles": [
-    "算术基础"
+    "现代谓词逻辑",
+    "涵义与指称",
+    "逻辑主义",
+    "反心理主义"
   ],
   "themes": [
     {
-      "id": "frege:sense",
-      "title": "涵义与指称",
-      "guide": "",
+      "id": "frege:theme:modern-logic",
+      "title": "概念文字、现代谓词逻辑与逻辑主义",
+      "guide": "以数学“函数—自变量”结构取代传统“主词—谓词”分析，引入多重量词精确表达复杂数学推理，并力图将算术彻底还原为纯逻辑。",
       "workIds": [
-        "frege:work:sense"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "frege:number",
-      "title": "数、概念与同一性",
-      "guide": "",
-      "workIds": [
-        "frege:work:foundations"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "frege:quantification-and-proof",
-      "title": "量化、推理与形式语言",
-      "guide": "",
-      "workIds": [
-        "frege:work:begriffsschrift"
+        "frege:work:begriffsschrift",
+        "frege:work:foundations-arithmetic"
       ]
     },
     {
-      "id": "frege:function-concept-object",
-      "title": "函数、概念与对象",
-      "guide": "",
+      "id": "frege:theme:sense-reference",
+      "title": "涵义与指称之分及反心理主义",
+      "guide": "为什么“晨星=暮星”比“晨星=晨星”包含新信息？弗雷格区分语词的“指称”（对象本身）与“涵义”（对象的呈现方式），并严格捍卫思想的客观公共性，痛击心理主义。",
       "workIds": [
-        "frege:work:function-concept"
-      ]
-    },
-    {
-      "id": "frege:thought-and-objectivity",
-      "title": "思想、真理与可共享性",
-      "guide": "",
-      "workIds": [
-        "frege:work:the-thought"
+        "frege:work:sense-and-reference",
+        "frege:work:foundations-arithmetic"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "frege:work:sense",
-      "title": "论涵义与指称",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "论文从同一性陈述的认识价值起步，继而区分表达式的涵义与指称。",
-      "source": "https://home.sandiego.edu/~baber/metaphysics/readings/Frege.SenseAndReference.pdf",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "frege:work:foundations",
-      "title": "算术基础",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "从数陈述的语境进入等数关系，再面对给数对象确定同一性条件的困难。",
-      "catalog": "https://plato.stanford.edu/entries/frege/",
-      "readingNote": null,
-      "sections": []
-    },
-    {
       "id": "frege:work:begriffsschrift",
       "title": "概念文字",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1879",
+      "maturity": "guided",
+      "description": "现代形式逻辑诞生的里程碑薄册，首次系统建立命题逻辑与带量词的一阶/二阶谓词逻辑演算。",
       "source": "https://people.math.ethz.ch/~halorenz/4students/Literatur/FregeBegriffsschrift.pdf",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "frege:work:function-concept",
-      "title": "函数与概念",
+      "id": "frege:work:foundations-arithmetic",
+      "title": "算术基础",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://fitelson.org/proseminar/frege_fac.pdf",
+      "year": "1884",
+      "maturity": "guided",
+      "description": "以无与伦比的清晰度驳斥密尔经验论与康德直观算术观，提出“只在句子语境中追问词义”的著名语境原则。",
+      "catalog": "https://plato.stanford.edu/entries/frege/",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "frege:work:the-thought",
-      "title": "思想",
+      "id": "frege:work:sense-and-reference",
+      "title": "论涵义与指称",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.fitelson.org/125/Frege_thought.pdf",
+      "year": "1892",
+      "maturity": "guided",
+      "description": "现代语言哲学的奠基名篇，系统确立涵义（Sinn）与指称（Bedeutung）之分，并论证句子的指称是真值、涵义是客观思想。",
+      "source": "https://home.sandiego.edu/~baber/metaphysics/readings/Frege.SenseAndReference.pdf",
       "readingNote": null,
       "sections": []
     }

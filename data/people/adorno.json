@@ -1,0 +1,116 @@
+{
+  "id": "adorno",
+  "name": "西奥多·阿多诺",
+  "shortName": "阿多诺",
+  "latin": "Theodor W. Adorno",
+  "aliases": [
+    "阿多尔诺"
+  ],
+  "born": 1903,
+  "died": 1969,
+  "dates": "1903–1969",
+  "era": "twentieth",
+  "domain": "politics",
+  "maturity": "deep",
+  "summary": "法兰克福学派第一代最具哲学深度的批判理论家。阿多诺与霍克海默合著《启蒙辩证法》，揭示工具理性如何反噬自身而倒退回神话与法西斯野蛮；他以“否定的辩证法”捍卫不被概念同一性吞噬的“非同一者”，并在文化工业批判与现代美学中守护微弱的批判微光。",
+  "source": "https://plato.stanford.edu/entries/adorno/",
+  "featuredWorkTitles": [
+    "启蒙辩证法",
+    "否定的辩证法",
+    "美学理论"
+  ],
+  "themes": [
+    {
+      "id": "adorno:theme:dialectic-enlightenment",
+      "title": "启蒙辩证法与文化工业批判",
+      "guide": "旨在破除神话、支配自然的启蒙理性，一旦沦为纯工具计算，便会反过来支配人性并制造新的神话；现代“文化工业”将艺术标准化为商品，精准驯化大众的批判感官。",
+      "workIds": [
+        "adorno:work:dialectic-enlightenment",
+        "adorno:work:minima-moralia"
+      ]
+    },
+    {
+      "id": "adorno:theme:negative-dialectics",
+      "title": "否定的辩证法与非同一性",
+      "guide": "反叛黑格尔最终归于肯定综合的同一性哲学，坚持概念永远无法穷尽具体事物；真正的辩证法必须持续敞开概念与对象之间的裂隙，为受苦与被抹平的“非同一者”保留发声空间。",
+      "workIds": [
+        "adorno:work:negative-dialectics"
+      ]
+    },
+    {
+      "id": "adorno:theme:aesthetic-theory",
+      "title": "现代艺术自律与真理内容",
+      "guide": "拒绝肤浅的政治宣传与娱乐消费，认为像勋伯格音乐与贝克特戏剧那样难解的自律现代艺术，恰恰借形式本身的断裂与拒斥，无声抗议一个彻底商品化的虚假整体。",
+      "workIds": [
+        "adorno:work:aesthetic-theory"
+      ]
+    }
+  ],
+  "works": [
+    {
+      "id": "adorno:work:dialectic-enlightenment",
+      "title": "启蒙辩证法",
+      "aliases": [],
+      "year": "1944/1947",
+      "maturity": "deep",
+      "description": "法兰克福学派最具震撼力的诊断之作，从奥德修斯绑在桅杆上听海妖歌声到好莱坞文化工业，追踪工具理性走向自我毁灭的历史轨迹。",
+      "attribution": "与马克斯·霍克海默合著",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "adorno:work:dialectic-enlightenment:sec:culture-industry",
+          "kind": "chapter",
+          "name": "文化工业：作为大众欺骗的启蒙",
+          "title": "《启蒙辩证法》文化工业：作为大众欺骗的启蒙",
+          "location": "第4章",
+          "text": "剖析电影、广播与流行音乐如何用流水线模板制造“伪个性化”，把休闲时间彻底改造成劳动节奏的延续，使消费者在轻松娱乐中丧失否定现实的能力。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
+    },
+    {
+      "id": "adorno:work:minima-moralia",
+      "title": "最低限度的道德",
+      "aliases": [],
+      "year": "1951",
+      "maturity": "guided",
+      "description": "流亡美国期间写就的格言体反思集，从日常生活细节中检视“受损的生活”，提出名言“在错误的生活中不可能有正确的生活”。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "adorno:work:negative-dialectics",
+      "title": "否定的辩证法",
+      "aliases": [],
+      "year": "1966",
+      "maturity": "deep",
+      "description": "阿多诺哲学主著，正面清算海德格尔基础存在论与黑格尔体系哲学，在“奥斯维辛之后”重建面向具体苦难与非同一者的批判辩证法。",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "adorno:work:negative-dialectics:sec:non-identity",
+          "kind": "chapter",
+          "name": "导论：同一性强制与非同一性",
+          "title": "《否定的辩证法》导论：同一性强制与非同一性",
+          "location": "导论、第2部",
+          "text": "阿多诺指出，传统概念思维总企图将杂多殊相强行压入普遍概念的同一性之中；否定的辩证法借助“星丛”方法环绕对象，不求终极闭环，而以概念反抗概念的霸权。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
+    },
+    {
+      "id": "adorno:work:aesthetic-theory",
+      "title": "美学理论",
+      "aliases": [],
+      "year": "1970",
+      "maturity": "guided",
+      "description": "二十世纪最重要的现代主义美学巨著，围绕艺术的双重性格（自律与社会事实）、自然美、丑与艺术的真理内容展开艰深辩证。",
+      "attribution": "未完遗著，身后整理出版",
+      "readingNote": null,
+      "sections": []
+    }
+  ],
+  "themeRelations": []
+}

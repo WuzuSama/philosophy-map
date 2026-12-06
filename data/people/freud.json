@@ -4,125 +4,122 @@
   "shortName": "弗洛伊德",
   "latin": "Sigmund Freud",
   "aliases": [
-    "佛洛伊德",
-    "弗洛依德"
+    "佛洛伊德"
   ],
   "born": 1856,
   "died": 1939,
   "dates": "1856–1939",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
-  "source": "https://iep.utm.edu/freud/",
-  "additionalSources": [
-    {
-      "label": "IEP · 弗洛伊德",
-      "url": "https://iep.utm.edu/freud/"
-    }
-  ],
-  "corpus": {
-    "note": "从梦、压抑和移情读到文明论及晚期女性气质讲演。梦的机制、心理结构、驱力理论和后继者的临床争论各有不同证据。",
-    "references": [
-      {
-        "label": "SEP · 精神分析女性主义对弗洛伊德的接受与批评",
-        "url": "https://plato.stanford.edu/archives/spr2016/entries/feminism-psychoanalysis/"
-      }
-    ]
-  },
-  "color": "#c0a7d1",
+  "domain": "mind",
+  "maturity": "deep",
+  "summary": "精神分析学派创始人。通过梦的解析、压抑机制与人格三部结构模型，弗洛伊德打破了笛卡尔以来将心灵等同于透明自我意识的现代预设，深刻影响了二十世纪哲学对主体、欲望与文明不满的思考。",
+  "source": "https://plato.stanford.edu/entries/freud/",
   "featuredWorkTitles": [
     "梦的解析",
-    "精神分析五讲",
-    "文明及其不满",
-    "精神分析引论新编"
+    "文明及其不满"
   ],
   "themes": [
     {
-      "id": "freud:dream-work",
-      "title": "梦的工作与凝缩",
-      "guide": "",
+      "id": "freud:theme:unconscious",
+      "title": "无意识、压抑与梦的运作",
+      "guide": "梦并非无意义的生理杂音，而是被压抑的欲望经由凝缩、移置与润饰后达成的伪装满足；失误与症状同样遵循这套无意识语法。",
       "workIds": [
-        "freud:work:dreams"
+        "freud:work:interpretation-of-dreams",
+        "freud:work:three-essays"
       ]
     },
     {
-      "id": "freud:repression",
-      "title": "压抑与抵抗",
-      "guide": "",
+      "id": "freud:theme:psychic-apparatus",
+      "title": "本我、自我与超我结构",
+      "guide": "后期拓扑模型将心理装置划分为遵循快乐原则的本我、应对现实的自我以及内化权威与良知的超我，揭示主体内部的持久冲突。",
       "workIds": [
-        "freud:work:lectures"
+        "freud:work:ego-and-id",
+        "freud:work:beyond-pleasure"
       ]
     },
     {
-      "id": "freud:transference",
-      "title": "移情与分析关系",
-      "guide": "",
+      "id": "freud:theme:civilization",
+      "title": "驱力放弃与文明不满",
+      "guide": "文明秩序建立在对性与攻击驱力的持续压抑之上；转向内部的攻击性强化了超我的罪疚感，使人越文明越难获得单纯幸福。",
       "workIds": [
-        "freud:work:lectures"
-      ]
-    },
-    {
-      "id": "freud:civilization",
-      "title": "文明、攻击性与罪感",
-      "guide": "",
-      "workIds": [
-        "freud:work:civil"
-      ]
-    },
-    {
-      "id": "freud:femininity",
-      "title": "女性气质、主动与被动",
-      "guide": "",
-      "workIds": [
-        "freud:work:new-lectures"
+        "freud:work:civilization-discontents"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "freud:work:dreams",
+      "id": "freud:work:interpretation-of-dreams",
       "title": "梦的解析",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1899/1900",
+      "maturity": "deep",
+      "description": "精神分析的奠基之作，系统提出显梦与隐梦的区分、梦的伪装机制以及前意识与无意识的心理地形模型。",
       "source": "https://en.wikisource.org/wiki/The_Interpretation_of_Dreams_(Freud)/Chapter_6",
       "readingNote": null,
-      "sections": []
+      "sections": [
+        {
+          "id": "freud:work:interpretation-of-dreams:sec:wish-fulfillment",
+          "kind": "chapter",
+          "name": "梦是愿望的达成",
+          "title": "《梦的解析》梦是愿望的达成",
+          "location": "第3章",
+          "text": "弗洛伊德以自身“伊玛打针之梦”的分析为范例，论证看似荒诞的梦境实则指向某种受阻或被压抑的愿望，而梦的工作正是将隐念改写为可被意识容忍的视觉场景。",
+          "editorialPassage": true,
+          "readingNote": null
+        },
+        {
+          "id": "freud:work:interpretation-of-dreams:sec:dream-work",
+          "kind": "chapter",
+          "name": "凝缩、移置与心理地形",
+          "title": "《梦的解析》凝缩、移置与心理地形",
+          "location": "第6–7章",
+          "text": "剖析梦工作如何通过凝缩与移置绕过心理稽查，并在第7章提出原发过程与继发过程的区分，为无意识的独立运作规律奠定理论模型。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
     },
     {
-      "id": "freud:work:lectures",
-      "title": "精神分析五讲",
+      "id": "freud:work:three-essays",
+      "title": "性学三论",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.lutecium.org/ftp/Freud/pdf/1910_five_lectures_on_psycho_analysis.pdf",
+      "year": "1905",
+      "maturity": "guided",
+      "description": "提出儿童性欲与力比多发展阶段学说，打破将性等同于成年繁殖本能的传统观念。",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "freud:work:civil",
+      "id": "freud:work:beyond-pleasure",
+      "title": "超越快乐原则",
+      "aliases": [],
+      "year": "1920",
+      "maturity": "guided",
+      "description": "从战争创伤强迫性重复出发，修正单一快乐原则模型，提出生本能（爱欲）与死本能的对立。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "freud:work:ego-and-id",
+      "title": "自我与本我",
+      "aliases": [],
+      "year": "1923",
+      "maturity": "guided",
+      "description": "正式建立本我、自我与超我的结构模型，说明自我在现实、本能冲动与道德严苛要求之间的夹缝处境。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "freud:work:civilization-discontents",
       "title": "文明及其不满",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1930",
+      "maturity": "guided",
+      "description": "从精神分析视角审视现代文明的代价，论证社会安全与文化成就必然以驱力克制和内化罪疚感为代价。",
       "source": "https://web.english.upenn.edu/~cavitch/pdf-library/Freud_Civilization.pdf",
       "readingNote": null,
       "sections": []
-    },
-    {
-      "id": "freud:work:new-lectures",
-      "title": "精神分析引论新编",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "文本入口为第33讲〈女性气质〉英译。",
-      "source": "https://lacantoronto.ca/wp-content/uploads/2012/08/Femininity-Freud.pdf",
-      "readingNote": null,
-      "sections": []
     }
-  ]
+  ],
+  "themeRelations": []
 }

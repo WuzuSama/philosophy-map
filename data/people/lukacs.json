@@ -4,75 +4,90 @@
   "shortName": "卢卡奇",
   "latin": "György Lukács",
   "aliases": [
-    "格奥尔格·卢卡契",
-    "Georg Lukacs"
+    "卢卡奇"
   ],
   "born": 1885,
   "died": 1971,
   "dates": "1885–1971",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "politics",
+  "maturity": "deep",
+  "summary": "西方马克思主义的奠基人。卢卡奇把马克思的商品拜物教分析与马克斯·韦伯的合理化理论熔为一炉，提出“物化”概念与总体性辩证法，开启了以意识形态批判和文化分析为核心的西方马学传统。",
   "source": "https://plato.stanford.edu/entries/lukacs/",
-  "corpus": {
-    "note": "当前细读1923年《历史与阶级意识》。早期小说理论、后期美学及晚年对早作的反思属于不同写作阶段。",
-    "references": [
-      {
-        "label": "SEP · 卢卡奇的不同写作阶段",
-        "url": "https://plato.stanford.edu/entries/lukacs/"
-      }
-    ]
-  },
-  "color": "#c99890",
   "featuredWorkTitles": [
     "历史与阶级意识"
   ],
   "themes": [
     {
-      "id": "lukacs:commodity-form",
-      "title": "商品形式与物化",
-      "guide": "",
+      "id": "lukacs:theme:reification",
+      "title": "物化现象与资产阶级意识二律背反",
+      "guide": "在发达商品社会中，人与人的社会关系不仅在交换中表现为物与物的关系，更渗透进工厂分工、科层法制与哲学主客体分裂，造成全社会的“物化”意识。",
       "workIds": [
-        "lukacs:work:hcc"
+        "lukacs:work:history-class-consciousness"
       ]
     },
     {
-      "id": "lukacs:calculation",
-      "title": "可计算的劳动时间",
-      "guide": "",
+      "id": "lukacs:theme:totality",
+      "title": "总体性辩证法与无产阶级视角",
+      "guide": "正统马克思主义的精髓在于以辩证总体性把握历史过程；唯有处于商品化最底端又作为劳动主体的无产阶级，才可能突破孤立事实崇拜而实现主客体统一的历史自我意识。",
       "workIds": [
-        "lukacs:work:hcc"
+        "lukacs:work:history-class-consciousness"
       ]
     },
     {
-      "id": "lukacs:totality",
-      "title": "总体性与社会事实",
-      "guide": "",
+      "id": "lukacs:theme:aesthetics-ontology",
+      "title": "小说理论与现实主义美学",
+      "guide": "早期从“先验的无家可归”诊断现代小说的形式史；后期倡导批判现实主义美学并晚年撰写《关于社会存在的本体论》。",
       "workIds": [
-        "lukacs:work:hcc"
-      ]
-    },
-    {
-      "id": "lukacs:dialectic",
-      "title": "辩证方法与实践",
-      "guide": "",
-      "workIds": [
-        "lukacs:work:hcc"
+        "lukacs:work:theory-of-novel",
+        "lukacs:work:social-being"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "lukacs:work:hcc",
+      "id": "lukacs:work:theory-of-novel",
+      "title": "小说理论",
+      "aliases": [],
+      "year": "1916/1920",
+      "maturity": "guided",
+      "description": "转向马克思主义前的美学名作，对比古希腊史诗的整全世界与现代小说在意义离散时代寻找总体的悲剧处境。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "lukacs:work:history-class-consciousness",
       "title": "历史与阶级意识",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1923",
+      "maturity": "deep",
+      "description": "西方马克思主义开山之作，核心长文《物化与无产阶级意识》深刻影响了法兰克福学派与二十世纪社会批判理论。",
       "source": "https://www.marxists.org/archive/lukacs/works/history/hcc05.htm",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "lukacs:work:history-class-consciousness:sec:reification-analysis",
+          "kind": "chapter",
+          "name": "物化现象与合理化计算",
+          "title": "《历史与阶级意识》物化现象与合理化计算",
+          "location": "《物化与无产阶级意识》第1节",
+          "text": "卢卡奇从商品拜物教出发，结合泰勒制分工与韦伯的科层计算分析，揭示工人乃至思想者如何在可量化、碎片化的机械系统中沦为冷漠旁观的客体。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
+    },
+    {
+      "id": "lukacs:work:social-being",
+      "title": "关于社会存在的本体论",
+      "aliases": [],
+      "year": "1971/1984",
+      "maturity": "guided",
+      "description": "晚年宏篇，以劳动作为目的性设定为枢纽，重建马克思主义的社会存在本体论基础。",
+      "attribution": "遗稿整理出版",
       "readingNote": null,
       "sections": []
     }
-  ]
+  ],
+  "themeRelations": []
 }

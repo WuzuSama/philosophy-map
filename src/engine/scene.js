@@ -49,7 +49,7 @@ function clip(a, b, box) {
 
 export function makeSnapshot({ graph, layout, state, camera, positionRoot, landmarks }) {
   const { pose, size, area } = camera;
-  const { mode, selected, region: activeRegion, mainOnly } = state.value;
+  const { mode, selected, region: activeRegion, mainOnly, showDialogues } = state.value;
   const level = semanticLevel(pose.zoom);
   const sysAlpha = systemReveal(pose.zoom);
   const secAlpha = sectionReveal(pose.zoom);
@@ -101,7 +101,9 @@ export function makeSnapshot({ graph, layout, state, camera, positionRoot, landm
   const remotes = new Map();
   for (const edge of graph.edges.values()) {
     const highlighted = edgeIds.has(edge.id);
-    if (edge.kind === "history" && mainOnly && !edge.main && !highlighted) continue;
+    const isDialogue = edge.kind === "history" && edge.type === "对读";
+    if (isDialogue && !showDialogues && !highlighted) continue;
+    if (edge.kind === "history" && !isDialogue && mainOnly && !edge.main && !highlighted) continue;
 
     let reveal = 1;
     if (edge.kind === "theme-work" || edge.kind === "theme-relation") reveal = sysAlpha;

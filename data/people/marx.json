@@ -3,75 +3,49 @@
   "name": "马克思",
   "shortName": "马克思",
   "latin": "Karl Marx",
-  "aliases": [],
+  "aliases": [
+    "卡尔·马克思"
+  ],
   "born": 1818,
   "died": 1883,
   "dates": "1818–1883",
   "era": "nineteenth",
-  "maturity": "guided",
-  "summary": "",
+  "domain": "politics",
+  "maturity": "deep",
+  "summary": "对现代社会科学、政治经济学与全球历史影响最深远的思想家。马克思颠倒黑格尔观念论，从现实物质生产与实践出发创立历史唯物主义，青年时期剖析资本主义下的“劳动异化”，成熟期在《资本论》中系统揭示商品拜物教、剩余价值剥削与资本积累的内在危机。",
   "source": "https://plato.stanford.edu/entries/marx/",
-  "color": "#a9c5df",
   "keywords": [
     "历史唯物主义",
-    "资本",
-    "生产关系"
-  ],
-  "featuredWorkTitles": [
-    "资本论",
-    "黑格尔法哲学批判"
+    "劳动异化",
+    "剩余价值",
+    "商品拜物教",
+    "实践哲学"
   ],
   "themes": [
     {
-      "id": "marx:alienation-praxis",
-      "title": "异化劳动与实践",
-      "guide": "",
+      "id": "marx:theme:alienation-praxis",
+      "title": "劳动异化与实践哲学转向",
+      "guide": "“哲学家们只是用不同的方式解释世界，问题在于改变世界。”在私有制与分工下，本该确证人的类本质的自由劳动反过来异化为统治工人的敌对力量。",
       "workIds": [
         "marx:work:manuscripts-1844",
-        "marx:work:feuerbach-theses",
-        "marx:work:critique-hegel-state-book"
-      ]
-    },
-    {
-      "id": "marx:commodity-production",
-      "title": "商品、劳动力与资本增殖",
-      "guide": "",
-      "workIds": [
-        "marx:work:capital-volume-one"
-      ],
-      "color": "#bfb0dc"
-    },
-    {
-      "id": "marx:material-history-and-ideas",
-      "title": "生产、社会关系与思想形态",
-      "guide": "",
-      "workIds": [
         "marx:work:german-ideology"
       ]
     },
     {
-      "id": "marx:capitalist-reproduction",
-      "title": "工资、积累与社会关系再生产",
-      "guide": "",
+      "id": "marx:theme:historical-materialism",
+      "title": "历史唯物主义与意识形态批判",
+      "guide": "不是意识决定生活，而是现实的生产力与生产关系（经济基础）制约着法律政治上层建筑与社会意识形态，阶级斗争构成历史变迁的现实动力。",
       "workIds": [
-        "marx:work:capital-volume-one"
+        "marx:work:german-ideology",
+        "marx:work:manifesto"
       ]
     },
     {
-      "id": "marx:class-and-political-action",
-      "title": "社会阶级、组织与政治行动",
-      "guide": "",
+      "id": "marx:theme:capital-fetishism",
+      "title": "商品拜物教、剩余价值与资本逻辑",
+      "guide": "透过等价交换的表象，揭示劳动力作为特殊商品创造出超出自身价值的剩余价值；而在商品拜物教中，人与人的社会关系神秘地颠倒表现为物与物的关系。",
       "workIds": [
-        "marx:work:communist-manifesto",
-        "marx:work:commune"
-      ]
-    },
-    {
-      "id": "marx:distribution-and-needs",
-      "title": "平等、劳动贡献与需要",
-      "guide": "",
-      "workIds": [
-        "marx:work:gotha-critique"
+        "marx:work:capital"
       ]
     }
   ],
@@ -80,187 +54,79 @@
     {
       "id": "marx:work:manuscripts-1844",
       "title": "1844年经济学哲学手稿",
-      "aliases": [
-        "Economic and Philosophic Manuscripts of 1844"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "在未完成的经济学笔记中追问，劳动产品和劳动活动如何取得独立于劳动者的力量。",
-      "source": "https://www.marxists.org/archive/marx/works/1844/epm/1st.htm",
-      "readingNote": {
-        "title": "1844年经济学哲学手稿",
-        "summary": "在未完成的经济学笔记中追问，劳动产品和劳动活动如何取得独立于劳动者的力量。",
-        "location": "第一手稿〈异化劳动〉",
-        "closeReading": "读这一早期文本时先理解失去对生产及产品控制是什么，再同《资本论》更具体的价值分析比较。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "marx:work:manuscripts-1844:volume:1",
-          "kind": "chapter",
-          "name": "异化劳动",
-          "title": "《1844年经济学哲学手稿》异化劳动",
-          "location": "",
-          "text": "",
-          "reference": "https://www.marxists.org/archive/marx/works/1844/epm/1st.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "异化劳动",
-            "summary": "由产品属于谁过渡到对劳动活动、自我能力和人与人关系的影响。",
-            "location": "第一手稿〈异化劳动〉",
-            "closeReading": "依次记录产品、活动、人的共同能力和社会关系进入论证的次序，检验是否可以同时异化。",
-            "sources": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "marx:work:feuerbach-theses",
-      "title": "关于费尔巴哈的提纲",
-      "aliases": [
-        "Theses on Feuerbach"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "以十一条提纲分别讨论实践、认识、环境怎样改变和人的社会关系。",
-      "source": "https://www.marxists.org/archive/marx/works/1845/theses/theses.htm",
-      "readingNote": {
-        "title": "关于费尔巴哈的提纲",
-        "summary": "以十一条提纲分别讨论实践、认识、环境怎样改变和人的社会关系。",
-        "location": "第1–3、6、8、11条",
-        "closeReading": "从文本对旧唯物主义的批评出发，检验所说的实践在每条中承担认识、社会解释还是政治行动的任务。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "marx:work:feuerbach-theses:volume:1",
-          "kind": "chapter",
-          "name": "实践、真理与社会关系",
-          "title": "《关于费尔巴哈的提纲》实践、真理与社会关系",
-          "location": "",
-          "text": "",
-          "reference": "https://www.marxists.org/archive/marx/works/1845/theses/theses.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "实践、真理与社会关系",
-            "summary": "考察认识及行动是否被理解为人的能动实践。",
-            "location": "第1–3、6、8、11条",
-            "closeReading": "将检验认识、改变制度和改变行动者自身三件事放在不同条下读，最后看它们如何结合。",
-            "sources": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "marx:work:critique-hegel-state-book",
-      "title": "黑格尔法哲学批判",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.marxists.org/archive/marx/works/1843/critique-hpr/ch01.htm",
+      "year": "1844（1932出版）",
+      "maturity": "guided",
+      "description": "青年马克思最核心的哲学手稿，系统提出劳动产品、劳动过程、类本质及人与人四重异化分析。",
+      "source": "https://www.marxists.org/archive/marx/works/1844/epm/1st.htm",
       "readingNote": null,
       "sections": []
-    },
-    {
-      "id": "marx:work:capital-volume-one",
-      "title": "资本论·第一卷",
-      "aliases": [
-        "Das Kapital",
-        "Capital, Volume One",
-        "资本论"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "从商品和交换进入剩余价值、积累和生产条件如何成为历史上的既成结构。",
-      "source": "https://www.marxists.org/archive/marx/works/1867-c1/index.htm",
-      "readingNote": {
-        "title": "资本论·第一卷",
-        "summary": "从商品和交换进入剩余价值、积累和生产条件如何成为历史上的既成结构。",
-        "location": "第1、6、7、10章",
-        "closeReading": "沿交换、劳动力取得、实际生产和工作日限制的次序读。各环节需要分别说明自己的条件。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "marx:work:capital-volume-one:volume:1",
-          "kind": "chapter",
-          "name": "商品与价值形式",
-          "title": "《资本论·第一卷》商品与价值形式",
-          "location": "",
-          "text": "",
-          "reference": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "商品与价值形式",
-            "summary": "以商品为入口解释不同的私人劳动怎样取得社会形式。",
-            "location": "第一篇，第1章",
-            "closeReading": "分开商品的可用性质、价值关系及交换中产生的外观。第1章第4节可作为再次回到具体实例的入口。",
-            "sources": []
-          }
-        },
-        {
-          "id": "marx:work:capital-volume-one:volume:2",
-          "kind": "chapter",
-          "name": "劳动力与剩余价值",
-          "title": "《资本论·第一卷》劳动力与剩余价值",
-          "location": "",
-          "text": "",
-          "reference": "https://www.marxists.org/archive/marx/works/1867-c1/index.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "劳动力与剩余价值",
-            "summary": "追踪货币转化为资本的条件和劳动在生产过程中的两个计量。",
-            "location": "第二、三篇，第6–10章",
-            "closeReading": "先从劳动力怎样可以买卖读起，再对读劳动过程中的工资、工作日和实际增加的价值。",
-            "sources": []
-          }
-        }
-      ]
     },
     {
       "id": "marx:work:german-ideology",
       "title": "德意志意识形态",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1845–1846（1932出版）",
+      "maturity": "guided",
+      "description": "清算费尔巴哈与青年黑格尔派，首次完整确立历史唯物主义基本原理（并附《关于费尔巴哈的提纲》）。",
+      "attribution": "与恩格斯合著",
       "source": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01.htm",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "marx:work:communist-manifesto",
+      "id": "marx:work:manifesto",
       "title": "共产党宣言",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1848",
+      "maturity": "guided",
+      "description": "以极具穿透力的历史叙事剖析资产阶级全球化革命性力量、无产阶级形成与阶级解放纲领。",
+      "attribution": "与恩格斯合著",
       "source": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "marx:work:commune",
-      "title": "法兰西内战",
+      "id": "marx:work:capital",
+      "title": "资本论（第一卷）",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.marxists.org/archive/marx/works/1871/civil-war-france/ch05.htm",
+      "year": "1867",
+      "maturity": "deep",
+      "description": "政治经济学批判的巅峰巨著，从“商品”这一细胞形态出发，步步严密解剖货币、资本总公式、剩余价值生产与原始积累。",
+      "edition": "全七篇二十五章",
       "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "marx:work:gotha-critique",
-      "title": "哥达纲领批判",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm",
-      "readingNote": null,
-      "sections": []
+      "sections": [
+        {
+          "id": "marx:work:capital:sec:fetishism",
+          "kind": "chapter",
+          "name": "第一篇第一章·商品拜物教",
+          "title": "《资本论（第一卷）》第一篇第一章·商品拜物教",
+          "location": "第一卷第一章第4节",
+          "text": "揭示商品价值并非自然物性，而是私人劳动社会关系的隐秘折射；在市场交换中，人与人的关系呈现出物与物关系的虚幻外形。",
+          "editorialPassage": false,
+          "readingNote": null
+        },
+        {
+          "id": "marx:work:capital:sec:surplus-value",
+          "kind": "chapter",
+          "name": "第三至四篇·绝对与相对剩余价值",
+          "title": "《资本论（第一卷）》第三至四篇·绝对与相对剩余价值",
+          "location": "第一卷第5–15章",
+          "text": "深入工厂这一“生产隐秘场所”，剖析工作日延长、机器大工业与劳动从属资本如何源源不断榨取剩余价值。",
+          "editorialPassage": false,
+          "readingNote": null
+        },
+        {
+          "id": "marx:work:capital:sec:primitive-accumulation",
+          "kind": "chapter",
+          "name": "第七篇第24章·所谓原始积累",
+          "title": "《资本论（第一卷）》第七篇第24章·所谓原始积累",
+          "location": "第一卷第24章",
+          "text": "戳破古典经济学关于勤俭致富的田园神话，用圈地运动与殖民掠夺史揭示资本来到世间“从头到脚每个毛孔都滴着血和肮脏的东西”。",
+          "editorialPassage": false,
+          "readingNote": null
+        }
+      ]
     }
   ]
 }

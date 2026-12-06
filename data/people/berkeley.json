@@ -4,304 +4,78 @@
   "shortName": "贝克莱",
   "latin": "George Berkeley",
   "aliases": [
-    "伯克利",
-    "贝克雷"
+    "乔治·贝克莱"
   ],
   "born": 1685,
   "died": 1753,
   "dates": "1685–1753",
   "era": "modern",
-  "maturity": "guided",
-  "summary": "",
+  "domain": "epistemology",
+  "maturity": "catalog",
+  "summary": "最具颠覆力的英国经验主义者。贝克莱敏锐指出洛克“物质实体”与“第一/第二性质区分”必将滑向怀疑论与唯物无神论，于是彻底贯彻经验原则提出“存在即被感知”（esse est percipi），以非物质观念论捍卫常识感官世界。",
   "source": "https://plato.stanford.edu/entries/berkeley/",
-  "color": "#b4c5e0",
   "keywords": [
-    "知觉",
-    "非物质论"
-  ],
-  "featuredWorkTitles": [
-    "人类知识原理",
-    "海拉斯和斐洛诺斯的三篇对话"
+    "存在即被感知",
+    "非物质论",
+    "抽象观念批判"
   ],
   "themes": [
     {
-      "id": "berkeley:vision-signs",
-      "title": "视觉、触觉与知觉学习",
-      "guide": "",
+      "id": "berkeley:theme:immaterialism",
+      "title": "“存在即被感知”与非物质论",
+      "guide": "离了被感知的颜色与触感，无法设想独立存在的形状或不可感知的“物质基质”；一切感性事物都是心灵中稳定有序的观念集合。",
       "workIds": [
-        "berkeley:work:new-theory-vision"
-      ],
-      "color": "#a7c6e5"
+        "berkeley:work:principles",
+        "berkeley:work:three-dialogues"
+      ]
     },
     {
-      "id": "berkeley:abstraction-qualities",
-      "title": "抽象观念与物体性质",
-      "guide": "",
+      "id": "berkeley:theme:abstract-ideas",
+      "title": "批判抽象观念与自然法则即神圣语言",
+      "guide": "反驳洛克的“一般三角形”抽象观念说，主张心灵总是在表象具体对象；自然界规律的连贯稳定并非物质碰撞，而是上帝向人类心灵书写的视觉语言。",
       "workIds": [
-        "berkeley:work:human-knowledge-principles",
-        "berkeley:work:three-dialogues"
-      ],
-      "color": "#c4b2df"
-    },
-    {
-      "id": "berkeley:ideas-spirits",
-      "title": "观念、精神与外部世界",
-      "guide": "",
-      "workIds": [
-        "berkeley:work:human-knowledge-principles",
-        "berkeley:work:three-dialogues"
-      ],
-      "color": "#a2c8b1"
-    },
-    {
-      "id": "berkeley:natural-signs",
-      "title": "自然规律、梦与实在",
-      "guide": "",
-      "workIds": [
-        "berkeley:work:human-knowledge-principles",
-        "berkeley:work:three-dialogues"
-      ],
-      "color": "#ddba90"
+        "berkeley:work:vision",
+        "berkeley:work:principles"
+      ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "berkeley:work:new-theory-vision",
+      "id": "berkeley:work:vision",
       "title": "视觉新论",
-      "aliases": [
-        "Essay Towards a New Theory of Vision",
-        "视觉新理论"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "考察眼前线索如何使距离、大小和位置可判断，再追问视觉经验与触觉经验之间的联系从何而来。",
+      "aliases": [],
+      "year": "1709",
+      "maturity": "guided",
+      "description": "分析距离与大小并非眼睛直接看见的几何属性，而是借视觉与触觉经验长期联想习得的知觉符号。",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1709.pdf",
-      "readingNote": {
-        "title": "视觉新论",
-        "summary": "考察眼前线索如何使距离、大小和位置可判断，再追问视觉经验与触觉经验之间的联系从何而来。",
-        "location": "§§2–3、16–20、132–135、147",
-        "closeReading": "把直接得到的视觉内容和预期到的触觉或运动经验分别列出，再找出靠学习形成联系的那一步。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "berkeley:work:new-theory-vision:volume:1",
-          "kind": "chapter",
-          "name": "距离的视觉线索",
-          "title": "《视觉新论》距离的视觉线索",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1709.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "距离的视觉线索",
-            "summary": "从无法直接看见远近的几何分析，进入由经验建立的线索。",
-            "location": "§§1–51",
-            "closeReading": "读第2节的视线设定时，留意物距不同何以可能投射到同一点。再读第16–20节，观察用眼感受怎样成为判断距离的提示。",
-            "sources": []
-          }
-        },
-        {
-          "id": "berkeley:work:new-theory-vision:volume:2",
-          "kind": "chapter",
-          "name": "大小及位置的判断",
-          "title": "《视觉新论》大小及位置的判断",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1709.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "大小及位置的判断",
-            "summary": "辨认可见的大小、预期能触到的大小，以及图像上下左右如何标示位置。",
-            "location": "§§52–120",
-            "closeReading": "追踪距离线索如何影响对大小的判断。讨论位置时，比较可见的标志与日常行动中的上、下、近、远分别由什么建立。",
-            "sources": []
-          }
-        },
-        {
-          "id": "berkeley:work:new-theory-vision:volume:3",
-          "kind": "chapter",
-          "name": "视觉与触觉的对象",
-          "title": "《视觉新论》视觉与触觉的对象",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1709.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "视觉与触觉的对象",
-            "summary": "检验两种感官是否一开始给出同一种形状与空间对象。",
-            "location": "§§121–160",
-            "closeReading": "第132–135节以恢复视觉的情形检查实物识别，第147节附近以视觉语言的类比说明关联如何形成多年以后极稳定的经验。",
-            "sources": []
-          }
-        }
-      ]
+      "readingNote": null,
+      "sections": []
     },
     {
-      "id": "berkeley:work:human-knowledge-principles",
+      "id": "berkeley:work:principles",
       "title": "人类知识原理",
-      "aliases": [
-        "A Treatise Concerning the Principles of Human Knowledge",
-        "Principles of Human Knowledge",
-        "人类知识的原理"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "从对抽象观念的批评转入感性事物的存在、精神的能动性和经验秩序。",
+      "aliases": [],
+      "year": "1710",
+      "maturity": "guided",
+      "description": "系统批判抽象观念、瓦解第一/第二性质二分，并给出“存在即被感知”核心论证的经验观念论宣言。",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1710.pdf",
-      "readingNote": {
-        "title": "人类知识原理",
-        "summary": "从对抽象观念的批评转入感性事物的存在、精神的能动性和经验秩序。",
-        "location": "导论 §§10–16，正文 §§3–7、25–33、60–66、135–149",
-        "closeReading": "分别记录什么是感官内容、谁在感知和意愿、规律如何使经验稳定。这三个问题共同构成对物质基体假设的检验。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "berkeley:work:human-knowledge-principles:volume:1",
-          "kind": "chapter",
-          "name": "导论 · 抽象与通用性",
-          "title": "《人类知识原理》导论 · 抽象与通用性",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1710_1.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "导论 · 抽象与通用性",
-            "summary": "讨论一项个别观念和一个语词如何适用于多例。",
-            "location": "导论 §§6–16",
-            "closeReading": "依次检验能想象怎样的三角形、证明依靠了它的哪些性质，以及普遍性来自实例本身还是实例的使用方式。",
-            "sources": []
-          }
-        },
-        {
-          "id": "berkeley:work:human-knowledge-principles:volume:2",
-          "kind": "chapter",
-          "name": "第一至五十节 · 观念、精神与规律",
-          "title": "《人类知识原理》第一至五十节 · 观念、精神与规律",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1710_2.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第一至五十节 · 观念、精神与规律",
-            "summary": "提出感性事物的存在条件，并解释感知为何具有独立于个人意愿的稳定性。",
-            "location": "正文 §§1–50",
-            "closeReading": "先读第1–7节的观念与感知者，再读第25–33节的能动性区分。读到规律时应追问它解释哪部分普通经验。",
-            "sources": []
-          }
-        },
-        {
-          "id": "berkeley:work:human-knowledge-principles:volume:3",
-          "kind": "chapter",
-          "name": "第五十一至九十九节 · 回应质疑",
-          "title": "《人类知识原理》第五十一至九十九节 · 回应质疑",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1710_3.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第五十一至九十九节 · 回应质疑",
-            "summary": "逐一答复自然科学、机制和普通行动中的质疑。",
-            "location": "正文 §§51–99",
-            "closeReading": "用第60–66节检查，承认现象之间固定相联会为仪器、预测和解释保留什么作用。",
-            "sources": []
-          }
-        },
-        {
-          "id": "berkeley:work:human-knowledge-principles:volume:4",
-          "kind": "chapter",
-          "name": "第一百至一百五十六节 · 科学与精神",
-          "title": "《人类知识原理》第一百至一百五十六节 · 科学与精神",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1710_4.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第一百至一百五十六节 · 科学与精神",
-            "summary": "从自然和数学问题进入自我、其他精神以及感性秩序的来源。",
-            "location": "正文 §§100–156",
-            "closeReading": "并读第135–145节的精神认识与第146–149节的秩序论证。学会区分由内省理解行动能力与由经验效果推断另一精神。",
-            "sources": []
-          }
-        }
-      ]
+      "readingNote": null,
+      "sections": []
     },
     {
       "id": "berkeley:work:three-dialogues",
       "title": "海拉斯与斐洛诺斯的三篇对话",
       "aliases": [
-        "三篇对话",
-        "Three Dialogues between Hylas and Philonous",
-        "海拉斯与斐洛诺斯对话",
         "海拉斯和斐洛诺斯的三篇对话"
       ],
-      "year": "",
-      "maturity": "deep",
-      "description": "以可感性质、物质假设和普通经验为先后线索，让两位对话者对怀疑态度的理由逐项质询。",
+      "year": "1713",
+      "maturity": "guided",
+      "description": "以鲜活戏剧对话回应常识对非物质论的种种质疑，堪称英语哲学对话体裁典范。",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1713.pdf",
       "catalog": "https://plato.stanford.edu/entries/berkeley/",
-      "readingNote": {
-        "title": "海拉斯与斐洛诺斯的三篇对话",
-        "summary": "以可感性质、物质假设和普通经验为先后线索，让两位对话者对怀疑态度的理由逐项质询。",
-        "location": "第一篇冷热与广延段，第三篇真实事物、梦与错误段",
-        "closeReading": "沿海拉斯修订他所说的物质这一线索重读。可用日常对象在无人注意时是否继续存在，检验斐洛诺斯最终提出的解释。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "berkeley:work:three-dialogues:volume:1",
-          "kind": "volume",
-          "name": "第一篇 · 可感性质",
-          "title": "《海拉斯与斐洛诺斯的三篇对话》第一篇 · 可感性质",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1713part1.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第一篇 · 可感性质",
-            "summary": "经由冷热等差异追问，究竟什么才是直接感觉到的东西。",
-            "location": "第一篇对话",
-            "closeReading": "从同一温水可有不同感受的例子开始，随后应用到形状和大小。比较对方在被迫放弃某一性质后，如何调整物质的定义。",
-            "sources": []
-          }
-        },
-        {
-          "id": "berkeley:work:three-dialogues:volume:2",
-          "kind": "volume",
-          "name": "第二篇 · 物质假设与上帝",
-          "title": "《海拉斯与斐洛诺斯的三篇对话》第二篇 · 物质假设与上帝",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1713part2.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第二篇 · 物质假设与上帝",
-            "summary": "追查物质作为原因、工具或场合究竟增加了什么解释。",
-            "location": "第二篇对话",
-            "closeReading": "把物质作为不认识的对象、感性观念的原因、神产生观念时使用的工具三项写开，再看论证逐项要求什么独立证据。",
-            "sources": []
-          }
-        },
-        {
-          "id": "berkeley:work:three-dialogues:volume:3",
-          "kind": "volume",
-          "name": "第三篇 · 现实、错误与持续存在",
-          "title": "《海拉斯与斐洛诺斯的三篇对话》第三篇 · 现实、错误与持续存在",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1713part3.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第三篇 · 现实、错误与持续存在",
-            "summary": "考察没有人类在场时的事物、现实事物与梦，以及共同对象。",
-            "location": "第三篇对话",
-            "closeReading": "先读关于房间外桌子的反问，再把感官的稳定性和活泼程度拿来对照梦境。由此可看出这个理论怎样解释普通人所确信的现实。",
-            "sources": []
-          }
-        }
-      ]
+      "readingNote": null,
+      "sections": []
     }
   ]
 }

@@ -4,81 +4,71 @@
   "shortName": "索绪尔",
   "latin": "Ferdinand de Saussure",
   "aliases": [
-    "索绪耳",
-    "索叙尔"
+    "德·索绪尔"
   ],
   "born": 1857,
   "died": 1913,
   "dates": "1857–1913",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
-  "source": "https://oyc.yale.edu/english/engl-300/lecture-8",
-  "additionalSources": [
-    {
-      "label": "耶鲁公开课 · 符号学与结构主义",
-      "url": "https://oyc.yale.edu/english/engl-300/lecture-8"
-    }
-  ],
-  "corpus": {
-    "note": "随《普通语言学教程》的编次读符号、价值、共时和历时；该书身后据笔记编成。此处没有用后世归纳替代已佚的课堂原话。",
-    "references": [
-      {
-        "label": "《普通语言学教程》法文，含编者前言",
-        "url": "https://fr.wikisource.org/wiki/Cours_de_linguistique_g%C3%A9n%C3%A9rale/Texte_entier"
-      }
-    ]
-  },
-  "color": "#98c3cb",
+  "domain": "language",
+  "maturity": "deep",
+  "summary": "现代结构语言学与符号学之父。索绪尔把语言视为由纯粹差异构成的共时系统，其能指/所指、语言/言语与任意性原则，直接催生了二十世纪人类学、精神分析与后结构主义的“语言学转向”。",
+  "source": "https://plato.stanford.edu/entries/structuralism/",
   "featuredWorkTitles": [
     "普通语言学教程"
   ],
   "themes": [
     {
-      "id": "saussure:sign",
-      "title": "符号、任意性与约定",
-      "guide": "",
+      "id": "saussure:theme:sign",
+      "title": "符号任意性与能指/所指",
+      "guide": "语言符号并非贴在现成事物上的标签，而是音响形象（能指）与概念（所指）之间的任意结合；正是这种无自然动机的约定关系使符号系统具有高度自律性。",
       "workIds": [
-        "saussure:work:course"
+        "saussure:work:course-general-linguistics"
       ]
     },
     {
-      "id": "saussure:value",
-      "title": "差异与语言价值",
-      "guide": "",
+      "id": "saussure:theme:system",
+      "title": "语言与言语、共时与差异系统",
+      "guide": "区分作为社会规范系统的语言（langue）与个人实际发声的言语（parole）；在共时横截面上，语言中只有差异而没有先在的肯定项。",
       "workIds": [
-        "saussure:work:course"
-      ]
-    },
-    {
-      "id": "saussure:synchrony",
-      "title": "共时关系与历时变化",
-      "guide": "",
-      "workIds": [
-        "saussure:work:course"
-      ]
-    },
-    {
-      "id": "saussure:combination",
-      "title": "组合与联想关系",
-      "guide": "",
-      "workIds": [
-        "saussure:work:course"
+        "saussure:work:course-general-linguistics"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "saussure:work:course",
+      "id": "saussure:work:course-general-linguistics",
       "title": "普通语言学教程",
       "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "巴利和薛施蔼等人据课程笔记编成的身后出版物。读时区分授课、听课记录与编者的安排。",
+      "year": "1916",
+      "maturity": "deep",
+      "description": "奠定现代语言学与结构主义方法论的经典讲义，系统阐述符号任意性、共时/历时区分以及语言价值的差异构成原则。",
+      "attribution": "学生巴利与薛施蔼据 1907–1911 年日内瓦讲课笔记整理编成",
       "source": "https://fr.wikisource.org/wiki/Cours_de_linguistique_g%C3%A9n%C3%A9rale/Texte_entier",
       "readingNote": null,
-      "sections": []
+      "sections": [
+        {
+          "id": "saussure:work:course-general-linguistics:sec:arbitrariness",
+          "kind": "chapter",
+          "name": "语言符号的性质与任意性",
+          "title": "《普通语言学教程》语言符号的性质与任意性",
+          "location": "第1编第1章",
+          "text": "索绪尔将符号界定为心理的音响形象（能指）与概念（所指）的二面统一体，并确立两条基本原则：能指与所指的联系是任意的，能指的展开具有时间上的线条性。",
+          "editorialPassage": true,
+          "readingNote": null
+        },
+        {
+          "id": "saussure:work:course-general-linguistics:sec:linguistic-value",
+          "kind": "chapter",
+          "name": "语言的价值与纯粹差异",
+          "title": "《普通语言学教程》语言的价值与纯粹差异",
+          "location": "第2编第4章",
+          "text": "以象棋棋子为喻，说明一个词的意义并不源于孤立指称，而取决于它在同一共时系统中与其他词的邻接、对立和替换关系——在语言中只有差异。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
     }
-  ]
+  ],
+  "themeRelations": []
 }

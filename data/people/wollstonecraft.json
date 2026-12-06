@@ -4,83 +4,49 @@
   "shortName": "沃斯通克拉夫特",
   "latin": "Mary Wollstonecraft",
   "aliases": [
-    "沃斯通克拉芙特",
     "玛丽·沃斯通克拉夫特"
   ],
   "born": 1759,
   "died": 1797,
   "dates": "1759–1797",
   "era": "modern",
+  "domain": "ethics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "现代女性主义哲学的伟大先驱。针对法国大革命人权宣言将女性排除在外的虚伪以及卢梭《爱弥儿》对女性顺从天性的设定，沃斯通克拉夫特雄辩地论证：女性展现的软弱与虚荣并非天性，而是匮乏理性教育的制度产物。",
   "source": "https://plato.stanford.edu/entries/wollstonecraft/",
-  "color": "#90c6bd",
   "keywords": [
-    "教育",
-    "性别平等",
-    "权利"
-  ],
-  "featuredWorkTitles": [
     "女权辩护",
-    "人权辩护"
+    "理性平等",
+    "公民教育"
   ],
   "themes": [
     {
-      "id": "wollstonecraft:education",
-      "title": "苏菲应该学会什么",
-      "guide": "",
+      "id": "wollstonecraft:theme:rational-equality",
+      "title": "理性平等与批判“女性天性论”",
+      "guide": "直指卢梭等人为男女设置双重德性标准的自相矛盾：如果德性建立在理性自主之上，剥夺女性的理性教育就是把她们贬为取悦男性的依附品。",
       "workIds": [
-        "wollstonecraft:work:rights"
-      ],
-      "color": "#a8b8e8"
-    },
-    {
-      "id": "wollstonecraft:virtue",
-      "title": "共同德性与公民教育",
-      "guide": "",
-      "workIds": [
-        "wollstonecraft:work:rights"
-      ],
-      "color": "#d9a8bc"
-    },
-    {
-      "id": "wollstonecraft:independence-and-work",
-      "title": "经济独立、职业与公民身份",
-      "guide": "",
-      "workIds": [
-        "wollstonecraft:work:rights"
+        "wollstonecraft:work:rights-of-woman"
       ]
     },
     {
-      "id": "wollstonecraft:inheritance-and-rights",
-      "title": "继承、财产与政治权利",
-      "guide": "",
+      "id": "wollstonecraft:theme:republican-education",
+      "title": "平等教育与共和公民资格",
+      "guide": "主张男女同校的公共教育、经济独立与平等公民身份，论证没有家庭中的平等伙伴关系，就不可能建成真正自由的共和国。",
       "workIds": [
-        "wollstonecraft:work:catalogue-2"
+        "wollstonecraft:work:rights-of-woman"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "wollstonecraft:work:rights",
+      "id": "wollstonecraft:work:rights-of-woman",
       "title": "女权辩护",
       "aliases": [],
-      "year": "",
+      "year": "1792",
       "maturity": "guided",
-      "description": "第三、五及十二章分别从德性、教育作者与公共教育探讨妇女地位。",
+      "description": "现代女性主义政治哲学开山宣言，将启蒙理性、共和自由与平等教育原则彻底贯彻到性别关系之中。",
       "source": "https://www.britlit.org/pub/5v9vgtqk/release/5",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "wollstonecraft:work:catalogue-2",
-      "title": "人权辩护",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.gutenberg.org/files/62757/62757-h/62757-h.htm",
       "readingNote": null,
       "sections": []
     }

@@ -4,98 +4,62 @@
   "shortName": "圭恰迪尼",
   "latin": "Francesco Guicciardini",
   "aliases": [
-    "古伊恰尔迪尼"
+    "弗朗切斯科·圭恰迪尼"
   ],
   "born": 1483,
   "died": 1540,
   "dates": "1483–1540",
   "era": "renaissance",
+  "domain": "politics",
   "maturity": "catalog",
-  "summary": "",
-  "source": "https://www.treccani.it/enciclopedia/francesco-guicciardini_%28Enciclopedia-machiavelliana%29/",
-  "additionalSources": [
-    {
-      "label": "作者目录参考资料",
-      "url": "https://academic.oup.com/reference/62416/reference-article-abstract/555952554"
-    }
-  ],
-  "color": "#a8b8e8",
+  "summary": "意大利文艺复兴时期最冷静的史学家与政治思考者，马基雅维利的挚友与最敏锐的批评者。圭恰迪尼怀疑从古罗马照搬普适政治法则的可能，强调一切政治决断都依赖面向具体变局的敏锐审慎（discrezione）。",
+  "source": "https://plato.stanford.edu/entries/machiavelli/",
   "keywords": [
-    "政体",
-    "历史判断"
-  ],
-  "featuredWorkTitles": [
-    "论马基雅维利的《论李维》",
-    "政论与箴言"
+    "历史情境判断",
+    "审慎（Discrezione）",
+    "共和批评"
   ],
   "themes": [
     {
-      "id": "guicciardini:rome",
-      "title": "罗马历史的分类",
-      "guide": "",
+      "id": "guicciardini:theme:discrezione",
+      "title": "具体情境判断与历史不可照搬",
+      "guide": "反驳马基雅维利对罗马先例的过度依赖，指出历史细节瞬息万变，没有放之四海而皆准的抽象政治规则，唯有靠贴近现实的审慎分辨行事。",
       "workIds": [
-        "guicciardini:work:discourses"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "guicciardini:judgment",
-      "title": "箴言与判断力",
-      "guide": "",
-      "workIds": [
-        "guicciardini:work:ricordi"
-      ],
-      "color": "#90c6bd"
-    },
-    {
-      "id": "guicciardini:particular-interest",
-      "title": "私利、职位与判断冲突",
-      "guide": "",
-      "workIds": [
-        "guicciardini:work:ricordi"
+        "guicciardini:work:ricordi",
+        "guicciardini:work:considerations"
       ]
     },
     {
-      "id": "guicciardini:florentine-government",
-      "title": "佛罗伦萨的混合治理",
-      "guide": "",
+      "id": "guicciardini:theme:mixed-republic",
+      "title": "务实共和与审慎制衡",
+      "guide": "主张在佛罗伦萨建立由贵族元老院、执政官与公民大会相互制衡的稳健混合政体，防范僭主专制亦警惕民粹动荡。",
       "workIds": [
-        "guicciardini:work:florentine-dialogue"
+        "guicciardini:work:considerations"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "guicciardini:work:discourses",
-      "title": "论马基雅维利的《论李维》",
+      "id": "guicciardini:work:considerations",
+      "title": "对马基雅维利《李维史论》的思考",
       "aliases": [],
-      "year": "",
+      "year": "约1530",
       "maturity": "guided",
-      "description": "依《论李维》的卷与篇次逐项评议政制、建城和政治行动。",
-      "source": "https://guicciardini.letteraturaoperaomnia.org/guicciardini_considerazioni_intorno_ai_discorsi_del_machiavelli.html",
+      "description": "逐章评点好友马基雅维利的共和理论，展现历史经验主义对宏大政治通则的犀利校正。",
       "readingNote": null,
       "sections": []
     },
     {
       "id": "guicciardini:work:ricordi",
-      "title": "政论与箴言",
-      "aliases": [],
-      "year": "",
+      "title": "政治与民事箴言录",
+      "aliases": [
+        "回忆录",
+        "箴言录"
+      ],
+      "year": "1512–1530",
       "maturity": "guided",
-      "description": "短则反思顾问经验、时势和审慎。此处采用通行 C 稿编号。",
-      "source": "https://moodle2.units.it/pluginfile.php/441202/mod_resource/content/1/GUICCIARDINI-RICORDI.pdf",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "guicciardini:work:florentine-dialogue",
-      "title": "佛罗伦萨政制对话",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://it.wikisource.org/wiki/Dialogo_del_reggimento_di_Firenze/Libro_secondo",
+      "description": "数百条精炼冷峻的政治洞察，浓缩文艺复兴佛罗伦萨外交官对人性、利益与偶然性的深刻体察。",
       "readingNote": null,
       "sections": []
     }

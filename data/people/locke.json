@@ -3,79 +3,55 @@
   "name": "洛克",
   "shortName": "洛克",
   "latin": "John Locke",
-  "aliases": [],
+  "aliases": [
+    "约翰·洛克"
+  ],
   "born": 1632,
   "died": 1704,
   "dates": "1632–1704",
   "era": "modern",
-  "maturity": "guided",
-  "summary": "",
+  "domain": "epistemology",
+  "maturity": "catalog",
+  "summary": "英国经验主义与现代自由宪政的双重奠基人。在认识论上，洛克以“心灵白板说”彻底批判天赋观念，区分第一性与第二性质并开创记忆式人格同一性理论；在政治上，他确立生命、自由与劳动财产权，论证政府合法性源于被治者同意。",
   "source": "https://plato.stanford.edu/entries/locke/",
-  "color": "#97c5a5",
   "keywords": [
-    "观念",
-    "同意",
-    "财产"
-  ],
-  "featuredWorkTitles": [
-    "人类理解论",
-    "政府论"
+    "白板说",
+    "第一性与第二性",
+    "个体同一性",
+    "自然权利与同意"
   ],
   "themes": [
     {
-      "id": "locke:experience",
-      "title": "经验、观念与先行假设",
-      "guide": "",
+      "id": "locke:theme:tabula-rasa",
+      "title": "批判天赋观念与经验白板说",
+      "guide": "人类心灵原如白纸，一切观念皆源于“感觉”（对外物）与“反省”（对内心活动），由简单观念经组合、比较与抽象构成全部知识大厦。",
       "workIds": [
         "locke:work:essay"
-      ],
-      "color": "#9bc5a9"
+      ]
     },
     {
-      "id": "locke:matter",
-      "title": "物体性质、实体和科学认识",
-      "guide": "",
+      "id": "locke:theme:qualities-identity",
+      "title": "第一性与第二性质及人格同一性",
+      "guide": "区分物体固有的广延形状（第一性质）与在心智中引发的色声滋味（第二性质）；打破实体灵魂观，提出“人格同一性系于意识与记忆的延续”。",
       "workIds": [
         "locke:work:essay"
-      ],
-      "color": "#8bbfcc"
+      ]
     },
     {
-      "id": "locke:identity",
-      "title": "同一、意识与责任",
-      "guide": "",
+      "id": "locke:theme:property-consent",
+      "title": "自然权利、劳动财产与有限政府",
+      "guide": "不同于霍布斯的战争丛林，自然状态已有自然法与自然权利；人通过劳动把公有自然变为私有财产，设立政府仅受托保护权利，越权则人民有权反抗。",
       "workIds": [
-        "locke:work:essay"
-      ],
-      "color": "#a6b7e2"
+        "locke:work:two-treatises"
+      ]
     },
     {
-      "id": "locke:language",
-      "title": "一般词、分类与有根据的同意",
-      "guide": "",
-      "workIds": [
-        "locke:work:conduct",
-        "locke:work:essay"
-      ],
-      "color": "#bbb4d8"
-    },
-    {
-      "id": "locke:polity",
-      "title": "自然权利、财产与政治授权",
-      "guide": "",
-      "workIds": [
-        "locke:work:second-treatise"
-      ],
-      "color": "#c5b282"
-    },
-    {
-      "id": "locke:conscience",
-      "title": "信仰、良心与宽容",
-      "guide": "",
+      "id": "locke:theme:toleration",
+      "title": "政教分离与宗教宽容",
+      "guide": "指出国家权力仅管辖世俗生命与财产安全，外在强制绝不可能产生真诚的内在信仰，从而为现代良心与信仰自由奠基。",
       "workIds": [
         "locke:work:toleration"
-      ],
-      "color": "#d1a6b1"
+      ]
     }
   ],
   "themeRelations": [],
@@ -83,223 +59,34 @@
     {
       "id": "locke:work:essay",
       "title": "人类理解论",
-      "aliases": [
-        "认识论",
-        "人类理智论",
-        "人类悟性论",
-        "Essay Concerning Human Understanding"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "由反对天赋原则转入观念怎样得到，再考察词在交往中的作用、知识及意见所能达到的范围。",
-      "source": "https://socserv.socsci.mcmaster.ca/~econ/ugcm/3ll3/locke/Essay.htm",
-      "readingNote": {
-        "title": "发生来源、确切的观念和证据强弱是三项考察",
-        "summary": "洛克从可以观察的心智能力出发，分别说明观念的来源、用语言表达不同对象的方式以及人该以何种程度确信。看似只关一处的结论往往还要借用前一卷的区别。",
-        "location": "读第一卷到第二卷第 1 章，再看第三卷第 3、6 章和第四卷第 1、15 章",
-        "closeReading": "若要判断一个人是否真的认识某物，先查他是怎样获得观念、词语为双方指向什么，以及手中哪类证据支持所作判断。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "locke:work:essay:volume:1",
-          "kind": "volume",
-          "name": "第一卷 · 天赋原则",
-          "title": "《人类理解论》第一卷 · 天赋原则",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/locke1690book1.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "有没有理解之前就已具有的原则",
-            "summary": "洛克检查全体同意和人刚理解术语就会赞同等理由。读者可以分别评估人人有取得知识的能力和人人起初已有某一命题。",
-            "location": "第一卷第 2 章 §§2–5、16–18",
-            "closeReading": "用一个后来能被普遍承认的命题作例。重新检查引导人表示赞同的经验和推理，是否已足以解释学习发生的经过。",
-            "sources": []
-          }
-        },
-        {
-          "id": "locke:work:essay:volume:2",
-          "kind": "volume",
-          "name": "第二卷 · 观念",
-          "title": "《人类理解论》第二卷 · 观念",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/locke1690book2.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "经验怎样提供观念的材料",
-            "summary": "从感觉和反省建立观念的两种来源，再追踪单纯观念如何组合成复合观念。身体性质、力量、实体和人格同一等论题由此依次得到位置。",
-            "location": "第 1、8、12、21、23、27 章",
-            "closeReading": "比较眼前色彩所给的感知与观察自己怎样考虑、犹豫或选择所得到的观念。后面各章可据此查出哪种观念由什么活动得到。",
-            "sources": []
-          }
-        },
-        {
-          "id": "locke:work:essay:volume:3",
-          "kind": "volume",
-          "name": "第三卷 · 词",
-          "title": "《人类理解论》第三卷 · 词",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/locke1690book3.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "共同名称怎样影响人理解和交流",
-            "summary": "洛克从词和说话人所用的观念相联系开始，讨论一般名词、名义本质及实际本质。最后追问文字为何会妨碍准确地合作。",
-            "location": "第 2–3、6、9–11 章",
-            "closeReading": "选一种常见分类如金，写下普通人按它举出哪些可见性质，再分别问它们是否足以断定造成这些性质的内部构造。",
-            "sources": []
-          }
-        },
-        {
-          "id": "locke:work:essay:volume:4",
-          "kind": "volume",
-          "name": "第四卷 · 知识和意见",
-          "title": "《人类理解论》第四卷 · 知识和意见",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/locke1690book4.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "人怎样把结论与可得到的证据对应",
-            "summary": "本卷区分知识的几种程度和对象，对不能得到确定把握的问题，进一步说明有根据的同意、概率与信仰的边界。",
-            "location": "第 1–2、14–16、18 章",
-            "closeReading": "挑一项由证明得知的关系和一项根据实验或见证接受的事实。弄清两个判断实际可依靠什么，才有办法分配恰当的确信程度。",
-            "sources": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "locke:work:conduct",
-      "title": "论理解力的运用",
-      "aliases": [
-        "Of the Conduct of the Understanding",
-        "理解力的运用"
-      ],
-      "year": "",
+      "aliases": [],
+      "year": "1689",
       "maturity": "guided",
-      "description": "考察偏见、思考习惯和专业训练如何改变判断，说明找反对理由、学习在不同领域调节证据期望的重要性。",
-      "source": "https://earlymoderntexts.com/assets/pdfs/locke1706.pdf",
-      "readingNote": {
-        "title": "如何形成能改正自己的判断习惯",
-        "summary": "从人只想听自己已有的看法开始，作品分析这种做法如何限制知识。它把会学习当作可反复练习的能力，包括寻找之前被遗漏的立场。",
-        "location": "第 3 节；第 10–12 节",
-        "closeReading": "试为同一问题写出两种其支持者认可的理由，再比较各用到哪一类事实。改善判断需要有机会发现之前没注意的问题。",
-        "sources": []
-      },
+      "description": "四卷近代经验主义开山巨著，依次批判天赋观念、系统分类经验观念、剖析语言与抽象词，并划定人类知识与概然意见的边界。",
+      "source": "https://socserv.socsci.mcmaster.ca/~econ/ugcm/3ll3/locke/Essay.htm",
+      "readingNote": null,
       "sections": []
     },
     {
-      "id": "locke:work:second-treatise",
-      "title": "政府论（下篇）",
-      "aliases": [
-        "Second Treatise of Government",
-        "政府论",
-        "政府论第二篇"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "讨论自然状态、财产、政治共同体的成立及其授权范围，区分私人判断、公权力以及权力背离信托时的后果。",
+      "id": "locke:work:two-treatises",
+      "title": "政府论",
+      "aliases": [],
+      "year": "1689",
+      "maturity": "guided",
+      "description": "上篇驳斥君权神授论，下篇系统阐发自然状态、劳动财产权、立法权分立、同意理论与人民革命权，直接奠基现代宪政民主。",
       "source": "https://earlymoderntexts.com/assets/pdfs/locke1689a.pdf",
-      "readingNote": {
-        "title": "政治授权所要解决的困难和授权之后的限制",
-        "summary": "洛克先描述个人在自然状态中如何依法行动，以及没有共同裁判时有哪些不稳定，再说明人为何组成共同体。组成以后，立法、执行和随情形调整的权力都以保护共同体为目标。",
-        "location": "第 II、V、VIII、IX、XI、XIX 章",
-        "closeReading": "设想一项规则保护了你也限制了你。先说出它的受托任务，再问谁负责任、何时需要公正裁判及权力以什么为界。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "locke:work:second-treatise:volume:1",
-          "kind": "chapter",
-          "name": "第 1–6 章 · 自然状态与财产",
-          "title": "《政府论（下篇）》第 1–6 章 · 自然状态与财产",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/locke1689a_1.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "权利从哪些条件获得说明",
-            "summary": "开篇讨论自然状态、自然法、战争和财产，也辨认家庭权威与政治权力。财产章节使用劳动、限度与货币等理由。",
-            "location": "第 II、III、V 章",
-            "closeReading": "一个人在尚未设立法庭时仍可以有权利。由此另外追问怎样处理受损害的判定，何时才需要公共权力。",
-            "sources": []
-          }
-        },
-        {
-          "id": "locke:work:second-treatise:volume:2",
-          "kind": "chapter",
-          "name": "第 7–13 章 · 政治共同体与权限",
-          "title": "《政府论（下篇）》第 7–13 章 · 政治共同体与权限",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/locke1689a_2.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "加入共同体实际取得什么",
-            "summary": "讨论社会、明确同意、默示同意和多数决定，也说明公知的法律、共同裁判及执行如何补上原来不安定的地方。",
-            "location": "第 VII–IX、XI 章",
-            "closeReading": "分别列出立法所服务的共同利益及一项个人裁判所欠缺的条件。这样可检验授权的用途，也能读出它为何受到约束。",
-            "sources": []
-          }
-        },
-        {
-          "id": "locke:work:second-treatise:volume:3",
-          "kind": "chapter",
-          "name": "第 14–17 章 · 裁量、征服与篡夺",
-          "title": "《政府论（下篇）》第 14–17 章 · 裁量、征服与篡夺",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/locke1689a_3.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "特殊处境中的行动能否由其目标辩护",
-            "summary": "行政面临成文规则来不及处理的事情。权力若坚持为公共善而行动，还需与只凭征服、世系或占据职位主张统治的情况区分。",
-            "location": "第 XIV、XVI–XVII 章",
-            "closeReading": "设想应急处置超出了既有安排。检查它究竟保护了哪些利益、事后怎样可以判断，才有办法同篡夺或任意行动辨认。",
-            "sources": []
-          }
-        },
-        {
-          "id": "locke:work:second-treatise:volume:4",
-          "kind": "chapter",
-          "name": "第 18–19 章 · 暴政与解体",
-          "title": "《政府论（下篇）》第 18–19 章 · 暴政与解体",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/locke1689a.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "授权遭破坏时为什么会出现重新安排的要求",
-            "summary": "末段区分滥用权力与共同体本身被外部毁坏，讨论立法权失去信托时，人民能怎样判断及重建授权。",
-            "location": "第 XVIII–XIX 章 · 全篇 PDF 后段",
-            "closeReading": "问争议是一般政策不合意，还是公权力系统地改作个人利益或阻碍公认的程序。两类判断需要不同的事实支持。",
-            "sources": []
-          }
-        }
-      ]
+      "readingNote": null,
+      "sections": []
     },
     {
       "id": "locke:work:toleration",
       "title": "论宗教宽容",
-      "aliases": [
-        "宽容书简",
-        "A Letter Concerning Toleration",
-        "论宽容"
-      ],
-      "year": "",
+      "aliases": [],
+      "year": "1689",
       "maturity": "guided",
-      "description": "从民事利益与宗教信念的形成方式区别两类公共要求，同时考察结社、礼仪及洛克本人对宽容所设的历史限度。",
+      "description": "以清晰有力的世俗政治论证划清教会与国家权限，成为现代宽容理念的里程碑文献。",
       "source": "https://earlymoderntexts.com/assets/pdfs/locke1689b.pdf",
-      "readingNote": {
-        "title": "强制的能力和信念的理由怎样分别说明",
-        "summary": "政权能够改变外部待遇，外部处罚不能自行提供当事者可理解的信念理由。自愿宗教团体也不因此获得损害个体的公共强制权。",
-        "location": "开篇对两种组织的区分；末段论限度",
-        "closeReading": "先找文章为宽容提出的理由，再核对作者拒绝宽容的情形。用同一套理由检查他的哪些历史顾虑造成紧张。",
-        "sources": []
-      },
+      "readingNote": null,
       "sections": []
     }
   ]

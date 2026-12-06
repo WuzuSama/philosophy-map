@@ -1,130 +1,75 @@
 {
   "id": "james",
   "name": "威廉·詹姆斯",
-  "shortName": "詹姆斯",
+  "shortName": "威廉·詹姆斯",
   "latin": "William James",
-  "aliases": [],
+  "aliases": [
+    "詹姆斯"
+  ],
   "born": 1842,
   "died": 1910,
   "dates": "1842–1910",
   "era": "nineteenth",
+  "domain": "epistemology",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "美国实用主义最具感召力的传播者与现代心理学之父。詹姆斯提出著名的“意识流”概念，把实用主义从意义准则拓展为动态的真理观（真理是在经验中被“兑现/证实”的事件），并以“彻底经验论”捍卫多元开放宇宙与个体宗教经验价值。",
   "source": "https://plato.stanford.edu/entries/james/",
-  "color": "#d9a8bc",
   "keywords": [
-    "经验",
-    "真理"
-  ],
-  "featuredWorkTitles": [
-    "实用主义"
+    "意识流",
+    "实用主义真理观",
+    "相信的意志",
+    "彻底经验论"
   ],
   "themes": [
     {
-      "id": "james:method",
-      "title": "实践差别与争论",
-      "guide": "",
+      "id": "james:theme:pragmatic-truth",
+      "title": "实用主义真理观与多元宇宙",
+      "guide": "真理不是静态摹本，而是能够带领我们顺畅衔接经验、在实践中被不断兑现与证实的活观念；借此调和“硬心肠”经验派与“软心肠”理性派的分裂。",
       "workIds": [
         "james:work:pragmatism"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "james:truth",
-      "title": "观念怎样被验证",
-      "guide": "",
-      "workIds": [
-        "james:work:pragmatism"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "james:stream-and-self",
-      "title": "意识流、注意与自我",
-      "guide": "",
-      "workIds": [
-        "james:work:principles-psychology"
       ]
     },
     {
-      "id": "james:belief-and-risk",
-      "title": "信念、证据与不得不选择",
-      "guide": "",
+      "id": "james:theme:stream-will-to-believe",
+      "title": "意识流、彻底经验论与相信的意志",
+      "guide": "打破原子化感觉拼盘观，揭示意识如奔流不息的河水；并论证在攸关人生、迫切且理性证据未决的重大抉择中，人有正当权利依热情先作出信任选择。",
       "workIds": [
+        "james:work:principles-psychology",
         "james:work:will-to-believe"
-      ]
-    },
-    {
-      "id": "james:radical-empiricism",
-      "title": "纯粹经验与被经验到的关系",
-      "guide": "",
-      "workIds": [
-        "james:work:world-pure-experience"
-      ]
-    },
-    {
-      "id": "james:religious-experience",
-      "title": "宗教经验与生命转变",
-      "guide": "",
-      "workIds": [
-        "james:work:varieties"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "james:work:pragmatism",
-      "title": "实用主义",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "第二讲论实用方法，第六讲分析真理的验证过程。",
-      "source": "https://brocku.ca/MeadProject/James/James_1907/James_1907_02.html",
-      "readingNote": null,
-      "sections": []
-    },
-    {
       "id": "james:work:principles-psychology",
       "title": "心理学原理",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1890",
+      "maturity": "guided",
+      "description": "现代心理学与心灵哲学双料巨著，提出著名的“意识流”、习惯塑造与情绪生理反应理论。",
       "source": "https://psychclassics.yorku.ca/James/Principles/prin9.htm",
       "readingNote": null,
       "sections": []
     },
     {
       "id": "james:work:will-to-believe",
-      "title": "信仰的意志",
+      "title": "相信的意志",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.gutenberg.org/files/26659/26659-h/26659-h.htm",
+      "year": "1897",
+      "maturity": "guided",
+      "description": "回应克利福德严格证据主义，论证在鲜活、被迫且重大的信仰与道德抉择面前采取先验信念的合理性。",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "james:work:world-pure-experience",
-      "title": "纯粹经验的世界",
+      "id": "james:work:pragmatism",
+      "title": "实用主义",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://psychclassics.yorku.ca/James/experience.htm",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "james:work:varieties",
-      "title": "宗教经验之种种",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.gutenberg.org/files/621/621-h/621-h.html",
+      "year": "1907",
+      "maturity": "guided",
+      "description": "八场经典公开演讲，以明快迷人的文笔系统阐述实用主义方法、真理的兑现价值与开放多元世界观。",
+      "source": "https://brocku.ca/MeadProject/James/James_1907/James_1907_02.html",
       "readingNote": null,
       "sections": []
     }

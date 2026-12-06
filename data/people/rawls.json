@@ -1,112 +1,91 @@
 {
   "id": "rawls",
   "name": "约翰·罗尔斯",
-  "shortName": "约翰·罗尔斯",
+  "shortName": "罗尔斯",
   "latin": "John Rawls",
   "aliases": [
-    "罗尔斯",
-    "罗尔兹",
-    "罗尔斯正义论"
+    "罗尔斯"
   ],
   "born": 1921,
   "died": 2002,
   "dates": "1921–2002",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "politics",
+  "maturity": "deep",
+  "summary": "二十世纪下半叶复兴规范政治哲学的泰斗。面对功利主义忽视个体权利与冷战后多元社会的分歧，罗尔斯在《正义论》中复活社会契约传统，以“无知之幕”与“差异原则”提出“作为公平的正义”，并在《政治自由主义》中探索多元世界观下的重叠共识。",
   "source": "https://plato.stanford.edu/entries/rawls/",
-  "color": "#90c6bd",
   "featuredWorkTitles": [
-    "正义论"
+    "正义论",
+    "政治自由主义"
   ],
   "themes": [
     {
-      "id": "rawls:contract",
-      "title": "原初状态与无知之幕",
-      "guide": "",
+      "id": "rawls:theme:justice-fairness",
+      "title": "原初状态、无知之幕与正义二原则",
+      "guide": "假设理性代表在遮蔽各自出身、天赋与人生观的“无知之幕”后订立社会基本结构原则，他们将优先保障平等基本自由，并只允许有利于最不利者的社会经济不平等（差异原则）。",
       "workIds": [
-        "rawls:work:theory"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "rawls:distribution",
-      "title": "平等自由与差别原则",
-      "guide": "",
-      "workIds": [
-        "rawls:work:theory"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "rawls:basic-structure-opportunity",
-      "title": "基本结构与公平的机会",
-      "guide": "",
-      "workIds": [
-        "rawls:work:theory"
+        "rawls:work:theory-of-justice"
       ]
     },
     {
-      "id": "rawls:public-reason-and-pluralism",
-      "title": "公共理性、合理多元与合法性",
-      "guide": "",
+      "id": "rawls:theme:reflective-equilibrium",
+      "title": "反思平衡与批判功利主义",
+      "guide": "功利主义试图汇总所有人的福利总和而严肃低估了“人与人之间的区分”；道德证成并非自上而下演绎，而是在深思熟虑的道德判断与一般原则之间双向调整，达到“反思平衡”。",
       "workIds": [
-        "rawls:work:public-reason",
-        "rawls:work:overlapping-consensus"
+        "rawls:work:theory-of-justice"
       ]
     },
     {
-      "id": "rawls:civil-disobedience",
-      "title": "公民不服从、抗议与合法边界",
-      "guide": "",
+      "id": "rawls:theme:political-liberalism",
+      "title": "理性多元论、重叠共识与公共理性",
+      "guide": "现代自由社会中人们必然持有彼此不同却皆具合理性的宗教与哲学整全学说；稳定的宪政秩序无需统一人生观，只需各派从各自理由出发在政治正义观念上达成“重叠共识”。",
       "workIds": [
-        "rawls:work:theory"
-      ]
-    },
-    {
-      "id": "rawls:international-justice",
-      "title": "万民法、国际秩序与援助",
-      "guide": "",
-      "workIds": [
+        "rawls:work:political-liberalism",
         "rawls:work:law-of-peoples"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "rawls:work:theory",
+      "id": "rawls:work:theory-of-justice",
       "title": "正义论",
       "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "第一编由方法与原则进入原初状态。不同版次页码不一，以下以节号为主。",
+      "year": "1971",
+      "maturity": "deep",
+      "description": "二十世纪最重要的政治哲学著作，以社会契约论重构自由平等正义理论，直接催生了诺齐克、桑德尔、森与科恩等当代政治哲学大辩论。",
       "source": "https://laisve.lt/wp-content/uploads/2023/04/Rawls-A-Theory-of-Justice.pdf",
       "catalog": "https://plato.stanford.edu/entries/rawls/",
       "readingNote": null,
-      "sections": []
+      "sections": [
+        {
+          "id": "rawls:work:theory-of-justice:sec:original-position",
+          "kind": "chapter",
+          "name": "原初状态与无知之幕",
+          "title": "《正义论》原初状态与无知之幕",
+          "location": "第1编第1、3章 §§3–4, 24",
+          "text": "罗尔斯设计“无知之幕”排除偶然的阶级出身与自然天赋优势，把公平的程序条件转化为对基本制度原则的实质选择，确保无人能借机为自己量身定做偏私规则。",
+          "editorialPassage": true,
+          "readingNote": null
+        },
+        {
+          "id": "rawls:work:theory-of-justice:sec:two-principles",
+          "kind": "chapter",
+          "name": "平等自由与差异原则",
+          "title": "《正义论》平等自由与差异原则",
+          "location": "第1编第2章 §§11–17",
+          "text": "确立辞典式优先排序的两条正义原则：第一原则保障最广泛且与他人兼容的平等基本自由；第二原则要求职务机会公平开放，且社会经济不平等必须最大限度改善最不利群体的前景。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
     },
     {
-      "id": "rawls:work:public-reason",
-      "title": "公共理性观念再探",
+      "id": "rawls:work:political-liberalism",
+      "title": "政治自由主义",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://chicagounbound.uchicago.edu/uclrev/vol64/iss3/1/",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "rawls:work:overlapping-consensus",
-      "title": "重叠共识的观念",
-      "aliases": [
-        "重叠共识"
-      ],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://plato.stanford.edu/entries/rawls/",
+      "year": "1993",
+      "maturity": "guided",
+      "description": "回应多元社会稳定性问题，将“作为公平的正义”重塑为独立的政治正义观念，系统阐述重叠共识与公共理性理念。",
       "readingNote": null,
       "sections": []
     },
@@ -114,12 +93,13 @@
       "id": "rawls:work:law-of-peoples",
       "title": "万民法",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1999",
+      "maturity": "guided",
+      "description": "把社会契约思路延伸至国际关系领域，探讨自由人民与合宜等级制社会之间的人权底线、宽容边界与国际援助义务。",
       "catalog": "https://plato.stanford.edu/entries/rawls/",
       "readingNote": null,
       "sections": []
     }
-  ]
+  ],
+  "themeRelations": []
 }

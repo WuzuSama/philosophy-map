@@ -4,67 +4,52 @@
       {
         "title": "古典世界",
         "traditionIds": [
-          "presocratics",
-          "pythagoras",
-          "parmenides",
-          "sophists",
-          "socrates",
-          "plato",
+          "presocratics-nature",
+          "eleatic",
+          "sophists-rhetoric",
+          "socratic-platonic",
           "aristotelianism",
-          "atomism-ancient",
-          "epicurus",
+          "atomism-epicureanism",
           "stoicism",
-          "skepticism-ancient"
+          "ancient-skepticism"
         ]
       },
       {
         "title": "晚期古代与中世纪",
         "traditionIds": [
           "neoplatonism",
-          "augustine",
-          "boethius",
-          "ibn-rushd",
-          "al-ghazali",
-          "maimonides",
+          "patristic-late-latin",
+          "islamic-philosophy",
+          "medieval-jewish",
           "scholasticism"
         ]
       },
       {
         "title": "文艺复兴与近代",
         "traditionIds": [
-          "montaigne",
-          "republicanism",
-          "skepticism",
-          "francis-bacon",
+          "renaissance-humanism",
+          "republicanism-modern-politics",
+          "natural-law-contract",
           "rationalism",
           "empiricism",
-          "contractarianism",
-          "enlightenment",
-          "elisabeth-bohemia",
-          "pascal"
+          "enlightenment-history",
+          "modern-religious-skepticism"
         ]
       },
       {
         "title": "近现代思想",
         "traditionIds": [
-          "kantianism",
-          "hegel",
-          "pessimism",
-          "marx",
-          "critical-theory",
-          "psychoanalysis",
-          "structuralism",
-          "derrida",
+          "kant-german-idealism",
+          "utilitarianism-liberalism",
+          "marxism",
+          "positivism-philosophy-of-science",
           "pragmatism",
-          "analysis",
-          "phenomenology",
-          "existentialism",
-          "beauvoir",
-          "utilitarianism-history",
-          "brentano",
-          "arendt",
-          "foucault",
-          "scientific-method"
+          "analytic-philosophy",
+          "phenomenology-hermeneutics",
+          "existentialism-life",
+          "critical-theory",
+          "psychoanalysis-poststructuralism",
+          "feminist-philosophy"
         ]
       }
     ],
@@ -73,13 +58,17 @@
       "plato",
       "aristotle",
       "epicurus",
+      "cicero",
       "augustine",
+      "avicenna",
       "aquinas",
       "machiavelli",
-      "erasmus",
+      "montaigne",
       "descartes",
+      "spinoza",
       "locke",
       "hume",
+      "rousseau",
       "kant",
       "hegel",
       "marx",
@@ -89,341 +78,180 @@
       "wittgenstein",
       "heidegger",
       "sartre",
-      "beauvoir"
+      "arendt",
+      "rawls",
+      "foucault",
+      "habermas"
     ],
     "overviewTraditionIds": [
-      "presocratics",
-      "pythagoras",
-      "parmenides",
-      "sophists",
-      "socrates",
-      "plato",
+      "presocratics-nature",
+      "eleatic",
+      "socratic-platonic",
       "aristotelianism",
-      "atomism-ancient",
-      "epicurus",
+      "atomism-epicureanism",
       "stoicism",
-      "skepticism-ancient",
       "neoplatonism",
-      "augustine",
-      "ibn-rushd",
-      "al-ghazali",
-      "maimonides",
+      "patristic-late-latin",
+      "islamic-philosophy",
       "scholasticism",
-      "montaigne",
-      "republicanism",
-      "skepticism",
+      "renaissance-humanism",
+      "republicanism-modern-politics",
+      "natural-law-contract",
       "rationalism",
       "empiricism",
-      "contractarianism",
-      "enlightenment",
-      "hegel",
-      "marx",
-      "analysis",
-      "phenomenology",
-      "existentialism",
+      "enlightenment-history",
+      "kant-german-idealism",
+      "utilitarianism-liberalism",
+      "marxism",
       "pragmatism",
-      "psychoanalysis",
-      "beauvoir"
+      "analytic-philosophy",
+      "phenomenology-hermeneutics",
+      "existentialism-life",
+      "critical-theory",
+      "psychoanalysis-poststructuralism",
+      "feminist-philosophy"
     ],
     "compactTraditionIds": [
-      "plato",
+      "socratic-platonic",
       "aristotelianism",
       "scholasticism",
       "rationalism",
       "empiricism",
-      "analysis",
-      "phenomenology",
-      "existentialism"
+      "kant-german-idealism",
+      "analytic-philosophy",
+      "phenomenology-hermeneutics",
+      "psychoanalysis-poststructuralism"
     ]
   },
   "structure": {
+    "landmarkAnchors": {},
     "domains": [
       {
-        "id": "existence",
+        "id": "metaphysics",
         "number": "01",
-        "title": "存在与世界",
-        "subtitle": "ONTOLOGY · METAPHYSICS",
-        "description": "关于存在、实体、自然、因果与世界基本结构的讨论。这里是问题空间中的一个聚落，不代表人物只属于形而上学。",
+        "title": "形而上学与存在",
+        "subtitle": "METAPHYSICS · ONTOLOGY",
+        "description": "追问存在、实体、自然生成、时间、宇宙秩序与世界基本结构的核心问题域。",
         "tone": "#d9b77e",
-        "center": {
-          "x": 0.47,
-          "y": 0.49
-        },
+        "center": { "x": 0.48, "y": 0.48 },
         "traditionIds": [
-          "presocratics",
-          "pythagoras",
-          "parmenides",
-          "atomism-ancient",
-          "plato",
+          "presocratics-nature",
+          "eleatic",
+          "socratic-platonic",
           "aristotelianism",
-          "neoplatonism",
-          "rationalism",
-          "kantianism",
-          "hegel",
-          "pessimism",
-          "ibn-rushd",
-          "pascal"
+          "neoplatonism"
         ]
       },
       {
-        "id": "theology",
+        "id": "epistemology",
         "number": "02",
-        "title": "神学与信仰",
-        "subtitle": "THEOLOGY · FAITH",
-        "description": "神、创造、信仰、理性证明与宗教传统之间的哲学论辩。",
-        "tone": "#b8a0cf",
-        "center": {
-          "x": 0.19,
-          "y": 0.24
-        },
-        "traditionIds": [
-          "augustine",
-          "boethius",
-          "al-ghazali",
-          "maimonides",
-          "scholasticism"
-        ]
-      },
-      {
-        "id": "knowledge",
-        "number": "03",
-        "title": "认识与科学",
+        "title": "认识论与科学哲学",
         "subtitle": "EPISTEMOLOGY · SCIENCE",
-        "description": "经验、怀疑、先天知识、认识限度、科学方法与解释。",
-        "tone": "#83bdc5",
-        "center": {
-          "x": 0.45,
-          "y": 0.17
-        },
+        "description": "考察知识的来源与根据、怀疑论挑战、先天条件、实验探究与科学范式演进。",
+        "tone": "#80bfd1",
+        "center": { "x": 0.48, "y": 0.16 },
         "traditionIds": [
-          "sophists",
-          "skepticism-ancient",
-          "skepticism",
-          "francis-bacon",
+          "sophists-rhetoric",
+          "ancient-skepticism",
+          "rationalism",
           "empiricism",
-          "enlightenment",
-          "scientific-method",
-          "brentano"
+          "positivism-philosophy-of-science",
+          "pragmatism"
         ]
       },
       {
         "id": "language",
-        "number": "04",
-        "title": "逻辑与语言",
-        "subtitle": "LOGIC · LANGUAGE",
-        "description": "逻辑形式、意义、指称、符号系统、语言结构及其解构。",
+        "number": "03",
+        "title": "逻辑、语言与解释",
+        "subtitle": "LOGIC · LANGUAGE · HERMENEUTICS",
+        "description": "聚焦数理逻辑、意义与指称、语言游戏、符号系统、历史解释与文本解构。",
         "tone": "#9faee0",
-        "center": {
-          "x": 0.77,
-          "y": 0.19
-        },
+        "center": { "x": 0.80, "y": 0.22 },
         "traditionIds": [
-          "analysis",
-          "structuralism",
-          "derrida"
+          "analytic-philosophy"
         ]
       },
       {
         "id": "mind",
-        "number": "05",
-        "title": "心灵与意识",
-        "subtitle": "MIND · CONSCIOUSNESS",
-        "description": "意识、身体、经验、主体、无意识与人的处境。",
+        "number": "04",
+        "title": "心灵、意识与主体",
+        "subtitle": "MIND · CONSCIOUSNESS · SUBJECT",
+        "description": "探索心身问题、自我意识、意向性、身体知觉、无意识、生存处境与主体化机制。",
         "tone": "#d4a2a4",
-        "center": {
-          "x": 0.89,
-          "y": 0.44
-        },
+        "center": { "x": 0.85, "y": 0.56 },
         "traditionIds": [
-          "elisabeth-bohemia",
-          "psychoanalysis",
-          "phenomenology",
-          "existentialism"
+          "kant-german-idealism",
+          "phenomenology-hermeneutics",
+          "existentialism-life",
+          "psychoanalysis-poststructuralism"
         ]
       },
       {
         "id": "ethics",
-        "number": "06",
-        "title": "伦理与价值",
-        "subtitle": "ETHICS · VALUE",
-        "description": "德性、幸福、义务、价值、生活方式与性别平等。",
+        "number": "05",
+        "title": "伦理、价值与生活",
+        "subtitle": "ETHICS · VALUE · ART OF LIVING",
+        "description": "围绕德性、幸福、义务、功利、价值重估、哲学生活与性别平等展开实践哲思。",
         "tone": "#b6c38f",
-        "center": {
-          "x": 0.69,
-          "y": 0.84
-        },
+        "center": { "x": 0.67, "y": 0.84 },
         "traditionIds": [
-          "socrates",
-          "epicurus",
+          "atomism-epicureanism",
           "stoicism",
-          "utilitarianism-history",
-          "beauvoir"
+          "renaissance-humanism",
+          "feminist-philosophy"
         ]
       },
       {
         "id": "politics",
-        "number": "07",
-        "title": "政治与共同体",
-        "subtitle": "POLITICS · SOCIETY",
-        "description": "权力、自由、国家、正义、资本、制度与共同生活。",
+        "number": "06",
+        "title": "政治、社会与历史",
+        "subtitle": "POLITICS · SOCIETY · HISTORY",
+        "description": "探讨正义、自然法、主权契约、分权自由、资本批判、公共领域与历史理解。",
         "tone": "#d29b76",
-        "center": {
-          "x": 0.24,
-          "y": 0.78
-        },
+        "center": { "x": 0.24, "y": 0.78 },
         "traditionIds": [
-          "republicanism",
-          "contractarianism",
-          "arendt",
-          "marx",
+          "republicanism-modern-politics",
+          "natural-law-contract",
+          "enlightenment-history",
+          "utilitarianism-liberalism",
+          "marxism",
           "critical-theory"
         ]
       },
       {
-        "id": "history",
-        "number": "08",
-        "title": "历史与批判",
-        "subtitle": "HISTORY · CRITIQUE",
-        "description": "历史理解、知识形成、谱系研究与社会变迁。",
-        "tone": "#a9b9ad",
-        "center": {
-          "x": 0.1,
-          "y": 0.52
-        },
+        "id": "religion",
+        "number": "07",
+        "title": "宗教哲学与神学",
+        "subtitle": "RELIGION · THEOLOGY",
+        "description": "讨论上帝存在论证、创造与恶、信仰与理性权限、启示律法与否定神学。",
+        "tone": "#b8a0cf",
+        "center": { "x": 0.17, "y": 0.26 },
         "traditionIds": [
-          "montaigne",
-          "foucault"
-        ]
-      },
-      {
-        "id": "practice",
-        "number": "09",
-        "title": "实践与探究",
-        "subtitle": "PRACTICE · INQUIRY",
-        "description": "从行动、实验和探究过程理解概念、知识及其实际后果。",
-        "tone": "#c9b27c",
-        "center": {
-          "x": 0.86,
-          "y": 0.7
-        },
-        "traditionIds": [
-          "pragmatism"
+          "patristic-late-latin",
+          "islamic-philosophy",
+          "medieval-jewish",
+          "scholasticism",
+          "modern-religious-skepticism"
         ]
       }
-    ],
-    "landmarkAnchors": {
-      "kant": {
-        "x": 0.47,
-        "y": 0.357
-      },
-      "hume": {
-        "x": 0.471,
-        "y": 0.276
-      },
-      "aristotle": {
-        "x": 0.387,
-        "y": 0.33
-      },
-      "plato": {
-        "x": 0.431,
-        "y": 0.408
-      },
-      "hegel": {
-        "x": 0.507,
-        "y": 0.37
-      }
-    }
+    ]
   },
   "catalogue": {
     "authorOrder": [
-      "aquinas",
-      "aristotle",
-      "spinoza",
-      "locke",
-      "hume",
-      "kant",
-      "plato",
-      "augustine",
-      "descartes",
-      "hobbes",
-      "leibniz",
-      "berkeley",
-      "rousseau",
-      "avicenna",
-      "averroes",
-      "machiavelli",
-      "montaigne",
-      "schopenhauer",
-      "nietzsche",
-      "kierkegaard",
-      "marx",
-      "heraclitus",
-      "socrates",
-      "democritus",
-      "epicurus",
-      "lucretius",
-      "epictetus",
-      "plotinus",
-      "thales",
-      "anaximander",
-      "pythagoras",
-      "parmenides",
-      "zeno-elea",
-      "empedocles",
-      "anaxagoras",
-      "protagoras",
-      "zeno-citium",
-      "sextus",
-      "boethius",
-      "farabi",
-      "anselm",
-      "ghazali",
-      "abelard",
-      "maimonides",
-      "scotus",
-      "ockham",
-      "erasmus",
-      "thomas-more",
-      "guicciardini",
-      "bacon",
-      "voltaire",
-      "wollstonecraft",
-      "elisabeth",
-      "pascal",
-      "montesquieu",
-      "bentham",
-      "fichte",
-      "hegel",
-      "schelling",
-      "peirce",
-      "james",
-      "frege",
-      "mill",
-      "brentano",
-      "dewey",
-      "husserl",
-      "russell",
-      "wittgenstein",
-      "heidegger",
-      "sartre",
-      "beauvoir",
-      "arendt",
-      "rawls",
-      "foucault",
-      "popper",
-      "quine",
-      "engels",
-      "lenin",
-      "lukacs",
-      "gramsci",
-      "althusser",
-      "freud",
-      "saussure",
-      "levi-strauss",
-      "lacan",
-      "derrida",
-      "butler",
-      "marcuse"
+      "socrates", "plato", "aristotle", "thales", "anaximander", "pythagoras", "heraclitus",
+      "parmenides", "zeno-elea", "empedocles", "anaxagoras", "protagoras", "democritus",
+      "epicurus", "zeno-citium", "cicero", "lucretius", "seneca", "epictetus", "marcus-aurelius",
+      "sextus", "plotinus", "augustine", "boethius", "farabi", "avicenna", "anselm", "ghazali",
+      "abelard", "averroes", "maimonides", "aquinas", "scotus", "ockham", "erasmus", "machiavelli",
+      "thomas-more", "guicciardini", "montaigne", "bacon", "grotius", "hobbes", "descartes",
+      "elisabeth", "pascal", "locke", "spinoza", "leibniz", "vico", "berkeley", "montesquieu",
+      "voltaire", "hume", "rousseau", "kant", "bentham", "wollstonecraft", "fichte", "hegel",
+      "schelling", "schopenhauer", "comte", "tocqueville", "mill", "kierkegaard", "marx", "engels",
+      "brentano", "peirce", "james", "nietzsche", "frege", "freud", "saussure", "husserl", "dewey",
+      "lenin", "russell", "lukacs", "heidegger", "wittgenstein", "gramsci", "carnap", "marcuse",
+      "gadamer", "lacan", "popper", "adorno", "sartre", "arendt", "beauvoir", "levi-strauss",
+      "merleau-ponty", "quine", "althusser", "rawls", "kuhn", "deleuze", "foucault", "habermas",
+      "derrida", "butler"
     ]
   }
 }

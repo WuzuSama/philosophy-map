@@ -4,138 +4,93 @@
   "shortName": "约翰·斯图亚特·密尔",
   "latin": "John Stuart Mill",
   "aliases": [
-    "穆勒",
-    "约翰·斯图尔特·密尔",
-    "J. S. Mill"
+    "密尔",
+    "穆勒"
   ],
   "born": 1806,
   "died": 1873,
   "dates": "1806–1873",
   "era": "nineteenth",
+  "domain": "ethics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "19 世纪自由主义与成熟功利主义的集大成者。密尔修订边沁纯量化功利主义，区分快乐的“质”与“量”（“宁做不满足的苏格拉底，不做满足的猪”）；在《论自由》中确立划时代“伤害原则”捍卫思想与个性自由，并成为最早在议会力主妇女选举权的自由派哲学家。",
   "source": "https://plato.stanford.edu/entries/mill/",
-  "color": "#b4c594",
-  "featuredWorkTitles": [
-    "论自由",
-    "功利主义"
+  "keywords": [
+    "伤害原则",
+    "言论自由",
+    "质的功利主义",
+    "妇女屈从"
   ],
   "themes": [
     {
-      "id": "mill:liberty",
-      "title": "伤害原则与言论自由",
-      "guide": "",
+      "id": "mill:theme:harm-principle",
+      "title": "伤害原则与思想个性自由",
+      "guide": "社会干涉个人自由的唯一正当理由是防止伤害他人；压制哪怕只有一个人的异见都是对全人类的掠夺，因为真理必须在自由交锋中保持鲜活生命力。",
       "workIds": [
-        "mill:work:liberty"
+        "mill:work:on-liberty"
       ]
     },
     {
-      "id": "mill:utility",
-      "title": "快乐的性质与评价者",
-      "guide": "",
+      "id": "mill:theme:qualitative-utilitarianism",
+      "title": "质的功利主义与高尚快乐",
+      "guide": "回应“功利主义是猪的哲学”指责，引入快乐的品质高低之分，主张亲历过智识、审美与道德快乐的“有资格评判者”自会偏爱更高层次的幸福。",
       "workIds": [
-        "mill:work:utility"
-      ],
-      "color": "#c0acda"
+        "mill:work:utilitarianism"
+      ]
     },
     {
-      "id": "mill:induction-and-cause",
-      "title": "归纳、因果与比较方法",
-      "guide": "",
+      "id": "mill:theme:subjection-women",
+      "title": "性别平等与归纳方法论",
+      "guide": "在《妇女的屈从地位》中痛斥把历史习俗伪装成女性本性的压迫逻辑；在《逻辑体系》中系统总结契合法、差异法等著名的“密尔五法”。",
       "workIds": [
+        "mill:work:subjection-of-women",
         "mill:work:system-of-logic"
-      ]
-    },
-    {
-      "id": "mill:equality-and-marriage",
-      "title": "性别平等、婚姻与制度证据",
-      "guide": "",
-      "workIds": [
-        "mill:work:subjection"
-      ]
-    },
-    {
-      "id": "mill:representative-government",
-      "title": "代议制、参与与公民能力",
-      "guide": "",
-      "workIds": [
-        "mill:work:representative-government"
-      ]
-    },
-    {
-      "id": "mill:political-economy",
-      "title": "生产、财产与分配制度",
-      "guide": "",
-      "workIds": [
-        "mill:work:political-economy"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "mill:work:liberty",
-      "title": "论自由",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "第一章界定社会强制的适用范围，第二章讨论异议对有理由的信念为何重要。",
-      "source": "https://www.earlymoderntexts.com/assets/pdfs/mill1859.pdf",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "mill:work:utility",
-      "title": "功利主义",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "第二章回答把功利主义等同于低级享受的批评，并提出有经验者的偏好作为判据。",
-      "source": "https://www.earlymoderntexts.com/assets/pdfs/mill1863.pdf",
-      "readingNote": null,
-      "sections": []
-    },
-    {
       "id": "mill:work:system-of-logic",
       "title": "逻辑体系",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1843",
+      "maturity": "guided",
+      "description": "19 世纪经验主义科学方法论巅峰，系统阐述彻底经验归纳论与著名的因果探求“密尔五法”。",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/mill1843book3_1.pdf",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "mill:work:subjection",
+      "id": "mill:work:on-liberty",
+      "title": "论自由",
+      "aliases": [],
+      "year": "1859",
+      "maturity": "guided",
+      "description": "现代自由主义不朽宣言，围绕伤害原则、言论与出版自由、个性发展以及社会舆论专制展开雄辩论证。",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/mill1859.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "mill:work:utilitarianism",
+      "title": "功利主义",
+      "aliases": [],
+      "year": "1861",
+      "maturity": "guided",
+      "description": "简明而经典地系统辩护并修订功利主义，探讨快乐品质差异、内在良心约束以及功利与正义的协调。",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/mill1863.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "mill:work:subjection-of-women",
       "title": "妇女的屈从地位",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1869",
+      "maturity": "guided",
+      "description": "现代性别平等与婚姻平权的里程碑论著，指出法律上的性别从属是人类进步的重大障碍。",
       "source": "https://www.gutenberg.org/cache/epub/27083/pg27083-images.html",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "mill:work:representative-government",
-      "title": "代议制政府",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.gutenberg.org/files/5669/5669-h/5669-h.htm",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "mill:work:political-economy",
-      "title": "政治经济学原理",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.gutenberg.org/cache/epub/30107/pg30107-images.html",
       "readingNote": null,
       "sections": []
     }

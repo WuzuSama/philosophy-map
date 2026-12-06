@@ -97,6 +97,7 @@ const work = shape({
 const person = shape({
   id, name: text, shortName: text, latin: text, aliases: list(text), born: integer, died: nullable(integer),
   dates: text, era: oneOf("ancient", "medieval", "renaissance", "modern", "nineteenth", "twentieth"),
+  domain: optional(id),
   maturity, summary: string, scopeNote: optional(string), source: url, additionalSources: optional(sources),
   corpus: optional(shape({ note: optional(string), references: sources })),
   color: optional(color), keywords: optional(list(text)), featuredWorkTitles: optional(list(text)),
@@ -107,7 +108,7 @@ const person = shape({
 const edgeReference = shape({ label: text, kind: oneOf("primary", "secondary"), work: optional(text), url: optional(url) });
 const edge = shape({
   id: text, fromPerson: id, toPerson: id, fromNode: optional(nullable(text)), toNode: optional(nullable(text)),
-  type: oneOf("师承", "承接", "回应", "交往"), note: text, main: boolean, source: url, reference: edgeReference,
+  type: oneOf("师承", "承接", "回应", "交往", "对读"), note: text, main: boolean, source: url, reference: edgeReference,
   additionalReference: nullable(edgeReference), title: optional(text), label: optional(text),
 });
 const tradition = shape({
@@ -218,8 +219,11 @@ export function validateAtlas({ people, edges, traditions, layouts }) {
 
   const { history, structure, catalogue } = layouts;
   unique(history.tracks.map(track => track.title), "history track titles");
-  unique(structure.domains.map(domain => domain.id), "structure domain ids");
+  const domainIds = unique(structure.domains.map(domain => domain.id), "structure domain ids");
   unique(structure.domains.map(domain => domain.number), "structure domain numbers");
+  for (const person of people) {
+    assert(!person.domain || domainIds.has(person.domain), `${person.id}: unknown structure domain ${person.domain}`);
+  }
   for (const [name, groups] of [["history", history.tracks], ["structure", structure.domains]]) {
     assert.deepEqual(unique(groups.flatMap(group => group.traditionIds), name + " traditions"), traditionIds,
       name + " must map each tradition exactly once");

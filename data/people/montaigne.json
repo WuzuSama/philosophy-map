@@ -3,61 +3,43 @@
   "name": "蒙田",
   "shortName": "蒙田",
   "latin": "Michel de Montaigne",
-  "aliases": [],
+  "aliases": [
+    "米歇尔·德·蒙田"
+  ],
   "born": 1533,
   "died": 1592,
   "dates": "1533–1592",
   "era": "renaissance",
-  "maturity": "guided",
-  "summary": "",
+  "domain": "ethics",
+  "maturity": "deep",
+  "summary": "现代随笔体裁的缔造者与文艺复兴怀疑论大师。蒙田在宗教战争血雨腥风中退居塔楼，以“我知道什么？”（Que sais-je?）重燃皮浪怀疑论火焰，通过诚实解剖流动不居的自我与异域习俗，瓦解狂热独断并直接刺激了笛卡尔与帕斯卡。",
   "source": "https://plato.stanford.edu/entries/montaigne/",
-  "color": "#a9c5df",
   "keywords": [
-    "自我",
-    "判断",
-    "习俗"
-  ],
-  "featuredWorkTitles": [
-    "随笔集"
+    "我知道什么",
+    "随笔与自我",
+    "文化相对与宽容"
   ],
   "themes": [
     {
-      "id": "montaigne:custom-cultural-judgment",
-      "title": "习俗、教育与文化判断",
-      "guide": "",
+      "id": "montaigne:theme:pyrrhonian-doubt",
+      "title": "“我知道什么？”与理性谦卑",
+      "guide": "借《雷蒙·塞邦赞》系统复兴塞克斯都·恩披里柯的怀疑论，揭示人类感官与理性的脆弱流变，以此击碎宗教狂热与独断残忍的根基。",
       "workIds": [
         "montaigne:work:essays"
       ]
     },
     {
-      "id": "montaigne:skepticism-experience",
-      "title": "怀疑、自我与身体经验",
-      "guide": "",
-      "workIds": [
-        "montaigne:work:essays"
-      ],
-      "color": "#bfb0dc"
-    },
-    {
-      "id": "montaigne:death-and-habit",
-      "title": "死亡、习惯与日常生活",
-      "guide": "",
+      "id": "montaigne:theme:flowing-self",
+      "title": "流动的自我与经验自省",
+      "guide": "“我不描绘存在，我描绘流变。”蒙田拒绝把人固定为抽象理性主体，而把具体肉身、习惯、恐惧与日常经验纳入哲学的诚实考察。",
       "workIds": [
         "montaigne:work:essays"
       ]
     },
     {
-      "id": "montaigne:friendship-and-individuality",
-      "title": "友爱、亲密与个人不可替代性",
-      "guide": "",
-      "workIds": [
-        "montaigne:work:essays"
-      ]
-    },
-    {
-      "id": "montaigne:religious-conflict",
-      "title": "良心自由与宗教冲突",
-      "guide": "",
+      "id": "montaigne:theme:custom-tolerance",
+      "title": "习俗、他者与反中心主义",
+      "guide": "在《论食人族》中借美洲新大陆经验反观欧洲宗教内战的酷刑，指出人们常把“不符合自身习俗的东西”轻率斥为野蛮。",
       "workIds": [
         "montaigne:work:essays"
       ]
@@ -68,73 +50,43 @@
     {
       "id": "montaigne:work:essays",
       "title": "随笔集",
-      "aliases": [
-        "Essais",
-        "Essays",
-        "蒙田随笔"
-      ],
-      "year": "",
+      "aliases": [],
+      "year": "1580–1595",
       "maturity": "deep",
-      "description": "三个卷次并置古代著作、旅行见闻和个人经验，逐篇试验人如何认识自己、习惯、知识与行动。",
+      "description": "西方人文自我探索的不朽典范，融古代怀疑论、塞涅卡式修身与近代经验观察于一体。",
+      "edition": "共三卷，标注 A/B/C 三次修订层次",
       "source": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm",
-      "readingNote": {
-        "title": "随笔集",
-        "summary": "三个卷次并置古代著作、旅行见闻和个人经验，逐篇试验人如何认识自己、习惯、知识与行动。",
-        "location": "第一卷第23、26、31章，第二卷第12章，第三卷第2、13章",
-        "closeReading": "抓住作者自己的议论究竟如何在互相抵触的生活细节中改变。部分法译本对食人者篇另编号，可用篇名核对。",
-        "sources": []
-      },
+      "readingNote": null,
       "sections": [
         {
-          "id": "montaigne:work:essays:volume:1",
-          "kind": "volume",
-          "name": "第一卷 · 习俗与判断",
-          "title": "《随笔集》第一卷 · 习俗与判断",
-          "location": "",
-          "text": "",
-          "reference": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm",
+          "id": "montaigne:work:essays:sec:cannibals",
+          "kind": "chapter",
+          "name": "卷一·论食人族",
+          "title": "《随笔集》卷一·论食人族",
+          "location": "卷一第31章",
+          "text": "借新大陆见证人叙事颠覆欧洲文明优越感，揭示“自然”常被习俗遮蔽，真正令人战栗的野蛮恰在欧洲自身的宗教迫害之中。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "第一卷 · 习俗与判断",
-            "summary": "习俗、学习与文化差异可用来检验判断的起点。",
-            "location": "第23、26、31章等",
-            "closeReading": "把关于习惯养成的段落同食人者篇对读，再查看教育篇要求学童自己使用判断的理由。",
-            "sources": []
-          }
+          "readingNote": null
         },
         {
-          "id": "montaigne:work:essays:volume:2",
-          "kind": "volume",
-          "name": "第二卷 · 人的自负与怀疑",
-          "title": "《随笔集》第二卷 · 人的自负与怀疑",
-          "location": "",
-          "text": "",
-          "reference": "https://fr.wikisource.org/wiki/Essais/Livre_II/Chapitre_12",
+          "id": "montaigne:work:essays:sec:sebond",
+          "kind": "chapter",
+          "name": "卷二·雷蒙·塞邦赞",
+          "title": "《随笔集》卷二·雷蒙·塞邦赞",
+          "location": "卷二第12章",
+          "text": "全书最宏大的一篇哲学长论，全面重述古代皮浪怀疑论以谦抑人类理性的傲慢，成为笛卡尔方法怀疑的直接思想挑战。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "第二卷 · 人的自负与怀疑",
-            "summary": "借学术争论与人的感官限度考察知识的范围。",
-            "location": "第12章等",
-            "closeReading": "读动物比较后检视关于感觉差异、观察尺度和准则的各段，追踪怀疑分别挑战了哪些论证。",
-            "sources": []
-          }
+          "readingNote": null
         },
         {
-          "id": "montaigne:work:essays:volume:3",
-          "kind": "volume",
-          "name": "第三卷 · 变化与生活经验",
-          "title": "《随笔集》第三卷 · 变化与生活经验",
-          "location": "",
-          "text": "",
-          "reference": "https://www.gutenberg.org/files/3600/3600-h/3600-h.htm",
+          "id": "montaigne:work:essays:sec:experience",
+          "kind": "chapter",
+          "name": "卷三·论经验",
+          "title": "《随笔集》卷三·论经验",
+          "location": "卷三第13章",
+          "text": "全书收官之作，从法律注释的无穷增殖转向拥抱具体肉身、日常起居与有限人生的温和智慧。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "第三卷 · 变化与生活经验",
-            "summary": "用自己如何改变、看待身体和处理习惯检验思考的作用。",
-            "location": "第2、13章等",
-            "closeReading": "先从《论悔恨》区分写下某一刻的自己和给出固定的人性模型，再读《论经验》中饮食及疾病的判断。",
-            "sources": []
-          }
+          "readingNote": null
         }
       ]
     }

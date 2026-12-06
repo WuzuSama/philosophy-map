@@ -2,115 +2,61 @@
   "id": "schelling",
   "name": "谢林",
   "shortName": "谢林",
-  "latin": "Friedrich Wilhelm Joseph von Schelling",
-  "aliases": [],
+  "latin": "Friedrich Wilhelm Joseph Schelling",
+  "aliases": [
+    "弗里德里希·谢林"
+  ],
   "born": 1775,
   "died": 1854,
   "dates": "1775–1854",
   "era": "nineteenth",
+  "domain": "metaphysics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "德国观念论中最富浪漫诗性与转折深度的思想家。青年谢林把自然恢复为活生生的“可见的精神”，将艺术确立为哲学的最高工具；中晚期则深刻反思人类自由行善亦能作恶的深渊，转而批判黑格尔纯逻辑“否定哲学”无法把握实存本身，直接启发克尔凯郭尔与存在主义。",
   "source": "https://plato.stanford.edu/entries/schelling/",
-  "color": "#c0acda",
   "keywords": [
-    "自然",
-    "自由",
-    "主体与客体"
-  ],
-  "featuredWorkTitles": [
-    "先验唯心论体系",
-    "论人类自由的本质",
-    "哲学书简"
+    "自然哲学",
+    "主客同一",
+    "艺术直观",
+    "人类自由与恶"
   ],
   "themes": [
     {
-      "id": "schelling:art-topic",
-      "title": "自觉与不自觉的活动",
-      "guide": "",
+      "id": "schelling:theme:nature-identity",
+      "title": "活的自然哲学与艺术直观",
+      "guide": "反驳费希特把自然降格为自我的消极障碍，宣称“自然是可见的精神，精神是不可见的自然”，唯有艺术天才的无意识与有意识统一能直觉绝对同一性。",
       "workIds": [
-        "schelling:work:system",
-        "schelling:work:catalogue-3"
-      ],
-      "color": "#d9a8bc"
-    },
-    {
-      "id": "schelling:freedom",
-      "title": "自由、根据与恶",
-      "guide": "",
-      "workIds": [
-        "schelling:work:freedom"
-      ],
-      "color": "#b4c594"
-    },
-    {
-      "id": "schelling:natural-productivity",
-      "title": "自然的生产活动与组织",
-      "guide": "",
-      "workIds": [
-        "schelling:work:nature-ideas"
+        "schelling:work:transcendental-idealism"
       ]
     },
     {
-      "id": "schelling:positive-philosophy",
-      "title": "可能性、实存与实证哲学",
-      "guide": "",
+      "id": "schelling:theme:freedom-positive",
+      "title": "人类自由的深渊与肯定哲学转向",
+      "guide": "把自由界定为“行善与作恶的双重能力”；晚年猛烈批评黑格尔只推演“物是什么”（本质），却无法从逻辑推导出“世界究竟为何存在”（实存）。",
       "workIds": [
-        "schelling:work:revelation-philosophy"
+        "schelling:work:human-freedom"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "schelling:work:system",
-      "title": "先验唯心论体系",
+      "id": "schelling:work:transcendental-idealism",
+      "title": "先验观念论体系",
       "aliases": [],
-      "year": "",
+      "year": "1800",
       "maturity": "guided",
-      "description": "全书从自我意识的原则展开，第六大部分以艺术讨论哲学的凭证。",
-      "catalog": "https://plato.stanford.edu/entries/schelling/",
+      "description": "25 岁写就的德国浪漫主义哲学高峰，系统推演自我意识历程并在终章将艺术美学置于哲学之巅。",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "schelling:work:catalogue-3",
-      "title": "哲学书简",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "schelling:work:freedom",
+      "id": "schelling:work:human-freedom",
       "title": "论人类自由的本质",
       "aliases": [],
-      "year": "",
+      "year": "1809",
       "maturity": "guided",
-      "description": "1809 年论文区分根据与存在，随后考察个体意志怎样改变它与普遍意志的次序。",
-      "catalog": "https://plato.stanford.edu/entries/schelling/",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "schelling:work:nature-ideas",
-      "title": "自然哲学理念",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://plato.stanford.edu/entries/schelling/",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "schelling:work:revelation-philosophy",
-      "title": "启示哲学",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "description": "哲学史上剖析恶与自由最深邃的文本之一，开启对纯粹理性体系的深刻内在反叛。",
       "catalog": "https://plato.stanford.edu/entries/schelling/",
       "readingNote": null,
       "sections": []

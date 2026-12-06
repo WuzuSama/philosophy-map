@@ -2,56 +2,38 @@
   "id": "ghazali",
   "name": "安萨里",
   "shortName": "安萨里",
-  "latin": "Abū Ḥāmid al-Ghazālī",
+  "latin": "Al-Ghazali",
   "aliases": [
-    "加扎利",
-    "加札里",
-    "al-Ghazali"
+    "加扎利"
   ],
   "born": 1058,
   "died": 1111,
-  "dates": "约1058–1111",
+  "dates": "1058–1111",
   "era": "medieval",
+  "domain": "religion",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "伊斯兰凯拉姆神学与苏菲神秘主义的巅峰思想家。他在《哲学家的矛盾》中运用极其严密的哲学逻辑反击伊本·西那等人，并率先提出“火与棉花接触未必包含逻辑必然因果关系”的著名论证，提前数百年呼应休谟因果怀疑。",
   "source": "https://plato.stanford.edu/entries/al-ghazali/",
-  "color": "#b4c594",
-  "featuredWorkTitles": [
+  "keywords": [
+    "因果必然性批判",
     "哲学家的矛盾",
-    "迷途指津"
+    "苏菲直觉"
   ],
   "themes": [
     {
-      "id": "ghazali:causal",
-      "title": "火与棉花",
-      "guide": "",
-      "workIds": [
-        "ghazali:work:incoherence"
-      ],
-      "color": "#90c6bd"
-    },
-    {
-      "id": "ghazali:certainty",
-      "title": "从怀疑寻找确信",
-      "guide": "",
-      "workIds": [
-        "ghazali:work:deliverance"
-      ],
-      "color": "#a8b8e8"
-    },
-    {
-      "id": "ghazali:created-world",
-      "title": "世界开端与神的意愿",
-      "guide": "",
+      "id": "ghazali:theme:causality-critique",
+      "title": "自然因果必然性批判",
+      "guide": "我们观察到的只是“火接触棉花”与“棉花燃烧”相继发生，而非火自身必然引起燃烧；真正起决定作用的是上帝的持续创生意志（偶因论）。",
       "workIds": [
         "ghazali:work:incoherence"
       ]
     },
     {
-      "id": "ghazali:sufi-practice",
-      "title": "亲身体验与品格修炼",
-      "guide": "",
+      "id": "ghazali:theme:limits-of-philosophy",
+      "title": "哲学理性的界限与精神确证",
+      "guide": "批判哲学家在世界永恒、神知个别事物等问题上的独断越界，并在精神危机后转向苏菲直接体验寻求不可动摇的真理确信。",
       "workIds": [
+        "ghazali:work:incoherence",
         "ghazali:work:deliverance"
       ]
     }
@@ -62,21 +44,20 @@
       "id": "ghazali:work:incoherence",
       "title": "哲学家的矛盾",
       "aliases": [],
-      "year": "",
+      "year": "1095",
       "maturity": "guided",
-      "description": "第十七讨论围绕通常被称为因果的联系，包含多轮答辩和备选论证。",
+      "description": "逐项拆解伊斯兰新柏拉图—亚里士多德派二十项核心论题，第十七问的因果批判堪称中世纪认识论杰作，引发阿威罗伊专著反驳。",
       "catalog": "https://plato.stanford.edu/entries/al-ghazali/",
       "readingNote": null,
       "sections": []
     },
     {
       "id": "ghazali:work:deliverance",
-      "title": "迷途指津",
+      "title": "迷误的拯救",
       "aliases": [],
-      "year": "",
+      "year": "约1108",
       "maturity": "guided",
-      "description": "自述求知经历及对不同学派的考察，开篇讨论感官与理性判断何以可信。",
-      "source": "https://www.ghazali.org/books/md/gz101.htm",
+      "description": "精神自传名作，记载安萨里经历彻底感官与理性怀疑危机后，在神学、哲学与苏菲修持之间寻求确信的心路历程。",
       "readingNote": null,
       "sections": []
     }

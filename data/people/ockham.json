@@ -4,88 +4,61 @@
   "shortName": "奥卡姆的威廉",
   "latin": "William of Ockham",
   "aliases": [
-    "奥康",
-    "奥卡姆",
-    "威廉·奥卡姆"
+    "奥卡姆"
   ],
   "born": 1287,
   "died": 1347,
   "dates": "约1287–1347",
   "era": "medieval",
+  "domain": "religion",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "晚期中世纪经院哲学的颠覆者与近代经验认识论先声。奥卡姆以彻底唯名论和简约原则（“如无必要，勿增实体”）扫清共相实体预设，强调对个别事物的直接“直观认识”，并在政治上捍卫世俗皇权独立于教宗干涉。",
   "source": "https://plato.stanford.edu/entries/ockham/",
-  "color": "#90c6bd",
-  "featuredWorkTitles": [
-    "逻辑大全"
+  "keywords": [
+    "唯名论",
+    "奥卡姆剃刀",
+    "直观认识",
+    "政教分界"
   ],
   "themes": [
     {
-      "id": "ockham:universals",
-      "title": "普遍词与个体",
-      "guide": "",
+      "id": "ockham:theme:nominalism-razor",
+      "title": "彻底唯名论与简约原则",
+      "guide": "世间实际存在的唯有具体个别事物，共相只是心智或语言中用以指称相似个体的符号；以此大幅削减中世纪繁复的中间实体设定。",
       "workIds": [
-        "ockham:work:logic"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "ockham:supposition-topic",
-      "title": "词项在句中指代什么",
-      "guide": "",
-      "workIds": [
-        "ockham:work:logic"
+        "ockham:work:summa-logicae"
       ]
     },
     {
-      "id": "ockham:intuitive-cognition",
-      "title": "直观认识与偶然事实",
-      "guide": "",
+      "id": "ockham:theme:intuitive-cognition",
+      "title": "直观认识与神圣绝对大能",
+      "guide": "将知识的根基建立在对当下个别实存的直接“直观认识”上，同时追问上帝凭绝对大能是否能在无对象时引发类似印象，悄然预告笛卡尔怀疑论。",
       "workIds": [
-        "ockham:work:sentences"
-      ]
-    },
-    {
-      "id": "ockham:jurisdiction-and-liberty",
-      "title": "教宗权力、管辖与自由",
-      "guide": "",
-      "workIds": [
-        "ockham:work:tyrannical-government"
+        "ockham:work:summa-logicae",
+        "ockham:work:quodlibeta"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "ockham:work:logic",
+      "id": "ockham:work:summa-logicae",
       "title": "逻辑大全",
       "aliases": [],
-      "year": "",
+      "year": "约1323",
       "maturity": "guided",
-      "description": "第一部分讨论词项、普遍者与指代理论，以下按章号定位。",
+      "description": "系统建立中世纪词项指代理论与唯名论语义学，彻底改写逻辑学与形而上学的边界。",
       "source": "https://scholarworks.iu.edu/dspace/bitstream/handle/2022/18966/OCKHAM.pdf?isAllowed=y&sequence=1",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "ockham:work:sentences",
-      "title": "〈命题集〉评注",
+      "id": "ockham:work:quodlibeta",
+      "title": "自由辩论集",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://plato.stanford.edu/entries/ockham/",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "ockham:work:tyrannical-government",
-      "title": "论暴政简论",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://new.nlnrac.org/classical/late-medieval-transformations/documents/discourse.html",
+      "year": "约1322–1325",
+      "maturity": "guided",
+      "description": "涵盖直观与抽象认识区分、自然因果偶然性及意志自由等关键论题的晚期经院名著。",
       "readingNote": null,
       "sections": []
     }

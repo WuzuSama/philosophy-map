@@ -1,99 +1,83 @@
 {
   "id": "popper",
   "name": "卡尔·波普尔",
-  "shortName": "卡尔·波普尔",
+  "shortName": "波普尔",
   "latin": "Karl Popper",
   "aliases": [
     "波普",
-    "波柏"
+    "巴柏"
   ],
   "born": 1902,
   "died": 1994,
   "dates": "1902–1994",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "epistemology",
+  "maturity": "deep",
+  "summary": "二十世纪影响最广的科学哲学家与自由主义政治思想家之一。波普尔用“可证伪性”取代逻辑实证主义的“可证实性”来划定科学与伪科学的界限，并把批判理性主义的试错精神延伸为捍卫“开放社会”、批判历史决定论的政治哲学。",
   "source": "https://plato.stanford.edu/entries/popper/",
-  "color": "#b4c594",
   "featuredWorkTitles": [
-    "猜想与反驳",
-    "科学发现的逻辑"
+    "科学发现的逻辑",
+    "开放社会及其敌人"
   ],
   "themes": [
     {
-      "id": "popper:boundary",
-      "title": "科学理论的经验风险",
-      "guide": "",
+      "id": "popper:theme:falsificationism",
+      "title": "归纳难题与可证伪性划界",
+      "guide": "再多只白天鹅也无法逻辑证实“所有天鹅都是白的”，但一只黑天鹅即可证伪它；真正科学理论的标志不是寻找佐证，而是敢于做出冒着被经验反驳风险的精准预言。",
       "workIds": [
-        "popper:work:conjectures"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "popper:testing",
-      "title": "反例与检验决定",
-      "guide": "",
-      "workIds": [
-        "popper:work:logic"
-      ],
-      "color": "#90c6bd"
-    },
-    {
-      "id": "popper:open-society",
-      "title": "开放社会与权力的可纠错性",
-      "guide": "",
-      "workIds": [
-        "popper:work:open-society"
+        "popper:work:logic-scientific-discovery",
+        "popper:work:conjectures-refutations"
       ]
     },
     {
-      "id": "popper:historical-prediction",
-      "title": "历史规律、预测与知识增长",
-      "guide": "",
+      "id": "popper:theme:critical-rationalism",
+      "title": "猜想与反驳、进化认识论",
+      "guide": "知识增长遵循从问题出发、提出大胆猜想并接受严酷批判检验的试错模式；真理是科学不断逼近的调节性理想，但任何理论永远只是暂时的猜想。",
       "workIds": [
+        "popper:work:conjectures-refutations",
+        "popper:work:objective-knowledge"
+      ]
+    },
+    {
+      "id": "popper:theme:open-society",
+      "title": "批判历史决定论与开放社会",
+      "guide": "由于未来知识增长不可预知，不存在必然的历史铁律；乌托邦整体工程容易滑向极权，理性政治应采取允许纠错与和平更替统治者的“零星社会工程”。",
+      "workIds": [
+        "popper:work:open-society",
         "popper:work:poverty-historicism"
-      ]
-    },
-    {
-      "id": "popper:objective-knowledge",
-      "title": "客观知识、问题与三个世界",
-      "guide": "",
-      "workIds": [
-        "popper:work:three-worlds"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "popper:work:conjectures",
-      "title": "猜想与反驳",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "第一章回顾划界难题及与爱因斯坦预测相联系的例子。",
-      "source": "https://www.inf.fu-berlin.de/lehre/WS05/19616-K/materials/PopperScience.pdf",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "popper:work:logic",
+      "id": "popper:work:logic-scientific-discovery",
       "title": "科学发现的逻辑",
       "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "第一编讨论划界和方法决定，§§19–22 区分理论的可证伪性与实践中的证伪。",
+      "year": "1934/1959",
+      "maturity": "deep",
+      "description": "批判维也纳学派的归纳证实原则，系统建立演绎检验法与可证伪性（falsifiability）科学划界标准。",
       "catalog": "https://plato.stanford.edu/entries/popper/",
       "readingNote": null,
-      "sections": []
+      "sections": [
+        {
+          "id": "popper:work:logic-scientific-discovery:sec:demarcation",
+          "kind": "chapter",
+          "name": "归纳问题与可证伪性划界",
+          "title": "《科学发现的逻辑》归纳问题与可证伪性划界",
+          "location": "第1章 §§1–6",
+          "text": "波普尔指出经验科学陈述与逻辑重言式或形而上学之根本区别，在于经验体系必须有可能被经验证据所反驳；不可反驳并非理论的优点，而是其脱离科学检验的缺陷。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
     },
     {
       "id": "popper:work:open-society",
       "title": "开放社会及其敌人",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1945",
+      "maturity": "guided",
+      "description": "从批判理性主义立场尖锐剖析柏拉图、黑格尔与马克思思想中的整体主义与历史主义倾向，系统论证开放民主社会的制度防错价值。",
       "catalog": "https://plato.stanford.edu/entries/popper/",
       "readingNote": null,
       "sections": []
@@ -102,23 +86,34 @@
       "id": "popper:work:poverty-historicism",
       "title": "历史决定论的贫困",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1957",
+      "maturity": "guided",
+      "description": "从逻辑上反驳预测人类历史必然规律的“历史决定论”，提出以渐进试错的零星社会工程取代整体乌托邦改造。",
       "catalog": "https://plato.stanford.edu/entries/popper/",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "popper:work:three-worlds",
-      "title": "三个世界",
+      "id": "popper:work:conjectures-refutations",
+      "title": "猜想与反驳",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://tannerlectures.org/documents/three-worlds/",
+      "year": "1963",
+      "maturity": "guided",
+      "description": "收录波普尔关于科学划界、批判传统与知识增长的代表性演讲与论文，清晰展示试错法如何贯通科学与哲学史。",
+      "source": "https://www.inf.fu-berlin.de/lehre/WS05/19616-K/materials/PopperScience.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "popper:work:objective-knowledge",
+      "title": "客观知识",
+      "aliases": [],
+      "year": "1972",
+      "maturity": "guided",
+      "description": "提出“三个世界”理论（物理世界、主观心理世界与包含理论、问题和艺术品的客观知识世界 3），发展进化认识论。",
       "readingNote": null,
       "sections": []
     }
-  ]
+  ],
+  "themeRelations": []
 }

@@ -4,50 +4,35 @@
   "shortName": "邓斯·司各脱",
   "latin": "John Duns Scotus",
   "aliases": [
-    "邓斯·斯各脱",
-    "司各特"
+    "精微博士",
+    "司各脱"
   ],
   "born": 1266,
   "died": 1308,
-  "dates": "约1265/66–1308",
+  "dates": "约1266–1308",
   "era": "medieval",
+  "domain": "religion",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "以论证极度精密著称的“精微博士”。司各脱打破阿奎那的“存在类比说”，提出“存在单义性”为独立形而上学奠基，以“此性”（haecceitas）解释个体的不可还原独特性，并大力捍卫意志高于理智的自由决定能力。",
   "source": "https://plato.stanford.edu/entries/duns-scotus/",
-  "color": "#e6bd86",
-  "featuredWorkTitles": [
-    "《命题集》评注（Ordinatio）"
+  "keywords": [
+    "存在单义性",
+    "此性（个体化）",
+    "意志优先"
   ],
   "themes": [
     {
-      "id": "scotus:being",
-      "title": "存在概念的单义性",
-      "guide": "",
+      "id": "scotus:theme:univocity-being",
+      "title": "存在单义性与第一哲学",
+      "guide": "主张“存在”一词用于上帝和受造物时共享同一核心概念（单义性），否则一切以受造物经验为起点的自然神学推理都将陷入语词歧义。",
       "workIds": [
         "scotus:work:ordinatio"
       ]
     },
     {
-      "id": "scotus:individual",
-      "title": "个体与共同本性",
-      "guide": "",
-      "workIds": [
-        "scotus:work:ordinatio"
-      ],
-      "color": "#90c6bd"
-    },
-    {
-      "id": "scotus:will-and-contingency",
-      "title": "意志、当下的可能性与自由",
-      "guide": "",
-      "workIds": [
-        "scotus:work:lectura"
-      ]
-    },
-    {
-      "id": "scotus:revelation-and-end",
-      "title": "自然知识与启示中的最终目的",
-      "guide": "",
+      "id": "scotus:theme:haecceitas-will",
+      "title": "此性个体化与意志自由优先",
+      "guide": "反驳“质料决定个体化”，提出每个个体皆拥有独一无二的肯定性形式原则——“此性”；同时强调意志不是被理智善恶判断机械驱动的奴仆，而具备自我决定自由。",
       "workIds": [
         "scotus:work:ordinatio"
       ]
@@ -57,23 +42,11 @@
   "works": [
     {
       "id": "scotus:work:ordinatio",
-      "title": "《命题集》评注（Ordinatio）",
+      "title": "牛津评注（Ordinatio）",
       "aliases": [],
-      "year": "",
+      "year": "约1300–1308",
       "maturity": "guided",
-      "description": "按卷、区别题和问题定位。神知识与个体化分别出现在第一卷和第二卷。",
-      "catalog": "https://plato.stanford.edu/entries/duns-scotus/",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "scotus:work:lectura",
-      "title": "〈命题集〉讲稿（Lectura）",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://plato.stanford.edu/entries/duns-scotus/",
+      "description": "司各脱对彼得·隆巴德《语录》的鸿篇评注，集中展现存在单义性、无限存在证明、此性个体化与意志优先论。",
       "readingNote": null,
       "sections": []
     }

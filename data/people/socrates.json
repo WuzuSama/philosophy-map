@@ -3,117 +3,58 @@
   "name": "苏格拉底",
   "shortName": "苏格拉底",
   "latin": "Socrates",
-  "aliases": [],
+  "aliases": [
+    "雅典的苏格拉底"
+  ],
   "born": -470,
   "died": -399,
   "dates": "约前470–前399",
   "era": "ancient",
+  "domain": "ethics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "西方伦理哲学的精神原点。苏格拉底将哲学目光从天体自然拉回人间城邦与灵魂关怀，以不懈的诘问法揭露伪知，宣称“未经省察的人生不值得过”，并以坦然赴死为哲学生活立下永恒典范。",
   "source": "https://plato.stanford.edu/entries/socrates/",
-  "color": "#d9a8bc",
   "keywords": [
-    "德性",
-    "诘问"
+    "诘问法",
+    "德性即知识",
+    "自知无知"
   ],
-  "featuredWorkTitles": [],
   "themes": [
     {
-      "id": "socrates:exam",
-      "title": "受审与自我审查",
-      "guide": "",
+      "id": "socrates:theme:elenchus",
+      "title": "诘问法与自知无知",
+      "guide": "通过追问“虔诚/勇敢/正义究竟是什么”并揭示对话者信念内部的自相矛盾，瓦解未经检验的意见，把承认无知确立为真探究的起点。",
       "workIds": [
-        "socrates:work:apology"
-      ],
-      "color": "#a8b8e8"
-    },
-    {
-      "id": "socrates:definition",
-      "title": "追问德性的定义",
-      "guide": "",
-      "workIds": [
-        "socrates:work:euthyphro"
+        "socrates:work:socratic-dialogues"
       ]
     },
     {
-      "id": "socrates:civic-obligation",
-      "title": "法律、良知与城邦义务",
-      "guide": "",
+      "id": "socrates:theme:virtue-knowledge",
+      "title": "德性即知识与灵魂关怀",
+      "guide": "提出“无人明知为恶而故意作恶”，认为真正的善在于灵魂的完善而非财富名声，德性归根结底是对何为真正之善的明晰认识。",
       "workIds": [
-        "socrates:work:crito-witness"
+        "socrates:work:socratic-dialogues"
       ]
     },
     {
-      "id": "socrates:harm-and-virtue",
-      "title": "行恶、受害与照顾灵魂",
-      "guide": "",
+      "id": "socrates:theme:civic-duty",
+      "title": "法律义务与哲学家的良心",
+      "guide": "面对雅典法庭的不公判决，既拒绝放弃哲学诘问使命，又在《克里同篇》中拒绝越狱，展现出个人道德自律与城邦法治的深沉张力。",
       "workIds": [
-        "socrates:work:gorgias-witness"
-      ]
-    },
-    {
-      "id": "socrates:learning-through-elenchus",
-      "title": "诘问、困惑与继续学习",
-      "guide": "",
-      "workIds": [
-        "socrates:work:meno-witness"
+        "socrates:work:socratic-dialogues"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "socrates:work:apology",
-      "title": "申辩篇（柏拉图记述）",
+      "id": "socrates:work:socratic-dialogues",
+      "title": "苏格拉底早期见证（柏拉图与色诺芬记述）",
       "aliases": [],
-      "year": "",
+      "year": "前399–前380",
       "maturity": "guided",
-      "description": "柏拉图写下的法庭辩辞形象。读者可追问辩护中的论证，区分文本见证与逐字庭审记录。",
-      "source": "https://classics.mit.edu/Plato/apology.html",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "socrates:work:euthyphro",
-      "title": "游叙弗伦篇（柏拉图作）",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "苏格拉底与游叙弗伦讨论虔敬。对话提供论证的文本见证，结局仍留有问题。",
-      "source": "https://classics.mit.edu/Plato/euthyfro.html",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "socrates:work:crito-witness",
-      "title": "克里同篇（柏拉图作）",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://classics.mit.edu/Plato/crito.html",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "socrates:work:gorgias-witness",
-      "title": "高尔吉亚篇（柏拉图作）",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://classics.mit.edu/Plato/gorgias.html",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "socrates:work:meno-witness",
-      "title": "美诺篇（柏拉图作）",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://classics.mit.edu/Plato/meno.html",
+      "description": "涵盖《申辩》《克里同》《欧绪弗洛》等核心记述，呈现苏格拉底的辩证诘问、伦理理智主义与从容赴死的哲学实践。",
+      "attribution": "苏格拉底本人述而不作，主要经柏拉图早期对话、色诺芬《回忆苏格拉底》与亚里士多德传述重建",
       "readingNote": null,
       "sections": []
     }

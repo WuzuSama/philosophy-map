@@ -1,102 +1,104 @@
 {
   "id": "beauvoir",
-  "name": "波伏瓦",
-  "shortName": "波伏瓦",
+  "name": "西蒙娜·德·波伏娃",
+  "shortName": "波伏娃",
   "latin": "Simone de Beauvoir",
-  "aliases": [],
+  "aliases": [
+    "西蒙·波娃",
+    "波伏瓦"
+  ],
   "born": 1908,
   "died": 1986,
   "dates": "1908–1986",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "ethics",
+  "maturity": "deep",
+  "summary": "存在主义伦理学家与现代女性主义哲学的奠基人。波伏娃率先将存在主义的自由分析落地为具体社会处境中的伦理哲学，并在《第二性》中以“女人不是天生的，而是变成的”名言，系统揭露女性如何被历史与文化建构为男性的“绝对他者”。",
   "source": "https://plato.stanford.edu/entries/beauvoir/",
-  "color": "#a8b8e8",
-  "keywords": [
-    "他者",
-    "自由",
-    "处境"
-  ],
   "featuredWorkTitles": [
-    "第二性"
+    "第二性",
+    "模棱两可的伦理学"
   ],
   "themes": [
     {
-      "id": "beauvoir:other-topic",
-      "title": "谁有资格代表普遍的人",
-      "guide": "",
+      "id": "beauvoir:theme:ambiguity-ethics",
+      "title": "模棱两可的存在主义伦理",
+      "guide": "人同时是自由筹划的主体与受制于肉身和他人的客体；真正的伦理在于承认这种“模棱两可”的处境，并认识到“想要自己自由，也必须想要他人自由”。",
       "workIds": [
-        "beauvoir:work:second"
+        "beauvoir:work:ethics-of-ambiguity"
       ]
     },
     {
-      "id": "beauvoir:ethics",
-      "title": "自由与他人的自由",
-      "guide": "",
+      "id": "beauvoir:theme:second-sex",
+      "title": "女性作为他者与性别的社会建构",
+      "guide": "生物学差异本身并不决定女性的从属地位；正是家庭、教育、神话与经济依附的制度安排，把男性确立为普遍主体，将女性固化为停留在内在性中的“第二性”。",
       "workIds": [
-        "beauvoir:work:ambiguity"
-      ],
-      "color": "#d9a8bc"
-    },
-    {
-      "id": "beauvoir:body-and-becoming",
-      "title": "身体、处境与性别的形成",
-      "guide": "",
-      "workIds": [
-        "beauvoir:work:second"
+        "beauvoir:work:second-sex"
       ]
     },
     {
-      "id": "beauvoir:work-and-immanence",
-      "title": "职业、经济依赖与超越",
-      "guide": "",
+      "id": "beauvoir:theme:situated-freedom",
+      "title": "具身处境、解放条件与衰老经验",
+      "guide": "与萨特早期偏向抽象的绝对自由不同，波伏娃强调物质压迫与文化处境会切实压缩主体的行动空间，女性解放与尊严老去都依赖具体的经济独立与制度变革。",
       "workIds": [
-        "beauvoir:work:second"
-      ]
-    },
-    {
-      "id": "beauvoir:age-and-exclusion",
-      "title": "老年、社会依赖与他者化",
-      "guide": "",
-      "workIds": [
+        "beauvoir:work:second-sex",
         "beauvoir:work:coming-of-age"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "beauvoir:work:second",
-      "title": "第二性",
+      "id": "beauvoir:work:ethics-of-ambiguity",
+      "title": "模棱两可的伦理学",
       "aliases": [],
-      "year": "",
+      "year": "1947",
       "maturity": "guided",
-      "description": "导言从「女人是什么」的设问进入主体和他者的非对称。",
-      "source": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/2nd-sex/introduction.htm",
+      "description": "正面回应存在主义是否能建立伦理学的质疑，提出以互相承认自由为基石的处境伦理，并剖析认真者、虚无主义者与冒险家等逃避自由的典型心态。",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "beauvoir:work:ambiguity",
-      "title": "模糊性的道德",
+      "id": "beauvoir:work:second-sex",
+      "title": "第二性",
       "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "从人既是自由主体又处在给定世界的双重性，考察行动、压迫与解放。",
-      "source": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/",
+      "year": "1949",
+      "maturity": "deep",
+      "description": "现代女性主义的里程碑巨著。上卷从生物学、精神分析、历史唯物主义与文学神话剖析女性“他者”身份的形成，下卷细致呈现女性从童年到老年的生活经验与独立之路。",
+      "source": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/2nd-sex/introduction.htm",
       "readingNote": null,
-      "sections": []
+      "sections": [
+        {
+          "id": "beauvoir:work:second-sex:sec:woman-as-other",
+          "kind": "chapter",
+          "name": "导言：男性为主体，女性为绝对他者",
+          "title": "《第二性》导言：男性为主体，女性为绝对他者",
+          "location": "第1卷导言",
+          "text": "波伏娃借助黑格尔主奴辩证法指出，在多数群体冲突中“他者”关系是相互的，唯独两性之间缺乏这种对等，男性把自身设为标准人类，女性则被定义为相对的、次要的“第二性”。",
+          "editorialPassage": true,
+          "readingNote": null
+        },
+        {
+          "id": "beauvoir:work:second-sex:sec:not-born-woman",
+          "kind": "chapter",
+          "name": "女人不是天生的，而是变成的",
+          "title": "《第二性》女人不是天生的，而是变成的",
+          "location": "第2卷第1部第1章",
+          "text": "以著名的论断破除性别本质主义：没有任何生理、心理或经济命运规定女性在社会中呈现的形象，而是整个文明的教化过程塑造出所谓“女性气质”。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
     },
     {
       "id": "beauvoir:work:coming-of-age",
-      "title": "论老年",
+      "title": "衰老",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://plato.stanford.edu/entries/beauvoir/",
+      "year": "1970",
+      "maturity": "guided",
+      "description": "延续《第二性》的现象学与社会批判视角，剖析现代社会如何边缘化老年人并遮蔽衰老的具身处境。",
       "readingNote": null,
       "sections": []
     }
-  ]
+  ],
+  "themeRelations": []
 }

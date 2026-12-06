@@ -4,89 +4,49 @@
   "shortName": "埃利亚的芝诺",
   "latin": "Zeno of Elea",
   "aliases": [
-    "爱利亚的芝诺",
-    "芝诺悖论"
+    "芝诺"
   ],
   "born": -490,
   "died": -430,
   "dates": "约前490–约前430",
   "era": "ancient",
+  "domain": "metaphysics",
   "maturity": "catalog",
-  "summary": "",
-  "source": "https://plato.stanford.edu/entries/zeno-elea/",
-  "color": "#a8b8e8",
-  "featuredWorkTitles": [
-    "亚里士多德《物理学》的证词",
-    "柏拉图《巴门尼德篇》的见证"
+  "summary": "巴门尼德的忠实辩护者与归谬辩证法大师。芝诺通过阿喀琉斯追龟、飞矢不动等著名悖论反击常识的多元与运动观，意外揭开了数学连续统与无限可分性的千年难题。",
+  "source": "https://plato.stanford.edu/entries/paradox-zeno/",
+  "keywords": [
+    "运动悖论",
+    "归谬法",
+    "连续与无限"
   ],
   "themes": [
     {
-      "id": "zeno-elea:motion",
-      "title": "运动与无限分割",
-      "guide": "",
+      "id": "zeno-elea:theme:motion-paradoxes",
+      "title": "运动悖论与时空无限分割",
+      "guide": "二分法、阿喀琉斯追龟与飞矢不动迫使人们直面：空间与时间究竟由无限可分的连续统还是离散最小单位构成？",
       "workIds": [
-        "zeno-elea:work:physics"
-      ],
-      "color": "#d9a8bc"
-    },
-    {
-      "id": "zeno-elea:plurality",
-      "title": "反证与多",
-      "guide": "",
-      "workIds": [
-        "zeno-elea:work:plato",
-        "zeno-elea:work:simplicius-zeno"
-      ],
-      "color": "#b4c594"
-    },
-    {
-      "id": "zeno-elea:instants-and-motion",
-      "title": "瞬间、静止与相对运动",
-      "guide": "",
-      "workIds": [
-        "zeno-elea:work:physics"
+        "zeno-elea:work:paradoxes"
       ]
     },
     {
-      "id": "zeno-elea:magnitude-division",
-      "title": "大小、部分与可分性",
-      "guide": "",
+      "id": "zeno-elea:theme:plurality-reductio",
+      "title": "多元论归谬与辩证法",
+      "guide": "先假设对手“事物为多”成立，再推导出“既无限小又无限大”的自相矛盾，成为亚里士多德所称的辩证论证发明者。",
       "workIds": [
-        "zeno-elea:work:simplicius-zeno"
+        "zeno-elea:work:paradoxes"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "zeno-elea:work:physics",
-      "title": "亚里士多德《物理学》的证词",
+      "id": "zeno-elea:work:paradoxes",
+      "title": "关于运动与多的悖论（残篇与见证）",
       "aliases": [],
-      "year": "",
+      "year": "约前450",
       "maturity": "guided",
-      "description": "第六卷第九章记录多个运动悖论，也包含亚里士多德自己的解答。",
-      "source": "https://classics.mit.edu/Aristotle/physics.6.vi.html",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "zeno-elea:work:plato",
-      "title": "柏拉图《巴门尼德篇》的见证",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "对话开场重构芝诺著作的辩护目的，属于柏拉图的文学与哲学见证。",
-      "source": "https://classics.mit.edu/Plato/parmenides.html",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "zeno-elea:work:simplicius-zeno",
-      "title": "辛普利基乌斯《物理学注》所引残篇",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "description": "以反证法系统质疑多元存在与空间运动的经典悖论汇编，持续激发从亚里士多德到现代实分析的深入回应。",
+      "attribution": "原著散佚，主要经柏拉图《巴门尼德篇》、亚里士多德《物理学》与辛普里丘斯保存",
       "readingNote": null,
       "sections": []
     }

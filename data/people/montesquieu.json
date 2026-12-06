@@ -2,72 +2,61 @@
   "id": "montesquieu",
   "name": "孟德斯鸠",
   "shortName": "孟德斯鸠",
-  "latin": "Charles-Louis de Secondat, Montesquieu",
-  "aliases": [],
+  "latin": "Charles-Louis de Secondat, Baron de Montesquieu",
+  "aliases": [
+    "查理·路易·孟德斯鸠"
+  ],
   "born": 1689,
   "died": 1755,
   "dates": "1689–1755",
   "era": "modern",
+  "domain": "politics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "现代宪政分权学说与比较政治社会学的伟大奠基者。孟德斯鸠拒绝单一抽象的普适法典，在《论法的精神》中系统考察法律与政体、气候、商业及民风的深层关系，并提出“以权力制约权力”的三权分立宪政架构。",
   "source": "https://plato.stanford.edu/entries/montesquieu/",
-  "color": "#90c6bd",
-  "featuredWorkTitles": [
-    "论法的精神"
+  "keywords": [
+    "三权分立",
+    "政体原则",
+    "法律与风俗"
   ],
   "themes": [
     {
-      "id": "montesquieu:relations",
-      "title": "法律怎样适合处境",
-      "guide": "",
+      "id": "montesquieu:theme:separation-of-powers",
+      "title": "政治自由与三权分立制衡",
+      "guide": "“一切有权力的人都容易滥用权力，直到遇有界限之处。”唯有将立法、行政与司法权分立并相互制衡，才能守护公民免于恐惧的政治自由。",
       "workIds": [
-        "montesquieu:work:laws"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "montesquieu:liberty",
-      "title": "权力之间的制约",
-      "guide": "",
-      "workIds": [
-        "montesquieu:work:laws"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "montesquieu:regime-motives",
-      "title": "政体的结构与行动动机",
-      "guide": "",
-      "workIds": [
-        "montesquieu:work:laws"
+        "montesquieu:work:spirit-of-laws"
       ]
     },
     {
-      "id": "montesquieu:custom-general-spirit",
-      "title": "风俗、一般精神与立法",
-      "guide": "",
+      "id": "montesquieu:theme:regimes-spirit",
+      "title": "三种政体原则与法律的社会处境",
+      "guide": "按性质与驱动原则区分共和制（美德）、君主制（荣誉）与专制（恐惧），揭示良法必须契合特定民族的地理、经济、宗教与习惯总和——即“法的精神”。",
       "workIds": [
-        "montesquieu:work:laws"
-      ]
-    },
-    {
-      "id": "montesquieu:commerce-and-mores",
-      "title": "商业交往、和平与尺度",
-      "guide": "",
-      "workIds": [
-        "montesquieu:work:laws"
+        "montesquieu:work:spirit-of-laws",
+        "montesquieu:work:persian-letters"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "montesquieu:work:laws",
+      "id": "montesquieu:work:persian-letters",
+      "title": "波斯人信札",
+      "aliases": [],
+      "year": "1721",
+      "maturity": "guided",
+      "description": "借两位波斯贵族游历巴黎的书信，以陌生化视角辛辣讽刺法国绝对君主制、宗教不宽容与社会虚饰。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "montesquieu:work:spirit-of-laws",
       "title": "论法的精神",
       "aliases": [],
-      "year": "",
+      "year": "1748",
       "maturity": "guided",
-      "description": "第一卷说明法律的关系，第十一卷从宪制讨论政治自由。",
+      "description": "启蒙政治哲学与比较法社会学巅峰巨著，其中第十一卷第六章关于英国宪制三权分立的分析直接塑造了美国宪法与现代法治架构。",
       "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/837/Montesquieu_0171-01_EBk_v6.0.pdf",
       "readingNote": null,
       "sections": []

@@ -4,87 +4,83 @@
   "shortName": "马尔库塞",
   "latin": "Herbert Marcuse",
   "aliases": [
-    "马库色",
-    "马尔库色"
+    "马尔库塞"
   ],
   "born": 1898,
   "died": 1979,
   "dates": "1898–1979",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "politics",
+  "maturity": "deep",
+  "summary": "法兰克福学派第一代重要代表人物。马尔库塞将黑格尔辩证法、马克思异化批判与弗洛伊德精神分析结合起来，剖析发达工业社会如何以消费丰裕和技术理性制造“虚假需要”，把现代人驯化为丧失否定与批判维度的“单向度的人”。",
   "source": "https://plato.stanford.edu/entries/marcuse/",
-  "corpus": {
-    "note": "从1955年和1964年两部作品进入。有关黑格尔的早期著述、审美维度和新左派政治可沿研究综述续读。",
-    "references": [
-      {
-        "label": "SEP · 马尔库塞与法兰克福学派",
-        "url": "https://plato.stanford.edu/entries/marcuse/"
-      }
-    ]
-  },
-  "color": "#ceada7",
   "featuredWorkTitles": [
-    "爱欲与文明",
-    "单向度的人"
+    "单向度的人",
+    "爱欲与文明"
   ],
   "themes": [
     {
-      "id": "marcuse:reality",
-      "title": "现实原则的历史条件",
-      "guide": "",
+      "id": "marcuse:theme:eros-repression",
+      "title": "额外压抑与爱欲解放",
+      "guide": "区分文明生存所需的基本压抑与阶级统治强加的“额外压抑”，认为现代生产力已提供克服异化劳动、实现非压抑性审美文明的历史潜能。",
       "workIds": [
-        "marcuse:work:eros"
+        "marcuse:work:eros-and-civilization"
       ]
     },
     {
-      "id": "marcuse:surplus",
-      "title": "额外压抑与操作原则",
-      "guide": "",
+      "id": "marcuse:theme:one-dimensional",
+      "title": "技术理性与单向度社会",
+      "guide": "发达工业社会通过大众消费、操作主义语言与“压抑性容忍”吸纳一切反对力量，使否定现状的批判思维和替代性历史想象逐渐萎缩。",
       "workIds": [
-        "marcuse:work:eros"
-      ]
-    },
-    {
-      "id": "marcuse:needs",
-      "title": "需要的形成与自由",
-      "guide": "",
-      "workIds": [
-        "marcuse:work:one"
-      ]
-    },
-    {
-      "id": "marcuse:technology",
-      "title": "技术合理性与社会选择",
-      "guide": "",
-      "workIds": [
-        "marcuse:work:one"
+        "marcuse:work:one-dimensional-man",
+        "marcuse:work:reason-and-revolution"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "marcuse:work:eros",
+      "id": "marcuse:work:reason-and-revolution",
+      "title": "理性与革命：黑格尔与社会理论的兴起",
+      "aliases": [],
+      "year": "1941",
+      "maturity": "guided",
+      "description": "为黑格尔辩证法的批判否定精神辩护，切断其与极权国家主义的错误关联，并梳理从黑格尔向马克思批判理论的过渡。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "marcuse:work:eros-and-civilization",
       "title": "爱欲与文明",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1955",
+      "maturity": "guided",
+      "description": "以马克思历史视角重释弗洛伊德文明悲观论，提出“操作原则”与“额外压抑”概念，勾勒艺术与游戏引领的非压抑性文明愿景。",
       "source": "https://www.marxists.org/reference/archive/marcuse/works/eros-civilisation/ch01.htm",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "marcuse:work:one",
+      "id": "marcuse:work:one-dimensional-man",
       "title": "单向度的人",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1964",
+      "maturity": "deep",
+      "description": "20 世纪 60 年代影响最广的社会批判著作，诊断技术合理性、消费主义与实证主义思维如何共同封锁社会的变革维度。",
       "source": "https://www.marxists.org/ebooks/marcuse/one-dimensional-man.pdf",
       "readingNote": null,
-      "sections": []
+      "sections": [
+        {
+          "id": "marcuse:work:one-dimensional-man:sec:false-needs",
+          "kind": "chapter",
+          "name": "舒适的不自由与虚假需要",
+          "title": "《单向度的人》舒适的不自由与虚假需要",
+          "location": "第1章「控制的新形式」",
+          "text": "马尔库塞指出，发达工业社会并不单靠赤裸暴力维持秩序，而是通过广告、商品满足与看似多元的选择把社会控制内化为个体的“虚假需要”，使人乐于认同自身所受的奴役。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
     }
-  ]
+  ],
+  "themeRelations": []
 }

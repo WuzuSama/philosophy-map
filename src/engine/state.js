@@ -28,7 +28,7 @@ export function createState(graph) {
     mode: "history", filters: { era: "", domain: "", tradition: "" }, region: "",
     selected: null, hovered: null, panel: [], query: "", category: "person", indexPerson: "",
     indexQuery: "", traditionQuery: "",
-    mainOnly: true,
+    mainOnly: true, showDialogues: false,
   };
 
   function change(next) {

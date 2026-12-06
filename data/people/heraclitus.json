@@ -3,60 +3,35 @@
   "name": "赫拉克利特",
   "shortName": "赫拉克利特",
   "latin": "Heraclitus",
-  "aliases": [],
+  "aliases": [
+    "以弗所的赫拉克利特"
+  ],
   "born": -540,
   "died": -480,
-  "dates": "约前540–前480",
+  "dates": "约前540–约前480",
   "era": "ancient",
+  "domain": "metaphysics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "以深邃格言著称的古典辩证思想先驱。赫拉克利特既揭示万物如川流般持续变动，更强调一切冲突对立背后存在着普遍而隐微的理性尺度——“逻各斯”（Logos）。",
   "source": "https://plato.stanford.edu/entries/heraclitus/",
-  "color": "#b4c594",
   "keywords": [
-    "变化",
-    "逻各斯"
-  ],
-  "featuredWorkTitles": [
-    "残篇"
+    "逻各斯",
+    "流变",
+    "对立统一"
   ],
   "themes": [
     {
-      "id": "heraclitus:flux",
-      "title": "变化中的同一",
-      "guide": "",
+      "id": "heraclitus:theme:logos",
+      "title": "逻各斯与隐微秩序",
+      "guide": "“逻各斯”既是世界的客观理性规律，也是人应当倾听的公共真理；多数人虽身处其中，却活在各自的私密幻梦里。",
       "workIds": [
         "heraclitus:work:fragments"
       ]
     },
     {
-      "id": "heraclitus:order",
-      "title": "对立与协调",
-      "guide": "",
-      "workIds": [
-        "heraclitus:work:fragments"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "heraclitus:logos-judgment",
-      "title": "共同的逻各斯与理解",
-      "guide": "",
-      "workIds": [
-        "heraclitus:work:fragments"
-      ]
-    },
-    {
-      "id": "heraclitus:cosmic-measure",
-      "title": "火、尺度与宇宙秩序",
-      "guide": "",
-      "workIds": [
-        "heraclitus:work:fragments"
-      ]
-    },
-    {
-      "id": "heraclitus:human-law",
-      "title": "行动、智慧与共同法则",
-      "guide": "",
+      "id": "heraclitus:theme:flux-opposites",
+      "title": "流变、活火与对立统一",
+      "guide": "世界是一团按尺度燃烧与熄灭的永恒活火；弓与竖琴的张力证明，对立面的冲突并非毁灭，而是维系整体和谐的根源。",
       "workIds": [
         "heraclitus:work:fragments"
       ]
@@ -66,12 +41,12 @@
   "works": [
     {
       "id": "heraclitus:work:fragments",
-      "title": "残篇",
+      "title": "赫拉克利特残篇",
       "aliases": [],
-      "year": "",
+      "year": "约前500",
       "maturity": "guided",
-      "description": "后人著作保存的语句。DK 编号可用来跨译本核查，个别残篇与后世转述须分别看待。",
-      "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
+      "description": "围绕逻各斯、永恒活火、河流之喻、对立统一与灵魂深邃性展开的凝练哲学残篇集。",
+      "attribution": "原著传为《论自然》，今存约一百余条格言残篇（Diels-Kranz 编号）",
       "readingNote": null,
       "sections": []
     }

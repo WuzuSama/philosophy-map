@@ -16,6 +16,7 @@ export const lineStyles = {
   承接: { color: "#84bbd1" },
   回应: { color: "#d8846a", dash: "4 5" },
   交往: { color: "#9ac6a8", dash: "1.5 5" },
+  对读: { color: "#c5a9e6", dash: "2 6" },
   "theme-work": { color: "#d6b57c" },
   "theme-relation": { color: "#b6aed8", dash: "4 5" },
   "work-section": { color: "#e8d2a2", dash: "1.5 4" },
@@ -649,7 +650,8 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
     if (edge.kind === "work-section") return;
 
     const angle = Math.atan2(b.y - c.y, b.x - c.x);
-    const showArrow = edge.kind === "history" && item.end === 1 && (item.highlighted || Math.hypot(b.x - a.x, b.y - a.y) > 36);
+    const directed = edge.kind === "history" && edge.type !== "对读" && edge.type !== "交往";
+    const showArrow = directed && item.end === 1 && (item.highlighted || Math.hypot(b.x - a.x, b.y - a.y) > 36);
     const tip = { x: b.x - 10 * Math.cos(angle), y: b.y - 10 * Math.sin(angle) };
     const wing = offset => `${(tip.x - 5.5 * Math.cos(angle + offset)).toFixed(1)} ${(tip.y - 5.5 * Math.sin(angle + offset)).toFixed(1)}`;
     group.children[1].setAttribute("d", showArrow ? `M ${wing(0.52)} L ${tip.x.toFixed(1)} ${tip.y.toFixed(1)} L ${wing(-0.52)}` : "");

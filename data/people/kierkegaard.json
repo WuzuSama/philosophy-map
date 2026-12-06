@@ -4,231 +4,75 @@
   "shortName": "克尔凯郭尔",
   "latin": "Søren Kierkegaard",
   "aliases": [
-    "克尔凯郭尔",
-    "克尔凯郭",
+    "索伦·克尔凯郭尔",
     "齐克果"
   ],
   "born": 1813,
   "died": 1855,
   "dates": "1813–1855",
   "era": "nineteenth",
-  "maturity": "guided",
-  "summary": "",
+  "domain": "mind",
+  "maturity": "catalog",
+  "summary": "现代存在主义的伟大先驱与黑格尔体系最锋利的反叛者。克尔凯郭尔怒斥宏大客观体系遗忘了具体、孤独、必须独自做出抉择的“单个个人”，以化名写作深刻剖析审美、伦理与宗教人生三阶段、自由眩晕中的焦虑以及超越理性计算的“信仰之跃”。",
   "source": "https://plato.stanford.edu/entries/kierkegaard/",
-  "color": "#a9c5df",
   "keywords": [
-    "生存",
-    "信仰",
-    "焦虑"
-  ],
-  "featuredWorkTitles": [
-    "恐惧与战栗"
+    "个体生存",
+    "人生三阶段",
+    "焦虑与绝望",
+    "信仰之跃"
   ],
   "themes": [
     {
-      "id": "kierkegaard:faith-ethics",
-      "title": "信仰、义务与可说性",
-      "guide": "",
+      "id": "kierkegaard:theme:three-stages",
+      "title": "个体抉择与人生三阶段",
+      "guide": "人生不是靠客观概念推导出来的，而是靠主体决断跨越的：从追逐新奇的“审美阶段”，经承担责任的“伦理阶段”，跃入直面绝对者的“宗教阶段”。",
       "workIds": [
-        "kierkegaard:work:fear-trembling"
+        "kierkegaard:work:either-or",
+        "kierkegaard:work:fear-and-trembling"
       ]
     },
     {
-      "id": "kierkegaard:self-despair",
-      "title": "自我、有限性与绝望",
-      "guide": "",
+      "id": "kierkegaard:theme:anxiety-despair",
+      "title": "焦虑、绝望与信仰之跃",
+      "guide": "焦虑是“自由的眩晕”，绝望是“不愿成为自己或妄图靠自己成为自己”的致死之病；借亚伯拉罕献祭以撒揭示信仰超越普遍伦理的荒谬张力。",
       "workIds": [
-        "kierkegaard:work:sickness-death"
-      ],
-      "color": "#bfb0dc"
-    },
-    {
-      "id": "kierkegaard:choice-and-ethical-life",
-      "title": "选择、自我与伦理生活",
-      "guide": "",
-      "workIds": [
-        "kierkegaard:work:either-or"
-      ]
-    },
-    {
-      "id": "kierkegaard:anxiety-and-possibility",
-      "title": "焦虑、可能性与自由",
-      "guide": "",
-      "workIds": [
-        "kierkegaard:work:concept-of-anxiety"
-      ]
-    },
-    {
-      "id": "kierkegaard:inwardness-and-existence",
-      "title": "真理、内在性与存在者",
-      "guide": "",
-      "workIds": [
-        "kierkegaard:work:postscript"
-      ]
-    },
-    {
-      "id": "kierkegaard:love-and-neighbor",
-      "title": "爱、近人和偏爱",
-      "guide": "",
-      "workIds": [
-        "kierkegaard:work:works-of-love"
+        "kierkegaard:work:fear-and-trembling",
+        "kierkegaard:work:sickness-unto-death"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "kierkegaard:work:fear-trembling",
-      "title": "恐惧与战栗",
-      "aliases": [
-        "Fear and Trembling",
-        "恐惧与颤栗"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "以约翰内斯·德·西伦提奥为笔名，多次重述亚伯拉罕的故事，并让信仰接受伦理和语言的检验。",
-      "source": "https://en.wikisource.org/wiki/Selections_from_the_writings_of_Kierkegaard/Fear_and_Trembling",
-      "readingNote": {
-        "title": "恐惧与战栗",
-        "summary": "以约翰内斯·德·西伦提奥为笔名，多次重述亚伯拉罕的故事，并让信仰接受伦理和语言的检验。",
-        "location": "预备申说、问题一与问题三",
-        "closeReading": "区分笔名叙述者的困惑、人物在故事中的行动、作品向读者提出的难问。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "kierkegaard:work:fear-trembling:volume:1",
-          "kind": "chapter",
-          "name": "故事变奏与双重运动",
-          "title": "《恐惧与战栗》故事变奏与双重运动",
-          "location": "",
-          "text": "",
-          "reference": "https://en.wikisource.org/wiki/Selections_from_the_writings_of_Kierkegaard/Fear_and_Trembling",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "故事变奏与双重运动",
-            "summary": "由同一事件的不同叙述辨认舍弃与重新承受有限生活。",
-            "location": "序曲、预备申说",
-            "closeReading": "将几个亚伯拉罕失去或保存了什么分开读，然后跟随预备申说的例子辨认舍弃和信仰的区别。",
-            "sources": []
-          }
-        },
-        {
-          "id": "kierkegaard:work:fear-trembling:volume:2",
-          "kind": "chapter",
-          "name": "伦理、神命与沉默",
-          "title": "《恐惧与战栗》伦理、神命与沉默",
-          "location": "",
-          "text": "",
-          "reference": "https://en.wikisource.org/wiki/Selections_from_the_writings_of_Kierkegaard/Fear_and_Trembling",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "伦理、神命与沉默",
-            "summary": "由伦理的普遍性、对神的义务进入能否公开解释的争论。",
-            "location": "问题一至三",
-            "closeReading": "用悲剧英雄的可公开辩护和亚伯拉罕的沉默对照，保留笔名作者自称不能理解信仰的限定。",
-            "sources": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "kierkegaard:work:sickness-death",
-      "title": "致死的疾病",
-      "aliases": [
-        "The Sickness Unto Death",
-        "死之病",
-        "致死之病"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "用反克利马库斯的笔名考察自我是怎样的关系、绝望怎样失调与信仰怎样回应。",
-      "source": "https://forage.com/kierkegaard/sickness-unto-death/kierkegaard-sickness-unto-death.pdf",
-      "readingNote": {
-        "title": "致死的疾病",
-        "summary": "用反克利马库斯的笔名考察自我是怎样的关系、绝望怎样失调与信仰怎样回应。",
-        "location": "第一部 A、C；第二部 A",
-        "closeReading": "分清自我学说的描述、绝望的分类和其宗教框架。例子帮助理解它们的关联与不同责任。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "kierkegaard:work:sickness-death:volume:1",
-          "kind": "chapter",
-          "name": "自我与绝望的结构",
-          "title": "《致死的疾病》自我与绝望的结构",
-          "location": "",
-          "text": "",
-          "reference": "https://forage.com/kierkegaard/sickness-unto-death/kierkegaard-sickness-unto-death.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "自我与绝望的结构",
-            "summary": "由人面对自身关系的方式，区分不知道有自我、拒绝自己和僭越的自我。",
-            "location": "第一部 A–C",
-            "closeReading": "逐项找出人尽管能够生活，仍可能因不能承担有限性或无限可能而陷入绝望的条件。",
-            "sources": []
-          }
-        },
-        {
-          "id": "kierkegaard:work:sickness-death:volume:2",
-          "kind": "chapter",
-          "name": "由绝望进入宗教语境",
-          "title": "《致死的疾病》由绝望进入宗教语境",
-          "location": "",
-          "text": "",
-          "reference": "https://forage.com/kierkegaard/sickness-unto-death/kierkegaard-sickness-unto-death.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "由绝望进入宗教语境",
-            "summary": "讨论在上帝面前的自我与对罪的理解。",
-            "location": "第二部 A–B",
-            "closeReading": "比较前半将绝望描述为关系失调，后半如何以立足点、责任和信仰重新描述这一状态。",
-            "sources": []
-          }
-        }
-      ]
-    },
-    {
       "id": "kierkegaard:work:either-or",
       "title": "非此即彼",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1843",
+      "maturity": "guided",
+      "description": "以多重化名对比享乐审美人生（唐璜与诱惑者日记）与忠诚伦理人生，呼唤读者做出无法旁观的生存选择。",
       "catalog": "https://plato.stanford.edu/entries/kierkegaard/",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "kierkegaard:work:concept-of-anxiety",
-      "title": "焦虑的概念",
+      "id": "kierkegaard:work:fear-and-trembling",
+      "title": "恐惧与颤栗",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://plato.stanford.edu/entries/kierkegaard/",
+      "year": "1843",
+      "maturity": "guided",
+      "description": "深入解剖亚伯拉罕献祭以撒的震撼叙事，提出“伦理的目的论悬置”与孤独的“信仰骑士”形象。",
+      "source": "https://en.wikisource.org/wiki/Selections_from_the_writings_of_Kierkegaard/Fear_and_Trembling",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "kierkegaard:work:postscript",
-      "title": "非科学的最后附言",
+      "id": "kierkegaard:work:sickness-unto-death",
+      "title": "致死的疾病",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://plato.stanford.edu/entries/kierkegaard/",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "kierkegaard:work:works-of-love",
-      "title": "爱的作为",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://worksoflovesk.org/read-the-translation/",
+      "year": "1849",
+      "maturity": "guided",
+      "description": "深刻的存在心理学杰作，把自我界定为“自我关联的关系”，层层解剖绝望的各种隐秘形态。",
+      "source": "https://forage.com/kierkegaard/sickness-unto-death/kierkegaard-sickness-unto-death.pdf",
       "readingNote": null,
       "sections": []
     }

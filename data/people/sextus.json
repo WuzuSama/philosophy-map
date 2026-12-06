@@ -4,60 +4,34 @@
   "shortName": "塞克斯都·恩披里柯",
   "latin": "Sextus Empiricus",
   "aliases": [
-    "塞克斯图斯",
-    "塞克斯都·恩披里柯",
-    "Sextus Empiricus"
+    "塞克斯都"
   ],
   "born": 160,
-  "died": null,
-  "dates": "约公元2至3世纪，生卒不详",
+  "died": 210,
+  "dates": "约160–约210",
   "era": "ancient",
+  "domain": "epistemology",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "古代皮浪主义怀疑论最完整的保存者与系统阐述者。他通过“十论式”与“阿格里帕五论式”瓦解一切独断论知识宣称，其著作在 16 世纪译成拉丁文后直接引爆蒙田、笛卡尔与休谟的近代认识论危机。",
   "source": "https://plato.stanford.edu/entries/sextus-empiricus/",
-  "color": "#b4c594",
-  "featuredWorkTitles": [
-    "皮浪主义纲要"
+  "keywords": [
+    "悬置判断",
+    "论式",
+    "不动心"
   ],
   "themes": [
     {
-      "id": "sextus:inquiry",
-      "title": "势均与悬置",
-      "guide": "",
-      "workIds": [
-        "sextus:work:outlines"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "sextus:life",
-      "title": "按照显现生活",
-      "guide": "",
-      "workIds": [
-        "sextus:work:outlines"
-      ],
-      "color": "#90c6bd"
-    },
-    {
-      "id": "sextus:regress-and-proof",
-      "title": "论证、根据与五式",
-      "guide": "",
+      "id": "sextus:theme:epoche",
+      "title": "等价对立、悬置判断与不动心",
+      "guide": "面对任何关于事物隐秘本质的独断主张，怀疑论者总能找到同等有力的反面论证，从而自然步入悬置判断（epoche），并意外获得灵魂的宁静（ataraxia）。",
       "workIds": [
         "sextus:work:outlines"
       ]
     },
     {
-      "id": "sextus:tranquillity",
-      "title": "宁静与不可避免的感受",
-      "guide": "",
-      "workIds": [
-        "sextus:work:outlines"
-      ]
-    },
-    {
-      "id": "sextus:criterion-and-signs",
-      "title": "真理标准与迹象",
-      "guide": "",
+      "id": "sextus:theme:agrippa-modes",
+      "title": "阿格里帕五论式与证明困境",
+      "guide": "系统总结无穷后退、循环论证与独断假设三重证明绝境，成为当代认识论“明希豪森三难困境”的古典原型。",
       "workIds": [
         "sextus:work:outlines"
       ]
@@ -68,10 +42,12 @@
     {
       "id": "sextus:work:outlines",
       "title": "皮浪主义纲要",
-      "aliases": [],
-      "year": "",
+      "aliases": [
+        "皮浪学说纲要"
+      ],
+      "year": "约200",
       "maturity": "guided",
-      "description": "第一卷描述怀疑者的方法、目标及其在生活中的取向。",
+      "description": "三卷古代怀疑主义总览，首卷详述皮浪主义原则与诸论式，后两卷逐一拆解斯多葛与亚里士多德派的逻辑、自然学与伦理学。",
       "source": "https://persweb.wabash.edu/facstaff/helmang/phi109-01-1011F/phi10901handouts/sextusempiricus.pdf",
       "readingNote": null,
       "sections": []

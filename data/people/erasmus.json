@@ -4,122 +4,60 @@
   "shortName": "伊拉斯谟",
   "latin": "Desiderius Erasmus",
   "aliases": [
-    "伊拉斯姆斯"
+    "鹿特丹的伊拉斯谟"
   ],
   "born": 1469,
   "died": 1536,
-  "dates": "约1469–1536",
+  "dates": "1469–1536",
   "era": "renaissance",
+  "domain": "ethics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "欧洲北方文艺复兴人文主义的领袖。伊拉斯谟以敏锐讽刺揭露教会腐败与经院迂腐，回归古典与圣经原典校勘，并在宗教改革撕裂欧洲之际与马丁·路德展开自由意志论战，坚持温和教化与和平宽容。",
   "source": "https://plato.stanford.edu/entries/erasmus/",
-  "color": "#90c6bd",
   "keywords": [
-    "讽刺",
-    "教育",
-    "自由意志"
-  ],
-  "featuredWorkTitles": [
     "愚人颂",
-    "论自由意志"
+    "自由意志",
+    "和平与宽容"
   ],
   "themes": [
     {
-      "id": "erasmus:folly",
-      "title": "从讽刺中辨认判断",
-      "guide": "",
+      "id": "erasmus:theme:folly-satire",
+      "title": "讽刺批判与教会革新",
+      "guide": "借“愚蠢女神”自颂反讽经院神学家、贪婪僧侣与好战君王，主张宗教核心不在繁琐仪轨，而在朴素的内在仁爱与基督哲学。",
       "workIds": [
-        "erasmus:work:folly"
+        "erasmus:work:praise-of-folly"
       ]
     },
     {
-      "id": "erasmus:choice",
-      "title": "选择与神恩",
-      "guide": "",
+      "id": "erasmus:theme:free-will",
+      "title": "自由意志与人文教化",
+      "guide": "针对路德的“被奴役意志说”，援引怀疑论审慎态度捍卫人类在道德选择与合作向善中仍保留自由意志空间。",
       "workIds": [
-        "erasmus:work:will"
-      ],
-      "color": "#a8b8e8"
-    },
-    {
-      "id": "erasmus:scripture-and-language",
-      "title": "经文、语言与读者",
-      "guide": "",
-      "workIds": [
-        "erasmus:work:paraclesis"
-      ]
-    },
-    {
-      "id": "erasmus:early-education",
-      "title": "儿童教育与习惯形成",
-      "guide": "",
-      "workIds": [
-        "erasmus:work:de-pueris"
-      ]
-    },
-    {
-      "id": "erasmus:ruler-and-common-good",
-      "title": "君主教育、公共善与战争",
-      "guide": "",
-      "workIds": [
-        "erasmus:work:christian-prince"
+        "erasmus:work:free-will"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "erasmus:work:folly",
+      "id": "erasmus:work:praise-of-folly",
       "title": "愚人颂",
       "aliases": [],
-      "year": "",
+      "year": "1511",
       "maturity": "guided",
-      "description": "作品把赞美自身的演说交给人格化的「愚蠢」。题献给莫尔的书信还说明了此书的交往背景。",
+      "description": "献给挚友托马斯·莫尔的拉丁讽刺杰作，以反话机锋剖析世俗虚荣、权力傲慢与宗教虚伪。",
       "catalog": "https://plato.stanford.edu/entries/erasmus/",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "erasmus:work:will",
+      "id": "erasmus:work:free-will",
       "title": "论自由意志",
       "aliases": [],
-      "year": "",
+      "year": "1524",
       "maturity": "guided",
-      "description": "以经文解释展开的论辩，考察自由选择以及它同神恩的关系。",
+      "description": "与路德正面交锋的人文主义辩论名篇，强调圣经文本的解释审慎与人类道德责任。",
       "catalog": "https://plato.stanford.edu/entries/erasmus/",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "erasmus:work:paraclesis",
-      "title": "劝读篇（新约前言）",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://christwiki.org/sources/erasmus-paraclesis/",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "erasmus:work:de-pueris",
-      "title": "论儿童早期自由教育",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://plato.stanford.edu/entries/erasmus/",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "erasmus:work:christian-prince",
-      "title": "基督教君主的教育",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://readancienttexts.com/erasmus/institutio_principis_christiani/1",
       "readingNote": null,
       "sections": []
     }

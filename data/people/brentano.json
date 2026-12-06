@@ -4,60 +4,36 @@
   "shortName": "布伦塔诺",
   "latin": "Franz Brentano",
   "aliases": [
-    "布伦塔诺",
-    "布伦坦诺"
+    "弗朗茨·布伦塔诺"
   ],
   "born": 1838,
   "died": 1917,
   "dates": "1838–1917",
   "era": "nineteenth",
+  "domain": "mind",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "现象学传统与现代心灵哲学的共同源头（胡塞尔与弗洛伊德之师）。布伦塔诺在《从经验立场看心理学》中复兴中世纪“意向性”概念，将其确立为区分心理现象与物理现象的根本标志——一切意识总是“关于某物的意识”。",
   "source": "https://plato.stanford.edu/entries/brentano/",
-  "color": "#d9a8bc",
-  "featuredWorkTitles": [
-    "从经验观点看心理学"
+  "keywords": [
+    "意向性",
+    "描述心理学",
+    "心理现象分类"
   ],
   "themes": [
     {
-      "id": "brentano:directed",
-      "title": "意向性与对象",
-      "guide": "",
-      "workIds": [
-        "brentano:work:psychology"
-      ],
-      "color": "#a8b8e8"
-    },
-    {
-      "id": "brentano:perception",
-      "title": "内在感知与观察",
-      "guide": "",
+      "id": "brentano:theme:intentionality",
+      "title": "意向性作为心理现象的本质标志",
+      "guide": "物理现象不指向他物，而表象、判断、爱恨等一切心理活动都内在地指向某个对象（“意向内存在”），直接奠基胡塞尔现象学与当代心智哲学。",
       "workIds": [
         "brentano:work:psychology"
       ]
     },
     {
-      "id": "brentano:affirmation-and-denial",
-      "title": "表象、判断与承认",
-      "guide": "",
+      "id": "brentano:theme:descriptive-psychology",
+      "title": "描述心理学与判断/情感三分",
+      "guide": "区分研究因果生理条件的发生心理学与纯粹刻画意识结构的描述心理学，并将心理活动划分为表象、判断与情感意愿三大基本类。",
       "workIds": [
         "brentano:work:psychology"
-      ]
-    },
-    {
-      "id": "brentano:normative-emotions",
-      "title": "情感的正当性与价值",
-      "guide": "",
-      "workIds": [
-        "brentano:work:right-and-wrong"
-      ]
-    },
-    {
-      "id": "brentano:late-reism",
-      "title": "存在承诺与晚期实体论",
-      "guide": "",
-      "workIds": [
-        "brentano:work:theory-categories"
       ]
     }
   ],
@@ -65,34 +41,11 @@
   "works": [
     {
       "id": "brentano:work:psychology",
-      "title": "从经验观点看心理学",
+      "title": "从经验立场看心理学",
       "aliases": [],
-      "year": "",
+      "year": "1874",
       "maturity": "guided",
-      "description": "第二编第一章检验识别心理现象的标准，涉及意向性和内在感知。",
-      "source": "https://opessoa.fflch.usp.br/sites/opessoa.fflch.usp.br/files/Brentano-BkII-Ch1-par5and9-cut.pdf",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "brentano:work:right-and-wrong",
-      "title": "善恶知识的起源",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.gutenberg.org/files/49228/49228-h/49228-h.htm",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "brentano:work:theory-categories",
-      "title": "范畴学说",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://plato.stanford.edu/entries/brentano/",
+      "description": "现代心灵哲学与现象学的奠基名著，重新发掘意向性概念并构建严谨的描述心理学框架。",
       "readingNote": null,
       "sections": []
     }

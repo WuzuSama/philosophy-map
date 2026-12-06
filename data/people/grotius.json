@@ -1,0 +1,53 @@
+{
+  "id": "grotius",
+  "name": "格劳秀斯",
+  "shortName": "格劳秀斯",
+  "latin": "Hugo Grotius",
+  "aliases": [
+    "胡果·格劳秀斯"
+  ],
+  "born": 1583,
+  "died": 1645,
+  "dates": "1583–1645",
+  "era": "modern",
+  "domain": "politics",
+  "maturity": "catalog",
+  "summary": "近代自然法与现代国际法的奠基人。面对宗教战争撕裂欧洲，格劳秀斯大胆提出“即使假设上帝不存在，自然法依然有效”，把自然法奠基于人的理性社会本性与自我保存权利，开启霍布斯、洛克与卢梭的近代权利政治学。",
+  "source": "https://plato.stanford.edu/entries/grotius/",
+  "keywords": [
+    "自然法世俗化",
+    "主观权利",
+    "国际法"
+  ],
+  "themes": [
+    {
+      "id": "grotius:theme:secular-natural-law",
+      "title": "理性自然法与世俗正当性",
+      "guide": "为了在天主教与新教冲突之外重建普遍道德与法权底线，主张自然法植根于人类的社会性（appetitus societatis）与理性，不以特定教派神学为前提。",
+      "workIds": [
+        "grotius:work:war-and-peace"
+      ]
+    },
+    {
+      "id": "grotius:theme:subjective-rights-ius",
+      "title": "主观自然权利与国际法秩序",
+      "guide": "推动“法权”（ius）从客观正义秩序转向个体所拥有的“道德资格/权利”，并系统界定主权国家间战争正义、公海自由与条约信守原则。",
+      "workIds": [
+        "grotius:work:war-and-peace"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "grotius:work:war-and-peace",
+      "title": "战争与和平法",
+      "aliases": [],
+      "year": "1625",
+      "maturity": "guided",
+      "description": "近代自然法与国际法开山巨著，在“导论”中驳斥道德怀疑论，系统论证普遍自然权利、私有财产起源、正义战争与国际条约约束力。",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

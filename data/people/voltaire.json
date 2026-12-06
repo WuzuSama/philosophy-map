@@ -2,99 +2,75 @@
   "id": "voltaire",
   "name": "伏尔泰",
   "shortName": "伏尔泰",
-  "latin": "Voltaire",
-  "aliases": [],
+  "latin": "Voltaire (François-Marie Arouet)",
+  "aliases": [
+    "弗朗索瓦-马利·阿鲁埃"
+  ],
   "born": 1694,
   "died": 1778,
   "dates": "1694–1778",
   "era": "modern",
+  "domain": "politics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "18 世纪欧洲启蒙运动的旗手与公共良心。伏尔泰向法语世界大力引介洛克经验主义与牛顿物理学，终生以犀利讽刺与司法平反行动痛击宗教狂热、司法酷刑与莱布尼茨式廉价乐观主义。",
   "source": "https://plato.stanford.edu/entries/voltaire/",
-  "color": "#e6bd86",
   "keywords": [
+    "启蒙公共知识分子",
     "宗教宽容",
-    "实验"
-  ],
-  "featuredWorkTitles": [
-    "哲学通信",
-    "论宽容"
+    "反独断乐观主义"
   ],
   "themes": [
     {
-      "id": "voltaire:experiment",
-      "title": "培根与实验哲学",
-      "guide": "",
+      "id": "voltaire:theme:enlightenment-tolerance",
+      "title": "宗教宽容与反狂热压迫",
+      "guide": "痛斥以神明之名施加的异端迫害与司法酷刑，主张宽容是有限理性人类彼此共存的自然法底线。",
       "workIds": [
-        "voltaire:work:letters"
-      ],
-      "color": "#a8b8e8"
-    },
-    {
-      "id": "voltaire:plurality",
-      "title": "信仰、商业与宽容",
-      "guide": "",
-      "workIds": [
-        "voltaire:work:letters"
-      ],
-      "color": "#d9a8bc"
-    },
-    {
-      "id": "voltaire:toleration-and-justice",
-      "title": "宗派偏见、司法与宽容",
-      "guide": "",
-      "workIds": [
-        "voltaire:work:catalogue-2"
+        "voltaire:work:letters-english",
+        "voltaire:work:treatise-tolerance"
       ]
     },
     {
-      "id": "voltaire:suffering-and-optimism",
-      "title": "灾难、恶与乐观主义",
-      "guide": "",
+      "id": "voltaire:theme:anti-optimism",
+      "title": "讽刺形而上学乐观主义与实验理性",
+      "guide": "面对里斯本大地震的惨剧，借《老实人》嘲讽“一切皆在最佳可能世界中安排妥当”的空谈，呼吁“耕耘我们自己的园地”。",
       "workIds": [
-        "voltaire:work:lisbon-poem"
-      ]
-    },
-    {
-      "id": "voltaire:experience-and-soul",
-      "title": "经验哲学与身心问题",
-      "guide": "",
-      "workIds": [
-        "voltaire:work:letters"
+        "voltaire:work:candide",
+        "voltaire:work:letters-english"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "voltaire:work:letters",
+      "id": "voltaire:work:letters-english",
       "title": "哲学通信",
-      "aliases": [],
-      "year": "",
+      "aliases": [
+        "英国书简"
+      ],
+      "year": "1734",
       "maturity": "guided",
-      "description": "亦译《英国书简》。以下按通行篇次定位宗教、培根和洛克。",
+      "description": "盛赞英国宗教宽容、议会制度、洛克经验哲学与牛顿自然哲学，点燃法国启蒙思想之火。",
       "source": "https://www.stephenhicks.org/wp-content/uploads/2023/08/Voltaire-Letters-on-England-text-full.pdf",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "voltaire:work:catalogue-2",
-      "title": "论宽容",
+      "id": "voltaire:work:candide",
+      "title": "老实人",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.gutenberg.org/cache/epub/64858/pg64858-images.html",
+      "year": "1759",
+      "maturity": "guided",
+      "description": "以连环灾祸与辛辣幽默彻底粉碎空洞形而上学乐观主义的启蒙哲理小说典范。",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "voltaire:work:lisbon-poem",
-      "title": "里斯本灾难诗",
+      "id": "voltaire:work:treatise-tolerance",
+      "title": "论宽容",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1763",
+      "maturity": "guided",
+      "description": "因卡拉斯冤案而写的公共辩护名著，将宗教自由与司法公正推上欧洲公共舆论中心。",
       "source": "https://www.gutenberg.org/cache/epub/64858/pg64858-images.html",
       "readingNote": null,
       "sections": []

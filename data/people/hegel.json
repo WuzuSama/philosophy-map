@@ -3,169 +3,148 @@
   "name": "黑格尔",
   "shortName": "黑格尔",
   "latin": "Georg Wilhelm Friedrich Hegel",
-  "aliases": [],
+  "aliases": [
+    "格奥尔格·威廉·弗里德里希·黑格尔"
+  ],
   "born": 1770,
   "died": 1831,
   "dates": "1770–1831",
   "era": "nineteenth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "metaphysics",
+  "maturity": "deep",
+  "summary": "德国观念论的巅峰集大成者。黑格尔克服康德现象与物自身、自然与自由、应然与实然的尖锐对立，将真理理解为在历史与矛盾冲突中动态展开的整体——“实体即主体”，其辩证法、主奴承认与伦理国家理论深刻塑造了马克思、存在主义与全部现当代欧陆思想。",
   "source": "https://plato.stanford.edu/entries/hegel/",
-  "color": "#e6bd86",
   "keywords": [
-    "精神",
-    "承认",
-    "自由"
-  ],
-  "featuredWorkTitles": [
-    "精神现象学",
-    "逻辑学",
-    "费希特与谢林哲学体系的差异"
+    "辩证法",
+    "主奴承认",
+    "绝对精神",
+    "伦理实体",
+    "历史理性"
   ],
   "themes": [
     {
-      "id": "hegel:recognition-topic",
-      "title": "自我意识与承认",
-      "guide": "",
+      "id": "hegel:theme:dialectic-spirit",
+      "title": "实体即主体、否定性与辩证法",
+      "guide": "真理不是静止的结论，而是包含否定与扬弃（Aufhebung）的完整展开过程；一切有限规定都在自身内在矛盾中向更具体、更丰富的整体转化。",
       "workIds": [
-        "hegel:work:spirit"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "hegel:state",
-      "title": "市民社会与国家",
-      "guide": "",
-      "workIds": [
-        "hegel:work:right"
+        "hegel:work:phenomenology",
+        "hegel:work:logic"
       ]
     },
     {
-      "id": "hegel:systems",
-      "title": "哲学体系的起点",
-      "guide": "",
+      "id": "hegel:theme:recognition-master-slave",
+      "title": "自我意识与主奴承认辩证法",
+      "guide": "自我意识唯有在另一个自由自我意识的承认中才能实现；主奴斗争揭示单方面强制服从无法带来真正的承认，反而是奴隶在劳动改造自然中获得独立自我意识。",
       "workIds": [
-        "hegel:work:difference"
-      ],
-      "color": "#90c6bd"
-    },
-    {
-      "id": "hegel:phenomenological-method",
-      "title": "经验、感性确定性与辩证法",
-      "guide": "",
-      "workIds": [
-        "hegel:work:spirit"
+        "hegel:work:phenomenology"
       ]
     },
     {
-      "id": "hegel:being-in-logic",
-      "title": "有、无、变易与规定",
-      "guide": "",
+      "id": "hegel:theme:sittlichkeit-state",
+      "title": "市民社会、伦理实体与自由国家",
+      "guide": "超越抽象个体法权与康德式空洞主观道德，主张自由只能在家庭、市民社会与现代法治国家的有机“伦理生活”（Sittlichkeit）中成为现实。",
       "workIds": [
-        "hegel:work:catalogue-2"
+        "hegel:work:philosophy-of-right"
       ]
     },
     {
-      "id": "hegel:world-history",
-      "title": "历史、自由与制度变迁",
-      "guide": "",
+      "id": "hegel:theme:world-history",
+      "title": "世界历史与自由意识的进展",
+      "guide": "“世界历史无非是自由意识的进展”——借“理性的狡计”解读历史冲突如何于个体激情背后推动人类制度从一人自由迈向全体自由。",
       "workIds": [
-        "hegel:work:history-lectures"
-      ]
-    },
-    {
-      "id": "hegel:art-and-spirit",
-      "title": "艺术、宗教与精神的自我理解",
-      "guide": "",
-      "workIds": [
-        "hegel:work:aesthetics-lectures"
-      ]
-    },
-    {
-      "id": "hegel:philosophy-of-nature",
-      "title": "自然的层次与概念的解释",
-      "guide": "",
-      "workIds": [
-        "hegel:work:philosophy-nature"
+        "hegel:work:philosophy-of-right",
+        "hegel:work:philosophy-of-history"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "hegel:theme:dialectic-spirit",
+      "to": "hegel:theme:recognition-master-slave",
+      "label": "主体展开",
+      "note": "意识经验的辩证推进在主奴承认中由认识论跃入社会主体间性。"
+    },
+    {
+      "from": "hegel:theme:recognition-master-slave",
+      "to": "hegel:theme:sittlichkeit-state",
+      "label": "制度落脚",
+      "note": "相互承认的理想最终需要在现代法治国家与伦理共同体中制度化。"
+    }
+  ],
   "works": [
     {
-      "id": "hegel:work:spirit",
+      "id": "hegel:work:phenomenology",
       "title": "精神现象学",
       "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "「自我意识」章从欲望过渡到承认，继而展开主人与奴仆双方不同的经验。",
+      "year": "1807",
+      "maturity": "deep",
+      "description": "黑格尔思想的诞生之地与秘密，追踪意识从最朴素的感性确定性一路历经主奴斗争、苦恼意识、启蒙与绝对自由，最终抵达绝对精神的壮阔航程。",
+      "edition": "按自然意识演进阶段分章（序言、意识、自我意识、理性、精神、宗教、绝对知识）",
       "source": "https://www.marxists.org/reference/archive/hegel/works/ph/phba.htm",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "hegel:work:phenomenology:sec:preface",
+          "kind": "chapter",
+          "name": "序言·实体即主体与真理为整体",
+          "title": "《精神现象学》序言·实体即主体与真理为整体",
+          "location": "序言",
+          "text": "阐明真理不是一次性铸成的硬币，而是包含否定过程在内的有机整体，批判谢林式抽象同一为“一切牛都是黑的夜”。",
+          "editorialPassage": false,
+          "readingNote": null
+        },
+        {
+          "id": "hegel:work:phenomenology:sec:sense-certainty",
+          "kind": "chapter",
+          "name": "感性确定性·这一个的瓦解",
+          "title": "《精神现象学》感性确定性·这一个的瓦解",
+          "location": "意识·第一章",
+          "text": "检验号称最直接丰富的感性经验（“此时”“此地”），证明一旦说出口，它们便暴露为最空洞抽象的共相，从而瓦解朴素经验直接性神话。",
+          "editorialPassage": false,
+          "readingNote": null
+        },
+        {
+          "id": "hegel:work:phenomenology:sec:master-slave",
+          "kind": "chapter",
+          "name": "独立与依赖·主人与奴隶",
+          "title": "《精神现象学》独立与依赖·主人与奴隶",
+          "location": "自我意识·第四章A",
+          "text": "哲学史上最具影响力的篇章之一：由生死承认之战转入主奴关系反转，揭示劳动、畏惧与塑造外物如何反向成就奴隶的真正自主性。",
+          "editorialPassage": false,
+          "readingNote": null
+        }
+      ]
+    },
+    {
+      "id": "hegel:work:logic",
+      "title": "逻辑学（大逻辑）",
+      "aliases": [],
+      "year": "1812–1816",
+      "maturity": "guided",
+      "description": "以纯粹思想概念的自我运动重塑形而上学，从“纯有—纯无—变易”推演至本质论与概念论。",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "hegel:work:right",
+      "id": "hegel:work:philosophy-of-right",
       "title": "法哲学原理",
       "aliases": [],
-      "year": "",
+      "year": "1820",
       "maturity": "guided",
-      "description": "「国家」开篇从伦理生活整体讨论具体自由，以及家庭和市民社会相对于国家的位置。",
+      "description": "以自由意志的现实化为脉络，依次展开抽象法、道德与伦理（家庭、市民社会、国家），并包含“凡是合乎理性的东西都是现实的”著名序言。",
       "source": "https://www.marxists.org/reference/archive/hegel/works/pr/prstate.htm",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "hegel:work:difference",
-      "title": "费希特与谢林哲学体系的差异",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "早期体系比较，文本中的评价有其特定时间和争论背景。",
-      "source": "https://www.marxists.org/reference/archive/hegel/works/fs/ch03.htm",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "hegel:work:catalogue-2",
-      "title": "逻辑学",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.marxists.org/reference/archive/hegel/works/hl/hlbeing.htm",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "hegel:work:history-lectures",
+      "id": "hegel:work:philosophy-of-history",
       "title": "历史哲学讲演录",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1837（身后整理）",
+      "maturity": "guided",
+      "description": "从东方、希腊、罗马至日耳曼现代世界宏大勾勒世界精神与自由意识的历史演进。",
+      "attribution": "据黑格尔柏林讲演与听课笔记编定",
       "source": "https://www.marxists.org/reference/archive/hegel/works/hi/introduction.htm",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "hegel:work:aesthetics-lectures",
-      "title": "美学讲演录",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/8/1250/files/2012/09/Hegels-Introduction-to-Aesthetics2-1z4cky6.pdf",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "hegel:work:philosophy-nature",
-      "title": "自然哲学（哲学全书第二部）",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://hegel-system.de/de/enz2.htm",
       "readingNote": null,
       "sections": []
     }

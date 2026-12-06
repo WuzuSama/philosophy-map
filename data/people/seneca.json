@@ -1,0 +1,76 @@
+{
+  "id": "seneca",
+  "name": "塞涅卡",
+  "shortName": "塞涅卡",
+  "latin": "Lucius Annaeus Seneca",
+  "aliases": [
+    "小塞涅卡"
+  ],
+  "born": -4,
+  "died": 65,
+  "dates": "约前4–65",
+  "era": "ancient",
+  "domain": "ethics",
+  "maturity": "catalog",
+  "summary": "罗马帝国初期最具文学感染力的斯多葛哲学家与政治家。塞涅卡通过大量通信与论说，直面权势无常、时间流逝、愤怒与死亡焦虑，将斯多葛哲学转化为日常心灵修炼的实用智慧，深刻影响蒙田与近代人文主义。",
+  "source": "https://plato.stanford.edu/entries/seneca/",
+  "keywords": [
+    "道德书简",
+    "时间与生命",
+    "愤怒控制",
+    "斯多葛实践"
+  ],
+  "themes": [
+    {
+      "id": "seneca:theme:time-finitude",
+      "title": "时间短促与生命自主",
+      "guide": "人生并非天生短暂，而是被盲目追逐虚荣与拖延挥霍殆尽；唯有当下清醒地为哲学与德性而活，人才能真正占有自己的时间。",
+      "workIds": [
+        "seneca:work:brevity-of-life",
+        "seneca:work:moral-letters"
+      ]
+    },
+    {
+      "id": "seneca:theme:anger-equanimity",
+      "title": "愤怒剖析与心灵稳固",
+      "guide": "把愤怒界定为短暂的疯狂，剖析激情如何在理智默认下失控，提倡每日晚间自省以守护内心清明与宽容。",
+      "workIds": [
+        "seneca:work:on-anger",
+        "seneca:work:moral-letters"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "seneca:work:on-anger",
+      "title": "论愤怒",
+      "aliases": [],
+      "year": "约41–52",
+      "maturity": "guided",
+      "description": "三卷道德论文，驳斥亚里士多德“适度愤怒有益”之说，系统分析愤怒的心理机制与克制之道。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "seneca:work:brevity-of-life",
+      "title": "论生命之短暂",
+      "aliases": [],
+      "year": "约49",
+      "maturity": "guided",
+      "description": "以犀利笔触批判忙碌虚耗的人生，呼吁走出事务缠身，在哲学沉思中与古今智者对话。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "seneca:work:moral-letters",
+      "title": "致卢基里乌斯道德书简",
+      "aliases": [],
+      "year": "62–65",
+      "maturity": "guided",
+      "description": "124 封经典哲学通信，围绕时间、友谊、贫富、逆境与直面死亡展开温和而犀利的斯多葛精神操练。",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

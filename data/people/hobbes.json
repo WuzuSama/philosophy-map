@@ -3,305 +3,104 @@
   "name": "霍布斯",
   "shortName": "霍布斯",
   "latin": "Thomas Hobbes",
-  "aliases": [],
+  "aliases": [
+    "托马斯·霍布斯"
+  ],
   "born": 1588,
   "died": 1679,
   "dates": "1588–1679",
   "era": "modern",
-  "maturity": "guided",
-  "summary": "",
+  "domain": "politics",
+  "maturity": "deep",
+  "summary": "近代政治哲学最具震撼力的建构者。霍布斯以几何演绎与机械唯物论重新审视人性，描绘出缺乏共同权力时“一切人对一切人的战争”的自然状态，从而论证个体出于理性自保相互订约、让渡权利以创立绝对主权者“利维坦”。",
   "source": "https://plato.stanford.edu/entries/hobbes/",
-  "color": "#b6c3da",
   "keywords": [
-    "主权",
     "自然状态",
-    "唯物论"
-  ],
-  "featuredWorkTitles": [
-    "利维坦",
-    "论公民"
+    "社会契约",
+    "利维坦主权",
+    "机械唯物论"
   ],
   "themes": [
     {
-      "id": "hobbes:sensation-reckoning",
-      "title": "感觉、语言与推理",
-      "guide": "",
+      "id": "hobbes:theme:state-of-nature",
+      "title": "自然状态与理性自保",
+      "guide": "人在体力与智力上大致平等，加上资源稀缺、互相猜忌与荣誉争夺，若无令人敬畏的共同权力，生命将陷入“孤独、贫困、卑污、残忍而短寿”的战争状态。",
       "workIds": [
-        "hobbes:work:de-corpore",
-        "hobbes:work:leviathan"
-      ],
-      "color": "#b0c9ef"
+        "hobbes:work:leviathan",
+        "hobbes:work:de-cive"
+      ]
     },
     {
-      "id": "hobbes:natural-condition",
-      "title": "自然状态与结社",
-      "guide": "",
+      "id": "hobbes:theme:sovereign-contract",
+      "title": "社会契约与不可分割的主权",
+      "guide": "人们相互订约授权一位代表所有人格的主权者“利维坦”；没有刀剑的契约只是空话，唯有统一绝对的公共主权才能确保和平与法治。",
       "workIds": [
-        "hobbes:work:de-cive",
-        "hobbes:work:leviathan"
-      ],
-      "color": "#d9af8c"
+        "hobbes:work:leviathan",
+        "hobbes:work:de-cive"
+      ]
     },
     {
-      "id": "hobbes:covenant-sovereign",
-      "title": "自然法、契约与主权",
-      "guide": "",
+      "id": "hobbes:theme:materialism",
+      "title": "机械唯物论与语言约定",
+      "guide": "反驳经院“无形实体”概念，主张宇宙中一切存在皆为运动着的物体，感觉、欲望与推理皆可还原为物理运动与语词计算。",
       "workIds": [
         "hobbes:work:leviathan"
-      ],
-      "color": "#beb1de"
-    },
-    {
-      "id": "hobbes:liberty-protection",
-      "title": "自由、自保与服从",
-      "guide": "",
-      "workIds": [
-        "hobbes:work:leviathan"
-      ],
-      "color": "#9dc6c0"
-    },
-    {
-      "id": "hobbes:religion-public-authority",
-      "title": "宗教权威与公共秩序",
-      "guide": "",
-      "workIds": [
-        "hobbes:work:leviathan"
-      ],
-      "color": "#d3a9b6"
+      ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "hobbes:work:de-corpore",
-      "title": "论物体",
-      "aliases": [
-        "De Corpore",
-        "论物体学"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "通过定义、推理和因果解释来界定哲学，进而讨论物体、运动和感觉可以怎样研究。",
-      "source": "https://archive.org/details/b30335838",
-      "readingNote": {
-        "title": "论物体",
-        "summary": "通过定义、推理和因果解释来界定哲学，进而讨论物体、运动和感觉可以怎样研究。",
-        "location": "第一部第1、5–6章",
-        "closeReading": "用第6章的几何和物理例子，检验何时能从生成步骤严格推出结果，何时需要据观察比较多种可能原因。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "hobbes:work:de-corpore:volume:1",
-          "kind": "volume",
-          "name": "第一部 · 计算或逻辑",
-          "title": "《论物体》第一部 · 计算或逻辑",
-          "location": "",
-          "text": "",
-          "reference": "https://homepages.uc.edu/~martinj/Spinoza_%26_Hobbes/English/Hobbes%20-%20De%20Corpore%20-%20English.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第一部 · 计算或逻辑",
-            "summary": "从名称、命题和推论进入哲学方法。",
-            "location": "第1–6章",
-            "closeReading": "比较第1章的合成与分解同第6章的分析与综合，区分名称组合、数量运算和从生成方式推出性质。",
-            "sources": []
-          }
-        },
-        {
-          "id": "hobbes:work:de-corpore:volume:2",
-          "kind": "volume",
-          "name": "第二部 · 哲学的首要原理",
-          "title": "《论物体》第二部 · 哲学的首要原理",
-          "location": "",
-          "text": "",
-          "reference": "https://archive.org/details/b30335838",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第二部 · 哲学的首要原理",
-            "summary": "讨论空间、时间、物体、偶性与因果的基本含义。",
-            "location": "第7–14章",
-            "closeReading": "先读第7章思想中表象的角色，再读第8章物体与偶性的区分。两个章节分别厘清空间时间观念和物体的定义。",
-            "sources": []
-          }
-        },
-        {
-          "id": "hobbes:work:de-corpore:volume:3",
-          "kind": "chapter",
-          "name": "第三、四部 · 运动与物理学",
-          "title": "《论物体》第三、四部 · 运动与物理学",
-          "location": "",
-          "text": "",
-          "reference": "https://archive.org/details/b30335838",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第三、四部 · 运动与物理学",
-            "summary": "运用运动、冲击和机制解释感性现象。",
-            "location": "第15–30章",
-            "closeReading": "从第25章感觉与动物运动回读《利维坦》第1章，比较接触外物、运动传递与有感觉者实际经历到的表象。",
-            "sources": []
-          }
-        }
-      ]
-    },
-    {
       "id": "hobbes:work:de-cive",
       "title": "论公民",
-      "aliases": [
-        "De Cive",
-        "论公民及政府"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "从自由、统治和宗教三个层次研究政治联合怎样形成、它如何发挥权威。",
+      "aliases": [],
+      "year": "1642",
+      "maturity": "guided",
+      "description": "拉丁文政治哲学体系首作，简明勾勒自然状态、自然法与主权国家的三部曲论证。",
       "source": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm",
-      "readingNote": {
-        "title": "论公民",
-        "summary": "从自由、统治和宗教三个层次研究政治联合怎样形成、它如何发挥权威。",
-        "location": "第一部第1章 §2，第二部第5–6章",
-        "closeReading": "用结社动机的分析检验共同意志如何成立，再比较《利维坦》第16–17章新增的代理和授权词汇。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "hobbes:work:de-cive:volume:1",
-          "kind": "volume",
-          "name": "第一部 · 自由",
-          "title": "《论公民》第一部 · 自由",
-          "location": "",
-          "text": "",
-          "reference": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第一部 · 自由",
-            "summary": "从没有政治联合的处境进入自然法。",
-            "location": "第1–4章",
-            "closeReading": "第1章把朋友交往的事实与政治社会成立的理由分开。接读第2–3章，区分自然权利、自然法和对他人的履约义务。",
-            "sources": []
-          }
-        },
-        {
-          "id": "hobbes:work:de-cive:volume:2",
-          "kind": "volume",
-          "name": "第二部 · 统治",
-          "title": "《论公民》第二部 · 统治",
-          "location": "",
-          "text": "",
-          "reference": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第二部 · 统治",
-            "summary": "由联合的形成和主权的性质过渡到统治者的职责、法律和刑罚。",
-            "location": "第5–14章",
-            "closeReading": "把第5章的联合和第6章的主权放在一起读，留意许多私人意愿如何构成能执行的公共决定。",
-            "sources": []
-          }
-        },
-        {
-          "id": "hobbes:work:de-cive:volume:3",
-          "kind": "volume",
-          "name": "第三部 · 宗教",
-          "title": "《论公民》第三部 · 宗教",
-          "location": "",
-          "text": "",
-          "reference": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第三部 · 宗教",
-            "summary": "以自然、旧约和新约为线索讨论上帝之国。",
-            "location": "第15–18章",
-            "closeReading": "沿着法律怎样获知、谁能解释、谁能落实的顺序读第15章，再与《利维坦》第三部关于基督教国家的分析对读。",
-            "sources": []
-          }
-        }
-      ]
+      "readingNote": null,
+      "sections": []
     },
     {
       "id": "hobbes:work:leviathan",
       "title": "利维坦",
-      "aliases": [
-        "Leviathan",
-        "利維坦"
-      ],
-      "year": "",
+      "aliases": [],
+      "year": "1651",
       "maturity": "deep",
-      "description": "由感知、欲望与语言进入自然状态、国家授权以及宗教权威。全书追问公共裁决如何获得能够保护人的实际力量。",
+      "description": "近代社会契约论与主权国家学说的巅峰经典，以严密几何逻辑从感官人性一路推演出人造巨兽国家机器。",
+      "edition": "全四部：论人类、论国家、论基督教国家、论黑暗王国",
       "source": "https://www.earlymoderntexts.com/authors/hobbes",
-      "readingNote": {
-        "title": "利维坦",
-        "summary": "由感知、欲望与语言进入自然状态、国家授权以及宗教权威。全书追问公共裁决如何获得能够保护人的实际力量。",
-        "location": "第13–18、21、26章",
-        "closeReading": "依次分清寻求和平的理由、相互授权组成国家的程序和服从的条件，再回到第16章，沿着代表与授权者的区分解释公共行为如何归属。",
-        "sources": []
-      },
+      "readingNote": null,
       "sections": [
         {
-          "id": "hobbes:work:leviathan:volume:1",
-          "kind": "volume",
-          "name": "第一部 · 论人",
-          "title": "《利维坦》第一部 · 论人",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf",
+          "id": "hobbes:work:leviathan:sec:ch13",
+          "kind": "chapter",
+          "name": "第13章·自然状态与战争",
+          "title": "《利维坦》第13章·自然状态与战争",
+          "location": "第一部第13章",
+          "text": "从自然平等推出竞争、猜疑与荣誉三大冲突根源，揭示无政府自然状态并非和平田园，而是随时爆发暴力的战争状态。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "第一部 · 论人",
-            "summary": "从感觉、想象与言词推进到自然状态、自然法和人格。",
-            "location": "第1–16章",
-            "closeReading": "先读第1、5章的感觉和推理，再读第13–16章。第13章解释失去公共担保的处境，第14–15章提出求和平与守约的原则，第16章的授权概念为建国做准备。",
-            "sources": []
-          }
+          "readingNote": null
         },
         {
-          "id": "hobbes:work:leviathan:volume:2",
-          "kind": "volume",
-          "name": "第二部 · 论国家",
-          "title": "《利维坦》第二部 · 论国家",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part2.pdf",
+          "id": "hobbes:work:leviathan:sec:ch14-15",
+          "kind": "chapter",
+          "name": "第14–15章·自然权利与自然法",
+          "title": "《利维坦》第14–15章·自然权利与自然法",
+          "location": "第一部第14–15章",
+          "text": "严格区分无拘束的“自然权利”（自我保存自由）与理性戒律“自然法”（寻求和平、相互放弃权利与信守契约）。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "第二部 · 论国家",
-            "summary": "讨论国家的制定、主权、臣民自由与法律裁断。",
-            "location": "第17–31章",
-            "closeReading": "把第17章的建国公式同第18章的主权权利、第21章的臣民自由对读。最后读第26章，找出自然法、民法与有权解释法律的人如何接合。",
-            "sources": []
-          }
+          "readingNote": null
         },
         {
-          "id": "hobbes:work:leviathan:volume:3",
-          "kind": "volume",
-          "name": "第三部 · 论基督教国家",
-          "title": "《利维坦》第三部 · 论基督教国家",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part3.pdf",
+          "id": "hobbes:work:leviathan:sec:ch17-18",
+          "kind": "chapter",
+          "name": "第17–18章·利维坦主权的创立",
+          "title": "《利维坦》第17–18章·利维坦主权的创立",
+          "location": "第二部第17–18章",
+          "text": "阐明众人通过相互订约授权单一主权代表者，赋予其立法、司法与和平战争的不可分割权能，以换取持久安全。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "第三部 · 论基督教国家",
-            "summary": "考察启示、圣经解释、教会和公共权柄的归属。",
-            "location": "第32–43章",
-            "closeReading": "从第42章追踪教会与国家的权柄。分别辨认讲道、劝说与惩罚，再问谁有权作出对臣民具有法律拘束力的决定。",
-            "sources": []
-          }
-        },
-        {
-          "id": "hobbes:work:leviathan:volume:4",
-          "kind": "volume",
-          "name": "第四部 · 论黑暗的王国",
-          "title": "《利维坦》第四部 · 论黑暗的王国",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part4.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第四部 · 论黑暗的王国",
-            "summary": "检视释经错误、异教传统与经院语言。",
-            "location": "第44–47章",
-            "closeReading": "第46章把语言误用与经院论证联系起来，第47章追问哪些利益会推动某些教义长期流传。可以回看第一部关于定义与言词误用的分析。",
-            "sources": []
-          }
+          "readingNote": null
         }
       ]
     }

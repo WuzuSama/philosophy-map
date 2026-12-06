@@ -3,63 +3,35 @@
   "name": "马基雅维利",
   "shortName": "马基雅维利",
   "latin": "Niccolò Machiavelli",
-  "aliases": [],
+  "aliases": [
+    "尼可洛·马基雅维利"
+  ],
   "born": 1469,
   "died": 1527,
   "dates": "1469–1527",
   "era": "renaissance",
-  "maturity": "guided",
-  "summary": "",
+  "domain": "politics",
+  "maturity": "catalog",
+  "summary": "近代政治哲学的分水岭。马基雅维利决然告别古典“理想城邦”与基督教君主镜鉴，直面权力运行的“有效真实”，一方面在《君主论》中冷峻分析新君主驾驭命运的政治技艺，另一方面在《李维史论》中热情捍卫罗马式自由共和国。",
   "source": "https://plato.stanford.edu/entries/machiavelli/",
-  "color": "#a9c5df",
   "keywords": [
-    "自由",
-    "权力",
-    "政体"
-  ],
-  "featuredWorkTitles": [
-    "君主论",
-    "论李维"
+    "政治现实主义",
+    "德能与命运",
+    "共和自由"
   ],
   "themes": [
     {
-      "id": "machiavelli:power-fortune",
-      "title": "新政权、声誉与时运",
-      "guide": "",
+      "id": "machiavelli:theme:virtu-fortuna",
+      "title": "有效真实、政治德能与命运",
+      "guide": "政治判断不能建立在“人应当如何生活”的幻想上；统治者须凭敏锐决断的政治德能（virtù）对抗无常命运（fortuna），必要时必须懂得“如何不为善”。",
       "workIds": [
-        "machiavelli:work:prince"
+        "machiavelli:work:the-prince"
       ]
     },
     {
-      "id": "machiavelli:republic-liberty",
-      "title": "共和自由与公民冲突",
-      "guide": "",
-      "workIds": [
-        "machiavelli:work:discourses"
-      ],
-      "color": "#bfb0dc"
-    },
-    {
-      "id": "machiavelli:arms-and-republic",
-      "title": "用兵、依赖与公民的武备",
-      "guide": "",
-      "workIds": [
-        "machiavelli:work:prince",
-        "machiavelli:work:discourses"
-      ]
-    },
-    {
-      "id": "machiavelli:religion-and-civic-order",
-      "title": "公民宗教、誓言与秩序",
-      "guide": "",
-      "workIds": [
-        "machiavelli:work:discourses"
-      ]
-    },
-    {
-      "id": "machiavelli:constitutional-change",
-      "title": "混合政制与制度腐化",
-      "guide": "",
+      "id": "machiavelli:theme:republican-freedom",
+      "title": "共和自由与制度冲突活力",
+      "guide": "颠覆传统视党争为祸患的观念，论证罗马平民与贵族之间的合法制度博弈恰恰催生了守护自由的良法与护民官制。",
       "workIds": [
         "machiavelli:work:discourses"
       ]
@@ -68,114 +40,28 @@
   "themeRelations": [],
   "works": [
     {
-      "id": "machiavelli:work:prince",
+      "id": "machiavelli:work:the-prince",
       "title": "君主论",
-      "aliases": [
-        "Il Principe",
-        "The Prince"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "按政权取得方式、统治判断与时运安排政治论证。",
+      "aliases": [],
+      "year": "1513（1532出版）",
+      "maturity": "guided",
+      "description": "近代现实主义政治学奠基作，犀利剖析君主国兴衰、军队自主、爱戴与畏惧、守信与权变以及德能抗衡命运。",
       "source": "https://www.marxists.org/reference/archive/machiavelli/works/prince/",
-      "readingNote": {
-        "title": "君主论",
-        "summary": "按政权取得方式、统治判断与时运安排政治论证。",
-        "location": "第6–7、15–19、25章",
-        "closeReading": "区分建立权威、市场般流通的名声与实质支持，检查哪些安排在有利条件消失时依旧可用。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "machiavelli:work:prince:volume:1",
-          "kind": "chapter",
-          "name": "新政权的不稳",
-          "title": "《君主论》新政权的不稳",
-          "location": "",
-          "text": "",
-          "reference": "https://www.marxists.org/reference/archive/machiavelli/works/prince/",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "新政权的不稳",
-            "summary": "比较继承、个人能力、他人力量与偶然机会。",
-            "location": "第1–11章",
-            "closeReading": "并读第6、7章，记录谁提供行动的工具，谁能在创始者失去支持时继续维持安排。",
-            "sources": []
-          }
-        },
-        {
-          "id": "machiavelli:work:prince:volume:2",
-          "kind": "chapter",
-          "name": "事实、名声与时运",
-          "title": "《君主论》事实、名声与时运",
-          "location": "",
-          "text": "",
-          "reference": "https://www.marxists.org/reference/archive/machiavelli/works/prince/",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "事实、名声与时运",
-            "summary": "进入品格、信任、民意及不可完全控制的情势。",
-            "location": "第15–19、25章",
-            "closeReading": "顺着第15章的读法进入第17–19章，再看第25章的洪水比喻如何要求提前行动。",
-            "sources": []
-          }
-        }
-      ]
+      "readingNote": null,
+      "sections": []
     },
     {
       "id": "machiavelli:work:discourses",
-      "title": "论李维",
+      "title": "论李维罗马史前十卷",
       "aliases": [
-        "论李维罗马史前十卷",
-        "Discourses on Livy"
+        "李维史论"
       ],
-      "year": "",
-      "maturity": "deep",
-      "description": "借罗马上升、共和国法律与公民行动追问自由何以维持。",
+      "year": "约1517（1531出版）",
+      "maturity": "guided",
+      "description": "系统阐发近代共和主义的经典，探讨共和国的创立、混合宪制、阶级制衡、宗教的公民功能与腐化防范。",
       "source": "https://rosenfels.org/pll-v5/pdf/Machiavelli_0076-02_EBk_v5.pdf",
-      "readingNote": {
-        "title": "论李维",
-        "summary": "借罗马上升、共和国法律与公民行动追问自由何以维持。",
-        "location": "第一卷第4–7、9章，第三卷第1章",
-        "closeReading": "把共和派对自由的条件拆成权力分配、处理争端的程序和政治共同体面对衰败的应对。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "machiavelli:work:discourses:volume:1",
-          "kind": "chapter",
-          "name": "制度怎样处理冲突",
-          "title": "《论李维》制度怎样处理冲突",
-          "location": "",
-          "text": "",
-          "reference": "https://rosenfels.org/pll-v5/pdf/Machiavelli_0076-02_EBk_v5.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "制度怎样处理冲突",
-            "summary": "将罗马不同集团的对抗转化为关于共和自由的论证。",
-            "location": "第一卷第2、4–7章",
-            "closeReading": "先列元老和平民追求的不同目标，再追踪保民官与公开控告怎样把冲突带回制度。",
-            "sources": []
-          }
-        },
-        {
-          "id": "machiavelli:work:discourses:volume:2",
-          "kind": "chapter",
-          "name": "非常行动与再建",
-          "title": "《论李维》非常行动与再建",
-          "location": "",
-          "text": "",
-          "reference": "https://rosenfels.org/pll-v5/pdf/Machiavelli_0076-02_EBk_v5.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "非常行动与再建",
-            "summary": "将创制制度的特殊权力与周期性恢复原则并读。",
-            "location": "第一卷第9章，第三卷第1章",
-            "closeReading": "在罗慕路斯一例里问特别权力留下了什么制度。第三卷则转向成熟共同体何以需要定期修复。",
-            "sources": []
-          }
-        }
-      ]
+      "readingNote": null,
+      "sections": []
     }
   ]
 }

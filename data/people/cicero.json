@@ -1,0 +1,93 @@
+{
+  "id": "cicero",
+  "name": "西塞罗",
+  "shortName": "西塞罗",
+  "latin": "Marcus Tullius Cicero",
+  "aliases": [
+    "马库斯·图利乌斯·西塞罗"
+  ],
+  "born": -106,
+  "died": -43,
+  "dates": "前106–前43",
+  "era": "ancient",
+  "domain": "politics",
+  "maturity": "catalog",
+  "summary": "罗马共和国最重要的政治哲学家与文化桥梁。西塞罗以优美拉丁文系统转译并评述希腊各派哲学，将斯多葛自然法、混合政体与公民义务融为一体，深刻塑造了奥古斯丁、文艺复兴人文主义与近代宪政思想。",
+  "source": "https://plato.stanford.edu/entries/cicero/",
+  "keywords": [
+    "自然法",
+    "共和国",
+    "公民义务",
+    "拉丁哲学语言"
+  ],
+  "themes": [
+    {
+      "id": "cicero:theme:natural-law-republic",
+      "title": "普遍自然法与共和国正义",
+      "guide": "主张“真正的法律是与自然一致的正确理性”，普适于一切民族与时代；国家（res publica）不是君主私产，而是基于法权共识与共同利益的公民共同体。",
+      "workIds": [
+        "cicero:work:de-re-publica",
+        "cicero:work:de-legibus"
+      ]
+    },
+    {
+      "id": "cicero:theme:duties-honestum",
+      "title": "公共义务与道义优于功利",
+      "guide": "在《论义务》中剖析道义（honestum）与实用利益（utile）的冲突，论证真正持久的利益绝不可能违背正义与诚信。",
+      "workIds": [
+        "cicero:work:de-officiis"
+      ]
+    },
+    {
+      "id": "cicero:theme:academic-dialogue",
+      "title": "学园怀疑论与跨学派对话",
+      "guide": "以宽松怀疑论立场并置斯多葛、伊壁鸠鲁与逍遥学派论辩，为后世保存了大量希腊化哲学一手资料并创立拉丁哲学术语体系。",
+      "workIds": [
+        "cicero:work:de-finibus"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "cicero:work:de-re-publica",
+      "title": "论共和国",
+      "aliases": [],
+      "year": "前54–前51",
+      "maturity": "guided",
+      "description": "以罗马宪政为典范阐发混合政体优势与公民公共精神，末卷“西庇阿之梦”歌颂为国尽责者的永恒归宿。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "cicero:work:de-legibus",
+      "title": "论法律",
+      "aliases": [],
+      "year": "约前52",
+      "maturity": "guided",
+      "description": "系统阐明高于成文法的普遍理性自然法，奠定西方自然法与法理学传统基石。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "cicero:work:de-finibus",
+      "title": "论善恶之极",
+      "aliases": [],
+      "year": "前45",
+      "maturity": "guided",
+      "description": "以对话体系统比较并评析伊壁鸠鲁派、斯多葛派与柏拉图—亚里士多德传统关于最高善的争论。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "cicero:work:de-officiis",
+      "title": "论义务",
+      "aliases": [],
+      "year": "前44",
+      "maturity": "guided",
+      "description": "西塞罗临终致子之作，探讨公民四枢德、诚信与公共责任，成为中世纪与近代欧洲最具影响力的伦理政治读本之一。",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

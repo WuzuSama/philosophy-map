@@ -3,1180 +3,137 @@
   "name": "奥古斯丁",
   "shortName": "奥古斯丁",
   "latin": "Augustine of Hippo",
-  "aliases": [],
+  "aliases": [
+    "希波的奥古斯丁",
+    "圣奥古斯丁"
+  ],
   "born": 354,
   "died": 430,
   "dates": "354–430",
   "era": "medieval",
-  "maturity": "guided",
-  "summary": "",
+  "domain": "religion",
+  "maturity": "deep",
+  "summary": "拉丁教父哲学巅峰与西方“内在自我”的发现者。奥古斯丁创造性融汇新柏拉图主义与基督教神学，对时间的主观延展、恶作为善的匮乏、意志分裂、光照认识论及人类历史意义的剖析，深远塑造了中世纪与笛卡尔之后的近代哲学。",
   "source": "https://plato.stanford.edu/entries/augustine/",
-  "color": "#db9c9a",
   "keywords": [
-    "意志",
     "时间",
-    "恶"
-  ],
-  "featuredWorkTitles": [
-    "忏悔录",
-    "上帝之城"
+    "自由意志",
+    "恶的缺失",
+    "双城记"
   ],
   "themes": [
     {
-      "id": "augustine:self",
-      "title": "灵魂、自知与复活",
-      "guide": "",
+      "id": "augustine:theme:inwardness-time",
+      "title": "内在自我、记忆与时间延展",
+      "guide": "在《忏悔录》中向内审视记忆深渊，并提出著名的“时间即心灵的延展”（记忆过去、注意当下、期待未来），打破纯物理时间观。",
       "workIds": [
-        "augustine:work:trinity",
-        "augustine:work:city"
-      ],
-      "color": "#d8a8a2"
-    },
-    {
-      "id": "augustine:memory",
-      "title": "记忆、经验与符号",
-      "guide": "",
-      "workIds": [
-        "augustine:work:confessions",
-        "augustine:work:doctrine"
-      ],
-      "color": "#aeb4dc"
-    },
-    {
-      "id": "augustine:time",
-      "title": "受造、时间与恶",
-      "guide": "",
-      "workIds": [
-        "augustine:work:handbook",
         "augustine:work:confessions"
-      ],
-      "color": "#c9b386"
+      ]
     },
     {
-      "id": "augustine:will",
-      "title": "意志、选择与恩典",
-      "guide": "",
+      "id": "augustine:theme:evil-will",
+      "title": "恶的匮乏说与自由意志",
+      "guide": "反驳摩尼教善恶二元论，论证上帝所造皆善，恶不是独立实体而是善的缺损；道德恶源自受造物自由意志背离最高善而转向低级事物。",
       "workIds": [
         "augustine:work:free-choice",
-        "augustine:work:grace",
         "augustine:work:confessions"
-      ],
-      "color": "#9dc9bd"
+      ]
     },
     {
-      "id": "augustine:love",
-      "title": "爱的秩序与最终目的",
-      "guide": "",
+      "id": "augustine:theme:two-cities",
+      "title": "上帝之城与历史神学",
+      "guide": "罗马陷落之际撰写《上帝之城》，以“爱上帝至于轻己”与“爱己至于轻上帝”划分两种历史共同体，奠定西方线性历史哲学原型。",
       "workIds": [
-        "augustine:work:doctrine",
-        "augustine:work:city"
-      ],
-      "color": "#dfbe8e"
+        "augustine:work:city-of-god"
+      ]
     },
     {
-      "id": "augustine:politics",
-      "title": "共同体、秩序与和平",
-      "guide": "",
+      "id": "augustine:theme:truth-certainty",
+      "title": "“即使我受骗，我也存在”与神圣光照",
+      "guide": "提前千余年以反怀疑论论证确立自我存在的不可怀疑性（Si fallor, sum），并主张人类理智凭内在永恒真理之光照见必然知识。",
       "workIds": [
-        "augustine:work:city"
-      ],
-      "color": "#a5bdd3"
+        "augustine:work:free-choice",
+        "augustine:work:on-trinity"
+      ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "augustine:work:trinity",
-      "title": "论三位一体",
-      "aliases": [
-        "De Trinitate",
-        "On the Trinity"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "在神学论证之外，以心灵的自知及记忆、理解、意志的统一作为比拟。",
-      "source": "https://www.newadvent.org/fathers/130101.htm",
-      "readingNote": {
-        "title": "自知可以在何种意义上帮助读者理解三位一体",
-        "summary": "前几卷试图说明经文怎样表达神的关系和显现，再逐步转入爱、知识、记忆、理解和意志。人的心灵在其中提供若干能检查的类比，末卷列出由被造的有限心灵推及神的限制。",
-        "location": "VIII–X、XIV、XV",
-        "closeReading": "先独立阅读第十卷的反怀疑和记忆、理解、意志的统一，问各论据能够成立到哪里。再看这个认识为何有助于神学讨论，以及用了哪些与日常活动不同的条件。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "augustine:work:trinity:volume:1",
-          "kind": "volume",
-          "name": "第一卷",
-          "title": "《论三位一体》第一卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/130101.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "怎样规定问题并理解子与父的关系",
-            "summary": "奥古斯丁以经文和信仰规则提出难题，尤其要解释为什么有些经句把子说得与父同等，有些则写成较低的地位。",
-            "location": "第 1–4、7、11–14 章",
-            "closeReading": "同时查看涉及神性与涉及道成肉身处境的论述。解释冲突首先要区分语句据以成立的方面。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:trinity:volume:2",
-          "kind": "volume",
-          "name": "第二卷",
-          "title": "《论三位一体》第二卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/130102.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "可见显现对不可见神性说明什么",
-            "summary": "从差遣与显现的语句进入讨论，比较旧约中可感事物何以显明神。人的看见未必能直接决定是哪一位或表明其神性有变化。",
-            "location": "参看讨论差遣与旧约显现各段",
-            "closeReading": "把经文叙述中的媒介同被表明者的本性分开。这样读也可以看清「被差遣」是否一定意味着较低地位。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:trinity:volume:3",
-          "kind": "volume",
-          "name": "第三卷",
-          "title": "《论三位一体》第三卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/130103.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "媒介怎样承担神圣显现",
-            "summary": "接续前卷追问显现以什么方式发生，讨论可见的受造媒介及天使可扮演的角色。自然现象与具有特殊启示意义的事件在论证中进到不同层次。",
-            "location": "参看论受造物、天使与奇事的讨论",
-            "closeReading": "对一个人属意图如何藉身体表现的类比，能帮助读者分清调动媒介与自己变成那个媒介。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:trinity:volume:4",
-          "kind": "volume",
-          "name": "第四卷",
-          "title": "《论三位一体》第四卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/130104.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "中介、修复与差遣",
-            "summary": "转到道成肉身在时间中的工作、基督作为中介及人的修复。作者借一与多、生命与死亡等关系讲清这种修复的作用，并继续解释子和圣灵的差遣。",
-            "location": "参看中介之死与圣灵差遣各段",
-            "closeReading": "区分在历史中显明一者是谁，与使其实际成为那一位。差遣应和关系一同理解。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:trinity:volume:5",
-          "kind": "volume",
-          "name": "第五卷",
-          "title": "《论三位一体》第五卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/130105.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "谈论神的实有与彼此关系",
-            "summary": "若神不发生变化，父和子这样的称谓仍可真实表达互相关系。本卷检验什么可在不以某一对象为参照时说，什么只有在关系中才成立。",
-            "location": "第 5–7、11–16 章",
-            "closeReading": "区分关系和会得失的偶性。论证要保留称谓的实义，同时解释这些关系为何不会让神像可变的事物那样取得新属性。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:trinity:volume:6",
-          "kind": "volume",
-          "name": "第六卷",
-          "title": "《论三位一体》第六卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/130106.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "智慧与同等性",
-            "summary": "从一些经文怎样称子为上帝的智慧和能力出发，追问父是否也可称智慧，以及把智慧归于子能否仍保留父与子的同等。",
-            "location": "参看论子为能力与智慧，以及卷末论痕迹的各段",
-            "closeReading": "一方面追踪称谓的指向，另一方面注意共享的神性如何限制对「具备某一性质」的理解。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:trinity:volume:7",
-          "kind": "volume",
-          "name": "第七卷",
-          "title": "《论三位一体》第七卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/130107.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "共同本质与「三位」的用语",
-            "summary": "沿着父、子都称智慧的问题，讨论如何既言共同的本性，也能指称三个有别的位格。奥古斯丁特别留意希腊语与拉丁语的名称怎样给解释造成限制。",
-            "location": "参看论本质、实体和位格名称的各段",
-            "closeReading": "读计数的讨论时先问在数什么。本体属性的共同性和具体称谓的区别不可移用同一种普通分类方法。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:trinity:volume:8",
-          "kind": "volume",
-          "name": "第八卷",
-          "title": "《论三位一体》第八卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/130108.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "正义与爱如何成为进入问题的路径",
-            "summary": "由神的同等性转向人可以如何认识所信者。作者从识别正义、爱他人及爱本身进入，逐步把内在经验当作审查三重关系的材料。",
-            "location": "参看从正义与兄弟之爱转向爱者、所爱和爱的段落",
-            "closeReading": "此处的三重项为进一步考察提供初步例子。爱产生何种关联，与三位一体本身不可直接按一个人爱另一个人的结构等同。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:trinity:volume:9",
-          "kind": "volume",
-          "name": "第九卷",
-          "title": "《论三位一体》第九卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/130109.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "心灵、对自身的知识与自爱",
-            "summary": "把爱者与所爱可以是同一个人的情形用在心灵上，追问心灵怎样认识和爱自己。进一步处理内在的认识如何产生可被称为心灵之言的内容。",
-            "location": "第 2–5、10–12 章",
-            "closeReading": "心灵认识外物时可能只掌握局部。改为认识自身后，要问认识的对象和承担认识的整体有怎样的关系。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:trinity:volume:10",
-          "kind": "volume",
-          "name": "第十卷",
-          "title": "《论三位一体》第十卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/130110.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "怀疑怎样表明心灵正在使用能力",
-            "summary": "本卷从心灵渴望认识自己转入它可以确信的活动。即使还在怀疑心灵由什么构成，怀疑本身也依赖记忆所疑之事、理解正在怀疑和希望确实知道。",
-            "location": "第 10–11 章",
-            "closeReading": "第 10 章从活动得出可确信之处。第 11 章转到记忆、理解和意志怎样可互相指向，同时同属一个生命。两个推论承担不同工作。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:trinity:volume:11",
-          "kind": "volume",
-          "name": "第十一卷",
-          "title": "《论三位一体》第十一卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/130111.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "从视觉经验检验三项活动",
-            "summary": "转向较容易观察的外在感知，区分可见对象、视觉获得的形态和将注意力引到对象的意向。对象离开后，又可从记忆和形象考察类似关联。",
-            "location": "参看讨论眼前之物与对象离开后的各段",
-            "closeReading": "可以先看面前一物又转开眼睛，分清什么消失、什么能在回想中再现、何种活动将其提到注意之中。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:trinity:volume:12",
-          "kind": "volume",
-          "name": "第十二卷",
-          "title": "《论三位一体》第十二卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/130112.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "知识与智慧怎样各有任务",
-            "summary": "奥古斯丁在人的理性活动中区分面对变动事务的知识与指向较稳定事物的智慧。随后用创世故事检验这个区别怎样说明错误和内在活动。",
-            "location": "参看论时间事务、智慧及创世故事的各段",
-            "closeReading": "这里的区分旨在描述同一个人的不同任务。处理生活与行动条件的知识仍有适当用途。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:trinity:volume:13",
-          "kind": "volume",
-          "name": "第十三卷",
-          "title": "《论三位一体》第十三卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/130113.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "从幸福愿望转到信与盼望",
-            "summary": "从每个人如何想要幸福，以及希望幸福能持续到何时，追问信仰在现在如何参与人生的方向，再回到道成肉身与拯救。",
-            "location": "参看普遍的幸福愿望与基督的中介工作的各段",
-            "closeReading": "人人要幸福只是讨论起点。对所追求之物的理解、它有无失去的风险以及得到它的方式会造成不同选择。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:trinity:volume:14",
-          "kind": "volume",
-          "name": "第十四卷",
-          "title": "《论三位一体》第十四卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/130114.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "心灵怎样成为上帝的形象",
-            "summary": "较成熟的心灵形象不只发生在偶然一次自我注意中。它取决于一种可以记念、理解和爱的能力，也涉及这能力究竟怎样转向上帝。",
-            "location": "第 6–8、12–15 章",
-            "closeReading": "区分持续具备的能力、当下实际使用及能力得以更新。由此可在自知的分析和神学修复之间读出关系。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:trinity:volume:15",
-          "kind": "volume",
-          "name": "第十五卷",
-          "title": "《论三位一体》第十五卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/130115.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "内在之言可以类比到什么程度",
-            "summary": "末卷回顾各种三重关系，以心灵中的知识和内在之言帮助理解，同时主动枚举受造心灵类比的局限。有限心灵的学习、修正与时间次序不宜照搬到神。",
-            "location": "参看对内在之言、圣灵与爱的讨论",
-            "closeReading": "把实际发出的语词与先有的理解区分，再检查这一区分能说明「言」的哪个方面。由比拟走向辨认差异是末卷论证的一部分。",
-            "sources": []
-          }
-        }
-      ]
+      "id": "augustine:work:free-choice",
+      "title": "论自由意志",
+      "aliases": [],
+      "year": "388–395",
+      "maturity": "guided",
+      "description": "以对话体系统回应“若上帝全善全能，恶从何来”，论证自由意志是道德责任的必要条件。",
+      "source": "https://www.augustinus.it/latino/libero_arbitrio/copertina.htm",
+      "readingNote": null,
+      "sections": []
     },
     {
       "id": "augustine:work:confessions",
       "title": "忏悔录",
-      "aliases": [
-        "告白录",
-        "Confessions",
-        "Confessiones"
-      ],
-      "year": "",
+      "aliases": [],
+      "year": "397–400",
       "maturity": "deep",
-      "description": "由叙事和祈祷过渡到对记忆、时间及《创世记》的探究。",
+      "description": "融精神自传与深刻哲思于一体的千古杰作，后四卷深入剖析记忆、语言学习、时间本质与创世秩序。",
+      "edition": "全十三卷",
       "source": "https://www.ccel.org/ccel/augustine/confessions/confessions.html",
-      "readingNote": {
-        "title": "为什么从一个人往日的经历写到记忆和时间",
-        "summary": "前九卷叙述欲望、求知与转变中的经历。第十卷检查写作当下如何用记忆把握自己。第十一至十三卷经由《创世记》进一步思考过去、时间的开端及人的最终目的。",
-        "location": "II.4–10、VIII.9–12、X.8–17、XI.13–28",
-        "closeReading": "可以用偷梨、意志分裂和朗诵三处作线索。第一处追问欲望何以有吸引力；第二处检验人在同一时候能怎样想改变又不肯改变；第三处说明现在如何接到已过和未至。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "augustine:work:confessions:volume:1",
-          "kind": "volume",
-          "name": "第一卷",
-          "title": "《忏悔录》第一卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/110101.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "童年如何成为自我认识的证据",
-            "summary": "奥古斯丁从呼求上帝过渡到不会讲话的婴孩和初入学校的儿童。他把难以记住的生活与对其他婴孩的观察并置，又反问为何成人习惯严惩孩子的娱乐，却珍惜自己的竞赛。",
-            "location": "第 6–8、9–14 章",
-            "closeReading": "语言习得的段落从指点、声音和身体表达说起。它属于对欲望如何学习表达的回顾。紧接的学业记忆让读者看到，学习行为也受奖惩和成人期待引导。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:confessions:volume:2",
-          "kind": "volume",
-          "name": "第二卷",
-          "title": "《忏悔录》第二卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/110102.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "偷梨为什么成为一个难题",
-            "summary": "年轻的奥古斯丁和同伴偷梨，最后把梨扔给猪。他强调自己手边原本有更好的梨，借此追问坏行为的吸引力是物品、逾越本身，还是伙伴关系。",
-            "location": "第 4–10 章",
-            "closeReading": "叙述者先排除口腹之欲等浅显动机，再问若只剩自己是否还会去偷。最后的迟疑使此事成为检验罪行和社交欲望关系的例子。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:confessions:volume:3",
-          "kind": "volume",
-          "name": "第三卷",
-          "title": "《忏悔录》第三卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/110103.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "对智慧的向往怎样引向另一套信念",
-            "summary": "在迦太基，戏剧、爱情与情绪反复纠缠。西塞罗《荷尔顿西乌斯》激发对智慧的渴望，奥古斯丁又因经文的表达方式和恶的难题转向摩尼教。",
-            "location": "第 2、4–7 章",
-            "closeReading": "把阅读引发的求真动机与随后接受的学说分开。读者可追踪他为什么期待能够回答恶的来源，以及这些期待怎样左右他判断一套宗教说法。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:confessions:volume:4",
-          "kind": "volume",
-          "name": "第四卷",
-          "title": "《忏悔录》第四卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/110104.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "哀悼从何暴露欲望的依托",
-            "summary": "好友去世后，熟悉地点变得难以忍受。自述借物体形象、人的爱与一切会变之物的不稳定，反省哀悼怎样显示自我依赖何物。卷末回顾早先以美和适合为题的著作。",
-            "location": "第 4–9、12–15 章",
-            "closeReading": "将对同一朋友的眷恋、原先期望不会中断的生活和他后来要求有稳定依托的神学结论分开。情绪叙述是推论的材料，还留下可以怎样爱会死的人这一问题。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:confessions:volume:5",
-          "kind": "volume",
-          "name": "第五卷",
-          "title": "《忏悔录》第五卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/110105.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "权威动摇后怎样比较新的解释",
-            "summary": "他发现有声名的福斯图斯擅长表达，却无力解决自己真正关心的自然哲学问题。后来在米兰听安布罗斯讲解，经文的解释方式改变了他对天主教的预先判断。",
-            "location": "第 3–7、13–14 章",
-            "closeReading": "看他在什么事实面前降低对一位教师的信任。安布罗斯段落呈现另一种变化，听众先被言说打动，逐步才发现自己批评过的字面解释并非唯一可能。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:confessions:volume:6",
-          "kind": "volume",
-          "name": "第六卷",
-          "title": "《忏悔录》第六卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/110106.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "为什么知道该改变仍难以决断",
-            "summary": "在米兰的生活把婚姻、职位与追求智慧放在一起。他一再构想朋友共同研究的生活，也一再因为对现实条件与习惯的不安搁置决定。",
-            "location": "第 6、11–16 章",
-            "closeReading": "醉酒乞丐使他比较有权势的焦虑与眼前的快乐。朋友项目和婚姻筹备则让抽象的善真正遇到财产、安排和长期习惯。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:confessions:volume:7",
-          "kind": "volume",
-          "name": "第七卷",
-          "title": "《忏悔录》第七卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/110107.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "恶不是某种独立实体的思路",
-            "summary": "转变的关键是能够设想非物体的存在，也开始把恶理解为本应具有的善遭到损坏。读柏拉图派著作与读保罗书信在自述中承担不同工作。",
-            "location": "第 5、9–13、20–21 章",
-            "closeReading": "若一物完全没有善，就失去可被损害的存在条件。另读第 9 与第 21 章，可看出他如何区分在柏拉图派作者那里得到的观念与他后来强调的基督教中介。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:confessions:volume:8",
-          "kind": "volume",
-          "name": "第八卷",
-          "title": "《忏悔录》第八卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/110108.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "明知该选，为什么不能一心愿意",
-            "summary": "维克托里努斯及他人转变的叙述逐步加重自我冲突。奥古斯丁发现让手动相对容易，让自己充分地愿意则困难。后面果园中读保罗一段交代叙事如何转折。",
-            "location": "第 5、8–12 章",
-            "closeReading": "第 9–10 章的关键在于命令和抗拒同属一个人。第 12 章另叙决定的发生。读者可以由此区分关于意志冲突的解释和关于个人为何改过的叙述。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:confessions:volume:9",
-          "kind": "volume",
-          "name": "第九卷",
-          "title": "《忏悔录》第九卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/110109.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "在一起的短暂观照与死亡",
-            "summary": "受洗后，自述聚焦母亲莫妮卡及她同奥古斯丁在奥斯提亚的谈话。两人在想象中由可感事物上升，然后要面对谈话结束以及她实际死亡的事实。",
-            "location": "第 6、10–13 章",
-            "closeReading": "两人试图描述短暂共同把握到的内容。紧随其后的哀悼和代祷，让读者比较本卷怎样推进第四卷已提出的死亡、爱和记忆问题。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:confessions:volume:10",
-          "kind": "volume",
-          "name": "第十卷",
-          "title": "《忏悔录》第十卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/110110.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "回忆何以还能接近过去经验",
-            "summary": "叙事转为检查正在写下忏悔时的自己。他考察不在场事物的形象、记得事务本身的不同方式、记得情感却不再有该情感，以及记忆在追求幸福中的作用。",
-            "location": "第 8–17、20–23 章",
-            "closeReading": "隔开记忆的运作与真的发生过什么。过去的悲伤作为现在能够描述的内容可以存留，当下却可能保持快乐。再观察他为何认为寻找已经失去的东西也须保留某种线索。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:confessions:volume:11",
-          "kind": "volume",
-          "name": "第十一卷",
-          "title": "《忏悔录》第十一卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/110111.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "已经消失的声音怎样被度量",
-            "summary": "本卷先从「创造之前」的提问辨认时间本身的开端，再检验人们如何比较一个较短与一个较长的声音。世界何时受造与人怎样测量，在这卷中是两个连续但各可独立追踪的问题。",
-            "location": "第 13–14、20、26–28 章",
-            "closeReading": "朗诵的例子中，读者事先期待整首歌，注意当前发声，记得此前音节。这个机制支持用心灵的伸展解释时长的把握，也避免把永恒设想为无限长的过去。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:confessions:volume:12",
-          "kind": "volume",
-          "name": "第十二卷",
-          "title": "《忏悔录》第十二卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/110112.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "一句创造叙述如何容纳几种合宜读法",
-            "summary": "奥古斯丁以「天与地」及未成形的质料为线索，区分文本可能指的对象及创造叙述的先后。他随后问，同样尊重经文的读者为什么可能给出不同理解。",
-            "location": "第 3–9、18、25–32 章",
-            "closeReading": "先区分质料在解释上可先于形式，与两个东西必须先后在时间里出现。卷末的解释宽容限于能同可认识的真理及经文目标一致的读法。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:confessions:volume:13",
-          "kind": "volume",
-          "name": "第十三卷",
-          "title": "《忏悔录》第十三卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/110113.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "六日叙述怎样成为内在生活的图景",
-            "summary": "末卷把《创世记》继续作为神学阐释的材料。受造存在的善、秩序、人的回转及安息可以借同一叙述相互阐明。",
-            "location": "第 4–9、24、35–38 章",
-            "closeReading": "重量与爱的图像表达的是爱把人带向其归处的倾向。它随后进入对安息的思想。将它理解成物理学因果律，会错过作者此处处理的精神趋向。",
-            "sources": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "augustine:work:doctrine",
-      "title": "论基督教教义",
-      "aliases": [
-        "论基督教教导",
-        "De doctrina christiana",
-        "On Christian Doctrine"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "从事物、符号和应当追求的终点出发，探讨如何读经和阐释。",
-      "source": "https://www.newadvent.org/fathers/120201.htm",
       "readingNote": null,
       "sections": [
         {
-          "id": "augustine:work:doctrine:volume:1",
+          "id": "augustine:work:confessions:sec:book1-8",
           "kind": "volume",
-          "name": "第一卷",
-          "title": "《论基督教教义》第一卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120201.htm",
+          "name": "第一至八卷·语言习得与意志分裂",
+          "title": "《忏悔录》第一至八卷·语言习得与意志分裂",
+          "location": "卷一至卷八",
+          "text": "从幼年借指称与模仿习得语言（后被维特根斯坦《哲学研究》开篇引为批判靶子）写起，直至米兰花园中经历意志自我撕裂与皈依。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "使用、享有与解释的方向",
-            "summary": "卷一先区分事物和符号，再问什么是爱所终止的善，什么东西在朝向那个善的过程中被使用。这个区分随后被用于解释怎样爱自己和邻人。",
-            "location": "第 2–5、22、26–29、35–36 章",
-            "closeReading": "旅行者把可帮助抵达目的地的东西错当成自身归宿，是一项独立判断错误。末段还以形成对上帝和邻人的爱为阅读经文的实践尺度。",
-            "sources": []
-          }
+          "readingNote": null
         },
         {
-          "id": "augustine:work:doctrine:volume:2",
+          "id": "augustine:work:confessions:sec:book10",
           "kind": "volume",
-          "name": "第二卷",
-          "title": "《论基督教教义》第二卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120202.htm",
+          "name": "第十卷·记忆宫殿与自我深渊",
+          "title": "《忏悔录》第十卷·记忆宫殿与自我深渊",
+          "location": "卷十",
+          "text": "将记忆描绘为浩瀚无垠的内在殿堂，追问人如何在遗忘中寻找早已隐伏于心灵深处的幸福与真理。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "烟、语词与阅读所需的技能",
-            "summary": "区分自然留下的迹象与被使用来传意的符号，然后考察阅读中出现陌生词、语言不熟和背景知识不足时怎么办。",
-            "location": "第 1–3、11–16 章",
-            "closeReading": "烟即使没有被故意点给谁看也能提示火。说出一个词则依靠能在双方之间反复使用的约定。只有分清符号的类型，才知道应查明哪一种关联。",
-            "sources": []
-          }
+          "readingNote": null
         },
         {
-          "id": "augustine:work:doctrine:volume:3",
+          "id": "augustine:work:confessions:sec:book11",
           "kind": "volume",
-          "name": "第三卷",
-          "title": "《论基督教教义》第三卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120203.htm",
+          "name": "第十一卷·永恒与时间之谜",
+          "title": "《忏悔录》第十一卷·永恒与时间之谜",
+          "location": "卷十一",
+          "text": "直面“创世之前上帝在做什么”的诘问，论证时间与世界同创，提出“时间是心灵之延展”的经典哲学分析。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "怎样判断一句话需要比喻解读",
-            "summary": "卷三把不清楚的标点、用词和是否应当按字面理解区分开来，形成一组辨认多义性的办法。后半讨论提科纽的诠释规则。",
-            "location": "第 2–5、10–16、30–37 章",
-            "closeReading": "语句字面上发生冲突时，要检查表达方式、上下文及是否合乎文本的爱与正当生活目标。推测有比喻以后还需说明如何从具体用词得到解释。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:doctrine:volume:4",
-          "kind": "volume",
-          "name": "第四卷",
-          "title": "《论基督教教义》第四卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120204.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "怎样让听众能够理解并行动",
-            "summary": "卷四从领会文本转向怎样把所理解的东西传达给人。作者比较教导、吸引注意与促进行动，并考察不同的文体要完成什么工作。",
-            "location": "第 5、10–12、18–23 章",
-            "closeReading": "能表达成艰深而漂亮的话，不等于使听众形成判断。朴素表达可以尤其适合解释，情绪更强的表达则可用于使已经明白的人愿意实行。",
-            "sources": []
-          }
+          "readingNote": null
         }
       ]
     },
     {
-      "id": "augustine:work:handbook",
-      "title": "信望爱手册",
-      "aliases": [
-        "教义手册",
-        "Enchiridion"
-      ],
-      "year": "",
+      "id": "augustine:work:on-trinity",
+      "title": "论三位一体",
+      "aliases": [],
+      "year": "399–419",
       "maturity": "guided",
-      "description": "围绕信、望、爱概述教义，其中前段以缺失解释恶如何出现。",
-      "source": "https://www.newadvent.org/fathers/1302.htm",
+      "description": "通过人类心灵中“记忆、理智与意志”的三重统一结构探寻神圣形象，并提出著名的反怀疑论自我确证论证。",
+      "source": "https://www.newadvent.org/fathers/130101.htm",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "augustine:work:free-choice",
-      "title": "论自由意志",
-      "aliases": [
-        "论意志的自由选择",
-        "De libero arbitrio"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "以对话讨论恶的责任、人的选择和上帝的预知如何相容。",
-      "source": "https://www.augustinus.it/latino/libero_arbitrio/copertina.htm",
-      "readingNote": null,
-      "sections": [
-        {
-          "id": "augustine:work:free-choice:volume:1",
-          "kind": "volume",
-          "name": "第一卷",
-          "title": "《论自由意志》第一卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_1_libro.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "自由意志如何牵涉作恶",
-            "summary": "对话首先分清作恶和遭受损害，随后问何种意欲使行动责任可以归给一个人。讨论从行为的外观返回行动者怎样依附不稳定的事物。",
-            "location": "第一卷开头及论欲望与意愿各段",
-            "closeReading": "同一种外在动作可以出现在不同责任条件下。对话想辨认可责之处，所以需要分别看欲望、选择和行为造成的后果。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:free-choice:volume:2",
-          "kind": "volume",
-          "name": "第二卷",
-          "title": "《论自由意志》第二卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_2_libro.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "为何给人可误用的自由",
-            "summary": "如果自由可能被用来作恶，为什么仍把它看成一种善？对话先追问有没有可靠的真理尺度，再把自由放在人能够正当地生活的条件中考察。",
-            "location": "第二卷第 3–15 章及卷末",
-            "closeReading": "两个人可以共同明白一条算术关系而不用各自创造它。共同把握的稳定真理是论证材料，与自由意志本身怎样被评价是后一阶段。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:free-choice:volume:3",
-          "kind": "volume",
-          "name": "第三卷",
-          "title": "《论自由意志》第三卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_3_libro.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "预知和强迫怎样分开",
-            "summary": "对话接受上帝知道人的未来这一前提，考察它是否使人的意愿成为被迫。还继续问存在于不同处境的人如何面对责任、无知和困难。",
-            "location": "第 3 章 §§6–8",
-            "closeReading": "把上帝所知的事情写成「某人届时自愿如此」，能看出知道与直接造成行为可以分别讨论。这个区分负责回答预知的反例，后面仍有关于意志为何偏离的工作。",
-            "sources": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "augustine:work:grace",
-      "title": "论恩典与自由意志",
-      "aliases": [
-        "恩典与自由意志",
-        "De gratia et libero arbitrio"
-      ],
-      "year": "",
-      "maturity": "guided",
-      "description": "在争论中同时解释自由选择所承担的责任，以及善的意愿如何需要恩典。",
-      "source": "https://www.newadvent.org/fathers/1510.htm",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "augustine:work:city",
+      "id": "augustine:work:city-of-god",
       "title": "上帝之城",
-      "aliases": [
-        "天主之城",
-        "De civitate Dei",
-        "City of God"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "回应罗马的政治与宗教困局，讨论两种共同体的目的、历史与和平。",
+      "aliases": [],
+      "year": "413–426",
+      "maturity": "guided",
+      "description": "二十二卷宏篇巨制，回应异教对基督教导致罗马衰落的指责，系统比较地上帝国政治与永恒上帝之城的终极目的。",
       "source": "https://www.newadvent.org/fathers/120101.htm",
-      "readingNote": {
-        "title": "地上的秩序怎样区别于全书的最终目标",
-        "summary": "开篇的主题是罗马灾难与敬拜的争论。中间通过创造与历史叙述解释两种共同生活的来历。末段考察和平、至善和复活，让当下所需的稳定和作者所追求的终极目标形成关系。",
-        "location": "I、XI.26、XIV.28、XIX.12–24、XXII.30",
-        "closeReading": "从强盗也追求内部协调的例子入手，查找仅凭秩序能够判断什么。再对照两城各自所爱之物，解释作者为何还要用共同生活的目标来评价秩序。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "augustine:work:city:volume:1",
-          "kind": "volume",
-          "name": "第一卷",
-          "title": "《上帝之城》第一卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120101.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "灾难能否显示所信的神无用",
-            "summary": "罗马遭劫后的指责假定敬拜哪种神会直接决定一城安危。奥古斯丁从基督教庇护地与双方共同受难入手，要求区分历史损失和人如何面对损失。",
-            "location": "第 1、8–9、16–28 章",
-            "closeReading": "同一危险可以临到生活方式不同的人。人物同意与否、受害本身和道德责任是不同问题，这让外在遭遇不足以作为评断整个人的证据。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:2",
-          "kind": "volume",
-          "name": "第二卷",
-          "title": "《上帝之城》第二卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120102.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "从罗马自己的历史检验道德败坏",
-            "summary": "古代敬神时期也出现奥古斯丁认为严重的道德损坏。他比较公民自我评价、舞台上受认可的故事和社会实践，追问所敬拜之物是否实际指导了更好的生活。",
-            "location": "第 4–7、18–21 章",
-            "closeReading": "将罗马传统叙述同「共和国」需要何种正当秩序的问题并读。对制度道德的批评为后面处理天灾兵祸留出一个独立层次。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:3",
-          "kind": "volume",
-          "name": "第三卷",
-          "title": "《上帝之城》第三卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120103.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "传统祭仪能否保障城邦安全",
-            "summary": "本卷用罗马受灾、内战与政治暴力的例子检验一个历史断言：旧时敬神能免于灾难。作者选择信徒和批评者都可讨论的公共记载，要求解释过去受祀的神当时何以未提供保护。",
-            "location": "第 1–3、17–18、26–31 章",
-            "closeReading": "把外患与同胞之间的战争分开看。论辩所需只是在所称保护完全发挥的时期指出反例，后续关于历史发展的正面说明另行展开。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:4",
-          "kind": "volume",
-          "name": "第四卷",
-          "title": "《上帝之城》第四卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120104.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "国土扩大与正义彼此如何相关",
-            "summary": "幅员广大、统治很久，不足以证明帝国的行为正当。奥古斯丁用小规模的掠夺和政治征服相比较，又逐个检验诸神被分派保护许多局部事务是否能解释罗马权力。",
-            "location": "第 3–5、26–34 章",
-            "closeReading": "强盗团也可能有首领、协定和分赃规则。比喻把能维持统治和有没有正义拆开，提醒读者大小不足以决定评价。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:5",
-          "kind": "volume",
-          "name": "第五卷",
-          "title": "《上帝之城》第五卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120105.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "诸事被预知是否就失去行动的责任",
-            "summary": "奥古斯丁批评以星座决定个人遭遇的说法，又分别检验命运、神的预知、人的意志以及罗马人追求声望的作用。",
-            "location": "第 1–10、12–19 章",
-            "closeReading": "孪生者的例子针对同一出生条件却有不同经历的推断。第 9–10 章把预知能忠实了解一个选择与是否强迫这个选择区分开。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:6",
-          "kind": "volume",
-          "name": "第六卷",
-          "title": "《上帝之城》第六卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120106.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "公共祭祀为何无法保证死后幸福",
-            "summary": "争论由地上利益移到死后幸福。奥古斯丁重读瓦罗区分神话、自然与城邦神学的框架，考察戏剧、祭祀制度和哲学说明在各自场合被要求做的事。",
-            "location": "第 2、5–8 章",
-            "closeReading": "读三分法时同时记下谁在何种社会实践中谈论神。卷中试图用公开祭祀与剧场的相互影响检验二者是否真能干净分离。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:7",
-          "kind": "volume",
-          "name": "第七卷",
-          "title": "《上帝之城》第七卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120107.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "专司一职的神为何难以成为终极依托",
-            "summary": "继续考察瓦罗笔下较受尊崇的一批神。不同名字有时覆盖相同职能，同一神也被分配众多职责。作者用这些交叠测试把自然任务分给许多神是否有足够解释力。",
-            "location": "第 2–5、17–18、30–35 章",
-            "closeReading": "在某种解释试图把礼仪还原为自然现象时，再问它如何从现象说明应该敬拜什么。职责解释与敬拜理由之间有缺口。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:8",
-          "kind": "volume",
-          "name": "第八卷",
-          "title": "《上帝之城》第八卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120108.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "柏拉图派的解释离目标有多远",
-            "summary": "自然神学的讨论把柏拉图派置于更严肃的对话位置。对更高的善与有知性的原则的认识使他们接近奥古斯丁重视的问题，关于灵体和敬拜的分歧仍在。",
-            "location": "第 4–10、14–18、22–24 章",
-            "closeReading": "区分对哲学家认识目标的赞许，与接受其祭祀或中介方案。后一问为第九、十卷继续检验灵体铺路。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:9",
-          "kind": "volume",
-          "name": "第九卷",
-          "title": "《上帝之城》第九卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120109.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "中介是否必须把人引向善",
-            "summary": "在主张某些灵体处于人与神之间这一点之外，奥古斯丁继续问居中的位置是否足够提供帮助。他讨论灵体会受什么情感牵引、是否能被信任，也对比他所接受的中介。",
-            "location": "第 2–6、12–15、22–23 章",
-            "closeReading": "分别考察一个中介与人相似在哪些方面，和它是否实际能够使人的处境改善。单凭介于两端之间还不能决定它会引向哪一端。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:10",
-          "kind": "volume",
-          "name": "第十卷",
-          "title": "《上帝之城》第十卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120110.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "献祭的行动怎样有内在目的",
-            "summary": "本卷把讨论转向所敬拜者是谁、真正的献祭是什么，以及人如何被带向至善。对犹疑的哲学中介路线的回应与基督教的中介主张并置。",
-            "location": "第 1–6、19–22、28–32 章",
-            "closeReading": "第 6 章把献祭联系到人朝向善和归属于上帝的整套实践。阅读时可以区分外在礼仪的动作和作者赋予动作的目的。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:11",
-          "kind": "volume",
-          "name": "第十一卷",
-          "title": "《上帝之城》第十一卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120111.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "世界开端与「即使弄错，我也存在」",
-            "summary": "这一卷以创造以及天使秩序开始两城的来历。在讨论受造者呈现的相似性时，奥古斯丁提出即便陷入错误也需要自己存在的判断。",
-            "location": "第 4–7、24–28 章",
-            "closeReading": "第 6 章问世界与时间能否一起开始。第 26 章用反怀疑来辨认存在、认识和爱的联系，所在段落另有神学的比拟任务。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:12",
-          "kind": "volume",
-          "name": "第十二卷",
-          "title": "《上帝之城》第十二卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120112.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "背离善如何发生",
-            "summary": "分裂的缘由并非两个设定为敌对的受造本性。奥古斯丁区分受造本性的善和意志所选择的背离，再从人的受造进入两城在人中的开端。",
-            "location": "第 1–9、14–15、21–28 章",
-            "closeReading": "追问恶意志的成因时，作者强调它是趋向较低者而离开较高者的缺损。将良好本性和它被怎样使用区别开，才看得见这一步。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:13",
-          "kind": "volume",
-          "name": "第十三卷",
-          "title": "《上帝之城》第十三卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120113.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "死亡是否就是摆脱身体而获益",
-            "summary": "死亡被放在人的脆弱和原初叙述中理解。奥古斯丁讨论一些人为何把身体视作负担，随后用属灵身体解释身体如何仍和完整生命有关。",
-            "location": "第 3–8、16、23–24 章",
-            "closeReading": "第 16 章的反驳指向身体的败坏条件，第 23 章的复活讨论则说明何为更好的身体状态。把两章分开能避免把作者说成赞成一种单纯脱身的理解。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:14",
-          "kind": "volume",
-          "name": "第十四卷",
-          "title": "《上帝之城》第十四卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120114.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "情感、意志与两种爱",
-            "summary": "本卷把诸情感联系到意志指向的对象，也借人的羞耻、欲望与控制问题继续解释堕落。最后用两种爱的秩序区分两城。",
-            "location": "第 6–9、13–15、26–28 章",
-            "closeReading": "情感是否适当不能只由其强烈或微弱决定，还要问在爱什么、同意什么。卷末把这一评估由人的行动扩展到共同生活的目标。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:15",
-          "kind": "volume",
-          "name": "第十五卷",
-          "title": "《上帝之城》第十五卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120115.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "两座城怎样出现在同一段历史中",
-            "summary": "从该隐和亚伯到洪水，奥古斯丁用谱系表现两种定向能在同一世界中共存。人物和城市在神学叙事里也可代表超过自身事件的意义。",
-            "location": "第 1–8、20–27 章",
-            "closeReading": "比较建立地上居处与理解自身为旅居者的两种描绘，也保留谱系和洪水叙述在书中所处的文本形式，避免把比拟当作现代史料。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:16",
-          "kind": "volume",
-          "name": "第十六卷",
-          "title": "《上帝之城》第十六卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120116.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "从洪水到诸族和亚伯拉罕",
-            "summary": "洪水之后的族群、巴别、亚伯拉罕及其后代用来追踪两城的发展和应许逐渐明确的过程。作者常用字面叙事同寓意解释并行。",
-            "location": "第 3–13、16–18、26–32 章",
-            "closeReading": "先确定一段是在交代亲属和迁徙，还是在解释应许所及的群体。相邻叙事有时承担的是不同功能。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:17",
-          "kind": "volume",
-          "name": "第十七卷",
-          "title": "《上帝之城》第十七卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120117.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "为什么同一政权也能指向另一个希望",
-            "summary": "从士师与王国转到预言，作者讨论历史中的王位、圣殿和许诺为何又可指向远超当下王国的事物。",
-            "location": "第 1–3、8、13–17 章",
-            "closeReading": "注意同一言说何时已经对应一个历史事件，何时被读为还指向后来的实现。读预言宜把解释原则与作者选取的例子合起来。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:18",
-          "kind": "volume",
-          "name": "第十八卷",
-          "title": "《上帝之城》第十八卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120118.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "两种历史如何同时推进",
-            "summary": "这一卷把经文中的历史和诸地政治文化进程并置，也比较不同预言、译本和基督教兴起的叙述。时间上的并行服务于奥古斯丁的历史论证。",
-            "location": "第 1–2、23、36–44、50–54 章",
-            "closeReading": "同步叙述让读者看见作者如何在一个历史尺度上摆放不同传统。对年代或文本所作的推定仍应作为古代解释来读。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:19",
-          "kind": "volume",
-          "name": "第十九卷",
-          "title": "《上帝之城》第十九卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120119.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "和平需要什么共同对象",
-            "summary": "本卷先比较最高善，再逐层说明身体、心灵、家庭、城邦和天上之城的和平。后段用共同所爱解释群体如何形成，同时保留判断群体好坏的尺度。",
-            "location": "第 4、12–17、21、24 章",
-            "closeReading": "连强盗也追求稳定的秩序，说明协调的事实和协调服务的目的须分别评价。第 24 章给出共同体可以从何识别，仍鼓励根据人所爱的东西判断它的性质。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:20",
-          "kind": "volume",
-          "name": "第二十卷",
-          "title": "《上帝之城》第二十卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120120.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "最后审判的文本怎样被读成一致",
-            "summary": "奥古斯丁汇集不同经卷有关最后审判、复活与世界终局的段落。遇到时间、象征或不同种类的复活，他试图给出能够保留各段用意的解释。",
-            "location": "第 1–5、7–9、21–24 章",
-            "closeReading": "对千年和两种复活的区分，让读者看到作者怎样借上下文解释次序。放在论证里时，它们属于经文阐释而非自然现象的预测。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:21",
-          "kind": "volume",
-          "name": "第二十一卷",
-          "title": "《上帝之城》第二十一卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120121.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "有限行动能否引来无期后果",
-            "summary": "对永恒惩罚的质疑涉及公正比例以及身体如何可能持存。本卷逐个安排反对意见，有的讨论逻辑相容，有的依靠教义前提。",
-            "location": "第 2–5、11–17、23–27 章",
-            "closeReading": "把持续时间之疑与惩罚为何有正当性之疑分开。用类比说明人们承认某些可能性，并不会单独建立所有教义结论。",
-            "sources": []
-          }
-        },
-        {
-          "id": "augustine:work:city:volume:22",
-          "kind": "volume",
-          "name": "第二十二卷",
-          "title": "《上帝之城》第二十二卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.newadvent.org/fathers/120122.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "复活中的身体与最终的安息",
-            "summary": "末卷论证身体的复活，处理看似异常的身体处境、身份连续性和圆满生活中的自由。关于无尽安息的图景回应全书何谓共同善的长程问题。",
-            "location": "第 4–9、12–21、29–30 章",
-            "closeReading": "对身体怎样可能同一、其能力怎样被更新和幸福为何可持久，作者给出不同理由。卷末适合与第十九卷对最高善和公共和平的说明并读。",
-            "sources": []
-          }
-        }
-      ]
+      "readingNote": null,
+      "sections": []
     }
   ]
 }

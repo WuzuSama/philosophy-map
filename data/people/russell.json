@@ -1,124 +1,108 @@
 {
   "id": "russell",
-  "name": "罗素",
+  "name": "伯特兰·罗素",
   "shortName": "罗素",
   "latin": "Bertrand Russell",
-  "aliases": [],
+  "aliases": [
+    "罗素"
+  ],
   "born": 1872,
   "died": 1970,
   "dates": "1872–1970",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "language",
+  "maturity": "deep",
+  "summary": "分析哲学的主要奠基者之一。罗素试图将全部数学还原为纯粹逻辑，借摹状词理论展示了逻辑分析如何消解传统形而上学迷雾，并将逻辑原子主义、亲知认识论与社会公共批评融为一体。",
   "source": "https://plato.stanford.edu/entries/russell/",
-  "color": "#d9a8bc",
-  "keywords": [
-    "摹状词",
-    "逻辑主义"
-  ],
   "featuredWorkTitles": [
-    "论指称"
+    "论指称",
+    "数学原理",
+    "哲学问题"
   ],
   "themes": [
     {
-      "id": "russell:description",
-      "title": "摹状词、存在与否定",
-      "guide": "",
+      "id": "russell:theme:logicism",
+      "title": "逻辑主义、类型论与罗素悖论",
+      "guide": "发现弗雷格集合公理中的自指悖论后，罗素与怀特海合作借类型论重建算术的逻辑基础，开创了现代符号逻辑的经典范式。",
       "workIds": [
-        "russell:work:denoting"
-      ],
-      "color": "#90c6bd"
-    },
-    {
-      "id": "russell:paradox-topic",
-      "title": "集合原则的限制",
-      "guide": "",
-      "workIds": [
-        "russell:work:letter"
-      ],
-      "color": "#a8b8e8"
-    },
-    {
-      "id": "russell:acquaintance-and-description",
-      "title": "亲知、描述与经验根据",
-      "guide": "",
-      "workIds": [
-        "russell:work:problems"
+        "russell:work:principia-mathematica"
       ]
     },
     {
-      "id": "russell:logical-atomism",
-      "title": "事实、命题与逻辑分析",
-      "guide": "",
+      "id": "russell:theme:descriptions",
+      "title": "摹状词理论与逻辑分析范式",
+      "guide": "语言的表面语法常常误导哲学家虚构不存在的实体；把“当今法国国王是秃头”改写为存在量词命题，即可在不预设虚构对象的前提下赋予其明确真值。",
       "workIds": [
-        "russell:work:atomism-lectures"
+        "russell:work:on-denoting",
+        "russell:work:logical-atomism"
       ]
     },
     {
-      "id": "russell:work-and-freedom",
-      "title": "经济权力、工作与自由",
-      "guide": "",
+      "id": "russell:theme:acquaintance",
+      "title": "亲知、摹状知识与逻辑原子主义",
+      "guide": "区分直接接触感觉材料与共相的“亲知”与经由命题把握的“摹状知识”，主张世界由不可再分的原子事实构成，并与复合命题的逻辑结构一一对应。",
       "workIds": [
-        "russell:work:roads-freedom"
+        "russell:work:problems-of-philosophy",
+        "russell:work:logical-atomism"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "russell:work:denoting",
+      "id": "russell:work:on-denoting",
       "title": "论指称",
       "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "1905 年论文通过摹状词分析处理身份、空指称和否定的范围。",
+      "year": "1905",
+      "maturity": "deep",
+      "description": "被拉姆齐誉为“哲学的范式”的短篇经典，提出限定摹状词理论，解决空指称、同一性替换与排中律难题。",
       "source": "https://dhspriory.org/kenny/PhilTexts/Russell/Denoting.htm",
       "readingNote": null,
-      "sections": []
+      "sections": [
+        {
+          "id": "russell:work:on-denoting:sec:definite-descriptions",
+          "kind": "chapter",
+          "name": "限定摹状词的逻辑改写",
+          "title": "《论指称》限定摹状词的逻辑改写",
+          "location": "Mind 14 (1905), pp. 479–493",
+          "text": "罗素论证限定摹状词并非独立指称对象的专名，而是不完全符号；通过把“那个 F 是 G”拆解为“至少存在一个 F、至多存在一个 F 且它是 G”，彻底化解迈农的“不存在对象”困境。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
     },
     {
-      "id": "russell:work:letter",
-      "title": "致弗雷格的信（1902）",
+      "id": "russell:work:principia-mathematica",
+      "title": "数学原理",
       "aliases": [],
-      "year": "",
+      "year": "1910–1913",
       "maturity": "guided",
-      "description": "1902 年 6 月 16 日罗素写信告知困难。后来常用集合语言重述，须与原信的函数措辞区别。",
-      "catalog": "https://plato.stanford.edu/entries/russell/",
+      "description": "二十世纪数理逻辑纪念碑式巨著，以分枝类型论规避集合悖论，系统尝试从纯粹逻辑公理推演全部算术与集合论基础。",
+      "attribution": "与怀特海合著（三卷）",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "russell:work:problems",
+      "id": "russell:work:problems-of-philosophy",
       "title": "哲学问题",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1912",
+      "maturity": "guided",
+      "description": "脍炙人口的哲学导论，清晰展开现象与实在、亲知与摹状、归纳问题、共相存在以及哲学的理智价值。",
       "source": "https://www.gutenberg.org/ebooks/5827",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "russell:work:atomism-lectures",
+      "id": "russell:work:logical-atomism",
       "title": "逻辑原子主义哲学",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1918",
+      "maturity": "guided",
+      "description": "受早期维特根斯坦启发所作的八次演讲，阐述通过逻辑分析揭示语言与世界底层原子事实结构的纲领。",
       "source": "https://sites.ualberta.ca/~francisp/NewPhil448/RussellPhilLogicalAtomismPears.pdf",
       "readingNote": null,
       "sections": []
-    },
-    {
-      "id": "russell:work:roads-freedom",
-      "title": "通向自由之路",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.gutenberg.org/files/690/690-h/690-h.htm",
-      "readingNote": null,
-      "sections": []
     }
-  ]
+  ],
+  "themeRelations": []
 }

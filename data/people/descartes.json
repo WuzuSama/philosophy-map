@@ -3,125 +3,76 @@
   "name": "笛卡尔",
   "shortName": "笛卡尔",
   "latin": "René Descartes",
-  "aliases": [],
+  "aliases": [
+    "勒内·笛卡尔",
+    "近代哲学之父"
+  ],
   "born": 1596,
   "died": 1650,
   "dates": "1596–1650",
   "era": "modern",
-  "maturity": "guided",
-  "summary": "",
+  "domain": "epistemology",
+  "maturity": "deep",
+  "summary": "近代哲学的伟大奠基者与解析几何发明人。笛卡尔正面迎击蒙田式怀疑论危机，借梦境与恶魔假设将怀疑推向极限，在“我思故我在”处找到不可动摇的第一阿基米德点，确立主体意识与心身二元论，彻底改写此后三百年哲学议程。",
   "source": "https://plato.stanford.edu/entries/descartes/",
-  "color": "#91d1db",
   "keywords": [
-    "怀疑",
-    "心身",
-    "知识的根据"
-  ],
-  "featuredWorkTitles": [
-    "谈谈方法",
-    "第一哲学沉思集"
+    "方法怀疑",
+    "我思故我在",
+    "心身二元论",
+    "清楚明白"
   ],
   "themes": [
     {
-      "id": "descartes:method",
-      "title": "方法、直观与演绎",
-      "guide": "",
+      "id": "descartes:theme:doubt-cogito",
+      "title": "方法怀疑与“我思故我在”",
+      "guide": "系统悬置感官、梦境甚至数学真理（恶魔假设），却发现“我正在怀疑”这一思想活动本身不可怀疑——“我思，故我在”成为全部确定知识的坚实起点。",
       "workIds": [
-        "descartes:work:rules",
         "descartes:work:discourse",
         "descartes:work:meditations"
-      ],
-      "color": "#9ccfd9"
+      ]
     },
     {
-      "id": "descartes:self",
-      "title": "自我、知觉与确定性",
-      "guide": "",
+      "id": "descartes:theme:clear-distinct-god",
+      "title": "清楚明白准则与上帝担保",
+      "guide": "以完美存在观念推出善意上帝绝不欺骗人类，从而消除“笛卡尔循环”阴影，重新确立理性清晰观念与外部物质世界的可靠实在性。",
       "workIds": [
         "descartes:work:meditations",
-        "descartes:work:letters"
-      ],
-      "color": "#aaade1"
+        "descartes:work:principles"
+      ]
     },
     {
-      "id": "descartes:metaphysics",
-      "title": "上帝、真理与判断的限度",
-      "guide": "",
+      "id": "descartes:theme:mind-body",
+      "title": "心身实体二元论与机械自然观",
+      "guide": "将宇宙划分为“思维实体”（心灵，无广延）与“广延实体”（物质，纯几何机械运动），为近代数学物理学扫清目的论残余，同时留下著名的心身交互难题。",
       "workIds": [
-        "descartes:work:objections",
-        "descartes:work:meditations"
-      ],
-      "color": "#d0b3d9"
-    },
-    {
-      "id": "descartes:body",
-      "title": "实体区分与身心结合",
-      "guide": "",
-      "workIds": [
-        "descartes:work:elisabeth",
         "descartes:work:meditations",
-        "descartes:work:passions"
-      ],
-      "color": "#9bc6c0"
-    },
-    {
-      "id": "descartes:nature",
-      "title": "广延、运动与数学解释",
-      "guide": "",
-      "workIds": [
-        "descartes:work:principles",
-        "descartes:work:geometry",
-        "descartes:work:world",
-        "descartes:work:discourse"
-      ],
-      "color": "#b6cba5"
-    },
-    {
-      "id": "descartes:practice",
-      "title": "激情、习惯与实际生活",
-      "guide": "",
-      "workIds": [
         "descartes:work:passions",
-        "descartes:work:discourse"
-      ],
-      "color": "#d5b58b"
+        "descartes:work:principles"
+      ]
     }
   ],
-  "themeRelations": [],
-  "works": [
+  "themeRelations": [
     {
-      "id": "descartes:work:rules",
-      "title": "指导心智的规则",
-      "aliases": [
-        "求真规则",
-        "指导理智的规则",
-        "Regulae",
-        "Rules for the Direction of the Mind"
-      ],
-      "year": "",
-      "maturity": "guided",
-      "description": "这部未完成的著作考察心智能够把握的对象，以及直观、演绎与方法如何相接。",
-      "source": "https://ancientlibrary.net/rene-descartes-regulae-ad-directionem-ingenii/",
-      "readingNote": {
-        "title": "明白准则以后，怎样用它考察一个实际问题",
-        "summary": "写好的部分从研究应追求怎样的把握开始，再介绍直观、演绎、按关系排列问题及记忆训练。作品尚未完成，细节可同后来以不同体例给出的方法说明对读。",
-        "location": "规则 II–V、VII 及未完成的后段",
-        "closeReading": "试将一个难题拆分，区分可以直接把握的关系和需要很多步骤才能得到的结论。把步骤按次序重走一次，可以检验是否只凭记忆接受了一个尚未看清的中间判断。",
-        "sources": []
-      },
-      "sections": []
+      "from": "descartes:theme:doubt-cogito",
+      "to": "descartes:theme:clear-distinct-god",
+      "label": "走出唯我论",
+      "note": "确立“我思”后，需凭上帝不欺骗的担保从主观确定性迈向客观世界真理。"
     },
+    {
+      "from": "descartes:theme:clear-distinct-god",
+      "to": "descartes:theme:mind-body",
+      "label": "实体划分",
+      "note": "凭清楚明白的理智概念，推出心灵与身体是彼此独立的两种实体。"
+    }
+  ],
+  "works": [
     {
       "id": "descartes:work:discourse",
       "title": "谈谈方法",
-      "aliases": [
-        "方法论",
-        "方法谈",
-        "Discourse on the Method"
-      ],
-      "year": "",
+      "aliases": [],
+      "year": "1637",
       "maturity": "guided",
-      "description": "从求学经历过渡到方法规则、临时道德、自我确信和自然研究的公共意义。",
+      "description": "以法文写就的近代理性宣言，提出四条方法规则、临时道德准则以及著名的“我思，故我在”。",
       "source": "https://earlymoderntexts.com/assets/pdfs/descartes1637.pdf",
       "readingNote": null,
       "sections": []
@@ -129,385 +80,77 @@
     {
       "id": "descartes:work:meditations",
       "title": "第一哲学沉思集",
-      "aliases": [
-        "第一哲学沉思",
-        "沉思集",
-        "形而上学沉思",
-        "Meditations"
-      ],
-      "year": "",
+      "aliases": [],
+      "year": "1641",
       "maturity": "deep",
-      "description": "六次沉思以怀疑开端，依次考察自我、上帝、判断错误及身体的存在与区分。",
+      "description": "近代认识论与形而上学圣经，以第一人称六日沉思逐步展开彻底怀疑、我思确证、上帝证明、错误根源与心身区分。",
+      "edition": "六篇沉思 + 七组反驳与答辩（含霍布斯、阿尔诺、伽桑狄）",
       "source": "https://earlymoderntexts.com/assets/pdfs/descartes1641.pdf",
       "readingNote": null,
       "sections": [
         {
-          "id": "descartes:work:meditations:volume:1",
+          "id": "descartes:work:meditations:sec:med1",
           "kind": "chapter",
-          "name": "第一、二沉思",
-          "title": "《第一哲学沉思集》第一、二沉思",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/descartes1641_1.pdf",
+          "name": "第一沉思·论可以怀疑的事物",
+          "title": "《第一哲学沉思集》第一沉思·论可以怀疑的事物",
+          "location": "AT VII 17–23",
+          "text": "由感官偶骗、梦境难辨层层递进至全能“恶魔假设”，一次性把全部传统信念与外部世界悬置检验。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "怀疑如何留下一个暂时不可动摇的起点",
-            "summary": "第一沉思从感官不可靠、梦和系统欺骗设想逐层扩大检验。第二沉思发现，正在被欺骗或怀疑已经包含了一个正在思考的人。随后用蜡块检验对外物的把握会涉及怎样的判断。",
-            "location": "第一沉思 AT VII 18–23；第二沉思 AT VII 24–34",
-            "closeReading": "依次问三个问题：此刻经验的一部分可错，整个环境可错，连数学步骤是否也可能被误导。第二沉思的确信首先在每次思考发生时成立，暂时留下身体和持续身份的问题。",
-            "sources": []
-          }
+          "readingNote": null
         },
         {
-          "id": "descartes:work:meditations:volume:2",
+          "id": "descartes:work:meditations:sec:med2",
           "kind": "chapter",
-          "name": "第三、四沉思",
-          "title": "《第一哲学沉思集》第三、四沉思",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/descartes1641_2.pdf",
+          "name": "第二沉思·我思与蜂蜡论证",
+          "title": "《第一哲学沉思集》第二沉思·我思与蜂蜡论证",
+          "location": "AT VII 23–34",
+          "text": "确立“只要我在思想，我就必然存在”；借融化的蜂蜡说明我们对物质广延的把握依赖理智审查而非感官影像，心灵比身体更易认识。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "怎样由观念推及原因，又怎样解释判断错误",
-            "summary": "第三沉思要求区分观念作为思想活动与它所表象的内容，用实在性原则考察无限者观念的来源。第四沉思考察有限的理解和能够越界同意的意志如何共同造成错误的条件。",
-            "location": "第三沉思 AT VII 37–51；第四沉思 AT VII 54–62",
-            "closeReading": "一方面追问某种观念怎样有足够的来源，另一方面问一个人为什么对尚未弄清的事情给出判断。两段各有不同前提，且第四沉思的暂停判断是一个可以在读者身上检验的办法。",
-            "sources": []
-          }
+          "readingNote": null
         },
         {
-          "id": "descartes:work:meditations:volume:3",
+          "id": "descartes:work:meditations:sec:med3-5",
           "kind": "chapter",
-          "name": "第五、六沉思",
-          "title": "《第一哲学沉思集》第五、六沉思",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/descartes1641_3.pdf",
+          "name": "第三至五沉思·上帝存在与错误来源",
+          "title": "《第一哲学沉思集》第三至五沉思·上帝存在与错误来源",
+          "location": "AT VII 34–71",
+          "text": "通过因果与本体论双路径证明至善上帝存在，并将判断错误归因于无限自由意志越过了有限理智的清晰边界。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "实在区分与日常经验中的结合",
-            "summary": "第五沉思用数学本性和必要存在比较不同的必然关系。第六沉思分别讨论外物存在、心灵和身体可区别的理由，以及疼痛、饥饿等感受怎样表明两者实际上结合。",
-            "location": "第五沉思 AT VII 63–71；第六沉思 AT VII 72–90",
-            "closeReading": "把数学能认识的广延性质、证明物体真实存在、说明这个身体为什么属于我分开读。后两个问题需要除了物体概念之外的额外理由。水手和船的例子正好说明第三个困难。",
-            "sources": []
-          }
+          "readingNote": null
+        },
+        {
+          "id": "descartes:work:meditations:sec:med6",
+          "kind": "chapter",
+          "name": "第六沉思·心身实在区分与紧密结合",
+          "title": "《第一哲学沉思集》第六沉思·心身实在区分与紧密结合",
+          "location": "AT VII 71–90",
+          "text": "论证心灵与身体本质分离却在感痛、饥渴中紧密交融，同时引出波希米亚的伊丽莎白公主关于心身因果作用的尖锐质询。",
+          "editorialPassage": false,
+          "readingNote": null
         }
       ]
-    },
-    {
-      "id": "descartes:work:letters",
-      "title": "笛卡尔书信选",
-      "aliases": [
-        "选集书信",
-        "Selected Correspondence"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "包含对同代人的答复。这一入口可直接定位给科尔维乌斯的信及对奥古斯丁段落的评论。",
-      "source": "https://earlymoderntexts.com/assets/pdfs/descartes1619_2.pdf",
-      "readingNote": null,
-      "sections": [
-        {
-          "id": "descartes:work:letters:volume:1",
-          "kind": "chapter",
-          "name": "1619–1637 年",
-          "title": "《笛卡尔书信选》1619–1637 年",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/descartes1619_1.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "数学真理的地位与早期自然研究",
-            "summary": "早年通信把数学真理、神的自由与解释自然现象的计划放在同一个工作场景中。梅森收到的信还可帮助理解，作品是否发表和作者认为能否完成解释不是同一种判断。",
-            "location": "1630 年 4 月 15 日、5 月 6 日和 27 日致梅森",
-            "closeReading": "先看他怎样将永恒真理联系到神的设立，再与数学推理对研究者看来具有的必然性对照。信中还区分理解一个原理与穷尽神的能力这两个要求。",
-            "sources": []
-          }
-        },
-        {
-          "id": "descartes:work:letters:volume:2",
-          "kind": "chapter",
-          "name": "1638–1640 年",
-          "title": "《笛卡尔书信选》1638–1640 年",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/descartes1619_2.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "面向交流中的问题解释论证",
-            "summary": "这些信涉及论证正在写作时遇到的技术和批评问题。科尔维乌斯来信提醒奥古斯丁使用过类似的反怀疑步骤，笛卡尔回信指认相似之处也区分目的。",
-            "location": "1640 年 11 月 14 日致科尔维乌斯，AT III 247–248",
-            "closeReading": "先对照《上帝之城》十一卷第 26 章和第二沉思，再看信如何重新解释前两段。相似和公开评论可以由信核对。思想最初如何形成，需要不同种类的证据。",
-            "sources": []
-          }
-        },
-        {
-          "id": "descartes:work:letters:volume:3",
-          "kind": "chapter",
-          "name": "1641–1644 年",
-          "title": "《笛卡尔书信选》1641–1644 年",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/descartes1619_3.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "新出版物如何面对回应",
-            "summary": "《沉思集》出版之后，这一阶段的书信继续处理关于灵魂、判断的自由及哲学原理教学的具体困难。书信常比系统著作更直接地说明一个术语针对的提问。",
-            "location": "1644 年 5 月 2 日致梅斯朗；另见 1643 年身心问题通信",
-            "closeReading": "给梅斯朗的信可与第四沉思同读，分清有明确根据时意志的确定方向和迟疑时的无差别。读者也可以把对特定收信人的说明同原作品的论题区分。",
-            "sources": []
-          }
-        },
-        {
-          "id": "descartes:work:letters:volume:4",
-          "kind": "chapter",
-          "name": "1645–1650 年",
-          "title": "《笛卡尔书信选》1645–1650 年",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/descartes1619_4.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "自由和道德意见怎样面对具体处境",
-            "summary": "晚期选信继续讨论身心关系、人的自由和道德生活。书信容纳具体意见或例子，和《灵魂的激情》用条文逐阶安排的说明能互相补充。",
-            "location": "1645 年 2 月 9 日致梅斯朗；1648 年与阿尔诺的书信往返",
-            "closeReading": "可以比较两段讨论关注的对象。对意志自由的澄清不自动给出身心互动机制。对一个现象的可能解释也有别于证明该解释确实发生。",
-            "sources": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "descartes:work:objections",
-      "title": "反驳与答辩",
-      "aliases": [
-        "答辩",
-        "Objections and Replies"
-      ],
-      "year": "",
-      "maturity": "guided",
-      "description": "霍布斯、阿尔诺等人对《沉思集》提出异议，笛卡尔逐项回应其中的推理与表述。",
-      "source": "https://earlymoderntexts.com/assets/pdfs/descartes1642.pdf",
-      "readingNote": {
-        "title": "哪一种提问是在检验沉思中的哪一步",
-        "summary": "不同批评者所要求的理由各异。霍布斯追问正在思想如何确定承担思想者是哪类东西。阿尔诺等则检验身心概念把握得是否完整，以及确立知识会不会循环。",
-        "location": "第三、第四组反驳与答辩",
-        "closeReading": "先给每段异议配上被检查的步骤，再读答辩是否补充了一项前提或重定了一个术语。直接写出原结论会掩盖批评所揭示的独立困难。",
-        "sources": []
-      },
-      "sections": []
-    },
-    {
-      "id": "descartes:work:elisabeth",
-      "title": "与伊丽莎白公主通信",
-      "aliases": [
-        "伊丽莎白书信",
-        "伊莉莎白公主",
-        "Correspondence with Elisabeth"
-      ],
-      "year": "",
-      "maturity": "guided",
-      "description": "从身心如何互动的质疑出发，两人讨论原初概念、德性、快乐与现实处境。",
-      "source": "https://earlymoderntexts.com/assets/pdfs/descartes1643.pdf",
-      "readingNote": {
-        "title": "伊丽莎白的来信要求解释什么",
-        "summary": "伊丽莎白问一个没有形状和接触面的心灵如何推动有广延的身体。往复的信中，笛卡尔讨论人怎样把握身心结合，也谈到在现实境况中怎样实行德性和处理情感。",
-        "location": "1643 年 5 月 6、21 日和 6 月 10、28 日往返信",
-        "closeReading": "列出最初提问、笛卡尔的答复和随后还有什么疑问。公主的难题涉及因果解释的条件，从日常生活中承认身体和思想实际结合，只解决其中一项任务。",
-        "sources": []
-      },
-      "sections": []
     },
     {
       "id": "descartes:work:principles",
       "title": "哲学原理",
-      "aliases": [
-        "Principles of Philosophy",
-        "Principia"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "将知识的原则和物体的广延、运动与宇宙体系组织成有编号的条文。",
+      "aliases": [],
+      "year": "1644",
+      "maturity": "guided",
+      "description": "将形而上学根基与机械论物理学整合为教科书式公理体系，提出著名的“哲学之树”隐喻。",
       "source": "https://earlymoderntexts.com/assets/pdfs/descartes1644.pdf",
       "readingNote": null,
-      "sections": [
-        {
-          "id": "descartes:work:principles:volume:1",
-          "kind": "volume",
-          "name": "第一部 · 人类知识的原则",
-          "title": "《哲学原理》第一部 · 人类知识的原则",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/descartes1644part1.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "信念的出发点与判定条件",
-            "summary": "第一部把哪些旧信念需要检验、思想者怎样取得确信、知识如何可靠及错误何以发生重新编成原则。后半还安排实体、属性与样态等用于全书的语汇。",
-            "location": "第 1–13、29–44、51–65 条",
-            "closeReading": "通读时把从怀疑得到的最先确信和用来说明对象的形而上学概念分开。一个原则能作为认识的起点，并不表示同一顺序也描述事物如何被产生。",
-            "sources": []
-          }
-        },
-        {
-          "id": "descartes:work:principles:volume:2",
-          "kind": "volume",
-          "name": "第二部 · 物质事物的原则",
-          "title": "《哲学原理》第二部 · 物质事物的原则",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/descartes1644part2.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "什么使物体成为物体，什么解释运动变化",
-            "summary": "第二部以广延理解物质，考察空间、真空和运动的定义，继而给出状态保持、直线趋向和运动量等原则。碰撞规则是后续由这些原则得到的尝试。",
-            "location": "第 4、10–18、24–31、36–45 条",
-            "closeReading": "广延的论述检验去掉硬度或重量之后什么仍必须可想。运动的讨论则从物体与邻近物体的关系出发。归于第 36 条的量和后世动量有不同定义。",
-            "sources": []
-          }
-        },
-        {
-          "id": "descartes:work:principles:volume:3",
-          "kind": "volume",
-          "name": "第三部 · 可见世界",
-          "title": "《哲学原理》第三部 · 可见世界",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/descartes1644part3.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "为何要用一个机械模型说明可见世界",
-            "summary": "第三部从天文观察、距离和运动的表象走向可见宇宙的具体生成说明。三类物质成分、旋涡等机制尝试用少量原则解释不同现象。",
-            "location": "第 1–4、15–19、43–47、52 条以后",
-            "closeReading": "把可由观察确定的条件与推测出的历史分开。解释模型的价值要看它能否协调多种现象。模型能够解释现象，并不单凭此就确定曾按这一过程发生。",
-            "sources": []
-          }
-        },
-        {
-          "id": "descartes:work:principles:volume:4",
-          "kind": "volume",
-          "name": "第四部 · 地球",
-          "title": "《哲学原理》第四部 · 地球",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/descartes1644part4.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "如何从一般机械原理来到地球现象",
-            "summary": "第四部把前一部分的宇宙模型用于地球物质、磁学等具体解释。卷末讨论看不见的成分怎样可以由已见结果推知，以及实践上足够的确定性。",
-            "location": "磁现象各条及第 203–206 条",
-            "closeReading": "钟表等例子比较两部机制内部不同却能同样表现。由结果提出一个解释，和识别唯一实际机制，各要求不同强度的理由。",
-            "sources": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "descartes:work:geometry",
-      "title": "几何学",
-      "aliases": [
-        "几何",
-        "La Géométrie"
-      ],
-      "year": "",
-      "maturity": "guided",
-      "description": "借线段与代数符号翻译几何问题，再讨论作图与曲线。",
-      "source": "https://bibnum.publimath.fr/IMO/IMO95002.pdf",
-      "readingNote": {
-        "title": "为什么用代数能帮助实际作图",
-        "summary": "将线段都参照同一单位来表达，使相乘、相除等对线的操作可以系统说明。把已知长度和待求长度写进关系中，能够先求得条件，再把相应的量带回到作图。",
-        "location": "第一卷开头，AT VI 369–372",
-        "closeReading": "试将一个不知道的长度用字母表示，写出它与已知线段的关系。得到符号表达以后，还要找符合约束的办法实现它，才能考察线段的数学解有无几何意义。",
-        "sources": []
-      },
-      "sections": []
-    },
-    {
-      "id": "descartes:work:world",
-      "title": "论世界或论光",
-      "aliases": [
-        "世界论",
-        "论光",
-        "Le Monde"
-      ],
-      "year": "",
-      "maturity": "guided",
-      "description": "以构造一个可能世界的方式，说明什么样的材料与简单运动原则能够用来解释光等现象。",
-      "source": "https://www.classiques.uqam.ca/classiques/Descartes/extraits/le_monde/le_monde.html",
-      "readingNote": {
-        "title": "怎样设想一种能产生可见世界现象的机制",
-        "summary": "作品先区别看到的光和造成感觉的外部过程，再邀请读者想象一个世界如何由少量材料和规律形成。这样做可以检验机械说明能覆盖多少种现象。",
-        "location": "开篇有关感觉的讨论及设想新世界的段落",
-        "closeReading": "一个模型能够产生相近的现象，和现实曾按这套次序形成，需要不同证据。对照开篇表象无法逐一复制外因的说明，可以理解为何作者希望实际检验解释。",
-        "sources": []
-      },
       "sections": []
     },
     {
       "id": "descartes:work:passions",
       "title": "灵魂的激情",
-      "aliases": [
-        "论灵魂的激情",
-        "激情论",
-        "Passions of the Soul"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "先说明激情与身体状态、行动之间的关系，再讨论具体激情及其规整。",
+      "aliases": [],
+      "year": "1649",
+      "maturity": "guided",
+      "description": "回应伊丽莎白公主的通信追问，剖析六种基本情感的生理与心灵机制，并把“高尚宽宏”（générosité）确立为驾驭激情的最高德性。",
       "source": "https://earlymoderntexts.com/assets/pdfs/descartes1649.pdf",
       "readingNote": null,
-      "sections": [
-        {
-          "id": "descartes:work:passions:volume:1",
-          "kind": "volume",
-          "name": "第一部 · 情感的一般性质",
-          "title": "《灵魂的激情》第一部 · 情感的一般性质",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/descartes1649part1.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "激情如何从身体变化进入选择",
-            "summary": "第一部区分灵魂的行动与感受，再把狭义激情放进身心因果的解释。它考虑恐惧怎样准备行动，以及注意或训练怎样间接改变原先的反应。",
-            "location": "第 27–29、36–40、45–50 条",
-            "closeReading": "先看身体反应怎样促使人愿意行动，再问意志为何无法简单命令感觉消失。习惯可改变哪些印象会引起反应，于是仍有训练的空间。",
-            "sources": []
-          }
-        },
-        {
-          "id": "descartes:work:passions:volume:2",
-          "kind": "volume",
-          "name": "第二部 · 六种基本激情",
-          "title": "《灵魂的激情》第二部 · 六种基本激情",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/descartes1649part2.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "六种基本激情及其不同工作",
-            "summary": "第二部区分惊奇、爱、恨、欲望、快乐和悲伤，再说明复合情绪如何从这些动力得到理解。它们并不承担同一种任务，惊奇首先使注意停在罕见的对象上。",
-            "location": "第 53、69–70、79–87、91–95 条",
-            "closeReading": "比较惊奇在对象尚未被判断为好坏时的注意功能，与欲望面向未取得之物的推动功能。名称相邻不意味着在行动中同样起作用。",
-            "sources": []
-          }
-        },
-        {
-          "id": "descartes:work:passions:volume:3",
-          "kind": "volume",
-          "name": "第三部 · 具体激情",
-          "title": "《灵魂的激情》第三部 · 具体激情",
-          "location": "",
-          "text": "",
-          "reference": "https://earlymoderntexts.com/assets/pdfs/descartes1649part3.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "能否从对自由的认识形成德性",
-            "summary": "第三部讨论更多具体激情，包括高估与低估、希望与恐惧、羞耻与慷慨。慷慨段落把珍视自己能决定的部分同愿意善用它相连。",
-            "location": "第 149–161、211–212 条",
-            "closeReading": "先区别以财富、身份抬高自己和承认可以负责的意愿。后面的习惯形成说明，这种承认如何能变成稳定态度，并回过头影响对他人和诸激情的看法。",
-            "sources": []
-          }
-        }
-      ]
+      "sections": []
     }
   ]
 }

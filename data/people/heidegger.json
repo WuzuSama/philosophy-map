@@ -1,109 +1,150 @@
 {
   "id": "heidegger",
-  "name": "海德格尔",
+  "name": "马丁·海德格尔",
   "shortName": "海德格尔",
   "latin": "Martin Heidegger",
-  "aliases": [],
+  "aliases": [
+    "海德格"
+  ],
   "born": 1889,
   "died": 1976,
   "dates": "1889–1976",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "mind",
+  "maturity": "deep",
+  "summary": "二十世纪最具影响力也最具争议的存在论思想家。海德格尔认为自柏拉图以来西方哲学把“存在”混淆为“存在者”，他在《存在与时间》中借此在（Dasein）的生存论分析重提存在之问，并在后期转向存在历史、语言与现代技术本质批判。",
   "source": "https://plato.stanford.edu/entries/heidegger/",
-  "color": "#90c6bd",
-  "keywords": [
-    "此在",
-    "存在",
-    "时间"
-  ],
   "featuredWorkTitles": [
-    "存在与时间"
+    "存在与时间",
+    "技术的追问"
   ],
   "themes": [
     {
-      "id": "heidegger:world",
-      "title": "上手的器具与世界",
-      "guide": "",
+      "id": "heidegger:theme:being-in-world",
+      "title": "此在分析与在世界之中存在",
+      "guide": "人并非先封装于心灵胶囊再去认识外物的笛卡尔主体，而是始终已经投身于用具关联与共在世界中的“此在”；上手状态（操劳使用）先于现成状态（理论旁观）。",
       "workIds": [
-        "heidegger:work:being"
-      ],
-      "color": "#d9a8bc"
-    },
-    {
-      "id": "heidegger:death",
-      "title": "先行与自己的可能性",
-      "guide": "",
-      "workIds": [
-        "heidegger:work:being"
-      ],
-      "color": "#b4c594"
-    },
-    {
-      "id": "heidegger:being-with",
-      "title": "共在、他人和常人",
-      "guide": "",
-      "workIds": [
-        "heidegger:work:being"
+        "heidegger:work:being-and-time"
       ]
     },
     {
-      "id": "heidegger:care-and-temporality",
-      "title": "操心、可能性与时间性",
-      "guide": "",
+      "id": "heidegger:theme:temporality",
+      "title": "畏、向死而在与时间性",
+      "guide": "在日常沉沦于“常人”的闲谈中，唯独面对无对象之“畏”与不可替代的死亡可能性，此在才得以决断地敞开本真存在，并显露自身以将来为首的源始时间性。",
       "workIds": [
-        "heidegger:work:being"
+        "heidegger:work:being-and-time"
       ]
     },
     {
-      "id": "heidegger:truth-disclosure",
-      "title": "真理、揭示与世界",
-      "guide": "",
+      "id": "heidegger:theme:kehre-technology",
+      "title": "存在历史、语言与现代技术座架",
+      "guide": "后期“转向”放弃从人类主体出发，转而聆听存在本身的澄明与遮蔽历史；现代技术的本质并非中性工具，而是把自然与人统统催逼为可调用持存物的“座架”（Gestell）。",
       "workIds": [
-        "heidegger:work:being"
-      ]
-    },
-    {
-      "id": "heidegger:technology-and-enframing",
-      "title": "技术、集置与资源化",
-      "guide": "",
-      "workIds": [
-        "heidegger:work:technology-question"
-      ]
-    },
-    {
-      "id": "heidegger:question-of-being",
-      "title": "存在、存在者与理解",
-      "guide": "",
-      "workIds": [
-        "heidegger:work:being"
+        "heidegger:work:letter-on-humanism",
+        "heidegger:work:origin-artwork",
+        "heidegger:work:question-technology"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "heidegger:theme:being-in-world",
+      "to": "heidegger:theme:temporality",
+      "label": "由日常在世沉入时间性根基",
+      "note": "第一篇先刻画此在的日常操劳与操心结构，第二篇通过向死而在与良知召唤揭示时间性乃操心之意义。"
+    },
+    {
+      "from": "heidegger:theme:temporality",
+      "to": "heidegger:theme:kehre-technology",
+      "label": "从基础存在论转向存在历史",
+      "note": "《存在与时间》第三篇未曾写就；后期海德格尔转向存在本身的发送史、艺术真理与技术座架的批判。"
+    }
+  ],
   "works": [
     {
-      "id": "heidegger:work:being",
+      "id": "heidegger:work:being-and-time",
       "title": "存在与时间",
       "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "按节号定位。第一篇分析在世存在，第二篇把时间性和本真可能性引入研究。",
+      "year": "1927",
+      "maturity": "deep",
+      "description": "二十世纪哲学里程碑，通过对“此在”生存结构的现象学解释学剖析，重提被西方形而上学遗忘的“存在之意义”问题。",
       "source": "https://altair.pw/pub/lib/Martin%20Heidegger%20-%20Being%20and%20Time%20%28translated%20by%20Macquarrie%20%26%20Robinson%29.pdf",
       "catalog": "https://plato.stanford.edu/entries/heidegger/",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "heidegger:work:being-and-time:sec:ready-to-hand",
+          "kind": "chapter",
+          "name": "世界之为世界与上手状态",
+          "title": "《存在与时间》世界之为世界与上手状态",
+          "location": "第1篇第3章 §§14–18",
+          "text": "海德格尔以锤子敲钉为例，说明我们最初不是以认识论主体去凝视一个具有物理属性的“现成物”，而是在顺手使用的用具整体关联中与世界打交道；唯当锤子损坏时，现成性才突显出来。",
+          "editorialPassage": true,
+          "readingNote": null
+        },
+        {
+          "id": "heidegger:work:being-and-time:sec:das-man-anxiety",
+          "kind": "chapter",
+          "name": "常人、沉沦与畏的敞开",
+          "title": "《存在与时间》常人、沉沦与畏的敞开",
+          "location": "第1篇第4–6章 §§25–27, 40",
+          "text": "日常此在多半以非本真的“常人”（das Man）方式生活与判断；而在“畏”的基本情绪中，熟悉的日常意义整体滑脱，迫使此在独自直面自己在世存在的赤裸可能性。",
+          "editorialPassage": true,
+          "readingNote": null
+        },
+        {
+          "id": "heidegger:work:being-and-time:sec:being-towards-death",
+          "kind": "chapter",
+          "name": "向死而在与源始时间性",
+          "title": "《存在与时间》向死而在与源始时间性",
+          "location": "第2篇第1、3章 §§46–53, 65",
+          "text": "死亡不是未来某个终将到来的事件，而是此在最本己、无所关联且不可逾越的可能性；先行领会死亡把此在从常人中拉回，揭示将来、曾在与当前统一的源始时间性。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
+    },
+    {
+      "id": "heidegger:work:origin-artwork",
+      "title": "艺术作品的本源",
+      "aliases": [],
+      "year": "1935–1936/1950",
+      "maturity": "guided",
+      "description": "以梵高农鞋与希腊神庙为例，将艺术界定为“真理自行置入作品”，阐释世界敞开与大地自行锁闭之间的争执。",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "heidegger:work:technology-question",
-      "title": "技术的追问",
+      "id": "heidegger:work:letter-on-humanism",
+      "title": "关于人道主义的书信",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://sites.uci.edu/art12aw17/files/2017/01/Heidegger_TheQuestionConcerningTechnology.pdf",
+      "year": "1947",
+      "maturity": "guided",
+      "description": "回应萨特的存在主义人道主义，阐明“语言是存在的家”“人是存在的看护者”，系统标定后期思想转向。",
       "readingNote": null,
       "sections": []
+    },
+    {
+      "id": "heidegger:work:question-technology",
+      "title": "技术的追问",
+      "aliases": [],
+      "year": "1954",
+      "maturity": "deep",
+      "description": "剖析现代技术如何作为一种促逼式的解蔽机制（座架）支配自然与人类自我理解，并借荷尔德林诗句思考“危险处亦生救渡”。",
+      "source": "https://sites.uci.edu/art12aw17/files/2017/01/Heidegger_TheQuestionConcerningTechnology.pdf",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "heidegger:work:question-technology:sec:gestell",
+          "kind": "chapter",
+          "name": "座架与持存物",
+          "title": "《技术的追问》座架与持存物",
+          "location": "《演讲与论文集》",
+          "text": "区分古代技艺的顺应产出与现代技术的促逼订造：莱茵河被筑坝纳入电网而沦为“持存物”，人在座架的支配下也面临自我沦为可调度资源的危险。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
     }
   ]
 }

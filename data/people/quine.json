@@ -1,112 +1,104 @@
 {
   "id": "quine",
-  "name": "威拉德·蒯因",
-  "shortName": "威拉德·蒯因",
+  "name": "威拉德·范·奥曼·蒯因",
+  "shortName": "蒯因",
   "latin": "Willard Van Orman Quine",
   "aliases": [
-    "奎因",
-    "蒯因"
+    "奎因"
   ],
   "born": 1908,
   "died": 2000,
   "dates": "1908–2000",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "language",
+  "maturity": "deep",
+  "summary": "二十世纪下半叶美国分析哲学的领军人物。蒯因在《经验论的两个教条》中瓦解了逻辑经验主义赖以立足的分析/综合二分与还原论，提出整体论的“信念之网”、本体论承诺准则、翻译不确定性以及自然化认识论，深刻改写了分析哲学的版图。",
   "source": "https://plato.stanford.edu/entries/quine/",
-  "color": "#b4c594",
   "featuredWorkTitles": [
-    "经验主义的两个教条"
+    "从逻辑的观点看",
+    "语词和对象"
   ],
   "themes": [
     {
-      "id": "quine:analytic",
-      "title": "分析性与同义性",
-      "guide": "",
+      "id": "quine:theme:two-dogmas",
+      "title": "反分析/综合二分与信念整体论",
+      "guide": "不存在纯粹靠语言意义成立的“分析真理”，也无法把单个陈述孤立地还原为感觉经验；我们的全部科学信念作为一个整体网络接受经验法庭的检验，任何陈述原则上都可修正。",
       "workIds": [
-        "quine:work:dogmas"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "quine:holism",
-      "title": "经验检验的范围",
-      "guide": "",
-      "workIds": [
-        "quine:work:dogmas"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "quine:ontology-and-quantifiers",
-      "title": "本体承诺与量词",
-      "guide": "",
-      "workIds": [
-        "quine:work:on-what-there-is"
+        "quine:work:from-logical-point"
       ]
     },
     {
-      "id": "quine:translation-indeterminacy",
-      "title": "彻底翻译与指称的不确定性",
-      "guide": "",
+      "id": "quine:theme:ontological-commitment",
+      "title": "本体论承诺与存在即约束变元的值",
+      "guide": "判断一个理论承诺了哪些实体存在，不能看空泛的专名，而要将其翻译为一阶量化逻辑：“存在就是成为一个约束变元的值。”",
       "workIds": [
+        "quine:work:from-logical-point",
         "quine:work:word-and-object"
       ]
     },
     {
-      "id": "quine:naturalized-epistemology",
-      "title": "自然化认识论与经验研究",
-      "guide": "",
+      "id": "quine:theme:indeterminacy-naturalized",
+      "title": "彻底翻译不确定性与自然化认识论",
+      "guide": "著名的“加瓦盖”（gavagai）思想实验表明，符合全部言语行为证据的翻译手册可以彼此不相容；传统第一哲学应让位于与经验科学连续的“自然化认识论”。",
       "workIds": [
-        "quine:work:epistemology-naturalized"
+        "quine:work:word-and-object",
+        "quine:work:ontological-relativity"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "quine:work:dogmas",
-      "title": "经验主义的两个教条",
+      "id": "quine:work:from-logical-point",
+      "title": "从逻辑的观点看",
       "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "论文前半检验分析性的多种说明，后半讨论还原论与经验检验的单位。",
-      "source": "https://ditext.com/quine/quine.html",
+      "year": "1953",
+      "maturity": "deep",
+      "description": "收录《论何物存在》与《经验论的两个教条》两篇改变二十世纪分析哲学走向的里程碑论文。",
       "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "quine:work:on-what-there-is",
-      "title": "论何物存在",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.terbis.se/en/recommendations/on-what-there-is",
-      "readingNote": null,
-      "sections": []
+      "sections": [
+        {
+          "id": "quine:work:from-logical-point:sec:two-dogmas-essay",
+          "kind": "chapter",
+          "name": "经验论的两个教条",
+          "title": "《从逻辑的观点看》经验论的两个教条",
+          "location": "第2章（原载 Philosophical Review, 1951）",
+          "text": "蒯因逐一拆解用定义、互换性和语义规则界定“分析性”的循环论证，并提出“信念之网”隐喻：边缘陈述靠近经验，核心的逻辑与数学规律虽更难改动，却并无绝对豁免权。",
+          "editorialPassage": true,
+          "readingNote": null
+        },
+        {
+          "id": "quine:work:from-logical-point:sec:on-what-there-is",
+          "kind": "chapter",
+          "name": "论何物存在",
+          "title": "《从逻辑的观点看》论何物存在",
+          "location": "第1章",
+          "text": "借“柏拉图胡须”剖析否定不存在事物的悖论，推广罗素摹状词方法，并确立著名的量化本体论承诺标准：“存在就是成为约束变元的值。”",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
     },
     {
       "id": "quine:work:word-and-object",
       "title": "语词和对象",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1960",
+      "maturity": "guided",
+      "description": "系统阐述行为主义意义观、彻底翻译不确定性（gavagai 兔/未分离兔部论证）以及规范化科学语言的纲领。",
       "catalog": "https://mitpress.mit.edu/9780262518314/word-and-object/",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "quine:work:epistemology-naturalized",
-      "title": "自然化的认识论",
+      "id": "quine:work:ontological-relativity",
+      "title": "本体论的相对性及其他论文",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://joelvelasco.net/teaching/4330/quine69-epistemologynaturalized.pdf",
+      "year": "1969",
+      "maturity": "guided",
+      "description": "提出指称不可测性与“自然化认识论”，主张认识论应当成为研究人类如何从稀薄感官刺激构建宏大科学理论的经验心理学一章。",
       "readingNote": null,
       "sections": []
     }
-  ]
+  ],
+  "themeRelations": []
 }

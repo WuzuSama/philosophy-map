@@ -3,110 +3,58 @@
   "name": "伊壁鸠鲁",
   "shortName": "伊壁鸠鲁",
   "latin": "Epicurus",
-  "aliases": [],
+  "aliases": [
+    "花园学派创立者"
+  ],
   "born": -341,
   "died": -270,
   "dates": "前341–前270",
   "era": "ancient",
+  "domain": "ethics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "希腊化时期最具治疗气质的伦理哲学家。伊壁鸠鲁改造德谟克利特原子论（引入“偏斜”打破决定论），并将自然学直接服务于伦理目标：祛除对神罚与死亡的恐惧，追求身体无痛与灵魂宁静的节制快乐。",
   "source": "https://plato.stanford.edu/entries/epicurus/",
-  "color": "#c0acda",
   "keywords": [
-    "快乐",
-    "死亡",
-    "自然"
-  ],
-  "featuredWorkTitles": [
-    "致美诺伊克斯书",
-    "主要教说"
+    "快乐主义",
+    "免于痛苦",
+    "原子偏斜",
+    "死亡无害"
   ],
   "themes": [
     {
-      "id": "epicurus:death",
-      "title": "死亡与恐惧",
-      "guide": "",
+      "id": "epicurus:theme:ataraxia",
+      "title": "节制快乐与灵魂宁静",
+      "guide": "伊壁鸠鲁的快乐绝非纵欲享乐，而是“身体无痛苦、灵魂无纷扰”（ataraxia）；明智区分自然必要欲求与空虚欲求，推崇简朴生活与真挚友谊。",
       "workIds": [
-        "epicurus:work:letter"
-      ],
-      "color": "#a8b8e8"
-    },
-    {
-      "id": "epicurus:choice",
-      "title": "欲望与审慎",
-      "guide": "",
-      "workIds": [
-        "epicurus:work:letter"
-      ],
-      "color": "#d9a8bc"
-    },
-    {
-      "id": "epicurus:atoms-and-void",
-      "title": "原子、虚空与解释的单位",
-      "guide": "",
-      "workIds": [
-        "epicurus:work:herodotus-letter"
+        "epicurus:work:letters"
       ]
     },
     {
-      "id": "epicurus:epistemic-criteria",
-      "title": "显现、意见与检验标准",
-      "guide": "",
+      "id": "epicurus:theme:death-gods",
+      "title": "祛除神惧与死亡恐惧",
+      "guide": "名言“我们存在时死亡不在，死亡来临时我们已不在”；众神居于星际间安享至福而不干预人间，以此为人类解除宗教与生死焦虑。",
       "workIds": [
-        "epicurus:work:herodotus-letter",
-        "epicurus:work:catalogue-2"
+        "epicurus:work:letters"
       ]
     },
     {
-      "id": "epicurus:gods-and-peace",
-      "title": "神、自然与宗教恐惧",
-      "guide": "",
+      "id": "epicurus:theme:atom-swerve",
+      "title": "原子偏斜与自由可能",
+      "guide": "主张原子在下落中会发生微小自发偏斜，既解释原子碰撞生成万物，也为人类行动留出不受铁律宿命吞噬的自由空间。",
       "workIds": [
-        "epicurus:work:letter",
-        "epicurus:work:catalogue-2"
-      ]
-    },
-    {
-      "id": "epicurus:friendship-and-justice",
-      "title": "友爱、互助与正义约定",
-      "guide": "",
-      "workIds": [
-        "epicurus:work:catalogue-2"
+        "epicurus:work:letters"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "epicurus:work:letter",
-      "title": "致美诺伊克斯书",
+      "id": "epicurus:work:letters",
+      "title": "致赫罗多德、致美诺凯信与主要学说",
       "aliases": [],
-      "year": "",
+      "year": "约前300",
       "maturity": "guided",
-      "description": "写给朋友的伦理学纲要，按传世节号区分死亡、欲望及选择的讨论。",
-      "source": "https://classics.mit.edu/Epicurus/menoec.html",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "epicurus:work:herodotus-letter",
-      "title": "致希罗多德书",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://emend.press/epicurus.html",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "epicurus:work:catalogue-2",
-      "title": "主要教说",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://emend.press/epicurus.html",
+      "description": "伊壁鸠鲁传世核心文本（保存于第欧根尼·拉尔修《名哲言行录》第十卷），简明概括原子自然学、感觉准则与快乐伦理。",
       "readingNote": null,
       "sections": []
     }

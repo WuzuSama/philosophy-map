@@ -1,143 +1,107 @@
 {
   "id": "dewey",
-  "name": "杜威",
+  "name": "约翰·杜威",
   "shortName": "杜威",
   "latin": "John Dewey",
-  "aliases": [],
+  "aliases": [
+    "杜威"
+  ],
   "born": 1859,
   "died": 1952,
   "dates": "1859–1952",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "epistemology",
+  "maturity": "deep",
+  "summary": "美国古典实用主义的集大成者。杜威把知识看作有机体在不确定处境中解决问题的实验探究工具，反对旁观者式的传统认识论，并将探究精神贯彻到民主共同体、公共教育与审美经验之中。",
   "source": "https://plato.stanford.edu/entries/dewey/",
-  "color": "#c0acda",
-  "keywords": [
-    "经验",
-    "教育",
-    "民主"
-  ],
   "featuredWorkTitles": [
-    "经验与自然"
+    "民主主义与教育",
+    "经验与自然",
+    "确定性的寻求"
   ],
   "themes": [
     {
-      "id": "dewey:inquiry",
-      "title": "疑难如何成为可检验的问题",
-      "guide": "",
+      "id": "dewey:theme:instrumentalism",
+      "title": "工具主义与实验探究逻辑",
+      "guide": "思维不是反映永恒实体的镜子，而是在受阻情境中形成假设、付诸实验并重建协调的行动过程；真理表现为“有保证的可断言性”。",
       "workIds": [
-        "dewey:work:thought"
+        "dewey:work:quest-for-certainty",
+        "dewey:work:experience-and-nature"
       ]
     },
     {
-      "id": "dewey:democracy",
-      "title": "民主作为共同生活",
-      "guide": "",
+      "id": "dewey:theme:experience",
+      "title": "自然主义经验与取消二元论",
+      "guide": "经验并非封闭在头脑内的主观感觉材料，而是有机体与环境持续交互的整体活动，由此消解心灵与自然、理论与实践、事实与价值的僵硬割裂。",
       "workIds": [
-        "dewey:work:education"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "dewey:experience-and-nature",
-      "title": "经验、自然与哲学的方法",
-      "guide": "",
-      "workIds": [
-        "dewey:work:catalogue-1"
+        "dewey:work:experience-and-nature",
+        "dewey:work:art-as-experience"
       ]
     },
     {
-      "id": "dewey:aesthetic-integration",
-      "title": "艺术、完成感与审美经验",
-      "guide": "",
+      "id": "dewey:theme:democracy",
+      "title": "民主生活方式与进步教育",
+      "guide": "民主不仅是投票制度，更是一种共同探究、自由交流与持续成长的社会生活方式，教育则是培养反思习惯与公民参与的核心场域。",
       "workIds": [
-        "dewey:work:art-experience"
-      ]
-    },
-    {
-      "id": "dewey:public-and-consequences",
-      "title": "间接后果与公众的形成",
-      "guide": "",
-      "workIds": [
-        "dewey:work:public-problems"
-      ]
-    },
-    {
-      "id": "dewey:habit-and-conduct",
-      "title": "习惯、冲动与道德行动",
-      "guide": "",
-      "workIds": [
-        "dewey:work:human-nature-conduct"
+        "dewey:work:democracy-and-education"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "dewey:work:thought",
-      "title": "我们怎样思维",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "1910 年版第六章分析完整思维活动；后出的修订版章次不同。",
-      "source": "https://brocku.ca/MeadProject/Dewey/Dewey_1910a/Dewey_1910_f.html",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "dewey:work:education",
+      "id": "dewey:work:democracy-and-education",
       "title": "民主主义与教育",
       "aliases": [],
-      "year": "",
+      "year": "1916",
       "maturity": "guided",
-      "description": "第七章从社会联系的范围和可调整性评价教育与民主。",
+      "description": "杜威将其哲学总括为“教育的一般理论”，论证教育即经验的不断改组与生长，并与开放流动的民主社会互为条件。",
       "catalog": "https://plato.stanford.edu/entries/dewey/",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "dewey:work:catalogue-1",
+      "id": "dewey:work:experience-and-nature",
       "title": "经验与自然",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1925",
+      "maturity": "guided",
+      "description": "系统阐述杜威的经验自然主义形而上学，把人类意义、语言与价值重新安放进生物演化与社会互动的自然连续统之中。",
       "source": "https://petergodfreysmith.com/wp-content/uploads/2015/08/Dewey-EN-1925-edition-chapter-1-scan-OCR.pdf",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "dewey:work:art-experience",
+      "id": "dewey:work:quest-for-certainty",
+      "title": "确定性的寻求",
+      "aliases": [],
+      "year": "1929",
+      "maturity": "deep",
+      "description": "批判古希腊以来贬低行动、崇拜静观永恒的“旁观者知识论”，主张用近代实验科学的智能探究取代对绝对确定性的幻想。",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "dewey:work:quest-for-certainty:sec:spectator-theory",
+          "kind": "chapter",
+          "name": "批判旁观者知识论",
+          "title": "《确定性的寻求》批判旁观者知识论",
+          "location": "第1、4章",
+          "text": "追溯西方哲学为何因恐惧变化与风险而把实在与永恒划等号，并指出真正的科学认知恰恰通过主动干预对象、检验后果来获得可靠控制。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
+    },
+    {
+      "id": "dewey:work:art-as-experience",
       "title": "艺术即经验",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1934",
+      "maturity": "guided",
+      "description": "反对把艺术品孤立于博物馆展台，将审美经验还原为日常生命与环境节奏达到饱满完整状态的巅峰形态。",
       "source": "https://people.wou.edu/~girodm/611/Dewey.pdf",
       "readingNote": null,
       "sections": []
-    },
-    {
-      "id": "dewey:work:public-problems",
-      "title": "公众及其问题",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.gutenberg.org/files/71000/71000-h/71000-h.htm",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "dewey:work:human-nature-conduct",
-      "title": "人性与行为",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.loc.gov/item/22004249/",
-      "readingNote": null,
-      "sections": []
     }
-  ]
+  ],
+  "themeRelations": []
 }

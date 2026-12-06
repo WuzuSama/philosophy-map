@@ -4,99 +4,101 @@
   "shortName": "德里达",
   "latin": "Jacques Derrida",
   "aliases": [
-    "德希达",
-    "德里德"
+    "德希达"
   ],
   "born": 1930,
   "died": 2004,
   "dates": "1930–2004",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "language",
+  "maturity": "deep",
+  "summary": "解构主义哲学创始人。德里达在精读柏拉图、卢梭、胡塞尔、索绪尔与海德格尔的过程中，揭示西方哲学传统潜藏的“逻各斯中心主义”与“语音中心主义”偏见——总是把在场、口语和本源置于书写与延异之上；通过“延异”（différance）与细密解构阅读，他瓦解二元等级秩序，并在晚期转向正义、好客与幽灵学的伦理政治思考。",
   "source": "https://plato.stanford.edu/entries/derrida/",
-  "corpus": {
-    "note": "由早期结构与书写问题延伸到后来对法律和正义的思考；礼物、友爱与政治遗产等问题可沿专题书目续读。",
-    "references": [
-      {
-        "label": "SEP · 德里达的基本论证与后期问题",
-        "url": "https://plato.stanford.edu/entries/derrida/"
-      }
-    ]
-  },
-  "color": "#b0afdc",
   "featuredWorkTitles": [
-    "书写与差异",
-    "哲学的边缘",
-    "法律的力量"
+    "论文字学",
+    "书写与差异"
   ],
   "themes": [
     {
-      "id": "derrida:center",
-      "title": "结构的中心与游戏",
-      "guide": "",
+      "id": "derrida:theme:logocentrism",
+      "title": "解构逻各斯与语音中心主义",
+      "guide": "西方哲学从柏拉图《斐德罗》到索绪尔，惯将口语视为直接贴近心灵真理的“在场”，把书写贬低为次生衍生物；德里达揭示所谓本源在场早已依赖“替补”与书写痕迹的运作。",
       "workIds": [
-        "derrida:work:writing"
+        "derrida:work:grammatology",
+        "derrida:work:speech-and-phenomena"
       ]
     },
     {
-      "id": "derrida:bricolage",
-      "title": "自然与文化、修补术与批判语言",
-      "guide": "",
+      "id": "derrida:theme:differance",
+      "title": "延异、踪迹与文本互涉",
+      "guide": "创造既含空间“差异”又含时间“延宕”的“延异”（différance）一词，说明意义永不会抵达最终自足的“先验所指”，而是不断在符号踪迹的无穷推延与语境改写中生成。",
       "workIds": [
-        "derrida:work:writing"
+        "derrida:work:grammatology",
+        "derrida:work:writing-and-difference"
       ]
     },
     {
-      "id": "derrida:differance",
-      "title": "延异与书写",
-      "guide": "",
+      "id": "derrida:theme:justice-hospitality",
+      "title": "不可解构的正义、幽灵与好客",
+      "guide": "晚期明确驳斥把解构等同于虚无主义的误解：法律条文总可被解构与修改，但回应具体他者的“正义”、无条件好客与面向未来的“即将到来的民主”恰恰构成了不可解构的伦理召唤。",
       "workIds": [
-        "derrida:work:margins"
-      ]
-    },
-    {
-      "id": "derrida:justice",
-      "title": "法律、规则与正义",
-      "guide": "",
-      "workIds": [
-        "derrida:work:law"
+        "derrida:work:specters-of-marx"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "derrida:work:writing",
+      "id": "derrida:work:speech-and-phenomena",
+      "title": "声音与现象",
+      "aliases": [],
+      "year": "1967",
+      "maturity": "guided",
+      "description": "深入解剖胡塞尔《逻辑研究》中的指号与表达区分，揭示“自我听见自己说话”的纯粹在场幻象已内含时间延异与他者裂隙。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "derrida:work:writing-and-difference",
       "title": "书写与差异",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1967",
+      "maturity": "guided",
+      "description": "收录《人文科学话语中的结构、符号与游戏》等奠基名篇，宣告超越经典结构主义中心概念的“自由游戏”视角。",
       "source": "https://lacanianworksexchange.net/wp-content/uploads/2023/05/19661019DerridaStruc.PDF.pdf",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "derrida:work:margins",
-      "title": "哲学的边缘",
+      "id": "derrida:work:grammatology",
+      "title": "论文字学",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://web.stanford.edu/class/history34q/readings/Derrida/Differance.html",
+      "year": "1967",
+      "maturity": "deep",
+      "description": "解构哲学的纲领性巨著，借索绪尔、列维-斯特劳斯与卢梭文本展开“替补逻辑”分析，并阐明“文本之外别无他物”的真实语境含义。",
       "readingNote": null,
-      "sections": []
+      "sections": [
+        {
+          "id": "derrida:work:grammatology:sec:supplement",
+          "kind": "chapter",
+          "name": "危险的替补与延异踪迹",
+          "title": "《论文字学》危险的替补与延异踪迹",
+          "location": "第1部第2章、第2部第2章",
+          "text": "剖析卢梭为何既称书写与教育是自然本源之外多余的“危险替补”，又不得不依赖它来填补自然的匮乏；替补逻辑颠覆了本源绝对自足的形而上学预设。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
     },
     {
-      "id": "derrida:work:law",
-      "title": "法律的力量",
+      "id": "derrida:work:specters-of-marx",
+      "title": "马克思的幽灵",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://iberian-connections.yale.edu/wp-content/uploads/2022/01/derrida-force-of-law.pdf",
+      "year": "1993",
+      "maturity": "guided",
+      "description": "冷战结束后重访马克思的批判遗产，提出“幽灵学”（hauntology）与“即将到来的正义”，勾勒晚期伦理政治转向。",
       "readingNote": null,
       "sections": []
     }
-  ]
+  ],
+  "themeRelations": []
 }

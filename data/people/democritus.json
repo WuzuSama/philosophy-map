@@ -3,80 +3,58 @@
   "name": "德谟克利特",
   "shortName": "德谟克利特",
   "latin": "Democritus",
-  "aliases": [],
+  "aliases": [
+    "阿布德拉的德谟克利特"
+  ],
   "born": -460,
   "died": -370,
-  "dates": "约前460–前370",
+  "dates": "约前460–约前370",
   "era": "ancient",
+  "domain": "metaphysics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "古代原子论的集大成者。他与留基伯大胆承认“虚空”的存在，认为万物由无数不可分割的原子在虚空中碰撞结合而成，并率先提出颜色、滋味只是感官“约定”，实在唯有原子与虚空。",
   "source": "https://plato.stanford.edu/entries/democritus/",
-  "color": "#e6bd86",
   "keywords": [
     "原子与虚空",
-    "自然"
-  ],
-  "featuredWorkTitles": [
-    "残篇"
+    "机械必然",
+    "约定与实在"
   ],
   "themes": [
     {
-      "id": "democritus:atoms",
-      "title": "微观结构与变化",
-      "guide": "",
+      "id": "democritus:theme:atoms-void",
+      "title": "原子与虚空的机械自然观",
+      "guide": "既保留巴门尼德式的永恒不变实体（微小原子），又引入虚空为运动让出空间，以纯机械碰撞而非神圣目的解释宇宙生成。",
       "workIds": [
-        "democritus:work:testimony"
-      ],
-      "color": "#b4c594"
-    },
-    {
-      "id": "democritus:senses",
-      "title": "感觉提供什么证据",
-      "guide": "",
-      "workIds": [
-        "democritus:work:fragments"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "democritus:worlds-necessity",
-      "title": "旋涡、世界形成与必然性",
-      "guide": "",
-      "workIds": [
-        "democritus:work:testimony",
-        "democritus:work:fragments"
+        "democritus:work:atomism"
       ]
     },
     {
-      "id": "democritus:cheerfulness",
-      "title": "安适、节制与比较",
-      "guide": "",
+      "id": "democritus:theme:convention-reality",
+      "title": "感官约定与理性真知",
+      "guide": "名言“甜是约定，苦是约定，热是约定，冷是约定，颜色是约定；实在唯有原子与虚空”，提前两千年预告近代第一性与第二性之分。",
       "workIds": [
-        "democritus:work:fragments"
+        "democritus:work:atomism"
+      ]
+    },
+    {
+      "id": "democritus:theme:cheerfulness",
+      "title": "节制与心灵欢愉",
+      "guide": "伦理残篇主张幸福不在于外物占有，而在于灵魂的适度、节制与免于焦虑的“欢愉”（euthymia），启发伊壁鸠鲁伦理学。",
+      "workIds": [
+        "democritus:work:atomism"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "democritus:work:testimony",
-      "title": "亚里士多德的原子论证词",
+      "id": "democritus:work:atomism",
+      "title": "大世界系统与伦理残篇",
       "aliases": [],
-      "year": "",
+      "year": "约前420",
       "maturity": "guided",
-      "description": "《形而上学》回顾留基伯和德谟克利特的共同主张，是研究早期原子论的重要见证。",
-      "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "democritus:work:fragments",
-      "title": "残篇",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "关于味道、颜色及感官抗辩的语句用 DK 编号定位。",
-      "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
+      "description": "勾勒古代原子论的物理学、认识论区分以及节制欢愉的实践伦理。",
+      "attribution": "原著宏富却已散佚，主要经亚里士多德、泰奥弗拉斯托斯与斯托拜乌斯保存（DK 68）",
       "readingNote": null,
       "sections": []
     }

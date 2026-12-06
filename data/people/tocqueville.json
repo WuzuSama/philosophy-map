@@ -1,0 +1,65 @@
+{
+  "id": "tocqueville",
+  "name": "托克维尔",
+  "shortName": "托克维尔",
+  "latin": "Alexis de Tocqueville",
+  "aliases": [
+    "阿历克西·德·托克维尔"
+  ],
+  "born": 1805,
+  "died": 1859,
+  "dates": "1805–1859",
+  "era": "nineteenth",
+  "domain": "politics",
+  "maturity": "catalog",
+  "summary": "19 世纪最具预见力的现代民主诊断家。托克维尔敏锐看穿身份平等化是不可逆转的现代历史浪潮，同时警告民主社会中隐藏着原子化个体主义、“多数暴政”与温和家长式专制的危险，主张以地方自治、公民结社与新闻自由守护现代自由。",
+  "source": "https://plato.stanford.edu/entries/democracy/",
+  "keywords": [
+    "论美国的民主",
+    "多数暴政",
+    "公民结社",
+    "平等与自由"
+  ],
+  "themes": [
+    {
+      "id": "tocqueville:theme:equality-tyranny",
+      "title": "身份平等浪潮与多数暴政警讯",
+      "guide": "民主虽消除旧贵族特权，却可能催生对主流舆论的盲从与“多数的暴政”，使孤立无援的原子化公民甘愿将自由交给包办一切的温和专制国家。",
+      "workIds": [
+        "tocqueville:work:democracy-in-america"
+      ]
+    },
+    {
+      "id": "tocqueville:theme:associations-revolution",
+      "title": "公民结社、地方自治与旧制度延续",
+      "guide": "自由的真正堡垒在于乡镇自治、独立司法与活跃的民间结社艺术；而在《旧制度与大革命》中，他更揭示集权官僚体制如何跨越革命本身延续下来。",
+      "workIds": [
+        "tocqueville:work:democracy-in-america",
+        "tocqueville:work:old-regime"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "tocqueville:work:democracy-in-america",
+      "title": "论美国的民主",
+      "aliases": [],
+      "year": "1835 / 1840",
+      "maturity": "guided",
+      "description": "政治社会学永恒经典，上卷剖析美国宪政、乡镇自治与陪审团制度，下卷深刻预言平等社会对民情、原子化与柔和专制的深层塑形。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "tocqueville:work:old-regime",
+      "title": "旧制度与大革命",
+      "aliases": [],
+      "year": "1856",
+      "maturity": "guided",
+      "description": "以历史社会学视角颠覆传统革命叙事，揭示中央集权早已在旧王朝成型，且危机往往爆发于专制开始松动改革之际。",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

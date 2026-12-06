@@ -1,0 +1,92 @@
+{
+  "id": "kuhn",
+  "name": "托马斯·库恩",
+  "shortName": "库恩",
+  "latin": "Thomas S. Kuhn",
+  "aliases": [
+    "孔恩"
+  ],
+  "born": 1922,
+  "died": 1996,
+  "dates": "1922–1996",
+  "era": "twentieth",
+  "domain": "epistemology",
+  "maturity": "deep",
+  "summary": "引发二十世纪科学哲学“历史转向”的关键人物。库恩在《科学革命的结构》中挑战逻辑实证主义与波普尔式的直线进步叙事，提出“常规科学”“范式”“危机”与“不可通约性”概念，揭示科学共同体的历史实践与概念格式塔转换如何塑造知识演进。",
+  "source": "https://plato.stanford.edu/entries/thomas-kuhn/",
+  "featuredWorkTitles": [
+    "科学革命的结构"
+  ],
+  "themes": [
+    {
+      "id": "kuhn:theme:paradigm-normal",
+      "title": "范式与常规科学解谜",
+      "guide": "成熟科学平时并非不断试图证伪基础理论，而是在公认的典范成就（范式）指引下从事精细的“解谜”工作；范式界定了哪些问题合法、哪些仪器和解答算作合格。",
+      "workIds": [
+        "kuhn:work:structure-scientific-revolutions"
+      ]
+    },
+    {
+      "id": "kuhn:theme:crisis-revolution",
+      "title": "反常积累、危机与科学革命",
+      "guide": "当顽固反常不断冲击既有范式核心时，科学共同体会陷入危机，竞争性新范式随之涌现；从地心说到日心说、从牛顿到爱因斯坦的范式更替如同视觉格式塔转换。",
+      "workIds": [
+        "kuhn:work:structure-scientific-revolutions",
+        "kuhn:work:essential-tension"
+      ]
+    },
+    {
+      "id": "kuhn:theme:incommensurability",
+      "title": "不可通约性与科学合理性重思",
+      "guide": "前后范式不仅在具体定律上分歧，连基本概念涵义与评判标准也有所偏移，无法用中立观察语言逐字对译；但库恩强调这并非非理性相对主义，科学家仍共享精确性、一致性与富有成果性等共同价值。",
+      "workIds": [
+        "kuhn:work:structure-scientific-revolutions",
+        "kuhn:work:essential-tension"
+      ]
+    }
+  ],
+  "works": [
+    {
+      "id": "kuhn:work:structure-scientific-revolutions",
+      "title": "科学革命的结构",
+      "aliases": [],
+      "year": "1962/1970",
+      "maturity": "deep",
+      "description": "二十世纪引用率最高的学术名著之一，以科学史案例彻底改写科学哲学，使“范式转换”（paradigm shift）成为跨学科核心术语。",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "kuhn:work:structure-scientific-revolutions:sec:normal-science-crisis",
+          "kind": "chapter",
+          "name": "常规科学作为解谜与范式危机",
+          "title": "《科学革命的结构》常规科学作为解谜与范式危机",
+          "location": "第3–8章",
+          "text": "库恩说明科学教科书掩盖了历史断裂，让人误以为科学只是砖块叠加式累积；实际上常规科学依赖范式的稳定共识，唯有顽固反常累积触发危机时，范式本身才会被推上审判台。",
+          "editorialPassage": true,
+          "readingNote": null
+        },
+        {
+          "id": "kuhn:work:structure-scientific-revolutions:sec:incommensurability-postscript",
+          "kind": "chapter",
+          "name": "范式转换作为世界观改变与不可通约性",
+          "title": "《科学革命的结构》范式转换作为世界观改变与不可通约性",
+          "location": "第10章与 1969 年后记",
+          "text": "论述革命前后科学家如同生活在“不同世界”，不存在纯中性观察语言来裁决范式优劣，并在 1969 年后记中区分“学科基质”与“范例”，澄清自身并非鼓吹非理性主义。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
+    },
+    {
+      "id": "kuhn:work:essential-tension",
+      "title": "必要的张力",
+      "aliases": [],
+      "year": "1977",
+      "maturity": "guided",
+      "description": "科学史与科学哲学论文集，阐明科学进步离不开恪守传统与打破常规之间的“必要张力”，并澄清理论选择的五项共享标准。",
+      "readingNote": null,
+      "sections": []
+    }
+  ],
+  "themeRelations": []
+}

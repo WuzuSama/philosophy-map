@@ -10,76 +10,90 @@
   "died": 1981,
   "dates": "1901–1981",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "mind",
+  "maturity": "deep",
+  "summary": "法国结构主义精神分析大师。高举“回到弗洛伊德”旗帜，拉康把索绪尔语言学、列维-斯特劳斯结构人类学与黑格尔欲望辩证法引入精神分析，提出“无意识像语言一样构成”以及想象界、象征界、实在界三界拓扑，深刻重塑了当代主体理论。",
   "source": "https://plato.stanford.edu/entries/lacan/",
-  "corpus": {
-    "note": "区分1949年镜像阶段、1953年罗马报告与1957年论文字。有关实在界、对象a和晚期结理论的变化尚须结合研讨班另读。",
-    "references": [
-      {
-        "label": "SEP · 拉康的历史阶段及基本概念",
-        "url": "https://plato.stanford.edu/entries/lacan/"
-      }
-    ]
-  },
-  "color": "#c6a9d6",
   "featuredWorkTitles": [
-    "文集"
+    "文集",
+    "精神分析的四个基本概念"
   ],
   "themes": [
     {
-      "id": "lacan:mirror",
-      "title": "镜像、认同与自我",
-      "guide": "",
+      "id": "lacan:theme:mirror-stage",
+      "title": "镜像阶段与自我的误认",
+      "guide": "婴儿在镜中首次认同完整统一的影像，借此形成的“自我”本质上建立在异化与想象性误认之上，瓦解了自律统一主体的幻象。",
       "workIds": [
         "lacan:work:ecrits"
       ]
     },
     {
-      "id": "lacan:signifier",
-      "title": "能指链与意义",
-      "guide": "",
+      "id": "lacan:theme:symbolic-unconscious",
+      "title": "象征界、能指链与大他者",
+      "guide": "“无意识像语言一样构成”，压抑的凝缩与移置对应隐喻与转喻；主体进入语言与法律的象征秩序时必然承受匮乏，其欲望始终是“大他者的欲望”。",
       "workIds": [
-        "lacan:work:ecrits"
+        "lacan:work:ecrits",
+        "lacan:work:seminar-11"
       ]
     },
     {
-      "id": "lacan:metaphor",
-      "title": "凝缩与隐喻",
-      "guide": "",
+      "id": "lacan:theme:real-object-a",
+      "title": "三界结构、实在界与对象小 a",
+      "guide": "后期着重探讨溢出语言象征化、引起创伤的“实在界”（Real），以及作为欲望永恒成因却永远无法占有的剩余物“对象小 a”。",
       "workIds": [
-        "lacan:work:ecrits"
-      ]
-    },
-    {
-      "id": "lacan:metonymy",
-      "title": "移置与转喻",
-      "guide": "",
-      "workIds": [
-        "lacan:work:ecrits"
-      ]
-    },
-    {
-      "id": "lacan:symbolic-kinship",
-      "title": "象征秩序、称谓与亲属关系",
-      "guide": "",
-      "workIds": [
-        "lacan:work:ecrits"
+        "lacan:work:seminar-7",
+        "lacan:work:seminar-11"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
       "id": "lacan:work:ecrits",
       "title": "文集",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "1966 年结集。镜像阶段与文字的作用两篇文章写于不同阶段，问题卡分别链接两篇文本。",
+      "aliases": [
+        "拉康选集",
+        "Écrits"
+      ],
+      "year": "1966",
+      "maturity": "deep",
+      "description": "收录《作为我之功能形成者的镜像阶段》《无意识中文字的动因》等核心名篇，集中展示拉康的结构主义精神分析纲领。",
       "catalog": "https://plato.stanford.edu/entries/lacan/",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "lacan:work:ecrits:sec:mirror-stage-essay",
+          "kind": "chapter",
+          "name": "镜像阶段",
+          "title": "《文集》镜像阶段",
+          "location": "1949 年苏黎世大会报告",
+          "text": "剖析 6 至 18 个月婴儿面对镜中完形影像的欣喜认同，指出主体的自我形象从一开始就是外在的、虚构的并潜藏异化张力。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
+    },
+    {
+      "id": "lacan:work:seminar-7",
+      "title": "讨论班第七卷：精神分析的伦理学",
+      "aliases": [],
+      "year": "1959–1960/1986",
+      "maturity": "guided",
+      "description": "借索福克勒斯《安提戈涅》剖析超越功利计算的悲剧欲望伦理，提出名言“不要在你的欲望上让步”。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "lacan:work:seminar-11",
+      "title": "讨论班第十一卷：精神分析的四个基本概念",
+      "aliases": [
+        "精神分析的四个基本概念"
+      ],
+      "year": "1964/1973",
+      "maturity": "guided",
+      "description": "系统重释无意识、重复、移情与驱力四大概念，并围绕“凝视”与“对象小 a”展开对实在界的深入分析。",
       "readingNote": null,
       "sections": []
     }
-  ]
+  ],
+  "themeRelations": []
 }

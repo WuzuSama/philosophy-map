@@ -4,75 +4,61 @@
   "shortName": "葛兰西",
   "latin": "Antonio Gramsci",
   "aliases": [
-    "葛兰姆西",
-    "葛兰希"
+    "葛兰西"
   ],
   "born": 1891,
   "died": 1937,
   "dates": "1891–1937",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "politics",
+  "maturity": "deep",
+  "summary": "意大利马克思主义思想家与政治活动家。在法西斯监狱中写就的《狱中札记》里，葛兰西打破经济决定论，系统阐述了市民社会中的“文化领导权”（霸权）、有机知识分子与“阵地战”理论，深刻塑造了当代政治与文化研究。",
   "source": "https://plato.stanford.edu/entries/gramsci/",
-  "corpus": {
-    "note": "以下问题依据英译专题选集定位；专题排列不同于手稿的札记本次序。现代君主、政党与民族—人民文化还可继续展开。",
-    "references": [
-      {
-        "label": "SEP · 葛兰西的监狱写作",
-        "url": "https://plato.stanford.edu/entries/gramsci/"
-      }
-    ]
-  },
-  "color": "#d3ab80",
   "featuredWorkTitles": [
     "狱中札记"
   ],
   "themes": [
     {
-      "id": "gramsci:intellectuals",
-      "title": "知识分子的社会职能",
-      "guide": "",
+      "id": "gramsci:theme:hegemony",
+      "title": "文化领导权与市民社会",
+      "guide": "统治阶级维持秩序不仅依赖国家暴力机器的强制，更依靠在学校、教会、媒体等市民社会机构中塑造常识与道德认同，从而赢得被统治者的“积极同意”。",
       "workIds": [
-        "gramsci:work:prison"
+        "gramsci:work:prison-notebooks"
       ]
     },
     {
-      "id": "gramsci:hegemony",
-      "title": "领导权、同意与强制",
-      "guide": "",
+      "id": "gramsci:theme:intellectuals",
+      "title": "有机知识分子与实践哲学",
+      "guide": "每个新兴社会群体都会培养出组织其经济与文化自我意识的“有机知识分子”；在西方发达市民社会中，社会变革须经由长期争取文化阵地的“阵地战”而非单纯突袭式的“运动战”。",
       "workIds": [
-        "gramsci:work:prison"
-      ]
-    },
-    {
-      "id": "gramsci:position",
-      "title": "阵地战与市民社会",
-      "guide": "",
-      "workIds": [
-        "gramsci:work:prison"
-      ]
-    },
-    {
-      "id": "gramsci:common-sense",
-      "title": "常识、语言与哲学",
-      "guide": "",
-      "workIds": [
-        "gramsci:work:prison"
+        "gramsci:work:prison-notebooks"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "gramsci:work:prison",
+      "id": "gramsci:work:prison-notebooks",
       "title": "狱中札记",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1929–1935/1948–1951",
+      "maturity": "deep",
+      "description": "二十世纪马克思主义政治理论最具创见的文献之一，围绕霸权、市民社会、知识分子、马基雅维利与“现代君主”、福特制及历史集团展开系统思考。",
+      "attribution": "1929–1935 年狱中撰写，战后整理出版",
       "source": "https://files.libcom.org/files/Gramsci%20-%20Selections%20from%20the%20Prison%20Notebooks.pdf",
       "readingNote": null,
-      "sections": []
+      "sections": [
+        {
+          "id": "gramsci:work:prison-notebooks:sec:hegemony-civil-society",
+          "kind": "chapter",
+          "name": "强制与同意：市民社会中的领导权",
+          "title": "《狱中札记》强制与同意：市民社会中的领导权",
+          "location": "札记第12–13册选段",
+          "text": "葛兰西把完整国家界定为“政治社会加市民社会”，即披着强制铠甲的领导权；说明为何在拥有坚固市民社会堑壕的西方国家，革命必须先在思想与文化层面赢得大众同意。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
     }
-  ]
+  ],
+  "themeRelations": []
 }

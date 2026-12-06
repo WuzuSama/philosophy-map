@@ -4,95 +4,113 @@
   "shortName": "列维-斯特劳斯",
   "latin": "Claude Lévi-Strauss",
   "aliases": [
-    "列维·斯特劳斯",
-    "列维斯特劳斯",
-    "李维史陀",
-    "Claude Levi-Strauss"
+    "李维史陀"
   ],
   "born": 1908,
   "died": 2009,
   "dates": "1908–2009",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
-  "source": "https://oyc.yale.edu/english/engl-300/lecture-8",
-  "additionalSources": [
-    {
-      "label": "耶鲁公开课 · 符号学与结构主义",
-      "url": "https://oyc.yale.edu/english/engl-300/lecture-8"
-    }
-  ],
-  "corpus": {
-    "note": "亲属、婚姻禁令和神话各有文本入口。禁令一题限定于他人引述的章段；图腾分类和《神话学》的长程比较仍待展开。",
-    "references": [
-      {
-        "label": "耶鲁公开课 · 德里达对列维-斯特劳斯的阅读",
-        "url": "https://oyc.yale.edu/english/engl-300/lecture-10"
-      }
-    ]
-  },
-  "color": "#99bda9",
+  "domain": "language",
+  "maturity": "deep",
+  "summary": "结构人类学创始人。列维-斯特劳斯把索绪尔与雅各布森的音位学方法引入人类学，揭示亲属婚姻交换、图腾分类与神话叙述背后普遍潜藏的二元对立与无意识心智结构，由此引发了 1960 年代席卷法国哲学界的结构主义思潮。",
+  "source": "https://plato.stanford.edu/entries/structuralism/",
   "featuredWorkTitles": [
-    "结构人类学",
-    "亲属关系的基本结构"
+    "野性的思维",
+    "结构人类学"
   ],
   "themes": [
     {
-      "id": "levi-strauss:kinship",
-      "title": "亲属称谓与态度的系统",
-      "guide": "",
+      "id": "levi-strauss:theme:kinship-exchange",
+      "title": "乱伦禁忌与亲属交换结构",
+      "guide": "乱伦禁忌是自然向文化过渡的普遍枢纽：它不是单纯的否定禁令，而是迫使氏族之间建立互惠婚姻交换与社会联结的肯定规则。",
       "workIds": [
-        "levi-strauss:work:anthro"
+        "levi-strauss:work:elementary-structures",
+        "levi-strauss:work:structural-anthropology"
       ]
     },
     {
-      "id": "levi-strauss:nature-culture",
-      "title": "自然、文化与婚姻禁令",
-      "guide": "",
+      "id": "levi-strauss:theme:savage-mind",
+      "title": "野性的思维与具体科学",
+      "guide": "驳斥把原始思维贬低为“前逻辑”的西方中心偏见，以“修补匠”（bricoleur）为喻，论证神话与图腾分类同样遵循严密的逻辑秩序，只是以感性具体意象而非抽象概念运作。",
       "workIds": [
-        "levi-strauss:work:elementary"
+        "levi-strauss:work:savage-mind",
+        "levi-strauss:work:tristes-tropiques"
       ]
     },
     {
-      "id": "levi-strauss:myth-relations",
-      "title": "神话叙事与关系束",
-      "guide": "",
+      "id": "levi-strauss:theme:myth-analysis",
+      "title": "神话结构与去中心化的主体",
+      "guide": "神话并不表达某位孤立作者的心灵意图，而是通过跨部落的变换群不断调解生与熟、自然与文化等深层矛盾；不是人在思考神话，而是神话在人之中彼此思考。",
       "workIds": [
-        "levi-strauss:work:anthro"
-      ]
-    },
-    {
-      "id": "levi-strauss:variants",
-      "title": "神话变体与比较",
-      "guide": "",
-      "workIds": [
-        "levi-strauss:work:anthro"
+        "levi-strauss:work:structural-anthropology",
+        "levi-strauss:work:raw-and-cooked"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "levi-strauss:work:anthro",
+      "id": "levi-strauss:work:elementary-structures",
+      "title": "亲属关系的基本结构",
+      "aliases": [],
+      "year": "1949",
+      "maturity": "guided",
+      "description": "从互惠交换规则解析世界各民族的婚姻制度，确立结构人类学的研究范式。",
+      "catalog": "https://oyc.yale.edu/english/engl-300/lecture-10",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "levi-strauss:work:tristes-tropiques",
+      "title": "忧郁的热带",
+      "aliases": [],
+      "year": "1955",
+      "maturity": "guided",
+      "description": "融田野札记、旅行文学与文明反思于一体的经典，沉痛审视现代西方工业扩张对多元土著文化的抹平。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "levi-strauss:work:structural-anthropology",
       "title": "结构人类学",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1958",
+      "maturity": "guided",
+      "description": "集中阐述语言学音位方法如何迁移至亲属、神话与仪式分析的方法论论文集。",
       "source": "https://subpixel.space/uploads/Levi-Strauss_Claude_Structural_Anthropology_1963.pdf",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "levi-strauss:work:elementary",
-      "title": "亲属关系的基本结构",
+      "id": "levi-strauss:work:savage-mind",
+      "title": "野性的思维",
       "aliases": [],
-      "year": "",
+      "year": "1962",
+      "maturity": "deep",
+      "description": "捍卫具体分类思维的逻辑严密性，并在终章与萨特的历史主体哲学正面交锋，宣称人文科学的目标不是建构人，而是“消解人”。",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "levi-strauss:work:savage-mind:sec:bricolage",
+          "kind": "chapter",
+          "name": "具体科学：修补匠与工程师",
+          "title": "《野性的思维》具体科学：修补匠与工程师",
+          "location": "第1章",
+          "text": "对比按抽象图纸制造专用工具的现代工程师与利用手头有限材料重新组合意义的“修补匠”，说明神话思维与现代科学是两种并行且各具严密性的认知模式。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
+    },
+    {
+      "id": "levi-strauss:work:raw-and-cooked",
+      "title": "生食与熟食（神话学第一卷）",
+      "aliases": [],
+      "year": "1964",
       "maturity": "guided",
-      "description": "亲属研究早期著作。此处的自然与文化问题从德里达演讲所引第一章段落进入。",
-      "catalog": "https://oyc.yale.edu/english/engl-300/lecture-10",
+      "description": "四卷本《神话学》开篇，以音乐赋格结构分析南美印第安数百则神话的符号变换网络。",
       "readingNote": null,
       "sections": []
     }
-  ]
+  ],
+  "themeRelations": []
 }

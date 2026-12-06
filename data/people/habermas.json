@@ -1,0 +1,124 @@
+{
+  "id": "habermas",
+  "name": "尤尔根·哈贝马斯",
+  "shortName": "哈贝马斯",
+  "latin": "Jürgen Habermas",
+  "aliases": [
+    "哈伯玛斯"
+  ],
+  "born": 1929,
+  "died": null,
+  "dates": "1929–",
+  "era": "twentieth",
+  "domain": "politics",
+  "maturity": "deep",
+  "summary": "法兰克福学派第二代领军人物与当代最具全球影响力的公共哲学家。为了走出阿多诺与霍克海默对工具理性的悲观绝境，哈贝马斯以主体间语言沟通重构理性，建立“交往行动理论”“商谈伦理学”与“商议民主”法治观，始终捍卫“现代性是一项未竟的工程”。",
+  "source": "https://plato.stanford.edu/entries/habermas/",
+  "featuredWorkTitles": [
+    "公共领域的结构转型",
+    "交往行动理论",
+    "在事实与规范之间"
+  ],
+  "themes": [
+    {
+      "id": "habermas:theme:public-sphere",
+      "title": "公共领域及其结构转型",
+      "guide": "追溯 18 世纪咖啡馆、沙龙与报刊如何孕育出独立于国家权力、凭公共理性辩论政治的资产阶级公共领域，并诊断大众传媒商业化与国家干预带来的公共性萎缩。",
+      "workIds": [
+        "habermas:work:public-sphere"
+      ]
+    },
+    {
+      "id": "habermas:theme:communicative-action",
+      "title": "交往理性与生活世界殖民化",
+      "guide": "把理性从独白式的工具控制转向追求相互理解的言语“交往行动”——每次认真沟通都隐含真实性、正当性与真诚性三项有效性诉求；现代病灶在于金钱与行政权力“系统”对日常“生活世界”的殖民化。",
+      "workIds": [
+        "habermas:work:communicative-action",
+        "habermas:work:knowledge-interests"
+      ]
+    },
+    {
+      "id": "habermas:theme:discourse-democracy",
+      "title": "商谈伦理、商议民主与现代性辩护",
+      "guide": "把康德的道德普遍化原则改写为商谈原则（唯有所有受影响者在无强制对话中可能同意的规范才有效），并在《在事实与规范之间》论证法治与商议民主的共源性，回应后现代主义对启蒙理性的全盘怀疑。",
+      "workIds": [
+        "habermas:work:between-facts-norms",
+        "habermas:work:philosophical-discourse"
+      ]
+    }
+  ],
+  "works": [
+    {
+      "id": "habermas:work:public-sphere",
+      "title": "公共领域的结构转型",
+      "aliases": [],
+      "year": "1962",
+      "maturity": "guided",
+      "description": "成名代表作，综合历史社会学与政治哲学，系统梳理资产阶级公共领域的兴起、规范理念与当代商业化蜕变。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "habermas:work:knowledge-interests",
+      "title": "认识与兴趣",
+      "aliases": [],
+      "year": "1968",
+      "maturity": "guided",
+      "description": "区分经验分析科学（技术控制兴趣）、历史解释科学（实践理解兴趣）与批判科学（解放兴趣）三种人类认知兴趣。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "habermas:work:communicative-action",
+      "title": "交往行动理论",
+      "aliases": [],
+      "year": "1981",
+      "maturity": "deep",
+      "description": "两卷本体系巨著，整合韦伯、米德、涂尔干、帕森斯与言语行为理论，建立交往理性与“系统/生活世界”双层社会理论。",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "habermas:work:communicative-action:sec:validity-claims",
+          "kind": "chapter",
+          "name": "交往理性与三重有效性诉求",
+          "title": "《交往行动理论》交往理性与三重有效性诉求",
+          "location": "第1卷第1、3章",
+          "text": "哈贝马斯区分追求外在成功的策略行动与追求相互理解的交往行动，论证日常语言沟通本身内含可凭理由兑现的命题真实、规范正当与表达真诚三项理性标准。",
+          "editorialPassage": true,
+          "readingNote": null
+        },
+        {
+          "id": "habermas:work:communicative-action:sec:colonization-lifeworld",
+          "kind": "chapter",
+          "name": "系统对生活世界的殖民化",
+          "title": "《交往行动理论》系统对生活世界的殖民化",
+          "location": "第2卷第6、8章",
+          "text": "指出由货币与行政权力媒介引导的功能系统本应服务于社会再生产，但当它们侵入文化传承、社会整合与个体社会化的日常沟通领域时，便引发意义丧失与合法性危机。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
+    },
+    {
+      "id": "habermas:work:philosophical-discourse",
+      "title": "现代性的哲学话语",
+      "aliases": [],
+      "year": "1985",
+      "maturity": "guided",
+      "description": "正面回应尼采、海德格尔、福柯与德里达等后现代批判者，主张以交往范式而非彻底放弃理性来克服主体哲学的困境。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "habermas:work:between-facts-norms",
+      "title": "在事实与规范之间",
+      "aliases": [],
+      "year": "1992",
+      "maturity": "guided",
+      "description": "当代法哲学与民主理论巅峰之作，把商谈原则引入宪政与法律体系，阐释私法自治与公民公法自治的共源关系及双轨商议民主模型。",
+      "readingNote": null,
+      "sections": []
+    }
+  ],
+  "themeRelations": []
+}

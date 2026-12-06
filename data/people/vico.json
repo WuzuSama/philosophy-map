@@ -1,0 +1,54 @@
+{
+  "id": "vico",
+  "name": "维柯",
+  "shortName": "维柯",
+  "latin": "Giambattista Vico",
+  "aliases": [
+    "詹巴蒂斯塔·维柯"
+  ],
+  "born": 1668,
+  "died": 1744,
+  "dates": "1668–1744",
+  "era": "modern",
+  "domain": "politics",
+  "maturity": "catalog",
+  "summary": "近代历史哲学与文化人类学的先驱奇才。当整个欧洲沉醉于笛卡尔几何理性时，维柯逆流提出“真理即创造”（verum factum）：自然由上帝创造，唯有历史、语言、神话与制度是人类亲手创造的，因而人能真正从内部理解历史科学。",
+  "source": "https://plato.stanford.edu/entries/vico/",
+  "keywords": [
+    "真理即创造",
+    "新科学",
+    "诗性智慧",
+    "历史循环"
+  ],
+  "themes": [
+    {
+      "id": "vico:theme:verum-factum",
+      "title": "“真理即创造”与反笛卡尔认识论",
+      "guide": "批判笛卡尔把清晰几何直观当作唯一真理标准而贬低历史与修辞；人只能彻底理解自己所创造之物，因而“民政世界”的历史文化比自然界更具内在可理解性。",
+      "workIds": [
+        "vico:work:new-science"
+      ]
+    },
+    {
+      "id": "vico:theme:poetic-wisdom",
+      "title": "诗性智慧与民族历史三阶段",
+      "guide": "揭示早期人类并非靠抽象哲学而是靠隐喻、神话与仪式理解世界（诗性智慧），各民族皆历经神权、英雄与平民理性三时代并面临“复归”循环。",
+      "workIds": [
+        "vico:work:new-science"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "vico:work:new-science",
+      "title": "新科学",
+      "aliases": [],
+      "year": "1725 / 1744",
+      "maturity": "guided",
+      "description": "近代历史哲学奠基巨著，将语文学、神话学、法学与哲学熔为一炉，探寻支配各民族兴衰演变的“理想永恒历史”。",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

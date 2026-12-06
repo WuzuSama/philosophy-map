@@ -3,61 +3,35 @@
   "name": "普罗提诺",
   "shortName": "普罗提诺",
   "latin": "Plotinus",
-  "aliases": [],
+  "aliases": [
+    "新柏拉图主义奠基者"
+  ],
   "born": 204,
   "died": 270,
-  "dates": "约204–270",
+  "dates": "204–270",
   "era": "ancient",
+  "domain": "metaphysics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "新柏拉图主义的伟大创立者。普罗提诺将柏拉图对话与亚里士多德理智论熔为一炉，建构出“太一 → 理智 → 灵魂 → 质料”的流溢与回归层级体系，成为奥古斯丁与伊斯兰哲学共同的形而上学母体。",
   "source": "https://plato.stanford.edu/entries/plotinus/",
-  "color": "#a8b8e8",
   "keywords": [
     "太一",
-    "理智",
-    "灵魂"
-  ],
-  "featuredWorkTitles": [
-    "九章集"
+    "流溢",
+    "理智与灵魂"
   ],
   "themes": [
     {
-      "id": "plotinus:beauty-topic",
-      "title": "美与形式",
-      "guide": "",
+      "id": "plotinus:theme:the-one",
+      "title": "太一与流溢层级",
+      "guide": "万物的终极源头是超越存在与思想的绝对单一“太一”；它如太阳辐射光芒般丰盈满溢，依次生成包含诸理念的“理智”（Nous）与赋予世界生命的“灵魂”。",
       "workIds": [
         "plotinus:work:enneads"
       ]
     },
     {
-      "id": "plotinus:principle",
-      "title": "统一与多样",
-      "guide": "",
-      "workIds": [
-        "plotinus:work:enneads"
-      ],
-      "color": "#d9a8bc"
-    },
-    {
-      "id": "plotinus:embodied-soul",
-      "title": "灵魂降入身体与内在活动",
-      "guide": "",
-      "workIds": [
-        "plotinus:work:enneads"
-      ]
-    },
-    {
-      "id": "plotinus:time-and-eternity",
-      "title": "永恒、时间与灵魂的生命",
-      "guide": "",
-      "workIds": [
-        "plotinus:work:enneads"
-      ]
-    },
-    {
-      "id": "plotinus:ascent-and-good",
-      "title": "德性、自我修整与上升",
-      "guide": "",
+      "id": "plotinus:theme:return-beauty",
+      "title": "灵魂回归、内在美与恶的缺失",
+      "guide": "美不在外在对称而在形式对质料的照亮；恶并非独立实体，而是远离太一之光的匮乏，哲学的最高归宿是灵魂向内回返与太一合一。",
       "workIds": [
         "plotinus:work:enneads"
       ]
@@ -69,9 +43,10 @@
       "id": "plotinus:work:enneads",
       "title": "九章集",
       "aliases": [],
-      "year": "",
+      "year": "约253–270",
       "maturity": "guided",
-      "description": "由波菲利编为六组九篇，用组号、篇号及节号定位。",
+      "description": "新柏拉图主义核心经典，涵盖美、灵魂下降、时间与永恒、天命与恶，以及超越言说的太一沉思。",
+      "attribution": "由弟子波菲利按主题编为六部、每部九篇",
       "source": "https://ccel.org/ccel/plotinus/enneads.toc.html",
       "readingNote": null,
       "sections": []

@@ -1,0 +1,53 @@
+{
+  "id": "comte",
+  "name": "孔德",
+  "shortName": "孔德",
+  "latin": "Auguste Comte",
+  "aliases": [
+    "奥古斯特·孔德"
+  ],
+  "born": 1798,
+  "died": 1857,
+  "dates": "1798–1857",
+  "era": "nineteenth",
+  "domain": "epistemology",
+  "maturity": "catalog",
+  "summary": "古典实证主义与“社会学”学科的创立者。孔德提出人类智识演进的“三阶段法则”（神学 → 形而上学 → 实证科学），主张放弃追问不可检验的终极本质与第一原因，转而以观察规律和科学层级重组现代工业社会秩序。",
+  "source": "https://plato.stanford.edu/entries/comte/",
+  "keywords": [
+    "实证主义",
+    "三阶段法则",
+    "社会学创立"
+  ],
+  "themes": [
+    {
+      "id": "comte:theme:three-stages",
+      "title": "三阶段法则与实证科学观",
+      "guide": "人类认识先后告别拟人神祇解释（神学）与抽象本质力量（形而上学），迈入只凭观察与推理探寻现象恒常规律的实证阶段。",
+      "workIds": [
+        "comte:work:positive-philosophy"
+      ]
+    },
+    {
+      "id": "comte:theme:hierarchy-sociology",
+      "title": "科学层级与社会物理学创立",
+      "guide": "按从简单普遍到复杂具体的秩序排列数学、天文、物理、化学、生物与最高层的“社会学”，主张以科学理性重建大革命后的社会共识。",
+      "workIds": [
+        "comte:work:positive-philosophy"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "comte:work:positive-philosophy",
+      "title": "实证哲学教程",
+      "aliases": [],
+      "year": "1830–1842",
+      "maturity": "guided",
+      "description": "六卷古典实证主义奠基巨著，系统阐发三阶段法则、科学分类体系以及社会静力学与社会动力学。",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

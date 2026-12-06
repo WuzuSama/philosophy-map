@@ -4,93 +4,104 @@
   "shortName": "巴特勒",
   "latin": "Judith Butler",
   "aliases": [
-    "朱迪思·巴特勒",
-    "茱蒂丝·巴特勒"
+    "巴特勒"
   ],
   "born": 1956,
   "died": null,
   "dates": "1956–",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
-  "source": "https://plato.stanford.edu/entries/feminist-power/",
-  "additionalSources": [
-    {
-      "label": "SEP · 女性主义论权力",
-      "url": "https://plato.stanford.edu/entries/feminist-power/"
-    }
-  ],
-  "corpus": {
-    "note": "从1988年论文和1993年著作细读行为、规范与物质化。《性别麻烦》、后期关于脆弱性和集会的著作仍需独立章段。",
-    "references": [
-      {
-        "label": "SEP · 女性主义论权力",
-        "url": "https://plato.stanford.edu/entries/feminist-power/"
-      }
-    ]
-  },
-  "color": "#d9a8c2",
+  "domain": "ethics",
+  "maturity": "deep",
+  "summary": "当代最具影响力的性别理论家与政治伦理哲学家。承接波伏娃、福柯、奥斯汀言语行为理论与德里达解构思路，巴特勒在《性别麻烦》中提出“性别操演性”理论，论证性别并非内在稳定本质，而是通过规范约束下的反复言行表演所塑造的效果，并在后期拓展至身体脆弱性、可哀悼生命与非暴力集会伦理。",
+  "source": "https://plato.stanford.edu/entries/feminism-gender/",
   "featuredWorkTitles": [
-    "表演行为与性别构成",
-    "身体之重"
+    "性别麻烦",
+    "脆弱的生命"
   ],
   "themes": [
     {
-      "id": "butler:embodiment",
-      "title": "身体处境与性别的形成",
-      "guide": "",
+      "id": "butler:theme:performativity",
+      "title": "性别操演性与异性恋矩阵",
+      "guide": "不存在先于性别表达的内在“真实性别核心”；正如波伏娃所说女人是“变成”的，性别是在强制性规范下经由身体姿态、装扮与话语的不断重复“操演”出来的效果，而重复中的错位恰恰蕴含颠覆规范的可能。",
       "workIds": [
-        "butler:work:acts"
+        "butler:work:gender-trouble",
+        "butler:work:bodies-that-matter"
       ]
     },
     {
-      "id": "butler:public-sanctions",
-      "title": "公共场合与制裁",
-      "guide": "",
+      "id": "butler:theme:subjection-materiality",
+      "title": "身体物质化与主体臣服机制",
+      "guide": "澄清性别操演绝非“每天早上随心挑件衣服穿”的自由意志选择，而是规范权力使某些身体得以被承认为“有意义的身体”并同时排斥另一些身体的历史物质化过程。",
       "workIds": [
-        "butler:work:acts"
+        "butler:work:bodies-that-matter"
       ]
     },
     {
-      "id": "butler:materialization",
-      "title": "规范与身体的物质化",
-      "guide": "",
+      "id": "butler:theme:precarious-life",
+      "title": "脆弱性、可哀悼生命与非暴力伦理",
+      "guide": "肉身的相互依赖与易受伤性是全人类共享的基本境况，但政治框架人为分配了谁的生命“值得哀悼”、谁的生命被视作无足轻重；伦理与民主集会正建立在平等承认所有生命的脆弱性之上。",
       "workIds": [
-        "butler:work:bodies"
-      ]
-    },
-    {
-      "id": "butler:citation",
-      "title": "引述、排除与行动能力",
-      "guide": "",
-      "workIds": [
-        "butler:work:bodies"
+        "butler:work:precarious-life",
+        "butler:work:frames-of-war"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "butler:work:acts",
-      "title": "表演行为与性别构成",
+      "id": "butler:work:gender-trouble",
+      "title": "性别麻烦：女性主义与身份的颠覆",
+      "aliases": [
+        "性别麻烦"
+      ],
+      "year": "1990",
+      "maturity": "deep",
+      "description": "酷儿理论与当代性别哲学的里程碑，质疑传统女性主义预设统一“女性主体”的政治基础，系统提出性别操演性理论。",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "butler:work:gender-trouble:sec:gender-performativity",
+          "kind": "chapter",
+          "name": "性别作为反复操演的效果",
+          "title": "《性别麻烦：女性主义与身份的颠覆》性别作为反复操演的效果",
+          "location": "第1章、第3章第4节",
+          "text": "巴特勒借尼采“行为背后没有行为者”与言语行为理论，论证性别认同不是行动的原因，而是不断受规训的风格化身体重复所制造出来的实体假象。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
+    },
+    {
+      "id": "butler:work:bodies-that-matter",
+      "title": "重要的身体：论“性”的话语界限",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://web.stanford.edu/~eckert/Courses/l1562018/Readings/Butler1988.pdf",
+      "year": "1993",
+      "maturity": "guided",
+      "description": "回应针对《性别麻烦》忽视肉身物质性的批评，结合德里达“可引述性”阐明规范如何通过长期重复塑造身体的物质边界。",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "butler:work:bodies",
-      "title": "身体之重",
+      "id": "butler:work:precarious-life",
+      "title": "脆弱的生命：哀悼与暴力的力量",
+      "aliases": [
+        "脆弱的生命"
+      ],
+      "year": "2004",
+      "maturity": "guided",
+      "description": "在“9·11”后反思报复政治与审查，将身体脆弱性与公共哀悼转化为跨越国界与身份边界的伦理责任基础。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "butler:work:frames-of-war",
+      "title": "战争的框架：生命何时可被哀悼？",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://transreads.org/wp-content/uploads/2019/03/2019-03-18_5c8fdd9a4a735_judith-butler-bodies-that-matter-on-the-discursive-limits-of-sex-1.pdf",
+      "year": "2009",
+      "maturity": "guided",
+      "description": "剖析视觉与政治认识论框架如何差异化地分配“脆弱性”与“可哀悼性”，提出以平等相互依赖为基石的非暴力政治伦理。",
       "readingNote": null,
       "sections": []
     }
-  ]
+  ],
+  "themeRelations": []
 }

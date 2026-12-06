@@ -1,0 +1,118 @@
+{
+  "id": "deleuze",
+  "name": "吉尔·德勒兹",
+  "shortName": "德勒兹",
+  "latin": "Gilles Deleuze",
+  "aliases": [
+    "德勒兹"
+  ],
+  "born": 1925,
+  "died": 1995,
+  "dates": "1925–1995",
+  "era": "twentieth",
+  "domain": "metaphysics",
+  "maturity": "deep",
+  "summary": "二十世纪最具创造力的形而上学革新者之一。德勒兹重构了一条贯穿司各脱、斯宾诺莎、莱布尼茨、休谟、尼采与柏格森的“内在性”地下脉络，在《差异与重复》中颠覆柏拉图以来的同一性表象思维，并与加塔利合著《资本主义与精神分裂》，以根茎、欲望机器与逃逸线展开对现代资本主义与主体哲学的激进批判。",
+  "source": "https://plato.stanford.edu/entries/deleuze/",
+  "featuredWorkTitles": [
+    "差异与重复",
+    "千高原"
+  ],
+  "themes": [
+    {
+      "id": "deleuze:theme:difference-repetition",
+      "title": "纯粹差异、存在单义性与生成",
+      "guide": "西方传统习惯把差异隶属于先在的同一性与相似性；德勒兹主张存在是单义的，而“差异本身”与非机械的创造性重复才是世界不断生成的先验动力。",
+      "workIds": [
+        "deleuze:work:difference-and-repetition",
+        "deleuze:work:nietzsche-philosophy"
+      ]
+    },
+    {
+      "id": "deleuze:theme:immanence-rhizome",
+      "title": "内在性平面、欲望机器与根茎思维",
+      "guide": "与加塔利合作拒斥以“匮乏”定义欲望的精神分析与树状等级思维，将欲望视为生产现实联结的“欲望机器”，以无中心、多向连通的“根茎”（rhizome）和解域化概念重写社会与思想地图。",
+      "workIds": [
+        "deleuze:work:anti-oedipus",
+        "deleuze:work:thousand-plateaus"
+      ]
+    },
+    {
+      "id": "deleuze:theme:concept-creation",
+      "title": "哲学作为概念创造",
+      "guide": "哲学既非静观永恒理念，也非纯粹语言反思，而是在内在性平面上针对真实问题创造新概念的实践活动。",
+      "workIds": [
+        "deleuze:work:what-is-philosophy"
+      ]
+    }
+  ],
+  "works": [
+    {
+      "id": "deleuze:work:nietzsche-philosophy",
+      "title": "尼采与哲学",
+      "aliases": [],
+      "year": "1962",
+      "maturity": "guided",
+      "description": "重塑法国尼采复兴的经典解读，以主动/反动力量的谱系、权力意志与肯定性永恒轮回正面对决黑格尔否定辩证法。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "deleuze:work:difference-and-repetition",
+      "title": "差异与重复",
+      "aliases": [],
+      "year": "1968",
+      "maturity": "deep",
+      "description": "德勒兹核心形而上学巨著，批判古典“表象的四重铁环”，提出时间的三重综合、潜在性（virtual）与现实化生成哲学。",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "deleuze:work:difference-and-repetition:sec:image-of-thought",
+          "kind": "chapter",
+          "name": "思维的教条形象与差异本身",
+          "title": "《差异与重复》思维的教条形象与差异本身",
+          "location": "第1、3章",
+          "text": "德勒兹剖析传统哲学默认“人人自然热爱真理、常识保证官能和谐”的教条预设，论证真正的思考并非识别已知事物，而是在与异质事物的“遭遇”中被迫开启的创造。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
+    },
+    {
+      "id": "deleuze:work:anti-oedipus",
+      "title": "反俄狄浦斯（资本主义与精神分裂第一卷）",
+      "aliases": [],
+      "year": "1972",
+      "maturity": "guided",
+      "description": "以“精神分裂分析”批判弗洛伊德主义把欲望囚禁在核心家庭俄狄浦斯三角中，剖析资本主义解域化与再域化的双重动力。",
+      "attribution": "与费利克斯·加塔利合著",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "deleuze:work:thousand-plateaus",
+      "title": "千高原（资本主义与精神分裂第二卷）",
+      "aliases": [
+        "千高原"
+      ],
+      "year": "1980",
+      "maturity": "guided",
+      "description": "以非线性“高原”结构编排的跨学科奇书，提出根茎、无器官身体、游牧战争机器与平滑/条纹空间等核心概念。",
+      "attribution": "与费利克斯·加塔利合著",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "deleuze:work:what-is-philosophy",
+      "title": "什么是哲学？",
+      "aliases": [],
+      "year": "1991",
+      "maturity": "guided",
+      "description": "晚年清晰界定哲学（创造概念）、科学（建构函数）与艺术（塑造感觉块）三种直面混沌的创造性思维方式。",
+      "attribution": "与费利克斯·加塔利合著",
+      "readingNote": null,
+      "sections": []
+    }
+  ],
+  "themeRelations": []
+}

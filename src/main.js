@@ -300,7 +300,7 @@ state.subscribe((next, before) => {
   if (next.panel !== before.panel) measure();
   if (next.mode !== before.mode || next.filters !== before.filters || next.region !== before.region
     || next.selected !== before.selected || next.hovered !== before.hovered || next.mainOnly !== before.mainOnly
-    || next.panel !== before.panel) invalidate();
+    || next.showDialogues !== before.showDialogues || next.panel !== before.panel) invalidate();
 });
 bindCameraInput(viewport, { zoom, home, pan(dx, dy) { tracked = null; camera.pan(dx, dy); } });
 const resizing = new ResizeObserver(() => {

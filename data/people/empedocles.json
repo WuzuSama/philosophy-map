@@ -3,71 +3,50 @@
   "name": "恩培多克勒",
   "shortName": "恩培多克勒",
   "latin": "Empedocles",
-  "aliases": [],
+  "aliases": [
+    "阿克拉加斯的恩培多克勒"
+  ],
   "born": -494,
   "died": -434,
   "dates": "约前494–约前434",
   "era": "ancient",
+  "domain": "metaphysics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "回应巴门尼德挑战的多元自然哲学家。他主张水、火、土、气“四根”本身不生不灭，宇宙中一切生成与毁灭不过是四根在“爱”（结合）与“争”（分离）两种宇宙力量支配下的聚散循环。",
   "source": "https://plato.stanford.edu/entries/empedocles/",
-  "color": "#b4c594",
-  "featuredWorkTitles": [
-    "自然诗残篇"
+  "keywords": [
+    "四根说",
+    "爱与争",
+    "宇宙循环"
   ],
   "themes": [
     {
-      "id": "empedocles:elements",
-      "title": "四根与混合",
-      "guide": "",
+      "id": "empedocles:theme:four-roots",
+      "title": "四根说与聚散生成",
+      "guide": "保留巴门尼德“无中不能生有”的原则，同时以四种永恒不变的基本元素按不同比例混合，挽救了感性世界的多样与变化。",
       "workIds": [
-        "empedocles:work:fragments"
+        "empedocles:work:on-nature"
       ]
     },
     {
-      "id": "empedocles:forces",
-      "title": "爱与争",
-      "guide": "",
+      "id": "empedocles:theme:love-strife",
+      "title": "爱与争的宇宙循环",
+      "guide": "将动力因从质料中分离出来：爱使异质结合为统一圆球，争使整体分裂为万物，宇宙在两极之间周期往复。",
       "workIds": [
-        "empedocles:work:fragments"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "empedocles:animals-origins",
-      "title": "身体组合与动物的形成",
-      "guide": "",
-      "workIds": [
-        "empedocles:work:fragments"
-      ]
-    },
-    {
-      "id": "empedocles:breathing-perception",
-      "title": "呼吸与感知的物质过程",
-      "guide": "",
-      "workIds": [
-        "empedocles:work:fragments"
-      ]
-    },
-    {
-      "id": "empedocles:purification-exile",
-      "title": "流亡、转生与净化",
-      "guide": "",
-      "workIds": [
-        "empedocles:work:fragments"
+        "empedocles:work:on-nature"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "empedocles:work:fragments",
-      "title": "自然诗残篇",
+      "id": "empedocles:work:on-nature",
+      "title": "论自然与净化篇（残篇）",
       "aliases": [],
-      "year": "",
+      "year": "约前450",
       "maturity": "guided",
-      "description": "早期诗作传存不全，现以通行残篇号定位四根和画家的比喻。",
-      "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
+      "description": "融合四元素宇宙演化、感官流射知觉论与灵魂净化伦理的宏大哲理诗残篇。",
+      "attribution": "两部诗体著作的残篇（DK 31），近年斯特拉斯堡纸草进一步补充了原文",
       "readingNote": null,
       "sections": []
     }

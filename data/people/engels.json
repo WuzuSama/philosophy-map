@@ -1,7 +1,7 @@
 {
   "id": "engels",
   "name": "弗里德里希·恩格斯",
-  "shortName": "恩格斯",
+  "shortName": "弗里德里希·恩格斯",
   "latin": "Friedrich Engels",
   "aliases": [
     "恩格斯"
@@ -10,117 +10,64 @@
   "died": 1895,
   "dates": "1820–1895",
   "era": "nineteenth",
+  "domain": "politics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "马克思主义的共同创立者、马克思终生战友与《资本论》后两卷的整理出版者。恩格斯不仅凭曼彻斯特一线实证调查率先揭示工业资本主义的工人处境，更在晚年系统阐发唯物史观、国家与家庭起源以及辩证法在自然科学中的延伸。",
   "source": "https://plato.stanford.edu/entries/marx/",
-  "additionalSources": [
-    {
-      "label": "SEP · 马克思（合著、思想发展与作品）",
-      "url": "https://plato.stanford.edu/entries/marx/"
-    }
-  ],
-  "corpus": {
-    "note": "本批选取合著序言、国家形成、社会化生产与晚年通信。自然辩证法及其与马克思著作的关系尚待专门处理。",
-    "references": [
-      {
-        "label": "马克思、恩格斯 · 共同修订的序言",
-        "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm"
-      }
-    ]
-  },
-  "color": "#d4a08b",
-  "featuredWorkTitles": [
-    "社会主义从空想到科学的发展",
-    "家庭、私有制和国家的起源",
-    "致约瑟夫·布洛赫",
-    "共产党宣言"
+  "keywords": [
+    "工人阶级状况",
+    "自然辩证法",
+    "家庭私有制与国家"
   ],
   "themes": [
     {
-      "id": "engels:social-production",
-      "title": "社会化生产与占有",
-      "guide": "",
+      "id": "engels:theme:working-class-state",
+      "title": "工业阶级调查与国家家庭起源",
+      "guide": "以实地社会调查揭示近代工厂制度对工人身心的系统摧残；并结合人类学材料论证一夫一妻制、私有财产与国家机器的历史起源。",
       "workIds": [
-        "engels:work:utopian"
+        "engels:work:working-class",
+        "engels:work:origin-family"
       ]
     },
     {
-      "id": "engels:state-formation",
-      "title": "公共权力与国家形成",
-      "guide": "",
+      "id": "engels:theme:dialectics-system",
+      "title": "唯物辩证法体系化与科学唯物论",
+      "guide": "在《反杜林论》与《费尔巴哈论》中将马克思主义系统表述为包含自然、历史与思维一般规律的辩证唯物论世界观。",
       "workIds": [
-        "engels:work:origin"
-      ]
-    },
-    {
-      "id": "engels:historical-causation",
-      "title": "历史解释与经济条件",
-      "guide": "",
-      "workIds": [
-        "engels:work:bloch"
-      ]
-    },
-    {
-      "id": "engels:social-appropriation",
-      "title": "生产资料国有化与社会占有",
-      "guide": "",
-      "workIds": [
-        "engels:work:utopian"
-      ]
-    },
-    {
-      "id": "engels:joint-authorship",
-      "title": "合著与历史经验",
-      "guide": "",
-      "workIds": [
-        "engels:work:manifesto"
+        "engels:work:anti-duhring"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "engels:work:utopian",
-      "title": "社会主义从空想到科学的发展",
+      "id": "engels:work:working-class",
+      "title": "英国工人阶级状况",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.marxists.org/archive/marx/works/1880/soc-utop/ch03.htm",
+      "year": "1845",
+      "maturity": "guided",
+      "description": "24 岁写就的城市社会学与阶级调查经典，以震撼人心的曼彻斯特见闻奠定早期社会主义批判的实证根基。",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "engels:work:origin",
+      "id": "engels:work:anti-duhring",
+      "title": "反杜林论",
+      "aliases": [],
+      "year": "1878",
+      "maturity": "guided",
+      "description": "马克思主义哲学、政治经济学与科学社会主义最具体系性的经典阐述（其中三章另编为《社会主义从空想到科学的发展》）。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "engels:work:origin-family",
       "title": "家庭、私有制和国家的起源",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.marxists.org/archive/marx/works/1884/origin-family/ch09.htm",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "engels:work:bloch",
-      "title": "致约瑟夫·布洛赫",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.marxists.org/archive/marx/works/1890/letters/90_09_21b.htm",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "engels:work:manifesto",
-      "title": "共产党宣言",
-      "aliases": [],
-      "year": "",
+      "year": "1884",
       "maturity": "guided",
-      "description": "作品共用同一份原文。这里从两人共同签署的1872年德文版序言进入，马克思的个人入口还可读第一章。",
-      "attribution": "马克思与恩格斯合著",
-      "source": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm",
+      "description": "借助摩尔根人类学研究，剖析母权制瓦解、性别压迫、私有财产与阶级国家的共同历史形成。",
+      "source": "https://www.marxists.org/archive/marx/works/1884/origin-family/ch09.htm",
       "readingNote": null,
       "sections": []
     }

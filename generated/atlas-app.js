@@ -404,6 +404,7 @@
     const traditionById = new Map(data.traditions.map(tradition => [tradition.id, tradition]));
     const domainByTradition = new Map(data.layouts.structure.domains.flatMap(domain =>
       domain.traditionIds.map(id => [id, domain.id])));
+    const validDomains = new Set(data.layouts.structure.domains.map(domain => domain.id));
     const memberships = new Map(data.people.map(person => [person.id, []]));
 
     for (const tradition of data.traditions) {
@@ -437,9 +438,12 @@
       const traditions = memberships.get(person.id);
       const primaryId = traditions.find(member => member.primary).traditionId;
 
+      const domainId = (person.domain && validDomains.has(person.domain))
+        ? person.domain
+        : domainByTradition.get(primaryId);
       systems.set(person.id, {
         root, themes, works, sectionsByWork, traditions, primaryId,
-        domainId: domainByTradition.get(primaryId),
+        domainId,
       });
 
       for (const theme of themes) {
@@ -565,8 +569,8 @@
 
   __modules["src/engine/layout-structure.js"] = (() => {
   const { completeLayout, createSystems, separateCircles } = __modules["src/engine/layout.js"];
-  const FIELD_WIDTH = 1160;
-  const FIELD_HEIGHT = 660;
+  const FIELD_WIDTH = 1220;
+  const FIELD_HEIGHT = 700;
   const GOLDEN_ANGLE = Math.PI * (3 - Math.sqrt(5));
 
   function placeTraditionMembers(members, center, spread) {
@@ -578,25 +582,37 @@
   }
 
   function layoutStructure(graph, systems = createSystems(graph)) {
-    const { domains, landmarkAnchors } = graph.data.layouts.structure;
+    const { domains, landmarkAnchors = {} } = graph.data.layouts.structure;
     const landmarks = new Set(graph.data.layouts.history.landmarkIds);
-    const membersByTradition = new Map(Array.from(graph.traditionById.keys(), id => [id, []]));
-    for (const system of graph.systems.values()) membersByTradition.get(system.primaryId).push(system);
+
+    // Group people directly by their resolved domainId, then cluster by primary tradition inside each domain.
+    const membersByDomain = new Map(domains.map(domain => [domain.id, []]));
+    for (const system of graph.systems.values()) {
+      const bucket = membersByDomain.get(system.domainId);
+      if (bucket) bucket.push(system);
+    }
+
     const domainAnchors = new Map();
     const domainRadii = new Map();
     const regions = [];
-    const traditionAnchors = new Map();
+    const subClusters = new Map();
+
     const centralDomain = domains.reduce((largest, domain) => {
-      const count = domain.traditionIds.reduce((sum, id) => sum + membersByTradition.get(id).length, 0);
+      const count = membersByDomain.get(domain.id).length;
       return count > largest.count ? { domain, count } : largest;
     }, { domain: domains[0], count: 0 });
 
     for (const domain of domains) {
-      const traditions = domain.traditionIds.map(id => ({ id, members: membersByTradition.get(id) }))
-        .filter(tradition => tradition.members.length);
-      const people = traditions.flatMap(tradition => tradition.members);
+      const people = membersByDomain.get(domain.id);
+      const byTradition = new Map();
+      for (const system of people) {
+        const list = byTradition.get(system.primaryId) || [];
+        list.push(system);
+        byTradition.set(system.primaryId, list);
+      }
+      const traditions = Array.from(byTradition.entries(), ([id, members]) => ({ id, members }));
       domainAnchors.set(domain.id, { x: FIELD_WIDTH * domain.center.x, y: FIELD_HEIGHT * domain.center.y });
-      const radius = 24 * Math.sqrt(Math.max(1, people.length));
+      const radius = 26 * Math.sqrt(Math.max(1, people.length));
       domainRadii.set(domain.id, radius);
 
       const centers = new Map();
@@ -604,14 +620,16 @@
       const inward = Math.atan2(centralDomain.domain.center.y - domain.center.y,
         centralDomain.domain.center.x - domain.center.x);
       traditions.sort((a, b) => Number(b.members.some(system => landmarks.has(system.root.id)))
-        - Number(a.members.some(system => landmarks.has(system.root.id))));
+        - Number(a.members.some(system => landmarks.has(system.root.id)))
+        || b.members.length - a.members.length);
       traditions.forEach(({ id, members }, index) => {
         const angle = inward + index * GOLDEN_ANGLE;
-        const distance = radius * .67 * Math.sqrt(index / traditions.length);
+        const distance = traditions.length <= 1 ? 0 : radius * 0.64 * Math.sqrt((index + 0.35) / traditions.length);
         centers.set(id, { x: Math.cos(angle) * distance, y: Math.sin(angle) * distance });
-        radii.set(id, 11 * Math.sqrt(members.length));
+        radii.set(id, 13 * Math.sqrt(members.length));
       });
-      traditionAnchors.set(domain.id, separateCircles(centers, radii));
+      const separated = separateCircles(centers, radii);
+      subClusters.set(domain.id, { separated, byTradition });
 
       regions.push({
         id: domain.id, kind: "domain", label: domain.title,
@@ -619,29 +637,31 @@
       });
     }
 
-    const centers = separateCircles(domainAnchors, domainRadii, 1.12);
+    const centers = separateCircles(domainAnchors, domainRadii, 1.15);
     const anchors = new Map();
     const radii = new Map();
     for (const domain of domains) {
       const center = centers.get(domain.id);
-      for (const [id, offset] of traditionAnchors.get(domain.id)) {
-        const members = membersByTradition.get(id);
+      const { separated, byTradition } = subClusters.get(domain.id);
+      for (const [id, offset] of separated) {
+        const members = byTradition.get(id);
         members.sort((a, b) => Number(landmarks.has(b.root.id)) - Number(landmarks.has(a.root.id))
           || a.root.record.born - b.root.record.born);
-        const points = placeTraditionMembers(members, { x: center.x + offset.x, y: center.y + offset.y }, 13);
+        const points = placeTraditionMembers(members, { x: center.x + offset.x, y: center.y + offset.y }, 15);
         for (const [personId, point] of points) {
           anchors.set(personId, point);
-          radii.set(personId, 7);
+          radii.set(personId, landmarks.has(personId) ? 14 : 11);
         }
       }
     }
 
-    const landmarkIds = new Set(Object.keys(landmarkAnchors));
-    for (const [id, { x, y }] of Object.entries(landmarkAnchors)) {
+    const anchorIds = new Set(Object.keys(landmarkAnchors).filter(id => anchors.has(id)));
+    for (const id of anchorIds) {
+      const { x, y } = landmarkAnchors[id];
       anchors.set(id, { x: x * FIELD_WIDTH, y: y * FIELD_HEIGHT });
     }
-    const overviewPositions = separateCircles(anchors, radii, 1, landmarkIds);
-    return completeLayout(overviewPositions, systems, regions, { landmarkIds });
+    const overviewPositions = separateCircles(anchors, radii, 1.06, anchorIds);
+    return completeLayout(overviewPositions, systems, regions, { landmarkIds: landmarks });
   }
 
   return { layoutStructure };
@@ -698,7 +718,7 @@
 
   function makeSnapshot({ graph, layout, state, camera, positionRoot, landmarks }) {
     const { pose, size, area } = camera;
-    const { mode, selected, region: activeRegion, mainOnly } = state.value;
+    const { mode, selected, region: activeRegion, mainOnly, showDialogues } = state.value;
     const level = semanticLevel(pose.zoom);
     const sysAlpha = systemReveal(pose.zoom);
     const secAlpha = sectionReveal(pose.zoom);
@@ -750,7 +770,9 @@
     const remotes = new Map();
     for (const edge of graph.edges.values()) {
       const highlighted = edgeIds.has(edge.id);
-      if (edge.kind === "history" && mainOnly && !edge.main && !highlighted) continue;
+      const isDialogue = edge.kind === "history" && edge.type === "对读";
+      if (isDialogue && !showDialogues && !highlighted) continue;
+      if (edge.kind === "history" && !isDialogue && mainOnly && !edge.main && !highlighted) continue;
 
       let reveal = 1;
       if (edge.kind === "theme-work" || edge.kind === "theme-relation") reveal = sysAlpha;
@@ -869,7 +891,7 @@
       mode: "history", filters: { era: "", domain: "", tradition: "" }, region: "",
       selected: null, hovered: null, panel: [], query: "", category: "person", indexPerson: "",
       indexQuery: "", traditionQuery: "",
-      mainOnly: true,
+      mainOnly: true, showDialogues: false,
     };
 
     function change(next) {
@@ -965,6 +987,7 @@
     承接: { color: "#84bbd1" },
     回应: { color: "#d8846a", dash: "4 5" },
     交往: { color: "#9ac6a8", dash: "1.5 5" },
+    对读: { color: "#c5a9e6", dash: "2 6" },
     "theme-work": { color: "#d6b57c" },
     "theme-relation": { color: "#b6aed8", dash: "4 5" },
     "work-section": { color: "#e8d2a2", dash: "1.5 4" },
@@ -1598,7 +1621,8 @@
       if (edge.kind === "work-section") return;
 
       const angle = Math.atan2(b.y - c.y, b.x - c.x);
-      const showArrow = edge.kind === "history" && item.end === 1 && (item.highlighted || Math.hypot(b.x - a.x, b.y - a.y) > 36);
+      const directed = edge.kind === "history" && edge.type !== "对读" && edge.type !== "交往";
+      const showArrow = directed && item.end === 1 && (item.highlighted || Math.hypot(b.x - a.x, b.y - a.y) > 36);
       const tip = { x: b.x - 10 * Math.cos(angle), y: b.y - 10 * Math.sin(angle) };
       const wing = offset => `${(tip.x - 5.5 * Math.cos(angle + offset)).toFixed(1)} ${(tip.y - 5.5 * Math.sin(angle + offset)).toFixed(1)}`;
       group.children[1].setAttribute("d", showArrow ? `M ${wing(0.52)} L ${tip.x.toFixed(1)} ${tip.y.toFixed(1)} L ${wing(-0.52)}` : "");
@@ -1885,6 +1909,7 @@
       const b = graph.nodes.get(edge.toPerson).label;
       if (edge.type === "师承") return b + "师从" + a;
       if (edge.type === "交往") return a + "与" + b + "的交往";
+      if (edge.type === "对读") return a + " ↔ " + b + " · 问题对读";
       return b + edge.type + a;
     }
 
@@ -2091,7 +2116,7 @@
         const edge = graph.edges.get(entry.id);
         title.textContent = edgeTitle(edge);
         if (edge.kind === "history") {
-          kicker.textContent = `跨人物历史关系 · ${edge.type}`;
+          kicker.textContent = edge.type === "对读" ? "跨时代问题对读（非历史影响）" : `跨人物历史关系 · ${edge.type}`;
         } else {
           const owner = graph.nodes.get(graph.nodes.get(edge.from)?.personId)?.label;
           const kindLabel = edge.kind === "theme-work" ? "问题与著作关联" : "核心问题关联";
@@ -2132,6 +2157,10 @@
     get("zoom-in").addEventListener("click", () => actions.zoom(1.42));
     get("zoom-out").addEventListener("click", () => actions.zoom(1 / 1.42));
     get("line-switch").addEventListener("click", () => state.change({ mainOnly: !state.value.mainOnly }));
+    const dialogueSwitch = get("dialogue-switch");
+    if (dialogueSwitch) {
+      dialogueSwitch.addEventListener("click", () => state.change({ showDialogues: !state.value.showDialogues }));
+    }
     get("close-panel").addEventListener("click", actions.closePanel);
     get("panel-back").addEventListener("click", actions.backPanel);
 
@@ -2163,7 +2192,7 @@
     function update(next, before) {
       if (next.panel !== before?.panel) renderPanel(next.panel.at(-1), before?.panel.at(-1));
       if (next.mode === before?.mode && next.filters === before.filters && next.region === before.region
-        && next.mainOnly === before.mainOnly) return;
+        && next.mainOnly === before.mainOnly && next.showDialogues === before.showDialogues) return;
       atlas.dataset.mode = next.mode;
       get("mode-history").setAttribute("aria-pressed", String(next.mode === "history"));
       get("mode-structure").setAttribute("aria-pressed", String(next.mode === "structure"));
@@ -2184,6 +2213,9 @@
       get("map-empty").hidden = Boolean(count);
       get("line-switch").textContent = next.mainOnly ? "主线" : "全部关系";
       get("line-switch").setAttribute("aria-pressed", String(!next.mainOnly));
+      if (dialogueSwitch) {
+        dialogueSwitch.setAttribute("aria-pressed", String(Boolean(next.showDialogues)));
+      }
     }
 
     function updateCamera({ level, zoom }) {
@@ -2194,7 +2226,7 @@
       get("level-indicator").textContent = levelTitles[level];
       const scaleBadge = get("scale-badge");
       if (scaleBadge) scaleBadge.textContent = levelTitles[level];
-      const keys = [["师承", "师承"], ["承接", "承接"], ["回应", "回应"], ["交往", "交往"]];
+      const keys = [["师承", "师承"], ["承接", "承接"], ["回应", "回应"], ["交往", "交往"], ["对读", "问题对读"]];
       if (level >= 1) keys.push(["theme-work", "问题与著作"], ["theme-relation", "相关问题"]);
       if (level === 2) keys.push(["work-section", "原著章段"]);
       legend.replaceChildren(...keys.map(([key, label]) => {
@@ -2514,7 +2546,7 @@
     if (next.panel !== before.panel) measure();
     if (next.mode !== before.mode || next.filters !== before.filters || next.region !== before.region
       || next.selected !== before.selected || next.hovered !== before.hovered || next.mainOnly !== before.mainOnly
-      || next.panel !== before.panel) invalidate();
+      || next.showDialogues !== before.showDialogues || next.panel !== before.panel) invalidate();
   });
   bindCameraInput(viewport, { zoom, home, pan(dx, dy) { tracked = null; camera.pan(dx, dy); } });
   const resizing = new ResizeObserver(() => {

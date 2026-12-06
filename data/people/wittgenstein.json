@@ -1,109 +1,138 @@
 {
   "id": "wittgenstein",
-  "name": "维特根斯坦",
+  "name": "路德维希·维特根斯坦",
   "shortName": "维特根斯坦",
   "latin": "Ludwig Wittgenstein",
-  "aliases": [],
+  "aliases": [
+    "维根斯坦"
+  ],
   "born": 1889,
   "died": 1951,
   "dates": "1889–1951",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "language",
+  "maturity": "deep",
+  "summary": "二十世纪语言哲学的双峰人物。早期《逻辑哲学论》以图像论为语言与世界划定清晰界限，启发了逻辑实证主义；后期《哲学研究》彻底反叛自身旧作，以“语言游戏”“生活形式”和“反私人语言论证”重塑了当代心灵与意义哲学。",
   "source": "https://plato.stanford.edu/entries/wittgenstein/",
-  "color": "#d9a8bc",
-  "keywords": [
-    "意义",
-    "语言游戏"
-  ],
   "featuredWorkTitles": [
     "逻辑哲学论",
     "哲学研究"
   ],
   "themes": [
     {
-      "id": "wittgenstein:picture-topic",
-      "title": "命题与可能事态",
-      "guide": "",
-      "workIds": [
-        "wittgenstein:work:tractatus"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "wittgenstein:rules",
-      "title": "语言游戏和规则",
-      "guide": "",
-      "workIds": [
-        "wittgenstein:work:investigations"
-      ],
-      "color": "#90c6bd"
-    },
-    {
-      "id": "wittgenstein:value-and-limits",
-      "title": "价值、伦理与语言的限度",
-      "guide": "",
+      "id": "wittgenstein:theme:picture-theory",
+      "title": "图像论与可说/不可说界限",
+      "guide": "早期认为命题是事实的逻辑图像，与世界共享逻辑形式；凡属伦理、美学与世界整体意义皆在事实之外，只能“显示”而不能“言说”。",
       "workIds": [
         "wittgenstein:work:tractatus"
       ]
     },
     {
-      "id": "wittgenstein:concept-and-resemblance",
-      "title": "普通概念与家族相似",
-      "guide": "",
+      "id": "wittgenstein:theme:language-games",
+      "title": "语言游戏、家族相似与意义即用法",
+      "guide": "后期放弃寻找一切语言的共同本质，指出“意义就是词在语言中的用法”；概念之间如家族成员般交错相似，语言植根于共同的“生活形式”。",
       "workIds": [
         "wittgenstein:work:investigations"
       ]
     },
     {
-      "id": "wittgenstein:private-language",
-      "title": "感觉、私人语言与正确标准",
-      "guide": "",
+      "id": "wittgenstein:theme:rule-private",
+      "title": "遵守规则、私人语言与确然性",
+      "guide": "反驳“只有说话者自己懂的私人感觉语言”之可能，揭示遵守规则本质上是公共实践；晚年《论确然性》探讨支撑一切怀疑与求证的“河床”信念。",
       "workIds": [
-        "wittgenstein:work:investigations"
-      ]
-    },
-    {
-      "id": "wittgenstein:hinge-certainty",
-      "title": "怀疑、知识与相对稳定的背景",
-      "guide": "",
-      "workIds": [
+        "wittgenstein:work:investigations",
         "wittgenstein:work:on-certainty"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "wittgenstein:theme:picture-theory",
+      "to": "wittgenstein:theme:language-games",
+      "label": "由逻辑本质转向日常实践",
+      "note": "后期维特根斯坦明确把《逻辑哲学论》的结晶般的逻辑纯粹性当作核心批判对象，回到粗糙的日常语言地面。"
+    },
+    {
+      "from": "wittgenstein:theme:language-games",
+      "to": "wittgenstein:theme:rule-private",
+      "label": "用法观的公共实践检验",
+      "note": "若意义即用法，规则如何约束下一步应用？私人语言论证排除了纯内在标准，确立了公共共同体的根本地位。"
+    }
+  ],
   "works": [
     {
       "id": "wittgenstein:work:tractatus",
       "title": "逻辑哲学论",
       "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "命题以十进编号展开。第 2 与第 4 组说明图像、事实和真假的关系。",
+      "year": "1921",
+      "maturity": "deep",
+      "description": "维特根斯坦生前唯一出版的哲学著作，以七条层层嵌套的格言式命题，界定语言表达思想的逻辑边界。",
       "source": "https://people.umass.edu/klement/tlp/tlp.html",
       "readingNote": null,
-      "sections": []
+      "sections": [
+        {
+          "id": "wittgenstein:work:tractatus:sec:world-facts",
+          "kind": "chapter",
+          "name": "世界是事实的总和与图像论",
+          "title": "《逻辑哲学论》世界是事实的总和与图像论",
+          "location": "§§1–2.225, 3–4.06",
+          "text": "开篇断言“世界是一切发生的事情”，进而说明思想与基本命题通过与事态共享同一逻辑形式而成为实在的图像，复合命题则是基本命题的真值函项。",
+          "editorialPassage": true,
+          "readingNote": null
+        },
+        {
+          "id": "wittgenstein:work:tractatus:sec:say-show",
+          "kind": "chapter",
+          "name": "可说与不可说、梯子隐喻",
+          "title": "《逻辑哲学论》可说与不可说、梯子隐喻",
+          "location": "§§6.4–7",
+          "text": "伦理价值与生命意义不在世界事实之内；全书以著名的“过河拆梯”作结——理解这些命题的人终将看清它们是无意义的，而“对于不可说的东西，必须保持沉默”。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
     },
     {
       "id": "wittgenstein:work:investigations",
       "title": "哲学研究",
       "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "第一部分用短节和对话展开，§2 的工地和 §§185–202 的规则讨论应分别阅读。",
+      "year": "1953",
+      "maturity": "deep",
+      "description": "二十世纪最具颠覆性的哲学著作之一，以对话与思想实验的方式将哲学重构为消除语言误用所生迷惑的“治疗”活动。",
+      "attribution": "身后由安斯康姆与里斯整理出版",
       "source": "https://danielwharris.com/teaching/364/readings/WittgensteinInvestigations.pdf",
       "readingNote": null,
-      "sections": []
+      "sections": [
+        {
+          "id": "wittgenstein:work:investigations:sec:builders-family",
+          "kind": "chapter",
+          "name": "奥古斯丁语言图像、语言游戏与家族相似",
+          "title": "《哲学研究》奥古斯丁语言图像、语言游戏与家族相似",
+          "location": "第1部 §§1–23, 43, 65–71",
+          "text": "以《忏悔录》的学语片段为靶子，指出语词并非都像标签一样命名对象；通过建筑工人的简单指令与“游戏”概念的无共同本质，提出“家族相似”与“意义即用法”。",
+          "editorialPassage": true,
+          "readingNote": null
+        },
+        {
+          "id": "wittgenstein:work:investigations:sec:private-language",
+          "kind": "chapter",
+          "name": "遵守规则悖论与反私人语言论证",
+          "title": "《哲学研究》遵守规则悖论与反私人语言论证",
+          "location": "第1部 §§185–202, 243–293",
+          "text": "论证任何有限范例都无法以纯心理诠释决定规则应用；并以“甲虫盒子”与私人感觉日记实验表明，脱离公共核验标准，所谓“正确使用感觉词”将失去意义。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
     },
     {
       "id": "wittgenstein:work:on-certainty",
-      "title": "论确定性",
+      "title": "论确然性",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://www.wittgensteinnachlass.com/en/w-oc/",
+      "year": "1950–1951/1969",
+      "maturity": "guided",
+      "description": "回应摩尔对外部世界存在的常识证明，指出基础常识命题既非经验证实也非武断假设，而是使一切怀疑得以展开的“铰链”与河床。",
+      "attribution": "临终笔记整理出版",
       "readingNote": null,
       "sections": []
     }

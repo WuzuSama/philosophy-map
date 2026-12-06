@@ -3,99 +3,102 @@
   "name": "康德",
   "shortName": "康德",
   "latin": "Immanuel Kant",
-  "aliases": [],
+  "aliases": [
+    "伊曼努尔·康德"
+  ],
   "born": 1724,
   "died": 1804,
   "dates": "1724–1804",
   "era": "modern",
-  "maturity": "guided",
-  "summary": "",
+  "domain": "epistemology",
+  "maturity": "deep",
+  "summary": "近代西方哲学的总枢纽与“哥白尼式革命”发动者。康德在理性主义独断与休谟经验怀疑的夹缝中，论证不是知识符合对象，而是经验对象必须符合人类感性与知性的先天形式；由此为科学知识确立普遍必然性，为思辨理性划定界限，并在实践领域高扬绝对自主的道德律与人类尊严。",
   "source": "https://plato.stanford.edu/entries/kant/",
-  "color": "#c6a9e4",
   "keywords": [
     "先验观念论",
-    "义务",
-    "认识的条件"
-  ],
-  "featuredWorkTitles": [
-    "纯粹理性批判",
-    "实践理性批判",
-    "未来形而上学导论",
-    "道德形而上学奠基"
+    "先天综合判断",
+    "定言命令",
+    "理性自律",
+    "物自身"
   ],
   "themes": [
     {
-      "id": "kant:sensibility",
-      "title": "先天判断、空间与时间",
-      "guide": "",
+      "id": "kant:theme:transcendental-aesthetic",
+      "title": "先天综合判断与先验感性论",
+      "guide": "以“先天综合判断何以可能”为核心总问，论证空间与时间不是物自身的客观属性或经验抽象，而是人类感性直观的先天纯形式，由此奠定数学的普遍必然性。",
       "workIds": [
         "kant:work:pure-critique",
         "kant:work:prolegomena"
-      ],
-      "color": "#a3b8e2"
+      ]
     },
     {
-      "id": "kant:understanding",
-      "title": "范畴、对象与因果判断",
-      "guide": "",
+      "id": "kant:theme:categories-causality",
+      "title": "知性范畴、先验演绎与因果律",
+      "guide": "正面回应休谟因果怀疑：唯有依靠先验统觉（“我思”）与十二范畴对经验杂多的综合，客观自然与时间次序才成为可能，因果律正是经验本身得以成立的先天规则。",
       "workIds": [
         "kant:work:pure-critique",
         "kant:work:prolegomena"
-      ],
-      "color": "#91bfd0"
+      ]
     },
     {
-      "id": "kant:bounds",
-      "title": "经验界限、自由难题与神学论证",
-      "guide": "",
+      "id": "kant:theme:limits-antinomy",
+      "title": "现象与物自身及纯粹理性界限",
+      "guide": "划分可知的现象界与不可知的物自身；当理性越出经验界限追问灵魂、宇宙整体与上帝时，必然陷入二律背反与先验幻相——限制知识正是为了给道德自由留出地盘。",
       "workIds": [
         "kant:work:pure-critique"
-      ],
-      "color": "#b8a9dc"
+      ]
     },
     {
-      "id": "kant:ethics",
-      "title": "义务、人格与自律",
-      "guide": "",
+      "id": "kant:theme:categorical-imperative",
+      "title": "定言命令、道德自律与人性目的",
+      "guide": "道德价值不系于功利后果或感性偏好，而系于出于义务的善良意志；理性存在者通过定言命令自我立法，并永远把人性当作目的本身而非单纯手段。",
       "workIds": [
         "kant:work:groundwork",
         "kant:work:practical-critique"
-      ],
-      "color": "#d4b29d"
+      ]
     },
     {
-      "id": "kant:judgments",
-      "title": "审美、合目的性与生命组织",
-      "guide": "",
+      "id": "kant:theme:judgment-politics",
+      "title": "审美无利害、自然合目的性与永久和平",
+      "guide": "以反思判断力在自然必然与道德自由之间架起桥梁（美即无利害的普遍愉悦），并在历史政治中勾勒共和宪制与国际联盟通向永久和平的法权图景。",
       "workIds": [
-        "kant:work:judgment"
-      ],
-      "color": "#cdaac5"
-    },
-    {
-      "id": "kant:right",
-      "title": "公共权利、制度与和平",
-      "guide": "",
-      "workIds": [
+        "kant:work:judgment",
         "kant:work:peace"
-      ],
-      "color": "#a6c5a0"
+      ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "kant:theme:transcendental-aesthetic",
+      "to": "kant:theme:categories-causality",
+      "label": "认识综合",
+      "note": "感性直观提供时空中的杂多材料，知性范畴将其综合为客观经验对象。"
+    },
+    {
+      "from": "kant:theme:categories-causality",
+      "to": "kant:theme:limits-antinomy",
+      "label": "界限划定",
+      "note": "范畴仅限于经验之内合法使用，一旦超验使用即触发理性二律背反。"
+    },
+    {
+      "from": "kant:theme:limits-antinomy",
+      "to": "kant:theme:categorical-imperative",
+      "label": "自由通道",
+      "note": "自然界因果必然性仅统治现象界，从而为实践理性中的道德自由保留合法空间。"
+    }
+  ],
   "works": [
     {
       "id": "kant:work:pure-critique",
       "title": "纯粹理性批判",
       "aliases": [
         "Critique of Pure Reason",
-        "Kritik der reinen Vernunft",
-        "第一批判",
-        "理性批判"
+        "第一批判"
       ],
-      "year": "",
+      "year": "1781 / 1787",
       "maturity": "deep",
-      "description": "先考察感性、知性和判断在经验中做的工作，再分析理性将这些原则用于超出经验范围时会发生什么。导读使用 A／B 版页码，正文入口按篇章提供。",
+      "description": "近代认识论与形而上学的分水岭巨著，由先验感性论、先验分析论与先验辩证论构成，系统审判纯粹理性的合法权限。",
+      "edition": "A 版（1781）/ B 版（1787）标准页码",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1.pdf",
       "additionalSources": [
         {
@@ -103,359 +106,155 @@
           "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part2.pdf"
         }
       ],
-      "readingNote": {
-        "title": "怎样从经验的可能性读到理性的限度",
-        "summary": "先天感性形式负责材料能以何种方式给到我们，知性的类别及评断负责怎样可看成共同对象。辩证论再检查与经验规则同样的推论是否能越出其适用处。",
-        "location": "B1–19，到 A19/B33；B131–169；A189/B232；A235/B294；再读二律背反",
-        "closeReading": "试分别说一项知觉如何发生、某个未知对象为什么可被共同确定，以及这个说明可否独自为世界整体决定一项属性。预先区分三问能帮助追踪全书安排。",
-        "sources": []
-      },
+      "readingNote": null,
       "sections": [
         {
-          "id": "kant:work:pure-critique:volume:1",
+          "id": "kant:work:pure-critique:sec:preface-intro",
           "kind": "chapter",
-          "name": "第一、二版序言与导论",
-          "title": "《纯粹理性批判》第一、二版序言与导论",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_1.pdf",
+          "name": "第二版序言与导论",
+          "title": "《纯粹理性批判》第二版序言与导论",
+          "location": "Bvii–xliv / B1–30",
+          "text": "提出著名的“哥白尼式转向”假说，严格区分分析判断与综合判断，并将全书任务归结为追问“先天综合判断何以可能”。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "提出先天综合判断的可能性",
-            "summary": "序言和导论以知识如何开始于经验、又可能具有经验无法独自给出的条件为主要问题。区分分析判断和综合判断后，追问数学或原则的普遍性如何成立。",
-            "location": "B1–19",
-            "closeReading": "挑一项只要分析词义就能得到的判断，再挑一项还须找出新关系的判断。随后问后者如何可以具有需要检验的必然性。",
-            "sources": []
-          }
+          "readingNote": null
         },
         {
-          "id": "kant:work:pure-critique:volume:2",
+          "id": "kant:work:pure-critique:sec:aesthetic",
           "kind": "volume",
           "name": "先验感性论",
           "title": "《纯粹理性批判》先验感性论",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_2.pdf",
+          "location": "A19–49 / B33–73",
+          "text": "通过形而上学与先验阐明论证空间与时间是感性直观的先天形式，由此区分经验实在性与先验观念性。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "在经验之前，位置和先后能以什么方式获得",
-            "summary": "康德将空间和时间解释为直观形式，考察外界及内在状态为何总以一定关系向认识者呈现。",
-            "location": "A19–36／B33–53",
-            "closeReading": "先比较一个物体所任一位置和可以给多个物体安排位置的共同条件，接着读康德为何把对象在经验中的实际位置与空间本身的地位分说。",
-            "sources": []
-          }
+          "readingNote": null
         },
         {
-          "id": "kant:work:pure-critique:volume:3",
-          "kind": "chapter",
-          "name": "先验逻辑与形而上学演绎",
-          "title": "《纯粹理性批判》先验逻辑与形而上学演绎",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_3.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "怎样确定知性用来组织经验的基本概念",
-            "summary": "康德从判断的统一方式来寻找一般范畴。列表的获得与证明它们适用于经验对象，需要分别处理。",
-            "location": "A50–83／B74–116",
-            "closeReading": "对「所有甲是乙」或「如果甲实际发生，乙随之」作比较。分类工作先给出可组织材料的逻辑作用，寻找其关于经验对象的根据要进入下一篇。",
-            "sources": []
-          }
-        },
-        {
-          "id": "kant:work:pure-critique:volume:4",
+          "id": "kant:work:pure-critique:sec:deduction",
           "kind": "chapter",
           "name": "范畴的先验演绎",
           "title": "《纯粹理性批判》范畴的先验演绎",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_4.pdf",
+          "location": "B129–169",
+          "text": "全书最核心也最艰深的论证：从“我思必须能够伴随我的一切表象”出发，证明知性范畴必然适用于一切可能经验对象。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "普遍经验条件要有怎样的正当性",
-            "summary": "新版演绎说明为何单凭概念确有印象，不能回答它以何种权利应用。研究从自我意识的统一走到可以给对象规定的判断。",
-            "location": "B116–169",
-            "closeReading": "比较一个人先后看见的内容和他可在一个判断中具有的对象。做出判断需要为不同表象规定共同关系，演绎依此提出范畴的作用。",
-            "sources": []
-          }
+          "readingNote": null
         },
         {
-          "id": "kant:work:pure-critique:volume:5",
+          "id": "kant:work:pure-critique:sec:second-analogy",
           "kind": "chapter",
-          "name": "原理分析论第一、二章",
-          "title": "《纯粹理性批判》原理分析论第一、二章",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_5.pdf",
+          "name": "第二类比·因果律辩护",
+          "title": "《纯粹理性批判》第二类比·因果律辩护",
+          "location": "A189–211 / B232–256",
+          "text": "以静止房屋与顺流之船的知觉次序对比直接反驳休谟：若无因果法则支配，主观表象序列就无法辨认为客观发生的时间事件。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "范畴在具体经验中用什么方式工作",
-            "summary": "以时间图型和原理来说明较抽象范畴何以有实际用途。经验的类比尤其考察实体持续、因果顺序和同时性的规定。",
-            "location": "A137/B176 至 A218/B265；尤其 A189–211／B232–256",
-            "closeReading": "比较看见房子各部分和观察下游航行。两个场景都有知觉次序，辨认对象本身有先后变化还需要一个额外的判断根据。",
-            "sources": []
-          }
+          "readingNote": null
         },
         {
-          "id": "kant:work:pure-critique:volume:6",
+          "id": "kant:work:pure-critique:sec:antinomy",
           "kind": "chapter",
-          "name": "原理分析论第三章及附录",
-          "title": "《纯粹理性批判》原理分析论第三章及附录",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_6.pdf",
+          "name": "纯粹理性的二律背反",
+          "title": "《纯粹理性批判》纯粹理性的二律背反",
+          "location": "A405–567 / B432–595",
+          "text": "展示理性在宇宙有限/无限、自然必然/自由因果等四组宇宙论命题上如何正反皆可推证，借现象与物自身之分化解自然与自由的冲突。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "经规定的现象与可思想的界限",
-            "summary": "论述现象、物自身和本体概念如何限制知性的使用，同时考察只按概念比较所引起的歧义。",
-            "location": "A235–260／B294–315；附录",
-            "closeReading": "试问一个用以组织经验的概念离开可给定材料时还能给出什么。可思想一个范围之外的对象，不自动意味着已有可认识它的直接材料。",
-            "sources": []
-          }
+          "readingNote": null
         },
         {
-          "id": "kant:work:pure-critique:volume:7",
+          "id": "kant:work:pure-critique:sec:ideal-god",
           "kind": "chapter",
-          "name": "先验辩证论导论与第一卷",
-          "title": "《纯粹理性批判》先验辩证论导论与第一卷",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part2_1.pdf",
+          "name": "上帝存在证明批判",
+          "title": "《纯粹理性批判》上帝存在证明批判",
+          "location": "A583–642 / B611–670",
+          "text": "逐一拆解本体论（“存在不是实在谓词”）、宇宙论与自然神学三种思辨神学证明，把上帝确立为理性的范导性理念而非理论知识对象。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "理性为何总要寻求无条件者",
-            "summary": "从经验中不断为条件再找条件，会使知识走向体系，也使人想把尚需寻求的完整整体当作已知对象。辩证论先描述这类反复出现的推断。",
-            "location": "A293/B349 以后；A320/B376 以后",
-            "closeReading": "区别把继续调查作为方法，和宣称已认识全部条件。后面的心理、宇宙和神学论证都要用到这种检验。",
-            "sources": []
-          }
-        },
-        {
-          "id": "kant:work:pure-critique:volume:8",
-          "kind": "chapter",
-          "name": "先验辩证论第二卷第一章 · 谬误推理",
-          "title": "《纯粹理性批判》先验辩证论第二卷第一章 · 谬误推理",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part2_2.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "思想的主语如何被误解成可认识的灵魂实体",
-            "summary": "康德区分一切思考要能说成是我的活动，以及据此对灵魂的实体性、单纯性或存续给出肯定的知识。",
-            "location": "A341/B399 以后",
-            "closeReading": "查「主语」一词在句子和存在论的使用。得到语法或逻辑中的地位，不能独自说明经验背后有怎样的对象。",
-            "sources": []
-          }
-        },
-        {
-          "id": "kant:work:pure-critique:volume:9",
-          "kind": "chapter",
-          "name": "先验辩证论第二卷第二章 · 二律背反",
-          "title": "《纯粹理性批判》先验辩证论第二卷第二章 · 二律背反",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part2_3.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "为什么可以为相反的宇宙结论提出理由",
-            "summary": "将世界整体的起点、构成和因果关系作为一定对象，会分别形成正题和反题。康德按两类观点说明何以它们会如此争执。",
-            "location": "A405/B432 以后；第三冲突 A444/B472 以后",
-            "closeReading": "选自由与自然因果为例，分开经验中应寻找的原因与是否存在可理解的另一方面。不要把前一项的经验规则径直推出另一项已无可设想。",
-            "sources": []
-          }
-        },
-        {
-          "id": "kant:work:pure-critique:volume:10",
-          "kind": "chapter",
-          "name": "先验辩证论第二卷第三章 · 理想",
-          "title": "《纯粹理性批判》先验辩证论第二卷第三章 · 理想",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part2_4.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "如何检验从有条件存在走向必然存在",
-            "summary": "康德分别考察本体论、宇宙论和从自然秩序出发的证明，找出各论证得以达到或未达到的结论。",
-            "location": "A567/B595 以后；A592/B620 及 A603/B631 以后",
-            "closeReading": "比较概念中所包含的规定与实际承认对象存在时所增加的条件。宇宙论所需的最终一步正要能由额外的理由负责。",
-            "sources": []
-          }
-        },
-        {
-          "id": "kant:work:pure-critique:volume:11",
-          "kind": "chapter",
-          "name": "先验辩证论附录",
-          "title": "《纯粹理性批判》先验辩证论附录",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part2_5.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "理性的体系要求还有怎样的合法用途",
-            "summary": "理论可能需要用统一、关联和寻找较广的条件来引导调查。康德保留这个研究用途，同时限制据此宣称知道一个最终对象的做法。",
-            "location": "A642/B670 以后",
-            "closeReading": "试把假定自然有可发现的更多规律当作观察的线索，再写出能叫它成为已掌握的事实所需的证据。如此显出两种用法在研究中的距离。",
-            "sources": []
-          }
+          "readingNote": null
         }
       ]
     },
     {
       "id": "kant:work:prolegomena",
       "title": "未来形而上学导论",
-      "aliases": [
-        "Prolegomena",
-        "导论",
-        "任何一种能够作为科学出现的未来形而上学导论"
-      ],
-      "year": "",
+      "aliases": [],
+      "year": "1783",
       "maturity": "guided",
-      "description": "回看纯粹数学、自然科学和形而上学的可能性，从已有认知出发，追问相关知识依赖哪些经验条件。序言明说受到休谟问题刺激。",
+      "description": "康德为《纯粹理性批判》撰写的分析式精要导读，序言中著名地宣告“正是休谟的提示打断了我多年的独断论迷梦”。",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/kant1783.pdf",
-      "readingNote": {
-        "title": "怎样沿着休谟的问题重新寻找判断的条件",
-        "summary": "序言由因果起步，后面把数学、自然科学和形而上学的原则区分。读内容时可以对照一种感知在自己当下成立以及它被理解为相同经验对象的情形。",
-        "location": "序言 AA 4:257–260；§§18–20、27–30",
-        "closeReading": "可以在《人类理解研究》第七节先读必要联系怎样出现，再分辨康德进一步需要解释何以有些原则可以有客观用途。",
-        "sources": []
-      },
+      "readingNote": null,
       "sections": []
     },
     {
       "id": "kant:work:groundwork",
       "title": "道德形而上学奠基",
-      "aliases": [
-        "道德形而上学基础",
-        "伦理形而上学奠基",
-        "Groundwork"
-      ],
-      "year": "",
+      "aliases": [],
+      "year": "1785",
       "maturity": "deep",
-      "description": "从日常道德判断进到善良意志、义务和定言命令，随后考察普遍立法与自由。不同表述可用于检查同一行动的理由。",
+      "description": "西方义务伦理学最凝练的经典，三章由日常道德常识层层推进至定言命令三大公式与理性存在者的自由自律。",
+      "edition": "科学院版 Ak. 4:385–463",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/kant1785.pdf",
-      "readingNote": {
-        "title": "从通常赞许的行为到可共同检验的原则",
-        "summary": "起初考察因何一种意愿应获道德评价，再证明义务出现在具有普遍性的行动理由中。人格的价值、自律和自由给后面的论证增加条件。",
-        "location": "AA 4:393–399、421–430、440–447",
-        "closeReading": "不仅找想取得什么结果，还要问为什么以这种方式对待他人。将行动准则写全，再分别用能共同采纳及尊重他人作为行动者的要求检查。",
-        "sources": []
-      },
+      "readingNote": null,
       "sections": [
         {
-          "id": "kant:work:groundwork:volume:1",
+          "id": "kant:work:groundwork:sec:sec1",
           "kind": "chapter",
-          "name": "第一章 · 从通常判断到道德分析",
-          "title": "《道德形而上学奠基》第一章 · 从通常判断到道德分析",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1785chapter1.pdf",
+          "name": "第一章·善良意志与义务",
+          "title": "《道德形而上学奠基》第一章·善良意志与义务",
+          "location": "Ak. 4:393–405",
+          "text": "开篇宣告天地间唯有善良意志无条件为善，区分仅仅“合乎义务”与真正“出于义务”的道德行动。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "善良意志和义务如何成为评价理由",
-            "summary": "先考察行为结果、有利条件和愿意行动的原则在评价里的不同地位。例子要求分辨合乎义务和因为认可义务而行动。",
-            "location": "AA 4:393–405",
-            "closeReading": "对照两个都公平收费的人，可以进一步问他们为什么选择同一做法。一致的结果不足以判定两人是否按照同一种原则。",
-            "sources": []
-          }
+          "readingNote": null
         },
         {
-          "id": "kant:work:groundwork:volume:2",
+          "id": "kant:work:groundwork:sec:sec2",
           "kind": "chapter",
-          "name": "第二章 · 定言命令的几种表述",
-          "title": "《道德形而上学奠基》第二章 · 定言命令的几种表述",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1785chapter2.pdf",
+          "name": "第二章·定言命令三公式",
+          "title": "《道德形而上学奠基》第二章·定言命令三公式",
+          "location": "Ak. 4:406–445",
+          "text": "区分假言命令与无条件的定言命令，系统提出普遍法则公式、人性目的公式与自律目的王国公式。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "同一准则如何由不同角度受到检验",
-            "summary": "考察假言命令、定言命令、普遍立法及人的价值，并转向自律。分别写出多种表述的用途，也可检查彼此关系。",
-            "location": "AA 4:412–445",
-            "closeReading": "拿明知无意履行却想借到款的承诺试验准则。分别问大家能采用它时承诺是否还有作用，以及受骗者在这项关系中有没有形成决定的条件。",
-            "sources": []
-          }
+          "readingNote": null
         },
         {
-          "id": "kant:work:groundwork:volume:3",
+          "id": "kant:work:groundwork:sec:sec3",
           "kind": "chapter",
-          "name": "第三章 · 自由与道德律",
-          "title": "《道德形而上学奠基》第三章 · 自由与道德律",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1785chapter3.pdf",
+          "name": "第三章·自由作为道德律的预设",
+          "title": "《道德形而上学奠基》第三章·自由作为道德律的预设",
+          "location": "Ak. 4:446–463",
+          "text": "论证一切理性存在者唯有在自由理念之下才能行动，借感性世界与理智世界双重立场说明道德自律何以可能。",
           "editorialPassage": false,
-          "readingNote": {
-            "title": "行动者为何要按自由来理解自身",
-            "summary": "以能够按自身理性根据行动说明自由，并讨论从经验观点及一个可理解观点如何看同一个人。",
-            "location": "AA 4:446–463",
-            "closeReading": "将从自然条件说明行动发生的经过，与行动者在审议中为什么会认可一种准则区分开。这样较容易明白分别需要什么视角。",
-            "sources": []
-          }
+          "readingNote": null
         }
       ]
     },
     {
       "id": "kant:work:practical-critique",
       "title": "实践理性批判",
-      "aliases": [
-        "Critique of Practical Reason",
-        "第二批判",
-        "KpV"
-      ],
-      "year": "",
+      "aliases": [],
+      "year": "1788",
       "maturity": "guided",
-      "description": "追问理性本身怎样成为实践根据，处理道德律、自由、尊敬和最高善等问题。与《奠基》相比，这部作品从不同方向安排自由与道德律的关系。",
+      "description": "第二批判，提出道德律是自由的“认识根据”（理性事实），并阐述至善概念与灵魂不朽、上帝存在的实践公设。",
       "source": "https://www.gutenberg.org/cache/epub/5683/pg5683-images.html",
-      "readingNote": {
-        "title": "为什么从道德律发生的认识问题来谈自由",
-        "summary": "序言区分自由在原则上的地位和我们如何得知它。实践分析随后说明作为有理性的存在者如何意识到无条件的法则。",
-        "location": "AA 5:4–5 注；§7，AA 5:30–32",
-        "closeReading": "将理性有可能自由行动的条件，与在什么实践经验中发现必须能如此行动分开读。所谓理性的事实是一项需要进一步理解的术语。",
-        "sources": []
-      },
+      "readingNote": null,
       "sections": []
     },
     {
       "id": "kant:work:judgment",
       "title": "判断力批判",
-      "aliases": [
-        "判断力之批判",
-        "第三批判",
-        "Critique of Judgement",
-        "Critique of the Power of Judgment"
-      ],
-      "year": "",
+      "aliases": [],
+      "year": "1790",
       "maturity": "guided",
-      "description": "分析审美判断怎样要求共同赞同、何谓崇高，以及研究生命组织时怎样使用目的关系。有些判断在个别事物出现以后，还要寻找可理解的办法。",
+      "description": "第三批判，以反思判断力统摄审美判断（美与崇高）与目的论判断（有机生命体），弥合自然界与自由界的鸿沟。",
       "source": "https://www.gutenberg.org/cache/epub/48433/pg48433-images.html",
-      "readingNote": {
-        "title": "审美的合目的性和自然研究中的目的各做什么",
-        "summary": "审美部分以人在面对一个对象时有什么样的感受和期待为线索。目的论部分问研究有机体时如何按整体与部分的相互关系组织观察。",
-        "location": "导论 IV；§§1–9、64–67、75",
-        "closeReading": "用一幅画和一株植物分别检验什么叫做合目的。画的评价会追问愉悦及可沟通性，植物研究还要围绕生成、结构和机能给出独立的经验说明。",
-        "sources": []
-      },
+      "readingNote": null,
       "sections": []
     },
     {
       "id": "kant:work:peace",
       "title": "论永久和平",
-      "aliases": [
-        "永久和平论",
-        "Toward Perpetual Peace",
-        "走向永久和平"
-      ],
-      "year": "",
+      "aliases": [],
+      "year": "1795",
       "maturity": "guided",
-      "description": "区分临时停战和受到公共权利保护的和平，考察共和宪制、国家间联盟以及外来者遇到的待遇。",
+      "description": "规划以国内共和制、国际自由国家联盟与世界公民权为支柱的和平法权蓝图，深刻影响现代国际关系与全球正义思想。",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/kant1795.pdf",
-      "readingNote": {
-        "title": "怎样给和平提供可以反复检验的法律条件",
-        "summary": "文本的初步条款限制某些会破坏信任的行动，正式条款才分别说明国内法、国家间秩序和世界公民权的任务。",
-        "location": "AA 8:343–360",
-        "closeReading": "设想一份条约停止眼下冲突，再问会引起下次冲突的权利问题是否得到可以讨论和申诉的安排。它让和平的条件不仅由双方现在的意愿决定。",
-        "sources": []
-      },
+      "readingNote": null,
       "sections": []
     }
   ]

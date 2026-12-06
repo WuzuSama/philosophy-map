@@ -3,62 +3,50 @@
   "name": "阿那克萨戈拉",
   "shortName": "阿那克萨戈拉",
   "latin": "Anaxagoras",
-  "aliases": [],
+  "aliases": [
+    "克拉佐门奈的阿那克萨戈拉"
+  ],
   "born": -500,
   "died": -428,
   "dates": "约前500–约前428",
   "era": "ancient",
+  "domain": "metaphysics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "第一位在雅典传授自然哲学的思想家。他提出“万物之中皆有万物之份”解释质变，并首次引入纯粹、独立、具认知能力的“努斯”（理智）作为宇宙旋转与秩序的开端。",
   "source": "https://plato.stanford.edu/entries/anaxagoras/",
-  "color": "#c0acda",
-  "featuredWorkTitles": [
-    "论自然（残篇）"
+  "keywords": [
+    "努斯",
+    "万物含于万物",
+    "自然天文学"
   ],
   "themes": [
     {
-      "id": "anaxagoras:mixture",
-      "title": "一切之中有一切",
-      "guide": "",
+      "id": "anaxagoras:theme:nous",
+      "title": "努斯（理智）与宇宙秩序",
+      "guide": "不同于混杂的万物，“努斯”最为精微纯粹、独立自足，它启动宇宙旋涡并统筹万物分离，引来柏拉图与亚里士多德对目的论的深层追问。",
       "workIds": [
-        "anaxagoras:work:fragments"
-      ],
-      "color": "#b4c594"
-    },
-    {
-      "id": "anaxagoras:mind",
-      "title": "心灵与宇宙旋动",
-      "guide": "",
-      "workIds": [
-        "anaxagoras:work:fragments"
+        "anaxagoras:work:on-nature"
       ]
     },
     {
-      "id": "anaxagoras:astronomy",
-      "title": "天体、照明与食象",
-      "guide": "",
+      "id": "anaxagoras:theme:everything-in-everything",
+      "title": "种子说与万物互含",
+      "guide": "为解释面包何以转化为血肉毛发而不违背巴门尼德禁令，主张世间任何事物都包含无限可分的各种成分，显现形态取决于占优势的部分。",
       "workIds": [
-        "anaxagoras:work:fragments"
-      ]
-    },
-    {
-      "id": "anaxagoras:perception-evidence",
-      "title": "感官的限度与不可见成分",
-      "guide": "",
-      "workIds": [
-        "anaxagoras:work:fragments"
+        "anaxagoras:work:on-nature"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "anaxagoras:work:fragments",
+      "id": "anaxagoras:work:on-nature",
       "title": "论自然（残篇）",
       "aliases": [],
-      "year": "",
+      "year": "约前460",
       "maturity": "guided",
-      "description": "以辛普利基乌斯等人的引文重建混合与旋动，按 DK 59 编号。",
+      "description": "系统阐述万物互含原理、无限可分性与“努斯”宇宙动因，并主张太阳是炽热巨石而非神祇。",
+      "attribution": "散文残篇主要经辛普里丘斯《物理学注》保存（DK 59）",
       "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
       "readingNote": null,
       "sections": []

@@ -4,65 +4,49 @@
   "shortName": "巴门尼德",
   "latin": "Parmenides",
   "aliases": [
-    "帕门尼德"
+    "埃利亚的巴门尼德"
   ],
   "born": -515,
   "died": -450,
-  "dates": "约前515–前5世纪中叶",
+  "dates": "约前515–约前450",
   "era": "ancient",
+  "domain": "metaphysics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "西方本体论与演绎论证的真正奠基者。巴门尼德严格区分“真理之路”与“意见之路”，以严密逻辑论证“存在者存在，非存在者不可思想亦不可言说”，迫使此后全部自然哲学重新解释变化。",
   "source": "https://plato.stanford.edu/entries/parmenides/",
-  "color": "#a8b8e8",
-  "featuredWorkTitles": [
-    "论自然（残篇）"
+  "keywords": [
+    "存在",
+    "真理之路",
+    "逻辑演绎"
   ],
   "themes": [
     {
-      "id": "parmenides:roads",
-      "title": "探究的道路",
-      "guide": "",
+      "id": "parmenides:theme:being",
+      "title": "存在之统一与不变",
+      "guide": "从“只能思想存在者”出发，推演出真正的存在必然不生不灭、完整单一、不可分割且永恒不变，直接挑战感官呈现的多样与流变。",
       "workIds": [
-        "parmenides:work:poem"
-      ],
-      "color": "#b4c594"
-    },
-    {
-      "id": "parmenides:being",
-      "title": "生成与连续",
-      "guide": "",
-      "workIds": [
-        "parmenides:work:poem"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "parmenides:poem-method",
-      "title": "女神的教导与辨析",
-      "guide": "",
-      "workIds": [
-        "parmenides:work:poem"
+        "parmenides:work:on-nature"
       ]
     },
     {
-      "id": "parmenides:mortal-cosmology",
-      "title": "凡人意见与宇宙解释",
-      "guide": "",
+      "id": "parmenides:theme:truth-opinion",
+      "title": "真理之路与意见之路",
+      "guide": "首次在哲学史上划清基于必然理性推演的“真理”与依赖感官流变的“凡人意见”，奠定理性主义与柏拉图理念论的源头。",
       "workIds": [
-        "parmenides:work:poem"
+        "parmenides:work:on-nature"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "parmenides:work:poem",
-      "title": "论自然（残篇）",
+      "id": "parmenides:work:on-nature",
+      "title": "论自然（残篇诗）",
       "aliases": [],
-      "year": "",
+      "year": "约前475",
       "maturity": "guided",
-      "description": "诗的原题并不确定；沿用通行题名，按 DK 28 残篇与诗行定位。",
-      "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
+      "description": "借女神启示阐明唯一可行的“存在”推演之路，以逻辑必然性拒斥虚空与无中生有，彻底改写古典希腊形而上学议程。",
+      "attribution": "六步格哲理诗，现存序诗、真理之路主体及意见之路残篇（DK 28）",
       "readingNote": null,
       "sections": []
     }

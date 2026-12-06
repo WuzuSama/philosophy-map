@@ -1,121 +1,131 @@
 {
   "id": "husserl",
-  "name": "胡塞尔",
+  "name": "埃德蒙德·胡塞尔",
   "shortName": "胡塞尔",
   "latin": "Edmund Husserl",
-  "aliases": [],
+  "aliases": [
+    "胡塞尔"
+  ],
   "born": 1859,
   "died": 1938,
   "dates": "1859–1938",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "mind",
+  "maturity": "deep",
+  "summary": "现象学运动创始人。从批判心理主义起步，胡塞尔提出“回到事情本身”，通过现象学悬搁、本质直观与先验主体性分析，试图为一切科学奠定严格无前提的哲学基础，并在晚期转向“生活世界”的历史危机。",
   "source": "https://plato.stanford.edu/entries/husserl/",
-  "color": "#a8b8e8",
-  "keywords": [
-    "意向性",
-    "还原"
-  ],
   "featuredWorkTitles": [
     "逻辑研究",
-    "笛卡尔式的沉思"
+    "纯粹现象学通论",
+    "欧洲科学的危机与超越论的现象学"
   ],
   "themes": [
     {
-      "id": "husserl:reduction",
-      "title": "悬置与第一人称的出发点",
-      "guide": "",
+      "id": "husserl:theme:anti-psychologism",
+      "title": "反心理主义与意识意向性",
+      "guide": "逻辑规律的客观有效性不能还原为经验心理过程；一切意识都是“关于某物的意识”，意向行为（noesis）与意向对象（noema）构成意义显现的基本结构。",
       "workIds": [
-        "husserl:work:meditations"
-      ],
-      "color": "#90c6bd"
-    },
-    {
-      "id": "husserl:other",
-      "title": "自己的身体与他人的身体",
-      "guide": "",
-      "workIds": [
-        "husserl:work:meditations"
+        "husserl:work:logical-investigations",
+        "husserl:work:ideas-i"
       ]
     },
     {
-      "id": "husserl:validity-and-psychology",
-      "title": "逻辑有效性与心理活动",
-      "guide": "",
+      "id": "husserl:theme:epoche",
+      "title": "现象学悬搁与先验还原",
+      "guide": "把自然态度中对外部世界存在的素朴预设“放入括号”，使目光转向世界如何在纯粹先验意识中被构造、被给予和被明证地直观。",
       "workIds": [
-        "husserl:work:catalogue-1"
+        "husserl:work:ideas-i",
+        "husserl:work:cartesian-meditations"
       ]
     },
     {
-      "id": "husserl:intentional-acts",
-      "title": "意向活动、对象与给予方式",
-      "guide": "",
+      "id": "husserl:theme:lifeworld",
+      "title": "时间意识、主体间性与生活世界",
+      "guide": "通过内时间意识分析揭示滞留、原印象与前摄的综合；晚期诊断现代自然科学遗忘了自身扎根的前科学“生活世界”，由此造成欧洲理性的意义危机。",
       "workIds": [
-        "husserl:work:catalogue-1"
-      ]
-    },
-    {
-      "id": "husserl:time-consciousness",
-      "title": "内时间意识、滞留与前摄",
-      "guide": "",
-      "workIds": [
-        "husserl:work:internal-time"
-      ]
-    },
-    {
-      "id": "husserl:life-world-and-science",
-      "title": "生活世界、数学化与科学",
-      "guide": "",
-      "workIds": [
+        "husserl:work:cartesian-meditations",
         "husserl:work:crisis"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "husserl:work:meditations",
-      "title": "笛卡尔式的沉思",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "从笛卡尔式的重新开始发展现象学方法，第五沉思再处理他人经验及共同世界。",
-      "catalog": "https://plato.stanford.edu/entries/husserl/",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "husserl:work:catalogue-1",
+      "id": "husserl:work:logical-investigations",
       "title": "逻辑研究",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1900–1901",
+      "maturity": "guided",
+      "description": "现象学的突破之作。第一卷彻底驳斥将逻辑归结为心理规律的心理主义，第二卷通过六篇研究系统展开意义、意向性与范畴直观分析。",
       "catalog": "https://plato.stanford.edu/entries/husserl/",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "husserl:work:internal-time",
-      "title": "内时间意识现象学",
+      "id": "husserl:work:ideas-i",
+      "title": "纯粹现象学通论",
+      "aliases": [
+        "纯粹现象学和现象学哲学的观念·第一卷",
+        "观念I"
+      ],
+      "year": "1913",
+      "maturity": "deep",
+      "description": "标志胡塞尔转向先验现象学的纲领文献，系统界定自然态度、现象学悬搁（epoché）、本质还原与意向相关性。",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "husserl:work:ideas-i:sec:natural-attitude",
+          "kind": "chapter",
+          "name": "自然态度与现象学悬搁",
+          "title": "《纯粹现象学通论》自然态度与现象学悬搁",
+          "location": "第2编第1–2章 §§27–32",
+          "text": "胡塞尔说明日常与实证科学都默认世界自在地现成存在；现象学并不否定世界，而是悬搁这一存在设定，使我们得以纯粹考察世界作为意义显现的方式。",
+          "editorialPassage": true,
+          "readingNote": null
+        },
+        {
+          "id": "husserl:work:ideas-i:sec:noesis-noema",
+          "kind": "chapter",
+          "name": "意向行为与意向对象",
+          "title": "《纯粹现象学通论》意向行为与意向对象",
+          "location": "第3编第3章 §§87–96",
+          "text": "区分实项的意识体验流（意向行为）与在体验中呈现的意义核心（意向对象），说明感知、回忆与判断如何在不同模式下构造同一对象。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
+    },
+    {
+      "id": "husserl:work:cartesian-meditations",
+      "title": "笛卡尔式的沉思",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://www.jstor.org/stable/j.ctvh4zhv9",
+      "year": "1931",
+      "maturity": "guided",
+      "description": "在巴黎演讲基础上改写的先验现象学导论，尤其在第五沉思中通过移情与类比统觉正面应对他我与主体间性难题。",
+      "catalog": "https://plato.stanford.edu/entries/husserl/",
       "readingNote": null,
       "sections": []
     },
     {
       "id": "husserl:work:crisis",
-      "title": "欧洲科学的危机与先验现象学",
+      "title": "欧洲科学的危机与超越论的现象学",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://nupress.northwestern.edu/9780810104587/crisis-of-european-sciences-and-transcendental-phenomenology/",
+      "year": "1936/1954",
+      "maturity": "deep",
+      "description": "晚期代表作，追溯伽利略自然数学化如何用几何理念遮蔽了日常经验的“生活世界”，呼吁以先验现象学重建理性与人文意义。",
       "readingNote": null,
-      "sections": []
+      "sections": [
+        {
+          "id": "husserl:work:crisis:sec:galileo-lifeworld",
+          "kind": "chapter",
+          "name": "伽利略的数学化与生活世界的遗忘",
+          "title": "《欧洲科学的危机与超越论的现象学》伽利略的数学化与生活世界的遗忘",
+          "location": "第2部 §9、第3部A §§33–38",
+          "text": "指出近代物理学把高度抽象的数学模型误当成唯一真实的存在，从而抽离了科学赖以发生的前理论直观基础——生活世界。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
     }
-  ]
+  ],
+  "themeRelations": []
 }

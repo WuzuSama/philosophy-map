@@ -4,422 +4,102 @@
   "shortName": "莱布尼茨",
   "latin": "Gottfried Wilhelm Leibniz",
   "aliases": [
-    "莱布尼兹",
-    "萊布尼茲"
+    "戈特弗里德·威廉·莱布尼茨"
   ],
   "born": 1646,
   "died": 1716,
   "dates": "1646–1716",
   "era": "modern",
-  "maturity": "guided",
-  "summary": "",
+  "domain": "metaphysics",
+  "maturity": "catalog",
+  "summary": "集哲学家、微积分发明人、数理逻辑先驱与外交家于一身的百科全书式天才。莱布尼茨提出充足理由律、真理二分法、不可分辨者同一律与“单子论”，以“前定和谐”回应心身困境，并借“一切可能世界中的最佳世界”直面神义论难题。",
   "source": "https://plato.stanford.edu/entries/leibniz/",
-  "color": "#bdd4af",
   "keywords": [
-    "单子",
-    "先天观念"
-  ],
-  "featuredWorkTitles": [
-    "人类理解新论",
-    "单子论"
+    "单子论",
+    "充足理由律",
+    "前定和谐",
+    "可能世界"
   ],
   "themes": [
     {
-      "id": "leibniz:simple-substance",
-      "title": "单子、实体与整体",
-      "guide": "",
-      "workIds": [
-        "leibniz:work:monadology"
-      ],
-      "color": "#a3ceb9"
-    },
-    {
-      "id": "leibniz:perception-harmony",
-      "title": "知觉、灵魂与心身和谐",
-      "guide": "",
+      "id": "leibniz:theme:monads-harmony",
+      "title": "单子论与前定和谐",
+      "guide": "宇宙的终极单位不是死寂广延的原子，而是无数无窗、具内在知觉与欲求的精神力点——“单子”；每个单子如活镜般映照全宇宙，借上帝确立的“前定和谐”彼此同步。",
       "workIds": [
         "leibniz:work:monadology",
-        "leibniz:work:new-essays"
-      ],
-      "color": "#a8c9e7"
+        "leibniz:work:discourse-metaphysics"
+      ]
     },
     {
-      "id": "leibniz:disposition-identity",
-      "title": "天赋倾向与人格同一",
-      "guide": "",
-      "workIds": [
-        "leibniz:work:new-essays"
-      ],
-      "color": "#b9b1e5"
-    },
-    {
-      "id": "leibniz:sufficient-reason",
-      "title": "充足理由、偶然性与选择",
-      "guide": "",
+      "id": "leibniz:theme:reason-truths",
+      "title": "推理真理、事实真理与充足理由律",
+      "guide": "确立两大逻辑基石：矛盾律统摄必然的推理真理，充足理由律统摄偶然的事实真理；一切真命题中谓词皆内含于主词概念，并构想“普遍符号语言”预告现代数理逻辑。",
       "workIds": [
         "leibniz:work:discourse-metaphysics",
-        "leibniz:work:nature-grace",
-        "leibniz:work:monadology"
-      ],
-      "color": "#ddbc92"
+        "leibniz:work:new-essays"
+      ]
     },
     {
-      "id": "leibniz:space-indiscernibles",
-      "title": "空间、时间与不可分辨者",
-      "guide": "",
+      "id": "leibniz:theme:theodicy",
+      "title": "可能世界与神义论",
+      "guide": "回应恶的存在：上帝在无限可能世界中权衡规律简约与现象丰盈的综合极大值，择取了“一切可能世界中的最佳世界”。",
       "workIds": [
-        "leibniz:work:clarke-correspondence"
-      ],
-      "color": "#d7a7bf"
+        "leibniz:work:theodicy"
+      ]
+    },
+    {
+      "id": "leibniz:theme:innate-veins",
+      "title": "有纹理的大理石与先天潜能",
+      "guide": "在《人类理智新论》中逐章回应洛克，主张心灵并非一无所有的白板，而是布满天然纹理的大理石——经验只是雕琢出早已潜藏其中的先天理性原则。",
+      "workIds": [
+        "leibniz:work:new-essays"
+      ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "leibniz:work:monadology",
-      "title": "单子论",
-      "aliases": [
-        "Monadology",
-        "La Monadologie"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "以九十节串起简单实体、知觉及欲求、事实的充足理由，以及心身秩序如何对应。",
-      "source": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf",
-      "readingNote": {
-        "title": "单子论",
-        "summary": "以九十节串起简单实体、知觉及欲求、事实的充足理由，以及心身秩序如何对应。",
-        "location": "§§1–7、14–18、31–38、56–62、78–81",
-        "closeReading": "先看简单实体为何需要内在变化原则，再将各实体的观点、普遍秩序和因果说明的两套规则串起来读。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "leibniz:work:monadology:volume:1",
-          "kind": "chapter",
-          "name": "简单实体、知觉与灵魂",
-          "title": "《单子论》简单实体、知觉与灵魂",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "简单实体、知觉与灵魂",
-            "summary": "从复合物需要简单者开始，逐层区分单子、灵魂和有反思的精神。",
-            "location": "§§1–30",
-            "closeReading": "逐节辨认单纯性、内在变化与知觉。第17节的磨坊思想实验检验仅仅描述各部分运动能否解释感知经验。",
-            "sources": []
-          }
-        },
-        {
-          "id": "leibniz:work:monadology:volume:2",
-          "kind": "chapter",
-          "name": "推理原则与可能世界",
-          "title": "《单子论》推理原则与可能世界",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "推理原则与可能世界",
-            "summary": "引入矛盾律与充足理由律，再问何种理由能够说明整个事实序列。",
-            "location": "§§31–55",
-            "closeReading": "区分必要真理与事实真理。第36–38节追问，延伸到更多偶然条件是否足以解释整个系列；第53–55节转向可能世界及选择。",
-            "sources": []
-          }
-        },
-        {
-          "id": "leibniz:work:monadology:volume:3",
-          "kind": "chapter",
-          "name": "表达世界、身体与心灵",
-          "title": "《单子论》表达世界、身体与心灵",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "表达世界、身体与心灵",
-            "summary": "讨论不同视角下的世界、活物的有机身体和预定和谐。",
-            "location": "§§56–90",
-            "closeReading": "把第56–57节的城市视角比喻和第78–81节的心身协调对读。最后几节再区分作为自然秩序的世界和精神共同体。",
-            "sources": []
-          }
-        }
-      ]
+      "id": "leibniz:work:discourse-metaphysics",
+      "title": "形而上学谈",
+      "aliases": [],
+      "year": "1686",
+      "maturity": "guided",
+      "description": "37 节体系精华，首次集中阐明个体完全概念、实体自发活动、物理规律的合目的性与前定和谐。",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf",
+      "readingNote": null,
+      "sections": []
     },
     {
       "id": "leibniz:work:new-essays",
       "title": "人类理智新论",
-      "aliases": [
-        "人类理解新论",
-        "New Essays on Human Understanding",
-        "新论"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "以两位对谈者逐章回应洛克。书中把许多经验主义洞见纳入论证，同时追问理智的活动、必然真理与未被察觉的知觉。",
+      "aliases": [],
+      "year": "1704（1765出版）",
+      "maturity": "guided",
+      "description": "以对话体逐章回应洛克《人类理解论》，提出“微小知觉”（无意识感知先声）与“有纹理大理石”的天赋理性辩护。",
       "source": "https://www.earlymoderntexts.com/authors/leibniz",
-      "readingNote": {
-        "title": "人类理智新论",
-        "summary": "以两位对谈者逐章回应洛克。书中把许多经验主义洞见纳入论证，同时追问理智的活动、必然真理与未被察觉的知觉。",
-        "location": "序言、第一卷第1章、第二卷第1与27章",
-        "closeReading": "先按论证分别读菲拉莱特和泰奥菲勒的发言，再把看似使用同一词的地方列出，检查他们所说的经验、知觉和内在原则各有什么范围。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "leibniz:work:new-essays:volume:1",
-          "kind": "chapter",
-          "name": "序言与第一卷 · 天赋原则",
-          "title": "《人类理智新论》序言与第一卷 · 天赋原则",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book1.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "序言与第一卷 · 天赋原则",
-            "summary": "从洛克的挑战进入天赋倾向、潜在知觉与理智。",
-            "location": "序言、第一卷",
-            "closeReading": "先读大理石纹理与海浪的比喻，再读第一卷第一章。可用「小孩尚未明白原则」检验两位作者对天赋的不同理解。",
-            "sources": []
-          }
-        },
-        {
-          "id": "leibniz:work:new-essays:volume:2",
-          "kind": "volume",
-          "name": "第二卷 · 观念",
-          "title": "《人类理智新论》第二卷 · 观念",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book2.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第二卷 · 观念",
-            "summary": "逐章考察观念来源、反思、自由与同一性。",
-            "location": "第二卷",
-            "closeReading": "在第1章追问经验在观念发生中的地位；到第27章把同一主体、这人给自己的证据和责任归属分开。",
-            "sources": []
-          }
-        },
-        {
-          "id": "leibniz:work:new-essays:volume:3",
-          "kind": "volume",
-          "name": "第三卷 · 语词",
-          "title": "《人类理智新论》第三卷 · 语词",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book3.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第三卷 · 语词",
-            "summary": "从名称与分类进入实体的名义本质和实在本质。",
-            "location": "第三卷",
-            "closeReading": "用处于同一名称之下的事物是否具有相同可检验性质，理解分类如何帮助研究，又如何掩盖对事物构造的无知。",
-            "sources": []
-          }
-        },
-        {
-          "id": "leibniz:work:new-essays:volume:4",
-          "kind": "volume",
-          "name": "第四卷 · 知识",
-          "title": "《人类理智新论》第四卷 · 知识",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book4.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第四卷 · 知识",
-            "summary": "辨明知识、证明、概率判断和同意的界线。",
-            "location": "第四卷",
-            "closeReading": "从前几章看明显性和论证的关系，再读第14–16章，比较没有确定证明时的行动理由与可达到的判断强度。",
-            "sources": []
-          }
-        }
-      ]
+      "readingNote": null,
+      "sections": []
     },
     {
-      "id": "leibniz:work:discourse-metaphysics",
-      "title": "形而上学谈",
-      "aliases": [
-        "形而上学论",
-        "形而上学论述",
-        "Discourse on Metaphysics"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "从上帝的选择、个体的完整概念和行动的偶然性，进入知觉与实体间的对应。",
-      "source": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf",
-      "readingNote": {
-        "title": "形而上学谈",
-        "summary": "从上帝的选择、个体的完整概念和行动的偶然性，进入知觉与实体间的对应。",
-        "location": "§§8、13–15、33",
-        "closeReading": "沿着完整概念、可能性、实体间和谐的次序读。题目会从一个人的属性归属逐步扩展为整个世界的协调。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "leibniz:work:discourse-metaphysics:volume:1",
-          "kind": "chapter",
-          "name": "完善、个体概念与偶然性",
-          "title": "《形而上学谈》完善、个体概念与偶然性",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "完善、个体概念与偶然性",
-            "summary": "讨论创造的秩序、个体谓词及事实的地位。",
-            "location": "§§1–13",
-            "closeReading": "把第8节的亚历山大例子和第13节的凯撒并读。特别标出「可以从完整概念理解」和「其反面逻辑上矛盾」各自的条件。",
-            "sources": []
-          }
-        },
-        {
-          "id": "leibniz:work:discourse-metaphysics:volume:2",
-          "kind": "chapter",
-          "name": "实体间关系、因果与动力",
-          "title": "《形而上学谈》实体间关系、因果与动力",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "实体间关系、因果与动力",
-            "summary": "追问有各自行动原则的实体怎样共同组成有秩序的世界。",
-            "location": "§§14–23",
-            "closeReading": "读第14–15节的表达与关系，再看第17–18节对运动量与力的争论。两处都涉及如何说明看见的运动或依赖关系。",
-            "sources": []
-          }
-        },
-        {
-          "id": "leibniz:work:discourse-metaphysics:volume:3",
-          "kind": "chapter",
-          "name": "观念、灵魂与上帝",
-          "title": "《形而上学谈》观念、灵魂与上帝",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "观念、灵魂与上帝",
-            "summary": "以观念、意志和心身关系收束全书。",
-            "location": "§§24–37",
-            "closeReading": "第24–26节依次讨论知识的类型与观念，参照第33节考察心与身的对应。末段转向理性精神和神的道德秩序。",
-            "sources": []
-          }
-        }
-      ]
+      "id": "leibniz:work:theodicy",
+      "title": "神义论",
+      "aliases": [],
+      "year": "1710",
+      "maturity": "guided",
+      "description": "生前唯一正式出版的哲学专著，系统讨论恶的形而上学、物理与道德三重区分，引发伏尔泰《老实人》的辛辣讽刺。",
+      "readingNote": null,
+      "sections": []
     },
     {
-      "id": "leibniz:work:nature-grace",
-      "title": "自然与恩典的原则",
-      "aliases": [
-        "自然与神恩的原则",
-        "Principles of Nature and Grace"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "从自然秩序中的简单实体过渡到世界何以存在以及精神的道德秩序。",
-      "source": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714a.pdf",
-      "readingNote": {
-        "title": "自然与恩典的原则",
-        "summary": "从自然秩序中的简单实体过渡到世界何以存在以及精神的道德秩序。",
-        "location": "§§7–10",
-        "closeReading": "论证从逐一解释偶然事物走到追问完整系列为什么存在，并把最后解释的任务赋予必然的存在者。请逐步标出为这个转换提供支持的前提。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "leibniz:work:nature-grace:volume:1",
-          "kind": "chapter",
-          "name": "自然秩序与生物个体",
-          "title": "《自然与恩典的原则》自然秩序与生物个体",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714a.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "自然秩序与生物个体",
-            "summary": "短篇的前半从实体推进到身体、知觉、记忆和理性。",
-            "location": "§§1–6",
-            "closeReading": "留意第4节从简单知觉、记忆到有反省的知觉的切分，可和《单子论》第14节起的层级互相辨明。",
-            "sources": []
-          }
-        },
-        {
-          "id": "leibniz:work:nature-grace:volume:2",
-          "kind": "chapter",
-          "name": "存在的理由与精神秩序",
-          "title": "《自然与恩典的原则》存在的理由与精神秩序",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714a.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "存在的理由与精神秩序",
-            "summary": "问何以有物，讨论充足理由、世界秩序和道德生活。",
-            "location": "§§7–18",
-            "closeReading": "把第7节提出的问题与第8–10节给出的解释分开。末几节讨论受造的精神怎样通过理性理解和参与更广的秩序。",
-            "sources": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "leibniz:work:clarke-correspondence",
-      "title": "莱布尼茨与克拉克通信",
-      "aliases": [
-        "莱布尼茨—克拉克论战",
-        "Leibniz–Clarke Correspondence",
-        "Leibniz Clarke"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "围绕空间、时间、充足理由、上帝与自然作用展开交锋。克拉克以书信回应，使双方使用相同术语时的分歧可以逐段对照。",
-      "source": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1715.pdf",
-      "readingNote": {
-        "title": "莱布尼茨与克拉克通信",
-        "summary": "围绕空间、时间、充足理由、上帝与自然作用展开交锋。克拉克以书信回应，使双方使用相同术语时的分歧可以逐段对照。",
-        "location": "莱布尼茨第三封 §§4–6、第四封 §§3–6、第五封 §47",
-        "closeReading": "从整体平移的例子进入充足理由和不可分辨者同一，再读对方的回信，检验接受绝对空间为何会改变结论。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "leibniz:work:clarke-correspondence:volume:1",
-          "kind": "chapter",
-          "name": "第一至第四轮 · 空间与理由",
-          "title": "《莱布尼茨与克拉克通信》第一至第四轮 · 空间与理由",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1715.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第一至第四轮 · 空间与理由",
-            "summary": "两方说明上帝、宇宙和空间应以什么方式联系。",
-            "location": "第一至第四轮（尤见莱布尼茨第三、四封）",
-            "closeReading": "并读莱布尼茨第三封第4–6节和克拉克的回信：把关系观点、绝对空间观点以及对神行动理由的要求分开。",
-            "sources": []
-          }
-        },
-        {
-          "id": "leibniz:work:clarke-correspondence:volume:2",
-          "kind": "chapter",
-          "name": "第五轮 · 位置、运动与唯一性",
-          "title": "《莱布尼茨与克拉克通信》第五轮 · 位置、运动与唯一性",
-          "location": "",
-          "text": "",
-          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1715.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "第五轮 · 位置、运动与唯一性",
-            "summary": "围绕位置如何由秩序建立、真实运动以及不可分辨者的地位展开细论。",
-            "location": "第五轮（尤见莱布尼茨第五封 §§21–29、47）",
-            "closeReading": "留意置换或整体平移的思想实验保留了哪些关系。比较两方对于换位之后是否出现另一个世界的回答。",
-            "sources": []
-          }
-        }
-      ]
+      "id": "leibniz:work:monadology",
+      "title": "单子论",
+      "aliases": [],
+      "year": "1714",
+      "maturity": "guided",
+      "description": "90 节如钻石般精炼的晚年体系纲要，浓缩单子知觉、充足理由律、前定和谐与恩典之城。",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf",
+      "readingNote": null,
+      "sections": []
     }
   ]
 }

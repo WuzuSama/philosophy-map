@@ -4,85 +4,49 @@
   "shortName": "基提翁的芝诺",
   "latin": "Zeno of Citium",
   "aliases": [
-    "基提乌姆的芝诺",
-    "芝诺（斯多葛）"
+    "斯多葛学派创立者"
   ],
   "born": -334,
   "died": -262,
   "dates": "约前334–约前262",
   "era": "ancient",
+  "domain": "ethics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "斯多葛学派的创立者。他在雅典彩绘柱廊讲学，将逻辑、自然学与伦理学整合为有机整体，提出“顺应自然（即理性）生活”，确立唯有德性本身是善、其余外物皆属无所谓（indifferents）的刚毅伦理。",
   "source": "https://plato.stanford.edu/entries/stoicism/",
-  "color": "#a8b8e8",
-  "featuredWorkTitles": [
-    "第欧根尼·拉尔修《名哲言行录》第七卷"
+  "keywords": [
+    "顺应自然",
+    "德性唯一善",
+    "世界公民"
   ],
   "themes": [
     {
-      "id": "zeno-citium:telos",
-      "title": "合乎自然的生活",
-      "guide": "",
+      "id": "zeno-citium:theme:nature-virtue",
+      "title": "顺应自然与德性自足",
+      "guide": "宇宙由普遍理性（逻各斯）贯通，人的幸福不依赖财富、名声或际遇，而完全在于使自身理性与宇宙自然秩序相一致。",
       "workIds": [
-        "zeno-citium:work:lives"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "zeno-citium:action",
-      "title": "适当行动",
-      "guide": "",
-      "workIds": [
-        "zeno-citium:work:lives"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "zeno-citium:assent-and-knowledge",
-      "title": "表象、同意与确知",
-      "guide": "",
-      "workIds": [
-        "zeno-citium:work:academica-witness"
+        "zeno-citium:work:stoic-fragments"
       ]
     },
     {
-      "id": "zeno-citium:stoic-physics",
-      "title": "质料、主动原理与自然秩序",
-      "guide": "",
+      "id": "zeno-citium:theme:impressions-passions",
+      "title": "把握性表象与情感克制",
+      "guide": "将非理性激情诊断为对表象的错误理性同意，主张借明晰认识与审慎同意培育不动心与内在自由。",
       "workIds": [
-        "zeno-citium:work:lives"
-      ]
-    },
-    {
-      "id": "zeno-citium:stoic-citizenship",
-      "title": "城邦、共同规范与生活形式",
-      "guide": "",
-      "workIds": [
-        "zeno-citium:work:lives"
+        "zeno-citium:work:stoic-fragments"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "zeno-citium:work:lives",
-      "title": "第欧根尼·拉尔修《名哲言行录》第七卷",
+      "id": "zeno-citium:work:stoic-fragments",
+      "title": "理想国与早期斯多葛残篇",
       "aliases": [],
-      "year": "",
+      "year": "约前300",
       "maturity": "guided",
-      "description": "将第七卷中具名归说与斯多葛通说分别标明。",
-      "source": "https://www.attalus.org/old/diogenes7a.html",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "zeno-citium:work:academica-witness",
-      "title": "西塞罗《学园派论辩》的见证",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.attalus.org/cicero/academica2c.html",
+      "description": "勾勒超越城邦壁垒的世界公民理想、理性自然秩序与斯多葛伦理核心命题。",
+      "attribution": "原著散佚，主要经第欧根尼·拉尔修、普鲁塔克与西塞罗保存（SVF）",
       "readingNote": null,
       "sections": []
     }

@@ -1,0 +1,92 @@
+{
+  "id": "gadamer",
+  "name": "汉斯-格奥尔格·伽达默尔",
+  "shortName": "伽达默尔",
+  "latin": "Hans-Georg Gadamer",
+  "aliases": [
+    "加达默尔",
+    "高达美"
+  ],
+  "born": 1900,
+  "died": 2002,
+  "dates": "1900–2002",
+  "era": "twentieth",
+  "domain": "language",
+  "maturity": "deep",
+  "summary": "当代哲学诠释学（解释学）的集大成者。承接海德格尔关于理解之本体论地位的洞见，伽达默尔在《真理与方法》中为“前见”与传统正名，提出“视域融合”“效果历史意识”与对话的语言本体论，捍卫人文理解中无法被自然科学方法穷尽的真理经验。",
+  "source": "https://plato.stanford.edu/entries/gadamer/",
+  "featuredWorkTitles": [
+    "真理与方法"
+  ],
+  "themes": [
+    {
+      "id": "gadamer:theme:prejudice-tradition",
+      "title": "前见正名与效果历史意识",
+      "guide": "反驳启蒙运动“反对一切前见的前见”，指出人总是站在特定历史传统中发问；理解并非跨越时间去复原孤立的作者心理，而是在传统持续发生作用的“效果历史”中展开。",
+      "workIds": [
+        "gadamer:work:truth-and-method"
+      ]
+    },
+    {
+      "id": "gadamer:theme:fusion-horizons",
+      "title": "视域融合、应用与游戏本体论",
+      "guide": "以艺术作品的“游戏”结构破除主观审美意识，并说明真正的理解总包含解释者视域与文本视域的相互碰撞与“视域融合”，且理解始终内含当下的实践应用。",
+      "workIds": [
+        "gadamer:work:truth-and-method"
+      ]
+    },
+    {
+      "id": "gadamer:theme:language-dialogue",
+      "title": "问答逻辑与语言本体论",
+      "guide": "“能被理解的存在就是语言。”一切理解最终采取与文本及他人持续问答对话的形式，语言不是主体操纵的工具，而是世界向我们敞开的普遍媒介。",
+      "workIds": [
+        "gadamer:work:truth-and-method",
+        "gadamer:work:philosophical-hermeneutics"
+      ]
+    }
+  ],
+  "works": [
+    {
+      "id": "gadamer:work:truth-and-method",
+      "title": "真理与方法",
+      "aliases": [],
+      "year": "1960",
+      "maturity": "deep",
+      "description": "哲学诠释学奠基巨著，分艺术真理、精神科学理解与语言本体论三部，系统论证人文理解的真理经验超越单纯的方法论控制。",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "gadamer:work:truth-and-method:sec:rehabilitation-prejudice",
+          "kind": "chapter",
+          "name": "前见、传统与视域融合",
+          "title": "《真理与方法》前见、传统与视域融合",
+          "location": "第2部第2章第1节",
+          "text": "伽达默尔论证历史距离并非理解的障碍，而是筛选真假前见的生产性条件；在解释者向文本提问、文本亦反问解释者的过程中，过去与现在的视域彼此融合。",
+          "editorialPassage": true,
+          "readingNote": null
+        },
+        {
+          "id": "gadamer:work:truth-and-method:sec:being-understood-language",
+          "kind": "chapter",
+          "name": "语言作为诠释学经验的媒介",
+          "title": "《真理与方法》语言作为诠释学经验的媒介",
+          "location": "第3部第1、3章",
+          "text": "阐明理解、解释与语言的内在统一性，并提出名言“能被理解的存在就是语言”，确立诠释学作为普遍哲学视角的地位。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
+    },
+    {
+      "id": "gadamer:work:philosophical-hermeneutics",
+      "title": "哲学诠释学",
+      "aliases": [],
+      "year": "1960–1972/1976",
+      "maturity": "guided",
+      "description": "收录伽达默尔 1960 年代深化诠释学普遍性并与哈贝马斯展开意识形态批判辩论的核心论文。",
+      "readingNote": null,
+      "sections": []
+    }
+  ],
+  "themeRelations": []
+}

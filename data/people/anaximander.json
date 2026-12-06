@@ -4,66 +4,49 @@
   "shortName": "阿那克西曼德",
   "latin": "Anaximander",
   "aliases": [
-    "阿那克西曼陀",
     "阿纳克西曼德"
   ],
   "born": -610,
   "died": -546,
   "dates": "约前610–约前546",
   "era": "ancient",
+  "domain": "metaphysics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "米利都学派最具抽象魄力的思想家。他指出具体元素相互克制，不能充当终极本原，转而提出不具特定性质的“无定者”（apeiron），并首次以几何对称性解释大地悬空不坠。",
   "source": "https://plato.stanford.edu/entries/presocratics/",
-  "color": "#90c6bd",
-  "featuredWorkTitles": [
-    "残篇与证词"
+  "keywords": [
+    "无定者",
+    "对称平衡",
+    "宇宙秩序"
   ],
   "themes": [
     {
-      "id": "anaximander:order",
-      "title": "对立物的时序",
-      "guide": "",
+      "id": "anaximander:theme:apeiron",
+      "title": "无定者与对立生成",
+      "guide": "若本原是水或火等有限元素，其无限性将吞噬其余元素；万物必须生自无定形的“无定者”，并按时间秩序彼此偿还僭越。",
       "workIds": [
-        "anaximander:work:testimony"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "anaximander:earth",
-      "title": "大地的平衡",
-      "guide": "",
-      "workIds": [
-        "anaximander:work:testimony"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "anaximander:celestial-model",
-      "title": "天体与食象",
-      "guide": "",
-      "workIds": [
-        "anaximander:work:testimony"
+        "anaximander:work:on-nature"
       ]
     },
     {
-      "id": "anaximander:life-origins",
-      "title": "生命起源与幼体存活",
-      "guide": "",
+      "id": "anaximander:theme:cosmos-symmetry",
+      "title": "宇宙对称与大地悬空",
+      "guide": "摒弃“大地浮于水上”的支撑预设，主张大地居于宇宙正中、与各方等距，因无任何理由偏向一侧而自然保持静止。",
       "workIds": [
-        "anaximander:work:testimony"
+        "anaximander:work:on-nature"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "anaximander:work:testimony",
-      "title": "残篇与证词",
+      "id": "anaximander:work:on-nature",
+      "title": "论自然（残篇与见证）",
       "aliases": [],
-      "year": "",
+      "year": "约前550",
       "maturity": "guided",
-      "description": "通行 DK 编号将直接引语和后人对学说的报道分开。",
-      "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
+      "description": "阐述“无定者”本原、冷热干湿对立分离的宇宙演化机制，以及生物自湿润环境演化而来的早期自然史假说。",
+      "attribution": "希腊最早散文哲学著作，现仅存辛普里丘斯引录的残篇及后世见证",
       "readingNote": null,
       "sections": []
     }

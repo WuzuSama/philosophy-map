@@ -3,116 +3,60 @@
   "name": "安瑟伦",
   "shortName": "安瑟伦",
   "latin": "Anselm of Canterbury",
-  "aliases": [],
+  "aliases": [
+    "坎特伯雷的安瑟伦"
+  ],
   "born": 1033,
   "died": 1109,
-  "dates": "1033/34–1109",
+  "dates": "1033–1109",
   "era": "medieval",
+  "domain": "religion",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "早期经院辩证神学的奠基者。安瑟伦以“信仰寻求理解”为座右铭，在《宣讲》中提出哲学史上最具争议也最具生命力的纯先验“本体论论证”，从“不可设想比之更伟大者”的概念本身推出上帝必然存在。",
   "source": "https://plato.stanford.edu/entries/anselm/",
-  "color": "#a8b8e8",
-  "featuredWorkTitles": [
-    "宣讲篇",
-    "论自由选择"
+  "keywords": [
+    "本体论论证",
+    "信仰寻求理解"
   ],
   "themes": [
     {
-      "id": "anselm:argument",
-      "title": "从可理解到存在",
-      "guide": "",
+      "id": "anselm:theme:ontological-argument",
+      "title": "上帝存在的本体论论证",
+      "guide": "若“不可设想比之更伟大者”仅存在于理智中而不存在于现实中，我们就能设想一个同时在现实中存在的更伟大者，由此陷入矛盾。此论证引发从高尼罗、阿奎那到笛卡尔、康德的千年辩难。",
       "workIds": [
         "anselm:work:proslogion"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "anselm:choice",
-      "title": "自由和意志的正直",
-      "guide": "",
-      "workIds": [
-        "anselm:work:choice"
-      ],
-      "color": "#90c6bd"
-    },
-    {
-      "id": "anselm:grades-of-goodness",
-      "title": "诸善、尺度与最高善",
-      "guide": "",
-      "workIds": [
-        "anselm:work:monologion"
       ]
     },
     {
-      "id": "anselm:truth-rectitude",
-      "title": "真理、应有功能与正直",
-      "guide": "",
+      "id": "anselm:theme:faith-reason",
+      "title": "信仰寻求理解与自由意志",
+      "guide": "主张理性论证不取代信仰，却能单凭必然理据阐明神圣属性与救赎的合理性。",
       "workIds": [
-        "anselm:work:de-veritate"
-      ]
-    },
-    {
-      "id": "anselm:atonement",
-      "title": "亏欠、补偿与和解",
-      "guide": "",
-      "workIds": [
-        "anselm:work:cur-deus"
+        "anselm:work:monologion",
+        "anselm:work:proslogion"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "anselm:work:proslogion",
-      "title": "宣讲篇",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "沿祈祷中的设问阅读第二至四章，注意设想一个名称与领会它所指的差异。",
-      "source": "https://courses.edx.org/c4x/MITx/24.00x/asset/AnselmProslogion2-5.pdf",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "anselm:work:choice",
-      "title": "论自由选择",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "对话从自由的定义进入持守正直的意志，以下按章定位。",
-      "catalog": "https://plato.stanford.edu/entries/anselm/",
-      "readingNote": null,
-      "sections": []
-    },
-    {
       "id": "anselm:work:monologion",
       "title": "独白",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1076",
+      "maturity": "guided",
+      "description": "不援引圣经权威，仅凭善与存在的等级推理探求最高本原的早期经院名篇。",
       "catalog": "https://plato.stanford.edu/entries/anselm/",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "anselm:work:de-veritate",
-      "title": "论真理",
+      "id": "anselm:work:proslogion",
+      "title": "宣讲",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "anselm:work:cur-deus",
-      "title": "神为何成为人",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://adfonteslibrary.org/work-anselm-cur-deus-homo",
+      "year": "1077–1078",
+      "maturity": "guided",
+      "description": "第二至四章提出著名的上帝存在本体论论证，并附收录同时代修士高尼罗“最完美海岛”反驳及安瑟伦的答辩。",
       "readingNote": null,
       "sections": []
     }

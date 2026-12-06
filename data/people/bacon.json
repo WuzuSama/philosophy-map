@@ -3,55 +3,37 @@
   "name": "培根",
   "shortName": "培根",
   "latin": "Francis Bacon",
-  "aliases": [],
+  "aliases": [
+    "弗朗西斯·培根"
+  ],
   "born": 1561,
   "died": 1626,
   "dates": "1561–1626",
   "era": "modern",
+  "domain": "epistemology",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "近代实验科学方法的号角手。培根猛烈批判亚里士多德三段论只擅长辩论而无助于发现新知，在《新工具》中系统剖析遮蔽人类心智的“四种假象”，提出有组织的观察、反例排除与渐进归纳法，确立“知识就是力量”的现代科学理想。",
   "source": "https://plato.stanford.edu/entries/francis-bacon/",
-  "color": "#a8b8e8",
   "keywords": [
-    "归纳",
-    "实验"
-  ],
-  "featuredWorkTitles": [
     "新工具",
-    "学术的进展"
+    "四假象说",
+    "科学归纳法"
   ],
   "themes": [
     {
-      "id": "bacon:idols-topic",
-      "title": "妨碍自然研究的假象",
-      "guide": "",
+      "id": "bacon:theme:idols",
+      "title": "四种假象与心智祛蔽",
+      "guide": "将人类认识偏见归为种族假象（人性通病）、洞穴假象（个人局限）、市场假象（语言误导）与剧场假象（盲从旧体系），主张科学始于彻底清理偏见。",
       "workIds": [
-        "bacon:work:organum"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "bacon:induction",
-      "title": "用实例排除解释",
-      "guide": "",
-      "workIds": [
-        "bacon:work:organum"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "bacon:kinds-of-learning",
-      "title": "记忆、想象与学问分类",
-      "guide": "",
-      "workIds": [
-        "bacon:work:catalogue-2"
+        "bacon:work:novum-organum"
       ]
     },
     {
-      "id": "bacon:institutions-for-science",
-      "title": "协作、实验与学术制度",
-      "guide": "",
+      "id": "bacon:theme:induction-power",
+      "title": "排除归纳法与科学造福人类",
+      "guide": "反对急于从少量事例跳向宏大公理的简单枚举，提倡用存在表、缺席表与程度表系统排除假因，使自然哲学服务于改善人类境遇。",
       "workIds": [
+        "bacon:work:novum-organum",
         "bacon:work:new-atlantis"
       ]
     }
@@ -59,24 +41,13 @@
   "themeRelations": [],
   "works": [
     {
-      "id": "bacon:work:organum",
+      "id": "bacon:work:novum-organum",
       "title": "新工具",
       "aliases": [],
-      "year": "",
+      "year": "1620",
       "maturity": "guided",
-      "description": "第一卷以格言批评匆忙概括，第二卷用热的研究展示表格、排除和初步判断。",
+      "description": "以格言体裁重塑科学方法论：第一卷批判旧学并阐述四假象说，第二卷以“热的本性”为例示范系统排除归纳法。",
       "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1432/Bacon_0415_EBk_v6.0.pdf",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "bacon:work:catalogue-2",
-      "title": "学术的进展",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.gutenberg.org/files/5500/5500-h/5500-h.htm",
       "readingNote": null,
       "sections": []
     },
@@ -84,9 +55,9 @@
       "id": "bacon:work:new-atlantis",
       "title": "新大西岛",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1627",
+      "maturity": "guided",
+      "description": "未竟科学乌托邦名篇，构想由“所罗门之宫”有组织开展集体实验研究，直接启发英国皇家学会的创立。",
       "source": "https://en.wikisource.org/wiki/The_Harvard_Classics_Vol._3/The_New_Atlantis",
       "readingNote": null,
       "sections": []

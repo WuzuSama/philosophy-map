@@ -2,68 +2,50 @@
   "id": "elisabeth",
   "name": "波希米亚的伊丽莎白",
   "shortName": "波希米亚的伊丽莎白",
-  "latin": "Elisabeth of Bohemia",
+  "latin": "Princess Elisabeth of Bohemia",
   "aliases": [
-    "伊丽莎白公主",
-    "伊莉莎白",
-    "波希米亚公主"
+    "伊丽莎白公主"
   ],
   "born": 1618,
   "died": 1680,
   "dates": "1618–1680",
   "era": "modern",
+  "domain": "mind",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "17 世纪最敏锐的心身问题批判者。她在与笛卡尔的著名哲学通信中直击二元论命门：毫无广延的纯思维灵魂究竟如何触碰并推动遵循接触力学规律的物质身体？同时她也在流亡逆境中发展出深沉的实践伦理反思。",
   "source": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
-  "color": "#d9a8bc",
-  "featuredWorkTitles": [
-    "与笛卡尔通信"
+  "keywords": [
+    "心身交互难题",
+    "与笛卡尔通信",
+    "德性与处境"
   ],
   "themes": [
     {
-      "id": "elisabeth:interaction",
-      "title": "非广延心灵如何动身",
-      "guide": "",
+      "id": "elisabeth:theme:interaction-problem",
+      "title": "心身因果交互反例",
+      "guide": "精准追问非广延心灵如何推动广延身体，迫使笛卡尔承认心身结合是不同于纯心与纯物的“第三种原始概念”，并直接催生了《灵魂的激情》。",
       "workIds": [
-        "elisabeth:work:letters"
+        "elisabeth:work:correspondence"
       ]
     },
     {
-      "id": "elisabeth:passion",
-      "title": "疾病、激情与行动能力",
-      "guide": "",
+      "id": "elisabeth:theme:virtue-adversity",
+      "title": "逆境处境与情感伦理",
+      "guide": "对照斯多葛塞涅卡的理想，坦诚指出肉体病痛与流亡悲剧真实制约着理智清明，质疑脱离具体境遇的纯粹意志自足说。",
       "workIds": [
-        "elisabeth:work:letters"
-      ],
-      "color": "#b4c594"
-    },
-    {
-      "id": "elisabeth:virtue-and-happiness",
-      "title": "德性、幸福与对处境的认识",
-      "guide": "",
-      "workIds": [
-        "elisabeth:work:letters"
-      ]
-    },
-    {
-      "id": "elisabeth:princely-counsel",
-      "title": "君主建议与统治情势",
-      "guide": "",
-      "workIds": [
-        "elisabeth:work:letters"
+        "elisabeth:work:correspondence"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "elisabeth:work:letters",
-      "title": "与笛卡尔通信",
+      "id": "elisabeth:work:correspondence",
+      "title": "与笛卡尔的哲学通信",
       "aliases": [],
-      "year": "",
+      "year": "1643–1649",
       "maturity": "guided",
-      "description": "每封信分别标明写信者和月份；1643 年的往复与 1645 年的伦理讨论构成不同论证。",
-      "source": "https://www.earlymoderntexts.com/assets/pdfs/descartes1643.pdf",
+      "description": "围绕心身交互机制、激情生理学、塞涅卡《论幸福生活》与政治现实展开的高水准近代哲学对话。",
       "readingNote": null,
       "sections": []
     }

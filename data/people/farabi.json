@@ -2,81 +2,62 @@
   "id": "farabi",
   "name": "法拉比",
   "shortName": "法拉比",
-  "latin": "Abū Naṣr al-Fārābī",
+  "latin": "Al-Farabi",
   "aliases": [
-    "法拉比",
     "阿尔法拉比",
-    "al-Farabi"
+    "第二导师"
   ],
   "born": 870,
   "died": 950,
   "dates": "约870–950",
   "era": "medieval",
+  "domain": "religion",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "伊斯兰哲学奠基人，被阿拉伯学术传统尊为仅次于亚里士多德的“第二导师”。法拉比融会柏拉图政治哲学、亚里士多德逻辑与新柏拉图主义宇宙流溢论，将先知启示与哲学理性纳入统一的“美德之城”架构。",
   "source": "https://plato.stanford.edu/entries/al-farabi/",
-  "color": "#90c6bd",
-  "featuredWorkTitles": [
-    "理想城邦居民的意见",
-    "宗教书"
+  "keywords": [
+    "第二导师",
+    "美德之城",
+    "理智流溢"
   ],
   "themes": [
     {
-      "id": "farabi:community",
-      "title": "为什么需要城邦",
-      "guide": "",
+      "id": "farabi:theme:virtuous-city",
+      "title": "美德之城与先知政治哲学",
+      "guide": "仿效柏拉图《理想国》构建以实现共同幸福为目标的“美德之城”，论证最高立法者兼备哲学理性证明与向大众传达真理的先知想象力。",
       "workIds": [
-        "farabi:work:city"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "farabi:teaching",
-      "title": "证明、想象与共同教育",
-      "guide": "",
-      "workIds": [
-        "farabi:work:religion"
+        "farabi:work:virtuous-city"
       ]
     },
     {
-      "id": "farabi:first-existent",
-      "title": "第一存在者与诸层理智",
-      "guide": "",
+      "id": "farabi:theme:intellect-emanation",
+      "title": "十重理智流溢与科学分类",
+      "guide": "结合新柏拉图主义流溢与亚里士多德天球论，说明人类理智如何与“主动理智”结合获得真知，并系统规划语言、逻辑与政治诸学科。",
       "workIds": [
-        "farabi:work:city"
-      ]
-    },
-    {
-      "id": "farabi:law-and-jurisprudence",
-      "title": "立法、法学与新情势",
-      "guide": "",
-      "workIds": [
-        "farabi:work:religion"
+        "farabi:work:virtuous-city",
+        "farabi:work:enumeration"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "farabi:work:city",
-      "title": "理想城邦居民的意见",
+      "id": "farabi:work:virtuous-city",
+      "title": "美德之城居民的观点",
       "aliases": [],
-      "year": "",
+      "year": "约940",
       "maturity": "guided",
-      "description": "关于人的需要、共同生活和优良城邦的论述位于本书后部，不同版本分章各异。",
-      "catalog": "https://plato.stanford.edu/entries/al-farabi/",
+      "description": "法拉比代表作，从第一因流溢宇宙论一直铺展至人类灵魂、先知启示与理想政治共同体结构。",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "farabi:work:religion",
-      "title": "宗教书",
+      "id": "farabi:work:enumeration",
+      "title": "科学分类论",
       "aliases": [],
-      "year": "",
+      "year": "约945",
       "maturity": "guided",
-      "description": "开篇从共同体的意见与行动界定宗教，后文探讨哲学、立法与教育的关系。",
-      "source": "https://fphil.uniba.sk/fileadmin/fif/katedry_pracoviska/kfdf/Personal/Chabada/Literatura/ALFARABI-The_Book_of_Religion-24-35.pdf",
-      "catalog": "https://plato.stanford.edu/entries/al-farabi/",
+      "description": "系统界定语言学、逻辑、数学、自然学、形而上学与政治法学的关系，传入拉丁世界后深远影响中世纪大学学科体系。",
       "readingNote": null,
       "sections": []
     }

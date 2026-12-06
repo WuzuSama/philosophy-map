@@ -2,195 +2,66 @@
   "id": "avicenna",
   "name": "伊本·西那",
   "shortName": "伊本·西那",
-  "latin": "Ibn Sīnā · Avicenna",
+  "latin": "Avicenna (Ibn Sina)",
   "aliases": [
-    "阿维森纳",
-    "伊本西那"
+    "阿维森纳"
   ],
   "born": 975,
   "died": 1037,
-  "dates": "约10世纪70年代–1037",
+  "dates": "约975–1037",
   "era": "medieval",
-  "maturity": "guided",
-  "summary": "",
+  "domain": "metaphysics",
+  "maturity": "catalog",
+  "summary": "中世纪最具原创力的体系哲学家与医学家。伊本·西那提出“本质与存在之分”与“必然存在者”证明，并以著名的“悬空之人”思想实验论证灵魂的自我意识独立于肉身感觉，同时深刻塑造了伊斯兰与拉丁经院形而上学。",
   "source": "https://plato.stanford.edu/entries/ibn-sina/",
-  "color": "#a9c5df",
   "keywords": [
     "本质与存在",
-    "灵魂"
-  ],
-  "featuredWorkTitles": [
-    "治疗论"
+    "必然存在者",
+    "悬空之人"
   ],
   "themes": [
     {
-      "id": "avicenna:self-senses",
-      "title": "灵魂、自我与内感",
-      "guide": "",
+      "id": "avicenna:theme:essence-existence",
+      "title": "本质与存在之分及必然存在者",
+      "guide": "除上帝外，一切受造物的“是什么”（本质）都不包含“实际存在”；唯有自身即必然存在者（Wajib al-Wujud）赋予一切偶然存在者以实在。",
       "workIds": [
-        "avicenna:work:healing-soul"
+        "avicenna:work:healing",
+        "avicenna:work:remarks"
       ]
     },
     {
-      "id": "avicenna:being-necessity",
-      "title": "本质、存在与必然",
-      "guide": "",
+      "id": "avicenna:theme:flying-man",
+      "title": "悬空之人与灵魂独立自知",
+      "guide": "设想一位被瞬间创生、悬于虚空且隔绝一切感官接触的人：他虽不知肢体存在，却仍直接确证“自我存在”——比笛卡尔早六百年预告心身二元论。",
       "workIds": [
-        "avicenna:work:healing-metaphysics"
-      ],
-      "color": "#bfb0dc"
-    },
-    {
-      "id": "avicenna:demonstration-experience",
-      "title": "证明、重复经验与因果知识",
-      "guide": "",
-      "workIds": [
-        "avicenna:work:healing-demonstration",
-        "avicenna:catalog:%E6%B2%BB%E7%96%97%E8%AE%BA"
-      ]
-    },
-    {
-      "id": "avicenna:intellect-prophecy",
-      "title": "理智、中项与预言性立法",
-      "guide": "",
-      "workIds": [
-        "avicenna:work:healing-soul"
+        "avicenna:work:healing",
+        "avicenna:work:remarks"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "avicenna:work:healing-soul",
-      "title": "治疗论·论灵魂",
+      "id": "avicenna:work:healing",
+      "title": "治疗论",
       "aliases": [
-        "不治之书·论灵魂",
-        "The Psychology of the Book of Healing",
-        "飞人"
+        "医治论",
+        "Kitab al-Shifa"
       ],
-      "year": "",
-      "maturity": "deep",
-      "description": "以灵魂的界定与个体的意识为起点，解释感觉、想象、估量以及人的理解。",
-      "source": "https://wmit-pages-prod.s3.amazonaws.com/wp-content/uploads/sites/283/2022/06/12145805/avicenna2.pdf",
-      "readingNote": {
-        "title": "治疗论·论灵魂",
-        "summary": "以灵魂的界定与个体的意识为起点，解释感觉、想象、估量以及人的理解。",
-        "location": "第一卷第1、5章",
-        "closeReading": "先看人在什么条件下知道自己存在，再读人如何利用来自外界的材料。两个问题中的「自我」和「表象」承担不同论证任务。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "avicenna:work:healing-soul:volume:1",
-          "kind": "chapter",
-          "name": "灵魂的界定与悬空者",
-          "title": "《治疗论·论灵魂》灵魂的界定与悬空者",
-          "location": "",
-          "text": "",
-          "reference": "https://wmit-pages-prod.s3.amazonaws.com/wp-content/uploads/sites/283/2022/06/12145805/avicenna2.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "灵魂的界定与悬空者",
-            "summary": "从有机身体的生命活动转入直接的自我意识。",
-            "location": "第一卷第1章",
-            "closeReading": "沿设想一步步拿掉外部接触。把仍被承认的自我存在同设想明确排除的身体知觉分别记下来。",
-            "sources": []
-          }
-        },
-        {
-          "id": "avicenna:work:healing-soul:volume:2",
-          "kind": "chapter",
-          "name": "感觉资料如何交给内部官能",
-          "title": "《治疗论·论灵魂》感觉资料如何交给内部官能",
-          "location": "",
-          "text": "",
-          "reference": "https://wmit-pages-prod.s3.amazonaws.com/wp-content/uploads/sites/283/2022/06/12145805/avicenna2.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "感觉资料如何交给内部官能",
-            "summary": "由感官各自的输入通向保存、组合以及对非感性意向的把握。",
-            "location": "第一卷第5章",
-            "closeReading": "以羊遇见狼为例，将外形、先前保存的表象、对危险的察觉和逃避动作分别标注。",
-            "sources": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "avicenna:work:healing-metaphysics",
-      "title": "治疗论·形而上学",
-      "aliases": [
-        "治疗之书·神学",
-        "The Metaphysics of The Healing",
-        "Ilāhiyyāt"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "以作为存在者的存在者为对象，考察可能与必然、原因和第一原理。",
-      "source": "https://press.uchicago.edu/ucp/books/book/distributed/M/bo3622795.html",
-      "readingNote": {
-        "title": "治疗论·形而上学",
-        "summary": "以作为存在者的存在者为对象，考察可能与必然、原因和第一原理。",
-        "location": "第一卷第6章，第八卷第1–3章",
-        "closeReading": "先区分就自身必然和由他物必然，再追问由后者构成的集合是否还需要解释。比对所用译本时检查第八卷摘录的范围。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "avicenna:work:healing-metaphysics:volume:1",
-          "kind": "chapter",
-          "name": "必然与可能",
-          "title": "《治疗论·形而上学》必然与可能",
-          "location": "",
-          "text": "",
-          "reference": "https://wmit-pages-prod.s3.amazonaws.com/wp-content/uploads/sites/283/2022/06/12145806/avicenna1.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "必然与可能",
-            "summary": "把考察事物自身和考察它与原因的关系分开。",
-            "location": "第一卷第6章",
-            "closeReading": "先分别给出一项可存在事物的定义和它确实存在的理由，再检查后一问题为何需要添加因果前提。",
-            "sources": []
-          }
-        },
-        {
-          "id": "avicenna:work:healing-metaphysics:volume:2",
-          "kind": "chapter",
-          "name": "必要者与因果系列",
-          "title": "《治疗论·形而上学》必要者与因果系列",
-          "location": "",
-          "text": "",
-          "reference": "https://wmit-pages-prod.s3.amazonaws.com/wp-content/uploads/sites/283/2022/06/12145806/avicenna1.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "必要者与因果系列",
-            "summary": "追问一系列因他物必然的事物是否充分说明系列的存在。",
-            "location": "第八卷第1–3章",
-            "closeReading": "区分第一原因在解释次序上的优先和发生时间早于其他事物。必然者论证主要需要前一种优先。",
-            "sources": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "avicenna:work:healing-demonstration",
-      "title": "治疗论·证明篇",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "约1020–1027",
+      "maturity": "guided",
+      "description": "卷帙浩繁的哲学百科全书，涵盖逻辑、自然学、心理学（含“悬空之人”论证）与形而上学（本质与存在论）。",
       "catalog": "https://plato.stanford.edu/entries/ibn-sina/",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "avicenna:catalog:%E6%B2%BB%E7%96%97%E8%AE%BA",
-      "title": "治疗论",
+      "id": "avicenna:work:remarks",
+      "title": "指示与提醒",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://plato.stanford.edu/entries/ibn-sina/",
+      "year": "约1030",
+      "maturity": "guided",
+      "description": "晚年精炼哲思之作，集中展示必然存在论证、因果必然性与理智沉思的阶梯。",
       "readingNote": null,
       "sections": []
     }

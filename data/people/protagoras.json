@@ -3,87 +3,50 @@
   "name": "普罗泰戈拉",
   "shortName": "普罗泰戈拉",
   "latin": "Protagoras",
-  "aliases": [],
+  "aliases": [
+    "阿布德拉的普罗泰戈拉"
+  ],
   "born": -490,
   "died": -420,
   "dates": "约前490–约前420",
   "era": "ancient",
+  "domain": "epistemology",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "希腊智者运动最具分量的代表人物。他以“人是万物的尺度”挑起认识论相对主义的经典论战，并从公共教化与城邦德性的角度论证政治技艺可以普遍传授。",
   "source": "https://plato.stanford.edu/entries/sophists/",
-  "color": "#e6bd86",
-  "featuredWorkTitles": [
-    "柏拉图《泰阿泰德篇》的见证",
-    "柏拉图《普罗泰戈拉篇》的见证"
+  "keywords": [
+    "人是万物的尺度",
+    "相对主义",
+    "公民技艺"
   ],
   "themes": [
     {
-      "id": "protagoras:measure-topic",
-      "title": "人是尺度",
-      "guide": "",
+      "id": "protagoras:theme:measure",
+      "title": "人是万物的尺度与相对主义",
+      "guide": "同一阵风对甲寒冷、对乙温暖，现象之真相对于感知者而成立——柏拉图在《泰阿泰德篇》中由此展开“知识即知觉”的深度反驳。",
       "workIds": [
-        "protagoras:work:theaetetus"
-      ],
-      "color": "#b4c594"
-    },
-    {
-      "id": "protagoras:city",
-      "title": "政治德性与教育",
-      "guide": "",
-      "workIds": [
-        "protagoras:work:protagoras"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "protagoras:opposing-speeches",
-      "title": "对立论说与公共说服",
-      "guide": "",
-      "workIds": [
-        "protagoras:work:protagoras-fragments"
+        "protagoras:work:truth"
       ]
     },
     {
-      "id": "protagoras:gods-and-limits",
-      "title": "关于神的知识限度",
-      "guide": "",
+      "id": "protagoras:theme:civic-virtue",
+      "title": "公民德性与可教性",
+      "guide": "主张政治与道德并非贵族天生的神秘禀赋，而是依托法律、礼俗与公共教育在城邦生活中习得的共同技艺。",
       "workIds": [
-        "protagoras:work:protagoras-fragments"
+        "protagoras:work:truth"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "protagoras:work:theaetetus",
-      "title": "柏拉图《泰阿泰德篇》的见证",
+      "id": "protagoras:work:truth",
+      "title": "真理篇与智者传述（残篇）",
       "aliases": [],
-      "year": "",
+      "year": "约前440",
       "maturity": "guided",
-      "description": "对话既转述尺度说，也安排为它辩护和反驳的发言。",
-      "source": "https://classics.mit.edu/Plato/theatu.html",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "protagoras:work:protagoras",
-      "title": "柏拉图《普罗泰戈拉篇》的见证",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "「大演说」把神话叙事和对惩罚、教育的论证连在一起。",
-      "catalog": "https://plato.stanford.edu/entries/sophists/",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "protagoras:work:protagoras-fragments",
-      "title": "普罗泰戈拉残篇与传述",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://plato.stanford.edu/entries/protagoras/",
+      "description": "保存“人是万物的尺度”、神明不可知论以及关于城邦政治德性普遍分配的经典神话与论证。",
+      "attribution": "原著失传，核心命题见柏拉图《泰阿泰德篇》《普罗泰戈拉篇》与塞克斯都引述",
       "readingNote": null,
       "sections": []
     }

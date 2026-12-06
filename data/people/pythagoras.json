@@ -4,78 +4,49 @@
   "shortName": "毕达哥拉斯",
   "latin": "Pythagoras",
   "aliases": [
-    "毕达哥拉"
+    "萨摩斯的毕达哥拉斯"
   ],
   "born": -570,
-  "died": -490,
-  "dates": "约前570–约前490",
+  "died": -495,
+  "dates": "约前570–约前495",
   "era": "ancient",
+  "domain": "metaphysics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "集哲学学派、宗教共同体与数学传统于一身的早期思想核心。毕达哥拉斯及其追随者把数的比例和谐视为宇宙秩序与音乐律动的本质，并将哲学确立为净化灵魂的生活方式。",
   "source": "https://plato.stanford.edu/entries/pythagoras/",
-  "color": "#90c6bd",
-  "featuredWorkTitles": [
-    "早期证词与诗歌残篇",
-    "亚里士多德论毕达哥拉斯派"
+  "keywords": [
+    "数",
+    "和谐",
+    "灵魂轮回"
   ],
   "themes": [
     {
-      "id": "pythagoras:life",
-      "title": "灵魂与生活方式",
-      "guide": "",
+      "id": "pythagoras:theme:number-harmony",
+      "title": "数理比例与宇宙和谐",
+      "guide": "从弦长整数比决定音程和谐出发，主张事物的可理解结构根植于限定与无定形的数理比例，开启西方数学化自然观的先河。",
       "workIds": [
-        "pythagoras:work:witness"
-      ],
-      "color": "#b4c594"
-    },
-    {
-      "id": "pythagoras:number-topic",
-      "title": "学派与数的解释",
-      "guide": "",
-      "workIds": [
-        "pythagoras:work:school",
-        "pythagoras:work:witness"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "pythagoras:discipline-custom",
-      "title": "仪式、沉默与生活训练",
-      "guide": "",
-      "workIds": [
-        "pythagoras:work:witness"
+        "pythagoras:work:tradition"
       ]
     },
     {
-      "id": "pythagoras:teaching-community",
-      "title": "教师、追随者与传承",
-      "guide": "",
+      "id": "pythagoras:theme:soul-way-of-life",
+      "title": "灵魂轮回与哲学生活",
+      "guide": "相信灵魂不朽与转生轮回，通过节制、静观与数理研习净化灵魂，深刻影响了柏拉图《斐多篇》与《蒂迈欧篇》。",
       "workIds": [
-        "pythagoras:work:witness"
+        "pythagoras:work:tradition"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "pythagoras:work:witness",
-      "title": "早期证词与诗歌残篇",
+      "id": "pythagoras:work:tradition",
+      "title": "毕达哥拉斯早期见证与学派文献",
       "aliases": [],
-      "year": "",
+      "year": "前6–前5世纪（后世整理）",
       "maturity": "guided",
-      "description": "早期目击材料很少，色诺芬尼的讽刺诗和后世学派记载须分别看待。",
-      "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "pythagoras:work:school",
-      "title": "亚里士多德论毕达哥拉斯派",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "《形而上学》第一卷第五章明确以群体为叙述对象。",
-      "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+      "description": "记录早期毕达哥拉斯共同体的灵魂轮回教义、数理和谐论、宇宙秩序观与生活戒律。",
+      "attribution": "本人未著书，需区分早期证词与菲洛劳斯等后学归说",
       "readingNote": null,
       "sections": []
     }

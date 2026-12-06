@@ -1,0 +1,102 @@
+{
+  "id": "carnap",
+  "name": "鲁道夫·卡尔纳普",
+  "shortName": "卡尔纳普",
+  "latin": "Rudolf Carnap",
+  "aliases": [
+    "卡尔纳普"
+  ],
+  "born": 1891,
+  "died": 1970,
+  "dates": "1891–1970",
+  "era": "twentieth",
+  "domain": "language",
+  "maturity": "deep",
+  "summary": "维也纳学派逻辑经验主义的核心领袖。卡尔纳普运用现代数理逻辑重构科学知识体系，通过“语言的逻辑句法”、宽容原则与语言框架的内外问题区分，试图以精确的形式分析取代传统形而上学争论，也是蒯因《经验论的两个教条》的直接对话者。",
+  "source": "https://plato.stanford.edu/entries/carnap/",
+  "featuredWorkTitles": [
+    "世界的逻辑构造",
+    "意义与必然性"
+  ],
+  "themes": [
+    {
+      "id": "carnap:theme:logical-empiricism",
+      "title": "逻辑构造与拒斥形而上学",
+      "guide": "借助弗雷格与罗素的逻辑工具，尝试从直接经验构造全部科学概念系统，并论证缺乏经验可检验性或违反逻辑句法的形而上学陈述在认知上无意义。",
+      "workIds": [
+        "carnap:work:aufbau",
+        "carnap:work:elimination-metaphysics"
+      ]
+    },
+    {
+      "id": "carnap:theme:syntax-tolerance",
+      "title": "逻辑句法与宽容原则",
+      "guide": "逻辑中没有道德禁令：人人可以自由构造自己的语言形式与推演规则，唯一的要求是把规则说清楚；哲学由此转化为对科学语言结构的元理论分析。",
+      "workIds": [
+        "carnap:work:logical-syntax"
+      ]
+    },
+    {
+      "id": "carnap:theme:frameworks",
+      "title": "语言框架、分析/综合与内外问题",
+      "guide": "区分语言框架内部的是非真假问题（如“是否存在大于100的素数”）与采纳某种框架的外部实用选择，以此回应本体论承诺与分析/综合划分之争。",
+      "workIds": [
+        "carnap:work:meaning-and-necessity"
+      ]
+    }
+  ],
+  "works": [
+    {
+      "id": "carnap:work:aufbau",
+      "title": "世界的逻辑构造",
+      "aliases": [],
+      "year": "1928",
+      "maturity": "guided",
+      "description": "以关系逻辑尝试自下而上构造心理、物理与文化对象的知识大厦，是逻辑经验主义最具雄心的早期代表作。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "carnap:work:elimination-metaphysics",
+      "title": "通过语言的逻辑分析清除形而上学",
+      "aliases": [],
+      "year": "1932",
+      "maturity": "guided",
+      "description": "维也纳学派著名宣言式论文，以海德格尔“无本身无化”为例剖析语法表象如何制造伪陈述，并将形而上学归为类似音乐的人生情感表达。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "carnap:work:logical-syntax",
+      "title": "语言的逻辑句法",
+      "aliases": [],
+      "year": "1934",
+      "maturity": "guided",
+      "description": "提出著名的“宽容原则”，系统发展人工形式语言的元逻辑研究，影响深远。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "carnap:work:meaning-and-necessity",
+      "title": "意义与必然性",
+      "aliases": [],
+      "year": "1947/1956",
+      "maturity": "deep",
+      "description": "转向逻辑语义学并提出内涵/外延方法；1950 年附录《经验论、语义学与本体论》以“内部问题/外部问题”区分回应本体论质疑。",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "carnap:work:meaning-and-necessity:sec:eso",
+          "kind": "chapter",
+          "name": "经验论、语义学与本体论",
+          "title": "《意义与必然性》经验论、语义学与本体论",
+          "location": "1956 年增订版附录 A",
+          "text": "卡尔纳普论证承认数、性质或命题等抽象实体只需采纳相应语言框架即可在框架内部作出肯定回答，而是否采纳该框架只是效率与简便性的实用抉择，而非形而上学事实发现。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
+    }
+  ],
+  "themeRelations": []
+}

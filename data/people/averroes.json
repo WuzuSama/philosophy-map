@@ -2,66 +2,49 @@
   "id": "averroes",
   "name": "阿威罗伊",
   "shortName": "阿威罗伊",
-  "latin": "Ibn Rushd · Averroes",
+  "latin": "Averroes (Ibn Rushd)",
   "aliases": [
     "伊本·鲁世德",
-    "阿威罗厄斯"
+    "大注疏家"
   ],
   "born": 1126,
   "died": 1198,
   "dates": "1126–1198",
   "era": "medieval",
-  "maturity": "guided",
-  "summary": "",
+  "domain": "metaphysics",
+  "maturity": "catalog",
+  "summary": "西方中世纪尊称的“大注疏家”。阿威罗伊一方面以长篇注疏将纯正亚里士多德哲学重新引入拉丁欧洲，一方面在《矛盾的矛盾》中正面反击安萨里，论证哲学证明与宗教律法出于同一真理、互不违背。",
   "source": "https://plato.stanford.edu/entries/ibn-rushd/",
-  "color": "#a9c5df",
   "keywords": [
-    "理智",
-    "注疏"
-  ],
-  "featuredWorkTitles": [
-    "对《论灵魂》的大注疏"
+    "大注疏家",
+    "哲学与律法和谐",
+    "理智统一性"
   ],
   "themes": [
     {
-      "id": "averroes:proof-interpretation",
-      "title": "证明、律法与经文解释",
-      "guide": "",
+      "id": "averroes:theme:truth-harmony",
+      "title": "哲学证明与启示律法的和谐",
+      "guide": "“真理不与真理相矛盾”——当经文字面与严格哲学证明冲突时，学者须依理性作寓言释义，但不可强求大众放弃形象信仰。",
       "workIds": [
-        "averroes:work:decisive-treatise"
+        "averroes:work:decisive-treatise",
+        "averroes:work:incoherence-incoherence"
       ]
     },
     {
-      "id": "averroes:intellect-universal",
-      "title": "想象、理智与普遍知识",
-      "guide": "",
+      "id": "averroes:theme:causality-defense",
+      "title": "捍卫自然因果与大注疏传统",
+      "guide": "反击安萨里偶因论，指出否认事物具有稳定自然本性与因果效力，将彻底摧毁人类知识与科学本身。",
       "workIds": [
-        "averroes:work:long-de-anima"
-      ],
-      "color": "#bfb0dc"
-    },
-    {
-      "id": "averroes:natural-causation",
-      "title": "自然因果、知识与反驳",
-      "guide": "",
-      "workIds": [
-        "averroes:work:incoherence-of-incoherence"
+        "averroes:work:incoherence-incoherence",
+        "averroes:work:de-anima-commentary"
       ]
     },
     {
-      "id": "averroes:eternity-creation",
-      "title": "永恒、创造与争论中的词义",
-      "guide": "",
+      "id": "averroes:theme:unity-of-intellect",
+      "title": "人类可能理智的统一性争议",
+      "guide": "诠释亚里士多德《论灵魂》时提出全人类共享唯一分离的“质料理智”，此说传入巴黎大学后震动拉丁经院界，引发阿奎那专著反驳。",
       "workIds": [
-        "averroes:work:decisive-treatise"
-      ]
-    },
-    {
-      "id": "averroes:political-education",
-      "title": "德性的教育与城邦角色",
-      "guide": "",
-      "workIds": [
-        "averroes:work:republic-commentary"
+        "averroes:work:de-anima-commentary"
       ]
     }
   ],
@@ -69,137 +52,35 @@
   "works": [
     {
       "id": "averroes:work:decisive-treatise",
-      "title": "决定性论述",
-      "aliases": [
-        "决定性的论述",
-        "哲学与宗教的协调",
-        "Decisive Treatise",
-        "Faṣl al-maqāl"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "在法学的问法下说明哲学是否受到律法许可或要求，并讨论不同论证方式及解释资格。",
-      "source": "https://iberian-connections.yale.edu/wp-content/uploads/2019/08/Averroes-DecisiveTreatise.pdf",
-      "readingNote": {
-        "title": "决定性论述",
-        "summary": "在法学的问法下说明哲学是否受到律法许可或要求，并讨论不同论证方式及解释资格。",
-        "location": "§§1–10、11–18、24–30",
-        "closeReading": "从这是何种法学问题读起，再检查什么条件才允许解释。讨论解释资格时要看他把论证方式同不同读者如何联系。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "averroes:work:decisive-treatise:volume:1",
-          "kind": "chapter",
-          "name": "从律法的要求进入证明",
-          "title": "《决定性论述》从律法的要求进入证明",
-          "location": "",
-          "text": "",
-          "reference": "https://iberian-connections.yale.edu/wp-content/uploads/2019/08/Averroes-DecisiveTreatise.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "从律法的要求进入证明",
-            "summary": "由审视存在者的要求推进到推理及其技术。",
-            "location": "§§1–10",
-            "closeReading": "依次记录研究的目的、要求使用推理的经文理由和借用先人论证技术的理由。",
-            "sources": []
-          }
-        },
-        {
-          "id": "averroes:work:decisive-treatise:volume:2",
-          "kind": "chapter",
-          "name": "表义、解释与受众",
-          "title": "《决定性论述》表义、解释与受众",
-          "location": "",
-          "text": "",
-          "reference": "https://iberian-connections.yale.edu/wp-content/uploads/2019/08/Averroes-DecisiveTreatise.pdf",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "表义、解释与受众",
-            "summary": "解释怎样在证明与字面义之间发生，论证条件和读者资格如何改变。",
-            "location": "§§11–30",
-            "closeReading": "并读关于真理相契合的原则与限制传播解释的段落，分清内部解释是否成立和它能否公开。",
-            "sources": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "averroes:work:long-de-anima",
-      "title": "亚里士多德《论灵魂》大注",
-      "aliases": [
-        "Long Commentary on the De Anima",
-        "论灵魂大注",
-        "对《论灵魂》的大注疏"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "逐段解释感觉、想象、能动理智和质料理智。第三卷第五评注追问普遍的可理解内容如何与个体经验相连。",
-      "source": "https://revistas.ucm.es/index.php/ASHF/es/article/download/ASHF0505110065A/4708/5635",
-      "catalog": "https://plato.stanford.edu/entries/ibn-rushd/",
-      "readingNote": {
-        "title": "亚里士多德《论灵魂》大注",
-        "summary": "逐段解释感觉、想象、能动理智和质料理智。第三卷第五评注追问普遍的可理解内容如何与个体经验相连。",
-        "location": "第三卷第5、20评注",
-        "closeReading": "借亚里士多德《论灵魂》第三卷第4–5章检视阿威罗伊新增的回答。所链资料为带有拉丁文依据说明的西译选段。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "averroes:work:long-de-anima:volume:1",
-          "kind": "chapter",
-          "name": "可能接受一切形式的理智",
-          "title": "《亚里士多德《论灵魂》大注》可能接受一切形式的理智",
-          "location": "",
-          "text": "",
-          "reference": "https://revistas.ucm.es/index.php/ASHF/es/article/download/ASHF0505110065A/4708/5635",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "可能接受一切形式的理智",
-            "summary": "论证接受普遍可理解形式的能力何以需要独特的地位。",
-            "location": "第三卷第5评注",
-            "closeReading": "沿着对照可能理智与感觉器官的步骤，检查用「质料」时保留了何种接收作用，而它为什么无须是一块物质。",
-            "sources": []
-          }
-        },
-        {
-          "id": "averroes:work:long-de-anima:volume:2",
-          "kind": "chapter",
-          "name": "想象、普遍性与个体经验",
-          "title": "《亚里士多德《论灵魂》大注》想象、普遍性与个体经验",
-          "location": "",
-          "text": "",
-          "reference": "https://revistas.ucm.es/index.php/ASHF/es/article/download/ASHF0505110065A/4708/5635",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "想象、普遍性与个体经验",
-            "summary": "由个体的表象说明可理解内容形成的条件，再看能动理智的地位。",
-            "location": "第三卷第5、20评注",
-            "closeReading": "对照作为内容根据的个体表象和承载已成为普遍对象之形式的理智，写清解释中各自负责的关系。",
-            "sources": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "averroes:work:incoherence-of-incoherence",
-      "title": "不连贯的不连贯",
+      "title": "决定性论文",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://muslimphilosophy.com/ir/tt/index.html",
+      "year": "约1179",
+      "maturity": "guided",
+      "description": "以法学家与哲学家双重身份论证研习哲学不仅是律法所允许，对具论证能力者甚至是宗教义务。",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "averroes:work:republic-commentary",
-      "title": "〈理想国〉评注",
+      "id": "averroes:work:incoherence-incoherence",
+      "title": "矛盾的矛盾",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://www.jstor.org/stable/10.7591/j.ctt1287cp4",
+      "year": "约1180",
+      "maturity": "guided",
+      "description": "逐条回应安萨里《哲学家的矛盾》，大力捍卫自然因果律、世界永恒性与亚里士多德理智哲学。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "averroes:work:de-anima-commentary",
+      "title": "〈论灵魂〉大注疏",
+      "aliases": [
+        "对《论灵魂》的大注疏"
+      ],
+      "year": "约1186",
+      "maturity": "guided",
+      "description": "拉丁中世纪影响最深远的亚里士多德注疏之一，引发著名的“拉丁阿威罗伊主义”理智统一性大论战。",
+      "source": "https://revistas.ucm.es/index.php/ASHF/es/article/download/ASHF0505110065A/4708/5635",
+      "catalog": "https://plato.stanford.edu/entries/ibn-rushd/",
       "readingNote": null,
       "sections": []
     }

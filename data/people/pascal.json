@@ -3,56 +3,35 @@
   "name": "帕斯卡",
   "shortName": "帕斯卡",
   "latin": "Blaise Pascal",
-  "aliases": [],
+  "aliases": [
+    "布莱兹·帕斯卡"
+  ],
   "born": 1623,
   "died": 1662,
   "dates": "1623–1662",
   "era": "modern",
+  "domain": "religion",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "集数学家、物理学家与深刻宗教哲学家于一身的近代奇才。帕斯卡既深谙科学几何理性之威力，又洞悉其面对人生意义与无限宇宙时的无力，在《思想录》中以“能思想的芦苇”、“心灵有理性所不知的理由”与“赌注论证”震撼后世。",
   "source": "https://plato.stanford.edu/entries/pascal/",
-  "color": "#90c6bd",
-  "featuredWorkTitles": [
-    "思想录"
+  "keywords": [
+    "思想的芦苇",
+    "几何与直觉精神",
+    "帕斯卡赌注"
   ],
   "themes": [
     {
-      "id": "pascal:wager-topic",
-      "title": "赌注与实践选择",
-      "guide": "",
-      "workIds": [
-        "pascal:work:pensees"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "pascal:principles",
-      "title": "直观起点与推理",
-      "guide": "",
+      "id": "pascal:theme:human-finitude",
+      "title": "人的有限、伟大与“思想的芦苇”",
+      "guide": "人置身无穷大与无穷小两个深渊之间，脆弱如一根芦苇，却因能够自觉意识到自身的渺小与死亡而拥有超越整个物质宇宙的尊严。",
       "workIds": [
         "pascal:work:pensees"
       ]
     },
     {
-      "id": "pascal:diversion-and-misery",
-      "title": "消遣、烦闷与人的处境",
-      "guide": "",
-      "workIds": [
-        "pascal:work:pensees"
-      ]
-    },
-    {
-      "id": "pascal:geometry-and-persuasion",
-      "title": "几何方法、定义与说服",
-      "guide": "",
-      "workIds": [
-        "pascal:work:geometrical-spirit"
-      ]
-    },
-    {
-      "id": "pascal:justice-and-force",
-      "title": "正义、强力与公共秩序",
-      "guide": "",
+      "id": "pascal:theme:heart-wager",
+      "title": "几何精神、心灵直觉与帕斯卡赌注",
+      "guide": "区分推理性的“几何精神”与把握第一原理的“敏感/心灵直觉”；在理性无法演绎证明上帝之处，运用概率决策论提出著名的“帕斯卡赌注”。",
       "workIds": [
         "pascal:work:pensees"
       ]
@@ -64,21 +43,10 @@
       "id": "pascal:work:pensees",
       "title": "思想录",
       "aliases": [],
-      "year": "",
+      "year": "1670（身后编定）",
       "maturity": "guided",
-      "description": "未定稿札记在不同编本中次序不一，此处同时给出 Brunschvicg 与 Lafuma 编号。",
+      "description": "未竟护教巨著的断片精华，深邃剖析消遣逃避、习俗与正义、理性限度、无限深渊以及信仰决策，是法国存在反思的先声。",
       "source": "https://www.ccel.org/ccel/p/pascal/pensees/cache/pensees.pdf",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "pascal:work:geometrical-spirit",
-      "title": "论几何精神与说服的艺术",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://en.wikisource.org/wiki/Blaise_Pascal/Of_the_Geometrical_Spirit",
       "readingNote": null,
       "sections": []
     }

@@ -3,65 +3,67 @@
   "name": "阿伯拉尔",
   "shortName": "阿伯拉尔",
   "latin": "Peter Abelard",
-  "aliases": [],
+  "aliases": [
+    "彼得·阿伯拉尔"
+  ],
   "born": 1079,
   "died": 1142,
   "dates": "1079–1142",
   "era": "medieval",
+  "domain": "religion",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "12 世纪巴黎逻辑学与伦理学的耀眼革新者。阿伯拉尔在共相之争中力挫极端实在论，主张共相不是独立物而是指称事物共同状态的语词；在伦理学上大胆提出“善恶不在于外在行为结果，而在于行动者的内在同意与意图”。",
   "source": "https://plato.stanford.edu/entries/abelard/",
-  "color": "#c0acda",
-  "featuredWorkTitles": [
-    "是与否",
-    "伦理学（认识你自己）"
+  "keywords": [
+    "唯名论/概念论",
+    "意向伦理学",
+    "是与非"
   ],
   "themes": [
     {
-      "id": "abelard:dialectic",
-      "title": "权威文本的分歧",
-      "guide": "",
+      "id": "abelard:theme:universals",
+      "title": "共相批判与语词指称",
+      "guide": "反对“同一个本质实体同时存在于苏格拉底和柏拉图之中”的实在论，提出共相是具有普遍述谓功能的语词，凭借个体共享的客观“状态”（status）获得意义。",
       "workIds": [
-        "abelard:work:sic"
-      ],
-      "color": "#90c6bd"
-    },
-    {
-      "id": "abelard:ethics",
-      "title": "意向与同意",
-      "guide": "",
-      "workIds": [
-        "abelard:work:ethics"
-      ],
-      "color": "#a8b8e8"
-    },
-    {
-      "id": "abelard:universals-and-status",
-      "title": "共相、语词与被共同述说",
-      "guide": "",
-      "workIds": [
-        "abelard:work:logica-ingredientibus"
+        "abelard:work:logica"
       ]
     },
     {
-      "id": "abelard:natural-law-dialogue",
-      "title": "自然律、成文法与信仰对话",
-      "guide": "",
+      "id": "abelard:theme:intention-ethics",
+      "title": "意向伦理学与良心审查",
+      "guide": "在《伦理学》中论证外在行动本身在道德上是中性的，罪与德性完全取决于主体内心对所认知之善恶的“同意”（consent）。",
       "workIds": [
-        "abelard:work:collationes"
+        "abelard:work:ethics"
+      ]
+    },
+    {
+      "id": "abelard:theme:sic-et-non",
+      "title": "辩证问难与权威调和",
+      "guide": "在《是与非》中并列教父文献里看似相互矛盾的 158 个神学命题而不强行裁决，催生了中世纪大学标准的辩证质询教学法。",
+      "workIds": [
+        "abelard:work:sic-et-non"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "abelard:work:sic",
-      "title": "是与否",
+      "id": "abelard:work:logica",
+      "title": "初学逻辑学",
       "aliases": [],
-      "year": "",
+      "year": "约1115–1120",
       "maturity": "guided",
-      "description": "序言说明如何处理看似矛盾的权威语句，并提示异文、语境和词义问题。",
-      "source": "https://sourcebooks.fordham.edu/source/Abelard-SicetNon-Prologue.asp",
+      "description": "围绕波菲利与亚里士多德逻辑文本展开犀利评注，系统阐述中世纪早期最具影响力的非实在论共相观。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "abelard:work:sic-et-non",
+      "title": "是与非",
+      "aliases": [],
+      "year": "约1122",
+      "maturity": "guided",
+      "description": "汇集正反权威引文以训练批判性文本辨析，为经院哲学“问题—异议—答辩”体裁铺平道路。",
       "readingNote": null,
       "sections": []
     },
@@ -69,31 +71,9 @@
       "id": "abelard:work:ethics",
       "title": "伦理学（认识你自己）",
       "aliases": [],
-      "year": "",
+      "year": "约1138",
       "maturity": "guided",
-      "description": "第一卷讨论缺点、诱惑、同意与罪，注意「同意」在意志分析中的位置。",
-      "catalog": "https://plato.stanford.edu/entries/abelard/",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "abelard:work:logica-ingredientibus",
-      "title": "〈波菲利导论〉注疏",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://plato.stanford.edu/entries/abelard/",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "abelard:work:collationes",
-      "title": "哲学家、犹太人与基督徒的对话",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "description": "颠覆当时偏重外在忏悔与行为后果的道德传统，将内在意向与良心确立为道德评判的核心。",
       "catalog": "https://plato.stanford.edu/entries/abelard/",
       "readingNote": null,
       "sections": []

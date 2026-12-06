@@ -1,0 +1,104 @@
+{
+  "id": "merleau-ponty",
+  "name": "莫里斯·梅洛-庞蒂",
+  "shortName": "梅洛-庞蒂",
+  "latin": "Maurice Merleau-Ponty",
+  "aliases": [
+    "梅洛庞蒂"
+  ],
+  "born": 1908,
+  "died": 1961,
+  "dates": "1908–1961",
+  "era": "twentieth",
+  "domain": "mind",
+  "maturity": "deep",
+  "summary": "法国现象学最具深度的身体与知觉哲学家。梅洛-庞蒂结合胡塞尔现象学与格式塔心理学，双向批判经验主义与理智主义，指出“我即我的身体”——知觉并非旁观头脑对感觉碎片的拼接，而是具身主体与世界在前反思层面的活生生交织，晚期更提出“肉身”（chair）本体论。",
+  "source": "https://plato.stanford.edu/entries/merleau-ponty/",
+  "featuredWorkTitles": [
+    "知觉现象学",
+    "可见的与不可见的"
+  ],
+  "themes": [
+    {
+      "id": "merleau-ponty:theme:embodied-perception",
+      "title": "具身主体与知觉的首要性",
+      "guide": "身体不是灵魂驾驶的一具物理机器，而是我们通达世界的根本媒介；正如盲人手中的手杖融入触觉延伸，知觉与运动习惯在明确反思之前就已赋予世界以空间和意义。",
+      "workIds": [
+        "merleau-ponty:work:phenomenology-perception",
+        "merleau-ponty:work:structure-behavior"
+      ]
+    },
+    {
+      "id": "merleau-ponty:theme:anti-dualism",
+      "title": "超越经验主义与理智主义二元论",
+      "guide": "经验主义把知觉拆解为机械因果刺激，理智主义则把知觉变成纯粹心灵判断；二者都遗忘了作为意义源头的“知觉场”以及幻肢痛等身心交融的现象。",
+      "workIds": [
+        "merleau-ponty:work:phenomenology-perception"
+      ]
+    },
+    {
+      "id": "merleau-ponty:theme:flesh-chiasm",
+      "title": "肉身、交错与可见/不可见本体论",
+      "guide": "晚期借“左手触摸右手”的可逆性体验，提出主体与世界同属一种既能感知又能被感知的“肉身”（la chair）元素，在绘画与语言中彻底消解主客对立。",
+      "workIds": [
+        "merleau-ponty:work:eye-and-mind",
+        "merleau-ponty:work:visible-and-invisible"
+      ]
+    }
+  ],
+  "works": [
+    {
+      "id": "merleau-ponty:work:structure-behavior",
+      "title": "行为的结构",
+      "aliases": [],
+      "year": "1942",
+      "maturity": "guided",
+      "description": "批判行为主义条件反射机械论，借格式塔心理学阐明有机体行为是一个充满内在形式与意义的结构整体。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "merleau-ponty:work:phenomenology-perception",
+      "title": "知觉现象学",
+      "aliases": [],
+      "year": "1945",
+      "maturity": "deep",
+      "description": "二十世纪现象学与认知哲学的经典巨著，系统分析身体图式、空间知觉、语言表达、他人与自由，深刻启发现代具身认知科学。",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "merleau-ponty:work:phenomenology-perception:sec:lived-body",
+          "kind": "chapter",
+          "name": "身体图式、幻肢与运动意向性",
+          "title": "《知觉现象学》身体图式、幻肢与运动意向性",
+          "location": "第1部第1–3章",
+          "text": "通过分析幻肢现象、施耐德病例以及打字员与盲人手杖的技能习得，论证身体把握空间靠的是“我能”的运动意向性，而非头脑中预先计算的几何坐标。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
+    },
+    {
+      "id": "merleau-ponty:work:eye-and-mind",
+      "title": "眼与心",
+      "aliases": [],
+      "year": "1961",
+      "maturity": "guided",
+      "description": "生前最后发表的美学哲学名篇，借塞尚的现代绘画批判笛卡尔光学模型，揭示视觉与身体栖居于世界内部的深度纠缠。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "merleau-ponty:work:visible-and-invisible",
+      "title": "可见的与不可见的",
+      "aliases": [],
+      "year": "1964",
+      "maturity": "guided",
+      "description": "以“交错—肉身”为核心展开后期存在论探索，试图从根本上重写现象学与西方主客体哲学。",
+      "attribution": "未完遗著，由克洛德·勒福尔整理出版",
+      "readingNote": null,
+      "sections": []
+    }
+  ],
+  "themeRelations": []
+}

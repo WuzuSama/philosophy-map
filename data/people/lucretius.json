@@ -2,87 +2,74 @@
   "id": "lucretius",
   "name": "卢克莱修",
   "shortName": "卢克莱修",
-  "latin": "Lucretius",
-  "aliases": [],
+  "latin": "Titus Lucretius Carus",
+  "aliases": [
+    "提图斯·卢克莱修·卡鲁斯"
+  ],
   "born": -95,
   "died": -55,
-  "dates": "约前95–前55",
+  "dates": "约前95–约前55",
   "era": "ancient",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "ethics",
+  "maturity": "deep",
+  "summary": "拉丁世界最杰出的哲学诗人。卢克莱修以磅礴长诗《物性论》完整阐发伊壁鸠鲁原子物理学，以自然因果律驱散宗教迷信与死亡恐怖，在文艺复兴重新发现后震撼整个近代科学革命。",
   "source": "https://plato.stanford.edu/entries/lucretius/",
-  "color": "#90c6bd",
   "keywords": [
-    "自然",
-    "死亡恐惧"
-  ],
-  "featuredWorkTitles": [
-    "物性论"
+    "物性论",
+    "原子自然诗",
+    "破除迷信"
   ],
   "themes": [
     {
-      "id": "lucretius:nature",
-      "title": "看不见的物体",
-      "guide": "",
+      "id": "lucretius:theme:nature-poetry",
+      "title": "原子自然律与反目的论",
+      "guide": "论证万物生灭皆源自原子在虚空中的结合与离散，自然本身没有神意设计，雷电瘟疫亦非天谴。",
       "workIds": [
-        "lucretius:work:nature"
-      ],
-      "color": "#d9a8bc"
-    },
-    {
-      "id": "lucretius:mortality",
-      "title": "生前与死后的对称",
-      "guide": "",
-      "workIds": [
-        "lucretius:work:nature"
-      ],
-      "color": "#b4c594"
-    },
-    {
-      "id": "lucretius:swerve-and-agency",
-      "title": "原子偏斜与行动发端",
-      "guide": "",
-      "workIds": [
-        "lucretius:work:nature"
+        "lucretius:work:de-rerum-natura"
       ]
     },
     {
-      "id": "lucretius:images-and-senses",
-      "title": "感知、物像与判断",
-      "guide": "",
+      "id": "lucretius:theme:mortality-fear",
+      "title": "灵魂可朽与死亡对称论证",
+      "guide": "指出灵魂随身体消散而归于无感；正如出生前漫长虚无毫不令人痛苦，死后同样无需畏惧。",
       "workIds": [
-        "lucretius:work:nature"
-      ]
-    },
-    {
-      "id": "lucretius:language-and-society",
-      "title": "语言、互助与文明的形成",
-      "guide": "",
-      "workIds": [
-        "lucretius:work:nature"
-      ]
-    },
-    {
-      "id": "lucretius:religious-fear",
-      "title": "宗教恐惧与自然解释",
-      "guide": "",
-      "workIds": [
-        "lucretius:work:nature"
+        "lucretius:work:de-rerum-natura"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "lucretius:work:nature",
+      "id": "lucretius:work:de-rerum-natura",
       "title": "物性论",
       "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "六卷拉丁诗分述原子与虚空、心灵、宇宙和自然现象，以下按卷及通行行号定位。",
+      "year": "约前55",
+      "maturity": "deep",
+      "description": "六卷拉丁哲理长诗，依次论述原子与虚空、原子偏斜、灵魂可朽、知觉机制、宇宙与人类文明起源以及自然灾异。",
       "source": "https://classics.mit.edu/Carus/nature_things.1.i.html",
       "readingNote": null,
-      "sections": []
+      "sections": [
+        {
+          "id": "lucretius:work:de-rerum-natura:sec:book1-2",
+          "kind": "volume",
+          "name": "第一至二卷·原子、虚空与偏斜",
+          "title": "《物性论》第一至二卷·原子、虚空与偏斜",
+          "location": "I.1–II.1174",
+          "text": "奠定“无不能生有、有不能归无”两项自然公理，阐明原子在虚空中的运动、微小偏斜与自由意志的物理根基。",
+          "editorialPassage": false,
+          "readingNote": null
+        },
+        {
+          "id": "lucretius:work:de-rerum-natura:sec:book3",
+          "kind": "volume",
+          "name": "第三卷·灵魂可朽与祛除死惧",
+          "title": "《物性论》第三卷·灵魂可朽与祛除死惧",
+          "location": "III.1–1094",
+          "text": "从身心共生共病论证灵魂随肉身消亡，提出著名的“生前—死后对称论证”以治愈人类对死亡的深层恐惧。",
+          "editorialPassage": false,
+          "readingNote": null
+        }
+      ]
     }
   ]
 }

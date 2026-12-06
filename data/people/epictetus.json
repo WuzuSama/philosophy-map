@@ -3,82 +3,66 @@
   "name": "爱比克泰德",
   "shortName": "爱比克泰德",
   "latin": "Epictetus",
-  "aliases": [],
+  "aliases": [
+    "艾比克泰德"
+  ],
   "born": 55,
   "died": 135,
   "dates": "约55–约135",
   "era": "ancient",
+  "domain": "ethics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "出身奴隶的罗马斯多葛大师。爱比克泰德以极其纯粹凌厉的口吻提出“控制二分法”：区分“取决于我们的事”（判断、欲求与意志）与“不取决于我们的事”（肉身、财产与名声），将人的尊严与自由彻底锚定在内在道德选择之中。",
   "source": "https://plato.stanford.edu/entries/epictetus/",
-  "color": "#a8b8e8",
   "keywords": [
-    "判断",
-    "意志",
-    "自由"
-  ],
-  "featuredWorkTitles": [
-    "谈话录（阿里安记录）",
-    "手册（阿里安编）"
+    "控制二分法",
+    "道德选择",
+    "内在自由"
   ],
   "themes": [
     {
-      "id": "epictetus:agency",
-      "title": "判断和可支配之事",
-      "guide": "",
+      "id": "epictetus:theme:dichotomy-of-control",
+      "title": "控制二分法与内在自由",
+      "guide": "困扰人的不是事物本身，而是人对事物的判断。只要把善恶完全放进自己可控的意志选择（prohairesis）中，哪怕身陷枷锁也无人能夺走自由。",
       "workIds": [
-        "epictetus:work:manual"
-      ],
-      "color": "#d9a8bc"
-    },
-    {
-      "id": "epictetus:roles-topic",
-      "title": "处境中的义务",
-      "guide": "",
-      "workIds": [
-        "epictetus:work:manual",
-        "epictetus:work:catalogue-1"
-      ],
-      "color": "#b4c594"
-    },
-    {
-      "id": "epictetus:impressions-assent",
-      "title": "表象、同意与情感",
-      "guide": "",
-      "workIds": [
-        "epictetus:work:catalogue-1"
+        "epictetus:work:discourses",
+        "epictetus:work:enchiridion"
       ]
     },
     {
-      "id": "epictetus:practice-training",
-      "title": "欲求、行动与同意的训练",
-      "guide": "",
+      "id": "epictetus:theme:impressions-training",
+      "title": "表象检验与日常操练",
+      "guide": "哲学不是背诵逻辑书卷，而是面对每一次突如其来的印象立即停顿检验：这究竟属于我所能掌控的领域吗？",
       "workIds": [
-        "epictetus:work:catalogue-1"
+        "epictetus:work:discourses",
+        "epictetus:work:enchiridion"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "epictetus:work:manual",
-      "title": "手册（阿里安编）",
+      "id": "epictetus:work:discourses",
+      "title": "谈话录",
       "aliases": [],
-      "year": "",
+      "year": "约108",
       "maturity": "guided",
-      "description": "阿里安从教学材料编成的短则，从第一节区分可支配和不可支配之事。",
-      "source": "https://classics.mit.edu/Epictetus/epicench.html",
+      "description": "生动还原爱比克泰德课堂上直逼灵魂的问答与训诫，全面阐发道德选择、天命信任与公民角色义务。",
+      "attribution": "由弟子阿里安（Arrian）记录整理",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "epictetus:work:catalogue-1",
-      "title": "谈话录（阿里安记录）",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://classics.mit.edu/Epictetus/discourses.html",
+      "id": "epictetus:work:enchiridion",
+      "title": "手册",
+      "aliases": [
+        "道德手册",
+        "Enchiridion"
+      ],
+      "year": "约125",
+      "maturity": "guided",
+      "description": "53 条凝练如格言的斯多葛实践纲要，开篇即确立控制二分法，历代被奉为逆境修身经典。",
+      "attribution": "阿里安自《谈话录》摘编",
       "readingNote": null,
       "sections": []
     }

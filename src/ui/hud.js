@@ -108,6 +108,7 @@ export function createHud({ graph, state, actions }) {
     const b = graph.nodes.get(edge.toPerson).label;
     if (edge.type === "师承") return b + "师从" + a;
     if (edge.type === "交往") return a + "与" + b + "的交往";
+    if (edge.type === "对读") return a + " ↔ " + b + " · 问题对读";
     return b + edge.type + a;
   }
 
@@ -314,7 +315,7 @@ export function createHud({ graph, state, actions }) {
       const edge = graph.edges.get(entry.id);
       title.textContent = edgeTitle(edge);
       if (edge.kind === "history") {
-        kicker.textContent = `跨人物历史关系 · ${edge.type}`;
+        kicker.textContent = edge.type === "对读" ? "跨时代问题对读（非历史影响）" : `跨人物历史关系 · ${edge.type}`;
       } else {
         const owner = graph.nodes.get(graph.nodes.get(edge.from)?.personId)?.label;
         const kindLabel = edge.kind === "theme-work" ? "问题与著作关联" : "核心问题关联";
@@ -355,6 +356,10 @@ export function createHud({ graph, state, actions }) {
   get("zoom-in").addEventListener("click", () => actions.zoom(1.42));
   get("zoom-out").addEventListener("click", () => actions.zoom(1 / 1.42));
   get("line-switch").addEventListener("click", () => state.change({ mainOnly: !state.value.mainOnly }));
+  const dialogueSwitch = get("dialogue-switch");
+  if (dialogueSwitch) {
+    dialogueSwitch.addEventListener("click", () => state.change({ showDialogues: !state.value.showDialogues }));
+  }
   get("close-panel").addEventListener("click", actions.closePanel);
   get("panel-back").addEventListener("click", actions.backPanel);
 
@@ -386,7 +391,7 @@ export function createHud({ graph, state, actions }) {
   function update(next, before) {
     if (next.panel !== before?.panel) renderPanel(next.panel.at(-1), before?.panel.at(-1));
     if (next.mode === before?.mode && next.filters === before.filters && next.region === before.region
-      && next.mainOnly === before.mainOnly) return;
+      && next.mainOnly === before.mainOnly && next.showDialogues === before.showDialogues) return;
     atlas.dataset.mode = next.mode;
     get("mode-history").setAttribute("aria-pressed", String(next.mode === "history"));
     get("mode-structure").setAttribute("aria-pressed", String(next.mode === "structure"));
@@ -407,6 +412,9 @@ export function createHud({ graph, state, actions }) {
     get("map-empty").hidden = Boolean(count);
     get("line-switch").textContent = next.mainOnly ? "主线" : "全部关系";
     get("line-switch").setAttribute("aria-pressed", String(!next.mainOnly));
+    if (dialogueSwitch) {
+      dialogueSwitch.setAttribute("aria-pressed", String(Boolean(next.showDialogues)));
+    }
   }
 
   function updateCamera({ level, zoom }) {
@@ -417,7 +425,7 @@ export function createHud({ graph, state, actions }) {
     get("level-indicator").textContent = levelTitles[level];
     const scaleBadge = get("scale-badge");
     if (scaleBadge) scaleBadge.textContent = levelTitles[level];
-    const keys = [["师承", "师承"], ["承接", "承接"], ["回应", "回应"], ["交往", "交往"]];
+    const keys = [["师承", "师承"], ["承接", "承接"], ["回应", "回应"], ["交往", "交往"], ["对读", "问题对读"]];
     if (level >= 1) keys.push(["theme-work", "问题与著作"], ["theme-relation", "相关问题"]);
     if (level === 2) keys.push(["work-section", "原著章段"]);
     legend.replaceChildren(...keys.map(([key, label]) => {

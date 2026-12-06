@@ -4,96 +4,61 @@
   "shortName": "边沁",
   "latin": "Jeremy Bentham",
   "aliases": [
-    "杰里米·边沁",
-    "班萨姆"
+    "杰里米·边沁"
   ],
   "born": 1748,
   "died": 1832,
   "dates": "1748–1832",
   "era": "modern",
+  "domain": "ethics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "经典功利主义与现代激进法律改革的奠基者。边沁主张自然界将人类置于痛苦与快乐两位主宰之下，以“最大多数人的最大幸福”作为衡量道德与立法的唯一客观尺度，力主废除模糊自然法传统并推动普选、刑法理性化与动物福利。",
   "source": "https://plato.stanford.edu/entries/bentham/",
-  "color": "#b4c594",
-  "featuredWorkTitles": [
-    "道德与立法原理导论"
+  "keywords": [
+    "最大幸福原则",
+    "苦乐计算",
+    "全景敞视监狱",
+    "法律改革"
   ],
   "themes": [
     {
-      "id": "bentham:utility",
-      "title": "功利原则和共同体",
-      "guide": "",
+      "id": "bentham:theme:utility-calculus",
+      "title": "功利原则与苦乐量化计算",
+      "guide": "摒弃诉诸自然权利或个人直觉的道德争论，主张从强度、持续性、确定性、广度等维度客观衡量行为后果带来的净快乐总和，且“每人算作一人，无人多于一人”。",
       "workIds": [
-        "bentham:work:principles"
-      ],
-      "color": "#90c6bd"
-    },
-    {
-      "id": "bentham:calculation",
-      "title": "后果的比较",
-      "guide": "",
-      "workIds": [
-        "bentham:work:principles"
-      ],
-      "color": "#a8b8e8"
-    },
-    {
-      "id": "bentham:limits-of-punishment",
-      "title": "惩罚的代价与立法限度",
-      "guide": "",
-      "workIds": [
-        "bentham:work:principles"
+        "bentham:work:morals-legislation"
       ]
     },
     {
-      "id": "bentham:inspection-institutions",
-      "title": "监察、可见性与制度激励",
-      "guide": "",
+      "id": "bentham:theme:law-panopticon",
+      "title": "成文法改革与全景敞视治理",
+      "guide": "批判晦涩习惯法与酷刑，设计通过透明监视与利益诱导规范行为的“全景敞视监狱”——两百年后成为福柯剖析现代规训权力的核心原型。",
       "workIds": [
+        "bentham:work:morals-legislation",
         "bentham:work:panopticon"
-      ]
-    },
-    {
-      "id": "bentham:legal-language",
-      "title": "虚构实体与法律语言",
-      "guide": "",
-      "workIds": [
-        "bentham:work:ontology"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "bentham:work:principles",
+      "id": "bentham:work:morals-legislation",
       "title": "道德与立法原理导论",
       "aliases": [],
-      "year": "",
+      "year": "1789",
       "maturity": "guided",
-      "description": "第一章界定功利原则和共同体利益，第四章给出估量苦乐的若干维度。",
+      "description": "经典功利主义奠基作，开篇确立苦乐主宰与功利原则，系统设计苦乐计算法与理性刑罚体系。",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/bentham1780.pdf",
       "readingNote": null,
       "sections": []
     },
     {
       "id": "bentham:work:panopticon",
-      "title": "全景敞视监狱书信",
+      "title": "全景敞视监狱书简",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://en.wikisource.org/wiki/Panopticon_or_the_Inspection-House",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "bentham:work:ontology",
-      "title": "论本体论",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://plato.stanford.edu/entries/bentham/",
+      "year": "1791",
+      "maturity": "guided",
+      "description": "提出环形透明监控建筑构想，展现启蒙功利理性向现代制度监控技术转化的复杂面向。",
       "readingNote": null,
       "sections": []
     }

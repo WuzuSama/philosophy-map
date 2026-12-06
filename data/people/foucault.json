@@ -1,134 +1,135 @@
 {
   "id": "foucault",
   "name": "米歇尔·福柯",
-  "shortName": "米歇尔·福柯",
+  "shortName": "福柯",
   "latin": "Michel Foucault",
   "aliases": [
-    "福柯",
     "傅柯"
   ],
   "born": 1926,
   "died": 1984,
   "dates": "1926–1984",
   "era": "twentieth",
+  "domain": "mind",
   "maturity": "deep",
-  "summary": "福柯追问，人怎样成为可以被认识、被治理，也能要求自己以某种方式生活的主体。入口从具体问题出发：先看医学如何改变可见与可说的对象，再比较监狱如何训练身体、性如何成为知识、治理如何处理人口，最后看自由与自我实践为何改变了分析的重心。",
-  "scopeNote": "这张图据各时期作品重新选线。1982 年《主体与权力》把自己的工作回顾为三类主体形成研究；它给出一种回看方式，无法代替各时期作品对自身问题的界定。连线是编者依据所标章节作的方法或尺度对照。",
+  "summary": "法国思想史家与后结构主义核心哲学家。福柯毕生追问人如何经由知识分类、制度权力与自我技术被构成为“主体”：早期借知识考古学剖析疯癫、医学与人文科学的话语规则，中期以谱系学揭示规训、全景敞视、性话语与人口治理术，晚期则转向古希腊罗马的自我关怀与伦理实践。",
+  "scopeNote": "按早中晚期思想推进编排为考古学、谱系学与自我伦理六大问题脉络；1982 年《主体与权力》将毕生研究回溯为主体化的三条路径，但各时期文本仍有各自独立的问题重心。",
   "source": "https://plato.stanford.edu/entries/foucault/",
-  "color": "#c0acda",
   "featuredWorkTitles": [
-    "规训与惩罚"
+    "规训与惩罚",
+    "性史·第一卷 知识的意志",
+    "知识考古学"
   ],
   "themes": [
     {
-      "id": "foucault:map:knowledge",
-      "title": "知识对象如何形成",
-      "guide": "早期作品追问，为什么医者在不同年代能看见和描述不同的病。福柯把视线移向观察场所、发言资格和陈述规则，从而把知识变化作为可在材料里辨识的历史变化。",
+      "id": "foucault:theme:knowledge",
+      "title": "知识考古与话语形成",
+      "guide": "早期作品追问，为什么医者在不同年代能看见和描述不同的病。福柯把视线移向观察场所、发言资格和陈述规则，将知识变迁把握为历史中的话语形成规则。",
       "workIds": [
-        "foucault:map:knowledge:work:clinic",
-        "foucault:map:knowledge:work:archaeology"
+        "foucault:work:clinic",
+        "foucault:work:archaeology"
       ]
     },
     {
-      "id": "foucault:map:prison",
-      "title": "监狱为何成为常态",
-      "guide": "刑罚何以由公开施刑转向监禁？福柯把改革者的惩罚方案、训练身体的技术与监狱制度分开调查，再追问监狱持续遭批评却不断被维护的原因。",
+      "id": "foucault:theme:prison",
+      "title": "规训技术与监狱谱系",
+      "guide": "刑罚何以由公开施刑转向监禁？福柯把惩罚改革方案、训练身体的微观技术与监狱制度分开调查，追问监狱屡遭批评却仍被不断维护的深层社会机制。",
       "workIds": [
-        "foucault:map:prison:work:discipline",
-        "foucault:map:prison:work:genealogy"
+        "foucault:work:discipline",
+        "foucault:work:genealogy"
       ]
     },
     {
-      "id": "foucault:map:sexuality",
-      "title": "为什么权力会要求人开口",
-      "guide": "当性受到限制，教会、学校与医学仍组织关于性的言说。与只统计禁令相比，追查谁必须说、向谁说、谁解释这些话，更能解释性如何成为调查及治理的对象。",
+      "id": "foucault:theme:sexuality",
+      "title": "性话语与生命权力",
+      "guide": "打破“性压抑假说”：近代教会、学校与医学不断激励并组织关于性的言说。追查谁必须说、向谁说、谁来解释，更能揭示性如何成为个体身体与人口治理的交会点。",
       "workIds": [
-        "foucault:map:sexuality:work:will"
+        "foucault:work:will"
       ]
     },
     {
-      "id": "foucault:map:government",
-      "title": "怎样治理流通与人口",
-      "guide": "治理有时让事物继续流通，再调节其风险。1978 年课程以粮食短缺与天花为材料，说明看整体分布、概率及环境怎样成为权力技术，并怎样与法律和规训相容。",
+      "id": "foucault:theme:government",
+      "title": "治理术与人口安全",
+      "guide": "1978 年法兰西公学院课程以粮食短缺与天花防疫为材料，剖析现代治理如何从主权禁令与规训训练扩展至把握整体人口分布、概率风险与流通环境的“安全装置”。",
       "workIds": [
-        "foucault:map:government:work:security"
+        "foucault:work:security"
       ]
     },
     {
-      "id": "foucault:map:conduct",
-      "title": "权力怎样作用于仍能行动的人",
-      "guide": "1982 年福柯从人如何成为主体重新说明自己的研究，并用行动可能性定义权力关系。它让读者重新检视规训例子中服从、反应与反抗的空间。",
+      "id": "foucault:theme:conduct",
+      "title": "主体化与权力关系",
+      "guide": "1982 年福柯回望毕生工作，明确将“主体如何形成”定为核心主题，并把权力界定为“对他人可能行动的引导”，从而在权力关系内部为自由与抵抗留出结构空间。",
       "workIds": [
-        "foucault:map:conduct:work:subject"
+        "foucault:work:subject"
       ]
     },
     {
-      "id": "foucault:map:ethics",
-      "title": "人怎样把生活变成伦理实践",
-      "guide": "晚期研究比较规则相近的情形中，人要怎样改变自身、成为怎样的人。古代实践提供历史对照，也迫使读者追问这些实践依赖什么社会地位和条件。",
+      "id": "foucault:theme:ethics",
+      "title": "古代伦理与自我实践",
+      "guide": "晚期转向古希腊罗马的节制与自我关怀，将外在道德规范与“自我对自我的工作”区分开来，把伦理理解为人在特定历史条件下将生活塑造成艺术的实践。",
       "workIds": [
-        "foucault:map:ethics:work:pleasure"
+        "foucault:work:pleasure"
       ]
     }
   ],
   "themeRelations": [
     {
-      "from": "foucault:map:knowledge",
-      "to": "foucault:map:prison",
+      "from": "foucault:theme:knowledge",
+      "to": "foucault:theme:prison",
       "label": "从陈述规则到制度技术",
-      "note": "考古学辨认什么能作为合格陈述；监狱谱系追问观察和档案怎样在惩罚制度里被组织。后者增添了制度形成这一问题，不能从话语规则演绎出来。"
+      "note": "考古学辨认什么能作为合格陈述；监狱谱系追问观察和档案怎样在惩罚制度里被组织，增添了非话语制度形成的问题。"
     },
     {
-      "from": "foucault:map:prison",
-      "to": "foucault:map:sexuality",
+      "from": "foucault:theme:prison",
+      "to": "foucault:theme:sexuality",
       "label": "由矫正档案转向被要求的言说",
       "note": "监狱依靠详细记录形成可干预的个案；性史追查人怎样先被要求讲述自己，陈述又怎样成为他人解释的材料。"
     },
     {
-      "from": "foucault:map:prison",
-      "to": "foucault:map:government",
+      "from": "foucault:theme:prison",
+      "to": "foucault:theme:government",
       "label": "个体训练与总体风险",
-      "note": "检查可以按个人表现分配训练；安全机制处理人口层面有不同概率的事件。两种技术可并存，使用一份档案无法单独说明治理的尺度。"
+      "note": "检查按个人表现分配训练；安全机制处理人口层面有不同概率的事件，两种技术可并存而尺度不同。"
     },
     {
-      "from": "foucault:map:sexuality",
-      "to": "foucault:map:government",
+      "from": "foucault:theme:sexuality",
+      "to": "foucault:theme:government",
       "label": "身体与人口的交会",
-      "note": "性史第五部说明性为何连接身体和人口；1978 年课程具体追查人口怎样被认识、计算和调节。"
+      "note": "性史第一卷末章说明性为何连接身体规训和人口调节；1978 年课程具体追查人口怎样成为治理理性的对象。"
     },
     {
-      "from": "foucault:map:government",
-      "to": "foucault:map:conduct",
+      "from": "foucault:theme:government",
+      "to": "foucault:theme:conduct",
       "label": "从人口尺度转到行动关系",
-      "note": "治理术课程分析特定治理理性的历史，1982 年文章追问任何这类关系中行动怎样影响行动。后者不是对人口治理的同义改写。"
+      "note": "治理术课程分析特定治理理性的历史，1982 年文章则从一般概念上剖析权力如何作用于仍具行动余地的主体。"
     },
     {
-      "from": "foucault:map:conduct",
-      "to": "foucault:map:ethics",
+      "from": "foucault:theme:conduct",
+      "to": "foucault:theme:ethics",
       "label": "从他人的引导到对自己的工作",
-      "note": "权力分析要求留意人能怎样回应；伦理研究进一步问人对自己做了什么工作，以及可以用什么标准评价这些实践。"
+      "note": "权力分析留意人如何回应他人引导；晚期伦理研究进一步追问人如何通过自我训练塑造自身。"
     },
     {
-      "from": "foucault:map:sexuality",
-      "to": "foucault:map:ethics",
+      "from": "foucault:theme:sexuality",
+      "to": "foucault:theme:ethics",
       "label": "同一研究对象，变化的问题",
-      "note": "第一卷追问性的真话由哪些制度产生；第二卷改从古代实践入手，观察人怎样选择、承认或训练自己。这个变化不能化为同一机制的另一个实例。"
+      "note": "性史第一卷追问性的真话由哪些权力制度生产；第二卷转向古代实践，观察人怎样选择、节制并塑造自己。"
     }
   ],
   "works": [
     {
-      "id": "foucault:map:knowledge:work:clinic",
+      "id": "foucault:work:clinic",
       "title": "临床医学的诞生",
       "aliases": [],
-      "year": "",
+      "year": "1963",
       "maturity": "deep",
-      "description": "序言用两份医学描写的差异切入临床经验。既要问观察者看见什么，也要问病可以如何被说出。",
+      "description": "从两份不同年代的医学病历描写差异切入，考察现代临床凝视如何同时重塑了“可见的病变”与“可说的医学语言”。",
       "edition": "A. M. Sheridan 英译，Tavistock 1976",
       "source": "https://studylib.net/doc/27880461/foucault-the-birth-of-the-clinic-1976-preface",
       "readingNote": null,
       "sections": [
         {
-          "id": "foucault:map:knowledge:work:clinic:preface",
+          "id": "foucault:work:clinic:sec:preface",
           "kind": "chapter",
           "name": "两份描述之间发生了什么",
           "title": "两份描述之间发生了什么",
@@ -140,28 +141,28 @@
       ]
     },
     {
-      "id": "foucault:map:knowledge:work:archaeology",
+      "id": "foucault:work:archaeology",
       "title": "知识考古学",
       "aliases": [],
-      "year": "",
+      "year": "1969",
       "maturity": "deep",
-      "description": "将这种历史研究的方法讲清楚。话语的统一性可以来自异质陈述之间有规律的分布和变换。",
+      "description": "系统总结早期历史研究的方法论，阐明话语的统一性并非来自共同主题或作者意图，而源于异质陈述之间有规律的分布与转换规则。",
       "edition": "A. M. Sheridan Smith 英译，Routledge 2002",
       "source": "https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/The-Archaeology-of-Knowledge-by-Michel-Foucault.pdf",
       "readingNote": null,
       "sections": [
         {
-          "id": "foucault:map:knowledge:work:archaeology:dispersion",
+          "id": "foucault:work:archaeology:sec:dispersion",
           "kind": "chapter",
           "name": "少了共同教义，仍能辨认规律",
           "title": "少了共同教义，仍能辨认规律",
-          "location": "第二部第2章「话语形成」，末尾关于分布系统的定义",
+          "location": "第二部第2章「话语形成」",
           "text": "假定一个领域总在谈同一个对象，很难说明对象本身如何改变。福柯因此改查各类对象、概念和陈述方式如何出现、并存和替换。找到这种分布的规则时，就能在承认差异的前提下描述一个话语形成。",
           "editorialPassage": true,
           "readingNote": null
         },
         {
-          "id": "foucault:map:knowledge:work:archaeology:speaker",
+          "id": "foucault:work:archaeology:sec:speaker",
           "kind": "chapter",
           "name": "医疗陈述的位置由哪些关系支撑",
           "title": "医疗陈述的位置由哪些关系支撑",
@@ -173,18 +174,18 @@
       ]
     },
     {
-      "id": "foucault:map:prison:work:discipline",
+      "id": "foucault:work:discipline",
       "title": "规训与惩罚",
       "aliases": [],
-      "year": "",
+      "year": "1975",
       "maturity": "deep",
-      "description": "四部分依次调查公开肉刑、惩罚改革、规训技术与监狱。考试和全景敞视解释中段的机制，末段则检验这些机制在刑罚制度里如何运行。",
+      "description": "分酷刑、惩罚、规训与监狱四部，剖析现代社会如何用微观时间表、检查档案与全景敞视机制生产“驯顺而有用的身体”。",
       "edition": "Alan Sheridan 英译，Vintage 1995",
       "source": "https://theanarchistlibrary.org/library/michel-foucault-discipline-and-punishment",
       "readingNote": null,
       "sections": [
         {
-          "id": "foucault:map:prison:work:discipline:spectacle",
+          "id": "foucault:work:discipline:sec:spectacle",
           "kind": "chapter",
           "name": "从公开复仇到改革者的惩罚方案",
           "title": "从公开复仇到改革者的惩罚方案",
@@ -194,7 +195,7 @@
           "readingNote": null
         },
         {
-          "id": "foucault:map:prison:work:discipline:training",
+          "id": "foucault:work:discipline:sec:training",
           "kind": "chapter",
           "name": "身体怎样成为可以详细训练的对象",
           "title": "身体怎样成为可以详细训练的对象",
@@ -204,7 +205,7 @@
           "readingNote": null
         },
         {
-          "id": "foucault:map:prison:work:discipline:delinquency",
+          "id": "foucault:work:discipline:sec:delinquency",
           "kind": "chapter",
           "name": "如何解释监狱长期被批评却又被保留",
           "title": "如何解释监狱长期被批评却又被保留",
@@ -216,41 +217,41 @@
       ]
     },
     {
-      "id": "foucault:map:prison:work:genealogy",
+      "id": "foucault:work:genealogy",
       "title": "尼采、谱系学、历史",
       "aliases": [],
-      "year": "",
+      "year": "1971",
       "maturity": "deep",
-      "description": "这篇方法论文提供追查刑罚历史的一个入口：查用途如何被重新分配，以及具体做法怎样在身体上留下痕迹。",
+      "description": "衔接尼采与自身中期方法的关键论文，反对寻找纯洁线性起源，主张追踪实践用途的争夺与权力在身体上刻下的痕迹。",
       "edition": "Bouchard 与 Simon 英译，Language, Counter-Memory, Practice，Cornell 1977",
       "source": "https://cla.csulb.edu/departments/philosophy/wp-content/uploads/2024/09/Foucault-1977-Nietzsche-Genealogy-History.pdf",
       "readingNote": null,
       "sections": [
         {
-          "id": "foucault:map:prison:work:genealogy:emergence",
+          "id": "foucault:work:genealogy:sec:emergence",
           "kind": "chapter",
           "name": "刑罚的现有功能不能解释它的起源",
           "title": "刑罚的现有功能不能解释它的起源",
-          "location": "§§3–4，pp.148–149",
-          "text": "惩罚曾被用于复仇、补偿、排除和威吓。若由眼下的用途倒推出一贯的目的，就会抹去争夺和重新使用的过程。谱系分别追踪不同实践在身体上留下的痕迹，以及某种用途在何种力量关系中形成；监狱研究因此还得另查怎样训练、怎样分类，不能单从改革者宣称的目标立论。",
+          "location": "§§3–4，pp. 148–149",
+          "text": "惩罚曾被用于复仇、补偿、排除和威吓。若由眼下的用途倒推出一贯的目的，就会抹去争夺和重新使用的过程。谱系分别追踪不同实践在身体上留下的痕迹，以及某种用途在何种力量关系中形成。",
           "editorialPassage": true,
           "readingNote": null
         }
       ]
     },
     {
-      "id": "foucault:map:sexuality:work:will",
+      "id": "foucault:work:will",
       "title": "性史·第一卷 知识的意志",
       "aliases": [],
-      "year": "",
+      "year": "1976",
       "maturity": "deep",
-      "description": "在同一作品中，告解和性知识说明个体怎样被要求说真话，第五部再把身体与人口两个尺度放在一起。",
+      "description": "批判单纯的“性压抑假说”，分析告解与性科学如何生产真理话语，并在末章正式提出“生命权力”概念。",
       "edition": "Robert Hurley 英译，Pantheon 1978",
       "source": "https://www.thetedkarchive.com/library/michel-foucault-the-history-of-sexuality-volume-1-an-introduction",
       "readingNote": null,
       "sections": [
         {
-          "id": "foucault:map:sexuality:work:will:speech",
+          "id": "foucault:work:will:sec:speech",
           "kind": "chapter",
           "name": "限制言说与促使言说可以同时发生",
           "title": "限制言说与促使言说可以同时发生",
@@ -260,44 +261,45 @@
           "readingNote": null
         },
         {
-          "id": "foucault:map:sexuality:work:will:life",
+          "id": "foucault:work:will:sec:life",
           "kind": "chapter",
           "name": "性如何成为身体与人口的交会点",
           "title": "性如何成为身体与人口的交会点",
           "location": "第五部「死亡的权力与生命的权力」",
-          "text": "训练使个体身体的能力、时间及活动可以调度。另一类技术将出生、死亡和健康看作总体过程。性关系同时涉及作为行为者的身体和生育等人口变化，因此会受到两种尺度的干预。面对具体制度，仍须查清哪些手段在调节哪个尺度。",
+          "text": "训练使个体身体的能力、时间及活动可以调度。另一类技术将出生、死亡和健康看作总体过程。性关系同时涉及作为行为者的身体和生育等人口变化，因此会受到两种尺度的干预。",
           "editorialPassage": true,
           "readingNote": null
         }
       ]
     },
     {
-      "id": "foucault:map:government:work:security",
+      "id": "foucault:work:security",
       "title": "安全、领土与人口",
       "aliases": [],
-      "year": "",
+      "year": "1978/2004",
       "maturity": "deep",
-      "description": "课程从安全机制与规训的差别切入，继而追查以人口为对象的治理理性。讲次中的区分是分析工具。",
+      "description": "从安全装置与规训的差别切入，追溯近代牧领权力演变为以人口统计与政治经济学为手段的“治理术”（governmentality）。",
+      "attribution": "1977–1978 年法兰西公学院讲义整理出版",
       "edition": "Graham Burchell 英译，Palgrave Macmillan 2007",
       "source": "https://www.academia.edu/30531237/Michel_Foucault_Security_Territory_Population_pdf",
       "readingNote": null,
       "sections": [
         {
-          "id": "foucault:map:government:work:security:risk",
+          "id": "foucault:work:security:sec:risk",
           "kind": "chapter",
           "name": "以天花辨认规训与安全的差别",
           "title": "以天花辨认规训与安全的差别",
-          "location": "1978 年1月25日讲次，天花、风险与正常化",
+          "location": "1978 年 1 月 25 日讲次",
           "text": "训练通常先定标准，再按标准区分和矫正表现。天花材料中的另一种做法先辨认不同人群的发病与死亡分布，再问能否降低特别不利的风险。这类比较要求把病例置于某个总体中，也要保留群体之间的差异。",
           "editorialPassage": true,
           "readingNote": null
         },
         {
-          "id": "foucault:map:government:work:security:population",
+          "id": "foucault:work:security:sec:population",
           "kind": "chapter",
           "name": "人口如何改变治理的问题",
           "title": "人口如何改变治理的问题",
-          "location": "1978 年2月1日讲次，治理术定义",
+          "location": "1978 年 2 月 1 日讲次，治理术定义",
           "text": "人口作为治理目标，使治理者要掌握许多个体行动累积出的过程。政治经济学与安全装置分别提供知识和手段。福柯据此把国家的治理实践作为历史问题，保留主权、规训和安全一同起作用的可能。",
           "editorialPassage": true,
           "readingNote": null
@@ -305,66 +307,66 @@
       ]
     },
     {
-      "id": "foucault:map:conduct:work:subject",
+      "id": "foucault:work:subject",
       "title": "主体与权力",
       "aliases": [],
-      "year": "",
+      "year": "1982",
       "maturity": "deep",
-      "description": "文章有两项工作：回看科学对象化、分割实践及人把自己构成为主体的过程，并分析权力如何行使。",
-      "edition": "Critical Inquiry 8(4), 1982, pp.777–795",
+      "description": "清晰回望毕生三类主体化研究，并精确界定权力关系与纯粹物理暴力、统治及自由抵抗之间的区分。",
+      "edition": "Critical Inquiry 8(4), 1982, pp. 777–795",
       "source": "https://foucault.info/documents/foucault.power/",
       "readingNote": null,
       "sections": [
         {
-          "id": "foucault:map:conduct:work:subject:retrospect",
+          "id": "foucault:work:subject:sec:retrospect",
           "kind": "chapter",
           "name": "回顾的解释力和边界",
           "title": "回顾的解释力和边界",
-          "location": "pp.777–780，前段及抵抗分析",
-          "text": "福柯把语言、劳动及生命等领域的科学对象化，与疯癫或违法者等分割实践，以及人成为自身某种主体的工作并列。这能串联研究对象，却不能单凭这篇回顾确定早期每部作品的研究目的。文章也主张从抵抗辨认权力作用到哪里。",
+          "location": "pp. 777–780，前段及抵抗分析",
+          "text": "福柯把语言、劳动及生命等领域的科学对象化，与疯癫或违法者等分割实践，以及人成为自身某种主体的工作并列，并主张从具体抵抗形态切入以辨认权力作用的边界。",
           "editorialPassage": true,
           "readingNote": null
         },
         {
-          "id": "foucault:map:conduct:work:subject:response",
+          "id": "foucault:work:subject:sec:response",
           "kind": "chapter",
           "name": "行动场域为何是权力的条件",
           "title": "行动场域为何是权力的条件",
-          "location": "pp.789–794，权力如何行使",
-          "text": "他以对他人可能行动的作用来区分权力与直接的物理强制。当某个做法令其他行动更容易、难以选择或代价更大时，就算对方仍有应对余地，权力关系也可以存在。应对余地还解释了为什么反抗会迫使这种关系调整。",
+          "location": "pp. 789–794，权力如何行使",
+          "text": "他以对他人可能行动的作用来区分权力与直接的物理强制。当某个做法令其他行动更容易、难以选择或代价更大时，就算对方仍有应对余地，权力关系也可以存在；应对余地正解释了反抗为何伴随权力而生。",
           "editorialPassage": true,
           "readingNote": null
         }
       ]
     },
     {
-      "id": "foucault:map:ethics:work:pleasure",
+      "id": "foucault:work:pleasure",
       "title": "性史·第二卷 享乐的运用",
       "aliases": [],
-      "year": "",
+      "year": "1984",
       "maturity": "deep",
-      "description": "导言将规范、实际行为和主体化分开，进而以不同形式的自我实践追踪伦理生活。",
+      "description": "从古代希腊对饮食、婚姻与爱欲的节制实践切入，将伦理分析划分为伦理实体、屈从模式、自我操练与目的论四条轴线。",
       "edition": "Robert Hurley 英译，Vintage 1990",
       "source": "https://foucault.info/documents/foucault.historyOfSexuality2.en/",
       "readingNote": null,
       "sections": [
         {
-          "id": "foucault:map:ethics:work:pleasure:fidelity",
+          "id": "foucault:work:pleasure:sec:fidelity",
           "kind": "chapter",
           "name": "为什么相同的忠贞行为可以属于不同的伦理",
           "title": "为什么相同的忠贞行为可以属于不同的伦理",
           "location": "导言第3节「道德与自我实践」",
-          "text": "规则只能告诉我们什么行为受到要求。两人即使同样忠贞，一人可能时时检查欲望，另一人可能注重相互感情。福柯据此比较实践着力于何处、为何承认义务、怎样进行自我训练、以及要达到何种生活方式。相同规则无法回答这四个问题。",
+          "text": "规则只能告诉我们什么行为受到要求。两人即使同样忠贞，一人可能时时检查欲望，另一人可能注重相互感情。福柯据此比较实践着力于何处、为何承认义务、怎样自我训练以及追求何种生活方式。",
           "editorialPassage": true,
           "readingNote": null
         },
         {
-          "id": "foucault:map:ethics:work:pleasure:limits",
+          "id": "foucault:work:pleasure:sec:limits",
           "kind": "chapter",
           "name": "古代材料可以为比较提供什么",
           "title": "古代材料可以为比较提供什么",
           "location": "导言第3节末，四条研究轴",
-          "text": "福柯把身体、妻子、男孩和真理列为研究材料的不同轴线。比较的是这些实践在古典希腊思想中如何被提出以及要求何种生活，而不能把其中针对特定行为者的理想直接当作任何人都能采用的自我塑造方法。",
+          "text": "福柯把身体、妻子、男孩和真理列为研究材料的不同轴线。比较的是这些实践在古典希腊思想中如何被提出以及要求何种生活，而不把特定社会阶层的古代理想直接照搬为现代方案。",
           "editorialPassage": true,
           "readingNote": null
         }

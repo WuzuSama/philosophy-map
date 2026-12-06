@@ -1,191 +1,125 @@
 [
   {
-    "id": "presocratics",
-    "title": "前苏格拉底哲学",
+    "id": "presocratics-nature",
+    "title": "前苏格拉底自然哲学",
     "group": "古典世界",
-    "kind": "历史语境",
-    "description": "早期希腊思想家用不同方式追问世界的秩序、变化与基本成分。这个名称约定了讨论范围，几位作者之间并无统一教义。",
+    "kind": "历史脉络",
+    "description": "以自然本原、数理秩序、流变与混合说明宇宙生成与变化，摆脱纯粹神话谱系而开启理性宇宙论追问。",
     "source": "https://plato.stanford.edu/entries/presocratics/",
-    "aliases": [],
+    "aliases": ["前苏格拉底哲学", "米利都学派", "自然哲学", "毕达哥拉斯传统"],
     "members": [
-      {
-        "personId": "heraclitus",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "democritus",
-        "role": "代表",
-        "primary": false
-      },
-      {
-        "personId": "thales",
-        "role": "米利都传统",
-        "primary": true
-      },
-      {
-        "personId": "anaximander",
-        "role": "米利都传统",
-        "primary": true
-      },
-      {
-        "personId": "empedocles",
-        "role": "元素论",
-        "primary": true
-      },
-      {
-        "personId": "anaxagoras",
-        "role": "自然哲学",
-        "primary": true
-      }
+      { "personId": "thales", "role": "开创", "primary": true },
+      { "personId": "anaximander", "role": "奠基", "primary": true },
+      { "personId": "pythagoras", "role": "数理与灵魂传统", "primary": true },
+      { "personId": "heraclitus", "role": "逻各斯与流变", "primary": true },
+      { "personId": "empedocles", "role": "四根说", "primary": true },
+      { "personId": "anaxagoras", "role": "努斯与种子说", "primary": true }
     ]
   },
   {
-    "id": "socrates",
-    "title": "苏格拉底传统",
+    "id": "eleatic",
+    "title": "埃利亚与辩证论证",
+    "group": "古典世界",
+    "kind": "思想学派",
+    "description": "以巴门尼德对“存在”与“非存在”的严密推演为核心，借芝诺悖论检验运动与多的概念困难，推动西方本体论与逻辑反证法诞生。",
+    "source": "https://plato.stanford.edu/entries/parmenides/",
+    "aliases": ["埃利亚学派"],
+    "members": [
+      { "personId": "parmenides", "role": "奠基", "primary": true },
+      { "personId": "zeno-elea", "role": "悖论辩护", "primary": true },
+      { "personId": "plato", "role": "深度对话与改造", "primary": false }
+    ]
+  },
+  {
+    "id": "sophists-rhetoric",
+    "title": "智者与古典修辞",
     "group": "古典世界",
     "kind": "思想传统",
-    "description": "以苏格拉底的诘问、对德性的考察和哲学生活为参照。柏拉图与爱比克泰德以不同体裁继承他的实践。",
-    "source": "https://plato.stanford.edu/entries/socrates/",
-    "aliases": [],
+    "description": "面向雅典与罗马的公共政治生活，关注言说技艺、法律约定与相对主义，以及公民修辞在城邦和共和国中的教化作用。",
+    "source": "https://plato.stanford.edu/entries/sophists/",
+    "aliases": ["智者传统", "古典修辞传统"],
     "members": [
-      {
-        "personId": "socrates",
-        "role": "奠基",
-        "primary": true
-      },
-      {
-        "personId": "plato",
-        "role": "承接",
-        "primary": false
-      },
-      {
-        "personId": "epictetus",
-        "role": "承接",
-        "primary": false
-      }
+      { "personId": "protagoras", "role": "代表", "primary": true },
+      { "personId": "cicero", "role": "罗马修辞与共和哲学", "primary": true }
     ]
   },
   {
-    "id": "atomism-ancient",
-    "title": "古代原子论",
-    "group": "古典世界",
-    "kind": "理论传统",
-    "description": "以原子和虚空说明自然变化。伊壁鸠鲁修改早期原子论，卢克莱修又将伊壁鸠鲁的自然学写入诗中。",
-    "source": "https://plato.stanford.edu/entries/atomism-ancient/",
-    "aliases": [
-      "原子论"
-    ],
-    "members": [
-      {
-        "personId": "democritus",
-        "role": "奠基",
-        "primary": true
-      },
-      {
-        "personId": "epicurus",
-        "role": "发展",
-        "primary": false
-      },
-      {
-        "personId": "lucretius",
-        "role": "承接",
-        "primary": false
-      }
-    ]
-  },
-  {
-    "id": "plato",
-    "title": "柏拉图传统",
+    "id": "socratic-platonic",
+    "title": "苏格拉底与柏拉图传统",
     "group": "古典世界",
     "kind": "思想传统",
-    "description": "围绕柏拉图的对话与理念问题形成多条解释路线。普罗提诺把柏拉图与后来的形而上学问题联系起来。",
+    "description": "以苏格拉底的德性诘问为起点，经柏拉图发展出理念论、灵魂三分、哲学教育与正义城邦构想，构筑西方哲学的核心参照系。",
     "source": "https://plato.stanford.edu/entries/plato/",
-    "aliases": [],
+    "aliases": ["苏格拉底传统", "柏拉图传统", "学园派"],
     "members": [
-      {
-        "personId": "plato",
-        "role": "奠基",
-        "primary": true
-      },
-      {
-        "personId": "plotinus",
-        "role": "发展",
-        "primary": false
-      }
+      { "personId": "socrates", "role": "源头与典范", "primary": true },
+      { "personId": "plato", "role": "奠基", "primary": true },
+      { "personId": "aristotle", "role": "学园出身与批判改造", "primary": false },
+      { "personId": "cicero", "role": "新学园怀疑论承接", "primary": false },
+      { "personId": "plotinus", "role": "体系重释", "primary": false },
+      { "personId": "augustine", "role": "基督教化改造", "primary": false }
     ]
   },
   {
     "id": "aristotelianism",
-    "title": "亚里士多德传统",
+    "title": "亚里士多德与逍遥学派",
     "group": "古典世界",
     "kind": "思想传统",
-    "description": "逻辑、自然哲学、灵魂与形而上学的著作，经希腊语、阿拉伯语和拉丁语的注释与重写，形成相互争论的传统。",
-    "source": "https://plato.stanford.edu/entries/medieval-philosophy/",
-    "aliases": [],
+    "description": "以实体、形式与质料、四因说、三段论逻辑与德性伦理学为核心，经希腊语、阿拉伯语与拉丁语注疏绵延两千年。",
+    "source": "https://plato.stanford.edu/entries/aristotle/",
+    "aliases": ["亚里士多德传统", "逍遥学派"],
     "members": [
-      {
-        "personId": "aristotle",
-        "role": "奠基",
-        "primary": true
-      },
-      {
-        "personId": "avicenna",
-        "role": "发展",
-        "primary": false
-      },
-      {
-        "personId": "averroes",
-        "role": "注释与发展",
-        "primary": false
-      },
-      {
-        "personId": "aquinas",
-        "role": "承接与改造",
-        "primary": false
-      }
+      { "personId": "aristotle", "role": "奠基", "primary": true },
+      { "personId": "farabi", "role": "阿拉伯语承接", "primary": false },
+      { "personId": "avicenna", "role": "系统改造", "primary": false },
+      { "personId": "averroes", "role": "权威注疏", "primary": false },
+      { "personId": "maimonides", "role": "批判性吸收", "primary": false },
+      { "personId": "aquinas", "role": "经院综合", "primary": false }
     ]
   },
   {
-    "id": "epicurus",
-    "title": "伊壁鸠鲁学派",
+    "id": "atomism-epicureanism",
+    "title": "古代原子论与伊壁鸠鲁学派",
     "group": "古典世界",
-    "kind": "学派",
-    "description": "围绕伊壁鸠鲁的伦理与自然学展开。原子论在这里还承担治疗恐惧、说明快乐生活的任务。",
+    "kind": "思想传统",
+    "description": "以原子与虚空解释自然生成，伊壁鸠鲁与卢克莱修进而将其引入伦理治疗，主张解除对神明与死亡的恐惧以求心灵宁静。",
     "source": "https://plato.stanford.edu/entries/epicurus/",
-    "aliases": [],
+    "aliases": ["古代原子论", "伊壁鸠鲁学派", "花园学派"],
     "members": [
-      {
-        "personId": "epicurus",
-        "role": "创立",
-        "primary": true
-      },
-      {
-        "personId": "lucretius",
-        "role": "承接",
-        "primary": true
-      }
+      { "personId": "democritus", "role": "原子论奠基", "primary": true },
+      { "personId": "epicurus", "role": "学派创立", "primary": true },
+      { "personId": "lucretius", "role": "拉丁诗体阐发", "primary": true }
     ]
   },
   {
     "id": "stoicism",
     "title": "斯多葛学派",
     "group": "古典世界",
-    "kind": "学派",
-    "description": "将伦理生活与关于自然和判断的理论连在一起。爱比克泰德尤其强调对自身判断的训练。",
+    "kind": "思想学派",
+    "description": "将理性自然秩序、判断训练与德性自足融为一体，从雅典画廊演进至罗马帝国的公共伦理与精神操练传统。",
     "source": "https://plato.stanford.edu/entries/stoicism/",
-    "aliases": [],
+    "aliases": ["画廊学派", "晚期斯多葛"],
     "members": [
-      {
-        "personId": "epictetus",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "zeno-citium",
-        "role": "创立",
-        "primary": true
-      }
+      { "personId": "zeno-citium", "role": "创立", "primary": true },
+      { "personId": "seneca", "role": "罗马帝国中期代表", "primary": true },
+      { "personId": "epictetus", "role": "判断与自由伦理", "primary": true },
+      { "personId": "marcus-aurelius", "role": "哲人皇帝与自省操练", "primary": true },
+      { "personId": "cicero", "role": "罗马传播与论辩", "primary": false },
+      { "personId": "spinoza", "role": "近代隐秘呼应", "primary": false }
+    ]
+  },
+  {
+    "id": "ancient-skepticism",
+    "title": "古代怀疑主义",
+    "group": "古典世界",
+    "kind": "思想传统",
+    "description": "通过等价论证、论式归类与悬置判断批判独断论，以依照现象生活和达致不动心为实践归宿，深刻震动文艺复兴与近代认识论。",
+    "source": "https://plato.stanford.edu/entries/skepticism-ancient/",
+    "aliases": ["皮浪主义", "怀疑论传统"],
+    "members": [
+      { "personId": "sextus", "role": "皮浪主义系统汇编", "primary": true },
+      { "personId": "cicero", "role": "学园怀疑论阐述", "primary": false },
+      { "personId": "montaigne", "role": "文艺复兴复兴", "primary": false }
     ]
   },
   {
@@ -193,449 +127,310 @@
     "title": "新柏拉图主义",
     "group": "晚期古代与中世纪",
     "kind": "思想传统",
-    "description": "普罗提诺以太一、理智和灵魂说明实在的层次。奥古斯丁吸收这种思想资源，并在基督教语境中重新解释它。",
+    "description": "以超越言说的“太一”为最高本原，经流溢展开理智与灵魂的实在等级，成为晚古罗马、基督教与伊斯兰哲学共同的形而上学资源。",
     "source": "https://plato.stanford.edu/entries/neoplatonism/",
-    "aliases": [],
+    "aliases": ["普罗提诺传统"],
     "members": [
-      {
-        "personId": "plotinus",
-        "role": "奠基",
-        "primary": true
-      },
-      {
-        "personId": "augustine",
-        "role": "接受与改造",
-        "primary": false
-      }
+      { "personId": "plotinus", "role": "奠基", "primary": true },
+      { "personId": "augustine", "role": "吸收与转化", "primary": false },
+      { "personId": "boethius", "role": "拉丁世界传承", "primary": false },
+      { "personId": "farabi", "role": "流溢宇宙论融合", "primary": false }
     ]
   },
   {
-    "id": "augustine",
-    "title": "教父哲学",
+    "id": "patristic-late-latin",
+    "title": "拉丁教父与晚古哲学",
     "group": "晚期古代与中世纪",
-    "kind": "思想传统",
-    "description": "早期基督教作者借古代哲学的概念讨论创造、恶、灵魂与上帝。奥古斯丁是拉丁传统中的核心人物。",
+    "kind": "历史脉络",
+    "description": "在罗马帝国转型与基督教兴起之际，将希腊哲学概念转译为拉丁神学与哲学语言，奠定中世纪关于时间、意志、恶与天命的讨论框架。",
     "source": "https://plato.stanford.edu/entries/augustine/",
-    "aliases": [],
+    "aliases": ["教父哲学", "晚古拉丁哲学"],
     "members": [
-      {
-        "personId": "augustine",
-        "role": "代表",
-        "primary": true
-      }
+      { "personId": "augustine", "role": "核心奠基", "primary": true },
+      { "personId": "boethius", "role": "拉丁转译桥梁", "primary": true }
     ]
   },
   {
-    "id": "ibn-rushd",
-    "title": "阿拉伯语逍遥学传统",
+    "id": "islamic-philosophy",
+    "title": "伊斯兰哲学与凯拉姆",
     "group": "晚期古代与中世纪",
     "kind": "思想传统",
-    "description": "以阿拉伯语研习亚里士多德的自然学和形而上学。伊本·西那建立自己的体系，阿威罗伊则以评注著称，两者在许多问题上有分歧。",
-    "source": "https://plato.stanford.edu/entries/ibn-rushd/",
-    "aliases": [],
+    "description": "在阿拉伯语学术世界展开对亚里士多德与新柏拉图主义的创造性体系重构，并与伊斯兰教义学（凯拉姆）围绕因果、永恒与启示展开深层论战。",
+    "source": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/",
+    "aliases": ["阿拉伯语逍遥学传统", "伊斯兰凯拉姆"],
     "members": [
-      {
-        "personId": "avicenna",
-        "role": "发展",
-        "primary": true
-      },
-      {
-        "personId": "averroes",
-        "role": "注释与发展",
-        "primary": true
-      },
-      {
-        "personId": "farabi",
-        "role": "代表",
-        "primary": true
-      }
+      { "personId": "farabi", "role": "伊斯兰哲学奠基", "primary": true },
+      { "personId": "avicenna", "role": "本质与存在体系", "primary": true },
+      { "personId": "ghazali", "role": "凯拉姆与因果批判", "primary": true },
+      { "personId": "averroes", "role": "亚里士多德大注疏家", "primary": true }
+    ]
+  },
+  {
+    "id": "medieval-jewish",
+    "title": "中世纪犹太哲学",
+    "group": "晚期古代与中世纪",
+    "kind": "思想传统",
+    "description": "在希伯来律法、圣经释经与阿拉伯语亚里士多德哲学之间探索理性的权限、神圣属性的否定神学与先知政治。",
+    "source": "https://plato.stanford.edu/entries/maimonides/",
+    "aliases": ["犹太亚里士多德传统"],
+    "members": [
+      { "personId": "maimonides", "role": "集大成者", "primary": true },
+      { "personId": "spinoza", "role": "近代批判回应", "primary": false }
     ]
   },
   {
     "id": "scholasticism",
-    "title": "经院哲学",
+    "title": "中世纪经院哲学",
     "group": "晚期古代与中世纪",
     "kind": "思想传统",
-    "description": "中世纪学校与大学的注疏、问题讨论和争辩构成共同的工作方式。阿奎那在这种制度与写作传统中开展研究。",
+    "description": "依托中世纪修院与大学兴起的辩证问难（Quaestio）传统，围绕共相之争、存在与本质、信仰与理性、自然法与意志自由展开严密论证。",
     "source": "https://plato.stanford.edu/entries/medieval-philosophy/",
-    "aliases": [],
+    "aliases": ["经院哲学", "托马斯主义", "唯名论"],
     "members": [
-      {
-        "personId": "aquinas",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "anselm",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "abelard",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "scotus",
-        "role": "方济各会传统",
-        "primary": true
-      },
-      {
-        "personId": "ockham",
-        "role": "语词与逻辑",
-        "primary": true
-      }
+      { "personId": "anselm", "role": "早期辩证神学", "primary": true },
+      { "personId": "abelard", "role": "逻辑与共相论辩", "primary": true },
+      { "personId": "aquinas", "role": "经院综合巅峰", "primary": true },
+      { "personId": "scotus", "role": "存在单义性与个体性", "primary": true },
+      { "personId": "ockham", "role": "唯名论与认识转向", "primary": true }
     ]
   },
   {
-    "id": "montaigne",
+    "id": "renaissance-humanism",
     "title": "文艺复兴人文主义",
     "group": "文艺复兴与近代",
     "kind": "历史思潮",
-    "description": "重读古典文献改变了人们研究历史、政治与自我的方式。伊拉斯谟与莫尔交流古典读写和公共生活的问题，蒙田把重读古人引向对个人判断的考察。",
-    "source": "https://plato.stanford.edu/entries/montaigne/",
-    "aliases": [],
+    "description": "回归古典拉丁与希腊原典，批判僵化经院烦琐学风，重新确立人性教化、怀疑自省、宗教宽容与公共道德审视。",
+    "source": "https://plato.stanford.edu/entries/humanism-renaissance/",
+    "aliases": ["人文主义"],
     "members": [
-      {
-        "personId": "machiavelli",
-        "role": "历史语境",
-        "primary": false
-      },
-      {
-        "personId": "montaigne",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "erasmus",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "thomas-more",
-        "role": "代表",
-        "primary": true
-      }
+      { "personId": "erasmus", "role": "北方人文主义领袖", "primary": true },
+      { "personId": "thomas-more", "role": "乌托邦与良心政治", "primary": true },
+      { "personId": "montaigne", "role": "随笔自省与怀疑论", "primary": true },
+      { "personId": "machiavelli", "role": "古典史学语境", "primary": false }
     ]
   },
   {
-    "id": "republicanism",
-    "title": "共和主义",
+    "id": "republicanism-modern-politics",
+    "title": "共和主义与近代政治现实论",
     "group": "文艺复兴与近代",
     "kind": "政治思想传统",
-    "description": "围绕自由、公民身份和共和国的制度展开讨论。马基雅维利借罗马史考察共和国的自由，圭恰迪尼用具体历史情境检验他的结论。",
+    "description": "摆脱道德说教与神学正当性，直面权力运作、制度制衡、公民德性与共和国自由的脆弱条件。",
     "source": "https://plato.stanford.edu/entries/republicanism/",
-    "aliases": [],
+    "aliases": ["共和主义", "公民人文主义"],
     "members": [
-      {
-        "personId": "machiavelli",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "guicciardini",
-        "role": "回应与发展",
-        "primary": true
-      },
-      {
-        "personId": "rousseau",
-        "role": "发展",
-        "primary": false
-      }
+      { "personId": "machiavelli", "role": "奠基", "primary": true },
+      { "personId": "guicciardini", "role": "历史情境批判", "primary": true },
+      { "personId": "montesquieu", "role": "分权与政体精神", "primary": true },
+      { "personId": "rousseau", "role": "近代共和改造", "primary": false },
+      { "personId": "cicero", "role": "古典共和源头", "primary": false }
     ]
   },
   {
-    "id": "skepticism",
-    "title": "怀疑主义传统",
+    "id": "natural-law-contract",
+    "title": "近代自然法与社会契约",
     "group": "文艺复兴与近代",
-    "kind": "思想传统",
-    "description": "重考人的判断能力与知识的限度。蒙田对古代怀疑论的接受，与休谟所说的缓和的怀疑论，需要分别理解。",
-    "source": "https://plato.stanford.edu/entries/skepticism/",
-    "aliases": [],
+    "kind": "政治思想传统",
+    "description": "以自然权利、自然状态与个体同意重构政治主权、财产权与国际法秩序，奠定现代宪政与政治哲学基石。",
+    "source": "https://plato.stanford.edu/entries/contractarianism/",
+    "aliases": ["社会契约传统", "近代自然法"],
     "members": [
-      {
-        "personId": "montaigne",
-        "role": "承接",
-        "primary": false
-      },
-      {
-        "personId": "hume",
-        "role": "发展",
-        "primary": false
-      }
-    ]
-  },
-  {
-    "id": "francis-bacon",
-    "title": "实验哲学传统",
-    "group": "文艺复兴与近代",
-    "kind": "方法传统",
-    "description": "培根倡导有组织的观察、实验和归纳。伏尔泰后来在《哲学通信》中向法语读者推介这种研究理想。",
-    "source": "https://plato.stanford.edu/entries/francis-bacon/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "bacon",
-        "role": "倡导",
-        "primary": true
-      },
-      {
-        "personId": "voltaire",
-        "role": "传播",
-        "primary": false
-      }
+      { "personId": "grotius", "role": "近代自然法与国际法奠基", "primary": true },
+      { "personId": "hobbes", "role": "绝对主权契约论", "primary": true },
+      { "personId": "rousseau", "role": "公意与人民主权", "primary": true },
+      { "personId": "locke", "role": "有限政府与财产权", "primary": false },
+      { "personId": "kant", "role": "理性法权改造", "primary": false },
+      { "personId": "rawls", "role": "二十世纪复兴", "primary": false }
     ]
   },
   {
     "id": "rationalism",
-    "title": "理性主义",
+    "title": "近代理性主义",
     "group": "文艺复兴与近代",
-    "kind": "认识论传统",
-    "description": "笛卡尔、斯宾诺莎与莱布尼茨通常被放在一起讨论理性、必然真理与先天知识。三人对于实体和观念的主张各不相同。",
+    "kind": "认识论与形而上学传统",
+    "description": "以数学式清楚明白的理性直观与演绎为知识典范，围绕实体、心身关系、先天观念与充足理由律建构宏大体系。",
     "source": "https://plato.stanford.edu/entries/rationalism-empiricism/",
-    "aliases": [
-      "近代理性主义"
-    ],
+    "aliases": ["理性主义", "大陆理性派", "近代身心论争"],
     "members": [
-      {
-        "personId": "descartes",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "spinoza",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "leibniz",
-        "role": "代表",
-        "primary": true
-      }
+      { "personId": "descartes", "role": "奠基", "primary": true },
+      { "personId": "elisabeth", "role": "心身因果批判对话", "primary": true },
+      { "personId": "spinoza", "role": "几何学一元论", "primary": true },
+      { "personId": "leibniz", "role": "单子论与逻辑体系", "primary": true }
     ]
   },
   {
     "id": "empiricism",
-    "title": "经验主义",
+    "title": "近代经验主义",
     "group": "文艺复兴与近代",
     "kind": "认识论传统",
-    "description": "洛克、贝克莱与休谟都重视经验在认识中的作用。他们对抽象观念、物质及因果知识的不同判断，构成这条脉络内部的争论。",
+    "description": "主张一切关于事实的知识均源于感觉经验与观察实验，从培根归纳法、洛克观念论一直推进至贝克莱非物质论与休谟因果怀疑。",
     "source": "https://plato.stanford.edu/entries/rationalism-empiricism/",
-    "aliases": [
-      "英国经验主义"
-    ],
+    "aliases": ["经验主义", "英国经验派", "实验哲学传统"],
     "members": [
-      {
-        "personId": "locke",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "berkeley",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "hume",
-        "role": "代表",
-        "primary": true
-      }
+      { "personId": "bacon", "role": "实验与归纳先声", "primary": true },
+      { "personId": "locke", "role": "观念论奠基", "primary": true },
+      { "personId": "berkeley", "role": "存在即被感知", "primary": true },
+      { "personId": "hume", "role": "彻底经验怀疑论", "primary": true }
     ]
   },
   {
-    "id": "contractarianism",
-    "title": "社会契约传统",
-    "group": "文艺复兴与近代",
-    "kind": "政治思想传统",
-    "description": "从同意、契约或公意追问政治权威的正当性。霍布斯、洛克和卢梭对自然状态、主权与自由给出不同答案。",
-    "source": "https://plato.stanford.edu/entries/contractarianism/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "hobbes",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "locke",
-        "role": "代表",
-        "primary": false
-      },
-      {
-        "personId": "rousseau",
-        "role": "代表",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "enlightenment",
-    "title": "启蒙思想",
+    "id": "enlightenment-history",
+    "title": "启蒙思想与历史哲学",
     "group": "文艺复兴与近代",
     "kind": "历史思潮",
-    "description": "十八世纪的启蒙在多个地区展开。名单包括法国与苏格兰的不同脉络，也标出对启蒙时代进步观提出内部批评的人物。",
+    "description": "以公共理性审视宗教不宽容、专制制度与文明进程，同时在维柯与卢梭身上孕育出对历史文化独特性与进步观的深刻反思。",
     "source": "https://plato.stanford.edu/entries/enlightenment/",
-    "aliases": [],
+    "aliases": ["启蒙思想", "启蒙运动", "近代历史哲学"],
     "members": [
-      {
-        "personId": "voltaire",
-        "role": "法国启蒙",
-        "primary": true
-      },
-      {
-        "personId": "hume",
-        "role": "苏格兰启蒙",
-        "primary": false
-      },
-      {
-        "personId": "rousseau",
-        "role": "参与及批判",
-        "primary": false
-      },
-      {
-        "personId": "kant",
-        "role": "德意志启蒙",
-        "primary": false
-      },
-      {
-        "personId": "wollstonecraft",
-        "role": "权利论辩",
-        "primary": false
-      },
-      {
-        "personId": "montesquieu",
-        "role": "政治与法律",
-        "primary": true
-      }
+      { "personId": "vico", "role": "反笛卡尔历史哲学先驱", "primary": true },
+      { "personId": "voltaire", "role": "法国启蒙与宽容论辩", "primary": true },
+      { "personId": "montesquieu", "role": "法制启蒙", "primary": false },
+      { "personId": "rousseau", "role": "启蒙内部批判者", "primary": false },
+      { "personId": "wollstonecraft", "role": "启蒙权利扩展至女性", "primary": false },
+      { "personId": "kant", "role": "德意志启蒙界定", "primary": false }
     ]
   },
   {
-    "id": "kantianism",
-    "title": "康德与后康德哲学",
-    "group": "近现代思想",
+    "id": "modern-religious-skepticism",
+    "title": "近代宗教与怀疑论争",
+    "group": "文艺复兴与近代",
     "kind": "问题传统",
-    "description": "围绕康德对经验条件、物自身与自由的区分，后继者走向不同方向。叔本华从表象与意志重写这些问题，黑格尔则以体系哲学展开回应。",
-    "source": "https://plato.stanford.edu/entries/schopenhauer/",
-    "aliases": [],
+    "description": "在近代科学兴起与古代怀疑论复兴的双重冲击下，重新划定几何理性、经验怀疑与宗教信仰之间的张力与界限。",
+    "source": "https://plato.stanford.edu/entries/pascal/",
+    "aliases": ["法国近代宗教哲学", "近代怀疑主义"],
     "members": [
-      {
-        "personId": "kant",
-        "role": "起点",
-        "primary": true
-      },
-      {
-        "personId": "fichte",
-        "role": "承接与改造",
-        "primary": false
-      },
-      {
-        "personId": "schelling",
-        "role": "承接与改造",
-        "primary": false
-      },
-      {
-        "personId": "schopenhauer",
-        "role": "承接与改造",
-        "primary": false
-      },
-      {
-        "personId": "hegel",
-        "role": "体系性回应",
-        "primary": false
-      }
+      { "personId": "pascal", "role": "理性限度与信仰赌注", "primary": true },
+      { "personId": "montaigne", "role": "怀疑论先导", "primary": false },
+      { "personId": "hume", "role": "自然宗教批判", "primary": false },
+      { "personId": "kierkegaard", "role": "十九世纪信仰跃迁呼应", "primary": false }
     ]
   },
   {
-    "id": "hegel",
-    "title": "德国观念论",
+    "id": "kant-german-idealism",
+    "title": "康德与德国观念论",
+    "group": "近现代思想",
+    "kind": "思想传统",
+    "description": "由康德的先验批判哲学掀起哥白尼式转向，经费希特、谢林、黑格尔与叔本华围绕主体自由、物自身、历史辩证法与意志展开壮阔争鸣。",
+    "source": "https://plato.stanford.edu/entries/kant/",
+    "aliases": ["康德与后康德哲学", "德国观念论", "德国古典哲学", "哲学悲观主义"],
+    "members": [
+      { "personId": "kant", "role": "批判哲学奠基", "primary": true },
+      { "personId": "fichte", "role": "自我与知识学", "primary": true },
+      { "personId": "schelling", "role": "自然哲学与同一体系", "primary": true },
+      { "personId": "hegel", "role": "辩证法与绝对精神体系", "primary": true },
+      { "personId": "schopenhauer", "role": "意志与表象反叛", "primary": true }
+    ]
+  },
+  {
+    "id": "utilitarianism-liberalism",
+    "title": "功利主义与现代自由主义",
+    "group": "近现代思想",
+    "kind": "伦理与政治传统",
+    "description": "围绕最大多数人福祉、个体自由边界、民主社会的多数暴政、多元公共领域与公平正义原则展开现代伦理政治建构。",
+    "source": "https://plato.stanford.edu/entries/utilitarianism-history/",
+    "aliases": ["功利主义", "自由主义政治哲学", "二十世纪政治哲学"],
+    "members": [
+      { "personId": "bentham", "role": "经典功利主义奠基", "primary": true },
+      { "personId": "tocqueville", "role": "现代民主社会诊断", "primary": true },
+      { "personId": "mill", "role": "自由论与功利主义修订", "primary": true },
+      { "personId": "arendt", "role": "极权批判与公共行动", "primary": true },
+      { "personId": "rawls", "role": "公平即正义理论", "primary": true }
+    ]
+  },
+  {
+    "id": "marxism",
+    "title": "马克思主义与历史唯物主义",
+    "group": "近现代思想",
+    "kind": "思想传统",
+    "description": "从政治经济学批判、生产关系与阶级分析出发，延展出关于国家、商品物化、文化领导权与意识形态国家机器的多条批判路线。",
+    "source": "https://plato.stanford.edu/entries/marx/",
+    "aliases": ["马克思主义传统", "西方马克思主义"],
+    "members": [
+      { "personId": "marx", "role": "奠基", "primary": true },
+      { "personId": "engels", "role": "共同创立与体系阐发", "primary": true },
+      { "personId": "lenin", "role": "国家与革命理论", "primary": true },
+      { "personId": "lukacs", "role": "物化与阶级意识", "primary": true },
+      { "personId": "gramsci", "role": "文化领导权理论", "primary": true },
+      { "personId": "althusser", "role": "结构主义重读马克思", "primary": true }
+    ]
+  },
+  {
+    "id": "positivism-philosophy-of-science",
+    "title": "实证主义与科学哲学",
+    "group": "近现代思想",
+    "kind": "学科传统",
+    "description": "追问科学知识与形而上学的划界标准、经验证实与可证伪性，以及科学范式转换的历史与社会条件。",
+    "source": "https://plato.stanford.edu/entries/scientific-method/",
+    "aliases": ["科学哲学", "实证主义"],
+    "members": [
+      { "personId": "comte", "role": "古典实证主义奠基", "primary": true },
+      { "personId": "popper", "role": "批判理性主义与证伪论", "primary": true },
+      { "personId": "kuhn", "role": "科学范式与历史转向", "primary": true },
+      { "personId": "carnap", "role": "逻辑经验主义", "primary": false },
+      { "personId": "quine", "role": "整体论与自然化认识论", "primary": false }
+    ]
+  },
+  {
+    "id": "pragmatism",
+    "title": "美国实用主义",
+    "group": "近现代思想",
+    "kind": "思想传统",
+    "description": "打破主客旁观者认识论，将概念意义、真理检验与民主教育扎根于具体的行动实践、实验探究与实际后果之中。",
+    "source": "https://plato.stanford.edu/entries/pragmatism/",
+    "aliases": ["实用主义"],
+    "members": [
+      { "personId": "peirce", "role": "奠基与符号学", "primary": true },
+      { "personId": "james", "role": "彻底经验与实用真理", "primary": true },
+      { "personId": "dewey", "role": "工具主义与民主教育", "primary": true }
+    ]
+  },
+  {
+    "id": "analytic-philosophy",
+    "title": "分析哲学与逻辑经验主义",
+    "group": "近现代思想",
+    "kind": "思想传统",
+    "description": "以现代数理逻辑和语言分析为利器，围绕意义与指称、逻辑构造、日常语言游戏、分析—综合区分与整体论深刻改写当代哲学方法。",
+    "source": "https://plato.stanford.edu/entries/analysis/",
+    "aliases": ["分析哲学", "逻辑实证主义", "维也纳学派"],
+    "members": [
+      { "personId": "frege", "role": "现代逻辑与语言转向奠基", "primary": true },
+      { "personId": "russell", "role": "逻辑原子主义与摹状词", "primary": true },
+      { "personId": "wittgenstein", "role": "逻辑图像论与语言游戏", "primary": true },
+      { "personId": "carnap", "role": "维也纳学派与逻辑句法", "primary": true },
+      { "personId": "quine", "role": "批判经验论教条与整体论", "primary": true }
+    ]
+  },
+  {
+    "id": "phenomenology-hermeneutics",
+    "title": "现象学与哲学解释学",
+    "group": "近现代思想",
+    "kind": "思想传统",
+    "description": "从布伦塔诺意向性出发，经胡塞尔现象学还原、海德格尔基础本体论、梅洛-庞蒂身体知觉与伽达默尔历史视域融合，重塑现代主体与理解观。",
+    "source": "https://plato.stanford.edu/entries/phenomenology/",
+    "aliases": ["现象学", "描述心理学", "哲学解释学"],
+    "members": [
+      { "personId": "brentano", "role": "意向性先驱", "primary": true },
+      { "personId": "husserl", "role": "现象学奠基", "primary": true },
+      { "personId": "heidegger", "role": "存在论转向", "primary": true },
+      { "personId": "gadamer", "role": "哲学解释学集大成", "primary": true },
+      { "personId": "merleau-ponty", "role": "知觉与身体现象学", "primary": true },
+      { "personId": "sartre", "role": "意识与自由现象学", "primary": false },
+      { "personId": "arendt", "role": "现象学政治转向", "primary": false }
+    ]
+  },
+  {
+    "id": "existentialism-life",
+    "title": "存在主义与生命哲学",
     "group": "近现代思想",
     "kind": "历史思潮",
-    "description": "康德的批判哲学引发费希特、谢林、黑格尔等人的体系尝试。这里标出康德的奠基位置以及黑格尔的体系。",
-    "source": "https://plato.stanford.edu/entries/hegel/",
-    "aliases": [],
+    "description": "拒绝把具体个体消融在抽象体系之中，直面焦虑、价值虚无、绝对自由、责任处境与生命自我创造。",
+    "source": "https://plato.stanford.edu/entries/existentialism/",
+    "aliases": ["存在主义", "生存哲学"],
     "members": [
-      {
-        "personId": "kant",
-        "role": "奠基",
-        "primary": false
-      },
-      {
-        "personId": "fichte",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "schelling",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "hegel",
-        "role": "代表",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "pessimism",
-    "title": "哲学悲观主义",
-    "group": "近现代思想",
-    "kind": "思想传统",
-    "description": "叔本华以不断求取的意志解释欲求与痛苦。尼采早年深受他影响，后来重新审视生命肯定与禁欲理想。",
-    "source": "https://plato.stanford.edu/entries/schopenhauer/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "schopenhauer",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "nietzsche",
-        "role": "批判性回应",
-        "primary": false
-      }
-    ]
-  },
-  {
-    "id": "marx",
-    "title": "马克思主义传统",
-    "group": "近现代思想",
-    "kind": "思想传统",
-    "description": "从合作写作到对国家、商品形式、领导权和意识形态的争论，各条路线采用不同的分析尺度。",
-    "source": "https://plato.stanford.edu/entries/marx/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "marx",
-        "role": "奠基",
-        "primary": true
-      },
-      {
-        "personId": "engels",
-        "role": "合作写作",
-        "primary": true
-      },
-      {
-        "personId": "lenin",
-        "role": "国家理论",
-        "primary": true
-      },
-      {
-        "personId": "lukacs",
-        "role": "物化批判",
-        "primary": true
-      },
-      {
-        "personId": "gramsci",
-        "role": "领导权研究",
-        "primary": true
-      },
-      {
-        "personId": "althusser",
-        "role": "重读马克思",
-        "primary": true
-      }
+      { "personId": "kierkegaard", "role": "生存哲学先驱", "primary": true },
+      { "personId": "nietzsche", "role": "价值重估与生命肯定", "primary": true },
+      { "personId": "sartre", "role": "法国存在主义代表", "primary": true },
+      { "personId": "heidegger", "role": "此在分析资源", "primary": false },
+      { "personId": "beauvoir", "role": "处境与自由伦理", "primary": false }
     ]
   },
   {
@@ -643,484 +438,47 @@
     "title": "法兰克福学派与批判理论",
     "group": "近现代思想",
     "kind": "思想传统",
-    "description": "从资本主义社会的生产关系追问需要、支配和改变生活方式的条件。",
+    "description": "结合马克思主义、韦伯理性化诊断与精神分析，批判工具理性、文化工业与单向度社会，并在哈贝马斯处转向交往理性与商谈伦理。",
     "source": "https://plato.stanford.edu/entries/critical-theory/",
-    "aliases": [],
+    "aliases": ["法兰克福学派", "批判理论"],
     "members": [
-      {
-        "personId": "marcuse",
-        "role": "第一代批判理论",
-        "primary": true
-      }
+      { "personId": "marcuse", "role": "单向度社会与爱欲解放", "primary": true },
+      { "personId": "adorno", "role": "启蒙辩证法与否定辩证法", "primary": true },
+      { "personId": "habermas", "role": "交往行动与公共领域", "primary": true }
     ]
   },
   {
-    "id": "psychoanalysis",
-    "title": "精神分析",
-    "group": "近现代思想",
-    "kind": "思想传统",
-    "description": "从症状、梦与移情研究无意识，拉康借语言和认同问题重读弗洛伊德。",
-    "source": "https://plato.stanford.edu/entries/lacan/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "freud",
-        "role": "创立",
-        "primary": true
-      },
-      {
-        "personId": "lacan",
-        "role": "重读弗洛伊德",
-        "primary": true
-      },
-      {
-        "personId": "marcuse",
-        "role": "社会批判中的接受",
-        "primary": false
-      }
-    ]
-  },
-  {
-    "id": "structuralism",
-    "title": "结构主义",
-    "group": "近现代思想",
-    "kind": "方法传统",
-    "description": "从符号在系统中的差异，读到亲属关系和神话结构，再看精神分析如何借用和改变这些方法。",
-    "source": "https://plato.stanford.edu/entries/lacan/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "saussure",
-        "role": "语言学来源",
-        "primary": true
-      },
-      {
-        "personId": "levi-strauss",
-        "role": "人类学",
-        "primary": true
-      },
-      {
-        "personId": "lacan",
-        "role": "借鉴语言学",
-        "primary": false
-      }
-    ]
-  },
-  {
-    "id": "derrida",
-    "title": "解构与后结构主义论争",
+    "id": "psychoanalysis-poststructuralism",
+    "title": "精神分析与结构／后结构主义",
     "group": "近现代思想",
     "kind": "思想语境",
-    "description": "围绕结构的中心、意义的差异和主体的形成展开争论。此处区分作者的具体工作及后来的接受。",
+    "description": "由弗洛伊德无意识与索绪尔语言符号差异发端，经列维-斯特劳斯与拉康结构化，再由福柯谱系学、德里达解构与德勒兹差异哲学瓦解中心主体神话。",
     "source": "https://plato.stanford.edu/entries/derrida/",
-    "aliases": [],
+    "aliases": ["精神分析", "结构主义", "解构与后结构主义论争", "法国历史认识论与谱系学"],
     "members": [
-      {
-        "personId": "derrida",
-        "role": "解构",
-        "primary": true
-      },
-      {
-        "personId": "foucault",
-        "role": "谱系学",
-        "primary": false
-      },
-      {
-        "personId": "butler",
-        "role": "规范与主体化",
-        "primary": false
-      }
+      { "personId": "freud", "role": "精神分析创立", "primary": true },
+      { "personId": "saussure", "role": "结构语言学奠基", "primary": true },
+      { "personId": "lacan", "role": "结构主义重读弗洛伊德", "primary": true },
+      { "personId": "levi-strauss", "role": "结构人类学", "primary": true },
+      { "personId": "deleuze", "role": "差异与生成哲学", "primary": true },
+      { "personId": "foucault", "role": "考古学与权力谱系", "primary": true },
+      { "personId": "derrida", "role": "解构与延异", "primary": true },
+      { "personId": "althusser", "role": "结构主义马克思主义", "primary": false },
+      { "personId": "butler", "role": "后结构性别理论", "primary": false }
     ]
   },
   {
-    "id": "pragmatism",
-    "title": "实用主义",
+    "id": "feminist-philosophy",
+    "title": "女性主义哲学",
     "group": "近现代思想",
     "kind": "思想传统",
-    "description": "以探究、行动和实践后果理解概念与知识。皮尔士、詹姆斯和杜威对于真理与经验的论述各有侧重。",
-    "source": "https://plato.stanford.edu/entries/pragmatism/",
-    "aliases": [],
+    "description": "从启蒙时期的女性教育与公民权利论辩，发展至存在主义“他者”剖析与后结构性别操演理论，深刻重审主体、身体与社会规范。",
+    "source": "https://plato.stanford.edu/entries/feminism-topics/",
+    "aliases": ["女性主义思想", "性别哲学"],
     "members": [
-      {
-        "personId": "peirce",
-        "role": "奠基",
-        "primary": true
-      },
-      {
-        "personId": "james",
-        "role": "发展",
-        "primary": true
-      },
-      {
-        "personId": "dewey",
-        "role": "发展",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "analysis",
-    "title": "分析哲学",
-    "group": "近现代思想",
-    "kind": "思想传统",
-    "description": "早期的重要线索包括逻辑分析、数学基础及语言的意义。弗雷格、罗素和维特根斯坦在这些问题上既有继承，也有争论。",
-    "source": "https://plato.stanford.edu/entries/analysis/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "frege",
-        "role": "奠基",
-        "primary": true
-      },
-      {
-        "personId": "russell",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "wittgenstein",
-        "role": "发展",
-        "primary": true
-      },
-      {
-        "personId": "quine",
-        "role": "经验主义与逻辑",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "phenomenology",
-    "title": "现象学",
-    "group": "近现代思想",
-    "kind": "思想传统",
-    "description": "胡塞尔以对意识与意向性的描述建立现象学。海德格尔、萨特和波伏瓦以不同方式将它引向存在、自由和处境。",
-    "source": "https://plato.stanford.edu/entries/phenomenology/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "husserl",
-        "role": "奠基",
-        "primary": true
-      },
-      {
-        "personId": "heidegger",
-        "role": "改造",
-        "primary": true
-      },
-      {
-        "personId": "sartre",
-        "role": "发展",
-        "primary": false
-      },
-      {
-        "personId": "beauvoir",
-        "role": "承接与发展",
-        "primary": false
-      }
-    ]
-  },
-  {
-    "id": "existentialism",
-    "title": "存在主义",
-    "group": "近现代思想",
-    "kind": "历史思潮",
-    "description": "十九世纪的克尔凯郭尔与尼采构成后来运动的思想先声。海德格尔提供重要思想资源。萨特和波伏瓦则是法国存在主义的代表。",
-    "source": "https://plato.stanford.edu/entries/existentialism/",
-    "aliases": [
-      "存在与生存问题"
-    ],
-    "members": [
-      {
-        "personId": "kierkegaard",
-        "role": "先驱",
-        "primary": true
-      },
-      {
-        "personId": "nietzsche",
-        "role": "先驱",
-        "primary": true
-      },
-      {
-        "personId": "heidegger",
-        "role": "思想资源",
-        "primary": false
-      },
-      {
-        "personId": "sartre",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "beauvoir",
-        "role": "代表",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "beauvoir",
-    "title": "女性主义思想",
-    "group": "近现代思想",
-    "kind": "思想传统",
-    "description": "沃斯通克拉夫特从教育和权利切入，波伏瓦从处境与他者问题切入。这条跨时代的线索也标明现代命名与较早作者之间的距离。",
-    "source": "https://plato.stanford.edu/entries/beauvoir/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "wollstonecraft",
-        "role": "早期权利思想",
-        "primary": true
-      },
-      {
-        "personId": "beauvoir",
-        "role": "代表",
-        "primary": false
-      },
-      {
-        "personId": "butler",
-        "role": "规范与主体化",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "pythagoras",
-    "title": "毕达哥拉斯传统",
-    "group": "古典世界",
-    "kind": "思想传统",
-    "description": "围绕毕达哥拉斯及其追随者形成的生活方式、灵魂观与数的秩序。早期材料多由后世作者传述，须区分人物证词与后来的学派归说。",
-    "source": "https://plato.stanford.edu/entries/pythagoras/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "pythagoras",
-        "role": "早期人物",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "parmenides",
-    "title": "埃利亚学派",
-    "group": "古典世界",
-    "kind": "思想传统",
-    "description": "以巴门尼德关于存在的论证为中心，芝诺通过悖论回应运动与多的难题。两人的论证相互关联，但不应被压缩成同一套论题。",
-    "source": "https://plato.stanford.edu/entries/parmenides/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "parmenides",
-        "role": "代表",
-        "primary": true
-      },
-      {
-        "personId": "zeno-elea",
-        "role": "辩护与发展",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "sophists",
-    "title": "智者传统",
-    "group": "古典世界",
-    "kind": "思想传统",
-    "description": "五世纪雅典的言说、教育与公共生活中出现多种智者实践。普罗泰戈拉是现有图谱中的入口；高尔吉亚、希庇阿斯等仍是待补分支。",
-    "source": "https://plato.stanford.edu/entries/sophists/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "protagoras",
-        "role": "代表",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "skepticism-ancient",
-    "title": "皮浪主义",
-    "group": "古典世界",
-    "kind": "怀疑主义传统",
-    "description": "从皮浪与蒂蒙的早期形象，到埃奈西德穆、阿格里帕的论式，再到塞克斯都的系统记述。悬置判断与依照显现生活是这条传统的关键问题。",
-    "source": "https://plato.stanford.edu/entries/skepticism-ancient/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "sextus",
-        "role": "系统记述",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "boethius",
-    "title": "晚古拉丁哲学",
-    "group": "晚期古代与中世纪",
-    "kind": "历史语境",
-    "description": "晚期古代拉丁语世界在基督教思想、希腊哲学与罗马教育传统之间进行转译和重组。波爱修是现有图谱的代表入口。",
-    "source": "https://plato.stanford.edu/entries/boethius/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "boethius",
-        "role": "代表",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "al-ghazali",
-    "title": "伊斯兰凯拉姆",
-    "group": "晚期古代与中世纪",
-    "kind": "神学论辩传统",
-    "description": "伊斯兰教义论辩发展出关于神、世界、因果、自由与理性证明的复杂讨论。安萨里既批判部分哲学命题，也吸收并运用论证方法。",
-    "source": "https://plato.stanford.edu/entries/al-ghazali/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "ghazali",
-        "role": "代表",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "maimonides",
-    "title": "中世纪犹太哲学",
-    "group": "晚期古代与中世纪",
-    "kind": "思想传统",
-    "description": "犹太哲学家在希腊哲学、阿拉伯语学术环境、希伯来释经与宗教实践之间展开论证。迈蒙尼德是现有图谱的代表入口。",
-    "source": "https://plato.stanford.edu/entries/maimonides/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "maimonides",
-        "role": "代表",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "elisabeth-bohemia",
-    "title": "近代身心论争",
-    "group": "文艺复兴与近代",
-    "kind": "问题传统",
-    "description": "围绕心灵与身体如何区分、结合并发生因果作用的通信和论辩。波希米亚的伊丽莎白不仅提出反例，也发展了自己的伦理与政治判断。",
-    "source": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "elisabeth",
-        "role": "通信与批评",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "pascal",
-    "title": "法国近代宗教哲学",
-    "group": "文艺复兴与近代",
-    "kind": "思想传统",
-    "description": "在科学、怀疑、信仰与人的有限性之间考察理性的权限。帕斯卡的论证既不等同于纯粹反理性主义，也不只是护教修辞。",
-    "source": "https://plato.stanford.edu/entries/pascal/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "pascal",
-        "role": "代表",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "utilitarianism-history",
-    "title": "功利主义",
-    "group": "近现代思想",
-    "kind": "伦理学传统",
-    "description": "以相关者的福祉及行动后果为道德评价的核心尺度。边沁建立系统方案，密尔修订其价值理论与政治含义；两人之间也有重要差异。",
-    "source": "https://plato.stanford.edu/entries/utilitarianism-history/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "bentham",
-        "role": "系统阐述",
-        "primary": true
-      },
-      {
-        "personId": "mill",
-        "role": "发展与修订",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "brentano",
-    "title": "描述心理学",
-    "group": "近现代思想",
-    "kind": "心理学传统",
-    "description": "以对心理现象的描述和分类为起点，关注意向性、表象与心理活动的结构。布伦塔诺的工作也影响了现象学和分析哲学的若干路线。",
-    "source": "https://plato.stanford.edu/entries/brentano/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "brentano",
-        "role": "代表",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "arendt",
-    "title": "二十世纪政治哲学",
-    "group": "近现代思想",
-    "kind": "政治哲学传统",
-    "description": "围绕极权主义、公共行动、制度正义、自由与政治共同体展开讨论。阿伦特与罗尔斯代表了不同的问题意识和方法。",
-    "source": "https://plato.stanford.edu/entries/arendt/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "arendt",
-        "role": "行动与公共领域",
-        "primary": true
-      },
-      {
-        "personId": "rawls",
-        "role": "正义理论",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "foucault",
-    "title": "法国历史认识论与谱系学",
-    "group": "近现代思想",
-    "kind": "方法传统",
-    "description": "通过知识实践、制度、分类和权力关系的历史调查，追问现代主体与知识对象如何形成。福柯的研究不能简单等同于一套固定的后结构主义教义。",
-    "source": "https://plato.stanford.edu/entries/foucault/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "foucault",
-        "role": "历史研究",
-        "primary": true
-      }
-    ]
-  },
-  {
-    "id": "scientific-method",
-    "title": "科学哲学",
-    "group": "近现代思想",
-    "kind": "学科传统",
-    "description": "研究科学知识的证据、方法、解释、理论结构及其历史和社会条件。波普尔的可证伪性只是其中一条重要路线，而不是整个领域的唯一标准。",
-    "source": "https://plato.stanford.edu/entries/scientific-method/",
-    "aliases": [],
-    "members": [
-      {
-        "personId": "popper",
-        "role": "批判理性主义",
-        "primary": true
-      }
+      { "personId": "wollstonecraft", "role": "启蒙权利先驱", "primary": true },
+      { "personId": "beauvoir", "role": "第二性与他者处境", "primary": true },
+      { "personId": "butler", "role": "性别操演与规范批判", "primary": true }
     ]
   }
 ]

@@ -3,102 +3,62 @@
   "name": "费希特",
   "shortName": "费希特",
   "latin": "Johann Gottlieb Fichte",
-  "aliases": [],
+  "aliases": [
+    "约翰·戈特利布·费希特"
+  ],
   "born": 1762,
   "died": 1814,
   "dates": "1762–1814",
   "era": "nineteenth",
+  "domain": "mind",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "康德之后德国观念论的急先锋。费希特毅然抛弃康德不可知的“物自身”，将哲学建立在绝对自我的自由“本原行动”（Tathandlung）之上，并通过“自我设定非我”与“他者召唤”开创了影响黑格尔与整个现代哲学的相互承认理论。",
   "source": "https://plato.stanford.edu/entries/johann-fichte/",
-  "color": "#e6bd86",
   "keywords": [
-    "自我",
-    "知识的根据",
-    "自由"
-  ],
-  "featuredWorkTitles": [
-    "全部知识学的基础",
-    "人的使命"
+    "绝对自我",
+    "本原行动",
+    "相互承认",
+    "知识学"
   ],
   "themes": [
     {
-      "id": "fichte:foundation",
-      "title": "自我的活动与限制",
-      "guide": "",
+      "id": "fichte:theme:absolute-ego",
+      "title": "绝对自我与自由本原行动",
+      "guide": "意识不是被动接受外物刺激的容器，而是自我设定自身的纯粹自由行动；哲学选择独断论还是观念论，取决于人是什么样的人。",
       "workIds": [
-        "fichte:work:science"
+        "fichte:work:science-of-knowledge"
       ]
     },
     {
-      "id": "fichte:right",
-      "title": "承认与法权",
-      "guide": "",
+      "id": "fichte:theme:intersubjectivity",
+      "title": "他者召唤与相互承认法权",
+      "guide": "首次严格论证“没有他者的自由召唤，个体甚至无法形成完整的自我意识”，由此将法权共同体奠基在自由主体间的相互承认之上。",
       "workIds": [
-        "fichte:work:right"
-      ],
-      "color": "#90c6bd"
-    },
-    {
-      "id": "fichte:conscience-and-duty",
-      "title": "良知、义务与实践确信",
-      "guide": "",
-      "workIds": [
-        "fichte:work:catalogue-2"
-      ]
-    },
-    {
-      "id": "fichte:vocation-and-education",
-      "title": "学者、教化与社会使命",
-      "guide": "",
-      "workIds": [
-        "fichte:work:scholar-vocation"
+        "fichte:work:natural-right"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "fichte:work:science",
+      "id": "fichte:work:science-of-knowledge",
       "title": "全部知识学的基础",
       "aliases": [],
-      "year": "",
+      "year": "1794",
       "maturity": "guided",
-      "description": "开篇三节依次讨论自我设定、对设与限制，所问是经验和判断的条件。",
+      "description": "以自我设定自身、自我设定非我、自我与非我相互限制三条本原原则重构康德先验体系的德国观念论里程碑。",
       "catalog": "https://plato.stanford.edu/entries/johann-fichte/",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "fichte:work:right",
+      "id": "fichte:work:natural-right",
       "title": "自然法权基础",
       "aliases": [],
-      "year": "",
+      "year": "1796",
       "maturity": "guided",
-      "description": "开篇从有限理性存在者的自我意识推到召唤和承认，随后才解释法权关系。",
+      "description": "开创主体间性“召唤与承认”理论，将身体与法权关系确立为个体自我意识的先验条件。",
       "catalog": "https://plato.stanford.edu/entries/johann-fichte/",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "fichte:work:catalogue-2",
-      "title": "人的使命",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.boerverlag.de/Fichte_Bestimmung.html",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "fichte:work:scholar-vocation",
-      "title": "论学者的使命",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://upload.wikimedia.org/wikipedia/commons/7/7e/The_popular_works_of_Johann_Gottlieb_Fichte%3B_%28IA_cu31924032296828%29.pdf",
       "readingNote": null,
       "sections": []
     }

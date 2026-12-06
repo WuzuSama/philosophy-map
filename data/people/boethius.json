@@ -4,84 +4,59 @@
   "shortName": "波爱修",
   "latin": "Anicius Manlius Severinus Boethius",
   "aliases": [
-    "波埃修",
-    "波伊提乌"
+    "波爱修斯"
   ],
   "born": 480,
   "died": 524,
-  "dates": "约480–约524",
+  "dates": "约480–524",
   "era": "medieval",
+  "domain": "religion",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "“最后的罗马人与第一位经院哲学家”。波爱修将亚里士多德逻辑著作译注成拉丁文并开启中世纪共相之争；入狱待决之际写下的《哲学的慰藉》以永恒当下调和神圣预知与人类自由意志。",
   "source": "https://plato.stanford.edu/entries/boethius/",
-  "color": "#a8b8e8",
-  "featuredWorkTitles": [
-    "哲学的慰藉"
+  "keywords": [
+    "哲学的慰藉",
+    "永恒与预知",
+    "共相之争"
   ],
   "themes": [
     {
-      "id": "boethius:fortune",
-      "title": "幸运与可失之物",
-      "guide": "",
+      "id": "boethius:theme:eternity-freewill",
+      "title": "神圣永恒与人类自由意志",
+      "guide": "区分时间中的“绵延无尽”与超越时间的“永恒”（完整同时占有无限生命）：上帝在永恒当下“看见”而非“强迫”我们的自由选择。",
       "workIds": [
         "boethius:work:consolation"
       ]
     },
     {
-      "id": "boethius:foreknowledge",
-      "title": "永恒与自由",
-      "guide": "",
+      "id": "boethius:theme:universals-logic",
+      "title": "共相问题与拉丁逻辑传承",
+      "guide": "评注波菲利《导论》时提出“属与种究竟独立实存还是仅存于心智”的三重追问，直接引燃整个中世纪经院哲学的共相大论战。",
       "workIds": [
-        "boethius:work:consolation"
-      ],
-      "color": "#d9a8bc"
-    },
-    {
-      "id": "boethius:complete-happiness",
-      "title": "各项善与完整的幸福",
-      "guide": "",
-      "workIds": [
-        "boethius:work:consolation"
-      ]
-    },
-    {
-      "id": "boethius:providence-and-evil",
-      "title": "恶的力量、天命与天意",
-      "guide": "",
-      "workIds": [
-        "boethius:work:consolation"
-      ]
-    },
-    {
-      "id": "boethius:musical-order",
-      "title": "音乐的比例与秩序",
-      "guide": "",
-      "workIds": [
-        "boethius:work:music"
+        "boethius:work:isagoge-commentary"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "boethius:work:consolation",
-      "title": "哲学的慰藉",
+      "id": "boethius:work:isagoge-commentary",
+      "title": "波菲利《导论》评注与逻辑译注",
       "aliases": [],
-      "year": "",
+      "year": "约508–520",
       "maturity": "guided",
-      "description": "五卷对话以散文和诗交替，从个人失势谈到幸福、天意与自由。",
-      "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1178/Boethius_0543_EBk_v6.0.pdf",
+      "description": "为早期中世纪拉丁世界保存了亚里士多德《范畴篇》《解释篇》与共相争论的核心文本基础。",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "boethius:work:music",
-      "title": "音乐原理",
+      "id": "boethius:work:consolation",
+      "title": "哲学的慰藉",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://la.wikisource.org/wiki/De_musica_%28Boethius%2C_ed._Migne%29",
+      "year": "524",
+      "maturity": "guided",
+      "description": "狱中写就的诗文交替名著，借哲学女神之口抚慰命运无常之痛，并给出调和神圣预知与自由意志的经典论证。",
+      "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1178/Boethius_0543_EBk_v6.0.pdf",
       "readingNote": null,
       "sections": []
     }

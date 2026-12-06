@@ -1,0 +1,56 @@
+{
+  "id": "marcus-aurelius",
+  "name": "马可·奥勒留",
+  "shortName": "马可·奥勒留",
+  "latin": "Marcus Aurelius",
+  "aliases": [
+    "奥勒留"
+  ],
+  "born": 121,
+  "died": 180,
+  "dates": "121–180",
+  "era": "ancient",
+  "domain": "ethics",
+  "maturity": "catalog",
+  "summary": "罗马五贤帝之末与晚期斯多葛最负盛名的践行者。他在戎马军旅与瘟疫危机中写下从未打算出版的日记《沉思录》，以冷峻而慈悲的笔调不断提醒自己克制傲慢、直面流逝、恪守理性公民义务。",
+  "source": "https://plato.stanford.edu/entries/marcus-aurelius/",
+  "keywords": [
+    "沉思录",
+    "自我审视",
+    "宇宙共同体"
+  ],
+  "themes": [
+    {
+      "id": "marcus-aurelius:theme:spiritual-exercises",
+      "title": "军旅自省与无常观照",
+      "guide": "把哲学当成贴身的精神操练：以拆解事物质料、俯瞰宇宙宏大尺度的方式，消解名利执念、愤怒与对死亡的恐惧。",
+      "workIds": [
+        "marcus-aurelius:work:meditations"
+      ]
+    },
+    {
+      "id": "marcus-aurelius:theme:cosmopolis",
+      "title": "理性城邦与公共职责",
+      "guide": "“于蜂群无益者，于蜜蜂亦无益”——即使周围充满背叛与庸碌，人仍应以共同理性和慈悲履行为宇宙城邦服务的职责。",
+      "workIds": [
+        "marcus-aurelius:work:meditations"
+      ]
+    }
+  ],
+  "themeRelations": [],
+  "works": [
+    {
+      "id": "marcus-aurelius:work:meditations",
+      "title": "沉思录",
+      "aliases": [
+        "自省录",
+        "Meditations"
+      ],
+      "year": "170–180",
+      "maturity": "guided",
+      "description": "十二卷希腊文私人哲学札记，融合爱比克泰德的判断纪律、赫拉克利特的流变观与罗马帝国治理者的沉静担当。",
+      "readingNote": null,
+      "sections": []
+    }
+  ]
+}

@@ -1,98 +1,93 @@
 {
   "id": "sartre",
-  "name": "萨特",
+  "name": "让-保罗·萨特",
   "shortName": "萨特",
   "latin": "Jean-Paul Sartre",
-  "aliases": [],
+  "aliases": [
+    "沙特"
+  ],
   "born": 1905,
   "died": 1980,
   "dates": "1905–1980",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "mind",
+  "maturity": "deep",
+  "summary": "法国存在主义的旗手与公共知识分子典范。萨特把胡塞尔现象学与海德格尔生存论改铸为激进的自由哲学，提出“存在先于本质”、自为与自在的对立及“自欺”剖析，后期则在《辩证理性批判》中致力于融合存在主义自由与马克思主义历史实践。",
   "source": "https://plato.stanford.edu/entries/sartre/",
-  "color": "#c0acda",
-  "keywords": [
-    "自由",
-    "意识",
-    "处境"
-  ],
   "featuredWorkTitles": [
-    "存在与虚无"
+    "存在与虚无",
+    "存在主义是一种人道主义"
   ],
   "themes": [
     {
-      "id": "sartre:freedom",
-      "title": "事实性、自欺和选择",
-      "guide": "",
+      "id": "sartre:theme:for-itself-freedom",
+      "title": "自在与自为、存在先于本质",
+      "guide": "与充实封闭的物（自在存在）不同，人的意识（自为存在）内含虚无化能力；人没有预先给定的固定本性，而是先被抛入存在，再通过不断自由筹划与行动定义自己。",
       "workIds": [
-        "sartre:work:being"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "sartre:other",
-      "title": "目光与为他存在",
-      "guide": "",
-      "workIds": [
-        "sartre:work:being"
-      ],
-      "color": "#90c6bd"
-    },
-    {
-      "id": "sartre:negation-and-absence",
-      "title": "否定、缺席与意识",
-      "guide": "",
-      "workIds": [
-        "sartre:work:being"
+        "sartre:work:being-and-nothingness",
+        "sartre:work:existentialism-humanism"
       ]
     },
     {
-      "id": "sartre:choice-and-responsibility",
-      "title": "选择、价值与责任",
-      "guide": "",
+      "id": "sartre:theme:bad-faith",
+      "title": "自欺、焦虑与绝对责任",
+      "guide": "“人注定是自由的。”人常常试图躲进社会角色或决定论借口以逃避选择的眩晕，这正是“自欺”（mauvaise foi）；正视自由意味着独自承担自身筹划的全部责任。",
       "workIds": [
-        "sartre:work:humanism"
+        "sartre:work:being-and-nothingness",
+        "sartre:work:existentialism-humanism"
       ]
     },
     {
-      "id": "sartre:seriality-and-praxis",
-      "title": "社会历史、序列与共同实践",
-      "guide": "",
+      "id": "sartre:theme:gaze-praxis",
+      "title": "他人凝视与后期辩证实践",
+      "guide": "“他人的凝视”把作为主体的我瞬间对象化，引发羞耻与主体间冲突；后期萨特突破纯粹个体自由观，转向分析匮乏、惰性实践与群体解放的历史条件。",
       "workIds": [
+        "sartre:work:being-and-nothingness",
         "sartre:work:critique-dialectical-reason"
-      ]
-    },
-    {
-      "id": "sartre:imagination-and-image",
-      "title": "想象、图像与不在场的对象",
-      "guide": "",
-      "workIds": [
-        "sartre:work:the-imaginary"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "sartre:work:being",
+      "id": "sartre:work:being-and-nothingness",
       "title": "存在与虚无",
       "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "第一部分第二章以自欺分析人如何同时利用既成处境和超越既成处境的能力。",
+      "year": "1943",
+      "maturity": "deep",
+      "description": "存在主义现象学本体论巨著，系统展开自在与自为、虚无、自欺、他人的凝视与情境中的自由筹划。",
       "source": "https://dhspriory.org/kenny/PhilTexts/Sartre/BeingAndNothingness.pdf",
       "catalog": "https://plato.stanford.edu/entries/sartre/",
       "readingNote": null,
-      "sections": []
+      "sections": [
+        {
+          "id": "sartre:work:being-and-nothingness:sec:bad-faith-waiter",
+          "kind": "chapter",
+          "name": "自欺与咖啡馆侍者",
+          "title": "《存在与虚无》自欺与咖啡馆侍者",
+          "location": "第1部第2章",
+          "text": "萨特借动作过于标准、仿佛把自己当成“侍者之物”的咖啡馆侍者，剖析人如何在事实性与超越性之间自我欺骗，假装自己别无选择以逃避自由带来的焦虑。",
+          "editorialPassage": true,
+          "readingNote": null
+        },
+        {
+          "id": "sartre:work:being-and-nothingness:sec:the-look",
+          "kind": "chapter",
+          "name": "他人的凝视与主体对象化",
+          "title": "《存在与虚无》他人的凝视与主体对象化",
+          "location": "第3部第1章第4节",
+          "text": "通过“偷窥锁孔突然听见身后脚步声”的著名场景，说明羞耻感如何立刻向我揭示他人并非视野中的物体，而是将我凝固为被看客体的另一自由主体。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
     },
     {
-      "id": "sartre:work:humanism",
+      "id": "sartre:work:existentialism-humanism",
       "title": "存在主义是一种人道主义",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1946",
+      "maturity": "guided",
+      "description": "著名公开演讲整理本，以清晰晓畅的语言阐明“存在先于本质”、选择即为人立法以及存在主义并非消极绝望的行动伦理。",
       "source": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm",
       "readingNote": null,
       "sections": []
@@ -101,25 +96,13 @@
       "id": "sartre:work:critique-dialectical-reason",
       "title": "辩证理性批判",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1960",
+      "maturity": "guided",
+      "description": "后期核心理论著作，尝试以人类实践（praxis）、惰性实践与系列/融合群体概念重建马克思主义的人学与历史辩证法。",
       "source": "https://www.marxists.org/reference/archive/sartre/works/critic/collectives.htm",
       "readingNote": null,
       "sections": []
-    },
-    {
-      "id": "sartre:work:the-imaginary",
-      "title": "想象物",
-      "aliases": [
-        "想象的现象学"
-      ],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "catalog": "https://www.routledge.com/The-Imaginary-A-Phenomenological-Psychology-of-the-Imagination/Sartre/p/book/9780415567848",
-      "readingNote": null,
-      "sections": []
     }
-  ]
+  ],
+  "themeRelations": []
 }

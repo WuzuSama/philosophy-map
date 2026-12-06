@@ -3,120 +3,62 @@
   "name": "皮尔士",
   "shortName": "皮尔士",
   "latin": "Charles Sanders Peirce",
-  "aliases": [],
+  "aliases": [
+    "查尔斯·桑德斯·皮尔士"
+  ],
   "born": 1839,
   "died": 1914,
   "dates": "1839–1914",
   "era": "nineteenth",
+  "domain": "epistemology",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "美国实用主义的真正创立者、现代符号学奠基人与数理逻辑先驱。皮尔士拒绝笛卡尔式“纸面怀疑”，将信念理解为行动的习惯，提出实用主义意义准则、可错论（fallibilism）、溯因推理，以及图像/指示/象征三元符号体系。",
   "source": "https://plato.stanford.edu/entries/peirce/",
-  "color": "#d9a8bc",
   "keywords": [
-    "符号",
-    "探究"
-  ],
-  "featuredWorkTitles": [
-    "怎样使我们的观念清楚"
+    "实用主义准则",
+    "可错论",
+    "三元符号学",
+    "溯因推理"
   ],
   "themes": [
     {
-      "id": "peirce:inquiry",
-      "title": "怀疑与信念的固定",
-      "guide": "",
+      "id": "peirce:theme:pragmatic-maxim",
+      "title": "实用主义准则与科学探究共同体",
+      "guide": "概念的清晰意义完全在于其对象在实践上可能产生的一切可设想效果；真理不是孤立个体的瞬间直觉，而是科学共同体经长期自我纠错探究最终趋近的共识。",
       "workIds": [
-        "peirce:work:belief"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "peirce:meaning",
-      "title": "如何澄清一个观念",
-      "guide": "",
-      "workIds": [
-        "peirce:work:clear"
-      ],
-      "color": "#90c6bd"
-    },
-    {
-      "id": "peirce:signs-and-interpretants",
-      "title": "符号、对象与解释项",
-      "guide": "",
-      "workIds": [
-        "peirce:work:what-is-sign"
+        "peirce:work:fixation-belief",
+        "peirce:work:clear-ideas"
       ]
     },
     {
-      "id": "peirce:abduction",
-      "title": "溯因、演绎与归纳",
-      "guide": "",
+      "id": "peirce:theme:semiotics-fallibilism",
+      "title": "三元符号学、可错论与溯因推理",
+      "guide": "提出“符号—对象—解释项”三元结构与图像/指示/象征分类；主张一切人类知识皆可错且处于持续演化中，在演绎与归纳之外确立提出科学假说的“溯因推理”。",
       "workIds": [
-        "peirce:work:deduction-induction-hypothesis"
-      ]
-    },
-    {
-      "id": "peirce:continuity-and-habit",
-      "title": "连续性、偶然与习惯的形成",
-      "guide": "",
-      "workIds": [
-        "peirce:work:law-of-mind"
+        "peirce:work:clear-ideas"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "peirce:work:belief",
+      "id": "peirce:work:fixation-belief",
       "title": "信念的确定",
       "aliases": [],
-      "year": "",
+      "year": "1877",
       "maturity": "guided",
-      "description": "论文比较固执、权威、先验偏好和科学方法，追问信念如何维持及修正。",
+      "description": "对比固执法、权威法、先验法与科学实验法四种消除怀疑、确立信念的路径，奠定实用主义认识论。",
       "source": "https://www.peirce.org/writings/p107.html",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "peirce:work:clear",
-      "title": "怎样使我们的观念清楚",
+      "id": "peirce:work:clear-ideas",
+      "title": "如何使我们的观念清晰",
       "aliases": [],
-      "year": "",
+      "year": "1878",
       "maturity": "guided",
-      "description": "提出实用准则，并以硬度、重量和实在等例子说明怎样运用。",
-      "source": "https://www.peirce.org/writings/p119.html",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "peirce:work:what-is-sign",
-      "title": "什么是符号？",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.marxists.org/reference/subject/philosophy/works/us/peirce1.htm",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "peirce:work:deduction-induction-hypothesis",
-      "title": "演绎、归纳与假设",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_13/August_1878/Illustrations_of_the_Logic_of_Science_VI",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "peirce:work:law-of-mind",
-      "title": "心灵的法则",
-      "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://en.wikisource.org/wiki/The_Law_of_Mind",
+      "description": "首次正式提出著名的“实用主义准则”，以硬度、重量与力为例示范从可检验实践后果界定科学概念。",
       "readingNote": null,
       "sections": []
     }

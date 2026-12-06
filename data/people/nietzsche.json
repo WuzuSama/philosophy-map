@@ -3,214 +3,75 @@
   "name": "尼采",
   "shortName": "尼采",
   "latin": "Friedrich Nietzsche",
-  "aliases": [],
+  "aliases": [
+    "弗里德里希·尼采"
+  ],
   "born": 1844,
   "died": 1900,
   "dates": "1844–1900",
   "era": "nineteenth",
-  "maturity": "guided",
-  "summary": "",
+  "domain": "ethics",
+  "maturity": "deep",
+  "summary": "现代性危机最震撼人心的诊断者与价值颠覆者。尼采宣告“上帝已死”并预见欧洲虚无主义降临，以谱系学方法揭露传统道德背后的怨恨心理与禁欲理想，呼唤以生命肯定、“权力意志”与“永恒轮回”的终极考验重估一切价值，深刻震荡了海德格尔、福柯、德勒兹与整个 20 世纪思想。",
   "source": "https://plato.stanford.edu/entries/nietzsche/",
-  "color": "#a9c5df",
   "keywords": [
+    "上帝已死",
     "道德谱系",
-    "价值",
-    "禁欲理想"
-  ],
-  "featuredWorkTitles": [
-    "论道德的谱系",
-    "查拉图斯特拉如是说"
+    "权力意志",
+    "永恒轮回",
+    "价值重估"
   ],
   "themes": [
     {
-      "id": "nietzsche:genealogy-values",
-      "title": "价值、罪责与禁欲",
-      "guide": "",
+      "id": "nietzsche:theme:tragedy-nihilism",
+      "title": "日神与酒神、“上帝已死”与虚无主义",
+      "guide": "早年借阿波罗与狄奥尼索斯冲动解读希腊悲剧的审美救赎；成熟期借疯子宣告“上帝已死”，揭示超感性价值根基坍塌后人类面临的虚无主义深渊。",
       "workIds": [
-        "nietzsche:work:genealogy"
-      ]
-    },
-    {
-      "id": "nietzsche:value-life",
-      "title": "价值根据与肯定生命",
-      "guide": "",
-      "workIds": [
-        "nietzsche:work:gay-science"
-      ],
-      "color": "#bfb0dc"
-    },
-    {
-      "id": "nietzsche:tragedy-and-affirmation",
-      "title": "悲剧、艺术与肯定生命",
-      "guide": "",
-      "workIds": [
-        "nietzsche:work:birth-tragedy"
-      ]
-    },
-    {
-      "id": "nietzsche:perspective-knowledge",
-      "title": "视角、情感与客观性",
-      "guide": "",
-      "workIds": [
-        "nietzsche:work:genealogy",
+        "nietzsche:work:birth-of-tragedy",
         "nietzsche:work:gay-science"
       ]
     },
     {
-      "id": "nietzsche:self-overcoming",
-      "title": "自我超克、价值创造与末人",
-      "guide": "",
+      "id": "nietzsche:theme:genealogy-morals",
+      "title": "主人/奴隶道德与道德谱系学",
+      "guide": "拒绝把善恶当作永恒先验律令，而是追问“善与恶的观念究竟在什么历史心理条件下诞生”：剖析弱者的“怨恨”（ressentiment）如何发动价值倒转，以及内疚良心与禁欲理想的自我折磨。",
       "workIds": [
-        "nietzsche:work:zarathustra"
+        "nietzsche:work:beyond-good-evil",
+        "nietzsche:work:genealogy-of-morals"
       ]
     },
     {
-      "id": "nietzsche:conscious-activity",
-      "title": "意识、表象与表达",
-      "guide": "",
+      "id": "nietzsche:theme:eternal-recurrence",
+      "title": "视角主义、权力意志与永恒轮回",
+      "guide": "“没有事实，只有解释”——一切认识皆是生命视角的诠释；唯有敢于对生命中的全部欢愉与痛苦说出“愿它永恒重演一次又一次”（命运之爱），才真正克服虚无主义。",
       "workIds": [
-        "nietzsche:work:gay-science"
+        "nietzsche:work:gay-science",
+        "nietzsche:work:zarathustra",
+        "nietzsche:work:beyond-good-evil"
       ]
     }
   ],
   "themeRelations": [],
   "works": [
     {
-      "id": "nietzsche:work:genealogy",
-      "title": "道德谱系学",
-      "aliases": [
-        "论道德的谱系",
-        "On the Genealogy of Morality"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "三篇论文分别追问评价反转、罪责与坏良心的形成，以及禁欲理想能提供什么意义。",
-      "source": "https://web.viu.ca/johnstoi/nietzsche/genealogytofc.htm",
-      "readingNote": {
-        "title": "道德谱系学",
-        "summary": "三篇论文分别追问评价反转、罪责与坏良心的形成，以及禁欲理想能提供什么意义。",
-        "location": "第一论 §§10–13、第二论 §§12–16、第三论 §28",
-        "closeReading": "按每项价值从什么环境中产生、如何被接受、后来发挥何种功能三步对读。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "nietzsche:work:genealogy:volume:1",
-          "kind": "volume",
-          "name": "善恶、善坏与怨恨",
-          "title": "《道德谱系学》善恶、善坏与怨恨",
-          "location": "",
-          "text": "",
-          "reference": "https://web.viu.ca/johnstoi/nietzsche/genealogytofc.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "善恶、善坏与怨恨",
-            "summary": "围绕谁先作出何种评价、这个评价如何有效。",
-            "location": "第一论 §§2、10–13",
-            "closeReading": "在两组词中分别写出最先获得正面地位的东西，再比较贬抑另一方时依赖的情绪。",
-            "sources": []
-          }
-        },
-        {
-          "id": "nietzsche:work:genealogy:volume:2",
-          "kind": "volume",
-          "name": "债务、罪责与内化",
-          "title": "《道德谱系学》债务、罪责与内化",
-          "location": "",
-          "text": "",
-          "reference": "https://web.viu.ca/johnstoi/nietzsche/genealogytofc.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "债务、罪责与内化",
-            "summary": "比较追索债务、处罚过失和把冲动转向自身。",
-            "location": "第二论 §§4–6、12–16",
-            "closeReading": "别将现有的刑罚用途直接当作历史起源，用§12区分制度的既有形式和不断变化的目的。",
-            "sources": []
-          }
-        },
-        {
-          "id": "nietzsche:work:genealogy:volume:3",
-          "kind": "volume",
-          "name": "禁欲理想",
-          "title": "《道德谱系学》禁欲理想",
-          "location": "",
-          "text": "",
-          "reference": "https://web.viu.ca/johnstoi/nietzsche/genealogytofc.htm",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "禁欲理想",
-            "summary": "从不同使用者的需要出发理解同一理想如何存续。",
-            "location": "第三论 §§11–15、28",
-            "closeReading": "先写出解释痛苦能为人提供什么，再看这个解释怎样让人把痛苦的责任归到自身。",
-            "sources": []
-          }
-        }
-      ]
+      "id": "nietzsche:work:birth-of-tragedy",
+      "title": "悲剧的诞生",
+      "aliases": [],
+      "year": "1872",
+      "maturity": "guided",
+      "description": "以日神梦境造型与酒神醉境狂喜的张力重释希腊悲剧，批判苏格拉底式乐观理性主义扼杀了悲剧深度。",
+      "source": "https://www.gutenberg.org/files/51356/51356-h/51356-h.htm",
+      "readingNote": null,
+      "sections": []
     },
     {
       "id": "nietzsche:work:gay-science",
       "title": "快乐的科学",
-      "aliases": [
-        "愉快的科学",
-        "The Gay Science",
-        "The Joyful Wisdom"
-      ],
-      "year": "",
-      "maturity": "deep",
-      "description": "以短章检查知识、价值、文化转变及肯定生命的困难。",
-      "source": "https://www.gutenberg.org/ebooks/52124",
-      "readingNote": {
-        "title": "快乐的科学",
-        "summary": "以短章检查知识、价值、文化转变及肯定生命的困难。",
-        "location": "§§125、276、341、343",
-        "closeReading": "用两处叙事中的听者反应互相检验，阅读评价的时间性以及失去原先根据之后的探索。",
-        "sources": []
-      },
-      "sections": [
-        {
-          "id": "nietzsche:work:gay-science:volume:1",
-          "kind": "chapter",
-          "name": "价值根据的改变",
-          "title": "《快乐的科学》价值根据的改变",
-          "location": "",
-          "text": "",
-          "reference": "https://www.gutenberg.org/ebooks/52124",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "价值根据的改变",
-            "summary": "比较发出上帝之死的宣告与后来察觉其后果。",
-            "location": "§§125、343",
-            "closeReading": "辨认市场上的听众已经不再相信什么，疯人为何仍觉得他们对变化的后果所知太少。",
-            "sources": []
-          }
-        },
-        {
-          "id": "nietzsche:work:gay-science:volume:2",
-          "kind": "chapter",
-          "name": "再过一次同样的生活",
-          "title": "《快乐的科学》再过一次同样的生活",
-          "location": "",
-          "text": "",
-          "reference": "https://www.gutenberg.org/ebooks/52124",
-          "editorialPassage": false,
-          "readingNote": {
-            "title": "再过一次同样的生活",
-            "summary": "以命运之爱和永恒回归反问日常生活如何能够被肯定。",
-            "location": "§§276、341",
-            "closeReading": "分开作为宇宙学假说的解释和作为检验生活态度的阅读，先从§341叙事本身能支持的内容出发。",
-            "sources": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "nietzsche:work:birth-tragedy",
-      "title": "悲剧的诞生",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.gutenberg.org/files/51356/51356-h/51356-h.htm",
+      "year": "1882 / 1887",
+      "maturity": "guided",
+      "description": "格言体杰作，首次推出“上帝已死”的疯子寓言、“命运之爱”（amor fati）以及“永恒轮回”这一最沉重的思想实验。",
+      "source": "https://www.gutenberg.org/ebooks/52124",
       "readingNote": null,
       "sections": []
     },
@@ -218,12 +79,64 @@
       "id": "nietzsche:work:zarathustra",
       "title": "查拉图斯特拉如是说",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1883–1885",
+      "maturity": "guided",
+      "description": "哲理散文诗巨著，通过骆驼—狮子—孩童的精神三变、超人理想与永恒轮回颂扬创造性的生命肯定。",
       "source": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html",
       "readingNote": null,
       "sections": []
+    },
+    {
+      "id": "nietzsche:work:beyond-good-evil",
+      "title": "善恶的彼岸",
+      "aliases": [],
+      "year": "1886",
+      "maturity": "guided",
+      "description": "犀利批判哲学家的真理偏见、奴隶道德与现代平庸民主，勾勒“未来哲学”的视角主义与权力意志轮廓。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "nietzsche:work:genealogy-of-morals",
+      "title": "道德的谱系",
+      "aliases": [],
+      "year": "1887",
+      "maturity": "deep",
+      "description": "尼采最具体系性与影响力的批判名著，直接开创 20 世纪谱系学方法。",
+      "edition": "三篇论战文",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "nietzsche:work:genealogy-of-morals:sec:essay1",
+          "kind": "chapter",
+          "name": "第一篇·“善与恶”与“好与坏”",
+          "title": "《道德的谱系》第一篇·“善与恶”与“好与坏”",
+          "location": "GM I",
+          "text": "区分贵族自我肯定的“好/坏”与弱者出于怨恨发动的“善/恶”价值倒转，剖析道德评判背后的权力心理起源。",
+          "editorialPassage": false,
+          "readingNote": null
+        },
+        {
+          "id": "nietzsche:work:genealogy-of-morals:sec:essay2",
+          "kind": "chapter",
+          "name": "第二篇·内疚、负罪良心与惩罚",
+          "title": "《道德的谱系》第二篇·内疚、负罪良心与惩罚",
+          "location": "GM II",
+          "text": "追溯承诺能力、债主—债务人关系与残酷记忆，揭示向外受阻的本能如何转向内心啃噬自身，酿成“负罪良心”。",
+          "editorialPassage": false,
+          "readingNote": null
+        },
+        {
+          "id": "nietzsche:work:genealogy-of-morals:sec:essay3",
+          "kind": "chapter",
+          "name": "第三篇·禁欲理想意味着什么",
+          "title": "《道德的谱系》第三篇·禁欲理想意味着什么",
+          "location": "GM III",
+          "text": "追问为何否定生命的禁欲理想在艺术、哲学与现代客观科学中长盛不衰：“人宁愿追求虚无，也不愿无所追求。”",
+          "editorialPassage": false,
+          "readingNote": null
+        }
+      ]
     }
   ]
 }

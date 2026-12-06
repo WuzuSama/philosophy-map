@@ -4,87 +4,83 @@
   "shortName": "阿尔都塞",
   "latin": "Louis Althusser",
   "aliases": [
-    "阿尔杜塞",
     "阿图塞"
   ],
   "born": 1918,
   "died": 1990,
   "dates": "1918–1990",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "politics",
+  "maturity": "deep",
+  "summary": "法国结构主义马克思主义代表人物。阿尔都塞反对把马克思人道主义化与黑格尔化，提出青年与成熟马克思之间的“认识论断裂”、多元决定结构因果观以及著名的“意识形态国家机器”与主体“询唤”理论。",
   "source": "https://plato.stanford.edu/entries/althusser/",
-  "corpus": {
-    "note": "收录再生产、主体召唤和对拉康的重读。认识论断裂、结构因果性与晚期偶然相遇的唯物主义尚待补入。",
-    "references": [
-      {
-        "label": "SEP · 阿尔都塞的哲学发展",
-        "url": "https://plato.stanford.edu/entries/althusser/"
-      }
-    ]
-  },
-  "color": "#c4a6c8",
   "featuredWorkTitles": [
-    "意识形态与意识形态国家机器",
-    "弗洛伊德与拉康"
+    "保卫马克思",
+    "意识形态和意识形态国家机器"
   ],
   "themes": [
     {
-      "id": "althusser:reproduction",
-      "title": "生产关系的再生产",
-      "guide": "",
+      "id": "althusser:theme:epistemological-break",
+      "title": "认识论断裂与多元决定",
+      "guide": "认为马克思在 1845 年后与早期费尔巴哈式人本异化话语决裂，创立了历史唯物主义科学；社会结构并非经济单因决定的简单表现，而是经济、政治与意识形态“多元决定”的复杂整体。",
       "workIds": [
-        "althusser:work:isa"
+        "althusser:work:for-marx",
+        "althusser:work:reading-capital"
       ]
     },
     {
-      "id": "althusser:apparatus",
-      "title": "意识形态国家机器",
-      "guide": "",
+      "id": "althusser:theme:isa-interpellation",
+      "title": "意识形态国家机器与主体询唤",
+      "guide": "统治生产关系的再生产不仅依靠警察军队等镇压机器，更依靠学校、家庭、教会与媒体等意识形态国家机器；意识形态通过日常仪式“询唤”（interpellation）具体个人，使其自发认同自己为自由主体。",
       "workIds": [
-        "althusser:work:isa"
-      ]
-    },
-    {
-      "id": "althusser:interpellation",
-      "title": "仪式与主体的召唤",
-      "guide": "",
-      "workIds": [
-        "althusser:work:isa"
-      ]
-    },
-    {
-      "id": "althusser:psychoanalysis",
-      "title": "重读弗洛伊德与拉康",
-      "guide": "",
-      "workIds": [
-        "althusser:work:fl"
+        "althusser:work:ideology-isa"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
     {
-      "id": "althusser:work:isa",
-      "title": "意识形态与意识形态国家机器",
+      "id": "althusser:work:for-marx",
+      "title": "保卫马克思",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm",
+      "year": "1965",
+      "maturity": "guided",
+      "description": "系统提出认识论断裂、理论反人道主义与“矛盾与多元决定”概念，在战后欧洲马克思主义阵营掀起持久论战。",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "althusser:work:fl",
-      "title": "弗洛伊德与拉康",
+      "id": "althusser:work:reading-capital",
+      "title": "读《资本论》",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://marx2mao.redspark.nu/Other/LPOE70.html",
+      "year": "1965",
+      "maturity": "guided",
+      "description": "倡导“征候阅读法”重读《资本论》，揭示文本沉默处潜藏的结构因果关系与生产方式再生产逻辑。",
+      "attribution": "与巴里巴尔、朗西埃、马舍雷等合著",
       "readingNote": null,
       "sections": []
+    },
+    {
+      "id": "althusser:work:ideology-isa",
+      "title": "意识形态和意识形态国家机器",
+      "aliases": [],
+      "year": "1970",
+      "maturity": "deep",
+      "description": "影响深远的政治与文化理论名篇，阐明意识形态具有物质实践存在形式，并借警察街角呼喊“喂，那个人！”说明意识形态如何将个人询唤为主体。",
+      "source": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "althusser:work:ideology-isa:sec:interpellation",
+          "kind": "chapter",
+          "name": "意识形态把个人询唤为主体",
+          "title": "《意识形态和意识形态国家机器》意识形态把个人询唤为主体",
+          "location": "下半部「论意识形态」",
+          "text": "阿尔都塞反驳意识形态只是“虚假观念”的旧说，指出它嵌入制度仪式中，通过询唤机制让个体在转身应答的瞬间自以为自由选择，实则自愿臣服于既有社会秩序。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
     }
-  ]
+  ],
+  "themeRelations": []
 }

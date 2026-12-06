@@ -1,110 +1,130 @@
 {
   "id": "arendt",
   "name": "汉娜·阿伦特",
-  "shortName": "汉娜·阿伦特",
+  "shortName": "阿伦特",
   "latin": "Hannah Arendt",
   "aliases": [
-    "阿伦特",
-    "鄂兰",
-    "汉娜·阿兰特"
+    "鄂兰"
   ],
   "born": 1906,
   "died": 1975,
   "dates": "1906–1975",
   "era": "twentieth",
-  "maturity": "catalog",
-  "summary": "",
+  "domain": "politics",
+  "maturity": "deep",
+  "summary": "二十世纪最具原创性的政治思想家之一。亲历纳粹流亡与冷战时代，阿伦特既以极权主义研究与“平庸之恶”深刻诊断现代政治灾难，又借古典城邦经验重思劳动、工作与行动的区分，捍卫以复数性、自由言说与新开端为核心的公共政治空间。",
   "source": "https://plato.stanford.edu/entries/arendt/",
-  "color": "#90c6bd",
   "featuredWorkTitles": [
-    "人的境况"
+    "极权主义的起源",
+    "人的境况",
+    "艾希曼在耶路撒冷"
   ],
   "themes": [
     {
-      "id": "arendt:plurality",
-      "title": "行动、言说和复数性",
-      "guide": "",
-      "workIds": [
-        "arendt:work:condition"
-      ],
-      "color": "#e6bd86"
-    },
-    {
-      "id": "arendt:power-topic",
-      "title": "共同行动与权力",
-      "guide": "",
-      "workIds": [
-        "arendt:work:condition"
-      ]
-    },
-    {
-      "id": "arendt:labor-work-world",
-      "title": "劳动、制作与共同世界",
-      "guide": "",
-      "workIds": [
-        "arendt:work:condition"
-      ]
-    },
-    {
-      "id": "arendt:statelessness-and-rights",
-      "title": "无国籍、归属与拥有权利",
-      "guide": "",
+      "id": "arendt:theme:totalitarianism",
+      "title": "极权主义、原子化与多余之人",
+      "guide": "极权主义并非传统专制的极端形态，而是以意识形态逻辑与全面恐怖摧毁公共空间、剥夺法律人格，并企图制造“多余之人”的史无前例的新型统治。",
       "workIds": [
         "arendt:work:origins-totalitarianism"
       ]
     },
     {
-      "id": "arendt:ideology-terror",
-      "title": "极权、意识形态与孤独",
-      "guide": "",
+      "id": "arendt:theme:vita-activa",
+      "title": "劳动、工作、行动与公共领域",
+      "guide": "区分维持生命的“劳动”、建造耐久人工世界的“工作”与在复数公民之间以言行开创新局面的“行动”；现代性以经济和消费逻辑吞噬政治，造成公共世界的萎缩。",
       "workIds": [
-        "arendt:work:origins-totalitarianism"
+        "arendt:work:human-condition",
+        "arendt:work:on-revolution"
       ]
     },
     {
-      "id": "arendt:thinking-and-judgment",
-      "title": "思考、良知与判断",
-      "guide": "",
+      "id": "arendt:theme:banality-judgment",
+      "title": "平庸之恶、思考与政治判断力",
+      "guide": "官僚艾希曼的罪恶并非出于撒旦式深仇，而源于彻底拒绝独立思考、无法设身处地从他人视角审视局势；阿伦特晚年援引康德反思判断力探索没有现成规则时的政治评判。",
       "workIds": [
-        "arendt:work:thinking-moral"
+        "arendt:work:eichmann-jerusalem",
+        "arendt:work:life-of-mind"
       ]
     }
   ],
-  "themeRelations": [],
   "works": [
-    {
-      "id": "arendt:work:condition",
-      "title": "人的境况",
-      "aliases": [],
-      "year": "",
-      "maturity": "guided",
-      "description": "第五章逐节讨论行动、言说、故事、公共空间和权力。以下按节号定位。",
-      "source": "https://wggc.yale.edu/sites/default/files/files/1987%20Arendt.pdf",
-      "catalog": "https://plato.stanford.edu/entries/arendt/",
-      "readingNote": null,
-      "sections": []
-    },
     {
       "id": "arendt:work:origins-totalitarianism",
       "title": "极权主义的起源",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
+      "year": "1951",
+      "maturity": "guided",
+      "description": "从反犹主义、海外帝国主义与大众原子化三股历史潜流切入，剖析纳粹与斯大林极权体制摧毁人类复数性与常识世界的机制。",
       "source": "https://apls-ua.org/wp-content/uploads/2017/03/Arendt_Hannah_The_Origins_of_Totalitarianism_1962.pdf",
       "readingNote": null,
       "sections": []
     },
     {
-      "id": "arendt:work:thinking-moral",
-      "title": "思考与道德考量",
+      "id": "arendt:work:human-condition",
+      "title": "人的境况",
       "aliases": [],
-      "year": "",
-      "maturity": "catalog",
-      "description": "",
-      "source": "https://jonudell.net/h/arendt.pdf",
+      "year": "1958",
+      "maturity": "deep",
+      "description": "阿伦特政治哲学核心著作，以“积极生活”（vita activa）的三重结构重审西方政治传统，强调“诞生性”与自由行动赋予人类历史以新开端。",
+      "source": "https://wggc.yale.edu/sites/default/files/files/1987%20Arendt.pdf",
+      "catalog": "https://plato.stanford.edu/entries/arendt/",
+      "readingNote": null,
+      "sections": [
+        {
+          "id": "arendt:work:human-condition:sec:public-private",
+          "kind": "chapter",
+          "name": "公共领域、私人领域与“社会”的兴起",
+          "title": "《人的境况》公共领域、私人领域与“社会”的兴起",
+          "location": "第2章 §§4–9",
+          "text": "对比古希腊城邦中自由公民平等言行的公共广场与维系生计的家庭私域，诊断近代“社会领域”如何将经济管理扩张为国家政务，侵蚀政治行动的独特尊严。",
+          "editorialPassage": true,
+          "readingNote": null
+        },
+        {
+          "id": "arendt:work:human-condition:sec:action-natality",
+          "kind": "chapter",
+          "name": "行动、复数性与宽恕/许诺",
+          "title": "《人的境况》行动、复数性与宽恕/许诺",
+          "location": "第5章 §§24–34",
+          "text": "由于人是复数的存在，行动的后果永远不可逆转且难以预料；唯有借“宽恕”解脱过去的束缚、借“许诺”在不可测未来中建立可靠岛屿，公共政治才能持续。",
+          "editorialPassage": true,
+          "readingNote": null
+        }
+      ]
+    },
+    {
+      "id": "arendt:work:eichmann-jerusalem",
+      "title": "艾希曼在耶路撒冷：一份关于平庸之恶的报告",
+      "aliases": [
+        "艾希曼在耶路撒冷"
+      ],
+      "year": "1963",
+      "maturity": "guided",
+      "description": "记录审判纳粹高官艾希曼的法庭观察，提出震撼世人的“平庸之恶”（banality of evil）命题，引发持久伦理与历史争论。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "arendt:work:on-revolution",
+      "title": "论革命",
+      "aliases": [],
+      "year": "1963",
+      "maturity": "guided",
+      "description": "对照法国大革命与美国革命，探讨现代革命如何在解放贫困与建立持久自由宪政公共空间之间遭遇张力。",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "arendt:work:life-of-mind",
+      "title": "精神生活",
+      "aliases": [],
+      "year": "1978",
+      "maturity": "guided",
+      "description": "考察与积极生活相对的“沉思生活”——思考、意志与判断，追溯思考何以能在危机时刻阻止人随波逐流地作恶。",
+      "attribution": "未完遗著，由玛丽·麦卡锡整理出版",
       "readingNote": null,
       "sections": []
     }
-  ]
+  ],
+  "themeRelations": []
 }

@@ -4,60 +4,34 @@
   "shortName": "迈蒙尼德",
   "latin": "Moses Maimonides",
   "aliases": [
-    "迈蒙尼德",
-    "迈蒙尼底",
-    "迈蒙尼德斯"
+    "摩西·迈蒙尼德"
   ],
   "born": 1138,
   "died": 1204,
-  "dates": "约1138–1204",
+  "dates": "1138–1204",
   "era": "medieval",
+  "domain": "religion",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "中世纪犹太哲学的最高权威。迈蒙尼德在《迷途指津》中致力于为精通亚里士多德哲学却困惑于圣经拟人化表述的读者化解张力，系统阐发“否定神学”，深刻影响了托马斯·阿奎那与斯宾诺莎。",
   "source": "https://plato.stanford.edu/entries/maimonides/",
-  "color": "#d9a8bc",
-  "featuredWorkTitles": [
-    "迷途指津"
+  "keywords": [
+    "迷途指津",
+    "否定神学",
+    "理性与启示"
   ],
   "themes": [
     {
-      "id": "maimonides:names",
-      "title": "否定谓词",
-      "guide": "",
-      "workIds": [
-        "maimonides:work:guide"
-      ],
-      "color": "#b4c594"
-    },
-    {
-      "id": "maimonides:creation",
-      "title": "创造、永恒与解释",
-      "guide": "",
-      "workIds": [
-        "maimonides:work:guide"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "maimonides:reasons-of-law",
-      "title": "律法的理由与共同生活",
-      "guide": "",
+      "id": "maimonides:theme:negative-theology",
+      "title": "否定神学与神圣超越性",
+      "guide": "任何肯定性谓词（如智慧、能力）用于上帝都隐含受造物的局限与复多；人越是通过“否定上帝不是什么”排除缺陷，就越接近对神圣单一性的真知。",
       "workIds": [
         "maimonides:work:guide"
       ]
     },
     {
-      "id": "maimonides:evil-and-providence",
-      "title": "祸害、选择与天意",
-      "guide": "",
-      "workIds": [
-        "maimonides:work:guide"
-      ]
-    },
-    {
-      "id": "maimonides:attention-perfection",
-      "title": "认识、专注与人的完善",
-      "guide": "",
+      "id": "maimonides:theme:creation-prophecy",
+      "title": "创世论限度与先知理性",
+      "guide": "指出亚里士多德的“世界永恒论”并未得到严格演绎证明，从而为启示创世论留出理性空间，并将先知理解为理智与想象力俱臻完善的立法者。",
       "workIds": [
         "maimonides:work:guide"
       ]
@@ -69,9 +43,9 @@
       "id": "maimonides:work:guide",
       "title": "迷途指津",
       "aliases": [],
-      "year": "",
+      "year": "约1190",
       "maturity": "guided",
-      "description": "三部著作由语言的歧义进入神学和律法。章节跨译本可定位，希伯来译本与阿拉伯原作需区分。",
+      "description": "以阿拉伯文写成的中世纪犹太哲学巅峰之作，系统探讨圣经隐喻释义、否定神学、创世与永恒、天命与恶以及人类理智完善。",
       "source": "https://www.sefaria.org/Guide_for_the_Perplexed%2C_Part_1.58?lang=bi",
       "readingNote": null,
       "sections": []

@@ -4,64 +4,34 @@
   "shortName": "托马斯·莫尔",
   "latin": "Thomas More",
   "aliases": [
-    "托马斯·摩尔",
-    "莫尔",
-    "摩尔"
+    "莫尔"
   ],
   "born": 1478,
   "died": 1535,
   "dates": "1478–1535",
   "era": "renaissance",
+  "domain": "politics",
   "maturity": "catalog",
-  "summary": "",
+  "summary": "英国文艺复兴人文主义大师与现代“乌托邦”政治想象的开创者。莫尔在《乌托邦》中借“羊吃人”的圈地批判直指私有制与贫富撕裂，并以公有制海岛反照欧洲现实政治的荒谬。",
   "source": "https://plato.stanford.edu/entries/thomas-more/",
-  "color": "#e6bd86",
   "keywords": [
-    "政体",
-    "公共善",
-    "良心"
-  ],
-  "featuredWorkTitles": [
-    "乌托邦"
+    "乌托邦",
+    "财产制度批判",
+    "良心自由"
   ],
   "themes": [
     {
-      "id": "thomas-more:counsel",
-      "title": "给君主进言",
-      "guide": "",
-      "workIds": [
-        "thomas-more:work:utopia"
-      ],
-      "color": "#c0acda"
-    },
-    {
-      "id": "thomas-more:property",
-      "title": "制度如何塑造欲望",
-      "guide": "",
+      "id": "thomas-more:theme:utopia-property",
+      "title": "乌托邦构想与私有制批判",
+      "guide": "第一卷痛陈圈地运动和严刑峻法如何制造盗贼，第二卷构想废除私有财产与货币的乌托邦社会，以理想反镜检验现实制度的正义。",
       "workIds": [
         "thomas-more:work:utopia"
       ]
     },
     {
-      "id": "thomas-more:work-and-leisure",
-      "title": "劳动分担、节制与余暇",
-      "guide": "",
-      "workIds": [
-        "thomas-more:work:utopia"
-      ]
-    },
-    {
-      "id": "thomas-more:toleration-and-citizenship",
-      "title": "宗教宽容与公民资格",
-      "guide": "",
-      "workIds": [
-        "thomas-more:work:utopia"
-      ]
-    },
-    {
-      "id": "thomas-more:utopian-dialogue",
-      "title": "政治劝说与虚构对话",
-      "guide": "",
+      "id": "thomas-more:theme:counsel-conscience",
+      "title": "哲人入仕与良心底线",
+      "guide": "深思人文主义学者究竟应远离污浊宫廷还是入朝劝谏君主；莫尔最终因拒绝违背良心承认亨利八世的宗教至尊而从容赴死。",
       "workIds": [
         "thomas-more:work:utopia"
       ]
@@ -73,9 +43,9 @@
       "id": "thomas-more:work:utopia",
       "title": "乌托邦",
       "aliases": [],
-      "year": "",
+      "year": "1516",
       "maturity": "guided",
-      "description": "第一卷从进言与刑罚的争论展开，第二卷由旅行者描述岛上制度；结尾保留听者的异议。",
+      "description": "以虚构航海家拉斐尔的对话体裁揭示近代早期资本主义原始积累的残酷，开创西方现代理想国叙事传统。",
       "source": "https://thomasmorestudies.org/wp-content/uploads/2023/05/CTMS-Utopia-2023.pdf",
       "catalog": "https://plato.stanford.edu/entries/thomas-more/",
       "readingNote": null,
