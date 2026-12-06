@@ -12,93 +12,509 @@
   "era": "twentieth",
   "domain": "mind",
   "maturity": "deep",
-  "summary": "法国现象学最具深度的身体与知觉哲学家。梅洛-庞蒂结合胡塞尔现象学与格式塔心理学，双向批判经验主义与理智主义，指出“我即我的身体”——知觉并非旁观头脑对感觉碎片的拼接，而是具身主体与世界在前反思层面的活生生交织，晚期更提出“肉身”（chair）本体论。",
+  "summary": "二十世纪法国现象学最富深度的身体与知觉哲学家，现代具身认知科学的先驱。早年在《行为的结构》与《知觉现象学》融汇胡塞尔晚期遗稿、海德格尔在世存在与格式塔心理学，双向痛击将心灵当成被动刺激接收器的经验论与把世界还原成心智判断的理智论，证明“我即我的身体”——一切空间、言语与自由皆扎根于前反思的运动意向性“我能”（je peux）；晚期自省早年意识残余，在《眼与心》及未完遗著《可见的与不可见的》提出“肉身”（la chair）与“交错”（chiasm）本体论，从世界内部织体彻底瓦解笛卡尔主客二元论。",
+  "scopeNote": "生平虽止步 53 岁，其哲学清晰经历从“身体知觉现象学”到“肉身存在论”的深层转向：1939 年率先赴比利时鲁汶刚成立的胡塞尔档案馆研读《观念II》与《危机》未刊手稿，奠定早年代表作《行为的结构》（1942）与《知觉现象学》（1945）；战后与萨特、波伏娃共同创办并主持《现代》（Les Temps Modernes）政论杂志，发表《人道主义与恐怖》（1947），却因朝鲜战争与苏联集中营问题与萨特渐行渐远，在《辩证法的历险》（1955）痛批萨特“极端的布尔什维克主义”（引发波伏娃撰文反击）并从 1952 年起就任法兰西学院哲学讲席；生前最后发表的美学名篇《眼与心》（1961）与身后由克洛德·勒福尔整理刊出的未完遗稿《可见的与不可见的》（1964，含 1959–1961 年极为珍贵的《工作笔记》）共同完成了脱离“意识主体哲学”的后期本体论飞跃。",
   "source": "https://plato.stanford.edu/entries/merleau-ponty/",
+  "additionalSources": [
+    {
+      "label": "SEP · Phenomenology",
+      "url": "https://plato.stanford.edu/entries/phenomenology/"
+    },
+    {
+      "label": "SEP · Embodied Cognition",
+      "url": "https://plato.stanford.edu/entries/embodied-cognition/"
+    },
+    {
+      "label": "SEP · Bodily Awareness",
+      "url": "https://plato.stanford.edu/entries/bodily-awareness/"
+    },
+    {
+      "label": "IEP · Maurice Merleau-Ponty",
+      "url": "https://iep.utm.edu/merleau/"
+    }
+  ],
+  "corpus": {
+    "note": "法文原著主要由巴黎伽利玛出版社（Gallimard）与法国大学出版社（PUF）刊行：《行为的结构》（La Structure du comportement，PUF 1942）；《知觉现象学》（Phénoménologie de la perception，Gallimard 1945 原版边码 pp. i–xvi, 1–520 现今通用于 Donald A. Landes 2012 年英译新本及各大批判研读，取代早期多有疏漏的 Colin Smith 1962 译本）；《眼与心》（L'Œil et l'esprit，1961 年刊于 Art de France，1964 年单行本，英译收于西北大学出版社 The Primacy of Perception）；《可见的与不可见的》（Le Visible et l'invisible，Gallimard 1964，Alphonso Lingis 1968 年西北大学出版社英译本 pp. 1–275）。中文通行姜志辉《知觉现象学》、杨大春《行为的结构》《眼与心》、罗国祥/杨大春《可见的与不可见的》等译本。",
+    "references": [
+      {
+        "label": "SEP · Maurice Merleau-Ponty 主条目",
+        "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+      },
+      {
+        "label": "Northwestern UP · The Visible and the Invisible",
+        "url": "https://nupress.northwestern.edu/9780810104570/the-visible-and-the-invisible/"
+      },
+      {
+        "label": "Northwestern UP · The Primacy of Perception（含 Eye and Mind）",
+        "url": "https://nupress.northwestern.edu/9780810101647/the-primacy-of-perception/"
+      }
+    ]
+  },
+  "keywords": [
+    "具身知觉",
+    "身体图式",
+    "运动意向性",
+    "处境自由",
+    "肉身与交错"
+  ],
   "featuredWorkTitles": [
+    "行为的结构",
     "知觉现象学",
+    "眼与心",
     "可见的与不可见的"
   ],
   "themes": [
     {
-      "id": "merleau-ponty:theme:embodied-perception",
-      "title": "具身主体与知觉的首要性",
-      "guide": "身体不是灵魂驾驶的一具物理机器，而是我们通达世界的根本媒介；正如盲人手中的手杖融入触觉延伸，知觉与运动习惯在明确反思之前就已赋予世界以空间和意义。",
+      "id": "merleau-ponty:theme:anti-dualism",
+      "title": "双向批判经验论与理智论",
+      "guide": "针对近代心灵哲学把知觉撕裂成“纯粹机械物理刺激（经验论/行为主义）”与“纯精神概念判断（理智论/新康德主义）”的两极僵局，梅洛-庞蒂揭示二者其实共享同一个客观主义谬误——都预先假设了一个由独立清晰既定物构成的“自在宇宙”。唯有悬搁此预设并返回尚在意义萌芽中的“现象场”，方能重逢前反思的世界体验。",
       "workIds": [
-        "merleau-ponty:work:phenomenology-perception",
-        "merleau-ponty:work:structure-behavior"
+        "merleau-ponty:work:structure-behavior",
+        "merleau-ponty:work:phenomenology-perception"
       ]
     },
     {
-      "id": "merleau-ponty:theme:anti-dualism",
-      "title": "超越经验主义与理智主义二元论",
-      "guide": "经验主义把知觉拆解为机械因果刺激，理智主义则把知觉变成纯粹心灵判断；二者都遗忘了作为意义源头的“知觉场”以及幻肢痛等身心交融的现象。",
+      "id": "merleau-ponty:theme:embodied-perception",
+      "title": "活身体、身体图式与运动意向性“我能”",
+      "guide": "身体既不是供医学解刨的现成物理机器，也不是被灵魂暗中牵线的木偶，而是我们与世界沟通的根本在场方式。从幻肢痛到施耐德失认症病例，再到盲人借助手杖直接触摸路面坑洼与打字员闭眼敲键，皆证明空间理解靠的是前反思的运动意向性“我能”（je peux），先于头脑几何表象的“我思”。",
+      "workIds": [
+        "merleau-ponty:work:structure-behavior",
+        "merleau-ponty:work:phenomenology-perception"
+      ]
+    },
+    {
+      "id": "merleau-ponty:theme:expression-situated-freedom",
+      "title": "言语表达、深度空间与处境自由修正",
+      "guide": "语言绝非替内心早已想清的思想穿上的外在标签；正在摸索开口的“正在说的言语”才真正把思想实现在肉身发声与呼吸之中。同理，针对萨特早期《存在与虚无》宣称人无论在任何处境皆拥有零成本绝对自由，梅洛-庞蒂论证：在过去习惯、肉身能力、阶级与历史积淀中，世界呈现有不同权重与概率，“我们被注定的是意义（sens）”而非无中生有的空洞决断。",
       "workIds": [
         "merleau-ponty:work:phenomenology-perception"
       ]
     },
     {
       "id": "merleau-ponty:theme:flesh-chiasm",
-      "title": "肉身、交错与可见/不可见本体论",
-      "guide": "晚期借“左手触摸右手”的可逆性体验，提出主体与世界同属一种既能感知又能被感知的“肉身”（la chair）元素，在绘画与语言中彻底消解主客对立。",
+      "title": "肉身、可逆性与交错本体论",
+      "guide": "晚期自省早期《知觉现象学》仍遗留“沉默我思 vs 被知觉对象”的主体哲学术语后，梅洛-庞蒂在《眼与心》借塞尚绘画拆穿笛卡尔几何光学，并在《可见的与不可见的》提出“肉身”（la chair）元素概念：左手触摸右手时的“可逆性”与永远错开一丝“裂隙”（écart），证明观看者本身就织在可见之物的同一重存在织锦内。",
       "workIds": [
         "merleau-ponty:work:eye-and-mind",
         "merleau-ponty:work:visible-and-invisible"
       ]
     }
   ],
+  "themeRelations": [
+    {
+      "from": "merleau-ponty:theme:anti-dualism",
+      "to": "merleau-ponty:theme:embodied-perception",
+      "label": "现象还原",
+      "note": "击碎经验论机械反射和理智论纯粹表象之后，浮出地平线的正是超越主客分裂的第一实在——活生生栖居于世界中的身体图式。"
+    },
+    {
+      "from": "merleau-ponty:theme:embodied-perception",
+      "to": "merleau-ponty:theme:expression-situated-freedom",
+      "label": "历史延伸",
+      "note": "从单人运动技能与知觉空间出发，自然展开为手势与言语表达的共同意义世界，并在历史习惯重压下纠正萨特的绝对唯意志自由。"
+    },
+    {
+      "from": "merleau-ponty:theme:embodied-perception",
+      "to": "merleau-ponty:theme:flesh-chiasm",
+      "label": "存在论跃迁",
+      "note": "早期仍从“活身体主体”朝世界发问；晚期彻底放弃意识与客体二元框架，直接把身体与世界同时锚定进可逆交错的“肉身”同一元素。"
+    },
+    {
+      "from": "merleau-ponty:theme:anti-dualism",
+      "to": "merleau-ponty:theme:flesh-chiasm",
+      "label": "彻底清算",
+      "note": "晚期《可见的与不可见的》指出，唯有彻底根除“反思哲学”与“俯瞰思维”，才能真正走出《知觉现象学》当年批判过的传统二元论残影。"
+    }
+  ],
   "works": [
     {
       "id": "merleau-ponty:work:structure-behavior",
       "title": "行为的结构",
-      "aliases": [],
+      "aliases": [
+        "La Structure du comportement",
+        "The Structure of Behavior"
+      ],
       "year": "1942",
-      "maturity": "guided",
-      "description": "批判行为主义条件反射机械论，借格式塔心理学阐明有机体行为是一个充满内在形式与意义的结构整体。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "梅洛-庞蒂第一部博士论文兼理论奠基作（1938 年定稿，1942 年刊行）。借海量神经生理学与格式塔心理学实证实验，从“外部旁观者视角”剖析物理刺激与有机体反应的真实结构，由内而外瓦解古典条件反射机械论，确立物理、生命与人类三大不可还原却层层整合的形式秩序。",
+      "edition": "PUF 1942 年法文首版（Chs. I–IV）；英译 Alden L. Fisher (Beacon 1963)",
+      "source": "https://plato.stanford.edu/entries/merleau-ponty/",
+      "catalog": "https://iep.utm.edu/merleau/",
+      "readingNote": {
+        "title": "全书导读：为什么先写一部从科学实验“由外而内”批判行为主义的书，三年后才写《知觉现象学》？",
+        "summary": "梅洛-庞蒂用极具说服力的学术策略，甚至在还不依赖主观现象学内省的前提下，先用心理学和生理学自身的实验室证据证明“机械反射与身心二元根本讲不通”。",
+        "location": "La Structure du comportement, Chs. I–IV（1942）",
+        "closeReading": "这部青年著作至今在科学哲学与理论生物学领域熠熠生辉：第 1–2 章贴身追踪巴甫洛夫条件反射、谢灵顿神经生理学与格式塔动物实验（如苛勒黑猩猩使用树枝），把实验者自己藏在“客观刺激”背后的意义投射掀个底朝天；第 3 章提出自然界的“物理—生命—人类”三大辩证秩序；第 4 章直接质疑“灵魂与身体关系”的传统问法——由于所谓纯粹心灵意识也无非在较高层面上重构了生命行为的意义形式，康德先验统一性与自然主义客观性在此双双迎来重整，自然接通《知觉现象学》。",
+        "sources": [
+          {
+            "label": "SEP · Maurice Merleau-Ponty §2",
+            "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+          },
+          {
+            "label": "SEP · Embodied Cognition",
+            "url": "https://plato.stanford.edu/entries/embodied-cognition/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "merleau-ponty:work:structure-behavior:sec:beyond-reflex",
+          "kind": "chapter",
+          "name": "第 1–2 章·拆解机械条件反射与格式塔结构批判",
+          "title": "《行为的结构》第 1–2 章·拆解机械条件反射与格式塔结构批判",
+          "location": "Ch. I: Reflex Behavior & Ch. II: Higher Forms of Behavior",
+          "text": "第 1–2 章直接攻入 20 世纪最占优势的行为主义与神经还原论腹地：按经典反射弧（reflex arc）模型，刺激 A 犹如按响电铃般机械沿着固定神经通路触发动作 B；然而只要细致核对实验动物在自然境遇中的真实反应（如高尔德施泰因记录的脑损伤或断肢昆虫立刻启用全新替代肢体协同爬行，而非死板等待原定神经通路指令！），立刻显出**“刺激”本身就不是中性的物理能量点，而是一个由有机体整个态势主动筛选赋予意义的“格式塔（Gestalt）图形—背景格局”**。不仅条件反射无法脱离动物活生生的需要与习得倾向而作为孤立砖块拼出高级智能（Ch. II 批判巴甫洛夫实验其实是把实验室环境强加给狗的“人工病态约束”），连动物“学会走迷宫”也不是记住肌肉向左转 30 度的绝对坐标，而是整体领会通向目的地的关系“旋律”（melody）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+          "readingNote": {
+            "title": "精读要点：从“孤立物理刺激”到“生物音乐旋律”——格式塔如何为哲学爆破机械因果观？",
+            "summary": "行为不是外在台球相互撞击的线性因果总和，而是一套像乐曲般“靠整体关系比例保持统一、哪怕调门整体平移一倍依然认得出同一曲调”的活结构。",
+            "location": "Ch. I–II（巴甫洛夫批判、施特恩/苛勒学习实验与生物“旋律”喻）",
+            "closeReading": "留意第 1–2 章对当今人工智能与神经科学依然致命的批判锋芒：1）**“行为”概念的中立性救赎**：华生（John B. Watson）等人以为把心灵扔掉、只保留“行为”就能把人降成台球物理系统；梅洛-庞蒂反过来抢过“行为”（comportement）一词证明——恰恰在“动物和人如何与环境打交道”这一实在层面上，行为既不是纯粹内心隐私，也不是盲目物质碰撞，而是**在世界内呈现出来的具体意义结构**；2）**“形态/结构”（Forme / Gestalt）不是纯粹大脑主观念头的投射**：同时反击古典格式塔派容易把图形滑向大脑电磁物理场的物理主义还原，强调结构正是生物体与周围世界对话生成的第三领域。",
+            "sources": [
+              {
+                "label": "SEP · Maurice Merleau-Ponty §2",
+                "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+              },
+              {
+                "label": "IEP · Maurice Merleau-Ponty",
+                "url": "https://iep.utm.edu/merleau/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "merleau-ponty:work:structure-behavior:sec:three-orders",
+          "kind": "chapter",
+          "name": "第 3–4 章·物理、生命与人类三大秩序及身心重塑",
+          "title": "《行为的结构》第 3–4 章·物理、生命与人类三大秩序及身心重塑",
+          "location": "Ch. III: The Physical Order; The Vital Order; The Human Order & Ch. IV",
+          "text": "第 3 章据此重构自然与精神之间的连续阶梯，打破笛卡尔“无灵魂的机器物质 vs 神秘非物质精神”的粗暴鸿沟：**物理秩序**受外在物理条件与平衡态支配；**生命秩序**（the vital order）则彻底扭转了方向——有机体并非被动顺应环境压强，而是依照内在保存与繁衍的**生物规范**（norm）主动雕琢出专属于自己的周围世界（Umwelt，犹如不同昆虫在同片树叶上各自切出全然不同的生存信号）；而**人类秩序**更不停止在满足现成生物需求上：借由劳动制造能够反过来改写环境的新工具（不只是利用现成树枝，而是把树枝削成能反复多用的器具）、借由符号与**言语**在当下不存在的想象、历史与普遍意义中自由移动，创造出“第二自然”文化空间。由此第 4 章揭示：灵魂与身体绝不是两个互相碰撞的异质实体，而是较低层集成结构向更高层级意义的升华超越。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+          "readingNote": {
+            "title": "精读要点：“形式/结构”的整合辩证法——既非粗暴物理还原，亦非神学二元跳跃",
+            "summary": "生命与意识并非某种在试管化学反应到某一步时“从天而降插进去的精神幽灵”，而是当行为组织复杂度达到新阈值时发生的整体“规范整合”。",
+            "location": "Ch. III & Ch. IV（三大秩序与身心关系重构）",
+            "closeReading": "精读第 3–4 章能清晰捕捉梅洛-庞蒂早期与亚里士多德、黑格尔及康德批判哲学的暗中交锋：1）**对新康德主义（布伦什维格 Brunschvicg）的反驳**：虽然第 4 章诚实检讨，由于本书主要采用第三人称“旁观自然行为”入路，险些让人误以为所谓三大“形式”又是先验认识主体投射到自然上去的范畴；为此他立刻明确指出必须转向**第一人称活生生的“知觉意识”自身**——这正是紧接着动笔《知觉现象学》的直接哲学动机；2）**当代认知哲学回响**：生命秩序“有机体自行确立意义规范”（autopoiesis / enactivism）的观点，今日被瓦雷拉、汤普森等生成认知学者公认为核心先声。",
+            "sources": [
+              {
+                "label": "SEP · Maurice Merleau-Ponty §2",
+                "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+              },
+              {
+                "label": "SEP · Embodied Cognition",
+                "url": "https://plato.stanford.edu/entries/embodied-cognition/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "merleau-ponty:work:phenomenology-perception",
       "title": "知觉现象学",
-      "aliases": [],
+      "aliases": [
+        "Phénoménologie de la perception",
+        "Phenomenology of Perception"
+      ],
       "year": "1945",
       "maturity": "deep",
-      "description": "二十世纪现象学与认知哲学的经典巨著，系统分析身体图式、空间知觉、语言表达、他人与自由，深刻启发现代具身认知科学。",
-      "readingNote": null,
+      "description": "二十世纪现象学与心灵哲学的划时代巅峰之作（1945 年 Gallimard 首版）。全书以《序言》对现象学还原的原创重释及《导论》对经验论与理智论的双重清算为总纲，分三部系统剖析“本己身体”（corps propre）、“被知觉的世界”（空间、深度、自然物与他人）以及“自为与在世存在”（具身我思、时间性与处境自由）。",
+      "edition": "Gallimard 1945 年法文原版（pp. i–xvi, 1–520）；英译 Donald A. Landes (Routledge 2012, 边码对齐 Gallimard 原版)",
+      "source": "https://plato.stanford.edu/entries/merleau-ponty/",
+      "catalog": "https://plato.stanford.edu/entries/phenomenology/",
+      "readingNote": {
+        "title": "全书导读：为什么梅洛-庞蒂敢于在书名里宣称“知觉”本身就具有“现象学首要性”？",
+        "summary": "不要把“知觉”窄化成眼睛照相机和耳朵麦克风接收原材料的低级入门阶段——一切抽象数学、语言逻辑和艺术自由都像枝叶般长在知觉这棵深埋世界的树根之上。",
+        "location": "Phénoménologie de la perception（Gallimard 1945:i–xvi, 1–520）",
+        "closeReading": "读懂这部五百多页杰作须紧盯一条层层剥洋葱般的论证结构：传统心理学与哲学向来把人切分成“麻木接收外界零碎感觉的身体机器”+“高坐在大脑驾驶室里做逻辑推理的心灵”。梅洛-庞蒂用“倒退一步”的方法先在《导论》扫清“恒常性假设”与“知觉即判断”两套陈腐偏见；随后第 1 部深入患病身体（幻肢、施耐德失认症）与健康技能（盲人手杖、性爱、言语），亮出作为世界锚点的“身体主体”；第 2 部推演出空间方向感（上下左右）、视觉深度和物体恒常性全靠身体在场维系；第 3 部则终结于历史时间与对萨特“绝对无条件自由”的决定性批判。",
+        "sources": [
+          {
+            "label": "SEP · Maurice Merleau-Ponty §3",
+            "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+          },
+          {
+            "label": "SEP · Phenomenology",
+            "url": "https://plato.stanford.edu/entries/phenomenology/"
+          }
+        ]
+      },
       "sections": [
+        {
+          "id": "merleau-ponty:work:phenomenology-perception:sec:critique-prejudices",
+          "kind": "chapter",
+          "name": "序言与导论·“还原的不可能性”及双向批判经验论与理智论",
+          "title": "《知觉现象学》序言与导论·“还原的不可能性”及双向批判经验论与理智论",
+          "location": "Avant-propos & Introduction: Les préjugés classiques（Gallimard 1945:i–xvi, 9–77）",
+          "text": "著名的《序言》一开篇就颠覆了正统胡塞尔学派把先验现象学当成脱离尘世的“纯粹唯心意识科学”之读法，提出震动现象学界的格言：**“现象学还原教给我们最重要的一课，恰恰是完全彻底的还原之不可能性（l'impossibilité d'une réduction complète）”**（p. viii）——不是因为还原失败，而是因为“彻底截断世界并退回纯粹先验自我”才证实了人与世界原初纠缠的丝线坚韧到无法割断（惊奇地看清我们“本就属于世界”）。接着《导论》双管齐下扫清古典知觉偏见：**经验论**（empiricism）捏造了一个“纯粹孤立感觉点（如纯红色块）+ 机械记忆联想”的虚假起点，忽略了“最简单的视觉感官经验永远是特定背景上的一个图形”（图底结构，甚至连著名的缪勒—莱尔错觉图里两条一样长的线段看起来不等长，也不是眼睛照错或理智算错，而是箭尾撑开了不同张力场！）；而**理智论**（intellectualism，笛卡尔—康德传统）虽纠正了感觉机械论，却矫枉过正地把“看到蜡块融化、看到远处走来穿大衣的人”硬说成大脑隐藏了无数几何推算与先验“判断”（jugement），仿佛瞎子在闭眼算数学而非活生生看见一个有意义的**现象场**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+          "readingNote": {
+            "title": "精读要点：从“缪勒—莱尔错觉”看经验论与理智论看似水火不容、实则共有同一个“客观主义偏见”",
+            "summary": "为什么在知觉场里，两条在尺子上精确相等的线段偏偏显得一长一短，哪怕你明明拿尺量过一遍以后眼睛里看着依然一长一短？",
+            "location": "Avant-propos（i–xvi）；Introduction Chs. I–IV（Gallimard 9–77）",
+            "closeReading": "导论这四章是整个分析心灵哲学与知觉哲学的绝对精品：1）**对“恒常性假设”（constancy hypothesis）的致命一击**：经验论假定视网膜某个光点受多少光子刺激就必然恒定对应某个不变原初感觉点（因此把一切有意义画面说成后天联想拼图）；格式塔与梅洛-庞蒂证明，光强不变时背景反差一换，你“原初直接看到”的颜色和尺寸瞬间重洗——根本不存在脱离整体语境的孤立感觉砖块；2）**“知觉不是一次隐蔽推理”**：理智论见识到了意义的整体性，却只懂得把它硬塞给康德式的“知性主动综合（判断）”——如果看清立体立方体全是知性在做概念推理，那为何婴儿、动物甚至连“错觉”明知尺子量完相等却依然一眼看见箭头长短不等呢？因为**知觉意义先于概念命题判断而在身体场域中自发涌现**。",
+            "sources": [
+              {
+                "label": "SEP · Maurice Merleau-Ponty §3.1",
+                "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+              },
+              {
+                "label": "SEP · The Problem of Perception",
+                "url": "https://plato.stanford.edu/entries/perception-problem/"
+              }
+            ]
+          }
+        },
         {
           "id": "merleau-ponty:work:phenomenology-perception:sec:lived-body",
           "kind": "chapter",
-          "name": "身体图式、幻肢与运动意向性",
-          "title": "《知觉现象学》身体图式、幻肢与运动意向性",
-          "location": "第1部第1–3章",
-          "text": "通过分析幻肢现象、施耐德病例以及打字员与盲人手杖的技能习得，论证身体把握空间靠的是“我能”的运动意向性，而非头脑中预先计算的几何坐标。",
+          "name": "第 1 部第 1–3 章·幻肢痛、施耐德病例与运动意向性“我能”",
+          "title": "《知觉现象学》第 1 部第 1–3 章·幻肢痛、施耐德病例与运动意向性“我能”",
+          "location": "Partie I, Chs. 1–3（Gallimard 1945:81–179；幻肢 89–105；施耐德与手杖 119–179）",
+          "text": "第 1 部借两宗震撼神经病学名案正面确立“活身体”（corps propre）的独特存在论地位。首先是截肢者的**幻肢**（membre fantôme，pp. 89–105）：为什么既切断了周围神经、甚至大脑明知断腿已不复存在，伤员却在闻到曾经熟悉的场景气息时猛然用不存在的脚去踩地、感到剧痛？机械生理学解释不了“为何心理刺激能诱发幻肢痛”，心理学“记忆表象”更解释不了为何割断脊髓痛觉传导路有时反而消除了幻肢——因为身体具有两条轨道：**惯常身体**（habit body，沉淀着过往操劳世界的熟练可能性之“在世存在”）压过了眼下受损的**现实身体**。继而分析格尔布与高尔德施泰因详录的一战弹片伤脑患者**施耐德（Schneider）病例**（pp. 119–162）：施耐德能够无比顺滑地从兜里掏手帕擦鼻、熟练缝制皮包（具体习惯动作毫发无伤），却一被医生要求“闭眼指一下自己的鼻子”或“空中模拟敬军礼”便彻底瘫痪——必须靠浑身乱摸把动作拆成繁琐逻辑推算才勉强定位！反之，正常人闭眼敲打字机、或**盲人凭借手杖**直接“在杖尖处摸到路面碎石高低”（pp. 166–179），无需先测量胳膊肘关节几何角度：因为身体把握空间不是靠“我思”（I think），而是靠先于反思表象与物理反射的**运动意向性（motor intentionality）——“我能”（je peux）**与灵活扩张的**身体图式**（schéma corporel）。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+          "readingNote": {
+            "title": "精读要点：从盲人手杖的“身体延展”到当代哲学对施耐德病例“运动意向性”的激辩",
+            "summary": "当盲人熟练使用手杖之后，手杖不再是被手里握着评估压力的“身外工具”，它自身已经彻底融入并扩张成了盲人感知世界的新感官边界！",
+            "location": "Partie I Chs. 1–3（尤其 Gallimard 119–179）",
+            "closeReading": "这一核心篇章几乎撑起了半部当代具身认知科学（Embodied & Extended Cognition）：1）**“指示（Zeigen）”vs“抓握（Greifen）”的哲学含义**：施耐德恰恰暴露了常态人类平常浑然不觉、理智论却误以为人人都在做的“抽象表象拼图”！常态人类抓水杯时根本不用像施耐德那样在脑海先定位杯子（x,y,z）和手臂肌电指令，杯把在知觉视野里直接向我的“我能”发出行动召唤；唯独当施耐德失去了这种将抽象“可能世界”叠映到现实世界的想象投影弧（intentional arc）时，他才被迫真的去用理智论那套死板一步步推算动作！2）**胡塞尔与德雷福斯的回响**：梅洛-庞蒂此处直接借用了胡塞尔《观念II》的“我能”（Ich kann）与海德格尔上手性；胡伯特·德雷福斯、肖恩·凯利和安迪·克拉克更由此推进“延展心智（Extended Mind）”和“技能应付无表征主义”，而近年学者（如 Komarine Romdenh-Romluc）亦精细争辩运动意向性与概念规范如何衔接。",
+            "sources": [
+              {
+                "label": "SEP · Maurice Merleau-Ponty §3.2",
+                "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+              },
+              {
+                "label": "SEP · Bodily Awareness",
+                "url": "https://plato.stanford.edu/entries/bodily-awareness/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "merleau-ponty:work:phenomenology-perception:sec:world-expression",
+          "kind": "chapter",
+          "name": "第 1 部第 6 章与第 2 部·作为表达的言语、空间深度与自然世界",
+          "title": "《知觉现象学》第 1 部第 6 章与第 2 部·作为表达的言语、空间深度与自然世界",
+          "location": "Partie I Ch. 6（Gallimard 203–232）& Partie II（Gallimard 235–402）",
+          "text": "第 1 部第 6 章《作为表达的身体与言语》正面击穿“我心里先有纯粹思想，再挑合适词句把思想打包快递出去”的古典语言观：正如面颊涨红不是愤怒的“外部符号”、它本身就是具身化的愤怒，**言语本身就是思想的完成（la parole accomplit la pensée）**（pp. 206–213）！梅洛-庞蒂精妙区分**“已被说出的言语”**（parole parlée，沉淀为辞典陈规的日常套话）与**“正在说的言语”**（parole parlante，诗人或哲人第一次把沉默的感受迫使出声、开辟新意义的创作瞬间）：失语症不是词汇仓库失火，而是主体失去了借言语风格切入共在处境的能力。随后的第 2 部逐一打通**感性、空间与物**：借戴上“上下颠倒折射眼镜”一周后视野竟然奇迹般重新立正的心理实验（斯特拉顿实验，pp. 281–291），证明“上与下”绝非视网膜成像几何坐标，而是身体准备大步迈开时与地心引力建立的**定锚点**（anchorage）；而在立体视知觉里，**深度**（la profondeur，pp. 295–310）更是最原初的存在论维度——不像水平“宽与高”那样像上帝俯瞰平铺，深度恰恰宣告了**物对我身体视野的部分遮挡、缠绕与我必须移动才能绕到背面去的有限居留处**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+          "readingNote": {
+            "title": "精读要点：从“倒置眼镜实验”到“深度作为首要维度”——为什么世界永远带着“不可穷尽的背面”？",
+            "summary": "所谓“一只真实的客观立方体有六个完全等长直角”，偏偏是你站着永远不可能同时看全、总要靠身体绕行才能慢慢兑现的抽象极限——实际知觉世界永远充满正面与隐藏的张力。",
+            "location": "Partie I Ch. 6 (203–232)；Partie II Ch. 2 Space (281–344) & Ch. 3 Things (345–397)",
+            "closeReading": "留意第 1 部末尾与第 2 部怎样把“身体”悄悄扩张为“世界与语言织网”：1）**知觉的“不透明性与时间视域”**（Ch. 3）：哪怕面前这张普通木桌，在任何单一瞬间也只向我朝向它的这一面敞开，背面与内部则作为既隐藏又承诺可被触摸的视域陪衬在场——因此物质世界的“客观性”并不在意识之外的虚空里，而恰恰在于它那永远向不同视角和他人敞开、又永不耗尽的厚重实存；2）**从“言语姿态（gesture）”通往索绪尔结构主义与晚期语言观**：第 1 部第 6 章把语言看作类似音乐唱歌的“身体在世界中发出的意义姿态”，这一深刻洞见不仅让他在 1950 年代敏锐接引索绪尔差异语言学进入法国哲学（启发了德里达），也为《可见的与不可见的》将思想视为“可见世界反折出来的不可见衬里”埋下伏笔。",
+            "sources": [
+              {
+                "label": "SEP · Maurice Merleau-Ponty §3.3–3.4",
+                "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+              },
+              {
+                "label": "SEP · The Problem of Perception",
+                "url": "https://plato.stanford.edu/entries/perception-problem/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "merleau-ponty:work:phenomenology-perception:sec:cogito-situated-freedom",
+          "kind": "chapter",
+          "name": "第 3 部第 1–3 章·具身沉默我思、时间性与修正萨特绝对自由",
+          "title": "《知觉现象学》第 3 部第 1–3 章·具身沉默我思、时间性与修正萨特绝对自由",
+          "location": "Partie III, Chs. 1–3（Gallimard 1945:403–520；《自由》496–520）",
+          "text": "第 3 部以重审笛卡尔**我思**、**时间性**收束全书，并在末章《自由》（pp. 496–520）发起哲学史上最细腻也最诚恳的一次同盟内部修正——直指挚友萨特《存在与虚无》第 4 部关于“人随时随地在任何处境拥有绝对同等无条件自由”的本体论命题！梅洛-庞蒂尖锐反驳：如果一块悬崖“只有当我此刻自由决定去攀爬时才显得难以逾越”，那我为何不靠一念之差立刻将万丈绝壁看作平坦坦途？事实上，人绝不是无历史的透明虚无点：我们出生在既有语言、阶级、肉身疲劳、过往痛苦习惯的**沉淀场域**里，**“我的历史对我来说并非毫无阻力的空纸，某些行动路线具有极高概率而另一些几乎被封死”**（例如一个长期受压迫劳作、从未读过书的工人不可能凭“意识突然自我虚无化”在真空中决定明天变为哲学家，直到具体的阶级境遇与共同语言使反抗成为可见可能！）。于是他用名言总结全书：**“因为我们置身于世界之中，我们被注定承受的是‘意义’（nous sommes condamnés au sens）”**，唯有在与处境的“互换”（exchange）和承担历史羁绊之中，具体自由才能真实发生。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+          "readingNote": {
+            "title": "精读要点：从 1945 年末章对萨特自由观的温和切磋，到 1955 年《辩证法的历险》公开决裂的伏笔",
+            "summary": "注意早在《知觉现象学》最后一章，梅洛-庞蒂（甚至比波伏娃更早系统性地）就已经从哲学原理内部指出了萨特“要么彻底自由、要么只是死物”非黑即白二分法的致命漏洞。",
+            "location": "Partie III Ch. 1 (403–468) & Ch. 3 La liberté (496–520)",
+            "closeReading": "精读第 3 部须注意两层深意：1）**为何“沉默的我思”（cogito tacite）最终遭到梅洛-庞蒂自己否定？**：他在第 1 章仍试图在语言思考之下保留一层前语言的自我在场“沉默我思”以解释主体连续性；然而到了 1959 年《可见的与不可见的》工作笔记中，他坦率自我批判“沉默我思依然退回了意识哲学唯心预设，以为自己先在沉默中占有了自身，其实没有语言和他人织体哪来的我？”；2）**“概率场”自由观与萨特的十年纠葛**：当萨特读到第 3 章关于“历史沉淀与处境概率”的柔和修整时两人尚未撕破脸；直到十年后 1955 年朝鲜战争与冷战加剧，梅洛-庞蒂发现萨特依然沉迷于“革命党领袖随时凭纯粹政治决断跨越历史条件”的浪漫想象，才在《辩证法的历险》写出长章《萨特与极端的布尔什维克主义》公开决裂。",
+            "sources": [
+              {
+                "label": "SEP · Maurice Merleau-Ponty §3.5 & §5",
+                "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+              },
+              {
+                "label": "SEP · Jean-Paul Sartre",
+                "url": "https://plato.stanford.edu/entries/sartre/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "merleau-ponty:work:eye-and-mind",
       "title": "眼与心",
-      "aliases": [],
+      "aliases": [
+        "L'Œil et l'esprit",
+        "Eye and Mind"
+      ],
       "year": "1961",
-      "maturity": "guided",
-      "description": "生前最后发表的美学哲学名篇，借塞尚的现代绘画批判笛卡尔光学模型，揭示视觉与身体栖居于世界内部的深度纠缠。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "梅洛-庞蒂生前亲自审定发表的最后一篇惊世美学—存在论名篇（1960 年夏写于塞尚故乡埃克斯附近，1961 年初刊于《法兰西艺术》杂志，数月后哲学家骤然辞世）。全篇以近代实证科学与笛卡尔《屈光学》为对照靶子，透过塞尚、克利、马蒂斯与罗丹的绘画雕塑实践，揭示视觉并非心灵解码视网膜二维投影，而是身体作为“可见之物中的一个观看者”对存在原初深度与肉身显形的直接参与。",
+      "edition": "Gallimard 1964 年单行本（五节）；英译 Carleton Dallery 收于 Northwestern UP《The Primacy of Perception》(1964:159–190)",
+      "source": "https://nupress.northwestern.edu/9780810101647/the-primacy-of-perception/",
+      "catalog": "https://plato.stanford.edu/entries/merleau-ponty/",
+      "readingNote": {
+        "title": "全篇导读：一部既是现代绘画美学宣言、又是后期“肉身本体论”最凝练的诗意导言",
+        "summary": "为什么在所有人皆以科学公式为真理的时代，梅洛-庞蒂却说唯独画家（特别是保罗·塞尚）像原始初民般直面着科学不敢正视的“存在”？",
+        "location": "L'Œil et l'esprit §§I–V（1961/1964）",
+        "closeReading": "全篇仅有五十余页却句句如金石铸成：第 1 节用震耳欲聋的警句给整个现代科学文化下了病历单——“科学操弄事物，却放弃栖居于事物之中”；第 2 节指出只有画家不加功利审查地把身体“借给”世界，让山岭的光影在自己眼眶内重演；第 3 节精准解剖笛卡尔《屈光学》如何把视觉粗暴压扁为盲人手杖接触几何与视网膜倒影；第 4–5 节借“镜子”“游泳池底水纹折射的柏树”和塞尚的**深度**揭示视觉不是单向投射，而是万物在画家眼中“向自身回看”。",
+        "sources": [
+          {
+            "label": "SEP · Maurice Merleau-Ponty §4",
+            "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+          },
+          {
+            "label": "Northwestern UP · Primacy of Perception",
+            "url": "https://nupress.northwestern.edu/9780810101647/the-primacy-of-perception/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "merleau-ponty:work:eye-and-mind:sec:cartesian-optics",
+          "kind": "chapter",
+          "name": "第 1–3 节·批判操作性科学与笛卡尔《屈光学》几何幻象",
+          "title": "《眼与心》第 1–3 节·批判操作性科学与笛卡尔《屈光学》几何幻象",
+          "location": "L'Œil et l'esprit §§I–III",
+          "text": "开篇直指近代技术科学把整个实存世界降格为可测数据模型的病根：“**科学操作事物，却放弃了栖居在事物之中**”（La science manipule les choses et renonce à les habiter，§I）。现代物理学把“可操作参数”当成唯一实在，把先于仪器的具体知觉世界蔑视为纯粹主观幻觉。第 3 节随后把整个近代视觉认知的病根追溯至**笛卡尔《屈光学》（La Dioptrique）**（§III）：笛卡尔竟然拿**“拿着两根木杖摸索世界的盲人”**作为健全人类视觉的理想模型！为什么？因为在这位几何学家眼里，光无非是沿直线高速撞击眼球视网膜的机械粒子接触；视网膜上印出扁平的二维光斑（像铜版画或透视投影图！），然后再交给大脑内部某个神秘“灵魂小人”去破译几何夹角并重建外部立体物。梅洛-庞蒂讽刺道：**把立体空间压缩成平面透视画后，笛卡尔彻底抹杀了“我本身既是能看之眼、同时也是可以被他人目光看见并绕着画架走动的物理肉身”这一原初奇迹**（§II）——如果灵魂只是在密室读电报的旁观者，根本不可能“看到”任何事物与自身共处的真实存在。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+          "readingNote": {
+            "title": "精读要点：从笛卡尔“铜版画视觉模型”到镜子悖论——身体何以既看又被看？",
+            "summary": "为什么照镜子时我的眼睛能看见镜中自己也在看着世界？如果眼睛只是纯物理相机，而心灵只是看不见肉身的纯思，镜中自我照面这一现象就完全无法解释。",
+            "location": "L'Œil et l'esprit §§I–III（科学批判、肉身可逆性与笛卡尔《屈光学》剖析）",
+            "closeReading": "留意第 2–3 节紧扣的三大批判武器：1）**“思考操作（pensée de survol）” vs “内在栖居”**：当代计算视觉和传统表象心理学至今仍在重演笛卡尔《屈光学》的同一个老套路（只不过把松果体小人换成了大脑视觉皮层二维像素解码算法！）；梅洛-庞蒂提醒我们：视觉天生跟手、脚和头颈的**运动**缠绕在一起——“我移动我的身体，视野随之改变”，所以眼睛根本不在世界外面拍照，而是在万物中间漂流；2）**镜子作为普遍可逆性的日常显灵**（§II）：画家反复画“照镜子的自画像”，恰恰因为镜子向肉眼公开展示出身体“既能触摸世界，又能被世界回望触摸”的自反性奥秘（注意这直接与海德格尔《技术的追问》批判计算科学同一时期形成惊人共鸣）。",
+            "sources": [
+              {
+                "label": "SEP · Maurice Merleau-Ponty §4",
+                "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+              },
+              {
+                "label": "IEP · Maurice Merleau-Ponty",
+                "url": "https://iep.utm.edu/merleau/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "merleau-ponty:work:eye-and-mind:sec:cezanne-depth",
+          "kind": "chapter",
+          "name": "第 4–5 节·塞尚、色彩张力与“原初深度”作为第一维度",
+          "title": "《眼与心》第 4–5 节·塞尚、色彩张力与“原初深度”作为第一维度",
+          "location": "L'Œil et l'esprit §§IV–V",
+          "text": "后半篇转向塞尚（Cézanne）、马蒂斯、克利与罗丹，揭示伟大绘画何以绝不是替已有事物画彩色明信片，而是揭示“事物怎样在寂静中突然开始变为可见”。在笛卡尔几何空间里，宽、高、深只是三条等价互换的轴线，**深度**只不过是“你换个侧脸站到旁边去就能一眼看平的假维度”（即站立在我面前的“宽度”）。然而对于画家和活生生的视觉而言，**深度（la profondeur）恰恰是首要的“存在论之维”**（§IV）：正如游泳池底闪烁的光波并没有锁死在瓷砖表面，却反而通过水波涟漪让我们更真切看到清澈水体与池边柏树绿荫的共在；**“事物与我相互交叠（empiètement）”**，圣维克多山不是隔在几公里外与画家无关的一块岩石，正如画家感叹的：“山就在我里面看我！”同理，素描“线条”不是世界表面天然画好的黑边框，而是克利所说“像在虚无中散步”般切分出空间张力与事物出场的发生界线，罗丹凝固多重瞬间的雕塑则以“身体各部位同处不同时间瞬间”显露运动的真貌（§IV–V）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+          "readingNote": {
+            "title": "精读要点：从“透视法”到“事物的诞生”——塞尚为什么永远画不完同一座圣维克多山？",
+            "summary": "古典文艺复兴线性透视把画家钉死在“一只不眨也不动的独眼针孔”位置；塞尚故意打破透视几何的平稳错觉，画出了两只活生生晃动的人眼在呼吸中迎面撞上群山震撼重量的真实现场。",
+            "location": "L'Œil et l'esprit §§IV–V",
+            "closeReading": "第 4–5 节集中凝结了梅洛-庞蒂后期美学与存在论最迷人的几组反转：1）**不是“颜色填充轮廓线”，而是“色彩自己生出深度与形状”**：传统理智论美学看重冷静清晰的素描线条而轻视色彩为表面装饰；梅洛-庞蒂（受塞尚与歌德启发）阐明，正是不同色温与亮度在彼此边缘的推挤震颤（例如蓝紫阴影与暖橙高光的互搏），才在二维画布上骤然炸开令人眩晕的三维“体积与深度”——世界不是先有了铅笔草稿再填水彩，存在本身就是原初色彩光影的自行分化；2）**绘画如何超越“历史线性进步”**（§V）：不同于实证科学新定理总把旧理论送进垃圾堆，从拉斯科洞窟野牛壁画到塞尚油画，没有任何一幅伟大作品真正被后人“取代或过时”，因为每一代画家都在同一片永远尚未穷尽的可见肉身织网中重新开口回应世界。",
+            "sources": [
+              {
+                "label": "SEP · Maurice Merleau-Ponty §4",
+                "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+              },
+              {
+                "label": "Northwestern UP · Primacy of Perception",
+                "url": "https://nupress.northwestern.edu/9780810101647/the-primacy-of-perception/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "merleau-ponty:work:visible-and-invisible",
       "title": "可见的与不可见的",
-      "aliases": [],
+      "aliases": [
+        "Le Visible et l'invisible",
+        "The Visible and the Invisible"
+      ],
       "year": "1964",
-      "maturity": "guided",
-      "description": "以“交错—肉身”为核心展开后期存在论探索，试图从根本上重写现象学与西方主客体哲学。",
-      "attribution": "未完遗著，由克洛德·勒福尔整理出版",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "梅洛-庞蒂晚期激进本体论转向的未完巅峰遗著（1959–1961 年执笔，1964 年由克洛德·勒福尔整理出版，卷末附极为珍贵的《工作笔记》）。彻底抛弃早期现象学残留的“意识与对象”“沉默我思”概念，在前三章批判反思哲学、萨特否定辩证法与胡塞尔本质直观后，在第 4 章《交织——交错》系统提出“肉身”（la chair）、“可逆性”与“裂隙”（écart）本体论。",
+      "attribution": "未完遗著：由克洛德·勒福尔（Claude Lefort）整理遗留手稿（第 1–4 章）与 1959–1961 年《工作笔记》于 1964 年出版",
+      "edition": "Gallimard 1964 年法文首版；英译 Alphonso Lingis (Northwestern UP 1968, pp. 3–155 & Working Notes pp. 165–275)",
+      "source": "https://nupress.northwestern.edu/9780810104570/the-visible-and-the-invisible/",
+      "catalog": "https://plato.stanford.edu/entries/merleau-ponty/",
+      "readingNote": {
+        "title": "全书导读：为什么梅洛-庞蒂在去世前两年亲笔批注“必须彻底重写《知觉现象学》”？",
+        "summary": "在 1959–1960 年的《工作笔记》里，他极其严厉地自我批判：“我在《知觉现象学》中提出的问题依然无法解决，因为我当时还从‘意识—对象’二分法的地基起步！”",
+        "location": "Le Visible et l'invisible（Gallimard 1964；Lingis 1968:3–275）",
+        "closeReading": "理解这部未竟残篇的关键，就是抓住他晚年勇敢自我否定的那道转折线：1）在《知觉现象学》时，尽管他百般说明身体先于反思我思，可书里仍保留“意识（pour-soi）向自在世界开放”“沉默我思”等带主体色彩的框架；2）到了《可见的与不可见的》，他意识到只要你还是先站到“主体（人）vs 客体（世界）”的两岸再急着搭桥，二元论幽灵就永远赶不走！于是他干脆把一切倒转过来：先有作为原初织锦、既不纯然是精神也不纯然是死板的机械物质的“野生存在 / 肉身”（être brut / la chair），而所谓“看者（主体）”与“被看物（客体）”只是这片肉身为了反观自身而在内部折迭裂开的两片褶皱。",
+        "sources": [
+          {
+            "label": "SEP · Maurice Merleau-Ponty §5",
+            "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+          },
+          {
+            "label": "Northwestern UP · The Visible and the Invisible",
+            "url": "https://nupress.northwestern.edu/9780810104570/the-visible-and-the-invisible/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "merleau-ponty:work:visible-and-invisible:sec:critique-reflection-sartre",
+          "kind": "chapter",
+          "name": "第 1–3 章·“知觉信念”与清算反思哲学及萨特否定辩证法",
+          "title": "《可见的与不可见的》第 1–3 章·“知觉信念”与清算反思哲学及萨特否定辩证法",
+          "location": "Ch. 1: Réflexion et interrogation; Ch. 2: Interrogation et dialectique; Ch. 3（Lingis 3–129）",
+          "text": "书从每个人出生就自带的前哲学默契——**知觉信念**（foi perceptive，我们浑然相信我们所看见的世界就在那里且也是所有人共享的世界）切入，逐一检验近代三条哲学路径为何均在面对它时卡壳：**其一，反思哲学**（笛卡尔—康德—早期胡塞尔，Ch. 1）总想靠往后退一步把活经验转化为“纯粹意识反思的对象”，结果像站在河岸上把活水冻成冰块再宣称这才是水之本质——它永远漏掉了“反思动作自身所依赖、所背负的那个前反思世界”；**其二，否定哲学与辩证法**（直指萨特《存在与虚无》，Ch. 2）虽以高明的否定打破了僵固实体，却把存在切成了非此即彼的绝对硬块——一端是密不透风、毫无疑问的纯**自在存在**（L'Être），另一端是绝对空洞、纯粹自我透明的纯**自为虚无**（Le Néant），这其实是一种反向的**“俯瞰思维”（pensée de survol）**：自以为从零点绝对清澈中一眼看穿世界，实则根本解释不了在日常现实里模糊交错的阴影、暧昧习惯与他人身体；**其三，本质直观**（Ch. 3 审视胡塞尔与柏格森）若剥离实在时空厚度便只成空壳，由此引出唯一出路：哲学应以“诘问”（interrogation）直接栖身于可见织锦之中。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+          "readingNote": {
+            "title": "精读要点：从胡塞尔、萨特到晚期梅洛-庞蒂——“俯瞰思维（pensée de survol）”为什么是一切形而上学的幻觉？",
+            "summary": "无论笛卡尔“我思”、科学全知上帝视角还是萨特全透明的“自为虚无”，全都在悄悄假装哲学家拥有一双能凌空飞出肉身与历史时间之外的鹰眼。",
+            "location": "Chs. 1–3（尤其 Ch. 2 对萨特“纯粹自为 vs 纯粹自在”的系统剖析，Lingis pp. 50–104）",
+            "closeReading": "精读第 2 章是对萨特—梅洛-庞蒂二十年思想对话的最高潮总结：1）**萨特“绝对正反二分”的致命缺陷**：在萨特哲学里，“是”（存在）一点空隙都没有，“无”（意识）一点物质沾染都没有；梅洛-庞蒂精辟反问——若“我”真的是纯粹空无的“无”，而“世界”是纯粹满溢的“有”，二者怎么可能打起交道来？又为什么我的眼睛必须长在有血有肉的头颅里、穿过厚厚大气雾霭才能看到山，而不能当场站在千里之外瞬间穿透它？；2）**“辩证法不能停在书本正反合上”**：梅洛-庞蒂呼吁回到“超辩证法”（hyperdialectic）——不是把矛盾消融在终点黑格尔公式里，而是老老实实承认事物与我自身从一开始就处于充满正负交叉的生成模糊域中。",
+            "sources": [
+              {
+                "label": "SEP · Maurice Merleau-Ponty §5",
+                "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+              },
+              {
+                "label": "SEP · Jean-Paul Sartre",
+                "url": "https://plato.stanford.edu/entries/sartre/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "merleau-ponty:work:visible-and-invisible:sec:flesh-chiasm",
+          "kind": "chapter",
+          "name": "第 4 章《交织——交错》与《工作笔记》·“肉身”、可逆性与裂隙",
+          "title": "《可见的与不可见的》第 4 章《交织——交错》与《工作笔记》·“肉身”、可逆性与裂隙",
+          "location": "Ch. 4: L'entrelacs — le chiasme（Lingis 130–155）& Notes de travail (1959–1961)",
+          "text": "第 4 章写下二十世纪欧洲哲学最光辉灿烂的一节：用哲学史上史无前例的**肉身**（la chair）概念重建存在论——梅洛-庞蒂郑重声明，“肉身”既不是物理学原子物质，也不是灵魂精神实体，而应当像古希腊水火土气那样被理解成一切存在的**“元素”（élément）**。秘诀就藏在日常**左手触摸右手**的可逆性经验里：当我的右手主动触摸正放在桌上的左手时，左手是被感触的物体（皮肤、骨节）；可就在几乎同一刹那，左手突然反过来感觉到了正在触摸它的右手！然则奇迹与深渊恰在下一秒显现——每当左手正要完全变成“主动触者”以彻底吞并捉住自己的“被动被触状态”时，两者永远像两半错位合不拢的齿轮般滑开了一道微妙而永恒的**“裂隙/间距”（écart）**！这种**可逆性永远迫近却永不完全重合**（reversibility always imminent and never realized in fact），正是视神经解剖交叉点式**交错**（le chiasme / chiasm）的真谛：看者之所以能看见红玫瑰或他人身体，正因我们与世界乃“肉身同出一体”，而且语言、理念、记忆与音乐节奏也并不是逃到天外柏拉图理型界的东西，它们正是这片“可见的”世界深处的折叠内衬——即**“不可见的”（l'invisible）**（工作笔记 1959–1961）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+          "readingNote": {
+            "title": "精读要点：为什么说“裂隙”（écart）才拯救了梅洛-庞蒂不致落入神秘主义或泛神论？",
+            "summary": "许多初读者把“人与世界同属一片肉身”误以为万物融化一体的泛神论同一；恰恰相反，正是左手摸右手时永远合不严实的那道“裂隙”，生出了知觉、语言、他人与思想！",
+            "location": "Ch. 4（Lingis pp. 130–155；尤其触摸可逆性 133–149）& Working Notes (1959–1961)",
+            "closeReading": "精读第 4 章要看穿后期“肉身—交错”如何为同时代和后结构哲学铺平道路：1）**“可见的 vs 不可见的”绝不是二元世界**：传统形而上学把“感性可看实物”放在地上，把“理性不可见本质”供在天上；梅洛-庞蒂却从普鲁斯特《追忆似水年华》的“凡特伊小乐句”领悟到：**“不可见之物”并非看不见的另一套鬼魂实体，而是“这片可见事物自己内在的深度、风格与结构张力”**（没有小提琴与空气颤动声音就听不到“音乐理念”，但音乐理念本身又绝不等于琴弦物理振动之和！）；2）**与德里达、德勒兹与女性主义哲学的交锋**：伊瑞葛蕾（Luce Irigaray）和雅克·德里达在后世既深受“裂隙/交错”启发（德里达《触觉，致让-吕克·南希》细读此章），又犀利拷问：左手摸右手的和谐对称隐喻，是否仍悄悄压平了不可还原的他者创伤或母体/性别差异？——正标志着现象学与解构哲学交接的临界时刻。",
+            "sources": [
+              {
+                "label": "SEP · Maurice Merleau-Ponty §5",
+                "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+              },
+              {
+                "label": "Northwestern UP · The Visible and the Invisible",
+                "url": "https://nupress.northwestern.edu/9780810104570/the-visible-and-the-invisible/"
+              }
+            ]
+          }
+        }
+      ]
     }
-  ],
-  "themeRelations": []
+  ]
 }

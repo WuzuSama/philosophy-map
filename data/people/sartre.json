@@ -12,26 +12,71 @@
   "era": "twentieth",
   "domain": "mind",
   "maturity": "deep",
-  "summary": "法国存在主义的旗手与公共知识分子典范。萨特把胡塞尔现象学与海德格尔生存论改铸为激进的自由哲学，提出“存在先于本质”、自为与自在的对立及“自欺”剖析，后期则在《辩证理性批判》中致力于融合存在主义自由与马克思主义历史实践。",
+  "summary": "二十世纪法国存在主义运动的核心缔造者与公共知识分子典范。早期萨特汲取胡塞尔意向性与海德格尔此在生存论，彻底清空意识内部的“先验自我”，在《存在与虚无》中严密建构“自在存在”与“自为存在”的现象学本体论，借“自欺”“他人的凝视”与“人注定是自由的”奠基激进主体自由与绝对责任；战后历经现实政治洗礼，他在《辩证理性批判》中完成向历史唯物主义的转向，以“匮乏”“惰性实践”与“系列/融合群体”重思自由实践如何在物质结构中异化与重聚。",
+  "scopeNote": "思想演进清晰呈早期现象学—本体论与后期存在主义马克思主义两大阶段：1933–1934 年赴柏林法国学院研习胡塞尔与海德格尔后，发表《自我的超越性》（1936）、《想象》（1936）、《情绪理论纲要》（1939）及战俘营期间酝酿的本体论巨著《存在与虚无》（1943），并于 1945 年 10 月发表通俗演讲《存在主义是一种人道主义》（1946 刊行，引发海德格尔《关于人道主义的书信》反击）。自 1945 年与梅洛-庞蒂、波伏娃共同创办《现代》（Les Temps Modernes）并历经战后冷战政治交锋后，萨特深感早期抽象自由忽视了物质匮乏与阶级结构，遂在《方法问题》（1957）与《辩证理性批判》第 1 卷（1960，第 2 卷残稿至 1985 年身后整理出版）尝试把存在主义嫁接进马克思主义，晚年则倾注心力完成庞大的福楼拜传记哲学研究《家庭的白痴》（1971–1972）。原著外亦通过《恶心》《禁闭》《魔鬼与上帝》等文学戏剧呈现哲学困境。",
   "source": "https://plato.stanford.edu/entries/sartre/",
+  "additionalSources": [
+    {
+      "label": "SEP · Existentialism",
+      "url": "https://plato.stanford.edu/entries/existentialism/"
+    },
+    {
+      "label": "SEP · Phenomenology",
+      "url": "https://plato.stanford.edu/entries/phenomenology/"
+    },
+    {
+      "label": "SEP · Alienation",
+      "url": "https://plato.stanford.edu/entries/alienation/"
+    },
+    {
+      "label": "IEP · Jean-Paul Sartre: Existentialism",
+      "url": "https://iep.utm.edu/sartre-ex/"
+    }
+  ],
+  "corpus": {
+    "note": "法文标准原版皆由巴黎伽利玛出版社（Éditions Gallimard）刊行：《自我的超越性》（La Transcendance de l'Ego）初刊于 1936/1937 年《哲学研究》杂志；《存在与虚无》（L'Être et le Néant: Essai d'ontologie phénoménologique，1943 首版 722 页，Tel 袖珍本约 852 页）按导论及四部（Parts I–IV）章节点引证，英译通行 Hazel Barnes（1956）与 Sarah Richmond（2018）全译本；《存在主义是一种人道主义》（L'Existentialisme est un humanisme，1946）原系 1945 年讲演记录（伽利玛与 Nagel 刊本）；《辩证理性批判》（Critique de la raison dialectique，第 1 卷《实践集合体理论》1960 年含前导文《方法问题》Questions de méthode，第 2 卷未完稿 1985 年身后整理）。中文通行陈宣良等《存在与虚无》、周煦良/汤永宽《存在主义是一种人道主义》及林骧华等《辩证理性批判》译本。",
+    "references": [
+      {
+        "label": "SEP · Jean-Paul Sartre 主条目",
+        "url": "https://plato.stanford.edu/entries/sartre/"
+      },
+      {
+        "label": "IEP · Sartre: Existentialism",
+        "url": "https://iep.utm.edu/sartre-ex/"
+      },
+      {
+        "label": "IEP · Sartre's Political Philosophy",
+        "url": "https://iep.utm.edu/sartre-p/"
+      }
+    ]
+  },
+  "keywords": [
+    "自在与自为",
+    "自欺",
+    "他人的凝视",
+    "处境自由",
+    "惰性实践"
+  ],
   "featuredWorkTitles": [
     "存在与虚无",
-    "存在主义是一种人道主义"
+    "存在主义是一种人道主义",
+    "辩证理性批判"
   ],
   "themes": [
     {
       "id": "sartre:theme:for-itself-freedom",
-      "title": "自在与自为、存在先于本质",
-      "guide": "与充实封闭的物（自在存在）不同，人的意识（自为存在）内含虚无化能力；人没有预先给定的固定本性，而是先被抛入存在，再通过不断自由筹划与行动定义自己。",
+      "title": "自在与自为、虚无化与“存在先于本质”",
+      "guide": "萨特把胡塞尔意向性推向反实体化极限：意识内部没有任何现成“自我”或内容物，它是一股不断向世界敞开并否定既定物性的虚无化气流（自为存在）。与充实僵固的物（自在存在）相反，人没有上帝预设的固定本质蓝图，而是先被抛入生存再借自由筹划持续创造自身；然而这种缺乏也驱使自为徒劳渴望成为“自在—自为”的上帝。",
       "workIds": [
+        "sartre:work:transcendence-of-ego",
         "sartre:work:being-and-nothingness",
         "sartre:work:existentialism-humanism"
       ]
     },
     {
       "id": "sartre:theme:bad-faith",
-      "title": "自欺、焦虑与绝对责任",
-      "guide": "“人注定是自由的。”人常常试图躲进社会角色或决定论借口以逃避选择的眩晕，这正是“自欺”（mauvaise foi）；正视自由意味着独自承担自身筹划的全部责任。",
+      "title": "自欺、焦虑与“人注定是自由的”",
+      "guide": "直面无从推卸的自由选择必然唤起眩晕的“焦虑”。为逃避这份重担，意识往往在事实性与超越性之间自我欺骗——借“咖啡馆侍者”般把自身凝固为社会角色或借决定论推诿责任，这正是“自欺”（mauvaise foi）。萨特指出自由绝非任性幻想，而是在具体处境中无论顺从还是反抗都不得不做出选择的绝对责任。",
       "workIds": [
         "sartre:work:being-and-nothingness",
         "sartre:work:existentialism-humanism"
@@ -39,70 +84,407 @@
     },
     {
       "id": "sartre:theme:gaze-praxis",
-      "title": "他人凝视与后期辩证实践",
-      "guide": "“他人的凝视”把作为主体的我瞬间对象化，引发羞耻与主体间冲突；后期萨特突破纯粹个体自由观，转向分析匮乏、惰性实践与群体解放的历史条件。",
+      "title": "他人凝视、为他存在与主体间冲突",
+      "guide": "不同于把他人仅仅看作推论出来的认识对象，萨特借偷窥锁孔听见身后脚步声时的瞬间“羞耻”，证明他人的凝视（le regard）直接把我的自由主体凝固成他人世界里的一个被动客体。由于双方都企图把对方化为客观工具或借占有一方自由来稳固自身，“为他存在”的原初模式便展开为爱与受虐、冷漠与施虐的拉锯。",
       "workIds": [
-        "sartre:work:being-and-nothingness",
+        "sartre:work:being-and-nothingness"
+      ]
+    },
+    {
+      "id": "sartre:theme:dialectical-reason",
+      "title": "后期转向：匮乏、惰性实践与融合群体",
+      "guide": "战后政治现实促使萨特检讨早期“即便戴着镣铐也完全自由”的唯心残余，转而在《辩证理性批判》中把马克思主义视为“我们时代不可超越的哲学”。他以“前进—逆溯法”弥合存在主义与历史唯物主义，解剖个体有目的的“实践”（praxis）如何在物质“匮乏”与经加工的“惰性实践”中反噬人类，并揭示零散“系列”如何在共同危机中爆发为“融合群体”。",
+      "workIds": [
         "sartre:work:critique-dialectical-reason"
       ]
     }
   ],
+  "themeRelations": [
+    {
+      "from": "sartre:theme:for-itself-freedom",
+      "to": "sartre:theme:bad-faith",
+      "label": "心理机制",
+      "note": "因为自为存在在结构上永远“不是其所是、是其所不是”（既是事实性又超越自身），自欺才得以利用这种双重性替自己捏造“别无选择”的借口。"
+    },
+    {
+      "from": "sartre:theme:for-itself-freedom",
+      "to": "sartre:theme:gaze-praxis",
+      "label": "第三维度",
+      "note": "自由的主体并非独居世界舞台：他人的自由凝视从外部赋予我一层连我自己也无法完全操控的“为他本质”，使自由处境陡增他者张力。"
+    },
+    {
+      "from": "sartre:theme:bad-faith",
+      "to": "sartre:theme:dialectical-reason",
+      "label": "社会拓展",
+      "note": "早期将异化和不自由多归咎于个体自我欺骗；后期转向则正面承认匮乏、异化物质与阶级制度对“可行实践场域”的实在压迫。"
+    },
+    {
+      "from": "sartre:theme:gaze-praxis",
+      "to": "sartre:theme:dialectical-reason",
+      "label": "群体超越",
+      "note": "在《存在与虚无》中“我们主体”仍被视作脆弱幻象；《辩证理性批判》则借助“调节性第三方”与共同实践把冲突主体的关系重构为“融合群体”互惠。"
+    }
+  ],
   "works": [
+    {
+      "id": "sartre:work:transcendence-of-ego",
+      "title": "自我的超越性",
+      "aliases": [
+        "La Transcendance de l'Ego"
+      ],
+      "year": "1936",
+      "maturity": "guided",
+      "description": "萨特现象学哲学的奠基名篇（1936/1937 年刊于《哲学研究》）。正面挑战晚期胡塞尔在《观念I》重新引入“先验自我”（ego transcendental）的做法，提出意识在反思前层面上“空无一物”、纯粹是非人格化的指向世界流向，“我”（I/Me）并非意识背后的主人，而是意识反观自身后构造出的超越对象。",
+      "edition": "1936/1937 年《哲学研究》；1965 年 Vrin 单行本",
+      "source": "https://plato.stanford.edu/entries/sartre/",
+      "catalog": "https://iep.utm.edu/sartre-ex/",
+      "readingNote": {
+        "title": "全篇导读：把“自我”从意识驾驶座里清出去，正是萨特激进自由论与现象学立场的真正起点",
+        "summary": "如果意识里本来就住着一个带着性格脾气的“我”，自由就会被这个先天性情预先框死；清空自我才使“存在先于本质”成为可能。",
+        "location": "La Transcendance de l'Ego（Parts I–II）",
+        "closeReading": "理解这篇早期论文才能看懂萨特何以比胡塞尔更激进：1）**对胡塞尔与康德的修正**：康德只说“我思必须能够伴随我的一切表象”，胡塞尔却在《观念I》把它实体化为统一意识流的先验极；萨特反驳道，当我在马路后奔跑追电车时，意识里只有“必须追上的那辆电车”，根本没有一个站在背后的“我在追电车”；唯有事后反思才捏造出“我的自我”并将行动归功或推诿给这个固定“性格”；2）**消除主观唯心论与自闭**：若一切情感、意志和人格特征都像桌上杯子一样属于外在“超越的世界”，意识本身只是清澈空虚的虚无化穿透，这就为《存在与虚无》“自为存在”与彻底排除内在潜意识黑箱做好了方法准备。",
+        "sources": [
+          {
+            "label": "SEP · Jean-Paul Sartre §2",
+            "url": "https://plato.stanford.edu/entries/sartre/"
+          },
+          {
+            "label": "SEP · Phenomenology",
+            "url": "https://plato.stanford.edu/entries/phenomenology/"
+          }
+        ]
+      },
+      "sections": []
+    },
     {
       "id": "sartre:work:being-and-nothingness",
       "title": "存在与虚无",
-      "aliases": [],
+      "aliases": [
+        "L'Être et le Néant",
+        "Being and Nothingness"
+      ],
       "year": "1943",
       "maturity": "deep",
-      "description": "存在主义现象学本体论巨著，系统展开自在与自为、虚无、自欺、他人的凝视与情境中的自由筹划。",
-      "source": "https://dhspriory.org/kenny/PhilTexts/Sartre/BeingAndNothingness.pdf",
-      "catalog": "https://plato.stanford.edu/entries/sartre/",
-      "readingNote": null,
+      "description": "二十世纪现象学存在主义最重要的本体论巨著（副题《现象学本体论试探》）。全书从超越胡塞尔与海德格尔的现象存在追问切入，系统切分“自在存在”与“自为存在”的本体论裂隙，逐层展开否定与虚无、自欺、时间性、他人的凝视、肉身性与具体关系、以及处境自由与存在主义精神分析。",
+      "edition": "Gallimard 1943 年法文首版（722 页；Tel 丛书本 852 页）；导论 + 四部 + 结论；英译 Barnes (1956) / Richmond (2018)",
+      "source": "https://plato.stanford.edu/entries/sartre/",
+      "catalog": "https://iep.utm.edu/sartre-ex/",
+      "readingNote": {
+        "title": "全书导读：《存在与虚无》为什么最终指向“人是一场无用的激情”？",
+        "summary": "萨特在本书结尾提出一个冷峻判断：人类全部生存筹划的根本冲动都想把自由与确定性合一（成为“自在—自为”的上帝），可这在本体论上恰恰自相矛盾。",
+        "location": "L'Être et le Néant, Intro, Parts I–IV & Conclusion",
+        "closeReading": "研读这部七百余页巨著须紧盯其结构推进：导论先通过“存在论证明”把现象还原进自在存在之基，防堵贝克莱式主观唯心主义；第 1 部解剖“虚无”与“自欺”如何借人的否定提问闯入充实世界；第 2 部揭示自为意识作为自我疏离、缺乏与时间化的结构；第 3 部经“他人的凝视”突破独我论陷阱，改写身体与情爱冲突；第 4 部则正面给出处境自由与“存在主义精神分析”——甚至在结论预告：唯有彻底揭破“成为上帝”的严重性幻想并转向自我反思的伦理，自由才不致落入绝望虚无。",
+        "sources": [
+          {
+            "label": "SEP · Jean-Paul Sartre §3",
+            "url": "https://plato.stanford.edu/entries/sartre/"
+          },
+          {
+            "label": "IEP · Sartre: Existentialism",
+            "url": "https://iep.utm.edu/sartre-ex/"
+          }
+        ]
+      },
       "sections": [
+        {
+          "id": "sartre:work:being-and-nothingness:sec:in-itself-for-itself",
+          "kind": "chapter",
+          "name": "导论与第 1 部第 1 章·反思前我思、自在/自为与虚无的起源",
+          "title": "《存在与虚无》导论与第 1 部第 1 章·反思前我思、自在/自为与虚无的起源",
+          "location": "导论 §§1–6 与第 1 部第 1 章（Gallimard 1943:11–84）",
+          "text": "导论以破除表象与隐藏本质的传统二元论开局，却随即指出哪怕“现象”本身也需要一种超现象的存在根基（否则“被感知”便会倒退为无穷回归）：由此确立**反思前我思**（conscience non-thétique de soi，即任何意识在指涉外物时伴随的直接非对象性自我通透）以及**自在存在**（l'être-en-soi）——自身充实、密不透风、既非被动亦非主动、超越肯定与否定的实在基底。但“虚无”（le néant）究竟从何而来？第 1 部第 1 章通过“走进咖啡馆寻觅未到场的皮埃尔”论证：纯粹充实的自在世界里没有任何空洞与缺席，恰恰是因为人带着期待去提问、把其余人群背景**虚无化**，皮埃尔的“不在场”才赫然显现（而非纯逻辑否定判断的产物！）。因此，唯有其自身存在里就携带着虚无裂缝的**自为存在**（l'être-pour-soi），方能成为“借以让虚无进入世界的存在者”。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/sartre/",
+          "readingNote": {
+            "title": "精读要点：从布伦塔诺与胡塞尔“意向性”到萨特“咖啡馆里缺失的皮埃尔”——否定绝不是大脑事后贴上的语言标签",
+            "summary": "针对黑格尔把“有与无”并列为抽象起点以及海德格尔“无本身无化”仍留有外部悬空之感，萨特证明虚无就发生在具体人的知觉与期望动作之中。",
+            "location": "Intro §§3–6；Part I Ch. 1 §§1–5（缺席的皮埃尔见 Part I Ch. 1 §2）",
+            "closeReading": "注意导论与第 1 章对后续全部存在主义论证的双重奠基：1）**对巴门尼德“无不存在”与罗素/弗雷格否定句逻辑的回击**：常识以为只有先在正面看见桌椅，然后在头脑里做个“皮埃尔不在”的判断——萨特精微地反驳，若你本来指望遇到惠灵顿公爵却只撞见几张空桌，你是“直接听见、看见整个喧嚣咖啡馆都衬托成皮埃尔缺席的虚空背景”；这种前逻辑的缺席感证明意识本身必须先与自身拉开一道“非重合的裂缝”（即自为）；2）**自由与焦虑（angoisse）的源头**：在《存在与虚无》Part I Ch. 1 §5 中，悬崖上的行人与戒赌者之所以发抖，恰恰因为“过去的戒赌决心”和“现在的我”之间横隔着一道虚无鸿沟——过去无法决定我下一秒不往悬崖下跳或不重上赌桌，而对这种“没有任何东西能阻挡我”的觉察便是焦虑。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Paul Sartre §3.1–3.2",
+                "url": "https://plato.stanford.edu/entries/sartre/"
+              },
+              {
+                "label": "SEP · Consciousness and Intentionality",
+                "url": "https://plato.stanford.edu/entries/consciousness-intentionality/"
+              }
+            ]
+          }
+        },
         {
           "id": "sartre:work:being-and-nothingness:sec:bad-faith-waiter",
           "kind": "chapter",
-          "name": "自欺与咖啡馆侍者",
-          "title": "《存在与虚无》自欺与咖啡馆侍者",
-          "location": "第1部第2章",
-          "text": "萨特借动作过于标准、仿佛把自己当成“侍者之物”的咖啡馆侍者，剖析人如何在事实性与超越性之间自我欺骗，假装自己别无选择以逃避自由带来的焦虑。",
+          "name": "第 1 部第 2 章·自欺的双重结构、咖啡馆侍者与真诚悖论",
+          "title": "《存在与虚无》第 1 部第 2 章·自欺的双重结构、咖啡馆侍者与真诚悖论",
+          "location": "第 1 部第 2 章 §§1–3（Gallimard 1943:85–111）",
+          "text": "既然人就是其自由筹划，人又怎么可能自己欺骗自己？本章首先把**自欺**（mauvaise foi）与普通**说谎**严厉区别开：普通说谎以欺骗者与被骗者的两人分裂为前提（我知道真相而故意瞒你）；而自欺发生在同一个透明意识内部——既在欺骗自己，又必须在某种程度上知晓自己正在隐藏的东西（由此萨特激烈批判弗洛伊德“稽查机制”，认为潜意识分割只是把自欺改头换面为更狡猾的坏信念）。萨特进而通过三幕名景拆穿其秘诀：在酒吧让男伴握住手的女子把自己的手留成一具无生气的纯粹肉体物件（以**事实性**逃避选择）；动作过于精准夸张的**咖啡馆侍者**则把自己活生生演成一台“侍者机器”（仿佛人像墨水瓶就是墨水瓶那样命中注定只是侍者，抹掉**超越性**）；而狂热逼人承认“我是懦夫或罪人”的**真诚捍卫者**同样落入自欺——企图把流变自由钉死为既成标签。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/sartre/",
+          "readingNote": {
+            "title": "精读要点：自欺为何不靠“把想法锁进潜意识黑盒”，反而正依赖“意识对自身双重结构的刻意错位”？",
+            "summary": "人类存在本身就是一个“是其所不是，不是其所是”的双面结构；自欺就是反复拿自己“已经是的事实”去推卸“即将自由选择的超越”，或者反过来用虚无飘渺的理想抹煞已犯的过去。",
+            "location": "Part I Ch. 2（§§1 自欺与谎言及弗洛伊德批判；§2 自欺的诸形态；§3 自欺的“信念”）",
+            "closeReading": "精读第 2 章必辨两处深坑与后世争论：1）**萨特批判弗洛伊德“审查官（censeur）”悖论**：审查官要能把羞耻欲望拦截在潜意识门外，它必须先“认出”什么是该拦截的（即早已在意识中知道它是什么），同时又假装不知道——这说明审查官本身就是自欺的缩影，根本无需假设一个无意识实体替意识背锅；2）**“真诚”（sincerity）为何与自欺同构？**：因为你要求一个自为的人像一块铜那样老实承认“我本质上就是这个样子”，等于诱使他放弃超越既定过去的自由；3）值得注意的是，波伏娃（及当代批判学者）随后指出：咖啡馆侍者看似自愿扮演角色，但在阶级与经济迫使下，社会结构难道没有替侍者或女性强加几乎不可违抗的剧本？这正是萨特第 1 章偏向个人心理自欺的界限所在。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Paul Sartre §3.2",
+                "url": "https://plato.stanford.edu/entries/sartre/"
+              },
+              {
+                "label": "SEP · Authenticity",
+                "url": "https://plato.stanford.edu/entries/authenticity/"
+              }
+            ]
+          }
         },
         {
           "id": "sartre:work:being-and-nothingness:sec:the-look",
           "kind": "chapter",
-          "name": "他人的凝视与主体对象化",
-          "title": "《存在与虚无》他人的凝视与主体对象化",
-          "location": "第3部第1章第4节",
-          "text": "通过“偷窥锁孔突然听见身后脚步声”的著名场景，说明羞耻感如何立刻向我揭示他人并非视野中的物体，而是将我凝固为被看客体的另一自由主体。",
+          "name": "第 3 部第 1–3 章·他人的凝视、羞耻与具体关系的冲突",
+          "title": "《存在与虚无》第 3 部第 1–3 章·他人的凝视、羞耻与具体关系的冲突",
+          "location": "第 3 部第 1 章第 4 节（Le regard）及第 3 章（Gallimard 1943:310–364, 430–507）",
+          "text": "在逐一指出胡塞尔类比共现、黑格尔主奴认识论及海德格尔先验“共在”（Mitsein）皆无法真正触及活生生具体他人的存在之后，第 3 部第 1 章第 4 节抛出哲学史上极具冲击力的**他人的凝视**（le regard）：想象我正嫉妒地弯腰贴在门锁孔前偷窥，此刻我不反思“我是谁”，世界只随我的视线围绕锁孔展开；忽然走廊响起脚步声，我被别人看见了！这一刻不依赖任何推理，**羞耻**（la honte）瞬间将我击穿——我第一次不再把自己当作自由主体，而是直接体验到自己沦落成另一个自由主体的观察**对象**，“流血”般失去对自身意义和周边空间的中心统治权，由此确立“他人不是我视野里的概率物体，而是那个将我对象化的他者主体”。据此第 3 章推演人与人具体关系的悲剧辩证：要么企图借爱情与受虐俘获他人自由本身（保留他人自由来肯定我），要么转入冷漠、欲望与施虐把他人压碎为纯肉体对象，二者皆在相互逃逸中周而复始。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/sartre/",
+          "readingNote": {
+            "title": "精读要点：“他人即地狱”的哲学真义——并不是讨厌社交，而是任何人都永远无法同时握住“主体的自由”与“在他人眼中被固定的样子”",
+            "summary": "剧作《禁闭》名言的本体论原版就藏在本章：他人不是外在敌人，而是我自身存在的一个不可掌控的外在面向（“我即他人所见之我”，却又偏偏永远看不见自己）。",
+            "location": "Part III Ch. 1 §4（Le regard）及 Ch. 3（爱、欲望、受虐与施虐）",
+            "closeReading": "精读第 3 部须注意两点关键结构与外部批判：1）**对“认识论他心难题”的逆转**：传统分析哲学总问“我怎么知道对面走来戴帽子的躯壳里有个心灵？”，萨特干脆颠倒过来——当你仅仅“看”别人时，别人确实可被降格为物体；唯有当你突然意识到**自己正在被别人看**（哪怕走廊空无一人，只是风吹草动让你骤生羞耻与警觉）时，他人的不可还原主体性已作为原始事实先于任何概率推论压在了你身上；2）**“冲突”是否为主体间性的唯一原初事实？**：梅洛-庞蒂与波伏娃很快从内部质疑这一绝望结论——难道除了“谁看谁 / 谁压倒谁”的凝视霸权之外，就没有前反思的共同世界协作、共情语言与相互承认的可能吗？这促成了萨特自己在《存在与虚无》注释中预留的“彻底皈依的伦理可能”以及后期向群体互惠实践的跃迁。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Paul Sartre §3.3",
+                "url": "https://plato.stanford.edu/entries/sartre/"
+              },
+              {
+                "label": "SEP · Other Minds",
+                "url": "https://plato.stanford.edu/entries/other-minds/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sartre:work:being-and-nothingness:sec:situated-freedom",
+          "kind": "chapter",
+          "name": "第 4 部第 1–2 章·自由、处境系数与存在主义精神分析",
+          "title": "《存在与虚无》第 4 部第 1–2 章·自由、处境系数与存在主义精神分析",
+          "location": "第 4 部第 1–2 章（Gallimard 1943:508–708）",
+          "text": "第 4 部正面回应最常加诸萨特的误读——“既然人是绝对自由的，难道奴隶和暴君、断腿者和登山家一样想干嘛就干嘛？”萨特指出，所谓自由**绝不是按按钮般心想事成的自由（获得自由），而是选择的绝对自主性**，且自由**只能在“处境”（situation）的阻力中存在**（第 4 部第 1 章 §2）：我的出生地、过去、周围环境、他人乃至死亡构成了不可改变的给定事实（**逆境系数**，coefficient of adversity）；可恰恰是我的自由筹划赋予了这些冷硬事实以特定意义——同一块花岗岩悬崖，对决定登顶的攀岩者而言是“险峻不可逾越”，对专程欣赏野餐风景的画家而言却只是“壮丽构图”，离了人的自由筹划，岩石无所谓难易。第 2 章据此建立“存在主义精神分析”：不靠性本能或童年创伤机械解释一个人，而是溯回他如何自由选择了统摄一切具体言行的**根本筹划**（projet fondamental），并最终揭示人为何总被诱惑去追求充实自足又自由清明的“自在—自为”上帝幻梦。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/sartre/",
+          "readingNote": {
+            "title": "精读要点：区分“选择的自由”与“成功的力量”——斯多亚式的彻底自由还是过分夸大的唯意志论？",
+            "summary": "在《存在与虚无》里，萨特甚至宣称“战争中也没有无辜受害者”，认为哪怕被迫应征你也仍“选择了活下去而不是自杀”——这种极端命题很快遭到波伏娃与梅洛-庞蒂的犀利修正。",
+            "location": "Part IV Ch. 1 §§1–3（尤其 §2 自由与事实性：处境、我的过去、周围、他人、死亡）",
+            "closeReading": "精读第 4 部是理解萨特思想前后期断裂的绝对关键：1）**萨特的逻辑推演并非胡言乱语**：既然意识本身就是虚无化距离，没有任何物质因果力能强行钻进意识替你“下决定”，甚至面对酷刑，招供还是沉默最终仍经过主体意图的确认——这在本体论意义上是严密自洽的；2）**但它在政治与伦理上显露巨大盲区**：正如梅洛-庞蒂在《知觉现象学》末章和波伏娃在《第二性》分别反击的，当你把所有制度压迫、贫困饥饿与奴役全部折算成“你个人处境里仍能选择自杀或忍耐的绝对自由”，政治解放的具体物质条件就被抹平了！此外，将“死亡”贬为剥夺生命全部意味的外在荒谬终结（与海德格尔“向死而在”正面交锋），也是本章极精彩的段落。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Paul Sartre §3.4",
+                "url": "https://plato.stanford.edu/entries/sartre/"
+              },
+              {
+                "label": "SEP · Agency",
+                "url": "https://plato.stanford.edu/entries/agency/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "sartre:work:existentialism-humanism",
       "title": "存在主义是一种人道主义",
-      "aliases": [],
+      "aliases": [
+        "L'Existentialisme est un humanisme",
+        "Existentialism is a Humanism"
+      ],
       "year": "1946",
-      "maturity": "guided",
-      "description": "著名公开演讲整理本，以清晰晓畅的语言阐明“存在先于本质”、选择即为人立法以及存在主义并非消极绝望的行动伦理。",
-      "source": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "1945 年 10 月在巴黎维也纳俱乐部发表的轰动公开讲演整理本（1946 年出版），针对当时天主教保守派与法共马克思主义者对存在主义“纵容绝望、个人主义虚无与资产阶级颓废”的双面夹击，以高度凝练的语言提出“存在先于本质”“选择自己即为人立法”与“自由与责任的行动伦理”，亦因之引来海德格尔《关于人道主义的书信》的长篇哲思反驳。",
+      "edition": "1946 年 Nagel / Gallimard 讲演录定本（含讨论答辩纪要）",
+      "source": "https://plato.stanford.edu/entries/sartre/",
+      "catalog": "https://iep.utm.edu/sartre-ex/",
+      "readingNote": {
+        "title": "全篇导读：一部既是存在主义最流行入门书、又最令萨特本人晚年略感后悔的讲演",
+        "summary": "为了在左翼与宗教辩论中通俗捍卫行动伦理，萨特在这里把《存在与虚无》中“冲突的我—他结构”悄悄改造为带点康德普遍立法味道的互相依存。",
+        "location": "L'Existentialisme est un humanisme（1946）",
+        "closeReading": "学界阅读这篇短篇演讲常把它当作从《存在与虚无》过渡到后期政治转向的枢纽文献：一方面它用“裁纸刀 vs 人”、“在抵抗组织与照顾独居母亲间两难抉择的青年”等生动手势，把艰涩本体论翻译成战后欧洲青年最需要的行动担当；另一方面，演讲中突然宣称“我选择自己时也在选择全人类”的康德式普遍化跳跃（不仅难从《存在与虚无》严密推导，甚至萨特晚年也承认此书带有过分简化的口号色彩），恰恰触发了海德格尔 1946 年底《关于人道主义的书信》的深刻拆解。",
+        "sources": [
+          {
+            "label": "SEP · Jean-Paul Sartre §4",
+            "url": "https://plato.stanford.edu/entries/sartre/"
+          },
+          {
+            "label": "SEP · Existentialism",
+            "url": "https://plato.stanford.edu/entries/existentialism/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "sartre:work:existentialism-humanism:sec:existence-precedes-essence",
+          "kind": "chapter",
+          "name": "前半篇·“存在先于本质”、遗弃感与为全人类立法",
+          "title": "《存在主义是一种人道主义》前半篇·“存在先于本质”、遗弃感与为全人类立法",
+          "location": "讲演前半篇（“裁纸刀”喻、陀思妥耶夫斯基命题与青年抉择例）",
+          "text": "开宗明义提炼全派总纲——**“存在先于本质”**（l'existence précède l'essence）：对于工匠制造的裁纸刀，概念设计图与用途（本质）先于实物存在；自 18 世纪启蒙至无神论人类学，人们虽嘴上取消上帝，却仍保留“普遍永恒人性”这一蓝图预设。无神论存在主义彻底连根拔除这一拐杖：人首先在世界上出场、遭遇自身并投向未来，**然后才借自己做出的选择定义自己是谁**——人除自己造就之物外别无所有。正因既没有天国预设的道德密码，也无所谓先天善恶本性，“如果上帝不存在，一切便都是被允许的”（陀思妥耶夫斯基），人处于无依无靠的**被遗弃**（délaissement）境地而“注定自由”。在著名的“青年抉择赴英参加自由法国战斗还是留守照料孤母”之例中，萨特表明没有任何现成道德法典（无论基督教博爱还是康德“人是目的”）能替他代做计算——唯独真实投入的行动本身才创造出价值。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/sartre/",
+          "readingNote": {
+            "title": "精读要点：从“没有预先规则”滑向“我为全人类立下范本”之间的论证跳跃",
+            "summary": "萨特试图用“选婚姻或入党即肯定该行动对全人类的价值”来反驳“岂非想干什么就干什么”的指责，但这恰恰引发了伦理学界最大争议。",
+            "location": "讲演前半篇（“存在先于本质”至“青年抉择”）",
+            "closeReading": "精读前半篇要把赞美与批判眼光同时擦亮：1）**如何驳斥“任意决定论”借口**？萨特以两句利箭回击天主教与心理决定论者：把自己的软弱与退缩怪罪给“人性本恶”或“情欲冲动不可抗”，正是一种懦弱自欺——懦夫是自己让自己成为懦夫的，英雄也是自己让自己成为英雄的；2）**康德式“替全人类立法”的理论裂缝**：若按《存在与虚无》彻底自由无根据的前提，我选择某行动为何就必然意味着“我主张人人都该如此选”？当那位青年最终决定留下来照顾母亲，难道他在主张所有法国青年都该拒绝抗击纳粹吗？可见萨特在公开演讲里略显仓促地把“绝对主观自决”与“普遍伦理责任”强行拧在一起——真正系统填补这一伦理缺口的，正是波伏娃两年后出版的《模棱两可的伦理学》。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Paul Sartre §4",
+                "url": "https://plato.stanford.edu/entries/sartre/"
+              },
+              {
+                "label": "IEP · Sartre: Existentialism",
+                "url": "https://iep.utm.edu/sartre-ex/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sartre:work:existentialism-humanism:sec:humanism-controversy",
+          "kind": "chapter",
+          "name": "后半篇·“绝望”的行动真义与“存在主义人道主义”论战",
+          "title": "《存在主义是一种人道主义》后半篇·“绝望”的行动真义与“存在主义人道主义”论战",
+          "location": "讲演后半篇及末段“两种人道主义”界分",
+          "text": "后半篇直面“存在主义只让人萎靡绝望”和“主观主义滑向封闭孤岛”的批评，逐一界定存在主义术语的严苛含义：**焦虑**不是阻止行动的软弱，而是所有肩负千万人重担的指挥官在行动瞬间必经的清醒责任感；**绝望**（désespoir）绝非颓废等死，而是仅依靠握在自己能力边界内的现实概率去拼搏行动，决不把胜利幻想寄托于“历史必然规律”或上帝仁慈（反驳法共决定论！）。演讲尾声郑重划清两种“人道主义”：萨特坚决拒斥孔德实证主义那种“把人当成宇宙骄傲成果加以崇拜”的封闭**人道主义**（嘲讽其最终难免滑向法西斯自我吹捧）；真正存在的“存在主义人道主义”，只是提醒人除了向自身之外超越投身（transcendance）的世界并把人类创造力置于宇宙中心之外，**再没有别的立法者**——人正是通过在自身之外追求解放目标而实现人之为人的。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/sartre/",
+          "readingNote": {
+            "title": "精读要点：从这次巴黎讲座到海德格尔《关于人道主义的书信》的思想大交锋",
+            "summary": "萨特本想借这篇演说向海德格尔致意结盟，不料却引来弗莱堡哲学家一记冷峻断交般的哲学清算：“颠倒过来的柏拉图主义依然还是形而上学”。",
+            "location": "讲演后半篇及附录答辩（对照海德格尔 GA 9:313–364）",
+            "closeReading": "这段文献构成了 20 世纪欧陆哲学史上最重要的一次跨国交锋：1）**萨特向马克思主义靠拢的伏笔**：讲演结尾答辩部分（与马克思主义者纳维尔 Jean-Pierre Naville 的交锋）已明显露出萨特的妥协与调整——他承认处境包含历史与物质条件，开始反击法共“你们只是把自由藏在了所谓辩证必然性的规律外衣下”；2）**海德格尔的致命反击**：在次年刊出的《关于人道主义的书信》中，海德格尔直指萨特竟把柏拉图以来“本质（essentia）先于实存（existentia）”的陈旧拉丁经院范畴原封不动翻个个儿，宣布“存在先于本质”就算完成了哲学革命——却压根没有追问“存在本身”究竟如何向人敞开！海德格尔更警告：哪怕否定“崇拜人类”，只要把人捧成“价值的唯一制造者和宇宙唯一立法者”，萨特仍然站立在笛卡尔以降近代主体性形而上学与技术意志霸权的同一条跑道上。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Paul Sartre §4",
+                "url": "https://plato.stanford.edu/entries/sartre/"
+              },
+              {
+                "label": "SEP · Martin Heidegger",
+                "url": "https://plato.stanford.edu/entries/heidegger/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "sartre:work:critique-dialectical-reason",
       "title": "辩证理性批判",
-      "aliases": [],
+      "aliases": [
+        "Critique de la raison dialectique",
+        "Critique of Dialectical Reason"
+      ],
       "year": "1960",
-      "maturity": "guided",
-      "description": "后期核心理论著作，尝试以人类实践（praxis）、惰性实践与系列/融合群体概念重建马克思主义的人学与历史辩证法。",
-      "source": "https://www.marxists.org/reference/archive/sartre/works/critic/collectives.htm",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "后期萨特最具雄心的社会历史哲学巨著（第 1 卷《实践集合体理论》1960 年刊行，卷首附《方法问题》；未竟第 2 卷《历史的可理解性》于 1985 年身后出版）。彻底告别早年抽象孤立的绝对自由，以“匮乏”“实践”“惰性实践”“系列”与“融合群体”等原创范畴重构马克思主义人学与历史辩证法。",
+      "edition": "Gallimard 1960 年第 1 卷（含 1957《方法问题》）与 1985 年第 2 卷遗稿",
+      "source": "https://plato.stanford.edu/entries/sartre/",
+      "catalog": "https://iep.utm.edu/sartre-p/",
+      "readingNote": {
+        "title": "全书导读：萨特到底是如何从“他人即地狱”走到“巴士底狱融合群体”的？",
+        "summary": "后期萨特既拒绝背叛个体能动性与自由（反抗斯大林教条化经济决定论），又诚实承认早年没有看到饥饿、匮乏与物质机器如何扭曲人的选择。",
+        "location": "Questions de méthode (1957) & Critique de la raison dialectique, Tome I (1960)",
+        "closeReading": "如果说《存在与虚无》是一部从个人意识往外推演的静态现象学本体论，那么《辩证理性批判》就是一部向历史与物质沉淀下潜的“历史人类学批判”：1）全书名称有意仿效康德《纯粹理性批判》，即追问“历史与社会整体化的辩证理解究竟是如何可能的，其边界又在哪里？”——答案不是恩格斯式的“自然辩证法”（把物质宇宙当作主体），而是唯独扎根于有血有肉、有需求的人类个体实践（praxis）；2）但只要世界还处于物质匮乏（rareté）之中，人的实践就会反过来固化在物质制度里变成奴役自己的“惰性实践”，形成“系列—融合—组织—制度化僵死”的悲剧螺旋，既回应了梅洛-庞蒂 1955 年对他的批评，也预示了法国结构主义崛起前夕主体哲学的最后抗争。",
+        "sources": [
+          {
+            "label": "SEP · Jean-Paul Sartre §5",
+            "url": "https://plato.stanford.edu/entries/sartre/"
+          },
+          {
+            "label": "IEP · Sartre's Political Philosophy",
+            "url": "https://iep.utm.edu/sartre-p/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "sartre:work:critique-dialectical-reason:sec:method-praxis",
+          "kind": "chapter",
+          "name": "导论《方法问题》与第 1 编·前进—逆溯法及匮乏下的实践",
+          "title": "《辩证理性批判》导论《方法问题》与第 1 编·前进—逆溯法及匮乏下的实践",
+          "location": "Questions de méthode (1957) & Tome I, Livre I（Gallimard 1960）",
+          "text": "卷首长文《方法问题》大胆重整战后左翼思想版图：马克思主义因其把握了当代资本主义历史总体矛盾而成为“我们时代不可超越的哲学”，但教条斯大林主义却把人蒸发为干瘪的经济统计数字（仿佛“瓦雷里是个小资产阶级知识分子毫无疑问，可并非每个小资产阶级知识分子都是瓦雷里！”）。存在主义作为“寄生性”批判意识形态的使命，正是重新恢复具体个人借**筹划与实践**（praxis）超越既定物质条件的自由中介。为此萨特创立**前进—逆溯法**（méthode progressive-régressive）：先向后逆溯追溯个体的家庭、阶级与物质处境，再向前进发重构他如何通过独特创造性的自由筹划冲破这些条件。随后正文第 1 编揭示人类历史对抗的原初动力并非黑格尔纯粹抽象的自我意识承认，而是身体面临的**需要**（besoin）与历史事实中的**匮乏**（rareté）——因为地球资源总是不够所有人享用，每个他人都潜在成为夺走我口粮的“非人敌人”，暴力与异化由此植入一切社会关系之根。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/sartre/",
+          "readingNote": {
+            "title": "精读要点：存在主义没有“投降”教条马克思主义，而是借“匮乏”与“需要”重构历史可理解性",
+            "summary": "不同于“存在与虚无”时期把意识当作无物质重量的透明虚无，萨特在此从“饥饿的胃和劳动的手”重新出发，却绝不允许结构吞掉行动者。",
+            "location": "Questions de méthode I–III；Critique Tome I, Livre I（需要与匮乏）",
+            "closeReading": "留意后期方法论上的两项重要推进：1）**对苏联“自然辩证法”的哲学狙击**：若按照正统教科书说连化学分子和石头也按正反合辩证法则运转，历史就会变成人类无能为力的铁血机器；萨特坚持只有具有“匮乏—需要—超越筹划”结构的人类有机体实践才开启辩证法；2）**“匮乏”（rareté）重塑《存在与虚无》的“他人冲突”**：早年萨特把主体间冲突说成永恒的本体论宿命（凝视必然物化对方），此刻则承认“他人即敌人”主要历史地源自物质稀缺下的争夺——换言之，虽然历史不能保证乌托邦终结，但一旦从物质匮乏结构中突围，互相承认的自由互惠在原则上便具备了真实历史条件。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Paul Sartre §5",
+                "url": "https://plato.stanford.edu/entries/sartre/"
+              },
+              {
+                "label": "SEP · Karl Marx",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sartre:work:critique-dialectical-reason:sec:practico-inert",
+          "kind": "chapter",
+          "name": "第 1 卷第 1 编·惰性实践、被加工物质与“反目的性”",
+          "title": "《辩证理性批判》第 1 卷第 1 编·惰性实践、被加工物质与“反目的性”",
+          "location": "Tome I, Livre I（Du practico-inerte, Contre-finalité）",
+          "text": "人类实践如何反过来变成了统治自己的冰冷命运？萨特在此创造出全书最具穿透力的概念——**惰性实践**（le pratico-inerte）。当无数个体的自由劳动印刻在惰性物质（土地、机器、货币、城市、官僚档案）之上后，这些**被加工过的物质**（matière ouvrée）并不会安分服从创造者，而是吸收并凝固人类过往意图，转化为带着自身惯性回击人类的**反目的性**（contre-finalité）——就像古代中国农民世世代代为了开垦养家而砍伐山林，每一户都在理性地为生计而努力，可千万户自由实践叠加在山体水文物质上却最终合力制造出吞没农田的毁灭性洪水！同样地，美洲白银涌入西班牙本想富国却引发恶性通胀，现代金融与流水线使“物成了人的主人，人成了被物操弄的附庸”。由此，萨特不再把异化误当成纯粹意识自欺，而是严格定义为人类实践对象化后在物质中介里爆发的结构性异化。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/sartre/",
+          "readingNote": {
+            "title": "精读要点：萨特如何用“反目的性”改写马克思的异化与物化理论？",
+            "summary": "不是神秘的“社会铁律”或“资本妖怪”从天而降奴役人，而是千百万人分散且真实的自由行动沉淀为物后，以无人意图的方式反过来钳制所有人。",
+            "location": "Critique Tome I, Livre I（中国农民伐林与西班牙黄金流例）",
+            "closeReading": "“惰性实践”堪称萨特晚年献给社会哲学的最深刻范畴（甚至比阿尔都塞和福柯的“无主体结构”早一步触及制度惯性却又不放弃人的能动根基）：1）**与“集体行动非意图后果”社会学传统的交汇**：从斯密“看不见的手”到现代生态危机与官僚红头文件，每个人局部理性的劳动累积成整体毁灭性灾难；萨特坚持哪怕最冷酷的惰性实践结构，背后驱动它的每一丝能量仍然来自人曾经注入的活生生的实践（这也正是为什么“反抗与重塑”永远并未绝望）；2）**为何说这构成了对《存在与虚无》“咖啡馆侍者”的重大修正？**：早年萨特把工人屈服于角色归为心理“自欺”；此刻他看清：是工厂机器节奏、薪资制度和贫富结构构成了一整套强迫人扮演顺从齿轮的“惰性实践场”。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Paul Sartre §5",
+                "url": "https://plato.stanford.edu/entries/sartre/"
+              },
+              {
+                "label": "SEP · Alienation",
+                "url": "https://plato.stanford.edu/entries/alienation/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sartre:work:critique-dialectical-reason:sec:series-fused-group",
+          "kind": "chapter",
+          "name": "第 1 卷第 2 编·系列性、巴士底狱“融合群体”与制度化循环",
+          "title": "《辩证理性批判》第 1 卷第 2 编·系列性、巴士底狱“融合群体”与制度化循环",
+          "location": "Tome I, Livre II（Du groupe à l'histoire：Sérialité & Groupe en fusion）",
+          "text": "惰性实践主宰的日常社会究竟呈何种形态？第 2 编借巴黎**圣日耳曼大街等公交车的队列**揭露现代人典型的孤立状态——**系列性**（sérialité）：排队的人肩并肩站着，却彼此漠然敌对且随时准备争抢有限座位，他们唯一的“共同性”全靠身外一辆公共汽车或收音机广播这件惰性物被动串起，谁也不敢站出来说话，只觉得“没办法，别人也都这么干”（每个人都成了自己眼里的“他人”）。但历史如何打破系列无力感？萨特剖析 1789 年 7 月巴黎市民面对国王军队围困时骤然爆发的**融合群体**（groupe en fusion）：迫在眉睫的共同死亡威胁瞬间熔化了隔阂，每个人透过充当“调节性第三方”的邻居望见彼此一致的反抗筹划——“我就是每一个人，每个人都在我里面起作用”，合力攻占巴士底狱。然而胜利后的悲剧旋即展开：为防群体重新解体回系列，人们立下**誓言**（serment，以死约防止背叛，即兄弟情谊与恐怖同生），接着分化职能成立**组织**，最终往往再次僵化为官僚**制度与国家**，重新跌入惰性实践。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/sartre/",
+          "readingNote": {
+            "title": "精读要点：从“融合群体的狂欢”到“誓言—恐怖—官僚制度”，萨特留给 20 世纪政治哲学的严峻警示",
+            "summary": "萨特绝非盲目歌颂暴力的浪漫革命家——他极为诚实地推演出“为何革命成功后往往迅速重演官僚压迫与恐怖统治”的内在辩证轨迹。",
+            "location": "Critique Tome I, Livre II（排队系列、1789 巴士底狱群体、誓言与制度化）",
+            "closeReading": "精读第 2 编能直接看清为何萨特晚期思想既震动了 1968 年五月风暴又引发列维-斯特劳斯的尖锐论战：1）**系列性（seriality）与海德格尔“常人”的深刻对话**：海德格尔把公共随大流视为人类存在结构本身，萨特却借排队与舆论广播揭示其背后的物质稀缺竞争与互相猜忌——后世艾里斯·马里恩·杨（Iris Marion Young）更把“系列”引入女性主义政治哲学，精彩阐明“女性并非共享同一本质的群体，而常常是被父权制度排进同一条被动约束队列的‘系列’”；2）**“誓言与兄弟—恐怖”（fraternité-terreur）的冷峻洞察**：一旦没有共同外敌，融合群体为了保住团结只能发明纪律制裁与背叛审查，由活的共同实践再度变回“令人麻木的官僚机器”——这一辩证张力与阿伦特《论革命》对“革命后自由传统遗失”的哀叹异曲同工。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Paul Sartre §5",
+                "url": "https://plato.stanford.edu/entries/sartre/"
+              },
+              {
+                "label": "IEP · Sartre's Political Philosophy",
+                "url": "https://iep.utm.edu/sartre-p/"
+              }
+            ]
+          }
+        }
+      ]
     }
-  ],
-  "themeRelations": []
+  ]
 }

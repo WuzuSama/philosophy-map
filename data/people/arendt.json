@@ -12,26 +12,79 @@
   "era": "twentieth",
   "domain": "politics",
   "maturity": "deep",
-  "summary": "二十世纪最具原创性的政治思想家之一。亲历纳粹流亡与冷战时代，阿伦特既以极权主义研究与“平庸之恶”深刻诊断现代政治灾难，又借古典城邦经验重思劳动、工作与行动的区分，捍卫以复数性、自由言说与新开端为核心的公共政治空间。",
+  "summary": "二十世纪最具原创力的政治思想家。早年师从海德格尔与雅斯贝尔斯，亲历纳粹迫害与十八年无国籍流亡后，阿伦特拒绝退守“单数人类”（Man）的传统哲学旁观传统，转而捍卫植根于复数个体（men）共同居住地球的公共政治空间。她既在《极权主义的起源》与《艾希曼在耶路撒冷》诊断了“拥有权利的权利”之剥夺与“无思考”（thoughtlessness）的平庸之恶，又在《人的境况》《论革命》与未竟遗著《精神生活》重构劳动、工作与行动之别、诞生性以及从康德审美共通感生发的政治判断力。",
+  "scopeNote": "阿伦特毕生警惕并拒绝“政治哲学家”头衔（认为自柏拉图《理想国》起哲学对“单一真理”的敌意往往碾压政治多元意见），宁愿自称“政治理论家”。其学术轨迹高度受 20 世纪灾难塑形：1929 年在雅斯贝尔斯指导下完成博士论文《奥古斯丁爱的概念》；1933 年流亡巴黎与纽约，于 1951 年出版《极权主义的起源》（1958 年第 2 版大幅修订并将 1953 年名篇《意识形态与恐怖》添作第 13 章，1966/1968 年版附三篇新序）；1958 年推出理论顶峰《人的境况》；1961 年为《纽约客》赴耶路撒冷旁听纳粹战犯审判，1963 年同时刊出饱受舆论攻讦的《艾希曼在耶路撒冷》（1965 年扩充版增补关键《后记》）与《论革命》；1975 年猝逝于打字机旁时刚刚打出《精神生活》第 3 卷《判断》标题页——前两卷《思考》《意志》由好友玛丽·麦卡锡整理于 1978 年出版，《判断》则由罗纳德·贝纳据其 1970 年新学院《康德政治哲学讲义》编辑补足。",
   "source": "https://plato.stanford.edu/entries/arendt/",
+  "additionalSources": [
+    {
+      "label": "SEP · Human Rights",
+      "url": "https://plato.stanford.edu/entries/rights-human/"
+    },
+    {
+      "label": "SEP · The Concept of Evil",
+      "url": "https://plato.stanford.edu/entries/evil/"
+    },
+    {
+      "label": "SEP · Kant's Aesthetics and Teleology",
+      "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+    },
+    {
+      "label": "IEP · Hannah Arendt",
+      "url": "https://iep.utm.edu/hannah-arendt/"
+    }
+  ],
+  "corpus": {
+    "note": "英文原典多在纽约初版并于阿伦特生前由其本人亲自增订（部分早期亦有对应德文自译扩写本，如《极权主义的起源》德文版 Elemente und Ursprünge totaler Herrschaft 1955 与《人的境况》德文自译本 Vita activa 1960 均含微调表述）：《极权主义的起源》（The Origins of Totalitarianism，1951/1958/1966，分三编十三章）；《人的境况》（The Human Condition，芝加哥大学出版社 1958 / 1998 年二版含 6 章共 §§1–45）；《艾希曼在耶路撒冷》（Eichmann in Jerusalem，1963/1965）；《论革命》（On Revolution，1963）；《精神生活》（The Life of the Mind，两卷遗著 1978）及《康德政治哲学讲义》（Lectures on Kant's Political Philosophy，芝加哥大学出版社 1982）。中文通行林骧华《极权主义的起源》、王寅丽《人的境况》、安尼《艾希曼在耶路撒冷》、陈周旺《论革命》及姜志辉《精神生活》等译本。",
+    "references": [
+      {
+        "label": "SEP · Hannah Arendt 主条目",
+        "url": "https://plato.stanford.edu/entries/arendt/"
+      },
+      {
+        "label": "University of Chicago Press · The Human Condition 官方目录",
+        "url": "https://press.uchicago.edu/ucp/books/book/chicago/H/bo29137972.html"
+      },
+      {
+        "label": "IEP · Hannah Arendt",
+        "url": "https://iep.utm.edu/hannah-arendt/"
+      }
+    ]
+  },
+  "keywords": [
+    "拥有权利的权利",
+    "积极生活",
+    "诞生性与复数性",
+    "社会兴起",
+    "平庸之恶"
+  ],
   "featuredWorkTitles": [
     "极权主义的起源",
     "人的境况",
-    "艾希曼在耶路撒冷"
+    "艾希曼在耶路撒冷：一份关于平庸之恶的报告",
+    "精神生活"
   ],
   "themes": [
     {
       "id": "arendt:theme:totalitarianism",
-      "title": "极权主义、原子化与多余之人",
-      "guide": "极权主义并非传统专制的极端形态，而是以意识形态逻辑与全面恐怖摧毁公共空间、剥夺法律人格，并企图制造“多余之人”的史无前例的新型统治。",
+      "title": "极权主义、全面恐怖与“多余之人”",
+      "guide": "极权主义绝非传统专制或暴政的升级版：古今暴君靠摧毁公共政治而让人退守各自孤立家庭尚可存活；纳粹与斯大林极权则以自称囊括“自然或历史铁律”的单一意识形态强制逻辑配合集中营全面恐怖，连私人孤独与常识世界一并拆毁，通过剥夺法律人格、道德人格与个体独特性批量制造“多余之人”。",
       "workIds": [
         "arendt:work:origins-totalitarianism"
       ]
     },
     {
+      "id": "arendt:theme:rights-revolution",
+      "title": "无国籍困境、“拥有权利的权利”与革命立宪",
+      "guide": "两次大战间百万无国籍难民的惨剧暴露了抽象“天赋人权”的悖论：剥去公民身份的“赤裸人类”恰恰丧失了任何保护，由此揭示政治最根基的权利是属于一个言语行动皆有份量的有组织共同体——“拥有权利的权利”。而在现代革命史上，阿伦特同样对比法国大革命被贫困“社会问题”压垮，盛赞《论革命》中立宪建制（constitutio libertatis）与基层议会珍宝。",
+      "workIds": [
+        "arendt:work:origins-totalitarianism",
+        "arendt:work:on-revolution"
+      ]
+    },
+    {
       "id": "arendt:theme:vita-activa",
-      "title": "劳动、工作、行动与公共领域",
-      "guide": "区分维持生命的“劳动”、建造耐久人工世界的“工作”与在复数公民之间以言行开创新局面的“行动”；现代性以经济和消费逻辑吞噬政治，造成公共世界的萎缩。",
+      "title": "积极生活三重区分、社会兴起与诞生性",
+      "guide": "重访古希腊经验，严格区隔维持肉身新陈代谢的“劳动”、按手段—目的制造耐久人工世界对象的“工作”，以及在复数公民间直接展开、凭借自由言说开启不可预知新开端的“行动”。面对近现代经济家政扩张成吞噬政治的“社会领域”，阿伦特以奥古斯丁与诞生性（natality）反拨海德格尔孤独向死而在，借宽恕与许诺守护脆弱公共空间。",
       "workIds": [
         "arendt:work:human-condition",
         "arendt:work:on-revolution"
@@ -39,56 +92,231 @@
     },
     {
       "id": "arendt:theme:banality-judgment",
-      "title": "平庸之恶、思考与政治判断力",
-      "guide": "官僚艾希曼的罪恶并非出于撒旦式深仇，而源于彻底拒绝独立思考、无法设身处地从他人视角审视局势；阿伦特晚年援引康德反思判断力探索没有现成规则时的政治评判。",
+      "title": "平庸之恶、苏格拉底思考与康德式判断力",
+      "guide": "纳粹官僚艾希曼震撼阿伦特的并非撒旦式深仇大恨，而是他惊人的肤浅与“无思考”——躲在陈词滥调官腔后，完全丧失“在别人位置上思考”的想象力。“平庸之恶”绝非开脱罪责或淡化屠杀，而是揭示日常顺从何以促成毁灭性大恶；为此阿伦特在遗著《精神生活》转向“二合一”内在思考对话及以康德《判断力批判》为蓝本的政治判断力。",
       "workIds": [
         "arendt:work:eichmann-jerusalem",
         "arendt:work:life-of-mind"
       ]
     }
   ],
+  "themeRelations": [
+    {
+      "from": "arendt:theme:totalitarianism",
+      "to": "arendt:theme:rights-revolution",
+      "label": "制度诊断",
+      "note": "极权集中营的前史正藏在民族国家崩溃后“人权落空”与难民无权困境之中；而革命建国则探问如何用宪政空间守住免于恐怖的公共权利。"
+    },
+    {
+      "from": "arendt:theme:totalitarianism",
+      "to": "arendt:theme:vita-activa",
+      "label": "哲学深掘",
+      "note": "写完极权体制如何摧毁公共领域后，阿伦特回溯西方两千年思想史，在《人的境况》澄清政治自由与复数行动赖以成立的人类基本活动界限。"
+    },
+    {
+      "from": "arendt:theme:vita-activa",
+      "to": "arendt:theme:banality-judgment",
+      "label": "沉思转向",
+      "note": "《人的境况》末尾已忧思“现代人不再思考自己正在做什么”；耶路撒冷审判上的艾希曼则迫使她直接进入《精神生活》，追问内在“思考”与“判断”能否在危急关头抵制随波逐流。"
+    },
+    {
+      "from": "arendt:theme:rights-revolution",
+      "to": "arendt:theme:vita-activa",
+      "label": "自由具象",
+      "note": "“公共幸福”与基层民众自由言行的政治空间，把第五章的诞生性行动原则化为美国城镇会议、巴黎公社与工人委员会的具体历史图景。"
+    }
+  ],
   "works": [
     {
       "id": "arendt:work:origins-totalitarianism",
       "title": "极权主义的起源",
-      "aliases": [],
+      "aliases": [
+        "The Origins of Totalitarianism"
+      ],
       "year": "1951",
-      "maturity": "guided",
-      "description": "从反犹主义、海外帝国主义与大众原子化三股历史潜流切入，剖析纳粹与斯大林极权体制摧毁人类复数性与常识世界的机制。",
-      "source": "https://apls-ua.org/wp-content/uploads/2017/03/Arendt_Hannah_The_Origins_of_Totalitarianism_1962.pdf",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "阿伦特成名巨著（1951 年首版，1958 年扩充版添入第 13 章）。全书并未用单一历史因果律硬套极权诞生，而是细致追踪反犹主义、海外种族帝国主义官僚统治与战间期民族国家危机三股潜流如何结晶为史无前例的纳粹与斯大林极权体制，并提出“拥有权利的权利”等当代政治哲学核心命题。",
+      "edition": "1951 首版；1958/1966/1968 增订版（三编十三章：I 反犹主义 Chs. 1–4；II 帝国主义 Chs. 5–9；III 极权主义 Chs. 10–13）",
+      "source": "https://plato.stanford.edu/entries/arendt/",
+      "catalog": "https://iep.utm.edu/hannah-arendt/",
+      "readingNote": {
+        "title": "全书导读：为何叫“起源”（Origins）而非“起因”（Causes）？——警惕历史必然论陷阱",
+        "summary": "阿伦特明确反对“从德意志民族性或马克思某句话就能像力学公式那样必然推出集中营”的历史决定论——极权不是任何旧暴政的逻辑产物，而是多种崩解要素骤然聚合的骇人结晶。",
+        "location": "The Origins of Totalitarianism, Prefaces & Parts I–III（1951/1968）",
+        "closeReading": "全书三编结构常被误读为把反犹主义与帝国主义等同于极权本身，实则构成严密的历史结晶谱系：1）第 1 编揭示欧洲反犹主义并非永恒宗教偏见，而是近代民族国家瓦解、金融犹太人失势后转成的意识形态粘合剂；2）第 2 编极具洞察地将海外殖民帝国的“种族统治 + 官僚秘密行政”称为极权集中营的“非洲预演（boomerang effect）”，而第 9 章则直指民族国家内“民族（nation）吞并国家法治（state）”制造了无国籍者悲剧；3）第 3 编据此刻画“无阶级原子化大众”如何被运动党派、秘密警察和全面恐怖彻底吞没。",
+        "sources": [
+          {
+            "label": "SEP · Hannah Arendt §2–3",
+            "url": "https://plato.stanford.edu/entries/arendt/"
+          },
+          {
+            "label": "SEP · Human Rights",
+            "url": "https://plato.stanford.edu/entries/rights-human/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "arendt:work:origins-totalitarianism:sec:right-to-have-rights",
+          "kind": "chapter",
+          "name": "第 2 编第 9 章·民族国家衰落、无国籍者与“拥有权利的权利”",
+          "title": "《极权主义的起源》第 2 编第 9 章·民族国家衰落、无国籍者与“拥有权利的权利”",
+          "location": "Part II, Ch. 9: The Decline of the Nation-State and the End of the Rights of Man",
+          "text": "第 9 章写就了 20 世纪最令人心碎也最深刻的人权哲学诊断：1789 年《人权宣言》曾豪迈宣布权利属于生而自由的抽象“人”；可一战后欧洲解体产生数百万无国籍难民与流离失所者时，这批真正剥去一切国籍、职业与身份、只剩“赤裸人之为人的本质”（abstract nakedness of being human）的人群，却恰恰在法律真空中沦为警察肆意驱逐乃至无声屠杀的“法外弃儿”！埃德蒙·柏克早年“我宁要继承来的英国人权利也不要抽象人权”竟一语成谶。阿伦特由此提出核心命题：先于言论自由、财产权或迁徙权，人类一切具体权利的真正前提是**“拥有权利的权利”**（the right to have rights）——即居于一个根据其言行评判自己、使个人意见具有分量且行动具有效力的人造政治共同体成员资格之中。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/arendt/",
+          "readingNote": {
+            "title": "精读要点：从阿伦特“人权的悖论”到当代难民危机与塞拉·本哈比等人的民主重构",
+            "summary": "一旦人失去了所属政治共同体而变成纯粹生物意义上的“裸命”（阿甘本发挥此意），道德哀怜与慈善施舍越发暴露出权利保障的根本缺席。",
+            "location": "Part II, Ch. 9 §2（“The Perplexities of the Rights of Man”）",
+            "closeReading": "精读第 9 章可厘清当代人权哲学的两大关键争论：1）**民族（Nation）对国家（State）的寄生与颠覆**：阿伦特精细分辨“作为平等法治宪政体的国家”与“以血缘语言同一性排斥少数族群的民族”；一旦公民权被血缘民族主义挟持，“去国籍化”便成了消灭异己的常规武器，这直接预告了纳粹《纽伦堡法案》先剥夺犹太人公民资格再送入集中营的步骤；2）**“拥有权利的权利”如何保证？**：阿伦特既对毫无民主扎根的抽象“世界政府”充满怀疑，又看到主权国家排他性的绝望——后继者如赛拉·本哈比（Seyla Benhabib）借康德“世界公民款待权”与话语伦理重构普遍政治成员权，而雅克·朗西埃（Jacques Rancière）则质疑阿伦特过于把人权绑定既有政体，反驳政治恰恰产生于“无权者对拥有权利的强行宣称”。",
+            "sources": [
+              {
+                "label": "SEP · Hannah Arendt §3",
+                "url": "https://plato.stanford.edu/entries/arendt/"
+              },
+              {
+                "label": "SEP · Human Rights",
+                "url": "https://plato.stanford.edu/entries/rights-human/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "arendt:work:origins-totalitarianism:sec:ideology-terror",
+          "kind": "chapter",
+          "name": "第 3 编第 12–13 章·“多余之人”、意识形态逻辑与全面恐怖",
+          "title": "《极权主义的起源》第 3 编第 12–13 章·“多余之人”、意识形态逻辑与全面恐怖",
+          "location": "Part III, Ch. 12: Totalitarianism in Power & Ch. 13: Ideology and Terror",
+          "text": "第 12–13 章严厉划清极权主义与历史上一切暴政、军政府或专制王权的本质边界：传统暴政（tyranny）虽然捣毁民众商议政治的公共自由，但好歹留下一套冷漠的私人生活空间让人躲进独处；而极权主义不仅废除实证法而声称直接执行所谓超人类的“自然法则”（纳粹种族淘汰律）或“历史法则”（斯大林阶级消灭律），更用双轮驱动碾碎整个人类存在：**意识形态的强制逻辑推理**（从某个单一核心前提冷酷推演出“凡属某阶级或种族就必须从地球抹去”，抹杀一切现实经验纠错）与**全面恐怖**（集中营作为制造“人完全多余”的实验室：先剥夺法律人格，再谋杀道德人格使受害者被迫共谋，最后擦除个体肉体尊严），使人连内心反思的**独处**（solitude，人与自己对话）也被击穿，沦为彻底丧失世界感与同伴感的**孤独**（loneliness）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/arendt/",
+          "readingNote": {
+            "title": "精读要点：严格区分“孤立”（Isolation）、“独处”（Solitude）与“孤独”（Loneliness）——极权恐怖的真正心理地基",
+            "summary": "为什么“思考者喜欢独处却并不孤独，而被裹挟进狂热千万人广场的群众却极度孤独”？",
+            "location": "Part III, Ch. 12 §3（集中营三步毁灭）& Ch. 13（Ideology and Terror）",
+            "closeReading": "第 13 章这篇后来才增补进全书的浓缩哲学总论，是连接本书与《人的境况》及《精神生活》的关键桥段：1）**三重精神体验区分**：**孤立**发生在政治领域（无法共同行动却仍保留制造器物的能力，这是古典暴政制造的后果）；**独处**则是哲人“与自我为伴”（two-in-one）的清醒对话状态，只要我还尊重他人见证的常识世界便永不至于崩溃；唯有当人在大城市大众化或流亡原子化中感到自己被彻底抛弃、根本不属于世界任何角落时，**孤独**才袭来——这恰恰正是极权主义用“绝对无误的意识形态逻辑铁环”捕获受众的秘密心理温床（只要你肯放弃独立经验去顺从这套逻辑链，就不会再害怕独自思考的孤独与未知！）；2）**根本恶与多余之人**：此处她沿用康德词称为“根本恶”（radical evil，使人类变得多余），直到见证艾希曼后才修整了关于恶之“深/浅”的形容。",
+            "sources": [
+              {
+                "label": "SEP · Hannah Arendt §2",
+                "url": "https://plato.stanford.edu/entries/arendt/"
+              },
+              {
+                "label": "IEP · Hannah Arendt",
+                "url": "https://iep.utm.edu/hannah-arendt/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "arendt:work:human-condition",
       "title": "人的境况",
-      "aliases": [],
+      "aliases": [
+        "The Human Condition",
+        "Vita Activa"
+      ],
       "year": "1958",
       "maturity": "deep",
-      "description": "阿伦特政治哲学核心著作，以“积极生活”（vita activa）的三重结构重审西方政治传统，强调“诞生性”与自由行动赋予人类历史以新开端。",
-      "source": "https://wggc.yale.edu/sites/default/files/files/1987%20Arendt.pdf",
+      "description": "阿伦特政治哲学最系统、最富建设性的理论巅峰之作（1958 年芝加哥大学出版社首版）。全书以人类三大基本积极活动（劳动、工作、行动）为现象学主轴，对照古希腊城邦与近现代世界异化史，驳斥传统哲学长期偏重“沉思生活”并抹平行动独特性的偏见，确立诞生性、复数性与自由公共空间的核心地位。",
+      "edition": "University of Chicago Press 1958 / 1998 二版（Chs. I–VI, §§1–45）",
+      "source": "https://press.uchicago.edu/ucp/books/book/chicago/H/bo29137972.html",
       "catalog": "https://plato.stanford.edu/entries/arendt/",
-      "readingNote": null,
+      "readingNote": {
+        "title": "全书导读：为什么书名叫“人的境况”（Human Condition），而非“人的本性”（Human Nature）？",
+        "summary": "阿伦特一开篇（§2）就明言“人类无法跳出自己影子去给自己定下神性意义上的固定‘本性’”；只要地球生存条件（生命、世界性、复数性、诞生/有死性）改变，人的境况亦会随之重构。",
+        "location": "The Human Condition, Prologue & Chs. I–VI（§§1–45）",
+        "closeReading": "全书构思源于 1957 年苏联发射人类首颗人造卫星时大众欢呼“人类终于能逃离地球牢笼”引发的震撼：阿伦特在第 1 章指出，自柏拉图和基督教以来，“积极生活”（vita activa）一直被压成“沉思生活”（vita contemplativa）之下嘈杂无区分的统一劳作（甚至马克思虽颠倒顺序抬高劳动，却依然未能分清劳动、工作与行动的本质差异！）。只有沿着全书第 2 章到第 5 章逐层剥离，才能看清第 6 章的终极忧思——近代笛卡尔怀疑、科学望远镜阿基米德点与消费社会如何把现代人锁回内心自我且退化为只顾生物代谢循环的“劳动动物”。",
+        "sources": [
+          {
+            "label": "SEP · Hannah Arendt §4",
+            "url": "https://plato.stanford.edu/entries/arendt/"
+          },
+          {
+            "label": "Chicago UP · The Human Condition",
+            "url": "https://press.uchicago.edu/ucp/books/book/chicago/H/bo29137972.html"
+          }
+        ]
+      },
       "sections": [
+        {
+          "id": "arendt:work:human-condition:sec:labor-work-action",
+          "kind": "chapter",
+          "name": "第 1、3–4 章·积极生活三重区分：劳动、工作与世界性",
+          "title": "《人的境况》第 1、3–4 章·积极生活三重区分：劳动、工作与世界性",
+          "location": "Ch. I (§§1–3), Ch. III: Labor (§§11–17), Ch. IV: Work (§§18–23)",
+          "text": "阿伦特重构现代政治人类学的核心刀法，在于严格分清向来混为一谈的三类积极活动（§§1, 11, 18）：其一，**劳动**（labor）对应肉身生物的**生命本身**，是人与自然周期性代谢的重复劳作——它生产立刻被吃掉耗尽的消费品，既无开端亦无终结，只受生物必然性驱使（**劳动动物** animal laborans）；其二，**工作**（work）对应人工世界的**世界性**（worldliness），是木匠、建筑师与艺术家对自然材料施以“暴力”塑形、按照蓝图和手段—目的尺度打造超越个体寿命之耐久使用物的制作过程（**制造者** homo faber）；其三，唯有**行动**（action）直接发生于人与人之间而无需物作中介，对应人类最核心的**复数性**。据此阿伦特锐利批评近代古典经济学（洛克、亚当·斯密）及马克思把所有创造价值一概混同于“劳动”，结果在现代消费社会（§17）里，连原本应耐久栖居的桌椅房屋乃至艺术品都被降格为一次性快速消费废品，使人类失去稳固共同世界。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/arendt/",
+          "readingNote": {
+            "title": "精读要点：从“制造者（Homo Faber）的实用暴政”到艺术品的永恒非实用性（§23）",
+            "summary": "阿伦特并不把“工作”捧为最高——事实上她警告，若把“工作”的手段—目的暴力尺度（为了做成一张桌子必须砍倒大树）直接搬进政治，就会合理化“为了建好理想国家而清洗一批人口”！",
+            "location": "Ch. III (§§11–17) & Ch. IV (§§18–23，尤其 §21 工具性与 §23 艺术品)",
+            "closeReading": "精读第 3–4 章必辨这两重微妙边界：1）**为何现代人拼命“效率增长”却更觉空虚？**因为劳动动物的本性是“辛苦劳作→快感消费→再度劳作”的生物循环；当社会用机器自动化大幅缩减体力痛苦却没有赋予人进入公共行动空间的能力时，空闲时间全部倾泻进无止境的消费欲望里（§17）；2）**马克思评价的两难**（§11, §14）：阿伦特深敬马克思洞察劳动异化，却批评他在《德意志意识形态》既推崇“人类解放后可摆脱劳动进入自由王国”，又把整个人类史归为劳动生产力的产物，隐含了自相矛盾——且工作本身制造的“稳固人造物桌台”（第 1 章名喻：一张桌子把围坐者既连在一起又隔开彼此空间！）正是政治公共世界不可或缺的物理承托。",
+            "sources": [
+              {
+                "label": "SEP · Hannah Arendt §4",
+                "url": "https://plato.stanford.edu/entries/arendt/"
+              },
+              {
+                "label": "IEP · Hannah Arendt",
+                "url": "https://iep.utm.edu/hannah-arendt/"
+              }
+            ]
+          }
+        },
         {
           "id": "arendt:work:human-condition:sec:public-private",
           "kind": "chapter",
-          "name": "公共领域、私人领域与“社会”的兴起",
-          "title": "《人的境况》公共领域、私人领域与“社会”的兴起",
-          "location": "第2章 §§4–9",
-          "text": "对比古希腊城邦中自由公民平等言行的公共广场与维系生计的家庭私域，诊断近代“社会领域”如何将经济管理扩张为国家政务，侵蚀政治行动的独特尊严。",
+          "name": "第 2 章·公共领域、私人领域与“社会”的兴起",
+          "title": "《人的境况》第 2 章·公共领域、私人领域与“社会”的兴起",
+          "location": "Ch. II: The Public and the Private Realm（§§4–10）",
+          "text": "回溯古希腊城邦经验，阿伦特指出当时存在一道严密清晰的边界：一切维持生命吃喝生育的必需劳作属于阴暗隐蔽的**私人家庭领域**（oikos，家主实行家长统治以确保必要生计），而唯有跨出家门、摆脱必然性束缚并立于平等同侪面前的广场——**公共领域**（polis），才是人类展现独特卓越、彼此以自由言说交锋竞争的“显现空间”（§§4–5）。然而近现代却出现了一只古人完全陌生的庞然杂交怪物——**社会领域的兴起**（the rise of the social，§6）：所谓“国民经济学”（字面本意竟是“大众家政学”！），把原本属于家庭内部的衣食住行、人口管理与财富积累一举扩张为国家政府头号公共事务。结果公共政治空间被统计规律、常规“行为”（behavior）与官僚福利管理彻底扁平化，原本保护个人秘密与私密生长的私人领域也同时萎缩为被大众消费同化的狭窄角落。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/arendt/",
+          "readingNote": {
+            "title": "精读要点：阿伦特真的赞美古希腊奴隶制家庭并反对扶助穷人的现代福利政策吗？——学界针对“社会兴起”的最猛烈交锋",
+            "summary": "将贫困、劳工权益与性别家务排斥在“纯粹政治”之外的公私二分法，引发了自由主义、马克思主义及女性主义者长达半世纪的激烈批评与修正。",
+            "location": "Ch. II §§4–10（重点 §6 The Rise of the Social）",
+            "closeReading": "精读第 2 章务必切中当代政治理论争论最锋利处：1）**阿伦特并非冷血的雅典怀旧主义者**：她明确斥责希腊城邦把自由建筑在妇女和奴隶的必然性奴役上乃暴虐前提（§5）；她真正在警觉的是——当整个现代社会认为“政治唯一目的就是保障生产增长、效率管理与生物舒适（GDP 行政国家）”时，公民便习惯交出自由判断权、退化为等待行政机器投喂或遵守统计学规范的温顺羊群；2）**女性主义与左翼的尖锐诘问**：塞拉·本哈比、南希·弗雷泽与汉娜·皮特金批评阿伦特把“家庭育儿、工资抗争、种族平权”一概视作“社会/必然性问题”而非真正政治行动，难免无意间美化了排斥女性与无产者的精英英雄广场；回应者（如 Bonnie Honig）则重释公私边界本身恰恰就是行动者反复争夺的政治场域。",
+            "sources": [
+              {
+                "label": "SEP · Hannah Arendt §4–5",
+                "url": "https://plato.stanford.edu/entries/arendt/"
+              },
+              {
+                "label": "SEP · Feminist Philosophy",
+                "url": "https://plato.stanford.edu/entries/feminist-philosophy/"
+              }
+            ]
+          }
         },
         {
           "id": "arendt:work:human-condition:sec:action-natality",
           "kind": "chapter",
-          "name": "行动、复数性与宽恕/许诺",
-          "title": "《人的境况》行动、复数性与宽恕/许诺",
-          "location": "第5章 §§24–34",
-          "text": "由于人是复数的存在，行动的后果永远不可逆转且难以预料；唯有借“宽恕”解脱过去的束缚、借“许诺”在不可测未来中建立可靠岛屿，公共政治才能持续。",
+          "name": "第 5 章·行动、诞生性、复数性与宽恕/许诺的救赎",
+          "title": "《人的境况》第 5 章·行动、诞生性、复数性与宽恕/许诺的救赎",
+          "location": "Ch. V: Action（§§24–34）",
+          "text": "第 5 章奏响全书最高亢的哲学乐章。正针对导师海德格尔《存在与时间》将此在本真性寄托于孤独“向死而在”，阿伦特亮出人类政治存在的核心范畴——**诞生性**（natality，§§1, 24）：借奥古斯丁名言“为了有开端，人被创造”（《上帝之城》12.20），每一个新生儿的降临都仿佛向因果锁链掷入一桩绝对不可预测的“奇迹”，人正是通过公共**行动与言说**向同侪揭露“我是**谁**”（who，独一无二之人格，而非履历表里可分类的“是什么”what，§24）。然而，由于人类总是复数地居住在现成的**人际关系之网**（web of relationships，§25）中，任何一件言行一经发出便会产生无穷连锁反应：由此生出行动两项无解的脆弱性——**不可逆性**（做错了无法像砸掉拙劣桌子那样重来）与**不可预知性**（无人掌控后果）。第 33–34 节揭示唯有两项内生于复数行动本身的政治能力可以救赎行动：**宽恕**（forgiveness，把行动者从过往错误的永恒诅咒中释放出来，重获重新开始的可能）与**许诺**（promising，在充满不确定性的未来海洋中依靠契约建起可信赖的稳定岛屿）。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/arendt/",
+          "readingNote": {
+            "title": "精读要点：从“主权（Sovereignty）即是政治幻想”到“宽恕与立约”——阿伦特对西方自由主义与意志哲学的颠覆",
+            "summary": "为什么阿伦特宣称“在政治领域里，自由与‘绝对主权（自我完全掌控一切后果）’水火不容”？因为一旦只剩下唯我独尊的独裁意志，复数性就死了。",
+            "location": "Ch. V §§24–34（尤见 §32 主权批判，§33 宽恕，§34 许诺）",
+            "closeReading": "第 5 章蕴含阿伦特思想最惊艳的三项洞见：1）**对“主权”神话的爆破**（§32）：自卢梭“公意”到现代主权国家理论，哲学家老想把政治自由设想成“像独自驾驶小船那样绝对控制我的一切行为结果”——可正因世上住着无数平等自由的别人（plurality），在政治中你永远不可能同时拥有“绝对掌控权”与“真正的行动自由”！企图靠暴力取消不可预测性，换来的只是消灭行动本身的专制；2）**“权力（Power）”vs“暴力（Violence）”**（§28）：权力从不是枪杆子里独自握住的物品，而只在民众共同聚集言行、彼此支持时瞬间生成（并在人群散去时消散），暴力反而是权力衰微崩溃时被迫动用的纯工具替代品；3）**世俗化后的基督教伦理遗产**（§§33–34）：阿伦特创造性地把耶稣发现的“宽恕”与罗马契约传统的“许诺”（pacta sunt servanda）提炼为拯救人类事务脆弱性的非神学政治机制。",
+            "sources": [
+              {
+                "label": "SEP · Hannah Arendt §4",
+                "url": "https://plato.stanford.edu/entries/arendt/"
+              },
+              {
+                "label": "Chicago UP · The Human Condition",
+                "url": "https://press.uchicago.edu/ucp/books/book/chicago/H/bo29137972.html"
+              }
+            ]
+          }
         }
       ]
     },
@@ -96,35 +324,199 @@
       "id": "arendt:work:eichmann-jerusalem",
       "title": "艾希曼在耶路撒冷：一份关于平庸之恶的报告",
       "aliases": [
-        "艾希曼在耶路撒冷"
+        "艾希曼在耶路撒冷",
+        "Eichmann in Jerusalem"
       ],
       "year": "1963",
-      "maturity": "guided",
-      "description": "记录审判纳粹高官艾希曼的法庭观察，提出震撼世人的“平庸之恶”（banality of evil）命题，引发持久伦理与历史争论。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "1961 年阿伦特亲赴耶路撒冷旁听纳粹党卫军中校阿道夫·艾希曼（负责将数百万犹太人火车遣送至灭绝营）世纪审判后为《纽约客》撰写的庭审报道集结本（1963 首版，1965 修订版附《后记》）。全书在法律正义管辖权、极权体制下犹太委员会（Judenräte）悲剧配合以及“平庸之恶”命题上引爆了二十世纪知识界最激烈的道德论战。",
+      "edition": "1963 年 Viking 首版；1965 年修订增补《后记》（Postscript）版（全十五章 + 尾声 + 后记）",
+      "source": "https://plato.stanford.edu/entries/arendt/",
+      "catalog": "https://plato.stanford.edu/entries/evil/",
+      "readingNote": {
+        "title": "全书导读：“平庸之恶”（Banality of Evil）可能是现代政治思想史上被引用最多、也最常被望文生义误用的短语",
+        "summary": "它绝不意味着“大屠杀很平庸”或“每个人心里都有一个小艾希曼因而大家都不该判死刑”——阿伦特亲笔力挺对艾希曼处以极刑！",
+        "location": "Eichmann in Jerusalem: A Report on the Banality of Evil（1963/1965）",
+        "closeReading": "理解这部充满硝烟的报告文学与道德哲学奇书，须紧扣两点背景：1）阿伦特本来满怀遇见“莎士比亚伊阿古或撒旦式狰狞恶魔”的预期走进法庭，却震惊地坐在玻璃笼前看到一个唯唯诺诺、满嘴官僚套话（“我只是小齿轮，从没亲手杀过一个犹太人，甚至没怎么怀恨犹太人”）、只关心升迁待遇的琐碎庸人——由此提出全书唯一出现于尾声却震动世界的副题“平庸之恶”；2）在 1965 年《后记》以及与好友格尔肖姆·肖勒姆的著名公开绝交信里，她严正澄清：**唯独善才具有深度与根基（radical），恶从来没有深度，恰恰正因为它像真菌一样浅薄、只蔓延在表皮，却正因毫无思考底线而能摧毁整个世界！**（修正了《极权主义的起源》里曾沿用的“根本恶”措辞）。",
+        "sources": [
+          {
+            "label": "SEP · Hannah Arendt §6",
+            "url": "https://plato.stanford.edu/entries/arendt/"
+          },
+          {
+            "label": "SEP · The Concept of Evil",
+            "url": "https://plato.stanford.edu/entries/evil/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "arendt:work:eichmann-jerusalem:sec:banality-of-evil",
+          "kind": "chapter",
+          "name": "全书主旨与《后记》·“平庸之恶”的非庸俗准确含义",
+          "title": "《艾希曼在耶路撒冷》全书主旨与《后记》·“平庸之恶”的非庸俗准确含义",
+          "location": "全书 Chs. I–XV、Epilogue & Postscript（1963/1965）",
+          "text": "在《后记》（Postscript）中，阿伦特针对“你在给屠夫开脱吗？”的铺天盖地指责作出了最犀利的哲学澄清：提出**平庸之恶**（banality of evil），绝不是某种心理学大理论，而是对庭审现场铁一般事实的冷峻报道——艾希曼除了极其热衷自身科层升迁之外，**几乎根本没有动机**！他并不像精神病学检测预设的那样是个嗜血反犹虐待狂（六位精神科医师鉴定他心理“完全正常”），他真正毛骨悚然的缺陷不是愚蠢，而是彻底的**无思考**（thoughtlessness / Gedankenlosigkeit）：用现成“套话与官样行话”（stock phrases, clichés）把现实血肉痛苦隔绝在门外，**完全不能站在另一个人的立场上思考哪怕一秒钟**。令人胆寒之处正在于：当一种极权政治制度把大屠杀包装成按时刻表准时发车的例行行政工序时，不需要成千上万个狂热恶魔，只要足够多顺从规则、停止思考且自我麻醉为“纯粹小齿轮”的“正常好职员”，就能极其高效地毁灭数百万人。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/arendt/",
+          "readingNote": {
+            "title": "精读要点：从历史史料修正到“平庸之恶”的哲学持久效力",
+            "summary": "当代史学家（如 Bettina Stangneth 2011 年揭示的艾希曼阿根廷录音）证实艾希曼在庭上确实演戏隐瞒了自己早年更狂热的反犹信念——但这并没推翻阿伦特关于“行政官僚无思考机制”的诊断。",
+            "location": "Chs. II–III, Epilogue & Postscript (1965)",
+            "closeReading": "精读这一核心争议须分清“历史人物艾希曼”与“哲学命题平庸之恶”两个层面：1）**史学考据的补充**：斯唐内特等学者发掘出的战后萨森采访录表明，艾希曼在阿根廷酒桌上曾夸耀自己是“忠实坚定的反犹战士”，远非耶路撒冷玻璃笼里装出的纯粹无辜会计；也就是说，阿伦特当时部分低估了艾希曼在庭审上的伪装演技；2）**哲学诊断的惊人精准**：但阿伦特真正揭示的结构真理并未失效——当极权国家用整套法律语言（“最终解决”“迁移安置”代替“毒气屠杀”）给良心打上麻药后，哪怕原本并非狂热分子的大量普通医生、铁路调度员和法学官僚依然顺畅运转起了死亡机器；而且阿伦特绝不主张“社会体制腐败所以小齿轮无罪”——在法院，“听命行事的齿轮”必须被当成完整的人来审判！",
+            "sources": [
+              {
+                "label": "SEP · Hannah Arendt §6",
+                "url": "https://plato.stanford.edu/entries/arendt/"
+              },
+              {
+                "label": "SEP · The Concept of Evil",
+                "url": "https://plato.stanford.edu/entries/evil/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "arendt:work:eichmann-jerusalem:sec:perversion-kant-law",
+          "kind": "chapter",
+          "name": "第 8 章与《尾声》·“歪曲康德定言令式”与罪责的个人承担",
+          "title": "《艾希曼在耶路撒冷》第 8 章与《尾声》·“歪曲康德定言令式”与罪责的个人承担",
+          "location": "Ch. VIII: Duties of a Law-Abiding Citizen & Epilogue",
+          "text": "第 8 章《守法公民的义务》记载了庭审最荒诞也最震撼哲学家的一幕：艾希曼竟当庭自豪宣称自己一生严格遵照**康德定言令式**的准则行事！直到负责制定“最终解决”后勤的万湖会议之后，他才稍微怀疑“普通人也许无法全靠自己的意志立下普遍法律”，于是把康德伦理学粗暴篡改为汉斯·弗兰克那句著名的纳粹公式：**“如此行动，以至于倘若元首知悉你的行动，他必会赞同之。”**（Ch. VIII）阿伦特尖锐剖开这幕思想悲剧：真正康德定言令式要求**每个理性存在者自身就是道德立法者**，必须凭自己实践理性检验命令是否正当；艾希曼把“自我立法”偷换成“盲从元首意志作为绝对法律源头”，竟连一丝“守法与服从盲目权威之间的本质差别”都不复分辨！因此全书《尾声》重申对艾希曼判处绞刑的正当性（但拒绝以以色列民族复仇名义而要求以“危害人类复数性之反人类罪”名义定罪）：既然你在地球上参与并支持了决定“哪类人不能与我们共同栖居地球”的罪行，任何人都绝不能跟你共享这片大地。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/arendt/",
+          "readingNote": {
+            "title": "精读要点：从“守法主义盲区”到“反人类罪”（Crime against Humanity）的国际法重释",
+            "summary": "为什么阿伦特批评以色列检察官把审判重心全放在“反犹太民族罪行”上，而力主必须定义为“在犹太人肉身上犯下的反人类多样性罪行”？",
+            "location": "Ch. VIII & Epilogue（审判管辖权、反人类罪与“齿轮论”驳斥）",
+            "closeReading": "留意第 8 章与尾声的双重深度：1）**对实证法盲从的道德批判**：在现代高度科层化社会里，许多人以“我是个一贯奉公守法的模范职员”自傲——但当一个政权的“法律”本身就是剥夺人权与实施屠杀的犯罪法令时，“遵守既有法律”非但不是美德，反而成了犯罪最有效率的帮凶；阿伦特恰恰是在寻找危机时刻“当法律与良知全部颠倒时，究竟是什么能力能让极少数普通人说出‘我宁愿死也不干这个’？”——这直接把她推向遗著《精神生活》；2）**“危害人类罪”的哲学根基**：大屠杀不是一场规模更大的普通战争屠杀，而是企图抹除地球上“人类复数性”（即决定谁有权在地球上生存）的根本颠覆，这奠定了战后国际人道法哲学的深层根基。",
+            "sources": [
+              {
+                "label": "SEP · Hannah Arendt §6",
+                "url": "https://plato.stanford.edu/entries/arendt/"
+              },
+              {
+                "label": "IEP · Hannah Arendt",
+                "url": "https://iep.utm.edu/hannah-arendt/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "arendt:work:on-revolution",
       "title": "论革命",
-      "aliases": [],
+      "aliases": [
+        "On Revolution"
+      ],
       "year": "1963",
       "maturity": "guided",
-      "description": "对照法国大革命与美国革命，探讨现代革命如何在解放贫困与建立持久自由宪政公共空间之间遭遇张力。",
-      "readingNote": null,
+      "description": "与《艾希曼在耶路撒冷》同年问世的政治理论杰作（1963 年），正面对照 18 世纪法国大革命与美国独立革命截然不同的命运轨迹，系统辨析从贫困需求驱动的“解放”（liberation）与建立持久公共参与自由空间的“自由宪政创建”（constitutio libertatis），并哀叹现代代议制政党机器如何掩埋了革命民众自发涌现的基层“议会制珍宝”。",
+      "edition": "1963 年 Viking 首版（导言 + Chs. 1–6）",
+      "source": "https://plato.stanford.edu/entries/arendt/",
+      "catalog": "https://iep.utm.edu/hannah-arendt/",
+      "readingNote": {
+        "title": "全书导读：为什么法国大革命滑向断头台恐怖，而美国立宪虽守住自由却仍弄丢了“革命的宝藏”？",
+        "summary": "第 2 章《社会问题》和第 6 章《革命传统及其失落的宝藏》构成全书最核心也最富争议的双重论点。",
+        "location": "On Revolution, Chs. 1–6（尤其 Ch. 2 The Social Question; Ch. 4 Constitutio Libertatis; Ch. 6）",
+        "closeReading": "全书将《人的境况》的行动哲学直接投入现代宪政革命史：1）**“社会问题”的悲剧吞噬**（Ch. 2）：法国大革命爆发时面临无数饥饿赤贫群众（les malheureux）的生物生存呼号，罗伯斯庇尔等雅各宾派出于对苦难的怜悯（pity）试图直接用国家权力消灭贫困——结果把“解决必然性贫困（社会/经济问题）”抬成最高革命目标，压垮了制宪建政（政治自由），以“革命必然性”合法化了断头台恐怖（这一判断被马克思主义者霍布斯鲍姆等狠批为忽视美国得以置身事外正因为拥有奴隶制劳动和广阔美洲拓殖土地）；2）**失落的“议会制珍宝”**（Ch. 6）：从 1776 年美国乡镇会议、1871 年巴黎公社、1905/1917 年初期俄国苏维埃到 1956 年匈牙利工人委员会，革命中人民每次都自发创造出让普通公民直接商议决策的“小共和国/基层议会”，却每次都被职业政党与官僚机器篡夺——阿伦特心目中的现代民主绝非每四年投一次选票的寡头代议制。",
+        "sources": [
+          {
+            "label": "SEP · Hannah Arendt §5",
+            "url": "https://plato.stanford.edu/entries/arendt/"
+          },
+          {
+            "label": "IEP · Hannah Arendt",
+            "url": "https://iep.utm.edu/hannah-arendt/"
+          }
+        ]
+      },
       "sections": []
     },
     {
       "id": "arendt:work:life-of-mind",
       "title": "精神生活",
-      "aliases": [],
+      "aliases": [
+        "The Life of the Mind"
+      ],
       "year": "1978",
-      "maturity": "guided",
-      "description": "考察与积极生活相对的“沉思生活”——思考、意志与判断，追溯思考何以能在危机时刻阻止人随波逐流地作恶。",
-      "attribution": "未完遗著，由玛丽·麦卡锡整理出版",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "阿伦特晚年全力倾注的未竟哲学总收官（1978 年身后出版第 1 卷《思考》与第 2 卷《意志》；第 3 卷《判断》尚未动笔而骤逝，后世学界常合参《康德政治哲学讲义》重构）。回转审视与《人的境况》“积极生活”对称的“沉思生活”，追问当外部世界一切道德习俗倒塌时，内心无声的自我思考与跨越党派的反思判断力如何阻止人作恶。",
+      "attribution": "未完遗著：第 1–2 卷由玛丽·麦卡锡整理于 1978 年出版；第 3 卷《判断》未成稿，参考 1970 年新学院讲演稿《康德政治哲学讲义》（罗纳德·贝纳编订，1982）",
+      "edition": "Harcourt Brace Jovanovich 1978 年两卷本（Vol. I: Thinking, Vol. II: Willing）；Lectures on Kant's Political Philosophy (Chicago 1982)",
+      "source": "https://plato.stanford.edu/entries/arendt/",
+      "catalog": "https://plato.stanford.edu/entries/kant-aesthetics/",
+      "readingNote": {
+        "title": "全书导读：艾希曼审判把政治理论家阿伦特重新拽回纯粹哲学——思考能产生善吗？不能，但它能阻挡人顺手作恶",
+        "summary": "从《人的境况》赞颂轰轰烈烈的公共行动，到晚年沉思“不动声色、甚至不生产任何实用结果的思考本身”，正是为了回答艾希曼留下的道德悬案。",
+        "location": "The Life of the Mind, Vols. I–II (1978) & Lectures on Kant's Political Philosophy (1982)",
+        "closeReading": "阿伦特在《思考》卷开篇明言促使她重新转向纯粹心灵能力的两个触发点：一是终于想通自己早年在《人的境况》写“积极生活”时一直悬置的另一半（沉思生活：思考、意志、判断三大彼此不可还原的自律心智官能）；二则是耶路撒冷审判上艾希曼令人战栗的“无思考”。但全书在结构上留下了永恒断章：第 1 卷《思考》借苏格拉底确立了思考“溶解现成教条”的破坏性防恶作用，第 2 卷《意志》剖析奥古斯丁与邓斯·司各脱发现“自由意志（面向未来选择的能力）”的喜悦与自由深渊，然而唯一能把孤立的思考者重新带回具体复数人世间的桥梁——第 3 卷《判断》——随她 1975 年突然辞世而悬在半空。",
+        "sources": [
+          {
+            "label": "SEP · Hannah Arendt §7",
+            "url": "https://plato.stanford.edu/entries/arendt/"
+          },
+          {
+            "label": "SEP · Kant's Aesthetics and Teleology",
+            "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "arendt:work:life-of-mind:sec:thinking-two-in-one",
+          "kind": "chapter",
+          "name": "第 1 卷《思考》·苏格拉底式“二合一”内在对话与反作恶防线",
+          "title": "《精神生活》第 1 卷《思考》·苏格拉底式“二合一”内在对话与反作恶防线",
+          "location": "Vol. I: Thinking, Chs. I–IV（尤其 §§16–19 苏格拉底与“二合一”）",
+          "text": "第 1 卷重返康德《纯粹理性批判》对**知性**（Verstand，追求可证实的认识“真理”）与**理性**（Vernunft，追问人生与存在“意义”）的划界，澄清**思考**既非掌握确定知识的科学工具，也不是柏拉图式的“高深智慧特权”——正因如此，最饱学之士往往最擅长自我欺骗，而最普通的公民也能保持清醒。阿伦特借《高尔吉亚篇》的**苏格拉底**揭示思考的本质结构：**“二合一”（two-in-one）的无声自我对话**——当我真正独自思考时，我内心早已裂解为发问的“我”与回答的“我自己”；因而“**我宁愿遭受不义，也绝不愿作不义之事**”并非高调道德说教，而是冷峻的生存利害：就算全天下没人知道，我总得回家与那个“同居在自己灵魂里的谋杀犯或骗子”日夜共处！尽管思考如珀涅罗珀织布般夜里拆毁白天一切陈规而不生产正统道德法典，但恰恰在“人人狂热换上新暴政规矩”的危机时刻，拒绝停止内在质询的少数人会坚决说“不”。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/arendt/",
+          "readingNote": {
+            "title": "精读要点：思考（Thinking）的政治潜能恰恰在于“无用”且“拆毁冻结的概念”",
+            "summary": "为什么在平时风平浪静的时候，“二合一”的批判性思考似乎显得软弱又书生气，而在极权洗牌的一瞬间却成为唯一未被制度攻破的内在锚点？",
+            "location": "Vol. I: Thinking, §§16–19（苏格拉底三喻：牛虻、助产士、电鳐）",
+            "closeReading": "留意第 1 卷极为精密的三重辩证：1）**对“无思想之思考者”的批判**：把知识与思考混为一谈的学者极易沦为最忠诚的体制护法——只要提供足够精致复杂的理论，学者照样能够论证极权合理性（海德格尔本人 1933 年的教训就在眼前！）；真正的思考不断解冻僵固口号，让人无法安稳沉睡在习惯流言里；2）**“良心”（conscience）不是上帝发出的神秘律令，而是思考的副产品**：良心就是“即使全城的人都在做，我却无法忍受和干完这事的那个自己共眠一室”；3）**思考的局限于向判断力的过渡**：思考永远处理“看不见的抽象概念与不在场之物”，带有抽离世界（withdrawal from the world）的危险；要把抽象思考化作在具体政治历史十字路口看清眼前这桩事件是善是恶的能力，就必须依赖“判断”。",
+            "sources": [
+              {
+                "label": "SEP · Hannah Arendt §7",
+                "url": "https://plato.stanford.edu/entries/arendt/"
+              },
+              {
+                "label": "SEP · The Concept of Evil",
+                "url": "https://plato.stanford.edu/entries/evil/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "arendt:work:life-of-mind:sec:judging-kant",
+          "kind": "chapter",
+          "name": "未竟第 3 卷《判断》与《康德讲义》·共通感与政治判断力",
+          "title": "《精神生活》未竟第 3 卷《判断》与《康德讲义》·共通感与政治判断力",
+          "location": "Postscriptum to Thinking / Lectures on Kant's Political Philosophy (1970/1982)",
+          "text": "在阿伦特计划写就的《判断》与她 1970 年《康德政治哲学讲义》中，她完成了一项 20 世纪最令人拍案叫绝的哲学挪用：她竟然略过康德《实践理性批判》充满强迫指令意味的“道德律”，径直把《判断力批判》第 1 部“审美判断”奉为康德**真正的未写出的政治哲学**！原因直击核心：在剧变与政治危机中，我们面对的总是绝无前例的**特殊事件**（particular），不可能靠把某个现成抽象普遍规则机械套上去做“规定判断”；唯有像评论一件前所未见的艺术品那样运用**反思判断力**（reflective judgment），从特殊事态出发寻找尚无现成法典的尺度，借康德 §40 所谓**“宽广的心胸”（enlarged mentality / 代表性思维）**在想象中去“拜访”尽可能多其他复数立场视角，向包含一切他者的**共通感**（sensus communis）发出邀请而非强迫证明：“这很美 / 这是绝对不义的罪行”。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/arendt/",
+          "readingNote": {
+            "title": "精读要点：为何从“行动者（Actor）”转向“旁观者（Spectator）”？——阿伦特晚年关于判断力的未解张力",
+            "summary": "在《康德讲义》中，站在山顶冷眼观望法国大革命并生出历史热情的“世界旁观者”，似乎从先前《人的境况》手挽手下场奋斗的“复数行动者”手里抢走了主角位置。",
+            "location": "Lectures on Kant's Political Philosophy, Sessions 7–13（对照康德 KU §40 Ak. 5:293–296）",
+            "closeReading": "围绕阿伦特未竟的《判断》理论，当代阿伦特学界分成两派极具洞见的解读：1）**罗纳德·贝纳（Ronald Beiner）指出的“早期行动判断 vs 晚期旁观判断张力”**：早年《文化中的危机》（1961）借西塞罗把判断看作投身公共场域的**政治行动者**所需明智抉择；而晚年《康德讲义》却更突出像史学家或批评家那样的非党派**旁观者**站在事件之外才能看清整体意义、防止行动狂热堕入党派狭隘；2）**哈贝马斯与本哈比的推进与诘问**：阿伦特把审美趣味类比政治判断固然极其精妙地保护了“人类复数意见”不受哲学绝对真理暴政镇压，但她拒绝给“共通感”补充交往理性可论证性（validity claims），使得许多学者追问：如果面对顽固坚持“集中营很美”的纳粹趣味者，纯审美呼唤到底拿什么反驳他？这正是她去世前夕留给当代政治哲学的最后悬念。",
+            "sources": [
+              {
+                "label": "SEP · Hannah Arendt §7",
+                "url": "https://plato.stanford.edu/entries/arendt/"
+              },
+              {
+                "label": "SEP · Kant's Aesthetics and Teleology",
+                "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+              }
+            ]
+          }
+        }
+      ]
     }
-  ],
-  "themeRelations": []
+  ]
 }

@@ -1812,13 +1812,13 @@
     "fromPerson": "hegel",
     "toPerson": "kierkegaard",
     "fromNode": "hegel:work:logic:sec:doctrine-of-being",
-    "toNode": "kierkegaard:work:fear-and-trembling",
+    "toNode": "kierkegaard:work:postscript:sec:truth-is-subjectivity",
     "type": "回应",
-    "note": "克尔凯郭尔尖锐讽刺黑格尔打造了宏伟思辨体系宫殿却只能住在旁边的狗舍里，直击《大逻辑》开篇妄图把时间存在运动塞入抽象概念序列的谬误；他以亚伯拉罕的信仰之跃与个体焦虑抉择捍卫不可被系统消解的生存真理。",
+    "note": "克尔凯郭尔尖锐讽刺黑格尔打造了宏伟思辨体系宫殿却只能住在旁边的狗舍里，直击《大逻辑》开篇“纯有—纯无—变易”妄图把时间存在运动塞入抽象概念序列的谬误，并在《最后的非科学附言》以“逻辑体系可能，存在体系不可能”及“主观性即真理”捍卫具体个人的生存抉择。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/kierkegaard/",
     "reference": {
-      "label": "克尔凯郭尔《恐惧与颤栗》《最后的非科学附言》批判黑格尔《逻辑学》开端（GW 21:68–70）",
+      "label": "克尔凯郭尔《最后的非科学附言》（SKS 7:105–120, 182–228）批判黑格尔《逻辑学》开端（GW 21:68–70）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1828,13 +1828,13 @@
     "fromPerson": "schelling",
     "toPerson": "kierkegaard",
     "fromNode": "schelling:work:human-freedom",
-    "toNode": "kierkegaard:work:sickness-unto-death",
+    "toNode": "kierkegaard:work:concept-of-anxiety",
     "type": "师承",
-    "note": "1841 年克尔凯郭尔专程赴柏林聆听晚年谢林批判黑格尔“否定哲学”的著名讲座，起初欣喜于谢林提出“现实存在”维度，随后不满其转向神话哲学而独自开辟存在主义之路。",
+    "note": "1841 年克尔凯郭尔专程赴柏林聆听晚年谢林批判黑格尔“否定哲学”的著名讲座，起初欣喜于谢林重提“现实性”（Wirklichkeit）与自由深渊维度，随后不满其流于神智学系统而独自开辟存在主义之路，深刻滋养《焦虑的概念》与《附言》。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/kierkegaard/",
     "reference": {
-      "label": "克尔凯郭尔柏林时期日记与谢林讲座笔记（1841–1842）",
+      "label": "克尔凯郭尔柏林谢林讲座笔记（1841–1842）与《焦虑的概念》（SKS 4）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2211,14 +2211,14 @@
     "id": "kierkegaard-heidegger",
     "fromPerson": "kierkegaard",
     "toPerson": "heidegger",
-    "fromNode": "kierkegaard:work:sickness-unto-death",
+    "fromNode": "kierkegaard:work:concept-of-anxiety",
     "toNode": "heidegger:work:being-and-time:sec:das-man-anxiety",
     "type": "承接",
-    "note": "海德格尔在《存在与时间》中把克尔凯郭尔的“畏”（焦虑）、“瞬间”与个体决断去神学化，改造为揭示此在向死而在与本真时间性的基础存在论结构。",
+    "note": "海德格尔在《存在与时间》§40 脚注明确盛赞克尔凯郭尔《焦虑的概念》对“畏”之现象学的穿透性剖析（并及《附言》“瞬间”与存在抉择），同时批评其存在论仍受黑格尔掣肘，从而将其去神学化改造为此在向死而在的基础存在论结构。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/heidegger/",
     "reference": {
-      "label": "海德格尔《存在与时间》§40 脚注（SZ 190）、§45、§68",
+      "label": "海德格尔《存在与时间》§40 脚注（SZ 190）、§45 脚注（SZ 235）、§68 脚注（SZ 338）引克尔凯郭尔《焦虑的概念》《附言》",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2532,13 +2532,13 @@
     "fromPerson": "husserl",
     "toPerson": "sartre",
     "fromNode": "husserl:work:ideas-i:sec:transcendental-reduction",
-    "toNode": "sartre:work:being-and-nothingness",
+    "toNode": "sartre:work:being-and-nothingness:sec:in-itself-for-itself",
     "type": "承接",
-    "note": "萨特 1933–1934 年赴柏林研习胡塞尔现象学，欣喜地从中看到走出主观唯心论“消化哲学”的出路——意向性把意识直接抛向世界，但萨特在《自我的超越性》拒斥先验自我，把意识彻底清空为虚无化的自由。",
+    "note": "萨特 1933–1934 年赴柏林研习胡塞尔现象学，欣喜地从中看到走出主观唯心论“消化哲学”的出路——意向性把意识直接抛向世界；但他在《自我的超越性》与《存在与虚无》导论拒斥先验自我，把意识彻底清空为虚无化的自为存在。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/sartre/",
     "reference": {
-      "label": "萨特《自我的超越性》（1936）与《存在与虚无》导论对照胡塞尔《观念I》§§49–57",
+      "label": "萨特《自我的超越性》（1936）与《存在与虚无》导论（1943）对照胡塞尔《观念I》§§49–57",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2547,14 +2547,14 @@
     "id": "heidegger-sartre",
     "fromPerson": "heidegger",
     "toPerson": "sartre",
-    "fromNode": "heidegger:work:being-and-time",
-    "toNode": "sartre:work:being-and-nothingness",
+    "fromNode": "heidegger:work:being-and-time:sec:das-man-anxiety",
+    "toNode": "sartre:work:being-and-nothingness:sec:in-itself-for-itself",
     "type": "承接",
-    "note": "萨特从海德格尔《存在与时间》大量吸收被抛性、操心、畏与虚无概念，在《存在与虚无》中将其铸造成激进的自由主体哲学；海德格尔随后在《关于人道主义的书信》中明确批判萨特仍未跳出主体形而上学。",
+    "note": "萨特从海德格尔《存在与时间》吸收被抛性、操心、畏与虚无概念，在《存在与虚无》第 1 部第 1 章将其铸造成以反思前我思为核心的自由主体哲学，区别于海德格尔超个人主体的存在澄明视域。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/sartre/",
     "reference": {
-      "label": "萨特《存在与虚无》第 1 部第 1 章对照海德格尔《关于人道主义的书信》（GA 9:328–331）",
+      "label": "萨特《存在与虚无》导论及第 1 部第 1 章（1943）对照海德格尔《存在与时间》§§40–41",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2564,7 +2564,7 @@
     "fromPerson": "heidegger",
     "toPerson": "arendt",
     "fromNode": "heidegger:work:being-and-time:sec:being-towards-death",
-    "toNode": "arendt:work:human-condition",
+    "toNode": "arendt:work:human-condition:sec:action-natality",
     "type": "师承",
     "note": "阿伦特早年在马堡随海德格尔求学，但她的政治哲学在根本立场上扭转了导师的“向死而在”——以人被生入复数世界的“诞生性”（natality）和自由公共行动取代孤独的死亡沉思。",
     "main": true,
@@ -2612,7 +2612,7 @@
     "fromPerson": "kant",
     "toPerson": "arendt",
     "fromNode": "kant:work:judgment:sec:beautiful-taste",
-    "toNode": "arendt:work:life-of-mind",
+    "toNode": "arendt:work:life-of-mind:sec:judging-kant",
     "type": "承接",
     "note": "阿伦特晚年在新学院讲授《康德政治哲学讲义》，创造性地从《判断力批判》审美共通感与“设身处地为他人思考的宽广心胸”（§40）中提炼出其未竟的政治判断力理论。",
     "main": false,
@@ -2627,14 +2627,14 @@
     "id": "sartre-beauvoir",
     "fromPerson": "sartre",
     "toPerson": "beauvoir",
-    "fromNode": "sartre:work:being-and-nothingness",
-    "toNode": "beauvoir:work:ethics-of-ambiguity",
+    "fromNode": "sartre:work:being-and-nothingness:sec:situated-freedom",
+    "toNode": "beauvoir:work:ethics-of-ambiguity:sec:ambiguity-freedom",
     "type": "交往",
-    "note": "波伏娃与萨特是二十世纪最著名的思想伴侣，二人共享存在主义处境哲学框架，但波伏娃率先发展出处境中的伦理学，并深刻指出了结构性社会压迫对主体自由空间的实质限制。",
+    "note": "波伏娃与萨特共享存在主义处境自由框架，但在萨特《存在与虚无》留下“伦理前景”悬案后，波伏娃率先在《模棱两可的伦理学》系统论证“意欲自己自由即必须意欲他人自由”，并深刻指出结构性压迫对主体自由空间的实质限制。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/beauvoir/",
     "reference": {
-      "label": "波伏娃《模棱两可的伦理学》第 2 部与《第二性》",
+      "label": "波伏娃《模棱两可的伦理学》第 1–2 编（1947）对照萨特《存在与虚无》第 4 部（1943）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2692,13 +2692,13 @@
     "fromPerson": "husserl",
     "toPerson": "merleau-ponty",
     "fromNode": "husserl:work:crisis:sec:lifeworld-ontology",
-    "toNode": "merleau-ponty:work:phenomenology-perception:sec:lived-body",
+    "toNode": "merleau-ponty:work:phenomenology-perception:sec:critique-prejudices",
     "type": "承接",
-    "note": "梅洛-庞蒂 1939 年率先赴鲁汶档案馆研读胡塞尔未刊遗稿，极大地吸收了晚期胡塞尔《危机》的“生活世界”与《观念II》动觉身体现象学，在《知觉现象学》中把现象学还原重释为惊奇地回到前反思的具身世界。",
+    "note": "梅洛-庞蒂 1939 年率先赴鲁汶档案馆研读胡塞尔未刊遗稿，极大地吸收了晚期胡塞尔《危机》的“生活世界”与《观念II》动觉身体现象学，在《知觉现象学》序言把现象学还原重释为“完全还原的不可能性”——惊奇地回到前反思的具身世界。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/merleau-ponty/",
     "reference": {
-      "label": "梅洛-庞蒂《知觉现象学》序言对照胡塞尔《危机》§§33–38（Hua VI）",
+      "label": "梅洛-庞蒂《知觉现象学》序言（1945:i–xvi）对照胡塞尔《危机》§§33–38（Hua VI）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2708,13 +2708,13 @@
     "fromPerson": "descartes",
     "toPerson": "merleau-ponty",
     "fromNode": "descartes:work:meditations:sec:med6",
-    "toNode": "merleau-ponty:work:eye-and-mind",
+    "toNode": "merleau-ponty:work:eye-and-mind:sec:cartesian-optics",
     "type": "回应",
-    "note": "梅洛-庞蒂毕生以笛卡尔心身二元论和光学几何模型为对照靶子，在《知觉现象学》与《眼与心》中证明“我能”的身体图式与世界肉身先于纯粹反思的“我思”。",
+    "note": "梅洛-庞蒂毕生以笛卡尔心身二元论及《屈光学》“盲人手杖/铜版画投影”视觉模型为批判靶子，在《知觉现象学》与《眼与心》第 3 节证明“我能”的身体图式与世界肉身先于纯粹反思的“我思”。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/merleau-ponty/",
     "reference": {
-      "label": "梅洛-庞蒂《眼与心》第 3 节、《知觉现象学》第 1 部",
+      "label": "梅洛-庞蒂《眼与心》第 3 节（1961）、《知觉现象学》第 1 部对照笛卡尔《第六沉思》与《屈光学》",
       "kind": "primary"
     },
     "additionalReference": null
@@ -3772,9 +3772,9 @@
     "fromPerson": "pascal",
     "toPerson": "kierkegaard",
     "fromNode": "pascal:work:pensees:sec:heart-wager",
-    "toNode": "kierkegaard:work:fear-and-trembling",
+    "toNode": "kierkegaard:work:fear-and-trembling:sec:resignation-faith",
     "type": "对读",
-    "note": "跨世纪生存抉择对读：帕斯卡在《思想录》L 418 / B 233 以无限—虚无赌注击破理性中立；克尔凯郭尔（晚至 1850 年后方直接研读帕斯卡札记）则在《恐惧与颤栗》中独立以亚伯拉罕“信仰的跳跃”反叛黑格尔体系理性，两人遥相呼应被后世并称。",
+    "note": "跨世纪生存抉择对读：帕斯卡在《思想录》L 418 / B 233 以无限—虚无赌注击破理性中立；克尔凯郭尔（晚至 1850 年后方直接研读帕斯卡札记）则在《恐惧与颤栗》中独立以亚伯拉罕“信仰的双重运动”反叛黑格尔体系理性，两人遥相呼应被后世并称。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/pascal/",
     "reference": {
@@ -3972,6 +3972,118 @@
     "source": "https://plato.stanford.edu/entries/popper/",
     "reference": {
       "label": "波普尔《猜想与反驳》第 7 章、《客观知识》第 1–2 章、LScD §29 对照康德《纯粹理性批判》B 序言",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hegel-kierkegaard-ethical",
+    "fromPerson": "hegel",
+    "toPerson": "kierkegaard",
+    "fromNode": "hegel:work:philosophy-of-right:sec:preface-abstract-morality",
+    "toNode": "kierkegaard:work:fear-and-trembling:sec:teleological-suspension",
+    "type": "回应",
+    "note": "克尔凯郭尔假名“沉默者约翰内斯”在《恐惧与颤栗》难题一至三正面挑战黑格尔《法哲学原理》（§§129–156）关于“客观普遍伦理高于一切个人主观良心”的体系铁律，以亚伯拉罕献祭以撒论证“单个个人”在信仰中对普遍伦理的“目的论悬置”。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/kierkegaard/",
+    "reference": {
+      "label": "克尔凯郭尔《恐惧与颤栗》（SKS 4:148–171）批判黑格尔《法哲学原理》§§129–156",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "kierkegaard-sartre",
+    "fromPerson": "kierkegaard",
+    "toPerson": "sartre",
+    "fromNode": "kierkegaard:work:fear-and-trembling:sec:teleological-suspension",
+    "toNode": "sartre:work:existentialism-humanism:sec:existence-precedes-essence",
+    "type": "承接",
+    "note": "萨特在《存在与虚无》第 1 部第 1 章及《存在主义是一种人道主义》中把克尔凯郭尔“亚伯拉罕的焦虑”（“我真的是亚伯拉罕吗？”）去神学化，改铸为无神论者在无现成价值保证时的绝对抉择重担，并在《方法问题》首节盛赞克尔凯郭尔反黑格尔的生存真实性。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/sartre/",
+    "reference": {
+      "label": "萨特《存在主义是一种人道主义》（1946）、《存在与虚无》第 1 部第 1 章 §5 及《方法问题》（1957）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "sartre-heidegger",
+    "fromPerson": "sartre",
+    "toPerson": "heidegger",
+    "fromNode": "sartre:work:existentialism-humanism:sec:humanism-controversy",
+    "toNode": "heidegger:work:letter-on-humanism:sec:shepherd-being",
+    "type": "回应",
+    "note": "针对萨特在《存在主义是一种人道主义》以“存在先于本质”宣布人乃价值唯一立法者，海德格尔在 1947 年《关于人道主义的书信》犀利反驳“颠倒过来的形而上学命题依然是形而上学命题”，强调人不是存在者的主宰而是存在的看护者。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/heidegger/",
+    "reference": {
+      "label": "海德格尔《关于人道主义的书信》（GA 9:328–342）回应萨特《存在主义是一种人道主义》（1946）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "beauvoir-sartre",
+    "fromPerson": "beauvoir",
+    "toPerson": "sartre",
+    "fromNode": "beauvoir:work:second-sex:sec:situation-liberation",
+    "toNode": "sartre:work:critique-dialectical-reason:sec:method-praxis",
+    "type": "交往",
+    "note": "当代学界推翻波伏娃单向追随萨特的旧见：从 1943 年《她来过》、1944 年《皮洛士与昔涅阿斯》至 1949 年《第二性》，波伏娃持续质疑早期绝对抽象自由观、凸显物质制度处境对主体空间的实质压迫，与萨特后期转向《辩证理性批判》匮乏及惰性实践分析形成双向互动。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/beauvoir/",
+    "reference": {
+      "label": "波伏娃《第二性》（1949）、《皮洛士与昔涅阿斯》（1944）及萨特《辩证理性批判》（1960）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "marx-sartre",
+    "fromPerson": "marx",
+    "toPerson": "sartre",
+    "fromNode": "marx:work:german-ideology:sec:premises-production",
+    "toNode": "sartre:work:critique-dialectical-reason:sec:practico-inert",
+    "type": "承接",
+    "note": "后期萨特在《方法问题》宣布马克思主义是“我们时代不可超越的哲学”，在《辩证理性批判》中承接马克思《德意志意识形态》的物质实践前提与异化分工批判，以个体实践在“匮乏”中的“惰性实践”与“反目的性”抗衡教条机械经济决定论。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/sartre/",
+    "reference": {
+      "label": "萨特《方法问题》（1957）与《辩证理性批判》第 1 卷第 1 编（1960）对照马克思《德意志意识形态》",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "marx-arendt",
+    "fromPerson": "marx",
+    "toPerson": "arendt",
+    "fromNode": "marx:work:german-ideology:sec:premises-production",
+    "toNode": "arendt:work:human-condition:sec:labor-work-action",
+    "type": "回应",
+    "note": "阿伦特在《人的境况》第 3 章（§§11–17）高度评价马克思对异化与消费社会的深刻观察，却尖锐批评其将建造耐久人工世界的“工作”与自由公共“行动”一并缩水为生物代谢意义的“劳动”，指出其在“劳动创造人”与“未来摆脱劳动”间存在内在张力。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/arendt/",
+    "reference": {
+      "label": "阿伦特《人的境况》第 3 章 §§11–17（1958）评马克思《1844 手稿》与《德意志意识形态》",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "sartre-merleau-ponty",
+    "fromPerson": "sartre",
+    "toPerson": "merleau-ponty",
+    "fromNode": "sartre:work:being-and-nothingness:sec:situated-freedom",
+    "toNode": "merleau-ponty:work:phenomenology-perception:sec:cogito-situated-freedom",
+    "type": "回应",
+    "note": "梅洛-庞蒂与萨特作为战后现象学双璧长期深度交锋：先在《知觉现象学》末章修正萨特“绝对无条件自由”，指出历史沉淀与身体惯性赋予处境真实概率阻力；继而在 1955 年《辩证法的历险》及遗著《可见的与不可见的》第 2 章痛批萨特“自在/自为”二分实为抽离肉身的“俯瞰思维”。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/merleau-ponty/",
+    "reference": {
+      "label": "梅洛-庞蒂《知觉现象学》第 3 部第 3 章（1945:496–520）及《可见的与不可见的》第 2 章（1964）",
       "kind": "primary"
     },
     "additionalReference": null

@@ -996,26 +996,79 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "politics",
       "maturity": "deep",
-      "summary": "二十世纪最具原创性的政治思想家之一。亲历纳粹流亡与冷战时代，阿伦特既以极权主义研究与“平庸之恶”深刻诊断现代政治灾难，又借古典城邦经验重思劳动、工作与行动的区分，捍卫以复数性、自由言说与新开端为核心的公共政治空间。",
+      "summary": "二十世纪最具原创力的政治思想家。早年师从海德格尔与雅斯贝尔斯，亲历纳粹迫害与十八年无国籍流亡后，阿伦特拒绝退守“单数人类”（Man）的传统哲学旁观传统，转而捍卫植根于复数个体（men）共同居住地球的公共政治空间。她既在《极权主义的起源》与《艾希曼在耶路撒冷》诊断了“拥有权利的权利”之剥夺与“无思考”（thoughtlessness）的平庸之恶，又在《人的境况》《论革命》与未竟遗著《精神生活》重构劳动、工作与行动之别、诞生性以及从康德审美共通感生发的政治判断力。",
+      "scopeNote": "阿伦特毕生警惕并拒绝“政治哲学家”头衔（认为自柏拉图《理想国》起哲学对“单一真理”的敌意往往碾压政治多元意见），宁愿自称“政治理论家”。其学术轨迹高度受 20 世纪灾难塑形：1929 年在雅斯贝尔斯指导下完成博士论文《奥古斯丁爱的概念》；1933 年流亡巴黎与纽约，于 1951 年出版《极权主义的起源》（1958 年第 2 版大幅修订并将 1953 年名篇《意识形态与恐怖》添作第 13 章，1966/1968 年版附三篇新序）；1958 年推出理论顶峰《人的境况》；1961 年为《纽约客》赴耶路撒冷旁听纳粹战犯审判，1963 年同时刊出饱受舆论攻讦的《艾希曼在耶路撒冷》（1965 年扩充版增补关键《后记》）与《论革命》；1975 年猝逝于打字机旁时刚刚打出《精神生活》第 3 卷《判断》标题页——前两卷《思考》《意志》由好友玛丽·麦卡锡整理于 1978 年出版，《判断》则由罗纳德·贝纳据其 1970 年新学院《康德政治哲学讲义》编辑补足。",
       "source": "https://plato.stanford.edu/entries/arendt/",
+      "additionalSources": [
+        {
+          "label": "SEP · Human Rights",
+          "url": "https://plato.stanford.edu/entries/rights-human/"
+        },
+        {
+          "label": "SEP · The Concept of Evil",
+          "url": "https://plato.stanford.edu/entries/evil/"
+        },
+        {
+          "label": "SEP · Kant's Aesthetics and Teleology",
+          "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+        },
+        {
+          "label": "IEP · Hannah Arendt",
+          "url": "https://iep.utm.edu/hannah-arendt/"
+        }
+      ],
+      "corpus": {
+        "note": "英文原典多在纽约初版并于阿伦特生前由其本人亲自增订（部分早期亦有对应德文自译扩写本，如《极权主义的起源》德文版 Elemente und Ursprünge totaler Herrschaft 1955 与《人的境况》德文自译本 Vita activa 1960 均含微调表述）：《极权主义的起源》（The Origins of Totalitarianism，1951/1958/1966，分三编十三章）；《人的境况》（The Human Condition，芝加哥大学出版社 1958 / 1998 年二版含 6 章共 §§1–45）；《艾希曼在耶路撒冷》（Eichmann in Jerusalem，1963/1965）；《论革命》（On Revolution，1963）；《精神生活》（The Life of the Mind，两卷遗著 1978）及《康德政治哲学讲义》（Lectures on Kant's Political Philosophy，芝加哥大学出版社 1982）。中文通行林骧华《极权主义的起源》、王寅丽《人的境况》、安尼《艾希曼在耶路撒冷》、陈周旺《论革命》及姜志辉《精神生活》等译本。",
+        "references": [
+          {
+            "label": "SEP · Hannah Arendt 主条目",
+            "url": "https://plato.stanford.edu/entries/arendt/"
+          },
+          {
+            "label": "University of Chicago Press · The Human Condition 官方目录",
+            "url": "https://press.uchicago.edu/ucp/books/book/chicago/H/bo29137972.html"
+          },
+          {
+            "label": "IEP · Hannah Arendt",
+            "url": "https://iep.utm.edu/hannah-arendt/"
+          }
+        ]
+      },
+      "keywords": [
+        "拥有权利的权利",
+        "积极生活",
+        "诞生性与复数性",
+        "社会兴起",
+        "平庸之恶"
+      ],
       "featuredWorkTitles": [
         "极权主义的起源",
         "人的境况",
-        "艾希曼在耶路撒冷"
+        "艾希曼在耶路撒冷：一份关于平庸之恶的报告",
+        "精神生活"
       ],
       "themes": [
         {
           "id": "arendt:theme:totalitarianism",
-          "title": "极权主义、原子化与多余之人",
-          "guide": "极权主义并非传统专制的极端形态，而是以意识形态逻辑与全面恐怖摧毁公共空间、剥夺法律人格，并企图制造“多余之人”的史无前例的新型统治。",
+          "title": "极权主义、全面恐怖与“多余之人”",
+          "guide": "极权主义绝非传统专制或暴政的升级版：古今暴君靠摧毁公共政治而让人退守各自孤立家庭尚可存活；纳粹与斯大林极权则以自称囊括“自然或历史铁律”的单一意识形态强制逻辑配合集中营全面恐怖，连私人孤独与常识世界一并拆毁，通过剥夺法律人格、道德人格与个体独特性批量制造“多余之人”。",
           "workIds": [
             "arendt:work:origins-totalitarianism"
           ]
         },
         {
+          "id": "arendt:theme:rights-revolution",
+          "title": "无国籍困境、“拥有权利的权利”与革命立宪",
+          "guide": "两次大战间百万无国籍难民的惨剧暴露了抽象“天赋人权”的悖论：剥去公民身份的“赤裸人类”恰恰丧失了任何保护，由此揭示政治最根基的权利是属于一个言语行动皆有份量的有组织共同体——“拥有权利的权利”。而在现代革命史上，阿伦特同样对比法国大革命被贫困“社会问题”压垮，盛赞《论革命》中立宪建制（constitutio libertatis）与基层议会珍宝。",
+          "workIds": [
+            "arendt:work:origins-totalitarianism",
+            "arendt:work:on-revolution"
+          ]
+        },
+        {
           "id": "arendt:theme:vita-activa",
-          "title": "劳动、工作、行动与公共领域",
-          "guide": "区分维持生命的“劳动”、建造耐久人工世界的“工作”与在复数公民之间以言行开创新局面的“行动”；现代性以经济和消费逻辑吞噬政治，造成公共世界的萎缩。",
+          "title": "积极生活三重区分、社会兴起与诞生性",
+          "guide": "重访古希腊经验，严格区隔维持肉身新陈代谢的“劳动”、按手段—目的制造耐久人工世界对象的“工作”，以及在复数公民间直接展开、凭借自由言说开启不可预知新开端的“行动”。面对近现代经济家政扩张成吞噬政治的“社会领域”，阿伦特以奥古斯丁与诞生性（natality）反拨海德格尔孤独向死而在，借宽恕与许诺守护脆弱公共空间。",
           "workIds": [
             "arendt:work:human-condition",
             "arendt:work:on-revolution"
@@ -1023,56 +1076,231 @@ window.philosophyAtlasData = {
         },
         {
           "id": "arendt:theme:banality-judgment",
-          "title": "平庸之恶、思考与政治判断力",
-          "guide": "官僚艾希曼的罪恶并非出于撒旦式深仇，而源于彻底拒绝独立思考、无法设身处地从他人视角审视局势；阿伦特晚年援引康德反思判断力探索没有现成规则时的政治评判。",
+          "title": "平庸之恶、苏格拉底思考与康德式判断力",
+          "guide": "纳粹官僚艾希曼震撼阿伦特的并非撒旦式深仇大恨，而是他惊人的肤浅与“无思考”——躲在陈词滥调官腔后，完全丧失“在别人位置上思考”的想象力。“平庸之恶”绝非开脱罪责或淡化屠杀，而是揭示日常顺从何以促成毁灭性大恶；为此阿伦特在遗著《精神生活》转向“二合一”内在思考对话及以康德《判断力批判》为蓝本的政治判断力。",
           "workIds": [
             "arendt:work:eichmann-jerusalem",
             "arendt:work:life-of-mind"
           ]
         }
       ],
+      "themeRelations": [
+        {
+          "from": "arendt:theme:totalitarianism",
+          "to": "arendt:theme:rights-revolution",
+          "label": "制度诊断",
+          "note": "极权集中营的前史正藏在民族国家崩溃后“人权落空”与难民无权困境之中；而革命建国则探问如何用宪政空间守住免于恐怖的公共权利。"
+        },
+        {
+          "from": "arendt:theme:totalitarianism",
+          "to": "arendt:theme:vita-activa",
+          "label": "哲学深掘",
+          "note": "写完极权体制如何摧毁公共领域后，阿伦特回溯西方两千年思想史，在《人的境况》澄清政治自由与复数行动赖以成立的人类基本活动界限。"
+        },
+        {
+          "from": "arendt:theme:vita-activa",
+          "to": "arendt:theme:banality-judgment",
+          "label": "沉思转向",
+          "note": "《人的境况》末尾已忧思“现代人不再思考自己正在做什么”；耶路撒冷审判上的艾希曼则迫使她直接进入《精神生活》，追问内在“思考”与“判断”能否在危急关头抵制随波逐流。"
+        },
+        {
+          "from": "arendt:theme:rights-revolution",
+          "to": "arendt:theme:vita-activa",
+          "label": "自由具象",
+          "note": "“公共幸福”与基层民众自由言行的政治空间，把第五章的诞生性行动原则化为美国城镇会议、巴黎公社与工人委员会的具体历史图景。"
+        }
+      ],
       "works": [
         {
           "id": "arendt:work:origins-totalitarianism",
           "title": "极权主义的起源",
-          "aliases": [],
+          "aliases": [
+            "The Origins of Totalitarianism"
+          ],
           "year": "1951",
-          "maturity": "guided",
-          "description": "从反犹主义、海外帝国主义与大众原子化三股历史潜流切入，剖析纳粹与斯大林极权体制摧毁人类复数性与常识世界的机制。",
-          "source": "https://apls-ua.org/wp-content/uploads/2017/03/Arendt_Hannah_The_Origins_of_Totalitarianism_1962.pdf",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "阿伦特成名巨著（1951 年首版，1958 年扩充版添入第 13 章）。全书并未用单一历史因果律硬套极权诞生，而是细致追踪反犹主义、海外种族帝国主义官僚统治与战间期民族国家危机三股潜流如何结晶为史无前例的纳粹与斯大林极权体制，并提出“拥有权利的权利”等当代政治哲学核心命题。",
+          "edition": "1951 首版；1958/1966/1968 增订版（三编十三章：I 反犹主义 Chs. 1–4；II 帝国主义 Chs. 5–9；III 极权主义 Chs. 10–13）",
+          "source": "https://plato.stanford.edu/entries/arendt/",
+          "catalog": "https://iep.utm.edu/hannah-arendt/",
+          "readingNote": {
+            "title": "全书导读：为何叫“起源”（Origins）而非“起因”（Causes）？——警惕历史必然论陷阱",
+            "summary": "阿伦特明确反对“从德意志民族性或马克思某句话就能像力学公式那样必然推出集中营”的历史决定论——极权不是任何旧暴政的逻辑产物，而是多种崩解要素骤然聚合的骇人结晶。",
+            "location": "The Origins of Totalitarianism, Prefaces & Parts I–III（1951/1968）",
+            "closeReading": "全书三编结构常被误读为把反犹主义与帝国主义等同于极权本身，实则构成严密的历史结晶谱系：1）第 1 编揭示欧洲反犹主义并非永恒宗教偏见，而是近代民族国家瓦解、金融犹太人失势后转成的意识形态粘合剂；2）第 2 编极具洞察地将海外殖民帝国的“种族统治 + 官僚秘密行政”称为极权集中营的“非洲预演（boomerang effect）”，而第 9 章则直指民族国家内“民族（nation）吞并国家法治（state）”制造了无国籍者悲剧；3）第 3 编据此刻画“无阶级原子化大众”如何被运动党派、秘密警察和全面恐怖彻底吞没。",
+            "sources": [
+              {
+                "label": "SEP · Hannah Arendt §2–3",
+                "url": "https://plato.stanford.edu/entries/arendt/"
+              },
+              {
+                "label": "SEP · Human Rights",
+                "url": "https://plato.stanford.edu/entries/rights-human/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "arendt:work:origins-totalitarianism:sec:right-to-have-rights",
+              "kind": "chapter",
+              "name": "第 2 编第 9 章·民族国家衰落、无国籍者与“拥有权利的权利”",
+              "title": "《极权主义的起源》第 2 编第 9 章·民族国家衰落、无国籍者与“拥有权利的权利”",
+              "location": "Part II, Ch. 9: The Decline of the Nation-State and the End of the Rights of Man",
+              "text": "第 9 章写就了 20 世纪最令人心碎也最深刻的人权哲学诊断：1789 年《人权宣言》曾豪迈宣布权利属于生而自由的抽象“人”；可一战后欧洲解体产生数百万无国籍难民与流离失所者时，这批真正剥去一切国籍、职业与身份、只剩“赤裸人之为人的本质”（abstract nakedness of being human）的人群，却恰恰在法律真空中沦为警察肆意驱逐乃至无声屠杀的“法外弃儿”！埃德蒙·柏克早年“我宁要继承来的英国人权利也不要抽象人权”竟一语成谶。阿伦特由此提出核心命题：先于言论自由、财产权或迁徙权，人类一切具体权利的真正前提是**“拥有权利的权利”**（the right to have rights）——即居于一个根据其言行评判自己、使个人意见具有分量且行动具有效力的人造政治共同体成员资格之中。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/arendt/",
+              "readingNote": {
+                "title": "精读要点：从阿伦特“人权的悖论”到当代难民危机与塞拉·本哈比等人的民主重构",
+                "summary": "一旦人失去了所属政治共同体而变成纯粹生物意义上的“裸命”（阿甘本发挥此意），道德哀怜与慈善施舍越发暴露出权利保障的根本缺席。",
+                "location": "Part II, Ch. 9 §2（“The Perplexities of the Rights of Man”）",
+                "closeReading": "精读第 9 章可厘清当代人权哲学的两大关键争论：1）**民族（Nation）对国家（State）的寄生与颠覆**：阿伦特精细分辨“作为平等法治宪政体的国家”与“以血缘语言同一性排斥少数族群的民族”；一旦公民权被血缘民族主义挟持，“去国籍化”便成了消灭异己的常规武器，这直接预告了纳粹《纽伦堡法案》先剥夺犹太人公民资格再送入集中营的步骤；2）**“拥有权利的权利”如何保证？**：阿伦特既对毫无民主扎根的抽象“世界政府”充满怀疑，又看到主权国家排他性的绝望——后继者如赛拉·本哈比（Seyla Benhabib）借康德“世界公民款待权”与话语伦理重构普遍政治成员权，而雅克·朗西埃（Jacques Rancière）则质疑阿伦特过于把人权绑定既有政体，反驳政治恰恰产生于“无权者对拥有权利的强行宣称”。",
+                "sources": [
+                  {
+                    "label": "SEP · Hannah Arendt §3",
+                    "url": "https://plato.stanford.edu/entries/arendt/"
+                  },
+                  {
+                    "label": "SEP · Human Rights",
+                    "url": "https://plato.stanford.edu/entries/rights-human/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "arendt:work:origins-totalitarianism:sec:ideology-terror",
+              "kind": "chapter",
+              "name": "第 3 编第 12–13 章·“多余之人”、意识形态逻辑与全面恐怖",
+              "title": "《极权主义的起源》第 3 编第 12–13 章·“多余之人”、意识形态逻辑与全面恐怖",
+              "location": "Part III, Ch. 12: Totalitarianism in Power & Ch. 13: Ideology and Terror",
+              "text": "第 12–13 章严厉划清极权主义与历史上一切暴政、军政府或专制王权的本质边界：传统暴政（tyranny）虽然捣毁民众商议政治的公共自由，但好歹留下一套冷漠的私人生活空间让人躲进独处；而极权主义不仅废除实证法而声称直接执行所谓超人类的“自然法则”（纳粹种族淘汰律）或“历史法则”（斯大林阶级消灭律），更用双轮驱动碾碎整个人类存在：**意识形态的强制逻辑推理**（从某个单一核心前提冷酷推演出“凡属某阶级或种族就必须从地球抹去”，抹杀一切现实经验纠错）与**全面恐怖**（集中营作为制造“人完全多余”的实验室：先剥夺法律人格，再谋杀道德人格使受害者被迫共谋，最后擦除个体肉体尊严），使人连内心反思的**独处**（solitude，人与自己对话）也被击穿，沦为彻底丧失世界感与同伴感的**孤独**（loneliness）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/arendt/",
+              "readingNote": {
+                "title": "精读要点：严格区分“孤立”（Isolation）、“独处”（Solitude）与“孤独”（Loneliness）——极权恐怖的真正心理地基",
+                "summary": "为什么“思考者喜欢独处却并不孤独，而被裹挟进狂热千万人广场的群众却极度孤独”？",
+                "location": "Part III, Ch. 12 §3（集中营三步毁灭）& Ch. 13（Ideology and Terror）",
+                "closeReading": "第 13 章这篇后来才增补进全书的浓缩哲学总论，是连接本书与《人的境况》及《精神生活》的关键桥段：1）**三重精神体验区分**：**孤立**发生在政治领域（无法共同行动却仍保留制造器物的能力，这是古典暴政制造的后果）；**独处**则是哲人“与自我为伴”（two-in-one）的清醒对话状态，只要我还尊重他人见证的常识世界便永不至于崩溃；唯有当人在大城市大众化或流亡原子化中感到自己被彻底抛弃、根本不属于世界任何角落时，**孤独**才袭来——这恰恰正是极权主义用“绝对无误的意识形态逻辑铁环”捕获受众的秘密心理温床（只要你肯放弃独立经验去顺从这套逻辑链，就不会再害怕独自思考的孤独与未知！）；2）**根本恶与多余之人**：此处她沿用康德词称为“根本恶”（radical evil，使人类变得多余），直到见证艾希曼后才修整了关于恶之“深/浅”的形容。",
+                "sources": [
+                  {
+                    "label": "SEP · Hannah Arendt §2",
+                    "url": "https://plato.stanford.edu/entries/arendt/"
+                  },
+                  {
+                    "label": "IEP · Hannah Arendt",
+                    "url": "https://iep.utm.edu/hannah-arendt/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "arendt:work:human-condition",
           "title": "人的境况",
-          "aliases": [],
+          "aliases": [
+            "The Human Condition",
+            "Vita Activa"
+          ],
           "year": "1958",
           "maturity": "deep",
-          "description": "阿伦特政治哲学核心著作，以“积极生活”（vita activa）的三重结构重审西方政治传统，强调“诞生性”与自由行动赋予人类历史以新开端。",
-          "source": "https://wggc.yale.edu/sites/default/files/files/1987%20Arendt.pdf",
+          "description": "阿伦特政治哲学最系统、最富建设性的理论巅峰之作（1958 年芝加哥大学出版社首版）。全书以人类三大基本积极活动（劳动、工作、行动）为现象学主轴，对照古希腊城邦与近现代世界异化史，驳斥传统哲学长期偏重“沉思生活”并抹平行动独特性的偏见，确立诞生性、复数性与自由公共空间的核心地位。",
+          "edition": "University of Chicago Press 1958 / 1998 二版（Chs. I–VI, §§1–45）",
+          "source": "https://press.uchicago.edu/ucp/books/book/chicago/H/bo29137972.html",
           "catalog": "https://plato.stanford.edu/entries/arendt/",
-          "readingNote": null,
+          "readingNote": {
+            "title": "全书导读：为什么书名叫“人的境况”（Human Condition），而非“人的本性”（Human Nature）？",
+            "summary": "阿伦特一开篇（§2）就明言“人类无法跳出自己影子去给自己定下神性意义上的固定‘本性’”；只要地球生存条件（生命、世界性、复数性、诞生/有死性）改变，人的境况亦会随之重构。",
+            "location": "The Human Condition, Prologue & Chs. I–VI（§§1–45）",
+            "closeReading": "全书构思源于 1957 年苏联发射人类首颗人造卫星时大众欢呼“人类终于能逃离地球牢笼”引发的震撼：阿伦特在第 1 章指出，自柏拉图和基督教以来，“积极生活”（vita activa）一直被压成“沉思生活”（vita contemplativa）之下嘈杂无区分的统一劳作（甚至马克思虽颠倒顺序抬高劳动，却依然未能分清劳动、工作与行动的本质差异！）。只有沿着全书第 2 章到第 5 章逐层剥离，才能看清第 6 章的终极忧思——近代笛卡尔怀疑、科学望远镜阿基米德点与消费社会如何把现代人锁回内心自我且退化为只顾生物代谢循环的“劳动动物”。",
+            "sources": [
+              {
+                "label": "SEP · Hannah Arendt §4",
+                "url": "https://plato.stanford.edu/entries/arendt/"
+              },
+              {
+                "label": "Chicago UP · The Human Condition",
+                "url": "https://press.uchicago.edu/ucp/books/book/chicago/H/bo29137972.html"
+              }
+            ]
+          },
           "sections": [
+            {
+              "id": "arendt:work:human-condition:sec:labor-work-action",
+              "kind": "chapter",
+              "name": "第 1、3–4 章·积极生活三重区分：劳动、工作与世界性",
+              "title": "《人的境况》第 1、3–4 章·积极生活三重区分：劳动、工作与世界性",
+              "location": "Ch. I (§§1–3), Ch. III: Labor (§§11–17), Ch. IV: Work (§§18–23)",
+              "text": "阿伦特重构现代政治人类学的核心刀法，在于严格分清向来混为一谈的三类积极活动（§§1, 11, 18）：其一，**劳动**（labor）对应肉身生物的**生命本身**，是人与自然周期性代谢的重复劳作——它生产立刻被吃掉耗尽的消费品，既无开端亦无终结，只受生物必然性驱使（**劳动动物** animal laborans）；其二，**工作**（work）对应人工世界的**世界性**（worldliness），是木匠、建筑师与艺术家对自然材料施以“暴力”塑形、按照蓝图和手段—目的尺度打造超越个体寿命之耐久使用物的制作过程（**制造者** homo faber）；其三，唯有**行动**（action）直接发生于人与人之间而无需物作中介，对应人类最核心的**复数性**。据此阿伦特锐利批评近代古典经济学（洛克、亚当·斯密）及马克思把所有创造价值一概混同于“劳动”，结果在现代消费社会（§17）里，连原本应耐久栖居的桌椅房屋乃至艺术品都被降格为一次性快速消费废品，使人类失去稳固共同世界。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/arendt/",
+              "readingNote": {
+                "title": "精读要点：从“制造者（Homo Faber）的实用暴政”到艺术品的永恒非实用性（§23）",
+                "summary": "阿伦特并不把“工作”捧为最高——事实上她警告，若把“工作”的手段—目的暴力尺度（为了做成一张桌子必须砍倒大树）直接搬进政治，就会合理化“为了建好理想国家而清洗一批人口”！",
+                "location": "Ch. III (§§11–17) & Ch. IV (§§18–23，尤其 §21 工具性与 §23 艺术品)",
+                "closeReading": "精读第 3–4 章必辨这两重微妙边界：1）**为何现代人拼命“效率增长”却更觉空虚？**因为劳动动物的本性是“辛苦劳作→快感消费→再度劳作”的生物循环；当社会用机器自动化大幅缩减体力痛苦却没有赋予人进入公共行动空间的能力时，空闲时间全部倾泻进无止境的消费欲望里（§17）；2）**马克思评价的两难**（§11, §14）：阿伦特深敬马克思洞察劳动异化，却批评他在《德意志意识形态》既推崇“人类解放后可摆脱劳动进入自由王国”，又把整个人类史归为劳动生产力的产物，隐含了自相矛盾——且工作本身制造的“稳固人造物桌台”（第 1 章名喻：一张桌子把围坐者既连在一起又隔开彼此空间！）正是政治公共世界不可或缺的物理承托。",
+                "sources": [
+                  {
+                    "label": "SEP · Hannah Arendt §4",
+                    "url": "https://plato.stanford.edu/entries/arendt/"
+                  },
+                  {
+                    "label": "IEP · Hannah Arendt",
+                    "url": "https://iep.utm.edu/hannah-arendt/"
+                  }
+                ]
+              }
+            },
             {
               "id": "arendt:work:human-condition:sec:public-private",
               "kind": "chapter",
-              "name": "公共领域、私人领域与“社会”的兴起",
-              "title": "《人的境况》公共领域、私人领域与“社会”的兴起",
-              "location": "第2章 §§4–9",
-              "text": "对比古希腊城邦中自由公民平等言行的公共广场与维系生计的家庭私域，诊断近代“社会领域”如何将经济管理扩张为国家政务，侵蚀政治行动的独特尊严。",
+              "name": "第 2 章·公共领域、私人领域与“社会”的兴起",
+              "title": "《人的境况》第 2 章·公共领域、私人领域与“社会”的兴起",
+              "location": "Ch. II: The Public and the Private Realm（§§4–10）",
+              "text": "回溯古希腊城邦经验，阿伦特指出当时存在一道严密清晰的边界：一切维持生命吃喝生育的必需劳作属于阴暗隐蔽的**私人家庭领域**（oikos，家主实行家长统治以确保必要生计），而唯有跨出家门、摆脱必然性束缚并立于平等同侪面前的广场——**公共领域**（polis），才是人类展现独特卓越、彼此以自由言说交锋竞争的“显现空间”（§§4–5）。然而近现代却出现了一只古人完全陌生的庞然杂交怪物——**社会领域的兴起**（the rise of the social，§6）：所谓“国民经济学”（字面本意竟是“大众家政学”！），把原本属于家庭内部的衣食住行、人口管理与财富积累一举扩张为国家政府头号公共事务。结果公共政治空间被统计规律、常规“行为”（behavior）与官僚福利管理彻底扁平化，原本保护个人秘密与私密生长的私人领域也同时萎缩为被大众消费同化的狭窄角落。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/arendt/",
+              "readingNote": {
+                "title": "精读要点：阿伦特真的赞美古希腊奴隶制家庭并反对扶助穷人的现代福利政策吗？——学界针对“社会兴起”的最猛烈交锋",
+                "summary": "将贫困、劳工权益与性别家务排斥在“纯粹政治”之外的公私二分法，引发了自由主义、马克思主义及女性主义者长达半世纪的激烈批评与修正。",
+                "location": "Ch. II §§4–10（重点 §6 The Rise of the Social）",
+                "closeReading": "精读第 2 章务必切中当代政治理论争论最锋利处：1）**阿伦特并非冷血的雅典怀旧主义者**：她明确斥责希腊城邦把自由建筑在妇女和奴隶的必然性奴役上乃暴虐前提（§5）；她真正在警觉的是——当整个现代社会认为“政治唯一目的就是保障生产增长、效率管理与生物舒适（GDP 行政国家）”时，公民便习惯交出自由判断权、退化为等待行政机器投喂或遵守统计学规范的温顺羊群；2）**女性主义与左翼的尖锐诘问**：塞拉·本哈比、南希·弗雷泽与汉娜·皮特金批评阿伦特把“家庭育儿、工资抗争、种族平权”一概视作“社会/必然性问题”而非真正政治行动，难免无意间美化了排斥女性与无产者的精英英雄广场；回应者（如 Bonnie Honig）则重释公私边界本身恰恰就是行动者反复争夺的政治场域。",
+                "sources": [
+                  {
+                    "label": "SEP · Hannah Arendt §4–5",
+                    "url": "https://plato.stanford.edu/entries/arendt/"
+                  },
+                  {
+                    "label": "SEP · Feminist Philosophy",
+                    "url": "https://plato.stanford.edu/entries/feminist-philosophy/"
+                  }
+                ]
+              }
             },
             {
               "id": "arendt:work:human-condition:sec:action-natality",
               "kind": "chapter",
-              "name": "行动、复数性与宽恕/许诺",
-              "title": "《人的境况》行动、复数性与宽恕/许诺",
-              "location": "第5章 §§24–34",
-              "text": "由于人是复数的存在，行动的后果永远不可逆转且难以预料；唯有借“宽恕”解脱过去的束缚、借“许诺”在不可测未来中建立可靠岛屿，公共政治才能持续。",
+              "name": "第 5 章·行动、诞生性、复数性与宽恕/许诺的救赎",
+              "title": "《人的境况》第 5 章·行动、诞生性、复数性与宽恕/许诺的救赎",
+              "location": "Ch. V: Action（§§24–34）",
+              "text": "第 5 章奏响全书最高亢的哲学乐章。正针对导师海德格尔《存在与时间》将此在本真性寄托于孤独“向死而在”，阿伦特亮出人类政治存在的核心范畴——**诞生性**（natality，§§1, 24）：借奥古斯丁名言“为了有开端，人被创造”（《上帝之城》12.20），每一个新生儿的降临都仿佛向因果锁链掷入一桩绝对不可预测的“奇迹”，人正是通过公共**行动与言说**向同侪揭露“我是**谁**”（who，独一无二之人格，而非履历表里可分类的“是什么”what，§24）。然而，由于人类总是复数地居住在现成的**人际关系之网**（web of relationships，§25）中，任何一件言行一经发出便会产生无穷连锁反应：由此生出行动两项无解的脆弱性——**不可逆性**（做错了无法像砸掉拙劣桌子那样重来）与**不可预知性**（无人掌控后果）。第 33–34 节揭示唯有两项内生于复数行动本身的政治能力可以救赎行动：**宽恕**（forgiveness，把行动者从过往错误的永恒诅咒中释放出来，重获重新开始的可能）与**许诺**（promising，在充满不确定性的未来海洋中依靠契约建起可信赖的稳定岛屿）。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/arendt/",
+              "readingNote": {
+                "title": "精读要点：从“主权（Sovereignty）即是政治幻想”到“宽恕与立约”——阿伦特对西方自由主义与意志哲学的颠覆",
+                "summary": "为什么阿伦特宣称“在政治领域里，自由与‘绝对主权（自我完全掌控一切后果）’水火不容”？因为一旦只剩下唯我独尊的独裁意志，复数性就死了。",
+                "location": "Ch. V §§24–34（尤见 §32 主权批判，§33 宽恕，§34 许诺）",
+                "closeReading": "第 5 章蕴含阿伦特思想最惊艳的三项洞见：1）**对“主权”神话的爆破**（§32）：自卢梭“公意”到现代主权国家理论，哲学家老想把政治自由设想成“像独自驾驶小船那样绝对控制我的一切行为结果”——可正因世上住着无数平等自由的别人（plurality），在政治中你永远不可能同时拥有“绝对掌控权”与“真正的行动自由”！企图靠暴力取消不可预测性，换来的只是消灭行动本身的专制；2）**“权力（Power）”vs“暴力（Violence）”**（§28）：权力从不是枪杆子里独自握住的物品，而只在民众共同聚集言行、彼此支持时瞬间生成（并在人群散去时消散），暴力反而是权力衰微崩溃时被迫动用的纯工具替代品；3）**世俗化后的基督教伦理遗产**（§§33–34）：阿伦特创造性地把耶稣发现的“宽恕”与罗马契约传统的“许诺”（pacta sunt servanda）提炼为拯救人类事务脆弱性的非神学政治机制。",
+                "sources": [
+                  {
+                    "label": "SEP · Hannah Arendt §4",
+                    "url": "https://plato.stanford.edu/entries/arendt/"
+                  },
+                  {
+                    "label": "Chicago UP · The Human Condition",
+                    "url": "https://press.uchicago.edu/ucp/books/book/chicago/H/bo29137972.html"
+                  }
+                ]
+              }
             }
           ]
         },
@@ -1080,37 +1308,201 @@ window.philosophyAtlasData = {
           "id": "arendt:work:eichmann-jerusalem",
           "title": "艾希曼在耶路撒冷：一份关于平庸之恶的报告",
           "aliases": [
-            "艾希曼在耶路撒冷"
+            "艾希曼在耶路撒冷",
+            "Eichmann in Jerusalem"
           ],
           "year": "1963",
-          "maturity": "guided",
-          "description": "记录审判纳粹高官艾希曼的法庭观察，提出震撼世人的“平庸之恶”（banality of evil）命题，引发持久伦理与历史争论。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "1961 年阿伦特亲赴耶路撒冷旁听纳粹党卫军中校阿道夫·艾希曼（负责将数百万犹太人火车遣送至灭绝营）世纪审判后为《纽约客》撰写的庭审报道集结本（1963 首版，1965 修订版附《后记》）。全书在法律正义管辖权、极权体制下犹太委员会（Judenräte）悲剧配合以及“平庸之恶”命题上引爆了二十世纪知识界最激烈的道德论战。",
+          "edition": "1963 年 Viking 首版；1965 年修订增补《后记》（Postscript）版（全十五章 + 尾声 + 后记）",
+          "source": "https://plato.stanford.edu/entries/arendt/",
+          "catalog": "https://plato.stanford.edu/entries/evil/",
+          "readingNote": {
+            "title": "全书导读：“平庸之恶”（Banality of Evil）可能是现代政治思想史上被引用最多、也最常被望文生义误用的短语",
+            "summary": "它绝不意味着“大屠杀很平庸”或“每个人心里都有一个小艾希曼因而大家都不该判死刑”——阿伦特亲笔力挺对艾希曼处以极刑！",
+            "location": "Eichmann in Jerusalem: A Report on the Banality of Evil（1963/1965）",
+            "closeReading": "理解这部充满硝烟的报告文学与道德哲学奇书，须紧扣两点背景：1）阿伦特本来满怀遇见“莎士比亚伊阿古或撒旦式狰狞恶魔”的预期走进法庭，却震惊地坐在玻璃笼前看到一个唯唯诺诺、满嘴官僚套话（“我只是小齿轮，从没亲手杀过一个犹太人，甚至没怎么怀恨犹太人”）、只关心升迁待遇的琐碎庸人——由此提出全书唯一出现于尾声却震动世界的副题“平庸之恶”；2）在 1965 年《后记》以及与好友格尔肖姆·肖勒姆的著名公开绝交信里，她严正澄清：**唯独善才具有深度与根基（radical），恶从来没有深度，恰恰正因为它像真菌一样浅薄、只蔓延在表皮，却正因毫无思考底线而能摧毁整个世界！**（修正了《极权主义的起源》里曾沿用的“根本恶”措辞）。",
+            "sources": [
+              {
+                "label": "SEP · Hannah Arendt §6",
+                "url": "https://plato.stanford.edu/entries/arendt/"
+              },
+              {
+                "label": "SEP · The Concept of Evil",
+                "url": "https://plato.stanford.edu/entries/evil/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "arendt:work:eichmann-jerusalem:sec:banality-of-evil",
+              "kind": "chapter",
+              "name": "全书主旨与《后记》·“平庸之恶”的非庸俗准确含义",
+              "title": "《艾希曼在耶路撒冷》全书主旨与《后记》·“平庸之恶”的非庸俗准确含义",
+              "location": "全书 Chs. I–XV、Epilogue & Postscript（1963/1965）",
+              "text": "在《后记》（Postscript）中，阿伦特针对“你在给屠夫开脱吗？”的铺天盖地指责作出了最犀利的哲学澄清：提出**平庸之恶**（banality of evil），绝不是某种心理学大理论，而是对庭审现场铁一般事实的冷峻报道——艾希曼除了极其热衷自身科层升迁之外，**几乎根本没有动机**！他并不像精神病学检测预设的那样是个嗜血反犹虐待狂（六位精神科医师鉴定他心理“完全正常”），他真正毛骨悚然的缺陷不是愚蠢，而是彻底的**无思考**（thoughtlessness / Gedankenlosigkeit）：用现成“套话与官样行话”（stock phrases, clichés）把现实血肉痛苦隔绝在门外，**完全不能站在另一个人的立场上思考哪怕一秒钟**。令人胆寒之处正在于：当一种极权政治制度把大屠杀包装成按时刻表准时发车的例行行政工序时，不需要成千上万个狂热恶魔，只要足够多顺从规则、停止思考且自我麻醉为“纯粹小齿轮”的“正常好职员”，就能极其高效地毁灭数百万人。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/arendt/",
+              "readingNote": {
+                "title": "精读要点：从历史史料修正到“平庸之恶”的哲学持久效力",
+                "summary": "当代史学家（如 Bettina Stangneth 2011 年揭示的艾希曼阿根廷录音）证实艾希曼在庭上确实演戏隐瞒了自己早年更狂热的反犹信念——但这并没推翻阿伦特关于“行政官僚无思考机制”的诊断。",
+                "location": "Chs. II–III, Epilogue & Postscript (1965)",
+                "closeReading": "精读这一核心争议须分清“历史人物艾希曼”与“哲学命题平庸之恶”两个层面：1）**史学考据的补充**：斯唐内特等学者发掘出的战后萨森采访录表明，艾希曼在阿根廷酒桌上曾夸耀自己是“忠实坚定的反犹战士”，远非耶路撒冷玻璃笼里装出的纯粹无辜会计；也就是说，阿伦特当时部分低估了艾希曼在庭审上的伪装演技；2）**哲学诊断的惊人精准**：但阿伦特真正揭示的结构真理并未失效——当极权国家用整套法律语言（“最终解决”“迁移安置”代替“毒气屠杀”）给良心打上麻药后，哪怕原本并非狂热分子的大量普通医生、铁路调度员和法学官僚依然顺畅运转起了死亡机器；而且阿伦特绝不主张“社会体制腐败所以小齿轮无罪”——在法院，“听命行事的齿轮”必须被当成完整的人来审判！",
+                "sources": [
+                  {
+                    "label": "SEP · Hannah Arendt §6",
+                    "url": "https://plato.stanford.edu/entries/arendt/"
+                  },
+                  {
+                    "label": "SEP · The Concept of Evil",
+                    "url": "https://plato.stanford.edu/entries/evil/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "arendt:work:eichmann-jerusalem:sec:perversion-kant-law",
+              "kind": "chapter",
+              "name": "第 8 章与《尾声》·“歪曲康德定言令式”与罪责的个人承担",
+              "title": "《艾希曼在耶路撒冷》第 8 章与《尾声》·“歪曲康德定言令式”与罪责的个人承担",
+              "location": "Ch. VIII: Duties of a Law-Abiding Citizen & Epilogue",
+              "text": "第 8 章《守法公民的义务》记载了庭审最荒诞也最震撼哲学家的一幕：艾希曼竟当庭自豪宣称自己一生严格遵照**康德定言令式**的准则行事！直到负责制定“最终解决”后勤的万湖会议之后，他才稍微怀疑“普通人也许无法全靠自己的意志立下普遍法律”，于是把康德伦理学粗暴篡改为汉斯·弗兰克那句著名的纳粹公式：**“如此行动，以至于倘若元首知悉你的行动，他必会赞同之。”**（Ch. VIII）阿伦特尖锐剖开这幕思想悲剧：真正康德定言令式要求**每个理性存在者自身就是道德立法者**，必须凭自己实践理性检验命令是否正当；艾希曼把“自我立法”偷换成“盲从元首意志作为绝对法律源头”，竟连一丝“守法与服从盲目权威之间的本质差别”都不复分辨！因此全书《尾声》重申对艾希曼判处绞刑的正当性（但拒绝以以色列民族复仇名义而要求以“危害人类复数性之反人类罪”名义定罪）：既然你在地球上参与并支持了决定“哪类人不能与我们共同栖居地球”的罪行，任何人都绝不能跟你共享这片大地。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/arendt/",
+              "readingNote": {
+                "title": "精读要点：从“守法主义盲区”到“反人类罪”（Crime against Humanity）的国际法重释",
+                "summary": "为什么阿伦特批评以色列检察官把审判重心全放在“反犹太民族罪行”上，而力主必须定义为“在犹太人肉身上犯下的反人类多样性罪行”？",
+                "location": "Ch. VIII & Epilogue（审判管辖权、反人类罪与“齿轮论”驳斥）",
+                "closeReading": "留意第 8 章与尾声的双重深度：1）**对实证法盲从的道德批判**：在现代高度科层化社会里，许多人以“我是个一贯奉公守法的模范职员”自傲——但当一个政权的“法律”本身就是剥夺人权与实施屠杀的犯罪法令时，“遵守既有法律”非但不是美德，反而成了犯罪最有效率的帮凶；阿伦特恰恰是在寻找危机时刻“当法律与良知全部颠倒时，究竟是什么能力能让极少数普通人说出‘我宁愿死也不干这个’？”——这直接把她推向遗著《精神生活》；2）**“危害人类罪”的哲学根基**：大屠杀不是一场规模更大的普通战争屠杀，而是企图抹除地球上“人类复数性”（即决定谁有权在地球上生存）的根本颠覆，这奠定了战后国际人道法哲学的深层根基。",
+                "sources": [
+                  {
+                    "label": "SEP · Hannah Arendt §6",
+                    "url": "https://plato.stanford.edu/entries/arendt/"
+                  },
+                  {
+                    "label": "IEP · Hannah Arendt",
+                    "url": "https://iep.utm.edu/hannah-arendt/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "arendt:work:on-revolution",
           "title": "论革命",
-          "aliases": [],
+          "aliases": [
+            "On Revolution"
+          ],
           "year": "1963",
           "maturity": "guided",
-          "description": "对照法国大革命与美国革命，探讨现代革命如何在解放贫困与建立持久自由宪政公共空间之间遭遇张力。",
-          "readingNote": null,
+          "description": "与《艾希曼在耶路撒冷》同年问世的政治理论杰作（1963 年），正面对照 18 世纪法国大革命与美国独立革命截然不同的命运轨迹，系统辨析从贫困需求驱动的“解放”（liberation）与建立持久公共参与自由空间的“自由宪政创建”（constitutio libertatis），并哀叹现代代议制政党机器如何掩埋了革命民众自发涌现的基层“议会制珍宝”。",
+          "edition": "1963 年 Viking 首版（导言 + Chs. 1–6）",
+          "source": "https://plato.stanford.edu/entries/arendt/",
+          "catalog": "https://iep.utm.edu/hannah-arendt/",
+          "readingNote": {
+            "title": "全书导读：为什么法国大革命滑向断头台恐怖，而美国立宪虽守住自由却仍弄丢了“革命的宝藏”？",
+            "summary": "第 2 章《社会问题》和第 6 章《革命传统及其失落的宝藏》构成全书最核心也最富争议的双重论点。",
+            "location": "On Revolution, Chs. 1–6（尤其 Ch. 2 The Social Question; Ch. 4 Constitutio Libertatis; Ch. 6）",
+            "closeReading": "全书将《人的境况》的行动哲学直接投入现代宪政革命史：1）**“社会问题”的悲剧吞噬**（Ch. 2）：法国大革命爆发时面临无数饥饿赤贫群众（les malheureux）的生物生存呼号，罗伯斯庇尔等雅各宾派出于对苦难的怜悯（pity）试图直接用国家权力消灭贫困——结果把“解决必然性贫困（社会/经济问题）”抬成最高革命目标，压垮了制宪建政（政治自由），以“革命必然性”合法化了断头台恐怖（这一判断被马克思主义者霍布斯鲍姆等狠批为忽视美国得以置身事外正因为拥有奴隶制劳动和广阔美洲拓殖土地）；2）**失落的“议会制珍宝”**（Ch. 6）：从 1776 年美国乡镇会议、1871 年巴黎公社、1905/1917 年初期俄国苏维埃到 1956 年匈牙利工人委员会，革命中人民每次都自发创造出让普通公民直接商议决策的“小共和国/基层议会”，却每次都被职业政党与官僚机器篡夺——阿伦特心目中的现代民主绝非每四年投一次选票的寡头代议制。",
+            "sources": [
+              {
+                "label": "SEP · Hannah Arendt §5",
+                "url": "https://plato.stanford.edu/entries/arendt/"
+              },
+              {
+                "label": "IEP · Hannah Arendt",
+                "url": "https://iep.utm.edu/hannah-arendt/"
+              }
+            ]
+          },
           "sections": []
         },
         {
           "id": "arendt:work:life-of-mind",
           "title": "精神生活",
-          "aliases": [],
+          "aliases": [
+            "The Life of the Mind"
+          ],
           "year": "1978",
-          "maturity": "guided",
-          "description": "考察与积极生活相对的“沉思生活”——思考、意志与判断，追溯思考何以能在危机时刻阻止人随波逐流地作恶。",
-          "attribution": "未完遗著，由玛丽·麦卡锡整理出版",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "阿伦特晚年全力倾注的未竟哲学总收官（1978 年身后出版第 1 卷《思考》与第 2 卷《意志》；第 3 卷《判断》尚未动笔而骤逝，后世学界常合参《康德政治哲学讲义》重构）。回转审视与《人的境况》“积极生活”对称的“沉思生活”，追问当外部世界一切道德习俗倒塌时，内心无声的自我思考与跨越党派的反思判断力如何阻止人作恶。",
+          "attribution": "未完遗著：第 1–2 卷由玛丽·麦卡锡整理于 1978 年出版；第 3 卷《判断》未成稿，参考 1970 年新学院讲演稿《康德政治哲学讲义》（罗纳德·贝纳编订，1982）",
+          "edition": "Harcourt Brace Jovanovich 1978 年两卷本（Vol. I: Thinking, Vol. II: Willing）；Lectures on Kant's Political Philosophy (Chicago 1982)",
+          "source": "https://plato.stanford.edu/entries/arendt/",
+          "catalog": "https://plato.stanford.edu/entries/kant-aesthetics/",
+          "readingNote": {
+            "title": "全书导读：艾希曼审判把政治理论家阿伦特重新拽回纯粹哲学——思考能产生善吗？不能，但它能阻挡人顺手作恶",
+            "summary": "从《人的境况》赞颂轰轰烈烈的公共行动，到晚年沉思“不动声色、甚至不生产任何实用结果的思考本身”，正是为了回答艾希曼留下的道德悬案。",
+            "location": "The Life of the Mind, Vols. I–II (1978) & Lectures on Kant's Political Philosophy (1982)",
+            "closeReading": "阿伦特在《思考》卷开篇明言促使她重新转向纯粹心灵能力的两个触发点：一是终于想通自己早年在《人的境况》写“积极生活”时一直悬置的另一半（沉思生活：思考、意志、判断三大彼此不可还原的自律心智官能）；二则是耶路撒冷审判上艾希曼令人战栗的“无思考”。但全书在结构上留下了永恒断章：第 1 卷《思考》借苏格拉底确立了思考“溶解现成教条”的破坏性防恶作用，第 2 卷《意志》剖析奥古斯丁与邓斯·司各脱发现“自由意志（面向未来选择的能力）”的喜悦与自由深渊，然而唯一能把孤立的思考者重新带回具体复数人世间的桥梁——第 3 卷《判断》——随她 1975 年突然辞世而悬在半空。",
+            "sources": [
+              {
+                "label": "SEP · Hannah Arendt §7",
+                "url": "https://plato.stanford.edu/entries/arendt/"
+              },
+              {
+                "label": "SEP · Kant's Aesthetics and Teleology",
+                "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "arendt:work:life-of-mind:sec:thinking-two-in-one",
+              "kind": "chapter",
+              "name": "第 1 卷《思考》·苏格拉底式“二合一”内在对话与反作恶防线",
+              "title": "《精神生活》第 1 卷《思考》·苏格拉底式“二合一”内在对话与反作恶防线",
+              "location": "Vol. I: Thinking, Chs. I–IV（尤其 §§16–19 苏格拉底与“二合一”）",
+              "text": "第 1 卷重返康德《纯粹理性批判》对**知性**（Verstand，追求可证实的认识“真理”）与**理性**（Vernunft，追问人生与存在“意义”）的划界，澄清**思考**既非掌握确定知识的科学工具，也不是柏拉图式的“高深智慧特权”——正因如此，最饱学之士往往最擅长自我欺骗，而最普通的公民也能保持清醒。阿伦特借《高尔吉亚篇》的**苏格拉底**揭示思考的本质结构：**“二合一”（two-in-one）的无声自我对话**——当我真正独自思考时，我内心早已裂解为发问的“我”与回答的“我自己”；因而“**我宁愿遭受不义，也绝不愿作不义之事**”并非高调道德说教，而是冷峻的生存利害：就算全天下没人知道，我总得回家与那个“同居在自己灵魂里的谋杀犯或骗子”日夜共处！尽管思考如珀涅罗珀织布般夜里拆毁白天一切陈规而不生产正统道德法典，但恰恰在“人人狂热换上新暴政规矩”的危机时刻，拒绝停止内在质询的少数人会坚决说“不”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/arendt/",
+              "readingNote": {
+                "title": "精读要点：思考（Thinking）的政治潜能恰恰在于“无用”且“拆毁冻结的概念”",
+                "summary": "为什么在平时风平浪静的时候，“二合一”的批判性思考似乎显得软弱又书生气，而在极权洗牌的一瞬间却成为唯一未被制度攻破的内在锚点？",
+                "location": "Vol. I: Thinking, §§16–19（苏格拉底三喻：牛虻、助产士、电鳐）",
+                "closeReading": "留意第 1 卷极为精密的三重辩证：1）**对“无思想之思考者”的批判**：把知识与思考混为一谈的学者极易沦为最忠诚的体制护法——只要提供足够精致复杂的理论，学者照样能够论证极权合理性（海德格尔本人 1933 年的教训就在眼前！）；真正的思考不断解冻僵固口号，让人无法安稳沉睡在习惯流言里；2）**“良心”（conscience）不是上帝发出的神秘律令，而是思考的副产品**：良心就是“即使全城的人都在做，我却无法忍受和干完这事的那个自己共眠一室”；3）**思考的局限于向判断力的过渡**：思考永远处理“看不见的抽象概念与不在场之物”，带有抽离世界（withdrawal from the world）的危险；要把抽象思考化作在具体政治历史十字路口看清眼前这桩事件是善是恶的能力，就必须依赖“判断”。",
+                "sources": [
+                  {
+                    "label": "SEP · Hannah Arendt §7",
+                    "url": "https://plato.stanford.edu/entries/arendt/"
+                  },
+                  {
+                    "label": "SEP · The Concept of Evil",
+                    "url": "https://plato.stanford.edu/entries/evil/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "arendt:work:life-of-mind:sec:judging-kant",
+              "kind": "chapter",
+              "name": "未竟第 3 卷《判断》与《康德讲义》·共通感与政治判断力",
+              "title": "《精神生活》未竟第 3 卷《判断》与《康德讲义》·共通感与政治判断力",
+              "location": "Postscriptum to Thinking / Lectures on Kant's Political Philosophy (1970/1982)",
+              "text": "在阿伦特计划写就的《判断》与她 1970 年《康德政治哲学讲义》中，她完成了一项 20 世纪最令人拍案叫绝的哲学挪用：她竟然略过康德《实践理性批判》充满强迫指令意味的“道德律”，径直把《判断力批判》第 1 部“审美判断”奉为康德**真正的未写出的政治哲学**！原因直击核心：在剧变与政治危机中，我们面对的总是绝无前例的**特殊事件**（particular），不可能靠把某个现成抽象普遍规则机械套上去做“规定判断”；唯有像评论一件前所未见的艺术品那样运用**反思判断力**（reflective judgment），从特殊事态出发寻找尚无现成法典的尺度，借康德 §40 所谓**“宽广的心胸”（enlarged mentality / 代表性思维）**在想象中去“拜访”尽可能多其他复数立场视角，向包含一切他者的**共通感**（sensus communis）发出邀请而非强迫证明：“这很美 / 这是绝对不义的罪行”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/arendt/",
+              "readingNote": {
+                "title": "精读要点：为何从“行动者（Actor）”转向“旁观者（Spectator）”？——阿伦特晚年关于判断力的未解张力",
+                "summary": "在《康德讲义》中，站在山顶冷眼观望法国大革命并生出历史热情的“世界旁观者”，似乎从先前《人的境况》手挽手下场奋斗的“复数行动者”手里抢走了主角位置。",
+                "location": "Lectures on Kant's Political Philosophy, Sessions 7–13（对照康德 KU §40 Ak. 5:293–296）",
+                "closeReading": "围绕阿伦特未竟的《判断》理论，当代阿伦特学界分成两派极具洞见的解读：1）**罗纳德·贝纳（Ronald Beiner）指出的“早期行动判断 vs 晚期旁观判断张力”**：早年《文化中的危机》（1961）借西塞罗把判断看作投身公共场域的**政治行动者**所需明智抉择；而晚年《康德讲义》却更突出像史学家或批评家那样的非党派**旁观者**站在事件之外才能看清整体意义、防止行动狂热堕入党派狭隘；2）**哈贝马斯与本哈比的推进与诘问**：阿伦特把审美趣味类比政治判断固然极其精妙地保护了“人类复数意见”不受哲学绝对真理暴政镇压，但她拒绝给“共通感”补充交往理性可论证性（validity claims），使得许多学者追问：如果面对顽固坚持“集中营很美”的纳粹趣味者，纯审美呼唤到底拿什么反驳他？这正是她去世前夕留给当代政治哲学的最后悬念。",
+                "sources": [
+                  {
+                    "label": "SEP · Hannah Arendt §7",
+                    "url": "https://plato.stanford.edu/entries/arendt/"
+                  },
+                  {
+                    "label": "SEP · Kant's Aesthetics and Teleology",
+                    "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+                  }
+                ]
+              }
+            }
+          ]
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "aristotle",
@@ -2691,94 +3083,430 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "ethics",
       "maturity": "deep",
-      "summary": "存在主义伦理学家与现代女性主义哲学的奠基人。波伏娃率先将存在主义的自由分析落地为具体社会处境中的伦理哲学，并在《第二性》中以“女人不是天生的，而是变成的”名言，系统揭露女性如何被历史与文化建构为男性的“绝对他者”。",
+      "summary": "存在主义伦理学的真正建立者与现代女性主义哲学的奠基大师。波伏娃早年便率先打破萨特早期绝对抽象自由的唯意志盲区，论证人的自由始终扎根于有血肉、受社会制约的“处境”中，并确立“要自己自由就必须同时意欲他人自由”的互认伦理学；在《第二性》中，她创造性改造黑格尔主奴辩证法与现象学方法，系统拆解生理决定论与文化神话如何把女性固化为次要的“绝对他者”，以“女人不是天生的，而是变成的”颠覆了千年性别本质主义。",
+      "scopeNote": "近数十年波伏娃研究推翻了将其仅视为“萨特思想追随者”的学术偏见，重新确立其独立哲学原创地位：早在 1943 年小说《她来过》（先于萨特《存在与虚无》刊出）与 1944 年哲学论文《皮洛士与昔涅阿斯》中，她便已聚焦“我的自由与他者处境如何相遇”；1947 年《模棱两可的伦理学》正面填充了存在主义的伦理空缺（后来她在回忆录《事物的力量》自省此书仍嫌抽象，遂催生历史社会落地之作）；1949 年《第二性》震动全球知识界，引发战后女性解放运动；1955 年撰写《梅洛-庞蒂与伪萨特主义》有力回击对存在主义的曲解；1970 年巨著《衰老》更将具身“他者”现象学推进到生命暮年的边缘化境遇。",
       "source": "https://plato.stanford.edu/entries/beauvoir/",
+      "additionalSources": [
+        {
+          "label": "SEP · Feminist Philosophy",
+          "url": "https://plato.stanford.edu/entries/feminist-philosophy/"
+        },
+        {
+          "label": "SEP · Feminist Perspectives on Sex and Gender",
+          "url": "https://plato.stanford.edu/entries/feminism-gender/"
+        },
+        {
+          "label": "SEP · Recognition",
+          "url": "https://plato.stanford.edu/entries/recognition/"
+        },
+        {
+          "label": "IEP · Simone de Beauvoir",
+          "url": "https://iep.utm.edu/simone-de-beauvoir/"
+        }
+      ],
+      "corpus": {
+        "note": "法文原典由巴黎伽利玛出版社（Éditions Gallimard）刊行：《皮洛士与昔涅阿斯》（Pyrrhus et Cinéas，1944）、《模棱两可的伦理学》（Pour une morale de l'ambiguïté，1947）、《第二性》（Le Deuxième Sexe，1949 年分上卷《事实与神话》Les faits et les mythes、下卷《生活经验》L'expérience vécue 两卷首刊）以及《衰老》（La Vieillesse，1970）。英译版引证须严防历史陷阱：H.M. Parshley 1953 年《第二性》英译本删改近百分之十五原著并抹平黑格尔、海德格尔与现象学术语，现今国际学界一律采用 **Constance Borde 与 Sheila Malovany-Chevallier 2009 年完整未删节英译本**（对照 Gallimard 法文原版卷编章节引证）。中文通行郑克鲁《第二性》法文直译全本、陶铁柱等译本及《模棱两可的伦理学》中译本。",
+        "references": [
+          {
+            "label": "SEP · Simone de Beauvoir 主条目",
+            "url": "https://plato.stanford.edu/entries/beauvoir/"
+          },
+          {
+            "label": "IEP · Simone de Beauvoir",
+            "url": "https://iep.utm.edu/simone-de-beauvoir/"
+          },
+          {
+            "label": "SEP · Feminist Perspectives on the Self",
+            "url": "https://plato.stanford.edu/entries/feminism-self/"
+          }
+        ]
+      },
+      "keywords": [
+        "模棱两可",
+        "处境自由",
+        "绝对他者",
+        "变成女人",
+        "互认解放"
+      ],
       "featuredWorkTitles": [
+        "皮洛士与昔涅阿斯",
+        "模棱两可的伦理学",
         "第二性",
-        "模棱两可的伦理学"
+        "衰老"
       ],
       "themes": [
         {
+          "id": "beauvoir:theme:situated-freedom",
+          "title": "处境自由与对抽象绝对自由的修正",
+          "guide": "针对早期萨特将自由极端等同于意识内在选择的绝对性（仿佛囚犯与自由人同样自由），波伏娃在《皮洛士与昔涅阿斯》至《第二性》不断辨明“本体论自由”（无法被剥夺的超越潜能）与“伦理/实践自由”（向未来敞开的真实行动空间）。制度压迫虽不能消灭人的内在意识，却能残酷封死人的处境出口，迫使自由陷于停滞的“内在性”。",
+          "workIds": [
+            "beauvoir:work:pyrrhus-cineas",
+            "beauvoir:work:ethics-of-ambiguity",
+            "beauvoir:work:coming-of-age"
+          ]
+        },
+        {
           "id": "beauvoir:theme:ambiguity-ethics",
-          "title": "模棱两可的存在主义伦理",
-          "guide": "人同时是自由筹划的主体与受制于肉身和他人的客体；真正的伦理在于承认这种“模棱两可”的处境，并认识到“想要自己自由，也必须想要他人自由”。",
+          "title": "模棱两可的存在主义伦理与互认自由",
+          "guide": "人类生存从根源上处于“模棱两可”（ambiguïté）的张力之中：人既是向未来投射意义的自由主体，又是会受伤、衰老并在他人视线中被物化的物质肉身。波伏娃拒绝躲入“绝对权威价值”或“万物虚无”，证明唯有承认这种撕裂张力并把“与他人自由的共在互认”设为行动前提，存在主义才能建构起负责任的伦理学。",
           "workIds": [
             "beauvoir:work:ethics-of-ambiguity"
           ]
         },
         {
           "id": "beauvoir:theme:second-sex",
-          "title": "女性作为他者与性别的社会建构",
-          "guide": "生物学差异本身并不决定女性的从属地位；正是家庭、教育、神话与经济依附的制度安排，把男性确立为普遍主体，将女性固化为停留在内在性中的“第二性”。",
+          "title": "女性作为“绝对他者”与主奴辩证法改造",
+          "guide": "在《第二性》中，波伏娃批判性改造黑格尔“主奴意识生死斗争”与列维-斯特劳斯的“自我/他者”二元结构：在民族、宗教或阶级对立中，“他者”关系尚且具有相互转换的对等性；唯独两性之间缺乏历史互认契约，男性独占了代表全人类的普遍“主体”与“绝对者”席位，而把女性固化为只按男性参照界定的次要、从属的“绝对他者”。",
           "workIds": [
             "beauvoir:work:second-sex"
           ]
         },
         {
-          "id": "beauvoir:theme:situated-freedom",
-          "title": "具身处境、解放条件与衰老经验",
-          "guide": "与萨特早期偏向抽象的绝对自由不同，波伏娃强调物质压迫与文化处境会切实压缩主体的行动空间，女性解放与尊严老去都依赖具体的经济独立与制度变革。",
+          "id": "beauvoir:theme:lived-gender-liberation",
+          "title": "“变成女人”、具身体验与解放条件",
+          "guide": "“女人不是天生的，而是变成的。”没有任何先天的染色体、子宫或心理本能把女性锁定为顺从花瓶；正是童年玩具、身体羞耻、婚姻家务分工与浪漫爱情神话，教会女孩以自我克制的“自欺”（自恋、爱恋、神秘主义）换取男权庇护。因此女性解放无法靠单人内在觉悟完成，必须变革经济独立、育儿制度与两性相互承认的物质处境。",
           "workIds": [
             "beauvoir:work:second-sex",
             "beauvoir:work:coming-of-age"
           ]
         }
       ],
+      "themeRelations": [
+        {
+          "from": "beauvoir:theme:situated-freedom",
+          "to": "beauvoir:theme:ambiguity-ethics",
+          "label": "伦理奠基",
+          "note": "因为我的行动本身构成了他人处境的“既定事实”，孤立的自我自由无法闭环自足，必须跃升为“意欲他人同样自由”的模棱两可伦理学。"
+        },
+        {
+          "from": "beauvoir:theme:ambiguity-ethics",
+          "to": "beauvoir:theme:second-sex",
+          "label": "历史落地",
+          "note": "《模棱两可的伦理学》仍带有抽象现象学伦理色彩；波伏娃旋即意识到必须切入压迫最深固的具体历史制度，遂在《第二性》全面解剖父权如何结构性剥夺女性超越性。"
+        },
+        {
+          "from": "beauvoir:theme:second-sex",
+          "to": "beauvoir:theme:lived-gender-liberation",
+          "label": "现象实证",
+          "note": "上卷拆穿“绝对他者”的生物学、精神分析与文学神话构造；下卷紧随其后，从童年、少女、婚姻、母亲到老年实证追踪女性如何一步步“变成女人”及如何突围。"
+        },
+        {
+          "from": "beauvoir:theme:situated-freedom",
+          "to": "beauvoir:theme:lived-gender-liberation",
+          "label": "晚年延伸",
+          "note": "处境自由与他者凝视的分析在晚年《衰老》中被推广至受现代经济与青春崇拜遗弃的老年人处境。"
+        }
+      ],
       "works": [
+        {
+          "id": "beauvoir:work:pyrrhus-cineas",
+          "title": "皮洛士与昔涅阿斯",
+          "aliases": [
+            "Pyrrhus et Cinéas"
+          ],
+          "year": "1944",
+          "maturity": "guided",
+          "description": "波伏娃公开发表的第一部哲学专论（1944 年 Gallimard 出版）。借普鲁塔克笔下征服狂皮洛士王与质疑“何必如此折腾”的谋士昔涅阿斯的著名对话切入，探讨行动意义究竟能否由死后不朽或“全人类”保证，首次独立提出“他人的存在不是我的地狱，而是我行动意义得以在世界上回响的必须伙伴”。",
+          "edition": "Gallimard 1944 年初版；英译收于《Philosophical Writings》（2004）",
+          "source": "https://plato.stanford.edu/entries/beauvoir/",
+          "catalog": "https://iep.utm.edu/simone-de-beauvoir/",
+          "readingNote": {
+            "title": "全篇导读：比《存在主义是一种人道主义》早两年写出的“我为何必须需要一个自由的他人”",
+            "summary": "当萨特在《存在与虚无》把人际关系描摹成无解的凝视厮杀时，波伏娃已在《皮洛士与昔涅阿斯》指出：唯有作为平等自由主体的他人，才使我的语言、事业与礼物不致落空。",
+            "location": "Pyrrhus et Cinéas, Parts I–II（1944）",
+            "closeReading": "这部精悍论文早已清晰显露出波伏娃独有的哲学指纹：1）第 1 部反驳昔涅阿斯的虚无主义犬儒提问（“既然征服完世界迟早要回来休息，何必出发？”）——人并非先设定一个静止终点再去移动，自由就是不停息地向未知筹划并把新起点留给后人；2）第 2 部直面主体间伦理核心难题：我虽然无法从意识内部“替他人做决定”，却恰恰是我创造了一切外在物质环境，决定了他人从哪块土地起步、能面对哪些开放的号召（appeal）！因此只有消除愚昧、饥饿与奴役，我的呼吁才可能得到自由同侪的回应——这直接孕育了《模棱两可的伦理学》和《第二性》。",
+            "sources": [
+              {
+                "label": "SEP · Simone de Beauvoir §2",
+                "url": "https://plato.stanford.edu/entries/beauvoir/"
+              },
+              {
+                "label": "IEP · Simone de Beauvoir",
+                "url": "https://iep.utm.edu/simone-de-beauvoir/"
+              }
+            ]
+          },
+          "sections": []
+        },
         {
           "id": "beauvoir:work:ethics-of-ambiguity",
           "title": "模棱两可的伦理学",
-          "aliases": [],
+          "aliases": [
+            "Pour une morale de l'ambiguïté",
+            "The Ethics of Ambiguity"
+          ],
           "year": "1947",
-          "maturity": "guided",
-          "description": "正面回应存在主义是否能建立伦理学的质疑，提出以互相承认自由为基石的处境伦理，并剖析认真者、虚无主义者与冒险家等逃避自由的典型心态。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "正面回答“存在主义绝望或虚无本体论能否建立起伦理学？”的纲领之作（1947 年 Gallimard 出版）。全书分三部及结论，拒绝把人类压扁为纯精神主体或纯自然物质，以人类内在的“模棱两可”为起点确立“意欲自己自由即同时意欲他人自由”的道德准则，并细致解剖从“亚人”到“认真者”的诸种自欺逃避与革命暴力背反。",
+          "edition": "Gallimard 1947 年法文原版（三部 + 结论）；英译 Bernard Frechtman (1948)",
+          "source": "https://plato.stanford.edu/entries/beauvoir/",
+          "catalog": "https://iep.utm.edu/simone-de-beauvoir/",
+          "readingNote": {
+            "title": "全书导读：萨特承诺写作却终生未竟的《伦理学》，为什么是由波伏娃率先写出来的？",
+            "summary": "萨特在《存在与虚无》结尾留下一句“我们将专门在另一部著作讨论伦理前景”，最终却未能定稿；波伏娃凭借对儿童发展、他人依附与政治残酷的敏锐感知填补了这一空白。",
+            "location": "Pour une morale de l'ambiguïté, Parts I–III & Conclusion（1947）",
+            "closeReading": "全书打破“存在主义只能是个人英雄主义”的长期误解：1）与克尔凯郭尔或卡夫卡不同，波伏娃将存在撕裂（既是创造价值的主体，又是被世界压碎的一段短暂血肉）视作伦理的必要土壤而非绝望原因——倘若人没有限制，道德行动便毫无份量；倘若人纯然受自然因果摆布，便更无从谈善恶；2）特别注意波伏娃对**孩童“认真世界”**的独到发生学剖析（这是萨特彻底忽略的维度）：每个成年人都是从把父母规矩奉为绝对真理的童年成长起来的，许多成人毕生赖在“认真主义”温床里拒绝承受成人自由的孤独责任；3）全书最后关于反抗暴政与牺牲的“行动二律背反”，至今仍是革命伦理与反殖哲学（如法农）对话的经典文本。",
+            "sources": [
+              {
+                "label": "SEP · Simone de Beauvoir §3",
+                "url": "https://plato.stanford.edu/entries/beauvoir/"
+              },
+              {
+                "label": "SEP · Existentialism",
+                "url": "https://plato.stanford.edu/entries/existentialism/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "beauvoir:work:ethics-of-ambiguity:sec:ambiguity-freedom",
+              "kind": "chapter",
+              "name": "第 1 编·模棱两可的人类境况与互认自由原则",
+              "title": "《模棱两可的伦理学》第 1 编·模棱两可的人类境况与互认自由原则",
+              "location": "Part I: Ambiguity and Freedom（Pour une morale de l'ambiguïté, I）",
+              "text": "第 1 编痛斥西方哲学史屡屡企图用抹平一端的办法掩盖人的**模棱两可**（ambiguïté）：唯心论把人想象成无肉身痛苦的绝对精神，唯物决定论把人当作物理齿轮，黑格尔“绝对精神”则将活生生个体的死亡和冤屈全部充公为世界历史进步的廉价垫脚石。波伏娃借蒙田与帕斯卡的传统指出：人既是一个**主权意识**（藉其存在使树木、山岳获得意义），同时又作为客观肉体受限于自然与死亡。她进一步严格切分两种自由：生而为人具备的**自然/本体论自由**（即使想放弃自由也在用自由放弃）不能自动让人活得有道德；唯有主动**意欲自己自由**（ vouloir se rendre libre），将其转化为朝向敞开未来的**道德自由**，伦理才成立。由此推出全书核心公理：因为没有任何一桩人类事业能脱离他人赋予的未来延续而免于荒谬，“要想把自己确立为自由，人便**必须同时意欲他人自由**”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/beauvoir/",
+              "readingNote": {
+                "title": "精读要点：“为何我自己的自由竟然需要别人的自由？”——从本体论“想要成为存在”到伦理转向“揭露世界”",
+                "summary": "波伏娃用“两种缺乏”和“揭露（disclosing）与占据（being）”的细腻区分，解决了萨特《存在主义是一种人道主义》中“替全人类立法”的突兀跳跃。",
+                "location": "Part I: Ambiguity and Freedom（1947）",
+                "closeReading": "精读第 1 编要看透波伏娃的精妙论证推演：1）**萨特“想要成为上帝”的自毁冲动如何化解？**《存在与虚无》说人人都徒劳想占有“自在存在”；波伏娃则敏锐指出，人还有第二种与存在打交道的方式——纯粹因“通过我的在场让世界显现为值得爱的事物（揭露存在，dévoiler l'être）”而感到喜悦（就像我即便永远买不起某片星海，也欣喜它因我凝视而闪烁！）；2）**为何压迫他人自由就同时在毁掉我自己的意义？**因为奴隶或文盲被剥夺了创造未来的能力后，我的存在就失去了一个能与我平等共鸣、继承并批评我筹划的活见证人；把我周围的人踩在泥里，我自己的成就也就沦落成没有回响的孤岛独白！",
+                "sources": [
+                  {
+                    "label": "SEP · Simone de Beauvoir §3",
+                    "url": "https://plato.stanford.edu/entries/beauvoir/"
+                  },
+                  {
+                    "label": "SEP · Recognition",
+                    "url": "https://plato.stanford.edu/entries/recognition/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "beauvoir:work:ethics-of-ambiguity:sec:bad-faith-types",
+              "kind": "chapter",
+              "name": "第 2 编·从“亚人”到“认真者”：逃避自由的五种存在姿态",
+              "title": "《模棱两可的伦理学》第 2 编·从“亚人”到“认真者”：逃避自由的五种存在姿态",
+              "location": "Part II: Personal Freedom and Others（Pour une morale de l'ambiguïté, II）",
+              "text": "第 2 编把成人道德困境回溯至**童年处境**与道德失败的五级阶梯。儿童生在一个由父母确立好是非善恶的“严肃现成世界”中，尚不承担自由抉择重负（正如在极端奴役和愚昧下丧失发声通道的受压迫者同样停留在近似前伦理的无知处境，但罪责归压迫者而不归受害者！）。一旦步入成年并惊觉神明与父母设下的绝对价值全无天然依据，人便常顺着五种虚假姿态逃离自由：**亚人**（sous-homme，麻木畏惧一切热情而沦为毫无主张的平庸旁观者）；**认真者**（homme sérieux，把金钱、政党、教会、传统当成高于人的现成“绝对偶像”，也是最危险的狂热官僚与屠夫温床）；**虚无主义者**（看穿偶像空洞后却否定一切存在意义，甚至以恐怖毁灭发泄失落）；**冒险家**（迷恋超越行动的快感却漠视他人命运，极易卖身投靠暴政）；以及**激情者**（passionné，将某个人或某件物当成唯一定锚，在占有狂热中同样抹杀他者自由）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/beauvoir/",
+              "readingNote": {
+                "title": "精读要点：从“认真者”（Serious Man）到“神秘主义/恋爱自欺”，第 2 编其实直接预演了《第二性》下卷的女性心理剖析",
+                "summary": "波伏娃极为严肃地指出：当被压迫者（例如中世纪农民或被隔离于受教育权之外的妇女）甚至无法想象“还存在别的活法”时，她们处于“无知”，并不构成道德自欺；唯有接触到解放契机却主动退缩回“认真者”怀抱，才变成真正的自欺。",
+                "location": "Part II: Personal Freedom and Others（童年处境与五种人物画像）",
+                "closeReading": "留意第 2 编两处对 20 世纪道德哲学极为宝贵的贡献：1）**严格区分“无力获知自由选项（奴隶/童稚处境）”与“明知自由却主动逃避（自欺/严重精神）”**：这彻底弥补了《存在与虚无》中“把所有底层顺从一概骂成自欺”的冷酷缺陷——波伏娃坚持必须追究压迫者刻意封锁教育与出路的制度责任；2）**“认真者”（the serious man）是通向极权官僚的真正温床**：注意对照阿伦特日后剖析艾希曼——认真者表面看似“最守法敬业、最崇敬崇高目标”，实质上却是在用既成偶像的权威抹去自己的自由思考责任；一旦偶像指令屠杀，认真者就会怀着虔诚的良心执行罪恶！",
+                "sources": [
+                  {
+                    "label": "SEP · Simone de Beauvoir §3",
+                    "url": "https://plato.stanford.edu/entries/beauvoir/"
+                  },
+                  {
+                    "label": "IEP · Simone de Beauvoir",
+                    "url": "https://iep.utm.edu/simone-de-beauvoir/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "beauvoir:work:ethics-of-ambiguity:sec:antinomies-action",
+              "kind": "chapter",
+              "name": "第 3 编·积极的模棱两可、压迫反抗与行动的二律背反",
+              "title": "《模棱两可的伦理学》第 3 编·积极的模棱两可、压迫反抗与行动的二律背反",
+              "location": "Part III: The Positive Aspect of Ambiguity §§1–5 & Conclusion",
+              "text": "第 3 编正面面对最残酷的现实政治难题：既然我必须尊重每个人的自由，但当暴君与压迫者蓄意剥夺他人自由、将民众当物般踩在脚下时，不反抗岂非成了共谋？波伏娃直言，自由绝不是抽离污浊世界的“纯粹灵魂审美姿态”（第 3 编第 1 章对知识分子犬儒旁观的批判），反抗压迫往往迫使人在两难中动用暴力手段——**自由为了保卫自由竟不得不一时压制敌人乃至牵连无辜者的自由**（第 3 章《行动的二律背反》）。与宣称“为了光明的共产主义未来，今日屠杀无辜全无罪过”的斯大林派正统决裂，波伏娃痛斥“拿遥远乌托邦的‘将来’当作无限透支‘当下’血肉生命的空头支票”（第 4 章《现在与将来》）：行动者绝不能用历史必然律替自己洗白良心，每一次不得已的政治暴力都必须作为永远无法抵消的道德污点与沉重创伤被具体承担，在“现在之真实”与“未来解放”间保持警醒。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/beauvoir/",
+              "readingNote": {
+                "title": "精读要点：驳斥“历史目的是手段的免罪金牌”——波伏娃对现代革命政治悲剧的清醒守望",
+                "summary": "没有哪种崇高政治哲学能帮你算出一道“牺牲多少当下生命换取未来幸福”的精准加减题；真正的政治责任就在“两难无可逃避、却又不敢麻木”的撕扯之中。",
+                "location": "Part III Chs. 1–5（重点 Ch. 2 解放斗争；Ch. 3 行动的二律背反；Ch. 4 现在与将来）",
+                "closeReading": "第 3 编与她同年写就的抵抗组织讨论几乎同步，展现了极罕见的政治哲学清明：1）**对功利主义政治计算与“历史目的论”的双重拒绝**：无论是自由主义功利计算“多数人幸福最大化”，还是黑格尔—马克思主义历史目的论“历史屠宰场终会结出硕果”，都在暗中假定存在某种超脱个人痛苦的天平可以把人当数字抵消；波伏娃坚持“每个具体存在者的当下生命都是不可还原的绝对价值”，所以哪怕为拯救百万人民而不得不牺牲十个人质，这依然构成必须被正视的悲剧与道德亏欠；2）**“现在”不能只沦为“将来”的脚手架**：政治艺术与伦理生活一样，都必须在每个具体当下就让自由与喜悦得以呼吸，而不得无限期推迟到遥远明天。",
+                "sources": [
+                  {
+                    "label": "SEP · Simone de Beauvoir §3",
+                    "url": "https://plato.stanford.edu/entries/beauvoir/"
+                  },
+                  {
+                    "label": "SEP · Existentialism",
+                    "url": "https://plato.stanford.edu/entries/existentialism/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "beauvoir:work:second-sex",
           "title": "第二性",
-          "aliases": [],
+          "aliases": [
+            "Le Deuxième Sexe",
+            "The Second Sex"
+          ],
           "year": "1949",
           "maturity": "deep",
-          "description": "现代女性主义的里程碑巨著。上卷从生物学、精神分析、历史唯物主义与文学神话剖析女性“他者”身份的形成，下卷细致呈现女性从童年到老年的生活经验与独立之路。",
-          "source": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/2nd-sex/introduction.htm",
-          "readingNote": null,
+          "description": "二十世纪最具震撼力与哲思深度的女性主义哲学经典（1949 年 Gallimard 分两卷刊行）。全书横跨存在主义现象学、黑格尔主奴承认辩证法、生物学、精神分析、历史唯物主义、人类学神话及细致入微的生命现象学实录，彻底回答“女人是什么？”，将性别从所谓自然命运还原为历史与制度建构的“第二性”处境。",
+          "edition": "Gallimard 1949 年两卷（I: Les Faits et les Mythes; II: L'Expérience vécue）；Borde & Malovany-Chevallier 2009 完整英译本",
+          "source": "https://plato.stanford.edu/entries/beauvoir/",
+          "catalog": "https://iep.utm.edu/simone-de-beauvoir/",
+          "readingNote": {
+            "title": "全书导读：为什么不能只读第 2 卷那句“女人不是天生的，而是变成的”，而忽略第 1 卷庞大严密的哲学立论？",
+            "summary": "许多通俗读法把《第二性》看成社会学女性百科，却漏掉了其贯穿两卷的核心存在主义骨架：男权体系如何系统性地把人类共同面临的“肉身死亡与内在性负担”全部甩给女性独自背负。",
+            "location": "Le Deuxième Sexe, Tome I & Tome II（Gallimard 1949）",
+            "closeReading": "全书双卷结构构成“拆解外部建构”与“解剖内在经验”的完美对称：上卷《事实与神话》先在哲学导言中运用“主奴辩证法”定性女性之“绝对他者”地位，继而逐一驳斥生物学宿命论、弗洛伊德精神分析中心主义与恩格斯经济简化论，最后穿行历史与文学剖析男性想象中矛盾的“永恒女性”神话；下卷《生活经验》则用令人窒息的现象学细笔追踪一个女孩如何从小时候跟男孩几乎相同的身体自由出发，在家庭、学校、经期、性初体验、婚姻、母职和年老的漫长历练中逐渐内化从属身份，并在最终给出独立解放与两性彼此承认为平等主体的可能图景。",
+            "sources": [
+              {
+                "label": "SEP · Simone de Beauvoir §4",
+                "url": "https://plato.stanford.edu/entries/beauvoir/"
+              },
+              {
+                "label": "SEP · Feminist Philosophy",
+                "url": "https://plato.stanford.edu/entries/feminist-philosophy/"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "beauvoir:work:second-sex:sec:woman-as-other",
               "kind": "chapter",
-              "name": "导言：男性为主体，女性为绝对他者",
-              "title": "《第二性》导言：男性为主体，女性为绝对他者",
-              "location": "第1卷导言",
-              "text": "波伏娃借助黑格尔主奴辩证法指出，在多数群体冲突中“他者”关系是相互的，唯独两性之间缺乏这种对等，男性把自身设为标准人类，女性则被定义为相对的、次要的“第二性”。",
+              "name": "第 1 卷导言·男性为普遍主体，女性为“绝对他者”",
+              "title": "《第二性》第 1 卷导言·男性为普遍主体，女性为“绝对他者”",
+              "location": "Tome I, Introduction（Gallimard 1949）",
+              "text": "全书开篇借黑格尔《精神现象学》的主奴辩证法与列维-斯特劳斯的“自我/他者”范畴切开千年铁幕：人类意识本能地倾向于把“他者”（l'Autre）设为对立面来确立“主体/同一”（l'Un）；然而在村落间、阶级间或民族与犹太人/非裔冲突中，**他者性从来都是相互可逆的**（旅行者走出本乡立刻在异乡人眼里沦为“他者”，弱势民族也总有反抗并把统治者视为野蛮他者的时刻）。**唯独两性之间打破了这种互惠对称**：男性从不以“男人和女人一样是有性别的存在”自居，而是直接自封为中立普遍的人类标准本身（正如亚里士多德称“女性因其缺乏某些质性而有别于标准人”）；“**他是主体，他是绝对者；她是他的他者**”。究其深因，女性不像无产阶级或受压迫民族那样聚居并保有先在集体认同，而是分散依附在男性父亲与丈夫的家庭里，既有生殖与经济依赖，又往往受诱惑靠“逃避自由风险、坐享被供养的内在性（immanence）”而与压迫共谋。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/beauvoir/",
+              "readingNote": {
+                "title": "精读要点：波伏娃怎样通过改造黑格尔“主奴辩证法”，解释为何两性压迫比阶级剥削更隐蔽顽固？",
+                "summary": "黑格尔说奴隶因为害怕死亡交出自由而成了奴隶，最终又借劳动翻盘为主人；可在两性关系里，女性甚至从未共同经历过一场公开对等宣战的“生死斗争”！",
+                "location": "Tome I, Introduction（对比黑格尔《精神现象学》第 4 章 A 节）",
+                "closeReading": "导言短短二十余页奠定了当代承认政治与女性主义理论的总框架：1）**对“女人味（eternal feminine）”唯名论与本质论的双重批判**：波伏娃既否定“女人天生具有神秘母性本质”的保守说教，也反对“既然人人平等那根本就不存在所谓‘女人’”的肤浅自由主义否认——虽没有永恒女本质，但“女人”作为被压迫的现实现象学处境无比真实地存在；2）**“共谋（complicity）”难题的精微刻画**：为什么黑格尔认为奴隶会在劳动中觉醒，而许多女性却安于甚至保卫传统从属地位？波伏娃直言，自由不仅意味着尊严，也伴随高风险的焦虑与生存重担；父权体制用婚姻保障、物质供养和浪漫崇拜作为诱饵，诱使女性把作为主体的“超越性”交易出去、沦为安心停在家庭里的“内在性”——因此解放不仅要反抗外部男权制度，还须穿透女性自身避难于依附的诱惑。",
+                "sources": [
+                  {
+                    "label": "SEP · Simone de Beauvoir §4",
+                    "url": "https://plato.stanford.edu/entries/beauvoir/"
+                  },
+                  {
+                    "label": "SEP · Recognition",
+                    "url": "https://plato.stanford.edu/entries/recognition/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "beauvoir:work:second-sex:sec:destiny-myths",
+              "kind": "chapter",
+              "name": "第 1 卷第 1–3 编·三大命运论批判与“永恒女性”神话",
+              "title": "《第二性》第 1 卷第 1–3 编·三大命运论批判与“永恒女性”神话",
+              "location": "Tome I, Partie I (Destin, Chs. 1–3) & Partie III (Mythes, Chs. 1–3)",
+              "text": "上卷用三连击彻底击碎把女性压迫推卸给“自然、潜意识或经济铁律”的三套决定论神话：**第 1 章《生物学材料》**毫不讳言雌性哺乳动物在孕育期承受更大物种负荷，却用存在主义铁律反击：“身体并不是一件事物，而是一种**处境**”（le corps est une situation）：体力较弱、经期或分娩只有在“一个把狩猎战斗奉为最高价值、却无视照料劳动或缺少避孕工具的社会价值体系”里才变成矮人一等的诅咒；脱离社会评价尺度，“大自然并不承认什么低等性别”。**第 2 章**批判弗洛伊德把女性心理缩成“阴茎嫉妒”（她指出小女孩羡慕的不是那块肉体器官，而是该器官在家庭与文化里享有的男性特权！）。**第 3 章**反驳恩格斯《家庭、私有制和国家的起源》把两性压迫完全还原为青铜器发明与私有制出现。继第 2 编追溯史前至现代的法律经济从属史后，**第 3 编《神话》**（细读蒙泰朗、劳伦斯、克洛岱尔、布勒东与司汤达）揭露男性借文学构造出互相矛盾的“女神/妖妇、圣母/魔女”幻象，把自身对死亡与肉身的恐惧投射给女性。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/beauvoir/",
+              "readingNote": {
+                "title": "精读要点：从“身体不是事物，而是处境”看波伏娃既反生物决定论、又不脱离血肉身体（反纯文本主义）的独到平衡",
+                "summary": "波伏娃既不像早期激进派那样假装“两性身体完全没差别”，也决不允许任何人用生理差异为政治不平等盖章合理化。",
+                "location": "Tome I, Partie I Chs. 1–3（生物学、精神分析、历史唯物主义）& Partie III",
+                "closeReading": "注意第 1 卷对当代性别研究极有启发的三重辨析：1）**“身体即处境”的 fenomenological 含义**：借自梅洛-庞蒂与萨特的身体现象学，这意味着生理机能（如身高、肌力、受孕能力）当然真实存在并影响行动条件，但“客观身体差异”本身根本没有社会等级含义——正是人类社会的法律、分工与医疗技术（如现代育婴与避孕科技）决定了“生理差异”究竟是沉重的奴役还是无伤大雅的生命背景；2）**向历史唯物主义发出反诘**：为什么有了私有制以后，被奴役的家内附庸偏偏是女人而不是相反？不结合人类寻求“他者”承认的意识存在结构，单纯生产工具变迁解释不了男权制为何跨越不同经济形态长存。",
+                "sources": [
+                  {
+                    "label": "SEP · Simone de Beauvoir §4",
+                    "url": "https://plato.stanford.edu/entries/beauvoir/"
+                  },
+                  {
+                    "label": "SEP · Feminist Perspectives on Sex and Gender",
+                    "url": "https://plato.stanford.edu/entries/feminism-gender/"
+                  }
+                ]
+              }
             },
             {
               "id": "beauvoir:work:second-sex:sec:not-born-woman",
               "kind": "chapter",
-              "name": "女人不是天生的，而是变成的",
-              "title": "《第二性》女人不是天生的，而是变成的",
-              "location": "第2卷第1部第1章",
-              "text": "以著名的论断破除性别本质主义：没有任何生理、心理或经济命运规定女性在社会中呈现的形象，而是整个文明的教化过程塑造出所谓“女性气质”。",
+              "name": "第 2 卷第 1 编·“女人不是天生的，而是变成的”",
+              "title": "《第二性》第 2 卷第 1 编·“女人不是天生的，而是变成的”",
+              "location": "Tome II, Partie I (Formation), Ch. 1 L'enfance 至 Ch. 4（Gallimard 1949）",
+              "text": "下卷开卷第一句成为 20 世纪最震耳欲聋的哲学宣言：**“女人不是天生的，而是变成的（On ne naît pas femme: on le devient）。任何生物的、心理的或经济的宿命都无法决定人类雌性在社会中所呈现出的形态；正是整个文明整体，中介着制造出这一介于男性与阉人之间、被称作‘女性的’（féminin）中间产物。”**（Tome II, Partie I Ch. 1）从婴儿时期不分男女平等抓取世界的主体冲动起步，波伏娃用精细的发育现象学记录社会如何一步步完成“性别驯化”：小男孩在成长中被鼓励爬树冒险、忍痛独立以证明超越性（以身体为掌控世界工具），而女孩却被早早交付洋娃娃、被教导要安静端庄、受凝视并取悦他人——直至青春期月经与乳房发育突然到来，在缺乏尊严教育的羞耻感中，女孩第一次惊恐体会到自己的身体“在他人眼中成了等待被消费或被窥视的异物肉体”，从而被迫学习把自我分成“主体”与“被观察的客体”。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/beauvoir/",
+              "readingNote": {
+                "title": "精读要点：从波伏娃的“变成女人（devenir femme）”到朱迪斯·巴特勒的“性别操演（performativity）”",
+                "summary": "当代酷儿与性别理论几乎公认《第二性》第 2 卷开篇点燃了“生理性别（sex）vs 社会性别（gender）”的革命，但波伏娃与巴特勒之间仍存在关键理论分歧。",
+                "location": "Tome II, Partie I Chs. 1–3（童年、少女与性初体验）",
+                "closeReading": "精读此编宜把波伏娃和后继者巴特勒放在同一张对照桌上：1）**法文“on le devient”的微妙含义**：“变成”（devenir）绝非只是一句“女人完全被社会洗脑当木偶”，也不只是一句“你可以早上随便选自己想扮什么性别”；它既包含了外在文明体制的强力塑形，又包含主体自身在既定处境里的持续接纳与再生产；2）**巴特勒《性别麻烦》的激进推进与张力**：巴特勒高度赞誉这句名言打破了自然与文化的边界，但她批评波伏娃或许仍保留了一丝前语言的“存在主义主体/自由意识”或既定生理雌性底板（sex），进而主张连“生理性别”本身也是规范话语反复操演凝固出来的效果；而捍卫波伏娃的现象学者（如 Toril Moi、Sara Heinämaa）则反驳：保留具体的、有血肉疼痛与处境阻力的“身体即处境”，反而避免了后结构主义沦为脱离物质痛苦的纯粹话语游戏。",
+                "sources": [
+                  {
+                    "label": "SEP · Simone de Beauvoir §4",
+                    "url": "https://plato.stanford.edu/entries/beauvoir/"
+                  },
+                  {
+                    "label": "SEP · Feminist Perspectives on Sex and Gender",
+                    "url": "https://plato.stanford.edu/entries/feminism-gender/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "beauvoir:work:second-sex:sec:situation-liberation",
+              "kind": "chapter",
+              "name": "第 2 卷第 2–4 编及结论·处境、自欺正当化与独立女性",
+              "title": "《第二性》第 2 卷第 2–4 编及结论·处境、自欺正当化与独立女性",
+              "location": "Tome II, Parties II–IV (Situation, Justifications, Vers la libération) & Conclusion",
+              "text": "第 2 编《处境》冷峻剖析婚姻、母职、社交与卖淫怎样系统性封锁成年女性的行动出路：把家务与养育锁死为“无报酬私人天职”，本质上是剥夺女性作为创造性“工作”（praxis）进入公共历史空间的资格——在“母亲”章中，波伏娃痛切打破“天然神圣母爱神话”，指出被迫放弃自我生活而只能借孩子代偿人生野心的母亲，往往反过来在窒息控制中折磨孩子与自己。随后第 3 编《正当化》揭示女性在无力直接掌握世界时借以自欺的三种悲哀代偿路径：**自恋者**（把自己供作镜中完美偶像）、**恋爱者**（幻想借彻底臣服某位伟大男性来分享他的绝对超越性——却一旦被抛弃便瞬间坠入虚无）与**神秘主义者**（在宗教狂喜中追寻绝对情人）。直到第 4 编《走向解放》（《独立女性》）与《结论》，波伏娃沉重提醒：仅仅拿到“有工作的法律权利”还远远不够（经济独立女性仍在双倍负担与审美凝视里挣扎），真正破除奴役唯有重构社会劳动分工、保障避孕与堕胎自主，使男女双双跨过主人与他者的互噬，彼此在“手足情谊”（fraternité）中互认为自由主体。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/beauvoir/",
+              "readingNote": {
+                "title": "精读要点：波伏娃并不贬低母职或女性身体，她揭穿的是“被当成唯一强制命运且与公共事业截然互斥的制度枷锁”",
+                "summary": "《第二性》常常被保守派或误读者指责为“厌女与讨厌做母亲”——细读第 6 章与第 14 章立刻发现，波伏娃猛烈抨击的从来不是母性本身，而是把母职浪漫化成剥夺女性独立经济与人格的骗局。",
+                "location": "Tome II, Partie II Chs. 5–6, Partie III Chs. 11–13, Partie IV Ch. 14 & Conclusion",
+                "closeReading": "第 2 卷后半部的哲学锋芒至今毫无褪色：1）**对“爱情神圣化”的祛魅**（第 12 章《恋爱中的女人》）：当男子在爱情中仍保留着他在科学、政治与艺术中向外开拓的宇宙，他只需把女人当作“生活的安歇点”；可若女人从小被剥夺了创造自身事业的信心，她就极容易犯致命错误——把某个有缺陷的凡人男人捧作赐予她存在意义的神明，最终必然在沉重期望的落空中共同窒息；2）**“独立女性”的双重撕裂与社会主义女性主义视野**（第 14 章与结论）：如果一个工作女性回到家仍须独自承担全部家务并保持“顺从女人味”来换取男性接受，她便被扯成了两半；因此自由主义形式平权绝不足够，必须彻底革新托育体制、劳动结构与两性欲望伦理。",
+                "sources": [
+                  {
+                    "label": "SEP · Simone de Beauvoir §4",
+                    "url": "https://plato.stanford.edu/entries/beauvoir/"
+                  },
+                  {
+                    "label": "SEP · Feminist Perspectives on the Self",
+                    "url": "https://plato.stanford.edu/entries/feminism-self/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "beauvoir:work:coming-of-age",
           "title": "衰老",
-          "aliases": [],
+          "aliases": [
+            "La Vieillesse",
+            "The Coming of Age",
+            "Old Age"
+          ],
           "year": "1970",
           "maturity": "guided",
-          "description": "延续《第二性》的现象学与社会批判视角，剖析现代社会如何边缘化老年人并遮蔽衰老的具身处境。",
-          "readingNote": null,
+          "description": "波伏娃晚年与《第二性》并肩矗立的另一部百科全书式现象学—社会批判巨著（1970 年 Gallimard 出版）。正像成年男人合谋把女性沉默成“他者”一样，崇尚青春与生产力的现代资本主义社会通过“阴谋般的沉默”把老年人剥夺为无用且隐形的另一类“他者”；书中冷峻剖析老人如何在他人突如其来的凝视里被撞击出无法适应的异己身体感。",
+          "edition": "Gallimard 1970 年法文原版（La Vieillesse，两编八章）",
+          "source": "https://plato.stanford.edu/entries/beauvoir/",
+          "catalog": "https://iep.utm.edu/simone-de-beauvoir/",
+          "readingNote": {
+            "title": "全书导读：如果说性别“他者”是半个人类的处境，那么“衰老”则是几乎所有人终将亲历的“内在陌生化”",
+            "summary": "从内部感觉看，一个七十岁老人的自我意识并不觉得自己老成了怪物；恰恰是从外面镜子与年轻旁人怜悯或嫌弃的眼神里，“衰老”作为一个不可逆的处境猛烈击中了我。",
+            "location": "La Vieillesse, Parties I–II（1970）",
+            "closeReading": "《衰老》是检验波伏娃哲学一贯性的最佳晚年文献：1）**对“在世衰老”现象学的原创贡献**：延续萨特“为他存在”与梅洛-庞蒂身体图式，波伏娃指出衰老有着惊人的时间错位——不像童年是向未来敞开，衰老在生理上锁死了重新开始的时间地平，然而社会经济（强制退休后贫苦无依的老人与养老院抛弃）把本该有尊严的生命暮年进一步贬损为彻底无用废物；2）**晚年的激进政治总结**：全书结尾得出比《第二性》更尖锐的社会主义结论——一旦社会把人一生价值仅仅绑定在青壮年创造剩余价值的“工具效用”上，当工具磨损时人就必然被当成垃圾抛弃；因此要想不让老年成为绝望悲剧，必须彻头彻尾改造人一生受教育、工作与参与公共生活的制度格局。",
+            "sources": [
+              {
+                "label": "SEP · Simone de Beauvoir §5",
+                "url": "https://plato.stanford.edu/entries/beauvoir/"
+              },
+              {
+                "label": "SEP · Feminist Philosophy",
+                "url": "https://plato.stanford.edu/entries/feminist-philosophy/"
+              }
+            ]
+          },
           "sections": []
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "bentham",
@@ -11312,69 +12040,514 @@ window.philosophyAtlasData = {
       "dates": "1813–1855",
       "era": "nineteenth",
       "domain": "mind",
-      "maturity": "catalog",
-      "summary": "现代存在主义的伟大先驱与黑格尔体系最锋利的反叛者。克尔凯郭尔怒斥宏大客观体系遗忘了具体、孤独、必须独自做出抉择的“单个个人”，以化名写作深刻剖析审美、伦理与宗教人生三阶段、自由眩晕中的焦虑以及超越理性计算的“信仰之跃”。",
+      "maturity": "deep",
+      "summary": "现代存在主义的奠基先驱与黑格尔思辨体系最锋利的反叛者。面对 19 世纪德国观念论将时间生成与个体生死消融进“绝对精神”概念演进的宏大叙事，克尔凯郭尔坚持真理必须向具体、孤独且无可替代地抉择自身的“单个个人”（den Enkelte）敞开。他首创“多重假名”与“间接沟通”的复调写作策略，层层剖开审美、伦理与宗教三种生存境界间的质性断裂、自由面前的眩晕“焦虑”，以及“自我即自身关联的关系”之绝望辩证法，深刻重塑了海德格尔、雅斯贝尔斯、萨特与现代神学。",
+      "scopeNote": "克尔凯郭尔全部著作在文体与署名前后高度自觉分层，不可将假名作者立场径直等同于克氏本人：1841 年赴柏林聆听晚年谢林批判黑格尔“否定哲学”的讲座后（起初欣喜于谢林重提“现实性”概念，旋即不满其流于神智学体系而返丹麦），于 1843–1846 年间以维克托·埃雷米塔、沉默者约翰内斯、哥本哈根守望者维吉利乌斯、约翰内斯·克里马库斯等假名展开“第一阶段美学—哲学写作”（同期亦以本名刊行《造就性讲道》以示双轨并进）；1846 年遭遇《海盗报》舆论围攻后转向直言批判丹麦国教体制世俗化的后期基督教写作，1849 年启用更高阶假名“反克里马库斯”（Anti-Climacus，意为高于克氏自身灵性境地的理想基督徒尺度）著成《致死的疾病》与《基督教的操练》，并于 1854–1855 年创办《瞬间》刊物正面决裂丹麦路德宗国家教会。",
       "source": "https://plato.stanford.edu/entries/kierkegaard/",
+      "additionalSources": [
+        {
+          "label": "SEP · Existentialism",
+          "url": "https://plato.stanford.edu/entries/existentialism/"
+        },
+        {
+          "label": "SEP · Faith",
+          "url": "https://plato.stanford.edu/entries/faith/"
+        },
+        {
+          "label": "IEP · Søren Kierkegaard",
+          "url": "https://iep.utm.edu/kierkega/"
+        }
+      ],
+      "corpus": {
+        "note": "丹麦语权威批判全集为哥本哈根大学克尔凯郭尔研究中心编纂、丹麦皇家图书馆文本门户托管的 55 卷本《索伦·克尔凯郭尔全集》（Søren Kierkegaards Skrifter，简称 **SKS**，含正文卷与注释卷 K：**SKS 2–3** 收《非此即彼》、**SKS 4** 收《恐惧与颤栗》《哲学片段》《焦虑的概念》、**SKS 7** 收《最后的非科学附言》、**SKS 11** 收《致死的疾病》）。国际学界通行同时标注 **SKS 卷页** 与普林斯顿大学出版社 Howard V. Hong & Edna H. Hong 夫妇英译全集（Kierkegaard's Writings，简称 **KW**：*EO 1–2* = KW III–IV，*FT* = KW VI，*CA* = KW VIII，*CUP 1* = KW XII.1，*SUD* = KW XIX）。中文通行京不假、林宏涛、翁绍军、王齐等译本。",
+        "references": [
+          {
+            "label": "SEP · Søren Kierkegaard 主条目",
+            "url": "https://plato.stanford.edu/entries/kierkegaard/"
+          },
+          {
+            "label": "哥本哈根大学 SKC · SKS 全集卷次与总目录",
+            "url": "https://teol.ku.dk/skc/english/sks-table-of-contents/"
+          },
+          {
+            "label": "哥本哈根大学 · 索伦·克尔凯郭尔研究中心（SKC）",
+            "url": "https://teol.ku.dk/skc/"
+          }
+        ]
+      },
       "keywords": [
-        "个体生存",
-        "人生三阶段",
-        "焦虑与绝望",
-        "信仰之跃"
+        "单个个人",
+        "间接沟通",
+        "伦理悬置",
+        "主观性即真理",
+        "绝望辩证法"
+      ],
+      "featuredWorkTitles": [
+        "非此即彼",
+        "恐惧与颤栗",
+        "最后的非科学附言",
+        "致死的疾病"
       ],
       "themes": [
         {
-          "id": "kierkegaard:theme:three-stages",
-          "title": "个体抉择与人生三阶段",
-          "guide": "人生不是靠客观概念推导出来的，而是靠主体决断跨越的：从追逐新奇的“审美阶段”，经承担责任的“伦理阶段”，跃入直面绝对者的“宗教阶段”。",
+          "id": "kierkegaard:theme:indirect-communication",
+          "title": "多重假名策略与间接沟通",
+          "guide": "克尔凯郭尔认定，关于“如何生存”的伦理与宗教真理绝不是可像数学定理那样由教师直接灌输给旁观者的客观命题；只要读者仍躲在第三人称知识鉴赏态度中，任何说教都会蜕变成“世界史谈资”。唯有借彼此冲突的假名人物以戏剧化、反讽与自我解构的方式呈现生活视域，方能把抉择重担秘密交还给读者自己。",
           "workIds": [
             "kierkegaard:work:either-or",
-            "kierkegaard:work:fear-and-trembling"
+            "kierkegaard:work:fear-and-trembling",
+            "kierkegaard:work:postscript",
+            "kierkegaard:work:sickness-unto-death"
+          ]
+        },
+        {
+          "id": "kierkegaard:theme:three-stages",
+          "title": "人生三境界与伦理的目的论悬置",
+          "guide": "人生并非沿黑格尔概念阶梯自动推进，而是由彼此质性断裂的三重存在境界构成：在追逐新奇快感中逃避承诺与自我的“审美境界”、在承担公共责任与普遍道德律中自我选择的“伦理境界”，以及在亚伯拉罕献祭以撒中冲破普遍伦理（das Sittliche）、以“单个个人”绝对面对绝对者的“宗教境界”。",
+          "workIds": [
+            "kierkegaard:work:either-or",
+            "kierkegaard:work:fear-and-trembling",
+            "kierkegaard:work:postscript"
+          ]
+        },
+        {
+          "id": "kierkegaard:theme:anti-hegel-subjectivity",
+          "title": "反黑格尔体系与“主观性即真理”",
+          "guide": "针对黑格尔及其丹麦门徒海贝格、马滕森把历史与基督教统统收编进无矛盾思辨系统的野心，约翰内斯·克里马库斯尖锐区分客观知识积累与存在性占有（appropriation）：思辨哲学建造了宏伟逻辑宫殿却忘记建造者本身是个必死的有限存在者；在涉及永恒幸福的生存追问上，决定性的不是抽象“所思何物”，而是主体怀着无限热情“如何去活”。",
+          "workIds": [
+            "kierkegaard:work:postscript",
+            "kierkegaard:work:concept-of-anxiety"
           ]
         },
         {
           "id": "kierkegaard:theme:anxiety-despair",
-          "title": "焦虑、绝望与信仰之跃",
-          "guide": "焦虑是“自由的眩晕”，绝望是“不愿成为自己或妄图靠自己成为自己”的致死之病；借亚伯拉罕献祭以撒揭示信仰超越普遍伦理的荒谬张力。",
+          "title": "焦虑、绝望与自我关联的关系",
+          "guide": "焦虑与通常指向具体危险物的害怕不同，它是原初自由凝视自身无限可能性时爆发的“自由的眩晕”；而《致死的疾病》更把人界定为有限与无限、时间与永恒、自由与必然的辩证综合——自我并非现成实体，而是“自我关联的关系”并由设立它的力量所建立；逃避成为自己或狂妄拒斥依赖，正是潜伏在人性深处的致死绝望。",
           "workIds": [
-            "kierkegaard:work:fear-and-trembling",
+            "kierkegaard:work:concept-of-anxiety",
             "kierkegaard:work:sickness-unto-death"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "kierkegaard:theme:indirect-communication",
+          "to": "kierkegaard:theme:three-stages",
+          "label": "方法铺展",
+          "note": "克尔凯郭尔不以哲学教授身份立论，而是让“A”、维尔海姆法官、沉默者约翰内斯各自充分发声，使审美、伦理与宗教三境界的内部困境从内部自行暴露。"
+        },
+        {
+          "from": "kierkegaard:theme:three-stages",
+          "to": "kierkegaard:theme:anti-hegel-subjectivity",
+          "label": "体系爆破",
+          "note": "既然伦理的普遍性无法消化宗教的绝对个体性，黑格尔企图用“调解”（Vermittlung）消弭矛盾便宣告破产，“主观性即真理”正是对“非此即彼”抉择跳跃的理论升华。"
+        },
+        {
+          "from": "kierkegaard:theme:anti-hegel-subjectivity",
+          "to": "kierkegaard:theme:anxiety-despair",
+          "label": "存在深化",
+          "note": "撤除一切客观系统担保后，主体在面对自由深渊时必然陷入“焦虑”，而在自身关系失去平衡与奠基时显露为或隐或显的“绝望”。"
+        },
+        {
+          "from": "kierkegaard:theme:indirect-communication",
+          "to": "kierkegaard:theme:anxiety-despair",
+          "label": "假名升格",
+          "note": "后期反克里马库斯从审美试探转入对基督教完美尺度的严峻心理解剖，将存在分析推向“在上帝面前的绝望即罪”的终极诊断。"
+        }
+      ],
       "works": [
         {
           "id": "kierkegaard:work:either-or",
           "title": "非此即彼",
-          "aliases": [],
+          "aliases": [
+            "Enten - Eller",
+            "Either/Or"
+          ],
           "year": "1843",
-          "maturity": "guided",
-          "description": "以多重化名对比享乐审美人生（唐璜与诱惑者日记）与忠诚伦理人生，呼唤读者做出无法旁观的生存选择。",
+          "maturity": "deep",
+          "description": "克尔凯郭尔假名写作的宏大开篇（1843 年 2 月由虚构“编者”维克托·埃雷米塔署理出版）。全书刻意不设统一结论，而是让沉溺美感与反讽的青年“A”的手稿（第 1 卷）与深信婚姻、职责及持续自我选择的维尔海姆法官的长信（第 2 卷）隔空交锋，并在书末附上一篇令人意外的乡村牧师讲道，悄悄打破法官自足伦理的乐观幻象。",
+          "edition": "SKS 2–3；英译 Hong 版 KW III–IV（EO 1–2）",
+          "source": "https://teol.ku.dk/skc/english/sks-table-of-contents/",
           "catalog": "https://plato.stanford.edu/entries/kierkegaard/",
-          "readingNote": null,
-          "sections": []
+          "readingNote": {
+            "title": "全书导读：为什么编者维克托·埃雷米塔最终宣布“谁也没有赢得辩论”？",
+            "summary": "许多读者把第 2 卷维尔海姆法官的长信误当成克尔凯郭尔本人的道德答案——殊不知全书结构从“审美 vs 伦理”的二选一末尾已经埋下宗教裂缝。",
+            "location": "Enten - Eller I–II（SKS 2:5–422, SKS 3:5–355；KW III–IV）",
+            "closeReading": "理解这部双卷奇书，必须看清其“套娃式反讽结构”：1）第 1 卷由“A”整理出零碎格言、莫扎特《唐璜》论、悲剧观、“轮作法”以及据说从别处抄来的《诱惑者日记》，呈现审美阶段如何从盲目感官享乐滑向自我孤立的冷静算计与终极厌倦；2）第 2 卷法官致信苦劝“A”作出“非此即彼”的根本抉择——不是选甲或选乙，而是首次把“好与坏”的责任尺度引入生命、在历史连续性中“选择自己”；3）但法官自以为婚姻与市民义务已能圆满收编全部欲望与忧郁时，书末《最后通牒》却以“在上帝面前我们永远有错”这一狂喜而严峻的命题暗示：单靠自我立法与市民伦理仍不足以治愈人深处的罪疚与分裂，直接预告了《恐惧与颤栗》。",
+            "sources": [
+              {
+                "label": "SEP · Søren Kierkegaard §3–4",
+                "url": "https://plato.stanford.edu/entries/kierkegaard/"
+              },
+              {
+                "label": "SKC · SKS 2–3 目录对照",
+                "url": "https://teol.ku.dk/skc/english/sks-table-of-contents/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "kierkegaard:work:either-or:sec:aesthetic-stage",
+              "kind": "chapter",
+              "name": "第 1 卷·“A”的审美生存：《间奏》《轮作》与《诱惑者日记》",
+              "title": "《非此即彼》第 1 卷·“A”的审美生存：《间奏》《轮作》与《诱惑者日记》",
+              "location": "SKS 2:11–422（重点《轮作法》271–289，《诱惑者日记》291–422）；KW III / EO 1:17–445",
+              "text": "第 1 卷并非简单的享乐主义宣言，而是精密展示**审美阶段**（the aesthetic）从直接肉欲向反思性逃避的崩解轨迹：开篇《间奏》（Diapsalmata）以撕裂的警句吐露存在厌倦（“你结婚会后悔，不结婚也会后悔”）——凡追求瞬间新鲜刺激之人终将撞上**无聊**之墙（SKS 2:35–47）。为此，《轮作法》（Crop Rotation）提出一套极其狡黠的生存防御术：既然外在更换伴侣与风景总会疲劳，聪明的美学者便转而“耕作自己的记忆与忘却”，拒绝一切长期承诺（友谊、婚姻、公职）以保留玩弄可能性的绝对自由（SKS 2:275–289）。在《诱惑者日记》中，约翰内斯甚至不再满足于肉体占有，而是像雕塑家般把少女科迪莉亚的心灵塑造成“恰在他彻底掌控却立刻主动撤身”的审美艺术品——一旦现实到来，诗意即告死亡，暴露出审美主义把他人与自身都掏空为纯粹幻象的深刻绝望。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+              "readingNote": {
+                "title": "精读要点：审美阶段的真正定义不是“爱艺术”，而是“拒绝承担连续性的自我抉择”",
+                "summary": "在克尔凯郭尔词典里，“审美”不仅指唐璜式的肉欲逐猎，更涵盖高雅清高、玩世反讽与袖手旁观——凡把人生当成外在境遇或情绪体验而拒绝对自己负责者皆属审美。",
+                "location": "SKS 2:11–422（《间奏》《轮作法》《诱惑者日记》）",
+                "closeReading": "精读第 1 卷要破除把“审美者”肤浅等同于花花公子的误解：1）**直接审美 vs 反思审美**：莫扎特笔下的唐璜象征毫不反思的纯音乐欲望冲击（1003 位西班牙情人的神话），而《诱惑者日记》里的约翰内斯几乎是个清心寡欲的冷静策划师——他享受的是“在想象中品味可能性”而非肉身占有，正反映 19 世纪德国浪漫派（施莱格尔）无限反讽抽空现实的病灶；2）**审美即绝望的本质**：如第 2 卷法官点破的，只要人把生命意义寄托于自己无法掌控的“外在条件”（青春、才华、偶遇的诗意），即便表面风光得意，其底层存在早已被绝望穿透——因为他从来没有以自由意志“赢得自己”。",
+                "sources": [
+                  {
+                    "label": "SEP · Søren Kierkegaard §3",
+                    "url": "https://plato.stanford.edu/entries/kierkegaard/"
+                  },
+                  {
+                    "label": "IEP · Søren Kierkegaard",
+                    "url": "https://iep.utm.edu/kierkega/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "kierkegaard:work:either-or:sec:ethical-choice",
+              "kind": "chapter",
+              "name": "第 2 卷·维尔海姆法官的伦理抉择与《最后通牒》",
+              "title": "《非此即彼》第 2 卷·维尔海姆法官的伦理抉择与《最后通牒》",
+              "location": "SKS 3:13–332（《平衡论》153–314，《最后通牒》317–332）；KW IV / EO 2:5–354",
+              "text": "第 2 卷中，“B”（维尔海姆法官）写出两封长信力图把“A”从审美悬浮拉回现实大地。针对“伦理是否扼杀热情与美感？”的质疑，法官在《婚姻的审美有效性》论证：瞬间迷恋随时间流逝，唯有通过**决断与承诺**在日复一日的忠诚中把自然之爱转化为伦理历史，爱情才真正获得时间厚度（SKS 3:15–151）。在核心名篇《审美与伦理在人格养成中的平衡》里，法官更直指黑格尔“调解”（mediation）仅适用于抽象思想范畴——在真实生命里，不存在靠冷眼旁观而自动达成的“既此又彼”，人必须面对**非此即彼**的绝对抉择（SKS 3:155–175）：这种抉择并非凭空创造自己，而是在**忏悔中承担起自己既定的历史与过失，从而以绝对方式“选择自己”**（SKS 3:205–240）。然而第 2 卷并不止于乐观市民道德：书末法官转寄了一位日德兰半岛牧师的布道《最后通牒》，提出“在上帝面前我们永远有错”才会令爱获得解放，暗中瓦解了法官关于人类能凭道德自律自足的信念。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+              "readingNote": {
+                "title": "精读要点：“选择自己”不是发明任意人格，而是萨特式自由选择之前更深沉的“历史承接”",
+                "summary": "与后来激进存在主义常误读的不同，维尔海姆法官强调自由选择并非“从零自造”，而是在愧疚与责任中接纳具体血肉与社会处境。",
+                "location": "SKS 3:153–332（SKS 3:163–215 论选择自己与绝对者；317–332《最后通牒》）",
+                "closeReading": "注意法官“伦理观”的双重张力，这是后来哲学史争论的焦点：1）**对康德与黑格尔的融合与局限**：法官既受康德“绝对职责”启发，又吸纳黑格尔《法哲学原理》的伦理生活（Sittlichkeit——天职、婚姻、友谊），因此把伦理视为将个体特殊性与社会普遍义务相统一的和谐家园（这也正是阿尔拉斯代尔·麦金泰尔等后世学者认为克尔凯郭尔未给出客观理性理由来偏爱伦理而非审美的争议所在）；2）**自足伦理的破口**：牧师在《最后通牒》点破——若人与挚爱或世界算总账时永远在斤斤计较“究竟谁对谁错”，关系便永无安宁；唯有在无限者面前承认自己“永远亏欠”，人才能摆脱自我辩护的焦虑。然而如果伦理的普遍义务本身竟与绝对者直接碰撞又当如何？这便引爆了《恐惧与颤栗》。",
+                "sources": [
+                  {
+                    "label": "SEP · Søren Kierkegaard §4",
+                    "url": "https://plato.stanford.edu/entries/kierkegaard/"
+                  },
+                  {
+                    "label": "SKC · SKS 3 目录",
+                    "url": "https://teol.ku.dk/skc/english/sks-table-of-contents/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "kierkegaard:work:fear-and-trembling",
           "title": "恐惧与颤栗",
-          "aliases": [],
+          "aliases": [
+            "Frygt og Bæven",
+            "Fear and Trembling"
+          ],
           "year": "1843",
+          "maturity": "deep",
+          "description": "假名“沉默者约翰内斯”（Johannes de silentio）的震世辩证抒情作（1843 年 10 月与《重覆》同日出版）。自认并不拥有信仰的“诗人与辩证家”反复凝视《创世记》第 22 章亚伯拉罕携独子以撒赴摩利亚山献祭的恐怖叙事，借此彻底拆穿当代市民教会把信仰庸俗化为廉价温情的虚伪，并在《三大难题》中正面挑战黑格尔“普遍高于特殊”的伦理体系。",
+          "edition": "SKS 4:97–209；英译 Hong 版 KW VI（FT:1–123）",
+          "source": "https://teol.ku.dk/skc/english/sks-table-of-contents/",
+          "catalog": "https://plato.stanford.edu/entries/kierkegaard/",
+          "readingNote": {
+            "title": "全书导读：约翰内斯不是赞美狂热暴力，而是在逼问“究竟是什么把亚伯拉罕和谋杀犯区分开？”",
+            "summary": "全书贯穿一个令所有理性伦理学发抖的边界追问：一旦超越普遍道德规范，“信仰骑士”与疯狂的杀子凶手在客观外貌上竟完全不可分辨！",
+            "location": "Frygt og Bæven（SKS 4:97–209；KW VI:1–123）",
+            "closeReading": "切忌脱离作者“沉默者约翰内斯”的双重反讽读这部书：1）全书不断重复一个隐含背景——当时哥本哈根体面牧师照本宣科颂扬“信心之父亚伯拉罕”，却完全抹去了其中“按照伦理这正是谋杀亲生骨肉”的刺痛与绝望！约翰内斯故意站在“信仰门外”用最冷峻的辩证法迫使听众看清：你要么坦白“亚伯拉罕不过是个被幻觉驱使的谋杀犯”（康德《纯然理性界限内的宗教》正是如此判决！），要么必须承认存在一条无法被任何伦理普遍律例消化的“个体与绝对者之间的绝对关系”；2）同时学界亦有“秘密书信说”读法：克氏在退婚雷吉娜后借亚伯拉罕重思自己“是否可能靠荒谬信心重新赢回有限尘世之爱”。",
+            "sources": [
+              {
+                "label": "SEP · Søren Kierkegaard §4–5",
+                "url": "https://plato.stanford.edu/entries/kierkegaard/"
+              },
+              {
+                "label": "SEP · Faith",
+                "url": "https://plato.stanford.edu/entries/faith/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "kierkegaard:work:fear-and-trembling:sec:resignation-faith",
+              "kind": "chapter",
+              "name": "《契合》《颂词》与“无限弃绝骑士” vs “信仰骑士”",
+              "title": "《恐惧与颤栗》契合、颂词与“无限弃绝骑士” vs “信仰骑士”",
+              "location": "SKS 4:105–148（《序曲》《颂词》《心灵的预先吐露》）；KW VI:9–53",
+              "text": "在开篇《契合》（Attunement）以四组变奏想象亚伯拉罕如何为不让以撒失掉信仰而宁可自诬为“嗜血偶像崇拜者”之后，约翰内斯于《心灵的预先吐露》精确剖出两个最易混淆的灵性动作（SKS 4:123–148）：**无限弃绝**（infinite resignation）虽需巨大精神勇毅，却仍是人类纯靠自身意愿即可办到的哲学运动——例如青年爱上公主却知永无可能，便果断将尘世之爱升华为永恒思念而与世界绝望和解；而**信仰骑士**（knight of faith）却做着一种看似荒谬的双重运动：他既已彻底作好无限弃绝、真刀真枪举起献祭以撒之刃，却同时毫不犹豫地相信“凭着荒谬，上帝将在今生今世把以撒还给我”——他在外面看上去竟像个平平无奇的税务官般安然享受日常有限生命（SKS 4:133–144）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+              "readingNote": {
+                "title": "精读要点：从“悲剧英雄”到“信仰骑士”，为何多出一道令理性无解的深渊？",
+                "summary": "悲剧英雄（如为希腊舰队献祭女儿的阿伽门农）因服从更高的国家伦理义务而能赢得全城悲悯的眼泪；信仰骑士则毫无普遍盾牌可躲，孤绝无泪。",
+                "location": "SKS 4:123–153（KW VI:27–60）",
+                "closeReading": "注意约翰内斯极其严格的三层对照：1）**悲剧英雄（Agamemnon / Jephthah / Brutus）仍停留在伦理内部**：他们牺牲亲生骨肉是为了拯救城邦或遵守对神明/国家的公法誓言，因此哪怕剧痛欲绝，整个共同体都能完全理解并歌颂其牺牲；2）**无限弃绝是哲学家与斯多亚的最高境界**，本质上是退守内心永恒城堡，放弃对有限现实（以撒、爱、历史）的指望；3）**信仰的“双重运动”**（凭藉荒谬，而非低智商轻信）：之所以称“凭藉荒谬”（i Kraft af det Absurde），不是指它“违背逻辑形式矛盾”，而是指超越一切人类可能性的计算与经验预测，坚信在死亡与放弃之后，有限尘世依然能在上帝手中被归还（对比《尼各马可伦理学》与后世德里达《死亡的礼物》对此节的深度重读）。",
+                "sources": [
+                  {
+                    "label": "SEP · Søren Kierkegaard §5",
+                    "url": "https://plato.stanford.edu/entries/kierkegaard/"
+                  },
+                  {
+                    "label": "SEP · Faith",
+                    "url": "https://plato.stanford.edu/entries/faith/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "kierkegaard:work:fear-and-trembling:sec:teleological-suspension",
+              "kind": "chapter",
+              "name": "三大难题·“伦理的目的论悬置”、绝对义务与沉默",
+              "title": "《恐惧与颤栗》三大难题·“伦理的目的论悬置”、绝对义务与沉默",
+              "location": "SKS 4:148–209（Problema I 148–159, II 160–171, III 172–207）；KW VI:54–120",
+              "text": "书的核心部分《三大难题》（Problemata I–III）直接把批判矛头指向黑格尔《法哲学原理》的伦理实体主义（das Sittliche）。**难题一**追问“是否存在伦理的目的论悬置？”（SKS 4:148–159）：按黑格尔哲学，**伦理即普遍**，个体唯一的任务就是废除自己的特殊任性而融进普遍之中；可若果真如此，亚伯拉罕在摩利亚山的行为在伦理上便只剩下“企图谋杀”一途。信仰的悖论恰恰在于：**单个个人（den Enkelte）高于普遍**——这不是因为伦理无效，而是伦理本身被一个更高的神圣目的暂时“悬置”（teleological suspension）。**难题二**（SKS 4:160–171）进一步澄清：所谓“对上帝的绝对义务”绝不能被降格为“遵守社会伦理就等于服从上帝”的同义反复，否则人在宗教中根本从未真正与活的上帝相遇。**难题三**（SKS 4:172–207）则解释亚伯拉罕为何必须保持可怕的**沉默**：语言本属于普遍的公共理解领域，而亚伯拉罕的试炼无可向撒拉、以撒或世界用一般理由辩明——一旦开口诉苦求怜，他便已坠回伦理而背离信仰。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+              "readingNote": {
+                "title": "精读要点：“目的论悬置”究竟是否定道德，还是重新安置“个体优先于系统”？",
+                "summary": "悬置（suspension）不是废除（abolition）：正因为亚伯拉罕深爱以撒并深知父亲对儿子的神圣伦理责任，献祭才令人恐惧与颤栗；若没有伦理约束，这便只剩野蛮残忍。",
+                "location": "SKS 4:148–209（KW VI:54–122）",
+                "closeReading": "围绕《三大难题》爆发了横跨两世纪的激烈哲学交锋：1）**对黑格尔“道德（Moralität）vs 伦理（Sittlichkeit）”的逆向打击**：黑格尔斥责只顾“主观良心孤立自决”是罪恶的温床（《法哲学原理》§140），坚持只有嵌入家庭、市民社会与国家法制的普遍伦理才是真理；约翰内斯反击道：若“单个个人”不能直接立于绝对者面前并质询一切既定社会体制与集体共识，那么任何抗拒群体狂热的先知良心与个体尊严就统统失去了存在论根基；2）**康德、阿伦特与勒维纳斯的追问**：勒维纳斯在《专名》质疑克尔凯郭尔是否以神秘主义暴力冷落了以撒的面孔与他者伦理；而支持者指出约翰内斯反复标明“亚伯拉罕不能为自己找到任何外在见证，只能在恐惧颤栗中承担全责”，绝不给宗教狂热分子发“合法屠杀通行证”。",
+                "sources": [
+                  {
+                    "label": "SEP · Søren Kierkegaard §4–5",
+                    "url": "https://plato.stanford.edu/entries/kierkegaard/"
+                  },
+                  {
+                    "label": "SEP · Georg Wilhelm Friedrich Hegel",
+                    "url": "https://plato.stanford.edu/entries/hegel/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "kierkegaard:work:concept-of-anxiety",
+          "title": "焦虑的概念",
+          "aliases": [
+            "Begrebet Angest",
+            "The Concept of Anxiety"
+          ],
+          "year": "1844",
           "maturity": "guided",
-          "description": "深入解剖亚伯拉罕献祭以撒的震撼叙事，提出“伦理的目的论悬置”与孤独的“信仰骑士”形象。",
-          "source": "https://en.wikisource.org/wiki/Selections_from_the_writings_of_Kierkegaard/Fear_and_Trembling",
-          "readingNote": null,
+          "description": "假名“哥本哈根的守望者维吉利乌斯”（Vigilius Haufniensis）撰写的存在心理学杰作（1844 年 6 月，仅晚于《哲学片段》四天出版），副题“对原罪这一教义问题的心理学导论”。开篇严厉批判黑格尔把质变与运动混入逻辑必然性，转而剖析原初天真状态中“梦想着的精神”面对自由无限可能性而产生的“自由的眩晕”——焦虑，直接奠定 20 世纪海德格尔“畏”（Angst）与萨特自由眩晕的理论基石。",
+          "edition": "SKS 4:307–461；英译 Reidar Thomte / Hong 版 KW VIII（CA:1–162）",
+          "source": "https://teol.ku.dk/skc/english/sks-table-of-contents/",
+          "catalog": "https://plato.stanford.edu/entries/kierkegaard/",
+          "readingNote": {
+            "title": "全书导读：区分“害怕”（Furcht）与“焦虑”（Angst）——为什么说自由先在“可能性的深渊”里令自己发晕？",
+            "summary": "焦虑的对象不是某种外在猛兽或灾祸，而恰恰是“什么也不是”（nothingness）——即人突然意识到“自己竟能选择善恶与自我毁灭”的自由潜能本身。",
+            "location": "Begrebet Angest, Intro & Chs. I–V（SKS 4:309–461；KW VIII:9–162）",
+            "closeReading": "全书构成了从古典心理哲学向现代存在主义的关键枢纽：1）**对原罪与“质性飞跃”（qualitative leap）的辩护**：既拒斥佩拉纠式忽视罪的历史重力，也反对机械遗传决定论——“第一宗罪”和每个人犯下的罪一样，都不是靠黑格尔“量变到质变”自动滑落，而是靠瞬间无法推演的自由飞跃发生；2）**焦虑作为“既爱又恨的诱惑”（sympathetic antipathy）**：人在尚不知善恶的无辜状态里听见“不可吃禁果”的禁令时，“禁令本身”唤醒了人身上沉睡的“我能够”之自由可能性，犹如俯瞰悬崖边缘既感眩晕恐惧又隐约被深渊吸引；3）**第 5 章“作为借信仰拯救的焦虑”**：唯有不被有限尘世安稳或无精神麻木（spiritlessness）麻醉，敢于跟随焦虑这一严厉教师彻底烧尽对自身小算盘的幻想，自由才能转向信仰。海德格尔在《存在与时间》§40 脚注（SZ 190）盛赞此书对焦虑的现象学洞见无人能及。",
+            "sources": [
+              {
+                "label": "SEP · Søren Kierkegaard §5",
+                "url": "https://plato.stanford.edu/entries/kierkegaard/"
+              },
+              {
+                "label": "SKC · SKS 4 目录",
+                "url": "https://teol.ku.dk/skc/english/sks-table-of-contents/"
+              }
+            ]
+          },
           "sections": []
+        },
+        {
+          "id": "kierkegaard:work:postscript",
+          "title": "最后的非科学附言",
+          "aliases": [
+            "Afsluttende uvidenskabelig Efterskrift",
+            "Concluding Unscientific Postscript"
+          ],
+          "year": "1846",
+          "maturity": "deep",
+          "description": "克尔凯郭尔最核心的哲学大部头著作（1846 年 2 月，假名约翰内斯·克里马库斯，原计划作为假名写作阶段总收官之作）。全书篇幅是其承接对象《哲学片段》（约百页）的五倍以上，正面迎战黑格尔客观逻辑体系、19 世纪历史批判圣经学与基督教思辨调解论，系统阐发“主观性即真理”“存在无法构成体系”“宗教性 A 与宗教性 B（悖论基督教）”等存在主义经典命题。",
+          "edition": "SKS 7:1–573；英译 Hong 版 KW XII.1（CUP 1:1–630）与 XII.2 注释卷",
+          "source": "https://teol.ku.dk/skc/english/sks-table-of-contents/",
+          "catalog": "https://plato.stanford.edu/entries/kierkegaard/",
+          "readingNote": {
+            "title": "全书导读：所谓“非科学”（uvidenskabelig）不是反科学常识，而是拒斥黑格尔式“绝对知识科学”",
+            "summary": "克里马库斯自称“幽默家”，故意用一本比正文厚五倍的“附言”反讽大体系家：关于“如何成为基督徒或一个真实存在的人”，你越追求客观确定，离存在真理就越远。",
+            "location": "Afsluttende uvidenskabelig Efterskrift（SKS 7:1–573；CUP 1:1–630）",
+            "closeReading": "把握这部厚重杰作的脉络须紧扣全书架构：第 1 部迅速拆解“客观问题”（无论靠历史文献考据、教会传统权威还是黑格尔逻辑思辨去证明基督教真实性，顶多得出永无止境的“近似值”，而人不可能把永恒托付在“大概有九成把握”之上）；于是第 2 部彻底转向“主观问题”（一个具体有死的个人究竟如何怀着无限热情与之建立生死攸关的关系）。正因如此，本书不仅奠定现代存在主义对主体性与荒谬悖论的哲学表达，更在《末尾第一说明》首次由克尔凯郭尔实名现身承认所有假名著作，却同时恳请读者“引述假名时务必注明该假名自身而非克氏本名”。",
+            "sources": [
+              {
+                "label": "SEP · Søren Kierkegaard §4–5",
+                "url": "https://plato.stanford.edu/entries/kierkegaard/"
+              },
+              {
+                "label": "SKC · SKS 7 目录",
+                "url": "https://teol.ku.dk/skc/english/sks-table-of-contents/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "kierkegaard:work:postscript:sec:truth-is-subjectivity",
+              "kind": "chapter",
+              "name": "第 2 部第 2 篇第 2 章·反黑格尔体系与“主观性即真理”",
+              "title": "《最后的非科学附言》第 2 部第 2 篇第 2 章·反黑格尔体系与“主观性即真理”",
+              "location": "SKS 7:103–228（重点 173–228；“主观性即真理” 182ff）；CUP 1:109–251（198ff）",
+              "text": "克里马库斯在此发起存在主义对黑格尔《大逻辑》与历史哲学的总清算：承接莱辛名言“历史的偶然真理绝不可能成为永恒理性真理的证明”与雅各比对体系的警惕，他提出两项著名的矛盾律：**“逻辑体系是可能的，但存在体系是不可能的”**（SKS 7:105–120）——因为只有上帝能站在完结位置俯瞰历史，而任何活着思考的哲学家本人正在时间生成之中，他只能借抽象思维把流变的存在凝固成死板概念（仿佛建起大理石宫殿自己却住在旁边的狗舍）。继而，在核心命题**“主观性即真理”**（Sandheden er Subjektivitet，SKS 7:182–228）中，他重塑“真理”定义：对于几何学或物理事实而言，客观符合或许够用；但对于伦理与宗教存在问题，关键全在于主体的激情内化方式——“在无限热情下怀抱客观不确定性牢牢持守”，这便是苏格拉底式的最高真理与信仰定义（SKS 7:186）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+              "readingNote": {
+                "title": "精读要点：彻底驳正常见误读——“主观性即真理”绝不是“凡你相信的就都对”的相对主义！",
+                "summary": "克里马库斯以著名的“异教徒祈祷 vs 庸常基督徒祈祷”对比证明：他谈的根本不是数学事实随意编造，而是涉及存在价值时主体投身其中的真切方式。",
+                "location": "SKS 7:173–228（异教徒与教堂祈祷对照 SKS 7:184 / CUP 1:201）",
+                "closeReading": "读懂这一名言必须拆穿两重流行错解：1）**并非认识论任意主义**：克里马库斯紧接着又提出互补命题“主观性即非真理”（罪状态下的主观脱离真理，SKS 7:189–195），说明客观真理虽非单靠理性即可锁定，主体却不可在妄想中自造上帝；2）**“什么”（What）与“如何”（How）的错位检验**：SKS 7:184 举出震聋发聩的对照——甲站在所谓“真上帝”的教堂里却满心机械敷衍地向假偶像祈祷，乙在异教庙宇中怀着无限诚挚与热情向假偶像祈祷，到底哪一边有更多真理？真理站在满怀无限热情的“如何”一边！正是在存在投入的“如何”上，苏格拉底面对死亡不知灵魂是否不朽却押上全部生命去追问，比一切嘴上背诵天国教条却毫无生命震动的教授更接近永恒真理。",
+                "sources": [
+                  {
+                    "label": "SEP · Søren Kierkegaard §5",
+                    "url": "https://plato.stanford.edu/entries/kierkegaard/"
+                  },
+                  {
+                    "label": "SEP · Existentialism",
+                    "url": "https://plato.stanford.edu/entries/existentialism/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "kierkegaard:work:postscript:sec:indirect-religiousness",
+              "kind": "chapter",
+              "name": "第 2 部第 2 篇第 4 章·间接沟通与宗教性 A / 宗教性 B",
+              "title": "《最后的非科学附言》第 2 部第 2 篇第 4 章·间接沟通与宗教性 A / 宗教性 B",
+              "location": "SKS 7:229–560（幽默与宗教性 A/B 504–533）；CUP 1:251–616（555–586）",
+              "text": "后半部借评论“同时代丹麦文学”（即克氏自己先前的假名系列）阐明**双重反思与间接沟通**的必然性（SKS 7:73–80, 229–273）：关于生命抉择的沟通绝非“结果”的汇报，而是一门让接收者独自面对生存张力的“艺术”。在此基础上，克里马库斯在全书最精微的宗教哲学分辨中切出**宗教性 A**（Religiousness A，内在性宗教，即《非此即彼》牧师或苏格拉底式意识到自身在永恒者面前的无能、受苦与普遍愧疚）与**宗教性 B**（Religiousness B，悖论宗教，即狭义基督教）之间的深渊（SKS 7:505–533）：在宗教性 A 中，永恒仍然隐居在人内心深处的回忆可能性之中，人靠痛苦自我消融接近上帝；但在宗教性 B 中，“永恒者本身竟在特定历史时间点降生为会死的具体个人”，理性不再只是撞到未知墙，而是直面“绝对悖论”（不仅超越理性理解，而且在时间历史中令理智感到冒犯），使信仰必须穿透罪与冒犯的可能才能站立。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+              "readingNote": {
+                "title": "精读要点：为什么说在宗教性 A 与 B 之间，正藏着海德格尔、萨特“世俗存在主义”的分水岭？",
+                "summary": "许多现代存在主义者吸纳了克里马库斯对个人抉择、痛苦、内化与反体系的哲学剖析（乃至宗教性 A 的自我审视），却明确停步在宗教性 B 的“道成肉身悖论”门槛之前。",
+                "location": "SKS 7:504–533（CUP 1:555–586）",
+                "closeReading": "留意全书最后如何把“三境界”细化为极精密的阶梯结构（包含反讽作为审美与伦理间的边界、幽默作为伦理与宗教间的边界）：1）克里马库斯本人明确自居为“非基督徒的幽默家”——他用极其犀利的理性界定“成为基督徒究竟难在哪里”，恰恰反讽了哥本哈根城里“出生受洗就自然算基督徒”的民族懒惰；2）“反讽”（irony）能拆穿日常世俗的虚假重要感却滞留于戏谑，“幽默”（humor）则已透视人类有限努力的普遍滑稽而贴近宗教门槛，却仍未跨越罪与恩典的决断；3）20 世纪辩证神学家卡尔·巴特从中汲取“上帝与人之间无限质的区别”，而世俗存在主义（萨特、加缪）则接过“荒谬面前无可依赖的抉择勇气”并把上帝留作空位。",
+                "sources": [
+                  {
+                    "label": "SEP · Søren Kierkegaard §2 & §5",
+                    "url": "https://plato.stanford.edu/entries/kierkegaard/"
+                  },
+                  {
+                    "label": "SEP · Faith",
+                    "url": "https://plato.stanford.edu/entries/faith/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "kierkegaard:work:sickness-unto-death",
           "title": "致死的疾病",
-          "aliases": [],
+          "aliases": [
+            "Sygdommen til Døden",
+            "The Sickness unto Death"
+          ],
           "year": "1849",
-          "maturity": "guided",
-          "description": "深刻的存在心理学杰作，把自我界定为“自我关联的关系”，层层解剖绝望的各种隐秘形态。",
-          "source": "https://forage.com/kierkegaard/sickness-unto-death/kierkegaard-sickness-unto-death.pdf",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "克尔凯郭尔后期假名“反克里马库斯”（Anti-Climacus）的心理—存在论巅峰杰作（1849 年 7 月，署名克氏本人“出版者”）。紧扣《约翰福音》拉撒路故事，深刻指出人类精神真正的“致死之病”既非肉体死亡也非外在苦难，而是自我内部永恒分裂却无法靠自我销毁逃避的**绝望**（Fortvivlelse）；全书以极为严密的辩证结构分析自我建构与绝望诸形态。",
+          "edition": "SKS 11:113–242；英译 Hong 版 KW XIX（SUD:1–131）",
+          "source": "https://teol.ku.dk/skc/english/sks-table-of-contents/",
+          "catalog": "https://plato.stanford.edu/entries/kierkegaard/",
+          "readingNote": {
+            "title": "全书导读：为什么作者在 1849 年要从“克里马库斯”倒反为“反克里马库斯”（Anti-Climacus）？",
+            "summary": "“Anti-”在丹麦语中此处非指“反对”，而是“先于/高于”（犹如前于克里马库斯的更高标准）：作者立于完全成熟基督教尺度，毫不留情地解剖人类灵魂最隐秘的伪装。",
+            "location": "Sygdommen til Døden（SKS 11:113–242；KW XIX:1–131）",
+            "closeReading": "作为西方现代心理学与存在分析绕不开的奇书，《致死的疾病》的冷峻之处在于完全剥掉了感伤浪漫外衣：1）日常以为只有垂头丧气想自杀才算“绝望”，而反克里马库斯证明恰恰是那些神采飞扬、事业顺遂却从未觉醒自己是精神存在者的人，往往正浸泡在最深、最危险的“不知自己处于绝望中的绝望”里；2）全书第 1 篇用纯粹人类学—结构辩证法剖析“自我是什么”及绝望的对称病理，第 2 篇则骤然加上“在上帝面前”（for Gud）这一神学维度，揭示绝望绝非纯心理疾病，而是与自我建立者关系破裂的“罪”。",
+            "sources": [
+              {
+                "label": "SEP · Søren Kierkegaard §5",
+                "url": "https://plato.stanford.edu/entries/kierkegaard/"
+              },
+              {
+                "label": "SKC · SKS 11 目录",
+                "url": "https://teol.ku.dk/skc/english/sks-table-of-contents/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "kierkegaard:work:sickness-unto-death:sec:self-relation",
+              "kind": "chapter",
+              "name": "第 1 篇 A·“自我即自身关联的关系”与三重辩证综合",
+              "title": "《致死的疾病》第 1 篇 A·“自我即自身关联的关系”与三重辩证综合",
+              "location": "SKS 11:129–137；KW XIX / SUD:13–21",
+              "text": "开篇即抛出哲学史上最凝练也最奇特的自我定义之一：**“人是精神。什么是精神？精神就是自我。什么是自我？自我是一种与自身发生关联的关系（et Forhold, der forholder sig til sig selv），或者就是那关系之中使得关系与自身发生关联的东西。”**（SKS 11:129 / SUD:13）反克里马库斯指出，人先是一组对立要素的**综合**（Synthese）：**无限与有限、时间与永恒、自由（可能性）与必然性**。但倘若只停留在两极张力中，人还只是“人”（尚未成为“自我”）；唯有当第三者——即那个自觉意识到并积极承担起这一综合体本身的关系——开始“对自己采取态度”时，真正的“自我”才诞生。然而这一自我关联的关系并非凭空自造，而是**由他者所设立**的衍生关系；因此，绝望根除之日正是“自我在与自身关联并愿意成为自己时，透明地安息在设立它的力量之中”（SKS 11:130 / SUD:14）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+              "readingNote": {
+                "title": "精读要点：从黑格尔式“自我意识反射”到存在论的“动态自我任务”",
+                "summary": "许多初学者被开篇绕口令般的句式吓退——其实只要抓住“人不是像石头那样现成静止的一物，而是必须在自由与限制之间不断自我调整的关系行为”，谜团即解。",
+                "location": "SKS 11:129–137（KW XIX / SUD:13–21）",
+                "closeReading": "这段被后世现象学与分析心灵哲学（如查尔斯·泰勒、阿拉斯代尔·麦金泰尔、约翰·达文波特）反复解读的名段具有三层严谨构造：1）**综合与否定性**：不能用灵魂加肉体的老笛卡尔二元拼盘理解人，人永远被撕扯在“能够无限想象未来（无限/可能）”与“受制于既定血肉历史与此时此地（有限/必然）”之间；2）**自我的动态非实体性**：自我是动词而非静止名词——所谓人格成熟，就是持续不断把这两极拉成有张力的平衡；3）**为何无法自给自足？**：假使自我完全自己创造自己，那绝望就只有“不想做自己”一种；正因人是受造/被抛的关系（由上帝设立），自我还可能以狂妄方式想按照自己篡改的蓝图强行做自己，从而产生“绝望地想要成为自己”这一对称病症。",
+                "sources": [
+                  {
+                    "label": "SEP · Søren Kierkegaard §5",
+                    "url": "https://plato.stanford.edu/entries/kierkegaard/"
+                  },
+                  {
+                    "label": "IEP · Søren Kierkegaard",
+                    "url": "https://iep.utm.edu/kierkega/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "kierkegaard:work:sickness-unto-death:sec:forms-of-despair",
+              "kind": "chapter",
+              "name": "第 1 篇 B–C·绝望的普遍性与“软弱/反抗”双极形态",
+              "title": "《致死的疾病》第 1 篇 B–C·绝望的普遍性与“软弱/反抗”双极形态",
+              "location": "SKS 11:138–187；KW XIX / SUD:22–74",
+              "text": "第 1 篇 B 节断言绝望绝非罕见的临床抑郁，而是一种普遍的人类生存处境——恰如身体潜伏病灶之人自以为康健，世上绝大多数人正陷于**“不知道自己有绝望的绝望”**（SKS 11:138–158）。随后的 C 节以双轴交叉精确绘制绝望地图。第一轴按“综合要素失衡”剖析：**无限的绝望**是脱离脚下责任而溺毙在虚幻理想、空洞激情或狂想里（缺乏有限性）；**有限的绝望**则被世俗社会彻底削平磨圆、只敢跟着“别人怎么活我怎么活”混日子以换取安全（缺乏无限性，SKS 11:145–151）；同理对应**可能性的绝望**（万事皆可而一事无成）与**必然性的绝望**（宿命论绝望或把现实缩成庸俗庸常之墙）。第二轴按“意识清晰度”分出两级：**绝望地不愿成为自己（软弱的绝望）**——羡慕他人条件、因失去某尘世之物而恨透自己的渺小有限自我；以及更高意识阶段的**绝望地想要成为自己（反抗的绝望 / 斯多亚与恶魔式傲慢）**——宁可高举痛苦作为宇宙冤屈的见证也不肯向设立自身者低头。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+              "readingNote": {
+                "title": "精读要点：从“庸俗市民麻木”到“浮士德/撒旦式高傲”，为何越清醒反而离绝望的陷阱越近？",
+                "summary": "相比毫无灵性觉醒的庸众，高度自觉却固执拒绝承认依赖性的现代自主英雄，在反克里马库斯眼中陷入了更难治愈的“反抗绝望”。",
+                "location": "SKS 11:145–187（要素轴 145–157；意识轴与软弱/反抗 157–187）",
+                "closeReading": "《致死的疾病》第 1 篇 C 节堪称萨特《存在与虚无》“自欺”与尼采、陀思妥耶夫斯基心理分析的共同前奏：1）**有限性与必然性的绝望（市侩庸人）**：这种人在现代社会往往被称为“最稳重体面的成功公民”——他从来不去想“人为什么活着”，只把目光锁定在资产、头衔、体面与安全感上，用失去独特性换取廉价心安（SKS 11:149–150），直接启发了海德格尔的“常人沉沦”；2）**“绝望地想要成为自己”的深刻辩证（SKS 11:181–187）**：人之所以陷入反抗，恰恰是出于不愿接受一个“有局限、会受苦且受制于更高者”的真实自我，因此他试图自己扮演造物主重塑一个全能幻想我——甚至像被撕裂的“印刷错误”傲慢地拒绝作者修改自己以作为抗议世界不义的铁证！这精准预言了现代“强力意志”与反抗荒谬的心理结构。",
+                "sources": [
+                  {
+                    "label": "SEP · Søren Kierkegaard §5",
+                    "url": "https://plato.stanford.edu/entries/kierkegaard/"
+                  },
+                  {
+                    "label": "SEP · Existentialism",
+                    "url": "https://plato.stanford.edu/entries/existentialism/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "kierkegaard:work:sickness-unto-death:sec:despair-as-sin",
+              "kind": "chapter",
+              "name": "第 2 篇·“在上帝面前的绝望即罪”与信仰公式",
+              "title": "《致死的疾病》第 2 篇·“在上帝面前的绝望即罪”与信仰公式",
+              "location": "SKS 11:189–242；KW XIX / SUD:77–131",
+              "text": "第 2 篇骤然把第一篇的心理现象学推入神学存在论：**“罪就是：在上帝面前，或者怀着关于上帝的观念，绝望地不愿成为自己，或者绝望地想要成为自己。”**（SKS 11:191 / SUD:77）由此，全书正面爆破自苏格拉底以来西方道德哲学的核心信条——**“美德即知识，罪恶源于无知”**（SKS 11:201–208）：苏格拉底假定只要理智认清善是什么，意志就会自动追随；然而基督教心理学却揭示，意志完全可以在理智洞明真理之后依然出于骄傲或逃避而主动“晦暗自己的认识”并拖延行动！罪的反义词绝非一般人以为的“道德美德”（否则绝望的反义词就是靠自己克制守法），而是**信仰**（SKS 11:196）：罪的最高极化甚至不是纵欲恶行，而是以“理性稳重”为名拒斥宽恕与道成肉身（即“冒犯”的罪，SKS 11:225–242）。最终全书收拢回开篇公式：唯独信仰能医治“自我既不能吞并自己又不能靠自己立住”的致死裂痕。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+              "readingNote": {
+                "title": "精读要点：克尔凯郭尔与苏格拉底的终极分界——认识“对”了却依然选择“不去做”",
+                "summary": "第 2 篇对苏格拉底理智主义的精密解构，深刻影响了现代道德心理学对“意志软弱”（akrasia）与自欺的探讨。",
+                "location": "SKS 11:189–242（批苏格拉底 SKS 11:201–208 / SUD:87–96）",
+                "closeReading": "留意第 2 篇如何完成全书的哲学闭环：1）**为何说“在上帝面前”不是外加惩罚官，而是自我的尺度放大器？**牧童只在牛群面前度量自己，国王只在国民面前度量自己，唯有当人以绝对无限者（God）作为自身关系的参照尺度时，人的人格重量和愧疚深渊才达到无限质级（SKS 11:193–195）；2）**拆解苏格拉底式“知道即做到”**：反克里马库斯指出，苏格拉底看出了“没有人故意在真正清明的认识下作恶”，但他漏掉了“意志会在知行之间悄悄打断认知的聚光灯——靠拖延、冷笑、自我麻醉把本来明白的道理压回模糊无知”；3）这正是“罪的对立面不是美德而是信仰”的真正意义：道德完善主义幻想靠个人意志挣脱自恋，往往陷入最隐蔽的自我崇拜，唯有承认赦免并让自我向他者/无限敞开才破除封闭绝望。",
+                "sources": [
+                  {
+                    "label": "SEP · Søren Kierkegaard §5",
+                    "url": "https://plato.stanford.edu/entries/kierkegaard/"
+                  },
+                  {
+                    "label": "SEP · Faith",
+                    "url": "https://plato.stanford.edu/entries/faith/"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -14154,95 +15327,511 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "mind",
       "maturity": "deep",
-      "summary": "法国现象学最具深度的身体与知觉哲学家。梅洛-庞蒂结合胡塞尔现象学与格式塔心理学，双向批判经验主义与理智主义，指出“我即我的身体”——知觉并非旁观头脑对感觉碎片的拼接，而是具身主体与世界在前反思层面的活生生交织，晚期更提出“肉身”（chair）本体论。",
+      "summary": "二十世纪法国现象学最富深度的身体与知觉哲学家，现代具身认知科学的先驱。早年在《行为的结构》与《知觉现象学》融汇胡塞尔晚期遗稿、海德格尔在世存在与格式塔心理学，双向痛击将心灵当成被动刺激接收器的经验论与把世界还原成心智判断的理智论，证明“我即我的身体”——一切空间、言语与自由皆扎根于前反思的运动意向性“我能”（je peux）；晚期自省早年意识残余，在《眼与心》及未完遗著《可见的与不可见的》提出“肉身”（la chair）与“交错”（chiasm）本体论，从世界内部织体彻底瓦解笛卡尔主客二元论。",
+      "scopeNote": "生平虽止步 53 岁，其哲学清晰经历从“身体知觉现象学”到“肉身存在论”的深层转向：1939 年率先赴比利时鲁汶刚成立的胡塞尔档案馆研读《观念II》与《危机》未刊手稿，奠定早年代表作《行为的结构》（1942）与《知觉现象学》（1945）；战后与萨特、波伏娃共同创办并主持《现代》（Les Temps Modernes）政论杂志，发表《人道主义与恐怖》（1947），却因朝鲜战争与苏联集中营问题与萨特渐行渐远，在《辩证法的历险》（1955）痛批萨特“极端的布尔什维克主义”（引发波伏娃撰文反击）并从 1952 年起就任法兰西学院哲学讲席；生前最后发表的美学名篇《眼与心》（1961）与身后由克洛德·勒福尔整理刊出的未完遗稿《可见的与不可见的》（1964，含 1959–1961 年极为珍贵的《工作笔记》）共同完成了脱离“意识主体哲学”的后期本体论飞跃。",
       "source": "https://plato.stanford.edu/entries/merleau-ponty/",
+      "additionalSources": [
+        {
+          "label": "SEP · Phenomenology",
+          "url": "https://plato.stanford.edu/entries/phenomenology/"
+        },
+        {
+          "label": "SEP · Embodied Cognition",
+          "url": "https://plato.stanford.edu/entries/embodied-cognition/"
+        },
+        {
+          "label": "SEP · Bodily Awareness",
+          "url": "https://plato.stanford.edu/entries/bodily-awareness/"
+        },
+        {
+          "label": "IEP · Maurice Merleau-Ponty",
+          "url": "https://iep.utm.edu/merleau/"
+        }
+      ],
+      "corpus": {
+        "note": "法文原著主要由巴黎伽利玛出版社（Gallimard）与法国大学出版社（PUF）刊行：《行为的结构》（La Structure du comportement，PUF 1942）；《知觉现象学》（Phénoménologie de la perception，Gallimard 1945 原版边码 pp. i–xvi, 1–520 现今通用于 Donald A. Landes 2012 年英译新本及各大批判研读，取代早期多有疏漏的 Colin Smith 1962 译本）；《眼与心》（L'Œil et l'esprit，1961 年刊于 Art de France，1964 年单行本，英译收于西北大学出版社 The Primacy of Perception）；《可见的与不可见的》（Le Visible et l'invisible，Gallimard 1964，Alphonso Lingis 1968 年西北大学出版社英译本 pp. 1–275）。中文通行姜志辉《知觉现象学》、杨大春《行为的结构》《眼与心》、罗国祥/杨大春《可见的与不可见的》等译本。",
+        "references": [
+          {
+            "label": "SEP · Maurice Merleau-Ponty 主条目",
+            "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+          },
+          {
+            "label": "Northwestern UP · The Visible and the Invisible",
+            "url": "https://nupress.northwestern.edu/9780810104570/the-visible-and-the-invisible/"
+          },
+          {
+            "label": "Northwestern UP · The Primacy of Perception（含 Eye and Mind）",
+            "url": "https://nupress.northwestern.edu/9780810101647/the-primacy-of-perception/"
+          }
+        ]
+      },
+      "keywords": [
+        "具身知觉",
+        "身体图式",
+        "运动意向性",
+        "处境自由",
+        "肉身与交错"
+      ],
       "featuredWorkTitles": [
+        "行为的结构",
         "知觉现象学",
+        "眼与心",
         "可见的与不可见的"
       ],
       "themes": [
         {
-          "id": "merleau-ponty:theme:embodied-perception",
-          "title": "具身主体与知觉的首要性",
-          "guide": "身体不是灵魂驾驶的一具物理机器，而是我们通达世界的根本媒介；正如盲人手中的手杖融入触觉延伸，知觉与运动习惯在明确反思之前就已赋予世界以空间和意义。",
+          "id": "merleau-ponty:theme:anti-dualism",
+          "title": "双向批判经验论与理智论",
+          "guide": "针对近代心灵哲学把知觉撕裂成“纯粹机械物理刺激（经验论/行为主义）”与“纯精神概念判断（理智论/新康德主义）”的两极僵局，梅洛-庞蒂揭示二者其实共享同一个客观主义谬误——都预先假设了一个由独立清晰既定物构成的“自在宇宙”。唯有悬搁此预设并返回尚在意义萌芽中的“现象场”，方能重逢前反思的世界体验。",
           "workIds": [
-            "merleau-ponty:work:phenomenology-perception",
-            "merleau-ponty:work:structure-behavior"
+            "merleau-ponty:work:structure-behavior",
+            "merleau-ponty:work:phenomenology-perception"
           ]
         },
         {
-          "id": "merleau-ponty:theme:anti-dualism",
-          "title": "超越经验主义与理智主义二元论",
-          "guide": "经验主义把知觉拆解为机械因果刺激，理智主义则把知觉变成纯粹心灵判断；二者都遗忘了作为意义源头的“知觉场”以及幻肢痛等身心交融的现象。",
+          "id": "merleau-ponty:theme:embodied-perception",
+          "title": "活身体、身体图式与运动意向性“我能”",
+          "guide": "身体既不是供医学解刨的现成物理机器，也不是被灵魂暗中牵线的木偶，而是我们与世界沟通的根本在场方式。从幻肢痛到施耐德失认症病例，再到盲人借助手杖直接触摸路面坑洼与打字员闭眼敲键，皆证明空间理解靠的是前反思的运动意向性“我能”（je peux），先于头脑几何表象的“我思”。",
+          "workIds": [
+            "merleau-ponty:work:structure-behavior",
+            "merleau-ponty:work:phenomenology-perception"
+          ]
+        },
+        {
+          "id": "merleau-ponty:theme:expression-situated-freedom",
+          "title": "言语表达、深度空间与处境自由修正",
+          "guide": "语言绝非替内心早已想清的思想穿上的外在标签；正在摸索开口的“正在说的言语”才真正把思想实现在肉身发声与呼吸之中。同理，针对萨特早期《存在与虚无》宣称人无论在任何处境皆拥有零成本绝对自由，梅洛-庞蒂论证：在过去习惯、肉身能力、阶级与历史积淀中，世界呈现有不同权重与概率，“我们被注定的是意义（sens）”而非无中生有的空洞决断。",
           "workIds": [
             "merleau-ponty:work:phenomenology-perception"
           ]
         },
         {
           "id": "merleau-ponty:theme:flesh-chiasm",
-          "title": "肉身、交错与可见/不可见本体论",
-          "guide": "晚期借“左手触摸右手”的可逆性体验，提出主体与世界同属一种既能感知又能被感知的“肉身”（la chair）元素，在绘画与语言中彻底消解主客对立。",
+          "title": "肉身、可逆性与交错本体论",
+          "guide": "晚期自省早期《知觉现象学》仍遗留“沉默我思 vs 被知觉对象”的主体哲学术语后，梅洛-庞蒂在《眼与心》借塞尚绘画拆穿笛卡尔几何光学，并在《可见的与不可见的》提出“肉身”（la chair）元素概念：左手触摸右手时的“可逆性”与永远错开一丝“裂隙”（écart），证明观看者本身就织在可见之物的同一重存在织锦内。",
           "workIds": [
             "merleau-ponty:work:eye-and-mind",
             "merleau-ponty:work:visible-and-invisible"
           ]
         }
       ],
+      "themeRelations": [
+        {
+          "from": "merleau-ponty:theme:anti-dualism",
+          "to": "merleau-ponty:theme:embodied-perception",
+          "label": "现象还原",
+          "note": "击碎经验论机械反射和理智论纯粹表象之后，浮出地平线的正是超越主客分裂的第一实在——活生生栖居于世界中的身体图式。"
+        },
+        {
+          "from": "merleau-ponty:theme:embodied-perception",
+          "to": "merleau-ponty:theme:expression-situated-freedom",
+          "label": "历史延伸",
+          "note": "从单人运动技能与知觉空间出发，自然展开为手势与言语表达的共同意义世界，并在历史习惯重压下纠正萨特的绝对唯意志自由。"
+        },
+        {
+          "from": "merleau-ponty:theme:embodied-perception",
+          "to": "merleau-ponty:theme:flesh-chiasm",
+          "label": "存在论跃迁",
+          "note": "早期仍从“活身体主体”朝世界发问；晚期彻底放弃意识与客体二元框架，直接把身体与世界同时锚定进可逆交错的“肉身”同一元素。"
+        },
+        {
+          "from": "merleau-ponty:theme:anti-dualism",
+          "to": "merleau-ponty:theme:flesh-chiasm",
+          "label": "彻底清算",
+          "note": "晚期《可见的与不可见的》指出，唯有彻底根除“反思哲学”与“俯瞰思维”，才能真正走出《知觉现象学》当年批判过的传统二元论残影。"
+        }
+      ],
       "works": [
         {
           "id": "merleau-ponty:work:structure-behavior",
           "title": "行为的结构",
-          "aliases": [],
+          "aliases": [
+            "La Structure du comportement",
+            "The Structure of Behavior"
+          ],
           "year": "1942",
-          "maturity": "guided",
-          "description": "批判行为主义条件反射机械论，借格式塔心理学阐明有机体行为是一个充满内在形式与意义的结构整体。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "梅洛-庞蒂第一部博士论文兼理论奠基作（1938 年定稿，1942 年刊行）。借海量神经生理学与格式塔心理学实证实验，从“外部旁观者视角”剖析物理刺激与有机体反应的真实结构，由内而外瓦解古典条件反射机械论，确立物理、生命与人类三大不可还原却层层整合的形式秩序。",
+          "edition": "PUF 1942 年法文首版（Chs. I–IV）；英译 Alden L. Fisher (Beacon 1963)",
+          "source": "https://plato.stanford.edu/entries/merleau-ponty/",
+          "catalog": "https://iep.utm.edu/merleau/",
+          "readingNote": {
+            "title": "全书导读：为什么先写一部从科学实验“由外而内”批判行为主义的书，三年后才写《知觉现象学》？",
+            "summary": "梅洛-庞蒂用极具说服力的学术策略，甚至在还不依赖主观现象学内省的前提下，先用心理学和生理学自身的实验室证据证明“机械反射与身心二元根本讲不通”。",
+            "location": "La Structure du comportement, Chs. I–IV（1942）",
+            "closeReading": "这部青年著作至今在科学哲学与理论生物学领域熠熠生辉：第 1–2 章贴身追踪巴甫洛夫条件反射、谢灵顿神经生理学与格式塔动物实验（如苛勒黑猩猩使用树枝），把实验者自己藏在“客观刺激”背后的意义投射掀个底朝天；第 3 章提出自然界的“物理—生命—人类”三大辩证秩序；第 4 章直接质疑“灵魂与身体关系”的传统问法——由于所谓纯粹心灵意识也无非在较高层面上重构了生命行为的意义形式，康德先验统一性与自然主义客观性在此双双迎来重整，自然接通《知觉现象学》。",
+            "sources": [
+              {
+                "label": "SEP · Maurice Merleau-Ponty §2",
+                "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+              },
+              {
+                "label": "SEP · Embodied Cognition",
+                "url": "https://plato.stanford.edu/entries/embodied-cognition/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "merleau-ponty:work:structure-behavior:sec:beyond-reflex",
+              "kind": "chapter",
+              "name": "第 1–2 章·拆解机械条件反射与格式塔结构批判",
+              "title": "《行为的结构》第 1–2 章·拆解机械条件反射与格式塔结构批判",
+              "location": "Ch. I: Reflex Behavior & Ch. II: Higher Forms of Behavior",
+              "text": "第 1–2 章直接攻入 20 世纪最占优势的行为主义与神经还原论腹地：按经典反射弧（reflex arc）模型，刺激 A 犹如按响电铃般机械沿着固定神经通路触发动作 B；然而只要细致核对实验动物在自然境遇中的真实反应（如高尔德施泰因记录的脑损伤或断肢昆虫立刻启用全新替代肢体协同爬行，而非死板等待原定神经通路指令！），立刻显出**“刺激”本身就不是中性的物理能量点，而是一个由有机体整个态势主动筛选赋予意义的“格式塔（Gestalt）图形—背景格局”**。不仅条件反射无法脱离动物活生生的需要与习得倾向而作为孤立砖块拼出高级智能（Ch. II 批判巴甫洛夫实验其实是把实验室环境强加给狗的“人工病态约束”），连动物“学会走迷宫”也不是记住肌肉向左转 30 度的绝对坐标，而是整体领会通向目的地的关系“旋律”（melody）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+              "readingNote": {
+                "title": "精读要点：从“孤立物理刺激”到“生物音乐旋律”——格式塔如何为哲学爆破机械因果观？",
+                "summary": "行为不是外在台球相互撞击的线性因果总和，而是一套像乐曲般“靠整体关系比例保持统一、哪怕调门整体平移一倍依然认得出同一曲调”的活结构。",
+                "location": "Ch. I–II（巴甫洛夫批判、施特恩/苛勒学习实验与生物“旋律”喻）",
+                "closeReading": "留意第 1–2 章对当今人工智能与神经科学依然致命的批判锋芒：1）**“行为”概念的中立性救赎**：华生（John B. Watson）等人以为把心灵扔掉、只保留“行为”就能把人降成台球物理系统；梅洛-庞蒂反过来抢过“行为”（comportement）一词证明——恰恰在“动物和人如何与环境打交道”这一实在层面上，行为既不是纯粹内心隐私，也不是盲目物质碰撞，而是**在世界内呈现出来的具体意义结构**；2）**“形态/结构”（Forme / Gestalt）不是纯粹大脑主观念头的投射**：同时反击古典格式塔派容易把图形滑向大脑电磁物理场的物理主义还原，强调结构正是生物体与周围世界对话生成的第三领域。",
+                "sources": [
+                  {
+                    "label": "SEP · Maurice Merleau-Ponty §2",
+                    "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+                  },
+                  {
+                    "label": "IEP · Maurice Merleau-Ponty",
+                    "url": "https://iep.utm.edu/merleau/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "merleau-ponty:work:structure-behavior:sec:three-orders",
+              "kind": "chapter",
+              "name": "第 3–4 章·物理、生命与人类三大秩序及身心重塑",
+              "title": "《行为的结构》第 3–4 章·物理、生命与人类三大秩序及身心重塑",
+              "location": "Ch. III: The Physical Order; The Vital Order; The Human Order & Ch. IV",
+              "text": "第 3 章据此重构自然与精神之间的连续阶梯，打破笛卡尔“无灵魂的机器物质 vs 神秘非物质精神”的粗暴鸿沟：**物理秩序**受外在物理条件与平衡态支配；**生命秩序**（the vital order）则彻底扭转了方向——有机体并非被动顺应环境压强，而是依照内在保存与繁衍的**生物规范**（norm）主动雕琢出专属于自己的周围世界（Umwelt，犹如不同昆虫在同片树叶上各自切出全然不同的生存信号）；而**人类秩序**更不停止在满足现成生物需求上：借由劳动制造能够反过来改写环境的新工具（不只是利用现成树枝，而是把树枝削成能反复多用的器具）、借由符号与**言语**在当下不存在的想象、历史与普遍意义中自由移动，创造出“第二自然”文化空间。由此第 4 章揭示：灵魂与身体绝不是两个互相碰撞的异质实体，而是较低层集成结构向更高层级意义的升华超越。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+              "readingNote": {
+                "title": "精读要点：“形式/结构”的整合辩证法——既非粗暴物理还原，亦非神学二元跳跃",
+                "summary": "生命与意识并非某种在试管化学反应到某一步时“从天而降插进去的精神幽灵”，而是当行为组织复杂度达到新阈值时发生的整体“规范整合”。",
+                "location": "Ch. III & Ch. IV（三大秩序与身心关系重构）",
+                "closeReading": "精读第 3–4 章能清晰捕捉梅洛-庞蒂早期与亚里士多德、黑格尔及康德批判哲学的暗中交锋：1）**对新康德主义（布伦什维格 Brunschvicg）的反驳**：虽然第 4 章诚实检讨，由于本书主要采用第三人称“旁观自然行为”入路，险些让人误以为所谓三大“形式”又是先验认识主体投射到自然上去的范畴；为此他立刻明确指出必须转向**第一人称活生生的“知觉意识”自身**——这正是紧接着动笔《知觉现象学》的直接哲学动机；2）**当代认知哲学回响**：生命秩序“有机体自行确立意义规范”（autopoiesis / enactivism）的观点，今日被瓦雷拉、汤普森等生成认知学者公认为核心先声。",
+                "sources": [
+                  {
+                    "label": "SEP · Maurice Merleau-Ponty §2",
+                    "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+                  },
+                  {
+                    "label": "SEP · Embodied Cognition",
+                    "url": "https://plato.stanford.edu/entries/embodied-cognition/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "merleau-ponty:work:phenomenology-perception",
           "title": "知觉现象学",
-          "aliases": [],
+          "aliases": [
+            "Phénoménologie de la perception",
+            "Phenomenology of Perception"
+          ],
           "year": "1945",
           "maturity": "deep",
-          "description": "二十世纪现象学与认知哲学的经典巨著，系统分析身体图式、空间知觉、语言表达、他人与自由，深刻启发现代具身认知科学。",
-          "readingNote": null,
+          "description": "二十世纪现象学与心灵哲学的划时代巅峰之作（1945 年 Gallimard 首版）。全书以《序言》对现象学还原的原创重释及《导论》对经验论与理智论的双重清算为总纲，分三部系统剖析“本己身体”（corps propre）、“被知觉的世界”（空间、深度、自然物与他人）以及“自为与在世存在”（具身我思、时间性与处境自由）。",
+          "edition": "Gallimard 1945 年法文原版（pp. i–xvi, 1–520）；英译 Donald A. Landes (Routledge 2012, 边码对齐 Gallimard 原版)",
+          "source": "https://plato.stanford.edu/entries/merleau-ponty/",
+          "catalog": "https://plato.stanford.edu/entries/phenomenology/",
+          "readingNote": {
+            "title": "全书导读：为什么梅洛-庞蒂敢于在书名里宣称“知觉”本身就具有“现象学首要性”？",
+            "summary": "不要把“知觉”窄化成眼睛照相机和耳朵麦克风接收原材料的低级入门阶段——一切抽象数学、语言逻辑和艺术自由都像枝叶般长在知觉这棵深埋世界的树根之上。",
+            "location": "Phénoménologie de la perception（Gallimard 1945:i–xvi, 1–520）",
+            "closeReading": "读懂这部五百多页杰作须紧盯一条层层剥洋葱般的论证结构：传统心理学与哲学向来把人切分成“麻木接收外界零碎感觉的身体机器”+“高坐在大脑驾驶室里做逻辑推理的心灵”。梅洛-庞蒂用“倒退一步”的方法先在《导论》扫清“恒常性假设”与“知觉即判断”两套陈腐偏见；随后第 1 部深入患病身体（幻肢、施耐德失认症）与健康技能（盲人手杖、性爱、言语），亮出作为世界锚点的“身体主体”；第 2 部推演出空间方向感（上下左右）、视觉深度和物体恒常性全靠身体在场维系；第 3 部则终结于历史时间与对萨特“绝对无条件自由”的决定性批判。",
+            "sources": [
+              {
+                "label": "SEP · Maurice Merleau-Ponty §3",
+                "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+              },
+              {
+                "label": "SEP · Phenomenology",
+                "url": "https://plato.stanford.edu/entries/phenomenology/"
+              }
+            ]
+          },
           "sections": [
+            {
+              "id": "merleau-ponty:work:phenomenology-perception:sec:critique-prejudices",
+              "kind": "chapter",
+              "name": "序言与导论·“还原的不可能性”及双向批判经验论与理智论",
+              "title": "《知觉现象学》序言与导论·“还原的不可能性”及双向批判经验论与理智论",
+              "location": "Avant-propos & Introduction: Les préjugés classiques（Gallimard 1945:i–xvi, 9–77）",
+              "text": "著名的《序言》一开篇就颠覆了正统胡塞尔学派把先验现象学当成脱离尘世的“纯粹唯心意识科学”之读法，提出震动现象学界的格言：**“现象学还原教给我们最重要的一课，恰恰是完全彻底的还原之不可能性（l'impossibilité d'une réduction complète）”**（p. viii）——不是因为还原失败，而是因为“彻底截断世界并退回纯粹先验自我”才证实了人与世界原初纠缠的丝线坚韧到无法割断（惊奇地看清我们“本就属于世界”）。接着《导论》双管齐下扫清古典知觉偏见：**经验论**（empiricism）捏造了一个“纯粹孤立感觉点（如纯红色块）+ 机械记忆联想”的虚假起点，忽略了“最简单的视觉感官经验永远是特定背景上的一个图形”（图底结构，甚至连著名的缪勒—莱尔错觉图里两条一样长的线段看起来不等长，也不是眼睛照错或理智算错，而是箭尾撑开了不同张力场！）；而**理智论**（intellectualism，笛卡尔—康德传统）虽纠正了感觉机械论，却矫枉过正地把“看到蜡块融化、看到远处走来穿大衣的人”硬说成大脑隐藏了无数几何推算与先验“判断”（jugement），仿佛瞎子在闭眼算数学而非活生生看见一个有意义的**现象场**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+              "readingNote": {
+                "title": "精读要点：从“缪勒—莱尔错觉”看经验论与理智论看似水火不容、实则共有同一个“客观主义偏见”",
+                "summary": "为什么在知觉场里，两条在尺子上精确相等的线段偏偏显得一长一短，哪怕你明明拿尺量过一遍以后眼睛里看着依然一长一短？",
+                "location": "Avant-propos（i–xvi）；Introduction Chs. I–IV（Gallimard 9–77）",
+                "closeReading": "导论这四章是整个分析心灵哲学与知觉哲学的绝对精品：1）**对“恒常性假设”（constancy hypothesis）的致命一击**：经验论假定视网膜某个光点受多少光子刺激就必然恒定对应某个不变原初感觉点（因此把一切有意义画面说成后天联想拼图）；格式塔与梅洛-庞蒂证明，光强不变时背景反差一换，你“原初直接看到”的颜色和尺寸瞬间重洗——根本不存在脱离整体语境的孤立感觉砖块；2）**“知觉不是一次隐蔽推理”**：理智论见识到了意义的整体性，却只懂得把它硬塞给康德式的“知性主动综合（判断）”——如果看清立体立方体全是知性在做概念推理，那为何婴儿、动物甚至连“错觉”明知尺子量完相等却依然一眼看见箭头长短不等呢？因为**知觉意义先于概念命题判断而在身体场域中自发涌现**。",
+                "sources": [
+                  {
+                    "label": "SEP · Maurice Merleau-Ponty §3.1",
+                    "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+                  },
+                  {
+                    "label": "SEP · The Problem of Perception",
+                    "url": "https://plato.stanford.edu/entries/perception-problem/"
+                  }
+                ]
+              }
+            },
             {
               "id": "merleau-ponty:work:phenomenology-perception:sec:lived-body",
               "kind": "chapter",
-              "name": "身体图式、幻肢与运动意向性",
-              "title": "《知觉现象学》身体图式、幻肢与运动意向性",
-              "location": "第1部第1–3章",
-              "text": "通过分析幻肢现象、施耐德病例以及打字员与盲人手杖的技能习得，论证身体把握空间靠的是“我能”的运动意向性，而非头脑中预先计算的几何坐标。",
+              "name": "第 1 部第 1–3 章·幻肢痛、施耐德病例与运动意向性“我能”",
+              "title": "《知觉现象学》第 1 部第 1–3 章·幻肢痛、施耐德病例与运动意向性“我能”",
+              "location": "Partie I, Chs. 1–3（Gallimard 1945:81–179；幻肢 89–105；施耐德与手杖 119–179）",
+              "text": "第 1 部借两宗震撼神经病学名案正面确立“活身体”（corps propre）的独特存在论地位。首先是截肢者的**幻肢**（membre fantôme，pp. 89–105）：为什么既切断了周围神经、甚至大脑明知断腿已不复存在，伤员却在闻到曾经熟悉的场景气息时猛然用不存在的脚去踩地、感到剧痛？机械生理学解释不了“为何心理刺激能诱发幻肢痛”，心理学“记忆表象”更解释不了为何割断脊髓痛觉传导路有时反而消除了幻肢——因为身体具有两条轨道：**惯常身体**（habit body，沉淀着过往操劳世界的熟练可能性之“在世存在”）压过了眼下受损的**现实身体**。继而分析格尔布与高尔德施泰因详录的一战弹片伤脑患者**施耐德（Schneider）病例**（pp. 119–162）：施耐德能够无比顺滑地从兜里掏手帕擦鼻、熟练缝制皮包（具体习惯动作毫发无伤），却一被医生要求“闭眼指一下自己的鼻子”或“空中模拟敬军礼”便彻底瘫痪——必须靠浑身乱摸把动作拆成繁琐逻辑推算才勉强定位！反之，正常人闭眼敲打字机、或**盲人凭借手杖**直接“在杖尖处摸到路面碎石高低”（pp. 166–179），无需先测量胳膊肘关节几何角度：因为身体把握空间不是靠“我思”（I think），而是靠先于反思表象与物理反射的**运动意向性（motor intentionality）——“我能”（je peux）**与灵活扩张的**身体图式**（schéma corporel）。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+              "readingNote": {
+                "title": "精读要点：从盲人手杖的“身体延展”到当代哲学对施耐德病例“运动意向性”的激辩",
+                "summary": "当盲人熟练使用手杖之后，手杖不再是被手里握着评估压力的“身外工具”，它自身已经彻底融入并扩张成了盲人感知世界的新感官边界！",
+                "location": "Partie I Chs. 1–3（尤其 Gallimard 119–179）",
+                "closeReading": "这一核心篇章几乎撑起了半部当代具身认知科学（Embodied & Extended Cognition）：1）**“指示（Zeigen）”vs“抓握（Greifen）”的哲学含义**：施耐德恰恰暴露了常态人类平常浑然不觉、理智论却误以为人人都在做的“抽象表象拼图”！常态人类抓水杯时根本不用像施耐德那样在脑海先定位杯子（x,y,z）和手臂肌电指令，杯把在知觉视野里直接向我的“我能”发出行动召唤；唯独当施耐德失去了这种将抽象“可能世界”叠映到现实世界的想象投影弧（intentional arc）时，他才被迫真的去用理智论那套死板一步步推算动作！2）**胡塞尔与德雷福斯的回响**：梅洛-庞蒂此处直接借用了胡塞尔《观念II》的“我能”（Ich kann）与海德格尔上手性；胡伯特·德雷福斯、肖恩·凯利和安迪·克拉克更由此推进“延展心智（Extended Mind）”和“技能应付无表征主义”，而近年学者（如 Komarine Romdenh-Romluc）亦精细争辩运动意向性与概念规范如何衔接。",
+                "sources": [
+                  {
+                    "label": "SEP · Maurice Merleau-Ponty §3.2",
+                    "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+                  },
+                  {
+                    "label": "SEP · Bodily Awareness",
+                    "url": "https://plato.stanford.edu/entries/bodily-awareness/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "merleau-ponty:work:phenomenology-perception:sec:world-expression",
+              "kind": "chapter",
+              "name": "第 1 部第 6 章与第 2 部·作为表达的言语、空间深度与自然世界",
+              "title": "《知觉现象学》第 1 部第 6 章与第 2 部·作为表达的言语、空间深度与自然世界",
+              "location": "Partie I Ch. 6（Gallimard 203–232）& Partie II（Gallimard 235–402）",
+              "text": "第 1 部第 6 章《作为表达的身体与言语》正面击穿“我心里先有纯粹思想，再挑合适词句把思想打包快递出去”的古典语言观：正如面颊涨红不是愤怒的“外部符号”、它本身就是具身化的愤怒，**言语本身就是思想的完成（la parole accomplit la pensée）**（pp. 206–213）！梅洛-庞蒂精妙区分**“已被说出的言语”**（parole parlée，沉淀为辞典陈规的日常套话）与**“正在说的言语”**（parole parlante，诗人或哲人第一次把沉默的感受迫使出声、开辟新意义的创作瞬间）：失语症不是词汇仓库失火，而是主体失去了借言语风格切入共在处境的能力。随后的第 2 部逐一打通**感性、空间与物**：借戴上“上下颠倒折射眼镜”一周后视野竟然奇迹般重新立正的心理实验（斯特拉顿实验，pp. 281–291），证明“上与下”绝非视网膜成像几何坐标，而是身体准备大步迈开时与地心引力建立的**定锚点**（anchorage）；而在立体视知觉里，**深度**（la profondeur，pp. 295–310）更是最原初的存在论维度——不像水平“宽与高”那样像上帝俯瞰平铺，深度恰恰宣告了**物对我身体视野的部分遮挡、缠绕与我必须移动才能绕到背面去的有限居留处**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+              "readingNote": {
+                "title": "精读要点：从“倒置眼镜实验”到“深度作为首要维度”——为什么世界永远带着“不可穷尽的背面”？",
+                "summary": "所谓“一只真实的客观立方体有六个完全等长直角”，偏偏是你站着永远不可能同时看全、总要靠身体绕行才能慢慢兑现的抽象极限——实际知觉世界永远充满正面与隐藏的张力。",
+                "location": "Partie I Ch. 6 (203–232)；Partie II Ch. 2 Space (281–344) & Ch. 3 Things (345–397)",
+                "closeReading": "留意第 1 部末尾与第 2 部怎样把“身体”悄悄扩张为“世界与语言织网”：1）**知觉的“不透明性与时间视域”**（Ch. 3）：哪怕面前这张普通木桌，在任何单一瞬间也只向我朝向它的这一面敞开，背面与内部则作为既隐藏又承诺可被触摸的视域陪衬在场——因此物质世界的“客观性”并不在意识之外的虚空里，而恰恰在于它那永远向不同视角和他人敞开、又永不耗尽的厚重实存；2）**从“言语姿态（gesture）”通往索绪尔结构主义与晚期语言观**：第 1 部第 6 章把语言看作类似音乐唱歌的“身体在世界中发出的意义姿态”，这一深刻洞见不仅让他在 1950 年代敏锐接引索绪尔差异语言学进入法国哲学（启发了德里达），也为《可见的与不可见的》将思想视为“可见世界反折出来的不可见衬里”埋下伏笔。",
+                "sources": [
+                  {
+                    "label": "SEP · Maurice Merleau-Ponty §3.3–3.4",
+                    "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+                  },
+                  {
+                    "label": "SEP · The Problem of Perception",
+                    "url": "https://plato.stanford.edu/entries/perception-problem/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "merleau-ponty:work:phenomenology-perception:sec:cogito-situated-freedom",
+              "kind": "chapter",
+              "name": "第 3 部第 1–3 章·具身沉默我思、时间性与修正萨特绝对自由",
+              "title": "《知觉现象学》第 3 部第 1–3 章·具身沉默我思、时间性与修正萨特绝对自由",
+              "location": "Partie III, Chs. 1–3（Gallimard 1945:403–520；《自由》496–520）",
+              "text": "第 3 部以重审笛卡尔**我思**、**时间性**收束全书，并在末章《自由》（pp. 496–520）发起哲学史上最细腻也最诚恳的一次同盟内部修正——直指挚友萨特《存在与虚无》第 4 部关于“人随时随地在任何处境拥有绝对同等无条件自由”的本体论命题！梅洛-庞蒂尖锐反驳：如果一块悬崖“只有当我此刻自由决定去攀爬时才显得难以逾越”，那我为何不靠一念之差立刻将万丈绝壁看作平坦坦途？事实上，人绝不是无历史的透明虚无点：我们出生在既有语言、阶级、肉身疲劳、过往痛苦习惯的**沉淀场域**里，**“我的历史对我来说并非毫无阻力的空纸，某些行动路线具有极高概率而另一些几乎被封死”**（例如一个长期受压迫劳作、从未读过书的工人不可能凭“意识突然自我虚无化”在真空中决定明天变为哲学家，直到具体的阶级境遇与共同语言使反抗成为可见可能！）。于是他用名言总结全书：**“因为我们置身于世界之中，我们被注定承受的是‘意义’（nous sommes condamnés au sens）”**，唯有在与处境的“互换”（exchange）和承担历史羁绊之中，具体自由才能真实发生。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+              "readingNote": {
+                "title": "精读要点：从 1945 年末章对萨特自由观的温和切磋，到 1955 年《辩证法的历险》公开决裂的伏笔",
+                "summary": "注意早在《知觉现象学》最后一章，梅洛-庞蒂（甚至比波伏娃更早系统性地）就已经从哲学原理内部指出了萨特“要么彻底自由、要么只是死物”非黑即白二分法的致命漏洞。",
+                "location": "Partie III Ch. 1 (403–468) & Ch. 3 La liberté (496–520)",
+                "closeReading": "精读第 3 部须注意两层深意：1）**为何“沉默的我思”（cogito tacite）最终遭到梅洛-庞蒂自己否定？**：他在第 1 章仍试图在语言思考之下保留一层前语言的自我在场“沉默我思”以解释主体连续性；然而到了 1959 年《可见的与不可见的》工作笔记中，他坦率自我批判“沉默我思依然退回了意识哲学唯心预设，以为自己先在沉默中占有了自身，其实没有语言和他人织体哪来的我？”；2）**“概率场”自由观与萨特的十年纠葛**：当萨特读到第 3 章关于“历史沉淀与处境概率”的柔和修整时两人尚未撕破脸；直到十年后 1955 年朝鲜战争与冷战加剧，梅洛-庞蒂发现萨特依然沉迷于“革命党领袖随时凭纯粹政治决断跨越历史条件”的浪漫想象，才在《辩证法的历险》写出长章《萨特与极端的布尔什维克主义》公开决裂。",
+                "sources": [
+                  {
+                    "label": "SEP · Maurice Merleau-Ponty §3.5 & §5",
+                    "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+                  },
+                  {
+                    "label": "SEP · Jean-Paul Sartre",
+                    "url": "https://plato.stanford.edu/entries/sartre/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "merleau-ponty:work:eye-and-mind",
           "title": "眼与心",
-          "aliases": [],
+          "aliases": [
+            "L'Œil et l'esprit",
+            "Eye and Mind"
+          ],
           "year": "1961",
-          "maturity": "guided",
-          "description": "生前最后发表的美学哲学名篇，借塞尚的现代绘画批判笛卡尔光学模型，揭示视觉与身体栖居于世界内部的深度纠缠。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "梅洛-庞蒂生前亲自审定发表的最后一篇惊世美学—存在论名篇（1960 年夏写于塞尚故乡埃克斯附近，1961 年初刊于《法兰西艺术》杂志，数月后哲学家骤然辞世）。全篇以近代实证科学与笛卡尔《屈光学》为对照靶子，透过塞尚、克利、马蒂斯与罗丹的绘画雕塑实践，揭示视觉并非心灵解码视网膜二维投影，而是身体作为“可见之物中的一个观看者”对存在原初深度与肉身显形的直接参与。",
+          "edition": "Gallimard 1964 年单行本（五节）；英译 Carleton Dallery 收于 Northwestern UP《The Primacy of Perception》(1964:159–190)",
+          "source": "https://nupress.northwestern.edu/9780810101647/the-primacy-of-perception/",
+          "catalog": "https://plato.stanford.edu/entries/merleau-ponty/",
+          "readingNote": {
+            "title": "全篇导读：一部既是现代绘画美学宣言、又是后期“肉身本体论”最凝练的诗意导言",
+            "summary": "为什么在所有人皆以科学公式为真理的时代，梅洛-庞蒂却说唯独画家（特别是保罗·塞尚）像原始初民般直面着科学不敢正视的“存在”？",
+            "location": "L'Œil et l'esprit §§I–V（1961/1964）",
+            "closeReading": "全篇仅有五十余页却句句如金石铸成：第 1 节用震耳欲聋的警句给整个现代科学文化下了病历单——“科学操弄事物，却放弃栖居于事物之中”；第 2 节指出只有画家不加功利审查地把身体“借给”世界，让山岭的光影在自己眼眶内重演；第 3 节精准解剖笛卡尔《屈光学》如何把视觉粗暴压扁为盲人手杖接触几何与视网膜倒影；第 4–5 节借“镜子”“游泳池底水纹折射的柏树”和塞尚的**深度**揭示视觉不是单向投射，而是万物在画家眼中“向自身回看”。",
+            "sources": [
+              {
+                "label": "SEP · Maurice Merleau-Ponty §4",
+                "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+              },
+              {
+                "label": "Northwestern UP · Primacy of Perception",
+                "url": "https://nupress.northwestern.edu/9780810101647/the-primacy-of-perception/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "merleau-ponty:work:eye-and-mind:sec:cartesian-optics",
+              "kind": "chapter",
+              "name": "第 1–3 节·批判操作性科学与笛卡尔《屈光学》几何幻象",
+              "title": "《眼与心》第 1–3 节·批判操作性科学与笛卡尔《屈光学》几何幻象",
+              "location": "L'Œil et l'esprit §§I–III",
+              "text": "开篇直指近代技术科学把整个实存世界降格为可测数据模型的病根：“**科学操作事物，却放弃了栖居在事物之中**”（La science manipule les choses et renonce à les habiter，§I）。现代物理学把“可操作参数”当成唯一实在，把先于仪器的具体知觉世界蔑视为纯粹主观幻觉。第 3 节随后把整个近代视觉认知的病根追溯至**笛卡尔《屈光学》（La Dioptrique）**（§III）：笛卡尔竟然拿**“拿着两根木杖摸索世界的盲人”**作为健全人类视觉的理想模型！为什么？因为在这位几何学家眼里，光无非是沿直线高速撞击眼球视网膜的机械粒子接触；视网膜上印出扁平的二维光斑（像铜版画或透视投影图！），然后再交给大脑内部某个神秘“灵魂小人”去破译几何夹角并重建外部立体物。梅洛-庞蒂讽刺道：**把立体空间压缩成平面透视画后，笛卡尔彻底抹杀了“我本身既是能看之眼、同时也是可以被他人目光看见并绕着画架走动的物理肉身”这一原初奇迹**（§II）——如果灵魂只是在密室读电报的旁观者，根本不可能“看到”任何事物与自身共处的真实存在。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+              "readingNote": {
+                "title": "精读要点：从笛卡尔“铜版画视觉模型”到镜子悖论——身体何以既看又被看？",
+                "summary": "为什么照镜子时我的眼睛能看见镜中自己也在看着世界？如果眼睛只是纯物理相机，而心灵只是看不见肉身的纯思，镜中自我照面这一现象就完全无法解释。",
+                "location": "L'Œil et l'esprit §§I–III（科学批判、肉身可逆性与笛卡尔《屈光学》剖析）",
+                "closeReading": "留意第 2–3 节紧扣的三大批判武器：1）**“思考操作（pensée de survol）” vs “内在栖居”**：当代计算视觉和传统表象心理学至今仍在重演笛卡尔《屈光学》的同一个老套路（只不过把松果体小人换成了大脑视觉皮层二维像素解码算法！）；梅洛-庞蒂提醒我们：视觉天生跟手、脚和头颈的**运动**缠绕在一起——“我移动我的身体，视野随之改变”，所以眼睛根本不在世界外面拍照，而是在万物中间漂流；2）**镜子作为普遍可逆性的日常显灵**（§II）：画家反复画“照镜子的自画像”，恰恰因为镜子向肉眼公开展示出身体“既能触摸世界，又能被世界回望触摸”的自反性奥秘（注意这直接与海德格尔《技术的追问》批判计算科学同一时期形成惊人共鸣）。",
+                "sources": [
+                  {
+                    "label": "SEP · Maurice Merleau-Ponty §4",
+                    "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+                  },
+                  {
+                    "label": "IEP · Maurice Merleau-Ponty",
+                    "url": "https://iep.utm.edu/merleau/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "merleau-ponty:work:eye-and-mind:sec:cezanne-depth",
+              "kind": "chapter",
+              "name": "第 4–5 节·塞尚、色彩张力与“原初深度”作为第一维度",
+              "title": "《眼与心》第 4–5 节·塞尚、色彩张力与“原初深度”作为第一维度",
+              "location": "L'Œil et l'esprit §§IV–V",
+              "text": "后半篇转向塞尚（Cézanne）、马蒂斯、克利与罗丹，揭示伟大绘画何以绝不是替已有事物画彩色明信片，而是揭示“事物怎样在寂静中突然开始变为可见”。在笛卡尔几何空间里，宽、高、深只是三条等价互换的轴线，**深度**只不过是“你换个侧脸站到旁边去就能一眼看平的假维度”（即站立在我面前的“宽度”）。然而对于画家和活生生的视觉而言，**深度（la profondeur）恰恰是首要的“存在论之维”**（§IV）：正如游泳池底闪烁的光波并没有锁死在瓷砖表面，却反而通过水波涟漪让我们更真切看到清澈水体与池边柏树绿荫的共在；**“事物与我相互交叠（empiètement）”**，圣维克多山不是隔在几公里外与画家无关的一块岩石，正如画家感叹的：“山就在我里面看我！”同理，素描“线条”不是世界表面天然画好的黑边框，而是克利所说“像在虚无中散步”般切分出空间张力与事物出场的发生界线，罗丹凝固多重瞬间的雕塑则以“身体各部位同处不同时间瞬间”显露运动的真貌（§IV–V）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+              "readingNote": {
+                "title": "精读要点：从“透视法”到“事物的诞生”——塞尚为什么永远画不完同一座圣维克多山？",
+                "summary": "古典文艺复兴线性透视把画家钉死在“一只不眨也不动的独眼针孔”位置；塞尚故意打破透视几何的平稳错觉，画出了两只活生生晃动的人眼在呼吸中迎面撞上群山震撼重量的真实现场。",
+                "location": "L'Œil et l'esprit §§IV–V",
+                "closeReading": "第 4–5 节集中凝结了梅洛-庞蒂后期美学与存在论最迷人的几组反转：1）**不是“颜色填充轮廓线”，而是“色彩自己生出深度与形状”**：传统理智论美学看重冷静清晰的素描线条而轻视色彩为表面装饰；梅洛-庞蒂（受塞尚与歌德启发）阐明，正是不同色温与亮度在彼此边缘的推挤震颤（例如蓝紫阴影与暖橙高光的互搏），才在二维画布上骤然炸开令人眩晕的三维“体积与深度”——世界不是先有了铅笔草稿再填水彩，存在本身就是原初色彩光影的自行分化；2）**绘画如何超越“历史线性进步”**（§V）：不同于实证科学新定理总把旧理论送进垃圾堆，从拉斯科洞窟野牛壁画到塞尚油画，没有任何一幅伟大作品真正被后人“取代或过时”，因为每一代画家都在同一片永远尚未穷尽的可见肉身织网中重新开口回应世界。",
+                "sources": [
+                  {
+                    "label": "SEP · Maurice Merleau-Ponty §4",
+                    "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+                  },
+                  {
+                    "label": "Northwestern UP · Primacy of Perception",
+                    "url": "https://nupress.northwestern.edu/9780810101647/the-primacy-of-perception/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "merleau-ponty:work:visible-and-invisible",
           "title": "可见的与不可见的",
-          "aliases": [],
+          "aliases": [
+            "Le Visible et l'invisible",
+            "The Visible and the Invisible"
+          ],
           "year": "1964",
-          "maturity": "guided",
-          "description": "以“交错—肉身”为核心展开后期存在论探索，试图从根本上重写现象学与西方主客体哲学。",
-          "attribution": "未完遗著，由克洛德·勒福尔整理出版",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "梅洛-庞蒂晚期激进本体论转向的未完巅峰遗著（1959–1961 年执笔，1964 年由克洛德·勒福尔整理出版，卷末附极为珍贵的《工作笔记》）。彻底抛弃早期现象学残留的“意识与对象”“沉默我思”概念，在前三章批判反思哲学、萨特否定辩证法与胡塞尔本质直观后，在第 4 章《交织——交错》系统提出“肉身”（la chair）、“可逆性”与“裂隙”（écart）本体论。",
+          "attribution": "未完遗著：由克洛德·勒福尔（Claude Lefort）整理遗留手稿（第 1–4 章）与 1959–1961 年《工作笔记》于 1964 年出版",
+          "edition": "Gallimard 1964 年法文首版；英译 Alphonso Lingis (Northwestern UP 1968, pp. 3–155 & Working Notes pp. 165–275)",
+          "source": "https://nupress.northwestern.edu/9780810104570/the-visible-and-the-invisible/",
+          "catalog": "https://plato.stanford.edu/entries/merleau-ponty/",
+          "readingNote": {
+            "title": "全书导读：为什么梅洛-庞蒂在去世前两年亲笔批注“必须彻底重写《知觉现象学》”？",
+            "summary": "在 1959–1960 年的《工作笔记》里，他极其严厉地自我批判：“我在《知觉现象学》中提出的问题依然无法解决，因为我当时还从‘意识—对象’二分法的地基起步！”",
+            "location": "Le Visible et l'invisible（Gallimard 1964；Lingis 1968:3–275）",
+            "closeReading": "理解这部未竟残篇的关键，就是抓住他晚年勇敢自我否定的那道转折线：1）在《知觉现象学》时，尽管他百般说明身体先于反思我思，可书里仍保留“意识（pour-soi）向自在世界开放”“沉默我思”等带主体色彩的框架；2）到了《可见的与不可见的》，他意识到只要你还是先站到“主体（人）vs 客体（世界）”的两岸再急着搭桥，二元论幽灵就永远赶不走！于是他干脆把一切倒转过来：先有作为原初织锦、既不纯然是精神也不纯然是死板的机械物质的“野生存在 / 肉身”（être brut / la chair），而所谓“看者（主体）”与“被看物（客体）”只是这片肉身为了反观自身而在内部折迭裂开的两片褶皱。",
+            "sources": [
+              {
+                "label": "SEP · Maurice Merleau-Ponty §5",
+                "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+              },
+              {
+                "label": "Northwestern UP · The Visible and the Invisible",
+                "url": "https://nupress.northwestern.edu/9780810104570/the-visible-and-the-invisible/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "merleau-ponty:work:visible-and-invisible:sec:critique-reflection-sartre",
+              "kind": "chapter",
+              "name": "第 1–3 章·“知觉信念”与清算反思哲学及萨特否定辩证法",
+              "title": "《可见的与不可见的》第 1–3 章·“知觉信念”与清算反思哲学及萨特否定辩证法",
+              "location": "Ch. 1: Réflexion et interrogation; Ch. 2: Interrogation et dialectique; Ch. 3（Lingis 3–129）",
+              "text": "书从每个人出生就自带的前哲学默契——**知觉信念**（foi perceptive，我们浑然相信我们所看见的世界就在那里且也是所有人共享的世界）切入，逐一检验近代三条哲学路径为何均在面对它时卡壳：**其一，反思哲学**（笛卡尔—康德—早期胡塞尔，Ch. 1）总想靠往后退一步把活经验转化为“纯粹意识反思的对象”，结果像站在河岸上把活水冻成冰块再宣称这才是水之本质——它永远漏掉了“反思动作自身所依赖、所背负的那个前反思世界”；**其二，否定哲学与辩证法**（直指萨特《存在与虚无》，Ch. 2）虽以高明的否定打破了僵固实体，却把存在切成了非此即彼的绝对硬块——一端是密不透风、毫无疑问的纯**自在存在**（L'Être），另一端是绝对空洞、纯粹自我透明的纯**自为虚无**（Le Néant），这其实是一种反向的**“俯瞰思维”（pensée de survol）**：自以为从零点绝对清澈中一眼看穿世界，实则根本解释不了在日常现实里模糊交错的阴影、暧昧习惯与他人身体；**其三，本质直观**（Ch. 3 审视胡塞尔与柏格森）若剥离实在时空厚度便只成空壳，由此引出唯一出路：哲学应以“诘问”（interrogation）直接栖身于可见织锦之中。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+              "readingNote": {
+                "title": "精读要点：从胡塞尔、萨特到晚期梅洛-庞蒂——“俯瞰思维（pensée de survol）”为什么是一切形而上学的幻觉？",
+                "summary": "无论笛卡尔“我思”、科学全知上帝视角还是萨特全透明的“自为虚无”，全都在悄悄假装哲学家拥有一双能凌空飞出肉身与历史时间之外的鹰眼。",
+                "location": "Chs. 1–3（尤其 Ch. 2 对萨特“纯粹自为 vs 纯粹自在”的系统剖析，Lingis pp. 50–104）",
+                "closeReading": "精读第 2 章是对萨特—梅洛-庞蒂二十年思想对话的最高潮总结：1）**萨特“绝对正反二分”的致命缺陷**：在萨特哲学里，“是”（存在）一点空隙都没有，“无”（意识）一点物质沾染都没有；梅洛-庞蒂精辟反问——若“我”真的是纯粹空无的“无”，而“世界”是纯粹满溢的“有”，二者怎么可能打起交道来？又为什么我的眼睛必须长在有血有肉的头颅里、穿过厚厚大气雾霭才能看到山，而不能当场站在千里之外瞬间穿透它？；2）**“辩证法不能停在书本正反合上”**：梅洛-庞蒂呼吁回到“超辩证法”（hyperdialectic）——不是把矛盾消融在终点黑格尔公式里，而是老老实实承认事物与我自身从一开始就处于充满正负交叉的生成模糊域中。",
+                "sources": [
+                  {
+                    "label": "SEP · Maurice Merleau-Ponty §5",
+                    "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+                  },
+                  {
+                    "label": "SEP · Jean-Paul Sartre",
+                    "url": "https://plato.stanford.edu/entries/sartre/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "merleau-ponty:work:visible-and-invisible:sec:flesh-chiasm",
+              "kind": "chapter",
+              "name": "第 4 章《交织——交错》与《工作笔记》·“肉身”、可逆性与裂隙",
+              "title": "《可见的与不可见的》第 4 章《交织——交错》与《工作笔记》·“肉身”、可逆性与裂隙",
+              "location": "Ch. 4: L'entrelacs — le chiasme（Lingis 130–155）& Notes de travail (1959–1961)",
+              "text": "第 4 章写下二十世纪欧洲哲学最光辉灿烂的一节：用哲学史上史无前例的**肉身**（la chair）概念重建存在论——梅洛-庞蒂郑重声明，“肉身”既不是物理学原子物质，也不是灵魂精神实体，而应当像古希腊水火土气那样被理解成一切存在的**“元素”（élément）**。秘诀就藏在日常**左手触摸右手**的可逆性经验里：当我的右手主动触摸正放在桌上的左手时，左手是被感触的物体（皮肤、骨节）；可就在几乎同一刹那，左手突然反过来感觉到了正在触摸它的右手！然则奇迹与深渊恰在下一秒显现——每当左手正要完全变成“主动触者”以彻底吞并捉住自己的“被动被触状态”时，两者永远像两半错位合不拢的齿轮般滑开了一道微妙而永恒的**“裂隙/间距”（écart）**！这种**可逆性永远迫近却永不完全重合**（reversibility always imminent and never realized in fact），正是视神经解剖交叉点式**交错**（le chiasme / chiasm）的真谛：看者之所以能看见红玫瑰或他人身体，正因我们与世界乃“肉身同出一体”，而且语言、理念、记忆与音乐节奏也并不是逃到天外柏拉图理型界的东西，它们正是这片“可见的”世界深处的折叠内衬——即**“不可见的”（l'invisible）**（工作笔记 1959–1961）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/merleau-ponty/",
+              "readingNote": {
+                "title": "精读要点：为什么说“裂隙”（écart）才拯救了梅洛-庞蒂不致落入神秘主义或泛神论？",
+                "summary": "许多初读者把“人与世界同属一片肉身”误以为万物融化一体的泛神论同一；恰恰相反，正是左手摸右手时永远合不严实的那道“裂隙”，生出了知觉、语言、他人与思想！",
+                "location": "Ch. 4（Lingis pp. 130–155；尤其触摸可逆性 133–149）& Working Notes (1959–1961)",
+                "closeReading": "精读第 4 章要看穿后期“肉身—交错”如何为同时代和后结构哲学铺平道路：1）**“可见的 vs 不可见的”绝不是二元世界**：传统形而上学把“感性可看实物”放在地上，把“理性不可见本质”供在天上；梅洛-庞蒂却从普鲁斯特《追忆似水年华》的“凡特伊小乐句”领悟到：**“不可见之物”并非看不见的另一套鬼魂实体，而是“这片可见事物自己内在的深度、风格与结构张力”**（没有小提琴与空气颤动声音就听不到“音乐理念”，但音乐理念本身又绝不等于琴弦物理振动之和！）；2）**与德里达、德勒兹与女性主义哲学的交锋**：伊瑞葛蕾（Luce Irigaray）和雅克·德里达在后世既深受“裂隙/交错”启发（德里达《触觉，致让-吕克·南希》细读此章），又犀利拷问：左手摸右手的和谐对称隐喻，是否仍悄悄压平了不可还原的他者创伤或母体/性别差异？——正标志着现象学与解构哲学交接的临界时刻。",
+                "sources": [
+                  {
+                    "label": "SEP · Maurice Merleau-Ponty §5",
+                    "url": "https://plato.stanford.edu/entries/merleau-ponty/"
+                  },
+                  {
+                    "label": "Northwestern UP · The Visible and the Invisible",
+                    "url": "https://nupress.northwestern.edu/9780810104570/the-visible-and-the-invisible/"
+                  }
+                ]
+              }
+            }
+          ]
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "mill",
@@ -19462,26 +21051,71 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "mind",
       "maturity": "deep",
-      "summary": "法国存在主义的旗手与公共知识分子典范。萨特把胡塞尔现象学与海德格尔生存论改铸为激进的自由哲学，提出“存在先于本质”、自为与自在的对立及“自欺”剖析，后期则在《辩证理性批判》中致力于融合存在主义自由与马克思主义历史实践。",
+      "summary": "二十世纪法国存在主义运动的核心缔造者与公共知识分子典范。早期萨特汲取胡塞尔意向性与海德格尔此在生存论，彻底清空意识内部的“先验自我”，在《存在与虚无》中严密建构“自在存在”与“自为存在”的现象学本体论，借“自欺”“他人的凝视”与“人注定是自由的”奠基激进主体自由与绝对责任；战后历经现实政治洗礼，他在《辩证理性批判》中完成向历史唯物主义的转向，以“匮乏”“惰性实践”与“系列/融合群体”重思自由实践如何在物质结构中异化与重聚。",
+      "scopeNote": "思想演进清晰呈早期现象学—本体论与后期存在主义马克思主义两大阶段：1933–1934 年赴柏林法国学院研习胡塞尔与海德格尔后，发表《自我的超越性》（1936）、《想象》（1936）、《情绪理论纲要》（1939）及战俘营期间酝酿的本体论巨著《存在与虚无》（1943），并于 1945 年 10 月发表通俗演讲《存在主义是一种人道主义》（1946 刊行，引发海德格尔《关于人道主义的书信》反击）。自 1945 年与梅洛-庞蒂、波伏娃共同创办《现代》（Les Temps Modernes）并历经战后冷战政治交锋后，萨特深感早期抽象自由忽视了物质匮乏与阶级结构，遂在《方法问题》（1957）与《辩证理性批判》第 1 卷（1960，第 2 卷残稿至 1985 年身后整理出版）尝试把存在主义嫁接进马克思主义，晚年则倾注心力完成庞大的福楼拜传记哲学研究《家庭的白痴》（1971–1972）。原著外亦通过《恶心》《禁闭》《魔鬼与上帝》等文学戏剧呈现哲学困境。",
       "source": "https://plato.stanford.edu/entries/sartre/",
+      "additionalSources": [
+        {
+          "label": "SEP · Existentialism",
+          "url": "https://plato.stanford.edu/entries/existentialism/"
+        },
+        {
+          "label": "SEP · Phenomenology",
+          "url": "https://plato.stanford.edu/entries/phenomenology/"
+        },
+        {
+          "label": "SEP · Alienation",
+          "url": "https://plato.stanford.edu/entries/alienation/"
+        },
+        {
+          "label": "IEP · Jean-Paul Sartre: Existentialism",
+          "url": "https://iep.utm.edu/sartre-ex/"
+        }
+      ],
+      "corpus": {
+        "note": "法文标准原版皆由巴黎伽利玛出版社（Éditions Gallimard）刊行：《自我的超越性》（La Transcendance de l'Ego）初刊于 1936/1937 年《哲学研究》杂志；《存在与虚无》（L'Être et le Néant: Essai d'ontologie phénoménologique，1943 首版 722 页，Tel 袖珍本约 852 页）按导论及四部（Parts I–IV）章节点引证，英译通行 Hazel Barnes（1956）与 Sarah Richmond（2018）全译本；《存在主义是一种人道主义》（L'Existentialisme est un humanisme，1946）原系 1945 年讲演记录（伽利玛与 Nagel 刊本）；《辩证理性批判》（Critique de la raison dialectique，第 1 卷《实践集合体理论》1960 年含前导文《方法问题》Questions de méthode，第 2 卷未完稿 1985 年身后整理）。中文通行陈宣良等《存在与虚无》、周煦良/汤永宽《存在主义是一种人道主义》及林骧华等《辩证理性批判》译本。",
+        "references": [
+          {
+            "label": "SEP · Jean-Paul Sartre 主条目",
+            "url": "https://plato.stanford.edu/entries/sartre/"
+          },
+          {
+            "label": "IEP · Sartre: Existentialism",
+            "url": "https://iep.utm.edu/sartre-ex/"
+          },
+          {
+            "label": "IEP · Sartre's Political Philosophy",
+            "url": "https://iep.utm.edu/sartre-p/"
+          }
+        ]
+      },
+      "keywords": [
+        "自在与自为",
+        "自欺",
+        "他人的凝视",
+        "处境自由",
+        "惰性实践"
+      ],
       "featuredWorkTitles": [
         "存在与虚无",
-        "存在主义是一种人道主义"
+        "存在主义是一种人道主义",
+        "辩证理性批判"
       ],
       "themes": [
         {
           "id": "sartre:theme:for-itself-freedom",
-          "title": "自在与自为、存在先于本质",
-          "guide": "与充实封闭的物（自在存在）不同，人的意识（自为存在）内含虚无化能力；人没有预先给定的固定本性，而是先被抛入存在，再通过不断自由筹划与行动定义自己。",
+          "title": "自在与自为、虚无化与“存在先于本质”",
+          "guide": "萨特把胡塞尔意向性推向反实体化极限：意识内部没有任何现成“自我”或内容物，它是一股不断向世界敞开并否定既定物性的虚无化气流（自为存在）。与充实僵固的物（自在存在）相反，人没有上帝预设的固定本质蓝图，而是先被抛入生存再借自由筹划持续创造自身；然而这种缺乏也驱使自为徒劳渴望成为“自在—自为”的上帝。",
           "workIds": [
+            "sartre:work:transcendence-of-ego",
             "sartre:work:being-and-nothingness",
             "sartre:work:existentialism-humanism"
           ]
         },
         {
           "id": "sartre:theme:bad-faith",
-          "title": "自欺、焦虑与绝对责任",
-          "guide": "“人注定是自由的。”人常常试图躲进社会角色或决定论借口以逃避选择的眩晕，这正是“自欺”（mauvaise foi）；正视自由意味着独自承担自身筹划的全部责任。",
+          "title": "自欺、焦虑与“人注定是自由的”",
+          "guide": "直面无从推卸的自由选择必然唤起眩晕的“焦虑”。为逃避这份重担，意识往往在事实性与超越性之间自我欺骗——借“咖啡馆侍者”般把自身凝固为社会角色或借决定论推诿责任，这正是“自欺”（mauvaise foi）。萨特指出自由绝非任性幻想，而是在具体处境中无论顺从还是反抗都不得不做出选择的绝对责任。",
           "workIds": [
             "sartre:work:being-and-nothingness",
             "sartre:work:existentialism-humanism"
@@ -19489,72 +21123,409 @@ window.philosophyAtlasData = {
         },
         {
           "id": "sartre:theme:gaze-praxis",
-          "title": "他人凝视与后期辩证实践",
-          "guide": "“他人的凝视”把作为主体的我瞬间对象化，引发羞耻与主体间冲突；后期萨特突破纯粹个体自由观，转向分析匮乏、惰性实践与群体解放的历史条件。",
+          "title": "他人凝视、为他存在与主体间冲突",
+          "guide": "不同于把他人仅仅看作推论出来的认识对象，萨特借偷窥锁孔听见身后脚步声时的瞬间“羞耻”，证明他人的凝视（le regard）直接把我的自由主体凝固成他人世界里的一个被动客体。由于双方都企图把对方化为客观工具或借占有一方自由来稳固自身，“为他存在”的原初模式便展开为爱与受虐、冷漠与施虐的拉锯。",
           "workIds": [
-            "sartre:work:being-and-nothingness",
+            "sartre:work:being-and-nothingness"
+          ]
+        },
+        {
+          "id": "sartre:theme:dialectical-reason",
+          "title": "后期转向：匮乏、惰性实践与融合群体",
+          "guide": "战后政治现实促使萨特检讨早期“即便戴着镣铐也完全自由”的唯心残余，转而在《辩证理性批判》中把马克思主义视为“我们时代不可超越的哲学”。他以“前进—逆溯法”弥合存在主义与历史唯物主义，解剖个体有目的的“实践”（praxis）如何在物质“匮乏”与经加工的“惰性实践”中反噬人类，并揭示零散“系列”如何在共同危机中爆发为“融合群体”。",
+          "workIds": [
             "sartre:work:critique-dialectical-reason"
           ]
         }
       ],
+      "themeRelations": [
+        {
+          "from": "sartre:theme:for-itself-freedom",
+          "to": "sartre:theme:bad-faith",
+          "label": "心理机制",
+          "note": "因为自为存在在结构上永远“不是其所是、是其所不是”（既是事实性又超越自身），自欺才得以利用这种双重性替自己捏造“别无选择”的借口。"
+        },
+        {
+          "from": "sartre:theme:for-itself-freedom",
+          "to": "sartre:theme:gaze-praxis",
+          "label": "第三维度",
+          "note": "自由的主体并非独居世界舞台：他人的自由凝视从外部赋予我一层连我自己也无法完全操控的“为他本质”，使自由处境陡增他者张力。"
+        },
+        {
+          "from": "sartre:theme:bad-faith",
+          "to": "sartre:theme:dialectical-reason",
+          "label": "社会拓展",
+          "note": "早期将异化和不自由多归咎于个体自我欺骗；后期转向则正面承认匮乏、异化物质与阶级制度对“可行实践场域”的实在压迫。"
+        },
+        {
+          "from": "sartre:theme:gaze-praxis",
+          "to": "sartre:theme:dialectical-reason",
+          "label": "群体超越",
+          "note": "在《存在与虚无》中“我们主体”仍被视作脆弱幻象；《辩证理性批判》则借助“调节性第三方”与共同实践把冲突主体的关系重构为“融合群体”互惠。"
+        }
+      ],
       "works": [
+        {
+          "id": "sartre:work:transcendence-of-ego",
+          "title": "自我的超越性",
+          "aliases": [
+            "La Transcendance de l'Ego"
+          ],
+          "year": "1936",
+          "maturity": "guided",
+          "description": "萨特现象学哲学的奠基名篇（1936/1937 年刊于《哲学研究》）。正面挑战晚期胡塞尔在《观念I》重新引入“先验自我”（ego transcendental）的做法，提出意识在反思前层面上“空无一物”、纯粹是非人格化的指向世界流向，“我”（I/Me）并非意识背后的主人，而是意识反观自身后构造出的超越对象。",
+          "edition": "1936/1937 年《哲学研究》；1965 年 Vrin 单行本",
+          "source": "https://plato.stanford.edu/entries/sartre/",
+          "catalog": "https://iep.utm.edu/sartre-ex/",
+          "readingNote": {
+            "title": "全篇导读：把“自我”从意识驾驶座里清出去，正是萨特激进自由论与现象学立场的真正起点",
+            "summary": "如果意识里本来就住着一个带着性格脾气的“我”，自由就会被这个先天性情预先框死；清空自我才使“存在先于本质”成为可能。",
+            "location": "La Transcendance de l'Ego（Parts I–II）",
+            "closeReading": "理解这篇早期论文才能看懂萨特何以比胡塞尔更激进：1）**对胡塞尔与康德的修正**：康德只说“我思必须能够伴随我的一切表象”，胡塞尔却在《观念I》把它实体化为统一意识流的先验极；萨特反驳道，当我在马路后奔跑追电车时，意识里只有“必须追上的那辆电车”，根本没有一个站在背后的“我在追电车”；唯有事后反思才捏造出“我的自我”并将行动归功或推诿给这个固定“性格”；2）**消除主观唯心论与自闭**：若一切情感、意志和人格特征都像桌上杯子一样属于外在“超越的世界”，意识本身只是清澈空虚的虚无化穿透，这就为《存在与虚无》“自为存在”与彻底排除内在潜意识黑箱做好了方法准备。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Paul Sartre §2",
+                "url": "https://plato.stanford.edu/entries/sartre/"
+              },
+              {
+                "label": "SEP · Phenomenology",
+                "url": "https://plato.stanford.edu/entries/phenomenology/"
+              }
+            ]
+          },
+          "sections": []
+        },
         {
           "id": "sartre:work:being-and-nothingness",
           "title": "存在与虚无",
-          "aliases": [],
+          "aliases": [
+            "L'Être et le Néant",
+            "Being and Nothingness"
+          ],
           "year": "1943",
           "maturity": "deep",
-          "description": "存在主义现象学本体论巨著，系统展开自在与自为、虚无、自欺、他人的凝视与情境中的自由筹划。",
-          "source": "https://dhspriory.org/kenny/PhilTexts/Sartre/BeingAndNothingness.pdf",
-          "catalog": "https://plato.stanford.edu/entries/sartre/",
-          "readingNote": null,
+          "description": "二十世纪现象学存在主义最重要的本体论巨著（副题《现象学本体论试探》）。全书从超越胡塞尔与海德格尔的现象存在追问切入，系统切分“自在存在”与“自为存在”的本体论裂隙，逐层展开否定与虚无、自欺、时间性、他人的凝视、肉身性与具体关系、以及处境自由与存在主义精神分析。",
+          "edition": "Gallimard 1943 年法文首版（722 页；Tel 丛书本 852 页）；导论 + 四部 + 结论；英译 Barnes (1956) / Richmond (2018)",
+          "source": "https://plato.stanford.edu/entries/sartre/",
+          "catalog": "https://iep.utm.edu/sartre-ex/",
+          "readingNote": {
+            "title": "全书导读：《存在与虚无》为什么最终指向“人是一场无用的激情”？",
+            "summary": "萨特在本书结尾提出一个冷峻判断：人类全部生存筹划的根本冲动都想把自由与确定性合一（成为“自在—自为”的上帝），可这在本体论上恰恰自相矛盾。",
+            "location": "L'Être et le Néant, Intro, Parts I–IV & Conclusion",
+            "closeReading": "研读这部七百余页巨著须紧盯其结构推进：导论先通过“存在论证明”把现象还原进自在存在之基，防堵贝克莱式主观唯心主义；第 1 部解剖“虚无”与“自欺”如何借人的否定提问闯入充实世界；第 2 部揭示自为意识作为自我疏离、缺乏与时间化的结构；第 3 部经“他人的凝视”突破独我论陷阱，改写身体与情爱冲突；第 4 部则正面给出处境自由与“存在主义精神分析”——甚至在结论预告：唯有彻底揭破“成为上帝”的严重性幻想并转向自我反思的伦理，自由才不致落入绝望虚无。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Paul Sartre §3",
+                "url": "https://plato.stanford.edu/entries/sartre/"
+              },
+              {
+                "label": "IEP · Sartre: Existentialism",
+                "url": "https://iep.utm.edu/sartre-ex/"
+              }
+            ]
+          },
           "sections": [
+            {
+              "id": "sartre:work:being-and-nothingness:sec:in-itself-for-itself",
+              "kind": "chapter",
+              "name": "导论与第 1 部第 1 章·反思前我思、自在/自为与虚无的起源",
+              "title": "《存在与虚无》导论与第 1 部第 1 章·反思前我思、自在/自为与虚无的起源",
+              "location": "导论 §§1–6 与第 1 部第 1 章（Gallimard 1943:11–84）",
+              "text": "导论以破除表象与隐藏本质的传统二元论开局，却随即指出哪怕“现象”本身也需要一种超现象的存在根基（否则“被感知”便会倒退为无穷回归）：由此确立**反思前我思**（conscience non-thétique de soi，即任何意识在指涉外物时伴随的直接非对象性自我通透）以及**自在存在**（l'être-en-soi）——自身充实、密不透风、既非被动亦非主动、超越肯定与否定的实在基底。但“虚无”（le néant）究竟从何而来？第 1 部第 1 章通过“走进咖啡馆寻觅未到场的皮埃尔”论证：纯粹充实的自在世界里没有任何空洞与缺席，恰恰是因为人带着期待去提问、把其余人群背景**虚无化**，皮埃尔的“不在场”才赫然显现（而非纯逻辑否定判断的产物！）。因此，唯有其自身存在里就携带着虚无裂缝的**自为存在**（l'être-pour-soi），方能成为“借以让虚无进入世界的存在者”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/sartre/",
+              "readingNote": {
+                "title": "精读要点：从布伦塔诺与胡塞尔“意向性”到萨特“咖啡馆里缺失的皮埃尔”——否定绝不是大脑事后贴上的语言标签",
+                "summary": "针对黑格尔把“有与无”并列为抽象起点以及海德格尔“无本身无化”仍留有外部悬空之感，萨特证明虚无就发生在具体人的知觉与期望动作之中。",
+                "location": "Intro §§3–6；Part I Ch. 1 §§1–5（缺席的皮埃尔见 Part I Ch. 1 §2）",
+                "closeReading": "注意导论与第 1 章对后续全部存在主义论证的双重奠基：1）**对巴门尼德“无不存在”与罗素/弗雷格否定句逻辑的回击**：常识以为只有先在正面看见桌椅，然后在头脑里做个“皮埃尔不在”的判断——萨特精微地反驳，若你本来指望遇到惠灵顿公爵却只撞见几张空桌，你是“直接听见、看见整个喧嚣咖啡馆都衬托成皮埃尔缺席的虚空背景”；这种前逻辑的缺席感证明意识本身必须先与自身拉开一道“非重合的裂缝”（即自为）；2）**自由与焦虑（angoisse）的源头**：在《存在与虚无》Part I Ch. 1 §5 中，悬崖上的行人与戒赌者之所以发抖，恰恰因为“过去的戒赌决心”和“现在的我”之间横隔着一道虚无鸿沟——过去无法决定我下一秒不往悬崖下跳或不重上赌桌，而对这种“没有任何东西能阻挡我”的觉察便是焦虑。",
+                "sources": [
+                  {
+                    "label": "SEP · Jean-Paul Sartre §3.1–3.2",
+                    "url": "https://plato.stanford.edu/entries/sartre/"
+                  },
+                  {
+                    "label": "SEP · Consciousness and Intentionality",
+                    "url": "https://plato.stanford.edu/entries/consciousness-intentionality/"
+                  }
+                ]
+              }
+            },
             {
               "id": "sartre:work:being-and-nothingness:sec:bad-faith-waiter",
               "kind": "chapter",
-              "name": "自欺与咖啡馆侍者",
-              "title": "《存在与虚无》自欺与咖啡馆侍者",
-              "location": "第1部第2章",
-              "text": "萨特借动作过于标准、仿佛把自己当成“侍者之物”的咖啡馆侍者，剖析人如何在事实性与超越性之间自我欺骗，假装自己别无选择以逃避自由带来的焦虑。",
+              "name": "第 1 部第 2 章·自欺的双重结构、咖啡馆侍者与真诚悖论",
+              "title": "《存在与虚无》第 1 部第 2 章·自欺的双重结构、咖啡馆侍者与真诚悖论",
+              "location": "第 1 部第 2 章 §§1–3（Gallimard 1943:85–111）",
+              "text": "既然人就是其自由筹划，人又怎么可能自己欺骗自己？本章首先把**自欺**（mauvaise foi）与普通**说谎**严厉区别开：普通说谎以欺骗者与被骗者的两人分裂为前提（我知道真相而故意瞒你）；而自欺发生在同一个透明意识内部——既在欺骗自己，又必须在某种程度上知晓自己正在隐藏的东西（由此萨特激烈批判弗洛伊德“稽查机制”，认为潜意识分割只是把自欺改头换面为更狡猾的坏信念）。萨特进而通过三幕名景拆穿其秘诀：在酒吧让男伴握住手的女子把自己的手留成一具无生气的纯粹肉体物件（以**事实性**逃避选择）；动作过于精准夸张的**咖啡馆侍者**则把自己活生生演成一台“侍者机器”（仿佛人像墨水瓶就是墨水瓶那样命中注定只是侍者，抹掉**超越性**）；而狂热逼人承认“我是懦夫或罪人”的**真诚捍卫者**同样落入自欺——企图把流变自由钉死为既成标签。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/sartre/",
+              "readingNote": {
+                "title": "精读要点：自欺为何不靠“把想法锁进潜意识黑盒”，反而正依赖“意识对自身双重结构的刻意错位”？",
+                "summary": "人类存在本身就是一个“是其所不是，不是其所是”的双面结构；自欺就是反复拿自己“已经是的事实”去推卸“即将自由选择的超越”，或者反过来用虚无飘渺的理想抹煞已犯的过去。",
+                "location": "Part I Ch. 2（§§1 自欺与谎言及弗洛伊德批判；§2 自欺的诸形态；§3 自欺的“信念”）",
+                "closeReading": "精读第 2 章必辨两处深坑与后世争论：1）**萨特批判弗洛伊德“审查官（censeur）”悖论**：审查官要能把羞耻欲望拦截在潜意识门外，它必须先“认出”什么是该拦截的（即早已在意识中知道它是什么），同时又假装不知道——这说明审查官本身就是自欺的缩影，根本无需假设一个无意识实体替意识背锅；2）**“真诚”（sincerity）为何与自欺同构？**：因为你要求一个自为的人像一块铜那样老实承认“我本质上就是这个样子”，等于诱使他放弃超越既定过去的自由；3）值得注意的是，波伏娃（及当代批判学者）随后指出：咖啡馆侍者看似自愿扮演角色，但在阶级与经济迫使下，社会结构难道没有替侍者或女性强加几乎不可违抗的剧本？这正是萨特第 1 章偏向个人心理自欺的界限所在。",
+                "sources": [
+                  {
+                    "label": "SEP · Jean-Paul Sartre §3.2",
+                    "url": "https://plato.stanford.edu/entries/sartre/"
+                  },
+                  {
+                    "label": "SEP · Authenticity",
+                    "url": "https://plato.stanford.edu/entries/authenticity/"
+                  }
+                ]
+              }
             },
             {
               "id": "sartre:work:being-and-nothingness:sec:the-look",
               "kind": "chapter",
-              "name": "他人的凝视与主体对象化",
-              "title": "《存在与虚无》他人的凝视与主体对象化",
-              "location": "第3部第1章第4节",
-              "text": "通过“偷窥锁孔突然听见身后脚步声”的著名场景，说明羞耻感如何立刻向我揭示他人并非视野中的物体，而是将我凝固为被看客体的另一自由主体。",
+              "name": "第 3 部第 1–3 章·他人的凝视、羞耻与具体关系的冲突",
+              "title": "《存在与虚无》第 3 部第 1–3 章·他人的凝视、羞耻与具体关系的冲突",
+              "location": "第 3 部第 1 章第 4 节（Le regard）及第 3 章（Gallimard 1943:310–364, 430–507）",
+              "text": "在逐一指出胡塞尔类比共现、黑格尔主奴认识论及海德格尔先验“共在”（Mitsein）皆无法真正触及活生生具体他人的存在之后，第 3 部第 1 章第 4 节抛出哲学史上极具冲击力的**他人的凝视**（le regard）：想象我正嫉妒地弯腰贴在门锁孔前偷窥，此刻我不反思“我是谁”，世界只随我的视线围绕锁孔展开；忽然走廊响起脚步声，我被别人看见了！这一刻不依赖任何推理，**羞耻**（la honte）瞬间将我击穿——我第一次不再把自己当作自由主体，而是直接体验到自己沦落成另一个自由主体的观察**对象**，“流血”般失去对自身意义和周边空间的中心统治权，由此确立“他人不是我视野里的概率物体，而是那个将我对象化的他者主体”。据此第 3 章推演人与人具体关系的悲剧辩证：要么企图借爱情与受虐俘获他人自由本身（保留他人自由来肯定我），要么转入冷漠、欲望与施虐把他人压碎为纯肉体对象，二者皆在相互逃逸中周而复始。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/sartre/",
+              "readingNote": {
+                "title": "精读要点：“他人即地狱”的哲学真义——并不是讨厌社交，而是任何人都永远无法同时握住“主体的自由”与“在他人眼中被固定的样子”",
+                "summary": "剧作《禁闭》名言的本体论原版就藏在本章：他人不是外在敌人，而是我自身存在的一个不可掌控的外在面向（“我即他人所见之我”，却又偏偏永远看不见自己）。",
+                "location": "Part III Ch. 1 §4（Le regard）及 Ch. 3（爱、欲望、受虐与施虐）",
+                "closeReading": "精读第 3 部须注意两点关键结构与外部批判：1）**对“认识论他心难题”的逆转**：传统分析哲学总问“我怎么知道对面走来戴帽子的躯壳里有个心灵？”，萨特干脆颠倒过来——当你仅仅“看”别人时，别人确实可被降格为物体；唯有当你突然意识到**自己正在被别人看**（哪怕走廊空无一人，只是风吹草动让你骤生羞耻与警觉）时，他人的不可还原主体性已作为原始事实先于任何概率推论压在了你身上；2）**“冲突”是否为主体间性的唯一原初事实？**：梅洛-庞蒂与波伏娃很快从内部质疑这一绝望结论——难道除了“谁看谁 / 谁压倒谁”的凝视霸权之外，就没有前反思的共同世界协作、共情语言与相互承认的可能吗？这促成了萨特自己在《存在与虚无》注释中预留的“彻底皈依的伦理可能”以及后期向群体互惠实践的跃迁。",
+                "sources": [
+                  {
+                    "label": "SEP · Jean-Paul Sartre §3.3",
+                    "url": "https://plato.stanford.edu/entries/sartre/"
+                  },
+                  {
+                    "label": "SEP · Other Minds",
+                    "url": "https://plato.stanford.edu/entries/other-minds/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "sartre:work:being-and-nothingness:sec:situated-freedom",
+              "kind": "chapter",
+              "name": "第 4 部第 1–2 章·自由、处境系数与存在主义精神分析",
+              "title": "《存在与虚无》第 4 部第 1–2 章·自由、处境系数与存在主义精神分析",
+              "location": "第 4 部第 1–2 章（Gallimard 1943:508–708）",
+              "text": "第 4 部正面回应最常加诸萨特的误读——“既然人是绝对自由的，难道奴隶和暴君、断腿者和登山家一样想干嘛就干嘛？”萨特指出，所谓自由**绝不是按按钮般心想事成的自由（获得自由），而是选择的绝对自主性**，且自由**只能在“处境”（situation）的阻力中存在**（第 4 部第 1 章 §2）：我的出生地、过去、周围环境、他人乃至死亡构成了不可改变的给定事实（**逆境系数**，coefficient of adversity）；可恰恰是我的自由筹划赋予了这些冷硬事实以特定意义——同一块花岗岩悬崖，对决定登顶的攀岩者而言是“险峻不可逾越”，对专程欣赏野餐风景的画家而言却只是“壮丽构图”，离了人的自由筹划，岩石无所谓难易。第 2 章据此建立“存在主义精神分析”：不靠性本能或童年创伤机械解释一个人，而是溯回他如何自由选择了统摄一切具体言行的**根本筹划**（projet fondamental），并最终揭示人为何总被诱惑去追求充实自足又自由清明的“自在—自为”上帝幻梦。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/sartre/",
+              "readingNote": {
+                "title": "精读要点：区分“选择的自由”与“成功的力量”——斯多亚式的彻底自由还是过分夸大的唯意志论？",
+                "summary": "在《存在与虚无》里，萨特甚至宣称“战争中也没有无辜受害者”，认为哪怕被迫应征你也仍“选择了活下去而不是自杀”——这种极端命题很快遭到波伏娃与梅洛-庞蒂的犀利修正。",
+                "location": "Part IV Ch. 1 §§1–3（尤其 §2 自由与事实性：处境、我的过去、周围、他人、死亡）",
+                "closeReading": "精读第 4 部是理解萨特思想前后期断裂的绝对关键：1）**萨特的逻辑推演并非胡言乱语**：既然意识本身就是虚无化距离，没有任何物质因果力能强行钻进意识替你“下决定”，甚至面对酷刑，招供还是沉默最终仍经过主体意图的确认——这在本体论意义上是严密自洽的；2）**但它在政治与伦理上显露巨大盲区**：正如梅洛-庞蒂在《知觉现象学》末章和波伏娃在《第二性》分别反击的，当你把所有制度压迫、贫困饥饿与奴役全部折算成“你个人处境里仍能选择自杀或忍耐的绝对自由”，政治解放的具体物质条件就被抹平了！此外，将“死亡”贬为剥夺生命全部意味的外在荒谬终结（与海德格尔“向死而在”正面交锋），也是本章极精彩的段落。",
+                "sources": [
+                  {
+                    "label": "SEP · Jean-Paul Sartre §3.4",
+                    "url": "https://plato.stanford.edu/entries/sartre/"
+                  },
+                  {
+                    "label": "SEP · Agency",
+                    "url": "https://plato.stanford.edu/entries/agency/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "sartre:work:existentialism-humanism",
           "title": "存在主义是一种人道主义",
-          "aliases": [],
+          "aliases": [
+            "L'Existentialisme est un humanisme",
+            "Existentialism is a Humanism"
+          ],
           "year": "1946",
-          "maturity": "guided",
-          "description": "著名公开演讲整理本，以清晰晓畅的语言阐明“存在先于本质”、选择即为人立法以及存在主义并非消极绝望的行动伦理。",
-          "source": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "1945 年 10 月在巴黎维也纳俱乐部发表的轰动公开讲演整理本（1946 年出版），针对当时天主教保守派与法共马克思主义者对存在主义“纵容绝望、个人主义虚无与资产阶级颓废”的双面夹击，以高度凝练的语言提出“存在先于本质”“选择自己即为人立法”与“自由与责任的行动伦理”，亦因之引来海德格尔《关于人道主义的书信》的长篇哲思反驳。",
+          "edition": "1946 年 Nagel / Gallimard 讲演录定本（含讨论答辩纪要）",
+          "source": "https://plato.stanford.edu/entries/sartre/",
+          "catalog": "https://iep.utm.edu/sartre-ex/",
+          "readingNote": {
+            "title": "全篇导读：一部既是存在主义最流行入门书、又最令萨特本人晚年略感后悔的讲演",
+            "summary": "为了在左翼与宗教辩论中通俗捍卫行动伦理，萨特在这里把《存在与虚无》中“冲突的我—他结构”悄悄改造为带点康德普遍立法味道的互相依存。",
+            "location": "L'Existentialisme est un humanisme（1946）",
+            "closeReading": "学界阅读这篇短篇演讲常把它当作从《存在与虚无》过渡到后期政治转向的枢纽文献：一方面它用“裁纸刀 vs 人”、“在抵抗组织与照顾独居母亲间两难抉择的青年”等生动手势，把艰涩本体论翻译成战后欧洲青年最需要的行动担当；另一方面，演讲中突然宣称“我选择自己时也在选择全人类”的康德式普遍化跳跃（不仅难从《存在与虚无》严密推导，甚至萨特晚年也承认此书带有过分简化的口号色彩），恰恰触发了海德格尔 1946 年底《关于人道主义的书信》的深刻拆解。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Paul Sartre §4",
+                "url": "https://plato.stanford.edu/entries/sartre/"
+              },
+              {
+                "label": "SEP · Existentialism",
+                "url": "https://plato.stanford.edu/entries/existentialism/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "sartre:work:existentialism-humanism:sec:existence-precedes-essence",
+              "kind": "chapter",
+              "name": "前半篇·“存在先于本质”、遗弃感与为全人类立法",
+              "title": "《存在主义是一种人道主义》前半篇·“存在先于本质”、遗弃感与为全人类立法",
+              "location": "讲演前半篇（“裁纸刀”喻、陀思妥耶夫斯基命题与青年抉择例）",
+              "text": "开宗明义提炼全派总纲——**“存在先于本质”**（l'existence précède l'essence）：对于工匠制造的裁纸刀，概念设计图与用途（本质）先于实物存在；自 18 世纪启蒙至无神论人类学，人们虽嘴上取消上帝，却仍保留“普遍永恒人性”这一蓝图预设。无神论存在主义彻底连根拔除这一拐杖：人首先在世界上出场、遭遇自身并投向未来，**然后才借自己做出的选择定义自己是谁**——人除自己造就之物外别无所有。正因既没有天国预设的道德密码，也无所谓先天善恶本性，“如果上帝不存在，一切便都是被允许的”（陀思妥耶夫斯基），人处于无依无靠的**被遗弃**（délaissement）境地而“注定自由”。在著名的“青年抉择赴英参加自由法国战斗还是留守照料孤母”之例中，萨特表明没有任何现成道德法典（无论基督教博爱还是康德“人是目的”）能替他代做计算——唯独真实投入的行动本身才创造出价值。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/sartre/",
+              "readingNote": {
+                "title": "精读要点：从“没有预先规则”滑向“我为全人类立下范本”之间的论证跳跃",
+                "summary": "萨特试图用“选婚姻或入党即肯定该行动对全人类的价值”来反驳“岂非想干什么就干什么”的指责，但这恰恰引发了伦理学界最大争议。",
+                "location": "讲演前半篇（“存在先于本质”至“青年抉择”）",
+                "closeReading": "精读前半篇要把赞美与批判眼光同时擦亮：1）**如何驳斥“任意决定论”借口**？萨特以两句利箭回击天主教与心理决定论者：把自己的软弱与退缩怪罪给“人性本恶”或“情欲冲动不可抗”，正是一种懦弱自欺——懦夫是自己让自己成为懦夫的，英雄也是自己让自己成为英雄的；2）**康德式“替全人类立法”的理论裂缝**：若按《存在与虚无》彻底自由无根据的前提，我选择某行动为何就必然意味着“我主张人人都该如此选”？当那位青年最终决定留下来照顾母亲，难道他在主张所有法国青年都该拒绝抗击纳粹吗？可见萨特在公开演讲里略显仓促地把“绝对主观自决”与“普遍伦理责任”强行拧在一起——真正系统填补这一伦理缺口的，正是波伏娃两年后出版的《模棱两可的伦理学》。",
+                "sources": [
+                  {
+                    "label": "SEP · Jean-Paul Sartre §4",
+                    "url": "https://plato.stanford.edu/entries/sartre/"
+                  },
+                  {
+                    "label": "IEP · Sartre: Existentialism",
+                    "url": "https://iep.utm.edu/sartre-ex/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "sartre:work:existentialism-humanism:sec:humanism-controversy",
+              "kind": "chapter",
+              "name": "后半篇·“绝望”的行动真义与“存在主义人道主义”论战",
+              "title": "《存在主义是一种人道主义》后半篇·“绝望”的行动真义与“存在主义人道主义”论战",
+              "location": "讲演后半篇及末段“两种人道主义”界分",
+              "text": "后半篇直面“存在主义只让人萎靡绝望”和“主观主义滑向封闭孤岛”的批评，逐一界定存在主义术语的严苛含义：**焦虑**不是阻止行动的软弱，而是所有肩负千万人重担的指挥官在行动瞬间必经的清醒责任感；**绝望**（désespoir）绝非颓废等死，而是仅依靠握在自己能力边界内的现实概率去拼搏行动，决不把胜利幻想寄托于“历史必然规律”或上帝仁慈（反驳法共决定论！）。演讲尾声郑重划清两种“人道主义”：萨特坚决拒斥孔德实证主义那种“把人当成宇宙骄傲成果加以崇拜”的封闭**人道主义**（嘲讽其最终难免滑向法西斯自我吹捧）；真正存在的“存在主义人道主义”，只是提醒人除了向自身之外超越投身（transcendance）的世界并把人类创造力置于宇宙中心之外，**再没有别的立法者**——人正是通过在自身之外追求解放目标而实现人之为人的。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/sartre/",
+              "readingNote": {
+                "title": "精读要点：从这次巴黎讲座到海德格尔《关于人道主义的书信》的思想大交锋",
+                "summary": "萨特本想借这篇演说向海德格尔致意结盟，不料却引来弗莱堡哲学家一记冷峻断交般的哲学清算：“颠倒过来的柏拉图主义依然还是形而上学”。",
+                "location": "讲演后半篇及附录答辩（对照海德格尔 GA 9:313–364）",
+                "closeReading": "这段文献构成了 20 世纪欧陆哲学史上最重要的一次跨国交锋：1）**萨特向马克思主义靠拢的伏笔**：讲演结尾答辩部分（与马克思主义者纳维尔 Jean-Pierre Naville 的交锋）已明显露出萨特的妥协与调整——他承认处境包含历史与物质条件，开始反击法共“你们只是把自由藏在了所谓辩证必然性的规律外衣下”；2）**海德格尔的致命反击**：在次年刊出的《关于人道主义的书信》中，海德格尔直指萨特竟把柏拉图以来“本质（essentia）先于实存（existentia）”的陈旧拉丁经院范畴原封不动翻个个儿，宣布“存在先于本质”就算完成了哲学革命——却压根没有追问“存在本身”究竟如何向人敞开！海德格尔更警告：哪怕否定“崇拜人类”，只要把人捧成“价值的唯一制造者和宇宙唯一立法者”，萨特仍然站立在笛卡尔以降近代主体性形而上学与技术意志霸权的同一条跑道上。",
+                "sources": [
+                  {
+                    "label": "SEP · Jean-Paul Sartre §4",
+                    "url": "https://plato.stanford.edu/entries/sartre/"
+                  },
+                  {
+                    "label": "SEP · Martin Heidegger",
+                    "url": "https://plato.stanford.edu/entries/heidegger/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "sartre:work:critique-dialectical-reason",
           "title": "辩证理性批判",
-          "aliases": [],
+          "aliases": [
+            "Critique de la raison dialectique",
+            "Critique of Dialectical Reason"
+          ],
           "year": "1960",
-          "maturity": "guided",
-          "description": "后期核心理论著作，尝试以人类实践（praxis）、惰性实践与系列/融合群体概念重建马克思主义的人学与历史辩证法。",
-          "source": "https://www.marxists.org/reference/archive/sartre/works/critic/collectives.htm",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "后期萨特最具雄心的社会历史哲学巨著（第 1 卷《实践集合体理论》1960 年刊行，卷首附《方法问题》；未竟第 2 卷《历史的可理解性》于 1985 年身后出版）。彻底告别早年抽象孤立的绝对自由，以“匮乏”“实践”“惰性实践”“系列”与“融合群体”等原创范畴重构马克思主义人学与历史辩证法。",
+          "edition": "Gallimard 1960 年第 1 卷（含 1957《方法问题》）与 1985 年第 2 卷遗稿",
+          "source": "https://plato.stanford.edu/entries/sartre/",
+          "catalog": "https://iep.utm.edu/sartre-p/",
+          "readingNote": {
+            "title": "全书导读：萨特到底是如何从“他人即地狱”走到“巴士底狱融合群体”的？",
+            "summary": "后期萨特既拒绝背叛个体能动性与自由（反抗斯大林教条化经济决定论），又诚实承认早年没有看到饥饿、匮乏与物质机器如何扭曲人的选择。",
+            "location": "Questions de méthode (1957) & Critique de la raison dialectique, Tome I (1960)",
+            "closeReading": "如果说《存在与虚无》是一部从个人意识往外推演的静态现象学本体论，那么《辩证理性批判》就是一部向历史与物质沉淀下潜的“历史人类学批判”：1）全书名称有意仿效康德《纯粹理性批判》，即追问“历史与社会整体化的辩证理解究竟是如何可能的，其边界又在哪里？”——答案不是恩格斯式的“自然辩证法”（把物质宇宙当作主体），而是唯独扎根于有血有肉、有需求的人类个体实践（praxis）；2）但只要世界还处于物质匮乏（rareté）之中，人的实践就会反过来固化在物质制度里变成奴役自己的“惰性实践”，形成“系列—融合—组织—制度化僵死”的悲剧螺旋，既回应了梅洛-庞蒂 1955 年对他的批评，也预示了法国结构主义崛起前夕主体哲学的最后抗争。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Paul Sartre §5",
+                "url": "https://plato.stanford.edu/entries/sartre/"
+              },
+              {
+                "label": "IEP · Sartre's Political Philosophy",
+                "url": "https://iep.utm.edu/sartre-p/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "sartre:work:critique-dialectical-reason:sec:method-praxis",
+              "kind": "chapter",
+              "name": "导论《方法问题》与第 1 编·前进—逆溯法及匮乏下的实践",
+              "title": "《辩证理性批判》导论《方法问题》与第 1 编·前进—逆溯法及匮乏下的实践",
+              "location": "Questions de méthode (1957) & Tome I, Livre I（Gallimard 1960）",
+              "text": "卷首长文《方法问题》大胆重整战后左翼思想版图：马克思主义因其把握了当代资本主义历史总体矛盾而成为“我们时代不可超越的哲学”，但教条斯大林主义却把人蒸发为干瘪的经济统计数字（仿佛“瓦雷里是个小资产阶级知识分子毫无疑问，可并非每个小资产阶级知识分子都是瓦雷里！”）。存在主义作为“寄生性”批判意识形态的使命，正是重新恢复具体个人借**筹划与实践**（praxis）超越既定物质条件的自由中介。为此萨特创立**前进—逆溯法**（méthode progressive-régressive）：先向后逆溯追溯个体的家庭、阶级与物质处境，再向前进发重构他如何通过独特创造性的自由筹划冲破这些条件。随后正文第 1 编揭示人类历史对抗的原初动力并非黑格尔纯粹抽象的自我意识承认，而是身体面临的**需要**（besoin）与历史事实中的**匮乏**（rareté）——因为地球资源总是不够所有人享用，每个他人都潜在成为夺走我口粮的“非人敌人”，暴力与异化由此植入一切社会关系之根。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/sartre/",
+              "readingNote": {
+                "title": "精读要点：存在主义没有“投降”教条马克思主义，而是借“匮乏”与“需要”重构历史可理解性",
+                "summary": "不同于“存在与虚无”时期把意识当作无物质重量的透明虚无，萨特在此从“饥饿的胃和劳动的手”重新出发，却绝不允许结构吞掉行动者。",
+                "location": "Questions de méthode I–III；Critique Tome I, Livre I（需要与匮乏）",
+                "closeReading": "留意后期方法论上的两项重要推进：1）**对苏联“自然辩证法”的哲学狙击**：若按照正统教科书说连化学分子和石头也按正反合辩证法则运转，历史就会变成人类无能为力的铁血机器；萨特坚持只有具有“匮乏—需要—超越筹划”结构的人类有机体实践才开启辩证法；2）**“匮乏”（rareté）重塑《存在与虚无》的“他人冲突”**：早年萨特把主体间冲突说成永恒的本体论宿命（凝视必然物化对方），此刻则承认“他人即敌人”主要历史地源自物质稀缺下的争夺——换言之，虽然历史不能保证乌托邦终结，但一旦从物质匮乏结构中突围，互相承认的自由互惠在原则上便具备了真实历史条件。",
+                "sources": [
+                  {
+                    "label": "SEP · Jean-Paul Sartre §5",
+                    "url": "https://plato.stanford.edu/entries/sartre/"
+                  },
+                  {
+                    "label": "SEP · Karl Marx",
+                    "url": "https://plato.stanford.edu/entries/marx/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "sartre:work:critique-dialectical-reason:sec:practico-inert",
+              "kind": "chapter",
+              "name": "第 1 卷第 1 编·惰性实践、被加工物质与“反目的性”",
+              "title": "《辩证理性批判》第 1 卷第 1 编·惰性实践、被加工物质与“反目的性”",
+              "location": "Tome I, Livre I（Du practico-inerte, Contre-finalité）",
+              "text": "人类实践如何反过来变成了统治自己的冰冷命运？萨特在此创造出全书最具穿透力的概念——**惰性实践**（le pratico-inerte）。当无数个体的自由劳动印刻在惰性物质（土地、机器、货币、城市、官僚档案）之上后，这些**被加工过的物质**（matière ouvrée）并不会安分服从创造者，而是吸收并凝固人类过往意图，转化为带着自身惯性回击人类的**反目的性**（contre-finalité）——就像古代中国农民世世代代为了开垦养家而砍伐山林，每一户都在理性地为生计而努力，可千万户自由实践叠加在山体水文物质上却最终合力制造出吞没农田的毁灭性洪水！同样地，美洲白银涌入西班牙本想富国却引发恶性通胀，现代金融与流水线使“物成了人的主人，人成了被物操弄的附庸”。由此，萨特不再把异化误当成纯粹意识自欺，而是严格定义为人类实践对象化后在物质中介里爆发的结构性异化。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/sartre/",
+              "readingNote": {
+                "title": "精读要点：萨特如何用“反目的性”改写马克思的异化与物化理论？",
+                "summary": "不是神秘的“社会铁律”或“资本妖怪”从天而降奴役人，而是千百万人分散且真实的自由行动沉淀为物后，以无人意图的方式反过来钳制所有人。",
+                "location": "Critique Tome I, Livre I（中国农民伐林与西班牙黄金流例）",
+                "closeReading": "“惰性实践”堪称萨特晚年献给社会哲学的最深刻范畴（甚至比阿尔都塞和福柯的“无主体结构”早一步触及制度惯性却又不放弃人的能动根基）：1）**与“集体行动非意图后果”社会学传统的交汇**：从斯密“看不见的手”到现代生态危机与官僚红头文件，每个人局部理性的劳动累积成整体毁灭性灾难；萨特坚持哪怕最冷酷的惰性实践结构，背后驱动它的每一丝能量仍然来自人曾经注入的活生生的实践（这也正是为什么“反抗与重塑”永远并未绝望）；2）**为何说这构成了对《存在与虚无》“咖啡馆侍者”的重大修正？**：早年萨特把工人屈服于角色归为心理“自欺”；此刻他看清：是工厂机器节奏、薪资制度和贫富结构构成了一整套强迫人扮演顺从齿轮的“惰性实践场”。",
+                "sources": [
+                  {
+                    "label": "SEP · Jean-Paul Sartre §5",
+                    "url": "https://plato.stanford.edu/entries/sartre/"
+                  },
+                  {
+                    "label": "SEP · Alienation",
+                    "url": "https://plato.stanford.edu/entries/alienation/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "sartre:work:critique-dialectical-reason:sec:series-fused-group",
+              "kind": "chapter",
+              "name": "第 1 卷第 2 编·系列性、巴士底狱“融合群体”与制度化循环",
+              "title": "《辩证理性批判》第 1 卷第 2 编·系列性、巴士底狱“融合群体”与制度化循环",
+              "location": "Tome I, Livre II（Du groupe à l'histoire：Sérialité & Groupe en fusion）",
+              "text": "惰性实践主宰的日常社会究竟呈何种形态？第 2 编借巴黎**圣日耳曼大街等公交车的队列**揭露现代人典型的孤立状态——**系列性**（sérialité）：排队的人肩并肩站着，却彼此漠然敌对且随时准备争抢有限座位，他们唯一的“共同性”全靠身外一辆公共汽车或收音机广播这件惰性物被动串起，谁也不敢站出来说话，只觉得“没办法，别人也都这么干”（每个人都成了自己眼里的“他人”）。但历史如何打破系列无力感？萨特剖析 1789 年 7 月巴黎市民面对国王军队围困时骤然爆发的**融合群体**（groupe en fusion）：迫在眉睫的共同死亡威胁瞬间熔化了隔阂，每个人透过充当“调节性第三方”的邻居望见彼此一致的反抗筹划——“我就是每一个人，每个人都在我里面起作用”，合力攻占巴士底狱。然而胜利后的悲剧旋即展开：为防群体重新解体回系列，人们立下**誓言**（serment，以死约防止背叛，即兄弟情谊与恐怖同生），接着分化职能成立**组织**，最终往往再次僵化为官僚**制度与国家**，重新跌入惰性实践。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/sartre/",
+              "readingNote": {
+                "title": "精读要点：从“融合群体的狂欢”到“誓言—恐怖—官僚制度”，萨特留给 20 世纪政治哲学的严峻警示",
+                "summary": "萨特绝非盲目歌颂暴力的浪漫革命家——他极为诚实地推演出“为何革命成功后往往迅速重演官僚压迫与恐怖统治”的内在辩证轨迹。",
+                "location": "Critique Tome I, Livre II（排队系列、1789 巴士底狱群体、誓言与制度化）",
+                "closeReading": "精读第 2 编能直接看清为何萨特晚期思想既震动了 1968 年五月风暴又引发列维-斯特劳斯的尖锐论战：1）**系列性（seriality）与海德格尔“常人”的深刻对话**：海德格尔把公共随大流视为人类存在结构本身，萨特却借排队与舆论广播揭示其背后的物质稀缺竞争与互相猜忌——后世艾里斯·马里恩·杨（Iris Marion Young）更把“系列”引入女性主义政治哲学，精彩阐明“女性并非共享同一本质的群体，而常常是被父权制度排进同一条被动约束队列的‘系列’”；2）**“誓言与兄弟—恐怖”（fraternité-terreur）的冷峻洞察**：一旦没有共同外敌，融合群体为了保住团结只能发明纪律制裁与背叛审查，由活的共同实践再度变回“令人麻木的官僚机器”——这一辩证张力与阿伦特《论革命》对“革命后自由传统遗失”的哀叹异曲同工。",
+                "sources": [
+                  {
+                    "label": "SEP · Jean-Paul Sartre §5",
+                    "url": "https://plato.stanford.edu/entries/sartre/"
+                  },
+                  {
+                    "label": "IEP · Sartre's Political Philosophy",
+                    "url": "https://iep.utm.edu/sartre-p/"
+                  }
+                ]
+              }
+            }
+          ]
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "saussure",
@@ -23200,13 +25171,13 @@ window.philosophyAtlasData = {
       "fromPerson": "hegel",
       "toPerson": "kierkegaard",
       "fromNode": "hegel:work:logic:sec:doctrine-of-being",
-      "toNode": "kierkegaard:work:fear-and-trembling",
+      "toNode": "kierkegaard:work:postscript:sec:truth-is-subjectivity",
       "type": "回应",
-      "note": "克尔凯郭尔尖锐讽刺黑格尔打造了宏伟思辨体系宫殿却只能住在旁边的狗舍里，直击《大逻辑》开篇妄图把时间存在运动塞入抽象概念序列的谬误；他以亚伯拉罕的信仰之跃与个体焦虑抉择捍卫不可被系统消解的生存真理。",
+      "note": "克尔凯郭尔尖锐讽刺黑格尔打造了宏伟思辨体系宫殿却只能住在旁边的狗舍里，直击《大逻辑》开篇“纯有—纯无—变易”妄图把时间存在运动塞入抽象概念序列的谬误，并在《最后的非科学附言》以“逻辑体系可能，存在体系不可能”及“主观性即真理”捍卫具体个人的生存抉择。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/kierkegaard/",
       "reference": {
-        "label": "克尔凯郭尔《恐惧与颤栗》《最后的非科学附言》批判黑格尔《逻辑学》开端（GW 21:68–70）",
+        "label": "克尔凯郭尔《最后的非科学附言》（SKS 7:105–120, 182–228）批判黑格尔《逻辑学》开端（GW 21:68–70）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -23216,13 +25187,13 @@ window.philosophyAtlasData = {
       "fromPerson": "schelling",
       "toPerson": "kierkegaard",
       "fromNode": "schelling:work:human-freedom",
-      "toNode": "kierkegaard:work:sickness-unto-death",
+      "toNode": "kierkegaard:work:concept-of-anxiety",
       "type": "师承",
-      "note": "1841 年克尔凯郭尔专程赴柏林聆听晚年谢林批判黑格尔“否定哲学”的著名讲座，起初欣喜于谢林提出“现实存在”维度，随后不满其转向神话哲学而独自开辟存在主义之路。",
+      "note": "1841 年克尔凯郭尔专程赴柏林聆听晚年谢林批判黑格尔“否定哲学”的著名讲座，起初欣喜于谢林重提“现实性”（Wirklichkeit）与自由深渊维度，随后不满其流于神智学系统而独自开辟存在主义之路，深刻滋养《焦虑的概念》与《附言》。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/kierkegaard/",
       "reference": {
-        "label": "克尔凯郭尔柏林时期日记与谢林讲座笔记（1841–1842）",
+        "label": "克尔凯郭尔柏林谢林讲座笔记（1841–1842）与《焦虑的概念》（SKS 4）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -23599,14 +25570,14 @@ window.philosophyAtlasData = {
       "id": "kierkegaard-heidegger",
       "fromPerson": "kierkegaard",
       "toPerson": "heidegger",
-      "fromNode": "kierkegaard:work:sickness-unto-death",
+      "fromNode": "kierkegaard:work:concept-of-anxiety",
       "toNode": "heidegger:work:being-and-time:sec:das-man-anxiety",
       "type": "承接",
-      "note": "海德格尔在《存在与时间》中把克尔凯郭尔的“畏”（焦虑）、“瞬间”与个体决断去神学化，改造为揭示此在向死而在与本真时间性的基础存在论结构。",
+      "note": "海德格尔在《存在与时间》§40 脚注明确盛赞克尔凯郭尔《焦虑的概念》对“畏”之现象学的穿透性剖析（并及《附言》“瞬间”与存在抉择），同时批评其存在论仍受黑格尔掣肘，从而将其去神学化改造为此在向死而在的基础存在论结构。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/heidegger/",
       "reference": {
-        "label": "海德格尔《存在与时间》§40 脚注（SZ 190）、§45、§68",
+        "label": "海德格尔《存在与时间》§40 脚注（SZ 190）、§45 脚注（SZ 235）、§68 脚注（SZ 338）引克尔凯郭尔《焦虑的概念》《附言》",
         "kind": "primary"
       },
       "additionalReference": null
@@ -23920,13 +25891,13 @@ window.philosophyAtlasData = {
       "fromPerson": "husserl",
       "toPerson": "sartre",
       "fromNode": "husserl:work:ideas-i:sec:transcendental-reduction",
-      "toNode": "sartre:work:being-and-nothingness",
+      "toNode": "sartre:work:being-and-nothingness:sec:in-itself-for-itself",
       "type": "承接",
-      "note": "萨特 1933–1934 年赴柏林研习胡塞尔现象学，欣喜地从中看到走出主观唯心论“消化哲学”的出路——意向性把意识直接抛向世界，但萨特在《自我的超越性》拒斥先验自我，把意识彻底清空为虚无化的自由。",
+      "note": "萨特 1933–1934 年赴柏林研习胡塞尔现象学，欣喜地从中看到走出主观唯心论“消化哲学”的出路——意向性把意识直接抛向世界；但他在《自我的超越性》与《存在与虚无》导论拒斥先验自我，把意识彻底清空为虚无化的自为存在。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/sartre/",
       "reference": {
-        "label": "萨特《自我的超越性》（1936）与《存在与虚无》导论对照胡塞尔《观念I》§§49–57",
+        "label": "萨特《自我的超越性》（1936）与《存在与虚无》导论（1943）对照胡塞尔《观念I》§§49–57",
         "kind": "primary"
       },
       "additionalReference": null
@@ -23935,14 +25906,14 @@ window.philosophyAtlasData = {
       "id": "heidegger-sartre",
       "fromPerson": "heidegger",
       "toPerson": "sartre",
-      "fromNode": "heidegger:work:being-and-time",
-      "toNode": "sartre:work:being-and-nothingness",
+      "fromNode": "heidegger:work:being-and-time:sec:das-man-anxiety",
+      "toNode": "sartre:work:being-and-nothingness:sec:in-itself-for-itself",
       "type": "承接",
-      "note": "萨特从海德格尔《存在与时间》大量吸收被抛性、操心、畏与虚无概念，在《存在与虚无》中将其铸造成激进的自由主体哲学；海德格尔随后在《关于人道主义的书信》中明确批判萨特仍未跳出主体形而上学。",
+      "note": "萨特从海德格尔《存在与时间》吸收被抛性、操心、畏与虚无概念，在《存在与虚无》第 1 部第 1 章将其铸造成以反思前我思为核心的自由主体哲学，区别于海德格尔超个人主体的存在澄明视域。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/sartre/",
       "reference": {
-        "label": "萨特《存在与虚无》第 1 部第 1 章对照海德格尔《关于人道主义的书信》（GA 9:328–331）",
+        "label": "萨特《存在与虚无》导论及第 1 部第 1 章（1943）对照海德格尔《存在与时间》§§40–41",
         "kind": "primary"
       },
       "additionalReference": null
@@ -23952,7 +25923,7 @@ window.philosophyAtlasData = {
       "fromPerson": "heidegger",
       "toPerson": "arendt",
       "fromNode": "heidegger:work:being-and-time:sec:being-towards-death",
-      "toNode": "arendt:work:human-condition",
+      "toNode": "arendt:work:human-condition:sec:action-natality",
       "type": "师承",
       "note": "阿伦特早年在马堡随海德格尔求学，但她的政治哲学在根本立场上扭转了导师的“向死而在”——以人被生入复数世界的“诞生性”（natality）和自由公共行动取代孤独的死亡沉思。",
       "main": true,
@@ -24000,7 +25971,7 @@ window.philosophyAtlasData = {
       "fromPerson": "kant",
       "toPerson": "arendt",
       "fromNode": "kant:work:judgment:sec:beautiful-taste",
-      "toNode": "arendt:work:life-of-mind",
+      "toNode": "arendt:work:life-of-mind:sec:judging-kant",
       "type": "承接",
       "note": "阿伦特晚年在新学院讲授《康德政治哲学讲义》，创造性地从《判断力批判》审美共通感与“设身处地为他人思考的宽广心胸”（§40）中提炼出其未竟的政治判断力理论。",
       "main": false,
@@ -24015,14 +25986,14 @@ window.philosophyAtlasData = {
       "id": "sartre-beauvoir",
       "fromPerson": "sartre",
       "toPerson": "beauvoir",
-      "fromNode": "sartre:work:being-and-nothingness",
-      "toNode": "beauvoir:work:ethics-of-ambiguity",
+      "fromNode": "sartre:work:being-and-nothingness:sec:situated-freedom",
+      "toNode": "beauvoir:work:ethics-of-ambiguity:sec:ambiguity-freedom",
       "type": "交往",
-      "note": "波伏娃与萨特是二十世纪最著名的思想伴侣，二人共享存在主义处境哲学框架，但波伏娃率先发展出处境中的伦理学，并深刻指出了结构性社会压迫对主体自由空间的实质限制。",
+      "note": "波伏娃与萨特共享存在主义处境自由框架，但在萨特《存在与虚无》留下“伦理前景”悬案后，波伏娃率先在《模棱两可的伦理学》系统论证“意欲自己自由即必须意欲他人自由”，并深刻指出结构性压迫对主体自由空间的实质限制。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/beauvoir/",
       "reference": {
-        "label": "波伏娃《模棱两可的伦理学》第 2 部与《第二性》",
+        "label": "波伏娃《模棱两可的伦理学》第 1–2 编（1947）对照萨特《存在与虚无》第 4 部（1943）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -24080,13 +26051,13 @@ window.philosophyAtlasData = {
       "fromPerson": "husserl",
       "toPerson": "merleau-ponty",
       "fromNode": "husserl:work:crisis:sec:lifeworld-ontology",
-      "toNode": "merleau-ponty:work:phenomenology-perception:sec:lived-body",
+      "toNode": "merleau-ponty:work:phenomenology-perception:sec:critique-prejudices",
       "type": "承接",
-      "note": "梅洛-庞蒂 1939 年率先赴鲁汶档案馆研读胡塞尔未刊遗稿，极大地吸收了晚期胡塞尔《危机》的“生活世界”与《观念II》动觉身体现象学，在《知觉现象学》中把现象学还原重释为惊奇地回到前反思的具身世界。",
+      "note": "梅洛-庞蒂 1939 年率先赴鲁汶档案馆研读胡塞尔未刊遗稿，极大地吸收了晚期胡塞尔《危机》的“生活世界”与《观念II》动觉身体现象学，在《知觉现象学》序言把现象学还原重释为“完全还原的不可能性”——惊奇地回到前反思的具身世界。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/merleau-ponty/",
       "reference": {
-        "label": "梅洛-庞蒂《知觉现象学》序言对照胡塞尔《危机》§§33–38（Hua VI）",
+        "label": "梅洛-庞蒂《知觉现象学》序言（1945:i–xvi）对照胡塞尔《危机》§§33–38（Hua VI）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -24096,13 +26067,13 @@ window.philosophyAtlasData = {
       "fromPerson": "descartes",
       "toPerson": "merleau-ponty",
       "fromNode": "descartes:work:meditations:sec:med6",
-      "toNode": "merleau-ponty:work:eye-and-mind",
+      "toNode": "merleau-ponty:work:eye-and-mind:sec:cartesian-optics",
       "type": "回应",
-      "note": "梅洛-庞蒂毕生以笛卡尔心身二元论和光学几何模型为对照靶子，在《知觉现象学》与《眼与心》中证明“我能”的身体图式与世界肉身先于纯粹反思的“我思”。",
+      "note": "梅洛-庞蒂毕生以笛卡尔心身二元论及《屈光学》“盲人手杖/铜版画投影”视觉模型为批判靶子，在《知觉现象学》与《眼与心》第 3 节证明“我能”的身体图式与世界肉身先于纯粹反思的“我思”。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/merleau-ponty/",
       "reference": {
-        "label": "梅洛-庞蒂《眼与心》第 3 节、《知觉现象学》第 1 部",
+        "label": "梅洛-庞蒂《眼与心》第 3 节（1961）、《知觉现象学》第 1 部对照笛卡尔《第六沉思》与《屈光学》",
         "kind": "primary"
       },
       "additionalReference": null
@@ -25160,9 +27131,9 @@ window.philosophyAtlasData = {
       "fromPerson": "pascal",
       "toPerson": "kierkegaard",
       "fromNode": "pascal:work:pensees:sec:heart-wager",
-      "toNode": "kierkegaard:work:fear-and-trembling",
+      "toNode": "kierkegaard:work:fear-and-trembling:sec:resignation-faith",
       "type": "对读",
-      "note": "跨世纪生存抉择对读：帕斯卡在《思想录》L 418 / B 233 以无限—虚无赌注击破理性中立；克尔凯郭尔（晚至 1850 年后方直接研读帕斯卡札记）则在《恐惧与颤栗》中独立以亚伯拉罕“信仰的跳跃”反叛黑格尔体系理性，两人遥相呼应被后世并称。",
+      "note": "跨世纪生存抉择对读：帕斯卡在《思想录》L 418 / B 233 以无限—虚无赌注击破理性中立；克尔凯郭尔（晚至 1850 年后方直接研读帕斯卡札记）则在《恐惧与颤栗》中独立以亚伯拉罕“信仰的双重运动”反叛黑格尔体系理性，两人遥相呼应被后世并称。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/pascal/",
       "reference": {
@@ -25360,6 +27331,118 @@ window.philosophyAtlasData = {
       "source": "https://plato.stanford.edu/entries/popper/",
       "reference": {
         "label": "波普尔《猜想与反驳》第 7 章、《客观知识》第 1–2 章、LScD §29 对照康德《纯粹理性批判》B 序言",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "hegel-kierkegaard-ethical",
+      "fromPerson": "hegel",
+      "toPerson": "kierkegaard",
+      "fromNode": "hegel:work:philosophy-of-right:sec:preface-abstract-morality",
+      "toNode": "kierkegaard:work:fear-and-trembling:sec:teleological-suspension",
+      "type": "回应",
+      "note": "克尔凯郭尔假名“沉默者约翰内斯”在《恐惧与颤栗》难题一至三正面挑战黑格尔《法哲学原理》（§§129–156）关于“客观普遍伦理高于一切个人主观良心”的体系铁律，以亚伯拉罕献祭以撒论证“单个个人”在信仰中对普遍伦理的“目的论悬置”。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/kierkegaard/",
+      "reference": {
+        "label": "克尔凯郭尔《恐惧与颤栗》（SKS 4:148–171）批判黑格尔《法哲学原理》§§129–156",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "kierkegaard-sartre",
+      "fromPerson": "kierkegaard",
+      "toPerson": "sartre",
+      "fromNode": "kierkegaard:work:fear-and-trembling:sec:teleological-suspension",
+      "toNode": "sartre:work:existentialism-humanism:sec:existence-precedes-essence",
+      "type": "承接",
+      "note": "萨特在《存在与虚无》第 1 部第 1 章及《存在主义是一种人道主义》中把克尔凯郭尔“亚伯拉罕的焦虑”（“我真的是亚伯拉罕吗？”）去神学化，改铸为无神论者在无现成价值保证时的绝对抉择重担，并在《方法问题》首节盛赞克尔凯郭尔反黑格尔的生存真实性。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/sartre/",
+      "reference": {
+        "label": "萨特《存在主义是一种人道主义》（1946）、《存在与虚无》第 1 部第 1 章 §5 及《方法问题》（1957）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "sartre-heidegger",
+      "fromPerson": "sartre",
+      "toPerson": "heidegger",
+      "fromNode": "sartre:work:existentialism-humanism:sec:humanism-controversy",
+      "toNode": "heidegger:work:letter-on-humanism:sec:shepherd-being",
+      "type": "回应",
+      "note": "针对萨特在《存在主义是一种人道主义》以“存在先于本质”宣布人乃价值唯一立法者，海德格尔在 1947 年《关于人道主义的书信》犀利反驳“颠倒过来的形而上学命题依然是形而上学命题”，强调人不是存在者的主宰而是存在的看护者。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/heidegger/",
+      "reference": {
+        "label": "海德格尔《关于人道主义的书信》（GA 9:328–342）回应萨特《存在主义是一种人道主义》（1946）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "beauvoir-sartre",
+      "fromPerson": "beauvoir",
+      "toPerson": "sartre",
+      "fromNode": "beauvoir:work:second-sex:sec:situation-liberation",
+      "toNode": "sartre:work:critique-dialectical-reason:sec:method-praxis",
+      "type": "交往",
+      "note": "当代学界推翻波伏娃单向追随萨特的旧见：从 1943 年《她来过》、1944 年《皮洛士与昔涅阿斯》至 1949 年《第二性》，波伏娃持续质疑早期绝对抽象自由观、凸显物质制度处境对主体空间的实质压迫，与萨特后期转向《辩证理性批判》匮乏及惰性实践分析形成双向互动。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/beauvoir/",
+      "reference": {
+        "label": "波伏娃《第二性》（1949）、《皮洛士与昔涅阿斯》（1944）及萨特《辩证理性批判》（1960）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "marx-sartre",
+      "fromPerson": "marx",
+      "toPerson": "sartre",
+      "fromNode": "marx:work:german-ideology:sec:premises-production",
+      "toNode": "sartre:work:critique-dialectical-reason:sec:practico-inert",
+      "type": "承接",
+      "note": "后期萨特在《方法问题》宣布马克思主义是“我们时代不可超越的哲学”，在《辩证理性批判》中承接马克思《德意志意识形态》的物质实践前提与异化分工批判，以个体实践在“匮乏”中的“惰性实践”与“反目的性”抗衡教条机械经济决定论。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/sartre/",
+      "reference": {
+        "label": "萨特《方法问题》（1957）与《辩证理性批判》第 1 卷第 1 编（1960）对照马克思《德意志意识形态》",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "marx-arendt",
+      "fromPerson": "marx",
+      "toPerson": "arendt",
+      "fromNode": "marx:work:german-ideology:sec:premises-production",
+      "toNode": "arendt:work:human-condition:sec:labor-work-action",
+      "type": "回应",
+      "note": "阿伦特在《人的境况》第 3 章（§§11–17）高度评价马克思对异化与消费社会的深刻观察，却尖锐批评其将建造耐久人工世界的“工作”与自由公共“行动”一并缩水为生物代谢意义的“劳动”，指出其在“劳动创造人”与“未来摆脱劳动”间存在内在张力。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/arendt/",
+      "reference": {
+        "label": "阿伦特《人的境况》第 3 章 §§11–17（1958）评马克思《1844 手稿》与《德意志意识形态》",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "sartre-merleau-ponty",
+      "fromPerson": "sartre",
+      "toPerson": "merleau-ponty",
+      "fromNode": "sartre:work:being-and-nothingness:sec:situated-freedom",
+      "toNode": "merleau-ponty:work:phenomenology-perception:sec:cogito-situated-freedom",
+      "type": "回应",
+      "note": "梅洛-庞蒂与萨特作为战后现象学双璧长期深度交锋：先在《知觉现象学》末章修正萨特“绝对无条件自由”，指出历史沉淀与身体惯性赋予处境真实概率阻力；继而在 1955 年《辩证法的历险》及遗著《可见的与不可见的》第 2 章痛批萨特“自在/自为”二分实为抽离肉身的“俯瞰思维”。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/merleau-ponty/",
+      "reference": {
+        "label": "梅洛-庞蒂《知觉现象学》第 3 部第 3 章（1945:496–520）及《可见的与不可见的》第 2 章（1964）",
         "kind": "primary"
       },
       "additionalReference": null

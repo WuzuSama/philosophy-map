@@ -12,69 +12,514 @@
   "dates": "1813–1855",
   "era": "nineteenth",
   "domain": "mind",
-  "maturity": "catalog",
-  "summary": "现代存在主义的伟大先驱与黑格尔体系最锋利的反叛者。克尔凯郭尔怒斥宏大客观体系遗忘了具体、孤独、必须独自做出抉择的“单个个人”，以化名写作深刻剖析审美、伦理与宗教人生三阶段、自由眩晕中的焦虑以及超越理性计算的“信仰之跃”。",
+  "maturity": "deep",
+  "summary": "现代存在主义的奠基先驱与黑格尔思辨体系最锋利的反叛者。面对 19 世纪德国观念论将时间生成与个体生死消融进“绝对精神”概念演进的宏大叙事，克尔凯郭尔坚持真理必须向具体、孤独且无可替代地抉择自身的“单个个人”（den Enkelte）敞开。他首创“多重假名”与“间接沟通”的复调写作策略，层层剖开审美、伦理与宗教三种生存境界间的质性断裂、自由面前的眩晕“焦虑”，以及“自我即自身关联的关系”之绝望辩证法，深刻重塑了海德格尔、雅斯贝尔斯、萨特与现代神学。",
+  "scopeNote": "克尔凯郭尔全部著作在文体与署名前后高度自觉分层，不可将假名作者立场径直等同于克氏本人：1841 年赴柏林聆听晚年谢林批判黑格尔“否定哲学”的讲座后（起初欣喜于谢林重提“现实性”概念，旋即不满其流于神智学体系而返丹麦），于 1843–1846 年间以维克托·埃雷米塔、沉默者约翰内斯、哥本哈根守望者维吉利乌斯、约翰内斯·克里马库斯等假名展开“第一阶段美学—哲学写作”（同期亦以本名刊行《造就性讲道》以示双轨并进）；1846 年遭遇《海盗报》舆论围攻后转向直言批判丹麦国教体制世俗化的后期基督教写作，1849 年启用更高阶假名“反克里马库斯”（Anti-Climacus，意为高于克氏自身灵性境地的理想基督徒尺度）著成《致死的疾病》与《基督教的操练》，并于 1854–1855 年创办《瞬间》刊物正面决裂丹麦路德宗国家教会。",
   "source": "https://plato.stanford.edu/entries/kierkegaard/",
+  "additionalSources": [
+    {
+      "label": "SEP · Existentialism",
+      "url": "https://plato.stanford.edu/entries/existentialism/"
+    },
+    {
+      "label": "SEP · Faith",
+      "url": "https://plato.stanford.edu/entries/faith/"
+    },
+    {
+      "label": "IEP · Søren Kierkegaard",
+      "url": "https://iep.utm.edu/kierkega/"
+    }
+  ],
+  "corpus": {
+    "note": "丹麦语权威批判全集为哥本哈根大学克尔凯郭尔研究中心编纂、丹麦皇家图书馆文本门户托管的 55 卷本《索伦·克尔凯郭尔全集》（Søren Kierkegaards Skrifter，简称 **SKS**，含正文卷与注释卷 K：**SKS 2–3** 收《非此即彼》、**SKS 4** 收《恐惧与颤栗》《哲学片段》《焦虑的概念》、**SKS 7** 收《最后的非科学附言》、**SKS 11** 收《致死的疾病》）。国际学界通行同时标注 **SKS 卷页** 与普林斯顿大学出版社 Howard V. Hong & Edna H. Hong 夫妇英译全集（Kierkegaard's Writings，简称 **KW**：*EO 1–2* = KW III–IV，*FT* = KW VI，*CA* = KW VIII，*CUP 1* = KW XII.1，*SUD* = KW XIX）。中文通行京不假、林宏涛、翁绍军、王齐等译本。",
+    "references": [
+      {
+        "label": "SEP · Søren Kierkegaard 主条目",
+        "url": "https://plato.stanford.edu/entries/kierkegaard/"
+      },
+      {
+        "label": "哥本哈根大学 SKC · SKS 全集卷次与总目录",
+        "url": "https://teol.ku.dk/skc/english/sks-table-of-contents/"
+      },
+      {
+        "label": "哥本哈根大学 · 索伦·克尔凯郭尔研究中心（SKC）",
+        "url": "https://teol.ku.dk/skc/"
+      }
+    ]
+  },
   "keywords": [
-    "个体生存",
-    "人生三阶段",
-    "焦虑与绝望",
-    "信仰之跃"
+    "单个个人",
+    "间接沟通",
+    "伦理悬置",
+    "主观性即真理",
+    "绝望辩证法"
+  ],
+  "featuredWorkTitles": [
+    "非此即彼",
+    "恐惧与颤栗",
+    "最后的非科学附言",
+    "致死的疾病"
   ],
   "themes": [
     {
-      "id": "kierkegaard:theme:three-stages",
-      "title": "个体抉择与人生三阶段",
-      "guide": "人生不是靠客观概念推导出来的，而是靠主体决断跨越的：从追逐新奇的“审美阶段”，经承担责任的“伦理阶段”，跃入直面绝对者的“宗教阶段”。",
+      "id": "kierkegaard:theme:indirect-communication",
+      "title": "多重假名策略与间接沟通",
+      "guide": "克尔凯郭尔认定，关于“如何生存”的伦理与宗教真理绝不是可像数学定理那样由教师直接灌输给旁观者的客观命题；只要读者仍躲在第三人称知识鉴赏态度中，任何说教都会蜕变成“世界史谈资”。唯有借彼此冲突的假名人物以戏剧化、反讽与自我解构的方式呈现生活视域，方能把抉择重担秘密交还给读者自己。",
       "workIds": [
         "kierkegaard:work:either-or",
-        "kierkegaard:work:fear-and-trembling"
+        "kierkegaard:work:fear-and-trembling",
+        "kierkegaard:work:postscript",
+        "kierkegaard:work:sickness-unto-death"
+      ]
+    },
+    {
+      "id": "kierkegaard:theme:three-stages",
+      "title": "人生三境界与伦理的目的论悬置",
+      "guide": "人生并非沿黑格尔概念阶梯自动推进，而是由彼此质性断裂的三重存在境界构成：在追逐新奇快感中逃避承诺与自我的“审美境界”、在承担公共责任与普遍道德律中自我选择的“伦理境界”，以及在亚伯拉罕献祭以撒中冲破普遍伦理（das Sittliche）、以“单个个人”绝对面对绝对者的“宗教境界”。",
+      "workIds": [
+        "kierkegaard:work:either-or",
+        "kierkegaard:work:fear-and-trembling",
+        "kierkegaard:work:postscript"
+      ]
+    },
+    {
+      "id": "kierkegaard:theme:anti-hegel-subjectivity",
+      "title": "反黑格尔体系与“主观性即真理”",
+      "guide": "针对黑格尔及其丹麦门徒海贝格、马滕森把历史与基督教统统收编进无矛盾思辨系统的野心，约翰内斯·克里马库斯尖锐区分客观知识积累与存在性占有（appropriation）：思辨哲学建造了宏伟逻辑宫殿却忘记建造者本身是个必死的有限存在者；在涉及永恒幸福的生存追问上，决定性的不是抽象“所思何物”，而是主体怀着无限热情“如何去活”。",
+      "workIds": [
+        "kierkegaard:work:postscript",
+        "kierkegaard:work:concept-of-anxiety"
       ]
     },
     {
       "id": "kierkegaard:theme:anxiety-despair",
-      "title": "焦虑、绝望与信仰之跃",
-      "guide": "焦虑是“自由的眩晕”，绝望是“不愿成为自己或妄图靠自己成为自己”的致死之病；借亚伯拉罕献祭以撒揭示信仰超越普遍伦理的荒谬张力。",
+      "title": "焦虑、绝望与自我关联的关系",
+      "guide": "焦虑与通常指向具体危险物的害怕不同，它是原初自由凝视自身无限可能性时爆发的“自由的眩晕”；而《致死的疾病》更把人界定为有限与无限、时间与永恒、自由与必然的辩证综合——自我并非现成实体，而是“自我关联的关系”并由设立它的力量所建立；逃避成为自己或狂妄拒斥依赖，正是潜伏在人性深处的致死绝望。",
       "workIds": [
-        "kierkegaard:work:fear-and-trembling",
+        "kierkegaard:work:concept-of-anxiety",
         "kierkegaard:work:sickness-unto-death"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "kierkegaard:theme:indirect-communication",
+      "to": "kierkegaard:theme:three-stages",
+      "label": "方法铺展",
+      "note": "克尔凯郭尔不以哲学教授身份立论，而是让“A”、维尔海姆法官、沉默者约翰内斯各自充分发声，使审美、伦理与宗教三境界的内部困境从内部自行暴露。"
+    },
+    {
+      "from": "kierkegaard:theme:three-stages",
+      "to": "kierkegaard:theme:anti-hegel-subjectivity",
+      "label": "体系爆破",
+      "note": "既然伦理的普遍性无法消化宗教的绝对个体性，黑格尔企图用“调解”（Vermittlung）消弭矛盾便宣告破产，“主观性即真理”正是对“非此即彼”抉择跳跃的理论升华。"
+    },
+    {
+      "from": "kierkegaard:theme:anti-hegel-subjectivity",
+      "to": "kierkegaard:theme:anxiety-despair",
+      "label": "存在深化",
+      "note": "撤除一切客观系统担保后，主体在面对自由深渊时必然陷入“焦虑”，而在自身关系失去平衡与奠基时显露为或隐或显的“绝望”。"
+    },
+    {
+      "from": "kierkegaard:theme:indirect-communication",
+      "to": "kierkegaard:theme:anxiety-despair",
+      "label": "假名升格",
+      "note": "后期反克里马库斯从审美试探转入对基督教完美尺度的严峻心理解剖，将存在分析推向“在上帝面前的绝望即罪”的终极诊断。"
+    }
+  ],
   "works": [
     {
       "id": "kierkegaard:work:either-or",
       "title": "非此即彼",
-      "aliases": [],
+      "aliases": [
+        "Enten - Eller",
+        "Either/Or"
+      ],
       "year": "1843",
-      "maturity": "guided",
-      "description": "以多重化名对比享乐审美人生（唐璜与诱惑者日记）与忠诚伦理人生，呼唤读者做出无法旁观的生存选择。",
+      "maturity": "deep",
+      "description": "克尔凯郭尔假名写作的宏大开篇（1843 年 2 月由虚构“编者”维克托·埃雷米塔署理出版）。全书刻意不设统一结论，而是让沉溺美感与反讽的青年“A”的手稿（第 1 卷）与深信婚姻、职责及持续自我选择的维尔海姆法官的长信（第 2 卷）隔空交锋，并在书末附上一篇令人意外的乡村牧师讲道，悄悄打破法官自足伦理的乐观幻象。",
+      "edition": "SKS 2–3；英译 Hong 版 KW III–IV（EO 1–2）",
+      "source": "https://teol.ku.dk/skc/english/sks-table-of-contents/",
       "catalog": "https://plato.stanford.edu/entries/kierkegaard/",
-      "readingNote": null,
-      "sections": []
+      "readingNote": {
+        "title": "全书导读：为什么编者维克托·埃雷米塔最终宣布“谁也没有赢得辩论”？",
+        "summary": "许多读者把第 2 卷维尔海姆法官的长信误当成克尔凯郭尔本人的道德答案——殊不知全书结构从“审美 vs 伦理”的二选一末尾已经埋下宗教裂缝。",
+        "location": "Enten - Eller I–II（SKS 2:5–422, SKS 3:5–355；KW III–IV）",
+        "closeReading": "理解这部双卷奇书，必须看清其“套娃式反讽结构”：1）第 1 卷由“A”整理出零碎格言、莫扎特《唐璜》论、悲剧观、“轮作法”以及据说从别处抄来的《诱惑者日记》，呈现审美阶段如何从盲目感官享乐滑向自我孤立的冷静算计与终极厌倦；2）第 2 卷法官致信苦劝“A”作出“非此即彼”的根本抉择——不是选甲或选乙，而是首次把“好与坏”的责任尺度引入生命、在历史连续性中“选择自己”；3）但法官自以为婚姻与市民义务已能圆满收编全部欲望与忧郁时，书末《最后通牒》却以“在上帝面前我们永远有错”这一狂喜而严峻的命题暗示：单靠自我立法与市民伦理仍不足以治愈人深处的罪疚与分裂，直接预告了《恐惧与颤栗》。",
+        "sources": [
+          {
+            "label": "SEP · Søren Kierkegaard §3–4",
+            "url": "https://plato.stanford.edu/entries/kierkegaard/"
+          },
+          {
+            "label": "SKC · SKS 2–3 目录对照",
+            "url": "https://teol.ku.dk/skc/english/sks-table-of-contents/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "kierkegaard:work:either-or:sec:aesthetic-stage",
+          "kind": "chapter",
+          "name": "第 1 卷·“A”的审美生存：《间奏》《轮作》与《诱惑者日记》",
+          "title": "《非此即彼》第 1 卷·“A”的审美生存：《间奏》《轮作》与《诱惑者日记》",
+          "location": "SKS 2:11–422（重点《轮作法》271–289，《诱惑者日记》291–422）；KW III / EO 1:17–445",
+          "text": "第 1 卷并非简单的享乐主义宣言，而是精密展示**审美阶段**（the aesthetic）从直接肉欲向反思性逃避的崩解轨迹：开篇《间奏》（Diapsalmata）以撕裂的警句吐露存在厌倦（“你结婚会后悔，不结婚也会后悔”）——凡追求瞬间新鲜刺激之人终将撞上**无聊**之墙（SKS 2:35–47）。为此，《轮作法》（Crop Rotation）提出一套极其狡黠的生存防御术：既然外在更换伴侣与风景总会疲劳，聪明的美学者便转而“耕作自己的记忆与忘却”，拒绝一切长期承诺（友谊、婚姻、公职）以保留玩弄可能性的绝对自由（SKS 2:275–289）。在《诱惑者日记》中，约翰内斯甚至不再满足于肉体占有，而是像雕塑家般把少女科迪莉亚的心灵塑造成“恰在他彻底掌控却立刻主动撤身”的审美艺术品——一旦现实到来，诗意即告死亡，暴露出审美主义把他人与自身都掏空为纯粹幻象的深刻绝望。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+          "readingNote": {
+            "title": "精读要点：审美阶段的真正定义不是“爱艺术”，而是“拒绝承担连续性的自我抉择”",
+            "summary": "在克尔凯郭尔词典里，“审美”不仅指唐璜式的肉欲逐猎，更涵盖高雅清高、玩世反讽与袖手旁观——凡把人生当成外在境遇或情绪体验而拒绝对自己负责者皆属审美。",
+            "location": "SKS 2:11–422（《间奏》《轮作法》《诱惑者日记》）",
+            "closeReading": "精读第 1 卷要破除把“审美者”肤浅等同于花花公子的误解：1）**直接审美 vs 反思审美**：莫扎特笔下的唐璜象征毫不反思的纯音乐欲望冲击（1003 位西班牙情人的神话），而《诱惑者日记》里的约翰内斯几乎是个清心寡欲的冷静策划师——他享受的是“在想象中品味可能性”而非肉身占有，正反映 19 世纪德国浪漫派（施莱格尔）无限反讽抽空现实的病灶；2）**审美即绝望的本质**：如第 2 卷法官点破的，只要人把生命意义寄托于自己无法掌控的“外在条件”（青春、才华、偶遇的诗意），即便表面风光得意，其底层存在早已被绝望穿透——因为他从来没有以自由意志“赢得自己”。",
+            "sources": [
+              {
+                "label": "SEP · Søren Kierkegaard §3",
+                "url": "https://plato.stanford.edu/entries/kierkegaard/"
+              },
+              {
+                "label": "IEP · Søren Kierkegaard",
+                "url": "https://iep.utm.edu/kierkega/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "kierkegaard:work:either-or:sec:ethical-choice",
+          "kind": "chapter",
+          "name": "第 2 卷·维尔海姆法官的伦理抉择与《最后通牒》",
+          "title": "《非此即彼》第 2 卷·维尔海姆法官的伦理抉择与《最后通牒》",
+          "location": "SKS 3:13–332（《平衡论》153–314，《最后通牒》317–332）；KW IV / EO 2:5–354",
+          "text": "第 2 卷中，“B”（维尔海姆法官）写出两封长信力图把“A”从审美悬浮拉回现实大地。针对“伦理是否扼杀热情与美感？”的质疑，法官在《婚姻的审美有效性》论证：瞬间迷恋随时间流逝，唯有通过**决断与承诺**在日复一日的忠诚中把自然之爱转化为伦理历史，爱情才真正获得时间厚度（SKS 3:15–151）。在核心名篇《审美与伦理在人格养成中的平衡》里，法官更直指黑格尔“调解”（mediation）仅适用于抽象思想范畴——在真实生命里，不存在靠冷眼旁观而自动达成的“既此又彼”，人必须面对**非此即彼**的绝对抉择（SKS 3:155–175）：这种抉择并非凭空创造自己，而是在**忏悔中承担起自己既定的历史与过失，从而以绝对方式“选择自己”**（SKS 3:205–240）。然而第 2 卷并不止于乐观市民道德：书末法官转寄了一位日德兰半岛牧师的布道《最后通牒》，提出“在上帝面前我们永远有错”才会令爱获得解放，暗中瓦解了法官关于人类能凭道德自律自足的信念。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+          "readingNote": {
+            "title": "精读要点：“选择自己”不是发明任意人格，而是萨特式自由选择之前更深沉的“历史承接”",
+            "summary": "与后来激进存在主义常误读的不同，维尔海姆法官强调自由选择并非“从零自造”，而是在愧疚与责任中接纳具体血肉与社会处境。",
+            "location": "SKS 3:153–332（SKS 3:163–215 论选择自己与绝对者；317–332《最后通牒》）",
+            "closeReading": "注意法官“伦理观”的双重张力，这是后来哲学史争论的焦点：1）**对康德与黑格尔的融合与局限**：法官既受康德“绝对职责”启发，又吸纳黑格尔《法哲学原理》的伦理生活（Sittlichkeit——天职、婚姻、友谊），因此把伦理视为将个体特殊性与社会普遍义务相统一的和谐家园（这也正是阿尔拉斯代尔·麦金泰尔等后世学者认为克尔凯郭尔未给出客观理性理由来偏爱伦理而非审美的争议所在）；2）**自足伦理的破口**：牧师在《最后通牒》点破——若人与挚爱或世界算总账时永远在斤斤计较“究竟谁对谁错”，关系便永无安宁；唯有在无限者面前承认自己“永远亏欠”，人才能摆脱自我辩护的焦虑。然而如果伦理的普遍义务本身竟与绝对者直接碰撞又当如何？这便引爆了《恐惧与颤栗》。",
+            "sources": [
+              {
+                "label": "SEP · Søren Kierkegaard §4",
+                "url": "https://plato.stanford.edu/entries/kierkegaard/"
+              },
+              {
+                "label": "SKC · SKS 3 目录",
+                "url": "https://teol.ku.dk/skc/english/sks-table-of-contents/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "kierkegaard:work:fear-and-trembling",
       "title": "恐惧与颤栗",
-      "aliases": [],
+      "aliases": [
+        "Frygt og Bæven",
+        "Fear and Trembling"
+      ],
       "year": "1843",
+      "maturity": "deep",
+      "description": "假名“沉默者约翰内斯”（Johannes de silentio）的震世辩证抒情作（1843 年 10 月与《重覆》同日出版）。自认并不拥有信仰的“诗人与辩证家”反复凝视《创世记》第 22 章亚伯拉罕携独子以撒赴摩利亚山献祭的恐怖叙事，借此彻底拆穿当代市民教会把信仰庸俗化为廉价温情的虚伪，并在《三大难题》中正面挑战黑格尔“普遍高于特殊”的伦理体系。",
+      "edition": "SKS 4:97–209；英译 Hong 版 KW VI（FT:1–123）",
+      "source": "https://teol.ku.dk/skc/english/sks-table-of-contents/",
+      "catalog": "https://plato.stanford.edu/entries/kierkegaard/",
+      "readingNote": {
+        "title": "全书导读：约翰内斯不是赞美狂热暴力，而是在逼问“究竟是什么把亚伯拉罕和谋杀犯区分开？”",
+        "summary": "全书贯穿一个令所有理性伦理学发抖的边界追问：一旦超越普遍道德规范，“信仰骑士”与疯狂的杀子凶手在客观外貌上竟完全不可分辨！",
+        "location": "Frygt og Bæven（SKS 4:97–209；KW VI:1–123）",
+        "closeReading": "切忌脱离作者“沉默者约翰内斯”的双重反讽读这部书：1）全书不断重复一个隐含背景——当时哥本哈根体面牧师照本宣科颂扬“信心之父亚伯拉罕”，却完全抹去了其中“按照伦理这正是谋杀亲生骨肉”的刺痛与绝望！约翰内斯故意站在“信仰门外”用最冷峻的辩证法迫使听众看清：你要么坦白“亚伯拉罕不过是个被幻觉驱使的谋杀犯”（康德《纯然理性界限内的宗教》正是如此判决！），要么必须承认存在一条无法被任何伦理普遍律例消化的“个体与绝对者之间的绝对关系”；2）同时学界亦有“秘密书信说”读法：克氏在退婚雷吉娜后借亚伯拉罕重思自己“是否可能靠荒谬信心重新赢回有限尘世之爱”。",
+        "sources": [
+          {
+            "label": "SEP · Søren Kierkegaard §4–5",
+            "url": "https://plato.stanford.edu/entries/kierkegaard/"
+          },
+          {
+            "label": "SEP · Faith",
+            "url": "https://plato.stanford.edu/entries/faith/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "kierkegaard:work:fear-and-trembling:sec:resignation-faith",
+          "kind": "chapter",
+          "name": "《契合》《颂词》与“无限弃绝骑士” vs “信仰骑士”",
+          "title": "《恐惧与颤栗》契合、颂词与“无限弃绝骑士” vs “信仰骑士”",
+          "location": "SKS 4:105–148（《序曲》《颂词》《心灵的预先吐露》）；KW VI:9–53",
+          "text": "在开篇《契合》（Attunement）以四组变奏想象亚伯拉罕如何为不让以撒失掉信仰而宁可自诬为“嗜血偶像崇拜者”之后，约翰内斯于《心灵的预先吐露》精确剖出两个最易混淆的灵性动作（SKS 4:123–148）：**无限弃绝**（infinite resignation）虽需巨大精神勇毅，却仍是人类纯靠自身意愿即可办到的哲学运动——例如青年爱上公主却知永无可能，便果断将尘世之爱升华为永恒思念而与世界绝望和解；而**信仰骑士**（knight of faith）却做着一种看似荒谬的双重运动：他既已彻底作好无限弃绝、真刀真枪举起献祭以撒之刃，却同时毫不犹豫地相信“凭着荒谬，上帝将在今生今世把以撒还给我”——他在外面看上去竟像个平平无奇的税务官般安然享受日常有限生命（SKS 4:133–144）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+          "readingNote": {
+            "title": "精读要点：从“悲剧英雄”到“信仰骑士”，为何多出一道令理性无解的深渊？",
+            "summary": "悲剧英雄（如为希腊舰队献祭女儿的阿伽门农）因服从更高的国家伦理义务而能赢得全城悲悯的眼泪；信仰骑士则毫无普遍盾牌可躲，孤绝无泪。",
+            "location": "SKS 4:123–153（KW VI:27–60）",
+            "closeReading": "注意约翰内斯极其严格的三层对照：1）**悲剧英雄（Agamemnon / Jephthah / Brutus）仍停留在伦理内部**：他们牺牲亲生骨肉是为了拯救城邦或遵守对神明/国家的公法誓言，因此哪怕剧痛欲绝，整个共同体都能完全理解并歌颂其牺牲；2）**无限弃绝是哲学家与斯多亚的最高境界**，本质上是退守内心永恒城堡，放弃对有限现实（以撒、爱、历史）的指望；3）**信仰的“双重运动”**（凭藉荒谬，而非低智商轻信）：之所以称“凭藉荒谬”（i Kraft af det Absurde），不是指它“违背逻辑形式矛盾”，而是指超越一切人类可能性的计算与经验预测，坚信在死亡与放弃之后，有限尘世依然能在上帝手中被归还（对比《尼各马可伦理学》与后世德里达《死亡的礼物》对此节的深度重读）。",
+            "sources": [
+              {
+                "label": "SEP · Søren Kierkegaard §5",
+                "url": "https://plato.stanford.edu/entries/kierkegaard/"
+              },
+              {
+                "label": "SEP · Faith",
+                "url": "https://plato.stanford.edu/entries/faith/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "kierkegaard:work:fear-and-trembling:sec:teleological-suspension",
+          "kind": "chapter",
+          "name": "三大难题·“伦理的目的论悬置”、绝对义务与沉默",
+          "title": "《恐惧与颤栗》三大难题·“伦理的目的论悬置”、绝对义务与沉默",
+          "location": "SKS 4:148–209（Problema I 148–159, II 160–171, III 172–207）；KW VI:54–120",
+          "text": "书的核心部分《三大难题》（Problemata I–III）直接把批判矛头指向黑格尔《法哲学原理》的伦理实体主义（das Sittliche）。**难题一**追问“是否存在伦理的目的论悬置？”（SKS 4:148–159）：按黑格尔哲学，**伦理即普遍**，个体唯一的任务就是废除自己的特殊任性而融进普遍之中；可若果真如此，亚伯拉罕在摩利亚山的行为在伦理上便只剩下“企图谋杀”一途。信仰的悖论恰恰在于：**单个个人（den Enkelte）高于普遍**——这不是因为伦理无效，而是伦理本身被一个更高的神圣目的暂时“悬置”（teleological suspension）。**难题二**（SKS 4:160–171）进一步澄清：所谓“对上帝的绝对义务”绝不能被降格为“遵守社会伦理就等于服从上帝”的同义反复，否则人在宗教中根本从未真正与活的上帝相遇。**难题三**（SKS 4:172–207）则解释亚伯拉罕为何必须保持可怕的**沉默**：语言本属于普遍的公共理解领域，而亚伯拉罕的试炼无可向撒拉、以撒或世界用一般理由辩明——一旦开口诉苦求怜，他便已坠回伦理而背离信仰。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+          "readingNote": {
+            "title": "精读要点：“目的论悬置”究竟是否定道德，还是重新安置“个体优先于系统”？",
+            "summary": "悬置（suspension）不是废除（abolition）：正因为亚伯拉罕深爱以撒并深知父亲对儿子的神圣伦理责任，献祭才令人恐惧与颤栗；若没有伦理约束，这便只剩野蛮残忍。",
+            "location": "SKS 4:148–209（KW VI:54–122）",
+            "closeReading": "围绕《三大难题》爆发了横跨两世纪的激烈哲学交锋：1）**对黑格尔“道德（Moralität）vs 伦理（Sittlichkeit）”的逆向打击**：黑格尔斥责只顾“主观良心孤立自决”是罪恶的温床（《法哲学原理》§140），坚持只有嵌入家庭、市民社会与国家法制的普遍伦理才是真理；约翰内斯反击道：若“单个个人”不能直接立于绝对者面前并质询一切既定社会体制与集体共识，那么任何抗拒群体狂热的先知良心与个体尊严就统统失去了存在论根基；2）**康德、阿伦特与勒维纳斯的追问**：勒维纳斯在《专名》质疑克尔凯郭尔是否以神秘主义暴力冷落了以撒的面孔与他者伦理；而支持者指出约翰内斯反复标明“亚伯拉罕不能为自己找到任何外在见证，只能在恐惧颤栗中承担全责”，绝不给宗教狂热分子发“合法屠杀通行证”。",
+            "sources": [
+              {
+                "label": "SEP · Søren Kierkegaard §4–5",
+                "url": "https://plato.stanford.edu/entries/kierkegaard/"
+              },
+              {
+                "label": "SEP · Georg Wilhelm Friedrich Hegel",
+                "url": "https://plato.stanford.edu/entries/hegel/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "kierkegaard:work:concept-of-anxiety",
+      "title": "焦虑的概念",
+      "aliases": [
+        "Begrebet Angest",
+        "The Concept of Anxiety"
+      ],
+      "year": "1844",
       "maturity": "guided",
-      "description": "深入解剖亚伯拉罕献祭以撒的震撼叙事，提出“伦理的目的论悬置”与孤独的“信仰骑士”形象。",
-      "source": "https://en.wikisource.org/wiki/Selections_from_the_writings_of_Kierkegaard/Fear_and_Trembling",
-      "readingNote": null,
+      "description": "假名“哥本哈根的守望者维吉利乌斯”（Vigilius Haufniensis）撰写的存在心理学杰作（1844 年 6 月，仅晚于《哲学片段》四天出版），副题“对原罪这一教义问题的心理学导论”。开篇严厉批判黑格尔把质变与运动混入逻辑必然性，转而剖析原初天真状态中“梦想着的精神”面对自由无限可能性而产生的“自由的眩晕”——焦虑，直接奠定 20 世纪海德格尔“畏”（Angst）与萨特自由眩晕的理论基石。",
+      "edition": "SKS 4:307–461；英译 Reidar Thomte / Hong 版 KW VIII（CA:1–162）",
+      "source": "https://teol.ku.dk/skc/english/sks-table-of-contents/",
+      "catalog": "https://plato.stanford.edu/entries/kierkegaard/",
+      "readingNote": {
+        "title": "全书导读：区分“害怕”（Furcht）与“焦虑”（Angst）——为什么说自由先在“可能性的深渊”里令自己发晕？",
+        "summary": "焦虑的对象不是某种外在猛兽或灾祸，而恰恰是“什么也不是”（nothingness）——即人突然意识到“自己竟能选择善恶与自我毁灭”的自由潜能本身。",
+        "location": "Begrebet Angest, Intro & Chs. I–V（SKS 4:309–461；KW VIII:9–162）",
+        "closeReading": "全书构成了从古典心理哲学向现代存在主义的关键枢纽：1）**对原罪与“质性飞跃”（qualitative leap）的辩护**：既拒斥佩拉纠式忽视罪的历史重力，也反对机械遗传决定论——“第一宗罪”和每个人犯下的罪一样，都不是靠黑格尔“量变到质变”自动滑落，而是靠瞬间无法推演的自由飞跃发生；2）**焦虑作为“既爱又恨的诱惑”（sympathetic antipathy）**：人在尚不知善恶的无辜状态里听见“不可吃禁果”的禁令时，“禁令本身”唤醒了人身上沉睡的“我能够”之自由可能性，犹如俯瞰悬崖边缘既感眩晕恐惧又隐约被深渊吸引；3）**第 5 章“作为借信仰拯救的焦虑”**：唯有不被有限尘世安稳或无精神麻木（spiritlessness）麻醉，敢于跟随焦虑这一严厉教师彻底烧尽对自身小算盘的幻想，自由才能转向信仰。海德格尔在《存在与时间》§40 脚注（SZ 190）盛赞此书对焦虑的现象学洞见无人能及。",
+        "sources": [
+          {
+            "label": "SEP · Søren Kierkegaard §5",
+            "url": "https://plato.stanford.edu/entries/kierkegaard/"
+          },
+          {
+            "label": "SKC · SKS 4 目录",
+            "url": "https://teol.ku.dk/skc/english/sks-table-of-contents/"
+          }
+        ]
+      },
       "sections": []
+    },
+    {
+      "id": "kierkegaard:work:postscript",
+      "title": "最后的非科学附言",
+      "aliases": [
+        "Afsluttende uvidenskabelig Efterskrift",
+        "Concluding Unscientific Postscript"
+      ],
+      "year": "1846",
+      "maturity": "deep",
+      "description": "克尔凯郭尔最核心的哲学大部头著作（1846 年 2 月，假名约翰内斯·克里马库斯，原计划作为假名写作阶段总收官之作）。全书篇幅是其承接对象《哲学片段》（约百页）的五倍以上，正面迎战黑格尔客观逻辑体系、19 世纪历史批判圣经学与基督教思辨调解论，系统阐发“主观性即真理”“存在无法构成体系”“宗教性 A 与宗教性 B（悖论基督教）”等存在主义经典命题。",
+      "edition": "SKS 7:1–573；英译 Hong 版 KW XII.1（CUP 1:1–630）与 XII.2 注释卷",
+      "source": "https://teol.ku.dk/skc/english/sks-table-of-contents/",
+      "catalog": "https://plato.stanford.edu/entries/kierkegaard/",
+      "readingNote": {
+        "title": "全书导读：所谓“非科学”（uvidenskabelig）不是反科学常识，而是拒斥黑格尔式“绝对知识科学”",
+        "summary": "克里马库斯自称“幽默家”，故意用一本比正文厚五倍的“附言”反讽大体系家：关于“如何成为基督徒或一个真实存在的人”，你越追求客观确定，离存在真理就越远。",
+        "location": "Afsluttende uvidenskabelig Efterskrift（SKS 7:1–573；CUP 1:1–630）",
+        "closeReading": "把握这部厚重杰作的脉络须紧扣全书架构：第 1 部迅速拆解“客观问题”（无论靠历史文献考据、教会传统权威还是黑格尔逻辑思辨去证明基督教真实性，顶多得出永无止境的“近似值”，而人不可能把永恒托付在“大概有九成把握”之上）；于是第 2 部彻底转向“主观问题”（一个具体有死的个人究竟如何怀着无限热情与之建立生死攸关的关系）。正因如此，本书不仅奠定现代存在主义对主体性与荒谬悖论的哲学表达，更在《末尾第一说明》首次由克尔凯郭尔实名现身承认所有假名著作，却同时恳请读者“引述假名时务必注明该假名自身而非克氏本名”。",
+        "sources": [
+          {
+            "label": "SEP · Søren Kierkegaard §4–5",
+            "url": "https://plato.stanford.edu/entries/kierkegaard/"
+          },
+          {
+            "label": "SKC · SKS 7 目录",
+            "url": "https://teol.ku.dk/skc/english/sks-table-of-contents/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "kierkegaard:work:postscript:sec:truth-is-subjectivity",
+          "kind": "chapter",
+          "name": "第 2 部第 2 篇第 2 章·反黑格尔体系与“主观性即真理”",
+          "title": "《最后的非科学附言》第 2 部第 2 篇第 2 章·反黑格尔体系与“主观性即真理”",
+          "location": "SKS 7:103–228（重点 173–228；“主观性即真理” 182ff）；CUP 1:109–251（198ff）",
+          "text": "克里马库斯在此发起存在主义对黑格尔《大逻辑》与历史哲学的总清算：承接莱辛名言“历史的偶然真理绝不可能成为永恒理性真理的证明”与雅各比对体系的警惕，他提出两项著名的矛盾律：**“逻辑体系是可能的，但存在体系是不可能的”**（SKS 7:105–120）——因为只有上帝能站在完结位置俯瞰历史，而任何活着思考的哲学家本人正在时间生成之中，他只能借抽象思维把流变的存在凝固成死板概念（仿佛建起大理石宫殿自己却住在旁边的狗舍）。继而，在核心命题**“主观性即真理”**（Sandheden er Subjektivitet，SKS 7:182–228）中，他重塑“真理”定义：对于几何学或物理事实而言，客观符合或许够用；但对于伦理与宗教存在问题，关键全在于主体的激情内化方式——“在无限热情下怀抱客观不确定性牢牢持守”，这便是苏格拉底式的最高真理与信仰定义（SKS 7:186）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+          "readingNote": {
+            "title": "精读要点：彻底驳正常见误读——“主观性即真理”绝不是“凡你相信的就都对”的相对主义！",
+            "summary": "克里马库斯以著名的“异教徒祈祷 vs 庸常基督徒祈祷”对比证明：他谈的根本不是数学事实随意编造，而是涉及存在价值时主体投身其中的真切方式。",
+            "location": "SKS 7:173–228（异教徒与教堂祈祷对照 SKS 7:184 / CUP 1:201）",
+            "closeReading": "读懂这一名言必须拆穿两重流行错解：1）**并非认识论任意主义**：克里马库斯紧接着又提出互补命题“主观性即非真理”（罪状态下的主观脱离真理，SKS 7:189–195），说明客观真理虽非单靠理性即可锁定，主体却不可在妄想中自造上帝；2）**“什么”（What）与“如何”（How）的错位检验**：SKS 7:184 举出震聋发聩的对照——甲站在所谓“真上帝”的教堂里却满心机械敷衍地向假偶像祈祷，乙在异教庙宇中怀着无限诚挚与热情向假偶像祈祷，到底哪一边有更多真理？真理站在满怀无限热情的“如何”一边！正是在存在投入的“如何”上，苏格拉底面对死亡不知灵魂是否不朽却押上全部生命去追问，比一切嘴上背诵天国教条却毫无生命震动的教授更接近永恒真理。",
+            "sources": [
+              {
+                "label": "SEP · Søren Kierkegaard §5",
+                "url": "https://plato.stanford.edu/entries/kierkegaard/"
+              },
+              {
+                "label": "SEP · Existentialism",
+                "url": "https://plato.stanford.edu/entries/existentialism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "kierkegaard:work:postscript:sec:indirect-religiousness",
+          "kind": "chapter",
+          "name": "第 2 部第 2 篇第 4 章·间接沟通与宗教性 A / 宗教性 B",
+          "title": "《最后的非科学附言》第 2 部第 2 篇第 4 章·间接沟通与宗教性 A / 宗教性 B",
+          "location": "SKS 7:229–560（幽默与宗教性 A/B 504–533）；CUP 1:251–616（555–586）",
+          "text": "后半部借评论“同时代丹麦文学”（即克氏自己先前的假名系列）阐明**双重反思与间接沟通**的必然性（SKS 7:73–80, 229–273）：关于生命抉择的沟通绝非“结果”的汇报，而是一门让接收者独自面对生存张力的“艺术”。在此基础上，克里马库斯在全书最精微的宗教哲学分辨中切出**宗教性 A**（Religiousness A，内在性宗教，即《非此即彼》牧师或苏格拉底式意识到自身在永恒者面前的无能、受苦与普遍愧疚）与**宗教性 B**（Religiousness B，悖论宗教，即狭义基督教）之间的深渊（SKS 7:505–533）：在宗教性 A 中，永恒仍然隐居在人内心深处的回忆可能性之中，人靠痛苦自我消融接近上帝；但在宗教性 B 中，“永恒者本身竟在特定历史时间点降生为会死的具体个人”，理性不再只是撞到未知墙，而是直面“绝对悖论”（不仅超越理性理解，而且在时间历史中令理智感到冒犯），使信仰必须穿透罪与冒犯的可能才能站立。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+          "readingNote": {
+            "title": "精读要点：为什么说在宗教性 A 与 B 之间，正藏着海德格尔、萨特“世俗存在主义”的分水岭？",
+            "summary": "许多现代存在主义者吸纳了克里马库斯对个人抉择、痛苦、内化与反体系的哲学剖析（乃至宗教性 A 的自我审视），却明确停步在宗教性 B 的“道成肉身悖论”门槛之前。",
+            "location": "SKS 7:504–533（CUP 1:555–586）",
+            "closeReading": "留意全书最后如何把“三境界”细化为极精密的阶梯结构（包含反讽作为审美与伦理间的边界、幽默作为伦理与宗教间的边界）：1）克里马库斯本人明确自居为“非基督徒的幽默家”——他用极其犀利的理性界定“成为基督徒究竟难在哪里”，恰恰反讽了哥本哈根城里“出生受洗就自然算基督徒”的民族懒惰；2）“反讽”（irony）能拆穿日常世俗的虚假重要感却滞留于戏谑，“幽默”（humor）则已透视人类有限努力的普遍滑稽而贴近宗教门槛，却仍未跨越罪与恩典的决断；3）20 世纪辩证神学家卡尔·巴特从中汲取“上帝与人之间无限质的区别”，而世俗存在主义（萨特、加缪）则接过“荒谬面前无可依赖的抉择勇气”并把上帝留作空位。",
+            "sources": [
+              {
+                "label": "SEP · Søren Kierkegaard §2 & §5",
+                "url": "https://plato.stanford.edu/entries/kierkegaard/"
+              },
+              {
+                "label": "SEP · Faith",
+                "url": "https://plato.stanford.edu/entries/faith/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "kierkegaard:work:sickness-unto-death",
       "title": "致死的疾病",
-      "aliases": [],
+      "aliases": [
+        "Sygdommen til Døden",
+        "The Sickness unto Death"
+      ],
       "year": "1849",
-      "maturity": "guided",
-      "description": "深刻的存在心理学杰作，把自我界定为“自我关联的关系”，层层解剖绝望的各种隐秘形态。",
-      "source": "https://forage.com/kierkegaard/sickness-unto-death/kierkegaard-sickness-unto-death.pdf",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "克尔凯郭尔后期假名“反克里马库斯”（Anti-Climacus）的心理—存在论巅峰杰作（1849 年 7 月，署名克氏本人“出版者”）。紧扣《约翰福音》拉撒路故事，深刻指出人类精神真正的“致死之病”既非肉体死亡也非外在苦难，而是自我内部永恒分裂却无法靠自我销毁逃避的**绝望**（Fortvivlelse）；全书以极为严密的辩证结构分析自我建构与绝望诸形态。",
+      "edition": "SKS 11:113–242；英译 Hong 版 KW XIX（SUD:1–131）",
+      "source": "https://teol.ku.dk/skc/english/sks-table-of-contents/",
+      "catalog": "https://plato.stanford.edu/entries/kierkegaard/",
+      "readingNote": {
+        "title": "全书导读：为什么作者在 1849 年要从“克里马库斯”倒反为“反克里马库斯”（Anti-Climacus）？",
+        "summary": "“Anti-”在丹麦语中此处非指“反对”，而是“先于/高于”（犹如前于克里马库斯的更高标准）：作者立于完全成熟基督教尺度，毫不留情地解剖人类灵魂最隐秘的伪装。",
+        "location": "Sygdommen til Døden（SKS 11:113–242；KW XIX:1–131）",
+        "closeReading": "作为西方现代心理学与存在分析绕不开的奇书，《致死的疾病》的冷峻之处在于完全剥掉了感伤浪漫外衣：1）日常以为只有垂头丧气想自杀才算“绝望”，而反克里马库斯证明恰恰是那些神采飞扬、事业顺遂却从未觉醒自己是精神存在者的人，往往正浸泡在最深、最危险的“不知自己处于绝望中的绝望”里；2）全书第 1 篇用纯粹人类学—结构辩证法剖析“自我是什么”及绝望的对称病理，第 2 篇则骤然加上“在上帝面前”（for Gud）这一神学维度，揭示绝望绝非纯心理疾病，而是与自我建立者关系破裂的“罪”。",
+        "sources": [
+          {
+            "label": "SEP · Søren Kierkegaard §5",
+            "url": "https://plato.stanford.edu/entries/kierkegaard/"
+          },
+          {
+            "label": "SKC · SKS 11 目录",
+            "url": "https://teol.ku.dk/skc/english/sks-table-of-contents/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "kierkegaard:work:sickness-unto-death:sec:self-relation",
+          "kind": "chapter",
+          "name": "第 1 篇 A·“自我即自身关联的关系”与三重辩证综合",
+          "title": "《致死的疾病》第 1 篇 A·“自我即自身关联的关系”与三重辩证综合",
+          "location": "SKS 11:129–137；KW XIX / SUD:13–21",
+          "text": "开篇即抛出哲学史上最凝练也最奇特的自我定义之一：**“人是精神。什么是精神？精神就是自我。什么是自我？自我是一种与自身发生关联的关系（et Forhold, der forholder sig til sig selv），或者就是那关系之中使得关系与自身发生关联的东西。”**（SKS 11:129 / SUD:13）反克里马库斯指出，人先是一组对立要素的**综合**（Synthese）：**无限与有限、时间与永恒、自由（可能性）与必然性**。但倘若只停留在两极张力中，人还只是“人”（尚未成为“自我”）；唯有当第三者——即那个自觉意识到并积极承担起这一综合体本身的关系——开始“对自己采取态度”时，真正的“自我”才诞生。然而这一自我关联的关系并非凭空自造，而是**由他者所设立**的衍生关系；因此，绝望根除之日正是“自我在与自身关联并愿意成为自己时，透明地安息在设立它的力量之中”（SKS 11:130 / SUD:14）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+          "readingNote": {
+            "title": "精读要点：从黑格尔式“自我意识反射”到存在论的“动态自我任务”",
+            "summary": "许多初学者被开篇绕口令般的句式吓退——其实只要抓住“人不是像石头那样现成静止的一物，而是必须在自由与限制之间不断自我调整的关系行为”，谜团即解。",
+            "location": "SKS 11:129–137（KW XIX / SUD:13–21）",
+            "closeReading": "这段被后世现象学与分析心灵哲学（如查尔斯·泰勒、阿拉斯代尔·麦金泰尔、约翰·达文波特）反复解读的名段具有三层严谨构造：1）**综合与否定性**：不能用灵魂加肉体的老笛卡尔二元拼盘理解人，人永远被撕扯在“能够无限想象未来（无限/可能）”与“受制于既定血肉历史与此时此地（有限/必然）”之间；2）**自我的动态非实体性**：自我是动词而非静止名词——所谓人格成熟，就是持续不断把这两极拉成有张力的平衡；3）**为何无法自给自足？**：假使自我完全自己创造自己，那绝望就只有“不想做自己”一种；正因人是受造/被抛的关系（由上帝设立），自我还可能以狂妄方式想按照自己篡改的蓝图强行做自己，从而产生“绝望地想要成为自己”这一对称病症。",
+            "sources": [
+              {
+                "label": "SEP · Søren Kierkegaard §5",
+                "url": "https://plato.stanford.edu/entries/kierkegaard/"
+              },
+              {
+                "label": "IEP · Søren Kierkegaard",
+                "url": "https://iep.utm.edu/kierkega/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "kierkegaard:work:sickness-unto-death:sec:forms-of-despair",
+          "kind": "chapter",
+          "name": "第 1 篇 B–C·绝望的普遍性与“软弱/反抗”双极形态",
+          "title": "《致死的疾病》第 1 篇 B–C·绝望的普遍性与“软弱/反抗”双极形态",
+          "location": "SKS 11:138–187；KW XIX / SUD:22–74",
+          "text": "第 1 篇 B 节断言绝望绝非罕见的临床抑郁，而是一种普遍的人类生存处境——恰如身体潜伏病灶之人自以为康健，世上绝大多数人正陷于**“不知道自己有绝望的绝望”**（SKS 11:138–158）。随后的 C 节以双轴交叉精确绘制绝望地图。第一轴按“综合要素失衡”剖析：**无限的绝望**是脱离脚下责任而溺毙在虚幻理想、空洞激情或狂想里（缺乏有限性）；**有限的绝望**则被世俗社会彻底削平磨圆、只敢跟着“别人怎么活我怎么活”混日子以换取安全（缺乏无限性，SKS 11:145–151）；同理对应**可能性的绝望**（万事皆可而一事无成）与**必然性的绝望**（宿命论绝望或把现实缩成庸俗庸常之墙）。第二轴按“意识清晰度”分出两级：**绝望地不愿成为自己（软弱的绝望）**——羡慕他人条件、因失去某尘世之物而恨透自己的渺小有限自我；以及更高意识阶段的**绝望地想要成为自己（反抗的绝望 / 斯多亚与恶魔式傲慢）**——宁可高举痛苦作为宇宙冤屈的见证也不肯向设立自身者低头。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+          "readingNote": {
+            "title": "精读要点：从“庸俗市民麻木”到“浮士德/撒旦式高傲”，为何越清醒反而离绝望的陷阱越近？",
+            "summary": "相比毫无灵性觉醒的庸众，高度自觉却固执拒绝承认依赖性的现代自主英雄，在反克里马库斯眼中陷入了更难治愈的“反抗绝望”。",
+            "location": "SKS 11:145–187（要素轴 145–157；意识轴与软弱/反抗 157–187）",
+            "closeReading": "《致死的疾病》第 1 篇 C 节堪称萨特《存在与虚无》“自欺”与尼采、陀思妥耶夫斯基心理分析的共同前奏：1）**有限性与必然性的绝望（市侩庸人）**：这种人在现代社会往往被称为“最稳重体面的成功公民”——他从来不去想“人为什么活着”，只把目光锁定在资产、头衔、体面与安全感上，用失去独特性换取廉价心安（SKS 11:149–150），直接启发了海德格尔的“常人沉沦”；2）**“绝望地想要成为自己”的深刻辩证（SKS 11:181–187）**：人之所以陷入反抗，恰恰是出于不愿接受一个“有局限、会受苦且受制于更高者”的真实自我，因此他试图自己扮演造物主重塑一个全能幻想我——甚至像被撕裂的“印刷错误”傲慢地拒绝作者修改自己以作为抗议世界不义的铁证！这精准预言了现代“强力意志”与反抗荒谬的心理结构。",
+            "sources": [
+              {
+                "label": "SEP · Søren Kierkegaard §5",
+                "url": "https://plato.stanford.edu/entries/kierkegaard/"
+              },
+              {
+                "label": "SEP · Existentialism",
+                "url": "https://plato.stanford.edu/entries/existentialism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "kierkegaard:work:sickness-unto-death:sec:despair-as-sin",
+          "kind": "chapter",
+          "name": "第 2 篇·“在上帝面前的绝望即罪”与信仰公式",
+          "title": "《致死的疾病》第 2 篇·“在上帝面前的绝望即罪”与信仰公式",
+          "location": "SKS 11:189–242；KW XIX / SUD:77–131",
+          "text": "第 2 篇骤然把第一篇的心理现象学推入神学存在论：**“罪就是：在上帝面前，或者怀着关于上帝的观念，绝望地不愿成为自己，或者绝望地想要成为自己。”**（SKS 11:191 / SUD:77）由此，全书正面爆破自苏格拉底以来西方道德哲学的核心信条——**“美德即知识，罪恶源于无知”**（SKS 11:201–208）：苏格拉底假定只要理智认清善是什么，意志就会自动追随；然而基督教心理学却揭示，意志完全可以在理智洞明真理之后依然出于骄傲或逃避而主动“晦暗自己的认识”并拖延行动！罪的反义词绝非一般人以为的“道德美德”（否则绝望的反义词就是靠自己克制守法），而是**信仰**（SKS 11:196）：罪的最高极化甚至不是纵欲恶行，而是以“理性稳重”为名拒斥宽恕与道成肉身（即“冒犯”的罪，SKS 11:225–242）。最终全书收拢回开篇公式：唯独信仰能医治“自我既不能吞并自己又不能靠自己立住”的致死裂痕。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/kierkegaard/",
+          "readingNote": {
+            "title": "精读要点：克尔凯郭尔与苏格拉底的终极分界——认识“对”了却依然选择“不去做”",
+            "summary": "第 2 篇对苏格拉底理智主义的精密解构，深刻影响了现代道德心理学对“意志软弱”（akrasia）与自欺的探讨。",
+            "location": "SKS 11:189–242（批苏格拉底 SKS 11:201–208 / SUD:87–96）",
+            "closeReading": "留意第 2 篇如何完成全书的哲学闭环：1）**为何说“在上帝面前”不是外加惩罚官，而是自我的尺度放大器？**牧童只在牛群面前度量自己，国王只在国民面前度量自己，唯有当人以绝对无限者（God）作为自身关系的参照尺度时，人的人格重量和愧疚深渊才达到无限质级（SKS 11:193–195）；2）**拆解苏格拉底式“知道即做到”**：反克里马库斯指出，苏格拉底看出了“没有人故意在真正清明的认识下作恶”，但他漏掉了“意志会在知行之间悄悄打断认知的聚光灯——靠拖延、冷笑、自我麻醉把本来明白的道理压回模糊无知”；3）这正是“罪的对立面不是美德而是信仰”的真正意义：道德完善主义幻想靠个人意志挣脱自恋，往往陷入最隐蔽的自我崇拜，唯有承认赦免并让自我向他者/无限敞开才破除封闭绝望。",
+            "sources": [
+              {
+                "label": "SEP · Søren Kierkegaard §5",
+                "url": "https://plato.stanford.edu/entries/kierkegaard/"
+              },
+              {
+                "label": "SEP · Faith",
+                "url": "https://plato.stanford.edu/entries/faith/"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

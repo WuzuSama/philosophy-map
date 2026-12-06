@@ -13,92 +13,428 @@
   "era": "twentieth",
   "domain": "ethics",
   "maturity": "deep",
-  "summary": "存在主义伦理学家与现代女性主义哲学的奠基人。波伏娃率先将存在主义的自由分析落地为具体社会处境中的伦理哲学，并在《第二性》中以“女人不是天生的，而是变成的”名言，系统揭露女性如何被历史与文化建构为男性的“绝对他者”。",
+  "summary": "存在主义伦理学的真正建立者与现代女性主义哲学的奠基大师。波伏娃早年便率先打破萨特早期绝对抽象自由的唯意志盲区，论证人的自由始终扎根于有血肉、受社会制约的“处境”中，并确立“要自己自由就必须同时意欲他人自由”的互认伦理学；在《第二性》中，她创造性改造黑格尔主奴辩证法与现象学方法，系统拆解生理决定论与文化神话如何把女性固化为次要的“绝对他者”，以“女人不是天生的，而是变成的”颠覆了千年性别本质主义。",
+  "scopeNote": "近数十年波伏娃研究推翻了将其仅视为“萨特思想追随者”的学术偏见，重新确立其独立哲学原创地位：早在 1943 年小说《她来过》（先于萨特《存在与虚无》刊出）与 1944 年哲学论文《皮洛士与昔涅阿斯》中，她便已聚焦“我的自由与他者处境如何相遇”；1947 年《模棱两可的伦理学》正面填充了存在主义的伦理空缺（后来她在回忆录《事物的力量》自省此书仍嫌抽象，遂催生历史社会落地之作）；1949 年《第二性》震动全球知识界，引发战后女性解放运动；1955 年撰写《梅洛-庞蒂与伪萨特主义》有力回击对存在主义的曲解；1970 年巨著《衰老》更将具身“他者”现象学推进到生命暮年的边缘化境遇。",
   "source": "https://plato.stanford.edu/entries/beauvoir/",
+  "additionalSources": [
+    {
+      "label": "SEP · Feminist Philosophy",
+      "url": "https://plato.stanford.edu/entries/feminist-philosophy/"
+    },
+    {
+      "label": "SEP · Feminist Perspectives on Sex and Gender",
+      "url": "https://plato.stanford.edu/entries/feminism-gender/"
+    },
+    {
+      "label": "SEP · Recognition",
+      "url": "https://plato.stanford.edu/entries/recognition/"
+    },
+    {
+      "label": "IEP · Simone de Beauvoir",
+      "url": "https://iep.utm.edu/simone-de-beauvoir/"
+    }
+  ],
+  "corpus": {
+    "note": "法文原典由巴黎伽利玛出版社（Éditions Gallimard）刊行：《皮洛士与昔涅阿斯》（Pyrrhus et Cinéas，1944）、《模棱两可的伦理学》（Pour une morale de l'ambiguïté，1947）、《第二性》（Le Deuxième Sexe，1949 年分上卷《事实与神话》Les faits et les mythes、下卷《生活经验》L'expérience vécue 两卷首刊）以及《衰老》（La Vieillesse，1970）。英译版引证须严防历史陷阱：H.M. Parshley 1953 年《第二性》英译本删改近百分之十五原著并抹平黑格尔、海德格尔与现象学术语，现今国际学界一律采用 **Constance Borde 与 Sheila Malovany-Chevallier 2009 年完整未删节英译本**（对照 Gallimard 法文原版卷编章节引证）。中文通行郑克鲁《第二性》法文直译全本、陶铁柱等译本及《模棱两可的伦理学》中译本。",
+    "references": [
+      {
+        "label": "SEP · Simone de Beauvoir 主条目",
+        "url": "https://plato.stanford.edu/entries/beauvoir/"
+      },
+      {
+        "label": "IEP · Simone de Beauvoir",
+        "url": "https://iep.utm.edu/simone-de-beauvoir/"
+      },
+      {
+        "label": "SEP · Feminist Perspectives on the Self",
+        "url": "https://plato.stanford.edu/entries/feminism-self/"
+      }
+    ]
+  },
+  "keywords": [
+    "模棱两可",
+    "处境自由",
+    "绝对他者",
+    "变成女人",
+    "互认解放"
+  ],
   "featuredWorkTitles": [
+    "皮洛士与昔涅阿斯",
+    "模棱两可的伦理学",
     "第二性",
-    "模棱两可的伦理学"
+    "衰老"
   ],
   "themes": [
     {
+      "id": "beauvoir:theme:situated-freedom",
+      "title": "处境自由与对抽象绝对自由的修正",
+      "guide": "针对早期萨特将自由极端等同于意识内在选择的绝对性（仿佛囚犯与自由人同样自由），波伏娃在《皮洛士与昔涅阿斯》至《第二性》不断辨明“本体论自由”（无法被剥夺的超越潜能）与“伦理/实践自由”（向未来敞开的真实行动空间）。制度压迫虽不能消灭人的内在意识，却能残酷封死人的处境出口，迫使自由陷于停滞的“内在性”。",
+      "workIds": [
+        "beauvoir:work:pyrrhus-cineas",
+        "beauvoir:work:ethics-of-ambiguity",
+        "beauvoir:work:coming-of-age"
+      ]
+    },
+    {
       "id": "beauvoir:theme:ambiguity-ethics",
-      "title": "模棱两可的存在主义伦理",
-      "guide": "人同时是自由筹划的主体与受制于肉身和他人的客体；真正的伦理在于承认这种“模棱两可”的处境，并认识到“想要自己自由，也必须想要他人自由”。",
+      "title": "模棱两可的存在主义伦理与互认自由",
+      "guide": "人类生存从根源上处于“模棱两可”（ambiguïté）的张力之中：人既是向未来投射意义的自由主体，又是会受伤、衰老并在他人视线中被物化的物质肉身。波伏娃拒绝躲入“绝对权威价值”或“万物虚无”，证明唯有承认这种撕裂张力并把“与他人自由的共在互认”设为行动前提，存在主义才能建构起负责任的伦理学。",
       "workIds": [
         "beauvoir:work:ethics-of-ambiguity"
       ]
     },
     {
       "id": "beauvoir:theme:second-sex",
-      "title": "女性作为他者与性别的社会建构",
-      "guide": "生物学差异本身并不决定女性的从属地位；正是家庭、教育、神话与经济依附的制度安排，把男性确立为普遍主体，将女性固化为停留在内在性中的“第二性”。",
+      "title": "女性作为“绝对他者”与主奴辩证法改造",
+      "guide": "在《第二性》中，波伏娃批判性改造黑格尔“主奴意识生死斗争”与列维-斯特劳斯的“自我/他者”二元结构：在民族、宗教或阶级对立中，“他者”关系尚且具有相互转换的对等性；唯独两性之间缺乏历史互认契约，男性独占了代表全人类的普遍“主体”与“绝对者”席位，而把女性固化为只按男性参照界定的次要、从属的“绝对他者”。",
       "workIds": [
         "beauvoir:work:second-sex"
       ]
     },
     {
-      "id": "beauvoir:theme:situated-freedom",
-      "title": "具身处境、解放条件与衰老经验",
-      "guide": "与萨特早期偏向抽象的绝对自由不同，波伏娃强调物质压迫与文化处境会切实压缩主体的行动空间，女性解放与尊严老去都依赖具体的经济独立与制度变革。",
+      "id": "beauvoir:theme:lived-gender-liberation",
+      "title": "“变成女人”、具身体验与解放条件",
+      "guide": "“女人不是天生的，而是变成的。”没有任何先天的染色体、子宫或心理本能把女性锁定为顺从花瓶；正是童年玩具、身体羞耻、婚姻家务分工与浪漫爱情神话，教会女孩以自我克制的“自欺”（自恋、爱恋、神秘主义）换取男权庇护。因此女性解放无法靠单人内在觉悟完成，必须变革经济独立、育儿制度与两性相互承认的物质处境。",
       "workIds": [
         "beauvoir:work:second-sex",
         "beauvoir:work:coming-of-age"
       ]
     }
   ],
+  "themeRelations": [
+    {
+      "from": "beauvoir:theme:situated-freedom",
+      "to": "beauvoir:theme:ambiguity-ethics",
+      "label": "伦理奠基",
+      "note": "因为我的行动本身构成了他人处境的“既定事实”，孤立的自我自由无法闭环自足，必须跃升为“意欲他人同样自由”的模棱两可伦理学。"
+    },
+    {
+      "from": "beauvoir:theme:ambiguity-ethics",
+      "to": "beauvoir:theme:second-sex",
+      "label": "历史落地",
+      "note": "《模棱两可的伦理学》仍带有抽象现象学伦理色彩；波伏娃旋即意识到必须切入压迫最深固的具体历史制度，遂在《第二性》全面解剖父权如何结构性剥夺女性超越性。"
+    },
+    {
+      "from": "beauvoir:theme:second-sex",
+      "to": "beauvoir:theme:lived-gender-liberation",
+      "label": "现象实证",
+      "note": "上卷拆穿“绝对他者”的生物学、精神分析与文学神话构造；下卷紧随其后，从童年、少女、婚姻、母亲到老年实证追踪女性如何一步步“变成女人”及如何突围。"
+    },
+    {
+      "from": "beauvoir:theme:situated-freedom",
+      "to": "beauvoir:theme:lived-gender-liberation",
+      "label": "晚年延伸",
+      "note": "处境自由与他者凝视的分析在晚年《衰老》中被推广至受现代经济与青春崇拜遗弃的老年人处境。"
+    }
+  ],
   "works": [
+    {
+      "id": "beauvoir:work:pyrrhus-cineas",
+      "title": "皮洛士与昔涅阿斯",
+      "aliases": [
+        "Pyrrhus et Cinéas"
+      ],
+      "year": "1944",
+      "maturity": "guided",
+      "description": "波伏娃公开发表的第一部哲学专论（1944 年 Gallimard 出版）。借普鲁塔克笔下征服狂皮洛士王与质疑“何必如此折腾”的谋士昔涅阿斯的著名对话切入，探讨行动意义究竟能否由死后不朽或“全人类”保证，首次独立提出“他人的存在不是我的地狱，而是我行动意义得以在世界上回响的必须伙伴”。",
+      "edition": "Gallimard 1944 年初版；英译收于《Philosophical Writings》（2004）",
+      "source": "https://plato.stanford.edu/entries/beauvoir/",
+      "catalog": "https://iep.utm.edu/simone-de-beauvoir/",
+      "readingNote": {
+        "title": "全篇导读：比《存在主义是一种人道主义》早两年写出的“我为何必须需要一个自由的他人”",
+        "summary": "当萨特在《存在与虚无》把人际关系描摹成无解的凝视厮杀时，波伏娃已在《皮洛士与昔涅阿斯》指出：唯有作为平等自由主体的他人，才使我的语言、事业与礼物不致落空。",
+        "location": "Pyrrhus et Cinéas, Parts I–II（1944）",
+        "closeReading": "这部精悍论文早已清晰显露出波伏娃独有的哲学指纹：1）第 1 部反驳昔涅阿斯的虚无主义犬儒提问（“既然征服完世界迟早要回来休息，何必出发？”）——人并非先设定一个静止终点再去移动，自由就是不停息地向未知筹划并把新起点留给后人；2）第 2 部直面主体间伦理核心难题：我虽然无法从意识内部“替他人做决定”，却恰恰是我创造了一切外在物质环境，决定了他人从哪块土地起步、能面对哪些开放的号召（appeal）！因此只有消除愚昧、饥饿与奴役，我的呼吁才可能得到自由同侪的回应——这直接孕育了《模棱两可的伦理学》和《第二性》。",
+        "sources": [
+          {
+            "label": "SEP · Simone de Beauvoir §2",
+            "url": "https://plato.stanford.edu/entries/beauvoir/"
+          },
+          {
+            "label": "IEP · Simone de Beauvoir",
+            "url": "https://iep.utm.edu/simone-de-beauvoir/"
+          }
+        ]
+      },
+      "sections": []
+    },
     {
       "id": "beauvoir:work:ethics-of-ambiguity",
       "title": "模棱两可的伦理学",
-      "aliases": [],
+      "aliases": [
+        "Pour une morale de l'ambiguïté",
+        "The Ethics of Ambiguity"
+      ],
       "year": "1947",
-      "maturity": "guided",
-      "description": "正面回应存在主义是否能建立伦理学的质疑，提出以互相承认自由为基石的处境伦理，并剖析认真者、虚无主义者与冒险家等逃避自由的典型心态。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "正面回答“存在主义绝望或虚无本体论能否建立起伦理学？”的纲领之作（1947 年 Gallimard 出版）。全书分三部及结论，拒绝把人类压扁为纯精神主体或纯自然物质，以人类内在的“模棱两可”为起点确立“意欲自己自由即同时意欲他人自由”的道德准则，并细致解剖从“亚人”到“认真者”的诸种自欺逃避与革命暴力背反。",
+      "edition": "Gallimard 1947 年法文原版（三部 + 结论）；英译 Bernard Frechtman (1948)",
+      "source": "https://plato.stanford.edu/entries/beauvoir/",
+      "catalog": "https://iep.utm.edu/simone-de-beauvoir/",
+      "readingNote": {
+        "title": "全书导读：萨特承诺写作却终生未竟的《伦理学》，为什么是由波伏娃率先写出来的？",
+        "summary": "萨特在《存在与虚无》结尾留下一句“我们将专门在另一部著作讨论伦理前景”，最终却未能定稿；波伏娃凭借对儿童发展、他人依附与政治残酷的敏锐感知填补了这一空白。",
+        "location": "Pour une morale de l'ambiguïté, Parts I–III & Conclusion（1947）",
+        "closeReading": "全书打破“存在主义只能是个人英雄主义”的长期误解：1）与克尔凯郭尔或卡夫卡不同，波伏娃将存在撕裂（既是创造价值的主体，又是被世界压碎的一段短暂血肉）视作伦理的必要土壤而非绝望原因——倘若人没有限制，道德行动便毫无份量；倘若人纯然受自然因果摆布，便更无从谈善恶；2）特别注意波伏娃对**孩童“认真世界”**的独到发生学剖析（这是萨特彻底忽略的维度）：每个成年人都是从把父母规矩奉为绝对真理的童年成长起来的，许多成人毕生赖在“认真主义”温床里拒绝承受成人自由的孤独责任；3）全书最后关于反抗暴政与牺牲的“行动二律背反”，至今仍是革命伦理与反殖哲学（如法农）对话的经典文本。",
+        "sources": [
+          {
+            "label": "SEP · Simone de Beauvoir §3",
+            "url": "https://plato.stanford.edu/entries/beauvoir/"
+          },
+          {
+            "label": "SEP · Existentialism",
+            "url": "https://plato.stanford.edu/entries/existentialism/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "beauvoir:work:ethics-of-ambiguity:sec:ambiguity-freedom",
+          "kind": "chapter",
+          "name": "第 1 编·模棱两可的人类境况与互认自由原则",
+          "title": "《模棱两可的伦理学》第 1 编·模棱两可的人类境况与互认自由原则",
+          "location": "Part I: Ambiguity and Freedom（Pour une morale de l'ambiguïté, I）",
+          "text": "第 1 编痛斥西方哲学史屡屡企图用抹平一端的办法掩盖人的**模棱两可**（ambiguïté）：唯心论把人想象成无肉身痛苦的绝对精神，唯物决定论把人当作物理齿轮，黑格尔“绝对精神”则将活生生个体的死亡和冤屈全部充公为世界历史进步的廉价垫脚石。波伏娃借蒙田与帕斯卡的传统指出：人既是一个**主权意识**（藉其存在使树木、山岳获得意义），同时又作为客观肉体受限于自然与死亡。她进一步严格切分两种自由：生而为人具备的**自然/本体论自由**（即使想放弃自由也在用自由放弃）不能自动让人活得有道德；唯有主动**意欲自己自由**（ vouloir se rendre libre），将其转化为朝向敞开未来的**道德自由**，伦理才成立。由此推出全书核心公理：因为没有任何一桩人类事业能脱离他人赋予的未来延续而免于荒谬，“要想把自己确立为自由，人便**必须同时意欲他人自由**”。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/beauvoir/",
+          "readingNote": {
+            "title": "精读要点：“为何我自己的自由竟然需要别人的自由？”——从本体论“想要成为存在”到伦理转向“揭露世界”",
+            "summary": "波伏娃用“两种缺乏”和“揭露（disclosing）与占据（being）”的细腻区分，解决了萨特《存在主义是一种人道主义》中“替全人类立法”的突兀跳跃。",
+            "location": "Part I: Ambiguity and Freedom（1947）",
+            "closeReading": "精读第 1 编要看透波伏娃的精妙论证推演：1）**萨特“想要成为上帝”的自毁冲动如何化解？**《存在与虚无》说人人都徒劳想占有“自在存在”；波伏娃则敏锐指出，人还有第二种与存在打交道的方式——纯粹因“通过我的在场让世界显现为值得爱的事物（揭露存在，dévoiler l'être）”而感到喜悦（就像我即便永远买不起某片星海，也欣喜它因我凝视而闪烁！）；2）**为何压迫他人自由就同时在毁掉我自己的意义？**因为奴隶或文盲被剥夺了创造未来的能力后，我的存在就失去了一个能与我平等共鸣、继承并批评我筹划的活见证人；把我周围的人踩在泥里，我自己的成就也就沦落成没有回响的孤岛独白！",
+            "sources": [
+              {
+                "label": "SEP · Simone de Beauvoir §3",
+                "url": "https://plato.stanford.edu/entries/beauvoir/"
+              },
+              {
+                "label": "SEP · Recognition",
+                "url": "https://plato.stanford.edu/entries/recognition/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "beauvoir:work:ethics-of-ambiguity:sec:bad-faith-types",
+          "kind": "chapter",
+          "name": "第 2 编·从“亚人”到“认真者”：逃避自由的五种存在姿态",
+          "title": "《模棱两可的伦理学》第 2 编·从“亚人”到“认真者”：逃避自由的五种存在姿态",
+          "location": "Part II: Personal Freedom and Others（Pour une morale de l'ambiguïté, II）",
+          "text": "第 2 编把成人道德困境回溯至**童年处境**与道德失败的五级阶梯。儿童生在一个由父母确立好是非善恶的“严肃现成世界”中，尚不承担自由抉择重负（正如在极端奴役和愚昧下丧失发声通道的受压迫者同样停留在近似前伦理的无知处境，但罪责归压迫者而不归受害者！）。一旦步入成年并惊觉神明与父母设下的绝对价值全无天然依据，人便常顺着五种虚假姿态逃离自由：**亚人**（sous-homme，麻木畏惧一切热情而沦为毫无主张的平庸旁观者）；**认真者**（homme sérieux，把金钱、政党、教会、传统当成高于人的现成“绝对偶像”，也是最危险的狂热官僚与屠夫温床）；**虚无主义者**（看穿偶像空洞后却否定一切存在意义，甚至以恐怖毁灭发泄失落）；**冒险家**（迷恋超越行动的快感却漠视他人命运，极易卖身投靠暴政）；以及**激情者**（passionné，将某个人或某件物当成唯一定锚，在占有狂热中同样抹杀他者自由）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/beauvoir/",
+          "readingNote": {
+            "title": "精读要点：从“认真者”（Serious Man）到“神秘主义/恋爱自欺”，第 2 编其实直接预演了《第二性》下卷的女性心理剖析",
+            "summary": "波伏娃极为严肃地指出：当被压迫者（例如中世纪农民或被隔离于受教育权之外的妇女）甚至无法想象“还存在别的活法”时，她们处于“无知”，并不构成道德自欺；唯有接触到解放契机却主动退缩回“认真者”怀抱，才变成真正的自欺。",
+            "location": "Part II: Personal Freedom and Others（童年处境与五种人物画像）",
+            "closeReading": "留意第 2 编两处对 20 世纪道德哲学极为宝贵的贡献：1）**严格区分“无力获知自由选项（奴隶/童稚处境）”与“明知自由却主动逃避（自欺/严重精神）”**：这彻底弥补了《存在与虚无》中“把所有底层顺从一概骂成自欺”的冷酷缺陷——波伏娃坚持必须追究压迫者刻意封锁教育与出路的制度责任；2）**“认真者”（the serious man）是通向极权官僚的真正温床**：注意对照阿伦特日后剖析艾希曼——认真者表面看似“最守法敬业、最崇敬崇高目标”，实质上却是在用既成偶像的权威抹去自己的自由思考责任；一旦偶像指令屠杀，认真者就会怀着虔诚的良心执行罪恶！",
+            "sources": [
+              {
+                "label": "SEP · Simone de Beauvoir §3",
+                "url": "https://plato.stanford.edu/entries/beauvoir/"
+              },
+              {
+                "label": "IEP · Simone de Beauvoir",
+                "url": "https://iep.utm.edu/simone-de-beauvoir/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "beauvoir:work:ethics-of-ambiguity:sec:antinomies-action",
+          "kind": "chapter",
+          "name": "第 3 编·积极的模棱两可、压迫反抗与行动的二律背反",
+          "title": "《模棱两可的伦理学》第 3 编·积极的模棱两可、压迫反抗与行动的二律背反",
+          "location": "Part III: The Positive Aspect of Ambiguity §§1–5 & Conclusion",
+          "text": "第 3 编正面面对最残酷的现实政治难题：既然我必须尊重每个人的自由，但当暴君与压迫者蓄意剥夺他人自由、将民众当物般踩在脚下时，不反抗岂非成了共谋？波伏娃直言，自由绝不是抽离污浊世界的“纯粹灵魂审美姿态”（第 3 编第 1 章对知识分子犬儒旁观的批判），反抗压迫往往迫使人在两难中动用暴力手段——**自由为了保卫自由竟不得不一时压制敌人乃至牵连无辜者的自由**（第 3 章《行动的二律背反》）。与宣称“为了光明的共产主义未来，今日屠杀无辜全无罪过”的斯大林派正统决裂，波伏娃痛斥“拿遥远乌托邦的‘将来’当作无限透支‘当下’血肉生命的空头支票”（第 4 章《现在与将来》）：行动者绝不能用历史必然律替自己洗白良心，每一次不得已的政治暴力都必须作为永远无法抵消的道德污点与沉重创伤被具体承担，在“现在之真实”与“未来解放”间保持警醒。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/beauvoir/",
+          "readingNote": {
+            "title": "精读要点：驳斥“历史目的是手段的免罪金牌”——波伏娃对现代革命政治悲剧的清醒守望",
+            "summary": "没有哪种崇高政治哲学能帮你算出一道“牺牲多少当下生命换取未来幸福”的精准加减题；真正的政治责任就在“两难无可逃避、却又不敢麻木”的撕扯之中。",
+            "location": "Part III Chs. 1–5（重点 Ch. 2 解放斗争；Ch. 3 行动的二律背反；Ch. 4 现在与将来）",
+            "closeReading": "第 3 编与她同年写就的抵抗组织讨论几乎同步，展现了极罕见的政治哲学清明：1）**对功利主义政治计算与“历史目的论”的双重拒绝**：无论是自由主义功利计算“多数人幸福最大化”，还是黑格尔—马克思主义历史目的论“历史屠宰场终会结出硕果”，都在暗中假定存在某种超脱个人痛苦的天平可以把人当数字抵消；波伏娃坚持“每个具体存在者的当下生命都是不可还原的绝对价值”，所以哪怕为拯救百万人民而不得不牺牲十个人质，这依然构成必须被正视的悲剧与道德亏欠；2）**“现在”不能只沦为“将来”的脚手架**：政治艺术与伦理生活一样，都必须在每个具体当下就让自由与喜悦得以呼吸，而不得无限期推迟到遥远明天。",
+            "sources": [
+              {
+                "label": "SEP · Simone de Beauvoir §3",
+                "url": "https://plato.stanford.edu/entries/beauvoir/"
+              },
+              {
+                "label": "SEP · Existentialism",
+                "url": "https://plato.stanford.edu/entries/existentialism/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "beauvoir:work:second-sex",
       "title": "第二性",
-      "aliases": [],
+      "aliases": [
+        "Le Deuxième Sexe",
+        "The Second Sex"
+      ],
       "year": "1949",
       "maturity": "deep",
-      "description": "现代女性主义的里程碑巨著。上卷从生物学、精神分析、历史唯物主义与文学神话剖析女性“他者”身份的形成，下卷细致呈现女性从童年到老年的生活经验与独立之路。",
-      "source": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/2nd-sex/introduction.htm",
-      "readingNote": null,
+      "description": "二十世纪最具震撼力与哲思深度的女性主义哲学经典（1949 年 Gallimard 分两卷刊行）。全书横跨存在主义现象学、黑格尔主奴承认辩证法、生物学、精神分析、历史唯物主义、人类学神话及细致入微的生命现象学实录，彻底回答“女人是什么？”，将性别从所谓自然命运还原为历史与制度建构的“第二性”处境。",
+      "edition": "Gallimard 1949 年两卷（I: Les Faits et les Mythes; II: L'Expérience vécue）；Borde & Malovany-Chevallier 2009 完整英译本",
+      "source": "https://plato.stanford.edu/entries/beauvoir/",
+      "catalog": "https://iep.utm.edu/simone-de-beauvoir/",
+      "readingNote": {
+        "title": "全书导读：为什么不能只读第 2 卷那句“女人不是天生的，而是变成的”，而忽略第 1 卷庞大严密的哲学立论？",
+        "summary": "许多通俗读法把《第二性》看成社会学女性百科，却漏掉了其贯穿两卷的核心存在主义骨架：男权体系如何系统性地把人类共同面临的“肉身死亡与内在性负担”全部甩给女性独自背负。",
+        "location": "Le Deuxième Sexe, Tome I & Tome II（Gallimard 1949）",
+        "closeReading": "全书双卷结构构成“拆解外部建构”与“解剖内在经验”的完美对称：上卷《事实与神话》先在哲学导言中运用“主奴辩证法”定性女性之“绝对他者”地位，继而逐一驳斥生物学宿命论、弗洛伊德精神分析中心主义与恩格斯经济简化论，最后穿行历史与文学剖析男性想象中矛盾的“永恒女性”神话；下卷《生活经验》则用令人窒息的现象学细笔追踪一个女孩如何从小时候跟男孩几乎相同的身体自由出发，在家庭、学校、经期、性初体验、婚姻、母职和年老的漫长历练中逐渐内化从属身份，并在最终给出独立解放与两性彼此承认为平等主体的可能图景。",
+        "sources": [
+          {
+            "label": "SEP · Simone de Beauvoir §4",
+            "url": "https://plato.stanford.edu/entries/beauvoir/"
+          },
+          {
+            "label": "SEP · Feminist Philosophy",
+            "url": "https://plato.stanford.edu/entries/feminist-philosophy/"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "beauvoir:work:second-sex:sec:woman-as-other",
           "kind": "chapter",
-          "name": "导言：男性为主体，女性为绝对他者",
-          "title": "《第二性》导言：男性为主体，女性为绝对他者",
-          "location": "第1卷导言",
-          "text": "波伏娃借助黑格尔主奴辩证法指出，在多数群体冲突中“他者”关系是相互的，唯独两性之间缺乏这种对等，男性把自身设为标准人类，女性则被定义为相对的、次要的“第二性”。",
+          "name": "第 1 卷导言·男性为普遍主体，女性为“绝对他者”",
+          "title": "《第二性》第 1 卷导言·男性为普遍主体，女性为“绝对他者”",
+          "location": "Tome I, Introduction（Gallimard 1949）",
+          "text": "全书开篇借黑格尔《精神现象学》的主奴辩证法与列维-斯特劳斯的“自我/他者”范畴切开千年铁幕：人类意识本能地倾向于把“他者”（l'Autre）设为对立面来确立“主体/同一”（l'Un）；然而在村落间、阶级间或民族与犹太人/非裔冲突中，**他者性从来都是相互可逆的**（旅行者走出本乡立刻在异乡人眼里沦为“他者”，弱势民族也总有反抗并把统治者视为野蛮他者的时刻）。**唯独两性之间打破了这种互惠对称**：男性从不以“男人和女人一样是有性别的存在”自居，而是直接自封为中立普遍的人类标准本身（正如亚里士多德称“女性因其缺乏某些质性而有别于标准人”）；“**他是主体，他是绝对者；她是他的他者**”。究其深因，女性不像无产阶级或受压迫民族那样聚居并保有先在集体认同，而是分散依附在男性父亲与丈夫的家庭里，既有生殖与经济依赖，又往往受诱惑靠“逃避自由风险、坐享被供养的内在性（immanence）”而与压迫共谋。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/beauvoir/",
+          "readingNote": {
+            "title": "精读要点：波伏娃怎样通过改造黑格尔“主奴辩证法”，解释为何两性压迫比阶级剥削更隐蔽顽固？",
+            "summary": "黑格尔说奴隶因为害怕死亡交出自由而成了奴隶，最终又借劳动翻盘为主人；可在两性关系里，女性甚至从未共同经历过一场公开对等宣战的“生死斗争”！",
+            "location": "Tome I, Introduction（对比黑格尔《精神现象学》第 4 章 A 节）",
+            "closeReading": "导言短短二十余页奠定了当代承认政治与女性主义理论的总框架：1）**对“女人味（eternal feminine）”唯名论与本质论的双重批判**：波伏娃既否定“女人天生具有神秘母性本质”的保守说教，也反对“既然人人平等那根本就不存在所谓‘女人’”的肤浅自由主义否认——虽没有永恒女本质，但“女人”作为被压迫的现实现象学处境无比真实地存在；2）**“共谋（complicity）”难题的精微刻画**：为什么黑格尔认为奴隶会在劳动中觉醒，而许多女性却安于甚至保卫传统从属地位？波伏娃直言，自由不仅意味着尊严，也伴随高风险的焦虑与生存重担；父权体制用婚姻保障、物质供养和浪漫崇拜作为诱饵，诱使女性把作为主体的“超越性”交易出去、沦为安心停在家庭里的“内在性”——因此解放不仅要反抗外部男权制度，还须穿透女性自身避难于依附的诱惑。",
+            "sources": [
+              {
+                "label": "SEP · Simone de Beauvoir §4",
+                "url": "https://plato.stanford.edu/entries/beauvoir/"
+              },
+              {
+                "label": "SEP · Recognition",
+                "url": "https://plato.stanford.edu/entries/recognition/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "beauvoir:work:second-sex:sec:destiny-myths",
+          "kind": "chapter",
+          "name": "第 1 卷第 1–3 编·三大命运论批判与“永恒女性”神话",
+          "title": "《第二性》第 1 卷第 1–3 编·三大命运论批判与“永恒女性”神话",
+          "location": "Tome I, Partie I (Destin, Chs. 1–3) & Partie III (Mythes, Chs. 1–3)",
+          "text": "上卷用三连击彻底击碎把女性压迫推卸给“自然、潜意识或经济铁律”的三套决定论神话：**第 1 章《生物学材料》**毫不讳言雌性哺乳动物在孕育期承受更大物种负荷，却用存在主义铁律反击：“身体并不是一件事物，而是一种**处境**”（le corps est une situation）：体力较弱、经期或分娩只有在“一个把狩猎战斗奉为最高价值、却无视照料劳动或缺少避孕工具的社会价值体系”里才变成矮人一等的诅咒；脱离社会评价尺度，“大自然并不承认什么低等性别”。**第 2 章**批判弗洛伊德把女性心理缩成“阴茎嫉妒”（她指出小女孩羡慕的不是那块肉体器官，而是该器官在家庭与文化里享有的男性特权！）。**第 3 章**反驳恩格斯《家庭、私有制和国家的起源》把两性压迫完全还原为青铜器发明与私有制出现。继第 2 编追溯史前至现代的法律经济从属史后，**第 3 编《神话》**（细读蒙泰朗、劳伦斯、克洛岱尔、布勒东与司汤达）揭露男性借文学构造出互相矛盾的“女神/妖妇、圣母/魔女”幻象，把自身对死亡与肉身的恐惧投射给女性。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/beauvoir/",
+          "readingNote": {
+            "title": "精读要点：从“身体不是事物，而是处境”看波伏娃既反生物决定论、又不脱离血肉身体（反纯文本主义）的独到平衡",
+            "summary": "波伏娃既不像早期激进派那样假装“两性身体完全没差别”，也决不允许任何人用生理差异为政治不平等盖章合理化。",
+            "location": "Tome I, Partie I Chs. 1–3（生物学、精神分析、历史唯物主义）& Partie III",
+            "closeReading": "注意第 1 卷对当代性别研究极有启发的三重辨析：1）**“身体即处境”的 fenomenological 含义**：借自梅洛-庞蒂与萨特的身体现象学，这意味着生理机能（如身高、肌力、受孕能力）当然真实存在并影响行动条件，但“客观身体差异”本身根本没有社会等级含义——正是人类社会的法律、分工与医疗技术（如现代育婴与避孕科技）决定了“生理差异”究竟是沉重的奴役还是无伤大雅的生命背景；2）**向历史唯物主义发出反诘**：为什么有了私有制以后，被奴役的家内附庸偏偏是女人而不是相反？不结合人类寻求“他者”承认的意识存在结构，单纯生产工具变迁解释不了男权制为何跨越不同经济形态长存。",
+            "sources": [
+              {
+                "label": "SEP · Simone de Beauvoir §4",
+                "url": "https://plato.stanford.edu/entries/beauvoir/"
+              },
+              {
+                "label": "SEP · Feminist Perspectives on Sex and Gender",
+                "url": "https://plato.stanford.edu/entries/feminism-gender/"
+              }
+            ]
+          }
         },
         {
           "id": "beauvoir:work:second-sex:sec:not-born-woman",
           "kind": "chapter",
-          "name": "女人不是天生的，而是变成的",
-          "title": "《第二性》女人不是天生的，而是变成的",
-          "location": "第2卷第1部第1章",
-          "text": "以著名的论断破除性别本质主义：没有任何生理、心理或经济命运规定女性在社会中呈现的形象，而是整个文明的教化过程塑造出所谓“女性气质”。",
+          "name": "第 2 卷第 1 编·“女人不是天生的，而是变成的”",
+          "title": "《第二性》第 2 卷第 1 编·“女人不是天生的，而是变成的”",
+          "location": "Tome II, Partie I (Formation), Ch. 1 L'enfance 至 Ch. 4（Gallimard 1949）",
+          "text": "下卷开卷第一句成为 20 世纪最震耳欲聋的哲学宣言：**“女人不是天生的，而是变成的（On ne naît pas femme: on le devient）。任何生物的、心理的或经济的宿命都无法决定人类雌性在社会中所呈现出的形态；正是整个文明整体，中介着制造出这一介于男性与阉人之间、被称作‘女性的’（féminin）中间产物。”**（Tome II, Partie I Ch. 1）从婴儿时期不分男女平等抓取世界的主体冲动起步，波伏娃用精细的发育现象学记录社会如何一步步完成“性别驯化”：小男孩在成长中被鼓励爬树冒险、忍痛独立以证明超越性（以身体为掌控世界工具），而女孩却被早早交付洋娃娃、被教导要安静端庄、受凝视并取悦他人——直至青春期月经与乳房发育突然到来，在缺乏尊严教育的羞耻感中，女孩第一次惊恐体会到自己的身体“在他人眼中成了等待被消费或被窥视的异物肉体”，从而被迫学习把自我分成“主体”与“被观察的客体”。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/beauvoir/",
+          "readingNote": {
+            "title": "精读要点：从波伏娃的“变成女人（devenir femme）”到朱迪斯·巴特勒的“性别操演（performativity）”",
+            "summary": "当代酷儿与性别理论几乎公认《第二性》第 2 卷开篇点燃了“生理性别（sex）vs 社会性别（gender）”的革命，但波伏娃与巴特勒之间仍存在关键理论分歧。",
+            "location": "Tome II, Partie I Chs. 1–3（童年、少女与性初体验）",
+            "closeReading": "精读此编宜把波伏娃和后继者巴特勒放在同一张对照桌上：1）**法文“on le devient”的微妙含义**：“变成”（devenir）绝非只是一句“女人完全被社会洗脑当木偶”，也不只是一句“你可以早上随便选自己想扮什么性别”；它既包含了外在文明体制的强力塑形，又包含主体自身在既定处境里的持续接纳与再生产；2）**巴特勒《性别麻烦》的激进推进与张力**：巴特勒高度赞誉这句名言打破了自然与文化的边界，但她批评波伏娃或许仍保留了一丝前语言的“存在主义主体/自由意识”或既定生理雌性底板（sex），进而主张连“生理性别”本身也是规范话语反复操演凝固出来的效果；而捍卫波伏娃的现象学者（如 Toril Moi、Sara Heinämaa）则反驳：保留具体的、有血肉疼痛与处境阻力的“身体即处境”，反而避免了后结构主义沦为脱离物质痛苦的纯粹话语游戏。",
+            "sources": [
+              {
+                "label": "SEP · Simone de Beauvoir §4",
+                "url": "https://plato.stanford.edu/entries/beauvoir/"
+              },
+              {
+                "label": "SEP · Feminist Perspectives on Sex and Gender",
+                "url": "https://plato.stanford.edu/entries/feminism-gender/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "beauvoir:work:second-sex:sec:situation-liberation",
+          "kind": "chapter",
+          "name": "第 2 卷第 2–4 编及结论·处境、自欺正当化与独立女性",
+          "title": "《第二性》第 2 卷第 2–4 编及结论·处境、自欺正当化与独立女性",
+          "location": "Tome II, Parties II–IV (Situation, Justifications, Vers la libération) & Conclusion",
+          "text": "第 2 编《处境》冷峻剖析婚姻、母职、社交与卖淫怎样系统性封锁成年女性的行动出路：把家务与养育锁死为“无报酬私人天职”，本质上是剥夺女性作为创造性“工作”（praxis）进入公共历史空间的资格——在“母亲”章中，波伏娃痛切打破“天然神圣母爱神话”，指出被迫放弃自我生活而只能借孩子代偿人生野心的母亲，往往反过来在窒息控制中折磨孩子与自己。随后第 3 编《正当化》揭示女性在无力直接掌握世界时借以自欺的三种悲哀代偿路径：**自恋者**（把自己供作镜中完美偶像）、**恋爱者**（幻想借彻底臣服某位伟大男性来分享他的绝对超越性——却一旦被抛弃便瞬间坠入虚无）与**神秘主义者**（在宗教狂喜中追寻绝对情人）。直到第 4 编《走向解放》（《独立女性》）与《结论》，波伏娃沉重提醒：仅仅拿到“有工作的法律权利”还远远不够（经济独立女性仍在双倍负担与审美凝视里挣扎），真正破除奴役唯有重构社会劳动分工、保障避孕与堕胎自主，使男女双双跨过主人与他者的互噬，彼此在“手足情谊”（fraternité）中互认为自由主体。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/beauvoir/",
+          "readingNote": {
+            "title": "精读要点：波伏娃并不贬低母职或女性身体，她揭穿的是“被当成唯一强制命运且与公共事业截然互斥的制度枷锁”",
+            "summary": "《第二性》常常被保守派或误读者指责为“厌女与讨厌做母亲”——细读第 6 章与第 14 章立刻发现，波伏娃猛烈抨击的从来不是母性本身，而是把母职浪漫化成剥夺女性独立经济与人格的骗局。",
+            "location": "Tome II, Partie II Chs. 5–6, Partie III Chs. 11–13, Partie IV Ch. 14 & Conclusion",
+            "closeReading": "第 2 卷后半部的哲学锋芒至今毫无褪色：1）**对“爱情神圣化”的祛魅**（第 12 章《恋爱中的女人》）：当男子在爱情中仍保留着他在科学、政治与艺术中向外开拓的宇宙，他只需把女人当作“生活的安歇点”；可若女人从小被剥夺了创造自身事业的信心，她就极容易犯致命错误——把某个有缺陷的凡人男人捧作赐予她存在意义的神明，最终必然在沉重期望的落空中共同窒息；2）**“独立女性”的双重撕裂与社会主义女性主义视野**（第 14 章与结论）：如果一个工作女性回到家仍须独自承担全部家务并保持“顺从女人味”来换取男性接受，她便被扯成了两半；因此自由主义形式平权绝不足够，必须彻底革新托育体制、劳动结构与两性欲望伦理。",
+            "sources": [
+              {
+                "label": "SEP · Simone de Beauvoir §4",
+                "url": "https://plato.stanford.edu/entries/beauvoir/"
+              },
+              {
+                "label": "SEP · Feminist Perspectives on the Self",
+                "url": "https://plato.stanford.edu/entries/feminism-self/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "beauvoir:work:coming-of-age",
       "title": "衰老",
-      "aliases": [],
+      "aliases": [
+        "La Vieillesse",
+        "The Coming of Age",
+        "Old Age"
+      ],
       "year": "1970",
       "maturity": "guided",
-      "description": "延续《第二性》的现象学与社会批判视角，剖析现代社会如何边缘化老年人并遮蔽衰老的具身处境。",
-      "readingNote": null,
+      "description": "波伏娃晚年与《第二性》并肩矗立的另一部百科全书式现象学—社会批判巨著（1970 年 Gallimard 出版）。正像成年男人合谋把女性沉默成“他者”一样，崇尚青春与生产力的现代资本主义社会通过“阴谋般的沉默”把老年人剥夺为无用且隐形的另一类“他者”；书中冷峻剖析老人如何在他人突如其来的凝视里被撞击出无法适应的异己身体感。",
+      "edition": "Gallimard 1970 年法文原版（La Vieillesse，两编八章）",
+      "source": "https://plato.stanford.edu/entries/beauvoir/",
+      "catalog": "https://iep.utm.edu/simone-de-beauvoir/",
+      "readingNote": {
+        "title": "全书导读：如果说性别“他者”是半个人类的处境，那么“衰老”则是几乎所有人终将亲历的“内在陌生化”",
+        "summary": "从内部感觉看，一个七十岁老人的自我意识并不觉得自己老成了怪物；恰恰是从外面镜子与年轻旁人怜悯或嫌弃的眼神里，“衰老”作为一个不可逆的处境猛烈击中了我。",
+        "location": "La Vieillesse, Parties I–II（1970）",
+        "closeReading": "《衰老》是检验波伏娃哲学一贯性的最佳晚年文献：1）**对“在世衰老”现象学的原创贡献**：延续萨特“为他存在”与梅洛-庞蒂身体图式，波伏娃指出衰老有着惊人的时间错位——不像童年是向未来敞开，衰老在生理上锁死了重新开始的时间地平，然而社会经济（强制退休后贫苦无依的老人与养老院抛弃）把本该有尊严的生命暮年进一步贬损为彻底无用废物；2）**晚年的激进政治总结**：全书结尾得出比《第二性》更尖锐的社会主义结论——一旦社会把人一生价值仅仅绑定在青壮年创造剩余价值的“工具效用”上，当工具磨损时人就必然被当成垃圾抛弃；因此要想不让老年成为绝望悲剧，必须彻头彻尾改造人一生受教育、工作与参与公共生活的制度格局。",
+        "sources": [
+          {
+            "label": "SEP · Simone de Beauvoir §5",
+            "url": "https://plato.stanford.edu/entries/beauvoir/"
+          },
+          {
+            "label": "SEP · Feminist Philosophy",
+            "url": "https://plato.stanford.edu/entries/feminist-philosophy/"
+          }
+        ]
+      },
       "sections": []
     }
-  ],
-  "themeRelations": []
+  ]
 }
