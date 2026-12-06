@@ -1,4 +1,4 @@
-import { bindCameraInput, centerOf, createCamera, semanticLevel, SYSTEM_ZOOM, SECTION_ZOOM, SYSTEM_FOCUS, SECTION_FOCUS } from "./engine/camera.js";
+import { bindCameraInput, centerOf, createCamera, semanticLevel, SYSTEM_ZOOM, SECTION_ZOOM, SYSTEM_FOCUS, MAX_ZOOM } from "./engine/camera.js";
 import { createGraph } from "./engine/graph-model.js";
 import { boundsOf, createSystems, mixPoint } from "./engine/layout.js";
 import { layoutHistory } from "./engine/layout-history.js";
@@ -101,11 +101,71 @@ function positionNode(node, zoom) {
   return nodePosition(layout(), node, rootPosition(layout(), node.personId, zoom), zoom);
 }
 
+function clampZoom(value, min, max) {
+  return Math.max(min, Math.min(max, value));
+}
+
+function focusTier(node) {
+  if (node.depth === 0) return 0;
+  if (node.depth === 2) return 3;
+  return node.kind === "work" && node.record.sections.length ? 2 : 1;
+}
+
+function personSystemZoom(personId, safeSpan, unit) {
+  const geometry = geometries.get(personId);
+  const worldRadius = Math.max(9, geometry?.radius ?? 16);
+  const desiredRadiusPx = safeSpan * 0.35;
+  return clampZoom(desiredRadiusPx / Math.max(1e-4, worldRadius * unit), SYSTEM_FOCUS, 15.8);
+}
+
+function workSatelliteZoom(workNode, safeSpan, unit) {
+  const geometry = geometries.get(workNode.personId);
+  const orbit = geometry?.orbits.find(item => item.depth === 2 && item.nodeId === workNode.id);
+  const satRadius = orbit?.radius ?? 3.4;
+  const count = workNode.record.sections.length;
+  // Scale ring radius to section count so multi-chapter works (e.g. 6 chapters) have clean label clearance.
+  const desiredRingPx = Math.min(safeSpan * 0.34, Math.max(125, 100 + count * 22));
+  return clampZoom(desiredRingPx / Math.max(1e-4, satRadius * unit), 28, 66);
+}
+
+function idealNodeZoom(node) {
+  const unit = Math.max(1e-4, baseUnit());
+  const safeW = Math.max(120, camera.area.right - camera.area.left);
+  const safeH = Math.max(120, camera.area.bottom - camera.area.top);
+  const safeSpan = Math.min(safeW, safeH);
+  const systemZoom = personSystemZoom(node.personId, safeSpan, unit);
+
+  if (node.depth === 0) return systemZoom;
+
+  if (node.kind === "theme") {
+    const geometry = geometries.get(node.personId);
+    const origin = geometry?.points.get(node.id);
+    let localSpan = 0;
+    if (origin) {
+      for (const workId of node.record.workIds) {
+        const target = geometry.points.get(workId);
+        if (target) localSpan = Math.max(localSpan, Math.hypot(target.x - origin.x, target.y - origin.y));
+      }
+    }
+    const fit = localSpan > 0
+      ? (safeSpan * 0.30) / (Math.max(5.5, localSpan + 2.2) * unit)
+      : systemZoom * 1.32;
+    return clampZoom(fit, Math.max(10.5, systemZoom * 1.18), 17.8);
+  }
+
+  if (node.kind === "work") {
+    if (node.record.sections.length) return workSatelliteZoom(node, safeSpan, unit);
+    return clampZoom(Math.max(systemZoom * 1.35, 14), 12.5, 19.5);
+  }
+
+  const parentWork = node.workId ? graph.nodes.get(node.workId) : null;
+  const workZoom = parentWork ? workSatelliteZoom(parentWork, safeSpan, unit) : 44;
+  return clampZoom(workZoom * 1.16, 34, Math.min(76, MAX_ZOOM));
+}
+
 function nodeZoom(node, preserveHigher = false) {
-  const minTarget = (node.depth === 2 || node.kind === "work" && node.record.sections.length)
-    ? SECTION_FOCUS
-    : SYSTEM_FOCUS;
-  return preserveHigher ? Math.max(camera.pose.zoom, minTarget) : minTarget;
+  const target = idealNodeZoom(node);
+  return preserveHigher ? Math.max(camera.pose.zoom, target) : target;
 }
 
 function locateNode(id, duration, preserveHigher = false) {
@@ -127,11 +187,16 @@ function filtersFor(ids) {
 }
 
 function selectNode(id, nested = false) {
+  const previous = state.value.selected ? graph.nodes.get(state.value.selected) : null;
   const node = graph.nodes.get(id);
   state.select(id, { kind: "node", id }, nested, filtersFor([node.personId]));
   measure();
-  // Never zoom out when clicking a node that the user has already zoomed closer to inspect.
-  locateNode(id, undefined, true);
+  // Never zoom out when drilling deeper or clicking sibling nodes; re-frame cleanly when switching person or stepping up a tier.
+  const preserveHigher = Boolean(
+    !previous
+    || (previous.personId === node.personId && focusTier(node) >= focusTier(previous)),
+  );
+  locateNode(id, undefined, preserveHigher);
 }
 
 function selectEdge(id, nested = false) {

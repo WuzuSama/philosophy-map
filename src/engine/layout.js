@@ -11,14 +11,14 @@ const polar = (radius, angle) => ({ x: radius * Math.cos(angle), y: radius * Mat
 const angleOf = point => Math.atan2(point.y, point.x);
 const normalizeAngle = angle => (angle + TAU) % TAU;
 
-function ring(items, minimumRadius) {
+function ring(items, minimumRadius, startAngle = 0) {
   if (!items.length) return { radius: 0, points: [] };
   let radius = Math.max(minimumRadius, ...items.map(item => item.clearance));
   const width = item => 2 * Math.asin(item.clearance / radius);
   const totalWidth = () => items.reduce((sum, item) => sum + width(item), 0);
   while (totalWidth() > TAU) radius *= 1.04;
   const extra = (TAU - totalWidth()) / items.length;
-  let angle = 0;
+  let angle = startAngle;
   const angles = items.map(item => {
     const slot = width(item) + extra;
     const center = angle + slot / 2;
@@ -33,7 +33,7 @@ function ring(items, minimumRadius) {
     return { x: mean.x + difference.x, y: mean.y + difference.y };
   }, { x: 0, y: 0 });
 
-  const offset = angleOf(rotation);
+  const offset = rotation.x || rotation.y ? angleOf(rotation) : 0;
   return { radius, points: angles.map(angle => polar(radius, angle + offset)) };
 }
 
@@ -58,7 +58,7 @@ export function createSystems(graph) {
 
     const planets = works.map(work => {
       const sections = sectionsByWork.get(work.id);
-      const satellites = ring(sections.map(() => ({ clearance: 1.2 })), 3.4);
+      const satellites = ring(sections.map(() => ({ clearance: 1.2 })), 3.4, sections.length % 2 === 0 ? -Math.PI / 2 : 0);
       const associations = themes.filter(theme => theme.record.workIds.includes(work.id));
       const mean = associations.reduce((sum, theme) => {
         const p = points.get(theme.id);

@@ -17,14 +17,14 @@
   const angleOf = point => Math.atan2(point.y, point.x);
   const normalizeAngle = angle => (angle + TAU) % TAU;
 
-  function ring(items, minimumRadius) {
+  function ring(items, minimumRadius, startAngle = 0) {
     if (!items.length) return { radius: 0, points: [] };
     let radius = Math.max(minimumRadius, ...items.map(item => item.clearance));
     const width = item => 2 * Math.asin(item.clearance / radius);
     const totalWidth = () => items.reduce((sum, item) => sum + width(item), 0);
     while (totalWidth() > TAU) radius *= 1.04;
     const extra = (TAU - totalWidth()) / items.length;
-    let angle = 0;
+    let angle = startAngle;
     const angles = items.map(item => {
       const slot = width(item) + extra;
       const center = angle + slot / 2;
@@ -39,7 +39,7 @@
       return { x: mean.x + difference.x, y: mean.y + difference.y };
     }, { x: 0, y: 0 });
 
-    const offset = angleOf(rotation);
+    const offset = rotation.x || rotation.y ? angleOf(rotation) : 0;
     return { radius, points: angles.map(angle => polar(radius, angle + offset)) };
   }
 
@@ -64,7 +64,7 @@
 
       const planets = works.map(work => {
         const sections = sectionsByWork.get(work.id);
-        const satellites = ring(sections.map(() => ({ clearance: 1.2 })), 3.4);
+        const satellites = ring(sections.map(() => ({ clearance: 1.2 })), 3.4, sections.length % 2 === 0 ? -Math.PI / 2 : 0);
         const associations = themes.filter(theme => theme.record.workIds.includes(work.id));
         const mean = associations.reduce((sum, theme) => {
           const p = points.get(theme.id);
@@ -174,11 +174,10 @@
   __modules["src/engine/camera.js"] = (() => {
   const { mixPoint } = __modules["src/engine/layout.js"];
   const SYSTEM_ZOOM = 5.4;
-  const SECTION_ZOOM = 18;
+  const SECTION_ZOOM = 24;
   const SYSTEM_FOCUS = 6.2;
-  const SECTION_FOCUS = 22;
+  const MAX_ZOOM = 90;
   const MIN_ZOOM = 1;
-  const MAX_ZOOM = 30;
   const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
   const smooth = t => t * t * (3 - 2 * t);
   const easeOutCubic = t => 1 - (1 - t) ** 3;
@@ -202,7 +201,7 @@
   }
 
   function sectionReveal(zoom) {
-    return smooth(clamp((zoom - 11.5) / (19.0 - 11.5), 0, 1));
+    return smooth(clamp((zoom - 18.0) / (26.0 - 18.0), 0, 1));
   }
 
   const centerOf = box => ({ x: (box.left + box.right) / 2, y: (box.top + box.bottom) / 2 });
@@ -384,7 +383,7 @@
     });
   }
 
-  return { SYSTEM_ZOOM, SECTION_ZOOM, SYSTEM_FOCUS, SECTION_FOCUS, semanticLevel, expandMix, overviewFade, systemReveal, sectionReveal, centerOf, safeArea, createCamera, bindCameraInput };
+  return { SYSTEM_ZOOM, SECTION_ZOOM, SYSTEM_FOCUS, MAX_ZOOM, semanticLevel, expandMix, overviewFade, systemReveal, sectionReveal, centerOf, safeArea, createCamera, bindCameraInput };
   })();
 
   __modules["src/engine/graph-model.js"] = (() => {
@@ -2245,7 +2244,7 @@
   })();
 
   __modules["src/main.js"] = (() => {
-  const { bindCameraInput, centerOf, createCamera, semanticLevel, SYSTEM_ZOOM, SECTION_ZOOM, SYSTEM_FOCUS, SECTION_FOCUS } = __modules["src/engine/camera.js"];
+  const { bindCameraInput, centerOf, createCamera, semanticLevel, SYSTEM_ZOOM, SECTION_ZOOM, SYSTEM_FOCUS, MAX_ZOOM } = __modules["src/engine/camera.js"];
   const { createGraph } = __modules["src/engine/graph-model.js"];
   const { boundsOf, createSystems, mixPoint } = __modules["src/engine/layout.js"];
   const { layoutHistory } = __modules["src/engine/layout-history.js"];
@@ -2347,11 +2346,71 @@
     return nodePosition(layout(), node, rootPosition(layout(), node.personId, zoom), zoom);
   }
 
+  function clampZoom(value, min, max) {
+    return Math.max(min, Math.min(max, value));
+  }
+
+  function focusTier(node) {
+    if (node.depth === 0) return 0;
+    if (node.depth === 2) return 3;
+    return node.kind === "work" && node.record.sections.length ? 2 : 1;
+  }
+
+  function personSystemZoom(personId, safeSpan, unit) {
+    const geometry = geometries.get(personId);
+    const worldRadius = Math.max(9, geometry?.radius ?? 16);
+    const desiredRadiusPx = safeSpan * 0.35;
+    return clampZoom(desiredRadiusPx / Math.max(1e-4, worldRadius * unit), SYSTEM_FOCUS, 15.8);
+  }
+
+  function workSatelliteZoom(workNode, safeSpan, unit) {
+    const geometry = geometries.get(workNode.personId);
+    const orbit = geometry?.orbits.find(item => item.depth === 2 && item.nodeId === workNode.id);
+    const satRadius = orbit?.radius ?? 3.4;
+    const count = workNode.record.sections.length;
+    // Scale ring radius to section count so multi-chapter works (e.g. 6 chapters) have clean label clearance.
+    const desiredRingPx = Math.min(safeSpan * 0.34, Math.max(125, 100 + count * 22));
+    return clampZoom(desiredRingPx / Math.max(1e-4, satRadius * unit), 28, 66);
+  }
+
+  function idealNodeZoom(node) {
+    const unit = Math.max(1e-4, baseUnit());
+    const safeW = Math.max(120, camera.area.right - camera.area.left);
+    const safeH = Math.max(120, camera.area.bottom - camera.area.top);
+    const safeSpan = Math.min(safeW, safeH);
+    const systemZoom = personSystemZoom(node.personId, safeSpan, unit);
+
+    if (node.depth === 0) return systemZoom;
+
+    if (node.kind === "theme") {
+      const geometry = geometries.get(node.personId);
+      const origin = geometry?.points.get(node.id);
+      let localSpan = 0;
+      if (origin) {
+        for (const workId of node.record.workIds) {
+          const target = geometry.points.get(workId);
+          if (target) localSpan = Math.max(localSpan, Math.hypot(target.x - origin.x, target.y - origin.y));
+        }
+      }
+      const fit = localSpan > 0
+        ? (safeSpan * 0.30) / (Math.max(5.5, localSpan + 2.2) * unit)
+        : systemZoom * 1.32;
+      return clampZoom(fit, Math.max(10.5, systemZoom * 1.18), 17.8);
+    }
+
+    if (node.kind === "work") {
+      if (node.record.sections.length) return workSatelliteZoom(node, safeSpan, unit);
+      return clampZoom(Math.max(systemZoom * 1.35, 14), 12.5, 19.5);
+    }
+
+    const parentWork = node.workId ? graph.nodes.get(node.workId) : null;
+    const workZoom = parentWork ? workSatelliteZoom(parentWork, safeSpan, unit) : 44;
+    return clampZoom(workZoom * 1.16, 34, Math.min(76, MAX_ZOOM));
+  }
+
   function nodeZoom(node, preserveHigher = false) {
-    const minTarget = (node.depth === 2 || node.kind === "work" && node.record.sections.length)
-      ? SECTION_FOCUS
-      : SYSTEM_FOCUS;
-    return preserveHigher ? Math.max(camera.pose.zoom, minTarget) : minTarget;
+    const target = idealNodeZoom(node);
+    return preserveHigher ? Math.max(camera.pose.zoom, target) : target;
   }
 
   function locateNode(id, duration, preserveHigher = false) {
@@ -2373,11 +2432,16 @@
   }
 
   function selectNode(id, nested = false) {
+    const previous = state.value.selected ? graph.nodes.get(state.value.selected) : null;
     const node = graph.nodes.get(id);
     state.select(id, { kind: "node", id }, nested, filtersFor([node.personId]));
     measure();
-    // Never zoom out when clicking a node that the user has already zoomed closer to inspect.
-    locateNode(id, undefined, true);
+    // Never zoom out when drilling deeper or clicking sibling nodes; re-frame cleanly when switching person or stepping up a tier.
+    const preserveHigher = Boolean(
+      !previous
+      || (previous.personId === node.personId && focusTier(node) >= focusTier(previous)),
+    );
+    locateNode(id, undefined, preserveHigher);
   }
 
   function selectEdge(id, nested = false) {

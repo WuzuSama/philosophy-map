@@ -1,11 +1,10 @@
 import { mixPoint } from "./layout.js";
 
 export const SYSTEM_ZOOM = 5.4;
-export const SECTION_ZOOM = 18;
+export const SECTION_ZOOM = 24;
 export const SYSTEM_FOCUS = 6.2;
-export const SECTION_FOCUS = 22;
+export const MAX_ZOOM = 90;
 const MIN_ZOOM = 1;
-const MAX_ZOOM = 30;
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
 const smooth = t => t * t * (3 - 2 * t);
 const easeOutCubic = t => 1 - (1 - t) ** 3;
@@ -29,7 +28,7 @@ export function systemReveal(zoom) {
 }
 
 export function sectionReveal(zoom) {
-  return smooth(clamp((zoom - 11.5) / (19.0 - 11.5), 0, 1));
+  return smooth(clamp((zoom - 18.0) / (26.0 - 18.0), 0, 1));
 }
 
 export const centerOf = box => ({ x: (box.left + box.right) / 2, y: (box.top + box.bottom) / 2 });
