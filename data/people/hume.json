@@ -12,20 +12,52 @@
   "era": "modern",
   "domain": "epistemology",
   "maturity": "deep",
-  "summary": "彻底经验主义的巅峰与现代怀疑论大师。休谟把人类知识严格切分为“观念关系”与“实际事情”，证明因果必然联系与归纳推理并无理性演绎根据、仅源于心理习惯；同时以“理性是激情的奴隶”和“是—应当”断层彻底改写了近代伦理学，并直接将康德从“独断论迷梦”中惊醒。",
+  "summary": "近代经验主义的彻底清算者、认知自然主义大师与苏格兰启蒙支柱。休谟将人类全部认知严格切分为“观念关系”与“实际事情”，证明因果必然性与归纳推理既无先天演绎根据亦不能免于循环而由经验推导，只能归于人性的“习惯”联结；他同时以自我“知觉束”、理性乃激情的奴隶、“是—应当”断层以及自然宗教批判震动西方思想，把康德从“独断论迷梦”中惊醒。",
+  "scopeNote": "二十余岁隐居法国拉弗莱什写成《人性论》（1739–1740），初刊“死产于印刷机下”后于 1740 年补撰《〈人性论〉摘要》；中年痛删深奥玄辩而以澄明优雅文风重铸为两部《研究》（1748、1751），晚年在生前秘不刊印、死后托友出版的《自然宗教对话录》（1779）中达致宗教哲学巅峰。",
   "source": "https://plato.stanford.edu/entries/hume/",
+  "additionalSources": [
+    {
+      "label": "SEP · Hume's Moral Philosophy",
+      "url": "https://plato.stanford.edu/entries/hume-moral/"
+    },
+    {
+      "label": "SEP · Hume on Religion",
+      "url": "https://plato.stanford.edu/entries/hume-religion/"
+    },
+    {
+      "label": "SEP · Hume on Free Will",
+      "url": "https://plato.stanford.edu/entries/hume-freewill/"
+    },
+    {
+      "label": "SEP · Kant and Hume on Causality",
+      "url": "https://plato.stanford.edu/entries/kant-hume-causality/"
+    }
+  ],
+  "corpus": {
+    "note": "当代学术界通行两套并行标准引证：1）牛津克拉伦登《大卫·休谟哲学著作校勘本》（Clarendon Edition，David Fate Norton 与 Mary J. Norton 编《人性论》2007，Tom L. Beauchamp 编《两部研究》1998/2000）的“卷.部.章.节”段落号（如 T 1.3.14.1、EHU 4.1）；2）L. A. Selby-Bigge 编、P. H. Nidditch 修订牛津经典单卷本页码（简引 SBN，《人性论》SBN 1–662；《两部研究》SBN 1–324）。全部权威电子校勘原文均托管于 Peter Millican 主导的 Hume Texts Online（davidhume.org）。",
+    "references": [
+      {
+        "label": "SEP · David Hume 主条目",
+        "url": "https://plato.stanford.edu/entries/hume/"
+      },
+      {
+        "label": "Hume Texts Online · 完整电子原典库",
+        "url": "https://davidhume.org/texts/t/full"
+      }
+    ]
+  },
   "keywords": [
-    "因果怀疑",
-    "习惯与归纳",
+    "休谟叉子",
+    "因果与习惯",
+    "知觉束",
     "是与应当",
-    "情感伦理",
-    "自我束缚"
+    "自然宗教"
   ],
   "themes": [
     {
       "id": "hume:theme:causation-induction",
-      "title": "休谟叉子、因果怀疑与归纳难题",
-      "guide": "我们从未感知到所谓“必然联系”，只观察到两事件恒常伴随；相信未来必如过去无法用逻辑或循环经验证明，只能归于人性的心理习惯。",
+      "title": "休谟叉子、因果怀疑与自然习惯解法",
+      "guide": "依据“一切观念皆摹写自印象”这一经验主义剃刀，将知识划为必然的“观念关系”与或然的“实际事情”（休谟叉子）。面对台球碰撞或面包滋养，我们从未感知到“必然联系”印象，更不能无循环地用“未来必相似于过去”证明归纳；因果推论之根源不是纯粹理性，而是重复经验造就的心灵习惯与联想。",
       "workIds": [
         "hume:work:treatise",
         "hume:work:enquiry-understanding"
@@ -33,8 +65,8 @@
     },
     {
       "id": "hume:theme:bundle-self",
-      "title": "自我“知觉束”与温和怀疑论",
-      "guide": "向内省察永远找不到一个不变的实体“自我”，看到的只是一连串流动知觉的集合；但自然本能使我们在日常生活中保持温和而非瘫痪的怀疑态度。",
+      "title": "外物信念、自我“知觉束”与温和怀疑论",
+      "guide": "激进追索物质实体与精神实体时发现：持续独立的外在对象不能靠感官或理性证成，全靠想象力的连贯虚构；向内省察也找不到单一不变的“自我”，所见无非是一捆急流般生灭继起的知觉束（bundle）。面对书房哲学忧郁，休谟拒绝瘫痪式的皮浪绝望，归返由天性与日常社交导引的“学园派温和怀疑论”。",
       "workIds": [
         "hume:work:treatise",
         "hume:work:enquiry-understanding"
@@ -42,98 +74,608 @@
     },
     {
       "id": "hume:theme:sentiment-is-ought",
-      "title": "情感道德论与“是—应当”之分",
-      "guide": "单凭事实描述（“是”）无法推出道德规范（“应当”）；理性只负责计算手段，道德善恶根植于人性的同情共感与道德情感。",
+      "title": "激情、同情共感、“是—应当”与人为正义",
+      "guide": "针对理性主义伦理学宣称“理性本身即为德性法则”，休谟断然宣告“理性是、且应当仅仅是激情的奴隶”（T 2.3.3），并指出从单纯事实命题（“是”）跃迁出规范要求（“应当”）毫无逻辑过渡说明（T 3.1.1）。道德善恶源出于人在旁观视角下借由同情共感生出的赞许与嫌恶情感，而财产权与正义则是在有限资源与有限仁爱下自发演化出的“人为德性”。",
       "workIds": [
         "hume:work:treatise",
-        "hume:work:enquiry-morals"
+        "hume:work:enquiry-morals",
+        "hume:work:essays"
       ]
     },
     {
       "id": "hume:theme:natural-religion",
-      "title": "奇迹批判与自然宗教怀疑",
-      "guide": "质疑奇迹见证的可信度，并在《自然宗教对话录》中逐层拆解从宇宙秩序类比全善全能设计者的神学论证。",
+      "title": "奇迹概率批判、宇宙设计论拆解与恶之难题",
+      "guide": "在《人类理解研究》第 10 节确立评估神迹证言的经验概率标尺：违反自然恒常规律的奇迹证词永远不及证人撒谎或受骗的可能性；在遗著《自然宗教对话录》中借菲洛之口逐层瓦解设计类比与先天宇宙论，直指苦难丛生的现实世界与全善全能造物主假设之间的尖锐冲突。",
       "workIds": [
         "hume:work:enquiry-understanding",
-        "hume:work:natural-religion"
+        "hume:work:natural-religion",
+        "hume:work:essays"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "hume:theme:causation-induction",
+      "to": "hume:theme:bundle-self",
+      "label": "怀疑推进",
+      "note": "拆解因果必然性之后，同一套印象/观念检验继续消解独立外在物体与恒常心灵实体，并在自然习惯处稳住日常生活。"
+    },
+    {
+      "from": "hume:theme:causation-induction",
+      "to": "hume:theme:sentiment-is-ought",
+      "label": "人性转向",
+      "note": "揭示理性既无法单独推动因果信念、亦无力单凭推演生成行动动机与“应当”规范，必须让位于激情、同情与习俗。"
+    },
+    {
+      "from": "hume:theme:causation-induction",
+      "to": "hume:theme:natural-religion",
+      "label": "神学瓦解",
+      "note": "凡因果推论均要求两类事件在经验中被反复目击伴随，由此决定性地封死了从唯一宇宙反推超验造物主的概率类比道路。"
+    },
+    {
+      "from": "hume:theme:bundle-self",
+      "to": "hume:theme:natural-religion",
+      "label": "温和限界",
+      "note": "学园派温和怀疑论把宗教思辨严格限制在人类经验视域内，既反对狂热迷信也节制独断无神论的狂妄。"
+    }
+  ],
   "works": [
     {
       "id": "hume:work:treatise",
       "title": "人性论",
-      "aliases": [],
+      "aliases": [
+        "A Treatise of Human Nature"
+      ],
       "year": "1739–1740",
-      "maturity": "guided",
-      "description": "二十余岁写就的宏大经验主义人性科学体系，涵括知性、激情与道德三卷，奠定休谟全部核心洞见。",
+      "maturity": "deep",
+      "description": "二十八岁青年休谟试图“把实验推理方法引入道德学科”的鸿篇巨制，涵盖“论知性”“论激情”与“论道德”三卷，奠定休谟在认识论、自我认同、自由必然与情感伦理学中几乎全部革命性洞见。",
+      "edition": "全三卷（T 1–3；SBN 1–662 / Clarendon Norton & Norton 编本）",
       "source": "https://davidhume.org/texts/t/full",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/hume/",
+      "readingNote": {
+        "title": "全书导读：以牛顿式实验“人性科学”穿透理性主义迷雾",
+        "summary": "休谟并非纯粹破坏性的怀疑论者；他拆毁旧形而上学，是为了用“习惯”“联想”与“同情共感”的心理学法则重建一门经验的人性科学。",
+        "location": "Treatise Books I–III（SBN 1–621 + Appendix 623–639）",
+        "closeReading": "全书三卷构成一个有机整体：导言宣布人性科学是一切其他科学（包括数学与自然宗教）的唯一枢纽；第一卷“论知性”通过印象/观念摹本原则一路拆解因果必然性、外在世界与人格同一性，最终在 1.4.7 走入怀疑深渊而又被自然本能拉回游戏餐桌；第二卷“论激情”以骄傲与卑谦为例展示印象与观念的双重联想机制，并在 2.3.3 颠覆理性主导论；第三卷“论道德”据此确立道德情感根基、人工正义协定（3.2）与同情共鸣机制。",
+        "sources": [
+          {
+            "label": "SEP · David Hume",
+            "url": "https://plato.stanford.edu/entries/hume/"
+          },
+          {
+            "label": "Hume Texts Online · Treatise",
+            "url": "https://davidhume.org/texts/t/full"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "hume:work:treatise:sec:book1-impressions",
+          "kind": "chapter",
+          "name": "卷一第 1 部·印象与观念摹本原则及抽象批判",
+          "title": "《人性论》卷一第 1 部·印象与观念摹本原则及抽象批判",
+          "location": "T 1.1.1–1.1.7（SBN 1–25）",
+          "text": "开篇即确立休谟哲学的经验论第一原则：心灵的一切知觉分为生动强烈、当下撞击感官或情感的“印象”（impressions），以及记忆思考时较为微弱苍白的摹本“观念”（ideas）；所有简单观念都严格复刻自先前的简单印象（仅留“蓝色深浅渐变的缺口”这一著名微小例外，T 1.1.1.10）。第 4 节提出相近性、时空接近与因果三项“观念联想律”作为精神世界的万有引力。第 7 节热情盛赞贝克莱证明一切观念实际上皆是具体的——一般词项之所以能普遍指称，全靠“习惯”唤起同一类相似具体观念的集合，彻底剪除抽象实体概念的栖身之处。",
+          "editorialPassage": true,
+          "reference": "https://davidhume.org/texts/t/full",
+          "readingNote": {
+            "title": "精读要点：“摹本原则”如何变成检验形而上学词义的武器？",
+            "summary": "只要某个玄学术语（如“实体”“必然力量”）找不出对应的原初印象，便立即暴露为缺乏真实意义的空洞文字。",
+            "location": "T 1.1.1, T 1.1.4, T 1.1.7（SBN 1–13, 17–25）",
+            "closeReading": "留意“缺失的蓝色色阶”（missing shade of blue，T 1.1.1.10）这个令人惊叹的自我反例：如果一个人见过除了某个中间渐变深浅外的所有蓝色，单凭想象能否凭空补出那一阶新蓝色观念？休谟坦然承认“似乎可以”，却轻描淡写视作无关紧要的例外——当代学者常由此追踪：这恰恰说明休谟并非僵化意义原子论者，而是以心理自然主义和语义清晰度为核心准则。",
+            "sources": [
+              {
+                "label": "SEP · David Hume §2–3",
+                "url": "https://plato.stanford.edu/entries/hume/"
+              },
+              {
+                "label": "Hume Texts Online · Treatise Book I",
+                "url": "https://davidhume.org/texts/t/full"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hume:work:treatise:sec:book1-causation",
+          "kind": "chapter",
+          "name": "卷一第 3 部·因果推论、齐一性难题与必然联系",
+          "title": "《人性论》卷一第 3 部·因果推论、齐一性难题与必然联系",
+          "location": "T 1.3.1–1.3.16（重点 1.3.6 & 1.3.14；SBN 69–179）",
+          "text": "第 1–6 节追问一切超越当下记忆与感官的实际推论凭何跨越到未经验的事实：唯靠因果关系。在 1.3.6 提出千古著名的“归纳问题”：既然“有因必有果”既非如几何般在逻辑上不可否定，又不能从以往有限经验推向未来（除非先行毫无依据地预设“自然过程是一律齐一的”——这正是把待证结论拿来做循环前提），可见决定因果期待的绝非理性，而是想象力被重复伴随驯养成的习惯联想（1.3.6–8）。最震撼的第 14 节进一步逼问“必然联系”（necessary connexion）究竟源于何种印象，证明无论观察单个碰撞还是成千上万次重复，外部物体上都不曾多出任何新力量；唯一的真正新印象发生在心灵内部——重复经验后，心灵从因滑向果时产生的强烈“被决定感”（determination of the mind），人遂将其错投到外部事物身上。",
+          "editorialPassage": true,
+          "reference": "https://davidhume.org/texts/t/full",
+          "readingNote": {
+            "title": "精读要点：T 1.3.14“心灵向外投射”与关于“因果实在论 vs 反实在论”之争",
+            "summary": "休谟究竟否认世界本身存在真实因果必然性，还是只认为人类感官知性无权对其加以绝对认识（所谓“新休谟争论”）？",
+            "location": "T 1.3.6（SBN 86–94）; T 1.3.14（SBN 155–172）",
+            "closeReading": "T 1.3.14 末尾（SBN 169–172）给出了因果关系的“两个平行定义”：1）作为哲学关系（时空接近、时间在先及恒常伴随）；2）作为自然关系（由习惯引起的观念强烈联想过渡）。近四十年英语休谟学界（Strawson / Wright vs Winkler / Millican）激烈辩论的“新休谟难题”正系于此：所谓“秘密力量”究竟只是因没有印象而根本无意指的幻象，还是客观存在但超越人类认知把握的实在？无论采何解，休谟对必然联系之投射心理机制的解剖已成为现代科学哲学原点。",
+            "sources": [
+              {
+                "label": "SEP · David Hume §4–5",
+                "url": "https://plato.stanford.edu/entries/hume/"
+              },
+              {
+                "label": "SEP · Kant and Hume on Causality",
+                "url": "https://plato.stanford.edu/entries/kant-hume-causality/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hume:work:treatise:sec:book1-self-skepticism",
+          "kind": "chapter",
+          "name": "卷一第 4 部·外物信念、自我“知觉束”与哲学忧郁",
+          "title": "《人性论》卷一第 4 部·外物信念、自我“知觉束”与哲学忧郁",
+          "location": "T 1.4.2, 1.4.6–7（SBN 187–218, 251–274）",
+          "text": "第 4 部将怀疑刀锋推向实体观的最后两座堡垒。1.4.2 指出感官只能提供断续易逝的知觉，“外在物体连续独立存在”既非感官直接呈现亦无法由因果合理证成，而是想象力借“恒常性与连贯性”悄悄填平知觉中断而捏造的持续存在虚构。1.4.6 更进一步颠覆笛卡尔式的精神自我实体：“每当我最亲密地进入所谓我自己之中，我总是碰上某种特殊知觉——冷或热、明或暗、爱或恨，却绝抓不住任何一个‘我’自身”（SBN 252）；因此心灵不过像一座没有固定建筑物的流动剧场，“是一束或一组不同知觉以不可思议的速度接续替换”。至 1.4.7（SBN 263–274），彻底理性的怀疑把休谟推入“孤立、船毁与哲学忧郁”边缘，最终全靠走出书房后的一局西洋双陆棋、友人聚餐和自然生性才将冰冷疑云一扫而光。",
+          "editorialPassage": true,
+          "reference": "https://davidhume.org/texts/t/full",
+          "readingNote": {
+            "title": "精读要点：为什么休谟后来在《附录》中公开承认“人格同一性”令他陷入迷宫？",
+            "summary": "《人性论》1740 年补附的 Appendix（SBN 633–636）坦诚：单靠知觉自身的独立性，似乎无法解释究竟是什么把散落知觉绑成“同一束”。",
+            "location": "T 1.4.2（SBN 187–218）; T 1.4.6–7（SBN 251–274）; Appendix（SBN 633–636）",
+            "closeReading": "对照 1.4.6 与 1740 年《附录》是精读休谟最震撼的时刻：在 1.4.6 中，休谟用“相近性与因果性”把记忆与知觉串联成同一束“人格”（并机智区分思辨认同与涉及骄傲/责任的激情道德认同）；然而在《附录》（SBN 635–636）他却极为罕见地自我推翻：一方面认为所有知觉各自是可分存在的实体，另一方面心灵又绝无从感知知觉之间的实在联系——“这超出了我的理解”。这份罕见的哲学诚实使该段成为帕菲特《理与人》及当代自我观念论的核心起点。",
+            "sources": [
+              {
+                "label": "SEP · David Hume §6–7",
+                "url": "https://plato.stanford.edu/entries/hume/"
+              },
+              {
+                "label": "Hume Texts Online · Treatise Appendix",
+                "url": "https://davidhume.org/texts/t/full"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hume:work:treatise:sec:book2-passions-will",
+          "kind": "chapter",
+          "name": "卷二第 3 部·“理性是激情的奴隶”与行动动机",
+          "title": "《人性论》卷二第 3 部·“理性是激情的奴隶”与行动动机",
+          "location": "T 2.3.3（SBN 413–418）",
+          "text": "迎战自柏拉图以来“理性与激情永恒交战、理性应当战胜激情”的道德心理学正统，休谟在 T 2.3.3 发起两记毁灭性打击：第一，理性单凭自身绝不可能成为任何意志行动的直接动机；第二，理性在意志方向上绝不可能与激情发生真正对抗。理性仅能扮演两种角色——揭示抽象观念数学关系，或通报何处存在快乐/痛苦的因果手段；倘若人对所发现的事态毫无爱憎欲望，单纯的真假判断绝无推动肌肉之功。“因此，理性是、并且也应当仅仅是激情的奴隶，除了服从和侍奉激情之外，再不能僭称任何别的功能”（SBN 415）。人们常误以为“理智战胜欲望”，实则是平静而稳固的“冷静激情”（calm passions，如追求长远利益或正义）压倒了猛烈一时的狂暴冲动。",
+          "editorialPassage": true,
+          "reference": "https://davidhume.org/texts/t/full",
+          "readingNote": {
+            "title": "精读要点：从“宁愿毁灭全世界也不愿划伤自己手指”到“冷静激情”的辨微",
+            "summary": "休谟并非鼓吹非理性放纵，而是论证：理性只能矫正错误事实信念（若发现某种果子有毒，恐惧便立刻取代食欲），却不能凭空凭逻辑规定终极目的。",
+            "location": "T 2.3.3（SBN 413–418）",
+            "closeReading": "T 2.3.3 SBN 416 那句著名挑衅——“宁可毁灭全世界也不愿让我手指受一点划伤，并不违背理性”（除非我错误以为那样对我有好处或我手段算错了）——至今仍是当代道德心理学“休谟主义动机论”（信念本身无动力，唯有“信念 + 欲望”方能推动行动）与反休谟主义交锋的试金石。同时切勿忽视 SBN 417–418 对“冷静激情”的精细挽救：人类对美、善、长远福祉与公义的深沉偏好虽然外表平和沉静如理性，在心理学本质上却仍属感受着苦乐趋避的激情之力。",
+            "sources": [
+              {
+                "label": "SEP · Hume's Moral Philosophy §2",
+                "url": "https://plato.stanford.edu/entries/hume-moral/"
+              },
+              {
+                "label": "Hume Texts Online · Treatise Book II",
+                "url": "https://davidhume.org/texts/t/full"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hume:work:treatise:sec:book3-morals-justice",
+          "kind": "chapter",
+          "name": "卷三·“是—应当”断层、道德情感与作为人为德性的正义",
+          "title": "《人性论》卷三·“是—应当”断层、道德情感与作为人为德性的正义",
+          "location": "T 3.1.1, 3.2.1–2, 3.3.1（SBN 455–501, 574–591）",
+          "text": "卷三第 1 部第 1 节将动机理论推至伦理认识论：既然道德本身能够激励或阻止行为而冷漠的纯粹理性不能，则道德区分绝非源自理性（也非克拉克所谓的永恒事态适切关系）。紧接着在结尾（SBN 469–470）抛下“休谟法则”（是—应当断层）：以往道德体系作者往往在全篇铺陈关于上帝或人事“是什么”与“不是什么”（is / is not）的事实陈述后，突然毫无交待地滑换成“应当”与“不应当”（ought / ought not），殊不知这种截然不同的规范关系如何能从纯粹事实中推演出来必须予以说明！随后 T 3.1.2 确认道德善恶源于观察者出于“普遍无私视角”与同情共鸣生发的快感与痛感；T 3.2.1–2 则开辟现代博弈契约演化论先河：正义与私有财产权并非人的先天自然本能，而是在物资稀缺、人具“受限慷慨”条件下，众人犹如两位共划小船者般不必订立口头契约即在互相预期利益中逐渐固化的“人为约定”（convention）。",
+          "editorialPassage": true,
+          "reference": "https://davidhume.org/texts/t/full",
+          "readingNote": {
+            "title": "精读要点：“休谟断层”的真正靶心，以及无须原始契约的“划船协作”",
+            "summary": "休谟并非认为任何情况下都不能有条件地联系事实与价值（实际上他自己紧接着就用同情情感说明规范感起源），而是否定单靠纯逻辑演绎可以从纯客观关系推出“应当”。",
+            "location": "T 3.1.1（SBN 468–470）; T 3.2.2（SBN 484–501）; T 3.3.1（SBN 574–591）",
+            "closeReading": "两处关键学术深意极易被误读：1）“是—应当”段落（SBN 469–470）并不等价于二十世纪摩尔“自然主义谬误”或纯非认知主义口号；休谟想说的是“必须把‘观察者心灵生发出的赞许/嫌恶情感’补充进来”，才能说明规范性从何产生；2）T 3.2.2（SBN 490）著名的“两个人默契同向划船”喻彻底击败了霍布斯和洛克需要举行一场神圣口头誓约才能建立财产正义与国家的神话——甚至诺言本身的约束力都预设着早已有公共便利约定先行存在，这正是后来令边沁读后“眼上鳞片掉落”的一击。",
+            "sources": [
+              {
+                "label": "SEP · Hume's Moral Philosophy §3–5",
+                "url": "https://plato.stanford.edu/entries/hume-moral/"
+              },
+              {
+                "label": "Hume Texts Online · Treatise Book III",
+                "url": "https://davidhume.org/texts/t/full"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hume:work:enquiry-understanding",
       "title": "人类理解研究",
-      "aliases": [],
+      "aliases": [
+        "第一研究",
+        "An Enquiry concerning Human Understanding",
+        "EHU"
+      ],
       "year": "1748",
       "maturity": "deep",
-      "description": "休谟以极度清晰凝练的文笔重写《人性论》第一卷，集中呈现因果怀疑、自由与必然相容论及奇迹批判，也是康德直接回应的经典文本。",
-      "edition": "全十二节",
+      "description": "休谟深感《人性论》过于晦涩后，历时数年以晶莹明澈文体重写第一卷而成的成熟结晶（休谟生前明确要求后人以两部《研究》代表自己成熟哲学立场）。全书十二节凝练呈现“休谟叉子”、归纳难题与习惯解法、自由必然相容论、奇迹批判与温和学园怀疑论，亦是康德读后惊醒的直接火种。",
+      "edition": "全十二节（EHU §§1–12；SBN 5–165 / Clarendon Beauchamp 编本）",
       "source": "https://davidhume.org/texts/e/full",
-      "readingNote": null,
+      "catalog": "https://plato.stanford.edu/entries/hume/",
+      "readingNote": {
+        "title": "全书导读：更为尖锐精悍的“温和怀疑论与自然主义”",
+        "summary": "相比《人性论》第一卷繁复的心理学与自我讨论，《研究》刻意割舍细节而集中火力于因果、自由、神迹与宗教边界。",
+        "location": "EHU §§1–12（SBN 5–165）",
+        "closeReading": "学界长期讨论《人性论》与第一《研究》的异同：《研究》既删除了极易陷入唯我迷宫的外在世界建构和自我“知觉束”，又新添了极具公共锋芒的第 10 节《论奇迹》和第 11 节《论特殊天意与来世》，并将自由必然调和从卷二移到第 8 节紧接因果论之后，构成一条“限定认知野心—扫除迷信玄学—确立实践自然人”的流畅推论链。",
+        "sources": [
+          {
+            "label": "SEP · David Hume §4–8",
+            "url": "https://plato.stanford.edu/entries/hume/"
+          },
+          {
+            "label": "Hume Texts Online · First Enquiry",
+            "url": "https://davidhume.org/texts/e/full"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "hume:work:enquiry-understanding:sec:sec4-5",
           "kind": "chapter",
-          "name": "第四至五节·因果怀疑与习惯解法",
-          "title": "《人类理解研究》第四至五节·因果怀疑与习惯解法",
-          "location": "EHU §4–5",
-          "text": "提出著名的“休谟叉子”，论证一切关于事实的因果推论均基于经验而非先验推理，进而把因果预期归因于自然而然的心理习惯。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第四至五节·“休谟叉子”、因果怀疑与习惯解法",
+          "title": "《人类理解研究》第四至五节·“休谟叉子”、因果怀疑与习惯解法",
+          "location": "EHU §§4–5（SBN 25–55）",
+          "text": "第 4 节开宗明义立下“休谟叉子”（Hume's Fork，SBN 25）：人类理智的一切研究对象自然分为两类——仅凭思想运作即可获知、其反面蕴含逻辑矛盾的“观念的关系”（几何、代数与算术），以及相反情形始终可设想而不矛盾的“实际的事情”（matters of fact，如太阳明天会不会升起）。所有关于未经验之实际事情的推论皆立基于因果；而“阿当单凭看一眼水怎么知道它会淹死人、看一眼火怎么知道它会灼烧”？任何起因之中都绝不包含结果之可演绎本性（SBN 27–30）。就算积攒过往经验，从“我过去吃这种颜色质地的面包获得了滋养”推到“未来同样外表之面包必仍滋养我”，中间缺少的那一步既不能由证明性推理确立、又不能借“未来将相似于过去”的或然推理（否则即陷循环）填补（SBN 34–38）。第 5 节旋即给出著名的“怀疑论难题的怀疑论解法”：引导人生存与预期未来的不是推论理智，而是自然本身赋予人类的强大“习惯或习俗”（Custom or Habit，SBN 43）。",
+          "editorialPassage": true,
+          "reference": "https://davidhume.org/texts/e/full",
+          "readingNote": {
+            "title": "精读要点：第 4 节不仅怀疑“必然联系”，而是从根本上打击“经验归纳理性”",
+            "summary": "面包营养的例子（SBN 33–38）至今仍是逻辑与科学哲学上“归纳辩护不可能”的最简洁经典陈述。",
+            "location": "EHU §§4–5（SBN 25–47）",
+            "closeReading": "这一对章节连同第 7 节正是点燃康德与波普尔两位大哲思想引擎的导火索：1）休谟在 EHU 4.16 提出了一个极端锋利的语义二分——若你说“我从过去的经验推出未来相似”，但“相似性前提”既非分析必然（观念关系）又只能靠已经假定未来像过去那样才成立（实际事情经验推理），那就永远是在绕圈；2）康德以此意识到必须追问“先天综合判断如何可能”，波普尔则干脆认输并放弃归纳证实、改立“否证逻辑”（证伪主义）。",
+            "sources": [
+              {
+                "label": "SEP · David Hume §4–5",
+                "url": "https://plato.stanford.edu/entries/hume/"
+              },
+              {
+                "label": "SEP · Kant and Hume on Causality",
+                "url": "https://plato.stanford.edu/entries/kant-hume-causality/"
+              }
+            ]
+          }
         },
         {
           "id": "hume:work:enquiry-understanding:sec:sec7",
           "kind": "chapter",
-          "name": "第七节·必然联系观念的起源",
-          "title": "《人类理解研究》第七节·必然联系观念的起源",
-          "location": "EHU §7",
-          "text": "考察外物碰撞与意志动身两种实例，指出我们只能观察到先后接续，所谓“力量”或“必然联系”不过是心灵在重复观察后产生的内在过渡感。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第七节·必然联系观念的双重来源与反偶因论",
+          "title": "《人类理解研究》第七节·必然联系观念的双重来源与反偶因论",
+          "location": "EHU §7（SBN 60–79）",
+          "text": "追寻道德科学里最含混晦暗的术语——“力量、能力或必然联系”，第 7 节第 1 部分逐一排查其可能印象来源：第一，物体撞击之间，人们只看见接触与先后接续；第二，转向自身意志命令四肢活动或心中唤起观念时，我们同样完全不知道为什么意志一动就能令手脚抬起或肝胆不听指挥——意志驱动肉身一如台球相撞般神秘莫测（SBN 64–69）；第三，针对马勒伯朗士派将一切因果力收归上帝的“偶因论”，休谟犀利反唇相讥（SBN 70–73）：我们对无限神圣心灵凭何产生推动之力同样一无印象，诉诸上帝只是用远超人类理解范围的神学黑箱替代日常无知。第 2 部分于是落定著名结论：既然单一事例全无“必然”可言，多次相似事例使心灵习惯性地由一物联想到它通常伴随物，这种内在过渡感即是“必然联系”唯一可感之本源，并由此给出因果关系的双重界定（SBN 76–77）。",
+          "editorialPassage": true,
+          "reference": "https://davidhume.org/texts/e/full",
+          "readingNote": {
+            "title": "精读要点：从意志支配肉体的无知反击“唯心自由能动性”，以及“反事实条件句”的雏形",
+            "summary": "SBN 76 定义因果关系时无意中补出了一句极富现代意义的补充：“换言之，假如第一个对象不曾存在，第二个对象也就绝不会存在”。",
+            "location": "EHU §7 Part I–II（SBN 60–79，重点 65–77）",
+            "closeReading": "细读 EHU §7 不可遗漏两处思想闪光点：1）洛克与贝克莱均以为人在自己“意欲抬起手臂”的内省经验里直接体验到原因推动力，休谟用生理学（为何能动舌头却动不了心脏？为何刚断臂的截肢者仍发出动指意念却扑了空？SBN 66–67）一举摧毁内在因果直观；2）SBN 76 在列出恒常联结定义之后顺手加上的那句“或者说，若前物不存在则后物亦绝不会存在”，竟然直接预告了当代大卫·刘易斯（David Lewis）的“反事实因果理论”！",
+            "sources": [
+              {
+                "label": "SEP · David Hume §5",
+                "url": "https://plato.stanford.edu/entries/hume/"
+              },
+              {
+                "label": "Hume Texts Online · EHU §7",
+                "url": "https://davidhume.org/texts/e/full"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hume:work:enquiry-understanding:sec:sec8-liberty",
+          "kind": "chapter",
+          "name": "第八节·论自由与必然（温和相容论调解）",
+          "title": "《人类理解研究》第八节·论自由与必然（温和相容论调解）",
+          "location": "EHU §8（SBN 80–103）",
+          "text": "宣称关于自由意志与必然性的千古争论大多源自用词含糊（SBN 80–81）。既然前面已把物质世界中的“必然性”彻底去神秘化为仅仅“同类事件规律性恒常伴随 + 心灵推论”（而非强迫锁链），人类心理动机与行为之间显然存在同样高的历史恒常性（不然历史学、商业契约与刑事审讯将全都失效，SBN 83–91）。然而这非但不破坏“自由”，反而是自由与道德责任的前提！第 8 节据此定义真正的“自由”（liberty）：不是毫无原因的“任意无因偶发”（那将只等同于纯粹盲目机运与不可归责的混乱），而是“依照自己意志的决定去行动或不行动的能力”（只要未受囚禁胁迫即属自由，SBN 95–97）。因此，凡理性之人皆可安心做一个相容论者（Compatibilist），唯一受挫的只是无法解释神在恶行中之角色的天命神学难题（SBN 99–103）。",
+          "editorialPassage": true,
+          "reference": "https://davidhume.org/texts/e/full",
+          "readingNote": {
+            "title": "精读要点：休谟如何“通过削弱必然性的强迫感”一举化解自由与决定论冲突？",
+            "summary": "只要明白自然必然性本身不是某种铁钳强迫（coercion），人由稳定品格与动机引导的必然行为恰恰是“道德可赞可责”的根基。",
+            "location": "EHU §8（SBN 80–103，自由定义 SBN 95）",
+            "closeReading": "这一节奠定了现代分析哲学“经典相容论”（Classical Compatibilism）的标准范式：1）区分“自发自由”（liberty of spontaneity，即无外力强制地顺从自身意愿行动）与幻想中的“无差异自由”（liberty of indifference，完全脱离动机因果的纯粹偶然）；2）休谟以“奖惩归责论证”（SBN 98–99）倒打一耙：倘若一个人的行为和他的稳定品格、欲望毫无必然因果联系、像骰子一样随机冒出，那么哪怕他昨天刚犯下恶行，下一刻他便像未犯前一样无辜，惩罚和道德教化岂不统统落空？",
+            "sources": [
+              {
+                "label": "SEP · Hume on Free Will",
+                "url": "https://plato.stanford.edu/entries/hume-freewill/"
+              },
+              {
+                "label": "Hume Texts Online · EHU §8",
+                "url": "https://davidhume.org/texts/e/full"
+              }
+            ]
+          }
         },
         {
           "id": "hume:work:enquiry-understanding:sec:sec10",
           "kind": "chapter",
-          "name": "第十节·论奇迹",
-          "title": "《人类理解研究》第十节·论奇迹",
-          "location": "EHU §10",
-          "text": "提出证词概率与自然规律恒常性的权衡原则：任何奇迹见证为假的可能性，原则上都高于自然律被违背的可能性。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第十节·论奇迹与见证概率权衡",
+          "title": "《人类理解研究》第十节·论奇迹与见证概率权衡",
+          "location": "EHU §10（SBN 109–131）",
+          "text": "第 1 部（SBN 109–116）亮出被休谟自许为“足可一劳永逸杜绝迷信妄想”的经验权衡公理：“智者总是依据证据来调整自己的信念”（SBN 110）。任何人类证言的可信度均非绝对先验，而取决于过往观察到“证人说真话与结果吻合”的经验频率；反之，“奇迹”（miracle）定义为对长期一致普遍经验确立之“自然律”的违背（SBN 114–115）。因此奇迹见证面临天然的“证据对立冲抵”：支撑奇迹的证据（哪怕来自品行端方者）必须先赢过支撑反面（死人不会复活这一铁律）的整部人类统一经验——换言之，除非证人集体说谎或受骗反倒比所传神迹本身更“不可思议的奇迹”，否则绝不足以理性地立起宗教信仰。第 2 部（SBN 116–131）补上四条经验社会学佐证：奇迹多传于蒙昧无知之邦，人类天生有爱慕“惊奇与惊叹”的狂热冲动，且各异教奇迹相互抵消。",
+          "editorialPassage": true,
+          "reference": "https://davidhume.org/texts/e/full",
+          "readingNote": {
+            "title": "精读要点：EHU §10 是彻底“先验排除一切奇迹可能”，还是概率比较的认识论阈值？",
+            "summary": "当代贝叶斯概率论者与宗教哲学家就 SBN 115–116 是否犯了把“低先验概率”混同于“零概率”展开激烈交锋。",
+            "location": "EHU §10 Part I–II（SBN 109–131）",
+            "closeReading": "细读 SBN 115–116 与第 2 部“伊丽莎白女王假死复活 vs 印度冰冻天气”之对比尤为见功力：休谟其实区分了“非寻常奇事”（extraordinary，如从没见过冰的印度国王听说水能冻成固体——这只需符合一般物质变化类似度，强有力证人即可证成）与“真正奇迹”（miracle，违背自然律如死人复生）。严格说来，第 1 部分未必证明“历史上不可能发生奇迹”，而是设立了一道极高的认识论门槛：因为各宗教神迹的见证各自企图证明彼此冲突的教派真理，即便曾有极高见证度亦会在跨教派间互相消解（SBN 121–122）。",
+            "sources": [
+              {
+                "label": "SEP · Hume on Religion §6",
+                "url": "https://plato.stanford.edu/entries/hume-religion/"
+              },
+              {
+                "label": "Hume Texts Online · EHU §10",
+                "url": "https://davidhume.org/texts/e/full"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hume:work:enquiry-understanding:sec:sec12-skepticism",
+          "kind": "chapter",
+          "name": "第十二节·极端怀疑 vs 温和学园怀疑及末段焚书警语",
+          "title": "《人类理解研究》第十二节·极端怀疑 vs 温和学园怀疑及末段焚书警语",
+          "location": "EHU §12（SBN 149–165）",
+          "text": "全书收官之章系统盘点各种怀疑论形态。第 1–2 部分批判笛卡尔“前置怀疑”（若先怀疑自己天生官能，凭什么后来再用同样官能逃出怀疑？）与无穷可分等数学悖论及感觉表象困境；同时宣告极端“皮浪主义”（Pyrrhonism）虽在思辨逻辑上看似无懈可击，一旦面对饥饿疼痛与日常行动却立时粉碎（SBN 158–160：“自然本性永不会沉默”）。第 3 部分（SBN 161–165）正面推举脱胎于极端怀疑经常识与反思中和而成的“温和怀疑论或学园派哲学”（mitigated / academical philosophy）：它既挫败人类在第一原因、创世与超验形而上学上的虚妄狂傲，又把理性精密研究踏实地收敛回数学数量关系与基于经验观察的物理/政治/道德经验科学。末尾 SBN 165 留下振聋发聩的检验准则：凡既不含数与量的抽象推理、亦不含关于实际事物的经验推理的经院神学玄想之书，“请把它投进烈火，因为它除了诡辩与幻想之外一无所有”。",
+          "editorialPassage": true,
+          "reference": "https://davidhume.org/texts/e/full",
+          "readingNote": {
+            "title": "精读要点：逻辑实证主义认祖归宗的“休谟火堆”（SBN 165）究竟焚烧什么？",
+            "summary": "在休谟看来，被投入火堆的并非伦理学、美学或政治哲学——它们正属于关于人类感受与社会经验的“实际事情”科学。",
+            "location": "EHU §12 Parts I–III（SBN 149–165，重点 158–165）",
+            "closeReading": "把 EHU §12 末段与塞克斯图斯对读颇能辨明现代怀疑论的新转向：古代皮浪派借悬搁判断追求出世式的平静；休谟的“温和怀疑论”却将怀疑作为清扫独断神学的工具——先借极端怀疑给理性傲慢浇一盆冷水（SBN 161），然后再顺应自然天性退回有限可检验的“人类常规理解范围”。20 世纪维也纳学派常引用末段那把大火，但不可忽略休谟自己紧接在前一段肯定了“历史、政治、道德学与批评（美学）乃最适合人类理智的实用学问”。",
+            "sources": [
+              {
+                "label": "SEP · David Hume §7–8",
+                "url": "https://plato.stanford.edu/entries/hume/"
+              },
+              {
+                "label": "Hume Texts Online · EHU §12",
+                "url": "https://davidhume.org/texts/e/full"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "hume:work:enquiry-morals",
       "title": "道德原则研究",
-      "aliases": [],
+      "aliases": [
+        "第二研究",
+        "An Enquiry concerning the Principles of Morals",
+        "EPM"
+      ],
       "year": "1751",
-      "maturity": "guided",
-      "description": "阐发基于普遍同情与社会有用性的道德情感学说，被休谟自评为一生最满意的作品。",
+      "maturity": "deep",
+      "description": "被休谟在《自传》中誉为“我所有历史、哲学或文学著作中无可比拟的最佳之作”。以经验方法归纳社会生活中公认受人赞美的“人格德性目录”，提出所有美德皆源出于对自身或他人的“有用性”（utility）或“可悦性”（agreeableness），并基于人类普遍的仁爱（benevolence）与同情重构温润世俗伦理学。",
+      "edition": "九节与四附录加一对话（EPM §§1–9, App. I–IV；SBN 169–343）",
       "source": "https://davidhume.org/texts/m/full",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/hume-moral/",
+      "readingNote": {
+        "title": "全书导读：从心理机制拆解转向“普遍仁爱”与“公共效用”",
+        "summary": "如果说《人性论》卷三偏重微观心理学与激发争议的“是—应当”断层，《道德原则研究》则更沉稳地驳斥霍布斯/曼德维尔的彻底自私论。",
+        "location": "EPM §§1–9, Appendix I–IV（SBN 169–323）",
+        "closeReading": "阅读第二《研究》最好抓住休谟的经验归类表（后来在第 9 节汇总为四象限）：一切受称赞的品质要么对他人有用（仁爱、正义）、对自身有用（审慎、勤勉）、对他人可悦（机智、礼貌），要么对自身可悦（快活、高尚）。第 2 节与附录 2 彻底粉碎“一切人类行为表面善举背后全是伪装自私”的犬儒心理学，第 3–5 节则证明社会效用正是推动普遍“同情共感”生出道德赞许的关键杠杆——边沁的现代功利主义正由此起步。",
+        "sources": [
+          {
+            "label": "SEP · Hume's Moral Philosophy §4–6",
+            "url": "https://plato.stanford.edu/entries/hume-moral/"
+          },
+          {
+            "label": "Hume Texts Online · Second Enquiry",
+            "url": "https://davidhume.org/texts/m/full"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "hume:work:enquiry-morals:sec:method-benevolence",
+          "kind": "chapter",
+          "name": "第一至二节·道德基础之争与仁爱情感",
+          "title": "《道德原则研究》第一至二节·道德基础之争与仁爱情感",
+          "location": "EPM §§1–2（SBN 169–182）",
+          "text": "第 1 节开篇即指明近代道德哲学的核心分歧：道德究竟植根于“理性”还是“情感”（SBN 170）？休谟在此采取温和调和却坚定的站位——正如美感，理性必先行介入以辨清复杂事实关系并矫正偏见，但真正赋予某种品格以“善恶感与行动推动力”的，却是人类天性深处共有的“内在情感”（internal sense or feeling，SBN 172–173）。第 2 节随即检验“社会德性”的第一大支柱——仁爱（benevolence：仁慈、感恩、慷慨与父慈子孝），论证一切跨文化受赞颂的温暖德性中，至少绝大部分魅力源自它们对人类群体的普遍福祉有益（SBN 176–182）。",
+          "editorialPassage": true,
+          "reference": "https://davidhume.org/texts/m/full",
+          "readingNote": {
+            "title": "精读要点：从“自私论”的幻觉到自然仁爱情感的实在性",
+            "summary": "连同附录二，休谟以日常经验和生物学观察（动物母爱与亲友无偿喜悦）驳斥一切动机皆可还原为算计自利的学说。",
+            "location": "EPM §§1–2, Appendix II（SBN 169–182, 295–302）",
+            "closeReading": "留意 EPM 对理性与情感的重新分工（SBN 172–173）：相比《人性论》2.3.3 颇带冲击力的“奴隶”修辞，此处休谟极其圆熟地用审美观照与科学事实作比——正如几何学家先测量比例然后由美感欣赏建筑之美，理性先澄清具体行为引发的全部真实后果（譬如施舍究竟助人还是致懒），随后“人性原则”（the principle of humanity）便会对公共福祉感到温暖赞许。",
+            "sources": [
+              {
+                "label": "SEP · Hume's Moral Philosophy §2–3",
+                "url": "https://plato.stanford.edu/entries/hume-moral/"
+              },
+              {
+                "label": "Hume Texts Online · EPM §§1–2",
+                "url": "https://davidhume.org/texts/m/full"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hume:work:enquiry-morals:sec:justice-utility",
+          "kind": "chapter",
+          "name": "第三至五节·“正义的环境”与公共效用何以悦人",
+          "title": "《道德原则研究》第三至五节·“正义的环境”与公共效用何以悦人",
+          "location": "EPM §§3–5（SBN 183–232）",
+          "text": "第 3 节提出政治哲学史上影响极其深远的思想实验（后被罗尔斯尊为“正义的环境” circumstances of justice，SBN 183–190）：假设自然物资像空气阳光般绝对充沛，或者人性拥有无穷仁慈、把邻人视同自己，又或者人处于绝对孤立野蛮无助或极度稀缺的求生绝境——在所有这些极端下，“私有财产权与正义规则”都会变得既无必要也无可能！正因人类身处“中等稀缺”与“有限慷慨”之间，正义才成为维护人类社会生存的唯一必需工具，故“公共有用性（public utility）乃是正义的唯一源泉”（SBN 183）。第 5 节进而正面追问“为什么社会有用性本身会让人心生愉悦”（即便这有益之事发生在遥远古希腊或敌国身上、于我个人利益毫发无损）？由此断然驳斥纯自私论，证实人心天然具备对他人苦乐产生共鸣的“人性感”（sympathy / humanity，SBN 218–232）。",
+          "editorialPassage": true,
+          "reference": "https://davidhume.org/texts/m/full",
+          "readingNote": {
+            "title": "精读要点：从休谟“中等稀缺 + 有限慷慨”到罗尔斯“正义的环境”",
+            "summary": "正义既非抽象先验几何法则，也非冷冰冰弱肉强食，而恰恰生于有限且互相依存之人类处境的实用智慧。",
+            "location": "EPM §§3 & 5（SBN 183–204, 212–232）",
+            "closeReading": "细读第 3 节的两个精妙界限例子（SBN 188–192）：1）被围困绝粮的城池中，公平财产法不再适用、众人急抢活命；2）倘若世界存在比我们力量智力庞大无比、却完全能驯服或反抗不起来的异族，我们对他们或许保有“温和慈悲”，却谈不上对等交互的“正义权利”（这一点在当代动物伦理与跨世代正义讨论中依然被热烈争辩）。第 5 节的戏剧譬喻（SBN 221–224：观众因悲剧和历史中无私壮举流泪）则是反驳霍布斯自私还原论最雄辩的实证。",
+            "sources": [
+              {
+                "label": "SEP · Hume's Moral Philosophy §5",
+                "url": "https://plato.stanford.edu/entries/hume-moral/"
+              },
+              {
+                "label": "Hume Texts Online · EPM §§3–5",
+                "url": "https://davidhume.org/texts/m/full"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hume:work:enquiry-morals:sec:sentiment-reason",
+          "kind": "chapter",
+          "name": "第九节与附录一·公共语言视角、道德情感与理性分工",
+          "title": "《道德原则研究》第九节与附录一·公共语言视角、道德情感与理性分工",
+          "location": "EPM §9 & Appendix I（SBN 268–294）",
+          "text": "第 9 节做全书总收束：一切被称赞的品质皆无须借助修道院式的“僧侣苦行德性”（monkish virtues——独身、禁食、自鞭既无益于己亦无益于世，已被理智人类剔除出德性名单，SBN 270），道德生活非但不是令人窒息的重负，反而是兼具友谊、体面与自我安宁（“内心的平静回望”，SBN 283）的真实幸福之道。而在极为关键的“普通道德语言论证”（SBN 272）中指出：一个人说“某人是我的仇敌”，用的是狭隘“自私语言”；唯有当他站上“普遍公共视角”称某人为“邪恶的”，才在使用期待全人类听众产生共鸣的“道德语言”。附录一更以清晰的五项论证重新确证：理性发现真理真伪却冷淡无力，唯独情绪情感把“可欲望性”和道德赞美赋予特定对象（SBN 285–294）。",
+          "editorialPassage": true,
+          "reference": "https://davidhume.org/texts/m/full",
+          "readingNote": {
+            "title": "精读要点：“标准视角”如何保证情感主义不坠入纯私人主观主义？",
+            "summary": "休谟提出“共通的观察视角”（common point of view）与道德语言规则，为“我的赞许 vs 公正的道德评判”划出客观尺度。",
+            "location": "EPM §9（SBN 268–284）; Appendix I（SBN 285–294）",
+            "closeReading": "常见对休谟情感主义的误解是“如果道德只是感受，那我个人偏心讨厌仇敌岂非也成了道德贬斥？”第 9 节（SBN 272）连同《人性论》3.3.1 给出了绝妙解答：就像我们知道远处的太阳看起来小并不真以为它比手里硬币小一样，若想用能与别人对话的公共语言做出道德判断，判断者必须自觉把视线抽离私人利害位置，置身于对全人类共情一视同仁的“一般不偏不倚视角”。同时 Appendix I 末段比喻欧几里得证明圆的几何性质后必须由感官欣赏“圆之美”，堪比休谟伦理认识论最洗练的总结。",
+            "sources": [
+              {
+                "label": "SEP · Hume's Moral Philosophy §3–4",
+                "url": "https://plato.stanford.edu/entries/hume-moral/"
+              },
+              {
+                "label": "Hume Texts Online · EPM §9 & App. I",
+                "url": "https://davidhume.org/texts/m/full"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hume:work:natural-religion",
       "title": "自然宗教对话录",
-      "aliases": [],
+      "aliases": [
+        "Dialogues Concerning Natural Religion"
+      ],
       "year": "1779（身后出版）",
-      "maturity": "guided",
-      "description": "借菲洛、克里安提斯与德米亚三人对话深刻检验宇宙设计论与恶的问题，堪称宗教哲学巅峰杰作。",
+      "maturity": "deep",
+      "description": "休谟自 1750 年代反复打磨直至临终叮嘱侄儿刊印的宗教哲学千古名著。借谨慎经验神学家克里安提斯、正统神秘主义者德米亚与敏锐怀疑论者菲洛三人十二部高水平对谈，严密拆解目的论宇宙设计类比、先天宇宙论论证以及“恶之存在”对全善神意的挑战。",
+      "edition": "序信与十二部（Parts I–XII；N. Kemp Smith 经典校注本）",
       "source": "https://davidhume.org/texts/d/full",
+      "catalog": "https://plato.stanford.edu/entries/hume-religion/",
+      "readingNote": {
+        "title": "全书导读：菲洛就是休谟本人吗？解读十二部对话的多声部张力",
+        "summary": "《自然宗教对话录》最耐人寻味处在于它没有单边独白，并在第 12 部故意留下一段令后世议论不休的微妙转折。",
+        "location": "Dialogues Concerning Natural Religion, Parts I–XII",
+        "closeReading": "书首的叙事者旁菲卢斯在末尾竟宣称“克里安提斯的立场更接近真理”，连同第 12 部菲洛突然承认“万物秩序与人类理智之间确有某种遥远模糊的类比、争论几乎成了口头程度之分”——这一写法自康德以来历来激发多重读法：究竟是休谟面对 18 世纪审查习惯设下的反讽烟幕，还是真挚表现一位纯粹哲学自然主义者既坚决剥除一切迷信祭祀与全善人格神意（“此一命题毫无效力可指导人类行动生活”）、又对宇宙深层秩序保有审慎不可知敬畏的“极简自然神论”？",
+        "sources": [
+          {
+            "label": "SEP · Hume on Religion §3–5",
+            "url": "https://plato.stanford.edu/entries/hume-religion/"
+          },
+          {
+            "label": "Hume Texts Online · Dialogues",
+            "url": "https://davidhume.org/texts/d/full"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "hume:work:natural-religion:sec:parts1-5-design",
+          "kind": "chapter",
+          "name": "第一至五部·宇宙机器类比与设计论重创",
+          "title": "《自然宗教对话录》第一至五部·宇宙机器类比与设计论重创",
+          "location": "DNR Parts I–V",
+          "text": "第 1 部略作怀疑限度交锋后，第 2 部克里安提斯亮出 18 世纪流行牛顿派“设计论证”（Argument from Design）：宇宙正如一座精密绝伦、内部构件严密咬合的巨大机械钟表（或房屋），既然有表必有造表匠，相似的结果必然推向相似的原因——即一位具有与人类心灵相似却远更卓越理智的设计者。菲洛随即依循因果经验法则展开精准拆解（第 2–5 部）：类比的可靠性严格与两事物相似程度成正比，然而整个宇宙与一栋房子或钟表相距何止霄壤？退一步讲，人类只在地球一隅见过房屋由木石构筑，谁曾目击过哪怕“一个完整宇宙在眼前被一位神明设计生成”（经验只有唯一孤例）？即便勉强顺从类比，有限且充满缺陷的自然只能推出一位有限、或许年老犯错甚至“不止一位团队协作”或“曾反复造废多批试验宇宙的学徒神”（第 5 部），绝推不出基督教全知全能的无限独一真神。",
+          "editorialPassage": true,
+          "reference": "https://davidhume.org/texts/d/full",
+          "readingNote": {
+            "title": "精读要点：以因果逻辑与“反拟人论”击中经验设计神学软肋",
+            "summary": "休谟直击牛顿神学的悖论：你愈是坚持靠经验“类比人体/钟表”证明上帝，你推出来的神明就愈像一个受限甚至可笑的有限工匠。",
+            "location": "DNR Parts II–V",
+            "closeReading": "注意这几部中菲洛与正统派德米亚意外结成的战术同盟：德米亚深恐克里安提斯把上帝无限神秘的本质拉低到人类工匠思维类比之中，遂欣然借菲洛之手打击拟人论；而菲洛则冷峻指出“在没有反复目击两类对象恒常伴随时，对唯一独特之宇宙整体作任何因果推论均属无效”——并且既然经验连“把心灵理智当作宇宙终极起点”都需要再追问“那位设计者心灵内部秩序本身又是谁设计的”（第 4 部无穷后退困境），为什么不直接在物质世界本身止步？",
+            "sources": [
+              {
+                "label": "SEP · Hume on Religion §3",
+                "url": "https://plato.stanford.edu/entries/hume-religion/"
+              },
+              {
+                "label": "Hume Texts Online · DNR Parts I–V",
+                "url": "https://davidhume.org/texts/d/full"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hume:work:natural-religion:sec:parts6-9-cosmology",
+          "kind": "chapter",
+          "name": "第六至九部·有机体生成、伊壁鸠鲁假说与驳先天论证",
+          "title": "《自然宗教对话录》第六至九部·有机体生成、伊壁鸠鲁假说与驳先天论证",
+          "location": "DNR Parts VI–IX",
+          "text": "第 6–8 部菲洛进一步拆解“宇宙似钟表”的独占权：相比由理性设计者组装的死机器，宇宙看起来其实更像一颗“植物或活的动物有机体”，通过内在生命原则繁殖生长而成——在经验中，我们见到理性总是由无理性物质或有机生长缓慢孕育出来（比如鸡生蛋、植物生芽），反倒从未见过纯精神理智凭空造出物质！第 8 部进而把伊壁鸠鲁的原子论改造成更现代的“无限时间盲目试错演化模型”：有限数量微粒在无穷时间中随机碰撞组合，一旦碰巧出现某种能维持暂稳状态的自洽结构便延续下去（这在达尔文之前八十年即惊人地预演了自然选择淘汰）。第 9 部转向驳斥德米亚搬出的塞缪尔·克拉克式“先天宇宙论必然存在者”论证：凡是能被清晰设想为“存在”之物，同样都能被毫不矛盾地设想为“不存在”——“必然存在”本身作为逻辑证明在哲学上毫无意义，物质自身亦大可自居那位必然存在者。",
+          "editorialPassage": true,
+          "reference": "https://davidhume.org/texts/d/full",
+          "readingNote": {
+            "title": "精读要点：第 9 部“凡可设想存在者皆可设想其不存在”如何重击理性神学？",
+            "summary": "在存在问题上根本没有“逻辑上必然的存在”，这是休谟从《人性论》因果独立性延伸至彻底封堵先天本体/宇宙论证的一击。",
+            "location": "DNR Parts VI–IX",
+            "closeReading": "第 9 部针对克拉克《论上帝的存在与属性》（演绎必然存在者论证）的反驳，直接开启了康德《纯粹理性批判》对“唯一可能证明依据”及“宇宙论论证暗中依赖本体论论证”的批判：任何事实存在陈述都属于“实际事情”而非“观念关系”，因此“上帝不存在”绝不违背非矛盾律；此外，假使一串无穷因果链条中的每一节都有前因解释，你凭什么强行在整串之外再要一个外在总因？以及为什么不能把宇宙自身当作那个不依赖他物的终极事实？",
+            "sources": [
+              {
+                "label": "SEP · Hume on Religion §3–4",
+                "url": "https://plato.stanford.edu/entries/hume-religion/"
+              },
+              {
+                "label": "Hume Texts Online · DNR Parts VI–IX",
+                "url": "https://davidhume.org/texts/d/full"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hume:work:natural-religion:sec:parts10-12-evil",
+          "kind": "chapter",
+          "name": "第十至十二部·恶之难题、自然道德分离与收束争议",
+          "title": "《自然宗教对话录》第十至十二部·恶之难题、自然道德分离与收束争议",
+          "location": "DNR Parts X–XII",
+          "text": "第 10–11 部聚焦全书最沉痛的道德打击——“恶之问题”。菲洛直接援引伊壁鸠鲁的古老三难：“神愿意消除恶却不能吗？那他不是全能；他能却不愿吗？那他怀有恶意；他既能又愿吗？那么恶究竟从何而来？”面对疾疫、地震、捕食残杀与人心惨痛，菲洛彻底封死了“退一步声称苦难终将换来未知永恒补偿”的借口：既然我们在尝试从已知现世果推断未知神圣因，绝不允许反过来先假定未知天道然后再硬洗清眼前实实在在的苦痛（第 10 部）。第 11 部进而提出著名的“四因推论”：世界呈现的苦乐参半局面，最符合逻辑的经验推论并非一位全善或全恶的制造者，而是一股“既非善亦非恶、对世间受苦冷漠无情”的盲目第一原因——至此连正统派德米亚也惊愕退席。第 12 部菲洛却转而和缓表态：若把“上帝”理解为一个极遥远而无法推出任何世俗宗教礼仪与道德奖惩的纯理智秩序源头，则“有神与无神之争”大半近乎文字游戏。",
+          "editorialPassage": true,
+          "reference": "https://davidhume.org/texts/d/full",
+          "readingNote": {
+            "title": "精读要点：第 11 部的冷峻经验主义 vs 第 12 部的“真宗教”反讽",
+            "summary": "休谟清醒划定：即使承认宇宙存在某种不可知的理智类比，从这一极简事实中也绝推不出任何“道德属性”或“宗教崇拜义务”。",
+            "location": "DNR Parts X–XII",
+            "closeReading": "细读第 10–12 部须把握两层转进：1）第 10–11 部的“推论不对称性”——即便某种极其微弱的逻辑狡辩还能辩称“全善与苦难未必逻辑矛盾”，在没有先验启示前提下，经验现象根本无法支持去“推断”一位慈爱仁厚的造物主（世界像一座盲目按粗略一般法则运行的四不像工场，而非精密照顾每一只受苦动物的仁爱之家）；2）第 12 部菲洛区分“庸俗迷信宗教”与“哲学宗教”——后者“只存在于平静的哲学赞同之中”，不生出任何宗教恐惧、不取代人性的自然道德感，这实质上正是休谟一生的终极立场。",
+            "sources": [
+              {
+                "label": "SEP · Hume on Religion §5",
+                "url": "https://plato.stanford.edu/entries/hume-religion/"
+              },
+              {
+                "label": "Hume Texts Online · DNR Parts X–XII",
+                "url": "https://davidhume.org/texts/d/full"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "hume:work:essays",
+      "title": "道德、政治与文学论文集",
+      "aliases": [
+        "Essays, Moral, Political, and Literary"
+      ],
+      "year": "1741–1777",
+      "maturity": "guided",
+      "description": "跨越休谟毕生多次增订的四十余篇典雅随笔名篇，涵括《论原始契约》（以历史与常识痛驳社会契约神话）、《论趣味的标准》（探讨审美主观感受中的普遍规范性）、《论党派》《论商业》以及启发亚当·斯密的政治经济学洞见。",
+      "edition": "Miller 经典汇编本（Liberty Fund） / Hume Texts Online（EMP）",
+      "source": "https://davidhume.org/texts/emp/full",
+      "catalog": "https://plato.stanford.edu/entries/hume-aesthetics/",
       "readingNote": null,
       "sections": []
     }

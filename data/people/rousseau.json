@@ -11,73 +11,497 @@
   "dates": "1712–1778",
   "era": "modern",
   "domain": "politics",
-  "maturity": "catalog",
-  "summary": "启蒙时代最激烈也最具影响力的内部批判者。卢梭揭示私有财产与虚荣比较（自尊心）如何将自然人异化为奴役与不平等的囚徒，进而在《社会契约论》中提出“公意”与人民主权，将“服从自己为自己立下的法律”确立为现代道德与政治自由的核心公式。",
+  "maturity": "deep",
+  "summary": "启蒙时代最犀利也最富悖论张力的自我批判者与现代民主政治哲学奠基人。卢梭在《第二论》中反击霍布斯自然战争论，揭开私有财产、社会比较与炎症化的“虚荣自尊”（amour-propre）如何把本善孤立的自然人异化为相互依附的奴隶；继而在同一年出版的《社会契约论》与《爱弥儿》中从“政治公意”与“教育心理学”两条战线重塑“服从自己所立之法即是自由”的自律理想，深刻塑造康德伦理学、浪漫主义自我书写与当代共和民主辩论。",
+  "scopeNote": "核心思想呈“批判—重建”一体三部曲：前段由《第一论》（1750）与《第二论》（1755）诊断文明堕落与不平等起源；1762 年双璧《社会契约论》与《爱弥儿》（含《萨瓦牧师信仰自白》）旋即遭巴黎和日内瓦当局双双焚禁；晚年被迫流亡中撰成现代自传典范《忏悔录》与《孤独漫步者的遐想》。学界持久争论其究竟偏重古典集体主义（公意强制）还是现代自律自由与认可心理重建。",
   "source": "https://plato.stanford.edu/entries/rousseau/",
+  "additionalSources": [
+    {
+      "label": "SEP · Contractarianism",
+      "url": "https://plato.stanford.edu/entries/contractarianism/"
+    },
+    {
+      "label": "SEP · Enlightenment",
+      "url": "https://plato.stanford.edu/entries/enlightenment/"
+    },
+    {
+      "label": "Early Modern Texts · The Social Contract",
+      "url": "https://www.earlymoderntexts.com/assets/pdfs/rousseau1762.pdf"
+    }
+  ],
+  "corpus": {
+    "note": "法文权威全集为 Gallimard 七星文库（Bibliothèque de la Pléiade）五卷本《卢梭全集》（Œuvres complètes，简称 OC I–V，Bernard Gagnebin 与 Marcel Raymond 主编，1959–1995）：OC I 收《忏悔录》《卢梭评判让-雅克》《孤独漫步者的遐想》；OC II 收《新爱洛伊丝》；OC III（1964）收政治论著与论说文（《第一论》pp. 1–30、《论人类不平等的起源》pp. 109–223、《社会契约论》pp. 347–470）；OC IV（1969）收《爱弥儿》（pp. 239–868）。英文学界通行 Victor Gourevitch 剑桥双卷本《论说文集与政治著作》及 Allan Bloom 译注《爱弥儿》（1979）。",
+    "references": [
+      {
+        "label": "SEP · Jean-Jacques Rousseau 主条目",
+        "url": "https://plato.stanford.edu/entries/rousseau/"
+      },
+      {
+        "label": "Early Modern Texts · Rousseau 政治著作",
+        "url": "https://www.earlymoderntexts.com/authors/rousseau"
+      },
+      {
+        "label": "Project Gutenberg · The Social Contract & Discourses",
+        "url": "https://www.gutenberg.org/ebooks/46333"
+      }
+    ]
+  },
   "keywords": [
     "公意",
     "人民主权",
-    "社会不平等",
+    "不平等起源",
+    "虚荣自尊",
     "自然教育"
   ],
   "themes": [
     {
       "id": "rousseau:theme:inequality-alienation",
-      "title": "文明批判、虚荣自尊与不平等起源",
-      "guide": "反驳霍布斯把文明人的贪婪投射进自然状态；真正带来战争与不平等的是圈地立界、私有财产与在他人目光中诞生的虚荣比较（amour-propre）。",
+      "title": "自然状态、私有制与虚荣自尊（Amour-propre）",
+      "guide": "反驳霍布斯把文明社会滋生的贪欲、虚荣与权谋投射进原初人性，刻画自然人仅凭纯粹自我保存（amour de soi）与天然怜悯（pitié）独立谋生；圈地立界确立私有制并伴随定居社交，催生了唯靠“与他人比较”计较高低排名的炎症化自尊心（amour-propre），使强弱贫富最终固化为“欺骗性契约”下的普遍奴役。",
       "workIds": [
+        "rousseau:work:first-discourse",
         "rousseau:work:inequality"
       ]
     },
     {
       "id": "rousseau:theme:general-will",
-      "title": "公意、人民主权与自律自由",
-      "guide": "“人生而自由，却无往不在枷锁之中。”合法政治共同体不靠屈从强权，而靠全体公民平等参与立法形成指向公共善的“公意”，从而在共同体中实现道德自由。",
+      "title": "社会契约、公意（Volonté générale）与自律自由",
+      "guide": "“人生而自由，却无往不在枷锁之中。”在相互依存已不可逆转的文明条件下，《社会契约论》试图在不还原为强权奴役的前提下保卫每个人的自由：全体成员把自然权利平等地交归整个共同体，使每个服从“公意”所立普遍法律的人“依然只服从自己”，从而以市民自由与自律道德自由取代狭隘本能冲动。",
       "workIds": [
         "rousseau:work:social-contract"
       ]
     },
     {
       "id": "rousseau:theme:natural-education",
-      "title": "自然教育与本真自我",
-      "guide": "主张顺应儿童身心发育的消极教育，保护人的自爱与同情天性免遭世俗虚伪败坏，并借《忏悔录》开创现代浪漫主义本真自我书写。",
+      "title": "消极教育、心理塑造与本真自我",
+      "guide": "面对无法立刻建立理想共和国的现实，《爱弥儿》探究如何靠受控的“消极教育”培养一个“既活在社会之中又不被他人目光奴役”的独立现代人：童年时期只受事物必然性制约而不受人的任意命令驱使，青春期则把极易堕落为妒忌的 amour-propre 疏导为基于同情与平等互认的道德自觉；晚年《忏悔录》更开启了现代内心透明性与本真自我书写。",
       "workIds": [
+        "rousseau:work:emile",
+        "rousseau:work:confessions"
+      ]
+    },
+    {
+      "id": "rousseau:theme:religion-history",
+      "title": "文明进步批判、良心自然宗教与公民宗教",
+      "guide": "挑战伏尔泰和百科全书派“科学艺术昌明必带来道德进步”的启蒙乐观论，指出精致文艺往往替暴政装饰花环并加速虚伪奴化；而在宗教问题上双线建构——一面于《爱弥儿》卷四借《萨瓦牧师信仰自白》以“内在良心之声”捍卫脱离教会教条的自然神论，一面在《社会契约论》卷四末章设计旨在培育守法与宽容的“公民宗教”。",
+      "workIds": [
+        "rousseau:work:first-discourse",
+        "rousseau:work:social-contract",
         "rousseau:work:emile"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "rousseau:theme:inequality-alienation",
+      "to": "rousseau:theme:general-will",
+      "label": "诊断与重构",
+      "note": "《第二论》揭示私有制与虚伪契约造成了人依附于人的普遍奴役，《社会契约论》随之探讨如何用平等的“公意”共同体取代私人依附。"
+    },
+    {
+      "from": "rousseau:theme:inequality-alienation",
+      "to": "rousseau:theme:natural-education",
+      "label": "心理救治",
+      "note": "既然比较性的 amour-propre 在社会交往中不可避免，《爱弥儿》便从个体成长史出发预防其发炎扭曲并引导为道德相互尊重。"
+    },
+    {
+      "from": "rousseau:theme:general-will",
+      "to": "rousseau:theme:religion-history",
+      "label": "公民凝聚",
+      "note": "立法者与公意共和国需要超越纯利害算计的情感纽带，因而《社会契约论》卷四以宽容的“公民宗教”配合《萨瓦牧师》的自然良心信仰。"
+    },
+    {
+      "from": "rousseau:theme:natural-education",
+      "to": "rousseau:theme:general-will",
+      "label": "公民前提",
+      "note": "在受控教育中养成独立判断、不被盲从和虚荣支配的主体，在《爱弥儿》卷五通过考察政制而重新确立起能够担当契约立法的现代公民。"
+    }
+  ],
   "works": [
+    {
+      "id": "rousseau:work:first-discourse",
+      "title": "论科学与艺术",
+      "aliases": [
+        "第一论",
+        "Discours sur les sciences et les arts"
+      ],
+      "year": "1750",
+      "maturity": "guided",
+      "description": "因应第戎学院征文“科学与艺术的复兴是否有助于敦风化俗”而瞬间名震欧洲的处女作名篇，雄辩反证礼仪文雅与科学奢侈常与道德怯懦、虚伪奴役同行，提出在“虚浮才学”之上恢复德性（良心之学）的挑战。",
+      "edition": "两部分（OC III 1–30 / Gourevitch 译本 I）",
+      "source": "https://www.gutenberg.org/ebooks/46333",
+      "catalog": "https://plato.stanford.edu/entries/rousseau/",
+      "readingNote": null,
+      "sections": []
+    },
     {
       "id": "rousseau:work:inequality",
       "title": "论人类不平等的起源和基础",
-      "aliases": [],
+      "aliases": [
+        "第二论",
+        "Discours sur l'origine et les fondements de l'inégalité parmi les hommes"
+      ],
       "year": "1755",
-      "maturity": "guided",
-      "description": "以震撼人心的社会历史谱系剖析人类如何由质朴自然状态一步步滑入私有制、欺骗性契约与专制奴役。",
+      "maturity": "deep",
+      "description": "卢梭最深邃的人类学与社会历史批判经典（亦被称为《第二论》）。通过剥去文明社会加在人心上的层层后天印记，重绘人类从独立平和的原始状态步入定居、冶金农业、私有财产、虚荣比较（amour-propre）直至“以保护富人财产为实质的欺骗契约”与专制暴政的完整悲剧谱系。",
+      "edition": "献辞、序言与两部分及长注（OC III 109–223 / Gourevitch 译本 I）",
       "source": "https://files.ethz.ch/isn/125494/5019_Rousseau_Discourse_on_the_Origin_of_Inequality.pdf",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://www.gutenberg.org/ebooks/11136",
+      "readingNote": {
+        "title": "全书导读：被历史“篡改”的格劳库斯海神像与假想的演化谱系",
+        "summary": "卢梭并非幻想退回林中啃橡果的浪漫倒退派，而是通过哲学实验剥离出“人性本真潜能”与“历史偶然制度腐化”的界线。",
+        "location": "OC III 109–223（献辞、序言、第一及第二部分与注释）",
+        "closeReading": "全篇由两大支柱与著名“注释”构成：序言先澄清研究不平等起源的方法论（借柏拉图格劳库斯海神像之喻指出“一切先验法权学家皆把文明人错认作自然人”，故须做非经验史料式的“思想剥离实验”）；第一部分刻画前语言、前理性的孤独自然人如何靠“自爱心”与“怜悯”及潜伏的“可完善性”生存；第二部分骤然展开从定居社交到冶金农耕、圈地私有制与虚荣比较（注 XV 精准界定 amour de soi vs amour-propre）的三阶段堕落。",
+        "sources": [
+          {
+            "label": "SEP · Jean-Jacques Rousseau §1–2",
+            "url": "https://plato.stanford.edu/entries/rousseau/"
+          },
+          {
+            "label": "Discourse on Inequality (ETHZ PDF)",
+            "url": "https://files.ethz.ch/isn/125494/5019_Rousseau_Discourse_on_the_Origin_of_Inequality.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "rousseau:work:inequality:sec:preface-method",
+          "kind": "chapter",
+          "name": "序言与导论·格劳库斯神像与两种不平等",
+          "title": "《论人类不平等的起源和基础》序言与导论·格劳库斯神像与两种不平等",
+          "location": "OC III 122–133",
+          "text": "序言（OC III 122–127）引用德尔斐铭文“认识你自己”感叹“人类全部知识中最有用却最不完备的就是关于人的知识”，继而借柏拉图《理想国》遭海水盐碱与贝壳侵蚀变形的海神格劳库斯之喻痛批前代哲学家（从亚里士多德到格劳秀斯、普芬道夫与霍布斯）：他们把在社会摩擦和私有制下畸变了的贪婪、虚荣与权欲投射为自然人本性，“口口声声讲野蛮人，描绘的却全都是文明市民”（132）。为此，他声明先“抛开一切事实”（132）而从纯理性假设考察“先于理性的两条自然原理”（125–126）——关切自身保存的倾向与见同类受苦而生天然厌恶的怜悯；随后（131）严格划定全书核心二分：年龄健壮等“自然或生理不平等”绝不能解释由约定授权设立、极不相称的“道德或政治不平等”。",
+          "editorialPassage": true,
+          "reference": "https://files.ethz.ch/isn/125494/5019_Rousseau_Discourse_on_the_Origin_of_Inequality.pdf",
+          "readingNote": {
+            "title": "精读要点：“抛开一切事实”（Écartons tous les faits）是什么意思？",
+            "summary": "不是逃避历史现实，而是声明：现代不平等绝非人性的宿命，而是可以由偶然事件序列促成、亦可以由理性正义重建的制度事实。",
+            "location": "OC III 122–133（重点 122–126, 131–133）",
+            "closeReading": "这个著名开场方法论兼具两重震撼力：1）对自然法传统的方法革命——洛克或霍布斯往往声称其“自然状态”符合人类早期历史，卢梭却诚实宣布一个既无语言、无私有财产也无固定配偶的纯自然状态“或许从未真实存在过、也不再存在”，却正是评判现实不平等正义与否的唯一参照标尺（123）；2）正是这种在自我陌生化中剥离文化外衣的眼光，日后令结构人类学家列维-斯特劳斯将卢梭尊为“人文科学的真正奠基人”。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Jacques Rousseau §2",
+                "url": "https://plato.stanford.edu/entries/rousseau/"
+              },
+              {
+                "label": "Project Gutenberg · Discourse on Inequality",
+                "url": "https://www.gutenberg.org/ebooks/11136"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rousseau:work:inequality:sec:part1-state-of-nature",
+          "kind": "chapter",
+          "name": "第一部分·驳霍布斯、“自爱”与“怜悯”及可完善性",
+          "title": "《论人类不平等的起源和基础》第一部分·驳霍布斯、“自爱”与“怜悯”及可完善性",
+          "location": "OC III 134–163（并注释 IX, XV）",
+          "text": "第一部分细致还原前社会的自然人：林中野人四肢强健、欲望仅限于食物、雌性与睡眠（143），没有固定居所、语言或未雨绸缪的焦虑，互不相识亦不互需，因而根本不存在“对他人统治或羞辱的冲动”。据此正面反驳霍布斯《利维坦》“一切人对一切人战争”说（153–156）：霍布斯错在把只有在社会嫉妒与财产比较后才会产生的邪恶虚荣搬入森林，却漏掉了人类在一切理性反思之前即与生俱来的“怜悯之心”（pitié——自然缓和自爱、阻止同类无端相残的本能）。然而人与野兽仍有两点根本差别：人类具有不完全受制于本能的自由意志（141–142），以及虽令人潜藏着无限进步可能却最终恰恰成为一切不幸与奴役根源的特殊能力——“自我完善的能力”（perfectibilité，142）。",
+          "editorialPassage": true,
+          "reference": "https://files.ethz.ch/isn/125494/5019_Rousseau_Discourse_on_the_Origin_of_Inequality.pdf",
+          "readingNote": {
+            "title": "精读要点：注释 XV 绝妙区分两种爱——Amour de soi vs Amour-propre",
+            "summary": "并非一切自利都是邪恶；问题爆发于当天然满足温饱的“自爱心”（amour de soi）让位给唯独在与他人比拼中才能满足的“虚荣自尊”（amour-propre）。",
+            "location": "OC III 141–156; Note XV（OC III 219–220）",
+            "closeReading": "注释 XV（Note XV，OC III 219）是理解全部卢梭心理—政治学的总钥匙：1）**Amour de soi-même（自爱心）**是一种绝对的、非比较的自然情感，驱使每个生物照管自身保存，一旦在人类身上由理性引导并受怜悯克制便生出仁慈与德性（森林里的野人互相敬重却互不比高低）；2）**Amour-propre（自尊心/虚荣比较）**却是彻底相对的、人为且社会化的激情——它唯独在与他人对照时才产生，永不满足、总想让自己被别人看得比他自己或他人更优越，因而成为一切侮辱、嫉妒与权力支配的直接燃料。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Jacques Rousseau §2.1–2.2",
+                "url": "https://plato.stanford.edu/entries/rousseau/"
+              },
+              {
+                "label": "Discourse on Inequality (ETHZ PDF)",
+                "url": "https://files.ethz.ch/isn/125494/5019_Rousseau_Discourse_on_the_Origin_of_Inequality.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rousseau:work:inequality:sec:part2-property-alienation",
+          "kind": "chapter",
+          "name": "第二部分·圈地私有制、虚假契约与普遍异化",
+          "title": "《论人类不平等的起源和基础》第二部分·圈地私有制、虚假契约与普遍异化",
+          "location": "OC III 164–194",
+          "text": "开篇留下西方政治思想史最震撼的宣告（OC III 164）：“第一个把一块土地圈起来、想到说‘这是我的’，并且发现有人单纯到竟信以为真的人，就是公民社会的真正奠基者”——倘若当时有人拔掉木桩填平壕沟大喊“别听这骗子，土地属于大家”，人类该省去多少罪行与战争！全段步步紧逼展示“幸福黄金时代”如何瓦解：早期聚居歌舞虽首次点燃彼此品头论足的虚荣目光（169–171），但真正敲响平等丧钟的则是“冶金术与农业”带来的分工（171–174）——谷物与铁器使人彻底互相依赖，而力量与技巧差异旋即通过财产权沉淀为不可逆转的贫富悬殊。在穷人劫掠富人的无序战争危机下，最狡猾的富人想出人类史上最精明的骗局（177–178）：呼吁设立“公正法律与联合权力”保护弱者与已有财产——众人纷纷奔向枷锁还以为保住了自由！由此经过“设法立约确立贫富—设官分权确立强弱—僭主专制确立主奴”（187）三步，文明人陷入只活在别人看法中的深度异化（193）。",
+          "editorialPassage": true,
+          "reference": "https://files.ethz.ch/isn/125494/5019_Rousseau_Discourse_on_the_Origin_of_Inequality.pdf",
+          "readingNote": {
+            "title": "精读要点：“存在”（être）与“显得”（paraître）的分裂——为什么主人和奴隶一起失去自由？",
+            "summary": "卢梭在洛克“自然状态契约保财产”背后揭破了意识形态骗局：表面公平的法律恰恰把此前靠抢夺占有的实际不平等永久神圣化。",
+            "location": "OC III 164–194（重点 164, 171–178, 187, 193）",
+            "closeReading": "留意第 2 部分结尾极其辩证的洞察（175, 193）：1）与洛克《政府论》下篇第 5 章认为“劳动混合即神圣天然财产权、政府只是保护它”截然相反，卢梭指出富人用来博取穷人同意的“契约”把“既得占有”（possession）悄悄洗白成不可侵犯的“合法产权”（propriété），从而永远锁死穷人的无产命运（直接预告了蒲鲁东与马克思的意识形态和异化劳动批判）；2）在全面虚荣比较中，连占据高位的富人与统治者亦被迫时时讨好或提防下属与同侪，整个社会“存在与显现彻底分裂”（être et paraître），沦为“野蛮人活在自己之内，文明人永远活在自己之外、只在他人评判中呼吸存在”。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Jacques Rousseau §2.3",
+                "url": "https://plato.stanford.edu/entries/rousseau/"
+              },
+              {
+                "label": "Project Gutenberg · Discourse on Inequality",
+                "url": "https://www.gutenberg.org/ebooks/11136"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "rousseau:work:social-contract",
       "title": "社会契约论",
-      "aliases": [],
+      "aliases": [
+        "社约论",
+        "Du contrat social"
+      ],
       "year": "1762",
-      "maturity": "guided",
-      "description": "现代民主共和理论的基石文献，系统界定社会契约、公意与众意之分、不可转让的人民主权与公民宗教。",
+      "maturity": "deep",
+      "description": "现代人民主权与共和自律自由的宪法圣经。全书四卷面对“人人已在相互依存与枷锁中”的既定历史处境，严密推演唯一合法的政治共同体构造：全体公民把各自权利平等地完全让渡给由全体共同组成的“主权者”（公意），并严格区分拥有绝对立法权的“主权者”与受命执行具体行政命令的“政府”，最后探讨选举机制、罗马保民官制与宽容的公民宗教。",
+      "edition": "四卷（Du contrat social, Livres I–IV；OC III 347–470）",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/rousseau1762.pdf",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/rousseau/",
+      "readingNote": {
+        "title": "全书导读：“人如其所是，法律如其所能是”的合法秩序蓝图",
+        "summary": "《社会契约论》绝非《第二论》“欺骗性契约”的自相矛盾，而正是针对那个假契约提出的唯一合法替代方案。",
+        "location": "Du contrat social, Livres I–IV（OC III 347–470）",
+        "closeReading": "全书四卷逻辑层层紧扣：卷一解决“根本难题”（如何在联合全员之力护卫个人的同时，使每个人仍只服从自己且依然自由？）；卷二界定“主权”（不可转让、不可分割的公意）与“法律”的一般性本质，并直面“民众盲目如何首次立良法”而请出神秘的“立法者”；卷三极冷静地把“主权者”（人民立法全体）从“行政政府”（只是主权者的受托雇员而非契约另一方）剥离出来，并诊断后者必然篡夺前者的周期律；卷四则着眼于怎样凭罗马政治制度与“公民宗教”尽可能延缓共和国衰退。",
+        "sources": [
+          {
+            "label": "SEP · Jean-Jacques Rousseau §3",
+            "url": "https://plato.stanford.edu/entries/rousseau/"
+          },
+          {
+            "label": "Early Modern Texts · The Social Contract",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/rousseau1762.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "rousseau:work:social-contract:sec:book1-pact",
+          "kind": "volume",
+          "name": "第一卷·社会公约与公民、道德自由",
+          "title": "《社会契约论》第一卷·社会公约与公民、道德自由",
+          "location": "CS I.1–9（OC III 351–367）",
+          "text": "第 1 章响亮发问：“人生而自由，却无往不在枷锁之中”（OC III 351），声明即使自身不探究这种奴役如何发生，亦须回答“是什么使其变得合法”。第 3–4 章逐一摧毁“强权即权利”（武力只能产生被迫服从的物理必然性、绝不创造任何道德义务）以及格劳秀斯、霍布斯的“自愿卖身为奴论”（放弃自己的自由就是放弃做人的资格与一切行为的道德性，OC III 356）。第 6 章给出全书总公约公式（360–361）：每个结合者把自己及一切权利“毫无保留地转让给整个共同体”——正因为每个人都是向全体而非任何特定个人奉献自己，人人条件完全对等，既找回等同于他所失去的一切，又获得保全自身的更大共同力量！第 7 章名言警告“任何人拒绝服从公意，全体就强迫他服从——这无非是迫使他自由”（364）；第 8 章总结这一转变将人类从自然自由推进到有限的公民自由及最崇高的“道德自由”（服从自己给自己制定的法律才是真正的自由，364–365）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/rousseau1762book1.pdf",
+          "readingNote": {
+            "title": "精读要点：从“被迫自由”（1.7）到“自律即自由”（1.8）——极权先声还是法治自由？",
+            "summary": "“迫使他自由”（on le forcera d'être libre）常遭自由主义批评家（如伯林）痛斥，实则其文本语境直指“严禁有人既享受共同体契约安全、又私下搭便车违抗自己曾参与认可的普遍公法”。",
+            "location": "CS I.3–4, I.6–8（OC III 354–365）",
+            "closeReading": "精读第 1.6–8 章必须同时把握其双面锋芒：1）为什么每个成员必须“毫无保留地”（sans réserve）让渡权利？卢梭明确解释：如果让个人在进入共同体时保留一部分未经公共同意裁判的“天然自私私权”，每个人很快就会自充裁判而退回霍布斯式的自然争执，或形成欺压他人的特权贵族；由于全部交给自己也身在其中的平等全体，实际并没有把权柄送给任何具体主人，随后主权者只会按公共需要返还和保护平等权利与合法财产权（1.9）；2）第 1.8 章把“服从自己规定的法律才是自由”界定为“道德自由”，这粒火种直接点亮了康德的定言命令与道德自律学说。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Jacques Rousseau §3.1",
+                "url": "https://plato.stanford.edu/entries/rousseau/"
+              },
+              {
+                "label": "Early Modern Texts · Social Contract Book I",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/rousseau1762book1.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rousseau:work:social-contract:sec:book2-general-will",
+          "kind": "volume",
+          "name": "第二卷·主权不可分割、公意与众意及立法者",
+          "title": "《社会契约论》第二卷·主权不可分割、公意与众意及立法者",
+          "location": "CS II.1–12（OC III 368–394；重点 II.3–4, II.6–7）",
+          "text": "第 1–2 章证明主权只是公意的运用，因而如同人身不可割让意志一样“既不可转让也不可分割”（直接否决霍布斯代议让渡与孟德斯鸠式的主权肢解，368–371）。第 3–4 章作出全书最精密的概念辨析：“众意”（volonté de tous）不过是所有私利偏好的简单算术加总，而“公意”（volonté générale）却始终着眼于共同体整体的公共利益（371–372）；正因如此，法律在形式上和对象上必须绝对“普遍一致”（只规定抽象普遍的行为准则或共同体全体，绝不点名指向某个具体个人或特定案件，II.6，378–380）——只有当我们制定必须一视同仁约束所有人的普遍规则时，每个人自然就会顺带顾及全体的平等安全（II.4）。但第 7 章诚实撞上一项深邃的鸡生蛋困境（“立法者悖论”）：唯有在良法熏陶下才能造就拥有公德视野的公民，那么起初尚且盲目散漫的群氓靠谁才能先立出第一批良法？卢梭于是刻画那位既具超凡智慧洞悉人性、却绝不染指任何主权执行权的半神式“伟大立法者”（Législateur，381–384）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/rousseau1762book2.pdf",
+          "readingNote": {
+            "title": "精读要点：公意为什么“可能永远正确却未必永远明察”？以及孔多塞陪审团定理雏形",
+            "summary": "区分作为共同利益实质尺度的“公意”与经验民意汇总“众意”，也解释了为什么卢梭警惕小派系（factions）结党营私。",
+            "location": "CS II.3–4, II.6–7（OC III 371–384）",
+            "closeReading": "细读 CS II.3 务必注意卢梭极其深刻而常被忽视的博弈洞见：1）如果公民们相互保持独立判断（不形成党同伐异的派系小集团），各自私利偏差正负相互抵消，投票多数往往恰好逼近真正符合普遍利益的“公意”；但一旦国内分化出两三个庞大的党派集团，每个派别只算计自己阵营私利，互相抵消机制便失灵、少数强党甚至可能垄断冒充“公意”（371–372）；2）同时，立法者“不拥有立法命令权”（主权仍归全体民众投票表决，立法者只能说服或诉诸神圣宗教权威去感召未开化人民认可良法），这与哲学王强制专政有着天壤之别。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Jacques Rousseau §3.2–3.3",
+                "url": "https://plato.stanford.edu/entries/rousseau/"
+              },
+              {
+                "label": "Early Modern Texts · Social Contract Book II",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/rousseau1762book2.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rousseau:work:social-contract:sec:book3-government",
+          "kind": "volume",
+          "name": "第三卷·主权者与政府分离及政体蜕变律",
+          "title": "《社会契约论》第三卷·主权者与政府分离及政体蜕变律",
+          "location": "CS III.1–18（OC III 395–434；重点 III.1–4, III.10, III.15）",
+          "text": "明确划清“立法权力（主权者：人民全体）”与“行政执行权力（政府/君主：仅负责将普遍法律落实到具体案件的受托公仆）”的根本界线（III.1）。政府绝非人民与之订立双向契约的独立对等方，而只是主权者可随时任免改组的纯执行委员会（III.16–18）。吸收孟德斯鸠政治地理学后，第 1–8 章给出著名的比例定律：国家人口国土愈广、政府就越须集中少数执政官以保持行动力——因而“民主执行制”（所有公民兼做执政官，III.4）反倒只适合微型小邦、且易将私欲混入普遍立法；“选举贵族制”乃最稳健的政府形式（III.5），而“君主制”执行力最高却最容易滑向专制贪婪（III.6）。第 15 章痛斥现代代议制（“英国人自以为自由，其实只有在选举议员的那一天才自由，选完便沦为奴隶”，430），第 10 章更冷峻断定一切政府因团体私心总在不可逆地篡夺主权，就像人体衰老般终将毁掉共和国（421）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/rousseau1762book3.pdf",
+          "readingNote": {
+            "title": "精读要点：卢梭绝不反对“分权”，而是用“主权统一 + 政府受托从属”重构行政边界",
+            "summary": "在“主权不可代议”的同时，卢梭并不排斥由专业小规模行政委员会治理日常政务——真正不可代议的只是全体公民对根本法的批准。",
+            "location": "CS III.1–7, III.10, III.15–18（OC III 395–434）",
+            "closeReading": "对照洛克、孟德斯鸠与卢梭三者对政府的概念最能看清现代宪政谱系：1）洛克认为民众通过信托（trust）把立法权交给选出的议会、仅保留终极革命撤回权；2）孟德斯鸠在君主立宪框架内主张立法、行政、司法互相制衡；3）卢梭则严拒“主权者代表”（认为公意意志不能由他人代为意愿，一旦立法权彻底交给议会，人民即交出自主自由，III.15），但他在第三卷对“执法者不应兼任立法者”的严格隔离（III.4 甚至批评全民主兼执法最危险！）以及对行政权力必然扩张腐化公共意志的悲观预言（III.10），堪称近代政治制度病理学最清醒的一章。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Jacques Rousseau §3.4",
+                "url": "https://plato.stanford.edu/entries/rousseau/"
+              },
+              {
+                "label": "Early Modern Texts · Social Contract Book III",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/rousseau1762book3.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rousseau:work:social-contract:sec:book4-institutions-religion",
+          "kind": "volume",
+          "name": "第四卷·投票悖论、罗马体制与“公民宗教”",
+          "title": "《社会契约论》第四卷·投票悖论、罗马体制与“公民宗教”",
+          "location": "CS IV.1–9（OC III 435–470；重点 IV.1–2, IV.8）",
+          "text": "第 1–2 章面对公民投票意见分歧追问：若“多数人意见胜出”而少数人投了反对票，少数派服从多数岂非违背自律自由？卢梭回答极其精微（IV.2，OC III 440–441）：公民表决时所问的绝不是“我个人喜欢不喜欢这项提案”，而是“这项提案是否符合我们的公意”！倘若多数裁定获胜，便意味着投反对票者对“何为公意”判断失准——若自己原来的错误意见反倒通过了，岂不正是做了一件自己其实并不真正愿意的事而失去自由？第 4–7 章回顾罗马人民大会、保民官（作为平衡主权与政府的护宪机构）、独裁专政官与风纪官。最后在引发全欧哗然的第 8 章《论公民宗教》（460–469）中批判既分裂现世效忠又易挑起迫害的基督教教派与狭隘民族宗教，主张主权者仅制定几条极简的“社交性情感”（全能善神、来世赏善罚恶、社会契约神圣与**严禁宗教不宽容**——凡宣称“教会之外绝无救赎”者因其否定他教公民之共生资格而被逐出城邦）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/rousseau1762book4.pdf",
+          "readingNote": {
+            "title": "精读要点：“投票是在猜公意而非表私欲”的认知民主解，以及“公民宗教”的两难",
+            "summary": "IV.2 成为当代“认知民主”（epistemic democracy）理论的源头活水，而 IV.8 则集中折射了共和爱国主义与良心自由间的巨大张力。",
+            "location": "CS IV.1–2, IV.8（OC III 437–441, 460–469）",
+            "closeReading": "这一卷留下西方政治哲学最富争论的两段文本：1）IV.2 把投票看成对客观“共同利益真相”的集体认知判断（这在随后即被孔多塞进一步用概率数学定理化，并在当代由 Joshua Cohen 与 Estlund 重发），前提却是公民们首先已具备高度认同共同善且未被私党分化（否则多数表决便失去认知意义，IV.1）；2）IV.8 的“公民宗教”（religion civile）极具双刃性：一方面它坚决规定只要不侵犯公共义务，国家无权过问个人信仰细节并放逐宗教迫害狂，体现宽容；另一方面规定“倘若有人公开承认信条后却按不信者行事，则应处死刑”（468），又暴露出古典城邦同质德性诉求对现代个人自由的沉重压力。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Jacques Rousseau §3.5",
+                "url": "https://plato.stanford.edu/entries/rousseau/"
+              },
+              {
+                "label": "Early Modern Texts · Social Contract Book IV",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/rousseau1762book4.pdf"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "rousseau:work:emile",
       "title": "爱弥儿",
-      "aliases": [],
+      "aliases": [
+        "爱弥儿：论教育",
+        "Émile, ou De l'éducation"
+      ],
       "year": "1762",
-      "maturity": "guided",
-      "description": "融教育哲学与道德心理于一体的长篇巨著，探讨如何培养兼具自然独立与公民美德的现代自由人。",
+      "maturity": "deep",
+      "description": "卢梭自评为一生最重要最完美的作品，融儿童心理发育论、道德教育哲思小说与自然神论宣言于一体的五卷巨著。全书探索如何通过“顺应事物必然性而非屈服于人类任性”的消极教育，在腐化现实社会里培育出既不自傲奴役他人、亦不被虚荣舆论摆布的完整自由人，并借卷四《萨瓦牧师信仰自白》撼动全欧正统教会。",
+      "edition": "五卷（Émile, Livres I–V；OC IV 239–868 / Allan Bloom 英译本）",
       "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2256/Rousseau_1499_EBk_v6.0.pdf",
+      "catalog": "https://www.gutenberg.org/ebooks/5427",
+      "readingNote": {
+        "title": "全书导读：《爱弥儿》绝不是“放任不管”的儿童浪漫童话，而是精密的社会心理实验",
+        "summary": "“爱弥儿”并非生来即能做抽象《社会契约》立法者；全书五卷恰是展示一位普通人如何被逐年筑基而一步步走向情感自主与契约公民能力。",
+        "location": "Émile, Livres I–V（OC IV 239–868）",
+        "closeReading": "从卷一开篇“出自造物主之手的东西都是好的，一到人手里就全变坏了”起，卢梭立即坦白教育必须面对在理想共和国缺席下“培养自然人还是培养公民”的两难抉择（OC IV 248–251）。卷一至三借乡村环境与“手工木匠劳动”推迟抽象说教和社交虚荣，让儿童凭“事物必然之墙”自己碰壁学会坚忍与实用；卷四面对青春期欲望苏醒，借由怜悯心向平等人类普遍扩展并插入《萨瓦牧师信仰自白》安顿良心；卷五则因“苏菲”的柔顺顺从教育设计而引发沃斯通克拉夫特在《女权辩护》中的严厉批判。",
+        "sources": [
+          {
+            "label": "SEP · Jean-Jacques Rousseau §4–5",
+            "url": "https://plato.stanford.edu/entries/rousseau/"
+          },
+          {
+            "label": "Project Gutenberg · Émile",
+            "url": "https://www.gutenberg.org/ebooks/5427"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "rousseau:work:emile:sec:books1-3-negative-education",
+          "kind": "volume",
+          "name": "第一至三卷·消极教育、事物必然性与手艺独立",
+          "title": "《爱弥儿》第一至三卷·消极教育、事物必然性与手艺独立",
+          "location": "Émile, Livres I–III（OC IV 245–488）",
+          "text": "卷一提出教育的“消极原则”（éducation négative，OC IV 323）：儿童早期不是缩小版成人，教育者的首要任务绝非急着塞入道德教条、死背寓言或以理服人（洛克“同孩子讲道理”反倒会教出早熟巧辩的小骗子，317），而是“宁可浪费时间也要保护心灵远离偏见与虚荣”。为此导师须严格区分“对事物的依赖”（物理法则无怨无尤，绝不损伤自由）与“对人的任意依赖”（哭闹要挟大人或受暴力呵斥，立刻点燃支配欲与奴性，311）。卷二据此让爱弥儿独自面对打破窗户吹风受冻的自然惩罚，卷三唯一准许读的书是独立求生的《鲁滨逊漂流记》（454–455），并学习一门凭双手自食其力的木工手艺，免于任何社会变故下沦为寄生附庸（470–478）。",
+          "editorialPassage": true,
+          "reference": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2256/Rousseau_1499_EBk_v6.0.pdf",
+          "readingNote": {
+            "title": "精读要点：高度“人工编排”的自由幻觉与真正自由如何调和？",
+            "summary": "不少学者尖锐指出导师在幕后几乎布控了一切环境遇合，表面“顺其自然”实则隐含着极其缜密的设计者操纵（OC IV 362–363）。",
+            "location": "Émile I–III（重点 OC IV 248–251, 311–324, 362–363, 454–478）",
+            "closeReading": "细读卷二第 311 与 362–363 页最见卢梭教育哲学的复杂张力：卢梭绝非“放任自由主义”教育先驱——他甚至直白写下：“决不可让孩子自以为在支配你；但也让他除了受你巧妙安设之事物必然律约束外，始终感到自己全权自由，世上再无更彻底的服从比看似毫无强迫的服从更深远！”然而这层高度家长式的设计有着严格的阶段目标：它只在儿童尚不具备平等道德理解力之前阻断他人任性污染，以便到卷四、卷五能够退场并还回真正的理性成年人。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Jacques Rousseau §4.1–4.2",
+                "url": "https://plato.stanford.edu/entries/rousseau/"
+              },
+              {
+                "label": "Project Gutenberg · Émile",
+                "url": "https://www.gutenberg.org/ebooks/5427"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rousseau:work:emile:sec:book4-amour-propre-vicar",
+          "kind": "volume",
+          "name": "第四卷·“第二次诞生”、怜悯与萨瓦牧师信仰自白",
+          "title": "《爱弥儿》第四卷·“第二次诞生”、怜悯与萨瓦牧师信仰自白",
+          "location": "Émile, Livre IV（OC IV 489–691；信仰自白 565–635）",
+          "text": "青春期的来临被喻为人的“第二次诞生”（OC IV 489–490）：爱弥儿走出孤立物理世界、第一次真切感到自己作为社会类存在渴望友谊爱慕——比较性的 amour-propre 不可阻挡地苏醒。导师于是逆向引导爱弥儿先看见“人皆会遭受病痛穷苦与死亡”的共同脆弱（503–510），将自然的怜悯（pitié）转化为理性与相互尊重的普遍博爱，化解傲慢妒忌。中段插入全书引发巴黎法院通缉的核心篇章《萨瓦牧师信仰自白》（Profession de foi du vicaire savoyard，OC IV 565–635）：面对当时流行的唯物论与教派冲突，牧师不靠书本神迹而回归“内在光亮”（sentiment intérieur），以运动必由主动意志驱动、自然谐序必有至高理智、人具非物质自由意志为三条信纲，热情讴歌“良心啊！良心！神圣的本能、永不熄灭的天国之声”（600–601）。",
+          "editorialPassage": true,
+          "reference": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2256/Rousseau_1499_EBk_v6.0.pdf",
+          "readingNote": {
+            "title": "精读要点：从毒害社会的 amour-propre 到“良心自足”的宗教独立宣言",
+            "summary": "萨瓦牧师同时惹怒了巴黎天主教会（否定原罪教条、神迹权威与地狱专断）和百科全书派唯物论者（批判爱尔维修、霍尔巴赫），也彻底奠定了道德自律良心观。",
+            "location": "Émile IV（OC IV 489–525; 信仰自白 OC IV 565–635）",
+            "closeReading": "注意卷四两大重磅转化：1）与人们把卢梭想象成“彻底否定 amour-propre”不同，近年英语学界（Dent, Neuhouser, Cohen）反复借卷四证明卢梭认为“健康的 amour-propre”（即追求在他人眼中获得平等道德尊严、不卑不亢的认可）正是道德社会与公意政治不可或缺的情感动力；2）《萨瓦牧师信仰自白》将神圣启示的最终裁判庭从教会和古代经卷移交给普通人心里平等天赋的“良心直觉”（600），这令康德在读后深为折服并在批判哲学中重新打造为道德神学的实践公设。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Jacques Rousseau §2.2 & §5",
+                "url": "https://plato.stanford.edu/entries/rousseau/"
+              },
+              {
+                "label": "Project Gutenberg · Émile Book IV",
+                "url": "https://www.gutenberg.org/ebooks/5427"
+              }
+            ]
+          }
+        },
+        {
+          "id": "rousseau:work:emile:sec:book5-sophie-citizenship",
+          "kind": "volume",
+          "name": "第五卷·苏菲的性别教育争议与“旅途契约”",
+          "title": "《爱弥儿》第五卷·苏菲的性别教育争议与“旅途契约”",
+          "location": "Émile, Livre V（OC IV 692–868）",
+          "text": "末卷转向爱弥儿的伴侣苏菲教育及爱弥儿成年后融入公共政治生活的最终收口。极具历史争议的是第 692–765 页的性别教育蓝图：卢梭在第一至四卷极力保护爱弥儿脱离“他人的目光与意见”，在论苏菲时却几乎截然倒转，断言女性因生理与家庭天职生来应当“取悦并依顺男性”，须自幼学习克制己见、珍视外在名声舆论并服从权威（693, 702–709）。而在全书最后 810–868 页，导师携爱弥儿游历欧洲各国政制，完整浓缩重述《社会契约论》的合法性准则（836–849），教导青年纵然世上难寻完美共和国、人在何处仍须担当公共职责，直至新婚后导师卸下监护权归隐，爱弥儿却呼喊“只要我还活着，我永远需要您给我的忠告”（868）。",
+          "editorialPassage": true,
+          "reference": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2256/Rousseau_1499_EBk_v6.0.pdf",
+          "readingNote": {
+            "title": "精读要点：苏菲教育为何违背卢梭自己的自由原则？以及个人教育与政治契约的合拢",
+            "summary": "沃斯通克拉夫特在《女权辩护》第 5 章精准抓住了卢梭的双标裂缝：凭什么男子的自由在于“不依赖他人意见”，女子却被规定必须靠取悦他人眼光而活？",
+            "location": "Émile V（OC IV 692–710, 825–868）",
+            "closeReading": "把卷五置于 18 世纪哲学论争中阅读格外立体：1）沃斯通克拉夫特（1792）一方面高度推崇卢梭对专制阶层与虚假文明的揭发，另一方面在《女权辩护》第 5 章猛烈反击卢梭将女性驯化为“玩物”（OC IV 693–709），指出如果理性与良心如萨瓦牧师所言是全人类共有天赋，把半数人类永久锁定在“受他人意见支配”的孩童依附状态岂非正是卢梭自己所痛恨的不平等奴役；2）836–868 页在婚礼与游历中重演《社会契约论》，清晰交代了“自然人教育”如何对接“公民政治责任”。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Jacques Rousseau §4.3",
+                "url": "https://plato.stanford.edu/entries/rousseau/"
+              },
+              {
+                "label": "SEP · Mary Wollstonecraft",
+                "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "rousseau:work:confessions",
+      "title": "忏悔录",
+      "aliases": [
+        "Les Confessions"
+      ],
+      "year": "1782/1789（身后出版）",
+      "maturity": "guided",
+      "description": "西方现代世俗自传与“本真性”（authenticity）伦理的开山巨制。区别于奥古斯丁向上帝认罪赞美，卢梭十二卷《忏悔录》誓言向同胞与末日审判公开展示“一个毫无隐饰的彻底真实的自然人”，记录童年偷丝带、门森与休谟决裂、及流亡心路。",
+      "edition": "十二卷（OC I 1–656）",
+      "source": "https://www.gutenberg.org/ebooks/3913",
+      "catalog": "https://plato.stanford.edu/entries/rousseau/",
       "readingNote": null,
       "sections": []
     }

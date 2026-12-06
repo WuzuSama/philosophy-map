@@ -4,7 +4,8 @@
   "shortName": "斯宾诺莎",
   "latin": "Baruch Spinoza",
   "aliases": [
-    "巴鲁赫·斯宾诺莎"
+    "巴鲁赫·斯宾诺莎",
+    "本尼迪克特·德·斯宾诺莎"
   ],
   "born": 1632,
   "died": 1677,
@@ -12,95 +13,416 @@
   "era": "modern",
   "domain": "metaphysics",
   "maturity": "deep",
-  "summary": "近代理性主义最彻底、最无畏的体系大师。斯宾诺莎以欧几里得几何公理法写就《伦理学》，彻底粉碎笛卡尔心身二元论与人格化造物主观念，提出“神即自然”（Deus sive Natura）的唯一实体一元论，将情感剖析与民主思想自由推向全新高度。",
+  "summary": "近代理性主义最彻底、最无畏的实体一元论大师。斯宾诺莎在被阿姆斯特丹犹太公会逐出后，以欧几里得几何学公理顺序写就《伦理学》，推翻笛卡尔心身二元论与超越造物主神学，确立“神即自然”（Deus sive Natura）的唯一无限实体，以“努力”（conatus）和情感物理学打通认识必然性与民主思想言论自由，深刻震撼莱布尼茨、德国观念论泛神论之争以及德勒兹等现当代哲学。",
+  "scopeNote": "生前仅署名出版《笛卡尔哲学原理》（1663）及匿名出版引起轩然大波的《神学政治论》（1670）；核心巨著《伦理学》连同未竟《知性改进论》《政治论》及哲学通信迟至逝世当年由门友以《遗著》（Opera Posthuma, 1677）刊行。",
   "source": "https://plato.stanford.edu/entries/spinoza/",
+  "additionalSources": [
+    {
+      "label": "SEP · Spinoza's Epistemology and Philosophy of Mind",
+      "url": "https://plato.stanford.edu/entries/spinoza-epistemology-mind/"
+    },
+    {
+      "label": "SEP · Spinoza's Psychological Theory",
+      "url": "https://plato.stanford.edu/entries/spinoza-psychological/"
+    },
+    {
+      "label": "SEP · Spinoza's Political Philosophy",
+      "url": "https://plato.stanford.edu/entries/spinoza-political/"
+    },
+    {
+      "label": "SEP · Spinoza's Modal Metaphysics",
+      "url": "https://plato.stanford.edu/entries/spinoza-modal/"
+    }
+  ],
+  "corpus": {
+    "note": "拉丁文全集最高权威历史校勘本为 Carl Gebhardt 编四卷本《斯宾诺莎全集》（Spinoza Opera，海德堡 Carl Winter，1925，简引 G I–IV）：G I 收《笛卡尔哲学原理》《神、人及其幸福简论》（荷译稿），G II 收《知性改进论》（pp. 5–40）与《伦理学》（pp. 45–308），G III 收《神学政治论》（pp. 5–247）与《政治论》（pp. 273–360），G IV 收书信 84 封。通行按《伦理学》标准缩略引证（E1p15d/c/s 表第 1 部命题 15 之证明/推论/附释）；当代英文权威全译为 Edwin Curley 两卷本《斯宾诺莎全集》（Princeton, 1985 / 2016）。",
+    "references": [
+      {
+        "label": "SEP · Baruch Spinoza 主条目",
+        "url": "https://plato.stanford.edu/entries/spinoza/"
+      },
+      {
+        "label": "Early Modern Texts · Spinoza 英译集",
+        "url": "https://www.earlymoderntexts.com/authors/spinoza"
+      },
+      {
+        "label": "Project Gutenberg · On the Improvement of the Understanding",
+        "url": "https://www.gutenberg.org/ebooks/1016"
+      }
+    ]
+  },
   "keywords": [
     "神即自然",
     "唯一实体",
+    "心身平行",
     "努力（Conatus）",
-    "自由即认识必然"
+    "思想自由"
   ],
   "themes": [
     {
       "id": "spinoza:theme:deus-sive-natura",
-      "title": "唯一实体、“神即自然”与心身平行",
-      "guide": "严密推导出宇宙中只存在唯一无限的实体——神即自然；心灵与身体并非相互碰撞的两个实体，而是同一实在在思维与广延两种属性下的平行表达。",
+      "title": "唯一实体、“神即自然”与严密必然性",
+      "guide": "紧扣“实体乃在自身内并通过自身被认识之物”这一严格定义，证明宇宙绝不可能并存两个实体——凡存在者皆在神内（E1p15），神即自然本身的内在因（而非超越的人格造物主或按自由意志挑拣的君主），并彻底破除一切人类中心主义的目的论幻觉。",
       "workIds": [
         "spinoza:work:ethics"
       ]
     },
     {
+      "id": "spinoza:theme:parallelism-knowledge",
+      "title": "心身同一平行论、三种知识与充足观念",
+      "guide": "针对笛卡尔松果腺交互困局，以“观念的秩序与联系同于事物的秩序与联系”（E2p7）确立思维与广延只是同一实体的两种属性、人心即身体之观念；按认识清晰度区分想象意见（第一类）、依据共同概念的理性推理（第二类）与把握个别事物内在神圣必然性的直观真知（第三类），并提出真理即自身标准。",
+      "workIds": [
+        "spinoza:work:tie",
+        "spinoza:work:ethics"
+      ]
+    },
+    {
       "id": "spinoza:theme:conatus-affects",
-      "title": "努力（Conatus）、情感几何与理性自由",
-      "guide": "“每个事物都竭力保持自身的存在”（conatus）；喜怒哀乐皆遵循自然因果律，人唯有通过理智获得对必然性的充分观念，才能从被动受奴役转向主动自由与“对神的理智之爱”。",
+      "title": "努力（Conatus）、情感几何与理智自由",
+      "guide": "把人类视为自然连续秩序的一部分而非“国中之国”，确立“每个事物都竭力保持自身的存在”（conatus，E3p6）；以快乐、痛苦与欲望三原情拆解一切爱恨嫉妒。人无法凭空靠绝对意志命令扑灭激情，唯有用第二、三类知识洞彻因果必然性并将被动激情转化为“对神的理智之爱”（E5p32–36）中的主动清澈自由。",
       "workIds": [
         "spinoza:work:ethics"
       ]
     },
     {
       "id": "spinoza:theme:scripture-democracy",
-      "title": "圣经历史批判与思想言论自由",
-      "guide": "开创现代历史—语文学圣经批判方法，反对神学压迫哲学，并率先把民主制论证为最合乎人类自然自由的政体。",
+      "title": "圣经历史批判、自然权利与民主思想自由",
+      "guide": "在《神学政治论》中开创以历史—语文学还原文本原意的圣经批判法（批驳迈蒙尼德哲学附会说），划定信仰求顺从、哲学求真理的独立边界；进而在政治哲学中把自然权利等同于现实力量，与霍布斯分道扬镳（“完整保留自然权利”），论证民主制与思想言论自由正是国家安全和平的根本目的。",
       "workIds": [
-        "spinoza:work:ttp"
+        "spinoza:work:ttp",
+        "spinoza:work:political-treatise"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "spinoza:theme:deus-sive-natura",
+      "to": "spinoza:theme:parallelism-knowledge",
+      "label": "属性同构",
+      "note": "因为思维实体与广延实体就是同一个“神即自然”实体，所以心灵与身体绝无交互难题而天然遵循同序平行。"
+    },
+    {
+      "from": "spinoza:theme:parallelism-knowledge",
+      "to": "spinoza:theme:conatus-affects",
+      "label": "认知转化",
+      "note": "从混淆的想象第一类知识上升到理性的共同概念与直观真知，正是人在情感动力中由被动受奴役转向主动自由的唯一道路。"
+    },
+    {
+      "from": "spinoza:theme:deus-sive-natura",
+      "to": "spinoza:theme:scripture-democracy",
+      "label": "祛魅自然",
+      "note": "自然规律即神圣必然秩序本身，从而瓦解了“神迹违背自然律”与“神权凌驾公共理性”的神学政治根基。"
+    },
+    {
+      "from": "spinoza:theme:conatus-affects",
+      "to": "spinoza:theme:scripture-democracy",
+      "label": "力量即权利",
+      "note": "万物自我保存的努力（conatus）在政治领域表现为自然权利与现实力量一致，人唯有在理性共处与自由言论城邦中才能最大化各自保存力。"
+    }
+  ],
   "works": [
     {
-      "id": "spinoza:work:ttp",
-      "title": "神学政治论",
-      "aliases": [],
-      "year": "1670",
+      "id": "spinoza:work:tie",
+      "title": "知性改进论",
+      "aliases": [
+        "Tractatus de Intellectus Emendatione"
+      ],
+      "year": "约1661（1677身后出版）",
       "maturity": "guided",
-      "description": "匿名出版却震动欧洲的自由主义与圣经批判先驱著作，论证国家的真正目的不是统治奴役，而是保障思想与言论自由。",
-      "source": "https://earlymoderntexts.com/assets/pdfs/spinoza1669.pdf",
+      "description": "斯宾诺莎早期未竟的认识论与方法论序曲，以真挚自述追寻超越财富、荣誉与感官欢愉的至高可共享之善，将认知方式分为四类并论证“真观念自带真理印记”（veritas norma sui et falsi）。",
+      "edition": "未竟残篇（110 节，G II/5–40 / Curley I 7–45）",
+      "source": "https://www.gutenberg.org/ebooks/1016",
+      "catalog": "https://plato.stanford.edu/entries/spinoza-epistemology-mind/",
       "readingNote": null,
       "sections": []
     },
     {
+      "id": "spinoza:work:ttp",
+      "title": "神学政治论",
+      "aliases": [
+        "Tractatus Theologico-Politicus",
+        "TTP"
+      ],
+      "year": "1670",
+      "maturity": "deep",
+      "description": "17 世纪最具震撼力的匿名思想宣言，也是圣经历史批判与自由主义民主理论的先驱经典。针对荷兰宗教不宽容与神职干涉政治，全书通过二十章精密考据论证：信仰与哲学各不相干，国家的真正目的不是统治压迫而是保障每个公民思考与言说的自由。",
+      "edition": "序言与二十章（G III/5–247 / Curley II 65–354）",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1669.pdf",
+      "catalog": "https://plato.stanford.edu/entries/spinoza-political/",
+      "readingNote": {
+        "title": "全书导读：用圣经文本批判本身为哲学的自由腾出空间",
+        "summary": "斯宾诺莎面向读得懂拉丁文的神学家与温和政要而作，借助经文内部的历史语境拆解把启示神学从科学哲学和公共权力中剥离出来。",
+        "location": "TTP Praefatio & Capp. 1–20（G III/5–247）",
+        "closeReading": "全书结构紧扣“神学批判（1–15 章）→ 政治理论（16–20 章）”的宏阔布局：前六章揭示迷信源于在吉凶未卜中诞生的恐惧与希望，并将先知、选民及神迹彻底还原为希伯来先民基于想象力的自然现象叙事；七至十五章提出著名的“唯有凭圣经自身的历史语言来解释圣经”，切断迈蒙尼德派和唯字面独断论把先知强解为玄学家的后路；十六至二十章进而依托自然权利论建构民主契约国家，证明压制思想言论在物理心理上既不可行且适得其反。",
+        "sources": [
+          {
+            "label": "SEP · Spinoza's Political Philosophy §1–5",
+            "url": "https://plato.stanford.edu/entries/spinoza-political/"
+          },
+          {
+            "label": "Early Modern Texts · TTP",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1669.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "spinoza:work:ttp:sec:prophecy-miracles",
+          "kind": "chapter",
+          "name": "序言与第 1–6 章·迷信、先知想象力与神迹批判",
+          "title": "《神学政治论》序言与第 1–6 章·迷信、先知想象力与神迹批判",
+          "location": "TTP Praefatio & Capp. 1–6（G III/5–96）",
+          "text": "序言直指迷信的心理根源：人在逆境恐惧与顺境贪婪间摇摆，将偶然自然征兆误认作神怒或恩宠，从而甘心把理性献祭给神职权威；而宗教一旦堕落为对无理教条的狂热，便成为专制君主利用最深的工具（G III/5–7）。第 1–3 章辨析“先知预言”：先知并非比哲学家更懂宇宙几何规律，而只是具备异常鲜活“想象力”（imaginatio）并在顺从伦理上做出典范；第 6 章“论奇迹”则以铁律般的自然主义予以痛击——既然自然规律即上帝永恒不变的法令，所谓“违反自然律的奇迹”不仅荒谬自相矛盾，反而只会动摇人凭恒常自然秩序去认识上帝的唯一可靠基础（G III/81–88）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1669_1.pdf",
+          "readingNote": {
+            "title": "精读要点：第 6 章“奇迹批判”如何先于休谟确立自然律优先？",
+            "summary": "休谟日后从经验概率论证奇迹难以采信，斯宾诺莎则从神圣本性与自然秩序同一的形而上学直接宣布“反自然奇迹”逻辑不可能。",
+            "location": "TTP Capp. 1–2, 6（G III/15–44, 81–96）",
+            "closeReading": "细读第 6 章须注意斯宾诺莎极为高明的论证策略：他不必直白宣告自己否认人格上帝，而是反问“难道上帝会通过打破自己订立的完美自然法则来证明自己存在？”既然自然法则表达上帝永恒理智与意志，那么任何超越当代人类所知的奇异事件（例如《约书亚记》太阳静止）无非是人因当时未掌握折射等自然原因而做的诗意想象描述——这一分析直接为 18 世纪自然神论与休谟《论奇迹》开辟了道路。",
+            "sources": [
+              {
+                "label": "SEP · Baruch Spinoza §4",
+                "url": "https://plato.stanford.edu/entries/spinoza/"
+              },
+              {
+                "label": "Early Modern Texts · TTP Ch. 4–7",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1669_2.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "spinoza:work:ttp:sec:scripture-faith",
+          "kind": "chapter",
+          "name": "第 7–15 章·圣经历史释经法与信仰、哲学划界",
+          "title": "《神学政治论》第 7–15 章·圣经历史释经法与信仰、哲学划界",
+          "location": "TTP Capp. 7–15（G III/97–188；重点 Cap. 7, Capp. 13–15）",
+          "text": "第 7 章“论圣经的解释”开创现代历史批判释经学，公然与迈蒙尼德与传统经院寓意解经法决裂：恰如研究自然须从自然历史事实中归纳规律，解释圣经亦只能从希伯来语境、作者身世、文本传抄年代与受众心理去追索文本真实意旨，绝不能因某段经文不符合今日科学理性便强行用哲学寓意去扭曲它（G III/98–116）。据此第 8–10 章大胆考证摩西五经实乃后人（以斯拉等）汇集编纂，第 13–15 章进而划定终极边界：圣经唯一教导的核心是“爱邻人与公正慈悲的顺从行为”，并不教授物理哲学真理；因此神学与哲学“互不隶属，绝非彼此婢女”（G III/180–188）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1669_2.pdf",
+          "readingNote": {
+            "title": "精读要点：为何斯宾诺莎反对迈蒙尼德“理性附会圣经”？",
+            "summary": "表面看似更“理性”的迈蒙尼德寓意法，实质上将迫使普通读者永远仰赖哲人—教士阶层的权威垄断，反而不利于大众宽容自由。",
+            "location": "TTP Cap. 7（G III/113–117）; Capp. 14–15（G III/173–188）",
+            "closeReading": "第 7 章对迈蒙尼德《迷途指津》的批判极具政治敏锐度：如果非要靠亚里士多德或新科学证明“创世非从时间开始”才敢读《创世记》，那么普通百姓就失去独立理解经典的资格，只得任凭极少数博学神棍解释什么是“真教义”（G III/114）。相反，若明确承认圣经作者说太阳转动不过反映古代普通人的日常看法、而宗教真义纯粹在于第 14 章简明七条的仁爱顺从实践，哲学便获彻底探索自由，大众亦得免除教义迫害。",
+            "sources": [
+              {
+                "label": "SEP · Baruch Spinoza §4",
+                "url": "https://plato.stanford.edu/entries/spinoza/"
+              },
+              {
+                "label": "Early Modern Texts · TTP Ch. 12–16",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1669_4.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "spinoza:work:ttp:sec:democracy-freedom",
+          "kind": "chapter",
+          "name": "第 16–20 章·自然权利即力量、民主国家与思想言论自由",
+          "title": "《神学政治论》第 16–20 章·自然权利即力量、民主国家与思想言论自由",
+          "location": "TTP Capp. 16–20（G III/189–247；重点 Cap. 16, Cap. 20）",
+          "text": "第 16 章把《伦理学》自然主义直接引入政治法权：自然万物（从大鱼吞小鱼到人类理性或欲望行动）的“自然权利”（jus naturale）延伸得和它的现实“力量”（potentia）一样远（G III/189）。正因人类独居脆弱而渴求合作保全，人们合意让渡公共行动裁量权建立国家；而“民主政体”最接近自然自由，因为人人皆把部分权力交予全员共同体而非单个暴君，无人成为他人奴隶（G III/193–195）。终章第 20 章打出近代自由主义最嘹亮的号角：没有任何人能够真正把“自己的判断思考能力”转让给主权者；剥夺言论自由只会将诚实异议逼成伪善与叛乱，因此“国家的真正目的乃是自由（Finis ergo reipublicae revera libertas est，G III/241）”。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1669_5.pdf",
+          "readingNote": {
+            "title": "精读要点：从“自然权利即力量”反超霍布斯，为什么在斯宾诺莎处暴君反而更脆弱？",
+            "summary": "霍布斯令主体签契约后彻底丧失反抗权利，斯宾诺莎却指出凡压迫激怒民众、削弱共同体心力的暴政正是在削弱主权者自身的“现实权利”。",
+            "location": "TTP Cap. 16（G III/189–196）; Cap. 20（G III/239–247）",
+            "closeReading": "联系斯宾诺莎在《第 50 封信》致亚里格·耶勒斯的名言读第 16 与 20 章至关重要：“我与霍布斯在政治上的区别，在于我始终完整保全自然权利（naturale jus semper sartum tectum conservo）”。在契约之后，主权者对臣民的权利仍然严格受限于他“实际上能令人顺从而不致集体反叛”的理性治理力；一旦君主企图控制思想、强迫人违背内心真实判断说谎，民众自然产生怨愤与反抗冲动——而这恰恰是自然权利对暴力越界的自动反制。",
+            "sources": [
+              {
+                "label": "SEP · Spinoza's Political Philosophy §3–5",
+                "url": "https://plato.stanford.edu/entries/spinoza-political/"
+              },
+              {
+                "label": "Early Modern Texts · TTP Ch. 17–20",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1669_5.pdf"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "spinoza:work:ethics",
       "title": "伦理学",
-      "aliases": [],
+      "aliases": [
+        "依几何学次序证明的伦理学",
+        "Ethica Ordine Geometrico Demonstrata"
+      ],
       "year": "1677（身后出版）",
       "maturity": "deep",
-      "description": "西方哲学史上最严密瑰丽的公理化杰作，从唯一实体形而上学直贯心灵平行论、情感动力学与理智解放。",
-      "edition": "五部几何公理式证明：论神、论心灵、论情感、论奴役、论自由",
-      "source": "https://earlymoderntexts.com/assets/pdfs/spinoza1665.pdf",
-      "readingNote": null,
+      "description": "西方哲学史上最严密冷峻而又饱含精神解放热情的几何公理化杰作。全书五部如同一座首尾贯通的逻辑水晶宫，从神即自然的唯一实体形而上学出发，经由心身平行论与三种知识、自我保存努力（conatus）与情感力学，直抵人如何摆脱激情奴役而获致“对神的理智之爱”的内在自由与至福。",
+      "edition": "五部（E1–E5，含定义、公理、命题 p、证明 d、推论 c、附释 s；G II/45–308）",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1665.pdf",
+      "catalog": "https://plato.stanford.edu/entries/spinoza/",
+      "readingNote": {
+        "title": "全书导读：为何用“点线面三角”的几何体裁来写伦理学与情感？",
+        "summary": "“依几何学次序”（more geometrico）绝不只是枯燥的排版外衣，而是破除目的论幻想、正视存在必然因果的理性治疗术。",
+        "location": "Ethica Partes I–V（G II/45–308）",
+        "closeReading": "许多读者初遇第一部密集的“定义—公理—命题”往往生畏，实则最鲜活的斯宾诺莎全在各部“序言”、“附录”与核心“附释”（Scholia）之中：他在 E1 附录撕破人类自以为宇宙中心的目的论自恋；E2p13 后嵌入简明物体物理学以充实心身对应基础；E3 序言冷峻宣布“我将像考察线、面和立体那样考察人的行为和欲望”；E4 刻画理性联合的自由共同体；E5 末句凝练收束“一切卓越之物皆既艰难又稀少”。",
+        "sources": [
+          {
+            "label": "SEP · Baruch Spinoza §2–3",
+            "url": "https://plato.stanford.edu/entries/spinoza/"
+          },
+          {
+            "label": "Early Modern Texts · Ethics",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1665.pdf"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "spinoza:work:ethics:sec:part1",
           "kind": "volume",
-          "name": "第一部·论神（唯一实体）",
-          "title": "《伦理学》第一部·论神（唯一实体）",
-          "location": "E1p1–p36及附录",
-          "text": "从定义与公理推导出唯有唯一无限实体“神即自然”，万物皆是其内在样态；附录痛批人类中心主义的目的论幻觉。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第一部·论神（唯一实体与反目的论）",
+          "title": "《伦理学》第一部·论神（唯一实体与反目的论）",
+          "location": "E1 Def.1–8, Ax.1–7, E1p1–p36 及附录（G II/45–83）",
+          "text": "由“自因”（causa sui，其本质即包含存在）与“实体”（在自身内并通过自身被认识之物）出发，经由“两实体不能具有相同属性”（E1p5）与“实体的存在属于其本性”（E1p7），斯宾诺莎严密推进至全书核心炸弹：除神之外，没有任何实体能够存在或被设想（E1p14）；“一切存在者皆在神内，离神无物能存在亦不能被设想”（E1p15）。神并非在世界之外挑三拣四的人格造物主，而是作为“能产自然”（Natura naturans）与“所产自然”（Natura naturata）内在必然地展开无穷样态（E1p18, p29, p33）。第一部“附录”（G II/77–83）痛陈无知人类因见自己为利益行动便误以为自然界与诸神亦按目的论为人预备万物，当遇地震瘟疫又托辞“神意不可测”躲入“无知避难所”。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1665part1.pdf",
+          "readingNote": {
+            "title": "精读要点：“神即自然”究竟是无神论、泛神论还是“内在必然论”？",
+            "summary": "重点分辨 E1p15 与 E1p29 附释中“能产自然”与“所产自然”的垂直内在层级，以及无限样态与有限样态的关系。",
+            "location": "E1p11, E1p14–18, E1p29s, E1 Appendix（G II/52–83）",
+            "closeReading": "18 世纪德国“泛神论之争”至当代分析哲学围绕第一部持续争辩两项核心问题：1）“属性（attributum）客观实在论 vs 主观理智论”——究竟思维与广延客观构成本体之本质，还是仅仅是理智所认识到的外观？E1d4、E1p10 及德勒兹“表现论”多倾向实体真正拥有无限多实际表达的属性；2）斯宾诺莎究竟是主张一切事态皆逻辑必然的极端“必然论者”（E1p33：事物绝不可能按任何别的方式被神产生），还是为无限因果链内部的相对偶然留出分析区分（E1p33s1）？",
+            "sources": [
+              {
+                "label": "SEP · Spinoza's Modal Metaphysics",
+                "url": "https://plato.stanford.edu/entries/spinoza-modal/"
+              },
+              {
+                "label": "SEP · Baruch Spinoza §2",
+                "url": "https://plato.stanford.edu/entries/spinoza/"
+              }
+            ]
+          }
         },
         {
           "id": "spinoza:work:ethics:sec:part2",
           "kind": "volume",
-          "name": "第二部·心灵本质与三种知识",
-          "title": "《伦理学》第二部·心灵本质与三种知识",
-          "location": "E2p1–p49",
-          "text": "确立“观念的秩序与联系同于事物的秩序与联系”（心身平行论），区分想象意见、理性共同概念与直觉真知。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第二部·心灵平行论、物理插曲与三种知识",
+          "title": "《伦理学》第二部·心灵平行论、物理插曲与三种知识",
+          "location": "E2p1–p49（重点 E2p7, p13 及物理小论, p40s2, p49；G II/84–136）",
+          "text": "第 1–2 命题确立思维与广延同为神的无限属性；第 7 命题宣告全书认识论与心灵哲学公理：“观念的秩序和联系与事物的秩序和联系是相同的”（E2p7），并在附释阐明“思维的实体与广延的实体就是那同一实体”。据此第 11–13 命题界定人类心灵乃“实际存在之人类身体的观念”——人之心与身不是两个碰击交战的异质物体，而是同一自然个体的两面表达。第 13 命题后专插“物体小论”（公理与引理 1–7）以运动与静止比例说明复杂有机个体维持统一之理。第 40 命题附释 2 将知识划分为：（1）源于碎片感官经验与符号联想的“意见或想象”（谬误唯一来源）；（2）源于万物共享之共同概念（notiones communes）的“理性”（必然真）；（3）从神之属性充足观念直贯事物本质的“直观知识”（scientia intuitiva）。末二命题彻底否决笛卡尔“无限自由意志悬置判断”说，主张“意志与理智是同一回事”（E2p49c）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1665part2.pdf",
+          "readingNote": {
+            "title": "精读要点：为什么错误只是一种“匮乏”，以及笛卡尔式“怀疑”的不可能性？",
+            "summary": "每个观念既然在存在上皆有其自身肯定性，错误便绝非绝对荒谬的实体，而只是缺少完整因果上下文的“残缺观念”。",
+            "location": "E2p7, E2p13s, E2p35s, E2p40s2, E2p49s（G II/89–136）",
+            "closeReading": "留意 E2p35s 太阳距离的著名例证：即便天文学家已经通过理智（第二类知识）知道太阳其实比地球大两百多倍，我们肉眼看太阳依然“看起来只有两百步远、像个小圆盘”！错误不在那个感官身体意象本身，而在于缺少纠正它的其余观念。同理，E2p49 彻底反驳笛卡尔“我可以任意对清楚明白的观念说不，甚至怀疑一切”：在心灵之中根本没有独立于观念自身肯定力之外的悬浮“意志能力”——观念一旦呈现在心灵中，若无更强的矛盾观念压倒它，它自身就天然带着信念肯定。",
+            "sources": [
+              {
+                "label": "SEP · Spinoza's Epistemology and Philosophy of Mind",
+                "url": "https://plato.stanford.edu/entries/spinoza-epistemology-mind/"
+              },
+              {
+                "label": "Early Modern Texts · Ethics Part II",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1665part2.pdf"
+              }
+            ]
+          }
         },
         {
-          "id": "spinoza:work:ethics:sec:part3-5",
+          "id": "spinoza:work:ethics:sec:part3",
           "kind": "volume",
-          "name": "第三至五部·情感动力学与理智自由",
-          "title": "《伦理学》第三至五部·情感动力学与理智自由",
-          "location": "E3–E5",
-          "text": "像研究点线面一样解剖人类爱恨嫉妒与自我保存努力，最终阐明借充分理智认识必然性以通向内心澄明自由。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第三部·努力（Conatus）与情感几何动力学",
+          "title": "《伦理学》第三部·努力（Conatus）与情感几何动力学",
+          "location": "E3 Praef., E3p1–p59 及情感总定义（G II/137–204；重点 E3p6–11）",
+          "text": "序言（G II/137–138）犀利批判历代哲人把人类当成“自然大王国之中的独立小王国”（imperium in imperio），立誓既不嘲笑也不痛哭或憎恶人类激情，而只用分析几何线面的冷静尺度去理解它们。第 1–3 命题区分“主动行动”（源于自身本性的充分原因）与“被动受苦”（部分源于外因的不充分观念）。第 6–7 命题树立存在与心理学第一动力原则：“每一事物就其自身力量而言，皆努力（conatur）在自己的存在中保持下去；而每一事物用以保持自身存在的这种努力，无非就是该事物的现实本质（actualis essentia）”（E3p6–7）。当身体活动力增进或受阻时，心灵随之涌现“快乐”（laetitia）与“痛苦”（tristitia），连同觉知到自身的努力即为“欲望”（cupiditas）——据此仅凭三原情与模仿联想便推演出爱、恨、妒忌、傲慢、悲悯乃至后悔等四十八种精细情感定义。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1665part3.pdf",
+          "readingNote": {
+            "title": "精读要点：从“善导致欲望”到“因为渴望所以才称之为善”（E3p9s）的革命颠倒",
+            "summary": "不是存在某种先验客观之善吸引欲望，而是每个存在者内在的 conatus（欲望努力）规定了何物对它意味着善与恶。",
+            "location": "E3p6–11, E3p9s, E3p59 及情感定义（G II/146–198）",
+            "closeReading": "E3p9 附释（G II/148）写下了伦理学史上堪比哥白尼转向的断语：“我们之所以努力、意欲、渴望或追求某物，绝非因为我们判断它是善的；相反，我们之所以判断一件事物是善的，正是因为我们努力、意欲、渴望并追求它。”这直接清除了经院与柏拉图式悬在人头上方的抽象目的引力；同时，第 27 命题“情感模仿”（若与我们同类之物经历某种情感，我们便会不由自主地生出相似情感）精准剖析了同情、嫉妒与群氓狂热的社会心理机制。",
+            "sources": [
+              {
+                "label": "SEP · Spinoza's Psychological Theory",
+                "url": "https://plato.stanford.edu/entries/spinoza-psychological/"
+              },
+              {
+                "label": "Early Modern Texts · Ethics Part III",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1665part3.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "spinoza:work:ethics:sec:part4",
+          "kind": "volume",
+          "name": "第四部·人类奴役、理性协作与“自由人”",
+          "title": "《伦理学》第四部·人类奴役、理性协作与“自由人”",
+          "location": "E4 Praef., E4p1–p73 及附录（G II/205–276；重点 E4p7, p18s, p35–37, p67）",
+          "text": "将“人无力控制和约束情感的处境”命名为“奴役”（servitus）。序言指出“善与恶”并非物自身内在性质，而是以我们构想的人性模范（exemplar）为参照的比较概念：凡确知有助于保存自身力量的即为善，反之即为恶（G II/208–209）。第 7 命题提出全书最现实的心理学规律：“任何情感都不能被遏制或消除，除非借助另一种与它相反且比它更强烈的情感”（因此抽象的“知道什么是对的”绝敌不过当下的强烈诱惑，E4p14–17）。但理性并非冷漠自私：第 18 命题附释与第 35–37 命题强力证明，在理性指引下“对人最有益的莫过于人”（Hominem homini Deum esse，“人对人是上帝”），众人结合为单一心智共同追求唯一可无穷共享的知识至善，远非你争我夺的名利可比。第 67 命题留下千古名句：“自由人最少想到死；他的智慧不是对死亡的沉思，而是对生命的沉思。”",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1665part4.pdf",
+          "readingNote": {
+            "title": "精读要点：从奥维德“明知至善却趋劣行”到理性的社会合作基础",
+            "summary": "为什么合理利己的 conatus 不会引出霍布斯式的丛林猜忌，反而证明“理性的人永远诚实守信（E4p72）”并热切渴望他人同样理性？",
+            "location": "E4 Praef., E4p7, p18s, p35–37, p67, p72（G II/205–265）",
+            "closeReading": "第四部回应了近代伦理学最核心的难题——“自我保存的利己动力学如何生出无私合作道德”。斯宾诺莎的论证（E4p35–37）极其明快：两个同样按自然规律与共同理性生活的人在实质上没有任何利益冲突，反而彼此如两份理性心力相加使各自存在能力倍增；反之，嫉妒与争夺只发生于被混乱想象（金钱、虚荣等有限零和物品）奴役之时。值得注意的是，E4p50（怜悯对智者本身无益）、E4p54（忏悔不是德性）等犀利“反感伤”命题日后极大地折服了尼采。",
+            "sources": [
+              {
+                "label": "SEP · Baruch Spinoza §3.3",
+                "url": "https://plato.stanford.edu/entries/spinoza/"
+              },
+              {
+                "label": "Early Modern Texts · Ethics Part IV",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1665part4.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "spinoza:work:ethics:sec:part5",
+          "kind": "volume",
+          "name": "第五部·理智之力、心灵永恒与对神的理智之爱",
+          "title": "《伦理学》第五部·理智之力、心灵永恒与对神的理智之爱",
+          "location": "E5 Praef., E5p1–p42（G II/277–308；重点 E5p3, p6, p23, p32–42）",
+          "text": "序言（G II/277–280）先严厉批判斯多葛派与笛卡尔鼓吹靠松果腺训练就能绝对主宰激情的“意志全能说”，随即转入真实有效的理智疗愈路径：只要心灵对一种被动情感形成“清楚明白（充分）的观念”，把爱恨的焦点从狭隘偶发的外物剥离出来、放在“在永恒的形式下”（sub specie aeternitatis）的宇宙必然因果之中，那种令人疯狂煎熬的被动痛苦便即时消退（E5p3, p6）。在后半部极为幽深神秘的 E5p21–42 中，斯宾诺莎虽坚持记忆与想象随肉体毁灭而消逝，却提出“人类心灵不可能随同身体绝对毁灭，而总有某种永恒之物留存”（E5p23）：借由第三类直观知识把握自身与万物内在必然性地存于神内，便涌流着超越时间生灭的“对神的理智之爱”（amor Dei intellectualis，E5p32–36），并以全书至高洞见收尾：“幸福并非德性的奖赏，幸福本身就是德性”（E5p42）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1665part5.pdf",
+          "readingNote": {
+            "title": "精读要点：E5p23“心灵永恒留存某物”与前四部心身严格平行的巨大张力",
+            "summary": "第五部后半段究竟是斯宾诺莎对“灵魂不朽”做出隐秘而严密的几何转化，还是整部《伦理学》最晦暗的体系裂隙？",
+            "location": "E5p3–6, E5p23, E5p32–36, E5p42（G II/281–308）",
+            "closeReading": "关于 E5p21–40 是斯宾诺莎学界争议最炽烈之地：如果第二部确立“心灵只是身体之观念”，一旦有形的个体身体死后腐坏消解，何以 E5p23 竟说“心灵仍有某种永恒部分余留”？主要阐释路径有三：1）严密逻辑解——“永恒”（aeternitas）在斯宾诺莎处绝不等于“死后时间的无限绵延”（sempiternitas），而是指作为上帝永恒属性下那份“以真理必然性构想身体的永恒本质”（故只关乎当下的真知密度）；2）早期阿维罗伊—犹太理智永恒观遗绪；3）纳德勒（Nadler）等强调这正是激励人无惧死亡、不求来世赏罚的理性至福境界（E5p41–42）。",
+            "sources": [
+              {
+                "label": "SEP · Baruch Spinoza §3.4",
+                "url": "https://plato.stanford.edu/entries/spinoza/"
+              },
+              {
+                "label": "Early Modern Texts · Ethics Part V",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1665part5.pdf"
+              }
+            ]
+          }
         }
       ]
+    },
+    {
+      "id": "spinoza:work:political-treatise",
+      "title": "政治论",
+      "aliases": [
+        "Tractatus Politicus",
+        "TP"
+      ],
+      "year": "1675–1677（未竟，身后出版）",
+      "maturity": "guided",
+      "description": "斯宾诺莎晚年遗稿（撰至第 11 章民主制中途辞世）。比《神学政治论》更彻底贯彻政治现实主义，明确赞誉“最敏锐的马基雅维利”，弃用假想社会契约，而直接从人类情感力学出发精密设计君主制、贵族制与民主制的制度制衡规则。",
+      "edition": "十一章未竟（G III/273–360 / Curley II 503–604）",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/spinoza1675.pdf",
+      "catalog": "https://plato.stanford.edu/entries/spinoza-political/",
+      "readingNote": null,
+      "sections": []
     }
   ]
 }

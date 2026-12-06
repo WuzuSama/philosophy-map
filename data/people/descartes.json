@@ -13,37 +13,86 @@
   "era": "modern",
   "domain": "epistemology",
   "maturity": "deep",
-  "summary": "近代哲学的伟大奠基者与解析几何发明人。笛卡尔正面迎击蒙田式怀疑论危机，借梦境与恶魔假设将怀疑推向极限，在“我思故我在”处找到不可动摇的第一阿基米德点，确立主体意识与心身二元论，彻底改写此后三百年哲学议程。",
+  "summary": "近代哲学的主体性奠基者、解析几何发明人与机械论自然哲学巨擘。面对文艺复兴皮浪主义怀疑危机与经院亚里士多德目的论瓦解，笛卡尔借系统性方法怀疑推至“恶魔假设”，在“我思，故我在”中确立不可动摇的认识起点，随后凭清楚明白观念与善意上帝担保重建数学物理学的客观基础，以心灵实体与广延实体实在二分开启近代心身与自由论争。",
+  "scopeNote": "早期《指导心灵的规则》（约 1628，未竟）侧重直观与演绎方法；中期《谈谈方法》（法文，1637）与《第一哲学沉思集》（拉丁文及《七组反驳与答辩》，1641）树立“第一哲学”形而上学地基；《哲学原理》（1644）重编体系并详述自然定律；晚年因与伊丽莎白公主通信追问心身交融而写就《灵魂的激情》（1649）。",
   "source": "https://plato.stanford.edu/entries/descartes/",
+  "additionalSources": [
+    {
+      "label": "SEP · Descartes' Epistemology",
+      "url": "https://plato.stanford.edu/entries/descartes-epistemology/"
+    },
+    {
+      "label": "SEP · Descartes' Physics",
+      "url": "https://plato.stanford.edu/entries/descartes-physics/"
+    },
+    {
+      "label": "SEP · Descartes' Ethics",
+      "url": "https://plato.stanford.edu/entries/descartes-ethics/"
+    },
+    {
+      "label": "SEP · Elisabeth, Princess of Bohemia",
+      "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+    }
+  ],
+  "corpus": {
+    "note": "笛卡尔拉丁文与法文著作通行以 Charles Adam 与 Paul Tannery 合编十二卷《笛卡尔全集》（Oeuvres de Descartes，简称 AT，1897–1913，Vrin 1996 修订版）卷号与页码引证：AT VI 收录《谈谈方法》，AT VII 收录《第一哲学沉思集》正文（pp. 1–90）及七组反驳与答辩，AT VIII-1 收录拉丁本《哲学原理》（AT IX-B 为法译本），AT X 收录《指导心灵的规则》，AT XI 收录《灵魂的激情》；标准英译通行 Cottingham、Stoothoff、Murdoch（CSM I–II）与 Kenny 编通信集（CSMK III）。",
+    "references": [
+      {
+        "label": "SEP · René Descartes 主条目",
+        "url": "https://plato.stanford.edu/entries/descartes/"
+      },
+      {
+        "label": "SEP · Descartes' Life and Works",
+        "url": "https://plato.stanford.edu/entries/descartes-works/"
+      },
+      {
+        "label": "Early Modern Texts · Descartes 著作全译",
+        "url": "https://www.earlymoderntexts.com/authors/descartes"
+      }
+    ]
+  },
   "keywords": [
     "方法怀疑",
     "我思故我在",
     "心身二元论",
-    "清楚明白"
+    "清楚明白",
+    "广延物质"
   ],
   "themes": [
     {
       "id": "descartes:theme:doubt-cogito",
       "title": "方法怀疑与“我思故我在”",
-      "guide": "系统悬置感官、梦境甚至数学真理（恶魔假设），却发现“我正在怀疑”这一思想活动本身不可怀疑——“我思，故我在”成为全部确定知识的坚实起点。",
+      "guide": "针对蒙田与皮浪怀疑论掀起的确定性危机，以悬置旧见为工具，逐层剥离感官错觉、梦境混淆乃至全能“恶魔假设”；越过一切可疑内容后，发现连受欺骗的怀疑行动本身也预设着一个正在思想的我——“我在，我存在”由此成为第一哲学不可动摇的阿基米德点。",
       "workIds": [
+        "descartes:work:rules",
         "descartes:work:discourse",
         "descartes:work:meditations"
       ]
     },
     {
       "id": "descartes:theme:clear-distinct-god",
-      "title": "清楚明白准则与上帝担保",
-      "guide": "以完美存在观念推出善意上帝绝不欺骗人类，从而消除“笛卡尔循环”阴影，重新确立理性清晰观念与外部物质世界的可靠实在性。",
+      "title": "清楚明白准则、错误来源与上帝担保",
+      "guide": "把“凡我清楚明白地领会者皆真”定为真理总则，进而借无限完满观念的因果论证与本体论证明证实非欺骗者上帝存在，将“科学的确定知识”（scientia）从“笛卡尔循环”的指责中解脱；同时将判断谬误归因于人类无限自由意志急于越出有限理智边界贸然赞同。",
       "workIds": [
+        "descartes:work:discourse",
         "descartes:work:meditations",
         "descartes:work:principles"
       ]
     },
     {
+      "id": "descartes:theme:method-physics",
+      "title": "普遍数学方法、广延物质与机械论自然观",
+      "guide": "从《规则》的直观演绎与《谈谈方法》四条准则出发，以“哲学之树”把形而上学根基接入物理学树干：彻底驱逐经院“实体形式”与目的因，将物体本质还原为纯粹几何广延，据此否定虚空存在，确立惯性与运动量守恒定律，并将动物与人体生理一律视为精巧自动机。",
+      "workIds": [
+        "descartes:work:rules",
+        "descartes:work:discourse",
+        "descartes:work:principles"
+      ]
+    },
+    {
       "id": "descartes:theme:mind-body",
-      "title": "心身实体二元论与机械自然观",
-      "guide": "将宇宙划分为“思维实体”（心灵，无广延）与“广延实体”（物质，纯几何机械运动），为近代数学物理学扫清目的论残余，同时留下著名的心身交互难题。",
+      "title": "心身实在区分、紧密结合与“高尚宽宏”",
+      "guide": "《第六沉思》依清楚明白观念证明能思心灵与广延身体为两类彼此独立、绝不依附对方的实体，但痛感、饥渴等经验又显明二者“紧密混合为一”，引发伊丽莎白公主关于“无广延心灵如何推动肉体”的致命诘难；晚年《灵魂的激情》转而细究松果腺与动物精气机制，并确立驾驭情感、珍重自由决断的最高德性“高尚宽宏”（générosité）。",
       "workIds": [
         "descartes:work:meditations",
         "descartes:work:passions",
@@ -55,102 +104,481 @@
     {
       "from": "descartes:theme:doubt-cogito",
       "to": "descartes:theme:clear-distinct-god",
-      "label": "走出唯我论",
-      "note": "确立“我思”后，需凭上帝不欺骗的担保从主观确定性迈向客观世界真理。"
+      "label": "真理升格",
+      "note": "先在“我思”中提取清楚明白的内在尺度，再以上帝非欺骗者将当下直觉的确定性保障为永恒不变的科学知识。"
+    },
+    {
+      "from": "descartes:theme:clear-distinct-god",
+      "to": "descartes:theme:method-physics",
+      "label": "哲学之树",
+      "note": "上帝的不变性直接担保了物体广延之外在实在与自然运动量守恒法则，从而为数学化机械物理学奠基。"
     },
     {
       "from": "descartes:theme:clear-distinct-god",
       "to": "descartes:theme:mind-body",
-      "label": "实体划分",
-      "note": "凭清楚明白的理智概念，推出心灵与身体是彼此独立的两种实体。"
+      "label": "实体区分",
+      "note": "上帝的全能与清楚明白观念共同保证：我能清晰分离地领会心灵与身体，意味着二者在实在上确可分离。"
+    },
+    {
+      "from": "descartes:theme:method-physics",
+      "to": "descartes:theme:mind-body",
+      "label": "医学与德性",
+      "note": "机械论物理学把人体视作自我运转的精微机器，既解释“动物自动机”，又在《灵魂的激情》中成为调理情感与修养“高尚宽宏”的生理基础。"
     }
   ],
   "works": [
     {
-      "id": "descartes:work:discourse",
-      "title": "谈谈方法",
-      "aliases": [],
-      "year": "1637",
+      "id": "descartes:work:rules",
+      "title": "指导心灵的规则",
+      "aliases": [
+        "Regulae ad directionem ingenii"
+      ],
+      "year": "约1628（1701身后出版）",
       "maturity": "guided",
-      "description": "以法文写就的近代理性宣言，提出四条方法规则、临时道德准则以及著名的“我思，故我在”。",
-      "source": "https://earlymoderntexts.com/assets/pdfs/descartes1637.pdf",
+      "description": "笛卡尔早期未竟的方法论纲领（计划三十六条，仅存二十一条），以“直观”（intuitus）与“演绎”（deductio）为基础建立打破经院学科壁垒的“普遍数学”（mathesis universalis）探索法。",
+      "edition": "Rule 1–21（AT X 359–469 / CSM I 9–78）",
+      "source": "https://www.earlymoderntexts.com/authors/descartes",
+      "catalog": "https://plato.stanford.edu/entries/descartes-method/",
       "readingNote": null,
       "sections": []
     },
     {
+      "id": "descartes:work:discourse",
+      "title": "谈谈方法",
+      "aliases": [
+        "方法谈",
+        "Discours de la méthode"
+      ],
+      "year": "1637",
+      "maturity": "deep",
+      "description": "以明晰通俗法文写就的近代思想自传与科学总序（原为《折光学》《气象学》《几何学》三篇科学论著的导言），提出方法四规则、临时道德准则、“我思，故我在”以及令人类成为“自然的主人与占有者”的现代实践蓝图。",
+      "edition": "六部（AT VI 1–78 / CSM I 111–151）",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/descartes1637.pdf",
+      "catalog": "https://plato.stanford.edu/entries/descartes-works/",
+      "readingNote": {
+        "title": "全书导读：从书本怀疑走向改造自然的新理性宣言",
+        "summary": "笛卡尔特意不用学院拉丁文而用法文面向公众写作，旨在把几何推理的清晰精神注入日常实践与自然科学。",
+        "location": "AT VI 1–78（六部）",
+        "closeReading": "全篇兼具智力自传与方法纲领二重性格：第 1–2 部拆解传统经院人文教育、拟定著名的方法四规则，并将自身定位为“独自推倒旧屋重建居所”的理性建筑师；第 3–4 部在拆屋重建期间先搭起“临时道德”栖身棚屋，继而简明推演出“我思故我在”（Je pense, donc je suis）与上帝及灵魂不灭；第 5–6 部转向未刊《世界论》大纲，对比人类语言理性与动物机械构造，把科学研究目的明确指向增进健康与人类福祉的实用技艺。",
+        "sources": [
+          {
+            "label": "SEP · René Descartes §1–3",
+            "url": "https://plato.stanford.edu/entries/descartes/"
+          },
+          {
+            "label": "Early Modern Texts · Discourse on the Method",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1637.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "descartes:work:discourse:sec:part1-2",
+          "kind": "chapter",
+          "name": "第一至二部·经院反思与方法四规则",
+          "title": "《谈谈方法》第一至二部·经院反思与方法四规则",
+          "location": "AT VI 1–22",
+          "text": "第 1 部以讽刺笔调回忆在拉弗莱什学院修习文学、修辞、数学与哲学的经历：唯独数学凭借“理由的确定性与自明性”令人信服，其余哲学则因名家众说纷纭而缺乏稳固地基，遂立志舍弃故纸而读“世界这本大书”。第 2 部借 1619 年冬日暖室沉思提出方法四规则（AT VI 18–19）：（1）绝不盲从，唯有“清楚明白”呈现于心灵、毫无可疑者方才接纳；（2）将每个难题尽可能拆解为最小部分；（3）按从最简单最易认识的事物逐级攀升至复杂对象的秩序思考；（4）全面复核与列举以确保毫无遗漏。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/descartes1637.pdf",
+          "readingNote": {
+            "title": "精读要点：普遍方法论如何冲击文艺复兴人文主义？",
+            "summary": "笛卡尔以“清晰自明性”衡量一切知识，把历史、修辞与语言学降为无助于确立真理的记忆消遣，日后招致维科猛烈反击。",
+            "location": "AT VI 4–22",
+            "closeReading": "注意第 2 部开篇“一人独建城市胜于众人拼凑古城”的建筑隐喻（AT VI 11–13），这集中表达了笛卡尔反传统个人主义认识论的野心；同时四条规则刻意舍弃亚里士多德繁冗的三段论规则（“三段论只能向别人解释已知之事，不能发现未知真理”），改以解析几何式的“直觉分解 + 演绎重组”统摄一切理性探究。",
+            "sources": [
+              {
+                "label": "SEP · Descartes' Method",
+                "url": "https://plato.stanford.edu/entries/descartes-method/"
+              },
+              {
+                "label": "Early Modern Texts · Discourse Parts I–II",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1637.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "descartes:work:discourse:sec:part3-4",
+          "kind": "chapter",
+          "name": "第三至四部·临时道德与“我思故我在”",
+          "title": "《谈谈方法》第三至四部·临时道德与“我思故我在”",
+          "location": "AT VI 22–40",
+          "text": "在实行全面方法怀疑之前，第 3 部谨慎拟定三四条“临时道德准则”（morale par provision，AT VI 22–28）：服从本国法律风俗并采取稳健适度意见、一旦择定便果决坚持到底（如迷失森林者走直线）、力求克服自己而非改变命运与世界秩序、终生致力培养理性追求真理。第 4 部迅速缩微演练后来《沉思集》的核心推理（AT VI 31–40）：既然感官会欺骗、几何推演有时亦出错且梦境与清醒难分，唯有“我这样思考着的主体必然是某种存在”（Je pense, donc je suis / Cogito, ergo sum）无可动摇；由此界定我只是一个“以思想为全部本质、存在不依赖任何地点与物质之实体”，并借“无限完满观念绝不可能出于有限不完满的我”证明至善上帝存在。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/descartes1637.pdf",
+          "readingNote": {
+            "title": "精读要点：“临时道德”到底是权宜之计还是隐含终极伦理？",
+            "summary": "第 3 部“克服自己而非命运”带有浓厚晚期斯多葛印记，而第 4 部尚未引入“恶魔假设”，推论相对简略。",
+            "location": "AT VI 22–40（临时道德 22–28；我思 32–33）",
+            "closeReading": "留意两处文本演进：1）临时道德的第 3 条“宁可克制欲望而不要期望世界合乎己意”几乎逐字呼应爱比克泰德与塞涅卡，笛卡尔后来在 1645 年致伊丽莎白公主的信中将其直接改造为“完美道德”（morale définitive）基础；2）第 4 部写“我思，故我在”使用“donc”（所以），曾令部分读者误以为这是省略了“凡思考者皆存在”大前提的三段论，因此在《沉思集》中笛卡尔刻意避开此格式而重申直觉确定性。",
+            "sources": [
+              {
+                "label": "SEP · Descartes' Ethics §2",
+                "url": "https://plato.stanford.edu/entries/descartes-ethics/"
+              },
+              {
+                "label": "SEP · Descartes' Epistemology",
+                "url": "https://plato.stanford.edu/entries/descartes-epistemology/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "descartes:work:discourse:sec:part5-6",
+          "kind": "chapter",
+          "name": "第五至六部·机械生理、人兽之分与自然之主",
+          "title": "《谈谈方法》第五至六部·机械生理、人兽之分与自然之主",
+          "location": "AT VI 40–78",
+          "text": "第 5 部概述因伽利略被判软禁而暂缓出版的《世界论》与《人论》核心：假想上帝在虚空混沌中只按自然运动定律即可演化出恒星、行星与血液循环的人体机器（详述哈维血液循环与心脏热动力机制）；并在 AT VI 56–59 提出区分人类与纯粹“动物自动机”的著名双重语言与普遍理性测试：纵使精密机器或鹦鹉能按预设机关发声，却绝不可能随机应变地组织合理回答。第 6 部解释延后刊行物理学的原因，宣称新实践哲学将替代空谈思辨，令人类借认识火水空气星辰之力而成为“自然的主人与占有者”（maîtres et possesseurs de la nature，AT VI 62），尤期延长健康与寿命。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/descartes1637.pdf",
+          "readingNote": {
+            "title": "精读要点：动物机械论与图灵测试的思想先声",
+            "summary": "创造性地将“创新型语言交流能力”和“跨领域通用理性”确立为不可由物理机械模拟的理性心灵标志。",
+            "location": "AT VI 55–63（人兽双测试 56–59；自然之主 62）",
+            "closeReading": "第 5 部末尾（56–59）堪比哲学史上最早的“非物理主义心智判准”：1）语言表达的无限创造性与语境适应力；2）面对任意陌生情境的普遍问题解决能力（区别于动物/机器依赖固定器官配置的局部特长，如时钟报时胜过人类却全无理智）。同时，AT VI 62“成为自然的主人与占有者”不仅宣告近代科学技治主义兴起，更常被现代生态哲学与法兰克福学派追认为主客统治自然观的经典源头。",
+            "sources": [
+              {
+                "label": "SEP · René Descartes §6",
+                "url": "https://plato.stanford.edu/entries/descartes/"
+              },
+              {
+                "label": "Early Modern Texts · Discourse Parts V–VI",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1637.pdf"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "descartes:work:meditations",
       "title": "第一哲学沉思集",
-      "aliases": [],
+      "aliases": [
+        "沉思集",
+        "Meditationes de Prima Philosophia"
+      ],
       "year": "1641",
       "maturity": "deep",
-      "description": "近代认识论与形而上学圣经，以第一人称六日沉思逐步展开彻底怀疑、我思确证、上帝证明、错误根源与心身区分。",
-      "edition": "六篇沉思 + 七组反驳与答辩（含霍布斯、阿尔诺、伽桑狄）",
-      "source": "https://earlymoderntexts.com/assets/pdfs/descartes1641.pdf",
-      "readingNote": null,
+      "description": "近代形而上学与认识论的奠基圣经。采用第一人称“认识顺序”（analytic order）的六日心灵演练，借极端的恶魔怀疑摧毁感官偏见，依次确立“我在、我存在”、灵魂比身体更易知、善意上帝担保科学客观性、错误自由意志来源以及心身实在区分与紧密交融；附刊当时七组一流哲学家与神学家的尖锐反驳及笛卡尔长篇答辩。",
+      "edition": "六篇沉思（AT VII 17–90）+ 七组反驳与答辩（AT VII 91–561 / CSM II）",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf",
+      "catalog": "https://www.earlymoderntexts.com/assets/pdfs/descartes1642.pdf",
+      "readingNote": {
+        "title": "全书导读：为什么必须读进“六天沉思”的秩序，而非只摘取名言？",
+        "summary": "笛卡尔特意在《第二组答辩》中区分“分析发现顺序”（沉思本身）与“几何综合证明顺序”，坚持只有亲自陪伴沉思者脱离感官才能真正领悟第一哲学。",
+        "location": "AT VII 1–90（正文）及 AT VII 91–561（反驳与答辩）",
+        "closeReading": "全书六篇沉思严密咬合，绝不能断章取义：第一日把读者长年习以为常的感官世界连根拔起；第二日逼入旋涡后发现连受骗者都必先在思维中存在，并用蜂蜡剖析感官实为理智审查；第三日与第五日借助两个截然不同的上帝证明打破唯我论孤岛并回击“笛卡尔循环”；第四日为科学判断划定克制意志边界；第六日方重新迎回外部物体与血肉身体的紧密联合。合刊的七组反驳（霍布斯、阿尔诺、伽桑狄等）更是理解近代思想争端的第一现场。",
+        "sources": [
+          {
+            "label": "SEP · Descartes' Epistemology",
+            "url": "https://plato.stanford.edu/entries/descartes-epistemology/"
+          },
+          {
+            "label": "Early Modern Texts · Meditations",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "descartes:work:meditations:sec:med1",
           "kind": "chapter",
-          "name": "第一沉思·论可以怀疑的事物",
-          "title": "《第一哲学沉思集》第一沉思·论可以怀疑的事物",
+          "name": "第一沉思·梦境论证与“恶魔假设”",
+          "title": "《第一哲学沉思集》第一沉思·梦境论证与“恶魔假设”",
           "location": "AT VII 17–23",
-          "text": "由感官偶骗、梦境难辨层层递进至全能“恶魔假设”，一次性把全部传统信念与外部世界悬置检验。",
-          "editorialPassage": false,
-          "readingNote": null
+          "text": "沉思者决定趁尚有余暇彻底推翻一切既往未经审视的旧信念，从“原则根基”而非逐条排查入手实行普遍怀疑：首先，感官偶在远近视距上欺骗我们（AT VII 18）；其次，即便此时此刻坐于火炉旁手握纸张的鲜明近感，亦无绝对内部标志足以区分清醒与逼真梦境（19）；最后，纵使梦境至少须借用色彩形状等一般元素、且二加三等于五与正方形有四条边看似无论睡醒皆真，假定存在一位既全能又狡诈的“恶意精灵”（genius malignus）存心令我在数理判断上亦自欺受骗，便能强制悬置一切对外部物体及数学真理的习惯赞同（21–23）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf",
+          "readingNote": {
+            "title": "精读要点：方法论怀疑 vs 皮浪主义绝望，以及“画师类比”的层次感",
+            "summary": "怀疑的三级阶梯（感官错误→梦境→恶意精灵/欺骗性上帝）层层加码，最终迫使意志主动对抗长期形成的信念惯性。",
+            "location": "AT VII 17–23",
+            "closeReading": "注意第一沉思的怀疑并非心理病态，亦不同于古代怀疑论止步于悬置安宁：它是“方法论的”（只求筛出绝对不可动摇者）且“实践悬隔的”（AT VII 22 明确声明这不是要怀疑日常生活行动，只关乎真理沉思）。尤为精妙的是从梦境到恶魔之间的“画师类比”（19–20）：梦境即便虚构出人鱼狮鹫，颜料与几何简单本性仍须取自真实，故唯有“欺骗性全能神 / 恶意精灵”假设才能攻破纯粹算术与几何等不依赖存在物体的简单真理。",
+            "sources": [
+              {
+                "label": "SEP · Descartes' Epistemology §3–4",
+                "url": "https://plato.stanford.edu/entries/descartes-epistemology/"
+              },
+              {
+                "label": "Early Modern Texts · Meditation I",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf"
+              }
+            ]
+          }
         },
         {
           "id": "descartes:work:meditations:sec:med2",
           "kind": "chapter",
-          "name": "第二沉思·我思与蜂蜡论证",
-          "title": "《第一哲学沉思集》第二沉思·我思与蜂蜡论证",
+          "name": "第二沉思·“我存在”与蜂蜡论证",
+          "title": "《第一哲学沉思集》第二沉思·“我存在”与蜂蜡论证",
           "location": "AT VII 23–34",
-          "text": "确立“只要我在思想，我就必然存在”；借融化的蜂蜡说明我们对物质广延的把握依赖理智审查而非感官影像，心灵比身体更易认识。",
-          "editorialPassage": false,
-          "readingNote": null
+          "text": "坠入深渊旋涡的沉思者突然触底：即使真有全能骗子倾尽全力欺骗我，若我本身一无所是，他便绝不可能骗到我——因此“我存在，我实有（Ego sum, ego existo）这命题，每次被我说出或心中设想，必然为真”（AT VII 25）。紧接着追问“我是什么”，剥离吃喝行走、身体感官等可被怀疑的传统定义后，唯独“思”（cogitatio——怀疑、理解、肯定、否定、意愿、想象与感觉之意识活动）不可与我分离，故“我严格说来只是在思之物”（res cogitans，27–28）。后半段借蜂蜡遇火融化前后色香味形尽数剧变的实例证明：我们对哪怕一块普通物质的真切把握（它是能容纳无数变化的广延弹性之物），绝非出于感官或想象力，而纯属“唯有心灵才拥有的理智审视”（inspectio solius mentis），从而推翻“物体比心灵更易知”的日常成见（30–34）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf",
+          "readingNote": {
+            "title": "精读要点：第二沉思并未直接证明“灵魂不是身体”，也未用三段论推我思",
+            "summary": "蜂蜡论证的真正靶心不是“世界不存在”，而是反驳亚里士多德经验论“一切知识源于感官、物体比心灵更熟知”。",
+            "location": "AT VII 23–34（“我在” 25；在思之物 27–29；蜂蜡 30–33）",
+            "closeReading": "精读必须守住第二沉思严密的审慎界限：1）AT VII 27 刻意声明“我目前尚未知道那些被我视作‘未知之物’的身体究竟是否真的不同于我，我只谈我知道之物”——心身“实在区分”要到第六沉思才最终证明；2）《第二组答辩》明确强调“我在思考，故我存在”并非靠隐藏三段论大前提推得，而是对当下思维与存在不可分割的直接精神直觉（类似奥古斯丁 Si fallor, sum）；3）蜂蜡论证（30–33）表明每次看清蜂蜡“仍为同一块蜡”，反而加倍确证了能下此理智判断的“心灵本身”更为清楚易知。",
+            "sources": [
+              {
+                "label": "SEP · Descartes' Epistemology §5",
+                "url": "https://plato.stanford.edu/entries/descartes-epistemology/"
+              },
+              {
+                "label": "Early Modern Texts · Meditation II",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf"
+              }
+            ]
+          }
         },
         {
           "id": "descartes:work:meditations:sec:med3-5",
           "kind": "chapter",
-          "name": "第三至五沉思·上帝存在与错误来源",
-          "title": "《第一哲学沉思集》第三至五沉思·上帝存在与错误来源",
+          "name": "第三至五沉思·上帝证明、错误意志论与笛卡尔循环",
+          "title": "《第一哲学沉思集》第三至五沉思·上帝证明、错误意志论与笛卡尔循环",
           "location": "AT VII 34–71",
-          "text": "通过因果与本体论双路径证明至善上帝存在，并将判断错误归因于无限自由意志越过了有限理智的清晰边界。",
-          "editorialPassage": false,
-          "readingNote": null
+          "text": "第三沉思从“我思”的明晰度提炼一般真理准则（凡极其清楚明白领会者皆真），随即悬忧“是否仍有欺骗之神在使我在二加三上亦受骗”（AT VII 35–36）；为此依据“原因中的形式/现实实在必须至少不少于结果观念中的客观表象实在”（40–42），论证我心中“无限完满上帝”这一观念绝非有限的我自身凑合生成，必由真实存在的无限上帝印入我心（“工匠商标论证” 45–52）。第四沉思追问既然上帝至善非欺骗者，我为何仍会犯错？答案落在判断的双重心理机制（56–61）：理智认识虽有限却无错，唯独人类拥有不逊于神的无限“自由意志”（liberum arbitrium），每当意志在理智尚未清楚明白前抢先赞同，错误便即产生。第五沉思先揭示数学广延物体的“真实不变本性”，随即以“存在属于至完满存在者之本质，正如三角形内角和等于两直角”重构本体论上帝证明（65–69），并指出对非欺骗上帝的认识正是全部稳固科学知识（scientia）之最终基石（70–71）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf",
+          "readingNote": {
+            "title": "精读要点：如何拆解第三沉思的“客观实在性”与著名的“笛卡尔循环”？",
+            "summary": "阿尔诺一针见血质问：若上帝存在靠清楚明白的因果原则证成，清楚明白又反过来靠上帝不欺骗担保，岂非循环论证？",
+            "location": "AT VII 34–71（第三沉思 34–52；第四沉思 52–62；第五沉思 63–71）",
+            "closeReading": "理解这三日沉思须掌握两条学术钥匙：1）第三沉思的经院遗产——“客观实在性”（realitas objectiva）在 17 世纪并非“客观物理实在”，而是指观念“作为表象内容所呈现出来的存在等级”，因此无限完满的表象内容须有无限的现实原因（AT VII 40–42）；2）应对阿尔诺“笛卡尔循环”（AT VII 214）的关键见于 36 与 69–70 页及《第二/四组答辩》：人在“当下全神贯注于清楚明白的简单直觉”（如 2+3=5 或“原因必不低于结果”）之时，绝无可能不信其为真（即所谓“心理/认识论不可怀疑的当场明证性”）；人需要上帝担保的是当目光移开、仅仅凭借记忆回想先前结论，或对抗那怀疑究竟自己理性本性是否被恶魔扭曲的“二阶形而上怀疑”时，方能拥有稳固不移的科学体系（scientia，区别于无神论数学家那易受怀疑动摇的孤立确信 persuasio）。",
+            "sources": [
+              {
+                "label": "SEP · Descartes' Epistemology §6–8",
+                "url": "https://plato.stanford.edu/entries/descartes-epistemology/"
+              },
+              {
+                "label": "SEP · Descartes' Ontological Argument",
+                "url": "https://plato.stanford.edu/entries/descartes-ontological/"
+              }
+            ]
+          }
         },
         {
           "id": "descartes:work:meditations:sec:med6",
           "kind": "chapter",
-          "name": "第六沉思·心身实在区分与紧密结合",
-          "title": "《第一哲学沉思集》第六沉思·心身实在区分与紧密结合",
+          "name": "第六沉思·心身实在区分、外物存在与身体教诲",
+          "title": "《第一哲学沉思集》第六沉思·心身实在区分、外物存在与身体教诲",
           "location": "AT VII 71–90",
-          "text": "论证心灵与身体本质分离却在感痛、饥渴中紧密交融，同时引出波希米亚的伊丽莎白公主关于心身因果作用的尖锐质询。",
-          "editorialPassage": false,
-          "readingNote": null
+          "text": "第六沉思完成全书体系合拢。首先区分纯理智（能思千边形）与依赖脑意象的想象力（只能模糊想象五边形），指出想象能力虽非心灵本质所必需，却暗示心灵或许联结着某种身体（AT VII 72–73）。接着在 AT VII 78 给出核心“实在区分论证”：凡我能彼此清晰分开理解的事物，至少能借上帝全能而相互分离存在；既然我清楚明白地领会自己仅仅是无广延之思维物，同时清楚明白地领会物体仅仅是无思维之广延物，则我的心灵与身体在实在上截然有别，纵使没了身体心灵仍可存在。随即凭借“极强烈自然倾向相信感觉观念源自外在物体 + 上帝绝非欺骗者”，重证物质世界实存（79–80）。紧接着在 AT VII 81 提出著名的“舵手与船”反驳：痛苦、饥渴的混杂感受证明心灵绝不像水手仅仅“寄居”船内看着船破，而是与身体极其紧密地交织结合为一；最后以水肿病患幻觉为例，说明感觉天性原是为了保全身心复合体生计、仅在极少物理机制下失真（83–90）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf",
+          "readingNote": {
+            "title": "精读要点：从“能分开想象”到“可分离实体”的模态跨步与“第三概念”张力",
+            "summary": "心身既是两件绝对可分的不相容实体（不可分之思维 vs 可无限分割之广延），又如何在痛觉和意志行动中无缝互动？",
+            "location": "AT VII 71–90（实在区分 78；外物存在 79–80；紧密结合 81–88）",
+            "closeReading": "两处关键学术争论贯穿此后数百年哲学史：1）“模态论证”的有效性——阿尔诺（AT VII 198–204）与当代哲学家常质疑：我对“我是思维物”的认识是否足以构成关于心灵本质的“完整充分知识”（adequate knowledge），还是仅仅把身体特性暂时排除了而已？笛卡尔在答辩中坚称只需对二者各具“完整物性”（complete thing）之领会便足够；2）第 81 页“紧密结合为一体”埋下了后来伊丽莎白公主于 1643 年 5 月信中所直击的核心危机——如果推动必须依靠广延表面接触，毫无广延的心灵究竟怎样触动松果腺并引起手臂抬起？",
+            "sources": [
+              {
+                "label": "SEP · Descartes' Modal Metaphysics",
+                "url": "https://plato.stanford.edu/entries/descartes-modal/"
+              },
+              {
+                "label": "SEP · Elisabeth, Princess of Bohemia",
+                "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "descartes:work:meditations:sec:objections-replies",
+          "kind": "chapter",
+          "name": "七组反驳与答辩·霍布斯、阿尔诺与伽桑狄的交锋",
+          "title": "《第一哲学沉思集》七组反驳与答辩·霍布斯、阿尔诺与伽桑狄的交锋",
+          "location": "AT VII 91–561（重点第三组霍布斯 171–196；第四组阿尔诺 197–256；第五组伽桑狄 256–412）",
+          "text": "笛卡尔在出版前借马兰·梅森神父广泛征集欧陆各派学者评议，连同自身长篇答辩一同刊印，形成哲学史上罕见的思想交锋：第一组卡特鲁斯以托马斯主义追问第五沉思是否重蹈被阿奎那驳斥的安瑟尔谟之谬（91–121）；第二组梅森汇总神学家质疑逼出“分析顺序 vs 几何综合顺序”的附录（122–170）；第三组霍布斯激进主张“在思之物”照样可以是物质身体（正如“散步者”并不等于独立的精神“散步实体”，172–174）；第四组年轻的詹森派神学家阿尔诺不仅最早指出《沉思集》与奥古斯丁的亲缘性，更一针见血点出“笛卡尔循环”并严审实在区分是否过度（197–218）；第五组伊壁鸠鲁复兴者伽桑狄（“噢，心灵！”对“噢，肉身！”）直击心身接触难题（256–412）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/descartes1642.pdf",
+          "readingNote": {
+            "title": "精读要点：从第三组“散步者谬误”到第二组“分析 vs 综合”方法之辨",
+            "summary": "读懂《七组反驳与答辩》，才算真正摸清笛卡尔如何正面迎战唯物论、经验论与托马斯经院派的立体火力。",
+            "location": "AT VII 155–169, 172–178, 197–256, 343–345",
+            "closeReading": "重点必读两场正面交锋：1）霍布斯在第三组第 2 反驳（AT VII 172–174）提出极为现代的逻辑批判——从“我在散步”不能推出“我就是纯散步”，同理从“我在思考”绝不能推出“我是独立非物质思维实体”！笛卡尔答辩（175–177）指出“思维”与“广延”属于互不相容且各自完整界定实体的两种“基本属性”，而非寄宿同一实体的偶性行为；2）第二组答辩末附的“几何方式编排论证”（160–170）虽应读者之请提供定义、公设与公理，笛卡尔却反复申明只有“分析法”（沉思式亲历）才是哲学教育真正的正途。",
+            "sources": [
+              {
+                "label": "SEP · Descartes' Epistemology",
+                "url": "https://plato.stanford.edu/entries/descartes-epistemology/"
+              },
+              {
+                "label": "Early Modern Texts · Objections and Replies",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1642.pdf"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "descartes:work:principles",
       "title": "哲学原理",
-      "aliases": [],
+      "aliases": [
+        "Principia Philosophiae"
+      ],
       "year": "1644",
-      "maturity": "guided",
-      "description": "将形而上学根基与机械论物理学整合为教科书式公理体系，提出著名的“哲学之树”隐喻。",
-      "source": "https://earlymoderntexts.com/assets/pdfs/descartes1644.pdf",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "笛卡尔为取代经院教材而编写的四部体系大纲，在 1647 年法译本序信中提出著名的“哲学之树”隐喻：形而上学是树根，物理学是树干，医学、力学与道德学是分枝。全书由第一部人类知识原理直贯第二部物体机械物理学与宇宙涡旋说，成为斯宾诺莎与莱布尼茨直接改造的靶标。",
+      "edition": "四部（AT VIII-1 1–348 拉丁原版 / AT IX-B 法译本 / CSM I 177–291）",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/descartes1644.pdf",
+      "catalog": "https://plato.stanford.edu/entries/descartes-physics/",
+      "readingNote": {
+        "title": "全书导读：从沉思走向物理学法则的公理化桥接",
+        "summary": "《哲学原理》用简洁条目重编《沉思集》第一哲学，并将其无缝对接到广延宇宙的空间连续性与运动守恒定律。",
+        "location": "AT VIII-1 1–348（重点 Part I §§1–76; Part II §§1–64）",
+        "closeReading": "与《沉思集》截然不同，《哲学原理》改用综合条文体例（每条带简明提要），旨在进入大学课堂接替亚里士多德课本。尤其关键的是第一部第 51–65 条对“实体—主要属性—样态”的严格定义——斯宾诺莎日后正是在研读并几何化重述《哲学原理》时，揪住“除上帝之外其实没有任何绝对不依赖他物的受造实体”（I §51）这一命题上的不彻底性，一举将其推进为一元论；而第二部三条自然运动定律则是牛顿三大定律前夜最系统化的惯性力学纲领。",
+        "sources": [
+          {
+            "label": "SEP · Descartes' Physics",
+            "url": "https://plato.stanford.edu/entries/descartes-physics/"
+          },
+          {
+            "label": "Early Modern Texts · Principles of Philosophy",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1644.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "descartes:work:principles:sec:part1-metaphysics",
+          "kind": "volume",
+          "name": "第一部·人类知识原理与实体学说",
+          "title": "《哲学原理》第一部·人类知识原理与实体学说",
+          "location": "Part I §§1–76（AT VIII-1 5–39）",
+          "text": "由“为追求真理，生平至少须对一切可疑之事怀疑一次”（I §1）开篇，第 7–30 条简明重建“我思”、上帝存在与“上帝是一切真理之源，故清楚明白领会之本性必真”；第 32–44 条重申判断为理智觉知与意志自由赞同的合力；第 45–46 条首次精确界定“清楚”（clear：当下在场显露于留心心灵）与“明白”（distinct：不仅清楚，且与其他一切事物精确划清界限）之区别。第 51–65 条奠定经典本体论三分：实体（substantia，存在不依赖他物之物，严格而言唯有上帝是绝对实体，心灵与物体仅在上帝持续维系下互不依赖地称作受造实体，§51）、主要属性（思维与广延各自构成实体之本性，§53）与样态（shapes / ideas 等依附于实体的可变样式，§56），并区分实在区分、样态区分与理性区分（§§60–62）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/descartes1644part1.pdf",
+          "readingNote": {
+            "title": "精读要点：第 51 条的语义裂缝与斯宾诺莎一元论的突破口",
+            "summary": "笛卡尔在 I §51 承认“实体”一词对上帝与受造物并非单义适用，这个精妙的保留恰被斯宾诺莎与莱布尼茨迎头抓住。",
+            "location": "Part I §§45–46, 51–62（AT VIII-1 22–30）",
+            "closeReading": "留意两项直接塑造 17 世纪形而上学史的条文：1）I §51 先定义实体为“无需他物即可存在者”，紧接着意识到这定义严格只符合上帝，遂匆忙解释“实体”对上帝与受造心灵/物体只能不同义（non univoce）地称谓；2）I §§60–62 区分三种区别，确立无广延样式（如方形之于物体、意愿之于心灵）决不能脱离其自身所属主要属性而存在。斯宾诺莎《伦理学》第一部开篇正是严格坚持实体定义绝不妥协，从而推出唯一实体。",
+            "sources": [
+              {
+                "label": "SEP · René Descartes §4–5",
+                "url": "https://plato.stanford.edu/entries/descartes/"
+              },
+              {
+                "label": "Early Modern Texts · Principles Part I",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1644part1.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "descartes:work:principles:sec:part2-physics",
+          "kind": "volume",
+          "name": "第二部·物质即广延、排斥虚空与运动三定律",
+          "title": "《哲学原理》第二部·物质即广延、排斥虚空与运动三定律",
+          "location": "Part II §§1–64（AT VIII-1 40–79）",
+          "text": "第 4–19 条从形而上学推出革命性的物理学简化：物体实体的本质绝非感官触及的软硬冷热或神秘“隐秘性质”，而纯粹是三维空间长度、宽度与深度上的“广延”（extensio）；由此“空间与其中的物体在实在上并无区别”（§§10–12），故绝对“虚空”（无任何实体之纯粹空间，§§16–18）与不可再分的硬“原子”（§§20）在逻辑上皆不可能，整个物质宇宙是一座连续充盈、仅靠局部运动分化的几何之海。第 36–44 条以“上帝恒常不变”为终极依据，导出“上帝始终在宇宙中保存等量运动（质量×速率之和，§36）”，并首次系统阐明三大自然定律（§§37–40）：（1）万物就其自身而言恒保持同一状态；（2）运动本身趋向沿着直线推进；（3）碰撞运动总量守恒，仅遵循与自身阻力相称的碰撞规则（§§45–52）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/descartes1644part2.pdf",
+          "readingNote": {
+            "title": "精读要点：从上帝不变性推导惯性定律，以及“速率”与“速度矢量”的历史误区",
+            "summary": "笛卡尔把牛顿第一定律分解为第一、二两条，但因坚持标量（速率）守恒而非矢量动量守恒，引起莱布尼茨著名批判。",
+            "location": "Part II §§10–20, 36–52（AT VIII-1 45–52, 61–70）",
+            "closeReading": "第 2 部是科学哲学史与帕斯卡/莱布尼茨批判的焦点：1）与伽利略仍以为惯性是圆周运动不同，笛卡尔在 II §39 明确确立了“直线惯性定律”；2）但在 II §36 中他用“大小×速率”（mv）作为上帝保存的“运动量”（忽视运动方向），同时在第 45–52 条给出的七条碰撞规则多条与实验事实相悖——莱布尼茨据此于 1686 年发难证明宇宙保存的不是 mv 而是“活力”（mv²），帕斯卡亦讽刺这种单靠上帝“轻弹一下”即转动的机械哲学“无用且不确定”。",
+            "sources": [
+              {
+                "label": "SEP · Descartes' Physics §2–5",
+                "url": "https://plato.stanford.edu/entries/descartes-physics/"
+              },
+              {
+                "label": "Early Modern Texts · Principles Part II",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1644part2.pdf"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "descartes:work:passions",
       "title": "灵魂的激情",
-      "aliases": [],
+      "aliases": [
+        "Les Passions de l'Âme"
+      ],
       "year": "1649",
-      "maturity": "guided",
-      "description": "回应伊丽莎白公主的通信追问，剖析六种基本情感的生理与心灵机制，并把“高尚宽宏”（générosité）确立为驾驭激情的最高德性。",
-      "source": "https://earlymoderntexts.com/assets/pdfs/descartes1649.pdf",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "笛卡尔生前最后一部专著，直接脱胎于 1643–1649 年间与波希米亚伊丽莎白公主的深刻书信对谈。全书跳出古人单纯道德说教框架，以“自然哲学家”姿态拆解大脑松果腺与动物精气对情感的激发机制，划分六种原始激情，并最终将“高尚宽宏”（générosité）确立为自由主体驾驭身心联结的最高德性。",
+      "edition": "三部共 212 条（AT XI 327–488 / CSM I 325–404）",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/descartes1649.pdf",
+      "catalog": "https://plato.stanford.edu/entries/descartes-ethics/",
+      "readingNote": {
+        "title": "全书导读：当“几何理性派”走入情感肉身与德性心理学",
+        "summary": "笛卡尔宣称写作本书“不是以演说家或道德哲学家身份，而仅仅作为一名物理学家”剖析激情，却在第三部成就了他一生最成熟的伦理学。",
+        "location": "AT XI 327–488（第一至三部 §§1–212）",
+        "closeReading": "全书打破了把笛卡尔刻板简化为冷冰冰理性主义二元论者的成见：在伊丽莎白公主持续追问“身心既异质何以在抑郁和疾痛中交相牵制”后，笛卡尔承认必须用区别于“纯思维”与“纯广延”的“第三类原始概念——身心结合”来理解活生生的人。第一部奠定情绪的机械生理载体；第二部以“惊奇”（l'admiration）领衔六种基本激情并揭示经验联想的习惯可塑性；第三部借“高尚宽宏”（générosité）调和斯多葛的自重自律与日常社会共情。",
+        "sources": [
+          {
+            "label": "SEP · Descartes' Ethics §3–4",
+            "url": "https://plato.stanford.edu/entries/descartes-ethics/"
+          },
+          {
+            "label": "Early Modern Texts · Passions of the Soul",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1649.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "descartes:work:passions:sec:part1-pineal",
+          "kind": "volume",
+          "name": "第一部·身心交感、松果腺与意志的间接调控",
+          "title": "《灵魂的激情》第一部·身心交感、松果腺与意志的间接调控",
+          "location": "Part I §§1–50（AT XI 327–370）",
+          "text": "第 1–29 条严格区分解剖学意义下的生命热量（非灵魂赋予身体生命，而是心脏热血机械循环推动肌肉与神经末梢微细流体“动物精气” esprits animaux），再以认识论划分灵魂内的“主动行动”（意志意愿）与“被动感受”（源自生理冲动与外物刺激而直接归于灵魂的知觉、感情和情绪，即严格意义上的“激情” passions）。第 30–34 条回应心身联结所在之处：灵魂虽联合于整个身体而非单个角落，却以大脑中央唯一不成对的器官“松果腺”（glande pinéale）为主要交汇枢轴，接收左右双目映像并受意志转动牵引精气方向。第 45–50 条提出影响深远的心理驯化论：意志无法像熄灭灯光一样直接凭命令扑灭强烈恐惧或愤怒，却能通过调用与目标激情相连的其他表象与长期习惯重塑生理神经反射。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/descartes1649part1.pdf",
+          "readingNote": {
+            "title": "精读要点：驳斥“灵魂内部低级理性与高级理性厮杀”的双重灵魂喻",
+            "summary": "激情与意志的冲突绝非灵魂内部有两个自我在搏斗，而是自由意志与“动物精气冲击同一松果腺”的拉锯。",
+            "location": "Part I §§30–50（尤其 §47 与 §50）",
+            "closeReading": "留意第 47 条对柏拉图灵魂三分斗争与经院“理性部分 vs 感性欲望部分”的反驳：在笛卡尔看来，灵魂是绝对单纯不可分的（因此不存在“欲望灵魂与理性灵魂互斗”）；人们感到的内心剧烈天人交战，实际上是一边自由意志试图推动松果腺做出理智抉择，另一边身体心脏与血脉鼓动动物精气将腺体推向逃避或贪求的习惯通道——于是“再软弱的灵魂只要用对方法训练表象联结，都能获得驾驭一切激情的绝对统治权”（§50）。",
+            "sources": [
+              {
+                "label": "SEP · Descartes' Ethics §3",
+                "url": "https://plato.stanford.edu/entries/descartes-ethics/"
+              },
+              {
+                "label": "Early Modern Texts · Passions Part I",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1649part1.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "descartes:work:passions:sec:part2-3-generosite",
+          "kind": "volume",
+          "name": "第二至三部·六种原始激情与“高尚宽宏”德性",
+          "title": "《灵魂的激情》第二至三部·六种原始激情与“高尚宽宏”德性",
+          "location": "Parts II–III §§51–212（AT XI 371–488；重点 §69, §§153–161, §212）",
+          "text": "第 51–69 条整理出人类丰富情感光谱背后的六种“原始激情”：惊奇（admiration——对陌生罕见对象引发纯粹求知聚焦、甚至无关善恶利害与心脏血压变化，§53, §70）、爱、恨、欲望、喜悦与悲伤，指出一切其余情感（骄傲、妒忌、悔恨、怜悯、勇气）皆是此六者的复合分支。第 137–148 条肯定激情本身按天性全皆良善、唯须防范过度与误导，尤以内在理智判断所生的“内在满足”超越外在得失。第三部第 153–161 条铸就全书道德皇冠——“高尚宽宏”（générosité）：它包含双重自知——既觉察自己真正唯独拥有自由支配自身意志的权柄，又在内心保有永远善用此自由、绝不缺失正确行动决心的坚定感，使人在自尊之时亦绝不轻视或嫉妒他人，最终达成第 212 条“人生全部善恶皆取决于激情善用”的豁达智慧。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/descartes1649part3.pdf",
+          "readingNote": {
+            "title": "精读要点：从“惊奇”作为科学起点，到“高尚宽宏”超越斯多葛冷漠",
+            "summary": "“高尚宽宏”既是自我尊重的德性也是激情，把自由意志的觉悟与温润平和的胸怀合为一体，深深启发了斯宾诺莎第四、五部。",
+            "location": "Part II §§69–78; Part III §§153–161, 211–212",
+            "closeReading": "细读“高尚宽宏”（générosité，§153）须注意两点绝妙融合：1）笛卡尔把传统贵族血统意义上的“高贵性情”（générosité）彻底民主化与伦理化——真正高尚的人唯一看重的是人人平等拥有的“善用意志的自由”（这连伊丽莎白公主在政治落难中也全然掌控），因而绝不因门第财富而傲慢或卑屈（§154–156）；2）不同于斯多葛主义鼓吹消灭一切情感、变成木石无心，笛卡尔在全书结尾（§§211–212）热情礼赞由理性引导之激情乃是人生最甜美喜悦的源泉。",
+            "sources": [
+              {
+                "label": "SEP · Descartes' Ethics §4",
+                "url": "https://plato.stanford.edu/entries/descartes-ethics/"
+              },
+              {
+                "label": "Early Modern Texts · Passions Part III",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1649part3.pdf"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

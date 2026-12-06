@@ -13,46 +13,87 @@
   "era": "medieval",
   "domain": "religion",
   "maturity": "deep",
-  "summary": "中世纪经院哲学的最高综合者。阿奎那成功吸收亚里士多德自然哲学、伦理学与伊本·西那存在论，确立“恩典不毁灭自然而完善自然”的原则，在五路证明、存在实现（esse）、自然法伦理与灵魂个体性问题上树起不朽丰碑。",
+  "summary": "中世纪拉丁经院哲学的最高综合者。阿奎那在亚里士多德全集新译冲击巴黎大学的时代，贯彻“恩典不毁灭自然而完善自然”的纲领，借阿维森纳拓展“存在实现（esse）”与本质的实在区分，构建从经验出发的“五路证明”与类比神学；在心灵论上以唯一实体形式捍卫个体理智、直面阿威罗伊主义挑战，并以“趋善避恶”的自然法学说奠基后世道德与政治哲学。",
+  "scopeNote": "著作涵盖亚里士多德十二部注疏、经院辩难集（《论真理》《论恶》等）、《反异教大全》与未竟巨著《神学大全》（1273 年末停笔，后由门人补纂《补编》）；1277 年巴黎大主教坦皮耶曾波及谴责其若干质料个体化命题，至 1323 年方获平反封圣。",
   "source": "https://plato.stanford.edu/entries/aquinas/",
+  "additionalSources": [
+    {
+      "label": "SEP · Aquinas' Moral, Political, and Legal Philosophy",
+      "url": "https://plato.stanford.edu/entries/aquinas-moral-political/"
+    },
+    {
+      "label": "SEP · The Natural Law Tradition in Ethics",
+      "url": "https://plato.stanford.edu/entries/natural-law-ethics/"
+    },
+    {
+      "label": "Corpus Thomisticum · 拉丁全集在线校勘库",
+      "url": "https://www.corpusthomisticum.org/iopera.html"
+    },
+    {
+      "label": "New Advent · Summa Theologiae 英译全本",
+      "url": "https://www.newadvent.org/summa/"
+    }
+  ],
+  "corpus": {
+    "note": "阿奎那拉丁原著现存逾八百万词，最高权威校勘本为自 1882 年持续至今的《列奥十三世钦定全集》（Editio Leonina，其中第 4–12 卷为《神学大全》，第 13–15 卷为《反异教大全》，第 43 卷收录《论存在者与本质》《论理智的统一性》等短论）；电子校勘全文依托 Roberto Busa 与 Enrique Alarcón 主持的 Corpus Thomisticum。标准引证严格遵循《神学大全》“部（I, I-II, II-II, III）、问（q.）、条（a.）”体系与《反异教大全》“卷、章”体系；英文标准全译为英国多明我会父兄译《神学大全》（1911–1925）及 Anton Pegis / James Anderson 等合译《反异教大全》（1955–1957）。",
+    "references": [
+      {
+        "label": "SEP · Thomas Aquinas 主条目",
+        "url": "https://plato.stanford.edu/entries/aquinas/"
+      },
+      {
+        "label": "Corpus Thomisticum · Opera Omnia",
+        "url": "https://www.corpusthomisticum.org/iopera.html"
+      },
+      {
+        "label": "New Advent · Summa Theologiae",
+        "url": "https://www.newadvent.org/summa/"
+      }
+    ]
+  },
   "keywords": [
     "五路证明",
     "存在与本质",
     "自然法",
-    "信仰与理性"
+    "信仰与理性",
+    "类比言说"
   ],
   "themes": [
     {
       "id": "aquinas:theme:faith-reason-five-ways",
-      "title": "信仰与理性及上帝存在五路证明",
-      "guide": "拒绝安瑟伦的纯概念本体论证明，主张从感性经验中的运动、动力因、偶然性、完善等级与自然目的出发，经由五条后验路径推证第一推动者与必然存在。",
+      "title": "信仰与理性、上帝存在证明及类比言说",
+      "guide": "严格划定自然理性（preambula fidei）与启示奥秘的分工：既拒绝安瑟尔谟由定义直推实存的先验捷径，又反对阿威罗伊派割裂双重真理与迈蒙尼德纯粹否定神学，主张从感性运动、因果、偶然性、完善等级与目的秩序五路推证第一因，并以“类比”（analogia）为人类言说神留出意义空间。",
       "workIds": [
+        "aquinas:work:summa-contra-gentiles",
         "aquinas:work:summa"
       ]
     },
     {
       "id": "aquinas:theme:esse-essence",
-      "title": "存在实现（Esse）与本质之分",
-      "guide": "深化伊本·西那区分，指出受造物由本质（潜能）与存在实现（现实）复合而成；唯有上帝本身即纯粹的“自在之存在”（Ipsum Esse Subsistens）。",
+      "title": "存在实现（Esse）与本质之实在区分",
+      "guide": "改造亚里士多德质形论并深化阿维森纳区分，提出除复合实体内的质料与形式外，一切受造物（包括无质料的天使与人类灵魂）皆由“本质”（潜能，限制存在之样式）与“存在活动”（esse，作为现实之现实）实在复合而成；唯独上帝的本质就是其自存的存在本身（Ipsum Esse Subsistens）。",
       "workIds": [
         "aquinas:work:on-being",
+        "aquinas:work:summa-contra-gentiles",
         "aquinas:work:summa"
       ]
     },
     {
       "id": "aquinas:theme:soul-intellect",
-      "title": "灵魂为身体形式与个体理智",
-      "guide": "驳斥阿威罗伊派“全人类共享唯一理智”之说，论证“正是这个具体的人在思想”，灵魂既是个体身体的实体形式，又能凭理智活动独立存续。",
+      "title": "灵魂为唯一实体形式、理智抽象与个体性",
+      "guide": "在灵魂与认识论战线两面作战：一方面驳斥柏拉图二元论及“多实体形式论”，证明理智灵魂正是赋予人类物质肉体之所以为人的唯一实体形式（I, q.76, a.1），且人类认知须由主动理智从感性幻象（phantasmata）中抽象普遍共相而非依靠奥古斯丁式直接神圣光照；另一方面直击拉丁阿威罗伊派，捍卫“正是这个具体的人在思考”。",
       "workIds": [
         "aquinas:work:unity-of-intellect",
+        "aquinas:work:summa-contra-gentiles",
         "aquinas:work:summa"
       ]
     },
     {
       "id": "aquinas:theme:natural-law-virtue",
-      "title": "自然法、德性与人类幸福",
-      "guide": "将亚里士多德德性伦理与斯多葛自然法融入神学体系：自然法是理性受造物对永恒法的分有，其第一实践原则即“趋善避恶”。",
+      "title": "终极幸福、德性与自然法秩序",
+      "guide": "将亚里士多德的幸福论与奥古斯丁的永恒法熔于一炉：人有超出现世哲学沉思的终极渴望（唯有直觉见神方能平息），但现世实践秩序则奠基于“自然法”——即理性受造物对上帝永恒法的分有。自然法第一不证自明原则“应行善避恶”顺应人性保存、繁衍、求知与群居自然倾向，并构成判断实证人法正当性的根本尺度。",
       "workIds": [
+        "aquinas:work:summa-contra-gentiles",
         "aquinas:work:summa"
       ]
     }
@@ -62,35 +103,259 @@
       "from": "aquinas:theme:esse-essence",
       "to": "aquinas:theme:faith-reason-five-ways",
       "label": "形上奠基",
-      "note": "受造物本质与存在的分离为第三路偶然性证明提供终极依据。"
+      "note": "受造物本质与存在实现的实在区分说明万物皆领受存在，从而为五路后验推证第一自存存在者奠定本体根基。"
+    },
+    {
+      "from": "aquinas:theme:faith-reason-five-ways",
+      "to": "aquinas:theme:soul-intellect",
+      "label": "认识边界",
+      "note": "因为人类理智只能从感官表象出发抽象认识共相，所以人在今生不能直观上帝本质，必须经由受造效果后验求证。"
     },
     {
       "from": "aquinas:theme:soul-intellect",
       "to": "aquinas:theme:natural-law-virtue",
-      "label": "实践前提",
-      "note": "唯有承认每个个体拥有独立的理性与意志，道德责任与自然法服从才能成立。"
+      "label": "行动主体",
+      "note": "正是具备个人理智与自由意志的统一身心主体，才能以实践理性的“良知底蕴”（synderesis）辨识自然法并承担道德责任。"
+    },
+    {
+      "from": "aquinas:theme:natural-law-virtue",
+      "to": "aquinas:theme:esse-essence",
+      "label": "目的回返",
+      "note": "万物由纯粹存在本身流出并按其本质等级分有善性，理性受造物则通过德性与恩典最终复归至高存在者。"
     }
   ],
   "works": [
     {
       "id": "aquinas:work:on-being",
       "title": "论存在者与本质",
-      "aliases": [],
+      "aliases": [
+        "De Ente et Essentia"
+      ],
       "year": "约1252–1256",
-      "maturity": "guided",
-      "description": "早年精炼形而上学名篇，系统界定存在者、本质、复合实体与纯粹形式，奠定托马斯主义存在论核心。",
-      "source": "https://sourcebooks.fordham.edu/basis/aquinas-esse.asp",
+      "maturity": "deep",
+      "description": "阿奎那早期应巴黎多明我会修院同道之请写就的短小精悍形而上学纲领，以六章篇幅厘清存在者、本质、指定质料个体化、逻辑意指以及“存在（esse）与本质之实在区分”等核心概念。",
+      "edition": "序言与六章（De Ente et Essentia）；Editio Leonina 第 43 卷（1976）",
+      "source": "https://www.corpusthomisticum.org/oee.html",
+      "catalog": "https://sourcebooks.fordham.edu/basis/aquinas-esse.asp",
+      "readingNote": {
+        "title": "全书导读：用“阿维森纳的区分”改写亚里士多德实体论",
+        "summary": "这部青年杰作确立了托马斯主义全部存在论的语法：不仅质料与形式不同，连受造的纯粹形式（分离实体）也因“本质不同于存在”而绝非绝对单纯。",
+        "location": "De Ente et Essentia, Prooemium & Capp. 1–6",
+        "closeReading": "全书开宗明义引亚里士多德《论天》警语“最初的微小失误在终局将放大千倍”，由此精细区分实存之“存在者”（ens）与使其落入范畴种属的“本质”（essentia）。第 1–3 章处理复合物质实体及其在概念上的逻辑层级（属、种、种差）；第 4 章猛然跃升至非物质智力实体，吸收《因果论》与阿维森纳论证，证明任何受造物都必须从外领受其“存在实现”（esse）；第 5–6 章收束于三类实体对比及偶性本质。",
+        "sources": [
+          {
+            "label": "SEP · Thomas Aquinas §2 & §4",
+            "url": "https://plato.stanford.edu/entries/aquinas/"
+          },
+          {
+            "label": "Corpus Thomisticum · De ente et essentia",
+            "url": "https://www.corpusthomisticum.org/oee.html"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "aquinas:work:on-being:sec:ch1-3-essence-matter",
+          "kind": "chapter",
+          "name": "第 1–3 章·本质、指定质料与“绝对考察”",
+          "title": "《论存在者与本质》第 1–3 章·本质、指定质料与“绝对考察”",
+          "location": "De Ente et Essentia, Prooemium & Capp. 1–3",
+          "text": "第 1 章借亚里士多德区分两种“存在者”（十范畴实存之物 vs 命题为真之系词），界定“本质”（quidditas / forma）是事物据以被置入种属、回答“它是什么”的实在根基。第 2 章论证复合实体的本质绝非单一形式或单一质料，而是形式与“非指定质料”（如一般的肉与骨）的结合；至于使苏格拉底成为此时此地独一无二个体的“个体化原则”，则是带有三维定量规定的“指定质料”（materia signata）。第 3 章接过阿维森纳“马性只是马性”的洞见，区分绝对考察的本质与该本质在具体个体中作为多、或在理智抽象中作为普遍共相的两种存有状态。",
+          "editorialPassage": true,
+          "reference": "https://sourcebooks.fordham.edu/basis/aquinas-esse.asp",
+          "readingNote": {
+            "title": "精读要点：以“指定质料”破解柏拉图共相困局",
+            "summary": "同一“人性”本质既不自身是普遍的，也不自身是单数的；普遍性只是它在人类理智中剥离个体条件后取得的逻辑意图。",
+            "location": "De Ente et Essentia, Capp. 2–3",
+            "closeReading": "注意阿奎那在共相与个体问题上的双面巧思：1）如果“人性”本质本身包含“单数性”，苏格拉底与柏拉图就不可能同为人；反之若本质本身包含“普遍性”，苏格拉底本人就成了普遍概念。因此第 3 章跟随阿维森纳指出，绝对考察的“人性”既不专属于一也不专属于多；2）第 2 章以“指定质料”（materia signata quantitate）而非形式解释同种内多微个体的分化，这一观点日后遭到邓斯·司各脱以“此性”（haecceitas）提出猛烈挑战。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Aquinas §4",
+                "url": "https://plato.stanford.edu/entries/aquinas/"
+              },
+              {
+                "label": "Fordham Sourcebook · On Being and Essence Ch. 1–3",
+                "url": "https://sourcebooks.fordham.edu/basis/aquinas-esse.asp"
+              }
+            ]
+          }
+        },
+        {
+          "id": "aquinas:work:on-being:sec:ch4-esse-essence",
+          "kind": "chapter",
+          "name": "第 4 章·存在实现（Esse）与本质的实在区分",
+          "title": "《论存在者与本质》第 4 章·存在实现（Esse）与本质的实在区分",
+          "location": "De Ente et Essentia, Cap. 4",
+          "text": "面对既无感性肉体又多于一数的智力实体（天使与分离灵魂），阿奎那拒绝以伊本·加比罗尔“普遍精神质料”来解释受造天使的有限性，转而提出托马斯主义最著名的两步论证：第一，我能清晰理解人或凤凰“是什么”（本质），却完全不知道它在自然界中是否实际存在，可见除了“本质就是存在”的那唯一存在者之外，任何事物的存在（esse）都不同于其本质；第二，假设有某个事物其存在即其本质，那它绝不能靠添加任何差异或质料而复多，因而这样的纯存在者至多只能有一个——其余一切事物包括纯形式天使，其本质相对于接受自上帝的“存在实现”皆处于潜能与现实的复合之中。",
+          "editorialPassage": true,
+          "reference": "https://sourcebooks.fordham.edu/basis/aquinas-esse.asp",
+          "readingNote": {
+            "title": "精读要点：“智识论证”只是起点还是完整证明？",
+            "summary": "“知其然（本质）而不知其存在与否”如何一步步通向本体论上的“实在区分”与上帝存在证明？",
+            "location": "De Ente et Essentia, Cap. 4",
+            "closeReading": "学界围绕第 4 章的著名争论是：单凭“我们可以设想凤凰的本质而不必知道凤凰是否存在”，是否犯了从“概念可知区分”直接跳跃到“形而上学实在区分”的错误？细读全文可见阿奎那并未把这一“智识论证”当作孤立的终点，而是立即跟上第二步：唯有唯一无限且无条件受限的实体其本质才可能等于存在本身；其余一切有限受造物的存在均不能出于其自身本质原则，否则一物便能先于自己而“使自己存在”，故必由那位纯存在实现（esse tantum）所赋予。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Aquinas §2 & §4",
+                "url": "https://plato.stanford.edu/entries/aquinas/"
+              },
+              {
+                "label": "Corpus Thomisticum · De ente et essentia Cap. 4",
+                "url": "https://www.corpusthomisticum.org/oee.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "aquinas:work:on-being:sec:ch5-6-accidents-summary",
+          "kind": "chapter",
+          "name": "第 5–6 章·三层实体秩序与偶性的本质",
+          "title": "《论存在者与本质》第 5–6 章·三层实体秩序与偶性的本质",
+          "location": "De Ente et Essentia, Capp. 5–6",
+          "text": "第 5 章统筹前三类实体的存在论等级：最高者是本质即其存在、绝不落入任何属类（因非属加种差之复合）的第一原因上帝；其次是无质料却仍有“形式与存在”复合的受造智力实体（各自以自身独一形式构成独立物种，唯独人类灵魂因须结合特定身体而有多个个体）；最低者则是形式、质料与存在三重复合的有形物质实体。第 6 章补充偶性（数量、性质、关系等九范畴）的本质：偶性不具备脱离实体主词的完整存在，其定义必须把承载它的实体包含在自身之内。",
+          "editorialPassage": true,
+          "reference": "https://sourcebooks.fordham.edu/basis/aquinas-esse.asp",
+          "readingNote": {
+            "title": "精读要点：为什么上帝不在“存在”之属中，且每个天使自成一种？",
+            "summary": "从本质与存在的复合度，直接推出存在阶梯与天使物种的独特个体化方式。",
+            "location": "De Ente et Essentia, Capp. 5–6",
+            "closeReading": "第 5 章对“神不落入任何属”与“类比”雏形的论证极为重要：在亚里士多德逻辑中，“属”由共同本质加上“种差”限定而成，但对上帝而言没有任何外加于纯存在（esse）的限定差异，故“存在”本身绝不是最高最泛的共同“属”，而是上帝与受造物按因果分有关系呈现的秩序。同理，正因为纯净天使没有质料，同一种之内无法由“两块不同质料”分出两个天使，故每一位天使必然各自独成一物种。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Aquinas §2",
+                "url": "https://plato.stanford.edu/entries/aquinas/"
+              },
+              {
+                "label": "Fordham Sourcebook · On Being and Essence Ch. 5–6",
+                "url": "https://sourcebooks.fordham.edu/basis/aquinas-esse.asp"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "aquinas:work:summa-contra-gentiles",
+      "title": "反异教大全",
+      "aliases": [
+        "Summa contra Gentiles",
+        "论天主教信仰反对异教徒的真理"
+      ],
+      "year": "1259–1265",
+      "maturity": "deep",
+      "description": "阿奎那以四卷体系写就的自然神学与护教巨著。前两卷与第三卷全凭自然理性与亚里士多德哲学面对“不接受圣经权威”的哲学对话者论证神存在、创世非永恒之边界、理智灵魂不朽与人性终极目的，第四卷方转向唯有启示方能认知的三位一体与道成肉身。",
+      "edition": "四卷本（Liber I–IV）；Editio Leonina 第 13–15 卷（1918–1930）",
+      "source": "https://www.corpusthomisticum.org/scg1001.html",
       "catalog": "https://plato.stanford.edu/entries/aquinas/",
-      "readingNote": null,
-      "sections": []
+      "readingNote": {
+        "title": "全书导读：以“纯粹理性”迎战阿拉伯亚里士多德主义的哲学巅峰",
+        "summary": "不同于《神学大全》面向神学院初学者的神学体裁，《反异教大全》前三卷是一部自觉严格恪守自然哲学与形而上学推演规则的宏大著作。",
+        "location": "Summa contra Gentiles, Libri I–IV",
+        "closeReading": "关于《反异教大全》的写作动机，近世学者早已不再将其简化为针对西班牙传教士的布道手册，而视为阿奎那在希腊—阿拉伯新译文献激荡下所建构的一场全面哲学对话（尤针对阿维森纳、阿威罗伊与迈蒙尼德）。全书采用精妙的“双轨认识论”结构：前三卷在没有圣经前提的情况下把自然理性的能事推到尽头，直抵“理性无法彻底证成今生完满幸福”的临界点（卷三第 48 章），由此自然打开卷四启示神学的视野。",
+        "sources": [
+          {
+            "label": "SEP · Thomas Aquinas §1–3",
+            "url": "https://plato.stanford.edu/entries/aquinas/"
+          },
+          {
+            "label": "Corpus Thomisticum · Summa contra Gentiles I.1–9",
+            "url": "https://www.corpusthomisticum.org/scg1001.html"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "aquinas:work:summa-contra-gentiles:sec:book1-reason-faith",
+          "kind": "volume",
+          "name": "卷一·双重真理路向与自然神学证明",
+          "title": "《反异教大全》卷一·双重真理路向与自然神学证明",
+          "location": "SCG I, cc. 1–14（重点 cc. 3–9, 13）",
+          "text": "开篇第 1–9 章提出著名的“双重真理呈现方式”（duplex veritatis modus）原则：关于上帝存在与单纯性等真理，人类自然理性本可凭逻辑与经验逐层证成（甚至为免大多数人忙于生计或怠惰无知而仍须启示重申）；而三位一体等奥秘则彻底超越有限理智的直观尺度。尽管认知途径有别，真理绝不可能与真理矛盾，因为理性第一原理与神圣启示同出一源（c. 7）。第 10–13 章在先行检审安瑟尔谟之后，详尽展开源自亚里士多德《物理学》卷七—八与《形而上学》的严密运动论与第一推动者长程证明。",
+          "editorialPassage": true,
+          "reference": "https://www.corpusthomisticum.org/scg1001.html",
+          "readingNote": {
+            "title": "精读要点：并非“双重真理论”，而是同一真理的双重认知方式",
+            "summary": "阿奎那严正拒绝任何“哲学为真而神学为假”的分裂，主张凡自然理性严格证明为假的绝非真启示。",
+            "location": "SCG I, cc. 3–9, 13",
+            "closeReading": "第 13 章比《神学大全》“五路”更长、更充分地展开了亚里士多德“凡动者必受他物推动”的复杂推演（包括驳斥自己推动自己与无穷致动序列），并诚实坦承若依世界永恒前提来证明第一不动推动者反而“最为显然”，再由第 14 章引出唯一安全的“否定之道”（via remotionis）来逐一排除上帝之中的时间、物质与潜能成分。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Aquinas §2",
+                "url": "https://plato.stanford.edu/entries/aquinas/"
+              },
+              {
+                "label": "Corpus Thomisticum · SCG Liber I",
+                "url": "https://www.corpusthomisticum.org/scg1001.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "aquinas:work:summa-contra-gentiles:sec:book2-creation-soul",
+          "kind": "volume",
+          "name": "卷二·创世非永恒之争与人类理智灵魂",
+          "title": "《反异教大全》卷二·创世非永恒之争与人类理智灵魂",
+          "location": "SCG II, cc. 15–78（重点 cc. 31–38, 52–75）",
+          "text": "卷二论证宇宙万物从无中受造且唯独上帝是万有唯一存在源头。面对亚里士多德世界永恒论与奥古斯丁传统在神学上的猛烈碰撞，阿奎那在 cc. 31–38 展现出罕见的哲学清醒：他与迈蒙尼德一致认为，单纯依靠自然哲学既不能必然证明“世界有时间开端”，也不能必然证明“世界必定永恒”——世界随时间受造纯属神圣意志的自由决断与启示信仰，切忌用经不起推敲的弱哲学论证去替信仰辩护而招致非信者嘲笑。随后第 52 章重申受造智力实体的 esse 与 essentia 之别，并在 cc. 56–75 全面驳斥阿威罗伊“唯一分离可能理智”说，捍卫每个人类灵魂作为身体形式且自存不灭。",
+          "editorialPassage": true,
+          "reference": "https://www.corpusthomisticum.org/iopera.html",
+          "readingNote": {
+            "title": "精读要点：在“世界永恒论”争论中保持理性的诚实节制",
+            "summary": "受造物在存在上“绝对依赖造物主”与“时间上是否有第一个瞬间”是两个完全不同的问题。",
+            "location": "SCG II, cc. 31–38, 52, 56–75",
+            "closeReading": "阿奎那后来在《神学大全》I, q.46, a.2 与专门短论《论世界永恒性》中更进一步甚至论证：即便假设上帝从永恒起就创造出宇宙，一个被从无中永恒创造且每时每刻依赖上帝维持存在的世界依然没有任何逻辑矛盾！这一惊人大胆的区分，在 13 世纪激进亚里士多德派与保守神学家之间架起了最关键的理性防波堤。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Aquinas §3 & §5",
+                "url": "https://plato.stanford.edu/entries/aquinas/"
+              },
+              {
+                "label": "Corpus Thomisticum · Opera Omnia",
+                "url": "https://www.corpusthomisticum.org/iopera.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "aquinas:work:summa-contra-gentiles:sec:book3-providence-beatitude",
+          "kind": "volume",
+          "name": "卷三·万有目的、天命护理与不完满的现世幸福",
+          "title": "《反异教大全》卷三·万有目的、天命护理与不完满的现世幸福",
+          "location": "SCG III, cc. 1–63（重点 cc. 25, 37, 48）",
+          "text": "卷三转入存在物向最高善的回归与宇宙护理。第 25 章从一切行为皆为某善、而一切部分秩序皆指向自身最高成全出发，推证“认识上帝”乃是所有理性受造物的终极目标与幸福；第 37 章重申亚里士多德立场，论证最高人类福乐系于理智的真理沉思而非感官享乐、荣誉或财富。然而到了核心的第 48 章，阿奎那借“自然欲望绝非徒然”（desiderium naturale non potest esse inane）作出深刻转折：既然一切现世科学、哲学沉思（甚至包括《尼各马可伦理学》所述之哲学幸福）皆受限于感官抽象而摇摆不终，彻底的最终幸福（beatitudo）绝不可能在今生达成，唯待来世超越性的直觉见神。",
+          "editorialPassage": true,
+          "reference": "https://www.corpusthomisticum.org/iopera.html",
+          "readingNote": {
+            "title": "精读要点：从“人类式的幸福”到对亚里士多德的温和超越",
+            "summary": "第 48 章并未否定世俗哲学与道德德性的真实价值，而是标明现世幸福本身具有无法自足的内在开放性。",
+            "location": "SCG III, cc. 25, 37, 48",
+            "closeReading": "留意第 48 章中阿奎那对亚里士多德“人可以如人般幸福”（beati ut homines）的同情式重读：亚里士多德自己就已经在《尼各马可伦理学》1101a20 承认世俗人生充满变故，只能获得一种“与人相称的”有限幸福。阿奎那并未羞辱自然理性，而是借助这一经验性的不满足感证明人的理智本性向往无限真理，从而将古典伦理学“自下而上”地接向神学希望。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Aquinas §8.1",
+                "url": "https://plato.stanford.edu/entries/aquinas/"
+              },
+              {
+                "label": "SEP · Aquinas' Moral, Political, and Legal Philosophy",
+                "url": "https://plato.stanford.edu/entries/aquinas-moral-political/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "aquinas:work:unity-of-intellect",
       "title": "论理智的统一性（反阿威罗伊派）",
-      "aliases": [],
+      "aliases": [
+        "De Unitate Intellectus contra Averroistas"
+      ],
       "year": "1270",
       "maturity": "guided",
-      "description": "针对巴黎大学拉丁阿威罗伊派的犀利论战，捍卫亚里士多德原意与个体理智灵魂的独立性。",
+      "description": "1270 年在巴黎针对以布拉班特的西格尔为代表的拉丁阿威罗伊派所作的五章犀利论战短论，逐句重勘亚里士多德《论灵魂》原文，证明“全人类共享唯一分离可能理智”既曲解亚里士多德亦毁灭“正是这个个体在思考”（hic homo singularis intelligit）的认知与道德根基。",
+      "edition": "五章（De Unitate Intellectus, Capp. 1–5）；Editio Leonina 第 43 卷（1976）",
+      "source": "https://www.corpusthomisticum.org/oca.html",
+      "catalog": "https://plato.stanford.edu/entries/aquinas/",
       "readingNote": null,
       "sections": []
     },
@@ -102,40 +367,156 @@
       ],
       "year": "1265–1274",
       "maturity": "deep",
-      "description": "经院哲学辩证问难体裁的集大成巨著，贯通上帝论、创世与人类灵魂、德性与自然法、以及恩典与救赎体系。",
-      "edition": "三部（I, I-II, II-II, III），按问（q.）与条（a.）编号",
+      "description": "经院哲学辩证问难体裁（Quaestio：异议—反驳—正文解答—逐条答疑）的千古集大成之作。全书按“万物出乎神（I）—理性受造物经行为与法归向神（I-II, II-II）—基督作为中保归途（III）”的宏大“流出—回归”秩序展开，贯通上帝论、灵魂认识论、意志与自然法伦理。",
+      "edition": "三部四卷（I, I-II, II-II, III，按问 q. 与条 a. 编号）；Editio Leonina 第 4–12 卷",
       "source": "https://www.newadvent.org/summa/",
-      "readingNote": null,
+      "catalog": "https://www.corpusthomisticum.org/sth1002.html",
+      "readingNote": {
+        "title": "全书导读：如何阅读经院“问难体”与大全的隐含架构",
+        "summary": "表面看似琐碎条分缕析的“异议与解答”，实则是按新柏拉图主义“流出（exitus）与复归（reditus）”精心设计的思想教堂。",
+        "location": "Summa Theologiae, I, I-II, II-II, III（1273 年写至 III q.90 停笔）",
+        "closeReading": "阅读《神学大全》切忌只挑出“正文回答”（Respondeo）当作独断教条，而应细读每一“条”（articulus）前面列出的“异议”（Videtur quod）：阿奎那常常把奥古斯丁、亚里士多德、阿维森纳或法学名言放在正反双方张力中相互磨砺，并在最后的“答疑”（Ad primum...）中给出最精微的区分。第一部（I）先从上帝自身推至受造天地与人性结构；第二部上下卷（I-II 与 II-II）构成西方史上最细密的行为理论、激情分析、德性体系与法哲学专论。",
+        "sources": [
+          {
+            "label": "SEP · Thomas Aquinas",
+            "url": "https://plato.stanford.edu/entries/aquinas/"
+          },
+          {
+            "label": "New Advent · Summa Theologiae",
+            "url": "https://www.newadvent.org/summa/"
+          }
+        ]
+      },
       "sections": [
+        {
+          "id": "aquinas:work:summa:sec:sacra-doctrina-analogy",
+          "kind": "chapter",
+          "name": "神圣学理与“类比言说”（驳迈蒙尼德）",
+          "title": "《神学大全》神圣学理与“类比言说”（驳迈蒙尼德）",
+          "location": "I, q.1, a.1–8；I, q.13, a.1–6；I, q.46, a.2",
+          "text": "第 1 问开宗明义将神圣教义确立为依托启示第一原理的“科学”（scientia），确立“恩典不废除自然，而是成全自然”（I, q.1, a.8, ad 2）的指导公理。第 13 问转向人类语言如何可能谈论无限上帝的核心难题（I, q.13, a.2 & a.5）：既反驳迈蒙尼德把一切神圣肯定名称缩水为纯否定或纯粹因果暗指的“多义说”（equivocation），也拒绝后世将受造物与神拉平为同一标准的“单义说”（univocation），从而确立“按比例的焦点类比”（analogia）——“善”与“智慧”从受造效果实质性地（虽非同等完满地）指称上帝本身；另在 I, q.46, a.2 承接迈蒙尼德主张世界非永恒唯靠信仰可知。",
+          "editorialPassage": true,
+          "reference": "https://www.newadvent.org/summa/1013.htm",
+          "readingNote": {
+            "title": "精读要点：在绝对不可知与拟人单义之间开辟“类比”通道",
+            "summary": "第 13 问第 5 条区分“所指之事”（res significata，如智慧本身）与“意指方式”（modus significandi，人类有限的概念语法）。",
+            "location": "I, q.1, a.8; I, q.13, a.2–5; I, q.46, a.2",
+            "closeReading": "I, q.13, a.2 与 a.5 是经院语言哲学的宝石：当人说“上帝是善的”时，词义首先指“凡使受造物被称为善的那种完满先已更崇高地预存于上帝内”（所指之事为真，且先归属神），但人只能借助日常有边界的语法概念去领会它（意指方式归于受造物）。后世邓斯·司各脱批判此类比方案无法支撑严密三段论中项，转而提出“存在单义性”，由此激起近世关于形而上学语言统一性的持久交锋。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Aquinas §2",
+                "url": "https://plato.stanford.edu/entries/aquinas/"
+              },
+              {
+                "label": "New Advent · ST I, Q. 13",
+                "url": "https://www.newadvent.org/summa/1013.htm"
+              }
+            ]
+          }
+        },
         {
           "id": "aquinas:work:summa:sec:five-ways",
           "kind": "chapter",
-          "name": "五路证明",
-          "title": "《神学大全》五路证明",
-          "location": "I, q.2, a.3",
-          "text": "从运动、动力因序列、偶然与必然、完善度等级及自然界合目的性五条经验起点出发，反驳无穷后退并论证终极第一原因的存在。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "驳自明论与“五路证明”",
+          "title": "《神学大全》驳自明论与“五路证明”",
+          "location": "I, q.2, a.1–3",
+          "text": "在展开“五路”之前，第 2 问第 1 条直接审视安瑟尔谟《宣讲》本体论证明：阿奎那精妙区分“就其自身自明”（quoad se——因上帝本质即存在，此命题在客观本体上自明）与“对我们自明”（quoad nos——由于人类理智无法直观上帝无限本质，“上帝存在”绝非不证自明，且即便领会“无可比拟之最大者”存于心智，亦不可直接跃出心外实存）。为此第 3 条给出五条基于感官事实的后验论证（Quinque Viae）：从潜能向现实转化推至第一不动推动者；从本质序列动力因推至第一有效因；从一切可生灭之偶然物（不能永远存在故曾有不在之时）推至自有必然性之存在者；从真善美高低等级推至最高完满尺标；从无智识自然物恒常趋向合目的结局推至宇宙理智设计者。",
+          "editorialPassage": true,
+          "reference": "https://www.newadvent.org/summa/1002.htm",
+          "readingNote": {
+            "title": "精读要点：为什么第三路不是“过去某刻宇宙空无一物”？以及层级因果 vs 时间回溯",
+            "summary": "五路反驳“无穷后退”针对的是当下同时支承的本质因果序列（per se），而非时间上无限往前追溯的父母链条。",
+            "location": "I, q.2, a.1 & a.3",
+            "closeReading": "理解“五路”须避开两项常见误读：1）阿奎那承认世界在哲学上哪怕没有时间起点，也并不影响第一路、第二路与第三路成立，因为他依赖的是当下此时正在传递的“从属因果序列”（犹如手推杖、杖推石，而非祖父生父子链条）；2）每一路结尾只说“这就是众人所谓的上帝”，真正的唯一性、无限性、非物质性与单纯性尚未证成，全须留待后续第 3 至 11 问借助“存在实现即本质”才逐一收拢到同一位上帝身上。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Aquinas §2",
+                "url": "https://plato.stanford.edu/entries/aquinas/"
+              },
+              {
+                "label": "New Advent · ST I, Q. 2",
+                "url": "https://www.newadvent.org/summa/1002.htm"
+              }
+            ]
+          }
         },
         {
           "id": "aquinas:work:summa:sec:soul-form",
           "kind": "chapter",
-          "name": "理智灵魂作为身体形式",
-          "title": "《神学大全》理智灵魂作为身体形式",
-          "location": "I, q.76, a.1",
-          "text": "回应柏拉图二元论与阿威罗伊分离理智说，论证唯有将理智灵魂确立为具体身体的唯一实体形式，才能说明“我”作为一个统一体在感觉与思考。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "理智灵魂作为身体唯一实体形式",
+          "title": "《神学大全》理智灵魂作为身体唯一实体形式",
+          "location": "I, q.75, a.2, 6；I, q.76, a.1, 3–4",
+          "text": "继 I, q.75 论证人类理智灵魂因能普遍认识一切物体本性而不依赖肉体器官、因而具备“自存不灭性”之后，I, q.76 直击西方心身哲学最艰难的张力：若灵魂能独立存在，它究竟如何与肉体结合为统一的一个“人”？第 1 条正面反驳柏拉图“灵魂如舵手驾驶身体舟船”与阿威罗伊“唯一分离理智外接人类表象”的双重错误：因为“同一个我”既感觉痛苦又在思考抽象原理，只有将理智原则本身确立为具体人体的实体形式（forma substantialis），思维活动才能真正属于“这个具体的人”。第 3–4 条进一步激进主张“唯独一个实体形式统摄人体的植物、感性与理智功能”，排斥当时方济各会派流行的“多形式叠加说”。",
+          "editorialPassage": true,
+          "reference": "https://www.newadvent.org/summa/1076.htm",
+          "readingNote": {
+            "title": "精读要点：既自存不朽，又是身体唯一形式——托马斯人类学的张力核心",
+            "summary": "阿奎那拒绝把人拆成“不朽的纯精神灵魂 + 现成物质躯壳”，坚持死后脱离肉体的灵魂反而处于“不完满”状态。",
+            "location": "I, q.75, a.2, 6; I, q.76, a.1, 3–4",
+            "closeReading": "I, q.76 是理解阿奎那与柏拉图、笛卡尔截然有别的关键文本：1）按质形论，实体形式赋予物质存在并使人成其为有血有肉的有机体，不存在一个先已成“人体”再被装入灵魂的盒子；2）也正因此，阿奎那在 I, q.75, a.4 甚至坦然写下“灵魂不是我”（anima mea non est ego）——脱离身体的分离灵魂虽凭借非物质理智活动继续存续，却已不再是一个完整的人（person），这为其兼融哲学不朽与基督教身体复活提供了精巧桥梁。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Aquinas §5",
+                "url": "https://plato.stanford.edu/entries/aquinas/"
+              },
+              {
+                "label": "New Advent · ST I, Q. 76",
+                "url": "https://www.newadvent.org/summa/1076.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "aquinas:work:summa:sec:cognition-abstraction",
+          "kind": "chapter",
+          "name": "主动理智抽象论与对“神圣光照”的修正",
+          "title": "《神学大全》主动理智抽象论与对“神圣光照”的修正",
+          "location": "I, q.84, a.1, 5–7；I, q.85, a.1–2",
+          "text": "第 84 问系统检视人类理性认识物质事物的起源。针对德谟克利特感官物理主义与柏拉图天赋/分离理念说，第 5 条极具策略性地“礼貌修正”奥古斯丁的神圣光照论：阿奎那承认理智活动归根结底分有了上帝之光的印记，但人类理智无需额外等待每一次直接超自然照射才能看清真理，因为上帝已在每位个体灵魂内赋予了自身的“主动理智”（intellectus agens）之光（a.5–6）；第 7 条据此坚持今生任何理智判断皆须“转向感性幻象”（conversio ad phantasmata）。第 85 问第 2 条则确立关键认识论区分：抽象所得的“理智意象”（species intelligibilis）不是被认识的对象本身，而是理智得以直接认识外在客观事物性质的“中介工具”（id quo）。",
+          "editorialPassage": true,
+          "reference": "https://www.newadvent.org/summa/1084.htm",
+          "readingNote": {
+            "title": "精读要点：直接实在论的守护——意象是“凭借它认识”，而非“被认识的表象幕布”",
+            "summary": "I, q.85, a.2 的区分直面近代“观念幕布”怀疑论的源头：心灵认识的是石头本身，而不是大脑里的石头意象。",
+            "location": "I, q.84, a.5–7; I, q.85, a.1–2",
+            "closeReading": "把 I, q.84–85 与奥古斯丁及近代认识论并读极见深意：1）与同时代依然坚守奥古斯丁光照说的波拿文图拉相反，阿奎那通过“主动理智作为内建光照”为人类自然认知确立了充沛的自主性；2）尤为精彩的是 I, q.85, a.2 对“表象主义”的预先驳斥——若理智直接认识的只是自己心中的印象意象而非外在事物，那么一切科学就只研究心灵观念而沦为彼此矛盾的主观之争。此条日后深刻启发了现代分析与现象学界关于意向性的反思。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Aquinas §6.1–6.2",
+                "url": "https://plato.stanford.edu/entries/aquinas/"
+              },
+              {
+                "label": "New Advent · ST I, Q. 84",
+                "url": "https://www.newadvent.org/summa/1084.htm"
+              }
+            ]
+          }
         },
         {
           "id": "aquinas:work:summa:sec:natural-law",
           "kind": "chapter",
-          "name": "自然法的普遍性与人法界限",
-          "title": "《神学大全》自然法的普遍性与人法界限",
-          "location": "I-II, q.94, a.2 & a.4",
-          "text": "阐述“趋善避恶”作为实践理性自明第一原理，区分不变的自然法普遍原则与随历史情境变动的具体推论，并确立违背自然法的恶法不具真正法效。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "自然法、永恒法与人法的正当性界限",
+          "title": "《神学大全》自然法、永恒法与人法的正当性界限",
+          "location": "I-II, q.90–96（重点 q.91, a.2；q.94, a.2, 4；q.95–96）",
+          "text": "在“法论”（Treatise on Law, I-II, qq.90–97）中，第 90 问将法定义为“由关照共同体者颁布、旨在公共善的理性指令”（ordinatio rationis，拒绝纯粹意志命令论）。第 91 问划分永恒法、自然法、人法与神法，界定自然法即“理性受造物对永恒法的分有”（a.2）。第 94 问第 2 条与思辨理性的“非矛盾律”平起平坐，提出实践理性的第一不证自明原则：“善应被追求践行，恶应被避免”（Bonum est faciendum et prosequendum, et malum vitandum），并依次依存在保全、家庭繁衍及求真群居三层自然倾向展开具体规准。第 94 问第 4 条与第 95–96 问论证第一原理普遍不变，但具体推论随情境可发生豁免，且违背自然法的暴政恶法“更似暴行而非真正的法”（I-II, q.96, a.4 引奥古斯丁）。",
+          "editorialPassage": true,
+          "reference": "https://www.newadvent.org/summa/2094.htm",
+          "readingNote": {
+            "title": "精读要点：从“自然倾向”到实践理性的规范力量，以及“恶法非法”",
+            "summary": "自然法不是任意套加在人性上的外在神谕禁令，而是实践理性反思人类自然向往并加以秩序化的客观准则。",
+            "location": "I-II, q.90, a.4; q.91, a.2; q.94, a.2, 4; q.96, a.4",
+            "closeReading": "当代围绕 I-II, q.94, a.2 形成“传统托马斯派”与“新自然法学派”（Finnis / Grisez）的重要争论：前者主张人通过形而上学理解人性自然目的而认知何为善；后者则紧扣 q.94, a.2 文本指出实践理性是自主地从内部直接直观基本人类善（生命、知识、友爱等），绝非机械地从自然事实强推“应当”，从而回应休谟断层。同时，I-II, q.96, a.4 对恶法仅在避免更大社会混乱时才权宜忍受、但在违背神圣善时不具良心约束力的界定，构成了近代宪政与公民不服从理论的中世纪基石。",
+            "sources": [
+              {
+                "label": "SEP · Aquinas' Moral, Political, and Legal Philosophy §5–6",
+                "url": "https://plato.stanford.edu/entries/aquinas-moral-political/"
+              },
+              {
+                "label": "New Advent · ST I-II, Q. 94",
+                "url": "https://www.newadvent.org/summa/2094.htm"
+              }
+            ]
+          }
         }
       ]
     }
