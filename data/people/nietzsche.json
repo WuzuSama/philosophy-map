@@ -12,8 +12,40 @@
   "era": "nineteenth",
   "domain": "ethics",
   "maturity": "deep",
-  "summary": "现代性危机最震撼人心的诊断者与价值颠覆者。尼采宣告“上帝已死”并预见欧洲虚无主义降临，以谱系学方法揭露传统道德背后的怨恨心理与禁欲理想，呼唤以生命肯定、“权力意志”与“永恒轮回”的终极考验重估一切价值，深刻震荡了海德格尔、福柯、德勒兹与整个 20 世纪思想。",
+  "summary": "现代性危机最震撼人心的诊断者与“重估一切价值”的思想炸药。尼采宣告“上帝已死”并直面超感性形而上学坍塌后欧洲必然降临的虚无主义深渊，发明道德谱系学拆解“善/恶”背后的弱者怨恨（ressentiment）、内疚良心与禁欲理想；继而提出视角主义、自我克服的“权力意志”以及“命运之爱”与“永恒轮回”的生命肯定试金石，深刻震荡海德格尔、福柯、德勒兹与整个 20 世纪欧陆思想。",
+  "scopeNote": "严辨生前著作与身后遗稿汇编：全部成熟文本均写于 1889 年 1 月都灵精神崩溃之前，依次历经早期浪漫悲剧阶段（《悲剧的诞生》1872、《不合时宜的沉思》1873–1876）、中期自由精神格言阶段（《人性的，太人性的》1878、《朝霞》1881、《快乐的科学》1882/1887）及晚期价值重估高峰（《查拉图斯特拉如是说》1883–1885、《善恶的彼岸》1886、《道德的谱系》1887，以及 1888 年高产完稿的《偶像的黄昏》《反基督》《瞧！这个人》）。学界早已证实，曾遭纳粹政治挪用的所谓体系巨著《权力意志》（Der Wille zur Macht）并非尼采本人定稿作品，而是其妹伊丽莎白与彼得·加斯特在尼采失智及逝后从其晚期手稿笔记（Nachlass）中强行拼凑剪辑的产物。",
   "source": "https://plato.stanford.edu/entries/nietzsche/",
+  "additionalSources": [
+    {
+      "label": "SEP · Nietzsche's Moral and Political Philosophy",
+      "url": "https://plato.stanford.edu/entries/nietzsche-moral-political/"
+    },
+    {
+      "label": "Nietzsche Source · Digitale Kritische Gesamtausgabe (eKGWB)",
+      "url": "https://www.nietzschesource.org/eKGWB/index"
+    },
+    {
+      "label": "Project Gutenberg · Beyond Good and Evil",
+      "url": "https://www.gutenberg.org/ebooks/4363"
+    }
+  ],
+  "corpus": {
+    "note": "当代国际尼采学界唯一标准历史校勘依据为 Giorgio Colli 与 Mazzino Montinari 合编十五卷本《尼采全集批判研究版》（Kritische Studienausgabe，简称 KSA，de Gruyter / dtv，1980，精简自完整批判全集 KGW）：KSA 1 收《悲剧的诞生》（pp. 9–156）与《不合时宜的沉思》；KSA 2 收《人性的，太人性的》；KSA 3 收《朝霞》（pp. 9–331）与《快乐的科学》（pp. 343–651）；KSA 4 收《查拉图斯特拉如是说》（pp. 9–408）；KSA 5 收《善恶的彼岸》（pp. 9–243）与《道德的谱系》（pp. 245–412）；KSA 6 收 1888 年晚期诸作（含《偶像的黄昏》pp. 55–161）；KSA 7–13 按年代如实收录未刊手稿笔记，彻底取代伪编《权力意志》；KSA 14–15 为校勘注释与编年总录。开放数字全本见 Paolo D'Iorio 主持的 eKGWB（nietzschesource.org）。",
+    "references": [
+      {
+        "label": "SEP · Friedrich Nietzsche 主条目",
+        "url": "https://plato.stanford.edu/entries/nietzsche/"
+      },
+      {
+        "label": "eKGWB · 尼采批判全集数字版索引",
+        "url": "https://www.nietzschesource.org/eKGWB/index"
+      },
+      {
+        "label": "Project Gutenberg · On the Genealogy of Morals",
+        "url": "https://www.gutenberg.org/ebooks/52319"
+      }
+    ]
+  },
   "keywords": [
     "上帝已死",
     "道德谱系",
@@ -25,7 +57,7 @@
     {
       "id": "nietzsche:theme:tragedy-nihilism",
       "title": "日神与酒神、“上帝已死”与虚无主义",
-      "guide": "早年借阿波罗与狄奥尼索斯冲动解读希腊悲剧的审美救赎；成熟期借疯子宣告“上帝已死”，揭示超感性价值根基坍塌后人类面临的虚无主义深渊。",
+      "guide": "早年借阿波罗梦幻造型冲动与狄奥尼索斯醉境一体化冲动的张力重释希腊悲剧，批判苏格拉底乐观理性主义掩盖存在痛苦的深渊；成熟期借疯子宣判“上帝已死”（FW §125），指出基督教诚实美德最终反噬自身神学基础，迫使人类直面超感性彼岸坍塌后的全面虚无主义危机。",
       "workIds": [
         "nietzsche:work:birth-of-tragedy",
         "nietzsche:work:gay-science"
@@ -34,7 +66,7 @@
     {
       "id": "nietzsche:theme:genealogy-morals",
       "title": "主人/奴隶道德与道德谱系学",
-      "guide": "拒绝把善恶当作永恒先验律令，而是追问“善与恶的观念究竟在什么历史心理条件下诞生”：剖析弱者的“怨恨”（ressentiment）如何发动价值倒转，以及内疚良心与禁欲理想的自我折磨。",
+      "guide": "拒绝把欧洲现行道德当成永恒不言自明的先验公理，转而冷峻追问“善与恶的观念在何种心理—历史条件下发明、并究竟促进还是削弱了人的生命力”。剖析弱者在无法直接外向行动中积郁的“怨恨”（ressentiment）如何将高贵强健的“好/坏”价值倒转为道德绑架的“善/恶”，进而追踪“负罪良心”与“禁欲理想”对生命本能的自我啃噬。",
       "workIds": [
         "nietzsche:work:beyond-good-evil",
         "nietzsche:work:genealogy-of-morals"
@@ -43,100 +75,494 @@
     {
       "id": "nietzsche:theme:eternal-recurrence",
       "title": "视角主义、权力意志与永恒轮回",
-      "guide": "“没有事实，只有解释”——一切认识皆是生命视角的诠释；唯有敢于对生命中的全部欢愉与痛苦说出“愿它永恒重演一次又一次”（命运之爱），才真正克服虚无主义。",
+      "guide": "击碎“无视角、绝对中立的纯粹真理”幻想，主张一切认识都是具身生命驱动力从特定视角出发的诠释，并将生命最深层动力阐明为不断克服自身界限、追求力之充盈扩张的“权力意志”（而非单纯生物苟活自保）；唯有以“命运之爱”（amor fati）迎接“一切痛苦与欢愉都要分毫不差永恒重演”的魔鬼测试（FW §341），才算真正战胜虚无主义。",
       "workIds": [
         "nietzsche:work:gay-science",
         "nietzsche:work:zarathustra",
         "nietzsche:work:beyond-good-evil"
       ]
+    },
+    {
+      "id": "nietzsche:theme:critique-metaphysics",
+      "title": "哲学家偏见、偶像黄昏与价值重估",
+      "guide": "从青年时代反叛苏格拉底到晚期高扬“用铁锤哲学”，逐一敲击“真实世界 vs 虚假世界”的柏拉图—基督教—康德二元体系，揭露“我思主体”“自在因果”“自由意志主语”皆是语言语法与奴隶道德共同捏造的“偶像”；号召未来的“自由精神”与创造性立法者勇于重新评估一切既往最高价值。",
+      "workIds": [
+        "nietzsche:work:birth-of-tragedy",
+        "nietzsche:work:beyond-good-evil",
+        "nietzsche:work:twilight-of-idols"
+      ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "nietzsche:theme:tragedy-nihilism",
+      "to": "nietzsche:theme:critique-metaphysics",
+      "label": "祛魅推深",
+      "note": "早年对苏格拉底乐观理性的审美批判及“上帝已死”的诊断，在成熟期直接演化为对整个传统形而上学“真假世界”二分偶像的系统敲击。"
+    },
+    {
+      "from": "nietzsche:theme:critique-metaphysics",
+      "to": "nietzsche:theme:genealogy-morals",
+      "label": "动机揭秘",
+      "note": "看穿哲学家“纯洁爱智”背后的秘密本能之后，道德谱系学转而解剖究竟是哪类生理心理类型（主人与奴隶）在推动善恶范畴的发明。"
+    },
+    {
+      "from": "nietzsche:theme:genealogy-morals",
+      "to": "nietzsche:theme:eternal-recurrence",
+      "label": "肯定超越",
+      "note": "揭穿否定生命的禁欲理想与怨恨道德后，尼采不满足于纯粹破坏，而以权力意志的自我克服、命运之爱与永恒轮回重构肯定尘世生命的新标尺。"
+    },
+    {
+      "from": "nietzsche:theme:tragedy-nihilism",
+      "to": "nietzsche:theme:eternal-recurrence",
+      "label": "酒神回归",
+      "note": "早年凭借希腊悲剧音乐挽救存在痛苦的“酒神审美正义”，在成熟期脱去叔本华悲观主义外衣后重新锻造为热爱命运的“狄奥尼索斯式永恒轮回”。"
+    }
+  ],
   "works": [
     {
       "id": "nietzsche:work:birth-of-tragedy",
       "title": "悲剧的诞生",
-      "aliases": [],
+      "aliases": [
+        "Die Geburt der Tragödie"
+      ],
       "year": "1872",
-      "maturity": "guided",
-      "description": "以日神梦境造型与酒神醉境狂喜的张力重释希腊悲剧，批判苏格拉底式乐观理性主义扼杀了悲剧深度。",
-      "source": "https://www.gutenberg.org/files/51356/51356-h/51356-h.htm",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "二十八岁巴塞尔古典语文学教授的轰动性处女作（全称《从音乐精神中诞生悲剧》），以日神阿波罗与酒神狄奥尼索斯两大自然艺术冲动的交媾冲突重塑希腊精神史，猛烈批判苏格拉底主义理性乐观论窒息了悲剧神话，并附 1886 年极具清醒反思价值的《自我批判的尝试》。",
+      "edition": "1886 年前导《自我批判的尝试》及正文 25 节；KSA 1:9–156",
+      "source": "https://www.nietzschesource.org/eKGWB/GT",
+      "catalog": "https://www.gutenberg.org/ebooks/51356",
+      "readingNote": {
+        "title": "全书导读：是古典语文学丑闻，还是尼采毕生哲学的总母题萌芽？",
+        "summary": "当维拉莫维茨等正统语文学家痛骂该书“毫无学术考据”时，尼采真正要叩问的是一个哲学核心难题：当人直面生命底层的痛苦、毁灭与荒谬，究竟靠什么不至于崩溃自杀？",
+        "location": "GT, Versuch einer Selbstkritik & §§1–25（KSA 1:11–156）",
+        "closeReading": "阅读《悲剧的诞生》最关键的是将 1872 年初版正文与 1886 年尼采亲自补写的前言《自我批判的尝试》（KSA 1:11–22）对读：青年尼采尚深陷叔本华“世界意志与表象”形而上学及对瓦格纳歌剧复兴的狂热崇拜，写下了“只有作为审美现象，存在与世界才永远得到证明”（§5, KSA 1:47；§24, 1:152）；十四年后成熟尼采虽然辛辣嘲讽自己当年“拿康德和叔本华僵硬配方替酒神歌队唱和”，却骄傲地认领了自己早慧的真正发明——率先把“科学理性本身”当成值得怀疑的症候放到审美与生命的视角下审视。",
+        "sources": [
+          {
+            "label": "SEP · Friedrich Nietzsche §1 & §3",
+            "url": "https://plato.stanford.edu/entries/nietzsche/"
+          },
+          {
+            "label": "eKGWB · Die Geburt der Tragödie",
+            "url": "https://www.nietzschesource.org/eKGWB/GT"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "nietzsche:work:birth-of-tragedy:sec:apollonian-dionysian",
+          "kind": "chapter",
+          "name": "第 1–10 节·日神梦境、酒神醉境与希腊悲剧秘密",
+          "title": "《悲剧的诞生》第 1–10 节·日神梦境、酒神醉境与希腊悲剧秘密",
+          "location": "GT §§1–10；KSA 1:25–75",
+          "text": "打破温克尔曼以来“高贵单纯、静穆和谐”的古典希腊陈腐滤镜，提出艺术进化犹如男女两性共同繁殖那样系于两种自然冲动的永恒冲突与暂歇和解（§1, KSA 1:25–30）：（1）**日神（Apollinisch）冲动**对应做梦、雕塑造型与“个体化原则”（principium individuationis），用明亮澄澈的幻象外观遮蔽深渊恐怖，令生命值得活下去；（2）**酒神（Dionysisch）冲动**对应迷醉、音乐狂欢与个体边界的碎裂狂喜，让人在痛楚与恐怖中直接融入万物“太一”（Ur-Eine）的原始洪流。第 3 节引林神西勒诺斯残酷智慧（“最好的事你办不到：不要出生；次好的是马上死去”，KSA 1:35），随即阐明奥林匹斯明艳诸神与阿提卡悲剧（埃斯库罗斯、索福克勒斯）恰是古希腊人克服彻底悲观绝望的天才发明：悲剧以酒神音乐歌队冲撞日神清晰对话人物，让观众看见英雄毁灭的同时，反因感受到底层充沛无尽的酒神生命力而获得形而上安慰（§§5–8）。",
+          "editorialPassage": true,
+          "reference": "https://www.nietzschesource.org/eKGWB/GT",
+          "readingNote": {
+            "title": "精读要点：“存在只有作为审美现象才得辩护”与叔本华意志论的分合",
+            "summary": "青年尼采借用叔本华“意志 vs 表象”双元框架阐释酒神与日神，却用它来彻底逆转叔本华“否定求生意志”的悲观结论。",
+            "location": "GT §§1–8（KSA 1:25–64；审美辩护 §5 KSA 1:47）",
+            "closeReading": "精读 §§1–8 务必看清青年尼采“以叔本华反叔本华”的暗度陈仓：1）叔本华认为艺术（特别是音乐）的功用是让人暂时喘息、进而熄灭盲目求生意志以走向涅槃寂灭；2）尼采却用古希腊日神造型幻象与酒神合唱歌队证明：希腊人**正因为敏锐洞察人生之苦难深渊**，才没有滑向佛教或叔本华式的消极厌世，反而用艺术创造把苦难本身转化为令人生焕发神采的兴奋剂（§3, §7）！这种“悲剧肯定性”正是他终身贯穿至《道德的谱系》的核心直觉。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Nietzsche §3",
+                "url": "https://plato.stanford.edu/entries/nietzsche/"
+              },
+              {
+                "label": "eKGWB · Die Geburt der Tragödie",
+                "url": "https://www.nietzschesource.org/eKGWB/GT"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nietzsche:work:birth-of-tragedy:sec:socrates-tragic-wisdom",
+          "kind": "chapter",
+          "name": "第 11–15 节与 1886 自批·苏格拉底“理论人”与悲剧之死",
+          "title": "《悲剧的诞生》第 11–15 节与 1886 自批·苏格拉底“理论人”与悲剧之死",
+          "location": "GT §§11–15, 1886 序言；KSA 1:11–22, 75–102",
+          "text": "追查希腊悲剧骤然死亡的元凶，先点名欧里庇得斯把冷静狡黠的市民常识搬上舞台赶走酒神歌队，随即揪出幕后真正的灵魂人物——苏格拉底（§§12–15, KSA 1:81–102）。尼采刻画这位“非神秘主义的反自然逻辑独断者”立下一条统御西方两千年的理论信条：“唯有理智者才是美德者”（美学苏格拉底主义即“一切美必须先是理智上可理解的”），妄图凭理性概念不仅认识存在、甚至**彻底矫正存在**的缺陷与痛苦！第 15 节指出“理论人”（theoretischer Mensch）乐观科学狂热的必然自我反噬：当逻辑与科学一路狂飙终于撞上自身界限（如康德与叔本华揭示的因果时空有限性），逻辑在边缘蛇咬自己尾巴，一种新的“悲剧性认识”迫使人类重新呼唤艺术护持。1886 年补写的《自我批判的尝试》（KSA 1:11–22）则果断清洗当年依附德国浪漫主义与瓦格纳的稚气，重申全书真正发现：“把科学放在艺术视角下看，把艺术放在生命视角下看。”",
+          "editorialPassage": true,
+          "reference": "https://www.nietzschesource.org/eKGWB/GT",
+          "readingNote": {
+            "title": "精读要点：苏格拉底到底是不是尼采纯然憎恨的敌人？——“崇高的误入歧途”",
+            "summary": "仔细读 §§13–15 会发现，尼采对苏格拉底怀着高度复杂的敬畏：正因希腊生命本能已近危机，苏格拉底式理性乐观才一度成为阻止全面崩溃的强制挽救。",
+            "location": "GT §§11–18（KSA 1:75–120）; 1886 序言（KSA 1:11–22）",
+            "closeReading": "留意两处超越简单骂战的深意：1）第 15 节（KSA 1:97–102）并不否认“理论人”在历史上有过伟大生命功用（若没有苏格拉底与亚历山大里亚学术乐观主义将精力导往求知，人类也许早已在相互残杀与悲观厌世中自毁）；2）1886 年前言第 2 节（KSA 1:14）极其精准地为整个后续哲学工程定调——人们总站在科学客观立场上审查艺术或宗教，唯独从未敢把“科学本身的求真意愿”放到生命强弱的天平上去审判；这枚伏笔日后直接在《道德的谱系》第 3 篇彻底引爆。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Nietzsche §3–4",
+                "url": "https://plato.stanford.edu/entries/nietzsche/"
+              },
+              {
+                "label": "Project Gutenberg · The Birth of Tragedy",
+                "url": "https://www.gutenberg.org/ebooks/51356"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "nietzsche:work:gay-science",
       "title": "快乐的科学",
-      "aliases": [],
+      "aliases": [
+        "Die fröhliche Wissenschaft",
+        "La Gaya Scienza"
+      ],
       "year": "1882 / 1887",
-      "maturity": "guided",
-      "description": "格言体杰作，首次推出“上帝已死”的疯子寓言、“命运之爱”（amor fati）以及“永恒轮回”这一最沉重的思想实验。",
-      "source": "https://www.gutenberg.org/ebooks/52124",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "尼采中期“自由精神”格言写作的结晶与晚期价值重估的直接前奏（1882 年初版含四卷，1887 年二版增补极具锋芒的序言与第五卷“我们无畏者”）。全书闪耀着热那亚阳光般的轻快锐利，首度推出疯子宣告“上帝已死”（§125）、“命运之爱”（§276）与“永恒轮回”最沉重思想实验（§341），并预演了科学诚实如何最终拆穿真理自身的形而上神话。",
+      "edition": "1887 年序言、五卷共 383 节及附录诗歌；KSA 3:343–651",
+      "source": "https://www.nietzschesource.org/eKGWB/FW",
+      "catalog": "https://www.gutenberg.org/ebooks/52124",
+      "readingNote": {
+        "title": "全书导读：从“自由精神的知识探索欢愉”走向“最沉重的生命考验”",
+        "summary": "“快乐的科学”（la gaya scienza，源自普罗旺斯游吟诗人）象征一种经过大病初愈后不再沉重自欺、带着舞蹈与嘲讽轻盈探索真理的心智力量。",
+        "location": "FW Vorrede & Bücher I–V（§§1–383；KSA 3:345–651）",
+        "closeReading": "1882 年初版第四卷以 §341“最沉重之砝码”（永恒轮回）和紧接的 §342“查拉图斯特拉下山”（《查拉图斯特拉》开篇逐字初稿！）庄严收官；五年后（1887 年），已经写出《善恶的彼岸》的尼采又补入极其锋利的《第二版序言》与第五卷（§§343–383）。第五卷尤为重要，因为它从《查拉图斯特拉》之后的成熟高地回头审视《道德的谱系》与现代科学——指出即使坚定的无神论实证科学家，依然在无意识中崇拜着那个脱胎于柏拉图和基督教的“真理作为神圣无条件价值”的形而上信仰（§344）。",
+        "sources": [
+          {
+            "label": "SEP · Friedrich Nietzsche §2 & §6",
+            "url": "https://plato.stanford.edu/entries/nietzsche/"
+          },
+          {
+            "label": "eKGWB · Die fröhliche Wissenschaft",
+            "url": "https://www.nietzschesource.org/eKGWB/FW"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "nietzsche:work:gay-science:sec:madman-god-is-dead",
+          "kind": "chapter",
+          "name": "第三卷·“上帝已死”与旧秩序的阴影（§§108, 125）",
+          "title": "《快乐的科学》第三卷·“上帝已死”与旧秩序的阴影（§§108, 125）",
+          "location": "FW §§108–125（重点 §108, §125）；KSA 3:467–482",
+          "text": "第 108 节先以佛陀死后阴影仍在洞穴投射千年的典故点题：“上帝死了，但以人之常情，在千年之内仍会有洞穴显出他的阴影——而我们必须连他的阴影也一并战胜！”随即在哲学史最震撼的第 125 节《疯子》（Der tolle Mensch，KSA 3:480–482）中，一个疯子在明媚上午提着灯笼跑进市场狂呼“我寻找上帝！”，面对围观世俗无神论者的哄堂嘲笑，疯子猛摔碎灯笼直视他们喊道：“上帝去哪里了？**是我们杀了他——你和我！我们都是他的凶手！**……我们怎么能喝干大海、擦掉地平线、把地球从它的太阳上解开？”最后疯子喃喃“我来得太早了……这件伟大事件还在路上，闪电与雷鸣尚需要时间”，闯入教堂唱起上帝的安魂弥撒。",
+          "editorialPassage": true,
+          "reference": "https://www.nietzschesource.org/eKGWB/FW",
+          "readingNote": {
+            "title": "精读要点：为什么嘲笑疯子的“市集无神论者”同样根本没听懂“上帝已死”？",
+            "summary": "“上帝已死”不是一句轻浮得意的新神学/无神论命题，而是指出支撑西方全部道德、科学真理与意义坐标的绝对根基已轰然塌陷。",
+            "location": "FW §108（KSA 3:467）; §125（KSA 3:480–482）",
+            "closeReading": "海德格尔等名家对 §125 的剖析极深：市集上嘻嘻哈哈的现代世俗者早就自以为是不信教的“启蒙进步派”，却毫无察觉他们依然像习惯引力一样依附着基督教遗留的“普世人道、平等进步、绝对真理与道德良心”——一旦真正支撑这套价值天平的“超感性世界（上帝）”在文化深层失效，整座地球便失去了上下左右方向，正坠入“虚无”（§125）！这也是为什么后来尼采把黑格尔或密尔那种“不要上帝却想照旧保留基督教同情与平等道德”的做法痛斥为不彻底的自欺。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Nietzsche §2",
+                "url": "https://plato.stanford.edu/entries/nietzsche/"
+              },
+              {
+                "label": "eKGWB · FW §125",
+                "url": "https://www.nietzschesource.org/eKGWB/FW"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nietzsche:work:gay-science:sec:amor-fati-recurrence",
+          "kind": "chapter",
+          "name": "第四卷·自我立法、“命运之爱”与永恒轮回试金石（§§276, 335, 341）",
+          "title": "《快乐的科学》第四卷·自我立法、“命运之爱”与永恒轮回试金石（§§276, 335, 341）",
+          "location": "FW §§276–342（重点 §276, §290, §335, §341）；KSA 3:519–571",
+          "text": "第四卷《圣热那亚》展开肯定生命的积极美学与存在论检验。§276《为新年而作》许下毕生核心箴言：“**命运之爱**（Amor fati）：愿这从此成为我的爱！……学会把事物中的必然性看作美——如此我将成为使事物变美之人。某日我只想做一个纯然的肯定者！”§290 提出“给自己的性格赋予风格”（一如伟大艺术克服杂乱赋予形式），§335《物理学万岁》犀利拆解康德“普遍定言命令”为自私傲慢的幻象（每个人行动实际上都独一无二），号召成为“我们自己的创造者”。卷终 §341《最沉重的砝码》（Das grösste Schwergewicht，KSA 3:570）设下思想实验：倘若有个恶魔悄然潜入你最孤寂的深夜说，你此刻与过往所过的生命——每一丝痛苦与每一阵欢愉、每一声叹息——都将以分毫不差的同一序列无数次重演，你究竟会咬牙切齿咒骂这恶魔，还是跪倒感谢它说“你是一位神明，我从未听过比这更神圣的话”？",
+          "editorialPassage": true,
+          "reference": "https://www.nietzschesource.org/eKGWB/FW",
+          "readingNote": {
+            "title": "精读要点：永恒轮回是“宇宙物理学假说”还是“存在肯定伦理试金石”？",
+            "summary": "尽管晚期手稿中偶见尼采试探过能量守恒循环论证，但在生前出版的 §341 与《查拉图斯特拉》中，它本质上是检验你究竟爱不爱自己具体一生的终极存在尺度。",
+            "location": "FW §276, §290, §335, §341（KSA 3:521, 530, 560–564, 570）",
+            "closeReading": "精读 §341 须紧扣那句惊心动魄的反问：“假如那思想（永恒轮回）抓住了你，它就会把你此刻的自己彻底改变，或者把你碾得粉碎！”1）区别于康德问“你的行动准则能否成为普遍自然法”（从抽象他者与普遍规律出发），尼采的“新定言命令”问的是：“**你敢不敢对此时此刻这一个具体生命瞬间说出‘我要它永恒重复无数遍’**？”2）这直接把宗教许诺的来世天国、黑格尔式的历史终局补偿或任何“等将来变好了再活”的逃避彻底封死——生命的意义不许赊账给未来，必须即刻承受自身全部残酷与辉煌的重量。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Nietzsche §6.3",
+                "url": "https://plato.stanford.edu/entries/nietzsche/"
+              },
+              {
+                "label": "eKGWB · FW §341",
+                "url": "https://www.nietzschesource.org/eKGWB/FW"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nietzsche:work:gay-science:sec:book5-fearless-perspectivism",
+          "kind": "chapter",
+          "name": "第五卷·科学“求真意志”的形而上信仰与视角主义（§§343–383）",
+          "title": "《快乐的科学》第五卷·科学“求真意志”的形而上信仰与视角主义（§§343–383）",
+          "location": "FW §§343–383（重点 §343, §344, §354, §374）；KSA 3:573–638",
+          "text": "1887 年增补的第五卷首先在 §343 解释为何听闻“上帝已死”反而如拂晓黎明令自由探险家海面重开；随即便在 §344《我们今天依然虔诚到何种地步》（KSA 3:574–577）投下震撼科学哲学的重磅炸弹——科学绝非无前提！哪怕彻底实证的科学也建立在一项未经检验的道德形而上信条之上：**“真理比其他一切都更有价值，哪怕以生命毁灭或受苦为代价也绝不允许欺骗。”**尼采惊呼：既然自然生命常常正是靠幻象、简化与视角错误得以延续，那么无条件崇拜真理的科学求真意志归根结底竟仍源自柏拉图—基督教“神即真理、真理即神圣”的禁欲信念！随后 §354 将人类“意识”解释为因脆弱必须借助群居语言沟通而产生的表面肤浅网，§374《我们新的无限》（KSA 3:626–627）进一步断言人类智力无力“脱离自身视角去眺望无视角的客观角落”，世界对我们由此敞开为无穷可诠释的透视场。",
+          "editorialPassage": true,
+          "reference": "https://www.nietzschesource.org/eKGWB/FW",
+          "readingNote": {
+            "title": "精读要点：从 §344 到《道德的谱系》第三篇——“客观科学本身是最后的禁欲理想”",
+            "summary": "为什么尼采并非粗糙的相对主义者，却宣称科学自身的“无条件求真意愿”仍然是一笔未清算的神学遗产？",
+            "location": "FW §§343–344, §354, §374（KSA 3:573–577, 590–593, 626–627）",
+            "closeReading": "联系 §344 与 §374 能精准辨清尼采的“视角主义”（Perspectivism）到底主张什么、不主张什么：1）在 §§344 与 354，尼采并不说“一切科学事实都是假的”或“地球围着太阳转只是随便编的故事”；相反，他高度肯定严密的经验语文学与生理学检查方法（§335“物理学万岁”），真正被质疑的是把“不计生命后果的纯客观真理”神圣化为最高绝对目的的**价值预设**；2）在 §374（以及 GM III §12）中，拒绝“无视角的上帝之眼（view from nowhere）”不是否定认识，而是呼吁动用“越多双眼睛、越多不同情感视角去观察同一事物，我们的‘客观性’才越完整丰富”。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Nietzsche §6.2",
+                "url": "https://plato.stanford.edu/entries/nietzsche/"
+              },
+              {
+                "label": "eKGWB · FW §344",
+                "url": "https://www.nietzschesource.org/eKGWB/FW"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "nietzsche:work:zarathustra",
       "title": "查拉图斯特拉如是说",
-      "aliases": [],
+      "aliases": [
+        "Also sprach Zarathustra"
+      ],
       "year": "1883–1885",
       "maturity": "guided",
-      "description": "哲理散文诗巨著，通过骆驼—狮子—孩童的精神三变、超人理想与永恒轮回颂扬创造性的生命肯定。",
-      "source": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html",
+      "description": "拟作宗教预言体散文诗的哲学长卷，借古波斯先知查拉图斯特拉下山传道重演并颠覆《圣经》福音叙事，集中提出骆驼（负重旧道德）—狮子（神圣说不）—孩童（遗忘重来、天真创造）的“精神三变”、克服平庸“末人”的“超人”（Übermensch）理想、生命自我超越以及永恒轮回的醉歌。",
+      "edition": "四卷；KSA 4:9–408",
+      "source": "https://www.nietzschesource.org/eKGWB/Za-I",
+      "catalog": "https://www.gutenberg.org/ebooks/1998",
       "readingNote": null,
       "sections": []
     },
     {
       "id": "nietzsche:work:beyond-good-evil",
       "title": "善恶的彼岸",
-      "aliases": [],
+      "aliases": [
+        "Jenseits von Gut und Böse",
+        "未来哲学序曲"
+      ],
       "year": "1886",
-      "maturity": "guided",
-      "description": "犀利批判哲学家的真理偏见、奴隶道德与现代平庸民主，勾勒“未来哲学”的视角主义与权力意志轮廓。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "尼采自己明确定位为“未来哲学序曲”与理解其思想核心的最佳综合入口。全书九章犀利剖析历代哲学家隐藏在冰冷逻辑推演背后的本能偏见，用“驱力综合的视角主义”拆穿笛卡尔“我思”与因果原子论虚构，并在第 5、9 章正式确立“主人道德 vs 奴隶道德”及欧洲现代平庸民主与高贵等级的批判格局。",
+      "edition": "序言与九章共 296 节及末诗；KSA 5:9–243",
+      "source": "https://www.nietzschesource.org/eKGWB/JGB",
+      "catalog": "https://www.gutenberg.org/ebooks/4363",
+      "readingNote": {
+        "title": "全书导读：用“心理学与语文学”撬动两千年形而上学地基",
+        "summary": "在《善恶的彼岸》中，尼采放弃了《查拉图斯特拉》的先知诗体，重新挥舞精准讽刺的散文手术刀直指康德、斯宾诺莎、笛卡尔与功利主义。",
+        "location": "JGB Vorrede & §§1–296（KSA 5:11–243）",
+        "closeReading": "全书前四章与后五章构成极其清晰的“理论解构 → 道德与政治重估”结构：第一章《论哲学家的偏见》（§§1–23）堪称现代反本质主义与解构认识论的宣言书——直指几乎一切伟大哲学体系都是作者道德本能披上抽象推论外衣的“自我告白”；第二、三章描绘摆脱教条与群氓恐惧、实验性试探价值的“自由精神”与宗教心理学；第五章《道德的自然史》与第九章《什么是高贵》则把焦点聚拢到“主人道德与奴隶道德”的根本分类，为隔年《道德的谱系》奠定完整概念蓝图。",
+        "sources": [
+          {
+            "label": "SEP · Nietzsche's Moral and Political Philosophy",
+            "url": "https://plato.stanford.edu/entries/nietzsche-moral-political/"
+          },
+          {
+            "label": "eKGWB · Jenseits von Gut und Böse",
+            "url": "https://www.nietzschesource.org/eKGWB/JGB"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "nietzsche:work:beyond-good-evil:sec:prejudices-perspectivism",
+          "kind": "chapter",
+          "name": "第 1 章·哲学家的偏见、批判“我思”与权力意志",
+          "title": "《善恶的彼岸》第 1 章·哲学家的偏见、批判“我思”与权力意志",
+          "location": "JGB §§1–23；KSA 5:15–39（并 §36）",
+          "text": "序言玩笑发问：“假设真理是个女人——难道我们没有理由怀疑历来笨拙独断的哲学家不懂得追求女人？”随即第 1 章对真理崇拜发出连环爆破：§1–2 揭穿形而上学“对立价值的迷信”（误以为高级真理绝不可能生发于自私错误或低微生命冲动，于是杜撰超感性彼岸源头）；§4 宣告即使某些最错误的判断（如康德先天综合判断）对生命保存也不可或缺——问题不在真假本身，而在“它促进生命到何种程度”；§6 断定历代伟大哲学其实是哲学家道德意图的自传；§11 辛辣嘲讽康德所谓“靠一种能力（Vermögen）”解释先天综合判断就像喜剧里说鸦片让人睡着只因它有“催眠能力”；§16–19 拆解笛卡尔“我思”为预设过多主词、动作与自由意志同一的民间迷信——思想只是在想（es denkt），并非由主语实体制造；最后在 §23 宣布把“心理学作为一切科学之女王”与权力意志形态学，并在 §36 做著名的宇宙解释实验，把世界一切有机与无机驱力假定为共同的“权力意志”。",
+          "editorialPassage": true,
+          "reference": "https://www.nietzschesource.org/eKGWB/JGB",
+          "readingNote": {
+            "title": "精读要点：第 16–19 节对“我思主体”与“自由意志”的解构如何预告分析哲学与解构主义？",
+            "summary": "尼采把“自由意志”拆解为“下命令的驱力”压倒“服从的驱力”后，事后胜利感错投为单一主体的幻觉；并把所谓原子因果律看作把世界拟人化强加规则的“解释”。",
+            "location": "JGB §§1–23, §36（KSA 5:15–39, 54–55）",
+            "closeReading": "精读第 1 章不可遗漏三项极具现代穿透力的分析：1）**对笛卡尔与叔本华的双重清算**（§§16–19）：所谓“直接确定性”（“我思”或“我意愿”）其实早已偷偷依赖了日常语法的主谓结构（“先有一个‘我’，然后它发动‘思’”），正如物理学家幻想因果有“推动者与受动者”，实则只是我们把身体权力感受投射出去的修辞；2）**康德批判**（§11）：不是真驳斥认识论细节，而是讽刺“仅仅把问题命名成某种神秘先天能力”根本没有解释能力何以合法；3）**第 36 节文本结构**：留意 §36 全段刻意用“假设我们假定……”（Gesetzt, dass…）的实验条件语气提出“权力意志”假说，学界（Clark / Leiter vs Schacht / Deleuze）至今热烈争论它究竟是严格形而上学主张还是纯粹启发式反形而上假说。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Nietzsche §4 & §6.1",
+                "url": "https://plato.stanford.edu/entries/nietzsche/"
+              },
+              {
+                "label": "eKGWB · JGB §1–23",
+                "url": "https://www.nietzschesource.org/eKGWB/JGB"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nietzsche:work:beyond-good-evil:sec:natural-history-morals",
+          "kind": "chapter",
+          "name": "第 5 章·道德的自然史、牛群本能与平等批判",
+          "title": "《善恶的彼岸》第 5 章·道德的自然史、牛群本能与平等批判",
+          "location": "JGB §§186–203；KSA 5:105–128",
+          "text": "第 186 节讥笑包括叔本华、康德在内的欧洲伦理学家自以为在“为道德奠基”，实则无一例外只是老老实实把现成流行欧洲市民偏见神圣化为普遍理性法则，从未敢把各种异域、古代、残酷道德类型并列比较，建立一门冷静的“道德类型学”（Typenlehre der Moral）。§188 提出深刻的自由辩护悖论：世上一切高贵文化、语言、舞蹈与思想纪律的诞生，全靠“长期在同一方向上被迫服从的强制约束”（反驳浪漫无政府式放纵与平庸安逸）。§195–202 辛辣剖析欧洲现代民主主义、功利主义与社会主义不过是基督教“群畜道德”（Herdenmoral）的世俗化余绪——它们只追求消除痛苦、抹平等级差异与人畜无害的安全感，视一切独立卓绝、不肯合群的高贵心灵为邪恶危险（§201–202）；第 203 节因而热烈呼唤“新的哲学家”去扭转人类整体滑向平庸群居动物的退化命运。",
+          "editorialPassage": true,
+          "reference": "https://www.nietzschesource.org/eKGWB/JGB",
+          "readingNote": {
+            "title": "精读要点：如何区分尼采“反平庸大众政治”的贵族文化理想与法西斯极端种族政治的本质对立？",
+            "summary": "尼采痛恨普鲁士民族主义、反犹狂热与国家崇拜（称之为“新偶像”），他推崇的是创造性的“距离感激情”（Pathos der Distanz）与跨国“好欧洲人”。",
+            "location": "JGB §§186–203（KSA 5:105–128，参考第 8 章“民族与祖国” §§240–256）",
+            "closeReading": "精读第 5 章（连同后文 §§240–256）必须清理百年政治史最严重的污名误读：1）尼采鄙视民主平等主义（§202）和英国功利主义（§228：“人并不追求幸福，只有英国人才那样”），靶心在于现代消费舒适和平庸“末人”取消了一切伟大精神冒险与悲剧张力；2）但这与帝国沙文主义风马牛不相及——在同一部书第 8 章，尼采痛斥德国“国家疯癫”和“反犹疯子”（§251 甚至戏谑呼吁“把反犹叫嚣者驱逐出境”），赞颂跨民族通婚造就“好欧洲人”；3）不过当代政治哲学（如 Rawls / Nussbaum）也尖锐质疑其“绝大多数人只充当培养少数伟大天才脚手架”的彻底反平等主义代价。",
+            "sources": [
+              {
+                "label": "SEP · Nietzsche's Moral and Political Philosophy §3–4",
+                "url": "https://plato.stanford.edu/entries/nietzsche-moral-political/"
+              },
+              {
+                "label": "eKGWB · JGB §186–203",
+                "url": "https://www.nietzschesource.org/eKGWB/JGB"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nietzsche:work:beyond-good-evil:sec:master-slave-nobility",
+          "kind": "chapter",
+          "name": "第 9 章·“主人道德与奴隶道德”及什么是高贵",
+          "title": "《善恶的彼岸》第 9 章·“主人道德与奴隶道德”及什么是高贵",
+          "location": "JGB §§257–296（重点 §257, §260, §287, §295）；KSA 5:205–240",
+          "text": "第 257 节开篇即宣告人类每一次升华迄今皆归功于等级社会造就的“距离感激情”（Pathos der Distanz）——唯有在心灵内部保持对平庸与高下差异的敏感，自我超越才可能发生。最核心的 §260（KSA 5:208–212）首次系统界定两大道德原型，并强调**即便在同一时代甚至同一颗灵魂之内，两者也常混杂交战**：（1）**主人道德（Herren-Moral）**：价值创造者自身充盈高傲，率先肯定自己的力量、勇武、自我敬重与忠于同侪，把“高贵/卑贱”（gut vs schlecht）等同于高贵自我肯定，对弱小庸劣只怀轻蔑而绝不憎恨；（2）**奴隶道德（Sklaven-Moral）**：出于对强大压迫者的恐惧与深切怀疑，率先把令人畏惧的强者判为“邪恶”（böse），再反向美化温顺、怜悯、怯懦与平等顺从为“善良”（gut），实质上是出于受压抑生命需求的功利防御术。末章以 §§295–296 对诱惑者与哲学之神狄奥尼索斯的深情颂歌以及“文字总把生动正午思想变成发黄秋叶”的感叹收笔。",
+          "editorialPassage": true,
+          "reference": "https://www.nietzschesource.org/eKGWB/JGB",
+          "readingNote": {
+            "title": "精读要点：§260 极容易被漏看的一句关键说明——“两套道德就交织在同一现代灵魂里”",
+            "summary": "“主人”与“奴隶”绝不只是古代罗马与犹太史上的两个封闭社会阶级，更是现代人性内部两股交锋的价值生产方式。",
+            "location": "JGB §§257–262, §287, §295（KSA 5:205–214, 232–240）",
+            "closeReading": "把 §260 读透能免于把尼采庸俗化为暴力崇拜：1）§260 首段即明言“在一切更高更混合的文化中，甚至在同一个人、同一颗灵魂内部，主人道德与奴隶道德都在试图互相调解或直接厮杀”；2）高贵主人之“对自身及强健的自我敬重”（§287）绝非流氓欺负弱者——在主人道德里，真正可耻的是失信于承诺、嫉妒他人和怯懦抱怨（甚至在 §260 强调强者照样会施予怜悯，只是出于充溢之慷慨而非奴隶般的抱团自怜）；3）正是这一精细的双重结构对比，在隔年直接拓展成《道德的谱系》第一篇的宏大论战。",
+            "sources": [
+              {
+                "label": "SEP · Nietzsche's Moral and Political Philosophy §2",
+                "url": "https://plato.stanford.edu/entries/nietzsche-moral-political/"
+              },
+              {
+                "label": "eKGWB · JGB §257–296",
+                "url": "https://www.nietzschesource.org/eKGWB/JGB"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "nietzsche:work:genealogy-of-morals",
       "title": "道德的谱系",
-      "aliases": [],
+      "aliases": [
+        "Zur Genealogie der Moral",
+        "论道德的谱系"
+      ],
       "year": "1887",
       "maturity": "deep",
-      "description": "尼采最具体系性与影响力的批判名著，直接开创 20 世纪谱系学方法。",
-      "edition": "三篇论战文",
-      "readingNote": null,
+      "description": "尼采结构最严整、论证最犀利且对 20 世纪哲学、心理分析与社会史学影响最深远的名著（作为《善恶的彼岸》的补充阐释）。全书通过三篇长论战文，分别以语文学—心理学—宗教社会学视角剖析“善恶与好坏”的价值倒转、“内疚与惩罚”的残酷内存化以及“禁欲理想”在现代科学与哲学中的隐秘延续，开创影响福柯的现代谱系学方法。",
+      "edition": "序言与三篇论战文；KSA 5:245–412（GM I §§1–17；II §§1–25；III §§1–28）",
+      "source": "https://www.nietzschesource.org/eKGWB/GM",
+      "catalog": "https://www.gutenberg.org/ebooks/52319",
+      "readingNote": {
+        "title": "全书导读：谱系学不是寻找神圣纯净的“原始起源”（Ursprung），而是解剖权力挣扎的“出身”（Herkunft）",
+        "summary": "序言（§6）正式亮明全书总靶心：我们从未追问过“我们的道德价值本身究竟有什么价值？”——倘若“善”反倒成了人类停滞萎缩、丧失最高可能性的症候呢？",
+        "location": "GM Vorrede & Abhandlungen I–III（KSA 5:247–412）",
+        "closeReading": "全书三篇以精密三重奏层层逼近核心：第一篇追索“好/坏”向“善/恶”的颠倒，锁定核心驱动力为无力直接发泄的**怨恨**（ressentiment）；第二篇追问良知、承诺与犯罪惩罚，揭开向内受阻的攻击本能如何咬噬自身酿成**负罪良心**（schlechtes Gewissen）；第三篇追问艺术家、哲学家、祭司、圣徒乃至当代客观科学家为何全都在膜拜否定尘世生命的**禁欲理想**——最后揭开震撼谜底：甚至近代看似最反宗教的无神论“纯真求知科学”，依旧只是同一个禁欲理想的最新变种（III §§23–27）！",
+        "sources": [
+          {
+            "label": "SEP · Nietzsche's Moral and Political Philosophy §1–2",
+            "url": "https://plato.stanford.edu/entries/nietzsche-moral-political/"
+          },
+          {
+            "label": "eKGWB · Zur Genealogie der Moral",
+            "url": "https://www.nietzschesource.org/eKGWB/GM"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "nietzsche:work:genealogy-of-morals:sec:essay1",
           "kind": "chapter",
-          "name": "第一篇·“善与恶”与“好与坏”",
-          "title": "《道德的谱系》第一篇·“善与恶”与“好与坏”",
-          "location": "GM I",
-          "text": "区分贵族自我肯定的“好/坏”与弱者出于怨恨发动的“善/恶”价值倒转，剖析道德评判背后的权力心理起源。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第一篇·“善与恶”与“好与坏”及猛禽羔羊寓言",
+          "title": "《道德的谱系》第一篇·“善与恶”与“好与坏”及猛禽羔羊寓言",
+          "location": "GM I §§1–17；KSA 5:257–289",
+          "text": "迎头痛击斯宾塞等“英国心理学家”把“利他有用”当作“好”之起源的浅薄无历史感臆测（GM I §§1–3），借希腊、拉丁与德语语源考证指出，最初决定“好”（gut / agathos / bonus）的绝非受惠弱者的感激，而是居上位的高贵骑士凭丰沛自豪宣称自己就是“好的”，而把庸碌怯懦的平庸者顺手贬称“坏的”（schlecht，原义仅指朴陋普通，§4）。真正的“道德奴隶起义”始于丧失外在行动报复能力的阶层（经祭司等级引导）因持久**怨恨**（ressentiment）而发动创造性价值翻转（§§7–10）：先给令其痛苦畏惧的强者贴上核心词“**恶**”（böse），然后才把自己这一无害顺从方顺理成章夸耀为“**善**”（gut）！第 13 节留下哲学史著名的“猛禽与小羊”寓言（KSA 5:278–281）：小羊怨恨“猛禽是恶的、而越不像猛禽的小羊越是善的”，这暗中偷偷制造了“闪电背后还有个决定要不要闪的自由主体”的语法虚构——仿佛强者完全有本事选择变成小羊却故意不选！",
+          "editorialPassage": true,
+          "reference": "https://www.nietzschesource.org/eKGWB/GM",
+          "readingNote": {
+            "title": "精读要点：第 13 节“行为背后没有独立施动者”与休谟自我的隔空呼应",
+            "summary": "为什么说“闪电就是它的闪光本身”？因为将“力量”与其“外在表现”剥离开、强加一个负责任的形而上“灵魂主词”，正是弱者制造道德审判的语言陷阱。",
+            "location": "GM I §§4–17（语源 §4–5；怨恨起义 §7–11；猛禽小羊 §13 KSA 5:278–281）",
+            "closeReading": "精读第一篇重点盯牢两条思想主线：1）**怨恨的价值创造性**（§10）：主人评价是自发肯定自己的“Yes”在前、顺便俯瞰低劣“bad”在后；奴隶评价却必须先把他人“邪恶”（No!）树立在先，才间接反推出自己的“善良”，因此弱者道德从骨子里充满对外在敌人的焦虑与复仇幻想（甚至在第 15 节引教父德尔图良想象天堂义人欣赏地狱受刑敌人的“最后审判”）；2）**§13 的语法解构**：正如休谟在内省中找不到承载知觉的实体“自我”，尼采揭破语言把“闪电闪耀”拆成主语（闪电）+ 动词（闪耀）的惯性诱骗了哲学，使弱者可以自欺地把“无力反抗”吹嘘成“仁慈克制自己不报复的自由美德”。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Nietzsche §2",
+                "url": "https://plato.stanford.edu/entries/nietzsche/"
+              },
+              {
+                "label": "eKGWB · GM I",
+                "url": "https://www.nietzschesource.org/eKGWB/GM"
+              }
+            ]
+          }
         },
         {
           "id": "nietzsche:work:genealogy-of-morals:sec:essay2",
           "kind": "chapter",
-          "name": "第二篇·内疚、负罪良心与惩罚",
-          "title": "《道德的谱系》第二篇·内疚、负罪良心与惩罚",
-          "location": "GM II",
-          "text": "追溯承诺能力、债主—债务人关系与残酷记忆，揭示向外受阻的本能如何转向内心啃噬自身，酿成“负罪良心”。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第二篇·承诺、债主债务人与“负罪良心”诞生",
+          "title": "《道德的谱系》第二篇·承诺、债主债务人与“负罪良心”诞生",
+          "location": "GM II §§1–25；KSA 5:291–337",
+          "text": "开篇即惊人发问：“培育一种**能够做出承诺（versprechen）的动物**，这岂不是大自然关于人给自己提出的悖论任务吗？”（GM II §1）人天生具有积极保全心灵安宁的“遗忘力”（Vergesslichkeit）；为了打破遗忘、把人锻造成可靠守约的理性社会成员，整部前史依靠残酷的“记忆术”（只有不停造成剧痛的东西才会留在记忆里：活埋、车裂、石刑、剜肉，§3）。第 4–8 节彻底颠倒康德伦理学，指出道德的“内疚/负罪”（Schuld）最初纯粹脱胎于极其物质的商业词汇“**债务**”（Schulden）！当无力偿债时，债主通过合法折磨债务人肉体获得的残忍快感折抵金钱损失（§§5–6）。直到人类突然被强力国家与和平法律圈进笼子——原本向外发泄的野蛮攻击本能彻底受阻（§16, KSA 5:321–324），“一切不能向外释放的本能全向内转”，野人开始像撞向笼栏的困兽般自我撕咬折磨，遂酿就人类最深重的内在疾病与同时也是最高贵深刻灵魂的起点：**“负罪良心”**（schlechtes Gewissen），并最终被基督教债权神学夸大为永远还清不了的“对上帝原罪之债”（§§19–22）。",
+          "editorialPassage": true,
+          "reference": "https://www.nietzschesource.org/eKGWB/GM",
+          "readingNote": {
+            "title": "精读要点：第 12 节谱系学黄金法则与向内压抑（预告弗洛伊德）",
+            "summary": "第 12 节阐明“事物的起源与其最终用途截然无关”；第 16–22 节则以本能受阻内转机制几乎完整预告了弗洛伊德精神分析的“压抑与超我”。",
+            "location": "GM II §§1–25（重点承诺 §§1–3；债与罪 §§4–8；用途谱系原则 §12；向内转 §§16–22）",
+            "closeReading": "精读第二篇绝不可遗漏两处思想巅峰：1）**GM II §12（KSA 5:313–316）的谱系方法宣言**：全书最核心的方法论警句就在这里——人们（包括达尔文目的论者与英国功利派）总天真地把“惩罚目前的功能（比如教化改造罪犯）”当作最初发明惩罚的原因！尼采指出：一种制度或器官（如眼睛或刑罚）在历史长河中被无数先后占据它的“权力意志”反复重新解释、挪作新用，“整个事物的历史就是一连串前后继起、或多或少独立的征服与重释过程”（§12）——这正是福柯 1971 年名篇直接吸纳的谱系学核心；2）**从负罪感之“疾病如怀孕”**（§19）：尼采并不只骂负罪良心，反而惊叹这病痛“令人充满未来”，因为只有深刻受苦的内心才孕育出复杂艺术与自我超越的伟大张力。",
+            "sources": [
+              {
+                "label": "SEP · Nietzsche's Moral and Political Philosophy §2.2",
+                "url": "https://plato.stanford.edu/entries/nietzsche-moral-political/"
+              },
+              {
+                "label": "eKGWB · GM II",
+                "url": "https://www.nietzschesource.org/eKGWB/GM"
+              }
+            ]
+          }
         },
         {
           "id": "nietzsche:work:genealogy-of-morals:sec:essay3",
           "kind": "chapter",
-          "name": "第三篇·禁欲理想意味着什么",
-          "title": "《道德的谱系》第三篇·禁欲理想意味着什么",
-          "location": "GM III",
-          "text": "追问为何否定生命的禁欲理想在艺术、哲学与现代客观科学中长盛不衰：“人宁愿追求虚无，也不愿无所追求。”",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第三篇·禁欲理想意味着什么（科学与客观性透视）",
+          "title": "《道德的谱系》第三篇·禁欲理想意味着什么（科学与客观性透视）",
+          "location": "GM III §§1–28；KSA 5:339–412（重点 §1, §12, §§23–28）",
+          "text": "以极具震撼力的疑问句领起全篇：“禁欲理想意味着什么？”（GM III §1）逐层检视它在各人群身上的截然不同功能：对艺术家（如晚期瓦格纳）它只是一层装饰；对哲学家（从柏拉图到叔本华、康德“无利害美”）它其实是保护沉思独立、不受感官琐事和婚姻纠缠的有利生物条件（§§5–8）；唯独在**禁欲祭司**手里（§§11–20），它化作医治疲惫衰弱群氓的悖论良药——祭司本身也生着病，却用“痛苦全是你自己有罪！”的罪感解释替毫无意义的受苦编出故事，通过激起愧疚激情暂时麻痹虚无痛苦，同时把羊群永久锁在自卑依赖中。终章（§§23–28）骤然转回“我们自由精神以为早就战胜了禁欲理想？错了，现代客观科学与无神论正是它的最高最精微的完成形式！”——只要科学依旧无条件神圣化真理、压抑激情、否定感官诠释价值，它仍在替基督教真理观站岗，直到“求真意志在自身内部自我意识并自行扬弃”（§27）。全书以刺破人心的总结收束（§28, KSA 5:412）：“**人宁愿追求虚无，也不愿无所追求**。”",
+          "editorialPassage": true,
+          "reference": "https://www.nietzschesource.org/eKGWB/GM",
+          "readingNote": {
+            "title": "精读要点：第 12 节“多元眼睛的客观性” vs 康德式/柏拉图式“去身无欲的纯认识”",
+            "summary": "禁欲理想哪怕在彻底世俗的今天依然支配人心，正因为没有任何其他“地球意义新理想”站出来提供比“否定此世求无”更有力的追求目标。",
+            "location": "GM III §§1–28（哲学家 §§5–10；视角主义 §12 KSA 5:364–365；科学与虚无 §§23–28）",
+            "closeReading": "精读第三篇须抓住两大极具穿透力的现代性诊断：1）**GM III §12 经典重塑“客观性”**：尼采嘲笑传统认识论（“无意志的纯认识主体”，如叔本华静观或康德超感性自我）根本是一派自我阉割的荒诞悖论——没有了欲望、关切、视角的“纯眼睛”怎么可能去“看”？真正配得上未来哲学的“客观性”，恰是主动调动并控制越来越多截然不同的情感眼睛去看同一个问题；2）**§28 末句的拯救悖论**：为什么明知禁欲理想在折磨否定肉体生命，人类却死死抓住它几千年不放？因为相比“痛苦完全毫无意义”这种绝对虚无主义，哪怕是一个“我之所以受苦是因为我配受罪、我必须克欲飞升彼岸”的敌视生命理想，**依然赋予了痛苦一种方向与意义**（拯救了意志免于停摆）——唯待能创造“属于大地的新生命肯定价值”，禁欲理想的统治才能真正落幕。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Nietzsche §2 & §6.2",
+                "url": "https://plato.stanford.edu/entries/nietzsche/"
+              },
+              {
+                "label": "eKGWB · GM III",
+                "url": "https://www.nietzschesource.org/eKGWB/GM"
+              }
+            ]
+          }
         }
       ]
+    },
+    {
+      "id": "nietzsche:work:twilight-of-idols",
+      "title": "偶像的黄昏",
+      "aliases": [
+        "Götzen-Dämmerung",
+        "怎样用铁锤哲学"
+      ],
+      "year": "1889（1888完稿）",
+      "maturity": "guided",
+      "description": "尼采在 1888 年崩毁前夕以极高浓度凝练而成的哲学思想总览（副题《或如何用铁锤从事哲学思考》），在“哲学中的理性”“‘真实世界’最终如何变成寓言”六步简史中闪电般清算柏拉图、基督教、康德物自身与实证主义，宣判“伴随真实世界一并废除的，还有虚假表象世界”。",
+      "edition": "序言与十一部分；KSA 6:55–161",
+      "source": "https://www.nietzschesource.org/eKGWB/GD",
+      "catalog": "https://www.gutenberg.org/ebooks/52263",
+      "readingNote": null,
+      "sections": []
     }
   ]
 }

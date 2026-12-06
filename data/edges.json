@@ -1488,17 +1488,33 @@
     "additionalReference": null
   },
   {
+    "id": "spinoza-hegel",
+    "fromPerson": "spinoza",
+    "toPerson": "hegel",
+    "fromNode": "spinoza:work:ethics:sec:part1",
+    "toNode": "hegel:work:phenomenology:sec:preface",
+    "type": "回应",
+    "note": "黑格尔盛赞“斯宾诺莎主义是一切哲学的必要起点”，但批评其唯一实体缺乏自我否定的主体动力、把一切有限差异消融在无底深渊中，遂在《精神现象学》序言提出“不仅把真实之物表述为实体，而且同样表述为主体”。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/hegel/",
+    "reference": {
+      "label": "黑格尔《精神现象学》序言 §17（GW 9:18）、《逻辑学·本质论》GW 11:376",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
     "id": "kant-hegel",
     "fromPerson": "kant",
     "toPerson": "hegel",
     "fromNode": "kant:work:pure-critique:sec:antinomy",
-    "toNode": "hegel:work:phenomenology",
+    "toNode": "hegel:work:phenomenology:sec:preface",
     "type": "回应",
-    "note": "黑格尔既赞扬康德揭示理性的二律背反，又批判康德惧怕矛盾而退缩到不可知的“物自体”和空洞形式道德，主张通过辩证法与历史伦理生活（Sittlichkeit）克服主客二元分裂。",
+    "note": "黑格尔既赞扬康德揭示理性必然陷入二律背反，又批判康德在《导论》式的认识论恐惧前退缩到不可知的“物自体”和《法哲学》所批判的空洞形式道德，主张通过辩证法与伦理实体克服主客二元分裂。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/hegel/",
     "reference": {
-      "label": "黑格尔《精神现象学》导论、《法哲学原理》§§135–142",
+      "label": "黑格尔《精神现象学》序言与导论 §§73–89（GW 9:53–62）、《法哲学原理》§§135–140",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1584,17 +1600,33 @@
     "additionalReference": null
   },
   {
+    "id": "comte-mill",
+    "fromPerson": "comte",
+    "toPerson": "mill",
+    "fromNode": "comte:work:positive-philosophy",
+    "toNode": "mill:work:system-of-logic:sec:book6-moral-sciences",
+    "type": "回应",
+    "note": "密尔自 1841 年起与孔德长期通信，高度吸收其“实证哲学”拒斥形而上本体的经验科学方法并与“逆演绎法”一并写入《逻辑体系》第六卷，随后在《奥古斯特·孔德与实证主义》中严厉驳斥孔德晚期“人道教”的威权主义控制方案。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/comte/",
+    "reference": {
+      "label": "密尔《逻辑体系》6.10（CW VIII:911–930）、《奥古斯特·孔德与实证主义》（1865，CW X）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
     "id": "epicurus-mill",
     "fromPerson": "epicurus",
     "toPerson": "mill",
     "fromNode": "epicurus:work:letters:sec:menoeceus",
-    "toNode": "mill:work:utilitarianism",
+    "toNode": "mill:work:utilitarianism:sec:ch2-higher-pleasures",
     "type": "承接",
     "note": "密尔在《功利主义》第 2 章直接援引伊壁鸠鲁反驳“功利主义是猪的学说”的讥讽，指出从伊壁鸠鲁起快乐主义者便始终将智识、审美与心灵安宁等高级快乐置于纯感官享乐之上。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/mill/",
     "reference": {
-      "label": "密尔《功利主义》第 2 章（1861）对照伊壁鸠鲁《致美诺凯信》131–132",
+      "label": "密尔《功利主义》第 2 章（CW X:209–212）对照伊壁鸠鲁《致美诺凯信》131–132",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1604,13 +1636,13 @@
     "fromPerson": "bentham",
     "toPerson": "mill",
     "fromNode": "bentham:work:morals-legislation",
-    "toNode": "mill:work:utilitarianism",
+    "toNode": "mill:work:utilitarianism:sec:ch2-higher-pleasures",
     "type": "师承",
-    "note": "密尔自幼接受父亲詹姆斯·密尔与教父边沁的严格功利主义教育，青年精神危机后修正边沁纯数量快乐观，提出“宁做痛苦的苏格拉底，不做满足的猪”的快乐质量区分。",
+    "note": "密尔自幼接受父亲詹姆斯·密尔与教父边沁的严格功利主义教育，青年精神危机后修正边沁纯数量快乐观，提出“宁做不满足的苏格拉底，不做满足的猪”的快乐质量区分。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/mill/",
     "reference": {
-      "label": "密尔《功利主义》第 2 章、《自传》第 5 章",
+      "label": "密尔《功利主义》第 2 章（CW X:210–214）、《自传》第 5 章（CW I）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1620,13 +1652,13 @@
     "fromPerson": "tocqueville",
     "toPerson": "mill",
     "fromNode": "tocqueville:work:democracy-in-america",
-    "toNode": "mill:work:on-liberty",
+    "toNode": "mill:work:on-liberty:sec:ch1-harm-principle",
     "type": "交往",
-    "note": "密尔为《论美国的民主》撰写两篇长篇书评并与托克维尔长期通信，将托克维尔对“社会舆论多数暴政”的警觉核心吸纳进《论自由》，成为捍卫个性与言论自由的基石。",
+    "note": "密尔为《论美国的民主》撰写两篇长篇书评并与托克维尔长期通信，将托克维尔对“社会舆论多数暴政”的警觉核心吸纳进《论自由》第 1 章，成为以伤害原则捍卫个性与言论自由的基石。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/mill/",
     "reference": {
-      "label": "密尔《论自由》第 1 章与 1835/1840 年《论美国的民主》书评",
+      "label": "密尔《论自由》第 1 章（CW XVIII:219–223）与 1835/1840 年《论美国的民主》书评（CW XVIII）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1636,13 +1668,13 @@
     "fromPerson": "wollstonecraft",
     "toPerson": "mill",
     "fromNode": "wollstonecraft:work:rights-of-woman",
-    "toNode": "mill:work:subjection-of-women",
+    "toNode": "mill:work:subjection-of-women:sec:ch1-subordination",
     "type": "承接",
     "note": "密尔延续并推进了沃斯通克拉夫特以理性平等挑战男性家长制的自由主义女性观，在《妇女的屈从地位》中论证对女性的制度性压制同样扼杀了人类一半的才能与社会进步。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/mill/",
     "reference": {
-      "label": "密尔《妇女的屈从地位》第 1、4 章",
+      "label": "密尔《妇女的屈从地位》第 1、4 章（CW XXI:261–297, 326–340）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1651,14 +1683,14 @@
     "id": "hegel-kierkegaard",
     "fromPerson": "hegel",
     "toPerson": "kierkegaard",
-    "fromNode": "hegel:work:logic",
+    "fromNode": "hegel:work:logic:sec:doctrine-of-being",
     "toNode": "kierkegaard:work:fear-and-trembling",
     "type": "回应",
-    "note": "克尔凯郭尔尖锐讽刺黑格尔打造了宏伟思辨体系宫殿却只能住在旁边的狗舍里；他以亚伯拉罕的信仰之跃与孤立个体的焦虑抉择，捍卫无法被普遍概念和历史辩证法消解的生存真理。",
+    "note": "克尔凯郭尔尖锐讽刺黑格尔打造了宏伟思辨体系宫殿却只能住在旁边的狗舍里，直击《大逻辑》开篇妄图把时间存在运动塞入抽象概念序列的谬误；他以亚伯拉罕的信仰之跃与个体焦虑抉择捍卫不可被系统消解的生存真理。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/kierkegaard/",
     "reference": {
-      "label": "克尔凯郭尔《恐惧与颤栗》《最后的非科学附言》",
+      "label": "克尔凯郭尔《恐惧与颤栗》《最后的非科学附言》批判黑格尔《逻辑学》开端（GW 21:68–70）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1684,13 +1716,13 @@
     "fromPerson": "hegel",
     "toPerson": "marx",
     "fromNode": "hegel:work:phenomenology:sec:master-slave",
-    "toNode": "marx:work:manuscripts-1844",
+    "toNode": "marx:work:manuscripts-1844:sec:hegel-critique",
     "type": "回应",
-    "note": "青年马克思深度消化黑格尔的异化劳动与辩证否定思想，同时批评其头足倒置地把国家与历史归结为绝对精神演化，将辩证法倒转安置在物质生产与阶级实践的现实基础上。",
+    "note": "青年马克思在《1844 年手稿》末节盛赞黑格尔《精神现象学》把劳动理解为人的自我生成过程，同时批评其混淆“对象化”与“异化”、头足倒置地把现实历史归结为绝对精神演化，遂在后续著作中将辩证法倒转安置在物质生产基础上。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/marx/",
     "reference": {
-      "label": "马克思《1844 年经济学哲学手稿》末节、《资本论》第二版跋",
+      "label": "马克思《1844 年经济学哲学手稿》第三手稿末节（MEW 40:568–588）、《资本论》第二版跋（MEW 23:27）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1699,14 +1731,14 @@
     "id": "marx-engels",
     "fromPerson": "marx",
     "toPerson": "engels",
-    "fromNode": "marx:work:german-ideology",
+    "fromNode": "marx:work:german-ideology:sec:premises-production",
     "toNode": "engels:work:anti-duhring",
     "type": "交往",
     "note": "马克思与恩格斯自 1844 年巴黎会面后展开长达四十年的思想与革命合作，合著《德意志意识形态》《共产党宣言》；马克思逝后恩格斯整理出版《资本论》第二、三卷并系统化历史唯物主义。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/marx/",
     "reference": {
-      "label": "《德意志意识形态》（1845–1846）、《共产党宣言》（1848）",
+      "label": "《德意志意识形态》（MEW 3 / MEGA² I/5）、《共产党宣言》（MEW 4）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1764,13 +1796,13 @@
     "fromPerson": "schopenhauer",
     "toPerson": "nietzsche",
     "fromNode": "schopenhauer:work:world-as-will",
-    "toNode": "nietzsche:work:birth-of-tragedy",
+    "toNode": "nietzsche:work:birth-of-tragedy:sec:apollonian-dionysian",
     "type": "回应",
-    "note": "青年尼采奉叔本华为精神导师并借其意志形而上学写出《悲剧的诞生》，但随后彻底反叛叔本华的否定生命与禁欲悲观主义，以“权力意志”“命运之爱”与永恒轮回高扬生命肯定。",
+    "note": "青年尼采奉叔本华为精神导师并借其意志与个体化原则写就《悲剧的诞生》，但随即彻底反叛叔本华的否定生命与禁欲悲观主义，以“权力意志”“命运之爱”与永恒轮回高扬生命肯定。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/nietzsche/",
     "reference": {
-      "label": "尼采《悲剧的诞生》1886 年自我批判尝试、《道德的谱系》第 3 篇",
+      "label": "尼采《悲剧的诞生》§§1–7 及 1886 年自我批判尝试（KSA 1:11–22, 25–57）、《道德的谱系》第 3 篇",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1779,14 +1811,14 @@
     "id": "kant-nietzsche",
     "fromPerson": "kant",
     "toPerson": "nietzsche",
-    "fromNode": "kant:work:groundwork",
+    "fromNode": "kant:work:groundwork:sec:sec2",
     "toNode": "nietzsche:work:genealogy-of-morals:sec:essay2",
     "type": "回应",
-    "note": "尼采把康德的无条件义务与“物自体”视为伪装在严谨理性外衣下的基督教奴隶道德与禁欲理想残余，在《道德的谱系》中以历史谱系拆解责任、良知与负罪感的世俗起源。",
+    "note": "尼采把康德的无条件定言命令与“物自体”视为伪装在严谨理性外衣下的基督教奴隶道德与禁欲理想残余，在《道德的谱系》中以债权债务关系与本能内转拆解责任、良知与负罪感的世俗起源。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/nietzsche/",
     "reference": {
-      "label": "尼采《道德的谱系》第 2 篇 §§6–16、《善恶的彼岸》§§5–11",
+      "label": "尼采《道德的谱系》第 2 篇 §§6–16（KSA 5:300–324）、《善恶的彼岸》§§5–11",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1907,14 +1939,30 @@
     "id": "marx-lenin",
     "fromPerson": "marx",
     "toPerson": "lenin",
-    "fromNode": "marx:work:capital",
+    "fromNode": "marx:work:gotha",
     "toNode": "lenin:work:state-and-revolution",
     "type": "承接",
-    "note": "列宁系统梳理马克思《法兰西内战》与《哥达纲领批判》的国家学说，结合帝国主义时代俄国革命处境，将马克思主义发展为先锋党组织与无产阶级专政的实践理论。",
+    "note": "列宁系统梳理马克思《法兰西内战》与《哥达纲领批判》的国家与社会主义两阶段学说，结合帝国主义时代俄国革命处境，将马克思主义发展为先锋党组织与无产阶级专政的实践理论。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/marx/",
     "reference": {
-      "label": "列宁《国家与革命》第 1、3 章（1917）",
+      "label": "列宁《国家与革命》第 1、3、5 章（1917）对照马克思《哥达纲领批判》（MEW 19）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hegel-lenin",
+    "fromPerson": "hegel",
+    "toPerson": "lenin",
+    "fromNode": "hegel:work:logic:sec:doctrine-of-essence",
+    "toNode": "lenin:work:philosophical-notebooks",
+    "type": "承接",
+    "note": "列宁在 1914–1915 年流亡伯尔尼期间逐页研读黑格尔《逻辑学》，在《哲学笔记》中留下名言“不钻研和理解黑格尔的全部逻辑学，就不能完全理解马克思的《资本论》，特别是它的第 1 章”。",
+    "main": false,
+    "source": "https://www.marxists.org/archive/lenin/works/1914/cons-logic/index.htm",
+    "reference": {
+      "label": "列宁《黑格尔〈逻辑学〉一书摘要》（《哲学笔记》，1914–1915）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2016,6 +2064,22 @@
     "additionalReference": null
   },
   {
+    "id": "nietzsche-heidegger",
+    "fromPerson": "nietzsche",
+    "toPerson": "heidegger",
+    "fromNode": "nietzsche:work:gay-science:sec:madman-god-is-dead",
+    "toNode": "heidegger:work:question-technology",
+    "type": "回应",
+    "note": "海德格尔在 1936–1946 年《尼采》讲演与名篇《尼采的话“上帝死了”》中，将尼采的反柏拉图主义、权力意志与价值重估诠释为西方存在遗忘与主体性形而上学的最终完成，从而通向对现代“座架”（Gestell）技术的追问。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/heidegger/",
+    "reference": {
+      "label": "海德格尔《林中路·尼采的话“上帝死了”》（1943）与《尼采》（1961）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
     "id": "frege-wittgenstein",
     "fromPerson": "frege",
     "toPerson": "wittgenstein",
@@ -2067,14 +2131,14 @@
     "id": "marx-gramsci",
     "fromPerson": "marx",
     "toPerson": "gramsci",
-    "fromNode": "marx:work:german-ideology",
+    "fromNode": "marx:work:german-ideology:sec:ideology-ruling-class",
     "toNode": "gramsci:work:prison-notebooks:sec:hegemony-civil-society",
     "type": "承接",
-    "note": "葛兰西在《狱中札记》中突破经济基础决定论的机械解读，深入开掘上层建筑与市民社会中的文化领导权（霸权）机制，极大丰富了马克思主义政治哲学。",
+    "note": "葛兰西在《狱中札记》中以《关于费尔巴哈的提纲》为哲学基准（名之“实践哲学”），突破经济基础决定论的机械解读，深入开掘统治阶级观念与市民社会中的文化领导权（霸权）机制。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/gramsci/",
     "reference": {
-      "label": "葛兰西《狱中札记》关于历史集团与实践哲学札记",
+      "label": "葛兰西《狱中札记》关于历史集团与实践哲学札记对照《德意志意识形态》（MEW 3:5–7, 52–54）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2275,14 +2339,30 @@
     "id": "hegel-adorno",
     "fromPerson": "hegel",
     "toPerson": "adorno",
-    "fromNode": "hegel:work:phenomenology",
+    "fromNode": "hegel:work:phenomenology:sec:preface",
     "toNode": "adorno:work:negative-dialectics:sec:non-identity",
     "type": "回应",
-    "note": "阿多诺反叛黑格尔“整体即真理”的肯定性辩证闭环，写下名言“整体即虚假”，将黑格尔辩证法的否定力量反转过来捍卫不被概念吞噬的具体“非同一者”。",
+    "note": "阿多诺针锋相对地反转黑格尔《精神现象学》序言“真理即整体”的肯定性辩证闭环，写下名言“整体即虚假”，将辩证法的否定力量转向捍卫不被概念吞噬的具体“非同一者”。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/adorno/",
     "reference": {
-      "label": "阿多诺《最低限度的道德》§29、《否定的辩证法》导论",
+      "label": "阿多诺《最低限度的道德》§29、《否定的辩证法》导论对照黑格尔《精神现象学》序言 §20",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hegel-marcuse",
+    "fromPerson": "hegel",
+    "toPerson": "marcuse",
+    "fromNode": "hegel:work:philosophy-of-right:sec:civil-society",
+    "toNode": "marcuse:work:reason-and-revolution",
+    "type": "承接",
+    "note": "马尔库塞在《理性与革命》中系统厘清黑格尔批判市民社会撕裂的“否定哲学”与马克思社会理论的血脉联系，以此粉碎法西斯国家主义对黑格尔法哲学的歪曲征用。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/marcuse/",
+    "reference": {
+      "label": "马尔库塞《理性与革命：黑格尔与社会理论的兴起》（1941）第 1 部第 6 章",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2363,6 +2443,22 @@
     "source": "https://plato.stanford.edu/entries/arendt/",
     "reference": {
       "label": "阿伦特《人的境况》第 2 章 §§4–6",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "kant-arendt",
+    "fromPerson": "kant",
+    "toPerson": "arendt",
+    "fromNode": "kant:work:judgment:sec:beautiful-taste",
+    "toNode": "arendt:work:life-of-mind",
+    "type": "承接",
+    "note": "阿伦特晚年在新学院讲授《康德政治哲学讲义》，创造性地从《判断力批判》审美共通感与“设身处地为他人思考的宽广心胸”（§40）中提炼出其未竟的政治判断力理论。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/arendt/",
+    "reference": {
+      "label": "阿伦特《康德政治哲学讲义》（1970）与《精神生活》附录对照康德《判断力批判》§40（Ak. 5:293–296）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2579,14 +2675,14 @@
     "id": "mill-rawls",
     "fromPerson": "mill",
     "toPerson": "rawls",
-    "fromNode": "mill:work:utilitarianism",
+    "fromNode": "mill:work:utilitarianism:sec:ch5-justice",
     "toNode": "rawls:work:theory-of-justice:sec:two-principles",
     "type": "回应",
-    "note": "罗尔斯把古典功利主义作为《正义论》的首要对照靶子，批判其允许牺牲少数人基本自由来换取社会总福利最大化，从而严肃忽视了“人与人之间的独立性”。",
+    "note": "罗尔斯把古典功利主义作为《正义论》的首要对照靶子，虽然肯定密尔在《功利主义》第 5 章力图以社会安全效用保卫正义权利的努力，仍批判功利加总框架允许牺牲少数人基本自由来换取总福利最大化，严肃忽视了“人与人之间的独立性”。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/rawls/",
     "reference": {
-      "label": "罗尔斯《正义论》§§5–6",
+      "label": "罗尔斯《正义论》§§5–6 对照密尔《功利主义》第 5 章（CW X:240–259）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2659,14 +2755,14 @@
     "id": "nietzsche-foucault",
     "fromPerson": "nietzsche",
     "toPerson": "foucault",
-    "fromNode": "nietzsche:work:genealogy-of-morals",
+    "fromNode": "nietzsche:work:genealogy-of-morals:sec:essay2",
     "toNode": "foucault:work:genealogy",
     "type": "承接",
-    "note": "福柯在 1971 年《尼采、谱系学、历史》中明确将尼采式的谱系学吸收为中期方法论，摒弃线性起源叙事，转而追踪真理话语、刑罚制度与道德规范背后的微观权力争夺。",
+    "note": "福柯在 1971 年《尼采、谱系学、历史》中明确接过尼采在《道德的谱系》第 2 篇第 12 节开创的谱系学方法论，摒弃线性起源神话，追踪真理话语、刑罚制度与道德规范背后的权力争夺与重释史。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/foucault/",
     "reference": {
-      "label": "福柯《尼采、谱系学、历史》（1971）",
+      "label": "福柯《尼采、谱系学、历史》（1971）对照尼采《道德的谱系》II §12（KSA 5:313–316）",
       "kind": "primary"
     },
     "additionalReference": null

@@ -6492,8 +6492,40 @@ window.philosophyAtlasData = {
       "era": "nineteenth",
       "domain": "metaphysics",
       "maturity": "deep",
-      "summary": "德国观念论的巅峰集大成者。黑格尔克服康德现象与物自身、自然与自由、应然与实然的尖锐对立，将真理理解为在历史与矛盾冲突中动态展开的整体——“实体即主体”，其辩证法、主奴承认与伦理国家理论深刻塑造了马克思、存在主义与全部现当代欧陆思想。",
+      "summary": "德国观念论的巅峰集大成者。面对康德现象与物自身、自然与自由、应然与实然的尖锐断裂，黑格尔主张真理既非静态实体亦非抽象自我，而是在内在矛盾与“扬弃”（Aufhebung）运动中自我展开的整体——“实体即主体”。他以辩证法、相互承认与“伦理实体”重塑现代本体论与国家法哲学，当代学界持续争论其体系究竟属形而上学绝对精神论还是后康德式规范实践哲学。",
+      "scopeNote": "早期在伯尔尼与法兰克福研读宗教、政治经济学与荷尔德林影响；耶拿时期（1801–1807）与谢林合编杂志并写成《精神现象学》（1807）；纽伦堡时期写成三卷本《大逻辑》（1812–1816，1831/1832 年生前修订《存在论》第二版）；海德堡与柏林时期刊行《哲学全书》（1817/1827/1830）及《法哲学原理》（1820/1821）。《历史哲学讲演录》《美学》《宗教哲学》《哲学史》等讲义均系逝世后门人依据黑格尔提纲手稿与听课笔记编纂（含《法哲学》与《小逻辑》中的口头“附释” Zusätze）。",
       "source": "https://plato.stanford.edu/entries/hegel/",
+      "additionalSources": [
+        {
+          "label": "SEP · Hegel's Dialectics",
+          "url": "https://plato.stanford.edu/entries/hegel-dialectics/"
+        },
+        {
+          "label": "SEP · Hegel's Social and Political Philosophy",
+          "url": "https://plato.stanford.edu/entries/hegel-social-political/"
+        },
+        {
+          "label": "SEP · Hegel's Aesthetics",
+          "url": "https://plato.stanford.edu/entries/hegel-aesthetics/"
+        }
+      ],
+      "corpus": {
+        "note": "德文最高权威历史校勘本为北莱茵—威斯特法伦科学院与波鸿黑格尔档案馆编、Felix Meiner 出版的《黑格尔全集》（Gesammelte Werke，简称 GW，1968 年起）：GW 9 收录《精神现象学》（1807），GW 11 与 GW 12 收录初版《逻辑学》（1812/1813 存在论与本质论；1816 概念论），GW 21 收录 1832 年修订版《存在论》，GW 14 收录《法哲学原理》（1820/1821，含 §§1–360 及笔记），GW 13/19/20 收录三版《哲学科学全书纲要》。通行教学亦用 Suhrkamp 二十卷《著作集》（TWA）；英文学界对《精神现象学》普遍并引 A. V. Miller 译本连续段落号（§1–808）及 Pinkard 新译，《逻辑学》用 Miller 或 di Giovanni 译本，《法哲学》用 Nisbet/Wood 译本；中文通行贺麟、杨祖陶、先刚、范扬/张企泰等译本。",
+        "references": [
+          {
+            "label": "SEP · G. W. F. Hegel 主条目",
+            "url": "https://plato.stanford.edu/entries/hegel/"
+          },
+          {
+            "label": "Hegel-by-HyperText (MIA) · 黑格尔英译电子库",
+            "url": "https://www.marxists.org/reference/archive/hegel/index.htm"
+          },
+          {
+            "label": "Project Gutenberg · Phänomenologie des Geistes（德文原版）",
+            "url": "https://www.gutenberg.org/ebooks/6698"
+          }
+        ]
+      },
       "keywords": [
         "辩证法",
         "主奴承认",
@@ -6504,8 +6536,8 @@ window.philosophyAtlasData = {
       "themes": [
         {
           "id": "hegel:theme:dialectic-spirit",
-          "title": "实体即主体、否定性与辩证法",
-          "guide": "真理不是静止的结论，而是包含否定与扬弃（Aufhebung）的完整展开过程；一切有限规定都在自身内在矛盾中向更具体、更丰富的整体转化。",
+          "title": "实体即主体、否定性与思辨辩证法",
+          "guide": "突破知性（Verstand）把概念僵化割裂的界限，证明一切有限规定皆在其自身内含否定矛盾，通过“既取消、又保存并提升”的“扬弃”（Aufhebung）推进至更具体的整体——“真理是整体，实体同时就是主体”。《大逻辑》进一步将形而上学重构为纯粹思想概念自身无前提的辩证推演。",
           "workIds": [
             "hegel:work:phenomenology",
             "hegel:work:logic"
@@ -6514,7 +6546,7 @@ window.philosophyAtlasData = {
         {
           "id": "hegel:theme:recognition-master-slave",
           "title": "自我意识与主奴承认辩证法",
-          "guide": "自我意识唯有在另一个自由自我意识的承认中才能实现；主奴斗争揭示单方面强制服从无法带来真正的承认，反而是奴隶在劳动改造自然中获得独立自我意识。",
+          "guide": "自我意识唯有被另一个独立自由的自我意识所“承认”（Anerkennung），才获得客观实在性；试图以暴力强迫对方降为纯粹工具的“主人”最终陷入依附奴隶却得不到平等承认的悖论，反倒是“奴隶”在面对死亡绝对主宰的战栗与劳动改造外物中，在物上印刻自身形式而成就真正的独立意识。",
           "workIds": [
             "hegel:work:phenomenology"
           ]
@@ -6522,7 +6554,7 @@ window.philosophyAtlasData = {
         {
           "id": "hegel:theme:sittlichkeit-state",
           "title": "市民社会、伦理实体与自由国家",
-          "guide": "超越抽象个体法权与康德式空洞主观道德，主张自由只能在家庭、市民社会与现代法治国家的有机“伦理生活”（Sittlichkeit）中成为现实。",
+          "guide": "把康德只停留在内心空洞普遍化检验的“主观道德”（Moralität）与罗马式原子财产“抽象法”，共同安顿在家庭、市民社会与现代宪政国家的具体制度“伦理生活”（Sittlichkeit）中；尤为洞见深刻地解剖市场“市民社会”如何在满足需要同时撕裂出极度富裕与无产“贱民”（Pöbel），而现代国家须作为自由的现实化加以统筹调节。",
           "workIds": [
             "hegel:work:philosophy-of-right"
           ]
@@ -6530,7 +6562,7 @@ window.philosophyAtlasData = {
         {
           "id": "hegel:theme:world-history",
           "title": "世界历史与自由意识的进展",
-          "guide": "“世界历史无非是自由意识的进展”——借“理性的狡计”解读历史冲突如何于个体激情背后推动人类制度从一人自由迈向全体自由。",
+          "guide": "在绝对精神历史化与客观精神最高界碑的交汇处，主张“世界历史无非是自由意识的进展”，并以“理性的狡计”（List der Vernunft）解释个体激情、英雄野心与民族兴衰如何在非意图后果中推动人类自由制度历东方、希腊、罗马迈向现代全体公民自由。",
           "workIds": [
             "hegel:work:philosophy-of-right",
             "hegel:work:philosophy-of-history"
@@ -6542,89 +6574,429 @@ window.philosophyAtlasData = {
           "from": "hegel:theme:dialectic-spirit",
           "to": "hegel:theme:recognition-master-slave",
           "label": "主体展开",
-          "note": "意识经验的辩证推进在主奴承认中由认识论跃入社会主体间性。"
+          "note": "意识经验通过确定否定超越主客对立的认识论框架，在第四章直接跃入主体间相互承认的社会实践场域。"
         },
         {
           "from": "hegel:theme:recognition-master-slave",
           "to": "hegel:theme:sittlichkeit-state",
           "label": "制度落脚",
-          "note": "相互承认的理想最终需要在现代法治国家与伦理共同体中制度化。"
+          "note": "孤立主奴之间非对称的强制承认充满矛盾，唯有在相互尊重人格法权、市民协作与法治宪制国家的伦理共同体中方获制度和解。"
+        },
+        {
+          "from": "hegel:theme:sittlichkeit-state",
+          "to": "hegel:theme:world-history",
+          "label": "历史审判",
+          "note": "具体国家之间不存在高于主权者的世界警察，历史冲突由此交由《法哲学原理》末章的“世界历史法庭”加以裁断。"
+        },
+        {
+          "from": "hegel:theme:world-history",
+          "to": "hegel:theme:dialectic-spirit",
+          "label": "绝对回归",
+          "note": "绝对精神在历史与文化教化中走完外化与异化航程，在哲学概念中自我认识为一切实在之合理内核。"
         }
       ],
       "works": [
         {
           "id": "hegel:work:phenomenology",
           "title": "精神现象学",
-          "aliases": [],
+          "aliases": [
+            "Phänomenologie des Geistes"
+          ],
           "year": "1807",
           "maturity": "deep",
-          "description": "黑格尔思想的诞生之地与秘密，追踪意识从最朴素的感性确定性一路历经主奴斗争、苦恼意识、启蒙与绝对自由，最终抵达绝对精神的壮阔航程。",
-          "edition": "按自然意识演进阶段分章（序言、意识、自我意识、理性、精神、宗教、绝对知识）",
-          "source": "https://www.marxists.org/reference/archive/hegel/works/ph/phba.htm",
-          "readingNote": null,
+          "description": "黑格尔耶拿时期在拿破仑炮声中完成的心灵史诗与哲学体系“科学导引”。全书以自然意识的“绝望之路”为舞台，让每一种自以为掌握了真理的意识形态（感性确定性、知觉、主奴、苦恼意识、观察理性、安提戈涅伦理、启蒙、法国大革命恐怖、康德道德、艺术宗教）在自身内部暴露矛盾并辩证跃迁，最终抵达与自身和解的“绝对知识”。",
+          "edition": "序言、导论与八章（GW 9；Miller 译本段落号 §1–808）",
+          "source": "https://www.marxists.org/reference/archive/hegel/works/ph/pinkard-translation-of-phenomenology.pdf",
+          "catalog": "https://www.marxists.org/reference/archive/hegel/works/ph/phconten.htm",
+          "additionalSources": [
+            {
+              "label": "Project Gutenberg · 德文原版",
+              "url": "https://www.gutenberg.org/ebooks/6698"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：如何理解“确定否定”与“替自然意识自带标尺”的方法论？",
+            "summary": "黑格尔既不从外部把另一套哲学标准强加给日常意识，也不陷入单纯毁灭性的皮浪怀疑；每种意识形态都是自己检验自己并在失败中孕育新形态。",
+            "location": "GW 9；Miller §§1–808（导论 §§73–89 给出全书方法钥匙）",
+            "closeReading": "全书常被喻为一部“哲学教化小说”（Bildungsroman），其严密推进全系于《导论》（§§73–89）确立的“内在批判”法：每一种意识形态（如“感性确定性”或“斯多葛自由”）都内置一对尺度——它心目中的“真理标准”（自在之物）与它实际拥有的“认识经验”（为意识之物）；当我们把这对内部尺度互相核对时，意识自己就会撞上落差并被迫重构对象与自身（即“确定的否定” bestimmte Negation，§79）。正因如此，读者切勿把全书看成单纯个人心理成长——从第 6 章“精神”起，主奴与理性的个人形态揭晓为早已嵌入整个城邦、启蒙与革命历史共同体中的社会结构。",
+            "sources": [
+              {
+                "label": "SEP · G. W. F. Hegel §3.1",
+                "url": "https://plato.stanford.edu/entries/hegel/"
+              },
+              {
+                "label": "MIA · Phenomenology TOC",
+                "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phconten.htm"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "hegel:work:phenomenology:sec:preface",
               "kind": "chapter",
-              "name": "序言·实体即主体与真理为整体",
-              "title": "《精神现象学》序言·实体即主体与真理为整体",
-              "location": "序言",
-              "text": "阐明真理不是一次性铸成的硬币，而是包含否定过程在内的有机整体，批判谢林式抽象同一为“一切牛都是黑的夜”。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "序言与导论·“实体即主体”与确定否定",
+              "title": "《精神现象学》序言与导论·“实体即主体”与确定否定",
+              "location": "GW 9:9–62；Miller §§1–89（序言 §§1–72；导论 §§73–89）",
+              "text": "后补写成的《序言》是黑格尔全部哲学的总宣言：真理绝不是脱离过程、像铸币一样现成塞进口袋的干瘪结论，而是“包含着否定性劳动的完整展开整体”（Das Wahre ist das Ganze，§§18–20）。§16 以“在黑夜里所有的牛都是黑的”公开讽刺谢林式缺乏概念中介与差异的抽象“绝对同一”，并在 §17 亮出整部德国观念论的枢轴命题——“一切都在于把真实的东西不仅理解和表述为实体，而且同样理解和表述为主体”（既回应斯宾诺莎的静态实体，又超越费希特的纯主观自我）。随后在《导论》（§§73–89）中猛烈驳斥康德式的“认识工具审查论”（仿佛把认识当成望远镜或粘鸟胶、害怕出错反倒成了害怕真理本身，§§73–76），以“确定否定”取代无结果的抽象怀疑，并让“我们”（哲学观察者）看着意识一步步经历自己的“绝望之路”。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/hegel/works/ph/phprefac.htm",
+              "readingNote": {
+                "title": "精读要点：为什么说康德式的“认知恐惧”本身就是最深的独断预设？",
+                "summary": "《导论》§§73–76 对一切先验认识论（从洛克到康德）的打击极为致命：你凭什么先站到认识之外去检验认识工具是否扭曲了实在？",
+                "location": "Miller §§16–23, §§73–89（GW 9:17–21, 53–62）",
+                "closeReading": "精读序言与导论务必紧盯这两把思想手术刀：1）**反认识论预设**（§§73–75）：所谓“在求知之前先批判认识工具本身”（像学游泳前先不下水）暗中偷运了两条毫无根据的假定——把认识工具与绝对真理想象成彼此隔绝的两个外部物件，并以为把工具折射扣掉就能剩下一块原汁原味的“纯粹物自身”；2）**花蕾、花朵与果实的有机整体喻**（§2）：后来的概念并非简单把前者斥为“假话”扔掉，而是使互相冲突的环节共构唯一生命历程——这正是黑格尔反对三段式“正—反—合”公式化套用的明证（黑格尔本人反而批评康德与费希特式的死板三元图式，§50）。",
+                "sources": [
+                  {
+                    "label": "SEP · Hegel's Dialectics",
+                    "url": "https://plato.stanford.edu/entries/hegel-dialectics/"
+                  },
+                  {
+                    "label": "MIA · Phenomenology Preface",
+                    "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phprefac.htm"
+                  }
+                ]
+              }
             },
             {
               "id": "hegel:work:phenomenology:sec:sense-certainty",
               "kind": "chapter",
-              "name": "感性确定性·这一个的瓦解",
-              "title": "《精神现象学》感性确定性·这一个的瓦解",
-              "location": "意识·第一章",
-              "text": "检验号称最直接丰富的感性经验（“此时”“此地”），证明一旦说出口，它们便暴露为最空洞抽象的共相，从而瓦解朴素经验直接性神话。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第 1–3 章·感性确定性、知觉与“力与知性”",
+              "title": "《精神现象学》第 1–3 章·感性确定性、知觉与“力与知性”",
+              "location": "GW 9:63–102；Miller §§90–165（感性 §§90–110；知觉 §§111–131；力与知性 §§132–165）",
+              "text": "意识卷以号称最丰富、最直接可靠的朴素经验论立场——“感性确定性”（§§90–110）开场：意识宣称不加任何概念中介即可抓住眼前独一无二的“这一个”（此时、此地）。黑格尔设下一场犀利检验：试把“现在是什么？”写下来——“现在是黑夜”；到了正午再看纸条，那真理却枯萎了！无论语言如何努力指向“此时”“此地”“这个我”，只要说出口，指示词立即暴露为可套用在一切昼夜时空他人身上的最空洞“共相”（Allgemeines，§§95–107），击碎了“无概念的纯直接所予神话”。第二章“知觉”（§§111–131）随即在“单一事物 vs 杂多属性（如盐既白又咸又方）”的矛盾中瓦解常识物质实体观；第三章“力与知性”（§§132–165）透过现象背后永恒不变的自然律与“颠倒世界”（verkehrte Welt），揭示知性苦苦追索的“内在超感性幕后”，原来正是正在审视并概念化它的“自我意识”自身！",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/hegel/works/ph/phaa.htm",
+              "readingNote": {
+                "title": "精读要点：超越经验论与分析哲学“所予神话”（Myth of the Given）的源头",
+                "summary": "从塞拉斯（Sellars）到麦克道威尔（McDowell）及布兰顿（Brandom），当代分析哲学纷纷回到第 1 章重读对“纯直接感官所予”的摧毁。",
+                "location": "Miller §§90–110, §§132–165（GW 9:63–102）",
+                "closeReading": "留意“感性确定性”三阶段反驳步步逼紧：1）客体端（“此时此地”，§§95–99）：指涉具体单一却只能靠普遍共相表达；2）主体端（“这是我看到的一棵树，他人看到的是房子”，§§100–102）：无数个“我”互相抵消，使“我”同样变成最普遍的代词；3）最后拒绝开口说话、只用手指着一个点（§§105–108）：但只要这一指经过时间瞬间展开，这一刹那早已化作过去之系列，根本无法冻结出孤立原子！于是意识从被动“凝视客体”被迫转向审视那个积极主动赋予对象意义的“自我意识”（§165）。",
+                "sources": [
+                  {
+                    "label": "SEP · G. W. F. Hegel §3.1",
+                    "url": "https://plato.stanford.edu/entries/hegel/"
+                  },
+                  {
+                    "label": "MIA · Sense-Certainty",
+                    "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phaa.htm"
+                  }
+                ]
+              }
             },
             {
               "id": "hegel:work:phenomenology:sec:master-slave",
               "kind": "chapter",
-              "name": "独立与依赖·主人与奴隶",
-              "title": "《精神现象学》独立与依赖·主人与奴隶",
-              "location": "自我意识·第四章A",
-              "text": "哲学史上最具影响力的篇章之一：由生死承认之战转入主奴关系反转，揭示劳动、畏惧与塑造外物如何反向成就奴隶的真正自主性。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第 4 章·自我意识、主奴承认与苦恼意识",
+              "title": "《精神现象学》第 4 章·自我意识、主奴承认与苦恼意识",
+              "location": "GW 9:103–131；Miller §§166–230（承认与主奴 §§178–196；苦恼意识 §§197–230）",
+              "text": "跨入“真理的本土王国”后，起初孤立自恋的自我意识企图借“欲望”（Begierde）吞噬消费外物来证明自身至上性，却发现毁灭对象只能引发欲望无穷重演——唯有面对另一个同样有独立自由意志的自我意识，欲望才能获得真正满足：“自我意识唯有作为一个被承认的存在者，才在自身之中并为了自身而存在”（§§175–178）。于是爆发为赌上生命的“生死承认斗争”（§§186–189）：若一方真死，承认便告落空；若一方因惧怕“绝对的主人——死亡”而投降臣服，便分化出“主人”与“奴隶”（§§190–196）。反转随即发生：主人安坐享乐却只能依赖奴隶劳动去中介自然、并满足于一个丧失独立性的下人所献上的廉价屈从（存在性承认悖论）；相反，奴隶因经历死亡震颤而融化一切固定执念，并在服务劳作（Arbeit）的克制塑造中，把自己的形式与意志永久刻入外在客观物质世界，由此反转获得真正的独立自我意识（§195）。后半章追踪此后退入内心自由的“斯多葛主义”、“怀疑主义”与撕裂于尘世卑微和彼岸不变神圣之间的“苦恼意识”（§§197–230）。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/hegel/works/ph/phba.htm",
+              "readingNote": {
+                "title": "精读要点：科耶夫“人类历史马达”解 vs 康德—费希特规范承认解",
+                "summary": "短短十九段（§§178–196）何以成为马克思异化劳动、萨特他者凝视、波伏娃女性主义与霍耐特承认理论的共同圣经？",
+                "location": "Miller §§166–230（重点 §§178–196 奴隶劳动 §195；苦恼意识 §§206–230）",
+                "closeReading": "精读第 4 章须防一种常见简化误读——把主奴辩证法当成奴隶“起义推翻主人”的政治革命：1）文本本身并没有写奴隶发动武装暴动，而是呈现**认识论与结构反转**：劳动（作为受抑制的欲望与持久塑形）使奴隶在客观实在中照见了自己的理性形式（§195），故真正推动意识跃入后文“斯多葛/理性”的是受过劳作陶冶的奴隶意识；2）科耶夫 1930 年代巴黎著名讲座把这段高度人类学—马克思主义化为“阶级斗争原初场景”，深刻影响了萨特、拉康、波伏娃与法农；而皮平（Pippin）、平卡德（Pinkard）等后康德学者则强调它实质上是解释“客观规范权威何以无法独断自封、必须立足于相互负责的社会承认空间”。",
+                "sources": [
+                  {
+                    "label": "SEP · Hegel's Social and Political Philosophy",
+                    "url": "https://plato.stanford.edu/entries/hegel-social-political/"
+                  },
+                  {
+                    "label": "MIA · Lordship and Bondage",
+                    "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phba.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "hegel:work:phenomenology:sec:spirit-morality",
+              "kind": "chapter",
+              "name": "第 6 章·精神（伦理秩序、启蒙恐怖与道德宽恕）",
+              "title": "《精神现象学》第 6 章·精神（伦理秩序、启蒙恐怖与道德宽恕）",
+              "location": "GW 9:238–362；Miller §§438–671（希腊伦理 §§444–483；教化与恐怖 §§484–595；道德与优美灵魂 §§596–671）",
+              "text": "第 6 章首次由抽象心理形态切入真实历史社会结构——“作为现实世界的精神”。A 节以索福克勒斯《安提戈涅》剖析古典希腊城邦和谐伦理的悲剧解体：克瑞翁代表白昼公开的“人的法律”（城邦政治），安提戈涅守护黑夜血缘的“神的法律”（家庭葬礼），双方同样正当却互不相容，令古典伦理在无辜的悲剧罪责中崩解（§§444–476），沦入原子化的罗马“法权状态”。B 节转入自我异化的现代教化世界，在“启蒙与迷信斗争”（§§538–573）后直指 1793 年法国大革命“绝对自由与恐怖”（§§582–595）：试图抹除一切中间社会等级差别的纯抽象普遍意志，一旦落实行动便只剩“砍掉脑袋像切一颗卷心菜般毫无意义”的断头台恐怖。C 节（§§596–671）检视康德道德世界观内部的伪善“颠倒”（Verstellung），追踪孤芳自赏、拒绝污染双手行动的“优美灵魂”（schöne Seele），最终在审断者与行动者彼此认罪和解的一句“和解之是”（versöhnendes Ja，§671）中显露出神圣宽恕的真义。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/hegel/works/ph/phc2.htm",
+              "readingNote": {
+                "title": "精读要点：从“安提戈涅的悲剧”到“绝对自由与恐怖”——为何现代性必须拥有市民社会分化？",
+                "summary": "第 6 章集中呈现黑格尔对法国大革命最深沉的政治诊断，并为《法哲学》中“中间制度层级”奠定历史哲学前提。",
+                "location": "Miller §§444–483, §§582–595, §§632–671（GW 9:241–362）",
+                "closeReading": "留意第 6 章内部严密的三重历史批判：1）**对浪漫希腊怀旧的清醒告别**：希腊城邦固然美妙和谐，但它靠压抑现代个体反思良心来维系——一旦安提戈涅与克瑞翁被迫各自片面践行绝对义务，和谐立即碎裂；2）**对卢梭式无中介公意的警告**（§§584–595）：当每个人都不肯归属任何专业团体、等级或法律分支而直接宣称自己代表全体普遍意志时，任何具体政府派别都只是“一个派系”，唯有纯粹否定性的死亡能充当抽象普遍性的工作；3）**优美灵魂与宽恕**（§§658–671）：凡具体行动就难免带来未曾预料的片面污点，唯有既勇于承责行动、又在互相承认各自有限性的宽恕中，真实的精神共同体才告诞生。",
+                "sources": [
+                  {
+                    "label": "SEP · G. W. F. Hegel §3.1",
+                    "url": "https://plato.stanford.edu/entries/hegel/"
+                  },
+                  {
+                    "label": "MIA · Spirit",
+                    "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phc2.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "hegel:work:phenomenology:sec:religion-absolute",
+              "kind": "chapter",
+              "name": "第 7–8 章·启示宗教表象与“绝对知识”收束",
+              "title": "《精神现象学》第 7–8 章·启示宗教表象与“绝对知识”收束",
+              "location": "GW 9:363–434；Miller §§672–808（绝对知识 §§788–808）",
+              "text": "第 7 章追溯宗教如何从“自然宗教”（光明、植物、动物崇拜）经希腊“艺术宗教”（雕塑神像、颂歌、悲剧与喜剧对诸神面具的调侃解构，§§699–747）走入基督教“启示宗教”（道成肉身与“神自身之死”：十字架受难意味着那个遥远抽象彼岸的绝对上帝在有限时间中死去，从而复活为共同体中的圣灵，§§748–787）。终章第 8 章《绝对知识》（§§788–808）仅用二十一段迅捷完成体系收拢：宗教在内容上已经拥有“神人合一、无限就在有限中”的真理，却仍局限于以历史故事和彼岸“表象”（Vorstellung）方式把握它；“绝对知识”并不宣布人类此后不再犯错或历史终结于无所不知的超级大脑，而是把历代精神经验从外在时间表象转化为纯粹自我反思的“概念”（Begriff，§§798–808），最后引用席勒诗句，揭示“被概念把握了的历史”（begriffene Geschichte）正是科学（《逻辑学》）得以启程的土壤。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/hegel/works/ph/phc4.htm",
+              "readingNote": {
+                "title": "精读要点：“绝对知识”是狂妄的 omniscience（全知），还是“不再受困于主客分裂的思维形态”？",
+                "summary": "清除把“绝对知识”误认为黑格尔声称自己掌握了全部自然物理与未来历史事实的流行漫画式误解。",
+                "location": "Miller §§748–808（绝对知识 §§788–808；GW 9:422–434）",
+                "closeReading": "紧扣 §§798–808 能化解对黑格尔的最大成见：1）绝对知识（das absolute Wissen）所“绝对”的并非掌握了一切经验细节事实，而是**克服了全书一路折磨意识的“主观确定性与客观实在永隔一道鸿沟”的认识论二元幻觉**（§798）；它明白一切经验判断与规范标准的权威都内在于历史性理性共同体自我修正的概念实践之中；2）在宗教哲学史上，§§752–785 对基督教“圣灵共同体”的解读深刻影响了施特劳斯、鲍威尔与费尔巴哈（进而开启马克思把“彼岸神学还原为尘世人学”的左翼青年黑格尔派革命）；3）末尾 §808 把时间性历史与概念性逻辑并称为绝对精神的两个面，直接开启《逻辑学》的纯思想领域。",
+                "sources": [
+                  {
+                    "label": "SEP · G. W. F. Hegel §3.1",
+                    "url": "https://plato.stanford.edu/entries/hegel/"
+                  },
+                  {
+                    "label": "MIA · Absolute Knowledge",
+                    "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phc4.htm"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "hegel:work:logic",
           "title": "逻辑学（大逻辑）",
-          "aliases": [],
+          "aliases": [
+            "Wissenschaft der Logik",
+            "大逻辑"
+          ],
           "year": "1812–1816",
-          "maturity": "guided",
-          "description": "以纯粹思想概念的自我运动重塑形而上学，从“纯有—纯无—变易”推演至本质论与概念论。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "黑格尔耗尽心血重构西方第一哲学（本体论）的核心体系巨著，分为客观逻辑（《存在论》《本质论》）与主观逻辑（《概念论》）三卷。黑格尔明确宣称逻辑学既不是剥离一切内容的空洞形式推理规则，也不是仅存于头脑的心理规律，而是纯粹思想规定在“彻底无前提”开端中自我推演的客观理性结构。",
+          "edition": "两部三卷（GW 11 1812/13 初版；GW 12 1816 概念论；GW 21 1832 修订版存在论）",
+          "source": "https://www.marxists.org/reference/archive/hegel/works/hl/index.htm",
+          "catalog": "https://plato.stanford.edu/entries/hegel-dialectics/",
+          "readingNote": {
+            "title": "全书导读：没有“形式与内容分裂”的形而上学逻辑学，究竟在推演什么？",
+            "summary": "在康德把范畴仅仅当作主观知性装扮现象的滤镜之后，《大逻辑》意图释放纯思想概念本身的客观本体力量。",
+            "location": "Wissenschaft der Logik, Vorreden & Bücher I–III（GW 11, 12, 21）",
+            "closeReading": "“这门科学的内容是上帝在创造自然与有限精神之前的永恒本质中的展示”（GW 21:34）——对这句话的解释恰是当代黑格尔学界“传统形而上学派”（Taylor / Beiser / Houlgate）与“后康德语义—规范派”（Pippin / Brandom）的主战场：前者视《逻辑学》为揭示存在自身客观概念结构的严密本体论；后者将其解读为人类思考“一般存在物”所必然遵循的自我立法之根本范畴逻辑。无论取何径，全书由浅入深依次呈献三种思维机制：**存在论**中的“向他者过渡”（Übergehen）、**本质论**中的“在对方中映现”（Scheinen）与**概念论**中的“在差异中自主展开”（Entwicklung）。",
+            "sources": [
+              {
+                "label": "SEP · Hegel's Dialectics §1–4",
+                "url": "https://plato.stanford.edu/entries/hegel-dialectics/"
+              },
+              {
+                "label": "MIA · Science of Logic",
+                "url": "https://www.marxists.org/reference/archive/hegel/works/hl/index.htm"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "hegel:work:logic:sec:doctrine-of-being",
+              "kind": "volume",
+              "name": "第一卷存在论·“纯有—纯无—变易”与真假无限",
+              "title": "《逻辑学（大逻辑）》第一卷存在论·“纯有—纯无—变易”与真假无限",
+              "location": "GW 21:53–383（1832 二版）/ GW 11:33–240（1812 初版）",
+              "text": "以“必须用什么作为科学的开端？”（GW 21:53–65）开启无任何独断前提的思辨航程：不能以丰富具体的上帝或“我思”开端（否则皆暗含未审查的多重规定），只能以最单纯、最空洞无任何规定性的“纯存在”（reines Sein）开端。然而恰恰因为“纯存在”毫无任何内容可供区分和把握，它即刻在思想中就“实际上正是纯无”（reines Nichts，GW 21:68–69）；但这并非停滞等同，二者的真相恰是彼此不断相互过渡消失的“变易”（Werden，70）。变易凝聚为带有限定与他者界限的“定在”（Dasein / 某物与他物）。在“有限与无限”章（123–144）中，黑格尔精妙批判把无限搁置在有限彼岸、只能用“1, 2, 3…永无止境加法”去追赶的“恶无限”（schlechte Unendlichkeit），确立“真无限”（wahrhafte Unendlichkeit）为“在自身中通过他者而回归自身”、内在于有限变革之中的自主整体，随后推演“量”与质、量统一的“尺度”（Maß）。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/hegel/works/hl/hlbeing.htm",
+              "readingNote": {
+                "title": "精读要点：“纯有 = 纯无”绝非文字游戏，以及克尔凯郭尔对“逻辑中出现运动”的发难",
+                "summary": "纯有并不是说“这棵树存在 = 不存在”，而是剥夺一切具体质的规定性后，“纯然无规定之有”与“纯无”在概念内涵上无法分辨。",
+                "location": "GW 21:53–144（“开端” 53–65；“有—无—变易” 68–95；“真假无限” 123–144）",
+                "closeReading": "精读《存在论》须直面两大著名交锋：1）谢林晚年、特伦德伦堡与克尔凯郭尔均猛烈抨击黑格尔在“纯有—纯无”中悄悄偷渡了经验直觉中的时间“运动”（Werden），因为静态抽象概念自己根本不会动！黑格尔学派（如 Houlgate）回应称：思想在思考“无规定之有”的瞬间就已经在发生向“无”的消失与涌现，所谓的“不动概念”恰恰才需要外部僵化想象力的固定；2）“真无限 vs 恶无限”是黑格尔批判康德与费希特“无穷尽却永远达不到的道德应当（Sollen）”的理论核心，亦深刻影响阿多诺对总体性的辩论。",
+                "sources": [
+                  {
+                    "label": "SEP · Hegel's Dialectics §2–3",
+                    "url": "https://plato.stanford.edu/entries/hegel-dialectics/"
+                  },
+                  {
+                    "label": "MIA · Doctrine of Being",
+                    "url": "https://www.marxists.org/reference/archive/hegel/works/hl/hlbeing.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "hegel:work:logic:sec:doctrine-of-essence",
+              "kind": "volume",
+              "name": "第二卷本质论·反思规定、内在矛盾与自由过渡",
+              "title": "《逻辑学（大逻辑）》第二卷本质论·反思规定、内在矛盾与自由过渡",
+              "location": "GW 11:241–409（本质的反思、现象、现实）",
+              "text": "当直接的质与量在“尺度”中瓦解后，思想不再停留在表面直接流变，而是下潜到表象背后的深层结构——“本质是过去了的存在”（Wesen ist das gewesene Sein，GW 11:241）。本质的范畴总是成双配对出现（内与外、根据与被根据、实体与偶性、原因与结果）。在极具颠覆性的《反思规定》章（258–290），黑格尔逐条拆解形式逻辑奉为金科玉律的三大基本定律——同一律（A=A 其实空洞到什么都没说，且只有通过“非 A”才能成立）、差异律与矛盾律——反过来宣告：“一切事物本身都是自相矛盾的……矛盾是一切运动和生命力的根源”（286）。终篇《现实性》（Wirklichkeit）批判斯宾诺莎把个体压扁在盲目必然实体之下，指出当因果不再单向压迫外物而发展为“相互作用”（Wechselwirkung）时，相互依存的两端在对方身上发现的恰恰是自己的本质——必然性遂在透明自我规定中翻转迈入自由的“概念论”（407–409）。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/hegel/works/hl/hlessenc.htm",
+              "readingNote": {
+                "title": "精读要点：黑格尔真的主张“P 与 非 P 同时为真”的逻辑爆炸吗？——“矛盾律”辨微",
+                "summary": "列宁在《哲学笔记》中特别标记《本质论》为“理解《资本论》的秘诀”；当代学者则澄清黑格尔并非在废除日常指称不矛盾，而是在批判孤立片面的谓词本体论。",
+                "location": "GW 11:258–291（同一/差异/矛盾）；369–409（必然性到相互作用）",
+                "closeReading": "理解“矛盾是运动之根源”（GW 11:286）必须摆脱“黑格尔不懂初等逻辑”的庸俗指控：1）在“同一与差异”中，黑格尔揭露的是每一个有限事物的根本张力——一粒种子既企图在当下保持自己，其本质又恰恰内含否定自己作为“单纯种子”而冲向发芽成树的趋力；同理，资本主义商品既作为使用价值又有待否定向抽象交换价值转化；2）《本质论》对“本质与现象”的剖析彻底颠倒柏拉图主义——**不存在躲在一切显现背后永远不现身的神秘“纯本质”**，“本质必须显现”（Das Wesen muß erscheinen），现象就是本质自身全部矛盾结构的实际暴露。",
+                "sources": [
+                  {
+                    "label": "SEP · Hegel's Dialectics §3",
+                    "url": "https://plato.stanford.edu/entries/hegel-dialectics/"
+                  },
+                  {
+                    "label": "MIA · Doctrine of Essence",
+                    "url": "https://www.marxists.org/reference/archive/hegel/works/hl/hlessenc.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "hegel:work:logic:sec:doctrine-of-concept",
+              "kind": "volume",
+              "name": "第三卷概念论·主观性、客观性（目的论）与绝对理念",
+              "title": "《逻辑学（大逻辑）》第三卷概念论·主观性、客观性（目的论）与绝对理念",
+              "location": "GW 12:11–253（主观性、客观性、理念）",
+              "text": "跨入“自由的王国”后，《概念论》推翻形式逻辑把“概念”缩水成干瘪抽象共有标签的做法，证明真正“概念”（Begriff）必然是**普遍性（Allgemeinheit）、特殊性（Besonderheit）与个别性（Einzelheit）**自我分化而又互为中介的有机统一（GW 12:32–52）——这一三元逻辑构架正是黑格尔后文构想国家与个体和解的深层骨架。第二篇“客观性”（127–172）以严密范畴序列排列三种解释世界模型：机械论（外在碰撞，133–147）、化学论（内在亲和融合，148–153）以及目的论（Teleologie，154–172，高度致敬康德《第三批判》发现的“内在目的性”）。终篇“理念”（Die Idee，173–253）实现概念与客观实在性的统一，经过“生命”、“认识的理念”（真与善）最终抵达全书最高巅峰《绝对理念》（236–253）：绝对理念没有任何额外神秘内容，它无非是对全书所走过之“辩证方法本身”的完全清澈的自我意识。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/hegel/works/hl/hlnotion.htm",
+              "readingNote": {
+                "title": "精读要点：从“客观性中的目的论”到“绝对理念作为纯粹方法”",
+                "summary": "为什么黑格尔说《绝对理念》的全部内容就是此前从纯有推演至此的“方法本身”？以及“目的论”何以反超机械论？",
+                "location": "GW 12:32–52, 154–178, 236–253",
+                "closeReading": "留意《概念论》两项惊人反转：1）“目的论”（154–172）反驳把自然界拆碎为彼此漠不关心的外部因果机械拼图：在工具和劳动中（列宁极其盛赞此段已触及历史唯物主义！），人的主观目的通过占据并顺应机械物质规律的“理性的狡计”而在客观外物中实现了自身；2）全书末尾《绝对理念》并没有揭示某种外星秘教真理，恰恰相反，它用极冷静的笔触声明“理念无非是把握住自身的全部方法流程”——一旦纯粹思想在逻辑圈环中自我封口，它便自由地将自身“外化”（entläßt）为时空中的《自然哲学》与《精神哲学》。",
+                "sources": [
+                  {
+                    "label": "SEP · G. W. F. Hegel §3.2",
+                    "url": "https://plato.stanford.edu/entries/hegel/"
+                  },
+                  {
+                    "label": "MIA · Doctrine of the Concept",
+                    "url": "https://www.marxists.org/reference/archive/hegel/works/hl/hlnotion.htm"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "hegel:work:philosophy-of-right",
           "title": "法哲学原理",
-          "aliases": [],
+          "aliases": [
+            "Grundlinien der Philosophie des Rechts",
+            "法哲学"
+          ],
           "year": "1820",
-          "maturity": "guided",
-          "description": "以自由意志的现实化为脉络，依次展开抽象法、道德与伦理（家庭、市民社会、国家），并包含“凡是合乎理性的东西都是现实的”著名序言。",
-          "source": "https://www.marxists.org/reference/archive/hegel/works/pr/prstate.htm",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "黑格尔柏林大学讲授期间出版的最成熟政治社会哲学体系，围绕“自由意志如何一步步获得客观实在制度形态”（即“法” Recht）展开三段式宏大论证：抽象法（人格与财产权）→ 道德（康德式主观良心与意图）→ 伦理（家庭、市民社会与现代法治国家），并深刻揭示现代市场社会贫富分化与世界历史裁决的内在张力。",
+          "edition": "序言、导论与三部共 §§1–360（含黑格尔注释与甘斯等编补附释 Zusätze）；GW 14",
+          "source": "https://www.marxists.org/reference/archive/hegel/works/pr/philosophy-of-right.pdf",
+          "catalog": "https://www.marxists.org/reference/archive/hegel/works/pr/index.htm",
+          "readingNote": {
+            "title": "全书导读：“凡是合乎理性的都是现实的”是普鲁士护教口号还是温和批判尺度？",
+            "summary": "从序言“双命题”（Doppelsatz）到市民社会的“贱民”困局，这部被马克思逐段批判的经典绝非简单的保守主义辩护书。",
+            "location": "Grundlinien der Philosophie des Rechts, Vorrede & §§1–360（GW 14）",
+            "closeReading": "读懂《法哲学》首先必须摆脱 19–20 世纪两大片面标签（极权国家主义鼓吹者 vs 普鲁士专制喉舌）：1）《小逻辑》§6 明确澄清，序言中的“现实”（Wirklichkeit）绝非街头巷尾一切苟且“现存事物”（Existenz），而仅指**自身带有内在理性必然性的活的现实**——恩格斯甚至据此推论，一旦某旧制度丧失理性活力，这句话就会立刻变成革命宣告；2）在制度设计上，黑格尔主张陪审团公开审判、新闻出版相对自由、议会立宪限权、职业同业公会社会保障以及严格保护私有财产；3）全书最核心的理论野心在于证明：现代个人自由绝不能靠回到荒野或纯内心独白保住，而必须栖身于一个多层制衡的合理制度之家。",
+            "sources": [
+              {
+                "label": "SEP · Hegel's Social and Political Philosophy §1–5",
+                "url": "https://plato.stanford.edu/entries/hegel-social-political/"
+              },
+              {
+                "label": "MIA · Philosophy of Right TOC",
+                "url": "https://www.marxists.org/reference/archive/hegel/works/pr/index.htm"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "hegel:work:philosophy-of-right:sec:preface-abstract-morality",
+              "kind": "chapter",
+              "name": "序言、抽象法与道德·理性现实、财产与康德批判",
+              "title": "《法哲学原理》序言、抽象法与道德·理性现实、财产与康德批判",
+              "location": "PR Preface, §§1–141；GW 14,1（抽象法 §§34–104；道德 §§105–141）",
+              "text": "《序言》高悬两条千古争议警语：“凡是合乎理性的东西都是现实的，凡是现实的东西都是合乎理性的”，以及“密涅瓦的猫头鹰要到黄昏才起飞”——哲学只能把握自己时代在思想中的精华，无权像柏拉图或乌托邦家那样去教训国家“应该怎样”（GW 14,1:14–16）。第一部“抽象法”（§§34–104）从最薄弱外在的自由形态出发：自由意志必须先在具体外物上占有产权（§§41–71，拒绝柏拉图废除私产，但禁止将人格自由异化出卖 §66）、通过“契约”（§§72–81）实现两主体意志共识，并在“不法与刑罚”（§§82–104）中反对功利威慑论、捍卫惩罚是对犯罪人自身隐含理性法则的尊重（§100）。第二部“道德”（§§105–141）深入行为者的主观意图与良心，充分肯定“主观自由的权利乃古代与现代的分水岭”（§124），随后在 §§135–141 猛烈抨击康德定言命令陷入“空洞形式主义”（若不先预设财产权或生命权这些具体内容，任何准则皆可无矛盾地普遍化）且单凭纯良心极易滑向伪善。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/hegel/works/pr/preface.htm",
+              "readingNote": {
+                "title": "精读要点：从“黑格尔的刑罚尊严论”到对康德定言命令的“空洞形式指责”",
+                "summary": "惩罚不是拿鞭子吓唬潜在罪犯的恐吓机器（那等于把人当狗一样驯化，§99），而是把罪犯视作须为自身普遍原则负责的理性人。",
+                "location": "PR Preface; §§34–141（刑罚 §§97–103；“空洞形式” §§135–140）",
+                "closeReading": "留意第 1–2 部两场极其现代的交锋：1）在 §§97–101，黑格尔反驳费尔巴哈（老法学家保罗·冯·费尔巴哈）的心理威慑刑罚观：如果惩罚只是为了吓唬别人，你就把受罚者纯当成杀鸡儆猴的手段（违反康德第二公式）；相反，罪犯以偷窃或暴力立下的准则等于自己否认普遍财产或人身，惩罚无非是“对否定之否定”（让行为逻辑回落到他自己头上）；2）关于 §135 对康德的“空洞性指控”至今辩论激烈——伍德（Wood）与科尔斯戈德等学者在“废除私有财产会不会矛盾”问题上持续检验：究竟康德真得靠社会制度前提才能导出具体义务，还是黑格尔低估了普遍化意志的约束力？",
+                "sources": [
+                  {
+                    "label": "SEP · Hegel's Social and Political Philosophy §2–3",
+                    "url": "https://plato.stanford.edu/entries/hegel-social-political/"
+                  },
+                  {
+                    "label": "MIA · Philosophy of Right Preface",
+                    "url": "https://www.marxists.org/reference/archive/hegel/works/pr/preface.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "hegel:work:philosophy-of-right:sec:civil-society",
+              "kind": "chapter",
+              "name": "伦理前二环·家庭与市民社会的撕裂（“贱民”困境）",
+              "title": "《法哲学原理》伦理前二环·家庭与市民社会的撕裂（“贱民”困境）",
+              "location": "PR §§142–256；GW 14,1（家庭 §§158–181；市民社会 §§182–256）",
+              "text": "第三部“伦理”（Sittlichkeit，§§142–360）在现存共同体制度习俗中克服抽象法权与空洞道德的分裂。第一环“家庭”（§§158–181）奠基于爱与自然团结。第二环“市民社会”（bürgerliche Gesellschaft，§§182–256）则是黑格尔政治经济学思想最具震撼力的原创贡献——他首次在哲学体系中把亚当·斯密与大卫·李嘉图揭示的自由市场经济从“国家”中单独剥离出来：这是一个人人把他人仅当作满足自己私利之工具的“利己战场”（§§182–187），但劳动分工的“需要体系”（§§189–208）又客观织出一只“看不见的手”的全面相互依赖网！然而第 241–248 节极其冷峻地宣告：市场自由不仅不会自然消弭贫困，反而随着资本积聚与机械细化必然同步生产出“过度富裕的另一极”——被剥夺生计荣誉感、失去自食其力尊严并怨恨整个法律秩序的“贱民”（Pöbel，§244）！无论是直接施舍（违背劳动尊严）还是由政府出面雇工增产（只会加剧产能过剩危机，§245），“市民社会在自身财富过剩面前反而并不够富裕来消除贫困”，只能依靠外向殖民扩张、公共司法救济及“同业公会”（Korporation，§§250–256）给予团结照拂。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/hegel/works/pr/prcivils.htm",
+              "readingNote": {
+                "title": "精读要点：§§241–248 的自我拆解——马克思政治经济学批判的直接跳板",
+                "summary": "黑格尔诚实到毫不掩饰资本主义市场的内在结构性悖论：市场既解放个体独立性，又凭自身法则生产出无法内部救治的贫富两极撕裂。",
+                "location": "PR §§182–256（重点 §§182–188, §§241–256）",
+                "closeReading": "将 §§241–248 与斯密《国富论》及马克思《资本论》并读无比震撼：1）与古典自由派幻想完全放任市场即可达成普遍和谐不同，黑格尔精准看出：社会愈繁荣，劳动愈趋向高度机械分工，工人的生计就越受制于随时波动的世界市场；2）§245 的两难推理堪比凯恩斯与马克思危机论前奏——政府若直接发救济金，受救济者不用劳动即得活命（破坏市民社会立身之本的自尊）；政府若替失业者创造公共工厂岗位，却又会在需求本就不足的市场上抛入更多产品！3）同业公会（§§250–256）因此不仅是行业协会，更是把孤立原子市民重新粘合回国家“第二个家庭”并防止他们沦为无根原子群氓的核心中间纽带。",
+                "sources": [
+                  {
+                    "label": "SEP · Hegel's Social and Political Philosophy §4.2",
+                    "url": "https://plato.stanford.edu/entries/hegel-social-political/"
+                  },
+                  {
+                    "label": "MIA · Civil Society",
+                    "url": "https://www.marxists.org/reference/archive/hegel/works/pr/prcivils.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "hegel:work:philosophy-of-right:sec:state-world-history",
+              "kind": "chapter",
+              "name": "伦理第三环·现代法治国家、主权与世界历史法庭",
+              "title": "《法哲学原理》伦理第三环·现代法治国家、主权与世界历史法庭",
+              "location": "PR §§257–360；GW 14,1（国内公法 §§260–329；国际法 §§330–340；世界历史 §§341–360）",
+              "text": "以“国家是伦理理念的现实”（§257）总领全章，坚决驳斥霍布斯、洛克把国家贬低为仅仅保护财产与性命的“急难国家（Notstaat）或守夜人契约”（§258）。倘若市民误以为没有国家保障个体也能先存在、再凑在一起签契约立国，那恰是本末倒置：现代国家的真正宏伟之处在于，它既允许“主观特殊性利益和市场追求”（市民社会）充分释放，又借宪法分权机制将它们自觉引回共同体普遍善之中（§260）。黑格尔设计的宪政国家区分相互协作而非敌对制衡的三权：掌握终极决断盖章符号（“给 i 上点一点”）的立宪君主权（§§275–286）、专业官僚行政权（§§287–297）以及基于同业公会和行业代表而非盲目原子一人一票的等级立法权（§§298–319）。终局转向主权国之间的国际关系（§§321–340）：驳斥康德“永久和平联盟”幻想，指出主权国间无最高法庭，最终只能诉诸世界历史法庭（Die Weltgeschichte ist das Weltgericht，§340–360）。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/hegel/works/pr/prstate.htm",
+              "readingNote": {
+                "title": "精读要点：从“1843 年马克思《黑格尔法哲学批判》”到当代自由主义 vs 社群主义争论",
+                "summary": "为什么青年马克思恰恰盯住 §§261–313 的国家与市民社会关系逐节批注，揭发黑格尔把现实颠倒成“绝对概念的寓言”？",
+                "location": "PR §§257–360（国家本质 §§257–261；三权 §§272–319；世界历史 §§340–360）",
+                "closeReading": "精读第三环最须留意两重张力：1）**对社会契约论的根本反叛**（§258）：国家不是随时可以按私人买卖契约撤回的股份公司，因为连稳定人格、自由判断与公正契约执法本身，都是在法治共同体文化教化中才能养成的；2）**马克思的精确击穿**：在 1843 年手稿中，青年马克思肯定黑格尔敏锐地看到了现代“政治国家”与利己“市民社会”之间的深刻分裂，却一针见血批评黑格尔用逻辑概念（“理念分化自己为市民社会与家庭以彰显国家”）颠倒了真正的主词与谓词——在现实里，不是国家理念创造了市民社会和家庭，而是市民社会与官僚利益结构决定了国家宪制！",
+                "sources": [
+                  {
+                    "label": "SEP · Hegel's Social and Political Philosophy §4.3–5",
+                    "url": "https://plato.stanford.edu/entries/hegel-social-political/"
+                  },
+                  {
+                    "label": "MIA · The State",
+                    "url": "https://www.marxists.org/reference/archive/hegel/works/pr/prstate.htm"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "hegel:work:philosophy-of-history",
           "title": "历史哲学讲演录",
-          "aliases": [],
+          "aliases": [
+            "世界历史哲学讲演录",
+            "Lectures on the Philosophy of History"
+          ],
           "year": "1837（身后整理）",
           "maturity": "guided",
-          "description": "从东方、希腊、罗马至日耳曼现代世界宏大勾勒世界精神与自由意识的历史演进。",
-          "attribution": "据黑格尔柏林讲演与听课笔记编定",
+          "description": "宏观追踪世界精神从东方（“只有一人自由”）经希腊—罗马（“部分人自由”）最终迈入现代日耳曼—基督教世界（“人作为人本身皆自由”）的历史长卷，绪论细致辨析原始历史、反思历史与哲学历史三种史学视野。",
+          "attribution": "据黑格尔 1822–1831 年柏林讲演手稿与听课笔记编定（身后初版 1837）",
+          "edition": "绪论与四部分（东方、希腊、罗马、日耳曼世界）；TWA 12 / Sibree 英译",
           "source": "https://www.marxists.org/reference/archive/hegel/works/hi/introduction.htm",
+          "catalog": "https://plato.stanford.edu/entries/hegel/",
           "readingNote": null,
           "sections": []
         }
@@ -7847,8 +8219,44 @@ window.philosophyAtlasData = {
       "era": "modern",
       "domain": "epistemology",
       "maturity": "deep",
-      "summary": "近代西方哲学的总枢纽与“哥白尼式革命”发动者。康德在理性主义独断与休谟经验怀疑的夹缝中，论证不是知识符合对象，而是经验对象必须符合人类感性与知性的先天形式；由此为科学知识确立普遍必然性，为思辨理性划定界限，并在实践领域高扬绝对自主的道德律与人类尊严。",
+      "summary": "近代西方哲学的总枢纽与“哥白尼式革命”发动者。面对莱布尼茨—沃尔夫学派理性主义独断与休谟因果怀疑的双重危机，康德论证不是人类认知去符合自在对象，而是经验对象必须符合人类感性与知性的先天形式；借此为数学与自然科学确立普遍必然性，把思辨理性严格限制于现象界从而为道德自由留出地盘，最终在实践理性自律与判断力合目的性中重建理性的统一尊严。",
+      "scopeNote": "早期（约 1747–1770）受牛顿物理学与莱布尼茨—沃尔夫学派塑造，1770 年拉丁文《就职论文》（Ak. 2:385–419）首次区分感性与理智，随后历经“沉默十年”；1781–1790 年三大批判与《奠基》确立先验观念论大厦，晚期进一步延伸至《纯然理性界限内的宗教》（1793）、《论永久和平》（1795）与《道德形而上学》（1797）。",
       "source": "https://plato.stanford.edu/entries/kant/",
+      "additionalSources": [
+        {
+          "label": "SEP · Kant's Transcendental Idealism",
+          "url": "https://plato.stanford.edu/entries/kant-transcendental-idealism/"
+        },
+        {
+          "label": "SEP · Kant's Moral Philosophy",
+          "url": "https://plato.stanford.edu/entries/kant-moral/"
+        },
+        {
+          "label": "SEP · Kant's Aesthetics and Teleology",
+          "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+        },
+        {
+          "label": "SEP · Kant's Social and Political Philosophy",
+          "url": "https://plato.stanford.edu/entries/kant-social-political/"
+        }
+      ],
+      "corpus": {
+        "note": "国际学界通用普鲁士/柏林—勃兰登堡科学院版《康德全集》（Kants gesammelte Schriften，简称 Ak. 或 AA，1900 年起出版）卷号与页码引证；唯有《纯粹理性批判》照惯例并列 1781 年第一版（A 版，部分见 Ak. 4:1–252）与 1787 年第二版（B 版，Ak. 3）原版页码。其余要著分布如下：《未来形而上学导论》Ak. 4:253–383、《道德形而上学奠基》Ak. 4:385–463、《实践理性批判》Ak. 5:1–163、《判断力批判》Ak. 5:165–485、《道德形而上学》Ak. 6:203–493、《论永久和平》Ak. 8:341–386。英文标准全译为剑桥版康德全集（Guyer / Wood 主编），中文通行李秋零九卷本全集与邓晓芒译注三大批判。",
+        "references": [
+          {
+            "label": "SEP · Immanuel Kant 主条目",
+            "url": "https://plato.stanford.edu/entries/kant/"
+          },
+          {
+            "label": "Early Modern Texts · Kant 著作精译",
+            "url": "https://www.earlymoderntexts.com/authors/kant"
+          },
+          {
+            "label": "SEP · Kant and Hume on Causality",
+            "url": "https://plato.stanford.edu/entries/kant-hume-causality/"
+          }
+        ]
+      },
       "keywords": [
         "先验观念论",
         "先天综合判断",
@@ -7860,7 +8268,7 @@ window.philosophyAtlasData = {
         {
           "id": "kant:theme:transcendental-aesthetic",
           "title": "先天综合判断与先验感性论",
-          "guide": "以“先天综合判断何以可能”为核心总问，论证空间与时间不是物自身的客观属性或经验抽象，而是人类感性直观的先天纯形式，由此奠定数学的普遍必然性。",
+          "guide": "针对经验论难以提供必然性、分析命题又不能扩展新知的困境，康德将理论哲学总问题归结为“先天综合判断如何可能”。先验感性论论证空间与时间既非莱布尼茨的关系秩序，亦非牛顿的绝对容器或经验抽象，而是人类感性接受表象的先天直观纯形式，由此奠定几何与算术的普遍必然性。",
           "workIds": [
             "kant:work:pure-critique",
             "kant:work:prolegomena"
@@ -7869,7 +8277,7 @@ window.philosophyAtlasData = {
         {
           "id": "kant:theme:categories-causality",
           "title": "知性范畴、先验演绎与因果律",
-          "guide": "正面回应休谟因果怀疑：唯有依靠先验统觉（“我思”）与十二范畴对经验杂多的综合，客观自然与时间次序才成为可能，因果律正是经验本身得以成立的先天规则。",
+          "guide": "正面回应休谟因果怀疑：“直观无概念则盲，概念无直观则空。”唯有通过先验统觉（“我思必须能伴随一切表象”）的统一综合与十二纯知性范畴，杂多感性材料才得以结合为客观自然经验；第二类比更进一步证明，正因为因果规则规定了知觉先后次序的不可逆性，客观事件的时间进程才得以辨认。",
           "workIds": [
             "kant:work:pure-critique",
             "kant:work:prolegomena"
@@ -7877,16 +8285,16 @@ window.philosophyAtlasData = {
         },
         {
           "id": "kant:theme:limits-antinomy",
-          "title": "现象与物自身及纯粹理性界限",
-          "guide": "划分可知的现象界与不可知的物自身；当理性越出经验界限追问灵魂、宇宙整体与上帝时，必然陷入二律背反与先验幻相——限制知识正是为了给道德自由留出地盘。",
+          "title": "现象与物自身、二律背反与理性界限",
+          "guide": "严格划定人类知识可达的“现象”（appearances）与不可认识但可思想的“物自身”（things in themselves），引发学界“双对象说”与“双视角说”的持久争论。先验辩证论揭示：当理性越出经验界限追问灵魂实体、宇宙整体与上帝实存时，必然陷于悖论、二律背反与先验幻相；然而这些理念具有不可或缺的“范导性”功能，且限制思辨知识正是为道德自由保留空间。",
           "workIds": [
             "kant:work:pure-critique"
           ]
         },
         {
           "id": "kant:theme:categorical-imperative",
-          "title": "定言命令、道德自律与人性目的",
-          "guide": "道德价值不系于功利后果或感性偏好，而系于出于义务的善良意志；理性存在者通过定言命令自我立法，并永远把人性当作目的本身而非单纯手段。",
+          "title": "善良意志、定言命令、理性事实与实践公设",
+          "guide": "道德的根据绝不在于幸福后果或神意赏罚，而在于纯粹实践理性的自律立法——出于义务的善良意志与以“普遍法则”“人性目的”与“目的王国”表述的定言命令。至《实践理性批判》，康德改以道德律作为不可推演的“理性事实”来反向确证自由（自由是道德律的存在根据，道德律是自由的认识根据），并在实践辩证论中为“德福一致的至善”提出灵魂不朽与上帝存在的理性实践公设。",
           "workIds": [
             "kant:work:groundwork",
             "kant:work:practical-critique"
@@ -7895,7 +8303,7 @@ window.philosophyAtlasData = {
         {
           "id": "kant:theme:judgment-politics",
           "title": "审美无利害、自然合目的性与永久和平",
-          "guide": "以反思判断力在自然必然与道德自由之间架起桥梁（美即无利害的普遍愉悦），并在历史政治中勾勒共和宪制与国际联盟通向永久和平的法权图景。",
+          "guide": "面对自然法则与自由法则之间的“不可逾越的鸿沟”，《判断力批判》提出反思判断力及其“自然合目的性”原则：在审美领域，美是想象力与知性自由游戏引起的无利害普遍愉悦，崇高则反照理性凌驾感官有限性的道德尊严，美由此成为“德性的象征”；在有机生命领域，有机体被迫以“自然目的”之范导理念理解。在历史政治领域，康德以国内共和宪制、自由国家联盟与世界公民权勾勒通向永久和平的法权纲领。",
           "workIds": [
             "kant:work:judgment",
             "kant:work:peace"
@@ -7907,19 +8315,25 @@ window.philosophyAtlasData = {
           "from": "kant:theme:transcendental-aesthetic",
           "to": "kant:theme:categories-causality",
           "label": "认识综合",
-          "note": "感性直观提供时空中的杂多材料，知性范畴将其综合为客观经验对象。"
+          "note": "先验感性论提供时空纯直观与杂多材料，先验逻辑则阐明知性如何借统觉与范畴将其综合为客观自然法则。"
         },
         {
           "from": "kant:theme:categories-causality",
           "to": "kant:theme:limits-antinomy",
           "label": "界限划定",
-          "note": "范畴仅限于经验之内合法使用，一旦超验使用即触发理性二律背反。"
+          "note": "知性范畴唯有与感性直观结合才产生客观知识；一旦被理性超验用于物自身或无条件整体，即堕入先验幻相与二律背反。"
         },
         {
           "from": "kant:theme:limits-antinomy",
           "to": "kant:theme:categorical-imperative",
           "label": "自由通道",
-          "note": "自然界因果必然性仅统治现象界，从而为实践理性中的道德自由保留合法空间。"
+          "note": "第三组二律背反揭示自然因果律仅统治现象界，由此为本体界理性存在者的自由自律开辟了逻辑不矛盾的合法通道。"
+        },
+        {
+          "from": "kant:theme:categorical-imperative",
+          "to": "kant:theme:judgment-politics",
+          "label": "道德合目的",
+          "note": "自然与自由之间的鸿沟须由反思判断力的合目的性弥合，至善要求亦延伸为历史进步与永久和平的法权实践责任。"
         }
       ],
       "works": [
@@ -7932,163 +8346,554 @@ window.philosophyAtlasData = {
           ],
           "year": "1781 / 1787",
           "maturity": "deep",
-          "description": "近代认识论与形而上学的分水岭巨著，由先验感性论、先验分析论与先验辩证论构成，系统审判纯粹理性的合法权限。",
-          "edition": "A 版（1781）/ B 版（1787）标准页码",
+          "description": "近代认识论与形而上学的分水岭巨著。全书由“先验要素论”（先验感性论、先验分析论、先验辩证论）与“先验方法论”构成，系统勘定人类理性认识能力的来源、有效范围与不可逾越的边界，彻底终结前批判时期独断形而上学，并奠定现代科学哲学与德国观念论的问题域。",
+          "edition": "A 版（1781）/ B 版（1787）标准原版页码（Ak. 4:1–252; Ak. 3）",
           "source": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1.pdf",
+          "catalog": "https://plato.stanford.edu/entries/kant/",
           "additionalSources": [
             {
-              "label": "先验辩证论 · 英译",
+              "label": "先验辩证论 · Early Modern Texts",
               "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part2.pdf"
+            },
+            {
+              "label": "SEP · Kant's Theory of Judgment",
+              "url": "https://plato.stanford.edu/entries/kant-judgment/"
             }
           ],
-          "readingNote": null,
+          "readingNote": {
+            "title": "全书导读：“我不得不悬置知识，以便给信仰留出地盘”",
+            "summary": "《纯粹理性批判》既为牛顿式经验科学确立先天必然基石，又对一切试图凭纯思辨窥探灵魂、宇宙整体与上帝的玄学发出严格禁令。",
+            "location": "KrV A1–856 / B1–884（先验要素论 A19–704 / B33–732）",
+            "closeReading": "全书结构对应认识能力的三大层级：1）感性（《先验感性论》）提供时空先天直观形式，解答“纯粹数学如何可能”；2）知性（《先验分析论》）提供统觉综合与十二范畴图型，解答“纯粹自然科学如何可能”；3）理性（《先验辩证论》）揭穿先验理念被误当作构成性知识时的幻相（误推、二律背反、理想），解答“传统形而上学作为科学何以不可能”，同时为其留下调节科学探索的范导性用法。A 版与 B 版在序言、先验演绎及新增《反驳观念论》上的大幅改写，历来是康德研究的核心文本对照现场。",
+            "sources": [
+              {
+                "label": "SEP · Immanuel Kant §2–4",
+                "url": "https://plato.stanford.edu/entries/kant/"
+              },
+              {
+                "label": "Early Modern Texts · Critique of Pure Reason",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1.pdf"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "kant:work:pure-critique:sec:preface-intro",
               "kind": "chapter",
-              "name": "第二版序言与导论",
-              "title": "《纯粹理性批判》第二版序言与导论",
-              "location": "Bvii–xliv / B1–30",
-              "text": "提出著名的“哥白尼式转向”假说，严格区分分析判断与综合判断，并将全书任务归结为追问“先天综合判断何以可能”。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第二版序言与导论·哥白尼转向与先天综合判断",
+              "title": "《纯粹理性批判》第二版序言与导论·哥白尼转向与先天综合判断",
+              "location": "Bvii–xliv / A1–16, B1–30",
+              "text": "B 版序言（Bvii–xliv）痛陈形而上学在数学与物理学早已踏上可靠科学轨道后依然只是“群雄混战的战场”，随即提出著名的“哥白尼式转向”假说（Bxvi）：既然假设知识必须依照对象去规定总在超验命题上碰壁，不如反过来试探“对象必须依照我们的认识能力”（先天的感性直观与知性概念）。Bxxx 留下一代名言：“我不得不悬置（aufheben）知识，以便给信仰（Glaube）留出地盘。”导论（B1–30）接过“虽一切知识始于经验，却并非尽源于经验”的起点，严格划清分析判断（谓词已包含在主词之中，如“一切物体都有广延”）与综合判断（谓词扩充了主词概念，如“物体有重量”），并断言数学、纯粹自然科学乃至形而上学欲图成为科学，核心都在于解答“先天综合判断是如何可能的”。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_1.pdf",
+              "readingNote": {
+                "title": "精读要点：“7+5=12”为何不是分析命题？——康德对休谟叉子的突破",
+                "summary": "康德在 B15–17 主张算术与几何命题皆属“先天综合判断”，从而打破休谟把一切必然真理归入“观念关系（分析同义）”的二分框架。",
+                "location": "Bxvi–xxx, B1–24",
+                "closeReading": "对照休谟与弗雷格最见此处思想张力：1）休谟认为数学真命题的否定蕴含矛盾（属分析性的观念关系），康德却以“7+5=12”反驳：在“7 与 5 相加”的概念里只包含两数合一的意图，绝不直接内含“12”这个新数，必须借助手指或点阵在时间直观中逐一综合构造（B15–16）；2）一个世纪后，弗雷格发明现代一阶谓词逻辑并在《算术基础》直接挑战康德，主张算术仍可归约为纯分析的逻辑真理，但仍对几何直觉保留康德式空间立场；3）Bxxvii–xxx 区分“认识”（erkennen，须有感性直观证实客观实在性）与“思想”（denken，只须逻辑无矛盾），为道德自由伏笔。",
+                "sources": [
+                  {
+                    "label": "SEP · Immanuel Kant §2",
+                    "url": "https://plato.stanford.edu/entries/kant/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Prefaces and Introduction",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_1.pdf"
+                  }
+                ]
+              }
             },
             {
               "id": "kant:work:pure-critique:sec:aesthetic",
               "kind": "volume",
-              "name": "先验感性论",
-              "title": "《纯粹理性批判》先验感性论",
+              "name": "先验感性论·时空纯直观与先验观念性",
+              "title": "《纯粹理性批判》先验感性论·时空纯直观与先验观念性",
               "location": "A19–49 / B33–73",
-              "text": "通过形而上学与先验阐明论证空间与时间是感性直观的先天形式，由此区分经验实在性与先验观念性。",
-              "editorialPassage": false,
-              "readingNote": null
+              "text": "以人类认识的两大源流——“感性”（接收表象的被动接受性）与“知性”（产生概念的自发性）开篇（A19/B33）。通过形而上学阐明（A22–25/B37–40, A30–32/B46–48），康德论证空间（外感官形式）与时间（一切表象所共有的内感官形式）决非从外部经验抽象出来的概念，也非依附于物自身的实体或关系（否则人必须先预设空间位置才能经验事物互相外在，且无法想象“无空间”却可想象“空无一物的空间”），而是唯一单一、无限给定的先天纯直观；随后借先验阐明（B40–41, B48–49）指出唯有时空是先天直观，几何学（如“两点之间直线最短”或左右手不对称对映体）与运动学才能兼具先天必然性与直观可构造性。结论确立：时空对一切可能经验对象具有“经验实在性”，对超越感性直观条件的物自身则具有“先验观念性”（A28/B44, A35–36/B52）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_2.pdf",
+              "readingNote": {
+                "title": "精读要点：特伦德伦堡“被遗漏的第三种可能”与现象/物自身的双视角争论",
+                "summary": "康德凭时空是先天主观形式就断定“物自身绝不具备时空性质”，历来遭遇学界著名的逻辑漏洞质问。",
+                "location": "A22–49 / B37–73（核心结论 A26–30 / B42–45）",
+                "closeReading": "精读《先验感性论》须直面两大经典学术争议：1）19 世纪哲学家特伦德伦堡（Trendelenburg）提出著名的“被遗漏的第三选项”：即便时空确实是我们先天的认知主观形式，为什么物自身就不能“碰巧同时”也具有某种类似时空的客观实在秩序（犹如戴着蓝色眼镜看恰好本来就是蓝色的世界）？当代维护者如艾利森（Allison）主张，康德所否定的不是巧合，而是“不依赖感性直观条件还能获得关于非经验时空的任何认知意义”；2）在“反思概念的歧义”（A260/B316）中，康德亦借感性与知性的独立分工反击莱布尼茨把感性模糊化为低级理智（两滴完全概念相同的水滴仍因空间位置不同而为两物）。",
+                "sources": [
+                  {
+                    "label": "SEP · Kant's Transcendental Idealism",
+                    "url": "https://plato.stanford.edu/entries/kant-transcendental-idealism/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Transcendental Aesthetic",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_2.pdf"
+                  }
+                ]
+              }
             },
             {
               "id": "kant:work:pure-critique:sec:deduction",
               "kind": "chapter",
-              "name": "范畴的先验演绎",
-              "title": "《纯粹理性批判》范畴的先验演绎",
-              "location": "B129–169",
-              "text": "全书最核心也最艰深的论证：从“我思必须能够伴随我的一切表象”出发，证明知性范畴必然适用于一切可能经验对象。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "范畴的先验演绎·先验统觉与客观统一",
+              "title": "《纯粹理性批判》范畴的先验演绎·先验统觉与客观统一",
+              "location": "A84–130 / B116–169（重点 B 版演绎 §§15–27）",
+              "text": "继《形而上学演绎》（A70–83/B95–116）从十二判断表导出量、质、关系、模态十二纯知性范畴后，《先验演绎》必须回答“法权问题”（quid juris）：纯粹由知性自发产生的概念凭什么必然适用于给予我们的感性杂多？B 版演绎以全书最凝聚的命题出发（B131–132）：“‘我思’（Ich denke）必须能够伴随我的一切表象”——若杂多表象无法被同一自我意识在“统觉的先验综合统一”中收拢起来，它们就根本不能成为“我的”表象，甚至对我而言等于无物。正因连结绝不能由感官被动给予而必出于知性综合，且“判断”就是将给定知识带向统觉客观统一的方式（§19, B141），故一切呈现在单一意识中的感性直观必受范畴逻辑机能支配。第 26 节进而打通最后关卡：连空间与时间本身作为“形式直观”亦预设了统觉的综合统一，因此知性实际上为自然本身颁布了最高先天法则（B159–165）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_4.pdf",
+              "readingNote": {
+                "title": "精读要点：B 版演绎“两步走”结构与休谟“知觉束”的终极交锋",
+                "summary": "先验统觉不是笛卡尔式可感知的灵魂实体（B157–158），而是使“经验意识本身得以统一”的先验逻辑—综合功能。",
+                "location": "B129–169（第 1 步 §§15–20；第 2 步 §§21–27）",
+                "closeReading": "Henrich 奠定的现代主流解读把 B 版演绎划为紧密相扣的“两步”：1）第 15–20 节针对“一般任何感性直观”（只要它带有杂多），证明凡被统一进同一自我意识的表象都必服从范畴；2）第 21–26 节则专门回到“我们人类特有的时空直观”（由《先验感性论》给出），利用想象力的“图形综合”（figürliche Synthesis）打消“时空里也许会出现一团不合范畴的混沌幻觉”之疑虑。留意 B134–135 对休谟“自我知觉束”的隔空回应：正因为经验内省找不到永恒实体自我，才更证明意识能意识到自身的杂多变化，反而必须预先依赖知性一以贯之的综合统一行动（统觉）。",
+                "sources": [
+                  {
+                    "label": "SEP · Immanuel Kant §3.2",
+                    "url": "https://plato.stanford.edu/entries/kant/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Transcendental Deduction",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_4.pdf"
+                  }
+                ]
+              }
             },
             {
               "id": "kant:work:pure-critique:sec:second-analogy",
               "kind": "chapter",
-              "name": "第二类比·因果律辩护",
-              "title": "《纯粹理性批判》第二类比·因果律辩护",
-              "location": "A189–211 / B232–256",
-              "text": "以静止房屋与顺流之船的知觉次序对比直接反驳休谟：若无因果法则支配，主观表象序列就无法辨认为客观发生的时间事件。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第二类比与反驳观念论·因果必然与外物实存",
+              "title": "《纯粹理性批判》第二类比与反驳观念论·因果必然与外物实存",
+              "location": "A189–211 / B232–256（并反驳观念论 B274–279）",
+              "text": "经由《先验图型论》（A137–147/B176–187）以“时间先验规定”把无感性范畴接入现象后，《第二类比》集中迎战休谟因果怀疑。康德指出人类对一切经验的感知在主观内感官中永远都是接续发生的（A189/B234）：我扫视一座静止房屋时，先看屋顶再看地基、或先看地基再看屋顶，主观知觉顺序完全可逆；然而当我看见一艘船顺流驶下，先见其在上游、后见其在下游，这个知觉序列却是严格不可逆转的（A192–193/B237–238）。主观表象序列凭什么能被我们客观地辨认为“事件在时间中真实发生”？唯有依赖一条普遍必然的先天规则（前在状态必然规定随后状态），因果律恰是一切客观时间次序经验得以可能的先天前提！B 版新增的《反驳观念论》（B274–279）进一步将矛头转向笛卡尔，论证连我自身在时间中确定的内在经验意识，都必须预设空间中恒常持久之外物的实际存在作参照。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_5.pdf",
+              "readingNote": {
+                "title": "精读要点：从“表象次序不可逆”推到“普遍因果律”究竟有没有犯滑坡谬误？",
+                "summary": "斯特劳森（P.F. Strawson）指责康德把“本次知觉秩序固定”偷换成了“同因同果的普遍规律”；现代学界争辩康德其实区隔了两种尺度。",
+                "location": "A189–211 / B232–256, B274–279",
+                "closeReading": "细读《第二类比》要把握它究竟回答了休谟的哪一半：1）斯特劳森在《感界的界限》中尖锐批评康德犯了“非连续谬误”（non sequitur）——知道“船先在上游、后在下游是客观发生（不可逆）”，只说明存在某种把下游位置锁在时间后的当下物理决定因素，并不等于证明“凡此类事态永远遵循同因同果的经验规律”；2）Guyer 与 Friedman 等人则辩护说，康德主张要能够客观测定两事件谁先谁后（而非幻想中的纯绝对时间），人必须已经置身于由普遍因果规则织成的统一自然秩序之中（否则无法把错觉或自身移动引起的顺序倒错从客观变化中剥离出来），至于具体哪条经验因果律成立仍须后天观察，故正应了休谟归纳难题的先天框架需求。",
+                "sources": [
+                  {
+                    "label": "SEP · Kant and Hume on Causality",
+                    "url": "https://plato.stanford.edu/entries/kant-hume-causality/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Analytic of Principles Ch. 1–2",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_5.pdf"
+                  }
+                ]
+              }
             },
             {
               "id": "kant:work:pure-critique:sec:antinomy",
               "kind": "chapter",
-              "name": "纯粹理性的二律背反",
-              "title": "《纯粹理性批判》纯粹理性的二律背反",
-              "location": "A405–567 / B432–595",
-              "text": "展示理性在宇宙有限/无限、自然必然/自由因果等四组宇宙论命题上如何正反皆可推证，借现象与物自身之分化解自然与自由的冲突。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "纯粹理性的二律背反·宇宙论冲突与自由地盘",
+              "title": "《纯粹理性批判》纯粹理性的二律背反·宇宙论冲突与自由地盘",
+              "location": "A405–567 / B432–595（重点四组冲突 A426–461 / B454–489；解决 A490–567 / B518–595）",
+              "text": "《先验辩证论》第二章揭露纯粹理性最令人震惊的自我分裂：当理性遵循“若给定有条件者，则其全部条件序列（直到无条件者）亦必整体给定”这一自然幻相，试图思考“宇宙整体”时，竟可用同等严密的归谬推理同时证明四组针锋相对的命题（A426–461）：（1）宇宙在时间空间上有开端与界限 vs 无限无边；（2）物体可分至单纯不可分原子 vs 无限可分；（3）宇宙中除自然因果外必有自由的绝对开端 vs 一切皆依自然律发生、毫无自由；（4）世界内外必有绝对必然存在者 vs 处处皆偶然。康德的惊人解法彻底打破独断论：前两组“数学二律背反”正反皆假（因为空间与时间中的世界只是现象的不断回溯过程，绝非一个早已现成完成、可以追问“整体是否有限”的物自身，A506/B534）；而后两组“动力学二律背反”却可**正反皆真**——只要严格区分现象界与物自身（理性主体作为现象受自然因果严格决定，作为本体却可凭借理性自由开端因果系列，A538–558/B566–586）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part2_3.pdf",
+              "readingNote": {
+                "title": "精读要点：从“经验主义（反题） vs 独断主义（正题）”的冲突如何催生先验观念论？",
+                "summary": "康德在致加尔韦信中坦言，正是“纯粹理性的二律背反”把他从独断迷梦中猛然惊醒；它也直接启发黑格尔走向辩证法。",
+                "location": "A405–567 / B432–595（数学 vs 动力学二律背反 A528–558）",
+                "closeReading": "精读《二律背反》抓住三条主线：1）“正题”代表保护道德宗教的柏拉图—莱布尼茨独断理性主义，“反题”代表护卫科学连续性的伊壁鸠鲁—休谟经验论；康德证明这恰是全书先验观念论最强的“间接证明”（A506/B534）——倘若现象界真的就是物自身，理性将永远堕入无可救药的自相矛盾；2）第三组二律背反虽仅证明“先验自由在逻辑上不与自然必然律相矛盾”（尚未证明自由现实存在，现实性要待实践哲学确立），却首次确立理性行动者“经验性格 vs 理智性格”的双重因果视角；3）黑格尔赞扬康德发现理性必然陷入矛盾，却批判他出于对客观世界的怯懦而把矛盾仅仅推回人类主观认知局限。",
+                "sources": [
+                  {
+                    "label": "SEP · Kant's Account of Reason",
+                    "url": "https://plato.stanford.edu/entries/kant-reason/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Antinomies of Pure Reason",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part2_3.pdf"
+                  }
+                ]
+              }
             },
             {
               "id": "kant:work:pure-critique:sec:ideal-god",
               "kind": "chapter",
-              "name": "上帝存在证明批判",
-              "title": "《纯粹理性批判》上帝存在证明批判",
-              "location": "A583–642 / B611–670",
-              "text": "逐一拆解本体论（“存在不是实在谓词”）、宇宙论与自然神学三种思辨神学证明，把上帝确立为理性的范导性理念而非理论知识对象。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "先验理想·上帝存在三证明批判与范导性理念",
+              "title": "《纯粹理性批判》先验理想·上帝存在三证明批判与范导性理念",
+              "location": "A567–704 / B595–732（重点三大证明批判 A592–642 / B620–670；附录 A642–704）",
+              "text": "针对理性追问“一切实在性之总和”而投射出的“先验理想”（上帝），康德将一切思辨神学归纳为三条证明路径并逐一摧毁。首当其冲的“本体论证明”（安瑟尔谟、笛卡尔）断定“最完满存在者的概念已蕴含存在”：康德在 A598–599/B626–627 留下逻辑史经典驳斥——“‘存在’（Sein）显明不是一个实在谓词，也就是说，它不是一个可以加到某事物概念上去的新属性概念……在内容上，一百枚现实的银币丝毫不多于一百枚可能的银币”；任何存在命题一律只能是综合的，必须由经验感知（而非定义分析）来证实。随后揭露“宇宙论证明”从“必然存在者”偷渡回本体论证明之谬（A606/B634），并肯定“自然神学（设计）证明”虽最令人肃然起敬，至多也只能推出一位摆弄既定质料的“世界建筑师”，绝无权推出全能创世主（A627/B655）。《先验辩证论附录》随之赋予灵魂、世界与上帝理念以不可替代的积极角色：它们虽无“构成性”（constitutive）知识权限，却是引导自然科学不断迈向最大统一性的“范导性”（regulative）原则。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part2_4.pdf",
+              "readingNote": {
+                "title": "精读要点：“存在不是谓词”的现代谓词逻辑先声，以及范导性原则的方法论",
+                "summary": "一百枚现实银币 vs 可能银币并不改变概念内涵，只改变主体的认知设定（量词）；而在科学探索中，“如同”（als ob）范导理念不可或缺。",
+                "location": "A592–670 / B620–698（“一百银币” A599/B627；附录 A644–670）",
+                "closeReading": "留意此处双重启发：1）“存在不是实在谓词”不仅给经典本体论证明以致命打击，更预告了弗雷格与罗素现代一阶逻辑把“存在”处理为二阶量词（∃xFx）而非对象一阶属性（F）的革命洞见；2）切忌把《先验辩证论》读成纯粹否定破坏——在《附录》（A642–704）中康德深刻说明：物理学之所以永不满足于零散经验定律而不断追寻统一基本力、物种同源性与自然系统的“合目的性”，恰恰靠理性不断假定“仿佛（als ob）自然由最高理智统一安排过”，这一思路在第三批判中被进一步发扬光大。",
+                "sources": [
+                  {
+                    "label": "SEP · Kant's Account of Reason §3–4",
+                    "url": "https://plato.stanford.edu/entries/kant-reason/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Ideal of Pure Reason",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part2_4.pdf"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "kant:work:prolegomena",
           "title": "未来形而上学导论",
-          "aliases": [],
+          "aliases": [
+            "Prolegomena",
+            "导论"
+          ],
           "year": "1783",
           "maturity": "guided",
-          "description": "康德为《纯粹理性批判》撰写的分析式精要导读，序言中著名地宣告“正是休谟的提示打断了我多年的独断论迷梦”。",
+          "description": "康德针对《纯粹理性批判》A 版晦涩难懂且遭加尔韦—费德尔书评误读为“贝克莱式主观唯心论”而写的分析式精要导读，序言著名自白“正是大卫·休谟的提示打断了我多年的独断论迷梦”（Ak. 4:260），并借“知觉判断 vs 经验判断”阐明客观有效性之根基。",
+          "edition": "序言、导论与四部分（Ak. 4:253–383）",
           "source": "https://www.earlymoderntexts.com/assets/pdfs/kant1783.pdf",
+          "catalog": "https://plato.stanford.edu/entries/kant/",
           "readingNote": null,
           "sections": []
         },
         {
           "id": "kant:work:groundwork",
           "title": "道德形而上学奠基",
-          "aliases": [],
+          "aliases": [
+            "道德形而上学基础",
+            "Groundwork of the Metaphysics of Morals"
+          ],
           "year": "1785",
           "maturity": "deep",
-          "description": "西方义务伦理学最凝练的经典，三章由日常道德常识层层推进至定言命令三大公式与理性存在者的自由自律。",
-          "edition": "科学院版 Ak. 4:385–463",
+          "description": "西方义务伦理学最凝练犀利、影响最为深远的经典。全书三章采用“先分析上升、再综合下降”的严密结构，从普通人皆可认同的日常道德常识出发，逐层追寻无条件“善良意志”与“定言命令”三大公式，最终在“自由自律与理智世界”中探问这一最高道德原则何以能够约束理性存在者。",
+          "edition": "序言与三章；科学院版 Ak. 4:385–463",
           "source": "https://www.earlymoderntexts.com/assets/pdfs/kant1785.pdf",
-          "readingNote": null,
+          "catalog": "https://plato.stanford.edu/entries/kant-moral/",
+          "readingNote": {
+            "title": "全书导读：道德原则绝不能从人类特殊经验心理学中“抄出来”",
+            "summary": "《奠基》旨在彻底清理混杂欲望、同情与神意恐惧的通俗道德哲学，提纯出对一切理性存在者普遍有效、无条件自律的道德最高原理。",
+            "location": "GMS, Vorrede & Abschnitte I–III（Ak. 4:385–463）",
+            "closeReading": "全书构思极其对称精巧：第 1 章从日常道德判断分析出“唯善良意志本身无条件善”及“出于义务”的法则敬重；第 2 章跃入“道德形而上学”，剥离假言命令而确立定言命令的三组核心公式（普遍法则/自然法则、人性目的、自律/目的王国），证明三者实乃同一条法则的三个侧面；第 3 章必须为“定言命令何以作为先天综合实践命题而可能”提供演绎辩护——然而康德在此试图不借助道德律本身而证明自由时似乎陷入“循环”困境，迫使他在三年后的《实践理性批判》中彻底反转论证策略。",
+            "sources": [
+              {
+                "label": "SEP · Kant's Moral Philosophy §2–5",
+                "url": "https://plato.stanford.edu/entries/kant-moral/"
+              },
+              {
+                "label": "Early Modern Texts · Groundwork",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1785.pdf"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "kant:work:groundwork:sec:sec1",
               "kind": "chapter",
-              "name": "第一章·善良意志与义务",
-              "title": "《道德形而上学奠基》第一章·善良意志与义务",
-              "location": "Ak. 4:393–405",
-              "text": "开篇宣告天地间唯有善良意志无条件为善，区分仅仅“合乎义务”与真正“出于义务”的道德行动。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第一章·善良意志、义务动机与道德法则敬重",
+              "title": "《道德形而上学奠基》第一章·善良意志、义务动机与道德法则敬重",
+              "location": "GMS I；Ak. 4:393–405",
+              "text": "开宗明义立下道德哲学史最著名的判准（Ak. 4:393）：“在这个世界之内、甚至在世界之外所能设想的一切事物中，除了一个善良意志（ein guter Wille）之外，没有任何事物可以无限制地被称为善。”才智、勇气、财富甚至幸福自身若缺少善良意志引领，反而能变成冷酷坏人的恶器；善良意志的善绝不系于它实际上能否成功实现预期效果，哪怕命运极度乖蹇使它毫无所成，它自身仍如宝石般闪耀内在价值（394）。为精细界定善良意志，康德严格剖析“义务”（Pflicht）三重命题：（1）行为唯有“出于义务”（aus Pflicht）而非仅“合乎义务”（pflichtmäßig，例如诚实商人为了长期招徕顾客而不漫天要价，乃至天性温柔的助人者单纯出于感性同情快感行善），才具有真正的道德价值（397–399）；（2）出于义务的行为其价值不在打算达成的目的，而在于决定意志的“准则”（Maxime）；（3）“义务就是出于对法则的敬重而行动的必然性”（400），由此第一次初步逼出普遍化准则。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1785chapter1.pdf",
+              "readingNote": {
+                "title": "精读要点：“悲伤的冷漠助人者”是否排斥同情与情感？——席勒式误读辩正",
+                "summary": "康德在 4:398–399 对比天性快活助人者与丧亲冷漠仍坚持行善者，并非认为“人越讨厌行善越道德”，而是作为认识论思想实验剥离干扰变量。",
+                "location": "Ak. 4:393–405（重点 393–401）",
+                "closeReading": "席勒曾作诗讽刺康德伦理学要求“厌恶朋友才配出于义务帮助他”，这堪称哲学史最普遍的误读之一：1）Ak. 4:398 本身就明确肯定出于同情助人“诚然合乎义务且值得赞美鼓励”（只是单靠易变的感性偏好尚不足以保证在所有处境下都稳固地赋行动以严格道德价值）；2）康德之所以设定一位“因私痛麻木而对他人苦难一时毫无怜悯感动、却依然强打精神帮助他人的行善者”（398–399），是为了在实验室条件下隔绝其他好感倾慕，让“纯出于义务”的道德光辉单独显现——《道德形而上学》中他更明确指出人有培养同情心的间接义务。",
+                "sources": [
+                  {
+                    "label": "SEP · Kant's Moral Philosophy §2–3",
+                    "url": "https://plato.stanford.edu/entries/kant-moral/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Groundwork Ch. 1",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1785chapter1.pdf"
+                  }
+                ]
+              }
             },
             {
               "id": "kant:work:groundwork:sec:sec2",
               "kind": "chapter",
-              "name": "第二章·定言命令三公式",
-              "title": "《道德形而上学奠基》第二章·定言命令三公式",
-              "location": "Ak. 4:406–445",
-              "text": "区分假言命令与无条件的定言命令，系统提出普遍法则公式、人性目的公式与自律目的王国公式。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第二章·定言命令三公式、尊严与自律",
+              "title": "《道德形而上学奠基》第二章·定言命令三公式、尊严与自律",
+              "location": "GMS II；Ak. 4:406–445",
+              "text": "批判试图从经验事例或人类本性拼凑道德的“通俗哲学”（因为连“朋友”或“圣洁榜样”都必须先拿先验道德理念去检验识别，408）。随即系统划分两类客观理性命令（414–420）：依赖特定欲望目的、仅作为达成后果手段的“假言命令”（技巧规则与明智忠告），以及无视任何感性偏好、只以行动自身为必然善的“定言命令”（Kategorischer Imperativ）。康德顺次推演出核心三大公式（及自然法则与目的王国变体）：（1）普遍法则公式（FUL，421）：“只按照你同时能愿意它成为一条普遍法则的那个准则去行动”，借自杀、虚假承诺、荒废才能与冷漠互助四例辨析“概念矛盾（完全义务）”与“意志矛盾（不完全义务）”（421–424）；（2）人性目的公式（FH，429）：“始终把你自身以及他人人格中的人性当作目的、绝不仅仅当作手段来使用”；由此区分市场可替换的“价格”（Preis）与无可替代的“尊严”（Würde，434–435）；（3）自律与目的王国公式（FA/FKE，431–440）：意志不仅服从法则，更须视为通过其准则“自己立法”的自律主权者。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1785chapter2.pdf",
+              "readingNote": {
+                "title": "精读要点：普遍法则公式的四例检验，以及“他律”为何必然毁灭道德？",
+                "summary": "虚假借钱承诺若普遍化将导致“借贷承诺制度本身崩溃”（概念上不可设想），而拒绝助人若普遍化虽概念无矛盾却在意志上自相矛盾。",
+                "location": "Ak. 4:421–445（FUL 421–424；FH 427–431；自律与他律 431–445）",
+                "closeReading": "精读第二章须注意三大枢机：1）普遍法则检验针对的不是“如果大家撒谎社会会很惨”这种密尔式后果计算，而是逻辑与意志一致性：在人人都借钱不还的世界里，“承诺还钱”这一语言规则自身就被摧毁，骗子根本无法靠它骗到钱（422）；2）学界常质疑三大公式是否真的等价（如黑格尔指责 FUL 为空洞形式主义，必须暗中预设财产等社会内容）；奥尼尔（O'Neill）与科尔斯戈德（Korsgaard）则辩称 FUL、FH 与目的王国合起来正好提供完备的形式、质料与全体立法人格约束；3）Ak. 4:441–445 对“他律”（一切以幸福、完美或神意恐惧为根基的伦理学）的批判彻底重塑了近代道德边界。",
+                "sources": [
+                  {
+                    "label": "SEP · Kant's Moral Philosophy §4–8",
+                    "url": "https://plato.stanford.edu/entries/kant-moral/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Groundwork Ch. 2",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1785chapter2.pdf"
+                  }
+                ]
+              }
             },
             {
               "id": "kant:work:groundwork:sec:sec3",
               "kind": "chapter",
-              "name": "第三章·自由作为道德律的预设",
-              "title": "《道德形而上学奠基》第三章·自由作为道德律的预设",
-              "location": "Ak. 4:446–463",
-              "text": "论证一切理性存在者唯有在自由理念之下才能行动，借感性世界与理智世界双重立场说明道德自律何以可能。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第三章·自由概念演绎、“理性循环”与双重立场",
+              "title": "《道德形而上学奠基》第三章·自由概念演绎、“理性循环”与双重立场",
+              "location": "GMS III；Ak. 4:446–463",
+              "text": "前两章只分析出“倘若道德存在，定言命令与自律必是其原理”，却尚未证明定言命令不是人类自欺的“高贵幻象”（445）。第 3 章迎难而上，先提出“互惠命题”（447）：自由意志与服从道德律的意志是同一回事——因为自由既不可能是无规律混乱，唯独自己给自己立法才能既摆脱外物他律又遵循自身必然法则。继而论证任何“理性存在者唯有在自由理念之下才能行动”（448，哪怕在思考判断时都须预设自身判断不被纯粹盲目物理脉冲牵引）。为避免在“先预设自己自由以便使自己受道德律约束、又因为受道德律约束才认为自己自由”之间打转的“某种循环”（eine Art von Zirkel，450），康德诉诸人在感知自身纯理性“自发性”时同时隶属于感性世界与理智世界（Verstandeswelt）的双重立场（451–455）；最后在 463 坦承人类理性无法解释自由究竟“如何可能”，只能“理解它的不可理解性”。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1785chapter3.pdf",
+              "readingNote": {
+                "title": "精读要点：为什么《奠基》第 3 章的“自由演绎”在三年后被康德亲手推翻改写？",
+                "summary": "从“理性判断自发性”跳到“我能按道德自律抵抗一切欲望”存在巨大鸿沟——因此第二批判干脆放弃自由演绎，改为“理性事实”。",
+                "location": "Ak. 4:446–463（重点互惠命题 447；循环疑难 450–455）",
+                "closeReading": "对照《奠基》第 3 章与《实践理性批判》序言及第 7 节，能看清康德道德哲学最剧烈的自我修正：1）《奠基》仍企图先不诉诸道德律，从理论理性思考需要“自由预设”（448）或“自我隶属理智界”（452）独立推导出道德律的普遍效力；2）但如 Allison 等学者指出，人作为理论认识者的“认知自发性”只证明我们能依逻辑理由思考，并不足以直接保证“纯理性自身无需感性偏好就能实践地决定意志”（即免受经验因果律摆布）；3）正因洞察到此路不通，康德在 1788 年《第二批判》果断承认道德律才是首先直接强加于意识的“理性事实”，由它反推自由实在，再也不试图去“演绎”道德律。",
+                "sources": [
+                  {
+                    "label": "SEP · Kant's Moral Philosophy §9",
+                    "url": "https://plato.stanford.edu/entries/kant-moral/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Groundwork Ch. 3",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1785chapter3.pdf"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "kant:work:practical-critique",
           "title": "实践理性批判",
-          "aliases": [],
+          "aliases": [
+            "第二批判",
+            "Critique of Practical Reason"
+          ],
           "year": "1788",
-          "maturity": "guided",
-          "description": "第二批判，提出道德律是自由的“认识根据”（理性事实），并阐述至善概念与灵魂不朽、上帝存在的实践公设。",
-          "source": "https://www.gutenberg.org/cache/epub/5683/pg5683-images.html",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "批判道德哲学的定鼎之作。与第一批判审问“纯粹思辨理性僭越经验”不同，第二批判审问“经验条件化的实践理性妄图冒充唯一决定意志者”，以道德律作为不可推演的“理性事实”直接确证超越经验的实践自由，剖析敬重感（Achtung）与判断力模型（Typik），并在辩证论中围绕“至善”确立灵魂不朽与上帝存在的实践理性公设。",
+          "edition": "序言、导论与两大部分（要素论、方法论）；Ak. 5:1–163",
+          "source": "https://www.gutenberg.org/ebooks/5683",
+          "catalog": "https://plato.stanford.edu/entries/kant-moral/",
+          "readingNote": {
+            "title": "全书导读：不是“批判纯粹实践理性”，而是证明“纯粹理性本身就能是实践的”",
+            "summary": "第二批判一反《奠基》第 3 章先证自由再推道德律的困境，确立了著名的“存在根据（自由） vs 认识根据（道德律）”之倒转。",
+            "location": "KpV, Vorrede & Teile I–II（Ak. 5:3–163）",
+            "closeReading": "读懂《实践理性批判》的关键在于抓住序言 Ak. 5:4 注脚与分析论第 5–7 节：自由固然是道德律的“存在根据”（ratio essendi，没有自由就没有道德律），但道德律却是自由的“认识根据”（ratio cognoscendi，人若非先在良知中感到“你应当，故你能够”的绝对义务，绝无从在经验世界里发现自由）。据此，全书顺序故意颠倒第一批判——先立下道德法则（第一章），再界定客观善恶概念（第二章），接着处理作为道德动机的“敬重感”（第三章），最后在辩证论中把至善矛盾推进至基于道德的理性信仰公设。",
+            "sources": [
+              {
+                "label": "SEP · Immanuel Kant §5–6",
+                "url": "https://plato.stanford.edu/entries/kant/"
+              },
+              {
+                "label": "Project Gutenberg · Critique of Practical Reason",
+                "url": "https://www.gutenberg.org/ebooks/5683"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "kant:work:practical-critique:sec:analytic-fact",
+              "kind": "chapter",
+              "name": "分析论第一章·基本法则与“理性事实”（Faktum der Vernunft）",
+              "title": "《实践理性批判》分析论第一章·基本法则与“理性事实”（Faktum der Vernunft）",
+              "location": "KpV §§1–8；Ak. 5:19–57（重点 5:30–32, 5:47）",
+              "text": "第 1–4 节彻底清算一切“质料的实践原则”（凡依赖行为者对特定客体之现实感的快乐与幸福渴望），指出无论它们挂上完善、天意还是经验快乐之名，一律属于追求自爱的“经验性幸福原则”，根本给不出普遍必然的实践法则（5:21–26）。第 5–6 节随即推演：若意志只能靠普遍法则形式决定，该意志必独立于自然因果律，因而绝对自由。第 7 节给出《纯粹实践理性基本法则》（5:30）：“要这样行动，使你的意志的准则任何时候都能同时充当普遍立法的原则。”紧接着康德不再企图从任何更高原理推演这一定律，而在 5:31 与 5:47 断然宣告：意识这一基本法则乃是唯一“理性的事实”（Faktum der Vernunft）——它不依赖任何纯直观或感官经验而强有力地自我呈显；哪怕面临暴君处死威胁与色欲诱惑（5:30 著名断头台思想实验），人仍然清楚地感到自己“能够”拒斥私欲以守住诚实！",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/5683",
+              "readingNote": {
+                "title": "精读要点：“断头台例证”与“理性事实”到底是不是独断退却？",
+                "summary": "在 5:30，康德巧妙利用“君主威逼作伪证，不从即上断头台”对照欲望本能，展示人对自己道德自由能力的当下直觉。",
+                "location": "Ak. 5:19–48（“断头台” 5:30；“理性事实” 5:31, 5:47）",
+                "closeReading": "“理性事实”是第二批判最受赞誉也最遭质疑的转折：1）正统批评（如黑格尔与早年批判者）指责康德在无法演绎自由时硬生生塞进一个未经证明的“既成事实”；2）但如拉丁语词源 factum（所行/所作之功）与 Rawls、Beck 揭示的，“理性事实”并非静物般的经验数据，而是纯粹实践理性在实际立法行动中“亲身证实自己具有现实性”的自我显现；5:30 的对比尤其尖锐——面对“满足色欲就要当场送上绞刑架”人立刻知道自己能克制欲望，而面对“要么诬陷无辜者、要么被暴君立刻处死”，人也许不敢夸口自己真会选死，但**毫不犹豫地承认自己“能”不从命（因为应当蕴含能够）**。",
+                "sources": [
+                  {
+                    "label": "SEP · Immanuel Kant §5",
+                    "url": "https://plato.stanford.edu/entries/kant/"
+                  },
+                  {
+                    "label": "SEP · Kant's Moral Philosophy",
+                    "url": "https://plato.stanford.edu/entries/kant-moral/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "kant:work:practical-critique:sec:typic-respect",
+              "kind": "chapter",
+              "name": "分析论第二至三章·方法悖论、模型论与敬重感",
+              "title": "《实践理性批判》分析论第二至三章·方法悖论、模型论与敬重感",
+              "location": "KpV Ak. 5:57–89（第二章 5:57–71；第三章 5:71–89）",
+              "text": "第二章提出“批判伦理学的方法悖论”（5:62–65）：并非先界定什么客体是“善”（比如幸福或神圣意志），然后再据此规定道德律——那样必然沦为他律；相反，必须**先由纯粹道德法则出发，再来界定什么是善与恶**（同时严格区分德语 Wohl/Übel 生理苦乐与 Gute/Böse 道德善恶，5:59–60）。接着面对“超感性道德律如何应用于感性世界具体行为”难题，由于自由法则没有第一批判那样的感性时间图型，康德创立“纯粹实践判断力的模型论”（Typik，5:67–71）：知性借用“自然法则普遍形式”充当道德律之象征模型（追问“若你这准则成了像物理学般铁律性的自然规律，你愿意身处其中吗？”），借此既驳倒混同道德与后果的“实践经验主义”，又杜绝幻想直接触摸上帝的“实践神秘主义（狂热）”（5:70–71）。第三章解剖行动心理动力（5:71–89）：纯粹实践理性独自就能通过压倒自大（Eigendünkel）产生一种非感性来源却可感知的心灵情感——对法则的“敬重”（Achtung）。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/5683",
+              "readingNote": {
+                "title": "精读要点：“敬重”（Achtung）如何既保住纯理性动机，又真正能推动血肉之躯行动？",
+                "summary": "敬重感不是行动前用来引诱意志的“病理学诱因”，而是道德法则在抑制人自私自大之时在感性意识中必然投下的双重反响（痛苦的谦卑 + 崇高的振奋）。",
+                "location": "Ak. 5:57–89（方法悖论 5:62–65；模型论 5:67–71；敬重 5:71–82）",
+                "closeReading": "留意第二、三章补齐了康德道德心理学两处常遭忽略的枢纽：1）5:71 模型论揭示了他对两类道德偏离的精准打击——功利主义（经验主义）错把评估准则的自然类比当成了幸福结果算计，狂热神秘主义（Schwärmerei）则把理性理念当作可见可感的神灵幻象；2）第三章深入解答“冷静无感的理性法则凭什么能战胜热烈的肉欲？”：一旦实践理性在自身之内决断，它必然先行挫伤（Demütigung）人妄图把私利自爱立为最高法度的“自大”（5:73–75），这种对自私阻抗的消极打击恰恰反面升华为对法则本身的积极肃然敬重，使有限理性者在痛楚中领受道德尊严。",
+                "sources": [
+                  {
+                    "label": "SEP · Kant's Moral Philosophy §3",
+                    "url": "https://plato.stanford.edu/entries/kant-moral/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Critique of Practical Reason",
+                    "url": "https://www.gutenberg.org/ebooks/5683"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "kant:work:practical-critique:sec:dialectic-postulates",
+              "kind": "chapter",
+              "name": "实践辩证论·至善二律背反与道德信仰三公设",
+              "title": "《实践理性批判》实践辩证论·至善二律背反与道德信仰三公设",
+              "location": "KpV Dialectic；Ak. 5:107–148（重点 5:110–134）",
+              "text": "就像理论理性总想追寻无条件整体，纯粹实践理性亦必然追求自己全部对象的无条件总体——即“至善”（das höchste Gut，5:108–111）。康德区分“最高善”（至高无上之善：唯有德性）与“完满善”（整全之善：德性 + **与配享幸福之德性严格成比例的现实幸福**，5:110）。于是爆发“实践理性的二律背反”（5:113–115）：伊壁鸠鲁（追求幸福即生出德性）与斯多葛（拥有德性本身即已是幸福）都错把两个根本异质的要素混同为分析同一；现实世界里德福往往脱节，导致似乎“至善既然绝不可能，那么命令我们促进至善的道德律也一定是虚幻空想”的致命危机！康德在 5:114–134 以实践理性的优先性解围：诚然不能从经验推出道德导致幸福，但唯有预设（postulieren）两项虽无理论证明却与绝对有效道德律不可分割的“纯粹实践理性公设”——（1）“灵魂不朽”（以供有限理性者向完满圣洁无限逼近，5:122–124）；（2）“上帝存在”（作为自然界与道德目的的至高保证者，使幸福终得与德性相称，5:124–132），连同作为道德律直接前提的“自由”，至善才具备实践上的可能性。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/5683",
+              "readingNote": {
+                "title": "精读要点：道德神学的“理性信仰”——不是“为了上天堂才行善”，而是“因行善不得不盼望正义可行”",
+                "summary": "学界长期争论“至善与公设”是否悄悄把被康德赶出大门的幸福论和神学重新迎了回来。",
+                "location": "Ak. 5:107–148（至善 5:110–115；三公设 5:122–134；实践优先 5:119–121）",
+                "closeReading": "精读实践辩证论务必把握康德极力守住的“道德绝对独立性”底线（5:125–132）：人**绝非因为先相信上帝会赏赐天堂才尽义务**（否则便彻底退回功利他律与奴性恐惧）；恰好相反，唯有早已无条件承认道德律本身的人，因看到无辜义人受苦、恶徒得意与自身德性残缺的冷酷现实若无希望将打击道德热忱，遂出于纯粹理性自身的一致性需要而产生一种不带强制的“道德信仰”（moralischer Glaube）。但后来叔本华、马克思与尼采仍犀利质疑：这一“德福最终必得配平”的设计终究暴露了康德对神圣补偿秩序的深层依赖。",
+                "sources": [
+                  {
+                    "label": "SEP · Immanuel Kant §6",
+                    "url": "https://plato.stanford.edu/entries/kant/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Critique of Practical Reason",
+                    "url": "https://www.gutenberg.org/ebooks/5683"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "kant:work:judgment",
           "title": "判断力批判",
-          "aliases": [],
+          "aliases": [
+            "第三批判",
+            "Critique of the Power of Judgment"
+          ],
           "year": "1790",
-          "maturity": "guided",
-          "description": "第三批判，以反思判断力统摄审美判断（美与崇高）与目的论判断（有机生命体），弥合自然界与自由界的鸿沟。",
-          "source": "https://www.gutenberg.org/cache/epub/48433/pg48433-images.html",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "完成批判哲学体系合拢的巅峰巨著。针对感性自然领域（机械必然）与超感性自由领域（道德目的）之间的“不可逾越的鸿沟”，康德提出区别于规定判断力的“反思判断力”及其先天原则——自然的合目的性，贯通了西方近代美学（美、崇高、天才、审美共通感）与有机生命目的论，并对席勒、黑格尔、浪漫派及阿伦特政治判断理论影响深远。",
+          "edition": "导论与两大部分（审美判断力、目的论判断力）；Ak. 5:165–485",
+          "source": "https://www.gutenberg.org/ebooks/48433",
+          "catalog": "https://plato.stanford.edu/entries/kant-aesthetics/",
+          "readingNote": {
+            "title": "全书导读：审美与生物有机体为什么会写进同一本书里？",
+            "summary": "连接“花朵与交响曲之美”和“一株大树的生命自组织”的共同枢纽，在于**反思判断力的“形式/内在合目的性”原则**。",
+            "location": "KU, Einleitung & Teile I–II（Ak. 5:167–485）",
+            "closeReading": "初读者常惊奇《判断力批判》前半部讲美术审美、后半部讲生物有机体与自然神学：其实导论（Ak. 5:175–186）早已道破统帅全书的总枢机——当已知普遍概念去套具体特例时叫“规定判断力”（如第一批判的范畴）；反之当只给定具体特殊事物（一朵野花、一片山川、一棵生长繁殖的树），人必须为之寻找尚未给定的普遍规律或统一视角时，即需“反思判断力”，其先验原则正是把自然设想为“合乎人类理解力或内在目的的”（合目的性）。前半部是**主观形式的合目的性**（审美无概念契合认知能力），后半部则是**客观质料的合目的性**（有机体部分与整体互为因果）。",
+            "sources": [
+              {
+                "label": "SEP · Kant's Aesthetics and Teleology §1–3",
+                "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+              },
+              {
+                "label": "Project Gutenberg · Critique of Judgement",
+                "url": "https://www.gutenberg.org/ebooks/48433"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "kant:work:judgment:sec:beautiful-taste",
+              "kind": "chapter",
+              "name": "审美判断力分析论（上）·鉴赏四契机与无目的合目的性",
+              "title": "《判断力批判》审美判断力分析论（上）·鉴赏四契机与无目的合目的性",
+              "location": "KU §§1–22；Ak. 5:203–244",
+              "text": "以“鉴赏判断不是认识判断，而是审美的”破题（§1, 5:203），沿着质、量、关系、模态四项逻辑表逐一界定“美”：（1）质：“无一切利害关切的愉悦”（ohne alles Interesse，5:204–211），借以严格把美从“适意”（感官快感，受欲望占有欲捆绑）与“善”（概念与道德应然赞许）中剥离出来；（2）量：“无概念而普遍令人愉悦者”（5:211–219），因为审美虽不靠概念推理证明，却理直气壮地“要求”（ansinnen）他人一致赞同，第 9 节归因于“想象力与知性在认知一般中的自由和谐游戏”；（3）关系：“无目的的合目的性形式”（Zweckmäßigkeit ohne Zweck，5:226–236），据此区分脱离概念束缚的“自由美”（花朵、贝壳、无标题纯音乐）与预设功能完美概念的“附庸美”（教堂、人像）；（4）模态：奠基于人类共通感（sensus communis）的“范例必然性”（§§18–22）。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/48433",
+              "readingNote": {
+                "title": "精读要点：第 9 节“一切判断力批判的钥匙”——先有自由游戏还是先有快感？",
+                "summary": "第 9 节（Ak. 5:216–219）揭晓了审美主观普遍性的秘密：并不是先觉得爽再传播给别人，而是认知能力的“普遍可传达状态”本身产生无利害愉悦。",
+                "location": "Ak. 5:203–244（重点 §1–5 203–211；§9 216–219；§16 229–231）",
+                "closeReading": "细读“美的分析论”须紧盯两大枢纽与后世回响：1）第 9 节提出一个反直觉的顺序——假如对对象的快感（Lust）先行、然后再去问能否普遍传达，那它就和口腹之欲的适意没什么两样；恰恰相反，正因为该表象引发了认识能力（想象力与知性不受特定概念强制的协调自由游戏），这种认知一般状态天然具有**普遍可传达性**，这种可传达的协调共鸣才涌现出审美愉悦；2）第 40 节进一步把“共通感”（sensus communis）升华为“设身处地站在他人立场思考的宽广心胸”——汉娜·阿伦特晚年正据此将审美判断改造为政治判断力哲学的核心。",
+                "sources": [
+                  {
+                    "label": "SEP · Kant's Aesthetics and Teleology §2.1–2.4",
+                    "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Critique of Judgement",
+                    "url": "https://www.gutenberg.org/ebooks/48433"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "kant:work:judgment:sec:sublime-deduction-antinomy",
+              "kind": "chapter",
+              "name": "崇高分析论、纯粹审美演绎与“美作为德性象征”",
+              "title": "《判断力批判》崇高分析论、纯粹审美演绎与“美作为德性象征”",
+              "location": "KU §§23–60；Ak. 5:244–356（重点 §§23–29, §40, §49, §55–59）",
+              "text": "第 23–29 节对比“美”（关乎有限对象的清晰形式）与“崇高”（由无限庞大或威猛无形的自然现象引发，5:244–278）：在“数学的崇高”（星空、金字塔）与“力学的崇高”（风暴海啸、火山断崖）面前，人类想象力先遭遇挫败与瞬间受阻，但随后反而激起理性超感性使命之觉醒——自然外力的摧毁力虽大，却压不垮人心中尊崇道德律的独立人格尊严（5:261–264）！第 30–54 节完成纯粹鉴赏判断演绎，并在“天才与审美理念”论（§§46–50）定义天才为“自然借之给艺术立法的禀赋”，艺术作品借不可用概念穷尽的“审美理念”（ästhetische Idee）激发无限思想联想（5:314）。第 55–57 节破解“鉴赏二律背反”（品味既无法靠概念争辩证明，却又必须能要求普遍一致，故必依托“未定超感性基底”之理念）；全篇第 59 节壮丽总结：“美是道德善的象征”（5:351–354）。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/48433",
+              "readingNote": {
+                "title": "精读要点：第 59 节如何通过“象征类比”在不毁掉艺术自律的前提下连接伦理？",
+                "summary": "康德既坚决捍卫审美独立性（拒绝把艺术变成道德说教），又在 §59 指出鉴赏的自由反思训练着人脱离感官贪欲，迈向道德无利害。",
+                "location": "Ak. 5:244–356（崇高 244–266；共通感 §40 293–296；天才 §49 313–317；§59 351–354）",
+                "closeReading": "精读这组章节需理清三点张力：1）**崇高真正崇高在哪里**？康德多次强调风暴与高山本身并不崇高，真正崇高的是我们自身超越自然恐惧的“理性使命”（5:264），自然巨观只是借其不合目的性反衬出人心的超感性维度；2）**天才论**（§§46–49）界定“艺术之美不是科学公式的模仿，而靠唤醒不可概念化的审美理念”，直接点亮德意志浪漫派；3）**第 59 节**：象征（Symbol）不同于图型（Schema），是通过“反思规则的相似性”间接展露超感性理念——正如审美自由不屈从外在概念与欲望，道德自由亦自主立法、普遍可期，由此构成第三批判从感性跨往实践自由的第一座桥梁。",
+                "sources": [
+                  {
+                    "label": "SEP · Kant's Aesthetics and Teleology §2.5–2.9",
+                    "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Critique of Judgement",
+                    "url": "https://www.gutenberg.org/ebooks/48433"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "kant:work:judgment:sec:teleology",
+              "kind": "chapter",
+              "name": "目的论判断力批判·有机体“自然目的”与体系合拢",
+              "title": "《判断力批判》目的论判断力批判·有机体“自然目的”与体系合拢",
+              "location": "KU §§61–91；Ak. 5:359–485（重点 §§64–65, §§69–78, §§84–91）",
+              "text": "转向客观自然界中单纯机械因果律似乎无力独自解释的现象——生命有机体（§§61–68, 5:359–384）。第 64–65 节以树木的繁衍、生长与自我修复为例，对比机械钟表（齿轮相互推动却不能制造新齿轮或修补缺损）与有机体（Organismus）：有机体不仅是“有组织的”，而且是“自我组织的”（ein organisiertes und sich selbst organisierendes Wesen，5:374），其部分与整体**互为原因和结果**（“自然目的” Naturzweck），故人类知性绝无法期待出现“一根草叶的牛顿”（5:400）。随后的《目的论二律背反》（§§69–78）正面化解“一切物体产生皆依纯机械律”与“某些事物必须依目的因评判”的冲突：二者都不是对自然本体的“构成性”断定，而只是人类有限“推论知性”（相对应一个设想中的“直观知性” intellectus archetypus，§77）必须并用的“范导性”探索准则！最后方法论（§§79–91）指出唯有具备自由立法能力的人类作为“终极目的”（Endzweck，§84），才能令整个自然目的系统向《实践理性批判》的道德神学合拢。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/48433",
+              "readingNote": {
+                "title": "精读要点：第 77 节“直观知性”与德国观念论（谢林/黑格尔）的思想爆破点",
+                "summary": "康德将有机目的性严格降格为人类认知的“范导性辅助视角”，但他在 §77 勾勒的“直观知性”与整体优先性却直接激发黑格尔扬弃物自身。",
+                "location": "Ak. 5:369–485（自然目的 §§64–65；草叶牛顿 §75 400；直观知性 §77 405–410；终极目的 §84 434–436）",
+                "closeReading": "第三批判第二部分在科学哲学史与德国观念论史上地位极其显赫：1）对于生物学哲学，康德深刻辨明了机械还原解释的有限性与生命系统自组织整体观的不可消解性（既严防盲目目的论神学泛滥，又避免机械还原抹杀生物功能结构）；2）对于谢林、歌德与黑格尔，第 77 节（5:405–410）几乎就是德国观念论的“秘密路线图”：康德为对比人类“从部分拼合整体”的有限知性而设想了一种“从整体直观直贯部分”的原型知性（intellectus archetypus），随即谨慎宣布这只是限界概念——黑格尔日后却盛赞《判断力批判》正是康德最接近真理的著作，并宣称“理性本身”实际上已经跨越了康德设定的那道人类有限性边界。",
+                "sources": [
+                  {
+                    "label": "SEP · Kant's Aesthetics and Teleology §3",
+                    "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+                  },
+                  {
+                    "label": "SEP · Immanuel Kant §7",
+                    "url": "https://plato.stanford.edu/entries/kant/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "kant:work:peace",
           "title": "论永久和平",
-          "aliases": [],
+          "aliases": [
+            "永久和平论",
+            "Zum ewigen Frieden"
+          ],
           "year": "1795",
           "maturity": "guided",
-          "description": "规划以国内共和制、国际自由国家联盟与世界公民权为支柱的和平法权蓝图，深刻影响现代国际关系与全球正义思想。",
+          "description": "拟作“条约体”写就的近代法权政治名篇，提出禁绝常备军与兼并的六条先决条款，并确立以国内共和制、国际自由国家联盟与世界公民普遍友好权为支柱的三大正式条款，主张哪怕“一群魔鬼只要有理智”也能被宪制力学引向和平法权秩序。",
+          "edition": "两节正式与先决条款、两补充与两附录（Ak. 8:341–386）",
           "source": "https://www.earlymoderntexts.com/assets/pdfs/kant1795.pdf",
+          "catalog": "https://plato.stanford.edu/entries/kant-social-political/",
           "readingNote": null,
           "sections": []
         }
@@ -9228,8 +10033,40 @@ window.philosophyAtlasData = {
       "era": "nineteenth",
       "domain": "politics",
       "maturity": "deep",
-      "summary": "对现代社会科学、政治经济学与全球历史影响最深远的思想家。马克思颠倒黑格尔观念论，从现实物质生产与实践出发创立历史唯物主义，青年时期剖析资本主义下的“劳动异化”，成熟期在《资本论》中系统揭示商品拜物教、剩余价值剥削与资本积累的内在危机。",
+      "summary": "对现代政治哲学、社会学与政治经济学批判影响最深远的思想家。马克思将黑格尔辩证法从“绝对精神”倒置回物质生产与感性实践，青年时期剖析私有制下的四重“劳动异化”，与恩格斯合著清算青年黑格尔派并创立历史唯物主义；成熟期在《资本论》中从商品细胞起步，解剖货币转化为资本、劳动力商品的秘密、剩余价值剥削及暴烈原始积累的历史逻辑。",
+      "scopeNote": "文本流传极需严辨出版性质与合著边界：生前正式刊行要著包括《哲学的贫困》（1847）、《共产党宣言》（1848，与恩格斯合著）、《政治经济学批判》（1859）与《资本论》第一卷（1867）；而《1844 年经济学哲学手稿》（1932 首刊）、《德意志意识形态》（与恩格斯合著未竟手稿，1932 首刊，MEGA² I/5 已还原其散乱草稿面貌）、《1857–1858 年经济学手稿（大纲）》（1939–1941）及《哥达纲领批判》（1891）均为生前未刊稿，《资本论》第二、三卷则系马克思逝世后由恩格斯根据遗稿编定出版（1885、1894）。",
       "source": "https://plato.stanford.edu/entries/marx/",
+      "additionalSources": [
+        {
+          "label": "SEP · Alienation",
+          "url": "https://plato.stanford.edu/entries/alienation/"
+        },
+        {
+          "label": "Marxists Internet Archive · 马克思著作全编",
+          "url": "https://www.marxists.org/archive/marx/works/index.htm"
+        },
+        {
+          "label": "Project Gutenberg · The Communist Manifesto",
+          "url": "https://www.gutenberg.org/ebooks/61"
+        }
+      ],
+      "corpus": {
+        "note": "国际最高权威历史校勘本为国际马克思恩格斯基金会（IMES）主持编纂的《马克思恩格斯全集历史考证版》（Marx-Engels-Gesamtausgabe，简称 MEGA²，1975 年起出版），按四部分编：第一部收著作与手稿（I/2 收《1844 年手稿》，I/5 严格按手稿原貌还原《德意志意识形态》片断），第二部专收《资本论》及其全部准备手稿（II/1–II/15，其中 II/5 为 1867 德文初版、II/10 为 1890 德文四版）。通行标准德文版为柏林 Dietz 版四十一卷《马克思恩格斯全集》（MEW）：MEW 40（补编第 1 卷）收《1844 年手稿》，MEW 3 收《提纲》与《形态》，MEW 4 收《宣言》，MEW 19 收《哥达纲领批判》，MEW 23 收《资本论》第一卷。英文通行 MECW（50 卷），需注意《资本论》第一卷德文原版分七篇 25 章，而恩格斯监译英文版（Moore / Aveling）将第 24 章拆扩为第八篇 8 章（全书八篇 33 章）。",
+        "references": [
+          {
+            "label": "SEP · Karl Marx 主条目",
+            "url": "https://plato.stanford.edu/entries/marx/"
+          },
+          {
+            "label": "Marxists Internet Archive · Works of Karl Marx",
+            "url": "https://www.marxists.org/archive/marx/works/index.htm"
+          },
+          {
+            "label": "Project Gutenberg · Critique of Political Economy",
+            "url": "https://www.gutenberg.org/ebooks/46423"
+          }
+        ]
+      },
       "keywords": [
         "历史唯物主义",
         "劳动异化",
@@ -9241,7 +10078,7 @@ window.philosophyAtlasData = {
         {
           "id": "marx:theme:alienation-praxis",
           "title": "劳动异化与实践哲学转向",
-          "guide": "“哲学家们只是用不同的方式解释世界，问题在于改变世界。”在私有制与分工下，本该确证人的类本质的自由劳动反过来异化为统治工人的敌对力量。",
+          "guide": "“哲学家们只是用不同的方式解释世界，问题在于改变世界。”在青年巴黎手稿中，马克思借助黑格尔对象化概念剖析资本主义雇佣劳动的四重异化（产品、活动、类本质、人与人）；随后的《关于费尔巴哈的提纲》更把一切神秘宗教与抽象人性还原为“社会关系的总和”与革命性的感性对象活动（实践）。",
           "workIds": [
             "marx:work:manuscripts-1844",
             "marx:work:german-ideology"
@@ -9250,7 +10087,7 @@ window.philosophyAtlasData = {
         {
           "id": "marx:theme:historical-materialism",
           "title": "历史唯物主义与意识形态批判",
-          "guide": "不是意识决定生活，而是现实的生产力与生产关系（经济基础）制约着法律政治上层建筑与社会意识形态，阶级斗争构成历史变迁的现实动力。",
+          "guide": "与恩格斯携手告别德意志思辨哲学幻想，确立“不是意识决定生活，而是生活决定意识”的唯物史观前提：特定历史阶段的生产力与生产关系（交往形式）矛盾运动制约着法律、政治与社会意识形态，“统治阶级的思想在每一时代都是占统治地位的思想”；阶级斗争则是历史形态更迭的现实动力。",
           "workIds": [
             "marx:work:german-ideology",
             "marx:work:manifesto"
@@ -9259,90 +10096,438 @@ window.philosophyAtlasData = {
         {
           "id": "marx:theme:capital-fetishism",
           "title": "商品拜物教、剩余价值与资本逻辑",
-          "guide": "透过等价交换的表象，揭示劳动力作为特殊商品创造出超出自身价值的剩余价值；而在商品拜物教中，人与人的社会关系神秘地颠倒表现为物与物的关系。",
+          "guide": "在《资本论》第一卷中采用严密的辩证陈述，从最微小的“商品”二重性出发揭开两重核心秘密：在流通与交换表象上，私人劳动的社会关系以“商品拜物教”形式倒错表现为物与物之间的神秘价格运动；在“生产隐秘场所”内，资本家依等价交换购入特殊的“劳动力”商品，通过无偿占有超出劳动力自身价值创造的剩余价值（绝对与相对剩余价值）完成价值增殖。",
           "workIds": [
             "marx:work:capital"
           ]
+        },
+        {
+          "id": "marx:theme:state-emancipation",
+          "title": "国家批判、无产阶级解放与“自由人联合体”",
+          "guide": "继承早期对黑格尔法哲学“市民社会决定政治国家”的批判，指出近代所谓公民平等“政治解放”并未触动私有财产与金钱异化的“人类解放”；国家本质上常扮演“虚幻共同体”与资产阶级共同事务管理委员会。从《宣言》到《哥达纲领批判》，马克思构想废除迫使人片面隶属分工和雇佣剥削的过渡政治，最终迈向“各尽所能、按需分配”的自由人联合体。",
+          "workIds": [
+            "marx:work:manuscripts-1844",
+            "marx:work:manifesto",
+            "marx:work:capital",
+            "marx:work:gotha"
+          ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "marx:theme:alienation-praxis",
+          "to": "marx:theme:historical-materialism",
+          "label": "科学深化",
+          "note": "1845 年起由诉诸“类本质”的哲学人本异化批判转向立足现实分工、生产力与生产关系的历史唯物主义剖析（学界长期争论此处究竟是断裂还是连续深化）。"
+        },
+        {
+          "from": "marx:theme:historical-materialism",
+          "to": "marx:theme:capital-fetishism",
+          "label": "标本解剖",
+          "note": "历史唯物主义一般方法论在《资本论》中具体落实为对资本主义这一特定历史生产方式内在规律与意识形态拜物教的精密政治经济学批判。"
+        },
+        {
+          "from": "marx:theme:capital-fetishism",
+          "to": "marx:theme:state-emancipation",
+          "label": "变革前提",
+          "note": "揭示资本积累与生产社会化/私人占有之间的结构性危机及无产阶级剥夺史，为推翻虚幻资产阶级国家、重建自由人联合体提供物质依据。"
+        },
+        {
+          "from": "marx:theme:alienation-praxis",
+          "to": "marx:theme:state-emancipation",
+          "label": "解放旨归",
+          "note": "青年时期反对把人压扁为片面商品生产机器、追求感性全面自由发展的理想，始终潜流并重现于成熟期“缩短工作日、迈向自由王国”的解放蓝图中。"
+        }
+      ],
       "works": [
         {
           "id": "marx:work:manuscripts-1844",
           "title": "1844年经济学哲学手稿",
-          "aliases": [],
+          "aliases": [
+            "巴黎手稿",
+            "Economic and Philosophic Manuscripts of 1844"
+          ],
           "year": "1844（1932出版）",
-          "maturity": "guided",
-          "description": "青年马克思最核心的哲学手稿，系统提出劳动产品、劳动过程、类本质及人与人四重异化分析。",
-          "source": "https://www.marxists.org/archive/marx/works/1844/epm/1st.htm",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "二十六岁流亡巴黎期间的马克思首次系统研读亚当·斯密、李嘉图与萨伊后留下的未刊笔记，在政治经济学“国民经济事实”与黑格尔现象学辩证法的激烈碰撞中，提出流传百世的四重异化劳动理论、批判粗陋均贫主义，并从感性物质实践出发清算黑格尔辩证法。",
+          "attribution": "马克思生前未刊个人笔记（1932 年首次整理公开出版）",
+          "edition": "现存第一至三手稿残篇；MEGA² I/2:187–438 / MEW 40:465–588",
+          "source": "https://www.marxists.org/archive/marx/works/1844/epm/index.htm",
+          "catalog": "https://plato.stanford.edu/entries/marx/",
+          "readingNote": {
+            "title": "全书导读：1932 年手稿出土如何彻底改写了 20 世纪马克思主义版图？",
+            "summary": "手稿公开发表后迅速催生“人本主义青年马克思 vs 科学结构主义成熟马克思”的世纪大论战（卢卡奇、马尔库塞、萨特 vs 阿尔都塞）。",
+            "location": "MEGA² I/2 / MEW 40:465–588（第一、三手稿为核心）",
+            "closeReading": "手稿直到 1932 年才以《历史唯物主义与共产主义文献》全本面世，令习惯了“经济决定论教科书”的欧洲知识界震惊地发现一个关注个体异化、感性解放与审美自由的哲学家马克思：1）《第一手稿》后段《异化劳动》借国民经济学自身前提（工人在自己创造的财富面前反而越发廉价贫穷）推出四重异化；2）《第三手稿》探讨私有财产扬弃、金钱颠倒魔力与全面解放的感性人；3）终章正面解剖黑格尔《精神现象学》，既肯定黑格尔把“劳动”理解为人的自我生成过程，又一针见血驳斥其混淆“对象化”与“异化”。阿尔都塞后来激烈宣称 1845 年后存在“认识论断裂”清除了这些费尔巴哈术语，而另一些学者如麦克兰、卢卡奇与科拉科夫斯基则强调异化逻辑在《大纲》与《资本论》拜物教中持续回响。",
+            "sources": [
+              {
+                "label": "SEP · Karl Marx §2",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              },
+              {
+                "label": "SEP · Alienation",
+                "url": "https://plato.stanford.edu/entries/alienation/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "marx:work:manuscripts-1844:sec:estranged-labor",
+              "kind": "chapter",
+              "name": "第一手稿·异化劳动的四重维度与私有财产起源",
+              "title": "《1844年经济学哲学手稿》第一手稿·异化劳动的四重维度与私有财产起源",
+              "location": "MEGA² I/2:363–375 / MEW 40:510–522",
+              "text": "指出资产阶级政治经济学虽从私有财产出发，却从不追问私有财产从何而来，只是把竞争贪欲当作永恒规律。马克思反其道而行，从“工人生产财富越多、自己反而变成越廉价的商品；物的世界增值、人的世界贬值”这一当下事实出发，剖开异化劳动（entfremdete Arbeit）四层递进：（1）**人与劳动产品异化**：创造物作为敌对的异己力量站到工人对面统治工人；（2）**人与劳动生产活动本身异化**：劳动非但不是自由愉悦的自我实现，反而是被迫折磨人的苦役，工人在动物式吃喝睡眠时反觉自由、一进车间便像逃避瘟疫；（3）**人与自身类本质（Gattungswesen）异化**：人本该自由自觉地改造整个自然界、按照美的规律建造世界，异化却把自觉生命活动降格为维持肉体生存的单纯手段；（4）**人与人的相异化**。终了颠覆常识结论：私有财产不是异化劳动的原因，而恰恰是异化劳动必然生出的结果与外在表现（MEW 40:519–521）。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/marx/works/1844/epm/1st.htm",
+              "readingNote": {
+                "title": "精读要点：什么是“类本质”（Gattungswesen）？以及私产与异化的倒果为因",
+                "summary": "马克思吸收费尔巴哈“类本质”概念却赋予其全新的物质实践内涵：人不像蜜蜂那样仅按单一生物尺度造巢，而能自觉自由地按“任何物种的尺度和内在尺度（美）”改造客观世界。",
+                "location": "MEW 40:510–522（四重异化 511–518；私产反推 519–522）",
+                "closeReading": "精读此节要注意两处哲学突破：1）卢梭在《第二论》将不平等与异化归咎于“第一个圈地确立私有制的人”，马克思则在 MEW 40:520 追问得更深——“如果我们把私有财产视作原因，那不过是把待解释的问题又推回远古神话”；真正需要解剖的正是**为什么人会把自己的自由活动拱手异化给非劳动者并生产出私有制关系本身**；2）对“人作为动物与自由存在”的讽刺对比（514–515：“在人的职能中只觉得自己是动物，而在吃喝生殖中反而觉得自己是人”）成为此后全部异化批判理论（从青年卢卡奇到法兰克福学派）最核心的人本尺度。",
+                "sources": [
+                  {
+                    "label": "SEP · Alienation §2–3",
+                    "url": "https://plato.stanford.edu/entries/alienation/"
+                  },
+                  {
+                    "label": "MIA · Estranged Labour",
+                    "url": "https://www.marxists.org/archive/marx/works/1844/epm/1st.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "marx:work:manuscripts-1844:sec:private-property-communism",
+              "kind": "chapter",
+              "name": "第三手稿·私有财产与共产主义（驳粗陋平均主义）",
+              "title": "《1844年经济学哲学手稿》第三手稿·私有财产与共产主义（驳粗陋平均主义）",
+              "location": "MEGA² I/2:387–400 / MEW 40:533–546",
+              "text": "严厉警惕两种扭曲共产主义的误区：尤其是把一切人都压平为没有个性、剥夺才能与审美文化、将私有制普遍化为“共同占有全部女性（公妻制）与低等嫉妒均贫”的“粗陋共产主义”（roher Kommunismus，MEW 40:534–535）——那种平均主义其实是对整个文明和人的个性的抽象否定，甚至还远低于私有财产自身的社会分化水平！反之，真正的共产主义是“私有财产即人的自我异化的积极扬弃”，因而是在保留人类全部历史文明财富前提下“人向自身、向社会人的复归”：它是“完成了的自然主义”与“完成了的人道主义”的统一，不仅解放生产分配，而且彻底解放人的一切感官（使眼睛成为人的审美的眼睛、耳朵成为音乐的耳朵），连结自然界与人的感性生活于一体（536–546）。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/marx/works/1844/epm/3rd.htm",
+              "readingNote": {
+                "title": "精读要点：为什么马克思痛斥“嫉妒平均主义”为私有财产的卑劣返祖？",
+                "summary": "1844 年的马克思早已预见并尖锐拒斥那种试图抹杀一切才华、美感与个性差异的“苦行禁欲均贫模式”。",
+                "location": "MEW 40:533–546（粗陋共产主义 534–535；五官解放 539–542）",
+                "closeReading": "此节对于厘清马克思的解放理想至关重要：1）MEW 40:534 指出“粗陋共产主义不过是羡慕与平均欲念的普遍化——想把一切无法作为私有财产为所有人占有的东西（包括高雅文化、才智个性）一概毁灭”，它实际上仍是私有制占有心态的反向幽灵；2）而在 539–542 页著名的“感觉的解放”论中，马克思揭示私有制令人的五官缩水成单一的“拥有感”（只有当我们把画买下来锁进保险柜才算欣赏了它）——消灭资本异化是为了让每个人能真正作为丰富、多面、自由审美的感性存在者去感受世界。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Marx §2",
+                    "url": "https://plato.stanford.edu/entries/marx/"
+                  },
+                  {
+                    "label": "MIA · Private Property and Communism",
+                    "url": "https://www.marxists.org/archive/marx/works/1844/epm/3rd.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "marx:work:manuscripts-1844:sec:hegel-critique",
+              "kind": "chapter",
+              "name": "第三手稿末节·对黑格尔辩证法和整个哲学的批判",
+              "title": "《1844年经济学哲学手稿》第三手稿末节·对黑格尔辩证法和整个哲学的批判",
+              "location": "MEGA² I/2:400–418 / MEW 40:568–588",
+              "text": "青年马克思在哲学方法论上最关键的自我清算篇章。正面批评布鲁诺·鲍威尔等青年黑格尔派只知道拿空洞“自我意识”批判宗教，却从不追问自身对黑格尔辩证法的依附；唯独费尔巴哈奠定了真唯物主义原则（把“人与人的社会关系”设为基本前提），但还不够彻底。随即直面《精神现象学》给予极高评价（574）：黑格尔的伟大之处在于他“把人的自我产生看作一个过程，把对象化看作非对象化、看作外化和这种外化的扬弃”，从而抓住了**劳动的本质——人是自己劳动的结果**！但黑格尔致命的神秘唯心主义谬误在于：他站在现代国民经济学家同一立场，只看见“精神的抽象思维劳动”，于是把“物质对象化”（Vergegenständlichung，人在世界创造外物）直接等同于“异化”（Entfremdung），进而以为只要在“绝对知识”头脑思想中把国家、宗教和私有制重新认作“自我意识的产物”，就算在精神里“扬弃”了现实痛苦（575–587）。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/marx/works/1844/epm/3rd.htm",
+              "readingNote": {
+                "title": "精读要点：区分“对象化”与“异化”——打破黑格尔思想内部的保守和解闭环",
+                "summary": "既然“对象化”是感性人类生存不可或缺的自然表现，那么真正需要消除的不是物质客体性本身，而是特定资本主义关系造成的“异化”。",
+                "location": "MEW 40:568–588（“劳动是人的自我产生” 574；对象化 vs 异化 578–584）",
+                "closeReading": "这一区分堪称马克思走出黑格尔体系的总钥匙：1）在黑格尔处，因为绝对主体本质上是无肉身的“纯思想意识”，任何带有外在感性物质性的对象本身对精神来说都天然带有“陌生他者（异化）”意味，因而最终只能靠思想概念把物性吞并回绝对精神（结果便是国家与宗教在现实里原封不动地照旧存在，只在哲学家脑袋里得到了“思辨和解”，583）；2）马克思以彻底自然主义反击：人是受苦的、有血肉的、感性的对象性存在者，人必须有太阳、食物与他人才能生存（578–579），故**物性对象化不是罪，唯有剥夺性的社会异化才须由现实革命改变**。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Marx §2–3",
+                    "url": "https://plato.stanford.edu/entries/marx/"
+                  },
+                  {
+                    "label": "MIA · Critique of Hegel's Philosophy in General",
+                    "url": "https://www.marxists.org/archive/marx/works/1844/epm/3rd.htm"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "marx:work:german-ideology",
           "title": "德意志意识形态",
-          "aliases": [],
+          "aliases": [
+            "The German Ideology"
+          ],
           "year": "1845–1846（1932出版）",
-          "maturity": "guided",
-          "description": "清算费尔巴哈与青年黑格尔派，首次完整确立历史唯物主义基本原理（并附《关于费尔巴哈的提纲》）。",
-          "attribution": "与恩格斯合著",
-          "source": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01.htm",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "马克思与恩格斯在布鲁塞尔期间合著、旨在同以往哲学信仰清算（“留给老鼠的牙齿去批判”）的手稿群，连同马克思 1845 年春写就的著名《关于费尔巴哈的提纲》一道，标志着“新唯物主义”（历史唯物主义）的正式奠基——以现实物质生产、社会分工与交往形式剖析国家与意识形态起源。",
+          "attribution": "与恩格斯合著（未竟生前未刊手稿；MEGA² I/5 已证通行《费尔巴哈》章系后世编者由散乱草稿拼编而成，附马克思 1845 年《关于费尔巴哈的提纲》）",
+          "edition": "第一卷第一章《费尔巴哈》及第二卷批判施蒂纳等；MEGA² I/5 / MEW 3:5–539",
+          "source": "https://www.marxists.org/archive/marx/works/1845/german-ideology/index.htm",
+          "catalog": "https://plato.stanford.edu/entries/marx/",
+          "readingNote": {
+            "title": "全书导读：历史唯物主义的首部系统草图，以及 MEGA² 的文献学纠偏",
+            "summary": "20 世纪通行编本把“第一卷第一章《费尔巴哈》”塑造成连贯论文，MEGA² I/5 则还原了马克思与恩格斯在批驳鲍威尔、施蒂纳交锋中逐步草创的真实手稿层累。",
+            "location": "MEW 3:5–77（《提纲》及第一卷第一章《费尔巴哈》）/ MEGA² I/5",
+            "closeReading": "全书在布鲁塞尔完成却找不到愿印行的出版商而被“留给老鼠的牙齿”，直到 1932 年由梁赞诺夫和阿多拉茨基首刊；2017 年最终出版的 MEGA² I/5（先行刊行于 2004 年试印本）澄清：传统“《费尔巴哈》章”其实是马克思与恩格斯在写完《圣麦克斯（施蒂纳）》与《圣布鲁诺》后抽出的导论性笔记束，并非一气呵成的完稿专著。尽管如此，这批手稿加上马克思笔记中十一项简明有力的《关于费尔巴哈的提纲》，依然毫无争议地构成了历史唯物主义首次正面奠基。",
+            "sources": [
+              {
+                "label": "SEP · Karl Marx §3",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              },
+              {
+                "label": "MIA · The German Ideology",
+                "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/index.htm"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "marx:work:german-ideology:sec:theses-feuerbach",
+              "kind": "chapter",
+              "name": "关于费尔巴哈的提纲·“改变世界”的实践唯物主义",
+              "title": "《德意志意识形态》附《关于费尔巴哈的提纲》·“改变世界”的实践唯物主义",
+              "location": "MEW 3:5–7（1845 年春笔记，1888 年恩格斯首次发表）",
+              "text": "恩格斯赞誉为“包含着新世界观的天才萌芽的第一个文件”。第 1 条一举跨越旧唯物主义与唯心主义的世纪分裂：从前的一切唯物主义（包括费尔巴哈）主要缺陷在于只从“客体直观形式”去理解事物，而把“能动的方面”拱手让给了抽象发展的唯心主义——唯独立足于“感性的人的活动、即革命的实践（Praxis）”，主客体才获得统一解释。第 3 条破解启蒙教育者悖论（“环境决定人，而教育者本人也必先受教育”）指出环境改变与自我改变只能统一于革命实践；第 6 条提出经典名言：“人的本质不是单个人所固有的抽象物，在其现实性上，它是一切社会关系的总和”（由此把费尔巴哈静止的感性宗教人观还原为历史社会关系）；第 11 条铿锵收尾：“哲学家们只是用不同的方式解释世界，问题在于改变世界。”",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/marx/works/1845/theses/theses.htm",
+              "readingNote": {
+                "title": "精读要点：从 1844 的“类本质”到第 6 条的“社会关系总和”——认识论转向的里程碑",
+                "summary": "第十一条并不是反智地“取消哲学思考”，而是反对德国青年黑格尔派以为“换个词句批判观念就等同于推翻现实压迫”的学院幻觉。",
+                "location": "Theses I–XI（MEW 3:5–7，重点第 1、3、6、8、11 条）",
+                "closeReading": "精读《提纲》须留意恩格斯 1888 年发表时曾作过微调润色（MEGA² 还原了 1845 年笔记本原貌，大体一致但第 11 条原句中多了一个“只是” aber 的语气强化）：1）第 1 条“感性活动”打破了从洛克到费尔巴哈的被动白板反映论，把认识和客观性重新植根于人改造物质环境的能动劳动实践；2）第 6 条直接告别“抽象孤立的人性本质”预设，令现代社会科学（从葛兰西“实践哲学”到布尔迪厄习惯场域）得以将个体置入历史关系网中理解；3）第 8 条“一切社会生活在本质上是实践的”堪称全书方法论核心。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Marx §3",
+                    "url": "https://plato.stanford.edu/entries/marx/"
+                  },
+                  {
+                    "label": "MIA · Theses on Feuerbach",
+                    "url": "https://www.marxists.org/archive/marx/works/1845/theses/theses.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "marx:work:german-ideology:sec:premises-production",
+              "kind": "chapter",
+              "name": "第一章《费尔巴哈》（上）·唯物史观前提与分工演化",
+              "title": "《德意志意识形态》第一章《费尔巴哈》（上）·唯物史观前提与分工演化",
+              "location": "MEW 3:17–48 / MEGA² I/5",
+              "text": "直斥德国思想界以为只要攻击传统宗教、概念和“自由/自我意识”就能动摇地球，犹如以为人不沉没只是因为他从头脑里赶走了“重力观念”（MEW 3:14）。随即铺陈唯一经得起经验核查的唯物史观出发点：“现实的个人、他们的活动和他们的物质生活条件”（20）。人类第一个历史活动就是生产满足吃喝穿住的物质生活资料本身，随之产生新的需要、家庭繁衍以及“一定的共同活动方式”（生产力与交往形式），而语言与意识恰是从人与人交往的迫切需要中诞生的社会产物（29–32）。全段核心分析“分工”（Teilung der Arbeit）：随着城乡分离、体力与脑力劳动分裂，各人专精一面甚至从“上午打猎、下午捕鱼”的想象自由滑入被迫固定在单一职业的异化状态，社会力量反过来如外在盲目命运般压迫个人——由此沿部落、古典奴隶、封建领主至资本主义描绘所有制演替轮廓（22–36）。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01.htm",
+              "readingNote": {
+                "title": "精读要点：“上午打猎、下午捕鱼、傍晚批评”到底是不是浪漫田园乌托邦？",
+                "summary": "MEW 3:33 那段极著名的文字并非复古倒退到前工业乡村，而是讽刺资本主义把人终身焊死在单一窄小工序（异化固定分工）上的反例对比。",
+                "location": "MEW 3:17–48（“物质前提” 20–28；“分工与打猎捕鱼段” 32–36）",
+                "closeReading": "留意这段手稿的两重理论深意：1）“生产力”与“交往形式（Verkehrsform，日后定型为生产关系）”的辩证冲突在此首次成型——每当既有交往方式与法律不再适应扩张的生产力时，旧形式便变成“桎梏”（Fessel）而爆发革命冲突；2）关于“打猎、捕鱼、牧牛与批判”的段落（33），据 MEGA² 手稿笔迹考证，这部分主句由马克思添加插改，旨在对比“强制分工下你不干那单一活计就饿死”的现代奴役与未来自由社会“不受固定职业终身限制”的全面发展自由，并非真要取消现代工业协作。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Marx §3.1–3.2",
+                    "url": "https://plato.stanford.edu/entries/marx/"
+                  },
+                  {
+                    "label": "MIA · German Ideology Part I",
+                    "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "marx:work:german-ideology:sec:ideology-ruling-class",
+              "kind": "chapter",
+              "name": "第一章《费尔巴哈》（下）·意识形态、统治阶级与虚幻共同体",
+              "title": "《德意志意识形态》第一章《费尔巴哈》（下）·意识形态、统治阶级与虚幻共同体",
+              "location": "MEW 3:46–77 / MEGA² I/5",
+              "text": "铸就“意识形态”（Ideologie）批判最经典的命题：如同一切照相机把景物倒立成像，历史唯心主义把现实物质关系头足倒置为观念主导（MEW 3:26）；“统治阶级的思想在每一时代都是占统治地位的思想”——一个阶级既然掌握着物质生产资料，也就同时支配着精神生产资料（出版、教会、学院、国家话语，52）。由于“意识形态家”专司幻想编织之分工，统治阶级不得不把自己的特殊阶级利益粉饰成“全体社会成员的共同利益”，把特定时代的统治秩序说成永恒普遍理性（53–54）。继而在国家学说上提出“虚幻的共同体”（illusorische Gemeinschaft，74）：近代资产阶级国家表面以“人人法律平等”掩盖社会实际分化，实则是联合统治阶级共同镇压与维系私有财产权的独立化外在机关——唯有当无产阶级联合起来掌握世界历史性普遍生产力、消灭阶级本身，“真正的共同体”才在自由结合中取代虚幻国家。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01.htm",
+              "readingNote": {
+                "title": "精读要点：意识形态究竟是“故意撒谎的骗局”，还是结构性“自然倒错认知”？",
+                "summary": "从此处“统治阶级思想”到葛兰西文化领导权（霸权）与阿尔都塞国家意识形态机器，构成了现代批判理论最肥沃的源头。",
+                "location": "MEW 3:46–77（统治阶级思想 52–54；虚幻共同体 74–76）",
+                "closeReading": "精读此段须防范将马克思简化为“阴谋论宣传家”的常见误读：1）统治阶级思想之所以占统治地位，首先不是因为少数阴谋家私下捏造假话骗人，而是社会分工与现实支配关系天然使支配阶级的经验视域成为社会常识，连该阶级自己的意识形态家也真诚深信不疑（52–53）；2）新上升的革命阶级起初往往也确实代表着被旧秩序压迫的广大其余阶层利益，故其普世价值宣言在特定阶段具备一定真理性，直到它确立自身新统治后才日益暴露虚幻（53–54）；3）“虚幻的共同体”对黑格尔国家“普遍伦理代表”做出最彻底的祛魅，并直接触发葛兰西与法兰克福学派对霸权及意识形态机制的深度拓荒。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Marx §3.3",
+                    "url": "https://plato.stanford.edu/entries/marx/"
+                  },
+                  {
+                    "label": "MIA · German Ideology Part I",
+                    "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01.htm"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "marx:work:manifesto",
           "title": "共产党宣言",
-          "aliases": [],
+          "aliases": [
+            "Manifesto of the Communist Party"
+          ],
           "year": "1848",
           "maturity": "guided",
-          "description": "以极具穿透力的历史叙事剖析资产阶级全球化革命性力量、无产阶级形成与阶级解放纲领。",
-          "attribution": "与恩格斯合著",
-          "source": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/",
+          "description": "受正义者同盟（共产主义者同盟）委托起草的划时代政治文献。以凝练磅礴的历史散文剖析资产阶级“把一切等级与神圣光环融化在冷酷现金交易中”、不停开辟世界市场的史诗性革命力量，以及随之催生的现代化无产阶级掘墓人，揭示“每个人的自由发展是一切人的自由发展的条件”。",
+          "attribution": "与恩格斯合著（马克思主要执笔定稿，1848 年 2 月伦敦初版）",
+          "edition": "序言与四章；MEW 4:459–493",
+          "source": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/index.htm",
+          "catalog": "https://www.gutenberg.org/ebooks/61",
           "readingNote": null,
           "sections": []
         },
         {
           "id": "marx:work:capital",
           "title": "资本论（第一卷）",
-          "aliases": [],
+          "aliases": [
+            "Das Kapital, Band I",
+            "政治经济学批判"
+          ],
           "year": "1867",
           "maturity": "deep",
-          "description": "政治经济学批判的巅峰巨著，从“商品”这一细胞形态出发，步步严密解剖货币、资本总公式、剩余价值生产与原始积累。",
-          "edition": "全七篇二十五章",
-          "readingNote": null,
+          "description": "政治经济学批判的科学巅峰，马克思生前唯一亲自修订出版的《资本论》正卷（第二、三卷由恩格斯于 1885、1894 年整理遗稿刊行）。全书从资本主义社会财富最微小的“商品”细胞出发，采用严密的抽象上升到具体的辩证叙述法，步步揭开货币转化为资本、劳动力商品买卖、绝对与相对剩余价值生产以及血腥“原始积累”的完整运动规律。",
+          "edition": "德文原版全七篇 25 章（MEGA² II/5–II/10 / MEW 23）；英译本（Moore / Aveling）分八篇 33 章",
+          "source": "https://www.marxists.org/archive/marx/works/1867-c1/index.htm",
+          "catalog": "https://plato.stanford.edu/entries/marx/",
+          "readingNote": {
+            "title": "全书导读：为什么《资本论》不从历史起源或“资本”讲起，却偏偏从最抽象的“商品”开篇？",
+            "summary": "在《第二版跋》中，马克思区分了“研究方法”（从大量经验史料出发）与“叙述方法”（从简单抽象细胞重构出具体整体），并声明自己公开以黑格尔那位“大思想家的学生”自居。",
+            "location": "MEW 23:11–28（序言与跋）；全七篇（德版 Ch. 1–25 / 英版 Ch. 1–33）",
+            "closeReading": "精读第一卷须掌握两大构思线索：1）**从流通假象深入生产秘密再回到历史**：第 1 篇看似只在谈公平的市场商品与货币交换，第 2 篇证明流通过程绝不能凭空变出新价值，第 3–6 篇于是伴随标牌“闲人莫入”深入工厂内部，揭露唯一创造价值的“劳动力”使用与剥削，最后第 7 篇（英版第 8 篇）在“所谓原始积累”中戳穿一切田园历史谎言；2）**德版与英版分章差异**：德文原版第 7 篇第 24 章（含 7 节）加上第 25 章《现代殖民理论》，在恩格斯审校的英文版中独立抽出为第 8 篇第 26–33 章——核查引证时务必留意两套章号对应。",
+            "sources": [
+              {
+                "label": "SEP · Karl Marx §4–5",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              },
+              {
+                "label": "MIA · Capital Vol. I",
+                "url": "https://www.marxists.org/archive/marx/works/1867-c1/index.htm"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "marx:work:capital:sec:fetishism",
               "kind": "chapter",
-              "name": "第一篇第一章·商品拜物教",
-              "title": "《资本论（第一卷）》第一篇第一章·商品拜物教",
-              "location": "第一卷第一章第4节",
-              "text": "揭示商品价值并非自然物性，而是私人劳动社会关系的隐秘折射；在市场交换中，人与人的关系呈现出物与物关系的虚幻外形。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第一篇第一章·商品二重性与商品拜物教",
+              "title": "《资本论（第一卷）》第一篇第一章·商品二重性与商品拜物教",
+              "location": "MEW 23:49–98（德版/英版 Ch. 1；拜物教 §4 MEW 23:85–98）",
+              "text": "开篇即剖开商品体“使用价值”（满足某种具体需求的自然有用性）与“交换价值/价值”的二重性，追问上衣与麻布这两种物理质料截然不同之物凭什么按固定比例交换？抽去一切具体有用属性后，它们共同剩下的唯独是“无差别人类抽象劳动的凝结”，价值量由“社会必要劳动时间”决定（52–55），这正呼应具体有用劳动与抽象一般劳动的“劳动二重性”（56–61）。最为深邃的第 4 节《商品的拜物教性质及其秘密》（85–98）破开商品看似平淡无奇的神秘外衣：在彼此孤立、又通过市场发生联系的私人生产体系中，生产者互不照面，各自私人劳动的社会性质唯有在交换瞬间通过**物品之间价格比例的波动**才能间接显现——于是**人与人之间的社会关系在众人眼中幽灵般地颠倒表现为物与物之间的自然社会属性**（“不是他们没有意识到这一点，而是他们不知不觉地这样做了”）。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+              "readingNote": {
+                "title": "精读要点：拜物教不是心理错觉，而是“真实颠倒的社会存在结构”",
+                "summary": "“商品拜物教”（Warenfetischismus）既承接早期异化逻辑，又推进到严密的政治经济学结构分析——哪怕工人和资本家识破了秘密，只要仍在市场交换中，价格波动依然实际统治着他们的生计。",
+                "location": "MEW 23:49–98（商品与劳动二重性 49–61；拜物教 §4 85–98）",
+                "closeReading": "精读 Ch. 1 §4 须把握三大关键：1）拜物教并非宗教神棍灌输给愚民的假意识，而是商品生产下“客观的思想形式”——在市场里，产品确实独立于生产者意图自主涨跌决定厂矿倒闭和工人失业，“人与人的社会关系”真的只能以“物与物的关系以及人之间物的关系”（MEW 23:87）出现！2）对照鲁滨逊孤岛、中世纪农奴人身依附与未来“自由人联合体”（90–94），突显只有在商品经济下劳动才隐身于价签之后；3）卢卡奇《历史与阶级意识》正是从这十几页出发提炼出震动 20 世纪欧陆哲学的“物化”（Verdinglichung）理论。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Marx §5.1",
+                    "url": "https://plato.stanford.edu/entries/marx/"
+                  },
+                  {
+                    "label": "MIA · Capital Ch. 1",
+                    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "marx:work:capital:sec:money-labor-power",
+              "kind": "chapter",
+              "name": "第二篇第 4–6 章·资本总公式与劳动力商品的秘密",
+              "title": "《资本论（第一卷）》第二篇第 4–6 章·资本总公式与劳动力商品的秘密",
+              "location": "MEW 23:161–191（德版/英版 Part II Ch. 4–6）",
+              "text": "对比简单商品流通“W—G—W”（商品—货币—另一商品，为买而卖，目的在于消费具体使用价值）与资本流通总公式“G—W—G'”（货币—商品—更多货币，为卖而买，目的在于无止境的价值增殖 ΔG，MEW 23:161–170）。然而第二章第 5 节立下一道看似无解的逻辑悖论（170–180）：纯粹等价交换决不可能生出额外价值；就算买卖双方互相加价欺诈，一方多赚的恰是另一方亏损的，全社会总价值一分未增！于是第 6 节揭晓全部资本主义的枢轴秘密（181–191）：**“资本必须既在流通中产生，又不在流通中产生。”**货币所有者必须在市场上恰好撞见一种奇妙的特殊商品——其本身的使用价值恰好就是价值的源泉，这就是活人的“劳动力”（Arbeitskraft）。但劳动力成为商品并不天然存在，它以历史造就的“双重自由”工人为前提（183）：一方面他在法律上自由支配自己人身、非奴隶农奴；另一方面他又“自由”得一无所有，彻底丧失生产资料，不得不按日出卖劳动能力——于是走入“自由、平等、财产与边沁”的市场大门后，双方脸上立刻显出剥削者与被剥削者的真实神情（189–191）。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/marx/works/1867-c1/ch04.htm",
+              "readingNote": {
+                "title": "精读要点：从“劳动”（Arbeit）到“劳动力”（Arbeitskraft）——马克思超越斯密与李嘉图的一跃",
+                "summary": "古典政治经济学说资本家购买“劳动”付给工资，顿时陷于价值矛盾；马克思精准区分“劳动（价值创造活动本身）”与“劳动力（人的工作潜能）”一举解套。",
+                "location": "MEW 23:161–191（资本总公式 Ch. 4；矛盾 Ch. 5；劳动力买卖 Ch. 6）",
+                "closeReading": "第 4–6 章在理论逻辑上堪称全书最犀利的反转：1）如果资本家买的真是“12 小时活劳动本身”，依等价交换他就必须把 12 小时创造的全部价值付给工人，利润便无从产生（或违背等价原则）；2）事实上资本家按等价买下的是工人一整天的“劳动力”（其价值等于维持工人及其家庭再生产所必需的生活资料价值，譬如只需 6 小时社会劳动即可生产出）；一旦进入工厂消费这种使用价值，工人却被命令工作 10 或 12 小时，中间多出的无酬劳动时间便完全依法合乎市场契约地化为“剩余价值”！这解释了为什么资本主义剥削表面上完全符合“自由平等交换正义”。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Marx §5.2",
+                    "url": "https://plato.stanford.edu/entries/marx/"
+                  },
+                  {
+                    "label": "MIA · Capital Ch. 4–6",
+                    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch04.htm"
+                  }
+                ]
+              }
             },
             {
               "id": "marx:work:capital:sec:surplus-value",
               "kind": "chapter",
-              "name": "第三至四篇·绝对与相对剩余价值",
-              "title": "《资本论（第一卷）》第三至四篇·绝对与相对剩余价值",
-              "location": "第一卷第5–15章",
-              "text": "深入工厂这一“生产隐秘场所”，剖析工作日延长、机器大工业与劳动从属资本如何源源不断榨取剩余价值。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第三至五篇·绝对与相对剩余价值及机器大工业",
+              "title": "《资本论（第一卷）》第三至五篇·绝对与相对剩余价值及机器大工业",
+              "location": "MEW 23:192–556（德版 Ch. 5–16 / 英版 Ch. 7–18）",
+              "text": "深入车间“劳动过程与价值增殖过程”（德 Ch. 5 / 英 Ch. 7），严格区分仅把自身原有价值转移到新产品中的“不变资本 c”（厂房、机器、原料）与在生产中不仅再生产自身等价且产出剩余价值的“可变资本 v”（雇佣劳动力，MEW 23:214–225），并以剩余价值率 m/v 精确刻画剥削程度。第三篇第 8 章（英 Ch. 10）《工作日》以大量英国工厂视察官调查档案展示资方与劳方围绕“在物理生理极限之内争夺每天究竟工作 8 小时还是 16 小时”的残酷阶级斗争——“在平等的权利之间，强力起决定作用”（249）。当法定缩短工作日受阻或劳工反抗加剧后，第四篇揭示资方转而通过“协作—工场手工业分工—机器和大工业”（德 Ch. 11–13 / 英 Ch. 13–15）革新生产力、压低工人生活资料价值以缩短必要劳动时间，榨取“相对剩余价值”，致使活劳动在客观体系中彻底变成巨大自动机器的单纯附属器官（形式吸纳迈向实质吸纳）。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+              "readingNote": {
+                "title": "精读要点：“在平等权利之间，强力决定”以及劳动对资本的“形式从属 vs 实质从属”",
+                "summary": "为什么资本家与工人同样援引商品交换法权（买方求充分消费所购劳动力 vs 卖方求保护自身耐久生命），却必然爆发政治斗争？",
+                "location": "MEW 23:192–556（重点 c/v 区分 Ch. 6–8；工作日斗争 Ch. 8/10；机器大工业 Ch. 13/15）",
+                "closeReading": "精读这三篇须留心两重深刻洞见：1）《工作日》一章绝不是枯燥史料堆积，而是一记精准法哲学反讽——依据纯市场契约逻辑，买方要求压榨满每天 16 小时、卖方要求限制为 10 小时以不至提前折寿，双方同样依据“商品交换法”，没有任何纯市场公式能算出“公正的工作日长度”，结果全凭社会阶级力量对比写进议会《工厂法》；2）大工业不仅提高效率，还把原本掌握在手艺工匠脑手里的知识、技巧彻底物化剥离到蒸汽机器体系之中，令工人从“在原有手艺方式下受资本指挥（形式从属）”堕落为“连劳动节奏与肉体动作都由机器设计支配（实质从属）”。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Marx §5.2–5.3",
+                    "url": "https://plato.stanford.edu/entries/marx/"
+                  },
+                  {
+                    "label": "MIA · Capital Ch. 7–15",
+                    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm"
+                  }
+                ]
+              }
             },
             {
               "id": "marx:work:capital:sec:primitive-accumulation",
               "kind": "chapter",
-              "name": "第七篇第24章·所谓原始积累",
-              "title": "《资本论（第一卷）》第七篇第24章·所谓原始积累",
-              "location": "第一卷第24章",
-              "text": "戳破古典经济学关于勤俭致富的田园神话，用圈地运动与殖民掠夺史揭示资本来到世间“从头到脚每个毛孔都滴着血和肮脏的东西”。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第七篇第 24 章·所谓原始积累与剥夺史",
+              "title": "《资本论（第一卷）》第七篇第 24 章·所谓原始积累与剥夺史",
+              "location": "MEW 23:741–791（德版 Ch. 24；英版 Part VIII Ch. 26–32）",
+              "text": "第七篇（英版单列第八篇）以极具历史穿透力的反讽笔法戳破亚当·斯密等古典经济学家的“原罪式田园神话”（仿佛远古分成两帮人，一帮勤劳节俭、一帮懒惰挥霍，于是积累出资本与无产者，MEW 23:741–744）。马克思指出真正的“原始积累”绝非和平储蓄，而是一场“用血与火的文字载入人类编年史”的**暴力剥夺过程**——强迫直接生产者（农民）与土地等生产资料彻底分离！以英国“羊吃人”圈地运动、宗教改革掠夺教会地产、血腥《惩治流浪汉法》（鞭打、烙印、绞死被迫离开土地却找不到工作的流民）以及海外殖民奴隶贸易、国债与保护关税制度为铁证，马克思刻下千古名句：“资本来到世间，从头到脚，每个毛孔都滴着血和肮脏的东西”（788）。结尾（德 Ch. 24 §7 / 英 Ch. 32）勾勒资本主义积累的否定之否定趋势：生产资料高度社会化与资本集中不断撞碎私有制外壳，“剥夺者就要被剥夺了”（791）。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/marx/works/1867-c1/ch26.htm",
+              "readingNote": {
+                "title": "精读要点：“原始积累”只发生在史前阶段，还是持续伴随资本主义全球扩张？",
+                "summary": "马克思在致俄国《祖国纪事》信及当代地理政治学者（如大卫·哈维“剥夺性积累”）中，持续修正对本章历史单线宿命论的误读。",
+                "location": "MEW 23:741–791（圈地 744–761；血腥立法 761–770；殖民与历史趋势 777–791）",
+                "closeReading": "精读本章有两项极其重要的文本辨正：1）德文版与英译版对照：英文版将德版第 24 章的七个小节拆成独立第 26 至 32 章，因此英文文献说“Ch. 26 The Secret of Primitive Accumulation”与“Ch. 32 Historical Tendency”正指中文/德文版第 24 章首尾两节；2）**警惕单线历史决定论误读**：1877 年马克思在给《祖国纪事》编辑部的信中明确抗议把他在本章中对“西欧资本主义起源的历史概述”彻底变成一切民族必须照搬的“一般历史哲学万应灵药”——这为他晚年探索俄国农村公社能否跨越“卡夫丁峡谷”以及后世罗莎·卢森堡与哈维关于“持续掠夺非资本主义边缘空间”的理论留下宝贵空间。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Marx §5.4",
+                    "url": "https://plato.stanford.edu/entries/marx/"
+                  },
+                  {
+                    "label": "MIA · Capital Part VIII Ch. 26",
+                    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch26.htm"
+                  }
+                ]
+              }
             }
           ]
+        },
+        {
+          "id": "marx:work:gotha",
+          "title": "哥达纲领批判",
+          "aliases": [
+            "Critique of the Gotha Programme"
+          ],
+          "year": "1875（1891发表）",
+          "maturity": "guided",
+          "description": "马克思晚年针对德国工人党合并草案的逐条犀利批注，驳斥“劳动是一切财富的源泉”与“不折不扣的劳动所得”等拉萨尔主义口号，首次清晰区分未来社会的两个发展阶段（形式上仍遵循资产阶级法权的按劳分配 vs “各尽所能、按需分配”高级阶段）及过渡时期的无产阶级专政国家定位。",
+          "attribution": "马克思生前未刊批注，1891 年由恩格斯首次发表",
+          "edition": "四部分批注；MEW 19:11–32",
+          "source": "https://www.marxists.org/archive/marx/works/1875/gotha/index.htm",
+          "catalog": "https://plato.stanford.edu/entries/marx/",
+          "readingNote": null,
+          "sections": []
         }
       ]
     },
@@ -9464,87 +10649,527 @@ window.philosophyAtlasData = {
       "dates": "1806–1873",
       "era": "nineteenth",
       "domain": "ethics",
-      "maturity": "catalog",
-      "summary": "19 世纪自由主义与成熟功利主义的集大成者。密尔修订边沁纯量化功利主义，区分快乐的“质”与“量”（“宁做不满足的苏格拉底，不做满足的猪”）；在《论自由》中确立划时代“伤害原则”捍卫思想与个性自由，并成为最早在议会力主妇女选举权的自由派哲学家。",
+      "maturity": "deep",
+      "summary": "19 世纪自由主义、激进经验论与成熟功利主义的集大成者。密尔自幼承受父亲与边沁严格功利主义教育，经历 1826 年精神危机后吸纳浪漫派与托克维尔洞见，拒绝任何先天直觉教条，在《逻辑体系》中以彻底经验论重塑归纳科学方法；在伦理与政治哲学中引入快乐的“质”与“伤害原则”，捍卫异见争鸣、个性培育与性别完全平等。",
+      "scopeNote": "思想脉络以 1826 年“精神危机”（见《自传》第 5 章）为枢纽：青年期全盘接受边沁机械功利计算，危机后转向柯勒律治、华兹华斯与圣西门历史意识，兼与孔德通信交锋而将功利主义拓展至人格教化（Bildung）与个性自由；《论政治经济学原理》（1848）、《论自由》（1859）及《妇女的屈从地位》（1869）均深受其智识伴侣哈丽雅特·泰勒·密尔（Harriet Taylor Mill）共同探讨与合著影响。同时应如实注意密尔自由原则对当时英国殖民帝国“文明成熟阶段”所做的历史限制争议。",
       "source": "https://plato.stanford.edu/entries/mill/",
+      "additionalSources": [
+        {
+          "label": "SEP · Mill's Moral and Political Philosophy",
+          "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+        },
+        {
+          "label": "SEP · Harriet Taylor Mill",
+          "url": "https://plato.stanford.edu/entries/harriet-mill/"
+        },
+        {
+          "label": "SEP · The History of Utilitarianism",
+          "url": "https://plato.stanford.edu/entries/utilitarianism-history/"
+        }
+      ],
+      "corpus": {
+        "note": "国际最高权威标准版本为多伦多大学出版社与劳特利奇联合出版的三十三卷本《约翰·斯图亚特·密尔全集》（Collected Works of John Stuart Mill，简称 CW，John M. Robson 总编，1963–1991）：CW I 收《自传》与文学论文；CW II–III 收《政治经济学原理》；CW VII–VIII 收《逻辑体系》（第一至三卷及第四至六卷）；CW X 收伦理与宗教论文（含《功利主义》pp. 203–259 及《奥古斯特·孔德与实证主义》）；CW XVIII 收政治与社会论文第一部（含《论自由》pp. 213–310 及托克维尔书评）；CW XIX 收《代议制政府》；CW XXI 收平等、法律与教育文集（含《妇女的屈从地位》pp. 259–340 及哈丽雅特·泰勒《妇女选举权》）。",
+        "references": [
+          {
+            "label": "SEP · John Stuart Mill 主条目",
+            "url": "https://plato.stanford.edu/entries/mill/"
+          },
+          {
+            "label": "Early Modern Texts · Mill 著作精译",
+            "url": "https://www.earlymoderntexts.com/authors/mill"
+          },
+          {
+            "label": "Project Gutenberg · A System of Logic",
+            "url": "https://www.gutenberg.org/ebooks/27942"
+          }
+        ]
+      },
       "keywords": [
         "伤害原则",
         "言论自由",
         "质的功利主义",
+        "密尔五法",
         "妇女屈从"
       ],
       "themes": [
         {
+          "id": "mill:theme:empiricism-induction",
+          "title": "彻底经验论、因果归纳与精神科学逻辑",
+          "guide": "迎战康德—休厄尔派“先天直觉必然真理”，彻底贯彻经验主义到底：连三段论演绎大前提与算术几何公理都源于既往具体经验的归纳概括，实际推理实质上始终是“从特殊到特殊”。进而以自然齐一性律与著名的“密尔五法”重构自然科学方法，并在第六卷探索自由意愿相容论与人类性格形成学（Ethology）。",
+          "workIds": [
+            "mill:work:system-of-logic"
+          ]
+        },
+        {
           "id": "mill:theme:harm-principle",
-          "title": "伤害原则与思想个性自由",
-          "guide": "社会干涉个人自由的唯一正当理由是防止伤害他人；压制哪怕只有一个人的异见都是对全人类的掠夺，因为真理必须在自由交锋中保持鲜活生命力。",
+          "title": "伤害原则、舆论专制与个性自由",
+          "guide": "吸收托克维尔对民主时代“社会舆论多数暴政”的深切警觉，确立现代自由主义基石“伤害原则”：文明社会强制干涉个人意志的唯一正当理由是防止对他人的实害，父爱主义式的“为你好”绝不充分；并凭“人的可错性”与“活真理 vs 死教条”论证压制哪怕一个人的异见也是对全人类的掠夺。",
           "workIds": [
             "mill:work:on-liberty"
           ]
         },
         {
           "id": "mill:theme:qualitative-utilitarianism",
-          "title": "质的功利主义与高尚快乐",
-          "guide": "回应“功利主义是猪的哲学”指责，引入快乐的品质高低之分，主张亲历过智识、审美与道德快乐的“有资格评判者”自会偏爱更高层次的幸福。",
+          "title": "质的功利主义、道德证明与正义权利",
+          "guide": "正面回应“功利主义是猪的哲学”的责难，在“量”之外引入快乐的“质”之高低差异（“宁做不满足的苏格拉底，不做满足的猪”），由亲历过智识与审美欢愉的“有资格评判者”裁定；进而探讨良心内在制裁、欲望即“可欲性”证明，以及如何在功利最大化原则内为严格正义权利与规则留出至高地位。",
           "workIds": [
             "mill:work:utilitarianism"
           ]
         },
         {
           "id": "mill:theme:subjection-women",
-          "title": "性别平等与归纳方法论",
-          "guide": "在《妇女的屈从地位》中痛斥把历史习俗伪装成女性本性的压迫逻辑；在《逻辑体系》中系统总结契合法、差异法等著名的“密尔五法”。",
+          "title": "性别平等、婚姻正义与社会进步",
+          "guide": "把反抗“强者法则”的自由主义与反对“将后天习俗伪装成先天必然”的经验科学眼光直接引向父权家庭核心地带：揭露所谓“女性天生顺从宜室”不过是在漫长法律剥夺与教育驯化下的人为产物，论证全面废除婚姻依附、开放公民选举与职业竞争不仅符合个人正义，更是成倍释放人类理智促进全面进步的条件。",
           "workIds": [
             "mill:work:subjection-of-women",
-            "mill:work:system-of-logic"
+            "mill:work:on-liberty"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "mill:theme:empiricism-induction",
+          "to": "mill:theme:harm-principle",
+          "label": "可错根基",
+          "note": "因为一切实证知识都来自有限经验归纳、随时可被新证据推翻（彻底可错论），所以没有任何宗教、国家或舆论多数有权自称“绝对无谬”去封杀少数派讨论。"
+        },
+        {
+          "from": "mill:theme:qualitative-utilitarianism",
+          "to": "mill:theme:harm-principle",
+          "label": "幸福同构",
+          "note": "《论自由》所诉求的“基于作为进步存在者的人之永久利益的功利”，把自主选择、批判思考与个性展开本身视作《功利主义》中最高品质幸福的不可或缺成分。"
+        },
+        {
+          "from": "mill:theme:harm-principle",
+          "to": "mill:theme:subjection-women",
+          "label": "平权推展",
+          "note": "自由主义不应止步于公共议会和男士沙龙大门之外；反抗习俗专制与个体自主权的原则必须彻底瓦解家庭内部受法律护航的性别从属制。"
+        },
+        {
+          "from": "mill:theme:empiricism-induction",
+          "to": "mill:theme:subjection-women",
+          "label": "天性祛魅",
+          "note": "正如反驳政治直觉论一样，密尔借助性格学（ethology）历史经验分析拆穿了把长期教育驯化说成“女性固定不变生物天性”的意识形态。"
+        }
+      ],
       "works": [
         {
           "id": "mill:work:system-of-logic",
           "title": "逻辑体系",
-          "aliases": [],
+          "aliases": [
+            "演绎与归纳逻辑体系",
+            "A System of Logic, Ratiocinative and Inductive"
+          ],
           "year": "1843",
-          "maturity": "guided",
-          "description": "19 世纪经验主义科学方法论巅峰，系统阐述彻底经验归纳论与著名的因果探求“密尔五法”。",
-          "source": "https://www.earlymoderntexts.com/assets/pdfs/mill1843book3_1.pdf",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "19 世纪英语经验主义科学方法论的里程碑巨著（死后八次修订定型）。全书六卷把认识论战线彻底推进到演绎与数学领域，系统否定康德—休厄尔派的“先天必然直觉”，重构三段论本质与探求自然因果的“密尔五法”，并在第六卷奠定政治与社会科学方法论。",
+          "edition": "六卷（Books I–VI）；多伦多版 CW VII–VIII",
+          "source": "https://www.gutenberg.org/ebooks/27942",
+          "catalog": "https://plato.stanford.edu/entries/mill/",
+          "additionalSources": [
+            {
+              "label": "Early Modern Texts · Book III 归纳论",
+              "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1843book3.pdf"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：密尔为什么要向“直觉主义哲学”（Intuitionism）全面宣战？",
+            "summary": "在密尔眼中，政治社会保守派最惯用的武器正是宣称奴隶制、等级或性别秩序“不证自明先天如此”——只有把经验主义彻底贯彻到数学与逻辑，才能扫除一切独断直觉庇护所。",
+            "location": "A System of Logic, Books I–VI（CW VII–VIII）",
+            "closeReading": "这部八百余页的哲学专著绝非枯燥的旧式逻辑教材，而具有鲜明的思想史战斗目标（见《自传》第 7 章）：密尔盯住当时剑桥学派领军人物威廉·休厄尔（William Whewell）代表的康德—苏格兰直觉派，指出一旦允许“心中清晰不可抗拒的直觉观念（如二加二必等于四或某伦理教条）不需经验检验即可算先验客观真理”，政治神学上的老旧偏见立刻就会冒充“先天理性”！为此，前两卷把“名称与命题”以及传统三段论彻底去神秘化；第三卷借实验科学建起归纳“密尔五法”；第六卷则探索如何在不否定人类行动受动机因果制约的前提下保卫社会改革的自由可能。",
+            "sources": [
+              {
+                "label": "SEP · John Stuart Mill §2–3",
+                "url": "https://plato.stanford.edu/entries/mill/"
+              },
+              {
+                "label": "Project Gutenberg · A System of Logic",
+                "url": "https://www.gutenberg.org/ebooks/27942"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "mill:work:system-of-logic:sec:book2-deduction-empiricism",
+              "kind": "volume",
+              "name": "第二卷·三段论的“窃取论题”指责与数学经验论",
+              "title": "《逻辑体系》第二卷·三段论的“窃取论题”指责与数学经验论",
+              "location": "Logic Book II（重点 Ch. 3, Ch. 5–6）；CW VII:157–280",
+              "text": "第二卷第 3 章抛出逻辑史上著名的挑战：经典三段论（“凡人皆有死；苏格拉底是人；故苏格拉底有死”）在认识论上其实**根本没有从已知推导出任何新知识**，因为如果“苏格拉底会死”这件具体事实尚未确定，大前提“凡人皆有死”本身就已经把待证结论当作前提偷塞进去了（即犯了“窃取论题” petitio principii，CW VII:183–186）！真正的知识扩充推理从来不是从一般滑向特殊，而是**“从特殊到特殊”**（从过去观察到的张某李某会死直接推向尚未经历死亡的今人，大前提不过是便于集体备忘查验的“备忘录登记簿” register）。第 5–6 章进而将这把激进经验剃刀挥向数学哲学最后堡垒：几何学的点线面理想定义不过是从实际物体轮廓剥离抽出的经验极限，算术命题如“2+1=3”同样源自对具体石子排列组合经验的至广归纳，所谓“反面不可设想”并非先验铁律，而是习惯联想太强导致的心智局限。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1843book2.pdf",
+              "readingNote": {
+                "title": "精读要点：从弗雷格《算术基础》§7 对密尔“小石子算术”的嘲笑看分析哲学起点",
+                "summary": "密尔“一切数学终究是经验归纳科学”的激进立场虽遭弗雷格猛烈痛击，但在奎因（Quine）整体论自然主义那里却迎来出人意料的当代回声。",
+                "location": "CW VII:183–208（三段论 Ch. 3）；224–280（数学公理 Ch. 5–6）",
+                "closeReading": "精读第二卷最有收获的对读对象是弗雷格与奎因：1）弗雷格在《算术基础》§7–10 辛辣讽刺密尔的“饼干或石子加法”（难道 0 块或 10^100 块小石子摆不出实际物理堆放经验，一百万加一百万就失去必然性了吗？），从而强有力地推动了现代逻辑主义把算术锚定于纯分析集合概念；2）但密尔对“三段论作为推理检查规范与备忘录”的区分，清晰揭示了**认识发现与规则核查**的差异；直到 20 世纪中叶奎因《经验论的两个教条》打破“分析 vs 综合”绝对二分、将逻辑数学与物理并置入单一经验信念之网时，密尔彻底自然主义的遗产才重新显现生命力。",
+                "sources": [
+                  {
+                    "label": "SEP · John Stuart Mill §2.1–2.2",
+                    "url": "https://plato.stanford.edu/entries/mill/"
+                  },
+                  {
+                    "label": "Early Modern Texts · System of Logic Book II",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1843book2.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "mill:work:system-of-logic:sec:book3-induction-methods",
+              "kind": "volume",
+              "name": "第三卷·自然齐一性、实验规律与“密尔五法”",
+              "title": "《逻辑体系》第三卷·自然齐一性、实验规律与“密尔五法”",
+              "location": "Logic Book III（重点 Ch. 3, Ch. 8）；CW VII:283–638",
+              "text": "第 1–3 章定义“归纳”（induction）为“发现并证明一般命题的思维操作”，直面休谟难题并提出极具反讽意味的解决方案：所有局部因果归纳都预设“自然进程齐一性”（Uniformity of Nature）作为终极最高大前提，而这条最高法则本身既不是先天直觉，也不是凭空猜想——它自己就是人类历代在千百万互不相关的具体领域里通过最广泛的简单枚举归纳积累起来并一再经受住检验的最高经验规律（CW VII:306–314, 567–574）。最为著名的第 8 章总结实验科学筛选真因果律的五条规范（“密尔五法”，CW VII:388–406）：（1）**求同法**（诸多发生同一现象的不同事例仅共有一项先行条件）；（2）**差异法**（有结果事例与无结果事例其余全同，唯独相差某项条件，控制实验典范）；（3）**求同求异并用法**；（4）**剩余法**（扣除已知原因对应的已知结果，余下现象必属余下先行条件）；（5）**共变法**（某条件增减必定伴随结果相应程度变化）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1843book3.pdf",
+              "readingNote": {
+                "title": "精读要点：“用简单枚举归纳去证明自然齐一性”是否陷入休谟循环？以及“密尔五法”的适用边界",
+                "summary": "密尔坦承最高齐一原则出自“简单枚举”，但他反驳：到了全人类经验规模，一次反例不现身即已具备压倒性的消除性归纳正当性。",
+                "location": "CW VII:306–314（齐一性 Ch. 3）；388–406（五法 Ch. 8）；567–574",
+                "closeReading": "细读第三卷须把握两处关键方法论洞察：1）对比简单枚举归纳（只靠“至今看见的天鹅都是白的”猜测一切天鹅皆白，极易脆弱翻车）与“排除法归纳”（密尔五法，尤其是**差异法**作为现代随机对照实验的核心逻辑原型）：科学之所以可靠，在于当自然齐一性与有限可能备选原因清单给定时，差异法能严格剔除伪因（因此休厄尔批密尔五法“只会在现成候选清单里做排除法，无法像牛顿那样靠想象创造出万有引力等新概念假说”）；2）在 Ch. 21 回应休谟归纳怀疑时，密尔试图区分“局部经验归纳”与“无例外全自然界共同确立的一阶齐一规律”，但当代科学哲学多指出该辩护在纯演绎意义上仍难以绕开休谟式的循环拷问。",
+                "sources": [
+                  {
+                    "label": "SEP · John Stuart Mill §2.3–2.4",
+                    "url": "https://plato.stanford.edu/entries/mill/"
+                  },
+                  {
+                    "label": "Early Modern Texts · System of Logic Book III",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1843book3.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "mill:work:system-of-logic:sec:book6-moral-sciences",
+              "kind": "volume",
+              "name": "第六卷·精神科学逻辑、自由与“性格学”",
+              "title": "《逻辑体系》第六卷·精神科学逻辑、自由与“性格学”",
+              "location": "Logic Book VI（Ch. 1–12）；CW VIII:831–952",
+              "text": "将经验方法论延伸至心理学、历史与社会政策科学（“道德/精神科学” Moral Sciences）。第 2 章以极具疗愈力的笔触破解青年密尔自己深陷精神危机时最痛苦的道德哲学僵局——“自由意志与必然论”（CW VIII:836–843）：人们痛恨因果必然性，是因为错把物理“因果律”（在同样动机与品格条件下人行为具有可预测规律性）混同于冷酷剥夺反抗力的“宿命论”（Fatalism，以为不管你是否渴望改变自己都注定沦为傀儡）！密尔指出：人想要重塑自己性格的**渴望本身**，恰好就是进入心理因果链条、能够实际改写未来行为的最强新原因（因此自我改造完全自由可行）。第 5 章勾勒沟通普遍心理学规律与具体历史制度之间的“性格学”（Ethology，研究环境与制度如何养成民族和性别性格的科学）；第 6–10 章则吸纳并修正孔德实证历史社会学，提出研究复杂宏观社会变迁的“逆演绎法”（Inverse Deductive Method）。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/27942",
+              "readingNote": {
+                "title": "精读要点：“性格学”（Ethology）如何成为《论自由》与《妇女的屈从地位》的科学地基？",
+                "summary": "区分“宿命论”与“可塑性的心理因果相容论”，既让密尔走出抑郁绝望，又直接赋予社会改革与教育平权以严谨科学依据。",
+                "location": "CW VIII:836–843（自由与必然 Ch. 2）；861–874（性格学 Ch. 5）；895–930（社会方法 Ch. 7–10）",
+                "closeReading": "把第六卷读进密尔全集能发现隐藏的体系主轴：1）第 2 章“愿望也是改变品格的因果力量”（CW VIII:840–841）完美承接休谟相容论并更进一层——它直接回应了机械边沁派把人视作被动苦乐刺激机器的宿命阴霾，论证“自我培育与个性意志”在因果网中真实有效；2）第 5 章“性格学”（CW VIII:861–874）虽然密尔终生未能写成独立专著，却决定了他在政治著作中的核心信念：人并不是抽象固定不变的，制度、舆论与家庭权力结构不断雕塑着不同阶级、民族与性别的性格潜能——因此批判“现存性格即天然宿命”正是《妇女的屈从地位》的理论利刃。",
+                "sources": [
+                  {
+                    "label": "SEP · John Stuart Mill §2.5 & §3",
+                    "url": "https://plato.stanford.edu/entries/mill/"
+                  },
+                  {
+                    "label": "Project Gutenberg · A System of Logic",
+                    "url": "https://www.gutenberg.org/ebooks/27942"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "mill:work:on-liberty",
           "title": "论自由",
-          "aliases": [],
+          "aliases": [
+            "On Liberty"
+          ],
           "year": "1859",
-          "maturity": "guided",
-          "description": "现代自由主义不朽宣言，围绕伤害原则、言论与出版自由、个性发展以及社会舆论专制展开雄辩论证。",
+          "maturity": "deep",
+          "description": "现代自由主义不朽的思想宪章（题献亡妻哈丽雅特·泰勒并坦言“我所写最佳著作的一半皆属她所有”）。全书五章聚焦民主大众时代的新威胁——并非仅仅君主专制，而是无孔不入的“社会舆论大多数暴政”，围绕划时代“伤害原则”、思想言论自由四重辩护、个性繁荣与社会强制边界展开雄辩论证。",
+          "edition": "五章；多伦多版 CW XVIII:213–310",
           "source": "https://www.earlymoderntexts.com/assets/pdfs/mill1859.pdf",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://www.gutenberg.org/ebooks/34901",
+          "readingNote": {
+            "title": "全书导读：功利主义者如何写出了近代最坚定捍卫个人自由的宣言？",
+            "summary": "《论自由》的核心张力在于：密尔郑重宣布拒绝诉诸空洞的“抽象自然权利”，坚持把自由的终极基础依然扎在“基于作为进步存在者的人的永久利益之上的广义功利”里（CW XVIII:224）。",
+            "location": "On Liberty, Ch. I–V（CW XVIII:213–310）",
+            "closeReading": "全书五章紧扣单一核心命题展开：第 1 章《导论》吸取托克维尔警示，把“社会舆论暴政”与“政治政府暴政”并列，随即立下全书唯一简化原则——**伤害原则**（同时须警惕第 1 章末尾对“未成年人与未开化野蛮社会”所作出的殖民父权例外保留）；第 2 章针对思想与言论自由展开哲学史上最精密的辩护；第 3 章将“个人主动尝试不同生活方式（生活实验）”视作人类文明免于僵化停滞的生命血液；第 4–5 章具体测试“纯粹涉己 vs 涉他伤害”在卖淫、酒精、自愿卖身为奴契约（明确禁止卖身为奴！）、公共教育与官僚扩张上的棘手应用。",
+            "sources": [
+              {
+                "label": "SEP · Mill's Moral and Political Philosophy §3–4",
+                "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+              },
+              {
+                "label": "Early Modern Texts · On Liberty",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1859.pdf"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "mill:work:on-liberty:sec:ch1-harm-principle",
+              "kind": "chapter",
+              "name": "第 1 章·舆论多数暴政与“伤害原则”边界",
+              "title": "《论自由》第 1 章·舆论多数暴政与“伤害原则”边界",
+              "location": "On Liberty Ch. 1；CW XVIII:217–227",
+              "text": "回顾人类自由抗争史的深刻蜕变：早期“自由”意味着用宪政约束国王暴君；但当人民自己选出代议政府后，民主派以为“人民无须限制自身权力”的幻想被残酷击碎——所谓“自治”实际上往往变成**占据多数或最活跃嗓门的那部分人对少数异己者实施的“多数暴政”**，甚至比法律刑罚更可怕的是渗透日常社交、饭碗与名誉排斥的“社会习俗舆论暴政”（CW XVIII:219–220）。为此密尔在 223 页立下全书那条非常单纯的原则（伤害原则 Harm Principle）：“人类之所以有理有权可以个别地或者集体地对其中任何成员的行动自由进行干涉，唯一的目的就是自我防卫——这就是说，**对于文明群体中的任一成员，所以能够施用一种权力以反其意志而不失为正当，唯一的目的只是要防止对他人的危害（harm to others）。**仅仅因为对本人身体或道德‘好’（父爱主义或法律道德主义），绝不足以构成强制正当理由；涉己之事，个人对于自己的身心拥有绝对主权。”",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1859_1.pdf",
+              "readingNote": {
+                "title": "精读要点：什么是构成国家干涉门槛的“伤害”（Harm），以及“文明群体”例外条款争议",
+                "summary": "不是“别人看了不爽、心里被冒犯”就算伤害——密尔所说的 harm 是对他人正当且可赋予权利保护之永久利益（如人身安全、财产权与履约信任）的实际侵犯。",
+                "location": "CW XVIII:217–227（多数暴政 219–220；伤害原则 223–224；例外条款 224–225）",
+                "closeReading": "精读第 1 章务必辨析两处当代法哲学与后殖民理论焦点：1）**“伤害（harm） vs 冒犯（offence）”**：在哈特（H.L.A. Hart）与德夫林（Devlin）爵士 1960 年代著名大辩论及范伯格（Feinberg）《刑法的道德界限》中，捍卫伤害原则的关键正是坚持“仅仅因为大多数人厌恶同性伴侣或异端生活方式感到恶心冒犯，绝不构成对他人的实际权益伤害”；2）**第 224–225 页的历史阴影**：密尔同时在此写下“专制主义在面对未开化野蛮人（如东印度公司治下殖民地）时只要旨在促进进步即是合法的统治手段”——当代学者（如 Uday Mehta, Jennifer Pitts）深刻揭示了自由主义内部普遍平等愿景与维多利亚帝国发育阶段论之间刺眼的张力。",
+                "sources": [
+                  {
+                    "label": "SEP · Mill's Moral and Political Philosophy §3.1–3.2",
+                    "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+                  },
+                  {
+                    "label": "Early Modern Texts · On Liberty Ch. 1–2",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1859_1.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "mill:work:on-liberty:sec:ch2-free-thought",
+              "kind": "chapter",
+              "name": "第 2 章·论思想与讨论自由的三重哲学辩护",
+              "title": "《论自由》第 2 章·论思想与讨论自由的三重哲学辩护",
+              "location": "On Liberty Ch. 2；CW XVIII:228–259",
+              "text": "以震撼宣言开局：“假如全人类除一人之外意见都一致，而只有那一个人持相反意见，人类也并不比那一个人假如掌握权力去压制全人类更有权去压制那一个人……因为压制一种意见就是在掠夺全人类——包括当代与后代，甚至对持异议者比对赞同者损失更大”（CW XVIII:229）。密尔按三种情形完成无懈可击的三步证明：（1）**被禁意见可能是真的**：任何审查官宣称某个意见必谬因而禁言，皆已荒谬地僭妄“自己绝对无谬”（infallibility，229–243；举苏格拉底、耶稣与奥勒留迫害基督徒为鉴）；（2）**就算被禁意见完全错误**：真理若长期垄断温室而不经受尖锐异议的搏斗质疑，哪怕它恰巧为真，在信徒头脑中也必将退化僵死成只剩背诵口号的“死教条”（dead dogma，243–251，而真正理解立场甚至必须靠“魔鬼辩护人”主动模拟强敌攻防）；（3）**最常见情形是真理与谬误各分一半**：只有冲突的片面意见自由交锋互补（如卢梭激进自然批判制衡启蒙盲目进步论，252–255），真理才得以完整生发。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1859_1.pdf",
+              "readingNote": {
+                "title": "精读要点：不仅是“免于国家逮捕”，而是防止社会自毁式的“认识论智力萎缩”",
+                "summary": "哪怕审查者心怀最纯洁的善良愿望、甚至“恰巧碰对了真命题”，单凭剥夺对立论证的自由碰撞就足以毁掉这一真理性信念的鲜活生命力。",
+                "location": "CW XVIII:228–259（无谬妄 229–243；死教条 243–251；半真理交锋 252–258）",
+                "closeReading": "精读第 2 章最见密尔论证的深刻性（远不止一般所谓“观点自由市场”）在于第 2、3 步：1）假设有一位仁慈全知审查官确实只封杀了假消息（避开了“审查者可能封杀真理”的第一步陷阱），密尔依然在第 244 页痛陈：如果不让持正统真理的人**亲身听见并费力反驳异端最凶猛犀利的真实挑战**，那么连正统派自己也会迅速忘记自己当初为什么相信它、它的理由和限定界线在哪——宗教教义和民主宪政一旦变成无人质疑的口头禅，即在精神上死去；2）第 258 页末尾仍如实划出一条冷静行为边界：平时自由印行“谷物商饿死穷人”可以，但在暴怒饥民聚在谷物商门前手持火把之时演讲同一句话，即因直逼即时暴力伤害而不再受言论豁免保护。",
+                "sources": [
+                  {
+                    "label": "SEP · Mill's Moral and Political Philosophy §3.3",
+                    "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+                  },
+                  {
+                    "label": "Early Modern Texts · On Liberty Ch. 1–2",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1859_1.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "mill:work:on-liberty:sec:ch3-5-individuality-limits",
+              "kind": "chapter",
+              "name": "第 3–5 章·个性繁盛、“生活实验”与权威边界",
+              "title": "《论自由》第 3–5 章·个性繁盛、“生活实验”与权威边界",
+              "location": "On Liberty Ch. 3–5；CW XVIII:260–310",
+              "text": "第 3 章（260–275）把言论自由延伸至行动与生活方式领域，热情赞颂洪堡（Wilhelm von Humboldt）的“个性丰富发展”：人性并非照着同一模型批量铸造、只求听话的机器，而像一株需要四面滋养自由舒展的树木（263）。凡因恐惧舆论异样目光而一味模仿习俗者，其实根本不用自己做选择、因而丧失了人类特有的感知判断与意志肌肉——“除了模仿之外不需要任何其他能力的，只有猴子”！社会唯有允许特立独行者尝试多样“生活实验”（experiments in living，261），才不至于在集体平庸中失去更新活力（并警诫欧洲勿步“中国式静止同质僵化”之后尘，272–274）。第 4–5 章（276–310）逐一厘清“纯涉己行为之自然厌恶后果（旁人有权私下疏远劝告） vs 涉他强制制裁”界线：若人醉酒仅伤己身不得入罪，但执勤醉酒警察或遗弃妻儿赌徒则已损及明确义务（281）；第 5 章更亮明“自愿卖身为奴契约无效”悖论——自由原则绝不允许人利用一次自由同意来永久消灭未来一切自由（299–300）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1859_2.pdf",
+              "readingNote": {
+                "title": "精读要点：从“自愿卖奴契约无效”（Ch. 5）到“没有纯涉己行动”的斯蒂芬反驳",
+                "summary": "密尔拒绝自愿卖身为奴、却又容许人们走上不安全桥梁前先被拦下提醒，精确划出了“软父爱主义”（确认是否知情理性）与“硬父爱主义”（替代成熟者做决定）的区别。",
+                "location": "CW XVIII:260–310（个性 Ch. 3 260–275；涉己/涉他 Ch. 4 276–291；桥梁与卖奴 Ch. 5 292–310）",
+                "closeReading": "留意第 3–5 章三处最耐深挖的哲学细节：1）**第 5 章著名的“危桥例证”**（CW XVIII:294）：如果你看见某人正踏上一座即将坍塌的危桥却来不及喊停，你一把拉住他并不算侵犯自由——因为“自由就是做自己想做的事，而他并不想跌进河里”，只要告知危险后他仍清醒执意赴死便不得阻拦；这精准确立了现代医学伦理中的“知情同意（soft paternalism）”原则；2）**禁止自愿卖身为奴**（299–300）则显示密尔把“保持长期自主能动性本身”置于单次任意契约之上；3）同时代法学家菲茨詹姆斯·斯蒂芬（J.F. Stephen）尖锐反驳第 4 章称“没有人是孤岛，任何自毁恶习最终都波及家庭社会”，密尔在 Ch. 4（280–283）预先反击：唯有当具体特定个人或公众的明确法益义务受实质损害，而非泛泛“坏榜样或令人伤心”，才能启动法律强制。",
+                "sources": [
+                  {
+                    "label": "SEP · Mill's Moral and Political Philosophy §3.4–3.5",
+                    "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+                  },
+                  {
+                    "label": "Early Modern Texts · On Liberty Ch. 3–5",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1859_2.pdf"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "mill:work:utilitarianism",
           "title": "功利主义",
-          "aliases": [],
+          "aliases": [
+            "Utilitarianism"
+          ],
           "year": "1861",
-          "maturity": "guided",
-          "description": "简明而经典地系统辩护并修订功利主义，探讨快乐品质差异、内在良心约束以及功利与正义的协调。",
+          "maturity": "deep",
+          "description": "西方后果主义伦理学最精炼经典的辩护文本（1861 年连载于《弗雷泽杂志》，1863 年结集单行本）。针对当时宗教直觉派与康德派对边沁功利主义“冷酷庸俗、忽视德性与正义”的围攻，密尔在五章之内重新奠基：确立快乐品质差异、内化同情良心制裁、提出闻名于世也备受争辩的第四章“证明”，并在终章成功将“正义与权利”整合进功利体系核心。",
+          "edition": "五章；多伦多版 CW X:203–259",
           "source": "https://www.earlymoderntexts.com/assets/pdfs/mill1863.pdf",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://www.gutenberg.org/ebooks/11224",
+          "readingNote": {
+            "title": "全书导读：密尔到底是个“行动功利主义者”还是“规则/间接功利主义者”？",
+            "summary": "结合第 2 章的“次级道德准则”（水手导航星历表）与第 5 章对“权宜 vs 正义权利”的界定，密尔比纯计算单个行为后果的边沁版本精微得多。",
+            "location": "Utilitarianism, Ch. I–V（CW X:203–259）",
+            "closeReading": "长期以来，学院派教材常将《功利主义》当作一块满是“自然主义谬误”漏洞的靶子来批判；然而近半世纪学界重读发现每章都藏有深意：1）第 2 章绝不主张人们出门每走一步都拿计算器算总幸福，而是在 224 页精妙提出“次级原则”（secondary principles，如诚实守信、不伤害）犹如航海员不必在海上从零现场测算天文，只需信任前人千百年经验攒下的航海历——唯有当两项次级原则激烈冲突时才诉诸功利第一原则仲裁；2）第 4 章常遭摩尔指责的“desirable（可欲/应当被欲求）”推论其实紧扣心理自然主义边界；3）第 5 章则将保护基本人身安全的“正义”确立为功利内部最迫切、最神圣不可轻慢的道德核心。",
+            "sources": [
+              {
+                "label": "SEP · Mill's Moral and Political Philosophy §2",
+                "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+              },
+              {
+                "label": "Early Modern Texts · Utilitarianism",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1863.pdf"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "mill:work:utilitarianism:sec:ch2-higher-pleasures",
+              "kind": "chapter",
+              "name": "第 2 章·“质的功利主义”与有资格的评判者",
+              "title": "《功利主义》第 2 章·“质的功利主义”与有资格的评判者",
+              "location": "Utilitarianism Ch. 2；CW X:209–226",
+              "text": "正面界定“最大幸福原理”：行为在促进幸福（快乐及免除痛苦）的倾向成比例上为对，在产生不幸福（痛苦及快乐丧失）的倾向上为错（CW X:210）。针对卡莱尔等人斥责快乐主义不过是“配得上猪的学说”，密尔回溯伊壁鸠鲁并大刀阔斧修订边沁仅计较强度、持续时间等“量”的快乐算法（211–213）：快乐不仅有量的多寡，更有**质（quality）的高低之别**——只要亲身充分体验过智识、想象与道德情感（“更高官能”）以及纯感官快感的“有资格的评判者”（competent judges）几乎一致坚定偏爱前者，哪怕伴随更大内心不安、宁可不做换取全部低等满足的傻瓜，这类高级快乐即在品质上具有压倒性优先权！由此留下伦理史名言（212）：“做一个不满足的人胜于做一头满足的猪；**做一个不满足的苏格拉底胜于做一个满足的傻瓜。**”后半章反驳把功利当成冷血无情算计的曲解，区分“行动规则（最大幸福）”与“个人动机（可出于爱、荣誉与责任感）”。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1863_1.pdf",
+              "readingNote": {
+                "title": "精读要点：引入“质的差异”究竟挽救了功利主义，还是悄悄背叛了纯快乐主义（Hedonism）？",
+                "summary": "布拉德利与摩尔等批评者质问：若两种同样叫“快乐”的状态无法还原为单一可比量度，凭“尊严感”裁定一种快乐更高级岂不是已偷运了非快乐价值？",
+                "location": "CW X:210–226（猪与苏格拉底 211–214；动机 vs 规则 219–221；次级准则 224–226）",
+                "closeReading": "精读第 2 章须注意密尔与传统边沁主义的两大裂变：1）**内在“尊严感”（sense of dignity）的引入**（CW X:212）：有教养的心灵哪怕明知痛苦多、却绝不愿降格去当一只满足的猪或无忧无虑的愚人，密尔将其诉诸“尊严感”——当代辩护者（如 Crisp / Donner）认为这仍属于“高阶经验质感体验自身内部的幸福分量”，而批评者则认为这已经非常接近亚里士多德客观卓越德性论或康德尊严观；2）**219–221 页极其精彩的动机辨正**：救援溺水者哪怕只为了领赏金或出于一念挚友深情（而非心中背诵“为了最大化全人类净效用”），行为本身依然合乎功利正道（因为道德动机评价归于行为者品格，而功利法则只判断行为正当与否）。",
+                "sources": [
+                  {
+                    "label": "SEP · Mill's Moral and Political Philosophy §2.1–2.2",
+                    "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Utilitarianism Ch. 1–3",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1863_1.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "mill:work:utilitarianism:sec:ch3-4-sanction-proof",
+              "kind": "chapter",
+              "name": "第 3–4 章·内在良心制裁与功利原则的“证明”",
+              "title": "《功利主义》第 3–4 章·内在良心制裁与功利原则的“证明”",
+              "location": "Utilitarianism Ch. 3–4；CW X:227–239",
+              "text": "第 3 章追问“是什么力量在约束我们遵循普遍幸福？”在法律与舆论“外在制裁”之外，密尔尤为看重植根于人作为群居动物天然“社会情感”与同情共鸣的**内在制裁**（良心：因侵犯他人根本福祉而在自我反思中涌起的心灵刺痛，228–233）。最著名的第 4 章《功利原理能够得到何种证明》（234–239）坦承终极目的命题无法靠纯三段论证明，却提出三步经验“佐证”：（1）能证明某声音可听的唯一依据是有人实际听见它；同理，能证明某物“可欲”（desirable）的唯一证据就是人们实际上欲求它；（2）既然每个人都欲求自己的幸福，而各人幸福对各自为善，于是“全体幸福”对全体聚合群体即为善；（3）面对人也真心追求金钱或“德性本身”的反驳，密尔精妙用心理学“联想转移”（如守财奴最初只把金币当换面包的手段、久而久之直接热爱金币本身）论证：**人无条件追求德性不是与幸福无关的另一目标，而是德性作为幸福本身的“组成部分”（part of happiness）被欲求！**",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1863_2.pdf",
+              "readingNote": {
+                "title": "精读要点：第 4 章“摩尔式三重谬误指控”的现代学术平反与残余张力",
+                "summary": "G.E. 摩尔在《伦理学原理》痛斥第 4 章犯了混淆“能被看见（事实）”与“值得被欲求（价值）”的致命谬误；但密尔本人其实明确声明终极目的本不可用逻辑证明。",
+                "location": "CW X:227–239（社会同情 231–233；“证明”三步 234–239）",
+                "closeReading": "细读第 4 章（对照摩尔的批判与近年英语伦理学重估）能看到极精微的攻防：1）关于 **visible vs desirable**（234）：密尔其实早已在 Ch. 1（207）和 Ch. 4 首段宣告“关于终极目的的问题绝不能受制于直接逻辑证明（direct proof），只能诉诸能够打动智识去同意或不同意的经验考量”——也就是说，如果人类实际心理结构上压根没有任何人曾经欲求任何其他非幸福之物，那就拿不出别的值得作为终极价值竞争的候选者；2）关于从 **“各人欲求自己幸福 → 全体幸福对全体人可欲”** 的“合成谬误”：密尔在 1868 年复信中亲自澄清，他并不是说每个利己者都会立刻大公无私欲求他人幸福，而是论证既然“每个人自己的幸福都算一宗客观善”，那么把所有人的善加起来构成总体善（至少对于采取无私公平立场的道德共同体而言）便合情合理；3）关于**手段变为幸福内在部分**（235–238）则漂亮地回应了“美德工具论”指责。",
+                "sources": [
+                  {
+                    "label": "SEP · Mill's Moral and Political Philosophy §2.3–2.4",
+                    "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Utilitarianism Ch. 4–5",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1863_2.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "mill:work:utilitarianism:sec:ch5-justice",
+              "kind": "chapter",
+              "name": "第 5 章·论正义与功利的联结（权利与“不可牺牲的个人”）",
+              "title": "《功利主义》第 5 章·论正义与功利的联结（权利与“不可牺牲的个人”）",
+              "location": "Utilitarianism Ch. 5；CW X:240–259",
+              "text": "迎战反功利主义者的最致命武器：人类内心对“正义”与“非正义”那种神圣不可侵犯、压倒一切普通方便利益的绝对直觉，难道不恰好证明功利主义在碰上“冤杀一人平息十万人暴乱”时必将彻底破产吗？密尔首先系统归纳日常所谓“正义”的六重涵义（法定权利、道德权利、应得报偿、信守契约、不偏不倚、平等），随即抓住**正义与其他一切“不完全义务”（如慷慨行善）的根本分界**（247–250）：普通慷慨义务并没有指定“必须给某特定个人”，而“正义”恰恰永远伴随着**某个具体个人可以向社会或他人主张的“可赋予权利”（assignable right）**以及违背该权利时激起的强烈自然报复与普遍同情护卫冲动！而之所以保护这些绝对个人权利（人身安全、守信、平等免于暴虐）被社会视为最神圣不可让步、甚至压倒短期权宜效用（expediency），恰恰是因为安全与自由构成了一切人其他一切幸福的绝对基础性公共利益（251–259）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1863_2.pdf",
+              "readingNote": {
+                "title": "精读要点：从“正义即最强固化的核心社会安全效用”直面罗尔斯《正义论》挑战",
+                "summary": "密尔费尽心力要在功利原则内部保护个人基本权利不被“短期效率”出卖，但罗尔斯依然追问：当极少数情况下真的“侵害少数人权利能大大增加多数人总幸福”时，规则究竟靠什么绝不退让？",
+                "location": "CW X:240–259（权利区分 247–250；安全效用根基 251–259）",
+                "closeReading": "第 5 章堪称全书思想浓度最高的一章，直接对接 20 世纪最重大政治哲学争端：1）在 247–249 页，密尔把“权利”（right）精准界定为“一个人有正当理由要求社会凭借法律之力或舆论力量保护其某项利益不受侵害”——从而摆脱了自然法神秘天赋神话，把权利扎根于人类共通的“安全需求”；2）在 251–255 页，密尔指出因为安全感是人类仅次于食物甚至高于一切瞬时享受的生存前提，“保护每个人的生命安全与诚实契约”这种规则在长期效用天平上重量近乎无穷大，因此决不允许为短期便利随意破坏（258 页对“极罕见特例：比如为救全城而强行征召或破例撒谎”留了一道极为谨慎的口子）；3）罗尔斯在《正义论》§§5–6 中依然把密尔列为对手，批评只要最终衡量尺仍是社会“总和最大化”，功利主义理论上就总无法在原则上像康德式契约那样彻底锁定个人不可侵犯边界。",
+                "sources": [
+                  {
+                    "label": "SEP · Mill's Moral and Political Philosophy §2.5",
+                    "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+                  },
+                  {
+                    "label": "SEP · The History of Utilitarianism",
+                    "url": "https://plato.stanford.edu/entries/utilitarianism-history/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "mill:work:subjection-of-women",
           "title": "妇女的屈从地位",
-          "aliases": [],
+          "aliases": [
+            "The Subjection of Women"
+          ],
           "year": "1869",
-          "maturity": "guided",
-          "description": "现代性别平等与婚姻平权的里程碑论著，指出法律上的性别从属是人类进步的重大障碍。",
-          "source": "https://www.gutenberg.org/cache/epub/27083/pg27083-images.html",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "近代自由主义女性主义与婚姻平权不朽论著（1861 年写成，1869 年出版，延续密尔 1865 年作为下议院议员动议妇女选举权并被否决的抗争）。全书四章以冷峻法理与心理经验分析逐层拆解“女性天性适合从属”的父权幻象，痛陈法律把婚姻变成残存农奴制“合法家庭专制”，主张两性在教育、财产、选举与公职上的全面平等。",
+          "attribution": "思想酝酿与长期辩论深受哈丽雅特·泰勒·密尔及继女海伦·泰勒（Helen Taylor）共同合作影响",
+          "edition": "四章；多伦多版 CW XXI:259–340",
+          "source": "https://www.earlymoderntexts.com/assets/pdfs/mill1869.pdf",
+          "catalog": "https://www.gutenberg.org/ebooks/27083",
+          "readingNote": {
+            "title": "全书导读：当“现代契约平等社会”只剩下性别这块最后的人身依附飞地",
+            "summary": "密尔的战略极其高明：他不要求先发明一套外星新道德，而是迫使 19 世纪自诩进步开放的自由主义男性承认，性别从属正是他们自己宣称已废除的中世纪“强者出生即支配弱者”原则在现代社会的唯一活化石。",
+            "location": "The Subjection of Women, Ch. I–IV（CW XXI:259–340）",
+            "closeReading": "全书四章构成严密的推进逻辑：第 1 章破除“全人类习俗共识即天然正义”谬误，借历史学指出法律对女性的屈从地位原本单纯起源于原始体魄暴力“强者法则”，继而利用《逻辑体系》性格学论证揭穿“从来没有人见识过未受驯化约束的真正女性天性”；第 2 章以当时震惊维多利亚社会的直白笔锋，将英国普通法“夫妻一体”（coverture——妻子婚后丧失独立财产权、子女监护权乃至拒绝婚姻强暴的身体自主权）比作“比黑奴制更无孔不入的家内专制”；第 3–4 章则从功利后果反击“女子头脑不如男子”的伪生理偏见，证明解放女性不仅令两性婚姻成为“自由平等心灵之友谊学校”，更使人类智识储备立刻翻倍。",
+            "sources": [
+              {
+                "label": "SEP · Mill's Moral and Political Philosophy §5",
+                "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+              },
+              {
+                "label": "SEP · Harriet Taylor Mill",
+                "url": "https://plato.stanford.edu/entries/harriet-mill/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "mill:work:subjection-of-women:sec:ch1-subordination",
+              "kind": "chapter",
+              "name": "第 1–2 章·“女性天性”的意识形态揭穿与婚姻专制",
+              "title": "《妇女的屈从地位》第 1–2 章·“女性天性”的意识形态揭穿与婚姻专制",
+              "location": "Subjection Ch. 1–2；CW XXI:261–297",
+              "text": "第 1 章直截了当亮出全书核心论断（CW XXI:261）：一个性别在法律上从属于另一性别的原则不仅本身错了，更是如今人类进步的主要障碍之一；世人以为“女性天生顺从宜家”恰像奴隶主曾信誓旦旦宣称“黑人天生需要主人”——男权统治之所以比暴君更稳固，正因为主人不仅要女性服从，而且要求女性**内心甘愿并深爱着自己的主人**，动用全部文学、宗教与教育来把人为奴性塑造为浪漫美德（271–272）。随即抛出认识论杀手锏（276–278）：在从未做过自由放开对照实验的情况下，“我敢断言现在没有人能够、也不可能有资格说自己知道两性的自然差别到底是什么”！第 2 章（284–297）转而逐条解剖英国婚姻法“夫妻一体”制下妻子连婚前财产、子女监护与人身保护都拱手让与丈夫的荒谬处境，痛斥每一个无约束的家庭小专制君主每天都在把家庭变成培植暴虐与奴性的反公民学校（295）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1869chapter1.pdf",
+              "readingNote": {
+                "title": "精读要点：第 1 章的反本质主义认识论与“自愿屈从”心理机制批判",
+                "summary": "将密尔“没有人知道未受压抑驯化的女性本性究竟为何”与沃斯通克拉夫特及波伏娃“女人不是天生的而是被造成的”并读，清晰勾勒出三代女性主义哲学脉络。",
+                "location": "CW XXI:261–297（认识论反本质 276–278；婚姻专制 284–297）",
+                "closeReading": "留意第 1–2 章两处震撼时代的洞见：1）**反驳“既然女性自愿接受，何必强改”**（271–272）：男权通过封闭女性谋生出路（把婚嫁变作唯一体面职业），再从小灌输“温柔无主见才招男人爱”，使“顺从”变成被结构性逼出的唯一理性求生策略——这已极为逼近当代批判理论对“适应性偏好”（adaptive preferences）的剖析；2）**家庭即公民伦理的第一课堂**（294–296）：密尔辛辣嘲讽那些在议会高谈自由平等、回到家却享有一妻一仆绝对服从权的男人，“怎么可能在一个教小男孩从小把半数人类视为天然下等的家庭里，培养出真正尊重平等人权的民主公民？”——后来罗尔斯在探讨家庭作为正义社会基本结构时正继承了这一拷问。",
+                "sources": [
+                  {
+                    "label": "SEP · Mill's Moral and Political Philosophy §5",
+                    "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Subjection Ch. 1",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1869chapter1.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "mill:work:subjection-of-women:sec:ch3-4-equality-progress",
+              "kind": "chapter",
+              "name": "第 3–4 章·驳“生理智识差”、解放才能与自由同伴",
+              "title": "《妇女的屈从地位》第 3–4 章·驳“生理智识差”、解放才能与自由同伴",
+              "location": "Subjection Ch. 3–4；CW XXI:298–340",
+              "text": "第 3 章迎战“女人没有出过莎士比亚或牛顿、或者女人脑容量更小”的生物学歧视（298–325）：首先用历史证据（伊丽莎白女王、圣女贞德等）证明一俟获得公共舞台，女性治理决不亚于男性；继而用科学类比拆穿“脑重即智力”庸俗论（若脑重决定智商，大象和鲸鱼早就统治牛顿了，312），指出女性之所以较少留下顶峰艺术科学巨作，纯粹是因为社会要求已婚女性把全部碎片时间献给无穷无尽的家庭琐事和社交礼节，根本剥夺了像男性学者那样专注三十年打磨一部作品的机会！第 4 章（326–340）正面描绘平权带来的双倍社会红利：一旦向另一半人类完全敞开大学、议会、法庭与专业竞争大门，世界可用高级智力人才瞬间翻倍；更为珍贵的是，平等法治将彻底净化婚姻与公共生活，使两性终于摆脱虚伪奉承与暗中操控，走向“在见识、追求与相互敬重上对等的两位自由同伴之间不可言喻的友谊”（334–336）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1869chapter3.pdf",
+              "readingNote": {
+                "title": "精读要点：密尔自身也未能完全摆脱的“维多利亚家庭分工保留”与后世女性主义批评",
+                "summary": "虽然密尔极其激进地争取引进选举权、职业平等与婚内财产权，但他在第 2 章（CW XXI:297–298）仍曾妥协说“大多数已婚妇女或许仍可自愿选择照料家庭作为首选职业”——这恰被哈丽雅特·泰勒与当代学者指出仍显保守。",
+                "location": "CW XXI:297–340（脑容量反驳 312；家庭分工保留 297–298；平等友谊 334–340）",
+                "closeReading": "把《妇女的屈从地位》和哈丽雅特·泰勒 1851 年独立发表的《妇女选举权》（Enfranchisement of Women）对读，立即能分辨这对伴侣内部微妙而可贵的张力：1）密尔在第 2 章末尾顺从当时习俗妥协称，只要女性先在教育和择业上获得完整法律自由、不再受迫进入婚姻，则由妻子主内持家、丈夫外出谋生或许仍是常见“自愿分工”（297–298）；2）哈丽雅特·泰勒早在 1851 年就更为锋利地看穿了这一妥协的隐患——只要妻子在实际经济上不独立赚取收入并全揽无酬家务，即便法律条文许诺平等，家庭内部实际话语权依然难逃向挣钱一方倾斜！这份思想交锋使密尔文本在女性主义哲学史中愈加立体真实。",
+                "sources": [
+                  {
+                    "label": "SEP · Harriet Taylor Mill",
+                    "url": "https://plato.stanford.edu/entries/harriet-mill/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Subjection Ch. 3",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1869chapter3.pdf"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -9721,8 +11346,40 @@ window.philosophyAtlasData = {
       "era": "nineteenth",
       "domain": "ethics",
       "maturity": "deep",
-      "summary": "现代性危机最震撼人心的诊断者与价值颠覆者。尼采宣告“上帝已死”并预见欧洲虚无主义降临，以谱系学方法揭露传统道德背后的怨恨心理与禁欲理想，呼唤以生命肯定、“权力意志”与“永恒轮回”的终极考验重估一切价值，深刻震荡了海德格尔、福柯、德勒兹与整个 20 世纪思想。",
+      "summary": "现代性危机最震撼人心的诊断者与“重估一切价值”的思想炸药。尼采宣告“上帝已死”并直面超感性形而上学坍塌后欧洲必然降临的虚无主义深渊，发明道德谱系学拆解“善/恶”背后的弱者怨恨（ressentiment）、内疚良心与禁欲理想；继而提出视角主义、自我克服的“权力意志”以及“命运之爱”与“永恒轮回”的生命肯定试金石，深刻震荡海德格尔、福柯、德勒兹与整个 20 世纪欧陆思想。",
+      "scopeNote": "严辨生前著作与身后遗稿汇编：全部成熟文本均写于 1889 年 1 月都灵精神崩溃之前，依次历经早期浪漫悲剧阶段（《悲剧的诞生》1872、《不合时宜的沉思》1873–1876）、中期自由精神格言阶段（《人性的，太人性的》1878、《朝霞》1881、《快乐的科学》1882/1887）及晚期价值重估高峰（《查拉图斯特拉如是说》1883–1885、《善恶的彼岸》1886、《道德的谱系》1887，以及 1888 年高产完稿的《偶像的黄昏》《反基督》《瞧！这个人》）。学界早已证实，曾遭纳粹政治挪用的所谓体系巨著《权力意志》（Der Wille zur Macht）并非尼采本人定稿作品，而是其妹伊丽莎白与彼得·加斯特在尼采失智及逝后从其晚期手稿笔记（Nachlass）中强行拼凑剪辑的产物。",
       "source": "https://plato.stanford.edu/entries/nietzsche/",
+      "additionalSources": [
+        {
+          "label": "SEP · Nietzsche's Moral and Political Philosophy",
+          "url": "https://plato.stanford.edu/entries/nietzsche-moral-political/"
+        },
+        {
+          "label": "Nietzsche Source · Digitale Kritische Gesamtausgabe (eKGWB)",
+          "url": "https://www.nietzschesource.org/eKGWB/index"
+        },
+        {
+          "label": "Project Gutenberg · Beyond Good and Evil",
+          "url": "https://www.gutenberg.org/ebooks/4363"
+        }
+      ],
+      "corpus": {
+        "note": "当代国际尼采学界唯一标准历史校勘依据为 Giorgio Colli 与 Mazzino Montinari 合编十五卷本《尼采全集批判研究版》（Kritische Studienausgabe，简称 KSA，de Gruyter / dtv，1980，精简自完整批判全集 KGW）：KSA 1 收《悲剧的诞生》（pp. 9–156）与《不合时宜的沉思》；KSA 2 收《人性的，太人性的》；KSA 3 收《朝霞》（pp. 9–331）与《快乐的科学》（pp. 343–651）；KSA 4 收《查拉图斯特拉如是说》（pp. 9–408）；KSA 5 收《善恶的彼岸》（pp. 9–243）与《道德的谱系》（pp. 245–412）；KSA 6 收 1888 年晚期诸作（含《偶像的黄昏》pp. 55–161）；KSA 7–13 按年代如实收录未刊手稿笔记，彻底取代伪编《权力意志》；KSA 14–15 为校勘注释与编年总录。开放数字全本见 Paolo D'Iorio 主持的 eKGWB（nietzschesource.org）。",
+        "references": [
+          {
+            "label": "SEP · Friedrich Nietzsche 主条目",
+            "url": "https://plato.stanford.edu/entries/nietzsche/"
+          },
+          {
+            "label": "eKGWB · 尼采批判全集数字版索引",
+            "url": "https://www.nietzschesource.org/eKGWB/index"
+          },
+          {
+            "label": "Project Gutenberg · On the Genealogy of Morals",
+            "url": "https://www.gutenberg.org/ebooks/52319"
+          }
+        ]
+      },
       "keywords": [
         "上帝已死",
         "道德谱系",
@@ -9734,7 +11391,7 @@ window.philosophyAtlasData = {
         {
           "id": "nietzsche:theme:tragedy-nihilism",
           "title": "日神与酒神、“上帝已死”与虚无主义",
-          "guide": "早年借阿波罗与狄奥尼索斯冲动解读希腊悲剧的审美救赎；成熟期借疯子宣告“上帝已死”，揭示超感性价值根基坍塌后人类面临的虚无主义深渊。",
+          "guide": "早年借阿波罗梦幻造型冲动与狄奥尼索斯醉境一体化冲动的张力重释希腊悲剧，批判苏格拉底乐观理性主义掩盖存在痛苦的深渊；成熟期借疯子宣判“上帝已死”（FW §125），指出基督教诚实美德最终反噬自身神学基础，迫使人类直面超感性彼岸坍塌后的全面虚无主义危机。",
           "workIds": [
             "nietzsche:work:birth-of-tragedy",
             "nietzsche:work:gay-science"
@@ -9743,7 +11400,7 @@ window.philosophyAtlasData = {
         {
           "id": "nietzsche:theme:genealogy-morals",
           "title": "主人/奴隶道德与道德谱系学",
-          "guide": "拒绝把善恶当作永恒先验律令，而是追问“善与恶的观念究竟在什么历史心理条件下诞生”：剖析弱者的“怨恨”（ressentiment）如何发动价值倒转，以及内疚良心与禁欲理想的自我折磨。",
+          "guide": "拒绝把欧洲现行道德当成永恒不言自明的先验公理，转而冷峻追问“善与恶的观念在何种心理—历史条件下发明、并究竟促进还是削弱了人的生命力”。剖析弱者在无法直接外向行动中积郁的“怨恨”（ressentiment）如何将高贵强健的“好/坏”价值倒转为道德绑架的“善/恶”，进而追踪“负罪良心”与“禁欲理想”对生命本能的自我啃噬。",
           "workIds": [
             "nietzsche:work:beyond-good-evil",
             "nietzsche:work:genealogy-of-morals"
@@ -9752,100 +11409,494 @@ window.philosophyAtlasData = {
         {
           "id": "nietzsche:theme:eternal-recurrence",
           "title": "视角主义、权力意志与永恒轮回",
-          "guide": "“没有事实，只有解释”——一切认识皆是生命视角的诠释；唯有敢于对生命中的全部欢愉与痛苦说出“愿它永恒重演一次又一次”（命运之爱），才真正克服虚无主义。",
+          "guide": "击碎“无视角、绝对中立的纯粹真理”幻想，主张一切认识都是具身生命驱动力从特定视角出发的诠释，并将生命最深层动力阐明为不断克服自身界限、追求力之充盈扩张的“权力意志”（而非单纯生物苟活自保）；唯有以“命运之爱”（amor fati）迎接“一切痛苦与欢愉都要分毫不差永恒重演”的魔鬼测试（FW §341），才算真正战胜虚无主义。",
           "workIds": [
             "nietzsche:work:gay-science",
             "nietzsche:work:zarathustra",
             "nietzsche:work:beyond-good-evil"
           ]
+        },
+        {
+          "id": "nietzsche:theme:critique-metaphysics",
+          "title": "哲学家偏见、偶像黄昏与价值重估",
+          "guide": "从青年时代反叛苏格拉底到晚期高扬“用铁锤哲学”，逐一敲击“真实世界 vs 虚假世界”的柏拉图—基督教—康德二元体系，揭露“我思主体”“自在因果”“自由意志主语”皆是语言语法与奴隶道德共同捏造的“偶像”；号召未来的“自由精神”与创造性立法者勇于重新评估一切既往最高价值。",
+          "workIds": [
+            "nietzsche:work:birth-of-tragedy",
+            "nietzsche:work:beyond-good-evil",
+            "nietzsche:work:twilight-of-idols"
+          ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "nietzsche:theme:tragedy-nihilism",
+          "to": "nietzsche:theme:critique-metaphysics",
+          "label": "祛魅推深",
+          "note": "早年对苏格拉底乐观理性的审美批判及“上帝已死”的诊断，在成熟期直接演化为对整个传统形而上学“真假世界”二分偶像的系统敲击。"
+        },
+        {
+          "from": "nietzsche:theme:critique-metaphysics",
+          "to": "nietzsche:theme:genealogy-morals",
+          "label": "动机揭秘",
+          "note": "看穿哲学家“纯洁爱智”背后的秘密本能之后，道德谱系学转而解剖究竟是哪类生理心理类型（主人与奴隶）在推动善恶范畴的发明。"
+        },
+        {
+          "from": "nietzsche:theme:genealogy-morals",
+          "to": "nietzsche:theme:eternal-recurrence",
+          "label": "肯定超越",
+          "note": "揭穿否定生命的禁欲理想与怨恨道德后，尼采不满足于纯粹破坏，而以权力意志的自我克服、命运之爱与永恒轮回重构肯定尘世生命的新标尺。"
+        },
+        {
+          "from": "nietzsche:theme:tragedy-nihilism",
+          "to": "nietzsche:theme:eternal-recurrence",
+          "label": "酒神回归",
+          "note": "早年凭借希腊悲剧音乐挽救存在痛苦的“酒神审美正义”，在成熟期脱去叔本华悲观主义外衣后重新锻造为热爱命运的“狄奥尼索斯式永恒轮回”。"
+        }
+      ],
       "works": [
         {
           "id": "nietzsche:work:birth-of-tragedy",
           "title": "悲剧的诞生",
-          "aliases": [],
+          "aliases": [
+            "Die Geburt der Tragödie"
+          ],
           "year": "1872",
-          "maturity": "guided",
-          "description": "以日神梦境造型与酒神醉境狂喜的张力重释希腊悲剧，批判苏格拉底式乐观理性主义扼杀了悲剧深度。",
-          "source": "https://www.gutenberg.org/files/51356/51356-h/51356-h.htm",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "二十八岁巴塞尔古典语文学教授的轰动性处女作（全称《从音乐精神中诞生悲剧》），以日神阿波罗与酒神狄奥尼索斯两大自然艺术冲动的交媾冲突重塑希腊精神史，猛烈批判苏格拉底主义理性乐观论窒息了悲剧神话，并附 1886 年极具清醒反思价值的《自我批判的尝试》。",
+          "edition": "1886 年前导《自我批判的尝试》及正文 25 节；KSA 1:9–156",
+          "source": "https://www.nietzschesource.org/eKGWB/GT",
+          "catalog": "https://www.gutenberg.org/ebooks/51356",
+          "readingNote": {
+            "title": "全书导读：是古典语文学丑闻，还是尼采毕生哲学的总母题萌芽？",
+            "summary": "当维拉莫维茨等正统语文学家痛骂该书“毫无学术考据”时，尼采真正要叩问的是一个哲学核心难题：当人直面生命底层的痛苦、毁灭与荒谬，究竟靠什么不至于崩溃自杀？",
+            "location": "GT, Versuch einer Selbstkritik & §§1–25（KSA 1:11–156）",
+            "closeReading": "阅读《悲剧的诞生》最关键的是将 1872 年初版正文与 1886 年尼采亲自补写的前言《自我批判的尝试》（KSA 1:11–22）对读：青年尼采尚深陷叔本华“世界意志与表象”形而上学及对瓦格纳歌剧复兴的狂热崇拜，写下了“只有作为审美现象，存在与世界才永远得到证明”（§5, KSA 1:47；§24, 1:152）；十四年后成熟尼采虽然辛辣嘲讽自己当年“拿康德和叔本华僵硬配方替酒神歌队唱和”，却骄傲地认领了自己早慧的真正发明——率先把“科学理性本身”当成值得怀疑的症候放到审美与生命的视角下审视。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Nietzsche §1 & §3",
+                "url": "https://plato.stanford.edu/entries/nietzsche/"
+              },
+              {
+                "label": "eKGWB · Die Geburt der Tragödie",
+                "url": "https://www.nietzschesource.org/eKGWB/GT"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "nietzsche:work:birth-of-tragedy:sec:apollonian-dionysian",
+              "kind": "chapter",
+              "name": "第 1–10 节·日神梦境、酒神醉境与希腊悲剧秘密",
+              "title": "《悲剧的诞生》第 1–10 节·日神梦境、酒神醉境与希腊悲剧秘密",
+              "location": "GT §§1–10；KSA 1:25–75",
+              "text": "打破温克尔曼以来“高贵单纯、静穆和谐”的古典希腊陈腐滤镜，提出艺术进化犹如男女两性共同繁殖那样系于两种自然冲动的永恒冲突与暂歇和解（§1, KSA 1:25–30）：（1）**日神（Apollinisch）冲动**对应做梦、雕塑造型与“个体化原则”（principium individuationis），用明亮澄澈的幻象外观遮蔽深渊恐怖，令生命值得活下去；（2）**酒神（Dionysisch）冲动**对应迷醉、音乐狂欢与个体边界的碎裂狂喜，让人在痛楚与恐怖中直接融入万物“太一”（Ur-Eine）的原始洪流。第 3 节引林神西勒诺斯残酷智慧（“最好的事你办不到：不要出生；次好的是马上死去”，KSA 1:35），随即阐明奥林匹斯明艳诸神与阿提卡悲剧（埃斯库罗斯、索福克勒斯）恰是古希腊人克服彻底悲观绝望的天才发明：悲剧以酒神音乐歌队冲撞日神清晰对话人物，让观众看见英雄毁灭的同时，反因感受到底层充沛无尽的酒神生命力而获得形而上安慰（§§5–8）。",
+              "editorialPassage": true,
+              "reference": "https://www.nietzschesource.org/eKGWB/GT",
+              "readingNote": {
+                "title": "精读要点：“存在只有作为审美现象才得辩护”与叔本华意志论的分合",
+                "summary": "青年尼采借用叔本华“意志 vs 表象”双元框架阐释酒神与日神，却用它来彻底逆转叔本华“否定求生意志”的悲观结论。",
+                "location": "GT §§1–8（KSA 1:25–64；审美辩护 §5 KSA 1:47）",
+                "closeReading": "精读 §§1–8 务必看清青年尼采“以叔本华反叔本华”的暗度陈仓：1）叔本华认为艺术（特别是音乐）的功用是让人暂时喘息、进而熄灭盲目求生意志以走向涅槃寂灭；2）尼采却用古希腊日神造型幻象与酒神合唱歌队证明：希腊人**正因为敏锐洞察人生之苦难深渊**，才没有滑向佛教或叔本华式的消极厌世，反而用艺术创造把苦难本身转化为令人生焕发神采的兴奋剂（§3, §7）！这种“悲剧肯定性”正是他终身贯穿至《道德的谱系》的核心直觉。",
+                "sources": [
+                  {
+                    "label": "SEP · Friedrich Nietzsche §3",
+                    "url": "https://plato.stanford.edu/entries/nietzsche/"
+                  },
+                  {
+                    "label": "eKGWB · Die Geburt der Tragödie",
+                    "url": "https://www.nietzschesource.org/eKGWB/GT"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "nietzsche:work:birth-of-tragedy:sec:socrates-tragic-wisdom",
+              "kind": "chapter",
+              "name": "第 11–15 节与 1886 自批·苏格拉底“理论人”与悲剧之死",
+              "title": "《悲剧的诞生》第 11–15 节与 1886 自批·苏格拉底“理论人”与悲剧之死",
+              "location": "GT §§11–15, 1886 序言；KSA 1:11–22, 75–102",
+              "text": "追查希腊悲剧骤然死亡的元凶，先点名欧里庇得斯把冷静狡黠的市民常识搬上舞台赶走酒神歌队，随即揪出幕后真正的灵魂人物——苏格拉底（§§12–15, KSA 1:81–102）。尼采刻画这位“非神秘主义的反自然逻辑独断者”立下一条统御西方两千年的理论信条：“唯有理智者才是美德者”（美学苏格拉底主义即“一切美必须先是理智上可理解的”），妄图凭理性概念不仅认识存在、甚至**彻底矫正存在**的缺陷与痛苦！第 15 节指出“理论人”（theoretischer Mensch）乐观科学狂热的必然自我反噬：当逻辑与科学一路狂飙终于撞上自身界限（如康德与叔本华揭示的因果时空有限性），逻辑在边缘蛇咬自己尾巴，一种新的“悲剧性认识”迫使人类重新呼唤艺术护持。1886 年补写的《自我批判的尝试》（KSA 1:11–22）则果断清洗当年依附德国浪漫主义与瓦格纳的稚气，重申全书真正发现：“把科学放在艺术视角下看，把艺术放在生命视角下看。”",
+              "editorialPassage": true,
+              "reference": "https://www.nietzschesource.org/eKGWB/GT",
+              "readingNote": {
+                "title": "精读要点：苏格拉底到底是不是尼采纯然憎恨的敌人？——“崇高的误入歧途”",
+                "summary": "仔细读 §§13–15 会发现，尼采对苏格拉底怀着高度复杂的敬畏：正因希腊生命本能已近危机，苏格拉底式理性乐观才一度成为阻止全面崩溃的强制挽救。",
+                "location": "GT §§11–18（KSA 1:75–120）; 1886 序言（KSA 1:11–22）",
+                "closeReading": "留意两处超越简单骂战的深意：1）第 15 节（KSA 1:97–102）并不否认“理论人”在历史上有过伟大生命功用（若没有苏格拉底与亚历山大里亚学术乐观主义将精力导往求知，人类也许早已在相互残杀与悲观厌世中自毁）；2）1886 年前言第 2 节（KSA 1:14）极其精准地为整个后续哲学工程定调——人们总站在科学客观立场上审查艺术或宗教，唯独从未敢把“科学本身的求真意愿”放到生命强弱的天平上去审判；这枚伏笔日后直接在《道德的谱系》第 3 篇彻底引爆。",
+                "sources": [
+                  {
+                    "label": "SEP · Friedrich Nietzsche §3–4",
+                    "url": "https://plato.stanford.edu/entries/nietzsche/"
+                  },
+                  {
+                    "label": "Project Gutenberg · The Birth of Tragedy",
+                    "url": "https://www.gutenberg.org/ebooks/51356"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "nietzsche:work:gay-science",
           "title": "快乐的科学",
-          "aliases": [],
+          "aliases": [
+            "Die fröhliche Wissenschaft",
+            "La Gaya Scienza"
+          ],
           "year": "1882 / 1887",
-          "maturity": "guided",
-          "description": "格言体杰作，首次推出“上帝已死”的疯子寓言、“命运之爱”（amor fati）以及“永恒轮回”这一最沉重的思想实验。",
-          "source": "https://www.gutenberg.org/ebooks/52124",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "尼采中期“自由精神”格言写作的结晶与晚期价值重估的直接前奏（1882 年初版含四卷，1887 年二版增补极具锋芒的序言与第五卷“我们无畏者”）。全书闪耀着热那亚阳光般的轻快锐利，首度推出疯子宣告“上帝已死”（§125）、“命运之爱”（§276）与“永恒轮回”最沉重思想实验（§341），并预演了科学诚实如何最终拆穿真理自身的形而上神话。",
+          "edition": "1887 年序言、五卷共 383 节及附录诗歌；KSA 3:343–651",
+          "source": "https://www.nietzschesource.org/eKGWB/FW",
+          "catalog": "https://www.gutenberg.org/ebooks/52124",
+          "readingNote": {
+            "title": "全书导读：从“自由精神的知识探索欢愉”走向“最沉重的生命考验”",
+            "summary": "“快乐的科学”（la gaya scienza，源自普罗旺斯游吟诗人）象征一种经过大病初愈后不再沉重自欺、带着舞蹈与嘲讽轻盈探索真理的心智力量。",
+            "location": "FW Vorrede & Bücher I–V（§§1–383；KSA 3:345–651）",
+            "closeReading": "1882 年初版第四卷以 §341“最沉重之砝码”（永恒轮回）和紧接的 §342“查拉图斯特拉下山”（《查拉图斯特拉》开篇逐字初稿！）庄严收官；五年后（1887 年），已经写出《善恶的彼岸》的尼采又补入极其锋利的《第二版序言》与第五卷（§§343–383）。第五卷尤为重要，因为它从《查拉图斯特拉》之后的成熟高地回头审视《道德的谱系》与现代科学——指出即使坚定的无神论实证科学家，依然在无意识中崇拜着那个脱胎于柏拉图和基督教的“真理作为神圣无条件价值”的形而上信仰（§344）。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Nietzsche §2 & §6",
+                "url": "https://plato.stanford.edu/entries/nietzsche/"
+              },
+              {
+                "label": "eKGWB · Die fröhliche Wissenschaft",
+                "url": "https://www.nietzschesource.org/eKGWB/FW"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "nietzsche:work:gay-science:sec:madman-god-is-dead",
+              "kind": "chapter",
+              "name": "第三卷·“上帝已死”与旧秩序的阴影（§§108, 125）",
+              "title": "《快乐的科学》第三卷·“上帝已死”与旧秩序的阴影（§§108, 125）",
+              "location": "FW §§108–125（重点 §108, §125）；KSA 3:467–482",
+              "text": "第 108 节先以佛陀死后阴影仍在洞穴投射千年的典故点题：“上帝死了，但以人之常情，在千年之内仍会有洞穴显出他的阴影——而我们必须连他的阴影也一并战胜！”随即在哲学史最震撼的第 125 节《疯子》（Der tolle Mensch，KSA 3:480–482）中，一个疯子在明媚上午提着灯笼跑进市场狂呼“我寻找上帝！”，面对围观世俗无神论者的哄堂嘲笑，疯子猛摔碎灯笼直视他们喊道：“上帝去哪里了？**是我们杀了他——你和我！我们都是他的凶手！**……我们怎么能喝干大海、擦掉地平线、把地球从它的太阳上解开？”最后疯子喃喃“我来得太早了……这件伟大事件还在路上，闪电与雷鸣尚需要时间”，闯入教堂唱起上帝的安魂弥撒。",
+              "editorialPassage": true,
+              "reference": "https://www.nietzschesource.org/eKGWB/FW",
+              "readingNote": {
+                "title": "精读要点：为什么嘲笑疯子的“市集无神论者”同样根本没听懂“上帝已死”？",
+                "summary": "“上帝已死”不是一句轻浮得意的新神学/无神论命题，而是指出支撑西方全部道德、科学真理与意义坐标的绝对根基已轰然塌陷。",
+                "location": "FW §108（KSA 3:467）; §125（KSA 3:480–482）",
+                "closeReading": "海德格尔等名家对 §125 的剖析极深：市集上嘻嘻哈哈的现代世俗者早就自以为是不信教的“启蒙进步派”，却毫无察觉他们依然像习惯引力一样依附着基督教遗留的“普世人道、平等进步、绝对真理与道德良心”——一旦真正支撑这套价值天平的“超感性世界（上帝）”在文化深层失效，整座地球便失去了上下左右方向，正坠入“虚无”（§125）！这也是为什么后来尼采把黑格尔或密尔那种“不要上帝却想照旧保留基督教同情与平等道德”的做法痛斥为不彻底的自欺。",
+                "sources": [
+                  {
+                    "label": "SEP · Friedrich Nietzsche §2",
+                    "url": "https://plato.stanford.edu/entries/nietzsche/"
+                  },
+                  {
+                    "label": "eKGWB · FW §125",
+                    "url": "https://www.nietzschesource.org/eKGWB/FW"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "nietzsche:work:gay-science:sec:amor-fati-recurrence",
+              "kind": "chapter",
+              "name": "第四卷·自我立法、“命运之爱”与永恒轮回试金石（§§276, 335, 341）",
+              "title": "《快乐的科学》第四卷·自我立法、“命运之爱”与永恒轮回试金石（§§276, 335, 341）",
+              "location": "FW §§276–342（重点 §276, §290, §335, §341）；KSA 3:519–571",
+              "text": "第四卷《圣热那亚》展开肯定生命的积极美学与存在论检验。§276《为新年而作》许下毕生核心箴言：“**命运之爱**（Amor fati）：愿这从此成为我的爱！……学会把事物中的必然性看作美——如此我将成为使事物变美之人。某日我只想做一个纯然的肯定者！”§290 提出“给自己的性格赋予风格”（一如伟大艺术克服杂乱赋予形式），§335《物理学万岁》犀利拆解康德“普遍定言命令”为自私傲慢的幻象（每个人行动实际上都独一无二），号召成为“我们自己的创造者”。卷终 §341《最沉重的砝码》（Das grösste Schwergewicht，KSA 3:570）设下思想实验：倘若有个恶魔悄然潜入你最孤寂的深夜说，你此刻与过往所过的生命——每一丝痛苦与每一阵欢愉、每一声叹息——都将以分毫不差的同一序列无数次重演，你究竟会咬牙切齿咒骂这恶魔，还是跪倒感谢它说“你是一位神明，我从未听过比这更神圣的话”？",
+              "editorialPassage": true,
+              "reference": "https://www.nietzschesource.org/eKGWB/FW",
+              "readingNote": {
+                "title": "精读要点：永恒轮回是“宇宙物理学假说”还是“存在肯定伦理试金石”？",
+                "summary": "尽管晚期手稿中偶见尼采试探过能量守恒循环论证，但在生前出版的 §341 与《查拉图斯特拉》中，它本质上是检验你究竟爱不爱自己具体一生的终极存在尺度。",
+                "location": "FW §276, §290, §335, §341（KSA 3:521, 530, 560–564, 570）",
+                "closeReading": "精读 §341 须紧扣那句惊心动魄的反问：“假如那思想（永恒轮回）抓住了你，它就会把你此刻的自己彻底改变，或者把你碾得粉碎！”1）区别于康德问“你的行动准则能否成为普遍自然法”（从抽象他者与普遍规律出发），尼采的“新定言命令”问的是：“**你敢不敢对此时此刻这一个具体生命瞬间说出‘我要它永恒重复无数遍’**？”2）这直接把宗教许诺的来世天国、黑格尔式的历史终局补偿或任何“等将来变好了再活”的逃避彻底封死——生命的意义不许赊账给未来，必须即刻承受自身全部残酷与辉煌的重量。",
+                "sources": [
+                  {
+                    "label": "SEP · Friedrich Nietzsche §6.3",
+                    "url": "https://plato.stanford.edu/entries/nietzsche/"
+                  },
+                  {
+                    "label": "eKGWB · FW §341",
+                    "url": "https://www.nietzschesource.org/eKGWB/FW"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "nietzsche:work:gay-science:sec:book5-fearless-perspectivism",
+              "kind": "chapter",
+              "name": "第五卷·科学“求真意志”的形而上信仰与视角主义（§§343–383）",
+              "title": "《快乐的科学》第五卷·科学“求真意志”的形而上信仰与视角主义（§§343–383）",
+              "location": "FW §§343–383（重点 §343, §344, §354, §374）；KSA 3:573–638",
+              "text": "1887 年增补的第五卷首先在 §343 解释为何听闻“上帝已死”反而如拂晓黎明令自由探险家海面重开；随即便在 §344《我们今天依然虔诚到何种地步》（KSA 3:574–577）投下震撼科学哲学的重磅炸弹——科学绝非无前提！哪怕彻底实证的科学也建立在一项未经检验的道德形而上信条之上：**“真理比其他一切都更有价值，哪怕以生命毁灭或受苦为代价也绝不允许欺骗。”**尼采惊呼：既然自然生命常常正是靠幻象、简化与视角错误得以延续，那么无条件崇拜真理的科学求真意志归根结底竟仍源自柏拉图—基督教“神即真理、真理即神圣”的禁欲信念！随后 §354 将人类“意识”解释为因脆弱必须借助群居语言沟通而产生的表面肤浅网，§374《我们新的无限》（KSA 3:626–627）进一步断言人类智力无力“脱离自身视角去眺望无视角的客观角落”，世界对我们由此敞开为无穷可诠释的透视场。",
+              "editorialPassage": true,
+              "reference": "https://www.nietzschesource.org/eKGWB/FW",
+              "readingNote": {
+                "title": "精读要点：从 §344 到《道德的谱系》第三篇——“客观科学本身是最后的禁欲理想”",
+                "summary": "为什么尼采并非粗糙的相对主义者，却宣称科学自身的“无条件求真意愿”仍然是一笔未清算的神学遗产？",
+                "location": "FW §§343–344, §354, §374（KSA 3:573–577, 590–593, 626–627）",
+                "closeReading": "联系 §344 与 §374 能精准辨清尼采的“视角主义”（Perspectivism）到底主张什么、不主张什么：1）在 §§344 与 354，尼采并不说“一切科学事实都是假的”或“地球围着太阳转只是随便编的故事”；相反，他高度肯定严密的经验语文学与生理学检查方法（§335“物理学万岁”），真正被质疑的是把“不计生命后果的纯客观真理”神圣化为最高绝对目的的**价值预设**；2）在 §374（以及 GM III §12）中，拒绝“无视角的上帝之眼（view from nowhere）”不是否定认识，而是呼吁动用“越多双眼睛、越多不同情感视角去观察同一事物，我们的‘客观性’才越完整丰富”。",
+                "sources": [
+                  {
+                    "label": "SEP · Friedrich Nietzsche §6.2",
+                    "url": "https://plato.stanford.edu/entries/nietzsche/"
+                  },
+                  {
+                    "label": "eKGWB · FW §344",
+                    "url": "https://www.nietzschesource.org/eKGWB/FW"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "nietzsche:work:zarathustra",
           "title": "查拉图斯特拉如是说",
-          "aliases": [],
+          "aliases": [
+            "Also sprach Zarathustra"
+          ],
           "year": "1883–1885",
           "maturity": "guided",
-          "description": "哲理散文诗巨著，通过骆驼—狮子—孩童的精神三变、超人理想与永恒轮回颂扬创造性的生命肯定。",
-          "source": "https://www.gutenberg.org/cache/epub/1998/pg1998-images.html",
+          "description": "拟作宗教预言体散文诗的哲学长卷，借古波斯先知查拉图斯特拉下山传道重演并颠覆《圣经》福音叙事，集中提出骆驼（负重旧道德）—狮子（神圣说不）—孩童（遗忘重来、天真创造）的“精神三变”、克服平庸“末人”的“超人”（Übermensch）理想、生命自我超越以及永恒轮回的醉歌。",
+          "edition": "四卷；KSA 4:9–408",
+          "source": "https://www.nietzschesource.org/eKGWB/Za-I",
+          "catalog": "https://www.gutenberg.org/ebooks/1998",
           "readingNote": null,
           "sections": []
         },
         {
           "id": "nietzsche:work:beyond-good-evil",
           "title": "善恶的彼岸",
-          "aliases": [],
+          "aliases": [
+            "Jenseits von Gut und Böse",
+            "未来哲学序曲"
+          ],
           "year": "1886",
-          "maturity": "guided",
-          "description": "犀利批判哲学家的真理偏见、奴隶道德与现代平庸民主，勾勒“未来哲学”的视角主义与权力意志轮廓。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "尼采自己明确定位为“未来哲学序曲”与理解其思想核心的最佳综合入口。全书九章犀利剖析历代哲学家隐藏在冰冷逻辑推演背后的本能偏见，用“驱力综合的视角主义”拆穿笛卡尔“我思”与因果原子论虚构，并在第 5、9 章正式确立“主人道德 vs 奴隶道德”及欧洲现代平庸民主与高贵等级的批判格局。",
+          "edition": "序言与九章共 296 节及末诗；KSA 5:9–243",
+          "source": "https://www.nietzschesource.org/eKGWB/JGB",
+          "catalog": "https://www.gutenberg.org/ebooks/4363",
+          "readingNote": {
+            "title": "全书导读：用“心理学与语文学”撬动两千年形而上学地基",
+            "summary": "在《善恶的彼岸》中，尼采放弃了《查拉图斯特拉》的先知诗体，重新挥舞精准讽刺的散文手术刀直指康德、斯宾诺莎、笛卡尔与功利主义。",
+            "location": "JGB Vorrede & §§1–296（KSA 5:11–243）",
+            "closeReading": "全书前四章与后五章构成极其清晰的“理论解构 → 道德与政治重估”结构：第一章《论哲学家的偏见》（§§1–23）堪称现代反本质主义与解构认识论的宣言书——直指几乎一切伟大哲学体系都是作者道德本能披上抽象推论外衣的“自我告白”；第二、三章描绘摆脱教条与群氓恐惧、实验性试探价值的“自由精神”与宗教心理学；第五章《道德的自然史》与第九章《什么是高贵》则把焦点聚拢到“主人道德与奴隶道德”的根本分类，为隔年《道德的谱系》奠定完整概念蓝图。",
+            "sources": [
+              {
+                "label": "SEP · Nietzsche's Moral and Political Philosophy",
+                "url": "https://plato.stanford.edu/entries/nietzsche-moral-political/"
+              },
+              {
+                "label": "eKGWB · Jenseits von Gut und Böse",
+                "url": "https://www.nietzschesource.org/eKGWB/JGB"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "nietzsche:work:beyond-good-evil:sec:prejudices-perspectivism",
+              "kind": "chapter",
+              "name": "第 1 章·哲学家的偏见、批判“我思”与权力意志",
+              "title": "《善恶的彼岸》第 1 章·哲学家的偏见、批判“我思”与权力意志",
+              "location": "JGB §§1–23；KSA 5:15–39（并 §36）",
+              "text": "序言玩笑发问：“假设真理是个女人——难道我们没有理由怀疑历来笨拙独断的哲学家不懂得追求女人？”随即第 1 章对真理崇拜发出连环爆破：§1–2 揭穿形而上学“对立价值的迷信”（误以为高级真理绝不可能生发于自私错误或低微生命冲动，于是杜撰超感性彼岸源头）；§4 宣告即使某些最错误的判断（如康德先天综合判断）对生命保存也不可或缺——问题不在真假本身，而在“它促进生命到何种程度”；§6 断定历代伟大哲学其实是哲学家道德意图的自传；§11 辛辣嘲讽康德所谓“靠一种能力（Vermögen）”解释先天综合判断就像喜剧里说鸦片让人睡着只因它有“催眠能力”；§16–19 拆解笛卡尔“我思”为预设过多主词、动作与自由意志同一的民间迷信——思想只是在想（es denkt），并非由主语实体制造；最后在 §23 宣布把“心理学作为一切科学之女王”与权力意志形态学，并在 §36 做著名的宇宙解释实验，把世界一切有机与无机驱力假定为共同的“权力意志”。",
+              "editorialPassage": true,
+              "reference": "https://www.nietzschesource.org/eKGWB/JGB",
+              "readingNote": {
+                "title": "精读要点：第 16–19 节对“我思主体”与“自由意志”的解构如何预告分析哲学与解构主义？",
+                "summary": "尼采把“自由意志”拆解为“下命令的驱力”压倒“服从的驱力”后，事后胜利感错投为单一主体的幻觉；并把所谓原子因果律看作把世界拟人化强加规则的“解释”。",
+                "location": "JGB §§1–23, §36（KSA 5:15–39, 54–55）",
+                "closeReading": "精读第 1 章不可遗漏三项极具现代穿透力的分析：1）**对笛卡尔与叔本华的双重清算**（§§16–19）：所谓“直接确定性”（“我思”或“我意愿”）其实早已偷偷依赖了日常语法的主谓结构（“先有一个‘我’，然后它发动‘思’”），正如物理学家幻想因果有“推动者与受动者”，实则只是我们把身体权力感受投射出去的修辞；2）**康德批判**（§11）：不是真驳斥认识论细节，而是讽刺“仅仅把问题命名成某种神秘先天能力”根本没有解释能力何以合法；3）**第 36 节文本结构**：留意 §36 全段刻意用“假设我们假定……”（Gesetzt, dass…）的实验条件语气提出“权力意志”假说，学界（Clark / Leiter vs Schacht / Deleuze）至今热烈争论它究竟是严格形而上学主张还是纯粹启发式反形而上假说。",
+                "sources": [
+                  {
+                    "label": "SEP · Friedrich Nietzsche §4 & §6.1",
+                    "url": "https://plato.stanford.edu/entries/nietzsche/"
+                  },
+                  {
+                    "label": "eKGWB · JGB §1–23",
+                    "url": "https://www.nietzschesource.org/eKGWB/JGB"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "nietzsche:work:beyond-good-evil:sec:natural-history-morals",
+              "kind": "chapter",
+              "name": "第 5 章·道德的自然史、牛群本能与平等批判",
+              "title": "《善恶的彼岸》第 5 章·道德的自然史、牛群本能与平等批判",
+              "location": "JGB §§186–203；KSA 5:105–128",
+              "text": "第 186 节讥笑包括叔本华、康德在内的欧洲伦理学家自以为在“为道德奠基”，实则无一例外只是老老实实把现成流行欧洲市民偏见神圣化为普遍理性法则，从未敢把各种异域、古代、残酷道德类型并列比较，建立一门冷静的“道德类型学”（Typenlehre der Moral）。§188 提出深刻的自由辩护悖论：世上一切高贵文化、语言、舞蹈与思想纪律的诞生，全靠“长期在同一方向上被迫服从的强制约束”（反驳浪漫无政府式放纵与平庸安逸）。§195–202 辛辣剖析欧洲现代民主主义、功利主义与社会主义不过是基督教“群畜道德”（Herdenmoral）的世俗化余绪——它们只追求消除痛苦、抹平等级差异与人畜无害的安全感，视一切独立卓绝、不肯合群的高贵心灵为邪恶危险（§201–202）；第 203 节因而热烈呼唤“新的哲学家”去扭转人类整体滑向平庸群居动物的退化命运。",
+              "editorialPassage": true,
+              "reference": "https://www.nietzschesource.org/eKGWB/JGB",
+              "readingNote": {
+                "title": "精读要点：如何区分尼采“反平庸大众政治”的贵族文化理想与法西斯极端种族政治的本质对立？",
+                "summary": "尼采痛恨普鲁士民族主义、反犹狂热与国家崇拜（称之为“新偶像”），他推崇的是创造性的“距离感激情”（Pathos der Distanz）与跨国“好欧洲人”。",
+                "location": "JGB §§186–203（KSA 5:105–128，参考第 8 章“民族与祖国” §§240–256）",
+                "closeReading": "精读第 5 章（连同后文 §§240–256）必须清理百年政治史最严重的污名误读：1）尼采鄙视民主平等主义（§202）和英国功利主义（§228：“人并不追求幸福，只有英国人才那样”），靶心在于现代消费舒适和平庸“末人”取消了一切伟大精神冒险与悲剧张力；2）但这与帝国沙文主义风马牛不相及——在同一部书第 8 章，尼采痛斥德国“国家疯癫”和“反犹疯子”（§251 甚至戏谑呼吁“把反犹叫嚣者驱逐出境”），赞颂跨民族通婚造就“好欧洲人”；3）不过当代政治哲学（如 Rawls / Nussbaum）也尖锐质疑其“绝大多数人只充当培养少数伟大天才脚手架”的彻底反平等主义代价。",
+                "sources": [
+                  {
+                    "label": "SEP · Nietzsche's Moral and Political Philosophy §3–4",
+                    "url": "https://plato.stanford.edu/entries/nietzsche-moral-political/"
+                  },
+                  {
+                    "label": "eKGWB · JGB §186–203",
+                    "url": "https://www.nietzschesource.org/eKGWB/JGB"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "nietzsche:work:beyond-good-evil:sec:master-slave-nobility",
+              "kind": "chapter",
+              "name": "第 9 章·“主人道德与奴隶道德”及什么是高贵",
+              "title": "《善恶的彼岸》第 9 章·“主人道德与奴隶道德”及什么是高贵",
+              "location": "JGB §§257–296（重点 §257, §260, §287, §295）；KSA 5:205–240",
+              "text": "第 257 节开篇即宣告人类每一次升华迄今皆归功于等级社会造就的“距离感激情”（Pathos der Distanz）——唯有在心灵内部保持对平庸与高下差异的敏感，自我超越才可能发生。最核心的 §260（KSA 5:208–212）首次系统界定两大道德原型，并强调**即便在同一时代甚至同一颗灵魂之内，两者也常混杂交战**：（1）**主人道德（Herren-Moral）**：价值创造者自身充盈高傲，率先肯定自己的力量、勇武、自我敬重与忠于同侪，把“高贵/卑贱”（gut vs schlecht）等同于高贵自我肯定，对弱小庸劣只怀轻蔑而绝不憎恨；（2）**奴隶道德（Sklaven-Moral）**：出于对强大压迫者的恐惧与深切怀疑，率先把令人畏惧的强者判为“邪恶”（böse），再反向美化温顺、怜悯、怯懦与平等顺从为“善良”（gut），实质上是出于受压抑生命需求的功利防御术。末章以 §§295–296 对诱惑者与哲学之神狄奥尼索斯的深情颂歌以及“文字总把生动正午思想变成发黄秋叶”的感叹收笔。",
+              "editorialPassage": true,
+              "reference": "https://www.nietzschesource.org/eKGWB/JGB",
+              "readingNote": {
+                "title": "精读要点：§260 极容易被漏看的一句关键说明——“两套道德就交织在同一现代灵魂里”",
+                "summary": "“主人”与“奴隶”绝不只是古代罗马与犹太史上的两个封闭社会阶级，更是现代人性内部两股交锋的价值生产方式。",
+                "location": "JGB §§257–262, §287, §295（KSA 5:205–214, 232–240）",
+                "closeReading": "把 §260 读透能免于把尼采庸俗化为暴力崇拜：1）§260 首段即明言“在一切更高更混合的文化中，甚至在同一个人、同一颗灵魂内部，主人道德与奴隶道德都在试图互相调解或直接厮杀”；2）高贵主人之“对自身及强健的自我敬重”（§287）绝非流氓欺负弱者——在主人道德里，真正可耻的是失信于承诺、嫉妒他人和怯懦抱怨（甚至在 §260 强调强者照样会施予怜悯，只是出于充溢之慷慨而非奴隶般的抱团自怜）；3）正是这一精细的双重结构对比，在隔年直接拓展成《道德的谱系》第一篇的宏大论战。",
+                "sources": [
+                  {
+                    "label": "SEP · Nietzsche's Moral and Political Philosophy §2",
+                    "url": "https://plato.stanford.edu/entries/nietzsche-moral-political/"
+                  },
+                  {
+                    "label": "eKGWB · JGB §257–296",
+                    "url": "https://www.nietzschesource.org/eKGWB/JGB"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "nietzsche:work:genealogy-of-morals",
           "title": "道德的谱系",
-          "aliases": [],
+          "aliases": [
+            "Zur Genealogie der Moral",
+            "论道德的谱系"
+          ],
           "year": "1887",
           "maturity": "deep",
-          "description": "尼采最具体系性与影响力的批判名著，直接开创 20 世纪谱系学方法。",
-          "edition": "三篇论战文",
-          "readingNote": null,
+          "description": "尼采结构最严整、论证最犀利且对 20 世纪哲学、心理分析与社会史学影响最深远的名著（作为《善恶的彼岸》的补充阐释）。全书通过三篇长论战文，分别以语文学—心理学—宗教社会学视角剖析“善恶与好坏”的价值倒转、“内疚与惩罚”的残酷内存化以及“禁欲理想”在现代科学与哲学中的隐秘延续，开创影响福柯的现代谱系学方法。",
+          "edition": "序言与三篇论战文；KSA 5:245–412（GM I §§1–17；II §§1–25；III §§1–28）",
+          "source": "https://www.nietzschesource.org/eKGWB/GM",
+          "catalog": "https://www.gutenberg.org/ebooks/52319",
+          "readingNote": {
+            "title": "全书导读：谱系学不是寻找神圣纯净的“原始起源”（Ursprung），而是解剖权力挣扎的“出身”（Herkunft）",
+            "summary": "序言（§6）正式亮明全书总靶心：我们从未追问过“我们的道德价值本身究竟有什么价值？”——倘若“善”反倒成了人类停滞萎缩、丧失最高可能性的症候呢？",
+            "location": "GM Vorrede & Abhandlungen I–III（KSA 5:247–412）",
+            "closeReading": "全书三篇以精密三重奏层层逼近核心：第一篇追索“好/坏”向“善/恶”的颠倒，锁定核心驱动力为无力直接发泄的**怨恨**（ressentiment）；第二篇追问良知、承诺与犯罪惩罚，揭开向内受阻的攻击本能如何咬噬自身酿成**负罪良心**（schlechtes Gewissen）；第三篇追问艺术家、哲学家、祭司、圣徒乃至当代客观科学家为何全都在膜拜否定尘世生命的**禁欲理想**——最后揭开震撼谜底：甚至近代看似最反宗教的无神论“纯真求知科学”，依旧只是同一个禁欲理想的最新变种（III §§23–27）！",
+            "sources": [
+              {
+                "label": "SEP · Nietzsche's Moral and Political Philosophy §1–2",
+                "url": "https://plato.stanford.edu/entries/nietzsche-moral-political/"
+              },
+              {
+                "label": "eKGWB · Zur Genealogie der Moral",
+                "url": "https://www.nietzschesource.org/eKGWB/GM"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "nietzsche:work:genealogy-of-morals:sec:essay1",
               "kind": "chapter",
-              "name": "第一篇·“善与恶”与“好与坏”",
-              "title": "《道德的谱系》第一篇·“善与恶”与“好与坏”",
-              "location": "GM I",
-              "text": "区分贵族自我肯定的“好/坏”与弱者出于怨恨发动的“善/恶”价值倒转，剖析道德评判背后的权力心理起源。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第一篇·“善与恶”与“好与坏”及猛禽羔羊寓言",
+              "title": "《道德的谱系》第一篇·“善与恶”与“好与坏”及猛禽羔羊寓言",
+              "location": "GM I §§1–17；KSA 5:257–289",
+              "text": "迎头痛击斯宾塞等“英国心理学家”把“利他有用”当作“好”之起源的浅薄无历史感臆测（GM I §§1–3），借希腊、拉丁与德语语源考证指出，最初决定“好”（gut / agathos / bonus）的绝非受惠弱者的感激，而是居上位的高贵骑士凭丰沛自豪宣称自己就是“好的”，而把庸碌怯懦的平庸者顺手贬称“坏的”（schlecht，原义仅指朴陋普通，§4）。真正的“道德奴隶起义”始于丧失外在行动报复能力的阶层（经祭司等级引导）因持久**怨恨**（ressentiment）而发动创造性价值翻转（§§7–10）：先给令其痛苦畏惧的强者贴上核心词“**恶**”（böse），然后才把自己这一无害顺从方顺理成章夸耀为“**善**”（gut）！第 13 节留下哲学史著名的“猛禽与小羊”寓言（KSA 5:278–281）：小羊怨恨“猛禽是恶的、而越不像猛禽的小羊越是善的”，这暗中偷偷制造了“闪电背后还有个决定要不要闪的自由主体”的语法虚构——仿佛强者完全有本事选择变成小羊却故意不选！",
+              "editorialPassage": true,
+              "reference": "https://www.nietzschesource.org/eKGWB/GM",
+              "readingNote": {
+                "title": "精读要点：第 13 节“行为背后没有独立施动者”与休谟自我的隔空呼应",
+                "summary": "为什么说“闪电就是它的闪光本身”？因为将“力量”与其“外在表现”剥离开、强加一个负责任的形而上“灵魂主词”，正是弱者制造道德审判的语言陷阱。",
+                "location": "GM I §§4–17（语源 §4–5；怨恨起义 §7–11；猛禽小羊 §13 KSA 5:278–281）",
+                "closeReading": "精读第一篇重点盯牢两条思想主线：1）**怨恨的价值创造性**（§10）：主人评价是自发肯定自己的“Yes”在前、顺便俯瞰低劣“bad”在后；奴隶评价却必须先把他人“邪恶”（No!）树立在先，才间接反推出自己的“善良”，因此弱者道德从骨子里充满对外在敌人的焦虑与复仇幻想（甚至在第 15 节引教父德尔图良想象天堂义人欣赏地狱受刑敌人的“最后审判”）；2）**§13 的语法解构**：正如休谟在内省中找不到承载知觉的实体“自我”，尼采揭破语言把“闪电闪耀”拆成主语（闪电）+ 动词（闪耀）的惯性诱骗了哲学，使弱者可以自欺地把“无力反抗”吹嘘成“仁慈克制自己不报复的自由美德”。",
+                "sources": [
+                  {
+                    "label": "SEP · Friedrich Nietzsche §2",
+                    "url": "https://plato.stanford.edu/entries/nietzsche/"
+                  },
+                  {
+                    "label": "eKGWB · GM I",
+                    "url": "https://www.nietzschesource.org/eKGWB/GM"
+                  }
+                ]
+              }
             },
             {
               "id": "nietzsche:work:genealogy-of-morals:sec:essay2",
               "kind": "chapter",
-              "name": "第二篇·内疚、负罪良心与惩罚",
-              "title": "《道德的谱系》第二篇·内疚、负罪良心与惩罚",
-              "location": "GM II",
-              "text": "追溯承诺能力、债主—债务人关系与残酷记忆，揭示向外受阻的本能如何转向内心啃噬自身，酿成“负罪良心”。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第二篇·承诺、债主债务人与“负罪良心”诞生",
+              "title": "《道德的谱系》第二篇·承诺、债主债务人与“负罪良心”诞生",
+              "location": "GM II §§1–25；KSA 5:291–337",
+              "text": "开篇即惊人发问：“培育一种**能够做出承诺（versprechen）的动物**，这岂不是大自然关于人给自己提出的悖论任务吗？”（GM II §1）人天生具有积极保全心灵安宁的“遗忘力”（Vergesslichkeit）；为了打破遗忘、把人锻造成可靠守约的理性社会成员，整部前史依靠残酷的“记忆术”（只有不停造成剧痛的东西才会留在记忆里：活埋、车裂、石刑、剜肉，§3）。第 4–8 节彻底颠倒康德伦理学，指出道德的“内疚/负罪”（Schuld）最初纯粹脱胎于极其物质的商业词汇“**债务**”（Schulden）！当无力偿债时，债主通过合法折磨债务人肉体获得的残忍快感折抵金钱损失（§§5–6）。直到人类突然被强力国家与和平法律圈进笼子——原本向外发泄的野蛮攻击本能彻底受阻（§16, KSA 5:321–324），“一切不能向外释放的本能全向内转”，野人开始像撞向笼栏的困兽般自我撕咬折磨，遂酿就人类最深重的内在疾病与同时也是最高贵深刻灵魂的起点：**“负罪良心”**（schlechtes Gewissen），并最终被基督教债权神学夸大为永远还清不了的“对上帝原罪之债”（§§19–22）。",
+              "editorialPassage": true,
+              "reference": "https://www.nietzschesource.org/eKGWB/GM",
+              "readingNote": {
+                "title": "精读要点：第 12 节谱系学黄金法则与向内压抑（预告弗洛伊德）",
+                "summary": "第 12 节阐明“事物的起源与其最终用途截然无关”；第 16–22 节则以本能受阻内转机制几乎完整预告了弗洛伊德精神分析的“压抑与超我”。",
+                "location": "GM II §§1–25（重点承诺 §§1–3；债与罪 §§4–8；用途谱系原则 §12；向内转 §§16–22）",
+                "closeReading": "精读第二篇绝不可遗漏两处思想巅峰：1）**GM II §12（KSA 5:313–316）的谱系方法宣言**：全书最核心的方法论警句就在这里——人们（包括达尔文目的论者与英国功利派）总天真地把“惩罚目前的功能（比如教化改造罪犯）”当作最初发明惩罚的原因！尼采指出：一种制度或器官（如眼睛或刑罚）在历史长河中被无数先后占据它的“权力意志”反复重新解释、挪作新用，“整个事物的历史就是一连串前后继起、或多或少独立的征服与重释过程”（§12）——这正是福柯 1971 年名篇直接吸纳的谱系学核心；2）**从负罪感之“疾病如怀孕”**（§19）：尼采并不只骂负罪良心，反而惊叹这病痛“令人充满未来”，因为只有深刻受苦的内心才孕育出复杂艺术与自我超越的伟大张力。",
+                "sources": [
+                  {
+                    "label": "SEP · Nietzsche's Moral and Political Philosophy §2.2",
+                    "url": "https://plato.stanford.edu/entries/nietzsche-moral-political/"
+                  },
+                  {
+                    "label": "eKGWB · GM II",
+                    "url": "https://www.nietzschesource.org/eKGWB/GM"
+                  }
+                ]
+              }
             },
             {
               "id": "nietzsche:work:genealogy-of-morals:sec:essay3",
               "kind": "chapter",
-              "name": "第三篇·禁欲理想意味着什么",
-              "title": "《道德的谱系》第三篇·禁欲理想意味着什么",
-              "location": "GM III",
-              "text": "追问为何否定生命的禁欲理想在艺术、哲学与现代客观科学中长盛不衰：“人宁愿追求虚无，也不愿无所追求。”",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第三篇·禁欲理想意味着什么（科学与客观性透视）",
+              "title": "《道德的谱系》第三篇·禁欲理想意味着什么（科学与客观性透视）",
+              "location": "GM III §§1–28；KSA 5:339–412（重点 §1, §12, §§23–28）",
+              "text": "以极具震撼力的疑问句领起全篇：“禁欲理想意味着什么？”（GM III §1）逐层检视它在各人群身上的截然不同功能：对艺术家（如晚期瓦格纳）它只是一层装饰；对哲学家（从柏拉图到叔本华、康德“无利害美”）它其实是保护沉思独立、不受感官琐事和婚姻纠缠的有利生物条件（§§5–8）；唯独在**禁欲祭司**手里（§§11–20），它化作医治疲惫衰弱群氓的悖论良药——祭司本身也生着病，却用“痛苦全是你自己有罪！”的罪感解释替毫无意义的受苦编出故事，通过激起愧疚激情暂时麻痹虚无痛苦，同时把羊群永久锁在自卑依赖中。终章（§§23–28）骤然转回“我们自由精神以为早就战胜了禁欲理想？错了，现代客观科学与无神论正是它的最高最精微的完成形式！”——只要科学依旧无条件神圣化真理、压抑激情、否定感官诠释价值，它仍在替基督教真理观站岗，直到“求真意志在自身内部自我意识并自行扬弃”（§27）。全书以刺破人心的总结收束（§28, KSA 5:412）：“**人宁愿追求虚无，也不愿无所追求**。”",
+              "editorialPassage": true,
+              "reference": "https://www.nietzschesource.org/eKGWB/GM",
+              "readingNote": {
+                "title": "精读要点：第 12 节“多元眼睛的客观性” vs 康德式/柏拉图式“去身无欲的纯认识”",
+                "summary": "禁欲理想哪怕在彻底世俗的今天依然支配人心，正因为没有任何其他“地球意义新理想”站出来提供比“否定此世求无”更有力的追求目标。",
+                "location": "GM III §§1–28（哲学家 §§5–10；视角主义 §12 KSA 5:364–365；科学与虚无 §§23–28）",
+                "closeReading": "精读第三篇须抓住两大极具穿透力的现代性诊断：1）**GM III §12 经典重塑“客观性”**：尼采嘲笑传统认识论（“无意志的纯认识主体”，如叔本华静观或康德超感性自我）根本是一派自我阉割的荒诞悖论——没有了欲望、关切、视角的“纯眼睛”怎么可能去“看”？真正配得上未来哲学的“客观性”，恰是主动调动并控制越来越多截然不同的情感眼睛去看同一个问题；2）**§28 末句的拯救悖论**：为什么明知禁欲理想在折磨否定肉体生命，人类却死死抓住它几千年不放？因为相比“痛苦完全毫无意义”这种绝对虚无主义，哪怕是一个“我之所以受苦是因为我配受罪、我必须克欲飞升彼岸”的敌视生命理想，**依然赋予了痛苦一种方向与意义**（拯救了意志免于停摆）——唯待能创造“属于大地的新生命肯定价值”，禁欲理想的统治才能真正落幕。",
+                "sources": [
+                  {
+                    "label": "SEP · Friedrich Nietzsche §2 & §6.2",
+                    "url": "https://plato.stanford.edu/entries/nietzsche/"
+                  },
+                  {
+                    "label": "eKGWB · GM III",
+                    "url": "https://www.nietzschesource.org/eKGWB/GM"
+                  }
+                ]
+              }
             }
           ]
+        },
+        {
+          "id": "nietzsche:work:twilight-of-idols",
+          "title": "偶像的黄昏",
+          "aliases": [
+            "Götzen-Dämmerung",
+            "怎样用铁锤哲学"
+          ],
+          "year": "1889（1888完稿）",
+          "maturity": "guided",
+          "description": "尼采在 1888 年崩毁前夕以极高浓度凝练而成的哲学思想总览（副题《或如何用铁锤从事哲学思考》），在“哲学中的理性”“‘真实世界’最终如何变成寓言”六步简史中闪电般清算柏拉图、基督教、康德物自身与实证主义，宣判“伴随真实世界一并废除的，还有虚假表象世界”。",
+          "edition": "序言与十一部分；KSA 6:55–161",
+          "source": "https://www.nietzschesource.org/eKGWB/GD",
+          "catalog": "https://www.gutenberg.org/ebooks/52263",
+          "readingNote": null,
+          "sections": []
         }
       ]
     },
@@ -14978,17 +17029,33 @@ window.philosophyAtlasData = {
       "additionalReference": null
     },
     {
+      "id": "spinoza-hegel",
+      "fromPerson": "spinoza",
+      "toPerson": "hegel",
+      "fromNode": "spinoza:work:ethics:sec:part1",
+      "toNode": "hegel:work:phenomenology:sec:preface",
+      "type": "回应",
+      "note": "黑格尔盛赞“斯宾诺莎主义是一切哲学的必要起点”，但批评其唯一实体缺乏自我否定的主体动力、把一切有限差异消融在无底深渊中，遂在《精神现象学》序言提出“不仅把真实之物表述为实体，而且同样表述为主体”。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/hegel/",
+      "reference": {
+        "label": "黑格尔《精神现象学》序言 §17（GW 9:18）、《逻辑学·本质论》GW 11:376",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
       "id": "kant-hegel",
       "fromPerson": "kant",
       "toPerson": "hegel",
       "fromNode": "kant:work:pure-critique:sec:antinomy",
-      "toNode": "hegel:work:phenomenology",
+      "toNode": "hegel:work:phenomenology:sec:preface",
       "type": "回应",
-      "note": "黑格尔既赞扬康德揭示理性的二律背反，又批判康德惧怕矛盾而退缩到不可知的“物自体”和空洞形式道德，主张通过辩证法与历史伦理生活（Sittlichkeit）克服主客二元分裂。",
+      "note": "黑格尔既赞扬康德揭示理性必然陷入二律背反，又批判康德在《导论》式的认识论恐惧前退缩到不可知的“物自体”和《法哲学》所批判的空洞形式道德，主张通过辩证法与伦理实体克服主客二元分裂。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/hegel/",
       "reference": {
-        "label": "黑格尔《精神现象学》导论、《法哲学原理》§§135–142",
+        "label": "黑格尔《精神现象学》序言与导论 §§73–89（GW 9:53–62）、《法哲学原理》§§135–140",
         "kind": "primary"
       },
       "additionalReference": null
@@ -15074,17 +17141,33 @@ window.philosophyAtlasData = {
       "additionalReference": null
     },
     {
+      "id": "comte-mill",
+      "fromPerson": "comte",
+      "toPerson": "mill",
+      "fromNode": "comte:work:positive-philosophy",
+      "toNode": "mill:work:system-of-logic:sec:book6-moral-sciences",
+      "type": "回应",
+      "note": "密尔自 1841 年起与孔德长期通信，高度吸收其“实证哲学”拒斥形而上本体的经验科学方法并与“逆演绎法”一并写入《逻辑体系》第六卷，随后在《奥古斯特·孔德与实证主义》中严厉驳斥孔德晚期“人道教”的威权主义控制方案。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/comte/",
+      "reference": {
+        "label": "密尔《逻辑体系》6.10（CW VIII:911–930）、《奥古斯特·孔德与实证主义》（1865，CW X）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
       "id": "epicurus-mill",
       "fromPerson": "epicurus",
       "toPerson": "mill",
       "fromNode": "epicurus:work:letters:sec:menoeceus",
-      "toNode": "mill:work:utilitarianism",
+      "toNode": "mill:work:utilitarianism:sec:ch2-higher-pleasures",
       "type": "承接",
       "note": "密尔在《功利主义》第 2 章直接援引伊壁鸠鲁反驳“功利主义是猪的学说”的讥讽，指出从伊壁鸠鲁起快乐主义者便始终将智识、审美与心灵安宁等高级快乐置于纯感官享乐之上。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/mill/",
       "reference": {
-        "label": "密尔《功利主义》第 2 章（1861）对照伊壁鸠鲁《致美诺凯信》131–132",
+        "label": "密尔《功利主义》第 2 章（CW X:209–212）对照伊壁鸠鲁《致美诺凯信》131–132",
         "kind": "primary"
       },
       "additionalReference": null
@@ -15094,13 +17177,13 @@ window.philosophyAtlasData = {
       "fromPerson": "bentham",
       "toPerson": "mill",
       "fromNode": "bentham:work:morals-legislation",
-      "toNode": "mill:work:utilitarianism",
+      "toNode": "mill:work:utilitarianism:sec:ch2-higher-pleasures",
       "type": "师承",
-      "note": "密尔自幼接受父亲詹姆斯·密尔与教父边沁的严格功利主义教育，青年精神危机后修正边沁纯数量快乐观，提出“宁做痛苦的苏格拉底，不做满足的猪”的快乐质量区分。",
+      "note": "密尔自幼接受父亲詹姆斯·密尔与教父边沁的严格功利主义教育，青年精神危机后修正边沁纯数量快乐观，提出“宁做不满足的苏格拉底，不做满足的猪”的快乐质量区分。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/mill/",
       "reference": {
-        "label": "密尔《功利主义》第 2 章、《自传》第 5 章",
+        "label": "密尔《功利主义》第 2 章（CW X:210–214）、《自传》第 5 章（CW I）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -15110,13 +17193,13 @@ window.philosophyAtlasData = {
       "fromPerson": "tocqueville",
       "toPerson": "mill",
       "fromNode": "tocqueville:work:democracy-in-america",
-      "toNode": "mill:work:on-liberty",
+      "toNode": "mill:work:on-liberty:sec:ch1-harm-principle",
       "type": "交往",
-      "note": "密尔为《论美国的民主》撰写两篇长篇书评并与托克维尔长期通信，将托克维尔对“社会舆论多数暴政”的警觉核心吸纳进《论自由》，成为捍卫个性与言论自由的基石。",
+      "note": "密尔为《论美国的民主》撰写两篇长篇书评并与托克维尔长期通信，将托克维尔对“社会舆论多数暴政”的警觉核心吸纳进《论自由》第 1 章，成为以伤害原则捍卫个性与言论自由的基石。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/mill/",
       "reference": {
-        "label": "密尔《论自由》第 1 章与 1835/1840 年《论美国的民主》书评",
+        "label": "密尔《论自由》第 1 章（CW XVIII:219–223）与 1835/1840 年《论美国的民主》书评（CW XVIII）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -15126,13 +17209,13 @@ window.philosophyAtlasData = {
       "fromPerson": "wollstonecraft",
       "toPerson": "mill",
       "fromNode": "wollstonecraft:work:rights-of-woman",
-      "toNode": "mill:work:subjection-of-women",
+      "toNode": "mill:work:subjection-of-women:sec:ch1-subordination",
       "type": "承接",
       "note": "密尔延续并推进了沃斯通克拉夫特以理性平等挑战男性家长制的自由主义女性观，在《妇女的屈从地位》中论证对女性的制度性压制同样扼杀了人类一半的才能与社会进步。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/mill/",
       "reference": {
-        "label": "密尔《妇女的屈从地位》第 1、4 章",
+        "label": "密尔《妇女的屈从地位》第 1、4 章（CW XXI:261–297, 326–340）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -15141,14 +17224,14 @@ window.philosophyAtlasData = {
       "id": "hegel-kierkegaard",
       "fromPerson": "hegel",
       "toPerson": "kierkegaard",
-      "fromNode": "hegel:work:logic",
+      "fromNode": "hegel:work:logic:sec:doctrine-of-being",
       "toNode": "kierkegaard:work:fear-and-trembling",
       "type": "回应",
-      "note": "克尔凯郭尔尖锐讽刺黑格尔打造了宏伟思辨体系宫殿却只能住在旁边的狗舍里；他以亚伯拉罕的信仰之跃与孤立个体的焦虑抉择，捍卫无法被普遍概念和历史辩证法消解的生存真理。",
+      "note": "克尔凯郭尔尖锐讽刺黑格尔打造了宏伟思辨体系宫殿却只能住在旁边的狗舍里，直击《大逻辑》开篇妄图把时间存在运动塞入抽象概念序列的谬误；他以亚伯拉罕的信仰之跃与个体焦虑抉择捍卫不可被系统消解的生存真理。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/kierkegaard/",
       "reference": {
-        "label": "克尔凯郭尔《恐惧与颤栗》《最后的非科学附言》",
+        "label": "克尔凯郭尔《恐惧与颤栗》《最后的非科学附言》批判黑格尔《逻辑学》开端（GW 21:68–70）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -15174,13 +17257,13 @@ window.philosophyAtlasData = {
       "fromPerson": "hegel",
       "toPerson": "marx",
       "fromNode": "hegel:work:phenomenology:sec:master-slave",
-      "toNode": "marx:work:manuscripts-1844",
+      "toNode": "marx:work:manuscripts-1844:sec:hegel-critique",
       "type": "回应",
-      "note": "青年马克思深度消化黑格尔的异化劳动与辩证否定思想，同时批评其头足倒置地把国家与历史归结为绝对精神演化，将辩证法倒转安置在物质生产与阶级实践的现实基础上。",
+      "note": "青年马克思在《1844 年手稿》末节盛赞黑格尔《精神现象学》把劳动理解为人的自我生成过程，同时批评其混淆“对象化”与“异化”、头足倒置地把现实历史归结为绝对精神演化，遂在后续著作中将辩证法倒转安置在物质生产基础上。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/marx/",
       "reference": {
-        "label": "马克思《1844 年经济学哲学手稿》末节、《资本论》第二版跋",
+        "label": "马克思《1844 年经济学哲学手稿》第三手稿末节（MEW 40:568–588）、《资本论》第二版跋（MEW 23:27）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -15189,14 +17272,14 @@ window.philosophyAtlasData = {
       "id": "marx-engels",
       "fromPerson": "marx",
       "toPerson": "engels",
-      "fromNode": "marx:work:german-ideology",
+      "fromNode": "marx:work:german-ideology:sec:premises-production",
       "toNode": "engels:work:anti-duhring",
       "type": "交往",
       "note": "马克思与恩格斯自 1844 年巴黎会面后展开长达四十年的思想与革命合作，合著《德意志意识形态》《共产党宣言》；马克思逝后恩格斯整理出版《资本论》第二、三卷并系统化历史唯物主义。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/marx/",
       "reference": {
-        "label": "《德意志意识形态》（1845–1846）、《共产党宣言》（1848）",
+        "label": "《德意志意识形态》（MEW 3 / MEGA² I/5）、《共产党宣言》（MEW 4）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -15254,13 +17337,13 @@ window.philosophyAtlasData = {
       "fromPerson": "schopenhauer",
       "toPerson": "nietzsche",
       "fromNode": "schopenhauer:work:world-as-will",
-      "toNode": "nietzsche:work:birth-of-tragedy",
+      "toNode": "nietzsche:work:birth-of-tragedy:sec:apollonian-dionysian",
       "type": "回应",
-      "note": "青年尼采奉叔本华为精神导师并借其意志形而上学写出《悲剧的诞生》，但随后彻底反叛叔本华的否定生命与禁欲悲观主义，以“权力意志”“命运之爱”与永恒轮回高扬生命肯定。",
+      "note": "青年尼采奉叔本华为精神导师并借其意志与个体化原则写就《悲剧的诞生》，但随即彻底反叛叔本华的否定生命与禁欲悲观主义，以“权力意志”“命运之爱”与永恒轮回高扬生命肯定。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/nietzsche/",
       "reference": {
-        "label": "尼采《悲剧的诞生》1886 年自我批判尝试、《道德的谱系》第 3 篇",
+        "label": "尼采《悲剧的诞生》§§1–7 及 1886 年自我批判尝试（KSA 1:11–22, 25–57）、《道德的谱系》第 3 篇",
         "kind": "primary"
       },
       "additionalReference": null
@@ -15269,14 +17352,14 @@ window.philosophyAtlasData = {
       "id": "kant-nietzsche",
       "fromPerson": "kant",
       "toPerson": "nietzsche",
-      "fromNode": "kant:work:groundwork",
+      "fromNode": "kant:work:groundwork:sec:sec2",
       "toNode": "nietzsche:work:genealogy-of-morals:sec:essay2",
       "type": "回应",
-      "note": "尼采把康德的无条件义务与“物自体”视为伪装在严谨理性外衣下的基督教奴隶道德与禁欲理想残余，在《道德的谱系》中以历史谱系拆解责任、良知与负罪感的世俗起源。",
+      "note": "尼采把康德的无条件定言命令与“物自体”视为伪装在严谨理性外衣下的基督教奴隶道德与禁欲理想残余，在《道德的谱系》中以债权债务关系与本能内转拆解责任、良知与负罪感的世俗起源。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/nietzsche/",
       "reference": {
-        "label": "尼采《道德的谱系》第 2 篇 §§6–16、《善恶的彼岸》§§5–11",
+        "label": "尼采《道德的谱系》第 2 篇 §§6–16（KSA 5:300–324）、《善恶的彼岸》§§5–11",
         "kind": "primary"
       },
       "additionalReference": null
@@ -15397,14 +17480,30 @@ window.philosophyAtlasData = {
       "id": "marx-lenin",
       "fromPerson": "marx",
       "toPerson": "lenin",
-      "fromNode": "marx:work:capital",
+      "fromNode": "marx:work:gotha",
       "toNode": "lenin:work:state-and-revolution",
       "type": "承接",
-      "note": "列宁系统梳理马克思《法兰西内战》与《哥达纲领批判》的国家学说，结合帝国主义时代俄国革命处境，将马克思主义发展为先锋党组织与无产阶级专政的实践理论。",
+      "note": "列宁系统梳理马克思《法兰西内战》与《哥达纲领批判》的国家与社会主义两阶段学说，结合帝国主义时代俄国革命处境，将马克思主义发展为先锋党组织与无产阶级专政的实践理论。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/marx/",
       "reference": {
-        "label": "列宁《国家与革命》第 1、3 章（1917）",
+        "label": "列宁《国家与革命》第 1、3、5 章（1917）对照马克思《哥达纲领批判》（MEW 19）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "hegel-lenin",
+      "fromPerson": "hegel",
+      "toPerson": "lenin",
+      "fromNode": "hegel:work:logic:sec:doctrine-of-essence",
+      "toNode": "lenin:work:philosophical-notebooks",
+      "type": "承接",
+      "note": "列宁在 1914–1915 年流亡伯尔尼期间逐页研读黑格尔《逻辑学》，在《哲学笔记》中留下名言“不钻研和理解黑格尔的全部逻辑学，就不能完全理解马克思的《资本论》，特别是它的第 1 章”。",
+      "main": false,
+      "source": "https://www.marxists.org/archive/lenin/works/1914/cons-logic/index.htm",
+      "reference": {
+        "label": "列宁《黑格尔〈逻辑学〉一书摘要》（《哲学笔记》，1914–1915）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -15506,6 +17605,22 @@ window.philosophyAtlasData = {
       "additionalReference": null
     },
     {
+      "id": "nietzsche-heidegger",
+      "fromPerson": "nietzsche",
+      "toPerson": "heidegger",
+      "fromNode": "nietzsche:work:gay-science:sec:madman-god-is-dead",
+      "toNode": "heidegger:work:question-technology",
+      "type": "回应",
+      "note": "海德格尔在 1936–1946 年《尼采》讲演与名篇《尼采的话“上帝死了”》中，将尼采的反柏拉图主义、权力意志与价值重估诠释为西方存在遗忘与主体性形而上学的最终完成，从而通向对现代“座架”（Gestell）技术的追问。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/heidegger/",
+      "reference": {
+        "label": "海德格尔《林中路·尼采的话“上帝死了”》（1943）与《尼采》（1961）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
       "id": "frege-wittgenstein",
       "fromPerson": "frege",
       "toPerson": "wittgenstein",
@@ -15557,14 +17672,14 @@ window.philosophyAtlasData = {
       "id": "marx-gramsci",
       "fromPerson": "marx",
       "toPerson": "gramsci",
-      "fromNode": "marx:work:german-ideology",
+      "fromNode": "marx:work:german-ideology:sec:ideology-ruling-class",
       "toNode": "gramsci:work:prison-notebooks:sec:hegemony-civil-society",
       "type": "承接",
-      "note": "葛兰西在《狱中札记》中突破经济基础决定论的机械解读，深入开掘上层建筑与市民社会中的文化领导权（霸权）机制，极大丰富了马克思主义政治哲学。",
+      "note": "葛兰西在《狱中札记》中以《关于费尔巴哈的提纲》为哲学基准（名之“实践哲学”），突破经济基础决定论的机械解读，深入开掘统治阶级观念与市民社会中的文化领导权（霸权）机制。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/gramsci/",
       "reference": {
-        "label": "葛兰西《狱中札记》关于历史集团与实践哲学札记",
+        "label": "葛兰西《狱中札记》关于历史集团与实践哲学札记对照《德意志意识形态》（MEW 3:5–7, 52–54）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -15765,14 +17880,30 @@ window.philosophyAtlasData = {
       "id": "hegel-adorno",
       "fromPerson": "hegel",
       "toPerson": "adorno",
-      "fromNode": "hegel:work:phenomenology",
+      "fromNode": "hegel:work:phenomenology:sec:preface",
       "toNode": "adorno:work:negative-dialectics:sec:non-identity",
       "type": "回应",
-      "note": "阿多诺反叛黑格尔“整体即真理”的肯定性辩证闭环，写下名言“整体即虚假”，将黑格尔辩证法的否定力量反转过来捍卫不被概念吞噬的具体“非同一者”。",
+      "note": "阿多诺针锋相对地反转黑格尔《精神现象学》序言“真理即整体”的肯定性辩证闭环，写下名言“整体即虚假”，将辩证法的否定力量转向捍卫不被概念吞噬的具体“非同一者”。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/adorno/",
       "reference": {
-        "label": "阿多诺《最低限度的道德》§29、《否定的辩证法》导论",
+        "label": "阿多诺《最低限度的道德》§29、《否定的辩证法》导论对照黑格尔《精神现象学》序言 §20",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "hegel-marcuse",
+      "fromPerson": "hegel",
+      "toPerson": "marcuse",
+      "fromNode": "hegel:work:philosophy-of-right:sec:civil-society",
+      "toNode": "marcuse:work:reason-and-revolution",
+      "type": "承接",
+      "note": "马尔库塞在《理性与革命》中系统厘清黑格尔批判市民社会撕裂的“否定哲学”与马克思社会理论的血脉联系，以此粉碎法西斯国家主义对黑格尔法哲学的歪曲征用。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/marcuse/",
+      "reference": {
+        "label": "马尔库塞《理性与革命：黑格尔与社会理论的兴起》（1941）第 1 部第 6 章",
         "kind": "primary"
       },
       "additionalReference": null
@@ -15853,6 +17984,22 @@ window.philosophyAtlasData = {
       "source": "https://plato.stanford.edu/entries/arendt/",
       "reference": {
         "label": "阿伦特《人的境况》第 2 章 §§4–6",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "kant-arendt",
+      "fromPerson": "kant",
+      "toPerson": "arendt",
+      "fromNode": "kant:work:judgment:sec:beautiful-taste",
+      "toNode": "arendt:work:life-of-mind",
+      "type": "承接",
+      "note": "阿伦特晚年在新学院讲授《康德政治哲学讲义》，创造性地从《判断力批判》审美共通感与“设身处地为他人思考的宽广心胸”（§40）中提炼出其未竟的政治判断力理论。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/arendt/",
+      "reference": {
+        "label": "阿伦特《康德政治哲学讲义》（1970）与《精神生活》附录对照康德《判断力批判》§40（Ak. 5:293–296）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -16069,14 +18216,14 @@ window.philosophyAtlasData = {
       "id": "mill-rawls",
       "fromPerson": "mill",
       "toPerson": "rawls",
-      "fromNode": "mill:work:utilitarianism",
+      "fromNode": "mill:work:utilitarianism:sec:ch5-justice",
       "toNode": "rawls:work:theory-of-justice:sec:two-principles",
       "type": "回应",
-      "note": "罗尔斯把古典功利主义作为《正义论》的首要对照靶子，批判其允许牺牲少数人基本自由来换取社会总福利最大化，从而严肃忽视了“人与人之间的独立性”。",
+      "note": "罗尔斯把古典功利主义作为《正义论》的首要对照靶子，虽然肯定密尔在《功利主义》第 5 章力图以社会安全效用保卫正义权利的努力，仍批判功利加总框架允许牺牲少数人基本自由来换取总福利最大化，严肃忽视了“人与人之间的独立性”。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/rawls/",
       "reference": {
-        "label": "罗尔斯《正义论》§§5–6",
+        "label": "罗尔斯《正义论》§§5–6 对照密尔《功利主义》第 5 章（CW X:240–259）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -16149,14 +18296,14 @@ window.philosophyAtlasData = {
       "id": "nietzsche-foucault",
       "fromPerson": "nietzsche",
       "toPerson": "foucault",
-      "fromNode": "nietzsche:work:genealogy-of-morals",
+      "fromNode": "nietzsche:work:genealogy-of-morals:sec:essay2",
       "toNode": "foucault:work:genealogy",
       "type": "承接",
-      "note": "福柯在 1971 年《尼采、谱系学、历史》中明确将尼采式的谱系学吸收为中期方法论，摒弃线性起源叙事，转而追踪真理话语、刑罚制度与道德规范背后的微观权力争夺。",
+      "note": "福柯在 1971 年《尼采、谱系学、历史》中明确接过尼采在《道德的谱系》第 2 篇第 12 节开创的谱系学方法论，摒弃线性起源神话，追踪真理话语、刑罚制度与道德规范背后的权力争夺与重释史。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/foucault/",
       "reference": {
-        "label": "福柯《尼采、谱系学、历史》（1971）",
+        "label": "福柯《尼采、谱系学、历史》（1971）对照尼采《道德的谱系》II §12（KSA 5:313–316）",
         "kind": "primary"
       },
       "additionalReference": null

@@ -12,8 +12,40 @@
   "era": "nineteenth",
   "domain": "politics",
   "maturity": "deep",
-  "summary": "对现代社会科学、政治经济学与全球历史影响最深远的思想家。马克思颠倒黑格尔观念论，从现实物质生产与实践出发创立历史唯物主义，青年时期剖析资本主义下的“劳动异化”，成熟期在《资本论》中系统揭示商品拜物教、剩余价值剥削与资本积累的内在危机。",
+  "summary": "对现代政治哲学、社会学与政治经济学批判影响最深远的思想家。马克思将黑格尔辩证法从“绝对精神”倒置回物质生产与感性实践，青年时期剖析私有制下的四重“劳动异化”，与恩格斯合著清算青年黑格尔派并创立历史唯物主义；成熟期在《资本论》中从商品细胞起步，解剖货币转化为资本、劳动力商品的秘密、剩余价值剥削及暴烈原始积累的历史逻辑。",
+  "scopeNote": "文本流传极需严辨出版性质与合著边界：生前正式刊行要著包括《哲学的贫困》（1847）、《共产党宣言》（1848，与恩格斯合著）、《政治经济学批判》（1859）与《资本论》第一卷（1867）；而《1844 年经济学哲学手稿》（1932 首刊）、《德意志意识形态》（与恩格斯合著未竟手稿，1932 首刊，MEGA² I/5 已还原其散乱草稿面貌）、《1857–1858 年经济学手稿（大纲）》（1939–1941）及《哥达纲领批判》（1891）均为生前未刊稿，《资本论》第二、三卷则系马克思逝世后由恩格斯根据遗稿编定出版（1885、1894）。",
   "source": "https://plato.stanford.edu/entries/marx/",
+  "additionalSources": [
+    {
+      "label": "SEP · Alienation",
+      "url": "https://plato.stanford.edu/entries/alienation/"
+    },
+    {
+      "label": "Marxists Internet Archive · 马克思著作全编",
+      "url": "https://www.marxists.org/archive/marx/works/index.htm"
+    },
+    {
+      "label": "Project Gutenberg · The Communist Manifesto",
+      "url": "https://www.gutenberg.org/ebooks/61"
+    }
+  ],
+  "corpus": {
+    "note": "国际最高权威历史校勘本为国际马克思恩格斯基金会（IMES）主持编纂的《马克思恩格斯全集历史考证版》（Marx-Engels-Gesamtausgabe，简称 MEGA²，1975 年起出版），按四部分编：第一部收著作与手稿（I/2 收《1844 年手稿》，I/5 严格按手稿原貌还原《德意志意识形态》片断），第二部专收《资本论》及其全部准备手稿（II/1–II/15，其中 II/5 为 1867 德文初版、II/10 为 1890 德文四版）。通行标准德文版为柏林 Dietz 版四十一卷《马克思恩格斯全集》（MEW）：MEW 40（补编第 1 卷）收《1844 年手稿》，MEW 3 收《提纲》与《形态》，MEW 4 收《宣言》，MEW 19 收《哥达纲领批判》，MEW 23 收《资本论》第一卷。英文通行 MECW（50 卷），需注意《资本论》第一卷德文原版分七篇 25 章，而恩格斯监译英文版（Moore / Aveling）将第 24 章拆扩为第八篇 8 章（全书八篇 33 章）。",
+    "references": [
+      {
+        "label": "SEP · Karl Marx 主条目",
+        "url": "https://plato.stanford.edu/entries/marx/"
+      },
+      {
+        "label": "Marxists Internet Archive · Works of Karl Marx",
+        "url": "https://www.marxists.org/archive/marx/works/index.htm"
+      },
+      {
+        "label": "Project Gutenberg · Critique of Political Economy",
+        "url": "https://www.gutenberg.org/ebooks/46423"
+      }
+    ]
+  },
   "keywords": [
     "历史唯物主义",
     "劳动异化",
@@ -25,7 +57,7 @@
     {
       "id": "marx:theme:alienation-praxis",
       "title": "劳动异化与实践哲学转向",
-      "guide": "“哲学家们只是用不同的方式解释世界，问题在于改变世界。”在私有制与分工下，本该确证人的类本质的自由劳动反过来异化为统治工人的敌对力量。",
+      "guide": "“哲学家们只是用不同的方式解释世界，问题在于改变世界。”在青年巴黎手稿中，马克思借助黑格尔对象化概念剖析资本主义雇佣劳动的四重异化（产品、活动、类本质、人与人）；随后的《关于费尔巴哈的提纲》更把一切神秘宗教与抽象人性还原为“社会关系的总和”与革命性的感性对象活动（实践）。",
       "workIds": [
         "marx:work:manuscripts-1844",
         "marx:work:german-ideology"
@@ -34,7 +66,7 @@
     {
       "id": "marx:theme:historical-materialism",
       "title": "历史唯物主义与意识形态批判",
-      "guide": "不是意识决定生活，而是现实的生产力与生产关系（经济基础）制约着法律政治上层建筑与社会意识形态，阶级斗争构成历史变迁的现实动力。",
+      "guide": "与恩格斯携手告别德意志思辨哲学幻想，确立“不是意识决定生活，而是生活决定意识”的唯物史观前提：特定历史阶段的生产力与生产关系（交往形式）矛盾运动制约着法律、政治与社会意识形态，“统治阶级的思想在每一时代都是占统治地位的思想”；阶级斗争则是历史形态更迭的现实动力。",
       "workIds": [
         "marx:work:german-ideology",
         "marx:work:manifesto"
@@ -43,90 +75,438 @@
     {
       "id": "marx:theme:capital-fetishism",
       "title": "商品拜物教、剩余价值与资本逻辑",
-      "guide": "透过等价交换的表象，揭示劳动力作为特殊商品创造出超出自身价值的剩余价值；而在商品拜物教中，人与人的社会关系神秘地颠倒表现为物与物的关系。",
+      "guide": "在《资本论》第一卷中采用严密的辩证陈述，从最微小的“商品”二重性出发揭开两重核心秘密：在流通与交换表象上，私人劳动的社会关系以“商品拜物教”形式倒错表现为物与物之间的神秘价格运动；在“生产隐秘场所”内，资本家依等价交换购入特殊的“劳动力”商品，通过无偿占有超出劳动力自身价值创造的剩余价值（绝对与相对剩余价值）完成价值增殖。",
       "workIds": [
         "marx:work:capital"
       ]
+    },
+    {
+      "id": "marx:theme:state-emancipation",
+      "title": "国家批判、无产阶级解放与“自由人联合体”",
+      "guide": "继承早期对黑格尔法哲学“市民社会决定政治国家”的批判，指出近代所谓公民平等“政治解放”并未触动私有财产与金钱异化的“人类解放”；国家本质上常扮演“虚幻共同体”与资产阶级共同事务管理委员会。从《宣言》到《哥达纲领批判》，马克思构想废除迫使人片面隶属分工和雇佣剥削的过渡政治，最终迈向“各尽所能、按需分配”的自由人联合体。",
+      "workIds": [
+        "marx:work:manuscripts-1844",
+        "marx:work:manifesto",
+        "marx:work:capital",
+        "marx:work:gotha"
+      ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "marx:theme:alienation-praxis",
+      "to": "marx:theme:historical-materialism",
+      "label": "科学深化",
+      "note": "1845 年起由诉诸“类本质”的哲学人本异化批判转向立足现实分工、生产力与生产关系的历史唯物主义剖析（学界长期争论此处究竟是断裂还是连续深化）。"
+    },
+    {
+      "from": "marx:theme:historical-materialism",
+      "to": "marx:theme:capital-fetishism",
+      "label": "标本解剖",
+      "note": "历史唯物主义一般方法论在《资本论》中具体落实为对资本主义这一特定历史生产方式内在规律与意识形态拜物教的精密政治经济学批判。"
+    },
+    {
+      "from": "marx:theme:capital-fetishism",
+      "to": "marx:theme:state-emancipation",
+      "label": "变革前提",
+      "note": "揭示资本积累与生产社会化/私人占有之间的结构性危机及无产阶级剥夺史，为推翻虚幻资产阶级国家、重建自由人联合体提供物质依据。"
+    },
+    {
+      "from": "marx:theme:alienation-praxis",
+      "to": "marx:theme:state-emancipation",
+      "label": "解放旨归",
+      "note": "青年时期反对把人压扁为片面商品生产机器、追求感性全面自由发展的理想，始终潜流并重现于成熟期“缩短工作日、迈向自由王国”的解放蓝图中。"
+    }
+  ],
   "works": [
     {
       "id": "marx:work:manuscripts-1844",
       "title": "1844年经济学哲学手稿",
-      "aliases": [],
+      "aliases": [
+        "巴黎手稿",
+        "Economic and Philosophic Manuscripts of 1844"
+      ],
       "year": "1844（1932出版）",
-      "maturity": "guided",
-      "description": "青年马克思最核心的哲学手稿，系统提出劳动产品、劳动过程、类本质及人与人四重异化分析。",
-      "source": "https://www.marxists.org/archive/marx/works/1844/epm/1st.htm",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "二十六岁流亡巴黎期间的马克思首次系统研读亚当·斯密、李嘉图与萨伊后留下的未刊笔记，在政治经济学“国民经济事实”与黑格尔现象学辩证法的激烈碰撞中，提出流传百世的四重异化劳动理论、批判粗陋均贫主义，并从感性物质实践出发清算黑格尔辩证法。",
+      "attribution": "马克思生前未刊个人笔记（1932 年首次整理公开出版）",
+      "edition": "现存第一至三手稿残篇；MEGA² I/2:187–438 / MEW 40:465–588",
+      "source": "https://www.marxists.org/archive/marx/works/1844/epm/index.htm",
+      "catalog": "https://plato.stanford.edu/entries/marx/",
+      "readingNote": {
+        "title": "全书导读：1932 年手稿出土如何彻底改写了 20 世纪马克思主义版图？",
+        "summary": "手稿公开发表后迅速催生“人本主义青年马克思 vs 科学结构主义成熟马克思”的世纪大论战（卢卡奇、马尔库塞、萨特 vs 阿尔都塞）。",
+        "location": "MEGA² I/2 / MEW 40:465–588（第一、三手稿为核心）",
+        "closeReading": "手稿直到 1932 年才以《历史唯物主义与共产主义文献》全本面世，令习惯了“经济决定论教科书”的欧洲知识界震惊地发现一个关注个体异化、感性解放与审美自由的哲学家马克思：1）《第一手稿》后段《异化劳动》借国民经济学自身前提（工人在自己创造的财富面前反而越发廉价贫穷）推出四重异化；2）《第三手稿》探讨私有财产扬弃、金钱颠倒魔力与全面解放的感性人；3）终章正面解剖黑格尔《精神现象学》，既肯定黑格尔把“劳动”理解为人的自我生成过程，又一针见血驳斥其混淆“对象化”与“异化”。阿尔都塞后来激烈宣称 1845 年后存在“认识论断裂”清除了这些费尔巴哈术语，而另一些学者如麦克兰、卢卡奇与科拉科夫斯基则强调异化逻辑在《大纲》与《资本论》拜物教中持续回响。",
+        "sources": [
+          {
+            "label": "SEP · Karl Marx §2",
+            "url": "https://plato.stanford.edu/entries/marx/"
+          },
+          {
+            "label": "SEP · Alienation",
+            "url": "https://plato.stanford.edu/entries/alienation/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "marx:work:manuscripts-1844:sec:estranged-labor",
+          "kind": "chapter",
+          "name": "第一手稿·异化劳动的四重维度与私有财产起源",
+          "title": "《1844年经济学哲学手稿》第一手稿·异化劳动的四重维度与私有财产起源",
+          "location": "MEGA² I/2:363–375 / MEW 40:510–522",
+          "text": "指出资产阶级政治经济学虽从私有财产出发，却从不追问私有财产从何而来，只是把竞争贪欲当作永恒规律。马克思反其道而行，从“工人生产财富越多、自己反而变成越廉价的商品；物的世界增值、人的世界贬值”这一当下事实出发，剖开异化劳动（entfremdete Arbeit）四层递进：（1）**人与劳动产品异化**：创造物作为敌对的异己力量站到工人对面统治工人；（2）**人与劳动生产活动本身异化**：劳动非但不是自由愉悦的自我实现，反而是被迫折磨人的苦役，工人在动物式吃喝睡眠时反觉自由、一进车间便像逃避瘟疫；（3）**人与自身类本质（Gattungswesen）异化**：人本该自由自觉地改造整个自然界、按照美的规律建造世界，异化却把自觉生命活动降格为维持肉体生存的单纯手段；（4）**人与人的相异化**。终了颠覆常识结论：私有财产不是异化劳动的原因，而恰恰是异化劳动必然生出的结果与外在表现（MEW 40:519–521）。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/archive/marx/works/1844/epm/1st.htm",
+          "readingNote": {
+            "title": "精读要点：什么是“类本质”（Gattungswesen）？以及私产与异化的倒果为因",
+            "summary": "马克思吸收费尔巴哈“类本质”概念却赋予其全新的物质实践内涵：人不像蜜蜂那样仅按单一生物尺度造巢，而能自觉自由地按“任何物种的尺度和内在尺度（美）”改造客观世界。",
+            "location": "MEW 40:510–522（四重异化 511–518；私产反推 519–522）",
+            "closeReading": "精读此节要注意两处哲学突破：1）卢梭在《第二论》将不平等与异化归咎于“第一个圈地确立私有制的人”，马克思则在 MEW 40:520 追问得更深——“如果我们把私有财产视作原因，那不过是把待解释的问题又推回远古神话”；真正需要解剖的正是**为什么人会把自己的自由活动拱手异化给非劳动者并生产出私有制关系本身**；2）对“人作为动物与自由存在”的讽刺对比（514–515：“在人的职能中只觉得自己是动物，而在吃喝生殖中反而觉得自己是人”）成为此后全部异化批判理论（从青年卢卡奇到法兰克福学派）最核心的人本尺度。",
+            "sources": [
+              {
+                "label": "SEP · Alienation §2–3",
+                "url": "https://plato.stanford.edu/entries/alienation/"
+              },
+              {
+                "label": "MIA · Estranged Labour",
+                "url": "https://www.marxists.org/archive/marx/works/1844/epm/1st.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "marx:work:manuscripts-1844:sec:private-property-communism",
+          "kind": "chapter",
+          "name": "第三手稿·私有财产与共产主义（驳粗陋平均主义）",
+          "title": "《1844年经济学哲学手稿》第三手稿·私有财产与共产主义（驳粗陋平均主义）",
+          "location": "MEGA² I/2:387–400 / MEW 40:533–546",
+          "text": "严厉警惕两种扭曲共产主义的误区：尤其是把一切人都压平为没有个性、剥夺才能与审美文化、将私有制普遍化为“共同占有全部女性（公妻制）与低等嫉妒均贫”的“粗陋共产主义”（roher Kommunismus，MEW 40:534–535）——那种平均主义其实是对整个文明和人的个性的抽象否定，甚至还远低于私有财产自身的社会分化水平！反之，真正的共产主义是“私有财产即人的自我异化的积极扬弃”，因而是在保留人类全部历史文明财富前提下“人向自身、向社会人的复归”：它是“完成了的自然主义”与“完成了的人道主义”的统一，不仅解放生产分配，而且彻底解放人的一切感官（使眼睛成为人的审美的眼睛、耳朵成为音乐的耳朵），连结自然界与人的感性生活于一体（536–546）。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/archive/marx/works/1844/epm/3rd.htm",
+          "readingNote": {
+            "title": "精读要点：为什么马克思痛斥“嫉妒平均主义”为私有财产的卑劣返祖？",
+            "summary": "1844 年的马克思早已预见并尖锐拒斥那种试图抹杀一切才华、美感与个性差异的“苦行禁欲均贫模式”。",
+            "location": "MEW 40:533–546（粗陋共产主义 534–535；五官解放 539–542）",
+            "closeReading": "此节对于厘清马克思的解放理想至关重要：1）MEW 40:534 指出“粗陋共产主义不过是羡慕与平均欲念的普遍化——想把一切无法作为私有财产为所有人占有的东西（包括高雅文化、才智个性）一概毁灭”，它实际上仍是私有制占有心态的反向幽灵；2）而在 539–542 页著名的“感觉的解放”论中，马克思揭示私有制令人的五官缩水成单一的“拥有感”（只有当我们把画买下来锁进保险柜才算欣赏了它）——消灭资本异化是为了让每个人能真正作为丰富、多面、自由审美的感性存在者去感受世界。",
+            "sources": [
+              {
+                "label": "SEP · Karl Marx §2",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              },
+              {
+                "label": "MIA · Private Property and Communism",
+                "url": "https://www.marxists.org/archive/marx/works/1844/epm/3rd.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "marx:work:manuscripts-1844:sec:hegel-critique",
+          "kind": "chapter",
+          "name": "第三手稿末节·对黑格尔辩证法和整个哲学的批判",
+          "title": "《1844年经济学哲学手稿》第三手稿末节·对黑格尔辩证法和整个哲学的批判",
+          "location": "MEGA² I/2:400–418 / MEW 40:568–588",
+          "text": "青年马克思在哲学方法论上最关键的自我清算篇章。正面批评布鲁诺·鲍威尔等青年黑格尔派只知道拿空洞“自我意识”批判宗教，却从不追问自身对黑格尔辩证法的依附；唯独费尔巴哈奠定了真唯物主义原则（把“人与人的社会关系”设为基本前提），但还不够彻底。随即直面《精神现象学》给予极高评价（574）：黑格尔的伟大之处在于他“把人的自我产生看作一个过程，把对象化看作非对象化、看作外化和这种外化的扬弃”，从而抓住了**劳动的本质——人是自己劳动的结果**！但黑格尔致命的神秘唯心主义谬误在于：他站在现代国民经济学家同一立场，只看见“精神的抽象思维劳动”，于是把“物质对象化”（Vergegenständlichung，人在世界创造外物）直接等同于“异化”（Entfremdung），进而以为只要在“绝对知识”头脑思想中把国家、宗教和私有制重新认作“自我意识的产物”，就算在精神里“扬弃”了现实痛苦（575–587）。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/archive/marx/works/1844/epm/3rd.htm",
+          "readingNote": {
+            "title": "精读要点：区分“对象化”与“异化”——打破黑格尔思想内部的保守和解闭环",
+            "summary": "既然“对象化”是感性人类生存不可或缺的自然表现，那么真正需要消除的不是物质客体性本身，而是特定资本主义关系造成的“异化”。",
+            "location": "MEW 40:568–588（“劳动是人的自我产生” 574；对象化 vs 异化 578–584）",
+            "closeReading": "这一区分堪称马克思走出黑格尔体系的总钥匙：1）在黑格尔处，因为绝对主体本质上是无肉身的“纯思想意识”，任何带有外在感性物质性的对象本身对精神来说都天然带有“陌生他者（异化）”意味，因而最终只能靠思想概念把物性吞并回绝对精神（结果便是国家与宗教在现实里原封不动地照旧存在，只在哲学家脑袋里得到了“思辨和解”，583）；2）马克思以彻底自然主义反击：人是受苦的、有血肉的、感性的对象性存在者，人必须有太阳、食物与他人才能生存（578–579），故**物性对象化不是罪，唯有剥夺性的社会异化才须由现实革命改变**。",
+            "sources": [
+              {
+                "label": "SEP · Karl Marx §2–3",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              },
+              {
+                "label": "MIA · Critique of Hegel's Philosophy in General",
+                "url": "https://www.marxists.org/archive/marx/works/1844/epm/3rd.htm"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "marx:work:german-ideology",
       "title": "德意志意识形态",
-      "aliases": [],
+      "aliases": [
+        "The German Ideology"
+      ],
       "year": "1845–1846（1932出版）",
-      "maturity": "guided",
-      "description": "清算费尔巴哈与青年黑格尔派，首次完整确立历史唯物主义基本原理（并附《关于费尔巴哈的提纲》）。",
-      "attribution": "与恩格斯合著",
-      "source": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01.htm",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "马克思与恩格斯在布鲁塞尔期间合著、旨在同以往哲学信仰清算（“留给老鼠的牙齿去批判”）的手稿群，连同马克思 1845 年春写就的著名《关于费尔巴哈的提纲》一道，标志着“新唯物主义”（历史唯物主义）的正式奠基——以现实物质生产、社会分工与交往形式剖析国家与意识形态起源。",
+      "attribution": "与恩格斯合著（未竟生前未刊手稿；MEGA² I/5 已证通行《费尔巴哈》章系后世编者由散乱草稿拼编而成，附马克思 1845 年《关于费尔巴哈的提纲》）",
+      "edition": "第一卷第一章《费尔巴哈》及第二卷批判施蒂纳等；MEGA² I/5 / MEW 3:5–539",
+      "source": "https://www.marxists.org/archive/marx/works/1845/german-ideology/index.htm",
+      "catalog": "https://plato.stanford.edu/entries/marx/",
+      "readingNote": {
+        "title": "全书导读：历史唯物主义的首部系统草图，以及 MEGA² 的文献学纠偏",
+        "summary": "20 世纪通行编本把“第一卷第一章《费尔巴哈》”塑造成连贯论文，MEGA² I/5 则还原了马克思与恩格斯在批驳鲍威尔、施蒂纳交锋中逐步草创的真实手稿层累。",
+        "location": "MEW 3:5–77（《提纲》及第一卷第一章《费尔巴哈》）/ MEGA² I/5",
+        "closeReading": "全书在布鲁塞尔完成却找不到愿印行的出版商而被“留给老鼠的牙齿”，直到 1932 年由梁赞诺夫和阿多拉茨基首刊；2017 年最终出版的 MEGA² I/5（先行刊行于 2004 年试印本）澄清：传统“《费尔巴哈》章”其实是马克思与恩格斯在写完《圣麦克斯（施蒂纳）》与《圣布鲁诺》后抽出的导论性笔记束，并非一气呵成的完稿专著。尽管如此，这批手稿加上马克思笔记中十一项简明有力的《关于费尔巴哈的提纲》，依然毫无争议地构成了历史唯物主义首次正面奠基。",
+        "sources": [
+          {
+            "label": "SEP · Karl Marx §3",
+            "url": "https://plato.stanford.edu/entries/marx/"
+          },
+          {
+            "label": "MIA · The German Ideology",
+            "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/index.htm"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "marx:work:german-ideology:sec:theses-feuerbach",
+          "kind": "chapter",
+          "name": "关于费尔巴哈的提纲·“改变世界”的实践唯物主义",
+          "title": "《德意志意识形态》附《关于费尔巴哈的提纲》·“改变世界”的实践唯物主义",
+          "location": "MEW 3:5–7（1845 年春笔记，1888 年恩格斯首次发表）",
+          "text": "恩格斯赞誉为“包含着新世界观的天才萌芽的第一个文件”。第 1 条一举跨越旧唯物主义与唯心主义的世纪分裂：从前的一切唯物主义（包括费尔巴哈）主要缺陷在于只从“客体直观形式”去理解事物，而把“能动的方面”拱手让给了抽象发展的唯心主义——唯独立足于“感性的人的活动、即革命的实践（Praxis）”，主客体才获得统一解释。第 3 条破解启蒙教育者悖论（“环境决定人，而教育者本人也必先受教育”）指出环境改变与自我改变只能统一于革命实践；第 6 条提出经典名言：“人的本质不是单个人所固有的抽象物，在其现实性上，它是一切社会关系的总和”（由此把费尔巴哈静止的感性宗教人观还原为历史社会关系）；第 11 条铿锵收尾：“哲学家们只是用不同的方式解释世界，问题在于改变世界。”",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/archive/marx/works/1845/theses/theses.htm",
+          "readingNote": {
+            "title": "精读要点：从 1844 的“类本质”到第 6 条的“社会关系总和”——认识论转向的里程碑",
+            "summary": "第十一条并不是反智地“取消哲学思考”，而是反对德国青年黑格尔派以为“换个词句批判观念就等同于推翻现实压迫”的学院幻觉。",
+            "location": "Theses I–XI（MEW 3:5–7，重点第 1、3、6、8、11 条）",
+            "closeReading": "精读《提纲》须留意恩格斯 1888 年发表时曾作过微调润色（MEGA² 还原了 1845 年笔记本原貌，大体一致但第 11 条原句中多了一个“只是” aber 的语气强化）：1）第 1 条“感性活动”打破了从洛克到费尔巴哈的被动白板反映论，把认识和客观性重新植根于人改造物质环境的能动劳动实践；2）第 6 条直接告别“抽象孤立的人性本质”预设，令现代社会科学（从葛兰西“实践哲学”到布尔迪厄习惯场域）得以将个体置入历史关系网中理解；3）第 8 条“一切社会生活在本质上是实践的”堪称全书方法论核心。",
+            "sources": [
+              {
+                "label": "SEP · Karl Marx §3",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              },
+              {
+                "label": "MIA · Theses on Feuerbach",
+                "url": "https://www.marxists.org/archive/marx/works/1845/theses/theses.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "marx:work:german-ideology:sec:premises-production",
+          "kind": "chapter",
+          "name": "第一章《费尔巴哈》（上）·唯物史观前提与分工演化",
+          "title": "《德意志意识形态》第一章《费尔巴哈》（上）·唯物史观前提与分工演化",
+          "location": "MEW 3:17–48 / MEGA² I/5",
+          "text": "直斥德国思想界以为只要攻击传统宗教、概念和“自由/自我意识”就能动摇地球，犹如以为人不沉没只是因为他从头脑里赶走了“重力观念”（MEW 3:14）。随即铺陈唯一经得起经验核查的唯物史观出发点：“现实的个人、他们的活动和他们的物质生活条件”（20）。人类第一个历史活动就是生产满足吃喝穿住的物质生活资料本身，随之产生新的需要、家庭繁衍以及“一定的共同活动方式”（生产力与交往形式），而语言与意识恰是从人与人交往的迫切需要中诞生的社会产物（29–32）。全段核心分析“分工”（Teilung der Arbeit）：随着城乡分离、体力与脑力劳动分裂，各人专精一面甚至从“上午打猎、下午捕鱼”的想象自由滑入被迫固定在单一职业的异化状态，社会力量反过来如外在盲目命运般压迫个人——由此沿部落、古典奴隶、封建领主至资本主义描绘所有制演替轮廓（22–36）。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01.htm",
+          "readingNote": {
+            "title": "精读要点：“上午打猎、下午捕鱼、傍晚批评”到底是不是浪漫田园乌托邦？",
+            "summary": "MEW 3:33 那段极著名的文字并非复古倒退到前工业乡村，而是讽刺资本主义把人终身焊死在单一窄小工序（异化固定分工）上的反例对比。",
+            "location": "MEW 3:17–48（“物质前提” 20–28；“分工与打猎捕鱼段” 32–36）",
+            "closeReading": "留意这段手稿的两重理论深意：1）“生产力”与“交往形式（Verkehrsform，日后定型为生产关系）”的辩证冲突在此首次成型——每当既有交往方式与法律不再适应扩张的生产力时，旧形式便变成“桎梏”（Fessel）而爆发革命冲突；2）关于“打猎、捕鱼、牧牛与批判”的段落（33），据 MEGA² 手稿笔迹考证，这部分主句由马克思添加插改，旨在对比“强制分工下你不干那单一活计就饿死”的现代奴役与未来自由社会“不受固定职业终身限制”的全面发展自由，并非真要取消现代工业协作。",
+            "sources": [
+              {
+                "label": "SEP · Karl Marx §3.1–3.2",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              },
+              {
+                "label": "MIA · German Ideology Part I",
+                "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "marx:work:german-ideology:sec:ideology-ruling-class",
+          "kind": "chapter",
+          "name": "第一章《费尔巴哈》（下）·意识形态、统治阶级与虚幻共同体",
+          "title": "《德意志意识形态》第一章《费尔巴哈》（下）·意识形态、统治阶级与虚幻共同体",
+          "location": "MEW 3:46–77 / MEGA² I/5",
+          "text": "铸就“意识形态”（Ideologie）批判最经典的命题：如同一切照相机把景物倒立成像，历史唯心主义把现实物质关系头足倒置为观念主导（MEW 3:26）；“统治阶级的思想在每一时代都是占统治地位的思想”——一个阶级既然掌握着物质生产资料，也就同时支配着精神生产资料（出版、教会、学院、国家话语，52）。由于“意识形态家”专司幻想编织之分工，统治阶级不得不把自己的特殊阶级利益粉饰成“全体社会成员的共同利益”，把特定时代的统治秩序说成永恒普遍理性（53–54）。继而在国家学说上提出“虚幻的共同体”（illusorische Gemeinschaft，74）：近代资产阶级国家表面以“人人法律平等”掩盖社会实际分化，实则是联合统治阶级共同镇压与维系私有财产权的独立化外在机关——唯有当无产阶级联合起来掌握世界历史性普遍生产力、消灭阶级本身，“真正的共同体”才在自由结合中取代虚幻国家。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01.htm",
+          "readingNote": {
+            "title": "精读要点：意识形态究竟是“故意撒谎的骗局”，还是结构性“自然倒错认知”？",
+            "summary": "从此处“统治阶级思想”到葛兰西文化领导权（霸权）与阿尔都塞国家意识形态机器，构成了现代批判理论最肥沃的源头。",
+            "location": "MEW 3:46–77（统治阶级思想 52–54；虚幻共同体 74–76）",
+            "closeReading": "精读此段须防范将马克思简化为“阴谋论宣传家”的常见误读：1）统治阶级思想之所以占统治地位，首先不是因为少数阴谋家私下捏造假话骗人，而是社会分工与现实支配关系天然使支配阶级的经验视域成为社会常识，连该阶级自己的意识形态家也真诚深信不疑（52–53）；2）新上升的革命阶级起初往往也确实代表着被旧秩序压迫的广大其余阶层利益，故其普世价值宣言在特定阶段具备一定真理性，直到它确立自身新统治后才日益暴露虚幻（53–54）；3）“虚幻的共同体”对黑格尔国家“普遍伦理代表”做出最彻底的祛魅，并直接触发葛兰西与法兰克福学派对霸权及意识形态机制的深度拓荒。",
+            "sources": [
+              {
+                "label": "SEP · Karl Marx §3.3",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              },
+              {
+                "label": "MIA · German Ideology Part I",
+                "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01.htm"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "marx:work:manifesto",
       "title": "共产党宣言",
-      "aliases": [],
+      "aliases": [
+        "Manifesto of the Communist Party"
+      ],
       "year": "1848",
       "maturity": "guided",
-      "description": "以极具穿透力的历史叙事剖析资产阶级全球化革命性力量、无产阶级形成与阶级解放纲领。",
-      "attribution": "与恩格斯合著",
-      "source": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/",
+      "description": "受正义者同盟（共产主义者同盟）委托起草的划时代政治文献。以凝练磅礴的历史散文剖析资产阶级“把一切等级与神圣光环融化在冷酷现金交易中”、不停开辟世界市场的史诗性革命力量，以及随之催生的现代化无产阶级掘墓人，揭示“每个人的自由发展是一切人的自由发展的条件”。",
+      "attribution": "与恩格斯合著（马克思主要执笔定稿，1848 年 2 月伦敦初版）",
+      "edition": "序言与四章；MEW 4:459–493",
+      "source": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/index.htm",
+      "catalog": "https://www.gutenberg.org/ebooks/61",
       "readingNote": null,
       "sections": []
     },
     {
       "id": "marx:work:capital",
       "title": "资本论（第一卷）",
-      "aliases": [],
+      "aliases": [
+        "Das Kapital, Band I",
+        "政治经济学批判"
+      ],
       "year": "1867",
       "maturity": "deep",
-      "description": "政治经济学批判的巅峰巨著，从“商品”这一细胞形态出发，步步严密解剖货币、资本总公式、剩余价值生产与原始积累。",
-      "edition": "全七篇二十五章",
-      "readingNote": null,
+      "description": "政治经济学批判的科学巅峰，马克思生前唯一亲自修订出版的《资本论》正卷（第二、三卷由恩格斯于 1885、1894 年整理遗稿刊行）。全书从资本主义社会财富最微小的“商品”细胞出发，采用严密的抽象上升到具体的辩证叙述法，步步揭开货币转化为资本、劳动力商品买卖、绝对与相对剩余价值生产以及血腥“原始积累”的完整运动规律。",
+      "edition": "德文原版全七篇 25 章（MEGA² II/5–II/10 / MEW 23）；英译本（Moore / Aveling）分八篇 33 章",
+      "source": "https://www.marxists.org/archive/marx/works/1867-c1/index.htm",
+      "catalog": "https://plato.stanford.edu/entries/marx/",
+      "readingNote": {
+        "title": "全书导读：为什么《资本论》不从历史起源或“资本”讲起，却偏偏从最抽象的“商品”开篇？",
+        "summary": "在《第二版跋》中，马克思区分了“研究方法”（从大量经验史料出发）与“叙述方法”（从简单抽象细胞重构出具体整体），并声明自己公开以黑格尔那位“大思想家的学生”自居。",
+        "location": "MEW 23:11–28（序言与跋）；全七篇（德版 Ch. 1–25 / 英版 Ch. 1–33）",
+        "closeReading": "精读第一卷须掌握两大构思线索：1）**从流通假象深入生产秘密再回到历史**：第 1 篇看似只在谈公平的市场商品与货币交换，第 2 篇证明流通过程绝不能凭空变出新价值，第 3–6 篇于是伴随标牌“闲人莫入”深入工厂内部，揭露唯一创造价值的“劳动力”使用与剥削，最后第 7 篇（英版第 8 篇）在“所谓原始积累”中戳穿一切田园历史谎言；2）**德版与英版分章差异**：德文原版第 7 篇第 24 章（含 7 节）加上第 25 章《现代殖民理论》，在恩格斯审校的英文版中独立抽出为第 8 篇第 26–33 章——核查引证时务必留意两套章号对应。",
+        "sources": [
+          {
+            "label": "SEP · Karl Marx §4–5",
+            "url": "https://plato.stanford.edu/entries/marx/"
+          },
+          {
+            "label": "MIA · Capital Vol. I",
+            "url": "https://www.marxists.org/archive/marx/works/1867-c1/index.htm"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "marx:work:capital:sec:fetishism",
           "kind": "chapter",
-          "name": "第一篇第一章·商品拜物教",
-          "title": "《资本论（第一卷）》第一篇第一章·商品拜物教",
-          "location": "第一卷第一章第4节",
-          "text": "揭示商品价值并非自然物性，而是私人劳动社会关系的隐秘折射；在市场交换中，人与人的关系呈现出物与物关系的虚幻外形。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第一篇第一章·商品二重性与商品拜物教",
+          "title": "《资本论（第一卷）》第一篇第一章·商品二重性与商品拜物教",
+          "location": "MEW 23:49–98（德版/英版 Ch. 1；拜物教 §4 MEW 23:85–98）",
+          "text": "开篇即剖开商品体“使用价值”（满足某种具体需求的自然有用性）与“交换价值/价值”的二重性，追问上衣与麻布这两种物理质料截然不同之物凭什么按固定比例交换？抽去一切具体有用属性后，它们共同剩下的唯独是“无差别人类抽象劳动的凝结”，价值量由“社会必要劳动时间”决定（52–55），这正呼应具体有用劳动与抽象一般劳动的“劳动二重性”（56–61）。最为深邃的第 4 节《商品的拜物教性质及其秘密》（85–98）破开商品看似平淡无奇的神秘外衣：在彼此孤立、又通过市场发生联系的私人生产体系中，生产者互不照面，各自私人劳动的社会性质唯有在交换瞬间通过**物品之间价格比例的波动**才能间接显现——于是**人与人之间的社会关系在众人眼中幽灵般地颠倒表现为物与物之间的自然社会属性**（“不是他们没有意识到这一点，而是他们不知不觉地这样做了”）。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+          "readingNote": {
+            "title": "精读要点：拜物教不是心理错觉，而是“真实颠倒的社会存在结构”",
+            "summary": "“商品拜物教”（Warenfetischismus）既承接早期异化逻辑，又推进到严密的政治经济学结构分析——哪怕工人和资本家识破了秘密，只要仍在市场交换中，价格波动依然实际统治着他们的生计。",
+            "location": "MEW 23:49–98（商品与劳动二重性 49–61；拜物教 §4 85–98）",
+            "closeReading": "精读 Ch. 1 §4 须把握三大关键：1）拜物教并非宗教神棍灌输给愚民的假意识，而是商品生产下“客观的思想形式”——在市场里，产品确实独立于生产者意图自主涨跌决定厂矿倒闭和工人失业，“人与人的社会关系”真的只能以“物与物的关系以及人之间物的关系”（MEW 23:87）出现！2）对照鲁滨逊孤岛、中世纪农奴人身依附与未来“自由人联合体”（90–94），突显只有在商品经济下劳动才隐身于价签之后；3）卢卡奇《历史与阶级意识》正是从这十几页出发提炼出震动 20 世纪欧陆哲学的“物化”（Verdinglichung）理论。",
+            "sources": [
+              {
+                "label": "SEP · Karl Marx §5.1",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              },
+              {
+                "label": "MIA · Capital Ch. 1",
+                "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "marx:work:capital:sec:money-labor-power",
+          "kind": "chapter",
+          "name": "第二篇第 4–6 章·资本总公式与劳动力商品的秘密",
+          "title": "《资本论（第一卷）》第二篇第 4–6 章·资本总公式与劳动力商品的秘密",
+          "location": "MEW 23:161–191（德版/英版 Part II Ch. 4–6）",
+          "text": "对比简单商品流通“W—G—W”（商品—货币—另一商品，为买而卖，目的在于消费具体使用价值）与资本流通总公式“G—W—G'”（货币—商品—更多货币，为卖而买，目的在于无止境的价值增殖 ΔG，MEW 23:161–170）。然而第二章第 5 节立下一道看似无解的逻辑悖论（170–180）：纯粹等价交换决不可能生出额外价值；就算买卖双方互相加价欺诈，一方多赚的恰是另一方亏损的，全社会总价值一分未增！于是第 6 节揭晓全部资本主义的枢轴秘密（181–191）：**“资本必须既在流通中产生，又不在流通中产生。”**货币所有者必须在市场上恰好撞见一种奇妙的特殊商品——其本身的使用价值恰好就是价值的源泉，这就是活人的“劳动力”（Arbeitskraft）。但劳动力成为商品并不天然存在，它以历史造就的“双重自由”工人为前提（183）：一方面他在法律上自由支配自己人身、非奴隶农奴；另一方面他又“自由”得一无所有，彻底丧失生产资料，不得不按日出卖劳动能力——于是走入“自由、平等、财产与边沁”的市场大门后，双方脸上立刻显出剥削者与被剥削者的真实神情（189–191）。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/archive/marx/works/1867-c1/ch04.htm",
+          "readingNote": {
+            "title": "精读要点：从“劳动”（Arbeit）到“劳动力”（Arbeitskraft）——马克思超越斯密与李嘉图的一跃",
+            "summary": "古典政治经济学说资本家购买“劳动”付给工资，顿时陷于价值矛盾；马克思精准区分“劳动（价值创造活动本身）”与“劳动力（人的工作潜能）”一举解套。",
+            "location": "MEW 23:161–191（资本总公式 Ch. 4；矛盾 Ch. 5；劳动力买卖 Ch. 6）",
+            "closeReading": "第 4–6 章在理论逻辑上堪称全书最犀利的反转：1）如果资本家买的真是“12 小时活劳动本身”，依等价交换他就必须把 12 小时创造的全部价值付给工人，利润便无从产生（或违背等价原则）；2）事实上资本家按等价买下的是工人一整天的“劳动力”（其价值等于维持工人及其家庭再生产所必需的生活资料价值，譬如只需 6 小时社会劳动即可生产出）；一旦进入工厂消费这种使用价值，工人却被命令工作 10 或 12 小时，中间多出的无酬劳动时间便完全依法合乎市场契约地化为“剩余价值”！这解释了为什么资本主义剥削表面上完全符合“自由平等交换正义”。",
+            "sources": [
+              {
+                "label": "SEP · Karl Marx §5.2",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              },
+              {
+                "label": "MIA · Capital Ch. 4–6",
+                "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch04.htm"
+              }
+            ]
+          }
         },
         {
           "id": "marx:work:capital:sec:surplus-value",
           "kind": "chapter",
-          "name": "第三至四篇·绝对与相对剩余价值",
-          "title": "《资本论（第一卷）》第三至四篇·绝对与相对剩余价值",
-          "location": "第一卷第5–15章",
-          "text": "深入工厂这一“生产隐秘场所”，剖析工作日延长、机器大工业与劳动从属资本如何源源不断榨取剩余价值。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第三至五篇·绝对与相对剩余价值及机器大工业",
+          "title": "《资本论（第一卷）》第三至五篇·绝对与相对剩余价值及机器大工业",
+          "location": "MEW 23:192–556（德版 Ch. 5–16 / 英版 Ch. 7–18）",
+          "text": "深入车间“劳动过程与价值增殖过程”（德 Ch. 5 / 英 Ch. 7），严格区分仅把自身原有价值转移到新产品中的“不变资本 c”（厂房、机器、原料）与在生产中不仅再生产自身等价且产出剩余价值的“可变资本 v”（雇佣劳动力，MEW 23:214–225），并以剩余价值率 m/v 精确刻画剥削程度。第三篇第 8 章（英 Ch. 10）《工作日》以大量英国工厂视察官调查档案展示资方与劳方围绕“在物理生理极限之内争夺每天究竟工作 8 小时还是 16 小时”的残酷阶级斗争——“在平等的权利之间，强力起决定作用”（249）。当法定缩短工作日受阻或劳工反抗加剧后，第四篇揭示资方转而通过“协作—工场手工业分工—机器和大工业”（德 Ch. 11–13 / 英 Ch. 13–15）革新生产力、压低工人生活资料价值以缩短必要劳动时间，榨取“相对剩余价值”，致使活劳动在客观体系中彻底变成巨大自动机器的单纯附属器官（形式吸纳迈向实质吸纳）。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+          "readingNote": {
+            "title": "精读要点：“在平等权利之间，强力决定”以及劳动对资本的“形式从属 vs 实质从属”",
+            "summary": "为什么资本家与工人同样援引商品交换法权（买方求充分消费所购劳动力 vs 卖方求保护自身耐久生命），却必然爆发政治斗争？",
+            "location": "MEW 23:192–556（重点 c/v 区分 Ch. 6–8；工作日斗争 Ch. 8/10；机器大工业 Ch. 13/15）",
+            "closeReading": "精读这三篇须留心两重深刻洞见：1）《工作日》一章绝不是枯燥史料堆积，而是一记精准法哲学反讽——依据纯市场契约逻辑，买方要求压榨满每天 16 小时、卖方要求限制为 10 小时以不至提前折寿，双方同样依据“商品交换法”，没有任何纯市场公式能算出“公正的工作日长度”，结果全凭社会阶级力量对比写进议会《工厂法》；2）大工业不仅提高效率，还把原本掌握在手艺工匠脑手里的知识、技巧彻底物化剥离到蒸汽机器体系之中，令工人从“在原有手艺方式下受资本指挥（形式从属）”堕落为“连劳动节奏与肉体动作都由机器设计支配（实质从属）”。",
+            "sources": [
+              {
+                "label": "SEP · Karl Marx §5.2–5.3",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              },
+              {
+                "label": "MIA · Capital Ch. 7–15",
+                "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm"
+              }
+            ]
+          }
         },
         {
           "id": "marx:work:capital:sec:primitive-accumulation",
           "kind": "chapter",
-          "name": "第七篇第24章·所谓原始积累",
-          "title": "《资本论（第一卷）》第七篇第24章·所谓原始积累",
-          "location": "第一卷第24章",
-          "text": "戳破古典经济学关于勤俭致富的田园神话，用圈地运动与殖民掠夺史揭示资本来到世间“从头到脚每个毛孔都滴着血和肮脏的东西”。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第七篇第 24 章·所谓原始积累与剥夺史",
+          "title": "《资本论（第一卷）》第七篇第 24 章·所谓原始积累与剥夺史",
+          "location": "MEW 23:741–791（德版 Ch. 24；英版 Part VIII Ch. 26–32）",
+          "text": "第七篇（英版单列第八篇）以极具历史穿透力的反讽笔法戳破亚当·斯密等古典经济学家的“原罪式田园神话”（仿佛远古分成两帮人，一帮勤劳节俭、一帮懒惰挥霍，于是积累出资本与无产者，MEW 23:741–744）。马克思指出真正的“原始积累”绝非和平储蓄，而是一场“用血与火的文字载入人类编年史”的**暴力剥夺过程**——强迫直接生产者（农民）与土地等生产资料彻底分离！以英国“羊吃人”圈地运动、宗教改革掠夺教会地产、血腥《惩治流浪汉法》（鞭打、烙印、绞死被迫离开土地却找不到工作的流民）以及海外殖民奴隶贸易、国债与保护关税制度为铁证，马克思刻下千古名句：“资本来到世间，从头到脚，每个毛孔都滴着血和肮脏的东西”（788）。结尾（德 Ch. 24 §7 / 英 Ch. 32）勾勒资本主义积累的否定之否定趋势：生产资料高度社会化与资本集中不断撞碎私有制外壳，“剥夺者就要被剥夺了”（791）。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/archive/marx/works/1867-c1/ch26.htm",
+          "readingNote": {
+            "title": "精读要点：“原始积累”只发生在史前阶段，还是持续伴随资本主义全球扩张？",
+            "summary": "马克思在致俄国《祖国纪事》信及当代地理政治学者（如大卫·哈维“剥夺性积累”）中，持续修正对本章历史单线宿命论的误读。",
+            "location": "MEW 23:741–791（圈地 744–761；血腥立法 761–770；殖民与历史趋势 777–791）",
+            "closeReading": "精读本章有两项极其重要的文本辨正：1）德文版与英译版对照：英文版将德版第 24 章的七个小节拆成独立第 26 至 32 章，因此英文文献说“Ch. 26 The Secret of Primitive Accumulation”与“Ch. 32 Historical Tendency”正指中文/德文版第 24 章首尾两节；2）**警惕单线历史决定论误读**：1877 年马克思在给《祖国纪事》编辑部的信中明确抗议把他在本章中对“西欧资本主义起源的历史概述”彻底变成一切民族必须照搬的“一般历史哲学万应灵药”——这为他晚年探索俄国农村公社能否跨越“卡夫丁峡谷”以及后世罗莎·卢森堡与哈维关于“持续掠夺非资本主义边缘空间”的理论留下宝贵空间。",
+            "sources": [
+              {
+                "label": "SEP · Karl Marx §5.4",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              },
+              {
+                "label": "MIA · Capital Part VIII Ch. 26",
+                "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch26.htm"
+              }
+            ]
+          }
         }
       ]
+    },
+    {
+      "id": "marx:work:gotha",
+      "title": "哥达纲领批判",
+      "aliases": [
+        "Critique of the Gotha Programme"
+      ],
+      "year": "1875（1891发表）",
+      "maturity": "guided",
+      "description": "马克思晚年针对德国工人党合并草案的逐条犀利批注，驳斥“劳动是一切财富的源泉”与“不折不扣的劳动所得”等拉萨尔主义口号，首次清晰区分未来社会的两个发展阶段（形式上仍遵循资产阶级法权的按劳分配 vs “各尽所能、按需分配”高级阶段）及过渡时期的无产阶级专政国家定位。",
+      "attribution": "马克思生前未刊批注，1891 年由恩格斯首次发表",
+      "edition": "四部分批注；MEW 19:11–32",
+      "source": "https://www.marxists.org/archive/marx/works/1875/gotha/index.htm",
+      "catalog": "https://plato.stanford.edu/entries/marx/",
+      "readingNote": null,
+      "sections": []
     }
   ]
 }

@@ -12,8 +12,44 @@
   "era": "modern",
   "domain": "epistemology",
   "maturity": "deep",
-  "summary": "近代西方哲学的总枢纽与“哥白尼式革命”发动者。康德在理性主义独断与休谟经验怀疑的夹缝中，论证不是知识符合对象，而是经验对象必须符合人类感性与知性的先天形式；由此为科学知识确立普遍必然性，为思辨理性划定界限，并在实践领域高扬绝对自主的道德律与人类尊严。",
+  "summary": "近代西方哲学的总枢纽与“哥白尼式革命”发动者。面对莱布尼茨—沃尔夫学派理性主义独断与休谟因果怀疑的双重危机，康德论证不是人类认知去符合自在对象，而是经验对象必须符合人类感性与知性的先天形式；借此为数学与自然科学确立普遍必然性，把思辨理性严格限制于现象界从而为道德自由留出地盘，最终在实践理性自律与判断力合目的性中重建理性的统一尊严。",
+  "scopeNote": "早期（约 1747–1770）受牛顿物理学与莱布尼茨—沃尔夫学派塑造，1770 年拉丁文《就职论文》（Ak. 2:385–419）首次区分感性与理智，随后历经“沉默十年”；1781–1790 年三大批判与《奠基》确立先验观念论大厦，晚期进一步延伸至《纯然理性界限内的宗教》（1793）、《论永久和平》（1795）与《道德形而上学》（1797）。",
   "source": "https://plato.stanford.edu/entries/kant/",
+  "additionalSources": [
+    {
+      "label": "SEP · Kant's Transcendental Idealism",
+      "url": "https://plato.stanford.edu/entries/kant-transcendental-idealism/"
+    },
+    {
+      "label": "SEP · Kant's Moral Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-moral/"
+    },
+    {
+      "label": "SEP · Kant's Aesthetics and Teleology",
+      "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+    },
+    {
+      "label": "SEP · Kant's Social and Political Philosophy",
+      "url": "https://plato.stanford.edu/entries/kant-social-political/"
+    }
+  ],
+  "corpus": {
+    "note": "国际学界通用普鲁士/柏林—勃兰登堡科学院版《康德全集》（Kants gesammelte Schriften，简称 Ak. 或 AA，1900 年起出版）卷号与页码引证；唯有《纯粹理性批判》照惯例并列 1781 年第一版（A 版，部分见 Ak. 4:1–252）与 1787 年第二版（B 版，Ak. 3）原版页码。其余要著分布如下：《未来形而上学导论》Ak. 4:253–383、《道德形而上学奠基》Ak. 4:385–463、《实践理性批判》Ak. 5:1–163、《判断力批判》Ak. 5:165–485、《道德形而上学》Ak. 6:203–493、《论永久和平》Ak. 8:341–386。英文标准全译为剑桥版康德全集（Guyer / Wood 主编），中文通行李秋零九卷本全集与邓晓芒译注三大批判。",
+    "references": [
+      {
+        "label": "SEP · Immanuel Kant 主条目",
+        "url": "https://plato.stanford.edu/entries/kant/"
+      },
+      {
+        "label": "Early Modern Texts · Kant 著作精译",
+        "url": "https://www.earlymoderntexts.com/authors/kant"
+      },
+      {
+        "label": "SEP · Kant and Hume on Causality",
+        "url": "https://plato.stanford.edu/entries/kant-hume-causality/"
+      }
+    ]
+  },
   "keywords": [
     "先验观念论",
     "先天综合判断",
@@ -25,7 +61,7 @@
     {
       "id": "kant:theme:transcendental-aesthetic",
       "title": "先天综合判断与先验感性论",
-      "guide": "以“先天综合判断何以可能”为核心总问，论证空间与时间不是物自身的客观属性或经验抽象，而是人类感性直观的先天纯形式，由此奠定数学的普遍必然性。",
+      "guide": "针对经验论难以提供必然性、分析命题又不能扩展新知的困境，康德将理论哲学总问题归结为“先天综合判断如何可能”。先验感性论论证空间与时间既非莱布尼茨的关系秩序，亦非牛顿的绝对容器或经验抽象，而是人类感性接受表象的先天直观纯形式，由此奠定几何与算术的普遍必然性。",
       "workIds": [
         "kant:work:pure-critique",
         "kant:work:prolegomena"
@@ -34,7 +70,7 @@
     {
       "id": "kant:theme:categories-causality",
       "title": "知性范畴、先验演绎与因果律",
-      "guide": "正面回应休谟因果怀疑：唯有依靠先验统觉（“我思”）与十二范畴对经验杂多的综合，客观自然与时间次序才成为可能，因果律正是经验本身得以成立的先天规则。",
+      "guide": "正面回应休谟因果怀疑：“直观无概念则盲，概念无直观则空。”唯有通过先验统觉（“我思必须能伴随一切表象”）的统一综合与十二纯知性范畴，杂多感性材料才得以结合为客观自然经验；第二类比更进一步证明，正因为因果规则规定了知觉先后次序的不可逆性，客观事件的时间进程才得以辨认。",
       "workIds": [
         "kant:work:pure-critique",
         "kant:work:prolegomena"
@@ -42,16 +78,16 @@
     },
     {
       "id": "kant:theme:limits-antinomy",
-      "title": "现象与物自身及纯粹理性界限",
-      "guide": "划分可知的现象界与不可知的物自身；当理性越出经验界限追问灵魂、宇宙整体与上帝时，必然陷入二律背反与先验幻相——限制知识正是为了给道德自由留出地盘。",
+      "title": "现象与物自身、二律背反与理性界限",
+      "guide": "严格划定人类知识可达的“现象”（appearances）与不可认识但可思想的“物自身”（things in themselves），引发学界“双对象说”与“双视角说”的持久争论。先验辩证论揭示：当理性越出经验界限追问灵魂实体、宇宙整体与上帝实存时，必然陷于悖论、二律背反与先验幻相；然而这些理念具有不可或缺的“范导性”功能，且限制思辨知识正是为道德自由保留空间。",
       "workIds": [
         "kant:work:pure-critique"
       ]
     },
     {
       "id": "kant:theme:categorical-imperative",
-      "title": "定言命令、道德自律与人性目的",
-      "guide": "道德价值不系于功利后果或感性偏好，而系于出于义务的善良意志；理性存在者通过定言命令自我立法，并永远把人性当作目的本身而非单纯手段。",
+      "title": "善良意志、定言命令、理性事实与实践公设",
+      "guide": "道德的根据绝不在于幸福后果或神意赏罚，而在于纯粹实践理性的自律立法——出于义务的善良意志与以“普遍法则”“人性目的”与“目的王国”表述的定言命令。至《实践理性批判》，康德改以道德律作为不可推演的“理性事实”来反向确证自由（自由是道德律的存在根据，道德律是自由的认识根据），并在实践辩证论中为“德福一致的至善”提出灵魂不朽与上帝存在的理性实践公设。",
       "workIds": [
         "kant:work:groundwork",
         "kant:work:practical-critique"
@@ -60,7 +96,7 @@
     {
       "id": "kant:theme:judgment-politics",
       "title": "审美无利害、自然合目的性与永久和平",
-      "guide": "以反思判断力在自然必然与道德自由之间架起桥梁（美即无利害的普遍愉悦），并在历史政治中勾勒共和宪制与国际联盟通向永久和平的法权图景。",
+      "guide": "面对自然法则与自由法则之间的“不可逾越的鸿沟”，《判断力批判》提出反思判断力及其“自然合目的性”原则：在审美领域，美是想象力与知性自由游戏引起的无利害普遍愉悦，崇高则反照理性凌驾感官有限性的道德尊严，美由此成为“德性的象征”；在有机生命领域，有机体被迫以“自然目的”之范导理念理解。在历史政治领域，康德以国内共和宪制、自由国家联盟与世界公民权勾勒通向永久和平的法权纲领。",
       "workIds": [
         "kant:work:judgment",
         "kant:work:peace"
@@ -72,19 +108,25 @@
       "from": "kant:theme:transcendental-aesthetic",
       "to": "kant:theme:categories-causality",
       "label": "认识综合",
-      "note": "感性直观提供时空中的杂多材料，知性范畴将其综合为客观经验对象。"
+      "note": "先验感性论提供时空纯直观与杂多材料，先验逻辑则阐明知性如何借统觉与范畴将其综合为客观自然法则。"
     },
     {
       "from": "kant:theme:categories-causality",
       "to": "kant:theme:limits-antinomy",
       "label": "界限划定",
-      "note": "范畴仅限于经验之内合法使用，一旦超验使用即触发理性二律背反。"
+      "note": "知性范畴唯有与感性直观结合才产生客观知识；一旦被理性超验用于物自身或无条件整体，即堕入先验幻相与二律背反。"
     },
     {
       "from": "kant:theme:limits-antinomy",
       "to": "kant:theme:categorical-imperative",
       "label": "自由通道",
-      "note": "自然界因果必然性仅统治现象界，从而为实践理性中的道德自由保留合法空间。"
+      "note": "第三组二律背反揭示自然因果律仅统治现象界，由此为本体界理性存在者的自由自律开辟了逻辑不矛盾的合法通道。"
+    },
+    {
+      "from": "kant:theme:categorical-imperative",
+      "to": "kant:theme:judgment-politics",
+      "label": "道德合目的",
+      "note": "自然与自由之间的鸿沟须由反思判断力的合目的性弥合，至善要求亦延伸为历史进步与永久和平的法权实践责任。"
     }
   ],
   "works": [
@@ -97,163 +139,554 @@
       ],
       "year": "1781 / 1787",
       "maturity": "deep",
-      "description": "近代认识论与形而上学的分水岭巨著，由先验感性论、先验分析论与先验辩证论构成，系统审判纯粹理性的合法权限。",
-      "edition": "A 版（1781）/ B 版（1787）标准页码",
+      "description": "近代认识论与形而上学的分水岭巨著。全书由“先验要素论”（先验感性论、先验分析论、先验辩证论）与“先验方法论”构成，系统勘定人类理性认识能力的来源、有效范围与不可逾越的边界，彻底终结前批判时期独断形而上学，并奠定现代科学哲学与德国观念论的问题域。",
+      "edition": "A 版（1781）/ B 版（1787）标准原版页码（Ak. 4:1–252; Ak. 3）",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1.pdf",
+      "catalog": "https://plato.stanford.edu/entries/kant/",
       "additionalSources": [
         {
-          "label": "先验辩证论 · 英译",
+          "label": "先验辩证论 · Early Modern Texts",
           "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part2.pdf"
+        },
+        {
+          "label": "SEP · Kant's Theory of Judgment",
+          "url": "https://plato.stanford.edu/entries/kant-judgment/"
         }
       ],
-      "readingNote": null,
+      "readingNote": {
+        "title": "全书导读：“我不得不悬置知识，以便给信仰留出地盘”",
+        "summary": "《纯粹理性批判》既为牛顿式经验科学确立先天必然基石，又对一切试图凭纯思辨窥探灵魂、宇宙整体与上帝的玄学发出严格禁令。",
+        "location": "KrV A1–856 / B1–884（先验要素论 A19–704 / B33–732）",
+        "closeReading": "全书结构对应认识能力的三大层级：1）感性（《先验感性论》）提供时空先天直观形式，解答“纯粹数学如何可能”；2）知性（《先验分析论》）提供统觉综合与十二范畴图型，解答“纯粹自然科学如何可能”；3）理性（《先验辩证论》）揭穿先验理念被误当作构成性知识时的幻相（误推、二律背反、理想），解答“传统形而上学作为科学何以不可能”，同时为其留下调节科学探索的范导性用法。A 版与 B 版在序言、先验演绎及新增《反驳观念论》上的大幅改写，历来是康德研究的核心文本对照现场。",
+        "sources": [
+          {
+            "label": "SEP · Immanuel Kant §2–4",
+            "url": "https://plato.stanford.edu/entries/kant/"
+          },
+          {
+            "label": "Early Modern Texts · Critique of Pure Reason",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1.pdf"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "kant:work:pure-critique:sec:preface-intro",
           "kind": "chapter",
-          "name": "第二版序言与导论",
-          "title": "《纯粹理性批判》第二版序言与导论",
-          "location": "Bvii–xliv / B1–30",
-          "text": "提出著名的“哥白尼式转向”假说，严格区分分析判断与综合判断，并将全书任务归结为追问“先天综合判断何以可能”。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第二版序言与导论·哥白尼转向与先天综合判断",
+          "title": "《纯粹理性批判》第二版序言与导论·哥白尼转向与先天综合判断",
+          "location": "Bvii–xliv / A1–16, B1–30",
+          "text": "B 版序言（Bvii–xliv）痛陈形而上学在数学与物理学早已踏上可靠科学轨道后依然只是“群雄混战的战场”，随即提出著名的“哥白尼式转向”假说（Bxvi）：既然假设知识必须依照对象去规定总在超验命题上碰壁，不如反过来试探“对象必须依照我们的认识能力”（先天的感性直观与知性概念）。Bxxx 留下一代名言：“我不得不悬置（aufheben）知识，以便给信仰（Glaube）留出地盘。”导论（B1–30）接过“虽一切知识始于经验，却并非尽源于经验”的起点，严格划清分析判断（谓词已包含在主词之中，如“一切物体都有广延”）与综合判断（谓词扩充了主词概念，如“物体有重量”），并断言数学、纯粹自然科学乃至形而上学欲图成为科学，核心都在于解答“先天综合判断是如何可能的”。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_1.pdf",
+          "readingNote": {
+            "title": "精读要点：“7+5=12”为何不是分析命题？——康德对休谟叉子的突破",
+            "summary": "康德在 B15–17 主张算术与几何命题皆属“先天综合判断”，从而打破休谟把一切必然真理归入“观念关系（分析同义）”的二分框架。",
+            "location": "Bxvi–xxx, B1–24",
+            "closeReading": "对照休谟与弗雷格最见此处思想张力：1）休谟认为数学真命题的否定蕴含矛盾（属分析性的观念关系），康德却以“7+5=12”反驳：在“7 与 5 相加”的概念里只包含两数合一的意图，绝不直接内含“12”这个新数，必须借助手指或点阵在时间直观中逐一综合构造（B15–16）；2）一个世纪后，弗雷格发明现代一阶谓词逻辑并在《算术基础》直接挑战康德，主张算术仍可归约为纯分析的逻辑真理，但仍对几何直觉保留康德式空间立场；3）Bxxvii–xxx 区分“认识”（erkennen，须有感性直观证实客观实在性）与“思想”（denken，只须逻辑无矛盾），为道德自由伏笔。",
+            "sources": [
+              {
+                "label": "SEP · Immanuel Kant §2",
+                "url": "https://plato.stanford.edu/entries/kant/"
+              },
+              {
+                "label": "Early Modern Texts · Prefaces and Introduction",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_1.pdf"
+              }
+            ]
+          }
         },
         {
           "id": "kant:work:pure-critique:sec:aesthetic",
           "kind": "volume",
-          "name": "先验感性论",
-          "title": "《纯粹理性批判》先验感性论",
+          "name": "先验感性论·时空纯直观与先验观念性",
+          "title": "《纯粹理性批判》先验感性论·时空纯直观与先验观念性",
           "location": "A19–49 / B33–73",
-          "text": "通过形而上学与先验阐明论证空间与时间是感性直观的先天形式，由此区分经验实在性与先验观念性。",
-          "editorialPassage": false,
-          "readingNote": null
+          "text": "以人类认识的两大源流——“感性”（接收表象的被动接受性）与“知性”（产生概念的自发性）开篇（A19/B33）。通过形而上学阐明（A22–25/B37–40, A30–32/B46–48），康德论证空间（外感官形式）与时间（一切表象所共有的内感官形式）决非从外部经验抽象出来的概念，也非依附于物自身的实体或关系（否则人必须先预设空间位置才能经验事物互相外在，且无法想象“无空间”却可想象“空无一物的空间”），而是唯一单一、无限给定的先天纯直观；随后借先验阐明（B40–41, B48–49）指出唯有时空是先天直观，几何学（如“两点之间直线最短”或左右手不对称对映体）与运动学才能兼具先天必然性与直观可构造性。结论确立：时空对一切可能经验对象具有“经验实在性”，对超越感性直观条件的物自身则具有“先验观念性”（A28/B44, A35–36/B52）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_2.pdf",
+          "readingNote": {
+            "title": "精读要点：特伦德伦堡“被遗漏的第三种可能”与现象/物自身的双视角争论",
+            "summary": "康德凭时空是先天主观形式就断定“物自身绝不具备时空性质”，历来遭遇学界著名的逻辑漏洞质问。",
+            "location": "A22–49 / B37–73（核心结论 A26–30 / B42–45）",
+            "closeReading": "精读《先验感性论》须直面两大经典学术争议：1）19 世纪哲学家特伦德伦堡（Trendelenburg）提出著名的“被遗漏的第三选项”：即便时空确实是我们先天的认知主观形式，为什么物自身就不能“碰巧同时”也具有某种类似时空的客观实在秩序（犹如戴着蓝色眼镜看恰好本来就是蓝色的世界）？当代维护者如艾利森（Allison）主张，康德所否定的不是巧合，而是“不依赖感性直观条件还能获得关于非经验时空的任何认知意义”；2）在“反思概念的歧义”（A260/B316）中，康德亦借感性与知性的独立分工反击莱布尼茨把感性模糊化为低级理智（两滴完全概念相同的水滴仍因空间位置不同而为两物）。",
+            "sources": [
+              {
+                "label": "SEP · Kant's Transcendental Idealism",
+                "url": "https://plato.stanford.edu/entries/kant-transcendental-idealism/"
+              },
+              {
+                "label": "Early Modern Texts · Transcendental Aesthetic",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_2.pdf"
+              }
+            ]
+          }
         },
         {
           "id": "kant:work:pure-critique:sec:deduction",
           "kind": "chapter",
-          "name": "范畴的先验演绎",
-          "title": "《纯粹理性批判》范畴的先验演绎",
-          "location": "B129–169",
-          "text": "全书最核心也最艰深的论证：从“我思必须能够伴随我的一切表象”出发，证明知性范畴必然适用于一切可能经验对象。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "范畴的先验演绎·先验统觉与客观统一",
+          "title": "《纯粹理性批判》范畴的先验演绎·先验统觉与客观统一",
+          "location": "A84–130 / B116–169（重点 B 版演绎 §§15–27）",
+          "text": "继《形而上学演绎》（A70–83/B95–116）从十二判断表导出量、质、关系、模态十二纯知性范畴后，《先验演绎》必须回答“法权问题”（quid juris）：纯粹由知性自发产生的概念凭什么必然适用于给予我们的感性杂多？B 版演绎以全书最凝聚的命题出发（B131–132）：“‘我思’（Ich denke）必须能够伴随我的一切表象”——若杂多表象无法被同一自我意识在“统觉的先验综合统一”中收拢起来，它们就根本不能成为“我的”表象，甚至对我而言等于无物。正因连结绝不能由感官被动给予而必出于知性综合，且“判断”就是将给定知识带向统觉客观统一的方式（§19, B141），故一切呈现在单一意识中的感性直观必受范畴逻辑机能支配。第 26 节进而打通最后关卡：连空间与时间本身作为“形式直观”亦预设了统觉的综合统一，因此知性实际上为自然本身颁布了最高先天法则（B159–165）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_4.pdf",
+          "readingNote": {
+            "title": "精读要点：B 版演绎“两步走”结构与休谟“知觉束”的终极交锋",
+            "summary": "先验统觉不是笛卡尔式可感知的灵魂实体（B157–158），而是使“经验意识本身得以统一”的先验逻辑—综合功能。",
+            "location": "B129–169（第 1 步 §§15–20；第 2 步 §§21–27）",
+            "closeReading": "Henrich 奠定的现代主流解读把 B 版演绎划为紧密相扣的“两步”：1）第 15–20 节针对“一般任何感性直观”（只要它带有杂多），证明凡被统一进同一自我意识的表象都必服从范畴；2）第 21–26 节则专门回到“我们人类特有的时空直观”（由《先验感性论》给出），利用想象力的“图形综合”（figürliche Synthesis）打消“时空里也许会出现一团不合范畴的混沌幻觉”之疑虑。留意 B134–135 对休谟“自我知觉束”的隔空回应：正因为经验内省找不到永恒实体自我，才更证明意识能意识到自身的杂多变化，反而必须预先依赖知性一以贯之的综合统一行动（统觉）。",
+            "sources": [
+              {
+                "label": "SEP · Immanuel Kant §3.2",
+                "url": "https://plato.stanford.edu/entries/kant/"
+              },
+              {
+                "label": "Early Modern Texts · Transcendental Deduction",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_4.pdf"
+              }
+            ]
+          }
         },
         {
           "id": "kant:work:pure-critique:sec:second-analogy",
           "kind": "chapter",
-          "name": "第二类比·因果律辩护",
-          "title": "《纯粹理性批判》第二类比·因果律辩护",
-          "location": "A189–211 / B232–256",
-          "text": "以静止房屋与顺流之船的知觉次序对比直接反驳休谟：若无因果法则支配，主观表象序列就无法辨认为客观发生的时间事件。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第二类比与反驳观念论·因果必然与外物实存",
+          "title": "《纯粹理性批判》第二类比与反驳观念论·因果必然与外物实存",
+          "location": "A189–211 / B232–256（并反驳观念论 B274–279）",
+          "text": "经由《先验图型论》（A137–147/B176–187）以“时间先验规定”把无感性范畴接入现象后，《第二类比》集中迎战休谟因果怀疑。康德指出人类对一切经验的感知在主观内感官中永远都是接续发生的（A189/B234）：我扫视一座静止房屋时，先看屋顶再看地基、或先看地基再看屋顶，主观知觉顺序完全可逆；然而当我看见一艘船顺流驶下，先见其在上游、后见其在下游，这个知觉序列却是严格不可逆转的（A192–193/B237–238）。主观表象序列凭什么能被我们客观地辨认为“事件在时间中真实发生”？唯有依赖一条普遍必然的先天规则（前在状态必然规定随后状态），因果律恰是一切客观时间次序经验得以可能的先天前提！B 版新增的《反驳观念论》（B274–279）进一步将矛头转向笛卡尔，论证连我自身在时间中确定的内在经验意识，都必须预设空间中恒常持久之外物的实际存在作参照。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_5.pdf",
+          "readingNote": {
+            "title": "精读要点：从“表象次序不可逆”推到“普遍因果律”究竟有没有犯滑坡谬误？",
+            "summary": "斯特劳森（P.F. Strawson）指责康德把“本次知觉秩序固定”偷换成了“同因同果的普遍规律”；现代学界争辩康德其实区隔了两种尺度。",
+            "location": "A189–211 / B232–256, B274–279",
+            "closeReading": "细读《第二类比》要把握它究竟回答了休谟的哪一半：1）斯特劳森在《感界的界限》中尖锐批评康德犯了“非连续谬误”（non sequitur）——知道“船先在上游、后在下游是客观发生（不可逆）”，只说明存在某种把下游位置锁在时间后的当下物理决定因素，并不等于证明“凡此类事态永远遵循同因同果的经验规律”；2）Guyer 与 Friedman 等人则辩护说，康德主张要能够客观测定两事件谁先谁后（而非幻想中的纯绝对时间），人必须已经置身于由普遍因果规则织成的统一自然秩序之中（否则无法把错觉或自身移动引起的顺序倒错从客观变化中剥离出来），至于具体哪条经验因果律成立仍须后天观察，故正应了休谟归纳难题的先天框架需求。",
+            "sources": [
+              {
+                "label": "SEP · Kant and Hume on Causality",
+                "url": "https://plato.stanford.edu/entries/kant-hume-causality/"
+              },
+              {
+                "label": "Early Modern Texts · Analytic of Principles Ch. 1–2",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part1_5.pdf"
+              }
+            ]
+          }
         },
         {
           "id": "kant:work:pure-critique:sec:antinomy",
           "kind": "chapter",
-          "name": "纯粹理性的二律背反",
-          "title": "《纯粹理性批判》纯粹理性的二律背反",
-          "location": "A405–567 / B432–595",
-          "text": "展示理性在宇宙有限/无限、自然必然/自由因果等四组宇宙论命题上如何正反皆可推证，借现象与物自身之分化解自然与自由的冲突。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "纯粹理性的二律背反·宇宙论冲突与自由地盘",
+          "title": "《纯粹理性批判》纯粹理性的二律背反·宇宙论冲突与自由地盘",
+          "location": "A405–567 / B432–595（重点四组冲突 A426–461 / B454–489；解决 A490–567 / B518–595）",
+          "text": "《先验辩证论》第二章揭露纯粹理性最令人震惊的自我分裂：当理性遵循“若给定有条件者，则其全部条件序列（直到无条件者）亦必整体给定”这一自然幻相，试图思考“宇宙整体”时，竟可用同等严密的归谬推理同时证明四组针锋相对的命题（A426–461）：（1）宇宙在时间空间上有开端与界限 vs 无限无边；（2）物体可分至单纯不可分原子 vs 无限可分；（3）宇宙中除自然因果外必有自由的绝对开端 vs 一切皆依自然律发生、毫无自由；（4）世界内外必有绝对必然存在者 vs 处处皆偶然。康德的惊人解法彻底打破独断论：前两组“数学二律背反”正反皆假（因为空间与时间中的世界只是现象的不断回溯过程，绝非一个早已现成完成、可以追问“整体是否有限”的物自身，A506/B534）；而后两组“动力学二律背反”却可**正反皆真**——只要严格区分现象界与物自身（理性主体作为现象受自然因果严格决定，作为本体却可凭借理性自由开端因果系列，A538–558/B566–586）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part2_3.pdf",
+          "readingNote": {
+            "title": "精读要点：从“经验主义（反题） vs 独断主义（正题）”的冲突如何催生先验观念论？",
+            "summary": "康德在致加尔韦信中坦言，正是“纯粹理性的二律背反”把他从独断迷梦中猛然惊醒；它也直接启发黑格尔走向辩证法。",
+            "location": "A405–567 / B432–595（数学 vs 动力学二律背反 A528–558）",
+            "closeReading": "精读《二律背反》抓住三条主线：1）“正题”代表保护道德宗教的柏拉图—莱布尼茨独断理性主义，“反题”代表护卫科学连续性的伊壁鸠鲁—休谟经验论；康德证明这恰是全书先验观念论最强的“间接证明”（A506/B534）——倘若现象界真的就是物自身，理性将永远堕入无可救药的自相矛盾；2）第三组二律背反虽仅证明“先验自由在逻辑上不与自然必然律相矛盾”（尚未证明自由现实存在，现实性要待实践哲学确立），却首次确立理性行动者“经验性格 vs 理智性格”的双重因果视角；3）黑格尔赞扬康德发现理性必然陷入矛盾，却批判他出于对客观世界的怯懦而把矛盾仅仅推回人类主观认知局限。",
+            "sources": [
+              {
+                "label": "SEP · Kant's Account of Reason",
+                "url": "https://plato.stanford.edu/entries/kant-reason/"
+              },
+              {
+                "label": "Early Modern Texts · Antinomies of Pure Reason",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part2_3.pdf"
+              }
+            ]
+          }
         },
         {
           "id": "kant:work:pure-critique:sec:ideal-god",
           "kind": "chapter",
-          "name": "上帝存在证明批判",
-          "title": "《纯粹理性批判》上帝存在证明批判",
-          "location": "A583–642 / B611–670",
-          "text": "逐一拆解本体论（“存在不是实在谓词”）、宇宙论与自然神学三种思辨神学证明，把上帝确立为理性的范导性理念而非理论知识对象。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "先验理想·上帝存在三证明批判与范导性理念",
+          "title": "《纯粹理性批判》先验理想·上帝存在三证明批判与范导性理念",
+          "location": "A567–704 / B595–732（重点三大证明批判 A592–642 / B620–670；附录 A642–704）",
+          "text": "针对理性追问“一切实在性之总和”而投射出的“先验理想”（上帝），康德将一切思辨神学归纳为三条证明路径并逐一摧毁。首当其冲的“本体论证明”（安瑟尔谟、笛卡尔）断定“最完满存在者的概念已蕴含存在”：康德在 A598–599/B626–627 留下逻辑史经典驳斥——“‘存在’（Sein）显明不是一个实在谓词，也就是说，它不是一个可以加到某事物概念上去的新属性概念……在内容上，一百枚现实的银币丝毫不多于一百枚可能的银币”；任何存在命题一律只能是综合的，必须由经验感知（而非定义分析）来证实。随后揭露“宇宙论证明”从“必然存在者”偷渡回本体论证明之谬（A606/B634），并肯定“自然神学（设计）证明”虽最令人肃然起敬，至多也只能推出一位摆弄既定质料的“世界建筑师”，绝无权推出全能创世主（A627/B655）。《先验辩证论附录》随之赋予灵魂、世界与上帝理念以不可替代的积极角色：它们虽无“构成性”（constitutive）知识权限，却是引导自然科学不断迈向最大统一性的“范导性”（regulative）原则。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part2_4.pdf",
+          "readingNote": {
+            "title": "精读要点：“存在不是谓词”的现代谓词逻辑先声，以及范导性原则的方法论",
+            "summary": "一百枚现实银币 vs 可能银币并不改变概念内涵，只改变主体的认知设定（量词）；而在科学探索中，“如同”（als ob）范导理念不可或缺。",
+            "location": "A592–670 / B620–698（“一百银币” A599/B627；附录 A644–670）",
+            "closeReading": "留意此处双重启发：1）“存在不是实在谓词”不仅给经典本体论证明以致命打击，更预告了弗雷格与罗素现代一阶逻辑把“存在”处理为二阶量词（∃xFx）而非对象一阶属性（F）的革命洞见；2）切忌把《先验辩证论》读成纯粹否定破坏——在《附录》（A642–704）中康德深刻说明：物理学之所以永不满足于零散经验定律而不断追寻统一基本力、物种同源性与自然系统的“合目的性”，恰恰靠理性不断假定“仿佛（als ob）自然由最高理智统一安排过”，这一思路在第三批判中被进一步发扬光大。",
+            "sources": [
+              {
+                "label": "SEP · Kant's Account of Reason §3–4",
+                "url": "https://plato.stanford.edu/entries/kant-reason/"
+              },
+              {
+                "label": "Early Modern Texts · Ideal of Pure Reason",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1781part2_4.pdf"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "kant:work:prolegomena",
       "title": "未来形而上学导论",
-      "aliases": [],
+      "aliases": [
+        "Prolegomena",
+        "导论"
+      ],
       "year": "1783",
       "maturity": "guided",
-      "description": "康德为《纯粹理性批判》撰写的分析式精要导读，序言中著名地宣告“正是休谟的提示打断了我多年的独断论迷梦”。",
+      "description": "康德针对《纯粹理性批判》A 版晦涩难懂且遭加尔韦—费德尔书评误读为“贝克莱式主观唯心论”而写的分析式精要导读，序言著名自白“正是大卫·休谟的提示打断了我多年的独断论迷梦”（Ak. 4:260），并借“知觉判断 vs 经验判断”阐明客观有效性之根基。",
+      "edition": "序言、导论与四部分（Ak. 4:253–383）",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/kant1783.pdf",
+      "catalog": "https://plato.stanford.edu/entries/kant/",
       "readingNote": null,
       "sections": []
     },
     {
       "id": "kant:work:groundwork",
       "title": "道德形而上学奠基",
-      "aliases": [],
+      "aliases": [
+        "道德形而上学基础",
+        "Groundwork of the Metaphysics of Morals"
+      ],
       "year": "1785",
       "maturity": "deep",
-      "description": "西方义务伦理学最凝练的经典，三章由日常道德常识层层推进至定言命令三大公式与理性存在者的自由自律。",
-      "edition": "科学院版 Ak. 4:385–463",
+      "description": "西方义务伦理学最凝练犀利、影响最为深远的经典。全书三章采用“先分析上升、再综合下降”的严密结构，从普通人皆可认同的日常道德常识出发，逐层追寻无条件“善良意志”与“定言命令”三大公式，最终在“自由自律与理智世界”中探问这一最高道德原则何以能够约束理性存在者。",
+      "edition": "序言与三章；科学院版 Ak. 4:385–463",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/kant1785.pdf",
-      "readingNote": null,
+      "catalog": "https://plato.stanford.edu/entries/kant-moral/",
+      "readingNote": {
+        "title": "全书导读：道德原则绝不能从人类特殊经验心理学中“抄出来”",
+        "summary": "《奠基》旨在彻底清理混杂欲望、同情与神意恐惧的通俗道德哲学，提纯出对一切理性存在者普遍有效、无条件自律的道德最高原理。",
+        "location": "GMS, Vorrede & Abschnitte I–III（Ak. 4:385–463）",
+        "closeReading": "全书构思极其对称精巧：第 1 章从日常道德判断分析出“唯善良意志本身无条件善”及“出于义务”的法则敬重；第 2 章跃入“道德形而上学”，剥离假言命令而确立定言命令的三组核心公式（普遍法则/自然法则、人性目的、自律/目的王国），证明三者实乃同一条法则的三个侧面；第 3 章必须为“定言命令何以作为先天综合实践命题而可能”提供演绎辩护——然而康德在此试图不借助道德律本身而证明自由时似乎陷入“循环”困境，迫使他在三年后的《实践理性批判》中彻底反转论证策略。",
+        "sources": [
+          {
+            "label": "SEP · Kant's Moral Philosophy §2–5",
+            "url": "https://plato.stanford.edu/entries/kant-moral/"
+          },
+          {
+            "label": "Early Modern Texts · Groundwork",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1785.pdf"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "kant:work:groundwork:sec:sec1",
           "kind": "chapter",
-          "name": "第一章·善良意志与义务",
-          "title": "《道德形而上学奠基》第一章·善良意志与义务",
-          "location": "Ak. 4:393–405",
-          "text": "开篇宣告天地间唯有善良意志无条件为善，区分仅仅“合乎义务”与真正“出于义务”的道德行动。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第一章·善良意志、义务动机与道德法则敬重",
+          "title": "《道德形而上学奠基》第一章·善良意志、义务动机与道德法则敬重",
+          "location": "GMS I；Ak. 4:393–405",
+          "text": "开宗明义立下道德哲学史最著名的判准（Ak. 4:393）：“在这个世界之内、甚至在世界之外所能设想的一切事物中，除了一个善良意志（ein guter Wille）之外，没有任何事物可以无限制地被称为善。”才智、勇气、财富甚至幸福自身若缺少善良意志引领，反而能变成冷酷坏人的恶器；善良意志的善绝不系于它实际上能否成功实现预期效果，哪怕命运极度乖蹇使它毫无所成，它自身仍如宝石般闪耀内在价值（394）。为精细界定善良意志，康德严格剖析“义务”（Pflicht）三重命题：（1）行为唯有“出于义务”（aus Pflicht）而非仅“合乎义务”（pflichtmäßig，例如诚实商人为了长期招徕顾客而不漫天要价，乃至天性温柔的助人者单纯出于感性同情快感行善），才具有真正的道德价值（397–399）；（2）出于义务的行为其价值不在打算达成的目的，而在于决定意志的“准则”（Maxime）；（3）“义务就是出于对法则的敬重而行动的必然性”（400），由此第一次初步逼出普遍化准则。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1785chapter1.pdf",
+          "readingNote": {
+            "title": "精读要点：“悲伤的冷漠助人者”是否排斥同情与情感？——席勒式误读辩正",
+            "summary": "康德在 4:398–399 对比天性快活助人者与丧亲冷漠仍坚持行善者，并非认为“人越讨厌行善越道德”，而是作为认识论思想实验剥离干扰变量。",
+            "location": "Ak. 4:393–405（重点 393–401）",
+            "closeReading": "席勒曾作诗讽刺康德伦理学要求“厌恶朋友才配出于义务帮助他”，这堪称哲学史最普遍的误读之一：1）Ak. 4:398 本身就明确肯定出于同情助人“诚然合乎义务且值得赞美鼓励”（只是单靠易变的感性偏好尚不足以保证在所有处境下都稳固地赋行动以严格道德价值）；2）康德之所以设定一位“因私痛麻木而对他人苦难一时毫无怜悯感动、却依然强打精神帮助他人的行善者”（398–399），是为了在实验室条件下隔绝其他好感倾慕，让“纯出于义务”的道德光辉单独显现——《道德形而上学》中他更明确指出人有培养同情心的间接义务。",
+            "sources": [
+              {
+                "label": "SEP · Kant's Moral Philosophy §2–3",
+                "url": "https://plato.stanford.edu/entries/kant-moral/"
+              },
+              {
+                "label": "Early Modern Texts · Groundwork Ch. 1",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1785chapter1.pdf"
+              }
+            ]
+          }
         },
         {
           "id": "kant:work:groundwork:sec:sec2",
           "kind": "chapter",
-          "name": "第二章·定言命令三公式",
-          "title": "《道德形而上学奠基》第二章·定言命令三公式",
-          "location": "Ak. 4:406–445",
-          "text": "区分假言命令与无条件的定言命令，系统提出普遍法则公式、人性目的公式与自律目的王国公式。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第二章·定言命令三公式、尊严与自律",
+          "title": "《道德形而上学奠基》第二章·定言命令三公式、尊严与自律",
+          "location": "GMS II；Ak. 4:406–445",
+          "text": "批判试图从经验事例或人类本性拼凑道德的“通俗哲学”（因为连“朋友”或“圣洁榜样”都必须先拿先验道德理念去检验识别，408）。随即系统划分两类客观理性命令（414–420）：依赖特定欲望目的、仅作为达成后果手段的“假言命令”（技巧规则与明智忠告），以及无视任何感性偏好、只以行动自身为必然善的“定言命令”（Kategorischer Imperativ）。康德顺次推演出核心三大公式（及自然法则与目的王国变体）：（1）普遍法则公式（FUL，421）：“只按照你同时能愿意它成为一条普遍法则的那个准则去行动”，借自杀、虚假承诺、荒废才能与冷漠互助四例辨析“概念矛盾（完全义务）”与“意志矛盾（不完全义务）”（421–424）；（2）人性目的公式（FH，429）：“始终把你自身以及他人人格中的人性当作目的、绝不仅仅当作手段来使用”；由此区分市场可替换的“价格”（Preis）与无可替代的“尊严”（Würde，434–435）；（3）自律与目的王国公式（FA/FKE，431–440）：意志不仅服从法则，更须视为通过其准则“自己立法”的自律主权者。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1785chapter2.pdf",
+          "readingNote": {
+            "title": "精读要点：普遍法则公式的四例检验，以及“他律”为何必然毁灭道德？",
+            "summary": "虚假借钱承诺若普遍化将导致“借贷承诺制度本身崩溃”（概念上不可设想），而拒绝助人若普遍化虽概念无矛盾却在意志上自相矛盾。",
+            "location": "Ak. 4:421–445（FUL 421–424；FH 427–431；自律与他律 431–445）",
+            "closeReading": "精读第二章须注意三大枢机：1）普遍法则检验针对的不是“如果大家撒谎社会会很惨”这种密尔式后果计算，而是逻辑与意志一致性：在人人都借钱不还的世界里，“承诺还钱”这一语言规则自身就被摧毁，骗子根本无法靠它骗到钱（422）；2）学界常质疑三大公式是否真的等价（如黑格尔指责 FUL 为空洞形式主义，必须暗中预设财产等社会内容）；奥尼尔（O'Neill）与科尔斯戈德（Korsgaard）则辩称 FUL、FH 与目的王国合起来正好提供完备的形式、质料与全体立法人格约束；3）Ak. 4:441–445 对“他律”（一切以幸福、完美或神意恐惧为根基的伦理学）的批判彻底重塑了近代道德边界。",
+            "sources": [
+              {
+                "label": "SEP · Kant's Moral Philosophy §4–8",
+                "url": "https://plato.stanford.edu/entries/kant-moral/"
+              },
+              {
+                "label": "Early Modern Texts · Groundwork Ch. 2",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1785chapter2.pdf"
+              }
+            ]
+          }
         },
         {
           "id": "kant:work:groundwork:sec:sec3",
           "kind": "chapter",
-          "name": "第三章·自由作为道德律的预设",
-          "title": "《道德形而上学奠基》第三章·自由作为道德律的预设",
-          "location": "Ak. 4:446–463",
-          "text": "论证一切理性存在者唯有在自由理念之下才能行动，借感性世界与理智世界双重立场说明道德自律何以可能。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第三章·自由概念演绎、“理性循环”与双重立场",
+          "title": "《道德形而上学奠基》第三章·自由概念演绎、“理性循环”与双重立场",
+          "location": "GMS III；Ak. 4:446–463",
+          "text": "前两章只分析出“倘若道德存在，定言命令与自律必是其原理”，却尚未证明定言命令不是人类自欺的“高贵幻象”（445）。第 3 章迎难而上，先提出“互惠命题”（447）：自由意志与服从道德律的意志是同一回事——因为自由既不可能是无规律混乱，唯独自己给自己立法才能既摆脱外物他律又遵循自身必然法则。继而论证任何“理性存在者唯有在自由理念之下才能行动”（448，哪怕在思考判断时都须预设自身判断不被纯粹盲目物理脉冲牵引）。为避免在“先预设自己自由以便使自己受道德律约束、又因为受道德律约束才认为自己自由”之间打转的“某种循环”（eine Art von Zirkel，450），康德诉诸人在感知自身纯理性“自发性”时同时隶属于感性世界与理智世界（Verstandeswelt）的双重立场（451–455）；最后在 463 坦承人类理性无法解释自由究竟“如何可能”，只能“理解它的不可理解性”。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/kant1785chapter3.pdf",
+          "readingNote": {
+            "title": "精读要点：为什么《奠基》第 3 章的“自由演绎”在三年后被康德亲手推翻改写？",
+            "summary": "从“理性判断自发性”跳到“我能按道德自律抵抗一切欲望”存在巨大鸿沟——因此第二批判干脆放弃自由演绎，改为“理性事实”。",
+            "location": "Ak. 4:446–463（重点互惠命题 447；循环疑难 450–455）",
+            "closeReading": "对照《奠基》第 3 章与《实践理性批判》序言及第 7 节，能看清康德道德哲学最剧烈的自我修正：1）《奠基》仍企图先不诉诸道德律，从理论理性思考需要“自由预设”（448）或“自我隶属理智界”（452）独立推导出道德律的普遍效力；2）但如 Allison 等学者指出，人作为理论认识者的“认知自发性”只证明我们能依逻辑理由思考，并不足以直接保证“纯理性自身无需感性偏好就能实践地决定意志”（即免受经验因果律摆布）；3）正因洞察到此路不通，康德在 1788 年《第二批判》果断承认道德律才是首先直接强加于意识的“理性事实”，由它反推自由实在，再也不试图去“演绎”道德律。",
+            "sources": [
+              {
+                "label": "SEP · Kant's Moral Philosophy §9",
+                "url": "https://plato.stanford.edu/entries/kant-moral/"
+              },
+              {
+                "label": "Early Modern Texts · Groundwork Ch. 3",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/kant1785chapter3.pdf"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "kant:work:practical-critique",
       "title": "实践理性批判",
-      "aliases": [],
+      "aliases": [
+        "第二批判",
+        "Critique of Practical Reason"
+      ],
       "year": "1788",
-      "maturity": "guided",
-      "description": "第二批判，提出道德律是自由的“认识根据”（理性事实），并阐述至善概念与灵魂不朽、上帝存在的实践公设。",
-      "source": "https://www.gutenberg.org/cache/epub/5683/pg5683-images.html",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "批判道德哲学的定鼎之作。与第一批判审问“纯粹思辨理性僭越经验”不同，第二批判审问“经验条件化的实践理性妄图冒充唯一决定意志者”，以道德律作为不可推演的“理性事实”直接确证超越经验的实践自由，剖析敬重感（Achtung）与判断力模型（Typik），并在辩证论中围绕“至善”确立灵魂不朽与上帝存在的实践理性公设。",
+      "edition": "序言、导论与两大部分（要素论、方法论）；Ak. 5:1–163",
+      "source": "https://www.gutenberg.org/ebooks/5683",
+      "catalog": "https://plato.stanford.edu/entries/kant-moral/",
+      "readingNote": {
+        "title": "全书导读：不是“批判纯粹实践理性”，而是证明“纯粹理性本身就能是实践的”",
+        "summary": "第二批判一反《奠基》第 3 章先证自由再推道德律的困境，确立了著名的“存在根据（自由） vs 认识根据（道德律）”之倒转。",
+        "location": "KpV, Vorrede & Teile I–II（Ak. 5:3–163）",
+        "closeReading": "读懂《实践理性批判》的关键在于抓住序言 Ak. 5:4 注脚与分析论第 5–7 节：自由固然是道德律的“存在根据”（ratio essendi，没有自由就没有道德律），但道德律却是自由的“认识根据”（ratio cognoscendi，人若非先在良知中感到“你应当，故你能够”的绝对义务，绝无从在经验世界里发现自由）。据此，全书顺序故意颠倒第一批判——先立下道德法则（第一章），再界定客观善恶概念（第二章），接着处理作为道德动机的“敬重感”（第三章），最后在辩证论中把至善矛盾推进至基于道德的理性信仰公设。",
+        "sources": [
+          {
+            "label": "SEP · Immanuel Kant §5–6",
+            "url": "https://plato.stanford.edu/entries/kant/"
+          },
+          {
+            "label": "Project Gutenberg · Critique of Practical Reason",
+            "url": "https://www.gutenberg.org/ebooks/5683"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "kant:work:practical-critique:sec:analytic-fact",
+          "kind": "chapter",
+          "name": "分析论第一章·基本法则与“理性事实”（Faktum der Vernunft）",
+          "title": "《实践理性批判》分析论第一章·基本法则与“理性事实”（Faktum der Vernunft）",
+          "location": "KpV §§1–8；Ak. 5:19–57（重点 5:30–32, 5:47）",
+          "text": "第 1–4 节彻底清算一切“质料的实践原则”（凡依赖行为者对特定客体之现实感的快乐与幸福渴望），指出无论它们挂上完善、天意还是经验快乐之名，一律属于追求自爱的“经验性幸福原则”，根本给不出普遍必然的实践法则（5:21–26）。第 5–6 节随即推演：若意志只能靠普遍法则形式决定，该意志必独立于自然因果律，因而绝对自由。第 7 节给出《纯粹实践理性基本法则》（5:30）：“要这样行动，使你的意志的准则任何时候都能同时充当普遍立法的原则。”紧接着康德不再企图从任何更高原理推演这一定律，而在 5:31 与 5:47 断然宣告：意识这一基本法则乃是唯一“理性的事实”（Faktum der Vernunft）——它不依赖任何纯直观或感官经验而强有力地自我呈显；哪怕面临暴君处死威胁与色欲诱惑（5:30 著名断头台思想实验），人仍然清楚地感到自己“能够”拒斥私欲以守住诚实！",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/5683",
+          "readingNote": {
+            "title": "精读要点：“断头台例证”与“理性事实”到底是不是独断退却？",
+            "summary": "在 5:30，康德巧妙利用“君主威逼作伪证，不从即上断头台”对照欲望本能，展示人对自己道德自由能力的当下直觉。",
+            "location": "Ak. 5:19–48（“断头台” 5:30；“理性事实” 5:31, 5:47）",
+            "closeReading": "“理性事实”是第二批判最受赞誉也最遭质疑的转折：1）正统批评（如黑格尔与早年批判者）指责康德在无法演绎自由时硬生生塞进一个未经证明的“既成事实”；2）但如拉丁语词源 factum（所行/所作之功）与 Rawls、Beck 揭示的，“理性事实”并非静物般的经验数据，而是纯粹实践理性在实际立法行动中“亲身证实自己具有现实性”的自我显现；5:30 的对比尤其尖锐——面对“满足色欲就要当场送上绞刑架”人立刻知道自己能克制欲望，而面对“要么诬陷无辜者、要么被暴君立刻处死”，人也许不敢夸口自己真会选死，但**毫不犹豫地承认自己“能”不从命（因为应当蕴含能够）**。",
+            "sources": [
+              {
+                "label": "SEP · Immanuel Kant §5",
+                "url": "https://plato.stanford.edu/entries/kant/"
+              },
+              {
+                "label": "SEP · Kant's Moral Philosophy",
+                "url": "https://plato.stanford.edu/entries/kant-moral/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "kant:work:practical-critique:sec:typic-respect",
+          "kind": "chapter",
+          "name": "分析论第二至三章·方法悖论、模型论与敬重感",
+          "title": "《实践理性批判》分析论第二至三章·方法悖论、模型论与敬重感",
+          "location": "KpV Ak. 5:57–89（第二章 5:57–71；第三章 5:71–89）",
+          "text": "第二章提出“批判伦理学的方法悖论”（5:62–65）：并非先界定什么客体是“善”（比如幸福或神圣意志），然后再据此规定道德律——那样必然沦为他律；相反，必须**先由纯粹道德法则出发，再来界定什么是善与恶**（同时严格区分德语 Wohl/Übel 生理苦乐与 Gute/Böse 道德善恶，5:59–60）。接着面对“超感性道德律如何应用于感性世界具体行为”难题，由于自由法则没有第一批判那样的感性时间图型，康德创立“纯粹实践判断力的模型论”（Typik，5:67–71）：知性借用“自然法则普遍形式”充当道德律之象征模型（追问“若你这准则成了像物理学般铁律性的自然规律，你愿意身处其中吗？”），借此既驳倒混同道德与后果的“实践经验主义”，又杜绝幻想直接触摸上帝的“实践神秘主义（狂热）”（5:70–71）。第三章解剖行动心理动力（5:71–89）：纯粹实践理性独自就能通过压倒自大（Eigendünkel）产生一种非感性来源却可感知的心灵情感——对法则的“敬重”（Achtung）。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/5683",
+          "readingNote": {
+            "title": "精读要点：“敬重”（Achtung）如何既保住纯理性动机，又真正能推动血肉之躯行动？",
+            "summary": "敬重感不是行动前用来引诱意志的“病理学诱因”，而是道德法则在抑制人自私自大之时在感性意识中必然投下的双重反响（痛苦的谦卑 + 崇高的振奋）。",
+            "location": "Ak. 5:57–89（方法悖论 5:62–65；模型论 5:67–71；敬重 5:71–82）",
+            "closeReading": "留意第二、三章补齐了康德道德心理学两处常遭忽略的枢纽：1）5:71 模型论揭示了他对两类道德偏离的精准打击——功利主义（经验主义）错把评估准则的自然类比当成了幸福结果算计，狂热神秘主义（Schwärmerei）则把理性理念当作可见可感的神灵幻象；2）第三章深入解答“冷静无感的理性法则凭什么能战胜热烈的肉欲？”：一旦实践理性在自身之内决断，它必然先行挫伤（Demütigung）人妄图把私利自爱立为最高法度的“自大”（5:73–75），这种对自私阻抗的消极打击恰恰反面升华为对法则本身的积极肃然敬重，使有限理性者在痛楚中领受道德尊严。",
+            "sources": [
+              {
+                "label": "SEP · Kant's Moral Philosophy §3",
+                "url": "https://plato.stanford.edu/entries/kant-moral/"
+              },
+              {
+                "label": "Project Gutenberg · Critique of Practical Reason",
+                "url": "https://www.gutenberg.org/ebooks/5683"
+              }
+            ]
+          }
+        },
+        {
+          "id": "kant:work:practical-critique:sec:dialectic-postulates",
+          "kind": "chapter",
+          "name": "实践辩证论·至善二律背反与道德信仰三公设",
+          "title": "《实践理性批判》实践辩证论·至善二律背反与道德信仰三公设",
+          "location": "KpV Dialectic；Ak. 5:107–148（重点 5:110–134）",
+          "text": "就像理论理性总想追寻无条件整体，纯粹实践理性亦必然追求自己全部对象的无条件总体——即“至善”（das höchste Gut，5:108–111）。康德区分“最高善”（至高无上之善：唯有德性）与“完满善”（整全之善：德性 + **与配享幸福之德性严格成比例的现实幸福**，5:110）。于是爆发“实践理性的二律背反”（5:113–115）：伊壁鸠鲁（追求幸福即生出德性）与斯多葛（拥有德性本身即已是幸福）都错把两个根本异质的要素混同为分析同一；现实世界里德福往往脱节，导致似乎“至善既然绝不可能，那么命令我们促进至善的道德律也一定是虚幻空想”的致命危机！康德在 5:114–134 以实践理性的优先性解围：诚然不能从经验推出道德导致幸福，但唯有预设（postulieren）两项虽无理论证明却与绝对有效道德律不可分割的“纯粹实践理性公设”——（1）“灵魂不朽”（以供有限理性者向完满圣洁无限逼近，5:122–124）；（2）“上帝存在”（作为自然界与道德目的的至高保证者，使幸福终得与德性相称，5:124–132），连同作为道德律直接前提的“自由”，至善才具备实践上的可能性。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/5683",
+          "readingNote": {
+            "title": "精读要点：道德神学的“理性信仰”——不是“为了上天堂才行善”，而是“因行善不得不盼望正义可行”",
+            "summary": "学界长期争论“至善与公设”是否悄悄把被康德赶出大门的幸福论和神学重新迎了回来。",
+            "location": "Ak. 5:107–148（至善 5:110–115；三公设 5:122–134；实践优先 5:119–121）",
+            "closeReading": "精读实践辩证论务必把握康德极力守住的“道德绝对独立性”底线（5:125–132）：人**绝非因为先相信上帝会赏赐天堂才尽义务**（否则便彻底退回功利他律与奴性恐惧）；恰好相反，唯有早已无条件承认道德律本身的人，因看到无辜义人受苦、恶徒得意与自身德性残缺的冷酷现实若无希望将打击道德热忱，遂出于纯粹理性自身的一致性需要而产生一种不带强制的“道德信仰”（moralischer Glaube）。但后来叔本华、马克思与尼采仍犀利质疑：这一“德福最终必得配平”的设计终究暴露了康德对神圣补偿秩序的深层依赖。",
+            "sources": [
+              {
+                "label": "SEP · Immanuel Kant §6",
+                "url": "https://plato.stanford.edu/entries/kant/"
+              },
+              {
+                "label": "Project Gutenberg · Critique of Practical Reason",
+                "url": "https://www.gutenberg.org/ebooks/5683"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "kant:work:judgment",
       "title": "判断力批判",
-      "aliases": [],
+      "aliases": [
+        "第三批判",
+        "Critique of the Power of Judgment"
+      ],
       "year": "1790",
-      "maturity": "guided",
-      "description": "第三批判，以反思判断力统摄审美判断（美与崇高）与目的论判断（有机生命体），弥合自然界与自由界的鸿沟。",
-      "source": "https://www.gutenberg.org/cache/epub/48433/pg48433-images.html",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "完成批判哲学体系合拢的巅峰巨著。针对感性自然领域（机械必然）与超感性自由领域（道德目的）之间的“不可逾越的鸿沟”，康德提出区别于规定判断力的“反思判断力”及其先天原则——自然的合目的性，贯通了西方近代美学（美、崇高、天才、审美共通感）与有机生命目的论，并对席勒、黑格尔、浪漫派及阿伦特政治判断理论影响深远。",
+      "edition": "导论与两大部分（审美判断力、目的论判断力）；Ak. 5:165–485",
+      "source": "https://www.gutenberg.org/ebooks/48433",
+      "catalog": "https://plato.stanford.edu/entries/kant-aesthetics/",
+      "readingNote": {
+        "title": "全书导读：审美与生物有机体为什么会写进同一本书里？",
+        "summary": "连接“花朵与交响曲之美”和“一株大树的生命自组织”的共同枢纽，在于**反思判断力的“形式/内在合目的性”原则**。",
+        "location": "KU, Einleitung & Teile I–II（Ak. 5:167–485）",
+        "closeReading": "初读者常惊奇《判断力批判》前半部讲美术审美、后半部讲生物有机体与自然神学：其实导论（Ak. 5:175–186）早已道破统帅全书的总枢机——当已知普遍概念去套具体特例时叫“规定判断力”（如第一批判的范畴）；反之当只给定具体特殊事物（一朵野花、一片山川、一棵生长繁殖的树），人必须为之寻找尚未给定的普遍规律或统一视角时，即需“反思判断力”，其先验原则正是把自然设想为“合乎人类理解力或内在目的的”（合目的性）。前半部是**主观形式的合目的性**（审美无概念契合认知能力），后半部则是**客观质料的合目的性**（有机体部分与整体互为因果）。",
+        "sources": [
+          {
+            "label": "SEP · Kant's Aesthetics and Teleology §1–3",
+            "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+          },
+          {
+            "label": "Project Gutenberg · Critique of Judgement",
+            "url": "https://www.gutenberg.org/ebooks/48433"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "kant:work:judgment:sec:beautiful-taste",
+          "kind": "chapter",
+          "name": "审美判断力分析论（上）·鉴赏四契机与无目的合目的性",
+          "title": "《判断力批判》审美判断力分析论（上）·鉴赏四契机与无目的合目的性",
+          "location": "KU §§1–22；Ak. 5:203–244",
+          "text": "以“鉴赏判断不是认识判断，而是审美的”破题（§1, 5:203），沿着质、量、关系、模态四项逻辑表逐一界定“美”：（1）质：“无一切利害关切的愉悦”（ohne alles Interesse，5:204–211），借以严格把美从“适意”（感官快感，受欲望占有欲捆绑）与“善”（概念与道德应然赞许）中剥离出来；（2）量：“无概念而普遍令人愉悦者”（5:211–219），因为审美虽不靠概念推理证明，却理直气壮地“要求”（ansinnen）他人一致赞同，第 9 节归因于“想象力与知性在认知一般中的自由和谐游戏”；（3）关系：“无目的的合目的性形式”（Zweckmäßigkeit ohne Zweck，5:226–236），据此区分脱离概念束缚的“自由美”（花朵、贝壳、无标题纯音乐）与预设功能完美概念的“附庸美”（教堂、人像）；（4）模态：奠基于人类共通感（sensus communis）的“范例必然性”（§§18–22）。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/48433",
+          "readingNote": {
+            "title": "精读要点：第 9 节“一切判断力批判的钥匙”——先有自由游戏还是先有快感？",
+            "summary": "第 9 节（Ak. 5:216–219）揭晓了审美主观普遍性的秘密：并不是先觉得爽再传播给别人，而是认知能力的“普遍可传达状态”本身产生无利害愉悦。",
+            "location": "Ak. 5:203–244（重点 §1–5 203–211；§9 216–219；§16 229–231）",
+            "closeReading": "细读“美的分析论”须紧盯两大枢纽与后世回响：1）第 9 节提出一个反直觉的顺序——假如对对象的快感（Lust）先行、然后再去问能否普遍传达，那它就和口腹之欲的适意没什么两样；恰恰相反，正因为该表象引发了认识能力（想象力与知性不受特定概念强制的协调自由游戏），这种认知一般状态天然具有**普遍可传达性**，这种可传达的协调共鸣才涌现出审美愉悦；2）第 40 节进一步把“共通感”（sensus communis）升华为“设身处地站在他人立场思考的宽广心胸”——汉娜·阿伦特晚年正据此将审美判断改造为政治判断力哲学的核心。",
+            "sources": [
+              {
+                "label": "SEP · Kant's Aesthetics and Teleology §2.1–2.4",
+                "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+              },
+              {
+                "label": "Project Gutenberg · Critique of Judgement",
+                "url": "https://www.gutenberg.org/ebooks/48433"
+              }
+            ]
+          }
+        },
+        {
+          "id": "kant:work:judgment:sec:sublime-deduction-antinomy",
+          "kind": "chapter",
+          "name": "崇高分析论、纯粹审美演绎与“美作为德性象征”",
+          "title": "《判断力批判》崇高分析论、纯粹审美演绎与“美作为德性象征”",
+          "location": "KU §§23–60；Ak. 5:244–356（重点 §§23–29, §40, §49, §55–59）",
+          "text": "第 23–29 节对比“美”（关乎有限对象的清晰形式）与“崇高”（由无限庞大或威猛无形的自然现象引发，5:244–278）：在“数学的崇高”（星空、金字塔）与“力学的崇高”（风暴海啸、火山断崖）面前，人类想象力先遭遇挫败与瞬间受阻，但随后反而激起理性超感性使命之觉醒——自然外力的摧毁力虽大，却压不垮人心中尊崇道德律的独立人格尊严（5:261–264）！第 30–54 节完成纯粹鉴赏判断演绎，并在“天才与审美理念”论（§§46–50）定义天才为“自然借之给艺术立法的禀赋”，艺术作品借不可用概念穷尽的“审美理念”（ästhetische Idee）激发无限思想联想（5:314）。第 55–57 节破解“鉴赏二律背反”（品味既无法靠概念争辩证明，却又必须能要求普遍一致，故必依托“未定超感性基底”之理念）；全篇第 59 节壮丽总结：“美是道德善的象征”（5:351–354）。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/48433",
+          "readingNote": {
+            "title": "精读要点：第 59 节如何通过“象征类比”在不毁掉艺术自律的前提下连接伦理？",
+            "summary": "康德既坚决捍卫审美独立性（拒绝把艺术变成道德说教），又在 §59 指出鉴赏的自由反思训练着人脱离感官贪欲，迈向道德无利害。",
+            "location": "Ak. 5:244–356（崇高 244–266；共通感 §40 293–296；天才 §49 313–317；§59 351–354）",
+            "closeReading": "精读这组章节需理清三点张力：1）**崇高真正崇高在哪里**？康德多次强调风暴与高山本身并不崇高，真正崇高的是我们自身超越自然恐惧的“理性使命”（5:264），自然巨观只是借其不合目的性反衬出人心的超感性维度；2）**天才论**（§§46–49）界定“艺术之美不是科学公式的模仿，而靠唤醒不可概念化的审美理念”，直接点亮德意志浪漫派；3）**第 59 节**：象征（Symbol）不同于图型（Schema），是通过“反思规则的相似性”间接展露超感性理念——正如审美自由不屈从外在概念与欲望，道德自由亦自主立法、普遍可期，由此构成第三批判从感性跨往实践自由的第一座桥梁。",
+            "sources": [
+              {
+                "label": "SEP · Kant's Aesthetics and Teleology §2.5–2.9",
+                "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+              },
+              {
+                "label": "Project Gutenberg · Critique of Judgement",
+                "url": "https://www.gutenberg.org/ebooks/48433"
+              }
+            ]
+          }
+        },
+        {
+          "id": "kant:work:judgment:sec:teleology",
+          "kind": "chapter",
+          "name": "目的论判断力批判·有机体“自然目的”与体系合拢",
+          "title": "《判断力批判》目的论判断力批判·有机体“自然目的”与体系合拢",
+          "location": "KU §§61–91；Ak. 5:359–485（重点 §§64–65, §§69–78, §§84–91）",
+          "text": "转向客观自然界中单纯机械因果律似乎无力独自解释的现象——生命有机体（§§61–68, 5:359–384）。第 64–65 节以树木的繁衍、生长与自我修复为例，对比机械钟表（齿轮相互推动却不能制造新齿轮或修补缺损）与有机体（Organismus）：有机体不仅是“有组织的”，而且是“自我组织的”（ein organisiertes und sich selbst organisierendes Wesen，5:374），其部分与整体**互为原因和结果**（“自然目的” Naturzweck），故人类知性绝无法期待出现“一根草叶的牛顿”（5:400）。随后的《目的论二律背反》（§§69–78）正面化解“一切物体产生皆依纯机械律”与“某些事物必须依目的因评判”的冲突：二者都不是对自然本体的“构成性”断定，而只是人类有限“推论知性”（相对应一个设想中的“直观知性” intellectus archetypus，§77）必须并用的“范导性”探索准则！最后方法论（§§79–91）指出唯有具备自由立法能力的人类作为“终极目的”（Endzweck，§84），才能令整个自然目的系统向《实践理性批判》的道德神学合拢。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/48433",
+          "readingNote": {
+            "title": "精读要点：第 77 节“直观知性”与德国观念论（谢林/黑格尔）的思想爆破点",
+            "summary": "康德将有机目的性严格降格为人类认知的“范导性辅助视角”，但他在 §77 勾勒的“直观知性”与整体优先性却直接激发黑格尔扬弃物自身。",
+            "location": "Ak. 5:369–485（自然目的 §§64–65；草叶牛顿 §75 400；直观知性 §77 405–410；终极目的 §84 434–436）",
+            "closeReading": "第三批判第二部分在科学哲学史与德国观念论史上地位极其显赫：1）对于生物学哲学，康德深刻辨明了机械还原解释的有限性与生命系统自组织整体观的不可消解性（既严防盲目目的论神学泛滥，又避免机械还原抹杀生物功能结构）；2）对于谢林、歌德与黑格尔，第 77 节（5:405–410）几乎就是德国观念论的“秘密路线图”：康德为对比人类“从部分拼合整体”的有限知性而设想了一种“从整体直观直贯部分”的原型知性（intellectus archetypus），随即谨慎宣布这只是限界概念——黑格尔日后却盛赞《判断力批判》正是康德最接近真理的著作，并宣称“理性本身”实际上已经跨越了康德设定的那道人类有限性边界。",
+            "sources": [
+              {
+                "label": "SEP · Kant's Aesthetics and Teleology §3",
+                "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+              },
+              {
+                "label": "SEP · Immanuel Kant §7",
+                "url": "https://plato.stanford.edu/entries/kant/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "kant:work:peace",
       "title": "论永久和平",
-      "aliases": [],
+      "aliases": [
+        "永久和平论",
+        "Zum ewigen Frieden"
+      ],
       "year": "1795",
       "maturity": "guided",
-      "description": "规划以国内共和制、国际自由国家联盟与世界公民权为支柱的和平法权蓝图，深刻影响现代国际关系与全球正义思想。",
+      "description": "拟作“条约体”写就的近代法权政治名篇，提出禁绝常备军与兼并的六条先决条款，并确立以国内共和制、国际自由国家联盟与世界公民普遍友好权为支柱的三大正式条款，主张哪怕“一群魔鬼只要有理智”也能被宪制力学引向和平法权秩序。",
+      "edition": "两节正式与先决条款、两补充与两附录（Ak. 8:341–386）",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/kant1795.pdf",
+      "catalog": "https://plato.stanford.edu/entries/kant-social-political/",
       "readingNote": null,
       "sections": []
     }

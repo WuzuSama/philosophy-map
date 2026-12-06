@@ -12,8 +12,40 @@
   "era": "nineteenth",
   "domain": "metaphysics",
   "maturity": "deep",
-  "summary": "德国观念论的巅峰集大成者。黑格尔克服康德现象与物自身、自然与自由、应然与实然的尖锐对立，将真理理解为在历史与矛盾冲突中动态展开的整体——“实体即主体”，其辩证法、主奴承认与伦理国家理论深刻塑造了马克思、存在主义与全部现当代欧陆思想。",
+  "summary": "德国观念论的巅峰集大成者。面对康德现象与物自身、自然与自由、应然与实然的尖锐断裂，黑格尔主张真理既非静态实体亦非抽象自我，而是在内在矛盾与“扬弃”（Aufhebung）运动中自我展开的整体——“实体即主体”。他以辩证法、相互承认与“伦理实体”重塑现代本体论与国家法哲学，当代学界持续争论其体系究竟属形而上学绝对精神论还是后康德式规范实践哲学。",
+  "scopeNote": "早期在伯尔尼与法兰克福研读宗教、政治经济学与荷尔德林影响；耶拿时期（1801–1807）与谢林合编杂志并写成《精神现象学》（1807）；纽伦堡时期写成三卷本《大逻辑》（1812–1816，1831/1832 年生前修订《存在论》第二版）；海德堡与柏林时期刊行《哲学全书》（1817/1827/1830）及《法哲学原理》（1820/1821）。《历史哲学讲演录》《美学》《宗教哲学》《哲学史》等讲义均系逝世后门人依据黑格尔提纲手稿与听课笔记编纂（含《法哲学》与《小逻辑》中的口头“附释” Zusätze）。",
   "source": "https://plato.stanford.edu/entries/hegel/",
+  "additionalSources": [
+    {
+      "label": "SEP · Hegel's Dialectics",
+      "url": "https://plato.stanford.edu/entries/hegel-dialectics/"
+    },
+    {
+      "label": "SEP · Hegel's Social and Political Philosophy",
+      "url": "https://plato.stanford.edu/entries/hegel-social-political/"
+    },
+    {
+      "label": "SEP · Hegel's Aesthetics",
+      "url": "https://plato.stanford.edu/entries/hegel-aesthetics/"
+    }
+  ],
+  "corpus": {
+    "note": "德文最高权威历史校勘本为北莱茵—威斯特法伦科学院与波鸿黑格尔档案馆编、Felix Meiner 出版的《黑格尔全集》（Gesammelte Werke，简称 GW，1968 年起）：GW 9 收录《精神现象学》（1807），GW 11 与 GW 12 收录初版《逻辑学》（1812/1813 存在论与本质论；1816 概念论），GW 21 收录 1832 年修订版《存在论》，GW 14 收录《法哲学原理》（1820/1821，含 §§1–360 及笔记），GW 13/19/20 收录三版《哲学科学全书纲要》。通行教学亦用 Suhrkamp 二十卷《著作集》（TWA）；英文学界对《精神现象学》普遍并引 A. V. Miller 译本连续段落号（§1–808）及 Pinkard 新译，《逻辑学》用 Miller 或 di Giovanni 译本，《法哲学》用 Nisbet/Wood 译本；中文通行贺麟、杨祖陶、先刚、范扬/张企泰等译本。",
+    "references": [
+      {
+        "label": "SEP · G. W. F. Hegel 主条目",
+        "url": "https://plato.stanford.edu/entries/hegel/"
+      },
+      {
+        "label": "Hegel-by-HyperText (MIA) · 黑格尔英译电子库",
+        "url": "https://www.marxists.org/reference/archive/hegel/index.htm"
+      },
+      {
+        "label": "Project Gutenberg · Phänomenologie des Geistes（德文原版）",
+        "url": "https://www.gutenberg.org/ebooks/6698"
+      }
+    ]
+  },
   "keywords": [
     "辩证法",
     "主奴承认",
@@ -24,8 +56,8 @@
   "themes": [
     {
       "id": "hegel:theme:dialectic-spirit",
-      "title": "实体即主体、否定性与辩证法",
-      "guide": "真理不是静止的结论，而是包含否定与扬弃（Aufhebung）的完整展开过程；一切有限规定都在自身内在矛盾中向更具体、更丰富的整体转化。",
+      "title": "实体即主体、否定性与思辨辩证法",
+      "guide": "突破知性（Verstand）把概念僵化割裂的界限，证明一切有限规定皆在其自身内含否定矛盾，通过“既取消、又保存并提升”的“扬弃”（Aufhebung）推进至更具体的整体——“真理是整体，实体同时就是主体”。《大逻辑》进一步将形而上学重构为纯粹思想概念自身无前提的辩证推演。",
       "workIds": [
         "hegel:work:phenomenology",
         "hegel:work:logic"
@@ -34,7 +66,7 @@
     {
       "id": "hegel:theme:recognition-master-slave",
       "title": "自我意识与主奴承认辩证法",
-      "guide": "自我意识唯有在另一个自由自我意识的承认中才能实现；主奴斗争揭示单方面强制服从无法带来真正的承认，反而是奴隶在劳动改造自然中获得独立自我意识。",
+      "guide": "自我意识唯有被另一个独立自由的自我意识所“承认”（Anerkennung），才获得客观实在性；试图以暴力强迫对方降为纯粹工具的“主人”最终陷入依附奴隶却得不到平等承认的悖论，反倒是“奴隶”在面对死亡绝对主宰的战栗与劳动改造外物中，在物上印刻自身形式而成就真正的独立意识。",
       "workIds": [
         "hegel:work:phenomenology"
       ]
@@ -42,7 +74,7 @@
     {
       "id": "hegel:theme:sittlichkeit-state",
       "title": "市民社会、伦理实体与自由国家",
-      "guide": "超越抽象个体法权与康德式空洞主观道德，主张自由只能在家庭、市民社会与现代法治国家的有机“伦理生活”（Sittlichkeit）中成为现实。",
+      "guide": "把康德只停留在内心空洞普遍化检验的“主观道德”（Moralität）与罗马式原子财产“抽象法”，共同安顿在家庭、市民社会与现代宪政国家的具体制度“伦理生活”（Sittlichkeit）中；尤为洞见深刻地解剖市场“市民社会”如何在满足需要同时撕裂出极度富裕与无产“贱民”（Pöbel），而现代国家须作为自由的现实化加以统筹调节。",
       "workIds": [
         "hegel:work:philosophy-of-right"
       ]
@@ -50,7 +82,7 @@
     {
       "id": "hegel:theme:world-history",
       "title": "世界历史与自由意识的进展",
-      "guide": "“世界历史无非是自由意识的进展”——借“理性的狡计”解读历史冲突如何于个体激情背后推动人类制度从一人自由迈向全体自由。",
+      "guide": "在绝对精神历史化与客观精神最高界碑的交汇处，主张“世界历史无非是自由意识的进展”，并以“理性的狡计”（List der Vernunft）解释个体激情、英雄野心与民族兴衰如何在非意图后果中推动人类自由制度历东方、希腊、罗马迈向现代全体公民自由。",
       "workIds": [
         "hegel:work:philosophy-of-right",
         "hegel:work:philosophy-of-history"
@@ -62,89 +94,429 @@
       "from": "hegel:theme:dialectic-spirit",
       "to": "hegel:theme:recognition-master-slave",
       "label": "主体展开",
-      "note": "意识经验的辩证推进在主奴承认中由认识论跃入社会主体间性。"
+      "note": "意识经验通过确定否定超越主客对立的认识论框架，在第四章直接跃入主体间相互承认的社会实践场域。"
     },
     {
       "from": "hegel:theme:recognition-master-slave",
       "to": "hegel:theme:sittlichkeit-state",
       "label": "制度落脚",
-      "note": "相互承认的理想最终需要在现代法治国家与伦理共同体中制度化。"
+      "note": "孤立主奴之间非对称的强制承认充满矛盾，唯有在相互尊重人格法权、市民协作与法治宪制国家的伦理共同体中方获制度和解。"
+    },
+    {
+      "from": "hegel:theme:sittlichkeit-state",
+      "to": "hegel:theme:world-history",
+      "label": "历史审判",
+      "note": "具体国家之间不存在高于主权者的世界警察，历史冲突由此交由《法哲学原理》末章的“世界历史法庭”加以裁断。"
+    },
+    {
+      "from": "hegel:theme:world-history",
+      "to": "hegel:theme:dialectic-spirit",
+      "label": "绝对回归",
+      "note": "绝对精神在历史与文化教化中走完外化与异化航程，在哲学概念中自我认识为一切实在之合理内核。"
     }
   ],
   "works": [
     {
       "id": "hegel:work:phenomenology",
       "title": "精神现象学",
-      "aliases": [],
+      "aliases": [
+        "Phänomenologie des Geistes"
+      ],
       "year": "1807",
       "maturity": "deep",
-      "description": "黑格尔思想的诞生之地与秘密，追踪意识从最朴素的感性确定性一路历经主奴斗争、苦恼意识、启蒙与绝对自由，最终抵达绝对精神的壮阔航程。",
-      "edition": "按自然意识演进阶段分章（序言、意识、自我意识、理性、精神、宗教、绝对知识）",
-      "source": "https://www.marxists.org/reference/archive/hegel/works/ph/phba.htm",
-      "readingNote": null,
+      "description": "黑格尔耶拿时期在拿破仑炮声中完成的心灵史诗与哲学体系“科学导引”。全书以自然意识的“绝望之路”为舞台，让每一种自以为掌握了真理的意识形态（感性确定性、知觉、主奴、苦恼意识、观察理性、安提戈涅伦理、启蒙、法国大革命恐怖、康德道德、艺术宗教）在自身内部暴露矛盾并辩证跃迁，最终抵达与自身和解的“绝对知识”。",
+      "edition": "序言、导论与八章（GW 9；Miller 译本段落号 §1–808）",
+      "source": "https://www.marxists.org/reference/archive/hegel/works/ph/pinkard-translation-of-phenomenology.pdf",
+      "catalog": "https://www.marxists.org/reference/archive/hegel/works/ph/phconten.htm",
+      "additionalSources": [
+        {
+          "label": "Project Gutenberg · 德文原版",
+          "url": "https://www.gutenberg.org/ebooks/6698"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：如何理解“确定否定”与“替自然意识自带标尺”的方法论？",
+        "summary": "黑格尔既不从外部把另一套哲学标准强加给日常意识，也不陷入单纯毁灭性的皮浪怀疑；每种意识形态都是自己检验自己并在失败中孕育新形态。",
+        "location": "GW 9；Miller §§1–808（导论 §§73–89 给出全书方法钥匙）",
+        "closeReading": "全书常被喻为一部“哲学教化小说”（Bildungsroman），其严密推进全系于《导论》（§§73–89）确立的“内在批判”法：每一种意识形态（如“感性确定性”或“斯多葛自由”）都内置一对尺度——它心目中的“真理标准”（自在之物）与它实际拥有的“认识经验”（为意识之物）；当我们把这对内部尺度互相核对时，意识自己就会撞上落差并被迫重构对象与自身（即“确定的否定” bestimmte Negation，§79）。正因如此，读者切勿把全书看成单纯个人心理成长——从第 6 章“精神”起，主奴与理性的个人形态揭晓为早已嵌入整个城邦、启蒙与革命历史共同体中的社会结构。",
+        "sources": [
+          {
+            "label": "SEP · G. W. F. Hegel §3.1",
+            "url": "https://plato.stanford.edu/entries/hegel/"
+          },
+          {
+            "label": "MIA · Phenomenology TOC",
+            "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phconten.htm"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "hegel:work:phenomenology:sec:preface",
           "kind": "chapter",
-          "name": "序言·实体即主体与真理为整体",
-          "title": "《精神现象学》序言·实体即主体与真理为整体",
-          "location": "序言",
-          "text": "阐明真理不是一次性铸成的硬币，而是包含否定过程在内的有机整体，批判谢林式抽象同一为“一切牛都是黑的夜”。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "序言与导论·“实体即主体”与确定否定",
+          "title": "《精神现象学》序言与导论·“实体即主体”与确定否定",
+          "location": "GW 9:9–62；Miller §§1–89（序言 §§1–72；导论 §§73–89）",
+          "text": "后补写成的《序言》是黑格尔全部哲学的总宣言：真理绝不是脱离过程、像铸币一样现成塞进口袋的干瘪结论，而是“包含着否定性劳动的完整展开整体”（Das Wahre ist das Ganze，§§18–20）。§16 以“在黑夜里所有的牛都是黑的”公开讽刺谢林式缺乏概念中介与差异的抽象“绝对同一”，并在 §17 亮出整部德国观念论的枢轴命题——“一切都在于把真实的东西不仅理解和表述为实体，而且同样理解和表述为主体”（既回应斯宾诺莎的静态实体，又超越费希特的纯主观自我）。随后在《导论》（§§73–89）中猛烈驳斥康德式的“认识工具审查论”（仿佛把认识当成望远镜或粘鸟胶、害怕出错反倒成了害怕真理本身，§§73–76），以“确定否定”取代无结果的抽象怀疑，并让“我们”（哲学观察者）看着意识一步步经历自己的“绝望之路”。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/hegel/works/ph/phprefac.htm",
+          "readingNote": {
+            "title": "精读要点：为什么说康德式的“认知恐惧”本身就是最深的独断预设？",
+            "summary": "《导论》§§73–76 对一切先验认识论（从洛克到康德）的打击极为致命：你凭什么先站到认识之外去检验认识工具是否扭曲了实在？",
+            "location": "Miller §§16–23, §§73–89（GW 9:17–21, 53–62）",
+            "closeReading": "精读序言与导论务必紧盯这两把思想手术刀：1）**反认识论预设**（§§73–75）：所谓“在求知之前先批判认识工具本身”（像学游泳前先不下水）暗中偷运了两条毫无根据的假定——把认识工具与绝对真理想象成彼此隔绝的两个外部物件，并以为把工具折射扣掉就能剩下一块原汁原味的“纯粹物自身”；2）**花蕾、花朵与果实的有机整体喻**（§2）：后来的概念并非简单把前者斥为“假话”扔掉，而是使互相冲突的环节共构唯一生命历程——这正是黑格尔反对三段式“正—反—合”公式化套用的明证（黑格尔本人反而批评康德与费希特式的死板三元图式，§50）。",
+            "sources": [
+              {
+                "label": "SEP · Hegel's Dialectics",
+                "url": "https://plato.stanford.edu/entries/hegel-dialectics/"
+              },
+              {
+                "label": "MIA · Phenomenology Preface",
+                "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phprefac.htm"
+              }
+            ]
+          }
         },
         {
           "id": "hegel:work:phenomenology:sec:sense-certainty",
           "kind": "chapter",
-          "name": "感性确定性·这一个的瓦解",
-          "title": "《精神现象学》感性确定性·这一个的瓦解",
-          "location": "意识·第一章",
-          "text": "检验号称最直接丰富的感性经验（“此时”“此地”），证明一旦说出口，它们便暴露为最空洞抽象的共相，从而瓦解朴素经验直接性神话。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第 1–3 章·感性确定性、知觉与“力与知性”",
+          "title": "《精神现象学》第 1–3 章·感性确定性、知觉与“力与知性”",
+          "location": "GW 9:63–102；Miller §§90–165（感性 §§90–110；知觉 §§111–131；力与知性 §§132–165）",
+          "text": "意识卷以号称最丰富、最直接可靠的朴素经验论立场——“感性确定性”（§§90–110）开场：意识宣称不加任何概念中介即可抓住眼前独一无二的“这一个”（此时、此地）。黑格尔设下一场犀利检验：试把“现在是什么？”写下来——“现在是黑夜”；到了正午再看纸条，那真理却枯萎了！无论语言如何努力指向“此时”“此地”“这个我”，只要说出口，指示词立即暴露为可套用在一切昼夜时空他人身上的最空洞“共相”（Allgemeines，§§95–107），击碎了“无概念的纯直接所予神话”。第二章“知觉”（§§111–131）随即在“单一事物 vs 杂多属性（如盐既白又咸又方）”的矛盾中瓦解常识物质实体观；第三章“力与知性”（§§132–165）透过现象背后永恒不变的自然律与“颠倒世界”（verkehrte Welt），揭示知性苦苦追索的“内在超感性幕后”，原来正是正在审视并概念化它的“自我意识”自身！",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/hegel/works/ph/phaa.htm",
+          "readingNote": {
+            "title": "精读要点：超越经验论与分析哲学“所予神话”（Myth of the Given）的源头",
+            "summary": "从塞拉斯（Sellars）到麦克道威尔（McDowell）及布兰顿（Brandom），当代分析哲学纷纷回到第 1 章重读对“纯直接感官所予”的摧毁。",
+            "location": "Miller §§90–110, §§132–165（GW 9:63–102）",
+            "closeReading": "留意“感性确定性”三阶段反驳步步逼紧：1）客体端（“此时此地”，§§95–99）：指涉具体单一却只能靠普遍共相表达；2）主体端（“这是我看到的一棵树，他人看到的是房子”，§§100–102）：无数个“我”互相抵消，使“我”同样变成最普遍的代词；3）最后拒绝开口说话、只用手指着一个点（§§105–108）：但只要这一指经过时间瞬间展开，这一刹那早已化作过去之系列，根本无法冻结出孤立原子！于是意识从被动“凝视客体”被迫转向审视那个积极主动赋予对象意义的“自我意识”（§165）。",
+            "sources": [
+              {
+                "label": "SEP · G. W. F. Hegel §3.1",
+                "url": "https://plato.stanford.edu/entries/hegel/"
+              },
+              {
+                "label": "MIA · Sense-Certainty",
+                "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phaa.htm"
+              }
+            ]
+          }
         },
         {
           "id": "hegel:work:phenomenology:sec:master-slave",
           "kind": "chapter",
-          "name": "独立与依赖·主人与奴隶",
-          "title": "《精神现象学》独立与依赖·主人与奴隶",
-          "location": "自我意识·第四章A",
-          "text": "哲学史上最具影响力的篇章之一：由生死承认之战转入主奴关系反转，揭示劳动、畏惧与塑造外物如何反向成就奴隶的真正自主性。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第 4 章·自我意识、主奴承认与苦恼意识",
+          "title": "《精神现象学》第 4 章·自我意识、主奴承认与苦恼意识",
+          "location": "GW 9:103–131；Miller §§166–230（承认与主奴 §§178–196；苦恼意识 §§197–230）",
+          "text": "跨入“真理的本土王国”后，起初孤立自恋的自我意识企图借“欲望”（Begierde）吞噬消费外物来证明自身至上性，却发现毁灭对象只能引发欲望无穷重演——唯有面对另一个同样有独立自由意志的自我意识，欲望才能获得真正满足：“自我意识唯有作为一个被承认的存在者，才在自身之中并为了自身而存在”（§§175–178）。于是爆发为赌上生命的“生死承认斗争”（§§186–189）：若一方真死，承认便告落空；若一方因惧怕“绝对的主人——死亡”而投降臣服，便分化出“主人”与“奴隶”（§§190–196）。反转随即发生：主人安坐享乐却只能依赖奴隶劳动去中介自然、并满足于一个丧失独立性的下人所献上的廉价屈从（存在性承认悖论）；相反，奴隶因经历死亡震颤而融化一切固定执念，并在服务劳作（Arbeit）的克制塑造中，把自己的形式与意志永久刻入外在客观物质世界，由此反转获得真正的独立自我意识（§195）。后半章追踪此后退入内心自由的“斯多葛主义”、“怀疑主义”与撕裂于尘世卑微和彼岸不变神圣之间的“苦恼意识”（§§197–230）。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/hegel/works/ph/phba.htm",
+          "readingNote": {
+            "title": "精读要点：科耶夫“人类历史马达”解 vs 康德—费希特规范承认解",
+            "summary": "短短十九段（§§178–196）何以成为马克思异化劳动、萨特他者凝视、波伏娃女性主义与霍耐特承认理论的共同圣经？",
+            "location": "Miller §§166–230（重点 §§178–196 奴隶劳动 §195；苦恼意识 §§206–230）",
+            "closeReading": "精读第 4 章须防一种常见简化误读——把主奴辩证法当成奴隶“起义推翻主人”的政治革命：1）文本本身并没有写奴隶发动武装暴动，而是呈现**认识论与结构反转**：劳动（作为受抑制的欲望与持久塑形）使奴隶在客观实在中照见了自己的理性形式（§195），故真正推动意识跃入后文“斯多葛/理性”的是受过劳作陶冶的奴隶意识；2）科耶夫 1930 年代巴黎著名讲座把这段高度人类学—马克思主义化为“阶级斗争原初场景”，深刻影响了萨特、拉康、波伏娃与法农；而皮平（Pippin）、平卡德（Pinkard）等后康德学者则强调它实质上是解释“客观规范权威何以无法独断自封、必须立足于相互负责的社会承认空间”。",
+            "sources": [
+              {
+                "label": "SEP · Hegel's Social and Political Philosophy",
+                "url": "https://plato.stanford.edu/entries/hegel-social-political/"
+              },
+              {
+                "label": "MIA · Lordship and Bondage",
+                "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phba.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hegel:work:phenomenology:sec:spirit-morality",
+          "kind": "chapter",
+          "name": "第 6 章·精神（伦理秩序、启蒙恐怖与道德宽恕）",
+          "title": "《精神现象学》第 6 章·精神（伦理秩序、启蒙恐怖与道德宽恕）",
+          "location": "GW 9:238–362；Miller §§438–671（希腊伦理 §§444–483；教化与恐怖 §§484–595；道德与优美灵魂 §§596–671）",
+          "text": "第 6 章首次由抽象心理形态切入真实历史社会结构——“作为现实世界的精神”。A 节以索福克勒斯《安提戈涅》剖析古典希腊城邦和谐伦理的悲剧解体：克瑞翁代表白昼公开的“人的法律”（城邦政治），安提戈涅守护黑夜血缘的“神的法律”（家庭葬礼），双方同样正当却互不相容，令古典伦理在无辜的悲剧罪责中崩解（§§444–476），沦入原子化的罗马“法权状态”。B 节转入自我异化的现代教化世界，在“启蒙与迷信斗争”（§§538–573）后直指 1793 年法国大革命“绝对自由与恐怖”（§§582–595）：试图抹除一切中间社会等级差别的纯抽象普遍意志，一旦落实行动便只剩“砍掉脑袋像切一颗卷心菜般毫无意义”的断头台恐怖。C 节（§§596–671）检视康德道德世界观内部的伪善“颠倒”（Verstellung），追踪孤芳自赏、拒绝污染双手行动的“优美灵魂”（schöne Seele），最终在审断者与行动者彼此认罪和解的一句“和解之是”（versöhnendes Ja，§671）中显露出神圣宽恕的真义。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/hegel/works/ph/phc2.htm",
+          "readingNote": {
+            "title": "精读要点：从“安提戈涅的悲剧”到“绝对自由与恐怖”——为何现代性必须拥有市民社会分化？",
+            "summary": "第 6 章集中呈现黑格尔对法国大革命最深沉的政治诊断，并为《法哲学》中“中间制度层级”奠定历史哲学前提。",
+            "location": "Miller §§444–483, §§582–595, §§632–671（GW 9:241–362）",
+            "closeReading": "留意第 6 章内部严密的三重历史批判：1）**对浪漫希腊怀旧的清醒告别**：希腊城邦固然美妙和谐，但它靠压抑现代个体反思良心来维系——一旦安提戈涅与克瑞翁被迫各自片面践行绝对义务，和谐立即碎裂；2）**对卢梭式无中介公意的警告**（§§584–595）：当每个人都不肯归属任何专业团体、等级或法律分支而直接宣称自己代表全体普遍意志时，任何具体政府派别都只是“一个派系”，唯有纯粹否定性的死亡能充当抽象普遍性的工作；3）**优美灵魂与宽恕**（§§658–671）：凡具体行动就难免带来未曾预料的片面污点，唯有既勇于承责行动、又在互相承认各自有限性的宽恕中，真实的精神共同体才告诞生。",
+            "sources": [
+              {
+                "label": "SEP · G. W. F. Hegel §3.1",
+                "url": "https://plato.stanford.edu/entries/hegel/"
+              },
+              {
+                "label": "MIA · Spirit",
+                "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phc2.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hegel:work:phenomenology:sec:religion-absolute",
+          "kind": "chapter",
+          "name": "第 7–8 章·启示宗教表象与“绝对知识”收束",
+          "title": "《精神现象学》第 7–8 章·启示宗教表象与“绝对知识”收束",
+          "location": "GW 9:363–434；Miller §§672–808（绝对知识 §§788–808）",
+          "text": "第 7 章追溯宗教如何从“自然宗教”（光明、植物、动物崇拜）经希腊“艺术宗教”（雕塑神像、颂歌、悲剧与喜剧对诸神面具的调侃解构，§§699–747）走入基督教“启示宗教”（道成肉身与“神自身之死”：十字架受难意味着那个遥远抽象彼岸的绝对上帝在有限时间中死去，从而复活为共同体中的圣灵，§§748–787）。终章第 8 章《绝对知识》（§§788–808）仅用二十一段迅捷完成体系收拢：宗教在内容上已经拥有“神人合一、无限就在有限中”的真理，却仍局限于以历史故事和彼岸“表象”（Vorstellung）方式把握它；“绝对知识”并不宣布人类此后不再犯错或历史终结于无所不知的超级大脑，而是把历代精神经验从外在时间表象转化为纯粹自我反思的“概念”（Begriff，§§798–808），最后引用席勒诗句，揭示“被概念把握了的历史”（begriffene Geschichte）正是科学（《逻辑学》）得以启程的土壤。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/hegel/works/ph/phc4.htm",
+          "readingNote": {
+            "title": "精读要点：“绝对知识”是狂妄的 omniscience（全知），还是“不再受困于主客分裂的思维形态”？",
+            "summary": "清除把“绝对知识”误认为黑格尔声称自己掌握了全部自然物理与未来历史事实的流行漫画式误解。",
+            "location": "Miller §§748–808（绝对知识 §§788–808；GW 9:422–434）",
+            "closeReading": "紧扣 §§798–808 能化解对黑格尔的最大成见：1）绝对知识（das absolute Wissen）所“绝对”的并非掌握了一切经验细节事实，而是**克服了全书一路折磨意识的“主观确定性与客观实在永隔一道鸿沟”的认识论二元幻觉**（§798）；它明白一切经验判断与规范标准的权威都内在于历史性理性共同体自我修正的概念实践之中；2）在宗教哲学史上，§§752–785 对基督教“圣灵共同体”的解读深刻影响了施特劳斯、鲍威尔与费尔巴哈（进而开启马克思把“彼岸神学还原为尘世人学”的左翼青年黑格尔派革命）；3）末尾 §808 把时间性历史与概念性逻辑并称为绝对精神的两个面，直接开启《逻辑学》的纯思想领域。",
+            "sources": [
+              {
+                "label": "SEP · G. W. F. Hegel §3.1",
+                "url": "https://plato.stanford.edu/entries/hegel/"
+              },
+              {
+                "label": "MIA · Absolute Knowledge",
+                "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phc4.htm"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "hegel:work:logic",
       "title": "逻辑学（大逻辑）",
-      "aliases": [],
+      "aliases": [
+        "Wissenschaft der Logik",
+        "大逻辑"
+      ],
       "year": "1812–1816",
-      "maturity": "guided",
-      "description": "以纯粹思想概念的自我运动重塑形而上学，从“纯有—纯无—变易”推演至本质论与概念论。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "黑格尔耗尽心血重构西方第一哲学（本体论）的核心体系巨著，分为客观逻辑（《存在论》《本质论》）与主观逻辑（《概念论》）三卷。黑格尔明确宣称逻辑学既不是剥离一切内容的空洞形式推理规则，也不是仅存于头脑的心理规律，而是纯粹思想规定在“彻底无前提”开端中自我推演的客观理性结构。",
+      "edition": "两部三卷（GW 11 1812/13 初版；GW 12 1816 概念论；GW 21 1832 修订版存在论）",
+      "source": "https://www.marxists.org/reference/archive/hegel/works/hl/index.htm",
+      "catalog": "https://plato.stanford.edu/entries/hegel-dialectics/",
+      "readingNote": {
+        "title": "全书导读：没有“形式与内容分裂”的形而上学逻辑学，究竟在推演什么？",
+        "summary": "在康德把范畴仅仅当作主观知性装扮现象的滤镜之后，《大逻辑》意图释放纯思想概念本身的客观本体力量。",
+        "location": "Wissenschaft der Logik, Vorreden & Bücher I–III（GW 11, 12, 21）",
+        "closeReading": "“这门科学的内容是上帝在创造自然与有限精神之前的永恒本质中的展示”（GW 21:34）——对这句话的解释恰是当代黑格尔学界“传统形而上学派”（Taylor / Beiser / Houlgate）与“后康德语义—规范派”（Pippin / Brandom）的主战场：前者视《逻辑学》为揭示存在自身客观概念结构的严密本体论；后者将其解读为人类思考“一般存在物”所必然遵循的自我立法之根本范畴逻辑。无论取何径，全书由浅入深依次呈献三种思维机制：**存在论**中的“向他者过渡”（Übergehen）、**本质论**中的“在对方中映现”（Scheinen）与**概念论**中的“在差异中自主展开”（Entwicklung）。",
+        "sources": [
+          {
+            "label": "SEP · Hegel's Dialectics §1–4",
+            "url": "https://plato.stanford.edu/entries/hegel-dialectics/"
+          },
+          {
+            "label": "MIA · Science of Logic",
+            "url": "https://www.marxists.org/reference/archive/hegel/works/hl/index.htm"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "hegel:work:logic:sec:doctrine-of-being",
+          "kind": "volume",
+          "name": "第一卷存在论·“纯有—纯无—变易”与真假无限",
+          "title": "《逻辑学（大逻辑）》第一卷存在论·“纯有—纯无—变易”与真假无限",
+          "location": "GW 21:53–383（1832 二版）/ GW 11:33–240（1812 初版）",
+          "text": "以“必须用什么作为科学的开端？”（GW 21:53–65）开启无任何独断前提的思辨航程：不能以丰富具体的上帝或“我思”开端（否则皆暗含未审查的多重规定），只能以最单纯、最空洞无任何规定性的“纯存在”（reines Sein）开端。然而恰恰因为“纯存在”毫无任何内容可供区分和把握，它即刻在思想中就“实际上正是纯无”（reines Nichts，GW 21:68–69）；但这并非停滞等同，二者的真相恰是彼此不断相互过渡消失的“变易”（Werden，70）。变易凝聚为带有限定与他者界限的“定在”（Dasein / 某物与他物）。在“有限与无限”章（123–144）中，黑格尔精妙批判把无限搁置在有限彼岸、只能用“1, 2, 3…永无止境加法”去追赶的“恶无限”（schlechte Unendlichkeit），确立“真无限”（wahrhafte Unendlichkeit）为“在自身中通过他者而回归自身”、内在于有限变革之中的自主整体，随后推演“量”与质、量统一的“尺度”（Maß）。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/hegel/works/hl/hlbeing.htm",
+          "readingNote": {
+            "title": "精读要点：“纯有 = 纯无”绝非文字游戏，以及克尔凯郭尔对“逻辑中出现运动”的发难",
+            "summary": "纯有并不是说“这棵树存在 = 不存在”，而是剥夺一切具体质的规定性后，“纯然无规定之有”与“纯无”在概念内涵上无法分辨。",
+            "location": "GW 21:53–144（“开端” 53–65；“有—无—变易” 68–95；“真假无限” 123–144）",
+            "closeReading": "精读《存在论》须直面两大著名交锋：1）谢林晚年、特伦德伦堡与克尔凯郭尔均猛烈抨击黑格尔在“纯有—纯无”中悄悄偷渡了经验直觉中的时间“运动”（Werden），因为静态抽象概念自己根本不会动！黑格尔学派（如 Houlgate）回应称：思想在思考“无规定之有”的瞬间就已经在发生向“无”的消失与涌现，所谓的“不动概念”恰恰才需要外部僵化想象力的固定；2）“真无限 vs 恶无限”是黑格尔批判康德与费希特“无穷尽却永远达不到的道德应当（Sollen）”的理论核心，亦深刻影响阿多诺对总体性的辩论。",
+            "sources": [
+              {
+                "label": "SEP · Hegel's Dialectics §2–3",
+                "url": "https://plato.stanford.edu/entries/hegel-dialectics/"
+              },
+              {
+                "label": "MIA · Doctrine of Being",
+                "url": "https://www.marxists.org/reference/archive/hegel/works/hl/hlbeing.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hegel:work:logic:sec:doctrine-of-essence",
+          "kind": "volume",
+          "name": "第二卷本质论·反思规定、内在矛盾与自由过渡",
+          "title": "《逻辑学（大逻辑）》第二卷本质论·反思规定、内在矛盾与自由过渡",
+          "location": "GW 11:241–409（本质的反思、现象、现实）",
+          "text": "当直接的质与量在“尺度”中瓦解后，思想不再停留在表面直接流变，而是下潜到表象背后的深层结构——“本质是过去了的存在”（Wesen ist das gewesene Sein，GW 11:241）。本质的范畴总是成双配对出现（内与外、根据与被根据、实体与偶性、原因与结果）。在极具颠覆性的《反思规定》章（258–290），黑格尔逐条拆解形式逻辑奉为金科玉律的三大基本定律——同一律（A=A 其实空洞到什么都没说，且只有通过“非 A”才能成立）、差异律与矛盾律——反过来宣告：“一切事物本身都是自相矛盾的……矛盾是一切运动和生命力的根源”（286）。终篇《现实性》（Wirklichkeit）批判斯宾诺莎把个体压扁在盲目必然实体之下，指出当因果不再单向压迫外物而发展为“相互作用”（Wechselwirkung）时，相互依存的两端在对方身上发现的恰恰是自己的本质——必然性遂在透明自我规定中翻转迈入自由的“概念论”（407–409）。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/hegel/works/hl/hlessenc.htm",
+          "readingNote": {
+            "title": "精读要点：黑格尔真的主张“P 与 非 P 同时为真”的逻辑爆炸吗？——“矛盾律”辨微",
+            "summary": "列宁在《哲学笔记》中特别标记《本质论》为“理解《资本论》的秘诀”；当代学者则澄清黑格尔并非在废除日常指称不矛盾，而是在批判孤立片面的谓词本体论。",
+            "location": "GW 11:258–291（同一/差异/矛盾）；369–409（必然性到相互作用）",
+            "closeReading": "理解“矛盾是运动之根源”（GW 11:286）必须摆脱“黑格尔不懂初等逻辑”的庸俗指控：1）在“同一与差异”中，黑格尔揭露的是每一个有限事物的根本张力——一粒种子既企图在当下保持自己，其本质又恰恰内含否定自己作为“单纯种子”而冲向发芽成树的趋力；同理，资本主义商品既作为使用价值又有待否定向抽象交换价值转化；2）《本质论》对“本质与现象”的剖析彻底颠倒柏拉图主义——**不存在躲在一切显现背后永远不现身的神秘“纯本质”**，“本质必须显现”（Das Wesen muß erscheinen），现象就是本质自身全部矛盾结构的实际暴露。",
+            "sources": [
+              {
+                "label": "SEP · Hegel's Dialectics §3",
+                "url": "https://plato.stanford.edu/entries/hegel-dialectics/"
+              },
+              {
+                "label": "MIA · Doctrine of Essence",
+                "url": "https://www.marxists.org/reference/archive/hegel/works/hl/hlessenc.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hegel:work:logic:sec:doctrine-of-concept",
+          "kind": "volume",
+          "name": "第三卷概念论·主观性、客观性（目的论）与绝对理念",
+          "title": "《逻辑学（大逻辑）》第三卷概念论·主观性、客观性（目的论）与绝对理念",
+          "location": "GW 12:11–253（主观性、客观性、理念）",
+          "text": "跨入“自由的王国”后，《概念论》推翻形式逻辑把“概念”缩水成干瘪抽象共有标签的做法，证明真正“概念”（Begriff）必然是**普遍性（Allgemeinheit）、特殊性（Besonderheit）与个别性（Einzelheit）**自我分化而又互为中介的有机统一（GW 12:32–52）——这一三元逻辑构架正是黑格尔后文构想国家与个体和解的深层骨架。第二篇“客观性”（127–172）以严密范畴序列排列三种解释世界模型：机械论（外在碰撞，133–147）、化学论（内在亲和融合，148–153）以及目的论（Teleologie，154–172，高度致敬康德《第三批判》发现的“内在目的性”）。终篇“理念”（Die Idee，173–253）实现概念与客观实在性的统一，经过“生命”、“认识的理念”（真与善）最终抵达全书最高巅峰《绝对理念》（236–253）：绝对理念没有任何额外神秘内容，它无非是对全书所走过之“辩证方法本身”的完全清澈的自我意识。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/hegel/works/hl/hlnotion.htm",
+          "readingNote": {
+            "title": "精读要点：从“客观性中的目的论”到“绝对理念作为纯粹方法”",
+            "summary": "为什么黑格尔说《绝对理念》的全部内容就是此前从纯有推演至此的“方法本身”？以及“目的论”何以反超机械论？",
+            "location": "GW 12:32–52, 154–178, 236–253",
+            "closeReading": "留意《概念论》两项惊人反转：1）“目的论”（154–172）反驳把自然界拆碎为彼此漠不关心的外部因果机械拼图：在工具和劳动中（列宁极其盛赞此段已触及历史唯物主义！），人的主观目的通过占据并顺应机械物质规律的“理性的狡计”而在客观外物中实现了自身；2）全书末尾《绝对理念》并没有揭示某种外星秘教真理，恰恰相反，它用极冷静的笔触声明“理念无非是把握住自身的全部方法流程”——一旦纯粹思想在逻辑圈环中自我封口，它便自由地将自身“外化”（entläßt）为时空中的《自然哲学》与《精神哲学》。",
+            "sources": [
+              {
+                "label": "SEP · G. W. F. Hegel §3.2",
+                "url": "https://plato.stanford.edu/entries/hegel/"
+              },
+              {
+                "label": "MIA · Doctrine of the Concept",
+                "url": "https://www.marxists.org/reference/archive/hegel/works/hl/hlnotion.htm"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hegel:work:philosophy-of-right",
       "title": "法哲学原理",
-      "aliases": [],
+      "aliases": [
+        "Grundlinien der Philosophie des Rechts",
+        "法哲学"
+      ],
       "year": "1820",
-      "maturity": "guided",
-      "description": "以自由意志的现实化为脉络，依次展开抽象法、道德与伦理（家庭、市民社会、国家），并包含“凡是合乎理性的东西都是现实的”著名序言。",
-      "source": "https://www.marxists.org/reference/archive/hegel/works/pr/prstate.htm",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "黑格尔柏林大学讲授期间出版的最成熟政治社会哲学体系，围绕“自由意志如何一步步获得客观实在制度形态”（即“法” Recht）展开三段式宏大论证：抽象法（人格与财产权）→ 道德（康德式主观良心与意图）→ 伦理（家庭、市民社会与现代法治国家），并深刻揭示现代市场社会贫富分化与世界历史裁决的内在张力。",
+      "edition": "序言、导论与三部共 §§1–360（含黑格尔注释与甘斯等编补附释 Zusätze）；GW 14",
+      "source": "https://www.marxists.org/reference/archive/hegel/works/pr/philosophy-of-right.pdf",
+      "catalog": "https://www.marxists.org/reference/archive/hegel/works/pr/index.htm",
+      "readingNote": {
+        "title": "全书导读：“凡是合乎理性的都是现实的”是普鲁士护教口号还是温和批判尺度？",
+        "summary": "从序言“双命题”（Doppelsatz）到市民社会的“贱民”困局，这部被马克思逐段批判的经典绝非简单的保守主义辩护书。",
+        "location": "Grundlinien der Philosophie des Rechts, Vorrede & §§1–360（GW 14）",
+        "closeReading": "读懂《法哲学》首先必须摆脱 19–20 世纪两大片面标签（极权国家主义鼓吹者 vs 普鲁士专制喉舌）：1）《小逻辑》§6 明确澄清，序言中的“现实”（Wirklichkeit）绝非街头巷尾一切苟且“现存事物”（Existenz），而仅指**自身带有内在理性必然性的活的现实**——恩格斯甚至据此推论，一旦某旧制度丧失理性活力，这句话就会立刻变成革命宣告；2）在制度设计上，黑格尔主张陪审团公开审判、新闻出版相对自由、议会立宪限权、职业同业公会社会保障以及严格保护私有财产；3）全书最核心的理论野心在于证明：现代个人自由绝不能靠回到荒野或纯内心独白保住，而必须栖身于一个多层制衡的合理制度之家。",
+        "sources": [
+          {
+            "label": "SEP · Hegel's Social and Political Philosophy §1–5",
+            "url": "https://plato.stanford.edu/entries/hegel-social-political/"
+          },
+          {
+            "label": "MIA · Philosophy of Right TOC",
+            "url": "https://www.marxists.org/reference/archive/hegel/works/pr/index.htm"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "hegel:work:philosophy-of-right:sec:preface-abstract-morality",
+          "kind": "chapter",
+          "name": "序言、抽象法与道德·理性现实、财产与康德批判",
+          "title": "《法哲学原理》序言、抽象法与道德·理性现实、财产与康德批判",
+          "location": "PR Preface, §§1–141；GW 14,1（抽象法 §§34–104；道德 §§105–141）",
+          "text": "《序言》高悬两条千古争议警语：“凡是合乎理性的东西都是现实的，凡是现实的东西都是合乎理性的”，以及“密涅瓦的猫头鹰要到黄昏才起飞”——哲学只能把握自己时代在思想中的精华，无权像柏拉图或乌托邦家那样去教训国家“应该怎样”（GW 14,1:14–16）。第一部“抽象法”（§§34–104）从最薄弱外在的自由形态出发：自由意志必须先在具体外物上占有产权（§§41–71，拒绝柏拉图废除私产，但禁止将人格自由异化出卖 §66）、通过“契约”（§§72–81）实现两主体意志共识，并在“不法与刑罚”（§§82–104）中反对功利威慑论、捍卫惩罚是对犯罪人自身隐含理性法则的尊重（§100）。第二部“道德”（§§105–141）深入行为者的主观意图与良心，充分肯定“主观自由的权利乃古代与现代的分水岭”（§124），随后在 §§135–141 猛烈抨击康德定言命令陷入“空洞形式主义”（若不先预设财产权或生命权这些具体内容，任何准则皆可无矛盾地普遍化）且单凭纯良心极易滑向伪善。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/hegel/works/pr/preface.htm",
+          "readingNote": {
+            "title": "精读要点：从“黑格尔的刑罚尊严论”到对康德定言命令的“空洞形式指责”",
+            "summary": "惩罚不是拿鞭子吓唬潜在罪犯的恐吓机器（那等于把人当狗一样驯化，§99），而是把罪犯视作须为自身普遍原则负责的理性人。",
+            "location": "PR Preface; §§34–141（刑罚 §§97–103；“空洞形式” §§135–140）",
+            "closeReading": "留意第 1–2 部两场极其现代的交锋：1）在 §§97–101，黑格尔反驳费尔巴哈（老法学家保罗·冯·费尔巴哈）的心理威慑刑罚观：如果惩罚只是为了吓唬别人，你就把受罚者纯当成杀鸡儆猴的手段（违反康德第二公式）；相反，罪犯以偷窃或暴力立下的准则等于自己否认普遍财产或人身，惩罚无非是“对否定之否定”（让行为逻辑回落到他自己头上）；2）关于 §135 对康德的“空洞性指控”至今辩论激烈——伍德（Wood）与科尔斯戈德等学者在“废除私有财产会不会矛盾”问题上持续检验：究竟康德真得靠社会制度前提才能导出具体义务，还是黑格尔低估了普遍化意志的约束力？",
+            "sources": [
+              {
+                "label": "SEP · Hegel's Social and Political Philosophy §2–3",
+                "url": "https://plato.stanford.edu/entries/hegel-social-political/"
+              },
+              {
+                "label": "MIA · Philosophy of Right Preface",
+                "url": "https://www.marxists.org/reference/archive/hegel/works/pr/preface.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hegel:work:philosophy-of-right:sec:civil-society",
+          "kind": "chapter",
+          "name": "伦理前二环·家庭与市民社会的撕裂（“贱民”困境）",
+          "title": "《法哲学原理》伦理前二环·家庭与市民社会的撕裂（“贱民”困境）",
+          "location": "PR §§142–256；GW 14,1（家庭 §§158–181；市民社会 §§182–256）",
+          "text": "第三部“伦理”（Sittlichkeit，§§142–360）在现存共同体制度习俗中克服抽象法权与空洞道德的分裂。第一环“家庭”（§§158–181）奠基于爱与自然团结。第二环“市民社会”（bürgerliche Gesellschaft，§§182–256）则是黑格尔政治经济学思想最具震撼力的原创贡献——他首次在哲学体系中把亚当·斯密与大卫·李嘉图揭示的自由市场经济从“国家”中单独剥离出来：这是一个人人把他人仅当作满足自己私利之工具的“利己战场”（§§182–187），但劳动分工的“需要体系”（§§189–208）又客观织出一只“看不见的手”的全面相互依赖网！然而第 241–248 节极其冷峻地宣告：市场自由不仅不会自然消弭贫困，反而随着资本积聚与机械细化必然同步生产出“过度富裕的另一极”——被剥夺生计荣誉感、失去自食其力尊严并怨恨整个法律秩序的“贱民”（Pöbel，§244）！无论是直接施舍（违背劳动尊严）还是由政府出面雇工增产（只会加剧产能过剩危机，§245），“市民社会在自身财富过剩面前反而并不够富裕来消除贫困”，只能依靠外向殖民扩张、公共司法救济及“同业公会”（Korporation，§§250–256）给予团结照拂。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/hegel/works/pr/prcivils.htm",
+          "readingNote": {
+            "title": "精读要点：§§241–248 的自我拆解——马克思政治经济学批判的直接跳板",
+            "summary": "黑格尔诚实到毫不掩饰资本主义市场的内在结构性悖论：市场既解放个体独立性，又凭自身法则生产出无法内部救治的贫富两极撕裂。",
+            "location": "PR §§182–256（重点 §§182–188, §§241–256）",
+            "closeReading": "将 §§241–248 与斯密《国富论》及马克思《资本论》并读无比震撼：1）与古典自由派幻想完全放任市场即可达成普遍和谐不同，黑格尔精准看出：社会愈繁荣，劳动愈趋向高度机械分工，工人的生计就越受制于随时波动的世界市场；2）§245 的两难推理堪比凯恩斯与马克思危机论前奏——政府若直接发救济金，受救济者不用劳动即得活命（破坏市民社会立身之本的自尊）；政府若替失业者创造公共工厂岗位，却又会在需求本就不足的市场上抛入更多产品！3）同业公会（§§250–256）因此不仅是行业协会，更是把孤立原子市民重新粘合回国家“第二个家庭”并防止他们沦为无根原子群氓的核心中间纽带。",
+            "sources": [
+              {
+                "label": "SEP · Hegel's Social and Political Philosophy §4.2",
+                "url": "https://plato.stanford.edu/entries/hegel-social-political/"
+              },
+              {
+                "label": "MIA · Civil Society",
+                "url": "https://www.marxists.org/reference/archive/hegel/works/pr/prcivils.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hegel:work:philosophy-of-right:sec:state-world-history",
+          "kind": "chapter",
+          "name": "伦理第三环·现代法治国家、主权与世界历史法庭",
+          "title": "《法哲学原理》伦理第三环·现代法治国家、主权与世界历史法庭",
+          "location": "PR §§257–360；GW 14,1（国内公法 §§260–329；国际法 §§330–340；世界历史 §§341–360）",
+          "text": "以“国家是伦理理念的现实”（§257）总领全章，坚决驳斥霍布斯、洛克把国家贬低为仅仅保护财产与性命的“急难国家（Notstaat）或守夜人契约”（§258）。倘若市民误以为没有国家保障个体也能先存在、再凑在一起签契约立国，那恰是本末倒置：现代国家的真正宏伟之处在于，它既允许“主观特殊性利益和市场追求”（市民社会）充分释放，又借宪法分权机制将它们自觉引回共同体普遍善之中（§260）。黑格尔设计的宪政国家区分相互协作而非敌对制衡的三权：掌握终极决断盖章符号（“给 i 上点一点”）的立宪君主权（§§275–286）、专业官僚行政权（§§287–297）以及基于同业公会和行业代表而非盲目原子一人一票的等级立法权（§§298–319）。终局转向主权国之间的国际关系（§§321–340）：驳斥康德“永久和平联盟”幻想，指出主权国间无最高法庭，最终只能诉诸世界历史法庭（Die Weltgeschichte ist das Weltgericht，§340–360）。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/hegel/works/pr/prstate.htm",
+          "readingNote": {
+            "title": "精读要点：从“1843 年马克思《黑格尔法哲学批判》”到当代自由主义 vs 社群主义争论",
+            "summary": "为什么青年马克思恰恰盯住 §§261–313 的国家与市民社会关系逐节批注，揭发黑格尔把现实颠倒成“绝对概念的寓言”？",
+            "location": "PR §§257–360（国家本质 §§257–261；三权 §§272–319；世界历史 §§340–360）",
+            "closeReading": "精读第三环最须留意两重张力：1）**对社会契约论的根本反叛**（§258）：国家不是随时可以按私人买卖契约撤回的股份公司，因为连稳定人格、自由判断与公正契约执法本身，都是在法治共同体文化教化中才能养成的；2）**马克思的精确击穿**：在 1843 年手稿中，青年马克思肯定黑格尔敏锐地看到了现代“政治国家”与利己“市民社会”之间的深刻分裂，却一针见血批评黑格尔用逻辑概念（“理念分化自己为市民社会与家庭以彰显国家”）颠倒了真正的主词与谓词——在现实里，不是国家理念创造了市民社会和家庭，而是市民社会与官僚利益结构决定了国家宪制！",
+            "sources": [
+              {
+                "label": "SEP · Hegel's Social and Political Philosophy §4.3–5",
+                "url": "https://plato.stanford.edu/entries/hegel-social-political/"
+              },
+              {
+                "label": "MIA · The State",
+                "url": "https://www.marxists.org/reference/archive/hegel/works/pr/prstate.htm"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "hegel:work:philosophy-of-history",
       "title": "历史哲学讲演录",
-      "aliases": [],
+      "aliases": [
+        "世界历史哲学讲演录",
+        "Lectures on the Philosophy of History"
+      ],
       "year": "1837（身后整理）",
       "maturity": "guided",
-      "description": "从东方、希腊、罗马至日耳曼现代世界宏大勾勒世界精神与自由意识的历史演进。",
-      "attribution": "据黑格尔柏林讲演与听课笔记编定",
+      "description": "宏观追踪世界精神从东方（“只有一人自由”）经希腊—罗马（“部分人自由”）最终迈入现代日耳曼—基督教世界（“人作为人本身皆自由”）的历史长卷，绪论细致辨析原始历史、反思历史与哲学历史三种史学视野。",
+      "attribution": "据黑格尔 1822–1831 年柏林讲演手稿与听课笔记编定（身后初版 1837）",
+      "edition": "绪论与四部分（东方、希腊、罗马、日耳曼世界）；TWA 12 / Sibree 英译",
       "source": "https://www.marxists.org/reference/archive/hegel/works/hi/introduction.htm",
+      "catalog": "https://plato.stanford.edu/entries/hegel/",
       "readingNote": null,
       "sections": []
     }

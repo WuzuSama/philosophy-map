@@ -12,87 +12,527 @@
   "dates": "1806–1873",
   "era": "nineteenth",
   "domain": "ethics",
-  "maturity": "catalog",
-  "summary": "19 世纪自由主义与成熟功利主义的集大成者。密尔修订边沁纯量化功利主义，区分快乐的“质”与“量”（“宁做不满足的苏格拉底，不做满足的猪”）；在《论自由》中确立划时代“伤害原则”捍卫思想与个性自由，并成为最早在议会力主妇女选举权的自由派哲学家。",
+  "maturity": "deep",
+  "summary": "19 世纪自由主义、激进经验论与成熟功利主义的集大成者。密尔自幼承受父亲与边沁严格功利主义教育，经历 1826 年精神危机后吸纳浪漫派与托克维尔洞见，拒绝任何先天直觉教条，在《逻辑体系》中以彻底经验论重塑归纳科学方法；在伦理与政治哲学中引入快乐的“质”与“伤害原则”，捍卫异见争鸣、个性培育与性别完全平等。",
+  "scopeNote": "思想脉络以 1826 年“精神危机”（见《自传》第 5 章）为枢纽：青年期全盘接受边沁机械功利计算，危机后转向柯勒律治、华兹华斯与圣西门历史意识，兼与孔德通信交锋而将功利主义拓展至人格教化（Bildung）与个性自由；《论政治经济学原理》（1848）、《论自由》（1859）及《妇女的屈从地位》（1869）均深受其智识伴侣哈丽雅特·泰勒·密尔（Harriet Taylor Mill）共同探讨与合著影响。同时应如实注意密尔自由原则对当时英国殖民帝国“文明成熟阶段”所做的历史限制争议。",
   "source": "https://plato.stanford.edu/entries/mill/",
+  "additionalSources": [
+    {
+      "label": "SEP · Mill's Moral and Political Philosophy",
+      "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+    },
+    {
+      "label": "SEP · Harriet Taylor Mill",
+      "url": "https://plato.stanford.edu/entries/harriet-mill/"
+    },
+    {
+      "label": "SEP · The History of Utilitarianism",
+      "url": "https://plato.stanford.edu/entries/utilitarianism-history/"
+    }
+  ],
+  "corpus": {
+    "note": "国际最高权威标准版本为多伦多大学出版社与劳特利奇联合出版的三十三卷本《约翰·斯图亚特·密尔全集》（Collected Works of John Stuart Mill，简称 CW，John M. Robson 总编，1963–1991）：CW I 收《自传》与文学论文；CW II–III 收《政治经济学原理》；CW VII–VIII 收《逻辑体系》（第一至三卷及第四至六卷）；CW X 收伦理与宗教论文（含《功利主义》pp. 203–259 及《奥古斯特·孔德与实证主义》）；CW XVIII 收政治与社会论文第一部（含《论自由》pp. 213–310 及托克维尔书评）；CW XIX 收《代议制政府》；CW XXI 收平等、法律与教育文集（含《妇女的屈从地位》pp. 259–340 及哈丽雅特·泰勒《妇女选举权》）。",
+    "references": [
+      {
+        "label": "SEP · John Stuart Mill 主条目",
+        "url": "https://plato.stanford.edu/entries/mill/"
+      },
+      {
+        "label": "Early Modern Texts · Mill 著作精译",
+        "url": "https://www.earlymoderntexts.com/authors/mill"
+      },
+      {
+        "label": "Project Gutenberg · A System of Logic",
+        "url": "https://www.gutenberg.org/ebooks/27942"
+      }
+    ]
+  },
   "keywords": [
     "伤害原则",
     "言论自由",
     "质的功利主义",
+    "密尔五法",
     "妇女屈从"
   ],
   "themes": [
     {
+      "id": "mill:theme:empiricism-induction",
+      "title": "彻底经验论、因果归纳与精神科学逻辑",
+      "guide": "迎战康德—休厄尔派“先天直觉必然真理”，彻底贯彻经验主义到底：连三段论演绎大前提与算术几何公理都源于既往具体经验的归纳概括，实际推理实质上始终是“从特殊到特殊”。进而以自然齐一性律与著名的“密尔五法”重构自然科学方法，并在第六卷探索自由意愿相容论与人类性格形成学（Ethology）。",
+      "workIds": [
+        "mill:work:system-of-logic"
+      ]
+    },
+    {
       "id": "mill:theme:harm-principle",
-      "title": "伤害原则与思想个性自由",
-      "guide": "社会干涉个人自由的唯一正当理由是防止伤害他人；压制哪怕只有一个人的异见都是对全人类的掠夺，因为真理必须在自由交锋中保持鲜活生命力。",
+      "title": "伤害原则、舆论专制与个性自由",
+      "guide": "吸收托克维尔对民主时代“社会舆论多数暴政”的深切警觉，确立现代自由主义基石“伤害原则”：文明社会强制干涉个人意志的唯一正当理由是防止对他人的实害，父爱主义式的“为你好”绝不充分；并凭“人的可错性”与“活真理 vs 死教条”论证压制哪怕一个人的异见也是对全人类的掠夺。",
       "workIds": [
         "mill:work:on-liberty"
       ]
     },
     {
       "id": "mill:theme:qualitative-utilitarianism",
-      "title": "质的功利主义与高尚快乐",
-      "guide": "回应“功利主义是猪的哲学”指责，引入快乐的品质高低之分，主张亲历过智识、审美与道德快乐的“有资格评判者”自会偏爱更高层次的幸福。",
+      "title": "质的功利主义、道德证明与正义权利",
+      "guide": "正面回应“功利主义是猪的哲学”的责难，在“量”之外引入快乐的“质”之高低差异（“宁做不满足的苏格拉底，不做满足的猪”），由亲历过智识与审美欢愉的“有资格评判者”裁定；进而探讨良心内在制裁、欲望即“可欲性”证明，以及如何在功利最大化原则内为严格正义权利与规则留出至高地位。",
       "workIds": [
         "mill:work:utilitarianism"
       ]
     },
     {
       "id": "mill:theme:subjection-women",
-      "title": "性别平等与归纳方法论",
-      "guide": "在《妇女的屈从地位》中痛斥把历史习俗伪装成女性本性的压迫逻辑；在《逻辑体系》中系统总结契合法、差异法等著名的“密尔五法”。",
+      "title": "性别平等、婚姻正义与社会进步",
+      "guide": "把反抗“强者法则”的自由主义与反对“将后天习俗伪装成先天必然”的经验科学眼光直接引向父权家庭核心地带：揭露所谓“女性天生顺从宜室”不过是在漫长法律剥夺与教育驯化下的人为产物，论证全面废除婚姻依附、开放公民选举与职业竞争不仅符合个人正义，更是成倍释放人类理智促进全面进步的条件。",
       "workIds": [
         "mill:work:subjection-of-women",
-        "mill:work:system-of-logic"
+        "mill:work:on-liberty"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "mill:theme:empiricism-induction",
+      "to": "mill:theme:harm-principle",
+      "label": "可错根基",
+      "note": "因为一切实证知识都来自有限经验归纳、随时可被新证据推翻（彻底可错论），所以没有任何宗教、国家或舆论多数有权自称“绝对无谬”去封杀少数派讨论。"
+    },
+    {
+      "from": "mill:theme:qualitative-utilitarianism",
+      "to": "mill:theme:harm-principle",
+      "label": "幸福同构",
+      "note": "《论自由》所诉求的“基于作为进步存在者的人之永久利益的功利”，把自主选择、批判思考与个性展开本身视作《功利主义》中最高品质幸福的不可或缺成分。"
+    },
+    {
+      "from": "mill:theme:harm-principle",
+      "to": "mill:theme:subjection-women",
+      "label": "平权推展",
+      "note": "自由主义不应止步于公共议会和男士沙龙大门之外；反抗习俗专制与个体自主权的原则必须彻底瓦解家庭内部受法律护航的性别从属制。"
+    },
+    {
+      "from": "mill:theme:empiricism-induction",
+      "to": "mill:theme:subjection-women",
+      "label": "天性祛魅",
+      "note": "正如反驳政治直觉论一样，密尔借助性格学（ethology）历史经验分析拆穿了把长期教育驯化说成“女性固定不变生物天性”的意识形态。"
+    }
+  ],
   "works": [
     {
       "id": "mill:work:system-of-logic",
       "title": "逻辑体系",
-      "aliases": [],
+      "aliases": [
+        "演绎与归纳逻辑体系",
+        "A System of Logic, Ratiocinative and Inductive"
+      ],
       "year": "1843",
-      "maturity": "guided",
-      "description": "19 世纪经验主义科学方法论巅峰，系统阐述彻底经验归纳论与著名的因果探求“密尔五法”。",
-      "source": "https://www.earlymoderntexts.com/assets/pdfs/mill1843book3_1.pdf",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "19 世纪英语经验主义科学方法论的里程碑巨著（死后八次修订定型）。全书六卷把认识论战线彻底推进到演绎与数学领域，系统否定康德—休厄尔派的“先天必然直觉”，重构三段论本质与探求自然因果的“密尔五法”，并在第六卷奠定政治与社会科学方法论。",
+      "edition": "六卷（Books I–VI）；多伦多版 CW VII–VIII",
+      "source": "https://www.gutenberg.org/ebooks/27942",
+      "catalog": "https://plato.stanford.edu/entries/mill/",
+      "additionalSources": [
+        {
+          "label": "Early Modern Texts · Book III 归纳论",
+          "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1843book3.pdf"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：密尔为什么要向“直觉主义哲学”（Intuitionism）全面宣战？",
+        "summary": "在密尔眼中，政治社会保守派最惯用的武器正是宣称奴隶制、等级或性别秩序“不证自明先天如此”——只有把经验主义彻底贯彻到数学与逻辑，才能扫除一切独断直觉庇护所。",
+        "location": "A System of Logic, Books I–VI（CW VII–VIII）",
+        "closeReading": "这部八百余页的哲学专著绝非枯燥的旧式逻辑教材，而具有鲜明的思想史战斗目标（见《自传》第 7 章）：密尔盯住当时剑桥学派领军人物威廉·休厄尔（William Whewell）代表的康德—苏格兰直觉派，指出一旦允许“心中清晰不可抗拒的直觉观念（如二加二必等于四或某伦理教条）不需经验检验即可算先验客观真理”，政治神学上的老旧偏见立刻就会冒充“先天理性”！为此，前两卷把“名称与命题”以及传统三段论彻底去神秘化；第三卷借实验科学建起归纳“密尔五法”；第六卷则探索如何在不否定人类行动受动机因果制约的前提下保卫社会改革的自由可能。",
+        "sources": [
+          {
+            "label": "SEP · John Stuart Mill §2–3",
+            "url": "https://plato.stanford.edu/entries/mill/"
+          },
+          {
+            "label": "Project Gutenberg · A System of Logic",
+            "url": "https://www.gutenberg.org/ebooks/27942"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "mill:work:system-of-logic:sec:book2-deduction-empiricism",
+          "kind": "volume",
+          "name": "第二卷·三段论的“窃取论题”指责与数学经验论",
+          "title": "《逻辑体系》第二卷·三段论的“窃取论题”指责与数学经验论",
+          "location": "Logic Book II（重点 Ch. 3, Ch. 5–6）；CW VII:157–280",
+          "text": "第二卷第 3 章抛出逻辑史上著名的挑战：经典三段论（“凡人皆有死；苏格拉底是人；故苏格拉底有死”）在认识论上其实**根本没有从已知推导出任何新知识**，因为如果“苏格拉底会死”这件具体事实尚未确定，大前提“凡人皆有死”本身就已经把待证结论当作前提偷塞进去了（即犯了“窃取论题” petitio principii，CW VII:183–186）！真正的知识扩充推理从来不是从一般滑向特殊，而是**“从特殊到特殊”**（从过去观察到的张某李某会死直接推向尚未经历死亡的今人，大前提不过是便于集体备忘查验的“备忘录登记簿” register）。第 5–6 章进而将这把激进经验剃刀挥向数学哲学最后堡垒：几何学的点线面理想定义不过是从实际物体轮廓剥离抽出的经验极限，算术命题如“2+1=3”同样源自对具体石子排列组合经验的至广归纳，所谓“反面不可设想”并非先验铁律，而是习惯联想太强导致的心智局限。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1843book2.pdf",
+          "readingNote": {
+            "title": "精读要点：从弗雷格《算术基础》§7 对密尔“小石子算术”的嘲笑看分析哲学起点",
+            "summary": "密尔“一切数学终究是经验归纳科学”的激进立场虽遭弗雷格猛烈痛击，但在奎因（Quine）整体论自然主义那里却迎来出人意料的当代回声。",
+            "location": "CW VII:183–208（三段论 Ch. 3）；224–280（数学公理 Ch. 5–6）",
+            "closeReading": "精读第二卷最有收获的对读对象是弗雷格与奎因：1）弗雷格在《算术基础》§7–10 辛辣讽刺密尔的“饼干或石子加法”（难道 0 块或 10^100 块小石子摆不出实际物理堆放经验，一百万加一百万就失去必然性了吗？），从而强有力地推动了现代逻辑主义把算术锚定于纯分析集合概念；2）但密尔对“三段论作为推理检查规范与备忘录”的区分，清晰揭示了**认识发现与规则核查**的差异；直到 20 世纪中叶奎因《经验论的两个教条》打破“分析 vs 综合”绝对二分、将逻辑数学与物理并置入单一经验信念之网时，密尔彻底自然主义的遗产才重新显现生命力。",
+            "sources": [
+              {
+                "label": "SEP · John Stuart Mill §2.1–2.2",
+                "url": "https://plato.stanford.edu/entries/mill/"
+              },
+              {
+                "label": "Early Modern Texts · System of Logic Book II",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1843book2.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mill:work:system-of-logic:sec:book3-induction-methods",
+          "kind": "volume",
+          "name": "第三卷·自然齐一性、实验规律与“密尔五法”",
+          "title": "《逻辑体系》第三卷·自然齐一性、实验规律与“密尔五法”",
+          "location": "Logic Book III（重点 Ch. 3, Ch. 8）；CW VII:283–638",
+          "text": "第 1–3 章定义“归纳”（induction）为“发现并证明一般命题的思维操作”，直面休谟难题并提出极具反讽意味的解决方案：所有局部因果归纳都预设“自然进程齐一性”（Uniformity of Nature）作为终极最高大前提，而这条最高法则本身既不是先天直觉，也不是凭空猜想——它自己就是人类历代在千百万互不相关的具体领域里通过最广泛的简单枚举归纳积累起来并一再经受住检验的最高经验规律（CW VII:306–314, 567–574）。最为著名的第 8 章总结实验科学筛选真因果律的五条规范（“密尔五法”，CW VII:388–406）：（1）**求同法**（诸多发生同一现象的不同事例仅共有一项先行条件）；（2）**差异法**（有结果事例与无结果事例其余全同，唯独相差某项条件，控制实验典范）；（3）**求同求异并用法**；（4）**剩余法**（扣除已知原因对应的已知结果，余下现象必属余下先行条件）；（5）**共变法**（某条件增减必定伴随结果相应程度变化）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1843book3.pdf",
+          "readingNote": {
+            "title": "精读要点：“用简单枚举归纳去证明自然齐一性”是否陷入休谟循环？以及“密尔五法”的适用边界",
+            "summary": "密尔坦承最高齐一原则出自“简单枚举”，但他反驳：到了全人类经验规模，一次反例不现身即已具备压倒性的消除性归纳正当性。",
+            "location": "CW VII:306–314（齐一性 Ch. 3）；388–406（五法 Ch. 8）；567–574",
+            "closeReading": "细读第三卷须把握两处关键方法论洞察：1）对比简单枚举归纳（只靠“至今看见的天鹅都是白的”猜测一切天鹅皆白，极易脆弱翻车）与“排除法归纳”（密尔五法，尤其是**差异法**作为现代随机对照实验的核心逻辑原型）：科学之所以可靠，在于当自然齐一性与有限可能备选原因清单给定时，差异法能严格剔除伪因（因此休厄尔批密尔五法“只会在现成候选清单里做排除法，无法像牛顿那样靠想象创造出万有引力等新概念假说”）；2）在 Ch. 21 回应休谟归纳怀疑时，密尔试图区分“局部经验归纳”与“无例外全自然界共同确立的一阶齐一规律”，但当代科学哲学多指出该辩护在纯演绎意义上仍难以绕开休谟式的循环拷问。",
+            "sources": [
+              {
+                "label": "SEP · John Stuart Mill §2.3–2.4",
+                "url": "https://plato.stanford.edu/entries/mill/"
+              },
+              {
+                "label": "Early Modern Texts · System of Logic Book III",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1843book3.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mill:work:system-of-logic:sec:book6-moral-sciences",
+          "kind": "volume",
+          "name": "第六卷·精神科学逻辑、自由与“性格学”",
+          "title": "《逻辑体系》第六卷·精神科学逻辑、自由与“性格学”",
+          "location": "Logic Book VI（Ch. 1–12）；CW VIII:831–952",
+          "text": "将经验方法论延伸至心理学、历史与社会政策科学（“道德/精神科学” Moral Sciences）。第 2 章以极具疗愈力的笔触破解青年密尔自己深陷精神危机时最痛苦的道德哲学僵局——“自由意志与必然论”（CW VIII:836–843）：人们痛恨因果必然性，是因为错把物理“因果律”（在同样动机与品格条件下人行为具有可预测规律性）混同于冷酷剥夺反抗力的“宿命论”（Fatalism，以为不管你是否渴望改变自己都注定沦为傀儡）！密尔指出：人想要重塑自己性格的**渴望本身**，恰好就是进入心理因果链条、能够实际改写未来行为的最强新原因（因此自我改造完全自由可行）。第 5 章勾勒沟通普遍心理学规律与具体历史制度之间的“性格学”（Ethology，研究环境与制度如何养成民族和性别性格的科学）；第 6–10 章则吸纳并修正孔德实证历史社会学，提出研究复杂宏观社会变迁的“逆演绎法”（Inverse Deductive Method）。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/27942",
+          "readingNote": {
+            "title": "精读要点：“性格学”（Ethology）如何成为《论自由》与《妇女的屈从地位》的科学地基？",
+            "summary": "区分“宿命论”与“可塑性的心理因果相容论”，既让密尔走出抑郁绝望，又直接赋予社会改革与教育平权以严谨科学依据。",
+            "location": "CW VIII:836–843（自由与必然 Ch. 2）；861–874（性格学 Ch. 5）；895–930（社会方法 Ch. 7–10）",
+            "closeReading": "把第六卷读进密尔全集能发现隐藏的体系主轴：1）第 2 章“愿望也是改变品格的因果力量”（CW VIII:840–841）完美承接休谟相容论并更进一层——它直接回应了机械边沁派把人视作被动苦乐刺激机器的宿命阴霾，论证“自我培育与个性意志”在因果网中真实有效；2）第 5 章“性格学”（CW VIII:861–874）虽然密尔终生未能写成独立专著，却决定了他在政治著作中的核心信念：人并不是抽象固定不变的，制度、舆论与家庭权力结构不断雕塑着不同阶级、民族与性别的性格潜能——因此批判“现存性格即天然宿命”正是《妇女的屈从地位》的理论利刃。",
+            "sources": [
+              {
+                "label": "SEP · John Stuart Mill §2.5 & §3",
+                "url": "https://plato.stanford.edu/entries/mill/"
+              },
+              {
+                "label": "Project Gutenberg · A System of Logic",
+                "url": "https://www.gutenberg.org/ebooks/27942"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "mill:work:on-liberty",
       "title": "论自由",
-      "aliases": [],
+      "aliases": [
+        "On Liberty"
+      ],
       "year": "1859",
-      "maturity": "guided",
-      "description": "现代自由主义不朽宣言，围绕伤害原则、言论与出版自由、个性发展以及社会舆论专制展开雄辩论证。",
+      "maturity": "deep",
+      "description": "现代自由主义不朽的思想宪章（题献亡妻哈丽雅特·泰勒并坦言“我所写最佳著作的一半皆属她所有”）。全书五章聚焦民主大众时代的新威胁——并非仅仅君主专制，而是无孔不入的“社会舆论大多数暴政”，围绕划时代“伤害原则”、思想言论自由四重辩护、个性繁荣与社会强制边界展开雄辩论证。",
+      "edition": "五章；多伦多版 CW XVIII:213–310",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/mill1859.pdf",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://www.gutenberg.org/ebooks/34901",
+      "readingNote": {
+        "title": "全书导读：功利主义者如何写出了近代最坚定捍卫个人自由的宣言？",
+        "summary": "《论自由》的核心张力在于：密尔郑重宣布拒绝诉诸空洞的“抽象自然权利”，坚持把自由的终极基础依然扎在“基于作为进步存在者的人的永久利益之上的广义功利”里（CW XVIII:224）。",
+        "location": "On Liberty, Ch. I–V（CW XVIII:213–310）",
+        "closeReading": "全书五章紧扣单一核心命题展开：第 1 章《导论》吸取托克维尔警示，把“社会舆论暴政”与“政治政府暴政”并列，随即立下全书唯一简化原则——**伤害原则**（同时须警惕第 1 章末尾对“未成年人与未开化野蛮社会”所作出的殖民父权例外保留）；第 2 章针对思想与言论自由展开哲学史上最精密的辩护；第 3 章将“个人主动尝试不同生活方式（生活实验）”视作人类文明免于僵化停滞的生命血液；第 4–5 章具体测试“纯粹涉己 vs 涉他伤害”在卖淫、酒精、自愿卖身为奴契约（明确禁止卖身为奴！）、公共教育与官僚扩张上的棘手应用。",
+        "sources": [
+          {
+            "label": "SEP · Mill's Moral and Political Philosophy §3–4",
+            "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+          },
+          {
+            "label": "Early Modern Texts · On Liberty",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1859.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "mill:work:on-liberty:sec:ch1-harm-principle",
+          "kind": "chapter",
+          "name": "第 1 章·舆论多数暴政与“伤害原则”边界",
+          "title": "《论自由》第 1 章·舆论多数暴政与“伤害原则”边界",
+          "location": "On Liberty Ch. 1；CW XVIII:217–227",
+          "text": "回顾人类自由抗争史的深刻蜕变：早期“自由”意味着用宪政约束国王暴君；但当人民自己选出代议政府后，民主派以为“人民无须限制自身权力”的幻想被残酷击碎——所谓“自治”实际上往往变成**占据多数或最活跃嗓门的那部分人对少数异己者实施的“多数暴政”**，甚至比法律刑罚更可怕的是渗透日常社交、饭碗与名誉排斥的“社会习俗舆论暴政”（CW XVIII:219–220）。为此密尔在 223 页立下全书那条非常单纯的原则（伤害原则 Harm Principle）：“人类之所以有理有权可以个别地或者集体地对其中任何成员的行动自由进行干涉，唯一的目的就是自我防卫——这就是说，**对于文明群体中的任一成员，所以能够施用一种权力以反其意志而不失为正当，唯一的目的只是要防止对他人的危害（harm to others）。**仅仅因为对本人身体或道德‘好’（父爱主义或法律道德主义），绝不足以构成强制正当理由；涉己之事，个人对于自己的身心拥有绝对主权。”",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1859_1.pdf",
+          "readingNote": {
+            "title": "精读要点：什么是构成国家干涉门槛的“伤害”（Harm），以及“文明群体”例外条款争议",
+            "summary": "不是“别人看了不爽、心里被冒犯”就算伤害——密尔所说的 harm 是对他人正当且可赋予权利保护之永久利益（如人身安全、财产权与履约信任）的实际侵犯。",
+            "location": "CW XVIII:217–227（多数暴政 219–220；伤害原则 223–224；例外条款 224–225）",
+            "closeReading": "精读第 1 章务必辨析两处当代法哲学与后殖民理论焦点：1）**“伤害（harm） vs 冒犯（offence）”**：在哈特（H.L.A. Hart）与德夫林（Devlin）爵士 1960 年代著名大辩论及范伯格（Feinberg）《刑法的道德界限》中，捍卫伤害原则的关键正是坚持“仅仅因为大多数人厌恶同性伴侣或异端生活方式感到恶心冒犯，绝不构成对他人的实际权益伤害”；2）**第 224–225 页的历史阴影**：密尔同时在此写下“专制主义在面对未开化野蛮人（如东印度公司治下殖民地）时只要旨在促进进步即是合法的统治手段”——当代学者（如 Uday Mehta, Jennifer Pitts）深刻揭示了自由主义内部普遍平等愿景与维多利亚帝国发育阶段论之间刺眼的张力。",
+            "sources": [
+              {
+                "label": "SEP · Mill's Moral and Political Philosophy §3.1–3.2",
+                "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+              },
+              {
+                "label": "Early Modern Texts · On Liberty Ch. 1–2",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1859_1.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mill:work:on-liberty:sec:ch2-free-thought",
+          "kind": "chapter",
+          "name": "第 2 章·论思想与讨论自由的三重哲学辩护",
+          "title": "《论自由》第 2 章·论思想与讨论自由的三重哲学辩护",
+          "location": "On Liberty Ch. 2；CW XVIII:228–259",
+          "text": "以震撼宣言开局：“假如全人类除一人之外意见都一致，而只有那一个人持相反意见，人类也并不比那一个人假如掌握权力去压制全人类更有权去压制那一个人……因为压制一种意见就是在掠夺全人类——包括当代与后代，甚至对持异议者比对赞同者损失更大”（CW XVIII:229）。密尔按三种情形完成无懈可击的三步证明：（1）**被禁意见可能是真的**：任何审查官宣称某个意见必谬因而禁言，皆已荒谬地僭妄“自己绝对无谬”（infallibility，229–243；举苏格拉底、耶稣与奥勒留迫害基督徒为鉴）；（2）**就算被禁意见完全错误**：真理若长期垄断温室而不经受尖锐异议的搏斗质疑，哪怕它恰巧为真，在信徒头脑中也必将退化僵死成只剩背诵口号的“死教条”（dead dogma，243–251，而真正理解立场甚至必须靠“魔鬼辩护人”主动模拟强敌攻防）；（3）**最常见情形是真理与谬误各分一半**：只有冲突的片面意见自由交锋互补（如卢梭激进自然批判制衡启蒙盲目进步论，252–255），真理才得以完整生发。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1859_1.pdf",
+          "readingNote": {
+            "title": "精读要点：不仅是“免于国家逮捕”，而是防止社会自毁式的“认识论智力萎缩”",
+            "summary": "哪怕审查者心怀最纯洁的善良愿望、甚至“恰巧碰对了真命题”，单凭剥夺对立论证的自由碰撞就足以毁掉这一真理性信念的鲜活生命力。",
+            "location": "CW XVIII:228–259（无谬妄 229–243；死教条 243–251；半真理交锋 252–258）",
+            "closeReading": "精读第 2 章最见密尔论证的深刻性（远不止一般所谓“观点自由市场”）在于第 2、3 步：1）假设有一位仁慈全知审查官确实只封杀了假消息（避开了“审查者可能封杀真理”的第一步陷阱），密尔依然在第 244 页痛陈：如果不让持正统真理的人**亲身听见并费力反驳异端最凶猛犀利的真实挑战**，那么连正统派自己也会迅速忘记自己当初为什么相信它、它的理由和限定界线在哪——宗教教义和民主宪政一旦变成无人质疑的口头禅，即在精神上死去；2）第 258 页末尾仍如实划出一条冷静行为边界：平时自由印行“谷物商饿死穷人”可以，但在暴怒饥民聚在谷物商门前手持火把之时演讲同一句话，即因直逼即时暴力伤害而不再受言论豁免保护。",
+            "sources": [
+              {
+                "label": "SEP · Mill's Moral and Political Philosophy §3.3",
+                "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+              },
+              {
+                "label": "Early Modern Texts · On Liberty Ch. 1–2",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1859_1.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mill:work:on-liberty:sec:ch3-5-individuality-limits",
+          "kind": "chapter",
+          "name": "第 3–5 章·个性繁盛、“生活实验”与权威边界",
+          "title": "《论自由》第 3–5 章·个性繁盛、“生活实验”与权威边界",
+          "location": "On Liberty Ch. 3–5；CW XVIII:260–310",
+          "text": "第 3 章（260–275）把言论自由延伸至行动与生活方式领域，热情赞颂洪堡（Wilhelm von Humboldt）的“个性丰富发展”：人性并非照着同一模型批量铸造、只求听话的机器，而像一株需要四面滋养自由舒展的树木（263）。凡因恐惧舆论异样目光而一味模仿习俗者，其实根本不用自己做选择、因而丧失了人类特有的感知判断与意志肌肉——“除了模仿之外不需要任何其他能力的，只有猴子”！社会唯有允许特立独行者尝试多样“生活实验”（experiments in living，261），才不至于在集体平庸中失去更新活力（并警诫欧洲勿步“中国式静止同质僵化”之后尘，272–274）。第 4–5 章（276–310）逐一厘清“纯涉己行为之自然厌恶后果（旁人有权私下疏远劝告） vs 涉他强制制裁”界线：若人醉酒仅伤己身不得入罪，但执勤醉酒警察或遗弃妻儿赌徒则已损及明确义务（281）；第 5 章更亮明“自愿卖身为奴契约无效”悖论——自由原则绝不允许人利用一次自由同意来永久消灭未来一切自由（299–300）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1859_2.pdf",
+          "readingNote": {
+            "title": "精读要点：从“自愿卖奴契约无效”（Ch. 5）到“没有纯涉己行动”的斯蒂芬反驳",
+            "summary": "密尔拒绝自愿卖身为奴、却又容许人们走上不安全桥梁前先被拦下提醒，精确划出了“软父爱主义”（确认是否知情理性）与“硬父爱主义”（替代成熟者做决定）的区别。",
+            "location": "CW XVIII:260–310（个性 Ch. 3 260–275；涉己/涉他 Ch. 4 276–291；桥梁与卖奴 Ch. 5 292–310）",
+            "closeReading": "留意第 3–5 章三处最耐深挖的哲学细节：1）**第 5 章著名的“危桥例证”**（CW XVIII:294）：如果你看见某人正踏上一座即将坍塌的危桥却来不及喊停，你一把拉住他并不算侵犯自由——因为“自由就是做自己想做的事，而他并不想跌进河里”，只要告知危险后他仍清醒执意赴死便不得阻拦；这精准确立了现代医学伦理中的“知情同意（soft paternalism）”原则；2）**禁止自愿卖身为奴**（299–300）则显示密尔把“保持长期自主能动性本身”置于单次任意契约之上；3）同时代法学家菲茨詹姆斯·斯蒂芬（J.F. Stephen）尖锐反驳第 4 章称“没有人是孤岛，任何自毁恶习最终都波及家庭社会”，密尔在 Ch. 4（280–283）预先反击：唯有当具体特定个人或公众的明确法益义务受实质损害，而非泛泛“坏榜样或令人伤心”，才能启动法律强制。",
+            "sources": [
+              {
+                "label": "SEP · Mill's Moral and Political Philosophy §3.4–3.5",
+                "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+              },
+              {
+                "label": "Early Modern Texts · On Liberty Ch. 3–5",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1859_2.pdf"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "mill:work:utilitarianism",
       "title": "功利主义",
-      "aliases": [],
+      "aliases": [
+        "Utilitarianism"
+      ],
       "year": "1861",
-      "maturity": "guided",
-      "description": "简明而经典地系统辩护并修订功利主义，探讨快乐品质差异、内在良心约束以及功利与正义的协调。",
+      "maturity": "deep",
+      "description": "西方后果主义伦理学最精炼经典的辩护文本（1861 年连载于《弗雷泽杂志》，1863 年结集单行本）。针对当时宗教直觉派与康德派对边沁功利主义“冷酷庸俗、忽视德性与正义”的围攻，密尔在五章之内重新奠基：确立快乐品质差异、内化同情良心制裁、提出闻名于世也备受争辩的第四章“证明”，并在终章成功将“正义与权利”整合进功利体系核心。",
+      "edition": "五章；多伦多版 CW X:203–259",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/mill1863.pdf",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://www.gutenberg.org/ebooks/11224",
+      "readingNote": {
+        "title": "全书导读：密尔到底是个“行动功利主义者”还是“规则/间接功利主义者”？",
+        "summary": "结合第 2 章的“次级道德准则”（水手导航星历表）与第 5 章对“权宜 vs 正义权利”的界定，密尔比纯计算单个行为后果的边沁版本精微得多。",
+        "location": "Utilitarianism, Ch. I–V（CW X:203–259）",
+        "closeReading": "长期以来，学院派教材常将《功利主义》当作一块满是“自然主义谬误”漏洞的靶子来批判；然而近半世纪学界重读发现每章都藏有深意：1）第 2 章绝不主张人们出门每走一步都拿计算器算总幸福，而是在 224 页精妙提出“次级原则”（secondary principles，如诚实守信、不伤害）犹如航海员不必在海上从零现场测算天文，只需信任前人千百年经验攒下的航海历——唯有当两项次级原则激烈冲突时才诉诸功利第一原则仲裁；2）第 4 章常遭摩尔指责的“desirable（可欲/应当被欲求）”推论其实紧扣心理自然主义边界；3）第 5 章则将保护基本人身安全的“正义”确立为功利内部最迫切、最神圣不可轻慢的道德核心。",
+        "sources": [
+          {
+            "label": "SEP · Mill's Moral and Political Philosophy §2",
+            "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+          },
+          {
+            "label": "Early Modern Texts · Utilitarianism",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1863.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "mill:work:utilitarianism:sec:ch2-higher-pleasures",
+          "kind": "chapter",
+          "name": "第 2 章·“质的功利主义”与有资格的评判者",
+          "title": "《功利主义》第 2 章·“质的功利主义”与有资格的评判者",
+          "location": "Utilitarianism Ch. 2；CW X:209–226",
+          "text": "正面界定“最大幸福原理”：行为在促进幸福（快乐及免除痛苦）的倾向成比例上为对，在产生不幸福（痛苦及快乐丧失）的倾向上为错（CW X:210）。针对卡莱尔等人斥责快乐主义不过是“配得上猪的学说”，密尔回溯伊壁鸠鲁并大刀阔斧修订边沁仅计较强度、持续时间等“量”的快乐算法（211–213）：快乐不仅有量的多寡，更有**质（quality）的高低之别**——只要亲身充分体验过智识、想象与道德情感（“更高官能”）以及纯感官快感的“有资格的评判者”（competent judges）几乎一致坚定偏爱前者，哪怕伴随更大内心不安、宁可不做换取全部低等满足的傻瓜，这类高级快乐即在品质上具有压倒性优先权！由此留下伦理史名言（212）：“做一个不满足的人胜于做一头满足的猪；**做一个不满足的苏格拉底胜于做一个满足的傻瓜。**”后半章反驳把功利当成冷血无情算计的曲解，区分“行动规则（最大幸福）”与“个人动机（可出于爱、荣誉与责任感）”。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1863_1.pdf",
+          "readingNote": {
+            "title": "精读要点：引入“质的差异”究竟挽救了功利主义，还是悄悄背叛了纯快乐主义（Hedonism）？",
+            "summary": "布拉德利与摩尔等批评者质问：若两种同样叫“快乐”的状态无法还原为单一可比量度，凭“尊严感”裁定一种快乐更高级岂不是已偷运了非快乐价值？",
+            "location": "CW X:210–226（猪与苏格拉底 211–214；动机 vs 规则 219–221；次级准则 224–226）",
+            "closeReading": "精读第 2 章须注意密尔与传统边沁主义的两大裂变：1）**内在“尊严感”（sense of dignity）的引入**（CW X:212）：有教养的心灵哪怕明知痛苦多、却绝不愿降格去当一只满足的猪或无忧无虑的愚人，密尔将其诉诸“尊严感”——当代辩护者（如 Crisp / Donner）认为这仍属于“高阶经验质感体验自身内部的幸福分量”，而批评者则认为这已经非常接近亚里士多德客观卓越德性论或康德尊严观；2）**219–221 页极其精彩的动机辨正**：救援溺水者哪怕只为了领赏金或出于一念挚友深情（而非心中背诵“为了最大化全人类净效用”），行为本身依然合乎功利正道（因为道德动机评价归于行为者品格，而功利法则只判断行为正当与否）。",
+            "sources": [
+              {
+                "label": "SEP · Mill's Moral and Political Philosophy §2.1–2.2",
+                "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+              },
+              {
+                "label": "Early Modern Texts · Utilitarianism Ch. 1–3",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1863_1.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mill:work:utilitarianism:sec:ch3-4-sanction-proof",
+          "kind": "chapter",
+          "name": "第 3–4 章·内在良心制裁与功利原则的“证明”",
+          "title": "《功利主义》第 3–4 章·内在良心制裁与功利原则的“证明”",
+          "location": "Utilitarianism Ch. 3–4；CW X:227–239",
+          "text": "第 3 章追问“是什么力量在约束我们遵循普遍幸福？”在法律与舆论“外在制裁”之外，密尔尤为看重植根于人作为群居动物天然“社会情感”与同情共鸣的**内在制裁**（良心：因侵犯他人根本福祉而在自我反思中涌起的心灵刺痛，228–233）。最著名的第 4 章《功利原理能够得到何种证明》（234–239）坦承终极目的命题无法靠纯三段论证明，却提出三步经验“佐证”：（1）能证明某声音可听的唯一依据是有人实际听见它；同理，能证明某物“可欲”（desirable）的唯一证据就是人们实际上欲求它；（2）既然每个人都欲求自己的幸福，而各人幸福对各自为善，于是“全体幸福”对全体聚合群体即为善；（3）面对人也真心追求金钱或“德性本身”的反驳，密尔精妙用心理学“联想转移”（如守财奴最初只把金币当换面包的手段、久而久之直接热爱金币本身）论证：**人无条件追求德性不是与幸福无关的另一目标，而是德性作为幸福本身的“组成部分”（part of happiness）被欲求！**",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1863_2.pdf",
+          "readingNote": {
+            "title": "精读要点：第 4 章“摩尔式三重谬误指控”的现代学术平反与残余张力",
+            "summary": "G.E. 摩尔在《伦理学原理》痛斥第 4 章犯了混淆“能被看见（事实）”与“值得被欲求（价值）”的致命谬误；但密尔本人其实明确声明终极目的本不可用逻辑证明。",
+            "location": "CW X:227–239（社会同情 231–233；“证明”三步 234–239）",
+            "closeReading": "细读第 4 章（对照摩尔的批判与近年英语伦理学重估）能看到极精微的攻防：1）关于 **visible vs desirable**（234）：密尔其实早已在 Ch. 1（207）和 Ch. 4 首段宣告“关于终极目的的问题绝不能受制于直接逻辑证明（direct proof），只能诉诸能够打动智识去同意或不同意的经验考量”——也就是说，如果人类实际心理结构上压根没有任何人曾经欲求任何其他非幸福之物，那就拿不出别的值得作为终极价值竞争的候选者；2）关于从 **“各人欲求自己幸福 → 全体幸福对全体人可欲”** 的“合成谬误”：密尔在 1868 年复信中亲自澄清，他并不是说每个利己者都会立刻大公无私欲求他人幸福，而是论证既然“每个人自己的幸福都算一宗客观善”，那么把所有人的善加起来构成总体善（至少对于采取无私公平立场的道德共同体而言）便合情合理；3）关于**手段变为幸福内在部分**（235–238）则漂亮地回应了“美德工具论”指责。",
+            "sources": [
+              {
+                "label": "SEP · Mill's Moral and Political Philosophy §2.3–2.4",
+                "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+              },
+              {
+                "label": "Early Modern Texts · Utilitarianism Ch. 4–5",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1863_2.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mill:work:utilitarianism:sec:ch5-justice",
+          "kind": "chapter",
+          "name": "第 5 章·论正义与功利的联结（权利与“不可牺牲的个人”）",
+          "title": "《功利主义》第 5 章·论正义与功利的联结（权利与“不可牺牲的个人”）",
+          "location": "Utilitarianism Ch. 5；CW X:240–259",
+          "text": "迎战反功利主义者的最致命武器：人类内心对“正义”与“非正义”那种神圣不可侵犯、压倒一切普通方便利益的绝对直觉，难道不恰好证明功利主义在碰上“冤杀一人平息十万人暴乱”时必将彻底破产吗？密尔首先系统归纳日常所谓“正义”的六重涵义（法定权利、道德权利、应得报偿、信守契约、不偏不倚、平等），随即抓住**正义与其他一切“不完全义务”（如慷慨行善）的根本分界**（247–250）：普通慷慨义务并没有指定“必须给某特定个人”，而“正义”恰恰永远伴随着**某个具体个人可以向社会或他人主张的“可赋予权利”（assignable right）**以及违背该权利时激起的强烈自然报复与普遍同情护卫冲动！而之所以保护这些绝对个人权利（人身安全、守信、平等免于暴虐）被社会视为最神圣不可让步、甚至压倒短期权宜效用（expediency），恰恰是因为安全与自由构成了一切人其他一切幸福的绝对基础性公共利益（251–259）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1863_2.pdf",
+          "readingNote": {
+            "title": "精读要点：从“正义即最强固化的核心社会安全效用”直面罗尔斯《正义论》挑战",
+            "summary": "密尔费尽心力要在功利原则内部保护个人基本权利不被“短期效率”出卖，但罗尔斯依然追问：当极少数情况下真的“侵害少数人权利能大大增加多数人总幸福”时，规则究竟靠什么绝不退让？",
+            "location": "CW X:240–259（权利区分 247–250；安全效用根基 251–259）",
+            "closeReading": "第 5 章堪称全书思想浓度最高的一章，直接对接 20 世纪最重大政治哲学争端：1）在 247–249 页，密尔把“权利”（right）精准界定为“一个人有正当理由要求社会凭借法律之力或舆论力量保护其某项利益不受侵害”——从而摆脱了自然法神秘天赋神话，把权利扎根于人类共通的“安全需求”；2）在 251–255 页，密尔指出因为安全感是人类仅次于食物甚至高于一切瞬时享受的生存前提，“保护每个人的生命安全与诚实契约”这种规则在长期效用天平上重量近乎无穷大，因此决不允许为短期便利随意破坏（258 页对“极罕见特例：比如为救全城而强行征召或破例撒谎”留了一道极为谨慎的口子）；3）罗尔斯在《正义论》§§5–6 中依然把密尔列为对手，批评只要最终衡量尺仍是社会“总和最大化”，功利主义理论上就总无法在原则上像康德式契约那样彻底锁定个人不可侵犯边界。",
+            "sources": [
+              {
+                "label": "SEP · Mill's Moral and Political Philosophy §2.5",
+                "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+              },
+              {
+                "label": "SEP · The History of Utilitarianism",
+                "url": "https://plato.stanford.edu/entries/utilitarianism-history/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "mill:work:subjection-of-women",
       "title": "妇女的屈从地位",
-      "aliases": [],
+      "aliases": [
+        "The Subjection of Women"
+      ],
       "year": "1869",
-      "maturity": "guided",
-      "description": "现代性别平等与婚姻平权的里程碑论著，指出法律上的性别从属是人类进步的重大障碍。",
-      "source": "https://www.gutenberg.org/cache/epub/27083/pg27083-images.html",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "近代自由主义女性主义与婚姻平权不朽论著（1861 年写成，1869 年出版，延续密尔 1865 年作为下议院议员动议妇女选举权并被否决的抗争）。全书四章以冷峻法理与心理经验分析逐层拆解“女性天性适合从属”的父权幻象，痛陈法律把婚姻变成残存农奴制“合法家庭专制”，主张两性在教育、财产、选举与公职上的全面平等。",
+      "attribution": "思想酝酿与长期辩论深受哈丽雅特·泰勒·密尔及继女海伦·泰勒（Helen Taylor）共同合作影响",
+      "edition": "四章；多伦多版 CW XXI:259–340",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/mill1869.pdf",
+      "catalog": "https://www.gutenberg.org/ebooks/27083",
+      "readingNote": {
+        "title": "全书导读：当“现代契约平等社会”只剩下性别这块最后的人身依附飞地",
+        "summary": "密尔的战略极其高明：他不要求先发明一套外星新道德，而是迫使 19 世纪自诩进步开放的自由主义男性承认，性别从属正是他们自己宣称已废除的中世纪“强者出生即支配弱者”原则在现代社会的唯一活化石。",
+        "location": "The Subjection of Women, Ch. I–IV（CW XXI:259–340）",
+        "closeReading": "全书四章构成严密的推进逻辑：第 1 章破除“全人类习俗共识即天然正义”谬误，借历史学指出法律对女性的屈从地位原本单纯起源于原始体魄暴力“强者法则”，继而利用《逻辑体系》性格学论证揭穿“从来没有人见识过未受驯化约束的真正女性天性”；第 2 章以当时震惊维多利亚社会的直白笔锋，将英国普通法“夫妻一体”（coverture——妻子婚后丧失独立财产权、子女监护权乃至拒绝婚姻强暴的身体自主权）比作“比黑奴制更无孔不入的家内专制”；第 3–4 章则从功利后果反击“女子头脑不如男子”的伪生理偏见，证明解放女性不仅令两性婚姻成为“自由平等心灵之友谊学校”，更使人类智识储备立刻翻倍。",
+        "sources": [
+          {
+            "label": "SEP · Mill's Moral and Political Philosophy §5",
+            "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+          },
+          {
+            "label": "SEP · Harriet Taylor Mill",
+            "url": "https://plato.stanford.edu/entries/harriet-mill/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "mill:work:subjection-of-women:sec:ch1-subordination",
+          "kind": "chapter",
+          "name": "第 1–2 章·“女性天性”的意识形态揭穿与婚姻专制",
+          "title": "《妇女的屈从地位》第 1–2 章·“女性天性”的意识形态揭穿与婚姻专制",
+          "location": "Subjection Ch. 1–2；CW XXI:261–297",
+          "text": "第 1 章直截了当亮出全书核心论断（CW XXI:261）：一个性别在法律上从属于另一性别的原则不仅本身错了，更是如今人类进步的主要障碍之一；世人以为“女性天生顺从宜家”恰像奴隶主曾信誓旦旦宣称“黑人天生需要主人”——男权统治之所以比暴君更稳固，正因为主人不仅要女性服从，而且要求女性**内心甘愿并深爱着自己的主人**，动用全部文学、宗教与教育来把人为奴性塑造为浪漫美德（271–272）。随即抛出认识论杀手锏（276–278）：在从未做过自由放开对照实验的情况下，“我敢断言现在没有人能够、也不可能有资格说自己知道两性的自然差别到底是什么”！第 2 章（284–297）转而逐条解剖英国婚姻法“夫妻一体”制下妻子连婚前财产、子女监护与人身保护都拱手让与丈夫的荒谬处境，痛斥每一个无约束的家庭小专制君主每天都在把家庭变成培植暴虐与奴性的反公民学校（295）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1869chapter1.pdf",
+          "readingNote": {
+            "title": "精读要点：第 1 章的反本质主义认识论与“自愿屈从”心理机制批判",
+            "summary": "将密尔“没有人知道未受压抑驯化的女性本性究竟为何”与沃斯通克拉夫特及波伏娃“女人不是天生的而是被造成的”并读，清晰勾勒出三代女性主义哲学脉络。",
+            "location": "CW XXI:261–297（认识论反本质 276–278；婚姻专制 284–297）",
+            "closeReading": "留意第 1–2 章两处震撼时代的洞见：1）**反驳“既然女性自愿接受，何必强改”**（271–272）：男权通过封闭女性谋生出路（把婚嫁变作唯一体面职业），再从小灌输“温柔无主见才招男人爱”，使“顺从”变成被结构性逼出的唯一理性求生策略——这已极为逼近当代批判理论对“适应性偏好”（adaptive preferences）的剖析；2）**家庭即公民伦理的第一课堂**（294–296）：密尔辛辣嘲讽那些在议会高谈自由平等、回到家却享有一妻一仆绝对服从权的男人，“怎么可能在一个教小男孩从小把半数人类视为天然下等的家庭里，培养出真正尊重平等人权的民主公民？”——后来罗尔斯在探讨家庭作为正义社会基本结构时正继承了这一拷问。",
+            "sources": [
+              {
+                "label": "SEP · Mill's Moral and Political Philosophy §5",
+                "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+              },
+              {
+                "label": "Early Modern Texts · Subjection Ch. 1",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1869chapter1.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mill:work:subjection-of-women:sec:ch3-4-equality-progress",
+          "kind": "chapter",
+          "name": "第 3–4 章·驳“生理智识差”、解放才能与自由同伴",
+          "title": "《妇女的屈从地位》第 3–4 章·驳“生理智识差”、解放才能与自由同伴",
+          "location": "Subjection Ch. 3–4；CW XXI:298–340",
+          "text": "第 3 章迎战“女人没有出过莎士比亚或牛顿、或者女人脑容量更小”的生物学歧视（298–325）：首先用历史证据（伊丽莎白女王、圣女贞德等）证明一俟获得公共舞台，女性治理决不亚于男性；继而用科学类比拆穿“脑重即智力”庸俗论（若脑重决定智商，大象和鲸鱼早就统治牛顿了，312），指出女性之所以较少留下顶峰艺术科学巨作，纯粹是因为社会要求已婚女性把全部碎片时间献给无穷无尽的家庭琐事和社交礼节，根本剥夺了像男性学者那样专注三十年打磨一部作品的机会！第 4 章（326–340）正面描绘平权带来的双倍社会红利：一旦向另一半人类完全敞开大学、议会、法庭与专业竞争大门，世界可用高级智力人才瞬间翻倍；更为珍贵的是，平等法治将彻底净化婚姻与公共生活，使两性终于摆脱虚伪奉承与暗中操控，走向“在见识、追求与相互敬重上对等的两位自由同伴之间不可言喻的友谊”（334–336）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/mill1869chapter3.pdf",
+          "readingNote": {
+            "title": "精读要点：密尔自身也未能完全摆脱的“维多利亚家庭分工保留”与后世女性主义批评",
+            "summary": "虽然密尔极其激进地争取引进选举权、职业平等与婚内财产权，但他在第 2 章（CW XXI:297–298）仍曾妥协说“大多数已婚妇女或许仍可自愿选择照料家庭作为首选职业”——这恰被哈丽雅特·泰勒与当代学者指出仍显保守。",
+            "location": "CW XXI:297–340（脑容量反驳 312；家庭分工保留 297–298；平等友谊 334–340）",
+            "closeReading": "把《妇女的屈从地位》和哈丽雅特·泰勒 1851 年独立发表的《妇女选举权》（Enfranchisement of Women）对读，立即能分辨这对伴侣内部微妙而可贵的张力：1）密尔在第 2 章末尾顺从当时习俗妥协称，只要女性先在教育和择业上获得完整法律自由、不再受迫进入婚姻，则由妻子主内持家、丈夫外出谋生或许仍是常见“自愿分工”（297–298）；2）哈丽雅特·泰勒早在 1851 年就更为锋利地看穿了这一妥协的隐患——只要妻子在实际经济上不独立赚取收入并全揽无酬家务，即便法律条文许诺平等，家庭内部实际话语权依然难逃向挣钱一方倾斜！这份思想交锋使密尔文本在女性主义哲学史中愈加立体真实。",
+            "sources": [
+              {
+                "label": "SEP · Harriet Taylor Mill",
+                "url": "https://plato.stanford.edu/entries/harriet-mill/"
+              },
+              {
+                "label": "Early Modern Texts · Subjection Ch. 3",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/mill1869chapter3.pdf"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
