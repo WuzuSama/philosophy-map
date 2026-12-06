@@ -12,95 +12,455 @@
   "era": "modern",
   "domain": "politics",
   "maturity": "deep",
-  "summary": "近代政治哲学最具震撼力的建构者。霍布斯以几何演绎与机械唯物论重新审视人性，描绘出缺乏共同权力时“一切人对一切人的战争”的自然状态，从而论证个体出于理性自保相互订约、让渡权利以创立绝对主权者“利维坦”。",
+  "summary": "近代政治哲学最具震撼力的机械论建构者与社会契约论奠基人。面对英国内战中的宗教撕裂与主权崩塌，霍布斯毅然斩断亚里士多德“人天生是政治动物”的古典预设，将几何演绎与运动机械论引入人性与语言分析，揭示无共同威慑时理性自保者必陷入的“一切人对一切人的战争”，从而通过第 16 章“人格授权”机制推演出代表众人意志的人造巨兽“利维坦”，确立以绝对、不可分割的世俗主权换取和平法治的现代国家逻辑。",
+  "scopeNote": "政治体系先后历经三次演进与扩张：1640 年在议会与王权冲突前夕传抄、1650 年分两部分刊行的《法的要素》（含《人性》与《政体论》）奠定基本框架；流亡巴黎期间先于 1642 年用拉丁文出版“哲学体系第三部”《论公民》（1647 年增补长篇自辩脚注）；1651 年英文《利维坦》不仅在全四部架构中补齐机械认识论与庞大教会神学批判，更借第 16 章“授权代表”概念完成从单纯“放弃抵抗”到“公民成为主权行为作者”的理论飞跃；1655 年《物体论》与 1658 年《论人》补全三部曲自然科学与人性论，1668 年《利维坦》拉丁文修订版则在复辟语境下多处微调神学与主权细节。",
   "source": "https://plato.stanford.edu/entries/hobbes/",
+  "additionalSources": [
+    {
+      "label": "SEP · Hobbes's Moral and Political Philosophy",
+      "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+    }
+  ],
+  "corpus": {
+    "note": "历史标准全集为 Sir William Molesworth 编十一卷《霍布斯英文全集》（EW, 1839–1845）及五卷《拉丁文全集》（OL, 1845）。《利维坦》当代最权威校勘本为 Noel Malcolm 编牛津克拉伦登三卷本（Clarendon Edition, 2012），并列 1651 年英文初版（Head 版）与 1668 年拉丁文修订版异文；研究与教学亦广用 Richard Tuck 剑桥本（1996）与 Edwin Curley 哈克特本（1994，附 1668 年拉丁文重要异文）。《论公民》（De Cive）拉丁与英文校勘通行 Howard Warrender 克拉伦登本及 Richard Tuck / Michael Silverthorne 剑桥本（1998）；《法的要素》通行 Ferdinand Tönnies 校本。中文通行黎思复、黎廷弼译《利维坦》与应星等译《论公民》。",
+    "references": [
+      {
+        "label": "SEP · Thomas Hobbes 主条目",
+        "url": "https://plato.stanford.edu/entries/hobbes/"
+      },
+      {
+        "label": "SEP · Hobbes's Moral and Political Philosophy",
+        "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+      },
+      {
+        "label": "Early Modern Texts · Leviathan",
+        "url": "https://www.earlymoderntexts.com/authors/hobbes"
+      },
+      {
+        "label": "De Cive · 英文全译本（Philosophical Rudiments）",
+        "url": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm"
+      }
+    ]
+  },
   "keywords": [
     "自然状态",
-    "社会契约",
+    "自然法与自然权利",
+    "人格授权",
     "利维坦主权",
     "机械唯物论"
   ],
   "themes": [
     {
-      "id": "hobbes:theme:state-of-nature",
-      "title": "自然状态与理性自保",
-      "guide": "人在体力与智力上大致平等，加上资源稀缺、互相猜忌与荣誉争夺，若无令人敬畏的共同权力，生命将陷入“孤独、贫困、卑污、残忍而短寿”的战争状态。",
+      "id": "hobbes:theme:materialism",
+      "title": "机械唯物论、微动心理与名辞计算",
+      "guide": "针对经院“无形实体”及笛卡尔精神二元论，霍布斯在《物体论》与《利维坦》前六章宣称宇宙中唯一实在只有占有空间并运动着的物体：外物挤压感官触发大脑微动（conatus）产生幻象与记忆，欲望和厌恶只是朝向或避开对象的内部微动，“善恶”随个人当下胃口变动而无客观内在形式。在语义上坚持极端唯名论——“除了名称之外世上别无普遍之物”，推理不过是以语言符号作加减核算，几何学由此成为一切真科学的唯一典范。",
       "workIds": [
+        "hobbes:work:elements-of-law",
         "hobbes:work:leviathan",
-        "hobbes:work:de-cive"
+        "hobbes:work:de-corpore"
+      ]
+    },
+    {
+      "id": "hobbes:theme:state-of-nature",
+      "title": "自然平等、三重冲突与战争博弈",
+      "guide": "正面否定亚里士多德“人天生适于城邦政治”与格劳秀斯自然合群论：即便在自然禀赋上，最弱者凭计谋或结伙也足以杀死最强者，人与人实质上大致平等；加上欲望永无止境、缺乏终极至善（summum bonum）安顿人心，一旦没有令人共同敬畏的公共权力，竞争夺利、猜疑自保（先发制人）与争夺荣誉骄傲三大根源必然把人类推入“一切人对一切人的战争状态”。关键在于这并非“人人嗜血狂暴”，而是安全极度匮乏下的理性防卫困境。",
+      "workIds": [
+        "hobbes:work:elements-of-law",
+        "hobbes:work:de-cive",
+        "hobbes:work:leviathan"
       ]
     },
     {
       "id": "hobbes:theme:sovereign-contract",
-      "title": "社会契约与不可分割的主权",
-      "guide": "人们相互订约授权一位代表所有人格的主权者“利维坦”；没有刀剑的契约只是空话，唯有统一绝对的公共主权才能确保和平与法治。",
+      "title": "自然法、人格授权与不可分割的主权",
+      "guide": "严密切分代表绝对自由的“自然权利”（自我保存之自由）与理性自保戒律“自然法”（寻求和平、相互放弃万物之权、履行契约），并在反驳“愚人”毁约诱惑中证明长远守约合作才合乎理性。然而“没有刀剑的契约只是空话”：唯有借《利维坦》第 16 章精巧的“作者—演员”人格代表理论，由全体成员彼此相互订约，将自己的行为作者权授给同一位不参与立约的第三方主权者，方能把散沙般的“民众”铸造为意志统一的“国家”，同时保留生命自保的不可让渡底线与“法律沉默处”的臣民自由。",
       "workIds": [
-        "hobbes:work:leviathan",
-        "hobbes:work:de-cive"
+        "hobbes:work:de-cive",
+        "hobbes:work:leviathan"
       ]
     },
     {
-      "id": "hobbes:theme:materialism",
-      "title": "机械唯物论与语言约定",
-      "guide": "反驳经院“无形实体”概念，主张宇宙中一切存在皆为运动着的物体，感觉、欲望与推理皆可还原为物理运动与语词计算。",
+      "id": "hobbes:theme:religion-commonwealth",
+      "title": "教俗合一、基督教国家与国家解体病源",
+      "guide": "吸取英国宗教内战教训，霍布斯在《论公民》第三部与《利维坦》第 29 及第三至四部占据近半篇幅展开神学—政治清算：一旦允许公民以“私人良心”评判善恶或允许教皇、长老会自诩独立“精神王国”凌驾于民事法律，主权即告撕裂而国家必亡。故凡属公共敬拜、圣经权威释义与教会法度，必须由世俗民事主权者一手掌管；同时彻底清洗将“黑暗王国”迷信与无形鬼魂注入基督教的亚里士多德—经院哲学残余。",
       "workIds": [
+        "hobbes:work:de-cive",
         "hobbes:work:leviathan"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "hobbes:theme:materialism",
+      "to": "hobbes:theme:state-of-nature",
+      "label": "人性奠基",
+      "note": "无终极安息之“永不停歇欲望微动”与主观相对善恶观，直接堵死了依靠古典道德教化维持自然和平的可能，从而导出自然状态的脆弱猜疑。"
+    },
+    {
+      "from": "hobbes:theme:state-of-nature",
+      "to": "hobbes:theme:sovereign-contract",
+      "label": "博弈出路",
+      "note": "对暴死的理性恐惧与先发制人的博弈死结，迫使个人依理性自然法相互订约授权一位持剑的第三方主权代表，将恐惧转化为和平保障。"
+    },
+    {
+      "from": "hobbes:theme:sovereign-contract",
+      "to": "hobbes:theme:religion-commonwealth",
+      "label": "主权闭环",
+      "note": "若主权者之外仍存以“神意”或“良心”为名的平级权威，社会契约即刻瓦解；政教合一与驱逐经院鬼魅乃是保障利维坦不解体的逻辑必然。"
+    }
+  ],
   "works": [
     {
-      "id": "hobbes:work:de-cive",
-      "title": "论公民",
-      "aliases": [],
-      "year": "1642",
+      "id": "hobbes:work:elements-of-law",
+      "title": "法的要素（自然与政治）",
+      "aliases": [
+        "The Elements of Law, Natural and Politic",
+        "法的原理"
+      ],
+      "year": "1640（1650出版）",
       "maturity": "guided",
-      "description": "拉丁文政治哲学体系首作，简明勾勒自然状态、自然法与主权国家的三部曲论证。",
-      "source": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm",
+      "description": "霍布斯最早完成的系统政治哲学手稿，原供英国议会宪政危机之际以手抄本小范围传阅，1650 年未经作者授权分拆为《人性》（Human Nature）与《政体论》（De Corpore Politico）刊行。全书首次用微动感觉论贯通激情心理学、自然状态推论与主权不分割理论。",
+      "edition": "两部分共 29 章；通行 Ferdinand Tönnies 校本及 EW IV",
+      "source": "https://plato.stanford.edu/entries/hobbes-moral/",
       "readingNote": null,
       "sections": []
     },
     {
+      "id": "hobbes:work:de-corpore",
+      "title": "物体论",
+      "aliases": [
+        "De Corpore",
+        "哲学原理第一部：物体论"
+      ],
+      "year": "1655",
+      "maturity": "guided",
+      "description": "霍布斯“哲学原理三部曲”（物体、人、公民）的理论奠基卷。在“分解—综合法”下依次建构名称演算逻辑、空间时间与因果第一哲学、几何运动量比及现象物理学，系统阐发“宇宙一切存在皆为物体”的彻底机械唯物纲领。",
+      "edition": "四部共 30 章（OL I / EW I）",
+      "source": "https://plato.stanford.edu/entries/hobbes/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "hobbes:work:de-cive",
+      "title": "论公民",
+      "aliases": [
+        "De Cive",
+        "Elementorum Philosophiae Sectio Tertia De Cive"
+      ],
+      "year": "1642 / 1647",
+      "maturity": "deep",
+      "description": "“哲学原理”三部曲中因英国政局危急而率先抽印刊行的拉丁文政治专著。以《自由》《统治》《宗教》三大分部凌厉推翻亚里士多德政治动物学说，简明确立“人人自保、自然法即理性律令、民众借契约联合为单一主权人格”的严密骨骼；1647 年阿姆斯特丹版补入回应争议的长篇序言与注释。",
+      "edition": "三部共 18 章（1642 巴黎初版；1647 阿姆斯特丹增订本；OL II / EW II / Warrender 克拉伦登本）",
+      "source": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm",
+      "catalog": "https://plato.stanford.edu/entries/hobbes-moral/",
+      "readingNote": {
+        "title": "全书导读：比《利维坦》更冷峻直白的拉丁文政治哲学宣言",
+        "summary": "霍布斯在 1647 年序言自陈：公民科学完全可以绕开《物体论》和《论人》率先独立证明，因为人人只要内省自身猜疑与锁门防盗的日常经验即可直达政治根基。",
+        "location": "De Cive Preface & Parts I–III（ch. 1–18）",
+        "closeReading": "对照《论公民》与九年后的《利维坦》，能清晰捕捉霍布斯思想的深化节点：1）在《论公民》第 1–2 章中，人出让自然权利更多表述为“互不阻挠主权者使用自身既有力量”（non-resistance pact），尚未发明《利维坦》第 16 章精密的“授权代表”（authorization）理论；2）全书用极精练的拉丁语辨析“民众”（multitude，一盘散沙无法作为一个集体行动）与“人民”（populus，唯有通过单一主权意志方才存在的人格），至今仍是批判“人民反抗君主”修辞最锋利的逻辑分析武器。",
+        "sources": [
+          {
+            "label": "SEP · Hobbes's Moral and Political Philosophy §1–3",
+            "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+          },
+          {
+            "label": "De Cive · 英文全译本",
+            "url": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "hobbes:work:de-cive:sec:libertas",
+          "kind": "volume",
+          "name": "第一部《自由》·反亚里士多德与自然状态",
+          "title": "《论公民》第一部《自由》·反亚里士多德与自然状态",
+          "location": "Part I Libertas, ch. 1–4",
+          "text": "第 1 章第 2 节在开篇即直击亚里士多德《政治学》1253a“人是天生的政治动物（zoon politikon）”正统，并以著名的 1647 年长注澄清：霍布斯并非否认婴儿离了照料无法存活或人厌恶孤寂，而是指出组建政治城邦需要守信忠诚与纪律约束，绝非天性自然流露——人们聚会全为“利益或虚荣”（aut commodi aut gloriae causa）。由此从自然平等、相互畏惧推出缺乏公民社会时“人对人是狼”与一切人对一切人的战争状态，并在第 2–4 章将其归拢为不可抗拒的自保自然权利与约二十条禁止傲慢、要求守约求平的自然法，进而在第 4 章征引《圣经》证明自然法同时即是上帝之法。",
+          "editorialPassage": true,
+          "reference": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm",
+          "readingNote": {
+            "title": "精读要点：第 1 章 §2 脚注对“人不天生适于社会”的反驳拆解",
+            "summary": "霍布斯并不主张人是纯然反社会的孤狼，他批评的是古典政治哲学混淆了“喜爱群居陪伴”与“天生具备服从契约的公民德性”。",
+            "location": "De Cive ch. 1 §2 及其 1647 年脚注；ch. 2–3",
+            "closeReading": "务必细读 1647 年第 2 版补入的第 1 章 §2 长注：当时评论者指责“既然人类孤独无助，怎么会不是社会动物？”霍布斯机智回击——人们确实渴求彼此照面（甚至只为炫耀机智、嘲笑缺席者而聚会），但这恰证明推动人群扎堆的并非无私友爱，而是虚荣与盘算；至于遵守“不得违背共同安全律法”的真正城邦资格，小孩与未受法度规训者显然不具备，唯有通过教育纪律（disciplina）与契约威慑方可养成。",
+            "sources": [
+              {
+                "label": "SEP · Hobbes's Moral and Political Philosophy §3–4",
+                "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+              },
+              {
+                "label": "De Cive · Part I Libertas",
+                "url": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hobbes:work:de-cive:sec:imperium",
+          "kind": "volume",
+          "name": "第二部《统治》·“民众”与“人民”之辨及政体比较",
+          "title": "《论公民》第二部《统治》·“民众”与“人民”之辨及政体比较",
+          "location": "Part II Imperium, ch. 5–14（重点 ch. 6, 10, 12–13）",
+          "text": "第 5–6 章论证仅凭众人短暂“一致”（concordia，如乌合之众凑在一起却各怀私心）无法维持持久和平，必须由每个人将意志降服于同一人或同一议会的意志，方才发生真正的政治“联合”（unio）。第 7、10 章比较民主、贵族与君主三种政体，阐明三者在主权绝对性上毫无二致，唯独君主制在决策保密、较少派系内讧上更具实效（且在民主制中仍是“多数人统治少数人”）。第 12 章列举导致国家解体的六大叛乱邪说——首当其冲便是“个人私自判断善恶是非（即亚当偷食的禁果）”与“以为法律只约束臣民而不约束主权”；第 13 章则明确限定主权者最高职责乃“人民的安全福祉”（salus populi suprema lex）。",
+          "editorialPassage": true,
+          "reference": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm",
+          "readingNote": {
+            "title": "精读要点：第 12 章 §8 的神来之笔——“人民统治国王”其实是“国王即为人民”",
+            "summary": "霍布斯用概念分析瓦解一切反抗派口号：脱离国家主权机构而存在的“人民”在逻辑上根本不存在，存在的只是一群散乱“民众”。",
+            "location": "De Cive ch. 6 §1, ch. 12 §8, ch. 13",
+            "closeReading": "第 12 章 §8 的这句惊人悖论堪称近代国家法理学的巅峰修辞：“在一个君主制国家中，国王就是人民（Rex est populus）！”推导极为严密：如果“人民”指拥有统一法律人格、能发出唯一指令的法人团体，那么在主权诞生之前只有互不相统的“民众”（multitude）；一旦大家设立君主并以其意志代表所有人意志，反抗国王的叛乱者便只能是“散落民众对抗统一的人民”，绝无资格冒充“人民反抗暴君”。这一概念辨析后来反过来启发卢梭将主权“人民”重新归回全体公民大会。",
+            "sources": [
+              {
+                "label": "SEP · Hobbes's Moral and Political Philosophy §7–8",
+                "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+              },
+              {
+                "label": "De Cive · Part II Imperium",
+                "url": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hobbes:work:de-cive:sec:religio",
+          "kind": "volume",
+          "name": "第三部《宗教》·基督之国与得救之顺服底线",
+          "title": "《论公民》第三部《宗教》·基督之国与得救之顺服底线",
+          "location": "Part III Religio, ch. 15–18",
+          "text": "第 15 章阐明上帝藉自然理性与先知启示治理世界；第 16–17 章逐一考证旧约亚伯拉罕、摩西之约与新约基督使命，论证基督在世期间刻意拒绝代行法官与政治王权（“我的国不属这世界”），将救赎延迟至末世复活后。第 18 章从而提出极简主义基督教得救核心：进入天国只要求内心一条信仰条文——“耶稣是基督”（Jesus is the Christ），其余所有教条礼仪争端与良心冲突均无关救恩核心，基督徒对外行动唯一神圣义务即是无条件服从本国民事主权者的法律（除非主权者迫人否认基督本身，即便如此臣民也只能殉道受死而不可举剑叛乱）。",
+          "editorialPassage": true,
+          "reference": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm",
+          "readingNote": {
+            "title": "精读要点：把救恩精简为“耶稣是基督”一条教义的政治意图",
+            "summary": "在教派互相扣上“异端”屠杀的 17 世纪，最小化必需信条（Minimalist Credo）正是为了彻底剥夺神职人员煽动内战的教义筹码。",
+            "location": "De Cive ch. 17–18",
+            "closeReading": "第三部常被近代世俗读者跳过，实则是霍布斯全书成败关键：他深知如果虔诚基督徒相信“服从国王会导致下地狱”，那么对地狱永火的恐惧便会压倒对国王绞刑架的恐惧！因此第 18 章必须从神学内部釜底抽薪——凡《圣经》中非救恩必需的繁琐教义之争，统统交由世俗主权者从社会和平角度裁断，而只要内心守住“耶稣是基督”，按国法生活哪怕遵行主权指定的礼拜仪式亦绝不妨碍救恩。",
+            "sources": [
+              {
+                "label": "SEP · Hobbes's Moral and Political Philosophy §10",
+                "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+              },
+              {
+                "label": "De Cive · Part III Religio",
+                "url": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "hobbes:work:leviathan",
       "title": "利维坦",
-      "aliases": [],
-      "year": "1651",
+      "aliases": [
+        "Leviathan",
+        "利维坦：论教会国家和市民国家的实质、形式和权力"
+      ],
+      "year": "1651 / 1668",
       "maturity": "deep",
-      "description": "近代社会契约论与主权国家学说的巅峰经典，以严密几何逻辑从感官人性一路推演出人造巨兽国家机器。",
-      "edition": "全四部：论人类、论国家、论基督教国家、论黑暗王国",
+      "description": "近代政治哲学无可替代的纪念碑式巨著。以“人造人”（artificial man）开篇比喻，在“论人”“论国家”“论基督教国家”“论黑暗王国”四卷四十七章的宏大建筑中，从感官机械微动与唯名论语言哲学出发，经由自然状态博弈、第 16 章人格授权机制推出绝对不可分割的“利维坦”主权，并以近半篇幅清算基督教神学与经院形而上学对世俗秩序的侵蚀。",
+      "edition": "四部共 47 章 + 综述与结论（1651 英文版 / 1668 拉丁文版；Malcolm 克拉伦登 2012 / Tuck 剑桥本 / EW III）",
       "source": "https://www.earlymoderntexts.com/authors/hobbes",
-      "readingNote": null,
+      "catalog": "https://plato.stanford.edu/entries/hobbes-moral/",
+      "readingNote": {
+        "title": "全书导读：一部必须打通第一至四部整体阅读的“反分裂政治工程学”",
+        "summary": "切忌只读第 13–18 章社会契约切片：前十二章机械心理学、第 16 章授权代表、第 21 章自由与第 32–47 章神学批判共同构成严丝合缝的统一战线。",
+        "location": "Leviathan Parts I–IV, ch. 1–47 & Review and Conclusion",
+        "closeReading": "阅读《利维坦》需牢牢抓住三条总轴线：1）认识论清理轴（第 1–12 章与第 46 章）：先用唯名论和物体微动拆除“灵魂自主”与“分离本质”等诱发宗教狂热的语言陷阱；2）契约建国轴（第 13–21 章）：用理性自保算计破除自然状态囚徒困境，借第 16 章“人格化”创设拥有主权行为全责的唯一代表者，同时保住底线自卫自由；3）政教统一轴（第 29–47 章）：以长达半部书的解经工程证明世俗主权者即为上帝在人间唯一的合法律法代言人。",
+        "sources": [
+          {
+            "label": "SEP · Thomas Hobbes",
+            "url": "https://plato.stanford.edu/entries/hobbes/"
+          },
+          {
+            "label": "SEP · Hobbes's Moral and Political Philosophy",
+            "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+          }
+        ]
+      },
       "sections": [
+        {
+          "id": "hobbes:work:leviathan:sec:ch1-6",
+          "kind": "chapter",
+          "name": "第一部第 1–6 章·机械认识论、唯名论与欲望微动",
+          "title": "《利维坦》第一部第 1–6 章·机械认识论、唯名论与欲望微动",
+          "location": "Part I ch. 1–6（并参 ch. 11 权力渴望）",
+          "text": "霍布斯颠覆经院与笛卡尔式第一哲学：第 1–3 章证明一切思想源于外物挤压器官引发内部抵抗的“微动”（motion），想象与记忆只是“衰微的感觉”（decaying sense）。第 4–5 章确立彻底唯名论：世上除了单个具体事物别无普遍实体，普遍性仅归于指称多个对象的“名称”；而“理性”（reason）绝非把握永恒本质的神圣灵光，无非是对语词加减乘除的“计算”（reckoning）。第 6 章进一步将人类激情尽数还原为朝向对象的“欲望”微动与背离对象的“厌恶”微动，宣告“善恶无非是说话人当时欲望或厌恶之物的代称”；第 11 章由此概括人一生永不止息地“追求权力接着又追求权力，直至死而后已”。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf",
+          "readingNote": {
+            "title": "精读要点：第 6 章的“善恶相对主义”与第 15 章“道德哲学科学”之间如何自洽？",
+            "summary": "既然“善恶”在第 6 章只是主观胃口代名词，为什么第 15 章又称“真正的自然法学说就是真正的道德哲学”？",
+            "location": "Leviathan ch. 4–6, ch. 11, ch. 15 结尾",
+            "closeReading": "这是理解霍布斯元伦理学的关键枢纽：在没有政治与理性的单纯感性冲动层面，各人眼中的“善恶”确随体温偏好随时冲突（第 6 章）；然而尽管人各自追求的终极享乐对象千差万别，几乎人人都共同把“维系生命安全与和平合作环境”视为实现任何欲望的必要手段（第 15 章）。因此自然法并非悬在天上的柏拉图善理念，而是“所有理性求生者无论偏好何物都必须一致赞同的和平规则”（甚至在第 26 章国家建立后，由主权者以成文法进一步终结善恶争议）。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Hobbes §2–3",
+                "url": "https://plato.stanford.edu/entries/hobbes/"
+              },
+              {
+                "label": "Early Modern Texts · Leviathan Part I",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf"
+              }
+            ]
+          }
+        },
         {
           "id": "hobbes:work:leviathan:sec:ch13",
           "kind": "chapter",
-          "name": "第13章·自然状态与战争",
-          "title": "《利维坦》第13章·自然状态与战争",
-          "location": "第一部第13章",
-          "text": "从自然平等推出竞争、猜疑与荣誉三大冲突根源，揭示无政府自然状态并非和平田园，而是随时爆发暴力的战争状态。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第 13 章·自然平等、三重冲突与战争状态",
+          "title": "《利维坦》第 13 章·自然平等、三重冲突与战争状态",
+          "location": "Part I ch. 13",
+          "text": "霍布斯在极短篇幅内完成现代社会科学最惊心动魄的演绎：人类在自然状态下无论体格或智识均大致平等（最弱者亦可联合或暗算杀死最强者，而人人更普遍自视甚高）。由这种脆弱平等生发三大冲突动因——竞争（为求物利而入侵）、猜疑（为求安全而先发制人，先下手为强即是最审慎的自保策略）与荣誉（为保声威而绝不容轻慢）。只要缺少压服一切人的共同威慑权力，人类便必然陷入“一切人对一切人的战争”（war of every man against every man）：正如坏天气并非时时刻刻都在下雨，战争状态也指“随时有作战意愿且无和平保障的整个时期”。在此状态中无工农商贸文艺，生活“孤独、贫困、卑污、残忍而短寿”，甚至严格来说也无所谓“正义与不正义”——“哪里没有共同权力，哪里就没有法律；哪里没有法律，哪里就没有不义”。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf",
+          "readingNote": {
+            "title": "精读要点：自然状态不是“人性本恶”，而是缺乏信任担保机制的博弈陷阱",
+            "summary": "霍布斯屡次声明“欲望和激情本身并非罪恶”，即便一群理智冷静、不贪婪的温和派在无政府处境下照样会互相先发制人。",
+            "location": "Leviathan ch. 13（全章）",
+            "closeReading": "当代政治哲学与博弈论（如 Gregory Kavka、Jean Hampton）常用“囚徒困境”精确重构第 13 章：即便大多数人内心宁可和平共处，只要少数激进掠夺者存在、且各人无法核实邻人是否怀有恶意，那么面对“如果对方偷袭而我未防备便立刻丧命”的高危代价，连谦和有礼的“温和者”理性上也必须采取“预备抢先控制他人”的策略（“猜疑” diffidence）。这也澄清了常见误读：霍布斯从未把战争状态当作必须发生在历史上的石器时代实录（尽管美洲部落与内战危机提供了局部经验印证），它本质上是一场“一旦撤除国家权力机器，今日文明社会便会如何瞬间崩解”的思想实验。",
+            "sources": [
+              {
+                "label": "SEP · Hobbes's Moral and Political Philosophy §3–5",
+                "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+              },
+              {
+                "label": "Early Modern Texts · Leviathan Part I",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf"
+              }
+            ]
+          }
         },
         {
           "id": "hobbes:work:leviathan:sec:ch14-15",
           "kind": "chapter",
-          "name": "第14–15章·自然权利与自然法",
-          "title": "《利维坦》第14–15章·自然权利与自然法",
-          "location": "第一部第14–15章",
-          "text": "严格区分无拘束的“自然权利”（自我保存自由）与理性戒律“自然法”（寻求和平、相互放弃权利与信守契约）。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第 14–15 章·自然权利、自然法与“愚人反驳”",
+          "title": "《利维坦》第 14–15 章·自然权利、自然法与“愚人反驳”",
+          "location": "Part I ch. 14–15",
+          "text": "第 14 章开篇精准界定现代法理学核心区分：自然权利（Jus Naturale）是每个人按自身判断动用自身力量保全生命的自由（Liberty），而自然法（Lex Naturalis）则是理性发现禁止人毁灭自身生命或弃绝保命手段的普遍戒律（Obligation）——二者如“自由与约束”般截然对立。由此导出第一自然法（寻求和平并遵循之；若无和平可用一切战争手段自卫）与第二自然法（只要别人也同样愿意，就放弃对万物之权，只满足于自己赋予别人的同等待遇）。第 15 章展开第三自然法（守约即正义之源）至第十九条，并在著名的“愚人（The Foole）反驳”中回应“倘若违约毁信在当下于我有利，难道不算聪明吗？”：霍布斯论证无人能稳操胜券欺瞒盟友，背信者在危急世界一旦暴露必被排斥出一切防卫同盟而自取灭亡；同时区分自然法约束人们“内心意愿”（in foro interno）与在安全条件下“付诸外在行动”（in foro externo）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf",
+          "readingNote": {
+            "title": "精读要点：自然法到底是不是真正的“道德义务”，以及“愚人”与“守约理性”之争",
+            "summary": "霍布斯学界围绕第 15 章长期争论两派：自然法究竟只是精明的“审慎自利指南”（工具理性论），还是依赖上帝命令才成为严格义务（泰勒—沃伦德命题）？",
+            "location": "Leviathan ch. 14–15（尤其 ch. 15 “The Foole” 与末尾段落）",
+            "closeReading": "精读第 14–15 章要注意两个张力点：1）在“愚人”段落中，霍布斯的反击并不是空谈“正义神圣不可违”，而是高明的期望效用论证——在彼此依赖安全保全的处境下，“单靠一次欺骗别人获利”的期望收益远远低于“失去联盟信任而沦为孤立猎物”的灾难风险，这使他成为现代契约伦理学（如 David Gauthier）与博弈论的直接先驱；2）第 15 章结尾指出理性推出的是“有利于和平的定理（theorems）”，唯有视之为颁布命令的上帝之言方才严格称作“律法（laws）”。这既引出宗教义务之争，也立刻在第 17 章暴露出核心困境：若无带剑主权者强制惩罚违约，“率先履约者只会成为恶人的牺牲品”。",
+            "sources": [
+              {
+                "label": "SEP · Hobbes's Moral and Political Philosophy §6",
+                "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+              },
+              {
+                "label": "Early Modern Texts · Leviathan Part I",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hobbes:work:leviathan:sec:ch16",
+          "kind": "chapter",
+          "name": "第 16 章·人格、授权者与代表政治本体论",
+          "title": "《利维坦》第 16 章·人格、授权者与代表政治本体论",
+          "location": "Part I ch. 16",
+          "text": "第 16 章是《利维坦》超越《论公民》最富创见的理论跃升，为国家合法性提供精密法权引擎。霍布斯从拉丁文“面具”（persona）出发定义人格（Person）：言行归属于自身者为自然人（Natural Person），言行代表他人者为拟制人（Artificial Person）。在拟制代表关系中，实际出场发声行事者称作演员/代理人（Actor），而真正拥有该行为所有权并为其担责者称作作者/授权人（Author）。凡代理人凭授权订约或行事，皆视同授权人亲手所为且约束授权人自身。紧接着第 16 章倒数第二段点破核心政治奥秘：原本分散互不相统的一群民众（Multitude）绝非先在的统一“人民”，唯有当所有个人共同授权并由同一位代表者（一人或一议会）扮演他们的人格时，这群分散体才第一次合成“一个位格”（One Person）——代表者的统一造就了共同体的统一。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf",
+          "readingNote": {
+            "title": "精读要点：从“放弃抵抗”跃迁到“成为主权行为的作者”",
+            "summary": "为什么第 16 章是《利维坦》不可删节的心脏？没有它，主体只是消极顺从；有了它，臣民与主权构成同一人格的政治作者—代理关系。",
+            "location": "Leviathan ch. 16（全章）",
+            "closeReading": "汉娜·皮特金（Hanna Pitkin）与昆廷·斯金纳（Quentin Skinner）等政治思想史家极度推崇第 16 章的“代表概念发明”：1）一旦全体成员授权主权者作为公共人格的 Actor，主权者的每一次征税、立法乃至制裁都相当于每个公民自己作为 Author 签发执行的行为——这就从逻辑上解释了第 18 章惊人命题：“主权者绝不可能对臣民构成‘不义伤害’（injury）”（因为没有人能自己不义伤害自己！）；2）主权者并非站在高处镇压现成“人民”的外部征服者，恰恰相反，是唯一代表者的存在才首次把“散众”凝塑出名为“国家（Commonwealth）”的法权同一性。",
+            "sources": [
+              {
+                "label": "SEP · Hobbes's Moral and Political Philosophy §7",
+                "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+              },
+              {
+                "label": "Early Modern Texts · Leviathan Part I",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf"
+              }
+            ]
+          }
         },
         {
           "id": "hobbes:work:leviathan:sec:ch17-18",
           "kind": "chapter",
-          "name": "第17–18章·利维坦主权的创立",
-          "title": "《利维坦》第17–18章·利维坦主权的创立",
-          "location": "第二部第17–18章",
-          "text": "阐明众人通过相互订约授权单一主权代表者，赋予其立法、司法与和平战争的不可分割权能，以换取持久安全。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第 17–18 章·利维坦创设与主权的不可分割权利",
+          "title": "《利维坦》第 17–18 章·利维坦创设与主权的不可分割权利",
+          "location": "Part II ch. 17–18",
+          "text": "第 17 章开宗明义：“没有刀剑的契约只是空洞言词，毫无保全人类安全之力。”人类不能像无理性的蜜蜂蚂蚁仅凭本能协作（因为人类争夺尊荣、自私与共同善分歧且借语言颠倒黑白），因此必须打造一位“凡人上帝”（Mortal God）——伟大的利维坦：由每个人在彼此之间互订契约（“我授权并放弃我治理自己的权利给此人或此议会，条件是你也同样放弃并授权他的一切行动”），从而合并为一个统一国家人格。第 18 章严格推演出主权者拥有十二项绝对不可分割的权利：臣民既不能废约易主，主权者亦未参与契约本身故永不构成“违约”，主权者独揽思想审查、财产权界定（没有主权则无私有“你的与我的”）、最高司法仲裁、宣战媾和及赏罚大权；分权与混合政体无异于把国家切成两半自杀。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part2.pdf",
+          "readingNote": {
+            "title": "精读要点：为什么主权者“不签契约”且绝不能与臣民构成“对等谈判双方”？",
+            "summary": "霍布斯的社会契约是“公民与公民互订，共同授权第三方”；这就堵死了日后洛克式“君主违约即可撤换”的法理通道。",
+            "location": "Leviathan ch. 17–18（按约主权；并对照 ch. 20 征服主权）",
+            "closeReading": "读懂第 17–18 章要警惕两大误区：1）霍布斯并不是“君权神授”保皇派！他的主权彻底源自下方个体出于平等理性计算的横向订约（因此主权形式可以是君主，也可以是议会或民主大会——他在 1651 年英国内战后刻意让《利维坦》兼容克伦威尔共和国政权！）；2）主权者之所以不能被控“违背社会契约”，一因订约发生在臣民相互之间而非主权者与民众之间（在订约前并无统一“人民”可作为另一方签约！），二因一旦设立独立于主权之外的第三方裁判官来裁决主权是否违约，那个裁判官自己就成了真正最高主权者，从而陷入无穷后退。",
+            "sources": [
+              {
+                "label": "SEP · Hobbes's Moral and Political Philosophy §7–8",
+                "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+              },
+              {
+                "label": "Early Modern Texts · Leviathan Part II",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part2.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hobbes:work:leviathan:sec:ch21-29",
+          "kind": "chapter",
+          "name": "第 21、29 章·臣民自由、不可让渡自保与国家解体",
+          "title": "《利维坦》第 21、29 章·臣民自由、不可让渡自保与国家解体",
+          "location": "Part II ch. 21, ch. 29",
+          "text": "第 21 章给出自由史上最锐利的消极物理主义定义：“自由（Liberty）严格而言即外在运动障碍的不存在。”因此流水顺渠而下既是必然受重力支配、同时又自由流动——人之自由与因果必然决定论（及在恐惧逼迫下缔结契约）完全相容！由此定义臣民的真正自由：第一，“法律沉默之处”的自由（买卖、迁徙、饮食、择业与教子）；第二，绝对不可让渡的“自卫底线自由”：纵使主权者已判死刑，臣民仍天然有权拒绝自杀、抗拒杀害或囚禁自己的强力（甚至当主权者衰亡丧失保护能力时，臣民服从义务即告解除，“保护与服从互为关联”《综述与结论》）。第 29 章转入政治病理学，列举“混淆有限财产权、良心自居善恶裁判、宗教权分割、混合政体与盲目效法希腊罗马共和狂热”等导致利维坦崩溃的内在腐败病症。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part2.pdf",
+          "readingNote": {
+            "title": "精读要点：绝对主义内部的一线裂隙——“主权有权杀你，你也有权反抗”",
+            "summary": "霍布斯在绝对主权与不可剥夺肉身自卫权之间留下的这个惊人张力，后来既成为斯宾诺莎改写契约的突破口，也被视作自由主义权利的冷峻先声。",
+            "location": "Leviathan ch. 21（含“逃兵与真自由”段落）；ch. 29",
+            "closeReading": "留意第 21 章极为精彩的两个法理奇观：1）死囚反抗执法官并不矛盾——主权者有完全正当权利下令逮捕处决（履行公众赋予的刑罚权），但死囚在签约之初唯一图谋便是保全生命，绝不可能授权别人和平剥夺自己性命，于是死囚挣扎逃命既未破坏契约也未违背自然法；2）以赛亚·伯林在《两种自由概念》中明确把霍布斯第 21 章“法律沉默处”视作现代“消极自由”（负向免于干涉空间）最纯粹的源头，而昆廷·斯金纳则指出霍布斯正是为了压制新罗马派“共和无支配自由”才刻意把自由缩窄为纯物理无阻。",
+            "sources": [
+              {
+                "label": "SEP · Hobbes's Moral and Political Philosophy §9",
+                "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+              },
+              {
+                "label": "Early Modern Texts · Leviathan Part II",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part2.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hobbes:work:leviathan:sec:parts3-4",
+          "kind": "chapter",
+          "name": "第三至四部·基督教国家与“黑暗王国”批判",
+          "title": "《利维坦》第三至四部·基督教国家与“黑暗王国”批判",
+          "location": "Parts III–IV ch. 31–47（重点 ch. 32–33, 39, 42–43, 46）",
+          "text": "第 31 章承接前两部论证上帝亦透过自然理性统治人间，随后第三部（ch. 32–43）正面接管神学战场：彻底否决“存在着独立于各国世俗主权之外的普世罗马教会或清教圣会”（ch. 39），论证“教会”一词仅指聚集敬拜的合法臣民群体，唯有民事主权者有权规定哪些经卷为正典律法、禁止伪先知神迹欺世，甚至圣职人员施行圣礼之权柄亦源自民事主权委托（ch. 42）。第 43 章重申救恩唯靠内心信靠“耶稣是基督”与日常守法。第四部“论黑暗王国”（ch. 44–47）以猛烈讽刺解剖罗马教廷如何嫁接亚里士多德—经院“分离本质”（separated essences）与“无形实体”荒谬哲学，编造炼狱、鬼魂、驱魔与双重效忠神话，犹如“在人类坟墓上幽居的仙女王国”。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part4.pdf",
+          "readingNote": {
+            "title": "精读要点：从“无神论嫌疑”到“基督教国家”——第三、四部为何不可或缺？",
+            "summary": "霍布斯在第四部把教会权柄与经院形而上学绑在一起炸毁，宣告世俗国家理性必须彻底穿透“幽灵与良心”的精神壁垒。",
+            "location": "Leviathan ch. 39, ch. 42–43, ch. 46–47",
+            "closeReading": "现代读者重读第 46 章“空虚哲学造就的黑暗”往往会心惊于霍布斯的现代性预见力：1）他将经院形而上学的本体论谬误（如认为“存在”“灵魂”“思维”能像无形幽灵一样脱离物体独立飘浮）直接诊断为政治颠覆工具——因为正是这种虚妄语言造就了“肉体归国王管、灵魂归教皇/牧师管”的二元撕裂理论！2）无论学界争论霍布斯本人是正统圣公宗艾拉斯都主义者（A. P. Martinich）还是隐秘的唯物无神论者（Leo Strauss / Edwin Curley），第 46 章对“大学沦为经院神学附庸”的抨击都已成为西方启蒙世俗化的号角。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Hobbes §5",
+                "url": "https://plato.stanford.edu/entries/hobbes/"
+              },
+              {
+                "label": "Early Modern Texts · Leviathan Part IV",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part4.pdf"
+              }
+            ]
+          }
         }
       ]
     }

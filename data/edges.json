@@ -916,9 +916,9 @@
     "fromPerson": "grotius",
     "toPerson": "hobbes",
     "fromNode": "grotius:work:war-and-peace",
-    "toNode": "hobbes:work:de-cive",
+    "toNode": "hobbes:work:de-cive:sec:libertas",
     "type": "回应",
-    "note": "霍布斯在《论公民》与《利维坦》中吸收格劳秀斯把自然权利界定为自我保存权限的思路，但彻底否定了人天生倾向友爱合群的预设，改以恐惧与理性计算推导出绝对主权。",
+    "note": "霍布斯在《论公民》第一部与《利维坦》中吸收格劳秀斯把自然权利界定为自我保存权限的思路，但彻底否定了人天生倾向友爱合群的预设，改以恐惧与理性博弈推导出绝对主权。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/hobbes-moral/",
     "reference": {
@@ -928,17 +928,49 @@
     "additionalReference": null
   },
   {
+    "id": "aristotle-hobbes",
+    "fromPerson": "aristotle",
+    "toPerson": "hobbes",
+    "fromNode": "aristotle:work:politics:sec:book1",
+    "toNode": "hobbes:work:de-cive:sec:libertas",
+    "type": "回应",
+    "note": "霍布斯在《论公民》第 1 章 §2 及其长注与《利维坦》第 17 章直接向亚里士多德《政治学》“人是天生城邦动物”（zoon politikon）与“蜜蜂蚂蚁政治本能”宣战，论证人性并不天然适于守法共同体，城邦只能由契约与主权纪律人为建构。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/hobbes-moral/",
+    "reference": {
+      "label": "霍布斯《论公民》1.2 注、《利维坦》第 17 章对照亚里士多德《政治学》1253a",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "bacon-hobbes",
+    "fromPerson": "bacon",
+    "toPerson": "hobbes",
+    "fromNode": "bacon:work:novum-organum",
+    "toNode": "hobbes:work:leviathan:sec:ch1-6",
+    "type": "交往",
+    "note": "青年霍布斯约 1621–1626 年间曾担任弗朗西斯·培根秘书兼拉丁文译助，承袭其扫荡经院空言偶像、将哲学指向人类现实福祉的精神，但在方法上摒弃纯粹经验归纳而转向几何演绎机械论。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/hobbes/",
+    "reference": {
+      "label": "Aubrey《霍布斯生平》（Brief Lives）及《利维坦》第 4–5、46 章",
+      "kind": "secondary"
+    },
+    "additionalReference": null
+  },
+  {
     "id": "grotius-locke",
     "fromPerson": "grotius",
     "toPerson": "locke",
     "fromNode": "grotius:work:war-and-peace",
-    "toNode": "locke:work:two-treatises",
+    "toNode": "locke:work:two-treatises:sec:ch2-4-state-of-nature",
     "type": "承接",
-    "note": "洛克在《政府论》下篇关于自然法、自我防卫、私人财产权起源与惩罚权的论证中，直接承接并修正了格劳秀斯与普芬道夫的自然法话语。",
+    "note": "洛克在《政府论》下篇第 2–5 章关于自然法约束、自我防卫、私人财产权起源与自然惩罚权的论证中，直接承接并修正了格劳秀斯与普芬道夫的自然法传统。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/locke-political/",
     "reference": {
-      "label": "洛克《政府论》下篇第 2、5 章",
+      "label": "洛克《政府论》下篇 §§4–14, §§25–51",
       "kind": "primary"
     },
     "additionalReference": null
@@ -996,13 +1028,13 @@
     "fromPerson": "descartes",
     "toPerson": "hobbes",
     "fromNode": "descartes:work:meditations:sec:objections-replies",
-    "toNode": "hobbes:work:leviathan",
+    "toNode": "hobbes:work:leviathan:sec:ch1-6",
     "type": "交往",
-    "note": "霍布斯撰写《第三组反驳》公开质疑笛卡尔从“我在思考”推出“我是非物质实体”，坚持一切思维活动都归属于物质身体，展现了近代机械论唯物主义与二元论的正面交锋。",
+    "note": "霍布斯撰写《第三组反驳》公开质疑笛卡尔从“我在思考”推出“我是非物质实体”（散步者谬误），并在《利维坦》前六章与第 46 章系统坚持一切感觉、思维与欲望皆归属于物体微动，展现机械唯物论与二元论的正面交锋。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/hobbes/",
     "reference": {
-      "label": "《第一哲学沉思集·第三组反驳与答辩》（1641）",
+      "label": "《第一哲学沉思集·第三组反驳与答辩》（AT VII 171–196）及《利维坦》第 1–6、46 章",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1012,13 +1044,13 @@
     "fromPerson": "montaigne",
     "toPerson": "pascal",
     "fromNode": "montaigne:work:essays:sec:sebond",
-    "toNode": "pascal:work:pensees",
+    "toNode": "pascal:work:pensees:sec:disproportion-reed",
     "type": "回应",
-    "note": "帕斯卡自称在蒙田那里找到了关于人类理智傲慢与脆弱的最犀利诊断，但在《思想录》与《与萨西先生谈爱比克泰德和蒙田》中拒绝蒙田的安逸怀疑，试图把人引向基督教信仰。",
+    "note": "帕斯卡自称在蒙田那里找到了关于人类理智傲慢与脆弱的最犀利诊断，但在《思想录》（L 131 / B 434、L 680）与《与萨西先生谈爱比克泰德和蒙田》中拒绝蒙田安逸自足的怀疑枕头，借助悲惨与伟大悖论把人逼向信仰决断。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/pascal/",
     "reference": {
-      "label": "帕斯卡《思想录》布伦施维格编第 62–65、434 节",
+      "label": "帕斯卡《思想录》L 131 / B 434、L 649 / B 62–65 及《与萨西先生谈话》",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1027,14 +1059,14 @@
     "id": "augustine-pascal",
     "fromPerson": "augustine",
     "toPerson": "pascal",
-    "fromNode": "augustine:work:confessions",
-    "toNode": "pascal:work:pensees",
+    "fromNode": "augustine:work:confessions:sec:book7-8",
+    "toNode": "pascal:work:pensees:sec:heart-wager",
     "type": "承接",
-    "note": "帕斯卡深受波尔罗亚尔詹森派对奥古斯丁的复兴影响，以原罪导致的本性分裂与“心有理智所不知之理”承接了奥古斯丁的恩典神学。",
+    "note": "帕斯卡深受波尔罗亚尔詹森派对奥古斯丁的复兴影响，在《致外省人信》与《思想录》中承接奥古斯丁《忏悔录》卷八对原罪引发意志分裂的解剖，以实效恩典和“心有理性所不知之理”接续奥古斯丁恩典神学。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/pascal/",
     "reference": {
-      "label": "帕斯卡《思想录》第 277、430 节",
+      "label": "帕斯卡《思想录》L 423 / B 277、L 149 / B 430 对照奥古斯丁《忏悔录》卷八",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1044,13 +1076,13 @@
     "fromPerson": "epictetus",
     "toPerson": "pascal",
     "fromNode": "epictetus:work:enchiridion:sec:control-judgments",
-    "toNode": "pascal:work:pensees",
+    "toNode": "pascal:work:pensees:sec:disproportion-reed",
     "type": "回应",
-    "note": "帕斯卡在 1655 年《与萨西先生谈爱比克泰德和蒙田》中将爱比克泰德与蒙田并置对勘：赞叹其清晰洞见人对理性本分与天命顺服的义务，同时批判斯多葛自负人性仅凭己力便足以成德的骄傲。",
+    "note": "帕斯卡在 1655 年《与萨西先生谈爱比克泰德和蒙田》及《思想录》（L 131, L 144–149）中将爱比克泰德与蒙田并置对勘：高度赞叹斯多葛洞见人追求真理与顺服天命的高贵本分，同时严厉批判其自负仅凭人力即足以成德的“恶魔式傲慢”。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/pascal/",
     "reference": {
-      "label": "帕斯卡《与萨西先生谈爱比克泰德和蒙田》（1655）、《思想录》第 465 节",
+      "label": "帕斯卡《与萨西先生谈爱比克泰德和蒙田》（1655）、《思想录》L 144 / B 465",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1060,13 +1092,13 @@
     "fromPerson": "descartes",
     "toPerson": "pascal",
     "fromNode": "descartes:work:principles:sec:part2-physics",
-    "toNode": "pascal:work:pensees",
+    "toNode": "pascal:work:pensees:sec:three-orders",
     "type": "回应",
-    "note": "帕斯卡既欣赏笛卡尔的数学几何精神，又严厉批评其“无用且不确定”的自然哲学，把笛卡尔只需上帝“轻弹一下世界”的哲学神与“亚伯拉罕的上帝”尖锐对立起来。",
+    "note": "帕斯卡虽深谙笛卡尔几何清晰精神，却在《思想录》L 84 / B 77 与 L 449 / B 556 中严厉批判其机械自然哲学“无用且不确定”，并将笛卡尔仅在创世时“轻弹世界一下”的哲学神与“亚伯拉罕、以撒、雅各的上帝”划清无限鸿沟。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/pascal/",
     "reference": {
-      "label": "帕斯卡《思想录》第 76–79 节",
+      "label": "帕斯卡《思想录》L 84 / B 77、L 449 / B 556、L 1001 / B 78–79",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1108,13 +1140,29 @@
     "fromPerson": "descartes",
     "toPerson": "leibniz",
     "fromNode": "descartes:work:principles:sec:part2-physics",
-    "toNode": "leibniz:work:monadology",
+    "toNode": "leibniz:work:discourse-metaphysics:sec:sec14-22",
     "type": "回应",
-    "note": "莱布尼茨批判笛卡尔把物质归结为纯几何广延与动量守恒，提出活力（vis viva）与无窗“单子”力学实体观，并以“前定和谐”取代难以成立的心身直接交感。",
+    "note": "莱布尼茨从力学落体定理入手批判笛卡尔把物质归结为纯几何广延与动量 mv 守恒，在《形而上学谈》§§17–18 确立真正守恒的是活力 mv²（vis viva），进而以无窗“单子”与“前定和谐”取代难以成立的心身直接交感。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/leibniz/",
     "reference": {
-      "label": "莱布尼茨《形而上学谈》§§17–18、《单子论》§§7–14",
+      "label": "莱布尼茨《形而上学谈》§§17–18（GP IV:442–444）、《单子论》§§7–14",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "aristotle-leibniz",
+    "fromPerson": "aristotle",
+    "toPerson": "leibniz",
+    "fromNode": "aristotle:work:metaphysics:sec:theta",
+    "toNode": "leibniz:work:discourse-metaphysics:sec:sec14-22",
+    "type": "回应",
+    "note": "面对笛卡尔机械论全面清剿亚里士多德实体形式，莱布尼茨在《形而上学谈》§§18–20 与《单子论》§18 公开为亚里士多德“现实性/隐德莱希（entelechy）”与目的因正名，将单子主动活力视为兼融古典形式与近代力学的实体核心。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/leibniz/",
+    "reference": {
+      "label": "莱布尼茨《形而上学谈》§§18–20、《单子论》§18 对照亚里士多德《形而上学》Θ",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1124,13 +1172,13 @@
     "fromPerson": "spinoza",
     "toPerson": "leibniz",
     "fromNode": "spinoza:work:ethics:sec:part1",
-    "toNode": "leibniz:work:theodicy",
+    "toNode": "leibniz:work:theodicy:sec:part2-3-best-world",
     "type": "交往",
-    "note": "莱布尼茨于 1676 年专程赴海牙拜访斯宾诺莎并研读《伦理学》手稿，随后毕生警惕斯宾诺莎的绝对必然论，努力在《神义论》中借“可能世界”为上帝自由选择与道德偶然性辩护。",
+    "note": "莱布尼茨于 1676 年专程赴海牙拜访斯宾诺莎并研读《伦理学》手稿，随后毕生警惕斯宾诺莎的绝对必然论，努力在《神义论》§§173, 372 与《形而上学谈》§13 借“可能世界”与道德必然性捍卫上帝自由与偶然性。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/leibniz/",
     "reference": {
-      "label": "莱布尼茨《神义论》§§173, 372",
+      "label": "莱布尼茨《神义论》§§173, 372（GP VI:217, 336）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1156,13 +1204,13 @@
     "fromPerson": "hobbes",
     "toPerson": "locke",
     "fromNode": "hobbes:work:leviathan:sec:ch13",
-    "toNode": "locke:work:two-treatises",
+    "toNode": "locke:work:two-treatises:sec:ch2-4-state-of-nature",
     "type": "回应",
-    "note": "洛克在《政府论》下篇中隐含而系统地反击霍布斯的绝对主权论：指出自然状态已有自然法约束而非必然全面战争，且把权力交给不受限制的绝对君主比自然状态更为危险。",
+    "note": "洛克在《政府论》下篇中隐含而系统地反击霍布斯的绝对主权论：严辨遵循理性自然法的自然状态与诉诸强暴的战争状态（§§16–21），并直斥把一切裁判权交予不受法律制约的绝对君主比自然状态更加危险（§§19, 90–93, 137）。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/locke-political/",
     "reference": {
-      "label": "洛克《政府论》下篇 §§19, 90–93, 137",
+      "label": "洛克《政府论》下篇 §§16–21, 90–93, 137",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1172,13 +1220,13 @@
     "fromPerson": "descartes",
     "toPerson": "locke",
     "fromNode": "descartes:work:meditations:sec:med3-5",
-    "toNode": "locke:work:essay",
+    "toNode": "locke:work:essay:sec:book1-2-tabula-rasa",
     "type": "回应",
-    "note": "洛克在《人类理智论》第一卷直指笛卡尔派“天赋观念”学说，论证心灵最初犹如一块白板，一切观念归根结底来源于外部感觉与内部反省两重经验。",
+    "note": "洛克在《人类理智论》第一卷直指剑桥柏拉图派与笛卡尔派“天赋观念”学说（包括“上帝观念天赋论”），论证心灵最初犹如一块白纸，一切观念皆来源于外部感觉与内部反省两重经验。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/locke/",
     "reference": {
-      "label": "洛克《人类理智论》卷一第 2–4 章、卷二第 1 章",
+      "label": "洛克《人类理智论》EHU 1.2–1.4, 2.1",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1187,14 +1235,14 @@
     "id": "locke-leibniz",
     "fromPerson": "locke",
     "toPerson": "leibniz",
-    "fromNode": "locke:work:essay",
-    "toNode": "leibniz:work:new-essays",
+    "fromNode": "locke:work:essay:sec:book1-2-tabula-rasa",
+    "toNode": "leibniz:work:new-essays:sec:preface-book1",
     "type": "回应",
-    "note": "莱布尼茨逐章逐节撰写《人类理智新论》回应洛克，反驳纯白板说，以带有天然纹理的大理石为喻提出著名补充：“理智中没有什么不是先在感觉中——除了理智本身。”",
+    "note": "莱布尼茨逐章逐节撰写《人类理智新论》回应洛克，借“微小知觉”与“带有天然纹路的大理石”反驳纯白板说，提出著名补充：“理智中没有什么不是先在感觉中——除了理智本身。”",
     "main": true,
     "source": "https://plato.stanford.edu/entries/leibniz/",
     "reference": {
-      "label": "莱布尼茨《人类理智新论》序言与卷二第 1 章",
+      "label": "莱布尼茨《人类理智新论》序言与卷一–二（A VI.vi:43–118）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1203,14 +1251,14 @@
     "id": "locke-berkeley",
     "fromPerson": "locke",
     "toPerson": "berkeley",
-    "fromNode": "locke:work:essay",
-    "toNode": "berkeley:work:principles",
+    "fromNode": "locke:work:essay:sec:book2-ch8-qualities",
+    "toNode": "berkeley:work:principles:sec:part1-1-33",
     "type": "回应",
-    "note": "贝克莱从洛克的第一/第二性质区分和“抽象观念”切入，指出第一性质同样无法脱离知觉存在，进而彻底取消不可感知的“物质实体”底托，得出“存在即被感知”。",
+    "note": "贝克莱从洛克的第一/第二性质区分、未知实体“基质”与“抽象观念”切入，指出第一性质同样无法脱离知觉存在、唯有观念能像观念，从而彻底废除不可感知之物质实体，推出“存在即被感知”。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/berkeley/",
     "reference": {
-      "label": "贝克莱《人类知识原理》导论 §§6–16、正文 §§8–24",
+      "label": "贝克莱《人类知识原理》导论 §§6–16、正文 §§8–24（对照 EHU 2.8 & 2.23）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1219,14 +1267,14 @@
     "id": "locke-montesquieu",
     "fromPerson": "locke",
     "toPerson": "montesquieu",
-    "fromNode": "locke:work:two-treatises",
+    "fromNode": "locke:work:two-treatises:sec:ch7-14-consent-trust",
     "toNode": "montesquieu:work:spirit-of-laws",
     "type": "承接",
-    "note": "孟德斯鸠在旅居英国期间考察宪制并吸收洛克的立法/行政分立原则，在《论法的精神》卷十一进一步确立立法、行政与独立司法三权分立制衡的经典模式。",
+    "note": "孟德斯鸠在旅居英国期间考察宪制并吸收洛克《政府论》下篇第 11–12 章立法/执行分立原则，在《论法的精神》卷十一进一步确立立法、行政与独立司法三权分立制衡的经典模式。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/montesquieu/",
     "reference": {
-      "label": "孟德斯鸠《论法的精神》卷十一第 6 章",
+      "label": "孟德斯鸠《论法的精神》卷十一第 6 章对照洛克《政府论》下篇 §§134–148",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1235,10 +1283,10 @@
     "id": "locke-voltaire",
     "fromPerson": "locke",
     "toPerson": "voltaire",
-    "fromNode": "locke:work:toleration",
+    "fromNode": "locke:work:toleration:sec:church-state",
     "toNode": "voltaire:work:letters-english",
     "type": "承接",
-    "note": "伏尔泰流亡英国后写下《哲学通信》，热情把洛克的经验论、宗教宽容与牛顿物理学引入法国启蒙语境，用以冲击旧制度与教会独断权威。",
+    "note": "伏尔泰流亡英国后写下《哲学通信》，热情把洛克的经验论（甚至大赞“思维物质”揣测）、政教分离与宗教宽容引入法国启蒙语境，用以冲击旧制度与教会独断权威。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/voltaire/",
     "reference": {
@@ -1248,17 +1296,33 @@
     "additionalReference": null
   },
   {
+    "id": "pascal-voltaire",
+    "fromPerson": "pascal",
+    "toPerson": "voltaire",
+    "fromNode": "pascal:work:pensees:sec:disproportion-reed",
+    "toNode": "voltaire:work:letters-english",
+    "type": "回应",
+    "note": "伏尔泰在《哲学通信》末篇《第 25 封信：评帕斯卡〈思想录〉》中公开应战帕斯卡原罪人类学与赌注论证，宣称“我敢站在人类一边反对这位崇高的厌世者”，开启法国启蒙对詹森派悲观宗教观的系统反攻。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/voltaire/",
+    "reference": {
+      "label": "伏尔泰《哲学通信》第 25 封信（1734）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
     "id": "leibniz-voltaire",
     "fromPerson": "leibniz",
     "toPerson": "voltaire",
-    "fromNode": "leibniz:work:theodicy",
+    "fromNode": "leibniz:work:theodicy:sec:part2-3-best-world",
     "toNode": "voltaire:work:candide",
     "type": "回应",
-    "note": "1755 年里斯本大地震后，伏尔泰以辛辣讽刺小说《老实人》塑造整天念叨“这是一切可能世界中最美好的世界”的邦葛罗斯博士，猛烈嘲讽莱布尼茨式乐观神义论。",
+    "note": "1755 年里斯本大地震后，伏尔泰以辛辣讽刺小说《老实人》塑造整天念叨“这是一切可能世界中最美好的世界”的邦葛罗斯博士，猛烈嘲讽莱布尼茨《神义论》乐观全局最优化框架。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/voltaire/",
     "reference": {
-      "label": "伏尔泰《老实人》第 1、5、6 章",
+      "label": "伏尔泰《老实人》第 1、5、6 章对照莱布尼茨《神义论》§§167–204",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1267,14 +1331,46 @@
     "id": "locke-hume",
     "fromPerson": "locke",
     "toPerson": "hume",
-    "fromNode": "locke:work:essay",
+    "fromNode": "locke:work:essay:sec:book1-2-tabula-rasa",
     "toNode": "hume:work:treatise:sec:book1-impressions",
     "type": "承接",
-    "note": "休谟将洛克与贝克莱的经验论推向彻底边界，区分强烈鲜活的“印象”与摹本“观念”，进而瓦解了洛克仍然保留的实体与必然因果联系概念。",
+    "note": "休谟将洛克与贝克莱的经验论推向彻底边界，将洛克“观念”细分改造为强烈鲜活的“印象”与苍白摹本“观念”，进而瓦解了洛克仍然保留的实体基质与必然因果联系概念。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/hume/",
     "reference": {
-      "label": "休谟《人性论》1.1.1、1.3.14",
+      "label": "休谟《人性论》1.1.1（及注 2）、1.3.14",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "locke-hume-identity",
+    "fromPerson": "locke",
+    "toPerson": "hume",
+    "fromNode": "locke:work:essay:sec:book2-ch27-identity",
+    "toNode": "hume:work:treatise:sec:book1-self-skepticism",
+    "type": "承接",
+    "note": "休谟在《人性论》1.4.6 直接推进洛克卷二第 27 章将人格同一性从实体灵魂中解脱出来的路线，不仅否定实体灵魂，更进一步证明“记忆与因果联想”并未发现单一固定自我，只构成持续流变的“一束知觉”。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/locke-personal-identity/",
+    "reference": {
+      "label": "休谟《人性论》1.4.6（SBN 251–263）对照洛克 EHU 2.27",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "berkeley-hume-abstract",
+    "fromPerson": "berkeley",
+    "toPerson": "hume",
+    "fromNode": "berkeley:work:principles:sec:intro-abstract",
+    "toNode": "hume:work:treatise:sec:book1-impressions",
+    "type": "承接",
+    "note": "休谟在《人性论》1.1.7 盛赞贝克莱《人类知识原理·导论》证明“一切一般观念实际上皆是附着在某一能代表同类习惯的个别具体观念之上”的学说，称之为“近年来学术界最伟大、最有价值的发现之一”。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/hume/",
+    "reference": {
+      "label": "休谟《人性论》1.1.7（SBN 17）对照贝克莱《原理·导论》§§6–16",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1283,14 +1379,14 @@
     "id": "berkeley-hume",
     "fromPerson": "berkeley",
     "toPerson": "hume",
-    "fromNode": "berkeley:work:principles",
+    "fromNode": "berkeley:work:principles:sec:part1-85-156",
     "toNode": "hume:work:treatise:sec:book1-self-skepticism",
     "type": "承接",
-    "note": "休谟盛赞贝克莱对抽象一般观念的批判是“近年来学术界最伟大、最有价值的发现之一”，并进一步把贝克莱对物质实体的怀疑延伸至精神实体与“自我”。",
+    "note": "休谟彻底贯彻贝克莱针对物质实体与不可知基质的经验主义剃刀，拒绝贝克莱替心灵单留“概念（notion）”的豁免口子，把怀疑推进至精神实体与“自我”本身。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/hume/",
     "reference": {
-      "label": "休谟《人性论》1.1.7、1.4.6",
+      "label": "休谟《人性论》1.4.5–6（SBN 232–263）对照贝克莱《原理》§§89, 135–145",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1315,14 +1411,14 @@
     "id": "locke-rousseau",
     "fromPerson": "locke",
     "toPerson": "rousseau",
-    "fromNode": "locke:work:two-treatises",
+    "fromNode": "locke:work:two-treatises:sec:ch7-14-consent-trust",
     "toNode": "rousseau:work:social-contract:sec:book1-pact",
     "type": "回应",
-    "note": "卢梭改写洛克式保全既有财产权的有限政府契约，认为私有制带来了奴役与依附，唯有全体公民共同参与立法的“公意”才能使人在服从法律时依然像以往一样自由。",
+    "note": "卢梭改写洛克式保全既有财产权的有限信托政府契约，认为私有制带来了奴役与依附，唯有全体公民共同参与立法的“公意”才能使人在服从法律时依然像以往一样自由。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/rousseau/",
     "reference": {
-      "label": "卢梭《社会契约论》1.6–1.8",
+      "label": "卢梭《社会契约论》1.6–1.8 对照洛克《政府论》下篇 §§87–99, 123–131",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1363,14 +1459,46 @@
     "id": "leibniz-kant",
     "fromPerson": "leibniz",
     "toPerson": "kant",
-    "fromNode": "leibniz:work:new-essays",
+    "fromNode": "leibniz:work:new-essays:sec:book2-substance-identity",
     "toNode": "kant:work:pure-critique:sec:aesthetic",
     "type": "回应",
-    "note": "前批判时期的康德深受莱布尼茨—沃尔夫学派熏陶，但在《纯粹理性批判》“反思概念的歧义”中指出莱布尼茨把感性现象理智化，忽略了时间与空间作为独立先天直观形式的地位。",
+    "note": "前批判时期的康德深受莱布尼茨—沃尔夫学派熏陶，但在《纯粹理性批判》“先验感性论”与“反思概念的歧义”中指出莱布尼茨把感性现象理智化，忽略了时间与空间作为独立于纯概念同一律之外的先天直观形式地位。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/kant/",
     "reference": {
-      "label": "康德《纯粹理性批判》A260/B316–A292/B349",
+      "label": "康德《纯粹理性批判》A260/B316–A292/B349 对照莱布尼茨《人类理智新论》2.13 &《致克拉克信》",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "locke-kant",
+    "fromPerson": "locke",
+    "toPerson": "kant",
+    "fromNode": "locke:work:essay:sec:book1-2-tabula-rasa",
+    "toNode": "kant:work:pure-critique:sec:deduction",
+    "type": "回应",
+    "note": "康德在《纯粹理性批判》先验演绎开篇（A86/B119）盛赞并批判洛克为“人类理解力的生理学”（仅追踪经验起源的事实问题 quid facti），指出经验发生学永远不能为先验范畴赢得客观普遍必然的合法性（法权问题 quid juris）。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/kant/",
+    "reference": {
+      "label": "康德《纯粹理性批判》A84–87 / B116–119（并参序言 Aix）对照洛克 EHU 1.2 & 2.1",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "berkeley-kant",
+    "fromPerson": "berkeley",
+    "toPerson": "kant",
+    "fromNode": "berkeley:work:principles:sec:part1-1-33",
+    "toNode": "kant:work:pure-critique:sec:aesthetic",
+    "type": "回应",
+    "note": "为回击“先验观念论就是翻版贝克莱”的指责，康德在《纯粹理性批判》B 版“观念论的驳斥”（B274）及《未来形而上学导论》§13 严斥贝克莱为“独断观念论”，主张空间若被当成自在之物属性才必然沦为幻想，确立空间为先天直观形式方能确保外在物体的经验实在性。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/kant/",
+    "reference": {
+      "label": "康德《纯粹理性批判》B274、《未来形而上学导论》§13 注二–三（Ak. 4:289–293, 374–375）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2688,17 +2816,33 @@
     "additionalReference": null
   },
   {
+    "id": "hobbes-rawls",
+    "fromPerson": "hobbes",
+    "toPerson": "rawls",
+    "fromNode": "hobbes:work:leviathan:sec:ch17-18",
+    "toNode": "rawls:work:theory-of-justice:sec:original-position",
+    "type": "回应",
+    "note": "罗尔斯在《正义论》§38 与《政治哲学史讲义》中把霍布斯的“利维坦”确立为社会契约传统的基准对照：指出仅靠恐惧与理性博弈妥协形成的强力平衡不过是“暂定妥协”（modus vivendi），远逊于无知之幕后基于正义感与互惠原则的公平合作。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/rawls/",
+    "reference": {
+      "label": "罗尔斯《政治自由主义》Lecture IV §3、《政治哲学史讲义》霍布斯编",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
     "id": "locke-rawls",
     "fromPerson": "locke",
     "toPerson": "rawls",
-    "fromNode": "locke:work:two-treatises",
+    "fromNode": "locke:work:two-treatises:sec:ch7-14-consent-trust",
     "toNode": "rawls:work:theory-of-justice:sec:original-position",
     "type": "承接",
     "note": "罗尔斯在《正义论》序言与第 3 节中宣称，自己的目标是把洛克、卢梭与康德所代表的传统社会契约论提升到更高层次的抽象水平，以提供足以替代功利主义的系统道德基础。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/rawls/",
     "reference": {
-      "label": "罗尔斯《正义论》第 1 章 §3（1971:11–17 / 1999:10–15）",
+      "label": "罗尔斯《正义论》第 1 章 §3（1971:11–17 / 1999:10–15）对照洛克《政府论》下篇 §§87–142",
       "kind": "primary"
     },
     "additionalReference": null
@@ -3510,5 +3654,134 @@
     },
     "additionalReference": null,
     "label": "意义非本质：语言游戏 vs 符号延异"
+  },
+  {
+    "id": "hobbes-bentham",
+    "fromPerson": "hobbes",
+    "toPerson": "bentham",
+    "fromNode": "hobbes:work:leviathan:sec:ch17-18",
+    "toNode": "bentham:work:morals-legislation",
+    "type": "承接",
+    "note": "边沁在开创近代分析法实证主义时直接继承了霍布斯把实在法严格界定为“主权者命令”而非模糊自然法的传统，并和奥斯丁一道借主权命令学说清除英国普通法神秘虚构。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/legal-positivism/",
+    "reference": {
+      "label": "边沁《法律总论》（Of Laws in General）与《政府片论》对照霍布斯《利维坦》第 18、26 章",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "locke-mill",
+    "fromPerson": "locke",
+    "toPerson": "mill",
+    "fromNode": "locke:work:toleration:sec:church-state",
+    "toNode": "mill:work:on-liberty:sec:ch2-free-thought",
+    "type": "承接",
+    "note": "密尔在《论自由》第 1–2 章接续洛克《论宗教宽容》“世俗政府无权强制内心确信”的自由传统，将其边界由“宗教宽容例外”全面推进为抵御民主多数舆论与社会习俗暴政的普遍言论、思想与个性自由。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/mill/",
+    "reference": {
+      "label": "密尔《论自由》第 1–2 章（CW XVIII:217–259）对照洛克《论宗教宽容》",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "pascal-nietzsche",
+    "fromPerson": "pascal",
+    "toPerson": "nietzsche",
+    "fromNode": "pascal:work:pensees:sec:heart-wager",
+    "toNode": "nietzsche:work:beyond-good-evil",
+    "type": "回应",
+    "note": "尼采毕生怀着既敬爱又痛惜的复杂感情细读帕斯卡：在《善恶的彼岸》§§45–46, 229 及《瞧！这个人》中赞叹帕斯卡是“唯一合乎逻辑的基督徒”和“基督教最具启示性的牺牲品”，剖析其以极度敏锐理智对理性自身发动慢性自杀的宗教心理机制。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/nietzsche/",
+    "reference": {
+      "label": "尼采《善恶的彼岸》§§45–46, 229（KSA 5:65–67, 166）、《瞧！这个人·为什么我这么聪明》§3",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "leibniz-frege",
+    "fromPerson": "leibniz",
+    "toPerson": "frege",
+    "fromNode": "leibniz:work:discourse-metaphysics:sec:sec1-13",
+    "toNode": "frege:work:begriffsschrift",
+    "type": "承接",
+    "note": "弗雷格在《概念文字》序言与《算术基础》§65 公开援引莱布尼茨“通用特征语言”（lingua characteristica）与“推理演算”（calculus ratiocinator）构想及 salva veritate 同一判准，以形式谓词逻辑实现莱布尼茨理性主义符号逻辑百年夙愿。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/leibniz-logic-influence/",
+    "reference": {
+      "label": "弗雷格《概念文字》序言（1879）、《算术基础》§65（1884）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "leibniz-russell",
+    "fromPerson": "leibniz",
+    "toPerson": "russell",
+    "fromNode": "leibniz:work:discourse-metaphysics:sec:sec1-13",
+    "toNode": "russell:work:problems-of-philosophy",
+    "type": "回应",
+    "note": "罗素于 1900 年撰写《对莱布尼茨哲学的批判性阐释》，指出莱布尼茨整套无窗单子形而上学深植于“凡命题皆可还原为主词—谓词形式”的传统逻辑假设；正是为克服莱布尼茨无法容纳“外部关系”的困境，罗素建构起多元关系逻辑与逻辑原子论。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/leibniz/",
+    "reference": {
+      "label": "罗素《对莱布尼茨哲学的批判性阐释》（1900）第 1–5 章、《哲学问题》第 9 章",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "leibniz-husserl",
+    "fromPerson": "leibniz",
+    "toPerson": "husserl",
+    "fromNode": "leibniz:work:monadology:sec:harmony-city-of-god",
+    "toNode": "husserl:work:cartesian-meditations:sec:med5-intersubjectivity",
+    "type": "承接",
+    "note": "胡塞尔在《笛卡尔式的沉思》第四、五沉思（§§33, 49–62）明确援用莱布尼茨“单子”（Monade）术语刻画具身具体先验自我，并以先验同感（Einfühlung）改造无窗单子论，重建共享同一客观世界的“先验单子共同体”。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/husserl/",
+    "reference": {
+      "label": "胡塞尔《笛卡尔式的沉思》第四–五沉思 §§33, 49–60（Hua I:102, 137–166）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "leibniz-heidegger",
+    "fromPerson": "leibniz",
+    "toPerson": "heidegger",
+    "fromNode": "leibniz:work:monadology:sec:souls-principles",
+    "toNode": "heidegger:work:what-is-metaphysics",
+    "type": "回应",
+    "note": "海德格尔在 1928 年《逻辑学的形而上学始基》、1929 年《论根据的本质》及《什么是形而上学？》终极追问“为什么存在者在而无反倒不在？”中，直接与莱布尼茨“充足理由律”（《单子论》§32、《自然与恩典的原则》§7）展开存在论追根。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/heidegger/",
+    "reference": {
+      "label": "海德格尔《逻辑学的形而上学始基》（GA 26）、《论根据的本质》（1929）及《根据律》（GA 10）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "dialogue-pascal-kierkegaard",
+    "fromPerson": "pascal",
+    "toPerson": "kierkegaard",
+    "fromNode": "pascal:work:pensees:sec:heart-wager",
+    "toNode": "kierkegaard:work:fear-and-trembling",
+    "type": "对读",
+    "note": "跨世纪生存抉择对读：帕斯卡在《思想录》L 418 / B 233 以无限—虚无赌注击破理性中立；克尔凯郭尔（晚至 1850 年后方直接研读帕斯卡札记）则在《恐惧与颤栗》中独立以亚伯拉罕“信仰的跳跃”反叛黑格尔体系理性，两人遥相呼应被后世并称。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/pascal/",
+    "reference": {
+      "label": "帕斯卡《思想录》L 418 / B 233 对读 克尔凯郭尔《恐惧与颤栗》",
+      "kind": "secondary"
+    },
+    "additionalReference": null,
+    "label": "理性极限：赌注决断 vs 信仰跳跃"
   }
 ]

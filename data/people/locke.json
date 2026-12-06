@@ -11,81 +11,525 @@
   "dates": "1632–1704",
   "era": "modern",
   "domain": "epistemology",
-  "maturity": "catalog",
-  "summary": "英国经验主义与现代自由宪政的双重奠基人。在认识论上，洛克以“心灵白板说”彻底批判天赋观念，区分第一性与第二性质并开创记忆式人格同一性理论；在政治上，他确立生命、自由与劳动财产权，论证政府合法性源于被治者同意。",
+  "maturity": "deep",
+  "summary": "英国经验主义与现代自由宪政哲学的双重巨擘。在认识论中，洛克在《人类理智论》以“心灵白板”系统反驳天赋观念，依托微粒物理学区分第一与第二性质，揭示实体“基质”与自然“实在本质”的认知限度，并以意识连续性颠覆实体灵魂式的“人格同一性”；在政治与宗教哲学中，他以自然法、自我所有权与劳动财产权限制绝对主权，在《政府论》与《论宗教宽容》确立同意授权、分权制衡、政教分离与暴政反抗权，深刻塑造了休谟、法国启蒙运动与现代自由主义。",
+  "scopeNote": "1689 年光荣革命前后洛克集中刊行三部改变西方历史进程的大作：《人类理智论》（署名 1690 年版实于 1689 年底发行，此后历经 1694 年二版增补卷二第 27 章“人格同一性”及 1700 年四版增补“观念联想”与“宗教狂热”）、《政府论》（1689 年匿名出版，实主要撰于 1679–1683 年排斥法案宪政危机之际）及《论宗教宽容》（1689 年以拉丁文匿名印于荷兰，同年由 William Popple 译成英文，后与圣公会牧师 Jonas Proast 论战续写第二、三、四封宽容信）。晚年《基督教的合理性》（1695）与遗著《理解力指导》（1706）延续经验理性的实践探索。",
   "source": "https://plato.stanford.edu/entries/locke/",
+  "additionalSources": [
+    {
+      "label": "SEP · Locke's Political Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke-political/"
+    },
+    {
+      "label": "SEP · Locke on Personal Identity",
+      "url": "https://plato.stanford.edu/entries/locke-personal-identity/"
+    },
+    {
+      "label": "SEP · Locke on Freedom",
+      "url": "https://plato.stanford.edu/entries/locke-freedom/"
+    }
+  ],
+  "corpus": {
+    "note": "《人类理智论》（An Essay Concerning Human Understanding）国际通行 Peter H. Nidditch 编牛津克拉伦登校勘本（1975），按“卷.章.节”标准引证（如 EHU 2.8.8、2.27.9、4.1.2）；《政府论》（Two Treatises of Government）通行 Peter Laslett 编剑桥大学出版社校勘本（1960/1988），分上篇（1T）与下篇（2T）按节号引证；《论宗教宽容》（Epistola de Tolerantia）通行 Raymond Klibansky / J. W. Gough 及 James Tully 校本，多引 Popple 经典英译或 Gough 新译。克拉伦登《洛克全集》（Clarendon Edition）正持续出版。中文通行关文运《人类理解论》、叶启芳/瞿菊农《政府论》及吴云贵《论宗教宽容》。",
+    "references": [
+      {
+        "label": "SEP · John Locke 主条目",
+        "url": "https://plato.stanford.edu/entries/locke/"
+      },
+      {
+        "label": "SEP · Locke's Political Philosophy",
+        "url": "https://plato.stanford.edu/entries/locke-political/"
+      },
+      {
+        "label": "SEP · Locke on Personal Identity",
+        "url": "https://plato.stanford.edu/entries/locke-personal-identity/"
+      },
+      {
+        "label": "Early Modern Texts · Locke 著作全译",
+        "url": "https://www.earlymoderntexts.com/authors/locke"
+      }
+    ]
+  },
   "keywords": [
     "白板说",
     "第一性与第二性",
-    "个体同一性",
-    "自然权利与同意"
+    "人格同一性",
+    "劳动财产权",
+    "同意与宽容"
   ],
   "themes": [
     {
       "id": "locke:theme:tabula-rasa",
-      "title": "批判天赋观念与经验白板说",
-      "guide": "人类心灵原如白纸，一切观念皆源于“感觉”（对外物）与“反省”（对内心活动），由简单观念经组合、比较与抽象构成全部知识大厦。",
+      "title": "批判天赋观念、白板经验与观念工坊",
+      "guide": "并非否定人天生拥有推理能力，而是严厉拆解剑桥柏拉图派与笛卡尔派所宣称的“人出生即刻有明确思辨公理或道德法则”论调：若天赋命题果真印在灵魂中，婴儿与白痴理当毫不知情却能自知便构成矛盾；普遍同意的实践规则亦在跨文化习俗与野蛮恶行面前破产。一切认知材料尽数源于外部“感觉”与内部“反省”提供给心灵白板（tabula rasa）的简单观念，理智再通过组合、关系对照与抽象建造全部观念世界。",
       "workIds": [
-        "locke:work:essay"
+        "locke:work:essay",
+        "locke:work:conduct"
       ]
     },
     {
       "id": "locke:theme:qualities-identity",
-      "title": "第一性与第二性质及人格同一性",
-      "guide": "区分物体固有的广延形状（第一性质）与在心智中引发的色声滋味（第二性质）；打破实体灵魂观，提出“人格同一性系于意识与记忆的延续”。",
+      "title": "微粒性质二分、实体限度与人格同一性",
+      "guide": "依托罗伯特·波义耳微粒机械物理学，切分物体固有不可分的“第一性质”（广延、形状、固体性、运动，观念与之相似）与在心灵中激起色声滋味的“第二性质”（依赖第一性质排列组合产生感觉的能力），并坦承物体深层支撑性质的“实体基质”只是不可知的“我不知为何物”，物质种类的“实在本质”远非人类感官所能穿透。在卷二第 27 章彻底把“人格”（Person）从实体灵魂与生物有机体中解放出来，界定为依靠意识连续性承担过往道德与法律责任的法权主体。",
       "workIds": [
         "locke:work:essay"
       ]
     },
     {
       "id": "locke:theme:property-consent",
-      "title": "自然权利、劳动财产与有限政府",
-      "guide": "不同于霍布斯的战争丛林，自然状态已有自然法与自然权利；人通过劳动把公有自然变为私有财产，设立政府仅受托保护权利，越权则人民有权反抗。",
+      "title": "自然法、劳动财产权但书与信托宪政",
+      "guide": "在《政府论》上篇逐条击碎菲尔默“父权制君权神授论”，下篇划清遵循自然理性法则的“自然状态”与蓄意诉诸暴力的“战争状态”，揭示把全部权力让渡给绝对专制者反而比自然状态更危险。主张人因拥有自身人身，故借劳动把自然界共有资源变为排他财产，受“不腐坏废置”与“留有同样充足之物给他人”（洛克式但书）制约，再因货币协定突破限制而亟需公正裁判；政府本质上仅为“受托人”，实施立法—执行分权，一旦违背信托即归解体，人民有权革命重建。",
       "workIds": [
         "locke:work:two-treatises"
       ]
     },
     {
       "id": "locke:theme:toleration",
-      "title": "政教分离与宗教宽容",
-      "guide": "指出国家权力仅管辖世俗生命与财产安全，外在强制绝不可能产生真诚的内在信仰，从而为现代良心与信仰自由奠基。",
+      "title": "政教划界、良心不可强迫与宽容边界",
+      "guide": "在宗教冲突余波与专制迫害背景下，论证民事国家唯一的合法权限是保全公民生命、自由、健康与外在财物等“世俗利益”（civil interests），而教会纯粹是求取来世救灵的自愿社团。既然真实宗教信仰取决于个人内心真诚确信，国家手中的物理刀剑刑罚在认识论上便根本无能强行制造信仰，只会催生伪善；唯因政治安全考量将宽容边界停在“效忠外国君主权势者”与“无神论誓约可疑者”面前。",
       "workIds": [
         "locke:work:toleration"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "locke:theme:tabula-rasa",
+      "to": "locke:theme:qualities-identity",
+      "label": "表征与界限",
+      "note": "确立感官与反省为一切观念唯一来源后，理所当然须追问观念如何忠实摹写外物（第一/第二性质）、语言为何只能把握名义本质，以及“自我”如何免于虚玄灵魂实体假设。"
+    },
+    {
+      "from": "locke:theme:qualities-identity",
+      "to": "locke:theme:property-consent",
+      "label": "法权主体",
+      "note": "卷二第 27 章确立意识延续负责的“法权人格”（forensic person），第 21 章阐明借悬置欲望审慎行事的自由能力，这正是自然法下拥有财产与缔约建国主体的认识论前提。"
+    },
+    {
+      "from": "locke:theme:property-consent",
+      "to": "locke:theme:toleration",
+      "label": "权力划界",
+      "note": "政府权柄既非神授、亦非无限转让，而仅仅是个人为护卫世俗生命自由与财产订立的“有限信托”，这便从法理根基上剥夺了国家干涉内在信仰的越权借口。"
+    }
+  ],
   "works": [
     {
       "id": "locke:work:essay",
-      "title": "人类理解论",
-      "aliases": [],
-      "year": "1689",
-      "maturity": "guided",
-      "description": "四卷近代经验主义开山巨著，依次批判天赋观念、系统分类经验观念、剖析语言与抽象词，并划定人类知识与概然意见的边界。",
-      "source": "https://socserv.socsci.mcmaster.ca/~econ/ugcm/3ll3/locke/Essay.htm",
-      "readingNote": null,
-      "sections": []
+      "title": "人类理智论",
+      "aliases": [
+        "人类理解论",
+        "An Essay Concerning Human Understanding",
+        "EHU"
+      ],
+      "year": "1689 / 1690",
+      "maturity": "deep",
+      "description": "近代英国经验主义的开山奠基与认识论划界巨著。洛克自称在伟大科学家（波义耳、牛顿等）身旁充当清理哲学概念杂草的“小工”，用四卷宏篇依次摧毁天赋观念独断、绘制经验观念谱系、剖析语言名义本质误区，并冷静划定人类确定知识极度窄小而必须依赖“概然判断”（probability）与宽容审慎前行的现实边界。",
+      "edition": "四卷（1690 初版；1694 二版增 II.27；1700 四版；Nidditch 牛津克拉伦登 1975 校本）",
+      "source": "https://www.earlymoderntexts.com/authors/locke",
+      "catalog": "https://plato.stanford.edu/entries/locke/",
+      "readingNote": {
+        "title": "全书导读：以“认识的限度”替“形而上学独断体系”降温的经验主义清道夫",
+        "summary": "读懂《人类理智论》必须抓住卷一到卷四之间的倒金字塔节奏：前两卷浩浩荡荡建构观念原料库，后两卷却冷静收缩知识版图，为经验科学和道德实践留出清醒的概然空间。",
+        "location": "EHU Books I–IV（Nidditch 1975 校本）",
+        "closeReading": "切忌把洛克简化成几句“白板说”口号：1）他从未主张人心是一块被动死板，只是否认现成知识内容先天固有，反而强调心灵天生自带比较、抽象、悬置欲望等“官能”；2）卷二第 8 章依赖 17 世纪微粒机械假说，第 21 章《论能力》篇幅最长却常被忽略——正是“悬置（suspension）”赋予理性自由空间，第 27 章则用思想实验开创当代分析哲学人格同一性大讨论；3）卷三与卷四颠覆经院与笛卡尔派“自然科学亦能演绎出绝对必然知识”的妄想，指出黄金、橡树微粒实在本质隐而不显，人类只能在语言“名义本质”与观察“概然度”下稳健求知（4.3.6 更敢于悬设“物质或许也能由上帝赋予思维能力”）。",
+        "sources": [
+          {
+            "label": "SEP · John Locke §2–4",
+            "url": "https://plato.stanford.edu/entries/locke/"
+          },
+          {
+            "label": "Early Modern Texts · Essay Book II",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book2.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "locke:work:essay:sec:book1-2-tabula-rasa",
+          "kind": "chapter",
+          "name": "卷一至卷二第 1–12 章·破斥天赋观念与双源白板",
+          "title": "《人类理智论》卷一至卷二第 1–12 章·破斥天赋观念与双源白板",
+          "location": "EHU 1.2–1.4, 2.1–2.12",
+          "text": "卷一针对当时流行以“天赋真理担保道德与宗教不可质疑”的学院正统发难：先拆穿“全人类普遍同意（如同一律、不矛盾律或不可杀人）”既不能证明天赋（许多命题未受教育亦不识，且有更易解释的学习路径），更在儿童、白痴与部落屠杀现实面前彻底失效（1.2–1.3）；即使连“上帝观念”亦非生来印在人脑而随民族风俗悬殊（1.4）。面对辩护者“所谓天赋只是潜在铭刻，待运用理性后方显露”的退守，洛克犀利回击：凡宣称“某命题已在心中却全然不被知觉”，无异于逻辑自相矛盾（1.2.5）。卷二第 1 章随即提出正面替代架构：心灵最初宛如一张未写任何字迹的“白纸”（white paper），全部观念皆经感觉（对外在可感对象的被动印象）与反省（心灵反观自身知觉、怀疑、意愿等内部运作）进入，再借组合、比较与抽象演化出全部复杂观念（2.2–2.12）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book1.pdf",
+          "readingNote": {
+            "title": "精读要点：洛克究竟在反驳谁，又为什么后来遭到莱布尼茨“大理石”反击？",
+            "summary": "洛克的真正攻击靶子是宣称“出生即已有明确意识命题”（naive innatism）的学说，这也解释了为什么莱布尼茨的“潜在纹理”辩护正中双方概念歧路。",
+            "location": "EHU 1.2.1–28, 1.4, 2.1.1–25",
+            "closeReading": "精读卷一须辨明两个学界公认误区：1）洛克并未如俗见所说只盯着笛卡尔（笛卡尔《评论某个纲领》其实早已声称天赋观念只是“思想自身形成观念的先天潜能”）；洛克在剑桥柏拉图派（如赫伯特、库德沃斯）与英国神学家当中看到的正是试图借“心中现成印刻的原则”来堵住批判审查的“权威懒惰捷径”（1.4.24）；2）洛克自己甚至承认心灵具有天生的知觉、记忆、推理等“官能”（faculties），反对的唯独是“无须经验与意识觉察即现成实存的命题意象”——而这恰巧给 2.1.10“灵魂绝不可能无意识地一直在思考”埋下与莱布尼茨交锋的爆破点。",
+            "sources": [
+              {
+                "label": "SEP · John Locke §2–3",
+                "url": "https://plato.stanford.edu/entries/locke/"
+              },
+              {
+                "label": "Early Modern Texts · Essay Book I",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book1.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "locke:work:essay:sec:book2-ch8-qualities",
+          "kind": "chapter",
+          "name": "卷二第 8 章·第一性质与第二性质二分法",
+          "title": "《人类理智论》卷二第 8 章·第一性质与第二性质二分法",
+          "location": "EHU 2.8.7–26",
+          "text": "第 8 章将波义耳微粒机械哲学翻译为精密认识论（2.8.8 严格区分“观念”是心灵当下感知对象，“性质”则是物体在心中产生特定观念的物理“能力”）。由此划定性质三重格局：第一性质（固体性、广延、形状、运动或静止、数目）乃无论把麦粒碾得多碎都绝不与物体分离的真实内在属性，我们对第一性质的观念“确实像物体自身”；第二性质（颜色、声音、气味、冷热）在物体自身中并不存在任何类似“红色”或“甜味”的东西，仅仅是物体不可见微粒的大小、形状与运动组合激发人类感官产生感觉的能力（2.8.10–15）；另有一类常被略过的第三性质，即物体微粒改变他物可感性质的能力（如火融化蜡，2.8.23）。洛克以著名的“斑岩在暗室失色”、“杏仁捣碎变白变苦”及“左右手分别泡冰水热水再同入温水”（2.8.21）直观论证：若同一盆温水令左手觉热、右手觉凉，冷热便绝不可能是水本身的内在实在性质。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book2.pdf",
+          "readingNote": {
+            "title": "精读要点：“两盆水实验”与“观念只能像观念”之间的哲学漏洞",
+            "summary": "洛克试图用相对性论证证明颜色冷热在心中、形状广延在物体中，却被贝克莱立刻反用：大小和圆方难道不照样随远近视角变化吗？",
+            "location": "EHU 2.8.8–26",
+            "closeReading": "精读 2.8 必须紧盯两处日后掀翻整个英国经验论的裂缝：1）“小麦粒分割论证”（2.8.9）证明固体性、形状在物理尺度上不可或缺，但并未直接证明我们的感官观念“酷似”外物原样；2）“两盆水相对性论证”（2.8.21）逻辑上只针对“随观察者状态变动”的感知，却忽略了“形状大小在显微镜或斜视下同样变动”。贝克莱正是敏锐揪住洛克“只许第一性质享有相似摹写特权、把第二性质推给主观刺激”的双重标准，一举攻破外部物质支架。",
+            "sources": [
+              {
+                "label": "SEP · John Locke §3.2",
+                "url": "https://plato.stanford.edu/entries/locke/"
+              },
+              {
+                "label": "SEP · Locke's Philosophy of Science",
+                "url": "https://plato.stanford.edu/entries/locke-philosophy-science/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "locke:work:essay:sec:book2-ch21-23-power-substance",
+          "kind": "chapter",
+          "name": "卷二第 21、23 章·“不安”动机、自由悬置与实体基质",
+          "title": "《人类理智论》卷二第 21、23 章·“不安”动机、自由悬置与实体基质",
+          "location": "EHU 2.21, 2.23（兼参 4.3.6）",
+          "text": "全书篇幅最长的第 21 章《论能力》重新定义自由与意志：追问“意志是否自由？”实属范畴错置，正如追问“睡眠是否敏捷、德性是否正方”（2.21.14）——自由与否只属于行动者（person）是否拥有依内心选择去做或不做某事的能力（2.21.8–10，著名“昏睡中被反锁在密室，却恰好甘愿留下陪友人交谈之人”虽自愿却不自由！）。二版修改后，洛克否定传统“理性总追随眼中所见最大善”之说，指出真正直接驱动意志的是当下的“不安”（uneasiness，即匮乏欲望之痛感），唯有通过悬置（suspend）当下冲动以充分权衡长远真善，人方行使理性自主（2.21.47–52）。第 23 章剖析“实体”（substance）：人类看见黄金的黄、重、延展性总伴随出现，因无法想象性质悬空漂浮，只好假定某种支撑它们的未知基底——犹如印度哲人声称大地由大象驮着、大象由大龟驮着，再往下却“不知是什么”（2.23.2：“something I know not what”）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book2.pdf",
+          "readingNote": {
+            "title": "精读要点：锁住房门的“弗兰克福反例先声”与激怒主教的“思维物质”揣测",
+            "summary": "2.21.10 的锁门密室案例不仅预演了当代“弗兰克福式道德责任反例”，洛克对实体基质的怀疑更引出“物质或许也能思想”的爆炸性假说。",
+            "location": "EHU 2.21.8–14, 47–52; 2.23.1–5; 4.3.6",
+            "closeReading": "第 21 与 23 章蕴含两颗震撼哲学史的深水炸弹：1）“锁在房间里甘愿与友人闲谈的人”（2.21.10）证明了自愿行动并不等价于拥有“不做它的能力（自由）”，这整整早于 20 世纪哈里·弗兰克福经典反例近三百年！2）既然无论是物质实体还是精神实体，其内在“基质”都同样晦暗不明（2.23.15–30），洛克遂在 4.3.6 大胆推论：凭人类有限观念，“我们永远无法确定全能上帝是否不能把思维能力直接加诸某些适当配置好的物质系统上”——此语引发伍斯特主教斯蒂林弗利特强烈抗议、更被伏尔泰《哲学通信》第 13 封信大加颂扬。",
+            "sources": [
+              {
+                "label": "SEP · Locke on Freedom",
+                "url": "https://plato.stanford.edu/entries/locke-freedom/"
+              },
+              {
+                "label": "Early Modern Texts · Essay Book II",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book2.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "locke:work:essay:sec:book2-ch27-identity",
+          "kind": "chapter",
+          "name": "卷二第 27 章·物、人与“人格同一性”意识革命",
+          "title": "《人类理智论》卷二第 27 章·物、人与“人格同一性”意识革命",
+          "location": "EHU 2.27.1–29（1694 二版增补）",
+          "text": "第 27 章开创了现代哲学“人格同一性”整个研究领域。洛克首先确立“同一性判准随归类名称而变”：1）物质团块取决于组成粒子的增减；2）生命有机体（橡树、马、生物学意义上的“人” Man）取决于同一连续生命组织对新陈代谢流质粒子的同化；3）人格（Person）则是“一个有理性能思的存在者，能够跨时空意识到自己即是在不同地点反思的同一个自己”（2.27.9）。人之所以在肉身细胞全数替换后依然是同一“人格”，不靠不变的物理身体，也不靠神秘的不可知精神“灵魂实体”（假如我承继了内斯托耳或醒着时的非同一灵魂，只要无意识联结即非同一人；反之，在“王子与鞋匠灵魂/意识互换”思想实验中，携带王子全部记忆意识走进鞋匠躯壳者，在他人眼里仍是鞋匠之人，在自己与上帝末日审判眼里却是同一位王子“人格”，2.27.15–16）。末尾 2.27.26 明确声明“人格是一个法权术语（forensic term）”，专门用于归属过去行为的功过赏罚。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book2.pdf",
+          "readingNote": {
+            "title": "精读要点：从“王子与鞋匠”到托马斯·里德的“老将军悖论”",
+            "summary": "洛克斩断“灵魂实体不朽”与“人格责任同一”的捆绑，却也在记忆连续性与逻辑传递性之间留下了千古悖论。",
+            "location": "EHU 2.27.9–26",
+            "closeReading": "精读 2.27 须直面两重关键交锋：1）“同一人（Man）” vs “同一人格（Person）”（如白天清醒的苏格拉底与夜晚完全失忆梦游的苏格拉底，虽为同一有机体“人”，是否分属两个“人格”？又如醉酒断片犯罪者在人性法上仍受惩，只因世俗法庭无从核实其内心意识断层，2.27.22）；2）托马斯·里德“老将军悖论”（及约瑟夫·巴特勒的循环指责）：设想青年军官记得幼年偷苹果受鞭打（A=B），暮年老将军记得青年立战功却已忘却幼年偷果（B=C）；依洛克字面“能记住才同一”，居然出现 `A=B`、`B=C` 却 `A≠C` 的非传递性荒谬！当代新洛克派（如 Parfit、Shoemaker）遂改以“交叠的因果记忆锁链（psychological continuity）”修补洛克理论。",
+            "sources": [
+              {
+                "label": "SEP · Locke on Personal Identity",
+                "url": "https://plato.stanford.edu/entries/locke-personal-identity/"
+              },
+              {
+                "label": "Early Modern Texts · Essay Book II",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book2.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "locke:work:essay:sec:book3-4-language-knowledge",
+          "kind": "chapter",
+          "name": "卷三至卷四·名义本质、知识三级与概然判断",
+          "title": "《人类理智论》卷三至卷四·名义本质、知识三级与概然判断",
+          "location": "EHU 3.3, 3.6; 4.1–4, 4.11, 4.15–19",
+          "text": "卷三转入近代语言哲学先河，指出“词直接代表说话人心中的观念”（3.2.2），进而以“一般名词指称抽象观念”切入核心分类学革命（3.6）：任何物质的实在本质（real essence，即决定可感性状的深层微观微粒构造）对人类感官几乎完全隐蔽不可知，人类划定“黄金”“水”或“人”的界限，全凭主观汇集主要可感标志拟定出的名义本质（nominal essence）——所以物种边界并非经院幻想的固定不变形式，而是带有实用语言约定成分（3.6.26–39）。卷四将严格知识定义得极窄——仅是对自身观念之间“契合与不契合的直觉知觉”（4.1.2），依次分为绝对自明的直观知识（如白非黑、自我存在）、需借中间观念推证的解证知识（如数学证明与上帝因果论证，4.2 & 4.10），以及极其有限、仅止于当下感觉正在激发外物现实存在的感性知识（4.11）。由于人类对物体微粒本性几乎毫无解证“科学”可言（4.3.26），日常人生与自然研究必须仰赖以过往观察及证人可信度为依据的概然判断（probability，4.15–16），并在 4.18–19 严正要求宗教“信仰”亦需接受理性核验，斥责自诩无需证据直通神意的“狂热”（enthusiasm）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book4.pdf",
+          "readingNote": {
+            "title": "精读要点：“理性主义者”式知识定义却推导出“谦卑的经验概然论”",
+            "summary": "极具反讽意味的是，洛克在卷四对“知识”（knowledge）采用比笛卡尔毫不宽松的必然契合标准，从而诚实宣告自然物理学降格为高度概然的信念意见。",
+            "location": "EHU 3.6; 4.1–4, 4.11, 4.15–19",
+            "closeReading": "精读卷三、四可避开两大教科书刻板印象：1）洛克在 4.1 把严格意义上的知识（scientia）限定为“观念之间的确定契合”而非经验归纳，正因我们对黄金的“黄色、延展、溶于王水”彼此何以必连结的微观微粒秘密一无所知（4.3.10–26），自然哲学在洛克眼里几乎成不了一门演绎“科学”；2）对“外部物体实存”（4.11），洛克仅给出实用主义反驳——谁若坚称眼前灼热火炉只是“梦中幻觉”，不妨自己把手伸进火里试试看疼痛是否立竿见影（4.11.8），而“概然度梯度与认知谦卑”则直接铺垫了 4.16 与《论宽容》的理性容忍精神。",
+            "sources": [
+              {
+                "label": "SEP · John Locke §4–5",
+                "url": "https://plato.stanford.edu/entries/locke/"
+              },
+              {
+                "label": "SEP · Locke's Philosophy of Science",
+                "url": "https://plato.stanford.edu/entries/locke-philosophy-science/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "locke:work:two-treatises",
       "title": "政府论",
-      "aliases": [],
+      "aliases": [
+        "政府论两篇",
+        "Two Treatises of Government"
+      ],
       "year": "1689",
-      "maturity": "guided",
-      "description": "上篇驳斥君权神授论，下篇系统阐发自然状态、劳动财产权、立法权分立、同意理论与人民革命权，直接奠基现代宪政民主。",
-      "source": "https://earlymoderntexts.com/assets/pdfs/locke1689a.pdf",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "现代自由宪政与合法反抗权理论的奠基经典。上篇逐行驳倒罗伯特·菲尔默爵士为绝对王权辩护的《父权论》；下篇从人人平等、理性自然法约束的“自然状态”出发，经由自我所有权与劳动财产权（含著名的“洛克式但书”及货币变革），推导基于自由同意的“受托政府”与分权制衡体系，最终在暴政毁约之际为人民确立“向天呼吁”的革命解散权。",
+      "edition": "上篇 §§1–169 + 下篇 19 章 §§1–243（Laslett 剑桥 1988 校勘本）",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a.pdf",
+      "catalog": "https://plato.stanford.edu/entries/locke-political/",
+      "readingNote": {
+        "title": "全书导读：不是光荣革命后的“事后歌功颂德”，而是危机年间的革命宪政纲领",
+        "summary": "Peter Laslett 考证彻底改写了《政府论》阅读史：它并非为 1688 年光荣革命事后辩护，而是早在 1679–1683 年对抗查理二世专制时便已写就的先发政治宣言。",
+        "location": "1T §§1–169; 2T §§1–243",
+        "closeReading": "把上篇与下篇联合精读，才能领会洛克对两条战线的精准拆解：一方面，上篇迎战君权神授论与父权专制（菲尔默），驳倒“人天生不平等、父亲拥有绝对生死权从而世袭君权”的家长制神话；另一方面，下篇在“无自然统治者”前提下隐蔽而凌厉地直击霍布斯的绝对主权契约（§§19, 90–93, 137）——若把裁判权毫无保留地交到不受约束的绝对君主手中，他与任何臣民之间依旧处于危险的“自然状态”甚至更坏的单方面受虐地位！唯有受托有限、分权制衡且可由人民收回的立宪政府才合乎理性自保。",
+        "sources": [
+          {
+            "label": "SEP · Locke's Political Philosophy §1–5",
+            "url": "https://plato.stanford.edu/entries/locke-political/"
+          },
+          {
+            "label": "Early Modern Texts · Second Treatise",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "locke:work:two-treatises:sec:first-treatise-filmer",
+          "kind": "chapter",
+          "name": "上篇·驳菲尔默《父权论》与君权神授",
+          "title": "《政府论》上篇·驳菲尔默《父权论》与君权神授",
+          "location": "1T §§1–169（重点 §§1–6, 21–43, 50–106）",
+          "text": "整部上篇几乎是一场极其耐心而辛辣的文本拆迁：17 世纪末英国保皇党奉罗伯特·菲尔默爵士《父权论》（Patriarcha，1680 刊）为圣经，主张自由平等违背《圣经》——因为上帝直接赐予亚当对世间万物及夏娃子孙的绝对父权统治权，现今一切国王均凭世袭长子继承权保有这种不可违抗的神授绝对主权。洛克逐条拆毁菲尔默四重链条：首先上帝《创世纪》将大地赐予“人类全体”（mankind in common）而非亚当一人私产（§29）；其次父母生育子女并非从无中造出灵魂，而是上帝造物之代理，且母权与父权平等分担抚育之责，一俟子女理智成熟即不再受父母专断支配（§§52–67）；再次退一万步即使亚当果真拥有世袭王位，历经数千年战乱改朝换代后世上早已绝无可能指认“哪位君主是亚当正统长子嫡孙”（§§106–126），从而迫使一切合法政治权威必须重归“人民自愿同意”。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/locke-political/",
+          "readingNote": {
+            "title": "精读要点：第 1 篇为何绝不是“废话垫脚石”，而是斩断家长制政治的手术刀？",
+            "summary": "当代读者常直接略过上篇直奔下篇，但正是上篇彻底否定了“国家犹如放大版父权家庭”的千古混同，为下篇第 6 章“父权 vs 政治权”奠基。",
+            "location": "1T §§1–43, 52–67, 106–126",
+            "closeReading": "留意上篇第 42 节顺便提出后来与《下篇》第 5 章紧密呼应的“极度困厄救济权”（charity proviso）：正如正义不允许一人在多余富足下坐视兄弟饿死，极度饥饿穷困者对他人的多余物资享有优先求生索取权，绝不能拿财产权去胁迫饥民为奴！同时上篇彻底拆解父权与政治权的混淆：家庭教育旨在帮助未成年人达到能够遵循理性法律的自由成熟期（2T §§55–69），而把成年公民永远当作顺从“臣民婴儿”的君父主义（paternalism）正是专制毒源。",
+            "sources": [
+              {
+                "label": "SEP · Locke's Political Philosophy §1–2",
+                "url": "https://plato.stanford.edu/entries/locke-political/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "locke:work:two-treatises:sec:ch2-4-state-of-nature",
+          "kind": "chapter",
+          "name": "下篇第 2–4 章·自然状态、自然法与战争状态之辨",
+          "title": "《政府论》下篇第 2–4 章·自然状态、自然法与战争状态之辨",
+          "location": "2T §§4–24",
+          "text": "下篇第 2 章以自然平等与理性自由（“完美自由状态，但绝非放任胡作状态”，§4–6）直面霍布斯传统：因为人类同为无限智慧造物主的杰作与财产（“上帝造物论据” workmanship argument，§6），人既无权自杀也无权毁伤他人，受明确理智自然法（尽可能保全自身与全人类）约束。既然自然法要生效而自然状态无世俗长官，人人皆拥有平等的自然法执行权与自然惩罚权（§§7–13，既依比例惩戒罪犯以遏制重犯，又可由受害者索取赔偿）。第 3 章（§§16–21）严厉区分“自然状态”（人们依据理性共处而缺少共同裁判官的状态）与“战争状态”（一方蓄意使用无正当理由强暴企图强加绝对支配，无论发生在荒野还是暴君与臣民之间！）。第 4 章阐述人既不能出卖自己根本无权放弃的生命权而自愿沦为任意被杀之奴（§23），唯有“正义战争中理当一死却暂延刑期的战俘”才构成有限奴役。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a.pdf",
+          "readingNote": {
+            "title": "精读要点：从“上帝造物论证”到对霍布斯的反击及“战争俘虏奴隶论”的历史污点",
+            "summary": "2T §19 直接驳斥霍布斯混同自然状态与战争状态，但第 4 章“战俘奴隶”与洛克参与殖民贸易传记之间的张力亦成为当代后殖民研究焦点。",
+            "location": "2T §§6–14, 16–24, 90–93",
+            "closeReading": "精读第 2–4 章需剖析两处关键辩论：1）洛克凭什么证明自然状态下人人居然有权力惩罚并非侵害自己而是侵害他人的罪犯（2T §§8–9）？他自己亦坦承这在无实证法的背景下“看似一种奇特学说（very strange doctrine）”，其实这是把“国家行使刑事惩罚权的唯一合法源头”倒溯归属于原本每个平等人手里的普遍自然执法权（即日后诺齐克严审的“独立自然惩罚权”）；2）第 4 章第 24 节绝然否决“自愿卖身为奴契约”（因人生命主权属上帝而非己有），却留出“正义战争俘虏”（§23, §85）口子，学界长期辩论这如何折射洛克作为卡罗来纳殖民法起草人与皇家非洲公司股东的历史矛盾。",
+            "sources": [
+              {
+                "label": "SEP · Locke's Political Philosophy §2–3",
+                "url": "https://plato.stanford.edu/entries/locke-political/"
+              },
+              {
+                "label": "Early Modern Texts · Second Treatise ch. 2–4",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "locke:work:two-treatises:sec:ch5-property",
+          "kind": "chapter",
+          "name": "下篇第 5 章·劳动财产权与两项“洛克式但书”",
+          "title": "《政府论》下篇第 5 章·劳动财产权与两项“洛克式但书”",
+          "location": "2T §§25–51",
+          "text": "第 5 章解决一大难题：既然上帝将大地及其果实赐予全人类共有（§25），个人如何能在不经“全人类逐一点头明示同意”的前提下取得排他私有产权（否则人人早已饿死，§28）？洛克在第 27 节给出著名论证：每个人对自己人身拥有所有权（property in his own person），其身体劳动与双手劳作亦属本人所有；当他将自己的劳动“混合”（mixed）入原属公有的橡果或耕地时，便附加上某种属于自己之物从而排斥他人共有权——前提是满足两条关键限定（即“洛克式但书”）：1）不腐坏废置限定（§31，只可取用自己坏前所能享用之数）；2）充足剩余限定（§27 & §33，“至少还留有同样足够多且同样好的东西给其他人”，enough, and as good left in common for others）。随后第 36–43 节补充“劳动创造了事物 99% 乃至 99.9% 的人类实用价值”，第 46–50 节揭示不腐坏的货币之发明与人类默契同意，使人得以合法突破不腐坏上限而不断累积超越日需的广阔田产贫富差异。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a.pdf",
+          "readingNote": {
+            "title": "精读要点：从诺齐克“倒一罐番茄汁进大海”嘲讽，到麦克弗森的“占有性个人主义”批判",
+            "summary": "第 5 章是近代自由主义产权理论乃至社会主义批判共同绕不开的原爆点：劳动混合究竟如何“增值”而非“白白损失劳动”？货币引入后“充足但书”还成立吗？",
+            "location": "2T §§25–51（尤其 §§27, 31, 33, 46–50）",
+            "closeReading": "紧盯围绕第 5 章的两大当代重磅质疑：1）罗伯特·诺齐克《无政府、国家与乌托邦》著名发难：如果我把属于我的一罐番茄汁倒进公海，究竟是我拥有了大海，还是愚蠢地把自己的番茄汁浪费进公海了？对此洛克派辩护认为不能仅靠神秘的“物质混合”隐喻，而需结合 §37–42“劳动创造绝大部分生活资料、使十倍乃至百倍于荒野印第安领地的农田产出养活众人”的效益—应得综合论证；2）C. B. 麦克弗森的马克思主义式重构：敏锐指出洛克借第 47–50 节“货币默许同意”悄然为资本无限累积与雇佣劳动（2T §85 明文提及“自由人暂时出卖劳力换取工资”，§28 甚至说“我的仆人割下的草皮归我财产”！）扫清了最初限制，将有限小农自然产权转化为近代资本主义私有产权证成。",
+            "sources": [
+              {
+                "label": "SEP · Locke's Political Philosophy §4",
+                "url": "https://plato.stanford.edu/entries/locke-political/"
+              },
+              {
+                "label": "Early Modern Texts · Second Treatise ch. 5",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "locke:work:two-treatises:sec:ch7-14-consent-trust",
+          "kind": "chapter",
+          "name": "下篇第 7–14 章·明示/默示同意、信托政府与分权制衡",
+          "title": "《政府论》下篇第 7–14 章·明示/默示同意、信托政府与分权制衡",
+          "location": "2T §§77–168（重点 §§87–99, 119–124, 134–168）",
+          "text": "第 7–9 章阐明人放弃“自然执法权”缔结政治共同体的根本动因：并非为了追求奴隶式的安全，而是为了克服自然状态三大缺陷（缺明确公认的成文法律、缺公正无私的裁判官、缺执行判决的强力，§§124–126），从而更好保全“生命、自由与产业”（合称 Property，§87, §123）。第 8 章处理核心难题“先祖订约如何约束后代？”：划清使人终身成为共同体正式成员的明示同意（§121），与仅仅因占有领土内财产、继承地产乃至“在王国大道上自由行旅”（§119）即负有遵守当地法律义务的默示同意（tacit consent）。第 11–14 章构造宪政架构：政府不是霍布斯式高踞契约之外的绝对主权，而是对人民负有信托责任（fiduciary trust）的代理人；权力划分为最高但仍受自然法与禁止未经同意征税约束的立法权（§§134–142）、常设执行权与处理邦交的对外权（federative，§§143–148），并允许贤明执政者在法律沉默或紧急危机下为公共福祉行使越法权柄——特权（prerogative，§§159–168）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a.pdf",
+          "readingNote": {
+            "title": "精读要点：第 119 节“在公路上行走即算默示同意”为什么令休谟与西蒙斯痛批？",
+            "summary": "洛克的同意理论一旦面对“穷人根本没钱移民搬迁、难道出生留在祖国走在大街上就算‘自愿同意’暴政？”的质问，便瞬间陷入自由主义合法性危机。",
+            "location": "2T §§87–99, 119–123, 131, 134–168",
+            "closeReading": "精读这几章要重点追问三处法理锋芒：1）“默示同意”的极度宽泛滑坡（§119）：休谟在《论原始契约》讽刺道——要求一个不通外语、身无分文的穷苦农夫若不同意本国法律就“离开祖籍航向新大陆”，无异于说船舱里熟睡中被拐上船的人既未跳海淹死便算“自愿同意船长统治”！当代哲学性无政府主义者 A. John Simmons 据此重估“真正的自愿同意在现实中近乎不存在”；2）“信托”（Trust）优于“双边契约”的英国法智慧：因为人民与政府之间不是平起平坐的契约两造，而是信托委托人（人民）与受托人（立法/行政机关），受托人无权单方面宣称“我有权毁约”，人民却随时保有最终监督资格；3）“特权”（§160–168）的永久风险：谁来裁决行政首脑越法行事究竟是在救灾护民还是在滥权僭越？洛克老实承认此间在人间已无更高常设法官，只能诉诸人民的终极判断（§168）。",
+            "sources": [
+              {
+                "label": "SEP · Locke's Political Philosophy §5–6",
+                "url": "https://plato.stanford.edu/entries/locke-political/"
+              },
+              {
+                "label": "Early Modern Texts · Second Treatise ch. 7–13",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a_2.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "locke:work:two-treatises:sec:ch18-19-resistance",
+          "kind": "chapter",
+          "name": "下篇第 18–19 章·篡夺、暴政与“向天呼吁”革命权",
+          "title": "《政府论》下篇第 18–19 章·篡夺、暴政与“向天呼吁”革命权",
+          "location": "2T §§199–243",
+          "text": "最后两章正面捍卫宪法失效后的人民反抗革命权。第 18 章精辟定义“暴政是超越法律权利的权力行使”——“哪里没有法律，暴政就在哪里开始”（§202）。第 19 章严格区分“社会解体”（几乎只因外来强敌彻底征服、共同体崩碎）与“政府解体”（立法机构被任意篡改废弛，或君主与立法机关背叛人民信托企图攫取臣民生命、自由与财产为己私欲奴役，§§211–222）。面对“赋予人民反抗权岂不是天天鼓励暴徒内战？”的传统恐惧（如霍布斯所忧），洛克在第 223–230 节作出两层漂亮防线：1）人类本性具有极其迟钝稳健的忍耐惯性，除非长年累月反复目睹一贯蓄意的暴政图谋，民众绝不会为几件偶发错案轻易揭竿；2）真正制造叛乱（rebellion）的罪魁祸首绝非起来自卫的人民，而是率先诉诸强力推翻法律信托的暴君本人（§226–227）——人民不过是驱逐在自己身上发动战争状态的侵略者。当人间再无共同裁判时，人民唯有效法《旧约》耶弗他故事“向天呼吁”（Appeal to Heaven，§242），收回一切最初托付出去的政治权力。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a_3.pdf",
+          "readingNote": {
+            "title": "精读要点：“向天呼吁”并非神权狂热，而是“人民作为最终裁判主权者”的法理声明",
+            "summary": "在“政府解体后社会依然存续”这一精妙区分中，洛克彻底打破了霍布斯“废除主权者必当即跌回无政府食人丛林”的恐吓。",
+            "location": "2T §§199–243（重点 §§211, 222–230, 240–243）",
+            "closeReading": "比较第 19 章与霍布斯《利维坦》第 18 章，立即看清自由宪政是如何突围的：1）在霍布斯那里，主权者一倒，“人民”便立刻溃散回孤立恐惧的“散众”；洛克却在 §211 与 §243 确立“两阶段社会”结构——哪怕政府机制（Trustees）因严重违信而解体，经过第一重社会契约组成的公民社会共同体（Community）依然完好屹立，随时有权重新托付新的立法机关！2）第 240–242 节反问：“谁来做君主与民众之间的裁判？”答案斩钉截铁：“人民应当做裁判（The People shall be Judge）”——因为“向天呼吁”在自然法与宪政史上意味着每个人良知对上帝负责而甘冒战火承担道德抉择，这段文字后来几乎逐字回响在 1776 年美国《独立宣言》当中。",
+            "sources": [
+              {
+                "label": "SEP · Locke's Political Philosophy §7",
+                "url": "https://plato.stanford.edu/entries/locke-political/"
+              },
+              {
+                "label": "Early Modern Texts · Second Treatise ch. 14–19",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a.pdf"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "locke:work:toleration",
       "title": "论宗教宽容",
-      "aliases": [],
+      "aliases": [
+        "Epistola de Tolerantia",
+        "A Letter Concerning Toleration",
+        "宗教宽容信"
+      ],
       "year": "1689",
+      "maturity": "deep",
+      "description": "17 世纪宗教迫害血雨腥风中脱颖而出的自由良心宣言。洛克以世俗国家职能限度、信念非意志强力可控以及教会自愿社团本质三重论证，划清政教边界，直面并击碎奥古斯丁以降“强迫他们进来”的温和或暴力迫害神学，同时折射出早期自由主义在天主教与无神论问题上的历史限度。",
+      "edition": "拉丁文原版及 William Popple 1689 英译本（Tully / Goldie 校本）",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/locke1689b.pdf",
+      "catalog": "https://plato.stanford.edu/entries/locke/",
+      "readingNote": {
+        "title": "全书导读：不是建立在宗教怀疑论上的敷衍妥协，而是来自政治认识论的严密划界",
+        "summary": "洛克自己恰是一位虔诚新教徒——他辩护宽容的根基不是“宗教都无所谓”，而是证明“强迫不仅违背基督仁爱，更在心理学和政体职能上根本办不到”。",
+        "location": "Epistola de Tolerantia（1689）",
+        "closeReading": "注意 1689 年《论宗教宽容》与早期 1660 年《政府两论手稿》之间洛克思想的剧烈转向：青年洛克在英国复辟初期曾一度主张官长有权管控无害礼仪以保社会秩序，但在亲历荷兰流亡、法王路易十四废除《南特敕令》迫害胡格诺派之后，他彻底铸就“世俗国家与灵魂救赎绝不兼容”的双轨论证。后续 Jonas Proast 敏锐抓住了洛克“强力虽不能直接改变思想，难道不能通过惩罚逼人‘认真看书思考’从而间接促使归信吗？”的反驳，逼得洛克在《第二、三宽容信》进一步补充：没有任何世俗长官比普通人自己拥有更可靠的真理特权。",
+        "sources": [
+          {
+            "label": "SEP · John Locke §5",
+            "url": "https://plato.stanford.edu/entries/locke/"
+          },
+          {
+            "label": "Early Modern Texts · Toleration",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1689b.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "locke:work:toleration:sec:church-state",
+          "kind": "chapter",
+          "name": "主干论证·政教分离与“刀剑无能制造信仰”",
+          "title": "《论宗教宽容》主干论证·政教分离与“刀剑无能制造信仰”",
+          "location": "Letter Concerning Toleration（前半至中段）",
+          "text": "全书开篇首先指出宽容乃是真正基督教精神的首要标记，随后以三层严密论证彻底切割政治共同体与教会组织：第一，职能二分：国家（Commonwealth）专为保全增进生命、自由、身体不受痛及土地金钱房屋等外在世俗利益而设立，官长绝无管辖或“拯救灵魂”之委托；而教会（Church）纯粹是一个自由自愿聚集在一起、依己认为上帝悦纳的方式公开礼拜以求永生的社团，除劝诫与最高止于“开除教籍”之外不得动用任何暴力或剥夺民事权利。第二，认识论—信念非自愿论据：民事权力的唯一工具是外在强力与没收监禁，但真实信仰本质上取决于内心理智确信——纵使监禁鞭挞能逼出口头上唯唯诺诺的誓言，却绝不可能叫人不顾眼前证据去真心相信某种教义；虚假的装腔作势反而是上帝最痛恨的罪愆。第三，哪怕真有唯一正统真教会，全人类君主意见互异、各自偏信，若准许“掌握真信仰的官长用刀剑开道”，天下正教徒反倒必在多数异教徒国王手里惨遭屠灭！",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1689b.pdf",
+          "readingNote": {
+            "title": "精读要点：从杰里米·沃尔德伦对“强力间接奏效”的批评看洛克后期的补强",
+            "summary": "当代法哲学家沃尔德伦指出，仅凭“信念不能靠意志直接命令”不足以完全驳倒审慎迫害者——因为审慎迫害者试图通过查封异端书籍、强迫听道来改变你的“证据接触环境”。",
+            "location": "Letter Concerning Toleration（政教定义与强力无效段落）",
+            "closeReading": "正是这一“间接强迫难题”（indirect compulsion，最早由牛津牧师 Jonas Proast 在 1690 年向洛克提出）构成了宽容哲学史上最精彩的攻防：在《第一宽容信》中，洛克偏重“信念不受直接暴力命令”和“世俗官长本无此委托授权”；面对 Proast“只要轻微惩罚逼迫懒惰异端者坐下来好好听取正统教导便可救其灵魂”的狡猾辩词，洛克在续信中转而祭出更深刻的认识论平等——即使正统确实只有一条，没有任何受过世俗任命的国王比平头百姓更保证选对宗派（奥斯曼苏丹、法王路易与英王各自的国教彼此互斥），故把救灵裁决权交给强力机器在期望风险上永远弊大于利。",
+            "sources": [
+              {
+                "label": "SEP · John Locke §5",
+                "url": "https://plato.stanford.edu/entries/locke/"
+              },
+              {
+                "label": "SEP · Toleration",
+                "url": "https://plato.stanford.edu/entries/toleration/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "locke:work:toleration:sec:limits-exceptions",
+          "kind": "chapter",
+          "name": "结尾部分·世俗界限、宽容例外与良心抗命",
+          "title": "《论宗教宽容》结尾部分·世俗界限、宽容例外与良心抗命",
+          "location": "Letter Concerning Toleration（后半至末尾）",
+          "text": "确定政教分离后，洛克进而厘清“无害礼拜 vs 民事违法”之界线：凡在世俗日常中被民事法律准许的行动（如杀牛献祭、以水洁净或饮面包葡萄酒），绝不能仅仅因为出现在宗教礼拜中便遭禁止；反之，若某教派礼仪涉及杀婴献祭等违背刑法与他人生存权之举，官长理应依法取缔——不是因其宗教错误，而是因其侵犯他人世俗权益。随后洛克划定几项历史争议极大的宽容排除项：不宽容自身教义煽动违背民事义务或“只对教友守信、不宽容他人”的宗派，不宽容借入教而将效忠转移给外国政治君主者（暗指当时效忠教皇治外政治权的罗马天主教徒），以及绝对不宽容无神论者（声称“誓约、契约与信义乃人类社会纽带，否认上帝者便已拔除这一切依托”）。最后回答若官长公然下令违背公民良心信念该如何处之：个人应当遵循内在良心而宁可和平承受非法世俗惩罚（除非强暴危及社会整体信托而触发抗暴）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1689b.pdf",
+          "readingNote": {
+            "title": "精读要点：从洛克排除“天主教与无神论者”到罗尔斯“政治自由主义”的世纪跨越",
+            "summary": "洛克的排除条款暴露了 17 世纪自然神学道德基石的历史限制，却也奠定了现代宪政“世俗公共中立”与“良心不合作”的基本语法。",
+            "location": "Letter Concerning Toleration（末尾三分之一）",
+            "closeReading": "对比洛克这几项排除项与现代自由主义演进极具启发：1）对天主教的戒心在 1689 年英吉利语境下实属政治主权效忠忧虑（教皇当时声称有权废黜异教徒国王并豁免臣民效忠誓言），因此一旦天主教徒宣誓放弃政治服从教皇世俗权，亦应获得宽容；2）把无神论排除出宽容则反映洛克即便在政治哲学中也从未完全世俗化（在《政府论》2T §6 与《宽容信》中，人权敬畏与契约神圣性归根结底仍锚定在上帝奖惩之上）。直到伏尔泰、密尔与罗尔斯，才一步步把宽容扩大为不依赖神学前提的独立“重叠共识”。",
+            "sources": [
+              {
+                "label": "SEP · Toleration",
+                "url": "https://plato.stanford.edu/entries/toleration/"
+              },
+              {
+                "label": "Early Modern Texts · Toleration",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1689b.pdf"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "locke:work:conduct",
+      "title": "理解力指导",
+      "aliases": [
+        "Of the Conduct of the Understanding"
+      ],
+      "year": "1706（身后出版）",
       "maturity": "guided",
-      "description": "以清晰有力的世俗政治论证划清教会与国家权限，成为现代宽容理念的里程碑文献。",
-      "source": "https://earlymoderntexts.com/assets/pdfs/locke1689b.pdf",
+      "description": "洛克原拟作为《人类理智论》四版增补长章而未竟、死后独立出版的方法论与认知德性指南。全面诊断偏见、党同伐异、懒于查证证据等认识病症，号召以清醒自制与博雅阅读锻炼理性判断习惯，是西方批判性思维教育的早期典范。",
+      "edition": "45 节（1706 身后初刊）",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/locke1706.pdf",
       "readingNote": null,
       "sections": []
     }

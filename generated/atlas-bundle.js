@@ -2859,69 +2859,434 @@ window.philosophyAtlasData = {
       "dates": "1685–1753",
       "era": "modern",
       "domain": "epistemology",
-      "maturity": "catalog",
-      "summary": "最具颠覆力的英国经验主义者。贝克莱敏锐指出洛克“物质实体”与“第一/第二性质区分”必将滑向怀疑论与唯物无神论，于是彻底贯彻经验原则提出“存在即被感知”（esse est percipi），以非物质观念论捍卫常识感官世界。",
+      "maturity": "deep",
+      "summary": "极具锐气与颠覆性的英国经验主义大师、非物质观念论（Immaterialism）创始者。二十五岁的贝克莱以惊人胆识指出洛克保留不可感知“物质基质”和区分第一/第二性质必然把人类推向怀疑论与机械无神论；他首先在《人类知识原理·导论》摧毁洛克“抽象一般观念”，继而扫除空间广延与物理基质之幻影，提出千古名断“存在即被感知”（esse est percipi），在《三篇对话》与《论运动》中既以无限心灵（上帝）稳固捍卫常识日常世界，又以工具主义先锋姿态拆解牛顿绝对空间与微积分幽灵概念。",
+      "scopeNote": "短短四年间（1709–1713），青年贝克莱在都柏林三一学院接连抛出三部惊世哲理杰作：先以《视觉新论》（1709）证明距离与大小并非直接视见而是触觉联想的“神圣视觉语言”；次年《人类知识原理》（1710；1734 二版）正面发表非物质论纲领（原拟续写论精神伦理的第二部，手稿却在意大利旅途中遗失）；因初版遭误读为荒唐梦呓，1713 年改用苏格拉底式对话重写为《海拉斯与斐洛诺斯的三篇对话》。中期转向自然哲学与文化护教，著有《论运动》（1721，反对牛顿绝对时空力）、《阿尔西弗隆》（1732）及批判微积分严密性的《分析家》（1734）。",
       "source": "https://plato.stanford.edu/entries/berkeley/",
+      "corpus": {
+        "note": "国际学术界标准全集为 A. A. Luce 与 T. E. Jessop 合编九卷本《克莱恩主教乔治·贝克莱全集》（The Works of George Berkeley, Bishop of Cloyne, London: Thomas Nelson, 1948–1957，简引 Works / LJ）：第 1 卷收录《视觉新论》（NTV, pp. 171–239）及早期《哲学笔记》（Philosophical Commentaries）；第 2 卷收录《人类知识原理》（PHK：导论 §§1–25，正文第一部 §§1–156，pp. 25–113）与《海拉斯与斐洛诺斯的三篇对话》（3D, pp. 163–263）；第 3 卷收《阿尔西弗隆》，第 4 卷收《论运动》（De Motu, §§1–72）与《分析家》，第 5 卷收《西里斯》。研究界与汉译通行按原著节号（§）引证（中文通行关文运《人类知识原理》、杨仁敬等《海拉斯和斐洛诺斯的三篇对话》）。",
+        "references": [
+          {
+            "label": "SEP · George Berkeley 主条目",
+            "url": "https://plato.stanford.edu/entries/berkeley/"
+          },
+          {
+            "label": "Early Modern Texts · Berkeley 著作全译",
+            "url": "https://www.earlymoderntexts.com/authors/berkeley"
+          }
+        ]
+      },
       "keywords": [
         "存在即被感知",
         "非物质论",
-        "抽象观念批判"
+        "抽象观念批判",
+        "主论证",
+        "神圣视觉语言"
       ],
       "themes": [
         {
+          "id": "berkeley:theme:abstract-ideas",
+          "title": "批判抽象一般观念与语义多元论",
+          "guide": "直击洛克认识论隐蔽基石“抽象一般观念”（例如“既非锐角、非钝角、非直角，又同时兼是三者”的一般三角形）：主张心灵绝不可能把形状、颜色或存在从具体感性样本中剥离出游离幽灵；一般名词之所以能普遍指称，全凭心灵择取某一个别具体观念（如画出的特定三角形）作为同类集合的象征代表，并揭示语言不仅传递概念，还用来唤起情绪、行动与敬畏。",
+          "workIds": [
+            "berkeley:work:principles"
+          ]
+        },
+        {
           "id": "berkeley:theme:immaterialism",
-          "title": "“存在即被感知”与非物质论",
-          "guide": "离了被感知的颜色与触感，无法设想独立存在的形状或不可感知的“物质基质”；一切感性事物都是心灵中稳定有序的观念集合。",
+          "title": "“存在即被感知”、瓦解性质二分与主论证",
+          "guide": "联环攻破洛克表象主义：1）借感性相对性证明大小形状运动（第一性质）同样随视距与主体状态变化，无法脱离颜色冷热（第二性质）存在；2）确立“观念只能像另一个观念”（相似性原则），故不可感知之物质决无从像任何观念；3）在《原理》§23 与《对话一》抛出著名的“主论证”——试着设想一棵无人感知而独立存在的树，恰恰是设想者自己此刻正在心中思考感知着它，从而论证“客观物质”在概念上自相矛盾，一切感性对象存在即是“被感知”（esse est percipi），能动实体唯独是能思之“精神”（esse est percipere）。",
           "workIds": [
             "berkeley:work:principles",
             "berkeley:work:three-dialogues"
           ]
         },
         {
-          "id": "berkeley:theme:abstract-ideas",
-          "title": "批判抽象观念与自然法则即神圣语言",
-          "guide": "反驳洛克的“一般三角形”抽象观念说，主张心灵总是在表象具体对象；自然界规律的连贯稳定并非物质碰撞，而是上帝向人类心灵书写的视觉语言。",
+          "id": "berkeley:theme:common-sense-god",
+          "title": "捍卫常识实在、反怀疑论与上帝即永恒感知者",
+          "guide": "有力反击“难道不吃不喝、太阳月亮全是梦境幻觉？”的误解：贝克莱宣称自己恰好站在普通百姓常识一边——一旦废除藏在感官帷幕后面、永远摸不到的洛克式“物质基质”，樱桃的红甜与石头的坚硬本身即是最真实事物，彻底堵死了怀疑论鸿沟！书房书桌在我离去后继续存续，全凭全知全在的上帝（无限心灵）永恒感知着它；真实自然与白日梦的判准在于神圣意志印入我心的观念拥有超然鲜明度、规律秩序性与不受我任性妄改的稳定性。",
+          "workIds": [
+            "berkeley:work:principles",
+            "berkeley:work:three-dialogues"
+          ]
+        },
+        {
+          "id": "berkeley:theme:vision-science",
+          "title": "视觉符号论、神圣语言与反牛顿绝对时空工具论",
+          "guide": "早在《视觉新论》已论证眼睛绝不直接看见几何三维距离与物体真实大小（亦否定天生盲人复明能靠看识别立方体与球体），视触觉对象彻底异质，人全凭长期习惯把眼球聚散与影像模糊度当作预示触觉结果的信号来解读；在《原理》科学段与《论运动》中更超前批判牛顿“绝对空间”“绝对运动”与“引力实体”，把物理公式重释为只用于精确预测现象符号序列的工具规则。",
           "workIds": [
             "berkeley:work:vision",
-            "berkeley:work:principles"
+            "berkeley:work:principles",
+            "berkeley:work:de-motu"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "berkeley:theme:vision-science",
+          "to": "berkeley:theme:immaterialism",
+          "label": "先期试锋",
+          "note": "《视觉新论》先只收回“视觉广延之外在存在”（暂留触觉对象外在），实则为次年《原理》将触觉和视觉一并收归非物质心灵观念作策略铺垫。"
+        },
+        {
+          "from": "berkeley:theme:abstract-ideas",
+          "to": "berkeley:theme:immaterialism",
+          "label": "拔除病根",
+          "note": "清除“能把物理广延与‘存在’抽象抽离出被感知经验”的语义幻觉后，未知的“物质基质”彻底失去概念庇护，“存在即被感知”即刻成立。"
+        },
+        {
+          "from": "berkeley:theme:immaterialism",
+          "to": "berkeley:theme:common-sense-god",
+          "label": "重建实在",
+          "note": "否决无心智的死物质并没有拆毁现实世界，反而借助“上帝持续稳定地向有限心灵颁布感官观念规律”完成了对日常感官实在论与自然神学的双重救赎。"
+        }
+      ],
       "works": [
         {
           "id": "berkeley:work:vision",
           "title": "视觉新论",
-          "aliases": [],
-          "year": "1709",
-          "maturity": "guided",
-          "description": "分析距离与大小并非眼睛直接看见的几何属性，而是借视觉与触觉经验长期联想习得的知觉符号。",
+          "aliases": [
+            "视觉新论尝试",
+            "An Essay Towards a New Theory of Vision",
+            "NTV"
+          ],
+          "year": "1709 / 1732",
+          "maturity": "deep",
+          "description": "二十四岁青年贝克莱一举成名的知觉哲学与认知科学先驱名著。彻底击败笛卡尔与马勒伯朗士学派“眼睛通过自然几何光轴三角运算直接看见距离”的光学成见，证明距离、体积和方位纯属视触觉长期联合习得的“符号语言”，奠定“莫利纽克斯问题”经验派经典标准回答，亦暗中为其翌年彻底否定物质实体埋下重要伏笔。",
+          "edition": "160 节 + 附录（1709 初版，1732 附刊《阿尔西弗隆》后；LJ I:171–239）",
           "source": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1709.pdf",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://plato.stanford.edu/entries/berkeley/",
+          "readingNote": {
+            "title": "全书导读：策略性的“半程非物质论”——先打破“眼睛直接看到三维几何物体”",
+            "summary": "读《视觉新论》时务必留意贝克莱故意采取的谨慎“策略性保守”：全书表面只主张“颜色光影存在眼中、触觉实体仍在心外”，实则已悄悄把“视觉和触觉同属两套绝不互通的心灵信号”筹备妥当。",
+            "location": "New Theory of Vision §§1–160（LJ I:171–239）",
+            "closeReading": "全书构想精巧绝伦：当时“几何光学家”（如开普勒、笛卡尔、巴罗）主张大脑像三角测量仪一样，直接靠左右眼视轴交角计算距离；贝克莱在 §§1–51 犀利反驳“没有人在看东西时真意识到什么几何角度！”，真正在意识中引导我们估算远近的，只是眼球调焦肌肉拉紧感、瞳孔收敛与影像模糊度这些纯粹经验“线索（cues）”。在 §§121–160 进而推出最激进的“异质性命题”：视觉所见的二维光色“图形”与双手摸到的三维抗拒“图形”虽然同叫“方形”或“球体”，本质上就像“听到的英语单词”和“看到的英语字母”一样毫无任何共通抽象几何形体——全靠造物主在经验中绑定协调。",
+            "sources": [
+              {
+                "label": "SEP · George Berkeley §4.1",
+                "url": "https://plato.stanford.edu/entries/berkeley/"
+              },
+              {
+                "label": "Early Modern Texts · New Theory of Vision",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1709.pdf"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "berkeley:work:vision:sec:distance-magnitude",
+              "kind": "chapter",
+              "name": "§§1–87·距离、大小并非直接视见，而是经验联想",
+              "title": "《视觉新论》§§1–87·距离、大小并非直接视见，而是经验联想",
+              "location": "NTV §§1–87（LJ I:171–208）",
+              "text": "第 2 节亮出全书核心命门：“大家一致公认，距离就其自身而言不可能直接被视见。”因为距离是沿着视线直指眼睛的一条直线，无论远处十里还是近前一尺，落在视网膜上的都永远只是同一个点！几何光学派试图用“双目视轴倾角或发散光束角度几何推理”来挽救直接视见，贝克莱在 §§12–20 驳斥道：人在判断马车远近时既看不见也没算过光束夹角（甚至天生盲人或孩童根本不懂几何学），真正与距离形成习惯伴随的只有三种经验提示（§§16–28）：双目向内转动聚焦的肌肉感觉、物体迫近时影像变模糊的程度，以及用力调焦抑制模糊的眼部用力感——正如脸红让人自然读懂羞愧一样，经验将视觉符号与后来走过去触摸到的步距关联在一起（§§17, 65）。第 52–87 节如法炮制解释“大小知觉”及千古难题“地平线月亮错觉”（低空雾霾削弱了月亮微弱光辉使其貌似退远模糊，经联想调节遂显得格外硕大，§§67–78）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1709.pdf",
+              "readingNote": {
+                "title": "精读要点：“莫名倒立的视网膜像”难题与反几何直觉主义",
+                "summary": "如果大脑直接看见的是视网膜上的物理光线图形，为什么画在眼底倒立的小树苗，我们看出去却是正立的高大树木？",
+                "location": "NTV §§1–87（兼含 §§88–120 倒立视网膜像解答）",
+                "closeReading": "贝克莱在 §§88–119 顺势破解了 17 世纪困扰笛卡尔的“视网膜倒立成像悖论”：正因人们从未把“物理视网膜上的光线倒像”与“心灵看到的视觉理念”区分清楚！视网膜只是解剖学家在解剖死人眼球时触摸和看见的另一个外在物像；对于正抬头望天或低头看脚的正常人而言，“向上看”与“向下看”是眼球转动伴随重力方向触觉而习得的对应符号（§§93–98），所谓“视觉图形倒转”不过是将解剖学家脑中的触觉上下坐标系硬塞给直接视觉理念的范畴混淆。",
+                "sources": [
+                  {
+                    "label": "SEP · George Berkeley §4.1",
+                    "url": "https://plato.stanford.edu/entries/berkeley/"
+                  },
+                  {
+                    "label": "Early Modern Texts · New Theory of Vision",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1709.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "berkeley:work:vision:sec:heterogeneity-molyneux",
+              "kind": "chapter",
+              "name": "§§121–160·视触觉异质论、莫利纽克斯问题与“神圣语言”",
+              "title": "《视觉新论》§§121–160·视触觉异质论、莫利纽克斯问题与“神圣语言”",
+              "location": "NTV §§121–160（LJ I:219–239）",
+              "text": "第 121–146 节推至全书最激进哲学结论：视觉直接对象与触觉直接对象绝无任何同种共性（Heterogeneity Thesis）。贝克莱以洛克《人类理智论》（2.9.8）曾讨论的莫利纽克斯难题为试金石（§§132–136）：假使一个靠触摸熟知正方体与球体区别的先天盲人，突然在成年后复明，睁眼瞬间不动手去摸，能否仅仅靠眼睛指认哪一个是球、哪一个是立方体？贝克莱斩钉截铁答“绝对不能！”——因为先前他摸到的“棱角阻力”与此时突然闯入眼睛的“扁平光斑色块”之间没有任何概念共通之处，唯有经历无数次伸手抓握与目光追踪的反复联结，他才慢慢学会将视觉图形当作触觉物体的任意约定名称（犹如只学过口语的人第一次见到文字）。第 147–148 节遂总结全篇：上帝向全人类心灵持续书写的自然视觉秩序，宛如一部普遍通用的“神圣语言”——以眼前轻微光影提前警告我们前方何处有悬崖撞击或火焰灼痛。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1709.pdf",
+              "readingNote": {
+                "title": "精读要点：从莫利纽克斯思想实验到当代眼科复明手术实证",
+                "summary": "为什么洛克与莱布尼茨在这个问题上分歧微妙，而贝克莱居然给出“即使视觉数字与触觉数字也完全不相干”的极致回答？",
+                "location": "NTV §§121–160（尤其 §§132–148）",
+                "closeReading": "对照三家处理莫利纽克斯难题极其精妙：1）洛克（EHU 2.9.8）虽也答“不能立刻认出”，但认为盲人复明后至少凭借理智还能直接看出“视觉与触觉都有共通的抽象几何广延”；2）莱布尼茨（《新论》2.9.8）则答“能认出”（只要提前告诉盲人其中必有一个是球、一个是立方，盲人就能靠两者有无“棱角不连续特征”用理性推算出来）；3）贝克莱最彻底——他甚至在 §§109, 134 主张刚复明的盲人既分不出哪边是“左/右”也认不出“1 个触觉对象 = 1 个视觉对象”，因为抽象一般的“形体或广延”根本不存在！值得一提的是，2011 年现代医学对先天白内障复明儿童（Project Prakash）的临床测试显示，刚拆绷带时的患儿确实几乎无法立刻从触觉跨通道识别视觉立体形状，却能在几天交互学习后迅速打通跨感官联想。",
+                "sources": [
+                  {
+                    "label": "SEP · George Berkeley §4.1",
+                    "url": "https://plato.stanford.edu/entries/berkeley/"
+                  },
+                  {
+                    "label": "Early Modern Texts · New Theory of Vision",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1709.pdf"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "berkeley:work:principles",
           "title": "人类知识原理",
-          "aliases": [],
-          "year": "1710",
-          "maturity": "guided",
-          "description": "系统批判抽象观念、瓦解第一/第二性质二分，并给出“存在即被感知”核心论证的经验观念论宣言。",
+          "aliases": [
+            "人类知识原理：兼论怀疑论与无神论的主要原因",
+            "A Treatise Concerning the Principles of Human Knowledge",
+            "PHK"
+          ],
+          "year": "1710 / 1734",
+          "maturity": "deep",
+          "description": "西方经验主义与非物质观念论最具锋芒的宣言书。导论 25 节首先将“抽象一般观念”这一经院—洛克双重迷障彻底铲平；正文第一部 156 节随即一鼓作气推出“存在即被感知”、逐层拆毁第一/第二性质划分与“物质基质”、提出名垂哲学史的“主论证”（§23），接着不厌其烦逐一驳斥关于日常生活实在性、自然机械构造及数学物理学的十六项重磅反驳，树立起没有死物质却澄澈透亮的精神—观念宇宙。",
+          "edition": "导论 §§1–25 + 第一部 §§1–156（1710 初版，1734 修订版；LJ II:25–113）",
           "source": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1710.pdf",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://plato.stanford.edu/entries/berkeley/",
+          "readingNote": {
+            "title": "全书导读：贝克莱不是否决现实世界的“疯癫幽灵论者”，而是铲除怀疑论温床的外科医生",
+            "summary": "副标题“兼论怀疑论、无神论及非宗教之主要原因”点明了贝克莱的全部哲理抱负：正是假想一个隐藏在感官背后的“不可见物质世界”，才让怀疑论永远得以质疑“我们的观念到底像不像外物”。",
+            "location": "PHK Intro §§1–25 & Part I §§1–156（LJ II:25–113）",
+            "closeReading": "全书严密构成三幕剧：导论（§§1–25）先动“语义与心理手术”，证明一切哲学谜团源出于误把抽象词语当成真实抽象观念（如抽离被感知之存在）；正面上半场（§§1–33）用极短篇幅完成全部破坏与建设——所有感性物只是感觉观念集束，唯独心灵主动感知而物质自相矛盾；正文下半场（§§34–156）先稳妥挡下十六路常识与科学质询（§§34–84），然后从 §§85 起正面反攻——彻底瓦解牛顿绝对空间、绝对时间及几何无穷小迷思，确立关于“精神（Spirit）”的特殊认知概念（notion）。",
+            "sources": [
+              {
+                "label": "SEP · George Berkeley §2–3 & Supplement A",
+                "url": "https://plato.stanford.edu/entries/berkeley/"
+              },
+              {
+                "label": "Early Modern Texts · Principles",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1710.pdf"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "berkeley:work:principles:sec:intro-abstract",
+              "kind": "chapter",
+              "name": "导论 §§1–25·批判“抽象一般观念”与语言的多重功用",
+              "title": "《人类知识原理》导论 §§1–25·批判“抽象一般观念”与语言的多重功用",
+              "location": "PHK Intro §§1–25（LJ II:25–40）",
+              "text": "贝克莱认定哲学陷入怀疑论迷雾的总病根在语言误用与抽象观念谬论（§§6–17）。他精准锁定洛克《人类理智论》4.7.9 声称心灵能够抽离具体高度形状、拼凑出一个“既非斜角、非直角、亦非等边或等腰，却同时既是又全非的一般三角形”的怪异图像（§13）：凡是在我脑海中清晰表象的三角形或运动物体，必定总具有某种特定大小、特定边角或特定运动物体，绝无可能“抽出无色彩无大小的纯粹广延”或“剥离被感知的孤立物质存在”（§10，自嘲“别人或许有这种神通，我本人却无论怎么费劲都绝对构想不出来”）。由此提出革命性替代解释：一般观念并非自身模糊或无定形，而是把某一个极其具体的个别观念（比如随手画下的直角三角形）当作代表同类全部成员的符号（§§12, 15–16），只要推理时只用到共享特征即获普遍证明效力。最后在 §§18–20 打破“语言唯一功能就是一一对应传递观念”的教条，指出语言常直接用来唤起激情、激励德性行动或禁止恶行。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1710_1.pdf",
+              "readingNote": {
+                "title": "精读要点：为什么“打倒抽象观念”是贝克莱整套非物质论的先决炮火？",
+                "summary": "休谟盛赞这篇导论乃“学术界近年最伟大最有价值的发现之一”；当代学者亦指出这其实暗藏一场精巧的逻辑反转。",
+                "location": "PHK Intro §§6–25（重点 §§10–16, 20）",
+                "closeReading": "精读导论须看破贝克莱的“一石二鸟”：1）虽然在正文 §5 他自己坦白“真正导致物质假说的是把原本不能独立于心灵存在的感性对象强行抽象分离开来”（即便洛克派辩称自己没那么蠢、只认为心理能把“属性”彼此分开思考而非画一幅矛盾三角形图，但贝克莱要证明你连“不依赖被感知而存在的广延物体”在思想里也根本分不开！）；2）导论 §20 的“语言非唯心意指论”极其超前——就像说“好男儿！”或“保佑我！”并不对应头脑里一张叫“好”或“保佑”的心理照片，而是发挥规范激励作用——这整整早了维特根斯坦后期《哲学研究》“语言游戏多元用途论”两百多年！",
+                "sources": [
+                  {
+                    "label": "SEP · George Berkeley Supplement A",
+                    "url": "https://plato.stanford.edu/entries/berkeley/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Principles Introduction",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1710_1.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "berkeley:work:principles:sec:part1-1-33",
+              "kind": "chapter",
+              "name": "正文 §§1–33·“存在即被感知”、破性质二分与主论证",
+              "title": "《人类知识原理》正文 §§1–33·“存在即被感知”、破性质二分与主论证",
+              "location": "PHK Part I §§1–33（LJ II:41–54）",
+              "text": "第 1–7 节一气呵成奠定本体论：人类知识全部对象唯有三种——感官当下印入的观念、反省自身情绪运算所见，以及想象记忆组合之物；一颗樱桃、一棵树或一座房子并非幕后神秘物体的影子，恰恰就是“某特定色、味、形、硬度等持续伴随出现的观念集合”（§1）。唯一独立于观念之外存在的是能够感知、意愿与行动的主动实体——心灵/精神（Spirit，§2）；至于无知觉之感性对象，“它们的存在（esse）就是被感知（percipi）”（§3）。第 8–20 节发起四连击：依相似性原则，唯有观念能像另一个观念（§8）；破除洛克第一/第二性质二分，离了被感知色热，纯广延形状既无法想象且同样随距离视角变动（§§9–15）；拆解未知“物质基质”（substratum，既无内容支撑可说也与无广延心灵无法因果交互，§§16–20）。在最耀眼的 §§22–23（“主论证” Master Argument） 中，贝克莱设下险峻赌局：“倘若你能仅仅设想（conceive）哪怕一棵树或一栋房屋独立于一切心灵之外存在，我就全盘认输！”——然恰当你闭目设想“公园里一棵无人看见的孤树”时，你恰恰正在自己心中构想和感知它，故“未曾被感知而实存之物体”本身即是一则无法构想的自我矛盾！第 25–33 节确立观念彻底被动无能（故太阳火光不能自己产生因果，必由唯一全能精神上帝稳定秩序印入我心，造就所谓“实在事物”与“自然规律”）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1710_2.pdf",
+              "readingNote": {
+                "title": "精读要点：拆解 §§22–23“主论证”究竟犯了“表象混同谬误”还是击中概念命门？",
+                "summary": "哲学史上没有哪一段话比 §23 更容易让人直呼“狡辩”又极难干净拆解——它究竟混淆了“感知到的内容”与“感知行动本身”吗？",
+                "location": "PHK Part I §§1–33（重点 §§3, 8–15, 22–23, 27–33）",
+                "closeReading": "精读 §23 的“主论证”需精准剖析其逻辑漏洞与深意（当代学者 Andre Gallois、Martha Bolton 等辩论核心）：反对者（如 G. E. Moore 与罗素）一针见血指出，贝克莱似乎混淆了“我在设想【一棵无人看见的树】”和“我在设想【我正看着一棵无人看见的树】”——就像我在想“一场谁也没听到的雷声”并不需要把“我正听着”当成雷声本身的内在属性，只需区分“思想的心理行为（act）”与“思想指向的客观内容（object）”！然而贝克莱派（如 Kenneth Winkler）回应道：贝克莱之所以敢下此赌注，实则基于他先前已经用 §8（观念只能像观念，而想象一棵树只能靠画出它的视觉形象）排除了“纯非感性符号指示不可感知物质”的可能——若你除了用感性视觉观念去“想象构想”之外拿不出任何关于“非观念物质”的可理解内容，那么在想象画面里出现的树就逃不开自身即观念的命运。",
+                "sources": [
+                  {
+                    "label": "SEP · George Berkeley §2–3.1",
+                    "url": "https://plato.stanford.edu/entries/berkeley/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Principles §§1–50",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1710_2.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "berkeley:work:principles:sec:part1-34-84",
+              "kind": "chapter",
+              "name": "正文 §§34–84·直面“常识、梦境与精密生理器官”十六反驳",
+              "title": "《人类知识原理》正文 §§34–84·直面“常识、梦境与精密生理器官”十六反驳",
+              "location": "PHK Part I §§34–84（LJ II:54–78）",
+              "text": "这五十节堪称哲学史上最扎实的自我辩护：贝克莱依次列出对非物质论十六个最凶猛的反对意见并逐条拆解。前几条直击常识关切（§§34–48）：否定“物质”绝非说日月星辰、苹果面包全变成幽灵幻象——恰恰相反，把不受我个人想象力随意开关、鲜明强健且严格遵循自然秩序由上帝赋予的观念集合称作“真实事物”，而把软弱零碎、任我私意摆弄的幻象称作“纯观念/梦境”，于是“我们吃的喝的穿的确实是实实在在的食物衣服，而非幻想”（§38–39）。针对第 5 号反驳“若离开书房时只要上帝或他人在感知桌子才存在，岂不是每次闭眼万物不断湮灭再创？”（§§45–48），阐明“房间没人在看”时只要意味着“若有人走进就会看见（条件句）”或靠上帝永恒心智托底，事物依然稳存。最精彩的莫过于第 11 号反驳（§§60–66）：“既然根本没有物质因果驱动，上帝何必劳神费力造出植物微细血管与精密机械钟表齿轮？”贝克莱妙答：正是为了通过整齐可循的自然符号文法使人类得以预见并规划行动——上帝大可直接凭空让指针转动而不要内部发条，但若没有固定一致、彼此嵌套的符号因果规则，人类就会陷入不知火能烧手、水能淹人的彻底迷茫！",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1710_3.pdf",
+              "readingNote": {
+                "title": "精读要点：从“钟表内部发条为何存在（§§60–66）”看上帝的“自然规则美学”",
+                "summary": "为什么神不必把世界造得处处显灵打脸，而故意坚持精密繁琐的自然解剖微构造？为了把宇宙写成一本供理性阅读预测的“因果符号辞典”。",
+                "location": "PHK Part I §§34–84（尤其 §§34–48, 51, 60–66）",
+                "closeReading": "留意第 51 节与第 60–66 节极其精湛的“原因 vs 符号”科学观转换：在 §51 贝克莱提出著名格言“顺应俗众的言辞去说话，顺应智者的理智去思考”——我们可以继续说“火加热水”或“地球绕太阳转”，只要记住在哲学终极层面火本身没有能动因果力，“火的视觉火焰观念”仅仅是即将感到“烫手/水沸观念”的先兆符号（sign），就像字形预告读音一样！而在 §§60–66 解释复杂动植物机关的存在则极具现代系统论气息：如果上帝每次不经过钟表齿轮或心脏血管就随心所欲把指针拨到三点，世界虽看似省事却丧失了规律可读性（scientific intelligibility），人类既无法拆开修理机器，也无从开展医学治疗——维持固定严密的微观符号秩序正是神圣慈悲与科学规律之共同保证。",
+                "sources": [
+                  {
+                    "label": "SEP · George Berkeley §3.2",
+                    "url": "https://plato.stanford.edu/entries/berkeley/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Principles §§51–99",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1710_3.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "berkeley:work:principles:sec:part1-85-156",
+              "kind": "chapter",
+              "name": "正文 §§85–156·消解怀疑论、反牛顿绝对时空与精神“概念”",
+              "title": "《人类知识原理》正文 §§85–156·消解怀疑论、反牛顿绝对时空与精神“概念”",
+              "location": "PHK Part I §§85–156（LJ II:78–113）",
+              "text": "最后七十余节总结非物质论在认识论、物理学、数学与神学上的丰硕收获。§§85–96 宣称洛克式把真物藏在“不可知物质基质与实在本质”面纱背后的学说才是疯狂怀疑论（怀疑一切外部色彩形状均非真）与无神论宿命论的罪魁；重申一旦认同感性物即其自身真实存在，哲学便与民众常识重逢。§§97–117 剑指时代科学巨人牛顿《自然哲学的数学原理》：时间离了心灵中观念接续便化为虚无（§98）；而牛顿借旋转“水桶实验”力证的绝对空间与绝对运动（§§110–117），既无感性可触又无从脱离相对物体确立参照系，实乃抽象观念谬论最后的庇护所——物理运动只能纯粹相对而言（甚至在水中旋转只要考虑周围宇宙恒星与地球相对关系即可说明离心力）。§§118–134 抨击“无穷小”算符导致数理糊涂；§§135–156 最终直面最致命的对称性追问：“既然心灵自己不是被动静止图像，我们凭什么认识心灵（他人与上帝）？”贝克莱提出区分“观念”（idea）与“概念/意会”（notion）的补丁（§§27, 89, 140–145）：我凭直觉反省体认自身主动精神，再借“动作语言符号推理”间接意会同类有限心灵与无限全能之神圣创造者。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1710_4.pdf",
+              "readingNote": {
+                "title": "精读要点：从 §§110–117“反牛顿水桶绝对空间”到“精神（Notion）理论的不对称危机”",
+                "summary": "贝克莱对牛顿绝对空间的前瞻性反驳被恩斯特·马赫与爱因斯坦奉为相对论哲学先声；但 1734 二版匆匆补入的“Notion（概念）”却让休谟嗅到了突破口。",
+                "location": "PHK Part I §§89, 97–117, 135–149",
+                "closeReading": "精读末尾段须注意两项极具历史张力的贡献与隐患：1）对牛顿“水桶实验”的反击（§§112–115）：牛顿主张水桶随水共同旋转时水面凹陷证明存在相对于“绝对空间”的真圆周运动；贝克莱尖锐反驳——如果宇宙只剩下这一个空荡水桶而没有周围恒星、地球或天球背景，你根本无从定义和验证“旋转”，实际上水面的凹凸相对于外部静止天体体系依然只是相对运动！（马赫在 19 世纪末几乎原封不动重提此说并催生“马赫原理”）；2）休谟对“Notion”的无情清算：既然贝克莱在 §138 坦承“我对自己的灵魂、对上帝都绝没有任何图像式的观念，却靠理智活动拥有某种‘意会概念（notion）’”，那洛克支持者岂不也能反呛“我难道不能对物质实体拥有一个同样非图像的‘notion’？”正是看穿了贝克莱只在精神实体网开一面的不彻底性，青年休谟日后干脆拿贝克莱自己的剃刀连精神实体与自我一并剃成了“一束知觉”！",
+                "sources": [
+                  {
+                    "label": "SEP · George Berkeley §3.1 & §4.2",
+                    "url": "https://plato.stanford.edu/entries/berkeley/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Principles §§100–156",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1710_4.pdf"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "berkeley:work:three-dialogues",
           "title": "海拉斯与斐洛诺斯的三篇对话",
           "aliases": [
-            "海拉斯和斐洛诺斯的三篇对话"
+            "海拉斯和斐洛诺斯的三篇对话",
+            "Three Dialogues between Hylas and Philonous",
+            "3D"
           ],
           "year": "1713",
-          "maturity": "guided",
-          "description": "以鲜活戏剧对话回应常识对非物质论的种种质疑，堪称英语哲学对话体裁典范。",
+          "maturity": "deep",
+          "description": "《人类知识原理》因行文抽象遭斯威夫特圈内人士冷落哂笑后，贝克莱以柏拉图般生动典雅的对话体重写整个非物质论辩护，特意在几乎完全绕开《导论》抽象观念难关的前提下，由信奉常识与洛克物质的“海拉斯”（质料派）与化身贝克莱思想的“斐洛诺斯”（爱智/爱灵者）展开连续三日园林激辩，成为英语散文哲学艺术的巅峰杰作。",
+          "edition": "三篇对话（1713 初版，1725、1734 修订版；LJ II:163–263）",
           "source": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1713.pdf",
           "catalog": "https://plato.stanford.edu/entries/berkeley/",
+          "readingNote": {
+            "title": "全书导读：为什么不先读晦涩的《原理》导论，反而应由《三篇对话》入门贝克莱？",
+            "summary": "全书戏剧张力极为惊人：表面上看斐洛诺斯步步紧逼把常识唯物论者逼入绝境，最终却反手帮海拉斯摘掉了怀疑论眼镜、重新稳握花园里真实的郁金香与甘泉。",
+            "location": "Three Dialogues I–III（LJ II:163–263）",
+            "closeReading": "对照《原理》与《三篇对话》可看到一次绝妙的论证战略转移：《原理》先靠《导论》高难度抽象观念论奠基；而《三篇对话》几乎在第一篇对话直接靠“热痛合一论证”与“显微镜相对性论证”连根推翻外在感性性质（先攻下第二性质，再顺势迫使海拉斯承认第一性质同样相对！），紧接着在第二篇对话把海拉斯残存的“基质”“工具”“偶因”全数拆空，最后在第三篇对话借“水中折桨”“同一座塔不同角度观看”“为什么不同人看同一个东西”完成彻底的常识和解与创世纪神学合拢。",
+            "sources": [
+              {
+                "label": "SEP · George Berkeley §2–3",
+                "url": "https://plato.stanford.edu/entries/berkeley/"
+              },
+              {
+                "label": "Early Modern Texts · Three Dialogues",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1713.pdf"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "berkeley:work:three-dialogues:sec:first",
+              "kind": "chapter",
+              "name": "第一篇对话·热痛合一、感性相对性与性质二分崩溃",
+              "title": "《海拉斯与斐洛诺斯的三篇对话》第一篇对话·热痛合一、感性相对性与性质二分崩溃",
+              "location": "First Dialogue（LJ II:171–207）",
+              "text": "黎明花园相遇，海拉斯宣称反物质者乃最荒唐的“怀疑论者”，斐洛诺斯却赌誓看看到底谁才是拒绝感官实有的怀疑论者。首先确立“可感事物即凭感官直接感知之物”，随即发动经典“热痛合一论证”：把手凑近极炽火焰时感到的强烈灼热与剧痛难道是两回事吗？既然剧痛不可能存在于死火炭块里而只存于感知心灵，极热也就必然在心灵中；同理推广至冷暖（一手冷一手热试同一盆温水）、甜苦（发烧舌苔尝甘酒反苦）、声音与颜色（云霞红霞远观实无、显微镜下极精致皮肤粗糙变色）。海拉斯被迫放弃第二性质、退守洛克最后堡垒第一性质（广延、形状、运动），斐洛诺斯立刻以等比例相对性论证迎头痛击：在微小昆虫眼中无比巨大的同一只小蚂蚁、在人眼看来却渺小如尘埃，在急速飞翔与爬行眼中截然不同的运动快慢，说明形状大小与颜色同样绝对依赖感知者身体与视角条件！末尾两人就着“未感知之树”交手重演“主论证”，海拉斯败退第一阵。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1713part1.pdf",
+              "readingNote": {
+                "title": "精读要点：第 1 篇对话真的犯了混淆“热感与物理分子热运动”或“相对大小”的谬误吗？",
+                "summary": "哲学史上常拿贝克莱“既然我既觉得这水热又觉得它冷，水本身就不可能同时热又冷”当作相对性逻辑典范——同时却要审视海拉斯为何竟敢放弃第一性质。",
+                "location": "First Dialogue（热痛段；显微镜与蚂蚁大小相对段；主论证段）",
+                "closeReading": "精读第一篇对话需格外辨析这两处论证的真实效力：1）现代物理学家常替海拉斯反驳“炽热确实在心灵里是痛感，可炭火里依然有高速分子动能啊！”——但贝克莱早有防线：他打击的不是可预测符号的物理规律，而是“把感官经验到的“热质”或“几何性状”直接当作独立存在于无心物质中的原本样貌”；2）针对“一盆水左手觉热右手觉凉”，当代分析哲学家常质疑贝克莱暗中混淆了“关系性（水相对于左手温暖、相对于右手冰凉，这绝不矛盾！）”与“内在非关系矛盾”；贝克莱真正致命的杀招其实藏在后面——如果连大小、形状、速度全都必须剥除掉一切可感知视觉触觉性状，剩下的“绝对无大小无色相不可测物体”又如何被人类构想出来呢？",
+                "sources": [
+                  {
+                    "label": "SEP · George Berkeley §2.1–2.2",
+                    "url": "https://plato.stanford.edu/entries/berkeley/"
+                  },
+                  {
+                    "label": "Early Modern Texts · First Dialogue",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1713part1.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "berkeley:work:three-dialogues:sec:second",
+              "kind": "chapter",
+              "name": "第二篇对话·物之基质、工具偶因与“永恒感知者”上帝",
+              "title": "《海拉斯与斐洛诺斯的三篇对话》第二篇对话·物之基质、工具偶因与“永恒感知者”上帝",
+              "location": "Second Dialogue（LJ II:208–226）",
+              "text": "海拉斯在第二日清晨再起挣扎：先借最新神经解剖学辩称“灵魂受大脑髓质细丝震动激发观念”，斐洛诺斯立刻点破“你的大脑本身也不过是一堆同样属于我感官经验里的白色软质观念组合，怎么能用脑观念去生出其他观念？”（从而戳穿心理生理还原论循环！）。眼见“性质与物质相似”全面失守，海拉斯步步后撤，先后把“物质”改装为四个毫无感性特征的抽象幽灵替身：1）仅仅起支撑作用的未知基质（substratum，斐洛诺斯逼问：支撑广延者自身究竟有无广延？无广延如何“托住”广延，岂非把整个世界放在“虚无的垫脚石”上？）；2）上帝借以生成感官的盲哑工具（instrument，全能意志直接命令光就有光，何必多此一举造块死木头当媒介？）；3）提醒上帝向我们派发观念的偶因（occasion，全知上帝岂需要无脑石头替自己作记号？）；4）完全不可名状的“纯一般实体/任何东西”（无任何正面定义即等于纯粹零，从而为唯物无神论和斯宾诺莎式泛神铺路）。排空一切幽灵替身后，斐洛诺斯庄严推出全书正面积极核心——连续不变宇宙之存在即证实必有一永恒全在的无限心灵（上帝）时时刻刻知悉并维系一切可感世界（LJ II:212）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1713part2.pdf",
+              "readingNote": {
+                "title": "精读要点：第 2 篇对话对“大脑因果悖论”与“马勒伯朗士偶因论”的双杀",
+                "summary": "用“大脑本身不过是被感知的软质灰白神经观念”反将生理还原论者一军，可谓哲学史上最早对“神经还原论”的非物质主义反击。",
+                "location": "Second Dialogue（大脑生理段；上帝作为永恒感知者段 LJ II:212–222）",
+                "closeReading": "留意第二篇对话的两段思想高峰：1）针对“物质虽然不产生观念，至少是大脑物理震动激发心灵产生观念吧？”这一现代人至今仍会脱口而出的反驳，斐洛诺斯直击要害——无论是桌椅还是显微镜下的神经元，只要在“物理世界”里可被解剖看见，按第一篇对话它照样是一组感性观念；用一组观念解释另一组观念的起源犹如叫“字母 A 凭空生出字母 B”，根本逃不出观念与精神的圈子！2）当海拉斯疑惑这岂不是抄袭马勒伯朗士“我们在上帝中看一切”（Vision in God）时，斐洛诺斯划出关键界线：马勒伯朗士既多此一举保留了无用的外部物质宇宙，又将人降格为上帝理念的被动窥视者；在贝克莱宇宙中，既无多余死物质，人亦拥有真实独立感受与自由意志（“上帝把实在的观念赐予我，而非叫我窥看上帝心智内部本质”）。",
+                "sources": [
+                  {
+                    "label": "SEP · George Berkeley §2–3.1",
+                    "url": "https://plato.stanford.edu/entries/berkeley/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Second Dialogue",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1713part2.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "berkeley:work:three-dialogues:sec:third",
+              "kind": "chapter",
+              "name": "第三篇对话·常识归返、水中折桨与“十人看见同一棵树”",
+              "title": "《海拉斯与斐洛诺斯的三篇对话》第三篇对话·常识归返、水中折桨与“十人看见同一棵树”",
+              "location": "Third Dialogue（LJ II:227–263）",
+              "text": "终篇对话在正午直击最棘手的怀疑论与同一性难题。海拉斯先发难：“照你所说万物只是流变观念，我既然认识不到自己的实体灵魂却坚信自我存在，凭什么不允许我信物质？”斐洛诺斯重申“心灵即主动实存者本身（直接借内省反思而知）”与“毫无感知能力的死物质”在概念上截然有别。接着回答“是否人人独自锁在私人幻境里、不可能有两个人看见同一棵树或犯感官错觉？”：在著名的“水中折射断桨”实例（LJ II:238）中，斐洛诺斯揭示眼睛看见浸入水中的木桨呈现“弯曲”这一直接视觉观念本身绝不虚假——错误完全出自理智错误推断“等会儿用手去摸时它也会是弯的”。至于“多个人能否同时感知同一个东西？”（LJ II:247–248），只要记住“同一性（sameness）”在日常语言中按约定集合使用，并不要求上帝在毫无物质支架下同时把“数字上唯一的一份心理感觉”复制塞进十个脑袋——十人共享同一个稳定协调的“樱桃”概念族即可称见同一颗樱桃。随后解答《圣经·创世纪》“没有人类的六日创世谁在感知世界？”（天地早在人类诞生前即已在天使受造心灵与上帝永恒知悉中陆续呈现其可感秩序，LJ II:250–256）。末尾海拉斯彻底归服常识：“你既没有夺走自然一丝一毫，反而让我在没有怀疑幽灵的阳光下重握真实”，全篇收束于那句传世“喷泉水柱喻”（LJ II:262–263）——人类理智喷水涌向玄学高空终又滑落，归返原本由上帝安放在常识里的甘甜清泉。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1713part3.pdf",
+              "readingNote": {
+                "title": "精读要点：“上帝痛不痛？”与“创世神学难题”——第三篇对话留下的哲学暗礁",
+                "summary": "第三篇对话在优雅化解“折桨错觉”和“多人共见”的同时，也把一个极尖锐的神学形而上悖论摆到了台面：若痛苦也是感性观念，那全知的上帝感知万苦时岂不也在自己忍受疼痛？",
+                "location": "Third Dialogue（LJ II:238–263）",
+                "closeReading": "细读第三篇对话尤其不可放过斐洛诺斯面对海拉斯那记神来反诘（LJ II:240–241）的微妙拆招：海拉斯质问：“既然极热就是痛感、而宇宙一切感性事物全靠上帝时时感知存续，那不就等于上帝也在忍受疼痛与饥渴缺陷吗？”斐洛诺斯紧急划出一道极具柏拉图神学色彩的防线：上帝知悉（know）痛苦的本性与人经历（suffer）被动痛感截然不同——受造有限心灵被动“遭受”感官痛楚标志着受限与不完满，而至善上帝主动地知晓、创造并发出这组痛苦警示符号给受造物，却自身毫不蒙受任何感官被动折磨。同时留意收官“喷泉喻”（LJ II:262–263）：贝克莱自承非物质论并非要建立一派标新立异的晦涩学园，它走遍怀疑论与表象论的幽暗曲径，唯独旨在帮普通人摆脱“不可知物质幽灵”之缠绕、安心回到“所见即真实樱桃”的日常澄明之中。",
+                "sources": [
+                  {
+                    "label": "SEP · George Berkeley §3.1–3.2",
+                    "url": "https://plato.stanford.edu/entries/berkeley/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Third Dialogue",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/berkeley1713part3.pdf"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "berkeley:work:de-motu",
+          "title": "论运动",
+          "aliases": [
+            "论运动，或论运动的本原与本性以及物体传递运动的原因",
+            "De Motu"
+          ],
+          "year": "1721",
+          "maturity": "guided",
+          "description": "贝克莱应巴黎皇家科学院征文以拉丁文撰写的自然哲学杰作（72 节）。严厉批判力学中把“力”“引力”“冲力”当成真实神秘内因的实体化倾向，彻底拆解牛顿绝对空间与绝对运动假说，主张物理定律和假说不过是数学家用来精准计算与预测现象符号关系的“工具性虚构”，堪称 20 世纪科学哲学工具主义（Instrumentalism）与相对时空思潮的直接先驱。",
+          "edition": "72 节（1721 拉丁初版；LJ IV:11–52）",
+          "source": "https://plato.stanford.edu/entries/berkeley/",
           "readingNote": null,
           "sections": []
         }
@@ -8015,95 +8380,455 @@ window.philosophyAtlasData = {
       "era": "modern",
       "domain": "politics",
       "maturity": "deep",
-      "summary": "近代政治哲学最具震撼力的建构者。霍布斯以几何演绎与机械唯物论重新审视人性，描绘出缺乏共同权力时“一切人对一切人的战争”的自然状态，从而论证个体出于理性自保相互订约、让渡权利以创立绝对主权者“利维坦”。",
+      "summary": "近代政治哲学最具震撼力的机械论建构者与社会契约论奠基人。面对英国内战中的宗教撕裂与主权崩塌，霍布斯毅然斩断亚里士多德“人天生是政治动物”的古典预设，将几何演绎与运动机械论引入人性与语言分析，揭示无共同威慑时理性自保者必陷入的“一切人对一切人的战争”，从而通过第 16 章“人格授权”机制推演出代表众人意志的人造巨兽“利维坦”，确立以绝对、不可分割的世俗主权换取和平法治的现代国家逻辑。",
+      "scopeNote": "政治体系先后历经三次演进与扩张：1640 年在议会与王权冲突前夕传抄、1650 年分两部分刊行的《法的要素》（含《人性》与《政体论》）奠定基本框架；流亡巴黎期间先于 1642 年用拉丁文出版“哲学体系第三部”《论公民》（1647 年增补长篇自辩脚注）；1651 年英文《利维坦》不仅在全四部架构中补齐机械认识论与庞大教会神学批判，更借第 16 章“授权代表”概念完成从单纯“放弃抵抗”到“公民成为主权行为作者”的理论飞跃；1655 年《物体论》与 1658 年《论人》补全三部曲自然科学与人性论，1668 年《利维坦》拉丁文修订版则在复辟语境下多处微调神学与主权细节。",
       "source": "https://plato.stanford.edu/entries/hobbes/",
+      "additionalSources": [
+        {
+          "label": "SEP · Hobbes's Moral and Political Philosophy",
+          "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+        }
+      ],
+      "corpus": {
+        "note": "历史标准全集为 Sir William Molesworth 编十一卷《霍布斯英文全集》（EW, 1839–1845）及五卷《拉丁文全集》（OL, 1845）。《利维坦》当代最权威校勘本为 Noel Malcolm 编牛津克拉伦登三卷本（Clarendon Edition, 2012），并列 1651 年英文初版（Head 版）与 1668 年拉丁文修订版异文；研究与教学亦广用 Richard Tuck 剑桥本（1996）与 Edwin Curley 哈克特本（1994，附 1668 年拉丁文重要异文）。《论公民》（De Cive）拉丁与英文校勘通行 Howard Warrender 克拉伦登本及 Richard Tuck / Michael Silverthorne 剑桥本（1998）；《法的要素》通行 Ferdinand Tönnies 校本。中文通行黎思复、黎廷弼译《利维坦》与应星等译《论公民》。",
+        "references": [
+          {
+            "label": "SEP · Thomas Hobbes 主条目",
+            "url": "https://plato.stanford.edu/entries/hobbes/"
+          },
+          {
+            "label": "SEP · Hobbes's Moral and Political Philosophy",
+            "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+          },
+          {
+            "label": "Early Modern Texts · Leviathan",
+            "url": "https://www.earlymoderntexts.com/authors/hobbes"
+          },
+          {
+            "label": "De Cive · 英文全译本（Philosophical Rudiments）",
+            "url": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm"
+          }
+        ]
+      },
       "keywords": [
         "自然状态",
-        "社会契约",
+        "自然法与自然权利",
+        "人格授权",
         "利维坦主权",
         "机械唯物论"
       ],
       "themes": [
         {
-          "id": "hobbes:theme:state-of-nature",
-          "title": "自然状态与理性自保",
-          "guide": "人在体力与智力上大致平等，加上资源稀缺、互相猜忌与荣誉争夺，若无令人敬畏的共同权力，生命将陷入“孤独、贫困、卑污、残忍而短寿”的战争状态。",
+          "id": "hobbes:theme:materialism",
+          "title": "机械唯物论、微动心理与名辞计算",
+          "guide": "针对经院“无形实体”及笛卡尔精神二元论，霍布斯在《物体论》与《利维坦》前六章宣称宇宙中唯一实在只有占有空间并运动着的物体：外物挤压感官触发大脑微动（conatus）产生幻象与记忆，欲望和厌恶只是朝向或避开对象的内部微动，“善恶”随个人当下胃口变动而无客观内在形式。在语义上坚持极端唯名论——“除了名称之外世上别无普遍之物”，推理不过是以语言符号作加减核算，几何学由此成为一切真科学的唯一典范。",
           "workIds": [
+            "hobbes:work:elements-of-law",
             "hobbes:work:leviathan",
-            "hobbes:work:de-cive"
+            "hobbes:work:de-corpore"
+          ]
+        },
+        {
+          "id": "hobbes:theme:state-of-nature",
+          "title": "自然平等、三重冲突与战争博弈",
+          "guide": "正面否定亚里士多德“人天生适于城邦政治”与格劳秀斯自然合群论：即便在自然禀赋上，最弱者凭计谋或结伙也足以杀死最强者，人与人实质上大致平等；加上欲望永无止境、缺乏终极至善（summum bonum）安顿人心，一旦没有令人共同敬畏的公共权力，竞争夺利、猜疑自保（先发制人）与争夺荣誉骄傲三大根源必然把人类推入“一切人对一切人的战争状态”。关键在于这并非“人人嗜血狂暴”，而是安全极度匮乏下的理性防卫困境。",
+          "workIds": [
+            "hobbes:work:elements-of-law",
+            "hobbes:work:de-cive",
+            "hobbes:work:leviathan"
           ]
         },
         {
           "id": "hobbes:theme:sovereign-contract",
-          "title": "社会契约与不可分割的主权",
-          "guide": "人们相互订约授权一位代表所有人格的主权者“利维坦”；没有刀剑的契约只是空话，唯有统一绝对的公共主权才能确保和平与法治。",
+          "title": "自然法、人格授权与不可分割的主权",
+          "guide": "严密切分代表绝对自由的“自然权利”（自我保存之自由）与理性自保戒律“自然法”（寻求和平、相互放弃万物之权、履行契约），并在反驳“愚人”毁约诱惑中证明长远守约合作才合乎理性。然而“没有刀剑的契约只是空话”：唯有借《利维坦》第 16 章精巧的“作者—演员”人格代表理论，由全体成员彼此相互订约，将自己的行为作者权授给同一位不参与立约的第三方主权者，方能把散沙般的“民众”铸造为意志统一的“国家”，同时保留生命自保的不可让渡底线与“法律沉默处”的臣民自由。",
           "workIds": [
-            "hobbes:work:leviathan",
-            "hobbes:work:de-cive"
+            "hobbes:work:de-cive",
+            "hobbes:work:leviathan"
           ]
         },
         {
-          "id": "hobbes:theme:materialism",
-          "title": "机械唯物论与语言约定",
-          "guide": "反驳经院“无形实体”概念，主张宇宙中一切存在皆为运动着的物体，感觉、欲望与推理皆可还原为物理运动与语词计算。",
+          "id": "hobbes:theme:religion-commonwealth",
+          "title": "教俗合一、基督教国家与国家解体病源",
+          "guide": "吸取英国宗教内战教训，霍布斯在《论公民》第三部与《利维坦》第 29 及第三至四部占据近半篇幅展开神学—政治清算：一旦允许公民以“私人良心”评判善恶或允许教皇、长老会自诩独立“精神王国”凌驾于民事法律，主权即告撕裂而国家必亡。故凡属公共敬拜、圣经权威释义与教会法度，必须由世俗民事主权者一手掌管；同时彻底清洗将“黑暗王国”迷信与无形鬼魂注入基督教的亚里士多德—经院哲学残余。",
           "workIds": [
+            "hobbes:work:de-cive",
             "hobbes:work:leviathan"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "hobbes:theme:materialism",
+          "to": "hobbes:theme:state-of-nature",
+          "label": "人性奠基",
+          "note": "无终极安息之“永不停歇欲望微动”与主观相对善恶观，直接堵死了依靠古典道德教化维持自然和平的可能，从而导出自然状态的脆弱猜疑。"
+        },
+        {
+          "from": "hobbes:theme:state-of-nature",
+          "to": "hobbes:theme:sovereign-contract",
+          "label": "博弈出路",
+          "note": "对暴死的理性恐惧与先发制人的博弈死结，迫使个人依理性自然法相互订约授权一位持剑的第三方主权代表，将恐惧转化为和平保障。"
+        },
+        {
+          "from": "hobbes:theme:sovereign-contract",
+          "to": "hobbes:theme:religion-commonwealth",
+          "label": "主权闭环",
+          "note": "若主权者之外仍存以“神意”或“良心”为名的平级权威，社会契约即刻瓦解；政教合一与驱逐经院鬼魅乃是保障利维坦不解体的逻辑必然。"
+        }
+      ],
       "works": [
         {
-          "id": "hobbes:work:de-cive",
-          "title": "论公民",
-          "aliases": [],
-          "year": "1642",
+          "id": "hobbes:work:elements-of-law",
+          "title": "法的要素（自然与政治）",
+          "aliases": [
+            "The Elements of Law, Natural and Politic",
+            "法的原理"
+          ],
+          "year": "1640（1650出版）",
           "maturity": "guided",
-          "description": "拉丁文政治哲学体系首作，简明勾勒自然状态、自然法与主权国家的三部曲论证。",
-          "source": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm",
+          "description": "霍布斯最早完成的系统政治哲学手稿，原供英国议会宪政危机之际以手抄本小范围传阅，1650 年未经作者授权分拆为《人性》（Human Nature）与《政体论》（De Corpore Politico）刊行。全书首次用微动感觉论贯通激情心理学、自然状态推论与主权不分割理论。",
+          "edition": "两部分共 29 章；通行 Ferdinand Tönnies 校本及 EW IV",
+          "source": "https://plato.stanford.edu/entries/hobbes-moral/",
           "readingNote": null,
           "sections": []
         },
         {
+          "id": "hobbes:work:de-corpore",
+          "title": "物体论",
+          "aliases": [
+            "De Corpore",
+            "哲学原理第一部：物体论"
+          ],
+          "year": "1655",
+          "maturity": "guided",
+          "description": "霍布斯“哲学原理三部曲”（物体、人、公民）的理论奠基卷。在“分解—综合法”下依次建构名称演算逻辑、空间时间与因果第一哲学、几何运动量比及现象物理学，系统阐发“宇宙一切存在皆为物体”的彻底机械唯物纲领。",
+          "edition": "四部共 30 章（OL I / EW I）",
+          "source": "https://plato.stanford.edu/entries/hobbes/",
+          "readingNote": null,
+          "sections": []
+        },
+        {
+          "id": "hobbes:work:de-cive",
+          "title": "论公民",
+          "aliases": [
+            "De Cive",
+            "Elementorum Philosophiae Sectio Tertia De Cive"
+          ],
+          "year": "1642 / 1647",
+          "maturity": "deep",
+          "description": "“哲学原理”三部曲中因英国政局危急而率先抽印刊行的拉丁文政治专著。以《自由》《统治》《宗教》三大分部凌厉推翻亚里士多德政治动物学说，简明确立“人人自保、自然法即理性律令、民众借契约联合为单一主权人格”的严密骨骼；1647 年阿姆斯特丹版补入回应争议的长篇序言与注释。",
+          "edition": "三部共 18 章（1642 巴黎初版；1647 阿姆斯特丹增订本；OL II / EW II / Warrender 克拉伦登本）",
+          "source": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm",
+          "catalog": "https://plato.stanford.edu/entries/hobbes-moral/",
+          "readingNote": {
+            "title": "全书导读：比《利维坦》更冷峻直白的拉丁文政治哲学宣言",
+            "summary": "霍布斯在 1647 年序言自陈：公民科学完全可以绕开《物体论》和《论人》率先独立证明，因为人人只要内省自身猜疑与锁门防盗的日常经验即可直达政治根基。",
+            "location": "De Cive Preface & Parts I–III（ch. 1–18）",
+            "closeReading": "对照《论公民》与九年后的《利维坦》，能清晰捕捉霍布斯思想的深化节点：1）在《论公民》第 1–2 章中，人出让自然权利更多表述为“互不阻挠主权者使用自身既有力量”（non-resistance pact），尚未发明《利维坦》第 16 章精密的“授权代表”（authorization）理论；2）全书用极精练的拉丁语辨析“民众”（multitude，一盘散沙无法作为一个集体行动）与“人民”（populus，唯有通过单一主权意志方才存在的人格），至今仍是批判“人民反抗君主”修辞最锋利的逻辑分析武器。",
+            "sources": [
+              {
+                "label": "SEP · Hobbes's Moral and Political Philosophy §1–3",
+                "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+              },
+              {
+                "label": "De Cive · 英文全译本",
+                "url": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "hobbes:work:de-cive:sec:libertas",
+              "kind": "volume",
+              "name": "第一部《自由》·反亚里士多德与自然状态",
+              "title": "《论公民》第一部《自由》·反亚里士多德与自然状态",
+              "location": "Part I Libertas, ch. 1–4",
+              "text": "第 1 章第 2 节在开篇即直击亚里士多德《政治学》1253a“人是天生的政治动物（zoon politikon）”正统，并以著名的 1647 年长注澄清：霍布斯并非否认婴儿离了照料无法存活或人厌恶孤寂，而是指出组建政治城邦需要守信忠诚与纪律约束，绝非天性自然流露——人们聚会全为“利益或虚荣”（aut commodi aut gloriae causa）。由此从自然平等、相互畏惧推出缺乏公民社会时“人对人是狼”与一切人对一切人的战争状态，并在第 2–4 章将其归拢为不可抗拒的自保自然权利与约二十条禁止傲慢、要求守约求平的自然法，进而在第 4 章征引《圣经》证明自然法同时即是上帝之法。",
+              "editorialPassage": true,
+              "reference": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm",
+              "readingNote": {
+                "title": "精读要点：第 1 章 §2 脚注对“人不天生适于社会”的反驳拆解",
+                "summary": "霍布斯并不主张人是纯然反社会的孤狼，他批评的是古典政治哲学混淆了“喜爱群居陪伴”与“天生具备服从契约的公民德性”。",
+                "location": "De Cive ch. 1 §2 及其 1647 年脚注；ch. 2–3",
+                "closeReading": "务必细读 1647 年第 2 版补入的第 1 章 §2 长注：当时评论者指责“既然人类孤独无助，怎么会不是社会动物？”霍布斯机智回击——人们确实渴求彼此照面（甚至只为炫耀机智、嘲笑缺席者而聚会），但这恰证明推动人群扎堆的并非无私友爱，而是虚荣与盘算；至于遵守“不得违背共同安全律法”的真正城邦资格，小孩与未受法度规训者显然不具备，唯有通过教育纪律（disciplina）与契约威慑方可养成。",
+                "sources": [
+                  {
+                    "label": "SEP · Hobbes's Moral and Political Philosophy §3–4",
+                    "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+                  },
+                  {
+                    "label": "De Cive · Part I Libertas",
+                    "url": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "hobbes:work:de-cive:sec:imperium",
+              "kind": "volume",
+              "name": "第二部《统治》·“民众”与“人民”之辨及政体比较",
+              "title": "《论公民》第二部《统治》·“民众”与“人民”之辨及政体比较",
+              "location": "Part II Imperium, ch. 5–14（重点 ch. 6, 10, 12–13）",
+              "text": "第 5–6 章论证仅凭众人短暂“一致”（concordia，如乌合之众凑在一起却各怀私心）无法维持持久和平，必须由每个人将意志降服于同一人或同一议会的意志，方才发生真正的政治“联合”（unio）。第 7、10 章比较民主、贵族与君主三种政体，阐明三者在主权绝对性上毫无二致，唯独君主制在决策保密、较少派系内讧上更具实效（且在民主制中仍是“多数人统治少数人”）。第 12 章列举导致国家解体的六大叛乱邪说——首当其冲便是“个人私自判断善恶是非（即亚当偷食的禁果）”与“以为法律只约束臣民而不约束主权”；第 13 章则明确限定主权者最高职责乃“人民的安全福祉”（salus populi suprema lex）。",
+              "editorialPassage": true,
+              "reference": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm",
+              "readingNote": {
+                "title": "精读要点：第 12 章 §8 的神来之笔——“人民统治国王”其实是“国王即为人民”",
+                "summary": "霍布斯用概念分析瓦解一切反抗派口号：脱离国家主权机构而存在的“人民”在逻辑上根本不存在，存在的只是一群散乱“民众”。",
+                "location": "De Cive ch. 6 §1, ch. 12 §8, ch. 13",
+                "closeReading": "第 12 章 §8 的这句惊人悖论堪称近代国家法理学的巅峰修辞：“在一个君主制国家中，国王就是人民（Rex est populus）！”推导极为严密：如果“人民”指拥有统一法律人格、能发出唯一指令的法人团体，那么在主权诞生之前只有互不相统的“民众”（multitude）；一旦大家设立君主并以其意志代表所有人意志，反抗国王的叛乱者便只能是“散落民众对抗统一的人民”，绝无资格冒充“人民反抗暴君”。这一概念辨析后来反过来启发卢梭将主权“人民”重新归回全体公民大会。",
+                "sources": [
+                  {
+                    "label": "SEP · Hobbes's Moral and Political Philosophy §7–8",
+                    "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+                  },
+                  {
+                    "label": "De Cive · Part II Imperium",
+                    "url": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "hobbes:work:de-cive:sec:religio",
+              "kind": "volume",
+              "name": "第三部《宗教》·基督之国与得救之顺服底线",
+              "title": "《论公民》第三部《宗教》·基督之国与得救之顺服底线",
+              "location": "Part III Religio, ch. 15–18",
+              "text": "第 15 章阐明上帝藉自然理性与先知启示治理世界；第 16–17 章逐一考证旧约亚伯拉罕、摩西之约与新约基督使命，论证基督在世期间刻意拒绝代行法官与政治王权（“我的国不属这世界”），将救赎延迟至末世复活后。第 18 章从而提出极简主义基督教得救核心：进入天国只要求内心一条信仰条文——“耶稣是基督”（Jesus is the Christ），其余所有教条礼仪争端与良心冲突均无关救恩核心，基督徒对外行动唯一神圣义务即是无条件服从本国民事主权者的法律（除非主权者迫人否认基督本身，即便如此臣民也只能殉道受死而不可举剑叛乱）。",
+              "editorialPassage": true,
+              "reference": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm",
+              "readingNote": {
+                "title": "精读要点：把救恩精简为“耶稣是基督”一条教义的政治意图",
+                "summary": "在教派互相扣上“异端”屠杀的 17 世纪，最小化必需信条（Minimalist Credo）正是为了彻底剥夺神职人员煽动内战的教义筹码。",
+                "location": "De Cive ch. 17–18",
+                "closeReading": "第三部常被近代世俗读者跳过，实则是霍布斯全书成败关键：他深知如果虔诚基督徒相信“服从国王会导致下地狱”，那么对地狱永火的恐惧便会压倒对国王绞刑架的恐惧！因此第 18 章必须从神学内部釜底抽薪——凡《圣经》中非救恩必需的繁琐教义之争，统统交由世俗主权者从社会和平角度裁断，而只要内心守住“耶稣是基督”，按国法生活哪怕遵行主权指定的礼拜仪式亦绝不妨碍救恩。",
+                "sources": [
+                  {
+                    "label": "SEP · Hobbes's Moral and Political Philosophy §10",
+                    "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+                  },
+                  {
+                    "label": "De Cive · Part III Religio",
+                    "url": "https://www.dhspriory.org/kenny/PhilTexts/Hobbes/Citizen/citizen.htm"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
           "id": "hobbes:work:leviathan",
           "title": "利维坦",
-          "aliases": [],
-          "year": "1651",
+          "aliases": [
+            "Leviathan",
+            "利维坦：论教会国家和市民国家的实质、形式和权力"
+          ],
+          "year": "1651 / 1668",
           "maturity": "deep",
-          "description": "近代社会契约论与主权国家学说的巅峰经典，以严密几何逻辑从感官人性一路推演出人造巨兽国家机器。",
-          "edition": "全四部：论人类、论国家、论基督教国家、论黑暗王国",
+          "description": "近代政治哲学无可替代的纪念碑式巨著。以“人造人”（artificial man）开篇比喻，在“论人”“论国家”“论基督教国家”“论黑暗王国”四卷四十七章的宏大建筑中，从感官机械微动与唯名论语言哲学出发，经由自然状态博弈、第 16 章人格授权机制推出绝对不可分割的“利维坦”主权，并以近半篇幅清算基督教神学与经院形而上学对世俗秩序的侵蚀。",
+          "edition": "四部共 47 章 + 综述与结论（1651 英文版 / 1668 拉丁文版；Malcolm 克拉伦登 2012 / Tuck 剑桥本 / EW III）",
           "source": "https://www.earlymoderntexts.com/authors/hobbes",
-          "readingNote": null,
+          "catalog": "https://plato.stanford.edu/entries/hobbes-moral/",
+          "readingNote": {
+            "title": "全书导读：一部必须打通第一至四部整体阅读的“反分裂政治工程学”",
+            "summary": "切忌只读第 13–18 章社会契约切片：前十二章机械心理学、第 16 章授权代表、第 21 章自由与第 32–47 章神学批判共同构成严丝合缝的统一战线。",
+            "location": "Leviathan Parts I–IV, ch. 1–47 & Review and Conclusion",
+            "closeReading": "阅读《利维坦》需牢牢抓住三条总轴线：1）认识论清理轴（第 1–12 章与第 46 章）：先用唯名论和物体微动拆除“灵魂自主”与“分离本质”等诱发宗教狂热的语言陷阱；2）契约建国轴（第 13–21 章）：用理性自保算计破除自然状态囚徒困境，借第 16 章“人格化”创设拥有主权行为全责的唯一代表者，同时保住底线自卫自由；3）政教统一轴（第 29–47 章）：以长达半部书的解经工程证明世俗主权者即为上帝在人间唯一的合法律法代言人。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Hobbes",
+                "url": "https://plato.stanford.edu/entries/hobbes/"
+              },
+              {
+                "label": "SEP · Hobbes's Moral and Political Philosophy",
+                "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+              }
+            ]
+          },
           "sections": [
+            {
+              "id": "hobbes:work:leviathan:sec:ch1-6",
+              "kind": "chapter",
+              "name": "第一部第 1–6 章·机械认识论、唯名论与欲望微动",
+              "title": "《利维坦》第一部第 1–6 章·机械认识论、唯名论与欲望微动",
+              "location": "Part I ch. 1–6（并参 ch. 11 权力渴望）",
+              "text": "霍布斯颠覆经院与笛卡尔式第一哲学：第 1–3 章证明一切思想源于外物挤压器官引发内部抵抗的“微动”（motion），想象与记忆只是“衰微的感觉”（decaying sense）。第 4–5 章确立彻底唯名论：世上除了单个具体事物别无普遍实体，普遍性仅归于指称多个对象的“名称”；而“理性”（reason）绝非把握永恒本质的神圣灵光，无非是对语词加减乘除的“计算”（reckoning）。第 6 章进一步将人类激情尽数还原为朝向对象的“欲望”微动与背离对象的“厌恶”微动，宣告“善恶无非是说话人当时欲望或厌恶之物的代称”；第 11 章由此概括人一生永不止息地“追求权力接着又追求权力，直至死而后已”。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf",
+              "readingNote": {
+                "title": "精读要点：第 6 章的“善恶相对主义”与第 15 章“道德哲学科学”之间如何自洽？",
+                "summary": "既然“善恶”在第 6 章只是主观胃口代名词，为什么第 15 章又称“真正的自然法学说就是真正的道德哲学”？",
+                "location": "Leviathan ch. 4–6, ch. 11, ch. 15 结尾",
+                "closeReading": "这是理解霍布斯元伦理学的关键枢纽：在没有政治与理性的单纯感性冲动层面，各人眼中的“善恶”确随体温偏好随时冲突（第 6 章）；然而尽管人各自追求的终极享乐对象千差万别，几乎人人都共同把“维系生命安全与和平合作环境”视为实现任何欲望的必要手段（第 15 章）。因此自然法并非悬在天上的柏拉图善理念，而是“所有理性求生者无论偏好何物都必须一致赞同的和平规则”（甚至在第 26 章国家建立后，由主权者以成文法进一步终结善恶争议）。",
+                "sources": [
+                  {
+                    "label": "SEP · Thomas Hobbes §2–3",
+                    "url": "https://plato.stanford.edu/entries/hobbes/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Leviathan Part I",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf"
+                  }
+                ]
+              }
+            },
             {
               "id": "hobbes:work:leviathan:sec:ch13",
               "kind": "chapter",
-              "name": "第13章·自然状态与战争",
-              "title": "《利维坦》第13章·自然状态与战争",
-              "location": "第一部第13章",
-              "text": "从自然平等推出竞争、猜疑与荣誉三大冲突根源，揭示无政府自然状态并非和平田园，而是随时爆发暴力的战争状态。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第 13 章·自然平等、三重冲突与战争状态",
+              "title": "《利维坦》第 13 章·自然平等、三重冲突与战争状态",
+              "location": "Part I ch. 13",
+              "text": "霍布斯在极短篇幅内完成现代社会科学最惊心动魄的演绎：人类在自然状态下无论体格或智识均大致平等（最弱者亦可联合或暗算杀死最强者，而人人更普遍自视甚高）。由这种脆弱平等生发三大冲突动因——竞争（为求物利而入侵）、猜疑（为求安全而先发制人，先下手为强即是最审慎的自保策略）与荣誉（为保声威而绝不容轻慢）。只要缺少压服一切人的共同威慑权力，人类便必然陷入“一切人对一切人的战争”（war of every man against every man）：正如坏天气并非时时刻刻都在下雨，战争状态也指“随时有作战意愿且无和平保障的整个时期”。在此状态中无工农商贸文艺，生活“孤独、贫困、卑污、残忍而短寿”，甚至严格来说也无所谓“正义与不正义”——“哪里没有共同权力，哪里就没有法律；哪里没有法律，哪里就没有不义”。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf",
+              "readingNote": {
+                "title": "精读要点：自然状态不是“人性本恶”，而是缺乏信任担保机制的博弈陷阱",
+                "summary": "霍布斯屡次声明“欲望和激情本身并非罪恶”，即便一群理智冷静、不贪婪的温和派在无政府处境下照样会互相先发制人。",
+                "location": "Leviathan ch. 13（全章）",
+                "closeReading": "当代政治哲学与博弈论（如 Gregory Kavka、Jean Hampton）常用“囚徒困境”精确重构第 13 章：即便大多数人内心宁可和平共处，只要少数激进掠夺者存在、且各人无法核实邻人是否怀有恶意，那么面对“如果对方偷袭而我未防备便立刻丧命”的高危代价，连谦和有礼的“温和者”理性上也必须采取“预备抢先控制他人”的策略（“猜疑” diffidence）。这也澄清了常见误读：霍布斯从未把战争状态当作必须发生在历史上的石器时代实录（尽管美洲部落与内战危机提供了局部经验印证），它本质上是一场“一旦撤除国家权力机器，今日文明社会便会如何瞬间崩解”的思想实验。",
+                "sources": [
+                  {
+                    "label": "SEP · Hobbes's Moral and Political Philosophy §3–5",
+                    "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Leviathan Part I",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf"
+                  }
+                ]
+              }
             },
             {
               "id": "hobbes:work:leviathan:sec:ch14-15",
               "kind": "chapter",
-              "name": "第14–15章·自然权利与自然法",
-              "title": "《利维坦》第14–15章·自然权利与自然法",
-              "location": "第一部第14–15章",
-              "text": "严格区分无拘束的“自然权利”（自我保存自由）与理性戒律“自然法”（寻求和平、相互放弃权利与信守契约）。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第 14–15 章·自然权利、自然法与“愚人反驳”",
+              "title": "《利维坦》第 14–15 章·自然权利、自然法与“愚人反驳”",
+              "location": "Part I ch. 14–15",
+              "text": "第 14 章开篇精准界定现代法理学核心区分：自然权利（Jus Naturale）是每个人按自身判断动用自身力量保全生命的自由（Liberty），而自然法（Lex Naturalis）则是理性发现禁止人毁灭自身生命或弃绝保命手段的普遍戒律（Obligation）——二者如“自由与约束”般截然对立。由此导出第一自然法（寻求和平并遵循之；若无和平可用一切战争手段自卫）与第二自然法（只要别人也同样愿意，就放弃对万物之权，只满足于自己赋予别人的同等待遇）。第 15 章展开第三自然法（守约即正义之源）至第十九条，并在著名的“愚人（The Foole）反驳”中回应“倘若违约毁信在当下于我有利，难道不算聪明吗？”：霍布斯论证无人能稳操胜券欺瞒盟友，背信者在危急世界一旦暴露必被排斥出一切防卫同盟而自取灭亡；同时区分自然法约束人们“内心意愿”（in foro interno）与在安全条件下“付诸外在行动”（in foro externo）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf",
+              "readingNote": {
+                "title": "精读要点：自然法到底是不是真正的“道德义务”，以及“愚人”与“守约理性”之争",
+                "summary": "霍布斯学界围绕第 15 章长期争论两派：自然法究竟只是精明的“审慎自利指南”（工具理性论），还是依赖上帝命令才成为严格义务（泰勒—沃伦德命题）？",
+                "location": "Leviathan ch. 14–15（尤其 ch. 15 “The Foole” 与末尾段落）",
+                "closeReading": "精读第 14–15 章要注意两个张力点：1）在“愚人”段落中，霍布斯的反击并不是空谈“正义神圣不可违”，而是高明的期望效用论证——在彼此依赖安全保全的处境下，“单靠一次欺骗别人获利”的期望收益远远低于“失去联盟信任而沦为孤立猎物”的灾难风险，这使他成为现代契约伦理学（如 David Gauthier）与博弈论的直接先驱；2）第 15 章结尾指出理性推出的是“有利于和平的定理（theorems）”，唯有视之为颁布命令的上帝之言方才严格称作“律法（laws）”。这既引出宗教义务之争，也立刻在第 17 章暴露出核心困境：若无带剑主权者强制惩罚违约，“率先履约者只会成为恶人的牺牲品”。",
+                "sources": [
+                  {
+                    "label": "SEP · Hobbes's Moral and Political Philosophy §6",
+                    "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Leviathan Part I",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "hobbes:work:leviathan:sec:ch16",
+              "kind": "chapter",
+              "name": "第 16 章·人格、授权者与代表政治本体论",
+              "title": "《利维坦》第 16 章·人格、授权者与代表政治本体论",
+              "location": "Part I ch. 16",
+              "text": "第 16 章是《利维坦》超越《论公民》最富创见的理论跃升，为国家合法性提供精密法权引擎。霍布斯从拉丁文“面具”（persona）出发定义人格（Person）：言行归属于自身者为自然人（Natural Person），言行代表他人者为拟制人（Artificial Person）。在拟制代表关系中，实际出场发声行事者称作演员/代理人（Actor），而真正拥有该行为所有权并为其担责者称作作者/授权人（Author）。凡代理人凭授权订约或行事，皆视同授权人亲手所为且约束授权人自身。紧接着第 16 章倒数第二段点破核心政治奥秘：原本分散互不相统的一群民众（Multitude）绝非先在的统一“人民”，唯有当所有个人共同授权并由同一位代表者（一人或一议会）扮演他们的人格时，这群分散体才第一次合成“一个位格”（One Person）——代表者的统一造就了共同体的统一。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf",
+              "readingNote": {
+                "title": "精读要点：从“放弃抵抗”跃迁到“成为主权行为的作者”",
+                "summary": "为什么第 16 章是《利维坦》不可删节的心脏？没有它，主体只是消极顺从；有了它，臣民与主权构成同一人格的政治作者—代理关系。",
+                "location": "Leviathan ch. 16（全章）",
+                "closeReading": "汉娜·皮特金（Hanna Pitkin）与昆廷·斯金纳（Quentin Skinner）等政治思想史家极度推崇第 16 章的“代表概念发明”：1）一旦全体成员授权主权者作为公共人格的 Actor，主权者的每一次征税、立法乃至制裁都相当于每个公民自己作为 Author 签发执行的行为——这就从逻辑上解释了第 18 章惊人命题：“主权者绝不可能对臣民构成‘不义伤害’（injury）”（因为没有人能自己不义伤害自己！）；2）主权者并非站在高处镇压现成“人民”的外部征服者，恰恰相反，是唯一代表者的存在才首次把“散众”凝塑出名为“国家（Commonwealth）”的法权同一性。",
+                "sources": [
+                  {
+                    "label": "SEP · Hobbes's Moral and Political Philosophy §7",
+                    "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Leviathan Part I",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part1.pdf"
+                  }
+                ]
+              }
             },
             {
               "id": "hobbes:work:leviathan:sec:ch17-18",
               "kind": "chapter",
-              "name": "第17–18章·利维坦主权的创立",
-              "title": "《利维坦》第17–18章·利维坦主权的创立",
-              "location": "第二部第17–18章",
-              "text": "阐明众人通过相互订约授权单一主权代表者，赋予其立法、司法与和平战争的不可分割权能，以换取持久安全。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第 17–18 章·利维坦创设与主权的不可分割权利",
+              "title": "《利维坦》第 17–18 章·利维坦创设与主权的不可分割权利",
+              "location": "Part II ch. 17–18",
+              "text": "第 17 章开宗明义：“没有刀剑的契约只是空洞言词，毫无保全人类安全之力。”人类不能像无理性的蜜蜂蚂蚁仅凭本能协作（因为人类争夺尊荣、自私与共同善分歧且借语言颠倒黑白），因此必须打造一位“凡人上帝”（Mortal God）——伟大的利维坦：由每个人在彼此之间互订契约（“我授权并放弃我治理自己的权利给此人或此议会，条件是你也同样放弃并授权他的一切行动”），从而合并为一个统一国家人格。第 18 章严格推演出主权者拥有十二项绝对不可分割的权利：臣民既不能废约易主，主权者亦未参与契约本身故永不构成“违约”，主权者独揽思想审查、财产权界定（没有主权则无私有“你的与我的”）、最高司法仲裁、宣战媾和及赏罚大权；分权与混合政体无异于把国家切成两半自杀。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part2.pdf",
+              "readingNote": {
+                "title": "精读要点：为什么主权者“不签契约”且绝不能与臣民构成“对等谈判双方”？",
+                "summary": "霍布斯的社会契约是“公民与公民互订，共同授权第三方”；这就堵死了日后洛克式“君主违约即可撤换”的法理通道。",
+                "location": "Leviathan ch. 17–18（按约主权；并对照 ch. 20 征服主权）",
+                "closeReading": "读懂第 17–18 章要警惕两大误区：1）霍布斯并不是“君权神授”保皇派！他的主权彻底源自下方个体出于平等理性计算的横向订约（因此主权形式可以是君主，也可以是议会或民主大会——他在 1651 年英国内战后刻意让《利维坦》兼容克伦威尔共和国政权！）；2）主权者之所以不能被控“违背社会契约”，一因订约发生在臣民相互之间而非主权者与民众之间（在订约前并无统一“人民”可作为另一方签约！），二因一旦设立独立于主权之外的第三方裁判官来裁决主权是否违约，那个裁判官自己就成了真正最高主权者，从而陷入无穷后退。",
+                "sources": [
+                  {
+                    "label": "SEP · Hobbes's Moral and Political Philosophy §7–8",
+                    "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Leviathan Part II",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part2.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "hobbes:work:leviathan:sec:ch21-29",
+              "kind": "chapter",
+              "name": "第 21、29 章·臣民自由、不可让渡自保与国家解体",
+              "title": "《利维坦》第 21、29 章·臣民自由、不可让渡自保与国家解体",
+              "location": "Part II ch. 21, ch. 29",
+              "text": "第 21 章给出自由史上最锐利的消极物理主义定义：“自由（Liberty）严格而言即外在运动障碍的不存在。”因此流水顺渠而下既是必然受重力支配、同时又自由流动——人之自由与因果必然决定论（及在恐惧逼迫下缔结契约）完全相容！由此定义臣民的真正自由：第一，“法律沉默之处”的自由（买卖、迁徙、饮食、择业与教子）；第二，绝对不可让渡的“自卫底线自由”：纵使主权者已判死刑，臣民仍天然有权拒绝自杀、抗拒杀害或囚禁自己的强力（甚至当主权者衰亡丧失保护能力时，臣民服从义务即告解除，“保护与服从互为关联”《综述与结论》）。第 29 章转入政治病理学，列举“混淆有限财产权、良心自居善恶裁判、宗教权分割、混合政体与盲目效法希腊罗马共和狂热”等导致利维坦崩溃的内在腐败病症。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part2.pdf",
+              "readingNote": {
+                "title": "精读要点：绝对主义内部的一线裂隙——“主权有权杀你，你也有权反抗”",
+                "summary": "霍布斯在绝对主权与不可剥夺肉身自卫权之间留下的这个惊人张力，后来既成为斯宾诺莎改写契约的突破口，也被视作自由主义权利的冷峻先声。",
+                "location": "Leviathan ch. 21（含“逃兵与真自由”段落）；ch. 29",
+                "closeReading": "留意第 21 章极为精彩的两个法理奇观：1）死囚反抗执法官并不矛盾——主权者有完全正当权利下令逮捕处决（履行公众赋予的刑罚权），但死囚在签约之初唯一图谋便是保全生命，绝不可能授权别人和平剥夺自己性命，于是死囚挣扎逃命既未破坏契约也未违背自然法；2）以赛亚·伯林在《两种自由概念》中明确把霍布斯第 21 章“法律沉默处”视作现代“消极自由”（负向免于干涉空间）最纯粹的源头，而昆廷·斯金纳则指出霍布斯正是为了压制新罗马派“共和无支配自由”才刻意把自由缩窄为纯物理无阻。",
+                "sources": [
+                  {
+                    "label": "SEP · Hobbes's Moral and Political Philosophy §9",
+                    "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Leviathan Part II",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part2.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "hobbes:work:leviathan:sec:parts3-4",
+              "kind": "chapter",
+              "name": "第三至四部·基督教国家与“黑暗王国”批判",
+              "title": "《利维坦》第三至四部·基督教国家与“黑暗王国”批判",
+              "location": "Parts III–IV ch. 31–47（重点 ch. 32–33, 39, 42–43, 46）",
+              "text": "第 31 章承接前两部论证上帝亦透过自然理性统治人间，随后第三部（ch. 32–43）正面接管神学战场：彻底否决“存在着独立于各国世俗主权之外的普世罗马教会或清教圣会”（ch. 39），论证“教会”一词仅指聚集敬拜的合法臣民群体，唯有民事主权者有权规定哪些经卷为正典律法、禁止伪先知神迹欺世，甚至圣职人员施行圣礼之权柄亦源自民事主权委托（ch. 42）。第 43 章重申救恩唯靠内心信靠“耶稣是基督”与日常守法。第四部“论黑暗王国”（ch. 44–47）以猛烈讽刺解剖罗马教廷如何嫁接亚里士多德—经院“分离本质”（separated essences）与“无形实体”荒谬哲学，编造炼狱、鬼魂、驱魔与双重效忠神话，犹如“在人类坟墓上幽居的仙女王国”。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part4.pdf",
+              "readingNote": {
+                "title": "精读要点：从“无神论嫌疑”到“基督教国家”——第三、四部为何不可或缺？",
+                "summary": "霍布斯在第四部把教会权柄与经院形而上学绑在一起炸毁，宣告世俗国家理性必须彻底穿透“幽灵与良心”的精神壁垒。",
+                "location": "Leviathan ch. 39, ch. 42–43, ch. 46–47",
+                "closeReading": "现代读者重读第 46 章“空虚哲学造就的黑暗”往往会心惊于霍布斯的现代性预见力：1）他将经院形而上学的本体论谬误（如认为“存在”“灵魂”“思维”能像无形幽灵一样脱离物体独立飘浮）直接诊断为政治颠覆工具——因为正是这种虚妄语言造就了“肉体归国王管、灵魂归教皇/牧师管”的二元撕裂理论！2）无论学界争论霍布斯本人是正统圣公宗艾拉斯都主义者（A. P. Martinich）还是隐秘的唯物无神论者（Leo Strauss / Edwin Curley），第 46 章对“大学沦为经院神学附庸”的抨击都已成为西方启蒙世俗化的号角。",
+                "sources": [
+                  {
+                    "label": "SEP · Thomas Hobbes §5",
+                    "url": "https://plato.stanford.edu/entries/hobbes/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Leviathan Part IV",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/hobbes1651part4.pdf"
+                  }
+                ]
+              }
             }
           ]
         }
@@ -10427,93 +11152,590 @@ window.philosophyAtlasData = {
       "dates": "1646–1716",
       "era": "modern",
       "domain": "metaphysics",
-      "maturity": "catalog",
-      "summary": "集哲学家、微积分发明人、数理逻辑先驱与外交家于一身的百科全书式天才。莱布尼茨提出充足理由律、真理二分法、不可分辨者同一律与“单子论”，以“前定和谐”回应心身困境，并借“一切可能世界中的最佳世界”直面神义论难题。",
+      "maturity": "deep",
+      "summary": "集形而上学家、逻辑学家、微积分发明人与外交史学家于一身的近代理性主义集大成者。面对笛卡尔把物质化约为死寂广延而留下心身交互僵局、以及斯宾诺莎一步迈向绝对必然决定论的挑战，莱布尼茨从“谓词包含于主词”的逻辑根基出发，确立矛盾律与充足理由律、不可分辨者同一律及动力学“活力”（vis viva），建构由无数“无窗单子”凭“前定和谐”映照宇宙的精微本体论，并在与洛克“白板说”、牛顿—克拉克“绝对时空”及培尔“恶之怀疑论”的世纪交锋中铸就“最佳可能世界”体系。",
+      "scopeNote": "莱布尼茨毕生大量核心哲学构想散落于庞杂手稿与上万封通信之中：1686 年未正式刊印的《形而上学谈》及随后的《致阿尔诺通信集》完成逻辑—实体论革命；1695 年《新系统》公开“前定和谐”；1704 年逐章驳难洛克的《人类理智新论》因洛克逝世而搁置至 1765 年方出版；1710 年法文《神义论》是其生前唯一出版的哲学专著；晚年 1714 年凝炼出双璧纲要《自然与恩典的原则》及《单子论》，并于 1715–1716 年临终前与牛顿代言人克拉克展开名垂青史的时空大辩论。",
       "source": "https://plato.stanford.edu/entries/leibniz/",
+      "additionalSources": [
+        {
+          "label": "SEP · Leibniz's Modal Metaphysics",
+          "url": "https://plato.stanford.edu/entries/leibniz-modal/"
+        },
+        {
+          "label": "SEP · Leibniz on Causation",
+          "url": "https://plato.stanford.edu/entries/leibniz-causation/"
+        },
+        {
+          "label": "SEP · Leibniz's Philosophy of Mind",
+          "url": "https://plato.stanford.edu/entries/leibniz-mind/"
+        },
+        {
+          "label": "SEP · Leibniz's Ethics",
+          "url": "https://plato.stanford.edu/entries/leibniz-ethics/"
+        }
+      ],
+      "corpus": {
+        "note": "最高权威历史批判全集为德国科学院编《莱布尼茨全集与通信集》（Sämtliche Schriften und Briefe，简称 A，按系列 Reihe、卷 Band 与页码引证，如 A VI.iv 收录《形而上学谈》与早期形而上学手稿，A VI.vi 收录《人类理智新论》）。哲学界最广泛并行引用的经典版本为 C. I. Gerhardt 编七卷本《莱布尼茨哲学著作集》（1875–1890，简称 GP：GP II 致阿尔诺信，GP IV《形而上学谈》与《新系统》，GP VI《神义论》《自然与恩典的原则》《单子论》，GP VII 与克拉克通信集）。英译通行 Ariew & Garber《哲学论文集》（AG）、Loemker《哲学论文与书信集》（L）及 Remnant & Bennett《人类理智新论》剑桥全译本（RB）。中文通行陈修斋译《人类理智新论》《单子论》、段德智译《神义论》等。",
+        "references": [
+          {
+            "label": "SEP · Gottfried Wilhelm Leibniz 主条目",
+            "url": "https://plato.stanford.edu/entries/leibniz/"
+          },
+          {
+            "label": "SEP · Leibniz's Influence on 19th Century Logic",
+            "url": "https://plato.stanford.edu/entries/leibniz-logic-influence/"
+          },
+          {
+            "label": "Early Modern Texts · Leibniz 著作全译",
+            "url": "https://www.earlymoderntexts.com/authors/leibniz"
+          },
+          {
+            "label": "Project Gutenberg · Theodicy (Huggard 英译本)",
+            "url": "https://www.gutenberg.org/ebooks/17147"
+          }
+        ]
+      },
       "keywords": [
         "单子论",
         "充足理由律",
+        "完全概念",
         "前定和谐",
         "可能世界"
       ],
       "themes": [
         {
-          "id": "leibniz:theme:monads-harmony",
-          "title": "单子论与前定和谐",
-          "guide": "宇宙的终极单位不是死寂广延的原子，而是无数无窗、具内在知觉与欲求的精神力点——“单子”；每个单子如活镜般映照全宇宙，借上帝确立的“前定和谐”彼此同步。",
+          "id": "leibniz:theme:reason-truths",
+          "title": "完全概念、双理性原则与偶然性辩护",
+          "guide": "从亚里士多德命题逻辑中提炼出震撼近代哲学的“谓词包含于主词”（praedicatum inest subjecto）原则，辅以“矛盾律”（支配可经有限步分析归结为同一命题的必然“推理真理”）与“充足理由律”（支配需无限分析却仍受上帝至善选择决定的偶然“事实真理”）。依此推导出“个体完全概念”（CIC）与“不可分辨者同一律”（PII），并在避免斯宾诺莎式逻辑绝对必然论的前提下为自由偶然性开辟“确定而非必然”的模态空间。",
           "workIds": [
-            "leibniz:work:monadology",
-            "leibniz:work:discourse-metaphysics"
+            "leibniz:work:discourse-metaphysics",
+            "leibniz:work:new-essays",
+            "leibniz:work:monadology"
           ]
         },
         {
-          "id": "leibniz:theme:reason-truths",
-          "title": "推理真理、事实真理与充足理由律",
-          "guide": "确立两大逻辑基石：矛盾律统摄必然的推理真理，充足理由律统摄偶然的事实真理；一切真命题中谓词皆内含于主词概念，并构想“普遍符号语言”预告现代数理逻辑。",
+          "id": "leibniz:theme:monads-harmony",
+          "title": "活力力学、无窗单子与前定和谐",
+          "guide": "借落体试验与碰撞分析击败笛卡尔把物体化约为死寂空间广延与 mv 守恒的机械物理学，证明宇宙中真正守恒的是与质量乘速度平方成正比的“活力”（vis viva, mv²），宣告无广延、具内在“知觉”与“欲求”自发性的“无窗单子”才是万有终极实体，而物体与空间则属于“奠基良好的现象”或纯粹相互关系秩序（驳牛顿绝对空间）。借两座校准同步的钟表比喻确立“前定和谐”，彻底消解笛卡尔心身交感与马勒伯朗士偶因论的僵局。",
           "workIds": [
             "leibniz:work:discourse-metaphysics",
+            "leibniz:work:new-system",
+            "leibniz:work:monadology",
+            "leibniz:work:clarke-correspondence"
+          ]
+        },
+        {
+          "id": "leibniz:theme:innate-veins",
+          "title": "微小知觉、有纹理大理石与批判洛克白板说",
+          "guide": "在《人类理智新论》中逐章回应洛克《人类理解论》：针对“心灵绝不能思想而不自知”的经验断言，提出跨越近代心理学边界的“微小知觉”（petites perceptions）理论——如海浪涛声里无数未达意识阈限的微小水滴声，既主宰我们的无意识欲望倾向，又维系肉身休眠期间人格不灭的连续统一。并以“内含赫拉克勒斯雕像天然纹理的大理石”取代白板，凝练“理智中没有什么不是先在感觉中——除了理智本身”的批判理性宣言。",
+          "workIds": [
             "leibniz:work:new-essays"
           ]
         },
         {
           "id": "leibniz:theme:theodicy",
-          "title": "可能世界与神义论",
-          "guide": "回应恶的存在：上帝在无限可能世界中权衡规律简约与现象丰盈的综合极大值，择取了“一切可能世界中的最佳世界”。",
+          "title": "可能世界、三重恶分辨与自然/恩典之城",
+          "guide": "面对培尔基于恶之存在的怀疑挑战与斯宾诺莎的必然神论，区隔形而上学恶（受造物本质上的有限欠缺）、物理恶（苦难）与道德恶（罪），论证在无限多互相竞争、受“共可能性”（compossibility）限制的可能世界之中，上帝凭“道德必然性”（而非逻辑强制）择取“法则极简明而现象极丰盈”的综合极值——即“一切可能世界中的最佳世界”。并在《单子论》终章将机械动力学的“自然王国”与道德正义的“恩典之城”合奏为一。",
           "workIds": [
-            "leibniz:work:theodicy"
-          ]
-        },
-        {
-          "id": "leibniz:theme:innate-veins",
-          "title": "有纹理的大理石与先天潜能",
-          "guide": "在《人类理智新论》中逐章回应洛克，主张心灵并非一无所有的白板，而是布满天然纹理的大理石——经验只是雕琢出早已潜藏其中的先天理性原则。",
-          "workIds": [
-            "leibniz:work:new-essays"
+            "leibniz:work:theodicy",
+            "leibniz:work:monadology",
+            "leibniz:work:discourse-metaphysics"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "leibniz:theme:reason-truths",
+          "to": "leibniz:theme:monads-harmony",
+          "label": "逻辑导本体",
+          "note": "谓词内含于个体完全概念（§§8–9）直接推出实体必须自足包含全宇宙历史而无需外物“窗户”输入，而不可分辨者同一律更与充足理由律联合否决了死寂原子与牛顿绝对均质空间。"
+        },
+        {
+          "from": "leibniz:theme:monads-harmony",
+          "to": "leibniz:theme:innate-veins",
+          "label": "知觉连续",
+          "note": "单子永远无窗自发展开内部表象序列并遵守“自然从不飞跃”的连续律，由此决定了灵魂绝非被动待刻的白板，必藉“微小知觉”与先天天赋结构把握普遍必然真理。"
+        },
+        {
+          "from": "leibniz:theme:reason-truths",
+          "to": "leibniz:theme:theodicy",
+          "label": "充足理由择优",
+          "note": "充足理由律把“为何现实宇宙如此而非别样”追溯至无限可能世界在上帝理智中的共可能权衡，借道德选择之最佳理由既解答了神义论又避开斯宾诺莎宿命论。"
+        }
+      ],
       "works": [
         {
           "id": "leibniz:work:discourse-metaphysics",
           "title": "形而上学谈",
-          "aliases": [],
+          "aliases": [
+            "形而上学序论",
+            "Discours de métaphysique"
+          ],
           "year": "1686",
-          "maturity": "guided",
-          "description": "37 节体系精华，首次集中阐明个体完全概念、实体自发活动、物理规律的合目的性与前定和谐。",
+          "maturity": "deep",
+          "description": "莱布尼茨四十岁盛年写就的 37 节体系结晶（生前未刊，寄送摘要给詹森派哲人阿尔诺引发著名通信交锋）。以极高密度首次确立个体完全概念、不可分辨者同一律、实体无外在流溢交互、活力 mv² 对笛卡尔机械物理学的颠覆，以及科学动力因与神学目的因的双轨并存。",
+          "edition": "37 节（A VI.iv:1529–1588 / GP IV:427–463）",
           "source": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://plato.stanford.edu/entries/leibniz/",
+          "readingNote": {
+            "title": "全书导读：用 37 节微缩架构把逻辑、力学与神学熔为一炉",
+            "summary": "相比近三十年后删繁就简的《单子论》，1686 年《形而上学谈》最珍贵之处在于公开展示了“为什么莱布尼茨要从逻辑真理论推导出形而上学单子论”。",
+            "location": "Discourse on Metaphysics §§1–37（GP IV:427–463）",
+            "closeReading": "全篇清晰呈现“三位一体”的体系推演链：前十三节把上帝最佳选择、谓词包含于主词（§8）与个体完全概念连成一体，直面“确定预知是否摧毁人类自由”的模态风暴（§13）；第 14–22 节转战物理战场，论证若无内在自发之“力（vis viva）”复兴亚里士多德隐德莱希，单纯几何广延便只配作现象幻影（§§17–18），并用光学极值原理证明目的因仍是物理发现的捷径（§22）；最后十五节建构理性主义知识层级、反驳马勒伯朗士“人在上帝中看见一切”并界定有记忆永存的道德精神灵魂。",
+            "sources": [
+              {
+                "label": "SEP · Gottfried Wilhelm Leibniz §3–4",
+                "url": "https://plato.stanford.edu/entries/leibniz/"
+              },
+              {
+                "label": "Early Modern Texts · Discourse on Metaphysics",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "leibniz:work:discourse-metaphysics:sec:sec1-13",
+              "kind": "chapter",
+              "name": "第 1–13 节·完全概念、不可分辨者同一与必然/偶然之分",
+              "title": "《形而上学谈》第 1–13 节·完全概念、不可分辨者同一与必然/偶然之分",
+              "location": "DM §§1–13（A VI.iv:1531–1549 / GP IV:427–439）",
+              "text": "第 1–7 节捍卫善与秩序的客观理性标准：驳斥笛卡尔派与斯宾诺莎把真理与善归结为上帝赤裸任意的意志（§2），提出“完美造物主犹如最高明建筑师”，同时极大化规律的简明普遍性与造物现象的丰盈多样性（§§5–6）。第 8–9 节抛下全书核心炸弹：亚历山大的个体灵魂并非孤立空壳，在任何真肯定命题中谓词皆包含在主词概念之中；因而“个体实体”的本质就是拥有一个足够完备的完全概念（complete individual concept），上帝只消凝视亚历山大的概念，便一眼看穿他必将征服波斯、死于巴比伦乃至与全宇宙每粒微尘的牵连（§8）。由此第 9 节推出不可分辨者同一律（两个实体不可能在一切内在性质上完全相同而仅靠数目或空间区分）与“实体各自从唯一视角映照全宇宙”。第 13 节直面“若全部未来皆内在于完全概念，岂非像斯宾诺莎一样落入宿命论？”的质问，划分绝对必然性（反面自相矛盾）与依赖于上帝自由法令的“确定性/假设必然性”。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf",
+              "readingNote": {
+                "title": "精读要点：阿尔诺读到第 13 节为何惊呼“简直是变相斯宾诺莎宿命论”？",
+                "summary": "如果“恺撒渡过卢比孔河”已经写死在“恺撒的完全概念”之中，说“恺撒当时原本可以不渡河”在逻辑上到底还能有什么真意？",
+                "location": "DM §§8–13（兼对照《致阿尔诺通信集》1686）",
+                "closeReading": "阿尔诺在 1686 年回信中的震撼提问迫使莱布尼茨发展出其哲学史上最深奥的模态形而上学：1）与斯宾诺莎认为宇宙只有“一个”逻辑必然存在样态截然不同，莱布尼茨在上帝理智中设想无数彼此替代的可能世界；2）说“亚当可以不吃禁果”或“恺撒可以不渡河”，并非指同一个包含一切细节的实存个体还能替换部分历史（在严格“超本质主义”视角下，换一个世界里那个不渡河的相似者严格说已是“另一个可能亚当/恺撒”），而是指“不渡河的恺撒概念自身并不自相矛盾（绝对可能）”；恺撒渡河唯有在“上帝自由决定创造这个最佳现实世界”的条件（ex hypothesi）下才必然发生。",
+                "sources": [
+                  {
+                    "label": "SEP · Leibniz's Modal Metaphysics §1–3",
+                    "url": "https://plato.stanford.edu/entries/leibniz-modal/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Discourse on Metaphysics",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "leibniz:work:discourse-metaphysics:sec:sec14-22",
+              "kind": "chapter",
+              "name": "第 14–22 节·实体自足、活力 mv² 批判与目的因回归",
+              "title": "《形而上学谈》第 14–22 节·实体自足、活力 mv² 批判与目的因回归",
+              "location": "DM §§14–22（A VI.iv:1549–1566 / GP IV:439–448）",
+              "text": "第 14–16 节将第 8 节逻辑原理转为因果形而上学：受造实体虽处于一幅公共秩序的协同映射中，相互之间并不发生实在的物理“流入/传质”，每一个实体的一切知觉状态都如“孤立世界一般”由自身本性并随上帝持续保存法则自发展开（§14）；第 16 节更严格区隔自然本性规律与上帝超常法令。第 17–18 节对笛卡尔《哲学原理》展开决定性物理学反击：笛卡尔误把“质量 × 速率（mv）”当作自然守恒量，然而利用伽利略自由落体定律不难证明：将 1 磅物体举升 4 英尺与将 4 磅物体举升 1 英尺耗费同等做功，落地瞬间的速度比却不是 4:1 而是 2:1，说明宇宙真正守恒的是活力（vis viva, mv²），而“力”本身绝不能从纯粹静态几何广延（位置、形状）中推导出来——物理学迫使形而上学重新迎回亚里士多德“实体形式/主动本原”（§§18–19）。第 19–22 节进而抗议笛卡尔与斯宾诺莎把目的因逐出自然哲学的粗暴做法，借费马光学“光线永远选取耗时最少路径”为例证，证明神圣合目的性与机械因果解释两条通道皆臻有效（§22）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf",
+              "readingNote": {
+                "title": "精读要点：为什么一篇纯粹物理力学文章成了摧毁“笛卡尔物质实体”的杀手锏？",
+                "summary": "在 §17–18（同时刊于 1686 年《莱比锡学术纪事》的《简证笛卡尔及其他学者的惊人错误》），莱布尼茨从动能公式直接撕开了广延实体论的裂缝。",
+                "location": "DM §§14–22（重点 §§17–18 与 §22）",
+                "closeReading": "这是 17 世纪科学革命与形而上学交织最辉煌的一幕：1）如果像笛卡尔所言“物体本质仅仅是几何广延”，那么两个相对运动物体的纯几何位置变迁根本分不清究竟谁在动、谁静止，也没有任何内在“抗拒穿透与保持动能”的实在根源；引入主动活力（mv²）与被动惰性阻力之后，纯几何广延退居派生现象，真正的底基是内在能动的“力之实体”；2）第 22 节提出的“两种自然说明王国并存”（一切物理现象既可完全用机械碰撞动力因解释，又可同样完全从最省力/最优雅之目的因极值定理推导）奠定了后来拉格朗日、莫佩尔蒂最小作用量原理的哲学根基。",
+                "sources": [
+                  {
+                    "label": "SEP · Gottfried Wilhelm Leibniz §4.3 & §4.5",
+                    "url": "https://plato.stanford.edu/entries/leibniz/"
+                  },
+                  {
+                    "label": "SEP · Leibniz on Causation",
+                    "url": "https://plato.stanford.edu/entries/leibniz-causation/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "leibniz:work:discourse-metaphysics:sec:sec23-37",
+              "kind": "chapter",
+              "name": "第 23–37 节·观念分级、自足理智与精神恩典之国",
+              "title": "《形而上学谈》第 23–37 节·观念分级、自足理智与精神恩典之国",
+              "location": "DM §§23–37（A VI.iv:1566–1588 / GP IV:448–463）",
+              "text": "第 23–25 节重述认识分级标准（《关于认识、真理和观念的沉思》1684）：模糊 vs 清楚（能否辨认该物）、清楚中再分混杂 vs 明白（能否列举充足辨别标志）、明白中再分不充分 vs 充分（能否一路分析至原始简单要素）以及盲目/符号式认识 vs 直观认识；据此精准抓出笛卡尔第五沉思本体论上帝证明的致命缺口——“若未先证明‘至极完满存在者’这一概念自身不暗含逻辑矛盾（即可能存在），切不可贸然推出其必存在”（§23）。第 26–29 节援引柏拉图《美诺篇》回忆说（§26），澄清外物并无微粒飞入心灵刻印观念（驳洛克式经验流入），心灵亦非如马勒伯朗士所言必须借助“在上帝中看万物”（§29），而是早已蕴含表象一切的先天表达潜能。收官 §§30–37 论证恩典与意志协调（“为什么犹大必卖主而仍应受罚？”），将具有反思记忆与道德责任的理性精神灵魂提升为在世界剧场毁灭中亦永不失落的“上帝之城公民”。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf",
+              "readingNote": {
+                "title": "精读要点：第 23 节“本体论证明的兼容性缺口”与第 29 节对马勒伯朗士的超越",
+                "summary": "莱布尼茨并不否定本体论上帝证明，而是敏锐看出笛卡尔偷步省略了“最大正速度或最大正数往往逻辑自相矛盾”这一可能性检验。",
+                "location": "DM §§23–29, §§34–37",
+                "closeReading": "留意第 23 节著名的数学反例（源自莱布尼茨 1676 年向斯宾诺莎展示的手稿）：正如“最快的运动”或“最大的正整数”看似毫无毛病、实则内含逻辑悖论（任何速度皆可加倍），仅仅靠“心中想出一个极完满概念”绝不自动保证它“可能存在”！莱布尼茨因此必须证明所有纯肯定纯粹完美属性（simple positive perfections）彼此皆相容不互斥，才算真正修补了安瑟尔谟—笛卡尔论证（亦是现代哥德尔模态本体论证明的直接源头）。同时留意 §§27–28：为了避免和亚里士多德经验论及偶因论混淆，他强调上帝才是“我们唯一直接外在对象”，而心灵自己内部始终蕴藏着表达万物的全套观念基因。",
+                "sources": [
+                  {
+                    "label": "SEP · Gottfried Wilhelm Leibniz §6.1 & §7.1",
+                    "url": "https://plato.stanford.edu/entries/leibniz/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Discourse on Metaphysics",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "leibniz:work:new-essays",
           "title": "人类理智新论",
-          "aliases": [],
+          "aliases": [
+            "人类理智新论：由莱布尼茨先生针对洛克著作所作",
+            "Nouveaux essais sur l'entendement humain"
+          ],
           "year": "1704（1765出版）",
-          "maturity": "guided",
-          "description": "以对话体逐章回应洛克《人类理解论》，提出“微小知觉”（无意识感知先声）与“有纹理大理石”的天赋理性辩护。",
+          "maturity": "deep",
+          "description": "近代经验论与理性论最详尽、逐章针锋相对的巅峰对话巨著。莱布尼茨以法文撰写四卷对话，让“菲拉勒忒斯”（代表洛克）逐节朗读并辩护《人类理智论》，由“德奥菲卢斯”（代表莱布尼茨）以“有天然纹理的大理石”“微小知觉”“普遍连续律”及推理/事实真理两分法迎头痛击；因洛克于 1704 年秋骤逝，莱布尼茨恪守绅士风度搁置出版，直到 1765 年方才问世并立刻震动康德批判哲学之诞生。",
+          "edition": "序言 + 四卷（A VI.vi:43–527 / GP V:39–509；Remnant & Bennett 剑桥全译本）",
           "source": "https://www.earlymoderntexts.com/authors/leibniz",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://plato.stanford.edu/entries/leibniz/",
+          "readingNote": {
+            "title": "全书导读：被忽视的近代哲学最高峰——为什么《新论》比《单子论》更锋利？",
+            "summary": "在《单子论》中许多断言呈格言体，《新论》则通过正面逐卷交手，把莱布尼茨关于潜意识心理、非空白天赋倾向、语言自然种类和逻辑概率的思想彻底展开。",
+            "location": "New Essays, Preface & Books I–IV（A VI.vi:43–527）",
+            "closeReading": "把握《新论》的两重历史效应：1）尽管莱布尼茨在许多日常经验心理学段落极富耐心地赞赏洛克观察敏锐，却在核心认识论原则上寸步不让——因为单靠感觉经验反复叠加只能给出“向来如此的诱导归纳（如‘昨天太阳升起’）”，永远无法解释数学、逻辑与道德公理所具备的“严格普遍性与绝对必然性”（序言 A VI.vi:49–51）；2）1765 年《新论》由 Raspe 首次刊行时，正值康德陷入 1760 年代末前批判转向危机，书中关于“微小知觉”“先天理性非时间性前提”与“理智对感觉的构形作用”直接逼出了康德 1770 年《就职论文》与《纯粹理性批判》的双重回应。",
+            "sources": [
+              {
+                "label": "SEP · Gottfried Wilhelm Leibniz §6",
+                "url": "https://plato.stanford.edu/entries/leibniz/"
+              },
+              {
+                "label": "Early Modern Texts · New Essays Book I",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book1.pdf"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "leibniz:work:new-essays:sec:preface-book1",
+              "kind": "chapter",
+              "name": "序言与卷一·“有纹理的大理石”与微小知觉",
+              "title": "《人类理智新论》序言与卷一·“有纹理的大理石”与微小知觉",
+              "location": "A VI.vi:43–108（Preface & Book I）",
+              "text": "序言奠定全书灵魂基调：首先正面迎战洛克（EHU 2.1.10）所谓“心灵不可能在不知情下思考，因而无知觉即空白”，提出震撼心灵哲学史的微小知觉（petites perceptions）理论——人之所以能听见大海轰鸣而分辨不出每一滴浪花、身住水磨房旁久而习之不再察觉水声，证明意识底下随时涌动着无穷多极其微弱或过于熟悉均匀的知觉脉冲（A VI.vi:53–55）；它们既决定了我们的日常习惯与无法言喻的“不安”（第 2.21 章再呼应），又是记忆跨睡眠苏醒不断裂的真实底流。紧接着重塑洛克“白板”喻：假若心灵果真被动，它更像一块布满天然纹路的大理石——那些纹路恰好预埋了赫拉克勒斯雕像的轮廓，感官经验只是雕塑家凿去多余碎石的外在契机（A VI.vi:52）。卷一逐驳洛克反天赋论：先天道德与逻辑真理（如不矛盾律）不必从小便以明晰公式挂在婴儿嘴边，甚至人在日常推论中不自知地仰赖它们，正所谓“理智中没有什么不是先在感觉中——除了理智本身”（Nihil est in intellectu quod non fuerit in sensu, excipe: nisi ipse intellectus，A VI.vi:111，卷二第 1 章第 2 节汇总此句）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book1.pdf",
+              "readingNote": {
+                "title": "精读要点：从“大理石纹路”到“海浪声微知觉”——两个概念如何击中洛克软肋？",
+                "summary": "洛克把“天赋”狭隘地等同于“随时处于聚光灯下的显白意识念头”，而莱布尼茨一举把“无意识心理倾向与逻辑先验架构”拉入讨论中心。",
+                "location": "A VI.vi:47–57（Preface）, 73–88（Book I）, 110–118（II.1）",
+                "closeReading": "注意莱布尼茨如何在卷一巧妙破除洛克的二难诘难：洛克逼问“要么承认婴儿熟知矛盾律，要么承认心灵是待填白板”。莱布尼茨答道：你错把“潜在结构（disposition）”当成了“空无所有之纯粹接受力（nudae facultates）”！没有任何“纯粹空白的潜能”存在（那是经院空谈），任何现实事物的潜能都必定伴有某种确定的内部倾向与构造——就像大理石内部的晶体裂隙绝非空白平面，数学与逻辑必然真理正是植根于理智自身本性、由感觉外缘激发唤醒的“潜在公理”，否则反复十万次感觉经验永远生不出一条必然定理（因为“必然性”绝不可能从感官偶然例证中产生）。",
+                "sources": [
+                  {
+                    "label": "SEP · Leibniz's Philosophy of Mind",
+                    "url": "https://plato.stanford.edu/entries/leibniz-mind/"
+                  },
+                  {
+                    "label": "Early Modern Texts · New Essays Book I",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book1.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "leibniz:work:new-essays:sec:book2-substance-identity",
+              "kind": "chapter",
+              "name": "卷二·空间关系、实体活力与“意识自我”的形而上边界",
+              "title": "《人类理智新论》卷二·空间关系、实体活力与“意识自我”的形而上边界",
+              "location": "A VI.vi:109–270（重点 II.13, 21, 23, 27）",
+              "text": "卷二与洛克开展一场长达两百页的精密概念交锋：在空间与时间问题上（2.13–15），反驳洛克将虚空当作脱离物体独立实存之容器，重申空间只是共存事物之间的秩序关系。在自由与动机问题上（2.21），赞赏洛克以“不安”（uneasiness）纠正旧理性决定论，但将其重新译为无数细碎未觉的微知觉与微冲动合力，指出真正的自由要求理性在“确定理由倾斜但不强迫（inclining without necessitating）”中把握最善。在实体论上（2.23），驳斥洛克把实体嘲笑为不知为何物的空洞“垫脚大象乌龟基质”——若把颜色形状全剥光只剩一个抽象赤裸支架自然荒谬，真正的实体恰是统一诸性质的主动力量（force）。在第 27 章《论同一性》中（A VI.vi:229–247），细致拆解洛克“王子与鞋匠”“记忆断裂则换了一人”思想实验，提出关键修正：虽然外在道德法权赏罚须依托自我意识与记忆（“人格同一性”），但若不靠灵魂形而上学实体内隐连续的微小知觉担保，孤立的意识片段甚至极易在失忆或神圣欺骗假设下碎裂成一盘散沙（并批判洛克 4.3.6“思维物质”揣测纯属违背自然秩序）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book2.pdf",
+              "readingNote": {
+                "title": "精读要点：从“微知觉串联失忆者”看莱布尼茨对洛克“记忆人格论”的补救与质疑",
+                "summary": "如果人连自己昨晚做过的梦或三岁时的往事都忘了，他还是同一个人吗？莱布尼茨区分“外人/自身可追溯的道德人格”与“自然不灭的真实实体”。",
+                "location": "A VI.vi:175–201（2.21）, 217–247（2.23, 2.27）",
+                "closeReading": "第 2 卷第 27 章堪称 18 世纪最早全面回应洛克《人格同一性》的巅峰文本：莱布尼茨绝非盲目顽固的传统实体论者，他高度肯定洛克区分“生物身体人（Man）”与“道德意识主体（Person）”，甚至在“假如死后失去全部前世记忆，惩罚尚有何意义？”上赞同洛克；但他锋利反问：仅靠回忆（reflection）本身如何证明此刻记得的往事不是幻觉？倘若一个实体完全丧失过往痕迹而仅由上帝在另一个躯壳里强行植入一段假记忆，凭洛克的标准岂不乱套？唯有将道德“自我意识”锚定在自然实体连续不断流变的微小知觉痕链上——即便我暂时忘却幼年往事，别人与全宇宙单子的关联见证依然在自然界维系着同一个我的真实延续（A VI.vi:236–239）。",
+                "sources": [
+                  {
+                    "label": "SEP · Leibniz's Philosophy of Mind",
+                    "url": "https://plato.stanford.edu/entries/leibniz-mind/"
+                  },
+                  {
+                    "label": "Early Modern Texts · New Essays Book II",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book2.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "leibniz:work:new-essays:sec:book3-4-essences-reason",
+              "kind": "chapter",
+              "name": "卷三至卷四·自然种类本质、公理价值与双类真理",
+              "title": "《人类理智新论》卷三至卷四·自然种类本质、公理价值与双类真理",
+              "location": "A VI.vi:271–527（重点 III.6; IV.2, 7, 17）",
+              "text": "卷三第 6 章回应洛克“语言名义本质 vs 不可知实在本质”的物种怀疑论：莱布尼茨承认人类日常分类确实常先依可感表面特征命名（并认可“连续律”使生物界存在过渡物种），但坚决反对将物种归结为纯主观词语拼凑——每类自然物背后实存由几何物理法则界定的内在真本质，科学实验不断逼近并校正我们的名义界说（A VI.vi:309–327）。卷四彻底反击洛克对“一般公理”的轻蔑（洛克在 4.7 讽刺“白是白”“整体大于部分”对求知毫无用处）：莱布尼茨辩称 Euclid 几何证明哪怕最微小的步骤都隐蔽依赖同一律与矛盾律公理的暗中支撑（A VI.vi:406–426）；进而将全部知识重划分为依托理性必然证明的永恒推理真理与依赖经验、归纳及概率演算的事实真理（4.2 & 4.17），并在 4.17 驳斥洛克对传统三段论的轻视，称之为人类思维所发明的最美妙严谨的逻辑法宝之一，只需用新型“普遍计算符号”（特征文字）加以扩展即可囊括关系推演与概率逻辑。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book4.pdf",
+              "readingNote": {
+                "title": "精读要点：从 4.7 节“公理无用论”交锋看康德“分析 vs 综合判断”的前夜",
+                "summary": "洛克讥笑“三角形是三角形”属于毫无营养的琐碎命题（trifling propositions），莱布尼茨却演示“如何把看似平淡的同一律当作推演几何大定理的齿轮”。",
+                "location": "A VI.vi:289–329（III.6）; 361–367, 406–427, 478–492（IV.2, 7, 17）",
+                "closeReading": "细读卷四第 7 章与第 17 章，可以触摸到从古典三段论向现代数理逻辑及康德批判哲学跨越的历史关节：1）洛克认为一切纯同语反复都毫无新知，真正增进知识只能靠经验事实或观念间的实在综合关系；莱布尼茨则在 4.7 犀利示范：正是利用像“全量等于各部分之和”“等量加等量其和仍相等”等被视为“琐碎”的同一性公理，配合严谨定义（definition），欧几里得才得以把算术等式与几何证明全部锁定为无懈可击的演绎链（“2+2=4”并非平庸重复，而是靠定义代入同一律的精彩推导！A VI.vi:413）；2）正是莱布尼茨企图将全部数学命题归结为“定义 + 同一律分析”的雄心，日后逼出了康德在《纯粹理性批判》导言中坚决反驳“数学真理岂是纯分析，`7+5=12` 必属先天综合判断！”。",
+                "sources": [
+                  {
+                    "label": "SEP · Leibniz's Influence on 19th Century Logic",
+                    "url": "https://plato.stanford.edu/entries/leibniz-logic-influence/"
+                  },
+                  {
+                    "label": "Early Modern Texts · New Essays Book IV",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book4.pdf"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "leibniz:work:theodicy",
           "title": "神义论",
-          "aliases": [],
+          "aliases": [
+            "神义论：论上帝的善、人的自由与恶的起源",
+            "Essais de Théodicée"
+          ],
           "year": "1710",
-          "maturity": "guided",
-          "description": "生前唯一正式出版的哲学专著，系统讨论恶的形而上学、物理与道德三重区分，引发伏尔泰《老实人》的辛辣讽刺。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "莱布尼茨生前唯一正式刊行并创造“Théodicée”（为上帝的正义辩护）一词的法文哲学巨著，最初缘起于与普鲁士王后索菲·夏洛特探讨皮埃尔·培尔《历史与批判辞典》怀疑论挑战。全书系统回应“若上帝全善全能全知，世界为何充满罪恶与苦痛？”，区分形而上学恶、物理恶与道德恶，提出“一切可能世界中的最佳世界”原理及末篇震古烁今的塞克斯都寓言。",
+          "edition": "导论 + 三部共 417 节 + 附录（GP VI:21–471；Huggard 英译本；段德智中译本）",
+          "source": "https://www.gutenberg.org/ebooks/17147",
+          "catalog": "https://plato.stanford.edu/entries/leibniz/",
+          "additionalSources": [
+            {
+              "label": "Early Modern Texts · Making the Case for God（Causa Dei）",
+              "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1710.pdf"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：伏尔泰嘲笑的不是莱布尼茨本人，而是被抽空深意后的庸俗乐观主义",
+            "summary": "读懂《神义论》首先要抛开《老实人》邦葛罗斯博士的漫画印象：莱布尼茨从不否认现实世界充满真实惨痛与恶行，他论证的只是“任何不包含这些局部恶的世界，作为整体规律与善果反而不及此世”。",
+            "location": "Essais de Théodicée, Preliminary Dissertation & Parts I–III（GP VI:49–365）",
+            "closeReading": "全书由三大理论支柱咬合：1）导论先击退培尔“哲学理性与宗教奥秘绝对水火不容”之说，划清“超越理性（above reason，有限理智暂未贯通）”与“违背理性（against reason，逻辑矛盾绝不可信）”之界线；2）第 1–2 部利用“缺欠（privation）”与“前定意志 vs 后定意志”解释上帝仅仅是恶的“容许者（permissive cause）”而非恶的直接创作者，如同河水推动满载不同重量的船只，水流推力本善，沉船迟缓的根源在于货船自身天然有限的“惯性重量”（§30）；3）第 3 部以无限可能世界“共可能性（compossibility）”限制与塞克斯都寓言彻底区隔“道德必然性”与“命运强迫”。",
+            "sources": [
+              {
+                "label": "SEP · Gottfried Wilhelm Leibniz §7.2",
+                "url": "https://plato.stanford.edu/entries/leibniz/"
+              },
+              {
+                "label": "SEP · Leibniz's Ethics",
+                "url": "https://plato.stanford.edu/entries/leibniz-ethics/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "leibniz:work:theodicy:sec:preliminary-part1",
+              "kind": "chapter",
+              "name": "导论及第一部·三重恶辨析与“货船惯性”隐喻",
+              "title": "《神义论》导论及第一部·三重恶辨析与“货船惯性”隐喻",
+              "location": "Preliminary Dissertation & Part I §§1–106（重点 §§20–33；GP VI:49–162）",
+              "text": "导论反驳皮埃尔·培尔，论证上帝所立永恒真理和谐一致、绝不借荒谬矛盾摧毁人类理性。第一部第 21 节建立著名恶之三分：形而上学恶在于受造物与生俱来的单纯有限不完满（任何受造物只要不是上帝自身便必有限，其“原型理念”早在被造前即永恒躺在神圣理智的“永恒真理领域”内，而非上帝故意造恶，§20）；物理恶在于感性苦难；道德恶在于罪愆。上帝的绝对意愿绝不以物理恶和道德恶为目的，只是为着更大善的联带秩序不得已容许之。第 22–23 节援引经院区分上帝的前定意志（antecedent will：单看每件事自身时，上帝意欲一切善而厌恶一切罪苦）与后定意志（consequent will：纵览一切互相关联的共可能条件后作出的最终总决断）；第 30 节则以“河水推动货船”比喻恶的根源在受造物固有受限之惰性而非造物主驱动之力。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/17147",
+              "readingNote": {
+                "title": "精读要点：从“货船惰性”到“永恒真理区域”——上帝到底能不能造一个毫无罪苦的世界？",
+                "summary": "为什么全能上帝不能随手删掉一条苦难而保留全部其余美好？因为一切可能个体连同其必然相互牵连已在神圣理智中预先锁死了“共可能（compossible）组合”。",
+                "location": "Théodicée Part I §§20–33（GP VI:114–122）",
+                "closeReading": "精读第 20–31 节要捕捉莱布尼茨如何小心走在摩尼教善恶二元论与斯宾诺莎非善非恶自然主义之间的钢丝：一方面，为反驳斯宾诺莎取消善恶目的，他坚称上帝真心只爱善并可构想无数种不同宇宙；另一方面，为免像摩尼教那样把恶归于某个对抗上帝的邪恶物质实体，他把恶溯源至受造物在上帝“理智”（而非意志）中先于创造便固有的逻辑局限与不相容关系（incompossibility）——上帝全能所指的只是“凡逻辑上可共存在者无所不能”，却绝不能强行违背矛盾律去“把圆画成方的”或“同时保留大善的全部物理因果律又奇迹般抽干其副产品痛苦”。",
+                "sources": [
+                  {
+                    "label": "SEP · Gottfried Wilhelm Leibniz §7.2",
+                    "url": "https://plato.stanford.edu/entries/leibniz/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Theodicy",
+                    "url": "https://www.gutenberg.org/ebooks/17147"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "leibniz:work:theodicy:sec:part2-3-best-world",
+              "kind": "chapter",
+              "name": "第二至三部·最佳可能世界极值与“塞克斯都寓言”",
+              "title": "《神义论》第二至三部·最佳可能世界极值与“塞克斯都寓言”",
+              "location": "Parts II–III §§107–417（重点 §§167–204, §§405–417；GP VI:163–365）",
+              "text": "第二、三部系统击退斯宾诺莎“一切可能之事皆必现实发生”（§§173, 372）的绝对必然论：大量可能骑士小说与乌托邦从未亦永不现实存在，真实宇宙的诞生完全源于上帝从无限备选方案中依据“最佳原则”作出的智慧比较（§§167–204）。“最佳可能世界”绝不等于“局部个体享乐最多或毫发无伤的世界”，而是在物理律法简约度、造物丰盈度与道德精神恩典秩序综合算计下，任何替补世界都只能带来更逊整全价值的唯一最高峰（就像交响乐的某些不协和刺耳音符恰托衬出整体和声的辉煌，§12）。第 3 部收尾（§§405–417）续写文艺复兴学者洛伦佐·瓦拉的《自由意志对话》：雅典娜帕拉斯引领怀疑宿命的神父西奥多登上由无限可能世界堆叠而成的巨大金字塔“命运宫殿”——在底层世界可见守分耕田或平庸安老而从不作恶的另类“塞克斯都”，唯独金字塔光芒万丈的塔尖（本现实世界）在整体善度上凌驾一切，其中却恰包含着塞克斯都自由奔赴罗马犯下篡夺强暴罪行从而激起罗马共和革命的完整历史链条。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/17147",
+              "readingNote": {
+                "title": "精读要点：命运宫殿的塔尖悖论——为什么最佳世界恰需要“犯罪的塞克斯都”？",
+                "summary": "在帕拉斯带领西奥多参观的那座无限金字塔中，莱布尼茨用文学寓言把模态形而上学、道德责任与神义论压进一幅令后世着迷（亦令德勒兹写就《褶子》）的图景。",
+                "location": "Théodicée §§173, 200–204, 372, 405–417（GP VI:217, 236–240, 357–365）",
+                "closeReading": "精读塞克斯都寓言（§§405–417）能立刻看出伏尔泰《老实人》嘲讽的盲点与真靶心：1）在寓言中，朱庇特并没有“逼迫”塞克斯都犯罪，塞克斯都在每一间“世界厅堂”里都是按自身自由意志决定行事（底层那几个不犯罪的“准塞克斯都”分别处于完全不同的整体世界规则与历史脉络之中）；2）然而尖锐的哲学张力恰恰浮现于此——既然塔尖世界的全局善确实高于其余所有世界，甚至比那个“塞克斯都不犯罪的世界”总体更优，那么塞克斯都本人当年难道不该抱怨：“为什么偏偏挑中了含着我下地狱犯罪的那个塔尖世界，而不是让我舒舒服服当个底层的诚实农夫？”莱布尼茨答曰，整体秩序高于单个局部且上帝不以牺牲普遍宇宙法则为代价偏袒个人——而伏尔泰在 1755 年里斯本大地震十万人惨死废墟前发出的怒吼，正是从这冰冷的“整体宏大最优化”处引爆现代反思。",
+                "sources": [
+                  {
+                    "label": "SEP · Leibniz's Modal Metaphysics §4–5",
+                    "url": "https://plato.stanford.edu/entries/leibniz-modal/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Theodicy",
+                    "url": "https://www.gutenberg.org/ebooks/17147"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "leibniz:work:monadology",
           "title": "单子论",
-          "aliases": [],
-          "year": "1714",
-          "maturity": "guided",
-          "description": "90 节如钻石般精炼的晚年体系纲要，浓缩单子知觉、充足理由律、前定和谐与恩典之城。",
+          "aliases": [
+            "La Monadologie"
+          ],
+          "year": "1714（1720德/1721拉丁文首刊）",
+          "maturity": "deep",
+          "description": "莱布尼茨临终前两年在维也纳为萨伏伊亲王欧根撰写（法文原稿直至 1840 年方正式出版）的九十节微型钻石体系纲要。全篇犹如九十步连环公理，从“有复合物必有无广延的单纯实体（单子）”一路推展至“单子无窗”、反机械论的“磨坊论证”、矛盾律与充足理由律双原则、上帝作为必然存在者、生物先成有机体嵌套，以及自然力学与道德恩典之城在“前定和谐”中的宏伟交响。",
+          "edition": "90 节（GP VI:607–623 / AG 213–225；陈修斋中译本）",
           "source": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf",
+          "catalog": "https://plato.stanford.edu/entries/leibniz/",
+          "readingNote": {
+            "title": "全书导读：九十段相互咬合的钻石链条——读《单子论》必须把节次连成四大阶梯",
+            "summary": "许多初学者误把单子当作某种飘浮在空间里的微型心灵原子；实则第 1–18 节从根本上排除了空间广延作为终极实在的资格，并将心智感知置于物质现象之先。",
+            "location": "Monadology §§1–90（GP VI:607–623）",
+            "closeReading": "全书九十节结构严密至极，可清晰拆作四阶攀登：第一阶（§§1–18）立定本体基石——单子“无部分、无广延、无窗户”，靠内在“知觉与欲求”分化并给出“磨坊论证”击穿物理主义；第二阶（§§19–37）划分从裸单子到动物灵魂再到理性心灵的升阶，进而端出矛盾律与充足理由律两大逻辑枢纽；第三阶（§§38–55）从偶然宇宙因果链上升到必然上帝及无限可能世界择优；第四阶（§§56–90）回降现世宇宙，展现每颗单子作为“宇宙活镜”、物质如“充满鱼群的池塘”之有机嵌套，以及“自然王国”与“恩典之城”的终极合奏。建议对照同年的《自然与恩典的原则》（18 节）合读以补充物理“力”之环节。",
+            "sources": [
+              {
+                "label": "SEP · Gottfried Wilhelm Leibniz §5",
+                "url": "https://plato.stanford.edu/entries/leibniz/"
+              },
+              {
+                "label": "Early Modern Texts · Monadology",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "leibniz:work:monadology:sec:monads-perception",
+              "kind": "chapter",
+              "name": "第 1–18 节·无窗单子、知觉欲求与“磨坊论证”",
+              "title": "《单子论》第 1–18 节·无窗单子、知觉欲求与“磨坊论证”",
+              "location": "Monadology §§1–18（GP VI:607–609）",
+              "text": "第 1–3 节由最简明公理切入：既然宇宙间存在复合体（aggregates），就必定存在构成它们的单纯实体（即“单子” monad）；而凡单纯者绝无部分，故既无广延、无形状，亦不可自然分割。单子不能借部件拼散而生成或瓦解，唯能靠上帝瞬间“创造或毁灭”（§§4–6）。第 7 节刻下名垂青史的宣言：“单子没有可供任何东西进出的窗户（Les monades n'ont point de fenêtres）”——既无偶性脱离自身游荡到他处，亦无外物撞入更改单子内部。那么互不相同的单子凭什么区分与变化（§§8–15）？纯靠内部两种本质活动：知觉（perception：在绝对单纯的“一”中瞬时表象“多”的暂态）与欲求（appetition：推动一个知觉向另一个知觉过渡的内在驱力）。第 17 节献上当代心智哲学最常征引的“磨坊论证”（Mill Argument）：设想存在一部能思考、感受和知觉的机器，我们把它的比例放大到像磨坊一样可以走进去参观——在里头你所能看见的永远只是互相推挤撞击的齿轮零件，绝无半点足以说明“知觉本身”的东西！由此彻底证明知觉只能属于单纯实体（单子），绝不可能出自任何复合广延机器。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf",
+              "readingNote": {
+                "title": "精读要点：从 §17“磨坊论证”到现代心智哲学中的“意识解释鸿沟”",
+                "summary": "莱布尼茨在 1714 年写下的磨坊思想实验，惊人地预演了当代“感质（Qualia）难题”与大卫·查尔默斯所谓“意识困难问题”。",
+                "location": "Monadology §§1–18（尤其 §§7, 14, 17）",
+                "closeReading": "细读 §§7–17 时注意两条现代共鸣极其深刻的逻辑：1）在 §17“磨坊”中，莱布尼茨对物理主义的狙击并不依赖神秘灵魂教条，而是一个纯粹概念—解释性批判——所有机械部件（大小、形状、位置移动与局部撞击）按定义都是关系与外部运动排列的组合，无论把它们拼得多复杂精细，都只产生空间运动结果，却无从凭空生发“主观表象体验（知觉）”；2）同时在 §14 严正指出笛卡尔把“知觉”窄化为清醒的“统觉/自我意识（apperception）”犯了大错——即便陷入昏迷沉睡而无自觉统觉，单子依然保有无数连续不断的微小知觉，否则醒来时根本无从在连续中重新点燃意识。",
+                "sources": [
+                  {
+                    "label": "SEP · Leibniz's Philosophy of Mind",
+                    "url": "https://plato.stanford.edu/entries/leibniz-mind/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Monadology",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "leibniz:work:monadology:sec:souls-principles",
+              "kind": "chapter",
+              "name": "第 19–37 节·单子等级阶梯与双理性公理基石",
+              "title": "《单子论》第 19–37 节·单子等级阶梯与双理性公理基石",
+              "location": "Monadology §§19–37（GP VI:610–613）",
+              "text": "第 19–30 节依据知觉明晰度排出宇宙存在阶梯：裸单子（仅具懵懂微知觉的日常物质基础）；灵魂（具较清晰感知与记忆，动物及日常人类在“狗怕挨过打的棍子”式习惯联想中四分之三时间皆按经验主义动物方式行事，§§26–28）；理性心灵（esprits，唯独人能借“统觉”反观“我”之自身，并因掌握永恒必然真理与科学演绎法则而超越单纯经验联想，§§29–30）。第 31–36 节随即将全部理性主义认识论压缩进两项无上公理：矛盾律（依据之判定一切“含矛盾为假、与假相矛盾者为真”）与充足理由律（依据之断定没有任何事实可以真实存在、没有任何陈述可以为真，除非有“为什么它如此而不那样”的充足理由，尽管这理由往往非人所尽知）。由此切分真理二分（§§33–36）：推理真理必然且反面不可能，经有限步骤即可分析拆解至同一原命题；事实真理偶然且反面可能，其具体因果条件沿时间序列向前无限分枝，唯有落在无限之外的终极实体上才能找到充分说明。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf",
+              "readingNote": {
+                "title": "精读要点：第 28 节“经验主义者跟狗有什么区别？”与“无限分析 vs 有限分析”",
+                "summary": "莱布尼茨对经验习惯论的讽刺和休谟后来恰恰反过来用“狗一样的人性习惯”拆解理性归纳，形成西方哲学史绝妙对位。",
+                "location": "Monadology §§26–37（尤其 §§28–36）",
+                "closeReading": "留意两处绝妙交锋：1）在第 28 节，莱布尼茨直言纯经验医生只靠过往百次见某草药退烧便期待下次有效，恰像挨过棍打的狗见到棍子便嚎叫逃窜——人之所以高于动物和“纯粹经验主义者”（Empirics），全因唯独理性心灵能通过科学演绎看透“为什么昨天发生者今日必然按几何与永恒真理继续如此”；有趣的是，三十年后休谟在《人性论》恰恰拍案认同“我们在自然因果预期上确实跟狗同样靠动物习惯！”；2）在 §§33–36 中，由于偶然事实真理涉及整个现实宇宙无限复杂的细节，唯有上帝无限理智能一眼看尽那条“无限分析链”，有限人类则只能靠经验观测逼近其充足理由（即“有限分析 vs 无限分析”这一偶然性判定标准）。",
+                "sources": [
+                  {
+                    "label": "SEP · Gottfried Wilhelm Leibniz §3.3–3.4 & §6.2",
+                    "url": "https://plato.stanford.edu/entries/leibniz/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Monadology",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "leibniz:work:monadology:sec:god-possible-worlds",
+              "kind": "chapter",
+              "name": "第 38–55 节·必然上帝存在与最佳世界竞争现实化",
+              "title": "《单子论》第 38–55 节·必然上帝存在与最佳世界竞争现实化",
+              "location": "Monadology §§38–55（GP VI:613–616）",
+              "text": "承接第 37 节“偶发细节链条无论溯回多远都仍是待解释之偶然”，第 38–41 节推出宇宙论上帝证明：在偶然序列之外必定存在一个本身绝无局限、无外部界限从而涵容尽全部完满实在性的必然实体——上帝，否则偶然世界整体便违背充足理由律。第 43–45 节更巧妙打通本质领域与存在领域，重构极简本体论证明：上帝不仅是现实存在之源，更是“一切本质（可能性）的故乡”；若必然存在者甚至“不可能是可能的”（即其概念自相矛盾），世上一切事物便连“可能存在”都不再可能（因为可能性本身须安居在必然实在中，§44）；既然没有任何事物能阻碍不包含否定的绝对必然者成为可能，所以“唯独上帝，只要可能，即必现实存在”（§45）。第 46–48 节猛烈抨击笛卡尔“永恒真理出于上帝任性决定”，指出真理只依赖上帝理智而不依意志；第 53–55 节由此引出“最佳可能世界”：由于上帝理智内蕴无限多互竞争求生的可能世界，其智慧辨识最善、至善择取最善、大能现实化最善。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf",
+              "readingNote": {
+                "title": "精读要点：第 44–45 节“可能性模态本体论证明”为什么令当代分析哲学家着迷？",
+                "summary": "在补充完《形而上学谈》§23 的兼容性要求后，莱布尼茨更进一步用“如果没有必然基础，甚至连‘可能真理’都无处栖身”论证上帝之可能性。",
+                "location": "Monadology §§38–55（重点 §§43–48, 53–55）",
+                "closeReading": "留意第 43–46 节极其精微的理性神学策略：1）日常数学命题 `2+2=4` 就算世上没有物理圆或物理苹果依然永真——莱布尼茨质问“这些永恒真理如果完全脱离任何现实心灵而独立悬浮在虚空中，那岂不是成了不可思议的柏拉图幽灵？”它们必须安放在永恒存在的神圣理智之内（§43–44），这等于用概念现实性给模态本体论证明补上了“可能存在前提”；2）在 §46 严正划清上帝“理智”与“意志”的分工：数学与正义永恒法则源出于上帝理智自身本性（不随意志任性涂改），上帝的自由意志唯有面对偶然现实世界时才依据最佳原则大显身手（§§53–55）。",
+                "sources": [
+                  {
+                    "label": "SEP · Gottfried Wilhelm Leibniz §7.1",
+                    "url": "https://plato.stanford.edu/entries/leibniz/"
+                  },
+                  {
+                    "label": "SEP · Leibniz's Modal Metaphysics §2",
+                    "url": "https://plato.stanford.edu/entries/leibniz-modal/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "leibniz:work:monadology:sec:harmony-city-of-god",
+              "kind": "chapter",
+              "name": "第 56–90 节·宇宙活镜、有机嵌套、前定和谐与恩典之城",
+              "title": "《单子论》第 56–90 节·宇宙活镜、有机嵌套、前定和谐与恩典之城",
+              "location": "Monadology §§56–90（GP VI:616–623）",
+              "text": "第 56–62 节描绘单子与万有的整体交织：每颗单子以其自身视点“永恒地活体反映全宇宙”（miroir vivant perpétuel，§56），虽知觉清晰度局限在临近身体，但暗中在微小知觉里随全宇宙每一微震而颤动（正如“一水之微亦接天涯海角”）。第 63–77 节将当时列文虎克显微镜发现融入哲学，宣告自然界无一处荒芜死寂：一池清水犹如充满鱼群的园林（§67），而任何微观粒子里又套嵌着无穷多层带有主导单子的神圣天然机器（有机体），甚至连生死也只是机体的展卷与卷缩而非灵魂的绝对灭绝。第 78–81 节以前定和谐（harmonie préétablie）收束心身与因果难题：灵魂依照自身意欲目的因法则运作，身体依照纯机械碰撞动力因法则运作，“彼此毫不干预，却因上帝预先调准而仿佛互相作用于对方一样严丝合缝”。第 82–90 节最终升华为政治—神学宏图：具备自我意识的理性心灵（esprits）构成由上帝作仁慈君主的道德共同体恩典之城（City of God），与物理自然王国在最高和谐中合流——罪罚必在机械自然法则自身运转中自然清算、善行必借自然通道获赏，无须外在奇迹补救。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf",
+              "readingNote": {
+                "title": "精读要点：从“全息活镜（§56）”到“花园池塘（§67）”——巴洛克式无限折叠宇宙",
+                "summary": "第 56–90 节展现的不是机械原子拼图，而是一个每一滴水珠都嵌套着无穷生命、每个灵魂都在各自视角里折叠全宇宙的生机论宇宙。",
+                "location": "Monadology §§56–90（尤其 §§56, 66–69, 78–81, 85–90）",
+                "closeReading": "读懂收官段落需抓住两条贯穿欧陆后世（直至胡塞尔、康德与德勒兹《褶子》）的哲学洞见：1）有机机器 vs 人造机器（§64）：人类工匠造的钟表齿轮拆开只是粗铁块，神造生物“哪怕再微小的部分仍是机器，直到无穷”（machines dans leurs moindres parties jusqu'à l'infini），这既解决了“单子非物质、物质却有形”的“复合体作为奠基良好现象（phenomenon bene fundatum）”难题，又启发 20 世纪分形与生态整体观；2）双王国预调和谐（§§78–81 & §§87–89）：不同于笛卡尔在松果腺强行违背能量/动量守恒，亦不同于牛顿上帝需要像钟表匠定期“上发条修补宇宙”，莱布尼茨把伦理报应与自然物理定律完美折叠进同一部开天辟地便一次校准到尽善的宇宙总谱之中。",
+                "sources": [
+                  {
+                    "label": "SEP · Gottfried Wilhelm Leibniz §4.4–4.5 & §5",
+                    "url": "https://plato.stanford.edu/entries/leibniz/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Monadology",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "leibniz:work:new-system",
+          "title": "关于自然本性与实体交流的新系统",
+          "aliases": [
+            "新系统",
+            "Système nouveau de la nature et de la communication des substances"
+          ],
+          "year": "1695",
+          "maturity": "guided",
+          "description": "莱布尼茨在巴黎《学者杂志》公开发表的突破性论文，首次向全欧知识界系统提出“单纯实体力学、反对笛卡尔偶因论机械神入干预”以及“两座精准独立运转却永保同步之钟表”的“前定和谐”经典比喻，随即引爆与皮埃尔·培尔的多年哲学论战。",
+          "edition": "GP IV:477–487 / AG 138–145",
+          "source": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1695c.pdf",
+          "readingNote": null,
+          "sections": []
+        },
+        {
+          "id": "leibniz:work:clarke-correspondence",
+          "title": "与克拉克通信集",
+          "aliases": [
+            "莱布尼茨—克拉克论战书简",
+            "Leibniz-Clarke Correspondence"
+          ],
+          "year": "1715–1716（1717出版）",
+          "maturity": "guided",
+          "description": "莱布尼茨去世前与牛顿神学—哲学全权代言人塞缪尔·克拉克往返五轮（莱布尼茨第五信写成未及待复即病逝）的世纪经典大辩论。莱布尼茨运用充足理由律与不可分辨者同一律连环狙击牛顿“绝对空间（上帝的感觉器官）”与“绝对时间”实体观，正面捍卫时空作为共存与继起秩序的“关系论”，并对后来康德与爱因斯坦相对论时空观产生深远启发。",
+          "edition": "五封去信与五封答复（GP VII:352–440 / H. G. Alexander 校本）",
+          "source": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1715.pdf",
           "readingNote": null,
           "sections": []
         }
@@ -10752,81 +11974,525 @@ window.philosophyAtlasData = {
       "dates": "1632–1704",
       "era": "modern",
       "domain": "epistemology",
-      "maturity": "catalog",
-      "summary": "英国经验主义与现代自由宪政的双重奠基人。在认识论上，洛克以“心灵白板说”彻底批判天赋观念，区分第一性与第二性质并开创记忆式人格同一性理论；在政治上，他确立生命、自由与劳动财产权，论证政府合法性源于被治者同意。",
+      "maturity": "deep",
+      "summary": "英国经验主义与现代自由宪政哲学的双重巨擘。在认识论中，洛克在《人类理智论》以“心灵白板”系统反驳天赋观念，依托微粒物理学区分第一与第二性质，揭示实体“基质”与自然“实在本质”的认知限度，并以意识连续性颠覆实体灵魂式的“人格同一性”；在政治与宗教哲学中，他以自然法、自我所有权与劳动财产权限制绝对主权，在《政府论》与《论宗教宽容》确立同意授权、分权制衡、政教分离与暴政反抗权，深刻塑造了休谟、法国启蒙运动与现代自由主义。",
+      "scopeNote": "1689 年光荣革命前后洛克集中刊行三部改变西方历史进程的大作：《人类理智论》（署名 1690 年版实于 1689 年底发行，此后历经 1694 年二版增补卷二第 27 章“人格同一性”及 1700 年四版增补“观念联想”与“宗教狂热”）、《政府论》（1689 年匿名出版，实主要撰于 1679–1683 年排斥法案宪政危机之际）及《论宗教宽容》（1689 年以拉丁文匿名印于荷兰，同年由 William Popple 译成英文，后与圣公会牧师 Jonas Proast 论战续写第二、三、四封宽容信）。晚年《基督教的合理性》（1695）与遗著《理解力指导》（1706）延续经验理性的实践探索。",
       "source": "https://plato.stanford.edu/entries/locke/",
+      "additionalSources": [
+        {
+          "label": "SEP · Locke's Political Philosophy",
+          "url": "https://plato.stanford.edu/entries/locke-political/"
+        },
+        {
+          "label": "SEP · Locke on Personal Identity",
+          "url": "https://plato.stanford.edu/entries/locke-personal-identity/"
+        },
+        {
+          "label": "SEP · Locke on Freedom",
+          "url": "https://plato.stanford.edu/entries/locke-freedom/"
+        }
+      ],
+      "corpus": {
+        "note": "《人类理智论》（An Essay Concerning Human Understanding）国际通行 Peter H. Nidditch 编牛津克拉伦登校勘本（1975），按“卷.章.节”标准引证（如 EHU 2.8.8、2.27.9、4.1.2）；《政府论》（Two Treatises of Government）通行 Peter Laslett 编剑桥大学出版社校勘本（1960/1988），分上篇（1T）与下篇（2T）按节号引证；《论宗教宽容》（Epistola de Tolerantia）通行 Raymond Klibansky / J. W. Gough 及 James Tully 校本，多引 Popple 经典英译或 Gough 新译。克拉伦登《洛克全集》（Clarendon Edition）正持续出版。中文通行关文运《人类理解论》、叶启芳/瞿菊农《政府论》及吴云贵《论宗教宽容》。",
+        "references": [
+          {
+            "label": "SEP · John Locke 主条目",
+            "url": "https://plato.stanford.edu/entries/locke/"
+          },
+          {
+            "label": "SEP · Locke's Political Philosophy",
+            "url": "https://plato.stanford.edu/entries/locke-political/"
+          },
+          {
+            "label": "SEP · Locke on Personal Identity",
+            "url": "https://plato.stanford.edu/entries/locke-personal-identity/"
+          },
+          {
+            "label": "Early Modern Texts · Locke 著作全译",
+            "url": "https://www.earlymoderntexts.com/authors/locke"
+          }
+        ]
+      },
       "keywords": [
         "白板说",
         "第一性与第二性",
-        "个体同一性",
-        "自然权利与同意"
+        "人格同一性",
+        "劳动财产权",
+        "同意与宽容"
       ],
       "themes": [
         {
           "id": "locke:theme:tabula-rasa",
-          "title": "批判天赋观念与经验白板说",
-          "guide": "人类心灵原如白纸，一切观念皆源于“感觉”（对外物）与“反省”（对内心活动），由简单观念经组合、比较与抽象构成全部知识大厦。",
+          "title": "批判天赋观念、白板经验与观念工坊",
+          "guide": "并非否定人天生拥有推理能力，而是严厉拆解剑桥柏拉图派与笛卡尔派所宣称的“人出生即刻有明确思辨公理或道德法则”论调：若天赋命题果真印在灵魂中，婴儿与白痴理当毫不知情却能自知便构成矛盾；普遍同意的实践规则亦在跨文化习俗与野蛮恶行面前破产。一切认知材料尽数源于外部“感觉”与内部“反省”提供给心灵白板（tabula rasa）的简单观念，理智再通过组合、关系对照与抽象建造全部观念世界。",
           "workIds": [
-            "locke:work:essay"
+            "locke:work:essay",
+            "locke:work:conduct"
           ]
         },
         {
           "id": "locke:theme:qualities-identity",
-          "title": "第一性与第二性质及人格同一性",
-          "guide": "区分物体固有的广延形状（第一性质）与在心智中引发的色声滋味（第二性质）；打破实体灵魂观，提出“人格同一性系于意识与记忆的延续”。",
+          "title": "微粒性质二分、实体限度与人格同一性",
+          "guide": "依托罗伯特·波义耳微粒机械物理学，切分物体固有不可分的“第一性质”（广延、形状、固体性、运动，观念与之相似）与在心灵中激起色声滋味的“第二性质”（依赖第一性质排列组合产生感觉的能力），并坦承物体深层支撑性质的“实体基质”只是不可知的“我不知为何物”，物质种类的“实在本质”远非人类感官所能穿透。在卷二第 27 章彻底把“人格”（Person）从实体灵魂与生物有机体中解放出来，界定为依靠意识连续性承担过往道德与法律责任的法权主体。",
           "workIds": [
             "locke:work:essay"
           ]
         },
         {
           "id": "locke:theme:property-consent",
-          "title": "自然权利、劳动财产与有限政府",
-          "guide": "不同于霍布斯的战争丛林，自然状态已有自然法与自然权利；人通过劳动把公有自然变为私有财产，设立政府仅受托保护权利，越权则人民有权反抗。",
+          "title": "自然法、劳动财产权但书与信托宪政",
+          "guide": "在《政府论》上篇逐条击碎菲尔默“父权制君权神授论”，下篇划清遵循自然理性法则的“自然状态”与蓄意诉诸暴力的“战争状态”，揭示把全部权力让渡给绝对专制者反而比自然状态更危险。主张人因拥有自身人身，故借劳动把自然界共有资源变为排他财产，受“不腐坏废置”与“留有同样充足之物给他人”（洛克式但书）制约，再因货币协定突破限制而亟需公正裁判；政府本质上仅为“受托人”，实施立法—执行分权，一旦违背信托即归解体，人民有权革命重建。",
           "workIds": [
             "locke:work:two-treatises"
           ]
         },
         {
           "id": "locke:theme:toleration",
-          "title": "政教分离与宗教宽容",
-          "guide": "指出国家权力仅管辖世俗生命与财产安全，外在强制绝不可能产生真诚的内在信仰，从而为现代良心与信仰自由奠基。",
+          "title": "政教划界、良心不可强迫与宽容边界",
+          "guide": "在宗教冲突余波与专制迫害背景下，论证民事国家唯一的合法权限是保全公民生命、自由、健康与外在财物等“世俗利益”（civil interests），而教会纯粹是求取来世救灵的自愿社团。既然真实宗教信仰取决于个人内心真诚确信，国家手中的物理刀剑刑罚在认识论上便根本无能强行制造信仰，只会催生伪善；唯因政治安全考量将宽容边界停在“效忠外国君主权势者”与“无神论誓约可疑者”面前。",
           "workIds": [
             "locke:work:toleration"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "locke:theme:tabula-rasa",
+          "to": "locke:theme:qualities-identity",
+          "label": "表征与界限",
+          "note": "确立感官与反省为一切观念唯一来源后，理所当然须追问观念如何忠实摹写外物（第一/第二性质）、语言为何只能把握名义本质，以及“自我”如何免于虚玄灵魂实体假设。"
+        },
+        {
+          "from": "locke:theme:qualities-identity",
+          "to": "locke:theme:property-consent",
+          "label": "法权主体",
+          "note": "卷二第 27 章确立意识延续负责的“法权人格”（forensic person），第 21 章阐明借悬置欲望审慎行事的自由能力，这正是自然法下拥有财产与缔约建国主体的认识论前提。"
+        },
+        {
+          "from": "locke:theme:property-consent",
+          "to": "locke:theme:toleration",
+          "label": "权力划界",
+          "note": "政府权柄既非神授、亦非无限转让，而仅仅是个人为护卫世俗生命自由与财产订立的“有限信托”，这便从法理根基上剥夺了国家干涉内在信仰的越权借口。"
+        }
+      ],
       "works": [
         {
           "id": "locke:work:essay",
-          "title": "人类理解论",
-          "aliases": [],
-          "year": "1689",
-          "maturity": "guided",
-          "description": "四卷近代经验主义开山巨著，依次批判天赋观念、系统分类经验观念、剖析语言与抽象词，并划定人类知识与概然意见的边界。",
-          "source": "https://socserv.socsci.mcmaster.ca/~econ/ugcm/3ll3/locke/Essay.htm",
-          "readingNote": null,
-          "sections": []
+          "title": "人类理智论",
+          "aliases": [
+            "人类理解论",
+            "An Essay Concerning Human Understanding",
+            "EHU"
+          ],
+          "year": "1689 / 1690",
+          "maturity": "deep",
+          "description": "近代英国经验主义的开山奠基与认识论划界巨著。洛克自称在伟大科学家（波义耳、牛顿等）身旁充当清理哲学概念杂草的“小工”，用四卷宏篇依次摧毁天赋观念独断、绘制经验观念谱系、剖析语言名义本质误区，并冷静划定人类确定知识极度窄小而必须依赖“概然判断”（probability）与宽容审慎前行的现实边界。",
+          "edition": "四卷（1690 初版；1694 二版增 II.27；1700 四版；Nidditch 牛津克拉伦登 1975 校本）",
+          "source": "https://www.earlymoderntexts.com/authors/locke",
+          "catalog": "https://plato.stanford.edu/entries/locke/",
+          "readingNote": {
+            "title": "全书导读：以“认识的限度”替“形而上学独断体系”降温的经验主义清道夫",
+            "summary": "读懂《人类理智论》必须抓住卷一到卷四之间的倒金字塔节奏：前两卷浩浩荡荡建构观念原料库，后两卷却冷静收缩知识版图，为经验科学和道德实践留出清醒的概然空间。",
+            "location": "EHU Books I–IV（Nidditch 1975 校本）",
+            "closeReading": "切忌把洛克简化成几句“白板说”口号：1）他从未主张人心是一块被动死板，只是否认现成知识内容先天固有，反而强调心灵天生自带比较、抽象、悬置欲望等“官能”；2）卷二第 8 章依赖 17 世纪微粒机械假说，第 21 章《论能力》篇幅最长却常被忽略——正是“悬置（suspension）”赋予理性自由空间，第 27 章则用思想实验开创当代分析哲学人格同一性大讨论；3）卷三与卷四颠覆经院与笛卡尔派“自然科学亦能演绎出绝对必然知识”的妄想，指出黄金、橡树微粒实在本质隐而不显，人类只能在语言“名义本质”与观察“概然度”下稳健求知（4.3.6 更敢于悬设“物质或许也能由上帝赋予思维能力”）。",
+            "sources": [
+              {
+                "label": "SEP · John Locke §2–4",
+                "url": "https://plato.stanford.edu/entries/locke/"
+              },
+              {
+                "label": "Early Modern Texts · Essay Book II",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book2.pdf"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "locke:work:essay:sec:book1-2-tabula-rasa",
+              "kind": "chapter",
+              "name": "卷一至卷二第 1–12 章·破斥天赋观念与双源白板",
+              "title": "《人类理智论》卷一至卷二第 1–12 章·破斥天赋观念与双源白板",
+              "location": "EHU 1.2–1.4, 2.1–2.12",
+              "text": "卷一针对当时流行以“天赋真理担保道德与宗教不可质疑”的学院正统发难：先拆穿“全人类普遍同意（如同一律、不矛盾律或不可杀人）”既不能证明天赋（许多命题未受教育亦不识，且有更易解释的学习路径），更在儿童、白痴与部落屠杀现实面前彻底失效（1.2–1.3）；即使连“上帝观念”亦非生来印在人脑而随民族风俗悬殊（1.4）。面对辩护者“所谓天赋只是潜在铭刻，待运用理性后方显露”的退守，洛克犀利回击：凡宣称“某命题已在心中却全然不被知觉”，无异于逻辑自相矛盾（1.2.5）。卷二第 1 章随即提出正面替代架构：心灵最初宛如一张未写任何字迹的“白纸”（white paper），全部观念皆经感觉（对外在可感对象的被动印象）与反省（心灵反观自身知觉、怀疑、意愿等内部运作）进入，再借组合、比较与抽象演化出全部复杂观念（2.2–2.12）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book1.pdf",
+              "readingNote": {
+                "title": "精读要点：洛克究竟在反驳谁，又为什么后来遭到莱布尼茨“大理石”反击？",
+                "summary": "洛克的真正攻击靶子是宣称“出生即已有明确意识命题”（naive innatism）的学说，这也解释了为什么莱布尼茨的“潜在纹理”辩护正中双方概念歧路。",
+                "location": "EHU 1.2.1–28, 1.4, 2.1.1–25",
+                "closeReading": "精读卷一须辨明两个学界公认误区：1）洛克并未如俗见所说只盯着笛卡尔（笛卡尔《评论某个纲领》其实早已声称天赋观念只是“思想自身形成观念的先天潜能”）；洛克在剑桥柏拉图派（如赫伯特、库德沃斯）与英国神学家当中看到的正是试图借“心中现成印刻的原则”来堵住批判审查的“权威懒惰捷径”（1.4.24）；2）洛克自己甚至承认心灵具有天生的知觉、记忆、推理等“官能”（faculties），反对的唯独是“无须经验与意识觉察即现成实存的命题意象”——而这恰巧给 2.1.10“灵魂绝不可能无意识地一直在思考”埋下与莱布尼茨交锋的爆破点。",
+                "sources": [
+                  {
+                    "label": "SEP · John Locke §2–3",
+                    "url": "https://plato.stanford.edu/entries/locke/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Essay Book I",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book1.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "locke:work:essay:sec:book2-ch8-qualities",
+              "kind": "chapter",
+              "name": "卷二第 8 章·第一性质与第二性质二分法",
+              "title": "《人类理智论》卷二第 8 章·第一性质与第二性质二分法",
+              "location": "EHU 2.8.7–26",
+              "text": "第 8 章将波义耳微粒机械哲学翻译为精密认识论（2.8.8 严格区分“观念”是心灵当下感知对象，“性质”则是物体在心中产生特定观念的物理“能力”）。由此划定性质三重格局：第一性质（固体性、广延、形状、运动或静止、数目）乃无论把麦粒碾得多碎都绝不与物体分离的真实内在属性，我们对第一性质的观念“确实像物体自身”；第二性质（颜色、声音、气味、冷热）在物体自身中并不存在任何类似“红色”或“甜味”的东西，仅仅是物体不可见微粒的大小、形状与运动组合激发人类感官产生感觉的能力（2.8.10–15）；另有一类常被略过的第三性质，即物体微粒改变他物可感性质的能力（如火融化蜡，2.8.23）。洛克以著名的“斑岩在暗室失色”、“杏仁捣碎变白变苦”及“左右手分别泡冰水热水再同入温水”（2.8.21）直观论证：若同一盆温水令左手觉热、右手觉凉，冷热便绝不可能是水本身的内在实在性质。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book2.pdf",
+              "readingNote": {
+                "title": "精读要点：“两盆水实验”与“观念只能像观念”之间的哲学漏洞",
+                "summary": "洛克试图用相对性论证证明颜色冷热在心中、形状广延在物体中，却被贝克莱立刻反用：大小和圆方难道不照样随远近视角变化吗？",
+                "location": "EHU 2.8.8–26",
+                "closeReading": "精读 2.8 必须紧盯两处日后掀翻整个英国经验论的裂缝：1）“小麦粒分割论证”（2.8.9）证明固体性、形状在物理尺度上不可或缺，但并未直接证明我们的感官观念“酷似”外物原样；2）“两盆水相对性论证”（2.8.21）逻辑上只针对“随观察者状态变动”的感知，却忽略了“形状大小在显微镜或斜视下同样变动”。贝克莱正是敏锐揪住洛克“只许第一性质享有相似摹写特权、把第二性质推给主观刺激”的双重标准，一举攻破外部物质支架。",
+                "sources": [
+                  {
+                    "label": "SEP · John Locke §3.2",
+                    "url": "https://plato.stanford.edu/entries/locke/"
+                  },
+                  {
+                    "label": "SEP · Locke's Philosophy of Science",
+                    "url": "https://plato.stanford.edu/entries/locke-philosophy-science/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "locke:work:essay:sec:book2-ch21-23-power-substance",
+              "kind": "chapter",
+              "name": "卷二第 21、23 章·“不安”动机、自由悬置与实体基质",
+              "title": "《人类理智论》卷二第 21、23 章·“不安”动机、自由悬置与实体基质",
+              "location": "EHU 2.21, 2.23（兼参 4.3.6）",
+              "text": "全书篇幅最长的第 21 章《论能力》重新定义自由与意志：追问“意志是否自由？”实属范畴错置，正如追问“睡眠是否敏捷、德性是否正方”（2.21.14）——自由与否只属于行动者（person）是否拥有依内心选择去做或不做某事的能力（2.21.8–10，著名“昏睡中被反锁在密室，却恰好甘愿留下陪友人交谈之人”虽自愿却不自由！）。二版修改后，洛克否定传统“理性总追随眼中所见最大善”之说，指出真正直接驱动意志的是当下的“不安”（uneasiness，即匮乏欲望之痛感），唯有通过悬置（suspend）当下冲动以充分权衡长远真善，人方行使理性自主（2.21.47–52）。第 23 章剖析“实体”（substance）：人类看见黄金的黄、重、延展性总伴随出现，因无法想象性质悬空漂浮，只好假定某种支撑它们的未知基底——犹如印度哲人声称大地由大象驮着、大象由大龟驮着，再往下却“不知是什么”（2.23.2：“something I know not what”）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book2.pdf",
+              "readingNote": {
+                "title": "精读要点：锁住房门的“弗兰克福反例先声”与激怒主教的“思维物质”揣测",
+                "summary": "2.21.10 的锁门密室案例不仅预演了当代“弗兰克福式道德责任反例”，洛克对实体基质的怀疑更引出“物质或许也能思想”的爆炸性假说。",
+                "location": "EHU 2.21.8–14, 47–52; 2.23.1–5; 4.3.6",
+                "closeReading": "第 21 与 23 章蕴含两颗震撼哲学史的深水炸弹：1）“锁在房间里甘愿与友人闲谈的人”（2.21.10）证明了自愿行动并不等价于拥有“不做它的能力（自由）”，这整整早于 20 世纪哈里·弗兰克福经典反例近三百年！2）既然无论是物质实体还是精神实体，其内在“基质”都同样晦暗不明（2.23.15–30），洛克遂在 4.3.6 大胆推论：凭人类有限观念，“我们永远无法确定全能上帝是否不能把思维能力直接加诸某些适当配置好的物质系统上”——此语引发伍斯特主教斯蒂林弗利特强烈抗议、更被伏尔泰《哲学通信》第 13 封信大加颂扬。",
+                "sources": [
+                  {
+                    "label": "SEP · Locke on Freedom",
+                    "url": "https://plato.stanford.edu/entries/locke-freedom/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Essay Book II",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book2.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "locke:work:essay:sec:book2-ch27-identity",
+              "kind": "chapter",
+              "name": "卷二第 27 章·物、人与“人格同一性”意识革命",
+              "title": "《人类理智论》卷二第 27 章·物、人与“人格同一性”意识革命",
+              "location": "EHU 2.27.1–29（1694 二版增补）",
+              "text": "第 27 章开创了现代哲学“人格同一性”整个研究领域。洛克首先确立“同一性判准随归类名称而变”：1）物质团块取决于组成粒子的增减；2）生命有机体（橡树、马、生物学意义上的“人” Man）取决于同一连续生命组织对新陈代谢流质粒子的同化；3）人格（Person）则是“一个有理性能思的存在者，能够跨时空意识到自己即是在不同地点反思的同一个自己”（2.27.9）。人之所以在肉身细胞全数替换后依然是同一“人格”，不靠不变的物理身体，也不靠神秘的不可知精神“灵魂实体”（假如我承继了内斯托耳或醒着时的非同一灵魂，只要无意识联结即非同一人；反之，在“王子与鞋匠灵魂/意识互换”思想实验中，携带王子全部记忆意识走进鞋匠躯壳者，在他人眼里仍是鞋匠之人，在自己与上帝末日审判眼里却是同一位王子“人格”，2.27.15–16）。末尾 2.27.26 明确声明“人格是一个法权术语（forensic term）”，专门用于归属过去行为的功过赏罚。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book2.pdf",
+              "readingNote": {
+                "title": "精读要点：从“王子与鞋匠”到托马斯·里德的“老将军悖论”",
+                "summary": "洛克斩断“灵魂实体不朽”与“人格责任同一”的捆绑，却也在记忆连续性与逻辑传递性之间留下了千古悖论。",
+                "location": "EHU 2.27.9–26",
+                "closeReading": "精读 2.27 须直面两重关键交锋：1）“同一人（Man）” vs “同一人格（Person）”（如白天清醒的苏格拉底与夜晚完全失忆梦游的苏格拉底，虽为同一有机体“人”，是否分属两个“人格”？又如醉酒断片犯罪者在人性法上仍受惩，只因世俗法庭无从核实其内心意识断层，2.27.22）；2）托马斯·里德“老将军悖论”（及约瑟夫·巴特勒的循环指责）：设想青年军官记得幼年偷苹果受鞭打（A=B），暮年老将军记得青年立战功却已忘却幼年偷果（B=C）；依洛克字面“能记住才同一”，居然出现 `A=B`、`B=C` 却 `A≠C` 的非传递性荒谬！当代新洛克派（如 Parfit、Shoemaker）遂改以“交叠的因果记忆锁链（psychological continuity）”修补洛克理论。",
+                "sources": [
+                  {
+                    "label": "SEP · Locke on Personal Identity",
+                    "url": "https://plato.stanford.edu/entries/locke-personal-identity/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Essay Book II",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book2.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "locke:work:essay:sec:book3-4-language-knowledge",
+              "kind": "chapter",
+              "name": "卷三至卷四·名义本质、知识三级与概然判断",
+              "title": "《人类理智论》卷三至卷四·名义本质、知识三级与概然判断",
+              "location": "EHU 3.3, 3.6; 4.1–4, 4.11, 4.15–19",
+              "text": "卷三转入近代语言哲学先河，指出“词直接代表说话人心中的观念”（3.2.2），进而以“一般名词指称抽象观念”切入核心分类学革命（3.6）：任何物质的实在本质（real essence，即决定可感性状的深层微观微粒构造）对人类感官几乎完全隐蔽不可知，人类划定“黄金”“水”或“人”的界限，全凭主观汇集主要可感标志拟定出的名义本质（nominal essence）——所以物种边界并非经院幻想的固定不变形式，而是带有实用语言约定成分（3.6.26–39）。卷四将严格知识定义得极窄——仅是对自身观念之间“契合与不契合的直觉知觉”（4.1.2），依次分为绝对自明的直观知识（如白非黑、自我存在）、需借中间观念推证的解证知识（如数学证明与上帝因果论证，4.2 & 4.10），以及极其有限、仅止于当下感觉正在激发外物现实存在的感性知识（4.11）。由于人类对物体微粒本性几乎毫无解证“科学”可言（4.3.26），日常人生与自然研究必须仰赖以过往观察及证人可信度为依据的概然判断（probability，4.15–16），并在 4.18–19 严正要求宗教“信仰”亦需接受理性核验，斥责自诩无需证据直通神意的“狂热”（enthusiasm）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1690book4.pdf",
+              "readingNote": {
+                "title": "精读要点：“理性主义者”式知识定义却推导出“谦卑的经验概然论”",
+                "summary": "极具反讽意味的是，洛克在卷四对“知识”（knowledge）采用比笛卡尔毫不宽松的必然契合标准，从而诚实宣告自然物理学降格为高度概然的信念意见。",
+                "location": "EHU 3.6; 4.1–4, 4.11, 4.15–19",
+                "closeReading": "精读卷三、四可避开两大教科书刻板印象：1）洛克在 4.1 把严格意义上的知识（scientia）限定为“观念之间的确定契合”而非经验归纳，正因我们对黄金的“黄色、延展、溶于王水”彼此何以必连结的微观微粒秘密一无所知（4.3.10–26），自然哲学在洛克眼里几乎成不了一门演绎“科学”；2）对“外部物体实存”（4.11），洛克仅给出实用主义反驳——谁若坚称眼前灼热火炉只是“梦中幻觉”，不妨自己把手伸进火里试试看疼痛是否立竿见影（4.11.8），而“概然度梯度与认知谦卑”则直接铺垫了 4.16 与《论宽容》的理性容忍精神。",
+                "sources": [
+                  {
+                    "label": "SEP · John Locke §4–5",
+                    "url": "https://plato.stanford.edu/entries/locke/"
+                  },
+                  {
+                    "label": "SEP · Locke's Philosophy of Science",
+                    "url": "https://plato.stanford.edu/entries/locke-philosophy-science/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "locke:work:two-treatises",
           "title": "政府论",
-          "aliases": [],
+          "aliases": [
+            "政府论两篇",
+            "Two Treatises of Government"
+          ],
           "year": "1689",
-          "maturity": "guided",
-          "description": "上篇驳斥君权神授论，下篇系统阐发自然状态、劳动财产权、立法权分立、同意理论与人民革命权，直接奠基现代宪政民主。",
-          "source": "https://earlymoderntexts.com/assets/pdfs/locke1689a.pdf",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "现代自由宪政与合法反抗权理论的奠基经典。上篇逐行驳倒罗伯特·菲尔默爵士为绝对王权辩护的《父权论》；下篇从人人平等、理性自然法约束的“自然状态”出发，经由自我所有权与劳动财产权（含著名的“洛克式但书”及货币变革），推导基于自由同意的“受托政府”与分权制衡体系，最终在暴政毁约之际为人民确立“向天呼吁”的革命解散权。",
+          "edition": "上篇 §§1–169 + 下篇 19 章 §§1–243（Laslett 剑桥 1988 校勘本）",
+          "source": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a.pdf",
+          "catalog": "https://plato.stanford.edu/entries/locke-political/",
+          "readingNote": {
+            "title": "全书导读：不是光荣革命后的“事后歌功颂德”，而是危机年间的革命宪政纲领",
+            "summary": "Peter Laslett 考证彻底改写了《政府论》阅读史：它并非为 1688 年光荣革命事后辩护，而是早在 1679–1683 年对抗查理二世专制时便已写就的先发政治宣言。",
+            "location": "1T §§1–169; 2T §§1–243",
+            "closeReading": "把上篇与下篇联合精读，才能领会洛克对两条战线的精准拆解：一方面，上篇迎战君权神授论与父权专制（菲尔默），驳倒“人天生不平等、父亲拥有绝对生死权从而世袭君权”的家长制神话；另一方面，下篇在“无自然统治者”前提下隐蔽而凌厉地直击霍布斯的绝对主权契约（§§19, 90–93, 137）——若把裁判权毫无保留地交到不受约束的绝对君主手中，他与任何臣民之间依旧处于危险的“自然状态”甚至更坏的单方面受虐地位！唯有受托有限、分权制衡且可由人民收回的立宪政府才合乎理性自保。",
+            "sources": [
+              {
+                "label": "SEP · Locke's Political Philosophy §1–5",
+                "url": "https://plato.stanford.edu/entries/locke-political/"
+              },
+              {
+                "label": "Early Modern Texts · Second Treatise",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a.pdf"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "locke:work:two-treatises:sec:first-treatise-filmer",
+              "kind": "chapter",
+              "name": "上篇·驳菲尔默《父权论》与君权神授",
+              "title": "《政府论》上篇·驳菲尔默《父权论》与君权神授",
+              "location": "1T §§1–169（重点 §§1–6, 21–43, 50–106）",
+              "text": "整部上篇几乎是一场极其耐心而辛辣的文本拆迁：17 世纪末英国保皇党奉罗伯特·菲尔默爵士《父权论》（Patriarcha，1680 刊）为圣经，主张自由平等违背《圣经》——因为上帝直接赐予亚当对世间万物及夏娃子孙的绝对父权统治权，现今一切国王均凭世袭长子继承权保有这种不可违抗的神授绝对主权。洛克逐条拆毁菲尔默四重链条：首先上帝《创世纪》将大地赐予“人类全体”（mankind in common）而非亚当一人私产（§29）；其次父母生育子女并非从无中造出灵魂，而是上帝造物之代理，且母权与父权平等分担抚育之责，一俟子女理智成熟即不再受父母专断支配（§§52–67）；再次退一万步即使亚当果真拥有世袭王位，历经数千年战乱改朝换代后世上早已绝无可能指认“哪位君主是亚当正统长子嫡孙”（§§106–126），从而迫使一切合法政治权威必须重归“人民自愿同意”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/locke-political/",
+              "readingNote": {
+                "title": "精读要点：第 1 篇为何绝不是“废话垫脚石”，而是斩断家长制政治的手术刀？",
+                "summary": "当代读者常直接略过上篇直奔下篇，但正是上篇彻底否定了“国家犹如放大版父权家庭”的千古混同，为下篇第 6 章“父权 vs 政治权”奠基。",
+                "location": "1T §§1–43, 52–67, 106–126",
+                "closeReading": "留意上篇第 42 节顺便提出后来与《下篇》第 5 章紧密呼应的“极度困厄救济权”（charity proviso）：正如正义不允许一人在多余富足下坐视兄弟饿死，极度饥饿穷困者对他人的多余物资享有优先求生索取权，绝不能拿财产权去胁迫饥民为奴！同时上篇彻底拆解父权与政治权的混淆：家庭教育旨在帮助未成年人达到能够遵循理性法律的自由成熟期（2T §§55–69），而把成年公民永远当作顺从“臣民婴儿”的君父主义（paternalism）正是专制毒源。",
+                "sources": [
+                  {
+                    "label": "SEP · Locke's Political Philosophy §1–2",
+                    "url": "https://plato.stanford.edu/entries/locke-political/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "locke:work:two-treatises:sec:ch2-4-state-of-nature",
+              "kind": "chapter",
+              "name": "下篇第 2–4 章·自然状态、自然法与战争状态之辨",
+              "title": "《政府论》下篇第 2–4 章·自然状态、自然法与战争状态之辨",
+              "location": "2T §§4–24",
+              "text": "下篇第 2 章以自然平等与理性自由（“完美自由状态，但绝非放任胡作状态”，§4–6）直面霍布斯传统：因为人类同为无限智慧造物主的杰作与财产（“上帝造物论据” workmanship argument，§6），人既无权自杀也无权毁伤他人，受明确理智自然法（尽可能保全自身与全人类）约束。既然自然法要生效而自然状态无世俗长官，人人皆拥有平等的自然法执行权与自然惩罚权（§§7–13，既依比例惩戒罪犯以遏制重犯，又可由受害者索取赔偿）。第 3 章（§§16–21）严厉区分“自然状态”（人们依据理性共处而缺少共同裁判官的状态）与“战争状态”（一方蓄意使用无正当理由强暴企图强加绝对支配，无论发生在荒野还是暴君与臣民之间！）。第 4 章阐述人既不能出卖自己根本无权放弃的生命权而自愿沦为任意被杀之奴（§23），唯有“正义战争中理当一死却暂延刑期的战俘”才构成有限奴役。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a.pdf",
+              "readingNote": {
+                "title": "精读要点：从“上帝造物论证”到对霍布斯的反击及“战争俘虏奴隶论”的历史污点",
+                "summary": "2T §19 直接驳斥霍布斯混同自然状态与战争状态，但第 4 章“战俘奴隶”与洛克参与殖民贸易传记之间的张力亦成为当代后殖民研究焦点。",
+                "location": "2T §§6–14, 16–24, 90–93",
+                "closeReading": "精读第 2–4 章需剖析两处关键辩论：1）洛克凭什么证明自然状态下人人居然有权力惩罚并非侵害自己而是侵害他人的罪犯（2T §§8–9）？他自己亦坦承这在无实证法的背景下“看似一种奇特学说（very strange doctrine）”，其实这是把“国家行使刑事惩罚权的唯一合法源头”倒溯归属于原本每个平等人手里的普遍自然执法权（即日后诺齐克严审的“独立自然惩罚权”）；2）第 4 章第 24 节绝然否决“自愿卖身为奴契约”（因人生命主权属上帝而非己有），却留出“正义战争俘虏”（§23, §85）口子，学界长期辩论这如何折射洛克作为卡罗来纳殖民法起草人与皇家非洲公司股东的历史矛盾。",
+                "sources": [
+                  {
+                    "label": "SEP · Locke's Political Philosophy §2–3",
+                    "url": "https://plato.stanford.edu/entries/locke-political/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Second Treatise ch. 2–4",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "locke:work:two-treatises:sec:ch5-property",
+              "kind": "chapter",
+              "name": "下篇第 5 章·劳动财产权与两项“洛克式但书”",
+              "title": "《政府论》下篇第 5 章·劳动财产权与两项“洛克式但书”",
+              "location": "2T §§25–51",
+              "text": "第 5 章解决一大难题：既然上帝将大地及其果实赐予全人类共有（§25），个人如何能在不经“全人类逐一点头明示同意”的前提下取得排他私有产权（否则人人早已饿死，§28）？洛克在第 27 节给出著名论证：每个人对自己人身拥有所有权（property in his own person），其身体劳动与双手劳作亦属本人所有；当他将自己的劳动“混合”（mixed）入原属公有的橡果或耕地时，便附加上某种属于自己之物从而排斥他人共有权——前提是满足两条关键限定（即“洛克式但书”）：1）不腐坏废置限定（§31，只可取用自己坏前所能享用之数）；2）充足剩余限定（§27 & §33，“至少还留有同样足够多且同样好的东西给其他人”，enough, and as good left in common for others）。随后第 36–43 节补充“劳动创造了事物 99% 乃至 99.9% 的人类实用价值”，第 46–50 节揭示不腐坏的货币之发明与人类默契同意，使人得以合法突破不腐坏上限而不断累积超越日需的广阔田产贫富差异。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a.pdf",
+              "readingNote": {
+                "title": "精读要点：从诺齐克“倒一罐番茄汁进大海”嘲讽，到麦克弗森的“占有性个人主义”批判",
+                "summary": "第 5 章是近代自由主义产权理论乃至社会主义批判共同绕不开的原爆点：劳动混合究竟如何“增值”而非“白白损失劳动”？货币引入后“充足但书”还成立吗？",
+                "location": "2T §§25–51（尤其 §§27, 31, 33, 46–50）",
+                "closeReading": "紧盯围绕第 5 章的两大当代重磅质疑：1）罗伯特·诺齐克《无政府、国家与乌托邦》著名发难：如果我把属于我的一罐番茄汁倒进公海，究竟是我拥有了大海，还是愚蠢地把自己的番茄汁浪费进公海了？对此洛克派辩护认为不能仅靠神秘的“物质混合”隐喻，而需结合 §37–42“劳动创造绝大部分生活资料、使十倍乃至百倍于荒野印第安领地的农田产出养活众人”的效益—应得综合论证；2）C. B. 麦克弗森的马克思主义式重构：敏锐指出洛克借第 47–50 节“货币默许同意”悄然为资本无限累积与雇佣劳动（2T §85 明文提及“自由人暂时出卖劳力换取工资”，§28 甚至说“我的仆人割下的草皮归我财产”！）扫清了最初限制，将有限小农自然产权转化为近代资本主义私有产权证成。",
+                "sources": [
+                  {
+                    "label": "SEP · Locke's Political Philosophy §4",
+                    "url": "https://plato.stanford.edu/entries/locke-political/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Second Treatise ch. 5",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "locke:work:two-treatises:sec:ch7-14-consent-trust",
+              "kind": "chapter",
+              "name": "下篇第 7–14 章·明示/默示同意、信托政府与分权制衡",
+              "title": "《政府论》下篇第 7–14 章·明示/默示同意、信托政府与分权制衡",
+              "location": "2T §§77–168（重点 §§87–99, 119–124, 134–168）",
+              "text": "第 7–9 章阐明人放弃“自然执法权”缔结政治共同体的根本动因：并非为了追求奴隶式的安全，而是为了克服自然状态三大缺陷（缺明确公认的成文法律、缺公正无私的裁判官、缺执行判决的强力，§§124–126），从而更好保全“生命、自由与产业”（合称 Property，§87, §123）。第 8 章处理核心难题“先祖订约如何约束后代？”：划清使人终身成为共同体正式成员的明示同意（§121），与仅仅因占有领土内财产、继承地产乃至“在王国大道上自由行旅”（§119）即负有遵守当地法律义务的默示同意（tacit consent）。第 11–14 章构造宪政架构：政府不是霍布斯式高踞契约之外的绝对主权，而是对人民负有信托责任（fiduciary trust）的代理人；权力划分为最高但仍受自然法与禁止未经同意征税约束的立法权（§§134–142）、常设执行权与处理邦交的对外权（federative，§§143–148），并允许贤明执政者在法律沉默或紧急危机下为公共福祉行使越法权柄——特权（prerogative，§§159–168）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a.pdf",
+              "readingNote": {
+                "title": "精读要点：第 119 节“在公路上行走即算默示同意”为什么令休谟与西蒙斯痛批？",
+                "summary": "洛克的同意理论一旦面对“穷人根本没钱移民搬迁、难道出生留在祖国走在大街上就算‘自愿同意’暴政？”的质问，便瞬间陷入自由主义合法性危机。",
+                "location": "2T §§87–99, 119–123, 131, 134–168",
+                "closeReading": "精读这几章要重点追问三处法理锋芒：1）“默示同意”的极度宽泛滑坡（§119）：休谟在《论原始契约》讽刺道——要求一个不通外语、身无分文的穷苦农夫若不同意本国法律就“离开祖籍航向新大陆”，无异于说船舱里熟睡中被拐上船的人既未跳海淹死便算“自愿同意船长统治”！当代哲学性无政府主义者 A. John Simmons 据此重估“真正的自愿同意在现实中近乎不存在”；2）“信托”（Trust）优于“双边契约”的英国法智慧：因为人民与政府之间不是平起平坐的契约两造，而是信托委托人（人民）与受托人（立法/行政机关），受托人无权单方面宣称“我有权毁约”，人民却随时保有最终监督资格；3）“特权”（§160–168）的永久风险：谁来裁决行政首脑越法行事究竟是在救灾护民还是在滥权僭越？洛克老实承认此间在人间已无更高常设法官，只能诉诸人民的终极判断（§168）。",
+                "sources": [
+                  {
+                    "label": "SEP · Locke's Political Philosophy §5–6",
+                    "url": "https://plato.stanford.edu/entries/locke-political/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Second Treatise ch. 7–13",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a_2.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "locke:work:two-treatises:sec:ch18-19-resistance",
+              "kind": "chapter",
+              "name": "下篇第 18–19 章·篡夺、暴政与“向天呼吁”革命权",
+              "title": "《政府论》下篇第 18–19 章·篡夺、暴政与“向天呼吁”革命权",
+              "location": "2T §§199–243",
+              "text": "最后两章正面捍卫宪法失效后的人民反抗革命权。第 18 章精辟定义“暴政是超越法律权利的权力行使”——“哪里没有法律，暴政就在哪里开始”（§202）。第 19 章严格区分“社会解体”（几乎只因外来强敌彻底征服、共同体崩碎）与“政府解体”（立法机构被任意篡改废弛，或君主与立法机关背叛人民信托企图攫取臣民生命、自由与财产为己私欲奴役，§§211–222）。面对“赋予人民反抗权岂不是天天鼓励暴徒内战？”的传统恐惧（如霍布斯所忧），洛克在第 223–230 节作出两层漂亮防线：1）人类本性具有极其迟钝稳健的忍耐惯性，除非长年累月反复目睹一贯蓄意的暴政图谋，民众绝不会为几件偶发错案轻易揭竿；2）真正制造叛乱（rebellion）的罪魁祸首绝非起来自卫的人民，而是率先诉诸强力推翻法律信托的暴君本人（§226–227）——人民不过是驱逐在自己身上发动战争状态的侵略者。当人间再无共同裁判时，人民唯有效法《旧约》耶弗他故事“向天呼吁”（Appeal to Heaven，§242），收回一切最初托付出去的政治权力。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a_3.pdf",
+              "readingNote": {
+                "title": "精读要点：“向天呼吁”并非神权狂热，而是“人民作为最终裁判主权者”的法理声明",
+                "summary": "在“政府解体后社会依然存续”这一精妙区分中，洛克彻底打破了霍布斯“废除主权者必当即跌回无政府食人丛林”的恐吓。",
+                "location": "2T §§199–243（重点 §§211, 222–230, 240–243）",
+                "closeReading": "比较第 19 章与霍布斯《利维坦》第 18 章，立即看清自由宪政是如何突围的：1）在霍布斯那里，主权者一倒，“人民”便立刻溃散回孤立恐惧的“散众”；洛克却在 §211 与 §243 确立“两阶段社会”结构——哪怕政府机制（Trustees）因严重违信而解体，经过第一重社会契约组成的公民社会共同体（Community）依然完好屹立，随时有权重新托付新的立法机关！2）第 240–242 节反问：“谁来做君主与民众之间的裁判？”答案斩钉截铁：“人民应当做裁判（The People shall be Judge）”——因为“向天呼吁”在自然法与宪政史上意味着每个人良知对上帝负责而甘冒战火承担道德抉择，这段文字后来几乎逐字回响在 1776 年美国《独立宣言》当中。",
+                "sources": [
+                  {
+                    "label": "SEP · Locke's Political Philosophy §7",
+                    "url": "https://plato.stanford.edu/entries/locke-political/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Second Treatise ch. 14–19",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1689a.pdf"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "locke:work:toleration",
           "title": "论宗教宽容",
-          "aliases": [],
+          "aliases": [
+            "Epistola de Tolerantia",
+            "A Letter Concerning Toleration",
+            "宗教宽容信"
+          ],
           "year": "1689",
+          "maturity": "deep",
+          "description": "17 世纪宗教迫害血雨腥风中脱颖而出的自由良心宣言。洛克以世俗国家职能限度、信念非意志强力可控以及教会自愿社团本质三重论证，划清政教边界，直面并击碎奥古斯丁以降“强迫他们进来”的温和或暴力迫害神学，同时折射出早期自由主义在天主教与无神论问题上的历史限度。",
+          "edition": "拉丁文原版及 William Popple 1689 英译本（Tully / Goldie 校本）",
+          "source": "https://www.earlymoderntexts.com/assets/pdfs/locke1689b.pdf",
+          "catalog": "https://plato.stanford.edu/entries/locke/",
+          "readingNote": {
+            "title": "全书导读：不是建立在宗教怀疑论上的敷衍妥协，而是来自政治认识论的严密划界",
+            "summary": "洛克自己恰是一位虔诚新教徒——他辩护宽容的根基不是“宗教都无所谓”，而是证明“强迫不仅违背基督仁爱，更在心理学和政体职能上根本办不到”。",
+            "location": "Epistola de Tolerantia（1689）",
+            "closeReading": "注意 1689 年《论宗教宽容》与早期 1660 年《政府两论手稿》之间洛克思想的剧烈转向：青年洛克在英国复辟初期曾一度主张官长有权管控无害礼仪以保社会秩序，但在亲历荷兰流亡、法王路易十四废除《南特敕令》迫害胡格诺派之后，他彻底铸就“世俗国家与灵魂救赎绝不兼容”的双轨论证。后续 Jonas Proast 敏锐抓住了洛克“强力虽不能直接改变思想，难道不能通过惩罚逼人‘认真看书思考’从而间接促使归信吗？”的反驳，逼得洛克在《第二、三宽容信》进一步补充：没有任何世俗长官比普通人自己拥有更可靠的真理特权。",
+            "sources": [
+              {
+                "label": "SEP · John Locke §5",
+                "url": "https://plato.stanford.edu/entries/locke/"
+              },
+              {
+                "label": "Early Modern Texts · Toleration",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1689b.pdf"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "locke:work:toleration:sec:church-state",
+              "kind": "chapter",
+              "name": "主干论证·政教分离与“刀剑无能制造信仰”",
+              "title": "《论宗教宽容》主干论证·政教分离与“刀剑无能制造信仰”",
+              "location": "Letter Concerning Toleration（前半至中段）",
+              "text": "全书开篇首先指出宽容乃是真正基督教精神的首要标记，随后以三层严密论证彻底切割政治共同体与教会组织：第一，职能二分：国家（Commonwealth）专为保全增进生命、自由、身体不受痛及土地金钱房屋等外在世俗利益而设立，官长绝无管辖或“拯救灵魂”之委托；而教会（Church）纯粹是一个自由自愿聚集在一起、依己认为上帝悦纳的方式公开礼拜以求永生的社团，除劝诫与最高止于“开除教籍”之外不得动用任何暴力或剥夺民事权利。第二，认识论—信念非自愿论据：民事权力的唯一工具是外在强力与没收监禁，但真实信仰本质上取决于内心理智确信——纵使监禁鞭挞能逼出口头上唯唯诺诺的誓言，却绝不可能叫人不顾眼前证据去真心相信某种教义；虚假的装腔作势反而是上帝最痛恨的罪愆。第三，哪怕真有唯一正统真教会，全人类君主意见互异、各自偏信，若准许“掌握真信仰的官长用刀剑开道”，天下正教徒反倒必在多数异教徒国王手里惨遭屠灭！",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1689b.pdf",
+              "readingNote": {
+                "title": "精读要点：从杰里米·沃尔德伦对“强力间接奏效”的批评看洛克后期的补强",
+                "summary": "当代法哲学家沃尔德伦指出，仅凭“信念不能靠意志直接命令”不足以完全驳倒审慎迫害者——因为审慎迫害者试图通过查封异端书籍、强迫听道来改变你的“证据接触环境”。",
+                "location": "Letter Concerning Toleration（政教定义与强力无效段落）",
+                "closeReading": "正是这一“间接强迫难题”（indirect compulsion，最早由牛津牧师 Jonas Proast 在 1690 年向洛克提出）构成了宽容哲学史上最精彩的攻防：在《第一宽容信》中，洛克偏重“信念不受直接暴力命令”和“世俗官长本无此委托授权”；面对 Proast“只要轻微惩罚逼迫懒惰异端者坐下来好好听取正统教导便可救其灵魂”的狡猾辩词，洛克在续信中转而祭出更深刻的认识论平等——即使正统确实只有一条，没有任何受过世俗任命的国王比平头百姓更保证选对宗派（奥斯曼苏丹、法王路易与英王各自的国教彼此互斥），故把救灵裁决权交给强力机器在期望风险上永远弊大于利。",
+                "sources": [
+                  {
+                    "label": "SEP · John Locke §5",
+                    "url": "https://plato.stanford.edu/entries/locke/"
+                  },
+                  {
+                    "label": "SEP · Toleration",
+                    "url": "https://plato.stanford.edu/entries/toleration/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "locke:work:toleration:sec:limits-exceptions",
+              "kind": "chapter",
+              "name": "结尾部分·世俗界限、宽容例外与良心抗命",
+              "title": "《论宗教宽容》结尾部分·世俗界限、宽容例外与良心抗命",
+              "location": "Letter Concerning Toleration（后半至末尾）",
+              "text": "确定政教分离后，洛克进而厘清“无害礼拜 vs 民事违法”之界线：凡在世俗日常中被民事法律准许的行动（如杀牛献祭、以水洁净或饮面包葡萄酒），绝不能仅仅因为出现在宗教礼拜中便遭禁止；反之，若某教派礼仪涉及杀婴献祭等违背刑法与他人生存权之举，官长理应依法取缔——不是因其宗教错误，而是因其侵犯他人世俗权益。随后洛克划定几项历史争议极大的宽容排除项：不宽容自身教义煽动违背民事义务或“只对教友守信、不宽容他人”的宗派，不宽容借入教而将效忠转移给外国政治君主者（暗指当时效忠教皇治外政治权的罗马天主教徒），以及绝对不宽容无神论者（声称“誓约、契约与信义乃人类社会纽带，否认上帝者便已拔除这一切依托”）。最后回答若官长公然下令违背公民良心信念该如何处之：个人应当遵循内在良心而宁可和平承受非法世俗惩罚（除非强暴危及社会整体信托而触发抗暴）。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/locke1689b.pdf",
+              "readingNote": {
+                "title": "精读要点：从洛克排除“天主教与无神论者”到罗尔斯“政治自由主义”的世纪跨越",
+                "summary": "洛克的排除条款暴露了 17 世纪自然神学道德基石的历史限制，却也奠定了现代宪政“世俗公共中立”与“良心不合作”的基本语法。",
+                "location": "Letter Concerning Toleration（末尾三分之一）",
+                "closeReading": "对比洛克这几项排除项与现代自由主义演进极具启发：1）对天主教的戒心在 1689 年英吉利语境下实属政治主权效忠忧虑（教皇当时声称有权废黜异教徒国王并豁免臣民效忠誓言），因此一旦天主教徒宣誓放弃政治服从教皇世俗权，亦应获得宽容；2）把无神论排除出宽容则反映洛克即便在政治哲学中也从未完全世俗化（在《政府论》2T §6 与《宽容信》中，人权敬畏与契约神圣性归根结底仍锚定在上帝奖惩之上）。直到伏尔泰、密尔与罗尔斯，才一步步把宽容扩大为不依赖神学前提的独立“重叠共识”。",
+                "sources": [
+                  {
+                    "label": "SEP · Toleration",
+                    "url": "https://plato.stanford.edu/entries/toleration/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Toleration",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/locke1689b.pdf"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "locke:work:conduct",
+          "title": "理解力指导",
+          "aliases": [
+            "Of the Conduct of the Understanding"
+          ],
+          "year": "1706（身后出版）",
           "maturity": "guided",
-          "description": "以清晰有力的世俗政治论证划清教会与国家权限，成为现代宽容理念的里程碑文献。",
-          "source": "https://earlymoderntexts.com/assets/pdfs/locke1689b.pdf",
+          "description": "洛克原拟作为《人类理智论》四版增补长章而未竟、死后独立出版的方法论与认知德性指南。全面诊断偏见、党同伐异、懒于查证证据等认识病症，号召以清醒自制与博雅阅读锻炼理性判断习惯，是西方批判性思维教育的早期典范。",
+          "edition": "45 节（1706 身后初刊）",
+          "source": "https://www.earlymoderntexts.com/assets/pdfs/locke1706.pdf",
           "readingNote": null,
           "sections": []
         }
@@ -13277,43 +14943,470 @@ window.philosophyAtlasData = {
       "dates": "1623–1662",
       "era": "modern",
       "domain": "religion",
-      "maturity": "catalog",
-      "summary": "集数学家、物理学家与深刻宗教哲学家于一身的近代奇才。帕斯卡既深谙科学几何理性之威力，又洞悉其面对人生意义与无限宇宙时的无力，在《思想录》中以“能思想的芦苇”、“心灵有理性所不知的理由”与“赌注论证”震撼后世。",
+      "maturity": "deep",
+      "summary": "集射影几何天才、流体静力学先驱、概率论鼻祖与深邃宗教哲人于一身的近代奇才。帕斯卡在 1654 年“火之夜”皈依后投身波尔罗亚尔詹森派思想战线：他比谁都清楚科学几何演绎的辉煌威力，却更锋利地戳破笛卡尔“轻弹世界即罢手”的哲学神幻想与人借“消遣”逃避死亡虚无的自欺，在未竟遗稿《思想录》中以“两重无限深渊”“思想的芦苇”“心有理性所不知的理由”“敏锐精神”与“帕斯卡赌注”决策论，开启法国存在反思先河。",
+      "scopeNote": "帕斯卡极短一生留下三类截然不同却彼此呼应的文本形态：1）生前化名“路易·德·蒙塔尔特”公开连载的 18 封《致外省人信》（1656–1657），以锋利喜剧讽刺重塑法语散文并痛击耶稣会道德决疑术；2）生前未刊而奠定认识论的方法论断简——与波尔罗亚尔神师对谈的《与萨西先生谈爱比克泰德和蒙田》（约 1655，1728 刊）及《论几何学精神与说服艺术》（约 1655–1658）；3）1662 年去世后遗留、原拟写成《基督教护教学》的近千张散碎手稿与 27 个穿线卷宗（liasses），1670 年由友人删改首刊即举世闻名的《思想录》（Pensées）。",
       "source": "https://plato.stanford.edu/entries/pascal/",
+      "additionalSources": [
+        {
+          "label": "SEP · Pascal's Wager",
+          "url": "https://plato.stanford.edu/entries/pascal-wager/"
+        }
+      ],
+      "corpus": {
+        "note": "阅读《思想录》必须极其留心其遗稿整理史：帕斯卡亲手把部分稿纸穿线分成 27 个有标题卷宗（liasses），其余散落在未归档杂稿中，因此不同编者重排导致编号体系迥异，当代学术引证通行并标三套标准编号：1）Léon Brunschvicg 版（1897，简引 B，按主题重组，经典何兆武中译本即据 B 版，如赌注 B 233、思想的芦苇 B 347）；2）Louis Lafuma 版（1951/1963，简引 L，依手稿第一抄本复原帕斯卡 27 卷宗原序，如赌注 L 418、消遣 L 136、两无限 L 199）；3）Philippe Sellier 版（1976/1991，简引 S，依第二抄本进一步精校）。《全集》法文标准版为 Jean Mesnard 本与 Michel Le Guern 七星文库本（Pléiade）。",
+        "references": [
+          {
+            "label": "SEP · Blaise Pascal 主条目",
+            "url": "https://plato.stanford.edu/entries/pascal/"
+          },
+          {
+            "label": "SEP · Pascal's Wager",
+            "url": "https://plato.stanford.edu/entries/pascal-wager/"
+          },
+          {
+            "label": "Pensées de Pascal · 法文批判电子版与卷宗对照库",
+            "url": "https://www.penseesdepascal.fr/General/TDM.php"
+          },
+          {
+            "label": "Project Gutenberg · Pascal's Pensées (Trotter 英译)",
+            "url": "https://www.gutenberg.org/ebooks/18269"
+          }
+        ]
+      },
       "keywords": [
         "思想的芦苇",
-        "几何与直觉精神",
-        "帕斯卡赌注"
+        "几何与敏锐精神",
+        "帕斯卡赌注",
+        "消遣心理学",
+        "三重秩序"
       ],
       "themes": [
         {
           "id": "pascal:theme:human-finitude",
-          "title": "人的有限、伟大与“思想的芦苇”",
-          "guide": "人置身无穷大与无穷小两个深渊之间，脆弱如一根芦苇，却因能够自觉意识到自身的渺小与死亡而拥有超越整个物质宇宙的尊严。",
+          "title": "两重深渊、消遣逃避与“思想的芦苇”",
+          "guide": "人既非天使也非野兽，悬置在无穷大宇宙与无穷小微尘两重深渊之间（L 199 / B 72）：既因无法承受独自静坐房中直面死亡与内在虚无而终日投身“消遣”（追逐兔子胜过得到兔子本身，L 136 / B 139），又因脆弱如一根苇草却能够“自觉意识到自己会死”而高出于盲目碾碎他的整个宇宙（L 113, 200 / B 347–348）。以此双面透视揭穿斯多葛式自负伟大（爱比克泰德）与怀疑派犬儒绝望（蒙田）各执半边真理的困境。",
+          "workIds": [
+            "pascal:work:pensees",
+            "pascal:work:entretien-sacy"
+          ]
+        },
+        {
+          "id": "pascal:theme:political-custom",
+          "title": "欺骗想象力、正义习俗与“效果之理”",
+          "guide": "在政治与社会批判中延续蒙田并深层翻转之：理性根本抗衡不了名为“想象力”的欺骗大师——法官红袍、博士方帽与钟鼓排场构筑了世俗威严（L 44 / B 82）；正义竟随比利牛斯山此岸彼岸与河流界线而易，由于人类无力使真正正义强大起来，只好把“强大到无可撼动之物包装为正义”（L 103 / B 298）。然而在“效果之理”（L 80–104）辩证考察中，表面盲从长袍习俗的平民反倒在不自知中维护了避免内战屠杀的公共和平底线。",
           "workIds": [
             "pascal:work:pensees"
           ]
         },
         {
           "id": "pascal:theme:heart-wager",
-          "title": "几何精神、心灵直觉与帕斯卡赌注",
-          "guide": "区分推理性的“几何精神”与把握第一原理的“敏感/心灵直觉”；在理性无法演绎证明上帝之处，运用概率决策论提出著名的“帕斯卡赌注”。",
+          "title": "两种精神、“心有其理”与帕斯卡赌注",
+          "guide": "严格区隔按少数显豁公理逐级推演的“几何精神”与一眼穿透无数微茫生活原理的“敏锐精神”（L 512 / B 1），指出就连几何学自身最底层的空间、时间与维度第一原理亦无法靠三段论演绎证明，只能仰仗名为“心”（le cœur）的直接直觉领会（L 110 / B 282）。既然理论理性在“上帝存在与否”的深渊前毫无裁决把握，遂开创现代概率决策论，提出“帕斯卡赌注”（L 418 / B 233）：面对无限永恒福乐回报，任何理性赌徒都必须押注上帝存在，并借外在礼仪习惯驯服叛逆的身体“自动机”。",
           "workIds": [
+            "pascal:work:esprit-geometrique",
             "pascal:work:pensees"
+          ]
+        },
+        {
+          "id": "pascal:theme:three-orders",
+          "title": "三重不可通约秩序、隐秘之神与决疑术批判",
+          "guide": "将实在存在切分为彼此隔绝着无限距离的三重秩序——肉体权力秩序（帝王将相与富豪）、精神理智秩序（阿基米德与学者天才）及超越前两者无限之无限倍的仁爱圣洁秩序（基督与圣徒，L 308 / B 793）。据此断然拒绝笛卡尔仅仅用来“轻弹宇宙一指启动物理规律”的“哲学家和学者之上帝”，回归受难奥秘中“隐秘的上帝”（Deus absconditus），并在《致外省人信》里以波尔罗亚尔詹森派严正道德观痛斥耶稣会“或然主义”决疑术腐化良心。",
+          "workIds": [
+            "pascal:work:pensees",
+            "pascal:work:provincial-letters"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "pascal:theme:human-finitude",
+          "to": "pascal:theme:political-custom",
+          "label": "社会投射",
+          "note": "人在内心深渊面前的虚荣焦虑与“想象力之欺骗”，在世俗社会结构中固化为红袍礼制、“强力假充正义”及“效果之理”的权力剧场。"
+        },
+        {
+          "from": "pascal:theme:human-finitude",
+          "to": "pascal:theme:heart-wager",
+          "label": "理性受挫",
+          "note": "揭示了有限理性在无限面前既无力为自身安顿意义、亦不能单靠演绎证明基础公理后，思想遂由几何论证转向“敏锐精神”“心之直觉”与赌注决策。"
+        },
+        {
+          "from": "pascal:theme:heart-wager",
+          "to": "pascal:theme:three-orders",
+          "label": "秩序跃迁",
+          "note": "赌注只能靠概率算计和习惯驯化打破无神论者的顽固傲慢，真正的信心却绝非数学推算，而唯有跨入高出精神秩序无限之无限倍的“仁爱秩序”与神圣恩典方能赐予。"
+        }
+      ],
       "works": [
         {
           "id": "pascal:work:pensees",
           "title": "思想录",
-          "aliases": [],
+          "aliases": [
+            "Pensées",
+            "思想录：关于宗教及其他若干主题的思想"
+          ],
           "year": "1670（身后编定）",
+          "maturity": "deep",
+          "description": "西方思想史上最撼人心魄的未竟护教断简巨著。1662 年帕斯卡早逝后留下的大量长短札记与剪贴纸捆，原本旨在说服当时傲慢冷漠的巴黎自由思想家（libertins）认清人类处境之荒诞与两面撕裂，先拆解其“消遣麻痹”与哲人独断幻象，再迫使之直面“无限—虚无”赌注与《圣经》隐秘之神；因残片锋利如刃、文风兼备数理精确与诗人颤栗，深刻重塑了伏尔泰、克尔凯郭尔与尼采。",
+          "edition": "未竟遗稿（1670 波尔罗亚尔初版；Brunschvicg B / Lafuma L / Sellier S 三大编号体系）",
+          "source": "https://www.penseesdepascal.fr/General/TDM.php",
+          "catalog": "https://www.gutenberg.org/ebooks/18269",
+          "readingNote": {
+            "title": "全书导读：读《思想录》绝不能只背名言警句，必须恢复它“先打破麻木、再逼向决断”的护教路线图",
+            "summary": "帕斯卡生前曾亲手把 27 卷宗穿线归档（Lafuma / Sellier 版复原此序）：前十余捆全是直击世俗人性的“无神人类之悲惨与伟大”，后十余捆方才进入犹太—基督教预象与神圣恩典。",
+            "location": "Pensées（Lafuma 27 卷宗及未归档散稿；并列 L / S / B 编号）",
+            "closeReading": "理解《思想录》的现代阅读钥匙由 Louis Lafuma 考证确立：1）必须区分帕斯卡本人的“哲学战略阶段”——在第一阶段（《虚荣》《悲惨》《无聊》《效果之理》《伟大》《矛盾》《消遣》），帕斯卡刻意不急着引用《圣经》神迹，而是站在无神赌徒的世俗经验立场，借助蒙田与科学无限观把他一步步逼进“人既尊贵得不像野兽、又败坏得绝不自足的怪物（monstre incompréhensible）”之绝境；2）正因是未完稿，许多惊世片段（如 L 418 赌注正面反面密密麻麻涂满天边纸角）正保留了帕斯卡一边替无神论对手写尖锐反驳、一边自我推演的思想现场。",
+            "sources": [
+              {
+                "label": "SEP · Blaise Pascal §3–5",
+                "url": "https://plato.stanford.edu/entries/pascal/"
+              },
+              {
+                "label": "Pensées de Pascal · 27 卷宗总目录",
+                "url": "https://www.penseesdepascal.fr/General/TDM.php"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "pascal:work:pensees:sec:disproportion-reed",
+              "kind": "chapter",
+              "name": "两重无限、伟大悲惨与“思想的芦苇”",
+              "title": "《思想录》两重无限、伟大悲惨与“思想的芦苇”",
+              "location": "L 199 / S 230 / B 72；L 113 / S 145 / B 348；L 200 / S 231 / B 347；L 131 / S 164 / B 434",
+              "text": "在《人的不对称》（L 199 / B 72）宏篇中，帕斯卡令读者凝视大自然在两个方向展现的恐怖无限：一边是整个可见太阳系在无限虚空中渺如一粒尘点，另一边则是一只微小螨虫体内依然藏着无穷可分的血管血液与原子宇宙；人类被孤零零抛在“虚无与一切”之间，既看不穿万物始端也望不到尽头（“相对于无限是虚无，相对于虚无是全有，乃无与有之间的中点”），这直接宣告笛卡尔凭借第一原理建构无所不知物理学“哲学之树”的妄想破产。紧接在“矛盾与伟大”卷宗中，帕斯卡以辩证张力剖析人性二重性：斯多葛派（爱比克泰德）仅见人之高贵而陷入傲慢，皮浪怀疑派（蒙田）仅见人之荒诞而陷于堕落（L 131 / B 434）。最终凝铸出千古名喻“思想的芦苇”（L 200 / B 347 & L 113 / B 348）：“人不过是一根芦苇，自然界最脆弱的东西，但他是一根能思想的芦苇”——即便宇宙降下暴风雪或一滴水珠便可轻取其性命，人却仍比宇宙高贵，因为“人知道自己要死，而宇宙对此一无所知”；人的全部尊严既非出于占领无限空间，全系于“好好思想”。",
+              "editorialPassage": true,
+              "reference": "https://www.penseesdepascal.fr/Transition/Transition1-moderne.php",
+              "readingNote": {
+                "title": "精读要点：从“人的悲惨正好证明他的伟大”看帕斯卡的悖论人类学",
+                "summary": "一棵被砍倒的树从不抱怨自己失去王位，唯有被罢黜的国王才懂得痛哭自己的悲惨——人对空虚的痛苦恰恰折射出原本高贵的尺度。",
+                "location": "L 113–117, L 131, L 199–200（对应 B 72, 347–348, 397–409, 434）",
+                "closeReading": "精读这一组核心札记要紧扣“悲惨与伟大相互缠绕”的辩证逻辑：1）帕斯卡在 L 114 / B 397 说“人的伟大就在于他认识自己的可悲；一棵树并不认识自己的可悲”，在 L 116 / B 398 接道“没有哪位被废黜的国王不觉得沦为平民是可悲的”；这绝非轻视理性的蒙昧反智主义，恰恰相反，“好好思想”正是伦理与自我觉醒的起跑线；2）尤其留意 L 199 末尾专门敲打笛卡尔：“既然连单一物体都由‘精神与物体’这一奇异混合物（人自己！）无法看透，怎么敢狂言去定义纯物质与纯精神之本性并撰写《世界论》和《哲学原理》？”",
+                "sources": [
+                  {
+                    "label": "SEP · Blaise Pascal §3–4",
+                    "url": "https://plato.stanford.edu/entries/pascal/"
+                  },
+                  {
+                    "label": "Pensées de Pascal · Transition (L 199–200)",
+                    "url": "https://www.penseesdepascal.fr/Transition/Transition1-moderne.php"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "pascal:work:pensees:sec:divertissement-imagination",
+              "kind": "chapter",
+              "name": "消遣心理学与“欺骗大师”想象力",
+              "title": "《思想录》消遣心理学与“欺骗大师”想象力",
+              "location": "L 136 / S 168 / B 139；L 44 / S 78 / B 82；L 139 / S 171 / B 143",
+              "text": "在整卷《消遣》（Divertissement）及招牌长段 L 136 / B 139 中，帕斯卡刻下震撼近代精神分析与存在主义的诊断：“人类全部的不幸仅仅源于一件事——不知道如何安静地待在一间屋子里。”无论是身居高位的国王还是普通绅士，一旦独自清闲静坐、没有任何战争政事或牌局噪音分心，死亡的必然性、内心的荒芜空虚与无可逃避的无聊（ennui）便即刻袭来；于是人宁可去冒寒追猎一只白送给他反倒不肯要的野兔、或在台球赌桌前撕心裂肺，只因为人真正渴望的从来不是猎物本身，而是喧嚣追逐的过程将意识从直面自身必死处境中“转移开去”（se divertir）。与此同时，《虚荣》与《想象力》（L 44 / B 82）毫不留情拆穿“理性主宰人”的启蒙幻觉：想象力这位“傲慢而强横的欺骗大师”专门把假当真——它给医生披上袍服、给法官戴上红袍与白鼬皮领，若不是这些戏剧排场吓住观众想象，再高明的理性判词亦立刻滑稽失灵。",
+              "editorialPassage": true,
+              "reference": "https://www.penseesdepascal.fr/Divertissement/Divertissement5-moderne.php",
+              "readingNote": {
+                "title": "精读要点：“消遣（Divertissement）”并非现代休闲娱乐，而是人类躲避“死亡凝视”的心理防御机制",
+                "summary": "法文 divertir 词源意为“转向、引开注意力”——帕斯卡不仅剖析赌博打猎，更把建功立业、数学钻研与战争征服都诊断为高级消遣。",
+                "location": "L 44 / B 82；L 132–139 / B 139–143；L 414 / B 171",
+                "closeReading": "对照 L 136（国王若没有消遣陪伴反而比拥有消遣的臣民更惨）与海德格尔《存在与时间》的“沉沦常人（Das Man）避开向死而生焦虑”，立即惊叹帕斯卡三百年前的深邃穿透力：人自相矛盾地以为“打完这场仗、赢完这局棋我就能歇下来享受安宁”（L 136），殊不知一旦真的得到那份绝对静止的“安宁”，恰恰因为无事可做而再度陷入窒息焦灼！连失去独子悲痛欲绝的父亲（L 139），一头扎进野猪狩猎或琐碎官司反而瞬间忘记悲伤——“消遣安慰我们的悲惨，但它本身恰恰是人类最大的悲惨”（L 414 / B 171），因为它让人麻醉到忘记寻问“自己究竟为何而生”。",
+                "sources": [
+                  {
+                    "label": "SEP · Blaise Pascal §4",
+                    "url": "https://plato.stanford.edu/entries/pascal/"
+                  },
+                  {
+                    "label": "Pensées de Pascal · Divertissement (L 136)",
+                    "url": "https://www.penseesdepascal.fr/Divertissement/Divertissement5-moderne.php"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "pascal:work:pensees:sec:justice-reasons-effects",
+              "kind": "chapter",
+              "name": "习俗、强力与“效果之理”政治辩证",
+              "title": "《思想录》习俗、强力与“效果之理”政治辩证",
+              "location": "L 60 / S 94 / B 294；L 80–104 / S 115–139 / B 297–331（重点 L 90, L 103 / B 298）",
+              "text": "承接并深化蒙田怀疑论对“自然法永恒一致”的嘲讽，L 60 / B 294 感叹世间若真存在永恒自然正义，理当如太阳般普照各国，如今却是“一条江河定出界限！比利牛斯山此岸是真理，彼岸便成谬误！”谁追查法律到底层最初根源（“法律只是因为是法律才被服从”，非因它自身正义），谁便随时可能掀翻国家根基（L 60）。紧接着在 L 103 / B 298 写下政治哲学史上最冷峻的格言：“没有强力的正义无能为力，没有正义的强力残暴专横……既然人们无法使正义变得强大，只好把强力装扮成正义。”然而令人拍案叫绝的是帕斯卡绝不止步于左翼揭露或犬儒嘲讽——在《效果之理》卷宗（L 80–104，尤见 L 90 / B 337“思维的渐次反转”）中他完成三次辩证翻转：愚妄民众尊敬贵族与红袍只因盲信高贵血统（错在理由、对在维护秩序结果）；“半吊子聪明人”（demi-habiles）自鸣得意戳穿那全属瞎扯并煽动造反；真正清醒的哲人（habiles）洞穿一切世俗等级并无本质价值，却“心中另有深意（pensée de derrière）地用民众的语言顺从法律”，只因世上最致命之祸便是挑起内战！",
+              "editorialPassage": true,
+              "reference": "https://www.penseesdepascal.fr/Raisons/Raisons.php",
+              "readingNote": {
+                "title": "精读要点：从“强力假充正义（B 298）”到“心里存着后手念头（pensée de derrière）”的双重政治现实主义",
+                "summary": "帕斯卡既像拉布吕耶尔和马克思一样狠辣撕开了法律阶级神话，又在防备宗教内战这一点上表现出近乎霍布斯式的冷峻和平保守主义。",
+                "location": "L 60 / B 294；L 80–104 / B 298–337",
+                "closeReading": "L 90 / B 337 的“民众 → 半吊子聪明人 → 智者 → 真基督徒”四阶反转（gradation）是帕斯卡社会哲学最精密的思维体操：1）半吊子知识分子（自由派启蒙者）最危险，因为他们有本事看破长子继承制和皇室礼仪纯属“荒唐风俗”，却拿不出替代强力共识的方案，只会引发流血内乱；2）真智者（habiles）清楚“只靠拳头和习俗确立优先次序（让显贵者先行）在荒谬人类中反而是唯一能客观避免互相拔剑决斗的明确规则”（L 81 / B 320），于是表面恭敬顺从，心底却保持清醒的超然讽刺（pensée de derrière）；3）唯有最高一阶的真基督徒才真正既顺从世俗君王秩序（“出于上帝许可”），又在心底绝不迷信世俗虚荣。",
+                "sources": [
+                  {
+                    "label": "SEP · Blaise Pascal §4",
+                    "url": "https://plato.stanford.edu/entries/pascal/"
+                  },
+                  {
+                    "label": "Pensées de Pascal · Raisons des effets",
+                    "url": "https://www.penseesdepascal.fr/Raisons/Raisons.php"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "pascal:work:pensees:sec:heart-wager",
+              "kind": "chapter",
+              "name": "“心有其理”与“帕斯卡赌注”决策矩阵",
+              "title": "《思想录》“心有其理”与“帕斯卡赌注”决策矩阵",
+              "location": "L 110 / S 142 / B 282；L 418 / S 680 / B 233；L 423 / S 680 / B 277",
+              "text": "帕斯卡从认识论奠基直贯宗教实践抉择。首先在 L 110 / B 282 颠覆纯演绎万能神话：“我们不仅凭理性认识真理，而且凭心（le cœur）认识真理”——正是“心”的直接直觉把握着空间有三维、数字无穷大等一切几何证明必须依赖却永不能自证的第一原理（理性必须站在“心”所赐基石上工作！），由此接通著名的 L 423 / B 277：“心有其理性所全然不知的理由；人在千百件事上皆能体会到”。紧接着面对自由思想家最犀利的挑衅——“理论理性既然既无法证明亦无法反驳上帝存在，我干脆中立不信岂不最稳妥？”——在堪称现代决策论开山文献的 L 418 / B 233《无限—虚无》（即帕斯卡赌注）中，帕斯卡先斩断中立退路：“你必须下注，这容不得你选择；你已经身在局中（il faut parier; cela n'est pas volontaire, vous êtes embarqué）！”随即列出预期效用计算：无论分配给“上帝存在”的客观先验概率 p 如何微小（只要 p > 0），若押注“上帝存在”且猜中，赢得的是无限幸福与永恒生命（∞ × p = ∞）；若猜错，损失的不过是有限今生几十年虚荣（有限损失），故数学期望远远压倒“押注上帝不存在”（至多赚取有限享乐，却面临失去无限乃至坠入无限沉沦的风险）。面对赌徒苦叹“道理算清了我却心里还是信不起来”，帕斯卡开出反心理学处方：症结不在智力论证不足，而在激情阻挡——不妨先行驯服机械的身体习性（l'automate），去领圣水、做弥撒、象信徒般行动，这将自然柔化傲慢并领你走向真信。",
+              "editorialPassage": true,
+              "reference": "https://www.penseesdepascal.fr/II/II.php",
+              "readingNote": {
+                "title": "精读要点：驳斥“多神赌注”与“强行自欺”，重审 L 418 的真正前提边界",
+                "summary": "作为现代贝叶斯决策论奠基之作，“帕斯卡赌注”四百年来始终伴随三大尖锐哲学质疑——然而 L 418 其实早已藏有帕斯卡自己对受众范围的隐秘限定。",
+                "location": "L 110, L 418, L 423（对应 B 282, 233, 277）",
+                "closeReading": "精读 L 418 必须拆透当代哲学（Ian Hacking、Alan Hájek、SEP《Pascal's Wager》）热议的三道关口：1）“多神赌注反驳”（Many-Gods Objection，最早由狄德罗提出）：如果世上还有伊斯兰教、佛教或一个“专门赏赐怀疑论者、惩罚贿赂赌徒的狡猾神”，无限收益彼此抵消怎么办？实则在帕斯卡护教书全盘结构中，L 418 并非孤立对着任意假想神下赌，而是摆在预言奇观与犹太—基督教历史见证已把选项收窄为“要么基督教的上帝存在、要么虚无唯物论”之后的最后决断推动；2）无限乘微小概率的数学悖论：一旦引入非标准无限大运算（超实数）或有限效用有界性，无限期望规则亦会受质疑（而帕斯卡另外也给出了更稳健的“强优支配论证”：若今生过简朴节制敬虔生活本身就和放纵相比无明显净损失、甚至更正直安宁，押“有神”即便赢面不谈无限也呈优）；3）“取圣水驯服自动机”是教唆伪善自欺吗？帕斯卡深通笛卡尔机械论与习惯心理学，认为理智与激情拉锯时，先放下感官成见去亲身实践恰是打破理智偏见的必要清扫，绝非凭空造假。",
+                "sources": [
+                  {
+                    "label": "SEP · Pascal's Wager §1–5",
+                    "url": "https://plato.stanford.edu/entries/pascal-wager/"
+                  },
+                  {
+                    "label": "Pensées de Pascal · Infini - rien (L 418)",
+                    "url": "https://www.penseesdepascal.fr/II/II.php"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "pascal:work:pensees:sec:esprit-finesse",
+              "kind": "chapter",
+              "name": "L 512·几何精神与敏锐精神之辨",
+              "title": "《思想录》L 512·几何精神与敏锐精神之辨",
+              "location": "L 512 / S 670 / B 1（兼参 L 513 / S 671 / B 4）",
+              "text": "作为同时代最顶尖的几何学家与巴黎沙龙观察家，帕斯卡在 L 512 / B 1 铸成认知风格史上经典双分：几何精神（esprit de géométrie）面对的是与日常感官脱节却极其醒目明确的少数抽象原理，一旦看准定义便绝不会走岔，哪怕思维迟缓些也能依严密秩序逐步推演出必然结论；敏锐精神（esprit de finesse）面对的恰恰相反——那些原理人人眼前都有、却无比细微零碎且数以百千计（例如洞悉人心语气瞬间波动、外交情势微妙转折、审美比例分寸），几乎无法列成几条抽象规则慢慢演示，必须在一瞥之间凭整全直觉同时悉数抓牢，漏掉一条即告失误。几何学家一旦走入复杂人事却只会机械硬套“先立定义后列公理”，往往立成可笑的迂腐书呆子；反之单纯敏感却毫无耐心逐级推理的才子，一遇长链演绎便半途眩晕。唯有兼备两者，方为透彻全人（亦因此 L 513 / B 4 断定“真正的雄辩嗤笑雄辩”）。",
+              "editorialPassage": true,
+              "reference": "https://www.penseesdepascal.fr/General/TDM.php",
+              "readingNote": {
+                "title": "精读要点：莫把“敏锐精神（esprit de finesse）”错译成廉价的“感性冲动”，它是一种高频并行的精准判断力",
+                "summary": "帕斯卡在这里用最清澈的分析区分了“线性符号推理智能”与“高维语境直觉判断力”，堪比当代“显性规则系统 vs 默会知觉（tacit knowledge）”认知二分。",
+                "location": "L 511–513 / S 669–671 / B 1–4",
+                "closeReading": "精读 L 512 须打破“数学家帕斯卡反对几何理性”的庸俗误会：恰恰因为帕斯卡比纯文学家更深知几何演绎的绝对威力，他才能精准划清两种精神各自管辖的认识论疆域——凡原则少数而可离析者（数学、物理学），绝不可滥用模糊感觉而必服从几何精神；凡原则弥散纠缠于具体境遇而极易因抽象删减走样者（伦理品格、政治决断、艺术品味与宗教心境），若硬按斯宾诺莎《伦理学》那般用几何公理体系去“证明”，必然遗漏掉决定成败的九十九个微弱前提而闹出大笑话。这亦直接预演了博兰尼“默会知识”与亚里士多德“实践智慧（phronesis）”的近代复兴。",
+                "sources": [
+                  {
+                    "label": "SEP · Blaise Pascal §2 & §4",
+                    "url": "https://plato.stanford.edu/entries/pascal/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Pascal's Pensées",
+                    "url": "https://www.gutenberg.org/ebooks/18269"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "pascal:work:pensees:sec:three-orders",
+              "kind": "chapter",
+              "name": "L 308·“三重秩序”、隐秘之神与反笛卡尔哲学神",
+              "title": "《思想录》L 308·“三重秩序”、隐秘之神与反笛卡尔哲学神",
+              "location": "L 308 / S 339 / B 793；L 84 / S 445 / B 77；L 449 / S 690 / B 556；L 913《纪念辞》",
+              "text": "在整部《思想录》思想峰顶 L 308 / B 793，帕斯卡划定宇宙万有互不可通约的三重秩序：1）肉体秩序（一切君王、征服者、财富与肉体炫耀之域）；2）精神秩序（阿基米德式大科学家、发明家与哲人之域——哪怕穷困无兵无马，阿基米德心智光辉亦远非千军万马君王可比）；3）仁爱/圣洁秩序（耶稣与圣徒之域）。最震撼人心的在于“质级跃迁不等式”：“一切肉体之和绝不能生出一丝微小的思想，那是另一层级的；同样，一切肉体加一切精神之和，也绝不能生出一丝真正的仁爱之举——从肉体到精神的无限距离，仅仅象征着从精神到仁爱那更为无限的无限距离！”据此（L 84 / B 77 & L 449 / B 556），帕斯卡怒斥笛卡尔仅把上帝当成给宇宙齿轮“轻弹一指启动运动便不再过问”的自然神论哲学神（“无用且不确定”）；而在 1654 年缝入大衣内衬直到临终才被发现的《纪念辞》（Mémorial, L 913）中呼唤着“亚伯拉罕的上帝、以撒的上帝、雅各的上帝——而非哲学家与学者之上帝”，指出唯有通过谦卑仁爱方能识认那位向自负理智遮蔽却向饥渴心灵显明的隐秘之神（Deus absconditus，L 242 / B 585）。",
+              "editorialPassage": true,
+              "reference": "https://www.penseesdepascal.fr/JC/JC.php",
+              "readingNote": {
+                "title": "精读要点：从“阿基米德不需要皇室尊荣”看三重秩序如何把“唯理主义傲慢”也送上审判席",
+                "summary": "哲学家往往轻易看穿金钱和权力的庸俗（第二秩序俯视第一秩序），却死活不肯承认聪明才智与形而上学体系同样可能成为阻断“第三秩序”的高级骄傲。",
+                "location": "L 308 / B 793；L 84 / B 77；L 449 / B 556；L 913《纪念辞》",
+                "closeReading": "L 308 是解开帕斯卡与笛卡尔、黑格尔及后来尼采争端的一把总钥匙：1）正如一万块砖头再怎么堆叠也生不出一行算式（数量累加无法跨越质阶鸿沟），一万条精妙形而上学定理也凑不出哪怕一念“对受苦近邻的无私仁爱”；阿基米德无需靠金银来证明伟大，正如基督与圣徒无需靠写出一本《第一哲学沉思集》来证明真理；2）更深刻的是“隐秘之神（Deus absconditus）”的认识论反转（L 232, 446 / B 578, 585）：为什么上帝不干脆在天空中用火字写下几何证明迫使全人类无条件信服？帕斯卡答曰：假如上帝完全毫无遮掩地降为几何必定理性事实，那只会满足人类理智的好奇与骄傲而无益于意志的谦卑更新——因此宇宙恰恰呈出“既有足够亮光供热切寻求者追寻、又有足够幽暗令狂妄蔑视者跌倒”的明暗交织棋局。",
+                "sources": [
+                  {
+                    "label": "SEP · Blaise Pascal §1 & §5",
+                    "url": "https://plato.stanford.edu/entries/pascal/"
+                  },
+                  {
+                    "label": "Pensées de Pascal · Preuves de Jésus-Christ",
+                    "url": "https://www.penseesdepascal.fr/JC/JC.php"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "pascal:work:esprit-geometrique",
+          "title": "论几何学精神与说服艺术",
+          "aliases": [
+            "论几何学精神",
+            "De l'esprit géométrique et de l'art de persuader"
+          ],
+          "year": "约1655–1658（1728后陆续出版）",
+          "maturity": "deep",
+          "description": "帕斯卡以顶级数学家亲身体验写就的科学方法论与修辞哲学短论。前半《论几何学精神》冷静揭示“一切都下定义、一切都加证明”的绝对理想形式主义根本不可能，论证所有严谨演绎最终必坐落在“自然自明”的原始词汇（空间、时间、运动、数）之上，并引入“两重无穷分割”几何奇迹；后半《论说服艺术》则穿透纯粹逻辑与人类情感意志的双重门径，为《思想录》“心之理由”奠下坚固方法论根基。",
+          "edition": "两节（约 1655–1658；Mesnard / Le Guern 全集本；收录于阿尔诺《波尔罗亚尔逻辑》附录源头）",
+          "source": "https://plato.stanford.edu/entries/pascal/",
+          "readingNote": {
+            "title": "全书导读：用数学家之手写给公理理性主义的“极限通知书”",
+            "summary": "这部短论既是《波尔罗亚尔逻辑》定义理论的直接源头，更从数学公理系统内部率先推算出“任何演绎系统都无法完全自给自足”的认识论真相。",
+            "location": "De l'esprit géométrique（Section I & Section II）",
+            "closeReading": "把这部作品与笛卡尔《谈谈方法》对读立见高下：笛卡尔相信只要一路向下分解到绝对“清楚明白的简单本性”即可构建封闭无懈的知识之树；帕斯卡则在这篇为波尔罗亚尔学校所写的短论中证明，纯粹绝对封闭演绎（“定义所有名词、证明一切命题”）在逻辑上必定陷入无穷后退！于是最高明的几何方法并非“瞎定义原始词（例如荒谬地把‘人’或‘时间’拿更晦涩的词去兜圈子）”，而是谦逊停在人人本性自明的原初直觉之前，再沿着清晰公理与两重无穷对称性前进。",
+            "sources": [
+              {
+                "label": "SEP · Blaise Pascal §2",
+                "url": "https://plato.stanford.edu/entries/pascal/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "pascal:work:esprit-geometrique:sec:definitions-limits",
+              "kind": "chapter",
+              "name": "第一部分·名义定义、公理无穷倒退与“双无穷”自然限度",
+              "title": "《论几何学精神与说服艺术》第一部分·名义定义、公理无穷倒退与“双无穷”自然限度",
+              "location": "De l'esprit géométrique, Section I",
+              "text": "帕斯卡一开篇就严厉区隔“发现真理”“证明已知真理”与“辨伪”三种几何功夫。若追求绝对完美理想方法，本应满足两条戒律：任何未经清晰定义的词一概不用，任何未经先前已知真理证明的命题绝不采纳——然而只要试走两步便立刻发现这在逻辑上绝对不可能！因为每下一个定义都需要用其他词来解释，每证一个命题都须依赖先决前提，一路倒推终会跌入既无头词又无原初公理的无穷深渊。因此真正的几何学退而守住人类理智所能达致的最高规范：名义定义（définitions de nom，纯属为精简表达而约定给某清晰对象贴个代号，全无真假可言，切莫混作强加物性本质的“实质定义”）与仅停在天然自明、不可更简的原始词（空间、时间、运动、数、相等——像把“光”定义成“发亮物体的发光运动”纯属自欺同语反复！）。紧接着以“空间可无限扩大亦可无限分割”驳斥所谓“不可分最小微粒”幻觉，展示任何有限数皆处于无穷大与零（无穷小）的对称夹缝中，为《思想录》L 199 奠基。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/pascal/",
+              "readingNote": {
+                "title": "精读要点：“名义定义”自由原则与反经院实质定义幻觉",
+                "summary": "帕斯卡在这里确立了近代公理化思维最珍贵的清道准则——“定义本质上是自由的词汇简称约定，唯一忌讳是偷换同一词多义”。",
+                "location": "De l'esprit géométrique, Section I",
+                "closeReading": "注意帕斯卡如何把经院“种加属差”实质定义一扫而空（这后来几乎整段被阿尔诺与尼科尔直接抄入 1662 年《波尔罗亚尔逻辑》）：1）如果你把“三角形”约定称为“三条直线围成的平面图形”，接着若只准许在以后一切地方顺手拿“三角形”代换那串定义词，绝不会出错——真正毁掉哲学讨论的，是偷偷在半途用那个词的日常世俗含混联想去偷换约定含义（这正是他在《致外省人信》中撕碎索邦神学家“近在咫尺能力”词藻把戏的锐利武器！）；2）更精彩的是末尾“无穷大与无穷小”论证——有人拒绝相信“两点之间可无限分割，因为脑子里想象不出来”，帕斯卡笑答：“无法想象不等于不存在，恰如自然之无限远超人类有限想象之上，正是几何学在教理智学会谦卑！”",
+                "sources": [
+                  {
+                    "label": "SEP · Blaise Pascal §2",
+                    "url": "https://plato.stanford.edu/entries/pascal/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "pascal:work:esprit-geometrique:sec:art-of-persuading",
+              "kind": "chapter",
+              "name": "第二部分·《论说服艺术》：理智与意志的双重门径",
+              "title": "《论几何学精神与说服艺术》第二部分·《论说服艺术》：理智与意志的双重门径",
+              "location": "De l'esprit géométrique, Section II（De l'art de persuader）",
+              "text": "下半篇从逻辑跃入心灵说服心理学：任何观念想进入人类灵魂并赢得赞同，无不经过两道截然不同的幽微关口——理智（entendement）与意志（volonté）。按完美人性的理想次序，真理应靠理性原则先照亮理智，然后再打动意志追随；然而在人类堕落后的现实处境下，极少有人靠冷冰冰的三段论真正改变信仰或偏好，十之八九反而倒过来——人们真正相信的几乎全取决于什么令自己的意志感到“愉悦与爱慕”（agrément），理智事后只不过沦为为欲望寻找合理借口的辩护律师！帕斯卡甚至冷静区分了“神圣真理由心降入理智”的恩典秩序与世俗科学由理智走向信服的规则秩序，并归纳出如“始终审视听者早已同意的原则、不断在心里把待证命题代换为原始定义以防歧义偷渡”等著名说服八规则。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/pascal/",
+              "readingNote": {
+                "title": "精读要点：从“理智被意志偷牵着走”直通《思想录》L 418 赌注后的习惯处方",
+                "summary": "为什么一个人听懂了全套逻辑证明，却还是拒绝点头相信？因为理性那道门开了，欲望与自我傲慢那道门还锁着。",
+                "location": "De l'esprit géométrique, Section II（De l'art de persuader）",
+                "closeReading": "把《论说服艺术》和《思想录》赌注片段（L 418）及休谟“理性是激情的奴隶”（T 2.3.3）对看，便会瞬间悟透帕斯卡整个护教心理学架构：帕斯卡在科学证明问题上极度捍卫理性清晰（“宁愿用百倍严苛规则防止词义偷换”），然而在涉及宗教归信与人生价值抉择时他无比清醒——正因为人在堕落后总是优先接受“让自己爱慕且不刺痛虚荣的东西”，仅仅给无神论者端上一本冷冰冰的几何式《神学证明》注定徒劳无功；你必须像“赌注”与“人生悲惨/伟大分析”那样，先击碎他依靠虚幻消遣求取安全感的幻觉，唤起他对永恒归宿的深层渴望（吸引意志），同时清扫妨碍认识的激情障碍，理性证据才得以水到渠成发挥作用。",
+                "sources": [
+                  {
+                    "label": "SEP · Blaise Pascal §2 & §4",
+                    "url": "https://plato.stanford.edu/entries/pascal/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "pascal:work:provincial-letters",
+          "title": "致外省人信",
+          "aliases": [
+            "致外省人书简",
+            "Les Provinciales",
+            "Lettres écrites par Louis de Montalte à un provincial"
+          ],
+          "year": "1656–1657",
+          "maturity": "deep",
+          "description": "帕斯卡生前公开出版、震动全法并开创现代法语喜剧讽刺散文典范的十八封匿名神学论战书简。在波尔罗亚尔修道院与阿尔诺面临索邦神学院与耶稣会联合定罪迫害之际，帕斯卡化身好奇的外行市民“蒙塔尔特”，以假装天真请教的讽刺笔法把枯燥隐秘的经院“恩典争论”与耶稣会“决疑术或然主义”暴露于全巴黎平民与沙龙聚光灯之下，赢得伏尔泰、布瓦洛乃至吉本的一致盛赞。",
+          "edition": "18 封书信（1656–1657；Thomas M'Crie 英译 / Mesnard 全集本）",
+          "source": "https://www.gutenberg.org/ebooks/73959",
+          "catalog": "https://plato.stanford.edu/entries/pascal/",
+          "readingNote": {
+            "title": "全书导读：把拉丁文修院密室里的神学围剿，搬到巴黎公众客厅的语言审判",
+            "summary": "帕斯卡在《致外省人信》中创造了一种影响深远的公共知识分子战斗文体：不靠哭诉喊冤，而是用喜剧式追问逼迫诡辩者亲自说出自己概念里的荒谬逻辑。",
+            "location": "Les Provinciales, Letters 1–18",
+            "closeReading": "全书可清晰分为两段大戏：前四封（及末尾 17–18 封）直接捍卫波尔罗亚尔朋友安托万·阿尔诺与詹森派“实效恩典”神学，揭示耶稣会与道明会明明对同一字词含义南辕北辙、却只因彼此都肯念同一个空壳术语“近在咫尺能力（pouvoir prochain）”就合伙定罪阿尔诺的政治丑剧；第 5–16 封则主动出击直捣耶稣会道德哲学阵地——逐条朗读耶稣会导师（如埃斯科巴尔）关于“意念转移”“心理保留”“决斗谋杀豁免”的真实条文，证明所谓“宽容随和的忏悔指南”实质上以“或然主义”摧毁基督教基本道德良心。",
+            "sources": [
+              {
+                "label": "SEP · Blaise Pascal §1 & §4",
+                "url": "https://plato.stanford.edu/entries/pascal/"
+              },
+              {
+                "label": "Project Gutenberg · The Provincial Letters",
+                "url": "https://www.gutenberg.org/ebooks/73959"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "pascal:work:provincial-letters:sec:letters1-4-grace",
+              "kind": "chapter",
+              "name": "第 1–4 封信·“近在咫尺能力”词藻与恩典政治联盟",
+              "title": "《致外省人信》第 1–4 封信·“近在咫尺能力”词藻与恩典政治联盟",
+              "location": "Les Provinciales, Letters 1–4（1656 年 1–2 月）",
+              "text": "第 1 至 3 封信堪称语言分析讽刺的巅峰：巴黎索邦神学院正在紧急投票谴责詹森派领袖阿尔诺（即笛卡尔《第四组反驳》作者），理由竟是他不肯承认“义人拥有祈祷的近在咫尺能力（pouvoir prochain）”。主角“蒙塔尔特”四处走访互相水火不容的莫利纳派（耶稣会）与新托马斯派（道明会），追问那神秘字眼究竟何意——惊愕地发现前者用它指“人在不需额外实效恩典下就能自力祈祷的意志力”，后者用它指“依然必须等到上帝实效恩典才会动弹的空壳”；两派定义南辕北辙、彼此互骂异端，唯独为了凑够选票封杀阿尔诺而默契约定：绝不准许任何人问这个词是什么意思，只要一起对着同一串声音签字即可！第 4 封信进一步解剖“现实恩典”（grâce actuelle），讽刺若依耶稣会“唯有事先明确察觉自己在犯罪，罪才算罪”，岂不是越麻木不仁的坏蛋反倒越免于天谴。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/73959",
+              "readingNote": {
+                "title": "精读要点：从“近在咫尺能力”到《几何学精神》名义定义规则的现场应用",
+                "summary": "帕斯卡在这里用街头喜剧还原了一场纯粹语义学骗局：当两群立场截然相反的政客刻意保留同一个模棱两可的字词时，他们便制造出虚假共识。",
+                "location": "Les Provinciales, Letters 1–4",
+                "closeReading": "把第 1 封信的喜剧对话和《论几何学精神》对照读极为痛快：按照帕斯卡几何法则，“把定义代入被定义词”是一切歧义的照妖镜——只要把耶稣会和道明会对“pouvoir prochain”或“grâce suffisante”各自的定义词分别代回投票决议里，原本看起来齐声高呼的索邦谴责书瞬间当众撕裂成两句互相推翻的自相矛盾！正因帕斯卡精准点破了“只统一声音而不统一概念（accord de mots sans accord de sens）”这一宗教—政治共谋机制，这几封匿名传单一周内风靡巴黎、彻底改变近代法国公共舆论形态。",
+                "sources": [
+                  {
+                    "label": "SEP · Blaise Pascal §1",
+                    "url": "https://plato.stanford.edu/entries/pascal/"
+                  },
+                  {
+                    "label": "Project Gutenberg · The Provincial Letters",
+                    "url": "https://www.gutenberg.org/ebooks/73959"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "pascal:work:provincial-letters:sec:letters5-18-casuistry",
+              "kind": "chapter",
+              "name": "第 5–18 封信·讨伐耶稣会“决疑术”、或然论与意念转移",
+              "title": "《致外省人信》第 5–18 封信·讨伐耶稣会“决疑术”、或然论与意念转移",
+              "location": "Les Provinciales, Letters 5–18（重点第 5–10 封；1656–1657）",
+              "text": "从第 5 封起，帕斯卡由被动防卫全面转为凌厉总攻，剖析耶稣会决疑派（Casuists）为了迎合世俗权贵而打造的道德松绑工具箱，其中尤以三大“法宝”最为讽刺：1）或然主义（Probabilism，第 5–6 封）：声称只要任意一位“严肃权威神学导师”（如埃斯科巴尔）曾写下“某行动或许合法”，哪怕绝大多数导师及常识都认定其为重罪，忏悔神父亦可宣称此做法“具或然理由”而安心赦免；2）意念导向（Direction d'intention，第 7 封）：容许贵族决斗或偷袭暗杀辱骂自己者，只需教他“在挥剑刺入敌人心脏那瞬间，内心不要存报复仇恨，而是把意念仅仅导向‘捍卫个人合法名誉’！”；3）心理保留与隐含限制（Restrictions mentales，第 9 封）：教人发誓“我没杀过人”时可在心底默补一句“今天早晨没杀”，从而免除伪誓罪。第 11–18 封则公开以正论辩护“讽刺恶行绝非亵渎神圣”，同时在第 16 封“写太长只因没空写得更短”留下千古名句（经典名言出此封末尾）。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/73959",
+              "readingNote": {
+                "title": "精读要点：什么是“或然主义（Probabilism）”？帕斯卡为何视其比赤裸恶行更可怕？",
+                "summary": "帕斯卡敏锐看清，最腐蚀道德秩序的并不是有人承认自己犯罪，而是用精致的学术法理拼凑出“照最新权威意见这根本不算犯罪”的良心麻醉剂。",
+                "location": "Les Provinciales, Letters 5–10 & Letter 16",
+                "closeReading": "精读第 5–10 封信须分辨历史语境与永恒哲学靶标：在具体历史层面，学者常补充耶稣会“决疑法”原本亦包含体谅复杂现代商业借贷与良心困境的合理探索（且帕斯卡有意放大了少数极端的二流神父引文）；但在哲学层面上，帕斯卡撕开的痛点至今锋利——当“意念导向”把任何客观恶行（杀人、行贿、毁谤）都可以靠主体瞬间“内在重新贴标签（为了更高荣誉或公益）”加以洗白，当“或然主义”宣称“哪怕仅有极低概率不违法亦可豁免良心责难”，道德客观标准便在“道德相对主义”与“专业辩护律师把戏”中彻底沦丧。",
+                "sources": [
+                  {
+                    "label": "SEP · Blaise Pascal §4",
+                    "url": "https://plato.stanford.edu/entries/pascal/"
+                  },
+                  {
+                    "label": "Project Gutenberg · The Provincial Letters",
+                    "url": "https://www.gutenberg.org/ebooks/73959"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "pascal:work:entretien-sacy",
+          "title": "与萨西先生谈爱比克泰德和蒙田",
+          "aliases": [
+            "Entretien de M. Pascal avec M. de Sacy sur Épictète et Montaigne"
+          ],
+          "year": "1655（1728整理发表）",
           "maturity": "guided",
-          "description": "未竟护教巨著的断片精华，深邃剖析消遣逃避、习俗与正义、理性限度、无限深渊以及信仰决策，是法国存在反思的先声。",
-          "source": "https://www.ccel.org/ccel/p/pascal/pensees/cache/pensees.pdf",
-          "readingNote": null,
+          "description": "1655 年初帕斯卡刚归隐波尔罗亚尔时与詹森派神修导师勒·梅特尔·德·萨西的一次深谈记录（由秘书尼古拉·方丹笔记整理于《波尔罗亚尔回忆录》并于 1728 年首刊）。极具纲领性地以爱比克泰德（斯多葛主义：洞见人类理性天职却傲慢自负人性单凭己力便足以通神）与蒙田（皮浪怀疑论：犀利揭穿理性虚妄却堕入懒散自足犬儒）构成非基督教哲学的正反两极，预先勾勒出日后《思想录》整个辩证人类学总骨架。",
+          "edition": "1655 年对话记录，1728 首刊（Mesnard / Le Guern 全集本）",
+          "attribution": "据帕斯卡 1655 年口头对谈由尼古拉·方丹笔录整理",
+          "source": "https://plato.stanford.edu/entries/pascal/",
+          "readingNote": {
+            "title": "全篇导读：一部微型导游图——看帕斯卡如何用“爱比克泰德 + 蒙田”两把刀彼此互砍",
+            "summary": "帕斯卡没有像传统护教者那样闭眼痛骂异教哲学家一无是处，而是分别推崇爱比克泰德与蒙田达到各自半边人性的最高深度，再让两者的致命盲区互相摧毁。",
+            "location": "Entretien avec M. de Sacy（1655）",
+            "closeReading": "全篇清晰示范了帕斯卡日后在《思想录》反复使用的“正反合辩证结构”：爱比克泰德读透了“人性应当追求真理、顺服天命、超越外物”，却盲目以为堕落的人类仅凭自己意志便做得到（因而酿出可憎的“恶魔式傲慢”）；蒙田读透了“此刻现实里人类理性到处自我打脸、处处依赖风俗错觉”，却因此彻底放弃求真并心安理得躺在怀疑论软枕上睡觉（“懒散与绝望”）。唯有基督教福音既肯定原初受造伟大、又解释现世堕落悲惨——读懂这篇对话，《思想录》一大半密码即迎刃而解。",
+            "sources": [
+              {
+                "label": "SEP · Blaise Pascal §3–4",
+                "url": "https://plato.stanford.edu/entries/pascal/"
+              }
+            ]
+          },
           "sections": []
         }
       ]
@@ -18409,9 +20502,9 @@ window.philosophyAtlasData = {
       "fromPerson": "grotius",
       "toPerson": "hobbes",
       "fromNode": "grotius:work:war-and-peace",
-      "toNode": "hobbes:work:de-cive",
+      "toNode": "hobbes:work:de-cive:sec:libertas",
       "type": "回应",
-      "note": "霍布斯在《论公民》与《利维坦》中吸收格劳秀斯把自然权利界定为自我保存权限的思路，但彻底否定了人天生倾向友爱合群的预设，改以恐惧与理性计算推导出绝对主权。",
+      "note": "霍布斯在《论公民》第一部与《利维坦》中吸收格劳秀斯把自然权利界定为自我保存权限的思路，但彻底否定了人天生倾向友爱合群的预设，改以恐惧与理性博弈推导出绝对主权。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/hobbes-moral/",
       "reference": {
@@ -18421,17 +20514,49 @@ window.philosophyAtlasData = {
       "additionalReference": null
     },
     {
+      "id": "aristotle-hobbes",
+      "fromPerson": "aristotle",
+      "toPerson": "hobbes",
+      "fromNode": "aristotle:work:politics:sec:book1",
+      "toNode": "hobbes:work:de-cive:sec:libertas",
+      "type": "回应",
+      "note": "霍布斯在《论公民》第 1 章 §2 及其长注与《利维坦》第 17 章直接向亚里士多德《政治学》“人是天生城邦动物”（zoon politikon）与“蜜蜂蚂蚁政治本能”宣战，论证人性并不天然适于守法共同体，城邦只能由契约与主权纪律人为建构。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/hobbes-moral/",
+      "reference": {
+        "label": "霍布斯《论公民》1.2 注、《利维坦》第 17 章对照亚里士多德《政治学》1253a",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "bacon-hobbes",
+      "fromPerson": "bacon",
+      "toPerson": "hobbes",
+      "fromNode": "bacon:work:novum-organum",
+      "toNode": "hobbes:work:leviathan:sec:ch1-6",
+      "type": "交往",
+      "note": "青年霍布斯约 1621–1626 年间曾担任弗朗西斯·培根秘书兼拉丁文译助，承袭其扫荡经院空言偶像、将哲学指向人类现实福祉的精神，但在方法上摒弃纯粹经验归纳而转向几何演绎机械论。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/hobbes/",
+      "reference": {
+        "label": "Aubrey《霍布斯生平》（Brief Lives）及《利维坦》第 4–5、46 章",
+        "kind": "secondary"
+      },
+      "additionalReference": null
+    },
+    {
       "id": "grotius-locke",
       "fromPerson": "grotius",
       "toPerson": "locke",
       "fromNode": "grotius:work:war-and-peace",
-      "toNode": "locke:work:two-treatises",
+      "toNode": "locke:work:two-treatises:sec:ch2-4-state-of-nature",
       "type": "承接",
-      "note": "洛克在《政府论》下篇关于自然法、自我防卫、私人财产权起源与惩罚权的论证中，直接承接并修正了格劳秀斯与普芬道夫的自然法话语。",
+      "note": "洛克在《政府论》下篇第 2–5 章关于自然法约束、自我防卫、私人财产权起源与自然惩罚权的论证中，直接承接并修正了格劳秀斯与普芬道夫的自然法传统。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/locke-political/",
       "reference": {
-        "label": "洛克《政府论》下篇第 2、5 章",
+        "label": "洛克《政府论》下篇 §§4–14, §§25–51",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18489,13 +20614,13 @@ window.philosophyAtlasData = {
       "fromPerson": "descartes",
       "toPerson": "hobbes",
       "fromNode": "descartes:work:meditations:sec:objections-replies",
-      "toNode": "hobbes:work:leviathan",
+      "toNode": "hobbes:work:leviathan:sec:ch1-6",
       "type": "交往",
-      "note": "霍布斯撰写《第三组反驳》公开质疑笛卡尔从“我在思考”推出“我是非物质实体”，坚持一切思维活动都归属于物质身体，展现了近代机械论唯物主义与二元论的正面交锋。",
+      "note": "霍布斯撰写《第三组反驳》公开质疑笛卡尔从“我在思考”推出“我是非物质实体”（散步者谬误），并在《利维坦》前六章与第 46 章系统坚持一切感觉、思维与欲望皆归属于物体微动，展现机械唯物论与二元论的正面交锋。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/hobbes/",
       "reference": {
-        "label": "《第一哲学沉思集·第三组反驳与答辩》（1641）",
+        "label": "《第一哲学沉思集·第三组反驳与答辩》（AT VII 171–196）及《利维坦》第 1–6、46 章",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18505,13 +20630,13 @@ window.philosophyAtlasData = {
       "fromPerson": "montaigne",
       "toPerson": "pascal",
       "fromNode": "montaigne:work:essays:sec:sebond",
-      "toNode": "pascal:work:pensees",
+      "toNode": "pascal:work:pensees:sec:disproportion-reed",
       "type": "回应",
-      "note": "帕斯卡自称在蒙田那里找到了关于人类理智傲慢与脆弱的最犀利诊断，但在《思想录》与《与萨西先生谈爱比克泰德和蒙田》中拒绝蒙田的安逸怀疑，试图把人引向基督教信仰。",
+      "note": "帕斯卡自称在蒙田那里找到了关于人类理智傲慢与脆弱的最犀利诊断，但在《思想录》（L 131 / B 434、L 680）与《与萨西先生谈爱比克泰德和蒙田》中拒绝蒙田安逸自足的怀疑枕头，借助悲惨与伟大悖论把人逼向信仰决断。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/pascal/",
       "reference": {
-        "label": "帕斯卡《思想录》布伦施维格编第 62–65、434 节",
+        "label": "帕斯卡《思想录》L 131 / B 434、L 649 / B 62–65 及《与萨西先生谈话》",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18520,14 +20645,14 @@ window.philosophyAtlasData = {
       "id": "augustine-pascal",
       "fromPerson": "augustine",
       "toPerson": "pascal",
-      "fromNode": "augustine:work:confessions",
-      "toNode": "pascal:work:pensees",
+      "fromNode": "augustine:work:confessions:sec:book7-8",
+      "toNode": "pascal:work:pensees:sec:heart-wager",
       "type": "承接",
-      "note": "帕斯卡深受波尔罗亚尔詹森派对奥古斯丁的复兴影响，以原罪导致的本性分裂与“心有理智所不知之理”承接了奥古斯丁的恩典神学。",
+      "note": "帕斯卡深受波尔罗亚尔詹森派对奥古斯丁的复兴影响，在《致外省人信》与《思想录》中承接奥古斯丁《忏悔录》卷八对原罪引发意志分裂的解剖，以实效恩典和“心有理性所不知之理”接续奥古斯丁恩典神学。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/pascal/",
       "reference": {
-        "label": "帕斯卡《思想录》第 277、430 节",
+        "label": "帕斯卡《思想录》L 423 / B 277、L 149 / B 430 对照奥古斯丁《忏悔录》卷八",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18537,13 +20662,13 @@ window.philosophyAtlasData = {
       "fromPerson": "epictetus",
       "toPerson": "pascal",
       "fromNode": "epictetus:work:enchiridion:sec:control-judgments",
-      "toNode": "pascal:work:pensees",
+      "toNode": "pascal:work:pensees:sec:disproportion-reed",
       "type": "回应",
-      "note": "帕斯卡在 1655 年《与萨西先生谈爱比克泰德和蒙田》中将爱比克泰德与蒙田并置对勘：赞叹其清晰洞见人对理性本分与天命顺服的义务，同时批判斯多葛自负人性仅凭己力便足以成德的骄傲。",
+      "note": "帕斯卡在 1655 年《与萨西先生谈爱比克泰德和蒙田》及《思想录》（L 131, L 144–149）中将爱比克泰德与蒙田并置对勘：高度赞叹斯多葛洞见人追求真理与顺服天命的高贵本分，同时严厉批判其自负仅凭人力即足以成德的“恶魔式傲慢”。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/pascal/",
       "reference": {
-        "label": "帕斯卡《与萨西先生谈爱比克泰德和蒙田》（1655）、《思想录》第 465 节",
+        "label": "帕斯卡《与萨西先生谈爱比克泰德和蒙田》（1655）、《思想录》L 144 / B 465",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18553,13 +20678,13 @@ window.philosophyAtlasData = {
       "fromPerson": "descartes",
       "toPerson": "pascal",
       "fromNode": "descartes:work:principles:sec:part2-physics",
-      "toNode": "pascal:work:pensees",
+      "toNode": "pascal:work:pensees:sec:three-orders",
       "type": "回应",
-      "note": "帕斯卡既欣赏笛卡尔的数学几何精神，又严厉批评其“无用且不确定”的自然哲学，把笛卡尔只需上帝“轻弹一下世界”的哲学神与“亚伯拉罕的上帝”尖锐对立起来。",
+      "note": "帕斯卡虽深谙笛卡尔几何清晰精神，却在《思想录》L 84 / B 77 与 L 449 / B 556 中严厉批判其机械自然哲学“无用且不确定”，并将笛卡尔仅在创世时“轻弹世界一下”的哲学神与“亚伯拉罕、以撒、雅各的上帝”划清无限鸿沟。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/pascal/",
       "reference": {
-        "label": "帕斯卡《思想录》第 76–79 节",
+        "label": "帕斯卡《思想录》L 84 / B 77、L 449 / B 556、L 1001 / B 78–79",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18601,13 +20726,29 @@ window.philosophyAtlasData = {
       "fromPerson": "descartes",
       "toPerson": "leibniz",
       "fromNode": "descartes:work:principles:sec:part2-physics",
-      "toNode": "leibniz:work:monadology",
+      "toNode": "leibniz:work:discourse-metaphysics:sec:sec14-22",
       "type": "回应",
-      "note": "莱布尼茨批判笛卡尔把物质归结为纯几何广延与动量守恒，提出活力（vis viva）与无窗“单子”力学实体观，并以“前定和谐”取代难以成立的心身直接交感。",
+      "note": "莱布尼茨从力学落体定理入手批判笛卡尔把物质归结为纯几何广延与动量 mv 守恒，在《形而上学谈》§§17–18 确立真正守恒的是活力 mv²（vis viva），进而以无窗“单子”与“前定和谐”取代难以成立的心身直接交感。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/leibniz/",
       "reference": {
-        "label": "莱布尼茨《形而上学谈》§§17–18、《单子论》§§7–14",
+        "label": "莱布尼茨《形而上学谈》§§17–18（GP IV:442–444）、《单子论》§§7–14",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "aristotle-leibniz",
+      "fromPerson": "aristotle",
+      "toPerson": "leibniz",
+      "fromNode": "aristotle:work:metaphysics:sec:theta",
+      "toNode": "leibniz:work:discourse-metaphysics:sec:sec14-22",
+      "type": "回应",
+      "note": "面对笛卡尔机械论全面清剿亚里士多德实体形式，莱布尼茨在《形而上学谈》§§18–20 与《单子论》§18 公开为亚里士多德“现实性/隐德莱希（entelechy）”与目的因正名，将单子主动活力视为兼融古典形式与近代力学的实体核心。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/leibniz/",
+      "reference": {
+        "label": "莱布尼茨《形而上学谈》§§18–20、《单子论》§18 对照亚里士多德《形而上学》Θ",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18617,13 +20758,13 @@ window.philosophyAtlasData = {
       "fromPerson": "spinoza",
       "toPerson": "leibniz",
       "fromNode": "spinoza:work:ethics:sec:part1",
-      "toNode": "leibniz:work:theodicy",
+      "toNode": "leibniz:work:theodicy:sec:part2-3-best-world",
       "type": "交往",
-      "note": "莱布尼茨于 1676 年专程赴海牙拜访斯宾诺莎并研读《伦理学》手稿，随后毕生警惕斯宾诺莎的绝对必然论，努力在《神义论》中借“可能世界”为上帝自由选择与道德偶然性辩护。",
+      "note": "莱布尼茨于 1676 年专程赴海牙拜访斯宾诺莎并研读《伦理学》手稿，随后毕生警惕斯宾诺莎的绝对必然论，努力在《神义论》§§173, 372 与《形而上学谈》§13 借“可能世界”与道德必然性捍卫上帝自由与偶然性。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/leibniz/",
       "reference": {
-        "label": "莱布尼茨《神义论》§§173, 372",
+        "label": "莱布尼茨《神义论》§§173, 372（GP VI:217, 336）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18649,13 +20790,13 @@ window.philosophyAtlasData = {
       "fromPerson": "hobbes",
       "toPerson": "locke",
       "fromNode": "hobbes:work:leviathan:sec:ch13",
-      "toNode": "locke:work:two-treatises",
+      "toNode": "locke:work:two-treatises:sec:ch2-4-state-of-nature",
       "type": "回应",
-      "note": "洛克在《政府论》下篇中隐含而系统地反击霍布斯的绝对主权论：指出自然状态已有自然法约束而非必然全面战争，且把权力交给不受限制的绝对君主比自然状态更为危险。",
+      "note": "洛克在《政府论》下篇中隐含而系统地反击霍布斯的绝对主权论：严辨遵循理性自然法的自然状态与诉诸强暴的战争状态（§§16–21），并直斥把一切裁判权交予不受法律制约的绝对君主比自然状态更加危险（§§19, 90–93, 137）。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/locke-political/",
       "reference": {
-        "label": "洛克《政府论》下篇 §§19, 90–93, 137",
+        "label": "洛克《政府论》下篇 §§16–21, 90–93, 137",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18665,13 +20806,13 @@ window.philosophyAtlasData = {
       "fromPerson": "descartes",
       "toPerson": "locke",
       "fromNode": "descartes:work:meditations:sec:med3-5",
-      "toNode": "locke:work:essay",
+      "toNode": "locke:work:essay:sec:book1-2-tabula-rasa",
       "type": "回应",
-      "note": "洛克在《人类理智论》第一卷直指笛卡尔派“天赋观念”学说，论证心灵最初犹如一块白板，一切观念归根结底来源于外部感觉与内部反省两重经验。",
+      "note": "洛克在《人类理智论》第一卷直指剑桥柏拉图派与笛卡尔派“天赋观念”学说（包括“上帝观念天赋论”），论证心灵最初犹如一块白纸，一切观念皆来源于外部感觉与内部反省两重经验。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/locke/",
       "reference": {
-        "label": "洛克《人类理智论》卷一第 2–4 章、卷二第 1 章",
+        "label": "洛克《人类理智论》EHU 1.2–1.4, 2.1",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18680,14 +20821,14 @@ window.philosophyAtlasData = {
       "id": "locke-leibniz",
       "fromPerson": "locke",
       "toPerson": "leibniz",
-      "fromNode": "locke:work:essay",
-      "toNode": "leibniz:work:new-essays",
+      "fromNode": "locke:work:essay:sec:book1-2-tabula-rasa",
+      "toNode": "leibniz:work:new-essays:sec:preface-book1",
       "type": "回应",
-      "note": "莱布尼茨逐章逐节撰写《人类理智新论》回应洛克，反驳纯白板说，以带有天然纹理的大理石为喻提出著名补充：“理智中没有什么不是先在感觉中——除了理智本身。”",
+      "note": "莱布尼茨逐章逐节撰写《人类理智新论》回应洛克，借“微小知觉”与“带有天然纹路的大理石”反驳纯白板说，提出著名补充：“理智中没有什么不是先在感觉中——除了理智本身。”",
       "main": true,
       "source": "https://plato.stanford.edu/entries/leibniz/",
       "reference": {
-        "label": "莱布尼茨《人类理智新论》序言与卷二第 1 章",
+        "label": "莱布尼茨《人类理智新论》序言与卷一–二（A VI.vi:43–118）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18696,14 +20837,14 @@ window.philosophyAtlasData = {
       "id": "locke-berkeley",
       "fromPerson": "locke",
       "toPerson": "berkeley",
-      "fromNode": "locke:work:essay",
-      "toNode": "berkeley:work:principles",
+      "fromNode": "locke:work:essay:sec:book2-ch8-qualities",
+      "toNode": "berkeley:work:principles:sec:part1-1-33",
       "type": "回应",
-      "note": "贝克莱从洛克的第一/第二性质区分和“抽象观念”切入，指出第一性质同样无法脱离知觉存在，进而彻底取消不可感知的“物质实体”底托，得出“存在即被感知”。",
+      "note": "贝克莱从洛克的第一/第二性质区分、未知实体“基质”与“抽象观念”切入，指出第一性质同样无法脱离知觉存在、唯有观念能像观念，从而彻底废除不可感知之物质实体，推出“存在即被感知”。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/berkeley/",
       "reference": {
-        "label": "贝克莱《人类知识原理》导论 §§6–16、正文 §§8–24",
+        "label": "贝克莱《人类知识原理》导论 §§6–16、正文 §§8–24（对照 EHU 2.8 & 2.23）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18712,14 +20853,14 @@ window.philosophyAtlasData = {
       "id": "locke-montesquieu",
       "fromPerson": "locke",
       "toPerson": "montesquieu",
-      "fromNode": "locke:work:two-treatises",
+      "fromNode": "locke:work:two-treatises:sec:ch7-14-consent-trust",
       "toNode": "montesquieu:work:spirit-of-laws",
       "type": "承接",
-      "note": "孟德斯鸠在旅居英国期间考察宪制并吸收洛克的立法/行政分立原则，在《论法的精神》卷十一进一步确立立法、行政与独立司法三权分立制衡的经典模式。",
+      "note": "孟德斯鸠在旅居英国期间考察宪制并吸收洛克《政府论》下篇第 11–12 章立法/执行分立原则，在《论法的精神》卷十一进一步确立立法、行政与独立司法三权分立制衡的经典模式。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/montesquieu/",
       "reference": {
-        "label": "孟德斯鸠《论法的精神》卷十一第 6 章",
+        "label": "孟德斯鸠《论法的精神》卷十一第 6 章对照洛克《政府论》下篇 §§134–148",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18728,10 +20869,10 @@ window.philosophyAtlasData = {
       "id": "locke-voltaire",
       "fromPerson": "locke",
       "toPerson": "voltaire",
-      "fromNode": "locke:work:toleration",
+      "fromNode": "locke:work:toleration:sec:church-state",
       "toNode": "voltaire:work:letters-english",
       "type": "承接",
-      "note": "伏尔泰流亡英国后写下《哲学通信》，热情把洛克的经验论、宗教宽容与牛顿物理学引入法国启蒙语境，用以冲击旧制度与教会独断权威。",
+      "note": "伏尔泰流亡英国后写下《哲学通信》，热情把洛克的经验论（甚至大赞“思维物质”揣测）、政教分离与宗教宽容引入法国启蒙语境，用以冲击旧制度与教会独断权威。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/voltaire/",
       "reference": {
@@ -18741,17 +20882,33 @@ window.philosophyAtlasData = {
       "additionalReference": null
     },
     {
+      "id": "pascal-voltaire",
+      "fromPerson": "pascal",
+      "toPerson": "voltaire",
+      "fromNode": "pascal:work:pensees:sec:disproportion-reed",
+      "toNode": "voltaire:work:letters-english",
+      "type": "回应",
+      "note": "伏尔泰在《哲学通信》末篇《第 25 封信：评帕斯卡〈思想录〉》中公开应战帕斯卡原罪人类学与赌注论证，宣称“我敢站在人类一边反对这位崇高的厌世者”，开启法国启蒙对詹森派悲观宗教观的系统反攻。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/voltaire/",
+      "reference": {
+        "label": "伏尔泰《哲学通信》第 25 封信（1734）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
       "id": "leibniz-voltaire",
       "fromPerson": "leibniz",
       "toPerson": "voltaire",
-      "fromNode": "leibniz:work:theodicy",
+      "fromNode": "leibniz:work:theodicy:sec:part2-3-best-world",
       "toNode": "voltaire:work:candide",
       "type": "回应",
-      "note": "1755 年里斯本大地震后，伏尔泰以辛辣讽刺小说《老实人》塑造整天念叨“这是一切可能世界中最美好的世界”的邦葛罗斯博士，猛烈嘲讽莱布尼茨式乐观神义论。",
+      "note": "1755 年里斯本大地震后，伏尔泰以辛辣讽刺小说《老实人》塑造整天念叨“这是一切可能世界中最美好的世界”的邦葛罗斯博士，猛烈嘲讽莱布尼茨《神义论》乐观全局最优化框架。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/voltaire/",
       "reference": {
-        "label": "伏尔泰《老实人》第 1、5、6 章",
+        "label": "伏尔泰《老实人》第 1、5、6 章对照莱布尼茨《神义论》§§167–204",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18760,14 +20917,46 @@ window.philosophyAtlasData = {
       "id": "locke-hume",
       "fromPerson": "locke",
       "toPerson": "hume",
-      "fromNode": "locke:work:essay",
+      "fromNode": "locke:work:essay:sec:book1-2-tabula-rasa",
       "toNode": "hume:work:treatise:sec:book1-impressions",
       "type": "承接",
-      "note": "休谟将洛克与贝克莱的经验论推向彻底边界，区分强烈鲜活的“印象”与摹本“观念”，进而瓦解了洛克仍然保留的实体与必然因果联系概念。",
+      "note": "休谟将洛克与贝克莱的经验论推向彻底边界，将洛克“观念”细分改造为强烈鲜活的“印象”与苍白摹本“观念”，进而瓦解了洛克仍然保留的实体基质与必然因果联系概念。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/hume/",
       "reference": {
-        "label": "休谟《人性论》1.1.1、1.3.14",
+        "label": "休谟《人性论》1.1.1（及注 2）、1.3.14",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "locke-hume-identity",
+      "fromPerson": "locke",
+      "toPerson": "hume",
+      "fromNode": "locke:work:essay:sec:book2-ch27-identity",
+      "toNode": "hume:work:treatise:sec:book1-self-skepticism",
+      "type": "承接",
+      "note": "休谟在《人性论》1.4.6 直接推进洛克卷二第 27 章将人格同一性从实体灵魂中解脱出来的路线，不仅否定实体灵魂，更进一步证明“记忆与因果联想”并未发现单一固定自我，只构成持续流变的“一束知觉”。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/locke-personal-identity/",
+      "reference": {
+        "label": "休谟《人性论》1.4.6（SBN 251–263）对照洛克 EHU 2.27",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "berkeley-hume-abstract",
+      "fromPerson": "berkeley",
+      "toPerson": "hume",
+      "fromNode": "berkeley:work:principles:sec:intro-abstract",
+      "toNode": "hume:work:treatise:sec:book1-impressions",
+      "type": "承接",
+      "note": "休谟在《人性论》1.1.7 盛赞贝克莱《人类知识原理·导论》证明“一切一般观念实际上皆是附着在某一能代表同类习惯的个别具体观念之上”的学说，称之为“近年来学术界最伟大、最有价值的发现之一”。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/hume/",
+      "reference": {
+        "label": "休谟《人性论》1.1.7（SBN 17）对照贝克莱《原理·导论》§§6–16",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18776,14 +20965,14 @@ window.philosophyAtlasData = {
       "id": "berkeley-hume",
       "fromPerson": "berkeley",
       "toPerson": "hume",
-      "fromNode": "berkeley:work:principles",
+      "fromNode": "berkeley:work:principles:sec:part1-85-156",
       "toNode": "hume:work:treatise:sec:book1-self-skepticism",
       "type": "承接",
-      "note": "休谟盛赞贝克莱对抽象一般观念的批判是“近年来学术界最伟大、最有价值的发现之一”，并进一步把贝克莱对物质实体的怀疑延伸至精神实体与“自我”。",
+      "note": "休谟彻底贯彻贝克莱针对物质实体与不可知基质的经验主义剃刀，拒绝贝克莱替心灵单留“概念（notion）”的豁免口子，把怀疑推进至精神实体与“自我”本身。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/hume/",
       "reference": {
-        "label": "休谟《人性论》1.1.7、1.4.6",
+        "label": "休谟《人性论》1.4.5–6（SBN 232–263）对照贝克莱《原理》§§89, 135–145",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18808,14 +20997,14 @@ window.philosophyAtlasData = {
       "id": "locke-rousseau",
       "fromPerson": "locke",
       "toPerson": "rousseau",
-      "fromNode": "locke:work:two-treatises",
+      "fromNode": "locke:work:two-treatises:sec:ch7-14-consent-trust",
       "toNode": "rousseau:work:social-contract:sec:book1-pact",
       "type": "回应",
-      "note": "卢梭改写洛克式保全既有财产权的有限政府契约，认为私有制带来了奴役与依附，唯有全体公民共同参与立法的“公意”才能使人在服从法律时依然像以往一样自由。",
+      "note": "卢梭改写洛克式保全既有财产权的有限信托政府契约，认为私有制带来了奴役与依附，唯有全体公民共同参与立法的“公意”才能使人在服从法律时依然像以往一样自由。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/rousseau/",
       "reference": {
-        "label": "卢梭《社会契约论》1.6–1.8",
+        "label": "卢梭《社会契约论》1.6–1.8 对照洛克《政府论》下篇 §§87–99, 123–131",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18856,14 +21045,46 @@ window.philosophyAtlasData = {
       "id": "leibniz-kant",
       "fromPerson": "leibniz",
       "toPerson": "kant",
-      "fromNode": "leibniz:work:new-essays",
+      "fromNode": "leibniz:work:new-essays:sec:book2-substance-identity",
       "toNode": "kant:work:pure-critique:sec:aesthetic",
       "type": "回应",
-      "note": "前批判时期的康德深受莱布尼茨—沃尔夫学派熏陶，但在《纯粹理性批判》“反思概念的歧义”中指出莱布尼茨把感性现象理智化，忽略了时间与空间作为独立先天直观形式的地位。",
+      "note": "前批判时期的康德深受莱布尼茨—沃尔夫学派熏陶，但在《纯粹理性批判》“先验感性论”与“反思概念的歧义”中指出莱布尼茨把感性现象理智化，忽略了时间与空间作为独立于纯概念同一律之外的先天直观形式地位。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/kant/",
       "reference": {
-        "label": "康德《纯粹理性批判》A260/B316–A292/B349",
+        "label": "康德《纯粹理性批判》A260/B316–A292/B349 对照莱布尼茨《人类理智新论》2.13 &《致克拉克信》",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "locke-kant",
+      "fromPerson": "locke",
+      "toPerson": "kant",
+      "fromNode": "locke:work:essay:sec:book1-2-tabula-rasa",
+      "toNode": "kant:work:pure-critique:sec:deduction",
+      "type": "回应",
+      "note": "康德在《纯粹理性批判》先验演绎开篇（A86/B119）盛赞并批判洛克为“人类理解力的生理学”（仅追踪经验起源的事实问题 quid facti），指出经验发生学永远不能为先验范畴赢得客观普遍必然的合法性（法权问题 quid juris）。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/kant/",
+      "reference": {
+        "label": "康德《纯粹理性批判》A84–87 / B116–119（并参序言 Aix）对照洛克 EHU 1.2 & 2.1",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "berkeley-kant",
+      "fromPerson": "berkeley",
+      "toPerson": "kant",
+      "fromNode": "berkeley:work:principles:sec:part1-1-33",
+      "toNode": "kant:work:pure-critique:sec:aesthetic",
+      "type": "回应",
+      "note": "为回击“先验观念论就是翻版贝克莱”的指责，康德在《纯粹理性批判》B 版“观念论的驳斥”（B274）及《未来形而上学导论》§13 严斥贝克莱为“独断观念论”，主张空间若被当成自在之物属性才必然沦为幻想，确立空间为先天直观形式方能确保外在物体的经验实在性。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/kant/",
+      "reference": {
+        "label": "康德《纯粹理性批判》B274、《未来形而上学导论》§13 注二–三（Ak. 4:289–293, 374–375）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -20181,17 +22402,33 @@ window.philosophyAtlasData = {
       "additionalReference": null
     },
     {
+      "id": "hobbes-rawls",
+      "fromPerson": "hobbes",
+      "toPerson": "rawls",
+      "fromNode": "hobbes:work:leviathan:sec:ch17-18",
+      "toNode": "rawls:work:theory-of-justice:sec:original-position",
+      "type": "回应",
+      "note": "罗尔斯在《正义论》§38 与《政治哲学史讲义》中把霍布斯的“利维坦”确立为社会契约传统的基准对照：指出仅靠恐惧与理性博弈妥协形成的强力平衡不过是“暂定妥协”（modus vivendi），远逊于无知之幕后基于正义感与互惠原则的公平合作。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/rawls/",
+      "reference": {
+        "label": "罗尔斯《政治自由主义》Lecture IV §3、《政治哲学史讲义》霍布斯编",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
       "id": "locke-rawls",
       "fromPerson": "locke",
       "toPerson": "rawls",
-      "fromNode": "locke:work:two-treatises",
+      "fromNode": "locke:work:two-treatises:sec:ch7-14-consent-trust",
       "toNode": "rawls:work:theory-of-justice:sec:original-position",
       "type": "承接",
       "note": "罗尔斯在《正义论》序言与第 3 节中宣称，自己的目标是把洛克、卢梭与康德所代表的传统社会契约论提升到更高层次的抽象水平，以提供足以替代功利主义的系统道德基础。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/rawls/",
       "reference": {
-        "label": "罗尔斯《正义论》第 1 章 §3（1971:11–17 / 1999:10–15）",
+        "label": "罗尔斯《正义论》第 1 章 §3（1971:11–17 / 1999:10–15）对照洛克《政府论》下篇 §§87–142",
         "kind": "primary"
       },
       "additionalReference": null
@@ -21003,6 +23240,135 @@ window.philosophyAtlasData = {
       },
       "additionalReference": null,
       "label": "意义非本质：语言游戏 vs 符号延异"
+    },
+    {
+      "id": "hobbes-bentham",
+      "fromPerson": "hobbes",
+      "toPerson": "bentham",
+      "fromNode": "hobbes:work:leviathan:sec:ch17-18",
+      "toNode": "bentham:work:morals-legislation",
+      "type": "承接",
+      "note": "边沁在开创近代分析法实证主义时直接继承了霍布斯把实在法严格界定为“主权者命令”而非模糊自然法的传统，并和奥斯丁一道借主权命令学说清除英国普通法神秘虚构。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/legal-positivism/",
+      "reference": {
+        "label": "边沁《法律总论》（Of Laws in General）与《政府片论》对照霍布斯《利维坦》第 18、26 章",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "locke-mill",
+      "fromPerson": "locke",
+      "toPerson": "mill",
+      "fromNode": "locke:work:toleration:sec:church-state",
+      "toNode": "mill:work:on-liberty:sec:ch2-free-thought",
+      "type": "承接",
+      "note": "密尔在《论自由》第 1–2 章接续洛克《论宗教宽容》“世俗政府无权强制内心确信”的自由传统，将其边界由“宗教宽容例外”全面推进为抵御民主多数舆论与社会习俗暴政的普遍言论、思想与个性自由。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/mill/",
+      "reference": {
+        "label": "密尔《论自由》第 1–2 章（CW XVIII:217–259）对照洛克《论宗教宽容》",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "pascal-nietzsche",
+      "fromPerson": "pascal",
+      "toPerson": "nietzsche",
+      "fromNode": "pascal:work:pensees:sec:heart-wager",
+      "toNode": "nietzsche:work:beyond-good-evil",
+      "type": "回应",
+      "note": "尼采毕生怀着既敬爱又痛惜的复杂感情细读帕斯卡：在《善恶的彼岸》§§45–46, 229 及《瞧！这个人》中赞叹帕斯卡是“唯一合乎逻辑的基督徒”和“基督教最具启示性的牺牲品”，剖析其以极度敏锐理智对理性自身发动慢性自杀的宗教心理机制。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/nietzsche/",
+      "reference": {
+        "label": "尼采《善恶的彼岸》§§45–46, 229（KSA 5:65–67, 166）、《瞧！这个人·为什么我这么聪明》§3",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "leibniz-frege",
+      "fromPerson": "leibniz",
+      "toPerson": "frege",
+      "fromNode": "leibniz:work:discourse-metaphysics:sec:sec1-13",
+      "toNode": "frege:work:begriffsschrift",
+      "type": "承接",
+      "note": "弗雷格在《概念文字》序言与《算术基础》§65 公开援引莱布尼茨“通用特征语言”（lingua characteristica）与“推理演算”（calculus ratiocinator）构想及 salva veritate 同一判准，以形式谓词逻辑实现莱布尼茨理性主义符号逻辑百年夙愿。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/leibniz-logic-influence/",
+      "reference": {
+        "label": "弗雷格《概念文字》序言（1879）、《算术基础》§65（1884）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "leibniz-russell",
+      "fromPerson": "leibniz",
+      "toPerson": "russell",
+      "fromNode": "leibniz:work:discourse-metaphysics:sec:sec1-13",
+      "toNode": "russell:work:problems-of-philosophy",
+      "type": "回应",
+      "note": "罗素于 1900 年撰写《对莱布尼茨哲学的批判性阐释》，指出莱布尼茨整套无窗单子形而上学深植于“凡命题皆可还原为主词—谓词形式”的传统逻辑假设；正是为克服莱布尼茨无法容纳“外部关系”的困境，罗素建构起多元关系逻辑与逻辑原子论。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/leibniz/",
+      "reference": {
+        "label": "罗素《对莱布尼茨哲学的批判性阐释》（1900）第 1–5 章、《哲学问题》第 9 章",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "leibniz-husserl",
+      "fromPerson": "leibniz",
+      "toPerson": "husserl",
+      "fromNode": "leibniz:work:monadology:sec:harmony-city-of-god",
+      "toNode": "husserl:work:cartesian-meditations:sec:med5-intersubjectivity",
+      "type": "承接",
+      "note": "胡塞尔在《笛卡尔式的沉思》第四、五沉思（§§33, 49–62）明确援用莱布尼茨“单子”（Monade）术语刻画具身具体先验自我，并以先验同感（Einfühlung）改造无窗单子论，重建共享同一客观世界的“先验单子共同体”。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/husserl/",
+      "reference": {
+        "label": "胡塞尔《笛卡尔式的沉思》第四–五沉思 §§33, 49–60（Hua I:102, 137–166）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "leibniz-heidegger",
+      "fromPerson": "leibniz",
+      "toPerson": "heidegger",
+      "fromNode": "leibniz:work:monadology:sec:souls-principles",
+      "toNode": "heidegger:work:what-is-metaphysics",
+      "type": "回应",
+      "note": "海德格尔在 1928 年《逻辑学的形而上学始基》、1929 年《论根据的本质》及《什么是形而上学？》终极追问“为什么存在者在而无反倒不在？”中，直接与莱布尼茨“充足理由律”（《单子论》§32、《自然与恩典的原则》§7）展开存在论追根。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/heidegger/",
+      "reference": {
+        "label": "海德格尔《逻辑学的形而上学始基》（GA 26）、《论根据的本质》（1929）及《根据律》（GA 10）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "dialogue-pascal-kierkegaard",
+      "fromPerson": "pascal",
+      "toPerson": "kierkegaard",
+      "fromNode": "pascal:work:pensees:sec:heart-wager",
+      "toNode": "kierkegaard:work:fear-and-trembling",
+      "type": "对读",
+      "note": "跨世纪生存抉择对读：帕斯卡在《思想录》L 418 / B 233 以无限—虚无赌注击破理性中立；克尔凯郭尔（晚至 1850 年后方直接研读帕斯卡札记）则在《恐惧与颤栗》中独立以亚伯拉罕“信仰的跳跃”反叛黑格尔体系理性，两人遥相呼应被后世并称。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/pascal/",
+      "reference": {
+        "label": "帕斯卡《思想录》L 418 / B 233 对读 克尔凯郭尔《恐惧与颤栗》",
+        "kind": "secondary"
+      },
+      "additionalReference": null,
+      "label": "理性极限：赌注决断 vs 信仰跳跃"
     }
   ],
   "traditions": [

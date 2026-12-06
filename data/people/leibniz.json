@@ -11,93 +11,590 @@
   "dates": "1646–1716",
   "era": "modern",
   "domain": "metaphysics",
-  "maturity": "catalog",
-  "summary": "集哲学家、微积分发明人、数理逻辑先驱与外交家于一身的百科全书式天才。莱布尼茨提出充足理由律、真理二分法、不可分辨者同一律与“单子论”，以“前定和谐”回应心身困境，并借“一切可能世界中的最佳世界”直面神义论难题。",
+  "maturity": "deep",
+  "summary": "集形而上学家、逻辑学家、微积分发明人与外交史学家于一身的近代理性主义集大成者。面对笛卡尔把物质化约为死寂广延而留下心身交互僵局、以及斯宾诺莎一步迈向绝对必然决定论的挑战，莱布尼茨从“谓词包含于主词”的逻辑根基出发，确立矛盾律与充足理由律、不可分辨者同一律及动力学“活力”（vis viva），建构由无数“无窗单子”凭“前定和谐”映照宇宙的精微本体论，并在与洛克“白板说”、牛顿—克拉克“绝对时空”及培尔“恶之怀疑论”的世纪交锋中铸就“最佳可能世界”体系。",
+  "scopeNote": "莱布尼茨毕生大量核心哲学构想散落于庞杂手稿与上万封通信之中：1686 年未正式刊印的《形而上学谈》及随后的《致阿尔诺通信集》完成逻辑—实体论革命；1695 年《新系统》公开“前定和谐”；1704 年逐章驳难洛克的《人类理智新论》因洛克逝世而搁置至 1765 年方出版；1710 年法文《神义论》是其生前唯一出版的哲学专著；晚年 1714 年凝炼出双璧纲要《自然与恩典的原则》及《单子论》，并于 1715–1716 年临终前与牛顿代言人克拉克展开名垂青史的时空大辩论。",
   "source": "https://plato.stanford.edu/entries/leibniz/",
+  "additionalSources": [
+    {
+      "label": "SEP · Leibniz's Modal Metaphysics",
+      "url": "https://plato.stanford.edu/entries/leibniz-modal/"
+    },
+    {
+      "label": "SEP · Leibniz on Causation",
+      "url": "https://plato.stanford.edu/entries/leibniz-causation/"
+    },
+    {
+      "label": "SEP · Leibniz's Philosophy of Mind",
+      "url": "https://plato.stanford.edu/entries/leibniz-mind/"
+    },
+    {
+      "label": "SEP · Leibniz's Ethics",
+      "url": "https://plato.stanford.edu/entries/leibniz-ethics/"
+    }
+  ],
+  "corpus": {
+    "note": "最高权威历史批判全集为德国科学院编《莱布尼茨全集与通信集》（Sämtliche Schriften und Briefe，简称 A，按系列 Reihe、卷 Band 与页码引证，如 A VI.iv 收录《形而上学谈》与早期形而上学手稿，A VI.vi 收录《人类理智新论》）。哲学界最广泛并行引用的经典版本为 C. I. Gerhardt 编七卷本《莱布尼茨哲学著作集》（1875–1890，简称 GP：GP II 致阿尔诺信，GP IV《形而上学谈》与《新系统》，GP VI《神义论》《自然与恩典的原则》《单子论》，GP VII 与克拉克通信集）。英译通行 Ariew & Garber《哲学论文集》（AG）、Loemker《哲学论文与书信集》（L）及 Remnant & Bennett《人类理智新论》剑桥全译本（RB）。中文通行陈修斋译《人类理智新论》《单子论》、段德智译《神义论》等。",
+    "references": [
+      {
+        "label": "SEP · Gottfried Wilhelm Leibniz 主条目",
+        "url": "https://plato.stanford.edu/entries/leibniz/"
+      },
+      {
+        "label": "SEP · Leibniz's Influence on 19th Century Logic",
+        "url": "https://plato.stanford.edu/entries/leibniz-logic-influence/"
+      },
+      {
+        "label": "Early Modern Texts · Leibniz 著作全译",
+        "url": "https://www.earlymoderntexts.com/authors/leibniz"
+      },
+      {
+        "label": "Project Gutenberg · Theodicy (Huggard 英译本)",
+        "url": "https://www.gutenberg.org/ebooks/17147"
+      }
+    ]
+  },
   "keywords": [
     "单子论",
     "充足理由律",
+    "完全概念",
     "前定和谐",
     "可能世界"
   ],
   "themes": [
     {
-      "id": "leibniz:theme:monads-harmony",
-      "title": "单子论与前定和谐",
-      "guide": "宇宙的终极单位不是死寂广延的原子，而是无数无窗、具内在知觉与欲求的精神力点——“单子”；每个单子如活镜般映照全宇宙，借上帝确立的“前定和谐”彼此同步。",
+      "id": "leibniz:theme:reason-truths",
+      "title": "完全概念、双理性原则与偶然性辩护",
+      "guide": "从亚里士多德命题逻辑中提炼出震撼近代哲学的“谓词包含于主词”（praedicatum inest subjecto）原则，辅以“矛盾律”（支配可经有限步分析归结为同一命题的必然“推理真理”）与“充足理由律”（支配需无限分析却仍受上帝至善选择决定的偶然“事实真理”）。依此推导出“个体完全概念”（CIC）与“不可分辨者同一律”（PII），并在避免斯宾诺莎式逻辑绝对必然论的前提下为自由偶然性开辟“确定而非必然”的模态空间。",
       "workIds": [
-        "leibniz:work:monadology",
-        "leibniz:work:discourse-metaphysics"
+        "leibniz:work:discourse-metaphysics",
+        "leibniz:work:new-essays",
+        "leibniz:work:monadology"
       ]
     },
     {
-      "id": "leibniz:theme:reason-truths",
-      "title": "推理真理、事实真理与充足理由律",
-      "guide": "确立两大逻辑基石：矛盾律统摄必然的推理真理，充足理由律统摄偶然的事实真理；一切真命题中谓词皆内含于主词概念，并构想“普遍符号语言”预告现代数理逻辑。",
+      "id": "leibniz:theme:monads-harmony",
+      "title": "活力力学、无窗单子与前定和谐",
+      "guide": "借落体试验与碰撞分析击败笛卡尔把物体化约为死寂空间广延与 mv 守恒的机械物理学，证明宇宙中真正守恒的是与质量乘速度平方成正比的“活力”（vis viva, mv²），宣告无广延、具内在“知觉”与“欲求”自发性的“无窗单子”才是万有终极实体，而物体与空间则属于“奠基良好的现象”或纯粹相互关系秩序（驳牛顿绝对空间）。借两座校准同步的钟表比喻确立“前定和谐”，彻底消解笛卡尔心身交感与马勒伯朗士偶因论的僵局。",
       "workIds": [
         "leibniz:work:discourse-metaphysics",
+        "leibniz:work:new-system",
+        "leibniz:work:monadology",
+        "leibniz:work:clarke-correspondence"
+      ]
+    },
+    {
+      "id": "leibniz:theme:innate-veins",
+      "title": "微小知觉、有纹理大理石与批判洛克白板说",
+      "guide": "在《人类理智新论》中逐章回应洛克《人类理解论》：针对“心灵绝不能思想而不自知”的经验断言，提出跨越近代心理学边界的“微小知觉”（petites perceptions）理论——如海浪涛声里无数未达意识阈限的微小水滴声，既主宰我们的无意识欲望倾向，又维系肉身休眠期间人格不灭的连续统一。并以“内含赫拉克勒斯雕像天然纹理的大理石”取代白板，凝练“理智中没有什么不是先在感觉中——除了理智本身”的批判理性宣言。",
+      "workIds": [
         "leibniz:work:new-essays"
       ]
     },
     {
       "id": "leibniz:theme:theodicy",
-      "title": "可能世界与神义论",
-      "guide": "回应恶的存在：上帝在无限可能世界中权衡规律简约与现象丰盈的综合极大值，择取了“一切可能世界中的最佳世界”。",
+      "title": "可能世界、三重恶分辨与自然/恩典之城",
+      "guide": "面对培尔基于恶之存在的怀疑挑战与斯宾诺莎的必然神论，区隔形而上学恶（受造物本质上的有限欠缺）、物理恶（苦难）与道德恶（罪），论证在无限多互相竞争、受“共可能性”（compossibility）限制的可能世界之中，上帝凭“道德必然性”（而非逻辑强制）择取“法则极简明而现象极丰盈”的综合极值——即“一切可能世界中的最佳世界”。并在《单子论》终章将机械动力学的“自然王国”与道德正义的“恩典之城”合奏为一。",
       "workIds": [
-        "leibniz:work:theodicy"
-      ]
-    },
-    {
-      "id": "leibniz:theme:innate-veins",
-      "title": "有纹理的大理石与先天潜能",
-      "guide": "在《人类理智新论》中逐章回应洛克，主张心灵并非一无所有的白板，而是布满天然纹理的大理石——经验只是雕琢出早已潜藏其中的先天理性原则。",
-      "workIds": [
-        "leibniz:work:new-essays"
+        "leibniz:work:theodicy",
+        "leibniz:work:monadology",
+        "leibniz:work:discourse-metaphysics"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "leibniz:theme:reason-truths",
+      "to": "leibniz:theme:monads-harmony",
+      "label": "逻辑导本体",
+      "note": "谓词内含于个体完全概念（§§8–9）直接推出实体必须自足包含全宇宙历史而无需外物“窗户”输入，而不可分辨者同一律更与充足理由律联合否决了死寂原子与牛顿绝对均质空间。"
+    },
+    {
+      "from": "leibniz:theme:monads-harmony",
+      "to": "leibniz:theme:innate-veins",
+      "label": "知觉连续",
+      "note": "单子永远无窗自发展开内部表象序列并遵守“自然从不飞跃”的连续律，由此决定了灵魂绝非被动待刻的白板，必藉“微小知觉”与先天天赋结构把握普遍必然真理。"
+    },
+    {
+      "from": "leibniz:theme:reason-truths",
+      "to": "leibniz:theme:theodicy",
+      "label": "充足理由择优",
+      "note": "充足理由律把“为何现实宇宙如此而非别样”追溯至无限可能世界在上帝理智中的共可能权衡，借道德选择之最佳理由既解答了神义论又避开斯宾诺莎宿命论。"
+    }
+  ],
   "works": [
     {
       "id": "leibniz:work:discourse-metaphysics",
       "title": "形而上学谈",
-      "aliases": [],
+      "aliases": [
+        "形而上学序论",
+        "Discours de métaphysique"
+      ],
       "year": "1686",
-      "maturity": "guided",
-      "description": "37 节体系精华，首次集中阐明个体完全概念、实体自发活动、物理规律的合目的性与前定和谐。",
+      "maturity": "deep",
+      "description": "莱布尼茨四十岁盛年写就的 37 节体系结晶（生前未刊，寄送摘要给詹森派哲人阿尔诺引发著名通信交锋）。以极高密度首次确立个体完全概念、不可分辨者同一律、实体无外在流溢交互、活力 mv² 对笛卡尔机械物理学的颠覆，以及科学动力因与神学目的因的双轨并存。",
+      "edition": "37 节（A VI.iv:1529–1588 / GP IV:427–463）",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/leibniz/",
+      "readingNote": {
+        "title": "全书导读：用 37 节微缩架构把逻辑、力学与神学熔为一炉",
+        "summary": "相比近三十年后删繁就简的《单子论》，1686 年《形而上学谈》最珍贵之处在于公开展示了“为什么莱布尼茨要从逻辑真理论推导出形而上学单子论”。",
+        "location": "Discourse on Metaphysics §§1–37（GP IV:427–463）",
+        "closeReading": "全篇清晰呈现“三位一体”的体系推演链：前十三节把上帝最佳选择、谓词包含于主词（§8）与个体完全概念连成一体，直面“确定预知是否摧毁人类自由”的模态风暴（§13）；第 14–22 节转战物理战场，论证若无内在自发之“力（vis viva）”复兴亚里士多德隐德莱希，单纯几何广延便只配作现象幻影（§§17–18），并用光学极值原理证明目的因仍是物理发现的捷径（§22）；最后十五节建构理性主义知识层级、反驳马勒伯朗士“人在上帝中看见一切”并界定有记忆永存的道德精神灵魂。",
+        "sources": [
+          {
+            "label": "SEP · Gottfried Wilhelm Leibniz §3–4",
+            "url": "https://plato.stanford.edu/entries/leibniz/"
+          },
+          {
+            "label": "Early Modern Texts · Discourse on Metaphysics",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "leibniz:work:discourse-metaphysics:sec:sec1-13",
+          "kind": "chapter",
+          "name": "第 1–13 节·完全概念、不可分辨者同一与必然/偶然之分",
+          "title": "《形而上学谈》第 1–13 节·完全概念、不可分辨者同一与必然/偶然之分",
+          "location": "DM §§1–13（A VI.iv:1531–1549 / GP IV:427–439）",
+          "text": "第 1–7 节捍卫善与秩序的客观理性标准：驳斥笛卡尔派与斯宾诺莎把真理与善归结为上帝赤裸任意的意志（§2），提出“完美造物主犹如最高明建筑师”，同时极大化规律的简明普遍性与造物现象的丰盈多样性（§§5–6）。第 8–9 节抛下全书核心炸弹：亚历山大的个体灵魂并非孤立空壳，在任何真肯定命题中谓词皆包含在主词概念之中；因而“个体实体”的本质就是拥有一个足够完备的完全概念（complete individual concept），上帝只消凝视亚历山大的概念，便一眼看穿他必将征服波斯、死于巴比伦乃至与全宇宙每粒微尘的牵连（§8）。由此第 9 节推出不可分辨者同一律（两个实体不可能在一切内在性质上完全相同而仅靠数目或空间区分）与“实体各自从唯一视角映照全宇宙”。第 13 节直面“若全部未来皆内在于完全概念，岂非像斯宾诺莎一样落入宿命论？”的质问，划分绝对必然性（反面自相矛盾）与依赖于上帝自由法令的“确定性/假设必然性”。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf",
+          "readingNote": {
+            "title": "精读要点：阿尔诺读到第 13 节为何惊呼“简直是变相斯宾诺莎宿命论”？",
+            "summary": "如果“恺撒渡过卢比孔河”已经写死在“恺撒的完全概念”之中，说“恺撒当时原本可以不渡河”在逻辑上到底还能有什么真意？",
+            "location": "DM §§8–13（兼对照《致阿尔诺通信集》1686）",
+            "closeReading": "阿尔诺在 1686 年回信中的震撼提问迫使莱布尼茨发展出其哲学史上最深奥的模态形而上学：1）与斯宾诺莎认为宇宙只有“一个”逻辑必然存在样态截然不同，莱布尼茨在上帝理智中设想无数彼此替代的可能世界；2）说“亚当可以不吃禁果”或“恺撒可以不渡河”，并非指同一个包含一切细节的实存个体还能替换部分历史（在严格“超本质主义”视角下，换一个世界里那个不渡河的相似者严格说已是“另一个可能亚当/恺撒”），而是指“不渡河的恺撒概念自身并不自相矛盾（绝对可能）”；恺撒渡河唯有在“上帝自由决定创造这个最佳现实世界”的条件（ex hypothesi）下才必然发生。",
+            "sources": [
+              {
+                "label": "SEP · Leibniz's Modal Metaphysics §1–3",
+                "url": "https://plato.stanford.edu/entries/leibniz-modal/"
+              },
+              {
+                "label": "Early Modern Texts · Discourse on Metaphysics",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "leibniz:work:discourse-metaphysics:sec:sec14-22",
+          "kind": "chapter",
+          "name": "第 14–22 节·实体自足、活力 mv² 批判与目的因回归",
+          "title": "《形而上学谈》第 14–22 节·实体自足、活力 mv² 批判与目的因回归",
+          "location": "DM §§14–22（A VI.iv:1549–1566 / GP IV:439–448）",
+          "text": "第 14–16 节将第 8 节逻辑原理转为因果形而上学：受造实体虽处于一幅公共秩序的协同映射中，相互之间并不发生实在的物理“流入/传质”，每一个实体的一切知觉状态都如“孤立世界一般”由自身本性并随上帝持续保存法则自发展开（§14）；第 16 节更严格区隔自然本性规律与上帝超常法令。第 17–18 节对笛卡尔《哲学原理》展开决定性物理学反击：笛卡尔误把“质量 × 速率（mv）”当作自然守恒量，然而利用伽利略自由落体定律不难证明：将 1 磅物体举升 4 英尺与将 4 磅物体举升 1 英尺耗费同等做功，落地瞬间的速度比却不是 4:1 而是 2:1，说明宇宙真正守恒的是活力（vis viva, mv²），而“力”本身绝不能从纯粹静态几何广延（位置、形状）中推导出来——物理学迫使形而上学重新迎回亚里士多德“实体形式/主动本原”（§§18–19）。第 19–22 节进而抗议笛卡尔与斯宾诺莎把目的因逐出自然哲学的粗暴做法，借费马光学“光线永远选取耗时最少路径”为例证，证明神圣合目的性与机械因果解释两条通道皆臻有效（§22）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf",
+          "readingNote": {
+            "title": "精读要点：为什么一篇纯粹物理力学文章成了摧毁“笛卡尔物质实体”的杀手锏？",
+            "summary": "在 §17–18（同时刊于 1686 年《莱比锡学术纪事》的《简证笛卡尔及其他学者的惊人错误》），莱布尼茨从动能公式直接撕开了广延实体论的裂缝。",
+            "location": "DM §§14–22（重点 §§17–18 与 §22）",
+            "closeReading": "这是 17 世纪科学革命与形而上学交织最辉煌的一幕：1）如果像笛卡尔所言“物体本质仅仅是几何广延”，那么两个相对运动物体的纯几何位置变迁根本分不清究竟谁在动、谁静止，也没有任何内在“抗拒穿透与保持动能”的实在根源；引入主动活力（mv²）与被动惰性阻力之后，纯几何广延退居派生现象，真正的底基是内在能动的“力之实体”；2）第 22 节提出的“两种自然说明王国并存”（一切物理现象既可完全用机械碰撞动力因解释，又可同样完全从最省力/最优雅之目的因极值定理推导）奠定了后来拉格朗日、莫佩尔蒂最小作用量原理的哲学根基。",
+            "sources": [
+              {
+                "label": "SEP · Gottfried Wilhelm Leibniz §4.3 & §4.5",
+                "url": "https://plato.stanford.edu/entries/leibniz/"
+              },
+              {
+                "label": "SEP · Leibniz on Causation",
+                "url": "https://plato.stanford.edu/entries/leibniz-causation/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "leibniz:work:discourse-metaphysics:sec:sec23-37",
+          "kind": "chapter",
+          "name": "第 23–37 节·观念分级、自足理智与精神恩典之国",
+          "title": "《形而上学谈》第 23–37 节·观念分级、自足理智与精神恩典之国",
+          "location": "DM §§23–37（A VI.iv:1566–1588 / GP IV:448–463）",
+          "text": "第 23–25 节重述认识分级标准（《关于认识、真理和观念的沉思》1684）：模糊 vs 清楚（能否辨认该物）、清楚中再分混杂 vs 明白（能否列举充足辨别标志）、明白中再分不充分 vs 充分（能否一路分析至原始简单要素）以及盲目/符号式认识 vs 直观认识；据此精准抓出笛卡尔第五沉思本体论上帝证明的致命缺口——“若未先证明‘至极完满存在者’这一概念自身不暗含逻辑矛盾（即可能存在），切不可贸然推出其必存在”（§23）。第 26–29 节援引柏拉图《美诺篇》回忆说（§26），澄清外物并无微粒飞入心灵刻印观念（驳洛克式经验流入），心灵亦非如马勒伯朗士所言必须借助“在上帝中看万物”（§29），而是早已蕴含表象一切的先天表达潜能。收官 §§30–37 论证恩典与意志协调（“为什么犹大必卖主而仍应受罚？”），将具有反思记忆与道德责任的理性精神灵魂提升为在世界剧场毁灭中亦永不失落的“上帝之城公民”。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf",
+          "readingNote": {
+            "title": "精读要点：第 23 节“本体论证明的兼容性缺口”与第 29 节对马勒伯朗士的超越",
+            "summary": "莱布尼茨并不否定本体论上帝证明，而是敏锐看出笛卡尔偷步省略了“最大正速度或最大正数往往逻辑自相矛盾”这一可能性检验。",
+            "location": "DM §§23–29, §§34–37",
+            "closeReading": "留意第 23 节著名的数学反例（源自莱布尼茨 1676 年向斯宾诺莎展示的手稿）：正如“最快的运动”或“最大的正整数”看似毫无毛病、实则内含逻辑悖论（任何速度皆可加倍），仅仅靠“心中想出一个极完满概念”绝不自动保证它“可能存在”！莱布尼茨因此必须证明所有纯肯定纯粹完美属性（simple positive perfections）彼此皆相容不互斥，才算真正修补了安瑟尔谟—笛卡尔论证（亦是现代哥德尔模态本体论证明的直接源头）。同时留意 §§27–28：为了避免和亚里士多德经验论及偶因论混淆，他强调上帝才是“我们唯一直接外在对象”，而心灵自己内部始终蕴藏着表达万物的全套观念基因。",
+            "sources": [
+              {
+                "label": "SEP · Gottfried Wilhelm Leibniz §6.1 & §7.1",
+                "url": "https://plato.stanford.edu/entries/leibniz/"
+              },
+              {
+                "label": "Early Modern Texts · Discourse on Metaphysics",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "leibniz:work:new-essays",
       "title": "人类理智新论",
-      "aliases": [],
+      "aliases": [
+        "人类理智新论：由莱布尼茨先生针对洛克著作所作",
+        "Nouveaux essais sur l'entendement humain"
+      ],
       "year": "1704（1765出版）",
-      "maturity": "guided",
-      "description": "以对话体逐章回应洛克《人类理解论》，提出“微小知觉”（无意识感知先声）与“有纹理大理石”的天赋理性辩护。",
+      "maturity": "deep",
+      "description": "近代经验论与理性论最详尽、逐章针锋相对的巅峰对话巨著。莱布尼茨以法文撰写四卷对话，让“菲拉勒忒斯”（代表洛克）逐节朗读并辩护《人类理智论》，由“德奥菲卢斯”（代表莱布尼茨）以“有天然纹理的大理石”“微小知觉”“普遍连续律”及推理/事实真理两分法迎头痛击；因洛克于 1704 年秋骤逝，莱布尼茨恪守绅士风度搁置出版，直到 1765 年方才问世并立刻震动康德批判哲学之诞生。",
+      "edition": "序言 + 四卷（A VI.vi:43–527 / GP V:39–509；Remnant & Bennett 剑桥全译本）",
       "source": "https://www.earlymoderntexts.com/authors/leibniz",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/leibniz/",
+      "readingNote": {
+        "title": "全书导读：被忽视的近代哲学最高峰——为什么《新论》比《单子论》更锋利？",
+        "summary": "在《单子论》中许多断言呈格言体，《新论》则通过正面逐卷交手，把莱布尼茨关于潜意识心理、非空白天赋倾向、语言自然种类和逻辑概率的思想彻底展开。",
+        "location": "New Essays, Preface & Books I–IV（A VI.vi:43–527）",
+        "closeReading": "把握《新论》的两重历史效应：1）尽管莱布尼茨在许多日常经验心理学段落极富耐心地赞赏洛克观察敏锐，却在核心认识论原则上寸步不让——因为单靠感觉经验反复叠加只能给出“向来如此的诱导归纳（如‘昨天太阳升起’）”，永远无法解释数学、逻辑与道德公理所具备的“严格普遍性与绝对必然性”（序言 A VI.vi:49–51）；2）1765 年《新论》由 Raspe 首次刊行时，正值康德陷入 1760 年代末前批判转向危机，书中关于“微小知觉”“先天理性非时间性前提”与“理智对感觉的构形作用”直接逼出了康德 1770 年《就职论文》与《纯粹理性批判》的双重回应。",
+        "sources": [
+          {
+            "label": "SEP · Gottfried Wilhelm Leibniz §6",
+            "url": "https://plato.stanford.edu/entries/leibniz/"
+          },
+          {
+            "label": "Early Modern Texts · New Essays Book I",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book1.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "leibniz:work:new-essays:sec:preface-book1",
+          "kind": "chapter",
+          "name": "序言与卷一·“有纹理的大理石”与微小知觉",
+          "title": "《人类理智新论》序言与卷一·“有纹理的大理石”与微小知觉",
+          "location": "A VI.vi:43–108（Preface & Book I）",
+          "text": "序言奠定全书灵魂基调：首先正面迎战洛克（EHU 2.1.10）所谓“心灵不可能在不知情下思考，因而无知觉即空白”，提出震撼心灵哲学史的微小知觉（petites perceptions）理论——人之所以能听见大海轰鸣而分辨不出每一滴浪花、身住水磨房旁久而习之不再察觉水声，证明意识底下随时涌动着无穷多极其微弱或过于熟悉均匀的知觉脉冲（A VI.vi:53–55）；它们既决定了我们的日常习惯与无法言喻的“不安”（第 2.21 章再呼应），又是记忆跨睡眠苏醒不断裂的真实底流。紧接着重塑洛克“白板”喻：假若心灵果真被动，它更像一块布满天然纹路的大理石——那些纹路恰好预埋了赫拉克勒斯雕像的轮廓，感官经验只是雕塑家凿去多余碎石的外在契机（A VI.vi:52）。卷一逐驳洛克反天赋论：先天道德与逻辑真理（如不矛盾律）不必从小便以明晰公式挂在婴儿嘴边，甚至人在日常推论中不自知地仰赖它们，正所谓“理智中没有什么不是先在感觉中——除了理智本身”（Nihil est in intellectu quod non fuerit in sensu, excipe: nisi ipse intellectus，A VI.vi:111，卷二第 1 章第 2 节汇总此句）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book1.pdf",
+          "readingNote": {
+            "title": "精读要点：从“大理石纹路”到“海浪声微知觉”——两个概念如何击中洛克软肋？",
+            "summary": "洛克把“天赋”狭隘地等同于“随时处于聚光灯下的显白意识念头”，而莱布尼茨一举把“无意识心理倾向与逻辑先验架构”拉入讨论中心。",
+            "location": "A VI.vi:47–57（Preface）, 73–88（Book I）, 110–118（II.1）",
+            "closeReading": "注意莱布尼茨如何在卷一巧妙破除洛克的二难诘难：洛克逼问“要么承认婴儿熟知矛盾律，要么承认心灵是待填白板”。莱布尼茨答道：你错把“潜在结构（disposition）”当成了“空无所有之纯粹接受力（nudae facultates）”！没有任何“纯粹空白的潜能”存在（那是经院空谈），任何现实事物的潜能都必定伴有某种确定的内部倾向与构造——就像大理石内部的晶体裂隙绝非空白平面，数学与逻辑必然真理正是植根于理智自身本性、由感觉外缘激发唤醒的“潜在公理”，否则反复十万次感觉经验永远生不出一条必然定理（因为“必然性”绝不可能从感官偶然例证中产生）。",
+            "sources": [
+              {
+                "label": "SEP · Leibniz's Philosophy of Mind",
+                "url": "https://plato.stanford.edu/entries/leibniz-mind/"
+              },
+              {
+                "label": "Early Modern Texts · New Essays Book I",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book1.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "leibniz:work:new-essays:sec:book2-substance-identity",
+          "kind": "chapter",
+          "name": "卷二·空间关系、实体活力与“意识自我”的形而上边界",
+          "title": "《人类理智新论》卷二·空间关系、实体活力与“意识自我”的形而上边界",
+          "location": "A VI.vi:109–270（重点 II.13, 21, 23, 27）",
+          "text": "卷二与洛克开展一场长达两百页的精密概念交锋：在空间与时间问题上（2.13–15），反驳洛克将虚空当作脱离物体独立实存之容器，重申空间只是共存事物之间的秩序关系。在自由与动机问题上（2.21），赞赏洛克以“不安”（uneasiness）纠正旧理性决定论，但将其重新译为无数细碎未觉的微知觉与微冲动合力，指出真正的自由要求理性在“确定理由倾斜但不强迫（inclining without necessitating）”中把握最善。在实体论上（2.23），驳斥洛克把实体嘲笑为不知为何物的空洞“垫脚大象乌龟基质”——若把颜色形状全剥光只剩一个抽象赤裸支架自然荒谬，真正的实体恰是统一诸性质的主动力量（force）。在第 27 章《论同一性》中（A VI.vi:229–247），细致拆解洛克“王子与鞋匠”“记忆断裂则换了一人”思想实验，提出关键修正：虽然外在道德法权赏罚须依托自我意识与记忆（“人格同一性”），但若不靠灵魂形而上学实体内隐连续的微小知觉担保，孤立的意识片段甚至极易在失忆或神圣欺骗假设下碎裂成一盘散沙（并批判洛克 4.3.6“思维物质”揣测纯属违背自然秩序）。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book2.pdf",
+          "readingNote": {
+            "title": "精读要点：从“微知觉串联失忆者”看莱布尼茨对洛克“记忆人格论”的补救与质疑",
+            "summary": "如果人连自己昨晚做过的梦或三岁时的往事都忘了，他还是同一个人吗？莱布尼茨区分“外人/自身可追溯的道德人格”与“自然不灭的真实实体”。",
+            "location": "A VI.vi:175–201（2.21）, 217–247（2.23, 2.27）",
+            "closeReading": "第 2 卷第 27 章堪称 18 世纪最早全面回应洛克《人格同一性》的巅峰文本：莱布尼茨绝非盲目顽固的传统实体论者，他高度肯定洛克区分“生物身体人（Man）”与“道德意识主体（Person）”，甚至在“假如死后失去全部前世记忆，惩罚尚有何意义？”上赞同洛克；但他锋利反问：仅靠回忆（reflection）本身如何证明此刻记得的往事不是幻觉？倘若一个实体完全丧失过往痕迹而仅由上帝在另一个躯壳里强行植入一段假记忆，凭洛克的标准岂不乱套？唯有将道德“自我意识”锚定在自然实体连续不断流变的微小知觉痕链上——即便我暂时忘却幼年往事，别人与全宇宙单子的关联见证依然在自然界维系着同一个我的真实延续（A VI.vi:236–239）。",
+            "sources": [
+              {
+                "label": "SEP · Leibniz's Philosophy of Mind",
+                "url": "https://plato.stanford.edu/entries/leibniz-mind/"
+              },
+              {
+                "label": "Early Modern Texts · New Essays Book II",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book2.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "leibniz:work:new-essays:sec:book3-4-essences-reason",
+          "kind": "chapter",
+          "name": "卷三至卷四·自然种类本质、公理价值与双类真理",
+          "title": "《人类理智新论》卷三至卷四·自然种类本质、公理价值与双类真理",
+          "location": "A VI.vi:271–527（重点 III.6; IV.2, 7, 17）",
+          "text": "卷三第 6 章回应洛克“语言名义本质 vs 不可知实在本质”的物种怀疑论：莱布尼茨承认人类日常分类确实常先依可感表面特征命名（并认可“连续律”使生物界存在过渡物种），但坚决反对将物种归结为纯主观词语拼凑——每类自然物背后实存由几何物理法则界定的内在真本质，科学实验不断逼近并校正我们的名义界说（A VI.vi:309–327）。卷四彻底反击洛克对“一般公理”的轻蔑（洛克在 4.7 讽刺“白是白”“整体大于部分”对求知毫无用处）：莱布尼茨辩称 Euclid 几何证明哪怕最微小的步骤都隐蔽依赖同一律与矛盾律公理的暗中支撑（A VI.vi:406–426）；进而将全部知识重划分为依托理性必然证明的永恒推理真理与依赖经验、归纳及概率演算的事实真理（4.2 & 4.17），并在 4.17 驳斥洛克对传统三段论的轻视，称之为人类思维所发明的最美妙严谨的逻辑法宝之一，只需用新型“普遍计算符号”（特征文字）加以扩展即可囊括关系推演与概率逻辑。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book4.pdf",
+          "readingNote": {
+            "title": "精读要点：从 4.7 节“公理无用论”交锋看康德“分析 vs 综合判断”的前夜",
+            "summary": "洛克讥笑“三角形是三角形”属于毫无营养的琐碎命题（trifling propositions），莱布尼茨却演示“如何把看似平淡的同一律当作推演几何大定理的齿轮”。",
+            "location": "A VI.vi:289–329（III.6）; 361–367, 406–427, 478–492（IV.2, 7, 17）",
+            "closeReading": "细读卷四第 7 章与第 17 章，可以触摸到从古典三段论向现代数理逻辑及康德批判哲学跨越的历史关节：1）洛克认为一切纯同语反复都毫无新知，真正增进知识只能靠经验事实或观念间的实在综合关系；莱布尼茨则在 4.7 犀利示范：正是利用像“全量等于各部分之和”“等量加等量其和仍相等”等被视为“琐碎”的同一性公理，配合严谨定义（definition），欧几里得才得以把算术等式与几何证明全部锁定为无懈可击的演绎链（“2+2=4”并非平庸重复，而是靠定义代入同一律的精彩推导！A VI.vi:413）；2）正是莱布尼茨企图将全部数学命题归结为“定义 + 同一律分析”的雄心，日后逼出了康德在《纯粹理性批判》导言中坚决反驳“数学真理岂是纯分析，`7+5=12` 必属先天综合判断！”。",
+            "sources": [
+              {
+                "label": "SEP · Leibniz's Influence on 19th Century Logic",
+                "url": "https://plato.stanford.edu/entries/leibniz-logic-influence/"
+              },
+              {
+                "label": "Early Modern Texts · New Essays Book IV",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1705book4.pdf"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "leibniz:work:theodicy",
       "title": "神义论",
-      "aliases": [],
+      "aliases": [
+        "神义论：论上帝的善、人的自由与恶的起源",
+        "Essais de Théodicée"
+      ],
       "year": "1710",
-      "maturity": "guided",
-      "description": "生前唯一正式出版的哲学专著，系统讨论恶的形而上学、物理与道德三重区分，引发伏尔泰《老实人》的辛辣讽刺。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "莱布尼茨生前唯一正式刊行并创造“Théodicée”（为上帝的正义辩护）一词的法文哲学巨著，最初缘起于与普鲁士王后索菲·夏洛特探讨皮埃尔·培尔《历史与批判辞典》怀疑论挑战。全书系统回应“若上帝全善全能全知，世界为何充满罪恶与苦痛？”，区分形而上学恶、物理恶与道德恶，提出“一切可能世界中的最佳世界”原理及末篇震古烁今的塞克斯都寓言。",
+      "edition": "导论 + 三部共 417 节 + 附录（GP VI:21–471；Huggard 英译本；段德智中译本）",
+      "source": "https://www.gutenberg.org/ebooks/17147",
+      "catalog": "https://plato.stanford.edu/entries/leibniz/",
+      "additionalSources": [
+        {
+          "label": "Early Modern Texts · Making the Case for God（Causa Dei）",
+          "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1710.pdf"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：伏尔泰嘲笑的不是莱布尼茨本人，而是被抽空深意后的庸俗乐观主义",
+        "summary": "读懂《神义论》首先要抛开《老实人》邦葛罗斯博士的漫画印象：莱布尼茨从不否认现实世界充满真实惨痛与恶行，他论证的只是“任何不包含这些局部恶的世界，作为整体规律与善果反而不及此世”。",
+        "location": "Essais de Théodicée, Preliminary Dissertation & Parts I–III（GP VI:49–365）",
+        "closeReading": "全书由三大理论支柱咬合：1）导论先击退培尔“哲学理性与宗教奥秘绝对水火不容”之说，划清“超越理性（above reason，有限理智暂未贯通）”与“违背理性（against reason，逻辑矛盾绝不可信）”之界线；2）第 1–2 部利用“缺欠（privation）”与“前定意志 vs 后定意志”解释上帝仅仅是恶的“容许者（permissive cause）”而非恶的直接创作者，如同河水推动满载不同重量的船只，水流推力本善，沉船迟缓的根源在于货船自身天然有限的“惯性重量”（§30）；3）第 3 部以无限可能世界“共可能性（compossibility）”限制与塞克斯都寓言彻底区隔“道德必然性”与“命运强迫”。",
+        "sources": [
+          {
+            "label": "SEP · Gottfried Wilhelm Leibniz §7.2",
+            "url": "https://plato.stanford.edu/entries/leibniz/"
+          },
+          {
+            "label": "SEP · Leibniz's Ethics",
+            "url": "https://plato.stanford.edu/entries/leibniz-ethics/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "leibniz:work:theodicy:sec:preliminary-part1",
+          "kind": "chapter",
+          "name": "导论及第一部·三重恶辨析与“货船惯性”隐喻",
+          "title": "《神义论》导论及第一部·三重恶辨析与“货船惯性”隐喻",
+          "location": "Preliminary Dissertation & Part I §§1–106（重点 §§20–33；GP VI:49–162）",
+          "text": "导论反驳皮埃尔·培尔，论证上帝所立永恒真理和谐一致、绝不借荒谬矛盾摧毁人类理性。第一部第 21 节建立著名恶之三分：形而上学恶在于受造物与生俱来的单纯有限不完满（任何受造物只要不是上帝自身便必有限，其“原型理念”早在被造前即永恒躺在神圣理智的“永恒真理领域”内，而非上帝故意造恶，§20）；物理恶在于感性苦难；道德恶在于罪愆。上帝的绝对意愿绝不以物理恶和道德恶为目的，只是为着更大善的联带秩序不得已容许之。第 22–23 节援引经院区分上帝的前定意志（antecedent will：单看每件事自身时，上帝意欲一切善而厌恶一切罪苦）与后定意志（consequent will：纵览一切互相关联的共可能条件后作出的最终总决断）；第 30 节则以“河水推动货船”比喻恶的根源在受造物固有受限之惰性而非造物主驱动之力。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/17147",
+          "readingNote": {
+            "title": "精读要点：从“货船惰性”到“永恒真理区域”——上帝到底能不能造一个毫无罪苦的世界？",
+            "summary": "为什么全能上帝不能随手删掉一条苦难而保留全部其余美好？因为一切可能个体连同其必然相互牵连已在神圣理智中预先锁死了“共可能（compossible）组合”。",
+            "location": "Théodicée Part I §§20–33（GP VI:114–122）",
+            "closeReading": "精读第 20–31 节要捕捉莱布尼茨如何小心走在摩尼教善恶二元论与斯宾诺莎非善非恶自然主义之间的钢丝：一方面，为反驳斯宾诺莎取消善恶目的，他坚称上帝真心只爱善并可构想无数种不同宇宙；另一方面，为免像摩尼教那样把恶归于某个对抗上帝的邪恶物质实体，他把恶溯源至受造物在上帝“理智”（而非意志）中先于创造便固有的逻辑局限与不相容关系（incompossibility）——上帝全能所指的只是“凡逻辑上可共存在者无所不能”，却绝不能强行违背矛盾律去“把圆画成方的”或“同时保留大善的全部物理因果律又奇迹般抽干其副产品痛苦”。",
+            "sources": [
+              {
+                "label": "SEP · Gottfried Wilhelm Leibniz §7.2",
+                "url": "https://plato.stanford.edu/entries/leibniz/"
+              },
+              {
+                "label": "Project Gutenberg · Theodicy",
+                "url": "https://www.gutenberg.org/ebooks/17147"
+              }
+            ]
+          }
+        },
+        {
+          "id": "leibniz:work:theodicy:sec:part2-3-best-world",
+          "kind": "chapter",
+          "name": "第二至三部·最佳可能世界极值与“塞克斯都寓言”",
+          "title": "《神义论》第二至三部·最佳可能世界极值与“塞克斯都寓言”",
+          "location": "Parts II–III §§107–417（重点 §§167–204, §§405–417；GP VI:163–365）",
+          "text": "第二、三部系统击退斯宾诺莎“一切可能之事皆必现实发生”（§§173, 372）的绝对必然论：大量可能骑士小说与乌托邦从未亦永不现实存在，真实宇宙的诞生完全源于上帝从无限备选方案中依据“最佳原则”作出的智慧比较（§§167–204）。“最佳可能世界”绝不等于“局部个体享乐最多或毫发无伤的世界”，而是在物理律法简约度、造物丰盈度与道德精神恩典秩序综合算计下，任何替补世界都只能带来更逊整全价值的唯一最高峰（就像交响乐的某些不协和刺耳音符恰托衬出整体和声的辉煌，§12）。第 3 部收尾（§§405–417）续写文艺复兴学者洛伦佐·瓦拉的《自由意志对话》：雅典娜帕拉斯引领怀疑宿命的神父西奥多登上由无限可能世界堆叠而成的巨大金字塔“命运宫殿”——在底层世界可见守分耕田或平庸安老而从不作恶的另类“塞克斯都”，唯独金字塔光芒万丈的塔尖（本现实世界）在整体善度上凌驾一切，其中却恰包含着塞克斯都自由奔赴罗马犯下篡夺强暴罪行从而激起罗马共和革命的完整历史链条。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/17147",
+          "readingNote": {
+            "title": "精读要点：命运宫殿的塔尖悖论——为什么最佳世界恰需要“犯罪的塞克斯都”？",
+            "summary": "在帕拉斯带领西奥多参观的那座无限金字塔中，莱布尼茨用文学寓言把模态形而上学、道德责任与神义论压进一幅令后世着迷（亦令德勒兹写就《褶子》）的图景。",
+            "location": "Théodicée §§173, 200–204, 372, 405–417（GP VI:217, 236–240, 357–365）",
+            "closeReading": "精读塞克斯都寓言（§§405–417）能立刻看出伏尔泰《老实人》嘲讽的盲点与真靶心：1）在寓言中，朱庇特并没有“逼迫”塞克斯都犯罪，塞克斯都在每一间“世界厅堂”里都是按自身自由意志决定行事（底层那几个不犯罪的“准塞克斯都”分别处于完全不同的整体世界规则与历史脉络之中）；2）然而尖锐的哲学张力恰恰浮现于此——既然塔尖世界的全局善确实高于其余所有世界，甚至比那个“塞克斯都不犯罪的世界”总体更优，那么塞克斯都本人当年难道不该抱怨：“为什么偏偏挑中了含着我下地狱犯罪的那个塔尖世界，而不是让我舒舒服服当个底层的诚实农夫？”莱布尼茨答曰，整体秩序高于单个局部且上帝不以牺牲普遍宇宙法则为代价偏袒个人——而伏尔泰在 1755 年里斯本大地震十万人惨死废墟前发出的怒吼，正是从这冰冷的“整体宏大最优化”处引爆现代反思。",
+            "sources": [
+              {
+                "label": "SEP · Leibniz's Modal Metaphysics §4–5",
+                "url": "https://plato.stanford.edu/entries/leibniz-modal/"
+              },
+              {
+                "label": "Project Gutenberg · Theodicy",
+                "url": "https://www.gutenberg.org/ebooks/17147"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "leibniz:work:monadology",
       "title": "单子论",
-      "aliases": [],
-      "year": "1714",
-      "maturity": "guided",
-      "description": "90 节如钻石般精炼的晚年体系纲要，浓缩单子知觉、充足理由律、前定和谐与恩典之城。",
+      "aliases": [
+        "La Monadologie"
+      ],
+      "year": "1714（1720德/1721拉丁文首刊）",
+      "maturity": "deep",
+      "description": "莱布尼茨临终前两年在维也纳为萨伏伊亲王欧根撰写（法文原稿直至 1840 年方正式出版）的九十节微型钻石体系纲要。全篇犹如九十步连环公理，从“有复合物必有无广延的单纯实体（单子）”一路推展至“单子无窗”、反机械论的“磨坊论证”、矛盾律与充足理由律双原则、上帝作为必然存在者、生物先成有机体嵌套，以及自然力学与道德恩典之城在“前定和谐”中的宏伟交响。",
+      "edition": "90 节（GP VI:607–623 / AG 213–225；陈修斋中译本）",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf",
+      "catalog": "https://plato.stanford.edu/entries/leibniz/",
+      "readingNote": {
+        "title": "全书导读：九十段相互咬合的钻石链条——读《单子论》必须把节次连成四大阶梯",
+        "summary": "许多初学者误把单子当作某种飘浮在空间里的微型心灵原子；实则第 1–18 节从根本上排除了空间广延作为终极实在的资格，并将心智感知置于物质现象之先。",
+        "location": "Monadology §§1–90（GP VI:607–623）",
+        "closeReading": "全书九十节结构严密至极，可清晰拆作四阶攀登：第一阶（§§1–18）立定本体基石——单子“无部分、无广延、无窗户”，靠内在“知觉与欲求”分化并给出“磨坊论证”击穿物理主义；第二阶（§§19–37）划分从裸单子到动物灵魂再到理性心灵的升阶，进而端出矛盾律与充足理由律两大逻辑枢纽；第三阶（§§38–55）从偶然宇宙因果链上升到必然上帝及无限可能世界择优；第四阶（§§56–90）回降现世宇宙，展现每颗单子作为“宇宙活镜”、物质如“充满鱼群的池塘”之有机嵌套，以及“自然王国”与“恩典之城”的终极合奏。建议对照同年的《自然与恩典的原则》（18 节）合读以补充物理“力”之环节。",
+        "sources": [
+          {
+            "label": "SEP · Gottfried Wilhelm Leibniz §5",
+            "url": "https://plato.stanford.edu/entries/leibniz/"
+          },
+          {
+            "label": "Early Modern Texts · Monadology",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "leibniz:work:monadology:sec:monads-perception",
+          "kind": "chapter",
+          "name": "第 1–18 节·无窗单子、知觉欲求与“磨坊论证”",
+          "title": "《单子论》第 1–18 节·无窗单子、知觉欲求与“磨坊论证”",
+          "location": "Monadology §§1–18（GP VI:607–609）",
+          "text": "第 1–3 节由最简明公理切入：既然宇宙间存在复合体（aggregates），就必定存在构成它们的单纯实体（即“单子” monad）；而凡单纯者绝无部分，故既无广延、无形状，亦不可自然分割。单子不能借部件拼散而生成或瓦解，唯能靠上帝瞬间“创造或毁灭”（§§4–6）。第 7 节刻下名垂青史的宣言：“单子没有可供任何东西进出的窗户（Les monades n'ont point de fenêtres）”——既无偶性脱离自身游荡到他处，亦无外物撞入更改单子内部。那么互不相同的单子凭什么区分与变化（§§8–15）？纯靠内部两种本质活动：知觉（perception：在绝对单纯的“一”中瞬时表象“多”的暂态）与欲求（appetition：推动一个知觉向另一个知觉过渡的内在驱力）。第 17 节献上当代心智哲学最常征引的“磨坊论证”（Mill Argument）：设想存在一部能思考、感受和知觉的机器，我们把它的比例放大到像磨坊一样可以走进去参观——在里头你所能看见的永远只是互相推挤撞击的齿轮零件，绝无半点足以说明“知觉本身”的东西！由此彻底证明知觉只能属于单纯实体（单子），绝不可能出自任何复合广延机器。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf",
+          "readingNote": {
+            "title": "精读要点：从 §17“磨坊论证”到现代心智哲学中的“意识解释鸿沟”",
+            "summary": "莱布尼茨在 1714 年写下的磨坊思想实验，惊人地预演了当代“感质（Qualia）难题”与大卫·查尔默斯所谓“意识困难问题”。",
+            "location": "Monadology §§1–18（尤其 §§7, 14, 17）",
+            "closeReading": "细读 §§7–17 时注意两条现代共鸣极其深刻的逻辑：1）在 §17“磨坊”中，莱布尼茨对物理主义的狙击并不依赖神秘灵魂教条，而是一个纯粹概念—解释性批判——所有机械部件（大小、形状、位置移动与局部撞击）按定义都是关系与外部运动排列的组合，无论把它们拼得多复杂精细，都只产生空间运动结果，却无从凭空生发“主观表象体验（知觉）”；2）同时在 §14 严正指出笛卡尔把“知觉”窄化为清醒的“统觉/自我意识（apperception）”犯了大错——即便陷入昏迷沉睡而无自觉统觉，单子依然保有无数连续不断的微小知觉，否则醒来时根本无从在连续中重新点燃意识。",
+            "sources": [
+              {
+                "label": "SEP · Leibniz's Philosophy of Mind",
+                "url": "https://plato.stanford.edu/entries/leibniz-mind/"
+              },
+              {
+                "label": "Early Modern Texts · Monadology",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "leibniz:work:monadology:sec:souls-principles",
+          "kind": "chapter",
+          "name": "第 19–37 节·单子等级阶梯与双理性公理基石",
+          "title": "《单子论》第 19–37 节·单子等级阶梯与双理性公理基石",
+          "location": "Monadology §§19–37（GP VI:610–613）",
+          "text": "第 19–30 节依据知觉明晰度排出宇宙存在阶梯：裸单子（仅具懵懂微知觉的日常物质基础）；灵魂（具较清晰感知与记忆，动物及日常人类在“狗怕挨过打的棍子”式习惯联想中四分之三时间皆按经验主义动物方式行事，§§26–28）；理性心灵（esprits，唯独人能借“统觉”反观“我”之自身，并因掌握永恒必然真理与科学演绎法则而超越单纯经验联想，§§29–30）。第 31–36 节随即将全部理性主义认识论压缩进两项无上公理：矛盾律（依据之判定一切“含矛盾为假、与假相矛盾者为真”）与充足理由律（依据之断定没有任何事实可以真实存在、没有任何陈述可以为真，除非有“为什么它如此而不那样”的充足理由，尽管这理由往往非人所尽知）。由此切分真理二分（§§33–36）：推理真理必然且反面不可能，经有限步骤即可分析拆解至同一原命题；事实真理偶然且反面可能，其具体因果条件沿时间序列向前无限分枝，唯有落在无限之外的终极实体上才能找到充分说明。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf",
+          "readingNote": {
+            "title": "精读要点：第 28 节“经验主义者跟狗有什么区别？”与“无限分析 vs 有限分析”",
+            "summary": "莱布尼茨对经验习惯论的讽刺和休谟后来恰恰反过来用“狗一样的人性习惯”拆解理性归纳，形成西方哲学史绝妙对位。",
+            "location": "Monadology §§26–37（尤其 §§28–36）",
+            "closeReading": "留意两处绝妙交锋：1）在第 28 节，莱布尼茨直言纯经验医生只靠过往百次见某草药退烧便期待下次有效，恰像挨过棍打的狗见到棍子便嚎叫逃窜——人之所以高于动物和“纯粹经验主义者”（Empirics），全因唯独理性心灵能通过科学演绎看透“为什么昨天发生者今日必然按几何与永恒真理继续如此”；有趣的是，三十年后休谟在《人性论》恰恰拍案认同“我们在自然因果预期上确实跟狗同样靠动物习惯！”；2）在 §§33–36 中，由于偶然事实真理涉及整个现实宇宙无限复杂的细节，唯有上帝无限理智能一眼看尽那条“无限分析链”，有限人类则只能靠经验观测逼近其充足理由（即“有限分析 vs 无限分析”这一偶然性判定标准）。",
+            "sources": [
+              {
+                "label": "SEP · Gottfried Wilhelm Leibniz §3.3–3.4 & §6.2",
+                "url": "https://plato.stanford.edu/entries/leibniz/"
+              },
+              {
+                "label": "Early Modern Texts · Monadology",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "leibniz:work:monadology:sec:god-possible-worlds",
+          "kind": "chapter",
+          "name": "第 38–55 节·必然上帝存在与最佳世界竞争现实化",
+          "title": "《单子论》第 38–55 节·必然上帝存在与最佳世界竞争现实化",
+          "location": "Monadology §§38–55（GP VI:613–616）",
+          "text": "承接第 37 节“偶发细节链条无论溯回多远都仍是待解释之偶然”，第 38–41 节推出宇宙论上帝证明：在偶然序列之外必定存在一个本身绝无局限、无外部界限从而涵容尽全部完满实在性的必然实体——上帝，否则偶然世界整体便违背充足理由律。第 43–45 节更巧妙打通本质领域与存在领域，重构极简本体论证明：上帝不仅是现实存在之源，更是“一切本质（可能性）的故乡”；若必然存在者甚至“不可能是可能的”（即其概念自相矛盾），世上一切事物便连“可能存在”都不再可能（因为可能性本身须安居在必然实在中，§44）；既然没有任何事物能阻碍不包含否定的绝对必然者成为可能，所以“唯独上帝，只要可能，即必现实存在”（§45）。第 46–48 节猛烈抨击笛卡尔“永恒真理出于上帝任性决定”，指出真理只依赖上帝理智而不依意志；第 53–55 节由此引出“最佳可能世界”：由于上帝理智内蕴无限多互竞争求生的可能世界，其智慧辨识最善、至善择取最善、大能现实化最善。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf",
+          "readingNote": {
+            "title": "精读要点：第 44–45 节“可能性模态本体论证明”为什么令当代分析哲学家着迷？",
+            "summary": "在补充完《形而上学谈》§23 的兼容性要求后，莱布尼茨更进一步用“如果没有必然基础，甚至连‘可能真理’都无处栖身”论证上帝之可能性。",
+            "location": "Monadology §§38–55（重点 §§43–48, 53–55）",
+            "closeReading": "留意第 43–46 节极其精微的理性神学策略：1）日常数学命题 `2+2=4` 就算世上没有物理圆或物理苹果依然永真——莱布尼茨质问“这些永恒真理如果完全脱离任何现实心灵而独立悬浮在虚空中，那岂不是成了不可思议的柏拉图幽灵？”它们必须安放在永恒存在的神圣理智之内（§43–44），这等于用概念现实性给模态本体论证明补上了“可能存在前提”；2）在 §46 严正划清上帝“理智”与“意志”的分工：数学与正义永恒法则源出于上帝理智自身本性（不随意志任性涂改），上帝的自由意志唯有面对偶然现实世界时才依据最佳原则大显身手（§§53–55）。",
+            "sources": [
+              {
+                "label": "SEP · Gottfried Wilhelm Leibniz §7.1",
+                "url": "https://plato.stanford.edu/entries/leibniz/"
+              },
+              {
+                "label": "SEP · Leibniz's Modal Metaphysics §2",
+                "url": "https://plato.stanford.edu/entries/leibniz-modal/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "leibniz:work:monadology:sec:harmony-city-of-god",
+          "kind": "chapter",
+          "name": "第 56–90 节·宇宙活镜、有机嵌套、前定和谐与恩典之城",
+          "title": "《单子论》第 56–90 节·宇宙活镜、有机嵌套、前定和谐与恩典之城",
+          "location": "Monadology §§56–90（GP VI:616–623）",
+          "text": "第 56–62 节描绘单子与万有的整体交织：每颗单子以其自身视点“永恒地活体反映全宇宙”（miroir vivant perpétuel，§56），虽知觉清晰度局限在临近身体，但暗中在微小知觉里随全宇宙每一微震而颤动（正如“一水之微亦接天涯海角”）。第 63–77 节将当时列文虎克显微镜发现融入哲学，宣告自然界无一处荒芜死寂：一池清水犹如充满鱼群的园林（§67），而任何微观粒子里又套嵌着无穷多层带有主导单子的神圣天然机器（有机体），甚至连生死也只是机体的展卷与卷缩而非灵魂的绝对灭绝。第 78–81 节以前定和谐（harmonie préétablie）收束心身与因果难题：灵魂依照自身意欲目的因法则运作，身体依照纯机械碰撞动力因法则运作，“彼此毫不干预，却因上帝预先调准而仿佛互相作用于对方一样严丝合缝”。第 82–90 节最终升华为政治—神学宏图：具备自我意识的理性心灵（esprits）构成由上帝作仁慈君主的道德共同体恩典之城（City of God），与物理自然王国在最高和谐中合流——罪罚必在机械自然法则自身运转中自然清算、善行必借自然通道获赏，无须外在奇迹补救。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf",
+          "readingNote": {
+            "title": "精读要点：从“全息活镜（§56）”到“花园池塘（§67）”——巴洛克式无限折叠宇宙",
+            "summary": "第 56–90 节展现的不是机械原子拼图，而是一个每一滴水珠都嵌套着无穷生命、每个灵魂都在各自视角里折叠全宇宙的生机论宇宙。",
+            "location": "Monadology §§56–90（尤其 §§56, 66–69, 78–81, 85–90）",
+            "closeReading": "读懂收官段落需抓住两条贯穿欧陆后世（直至胡塞尔、康德与德勒兹《褶子》）的哲学洞见：1）有机机器 vs 人造机器（§64）：人类工匠造的钟表齿轮拆开只是粗铁块，神造生物“哪怕再微小的部分仍是机器，直到无穷”（machines dans leurs moindres parties jusqu'à l'infini），这既解决了“单子非物质、物质却有形”的“复合体作为奠基良好现象（phenomenon bene fundatum）”难题，又启发 20 世纪分形与生态整体观；2）双王国预调和谐（§§78–81 & §§87–89）：不同于笛卡尔在松果腺强行违背能量/动量守恒，亦不同于牛顿上帝需要像钟表匠定期“上发条修补宇宙”，莱布尼茨把伦理报应与自然物理定律完美折叠进同一部开天辟地便一次校准到尽善的宇宙总谱之中。",
+            "sources": [
+              {
+                "label": "SEP · Gottfried Wilhelm Leibniz §4.4–4.5 & §5",
+                "url": "https://plato.stanford.edu/entries/leibniz/"
+              },
+              {
+                "label": "Early Modern Texts · Monadology",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1714b.pdf"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "leibniz:work:new-system",
+      "title": "关于自然本性与实体交流的新系统",
+      "aliases": [
+        "新系统",
+        "Système nouveau de la nature et de la communication des substances"
+      ],
+      "year": "1695",
+      "maturity": "guided",
+      "description": "莱布尼茨在巴黎《学者杂志》公开发表的突破性论文，首次向全欧知识界系统提出“单纯实体力学、反对笛卡尔偶因论机械神入干预”以及“两座精准独立运转却永保同步之钟表”的“前定和谐”经典比喻，随即引爆与皮埃尔·培尔的多年哲学论战。",
+      "edition": "GP IV:477–487 / AG 138–145",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1695c.pdf",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "leibniz:work:clarke-correspondence",
+      "title": "与克拉克通信集",
+      "aliases": [
+        "莱布尼茨—克拉克论战书简",
+        "Leibniz-Clarke Correspondence"
+      ],
+      "year": "1715–1716（1717出版）",
+      "maturity": "guided",
+      "description": "莱布尼茨去世前与牛顿神学—哲学全权代言人塞缪尔·克拉克往返五轮（莱布尼茨第五信写成未及待复即病逝）的世纪经典大辩论。莱布尼茨运用充足理由律与不可分辨者同一律连环狙击牛顿“绝对空间（上帝的感觉器官）”与“绝对时间”实体观，正面捍卫时空作为共存与继起秩序的“关系论”，并对后来康德与爱因斯坦相对论时空观产生深远启发。",
+      "edition": "五封去信与五封答复（GP VII:352–440 / H. G. Alexander 校本）",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/leibniz1715.pdf",
       "readingNote": null,
       "sections": []
     }
