@@ -1956,13 +1956,13 @@
     "fromPerson": "kant",
     "toPerson": "frege",
     "fromNode": "kant:work:pure-critique:sec:preface-intro",
-    "toNode": "frege:work:foundations-arithmetic",
+    "toNode": "frege:work:foundations-arithmetic:sec:anti-empiricism-psychologism",
     "type": "回应",
-    "note": "弗雷格在《算术基础》中直接检审康德关于“算术是先天综合判断”的论断，主张算术命题其实纯粹是分析的——只要用全新的量词逻辑替代旧三段论，算术就可完全还原为逻辑。",
+    "note": "弗雷格在《算术基础》开篇与结尾直接检审康德关于“算术是先天综合判断、依赖时间感性直观”的论断，指出康德受限于亚里士多德三段论贫弱形式，实则只要采用量词与函数—自变元逻辑，算术完全是纯分析的。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/frege/",
     "reference": {
-      "label": "弗雷格《算术基础》§§3–4, 87–89",
+      "label": "弗雷格《算术基础》§§3–4, 87–89 对照康德《纯粹理性批判》B14–17, A51/B75",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2003,14 +2003,14 @@
     "id": "frege-husserl",
     "fromPerson": "frege",
     "toPerson": "husserl",
-    "fromNode": "frege:work:foundations-arithmetic",
+    "fromNode": "frege:work:foundations-arithmetic:sec:anti-empiricism-psychologism",
     "toNode": "husserl:work:logical-investigations:sec:prolegomena",
     "type": "回应",
-    "note": "弗雷格在 1894 年尖锐批评胡塞尔早期《算术哲学》混同了客观数理概念与主观心理活动；随后胡塞尔在《逻辑研究》第一卷《纯粹逻辑学导论》全面清算心理主义，完成向纯粹逻辑与现象学的决定性转折。",
+    "note": "弗雷格自《算术基础》导论立下反心理主义铁律，并于 1894 年书评尖锐批评胡塞尔早期《算术哲学》混同客观数理概念与主观心理表象活动；随后胡塞尔在《逻辑研究》第一卷《纯粹逻辑学导论》全面清算心理主义，完成向纯粹逻辑与现象学的决定性转折。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/husserl/",
     "reference": {
-      "label": "弗雷格评胡塞尔《算术哲学》（1894）与胡塞尔《逻辑研究》第一卷 §§17–51（Hua XVIII）",
+      "label": "弗雷格评胡塞尔《算术哲学》（1894）、《算术基础》§§26–27 与胡塞尔《逻辑研究》第一卷 §§17–51（Hua XVIII）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2147,14 +2147,14 @@
     "id": "frege-russell",
     "fromPerson": "frege",
     "toPerson": "russell",
-    "fromNode": "frege:work:foundations-arithmetic",
-    "toNode": "russell:work:principia-mathematica",
+    "fromNode": "frege:work:grundgesetze:sec:basic-law-v-paradox",
+    "toNode": "russell:work:principia-mathematica:sec:ramified-types",
     "type": "回应",
-    "note": "1902 年罗素致信弗雷格，指出其《算术基本规律》第五公理导致“不包含自身的一切集合所组成的集合”这一致命悖论（罗素悖论），随后罗素借类型论在《数学原理》中重启逻辑主义工程。",
+    "note": "1902 年 6 月罗素致信弗雷格，指出其《算术基本规律》第五公理导致“不包含自身的一切集合所组成的集合”致命悖论（罗素悖论），迫使弗雷格在卷二《后记》承认体系根基动摇；随后罗素与怀特海在《数学原理》创立分枝类型论以延续逻辑主义工程。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/russell-paradox/",
     "reference": {
-      "label": "罗素致弗雷格信（1902 年 6 月 16 日）与《数学原理》导论",
+      "label": "罗素致弗雷格信（1902.6.16）、弗雷格《算术基本规律》I §20 & II《后记》、罗素《数学原理》导论第 2 章",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2243,14 +2243,14 @@
     "id": "frege-wittgenstein",
     "fromPerson": "frege",
     "toPerson": "wittgenstein",
-    "fromNode": "frege:work:sense-and-reference",
+    "fromNode": "frege:work:sense-and-reference:sec:sinn-bedeutung",
     "toNode": "wittgenstein:work:tractatus:sec:world-facts",
     "type": "交往",
-    "note": "青年维特根斯坦三度赴耶拿拜访弗雷格，后者建议他去剑桥追随罗素；《逻辑哲学论》序言明确向“弗雷格的宏伟著作”致敬，并吸收了语境原则（§3.3）与涵义/指称思路。",
+    "note": "青年维特根斯坦三度赴耶拿拜访弗雷格，后者建议他赴剑桥追随罗素；《逻辑哲学论》序言公开向“弗雷格的宏伟著作”致敬，直接承接《算术基础》语境原则（§3.3），同时反对将句子当成“真/假值专名”而改以图像论改造涵义与指称之分。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/wittgenstein/",
     "reference": {
-      "label": "维特根斯坦《逻辑哲学论》序言与 §§3.3–3.314",
+      "label": "维特根斯坦《逻辑哲学论》序言、§§3.144, 3.3–3.314, 4.063 对照弗雷格《算术基础》§62 &《论涵义与指称》",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2259,14 +2259,14 @@
     "id": "russell-wittgenstein",
     "fromPerson": "russell",
     "toPerson": "wittgenstein",
-    "fromNode": "russell:work:logical-atomism",
+    "fromNode": "russell:work:logical-atomism:sec:facts-atomic",
     "toNode": "wittgenstein:work:tractatus:sec:logic-tautology",
     "type": "师承",
-    "note": "维特根斯坦在剑桥师从罗素期间展开激烈辩论，深刻影响了罗素的《逻辑原子主义哲学》，又在《逻辑哲学论》中彻底推翻罗素类型论与逻辑常项指称观，转而提出真值函项与重言式观。",
+    "note": "维特根斯坦在剑桥师从罗素期间展开激烈辩论，深刻重塑了罗素的《逻辑原子主义哲学》（罗素第 I 讲开篇公开致谢这位前线门生）；同时维特根斯坦在《逻辑哲学论》中彻底拒斥罗素类型论与“否定/一般事实”及逻辑常项指称观，转而提出真值函项与重言式观。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/wittgenstein/",
     "reference": {
-      "label": "维特根斯坦《逻辑哲学论》序言、§§3.33–3.333, 4.0312, 5.4",
+      "label": "维特根斯坦《逻辑哲学论》序言、§§3.33–3.333, 4.0312, 5.4 对照罗素《逻辑原子主义哲学》第 I–III, VII 讲",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2323,14 +2323,14 @@
     "id": "frege-carnap",
     "fromPerson": "frege",
     "toPerson": "carnap",
-    "fromNode": "frege:work:begriffsschrift",
+    "fromNode": "frege:work:begriffsschrift:sec:function-quantifier",
     "toNode": "carnap:work:aufbau",
     "type": "师承",
-    "note": "卡尔纳普在耶拿大学连续修读弗雷格的《概念文字》与逻辑课，成为弗雷格最杰出的亲传弟子之一，并将弗雷格的逻辑工具转化为维也纳学派形式语义学与逻辑分析的利器。",
+    "note": "卡尔纳普在耶拿大学连续修读弗雷格《概念文字》及逻辑课程，是弗雷格最杰出的亲传弟子；他在《世界的逻辑构造》与《意义与必然性》中系统继承弗雷格的谓词量词演算与涵义/指称思路（改铸为内涵/外延方法），成为逻辑经验主义形式语义学的引擎。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/carnap/",
     "reference": {
-      "label": "卡尔纳普《知识自传》第 1 节",
+      "label": "卡尔纳普《知识自传》第 1 节与《意义与必然性》§28–30 对照弗雷格《概念文字》与《论涵义与指称》",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2902,11 +2902,11 @@
     "fromNode": "popper:work:logic-scientific-discovery:sec:demarcation",
     "toNode": "kuhn:work:structure-scientific-revolutions:sec:normal-science-crisis",
     "type": "回应",
-    "note": "库恩以科学史事实反驳波普尔的持续证伪论：科学家平时并非忙于推翻基础理论，而是在“范式”指引下解谜，遇到个别反常首先怀疑实验而非立刻放弃范式；1965 年伦敦国际 colloquium 二人正面交锋。",
+    "note": "库恩以科学史实证研究直接挑战波普尔《科学发现的逻辑》的持续证伪主义：指出成熟科学家平时并非忙于推翻基础定律，而是在“范式”指引下解谜，遇到反常首先检讨实验条件与辅助假说而非立刻证伪核心范式，唯有反常积重难返引发危机时才出现范式革命。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/thomas-kuhn/",
     "reference": {
-      "label": "库恩《发现的逻辑还是研究的心理学？》（1970）与《科学革命的结构》第 8、12 章",
+      "label": "库恩《科学革命的结构》第 8、12 章与《必要的张力》第 11 章（1970）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2918,11 +2918,11 @@
     "fromNode": "quine:work:from-logical-point:sec:two-dogmas-essay",
     "toNode": "kuhn:work:structure-scientific-revolutions:sec:incommensurability-postscript",
     "type": "承接",
-    "note": "库恩在《科学革命的结构》序言及 1969 年后记中点名感谢蒯因对分析/综合二分的瓦解与翻译不确定性洞见，认为二者为理解范式间“不可通约性”与观察渗透理论提供了语言哲学支撑。",
+    "note": "库恩在《科学革命的结构》序言及《1969 年后记》第 5 节公开致谢蒯因在《经验论的两个教条》中对分析/综合二分的瓦解与在《语词和对象》中提出的“彻底翻译不确定性”，并据以澄清竞争范式间的局部语义不可通约与局部转译路径。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/thomas-kuhn/",
     "reference": {
-      "label": "库恩《科学革命的结构》序言、1969 年后记 §5",
+      "label": "库恩《科学革命的结构》序言、1969 年后记 §5 对照蒯因《两个教条》与《语词和对象》第 2 章",
       "kind": "primary"
     },
     "additionalReference": null
@@ -3708,7 +3708,7 @@
     "fromPerson": "leibniz",
     "toPerson": "frege",
     "fromNode": "leibniz:work:discourse-metaphysics:sec:sec1-13",
-    "toNode": "frege:work:begriffsschrift",
+    "toNode": "frege:work:begriffsschrift:sec:function-quantifier",
     "type": "承接",
     "note": "弗雷格在《概念文字》序言与《算术基础》§65 公开援引莱布尼茨“通用特征语言”（lingua characteristica）与“推理演算”（calculus ratiocinator）构想及 salva veritate 同一判准，以形式谓词逻辑实现莱布尼茨理性主义符号逻辑百年夙愿。",
     "main": false,
@@ -3724,7 +3724,7 @@
     "fromPerson": "leibniz",
     "toPerson": "russell",
     "fromNode": "leibniz:work:discourse-metaphysics:sec:sec1-13",
-    "toNode": "russell:work:problems-of-philosophy",
+    "toNode": "russell:work:problems-of-philosophy:sec:universals-apriori",
     "type": "回应",
     "note": "罗素于 1900 年撰写《对莱布尼茨哲学的批判性阐释》，指出莱布尼茨整套无窗单子形而上学深植于“凡命题皆可还原为主词—谓词形式”的传统逻辑假设；正是为克服莱布尼茨无法容纳“外部关系”的困境，罗素建构起多元关系逻辑与逻辑原子论。",
     "main": false,
@@ -3783,5 +3783,197 @@
     },
     "additionalReference": null,
     "label": "理性极限：赌注决断 vs 信仰跳跃"
+  },
+  {
+    "id": "mill-frege",
+    "fromPerson": "mill",
+    "toPerson": "frege",
+    "fromNode": "mill:work:system-of-logic:sec:book2-deduction-empiricism",
+    "toNode": "frege:work:foundations-arithmetic:sec:anti-empiricism-psychologism",
+    "type": "回应",
+    "note": "弗雷格在《算术基础》§§7–11 与 §§23–25 集中炮轰密尔《逻辑体系》第二卷把算术定律归结为物理石子或姜饼堆积经验归纳的学说，反证零与超大数皆无物理堆积体验、且数字属于概念而非物理聚合，一举立起逻辑主义反经验论防线。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/frege/",
+    "reference": {
+      "label": "弗雷格《算术基础》§§7–11, 23–25（1884）对照密尔《逻辑体系》2.6（CW VII:252–262）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "frege-russell-denoting",
+    "fromPerson": "frege",
+    "toPerson": "russell",
+    "fromNode": "frege:work:sense-and-reference:sec:sinn-bedeutung",
+    "toNode": "russell:work:on-denoting:sec:grays-elegy-frege",
+    "type": "回应",
+    "note": "在《论指称》（Mind 1905）中段，罗素以晦涩却著名的“格雷挽歌”论证正面交锋弗雷格《论涵义与指称》：拒绝把“涵义”与“指称”双双当作可充当指涉客体的实体层，改以在命题语境中完全消去限定摹状词的不完全符号方案重构同一性与空指称。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/descriptions/",
+    "reference": {
+      "label": "罗素《论指称》（Mind 14, 1905, pp. 483–488）对照弗雷格《论涵义与指称》（1892）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "berkeley-russell",
+    "fromPerson": "berkeley",
+    "toPerson": "russell",
+    "fromNode": "berkeley:work:principles:sec:part1-1-33",
+    "toNode": "russell:work:problems-of-philosophy:sec:sense-data-acquaintance",
+    "type": "回应",
+    "note": "罗素在《哲学问题》第 4 章《唯心论》直接检验贝克莱“存在即被感知”，指出贝克莱混淆了作为心理活动的“认知行为”（apprehension）与作为认知对象的“感觉材料”（sense-datum），论证对象本身无须必然依存于心智之内。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/russell/",
+    "reference": {
+      "label": "罗素《哲学问题》第 4 章（1912）对照贝克莱《人类知识原理》§§1–24",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hume-russell",
+    "fromPerson": "hume",
+    "toPerson": "russell",
+    "fromNode": "hume:work:enquiry-understanding:sec:sec4-5",
+    "toNode": "russell:work:problems-of-philosophy:sec:induction-knowledge",
+    "type": "回应",
+    "note": "罗素在《哲学问题》第 6 章以“农场主与鸡”寓言重审休谟《人类理解研究》第 4–5 节的归纳怀疑，承认经验绝无法无循环证明“未来必相似于过去”，但拒绝休谟的纯心理习惯解，转而主张必须把概率性“归纳原则”视为独立先天逻辑公设。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/induction-problem/",
+    "reference": {
+      "label": "罗素《哲学问题》第 6 章（1912）对照休谟《人类理解研究》§§4–5（SBN 25–55）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "kant-russell",
+    "fromPerson": "kant",
+    "toPerson": "russell",
+    "fromNode": "kant:work:pure-critique:sec:aesthetic",
+    "toNode": "russell:work:problems-of-philosophy:sec:universals-apriori",
+    "type": "回应",
+    "note": "罗素在《哲学问题》第 8 章《先天知识如何可能》正面批判康德将数学与逻辑必然性归因于“人类心智先天直觉结构”，指出此举将招致“物种若变更则 `2+2` 不再等于 4”的心理学相对主义危机，改以独立于心灵潜存的客观共相关系解释先天真理。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/russell/",
+    "reference": {
+      "label": "罗素《哲学问题》第 8–9 章（1912）对照康德《纯粹理性批判·先验感性论》",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "dewey-quine",
+    "fromPerson": "dewey",
+    "toPerson": "quine",
+    "fromNode": "dewey:work:quest-for-certainty:sec:spectator-theory",
+    "toNode": "quine:work:ontological-relativity:sec:inscrutability-relativity",
+    "type": "承接",
+    "note": "蒯因在 1968 年哥伦比亚大学约翰·杜威讲座《本体论的相对性》开篇公开致敬杜威反基础主义自然主义，与杜威共同拒斥“意义博物馆神话”及超脱于科学探究之外的旁观者第一哲学，将意义与认识论彻底锚入物理—行为共同世界。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/quine/",
+    "reference": {
+      "label": "蒯因《本体论的相对性及其他论文》第 2 章开篇（1969:26–29）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "quine-rawls",
+    "fromPerson": "quine",
+    "toPerson": "rawls",
+    "fromNode": "quine:work:from-logical-point:sec:two-dogmas-essay",
+    "toNode": "rawls:work:theory-of-justice:sec:reflective-equilibrium",
+    "type": "承接",
+    "note": "罗尔斯在《正义论》序言及 §§9, 87 明确致谢蒯因（及伯顿·德雷本的转述）使自己确信“意义与分析性观念在道德理论中并不起实质作用”，转而将《语词和对象》§53“作为消除的阐释”与整体主义互相调适融铸为“反思平衡”方法论。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/rawls/",
+    "reference": {
+      "label": "罗尔斯《正义论》序言（1971:ix–x）、§§9, 87 脚注对照蒯因《两个教条》与《语词和对象》§53",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "kuhn-popper",
+    "fromPerson": "kuhn",
+    "toPerson": "popper",
+    "fromNode": "kuhn:work:essential-tension:sec:tradition-popper-debate",
+    "toNode": "popper:work:conjectures-refutations:sec:science-pseudo-science",
+    "type": "回应",
+    "note": "1965 年伦敦国际科学哲学讨论会及 1970 年论文集《批判与知识的增长》中，波普尔撰文《常规科学及其危险》严厉批评库恩把科学家日常研究描绘成不加怀疑顺从权威范式的“常规解谜”将危及科学批判灵魂与自由文明，而库恩在《必要的张力》第 11 章逐条反唇相讥。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/thomas-kuhn/",
+    "reference": {
+      "label": "波普尔《常规科学及其危险》（1970）对读 库恩《必要的张力》第 11 章（1970/1977）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "plato-popper",
+    "fromPerson": "plato",
+    "toPerson": "popper",
+    "fromNode": "plato:work:republic:sec:book5-7",
+    "toNode": "popper:work:open-society:sec:spell-of-plato",
+    "type": "回应",
+    "note": "波普尔在《开放社会及其敌人》卷一《柏拉图的魔咒》对《理想国》发起二十世纪最具争议也最震撼的自由主义批判，将哲学王统治、高贵谎言审查与刚性阶级分工剖析为冻结历史变迁的封闭部落极权原型，并以“可和平撤换政府制度”正面重构民主问法。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/popper/",
+    "reference": {
+      "label": "波普尔《开放社会及其敌人》卷一第 6–10 章（1945）对照柏拉图《理想国》卷五–七",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hegel-popper",
+    "fromPerson": "hegel",
+    "toPerson": "popper",
+    "fromNode": "hegel:work:philosophy-of-right:sec:state-world-history",
+    "toNode": "popper:work:open-society:sec:hegel-prophecy",
+    "type": "回应",
+    "note": "波普尔在《开放社会及其敌人》卷二第 12 章猛烈抨击黑格尔《法哲学原理》的民族国家主权观、世界历史法庭说与辩证法对矛盾律的取消，斥之为迎合现代极权与“神谕式”非理性主义的源头（考夫曼等学者后亦指出其二手引文多有偏误）。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/popper/",
+    "reference": {
+      "label": "波普尔《开放社会及其敌人》卷二第 12 章（1945）对照黑格尔《法哲学原理》§§257–360",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "marx-popper",
+    "fromPerson": "marx",
+    "toPerson": "popper",
+    "fromNode": "marx:work:german-ideology:sec:premises-production",
+    "toNode": "popper:work:open-society:sec:marx-open-society",
+    "type": "回应",
+    "note": "波普尔在《开放社会及其敌人》卷二第 13–22 章一方面由衷称赞马克思反对早期放任资本主义剥削的道德热忱与社会学洞见，另一方面痛批历史唯物主义滑向不可证伪的经济历史决定论与无条件大预言，力主以民主法治干预与零星社会工程代替整体革命。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/popper/",
+    "reference": {
+      "label": "波普尔《开放社会及其敌人》卷二第 13–22 章（1945）与《猜想与反驳》第 1 章（1963）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "kant-popper",
+    "fromPerson": "kant",
+    "toPerson": "popper",
+    "fromNode": "kant:work:pure-critique:sec:preface-intro",
+    "toNode": "popper:work:objective-knowledge:sec:bucket-searchlight-induction",
+    "type": "回应",
+    "note": "波普尔高度推崇康德“哥白尼革命”看透人类理智主动把理论框架投向自然界、从而击败经验主义“心灵被动水桶”幻想，但在《科学发现的逻辑》§29、《猜想与反驳》第 7 章与《客观知识》第 1–2 章中将康德绝对无误的“先天图式”改造为可错且受经验淘汰检验的大胆探照灯猜想。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/popper/",
+    "reference": {
+      "label": "波普尔《猜想与反驳》第 7 章、《客观知识》第 1–2 章、LScD §29 对照康德《纯粹理性批判》B 序言",
+      "kind": "primary"
+    },
+    "additionalReference": null
   }
 ]

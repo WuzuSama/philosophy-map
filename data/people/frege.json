@@ -11,67 +11,497 @@
   "dates": "1848–1925",
   "era": "nineteenth",
   "domain": "language",
-  "maturity": "catalog",
-  "summary": "现代数理逻辑与分析哲学的真正奠基人。弗雷格在《概念文字》中一举突破统治两千年的亚里士多德主谓逻辑，发明带量词的现代谓词逻辑；他在语言哲学中确立“涵义与指称”区分及语境原则，彻底开启 20 世纪哲学的“语言转向”。",
+  "maturity": "deep",
+  "summary": "现代数理逻辑、逻辑主义数学哲学与语言哲学的真正奠基人。弗雷格在《概念文字》中以数学“函数—自变元”结构取代统治两千年的亚里士多德主谓逻辑，发明带约束变元与多重量词的现代谓词演算；继而在《算术基础》与《算术基本规律》中秉持反心理主义与语境原则推进算术逻辑化（虽因第五公理遭遇罗素悖论而受挫，却遗下可由休谟原则重建算术的“弗雷格定理”）；并于《论涵义与指称》及《思想》区分“涵义/指称”与客观“第三领域”，直接开启 20 世纪哲学的“语言转向”。",
+  "scopeNote": "毕生执教耶拿大学数学系，著述简劲而极具爆发力。前期（1879–1884）聚焦逻辑革命与逻辑主义纲领：《概念文字》（1879）建起一/二阶形式演算，《算术基础》（1884）以非形式哲学辩难奠基数概念；中期（1891–1903）接连发表《函数与概念》（1891）、《论涵义与指称》（1892a）、《论概念与对象》（1892b）与两卷本技术巨著《算术基本规律》（I: 1893, II: 1903），正值第 2 卷付印前夜收到罗素信函揭露第五公理悖论，遂仓促补撰《后记》（Nachwort）尝试修补而未成功；晚年（1918–1923）转回意义、否定与知识论基础，写成《思想》《否定》《复合思想》三篇《逻辑研究》，致胡塞尔、罗素书信及未刊稿则收录于身后《遗稿》（Nachgelassene Schriften）。",
   "source": "https://plato.stanford.edu/entries/frege/",
+  "additionalSources": [
+    {
+      "label": "SEP · Frege's Theorem and Foundations for Arithmetic",
+      "url": "https://plato.stanford.edu/entries/frege-theorem/"
+    },
+    {
+      "label": "SEP · Frege's Logic",
+      "url": "https://plato.stanford.edu/entries/frege-logic/"
+    },
+    {
+      "label": "SEP · Gottlob Frege 主条目",
+      "url": "https://plato.stanford.edu/entries/frege/"
+    }
+  ],
+  "corpus": {
+    "note": "国际学界通用原版节号与原始期刊页码引证：《概念文字》（Begriffsschrift, BS，1879）按序言及第一至三编 §§1–31、命题号引证；《算术基础》（Die Grundlagen der Arithmetik, GLA，1884）按导论（罗马页码 I–XI / 英译本 p. x / xxii）及正文 §§1–109 节号通行引证；《算术基本规律》（Grundgesetze der Arithmetik, GGA，I: 1893, II: 1903）按卷号、节号与第 2 卷《后记》（Nachwort）引证（2013 年 Philip Ebert 与 Marcus Rossberg 出版牛津全译本 Basic Laws of Arithmetic）；《论涵义与指称》（1892）按原刊 Zeitschrift für Philosophie und philosophische Kritik 第 100 卷第 25–50 页引证；单篇论文合刊于 Ignacio Angelelli 编 Kleine Schriften，英译见 Geach & Black（1952/1980）及 McGuinness（1984），中文通行王路译本。",
+    "references": [
+      {
+        "label": "SEP · Gottlob Frege 主条目",
+        "url": "https://plato.stanford.edu/entries/frege/"
+      },
+      {
+        "label": "SEP · Frege's Theorem and Foundations for Arithmetic",
+        "url": "https://plato.stanford.edu/entries/frege-theorem/"
+      },
+      {
+        "label": "Project Gutenberg · Die Grundlagen der Arithmetik 德文原典",
+        "url": "https://www.gutenberg.org/ebooks/47245"
+      }
+    ]
+  },
   "keywords": [
-    "现代谓词逻辑",
+    "函数与自变元",
     "涵义与指称",
+    "语境原则",
     "逻辑主义",
     "反心理主义"
+  ],
+  "featuredWorkTitles": [
+    "概念文字",
+    "算术基础",
+    "论涵义与指称",
+    "算术基本规律"
   ],
   "themes": [
     {
       "id": "frege:theme:modern-logic",
-      "title": "概念文字、现代谓词逻辑与逻辑主义",
-      "guide": "以数学“函数—自变量”结构取代传统“主词—谓词”分析，引入多重量词精确表达复杂数学推理，并力图将算术彻底还原为纯逻辑。",
+      "title": "函数—自变元革命与现代谓词逻辑",
+      "guide": "彻底废除从亚里士多德沿袭至康德的“主词—谓词”文法框架，指出同一事实既可作主谓拆解又可改写为关系多项式，因而命题的本质逻辑剖面应是“不饱和的函数（概念/关系）”与“饱和的自变元（对象）”。据此发明“判断笔画（⊢）”与“内容笔画（—）”的分离、真值条件连接词，以及可自由嵌套“所有/存在”的多重量词与“祖先关系”定义，使数学归纳首次实现纯逻辑化。",
       "workIds": [
         "frege:work:begriffsschrift",
-        "frege:work:foundations-arithmetic"
+        "frege:work:grundgesetze"
+      ]
+    },
+    {
+      "id": "frege:theme:logicism-paradox",
+      "title": "逻辑主义、语境原则与第五公理悖论",
+      "guide": "迎战密尔“石子归纳算术论”与康德“时间综合先天直观论”，主张算术命题其实是纯分析的逻辑真理。在《算术基础》提出“只在句子语境中追问词义”与以一一对应界定等数的“休谟原则”（§63），继而为避开“凯撒难题”显性把数定义为概念外延（§68）。然而当《算术基本规律》第 1 卷 §20 将外延等价公理化为“第五公理”时，却遭 1902 年罗素悖论击穿，迫使后世新逻辑主义者跳过第五公理而直接从休谟原则重建“弗雷格定理”。",
+      "workIds": [
+        "frege:work:foundations-arithmetic",
+        "frege:work:grundgesetze",
+        "frege:work:begriffsschrift"
       ]
     },
     {
       "id": "frege:theme:sense-reference",
-      "title": "涵义与指称之分及反心理主义",
-      "guide": "为什么“晨星=暮星”比“晨星=晨星”包含新信息？弗雷格区分语词的“指称”（对象本身）与“涵义”（对象的呈现方式），并严格捍卫思想的客观公共性，痛击心理主义。",
+      "title": "涵义（Sinn）与指称（Bedeutung）及间接语境",
+      "guide": "针对早年“内容等同”引发的“晨星 = 晨星”与“晨星 = 昏星”认知信息差异之谜，论证任何名称或表达式除了所指称的客观对象（Bedeutung），还携带着对象的“呈现方式”即涵义（Sinn）。进而将这套二分推广至整句：句子表达的客观“思想”是其涵义，而句子的指称则是抽象对象“真（The True）”或“假（The False）”；但在“某人相信……”等间接引语语境中，语词发生“指称移位”，转而指称自己平常的涵义。",
       "workIds": [
         "frege:work:sense-and-reference",
         "frege:work:foundations-arithmetic"
       ]
+    },
+    {
+      "id": "frege:theme:anti-psychologism",
+      "title": "反心理主义与“思想”的客观第三领域",
+      "guide": "自《算术基础》导论立下铁律：必须“把心理的东西与逻辑的东西、主观的东西与客观的东西截然分开”。无论数还是逻辑规律，都不是大脑神经活动或个人私人表象（痛击密尔经验论与早期胡塞尔心理主义）。晚年《思想》（1918）更鲜明界定出独立于外部物理对象（第一领域）与内在私人表象（第二领域）的“第三领域”（drittes Reich）：真思想虽不被感官触及，却能被不同世代的心灵共同把握而永不属任何人私有。",
+      "workIds": [
+        "frege:work:foundations-arithmetic",
+        "frege:work:thought",
+        "frege:work:sense-and-reference"
+      ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "frege:theme:modern-logic",
+      "to": "frege:theme:logicism-paradox",
+      "label": "工具奠基",
+      "note": "唯有先凭函数—自变元、多重量词与“祖先关系”构造出严密无漏洞的形式演绎系统，才能在不偷渡康德直观的前提下兑现算术向逻辑的归约。"
+    },
+    {
+      "from": "frege:theme:anti-psychologism",
+      "to": "frege:theme:logicism-paradox",
+      "label": "划界前提",
+      "note": "只有先把数彻底剥离主观心灵图像与物理石子集合，数才能借语境原则与逻辑等价关系作为纯粹客观逻辑对象确立起来。"
+    },
+    {
+      "from": "frege:theme:logicism-paradox",
+      "to": "frege:theme:sense-reference",
+      "label": "语义分化",
+      "note": "《概念文字》§8 的“内容等同”混杂了同一性信息差与值域外延要求；为理清《基本规律》中的函数值域、等式证明与真值本质，弗雷格在 1891–1892 年精密析分出涵义与指称。"
+    },
+    {
+      "from": "frege:theme:sense-reference",
+      "to": "frege:theme:anti-psychologism",
+      "label": "本体收束",
+      "note": "既然语句的涵义是所有听者共享的“思想”，而它既非桌椅等可感物理物、又非每人各自私有的心像，“涵义”论直接通向晚年《思想》的第三领域实在论。"
+    }
+  ],
   "works": [
     {
       "id": "frege:work:begriffsschrift",
       "title": "概念文字",
-      "aliases": [],
+      "aliases": [
+        "Begriffsschrift",
+        "BS"
+      ],
       "year": "1879",
-      "maturity": "guided",
-      "description": "现代形式逻辑诞生的里程碑薄册，首次系统建立命题逻辑与带量词的一阶/二阶谓词逻辑演算。",
-      "source": "https://people.math.ethz.ch/~halorenz/4students/Literatur/FregeBegriffsschrift.pdf",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "副题为“模仿算术语言建立的纯粹思维的形式语言”，标志着现代形式逻辑的真正诞生。仅以不足百页篇幅抛弃两千年的主谓逻辑，确立判断/内容分离、函数—自变元结构、条件与否定真值演算、多重量词约束以及用于证明数学归纳的“祖先关系”纯逻辑定义。",
+      "edition": "序言与第一至三编 §§1–31（1879 年初版；英译收 van Heijenoort《从弗雷格到哥德尔》）",
+      "source": "https://plato.stanford.edu/entries/frege-logic/",
+      "catalog": "https://plato.stanford.edu/entries/frege/",
+      "readingNote": {
+        "title": "全书导读：为什么一把二维树枝状符号演算能终结两千年亚里士多德逻辑？",
+        "summary": "传统三段论无法处理“每个人都爱某个人”与“存在某个人被所有人爱”之差别，更无法严密表述微积分的连续性（ε-δ）定义；弗雷格以函数和约束变元一举解决。",
+        "location": "Begriffsschrift, Vorwort & Parts I–III §§1–31",
+        "closeReading": "读《概念文字》最怕被奇特的二维直角横竖线记号吓退——其实这套记号蕴含着极纯粹的逻辑哲学洞见：1）序言明确援引莱布尼茨“通用特征语言”理想，宣布逻辑必须清除日常语言的心理修饰（如主动/被动、然而/但是），只留下决定推理有效性的“概念内容”；2）第一编以条件与否定两个基本算子构造完全的命题演算，并用德文哥特体字母与凹槽表示全称量词（存在量词可由全称加否定定义）；3）第二编首次给出一套无跳跃公理化推演；4）第三编仅凭二阶量化与逻辑推演就给出“跟在序列后面”即数学归纳的纯逻辑刻画，彻底免除了康德式数数时间直观。",
+        "sources": [
+          {
+            "label": "SEP · Frege's Logic §1–2",
+            "url": "https://plato.stanford.edu/entries/frege-logic/"
+          },
+          {
+            "label": "SEP · Gottlob Frege §2.1–2.3",
+            "url": "https://plato.stanford.edu/entries/frege/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "frege:work:begriffsschrift:sec:function-quantifier",
+          "kind": "chapter",
+          "name": "第一编 §§1–12·判断/内容区分、函数—自变元与多重量词革命",
+          "title": "《概念文字》第一编 §§1–12·判断/内容区分、函数—自变元与多重量词革命",
+          "location": "BS Part I §§1–12（重点 §2, §3, §5, §8, §§9–12）",
+          "text": "第 2 节作出奠基性的“判断笔画（⊢）”与“可判断内容笔画（—）”分离：仅仅把“两极磁铁相互吸引”想在心里或放在条件句前件中，只是把握内容而并未断定其真；加上竖直判断笔画才构成“断定它为真”的逻辑判断（从而杜绝后世所谓把“假设句前件”当独立断言的弗雷格—吉奇混同）。第 3 节斩断“主词 vs 谓词”统治：句子“阿基米德死于叙拉古之围”与“叙拉古之围夺走了阿基米德的生命”逻辑内容完全相等，只是主谓语法摆位不同！第 9 节遂改以数学**函数（带空位的不饱和式）与自变元**解剖命题（如把“氢比二氧化碳轻”视作单目函数或双目关系函数）；第 11–12 节引入凹槽全称量词与交叉作用域，一举能够区分 `∀x∃y R(x,y)` 与 `∃y∀x R(x,y)`，攻克传统三段论在关系推理与多重普遍性面前的千年瘫痪。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/frege-logic/",
+          "readingNote": {
+            "title": "精读要点：什么是“弗雷格点”（Frege-Geach Point）以及 §8 的早期内容等同困扰",
+            "summary": "§2 区分“未断定的命题内容”与“断言之力”，成为后来吉奇反击道德非认知主义的核心武器；而 §8 把等同直接界定为“符号互换内容”则逼出了十年后的涵义/指称转向。",
+            "location": "BS §§2–3, §8, §§9–11",
+            "closeReading": "细读第一编要注意两处贯穿整个 20 世纪分析哲学的埋线：1）因为条件句 `如果 p 则 q` 中的 `p` 并没有被单独断定（只有整句前加 `⊢`），所以语义内容必须能在“未断定语境”下保持同一——半个世纪后彼得·吉奇正是凭此（Frege-Geach Point）痛击情绪主义伦理学，指出“如果偷窃是错的，教唆弟弟偷窃也是错的”里的“偷窃是错的”绝非当场抒发厌恶情绪，而必须具有真值条件内容；2）第 8 节试图通过“两个符号代表同一内容”解释 `≡`，但一旦遇到几何上同一条交点的不同表达，早年弗雷格只能尴尬诉诸“符号本身的差异”，直至 1892 年才用“涵义”加以澄清。",
+            "sources": [
+              {
+                "label": "SEP · Frege's Logic §2.1",
+                "url": "https://plato.stanford.edu/entries/frege-logic/"
+              },
+              {
+                "label": "SEP · Gottlob Frege §2.1–2.2",
+                "url": "https://plato.stanford.edu/entries/frege/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "frege:work:begriffsschrift:sec:axioms-ancestral",
+          "kind": "chapter",
+          "name": "第二至三编 §§13–31·真值公理化与关系的“祖先”逻辑定义",
+          "title": "《概念文字》第二至三编 §§13–31·真值公理化与关系的“祖先”逻辑定义",
+          "location": "BS Parts II–III §§13–31（重点 §§14–22, §24, §26 Prop. 76）",
+          "text": "第二编精选九条逻辑公理与极简推理规则（主要为肯定前件与变量替换），构建了人类历史上第一套完全形式化的一阶兼二阶谓词逻辑演算系统，消除了欧几里得几何式的隐含直觉前提，使每一步证明都只依符号规则机械可检。最具数学哲学震撼力的是第三编“一般序列理论”（§§23–31）：如何不用“依此类推……”（“……等等”恰恰偷渡了无限与数学归纳直觉！）就把“y 在关系 R 序列中跟随 x”（例如自然数 n 通过反复加 1 从 0 到达）定义为纯粹逻辑关系？第 24–26 节（命题 76）借二阶全称量词给出著名的**祖先关系**（ancestral）定义：凡为某性质 F 所遗传（只要 a 具性质 F 且 R(a,b) 则 b 必具 F），且一切 x 皆具之遗传性质 y 亦皆具之，则 y 是 x 的 R-后继——从而将**数学归纳法**彻底化约为纯二阶逻辑定理。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/frege-theorem/",
+          "readingNote": {
+            "title": "精读要点：如何不用“等等”就把“从父母到子孙”还原为纯二阶逻辑？",
+            "summary": "“x 是 y 的祖先”等价于“x 传给直接子女、且子女再传下去的每一种遗传性质都必然落在 y 身上”；这一招把“无限步骤”压缩成了一个全称量化式。",
+            "location": "BS §§23–31（重点 §24 遗传性 Hereditary, §26 Prop. 76）",
+            "closeReading": "精读第三编（并对照《算术基础》§79）要体悟二阶量词的威力：设想你想刻画“y 是 x 的后代”而不许使用“存在有限步 n”——因为“有限”和“自然数 n”正是算术本身尚未定义的概念，直接用就陷入循环！弗雷格把眼光转到性质的全称量化：我们不需要一步步数多少代，只需宣称“凡满足‘x 的直系子女拥有之、且父母拥有则其子女必承袭之’的所有性质 F，y 统统拥有”。这一天才定义一举免除了数数直觉；当然代价也在此埋下——它强依赖于可对“所有性质/概念 F”进行非直谓全称量化（二阶逻辑），这既引发后来罗素分枝类型论的警惕，也成为当代新逻辑主义辩护与争议的核心焦点。",
+            "sources": [
+              {
+                "label": "SEP · Frege's Theorem §4",
+                "url": "https://plato.stanford.edu/entries/frege-theorem/"
+              },
+              {
+                "label": "SEP · Frege's Logic §2.2",
+                "url": "https://plato.stanford.edu/entries/frege-logic/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "frege:work:foundations-arithmetic",
       "title": "算术基础",
-      "aliases": [],
+      "aliases": [
+        "Die Grundlagen der Arithmetik",
+        "GLA"
+      ],
       "year": "1884",
-      "maturity": "guided",
-      "description": "以无与伦比的清晰度驳斥密尔经验论与康德直观算术观，提出“只在句子语境中追问词义”的著名语境原则。",
+      "maturity": "deep",
+      "description": "西方哲学史上论证最清澈犀利的短篇杰作之一（特意不列复杂概念文字符号，纯以散文逻辑展开辩论）。前半部痛击密尔经验论与康德先天综合论，提出“反心理主义”“语境原则”“概念与对象严格二分”三大基本准则；后半部确立“数是对概念的陈述”，经“休谟原则”与著名的“凯撒难题”拷问，最终以概念外延完成自然数逻辑主义蓝图。",
+      "edition": "导论（Vorwort）与正文 §§1–109（1884 年 Breslau 版；J. L. Austin 经典英译）",
+      "source": "https://www.gutenberg.org/ebooks/47245",
       "catalog": "https://plato.stanford.edu/entries/frege/",
-      "readingNote": null,
-      "sections": []
+      "readingNote": {
+        "title": "全书导读：为什么写了一部“全书不出现符号演算”的哲学算术奠基书？",
+        "summary": "《概念文字》因陌生记号遭数学界与哲学界冷落；弗雷格遂改用自然语言写成这部“逻辑哲学辩论录”，一举把“语境原则”“休谟原则”和“凯撒难题”刻进分析哲学基因。",
+        "location": "Grundlagen, Einleitung & §§1–109",
+        "closeReading": "全书分为鲜明的“破”与“立”两大半程：导论与 §§1–44 以毒辣而精准的逻辑归谬清理了当时流行的各种算术哲学错误——无论是把“3”当成苹果石子物理聚合的密尔（§§7–11, 23–25），把算术说成不可再分的康德时间直观（§§3–4, 12–17），还是把数视为大脑心里拼凑起来的单位表象（§§26–44）；自 §45 起转入正面建构，通过五条精妙台阶（数属于概念→数词在等式语句中作为对象专名→休谟原则→凯撒困境→外延显性定义与祖先链条）推导出无穷自然数系列（§§68–83），并在结尾 §§87–109 直接向康德发起挑战。",
+        "sources": [
+          {
+            "label": "SEP · Gottlob Frege §2.4–2.6",
+            "url": "https://plato.stanford.edu/entries/frege/"
+          },
+          {
+            "label": "Project Gutenberg · Die Grundlagen der Arithmetik",
+            "url": "https://www.gutenberg.org/ebooks/47245"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "frege:work:foundations-arithmetic:sec:anti-empiricism-psychologism",
+          "kind": "chapter",
+          "name": "导论与 §§1–28·驳密尔经验论与康德综合算术观、反心理主义三原则",
+          "title": "《算术基础》导论与 §§1–28·驳密尔经验论与康德综合算术观、反心理主义三原则",
+          "location": "GLA Einleitung (pp. x/xxii); §§1–28（重点 §§3–4, 7–11, 23–27）",
+          "text": "导论立下分析哲学史上赫赫有名的三条基本原则：“一、把心理的东西和逻辑的东西、主观的东西和客观的东西截然分开；二、**绝不能孤立地询问一个词的意义，只能在命题的语境中去询问**；三、绝不可忽视概念与对象的区别。”第 3–4 节重新界定康德“分析 vs 综合”：如果一个命题仅凭普遍逻辑规律和定义即可证明，它就是**分析的**——只要算术能从更强的新逻辑导出，康德关于“7+5=12 属先天综合判断”的断言便告落空！第 7–11 与 23–25 节辛辣嘲讽密尔的“姜饼与小石子算术”：若 `3` 只是把物理堆切开重排的经验定律，那 `0`、极大数 `10^100` 甚至对“三个想法”或“三声敲门”计数又哪来的物理切分经验？第 26–27 节进而划清主观“表象”（Vorstellung，你心里的 2 归你，我心里的 2 归我）与客观公共“概念/数”的界线，粉碎心理主义把数字当精神图像的妄念。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/47245",
+          "readingNote": {
+            "title": "精读要点：弗雷格如何一石二鸟同时击中“康德直观论”与“密尔经验论”？",
+            "summary": "密尔错把数当物理事物堆积的属性；康德错因旧三段论太弱、误以为“不可从概念分析出算术”；心理主义则混淆客观数与私人脑内意象。",
+            "location": "GLA Einleitung; §§3–4, 7–11, 21–28（并参 §§87–91）",
+            "closeReading": "对照康德与密尔能看清弗雷格整座哲学大厦的双重起点：1）针对康德《纯批》“5 与 7 相加需要借助五根手指直观”：弗雷格在 §§3, 87–89 承认在旧的主谓逻辑里确实推不出 12，但这只证明亚里士多德逻辑残缺不全，而非真理本身不是分析的——况且我们能直接理解“十万万”的精确算术法则，根本无需、也不可能靠感性直觉去数十亿根手指！2）针对密尔“每把三块姜饼摆在一起就观察到三”：第 22–25 节追问“同一双靴子，我可以说成‘1 双鞋’，也可以说成‘2 只鞋’！如果数字像颜色一样附着在靴子物理本身上，它们究竟怎么可能既是 1 又是 2？”——这一决定性诘问直接逼出第 46 节“数属于概念而非事物”。",
+            "sources": [
+              {
+                "label": "SEP · Gottlob Frege §2.5–2.7",
+                "url": "https://plato.stanford.edu/entries/frege/"
+              },
+              {
+                "label": "SEP · Analytic/Synthetic §1.2",
+                "url": "https://plato.stanford.edu/entries/analytic-synthetic/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "frege:work:foundations-arithmetic:sec:concept-context-caesar",
+          "kind": "chapter",
+          "name": "§§45–69·数作为概念陈述、语境原则、“休谟原则”与凯撒难题",
+          "title": "《算术基础》§§45–69·数作为概念陈述、语境原则、“休谟原则”与凯撒难题",
+          "location": "GLA §§45–69（重点 §46, §§55–56, §60, §§62–68）",
+          "text": "第 46 节揭晓谜底：**“数字陈述包含着对一个概念的断言。”**说“火星有两颗卫星”，不是给卫星涂上“2”这个属性，而是断言落在“火星卫星”这个概念下的对象个数为二（正如“存在”也只是二阶概念，说“不存在独角兽”等同于说“独角兽概念外延数量为 0”，§53）。但数学中的“数字 2”本身却像“太阳”一样作为独立饱和**对象**出现（§57）！既看不见也摸不着的数字，我们凭什么能把它们当作独立对象认出？第 60 与 62 节重祭**语境原则**：只要我们给出“F 的数目 = G 的数目”这一完整等式句子的客观真值条件，数词就获得了指称——第 63 节援引休谟提出著名的**休谟原则**：`#F = #G` 当且仅当概念 F 与概念 G 之间存在**一一对应**（等数关系）！但第 56 与 66 节紧接着抛出自设的致命拦截——**尤利乌斯·凯撒难题**：光靠“平行线方向等式”或休谟原则只能判断 `#F` 是否等于 `#G`，却根本无法判决“尤利乌斯·凯撒是不是数字 2”（跨类别同一性无从判定）！为了给数字划定清晰边界，第 68 节被迫放弃纯粹语境隐定义，显性把“F 的数目”定义为**“与概念 F 等数的一切概念所构成的外延”**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/frege-theorem/",
+          "readingNote": {
+            "title": "精读要点：从“语境原则”到“凯撒难题”——为什么第 68 节脚注悄悄埋下了灾难种子？",
+            "summary": "为了绕过凯撒难题，弗雷格在第 68 节把数定义成“概念的外延”，还在脚注轻描淡写加了一句“我假定人们知道什么是概念的外延”——日后罗素悖论正是从这个“假定”钻了进来。",
+            "location": "GLA §§46, 55–56, 60–68（重点 §§62–68 脚注）",
+            "closeReading": "§§60–68 是分析哲学诞生史上最耐人寻味的思想戏剧之一：1）**语境原则的张力**：如果按照 §62，我们根本不用在脑子里寻找数对应的“直观心理图像”，只要任何包含“F 的数”的句子都有明确真假就行；那么凯撒难题恰恰揭示出——假如一个句子把数词“0”放在等号一边、把非数对象“凯撒”放在另一边（“0 = 凯撒”），休谟原则对它竟毫无判定力！2）**当代新逻辑主义的分岔**（Crispin Wright, Bob Hale vs George Boolos）：当代学者反问，既然人们完全知道“人”与“数字”所属的分类判准本就不同，真的有必要为了斩杀“0 = 凯撒”而冒险引入危险的集合/概念外延吗？倘若退守休谟原则并妥善处理分类判准，竟可以彻底绕开罗素悖论，保住“弗雷格定理”！",
+            "sources": [
+              {
+                "label": "SEP · Frege's Theorem §3 & §6.5",
+                "url": "https://plato.stanford.edu/entries/frege-theorem/"
+              },
+              {
+                "label": "SEP · Gottlob Frege §2.5",
+                "url": "https://plato.stanford.edu/entries/frege/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "frege:work:foundations-arithmetic:sec:explicit-definition-logicism",
+          "kind": "chapter",
+          "name": "§§70–109·数的显性外延定义与纯逻辑推演纲领",
+          "title": "《算术基础》§§70–109·数的显性外延定义与纯逻辑推演纲领",
+          "location": "GLA §§70–109（重点 §§73–83, §§87–91, §106）",
+          "text": "完成显性定义后，第 73–83 节干净利落地仅凭纯逻辑材料拼出整座自然数大厦：第 74 节定义“0”为**“属于‘与自身不同一’（`x ≠ x`）这一概念的数”**——由于逻辑上绝无任何事物不等于自身，该概念外延必为空，0 遂成为首个无须经验借贷的纯粹逻辑对象！第 76–77 节以“存在一个落入概念 F 的对象 a，使得属于‘落入 F 但非 a’之概念的数为 n”定义紧邻后继关系，从而巧妙用“属于‘等于 0’的数”生出 1（因只有 0 等于 0）、用“等于 0 或 1”生出 2，继而用《概念文字》的“祖先关系”（§79）一举定义“自然数”（以 0 为起点在后继关系下可达的一切数）并证明不存在最大自然数（∞₁）。第 87–109 节回望全篇，宣布已足够令人信服地表明算术不过是更发达的逻辑，反驳康德对逻辑“贫瘠无果”的成见，为十年后的全面形式化奠基。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/47245",
+          "readingNote": {
+            "title": "精读要点：从“自己不等于自己（x ≠ x）”如何凭空生出无穷多个自然数 0, 1, 2, …？",
+            "summary": "只要手头有空概念提供 0，再把“0 自身”拿来当对象构成“等于 0”的概念就能造出 1，把“0 或 1”拿来造出 2——纯逻辑就像踩着自己的鞋带一步步攀向无穷。",
+            "location": "GLA §§73–83, §§87–109",
+            "closeReading": "这一段展示了弗雷格算术构造最惊艳的技术直觉：为什么证明“每个自然数都有后继”无需借助经验世界里真有无穷多颗物理沙粒？因为**数字本身就是逻辑对象**！要构造出“3”，我不需要在世界里找出三只苹果，只要数一数“比 3 小（或等于 0, 1, 2）的自然数”一共有多少个（恰有 0, 1, 2 这三个对象！），这就自动保证第 n+1 个数一定找得到！——这一步正是皮亚诺公理“每个自然数都有后继”的关键证明。后来的罗素悖论恰恰暴露：正是允许把“所有满足条件的概念外延”无限制地捏造成新的逻辑对象参加下一轮计数，才打开了矛盾魔盒（罗素不得不在《数学原理》里另行尴尬地额外假设“无穷公理”）。",
+            "sources": [
+              {
+                "label": "SEP · Frege's Theorem §5",
+                "url": "https://plato.stanford.edu/entries/frege-theorem/"
+              },
+              {
+                "label": "SEP · Gottlob Frege §2.6",
+                "url": "https://plato.stanford.edu/entries/frege/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "frege:work:sense-and-reference",
       "title": "论涵义与指称",
-      "aliases": [],
+      "aliases": [
+        "Über Sinn und Bedeutung",
+        "On Sense and Reference"
+      ],
       "year": "1892",
+      "maturity": "deep",
+      "description": "二十世纪语言哲学与形式语义学的奠基名篇。以“晨星 = 昏星”之谜切入，严格区分语词的客观指称对象（Bedeutung）、客观认知呈现方式（Sinn）与纯主观心理表象（Vorstellung），并将该框架推扩至完整句子（指称为真值，涵义为思想）及态度动词引发的间接指称语境，深刻塑造罗素、维特根斯坦与当代指称理论。",
+      "edition": "1892 年原刊于 Zeitschrift für Philosophie und philosophische Kritik 100:25–50；并参同年《论概念与对象》",
+      "source": "https://plato.stanford.edu/entries/frege/",
+      "catalog": "https://plato.stanford.edu/entries/descriptions/",
+      "readingNote": {
+        "title": "全篇导读：二十五页短文如何凭“真值作为句子的指称”颠覆日常语言直觉？",
+        "summary": "区分名称的涵义与指称尚且符合常识，但“一切真句子的指称统统是同一个对象（The True）！”这一步则是彻头彻尾的逻辑外延革命。",
+        "location": "Über Sinn und Bedeutung (1892), pp. 25–50",
+        "closeReading": "精读这二十五页论文须紧扣弗雷格一以贯之的“函数与饱和对象”底层架构（同期发表的《函数与概念》《论概念与对象》正是其姐妹篇）：如果句子的功能在于判断真假，且在《基本规律》中真与假要作为自变元和函数值参与课程取值（值域）演算，那么一个完整陈述句就必须有一个对象充当指称——经过对“保持真值可替代性”的严密检验（无论把“晨星”换成“昏星”还是换成指称同一人的任何词，整个句子真值不变，唯独认识上的“思想”改变了！），弗雷格干脆把“真（The True）”和“假（The False）”正式封为逻辑对象的冠冕。",
+        "sources": [
+          {
+            "label": "SEP · Gottlob Frege §3.1–3.2",
+            "url": "https://plato.stanford.edu/entries/frege/"
+          },
+          {
+            "label": "SEP · Descriptions §3.2",
+            "url": "https://plato.stanford.edu/entries/descriptions/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "frege:work:sense-and-reference:sec:sinn-bedeutung",
+          "kind": "chapter",
+          "name": "同一性之谜（晨星/昏星）、涵义与指称二分及空名称",
+          "title": "《论涵义与指称》同一性之谜（晨星/昏星）、涵义与指称二分及空名称",
+          "location": "Zeitschrift für Philosophie und philosophische Kritik 100 (1892), pp. 25–34",
+          "text": "开篇即抛出令整个分析哲学围绕百年运转的**弗雷格之谜**：`a = a` 乃先验分析自明的同语反复，而 `a = b`（例如天文学史上重大发现“**晨星就是昏星**”或几何中三角形三条中线交点 `a = b`）却往往包含宝贵的经验新知识。如果“同一性”仅仅是对象自身与自身的关系，又若专名意义穷尽于它指称的对象（两者指的都是金星），那“晨星 = 昏星”与“晨星 = 晨星”便毫无认知价值差异；若退回《概念文字》§8 当成两个单纯记号的关系，又只能记录任意语言习惯而丢失天文发现内容。第 26–30 页遂立下经典的**涵义（Sinn）与指称（Bedeutung）**二分：除却所指称的对象自身外，符号还包含该对象的**呈现方式**（Art des Gegebenseins，犹如“从不同方位角朝向同一物体望去的望远镜光学成像”）。据此，必须严厉区分三层：客观对象（月球本身，指称）、公共可传授的光学视角图像（望远镜透镜上的实像，涵义），以及因人而异绝不流通的私人主观感受（视网膜内表象，Vorstellung）。由此即便“离地球最远的质点”或神话名“奥德修斯”缺乏真实**指称**（空名称），它们在文学与思考中照样拥有清晰**涵义**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/frege/",
+          "readingNote": {
+            "title": "精读要点：从弗雷格“望远镜比喻”到罗素《论指称》及克里普克“严格指示词”的世纪交锋",
+            "summary": "弗雷格把日常专名（如“亚里士多德”）也解释为携带某种描述性“涵义”，这成为后来罗素“格雷挽歌”与克里普克因果历史命名论的共同箭靶。",
+            "location": "Über Sinn und Bedeutung, pp. 26–32（含著名的第 2 注关于“亚里士多德”涵义之摆动）",
+            "closeReading": "细读前半篇最精妙处位于那条著名脚注（p. 27, fn. 2）与空名称困境：1）弗雷格坦言像“亚里士多德”这类日常专名，甲可能以“柏拉图的学生与亚历山大的老师”来把握其涵义，乙却用“生于斯塔基拉的《尼各马可伦理学》作者”来把握——只要这种语言波动不导致指称漂移尚可容忍，但在严密科学语言里应当禁止“有涵义无指称”的空名称（否则带空词的句子既不真也不假，破坏排中律！）；2）罗素 1905 年正是抓着“日常专名和限定摹状词若都当名称看待就会产生无真假空句”发动“格雷挽歌”批判；3）半世纪后克里普克在《命名与必然性》又连弗雷格与罗素一并反驳，证明日常专名靠社会因果链条直接刚性指称对象，并不依赖可替代的描述涵义。",
+            "sources": [
+              {
+                "label": "SEP · Gottlob Frege §3.1–3.2",
+                "url": "https://plato.stanford.edu/entries/frege/"
+              },
+              {
+                "label": "SEP · Descriptions §3.2 & §4.1",
+                "url": "https://plato.stanford.edu/entries/descriptions/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "frege:work:sense-and-reference:sec:truth-value-oblique",
+          "kind": "chapter",
+          "name": "语句真值指称论、间接语境（ungerade Bedeutung）与概念/对象之界",
+          "title": "《论涵义与指称》语句真值指称论、间接语境（ungerade Bedeutung）与概念/对象之界",
+          "location": "Zeitschrift für Philosophie und philosophische Kritik 100 (1892), pp. 34–50（并参《论概念与对象》）",
+          "text": "第 32–36 页追问：一个完整陈述句究竟有没有指称，抑或只有涵义？先论证整个句子所表达的客观**思想**（Gedanke）必属其**涵义**——因为把句中“晨星”换成同指称却不同涵义的“昏星”，整句表达的认知思想立即改变！接着据“只关乎真值组合性”原则（为什么写进文学《奥德赛》的句子无真假也无所谓，唯独进入科学检验才突然追问指称？因为科学渴求的正是从**思想**迈向**真值**！），得出惊人结论：所有真句子的指称统统是同一对象“真（The True）”，所有假句子统统是“假（The False）”（pp. 34–35）。最后半篇（pp. 36–50）迎击显然的反例——**命题态度与间接引语**（“哥白尼相信行星轨道是圆的”）：尽管“地球绕日椭圆运行”和“行星轨道是圆”同属真值假/真或同指称置换，一旦放进“某人相信……”的从句后，替换为同一指称却不同涵义的语句竟会颠覆整个复合句真假！弗雷格精巧化解：在间接语境中语词发生了**指称移位**——它们不再指称各自平常的客观对象或真值，而转以自己平常的**涵义**（即那个“思想”）作为此刻的**间接指称**（ungerade Bedeutung）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/frege/",
+          "readingNote": {
+            "title": "精读要点：“所有真句子指称同一个‘真’”会滑向戴维森“弹弓论证”吗？兼看“概念马悖论”",
+            "summary": "从哥德尔到戴维森都在弗雷格“真值指称论”上衍生出“弹弓论证”（Slingshot）；而同年《论概念与对象》则留下令人窘迫的“‘马这个概念’不是概念”。",
+            "location": "Über Sinn und Bedeutung, pp. 34–50; Über Begriff und Gegenstand (1892b)",
+            "closeReading": "精读后半篇必看两大逻辑哲学深坑：1）**外延性与弹弓论证**：既然句子指称只是“真”或“假”，且任何部分替换同指称词条只看真值，那“《荷马史诗》作者就是写《伊利亚特》的人”和“2+2=4”似乎最终全指向同一对象（The True），这直接激发了丘奇、哥德尔与戴维森针对事实对应论的“弹弓论证”；但在间接语境中引入无穷上升的“间接涵义（sense of sense）”层级（“甲相信乙相信……”）又遭戴维森与达米特质疑语言无法学习；2）**“概念马悖论”**（1892b《论概念与对象》）：弗雷格严厉禁止把饱和的“对象”与不饱和的“概念”混为一谈，结果当他自己想说“‘马’是一个概念”时，主语位置把词逼成了饱和专名——因而他不得不苦笑着承认“‘马’这个概念其实不是一个概念，而是对象！”，预演了日后维特根斯坦“只能显示不能说出”。",
+            "sources": [
+              {
+                "label": "SEP · Gottlob Frege §3.2–3.3",
+                "url": "https://plato.stanford.edu/entries/frege/"
+              },
+              {
+                "label": "SEP · Frege's Logic §3.1",
+                "url": "https://plato.stanford.edu/entries/frege-logic/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "frege:work:grundgesetze",
+      "title": "算术基本规律",
+      "aliases": [
+        "Grundgesetze der Arithmetik",
+        "Basic Laws of Arithmetic",
+        "GGA"
+      ],
+      "year": "1893/1903",
+      "maturity": "deep",
+      "description": "弗雷格耗尽心血试图将《算术基础》哲学构想彻底公理化形式化为无懈可击符号推导的两卷本巨著（1893 第 1 卷、1903 第 2 卷）。系统引入函数“值域”（Wertverläufe）及作为外延桥梁的“第五公理”（§20），却在第 2 卷临近刊印时因罗素 1902 年来信揭示致命悖论而震撼崩塌；百年后却因抽出“休谟原则”意外孕育出当代新逻辑主义的“弗雷格定理”。",
+      "edition": "两卷（Band I, 1893; Band II, 1903 附《后记》）；Ebert & Rossberg 2013 年牛津完整英译本",
+      "source": "https://plato.stanford.edu/entries/frege-theorem/",
+      "catalog": "https://plato.stanford.edu/entries/russell-paradox/",
+      "readingNote": {
+        "title": "全书导读：人类逻辑史上最悲壮、也最诚实的学术坠落与重生",
+        "summary": "1902 年 6 月 16 日罗素寄来短短一封法文/德文书信，击碎了弗雷格二十年的基业；弗雷格在《后记》中毫不掩饰崩塌之痛，坦然写下学术史上最动人的告白。",
+        "location": "Grundgesetze I (1893) §§1–52; II (1903) §§56–67, Nachwort",
+        "closeReading": "过去几十年人们常因“罗素悖论”简单跳过《算术基本规律》，实则直至 1980 年代克里斯平·赖特与乔治·布洛斯（George Boolos）深挖第 1–2 卷证明细节后，学界才惊觉一项奇迹：整部《基本规律》中真正依赖致命的第五公理的地方，其实仅仅在于首先借第五公理推导出“休谟原则”那寥寥数步！一旦跳过第五公理而直接将休谟原则当作二阶逻辑的新逻辑主义公理，弗雷格书里推导皮亚诺全部算术公理（0 是数、后继唯一性、数学归纳与无穷数列）的几乎全部艰深证明竟然丝毫不差地完全成立（此即“弗雷格定理”）！同时第 2 卷 §§56–67 针对实数无理数建构提出反对“分段/创造性定义”原则，至今仍属数学方法论杰作。",
+        "sources": [
+          {
+            "label": "SEP · Frege's Theorem §1–6",
+            "url": "https://plato.stanford.edu/entries/frege-theorem/"
+          },
+          {
+            "label": "SEP · Russell's Paradox",
+            "url": "https://plato.stanford.edu/entries/russell-paradox/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "frege:work:grundgesetze:sec:basic-law-v-paradox",
+          "kind": "chapter",
+          "name": "第一卷 §20 与第二卷《后记》·值域、第五公理与罗素悖论冲击",
+          "title": "《算术基本规律》第一卷 §20 与第二卷《后记》·值域、第五公理与罗素悖论冲击",
+          "location": "GGA I, §§3, 9, 20; II, §§56–67, Nachwort (1903)",
+          "text": "为在严格形式语言里既刻画不饱和概念（函数）又把数与真值当作可指称的饱和逻辑对象，弗雷格在卷一 §§3, 9 引入函数**值域**（Wertverläufe，对概念而言即是外延集合），并于 §20 立下被其自身亦感微有不安的**第五公理（Basic Law V）**：函数 `f` 与函数 `g` 拥有同一值域，当且仅当对于一切可能自变元 `x`，`f(x) = g(x)`（换言之，两个概念的外延集合相等，当且仅当落于两概念下的对象完全一致）。然而，这条看似自明的桥梁实则暗藏不受限制的“一一压缩”假定：因为值域本身又是可当作概念自变元的“对象”，遂可构造概念 `R`——“属某概念之外延，且该概念不适用于此外延自身”。1902 年 6 月，年轻的伯特兰·罗素致信弗雷格指出：依第五公理构造出 `R` 的外延集合 `w` 后，`w` 属于 `w` 当且仅当 `w` 不属于 `w`！弗雷格于第 2 卷《后记》（1903）沉痛写道：“一位学者再难遭遇比工作刚完成而地基却轰然坍塌更难堪之事”，仓促改订弱化公理 `V′`（允许自身外延豁免），旋即又被证明在存在至少两个对象时仍蕴含矛盾。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/russell-paradox/",
+          "readingNote": {
+            "title": "精读要点：为什么第五公理“左右两向”恰有一向致命？以及弗雷格修补公理 V′ 为何依然失败？",
+            "summary": "从“值域全同”推出“外延完全一致”（Vb）其实无害；真正引爆康托尔对角线悖论的，是强行要求“任意概念都能毫无冲突地对应一个独立个体值域对象”（Va）。",
+            "location": "GGA I §20; II Nachwort (1903)",
+            "closeReading": "第五公理的逻辑深层解剖是数理哲学史的必读课：1）弗雷格早就隐约不安（他在卷一导论 p. vii 承认第五公理不像其余公理那样完全显豁），因为他在系统中规定一切逻辑函数必须对宇宙中**所有**对象都有定义——这就逼着把“概念的外延”压缩回同一个一级对象论域里去计数，恰好落入康托尔“一个集合的子集数目严格多于自身元素数目”的对角线陷阱；2）弗雷格在 1903 年《后记》的应急修补（V′：两个概念外延相同当且仅当除了各自外延本身外，它们对其余一切对象取相同真值）虽躲过罗素原来的矛盾，却仍会强制压出反常基数等式——正如 Lesniewski 与 Quine 后来证明，若宇宙中有两个以上对象，V′ 仍自相矛盾。唯有彻底取消“任意概念皆有单层集合对应”，转入策梅洛层级集合论或罗素类型论方能止血。",
+            "sources": [
+              {
+                "label": "SEP · Frege's Theorem §2",
+                "url": "https://plato.stanford.edu/entries/frege-theorem/"
+              },
+              {
+                "label": "SEP · Frege's Logic §3.3.5",
+                "url": "https://plato.stanford.edu/entries/frege-logic/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "frege:work:grundgesetze:sec:hume-principle-theorem",
+          "kind": "chapter",
+          "name": "“弗雷格定理”·抛弃第五公理后以休谟原则拯救算术",
+          "title": "《算术基本规律》“弗雷格定理”·抛弃第五公理后以休谟原则拯救算术",
+          "location": "GGA I §§34–52; II（当代新逻辑主义重构：Crispin Wright 1983 / George Boolos）",
+          "text": "晚年弗雷格一度对逻辑主义彻底心灰意冷，在 1924 年遗稿中甚至转而试图从欧几里得几何先验直观重筑算术。然而 20 世纪 80 年代以来，克里斯平·赖特（Crispin Wright）、乔治·布洛斯与理查德·赫克对《算术基本规律》的逐行重验发掘出震惊数学哲学界的**弗雷格定理**：整部《基本规律》中真正用到矛盾重重的第五公理的步骤，仅仅在于先从第五公理推出《算术基础》§63 的**休谟原则**（`#F = #G ↔ F ≈ G`）！一旦果断切除第五公理及其引发悖论的值域公设，仅保留“无矛盾的二阶逻辑 + 休谟原则”，竟然可以原封不动地使用弗雷格自己写的证明步骤推出全部**二阶皮亚诺算术公理**（0 是自然数、后继唯一、每个数均有后继及数学归纳法）！这虽未能把全部分析集合论归约为纯逻辑，却在相当意义上复活了“算术之新逻辑主义（Neo-Logicism）”的遗产。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/frege-theorem/",
+          "readingNote": {
+            "title": "精读要点：既然休谟原则能避免罗素悖论又推出全部皮亚诺算术，它凭什么算“纯逻辑公理”？",
+            "summary": "当代新逻辑主义与怀疑派（如 Boolos 与 Field）展开三大交锋：坏同伴难题、凯撒难题幽灵复活，以及存在性（无穷多数字存在）的本体论越界。",
+            "location": "Frege's Theorem §3–6（对照 GGA I §§34–52）",
+            "closeReading": "“弗雷格定理”为何在当代数学哲学中掀起复兴热潮，同时又面对严厉质疑？两大难点最值得精读：1）**本体论承诺过重质疑**（George Boolos）：休谟原则蕴含着世上“存在无穷多个数字对象”——一条宣称世界必须存在无穷多抽象物体的公理，凭什么还能配叫“纯逻辑分析真理”（毕竟在纯一阶逻辑里，宇宙哪怕只有一粒灰尘也是逻辑容许的）？2）**坏同伴难题（Bad Company Objection）**：同样长相的二阶抽象原则（如“基数等于所有满足等价关系的集合”，或另一条被称为“Nuisance 原则”仅在有限域才成立的抽象法则）各自单独可能无矛盾，合在一起却互相撞车矛盾！赖特学派至今仍围绕如何划清“良性分析抽象原则”与“坏同伴”展开精致攻防。",
+            "sources": [
+              {
+                "label": "SEP · Frege's Theorem §5–6",
+                "url": "https://plato.stanford.edu/entries/frege-theorem/"
+              },
+              {
+                "label": "SEP · Gottlob Frege §2.4–2.6",
+                "url": "https://plato.stanford.edu/entries/frege/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "frege:work:thought",
+      "title": "思想：一项逻辑研究",
+      "aliases": [
+        "Der Gedanke",
+        "Thoughts"
+      ],
+      "year": "1918–1919",
       "maturity": "guided",
-      "description": "现代语言哲学的奠基名篇，系统确立涵义（Sinn）与指称（Bedeutung）之分，并论证句子的指称是真值、涵义是客观思想。",
-      "source": "https://home.sandiego.edu/~baber/metaphysics/readings/Frege.SenseAndReference.pdf",
+      "description": "弗雷格晚年三篇《逻辑研究》之首篇。开宗明义宣告逻辑以“真”（如同伦理学以“善”、美学以“美”）为最高准则，借著名的“跑步机循环论证”证明真理不可再被定义，系统批驳把思想混同于大脑主观表象的唯心论与心理主义，确立既非物质亦非心像的客观“第三领域”实在论。",
+      "edition": "1918–1919 年原刊于 Beiträge zur Philosophie des deutschen Idealismus I:58–77；英译 Thought",
+      "source": "https://plato.stanford.edu/entries/frege/",
+      "catalog": "https://plato.stanford.edu/entries/platonism/",
       "readingNote": null,
       "sections": []
     }

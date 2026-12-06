@@ -12,93 +12,394 @@
   "era": "twentieth",
   "domain": "language",
   "maturity": "deep",
-  "summary": "二十世纪下半叶美国分析哲学的领军人物。蒯因在《经验论的两个教条》中瓦解了逻辑经验主义赖以立足的分析/综合二分与还原论，提出整体论的“信念之网”、本体论承诺准则、翻译不确定性以及自然化认识论，深刻改写了分析哲学的版图。",
+  "summary": "二十世纪下半叶美国分析哲学与自然主义革命的领军人物。蒯因在《经验论的两个教条》中从内部瓦解了逻辑实证主义赖以立足的“分析/综合”二分与单句还原论，立起以“信念之网”为核心的整体论；在《论何物存在》借一阶逻辑规范化提出“存在即成为约束变元的值”本体论判准；在《语词和对象》以“gavagai”彻底翻译思想实验证立意义的物理主义不确定性；最终在《本体论的相对性》与《自然化认识论》中告别超验“第一哲学”，将认识论重构为科学自身的经验分支。",
+  "scopeNote": "思想体系一气呵成、内部严密自洽：早年获哈佛博士学位后，于 1932–1933 年游学维也纳、布拉格与华沙，亲炙石里克、卡尔纳普与塔斯基（并毕生对敬重的导师卡尔纳普展开温和却彻底的哲学叛离）。早年深耕集合论“新基础（NF）”与《数理逻辑》（1940）；1948 年《论何物存在》与 1951 年《经验论的两个教条》（1953 年结集《从逻辑的观点看》，1961 年修订二版）一举掀翻逻辑经验主义；1960 年集大成巨著《语词和对象》构建行为主义语义学、彻底翻译与规范化理论；1969 年约翰·杜威讲座结集《本体论的相对性及其他论文》，定型彻底自然主义认识论；晚年《真之追求》（1990/1992）与《从刺激到科学》（1995）进一步修补观察句跨主体共鸣与“有限全盘整体论”等细节。",
   "source": "https://plato.stanford.edu/entries/quine/",
+  "additionalSources": [
+    {
+      "label": "SEP · The Analytic/Synthetic Distinction",
+      "url": "https://plato.stanford.edu/entries/analytic-synthetic/"
+    },
+    {
+      "label": "SEP · Naturalized Epistemology",
+      "url": "https://plato.stanford.edu/entries/epistemology-naturalized/"
+    },
+    {
+      "label": "SEP · Underdetermination of Scientific Theory",
+      "url": "https://plato.stanford.edu/entries/scientific-underdetermination/"
+    }
+  ],
+  "corpus": {
+    "note": "蒯因三部枢纽性原典的国际通行版本与引证方式：《从逻辑的观点看》（From a Logical Point of View, FLPV，Harvard UP, 1953; 2nd rev. ed. 1961，收九篇论文），其中第 1 章《论何物存在》pp. 1–19、第 2 章《经验论的两个教条》（共 6 节，原载 Philosophical Review 60, 1951）pp. 20–46、第 8 章《指称与模态》pp. 139–159；《语词和对象》（Word and Object, WO，MIT Press, 1960; 2013 重印附 Føllesdal 序）按第 I–VII 章与 §§1–56 节号引证；《本体论的相对性及其他论文》（Ontological Relativity and Other Essays, OR，Columbia UP, 1969，含《本体论的相对性》pp. 26–68 与《自然化认识论》pp. 69–90）按篇名与原刊页码引证。中文通行陈波、涂纪亮、江天骥等译本。",
+    "references": [
+      {
+        "label": "SEP · Willard Van Orman Quine 主条目",
+        "url": "https://plato.stanford.edu/entries/quine/"
+      },
+      {
+        "label": "MIT Press · Word and Object",
+        "url": "https://mitpress.mit.edu/9780262518314/word-and-object/"
+      },
+      {
+        "label": "Columbia UP · Ontological Relativity and Other Essays",
+        "url": "https://cup.columbia.edu/book/ontological-relativity-and-other-essays/9780231083577/"
+      }
+    ]
+  },
+  "keywords": [
+    "经验论两教条",
+    "信念之网",
+    "约束变元",
+    "彻底翻译",
+    "自然化认识论"
+  ],
   "featuredWorkTitles": [
     "从逻辑的观点看",
-    "语词和对象"
+    "语词和对象",
+    "本体论的相对性及其他论文"
   ],
   "themes": [
     {
       "id": "quine:theme:two-dogmas",
-      "title": "反分析/综合二分与信念整体论",
-      "guide": "不存在纯粹靠语言意义成立的“分析真理”，也无法把单个陈述孤立地还原为感觉经验；我们的全部科学信念作为一个整体网络接受经验法庭的检验，任何陈述原则上都可修正。",
+      "title": "批判分析/综合二分、还原论与信念整体论",
+      "guide": "正面迎战逻辑经验主义赖以安置“先验数学与哲学分析”的两根支柱：一刀拆穿任何不诉诸循环“同义性”就想界定“分析性”（靠词典定义、保真可互换性或卡尔纳普人工语义规则）的企图；再击败“每条有意义陈述都可孤立翻译为感觉经验陈述”的还原论，论证我们的全部科学信念就像一张相互牵连的“信念之网”，唯有整体面对经验法庭，连最深层的数学与逻辑定律也无绝对免疫权。",
       "workIds": [
         "quine:work:from-logical-point"
       ]
     },
     {
       "id": "quine:theme:ontological-commitment",
-      "title": "本体论承诺与存在即约束变元的值",
-      "guide": "判断一个理论承诺了哪些实体存在，不能看空泛的专名，而要将其翻译为一阶量化逻辑：“存在就是成为一个约束变元的值。”",
+      "title": "“柏拉图胡须”、规范化与存在即约束变元的值",
+      "guide": "改造罗素限定摹状词方法以割除“不存在之物却能作主词”的柏拉图胡须纠缠：判定一个理论承诺何物存在，不能盲信日常专名，而应先将其彻底翻译（规范化）为外延一阶谓词逻辑。于是存在问题化约为量化域选择——“存在就是成为一个约束变元的值”。由于数学不可或缺地量化抽象集合/类，蒯因虽偏爱唯名论“沙漠景观”，最终仍通过不可或缺性论证谨慎接纳外延类，却坚决拒绝无法确立严格同一性判准的涵义属性与量化模态本质。",
       "workIds": [
         "quine:work:from-logical-point",
-        "quine:work:word-and-object"
+        "quine:work:word-and-object",
+        "quine:work:ontological-relativity"
       ]
     },
     {
       "id": "quine:theme:indeterminacy-naturalized",
-      "title": "彻底翻译不确定性与自然化认识论",
-      "guide": "著名的“加瓦盖”（gavagai）思想实验表明，符合全部言语行为证据的翻译手册可以彼此不相容；传统第一哲学应让位于与经验科学连续的“自然化认识论”。",
+      "title": "“加瓦盖”彻底翻译不确定性与指称不可测性",
+      "guide": "在物理主义与公共言语行为前提下，严厉破除语言大脑“观念博物馆”神话。设想田野语言学家仅凭与生俱来的感官刺激条件翻译陌生语言“Gavagai”：即便搜遍说话者对一切物理场景的全部赞同/否定行为，只要调整配合的“解析假设”与量化个体化装置，依然能编出同样拟合全部行为事实、却彼此逻辑不相容（“兔子” vs “未分离的兔部” vs “兔阶段”）的翻译手册——由此证明超越物理行为之外并不存在神秘“客观涵义事实”。",
       "workIds": [
         "quine:work:word-and-object",
         "quine:work:ontological-relativity"
       ]
+    },
+    {
+      "id": "quine:theme:naturalized-epistemology",
+      "title": "告别第一哲学与自然化认识论",
+      "guide": "宣告从笛卡尔、休谟到卡尔纳普《世界的逻辑构造》以“绝对确然感官基础演绎证成科学大厦”的传统认识论全面破产（卡尔纳普自身后期的“简化句”退却与休谟循环证明其不可能）。然而这不导致绝望怀疑论，而是取消哲学高居自然科学之上的“先验裁判席位”：我们就像只能在汪洋大海中边修补边航行的诺伊拉特水手，让认识论自然化为经验心理学与认知科学的一章，如实描述人类如何从稀薄视网膜刺激投射出宏伟科学理论。",
+      "workIds": [
+        "quine:work:ontological-relativity",
+        "quine:work:from-logical-point"
+      ]
+    }
+  ],
+  "themeRelations": [
+    {
+      "from": "quine:theme:two-dogmas",
+      "to": "quine:theme:ontological-commitment",
+      "label": "取消庇护",
+      "note": "拆毁分析/综合绝对鸿沟后，卡尔纳普《经验论、语义学与本体论》所设“框架内部真假 vs 框架外部实用选择”的避风港便失去根基；本体论争论与科学假说处于同一张信念之网上，受统一简洁性与可检验性权衡支配。"
+    },
+    {
+      "from": "quine:theme:two-dogmas",
+      "to": "quine:theme:indeterminacy-naturalized",
+      "label": "语义外延化",
+      "note": "“两个教条”从内部证明不存在脱离经验整体网络的“纯语言分析涵义”；《语词和对象》遂把这条否定性批判推进为正面行为主义重建——彻底抛弃私密心理涵义，结果在“彻底翻译”中显出意义本质上的非决定性。"
+    },
+    {
+      "from": "quine:theme:indeterminacy-naturalized",
+      "to": "quine:theme:naturalized-epistemology",
+      "label": "刺激接轨",
+      "note": "以“表面神经刺激”和“公共观察句赞同倾向”取代古典经验论的私密感觉材料（sense-data），直接完成了传统基础主义向自然化经验认知科学的转轨。"
+    },
+    {
+      "from": "quine:theme:ontological-commitment",
+      "to": "quine:theme:naturalized-epistemology",
+      "label": "内部相对",
+      "note": "“存在即约束变元的值”在《本体论的相对性》中进一步受“指称不可测性”重塑：我们只能以一种已有的背景理论为坐标系来解释对象语言究竟指向何物，从而彻底放弃超脱一切科学框架的“宇宙神之眼第一哲学”。"
     }
   ],
   "works": [
     {
       "id": "quine:work:from-logical-point",
       "title": "从逻辑的观点看",
-      "aliases": [],
-      "year": "1953",
+      "aliases": [
+        "From a Logical Point of View",
+        "FLPV"
+      ],
+      "year": "1953/1961",
       "maturity": "deep",
-      "description": "收录《论何物存在》与《经验论的两个教条》两篇改变二十世纪分析哲学走向的里程碑论文。",
-      "readingNote": null,
+      "description": "扭转二十世纪下半叶分析哲学流向的九篇论文结集。包含奠定当代形而上学方法论的《论何物存在》（1948）、一举终结逻辑实证主义正统地位的《经验论的两个教条》（1951），以及持续引发半个世纪模态本质主义大论战的《指称与模态》。",
+      "edition": "九篇论文（Harvard UP, 1953; 2nd rev. ed. 1961），重点 Chs. 1, 2, 8",
+      "source": "https://plato.stanford.edu/entries/quine/",
+      "catalog": "https://plato.stanford.edu/entries/analytic-synthetic/",
+      "readingNote": {
+        "title": "全书导读：九篇短论如何从维也纳学派最亲密盟友变成最彻底的“后分析哲学”起爆器？",
+        "summary": "蒯因始终高度敬重卡尔纳普，却从内部看穿卡尔纳普“把语言逻辑约法与经验综合真理截然切开”恰恰是未能摆脱经验主义最后残余的教条。",
+        "location": "FLPV (2nd ed., 1961), Ch. 1 (pp. 1–19), Ch. 2 (pp. 20–46), Ch. 8 (pp. 139–159)",
+        "closeReading": "全书三条彼此咬合的论证线构筑起战后分析哲学的崭新地基：第 1 章《论何物存在》用一阶量化划清“我们用什么语言谈世界”和“我们实际上承诺世界里有什么东西”；第 2 章《经验论的两个教条》拆穿意义分析的语义循环并提出全局“信念之网”，顺势把卡尔纳普“语言框架外部约定 vs 内部经验真假”拉回同一张实用主义大网；第 8 章《指称与模态》则提前发出警告——一旦离开透明外延逻辑，把 `∃x□(x > 7)` 放进量化模态逻辑里，“9 必然大于 7”却和“太阳系行星数必然大于 7”撞出荒谬的亚里士多德式本质主义，迫使后来的克里普克发明可能世界与严格指示词来接招。",
+        "sources": [
+          {
+            "label": "SEP · Willard Van Orman Quine §3 & §5",
+            "url": "https://plato.stanford.edu/entries/quine/"
+          },
+          {
+            "label": "SEP · The Analytic/Synthetic Distinction §3",
+            "url": "https://plato.stanford.edu/entries/analytic-synthetic/"
+          }
+        ]
+      },
       "sections": [
-        {
-          "id": "quine:work:from-logical-point:sec:two-dogmas-essay",
-          "kind": "chapter",
-          "name": "经验论的两个教条",
-          "title": "《从逻辑的观点看》经验论的两个教条",
-          "location": "第2章（原载 Philosophical Review, 1951）",
-          "text": "蒯因逐一拆解用定义、互换性和语义规则界定“分析性”的循环论证，并提出“信念之网”隐喻：边缘陈述靠近经验，核心的逻辑与数学规律虽更难改动，却并无绝对豁免权。",
-          "editorialPassage": true,
-          "readingNote": null
-        },
         {
           "id": "quine:work:from-logical-point:sec:on-what-there-is",
           "kind": "chapter",
-          "name": "论何物存在",
-          "title": "《从逻辑的观点看》论何物存在",
-          "location": "第1章",
-          "text": "借“柏拉图胡须”剖析否定不存在事物的悖论，推广罗素摹状词方法，并确立著名的量化本体论承诺标准：“存在就是成为约束变元的值。”",
+          "name": "第 1 章《论何物存在》·“柏拉图胡须”与量词本体论承诺判准",
+          "title": "《从逻辑的观点看》第 1 章《论何物存在》·“柏拉图胡须”与量词本体论承诺判准",
+          "location": "FLPV Ch. 1 (orig. Review of Metaphysics, 1948), pp. 1–19",
+          "text": "开篇直陈古老的“柏拉图胡须”难题：假设麦克白曼（McX）与怀曼（Wyman）争论“飞马（Pegasus）不存在”——若飞马根本不在任何意义上存在，我说“飞马不存在”岂不根本没在谈论任何东西而毫无意义？若为让否定有靶子而像早年罗素或迈农那样承认“飞马至少‘潜存’（subsist）为未实现可能体”，又凭空养出一把缠人的“柏拉图胡须”（更糟的是，“圆的方塔”这种自相矛盾的胡须岂不是也得潜存？）。蒯因一举推广罗素限定摹状词技术：哪怕像 `Pegasus` 这类表面专名，全部改成“是飞马（`pegasizes`）”的谓词并用量化变元消去——说“飞马不存在”无非等于断言 `¬∃x Pegasizes(x)`！同理，说“红花和红房子共有同一性质‘红’”也不必被迫承认抽象共相“红性”存在，直到我们在理论句中**不得不对属性变元本身进行存在量化**。由此确立二十世纪形而上学核心准绳：**“存在就是成为一个约束变元的值（To be is to be the value of a variable）。”**",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/quine/",
+          "readingNote": {
+            "title": "精读要点：“存在即约束变元的值”并不是直接告诉你宇宙里有什么，而是教你如何“揪出理论的本体论账单”",
+            "summary": "许多初学者误以为蒯因把形而上学变成了单纯语法游戏；实则这条标准只管核查“如果你认真主张这套科学理论为真，你究竟无法赖掉哪些实体？”",
+            "location": "FLPV Ch. 1, pp. 1–19（重点 pp. 12–19 现象论/物理论与数学三种立场对峙）",
+            "closeReading": "精读《论何物存在》末尾几页尤其精彩：1）蒯因拿这套量词照妖镜同时审问逻辑主义、直觉主义与形式主义三大数学哲学阵营——只要你做古典分析必须量化“所有实数”或“所有类”（如“存在大于百万的素数”），你就不能假装自己是清贫的唯名论者，必须老老实实为抽象数学集合买单（这为日后普特南与蒯因联合推进的**数学不可或缺性论证**埋下伏笔）；2）同时必须看清区分：**意识形态（ideology）**（你使用多少未定义谓词）与**本体论（ontology）**（你的约束变元取值范围涵盖多少实体）截然不同；一个理论就算用上千万个形容词，也不因此承诺相应共相存在，除非它把形容词塞进量化变元位置。",
+            "sources": [
+              {
+                "label": "SEP · Willard Van Orman Quine §5.1–5.2",
+                "url": "https://plato.stanford.edu/entries/quine/"
+              },
+              {
+                "label": "SEP · Platonism in Metaphysics",
+                "url": "https://plato.stanford.edu/entries/platonism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "quine:work:from-logical-point:sec:two-dogmas-essay",
+          "kind": "chapter",
+          "name": "第 2 章《经验论的两个教条》·反分析性循环论证与“信念之网”整体论",
+          "title": "《从逻辑的观点看》第 2 章《经验论的两个教条》·反分析性循环论证与“信念之网”整体论",
+          "location": "FLPV Ch. 2 (orig. Philosophical Review 60, 1951), §§1–6, pp. 20–46",
+          "text": "全篇六节对逻辑实证主义发起毁灭性总攻。前四节直指**第一教条（分析真理 vs 综合真理的根本二分）**：既然像“凡单身汉都未婚”这类非纯逻辑真理的“分析句”要靠把同义词代入逻辑重言式得到，那到底什么叫“同义性”？第 2 节驳斥“词典定义”（字典本身只是经验报告既已存在的同义用法，绝非根基）；第 3 节驳斥莱布尼茨式“保真可互换性（salva veritate）”（在外延语言里，甚至“有心脏的动物”与“有肾脏的动物”亦可互换而并非同义；若搬出“必然地” `□` 来区分，又恰恰预设了本待解释的“分析性”概念而陷入循环！）；第 4 节直击恩师卡尔纳普的“人工语义规则”，讽刺仅凭在人工表头上印一句“本表规定以下句子叫‘分析的’”根本没解释“分析性”到底是什么。第 5 节随即击破**第二教条（还原论）**，第 6 节提出**整体论（信念之网）**：科学整体犹如一张边缘贴近感觉经验、中央深处密布数学和逻辑定律的力场之网；经验反常撞击边缘时，整张网有无穷种重新调整真值的选择（包括在极端必要时甚至改写量子逻辑律！），从而彻底抹平了卡尔纳普式“先验分析 vs 经验综合”的绝壁。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/analytic-synthetic/",
+          "readingNote": {
+            "title": "精读要点：从“有心脏动物 vs 有肾脏动物”到格赖斯/斯特劳森《为一条教条辩护》及卡尔纳普的反击",
+            "summary": "为什么蒯因把分析性与还原论说成“根本上是同一根源的两面”？因为一旦承认孤立单句没有独立经验确认范围，自然也就不存在经验内容为零的“纯意义分析句”。",
+            "location": "FLPV Ch. 2, §§1–6, pp. 20–46（重点 §3 同义性循环、§5 迪昂—蒯因整体论、§6 信念之网）",
+            "closeReading": "精读《两个教条》务必把三大经典反驳放在一起看才见真功夫：1）**为什么分析性与还原论同根？**（§5）：只要单条句子拥有自己独立的一块经验“确证范围”和“语言成分”，分析句就可以被优雅地定义为“哪怕经验确证范围取空集也靠纯语言成分成真的极限特例”；一旦承认只有整块理论才共同面对经验，任何句子都分担一点经验冲击与语言关联，绝对“零经验分担”的边界瞬间蒸发！2）**卡尔纳普 1955/1963 与格赖斯—斯特劳森 1956 的反攻**：卡尔纳普抗议分析性在人工重构语言里本来就是**约定的规则选择**而非天然经验事实发现；格赖斯与斯特劳森更尖锐质问：“就算你找不到严格无循环的定义（‘同意/同义/必然’自成一个解释家族），难道我们连‘我的三岁儿子是成年人’和‘我的三岁儿子理解相对论’这两句荒谬性的本质区别都分不清吗？”——这迫使蒯因后来在《语词和对象》§14 用刺激分析性作更细微的让步重构。",
+            "sources": [
+              {
+                "label": "SEP · The Analytic/Synthetic Distinction §3–4",
+                "url": "https://plato.stanford.edu/entries/analytic-synthetic/"
+              },
+              {
+                "label": "SEP · Willard Van Orman Quine §3.1–3.3",
+                "url": "https://plato.stanford.edu/entries/quine/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "quine:work:from-logical-point:sec:reference-modality",
+          "kind": "chapter",
+          "name": "第 8 章《指称与模态》·反本质主义与量化模态逻辑之暗礁",
+          "title": "《从逻辑的观点看》第 8 章《指称与模态》·反本质主义与量化模态逻辑之暗礁",
+          "location": "FLPV Ch. 8 (and Three Grades of Modal Involvement), pp. 139–159",
+          "text": "将外延主义手术刀挥向刚刚兴起的**模态逻辑**（讨论必然 `□` 与可能 `◇`）：在同一性规则下，“9 必然大于 7”似乎为真，而实际宇宙中“太阳系大行星的数目 = 9”也为真；可若将“9”替换为同指称词项“太阳系大行星数目”，竟荒谬得出“太阳系大行星的数目必然大于 7”为假！说明“必然”制造了**指称不透明语境**（referential opacity）。如果进一步强行跨过模态算子做量化（`∃x □(x > 7)`），就必须回答：究竟哪一个物理对象 x **自身独立于任何语言描述方式地**必然大于 7？著名的“骑车数学家”例子暴露出荒诞结局：设想某人既是数学家（本质上理性，偶然而非必然双足）又是骑车人（必然双足，偶然而非必然理性）——这迫使哲学家退回晦暗的“亚里士多德式本质主义”！蒯因据此坚持：科学规范语言应当只用纯真值外延一阶逻辑。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/logic-modal/",
+          "readingNote": {
+            "title": "精读要点：从“骑车数学家”悖论到索尔·克里普克《命名与必然性》的反击革命",
+            "summary": "蒯因用模态替换失效试图埋葬“本质主义”和“形而上学必然性”；没料到克里普克反而顺势打破“必然 = 先验分析”，彻底复兴了当代形而上学本质论。",
+            "location": "FLPV Ch. 8, pp. 139–159（太阳系行星数例 pp. 143–148）；Word and Object §41（骑车数学家）",
+            "closeReading": "这一章是 20 世纪分析哲学从“拒斥形而上学”逆转为“当代分析形而上学大复兴”的关键转折点：1）蒯因的逻辑诊断是精确的——之所以“9 必然大于 7”与“行星数必然大于 7”真值不同，正因为“必然性”对描述方式敏感（即依赖“9 怎么被描述”而不是“那个对象自己如何”），所以蒯因把模态归为语言学句子特性而非事物自身的形而上学必然性；2）后来露丝·巴坎·马库斯与索尔·克里普克给出颠覆性逆转：之所以替换失效，不是对象自身没有本质性质，而是“9”是**严格指示词**（在所有可能世界均指数字 9），而“太阳系大行星数”是非严格描述词（换个宇宙可以等于 8 或 10）！“骑车数学家”只证明“身兼两职的同一个人并不因为被叫成‘骑车人’而失去理性本质”。这场交锋重塑了当代模态形而上学。",
+            "sources": [
+              {
+                "label": "SEP · Modal Logic",
+                "url": "https://plato.stanford.edu/entries/logic-modal/"
+              },
+              {
+                "label": "SEP · Willard Van Orman Quine §5",
+                "url": "https://plato.stanford.edu/entries/quine/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "quine:work:word-and-object",
       "title": "语词和对象",
-      "aliases": [],
+      "aliases": [
+        "Word and Object",
+        "WO"
+      ],
       "year": "1960",
-      "maturity": "guided",
-      "description": "系统阐述行为主义意义观、彻底翻译不确定性（gavagai 兔/未分离兔部论证）以及规范化科学语言的纲领。",
-      "catalog": "https://mitpress.mit.edu/9780262518314/word-and-object/",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "蒯因最为宏大系统的核心哲学专著（开卷即以诺伊拉特之船为题辞）。自物理行为主义地面重构语言习得与跨语言沟通，在著名的第 II 章借“加瓦盖（gavagai）”田野实验论证“彻底翻译的不确定性”；随后贯穿第 III–VII 章开展语义指称发生学、外延一阶逻辑“规范化”（regimentation）与“本体论抉择”，定型自然主义哲学总架构。",
+      "edition": "全七章 §§1–56（MIT Press, 1960；2013 重印附 Dagfinn Føllesdal 导言）",
+      "source": "https://mitpress.mit.edu/9780262518314/word-and-object/",
+      "catalog": "https://plato.stanford.edu/entries/quine/",
+      "readingNote": {
+        "title": "全书导读：没有心灵“意义博物馆”之后，人类语言如何在刺激与规范逻辑之间立起客观世界？",
+        "summary": "《两个教条》破除了旧语义学；《语词和对象》则正面示范：哪怕只允许物理刺激反应与行为处置，人类同样能学会谈论物体，代价是“指称”不再具备唯一绝对映射。",
+        "location": "Word and Object, Chs. I–VII (§§1–56)",
+        "closeReading": "切忌只孤立摘出第 7 节“加瓦盖”故事而错过《语词和对象》完整的两段式结构：前一半（Chs. I–IV）是“自下而上的经验语言发生学与彻底翻译批判”——先拿“刺激意义”救活可被跨主体核对的观察句与真值联结词，再揭示一旦迈向指称个体划分装置与复杂理论语句，一切行为证据均不足以唯一锁定翻译；后一半（Chs. V–VII）则是“自上而下的科学本体论清理”——利用“语义上升”将模糊日常言谈转译成干净的外延一阶符号框架（§33–47），在第 VII 章权衡唯名论与集合论的实用代价后，为科学知识定立干净的本体论账本。",
+        "sources": [
+          {
+            "label": "SEP · Willard Van Orman Quine §4 & §6",
+            "url": "https://plato.stanford.edu/entries/quine/"
+          },
+          {
+            "label": "MIT Press · Word and Object",
+            "url": "https://mitpress.mit.edu/9780262518314/word-and-object/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "quine:work:word-and-object:sec:radical-translation-gavagai",
+          "kind": "chapter",
+          "name": "第 II 章 §§7–16·“加瓦盖”、刺激意义与彻底翻译不确定性",
+          "title": "《语词和对象》第 II 章 §§7–16·“加瓦盖”、刺激意义与彻底翻译不确定性",
+          "location": "Word and Object, Ch. II §§7–16（重点 §§7–10, 12, 15–16）",
+          "text": "第 7 节设想田野语言学家深入语言与自身毫无亲缘、绝无双语词典的陌生部落进行**彻底翻译**（radical translation）。一只野兔掠过草丛，土著大喊一声 `Gavagai!`——语言学家先在行为主义框架下测定整句的**刺激意义**（§§8–10：在哪些神经感受器刺激模式下，说话者愿意赞同或否定这句“场合句”，其中不受多余背景知识干扰且跨人群高度一致的正是**观察句**，如“下雨了”“红的”）。依靠赞同/否定行为模式，语言学家甚至可以相当可靠地翻译出观察句与真值联结词“且、或、非”（§13）。然而一旦试图把句子切碎成名词词项并构造翻译词典（即提出**解析假设** analytical hypotheses，§15），深渊骤现：就算穷尽当地人一辈子所有可能刺激与行为反应，依然无法判定土著喊 `Gavagai` 指的是整只“兔子”、一只兔子的“未分离的兔部（undetached rabbit parts）”，还是时空四维切片中的“兔阶段（rabbit stage）”！只要同步修改汉语中“是同一只”“一部分”等个体化连接词的译法，多套互相矛盾的翻译手册都能 100% 吻合全部实际言语行为，且根本不存在“谁才是真正译对”的独立客观事实（**翻译不确定性**，§§15–16）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/quine/",
+          "readingNote": {
+            "title": "精读要点：彻底分清“证据不充分决定科学理论”与“彻底翻译不确定性”——为什么“连加了真实物理全集也还是不确定”？",
+            "summary": "加瓦盖不是说“线索太少猜不准，以后做更精细实验就能定案”；蒯因极力强调：即使把整个物理学全部真相免费送给你，翻译不确定性依然存在！",
+            "location": "WO Ch. II §§7–16（并参 1970 年 On the Reasons for Indeterminacy of Translation）",
+            "closeReading": "这是当代意义哲学最常考、也最容易混为一谈的双重难点：1）为什么不能用指着兔子说“是同一只吗？”来分辨“兔子 vs 未分离的兔部”？因为要问“这只跟刚才那只是不是同一只？”，翻译者必须先猜出土著语里哪个小词对应“同一”和“部分”！你用手指指着兔子转一圈时，手指同时指着一只完整兔子、一团兔部和一段兔阶段，全靠你脑中配套的**解析假设**来决定怎么切分它；2）**不充分决定（underdetermination） vs 翻译不确定性（indeterminacy）**：面对经验观察，物理学理论本身已经存在多套互相竞争、同样能预测一切实验的方案（不充分决定）；但蒯因进一步指出，在翻译他人语言时“在物理学真相之上并无额外独立‘意义事实’可供发现”（即“对不确定性的不确定性”，加倍的不确定！）。诺姆·乔姆斯基对此猛烈批评称蒯因只许行为刺激不许先天普遍语法机制才自造幻觉，而唐纳德·戴维森则接过蒯因火炬发展出更激进的“彻底解释（radical interpretation）”。",
+            "sources": [
+              {
+                "label": "SEP · Willard Van Orman Quine §6.1–6.2",
+                "url": "https://plato.stanford.edu/entries/quine/"
+              },
+              {
+                "label": "SEP · Underdetermination of Scientific Theory",
+                "url": "https://plato.stanford.edu/entries/scientific-underdetermination/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "quine:work:word-and-object:sec:regimentation-ontic-decision",
+          "kind": "chapter",
+          "name": "第 V–VII 章 §§33–56·语义上升、外延规范化与“沙漠景观 vs 类”抉择",
+          "title": "《语词和对象》第 V–VII 章 §§33–56·语义上升、外延规范化与“沙漠景观 vs 类”抉择",
+          "location": "Word and Object, Chs. V–VII（重点 §33, §44, §§48–56）",
+          "text": "后半部展示自然主义哲学家不拆毁日常语言、而是建设**科学规范语言（regimentation）**的方法纲领。首先在哲学争论僵局中祭出著名的**语义上升（semantic ascent，§56）**：与其隔着不同预设对着空喊“是否存在英里数或属性？”，不如退一步共同讨论“我们的科学陈述句里哪些词项必须被保留在量词约束下才算真？”。第 V–VI 章把充满歧义、模糊、时态索引与不透明态度动词的日常话语全面清洗进“典范符号记法”（一阶带等号谓词逻辑，完全清除属性、命题与可能世界）。第 VII 章《本体论抉择》（§§48–56）执行最终结账：经过残酷的奥卡姆剃刀剪裁后，我们的理想科学蓝图只留下物理四维时空物体——唯独为了使数学微积分与物理定律得以公式化表述（“不可或缺性”），在 §55《类往何处去？》勉为其难地为具清晰外延同一判准的**数学类/集合（classes）**敞开大门。",
+          "editorialPassage": true,
+          "reference": "https://mitpress.mit.edu/9780262518314/word-and-object/",
+          "readingNote": {
+            "title": "精读要点：既厌恶抽象共相（唯名论倾向）、又被迫承认无穷数学集合（柏拉图主义）——蒯因的实用抉择",
+            "summary": "早年曾和纳尔逊·古德曼联手尝试彻底唯名论失败后，蒯因在《语词和对象》坦然接受“物理对象 + 数学集合”的双重节俭宇宙。",
+            "location": "WO Chs. V–VII（§44 消除态度/模态；§§48–56 本体抉择；§56 语义上升）",
+            "closeReading": "精读第 VII 章能看清蒯因“不情愿的柏拉图主义者”面貌：1）他曾与挚友古德曼在 1947 年合写《迈向建设性唯名论的一步》，试图绝不用集合去重构全部数理科学，结果发现连最基础的算术分析和物理度量都无法绕开实数与集合序列；2）正因坚守“科学统一整体论”（没有任何特权数学直觉能脱离经验科学单独免税），既然物理方程客观需要实数和集合，我们就在整套物理—数学信念之网中诚实地兑现其存在承诺（**蒯因—普特南不可或缺性论证**）——但这依然绝不放行那些没有明确“同一性判准”（no entity without identity）的模糊抽象物，比如同一部小说里的不同涵义或不可能个体。",
+            "sources": [
+              {
+                "label": "SEP · Willard Van Orman Quine §5",
+                "url": "https://plato.stanford.edu/entries/quine/"
+              },
+              {
+                "label": "MIT Press · Word and Object",
+                "url": "https://mitpress.mit.edu/9780262518314/word-and-object/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "quine:work:ontological-relativity",
       "title": "本体论的相对性及其他论文",
-      "aliases": [],
+      "aliases": [
+        "Ontological Relativity and Other Essays",
+        "OR"
+      ],
       "year": "1969",
-      "maturity": "guided",
-      "description": "提出指称不可测性与“自然化认识论”，主张认识论应当成为研究人类如何从稀薄感官刺激构建宏大科学理论的经验心理学一章。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "集结 1968 年约翰·杜威讲座与多篇巅峰纲领论文的晚期名作。从“指称不可测性”引出震撼形而上学的《本体论的相对性》，进而以名篇《自然化认识论》正式终结笛卡尔—休谟—卡尔纳普的先验基础主义传统，并与库恩同年兴起的历史科学哲学一道重塑“自然种类”与归纳演化问题。",
+      "edition": "六篇论文（Columbia UP, 1969）：重点 Ch. 2《本体论的相对性》(pp. 26–68) & Ch. 3《自然化认识论》(pp. 69–90)",
+      "source": "https://cup.columbia.edu/book/ontological-relativity-and-other-essays/9780231083577/",
+      "catalog": "https://plato.stanford.edu/entries/epistemology-naturalized/",
+      "readingNote": {
+        "title": "全书导读：致敬杜威的自然主义转折——当认识论卸下“科学法庭大法官”冠冕",
+        "summary": "把 1968 年《本体论的相对性》与《自然化认识论》合读，便彻底理解为何蒯因自称在广义上与实用主义者杜威同行。",
+        "location": "Ontological Relativity and Other Essays (1969), pp. 26–90, 114–138",
+        "closeReading": "这一卷短小精悍的文集将《语词和对象》的激进结论推到了终极清晰度：首先在第 2 章《本体论的相对性》借**代理函数（proxy functions）**证明哪怕在我们自己的母语内部，只要把所有物理对象一元一对一地置换成其“时空补集”或“数学哥德尔数”并同步变换谓词，全套理论的所有真值和观察预测竟然毫发无伤——从而指称永远只相对于某种“背景语言坐标系”才有意义！紧接着第 3 章《自然化认识论》对传统“第一哲学”给出最直白的墓志铭，第 5 章《自然种类》（Natural Kinds）则尝试用生物学自然选择与先天相似性空间解释人类为何天生能做出不陷入“绿蓝（grue）”悖论的科学归纳。",
+        "sources": [
+          {
+            "label": "SEP · Epistemology Naturalized §2–3",
+            "url": "https://plato.stanford.edu/entries/epistemology-naturalized/"
+          },
+          {
+            "label": "Columbia UP · Ontological Relativity",
+            "url": "https://cup.columbia.edu/book/ontological-relativity-and-other-essays/9780231083577/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "quine:work:ontological-relativity:sec:inscrutability-relativity",
+          "kind": "chapter",
+          "name": "第 2 章《本体论的相对性》·代理函数与指称不可测性",
+          "title": "《本体论的相对性》第 2 章·代理函数与指称不可测性",
+          "location": "OR Ch. 2 (John Dewey Lectures, 1968), pp. 26–68",
+          "text": "开篇即公开呼应约翰·杜威反“意义博物馆神话”的自然主义宣言，继而将《语词和对象》针对陌生土著语的“加瓦盖”困境直指到**我们自己母语内部**：如果我宣称“兔子就是兔子而非兔部”，凭什么我能比土著更确定我说的“兔子”指的就是四维实体兔子？蒯因运用数理模型论的**代理函数（proxy function）**证明：对宇宙论域里的任何一个对象 x，只要我们按双射规则把它全部替换成它的代理物 `f(x)`（例如“x 所在宇宙区域的时空补集”），并相应重新定义一切谓词“属于新意义下之‘兔子’”当且仅当该对象是原兔子的代理物，整套科学语言全部句子的真值条件和观察反应竟能维持一模一样！于是追问“一个词绝对地指称何物”就像不指定坐标系就问“宇宙哪儿是绝对静止原点”一样毫无意义——指称**只能相对于某种默认当作背景元语言的手册**来谈论（直至退回母语安歇）。",
+          "editorialPassage": true,
+          "reference": "https://cup.columbia.edu/book/ontological-relativity-and-other-essays/9780231083577/",
+          "readingNote": {
+            "title": "精读要点：从“洛文海姆—斯科伦定理”与“代理函数”到普特南的“缸中之脑/模型论论证”",
+            "summary": "同一时期库恩质疑科学革命中实在指称的连续性，蒯因却从纯粹逻辑语义学内部证明：哪怕在同一套稳固科学体系里，“对象到底指谁”也随重新映射保持观察等价。",
+            "location": "OR Ch. 2, pp. 45–68",
+            "closeReading": "精读《本体论的相对性》需明辨两个关键点：1）蒯因并非堕入狂野相对主义或否定外在物理真实存在——他在晚年特地正名说“本体论相对性”严格而言应当只叫**指称的不可测性（inscrutability of reference）**：外在世界和科学真句子都稳稳当当在那里，不稳定的只是“语词跟世界单件物体之间的一对一勾连方式”，整体句子结构与感官刺激之网才是真正载体；2）这一利用模型论置换证明“一切观察真句子都保真而指称却全盘改换”的技巧，日后直接被希拉里·普特南改装成震惊当代实在论争论的“模型论论证”（论证不存在唯一固定的“实在指称关系”，进而转向内在实在论）。",
+            "sources": [
+              {
+                "label": "SEP · Willard Van Orman Quine §5–6",
+                "url": "https://plato.stanford.edu/entries/quine/"
+              },
+              {
+                "label": "SEP · Naturalism",
+                "url": "https://plato.stanford.edu/entries/naturalism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "quine:work:ontological-relativity:sec:epistemology-naturalized",
+          "kind": "chapter",
+          "name": "第 3 章《自然化认识论》·从卡尔纳普《构造》破产到心理学一章",
+          "title": "《本体论的相对性》第 3 章《自然化认识论》·从卡尔纳普《构造》破产到心理学一章",
+          "location": "OR Ch. 3 (orig. 1969), pp. 69–90",
+          "text": "开篇即把传统认识论剖析为**概念侧面**（把物体概念还原为感官材料定义）与**教义侧面**（从感官基础逻辑证明物理科学必真）双轨工程，并宣判两大历史实验双双失败：休谟早已击垮了教义方面（单靠感官印象无论如何演绎或无循环归纳不出自然规律，而逻辑实证主义仍未逾越休谟半步）；即便是将新武器发挥到极致、试图仅靠《世界的逻辑构造》把物理名词定义还原为感觉经验的卡尔纳普（概念方面），也在《可检验性与意义》后不得不退却为不能消除定义词的“部分还原句”。既然“在科学之外建一座绝对可靠第一哲学地基”纯属空中楼阁，何必继续“制造虚假的演绎幻觉”？蒯因震撼宣布：**认识论（或至少它有生命力的那一部分）应当干脆作为经验心理学乃至自然科学自身的一章安身立命**——不再追问“科学凭何被超验法庭授权合法”，而是实证研究有限人类有机体如何从受击的视网膜与耳膜能量输入，经过语言训练与生物演化机制，输出关于三维世界与星系的宏伟科学理论！",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/epistemology-naturalized/",
+          "readingNote": {
+            "title": "精读要点：金在权（Jaegwon Kim）“去除了规范性（Normativity）的认识论还能叫认识论吗？”之经典反诘",
+            "summary": "哲学史最尖锐的抗议：传统认识论关心“我们**应当**相信什么、何谓正当理由（justification）”；如果交给纯描述性心理学，岂不是彻底取消了“对错规范”？",
+            "location": "OR Ch. 3, pp. 69–90（重点 pp. 75–87）",
+            "closeReading": "精读《自然化认识论》必须正面处理金在权（1988）等哲学家提出的“规范性缺席”挑战：1）金在权尖锐指责：心理学只描述“人在受特定刺激后实际产生了什么信念”，但偏执狂和诺贝尔奖得主同样受因果规律支配形成信念——如果没有超越因果描述的“认知正当性（justification）”规范尺度，连“科学比占星术更可信”都说不出口！2）蒯因在《真之追求》（1990）给出经典的“工具工程学式回应”（engineering normativity）：只要我们把科学的目标设定为“准确预测未来感官刺激”，那么科学方法论规范（如控制变量、拒绝心电感应、追求简洁与可检验性）便自然化为了**手段—目的之技术准则**（就像建筑工程学研究怎么造出不倒的大桥一样属于应用自然科学内部规范），无须再悬设超验先天哲学权威！",
+            "sources": [
+              {
+                "label": "SEP · Epistemology Naturalized §2–4",
+                "url": "https://plato.stanford.edu/entries/epistemology-naturalized/"
+              },
+              {
+                "label": "SEP · Willard Van Orman Quine §2 & §4",
+                "url": "https://plato.stanford.edu/entries/quine/"
+              }
+            ]
+          }
+        }
+      ]
     }
-  ],
-  "themeRelations": []
+  ]
 }

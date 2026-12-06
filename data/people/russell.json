@@ -12,97 +12,482 @@
   "era": "twentieth",
   "domain": "language",
   "maturity": "deep",
-  "summary": "分析哲学的主要奠基者之一。罗素试图将全部数学还原为纯粹逻辑，借摹状词理论展示了逻辑分析如何消解传统形而上学迷雾，并将逻辑原子主义、亲知认识论与社会公共批评融为一体。",
+  "summary": "20 世纪分析哲学与数理逻辑的核心塑造者。罗素早年借分析莱布尼茨与反叛英国新黑格尔派摆脱“内在关系”整体论，立起外部关系与多元实在论；1901 年发现击垮弗雷格第五公理的罗素悖论后，与怀特海合著《数学原理》以分枝类型论重建逻辑主义；在《论指称》中以限定摹状词“不完全符号”拆解破解空指称、排中律与同一性替换三大难题，打造现代哲学分析范式；进而在《哲学问题》与《逻辑原子主义哲学》中熔铸“亲知/摹状知识”认识论与“原子事实/逻辑构造”形而上学。",
+  "scopeNote": "近一个世纪的漫长生涯历经多次鲜明哲学转向：剑桥求学初期受布拉德雷与麦克塔格特新黑格尔派熏陶，1898 年携手摩尔发动“反叛唯心论”；1900 年巴黎大会结识皮亚诺后完成《数学的原则》（1903），继而与剑桥导师怀特海（A. N. Whitehead）耗时十年合撰三卷本《数学原理》（1910–1913，计划由怀特海独力执笔的几何第四卷终未完成）；1905 年《论指称》标志着放弃早年“迈农式一切可思之物皆有潜存”立场的关键转折；一战前后在与学生维特根斯坦密集交锋中发表《逻辑原子主义哲学》（1918），一方面接纳维氏“事实本体论”，另一方面仍坚持以经验主义“感觉材料”充当亲知原子；1921 年《心的分析》转向受威廉·詹姆斯启发的中立一元论，中晚期兼撰《西方哲学史》（1945）、投入教育实验与反战反核运动，1950 年获诺贝尔文学奖。",
   "source": "https://plato.stanford.edu/entries/russell/",
+  "additionalSources": [
+    {
+      "label": "SEP · Descriptions",
+      "url": "https://plato.stanford.edu/entries/descriptions/"
+    },
+    {
+      "label": "SEP · Principia Mathematica",
+      "url": "https://plato.stanford.edu/entries/principia-mathematica/"
+    },
+    {
+      "label": "SEP · Russell's Paradox",
+      "url": "https://plato.stanford.edu/entries/russell-paradox/"
+    },
+    {
+      "label": "SEP · Russell's Logical Atomism",
+      "url": "https://plato.stanford.edu/entries/logical-atomism/"
+    }
+  ],
+  "corpus": {
+    "note": "最高权威学术全集为加拿大麦克马斯特大学罗素档案馆主持、Allen & Unwin / Routledge 出版的《伯特兰·罗素全集》（The Collected Papers of Bertrand Russell，1983 年起持续编纂）。单部代表作国际通行引证体例：《论指称》（On Denoting, 1905）按 Mind 原刊第 14 卷第 479–493 页引证；《数学原理》（Principia Mathematica, PM, 1910–1913; 2nd ed. 1925–1927）按导论章次及命题星号编码 `*1–*375` 引证；《哲学问题》（1912）按第 1–15 章引证；《逻辑原子主义哲学》（1918–1919 刊于 The Monist 第 28–29 卷，1956 年收于 R. C. Marsh 编 Logic and Knowledge）按第 I–VIII 讲引证。中文通行张金言、晏建业、何兆武、陈启伟等译本。",
+    "references": [
+      {
+        "label": "SEP · Bertrand Russell 主条目",
+        "url": "https://plato.stanford.edu/entries/russell/"
+      },
+      {
+        "label": "Project Gutenberg · The Problems of Philosophy 英文原典",
+        "url": "https://www.gutenberg.org/ebooks/5827"
+      },
+      {
+        "label": "On Denoting (Mind 1905) · 开放电子全文本",
+        "url": "https://dhspriory.org/kenny/PhilTexts/Russell/Denoting.htm"
+      }
+    ]
+  },
+  "keywords": [
+    "限定摹状词",
+    "罗素悖论",
+    "分枝类型论",
+    "亲知与摹状",
+    "逻辑原子主义"
+  ],
   "featuredWorkTitles": [
     "论指称",
     "数学原理",
-    "哲学问题"
+    "哲学问题",
+    "逻辑原子主义哲学"
   ],
   "themes": [
     {
       "id": "russell:theme:logicism",
-      "title": "逻辑主义、类型论与罗素悖论",
-      "guide": "发现弗雷格集合公理中的自指悖论后，罗素与怀特海合作借类型论重建算术的逻辑基础，开创了现代符号逻辑的经典范式。",
+      "title": "罗素悖论、分枝类型论与《数学原理》",
+      "guide": "1901 年构造出“一切不包含自身的集合所组成的集合”悖论，击穿弗雷格《算术基本规律》第五公理与素朴集合论。为贯彻“凡涉及集总体的对象不得作为该总体成员”的恶性循环原则，罗素与怀特海在《数学原理》创立“分枝类型论”（按个体类型与谓词阶次双层分层）及“无类理论”，却被迫引入广受非逻辑质疑的“可归约公理”与“无穷公理”方能挽救实数与自然数。",
       "workIds": [
         "russell:work:principia-mathematica"
       ]
     },
     {
       "id": "russell:theme:descriptions",
-      "title": "摹状词理论与逻辑分析范式",
-      "guide": "语言的表面语法常常误导哲学家虚构不存在的实体；把“当今法国国王是秃头”改写为存在量词命题，即可在不预设虚构对象的前提下赋予其明确真值。",
+      "title": "限定摹状词与“格雷挽歌”语境消解",
+      "guide": "针对文法表面形如主词却指称不存在或未知对象的表达式（如“当今法国国王”），罗素在《论指称》证明它们并非真正专名，而是脱离命题便无独立指涉的“不完全符号”。一旦在语境中把“那个 F 是 G”拆解为“存在且唯一存在 F，且凡 F 皆 G”的量化合取式，即可不预留迈农式虚假超存在对象而一口气破解否定存在、排中律与乔治四世同一性替代三难题，并借“格雷挽歌”论证挑战弗雷格涵义/指称二分。",
       "workIds": [
         "russell:work:on-denoting",
+        "russell:work:principia-mathematica",
         "russell:work:logical-atomism"
       ]
     },
     {
       "id": "russell:theme:acquaintance",
-      "title": "亲知、摹状知识与逻辑原子主义",
-      "guide": "区分直接接触感觉材料与共相的“亲知”与经由命题把握的“摹状知识”，主张世界由不可再分的原子事实构成，并与复合命题的逻辑结构一一对应。",
+      "title": "亲知、摹状知识、外部关系与逻辑构造",
+      "guide": "拒绝布拉德雷“一切关系皆内在于本质”的唯心整体论与贝克莱“存在即被感知”经验论，在《哲学问题》中将人类认知严格切分为无须推理直面呈示的“亲知”（感觉材料、记忆、内省与共相）和经由限定摹状词把握的“摹状知识”。进而立下“奥卡姆剃刀科学化最高准则”：凡物理桌子、他人心灵乃至数学集合，皆应尽可能改写为由已知亲知材料构成的“逻辑构造”，而非盲目假定不可知实体。",
       "workIds": [
         "russell:work:problems-of-philosophy",
+        "russell:work:on-denoting",
         "russell:work:logical-atomism"
       ]
+    },
+    {
+      "id": "russell:theme:logical-atomism",
+      "title": "逻辑原子主义：原子事实与理想语言",
+      "guide": "受青年维特根斯坦震撼启示，主张哲学分析的终点不是布拉德雷唯一绝对精神，而是彼此逻辑独立的复多“逻辑原子”（感官殊相、性质与多目关系）及其编织而成的“原子事实”。日常复杂陈述皆藉真值函项与量词还原至原子命题之组合，真假取决于与客观原子事实的对应；然而“否定事实”和“一般事实”究竟是否真在世界中存在，暴露出其对应论与原子独立性的深层裂痕。",
+      "workIds": [
+        "russell:work:logical-atomism",
+        "russell:work:principia-mathematica"
+      ]
+    }
+  ],
+  "themeRelations": [
+    {
+      "from": "russell:theme:logicism",
+      "to": "russell:theme:descriptions",
+      "label": "同源消解",
+      "note": "既要用类型论堵住集合论自我指涉悖论，又要用“不完全符号”语境消除法把类抽象（PM *20）与限定摹状词（PM *14）统统还原为量词句法，彻底清除迈农式臃肿实体。"
+    },
+    {
+      "from": "russell:theme:descriptions",
+      "to": "russell:theme:acquaintance",
+      "label": "认知落地",
+      "note": "《论指称》末尾确立“一切理解必全由我们亲知的成分构成”之亲知原则；正是靠限定摹状词拆解，我们才不必亲眼见过俾斯麦或月球背面也能有意义地思考历史与物理实在。"
+    },
+    {
+      "from": "russell:theme:descriptions",
+      "to": "russell:theme:logical-atomism",
+      "label": "剃刀清理",
+      "note": "当日常专名被揭露只是伪装的缩略摹状词，唯独像“这”这样指着当下感官斑块的词配叫逻辑专名时，语言分析便直接削出由殊相与关系组成的逻辑原子骨架。"
+    },
+    {
+      "from": "russell:theme:acquaintance",
+      "to": "russell:theme:logical-atomism",
+      "label": "构造转型",
+      "note": "从《哲学问题》仍保留“推论出来的外部物理桌子”与共相柏拉图世界，进一步推向 1914–1918 年以“逻辑构造取代推论实体”的严格逻辑原子主义与经验基础主义。"
     }
   ],
   "works": [
     {
       "id": "russell:work:on-denoting",
       "title": "论指称",
-      "aliases": [],
+      "aliases": [
+        "On Denoting"
+      ],
       "year": "1905",
       "maturity": "deep",
-      "description": "被拉姆齐誉为“哲学的范式”的短篇经典，提出限定摹状词理论，解决空指称、同一性替换与排中律难题。",
+      "description": "拉姆齐盛赞为“哲学的真正范式”的二十世纪分析哲学开山名篇。罗素一反《数学的原则》（1903）接纳“一切可指代物皆具潜存”的宽容本体论，证明“当今法国国王”等限定摹状词并非独立指称对象的专名，而是靠存在与唯一性量化词在整句语境中消除的“不完全符号”，一举化解空指称、排中律与同一性替换难题，同时以“格雷挽歌”论证向弗雷格语义学发起猛烈挑战。",
+      "edition": "1905 年 10 月刊于 Mind 14 (56): 479–493；收于 Logic and Knowledge",
       "source": "https://dhspriory.org/kenny/PhilTexts/Russell/Denoting.htm",
-      "readingNote": null,
+      "catalog": "https://plato.stanford.edu/entries/descriptions/",
+      "readingNote": {
+        "title": "全篇导读：如何靠十五页期刊短文重绘“语法表面 vs 逻辑深层结构”的百年路标？",
+        "summary": "《论指称》真正的哲学突破在于发现“句子的语法主语在深层逻辑形式中根本可以消失”——这一思想日后直接点亮了早晚期维特根斯坦、卡尔纳普与蒯因。",
+        "location": "Mind 14 (1905), pp. 479–493",
+        "closeReading": "读懂《论指称》必须先看清罗素 1903 至 1905 年的心路剧变：两年前他在《数学的原则》还跟迈农一样相信哪怕“金山”和“圆的方”也必定在某种意义上“潜存（subsist）”才能成为否定判断的主语；1905 年的顿悟是发现日常语言表面主谓语法极度误导人——并非句首出现名词短语就必得有个对应物！全篇首先确立基本变量概念“C(x) 恒真/有时为真”，接着给出限定摹状词的三重合取展开，并拿三大语义谜题与“格雷挽歌”把迈农论和弗雷格“涵义/指称”一并打入哲学困境。",
+        "sources": [
+          {
+            "label": "SEP · Descriptions §2–3",
+            "url": "https://plato.stanford.edu/entries/descriptions/"
+          },
+          {
+            "label": "On Denoting (Mind 1905) 原文",
+            "url": "https://dhspriory.org/kenny/PhilTexts/Russell/Denoting.htm"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "russell:work:on-denoting:sec:definite-descriptions",
           "kind": "chapter",
-          "name": "限定摹状词的逻辑改写",
-          "title": "《论指称》限定摹状词的逻辑改写",
-          "location": "Mind 14 (1905), pp. 479–493",
-          "text": "罗素论证限定摹状词并非独立指称对象的专名，而是不完全符号；通过把“那个 F 是 G”拆解为“至少存在一个 F、至多存在一个 F 且它是 G”，彻底化解迈农的“不存在对象”困境。",
+          "name": "限定摹状词的语境改写与破解三大难题",
+          "title": "《论指称》限定摹状词的语境改写与破解三大难题",
+          "location": "Mind 14 (1905), pp. 479–485, 488–493",
+          "text": "罗素核心方案是将形态为“那个 F 是 G”（`G(ιxFx)`）的限定摹状词定义为仅在整句中生效的**不完全符号**（incomplete symbol），彻底翻译为三条合取量化命题：`∃x (Fx ∧ ∀y(Fy → y = x) ∧ Gx)`（即：**至少存在一个** x 是 F、**至多存在一个** F、且那个 x 是 G）。这一拆解一举破解三大难题：（1）**同一性替换（乔治四世谜题）**：“乔治四世想知道司各特是否是《威弗利》的作者”并不蕴含“他想知道司各特是否等于司各特”，因为《威弗利》的作者被消去成了存在唯一谓词条件；（2）**排中律危机**：“当今法国国王是秃头”为假，而其真否定取决于作用域（“并非存在唯一当今法国国王是秃头”【广域，真】 vs “存在唯一当今法国国王且他不秃头”【狭域，假】），再也不需假定秃与不秃以外的神秘第三状态；（3）**否定存在句**：说“金山不存在”只是简洁否定“至少有一个既是金又是山的东西存在”，完美削平对迈农式非存在实体的需求！",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://dhspriory.org/kenny/PhilTexts/Russell/Denoting.htm",
+          "readingNote": {
+            "title": "精读要点：从斯特劳森（Strawson）“前提预设论”与唐奈兰（Donnellan）“指称/归属用法之分”看百年后学反攻",
+            "summary": "罗素断定“当今法国国王是秃头”严格为假；但半个世纪后日常语言学派激烈反击：在日常语境说出这句话难道不是根本“无真假”或照样能指对人吗？",
+            "location": "Mind 14 (1905), pp. 484–493（三大难题与作用域区分 primary/secondary occurrence）",
+            "closeReading": "精读罗素限定摹状词必须对照 1950–1960 年代两大经典挑战：1）**斯特劳森 1950《论指称》（On Referring）**：指责罗素混淆了“语句本身（sentence）”与“具体场合中的语句使用（use）”，在今天说“当今法国国王是智慧的”既不是真也不是假，因为“存在法国国王”并非该句蕴含的断言命题，而是使其获得真假的**语义预设（presupposition）**——预设落空时陈述干脆“误发/无真假”；2）**唐奈兰 1966 区分“归属用法（attributive）”与“指称用法（referential）”**：当派对上我指着手里端着看似马提尼水杯的男士说“那位喝马提尼的男士很幸福”，即便杯子里其实是白开水，说话人依然成功指对了那位具体男士！此外“那个桌子”（不完全摹状词）也迫使后世引入语境域限制或语用补全。",
+            "sources": [
+              {
+                "label": "SEP · Descriptions §5–6",
+                "url": "https://plato.stanford.edu/entries/descriptions/"
+              },
+              {
+                "label": "SEP · Bertrand Russell §4",
+                "url": "https://plato.stanford.edu/entries/russell/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "russell:work:on-denoting:sec:grays-elegy-frege",
+          "kind": "chapter",
+          "name": "“格雷挽歌”论证：正面交锋迈农与弗雷格《论涵义与指称》",
+          "title": "《论指称》“格雷挽歌”论证：正面交锋迈农与弗雷格《论涵义与指称》",
+          "location": "Mind 14 (1905), pp. 483–488",
+          "text": "除了正面建构外，全篇最晦涩也最富挑衅性的中段（pp. 483–488）集中火力驳斥迈农的对象理论与弗雷格的涵义/指称二分。先指出迈农承认“圆的方”这类存在矛盾的对象违背了逻辑不矛盾律；再就弗雷格（为避免空摹状词导致整句无真值，弗雷格曾硬性把“当今法国国王”指派为“零/空类”等人工指定指称）斥为“完全人为且显然拙劣”之举，进而亮出哲学术语史上著名的**格雷挽歌论证**（借托马斯·格雷《墓园挽歌》首句做例）：假如存在所谓可独立充当指称对象的“涵义/指称复合体（meaning vs denotation）”，那么当我们想单独谈论词组 C（如“《格雷挽歌》的首行”）自身的**涵义**而非它**所指的诗句**时，用加引号的 `\"C\"` 谈论的仅仅是语言字形，若改用“C 的涵义”，它又直接跃迁回原本指称对象的涵义而非我们需要抓住的那个抽象涵义本身——从而暴露把“涵义”当作与“指称”并立的独立逻辑实体会导致无穷纠缠。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/descriptions/",
+          "readingNote": {
+            "title": "精读要点：世纪悬案“格雷挽歌”论证究竟是在猛攻弗雷格，还是罗素自己在批判早年自己的《数学的原则》？",
+            "summary": "长达八十年间多数分析哲学家都以为这几页极其晦涩是因为罗素没读懂弗雷格；直至晚近档案考据揭示罗素真正靶子正是他自己 1903 年的“指代概念”。",
+            "location": "Mind 14 (1905), pp. 485–488",
+            "closeReading": "“格雷挽歌”段落被公认为分析哲学最难读懂的三页文本，精读需厘清当代罗素学界的两大共识突破：1）传统批判（如 Alonzo Church 与 Searle）抱怨罗素糊涂地把“引用符号的涵义”当成了无法用名字指称的神秘怪物——只要在弗雷格框架里引入更高一层的间接名称就轻松过关；2）然而以 Simon Blackburn, Alan Code, Peter Hylton 和 Michael Kremer 为代表的深层解读指出：罗素当时的真前提其实是《数学的原则》遗留的“单一直接实存对象原则”（“命题中的成分本身必须是逻辑主语，而不能带着非存在却可被谈论的两重面孔”）！如果允许在对象外另设涵义实体，涵义和对象之间的关系便无法在纯单层逻辑里被清晰陈述——这恰恰证明为什么罗素宁可彻底把摹状词“化简消失”，也不愿在世界里多塞进一个弗雷格“涵义”层。",
+            "sources": [
+              {
+                "label": "SEP · Bertrand Russell §4 & §8",
+                "url": "https://plato.stanford.edu/entries/russell/"
+              },
+              {
+                "label": "SEP · Descriptions §2–3",
+                "url": "https://plato.stanford.edu/entries/descriptions/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "russell:work:principia-mathematica",
       "title": "数学原理",
-      "aliases": [],
+      "aliases": [
+        "Principia Mathematica",
+        "PM"
+      ],
       "year": "1910–1913",
-      "maturity": "guided",
-      "description": "二十世纪数理逻辑纪念碑式巨著，以分枝类型论规避集合悖论，系统尝试从纯粹逻辑公理推演全部算术与集合论基础。",
-      "attribution": "与怀特海合著（三卷）",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "二十世纪数理逻辑纪念碑式三卷巨著（计划中由怀特海独力执笔的几何第四卷未能刊行）。面对罗素悖论击垮弗雷格体系的危机，两位作者以“恶性循环原则”创立分枝类型论（ramified theory of types），结合“不完全符号”无类理论（*14, *20）以及颇具争议的可归约公理、无穷公理和乘法公理（选择公理），系统尝试从纯逻辑推演全部算术、实数与基数—序数算术基础。",
+      "attribution": "与怀特海（A. N. Whitehead）合著（三卷，1910–1913；1925–1927 年出版罗素增写第 2 版导论）",
+      "edition": "Vol. I–III（Cambridge UP）；导论（Chs. I–III）与星号编排命题 *1–*375",
+      "source": "https://plato.stanford.edu/entries/principia-mathematica/",
+      "catalog": "https://plato.stanford.edu/entries/russell-paradox/",
+      "readingNote": {
+        "title": "全书导读：用千页星号符号证明“1+1=2”，究竟救活了逻辑主义还是反证了它的边界？",
+        "summary": "在《数学原理》第 1 卷直至 *54.43（第 362 页，二版更至第 2 卷 *110.643）才正式证出“1+1=2”，而为逃出类型阶梯所补添的三条公理，反而亲手暴露出数学无法完全归约于纯逻辑重言式。",
+        "location": "Principia Mathematica, Vols. I–III (Intro, *1–*56, *100–*117)",
+        "closeReading": "《数学原理》在思想史上的双重悖论意义无可替代：1）作为工程奇迹，它在统一符号体系下（其“真值联结词 `~` 与 `∨`”记法后来几乎一统数理逻辑）把逻辑演绎严密推到了空前高度，深刻启发了哥德尔、卡尔纳普与维特根斯坦（尽管怀特海承担了庞大算术、级数与测量部分的主要符号演算工作，哲学导论与类型论构想主要由罗素主笔）；2）但在哲学根本立场上，为防止拉姆齐后来区分开来的“集合/逻辑悖论”与“语义/认识论悖论（如说谎者悖论、贝里悖论）”，分枝类型论硬把实数上确界定义拖入高阶恶性纠缠，迫使作者外挂“可归约公理”和假定世上有无穷多实体的“无穷公理”——维特根斯坦和哥德尔一针见血地指出，这两条根本不是纯逻辑真理！",
+        "sources": [
+          {
+            "label": "SEP · Principia Mathematica §1–4",
+            "url": "https://plato.stanford.edu/entries/principia-mathematica/"
+          },
+          {
+            "label": "SEP · Russell's Paradox",
+            "url": "https://plato.stanford.edu/entries/russell-paradox/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "russell:work:principia-mathematica:sec:ramified-types",
+          "kind": "chapter",
+          "name": "导论第 2 章·恶性循环原则、分枝类型论与可归约公理",
+          "title": "《数学原理》导论第 2 章·恶性循环原则、分枝类型论与可归约公理",
+          "location": "PM Vol. I, Introduction Ch. II & *12",
+          "text": "直面 1901 年自己致信弗雷格时揭露的“不包含自身的集合之集合”悖论以及说谎者、“不可在百字以内定义之最小整数”等语义悖论，罗素在导论第 2 章提出共同总病根并立下**恶性循环原则（Vicious Circle Principle）**：“凡涉及某集总体的任何东西，绝不可以是该总体的成员。”据此设计精巧却极繁复的**分枝类型论（Ramified Theory of Types）**：不仅按**类型（type）**严格禁止把属于个体（0 型）的谓词喂给一阶类或二阶类，还在同一类型内部依量化范围划分**阶次（order）**——凡包含“对一切 n 阶函数量化”的定义必然升到 n+1 阶。如此一来，一切自指悖论确被悉数封死；但灾难随踵而至：古典数学中“所有有上界实数集合必有最小上界”（戴德金切割）要求对“满足某定义的所有实数性质”取并集，所得实数阶次凭空跳高了一层而无法与普通实数归并运算！为挽救经典数学，第 *12 节被迫硬性引入一条极富争议的**可归约公理（Axiom of Reducibility）**：宣称对于任何高阶命题函项，必存在一个外延等价的一阶直谓函项。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/principia-mathematica/",
+          "readingNote": {
+            "title": "精读要点：拉姆齐（F. P. Ramsey）如何一刀切分出“逻辑悖论 vs 语义悖论”，解放了简化类型论？",
+            "summary": "1925 年年轻天才拉姆齐指出“可归约公理”纯属生硬补丁——只要把与语言定义相关的“说谎者语义悖论”从纯粹集合数学里剥离出去，根本不用“分枝阶次”！",
+            "location": "PM Vol. I, Intro Ch. II & *12（并参 PM 第 2 版导论 1925）",
+            "closeReading": "精读 PM 分枝类型论必掌握两条划时代后效：1）**拉姆齐 1925 切分**：拉姆齐证明《数学原理》一口气杂糅了两类性质截然不同的悖论——第一类是纯数学逻辑悖论（如罗素集合悖论、康托尔最大基数悖论），只需**简单类型论**（只分个体、类的类、类的类的类……而不按语言量词定义再切“阶次”）即可彻底根除，压根无需什么可归约公理！第二类则是“这句话为假”或“Berry 词数悖论”这类掺入了“真/指称/可定义”语言概念的**语义悖论**，本来就不该靠数学公理去堵（后来塔斯基用对象语言/元语言分层妥善解决）；2）即便在简单类型论中，“`0, 1, 2…` 会反复出现在每一层类型中导致无穷重复”与“需要额外假定无穷公理（世界上至少存在可数无穷多个个体）”，仍促使《数学原理》第 2 版罗素在维特根斯坦启发下尝试改用外延函项而终告折戟。",
+            "sources": [
+              {
+                "label": "SEP · Principia Mathematica §4.1",
+                "url": "https://plato.stanford.edu/entries/principia-mathematica/"
+              },
+              {
+                "label": "SEP · Russell's Paradox §3–4",
+                "url": "https://plato.stanford.edu/entries/russell-paradox/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "russell:work:principia-mathematica:sec:incomplete-symbols-arithmetic",
+          "kind": "chapter",
+          "name": "导论第 3 章、*14 与 *20·“无类理论”、不完全符号与基数建构",
+          "title": "《数学原理》导论第 3 章、*14 与 *20·“无类理论”、不完全符号与基数建构",
+          "location": "PM Vol. I, Introduction Ch. III; *14, *20, *52–*54",
+          "text": "如果说《论指称》发明了消除日常名词的武器，《数学原理》则将它扩展成震撼集合论的**无类理论（No-Classes Theory）**：在导论第 3 章及 *14（正式形式化限定摹状词及其作用域算子）、*20（类的一般理论）中，罗素与怀特海宣布“集合/类（classes）根本不是真实存在于宇宙中的独立实体”——所有表面上谈论“类 `ẑ(φz)`”的数学命题，实际上全属如限定摹状词一样的**不完全符号**！凡断言“类 `ẑ(φz)` 具备属性 F”，都被严格语境改写为“存在一个与 `φ` 形式等价的直谓函项 `ψ` 具备属性 F”（`*20.01`）。这样既把“集合”一笔勾销而只剩下命题函项（属性）与个体，又把弗雷格《算术基础》§68 的“数作为等数类之类”翻译进类型安全体系（在 `*52–*54` 严格证明数 `1` 与 `2` 及基数加法 `1+1=2`），在 **无穷公理**（保证每一自然数所占的非空类不至于在有限世界尽头撞上空集而全盘坍缩相等）担保下展开后续算术证明。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/principia-mathematica/",
+          "readingNote": {
+            "title": "精读要点：从“无类理论”的奥卡姆节俭到“为何没有无穷公理，大数就会崩塌成同一个空集”？",
+            "summary": "如果宇宙中实际上总共只有 1000 个基本个体原子，那么在类型论里“拥有 1001 个元素的类”的类的集合就是空集——从而 1001、1002、1003 全都变成相等的空集！",
+            "location": "PM Vol. I, Intro Ch. III; *14, *20, *52–*54; Vol. II *110–*120",
+            "closeReading": "这一段暴露了《数学原理》逻辑主义最深刻的架构困境：1）在弗雷格的无分层系统里，他能用“0, 1, 2……”这些早已造出来的抽象数字本身当新对象去凑齐“n+1”个元素（永远不缺对象）；2）但在罗素严格禁止跨层混杂的类型论里，“数字 0”是**类的类**（第 2 类型），不能被塞进只装**个体**（第 0 类型）的篮子里去凑数！所以如果现实宇宙里的基本物理个体总共只有有限个 N，那么任何大于 N 的基数“N+1”“N+2”在个体层全都没有实例，按外延相等原则统统坍缩为同一个空类！于是罗素和怀特海不得不在第 2 卷引入纯粹经验—形而上学色彩的**无穷公理**（假设世界有无穷多不同个体），直接被维特根斯坦和蒯因斥为“逻辑主义失败的自白”。",
+            "sources": [
+              {
+                "label": "SEP · Principia Mathematica §2.2 & §4.2",
+                "url": "https://plato.stanford.edu/entries/principia-mathematica/"
+              },
+              {
+                "label": "SEP · Logical Atomism §2.4",
+                "url": "https://plato.stanford.edu/entries/logical-atomism/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "russell:work:problems-of-philosophy",
       "title": "哲学问题",
-      "aliases": [],
+      "aliases": [
+        "The Problems of Philosophy"
+      ],
       "year": "1912",
-      "maturity": "guided",
-      "description": "脍炙人口的哲学导论，清晰展开现象与实在、亲知与摹状、归纳问题、共相存在以及哲学的理智价值。",
+      "maturity": "deep",
+      "description": "二十世纪英语哲学传播最广、清澈如水晶的小册子（被罗素戏称为“先令小书”）。却绝非浅薄通俗读物，而是精炼压缩了罗素中期认识论与柏拉图式实在论核心：藉“眼前这张棕色桌子”切入感觉材料 vs 物理对象、正面驳倒贝克莱观念论、确立“亲知 vs 摹状知识”二分，进而重审休谟归纳问题、批判康德先天观并悍然捍卫共相“潜存”实在世界。",
+      "edition": "全十五章（Home University Library, 1912；Oxford UP 经典重印）",
       "source": "https://www.gutenberg.org/ebooks/5827",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/russell/",
+      "readingNote": {
+        "title": "全书导读：为什么一部百余页“哲学普及读物”会成为“认识论基础主义”与“共相实在论”的经典教科书靶标？",
+        "summary": "从感觉材料、亲知原则、归纳原则到“潜存”共相，这本 1912 年小书几乎集齐了后期维特根斯坦与蒯因联手批判的所有经典目标。",
+        "location": "The Problems of Philosophy, Chs. 1–15",
+        "closeReading": "将《哲学问题》视作“简易导论”会严重低估其体系厚度：第 1–5 章构建以“感觉材料（sense-data）”与直接“亲知（acquaintance）”为基石的间接实在论，逐一破除贝克莱混淆“感知活动”与“被感知对象”的唯心谬误；第 6–8 章回答休谟归纳怀疑与康德先验论（认为“2+2=4”及“如果 A 则 B”的必然普遍性不属于主观心智机制，而植根于“共相之间的客观关系”）；第 9–10 章大胆展开甚至连后来罗素自己也有所收敛的“共相潜存（subsist）柏拉图主义”；最终第 15 章以“哲学通过扩大想象边界而赋予心灵公民宇宙自由”的壮丽散文收束。",
+        "sources": [
+          {
+            "label": "SEP · Bertrand Russell §3 & §5",
+            "url": "https://plato.stanford.edu/entries/russell/"
+          },
+          {
+            "label": "Project Gutenberg · The Problems of Philosophy",
+            "url": "https://www.gutenberg.org/ebooks/5827"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "russell:work:problems-of-philosophy:sec:sense-data-acquaintance",
+          "kind": "chapter",
+          "name": "第 1–5 章·感觉材料、反驳贝克莱唯心论及“亲知 vs 摹状知识”",
+          "title": "《哲学问题》第 1–5 章·感觉材料、反驳贝克莱唯心论及“亲知 vs 摹状知识”",
+          "location": "Problems of Philosophy, Chs. 1–5",
+          "text": "第 1–3 章从注视房间的书桌入手：在不同灯光、角度下眼睛直接见到的颜色光泽与指尖触到的平滑硬度始终在变——这些直接呈现于感官之前的不是物理木桌本身，而是**感觉材料**（sense-data）。虽然笛卡尔式的怀疑表明外部木桌不能由演绎必然推出，第 2 章以“最简洁科学假说”（解释众人何以同时看见相似桌子及猫为何会吃饱走开）保留了独立外部物理实在。第 4 章正面驳倒贝克莱“存在即被感知”：贝克莱之所以误以为一切被感知到的事物全都在心灵“之内”，是因他未分清**认知行为**（apprehension，确系心灵心理事件）与该行为所指向的**对象**（sense-datum，如桌面棕色斑块，本身并无理由非得“住在心里”不可！）。第 5 章继而引入认识论总纲——**亲知知识（knowledge by acquaintance）**（无须任何中介推理与真理判断即直接意识到的事物：当下感觉材料、内省记忆、自身及部分共相）与**摹状知识（knowledge by description）**（藉“那个如此这般的东西”认识物理桌或历史人物俾斯麦），并重申：“我们所能理解的每一个命题，都必须完全由我们亲知的成分所构成。”",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/5827",
+          "readingNote": {
+            "title": "精读要点：第 4 章反击贝克莱的“行为—对象二分”如何成为分析哲学击败主观唯心论的标准武器？",
+            "summary": "承接摩尔 1903《反驳唯心论》，罗素一针指出“‘我意识到棕色’发生在心里”绝不等于“棕色斑块本身是心的属性”，从而打破内省闭合魔咒。",
+            "location": "Problems of Philosophy, Chs. 1–5（重点 Ch. 4 驳贝克莱 & Ch. 5 亲知原则）",
+            "closeReading": "精读 Chs. 1–5 须盯紧两处后世争端：1）**对贝克莱的双重攻防**：贝克莱的“主论证”（设想一棵无人感知的树时你自己就在感知它）正是混淆了“思想活动离不开思考者”与“思想内容/对象本身是否依赖思考者”——不过当代研究者也指出，贝克莱在《三篇对话》早已预判过感觉对象与感知心智的不可分性，并不轻易服输；2）**“私密感觉材料基础”之脆裂**：到后期维特根斯坦（“私人语言论证”）与塞拉斯（“所予神话”批判）登场时，正是直攻第 5 章“不需任何概念判断和语言规则就能直接无误‘亲知’纯感官斑块”的教条——其实甚至罗素自己在 1914 年后不久也放弃了“作为物理原因的不可知桌子”，改把物理桌子直接定义为跨视角感觉材料系列组成的逻辑构造！",
+            "sources": [
+              {
+                "label": "SEP · Bertrand Russell §3",
+                "url": "https://plato.stanford.edu/entries/russell/"
+              },
+              {
+                "label": "Gutenberg · Problems of Philosophy Chs. 1–5",
+                "url": "https://www.gutenberg.org/ebooks/5827"
+              }
+            ]
+          }
+        },
+        {
+          "id": "russell:work:problems-of-philosophy:sec:induction-knowledge",
+          "kind": "chapter",
+          "name": "第 6 章·重审休谟归纳疑难与“归纳原则”公设",
+          "title": "《哲学问题》第 6 章·重审休谟归纳疑难与“归纳原则”公设",
+          "location": "Problems of Philosophy, Ch. 6",
+          "text": "第 6 章以家喻户晓的“农场主与鸡”寓言重现**休谟归纳问题**：那只每天早上九点听见脚步声就迎来食物的鸡，积累了成百上千次高度齐一的因果伴随经验后自信归结“脚步声永远意味着喂食”，直到感恩节早晨脚步声响起、它却被拧断了脖子。罗素冷静承认休谟的否定完全无懈可击：单靠过去太阳天天从东方升起与过去自然齐一性规律成立，绝不能从逻辑上推导出明天太阳也会升起，甚至任何企图用“归纳法过去一向管用”来证明归纳法的论证，都不过是在用归纳原则自己循环担保自己！然而与休谟彻底归于心理习俗不同，罗素主张**归纳原则**（当 A 与 B 伴随次数足够多且从未见反例时，二者在下一例继续伴随的概率趋近确定，尽管绝不能达致绝对必然）必须作为一条不能经经验反驳亦不能由经验证明的**独立先天逻辑原则**加以接受——否则人类不仅丧失科学规律知识，连“面包能充饥、明日太阳会升起”之日常期待也会全盘失去理性辩护。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/5827",
+          "readingNote": {
+            "title": "精读要点：从“罗素被拧脖子的火鸡”看波普尔为何骂“接受先天归纳原则”是向先验论投降",
+            "summary": "休谟将归纳归为自然心理习惯；罗素将归纳捧为不可证伪的“概率逻辑原则”；二十年后波普尔则干脆连归纳原则一并扔进垃圾堆。",
+            "location": "Problems of Philosophy, Ch. 6",
+            "closeReading": "把休谟 EHU §4、罗素 Ch. 6 与波普尔 LScD §1 并置对读，堪称认识论史上最清晰的三岔路口：1）**休谟**：承认归纳无法理性辩护，人靠心理习惯期待未来；2）**罗素**：既不愿放弃“我们有理由相信明日太阳升起且物理定律高度或然为真”的常识直觉，又看出经验绝证不出“未来像过去”，于是被迫退回一种**经验主义的最小先天论**——直接把概率递增的“归纳原则”立为一条无法证明、只能凭先天洞察承认的逻辑基本公理；3）**波普尔**：狠批罗素和莱欣巴哈的“概率归纳原则”其实在无限宇宙样本面前永远只能算出概率为 0（《科学发现的逻辑》§§1, 80），科学根本不需要、也不可能把理论归纳成“更或然”，它靠的只是大胆猜想后接受黑天鹅证伪！",
+            "sources": [
+              {
+                "label": "SEP · The Problem of Induction §2–3",
+                "url": "https://plato.stanford.edu/entries/induction-problem/"
+              },
+              {
+                "label": "Gutenberg · Problems of Philosophy Ch. 6",
+                "url": "https://www.gutenberg.org/ebooks/5827"
+              }
+            ]
+          }
+        },
+        {
+          "id": "russell:work:problems-of-philosophy:sec:universals-apriori",
+          "kind": "chapter",
+          "name": "第 7–10 章·驳莱布尼茨与康德先验论、共相“潜存”实在论",
+          "title": "《哲学问题》第 7–10 章·驳莱布尼茨与康德先验论、共相“潜存”实在论",
+          "location": "Problems of Philosophy, Chs. 7–10",
+          "text": "第 7–8 章直面理性主义与康德先验论的共同核心问题——先天知识（如 `2+2=4` 或逻辑律）如何可能？罗素一方面继承莱布尼茨之后他自己的 1900 年名著对主谓逻辑局限的批判（指出“甲在乙之北”这种**非对称外部关系**绝无法被塞进单子或主词内在属性里），另一方面锋利反击康德把空间、时间与范畴归结于“人类心智先天主观架构”：如果“2+2=4”只是因人类头脑结构使然而成真，那么只要人类物种明天突变成另一种心智构造，`2+2` 岂非便不再等于 `4`？这种把客观必然真理绑在人类心理构造上的做法无异于“物种相对主义”！第 9–10 章为此提出正面方案——**共相实在论**：除了在时空中生灭变化的具体殊相“实存（exist）”之外，诸如“白”“正义”“在……之北”和算术关系等**共相（universals）**拥有非时空的、完全独立于一切心灵的客观**潜存（subsist）**（若不承认“相似性”至少作为真实关系共相存在，贝克莱与休谟式唯名论连“两个白东西相似”本身都必须陷入无限倒退！）。所有纯先天真理，实质上就是我们直接**亲知共相之间客观关系**的结果。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/5827",
+          "readingNote": {
+            "title": "精读要点：以“相似性关系（resemblance）的无限倒退”反击彻底唯名论，以及后来罗素的悄悄撤退",
+            "summary": "第 9 章证明即便唯名论者想把“白”拆成“像这张白纸的东西”，他至少必须承认“像（相似性）”本身是一个真实共相——否则他又得拿另一个“相似”来套娃！",
+            "location": "Problems of Philosophy, Chs. 8–10（重点 Ch. 8 驳康德；Ch. 9 相似性论证）",
+            "closeReading": "Chs. 8–10 堪称罗素早期“柏拉图式实在论”最高光的一刻，但随后几年的剧变同样极具戏剧性：1）**Ch. 9“相似性倒退论证”**：至今仍是当代形而上学辩论“共相是否存在”的核心保留曲目（D. M. Armstrong 在当代亦高度重估此论证）；2）**Ch. 8 驳康德的隐患**：罗素批判康德混淆了“我们对 2+2=4 的思维心理机制”和“客观必然真理本身”，但康德派反驳罗素误把先验统觉条件心理化成了生物学物种偶发机制；3）**向维特根斯坦的退却**：仅仅六年之后，受到《逻辑哲学论》“逻辑命题只是符号空洞重言式”与奥卡姆剃刀双重逼问，罗素在 1918 年《逻辑原子主义》里迅速从厚重的“共相世界实在论”撤退，甚至把逻辑常项和数学类全部交给符号规则去处理。",
+            "sources": [
+              {
+                "label": "SEP · Bertrand Russell §3",
+                "url": "https://plato.stanford.edu/entries/russell/"
+              },
+              {
+                "label": "Gutenberg · Problems of Philosophy Chs. 7–10",
+                "url": "https://www.gutenberg.org/ebooks/5827"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "russell:work:logical-atomism",
       "title": "逻辑原子主义哲学",
-      "aliases": [],
+      "aliases": [
+        "The Philosophy of Logical Atomism"
+      ],
       "year": "1918",
-      "maturity": "guided",
-      "description": "受早期维特根斯坦启发所作的八次演讲，阐述通过逻辑分析揭示语言与世界底层原子事实结构的纲领。",
+      "maturity": "deep",
+      "description": "1918 年初罗素（自言受战前学生“我的朋友路德维希·维特根斯坦”启发）在伦敦所作的八次经典公开演讲。以无可匹敌的清晰文风，系统阐述怎样借一阶数理逻辑分析剥除自然语言伪实体表象，展示“世界是由彼此独立的原子事实而非单一整全绝对实体所构成”的多元本体论，并将“奥卡姆剃刀”与“逻辑构造”推向极致。",
+      "edition": "八讲（1918–1919 连载于 The Monist 28–29；收于 Logic and Knowledge, 1956）",
       "source": "https://sites.ualberta.ca/~francisp/NewPhil448/RussellPhilLogicalAtomismPears.pdf",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/logical-atomism/",
+      "readingNote": {
+        "title": "全书导读：师徒同台却同床异梦——罗素与维特根斯坦的“两种逻辑原子主义”",
+        "summary": "虽在开篇大方致敬“当时音讯断绝的前线学生维特根斯坦”，但罗素把逻辑原子理解成“当下的感官材料斑块”，恰与维氏的纯先验无经验内容“简单对象”南辕北辙。",
+        "location": "Philosophy of Logical Atomism, Lectures I–VIII (1918)",
+        "closeReading": "把这部 1918 年八讲与同年维特根斯坦在奥匈战俘营定稿的《逻辑哲学论》并读，是最绝妙的哲学二重奏：二人都把“事实（facts）”而非“孤立事物（things）”抬上本体论核心，一致否定黑格尔—布拉德雷“宇宙是一颗唯一不可分绝对整体”的整全一元论；然而在“否定事实与一般事实是否存在”（Lectures III & V）、“信念命题如何不预设虚假命题实体”（Lecture IV 著名的“双动词命题”难题——曾被维特根斯坦 1913 年批垮罗素《知识论》手稿的致命一击！），以及“究竟什么是最后原子”（感官经验材料 vs 先验简单对象），两人的分歧早已决定了后期分析哲学分别迈向经验实证主义与先验语言结构两路。",
+        "sources": [
+          {
+            "label": "SEP · Russell's Logical Atomism §1–4",
+            "url": "https://plato.stanford.edu/entries/logical-atomism/"
+          },
+          {
+            "label": "Philosophy of Logical Atomism 原文 PDF",
+            "url": "https://sites.ualberta.ca/~francisp/NewPhil448/RussellPhilLogicalAtomismPears.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "russell:work:logical-atomism:sec:facts-atomic",
+          "kind": "chapter",
+          "name": "第 I–III 讲·原子事实、分子命题与“一般事实/否定事实”之争",
+          "title": "《逻辑原子主义哲学》第 I–III 讲·原子事实、分子命题与“一般事实/否定事实”之争",
+          "location": "Philosophy of Logical Atomism, Lectures I–III (and Lecture V)",
+          "text": "第 I 讲开宗明义确立多元实在论：**“世界包含事实，事实使命题或真或假……此外还有信念、愿望等对事实的态度。”**（刻意反击一元论：既然宇宙是一组彼此逻辑独立的原子事态之合集，那么只靠分析一只苹果内在性质绝推不出世上还有没有另一只苹果）。第 II 讲进一步把**逻辑专名**严格收窄到如“这”“那”这样当下直接指向某一瞬间感官殊相（particulars）的词——像“苏格拉底”“皮卡迪利广场”在逻辑上其实全是缩略了的限定摹状词！第 III 讲剖析命题结构与事实的同构界线：原子命题（如 `R(a,b)`）对应客观原子事实；然而“不仅有 `p` 且 `q`”这种分子合取并不对应世界里多出一颗叫“合取事实”的东西，而是取决于 `p` 与 `q` 各自真假；令人拍案的是在讨论“今天没下雨”与“所有人都必死”时，罗素犹豫却坦诚承认：除了肯定原子事实外，宇宙中还必须真正存在**否定事实**（negative facts，曾令哈佛听众差点哗然退场！）和**一般事实**（general facts，Lectures III & V）——因为仅靠列举世上一百个个别人会死，不外加“世上再无别人”这条一般事实，绝推不出“所有人皆有死”！",
+          "editorialPassage": true,
+          "reference": "https://sites.ualberta.ca/~francisp/NewPhil448/RussellPhilLogicalAtomismPears.pdf",
+          "readingNote": {
+            "title": "精读要点：为什么罗素在哈佛演讲提出“世界里真有否定事实”差点引起骚动？维特根斯坦怎么反驳？",
+            "summary": "若世界里只有正面的原子事实，那么使“粉笔不是黑色的”为真的事实究竟是什么？这就是当代形而上学著名的“Truthmaker（使真者）难题”源头。",
+            "location": "Philosophy of Logical Atomism, Lectures I–III & V",
+            "closeReading": "精读前三讲必须盯紧“肯定/否定/一般事实”这个令人惊愕却至今未解的本体论伤口：1）罗素本想靠对应论极简地只承认正面积极的原子事实；但他马上算了一笔逻辑账：既然每个否定句 `~p` 为真时不能没有客观依据，而原子事实本身与“不存在某物”之间又有逻辑空隙，罗素宁愿咬牙承认世界里实实在在有“否定事实”和“全体闭合一般事实”，这反而惹怒了早年维特根斯坦——在《逻辑哲学论》§§2.06, 4.0312, 4.0621 中，维氏狠批逻辑常项根本不代表世界里的东西，“非 p”只是指事态未出现（积极事态的缺席），绝无多余“否定事实”！2）同时不要漏掉第 IV 讲罗素面对“奥赛罗相信苔丝狄蒙娜爱凯西奥”这类信念命题的尴尬——在 1913 年遭维氏批垮多重关系判断理论后，罗素在此坦言“一个句子作为信念动词的客体，其逻辑形式竟像包含两个动词一样难以归入任何原子事实！”。",
+            "sources": [
+              {
+                "label": "SEP · Russell's Logical Atomism §4",
+                "url": "https://plato.stanford.edu/entries/logical-atomism/"
+              },
+              {
+                "label": "Philosophy of Logical Atomism PDF",
+                "url": "https://sites.ualberta.ca/~francisp/NewPhil448/RussellPhilLogicalAtomismPears.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "russell:work:logical-atomism:sec:types-classes",
+          "kind": "chapter",
+          "name": "第 VI–VIII 讲·摹状词、类型论与以“逻辑构造”代替未知实体",
+          "title": "《逻辑原子主义哲学》第 VI–VIII 讲·摹状词、类型论与以“逻辑构造”代替未知实体",
+          "location": "Philosophy of Logical Atomism, Lectures VI–VIII",
+          "text": "后三讲集中挥动**奥卡姆剃刀**，把逻辑分析方法彻底贯彻至语言与形而上学清除：第 VI 讲系统重申限定摹状词、不完全符号与虚构名“皮卡迪利”之消解，强调“实在感（sense of reality）”对哲学家的重要性——绝对不可仅仅因为存在一部虚构小说里的名词“阿波罗”或“哈姆雷特”，就允许在逻辑宇宙里多塞进一个不生不灭的“虚假潜存对象”；第 VII 讲以平易例证阐释《数学原理》**类型论与类象征**：指出类符号跟摹状词一样只是不完全符号，不能像原子殊相那样无分层次地自己归属自己（解释“狮子集合是不是一头狮子？”之类型谬误）；第 VIII 讲《形而上学漫谈：究竟存在什么》正式发出纲领宣言——我们每天触碰的物理桌子、椅子，甚至作为连续实体的“自我”（人格）和数学点线，一概都不是终极原子，而是由短暂却真实存在的“一系列相连事件或感觉材料”拼构而成的**逻辑构造（logical constructions / logical fictions）**，从而彻底削除了藏在现象背后的不可知物质基质与笛卡尔精神实体。",
+          "editorialPassage": true,
+          "reference": "https://sites.ualberta.ca/~francisp/NewPhil448/RussellPhilLogicalAtomismPears.pdf",
+          "readingNote": {
+            "title": "精读要点：从“逻辑构造替代推论实体”到卡尔纳普《世界的逻辑构造》的直接血缘",
+            "summary": "1914 年《我们关于外部世界的知识》至 1918 年第 VIII 讲提出的“尽可能用已知项逻辑构造取代不可知推断实体”，直接点亮了维也纳学派。",
+            "location": "Philosophy of Logical Atomism, Lectures VI–VIII",
+            "closeReading": "读懂第 VIII 讲就把罗素从 1912《哲学问题》到 1921《心的分析》以及维也纳学派的演进脉络一次打通了：1）1912 年《哲学问题》中，罗素还只是谨慎把物理木桌看成从感觉材料背后**推论出来**的未知原因；到 1914–1918 年，他挥动在《数学原理》里尝过甜头的怀特海“广泛抽象法”和“无类构造法”，干脆不再保留桌子背后摸不着的实体，而把“桌子”直接定义为“跨所有观察者实际与可能角度之感觉外观（sensibilia）集合的逻辑构造”！2）卡尔纳普 1928 年在《世界的逻辑构造》（Aufbau）卷首公开奉罗素这一最高哲学格言为座右铭，企图用纯粹逻辑关系把整座物理与心理世界自下而上构造出来——直到后来蒯因在《经验论的两个教条》中一举指出这种逐句逻辑还原纲领为何行不通。",
+            "sources": [
+              {
+                "label": "SEP · Russell's Logical Atomism §2–3 & §5",
+                "url": "https://plato.stanford.edu/entries/logical-atomism/"
+              },
+              {
+                "label": "SEP · Bertrand Russell §5",
+                "url": "https://plato.stanford.edu/entries/russell/"
+              }
+            ]
+          }
+        }
+      ]
     }
-  ],
-  "themeRelations": []
+  ]
 }

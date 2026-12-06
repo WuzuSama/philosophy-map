@@ -12,81 +12,350 @@
   "era": "twentieth",
   "domain": "epistemology",
   "maturity": "deep",
-  "summary": "引发二十世纪科学哲学“历史转向”的关键人物。库恩在《科学革命的结构》中挑战逻辑实证主义与波普尔式的直线进步叙事，提出“常规科学”“范式”“危机”与“不可通约性”概念，揭示科学共同体的历史实践与概念格式塔转换如何塑造知识演进。",
+  "summary": "二十世纪科学哲学“历史转向”的决定性旗手。早年受物理学训练却因研读亚里士多德而转向科学史的库恩，在《科学革命的结构》中击碎逻辑实证主义“知识逐块线性累加”与波普尔“持续证伪”的标准科学画像，揭示科学由常规科学“解谜”、反常积累危机、科学革命与新范式重构交替演进；继而在《1969 年后记》以“学科基质”与“范例”消解“范式”多义性，在《必要的张力》中正面迎战拉卡托斯“暴民心理学”责难，以“五项共享理论选择价值”与三层不可通约性重建后实证主义科学合理性。",
+  "scopeNote": "哈佛物理学博士出身，1947 年备课重读亚里士多德《物理学》时发生“顿悟”——发现亚里士多德不是“愚蠢的坏牛顿”，而是立身另一套严整概念网之中的敏锐思想家，从此转入科学史与科学哲学。1957 年出版科学史处女作《哥白尼革命》；1962 年应卡尔纳普与诺伊拉特邀请在《统一科学国际百科全书》丛书发表《科学革命的结构》（最具讽刺意味地敲响了逻辑实证主义终结之钟）。面对波普尔、拉卡托斯、玛斯特曼（清点出全书“范式”高达 21 种用法）与夏佩尔等围攻，1970 年第 2 版增补《1969 年后记》，1977 年将论文结集为《必要的张力》全面深化理论选择客观性与“收敛/发散思维”辩证；1978 年完成技术史巨著《黑体理论与量子不连续性》，晚年未竟手稿与论文集结为遗著《结构之后的道路》（2000），着力以局部“词汇分类学（lexical taxonomy）”重构语义不可通约性与生物物种分化式演化观。",
   "source": "https://plato.stanford.edu/entries/thomas-kuhn/",
+  "additionalSources": [
+    {
+      "label": "SEP · Incommensurability of Scientific Theories",
+      "url": "https://plato.stanford.edu/entries/incommensurability/"
+    },
+    {
+      "label": "SEP · Scientific Progress",
+      "url": "https://plato.stanford.edu/entries/scientific-progress/"
+    },
+    {
+      "label": "SEP · Scientific Realism",
+      "url": "https://plato.stanford.edu/entries/scientific-realism/"
+    }
+  ],
+  "corpus": {
+    "note": "库恩核心原典国际通行版本与引证方式：《科学革命的结构》（The Structure of Scientific Revolutions, SSR，University of Chicago Press, 1962 初版；1970 增订第 2 版加入《后记—1969》§§1–7；2012 年 50 周年纪念第 4 版附伊恩·哈金导言），按第 I–XIII 章与 Postscript—1969 §§1–7 引证；《必要的张力》（The Essential Tension: Selected Studies in Scientific Tradition and Change, ET，University of Chicago Press, 1977）共十四章（重点第 9 章 1959 年《必要的张力》、第 11 章 1970 年《发现的逻辑还是研究的心理学？》、第 12 章《对范式的再思考》、第 13 章 1973/1977《客观性、价值判断与理论选择》）；《黑体理论与量子不连续性》（1978）及身后《结构之后的道路》（2000）。中文通行金吾伦/胡新和、范岱年/纪树立、张卜天等译本。",
+    "references": [
+      {
+        "label": "SEP · Thomas Kuhn 主条目",
+        "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+      },
+      {
+        "label": "University of Chicago Press · The Structure of Scientific Revolutions",
+        "url": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo13179781.html"
+      },
+      {
+        "label": "SEP · Incommensurability of Scientific Theories",
+        "url": "https://plato.stanford.edu/entries/incommensurability/"
+      }
+    ]
+  },
+  "keywords": [
+    "科学范式",
+    "常规科学解谜",
+    "不可通约性",
+    "学科基质",
+    "五项选择价值"
+  ],
   "featuredWorkTitles": [
-    "科学革命的结构"
+    "科学革命的结构",
+    "必要的张力"
   ],
   "themes": [
     {
       "id": "kuhn:theme:paradigm-normal",
-      "title": "范式与常规科学解谜",
-      "guide": "成熟科学平时并非不断试图证伪基础理论，而是在公认的典范成就（范式）指引下从事精细的“解谜”工作；范式界定了哪些问题合法、哪些仪器和解答算作合格。",
+      "title": "范式、“学科基质/范例”与常规科学解谜",
+      "guide": "戳破科学教科书涂抹的线性累积假象：成熟科学在绝大多数时期并不去质疑基本定律，而是在公认典范（范式）指引下从事高度专注的“解谜”（puzzle-solving）——若实验未能算出预期结果，常规科学家检讨的是自己操作与辅助假设，而非推翻范式本身。针对批评者指出初版“范式”多达廿一种含义，库恩在 1969 年后记精析为涵盖符号概括、模型信念、共享价值和范例的“学科基质”，以及通过教科书习题默会习得的“具体解题范例”（exemplars）。",
       "workIds": [
-        "kuhn:work:structure-scientific-revolutions"
+        "kuhn:work:structure-scientific-revolutions",
+        "kuhn:work:essential-tension"
       ]
     },
     {
       "id": "kuhn:theme:crisis-revolution",
-      "title": "反常积累、危机与科学革命",
-      "guide": "当顽固反常不断冲击既有范式核心时，科学共同体会陷入危机，竞争性新范式随之涌现；从地心说到日心说、从牛顿到爱因斯坦的范式更替如同视觉格式塔转换。",
+      "title": "反常积累、危机与非累积性的科学革命",
+      "guide": "唯有当严密聚焦的常规解谜暴露出顽固抵制修补的核心“反常”（如天文学历算失调、燃素说遇氧气燃烧增重、迈克耳逊—莫雷实验），并逼迫科学家尝试放宽基本规则时，共同体才陷入危机。竞争性新范式随后涌现；从地心说到日心说、从牛顿力学到相对论的范式转换绝非在旧砖块上叠加新砖块，而是连基础定律、合法问题范围与既有成果都一并重写（甚至丢失部分旧解释能力，即“库恩损失”）。",
+      "workIds": [
+        "kuhn:work:structure-scientific-revolutions",
+        "kuhn:work:black-body-theory"
+      ]
+    },
+    {
+      "id": "kuhn:theme:incommensurability",
+      "title": "三层“不可通约性”与世界观格式塔转换",
+      "guide": "直指科学革命前后竞争范式之间不存在完全中立、可作机械公断的公共尺度，精确展开三层不可通约性：（1）方法论不可通约：双方对什么才算合格问题和充分证据标准不一；（2）观察与知觉转换：如同鸭兔图格式塔突变，“革命后科学家宛如在另一座世界里工作”，看到的是受新概念洗礼的摆锤而非亚里士多德受阻落体；（3）语义与分类法不可通约：基本概念如牛顿“质量”与爱因斯坦“质量”意义随整个概念网变动，无法作无损逐词对译。",
       "workIds": [
         "kuhn:work:structure-scientific-revolutions",
         "kuhn:work:essential-tension"
       ]
     },
     {
-      "id": "kuhn:theme:incommensurability",
-      "title": "不可通约性与科学合理性重思",
-      "guide": "前后范式不仅在具体定律上分歧，连基本概念涵义与评判标准也有所偏移，无法用中立观察语言逐字对译；但库恩强调这并非非理性相对主义，科学家仍共享精确性、一致性与富有成果性等共同价值。",
+      "id": "kuhn:theme:rationality-values",
+      "title": "“必要张力”、五项理论选择价值与非目的论进步",
+      "guide": "坚决反驳波普尔—拉卡托斯阵营将其曲解为“暴民心理学与主观相对主义”：首先揭示科学创造离不开严格遵守权威传统的“收敛思维”与敢于另起炉灶的“发散思维”之间“必要的张力”；进而在《必要的张力》第 13 章列明引导科学家评判理论的五项共享价值——精确性、一致性、广度、简单性与富有成果性——阐明即使共享同一套理性价值，不同科学家因权重判断分歧亦可做出不同选择；终以“远离原始起点”的达尔文式演化取代“逼近绝对终点真理”的进步观。",
       "workIds": [
-        "kuhn:work:structure-scientific-revolutions",
-        "kuhn:work:essential-tension"
+        "kuhn:work:essential-tension",
+        "kuhn:work:structure-scientific-revolutions"
       ]
+    }
+  ],
+  "themeRelations": [
+    {
+      "from": "kuhn:theme:paradigm-normal",
+      "to": "kuhn:theme:crisis-revolution",
+      "label": "常规孕育",
+      "note": "正因常规科学在严格范式纪律下把仪器精度与计算预期推至极限，才使微小反常无法藏身并终至击穿旧范式触发危机——没有僵化稳固的常规科学，也就没有剧烈深刻的科学革命。"
+    },
+    {
+      "from": "kuhn:theme:crisis-revolution",
+      "to": "kuhn:theme:incommensurability",
+      "label": "断裂必然",
+      "note": "危机通过重新整编基础定律、问题域与实验室知觉经验而平息，因而胜利的新范式绝不仅是旧理论的特殊极限特例，而在标准、知觉与词汇结构上造成跨革命不可通约。"
+    },
+    {
+      "from": "kuhn:theme:incommensurability",
+      "to": "kuhn:theme:rationality-values",
+      "label": "理性辩护",
+      "note": "不可通约并不等于不可比较或彻底盲信；针对相对主义围剿，库恩在 1969 后记与《必要的张力》正面立起“五项共享认知价值”与“局部转译”，重界客观判断而非机械算法。"
+    },
+    {
+      "from": "kuhn:theme:paradigm-normal",
+      "to": "kuhn:theme:rationality-values",
+      "label": "张力贯通",
+      "note": "《必要的张力》把“恪守范式解谜”重新解释为孕育重大革命的必要认知蓄水池，令“保守传统教育”与“科学理性革新”不再互不相容。"
     }
   ],
   "works": [
     {
       "id": "kuhn:work:structure-scientific-revolutions",
       "title": "科学革命的结构",
-      "aliases": [],
+      "aliases": [
+        "The Structure of Scientific Revolutions",
+        "SSR"
+      ],
       "year": "1962/1970",
       "maturity": "deep",
-      "description": "二十世纪引用率最高的学术名著之一，以科学史案例彻底改写科学哲学，使“范式转换”（paradigm shift）成为跨学科核心术语。",
-      "readingNote": null,
+      "description": "二十世纪被引用最多、改写人文与社会科学方法论版图的经典奇书（初版于卡尔纳普与诺伊拉特主编的《统一科学国际百科全书》，1970 年第 2 版补入极其关键的《1969 年后记》）。以扎实科学史档案颠覆科学累积主义与朴素证伪论，系统刻画前科学—常规科学—反常危机—科学革命周期，提出范式、格式塔转换与不可通约性核心架构。",
+      "edition": "正文十三章（I–XIII，1962）+ Postscript—1969（§§1–7，1970 第 2 版；2012 年 50 周年纪念第 4 版）",
+      "source": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo13179781.html",
+      "catalog": "https://plato.stanford.edu/entries/thomas-kuhn/",
+      "readingNote": {
+        "title": "全书导读：被实证主义丛书放出的“特洛伊木马”——如何区分 1962 年修辞锋芒与 1970 年后记的冷静重构？",
+        "summary": "许多读者只记住了第 10 章振聋发聩的“革命后科学家生活在不同的世界”，却忽略了 1970 年后记对“范式”和“局部交谈”做的精密挽救。",
+        "location": "SSR (1962/1970), Chs. I–XIII & Postscript—1969 §§1–7",
+        "closeReading": "精读《结构》必须紧抓 1962 初版与 1970 二版《后记》的双重视角：初版十三章笔锋犀利极具冲击力——第 I–V 章揭露教科书如何抹去失败支流而伪造单线英雄史，定义常规科学“解谜”；第 VI–IX 章剖析反常如何引爆危机与非累积革命；第 X–XIII 章抛出了“世界改变”“格式塔转换”以及类似生物自然选择的无终极目的演化观。但初版同时留下了两处巨大隐患：一是“范式”词义飘忽，二是被波普尔、夏佩尔痛批“退化成宗教皈依”。1969 年《后记》正是库恩对“科学合理性”的深刻自我校准。",
+        "sources": [
+          {
+            "label": "SEP · Thomas Kuhn §2–4",
+            "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+          },
+          {
+            "label": "University of Chicago Press · SSR 50th ed.",
+            "url": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo13179781.html"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "kuhn:work:structure-scientific-revolutions:sec:normal-science-crisis",
           "kind": "chapter",
-          "name": "常规科学作为解谜与范式危机",
-          "title": "《科学革命的结构》常规科学作为解谜与范式危机",
-          "location": "第3–8章",
-          "text": "库恩说明科学教科书掩盖了历史断裂，让人误以为科学只是砖块叠加式累积；实际上常规科学依赖范式的稳定共识，唯有顽固反常累积触发危机时，范式本身才会被推上审判台。",
+          "name": "第 I–VIII 章·教科书盲区、常规科学“解谜”与反常危机",
+          "title": "《科学革命的结构》第 I–VIII 章·教科书盲区、常规科学“解谜”与反常危机",
+          "location": "SSR Chs. I–VIII",
+          "text": "第 I 章开宗明义指出：若以实在科研历史而非事后编订的胜利者教科书为出发点，科学绝非不断往储藏室搬新事实的线性积累。成熟科学诞生自某项空前成功且开放未竟的典范成就（**范式**，如牛顿《原理》或拉瓦锡《化学基础论》）终结前科学乱战；随后的**常规科学**（第 II–IV 章）并不是像波普尔想象的那样天天设法证伪基础定律，而是做精细的“清理工作”（确定物理常数、推进理论匹配实验、消除含混）——其本质是**解谜（puzzle-solving）**：正如玩拼图游戏，玩家深信规范框架下一定有解，若没拼出来丢脸的是解谜者本领不够，而不是规则本身有错（第 IV–V 章论证教科书习题培养的默会技能甚至先于显式方法论规则）。唯有当原本旨在精化范式的精密仪器，在全神贯注下撞见既预期清晰又顽固拒斥常规微调的**反常**（第 VI–VIII 章），被迫做出的特设补丁越来越多、学科才滑入“法则失灵、竞争学派重现且重新追问哲学基础”的**危机**。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/thomas-kuhn/",
+          "readingNote": {
+            "title": "精读要点：从“拼图解谜者失败丢人、定律不丢人”看库恩与波普尔“一发反例即证伪”的根本决裂",
+            "summary": "天王星轨道反常让天文学家怀疑“太阳系还有未知行星”（于是发现了海王星），而非立刻宣布牛顿万有引力定律被证伪！这就是库恩抓住的科学史铁证。",
+            "location": "SSR Chs. III–VIII（解谜 Ch. IV；反常与危机 Chs. VI–VIII）",
+            "closeReading": "对照波普尔《科学发现的逻辑》精读第 III–VIII 章最具爆发力：1）**如果科学家真照波普尔“一遇反常就抛弃核心定律”行事，人类根本建不起一门成熟科学！**——恰恰因为常规科学极其保守顽固、宁可用几十年的耐心修补辅助假说也不轻言放弃牛顿或量子力学，科学才获得了向微观精度狂奔的掘进力（甚至如海王星发现，反常往往恰恰是被当成待解谜题而巩固了旧范式）；2）反过来，也只有在这种高度保守精确的期望视域上，真正不可调和的反常（如水星近日点进动与黑体辐射紫外灾难）才会尖锐刺眼得无所遁形，从而恰到好处地触发革命。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Kuhn §2 & §7.1",
+                "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+              },
+              {
+                "label": "University of Chicago Press · SSR",
+                "url": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo13179781.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "kuhn:work:structure-scientific-revolutions:sec:revolutions-world-change",
+          "kind": "chapter",
+          "name": "第 IX–X 章·科学革命必然性与“世界观转变”（格式塔转换与不可通约）",
+          "title": "《科学革命的结构》第 IX–X 章·科学革命必然性与“世界观转变”（格式塔转换与不可通约）",
+          "location": "SSR Chs. IX–X",
+          "text": "第 IX 章论证科学革命为何绝非平稳的“逻辑包容”（反驳实证主义主张“牛顿力学只是相对论在低速下的特例推论”）：即使数学公式在低速时数值趋同，牛顿力学里的“质量”守恒不变、时空绝对独立，而爱因斯坦语境下的“质量”随速度变换且与能量等价——要从相对论公式推回牛顿定律，必须强行改变全部基本词项的物理意义！因此范式交替恰似政治革命中失去共享宪制裁判后的体制更迭：旧范式拥护者与新范式拥护者陷入各自用己方标准为己方辩护的循环，不存在超越双方范式的纯中性裁判标准。第 X 章更进一步推出极具震撼力的“世界转变”命题：**“当范式改变时，世界本身也随之一起改变。”**借汉森“观察渗透理论”与心理学格式塔（鸭兔图/倒立眼镜）实验，库恩论证：亚里士多德看到一只“受阻缓慢坠落的重物”，伽利略看到一具“反复近似永恒往复的摆”；道尔顿之后化学家仿佛在另一座世界里工作，因为连同实验室直接看见的“纯观察事实”也早已内嵌于范式。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/incommensurability/",
+          "readingNote": {
+            "title": "精读要点：第 9 章反击实证主义“理论还原归并”的数学花招，以及第 10 章“不同世界”的真实边界",
+            "summary": "牛顿力学在 `v/c → 0` 时近似爱因斯坦，并不意味牛顿“包含在爱因斯坦之中”，恰如“平地球说在百米范围内近似球面几何”并不意味平地论被包含进了球形地球论！",
+            "location": "SSR Ch. IX（驳理论归并）& Ch. X（世界转变与格式塔转换）",
+            "closeReading": "精读 Chs. IX–X 必须理清后世批评最为猛烈的两处节点：1）**对“理论归并/还原”的精确驳斥**（Ch. IX）：内格尔式逻辑经验论以为只要 `E = mc²` 在低速下近似还原牛顿公式，牛顿就被“无损收编”了。库恩犀利指出，这种数学极限推演悄悄偷换了物理词项的涵义（在牛顿那里绝对质量根本不可能转化为能量！），而且新范式有时反而丢掉旧范式原本认为自己能够解释的问题（所谓“库恩损失” Kuhn-loss，如燃素说曾解释金属共性、笛卡尔涡旋曾解释行星同向公转，牛顿却一度无言以对）；2）**格式塔转换喻的限度**：后来库恩自己承认“格式塔突变”用在单个个人身上容易误导——历史上科学家从不会像翻开关一样同时眨眼换世界，改变往往贯穿几代人（“普朗克原理”：与其说对手被说服，不如说旧一代人渐渐逝去）。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Kuhn §4.1–4.3",
+                "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+              },
+              {
+                "label": "SEP · Incommensurability §2.1–2.2",
+                "url": "https://plato.stanford.edu/entries/incommensurability/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "kuhn:work:structure-scientific-revolutions:sec:resolution-progress",
+          "kind": "chapter",
+          "name": "第 XI–XIII 章·革命的隐形化、共同体说服与“演化式”非目的论进步",
+          "title": "《科学革命的结构》第 XI–XIII 章·革命的隐形化、共同体说服与“演化式”非目的论进步",
+          "location": "SSR Chs. XI–XIII",
+          "text": "第 XI 章剖析“革命为何隐形”：科学共同体在胜出后，总是立刻重写教科书，将历史上原本互不相容、针锋相对的先驱（如波义耳、牛顿、卡诺）强行剪裁成仿佛早在用现代术语为今日范式“添砖加瓦”的直系祖先，从而系统性地掩盖革命的认知断裂。第 XII 章探讨新旧范式间的争胜机制：既然不存在决定性的纯粹逻辑反驳或中性观察判决，说服同伴转换阵营（往往吸引还未固化的年轻学者）主要依靠新范式解决引发危机的核心反常之能力、惊人预言威力以及未来解谜丰产承诺与审美简洁感。最终第 XIII 章直面终极追问——**如果革命是断裂的，科学究竟还有没有“进步”？**库恩提出颠覆性的**非目的论达尔文演化比喻**：正如生物演化并不是朝着“某张上帝预设的完美终极物种蓝图”逼近，科学进步也不是越来越逼近唯一“自在实在终极绝对真理”，而是“从已经走过的起点出发，通过专业分化与竞争筛选而不断增强的**解谜深度与精准度**”！",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/scientific-progress/",
+          "readingNote": {
+            "title": "精读要点：从“离去起点演化进步”到“为什么没有哪一个学科能像自然科学这样制造出进步假象？”",
+            "summary": "哲学家和艺术家在学界不断重新争辩柏拉图和伦勃朗；唯独自然科学家把全部历史前辈藏进最新一版教科书结尾的习题集，从而独占了“持续线性进步”的感观。",
+            "location": "SSR Chs. XI–XIII（重点 Ch. XIII 进步与演化观）",
+            "closeReading": "第 XI–XIII 章经常被读者忽略，却包含库恩最深刻的科学社会学与形而上学见解：1）为什么艺术史和哲学史不像物理学那样给人“线性累积进步”之感？第 XIII 章给出天才回答：因为艺术家保留画廊、哲学家直接阅读康德和休谟原著（始终暴露在彼此冲突的学派经典前），唯独成熟自然科学隔绝外行受众、以最新教科书取代原著阅读，才把每次革命改写成了“早已预见今日成就的累加”；2）同时，库恩借达尔文演化“远离原始状态（progress from）”代替传统实在论“趋向绝对真理（progress toward）”引发持续数十年的**科学实在论 vs 反实在论**激辩——实在论者质问：若理论根本没越来越逼近世界真实结构，为何现代飞机飞得上天、激光能精准切割原子难道纯属巧合（“无奇迹论证”）？",
+            "sources": [
+              {
+                "label": "SEP · Thomas Kuhn §5 & §7.1",
+                "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+              },
+              {
+                "label": "SEP · Scientific Progress",
+                "url": "https://plato.stanford.edu/entries/scientific-progress/"
+              }
+            ]
+          }
         },
         {
           "id": "kuhn:work:structure-scientific-revolutions:sec:incommensurability-postscript",
           "kind": "chapter",
-          "name": "范式转换作为世界观改变与不可通约性",
-          "title": "《科学革命的结构》范式转换作为世界观改变与不可通约性",
-          "location": "第10章与 1969 年后记",
-          "text": "论述革命前后科学家如同生活在“不同世界”，不存在纯中性观察语言来裁决范式优劣，并在 1969 年后记中区分“学科基质”与“范例”，澄清自身并非鼓吹非理性主义。",
+          "name": "1969 年后记（§§1–7）·“学科基质”“范例”与不可通约性的局部转译澄清",
+          "title": "《科学革命的结构》1969 年后记（§§1–7）·“学科基质”“范例”与不可通约性的局部转译澄清",
+          "location": "SSR (2nd ed., 1970), Postscript—1969, §§1–7",
+          "text": "面对玛格丽特·玛斯特曼统计出初版竟有 21 种不同“范式”用法，及相对主义、循环定义（“范式定义共同体，共同体反过来定义范式”）批评，库恩在 1970 年第 2 版补入长篇《1969 年后记》作全面重构。第 1 节先从科学社会学的通信引用、博士训练师承与会议网络独立定位“科学共同体”，打破循环定义。第 2–4 节把混杂的“范式”一分为二：其一为统领整个专业群体共识的**学科基质（disciplinary matrix）**，内含四支柱——（a）**符号概括**（如 `F = ma`，兼具经验定律与定义角色）、（b）**形而上学/启发式模型**（如把气体当台球或热视为流体）、（c）**共同价值**（预测精确、自洽、简洁）、（d）**范例（exemplars）**；而“范例”正是“范式”最本源深层的第二重核心义：教科书和实验室中具体的标准解题样板（如伽利略斜面运动），学生借反复模仿练就不可完全言传的“默会知识（tacit knowledge）”，直觉辨认新问题与旧范例的相似性。第 5–6 节则借助蒯因《语词和对象》翻译不确定性思路澄清“不可通约”不是绝对无法沟通：对立学派成员可以像掌握双语的**翻译者**般一步步重构彼此词义，只是做不到毫无损耗的中立逐字对译。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/thomas-kuhn/",
+          "readingNote": {
+            "title": "精读要点：从“21 种范式歧义”到“学科基质 + 范例”——1969 年后记怎样接通维特根斯坦与蒯因？",
+            "summary": "《后记》里最惊艳的哲学连接：用维特根斯坦“家族相似”解说“范例”如何教人识别未知物理题，用蒯因“翻译不确定性”澄清竞争范式何以谈不拢。",
+            "location": "SSR Postscript—1969, §§1–7",
+            "closeReading": "1969 年《后记》绝不是轻描淡写的补白，而是库恩思想最精密的哲学防线：1）第 3–4 节明确吸收波兰尼“默会知识”与后期维特根斯坦《哲学研究》“无需先背诵完整抽象定义规则就能通过典型实例掌握相似性”的洞见，解释“为什么物理系学生刷完一百道牛顿力学教科书习题就能瞬间看懂新题怎么列受力方程”——概念意义就长在这些示范解谜“范例”之中，而非枯燥公理条文里；2）第 5 节公开致谢蒯因对分析/综合的瓦解与翻译不确定性，把“不可通约”收敛到更可控的**局部语义对译失败**（local incommensurability），这也成了库恩晚年《结构之后的道路》专攻“分类学词汇树（kind-terms taxonomy）”重构科学史语义学的直接跳板。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Kuhn §3 & §4.4",
+                "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+              },
+              {
+                "label": "SEP · Incommensurability §2.3",
+                "url": "https://plato.stanford.edu/entries/incommensurability/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "kuhn:work:essential-tension",
       "title": "必要的张力",
-      "aliases": [],
+      "aliases": [
+        "The Essential Tension",
+        "ET"
+      ],
       "year": "1977",
+      "maturity": "deep",
+      "description": "集中呈现库恩史学与元科学哲学精密构思的十四篇经典论文选集（1959–1977）。既收录揭示“保守传统训练恰是重大革命催化剂”的同名名篇（第 9 章），亦收入 1965 年伦敦国际大会正面对决波普尔的《发现的逻辑还是研究的心理学？》（第 11 章），以及正面回答相对主义责难、立起“五项理论选择共享价值”的枢纽文献《客观性、价值判断与理论选择》（第 13 章）。",
+      "edition": "两编十四章（University of Chicago Press, 1977）：重点 Chs. 9, 11, 12, 13",
+      "source": "https://plato.stanford.edu/entries/thomas-kuhn/",
+      "catalog": "https://plato.stanford.edu/entries/incommensurability/",
+      "readingNote": {
+        "title": "全书导读：洗清“鼓吹非理性主义”冤案——库恩如何以传统约束与价值判断捍卫科学理性？",
+        "summary": "把《结构》当作“凡科学范式都是权力任意建构”的人文社科流行读法，往往根本没读过《必要的张力》第 9 章与第 13 章。",
+        "location": "The Essential Tension (1977), Chs. 9, 11, 12, 13",
+        "closeReading": "《必要的张力》最深刻地纠正了两个对库恩的流行误解：第一个误解把库恩看成崇尚打破一切传统束缚的“革命浪漫主义者”——第 9 章却冷峻论证：恰恰因为自然科学极度倚赖单一教科书灌输高强度的**收敛性思维**（convergent thinking），极度压制外行胡思乱想，科学家才获得了发现只有内行才能看破的微小反常之敏锐度（“必要张力”）；第二个误解指责库恩把科学选择变成强权或宗教皈依——第 13 章以极其优雅的分析表明，共享的**认知价值**之所以不提供唯一答案，正如同同一条道德准则允许两个正直之人做出不同抉择，它是理性商议的弹性空间而非非理性狂热。",
+        "sources": [
+          {
+            "label": "SEP · Thomas Kuhn §2, §4, §7",
+            "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+          },
+          {
+            "label": "SEP · Scientific Method",
+            "url": "https://plato.stanford.edu/entries/scientific-method/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "kuhn:work:essential-tension:sec:tradition-popper-debate",
+          "kind": "chapter",
+          "name": "第 9 与第 11 章·收敛/发散“必要张力”及直面波普尔交锋",
+          "title": "《必要的张力》第 9 与第 11 章·收敛/发散“必要张力”及直面波普尔交锋",
+          "location": "ET Ch. 9 (1959) & Ch. 11 (1970)",
+          "text": "第 9 章（1959 年盐湖城创意会议讲演）直接顶撞当时教育界“唯发散性创造思维至上”的潮流，立下贯穿全集的悖论命题：科学突破不仅需要能够跳出成见的**发散思维**（divergent thinking），同样不可或缺甚至更罕见的是在高度刚性教科书传统里练就的**收敛思维**（convergent thinking）——唯有极度严谨地守住既有公式与实验精度，微小裂缝才会尖锐暴露出来（哥白尼、爱因斯坦与普朗克自身无一不是极其忠诚于传统难题的内行大师）。第 11 章《发现的逻辑还是研究的心理学？》（原发于 1970 年拉卡托斯编《批判与知识的增长》，总结 1965 年伦敦学术讨论会交锋）全面剖析与波普尔的三重根本分歧：（1）波普尔把科学全貌简化为只有“不断反驳的革命状态”，完全错失常规科学作为日常主体的真实工作；（2）历史中从未出现“单凭一记反例就干净利落推翻大理论的绝对证伪”；（3）占星术之所以不是科学，并非像波普尔说的“占星家总用特设借口拒绝被证伪”（连牛顿派天文学家也照样调整轨道参数逃避暂时的失败！），而是占星界根本不存在一套可供深挖修正、推动认知进步的**解谜传统**！",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/thomas-kuhn/",
+          "readingNote": {
+            "title": "精读要点：从“占星术为何是伪科学”的划界暗战看库恩（历史解谜传统） vs 波普尔（可证伪逻辑）",
+            "summary": "占星家其实也会做具体到明天的错误预测，照样能被“证伪”；真正让占星术算不上科学的原因，是星象失败后占星家只能换套话术搪塞，无法开展常规科学精密解谜！",
+            "location": "ET Ch. 9 & Ch. 11（对比波普尔《常规科学及其危险》1970）",
+            "closeReading": "1965 年伦敦贝德福德学院“波普尔—库恩—拉卡托斯—费耶阿本德”四强争锋是 20 世纪科学哲学史上最耀眼的巅峰对决：1）波普尔指责库恩笔下的“常规科学家”是一群受过灌输、缺乏批判精神的可怜虫，对科学和人类文明构成“真正的危险”；2）库恩在第 11 章予以精准反击：他指出正因为波普尔从不审视日常解谜，才会把真正将牛顿、爱因斯坦、伽利略串联成严密推进传统的力量当成“教条”，又在占星术划界问题上误判（其实历史上许多古代占星预测高度具体、极易落空，只是他们无力从失败推导修正精细机制）；3）拉卡托斯随后正是试图调和二者（保护硬核的“科学研究纲领方法论”），把库恩范式韧性装进波普尔进步/退化纲领框架。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Kuhn §7.1",
+                "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+              },
+              {
+                "label": "SEP · Science and Pseudo-Science",
+                "url": "https://plato.stanford.edu/entries/pseudo-science/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "kuhn:work:essential-tension:sec:five-values-choice",
+          "kind": "chapter",
+          "name": "第 13 章·“客观性、价值判断与理论选择”：五大认识论价值",
+          "title": "《必要的张力》第 13 章·“客观性、价值判断与理论选择”：五大认识论价值",
+          "location": "ET Ch. 13 (1973 Machette Lecture, pub. 1977)",
+          "text": "正面拆解“若不存在中性规则算法，科学选择岂非沦为非理性暴民心理？”这一最刺耳攻击。库恩亮出科学史上历久弥新的**五项共享理论选择价值**：（1）**精确性（accuracy）**：理论推论必须与现有观测实验高度符合；（2）**一致性（consistency）**：不仅内部无矛盾，还应与邻近已确立领域理论相融；（3）**广度（scope）**：涵摄范围应远远溢出当初设计它所要解释的那一撮现象；（4）**简单性（simplicity）**：将零散杂乱的现象纳进整洁秩序之中；（5）**富有成果性（fruitfulness）**：能不断开辟新现象研究并指明未曾注意的自然关联。为何持有完全相同的这五把尺子，天文学家面对哥白尼 vs 托勒密或化学家面对氧说 vs 燃素说却仍然长期分裂？库恩揭示两大客观原因：第一，**单条标准内部就含混不唯一**（如日心说计算行星轨迹起初并未比托勒密本轮更“精确”，却在系统几何秩序上更“简单”）；第二，**各标准之间常常互相打架**（一致性常偏护旧体系，广度和成果性则常倾斜新理论），而不同科学家的个人专业经历必然赋予五项价值**不同的主观权重**——这非但不破坏科学理性，反而是避免科学群体过早全体盲目下注单边赌局的绝佳“风险分摊机制”！",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/thomas-kuhn/",
+          "readingNote": {
+            "title": "精读要点：为什么库恩说“科学家个人传记导致的权重差异反而救了整个科学共同体的客观理性”？",
+            "summary": "在危机初期谁能保证新理论不会死在摇篮里？如果所有科学家按同一死板公式算出唯一决策，全体要么一起错过革命，要么一起跳进死胡同！",
+            "location": "ET Ch. 13 (pp. 320–339)",
+            "closeReading": "Ch. 13 堪称 20 世纪科学方法论最圆熟精致的辩护文本：1）区分**作为铁律规则（rules）的标准**与**作为审慎指导价值（values）的标准**——前者要求输入一致便输出同一结论，后者则在两可分岔口容许理智的个体判断空间（既阻止把科学当成任意“谁拳头硬谁赢”的强权政治，又拒绝逻辑实证主义死板“归纳逻辑机器”）；2）群体分散风险论证（risk-spreading）：在新范式刚刚破土、精度远远不如成熟旧范式却极具美感与潜在广度时，正是那些看重“简单性”的年轻理论家勇敢跟进、而看重“现有实验精确性”的保守实验家留守深挖反常，最终通过长期共同体检验汇聚达成理性共识——这一洞见深深影响了后来费耶阿本德与女权主义科学认识论（如 Helen Longino）对多元社会客观性的重建。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Kuhn §4 & §7.4",
+                "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+              },
+              {
+                "label": "SEP · Scientific Realism",
+                "url": "https://plato.stanford.edu/entries/scientific-realism/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "kuhn:work:black-body-theory",
+      "title": "黑体理论与量子不连续性：1894–1912",
+      "aliases": [
+        "Black-Body Theory and the Quantum Discontinuity, 1894–1912"
+      ],
+      "year": "1978",
       "maturity": "guided",
-      "description": "科学史与科学哲学论文集，阐明科学进步离不开恪守传统与打破常规之间的“必要张力”，并澄清理论选择的五项共享标准。",
+      "description": "库恩以十年档案苦功写成的高技术度科学史专著，以实际史料践行《结构》第 XI 章“拒绝事后教科书溯源”原则：严密考证马克斯·普朗克 1900 年提出黑体辐射公式时仍完全站在经典波尔兹曼统计力学框架内、并未意图引入能量子不连续假说；真正自觉引爆“量子不连续性革命”的却是 1905–1906 年间重新阐释普朗克论文的爱因斯坦与埃伦费斯特。",
+      "edition": "1978 年牛津大学出版社初版；1987 年芝加哥大学出版社增订版附长篇答辩后记",
+      "source": "https://plato.stanford.edu/entries/thomas-kuhn/",
+      "catalog": "https://plato.stanford.edu/entries/thomas-kuhn/",
       "readingNote": null,
       "sections": []
     }
-  ],
-  "themeRelations": []
+  ]
 }

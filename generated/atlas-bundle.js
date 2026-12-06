@@ -6187,67 +6187,497 @@ window.philosophyAtlasData = {
       "dates": "1848–1925",
       "era": "nineteenth",
       "domain": "language",
-      "maturity": "catalog",
-      "summary": "现代数理逻辑与分析哲学的真正奠基人。弗雷格在《概念文字》中一举突破统治两千年的亚里士多德主谓逻辑，发明带量词的现代谓词逻辑；他在语言哲学中确立“涵义与指称”区分及语境原则，彻底开启 20 世纪哲学的“语言转向”。",
+      "maturity": "deep",
+      "summary": "现代数理逻辑、逻辑主义数学哲学与语言哲学的真正奠基人。弗雷格在《概念文字》中以数学“函数—自变元”结构取代统治两千年的亚里士多德主谓逻辑，发明带约束变元与多重量词的现代谓词演算；继而在《算术基础》与《算术基本规律》中秉持反心理主义与语境原则推进算术逻辑化（虽因第五公理遭遇罗素悖论而受挫，却遗下可由休谟原则重建算术的“弗雷格定理”）；并于《论涵义与指称》及《思想》区分“涵义/指称”与客观“第三领域”，直接开启 20 世纪哲学的“语言转向”。",
+      "scopeNote": "毕生执教耶拿大学数学系，著述简劲而极具爆发力。前期（1879–1884）聚焦逻辑革命与逻辑主义纲领：《概念文字》（1879）建起一/二阶形式演算，《算术基础》（1884）以非形式哲学辩难奠基数概念；中期（1891–1903）接连发表《函数与概念》（1891）、《论涵义与指称》（1892a）、《论概念与对象》（1892b）与两卷本技术巨著《算术基本规律》（I: 1893, II: 1903），正值第 2 卷付印前夜收到罗素信函揭露第五公理悖论，遂仓促补撰《后记》（Nachwort）尝试修补而未成功；晚年（1918–1923）转回意义、否定与知识论基础，写成《思想》《否定》《复合思想》三篇《逻辑研究》，致胡塞尔、罗素书信及未刊稿则收录于身后《遗稿》（Nachgelassene Schriften）。",
       "source": "https://plato.stanford.edu/entries/frege/",
+      "additionalSources": [
+        {
+          "label": "SEP · Frege's Theorem and Foundations for Arithmetic",
+          "url": "https://plato.stanford.edu/entries/frege-theorem/"
+        },
+        {
+          "label": "SEP · Frege's Logic",
+          "url": "https://plato.stanford.edu/entries/frege-logic/"
+        },
+        {
+          "label": "SEP · Gottlob Frege 主条目",
+          "url": "https://plato.stanford.edu/entries/frege/"
+        }
+      ],
+      "corpus": {
+        "note": "国际学界通用原版节号与原始期刊页码引证：《概念文字》（Begriffsschrift, BS，1879）按序言及第一至三编 §§1–31、命题号引证；《算术基础》（Die Grundlagen der Arithmetik, GLA，1884）按导论（罗马页码 I–XI / 英译本 p. x / xxii）及正文 §§1–109 节号通行引证；《算术基本规律》（Grundgesetze der Arithmetik, GGA，I: 1893, II: 1903）按卷号、节号与第 2 卷《后记》（Nachwort）引证（2013 年 Philip Ebert 与 Marcus Rossberg 出版牛津全译本 Basic Laws of Arithmetic）；《论涵义与指称》（1892）按原刊 Zeitschrift für Philosophie und philosophische Kritik 第 100 卷第 25–50 页引证；单篇论文合刊于 Ignacio Angelelli 编 Kleine Schriften，英译见 Geach & Black（1952/1980）及 McGuinness（1984），中文通行王路译本。",
+        "references": [
+          {
+            "label": "SEP · Gottlob Frege 主条目",
+            "url": "https://plato.stanford.edu/entries/frege/"
+          },
+          {
+            "label": "SEP · Frege's Theorem and Foundations for Arithmetic",
+            "url": "https://plato.stanford.edu/entries/frege-theorem/"
+          },
+          {
+            "label": "Project Gutenberg · Die Grundlagen der Arithmetik 德文原典",
+            "url": "https://www.gutenberg.org/ebooks/47245"
+          }
+        ]
+      },
       "keywords": [
-        "现代谓词逻辑",
+        "函数与自变元",
         "涵义与指称",
+        "语境原则",
         "逻辑主义",
         "反心理主义"
+      ],
+      "featuredWorkTitles": [
+        "概念文字",
+        "算术基础",
+        "论涵义与指称",
+        "算术基本规律"
       ],
       "themes": [
         {
           "id": "frege:theme:modern-logic",
-          "title": "概念文字、现代谓词逻辑与逻辑主义",
-          "guide": "以数学“函数—自变量”结构取代传统“主词—谓词”分析，引入多重量词精确表达复杂数学推理，并力图将算术彻底还原为纯逻辑。",
+          "title": "函数—自变元革命与现代谓词逻辑",
+          "guide": "彻底废除从亚里士多德沿袭至康德的“主词—谓词”文法框架，指出同一事实既可作主谓拆解又可改写为关系多项式，因而命题的本质逻辑剖面应是“不饱和的函数（概念/关系）”与“饱和的自变元（对象）”。据此发明“判断笔画（⊢）”与“内容笔画（—）”的分离、真值条件连接词，以及可自由嵌套“所有/存在”的多重量词与“祖先关系”定义，使数学归纳首次实现纯逻辑化。",
           "workIds": [
             "frege:work:begriffsschrift",
-            "frege:work:foundations-arithmetic"
+            "frege:work:grundgesetze"
+          ]
+        },
+        {
+          "id": "frege:theme:logicism-paradox",
+          "title": "逻辑主义、语境原则与第五公理悖论",
+          "guide": "迎战密尔“石子归纳算术论”与康德“时间综合先天直观论”，主张算术命题其实是纯分析的逻辑真理。在《算术基础》提出“只在句子语境中追问词义”与以一一对应界定等数的“休谟原则”（§63），继而为避开“凯撒难题”显性把数定义为概念外延（§68）。然而当《算术基本规律》第 1 卷 §20 将外延等价公理化为“第五公理”时，却遭 1902 年罗素悖论击穿，迫使后世新逻辑主义者跳过第五公理而直接从休谟原则重建“弗雷格定理”。",
+          "workIds": [
+            "frege:work:foundations-arithmetic",
+            "frege:work:grundgesetze",
+            "frege:work:begriffsschrift"
           ]
         },
         {
           "id": "frege:theme:sense-reference",
-          "title": "涵义与指称之分及反心理主义",
-          "guide": "为什么“晨星=暮星”比“晨星=晨星”包含新信息？弗雷格区分语词的“指称”（对象本身）与“涵义”（对象的呈现方式），并严格捍卫思想的客观公共性，痛击心理主义。",
+          "title": "涵义（Sinn）与指称（Bedeutung）及间接语境",
+          "guide": "针对早年“内容等同”引发的“晨星 = 晨星”与“晨星 = 昏星”认知信息差异之谜，论证任何名称或表达式除了所指称的客观对象（Bedeutung），还携带着对象的“呈现方式”即涵义（Sinn）。进而将这套二分推广至整句：句子表达的客观“思想”是其涵义，而句子的指称则是抽象对象“真（The True）”或“假（The False）”；但在“某人相信……”等间接引语语境中，语词发生“指称移位”，转而指称自己平常的涵义。",
           "workIds": [
             "frege:work:sense-and-reference",
             "frege:work:foundations-arithmetic"
           ]
+        },
+        {
+          "id": "frege:theme:anti-psychologism",
+          "title": "反心理主义与“思想”的客观第三领域",
+          "guide": "自《算术基础》导论立下铁律：必须“把心理的东西与逻辑的东西、主观的东西与客观的东西截然分开”。无论数还是逻辑规律，都不是大脑神经活动或个人私人表象（痛击密尔经验论与早期胡塞尔心理主义）。晚年《思想》（1918）更鲜明界定出独立于外部物理对象（第一领域）与内在私人表象（第二领域）的“第三领域”（drittes Reich）：真思想虽不被感官触及，却能被不同世代的心灵共同把握而永不属任何人私有。",
+          "workIds": [
+            "frege:work:foundations-arithmetic",
+            "frege:work:thought",
+            "frege:work:sense-and-reference"
+          ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "frege:theme:modern-logic",
+          "to": "frege:theme:logicism-paradox",
+          "label": "工具奠基",
+          "note": "唯有先凭函数—自变元、多重量词与“祖先关系”构造出严密无漏洞的形式演绎系统，才能在不偷渡康德直观的前提下兑现算术向逻辑的归约。"
+        },
+        {
+          "from": "frege:theme:anti-psychologism",
+          "to": "frege:theme:logicism-paradox",
+          "label": "划界前提",
+          "note": "只有先把数彻底剥离主观心灵图像与物理石子集合，数才能借语境原则与逻辑等价关系作为纯粹客观逻辑对象确立起来。"
+        },
+        {
+          "from": "frege:theme:logicism-paradox",
+          "to": "frege:theme:sense-reference",
+          "label": "语义分化",
+          "note": "《概念文字》§8 的“内容等同”混杂了同一性信息差与值域外延要求；为理清《基本规律》中的函数值域、等式证明与真值本质，弗雷格在 1891–1892 年精密析分出涵义与指称。"
+        },
+        {
+          "from": "frege:theme:sense-reference",
+          "to": "frege:theme:anti-psychologism",
+          "label": "本体收束",
+          "note": "既然语句的涵义是所有听者共享的“思想”，而它既非桌椅等可感物理物、又非每人各自私有的心像，“涵义”论直接通向晚年《思想》的第三领域实在论。"
+        }
+      ],
       "works": [
         {
           "id": "frege:work:begriffsschrift",
           "title": "概念文字",
-          "aliases": [],
+          "aliases": [
+            "Begriffsschrift",
+            "BS"
+          ],
           "year": "1879",
-          "maturity": "guided",
-          "description": "现代形式逻辑诞生的里程碑薄册，首次系统建立命题逻辑与带量词的一阶/二阶谓词逻辑演算。",
-          "source": "https://people.math.ethz.ch/~halorenz/4students/Literatur/FregeBegriffsschrift.pdf",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "副题为“模仿算术语言建立的纯粹思维的形式语言”，标志着现代形式逻辑的真正诞生。仅以不足百页篇幅抛弃两千年的主谓逻辑，确立判断/内容分离、函数—自变元结构、条件与否定真值演算、多重量词约束以及用于证明数学归纳的“祖先关系”纯逻辑定义。",
+          "edition": "序言与第一至三编 §§1–31（1879 年初版；英译收 van Heijenoort《从弗雷格到哥德尔》）",
+          "source": "https://plato.stanford.edu/entries/frege-logic/",
+          "catalog": "https://plato.stanford.edu/entries/frege/",
+          "readingNote": {
+            "title": "全书导读：为什么一把二维树枝状符号演算能终结两千年亚里士多德逻辑？",
+            "summary": "传统三段论无法处理“每个人都爱某个人”与“存在某个人被所有人爱”之差别，更无法严密表述微积分的连续性（ε-δ）定义；弗雷格以函数和约束变元一举解决。",
+            "location": "Begriffsschrift, Vorwort & Parts I–III §§1–31",
+            "closeReading": "读《概念文字》最怕被奇特的二维直角横竖线记号吓退——其实这套记号蕴含着极纯粹的逻辑哲学洞见：1）序言明确援引莱布尼茨“通用特征语言”理想，宣布逻辑必须清除日常语言的心理修饰（如主动/被动、然而/但是），只留下决定推理有效性的“概念内容”；2）第一编以条件与否定两个基本算子构造完全的命题演算，并用德文哥特体字母与凹槽表示全称量词（存在量词可由全称加否定定义）；3）第二编首次给出一套无跳跃公理化推演；4）第三编仅凭二阶量化与逻辑推演就给出“跟在序列后面”即数学归纳的纯逻辑刻画，彻底免除了康德式数数时间直观。",
+            "sources": [
+              {
+                "label": "SEP · Frege's Logic §1–2",
+                "url": "https://plato.stanford.edu/entries/frege-logic/"
+              },
+              {
+                "label": "SEP · Gottlob Frege §2.1–2.3",
+                "url": "https://plato.stanford.edu/entries/frege/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "frege:work:begriffsschrift:sec:function-quantifier",
+              "kind": "chapter",
+              "name": "第一编 §§1–12·判断/内容区分、函数—自变元与多重量词革命",
+              "title": "《概念文字》第一编 §§1–12·判断/内容区分、函数—自变元与多重量词革命",
+              "location": "BS Part I §§1–12（重点 §2, §3, §5, §8, §§9–12）",
+              "text": "第 2 节作出奠基性的“判断笔画（⊢）”与“可判断内容笔画（—）”分离：仅仅把“两极磁铁相互吸引”想在心里或放在条件句前件中，只是把握内容而并未断定其真；加上竖直判断笔画才构成“断定它为真”的逻辑判断（从而杜绝后世所谓把“假设句前件”当独立断言的弗雷格—吉奇混同）。第 3 节斩断“主词 vs 谓词”统治：句子“阿基米德死于叙拉古之围”与“叙拉古之围夺走了阿基米德的生命”逻辑内容完全相等，只是主谓语法摆位不同！第 9 节遂改以数学**函数（带空位的不饱和式）与自变元**解剖命题（如把“氢比二氧化碳轻”视作单目函数或双目关系函数）；第 11–12 节引入凹槽全称量词与交叉作用域，一举能够区分 `∀x∃y R(x,y)` 与 `∃y∀x R(x,y)`，攻克传统三段论在关系推理与多重普遍性面前的千年瘫痪。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/frege-logic/",
+              "readingNote": {
+                "title": "精读要点：什么是“弗雷格点”（Frege-Geach Point）以及 §8 的早期内容等同困扰",
+                "summary": "§2 区分“未断定的命题内容”与“断言之力”，成为后来吉奇反击道德非认知主义的核心武器；而 §8 把等同直接界定为“符号互换内容”则逼出了十年后的涵义/指称转向。",
+                "location": "BS §§2–3, §8, §§9–11",
+                "closeReading": "细读第一编要注意两处贯穿整个 20 世纪分析哲学的埋线：1）因为条件句 `如果 p 则 q` 中的 `p` 并没有被单独断定（只有整句前加 `⊢`），所以语义内容必须能在“未断定语境”下保持同一——半个世纪后彼得·吉奇正是凭此（Frege-Geach Point）痛击情绪主义伦理学，指出“如果偷窃是错的，教唆弟弟偷窃也是错的”里的“偷窃是错的”绝非当场抒发厌恶情绪，而必须具有真值条件内容；2）第 8 节试图通过“两个符号代表同一内容”解释 `≡`，但一旦遇到几何上同一条交点的不同表达，早年弗雷格只能尴尬诉诸“符号本身的差异”，直至 1892 年才用“涵义”加以澄清。",
+                "sources": [
+                  {
+                    "label": "SEP · Frege's Logic §2.1",
+                    "url": "https://plato.stanford.edu/entries/frege-logic/"
+                  },
+                  {
+                    "label": "SEP · Gottlob Frege §2.1–2.2",
+                    "url": "https://plato.stanford.edu/entries/frege/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "frege:work:begriffsschrift:sec:axioms-ancestral",
+              "kind": "chapter",
+              "name": "第二至三编 §§13–31·真值公理化与关系的“祖先”逻辑定义",
+              "title": "《概念文字》第二至三编 §§13–31·真值公理化与关系的“祖先”逻辑定义",
+              "location": "BS Parts II–III §§13–31（重点 §§14–22, §24, §26 Prop. 76）",
+              "text": "第二编精选九条逻辑公理与极简推理规则（主要为肯定前件与变量替换），构建了人类历史上第一套完全形式化的一阶兼二阶谓词逻辑演算系统，消除了欧几里得几何式的隐含直觉前提，使每一步证明都只依符号规则机械可检。最具数学哲学震撼力的是第三编“一般序列理论”（§§23–31）：如何不用“依此类推……”（“……等等”恰恰偷渡了无限与数学归纳直觉！）就把“y 在关系 R 序列中跟随 x”（例如自然数 n 通过反复加 1 从 0 到达）定义为纯粹逻辑关系？第 24–26 节（命题 76）借二阶全称量词给出著名的**祖先关系**（ancestral）定义：凡为某性质 F 所遗传（只要 a 具性质 F 且 R(a,b) 则 b 必具 F），且一切 x 皆具之遗传性质 y 亦皆具之，则 y 是 x 的 R-后继——从而将**数学归纳法**彻底化约为纯二阶逻辑定理。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/frege-theorem/",
+              "readingNote": {
+                "title": "精读要点：如何不用“等等”就把“从父母到子孙”还原为纯二阶逻辑？",
+                "summary": "“x 是 y 的祖先”等价于“x 传给直接子女、且子女再传下去的每一种遗传性质都必然落在 y 身上”；这一招把“无限步骤”压缩成了一个全称量化式。",
+                "location": "BS §§23–31（重点 §24 遗传性 Hereditary, §26 Prop. 76）",
+                "closeReading": "精读第三编（并对照《算术基础》§79）要体悟二阶量词的威力：设想你想刻画“y 是 x 的后代”而不许使用“存在有限步 n”——因为“有限”和“自然数 n”正是算术本身尚未定义的概念，直接用就陷入循环！弗雷格把眼光转到性质的全称量化：我们不需要一步步数多少代，只需宣称“凡满足‘x 的直系子女拥有之、且父母拥有则其子女必承袭之’的所有性质 F，y 统统拥有”。这一天才定义一举免除了数数直觉；当然代价也在此埋下——它强依赖于可对“所有性质/概念 F”进行非直谓全称量化（二阶逻辑），这既引发后来罗素分枝类型论的警惕，也成为当代新逻辑主义辩护与争议的核心焦点。",
+                "sources": [
+                  {
+                    "label": "SEP · Frege's Theorem §4",
+                    "url": "https://plato.stanford.edu/entries/frege-theorem/"
+                  },
+                  {
+                    "label": "SEP · Frege's Logic §2.2",
+                    "url": "https://plato.stanford.edu/entries/frege-logic/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "frege:work:foundations-arithmetic",
           "title": "算术基础",
-          "aliases": [],
+          "aliases": [
+            "Die Grundlagen der Arithmetik",
+            "GLA"
+          ],
           "year": "1884",
-          "maturity": "guided",
-          "description": "以无与伦比的清晰度驳斥密尔经验论与康德直观算术观，提出“只在句子语境中追问词义”的著名语境原则。",
+          "maturity": "deep",
+          "description": "西方哲学史上论证最清澈犀利的短篇杰作之一（特意不列复杂概念文字符号，纯以散文逻辑展开辩论）。前半部痛击密尔经验论与康德先天综合论，提出“反心理主义”“语境原则”“概念与对象严格二分”三大基本准则；后半部确立“数是对概念的陈述”，经“休谟原则”与著名的“凯撒难题”拷问，最终以概念外延完成自然数逻辑主义蓝图。",
+          "edition": "导论（Vorwort）与正文 §§1–109（1884 年 Breslau 版；J. L. Austin 经典英译）",
+          "source": "https://www.gutenberg.org/ebooks/47245",
           "catalog": "https://plato.stanford.edu/entries/frege/",
-          "readingNote": null,
-          "sections": []
+          "readingNote": {
+            "title": "全书导读：为什么写了一部“全书不出现符号演算”的哲学算术奠基书？",
+            "summary": "《概念文字》因陌生记号遭数学界与哲学界冷落；弗雷格遂改用自然语言写成这部“逻辑哲学辩论录”，一举把“语境原则”“休谟原则”和“凯撒难题”刻进分析哲学基因。",
+            "location": "Grundlagen, Einleitung & §§1–109",
+            "closeReading": "全书分为鲜明的“破”与“立”两大半程：导论与 §§1–44 以毒辣而精准的逻辑归谬清理了当时流行的各种算术哲学错误——无论是把“3”当成苹果石子物理聚合的密尔（§§7–11, 23–25），把算术说成不可再分的康德时间直观（§§3–4, 12–17），还是把数视为大脑心里拼凑起来的单位表象（§§26–44）；自 §45 起转入正面建构，通过五条精妙台阶（数属于概念→数词在等式语句中作为对象专名→休谟原则→凯撒困境→外延显性定义与祖先链条）推导出无穷自然数系列（§§68–83），并在结尾 §§87–109 直接向康德发起挑战。",
+            "sources": [
+              {
+                "label": "SEP · Gottlob Frege §2.4–2.6",
+                "url": "https://plato.stanford.edu/entries/frege/"
+              },
+              {
+                "label": "Project Gutenberg · Die Grundlagen der Arithmetik",
+                "url": "https://www.gutenberg.org/ebooks/47245"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "frege:work:foundations-arithmetic:sec:anti-empiricism-psychologism",
+              "kind": "chapter",
+              "name": "导论与 §§1–28·驳密尔经验论与康德综合算术观、反心理主义三原则",
+              "title": "《算术基础》导论与 §§1–28·驳密尔经验论与康德综合算术观、反心理主义三原则",
+              "location": "GLA Einleitung (pp. x/xxii); §§1–28（重点 §§3–4, 7–11, 23–27）",
+              "text": "导论立下分析哲学史上赫赫有名的三条基本原则：“一、把心理的东西和逻辑的东西、主观的东西和客观的东西截然分开；二、**绝不能孤立地询问一个词的意义，只能在命题的语境中去询问**；三、绝不可忽视概念与对象的区别。”第 3–4 节重新界定康德“分析 vs 综合”：如果一个命题仅凭普遍逻辑规律和定义即可证明，它就是**分析的**——只要算术能从更强的新逻辑导出，康德关于“7+5=12 属先天综合判断”的断言便告落空！第 7–11 与 23–25 节辛辣嘲讽密尔的“姜饼与小石子算术”：若 `3` 只是把物理堆切开重排的经验定律，那 `0`、极大数 `10^100` 甚至对“三个想法”或“三声敲门”计数又哪来的物理切分经验？第 26–27 节进而划清主观“表象”（Vorstellung，你心里的 2 归你，我心里的 2 归我）与客观公共“概念/数”的界线，粉碎心理主义把数字当精神图像的妄念。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/47245",
+              "readingNote": {
+                "title": "精读要点：弗雷格如何一石二鸟同时击中“康德直观论”与“密尔经验论”？",
+                "summary": "密尔错把数当物理事物堆积的属性；康德错因旧三段论太弱、误以为“不可从概念分析出算术”；心理主义则混淆客观数与私人脑内意象。",
+                "location": "GLA Einleitung; §§3–4, 7–11, 21–28（并参 §§87–91）",
+                "closeReading": "对照康德与密尔能看清弗雷格整座哲学大厦的双重起点：1）针对康德《纯批》“5 与 7 相加需要借助五根手指直观”：弗雷格在 §§3, 87–89 承认在旧的主谓逻辑里确实推不出 12，但这只证明亚里士多德逻辑残缺不全，而非真理本身不是分析的——况且我们能直接理解“十万万”的精确算术法则，根本无需、也不可能靠感性直觉去数十亿根手指！2）针对密尔“每把三块姜饼摆在一起就观察到三”：第 22–25 节追问“同一双靴子，我可以说成‘1 双鞋’，也可以说成‘2 只鞋’！如果数字像颜色一样附着在靴子物理本身上，它们究竟怎么可能既是 1 又是 2？”——这一决定性诘问直接逼出第 46 节“数属于概念而非事物”。",
+                "sources": [
+                  {
+                    "label": "SEP · Gottlob Frege §2.5–2.7",
+                    "url": "https://plato.stanford.edu/entries/frege/"
+                  },
+                  {
+                    "label": "SEP · Analytic/Synthetic §1.2",
+                    "url": "https://plato.stanford.edu/entries/analytic-synthetic/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "frege:work:foundations-arithmetic:sec:concept-context-caesar",
+              "kind": "chapter",
+              "name": "§§45–69·数作为概念陈述、语境原则、“休谟原则”与凯撒难题",
+              "title": "《算术基础》§§45–69·数作为概念陈述、语境原则、“休谟原则”与凯撒难题",
+              "location": "GLA §§45–69（重点 §46, §§55–56, §60, §§62–68）",
+              "text": "第 46 节揭晓谜底：**“数字陈述包含着对一个概念的断言。”**说“火星有两颗卫星”，不是给卫星涂上“2”这个属性，而是断言落在“火星卫星”这个概念下的对象个数为二（正如“存在”也只是二阶概念，说“不存在独角兽”等同于说“独角兽概念外延数量为 0”，§53）。但数学中的“数字 2”本身却像“太阳”一样作为独立饱和**对象**出现（§57）！既看不见也摸不着的数字，我们凭什么能把它们当作独立对象认出？第 60 与 62 节重祭**语境原则**：只要我们给出“F 的数目 = G 的数目”这一完整等式句子的客观真值条件，数词就获得了指称——第 63 节援引休谟提出著名的**休谟原则**：`#F = #G` 当且仅当概念 F 与概念 G 之间存在**一一对应**（等数关系）！但第 56 与 66 节紧接着抛出自设的致命拦截——**尤利乌斯·凯撒难题**：光靠“平行线方向等式”或休谟原则只能判断 `#F` 是否等于 `#G`，却根本无法判决“尤利乌斯·凯撒是不是数字 2”（跨类别同一性无从判定）！为了给数字划定清晰边界，第 68 节被迫放弃纯粹语境隐定义，显性把“F 的数目”定义为**“与概念 F 等数的一切概念所构成的外延”**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/frege-theorem/",
+              "readingNote": {
+                "title": "精读要点：从“语境原则”到“凯撒难题”——为什么第 68 节脚注悄悄埋下了灾难种子？",
+                "summary": "为了绕过凯撒难题，弗雷格在第 68 节把数定义成“概念的外延”，还在脚注轻描淡写加了一句“我假定人们知道什么是概念的外延”——日后罗素悖论正是从这个“假定”钻了进来。",
+                "location": "GLA §§46, 55–56, 60–68（重点 §§62–68 脚注）",
+                "closeReading": "§§60–68 是分析哲学诞生史上最耐人寻味的思想戏剧之一：1）**语境原则的张力**：如果按照 §62，我们根本不用在脑子里寻找数对应的“直观心理图像”，只要任何包含“F 的数”的句子都有明确真假就行；那么凯撒难题恰恰揭示出——假如一个句子把数词“0”放在等号一边、把非数对象“凯撒”放在另一边（“0 = 凯撒”），休谟原则对它竟毫无判定力！2）**当代新逻辑主义的分岔**（Crispin Wright, Bob Hale vs George Boolos）：当代学者反问，既然人们完全知道“人”与“数字”所属的分类判准本就不同，真的有必要为了斩杀“0 = 凯撒”而冒险引入危险的集合/概念外延吗？倘若退守休谟原则并妥善处理分类判准，竟可以彻底绕开罗素悖论，保住“弗雷格定理”！",
+                "sources": [
+                  {
+                    "label": "SEP · Frege's Theorem §3 & §6.5",
+                    "url": "https://plato.stanford.edu/entries/frege-theorem/"
+                  },
+                  {
+                    "label": "SEP · Gottlob Frege §2.5",
+                    "url": "https://plato.stanford.edu/entries/frege/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "frege:work:foundations-arithmetic:sec:explicit-definition-logicism",
+              "kind": "chapter",
+              "name": "§§70–109·数的显性外延定义与纯逻辑推演纲领",
+              "title": "《算术基础》§§70–109·数的显性外延定义与纯逻辑推演纲领",
+              "location": "GLA §§70–109（重点 §§73–83, §§87–91, §106）",
+              "text": "完成显性定义后，第 73–83 节干净利落地仅凭纯逻辑材料拼出整座自然数大厦：第 74 节定义“0”为**“属于‘与自身不同一’（`x ≠ x`）这一概念的数”**——由于逻辑上绝无任何事物不等于自身，该概念外延必为空，0 遂成为首个无须经验借贷的纯粹逻辑对象！第 76–77 节以“存在一个落入概念 F 的对象 a，使得属于‘落入 F 但非 a’之概念的数为 n”定义紧邻后继关系，从而巧妙用“属于‘等于 0’的数”生出 1（因只有 0 等于 0）、用“等于 0 或 1”生出 2，继而用《概念文字》的“祖先关系”（§79）一举定义“自然数”（以 0 为起点在后继关系下可达的一切数）并证明不存在最大自然数（∞₁）。第 87–109 节回望全篇，宣布已足够令人信服地表明算术不过是更发达的逻辑，反驳康德对逻辑“贫瘠无果”的成见，为十年后的全面形式化奠基。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/47245",
+              "readingNote": {
+                "title": "精读要点：从“自己不等于自己（x ≠ x）”如何凭空生出无穷多个自然数 0, 1, 2, …？",
+                "summary": "只要手头有空概念提供 0，再把“0 自身”拿来当对象构成“等于 0”的概念就能造出 1，把“0 或 1”拿来造出 2——纯逻辑就像踩着自己的鞋带一步步攀向无穷。",
+                "location": "GLA §§73–83, §§87–109",
+                "closeReading": "这一段展示了弗雷格算术构造最惊艳的技术直觉：为什么证明“每个自然数都有后继”无需借助经验世界里真有无穷多颗物理沙粒？因为**数字本身就是逻辑对象**！要构造出“3”，我不需要在世界里找出三只苹果，只要数一数“比 3 小（或等于 0, 1, 2）的自然数”一共有多少个（恰有 0, 1, 2 这三个对象！），这就自动保证第 n+1 个数一定找得到！——这一步正是皮亚诺公理“每个自然数都有后继”的关键证明。后来的罗素悖论恰恰暴露：正是允许把“所有满足条件的概念外延”无限制地捏造成新的逻辑对象参加下一轮计数，才打开了矛盾魔盒（罗素不得不在《数学原理》里另行尴尬地额外假设“无穷公理”）。",
+                "sources": [
+                  {
+                    "label": "SEP · Frege's Theorem §5",
+                    "url": "https://plato.stanford.edu/entries/frege-theorem/"
+                  },
+                  {
+                    "label": "SEP · Gottlob Frege §2.6",
+                    "url": "https://plato.stanford.edu/entries/frege/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "frege:work:sense-and-reference",
           "title": "论涵义与指称",
-          "aliases": [],
+          "aliases": [
+            "Über Sinn und Bedeutung",
+            "On Sense and Reference"
+          ],
           "year": "1892",
+          "maturity": "deep",
+          "description": "二十世纪语言哲学与形式语义学的奠基名篇。以“晨星 = 昏星”之谜切入，严格区分语词的客观指称对象（Bedeutung）、客观认知呈现方式（Sinn）与纯主观心理表象（Vorstellung），并将该框架推扩至完整句子（指称为真值，涵义为思想）及态度动词引发的间接指称语境，深刻塑造罗素、维特根斯坦与当代指称理论。",
+          "edition": "1892 年原刊于 Zeitschrift für Philosophie und philosophische Kritik 100:25–50；并参同年《论概念与对象》",
+          "source": "https://plato.stanford.edu/entries/frege/",
+          "catalog": "https://plato.stanford.edu/entries/descriptions/",
+          "readingNote": {
+            "title": "全篇导读：二十五页短文如何凭“真值作为句子的指称”颠覆日常语言直觉？",
+            "summary": "区分名称的涵义与指称尚且符合常识，但“一切真句子的指称统统是同一个对象（The True）！”这一步则是彻头彻尾的逻辑外延革命。",
+            "location": "Über Sinn und Bedeutung (1892), pp. 25–50",
+            "closeReading": "精读这二十五页论文须紧扣弗雷格一以贯之的“函数与饱和对象”底层架构（同期发表的《函数与概念》《论概念与对象》正是其姐妹篇）：如果句子的功能在于判断真假，且在《基本规律》中真与假要作为自变元和函数值参与课程取值（值域）演算，那么一个完整陈述句就必须有一个对象充当指称——经过对“保持真值可替代性”的严密检验（无论把“晨星”换成“昏星”还是换成指称同一人的任何词，整个句子真值不变，唯独认识上的“思想”改变了！），弗雷格干脆把“真（The True）”和“假（The False）”正式封为逻辑对象的冠冕。",
+            "sources": [
+              {
+                "label": "SEP · Gottlob Frege §3.1–3.2",
+                "url": "https://plato.stanford.edu/entries/frege/"
+              },
+              {
+                "label": "SEP · Descriptions §3.2",
+                "url": "https://plato.stanford.edu/entries/descriptions/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "frege:work:sense-and-reference:sec:sinn-bedeutung",
+              "kind": "chapter",
+              "name": "同一性之谜（晨星/昏星）、涵义与指称二分及空名称",
+              "title": "《论涵义与指称》同一性之谜（晨星/昏星）、涵义与指称二分及空名称",
+              "location": "Zeitschrift für Philosophie und philosophische Kritik 100 (1892), pp. 25–34",
+              "text": "开篇即抛出令整个分析哲学围绕百年运转的**弗雷格之谜**：`a = a` 乃先验分析自明的同语反复，而 `a = b`（例如天文学史上重大发现“**晨星就是昏星**”或几何中三角形三条中线交点 `a = b`）却往往包含宝贵的经验新知识。如果“同一性”仅仅是对象自身与自身的关系，又若专名意义穷尽于它指称的对象（两者指的都是金星），那“晨星 = 昏星”与“晨星 = 晨星”便毫无认知价值差异；若退回《概念文字》§8 当成两个单纯记号的关系，又只能记录任意语言习惯而丢失天文发现内容。第 26–30 页遂立下经典的**涵义（Sinn）与指称（Bedeutung）**二分：除却所指称的对象自身外，符号还包含该对象的**呈现方式**（Art des Gegebenseins，犹如“从不同方位角朝向同一物体望去的望远镜光学成像”）。据此，必须严厉区分三层：客观对象（月球本身，指称）、公共可传授的光学视角图像（望远镜透镜上的实像，涵义），以及因人而异绝不流通的私人主观感受（视网膜内表象，Vorstellung）。由此即便“离地球最远的质点”或神话名“奥德修斯”缺乏真实**指称**（空名称），它们在文学与思考中照样拥有清晰**涵义**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/frege/",
+              "readingNote": {
+                "title": "精读要点：从弗雷格“望远镜比喻”到罗素《论指称》及克里普克“严格指示词”的世纪交锋",
+                "summary": "弗雷格把日常专名（如“亚里士多德”）也解释为携带某种描述性“涵义”，这成为后来罗素“格雷挽歌”与克里普克因果历史命名论的共同箭靶。",
+                "location": "Über Sinn und Bedeutung, pp. 26–32（含著名的第 2 注关于“亚里士多德”涵义之摆动）",
+                "closeReading": "细读前半篇最精妙处位于那条著名脚注（p. 27, fn. 2）与空名称困境：1）弗雷格坦言像“亚里士多德”这类日常专名，甲可能以“柏拉图的学生与亚历山大的老师”来把握其涵义，乙却用“生于斯塔基拉的《尼各马可伦理学》作者”来把握——只要这种语言波动不导致指称漂移尚可容忍，但在严密科学语言里应当禁止“有涵义无指称”的空名称（否则带空词的句子既不真也不假，破坏排中律！）；2）罗素 1905 年正是抓着“日常专名和限定摹状词若都当名称看待就会产生无真假空句”发动“格雷挽歌”批判；3）半世纪后克里普克在《命名与必然性》又连弗雷格与罗素一并反驳，证明日常专名靠社会因果链条直接刚性指称对象，并不依赖可替代的描述涵义。",
+                "sources": [
+                  {
+                    "label": "SEP · Gottlob Frege §3.1–3.2",
+                    "url": "https://plato.stanford.edu/entries/frege/"
+                  },
+                  {
+                    "label": "SEP · Descriptions §3.2 & §4.1",
+                    "url": "https://plato.stanford.edu/entries/descriptions/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "frege:work:sense-and-reference:sec:truth-value-oblique",
+              "kind": "chapter",
+              "name": "语句真值指称论、间接语境（ungerade Bedeutung）与概念/对象之界",
+              "title": "《论涵义与指称》语句真值指称论、间接语境（ungerade Bedeutung）与概念/对象之界",
+              "location": "Zeitschrift für Philosophie und philosophische Kritik 100 (1892), pp. 34–50（并参《论概念与对象》）",
+              "text": "第 32–36 页追问：一个完整陈述句究竟有没有指称，抑或只有涵义？先论证整个句子所表达的客观**思想**（Gedanke）必属其**涵义**——因为把句中“晨星”换成同指称却不同涵义的“昏星”，整句表达的认知思想立即改变！接着据“只关乎真值组合性”原则（为什么写进文学《奥德赛》的句子无真假也无所谓，唯独进入科学检验才突然追问指称？因为科学渴求的正是从**思想**迈向**真值**！），得出惊人结论：所有真句子的指称统统是同一对象“真（The True）”，所有假句子统统是“假（The False）”（pp. 34–35）。最后半篇（pp. 36–50）迎击显然的反例——**命题态度与间接引语**（“哥白尼相信行星轨道是圆的”）：尽管“地球绕日椭圆运行”和“行星轨道是圆”同属真值假/真或同指称置换，一旦放进“某人相信……”的从句后，替换为同一指称却不同涵义的语句竟会颠覆整个复合句真假！弗雷格精巧化解：在间接语境中语词发生了**指称移位**——它们不再指称各自平常的客观对象或真值，而转以自己平常的**涵义**（即那个“思想”）作为此刻的**间接指称**（ungerade Bedeutung）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/frege/",
+              "readingNote": {
+                "title": "精读要点：“所有真句子指称同一个‘真’”会滑向戴维森“弹弓论证”吗？兼看“概念马悖论”",
+                "summary": "从哥德尔到戴维森都在弗雷格“真值指称论”上衍生出“弹弓论证”（Slingshot）；而同年《论概念与对象》则留下令人窘迫的“‘马这个概念’不是概念”。",
+                "location": "Über Sinn und Bedeutung, pp. 34–50; Über Begriff und Gegenstand (1892b)",
+                "closeReading": "精读后半篇必看两大逻辑哲学深坑：1）**外延性与弹弓论证**：既然句子指称只是“真”或“假”，且任何部分替换同指称词条只看真值，那“《荷马史诗》作者就是写《伊利亚特》的人”和“2+2=4”似乎最终全指向同一对象（The True），这直接激发了丘奇、哥德尔与戴维森针对事实对应论的“弹弓论证”；但在间接语境中引入无穷上升的“间接涵义（sense of sense）”层级（“甲相信乙相信……”）又遭戴维森与达米特质疑语言无法学习；2）**“概念马悖论”**（1892b《论概念与对象》）：弗雷格严厉禁止把饱和的“对象”与不饱和的“概念”混为一谈，结果当他自己想说“‘马’是一个概念”时，主语位置把词逼成了饱和专名——因而他不得不苦笑着承认“‘马’这个概念其实不是一个概念，而是对象！”，预演了日后维特根斯坦“只能显示不能说出”。",
+                "sources": [
+                  {
+                    "label": "SEP · Gottlob Frege §3.2–3.3",
+                    "url": "https://plato.stanford.edu/entries/frege/"
+                  },
+                  {
+                    "label": "SEP · Frege's Logic §3.1",
+                    "url": "https://plato.stanford.edu/entries/frege-logic/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "frege:work:grundgesetze",
+          "title": "算术基本规律",
+          "aliases": [
+            "Grundgesetze der Arithmetik",
+            "Basic Laws of Arithmetic",
+            "GGA"
+          ],
+          "year": "1893/1903",
+          "maturity": "deep",
+          "description": "弗雷格耗尽心血试图将《算术基础》哲学构想彻底公理化形式化为无懈可击符号推导的两卷本巨著（1893 第 1 卷、1903 第 2 卷）。系统引入函数“值域”（Wertverläufe）及作为外延桥梁的“第五公理”（§20），却在第 2 卷临近刊印时因罗素 1902 年来信揭示致命悖论而震撼崩塌；百年后却因抽出“休谟原则”意外孕育出当代新逻辑主义的“弗雷格定理”。",
+          "edition": "两卷（Band I, 1893; Band II, 1903 附《后记》）；Ebert & Rossberg 2013 年牛津完整英译本",
+          "source": "https://plato.stanford.edu/entries/frege-theorem/",
+          "catalog": "https://plato.stanford.edu/entries/russell-paradox/",
+          "readingNote": {
+            "title": "全书导读：人类逻辑史上最悲壮、也最诚实的学术坠落与重生",
+            "summary": "1902 年 6 月 16 日罗素寄来短短一封法文/德文书信，击碎了弗雷格二十年的基业；弗雷格在《后记》中毫不掩饰崩塌之痛，坦然写下学术史上最动人的告白。",
+            "location": "Grundgesetze I (1893) §§1–52; II (1903) §§56–67, Nachwort",
+            "closeReading": "过去几十年人们常因“罗素悖论”简单跳过《算术基本规律》，实则直至 1980 年代克里斯平·赖特与乔治·布洛斯（George Boolos）深挖第 1–2 卷证明细节后，学界才惊觉一项奇迹：整部《基本规律》中真正依赖致命的第五公理的地方，其实仅仅在于首先借第五公理推导出“休谟原则”那寥寥数步！一旦跳过第五公理而直接将休谟原则当作二阶逻辑的新逻辑主义公理，弗雷格书里推导皮亚诺全部算术公理（0 是数、后继唯一性、数学归纳与无穷数列）的几乎全部艰深证明竟然丝毫不差地完全成立（此即“弗雷格定理”）！同时第 2 卷 §§56–67 针对实数无理数建构提出反对“分段/创造性定义”原则，至今仍属数学方法论杰作。",
+            "sources": [
+              {
+                "label": "SEP · Frege's Theorem §1–6",
+                "url": "https://plato.stanford.edu/entries/frege-theorem/"
+              },
+              {
+                "label": "SEP · Russell's Paradox",
+                "url": "https://plato.stanford.edu/entries/russell-paradox/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "frege:work:grundgesetze:sec:basic-law-v-paradox",
+              "kind": "chapter",
+              "name": "第一卷 §20 与第二卷《后记》·值域、第五公理与罗素悖论冲击",
+              "title": "《算术基本规律》第一卷 §20 与第二卷《后记》·值域、第五公理与罗素悖论冲击",
+              "location": "GGA I, §§3, 9, 20; II, §§56–67, Nachwort (1903)",
+              "text": "为在严格形式语言里既刻画不饱和概念（函数）又把数与真值当作可指称的饱和逻辑对象，弗雷格在卷一 §§3, 9 引入函数**值域**（Wertverläufe，对概念而言即是外延集合），并于 §20 立下被其自身亦感微有不安的**第五公理（Basic Law V）**：函数 `f` 与函数 `g` 拥有同一值域，当且仅当对于一切可能自变元 `x`，`f(x) = g(x)`（换言之，两个概念的外延集合相等，当且仅当落于两概念下的对象完全一致）。然而，这条看似自明的桥梁实则暗藏不受限制的“一一压缩”假定：因为值域本身又是可当作概念自变元的“对象”，遂可构造概念 `R`——“属某概念之外延，且该概念不适用于此外延自身”。1902 年 6 月，年轻的伯特兰·罗素致信弗雷格指出：依第五公理构造出 `R` 的外延集合 `w` 后，`w` 属于 `w` 当且仅当 `w` 不属于 `w`！弗雷格于第 2 卷《后记》（1903）沉痛写道：“一位学者再难遭遇比工作刚完成而地基却轰然坍塌更难堪之事”，仓促改订弱化公理 `V′`（允许自身外延豁免），旋即又被证明在存在至少两个对象时仍蕴含矛盾。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/russell-paradox/",
+              "readingNote": {
+                "title": "精读要点：为什么第五公理“左右两向”恰有一向致命？以及弗雷格修补公理 V′ 为何依然失败？",
+                "summary": "从“值域全同”推出“外延完全一致”（Vb）其实无害；真正引爆康托尔对角线悖论的，是强行要求“任意概念都能毫无冲突地对应一个独立个体值域对象”（Va）。",
+                "location": "GGA I §20; II Nachwort (1903)",
+                "closeReading": "第五公理的逻辑深层解剖是数理哲学史的必读课：1）弗雷格早就隐约不安（他在卷一导论 p. vii 承认第五公理不像其余公理那样完全显豁），因为他在系统中规定一切逻辑函数必须对宇宙中**所有**对象都有定义——这就逼着把“概念的外延”压缩回同一个一级对象论域里去计数，恰好落入康托尔“一个集合的子集数目严格多于自身元素数目”的对角线陷阱；2）弗雷格在 1903 年《后记》的应急修补（V′：两个概念外延相同当且仅当除了各自外延本身外，它们对其余一切对象取相同真值）虽躲过罗素原来的矛盾，却仍会强制压出反常基数等式——正如 Lesniewski 与 Quine 后来证明，若宇宙中有两个以上对象，V′ 仍自相矛盾。唯有彻底取消“任意概念皆有单层集合对应”，转入策梅洛层级集合论或罗素类型论方能止血。",
+                "sources": [
+                  {
+                    "label": "SEP · Frege's Theorem §2",
+                    "url": "https://plato.stanford.edu/entries/frege-theorem/"
+                  },
+                  {
+                    "label": "SEP · Frege's Logic §3.3.5",
+                    "url": "https://plato.stanford.edu/entries/frege-logic/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "frege:work:grundgesetze:sec:hume-principle-theorem",
+              "kind": "chapter",
+              "name": "“弗雷格定理”·抛弃第五公理后以休谟原则拯救算术",
+              "title": "《算术基本规律》“弗雷格定理”·抛弃第五公理后以休谟原则拯救算术",
+              "location": "GGA I §§34–52; II（当代新逻辑主义重构：Crispin Wright 1983 / George Boolos）",
+              "text": "晚年弗雷格一度对逻辑主义彻底心灰意冷，在 1924 年遗稿中甚至转而试图从欧几里得几何先验直观重筑算术。然而 20 世纪 80 年代以来，克里斯平·赖特（Crispin Wright）、乔治·布洛斯与理查德·赫克对《算术基本规律》的逐行重验发掘出震惊数学哲学界的**弗雷格定理**：整部《基本规律》中真正用到矛盾重重的第五公理的步骤，仅仅在于先从第五公理推出《算术基础》§63 的**休谟原则**（`#F = #G ↔ F ≈ G`）！一旦果断切除第五公理及其引发悖论的值域公设，仅保留“无矛盾的二阶逻辑 + 休谟原则”，竟然可以原封不动地使用弗雷格自己写的证明步骤推出全部**二阶皮亚诺算术公理**（0 是自然数、后继唯一、每个数均有后继及数学归纳法）！这虽未能把全部分析集合论归约为纯逻辑，却在相当意义上复活了“算术之新逻辑主义（Neo-Logicism）”的遗产。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/frege-theorem/",
+              "readingNote": {
+                "title": "精读要点：既然休谟原则能避免罗素悖论又推出全部皮亚诺算术，它凭什么算“纯逻辑公理”？",
+                "summary": "当代新逻辑主义与怀疑派（如 Boolos 与 Field）展开三大交锋：坏同伴难题、凯撒难题幽灵复活，以及存在性（无穷多数字存在）的本体论越界。",
+                "location": "Frege's Theorem §3–6（对照 GGA I §§34–52）",
+                "closeReading": "“弗雷格定理”为何在当代数学哲学中掀起复兴热潮，同时又面对严厉质疑？两大难点最值得精读：1）**本体论承诺过重质疑**（George Boolos）：休谟原则蕴含着世上“存在无穷多个数字对象”——一条宣称世界必须存在无穷多抽象物体的公理，凭什么还能配叫“纯逻辑分析真理”（毕竟在纯一阶逻辑里，宇宙哪怕只有一粒灰尘也是逻辑容许的）？2）**坏同伴难题（Bad Company Objection）**：同样长相的二阶抽象原则（如“基数等于所有满足等价关系的集合”，或另一条被称为“Nuisance 原则”仅在有限域才成立的抽象法则）各自单独可能无矛盾，合在一起却互相撞车矛盾！赖特学派至今仍围绕如何划清“良性分析抽象原则”与“坏同伴”展开精致攻防。",
+                "sources": [
+                  {
+                    "label": "SEP · Frege's Theorem §5–6",
+                    "url": "https://plato.stanford.edu/entries/frege-theorem/"
+                  },
+                  {
+                    "label": "SEP · Gottlob Frege §2.4–2.6",
+                    "url": "https://plato.stanford.edu/entries/frege/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "frege:work:thought",
+          "title": "思想：一项逻辑研究",
+          "aliases": [
+            "Der Gedanke",
+            "Thoughts"
+          ],
+          "year": "1918–1919",
           "maturity": "guided",
-          "description": "现代语言哲学的奠基名篇，系统确立涵义（Sinn）与指称（Bedeutung）之分，并论证句子的指称是真值、涵义是客观思想。",
-          "source": "https://home.sandiego.edu/~baber/metaphysics/readings/Frege.SenseAndReference.pdf",
+          "description": "弗雷格晚年三篇《逻辑研究》之首篇。开宗明义宣告逻辑以“真”（如同伦理学以“善”、美学以“美”）为最高准则，借著名的“跑步机循环论证”证明真理不可再被定义，系统批驳把思想混同于大脑主观表象的唯心论与心理主义，确立既非物质亦非心像的客观“第三领域”实在论。",
+          "edition": "1918–1919 年原刊于 Beiträge zur Philosophie des deutschen Idealismus I:58–77；英译 Thought",
+          "source": "https://plato.stanford.edu/entries/frege/",
+          "catalog": "https://plato.stanford.edu/entries/platonism/",
           "readingNote": null,
           "sections": []
         }
@@ -10962,83 +11392,352 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "epistemology",
       "maturity": "deep",
-      "summary": "引发二十世纪科学哲学“历史转向”的关键人物。库恩在《科学革命的结构》中挑战逻辑实证主义与波普尔式的直线进步叙事，提出“常规科学”“范式”“危机”与“不可通约性”概念，揭示科学共同体的历史实践与概念格式塔转换如何塑造知识演进。",
+      "summary": "二十世纪科学哲学“历史转向”的决定性旗手。早年受物理学训练却因研读亚里士多德而转向科学史的库恩，在《科学革命的结构》中击碎逻辑实证主义“知识逐块线性累加”与波普尔“持续证伪”的标准科学画像，揭示科学由常规科学“解谜”、反常积累危机、科学革命与新范式重构交替演进；继而在《1969 年后记》以“学科基质”与“范例”消解“范式”多义性，在《必要的张力》中正面迎战拉卡托斯“暴民心理学”责难，以“五项共享理论选择价值”与三层不可通约性重建后实证主义科学合理性。",
+      "scopeNote": "哈佛物理学博士出身，1947 年备课重读亚里士多德《物理学》时发生“顿悟”——发现亚里士多德不是“愚蠢的坏牛顿”，而是立身另一套严整概念网之中的敏锐思想家，从此转入科学史与科学哲学。1957 年出版科学史处女作《哥白尼革命》；1962 年应卡尔纳普与诺伊拉特邀请在《统一科学国际百科全书》丛书发表《科学革命的结构》（最具讽刺意味地敲响了逻辑实证主义终结之钟）。面对波普尔、拉卡托斯、玛斯特曼（清点出全书“范式”高达 21 种用法）与夏佩尔等围攻，1970 年第 2 版增补《1969 年后记》，1977 年将论文结集为《必要的张力》全面深化理论选择客观性与“收敛/发散思维”辩证；1978 年完成技术史巨著《黑体理论与量子不连续性》，晚年未竟手稿与论文集结为遗著《结构之后的道路》（2000），着力以局部“词汇分类学（lexical taxonomy）”重构语义不可通约性与生物物种分化式演化观。",
       "source": "https://plato.stanford.edu/entries/thomas-kuhn/",
+      "additionalSources": [
+        {
+          "label": "SEP · Incommensurability of Scientific Theories",
+          "url": "https://plato.stanford.edu/entries/incommensurability/"
+        },
+        {
+          "label": "SEP · Scientific Progress",
+          "url": "https://plato.stanford.edu/entries/scientific-progress/"
+        },
+        {
+          "label": "SEP · Scientific Realism",
+          "url": "https://plato.stanford.edu/entries/scientific-realism/"
+        }
+      ],
+      "corpus": {
+        "note": "库恩核心原典国际通行版本与引证方式：《科学革命的结构》（The Structure of Scientific Revolutions, SSR，University of Chicago Press, 1962 初版；1970 增订第 2 版加入《后记—1969》§§1–7；2012 年 50 周年纪念第 4 版附伊恩·哈金导言），按第 I–XIII 章与 Postscript—1969 §§1–7 引证；《必要的张力》（The Essential Tension: Selected Studies in Scientific Tradition and Change, ET，University of Chicago Press, 1977）共十四章（重点第 9 章 1959 年《必要的张力》、第 11 章 1970 年《发现的逻辑还是研究的心理学？》、第 12 章《对范式的再思考》、第 13 章 1973/1977《客观性、价值判断与理论选择》）；《黑体理论与量子不连续性》（1978）及身后《结构之后的道路》（2000）。中文通行金吾伦/胡新和、范岱年/纪树立、张卜天等译本。",
+        "references": [
+          {
+            "label": "SEP · Thomas Kuhn 主条目",
+            "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+          },
+          {
+            "label": "University of Chicago Press · The Structure of Scientific Revolutions",
+            "url": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo13179781.html"
+          },
+          {
+            "label": "SEP · Incommensurability of Scientific Theories",
+            "url": "https://plato.stanford.edu/entries/incommensurability/"
+          }
+        ]
+      },
+      "keywords": [
+        "科学范式",
+        "常规科学解谜",
+        "不可通约性",
+        "学科基质",
+        "五项选择价值"
+      ],
       "featuredWorkTitles": [
-        "科学革命的结构"
+        "科学革命的结构",
+        "必要的张力"
       ],
       "themes": [
         {
           "id": "kuhn:theme:paradigm-normal",
-          "title": "范式与常规科学解谜",
-          "guide": "成熟科学平时并非不断试图证伪基础理论，而是在公认的典范成就（范式）指引下从事精细的“解谜”工作；范式界定了哪些问题合法、哪些仪器和解答算作合格。",
+          "title": "范式、“学科基质/范例”与常规科学解谜",
+          "guide": "戳破科学教科书涂抹的线性累积假象：成熟科学在绝大多数时期并不去质疑基本定律，而是在公认典范（范式）指引下从事高度专注的“解谜”（puzzle-solving）——若实验未能算出预期结果，常规科学家检讨的是自己操作与辅助假设，而非推翻范式本身。针对批评者指出初版“范式”多达廿一种含义，库恩在 1969 年后记精析为涵盖符号概括、模型信念、共享价值和范例的“学科基质”，以及通过教科书习题默会习得的“具体解题范例”（exemplars）。",
           "workIds": [
-            "kuhn:work:structure-scientific-revolutions"
+            "kuhn:work:structure-scientific-revolutions",
+            "kuhn:work:essential-tension"
           ]
         },
         {
           "id": "kuhn:theme:crisis-revolution",
-          "title": "反常积累、危机与科学革命",
-          "guide": "当顽固反常不断冲击既有范式核心时，科学共同体会陷入危机，竞争性新范式随之涌现；从地心说到日心说、从牛顿到爱因斯坦的范式更替如同视觉格式塔转换。",
+          "title": "反常积累、危机与非累积性的科学革命",
+          "guide": "唯有当严密聚焦的常规解谜暴露出顽固抵制修补的核心“反常”（如天文学历算失调、燃素说遇氧气燃烧增重、迈克耳逊—莫雷实验），并逼迫科学家尝试放宽基本规则时，共同体才陷入危机。竞争性新范式随后涌现；从地心说到日心说、从牛顿力学到相对论的范式转换绝非在旧砖块上叠加新砖块，而是连基础定律、合法问题范围与既有成果都一并重写（甚至丢失部分旧解释能力，即“库恩损失”）。",
+          "workIds": [
+            "kuhn:work:structure-scientific-revolutions",
+            "kuhn:work:black-body-theory"
+          ]
+        },
+        {
+          "id": "kuhn:theme:incommensurability",
+          "title": "三层“不可通约性”与世界观格式塔转换",
+          "guide": "直指科学革命前后竞争范式之间不存在完全中立、可作机械公断的公共尺度，精确展开三层不可通约性：（1）方法论不可通约：双方对什么才算合格问题和充分证据标准不一；（2）观察与知觉转换：如同鸭兔图格式塔突变，“革命后科学家宛如在另一座世界里工作”，看到的是受新概念洗礼的摆锤而非亚里士多德受阻落体；（3）语义与分类法不可通约：基本概念如牛顿“质量”与爱因斯坦“质量”意义随整个概念网变动，无法作无损逐词对译。",
           "workIds": [
             "kuhn:work:structure-scientific-revolutions",
             "kuhn:work:essential-tension"
           ]
         },
         {
-          "id": "kuhn:theme:incommensurability",
-          "title": "不可通约性与科学合理性重思",
-          "guide": "前后范式不仅在具体定律上分歧，连基本概念涵义与评判标准也有所偏移，无法用中立观察语言逐字对译；但库恩强调这并非非理性相对主义，科学家仍共享精确性、一致性与富有成果性等共同价值。",
+          "id": "kuhn:theme:rationality-values",
+          "title": "“必要张力”、五项理论选择价值与非目的论进步",
+          "guide": "坚决反驳波普尔—拉卡托斯阵营将其曲解为“暴民心理学与主观相对主义”：首先揭示科学创造离不开严格遵守权威传统的“收敛思维”与敢于另起炉灶的“发散思维”之间“必要的张力”；进而在《必要的张力》第 13 章列明引导科学家评判理论的五项共享价值——精确性、一致性、广度、简单性与富有成果性——阐明即使共享同一套理性价值，不同科学家因权重判断分歧亦可做出不同选择；终以“远离原始起点”的达尔文式演化取代“逼近绝对终点真理”的进步观。",
           "workIds": [
-            "kuhn:work:structure-scientific-revolutions",
-            "kuhn:work:essential-tension"
+            "kuhn:work:essential-tension",
+            "kuhn:work:structure-scientific-revolutions"
           ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "kuhn:theme:paradigm-normal",
+          "to": "kuhn:theme:crisis-revolution",
+          "label": "常规孕育",
+          "note": "正因常规科学在严格范式纪律下把仪器精度与计算预期推至极限，才使微小反常无法藏身并终至击穿旧范式触发危机——没有僵化稳固的常规科学，也就没有剧烈深刻的科学革命。"
+        },
+        {
+          "from": "kuhn:theme:crisis-revolution",
+          "to": "kuhn:theme:incommensurability",
+          "label": "断裂必然",
+          "note": "危机通过重新整编基础定律、问题域与实验室知觉经验而平息，因而胜利的新范式绝不仅是旧理论的特殊极限特例，而在标准、知觉与词汇结构上造成跨革命不可通约。"
+        },
+        {
+          "from": "kuhn:theme:incommensurability",
+          "to": "kuhn:theme:rationality-values",
+          "label": "理性辩护",
+          "note": "不可通约并不等于不可比较或彻底盲信；针对相对主义围剿，库恩在 1969 后记与《必要的张力》正面立起“五项共享认知价值”与“局部转译”，重界客观判断而非机械算法。"
+        },
+        {
+          "from": "kuhn:theme:paradigm-normal",
+          "to": "kuhn:theme:rationality-values",
+          "label": "张力贯通",
+          "note": "《必要的张力》把“恪守范式解谜”重新解释为孕育重大革命的必要认知蓄水池，令“保守传统教育”与“科学理性革新”不再互不相容。"
         }
       ],
       "works": [
         {
           "id": "kuhn:work:structure-scientific-revolutions",
           "title": "科学革命的结构",
-          "aliases": [],
+          "aliases": [
+            "The Structure of Scientific Revolutions",
+            "SSR"
+          ],
           "year": "1962/1970",
           "maturity": "deep",
-          "description": "二十世纪引用率最高的学术名著之一，以科学史案例彻底改写科学哲学，使“范式转换”（paradigm shift）成为跨学科核心术语。",
-          "readingNote": null,
+          "description": "二十世纪被引用最多、改写人文与社会科学方法论版图的经典奇书（初版于卡尔纳普与诺伊拉特主编的《统一科学国际百科全书》，1970 年第 2 版补入极其关键的《1969 年后记》）。以扎实科学史档案颠覆科学累积主义与朴素证伪论，系统刻画前科学—常规科学—反常危机—科学革命周期，提出范式、格式塔转换与不可通约性核心架构。",
+          "edition": "正文十三章（I–XIII，1962）+ Postscript—1969（§§1–7，1970 第 2 版；2012 年 50 周年纪念第 4 版）",
+          "source": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo13179781.html",
+          "catalog": "https://plato.stanford.edu/entries/thomas-kuhn/",
+          "readingNote": {
+            "title": "全书导读：被实证主义丛书放出的“特洛伊木马”——如何区分 1962 年修辞锋芒与 1970 年后记的冷静重构？",
+            "summary": "许多读者只记住了第 10 章振聋发聩的“革命后科学家生活在不同的世界”，却忽略了 1970 年后记对“范式”和“局部交谈”做的精密挽救。",
+            "location": "SSR (1962/1970), Chs. I–XIII & Postscript—1969 §§1–7",
+            "closeReading": "精读《结构》必须紧抓 1962 初版与 1970 二版《后记》的双重视角：初版十三章笔锋犀利极具冲击力——第 I–V 章揭露教科书如何抹去失败支流而伪造单线英雄史，定义常规科学“解谜”；第 VI–IX 章剖析反常如何引爆危机与非累积革命；第 X–XIII 章抛出了“世界改变”“格式塔转换”以及类似生物自然选择的无终极目的演化观。但初版同时留下了两处巨大隐患：一是“范式”词义飘忽，二是被波普尔、夏佩尔痛批“退化成宗教皈依”。1969 年《后记》正是库恩对“科学合理性”的深刻自我校准。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Kuhn §2–4",
+                "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+              },
+              {
+                "label": "University of Chicago Press · SSR 50th ed.",
+                "url": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo13179781.html"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "kuhn:work:structure-scientific-revolutions:sec:normal-science-crisis",
               "kind": "chapter",
-              "name": "常规科学作为解谜与范式危机",
-              "title": "《科学革命的结构》常规科学作为解谜与范式危机",
-              "location": "第3–8章",
-              "text": "库恩说明科学教科书掩盖了历史断裂，让人误以为科学只是砖块叠加式累积；实际上常规科学依赖范式的稳定共识，唯有顽固反常累积触发危机时，范式本身才会被推上审判台。",
+              "name": "第 I–VIII 章·教科书盲区、常规科学“解谜”与反常危机",
+              "title": "《科学革命的结构》第 I–VIII 章·教科书盲区、常规科学“解谜”与反常危机",
+              "location": "SSR Chs. I–VIII",
+              "text": "第 I 章开宗明义指出：若以实在科研历史而非事后编订的胜利者教科书为出发点，科学绝非不断往储藏室搬新事实的线性积累。成熟科学诞生自某项空前成功且开放未竟的典范成就（**范式**，如牛顿《原理》或拉瓦锡《化学基础论》）终结前科学乱战；随后的**常规科学**（第 II–IV 章）并不是像波普尔想象的那样天天设法证伪基础定律，而是做精细的“清理工作”（确定物理常数、推进理论匹配实验、消除含混）——其本质是**解谜（puzzle-solving）**：正如玩拼图游戏，玩家深信规范框架下一定有解，若没拼出来丢脸的是解谜者本领不够，而不是规则本身有错（第 IV–V 章论证教科书习题培养的默会技能甚至先于显式方法论规则）。唯有当原本旨在精化范式的精密仪器，在全神贯注下撞见既预期清晰又顽固拒斥常规微调的**反常**（第 VI–VIII 章），被迫做出的特设补丁越来越多、学科才滑入“法则失灵、竞争学派重现且重新追问哲学基础”的**危机**。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/thomas-kuhn/",
+              "readingNote": {
+                "title": "精读要点：从“拼图解谜者失败丢人、定律不丢人”看库恩与波普尔“一发反例即证伪”的根本决裂",
+                "summary": "天王星轨道反常让天文学家怀疑“太阳系还有未知行星”（于是发现了海王星），而非立刻宣布牛顿万有引力定律被证伪！这就是库恩抓住的科学史铁证。",
+                "location": "SSR Chs. III–VIII（解谜 Ch. IV；反常与危机 Chs. VI–VIII）",
+                "closeReading": "对照波普尔《科学发现的逻辑》精读第 III–VIII 章最具爆发力：1）**如果科学家真照波普尔“一遇反常就抛弃核心定律”行事，人类根本建不起一门成熟科学！**——恰恰因为常规科学极其保守顽固、宁可用几十年的耐心修补辅助假说也不轻言放弃牛顿或量子力学，科学才获得了向微观精度狂奔的掘进力（甚至如海王星发现，反常往往恰恰是被当成待解谜题而巩固了旧范式）；2）反过来，也只有在这种高度保守精确的期望视域上，真正不可调和的反常（如水星近日点进动与黑体辐射紫外灾难）才会尖锐刺眼得无所遁形，从而恰到好处地触发革命。",
+                "sources": [
+                  {
+                    "label": "SEP · Thomas Kuhn §2 & §7.1",
+                    "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+                  },
+                  {
+                    "label": "University of Chicago Press · SSR",
+                    "url": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo13179781.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "kuhn:work:structure-scientific-revolutions:sec:revolutions-world-change",
+              "kind": "chapter",
+              "name": "第 IX–X 章·科学革命必然性与“世界观转变”（格式塔转换与不可通约）",
+              "title": "《科学革命的结构》第 IX–X 章·科学革命必然性与“世界观转变”（格式塔转换与不可通约）",
+              "location": "SSR Chs. IX–X",
+              "text": "第 IX 章论证科学革命为何绝非平稳的“逻辑包容”（反驳实证主义主张“牛顿力学只是相对论在低速下的特例推论”）：即使数学公式在低速时数值趋同，牛顿力学里的“质量”守恒不变、时空绝对独立，而爱因斯坦语境下的“质量”随速度变换且与能量等价——要从相对论公式推回牛顿定律，必须强行改变全部基本词项的物理意义！因此范式交替恰似政治革命中失去共享宪制裁判后的体制更迭：旧范式拥护者与新范式拥护者陷入各自用己方标准为己方辩护的循环，不存在超越双方范式的纯中性裁判标准。第 X 章更进一步推出极具震撼力的“世界转变”命题：**“当范式改变时，世界本身也随之一起改变。”**借汉森“观察渗透理论”与心理学格式塔（鸭兔图/倒立眼镜）实验，库恩论证：亚里士多德看到一只“受阻缓慢坠落的重物”，伽利略看到一具“反复近似永恒往复的摆”；道尔顿之后化学家仿佛在另一座世界里工作，因为连同实验室直接看见的“纯观察事实”也早已内嵌于范式。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/incommensurability/",
+              "readingNote": {
+                "title": "精读要点：第 9 章反击实证主义“理论还原归并”的数学花招，以及第 10 章“不同世界”的真实边界",
+                "summary": "牛顿力学在 `v/c → 0` 时近似爱因斯坦，并不意味牛顿“包含在爱因斯坦之中”，恰如“平地球说在百米范围内近似球面几何”并不意味平地论被包含进了球形地球论！",
+                "location": "SSR Ch. IX（驳理论归并）& Ch. X（世界转变与格式塔转换）",
+                "closeReading": "精读 Chs. IX–X 必须理清后世批评最为猛烈的两处节点：1）**对“理论归并/还原”的精确驳斥**（Ch. IX）：内格尔式逻辑经验论以为只要 `E = mc²` 在低速下近似还原牛顿公式，牛顿就被“无损收编”了。库恩犀利指出，这种数学极限推演悄悄偷换了物理词项的涵义（在牛顿那里绝对质量根本不可能转化为能量！），而且新范式有时反而丢掉旧范式原本认为自己能够解释的问题（所谓“库恩损失” Kuhn-loss，如燃素说曾解释金属共性、笛卡尔涡旋曾解释行星同向公转，牛顿却一度无言以对）；2）**格式塔转换喻的限度**：后来库恩自己承认“格式塔突变”用在单个个人身上容易误导——历史上科学家从不会像翻开关一样同时眨眼换世界，改变往往贯穿几代人（“普朗克原理”：与其说对手被说服，不如说旧一代人渐渐逝去）。",
+                "sources": [
+                  {
+                    "label": "SEP · Thomas Kuhn §4.1–4.3",
+                    "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+                  },
+                  {
+                    "label": "SEP · Incommensurability §2.1–2.2",
+                    "url": "https://plato.stanford.edu/entries/incommensurability/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "kuhn:work:structure-scientific-revolutions:sec:resolution-progress",
+              "kind": "chapter",
+              "name": "第 XI–XIII 章·革命的隐形化、共同体说服与“演化式”非目的论进步",
+              "title": "《科学革命的结构》第 XI–XIII 章·革命的隐形化、共同体说服与“演化式”非目的论进步",
+              "location": "SSR Chs. XI–XIII",
+              "text": "第 XI 章剖析“革命为何隐形”：科学共同体在胜出后，总是立刻重写教科书，将历史上原本互不相容、针锋相对的先驱（如波义耳、牛顿、卡诺）强行剪裁成仿佛早在用现代术语为今日范式“添砖加瓦”的直系祖先，从而系统性地掩盖革命的认知断裂。第 XII 章探讨新旧范式间的争胜机制：既然不存在决定性的纯粹逻辑反驳或中性观察判决，说服同伴转换阵营（往往吸引还未固化的年轻学者）主要依靠新范式解决引发危机的核心反常之能力、惊人预言威力以及未来解谜丰产承诺与审美简洁感。最终第 XIII 章直面终极追问——**如果革命是断裂的，科学究竟还有没有“进步”？**库恩提出颠覆性的**非目的论达尔文演化比喻**：正如生物演化并不是朝着“某张上帝预设的完美终极物种蓝图”逼近，科学进步也不是越来越逼近唯一“自在实在终极绝对真理”，而是“从已经走过的起点出发，通过专业分化与竞争筛选而不断增强的**解谜深度与精准度**”！",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/scientific-progress/",
+              "readingNote": {
+                "title": "精读要点：从“离去起点演化进步”到“为什么没有哪一个学科能像自然科学这样制造出进步假象？”",
+                "summary": "哲学家和艺术家在学界不断重新争辩柏拉图和伦勃朗；唯独自然科学家把全部历史前辈藏进最新一版教科书结尾的习题集，从而独占了“持续线性进步”的感观。",
+                "location": "SSR Chs. XI–XIII（重点 Ch. XIII 进步与演化观）",
+                "closeReading": "第 XI–XIII 章经常被读者忽略，却包含库恩最深刻的科学社会学与形而上学见解：1）为什么艺术史和哲学史不像物理学那样给人“线性累积进步”之感？第 XIII 章给出天才回答：因为艺术家保留画廊、哲学家直接阅读康德和休谟原著（始终暴露在彼此冲突的学派经典前），唯独成熟自然科学隔绝外行受众、以最新教科书取代原著阅读，才把每次革命改写成了“早已预见今日成就的累加”；2）同时，库恩借达尔文演化“远离原始状态（progress from）”代替传统实在论“趋向绝对真理（progress toward）”引发持续数十年的**科学实在论 vs 反实在论**激辩——实在论者质问：若理论根本没越来越逼近世界真实结构，为何现代飞机飞得上天、激光能精准切割原子难道纯属巧合（“无奇迹论证”）？",
+                "sources": [
+                  {
+                    "label": "SEP · Thomas Kuhn §5 & §7.1",
+                    "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+                  },
+                  {
+                    "label": "SEP · Scientific Progress",
+                    "url": "https://plato.stanford.edu/entries/scientific-progress/"
+                  }
+                ]
+              }
             },
             {
               "id": "kuhn:work:structure-scientific-revolutions:sec:incommensurability-postscript",
               "kind": "chapter",
-              "name": "范式转换作为世界观改变与不可通约性",
-              "title": "《科学革命的结构》范式转换作为世界观改变与不可通约性",
-              "location": "第10章与 1969 年后记",
-              "text": "论述革命前后科学家如同生活在“不同世界”，不存在纯中性观察语言来裁决范式优劣，并在 1969 年后记中区分“学科基质”与“范例”，澄清自身并非鼓吹非理性主义。",
+              "name": "1969 年后记（§§1–7）·“学科基质”“范例”与不可通约性的局部转译澄清",
+              "title": "《科学革命的结构》1969 年后记（§§1–7）·“学科基质”“范例”与不可通约性的局部转译澄清",
+              "location": "SSR (2nd ed., 1970), Postscript—1969, §§1–7",
+              "text": "面对玛格丽特·玛斯特曼统计出初版竟有 21 种不同“范式”用法，及相对主义、循环定义（“范式定义共同体，共同体反过来定义范式”）批评，库恩在 1970 年第 2 版补入长篇《1969 年后记》作全面重构。第 1 节先从科学社会学的通信引用、博士训练师承与会议网络独立定位“科学共同体”，打破循环定义。第 2–4 节把混杂的“范式”一分为二：其一为统领整个专业群体共识的**学科基质（disciplinary matrix）**，内含四支柱——（a）**符号概括**（如 `F = ma`，兼具经验定律与定义角色）、（b）**形而上学/启发式模型**（如把气体当台球或热视为流体）、（c）**共同价值**（预测精确、自洽、简洁）、（d）**范例（exemplars）**；而“范例”正是“范式”最本源深层的第二重核心义：教科书和实验室中具体的标准解题样板（如伽利略斜面运动），学生借反复模仿练就不可完全言传的“默会知识（tacit knowledge）”，直觉辨认新问题与旧范例的相似性。第 5–6 节则借助蒯因《语词和对象》翻译不确定性思路澄清“不可通约”不是绝对无法沟通：对立学派成员可以像掌握双语的**翻译者**般一步步重构彼此词义，只是做不到毫无损耗的中立逐字对译。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/thomas-kuhn/",
+              "readingNote": {
+                "title": "精读要点：从“21 种范式歧义”到“学科基质 + 范例”——1969 年后记怎样接通维特根斯坦与蒯因？",
+                "summary": "《后记》里最惊艳的哲学连接：用维特根斯坦“家族相似”解说“范例”如何教人识别未知物理题，用蒯因“翻译不确定性”澄清竞争范式何以谈不拢。",
+                "location": "SSR Postscript—1969, §§1–7",
+                "closeReading": "1969 年《后记》绝不是轻描淡写的补白，而是库恩思想最精密的哲学防线：1）第 3–4 节明确吸收波兰尼“默会知识”与后期维特根斯坦《哲学研究》“无需先背诵完整抽象定义规则就能通过典型实例掌握相似性”的洞见，解释“为什么物理系学生刷完一百道牛顿力学教科书习题就能瞬间看懂新题怎么列受力方程”——概念意义就长在这些示范解谜“范例”之中，而非枯燥公理条文里；2）第 5 节公开致谢蒯因对分析/综合的瓦解与翻译不确定性，把“不可通约”收敛到更可控的**局部语义对译失败**（local incommensurability），这也成了库恩晚年《结构之后的道路》专攻“分类学词汇树（kind-terms taxonomy）”重构科学史语义学的直接跳板。",
+                "sources": [
+                  {
+                    "label": "SEP · Thomas Kuhn §3 & §4.4",
+                    "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+                  },
+                  {
+                    "label": "SEP · Incommensurability §2.3",
+                    "url": "https://plato.stanford.edu/entries/incommensurability/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "kuhn:work:essential-tension",
           "title": "必要的张力",
-          "aliases": [],
+          "aliases": [
+            "The Essential Tension",
+            "ET"
+          ],
           "year": "1977",
+          "maturity": "deep",
+          "description": "集中呈现库恩史学与元科学哲学精密构思的十四篇经典论文选集（1959–1977）。既收录揭示“保守传统训练恰是重大革命催化剂”的同名名篇（第 9 章），亦收入 1965 年伦敦国际大会正面对决波普尔的《发现的逻辑还是研究的心理学？》（第 11 章），以及正面回答相对主义责难、立起“五项理论选择共享价值”的枢纽文献《客观性、价值判断与理论选择》（第 13 章）。",
+          "edition": "两编十四章（University of Chicago Press, 1977）：重点 Chs. 9, 11, 12, 13",
+          "source": "https://plato.stanford.edu/entries/thomas-kuhn/",
+          "catalog": "https://plato.stanford.edu/entries/incommensurability/",
+          "readingNote": {
+            "title": "全书导读：洗清“鼓吹非理性主义”冤案——库恩如何以传统约束与价值判断捍卫科学理性？",
+            "summary": "把《结构》当作“凡科学范式都是权力任意建构”的人文社科流行读法，往往根本没读过《必要的张力》第 9 章与第 13 章。",
+            "location": "The Essential Tension (1977), Chs. 9, 11, 12, 13",
+            "closeReading": "《必要的张力》最深刻地纠正了两个对库恩的流行误解：第一个误解把库恩看成崇尚打破一切传统束缚的“革命浪漫主义者”——第 9 章却冷峻论证：恰恰因为自然科学极度倚赖单一教科书灌输高强度的**收敛性思维**（convergent thinking），极度压制外行胡思乱想，科学家才获得了发现只有内行才能看破的微小反常之敏锐度（“必要张力”）；第二个误解指责库恩把科学选择变成强权或宗教皈依——第 13 章以极其优雅的分析表明，共享的**认知价值**之所以不提供唯一答案，正如同同一条道德准则允许两个正直之人做出不同抉择，它是理性商议的弹性空间而非非理性狂热。",
+            "sources": [
+              {
+                "label": "SEP · Thomas Kuhn §2, §4, §7",
+                "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+              },
+              {
+                "label": "SEP · Scientific Method",
+                "url": "https://plato.stanford.edu/entries/scientific-method/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "kuhn:work:essential-tension:sec:tradition-popper-debate",
+              "kind": "chapter",
+              "name": "第 9 与第 11 章·收敛/发散“必要张力”及直面波普尔交锋",
+              "title": "《必要的张力》第 9 与第 11 章·收敛/发散“必要张力”及直面波普尔交锋",
+              "location": "ET Ch. 9 (1959) & Ch. 11 (1970)",
+              "text": "第 9 章（1959 年盐湖城创意会议讲演）直接顶撞当时教育界“唯发散性创造思维至上”的潮流，立下贯穿全集的悖论命题：科学突破不仅需要能够跳出成见的**发散思维**（divergent thinking），同样不可或缺甚至更罕见的是在高度刚性教科书传统里练就的**收敛思维**（convergent thinking）——唯有极度严谨地守住既有公式与实验精度，微小裂缝才会尖锐暴露出来（哥白尼、爱因斯坦与普朗克自身无一不是极其忠诚于传统难题的内行大师）。第 11 章《发现的逻辑还是研究的心理学？》（原发于 1970 年拉卡托斯编《批判与知识的增长》，总结 1965 年伦敦学术讨论会交锋）全面剖析与波普尔的三重根本分歧：（1）波普尔把科学全貌简化为只有“不断反驳的革命状态”，完全错失常规科学作为日常主体的真实工作；（2）历史中从未出现“单凭一记反例就干净利落推翻大理论的绝对证伪”；（3）占星术之所以不是科学，并非像波普尔说的“占星家总用特设借口拒绝被证伪”（连牛顿派天文学家也照样调整轨道参数逃避暂时的失败！），而是占星界根本不存在一套可供深挖修正、推动认知进步的**解谜传统**！",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/thomas-kuhn/",
+              "readingNote": {
+                "title": "精读要点：从“占星术为何是伪科学”的划界暗战看库恩（历史解谜传统） vs 波普尔（可证伪逻辑）",
+                "summary": "占星家其实也会做具体到明天的错误预测，照样能被“证伪”；真正让占星术算不上科学的原因，是星象失败后占星家只能换套话术搪塞，无法开展常规科学精密解谜！",
+                "location": "ET Ch. 9 & Ch. 11（对比波普尔《常规科学及其危险》1970）",
+                "closeReading": "1965 年伦敦贝德福德学院“波普尔—库恩—拉卡托斯—费耶阿本德”四强争锋是 20 世纪科学哲学史上最耀眼的巅峰对决：1）波普尔指责库恩笔下的“常规科学家”是一群受过灌输、缺乏批判精神的可怜虫，对科学和人类文明构成“真正的危险”；2）库恩在第 11 章予以精准反击：他指出正因为波普尔从不审视日常解谜，才会把真正将牛顿、爱因斯坦、伽利略串联成严密推进传统的力量当成“教条”，又在占星术划界问题上误判（其实历史上许多古代占星预测高度具体、极易落空，只是他们无力从失败推导修正精细机制）；3）拉卡托斯随后正是试图调和二者（保护硬核的“科学研究纲领方法论”），把库恩范式韧性装进波普尔进步/退化纲领框架。",
+                "sources": [
+                  {
+                    "label": "SEP · Thomas Kuhn §7.1",
+                    "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+                  },
+                  {
+                    "label": "SEP · Science and Pseudo-Science",
+                    "url": "https://plato.stanford.edu/entries/pseudo-science/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "kuhn:work:essential-tension:sec:five-values-choice",
+              "kind": "chapter",
+              "name": "第 13 章·“客观性、价值判断与理论选择”：五大认识论价值",
+              "title": "《必要的张力》第 13 章·“客观性、价值判断与理论选择”：五大认识论价值",
+              "location": "ET Ch. 13 (1973 Machette Lecture, pub. 1977)",
+              "text": "正面拆解“若不存在中性规则算法，科学选择岂非沦为非理性暴民心理？”这一最刺耳攻击。库恩亮出科学史上历久弥新的**五项共享理论选择价值**：（1）**精确性（accuracy）**：理论推论必须与现有观测实验高度符合；（2）**一致性（consistency）**：不仅内部无矛盾，还应与邻近已确立领域理论相融；（3）**广度（scope）**：涵摄范围应远远溢出当初设计它所要解释的那一撮现象；（4）**简单性（simplicity）**：将零散杂乱的现象纳进整洁秩序之中；（5）**富有成果性（fruitfulness）**：能不断开辟新现象研究并指明未曾注意的自然关联。为何持有完全相同的这五把尺子，天文学家面对哥白尼 vs 托勒密或化学家面对氧说 vs 燃素说却仍然长期分裂？库恩揭示两大客观原因：第一，**单条标准内部就含混不唯一**（如日心说计算行星轨迹起初并未比托勒密本轮更“精确”，却在系统几何秩序上更“简单”）；第二，**各标准之间常常互相打架**（一致性常偏护旧体系，广度和成果性则常倾斜新理论），而不同科学家的个人专业经历必然赋予五项价值**不同的主观权重**——这非但不破坏科学理性，反而是避免科学群体过早全体盲目下注单边赌局的绝佳“风险分摊机制”！",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/thomas-kuhn/",
+              "readingNote": {
+                "title": "精读要点：为什么库恩说“科学家个人传记导致的权重差异反而救了整个科学共同体的客观理性”？",
+                "summary": "在危机初期谁能保证新理论不会死在摇篮里？如果所有科学家按同一死板公式算出唯一决策，全体要么一起错过革命，要么一起跳进死胡同！",
+                "location": "ET Ch. 13 (pp. 320–339)",
+                "closeReading": "Ch. 13 堪称 20 世纪科学方法论最圆熟精致的辩护文本：1）区分**作为铁律规则（rules）的标准**与**作为审慎指导价值（values）的标准**——前者要求输入一致便输出同一结论，后者则在两可分岔口容许理智的个体判断空间（既阻止把科学当成任意“谁拳头硬谁赢”的强权政治，又拒绝逻辑实证主义死板“归纳逻辑机器”）；2）群体分散风险论证（risk-spreading）：在新范式刚刚破土、精度远远不如成熟旧范式却极具美感与潜在广度时，正是那些看重“简单性”的年轻理论家勇敢跟进、而看重“现有实验精确性”的保守实验家留守深挖反常，最终通过长期共同体检验汇聚达成理性共识——这一洞见深深影响了后来费耶阿本德与女权主义科学认识论（如 Helen Longino）对多元社会客观性的重建。",
+                "sources": [
+                  {
+                    "label": "SEP · Thomas Kuhn §4 & §7.4",
+                    "url": "https://plato.stanford.edu/entries/thomas-kuhn/"
+                  },
+                  {
+                    "label": "SEP · Scientific Realism",
+                    "url": "https://plato.stanford.edu/entries/scientific-realism/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "kuhn:work:black-body-theory",
+          "title": "黑体理论与量子不连续性：1894–1912",
+          "aliases": [
+            "Black-Body Theory and the Quantum Discontinuity, 1894–1912"
+          ],
+          "year": "1978",
           "maturity": "guided",
-          "description": "科学史与科学哲学论文集，阐明科学进步离不开恪守传统与打破常规之间的“必要张力”，并澄清理论选择的五项共享标准。",
+          "description": "库恩以十年档案苦功写成的高技术度科学史专著，以实际史料践行《结构》第 XI 章“拒绝事后教科书溯源”原则：严密考证马克斯·普朗克 1900 年提出黑体辐射公式时仍完全站在经典波尔兹曼统计力学框架内、并未意图引入能量子不连续假说；真正自觉引爆“量子不连续性革命”的却是 1905–1906 年间重新阐释普朗克论文的爱因斯坦与埃伦费斯特。",
+          "edition": "1978 年牛津大学出版社初版；1987 年芝加哥大学出版社增订版附长篇答辩后记",
+          "source": "https://plato.stanford.edu/entries/thomas-kuhn/",
+          "catalog": "https://plato.stanford.edu/entries/thomas-kuhn/",
           "readingNote": null,
           "sections": []
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "lacan",
@@ -16238,17 +16937,67 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "epistemology",
       "maturity": "deep",
-      "summary": "二十世纪影响最广的科学哲学家与自由主义政治思想家之一。波普尔用“可证伪性”取代逻辑实证主义的“可证实性”来划定科学与伪科学的界限，并把批判理性主义的试错精神延伸为捍卫“开放社会”、批判历史决定论的政治哲学。",
+      "summary": "二十世纪最具影响力的科学哲学家与批判理性主义政治思想家之一。在科学哲学中，波普尔全盘接纳休谟对归纳推理的否定而反叛维也纳学派“可证实性与归纳概率”，凭借真假不对称逻辑立起“可证伪性”科学划界准绳，以公共约定决断破解基础陈述“弗里斯三难”；在政治哲学中，将可错试错精神延拓为对柏拉图、黑格尔与马克思“历史决定论”的系统批判，以“零星社会工程”与和平更迭政权制度捍卫可自纠错的“开放社会”，晚年则借“世界 3”与进化认识论统一客观知识。",
+      "scopeNote": "横跨维也纳、新西兰与英国三段思想历程：青年时期在维也纳受爱因斯坦广义相对论“冒险预言受日食检验”震撼，与卡尔纳普、石里克等维也纳学派成员往来切磋却自居“官方反对派”，1934 年底出版德文代表作《研究的逻辑》（Logik der Forschung，版记 1935）；纳粹吞并奥地利前夕流亡新西兰坎特伯雷大学学院，潜心写下两卷本《开放社会及其敌人》（1945）与期刊连载后成书的《历史决定论的贫困》（1944–1945 刊，1957 单行）；1946 年赴伦敦政治经济学院执教（与哈耶克惺惺相惜），1959 年增订英译本《科学发现的逻辑》（补充大量概率倾向论与确证度附录），1963 年辑成演讲论文集《猜想与反驳》，1972 年出版《客观知识》奠基“世界 3”实在论与达尔文进化认识论，晚年整理三卷本《科学发现的逻辑后记》（1982–1983）。",
       "source": "https://plato.stanford.edu/entries/popper/",
+      "additionalSources": [
+        {
+          "label": "SEP · The Problem of Induction",
+          "url": "https://plato.stanford.edu/entries/induction-problem/"
+        },
+        {
+          "label": "SEP · Science and Pseudo-Science",
+          "url": "https://plato.stanford.edu/entries/pseudo-science/"
+        },
+        {
+          "label": "SEP · Scientific Method",
+          "url": "https://plato.stanford.edu/entries/scientific-method/"
+        }
+      ],
+      "corpus": {
+        "note": "波普尔四大代表作通行引证体系：《科学发现的逻辑》（Logik der Forschung, 1934/1935；英文增订版 The Logic of Scientific Discovery, LScD，1959/Routledge 2002）国际学界统一以德英双版对应的 §§1–85 节号（及 1959 年版附录 `*i–*xii`）引证；《开放社会及其敌人》（The Open Society and Its Enemies, OSE，Routledge 1945 / Princeton UP 2013）按卷一（Chs. 1–10《柏拉图的魔咒》）与卷二（Chs. 11–25《预言的高潮：黑格尔、马克思及余波》）引证；《猜想与反驳》（Conjectures and Refutations, CR，Routledge 1963）按第 1–20 章引证；《客观知识》（Objective Knowledge, OK，Oxford UP 1972/1979）按第 1–9 章引证。中文通行查汝强、邱仁宗、傅季重、陆衡、舒炜光等译本。",
+        "references": [
+          {
+            "label": "SEP · Karl Popper 主条目",
+            "url": "https://plato.stanford.edu/entries/popper/"
+          },
+          {
+            "label": "SEP · Science and Pseudo-Science",
+            "url": "https://plato.stanford.edu/entries/pseudo-science/"
+          },
+          {
+            "label": "SEP · The Problem of Induction",
+            "url": "https://plato.stanford.edu/entries/induction-problem/"
+          }
+        ]
+      },
+      "keywords": [
+        "可证伪性",
+        "弗里斯三难",
+        "猜想与反驳",
+        "开放社会",
+        "世界3"
+      ],
       "featuredWorkTitles": [
         "科学发现的逻辑",
-        "开放社会及其敌人"
+        "开放社会及其敌人",
+        "猜想与反驳",
+        "客观知识"
       ],
       "themes": [
         {
           "id": "popper:theme:falsificationism",
-          "title": "归纳难题与可证伪性划界",
-          "guide": "再多只白天鹅也无法逻辑证实“所有天鹅都是白的”，但一只黑天鹅即可证伪它；真正科学理论的标志不是寻找佐证，而是敢于做出冒着被经验反驳风险的精准预言。",
+          "title": "归纳否定、划界问题与可证伪性不对称",
+          "guide": "坦然接受休谟关于“无限全称自然律绝不可能从有限观察中归纳证实（甚至归纳概率也为零）”的铁论，反驳维也纳学派把可证实性当作意义标准的错误路向：真正区分科学与伪科学（如占星术及受免疫策略庇护的精神分析与宿命论）的，不是理论有没有“科学意义”，而是其逻辑形式上能否做出与潜在观察冲突、愿冒被经验反驳（modus tollens）风险的可证伪预言。",
+          "workIds": [
+            "popper:work:logic-scientific-discovery",
+            "popper:work:conjectures-refutations"
+          ]
+        },
+        {
+          "id": "popper:theme:empirical-basis",
+          "title": "基础陈述约定性、“弗里斯三难”与确证度",
+          "guide": "针对经验基础的致命发问：充当理论反驳裁判的“基础陈述”（描述某时空区域可观察事件的单称存在句）本身如何成立？感官直觉心理体验只能激励人而绝不能逻辑证明陈述（反驳心理主义），唯有靠研究共同体经由公共实验程序**暂时约定接受**、同时永远敞开供后人随时继续复检（化解独断—倒退—心理主义的“弗里斯三难”）。经受最严酷险峻考验却未被击倒的假说并非更“可归纳为真”，而是获得高“确证度”（Bewährung）。",
           "workIds": [
             "popper:work:logic-scientific-discovery",
             "popper:work:conjectures-refutations"
@@ -16256,8 +17005,8 @@ window.philosophyAtlasData = {
         },
         {
           "id": "popper:theme:critical-rationalism",
-          "title": "猜想与反驳、进化认识论",
-          "guide": "知识增长遵循从问题出发、提出大胆猜想并接受严酷批判检验的试错模式；真理是科学不断逼近的调节性理想，但任何理论永远只是暂时的猜想。",
+          "title": "猜想与反驳、逼真度与“世界 3”进化认识论",
+          "guide": "以达尔文试错淘汰模型重绘科学演化图式 `P1 → TT → EE → P2`（遭遇问题→大胆试探性猜想→严酷批判排除错误→诞生更深问题），在《猜想与反驳》借塔斯基符合论建构客观“逼真度”（verisimilitude）标尺；并在《客观知识》驳斥被动吸收感觉的“水桶理论”，建立独立于物理世界（世界 1）与主观心理世界（世界 2）的客观思想产品实在域——“世界 3”（科学问题、理论和批判论证）。",
           "workIds": [
             "popper:work:conjectures-refutations",
             "popper:work:objective-knowledge"
@@ -16265,82 +17014,449 @@ window.philosophyAtlasData = {
         },
         {
           "id": "popper:theme:open-society",
-          "title": "批判历史决定论与开放社会",
-          "guide": "由于未来知识增长不可预知，不存在必然的历史铁律；乌托邦整体工程容易滑向极权，理性政治应采取允许纠错与和平更替统治者的“零星社会工程”。",
+          "title": "批判历史决定论、“零星社会工程”与开放社会防错",
+          "guide": "把科学哲学可错论贯彻到政治制度设计：在逻辑上证明“人类未来科学知识增长原则上不可事前预知”，从而一举摧毁宣称掌握人类社会必然铁律的“历史决定论”。严厉批判柏拉图理想国、黑格尔国家神学与决定论倾向的整体乌托邦蓝图必然沦为暴政，提出政治核心问题不是“谁该掌权”，而是“怎样建立制度使得不称职统治者无需流血即可和平被选票撤换”，并以可测量可撤回的“零星社会工程”减除现实痛苦。",
           "workIds": [
             "popper:work:open-society",
             "popper:work:poverty-historicism"
           ]
         }
       ],
+      "themeRelations": [
+        {
+          "from": "popper:theme:falsificationism",
+          "to": "popper:theme:empirical-basis",
+          "label": "地基防滑",
+          "note": "宣称全称规律要被单称基础陈述反驳后，立刻面临“基础陈述自己凭什么不算死板教条或心理主观印象”之拷问；“弗里斯三难”的常规约定解法保障了整个证伪工程的可检验性与开放性。"
+        },
+        {
+          "from": "popper:theme:falsificationism",
+          "to": "popper:theme:critical-rationalism",
+          "label": "演化展开",
+          "note": "可证伪主义并非只做静态划界刀片；它要求不断抛弃被反驳的旧假说而提出信息量更大、风险更高的新猜想，从而生成从“水桶论”到“探照灯与世界 3”的动态增长模型。"
+        },
+        {
+          "from": "popper:theme:falsificationism",
+          "to": "popper:theme:open-society",
+          "label": "政治同构",
+          "note": "正如科学绝对容不得特设免疫护身符，“开放社会”与民主机制本质上就是把批判试错法写进宪制——废除绝对真理权威独占，以和平纠错和公共批判取代暴力清洗。"
+        },
+        {
+          "from": "popper:theme:critical-rationalism",
+          "to": "popper:theme:open-society",
+          "label": "驳预言基石",
+          "note": "知识增长与问题突破本质上具有创造性不可预测性，这一认识论铁则直接堵死了柏拉图、黑格尔与历史决定论企图提前设计全盘历史终局蓝图的理论合法性。"
+        }
+      ],
       "works": [
         {
           "id": "popper:work:logic-scientific-discovery",
           "title": "科学发现的逻辑",
-          "aliases": [],
+          "aliases": [
+            "研究的逻辑",
+            "Logik der Forschung",
+            "The Logic of Scientific Discovery",
+            "LScD"
+          ],
           "year": "1934/1959",
           "maturity": "deep",
-          "description": "批判维也纳学派的归纳证实原则，系统建立演绎检验法与可证伪性（falsifiability）科学划界标准。",
-          "catalog": "https://plato.stanford.edu/entries/popper/",
-          "readingNote": null,
+          "description": "二十世纪科学哲学最具革命性的经典之一（1934 年德文原名《研究的逻辑》，1959 年波普尔亲译增订为英文《科学发现的逻辑》）。全面清算维也纳学派归纳证实与“意义/无意义”教条，依托逻辑不对称性立起可证伪性划界基准、以常规约定决断破解经验基础“弗里斯三难”，并以非归纳的“确证度”取代概率确认论。",
+          "edition": "十章 §§1–85 + 1959 年英文版附录 *i–*xii（Routledge Classics 重印）",
+          "source": "https://plato.stanford.edu/entries/popper/",
+          "catalog": "https://plato.stanford.edu/entries/pseudo-science/",
+          "readingNote": {
+            "title": "全书导读：为什么说“维也纳学派的批判者”最终成了逻辑经验主义最著名的“葬送者”？",
+            "summary": "石里克与卡尔纳普一度把波普尔当成“逻辑实证主义内部讨论验证规则的朋友”，实则全书从第 1 节起就在彻底拆除整座经验归纳与语义清除大厦。",
+            "location": "LScD Chs. 1–10 (§§1–85)",
+            "closeReading": "阅读《科学发现的逻辑》须牢记其严密的反康德兼反实证主义结构：第 1 章确立“两项基本难题”（休谟归纳难题与康德划界难题）并证明归纳哪怕靠概率算也是零（第 8 章 §§79–81 继续展开）；第 3–4 章解剖“全称科学陈述禁止某些观察态”的逻辑结构，正式给出潜在证伪者定义；第 5 章以“在沼泽地上打木桩”喻绝妙化解实验观察句本身不确定的“弗里斯三难”；第 6 章定量定义可检验度/经验内容；第 10 章确立非归纳的“确证度”（corroboration）。后世对“迪昂—蒯因整体论击穿朴素证伪”（单一假说从未独自面临实验反驳）的挑战亦必须对照 §§18–22 阅读。",
+            "sources": [
+              {
+                "label": "SEP · Karl Popper §3–6",
+                "url": "https://plato.stanford.edu/entries/popper/"
+              },
+              {
+                "label": "SEP · Science and Pseudo-Science",
+                "url": "https://plato.stanford.edu/entries/pseudo-science/"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "popper:work:logic-scientific-discovery:sec:demarcation",
               "kind": "chapter",
-              "name": "归纳问题与可证伪性划界",
-              "title": "《科学发现的逻辑》归纳问题与可证伪性划界",
-              "location": "第1章 §§1–6",
-              "text": "波普尔指出经验科学陈述与逻辑重言式或形而上学之根本区别，在于经验体系必须有可能被经验证据所反驳；不可反驳并非理论的优点，而是其脱离科学检验的缺陷。",
+              "name": "第 1、4 章 §§1–6, 19–24·拒绝归纳、划界难题与可证伪性不对称",
+              "title": "《科学发现的逻辑》第 1、4 章 §§1–6, 19–24·拒绝归纳、划界难题与可证伪性不对称",
+              "location": "LScD Ch. 1 §§1–6; Ch. 4 §§19–24",
+              "text": "第 1 节断然宣布**休谟归纳怀疑论无可辩驳**：无论观察过多少只白天鹅，从单称事实永远演绎不出“凡天鹅皆白”，任何求助“归纳原则”或高概率归纳逻辑的做法要么陷入无穷倒退、要么走回康德先天综合（§§1–2）。紧接第 4 节一刀切断维也纳学派把“经验可证实性”等同于“有意义”的教条——波普尔强调大量形而上学思辨（如古代原子论）在科学史上曾极富启发意义绝非“无意义胡话”；真正的问题是如何将**经验科学**从数学逻辑重言式与伪科学、形而上学中**划界（demarcation）**！第 6 节与第 4 章（§§19–24）给出核心破解：证实与证伪之间存在绝对的**逻辑不对称性**——再多肯定例证不能证实全称律，可只要有一只经复核的单称黑天鹅（即一个合法**潜在证伪者** potential falsifier）便能依 `modus tollens` 逻辑推翻它！凡靠特设条文封死一切反驳通道的理论（§20 批判惯例主义策略），越“百毒不侵”就越丧失经验科学资格。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/popper/",
+              "readingNote": {
+                "title": "精读要点：遭遇“迪昂—蒯因整体论”之后，波普尔早已在 §§18–22 防过的“特设性免疫”防线是否依然失守？",
+                "summary": "批评者常指责波普尔没看清“实验否定一个预测时，我们总能改掉辅助假说或仪器参数而非抛弃核心定律”——其实波普尔早在第 4 章 §§18–22 就正面反击了彭加勒惯例主义！",
+                "location": "LScD §§1–6, §§18–24（重点 §6 划界 & §§19–20 驳惯例主义）",
+                "closeReading": "对照维也纳学派、蒯因和拉卡托斯精读这两章最见功力：1）波普尔区分了**逻辑可证伪性**（理论与哪些观察相悖）与**方法论决定**（科学家绝不能靠任意追加不产生任何新可检验预言的“特设辅助假说” ad hoc hypotheses 来替摇摇欲坠的理论续命，§20）；2）但库恩、普特南和拉卡托斯（1970/1974）进一步指出，真实科学史里“辅助假说与核心理论”在全称观测前根本不可拆，而且牛顿引力学说面对天王星轨反常恰恰靠追加一颗当时“尚未看到的新行星”辅助假说赢得了史上最大胜利（非特设且预言了海王星）——从而催生了拉卡托斯的精致证伪主义（唯有产生新预言的辅助修正才属进步纲领）。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Popper §3 & §12",
+                    "url": "https://plato.stanford.edu/entries/popper/"
+                  },
+                  {
+                    "label": "SEP · The Problem of Induction",
+                    "url": "https://plato.stanford.edu/entries/induction-problem/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "popper:work:logic-scientific-discovery:sec:empirical-basis-fries",
+              "kind": "chapter",
+              "name": "第 5 章 §§25–30·基础陈述约定性、“弗里斯三难”消解与科学客观性",
+              "title": "《科学发现的逻辑》第 5 章 §§25–30·基础陈述约定性、“弗里斯三难”消解与科学客观性",
+              "location": "LScD Ch. 5 §§25–30（重点 §25, §§28–30）",
+              "text": "第 5 章直面曾长期困住经验论的最大难关：**如果全称理论全凭“观察基础陈述”来检验，那“基础陈述”自己难道不是早就被理论污染的吗？**第 25 节首先坚决否定“心理主义”或记录句基础主义（哪怕石里克式的“我此刻看见一片红斑”个人私密感觉体验，在因果上诚然促使科学家拍板，但在逻辑上感官感受绝无力证明任何句子——“陈述只能由陈述来逻辑证成，正如无法用拍桌子证明真假！”）。第 29 节直接请出德国哲学家雅各布·弗里斯的**弗里斯三难**（一切求证必坠入：教条独断、无限倒退、或诉诸主观心理直觉经验）。波普尔给出绝妙突破：**基础陈述（§§28–30）是描写某时空点存在可观测量变事件的单称存在句，它们最终是通过科研共同体按规范程序做出的“方法论约定决断（decision/convention）”暂行接纳的——好比法庭陪审团按证据程序商议裁定“某事实成立”**！只要这组“在沼泽地上打下的木桩”随时允许任何持疑者重新下桩深挖检测，便既摆脱了不可靠心理主义，又摆脱了盲目教条主义。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/popper/",
+              "readingNote": {
+                "title": "精读要点：“在沼泽地上打木桩”（§30）与“陪审团裁决”（§29）——波普尔竟然也是一种常规约定主义者吗？",
+                "summary": "许多学者惊讶发现：波普尔反对对高深“全称理论”搞约定论保护（驳彭加勒），却在最底层的“单称实验事实基础陈述”处反过来引入了共同体约定决断！",
+                "location": "LScD Ch. 5 §§25–30（沼泽木桩喻 §30；弗里斯三难 §29）",
+                "closeReading": "这一章颠覆了人们对波普尔是“天真经验事实主义者”的刻板印象：1）早在 1934 年波普尔就比汉森与库恩更早宣布**根本不存在无理论渗透的纯洁观察语句**（甚至“这里有一杯水”就已经预设了液体与玻璃的普遍规律行为预期，§25 附录及 §30）；2）正因如此，实验结果本身既不被“绝对感官直观证明”，也不固定不变——第 30 节末尾留下科学哲学最动人的画面：“科学的经验基础并没有任何‘绝对’可言……就像在沼泽地上建造大楼，人们把木桩往下打进足够撑住眼下建筑、暂时不再下沉的深度就停下来，直到有天需求更深时再接着往下打。”然而拉卡托斯后来也犀利追问：如果连“黑天鹅”是否真的算黑天鹅也要靠科学家商量决定，究竟如何防范科学界像陪审团受偏见操纵那样作出集体误判？",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Popper §4",
+                    "url": "https://plato.stanford.edu/entries/popper/"
+                  },
+                  {
+                    "label": "SEP · Scientific Method",
+                    "url": "https://plato.stanford.edu/entries/scientific-method/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "popper:work:logic-scientific-discovery:sec:corroboration-tests",
+              "kind": "chapter",
+              "name": "第 6、10 章 §§31–40, §§79–85·可检验度、严酷检验与“确证度”（Bewährung）",
+              "title": "《科学发现的逻辑》第 6、10 章 §§31–40, §§79–85·可检验度、严酷检验与“确证度”（Bewährung）",
+              "location": "LScD Ch. 6 §§31–40; Ch. 10 §§79–85",
+              "text": "第 6 章从逻辑反面精准定义何谓理论更伟大：一个理论的**经验信息内容（empirical content）**及其**可检验度/可证伪度**，等于它所禁止的潜在证伪者集合大小！这意味着“所有行星绕日走椭圆”（相比“走闭合轨道”）禁止了圆和抛物线以外的绝大多数轨迹——它越敢大胆把话说死、越容易在稍微失准时被一击毙命，其可检验度与科学价值反而越高（反之高概率重言式禁止得最少、最无信息量！）。第 10 章（§§79–85）据此解决“既然所有科学理论永远不可证实且概率均为零，我们凭什么合理偏好广义相对论而非占星胡说？”的实践难题：波普尔严格区分“确认/概率（confirmation / probability）”与**确证度（corroboration, Bewährung）**（§82）。确证度绝不是预示未来成功的归纳概率评分，而是**一份纯属过往历史成绩单**：记录一个理论承受了多么严酷险峻、原先看来极不可能兑现的生死考验（如爱因斯坦冒险预测远方星光在太阳附近精确偏折）而尚未被击倒。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/popper/",
+              "readingNote": {
+                "title": "精读要点：普特南（Hilary Putnam）1974 年“桥梁修筑悖论”如何直击波普尔“确证度不预测未来”软肋？",
+                "summary": "如果你真心相信高度“确证（corroborated）”的桥梁力学定律不带一丁点未来可靠概率，你凭什么敢放心大步走上根据该定律刚建成的大桥？",
+                "location": "LScD Ch. 6 §§31–40; Ch. 10 §§79–85（重点 §82–83）",
+                "closeReading": "普特南 1974 年名篇《理论的“确证”》（载 Schilpp 编波普尔纪念集）与贝叶斯主义派对第 10 章发起了波普尔生前最难招架的一次攻防：1）**普特南悖论**：假若“牛顿或现代材料学理论享有高确证度”只是一份跟未来毫无瓜葛的纯粹历史成绩单，就像说“这只股票昨天连涨十天”完全不构成今天看涨它的理由一样，那么为什么理性工程师在造桥时选一个“高度确证、还没倒过”的理论而不用一个刚胡编却尚未证伪的荒唐定律呢？波普尔一旦承认选择它因为它是迄今为止受检表现最好的可靠指南，批评者立即指出他等于从后门偷偷请回了一小撮“实用归纳假定”！2）同时不要忽略波普尔反攻贝叶斯学派的王牌（§§80–83）：普遍规律与包含无穷可能性的全称陈述在标准概率论下先验概率必趋近于 0，因此高风险大胆预测在背景知识下恰恰具有极低先验概率——“高确证度 = 高不可几性下经受严酷反驳”。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Popper §6 & §12",
+                    "url": "https://plato.stanford.edu/entries/popper/"
+                  },
+                  {
+                    "label": "SEP · Confirmation",
+                    "url": "https://plato.stanford.edu/entries/confirmation/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "popper:work:open-society",
           "title": "开放社会及其敌人",
-          "aliases": [],
+          "aliases": [
+            "The Open Society and Its Enemies",
+            "OSE"
+          ],
           "year": "1945",
-          "maturity": "guided",
-          "description": "从批判理性主义立场尖锐剖析柏拉图、黑格尔与马克思思想中的整体主义与历史主义倾向，系统论证开放民主社会的制度防错价值。",
+          "maturity": "deep",
+          "description": "波普尔二战流亡新西兰期间发愤著成的政治哲学宏篇（自言乃是贡献给反法西斯战争的智力防线）。系统梳理西方两千年来最隐蔽、最具迷魅力的极权思想根源——“历史决定论”（historicism）与“部落封闭集体主义”，点名直批柏拉图、黑格尔与马克思三位巨擘，正面提出民主的“可废黜防错定义”、消极功利主义与渐进试错的“零星社会工程”。",
+          "edition": "两卷二十五章（Routledge, 1945；Princeton UP 单卷/合卷版）：Vol. I Chs. 1–10 / Vol. II Chs. 11–25",
+          "source": "https://plato.stanford.edu/entries/popper/",
           "catalog": "https://plato.stanford.edu/entries/popper/",
-          "readingNote": null,
-          "sections": []
+          "readingNote": {
+            "title": "全书导读：为什么要严厉点名西方哲坛三巨头，把他们列为“开放社会的敌人”？",
+            "summary": "对柏拉图充满痛惜与惊叹、对黑格尔冷嘲热讽毫不留情、对马克思却抱有深刻道德敬意与方法论批判——两卷文风与学术公允度其实极不相同。",
+            "location": "The Open Society and Its Enemies, Vols. I–II (Chs. 1–25)",
+            "closeReading": "精读两卷必须区分波普尔对待三位批判对象的截然不同笔调与学界毁誉：1）在**卷一《柏拉图的魔咒》**（Chs. 1–10），波普尔一面承认柏拉图天才绝伦，一面尖锐把《理想国》读成出于对雅典民主衰落恐惧而企图用种族优生、审查神话和固定阶层把社会“冻结回部落黄金时代”的封闭蓝图——这引发了古典学界（如列夫·施特劳斯、格雷戈里·弗拉斯托斯）激烈反击；2）在**卷二第 12 章《黑格尔》**，波普尔措辞极其严酷（后世大多黑格尔学者如考夫曼与查尔斯·泰勒批评其歪曲引文、流于战时情绪化攻讦）；3）在**卷二第 13–22 章《马克思》**则大反转——波普尔热烈礼赞马克思出于真诚人道正义感痛击十九世纪放任资本主义惨状（甚至肯定《资本论》比庸俗自由放任论深刻百倍！），唯独坚决否定其“历史必然规律经济决定论”与“全面颠覆一切制度的暴力乌托邦”，这反而成就了一部极见思想对话诚意的自由主义批判。",
+            "sources": [
+              {
+                "label": "SEP · Karl Popper §8–10",
+                "url": "https://plato.stanford.edu/entries/popper/"
+              },
+              {
+                "label": "SEP · Scientific Method",
+                "url": "https://plato.stanford.edu/entries/scientific-method/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "popper:work:open-society:sec:spell-of-plato",
+              "kind": "chapter",
+              "name": "卷一第 1–10 章·《柏拉图的魔咒》：统治权问法批判与“零星社会工程”",
+              "title": "《开放社会及其敌人》卷一第 1–10 章·《柏拉图的魔咒》：统治权问法批判与“零星社会工程”",
+              "location": "OSE Vol. I, Chs. 1–10（重点 Ch. 6 极权正义、Ch. 7 统治原则、Ch. 9 零星工程）",
+              "text": "卷一借赫拉克利特流变恐惧破题，剖析柏拉图面对雅典商业开放社会剧变引发的精神焦虑，如何借助“理念论”制造出一整套拒绝历史变化的政治哲学（第 1–5 章）：在《理想国》中，“正义”被强行等价为“护卫者、辅助者与劳动者三个阶级绝对严守本分、互不越界以维持整体城邦静止稳定”（第 6 章），从而彻底背叛了苏格拉底“人人皆可凭追问理性自觉负道德之责”的个人主义启蒙火种（第 10 章）。第 7 章抛出民主理论史上最精彩的问题倒转：自柏拉图起两千年政治哲学的原罪，就是整天错误发问**“谁应当来统治？”**（贤哲？人民？工人？无论怎么选，万一圣君子孙堕落、人民多数犯糊涂或“主权”自我背叛怎么办？即著名的“主权悖论”！）。波普尔提出根本替换方案：我们应当问**“如何设计政治制度，使得最糟糕、最不称职的统治者也不能造成太大破坏，并且可在不流血的前提下和平撤换？”**第 9 章由此提出**零星社会工程**（piecemeal social engineering，以渐进纠错法减轻贫困失业等具体可识之恶，与“消极功利主义”呼应）来击败先立完美蓝图再狠心清洗人性的**乌托邦整体工程**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/popper/",
+              "readingNote": {
+                "title": "精读要点：从“主权悖论”到“不用开枪就能把坏政府赶下台”——政治版可证伪主义的精髓",
+                "summary": "波普尔把科学哲学中“没有任何权威保证永不犯错”的谦卑防线，直接转译成了衡量民主制度的唯一底线标准。",
+                "location": "OSE Vol. I Chs. 6–10（重点 Ch. 7 民主防错；Ch. 9 乌托邦 vs 零星工程）",
+                "closeReading": "细读卷一第 7 与第 9 章要把“古典学争议”和“政治理论创造”分开看清：1）就柏拉图原典诠释而言，学界（如 Vlastos 与 Bambrough）确有理由反驳波普尔把古代城邦理念硬套现代极权暴政范畴有过度历史时代错置（anachronism），甚至误读了苏格拉底本人的反民主倾向；2）但第 7 章破解的“主权悖论”（如果大多数人民经由民主投票表决建立专制暴政怎么办？——无论把至高主权交给谁都会卡死，故民主不能定义为“多数主权”，只能定义为“提供常规和平撤换统治者的非暴力制度框架”）与第 9 章“最大化幸福是危险口号，最小化可识别苦难才是理性政府底线”的**消极功利主义（negative utilitarianism）**，在当代自由主义政治哲学史上立下了不可磨灭的路标。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Popper §8",
+                    "url": "https://plato.stanford.edu/entries/popper/"
+                  },
+                  {
+                    "label": "SEP · Plato",
+                    "url": "https://plato.stanford.edu/entries/plato/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "popper:work:open-society:sec:hegel-prophecy",
+              "kind": "chapter",
+              "name": "卷二第 11–12 章·《预言的高潮》：批判黑格尔国家神化与辨证法“新部落主义”",
+              "title": "《开放社会及其敌人》卷二第 11–12 章·《预言的高潮》：批判黑格尔国家神化与辨证法“新部落主义”",
+              "location": "OSE Vol. II, Chs. 11–12",
+              "text": "从第 11 章追溯亚里士多德本质主义如何在经院与德国浪漫派手里膨胀为历史目的论后，第 12 章对黑格尔发起集中炮火（甚至直接引用叔本华对黑格尔晦涩文风的辛辣讽刺）。波普尔指认黑格尔在《法哲学原理》与历史哲学中借助三项极度危险的思想魔术复活了“封闭部落主义”：（1）把原本属于逻辑或伦理辩护的“理性的东西就是现实的”偷换成对当下既成强权的盲目崇拜，将民族国家捧为至高无上的“地上的神”；**世界历史变成了世界法庭**——换言之，“强权即公理，胜利即道德”；（2）以正反合辩证法公然容许“矛盾合法存在”，一旦废除逻辑不矛盾律，一切理性批判武器即刻失效，使“神谕式哲学（oracular philosophy）”免于任何可检验反驳；（3）以民族精神集体主体吞没康德所捍卫的个体道德良知与世界公民永久和平理想，进而为近代民族主义与国家集权奠定意识形态基石。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/popper/",
+              "readingNote": {
+                "title": "精读要点：黑格尔学界（考夫曼/泰勒）怎样拆穿波普尔第 12 章的“二手引文硬伤”，又如何重审其真正靶子？",
+                "summary": "尽管后世几乎一致指出波普尔误解了“现实性（Wirklichkeit）”在黑格尔逻辑学中的规范含义并偏信极端保守派二手材料，他对“辩证法自我免疫与国家神圣化”之警觉仍值得警惕。",
+                "location": "OSE Vol. II Ch. 12（对照黑格尔《法哲学原理》序言与 §§257–360）",
+                "closeReading": "精读第 12 章正是训练批判性学术判断力的绝佳现场：1）瓦尔特·考夫曼在《从莎士比亚到存在主义》（1959）一文逐条核查波普尔引文，揭露他大量抄自赫勒（Heller）二手极右选段、断章取义（黑格尔明明在《法哲学原理》明确要求法治、陪审团公开审判、新闻自由与犹太人平权，并坚决反对纯粹暴力即正义，“现实”指符合理性必然的合宪制国家而非随便哪个暴君警察政权！）；2）尽管如此，波普尔在同一章及《什么是辩证法？》中从科学哲学视角提出的尖锐逻辑警告——一旦允许把任何批判反例都宣布成“更高层辩证综合的必然正反环节”，一套话语体系就彻底丧失了被经验事实纠错的能力——依然切中了无数后世教条哲学的要害。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Popper §8",
+                    "url": "https://plato.stanford.edu/entries/popper/"
+                  },
+                  {
+                    "label": "SEP · G. W. F. Hegel",
+                    "url": "https://plato.stanford.edu/entries/hegel/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "popper:work:open-society:sec:marx-open-society",
+              "kind": "chapter",
+              "name": "卷二第 13–25 章·检审马克思经济历史决定论与开放社会的法治纠错",
+              "title": "《开放社会及其敌人》卷二第 13–25 章·检审马克思经济历史决定论与开放社会的法治纠错",
+              "location": "OSE Vol. II, Chs. 13–25（重点 Chs. 13–14, 18–22, 25）",
+              "text": "占全卷近半篇幅的马克思分析（第 13–22 章）展现罕见的坦诚与深度：第 13–14 章热忱肯定马克思反对心理还原主义的“社会学自主性”、揭示经济条件重要性的洞察以及为受苦童工和底层劳工呼吁的道德赤诚；但紧接在第 15–21 章以科学方法论逐条拆解所谓**经济历史决定论**：（1）混淆**科学有条件预言**（“如果条件 A 且受律制约，则发生 B”）与无条件**历史大预言（prophecy）**（断言资本主义必按唯一铁律崩塌为无产阶级专政——恰如《历史决定论的贫困》所证，人类未来技术创新和思想突破不可预知，长远社会轨迹不存在单向铁律）；（2）揭露“经济基础唯独决定政治法律上层建筑”的低估民主政治权力的**无力主义谬误**：事实证明，20 世纪民主法治干预（工会抗争、反垄断法、累进税制与失业社会保障）已经实质驯服了马克思当年痛批的原始“放任自由主义”恶果！第 23–25 章清算曼海姆“知识社会学”相对主义，最终宣示“历史本身没有任何预设意义，赋予历史以意义的正是选择开放与责任的我们自己”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/popper/",
+              "readingNote": {
+                "title": "精读要点：从“早期马克思理论确有可证伪预言却被历史证伪”到“后期庸俗教条转入免疫模式”",
+                "summary": "为什么波普尔后来在《猜想与反驳》中把马克思主义与爱因斯坦相对论分开对待？核心正在于早期预言落空后后继者采取了“特设免疫转弯”！",
+                "location": "OSE Vol. II Chs. 13–25（重点 Chs. 14, 17–21, 25）",
+                "closeReading": "把 OSE 卷二 Chs. 13–22 与《猜想与反驳》Ch. 1 并读，能彻底解开一个常被混淆的问题：1）波普尔从不认为马克思当年写《资本论》时是“毫无经验内容的占星神棍”——相反，马克思确确实实做出了几条极勇敢、极具体、完全可检验的经济危机与中间阶层消亡预言，所以马克思主义起初**本来是可检验的科学假说**！只是当 19 世纪末西方民主福利改良与中产阶级兴起实际上**证伪**了那些早期预言后，教条追随者没有诚实放弃历史铁律，反而不断追加特设补丁解释一切反常（无论工人变穷还是工人变富都被说成辩证预兆）；2）同时第 17 章波普尔论证“法治政治权力的干预原则上能遏制经济暴政（因此完全不必用一场毁灭自由宪政的整体暴力革命来消除剥削）”，这一主张直接为战后欧洲社会民主主义法治国家提供了核心哲学支撑。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Popper §8–10",
+                    "url": "https://plato.stanford.edu/entries/popper/"
+                  },
+                  {
+                    "label": "SEP · Karl Marx",
+                    "url": "https://plato.stanford.edu/entries/marx/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "popper:work:poverty-historicism",
           "title": "历史决定论的贫困",
-          "aliases": [],
+          "aliases": [
+            "The Poverty of Historicism"
+          ],
           "year": "1957",
           "maturity": "guided",
-          "description": "从逻辑上反驳预测人类历史必然规律的“历史决定论”，提出以渐进试错的零星社会工程取代整体乌托邦改造。",
-          "catalog": "https://plato.stanford.edu/entries/popper/",
+          "description": "《开放社会及其敌人》的方法论姊妹篇（1944–1945 年先行分期连载，1957 年修订成书献给“牺牲于法西斯与极权主义荒谬必然律下的千百万受难者”）。开卷五步逻辑反证彻底击垮任何历史预测规律学说：因为人类历史进程受未来知识增长深刻塑造，而我们绝无可能用理性或科学方法提前预测未来知识本身之诞生——所以绝不可能存在预测未来历史进程的科学。",
+          "edition": "四编 §§1–33（Routledge, 1957；1944/1945 Economica 连载版）",
+          "source": "https://plato.stanford.edu/entries/popper/",
+          "catalog": "https://plato.stanford.edu/entries/scientific-method/",
           "readingNote": null,
           "sections": []
         },
         {
           "id": "popper:work:conjectures-refutations",
           "title": "猜想与反驳",
-          "aliases": [],
+          "aliases": [
+            "猜想与反驳：科学知识的增长",
+            "Conjectures and Refutations",
+            "CR"
+          ],
           "year": "1963",
-          "maturity": "guided",
-          "description": "收录波普尔关于科学划界、批判传统与知识增长的代表性演讲与论文，清晰展示试错法如何贯通科学与哲学史。",
-          "source": "https://www.inf.fu-berlin.de/lehre/WS05/19616-K/materials/PopperScience.pdf",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "二十世纪认识论与科学史方法论中极具感染力的经典论文集（献给哈耶克）。全书贯通古希腊前苏格拉底批判传统、康德宇宙论与当代物理，不仅包含以 1919 年爱丁顿日食检验一举成名的第 1 章《科学：猜想与反驳》，更于第 3 章批驳工具主义、于第 10 章借助塔斯基语义真理论定义衡量理论接近真理程度的“逼真度”（verisimilitude）。",
+          "edition": "二十章分两部（Routledge, 1963）：重点 Ch. 1, Ch. 3, Ch. 7, Ch. 10",
+          "source": "https://plato.stanford.edu/entries/pseudo-science/",
+          "catalog": "https://plato.stanford.edu/entries/popper/",
+          "readingNote": {
+            "title": "全书导读：为什么前苏格拉底米利都学派与爱因斯坦共有同一颗批判理性火种？",
+            "summary": "波普尔把科学理性起源一路追回泰勒斯与阿那克西曼德——老师第一次鼓励弟子反驳自己，而非像宗教教团那样只许照本背诵，人类批判传统于此诞生！",
+            "location": "Conjectures and Refutations (1963), Chs. 1, 3, 5, 7, 10",
+            "closeReading": "这部文集最鲜明地呈现了波普尔“从科学划界升华为普遍人类批判精神”的思想飞跃：第 1 章现身说法追忆 1919 年维也纳青春岁月里爱丁顿日食照片如何震撼他看透“解释一切”与“甘冒证伪风险”的天壤之别；第 3 章《关于人类知识的三种观点》一边驳斥追求“终极本质定义”的本质主义，一边反击把科学理论贬为纯计算便利黑箱的工具主义（如贝克莱、马赫和早年哥本哈根极端诠释），悍然捍卫科学理论试图如实揭示深层实体结构的**批判实在论**；第 5 章《回到前苏格拉底》重铸自由讨论的理性谱系；第 10 章则试图以塔斯基真理论解决“连错过的旧理论，有的也比别的错理论更接近真理”的逼真度难题。",
+            "sources": [
+              {
+                "label": "SEP · Karl Popper §3 & §5–6",
+                "url": "https://plato.stanford.edu/entries/popper/"
+              },
+              {
+                "label": "SEP · Science and Pseudo-Science",
+                "url": "https://plato.stanford.edu/entries/pseudo-science/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "popper:work:conjectures-refutations:sec:science-pseudo-science",
+              "kind": "chapter",
+              "name": "第 1 章《科学：猜想与反驳》·爱因斯坦冒险预言 vs 免疫策略",
+              "title": "《猜想与反驳》第 1 章《科学：猜想与反驳》·爱因斯坦冒险预言 vs 免疫策略",
+              "location": "CR Ch. 1 (orig. 1953 Cambridge Lecture, pub. 1963), pp. 33–65",
+              "text": "以 1919 年维也纳的亲身经历引出划界问题最生动鲜明的对比：阿德勒个体心理学与弗洛伊德精神分析仿佛永远“被每一宗临床案例所证实”——无论某人推落幼童（因压抑自卑感）还是跃入河中舍身救童（因升华克服自卑感），两套相反行为统统恰好证明同一套理论！反之，1919 年爱丁顿率队赴非洲测定日食星光偏折时，**爱因斯坦冒着理论瞬间破产的巨大风险提前锁定了精确数值**——一旦偏折观测不到预言弧度，广义相对论就宣告阵亡！波普尔据此凝练划界七条纲领：很容易找到几乎任何理论的“证实”，真正算数的是作为**冒风险预言结果的严格检验**；一种不能被任何可设想事态所反驳的理论是非科学的，而**“不可反驳性并非理论的美德，恰恰是它的恶习”**（p. 36）。同时正面改造休谟心理习惯论：并非人类在重复十遍后被动养成机械习惯，而是生物从胚胎起就带着主动的**内在试探期望（dogmatic expectation）**去迎向环境，只是经受“试错反驳”撞痛后才被迫调整！",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/pseudo-science/",
+              "readingNote": {
+                "title": "精读要点：从“救人还是推人入水都能解释”剖析不可证伪性——精神分析真是波普尔说的那样无科学资格吗？",
+                "summary": "格林鲍姆（Adolf Grünbaum）等后世哲学家强力为弗洛伊德辩护：精神分析其实也做过大量具体临床病因预言并且后来确实遭实证研究证伪！",
+                "location": "CR Ch. 1, pp. 33–65",
+                "closeReading": "精读 Ch. 1 的经典名段不能盲从波普尔的自述例证而忽略科学哲学界五十年的精确校勘：1）阿道夫·格林鲍姆（1984《精神分析的基础》）有力证明弗洛伊德其实提出过诸多极具体的可证伪因果假说（如妄想狂必源出压抑同性欲望等），后来确实被流行病学实验推翻了——错不在理论本身“绝对不能证伪”，而在部分追随者抗拒检验或“安慰剂暗示污染”；2）然而即便例证上对阿德勒/弗洛伊德略有漫画化，波普尔在第 1 章揭示的心理学与认识论反转依然无比深刻——**观察永远是浸透了期望与先入之见的探索活动，不存在无前提的纯白板被动归纳**。",
+                "sources": [
+                  {
+                    "label": "SEP · Science and Pseudo-Science §4",
+                    "url": "https://plato.stanford.edu/entries/pseudo-science/"
+                  },
+                  {
+                    "label": "SEP · Karl Popper §3",
+                    "url": "https://plato.stanford.edu/entries/popper/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "popper:work:conjectures-refutations:sec:truth-verisimilitude",
+              "kind": "chapter",
+              "name": "第 3、10 章·驳工具主义、塔斯基真理观与“逼真度”困难",
+              "title": "《猜想与反驳》第 3、10 章·驳工具主义、塔斯基真理观与“逼真度”困难",
+              "location": "CR Ch. 3 (pp. 97–119) & Ch. 10 (pp. 215–250)",
+              "text": "第 3 章《关于人类知识的三种观点》展开科学实在论攻防：反驳从亚里士多德至天主教审判官贝拉明直到近代哥本哈根学派极端的**工具主义**（把理论贬低为毫无真假可言的单纯运算算盘/预测工具），指出工具主义根本解释不了为什么理论必须经受严酷反证检验（一把锤子只有好用不好用、坏了就修，根本无所谓被反证“击毁”！）。然而既然人类永远不能证实自己手头的最佳科学理论绝对为真，我们如何严谨谈论“爱因斯坦比牛顿、牛顿比开普勒更接近真理”？第 10 章《真理、合理性与科学知识的增长》首先盛赞塔斯基（Alfred Tarski）以严格形式语义重建了**真理符合论**（“‘雪是白的’为真当且仅当雪是白的”），摆脱了“没法知道自己掌握真理、所以干脆否认真理客观存在”的相对主义泥潭；继而正式构造定量的**逼真度（verisimilitude）**定义：若理论 B 比竞争理论 A 蕴含更多真推论（真内容）且只蕴含更少或相等的假推论（假内容），则 B 比 A 更逼近真理。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/popper/",
+              "readingNote": {
+                "title": "精读要点：蒂奇与米勒 1974 年证明“波普尔的逼真度公式对任何错误理论一律失灵”之逻辑震动",
+                "summary": "这是一个令波普尔公开认输的数学惊雷：只要两个理论中哪怕各含有一句错话，按波普尔第 10 章的集合包含定义，它们之间居然谁也绝不可能比谁更“逼真”！",
+                "location": "CR Ch. 10, pp. 215–250（并参 OK 1972/1979 修订附录）",
+                "closeReading": "这是现代科学哲学形式化最著名的自我修正案例（Tichý–Miller 定理，1974）：1）假定理论 A（牛顿力学）与理论 B（开普勒）都不是百分百完美真理（即二者假内容皆非空）；蒂奇（Pavel Tichý）与大卫·米勒（David Miller）用极初等的逻辑推导冷酷证明：只要 B 多推出了一句新真话 p，拿这句真话 `p` 合取上 B 原来那句假话 `f`，就会立刻生出一条新假话 `p ∧ f` 归入 B 的假内容里——而 `p ∧ f` 并不属于 A，于是 B 永远无法同时满足“真内容更多、假内容更少或相等”！2）波普尔坦率承认初版定义失败，但绝不放弃“牛顿和开普勒都是逼近客观事实真理之途中不断改进的近似”，从而激发当代哲学界借助“真相似性（truthlikeness）距离度量”重铸现代逼真度理论。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Popper §6",
+                    "url": "https://plato.stanford.edu/entries/popper/"
+                  },
+                  {
+                    "label": "SEP · Scientific Progress",
+                    "url": "https://plato.stanford.edu/entries/scientific-progress/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "popper:work:objective-knowledge",
           "title": "客观知识",
-          "aliases": [],
+          "aliases": [
+            "客观知识：一个进化论的研究",
+            "Objective Knowledge: An Evolutionary Approach",
+            "OK"
+          ],
           "year": "1972",
-          "maturity": "guided",
-          "description": "提出“三个世界”理论（物理世界、主观心理世界与包含理论、问题和艺术品的客观知识世界 3），发展进化认识论。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "波普尔晚年将可证伪主义、进化生物学与多元实在论融为一炉的集大成之作（1979 年增订版）。开卷第 1–2 章宣称彻底解决休谟难题、猛烈批判从洛克到逻辑实证主义的“心灵水桶理论”；第 3–4 章震撼提出“没有认识主体的认识论”与著名的**世界 1—世界 2—世界 3**交互实在论本体图景。",
+          "edition": "九章及附录（Oxford UP, 1972; rev. ed. 1979）：重点 Chs. 1–4, App. 1",
+          "source": "https://plato.stanford.edu/entries/popper/",
+          "catalog": "https://plato.stanford.edu/entries/induction-problem/",
+          "readingNote": {
+            "title": "全书导读：从“传统内省认识论（世界 2）”转向“图书馆、科学问题与论证（世界 3）”",
+            "summary": "传统哲学家从笛卡尔、洛克到罗素，总爱盯着“个人头脑内我凭什么相信某个信念”；波普尔反手将其踢回世界 2 心理学，宣告客观认识论属于自主的世界 3！",
+            "location": "Objective Knowledge (1972/1979), Chs. 1–4 & Appendix",
+            "closeReading": "在晚年《客观知识》里，波普尔完成了一项与早期弗雷格“第三领域”遥相呼应的惊人转向：如果一本包含全部对数表与科学定律的百科全书留在废墟中而地球所有有意识心灵瞬间消失，一旦未来外星学者破译文字，里面蕴含的问题、矛盾与未发现定理（如素数无穷多的非预期推论）早已客观存在于世！“世界 3”虽由人类心灵发明（不同于柏拉图永恒先天理念），一旦诞生便获得独立自主性与未被发明者察觉的逻辑后果，并借助人类理解世界 3 反过来实质塑造物理世界（世界 1，如核电站和飞机图纸）。",
+            "sources": [
+              {
+                "label": "SEP · Karl Popper §5 & §7",
+                "url": "https://plato.stanford.edu/entries/popper/"
+              },
+              {
+                "label": "SEP · The Problem of Induction",
+                "url": "https://plato.stanford.edu/entries/induction-problem/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "popper:work:objective-knowledge:sec:bucket-searchlight-induction",
+              "kind": "chapter",
+              "name": "第 1、2 章及附录·批“心灵水桶论”、“探照灯理论”与进化解决休谟难题",
+              "title": "《客观知识》第 1、2 章及附录·批“心灵水桶论”、“探照灯理论”与进化解决休谟难题",
+              "location": "OK Chs. 1–2 & Appendix (1972)",
+              "text": "第 1 章对**休谟难题**作最终极清晰的剖析，严格区分“逻辑问题”（全称律能否被过去观察演绎或归纳证成？绝对不能！）与“心理学问题”（人为什么依然依赖预期规律生活？）。驳斥从洛克白板到现代实证主义共有的**心灵水桶理论（bucket theory of the mind）**——该幻想以为心灵就像一只倒置敞开的水桶，只需被动等着外部感觉滴雨般落进来再自动沉淀归纳成一般规律。波普尔代之以康德式却可错化改造的**探照灯理论（searchlight theory）**：无论单细胞阿米巴虫还是爱因斯坦，有机体从诞生的第一秒就打着与生俱来的预期与假设“探照灯”扫描环境——“阿米巴虫与爱因斯坦遵循同一演化模式 `P1 → TT → EE → P2`”，区别唯独在于阿米巴虫犯错时随自己的错误假说一并死去，而人类科学家学会把自己的猜想写到纸上（世界 3），“让假说替自己去死”！",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/induction-problem/",
+              "readingNote": {
+                "title": "精读要点：“让我们的假说替我们去死！”——波普尔怎样将康德先验论达尔文主义化？",
+                "summary": "休谟说“习惯是心理联想”；康德说“心灵自带先天先验结构”；波普尔则说“99% 的预期确实像康德一样是先天内生（先于个体经验），却在物种演化与批判中随时可被淘汰修正”！",
+                "location": "OK Ch. 1 (pp. 1–31), Ch. 2 (pp. 61–70) & Appendix (pp. 341–361)",
+                "closeReading": "精读《客观知识》前两章揭示波普尔晚年与坎贝尔（Donald T. Campbell）共同开创的**进化认识论（Evolutionary Epistemology）**精髓：1）解决康德“先天却非绝不犯错”之矛盾：个体出生时自带的感官倾向与空间期待对个体而言是“先验的（a priori）”，因为早在个体接触任何体验前就由基因编码好了；但对整个生命演化史而言，这些倾向恰恰是无数亿万年自然试错筛选沉淀下来的后天“暂时胜利者”，绝不享有康德宣称的逻辑必然无误性；2）在理性偏好与实践行动问题（“明天太阳升起吗？我应当买哪张安全机票？”）上，第 1 章明确区分了“理论偏好（选择迄今经最严峻反驳仍屹立的假说作为最可批判讨论之方案）”与盲信确证。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Popper §5 & §9",
+                    "url": "https://plato.stanford.edu/entries/popper/"
+                  },
+                  {
+                    "label": "SEP · The Problem of Induction",
+                    "url": "https://plato.stanford.edu/entries/induction-problem/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "popper:work:objective-knowledge:sec:three-worlds",
+              "kind": "chapter",
+              "name": "第 3、4 章·“没有认识主体的认识论”与世界 1–2–3 交互实在论",
+              "title": "《客观知识》第 3、4 章·“没有认识主体的认识论”与世界 1–2–3 交互实在论",
+              "location": "OK Chs. 3–4（重点 Ch. 3, pp. 106–152 & Ch. 4, pp. 153–190）",
+              "text": "第 3 章《没有认识主体的认识论》对整个近代哲学发起颠覆：自洛克、休谟直到当代分析哲学，“知识”总被当作主语“我知道 p”的心理状态或合理真信念来分析；波普尔断然指出那是混进了**主观意义知识**（世界 2 心理信念处置），真正的**客观科学知识**（理论体系、问题情境、批判论证与图书馆文本）属于完全独立的**世界 3**！他据此构建三大本体界域交互图式：**世界 1**（物理岩石、大脑神经电流）、**世界 2**（意识痛觉、顿悟与主观情绪）、**世界 3**（人类心智创造的客观理论产品——如质数序列、麦克斯韦方程、米开朗基罗《垂死的奴隶》艺术结构与未发现的哥德巴赫猜想）。波普尔借助思想实验证明世界 3 的客观自治性与因果力：哪怕发明自然数的人类灭绝，质数有无穷多个这一客观逻辑关系依然存在；正是世界 2 心灵“理解”世界 3 物理工程图纸的逻辑推导，才得以撬动整个世界 1 的山河改建。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/popper/",
+              "readingNote": {
+                "title": "精读要点：波普尔“世界 3” vs 弗雷格“第三领域”及柏拉图理念——人造却又客观自主的秘密",
+                "summary": "和柏拉图理念、弗雷格“第三领域”截然不同：世界 3 里的理论和错误命题是**人类语言创造的历史产品**，甚至包含人类尚未发觉的意外数学悖论与新问题！",
+                "location": "OK Chs. 3–4 (pp. 106–190)",
+                "closeReading": "把波普尔《客观知识》Chs. 3–4 与弗雷格《思想》（1918）及柏拉图《理想国》对读，能极清晰地辨别二十世纪最精密的“人造客观实在论”：1）**人造性与自主性的奇妙统一**：柏拉图“相”和弗雷格“第三领域”永恒不变、无人造起止，而波普尔世界 3 里既有真理也有**谬误、未解悖论和推翻了又复活的猜测**，全是由人类语言（尤其具有“描述与论证批判功能”的高级语言！）所创造，却跟蜂巢或蜘蛛网一样一旦造出就拥有脱离造主意图而自我演化的逻辑后果（比如发明自然数 `1, 2, 3…` 是人类创造，但紧接着冒出来的“质数无限性与费马大定理难题”却是人类不得不去“发现”的客观自主存在！）；2）这一理论至今深刻影响数学哲学、科学实在论与数字信息本体论。",
+                "sources": [
+                  {
+                    "label": "SEP · Karl Popper §7",
+                    "url": "https://plato.stanford.edu/entries/popper/"
+                  },
+                  {
+                    "label": "SEP · Gottlob Frege §3.3",
+                    "url": "https://plato.stanford.edu/entries/frege/"
+                  }
+                ]
+              }
+            }
+          ]
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "protagoras",
@@ -16464,95 +17580,396 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "language",
       "maturity": "deep",
-      "summary": "二十世纪下半叶美国分析哲学的领军人物。蒯因在《经验论的两个教条》中瓦解了逻辑经验主义赖以立足的分析/综合二分与还原论，提出整体论的“信念之网”、本体论承诺准则、翻译不确定性以及自然化认识论，深刻改写了分析哲学的版图。",
+      "summary": "二十世纪下半叶美国分析哲学与自然主义革命的领军人物。蒯因在《经验论的两个教条》中从内部瓦解了逻辑实证主义赖以立足的“分析/综合”二分与单句还原论，立起以“信念之网”为核心的整体论；在《论何物存在》借一阶逻辑规范化提出“存在即成为约束变元的值”本体论判准；在《语词和对象》以“gavagai”彻底翻译思想实验证立意义的物理主义不确定性；最终在《本体论的相对性》与《自然化认识论》中告别超验“第一哲学”，将认识论重构为科学自身的经验分支。",
+      "scopeNote": "思想体系一气呵成、内部严密自洽：早年获哈佛博士学位后，于 1932–1933 年游学维也纳、布拉格与华沙，亲炙石里克、卡尔纳普与塔斯基（并毕生对敬重的导师卡尔纳普展开温和却彻底的哲学叛离）。早年深耕集合论“新基础（NF）”与《数理逻辑》（1940）；1948 年《论何物存在》与 1951 年《经验论的两个教条》（1953 年结集《从逻辑的观点看》，1961 年修订二版）一举掀翻逻辑经验主义；1960 年集大成巨著《语词和对象》构建行为主义语义学、彻底翻译与规范化理论；1969 年约翰·杜威讲座结集《本体论的相对性及其他论文》，定型彻底自然主义认识论；晚年《真之追求》（1990/1992）与《从刺激到科学》（1995）进一步修补观察句跨主体共鸣与“有限全盘整体论”等细节。",
       "source": "https://plato.stanford.edu/entries/quine/",
+      "additionalSources": [
+        {
+          "label": "SEP · The Analytic/Synthetic Distinction",
+          "url": "https://plato.stanford.edu/entries/analytic-synthetic/"
+        },
+        {
+          "label": "SEP · Naturalized Epistemology",
+          "url": "https://plato.stanford.edu/entries/epistemology-naturalized/"
+        },
+        {
+          "label": "SEP · Underdetermination of Scientific Theory",
+          "url": "https://plato.stanford.edu/entries/scientific-underdetermination/"
+        }
+      ],
+      "corpus": {
+        "note": "蒯因三部枢纽性原典的国际通行版本与引证方式：《从逻辑的观点看》（From a Logical Point of View, FLPV，Harvard UP, 1953; 2nd rev. ed. 1961，收九篇论文），其中第 1 章《论何物存在》pp. 1–19、第 2 章《经验论的两个教条》（共 6 节，原载 Philosophical Review 60, 1951）pp. 20–46、第 8 章《指称与模态》pp. 139–159；《语词和对象》（Word and Object, WO，MIT Press, 1960; 2013 重印附 Føllesdal 序）按第 I–VII 章与 §§1–56 节号引证；《本体论的相对性及其他论文》（Ontological Relativity and Other Essays, OR，Columbia UP, 1969，含《本体论的相对性》pp. 26–68 与《自然化认识论》pp. 69–90）按篇名与原刊页码引证。中文通行陈波、涂纪亮、江天骥等译本。",
+        "references": [
+          {
+            "label": "SEP · Willard Van Orman Quine 主条目",
+            "url": "https://plato.stanford.edu/entries/quine/"
+          },
+          {
+            "label": "MIT Press · Word and Object",
+            "url": "https://mitpress.mit.edu/9780262518314/word-and-object/"
+          },
+          {
+            "label": "Columbia UP · Ontological Relativity and Other Essays",
+            "url": "https://cup.columbia.edu/book/ontological-relativity-and-other-essays/9780231083577/"
+          }
+        ]
+      },
+      "keywords": [
+        "经验论两教条",
+        "信念之网",
+        "约束变元",
+        "彻底翻译",
+        "自然化认识论"
+      ],
       "featuredWorkTitles": [
         "从逻辑的观点看",
-        "语词和对象"
+        "语词和对象",
+        "本体论的相对性及其他论文"
       ],
       "themes": [
         {
           "id": "quine:theme:two-dogmas",
-          "title": "反分析/综合二分与信念整体论",
-          "guide": "不存在纯粹靠语言意义成立的“分析真理”，也无法把单个陈述孤立地还原为感觉经验；我们的全部科学信念作为一个整体网络接受经验法庭的检验，任何陈述原则上都可修正。",
+          "title": "批判分析/综合二分、还原论与信念整体论",
+          "guide": "正面迎战逻辑经验主义赖以安置“先验数学与哲学分析”的两根支柱：一刀拆穿任何不诉诸循环“同义性”就想界定“分析性”（靠词典定义、保真可互换性或卡尔纳普人工语义规则）的企图；再击败“每条有意义陈述都可孤立翻译为感觉经验陈述”的还原论，论证我们的全部科学信念就像一张相互牵连的“信念之网”，唯有整体面对经验法庭，连最深层的数学与逻辑定律也无绝对免疫权。",
           "workIds": [
             "quine:work:from-logical-point"
           ]
         },
         {
           "id": "quine:theme:ontological-commitment",
-          "title": "本体论承诺与存在即约束变元的值",
-          "guide": "判断一个理论承诺了哪些实体存在，不能看空泛的专名，而要将其翻译为一阶量化逻辑：“存在就是成为一个约束变元的值。”",
+          "title": "“柏拉图胡须”、规范化与存在即约束变元的值",
+          "guide": "改造罗素限定摹状词方法以割除“不存在之物却能作主词”的柏拉图胡须纠缠：判定一个理论承诺何物存在，不能盲信日常专名，而应先将其彻底翻译（规范化）为外延一阶谓词逻辑。于是存在问题化约为量化域选择——“存在就是成为一个约束变元的值”。由于数学不可或缺地量化抽象集合/类，蒯因虽偏爱唯名论“沙漠景观”，最终仍通过不可或缺性论证谨慎接纳外延类，却坚决拒绝无法确立严格同一性判准的涵义属性与量化模态本质。",
           "workIds": [
             "quine:work:from-logical-point",
-            "quine:work:word-and-object"
+            "quine:work:word-and-object",
+            "quine:work:ontological-relativity"
           ]
         },
         {
           "id": "quine:theme:indeterminacy-naturalized",
-          "title": "彻底翻译不确定性与自然化认识论",
-          "guide": "著名的“加瓦盖”（gavagai）思想实验表明，符合全部言语行为证据的翻译手册可以彼此不相容；传统第一哲学应让位于与经验科学连续的“自然化认识论”。",
+          "title": "“加瓦盖”彻底翻译不确定性与指称不可测性",
+          "guide": "在物理主义与公共言语行为前提下，严厉破除语言大脑“观念博物馆”神话。设想田野语言学家仅凭与生俱来的感官刺激条件翻译陌生语言“Gavagai”：即便搜遍说话者对一切物理场景的全部赞同/否定行为，只要调整配合的“解析假设”与量化个体化装置，依然能编出同样拟合全部行为事实、却彼此逻辑不相容（“兔子” vs “未分离的兔部” vs “兔阶段”）的翻译手册——由此证明超越物理行为之外并不存在神秘“客观涵义事实”。",
           "workIds": [
             "quine:work:word-and-object",
             "quine:work:ontological-relativity"
           ]
+        },
+        {
+          "id": "quine:theme:naturalized-epistemology",
+          "title": "告别第一哲学与自然化认识论",
+          "guide": "宣告从笛卡尔、休谟到卡尔纳普《世界的逻辑构造》以“绝对确然感官基础演绎证成科学大厦”的传统认识论全面破产（卡尔纳普自身后期的“简化句”退却与休谟循环证明其不可能）。然而这不导致绝望怀疑论，而是取消哲学高居自然科学之上的“先验裁判席位”：我们就像只能在汪洋大海中边修补边航行的诺伊拉特水手，让认识论自然化为经验心理学与认知科学的一章，如实描述人类如何从稀薄视网膜刺激投射出宏伟科学理论。",
+          "workIds": [
+            "quine:work:ontological-relativity",
+            "quine:work:from-logical-point"
+          ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "quine:theme:two-dogmas",
+          "to": "quine:theme:ontological-commitment",
+          "label": "取消庇护",
+          "note": "拆毁分析/综合绝对鸿沟后，卡尔纳普《经验论、语义学与本体论》所设“框架内部真假 vs 框架外部实用选择”的避风港便失去根基；本体论争论与科学假说处于同一张信念之网上，受统一简洁性与可检验性权衡支配。"
+        },
+        {
+          "from": "quine:theme:two-dogmas",
+          "to": "quine:theme:indeterminacy-naturalized",
+          "label": "语义外延化",
+          "note": "“两个教条”从内部证明不存在脱离经验整体网络的“纯语言分析涵义”；《语词和对象》遂把这条否定性批判推进为正面行为主义重建——彻底抛弃私密心理涵义，结果在“彻底翻译”中显出意义本质上的非决定性。"
+        },
+        {
+          "from": "quine:theme:indeterminacy-naturalized",
+          "to": "quine:theme:naturalized-epistemology",
+          "label": "刺激接轨",
+          "note": "以“表面神经刺激”和“公共观察句赞同倾向”取代古典经验论的私密感觉材料（sense-data），直接完成了传统基础主义向自然化经验认知科学的转轨。"
+        },
+        {
+          "from": "quine:theme:ontological-commitment",
+          "to": "quine:theme:naturalized-epistemology",
+          "label": "内部相对",
+          "note": "“存在即约束变元的值”在《本体论的相对性》中进一步受“指称不可测性”重塑：我们只能以一种已有的背景理论为坐标系来解释对象语言究竟指向何物，从而彻底放弃超脱一切科学框架的“宇宙神之眼第一哲学”。"
         }
       ],
       "works": [
         {
           "id": "quine:work:from-logical-point",
           "title": "从逻辑的观点看",
-          "aliases": [],
-          "year": "1953",
+          "aliases": [
+            "From a Logical Point of View",
+            "FLPV"
+          ],
+          "year": "1953/1961",
           "maturity": "deep",
-          "description": "收录《论何物存在》与《经验论的两个教条》两篇改变二十世纪分析哲学走向的里程碑论文。",
-          "readingNote": null,
+          "description": "扭转二十世纪下半叶分析哲学流向的九篇论文结集。包含奠定当代形而上学方法论的《论何物存在》（1948）、一举终结逻辑实证主义正统地位的《经验论的两个教条》（1951），以及持续引发半个世纪模态本质主义大论战的《指称与模态》。",
+          "edition": "九篇论文（Harvard UP, 1953; 2nd rev. ed. 1961），重点 Chs. 1, 2, 8",
+          "source": "https://plato.stanford.edu/entries/quine/",
+          "catalog": "https://plato.stanford.edu/entries/analytic-synthetic/",
+          "readingNote": {
+            "title": "全书导读：九篇短论如何从维也纳学派最亲密盟友变成最彻底的“后分析哲学”起爆器？",
+            "summary": "蒯因始终高度敬重卡尔纳普，却从内部看穿卡尔纳普“把语言逻辑约法与经验综合真理截然切开”恰恰是未能摆脱经验主义最后残余的教条。",
+            "location": "FLPV (2nd ed., 1961), Ch. 1 (pp. 1–19), Ch. 2 (pp. 20–46), Ch. 8 (pp. 139–159)",
+            "closeReading": "全书三条彼此咬合的论证线构筑起战后分析哲学的崭新地基：第 1 章《论何物存在》用一阶量化划清“我们用什么语言谈世界”和“我们实际上承诺世界里有什么东西”；第 2 章《经验论的两个教条》拆穿意义分析的语义循环并提出全局“信念之网”，顺势把卡尔纳普“语言框架外部约定 vs 内部经验真假”拉回同一张实用主义大网；第 8 章《指称与模态》则提前发出警告——一旦离开透明外延逻辑，把 `∃x□(x > 7)` 放进量化模态逻辑里，“9 必然大于 7”却和“太阳系行星数必然大于 7”撞出荒谬的亚里士多德式本质主义，迫使后来的克里普克发明可能世界与严格指示词来接招。",
+            "sources": [
+              {
+                "label": "SEP · Willard Van Orman Quine §3 & §5",
+                "url": "https://plato.stanford.edu/entries/quine/"
+              },
+              {
+                "label": "SEP · The Analytic/Synthetic Distinction §3",
+                "url": "https://plato.stanford.edu/entries/analytic-synthetic/"
+              }
+            ]
+          },
           "sections": [
-            {
-              "id": "quine:work:from-logical-point:sec:two-dogmas-essay",
-              "kind": "chapter",
-              "name": "经验论的两个教条",
-              "title": "《从逻辑的观点看》经验论的两个教条",
-              "location": "第2章（原载 Philosophical Review, 1951）",
-              "text": "蒯因逐一拆解用定义、互换性和语义规则界定“分析性”的循环论证，并提出“信念之网”隐喻：边缘陈述靠近经验，核心的逻辑与数学规律虽更难改动，却并无绝对豁免权。",
-              "editorialPassage": true,
-              "readingNote": null
-            },
             {
               "id": "quine:work:from-logical-point:sec:on-what-there-is",
               "kind": "chapter",
-              "name": "论何物存在",
-              "title": "《从逻辑的观点看》论何物存在",
-              "location": "第1章",
-              "text": "借“柏拉图胡须”剖析否定不存在事物的悖论，推广罗素摹状词方法，并确立著名的量化本体论承诺标准：“存在就是成为约束变元的值。”",
+              "name": "第 1 章《论何物存在》·“柏拉图胡须”与量词本体论承诺判准",
+              "title": "《从逻辑的观点看》第 1 章《论何物存在》·“柏拉图胡须”与量词本体论承诺判准",
+              "location": "FLPV Ch. 1 (orig. Review of Metaphysics, 1948), pp. 1–19",
+              "text": "开篇直陈古老的“柏拉图胡须”难题：假设麦克白曼（McX）与怀曼（Wyman）争论“飞马（Pegasus）不存在”——若飞马根本不在任何意义上存在，我说“飞马不存在”岂不根本没在谈论任何东西而毫无意义？若为让否定有靶子而像早年罗素或迈农那样承认“飞马至少‘潜存’（subsist）为未实现可能体”，又凭空养出一把缠人的“柏拉图胡须”（更糟的是，“圆的方塔”这种自相矛盾的胡须岂不是也得潜存？）。蒯因一举推广罗素限定摹状词技术：哪怕像 `Pegasus` 这类表面专名，全部改成“是飞马（`pegasizes`）”的谓词并用量化变元消去——说“飞马不存在”无非等于断言 `¬∃x Pegasizes(x)`！同理，说“红花和红房子共有同一性质‘红’”也不必被迫承认抽象共相“红性”存在，直到我们在理论句中**不得不对属性变元本身进行存在量化**。由此确立二十世纪形而上学核心准绳：**“存在就是成为一个约束变元的值（To be is to be the value of a variable）。”**",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/quine/",
+              "readingNote": {
+                "title": "精读要点：“存在即约束变元的值”并不是直接告诉你宇宙里有什么，而是教你如何“揪出理论的本体论账单”",
+                "summary": "许多初学者误以为蒯因把形而上学变成了单纯语法游戏；实则这条标准只管核查“如果你认真主张这套科学理论为真，你究竟无法赖掉哪些实体？”",
+                "location": "FLPV Ch. 1, pp. 1–19（重点 pp. 12–19 现象论/物理论与数学三种立场对峙）",
+                "closeReading": "精读《论何物存在》末尾几页尤其精彩：1）蒯因拿这套量词照妖镜同时审问逻辑主义、直觉主义与形式主义三大数学哲学阵营——只要你做古典分析必须量化“所有实数”或“所有类”（如“存在大于百万的素数”），你就不能假装自己是清贫的唯名论者，必须老老实实为抽象数学集合买单（这为日后普特南与蒯因联合推进的**数学不可或缺性论证**埋下伏笔）；2）同时必须看清区分：**意识形态（ideology）**（你使用多少未定义谓词）与**本体论（ontology）**（你的约束变元取值范围涵盖多少实体）截然不同；一个理论就算用上千万个形容词，也不因此承诺相应共相存在，除非它把形容词塞进量化变元位置。",
+                "sources": [
+                  {
+                    "label": "SEP · Willard Van Orman Quine §5.1–5.2",
+                    "url": "https://plato.stanford.edu/entries/quine/"
+                  },
+                  {
+                    "label": "SEP · Platonism in Metaphysics",
+                    "url": "https://plato.stanford.edu/entries/platonism/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quine:work:from-logical-point:sec:two-dogmas-essay",
+              "kind": "chapter",
+              "name": "第 2 章《经验论的两个教条》·反分析性循环论证与“信念之网”整体论",
+              "title": "《从逻辑的观点看》第 2 章《经验论的两个教条》·反分析性循环论证与“信念之网”整体论",
+              "location": "FLPV Ch. 2 (orig. Philosophical Review 60, 1951), §§1–6, pp. 20–46",
+              "text": "全篇六节对逻辑实证主义发起毁灭性总攻。前四节直指**第一教条（分析真理 vs 综合真理的根本二分）**：既然像“凡单身汉都未婚”这类非纯逻辑真理的“分析句”要靠把同义词代入逻辑重言式得到，那到底什么叫“同义性”？第 2 节驳斥“词典定义”（字典本身只是经验报告既已存在的同义用法，绝非根基）；第 3 节驳斥莱布尼茨式“保真可互换性（salva veritate）”（在外延语言里，甚至“有心脏的动物”与“有肾脏的动物”亦可互换而并非同义；若搬出“必然地” `□` 来区分，又恰恰预设了本待解释的“分析性”概念而陷入循环！）；第 4 节直击恩师卡尔纳普的“人工语义规则”，讽刺仅凭在人工表头上印一句“本表规定以下句子叫‘分析的’”根本没解释“分析性”到底是什么。第 5 节随即击破**第二教条（还原论）**，第 6 节提出**整体论（信念之网）**：科学整体犹如一张边缘贴近感觉经验、中央深处密布数学和逻辑定律的力场之网；经验反常撞击边缘时，整张网有无穷种重新调整真值的选择（包括在极端必要时甚至改写量子逻辑律！），从而彻底抹平了卡尔纳普式“先验分析 vs 经验综合”的绝壁。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/analytic-synthetic/",
+              "readingNote": {
+                "title": "精读要点：从“有心脏动物 vs 有肾脏动物”到格赖斯/斯特劳森《为一条教条辩护》及卡尔纳普的反击",
+                "summary": "为什么蒯因把分析性与还原论说成“根本上是同一根源的两面”？因为一旦承认孤立单句没有独立经验确认范围，自然也就不存在经验内容为零的“纯意义分析句”。",
+                "location": "FLPV Ch. 2, §§1–6, pp. 20–46（重点 §3 同义性循环、§5 迪昂—蒯因整体论、§6 信念之网）",
+                "closeReading": "精读《两个教条》务必把三大经典反驳放在一起看才见真功夫：1）**为什么分析性与还原论同根？**（§5）：只要单条句子拥有自己独立的一块经验“确证范围”和“语言成分”，分析句就可以被优雅地定义为“哪怕经验确证范围取空集也靠纯语言成分成真的极限特例”；一旦承认只有整块理论才共同面对经验，任何句子都分担一点经验冲击与语言关联，绝对“零经验分担”的边界瞬间蒸发！2）**卡尔纳普 1955/1963 与格赖斯—斯特劳森 1956 的反攻**：卡尔纳普抗议分析性在人工重构语言里本来就是**约定的规则选择**而非天然经验事实发现；格赖斯与斯特劳森更尖锐质问：“就算你找不到严格无循环的定义（‘同意/同义/必然’自成一个解释家族），难道我们连‘我的三岁儿子是成年人’和‘我的三岁儿子理解相对论’这两句荒谬性的本质区别都分不清吗？”——这迫使蒯因后来在《语词和对象》§14 用刺激分析性作更细微的让步重构。",
+                "sources": [
+                  {
+                    "label": "SEP · The Analytic/Synthetic Distinction §3–4",
+                    "url": "https://plato.stanford.edu/entries/analytic-synthetic/"
+                  },
+                  {
+                    "label": "SEP · Willard Van Orman Quine §3.1–3.3",
+                    "url": "https://plato.stanford.edu/entries/quine/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quine:work:from-logical-point:sec:reference-modality",
+              "kind": "chapter",
+              "name": "第 8 章《指称与模态》·反本质主义与量化模态逻辑之暗礁",
+              "title": "《从逻辑的观点看》第 8 章《指称与模态》·反本质主义与量化模态逻辑之暗礁",
+              "location": "FLPV Ch. 8 (and Three Grades of Modal Involvement), pp. 139–159",
+              "text": "将外延主义手术刀挥向刚刚兴起的**模态逻辑**（讨论必然 `□` 与可能 `◇`）：在同一性规则下，“9 必然大于 7”似乎为真，而实际宇宙中“太阳系大行星的数目 = 9”也为真；可若将“9”替换为同指称词项“太阳系大行星数目”，竟荒谬得出“太阳系大行星的数目必然大于 7”为假！说明“必然”制造了**指称不透明语境**（referential opacity）。如果进一步强行跨过模态算子做量化（`∃x □(x > 7)`），就必须回答：究竟哪一个物理对象 x **自身独立于任何语言描述方式地**必然大于 7？著名的“骑车数学家”例子暴露出荒诞结局：设想某人既是数学家（本质上理性，偶然而非必然双足）又是骑车人（必然双足，偶然而非必然理性）——这迫使哲学家退回晦暗的“亚里士多德式本质主义”！蒯因据此坚持：科学规范语言应当只用纯真值外延一阶逻辑。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/logic-modal/",
+              "readingNote": {
+                "title": "精读要点：从“骑车数学家”悖论到索尔·克里普克《命名与必然性》的反击革命",
+                "summary": "蒯因用模态替换失效试图埋葬“本质主义”和“形而上学必然性”；没料到克里普克反而顺势打破“必然 = 先验分析”，彻底复兴了当代形而上学本质论。",
+                "location": "FLPV Ch. 8, pp. 139–159（太阳系行星数例 pp. 143–148）；Word and Object §41（骑车数学家）",
+                "closeReading": "这一章是 20 世纪分析哲学从“拒斥形而上学”逆转为“当代分析形而上学大复兴”的关键转折点：1）蒯因的逻辑诊断是精确的——之所以“9 必然大于 7”与“行星数必然大于 7”真值不同，正因为“必然性”对描述方式敏感（即依赖“9 怎么被描述”而不是“那个对象自己如何”），所以蒯因把模态归为语言学句子特性而非事物自身的形而上学必然性；2）后来露丝·巴坎·马库斯与索尔·克里普克给出颠覆性逆转：之所以替换失效，不是对象自身没有本质性质，而是“9”是**严格指示词**（在所有可能世界均指数字 9），而“太阳系大行星数”是非严格描述词（换个宇宙可以等于 8 或 10）！“骑车数学家”只证明“身兼两职的同一个人并不因为被叫成‘骑车人’而失去理性本质”。这场交锋重塑了当代模态形而上学。",
+                "sources": [
+                  {
+                    "label": "SEP · Modal Logic",
+                    "url": "https://plato.stanford.edu/entries/logic-modal/"
+                  },
+                  {
+                    "label": "SEP · Willard Van Orman Quine §5",
+                    "url": "https://plato.stanford.edu/entries/quine/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "quine:work:word-and-object",
           "title": "语词和对象",
-          "aliases": [],
+          "aliases": [
+            "Word and Object",
+            "WO"
+          ],
           "year": "1960",
-          "maturity": "guided",
-          "description": "系统阐述行为主义意义观、彻底翻译不确定性（gavagai 兔/未分离兔部论证）以及规范化科学语言的纲领。",
-          "catalog": "https://mitpress.mit.edu/9780262518314/word-and-object/",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "蒯因最为宏大系统的核心哲学专著（开卷即以诺伊拉特之船为题辞）。自物理行为主义地面重构语言习得与跨语言沟通，在著名的第 II 章借“加瓦盖（gavagai）”田野实验论证“彻底翻译的不确定性”；随后贯穿第 III–VII 章开展语义指称发生学、外延一阶逻辑“规范化”（regimentation）与“本体论抉择”，定型自然主义哲学总架构。",
+          "edition": "全七章 §§1–56（MIT Press, 1960；2013 重印附 Dagfinn Føllesdal 导言）",
+          "source": "https://mitpress.mit.edu/9780262518314/word-and-object/",
+          "catalog": "https://plato.stanford.edu/entries/quine/",
+          "readingNote": {
+            "title": "全书导读：没有心灵“意义博物馆”之后，人类语言如何在刺激与规范逻辑之间立起客观世界？",
+            "summary": "《两个教条》破除了旧语义学；《语词和对象》则正面示范：哪怕只允许物理刺激反应与行为处置，人类同样能学会谈论物体，代价是“指称”不再具备唯一绝对映射。",
+            "location": "Word and Object, Chs. I–VII (§§1–56)",
+            "closeReading": "切忌只孤立摘出第 7 节“加瓦盖”故事而错过《语词和对象》完整的两段式结构：前一半（Chs. I–IV）是“自下而上的经验语言发生学与彻底翻译批判”——先拿“刺激意义”救活可被跨主体核对的观察句与真值联结词，再揭示一旦迈向指称个体划分装置与复杂理论语句，一切行为证据均不足以唯一锁定翻译；后一半（Chs. V–VII）则是“自上而下的科学本体论清理”——利用“语义上升”将模糊日常言谈转译成干净的外延一阶符号框架（§33–47），在第 VII 章权衡唯名论与集合论的实用代价后，为科学知识定立干净的本体论账本。",
+            "sources": [
+              {
+                "label": "SEP · Willard Van Orman Quine §4 & §6",
+                "url": "https://plato.stanford.edu/entries/quine/"
+              },
+              {
+                "label": "MIT Press · Word and Object",
+                "url": "https://mitpress.mit.edu/9780262518314/word-and-object/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "quine:work:word-and-object:sec:radical-translation-gavagai",
+              "kind": "chapter",
+              "name": "第 II 章 §§7–16·“加瓦盖”、刺激意义与彻底翻译不确定性",
+              "title": "《语词和对象》第 II 章 §§7–16·“加瓦盖”、刺激意义与彻底翻译不确定性",
+              "location": "Word and Object, Ch. II §§7–16（重点 §§7–10, 12, 15–16）",
+              "text": "第 7 节设想田野语言学家深入语言与自身毫无亲缘、绝无双语词典的陌生部落进行**彻底翻译**（radical translation）。一只野兔掠过草丛，土著大喊一声 `Gavagai!`——语言学家先在行为主义框架下测定整句的**刺激意义**（§§8–10：在哪些神经感受器刺激模式下，说话者愿意赞同或否定这句“场合句”，其中不受多余背景知识干扰且跨人群高度一致的正是**观察句**，如“下雨了”“红的”）。依靠赞同/否定行为模式，语言学家甚至可以相当可靠地翻译出观察句与真值联结词“且、或、非”（§13）。然而一旦试图把句子切碎成名词词项并构造翻译词典（即提出**解析假设** analytical hypotheses，§15），深渊骤现：就算穷尽当地人一辈子所有可能刺激与行为反应，依然无法判定土著喊 `Gavagai` 指的是整只“兔子”、一只兔子的“未分离的兔部（undetached rabbit parts）”，还是时空四维切片中的“兔阶段（rabbit stage）”！只要同步修改汉语中“是同一只”“一部分”等个体化连接词的译法，多套互相矛盾的翻译手册都能 100% 吻合全部实际言语行为，且根本不存在“谁才是真正译对”的独立客观事实（**翻译不确定性**，§§15–16）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/quine/",
+              "readingNote": {
+                "title": "精读要点：彻底分清“证据不充分决定科学理论”与“彻底翻译不确定性”——为什么“连加了真实物理全集也还是不确定”？",
+                "summary": "加瓦盖不是说“线索太少猜不准，以后做更精细实验就能定案”；蒯因极力强调：即使把整个物理学全部真相免费送给你，翻译不确定性依然存在！",
+                "location": "WO Ch. II §§7–16（并参 1970 年 On the Reasons for Indeterminacy of Translation）",
+                "closeReading": "这是当代意义哲学最常考、也最容易混为一谈的双重难点：1）为什么不能用指着兔子说“是同一只吗？”来分辨“兔子 vs 未分离的兔部”？因为要问“这只跟刚才那只是不是同一只？”，翻译者必须先猜出土著语里哪个小词对应“同一”和“部分”！你用手指指着兔子转一圈时，手指同时指着一只完整兔子、一团兔部和一段兔阶段，全靠你脑中配套的**解析假设**来决定怎么切分它；2）**不充分决定（underdetermination） vs 翻译不确定性（indeterminacy）**：面对经验观察，物理学理论本身已经存在多套互相竞争、同样能预测一切实验的方案（不充分决定）；但蒯因进一步指出，在翻译他人语言时“在物理学真相之上并无额外独立‘意义事实’可供发现”（即“对不确定性的不确定性”，加倍的不确定！）。诺姆·乔姆斯基对此猛烈批评称蒯因只许行为刺激不许先天普遍语法机制才自造幻觉，而唐纳德·戴维森则接过蒯因火炬发展出更激进的“彻底解释（radical interpretation）”。",
+                "sources": [
+                  {
+                    "label": "SEP · Willard Van Orman Quine §6.1–6.2",
+                    "url": "https://plato.stanford.edu/entries/quine/"
+                  },
+                  {
+                    "label": "SEP · Underdetermination of Scientific Theory",
+                    "url": "https://plato.stanford.edu/entries/scientific-underdetermination/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quine:work:word-and-object:sec:regimentation-ontic-decision",
+              "kind": "chapter",
+              "name": "第 V–VII 章 §§33–56·语义上升、外延规范化与“沙漠景观 vs 类”抉择",
+              "title": "《语词和对象》第 V–VII 章 §§33–56·语义上升、外延规范化与“沙漠景观 vs 类”抉择",
+              "location": "Word and Object, Chs. V–VII（重点 §33, §44, §§48–56）",
+              "text": "后半部展示自然主义哲学家不拆毁日常语言、而是建设**科学规范语言（regimentation）**的方法纲领。首先在哲学争论僵局中祭出著名的**语义上升（semantic ascent，§56）**：与其隔着不同预设对着空喊“是否存在英里数或属性？”，不如退一步共同讨论“我们的科学陈述句里哪些词项必须被保留在量词约束下才算真？”。第 V–VI 章把充满歧义、模糊、时态索引与不透明态度动词的日常话语全面清洗进“典范符号记法”（一阶带等号谓词逻辑，完全清除属性、命题与可能世界）。第 VII 章《本体论抉择》（§§48–56）执行最终结账：经过残酷的奥卡姆剃刀剪裁后，我们的理想科学蓝图只留下物理四维时空物体——唯独为了使数学微积分与物理定律得以公式化表述（“不可或缺性”），在 §55《类往何处去？》勉为其难地为具清晰外延同一判准的**数学类/集合（classes）**敞开大门。",
+              "editorialPassage": true,
+              "reference": "https://mitpress.mit.edu/9780262518314/word-and-object/",
+              "readingNote": {
+                "title": "精读要点：既厌恶抽象共相（唯名论倾向）、又被迫承认无穷数学集合（柏拉图主义）——蒯因的实用抉择",
+                "summary": "早年曾和纳尔逊·古德曼联手尝试彻底唯名论失败后，蒯因在《语词和对象》坦然接受“物理对象 + 数学集合”的双重节俭宇宙。",
+                "location": "WO Chs. V–VII（§44 消除态度/模态；§§48–56 本体抉择；§56 语义上升）",
+                "closeReading": "精读第 VII 章能看清蒯因“不情愿的柏拉图主义者”面貌：1）他曾与挚友古德曼在 1947 年合写《迈向建设性唯名论的一步》，试图绝不用集合去重构全部数理科学，结果发现连最基础的算术分析和物理度量都无法绕开实数与集合序列；2）正因坚守“科学统一整体论”（没有任何特权数学直觉能脱离经验科学单独免税），既然物理方程客观需要实数和集合，我们就在整套物理—数学信念之网中诚实地兑现其存在承诺（**蒯因—普特南不可或缺性论证**）——但这依然绝不放行那些没有明确“同一性判准”（no entity without identity）的模糊抽象物，比如同一部小说里的不同涵义或不可能个体。",
+                "sources": [
+                  {
+                    "label": "SEP · Willard Van Orman Quine §5",
+                    "url": "https://plato.stanford.edu/entries/quine/"
+                  },
+                  {
+                    "label": "MIT Press · Word and Object",
+                    "url": "https://mitpress.mit.edu/9780262518314/word-and-object/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "quine:work:ontological-relativity",
           "title": "本体论的相对性及其他论文",
-          "aliases": [],
+          "aliases": [
+            "Ontological Relativity and Other Essays",
+            "OR"
+          ],
           "year": "1969",
-          "maturity": "guided",
-          "description": "提出指称不可测性与“自然化认识论”，主张认识论应当成为研究人类如何从稀薄感官刺激构建宏大科学理论的经验心理学一章。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "集结 1968 年约翰·杜威讲座与多篇巅峰纲领论文的晚期名作。从“指称不可测性”引出震撼形而上学的《本体论的相对性》，进而以名篇《自然化认识论》正式终结笛卡尔—休谟—卡尔纳普的先验基础主义传统，并与库恩同年兴起的历史科学哲学一道重塑“自然种类”与归纳演化问题。",
+          "edition": "六篇论文（Columbia UP, 1969）：重点 Ch. 2《本体论的相对性》(pp. 26–68) & Ch. 3《自然化认识论》(pp. 69–90)",
+          "source": "https://cup.columbia.edu/book/ontological-relativity-and-other-essays/9780231083577/",
+          "catalog": "https://plato.stanford.edu/entries/epistemology-naturalized/",
+          "readingNote": {
+            "title": "全书导读：致敬杜威的自然主义转折——当认识论卸下“科学法庭大法官”冠冕",
+            "summary": "把 1968 年《本体论的相对性》与《自然化认识论》合读，便彻底理解为何蒯因自称在广义上与实用主义者杜威同行。",
+            "location": "Ontological Relativity and Other Essays (1969), pp. 26–90, 114–138",
+            "closeReading": "这一卷短小精悍的文集将《语词和对象》的激进结论推到了终极清晰度：首先在第 2 章《本体论的相对性》借**代理函数（proxy functions）**证明哪怕在我们自己的母语内部，只要把所有物理对象一元一对一地置换成其“时空补集”或“数学哥德尔数”并同步变换谓词，全套理论的所有真值和观察预测竟然毫发无伤——从而指称永远只相对于某种“背景语言坐标系”才有意义！紧接着第 3 章《自然化认识论》对传统“第一哲学”给出最直白的墓志铭，第 5 章《自然种类》（Natural Kinds）则尝试用生物学自然选择与先天相似性空间解释人类为何天生能做出不陷入“绿蓝（grue）”悖论的科学归纳。",
+            "sources": [
+              {
+                "label": "SEP · Epistemology Naturalized §2–3",
+                "url": "https://plato.stanford.edu/entries/epistemology-naturalized/"
+              },
+              {
+                "label": "Columbia UP · Ontological Relativity",
+                "url": "https://cup.columbia.edu/book/ontological-relativity-and-other-essays/9780231083577/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "quine:work:ontological-relativity:sec:inscrutability-relativity",
+              "kind": "chapter",
+              "name": "第 2 章《本体论的相对性》·代理函数与指称不可测性",
+              "title": "《本体论的相对性》第 2 章·代理函数与指称不可测性",
+              "location": "OR Ch. 2 (John Dewey Lectures, 1968), pp. 26–68",
+              "text": "开篇即公开呼应约翰·杜威反“意义博物馆神话”的自然主义宣言，继而将《语词和对象》针对陌生土著语的“加瓦盖”困境直指到**我们自己母语内部**：如果我宣称“兔子就是兔子而非兔部”，凭什么我能比土著更确定我说的“兔子”指的就是四维实体兔子？蒯因运用数理模型论的**代理函数（proxy function）**证明：对宇宙论域里的任何一个对象 x，只要我们按双射规则把它全部替换成它的代理物 `f(x)`（例如“x 所在宇宙区域的时空补集”），并相应重新定义一切谓词“属于新意义下之‘兔子’”当且仅当该对象是原兔子的代理物，整套科学语言全部句子的真值条件和观察反应竟能维持一模一样！于是追问“一个词绝对地指称何物”就像不指定坐标系就问“宇宙哪儿是绝对静止原点”一样毫无意义——指称**只能相对于某种默认当作背景元语言的手册**来谈论（直至退回母语安歇）。",
+              "editorialPassage": true,
+              "reference": "https://cup.columbia.edu/book/ontological-relativity-and-other-essays/9780231083577/",
+              "readingNote": {
+                "title": "精读要点：从“洛文海姆—斯科伦定理”与“代理函数”到普特南的“缸中之脑/模型论论证”",
+                "summary": "同一时期库恩质疑科学革命中实在指称的连续性，蒯因却从纯粹逻辑语义学内部证明：哪怕在同一套稳固科学体系里，“对象到底指谁”也随重新映射保持观察等价。",
+                "location": "OR Ch. 2, pp. 45–68",
+                "closeReading": "精读《本体论的相对性》需明辨两个关键点：1）蒯因并非堕入狂野相对主义或否定外在物理真实存在——他在晚年特地正名说“本体论相对性”严格而言应当只叫**指称的不可测性（inscrutability of reference）**：外在世界和科学真句子都稳稳当当在那里，不稳定的只是“语词跟世界单件物体之间的一对一勾连方式”，整体句子结构与感官刺激之网才是真正载体；2）这一利用模型论置换证明“一切观察真句子都保真而指称却全盘改换”的技巧，日后直接被希拉里·普特南改装成震惊当代实在论争论的“模型论论证”（论证不存在唯一固定的“实在指称关系”，进而转向内在实在论）。",
+                "sources": [
+                  {
+                    "label": "SEP · Willard Van Orman Quine §5–6",
+                    "url": "https://plato.stanford.edu/entries/quine/"
+                  },
+                  {
+                    "label": "SEP · Naturalism",
+                    "url": "https://plato.stanford.edu/entries/naturalism/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quine:work:ontological-relativity:sec:epistemology-naturalized",
+              "kind": "chapter",
+              "name": "第 3 章《自然化认识论》·从卡尔纳普《构造》破产到心理学一章",
+              "title": "《本体论的相对性》第 3 章《自然化认识论》·从卡尔纳普《构造》破产到心理学一章",
+              "location": "OR Ch. 3 (orig. 1969), pp. 69–90",
+              "text": "开篇即把传统认识论剖析为**概念侧面**（把物体概念还原为感官材料定义）与**教义侧面**（从感官基础逻辑证明物理科学必真）双轨工程，并宣判两大历史实验双双失败：休谟早已击垮了教义方面（单靠感官印象无论如何演绎或无循环归纳不出自然规律，而逻辑实证主义仍未逾越休谟半步）；即便是将新武器发挥到极致、试图仅靠《世界的逻辑构造》把物理名词定义还原为感觉经验的卡尔纳普（概念方面），也在《可检验性与意义》后不得不退却为不能消除定义词的“部分还原句”。既然“在科学之外建一座绝对可靠第一哲学地基”纯属空中楼阁，何必继续“制造虚假的演绎幻觉”？蒯因震撼宣布：**认识论（或至少它有生命力的那一部分）应当干脆作为经验心理学乃至自然科学自身的一章安身立命**——不再追问“科学凭何被超验法庭授权合法”，而是实证研究有限人类有机体如何从受击的视网膜与耳膜能量输入，经过语言训练与生物演化机制，输出关于三维世界与星系的宏伟科学理论！",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/epistemology-naturalized/",
+              "readingNote": {
+                "title": "精读要点：金在权（Jaegwon Kim）“去除了规范性（Normativity）的认识论还能叫认识论吗？”之经典反诘",
+                "summary": "哲学史最尖锐的抗议：传统认识论关心“我们**应当**相信什么、何谓正当理由（justification）”；如果交给纯描述性心理学，岂不是彻底取消了“对错规范”？",
+                "location": "OR Ch. 3, pp. 69–90（重点 pp. 75–87）",
+                "closeReading": "精读《自然化认识论》必须正面处理金在权（1988）等哲学家提出的“规范性缺席”挑战：1）金在权尖锐指责：心理学只描述“人在受特定刺激后实际产生了什么信念”，但偏执狂和诺贝尔奖得主同样受因果规律支配形成信念——如果没有超越因果描述的“认知正当性（justification）”规范尺度，连“科学比占星术更可信”都说不出口！2）蒯因在《真之追求》（1990）给出经典的“工具工程学式回应”（engineering normativity）：只要我们把科学的目标设定为“准确预测未来感官刺激”，那么科学方法论规范（如控制变量、拒绝心电感应、追求简洁与可检验性）便自然化为了**手段—目的之技术准则**（就像建筑工程学研究怎么造出不倒的大桥一样属于应用自然科学内部规范），无须再悬设超验先天哲学权威！",
+                "sources": [
+                  {
+                    "label": "SEP · Epistemology Naturalized §2–4",
+                    "url": "https://plato.stanford.edu/entries/epistemology-naturalized/"
+                  },
+                  {
+                    "label": "SEP · Willard Van Orman Quine §2 & §4",
+                    "url": "https://plato.stanford.edu/entries/quine/"
+                  }
+                ]
+              }
+            }
+          ]
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "rawls",
@@ -17552,99 +18969,484 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "language",
       "maturity": "deep",
-      "summary": "分析哲学的主要奠基者之一。罗素试图将全部数学还原为纯粹逻辑，借摹状词理论展示了逻辑分析如何消解传统形而上学迷雾，并将逻辑原子主义、亲知认识论与社会公共批评融为一体。",
+      "summary": "20 世纪分析哲学与数理逻辑的核心塑造者。罗素早年借分析莱布尼茨与反叛英国新黑格尔派摆脱“内在关系”整体论，立起外部关系与多元实在论；1901 年发现击垮弗雷格第五公理的罗素悖论后，与怀特海合著《数学原理》以分枝类型论重建逻辑主义；在《论指称》中以限定摹状词“不完全符号”拆解破解空指称、排中律与同一性替换三大难题，打造现代哲学分析范式；进而在《哲学问题》与《逻辑原子主义哲学》中熔铸“亲知/摹状知识”认识论与“原子事实/逻辑构造”形而上学。",
+      "scopeNote": "近一个世纪的漫长生涯历经多次鲜明哲学转向：剑桥求学初期受布拉德雷与麦克塔格特新黑格尔派熏陶，1898 年携手摩尔发动“反叛唯心论”；1900 年巴黎大会结识皮亚诺后完成《数学的原则》（1903），继而与剑桥导师怀特海（A. N. Whitehead）耗时十年合撰三卷本《数学原理》（1910–1913，计划由怀特海独力执笔的几何第四卷终未完成）；1905 年《论指称》标志着放弃早年“迈农式一切可思之物皆有潜存”立场的关键转折；一战前后在与学生维特根斯坦密集交锋中发表《逻辑原子主义哲学》（1918），一方面接纳维氏“事实本体论”，另一方面仍坚持以经验主义“感觉材料”充当亲知原子；1921 年《心的分析》转向受威廉·詹姆斯启发的中立一元论，中晚期兼撰《西方哲学史》（1945）、投入教育实验与反战反核运动，1950 年获诺贝尔文学奖。",
       "source": "https://plato.stanford.edu/entries/russell/",
+      "additionalSources": [
+        {
+          "label": "SEP · Descriptions",
+          "url": "https://plato.stanford.edu/entries/descriptions/"
+        },
+        {
+          "label": "SEP · Principia Mathematica",
+          "url": "https://plato.stanford.edu/entries/principia-mathematica/"
+        },
+        {
+          "label": "SEP · Russell's Paradox",
+          "url": "https://plato.stanford.edu/entries/russell-paradox/"
+        },
+        {
+          "label": "SEP · Russell's Logical Atomism",
+          "url": "https://plato.stanford.edu/entries/logical-atomism/"
+        }
+      ],
+      "corpus": {
+        "note": "最高权威学术全集为加拿大麦克马斯特大学罗素档案馆主持、Allen & Unwin / Routledge 出版的《伯特兰·罗素全集》（The Collected Papers of Bertrand Russell，1983 年起持续编纂）。单部代表作国际通行引证体例：《论指称》（On Denoting, 1905）按 Mind 原刊第 14 卷第 479–493 页引证；《数学原理》（Principia Mathematica, PM, 1910–1913; 2nd ed. 1925–1927）按导论章次及命题星号编码 `*1–*375` 引证；《哲学问题》（1912）按第 1–15 章引证；《逻辑原子主义哲学》（1918–1919 刊于 The Monist 第 28–29 卷，1956 年收于 R. C. Marsh 编 Logic and Knowledge）按第 I–VIII 讲引证。中文通行张金言、晏建业、何兆武、陈启伟等译本。",
+        "references": [
+          {
+            "label": "SEP · Bertrand Russell 主条目",
+            "url": "https://plato.stanford.edu/entries/russell/"
+          },
+          {
+            "label": "Project Gutenberg · The Problems of Philosophy 英文原典",
+            "url": "https://www.gutenberg.org/ebooks/5827"
+          },
+          {
+            "label": "On Denoting (Mind 1905) · 开放电子全文本",
+            "url": "https://dhspriory.org/kenny/PhilTexts/Russell/Denoting.htm"
+          }
+        ]
+      },
+      "keywords": [
+        "限定摹状词",
+        "罗素悖论",
+        "分枝类型论",
+        "亲知与摹状",
+        "逻辑原子主义"
+      ],
       "featuredWorkTitles": [
         "论指称",
         "数学原理",
-        "哲学问题"
+        "哲学问题",
+        "逻辑原子主义哲学"
       ],
       "themes": [
         {
           "id": "russell:theme:logicism",
-          "title": "逻辑主义、类型论与罗素悖论",
-          "guide": "发现弗雷格集合公理中的自指悖论后，罗素与怀特海合作借类型论重建算术的逻辑基础，开创了现代符号逻辑的经典范式。",
+          "title": "罗素悖论、分枝类型论与《数学原理》",
+          "guide": "1901 年构造出“一切不包含自身的集合所组成的集合”悖论，击穿弗雷格《算术基本规律》第五公理与素朴集合论。为贯彻“凡涉及集总体的对象不得作为该总体成员”的恶性循环原则，罗素与怀特海在《数学原理》创立“分枝类型论”（按个体类型与谓词阶次双层分层）及“无类理论”，却被迫引入广受非逻辑质疑的“可归约公理”与“无穷公理”方能挽救实数与自然数。",
           "workIds": [
             "russell:work:principia-mathematica"
           ]
         },
         {
           "id": "russell:theme:descriptions",
-          "title": "摹状词理论与逻辑分析范式",
-          "guide": "语言的表面语法常常误导哲学家虚构不存在的实体；把“当今法国国王是秃头”改写为存在量词命题，即可在不预设虚构对象的前提下赋予其明确真值。",
+          "title": "限定摹状词与“格雷挽歌”语境消解",
+          "guide": "针对文法表面形如主词却指称不存在或未知对象的表达式（如“当今法国国王”），罗素在《论指称》证明它们并非真正专名，而是脱离命题便无独立指涉的“不完全符号”。一旦在语境中把“那个 F 是 G”拆解为“存在且唯一存在 F，且凡 F 皆 G”的量化合取式，即可不预留迈农式虚假超存在对象而一口气破解否定存在、排中律与乔治四世同一性替代三难题，并借“格雷挽歌”论证挑战弗雷格涵义/指称二分。",
           "workIds": [
             "russell:work:on-denoting",
+            "russell:work:principia-mathematica",
             "russell:work:logical-atomism"
           ]
         },
         {
           "id": "russell:theme:acquaintance",
-          "title": "亲知、摹状知识与逻辑原子主义",
-          "guide": "区分直接接触感觉材料与共相的“亲知”与经由命题把握的“摹状知识”，主张世界由不可再分的原子事实构成，并与复合命题的逻辑结构一一对应。",
+          "title": "亲知、摹状知识、外部关系与逻辑构造",
+          "guide": "拒绝布拉德雷“一切关系皆内在于本质”的唯心整体论与贝克莱“存在即被感知”经验论，在《哲学问题》中将人类认知严格切分为无须推理直面呈示的“亲知”（感觉材料、记忆、内省与共相）和经由限定摹状词把握的“摹状知识”。进而立下“奥卡姆剃刀科学化最高准则”：凡物理桌子、他人心灵乃至数学集合，皆应尽可能改写为由已知亲知材料构成的“逻辑构造”，而非盲目假定不可知实体。",
           "workIds": [
             "russell:work:problems-of-philosophy",
+            "russell:work:on-denoting",
             "russell:work:logical-atomism"
           ]
+        },
+        {
+          "id": "russell:theme:logical-atomism",
+          "title": "逻辑原子主义：原子事实与理想语言",
+          "guide": "受青年维特根斯坦震撼启示，主张哲学分析的终点不是布拉德雷唯一绝对精神，而是彼此逻辑独立的复多“逻辑原子”（感官殊相、性质与多目关系）及其编织而成的“原子事实”。日常复杂陈述皆藉真值函项与量词还原至原子命题之组合，真假取决于与客观原子事实的对应；然而“否定事实”和“一般事实”究竟是否真在世界中存在，暴露出其对应论与原子独立性的深层裂痕。",
+          "workIds": [
+            "russell:work:logical-atomism",
+            "russell:work:principia-mathematica"
+          ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "russell:theme:logicism",
+          "to": "russell:theme:descriptions",
+          "label": "同源消解",
+          "note": "既要用类型论堵住集合论自我指涉悖论，又要用“不完全符号”语境消除法把类抽象（PM *20）与限定摹状词（PM *14）统统还原为量词句法，彻底清除迈农式臃肿实体。"
+        },
+        {
+          "from": "russell:theme:descriptions",
+          "to": "russell:theme:acquaintance",
+          "label": "认知落地",
+          "note": "《论指称》末尾确立“一切理解必全由我们亲知的成分构成”之亲知原则；正是靠限定摹状词拆解，我们才不必亲眼见过俾斯麦或月球背面也能有意义地思考历史与物理实在。"
+        },
+        {
+          "from": "russell:theme:descriptions",
+          "to": "russell:theme:logical-atomism",
+          "label": "剃刀清理",
+          "note": "当日常专名被揭露只是伪装的缩略摹状词，唯独像“这”这样指着当下感官斑块的词配叫逻辑专名时，语言分析便直接削出由殊相与关系组成的逻辑原子骨架。"
+        },
+        {
+          "from": "russell:theme:acquaintance",
+          "to": "russell:theme:logical-atomism",
+          "label": "构造转型",
+          "note": "从《哲学问题》仍保留“推论出来的外部物理桌子”与共相柏拉图世界，进一步推向 1914–1918 年以“逻辑构造取代推论实体”的严格逻辑原子主义与经验基础主义。"
         }
       ],
       "works": [
         {
           "id": "russell:work:on-denoting",
           "title": "论指称",
-          "aliases": [],
+          "aliases": [
+            "On Denoting"
+          ],
           "year": "1905",
           "maturity": "deep",
-          "description": "被拉姆齐誉为“哲学的范式”的短篇经典，提出限定摹状词理论，解决空指称、同一性替换与排中律难题。",
+          "description": "拉姆齐盛赞为“哲学的真正范式”的二十世纪分析哲学开山名篇。罗素一反《数学的原则》（1903）接纳“一切可指代物皆具潜存”的宽容本体论，证明“当今法国国王”等限定摹状词并非独立指称对象的专名，而是靠存在与唯一性量化词在整句语境中消除的“不完全符号”，一举化解空指称、排中律与同一性替换难题，同时以“格雷挽歌”论证向弗雷格语义学发起猛烈挑战。",
+          "edition": "1905 年 10 月刊于 Mind 14 (56): 479–493；收于 Logic and Knowledge",
           "source": "https://dhspriory.org/kenny/PhilTexts/Russell/Denoting.htm",
-          "readingNote": null,
+          "catalog": "https://plato.stanford.edu/entries/descriptions/",
+          "readingNote": {
+            "title": "全篇导读：如何靠十五页期刊短文重绘“语法表面 vs 逻辑深层结构”的百年路标？",
+            "summary": "《论指称》真正的哲学突破在于发现“句子的语法主语在深层逻辑形式中根本可以消失”——这一思想日后直接点亮了早晚期维特根斯坦、卡尔纳普与蒯因。",
+            "location": "Mind 14 (1905), pp. 479–493",
+            "closeReading": "读懂《论指称》必须先看清罗素 1903 至 1905 年的心路剧变：两年前他在《数学的原则》还跟迈农一样相信哪怕“金山”和“圆的方”也必定在某种意义上“潜存（subsist）”才能成为否定判断的主语；1905 年的顿悟是发现日常语言表面主谓语法极度误导人——并非句首出现名词短语就必得有个对应物！全篇首先确立基本变量概念“C(x) 恒真/有时为真”，接着给出限定摹状词的三重合取展开，并拿三大语义谜题与“格雷挽歌”把迈农论和弗雷格“涵义/指称”一并打入哲学困境。",
+            "sources": [
+              {
+                "label": "SEP · Descriptions §2–3",
+                "url": "https://plato.stanford.edu/entries/descriptions/"
+              },
+              {
+                "label": "On Denoting (Mind 1905) 原文",
+                "url": "https://dhspriory.org/kenny/PhilTexts/Russell/Denoting.htm"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "russell:work:on-denoting:sec:definite-descriptions",
               "kind": "chapter",
-              "name": "限定摹状词的逻辑改写",
-              "title": "《论指称》限定摹状词的逻辑改写",
-              "location": "Mind 14 (1905), pp. 479–493",
-              "text": "罗素论证限定摹状词并非独立指称对象的专名，而是不完全符号；通过把“那个 F 是 G”拆解为“至少存在一个 F、至多存在一个 F 且它是 G”，彻底化解迈农的“不存在对象”困境。",
+              "name": "限定摹状词的语境改写与破解三大难题",
+              "title": "《论指称》限定摹状词的语境改写与破解三大难题",
+              "location": "Mind 14 (1905), pp. 479–485, 488–493",
+              "text": "罗素核心方案是将形态为“那个 F 是 G”（`G(ιxFx)`）的限定摹状词定义为仅在整句中生效的**不完全符号**（incomplete symbol），彻底翻译为三条合取量化命题：`∃x (Fx ∧ ∀y(Fy → y = x) ∧ Gx)`（即：**至少存在一个** x 是 F、**至多存在一个** F、且那个 x 是 G）。这一拆解一举破解三大难题：（1）**同一性替换（乔治四世谜题）**：“乔治四世想知道司各特是否是《威弗利》的作者”并不蕴含“他想知道司各特是否等于司各特”，因为《威弗利》的作者被消去成了存在唯一谓词条件；（2）**排中律危机**：“当今法国国王是秃头”为假，而其真否定取决于作用域（“并非存在唯一当今法国国王是秃头”【广域，真】 vs “存在唯一当今法国国王且他不秃头”【狭域，假】），再也不需假定秃与不秃以外的神秘第三状态；（3）**否定存在句**：说“金山不存在”只是简洁否定“至少有一个既是金又是山的东西存在”，完美削平对迈农式非存在实体的需求！",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://dhspriory.org/kenny/PhilTexts/Russell/Denoting.htm",
+              "readingNote": {
+                "title": "精读要点：从斯特劳森（Strawson）“前提预设论”与唐奈兰（Donnellan）“指称/归属用法之分”看百年后学反攻",
+                "summary": "罗素断定“当今法国国王是秃头”严格为假；但半个世纪后日常语言学派激烈反击：在日常语境说出这句话难道不是根本“无真假”或照样能指对人吗？",
+                "location": "Mind 14 (1905), pp. 484–493（三大难题与作用域区分 primary/secondary occurrence）",
+                "closeReading": "精读罗素限定摹状词必须对照 1950–1960 年代两大经典挑战：1）**斯特劳森 1950《论指称》（On Referring）**：指责罗素混淆了“语句本身（sentence）”与“具体场合中的语句使用（use）”，在今天说“当今法国国王是智慧的”既不是真也不是假，因为“存在法国国王”并非该句蕴含的断言命题，而是使其获得真假的**语义预设（presupposition）**——预设落空时陈述干脆“误发/无真假”；2）**唐奈兰 1966 区分“归属用法（attributive）”与“指称用法（referential）”**：当派对上我指着手里端着看似马提尼水杯的男士说“那位喝马提尼的男士很幸福”，即便杯子里其实是白开水，说话人依然成功指对了那位具体男士！此外“那个桌子”（不完全摹状词）也迫使后世引入语境域限制或语用补全。",
+                "sources": [
+                  {
+                    "label": "SEP · Descriptions §5–6",
+                    "url": "https://plato.stanford.edu/entries/descriptions/"
+                  },
+                  {
+                    "label": "SEP · Bertrand Russell §4",
+                    "url": "https://plato.stanford.edu/entries/russell/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "russell:work:on-denoting:sec:grays-elegy-frege",
+              "kind": "chapter",
+              "name": "“格雷挽歌”论证：正面交锋迈农与弗雷格《论涵义与指称》",
+              "title": "《论指称》“格雷挽歌”论证：正面交锋迈农与弗雷格《论涵义与指称》",
+              "location": "Mind 14 (1905), pp. 483–488",
+              "text": "除了正面建构外，全篇最晦涩也最富挑衅性的中段（pp. 483–488）集中火力驳斥迈农的对象理论与弗雷格的涵义/指称二分。先指出迈农承认“圆的方”这类存在矛盾的对象违背了逻辑不矛盾律；再就弗雷格（为避免空摹状词导致整句无真值，弗雷格曾硬性把“当今法国国王”指派为“零/空类”等人工指定指称）斥为“完全人为且显然拙劣”之举，进而亮出哲学术语史上著名的**格雷挽歌论证**（借托马斯·格雷《墓园挽歌》首句做例）：假如存在所谓可独立充当指称对象的“涵义/指称复合体（meaning vs denotation）”，那么当我们想单独谈论词组 C（如“《格雷挽歌》的首行”）自身的**涵义**而非它**所指的诗句**时，用加引号的 `\"C\"` 谈论的仅仅是语言字形，若改用“C 的涵义”，它又直接跃迁回原本指称对象的涵义而非我们需要抓住的那个抽象涵义本身——从而暴露把“涵义”当作与“指称”并立的独立逻辑实体会导致无穷纠缠。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/descriptions/",
+              "readingNote": {
+                "title": "精读要点：世纪悬案“格雷挽歌”论证究竟是在猛攻弗雷格，还是罗素自己在批判早年自己的《数学的原则》？",
+                "summary": "长达八十年间多数分析哲学家都以为这几页极其晦涩是因为罗素没读懂弗雷格；直至晚近档案考据揭示罗素真正靶子正是他自己 1903 年的“指代概念”。",
+                "location": "Mind 14 (1905), pp. 485–488",
+                "closeReading": "“格雷挽歌”段落被公认为分析哲学最难读懂的三页文本，精读需厘清当代罗素学界的两大共识突破：1）传统批判（如 Alonzo Church 与 Searle）抱怨罗素糊涂地把“引用符号的涵义”当成了无法用名字指称的神秘怪物——只要在弗雷格框架里引入更高一层的间接名称就轻松过关；2）然而以 Simon Blackburn, Alan Code, Peter Hylton 和 Michael Kremer 为代表的深层解读指出：罗素当时的真前提其实是《数学的原则》遗留的“单一直接实存对象原则”（“命题中的成分本身必须是逻辑主语，而不能带着非存在却可被谈论的两重面孔”）！如果允许在对象外另设涵义实体，涵义和对象之间的关系便无法在纯单层逻辑里被清晰陈述——这恰恰证明为什么罗素宁可彻底把摹状词“化简消失”，也不愿在世界里多塞进一个弗雷格“涵义”层。",
+                "sources": [
+                  {
+                    "label": "SEP · Bertrand Russell §4 & §8",
+                    "url": "https://plato.stanford.edu/entries/russell/"
+                  },
+                  {
+                    "label": "SEP · Descriptions §2–3",
+                    "url": "https://plato.stanford.edu/entries/descriptions/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "russell:work:principia-mathematica",
           "title": "数学原理",
-          "aliases": [],
+          "aliases": [
+            "Principia Mathematica",
+            "PM"
+          ],
           "year": "1910–1913",
-          "maturity": "guided",
-          "description": "二十世纪数理逻辑纪念碑式巨著，以分枝类型论规避集合悖论，系统尝试从纯粹逻辑公理推演全部算术与集合论基础。",
-          "attribution": "与怀特海合著（三卷）",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "二十世纪数理逻辑纪念碑式三卷巨著（计划中由怀特海独力执笔的几何第四卷未能刊行）。面对罗素悖论击垮弗雷格体系的危机，两位作者以“恶性循环原则”创立分枝类型论（ramified theory of types），结合“不完全符号”无类理论（*14, *20）以及颇具争议的可归约公理、无穷公理和乘法公理（选择公理），系统尝试从纯逻辑推演全部算术、实数与基数—序数算术基础。",
+          "attribution": "与怀特海（A. N. Whitehead）合著（三卷，1910–1913；1925–1927 年出版罗素增写第 2 版导论）",
+          "edition": "Vol. I–III（Cambridge UP）；导论（Chs. I–III）与星号编排命题 *1–*375",
+          "source": "https://plato.stanford.edu/entries/principia-mathematica/",
+          "catalog": "https://plato.stanford.edu/entries/russell-paradox/",
+          "readingNote": {
+            "title": "全书导读：用千页星号符号证明“1+1=2”，究竟救活了逻辑主义还是反证了它的边界？",
+            "summary": "在《数学原理》第 1 卷直至 *54.43（第 362 页，二版更至第 2 卷 *110.643）才正式证出“1+1=2”，而为逃出类型阶梯所补添的三条公理，反而亲手暴露出数学无法完全归约于纯逻辑重言式。",
+            "location": "Principia Mathematica, Vols. I–III (Intro, *1–*56, *100–*117)",
+            "closeReading": "《数学原理》在思想史上的双重悖论意义无可替代：1）作为工程奇迹，它在统一符号体系下（其“真值联结词 `~` 与 `∨`”记法后来几乎一统数理逻辑）把逻辑演绎严密推到了空前高度，深刻启发了哥德尔、卡尔纳普与维特根斯坦（尽管怀特海承担了庞大算术、级数与测量部分的主要符号演算工作，哲学导论与类型论构想主要由罗素主笔）；2）但在哲学根本立场上，为防止拉姆齐后来区分开来的“集合/逻辑悖论”与“语义/认识论悖论（如说谎者悖论、贝里悖论）”，分枝类型论硬把实数上确界定义拖入高阶恶性纠缠，迫使作者外挂“可归约公理”和假定世上有无穷多实体的“无穷公理”——维特根斯坦和哥德尔一针见血地指出，这两条根本不是纯逻辑真理！",
+            "sources": [
+              {
+                "label": "SEP · Principia Mathematica §1–4",
+                "url": "https://plato.stanford.edu/entries/principia-mathematica/"
+              },
+              {
+                "label": "SEP · Russell's Paradox",
+                "url": "https://plato.stanford.edu/entries/russell-paradox/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "russell:work:principia-mathematica:sec:ramified-types",
+              "kind": "chapter",
+              "name": "导论第 2 章·恶性循环原则、分枝类型论与可归约公理",
+              "title": "《数学原理》导论第 2 章·恶性循环原则、分枝类型论与可归约公理",
+              "location": "PM Vol. I, Introduction Ch. II & *12",
+              "text": "直面 1901 年自己致信弗雷格时揭露的“不包含自身的集合之集合”悖论以及说谎者、“不可在百字以内定义之最小整数”等语义悖论，罗素在导论第 2 章提出共同总病根并立下**恶性循环原则（Vicious Circle Principle）**：“凡涉及某集总体的任何东西，绝不可以是该总体的成员。”据此设计精巧却极繁复的**分枝类型论（Ramified Theory of Types）**：不仅按**类型（type）**严格禁止把属于个体（0 型）的谓词喂给一阶类或二阶类，还在同一类型内部依量化范围划分**阶次（order）**——凡包含“对一切 n 阶函数量化”的定义必然升到 n+1 阶。如此一来，一切自指悖论确被悉数封死；但灾难随踵而至：古典数学中“所有有上界实数集合必有最小上界”（戴德金切割）要求对“满足某定义的所有实数性质”取并集，所得实数阶次凭空跳高了一层而无法与普通实数归并运算！为挽救经典数学，第 *12 节被迫硬性引入一条极富争议的**可归约公理（Axiom of Reducibility）**：宣称对于任何高阶命题函项，必存在一个外延等价的一阶直谓函项。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/principia-mathematica/",
+              "readingNote": {
+                "title": "精读要点：拉姆齐（F. P. Ramsey）如何一刀切分出“逻辑悖论 vs 语义悖论”，解放了简化类型论？",
+                "summary": "1925 年年轻天才拉姆齐指出“可归约公理”纯属生硬补丁——只要把与语言定义相关的“说谎者语义悖论”从纯粹集合数学里剥离出去，根本不用“分枝阶次”！",
+                "location": "PM Vol. I, Intro Ch. II & *12（并参 PM 第 2 版导论 1925）",
+                "closeReading": "精读 PM 分枝类型论必掌握两条划时代后效：1）**拉姆齐 1925 切分**：拉姆齐证明《数学原理》一口气杂糅了两类性质截然不同的悖论——第一类是纯数学逻辑悖论（如罗素集合悖论、康托尔最大基数悖论），只需**简单类型论**（只分个体、类的类、类的类的类……而不按语言量词定义再切“阶次”）即可彻底根除，压根无需什么可归约公理！第二类则是“这句话为假”或“Berry 词数悖论”这类掺入了“真/指称/可定义”语言概念的**语义悖论**，本来就不该靠数学公理去堵（后来塔斯基用对象语言/元语言分层妥善解决）；2）即便在简单类型论中，“`0, 1, 2…` 会反复出现在每一层类型中导致无穷重复”与“需要额外假定无穷公理（世界上至少存在可数无穷多个个体）”，仍促使《数学原理》第 2 版罗素在维特根斯坦启发下尝试改用外延函项而终告折戟。",
+                "sources": [
+                  {
+                    "label": "SEP · Principia Mathematica §4.1",
+                    "url": "https://plato.stanford.edu/entries/principia-mathematica/"
+                  },
+                  {
+                    "label": "SEP · Russell's Paradox §3–4",
+                    "url": "https://plato.stanford.edu/entries/russell-paradox/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "russell:work:principia-mathematica:sec:incomplete-symbols-arithmetic",
+              "kind": "chapter",
+              "name": "导论第 3 章、*14 与 *20·“无类理论”、不完全符号与基数建构",
+              "title": "《数学原理》导论第 3 章、*14 与 *20·“无类理论”、不完全符号与基数建构",
+              "location": "PM Vol. I, Introduction Ch. III; *14, *20, *52–*54",
+              "text": "如果说《论指称》发明了消除日常名词的武器，《数学原理》则将它扩展成震撼集合论的**无类理论（No-Classes Theory）**：在导论第 3 章及 *14（正式形式化限定摹状词及其作用域算子）、*20（类的一般理论）中，罗素与怀特海宣布“集合/类（classes）根本不是真实存在于宇宙中的独立实体”——所有表面上谈论“类 `ẑ(φz)`”的数学命题，实际上全属如限定摹状词一样的**不完全符号**！凡断言“类 `ẑ(φz)` 具备属性 F”，都被严格语境改写为“存在一个与 `φ` 形式等价的直谓函项 `ψ` 具备属性 F”（`*20.01`）。这样既把“集合”一笔勾销而只剩下命题函项（属性）与个体，又把弗雷格《算术基础》§68 的“数作为等数类之类”翻译进类型安全体系（在 `*52–*54` 严格证明数 `1` 与 `2` 及基数加法 `1+1=2`），在 **无穷公理**（保证每一自然数所占的非空类不至于在有限世界尽头撞上空集而全盘坍缩相等）担保下展开后续算术证明。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/principia-mathematica/",
+              "readingNote": {
+                "title": "精读要点：从“无类理论”的奥卡姆节俭到“为何没有无穷公理，大数就会崩塌成同一个空集”？",
+                "summary": "如果宇宙中实际上总共只有 1000 个基本个体原子，那么在类型论里“拥有 1001 个元素的类”的类的集合就是空集——从而 1001、1002、1003 全都变成相等的空集！",
+                "location": "PM Vol. I, Intro Ch. III; *14, *20, *52–*54; Vol. II *110–*120",
+                "closeReading": "这一段暴露了《数学原理》逻辑主义最深刻的架构困境：1）在弗雷格的无分层系统里，他能用“0, 1, 2……”这些早已造出来的抽象数字本身当新对象去凑齐“n+1”个元素（永远不缺对象）；2）但在罗素严格禁止跨层混杂的类型论里，“数字 0”是**类的类**（第 2 类型），不能被塞进只装**个体**（第 0 类型）的篮子里去凑数！所以如果现实宇宙里的基本物理个体总共只有有限个 N，那么任何大于 N 的基数“N+1”“N+2”在个体层全都没有实例，按外延相等原则统统坍缩为同一个空类！于是罗素和怀特海不得不在第 2 卷引入纯粹经验—形而上学色彩的**无穷公理**（假设世界有无穷多不同个体），直接被维特根斯坦和蒯因斥为“逻辑主义失败的自白”。",
+                "sources": [
+                  {
+                    "label": "SEP · Principia Mathematica §2.2 & §4.2",
+                    "url": "https://plato.stanford.edu/entries/principia-mathematica/"
+                  },
+                  {
+                    "label": "SEP · Logical Atomism §2.4",
+                    "url": "https://plato.stanford.edu/entries/logical-atomism/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "russell:work:problems-of-philosophy",
           "title": "哲学问题",
-          "aliases": [],
+          "aliases": [
+            "The Problems of Philosophy"
+          ],
           "year": "1912",
-          "maturity": "guided",
-          "description": "脍炙人口的哲学导论，清晰展开现象与实在、亲知与摹状、归纳问题、共相存在以及哲学的理智价值。",
+          "maturity": "deep",
+          "description": "二十世纪英语哲学传播最广、清澈如水晶的小册子（被罗素戏称为“先令小书”）。却绝非浅薄通俗读物，而是精炼压缩了罗素中期认识论与柏拉图式实在论核心：藉“眼前这张棕色桌子”切入感觉材料 vs 物理对象、正面驳倒贝克莱观念论、确立“亲知 vs 摹状知识”二分，进而重审休谟归纳问题、批判康德先天观并悍然捍卫共相“潜存”实在世界。",
+          "edition": "全十五章（Home University Library, 1912；Oxford UP 经典重印）",
           "source": "https://www.gutenberg.org/ebooks/5827",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://plato.stanford.edu/entries/russell/",
+          "readingNote": {
+            "title": "全书导读：为什么一部百余页“哲学普及读物”会成为“认识论基础主义”与“共相实在论”的经典教科书靶标？",
+            "summary": "从感觉材料、亲知原则、归纳原则到“潜存”共相，这本 1912 年小书几乎集齐了后期维特根斯坦与蒯因联手批判的所有经典目标。",
+            "location": "The Problems of Philosophy, Chs. 1–15",
+            "closeReading": "将《哲学问题》视作“简易导论”会严重低估其体系厚度：第 1–5 章构建以“感觉材料（sense-data）”与直接“亲知（acquaintance）”为基石的间接实在论，逐一破除贝克莱混淆“感知活动”与“被感知对象”的唯心谬误；第 6–8 章回答休谟归纳怀疑与康德先验论（认为“2+2=4”及“如果 A 则 B”的必然普遍性不属于主观心智机制，而植根于“共相之间的客观关系”）；第 9–10 章大胆展开甚至连后来罗素自己也有所收敛的“共相潜存（subsist）柏拉图主义”；最终第 15 章以“哲学通过扩大想象边界而赋予心灵公民宇宙自由”的壮丽散文收束。",
+            "sources": [
+              {
+                "label": "SEP · Bertrand Russell §3 & §5",
+                "url": "https://plato.stanford.edu/entries/russell/"
+              },
+              {
+                "label": "Project Gutenberg · The Problems of Philosophy",
+                "url": "https://www.gutenberg.org/ebooks/5827"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "russell:work:problems-of-philosophy:sec:sense-data-acquaintance",
+              "kind": "chapter",
+              "name": "第 1–5 章·感觉材料、反驳贝克莱唯心论及“亲知 vs 摹状知识”",
+              "title": "《哲学问题》第 1–5 章·感觉材料、反驳贝克莱唯心论及“亲知 vs 摹状知识”",
+              "location": "Problems of Philosophy, Chs. 1–5",
+              "text": "第 1–3 章从注视房间的书桌入手：在不同灯光、角度下眼睛直接见到的颜色光泽与指尖触到的平滑硬度始终在变——这些直接呈现于感官之前的不是物理木桌本身，而是**感觉材料**（sense-data）。虽然笛卡尔式的怀疑表明外部木桌不能由演绎必然推出，第 2 章以“最简洁科学假说”（解释众人何以同时看见相似桌子及猫为何会吃饱走开）保留了独立外部物理实在。第 4 章正面驳倒贝克莱“存在即被感知”：贝克莱之所以误以为一切被感知到的事物全都在心灵“之内”，是因他未分清**认知行为**（apprehension，确系心灵心理事件）与该行为所指向的**对象**（sense-datum，如桌面棕色斑块，本身并无理由非得“住在心里”不可！）。第 5 章继而引入认识论总纲——**亲知知识（knowledge by acquaintance）**（无须任何中介推理与真理判断即直接意识到的事物：当下感觉材料、内省记忆、自身及部分共相）与**摹状知识（knowledge by description）**（藉“那个如此这般的东西”认识物理桌或历史人物俾斯麦），并重申：“我们所能理解的每一个命题，都必须完全由我们亲知的成分所构成。”",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/5827",
+              "readingNote": {
+                "title": "精读要点：第 4 章反击贝克莱的“行为—对象二分”如何成为分析哲学击败主观唯心论的标准武器？",
+                "summary": "承接摩尔 1903《反驳唯心论》，罗素一针指出“‘我意识到棕色’发生在心里”绝不等于“棕色斑块本身是心的属性”，从而打破内省闭合魔咒。",
+                "location": "Problems of Philosophy, Chs. 1–5（重点 Ch. 4 驳贝克莱 & Ch. 5 亲知原则）",
+                "closeReading": "精读 Chs. 1–5 须盯紧两处后世争端：1）**对贝克莱的双重攻防**：贝克莱的“主论证”（设想一棵无人感知的树时你自己就在感知它）正是混淆了“思想活动离不开思考者”与“思想内容/对象本身是否依赖思考者”——不过当代研究者也指出，贝克莱在《三篇对话》早已预判过感觉对象与感知心智的不可分性，并不轻易服输；2）**“私密感觉材料基础”之脆裂**：到后期维特根斯坦（“私人语言论证”）与塞拉斯（“所予神话”批判）登场时，正是直攻第 5 章“不需任何概念判断和语言规则就能直接无误‘亲知’纯感官斑块”的教条——其实甚至罗素自己在 1914 年后不久也放弃了“作为物理原因的不可知桌子”，改把物理桌子直接定义为跨视角感觉材料系列组成的逻辑构造！",
+                "sources": [
+                  {
+                    "label": "SEP · Bertrand Russell §3",
+                    "url": "https://plato.stanford.edu/entries/russell/"
+                  },
+                  {
+                    "label": "Gutenberg · Problems of Philosophy Chs. 1–5",
+                    "url": "https://www.gutenberg.org/ebooks/5827"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "russell:work:problems-of-philosophy:sec:induction-knowledge",
+              "kind": "chapter",
+              "name": "第 6 章·重审休谟归纳疑难与“归纳原则”公设",
+              "title": "《哲学问题》第 6 章·重审休谟归纳疑难与“归纳原则”公设",
+              "location": "Problems of Philosophy, Ch. 6",
+              "text": "第 6 章以家喻户晓的“农场主与鸡”寓言重现**休谟归纳问题**：那只每天早上九点听见脚步声就迎来食物的鸡，积累了成百上千次高度齐一的因果伴随经验后自信归结“脚步声永远意味着喂食”，直到感恩节早晨脚步声响起、它却被拧断了脖子。罗素冷静承认休谟的否定完全无懈可击：单靠过去太阳天天从东方升起与过去自然齐一性规律成立，绝不能从逻辑上推导出明天太阳也会升起，甚至任何企图用“归纳法过去一向管用”来证明归纳法的论证，都不过是在用归纳原则自己循环担保自己！然而与休谟彻底归于心理习俗不同，罗素主张**归纳原则**（当 A 与 B 伴随次数足够多且从未见反例时，二者在下一例继续伴随的概率趋近确定，尽管绝不能达致绝对必然）必须作为一条不能经经验反驳亦不能由经验证明的**独立先天逻辑原则**加以接受——否则人类不仅丧失科学规律知识，连“面包能充饥、明日太阳会升起”之日常期待也会全盘失去理性辩护。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/5827",
+              "readingNote": {
+                "title": "精读要点：从“罗素被拧脖子的火鸡”看波普尔为何骂“接受先天归纳原则”是向先验论投降",
+                "summary": "休谟将归纳归为自然心理习惯；罗素将归纳捧为不可证伪的“概率逻辑原则”；二十年后波普尔则干脆连归纳原则一并扔进垃圾堆。",
+                "location": "Problems of Philosophy, Ch. 6",
+                "closeReading": "把休谟 EHU §4、罗素 Ch. 6 与波普尔 LScD §1 并置对读，堪称认识论史上最清晰的三岔路口：1）**休谟**：承认归纳无法理性辩护，人靠心理习惯期待未来；2）**罗素**：既不愿放弃“我们有理由相信明日太阳升起且物理定律高度或然为真”的常识直觉，又看出经验绝证不出“未来像过去”，于是被迫退回一种**经验主义的最小先天论**——直接把概率递增的“归纳原则”立为一条无法证明、只能凭先天洞察承认的逻辑基本公理；3）**波普尔**：狠批罗素和莱欣巴哈的“概率归纳原则”其实在无限宇宙样本面前永远只能算出概率为 0（《科学发现的逻辑》§§1, 80），科学根本不需要、也不可能把理论归纳成“更或然”，它靠的只是大胆猜想后接受黑天鹅证伪！",
+                "sources": [
+                  {
+                    "label": "SEP · The Problem of Induction §2–3",
+                    "url": "https://plato.stanford.edu/entries/induction-problem/"
+                  },
+                  {
+                    "label": "Gutenberg · Problems of Philosophy Ch. 6",
+                    "url": "https://www.gutenberg.org/ebooks/5827"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "russell:work:problems-of-philosophy:sec:universals-apriori",
+              "kind": "chapter",
+              "name": "第 7–10 章·驳莱布尼茨与康德先验论、共相“潜存”实在论",
+              "title": "《哲学问题》第 7–10 章·驳莱布尼茨与康德先验论、共相“潜存”实在论",
+              "location": "Problems of Philosophy, Chs. 7–10",
+              "text": "第 7–8 章直面理性主义与康德先验论的共同核心问题——先天知识（如 `2+2=4` 或逻辑律）如何可能？罗素一方面继承莱布尼茨之后他自己的 1900 年名著对主谓逻辑局限的批判（指出“甲在乙之北”这种**非对称外部关系**绝无法被塞进单子或主词内在属性里），另一方面锋利反击康德把空间、时间与范畴归结于“人类心智先天主观架构”：如果“2+2=4”只是因人类头脑结构使然而成真，那么只要人类物种明天突变成另一种心智构造，`2+2` 岂非便不再等于 `4`？这种把客观必然真理绑在人类心理构造上的做法无异于“物种相对主义”！第 9–10 章为此提出正面方案——**共相实在论**：除了在时空中生灭变化的具体殊相“实存（exist）”之外，诸如“白”“正义”“在……之北”和算术关系等**共相（universals）**拥有非时空的、完全独立于一切心灵的客观**潜存（subsist）**（若不承认“相似性”至少作为真实关系共相存在，贝克莱与休谟式唯名论连“两个白东西相似”本身都必须陷入无限倒退！）。所有纯先天真理，实质上就是我们直接**亲知共相之间客观关系**的结果。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/5827",
+              "readingNote": {
+                "title": "精读要点：以“相似性关系（resemblance）的无限倒退”反击彻底唯名论，以及后来罗素的悄悄撤退",
+                "summary": "第 9 章证明即便唯名论者想把“白”拆成“像这张白纸的东西”，他至少必须承认“像（相似性）”本身是一个真实共相——否则他又得拿另一个“相似”来套娃！",
+                "location": "Problems of Philosophy, Chs. 8–10（重点 Ch. 8 驳康德；Ch. 9 相似性论证）",
+                "closeReading": "Chs. 8–10 堪称罗素早期“柏拉图式实在论”最高光的一刻，但随后几年的剧变同样极具戏剧性：1）**Ch. 9“相似性倒退论证”**：至今仍是当代形而上学辩论“共相是否存在”的核心保留曲目（D. M. Armstrong 在当代亦高度重估此论证）；2）**Ch. 8 驳康德的隐患**：罗素批判康德混淆了“我们对 2+2=4 的思维心理机制”和“客观必然真理本身”，但康德派反驳罗素误把先验统觉条件心理化成了生物学物种偶发机制；3）**向维特根斯坦的退却**：仅仅六年之后，受到《逻辑哲学论》“逻辑命题只是符号空洞重言式”与奥卡姆剃刀双重逼问，罗素在 1918 年《逻辑原子主义》里迅速从厚重的“共相世界实在论”撤退，甚至把逻辑常项和数学类全部交给符号规则去处理。",
+                "sources": [
+                  {
+                    "label": "SEP · Bertrand Russell §3",
+                    "url": "https://plato.stanford.edu/entries/russell/"
+                  },
+                  {
+                    "label": "Gutenberg · Problems of Philosophy Chs. 7–10",
+                    "url": "https://www.gutenberg.org/ebooks/5827"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "russell:work:logical-atomism",
           "title": "逻辑原子主义哲学",
-          "aliases": [],
+          "aliases": [
+            "The Philosophy of Logical Atomism"
+          ],
           "year": "1918",
-          "maturity": "guided",
-          "description": "受早期维特根斯坦启发所作的八次演讲，阐述通过逻辑分析揭示语言与世界底层原子事实结构的纲领。",
+          "maturity": "deep",
+          "description": "1918 年初罗素（自言受战前学生“我的朋友路德维希·维特根斯坦”启发）在伦敦所作的八次经典公开演讲。以无可匹敌的清晰文风，系统阐述怎样借一阶数理逻辑分析剥除自然语言伪实体表象，展示“世界是由彼此独立的原子事实而非单一整全绝对实体所构成”的多元本体论，并将“奥卡姆剃刀”与“逻辑构造”推向极致。",
+          "edition": "八讲（1918–1919 连载于 The Monist 28–29；收于 Logic and Knowledge, 1956）",
           "source": "https://sites.ualberta.ca/~francisp/NewPhil448/RussellPhilLogicalAtomismPears.pdf",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://plato.stanford.edu/entries/logical-atomism/",
+          "readingNote": {
+            "title": "全书导读：师徒同台却同床异梦——罗素与维特根斯坦的“两种逻辑原子主义”",
+            "summary": "虽在开篇大方致敬“当时音讯断绝的前线学生维特根斯坦”，但罗素把逻辑原子理解成“当下的感官材料斑块”，恰与维氏的纯先验无经验内容“简单对象”南辕北辙。",
+            "location": "Philosophy of Logical Atomism, Lectures I–VIII (1918)",
+            "closeReading": "把这部 1918 年八讲与同年维特根斯坦在奥匈战俘营定稿的《逻辑哲学论》并读，是最绝妙的哲学二重奏：二人都把“事实（facts）”而非“孤立事物（things）”抬上本体论核心，一致否定黑格尔—布拉德雷“宇宙是一颗唯一不可分绝对整体”的整全一元论；然而在“否定事实与一般事实是否存在”（Lectures III & V）、“信念命题如何不预设虚假命题实体”（Lecture IV 著名的“双动词命题”难题——曾被维特根斯坦 1913 年批垮罗素《知识论》手稿的致命一击！），以及“究竟什么是最后原子”（感官经验材料 vs 先验简单对象），两人的分歧早已决定了后期分析哲学分别迈向经验实证主义与先验语言结构两路。",
+            "sources": [
+              {
+                "label": "SEP · Russell's Logical Atomism §1–4",
+                "url": "https://plato.stanford.edu/entries/logical-atomism/"
+              },
+              {
+                "label": "Philosophy of Logical Atomism 原文 PDF",
+                "url": "https://sites.ualberta.ca/~francisp/NewPhil448/RussellPhilLogicalAtomismPears.pdf"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "russell:work:logical-atomism:sec:facts-atomic",
+              "kind": "chapter",
+              "name": "第 I–III 讲·原子事实、分子命题与“一般事实/否定事实”之争",
+              "title": "《逻辑原子主义哲学》第 I–III 讲·原子事实、分子命题与“一般事实/否定事实”之争",
+              "location": "Philosophy of Logical Atomism, Lectures I–III (and Lecture V)",
+              "text": "第 I 讲开宗明义确立多元实在论：**“世界包含事实，事实使命题或真或假……此外还有信念、愿望等对事实的态度。”**（刻意反击一元论：既然宇宙是一组彼此逻辑独立的原子事态之合集，那么只靠分析一只苹果内在性质绝推不出世上还有没有另一只苹果）。第 II 讲进一步把**逻辑专名**严格收窄到如“这”“那”这样当下直接指向某一瞬间感官殊相（particulars）的词——像“苏格拉底”“皮卡迪利广场”在逻辑上其实全是缩略了的限定摹状词！第 III 讲剖析命题结构与事实的同构界线：原子命题（如 `R(a,b)`）对应客观原子事实；然而“不仅有 `p` 且 `q`”这种分子合取并不对应世界里多出一颗叫“合取事实”的东西，而是取决于 `p` 与 `q` 各自真假；令人拍案的是在讨论“今天没下雨”与“所有人都必死”时，罗素犹豫却坦诚承认：除了肯定原子事实外，宇宙中还必须真正存在**否定事实**（negative facts，曾令哈佛听众差点哗然退场！）和**一般事实**（general facts，Lectures III & V）——因为仅靠列举世上一百个个别人会死，不外加“世上再无别人”这条一般事实，绝推不出“所有人皆有死”！",
+              "editorialPassage": true,
+              "reference": "https://sites.ualberta.ca/~francisp/NewPhil448/RussellPhilLogicalAtomismPears.pdf",
+              "readingNote": {
+                "title": "精读要点：为什么罗素在哈佛演讲提出“世界里真有否定事实”差点引起骚动？维特根斯坦怎么反驳？",
+                "summary": "若世界里只有正面的原子事实，那么使“粉笔不是黑色的”为真的事实究竟是什么？这就是当代形而上学著名的“Truthmaker（使真者）难题”源头。",
+                "location": "Philosophy of Logical Atomism, Lectures I–III & V",
+                "closeReading": "精读前三讲必须盯紧“肯定/否定/一般事实”这个令人惊愕却至今未解的本体论伤口：1）罗素本想靠对应论极简地只承认正面积极的原子事实；但他马上算了一笔逻辑账：既然每个否定句 `~p` 为真时不能没有客观依据，而原子事实本身与“不存在某物”之间又有逻辑空隙，罗素宁愿咬牙承认世界里实实在在有“否定事实”和“全体闭合一般事实”，这反而惹怒了早年维特根斯坦——在《逻辑哲学论》§§2.06, 4.0312, 4.0621 中，维氏狠批逻辑常项根本不代表世界里的东西，“非 p”只是指事态未出现（积极事态的缺席），绝无多余“否定事实”！2）同时不要漏掉第 IV 讲罗素面对“奥赛罗相信苔丝狄蒙娜爱凯西奥”这类信念命题的尴尬——在 1913 年遭维氏批垮多重关系判断理论后，罗素在此坦言“一个句子作为信念动词的客体，其逻辑形式竟像包含两个动词一样难以归入任何原子事实！”。",
+                "sources": [
+                  {
+                    "label": "SEP · Russell's Logical Atomism §4",
+                    "url": "https://plato.stanford.edu/entries/logical-atomism/"
+                  },
+                  {
+                    "label": "Philosophy of Logical Atomism PDF",
+                    "url": "https://sites.ualberta.ca/~francisp/NewPhil448/RussellPhilLogicalAtomismPears.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "russell:work:logical-atomism:sec:types-classes",
+              "kind": "chapter",
+              "name": "第 VI–VIII 讲·摹状词、类型论与以“逻辑构造”代替未知实体",
+              "title": "《逻辑原子主义哲学》第 VI–VIII 讲·摹状词、类型论与以“逻辑构造”代替未知实体",
+              "location": "Philosophy of Logical Atomism, Lectures VI–VIII",
+              "text": "后三讲集中挥动**奥卡姆剃刀**，把逻辑分析方法彻底贯彻至语言与形而上学清除：第 VI 讲系统重申限定摹状词、不完全符号与虚构名“皮卡迪利”之消解，强调“实在感（sense of reality）”对哲学家的重要性——绝对不可仅仅因为存在一部虚构小说里的名词“阿波罗”或“哈姆雷特”，就允许在逻辑宇宙里多塞进一个不生不灭的“虚假潜存对象”；第 VII 讲以平易例证阐释《数学原理》**类型论与类象征**：指出类符号跟摹状词一样只是不完全符号，不能像原子殊相那样无分层次地自己归属自己（解释“狮子集合是不是一头狮子？”之类型谬误）；第 VIII 讲《形而上学漫谈：究竟存在什么》正式发出纲领宣言——我们每天触碰的物理桌子、椅子，甚至作为连续实体的“自我”（人格）和数学点线，一概都不是终极原子，而是由短暂却真实存在的“一系列相连事件或感觉材料”拼构而成的**逻辑构造（logical constructions / logical fictions）**，从而彻底削除了藏在现象背后的不可知物质基质与笛卡尔精神实体。",
+              "editorialPassage": true,
+              "reference": "https://sites.ualberta.ca/~francisp/NewPhil448/RussellPhilLogicalAtomismPears.pdf",
+              "readingNote": {
+                "title": "精读要点：从“逻辑构造替代推论实体”到卡尔纳普《世界的逻辑构造》的直接血缘",
+                "summary": "1914 年《我们关于外部世界的知识》至 1918 年第 VIII 讲提出的“尽可能用已知项逻辑构造取代不可知推断实体”，直接点亮了维也纳学派。",
+                "location": "Philosophy of Logical Atomism, Lectures VI–VIII",
+                "closeReading": "读懂第 VIII 讲就把罗素从 1912《哲学问题》到 1921《心的分析》以及维也纳学派的演进脉络一次打通了：1）1912 年《哲学问题》中，罗素还只是谨慎把物理木桌看成从感觉材料背后**推论出来**的未知原因；到 1914–1918 年，他挥动在《数学原理》里尝过甜头的怀特海“广泛抽象法”和“无类构造法”，干脆不再保留桌子背后摸不着的实体，而把“桌子”直接定义为“跨所有观察者实际与可能角度之感觉外观（sensibilia）集合的逻辑构造”！2）卡尔纳普 1928 年在《世界的逻辑构造》（Aufbau）卷首公开奉罗素这一最高哲学格言为座右铭，企图用纯粹逻辑关系把整座物理与心理世界自下而上构造出来——直到后来蒯因在《经验论的两个教条》中一举指出这种逐句逻辑还原纲领为何行不通。",
+                "sources": [
+                  {
+                    "label": "SEP · Russell's Logical Atomism §2–3 & §5",
+                    "url": "https://plato.stanford.edu/entries/logical-atomism/"
+                  },
+                  {
+                    "label": "SEP · Bertrand Russell §5",
+                    "url": "https://plato.stanford.edu/entries/russell/"
+                  }
+                ]
+              }
+            }
+          ]
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "sartre",
@@ -21542,13 +23344,13 @@ window.philosophyAtlasData = {
       "fromPerson": "kant",
       "toPerson": "frege",
       "fromNode": "kant:work:pure-critique:sec:preface-intro",
-      "toNode": "frege:work:foundations-arithmetic",
+      "toNode": "frege:work:foundations-arithmetic:sec:anti-empiricism-psychologism",
       "type": "回应",
-      "note": "弗雷格在《算术基础》中直接检审康德关于“算术是先天综合判断”的论断，主张算术命题其实纯粹是分析的——只要用全新的量词逻辑替代旧三段论，算术就可完全还原为逻辑。",
+      "note": "弗雷格在《算术基础》开篇与结尾直接检审康德关于“算术是先天综合判断、依赖时间感性直观”的论断，指出康德受限于亚里士多德三段论贫弱形式，实则只要采用量词与函数—自变元逻辑，算术完全是纯分析的。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/frege/",
       "reference": {
-        "label": "弗雷格《算术基础》§§3–4, 87–89",
+        "label": "弗雷格《算术基础》§§3–4, 87–89 对照康德《纯粹理性批判》B14–17, A51/B75",
         "kind": "primary"
       },
       "additionalReference": null
@@ -21589,14 +23391,14 @@ window.philosophyAtlasData = {
       "id": "frege-husserl",
       "fromPerson": "frege",
       "toPerson": "husserl",
-      "fromNode": "frege:work:foundations-arithmetic",
+      "fromNode": "frege:work:foundations-arithmetic:sec:anti-empiricism-psychologism",
       "toNode": "husserl:work:logical-investigations:sec:prolegomena",
       "type": "回应",
-      "note": "弗雷格在 1894 年尖锐批评胡塞尔早期《算术哲学》混同了客观数理概念与主观心理活动；随后胡塞尔在《逻辑研究》第一卷《纯粹逻辑学导论》全面清算心理主义，完成向纯粹逻辑与现象学的决定性转折。",
+      "note": "弗雷格自《算术基础》导论立下反心理主义铁律，并于 1894 年书评尖锐批评胡塞尔早期《算术哲学》混同客观数理概念与主观心理表象活动；随后胡塞尔在《逻辑研究》第一卷《纯粹逻辑学导论》全面清算心理主义，完成向纯粹逻辑与现象学的决定性转折。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/husserl/",
       "reference": {
-        "label": "弗雷格评胡塞尔《算术哲学》（1894）与胡塞尔《逻辑研究》第一卷 §§17–51（Hua XVIII）",
+        "label": "弗雷格评胡塞尔《算术哲学》（1894）、《算术基础》§§26–27 与胡塞尔《逻辑研究》第一卷 §§17–51（Hua XVIII）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -21733,14 +23535,14 @@ window.philosophyAtlasData = {
       "id": "frege-russell",
       "fromPerson": "frege",
       "toPerson": "russell",
-      "fromNode": "frege:work:foundations-arithmetic",
-      "toNode": "russell:work:principia-mathematica",
+      "fromNode": "frege:work:grundgesetze:sec:basic-law-v-paradox",
+      "toNode": "russell:work:principia-mathematica:sec:ramified-types",
       "type": "回应",
-      "note": "1902 年罗素致信弗雷格，指出其《算术基本规律》第五公理导致“不包含自身的一切集合所组成的集合”这一致命悖论（罗素悖论），随后罗素借类型论在《数学原理》中重启逻辑主义工程。",
+      "note": "1902 年 6 月罗素致信弗雷格，指出其《算术基本规律》第五公理导致“不包含自身的一切集合所组成的集合”致命悖论（罗素悖论），迫使弗雷格在卷二《后记》承认体系根基动摇；随后罗素与怀特海在《数学原理》创立分枝类型论以延续逻辑主义工程。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/russell-paradox/",
       "reference": {
-        "label": "罗素致弗雷格信（1902 年 6 月 16 日）与《数学原理》导论",
+        "label": "罗素致弗雷格信（1902.6.16）、弗雷格《算术基本规律》I §20 & II《后记》、罗素《数学原理》导论第 2 章",
         "kind": "primary"
       },
       "additionalReference": null
@@ -21829,14 +23631,14 @@ window.philosophyAtlasData = {
       "id": "frege-wittgenstein",
       "fromPerson": "frege",
       "toPerson": "wittgenstein",
-      "fromNode": "frege:work:sense-and-reference",
+      "fromNode": "frege:work:sense-and-reference:sec:sinn-bedeutung",
       "toNode": "wittgenstein:work:tractatus:sec:world-facts",
       "type": "交往",
-      "note": "青年维特根斯坦三度赴耶拿拜访弗雷格，后者建议他去剑桥追随罗素；《逻辑哲学论》序言明确向“弗雷格的宏伟著作”致敬，并吸收了语境原则（§3.3）与涵义/指称思路。",
+      "note": "青年维特根斯坦三度赴耶拿拜访弗雷格，后者建议他赴剑桥追随罗素；《逻辑哲学论》序言公开向“弗雷格的宏伟著作”致敬，直接承接《算术基础》语境原则（§3.3），同时反对将句子当成“真/假值专名”而改以图像论改造涵义与指称之分。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/wittgenstein/",
       "reference": {
-        "label": "维特根斯坦《逻辑哲学论》序言与 §§3.3–3.314",
+        "label": "维特根斯坦《逻辑哲学论》序言、§§3.144, 3.3–3.314, 4.063 对照弗雷格《算术基础》§62 &《论涵义与指称》",
         "kind": "primary"
       },
       "additionalReference": null
@@ -21845,14 +23647,14 @@ window.philosophyAtlasData = {
       "id": "russell-wittgenstein",
       "fromPerson": "russell",
       "toPerson": "wittgenstein",
-      "fromNode": "russell:work:logical-atomism",
+      "fromNode": "russell:work:logical-atomism:sec:facts-atomic",
       "toNode": "wittgenstein:work:tractatus:sec:logic-tautology",
       "type": "师承",
-      "note": "维特根斯坦在剑桥师从罗素期间展开激烈辩论，深刻影响了罗素的《逻辑原子主义哲学》，又在《逻辑哲学论》中彻底推翻罗素类型论与逻辑常项指称观，转而提出真值函项与重言式观。",
+      "note": "维特根斯坦在剑桥师从罗素期间展开激烈辩论，深刻重塑了罗素的《逻辑原子主义哲学》（罗素第 I 讲开篇公开致谢这位前线门生）；同时维特根斯坦在《逻辑哲学论》中彻底拒斥罗素类型论与“否定/一般事实”及逻辑常项指称观，转而提出真值函项与重言式观。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/wittgenstein/",
       "reference": {
-        "label": "维特根斯坦《逻辑哲学论》序言、§§3.33–3.333, 4.0312, 5.4",
+        "label": "维特根斯坦《逻辑哲学论》序言、§§3.33–3.333, 4.0312, 5.4 对照罗素《逻辑原子主义哲学》第 I–III, VII 讲",
         "kind": "primary"
       },
       "additionalReference": null
@@ -21909,14 +23711,14 @@ window.philosophyAtlasData = {
       "id": "frege-carnap",
       "fromPerson": "frege",
       "toPerson": "carnap",
-      "fromNode": "frege:work:begriffsschrift",
+      "fromNode": "frege:work:begriffsschrift:sec:function-quantifier",
       "toNode": "carnap:work:aufbau",
       "type": "师承",
-      "note": "卡尔纳普在耶拿大学连续修读弗雷格的《概念文字》与逻辑课，成为弗雷格最杰出的亲传弟子之一，并将弗雷格的逻辑工具转化为维也纳学派形式语义学与逻辑分析的利器。",
+      "note": "卡尔纳普在耶拿大学连续修读弗雷格《概念文字》及逻辑课程，是弗雷格最杰出的亲传弟子；他在《世界的逻辑构造》与《意义与必然性》中系统继承弗雷格的谓词量词演算与涵义/指称思路（改铸为内涵/外延方法），成为逻辑经验主义形式语义学的引擎。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/carnap/",
       "reference": {
-        "label": "卡尔纳普《知识自传》第 1 节",
+        "label": "卡尔纳普《知识自传》第 1 节与《意义与必然性》§28–30 对照弗雷格《概念文字》与《论涵义与指称》",
         "kind": "primary"
       },
       "additionalReference": null
@@ -22488,11 +24290,11 @@ window.philosophyAtlasData = {
       "fromNode": "popper:work:logic-scientific-discovery:sec:demarcation",
       "toNode": "kuhn:work:structure-scientific-revolutions:sec:normal-science-crisis",
       "type": "回应",
-      "note": "库恩以科学史事实反驳波普尔的持续证伪论：科学家平时并非忙于推翻基础理论，而是在“范式”指引下解谜，遇到个别反常首先怀疑实验而非立刻放弃范式；1965 年伦敦国际 colloquium 二人正面交锋。",
+      "note": "库恩以科学史实证研究直接挑战波普尔《科学发现的逻辑》的持续证伪主义：指出成熟科学家平时并非忙于推翻基础定律，而是在“范式”指引下解谜，遇到反常首先检讨实验条件与辅助假说而非立刻证伪核心范式，唯有反常积重难返引发危机时才出现范式革命。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/thomas-kuhn/",
       "reference": {
-        "label": "库恩《发现的逻辑还是研究的心理学？》（1970）与《科学革命的结构》第 8、12 章",
+        "label": "库恩《科学革命的结构》第 8、12 章与《必要的张力》第 11 章（1970）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -22504,11 +24306,11 @@ window.philosophyAtlasData = {
       "fromNode": "quine:work:from-logical-point:sec:two-dogmas-essay",
       "toNode": "kuhn:work:structure-scientific-revolutions:sec:incommensurability-postscript",
       "type": "承接",
-      "note": "库恩在《科学革命的结构》序言及 1969 年后记中点名感谢蒯因对分析/综合二分的瓦解与翻译不确定性洞见，认为二者为理解范式间“不可通约性”与观察渗透理论提供了语言哲学支撑。",
+      "note": "库恩在《科学革命的结构》序言及《1969 年后记》第 5 节公开致谢蒯因在《经验论的两个教条》中对分析/综合二分的瓦解与在《语词和对象》中提出的“彻底翻译不确定性”，并据以澄清竞争范式间的局部语义不可通约与局部转译路径。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/thomas-kuhn/",
       "reference": {
-        "label": "库恩《科学革命的结构》序言、1969 年后记 §5",
+        "label": "库恩《科学革命的结构》序言、1969 年后记 §5 对照蒯因《两个教条》与《语词和对象》第 2 章",
         "kind": "primary"
       },
       "additionalReference": null
@@ -23294,7 +25096,7 @@ window.philosophyAtlasData = {
       "fromPerson": "leibniz",
       "toPerson": "frege",
       "fromNode": "leibniz:work:discourse-metaphysics:sec:sec1-13",
-      "toNode": "frege:work:begriffsschrift",
+      "toNode": "frege:work:begriffsschrift:sec:function-quantifier",
       "type": "承接",
       "note": "弗雷格在《概念文字》序言与《算术基础》§65 公开援引莱布尼茨“通用特征语言”（lingua characteristica）与“推理演算”（calculus ratiocinator）构想及 salva veritate 同一判准，以形式谓词逻辑实现莱布尼茨理性主义符号逻辑百年夙愿。",
       "main": false,
@@ -23310,7 +25112,7 @@ window.philosophyAtlasData = {
       "fromPerson": "leibniz",
       "toPerson": "russell",
       "fromNode": "leibniz:work:discourse-metaphysics:sec:sec1-13",
-      "toNode": "russell:work:problems-of-philosophy",
+      "toNode": "russell:work:problems-of-philosophy:sec:universals-apriori",
       "type": "回应",
       "note": "罗素于 1900 年撰写《对莱布尼茨哲学的批判性阐释》，指出莱布尼茨整套无窗单子形而上学深植于“凡命题皆可还原为主词—谓词形式”的传统逻辑假设；正是为克服莱布尼茨无法容纳“外部关系”的困境，罗素建构起多元关系逻辑与逻辑原子论。",
       "main": false,
@@ -23369,6 +25171,198 @@ window.philosophyAtlasData = {
       },
       "additionalReference": null,
       "label": "理性极限：赌注决断 vs 信仰跳跃"
+    },
+    {
+      "id": "mill-frege",
+      "fromPerson": "mill",
+      "toPerson": "frege",
+      "fromNode": "mill:work:system-of-logic:sec:book2-deduction-empiricism",
+      "toNode": "frege:work:foundations-arithmetic:sec:anti-empiricism-psychologism",
+      "type": "回应",
+      "note": "弗雷格在《算术基础》§§7–11 与 §§23–25 集中炮轰密尔《逻辑体系》第二卷把算术定律归结为物理石子或姜饼堆积经验归纳的学说，反证零与超大数皆无物理堆积体验、且数字属于概念而非物理聚合，一举立起逻辑主义反经验论防线。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/frege/",
+      "reference": {
+        "label": "弗雷格《算术基础》§§7–11, 23–25（1884）对照密尔《逻辑体系》2.6（CW VII:252–262）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "frege-russell-denoting",
+      "fromPerson": "frege",
+      "toPerson": "russell",
+      "fromNode": "frege:work:sense-and-reference:sec:sinn-bedeutung",
+      "toNode": "russell:work:on-denoting:sec:grays-elegy-frege",
+      "type": "回应",
+      "note": "在《论指称》（Mind 1905）中段，罗素以晦涩却著名的“格雷挽歌”论证正面交锋弗雷格《论涵义与指称》：拒绝把“涵义”与“指称”双双当作可充当指涉客体的实体层，改以在命题语境中完全消去限定摹状词的不完全符号方案重构同一性与空指称。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/descriptions/",
+      "reference": {
+        "label": "罗素《论指称》（Mind 14, 1905, pp. 483–488）对照弗雷格《论涵义与指称》（1892）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "berkeley-russell",
+      "fromPerson": "berkeley",
+      "toPerson": "russell",
+      "fromNode": "berkeley:work:principles:sec:part1-1-33",
+      "toNode": "russell:work:problems-of-philosophy:sec:sense-data-acquaintance",
+      "type": "回应",
+      "note": "罗素在《哲学问题》第 4 章《唯心论》直接检验贝克莱“存在即被感知”，指出贝克莱混淆了作为心理活动的“认知行为”（apprehension）与作为认知对象的“感觉材料”（sense-datum），论证对象本身无须必然依存于心智之内。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/russell/",
+      "reference": {
+        "label": "罗素《哲学问题》第 4 章（1912）对照贝克莱《人类知识原理》§§1–24",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "hume-russell",
+      "fromPerson": "hume",
+      "toPerson": "russell",
+      "fromNode": "hume:work:enquiry-understanding:sec:sec4-5",
+      "toNode": "russell:work:problems-of-philosophy:sec:induction-knowledge",
+      "type": "回应",
+      "note": "罗素在《哲学问题》第 6 章以“农场主与鸡”寓言重审休谟《人类理解研究》第 4–5 节的归纳怀疑，承认经验绝无法无循环证明“未来必相似于过去”，但拒绝休谟的纯心理习惯解，转而主张必须把概率性“归纳原则”视为独立先天逻辑公设。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/induction-problem/",
+      "reference": {
+        "label": "罗素《哲学问题》第 6 章（1912）对照休谟《人类理解研究》§§4–5（SBN 25–55）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "kant-russell",
+      "fromPerson": "kant",
+      "toPerson": "russell",
+      "fromNode": "kant:work:pure-critique:sec:aesthetic",
+      "toNode": "russell:work:problems-of-philosophy:sec:universals-apriori",
+      "type": "回应",
+      "note": "罗素在《哲学问题》第 8 章《先天知识如何可能》正面批判康德将数学与逻辑必然性归因于“人类心智先天直觉结构”，指出此举将招致“物种若变更则 `2+2` 不再等于 4”的心理学相对主义危机，改以独立于心灵潜存的客观共相关系解释先天真理。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/russell/",
+      "reference": {
+        "label": "罗素《哲学问题》第 8–9 章（1912）对照康德《纯粹理性批判·先验感性论》",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "dewey-quine",
+      "fromPerson": "dewey",
+      "toPerson": "quine",
+      "fromNode": "dewey:work:quest-for-certainty:sec:spectator-theory",
+      "toNode": "quine:work:ontological-relativity:sec:inscrutability-relativity",
+      "type": "承接",
+      "note": "蒯因在 1968 年哥伦比亚大学约翰·杜威讲座《本体论的相对性》开篇公开致敬杜威反基础主义自然主义，与杜威共同拒斥“意义博物馆神话”及超脱于科学探究之外的旁观者第一哲学，将意义与认识论彻底锚入物理—行为共同世界。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/quine/",
+      "reference": {
+        "label": "蒯因《本体论的相对性及其他论文》第 2 章开篇（1969:26–29）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "quine-rawls",
+      "fromPerson": "quine",
+      "toPerson": "rawls",
+      "fromNode": "quine:work:from-logical-point:sec:two-dogmas-essay",
+      "toNode": "rawls:work:theory-of-justice:sec:reflective-equilibrium",
+      "type": "承接",
+      "note": "罗尔斯在《正义论》序言及 §§9, 87 明确致谢蒯因（及伯顿·德雷本的转述）使自己确信“意义与分析性观念在道德理论中并不起实质作用”，转而将《语词和对象》§53“作为消除的阐释”与整体主义互相调适融铸为“反思平衡”方法论。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/rawls/",
+      "reference": {
+        "label": "罗尔斯《正义论》序言（1971:ix–x）、§§9, 87 脚注对照蒯因《两个教条》与《语词和对象》§53",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "kuhn-popper",
+      "fromPerson": "kuhn",
+      "toPerson": "popper",
+      "fromNode": "kuhn:work:essential-tension:sec:tradition-popper-debate",
+      "toNode": "popper:work:conjectures-refutations:sec:science-pseudo-science",
+      "type": "回应",
+      "note": "1965 年伦敦国际科学哲学讨论会及 1970 年论文集《批判与知识的增长》中，波普尔撰文《常规科学及其危险》严厉批评库恩把科学家日常研究描绘成不加怀疑顺从权威范式的“常规解谜”将危及科学批判灵魂与自由文明，而库恩在《必要的张力》第 11 章逐条反唇相讥。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/thomas-kuhn/",
+      "reference": {
+        "label": "波普尔《常规科学及其危险》（1970）对读 库恩《必要的张力》第 11 章（1970/1977）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "plato-popper",
+      "fromPerson": "plato",
+      "toPerson": "popper",
+      "fromNode": "plato:work:republic:sec:book5-7",
+      "toNode": "popper:work:open-society:sec:spell-of-plato",
+      "type": "回应",
+      "note": "波普尔在《开放社会及其敌人》卷一《柏拉图的魔咒》对《理想国》发起二十世纪最具争议也最震撼的自由主义批判，将哲学王统治、高贵谎言审查与刚性阶级分工剖析为冻结历史变迁的封闭部落极权原型，并以“可和平撤换政府制度”正面重构民主问法。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/popper/",
+      "reference": {
+        "label": "波普尔《开放社会及其敌人》卷一第 6–10 章（1945）对照柏拉图《理想国》卷五–七",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "hegel-popper",
+      "fromPerson": "hegel",
+      "toPerson": "popper",
+      "fromNode": "hegel:work:philosophy-of-right:sec:state-world-history",
+      "toNode": "popper:work:open-society:sec:hegel-prophecy",
+      "type": "回应",
+      "note": "波普尔在《开放社会及其敌人》卷二第 12 章猛烈抨击黑格尔《法哲学原理》的民族国家主权观、世界历史法庭说与辩证法对矛盾律的取消，斥之为迎合现代极权与“神谕式”非理性主义的源头（考夫曼等学者后亦指出其二手引文多有偏误）。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/popper/",
+      "reference": {
+        "label": "波普尔《开放社会及其敌人》卷二第 12 章（1945）对照黑格尔《法哲学原理》§§257–360",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "marx-popper",
+      "fromPerson": "marx",
+      "toPerson": "popper",
+      "fromNode": "marx:work:german-ideology:sec:premises-production",
+      "toNode": "popper:work:open-society:sec:marx-open-society",
+      "type": "回应",
+      "note": "波普尔在《开放社会及其敌人》卷二第 13–22 章一方面由衷称赞马克思反对早期放任资本主义剥削的道德热忱与社会学洞见，另一方面痛批历史唯物主义滑向不可证伪的经济历史决定论与无条件大预言，力主以民主法治干预与零星社会工程代替整体革命。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/popper/",
+      "reference": {
+        "label": "波普尔《开放社会及其敌人》卷二第 13–22 章（1945）与《猜想与反驳》第 1 章（1963）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "kant-popper",
+      "fromPerson": "kant",
+      "toPerson": "popper",
+      "fromNode": "kant:work:pure-critique:sec:preface-intro",
+      "toNode": "popper:work:objective-knowledge:sec:bucket-searchlight-induction",
+      "type": "回应",
+      "note": "波普尔高度推崇康德“哥白尼革命”看透人类理智主动把理论框架投向自然界、从而击败经验主义“心灵被动水桶”幻想，但在《科学发现的逻辑》§29、《猜想与反驳》第 7 章与《客观知识》第 1–2 章中将康德绝对无误的“先天图式”改造为可错且受经验淘汰检验的大胆探照灯猜想。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/popper/",
+      "reference": {
+        "label": "波普尔《猜想与反驳》第 7 章、《客观知识》第 1–2 章、LScD §29 对照康德《纯粹理性批判》B 序言",
+        "kind": "primary"
+      },
+      "additionalReference": null
     }
   ],
   "traditions": [

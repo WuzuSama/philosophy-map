@@ -13,17 +13,67 @@
   "era": "twentieth",
   "domain": "epistemology",
   "maturity": "deep",
-  "summary": "二十世纪影响最广的科学哲学家与自由主义政治思想家之一。波普尔用“可证伪性”取代逻辑实证主义的“可证实性”来划定科学与伪科学的界限，并把批判理性主义的试错精神延伸为捍卫“开放社会”、批判历史决定论的政治哲学。",
+  "summary": "二十世纪最具影响力的科学哲学家与批判理性主义政治思想家之一。在科学哲学中，波普尔全盘接纳休谟对归纳推理的否定而反叛维也纳学派“可证实性与归纳概率”，凭借真假不对称逻辑立起“可证伪性”科学划界准绳，以公共约定决断破解基础陈述“弗里斯三难”；在政治哲学中，将可错试错精神延拓为对柏拉图、黑格尔与马克思“历史决定论”的系统批判，以“零星社会工程”与和平更迭政权制度捍卫可自纠错的“开放社会”，晚年则借“世界 3”与进化认识论统一客观知识。",
+  "scopeNote": "横跨维也纳、新西兰与英国三段思想历程：青年时期在维也纳受爱因斯坦广义相对论“冒险预言受日食检验”震撼，与卡尔纳普、石里克等维也纳学派成员往来切磋却自居“官方反对派”，1934 年底出版德文代表作《研究的逻辑》（Logik der Forschung，版记 1935）；纳粹吞并奥地利前夕流亡新西兰坎特伯雷大学学院，潜心写下两卷本《开放社会及其敌人》（1945）与期刊连载后成书的《历史决定论的贫困》（1944–1945 刊，1957 单行）；1946 年赴伦敦政治经济学院执教（与哈耶克惺惺相惜），1959 年增订英译本《科学发现的逻辑》（补充大量概率倾向论与确证度附录），1963 年辑成演讲论文集《猜想与反驳》，1972 年出版《客观知识》奠基“世界 3”实在论与达尔文进化认识论，晚年整理三卷本《科学发现的逻辑后记》（1982–1983）。",
   "source": "https://plato.stanford.edu/entries/popper/",
+  "additionalSources": [
+    {
+      "label": "SEP · The Problem of Induction",
+      "url": "https://plato.stanford.edu/entries/induction-problem/"
+    },
+    {
+      "label": "SEP · Science and Pseudo-Science",
+      "url": "https://plato.stanford.edu/entries/pseudo-science/"
+    },
+    {
+      "label": "SEP · Scientific Method",
+      "url": "https://plato.stanford.edu/entries/scientific-method/"
+    }
+  ],
+  "corpus": {
+    "note": "波普尔四大代表作通行引证体系：《科学发现的逻辑》（Logik der Forschung, 1934/1935；英文增订版 The Logic of Scientific Discovery, LScD，1959/Routledge 2002）国际学界统一以德英双版对应的 §§1–85 节号（及 1959 年版附录 `*i–*xii`）引证；《开放社会及其敌人》（The Open Society and Its Enemies, OSE，Routledge 1945 / Princeton UP 2013）按卷一（Chs. 1–10《柏拉图的魔咒》）与卷二（Chs. 11–25《预言的高潮：黑格尔、马克思及余波》）引证；《猜想与反驳》（Conjectures and Refutations, CR，Routledge 1963）按第 1–20 章引证；《客观知识》（Objective Knowledge, OK，Oxford UP 1972/1979）按第 1–9 章引证。中文通行查汝强、邱仁宗、傅季重、陆衡、舒炜光等译本。",
+    "references": [
+      {
+        "label": "SEP · Karl Popper 主条目",
+        "url": "https://plato.stanford.edu/entries/popper/"
+      },
+      {
+        "label": "SEP · Science and Pseudo-Science",
+        "url": "https://plato.stanford.edu/entries/pseudo-science/"
+      },
+      {
+        "label": "SEP · The Problem of Induction",
+        "url": "https://plato.stanford.edu/entries/induction-problem/"
+      }
+    ]
+  },
+  "keywords": [
+    "可证伪性",
+    "弗里斯三难",
+    "猜想与反驳",
+    "开放社会",
+    "世界3"
+  ],
   "featuredWorkTitles": [
     "科学发现的逻辑",
-    "开放社会及其敌人"
+    "开放社会及其敌人",
+    "猜想与反驳",
+    "客观知识"
   ],
   "themes": [
     {
       "id": "popper:theme:falsificationism",
-      "title": "归纳难题与可证伪性划界",
-      "guide": "再多只白天鹅也无法逻辑证实“所有天鹅都是白的”，但一只黑天鹅即可证伪它；真正科学理论的标志不是寻找佐证，而是敢于做出冒着被经验反驳风险的精准预言。",
+      "title": "归纳否定、划界问题与可证伪性不对称",
+      "guide": "坦然接受休谟关于“无限全称自然律绝不可能从有限观察中归纳证实（甚至归纳概率也为零）”的铁论，反驳维也纳学派把可证实性当作意义标准的错误路向：真正区分科学与伪科学（如占星术及受免疫策略庇护的精神分析与宿命论）的，不是理论有没有“科学意义”，而是其逻辑形式上能否做出与潜在观察冲突、愿冒被经验反驳（modus tollens）风险的可证伪预言。",
+      "workIds": [
+        "popper:work:logic-scientific-discovery",
+        "popper:work:conjectures-refutations"
+      ]
+    },
+    {
+      "id": "popper:theme:empirical-basis",
+      "title": "基础陈述约定性、“弗里斯三难”与确证度",
+      "guide": "针对经验基础的致命发问：充当理论反驳裁判的“基础陈述”（描述某时空区域可观察事件的单称存在句）本身如何成立？感官直觉心理体验只能激励人而绝不能逻辑证明陈述（反驳心理主义），唯有靠研究共同体经由公共实验程序**暂时约定接受**、同时永远敞开供后人随时继续复检（化解独断—倒退—心理主义的“弗里斯三难”）。经受最严酷险峻考验却未被击倒的假说并非更“可归纳为真”，而是获得高“确证度”（Bewährung）。",
       "workIds": [
         "popper:work:logic-scientific-discovery",
         "popper:work:conjectures-refutations"
@@ -31,8 +81,8 @@
     },
     {
       "id": "popper:theme:critical-rationalism",
-      "title": "猜想与反驳、进化认识论",
-      "guide": "知识增长遵循从问题出发、提出大胆猜想并接受严酷批判检验的试错模式；真理是科学不断逼近的调节性理想，但任何理论永远只是暂时的猜想。",
+      "title": "猜想与反驳、逼真度与“世界 3”进化认识论",
+      "guide": "以达尔文试错淘汰模型重绘科学演化图式 `P1 → TT → EE → P2`（遭遇问题→大胆试探性猜想→严酷批判排除错误→诞生更深问题），在《猜想与反驳》借塔斯基符合论建构客观“逼真度”（verisimilitude）标尺；并在《客观知识》驳斥被动吸收感觉的“水桶理论”，建立独立于物理世界（世界 1）与主观心理世界（世界 2）的客观思想产品实在域——“世界 3”（科学问题、理论和批判论证）。",
       "workIds": [
         "popper:work:conjectures-refutations",
         "popper:work:objective-knowledge"
@@ -40,80 +90,447 @@
     },
     {
       "id": "popper:theme:open-society",
-      "title": "批判历史决定论与开放社会",
-      "guide": "由于未来知识增长不可预知，不存在必然的历史铁律；乌托邦整体工程容易滑向极权，理性政治应采取允许纠错与和平更替统治者的“零星社会工程”。",
+      "title": "批判历史决定论、“零星社会工程”与开放社会防错",
+      "guide": "把科学哲学可错论贯彻到政治制度设计：在逻辑上证明“人类未来科学知识增长原则上不可事前预知”，从而一举摧毁宣称掌握人类社会必然铁律的“历史决定论”。严厉批判柏拉图理想国、黑格尔国家神学与决定论倾向的整体乌托邦蓝图必然沦为暴政，提出政治核心问题不是“谁该掌权”，而是“怎样建立制度使得不称职统治者无需流血即可和平被选票撤换”，并以可测量可撤回的“零星社会工程”减除现实痛苦。",
       "workIds": [
         "popper:work:open-society",
         "popper:work:poverty-historicism"
       ]
     }
   ],
+  "themeRelations": [
+    {
+      "from": "popper:theme:falsificationism",
+      "to": "popper:theme:empirical-basis",
+      "label": "地基防滑",
+      "note": "宣称全称规律要被单称基础陈述反驳后，立刻面临“基础陈述自己凭什么不算死板教条或心理主观印象”之拷问；“弗里斯三难”的常规约定解法保障了整个证伪工程的可检验性与开放性。"
+    },
+    {
+      "from": "popper:theme:falsificationism",
+      "to": "popper:theme:critical-rationalism",
+      "label": "演化展开",
+      "note": "可证伪主义并非只做静态划界刀片；它要求不断抛弃被反驳的旧假说而提出信息量更大、风险更高的新猜想，从而生成从“水桶论”到“探照灯与世界 3”的动态增长模型。"
+    },
+    {
+      "from": "popper:theme:falsificationism",
+      "to": "popper:theme:open-society",
+      "label": "政治同构",
+      "note": "正如科学绝对容不得特设免疫护身符，“开放社会”与民主机制本质上就是把批判试错法写进宪制——废除绝对真理权威独占，以和平纠错和公共批判取代暴力清洗。"
+    },
+    {
+      "from": "popper:theme:critical-rationalism",
+      "to": "popper:theme:open-society",
+      "label": "驳预言基石",
+      "note": "知识增长与问题突破本质上具有创造性不可预测性，这一认识论铁则直接堵死了柏拉图、黑格尔与历史决定论企图提前设计全盘历史终局蓝图的理论合法性。"
+    }
+  ],
   "works": [
     {
       "id": "popper:work:logic-scientific-discovery",
       "title": "科学发现的逻辑",
-      "aliases": [],
+      "aliases": [
+        "研究的逻辑",
+        "Logik der Forschung",
+        "The Logic of Scientific Discovery",
+        "LScD"
+      ],
       "year": "1934/1959",
       "maturity": "deep",
-      "description": "批判维也纳学派的归纳证实原则，系统建立演绎检验法与可证伪性（falsifiability）科学划界标准。",
-      "catalog": "https://plato.stanford.edu/entries/popper/",
-      "readingNote": null,
+      "description": "二十世纪科学哲学最具革命性的经典之一（1934 年德文原名《研究的逻辑》，1959 年波普尔亲译增订为英文《科学发现的逻辑》）。全面清算维也纳学派归纳证实与“意义/无意义”教条，依托逻辑不对称性立起可证伪性划界基准、以常规约定决断破解经验基础“弗里斯三难”，并以非归纳的“确证度”取代概率确认论。",
+      "edition": "十章 §§1–85 + 1959 年英文版附录 *i–*xii（Routledge Classics 重印）",
+      "source": "https://plato.stanford.edu/entries/popper/",
+      "catalog": "https://plato.stanford.edu/entries/pseudo-science/",
+      "readingNote": {
+        "title": "全书导读：为什么说“维也纳学派的批判者”最终成了逻辑经验主义最著名的“葬送者”？",
+        "summary": "石里克与卡尔纳普一度把波普尔当成“逻辑实证主义内部讨论验证规则的朋友”，实则全书从第 1 节起就在彻底拆除整座经验归纳与语义清除大厦。",
+        "location": "LScD Chs. 1–10 (§§1–85)",
+        "closeReading": "阅读《科学发现的逻辑》须牢记其严密的反康德兼反实证主义结构：第 1 章确立“两项基本难题”（休谟归纳难题与康德划界难题）并证明归纳哪怕靠概率算也是零（第 8 章 §§79–81 继续展开）；第 3–4 章解剖“全称科学陈述禁止某些观察态”的逻辑结构，正式给出潜在证伪者定义；第 5 章以“在沼泽地上打木桩”喻绝妙化解实验观察句本身不确定的“弗里斯三难”；第 6 章定量定义可检验度/经验内容；第 10 章确立非归纳的“确证度”（corroboration）。后世对“迪昂—蒯因整体论击穿朴素证伪”（单一假说从未独自面临实验反驳）的挑战亦必须对照 §§18–22 阅读。",
+        "sources": [
+          {
+            "label": "SEP · Karl Popper §3–6",
+            "url": "https://plato.stanford.edu/entries/popper/"
+          },
+          {
+            "label": "SEP · Science and Pseudo-Science",
+            "url": "https://plato.stanford.edu/entries/pseudo-science/"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "popper:work:logic-scientific-discovery:sec:demarcation",
           "kind": "chapter",
-          "name": "归纳问题与可证伪性划界",
-          "title": "《科学发现的逻辑》归纳问题与可证伪性划界",
-          "location": "第1章 §§1–6",
-          "text": "波普尔指出经验科学陈述与逻辑重言式或形而上学之根本区别，在于经验体系必须有可能被经验证据所反驳；不可反驳并非理论的优点，而是其脱离科学检验的缺陷。",
+          "name": "第 1、4 章 §§1–6, 19–24·拒绝归纳、划界难题与可证伪性不对称",
+          "title": "《科学发现的逻辑》第 1、4 章 §§1–6, 19–24·拒绝归纳、划界难题与可证伪性不对称",
+          "location": "LScD Ch. 1 §§1–6; Ch. 4 §§19–24",
+          "text": "第 1 节断然宣布**休谟归纳怀疑论无可辩驳**：无论观察过多少只白天鹅，从单称事实永远演绎不出“凡天鹅皆白”，任何求助“归纳原则”或高概率归纳逻辑的做法要么陷入无穷倒退、要么走回康德先天综合（§§1–2）。紧接第 4 节一刀切断维也纳学派把“经验可证实性”等同于“有意义”的教条——波普尔强调大量形而上学思辨（如古代原子论）在科学史上曾极富启发意义绝非“无意义胡话”；真正的问题是如何将**经验科学**从数学逻辑重言式与伪科学、形而上学中**划界（demarcation）**！第 6 节与第 4 章（§§19–24）给出核心破解：证实与证伪之间存在绝对的**逻辑不对称性**——再多肯定例证不能证实全称律，可只要有一只经复核的单称黑天鹅（即一个合法**潜在证伪者** potential falsifier）便能依 `modus tollens` 逻辑推翻它！凡靠特设条文封死一切反驳通道的理论（§20 批判惯例主义策略），越“百毒不侵”就越丧失经验科学资格。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/popper/",
+          "readingNote": {
+            "title": "精读要点：遭遇“迪昂—蒯因整体论”之后，波普尔早已在 §§18–22 防过的“特设性免疫”防线是否依然失守？",
+            "summary": "批评者常指责波普尔没看清“实验否定一个预测时，我们总能改掉辅助假说或仪器参数而非抛弃核心定律”——其实波普尔早在第 4 章 §§18–22 就正面反击了彭加勒惯例主义！",
+            "location": "LScD §§1–6, §§18–24（重点 §6 划界 & §§19–20 驳惯例主义）",
+            "closeReading": "对照维也纳学派、蒯因和拉卡托斯精读这两章最见功力：1）波普尔区分了**逻辑可证伪性**（理论与哪些观察相悖）与**方法论决定**（科学家绝不能靠任意追加不产生任何新可检验预言的“特设辅助假说” ad hoc hypotheses 来替摇摇欲坠的理论续命，§20）；2）但库恩、普特南和拉卡托斯（1970/1974）进一步指出，真实科学史里“辅助假说与核心理论”在全称观测前根本不可拆，而且牛顿引力学说面对天王星轨反常恰恰靠追加一颗当时“尚未看到的新行星”辅助假说赢得了史上最大胜利（非特设且预言了海王星）——从而催生了拉卡托斯的精致证伪主义（唯有产生新预言的辅助修正才属进步纲领）。",
+            "sources": [
+              {
+                "label": "SEP · Karl Popper §3 & §12",
+                "url": "https://plato.stanford.edu/entries/popper/"
+              },
+              {
+                "label": "SEP · The Problem of Induction",
+                "url": "https://plato.stanford.edu/entries/induction-problem/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "popper:work:logic-scientific-discovery:sec:empirical-basis-fries",
+          "kind": "chapter",
+          "name": "第 5 章 §§25–30·基础陈述约定性、“弗里斯三难”消解与科学客观性",
+          "title": "《科学发现的逻辑》第 5 章 §§25–30·基础陈述约定性、“弗里斯三难”消解与科学客观性",
+          "location": "LScD Ch. 5 §§25–30（重点 §25, §§28–30）",
+          "text": "第 5 章直面曾长期困住经验论的最大难关：**如果全称理论全凭“观察基础陈述”来检验，那“基础陈述”自己难道不是早就被理论污染的吗？**第 25 节首先坚决否定“心理主义”或记录句基础主义（哪怕石里克式的“我此刻看见一片红斑”个人私密感觉体验，在因果上诚然促使科学家拍板，但在逻辑上感官感受绝无力证明任何句子——“陈述只能由陈述来逻辑证成，正如无法用拍桌子证明真假！”）。第 29 节直接请出德国哲学家雅各布·弗里斯的**弗里斯三难**（一切求证必坠入：教条独断、无限倒退、或诉诸主观心理直觉经验）。波普尔给出绝妙突破：**基础陈述（§§28–30）是描写某时空点存在可观测量变事件的单称存在句，它们最终是通过科研共同体按规范程序做出的“方法论约定决断（decision/convention）”暂行接纳的——好比法庭陪审团按证据程序商议裁定“某事实成立”**！只要这组“在沼泽地上打下的木桩”随时允许任何持疑者重新下桩深挖检测，便既摆脱了不可靠心理主义，又摆脱了盲目教条主义。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/popper/",
+          "readingNote": {
+            "title": "精读要点：“在沼泽地上打木桩”（§30）与“陪审团裁决”（§29）——波普尔竟然也是一种常规约定主义者吗？",
+            "summary": "许多学者惊讶发现：波普尔反对对高深“全称理论”搞约定论保护（驳彭加勒），却在最底层的“单称实验事实基础陈述”处反过来引入了共同体约定决断！",
+            "location": "LScD Ch. 5 §§25–30（沼泽木桩喻 §30；弗里斯三难 §29）",
+            "closeReading": "这一章颠覆了人们对波普尔是“天真经验事实主义者”的刻板印象：1）早在 1934 年波普尔就比汉森与库恩更早宣布**根本不存在无理论渗透的纯洁观察语句**（甚至“这里有一杯水”就已经预设了液体与玻璃的普遍规律行为预期，§25 附录及 §30）；2）正因如此，实验结果本身既不被“绝对感官直观证明”，也不固定不变——第 30 节末尾留下科学哲学最动人的画面：“科学的经验基础并没有任何‘绝对’可言……就像在沼泽地上建造大楼，人们把木桩往下打进足够撑住眼下建筑、暂时不再下沉的深度就停下来，直到有天需求更深时再接着往下打。”然而拉卡托斯后来也犀利追问：如果连“黑天鹅”是否真的算黑天鹅也要靠科学家商量决定，究竟如何防范科学界像陪审团受偏见操纵那样作出集体误判？",
+            "sources": [
+              {
+                "label": "SEP · Karl Popper §4",
+                "url": "https://plato.stanford.edu/entries/popper/"
+              },
+              {
+                "label": "SEP · Scientific Method",
+                "url": "https://plato.stanford.edu/entries/scientific-method/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "popper:work:logic-scientific-discovery:sec:corroboration-tests",
+          "kind": "chapter",
+          "name": "第 6、10 章 §§31–40, §§79–85·可检验度、严酷检验与“确证度”（Bewährung）",
+          "title": "《科学发现的逻辑》第 6、10 章 §§31–40, §§79–85·可检验度、严酷检验与“确证度”（Bewährung）",
+          "location": "LScD Ch. 6 §§31–40; Ch. 10 §§79–85",
+          "text": "第 6 章从逻辑反面精准定义何谓理论更伟大：一个理论的**经验信息内容（empirical content）**及其**可检验度/可证伪度**，等于它所禁止的潜在证伪者集合大小！这意味着“所有行星绕日走椭圆”（相比“走闭合轨道”）禁止了圆和抛物线以外的绝大多数轨迹——它越敢大胆把话说死、越容易在稍微失准时被一击毙命，其可检验度与科学价值反而越高（反之高概率重言式禁止得最少、最无信息量！）。第 10 章（§§79–85）据此解决“既然所有科学理论永远不可证实且概率均为零，我们凭什么合理偏好广义相对论而非占星胡说？”的实践难题：波普尔严格区分“确认/概率（confirmation / probability）”与**确证度（corroboration, Bewährung）**（§82）。确证度绝不是预示未来成功的归纳概率评分，而是**一份纯属过往历史成绩单**：记录一个理论承受了多么严酷险峻、原先看来极不可能兑现的生死考验（如爱因斯坦冒险预测远方星光在太阳附近精确偏折）而尚未被击倒。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/popper/",
+          "readingNote": {
+            "title": "精读要点：普特南（Hilary Putnam）1974 年“桥梁修筑悖论”如何直击波普尔“确证度不预测未来”软肋？",
+            "summary": "如果你真心相信高度“确证（corroborated）”的桥梁力学定律不带一丁点未来可靠概率，你凭什么敢放心大步走上根据该定律刚建成的大桥？",
+            "location": "LScD Ch. 6 §§31–40; Ch. 10 §§79–85（重点 §82–83）",
+            "closeReading": "普特南 1974 年名篇《理论的“确证”》（载 Schilpp 编波普尔纪念集）与贝叶斯主义派对第 10 章发起了波普尔生前最难招架的一次攻防：1）**普特南悖论**：假若“牛顿或现代材料学理论享有高确证度”只是一份跟未来毫无瓜葛的纯粹历史成绩单，就像说“这只股票昨天连涨十天”完全不构成今天看涨它的理由一样，那么为什么理性工程师在造桥时选一个“高度确证、还没倒过”的理论而不用一个刚胡编却尚未证伪的荒唐定律呢？波普尔一旦承认选择它因为它是迄今为止受检表现最好的可靠指南，批评者立即指出他等于从后门偷偷请回了一小撮“实用归纳假定”！2）同时不要忽略波普尔反攻贝叶斯学派的王牌（§§80–83）：普遍规律与包含无穷可能性的全称陈述在标准概率论下先验概率必趋近于 0，因此高风险大胆预测在背景知识下恰恰具有极低先验概率——“高确证度 = 高不可几性下经受严酷反驳”。",
+            "sources": [
+              {
+                "label": "SEP · Karl Popper §6 & §12",
+                "url": "https://plato.stanford.edu/entries/popper/"
+              },
+              {
+                "label": "SEP · Confirmation",
+                "url": "https://plato.stanford.edu/entries/confirmation/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "popper:work:open-society",
       "title": "开放社会及其敌人",
-      "aliases": [],
+      "aliases": [
+        "The Open Society and Its Enemies",
+        "OSE"
+      ],
       "year": "1945",
-      "maturity": "guided",
-      "description": "从批判理性主义立场尖锐剖析柏拉图、黑格尔与马克思思想中的整体主义与历史主义倾向，系统论证开放民主社会的制度防错价值。",
+      "maturity": "deep",
+      "description": "波普尔二战流亡新西兰期间发愤著成的政治哲学宏篇（自言乃是贡献给反法西斯战争的智力防线）。系统梳理西方两千年来最隐蔽、最具迷魅力的极权思想根源——“历史决定论”（historicism）与“部落封闭集体主义”，点名直批柏拉图、黑格尔与马克思三位巨擘，正面提出民主的“可废黜防错定义”、消极功利主义与渐进试错的“零星社会工程”。",
+      "edition": "两卷二十五章（Routledge, 1945；Princeton UP 单卷/合卷版）：Vol. I Chs. 1–10 / Vol. II Chs. 11–25",
+      "source": "https://plato.stanford.edu/entries/popper/",
       "catalog": "https://plato.stanford.edu/entries/popper/",
-      "readingNote": null,
-      "sections": []
+      "readingNote": {
+        "title": "全书导读：为什么要严厉点名西方哲坛三巨头，把他们列为“开放社会的敌人”？",
+        "summary": "对柏拉图充满痛惜与惊叹、对黑格尔冷嘲热讽毫不留情、对马克思却抱有深刻道德敬意与方法论批判——两卷文风与学术公允度其实极不相同。",
+        "location": "The Open Society and Its Enemies, Vols. I–II (Chs. 1–25)",
+        "closeReading": "精读两卷必须区分波普尔对待三位批判对象的截然不同笔调与学界毁誉：1）在**卷一《柏拉图的魔咒》**（Chs. 1–10），波普尔一面承认柏拉图天才绝伦，一面尖锐把《理想国》读成出于对雅典民主衰落恐惧而企图用种族优生、审查神话和固定阶层把社会“冻结回部落黄金时代”的封闭蓝图——这引发了古典学界（如列夫·施特劳斯、格雷戈里·弗拉斯托斯）激烈反击；2）在**卷二第 12 章《黑格尔》**，波普尔措辞极其严酷（后世大多黑格尔学者如考夫曼与查尔斯·泰勒批评其歪曲引文、流于战时情绪化攻讦）；3）在**卷二第 13–22 章《马克思》**则大反转——波普尔热烈礼赞马克思出于真诚人道正义感痛击十九世纪放任资本主义惨状（甚至肯定《资本论》比庸俗自由放任论深刻百倍！），唯独坚决否定其“历史必然规律经济决定论”与“全面颠覆一切制度的暴力乌托邦”，这反而成就了一部极见思想对话诚意的自由主义批判。",
+        "sources": [
+          {
+            "label": "SEP · Karl Popper §8–10",
+            "url": "https://plato.stanford.edu/entries/popper/"
+          },
+          {
+            "label": "SEP · Scientific Method",
+            "url": "https://plato.stanford.edu/entries/scientific-method/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "popper:work:open-society:sec:spell-of-plato",
+          "kind": "chapter",
+          "name": "卷一第 1–10 章·《柏拉图的魔咒》：统治权问法批判与“零星社会工程”",
+          "title": "《开放社会及其敌人》卷一第 1–10 章·《柏拉图的魔咒》：统治权问法批判与“零星社会工程”",
+          "location": "OSE Vol. I, Chs. 1–10（重点 Ch. 6 极权正义、Ch. 7 统治原则、Ch. 9 零星工程）",
+          "text": "卷一借赫拉克利特流变恐惧破题，剖析柏拉图面对雅典商业开放社会剧变引发的精神焦虑，如何借助“理念论”制造出一整套拒绝历史变化的政治哲学（第 1–5 章）：在《理想国》中，“正义”被强行等价为“护卫者、辅助者与劳动者三个阶级绝对严守本分、互不越界以维持整体城邦静止稳定”（第 6 章），从而彻底背叛了苏格拉底“人人皆可凭追问理性自觉负道德之责”的个人主义启蒙火种（第 10 章）。第 7 章抛出民主理论史上最精彩的问题倒转：自柏拉图起两千年政治哲学的原罪，就是整天错误发问**“谁应当来统治？”**（贤哲？人民？工人？无论怎么选，万一圣君子孙堕落、人民多数犯糊涂或“主权”自我背叛怎么办？即著名的“主权悖论”！）。波普尔提出根本替换方案：我们应当问**“如何设计政治制度，使得最糟糕、最不称职的统治者也不能造成太大破坏，并且可在不流血的前提下和平撤换？”**第 9 章由此提出**零星社会工程**（piecemeal social engineering，以渐进纠错法减轻贫困失业等具体可识之恶，与“消极功利主义”呼应）来击败先立完美蓝图再狠心清洗人性的**乌托邦整体工程**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/popper/",
+          "readingNote": {
+            "title": "精读要点：从“主权悖论”到“不用开枪就能把坏政府赶下台”——政治版可证伪主义的精髓",
+            "summary": "波普尔把科学哲学中“没有任何权威保证永不犯错”的谦卑防线，直接转译成了衡量民主制度的唯一底线标准。",
+            "location": "OSE Vol. I Chs. 6–10（重点 Ch. 7 民主防错；Ch. 9 乌托邦 vs 零星工程）",
+            "closeReading": "细读卷一第 7 与第 9 章要把“古典学争议”和“政治理论创造”分开看清：1）就柏拉图原典诠释而言，学界（如 Vlastos 与 Bambrough）确有理由反驳波普尔把古代城邦理念硬套现代极权暴政范畴有过度历史时代错置（anachronism），甚至误读了苏格拉底本人的反民主倾向；2）但第 7 章破解的“主权悖论”（如果大多数人民经由民主投票表决建立专制暴政怎么办？——无论把至高主权交给谁都会卡死，故民主不能定义为“多数主权”，只能定义为“提供常规和平撤换统治者的非暴力制度框架”）与第 9 章“最大化幸福是危险口号，最小化可识别苦难才是理性政府底线”的**消极功利主义（negative utilitarianism）**，在当代自由主义政治哲学史上立下了不可磨灭的路标。",
+            "sources": [
+              {
+                "label": "SEP · Karl Popper §8",
+                "url": "https://plato.stanford.edu/entries/popper/"
+              },
+              {
+                "label": "SEP · Plato",
+                "url": "https://plato.stanford.edu/entries/plato/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "popper:work:open-society:sec:hegel-prophecy",
+          "kind": "chapter",
+          "name": "卷二第 11–12 章·《预言的高潮》：批判黑格尔国家神化与辨证法“新部落主义”",
+          "title": "《开放社会及其敌人》卷二第 11–12 章·《预言的高潮》：批判黑格尔国家神化与辨证法“新部落主义”",
+          "location": "OSE Vol. II, Chs. 11–12",
+          "text": "从第 11 章追溯亚里士多德本质主义如何在经院与德国浪漫派手里膨胀为历史目的论后，第 12 章对黑格尔发起集中炮火（甚至直接引用叔本华对黑格尔晦涩文风的辛辣讽刺）。波普尔指认黑格尔在《法哲学原理》与历史哲学中借助三项极度危险的思想魔术复活了“封闭部落主义”：（1）把原本属于逻辑或伦理辩护的“理性的东西就是现实的”偷换成对当下既成强权的盲目崇拜，将民族国家捧为至高无上的“地上的神”；**世界历史变成了世界法庭**——换言之，“强权即公理，胜利即道德”；（2）以正反合辩证法公然容许“矛盾合法存在”，一旦废除逻辑不矛盾律，一切理性批判武器即刻失效，使“神谕式哲学（oracular philosophy）”免于任何可检验反驳；（3）以民族精神集体主体吞没康德所捍卫的个体道德良知与世界公民永久和平理想，进而为近代民族主义与国家集权奠定意识形态基石。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/popper/",
+          "readingNote": {
+            "title": "精读要点：黑格尔学界（考夫曼/泰勒）怎样拆穿波普尔第 12 章的“二手引文硬伤”，又如何重审其真正靶子？",
+            "summary": "尽管后世几乎一致指出波普尔误解了“现实性（Wirklichkeit）”在黑格尔逻辑学中的规范含义并偏信极端保守派二手材料，他对“辩证法自我免疫与国家神圣化”之警觉仍值得警惕。",
+            "location": "OSE Vol. II Ch. 12（对照黑格尔《法哲学原理》序言与 §§257–360）",
+            "closeReading": "精读第 12 章正是训练批判性学术判断力的绝佳现场：1）瓦尔特·考夫曼在《从莎士比亚到存在主义》（1959）一文逐条核查波普尔引文，揭露他大量抄自赫勒（Heller）二手极右选段、断章取义（黑格尔明明在《法哲学原理》明确要求法治、陪审团公开审判、新闻自由与犹太人平权，并坚决反对纯粹暴力即正义，“现实”指符合理性必然的合宪制国家而非随便哪个暴君警察政权！）；2）尽管如此，波普尔在同一章及《什么是辩证法？》中从科学哲学视角提出的尖锐逻辑警告——一旦允许把任何批判反例都宣布成“更高层辩证综合的必然正反环节”，一套话语体系就彻底丧失了被经验事实纠错的能力——依然切中了无数后世教条哲学的要害。",
+            "sources": [
+              {
+                "label": "SEP · Karl Popper §8",
+                "url": "https://plato.stanford.edu/entries/popper/"
+              },
+              {
+                "label": "SEP · G. W. F. Hegel",
+                "url": "https://plato.stanford.edu/entries/hegel/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "popper:work:open-society:sec:marx-open-society",
+          "kind": "chapter",
+          "name": "卷二第 13–25 章·检审马克思经济历史决定论与开放社会的法治纠错",
+          "title": "《开放社会及其敌人》卷二第 13–25 章·检审马克思经济历史决定论与开放社会的法治纠错",
+          "location": "OSE Vol. II, Chs. 13–25（重点 Chs. 13–14, 18–22, 25）",
+          "text": "占全卷近半篇幅的马克思分析（第 13–22 章）展现罕见的坦诚与深度：第 13–14 章热忱肯定马克思反对心理还原主义的“社会学自主性”、揭示经济条件重要性的洞察以及为受苦童工和底层劳工呼吁的道德赤诚；但紧接在第 15–21 章以科学方法论逐条拆解所谓**经济历史决定论**：（1）混淆**科学有条件预言**（“如果条件 A 且受律制约，则发生 B”）与无条件**历史大预言（prophecy）**（断言资本主义必按唯一铁律崩塌为无产阶级专政——恰如《历史决定论的贫困》所证，人类未来技术创新和思想突破不可预知，长远社会轨迹不存在单向铁律）；（2）揭露“经济基础唯独决定政治法律上层建筑”的低估民主政治权力的**无力主义谬误**：事实证明，20 世纪民主法治干预（工会抗争、反垄断法、累进税制与失业社会保障）已经实质驯服了马克思当年痛批的原始“放任自由主义”恶果！第 23–25 章清算曼海姆“知识社会学”相对主义，最终宣示“历史本身没有任何预设意义，赋予历史以意义的正是选择开放与责任的我们自己”。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/popper/",
+          "readingNote": {
+            "title": "精读要点：从“早期马克思理论确有可证伪预言却被历史证伪”到“后期庸俗教条转入免疫模式”",
+            "summary": "为什么波普尔后来在《猜想与反驳》中把马克思主义与爱因斯坦相对论分开对待？核心正在于早期预言落空后后继者采取了“特设免疫转弯”！",
+            "location": "OSE Vol. II Chs. 13–25（重点 Chs. 14, 17–21, 25）",
+            "closeReading": "把 OSE 卷二 Chs. 13–22 与《猜想与反驳》Ch. 1 并读，能彻底解开一个常被混淆的问题：1）波普尔从不认为马克思当年写《资本论》时是“毫无经验内容的占星神棍”——相反，马克思确确实实做出了几条极勇敢、极具体、完全可检验的经济危机与中间阶层消亡预言，所以马克思主义起初**本来是可检验的科学假说**！只是当 19 世纪末西方民主福利改良与中产阶级兴起实际上**证伪**了那些早期预言后，教条追随者没有诚实放弃历史铁律，反而不断追加特设补丁解释一切反常（无论工人变穷还是工人变富都被说成辩证预兆）；2）同时第 17 章波普尔论证“法治政治权力的干预原则上能遏制经济暴政（因此完全不必用一场毁灭自由宪政的整体暴力革命来消除剥削）”，这一主张直接为战后欧洲社会民主主义法治国家提供了核心哲学支撑。",
+            "sources": [
+              {
+                "label": "SEP · Karl Popper §8–10",
+                "url": "https://plato.stanford.edu/entries/popper/"
+              },
+              {
+                "label": "SEP · Karl Marx",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "popper:work:poverty-historicism",
       "title": "历史决定论的贫困",
-      "aliases": [],
+      "aliases": [
+        "The Poverty of Historicism"
+      ],
       "year": "1957",
       "maturity": "guided",
-      "description": "从逻辑上反驳预测人类历史必然规律的“历史决定论”，提出以渐进试错的零星社会工程取代整体乌托邦改造。",
-      "catalog": "https://plato.stanford.edu/entries/popper/",
+      "description": "《开放社会及其敌人》的方法论姊妹篇（1944–1945 年先行分期连载，1957 年修订成书献给“牺牲于法西斯与极权主义荒谬必然律下的千百万受难者”）。开卷五步逻辑反证彻底击垮任何历史预测规律学说：因为人类历史进程受未来知识增长深刻塑造，而我们绝无可能用理性或科学方法提前预测未来知识本身之诞生——所以绝不可能存在预测未来历史进程的科学。",
+      "edition": "四编 §§1–33（Routledge, 1957；1944/1945 Economica 连载版）",
+      "source": "https://plato.stanford.edu/entries/popper/",
+      "catalog": "https://plato.stanford.edu/entries/scientific-method/",
       "readingNote": null,
       "sections": []
     },
     {
       "id": "popper:work:conjectures-refutations",
       "title": "猜想与反驳",
-      "aliases": [],
+      "aliases": [
+        "猜想与反驳：科学知识的增长",
+        "Conjectures and Refutations",
+        "CR"
+      ],
       "year": "1963",
-      "maturity": "guided",
-      "description": "收录波普尔关于科学划界、批判传统与知识增长的代表性演讲与论文，清晰展示试错法如何贯通科学与哲学史。",
-      "source": "https://www.inf.fu-berlin.de/lehre/WS05/19616-K/materials/PopperScience.pdf",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "二十世纪认识论与科学史方法论中极具感染力的经典论文集（献给哈耶克）。全书贯通古希腊前苏格拉底批判传统、康德宇宙论与当代物理，不仅包含以 1919 年爱丁顿日食检验一举成名的第 1 章《科学：猜想与反驳》，更于第 3 章批驳工具主义、于第 10 章借助塔斯基语义真理论定义衡量理论接近真理程度的“逼真度”（verisimilitude）。",
+      "edition": "二十章分两部（Routledge, 1963）：重点 Ch. 1, Ch. 3, Ch. 7, Ch. 10",
+      "source": "https://plato.stanford.edu/entries/pseudo-science/",
+      "catalog": "https://plato.stanford.edu/entries/popper/",
+      "readingNote": {
+        "title": "全书导读：为什么前苏格拉底米利都学派与爱因斯坦共有同一颗批判理性火种？",
+        "summary": "波普尔把科学理性起源一路追回泰勒斯与阿那克西曼德——老师第一次鼓励弟子反驳自己，而非像宗教教团那样只许照本背诵，人类批判传统于此诞生！",
+        "location": "Conjectures and Refutations (1963), Chs. 1, 3, 5, 7, 10",
+        "closeReading": "这部文集最鲜明地呈现了波普尔“从科学划界升华为普遍人类批判精神”的思想飞跃：第 1 章现身说法追忆 1919 年维也纳青春岁月里爱丁顿日食照片如何震撼他看透“解释一切”与“甘冒证伪风险”的天壤之别；第 3 章《关于人类知识的三种观点》一边驳斥追求“终极本质定义”的本质主义，一边反击把科学理论贬为纯计算便利黑箱的工具主义（如贝克莱、马赫和早年哥本哈根极端诠释），悍然捍卫科学理论试图如实揭示深层实体结构的**批判实在论**；第 5 章《回到前苏格拉底》重铸自由讨论的理性谱系；第 10 章则试图以塔斯基真理论解决“连错过的旧理论，有的也比别的错理论更接近真理”的逼真度难题。",
+        "sources": [
+          {
+            "label": "SEP · Karl Popper §3 & §5–6",
+            "url": "https://plato.stanford.edu/entries/popper/"
+          },
+          {
+            "label": "SEP · Science and Pseudo-Science",
+            "url": "https://plato.stanford.edu/entries/pseudo-science/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "popper:work:conjectures-refutations:sec:science-pseudo-science",
+          "kind": "chapter",
+          "name": "第 1 章《科学：猜想与反驳》·爱因斯坦冒险预言 vs 免疫策略",
+          "title": "《猜想与反驳》第 1 章《科学：猜想与反驳》·爱因斯坦冒险预言 vs 免疫策略",
+          "location": "CR Ch. 1 (orig. 1953 Cambridge Lecture, pub. 1963), pp. 33–65",
+          "text": "以 1919 年维也纳的亲身经历引出划界问题最生动鲜明的对比：阿德勒个体心理学与弗洛伊德精神分析仿佛永远“被每一宗临床案例所证实”——无论某人推落幼童（因压抑自卑感）还是跃入河中舍身救童（因升华克服自卑感），两套相反行为统统恰好证明同一套理论！反之，1919 年爱丁顿率队赴非洲测定日食星光偏折时，**爱因斯坦冒着理论瞬间破产的巨大风险提前锁定了精确数值**——一旦偏折观测不到预言弧度，广义相对论就宣告阵亡！波普尔据此凝练划界七条纲领：很容易找到几乎任何理论的“证实”，真正算数的是作为**冒风险预言结果的严格检验**；一种不能被任何可设想事态所反驳的理论是非科学的，而**“不可反驳性并非理论的美德，恰恰是它的恶习”**（p. 36）。同时正面改造休谟心理习惯论：并非人类在重复十遍后被动养成机械习惯，而是生物从胚胎起就带着主动的**内在试探期望（dogmatic expectation）**去迎向环境，只是经受“试错反驳”撞痛后才被迫调整！",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/pseudo-science/",
+          "readingNote": {
+            "title": "精读要点：从“救人还是推人入水都能解释”剖析不可证伪性——精神分析真是波普尔说的那样无科学资格吗？",
+            "summary": "格林鲍姆（Adolf Grünbaum）等后世哲学家强力为弗洛伊德辩护：精神分析其实也做过大量具体临床病因预言并且后来确实遭实证研究证伪！",
+            "location": "CR Ch. 1, pp. 33–65",
+            "closeReading": "精读 Ch. 1 的经典名段不能盲从波普尔的自述例证而忽略科学哲学界五十年的精确校勘：1）阿道夫·格林鲍姆（1984《精神分析的基础》）有力证明弗洛伊德其实提出过诸多极具体的可证伪因果假说（如妄想狂必源出压抑同性欲望等），后来确实被流行病学实验推翻了——错不在理论本身“绝对不能证伪”，而在部分追随者抗拒检验或“安慰剂暗示污染”；2）然而即便例证上对阿德勒/弗洛伊德略有漫画化，波普尔在第 1 章揭示的心理学与认识论反转依然无比深刻——**观察永远是浸透了期望与先入之见的探索活动，不存在无前提的纯白板被动归纳**。",
+            "sources": [
+              {
+                "label": "SEP · Science and Pseudo-Science §4",
+                "url": "https://plato.stanford.edu/entries/pseudo-science/"
+              },
+              {
+                "label": "SEP · Karl Popper §3",
+                "url": "https://plato.stanford.edu/entries/popper/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "popper:work:conjectures-refutations:sec:truth-verisimilitude",
+          "kind": "chapter",
+          "name": "第 3、10 章·驳工具主义、塔斯基真理观与“逼真度”困难",
+          "title": "《猜想与反驳》第 3、10 章·驳工具主义、塔斯基真理观与“逼真度”困难",
+          "location": "CR Ch. 3 (pp. 97–119) & Ch. 10 (pp. 215–250)",
+          "text": "第 3 章《关于人类知识的三种观点》展开科学实在论攻防：反驳从亚里士多德至天主教审判官贝拉明直到近代哥本哈根学派极端的**工具主义**（把理论贬低为毫无真假可言的单纯运算算盘/预测工具），指出工具主义根本解释不了为什么理论必须经受严酷反证检验（一把锤子只有好用不好用、坏了就修，根本无所谓被反证“击毁”！）。然而既然人类永远不能证实自己手头的最佳科学理论绝对为真，我们如何严谨谈论“爱因斯坦比牛顿、牛顿比开普勒更接近真理”？第 10 章《真理、合理性与科学知识的增长》首先盛赞塔斯基（Alfred Tarski）以严格形式语义重建了**真理符合论**（“‘雪是白的’为真当且仅当雪是白的”），摆脱了“没法知道自己掌握真理、所以干脆否认真理客观存在”的相对主义泥潭；继而正式构造定量的**逼真度（verisimilitude）**定义：若理论 B 比竞争理论 A 蕴含更多真推论（真内容）且只蕴含更少或相等的假推论（假内容），则 B 比 A 更逼近真理。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/popper/",
+          "readingNote": {
+            "title": "精读要点：蒂奇与米勒 1974 年证明“波普尔的逼真度公式对任何错误理论一律失灵”之逻辑震动",
+            "summary": "这是一个令波普尔公开认输的数学惊雷：只要两个理论中哪怕各含有一句错话，按波普尔第 10 章的集合包含定义，它们之间居然谁也绝不可能比谁更“逼真”！",
+            "location": "CR Ch. 10, pp. 215–250（并参 OK 1972/1979 修订附录）",
+            "closeReading": "这是现代科学哲学形式化最著名的自我修正案例（Tichý–Miller 定理，1974）：1）假定理论 A（牛顿力学）与理论 B（开普勒）都不是百分百完美真理（即二者假内容皆非空）；蒂奇（Pavel Tichý）与大卫·米勒（David Miller）用极初等的逻辑推导冷酷证明：只要 B 多推出了一句新真话 p，拿这句真话 `p` 合取上 B 原来那句假话 `f`，就会立刻生出一条新假话 `p ∧ f` 归入 B 的假内容里——而 `p ∧ f` 并不属于 A，于是 B 永远无法同时满足“真内容更多、假内容更少或相等”！2）波普尔坦率承认初版定义失败，但绝不放弃“牛顿和开普勒都是逼近客观事实真理之途中不断改进的近似”，从而激发当代哲学界借助“真相似性（truthlikeness）距离度量”重铸现代逼真度理论。",
+            "sources": [
+              {
+                "label": "SEP · Karl Popper §6",
+                "url": "https://plato.stanford.edu/entries/popper/"
+              },
+              {
+                "label": "SEP · Scientific Progress",
+                "url": "https://plato.stanford.edu/entries/scientific-progress/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "popper:work:objective-knowledge",
       "title": "客观知识",
-      "aliases": [],
+      "aliases": [
+        "客观知识：一个进化论的研究",
+        "Objective Knowledge: An Evolutionary Approach",
+        "OK"
+      ],
       "year": "1972",
-      "maturity": "guided",
-      "description": "提出“三个世界”理论（物理世界、主观心理世界与包含理论、问题和艺术品的客观知识世界 3），发展进化认识论。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "波普尔晚年将可证伪主义、进化生物学与多元实在论融为一炉的集大成之作（1979 年增订版）。开卷第 1–2 章宣称彻底解决休谟难题、猛烈批判从洛克到逻辑实证主义的“心灵水桶理论”；第 3–4 章震撼提出“没有认识主体的认识论”与著名的**世界 1—世界 2—世界 3**交互实在论本体图景。",
+      "edition": "九章及附录（Oxford UP, 1972; rev. ed. 1979）：重点 Chs. 1–4, App. 1",
+      "source": "https://plato.stanford.edu/entries/popper/",
+      "catalog": "https://plato.stanford.edu/entries/induction-problem/",
+      "readingNote": {
+        "title": "全书导读：从“传统内省认识论（世界 2）”转向“图书馆、科学问题与论证（世界 3）”",
+        "summary": "传统哲学家从笛卡尔、洛克到罗素，总爱盯着“个人头脑内我凭什么相信某个信念”；波普尔反手将其踢回世界 2 心理学，宣告客观认识论属于自主的世界 3！",
+        "location": "Objective Knowledge (1972/1979), Chs. 1–4 & Appendix",
+        "closeReading": "在晚年《客观知识》里，波普尔完成了一项与早期弗雷格“第三领域”遥相呼应的惊人转向：如果一本包含全部对数表与科学定律的百科全书留在废墟中而地球所有有意识心灵瞬间消失，一旦未来外星学者破译文字，里面蕴含的问题、矛盾与未发现定理（如素数无穷多的非预期推论）早已客观存在于世！“世界 3”虽由人类心灵发明（不同于柏拉图永恒先天理念），一旦诞生便获得独立自主性与未被发明者察觉的逻辑后果，并借助人类理解世界 3 反过来实质塑造物理世界（世界 1，如核电站和飞机图纸）。",
+        "sources": [
+          {
+            "label": "SEP · Karl Popper §5 & §7",
+            "url": "https://plato.stanford.edu/entries/popper/"
+          },
+          {
+            "label": "SEP · The Problem of Induction",
+            "url": "https://plato.stanford.edu/entries/induction-problem/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "popper:work:objective-knowledge:sec:bucket-searchlight-induction",
+          "kind": "chapter",
+          "name": "第 1、2 章及附录·批“心灵水桶论”、“探照灯理论”与进化解决休谟难题",
+          "title": "《客观知识》第 1、2 章及附录·批“心灵水桶论”、“探照灯理论”与进化解决休谟难题",
+          "location": "OK Chs. 1–2 & Appendix (1972)",
+          "text": "第 1 章对**休谟难题**作最终极清晰的剖析，严格区分“逻辑问题”（全称律能否被过去观察演绎或归纳证成？绝对不能！）与“心理学问题”（人为什么依然依赖预期规律生活？）。驳斥从洛克白板到现代实证主义共有的**心灵水桶理论（bucket theory of the mind）**——该幻想以为心灵就像一只倒置敞开的水桶，只需被动等着外部感觉滴雨般落进来再自动沉淀归纳成一般规律。波普尔代之以康德式却可错化改造的**探照灯理论（searchlight theory）**：无论单细胞阿米巴虫还是爱因斯坦，有机体从诞生的第一秒就打着与生俱来的预期与假设“探照灯”扫描环境——“阿米巴虫与爱因斯坦遵循同一演化模式 `P1 → TT → EE → P2`”，区别唯独在于阿米巴虫犯错时随自己的错误假说一并死去，而人类科学家学会把自己的猜想写到纸上（世界 3），“让假说替自己去死”！",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/induction-problem/",
+          "readingNote": {
+            "title": "精读要点：“让我们的假说替我们去死！”——波普尔怎样将康德先验论达尔文主义化？",
+            "summary": "休谟说“习惯是心理联想”；康德说“心灵自带先天先验结构”；波普尔则说“99% 的预期确实像康德一样是先天内生（先于个体经验），却在物种演化与批判中随时可被淘汰修正”！",
+            "location": "OK Ch. 1 (pp. 1–31), Ch. 2 (pp. 61–70) & Appendix (pp. 341–361)",
+            "closeReading": "精读《客观知识》前两章揭示波普尔晚年与坎贝尔（Donald T. Campbell）共同开创的**进化认识论（Evolutionary Epistemology）**精髓：1）解决康德“先天却非绝不犯错”之矛盾：个体出生时自带的感官倾向与空间期待对个体而言是“先验的（a priori）”，因为早在个体接触任何体验前就由基因编码好了；但对整个生命演化史而言，这些倾向恰恰是无数亿万年自然试错筛选沉淀下来的后天“暂时胜利者”，绝不享有康德宣称的逻辑必然无误性；2）在理性偏好与实践行动问题（“明天太阳升起吗？我应当买哪张安全机票？”）上，第 1 章明确区分了“理论偏好（选择迄今经最严峻反驳仍屹立的假说作为最可批判讨论之方案）”与盲信确证。",
+            "sources": [
+              {
+                "label": "SEP · Karl Popper §5 & §9",
+                "url": "https://plato.stanford.edu/entries/popper/"
+              },
+              {
+                "label": "SEP · The Problem of Induction",
+                "url": "https://plato.stanford.edu/entries/induction-problem/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "popper:work:objective-knowledge:sec:three-worlds",
+          "kind": "chapter",
+          "name": "第 3、4 章·“没有认识主体的认识论”与世界 1–2–3 交互实在论",
+          "title": "《客观知识》第 3、4 章·“没有认识主体的认识论”与世界 1–2–3 交互实在论",
+          "location": "OK Chs. 3–4（重点 Ch. 3, pp. 106–152 & Ch. 4, pp. 153–190）",
+          "text": "第 3 章《没有认识主体的认识论》对整个近代哲学发起颠覆：自洛克、休谟直到当代分析哲学，“知识”总被当作主语“我知道 p”的心理状态或合理真信念来分析；波普尔断然指出那是混进了**主观意义知识**（世界 2 心理信念处置），真正的**客观科学知识**（理论体系、问题情境、批判论证与图书馆文本）属于完全独立的**世界 3**！他据此构建三大本体界域交互图式：**世界 1**（物理岩石、大脑神经电流）、**世界 2**（意识痛觉、顿悟与主观情绪）、**世界 3**（人类心智创造的客观理论产品——如质数序列、麦克斯韦方程、米开朗基罗《垂死的奴隶》艺术结构与未发现的哥德巴赫猜想）。波普尔借助思想实验证明世界 3 的客观自治性与因果力：哪怕发明自然数的人类灭绝，质数有无穷多个这一客观逻辑关系依然存在；正是世界 2 心灵“理解”世界 3 物理工程图纸的逻辑推导，才得以撬动整个世界 1 的山河改建。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/popper/",
+          "readingNote": {
+            "title": "精读要点：波普尔“世界 3” vs 弗雷格“第三领域”及柏拉图理念——人造却又客观自主的秘密",
+            "summary": "和柏拉图理念、弗雷格“第三领域”截然不同：世界 3 里的理论和错误命题是**人类语言创造的历史产品**，甚至包含人类尚未发觉的意外数学悖论与新问题！",
+            "location": "OK Chs. 3–4 (pp. 106–190)",
+            "closeReading": "把波普尔《客观知识》Chs. 3–4 与弗雷格《思想》（1918）及柏拉图《理想国》对读，能极清晰地辨别二十世纪最精密的“人造客观实在论”：1）**人造性与自主性的奇妙统一**：柏拉图“相”和弗雷格“第三领域”永恒不变、无人造起止，而波普尔世界 3 里既有真理也有**谬误、未解悖论和推翻了又复活的猜测**，全是由人类语言（尤其具有“描述与论证批判功能”的高级语言！）所创造，却跟蜂巢或蜘蛛网一样一旦造出就拥有脱离造主意图而自我演化的逻辑后果（比如发明自然数 `1, 2, 3…` 是人类创造，但紧接着冒出来的“质数无限性与费马大定理难题”却是人类不得不去“发现”的客观自主存在！）；2）这一理论至今深刻影响数学哲学、科学实在论与数字信息本体论。",
+            "sources": [
+              {
+                "label": "SEP · Karl Popper §7",
+                "url": "https://plato.stanford.edu/entries/popper/"
+              },
+              {
+                "label": "SEP · Gottlob Frege §3.3",
+                "url": "https://plato.stanford.edu/entries/frege/"
+              }
+            ]
+          }
+        }
+      ]
     }
-  ],
-  "themeRelations": []
+  ]
 }
