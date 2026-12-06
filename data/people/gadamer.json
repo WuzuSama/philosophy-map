@@ -13,80 +13,337 @@
   "era": "twentieth",
   "domain": "language",
   "maturity": "deep",
-  "summary": "当代哲学诠释学（解释学）的集大成者。承接海德格尔关于理解之本体论地位的洞见，伽达默尔在《真理与方法》中为“前见”与传统正名，提出“视域融合”“效果历史意识”与对话的语言本体论，捍卫人文理解中无法被自然科学方法穷尽的真理经验。",
+  "summary": "二十世纪哲学诠释学集大成者，师承海德格尔并推动当代人文理解范式彻底转向。在代表作《真理与方法》中，他反对把自然科学实验方法当作真理唯一尺度，借艺术“游戏”本体论破除主观审美意识，继而为“前见”与传统正名，提出“效果历史意识”“视域融合”及理解即实践“应用”等核心范畴，终卷确立“能被理解的存在就是语言”；随后在《哲学诠释学》收编名篇中与哈贝马斯展开著名的诠释学与意识形态批判论战。",
+  "scopeNote": "百岁学术生涯严谨而一以贯之：1922 年于马堡在新康德主义者保罗·纳托普指导下获博士学位，随即自 1923 年起追随海德格尔（1928 年完成教授资格论文，1931 年出版《柏拉图的辩证伦理学》），深植古希腊实践哲学与语文学训练；二战后先任莱比锡大学校长，后长期执教海德堡大学，1960 年花甲之年出版体系主著《真理与方法》（全集 GW 1），引发埃米利奥·贝蒂方法论客观主义质疑与 1967–1971 年著名的“伽达默尔—哈贝马斯之争”（相关核心论文除汇入 GW 2《真理与方法补编》，英译选编本即 1976 年《哲学诠释学》）；1981 年巴黎更与德里达展开跨欧陆“理解融合 vs 解构断裂”交锋。",
   "source": "https://plato.stanford.edu/entries/gadamer/",
+  "additionalSources": [
+    {
+      "label": "SEP · Hermeneutics",
+      "url": "https://plato.stanford.edu/entries/hermeneutics/"
+    },
+    {
+      "label": "IEP · Hans-Georg Gadamer",
+      "url": "https://iep.utm.edu/gadamer/"
+    },
+    {
+      "label": "SEP · Friedrich Daniel Ernst Schleiermacher",
+      "url": "https://plato.stanford.edu/entries/schleiermacher/"
+    },
+    {
+      "label": "SEP · Wilhelm Dilthey",
+      "url": "https://plato.stanford.edu/entries/dilthey/"
+    }
+  ],
+  "corpus": {
+    "note": "德文标准全集为图宾根 Mohr Siebeck 出版社十卷本 Gesammelte Werke（GW 1–10，1985–1995）：GW 1 为主著《真理与方法》（Hermeneutik I: Wahrheit und Methode，分艺术、精神科学与语言三大部分）；GW 2 为《真理与方法补编》（Hermeneutik II: Ergänzungen, Register，收 1960 年后《诠释学问题的普遍性》《修辞学、诠释学与意识形态批判》等重要反思与答辩文章）。英译《真理与方法》通行 Joel Weinsheimer 与 Donald G. Marshall 修订全译本（1989 / Bloomsbury）；《哲学诠释学》（Philosophical Hermeneutics, 1976）由 David E. Linge 选编英译（UC Press）。中文通行洪汉鼎《真理与方法》修订全译本与夏镇平/宋建平《哲学解释学》译本。",
+    "references": [
+      {
+        "label": "SEP · Hans-Georg Gadamer 主条目",
+        "url": "https://plato.stanford.edu/entries/gadamer/"
+      },
+      {
+        "label": "Mohr Siebeck 官网（GW 全集出版方）",
+        "url": "https://www.mohrsiebeck.com/"
+      },
+      {
+        "label": "UC Press · Philosophical Hermeneutics",
+        "url": "https://www.ucpress.edu/books/philosophical-hermeneutics-30th-anniversary-edition/paper"
+      }
+    ]
+  },
+  "keywords": [
+    "哲学诠释学",
+    "游戏本体论",
+    "前见正名",
+    "效果历史意识",
+    "视域融合",
+    "语言本体论"
+  ],
   "featuredWorkTitles": [
-    "真理与方法"
+    "真理与方法",
+    "哲学诠释学"
   ],
   "themes": [
     {
+      "id": "gadamer:theme:art-play-ontology",
+      "title": "艺术真理体验与“游戏”本体论",
+      "guide": "为证明“真理绝不限于自然科学方法可控范围”，《真理与方法》第 1 部首先借人文主义教化传统与艺术经验破局：批判康德将审美鉴赏抽离真知范畴的“审美主体化”倾向，以不以玩家主观意识为中心的“游戏”（Spiel）及“向构造的转化”揭示艺术作品自有其发生真理的存在方式。",
+      "workIds": [
+        "gadamer:work:truth-and-method"
+      ]
+    },
+    {
       "id": "gadamer:theme:prejudice-tradition",
-      "title": "前见正名与效果历史意识",
-      "guide": "反驳启蒙运动“反对一切前见的前见”，指出人总是站在特定历史传统中发问；理解并非跨越时间去复原孤立的作者心理，而是在传统持续发生作用的“效果历史”中展开。",
+      "title": "前见正名、时间距离与传统权威",
+      "guide": "针对浪漫派诠释学（施莱尔马赫还原作者原意）与历史主义（狄尔泰借方法论重建过去客观性）的盲区，伽达默尔指出启蒙运动本身正抱持“反对一切前见的前见”。依托海德格尔的前理解结构，他论证时间距离与传统权威不是阻碍认识的灰尘，而是筛选真伪前见并让意义显现的生产性条件。",
       "workIds": [
         "gadamer:work:truth-and-method"
       ]
     },
     {
       "id": "gadamer:theme:fusion-horizons",
-      "title": "视域融合、应用与游戏本体论",
-      "guide": "以艺术作品的“游戏”结构破除主观审美意识，并说明真正的理解总包含解释者视域与文本视域的相互碰撞与“视域融合”，且理解始终内含当下的实践应用。",
+      "title": "效果历史意识、视域融合与实践应用",
+      "guide": "真正的人文理解既非逃回过去作者大脑，亦非黑格尔式的绝对精神自我透明，而是清醒自觉自身身处历史洪流中的“效果历史意识”。解释者携当下视域与文本视域展开碰撞交汇的“视域融合”，且如同亚里士多德实践智慧（phronesis）和法官判案一样，理解本身内在地包含当下处境的“应用”。",
       "workIds": [
         "gadamer:work:truth-and-method"
       ]
     },
     {
       "id": "gadamer:theme:language-dialogue",
-      "title": "问答逻辑与语言本体论",
-      "guide": "“能被理解的存在就是语言。”一切理解最终采取与文本及他人持续问答对话的形式，语言不是主体操纵的工具，而是世界向我们敞开的普遍媒介。",
+      "title": "问答逻辑、语言本体论与批判理论交锋",
+      "guide": "“能被理解的存在就是语言。”第 3 部与《哲学诠释学》把语言确立为使世界与事物得以向人类敞开的普遍存在论媒介，并将理解拆解为向文本发问且容文本反问的开放对话；面对哈贝马斯关于“系统扭曲交流与意识形态批判”的挑战，伽达默尔坚持批判反思自身永远运作于语言传统与对话内部。",
       "workIds": [
         "gadamer:work:truth-and-method",
         "gadamer:work:philosophical-hermeneutics"
       ]
     }
   ],
+  "themeRelations": [
+    {
+      "from": "gadamer:theme:art-play-ontology",
+      "to": "gadamer:theme:prejudice-tradition",
+      "label": "体验外延",
+      "note": "借艺术作品的“游戏”结构拆破纯主观“体验”与“审美分化”后，理解史学、法律与哲学文本同样从主客操纵方法还原为人在历史传统中的参与事件。"
+    },
+    {
+      "from": "gadamer:theme:prejudice-tradition",
+      "to": "gadamer:theme:fusion-horizons",
+      "label": "能动深化",
+      "note": "为前见与传统权威正名绝不等于被动守旧；正是经由效果历史意识的自觉、时间距离的沉淀筛选与具体实践应用，过去才在当下视域融合中获得新生。"
+    },
+    {
+      "from": "gadamer:theme:fusion-horizons",
+      "to": "gadamer:theme:language-dialogue",
+      "label": "存在论收束",
+      "note": "跨越古今两大视域何以可能彼此融通碰撞？全书第 3 部揭示问答对话与作为普遍存在媒介的“语言性”正是视域融合的根基。"
+    },
+    {
+      "from": "gadamer:theme:prejudice-tradition",
+      "to": "gadamer:theme:language-dialogue",
+      "label": "批判论辩",
+      "note": "伽达默尔赋予传统权威与语言前见的核心地位，直接激发了哈贝马斯从精神分析与意识形态批判立场发起的十年交锋与普遍性追问。"
+    }
+  ],
   "works": [
     {
       "id": "gadamer:work:truth-and-method",
       "title": "真理与方法",
-      "aliases": [],
+      "aliases": [
+        "Wahrheit und Methode",
+        "Truth and Method"
+      ],
       "year": "1960",
       "maturity": "deep",
-      "description": "哲学诠释学奠基巨著，分艺术真理、精神科学理解与语言本体论三部，系统论证人文理解的真理经验超越单纯的方法论控制。",
-      "readingNote": null,
+      "description": "二十世纪哲学诠释学当之无愧的奠基巨著（GW 1）。针对现代实证科学垄断“真理”定义并强令精神科学照搬客观方法的危机，全书以艺术体验、历史理解与语言媒介三大部分严密论证：理解不是人掌握的一套技术操作工具，而是人在历史存在之中遭遇真理的原初方式。",
+      "edition": "导论与三大部分；Mohr Siebeck GW 1（1960 初版，1965/1972/1986 增补）；英译 Weinsheimer & Marshall 2nd rev. ed.",
+      "source": "https://www.mohrsiebeck.com/",
+      "catalog": "https://plato.stanford.edu/entries/gadamer/",
+      "readingNote": {
+        "title": "全书导读：书名《真理与方法》的意思难道是“反对科学方法”吗？",
+        "summary": "伽达默尔自己反复澄清：书名绝非否定历史语文学方法或自然科学方法的必要价值，而是反问“科学方法之外并先于方法的真理经验是如何发生的”。",
+        "location": "Wahrheit und Methode, Einleitung & Teile I–III（GW 1:1–494）",
+        "closeReading": "全书结构在当代哲学中堪称建筑典范：在《导论》中，伽达默尔提出根本问题——“不仅在科学内部，而且在科学控制范围之外的艺术、哲学与历史传统里，究竟如何发生我们自身无法随意支配的真理经验？”第 1 部之所以不先谈文本解读、偏偏从“艺术体验”开讲，是为了先把从康德到 19 世纪美学把真理关进“纯粹主观快感”黑屋的成见彻底掀翻；第 2 部借此势头横扫施莱尔马赫与狄尔泰仍想讨好科学客观性的浪漫派诠释学，借海德格尔的存在论转向立起“前见—效果历史—视域融合—应用”四重柱石；第 3 部更一跃把哲学诠释学推向普遍语言本体论，回应“究竟什么是可被理解的存在”。",
+        "sources": [
+          {
+            "label": "SEP · Hans-Georg Gadamer §2–4",
+            "url": "https://plato.stanford.edu/entries/gadamer/"
+          },
+          {
+            "label": "SEP · Hermeneutics §3",
+            "url": "https://plato.stanford.edu/entries/hermeneutics/"
+          }
+        ]
+      },
       "sections": [
+        {
+          "id": "gadamer:work:truth-and-method:sec:play-aesthetic-truth",
+          "kind": "chapter",
+          "name": "第 1 部·批判审美主观化与艺术作品的“游戏”本体论",
+          "title": "《真理与方法》第 1 部·批判审美主观化与艺术作品的“游戏”本体论",
+          "location": "Teil I（GW 1:9–174；人文 Leitbegriffe 15–47；康德批判 48–86；游戏 107–139）",
+          "text": "第 1 部率先保卫被实证主义蔑视的人文教化传统（Bildung、共通感 sensus communis、判断力与趣味，Teil I.1.A），随即直击**康德《判断力批判》如何无意中酿成近代美学的致命收缩**（Teil I.1.B–C）：康德为了替“审美趣味”争得独立于科学概念与道德律的地盘，把美严格限定为不涉概念认识与利害的纯主观反思愉悦，结果顺带剥夺了艺术宣告客观真理的资格，滋生出 19 世纪把画作和音乐会从宗教与城邦生命里剥离进孤立博物馆、只供人搜集刹那心理震颤的“**审美分化**”（ästhetische Unterscheidung）与“体验美学”。为扭转这一主观主义，第 1 部第 2 章以**游戏（Spiel）**作为艺术存在论的向导：游戏绝不是玩家脑子里轻松随意的心理态度；恰恰相反，**是游戏玩弄玩家而非玩家操纵游戏**——无论水波往复、戏剧上演还是观画凝神，游戏都靠自身来回往返的秩序牵引参与者忘我投入，并通过**向构造的转化**（Verwandlung ins Gebilde）让世界混沌凝成比日常更真实的可理解整体。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/gadamer/",
+          "readingNote": {
+            "title": "精读要点：从“向构造的转化”看为什么《哈姆雷特》的演出不是原著“复制品”，而是作品存在的实现",
+            "summary": "对伽达默尔而言，一首贝多芬奏鸣曲若无人演奏、一幅画若无人凝视，绝不意味着它“本来完全现成地躲在乐谱纸张里”，而是每一次真诚演出和当代重读都在共同建构作品自身。",
+            "location": "Teil I.1.B（康德批判）& Teil I.2.A–C（Spiel、Verwandlung ins Gebilde、Gleichzeitigkeit，GW 1:48–174）",
+            "closeReading": "细读第 1 部要抓住两个高频考辩概念：1）**对康德《判断力批判》的精确批评**：伽达默尔非常尊重康德将审美判断锚定在普遍“共通感”，却指出当康德把“自由美”（壁纸花纹）设为纯粹示范、并把“天才”高抬为无规则神迹时，后继浪漫派就把美学彻底推入了脱离现实真伪的主观主义孤岛；2）**“同时代性”（Gleichzeitigkeit）与表演中介**：借鉴克尔凯郭尔术语，指出节日或悲剧演出将遥远过去拉入当下彻底在场（“同一时代”），绝不存在所谓脱离具体历史演出与理解视角的“唯一干瘪原初本貌”（这一洞见立刻在第 2 部化为理解一切历史文献的总模型）。",
+            "sources": [
+              {
+                "label": "SEP · Hans-Georg Gadamer §2",
+                "url": "https://plato.stanford.edu/entries/gadamer/"
+              },
+              {
+                "label": "SEP · Kant's Aesthetics and Teleology",
+                "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+              }
+            ]
+          }
+        },
         {
           "id": "gadamer:work:truth-and-method:sec:rehabilitation-prejudice",
           "kind": "chapter",
-          "name": "前见、传统与视域融合",
-          "title": "《真理与方法》前见、传统与视域融合",
-          "location": "第2部第2章第1节",
-          "text": "伽达默尔论证历史距离并非理解的障碍，而是筛选真假前见的生产性条件；在解释者向文本提问、文本亦反问解释者的过程中，过去与现在的视域彼此融合。",
+          "name": "第 2 部前段·历史主义困境、前见正名与时间距离",
+          "title": "《真理与方法》第 2 部前段·历史主义困境、前见正名与时间距离",
+          "location": "Teil II.1 & II.2.A（GW 1:177–305；重点前见与传统 270–305）",
+          "text": "第 2 部首先梳理 19 世纪浪漫派诠释学与历史学派（Teil II.1）：施莱尔马赫企图靠心理神入“比作者理解自己更透彻地重建原初创造瞬间”；狄尔泰则想在自然科学外替精神科学奠定同样客观严谨的认识论方法。伽达默尔指出狄尔泰仍困在“科学方法即唯一客观标准”的笛卡尔幻影里：人若真能彻底跳出自己所处的历史流变站在真空观测过去，那个人恰恰什么也看不懂！据此，他在第 2 编第 2 章亮出震动现代思想界的**前见正名**：启蒙运动狂热追求无前提的纯白理性，恰恰陷入了**“反对一切前见的前见”**（Vorurteil gegen Vorurteile）。人总已经在传统语言和历史先入之见（即海德格尔所说的前理解）中发问；**前见**（Vorurteil）在德语原义中只是“在一切证据终审前先行作出的初判”，它既有蒙蔽视线的盲目偏见，也有开启理解视野的建设性前见。真正分辨二者的过滤网不是自我清空，而是**时间距离**（Zeitenabstand）——历史流逝并非隔断真相的泥潭，恰恰是令同时代琐碎利害沉淀消散、让真正有价值的意义浮现出来的生产力。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/gadamer/",
+          "readingNote": {
+            "title": "精读要点：“权威”并不等于强权盲从！——伽达默尔对启蒙理性与传统权威的重释",
+            "summary": "伽达默尔冒天下之大不韪为“前见”与“权威”平反，绝不是替独裁或教条辩护；他严格区隔了“建基于权势强迫的服从”与“因承认对方洞察高于自己而产生的理性权威”。",
+            "location": "Teil II.1（施莱尔马赫/狄尔泰）& Teil II.2.A（前见、权威与时间距离 GW 1:270–305）",
+            "closeReading": "这一章最容易遭批评者（甚至早期哈贝马斯）贴上“传统保守主义”标签，读时务必紧盯三处辩证转折：1）**针对“恢复作者心理原意”的彻底否定**：如果读《理想国》只是去窥测柏拉图当时心情如何、读法条只是揣摩古代立法人私下脑瓜想什么，那么一切经典都会沦为死去的好古标本；理解不是“心理复原”，而是**与文本所言之“事象”（die Sache）共谋争论**；2）**权威的理性根基**（GW 1:284）：老师或经典享有的权威之所以区别于专制压迫，恰恰在于它必须靠“经受批判性承认：我目前还不如它洞见深邃”来维系，一旦强迫而非说服居主，权威就堕落成暴力；3）后来伽达默尔在再版注中也诚恳补充：并非非要隔开几百年历史才有时间距离，任何跨文化、跨他者的“间距”都能起到检验自我盲点的过滤作用。",
+            "sources": [
+              {
+                "label": "SEP · Hans-Georg Gadamer §3.1",
+                "url": "https://plato.stanford.edu/entries/gadamer/"
+              },
+              {
+                "label": "SEP · Friedrich Daniel Ernst Schleiermacher",
+                "url": "https://plato.stanford.edu/entries/schleiermacher/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gadamer:work:truth-and-method:sec:effective-history-application",
+          "kind": "chapter",
+          "name": "第 2 部后段·效果历史意识、视域融合与作为“应用”的实践智慧",
+          "title": "《真理与方法》第 2 部后段·效果历史意识、视域融合与作为“应用”的实践智慧",
+          "location": "Teil II.2.A 末–C（GW 1:305–384；应用 312–346；效果历史意识与对话 346–384）",
+          "text": "第 2 部后半段依次锻造出哲学诠释学三大核心基石。第一，**效果历史**（Wirkungsgeschichte）与**效果历史意识**（wirkungsgeschichtliches Bewusstsein）：历史传统绝非死在背后的陈列品，而是此刻就在悄然塑形我们提问方式与理解眼光的活力量；所谓效果历史意识，既是“被历史效果深刻造就的意识”，更是清醒自觉到自身有限性、决不妄称自己能像黑格尔“绝对知识”那样彻底穿透整个历史的意识（GW 1:346–368）。第二，**视域融合**（Horizontverschmelzung）：过去文本和当下解释者各自立身于自己的处境视野（视域既不完全封闭死寂，也非孤立漂浮）；理解既不能靠幻想抹掉自己走进古人心里，也不能粗暴用今天成见强奸古人，而是在不断遭遇他者反驳时拓展重塑双方边界，生成彼此融通的新视域。第三，重铸**应用**（Applikation）：借亚里士多德《尼各马可伦理学》卷六的**实践智慧**（phronesis，区别于背熟手册就能套用的制作技艺 techne）及法学、神学诠释传统，证明理解绝非“先关门想通纯文本原意，出门再找案例应用”；如同法官审案总要结合当下具体案情才真正领会法律条文意义，**“应用”从一开始就内在于每一次真实理解的核心之中**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/gadamer/",
+          "readingNote": {
+            "title": "精读要点：为什么说理解的真正逻辑是“问题与回答的辩证法”，而亚里士多德 phronesis 是其灵魂？",
+            "summary": "没有一个人能平白无故“客观看懂”一句话，除非他先重建出这句话究竟在回应生活与思想里哪一个紧迫的“问题”。",
+            "location": "Teil II.2.B（Applikation & Phronesis, GW 1:312–329）& II.2.C（我—你关系与问答逻辑 346–384）",
+            "closeReading": "精读本节应牢牢把握三条核心理路：1）**三种“我—你”（Ich-Du）体验阶梯**（GW 1:363–368）：第一层把他人/文本当作只求预测规律的客观对象（自然科学）；第二层虽在历史里看见“你”的独特性却反身自居全知权威（历史主义以为能居高临下替作者心理定性）；唯有第三层真正的诠释学经验，甘愿把文本视作一个有话对我说、随时能击碎我先前傲慢预设的活生生“你”；2）**“理解的三大要素统一”**：18–19 世纪把精微理解（subtilitas intelligendi）、清晰解释（explicandi）与现实应用（applicandi）切成三段流水线；伽达默尔证明它们是同一回事，缺了实践处境涉入就根本没有“理解”；3）借柯林武德（Collingwood）发展出的“问答逻辑”（GW 1:375–384）宣告了后续第 3 部的必然出场。",
+            "sources": [
+              {
+                "label": "SEP · Hans-Georg Gadamer §3.2",
+                "url": "https://plato.stanford.edu/entries/gadamer/"
+              },
+              {
+                "label": "SEP · Aristotle's Ethics",
+                "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+              }
+            ]
+          }
         },
         {
           "id": "gadamer:work:truth-and-method:sec:being-understood-language",
           "kind": "chapter",
-          "name": "语言作为诠释学经验的媒介",
-          "title": "《真理与方法》语言作为诠释学经验的媒介",
-          "location": "第3部第1、3章",
-          "text": "阐明理解、解释与语言的内在统一性，并提出名言“能被理解的存在就是语言”，确立诠释学作为普遍哲学视角的地位。",
+          "name": "第 3 部·语言作为诠释学经验的媒介与存在论转向",
+          "title": "《真理与方法》第 3 部·语言作为诠释学经验的媒介与存在论转向",
+          "location": "Teil III（GW 1:387–494；尤 Ch. 1 387–409 & Ch. 3 442–494）",
+          "text": "第 3 部将前述全部人文理解分析升华为全哲学视域下的**语言本体论**。面对柏拉图《克拉底鲁篇》开启的工具论偏见与近代唯名论习惯（将语词视作人类发明出来贴在现成思维或物理客体上的外在标签工具），伽达默尔取道奥古斯丁基督教“内在言辞”（verbum interius）与洪堡“世界观即语言观”，论证**思维与语言根本不能拆成两截**：既不存在全无语言依托的“纯思胚胎”，语言也绝非主体手心里任意摆布的操纵器械。对话双方并不是在各自使用语言工具说服对方，而是共同跌入并顺从“谈话自身引领出来的事象真理”（“我们越是一场真正的对话，我们就越不是由谁单方指挥这场对话”）。全书遂于终章第 3 节立下二十世纪名言：**“能被理解的存在就是语言”**（Sein, das verstanden werden kann, ist Sprache，GW 1:478）——语言不是把人与真实世界隔开的一堵墙，而是事物自身得以向人类敞开并成为世界（Welt，区别于动物死板反应的环境 Umwelt）的普遍栖居媒介。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/hermeneutics/",
+          "readingNote": {
+            "title": "精读要点：“能被理解的存在就是语言”是极端语言唯心论（断言石头和历史不存在于语言之外）吗？",
+            "summary": "恰恰相反！伽达默尔说的绝不是“存在等于一堆词汇”，而是“凡是能够走进人类领会之光中的存在，必以语言的敞开方式向我们道出自身”。",
+            "location": "Teil III Chs. 1–3（GW 1:387–494；尤 Ch. 3.C 语言性作为世界经验与思辨结构 442–494）",
+            "closeReading": "精读第 3 部最须防备两种误读并接通当代论争：1）**精准读懂那句名言的限定定语**（GW 1:478）：伽达默尔写的是“**能够被理解的**存在（Sein, das verstanden werden kann）”，同时一再承认存在本身永远带着语言说不尽的厚重余地与有限性——“语言正是由于言说了某个东西，才同时让尚待言说的无穷世界作为背景显现出来”（语言的**思辨性 Spekulative**，如同一面镜子映出远超框内的全景）；2）**翻译与理解的实质**：用一种外语翻译经典，为什么永远不可能只做逐词机械替换，而总带有一定程度的诠释改造甚至痛失某些韵味？正因语言就是承载生活世界的存在方式；3）这一主张立刻引发了 1960 年代哈贝马斯（质疑“语言外还存在着经济劳动和权力暴力！”）与 1981 年德里达（质疑“寻求视域融合是否在偷偷追求完满在场的逻各斯？”）的双重拷问。",
+            "sources": [
+              {
+                "label": "SEP · Hans-Georg Gadamer §4",
+                "url": "https://plato.stanford.edu/entries/gadamer/"
+              },
+              {
+                "label": "SEP · Hermeneutics §3.2",
+                "url": "https://plato.stanford.edu/entries/hermeneutics/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "gadamer:work:philosophical-hermeneutics",
       "title": "哲学诠释学",
-      "aliases": [],
+      "aliases": [
+        "Philosophical Hermeneutics",
+        "哲学解释学"
+      ],
       "year": "1960–1972/1976",
-      "maturity": "guided",
-      "description": "收录伽达默尔 1960 年代深化诠释学普遍性并与哈贝马斯展开意识形态批判辩论的核心论文。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "集中展现《真理与方法》问世后伽达默尔与同时代欧陆哲学界正面交锋的思想精华集（以 1976 年 David E. Linge 选编英译本通行学界，核心德文篇目均收入全集 GW 2《补编》）。重点包含论证诠释学超越科学主义的《诠释学问题的普遍性》（1966），以及正面迎战法兰克福学派领军人物尤尔根·哈贝马斯意识形态批判的《修辞学、诠释学与意识形态批判》（1967）等名篇。",
+      "edition": "David E. Linge 选编英译本（UC Press 1976/2008）；德文原篇分见 Mohr Siebeck GW 2（Hermeneutik II）",
+      "source": "https://www.ucpress.edu/books/philosophical-hermeneutics-30th-anniversary-edition/paper",
+      "catalog": "https://plato.stanford.edu/entries/gadamer/",
+      "readingNote": {
+        "title": "全书导读：为什么说《真理与方法》出版后的二十年答辩，才真正擦亮了哲学诠释学的批判锋芒？",
+        "summary": "许多只停在 1960 年文本的读者常误判伽达默尔盲目护短传统；正是通过迎战阿佩尔、哈贝马斯与贝蒂的密集论战，伽达默尔严密划清了诠释反思与技术主义狂妄的界线。",
+        "location": "Philosophical Hermeneutics（Linge 1976:3–104；对照 GW 2:219–275）",
+        "closeReading": "本书第一部分收录的几篇核心理论论文（尤以 1966 年《诠释学问题的普遍性》与 1967 年《论诠释学反思的范围与功能》为双璧）清晰交代了两个在《真理与方法》里尚显隐含的关键问题：首先，现代社会最致命的威胁到底是什么？伽达默尔指认不是“传统太多”，而是把一切人类公共决断交由“冷酷专家技术统治与单向实证方法”接管的科学主义迷信；其次，当哈贝马斯质问“如果一切理解都在语言传统内发生，拿什么打破靠暴力维持的剥削性假传统？”，伽达默尔逐条回击了以“心理医生居高临下治疗愚昧病患”自居的意识形态批判野心，由此展开二十世纪下半叶最富教益的跨传统哲学大辩论。",
+        "sources": [
+          {
+            "label": "SEP · Hans-Georg Gadamer §5",
+            "url": "https://plato.stanford.edu/entries/gadamer/"
+          },
+          {
+            "label": "UC Press · Philosophical Hermeneutics",
+            "url": "https://www.ucpress.edu/books/philosophical-hermeneutics-30th-anniversary-edition/paper"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "gadamer:work:philosophical-hermeneutics:sec:universality-hermeneutics",
+          "kind": "chapter",
+          "name": "《诠释学问题的普遍性》·穿透两种异化与前科学生活世界",
+          "title": "《哲学诠释学·诠释学问题的普遍性》·穿透两种异化与前科学生活世界",
+          "location": "Linge 1976:3–17；德文原载 GW 2:219–231（1966）",
+          "text": "1966 年这篇纲领名文开宗明义回答：“为什么原本属于《圣经》释义与古典语文学的技术性解释学，在 20 世纪竟跃升为关乎整个人类生存的普遍哲学问题？”伽达默尔首先解剖阻碍人们接近真理的**双重现代异化**：（1）**审美意识的异化**（把艺术封存进脱离生活信仰的艺术欣赏画廊）；（2）**历史意识的异化**（把一切过去文明摆进博物馆标本柜，用冷冰冰的方法论客观测量替代活生生的叩问，仿佛我们自己完全独立于历史之外）。而现代技术专家统治正靠这两种异化垄断了理性定义权。破局之处在于揭示一切实证科学提出问题与验证命题之前，必然先栖身于前科学的**生活世界对话**与共同语言的开放视域之中：只有敢于暴露自己前见并把真正令自己困惑的疑问摆上台面，科学与日常生命之间的裂隙才得以在持续对话中被弥合。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/gadamer/",
+          "readingNote": {
+            "title": "精读要点：从胡塞尔“生活世界”到伽达默尔“诠释学的普遍性”",
+            "summary": "连最严密的现代物理学实验也无法用公式直接解释“为何此刻人类选择立这个课题而非那个课题”——科学提问的动机永远扎根于语言承载的生活世界问题域。",
+            "location": "The Universality of the Hermeneutical Problem（Linge 3–17 / GW 2:219–231）",
+            "closeReading": "把这篇 1966 年浓缩文本与《真理与方法》第 3 部对读最为省力清晰：1）**“前见的双重面孔”再次精炼出场**（Linge p. 9）：伽达默尔极其精彩地将前见喻为人类迎向世界的“开放偏向”（biases of our openness to the world）——若没有先行抱持某些关注焦点与期待视域，一张空白照相底片根本分不清哪些信息重要；2）**批判专家治国（Technocracy）**：当现代社会遇到伦理争议与公共危机时，只求寻找“绝对中立算法或民调工具”的冲动恰好逃避了公民本该在公共言语里互相说服并承担共同责任的实践智慧任务。",
+            "sources": [
+              {
+                "label": "SEP · Hans-Georg Gadamer §5",
+                "url": "https://plato.stanford.edu/entries/gadamer/"
+              },
+              {
+                "label": "SEP · Hermeneutics",
+                "url": "https://plato.stanford.edu/entries/hermeneutics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gadamer:work:philosophical-hermeneutics:sec:scope-reflection-habermas",
+          "kind": "chapter",
+          "name": "《论诠释学反思的范围与功能》·答哈贝马斯与意识形态批判论争",
+          "title": "《哲学诠释学·论诠释学反思的范围与功能》·答哈贝马斯与意识形态批判论争",
+          "location": "Linge 1976:18–43；德文《修辞学、诠释学与意识形态批判》（1967，GW 2:232–250）",
+          "text": "此文构成二十世纪下半叶著名的**“伽达默尔—哈贝马斯之争”**最具锋芒的正面交锋。此前哈贝马斯虽盛赞《真理与方法》击破实证主义的功绩，却犀利指控伽达默尔把传统权威与语言共识捧得太高——**既然现实语言本身常被物质劳动剥削与政治强制系统性地扭曲（即“意识形态”），单靠身处传统内部“视域融合”岂非无力识破暴政伪装？**哈贝马斯于是提议效法弗洛伊德精神分析治疗，由掌握解放社会科学的批判者从外部拆穿被压抑的虚假共识。伽达默尔针锋相对地打出两记沉重反击：**（1）批判反思永无“超脱语言的阿基米德支点”**：即便揭露某段传统是统治阶级的谎言，揭露者所用的规范尺度与解放诉求依然只能借由既有的语言与人类正义感才能被说服接受；**（2）“心理医生隐喻”的隐秘专制危险**：当社会批判家自诩醒着去替“昏迷不醒受意识形态洗脑的普通大众”做治疗时，他早已暗中把公民关系降格成了单向不平等的医患操纵，背离了平等商谈的民主初衷！",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/gadamer/",
+          "readingNote": {
+            "title": "精读要点：伽达默尔—哈贝马斯之争谁赢了？——保罗·利科提出的著名综合",
+            "summary": "这场持续数年的君子大辩论没有一方把对方打倒在地，反而逼出了当代哲学关于“传统归属 vs 批判疏离”最深刻的双向校正。",
+            "location": "On the Scope and Function of Hermeneutical Reflection（Linge 18–43 / GW 2:232–250）",
+            "closeReading": "精读此文须对照哈贝马斯《社会科学的逻辑》与后来保罗·利科（Paul Ricoeur）的经典仲裁：1）**哈贝马斯抓住了伽达默尔的真实软肋**：《真理与方法》往往假设经典传统自带理性的说服力，确实过少剖析暴力饥饿、传播垄断和经济剥削怎样在人开口说话之前就已经封住了弱者的喉咙（伽达默尔本人也在后续回应《答辩》中承认劳动与统治确实是推动诠释边界突破的实在条件）；2）**伽达默尔同样击中了哈贝马斯早年认识论的软肋**：借着这场争论的刺痛，哈贝马斯在 1970 年代以后彻底放弃了早期把“社会批判比作精神分析师治病”的危险隐喻，转而提出任何规范批判本身都必须走进平等公民日常言说可检验的**普遍语用学与商谈伦理学**（显著拉近了与诠释学对话观的距离）。",
+            "sources": [
+              {
+                "label": "SEP · Hans-Georg Gadamer §5",
+                "url": "https://plato.stanford.edu/entries/gadamer/"
+              },
+              {
+                "label": "SEP · Jürgen Habermas §2–3",
+                "url": "https://plato.stanford.edu/entries/habermas/"
+              }
+            ]
+          }
+        }
+      ]
     }
-  ],
-  "themeRelations": []
+  ]
 }

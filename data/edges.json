@@ -2403,14 +2403,14 @@
     "id": "heidegger-gadamer",
     "fromPerson": "heidegger",
     "toPerson": "gadamer",
-    "fromNode": "heidegger:work:being-and-time",
+    "fromNode": "heidegger:work:being-and-time:sec:seinsfrage-dasein",
     "toNode": "gadamer:work:truth-and-method:sec:rehabilitation-prejudice",
     "type": "师承",
-    "note": "伽达默尔 1920 年代在马堡师从海德格尔，把海德格尔关于“理解的前结构”与解释学循环的本体论洞见系统发展为《真理与方法》中的效果历史意识与视域融合哲学。",
+    "note": "伽达默尔 1920 年代在马堡师从海德格尔，把海德格尔在《存在与时间》导论与 §§31–32 揭示的“理解的前结构”与解释学循环存在论洞见，系统发展为《真理与方法》中的前见正名、效果历史意识与视域融合哲学。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/gadamer/",
     "reference": {
-      "label": "伽达默尔《真理与方法》第 2 部第 2 章第 1 节",
+      "label": "伽达默尔《真理与方法》第 2 部第 2 章第 1 节（GW 1:270–295）对照海德格尔《存在与时间》§§2, 31–32",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2932,13 +2932,13 @@
     "fromPerson": "spinoza",
     "toPerson": "deleuze",
     "fromNode": "spinoza:work:ethics:sec:part1",
-    "toNode": "deleuze:work:difference-and-repetition",
+    "toNode": "deleuze:work:difference-and-repetition:sec:univocity-difference",
     "type": "承接",
-    "note": "德勒兹尊斯宾诺莎为“哲学家中的基督”，将斯宾诺莎的单一实体内在性与情动（affect）力量观、司各脱的存在单义性熔为一炉，构建出反对超越等级制的内在性平面哲学。",
+    "note": "德勒兹尊斯宾诺莎为“哲学家中的基督”，在《斯宾诺莎与表现问题》和《差异与重复》第 1 章将斯宾诺莎的单一实体内在性、司各脱的存在单义性及情动力量观熔为一炉，把实体彻底交给样态旋转以瓦解超验等级制。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/deleuze/",
     "reference": {
-      "label": "德勒兹《斯宾诺莎与表现问题》（1968）、《差异与重复》第 1 章",
+      "label": "德勒兹《差异与重复》第 1 章（1968:58–61）与《斯宾诺莎与表现问题》（1968）对照斯宾诺莎《伦理学》第一部",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2947,14 +2947,14 @@
     "id": "nietzsche-deleuze",
     "fromPerson": "nietzsche",
     "toPerson": "deleuze",
-    "fromNode": "nietzsche:work:genealogy-of-morals",
-    "toNode": "deleuze:work:nietzsche-philosophy",
+    "fromNode": "nietzsche:work:genealogy-of-morals:sec:essay1",
+    "toNode": "deleuze:work:nietzsche-philosophy:sec:active-reactive",
     "type": "承接",
-    "note": "德勒兹借《尼采与哲学》掀起战后法国尼采复兴，把尼采的主动力量、生成哲学与肯定性永恒轮回打造成对抗黑格尔否定辩证法与同一性表象思维的核心武器。",
+    "note": "德勒兹借《尼采与哲学》掀起战后法国尼采复兴，将《道德的谱系》中主动与反动力量的差异、权力意志以及选择性永恒轮回打造成对抗黑格尔否定辩证法与同一性表象思维的核心武器。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/deleuze/",
     "reference": {
-      "label": "德勒兹《尼采与哲学》（1962）第 1–2、5 章",
+      "label": "德勒兹《尼采与哲学》（1962）第 1–2、5 章对照尼采《道德的谱系》第一至二篇",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2964,13 +2964,13 @@
     "fromPerson": "nietzsche",
     "toPerson": "foucault",
     "fromNode": "nietzsche:work:genealogy-of-morals:sec:essay2",
-    "toNode": "foucault:work:genealogy",
+    "toNode": "foucault:work:genealogy:sec:emergence",
     "type": "承接",
     "note": "福柯在 1971 年《尼采、谱系学、历史》中明确接过尼采在《道德的谱系》第 2 篇第 12 节开创的谱系学方法论，摒弃线性起源神话，追踪真理话语、刑罚制度与道德规范背后的权力争夺与重释史。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/foucault/",
     "reference": {
-      "label": "福柯《尼采、谱系学、历史》（1971）对照尼采《道德的谱系》II §12（KSA 5:313–316）",
+      "label": "福柯《尼采、谱系学、历史》§§3–4（1971）对照尼采《道德的谱系》II §12（KSA 5:313–316）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2995,14 +2995,14 @@
     "id": "althusser-foucault",
     "fromPerson": "althusser",
     "toPerson": "foucault",
-    "fromNode": "althusser:work:ideology-isa",
-    "toNode": "foucault:work:subject",
+    "fromNode": "althusser:work:ideology-isa:sec:interpellation",
+    "toNode": "foucault:work:subject:sec:retrospect",
     "type": "师承",
-    "note": "福柯在巴黎高师求学时受教于阿尔都塞并长期保持思想对话，但后来放弃“国家机器”与“意识形态”概念，主张权力并非自上而下压制真相，而是遍布毛细血管并生产知识与主体。",
+    "note": "福柯在巴黎高师求学时受教于阿尔都塞并长期保持思想对话，但在《性史》第一卷与《主体与权力》中放弃“意识形态国家机器”与“询唤”框架，主张权力并非从上层国家机器出发欺骗意识，而是通过微观话语与规训在行动关系中生产知识与主体。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/foucault/",
     "reference": {
-      "label": "福柯《主体与权力》（1982）与《性史》第一卷第 4 部",
+      "label": "福柯《主体与权力》（1982）与《性史》第一卷第 4 部对照阿尔都塞《意识形态与意识形态国家机器》（1970）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -3011,14 +3011,14 @@
     "id": "adorno-habermas",
     "fromPerson": "adorno",
     "toPerson": "habermas",
-    "fromNode": "adorno:work:dialectic-enlightenment",
+    "fromNode": "adorno:work:dialectic-enlightenment:sec:concept-enlightenment",
     "toNode": "habermas:work:communicative-action:sec:ideal-speech-mead",
     "type": "师承",
     "note": "哈贝马斯曾任阿多诺助手，为走出法兰克福学派第一代把理性全盘等同于统治自然和物化的彻底悲观困境，他在《交往行动理论》第 1 卷第 4 章剖析阿多诺“意识哲学遗毒”并完成向日常语言“交往范式”的决定性转向。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/habermas/",
     "reference": {
-      "label": "哈贝马斯《交往行动理论》第 1 卷第 4 章「从卢卡奇到阿多诺」（Band 1:453–534）",
+      "label": "哈贝马斯《交往行动理论》第 1 卷第 4 章「从卢卡奇到阿多诺」（Band 1:453–534）对照《启蒙辩证法》第 1 章",
       "kind": "primary"
     },
     "additionalReference": null
@@ -3107,14 +3107,14 @@
     "id": "gadamer-habermas",
     "fromPerson": "gadamer",
     "toPerson": "habermas",
-    "fromNode": "gadamer:work:truth-and-method",
+    "fromNode": "gadamer:work:philosophical-hermeneutics:sec:scope-reflection-habermas",
     "toNode": "habermas:work:knowledge-interests",
     "type": "交往",
-    "note": "20 世纪 60–70 年代“伽达默尔—哈贝马斯之争”震动德国哲学界：哈贝马斯肯定诠释学打破实证主义的价值，但批评伽达默尔过度信赖传统权威，忽视语言本身可能被权力和意识形态系统扭曲。",
+    "note": "20 世纪 60–70 年代“伽达默尔—哈贝马斯之争”震动德国哲学界：哈贝马斯肯定《真理与方法》打破实证主义的价值，但批评伽达默尔过度信赖传统权威、忽视系统扭曲交流的意识形态；伽达默尔则在《修辞学、诠释学与意识形态批判》反驳精神分析治病隐喻潜藏的专家精英主义危险。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/gadamer/",
     "reference": {
-      "label": "哈贝马斯《对伽达默尔〈真理与方法〉的评论》（1967）与伽达默尔回应",
+      "label": "哈贝马斯《对伽达默尔〈真理与方法〉的评论》（1967）与伽达默尔《修辞学、诠释学与意识形态批判》（1967，GW 2:232–250）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -3139,14 +3139,14 @@
     "id": "foucault-habermas",
     "fromPerson": "foucault",
     "toPerson": "habermas",
-    "fromNode": "foucault:work:discipline",
+    "fromNode": "foucault:work:discipline:sec:training",
     "toNode": "habermas:work:philosophical-discourse",
     "type": "回应",
-    "note": "哈贝马斯在《现代性的哲学话语》中批评福柯的权力谱系学陷入“规范基础隐匿”的自我指涉困境——若一切真理都是权力效应，批判本身凭何立足？引发当代批判理论与后结构主义持久对话。",
+    "note": "哈贝马斯在《现代性的哲学话语》第 9–10 讲剖析福柯《规训与惩罚》等权力谱系学，批评其把一切真理科学还原为微观权力效应后陷入“隐匿规范主义”的自我指涉困境，引发当代批判理论与后结构主义持久交锋。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/habermas/",
     "reference": {
-      "label": "哈贝马斯《现代性的哲学话语》第 9–10 讲（1985）",
+      "label": "哈贝马斯《现代性的哲学话语》第 9–10 讲（1985）评福柯《规训与惩罚》与《知识的意志》",
       "kind": "primary"
     },
     "additionalReference": null
@@ -3156,9 +3156,9 @@
     "fromPerson": "husserl",
     "toPerson": "derrida",
     "fromNode": "husserl:work:logical-investigations:sec:first-fifth",
-    "toNode": "derrida:work:speech-and-phenomena",
+    "toNode": "derrida:work:speech-and-phenomena:sec:expression-indication",
     "type": "回应",
-    "note": "德里达从翻译注疏胡塞尔《几何学的起源》起步，在《声音与现象》中细密拆解胡塞尔《逻辑研究》第一研究对“表达”与“指号”的区分，揭露所谓“纯粹自我在场”早已渗透着时间延异与书写踪迹。",
+    "note": "德里达从翻译注疏胡塞尔《几何学的起源》起步，在《声音与现象》第 1–6 章细密拆解胡塞尔《逻辑研究》第一研究对“表达”与“指号”的区分，揭露所谓“纯粹自我在场”早已渗透着时间滞留延异与书写踪迹。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/derrida/",
     "reference": {
@@ -3172,7 +3172,7 @@
     "fromPerson": "heidegger",
     "toPerson": "derrida",
     "fromNode": "heidegger:work:being-and-time:sec:seinsfrage-dasein",
-    "toNode": "derrida:work:grammatology",
+    "toNode": "derrida:work:grammatology:sec:end-of-book",
     "type": "承接",
     "note": "德里达的“解构”（déconstruction）一词即源自对海德格尔《存在与时间》§6“拆解（Destruktion）存在论历史”的法译与改写，但他认为海德格尔仍保留了对本源在场与本真言说的乡愁。",
     "main": true,
@@ -3188,13 +3188,13 @@
     "fromPerson": "saussure",
     "toPerson": "derrida",
     "fromNode": "saussure:work:course-general-linguistics:sec:arbitrariness",
-    "toNode": "derrida:work:grammatology:sec:supplement",
+    "toNode": "derrida:work:grammatology:sec:end-of-book",
     "type": "回应",
-    "note": "德里达赞赏索绪尔揭示语言由纯粹差异构成，却在《论文字学》中剖析索绪尔把书写贬为口语“危险替补”的矛盾，借“延异”彻底解构西方语音中心主义。",
+    "note": "德里达赞赏索绪尔揭示语言由纯粹差异构成，却在《论文字学》第 1 部第 2 章剖析索绪尔把书写贬为口语外在污染的矛盾，借“原初书写”与“延异”彻底解构西方语音中心主义。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/derrida/",
     "reference": {
-      "label": "德里达《论文字学》第 1 部第 2 章「语言学与文字学」",
+      "label": "德里达《论文字学》第 1 部第 2 章「语言学与文字学」对照索绪尔《普通语言学教程》导论第 6 章",
       "kind": "primary"
     },
     "additionalReference": null
@@ -3219,14 +3219,14 @@
     "id": "foucault-butler",
     "fromPerson": "foucault",
     "toPerson": "butler",
-    "fromNode": "foucault:work:will",
-    "toNode": "butler:work:gender-trouble",
+    "fromNode": "foucault:work:will:sec:speech",
+    "toNode": "butler:work:gender-trouble:sec:gender-performativity",
     "type": "承接",
-    "note": "巴特勒大量吸收福柯《性史》第一卷关于“性本身是权力—知识装置的产物而非压抑前的自然实体”的洞见，将其与言语行为理论融合为性别操演性与主体臣服机制分析。",
+    "note": "巴特勒大量吸收福柯《性史》第一卷关于“性本身是权力—知识话语装置的产物而非压抑前的自然实体”的洞见，将其与言语行为理论融合为《性别麻烦》中的性别操演性与《权力的精神生活》主体臣服机制分析。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/feminism-gender/",
     "reference": {
-      "label": "巴特勒《性别麻烦》第 3 章第 2 节、《权力的精神生活》（1997）",
+      "label": "巴特勒《性别麻烦》第 3 章第 2 节（1990）与《权力的精神生活》（1997）对照福柯《知识的意志》",
       "kind": "primary"
     },
     "additionalReference": null
@@ -3235,14 +3235,14 @@
     "id": "derrida-butler",
     "fromPerson": "derrida",
     "toPerson": "butler",
-    "fromNode": "derrida:work:writing-and-difference",
+    "fromNode": "derrida:work:writing-and-difference:sec:structure-sign-play",
     "toNode": "butler:work:bodies-that-matter",
     "type": "承接",
-    "note": "巴特勒在《重要的身体》中直接借助德里达关于符号“可引述性”（citationality）与重复必伴差异的论述，说明性别规范为何须靠不断重复来维系、又为何总在重复中暴露颠覆缝隙。",
+    "note": "巴特勒在《重要的身体》中承接德里达（包括《书写与差异》的去中心重复观及《签名 事件 语境》的符号“可引述性” citationality）论证，说明性别规范为何须靠不断重复来维系、又为何总在重复错位中暴露颠覆缝隙。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/feminism-gender/",
     "reference": {
-      "label": "巴特勒《重要的身体》导论与第 8 章（1993）",
+      "label": "巴特勒《重要的身体》导论与第 8 章（1993）对照德里达《书写与差异》《哲学边缘》",
       "kind": "primary"
     },
     "additionalReference": null
@@ -4084,6 +4084,230 @@
     "source": "https://plato.stanford.edu/entries/merleau-ponty/",
     "reference": {
       "label": "梅洛-庞蒂《知觉现象学》第 3 部第 3 章（1945:496–520）及《可见的与不可见的》第 2 章（1964）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "kant-adorno",
+    "fromPerson": "kant",
+    "toPerson": "adorno",
+    "fromNode": "kant:work:practical-critique:sec:analytic-fact",
+    "toNode": "adorno:work:negative-dialectics:sec:models-auschwitz",
+    "type": "回应",
+    "note": "阿多诺在《否定的辩证法》第 3 部范例 I《自由》正面剖析康德第三二律背反与纯粹理性自律意志学说，指出脱离历史与肉身冲动（das Hinzutretende）的抽象自由容易在社会现实中异化为内在自我压抑，并在范例 III 重铸“奥斯维辛之后的新绝对命令”。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/adorno/",
+    "reference": {
+      "label": "阿多诺《否定的辩证法》第 3 部范例 I、III（GS 6:211–294, 358）对照康德《实践理性批判》",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "marx-adorno",
+    "fromPerson": "marx",
+    "toPerson": "adorno",
+    "fromNode": "marx:work:capital:sec:fetishism",
+    "toNode": "adorno:work:negative-dialectics:sec:non-identity",
+    "type": "承接",
+    "note": "阿多诺承接马克思《资本论》第一卷第一章“商品拜物教”与抽象劳动等价交换分析，论证哲学史上长期压迫具体差异的“同一性思维”恰恰具有资本主义商品交换原则（Tauschprinzip）的深刻社会历史根源。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/adorno/",
+    "reference": {
+      "label": "阿多诺《否定的辩证法》导论与第 2 部（GS 6:149–151, 178）对照马克思《资本论》I.1.4",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "nietzsche-adorno",
+    "fromPerson": "nietzsche",
+    "toPerson": "adorno",
+    "fromNode": "nietzsche:work:genealogy-of-morals:sec:essay2",
+    "toNode": "adorno:work:dialectic-enlightenment:sec:concept-enlightenment",
+    "type": "承接",
+    "note": "阿多诺与霍克海默在《启蒙辩证法》第 1 章与附论 II 高度评价尼采是极少数敢于戳穿启蒙进步与资产阶级道德伪善、洞悉理性伴随内化压抑共生的深刻思想家，但拒绝其对苦难与弱者的精英主义否定。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/adorno/",
+    "reference": {
+      "label": "霍克海默、阿多诺《启蒙辩证法》附论 II（GS 3:115–140）与《最低限度的道德》§§61, 98",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "aristotle-gadamer",
+    "fromPerson": "aristotle",
+    "toPerson": "gadamer",
+    "fromNode": "aristotle:work:nicomachean-ethics:sec:book6",
+    "toNode": "gadamer:work:truth-and-method:sec:effective-history-application",
+    "type": "承接",
+    "note": "伽达默尔在《真理与方法》第 2 部第 2 章专节《亚里士多德的诠释学现实意义》中直接汲取《尼各马可伦理学》卷六关于“实践智慧”（phronesis）的论述，反对把伦理和人文理解降格为先背规则再死板套用的技术制作（techne），确立“应用”即理解之内在要素。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/gadamer/",
+    "reference": {
+      "label": "伽达默尔《真理与方法》第 2 部第 2 章 B（GW 1:317–329）对照亚里士多德《尼各马可伦理学》VI",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "kant-gadamer",
+    "fromPerson": "kant",
+    "toPerson": "gadamer",
+    "fromNode": "kant:work:judgment:sec:beautiful-taste",
+    "toNode": "gadamer:work:truth-and-method:sec:play-aesthetic-truth",
+    "type": "回应",
+    "note": "伽达默尔在《真理与方法》第 1 部深入剖析康德《判断力批判》如何切断审美趣味与概念认识、实践真知的关联，诊断正是康德将美学“主观化”的转折诱发了后世将艺术封闭于孤立体验博物馆的危机，转而以“游戏”本体论重夺艺术真理。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/gadamer/",
+    "reference": {
+      "label": "伽达默尔《真理与方法》第 1 部第 1 章 B（GW 1:48–86）对照康德《判断力批判》§§1–22",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hegel-gadamer",
+    "fromPerson": "hegel",
+    "toPerson": "gadamer",
+    "fromNode": "hegel:work:phenomenology:sec:religion-absolute",
+    "toNode": "gadamer:work:truth-and-method:sec:effective-history-application",
+    "type": "回应",
+    "note": "伽达默尔称许黑格尔揭示一切理解均须通过历史与精神的中介、优于施莱尔马赫单纯心理复原，但在《真理与方法》第 2 部第 2 章 C 坚决划清界限：有限的“效果历史意识”永远不可能封闭成黑格尔式自身透明的“绝对知识”。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/gadamer/",
+    "reference": {
+      "label": "伽达默尔《真理与方法》GW 1:172–174, 346–360 对照黑格尔《精神现象学》绝对知识章",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hume-deleuze",
+    "fromPerson": "hume",
+    "toPerson": "deleuze",
+    "fromNode": "hume:work:treatise:sec:book1-causation",
+    "toNode": "deleuze:work:difference-and-repetition:sec:image-of-thought",
+    "type": "承接",
+    "note": "德勒兹首部专著《经验主义与主体性》（1953）即重读休谟《人性论》，主张主体并非先验既定，而是在“习惯”和情感联想原则中从流变的知觉经验内部被动生成；这一洞见在《差异与重复》第 2 章化为“习惯作为时间的第一次被动综合”。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/deleuze/",
+    "reference": {
+      "label": "德勒兹《经验主义与主体性》（1953）与《差异与重复》第 2 章（1968:96–108）对照休谟《人性论》1.3",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "scotus-deleuze",
+    "fromPerson": "scotus",
+    "toPerson": "deleuze",
+    "fromNode": "scotus:work:ordinatio",
+    "toNode": "deleuze:work:difference-and-repetition:sec:univocity-difference",
+    "type": "承接",
+    "note": "德勒兹在《差异与重复》第 1 章明确尊约翰·邓斯·司各脱为“存在单义性”伟大谱系的第一位开创者，高度评价司各脱在《牛津评注》以单义“存在”击破托马斯主义类比等级链、并借“此性”（haecceitas）启发了德勒兹的个体化事件理论。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/deleuze/",
+    "reference": {
+      "label": "德勒兹《差异与重复》第 1 章（1968:57–61）与《千高原》高原 10 对照司各脱《牛津评注》",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "freud-deleuze",
+    "fromPerson": "freud",
+    "toPerson": "deleuze",
+    "fromNode": "freud:work:interpretation-of-dreams:sec:wish-fulfillment",
+    "toNode": "deleuze:work:anti-oedipus:sec:desiring-production",
+    "type": "回应",
+    "note": "德勒兹与加塔利在《反俄狄浦斯》第 1–2 章既推崇弗洛伊德早期发现极具生产力的“无意识力比多”，又激烈批判其随后立刻将欲望拉回核心家庭“俄狄浦斯剧场”并将欲望定义成对缺失对象之匮乏，由此提出“欲望生产”与精神分裂分析。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/deleuze/",
+    "reference": {
+      "label": "德勒兹、加塔利《反俄狄浦斯》第 1–2 章（1972）评弗洛伊德俄狄浦斯化与欲望匮乏观",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "foucault-deleuze",
+    "fromPerson": "foucault",
+    "toPerson": "deleuze",
+    "fromNode": "foucault:work:discipline:sec:training",
+    "toNode": "deleuze:work:thousand-plateaus:sec:nomad-deterritorialization",
+    "type": "交往",
+    "note": "福柯与德勒兹长期互为战友与深度对话者：二人曾携手投身法国监狱信息小组（GIP）并发表名谈《知识分子与权力》（1972），福柯撰《戏剧哲学》评《差异与重复》并为《反俄狄浦斯》作序，德勒兹与加塔利则在《千高原》吸收规训与装置分析并在 1986 年《福柯》专著阐发可见性与陈述地层（二人仅在“欲望 vs 快感”之辨上有所分歧）。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/deleuze/",
+    "reference": {
+      "label": "福柯—德勒兹对话《知识分子与权力》（1972）、德勒兹《福柯》（1986）与《千高原》",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "rousseau-derrida",
+    "fromPerson": "rousseau",
+    "toPerson": "derrida",
+    "fromNode": "rousseau:work:confessions",
+    "toNode": "derrida:work:grammatology:sec:supplement",
+    "type": "回应",
+    "note": "德里达在《论文字学》第 2 部用了近半部篇幅细读卢梭《忏悔录》与《论语言的起源》，借解剖卢梭同时将文字与欲望称为“危险的替补”（supplément），揭示卢梭所向往的纯净自然与直接声音在场从一开始便已因原初匮乏而依赖替补与延异。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/derrida/",
+    "reference": {
+      "label": "德里达《论文字学》第 2 部第 2–4 章（Minuit 1967）细读卢梭《忏悔录》与《论语言的起源》",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "foucault-derrida",
+    "fromPerson": "foucault",
+    "toPerson": "derrida",
+    "fromNode": "foucault:theme:knowledge",
+    "toNode": "derrida:work:writing-and-difference:sec:cogito-madness",
+    "type": "回应",
+    "note": "德里达于 1963 年发表、后收入《书写与差异》的《我思与疯癫史》，对曾任自己导师的福柯 1961 年《古典时代疯狂史》提出犀利反诘，质疑能否以理性语言写出疯癫本身的历史，并论证笛卡尔“恶意欺骗者”普遍怀疑瞬间已越出理智/疯癫之历史界线，引来福柯 1972 年强硬撰文反驳。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/derrida/",
+    "reference": {
+      "label": "德里达《书写与差异》第 2 篇《我思与疯癫史》（1963/1967）对照福柯《古典时代疯狂史》及 1972 年附录《我的身体，这张纸，这团火》",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "derrida-habermas",
+    "fromPerson": "derrida",
+    "toPerson": "habermas",
+    "fromNode": "derrida:work:writing-and-difference:sec:structure-sign-play",
+    "toNode": "habermas:work:philosophical-discourse",
+    "type": "回应",
+    "note": "哈贝马斯在《现代性的哲学话语》（1985）第 7 讲及附论批评德里达的解构消弭了哲学的真实性、正当性检验尺度与诗意文学虚构修辞的体裁界线，随后两位思想巨头又在 2003 年围绕欧洲公共政治与国际法罕见联袂发声和解。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/habermas/",
+    "reference": {
+      "label": "哈贝马斯《现代性的哲学话语》第 7 讲（1985）评德里达《声音与现象》《论文字学》及《书写与差异》",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "marx-derrida",
+    "fromPerson": "marx",
+    "toPerson": "derrida",
+    "fromNode": "marx:work:capital:sec:fetishism",
+    "toNode": "derrida:work:specters-of-marx:sec:hauntology-justice",
+    "type": "承接",
+    "note": "德里达在冷战结束后的《马克思的幽灵》第 5 章对《资本论》第一卷第一章“商品拜物教”中那张“用头倒立跳舞的木桌”展开极细微重读，借助幽灵学揭示商品幽灵性恰恰无法被单一实在使用价值彻底驱散，从而提出以“无弥赛亚主义的弥赛亚性”继承马克思的批判精神。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/derrida/",
+    "reference": {
+      "label": "德里达《马克思的幽灵》第 1、5 章（Galilée 1993）重读马克思《资本论》I.1.4 与《共产党宣言》",
       "kind": "primary"
     },
     "additionalReference": null

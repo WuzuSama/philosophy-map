@@ -12,26 +12,76 @@
   "era": "twentieth",
   "domain": "language",
   "maturity": "deep",
-  "summary": "解构主义哲学创始人。德里达在精读柏拉图、卢梭、胡塞尔、索绪尔与海德格尔的过程中，揭示西方哲学传统潜藏的“逻各斯中心主义”与“语音中心主义”偏见——总是把在场、口语和本源置于书写与延异之上；通过“延异”（différance）与细密解构阅读，他瓦解二元等级秩序，并在晚期转向正义、好客与幽灵学的伦理政治思考。",
+  "summary": "解构哲学创始人，二十世纪欧陆思想最具穿透力的文本细读大师。1967 年他连出《声音与现象》《论文字学》《书写与差异》三部震撼性著作，揭破西方哲学潜藏的“在场形而上学”与“语音中心主义”偏见——借解剖胡塞尔“自言自听”、索绪尔符号差异与卢梭“危险替补”，证明本源在场早已依赖痕迹与“延异”（différance）运作；晚期在《法律之力》与《马克思的幽灵》转入伦理政治追问，严辨可解构的实在法律与不可解构的“正义”、幽灵学及好客。",
+  "scopeNote": "思想脉络从早年深耕胡塞尔现象学出发（1954 硕士论文研究胡塞尔发生问题，1962 长篇导论并翻译胡塞尔《几何学的起源》），1967 年迎来哲学史罕见的“爆发年”，同一年推出《声音与现象》（PUF）、《论文字学》（Minuit）与《书写与差异》（Seuil）三部曲，奠定解构全盘基础；1970–1980 年代借《哲学边缘》（收 1968 年《延异》讲演与 1972 年《签名 事件 语境》引发与约翰·塞尔交锋）、《播撒》《丧钟》与《明信片》不断在哲学与文学边界推进踪迹与可引述性分析；1990 年代以后鲜明聚焦正义、法律、馈赠、宽恕、好客与政治传承，代表作为 1989/1994《法律之力》与 1993 年《马克思的幽灵》（Galilée），生后另有海量讲演录正系统结集出版。",
   "source": "https://plato.stanford.edu/entries/derrida/",
+  "additionalSources": [
+    {
+      "label": "IEP · Jacques Derrida",
+      "url": "https://iep.utm.edu/jacques-derrida/"
+    },
+    {
+      "label": "SEP · Postmodernism",
+      "url": "https://plato.stanford.edu/entries/postmodernism/"
+    },
+    {
+      "label": "SEP · Edmund Husserl",
+      "url": "https://plato.stanford.edu/entries/husserl/"
+    },
+    {
+      "label": "SEP · Emmanuel Levinas",
+      "url": "https://plato.stanford.edu/entries/levinas/"
+    }
+  ],
+  "corpus": {
+    "note": "1967 年奠基三部曲分属巴黎三大出版社：《声音与现象》（La Voix et le phénomène，PUF，Épiméthée 丛书）；《论文字学》（De la grammatologie，Les Éditions de Minuit，Critique 丛书）；《书写与差异》（L'Écriture et la différence，Éditions du Seuil，Tel Quel 丛书）；晚期代表作《马克思的幽灵》（Spectres de Marx，1993）与《法律之力》（Force de loi，1994 法文初单行本，原为 1989 年纽约卡多佐法学院演讲）均由 Éditions Galilée 刊行。英译分别由 David B. Allison / Leonard Lawlor（《声音与现象》）、Gayatri C. Spivak（《论文字学》Johns Hopkins UP）、Alan Bass（《书写与差异》Chicago UP）与 Peggy Kamuf（《马克思的幽灵》Routledge）执笔；中文通行方向鸿、汪堂家、张宁、何佩群等译本。",
+    "references": [
+      {
+        "label": "SEP · Jacques Derrida 主条目",
+        "url": "https://plato.stanford.edu/entries/derrida/"
+      },
+      {
+        "label": "IEP · Jacques Derrida",
+        "url": "https://iep.utm.edu/jacques-derrida/"
+      },
+      {
+        "label": "Les Éditions de Minuit 官网（《论文字学》出版方）",
+        "url": "https://www.leseditionsdeminuit.fr/"
+      },
+      {
+        "label": "Éditions du Seuil 官网（《书写与差异》出版方）",
+        "url": "https://www.seuil.com/"
+      }
+    ]
+  },
+  "keywords": [
+    "解构",
+    "在场形而上学",
+    "延异",
+    "危险的替补",
+    "文本之外别无他物",
+    "法律与正义"
+  ],
   "featuredWorkTitles": [
+    "声音与现象",
     "论文字学",
-    "书写与差异"
+    "书写与差异",
+    "马克思的幽灵"
   ],
   "themes": [
     {
       "id": "derrida:theme:logocentrism",
-      "title": "解构逻各斯与语音中心主义",
-      "guide": "西方哲学从柏拉图《斐德罗》到索绪尔，惯将口语视为直接贴近心灵真理的“在场”，把书写贬低为次生衍生物；德里达揭示所谓本源在场早已依赖“替补”与书写痕迹的运作。",
+      "title": "解构在场形而上学与语音中心主义",
+      "guide": "从柏拉图、卢梭、胡塞尔到索绪尔，西方哲学暗中把口语声音供奉为紧贴纯粹意识与真理本源的“绝对在场”，而将外在文字贬为次生危险的复制品；德里达借细读胡塞尔“自言自听”内的时间滞留裂隙与卢梭“替补”矛盾，证实一切所谓原初在场早已依赖书写痕迹方能成全。",
       "workIds": [
-        "derrida:work:grammatology",
-        "derrida:work:speech-and-phenomena"
+        "derrida:work:speech-and-phenomena",
+        "derrida:work:grammatology"
       ]
     },
     {
       "id": "derrida:theme:differance",
-      "title": "延异、踪迹与文本互涉",
-      "guide": "创造既含空间“差异”又含时间“延宕”的“延异”（différance）一词，说明意义永不会抵达最终自足的“先验所指”，而是不断在符号踪迹的无穷推延与语境改写中生成。",
+      "title": "延异、原初踪迹与文本互涉",
+      "guide": "借造字“延异”（différance，以静默字母 a 兼含空间差异与时间延宕），打破能指必须稳稳锚定在某个自足“先验所指”的封闭结构神话；彻底澄清“文本之外别无他物”（il n'y a pas de hors-texte）绝非否认物理现实的文字唯心论，而是指出没有跳过语境与差异网络即可直达的绝对无中介本源。",
       "workIds": [
         "derrida:work:grammatology",
         "derrida:work:writing-and-difference"
@@ -39,66 +89,397 @@
     },
     {
       "id": "derrida:theme:justice-hospitality",
-      "title": "不可解构的正义、幽灵与好客",
-      "guide": "晚期明确驳斥把解构等同于虚无主义的误解：法律条文总可被解构与修改，但回应具体他者的“正义”、无条件好客与面向未来的“即将到来的民主”恰恰构成了不可解构的伦理召唤。",
+      "title": "不可解构的正义、幽灵与好客伦理",
+      "guide": "从早期评列维纳斯揭示不可避免的“暴力经济”开始，至晚期正面击碎“解构等于虚无主义”的流俗诽谤：历史建制的“实在法律”因其暴力奠基与普遍条文始终可解构并必须改革，然而回应单一具体他者的“正义”、无条件好客与非教条弥赛亚性的“即将到来的民主”恰恰不可解构。",
       "workIds": [
+        "derrida:work:writing-and-difference",
         "derrida:work:specters-of-marx"
       ]
+    }
+  ],
+  "themeRelations": [
+    {
+      "from": "derrida:theme:logocentrism",
+      "to": "derrida:theme:differance",
+      "label": "内在反转",
+      "note": "深入拆解胡塞尔自我意识在场与索绪尔口语优先论后，必然被迫直面比在场/缺席二元对立更原初的动力机制——即同时产生空间间隔与时间推延的“延异”与原初踪迹。"
+    },
+    {
+      "from": "derrida:theme:differance",
+      "to": "derrida:theme:justice-hospitality",
+      "label": "伦理政治开启",
+      "note": "正因任何概念、宪章和历史当下都无法封闭为圆满自足的绝对在场，系统缝隙才永远向未知的将来、亡灵的嘱托与绝异的他者敞开正义召唤。"
+    },
+    {
+      "from": "derrida:theme:logocentrism",
+      "to": "derrida:theme:justice-hospitality",
+      "label": "破除相对主义诬陷",
+      "note": "攻击在场形而上学绝不等于取消一切判断责任；恰恰是拆除法条与强权体制借“神圣天然在场”自封绝对正义的护身符，才使批判性正义成为可能。"
     }
   ],
   "works": [
     {
       "id": "derrida:work:speech-and-phenomena",
       "title": "声音与现象",
-      "aliases": [],
+      "aliases": [
+        "La Voix et le phénomène",
+        "Speech and Phenomena"
+      ],
       "year": "1967",
-      "maturity": "guided",
-      "description": "深入解剖胡塞尔《逻辑研究》中的指号与表达区分，揭示“自我听见自己说话”的纯粹在场幻象已内含时间延异与他者裂隙。",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "derrida:work:writing-and-difference",
-      "title": "书写与差异",
-      "aliases": [],
-      "year": "1967",
-      "maturity": "guided",
-      "description": "收录《人文科学话语中的结构、符号与游戏》等奠基名篇，宣告超越经典结构主义中心概念的“自由游戏”视角。",
-      "source": "https://lacanianworksexchange.net/wp-content/uploads/2023/05/19661019DerridaStruc.PDF.pdf",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "德里达自认在哲学论证上最为严密凝练的 1967 年成名作（副题《胡塞尔现象学中的符号问题导论》）。全书七章紧盯胡塞尔《逻辑研究》第一研究与《内时间意识现象学》，通过剖析“表达 vs 指号”区分及“自言自听”内在声音之谜，直接攻入现象学最自豪的“先验纯粹自我在场”心脏地带。",
+      "edition": "导论与七章（PUF 1967）；英译 David B. Allison (Northwestern UP 1973) / Leonard Lawlor (2011)",
+      "source": "https://plato.stanford.edu/entries/derrida/",
+      "catalog": "https://plato.stanford.edu/entries/husserl/",
+      "readingNote": {
+        "title": "全书导读：为什么德里达专挑最严谨的反心理主义大师胡塞尔下手，而非去挑一个容易打的稻草人？",
+        "summary": "胡塞尔毕生倾尽全力要把逻辑客观真理从经验杂染中提纯出来；倘若连严密到极致胡塞尔现象学都守不住“纯净内在自我在场”，整个在场形而上学便已从最高壁垒处自行瓦解。",
+        "location": "La Voix et le phénomène, Introduction & Chs. 1–7（PUF 1967）",
+        "closeReading": "全书堪称一部微观精准的哲学手术刀：开篇（Ch. 1–4）盯住胡塞尔《逻辑研究》第一研究最关键的一刀——他为了将纯粹理念意义救出经验心理和物理传播泥淖，把“符号”一分为二，宣称唯独“表达”（Ausdruck）载有透明理念意义，并在一个人关起门来自言自语“孤独心灵生活”里根本无需任何外在“指号”（Anzeige）！德里达随即将《逻辑研究》与《内时间意识现象学》对质（Ch. 5–7）：（1）一切表达只要是符号就必须可重复（ideal iterability），而可重复意味着即便说话者死了不在场依然能读，即已包含外在指号结构；（2）最要命的是，在胡塞尔自己描述“活生生的当下”时，他被迫承认“此刻”必须与刚逝去的“滞留”（retention）交织才能被听见——非在场早已潜伏在自我听见自己声音的核心里！",
+        "sources": [
+          {
+            "label": "SEP · Jacques Derrida §2–3",
+            "url": "https://plato.stanford.edu/entries/derrida/"
+          },
+          {
+            "label": "SEP · Edmund Husserl",
+            "url": "https://plato.stanford.edu/entries/husserl/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "derrida:work:speech-and-phenomena:sec:expression-indication",
+          "kind": "chapter",
+          "name": "第 1–4 章·《逻辑研究》“表达”与“指号”二分的失守",
+          "title": "《声音与现象》第 1–4 章·《逻辑研究》“表达”与“指号”二分的失守",
+          "location": "Chs. 1–4（PUF 1967:1–66；重点 Chs. 2–4 对《逻辑研究》Inv. I §§1–10 的剖析）",
+          "text": "胡塞尔《逻辑研究》第一研究开宗明义将符号（Zeichen）一分为二：**表达**（Ausdruck，真正携带客观逻辑涵义与意指行为的语言表达式）与**指号**（Anzeige，仅在经验联想上提示另一未知物的外在记号——如火星运河或人际开口交谈时发声器官、表情动作向外人“指示”内心念头）。为替纯粹现象学划出一片绝不受时空、肉体与他者遮蔽的洁净地盘，胡塞尔必须把交流与指号全部悬搁出去，主张退回**“孤独心灵生活”**（im einsamen Seelenleben）：当我在心里默默对自己想“我在这里”时，我无需像指着天空告诉路人那样给自己发送经验“指示”，意义仿佛瞬间直接呈现在自身意识面前！德里达第 2–4 章敏锐反击：**语言之所以是语言，根本依赖符号的“可重复性/理念同一性”**——“我”或“红色”这词之所以能指称意义，必须即使在我不在场、死了之后依然能被他人重复使用；因此指号与表达原初交织（Verflechtung），所谓纯粹前交流的内心独白恰恰是虚构还原出来的幻影。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/derrida/",
+          "readingNote": {
+            "title": "精读要点：从“我在孤独心里不必跟自己沟通”拆解“自我认识早已被可重复书写结构穿透”",
+            "summary": "在胡塞尔眼里，“表达”只有摆脱“向外部传递”的通信包袱才能成为纯粹哲学理念；德里达却指出，若一个词不能跨越缺席与死亡反复运作，它连自己心里都讲不通！",
+            "location": "Chs. 1–4（表达/指号二分、孤独心灵生活 §8 与《哲学边缘·签名 事件 语境》遥相呼应）",
+            "closeReading": "细读前四章最要捕捉德里达如何用“以子之矛攻子之盾”式内在解构（而非粗暴从外部否定胡塞尔）：1）**反心理主义与“理念性”的 paradox**：德里达完全赞赏胡塞尔《导论》用“理念同一性”击溃心理主义——三角形概念不因张三头脑里闪过的模糊图像而改变；但悖论在于，胡塞尔为了挽救客观理念性，竟诉诸只能在“彻底可重复、哪怕作者缺席或死去依然有效”的符号系统里才成立的结构，这恰好正是**原初书写（archi-écriture）**的特征！；2）**“我”（Ich）作为极端的示明证明**（Ch. 7 预先埋线）：当你写出“我活着”时，即便说话者此刻已死去百年，这句话在语法和理念上依然完全合法可读——“我”的本质自始便预设着我的缺席与可死亡性。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Derrida §3",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              },
+              {
+                "label": "SEP · Edmund Husserl",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "derrida:work:speech-and-phenomena:sec:voice-presence",
+          "kind": "chapter",
+          "name": "第 5–7 章·“自言自听”的纯粹在场幻象与时间延异之裂",
+          "title": "《声音与现象》第 5–7 章·“自言自听”的纯粹在场幻象与时间延异之裂",
+          "location": "Ch. 5: Le signe et le clin d'œil; Ch. 6: La voix qui garde le silence; Ch. 7（PUF pp. 67–117）",
+          "text": "为什么全西方哲学从苏格拉底到胡塞尔都近乎着魔般迷信声音（phōnē）高于一切书写？第 6 章揭示那桩隐秘的现象学魔术——**“自言自听”（s'entendre-parler / hearing-oneself-speak）**的绝对邻近效应：当我亲手在纸上写字或用眼神看一座雕塑时，物体立刻脱离我的肉身掉进外部空间，带有延迟与物质障碍；唯独当我开口（哪怕只在大脑里无声发声）“自己听自己说话”时，声波物质似乎在发出的刹那即刻消散融化，说话者与倾听者之间毫无任何空间间隙，仿佛灵魂得以**直接、零延迟地“自我在场”**（auto-affection）！然而第 5 章紧扣胡塞尔自己的《内时间意识现象学》予以致命一击：即便在“瞬间当下”（Augenblick / blink of an eye）的自我倾听之中，声音也绝不可能是一个几何零点！为了听懂一个音节、甚至为了感觉到“我此刻正在听自己”，当前瞬间（Urimpression）必须先天依赖**滞留**（retention——把“刚才已经不在了的过去”当作**踪迹**折进“现在”内部）与**前摄**（protention）！非在场与时间间隔（即**延异 différance**）自始便劈开了自我在场的心脏。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/derrida/",
+          "readingNote": {
+            "title": "精读要点：什么是“原初替补”（supplément d'origine）与“自我触发（auto-affection）”的内部裂隙？",
+            "summary": "不是先有一颗圆满自足的灵魂自我，然后才偶然开口说话或遇到时间流逝；恰恰是这种永远隔着一刹那“自己朝自己回响”的时间延宕与踪迹，才第一次生出了“我”的意识效应。",
+            "location": "Chs. 5–7（眨眼之间 Ch. 5；守持沉默之声音 Ch. 6；延异与替补之源 Ch. 7）",
+            "closeReading": "精读后三章是迈进整个解构哲学的绝对必经之路：1）**对“在场形而上学”的精确命名**：传统形而上学并非只在古希腊崇拜静态实体“存在即在场”，哪怕近代转向以时间、声音和意识流为中心的胡塞尔，仍执迷于把“此时此刻活生生的自我在场（lebendige Gegenwart）”当成不可置疑的绝对起点；2）**“滞留”（retention）与绝对纯洁当下的瓦解**：胡塞尔曾努力把“刚刚过去一瞬的滞留”和“很久以后翻旧账的再回忆”严格切开，以便保住当下的绝对纯洁；德里达一针见血指出，只要“现在”自身非得靠拥抱“已经非在场的过去痕迹”才能成立，“纯当下”与“非当下”之间的绝对边界就已经崩溃，剩下来的正是永恒不断延迟又分化的**踪迹（trace）**。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Derrida §2–3",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              },
+              {
+                "label": "IEP · Jacques Derrida",
+                "url": "https://iep.utm.edu/jacques-derrida/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "derrida:work:grammatology",
       "title": "论文字学",
-      "aliases": [],
+      "aliases": [
+        "De la grammatologie",
+        "Of Grammatology"
+      ],
       "year": "1967",
       "maturity": "deep",
-      "description": "解构哲学的纲领性巨著，借索绪尔、列维-斯特劳斯与卢梭文本展开“替补逻辑”分析，并阐明“文本之外别无他物”的真实语境含义。",
-      "readingNote": null,
+      "description": "解构哲学最宏大的纲领性巨著，分两部解剖西方“逻各斯中心主义”与“语音中心主义”的千年结构。第 1 部直面索绪尔结构语言学和海德格尔存在之思，揭示文字并非口语卑微的派生替身；第 2 部借精读人类学家列维-斯特劳斯的南比克瓦拉“书写课”及卢梭《忏悔录》《论语言的起源》，立起著名的“替补逻辑”并厘清“文本之外别无他物”的真实学理边界。",
+      "edition": "两部（Minuit 1967）；英译 Gayatri C. Spivak (Johns Hopkins UP 1976 / 40th Anniv. 2016)",
+      "source": "https://www.leseditionsdeminuit.fr/",
+      "catalog": "https://plato.stanford.edu/entries/derrida/",
+      "readingNote": {
+        "title": "全书导读：德里达真的想创立一门叫“文字学（Grammatology）”的实证新科学吗？",
+        "summary": "恰恰相反！书中“文字学”这个副标题是带着深刻反讽策略提出的：既然一切科学实证本身都建立在逻各斯在场理想之上，那么追踪“原初书写（archi-writing）”的思索不可能封死成又一门实证主义学科，而只是从内部松动哲学之书的边界。",
+        "location": "De la grammatologie, Parties I–II（Minuit 1967）",
+        "closeReading": "全书两部构成“理论爆破（第 1 部）+ 文本深挖实战（第 2 部）”的完美呼应：第 1 部围绕索绪尔和海德格尔证明，即使最看重共时差异结构的现代语言学，一旦涉及“语音 vs 文字”仍不自觉继承亚里士多德《解释篇》“口语是心灵体验的直接符号，文字只是口语符号的二次抄写”这一语音中心主义等级；第 2 部则选定看似热情崇拜大自然与纯真声音的让-雅克·卢梭作为全书主战场，一层层追踪卢梭本人手稿里关于手淫、教育、政治代表与文字书写怎样反手击破了他自己向往的“自然充分在场”神话，并留下一句令英语世界反复误引半世纪的“文本之外别无他物”。",
+        "sources": [
+          {
+            "label": "SEP · Jacques Derrida §2–4",
+            "url": "https://plato.stanford.edu/entries/derrida/"
+          },
+          {
+            "label": "IEP · Jacques Derrida",
+            "url": "https://iep.utm.edu/jacques-derrida/"
+          }
+        ]
+      },
       "sections": [
+        {
+          "id": "derrida:work:grammatology:sec:end-of-book",
+          "kind": "chapter",
+          "name": "第 1 部第 1–2 章·涂销中的存在、海德格尔解构与索绪尔语音中心矛盾",
+          "title": "《论文字学》第 1 部第 1–2 章·书的终结、海德格尔解构与索绪尔之矛盾",
+          "location": "Partie I Ch. 1: La fin du livre et le commencement de l'écriture & Ch. 2: Linguistique et grammatologie",
+          "text": "第 1 章破题区分**“书”（le livre）的理念与“书写”（l'écriture）**：从基督教“自然之书”到黑格尔百科全书，总幻想全部真理可以完满收束于一个总体封闭中心；而随着海德格尔提出“拆解存在论历史”（Destruktion，德里达据以锻造“解构”déconstruction）并把“存在”划上叉号以示其不可当成现成在场实体（**涂销书写 sous rature**），旧“书”之理念已告终结——然而海德格尔自身对原始希腊语与诗歌言说本源的倾慕，仍带着最后一点“逻各斯在场怀旧”。第 2 章随即转向现代符号学奠基人**索绪尔**：一方面，索绪尔天才地证明语言符号完全任意、“语言中只有差异而无肯定项”，这实际上已经说明口语声音和狭义文字一样全靠差异和缺席标记运作（即广义的**原初书写 archi-écriture**）；但另一方面，索绪尔竟又在《普通语言学教程》同一卷里怒斥拼音文字是“篡夺口语王位的暴虐外在衣服与病态污染”！正是索绪尔内部这场剧烈的自相矛盾，把整个西方的**语音中心主义**（phonocentrisme）彻底暴露在日光之下。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/derrida/",
+          "readingNote": {
+            "title": "精读要点：千万别把“原初书写（archi-writing）”理解为“用钢笔在纸上写字比开口说话历史更早”！",
+            "summary": "在物理和人类学编年史上，人类先开口说话后发明象形甲骨文字是毫无疑问的常识；德里达说的“原初书写”是指任何口语与文字能够意指意义之前就必须先运作的“差异、间隔与可重复踪迹结构”。",
+            "location": "Partie I Ch. 1–2（涂销 sous rature；海德格尔评析；索绪尔第 6 章“文字对语言的篡夺”批判）",
+            "closeReading": "精读第 1 部必须厘清两项经常被粗暴嘲笑的误读：1）**不是说文字在史前考古年代上早于嘴巴发声**：德里达把墨水字迹称作“狭义文字”（vulgar concept of writing），而把允许哪怕“今天早晨我喊出的‘妈妈’二字依然跟昨天喊的词听得出是同一个词”所需的**间隔化、延异、可脱离此时说话人重复之结构**命名为“原初书写”——在此意义上，**口语声音从一开头就已是“书写”的一种形式**！；2）**“涂销”（sous rature / under erasure）的双重姿态**：把“存在”二字写下来再打上一道叉（<s>Being</s>），既不是不用这词（我们根本跳不出西方形而上学语言去发明外星语！），也不天真相信它指涉稳固对象，而是在不得不借用旧形而上学概念工具的同时提醒自己必须抹掉它的霸权预设。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Derrida §2",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              },
+              {
+                "label": "SEP · Martin Heidegger",
+                "url": "https://plato.stanford.edu/entries/heidegger/"
+              }
+            ]
+          }
+        },
         {
           "id": "derrida:work:grammatology:sec:supplement",
           "kind": "chapter",
-          "name": "危险的替补与延异踪迹",
-          "title": "《论文字学》危险的替补与延异踪迹",
-          "location": "第1部第2章、第2部第2章",
-          "text": "剖析卢梭为何既称书写与教育是自然本源之外多余的“危险替补”，又不得不依赖它来填补自然的匮乏；替补逻辑颠覆了本源绝对自足的形而上学预设。",
+          "name": "第 2 部第 2–4 章·“危险的替补”与“文本之外别无他物”的真实语境",
+          "title": "《论文字学》第 2 部·危险的替补与“文本之外别无他物”",
+          "location": "Partie II Chs. 2–4（第 2 章列维-斯特劳斯“书写课”；第 4 章卢梭替补与 hors-texte，Minuit pp. 226–234）",
+          "text": "第 2 部首先剖析列维-斯特劳斯《忧郁的热带》名篇《书写课》（第 2 章）：这位人类学家哀叹白人传教士与自己带来文字污染并暴力奴役了原本纯真无文字的南比克瓦拉部落；德里达揭示部落本来严守“禁止说出本名”的命名等级暴力，恰恰说明排斥与差异秩序早就内在于无文字社会内部！第 3–4 章则转入**卢梭**《忏悔录》与《论语言的起源》中的**“危险的替补”（le dangereux supplément）**逻辑：在卢梭眼里，“自然、母亲直接亲吻、声音直达人心”是本源饱满完满的，而“文字、人工文明、甚至自慰”只是多余外加、甚至污染腐败自然的危险**替补**；然而法语词 *supplément* 偏偏同时包含两重彼此拆台的含义——它既指“在已满之物外面多加一笔的外在多余”，又指“**专门去填补原初欠缺、代替本源原本就不够用的必需补丁**”！换言之，假如所谓“纯净自然”果真完美无缺，它压根不需要任何替补物插手。就在细读卢梭与现实母体特蕾莎夫人关系这一节，德里达写下了最遭断章取义的一句名言：**“Il n'y a pas de hors-texte”（“文本之外别无他物”）**——精准的语境含义是：即便在我们指涉卢梭生母与具体现实欲望时，也绝不存在一个脱离了指涉链条、社会符号与**无限替补网络**的绝对赤裸在场本源物自体。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/derrida/",
+          "readingNote": {
+            "title": "精读要点：彻底平反“文本之外别无他物”（Il n'y a pas de hors-texte）的千年荒诞曲解",
+            "summary": "无数反后现代小册子把这句话骂成“德里达发疯宣称石头、饥饿、集中营都不存在，世上只有白纸黑字”；德里达本人后来忍无可忍地重申：这句话其实说的正是“没有什么东西在语境（context）之外”！",
+            "location": "Partie II Ch. 4（Minuit 1967:226–234 / Spivak pp. 158–164）；并参 Limited Inc 后记",
+            "closeReading": "细读第 2 部第 4 章中极其著名的“文本之外别无他物”段落（Spivak 英译 p. 158），必须记住三项实证依据：1）**德里达原意反对的是“把作品外面作者现实生平当成终极透明大实话来解释作品”的粗糙传记批评**：读者幻想跳过卢梭的文字进入卢梭真实母亲或“现实历史本质”，可实际上“真实生活本身早已被记忆、名称、禁忌、制度与差异踪迹结构化成了广义文本（general text）”；2）**他在 1988 年《有限有限公司》（Limited Inc）后记公开澄清**：“‘文本之外别无他物’无非意味着**‘语境之外毫无他物’（il n'y a rien hors du contexte）**——我从未说过物质世界或历史暴力不存在，恰恰相反，是要求我们更负责任地去检视一切意义赖以诞生的复杂历史—政治语境网络！”；3）由此可知解构主义绝非封闭的象牙塔文字游戏，而是对一切假装“超越语境的纯天然绝对真理”的拆穿。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Derrida §2, §4",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              },
+              {
+                "label": "SEP · Jean Jacques Rousseau",
+                "url": "https://plato.stanford.edu/entries/rousseau/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "derrida:work:writing-and-difference",
+      "title": "书写与差异",
+      "aliases": [
+        "L'Écriture et la différence",
+        "Writing and Difference"
+      ],
+      "year": "1967",
+      "maturity": "deep",
+      "description": "汇集德里达 1959–1966 年间震撼欧洲文坛与哲坛的十一篇长文合集（Seuil 1967）。其中既有针对旧老师福柯《疯癫史》剖析笛卡尔怀疑极限的《我思与疯癫史》，有正面评析列维纳斯“绝对他者”却揭示“暴力经济”不可回避的《暴力与形而上学》，更有 1966 年在约翰斯·霍普金斯大学一举引爆英美“后结构主义转向”的奠基演说《人文科学话语中的结构、符号与游戏》。",
+      "edition": "十一篇长文及前后跋（Seuil 1967）；英译 Alan Bass (Chicago UP 1978)",
+      "source": "https://www.seuil.com/",
+      "catalog": "https://iep.utm.edu/jacques-derrida/",
+      "readingNote": {
+        "title": "全书导读：一部借“跟同时代最伟大思想家逐一硬碰硬”来磨砺解构刃口的实战论文集",
+        "summary": "不同于系统专著《论文字学》，《书写与差异》的魅力在于近距离直击笛卡尔/福柯、胡塞尔/海德格尔/列维纳斯、弗洛伊德、巴塔耶与列维-斯特劳斯的文本死结，逼出解构自身的思想定位。",
+        "location": "L'Écriture et la différence（Seuil 1967；十一篇）",
+        "closeReading": "若把全书作为 1960 年代法国哲学地形图来读最为震撼：先从《力与意指》挑战经典结构主义偏重静态空间几何图式却漏掉生成力量（force）的局限；继而在《我思与疯癫史》正面敲打风头正盛的福柯；在《暴力与形而上学》则写出二十世纪最敬重又最锋利的一篇伦理哲学长文，剖析列维纳斯向希腊本体论宣战时无可逃避的两难处境；后半部《弗洛伊德与书写舞台》借弗洛伊德“神奇写字板”喻推进精神分析踪迹论；压轴的《结构、符号与游戏》正式在北美学术舞台宣告结构主义“中心神话”破产，开启后结构主义时代。",
+        "sources": [
+          {
+            "label": "SEP · Jacques Derrida §2, §5",
+            "url": "https://plato.stanford.edu/entries/derrida/"
+          },
+          {
+            "label": "IEP · Jacques Derrida",
+            "url": "https://iep.utm.edu/jacques-derrida/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "derrida:work:writing-and-difference:sec:cogito-madness",
+          "kind": "chapter",
+          "name": "《我思与疯癫史》·与福柯论争笛卡尔沉思与理性的界线",
+          "title": "《书写与差异·我思与疯癫史》·与福柯论争笛卡尔沉思与理性的界线",
+          "location": "Ch. 2: Cogito et histoire de la folie（1963 讲演 / Seuil 1967:51–97）",
+          "text": "1963 年这场著名演讲直指曾任自己高师导师的米歇尔·福柯 1961 年巨著《古典时代疯狂史》。福柯在书中指认笛卡尔《第一沉思》在审查睡梦错觉后，一句“我岂非像那些妄想自己是南瓜的疯子一样？”便粗暴地把“疯狂”排除出理性思辨大门外，宣告了近代大禁闭的哲学开端。德里达首先抛出一个极具杀伤力的认识论反诘：**既然今天我们借以撰写“疯狂史”本身的全部语法、逻辑概念与书本秩序统统属于“理性”这边的语言，那么“为疯狂本身写一部历史”岂非天然陷入悖论——除非你用理性的牢笼再一次关押并代言沉默的疯狂？**继而逐字重读笛卡尔文本指出：《第一沉思》排斥疯癫只是针对感官自然怀疑阶段；到了最后最极端的**“恶意欺骗者（Malin Génie）”普遍怀疑**时刻，“哪怕我可能完全疯了、一切秩序皆为骗局，只要我还怀疑着就我思故我在”的**我思**（cogito），反而在瞬间以近乎**超越并包摄疯狂的狂妄（hyperbole）**越出了理智与疯癫的日常历史界线——理性本身原就背负着与自身疯狂边界缠斗的印记。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/derrida/",
+          "readingNote": {
+            "title": "精读要点：从德里达反问“疯狂本身能被写进历史吗？”到 1972 年福柯《我的身体，这张纸，这团火》的猛烈反击",
+            "summary": "两位法国思想巨头因此陷入长达近十年的疏离，各自在交锋中把自身立场的界线划得极其鲜明：文本哲学无限超验夸张 vs 历史机构话语物质实践。",
+            "location": "Cogito et histoire de la folie（Seuil 1967:51–97）；并参福柯 1972《疯狂史》再版附录",
+            "closeReading": "精读这篇经典公案时务必兼听双方辩词：1）**德里达的高明处**：他精准抓住《第一沉思》“恶意魔鬼”假设把普通“疯狂错觉”的荒谬程度进一步推向极端宇宙普遍幻觉——换言之，笛卡尔不是在把疯癫踢出门外，而是连疯癫之疯都纳入了我思的普遍过激冒险（一旦我思落地成世俗历史体系，才重划理智与疯癫边界）；2）**福柯 1972 年的反击锋芒**：福柯痛批德里达把哲学史简化成一套“纯文本小把戏教学法”（pédagogisme），只顾着在拉丁文句里吹毛求疵，却完全无视 1656 年巴黎总医院建起高墙把成千上万流浪汉和疯人关进铁锁的历史实在事件，认为笛卡尔文本里恰恰烙着“作为合理思考主体之合格资格审查”的制度分割实践。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Derrida §2",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              },
+              {
+                "label": "SEP · Michel Foucault §3.1",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "derrida:work:writing-and-difference:sec:violence-metaphysics",
+          "kind": "chapter",
+          "name": "《暴力与形而上学》·评列维纳斯的“他者”与暴力经济",
+          "title": "《书写与差异·暴力与形而上学》·评列维纳斯的“他者”与暴力经济",
+          "location": "Ch. 4: Violence et métaphysique（Seuil 1967:117–228）",
+          "text": "长达百余页的《暴力与形而上学》是德里达早年已深刻埋下晚期伦理转向伏笔的扛鼎之作，专门精读挚友伊曼努尔·**列维纳斯**（《总体与无限》）。列维纳斯严厉控诉自巴门尼德经胡塞尔直到海德格尔的整个希腊存在论传统是一部充满认识暴力的侵略史——总想用“同一性之光”与“一般存在概念”去把握、吞并和驯服绝对异质的“他者”（Autrui），主张伦理学（面向他者面容的无限责任）必须先于一切存在论（“第一哲学是伦理学”）。德里达带着最高敬意发问：**列维纳斯为了谴责希腊哲学暴力，难道不用借助希腊概念、语言、名词与逻各斯才能把“无限他者”讲给人听吗？**不仅如此，胡塞尔在《第五沉思》里坚持“我们必须经由同感类比从我出发才能看见他者也是另一个自我（alter ego）”看似不如列维纳斯彻底，实则恰好守护了他者不被当成彻底不可沟通神灵的对称和平根基！故不存在绝对纯净无暴力的原初净土，一切正义言说都只能身处互相遏制更坏暴力的**“暴力的经济”（économie de la violence）**之中。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/levinas/",
+          "readingNote": {
+            "title": "精读要点：从“暴力的经济”看德里达如何迫使列维纳斯写出后期的《别于存在》（1974）",
+            "summary": "哲学史上罕见的彼此成全：列维纳斯认真消化了《暴力与形而上学》关于“用存在论旧词谈超越必然反咬自己”的致命批评，十年后彻底改写话语策略，发明“所说（le Dit）”与“正在说（le Dire）”的区分。",
+            "location": "Violence et métaphysique（Seuil 1967:117–228；尤评胡塞尔/海德格尔及末尾暴力经济）",
+            "closeReading": "精读这篇高难度杰作需把握两重极精微的交锋：1）**为什么非得经过“自我与另一个自我”的对称性才谈得上防止最恶劣暴力？**如果“他者”绝对高不可攀、跟我没有半点在存在与现象层面上的共同可理解处，那么他者对我究竟是神圣受苦面容还是随时袭击我的冷酷怪兽就根本无从分辨——甚至任何把他人仅仅当成“绝对他者”却不承认他也是一个跟我一样有自我意识、会疼的“另一个自我（ego）”，本身反而可能滑向新的暴力；2）**“光中之光” vs “语言之暴力”**：“沉默如果是为了回避言说暴力，反而是最坏的暴力（彻底不给他人回应空间）”；所以人类唯一诚实的伦理出路是在有限历史言说之中不断以微弱暴力抵抗、拆穿并限制更大暴力的“暴力经济学”。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Derrida §5",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              },
+              {
+                "label": "SEP · Emmanuel Levinas",
+                "url": "https://plato.stanford.edu/entries/levinas/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "derrida:work:writing-and-difference:sec:structure-sign-play",
+          "kind": "chapter",
+          "name": "《结构、符号与游戏》·去中心化结构与肯定性自由游戏",
+          "title": "《书写与差异·人文科学话语中的结构、符号与游戏》·去中心化结构",
+          "location": "Ch. 10: La structure, le signe et le jeu（1966 年巴尔的摩演讲 / Seuil 1967:409–428）",
+          "text": "1966 年巴尔的摩约翰斯·霍普金斯大学经典结构主义大会上的传奇演讲，被公认为“后结构主义”破壳而出的历史性宣言。德里达开宗明义指出经典“结构”理念深藏一个自相矛盾的**“矛盾性连贯”**：人们总在结构里安放一个**“中心”**（例如本源 Arche、目的 Telos、上帝、人或理性自我），这中心既负责把整个结构限制稳固起来，同时**自身却高居游戏规则之外不受结构替代置换的管束——换言之，中心既在结构之中，又不在结构之中**！当尼采对真理与存在的批判、弗洛伊德对意识自足的拆解以及海德格尔对在场形而上学的解构共同触发“事件性断裂”（rupture）后，世界失去固定先验中心，一切化为语言符号无穷互换置换的场域。德里达接着细读列维-斯特劳斯的“修补匠”（bricoleur）对比工程神话，并在结尾精准划出面对“丧失中心”的**两种截然对立的诠释态度**：一派是**卢梭式的悲伤怀旧与愧疚**（苦苦悼念失落的纯净原点，渴望有朝一日能把所有碎片收拢回原点中心）；另一派则是**尼采式的肯定与自由游戏（jeu / play）**——不再为没有唯一绝对中心痛哭流涕，而是欢欣肯定没有固定根基的世界所打开的无穷替换余地与创造生机。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/derrida/",
+          "readingNote": {
+            "title": "精读要点：把“游戏”（jeu / play）理解为机械齿轮之间的“松动余隙”，而非“怎么胡闹都行”的轻佻享乐",
+            "summary": "法语词 jeu 在工程和哲学里极关键的一义正是“结构组件之间留出的晃动余地（give / leeway）”——正因没有彻底焊死，结构才得以运转、转化与被人改写！",
+            "location": "La structure, le signe et le jeu（Seuil 1967:409–428；中心矛盾 409–412；两种诠释结尾 426–428）",
+            "closeReading": "细读这篇北美高校人文学科必读经典须注意两重微妙转折：1）**对“结构主义”是超越而非全盘抛弃**：德里达绝不倡导回到传统浪漫天才作者，反而正借列维-斯特劳斯亲自拆穿“自然/文化”二分法却仍不愿放弃方法中心的故事，把结构差异分析推到底——直到结构自己不再拥有豁免于差异之外的“超级安全中心”；2）**结尾关于“怪物形态（monstruosité）”的冷静留白**：许多二手读本误以为德里达只吹捧尼采式轻松游戏而鄙视卢梭怀旧；其实最后一段非常审慎地写道，我们目前无法“在这两种不可调和的诠释之间随便挑一个”，且新诞生的无名未来必然显得像某种“畸形怪物”（因为旧分类网兜不住它），这就要求思考保持谦卑与警惕，而非盲目狂欢。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Derrida §2",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              },
+              {
+                "label": "SEP · Postmodernism",
+                "url": "https://plato.stanford.edu/entries/postmodernism/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "derrida:work:specters-of-marx",
       "title": "马克思的幽灵",
-      "aliases": [],
+      "aliases": [
+        "Spectres de Marx",
+        "Specters of Marx",
+        "马克思的幽灵：债务国家、哀悼工作和新国际"
+      ],
       "year": "1993",
-      "maturity": "guided",
-      "description": "冷战结束后重访马克思的批判遗产，提出“幽灵学”（hauntology）与“即将到来的正义”，勾勒晚期伦理政治转向。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "苏联解体与冷战终结余波中诞生的晚期政治哲学代表作（1993 年加州河滨演讲拓展成书）。针锋相对迎战福山“历史终结论”胜利狂欢，通过细读《哈姆雷特》“时代脱节”、《共产党宣言》“幽灵游荡”与《资本论》商品拜物教幽灵舞桌，正式铸造“幽灵学”（hauntology）、“无弥赛亚主义的弥赛亚性”与“新国际”，并与 1989/1994《法律之力》共同阐明“法律可解构，正义不可解构”。",
+      "edition": "序言与五/七章架构（Galilée 1993）；英译 Peggy Kamuf (Routledge 1994)；并参 Force de loi (Galilée 1994)",
+      "source": "https://plato.stanford.edu/entries/derrida/",
+      "catalog": "https://iep.utm.edu/jacques-derrida/",
+      "readingNote": {
+        "title": "全书导读：所谓解构的“晚期伦理政治转向”是突发奇想吗？",
+        "summary": "德里达自己坚决驳斥将思想硬切成“早期纯玩文字游戏、晚期突然改谈伦理政治”的二分法——在他看来，早期拆解自我同一性的“延异”与晚期唤醒“正义”“幽灵”与“好客”的责任感原本是一脉相承。",
+        "location": "Spectres de Marx（Galilée 1993）兼涉 Force de loi（1989/1994）",
+        "closeReading": "1993 年问世时，西方学界曾惊愕于一向与法共保持审慎距离的德里达竟高调宣称“没有马克思，就没有未来”（不是教条党派的马克思，而是作为批判与正义嘱托的马克思多个幽灵）。全书先从《哈姆雷特》父亲鬼魂切入，指出幽灵既不属于“活着在场”也不属于“彻底死去缺席”，故能破除线性历史终点幻觉（“幽灵学”）；继而借批判福山新自由主义“福音书”（列出当时全球失业、贸易保护、核扩散、外债与种族冲突“十大伤口”）重提面向跨越国界与党籍的新团结“新国际”；最终第 5 章以超凡功力细读马克思《资本论》第 1 章第 4 节那张神秘“用头倒立跳舞的木桌”，指出连马克思自己想用“纯净使用价值”驱逐“商品幽灵”时都落入了在场本体论的迷思——继承马克思恰恰在于让自我批判精神永久保持开放。",
+        "sources": [
+          {
+            "label": "SEP · Jacques Derrida §5",
+            "url": "https://plato.stanford.edu/entries/derrida/"
+          },
+          {
+            "label": "SEP · Karl Marx",
+            "url": "https://plato.stanford.edu/entries/marx/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "derrida:work:specters-of-marx:sec:hauntology-justice",
+          "kind": "chapter",
+          "name": "第 1、5 章·幽灵学（Hauntology）、脱节时间与弥赛亚式继承",
+          "title": "《马克思的幽灵》第 1、5 章·幽灵学（Hauntology）、脱节时间与弥赛亚式继承",
+          "location": "Ch. 1: Injonctions de Marx & Ch. 5: Apparition de l'inapparent（Galilée 1993）",
+          "text": "借法语谐音铸造的**幽灵学**（hantologie，与“本体论”ontologie 在法语几乎同音）向“唯有此刻现前实存才算真实”的本体论发起全面挑战：正如哈姆雷特面临先王鬼魂发出的哀叹**“时代脱节了（The time is out of joint）”**，任何历史“当下”从不曾封闭完美，总已经被已经逝去的受苦死者遗愿与尚未诞生的后代目光所缠绕（**“学会去跟幽灵生活在一起”，恰恰是正义得以向非当下者尽责的起点**）。针对福山高唱资本主义自由民主大获全胜、不再有任何替代可能，德里达提出贯穿晚期的核心理念——**“无弥赛亚主义的弥赛亚性”**（messianicité sans messianisme）：彻底舍弃一切把拯救包揽给具体党派、教会或历史必然规律的宗教和政党教条“弥赛亚主义”，却坚定守住面向不可预期未来的“弥赛亚式结构敞开性”——对依然呼唤正义之改造承诺保持醒觉。第 5 章更深入马克思《资本论》“商品拜物教”中那张用木头做成却跳出社会幻舞的奇异桌子，阐明连唯物主义批判也必须学会承接无法完全祛除的幽灵性（spectrality）而非追求死板实证本体。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/derrida/",
+          "readingNote": {
+            "title": "精读要点：从“学会向幽灵开口说话”看时间的非同步性与政治继承的真正难题",
+            "summary": "继承不是像继承一栋老房子那样原封不动把先辈遗物锁进陈列柜；真正的继承总是在先辈相互矛盾的多个“幽灵”之间做出批判性的筛选、回应与再发明。",
+            "location": "Ch. 1（Hamlet 与继承的选择性）& Ch. 5（重读马克思《资本论》1.4 拜物教跳舞木桌）",
+            "closeReading": "精读第 1、5 章最要把握两处极富洞察力的辨析：1）**“马克思主义的多个幽灵（复数）”**：为何书名特意用复数 *Spectres*？因为如果把马克思捆成一块铁板正统（苏联国家意识形态本体论），马克思就被杀死了；唯有坚持马克思思想内部同时交织着哲学批判、经济学分析、自由民主超越与政治实践等多个互不还原的“幽灵”，后人才能在冷战废墟里展开自由且负责的对话继承；2）**“幽灵学”怎么击中当代政治幻想？**不论是“自由主义历史终结论”还是极端怀旧“回到伟大古典黄金时代”，本质上都想赶走一切令现状不安的历史鬼魂，宣称时间已完全闭合于当下；“幽灵学”则确保历史的账目永远不能靠强力宣布清零而强行合拢。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Derrida §5",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              },
+              {
+                "label": "SEP · Karl Marx",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "derrida:work:specters-of-marx:sec:law-deconstructible",
+          "kind": "chapter",
+          "name": "第 1 章与《法律之力》·“法律可解构，正义不可解构”",
+          "title": "《马克思的幽灵》兼涉《法律之力》·“法律可解构，正义不可解构”",
+          "location": "Spectres Ch. 1（Dikē/Justice 讨论）及 Force de loi（1989/1994 第一部「从法权到正义」）",
+          "text": "与《马克思的幽灵》第 1 章对海德格尔《阿那克西曼德箴言》“作为与他者脱节关联的 Dikē（正义）”细读一脉相承，并在其直接先导文献《法律之力：权威的“神秘基础”》（1989/1994）得到最震撼人心的法哲学定格，德里达正面彻底驳斥了把解构污蔑为“犬儒拆毁一切道德正义尺度”的长期指责。他提出一道极其锐利的界分：**（1）实在法律/法权（le droit / law）本质上是可解构的（deconstructible）**——因为任何历史成文法典都建立在某场无法由先前更高条文预先证明合法的**奠基暴力**（coup de force，如制宪革命那一瞬的神秘沉默）之上，且受制于普遍条文僵固性，正因其可解构，人类才得以推翻奴隶制或恶劣旧法而不断推动法制进步！**（2）正义自身（la justice）则绝对不可解构（undeconstructible）**——正义绝不等同于照本宣科按规定计算打勾的执法机器，它是向眼下这位独一无二、不可替代的具体他者承担无穷责任的当下呼吁与绝境考验（aporias）。在此严密意义上，德里达立下晚期总纲：**“解构即正义”**（La déconstruction est la justice），并与**“即将到来的民主”**（démocratie à venir）及超越主权户籍计算的无条件**好客**（hospitalité）连成一体。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/derrida/",
+          "readingNote": {
+            "title": "精读要点：从法官判案的“三重绝境（aporias）”看“正义为何既不能脱离法律，又永远超出法律之外”",
+            "summary": "别把“正义不可解构”读成浪漫主义的“不要法律，凭主观良心乱判”！没有可执行的实在法律机器，所谓高调“正义”就会变成空洞无力的软弱口号或恐怖私刑。",
+            "location": "Force de loi 第一部（权威的神秘基础与绝境 1–3）对照 Spectres de Marx Ch. 1",
+            "closeReading": "精读这段集解构伦理之大成的论述，关键在抓牢**“法律与正义之间无法抹除、必须天天熬受的双向张力”**：1）**法官的困境**（《法律之力》第 1 部绝境一“规则的悬置”）：如果一名法官只是像计算机一样把法条往现成案件上一套，他是合法的（legal），却还算不上“公正的”（just）；要真正做到公正，法官必须在“绝对尊重既成法律文本”的同时，仿佛为眼前这宗独一无二的案情**重新发明并重申一次法律的精神**；2）**“即将到来的民主”（l'à-venir）不是拖延不行动的未来画饼**：“à-venir”恰恰不是“保证明天以后肯定会按计划慢慢来临的未来（le futur）”，而是**此刻此时就撕裂当前制度自满现状、强迫我们面对被排斥在公民名单之外的无证移民、穷人与他者立刻做出回应的紧迫伦理指令**。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Derrida §5",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              },
+              {
+                "label": "SEP · Justice",
+                "url": "https://plato.stanford.edu/entries/justice/"
+              }
+            ]
+          }
+        }
+      ]
     }
-  ],
-  "themeRelations": []
+  ]
 }

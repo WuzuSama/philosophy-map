@@ -12,26 +12,73 @@
   "era": "twentieth",
   "domain": "metaphysics",
   "maturity": "deep",
-  "summary": "二十世纪最具创造力的形而上学革新者之一。德勒兹重构了一条贯穿司各脱、斯宾诺莎、莱布尼茨、休谟、尼采与柏格森的“内在性”地下脉络，在《差异与重复》中颠覆柏拉图以来的同一性表象思维，并与加塔利合著《资本主义与精神分裂》，以根茎、欲望机器与逃逸线展开对现代资本主义与主体哲学的激进批判。",
+  "summary": "二十世纪法国最具原创力的内在性形而上学家与差异哲学家。早年借休谟、尼采、柏格森与斯宾诺莎重绘反对超验等级的“地下哲学史”；在独著巅峰《差异与重复》中痛击把差异降格为同一性附庸的“表象四重铁环”与“思维教条形象”，主张存在单义性与“潜在—现实化”动态生成；随后与加塔利合著《反俄狄浦斯》《千高原》与《什么是哲学？》，将欲望正名为生产现实联结的机器，确立根茎、解域化与概念创造哲学。",
+  "scopeNote": "思想历程清楚跨越独著哲学史专论、独立形而上学建构与同费利克斯·加塔利（Félix Guattari）的集体创作三大板块：1953–1968 年先撰写休谟（1953）、《尼采与哲学》（1962）、康德（1963）、普鲁斯特（1964）、柏格森（1966）与斯宾诺莎（1968）等名著，以极具锋芒的创造性重构颠覆战后法国黑格尔主义主导格局；1968 年主博士论文《差异与重复》及次年《意义的逻辑》完成独立纯形而上学奠基；1969 年结识精神分析学家与激进社运家加塔利后，两人以“互融写作机器”模式合著《资本主义与精神分裂》两卷（1972《反俄狄浦斯》、1980《千高原》）、《卡夫卡》及收山合著《什么是哲学？》（1991）；其间德勒兹个人亦独立著有两卷本《电影》（1983/1985）、《福柯》（1986）与《褶子》（1988）。",
   "source": "https://plato.stanford.edu/entries/deleuze/",
+  "additionalSources": [
+    {
+      "label": "IEP · Gilles Deleuze",
+      "url": "https://iep.utm.edu/gilles-deleuze/"
+    },
+    {
+      "label": "SEP · Friedrich Nietzsche",
+      "url": "https://plato.stanford.edu/entries/nietzsche/"
+    },
+    {
+      "label": "SEP · Baruch Spinoza",
+      "url": "https://plato.stanford.edu/entries/spinoza/"
+    },
+    {
+      "label": "SEP · Henri Bergson",
+      "url": "https://plato.stanford.edu/entries/bergson/"
+    }
+  ],
+  "corpus": {
+    "note": "法文独著主要分见于巴黎大学出版社（PUF：《尼采与哲学》1962、《差异与重复》1968）与午夜出版社（Les Éditions de Minuit：《意义的逻辑》《电影》《福柯》《褶子》）；与加塔利全部合著（《反俄狄浦斯》1972、《千高原》1980、《什么是哲学？》1991）均由午夜出版社“批判”（Critique）丛书刊行。英译通行 Hugh Tomlinson（《尼采与哲学》Columbia UP）、Paul Patton（《差异与重复》Columbia UP 1994）、Hurley/Seem/Lane（《反俄狄浦斯》Minnesota UP 1983）、Brian Massumi（《千高原》Minnesota UP 1987）与 Tomlinson/Burchell（《什么是哲学？》Columbia UP 1994）；中文通行周颖、张宇凌、张子岳、姜宇辉、杨凯麟等译本。",
+    "references": [
+      {
+        "label": "SEP · Gilles Deleuze 主条目",
+        "url": "https://plato.stanford.edu/entries/deleuze/"
+      },
+      {
+        "label": "IEP · Gilles Deleuze",
+        "url": "https://iep.utm.edu/gilles-deleuze/"
+      },
+      {
+        "label": "Les Éditions de Minuit 官网（合著系列出版方）",
+        "url": "https://www.leseditionsdeminuit.fr/"
+      }
+    ]
+  },
+  "keywords": [
+    "存在单义性",
+    "表象四重铁环",
+    "思维教条形象",
+    "潜在与现实化",
+    "欲望生产与根茎",
+    "概念创造"
+  ],
   "featuredWorkTitles": [
+    "尼采与哲学",
     "差异与重复",
-    "千高原"
+    "反俄狄浦斯（资本主义与精神分裂第一卷）",
+    "千高原（资本主义与精神分裂第二卷）",
+    "什么是哲学？"
   ],
   "themes": [
     {
       "id": "deleuze:theme:difference-repetition",
-      "title": "纯粹差异、存在单义性与生成",
-      "guide": "西方传统习惯把差异隶属于先在的同一性与相似性；德勒兹主张存在是单义的，而“差异本身”与非机械的创造性重复才是世界不断生成的先验动力。",
+      "title": "纯粹差异、存在单义性与潜在生成",
+      "guide": "针对从柏拉图、亚里士多德到黑格尔把差异捆进“同一、对立、类比、相似”表象四重铁环并贬为负面的传统，德勒兹接续司各脱、斯宾诺莎与尼采“存在单义性”脉络，确立时间三重被动综合，以自身具有完全实在性的“潜在（virtual）”经微分强度的创造性“现实化”替代机械可能复制。",
       "workIds": [
-        "deleuze:work:difference-and-repetition",
-        "deleuze:work:nietzsche-philosophy"
+        "deleuze:work:nietzsche-philosophy",
+        "deleuze:work:difference-and-repetition"
       ]
     },
     {
       "id": "deleuze:theme:immanence-rhizome",
-      "title": "内在性平面、欲望机器与根茎思维",
-      "guide": "与加塔利合作拒斥以“匮乏”定义欲望的精神分析与树状等级思维，将欲望视为生产现实联结的“欲望机器”，以无中心、多向连通的“根茎”（rhizome）和解域化概念重写社会与思想地图。",
+      "title": "欲望机器、根茎制图与解域化",
+      "guide": "与加塔利联手粉碎精神分析把欲望贬低为“永远追逐缺失客体之匮乏”并囚禁在俄狄浦斯核心家庭舞台的教条，提出直接耦合社会生产的“欲望机器”，进而在《千高原》以非中心、多向互联的“根茎”、游牧战争机器、平滑/条纹空间及谨慎打造“无器官身体”重写社会政治哲学。",
       "workIds": [
         "deleuze:work:anti-oedipus",
         "deleuze:work:thousand-plateaus"
@@ -39,80 +86,485 @@
     },
     {
       "id": "deleuze:theme:concept-creation",
-      "title": "哲学作为概念创造",
-      "guide": "哲学既非静观永恒理念，也非纯粹语言反思，而是在内在性平面上针对真实问题创造新概念的实践活动。",
+      "title": "破除思维教条与哲学作为概念创造",
+      "guide": "早在《差异与重复》第 3 章已批判预设“人人天然好求真理、常识保证官能和谐再认”的“思维教条形象”，主张真正思考被迫始于与异质符号的暴烈“遭遇”；晚年合著《什么是哲学？》正面立宗：在混沌之上，哲学专司在内在性平面创造“概念”，区别于科学的参照“函项”与艺术的“感觉块”。",
       "workIds": [
+        "deleuze:work:difference-and-repetition",
         "deleuze:work:what-is-philosophy"
       ]
+    }
+  ],
+  "themeRelations": [
+    {
+      "from": "deleuze:theme:difference-repetition",
+      "to": "deleuze:theme:immanence-rhizome",
+      "label": "政治社会化",
+      "note": "五月风暴与结识加塔利后，纯粹差异单义性与内在性形而上学离开学院讲台，直接注入精神分裂分析、资本主义公理批判与游牧装配。"
+    },
+    {
+      "from": "deleuze:theme:difference-repetition",
+      "to": "deleuze:theme:concept-creation",
+      "label": "方法提纯",
+      "note": "先以《差异与重复》第 3 章拆解被动识别现成物的“思维教条形象”，晚年遂提纯为《什么是哲学？》的概念创造论与混沌三分架构。"
+    },
+    {
+      "from": "deleuze:theme:immanence-rhizome",
+      "to": "deleuze:theme:concept-creation",
+      "label": "平面收束",
+      "note": "《千高原》跨越地质、语言与战争机器的纵横装配实验，在《什么是哲学？》收束为严格限定在“内在性平面”而不坠回超验权威的思想法度。"
     }
   ],
   "works": [
     {
       "id": "deleuze:work:nietzsche-philosophy",
       "title": "尼采与哲学",
-      "aliases": [],
+      "aliases": [
+        "Nietzsche et la philosophie",
+        "Nietzsche and Philosophy"
+      ],
       "year": "1962",
-      "maturity": "guided",
-      "description": "重塑法国尼采复兴的经典解读，以主动/反动力量的谱系、权力意志与肯定性永恒轮回正面对决黑格尔否定辩证法。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "二十世纪战后彻底改变欧洲尼采研究风貌的里程碑著作。全书五章紧扣“主动力量 vs 反动力量”“权力意志的差异发生学”与“作为选择机器的永恒轮回”，将尼采塑造成反叛黑格尔否定辩证法与基督教怨恨心理的肯定性哲学大师。",
+      "edition": "五章及结论（PUF 1962）；英译 Hugh Tomlinson (Columbia UP 1983)",
+      "source": "https://plato.stanford.edu/entries/deleuze/",
+      "catalog": "https://plato.stanford.edu/entries/nietzsche/",
+      "readingNote": {
+        "title": "全书导读：为什么德勒兹说尼采《道德的谱系》的真正头号死敌既不是基督徒也不是边沁，而是黑格尔？",
+        "summary": "在 1960 年代被科耶夫与萨特式黑格尔主义统御的巴黎讲坛，德勒兹借重塑尼采，向“靠矛盾、否定与劳动苦痛推动历史和解”的辩证法发起了决定性反叛。",
+        "location": "Nietzsche et la philosophie, Chs. 1–5（PUF 1962）",
+        "closeReading": "全书构筑了极其严整而犀利的尼采概念体系：第 1 章《悲剧》拒斥辩证法的否定苦役（黑格尔的奴隶需要否定主人才能痛苦自我扬弃，尼采的高贵者却从自身丰盈差异出发直接肯定自身！）；第 2 章《主动与反动》区分力量量的差异与质的支配关系，彻底洗刷权力意志被庸俗曲解为“争夺政治强权”；第 3 章《批判》提出超越康德“假批判”（康德只批判了认识错误，却从不怀疑真理与道德本身为何值钱）的“价值创造新形象”；第 4–5 章剖析怨恨与良知谴责的反动胜利，最终以非同一性的**永恒轮回**淘汰一切虚无被动之物。",
+        "sources": [
+          {
+            "label": "SEP · Gilles Deleuze §2",
+            "url": "https://plato.stanford.edu/entries/deleuze/"
+          },
+          {
+            "label": "SEP · Friedrich Nietzsche",
+            "url": "https://plato.stanford.edu/entries/nietzsche/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "deleuze:work:nietzsche-philosophy:sec:active-reactive",
+          "kind": "chapter",
+          "name": "第 1–2 章·主动与反动力量、权力意志及反黑格尔辩证法",
+          "title": "《尼采与哲学》第 1–2 章·主动与反动力量、权力意志及反黑格尔辩证法",
+          "location": "Ch. 1: Le tragique & Ch. 2: Actif et réactif",
+          "text": "德勒兹开篇将尼采彻底从纳粹庸俗暴力诠释中解救出来，以**力（force）与意志（will）**为核心铸造新的价值谱系学：一切事物与现象都不是孤立僵死实体，而是某种力量占据支配并赋予意义（sense）的结果。力量由此分出**主动力量**（积极外向创造、越过界限发挥潜能）与**反动力量**（依附反应、算计自保、限制阻挡主动性）。而核心术语**权力意志**（volonté de puissance）绝非粗鲁的“弱肉强食或抢劫他人认可的欲望”（那是反动的奴隶想象！），它恰恰是力量之间彼此差异化并决定力之**肯定（affirmative）或否定（negative）**特质的“内在发生要素”！据此第 1–2 章剑指黑格尔：黑格尔辩证法之所以彻底沦为反动意识形态，是因为它把一切生命创造力压缩进“先是否定他者、再痛苦否定之否定”的苦奴劳役循环——而尼采的狄俄尼索斯哲学从纯然差异与嬉戏掷骰开始，**否定不再是创造之父，而仅仅是肯定之愉悦伴随出的附带影踪**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/deleuze/",
+          "readingNote": {
+            "title": "精读要点：什么是“力变成反动（becoming-reactive）”？为什么劣等人没有变成强人却能战胜高贵者？",
+            "summary": "反动力量根本不需要“在力量数值上打败主动力量”——它只需巧妙地切断主动力量所能施展的条件，使主动力量反身转回折磨自己（这便是“内疚/内化良心”的由来）！",
+            "location": "Ch. 1（Against the Dialectic）& Ch. 2（The Becoming-Reactive of Forces; Will to Power）",
+            "closeReading": "精读第 1–2 章须紧紧盯住德勒兹极具穿透力的区分：1）**“主奴辩证法”的尼采式颠覆**：在黑格尔《精神现象学》里，主人只顾现成享受而懒惰僵化，奴隶通过畏死劳动终于获得真正自由；德勒兹反讽道，那分明是用奴隶价值观编造的故事！一个强壮者之所以会“屈服”，并不是因为弱者突然变强了，而是弱者靠“把强壮施展判定为道德罪恶”（见《道德的谱系》猛禽羔羊寓言）让主动力量自己产生羞愧自我阉割；2）**“权力意志绝不渴望权力”**（Ch. 2）：德勒兹特别提醒读尼采切忌把“Wille zur Macht”错译成“把权力当作追求目标的渴望”，在尼采语汇里权力意志就是**赠予与创造价值**的丰盈原则——把权力当作虚荣目标的，恰恰是渴望受人承认的小市民与政客（反动代表）。",
+            "sources": [
+              {
+                "label": "SEP · Gilles Deleuze §2",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              },
+              {
+                "label": "SEP · Friedrich Nietzsche",
+                "url": "https://plato.stanford.edu/entries/nietzsche/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "deleuze:work:nietzsche-philosophy:sec:eternal-return-overman",
+          "kind": "chapter",
+          "name": "第 2、5 章·作为“选择机”的永恒轮回与超越人",
+          "title": "《尼采与哲学》第 2、5 章·作为“选择机”的永恒轮回与超越人",
+          "location": "Ch. 2 §5 & Ch. 5: Le surhomme : contre la dialectique",
+          "text": "本书对尼采最令人拍案叫绝的重塑在于彻底推翻“永恒轮回是同一件旧事原封不动机械重演一万遍”的宇宙论老调。德勒兹指出，如果永恒轮回真的让卑鄙的庸众、怨恨的祭司和虚无痛苦也无限重演，那查拉图斯特拉只会感到窒息作呕！恰恰相反，作为**生成自身的存在**，**永恒轮回是一架严酷的伦理与本体论离心“选择机器”**（une pensée sélective）：在第一轮选择里，唯有那些你真心敢意愿其“无限次重临”的积极行动才经得住考验，一切“算了吧、忍忍、怨恨、假装一半”的反动念头当场在意愿面前崩碎；在更深层的第二轮本体选择里，真正**轮回的只有差异、创造、积极肯定的生成（devenir）本身**——一切依赖固定同一性、反动否定力量与“末人”虚无主义的东西都在轮回离心力中一去不复返！正是由这双重肯定筛选，才孕育出打破旧人类否定循环的“超人”。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/deleuze/",
+          "readingNote": {
+            "title": "精读要点：从“同一者绝不轮回”如何一步跃向六年后《差异与重复》的核心命题？",
+            "summary": "读完第 5 章立刻豁然开朗：在德勒兹这里，尼采的“永恒轮回”其实就是后来《差异与重复》第 2 章“时间的第三重综合”——唯一不断重复的，偏偏只能是绝对的“差异与新异”。",
+            "location": "Ch. 2 §5（First Aspect）& Ch. 5（Second Selective Synthesis; Overman vs Dialectics）",
+            "closeReading": "把这一节当作通向《差异与重复》的直通桥梁极为清晰：1）**“不要把永恒轮回读成古代斯多亚循环宇宙周期”**：古代宇宙论说“一万年后苏格拉底还会原封不动再喝一次毒芹汁”；德勒兹依据尼采“生成即存在”指出，宇宙根本不存在凝固不变的同一“存在状态”可以原样重复，真正永恒回归的是生成分化本身（“重复的不是同一，而是差异本身”）；2）**为何与黑格尔“否定之否定”彻底诀别？**传统辩证法哪怕不断向前走，每一步都在保存旧否定痕迹中搞折中调和；永恒轮回却要求彻底把“否定自身加以否定并清出存在舞台”（反动消亡），留下的只有彻底纯净的肯定创造（直接预告了《反俄狄浦斯》的肯定欲望生产）。",
+            "sources": [
+              {
+                "label": "SEP · Gilles Deleuze §2",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              },
+              {
+                "label": "SEP · Friedrich Nietzsche",
+                "url": "https://plato.stanford.edu/entries/nietzsche/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "deleuze:work:difference-and-repetition",
       "title": "差异与重复",
-      "aliases": [],
+      "aliases": [
+        "Différence et répétition",
+        "Difference and Repetition"
+      ],
       "year": "1968",
       "maturity": "deep",
-      "description": "德勒兹核心形而上学巨著，批判古典“表象的四重铁环”，提出时间的三重综合、潜在性（virtual）与现实化生成哲学。",
-      "readingNote": null,
+      "description": "德勒兹独立完成的最宏伟形而上学代表作（主博士论文），公认为二十世纪下半叶最重要、也最具体系野心的欧陆纯哲学巨著。全书由导论、五章及结论构成，从批判亚里士多德至黑格尔压制差异的“表象四重铁环”出发，重塑“存在单义性”形而上学、时间三重被动综合、“思维的教条形象”批判以及“潜在（virtual）—现实化（actualization）”微分强度动力学。",
+      "edition": "导论、五章与结论（PUF 1968）；英译 Paul Patton (Columbia UP 1994)",
+      "source": "https://plato.stanford.edu/entries/deleuze/",
+      "catalog": "https://iep.utm.edu/gilles-deleuze/",
+      "readingNote": {
+        "title": "全书导读：一部敢在后形而上学时代公然宣称自己是“纯粹形而上学”的奇书",
+        "summary": "当海德格尔宣布“形而上学已经终结”、分析哲学忙着拆解语言命题时，德勒兹却昂然宣告：我们需要的不是抛弃形而上学，而是造一座不再膜拜静止同一性、而由“纯差异与创造性重复”支撑的全新形而上学！",
+        "location": "Différence et répétition, Introduction, Chs. I–V & Conclusion（PUF 1968）",
+        "closeReading": "全书五章堪称环环相扣的形而上学交响曲：第 1 章《差异本身》正面攻破古典哲学用“大类属下的小种差”和黑格尔“无限矛盾”囚禁差异的笼子，请出司各脱、斯宾诺莎、尼采立起“存在单义性”；第 2 章《自为的重复》借休谟、柏格森与尼采构建“习惯—纯记忆—空时间/永恒轮回”三重被动时间综合，证明主体不过是时间在肉体和精神中折叠的被动效果；第 3 章《思维的形象》掀起认识论革命，列举八大教条公设拆穿“常识与再认模型”；第 4 章《差异的理念综合》借微积分微分关系与生物学发生论立起全书核心——实在而不现实的“潜在问题场”；第 5 章《感性的非对称综合》最终证明强度（intensity）才是驱动一切现实质性与广延空间生成的隐藏发动机。",
+        "sources": [
+          {
+            "label": "SEP · Gilles Deleuze §3",
+            "url": "https://plato.stanford.edu/entries/deleuze/"
+          },
+          {
+            "label": "IEP · Gilles Deleuze",
+            "url": "https://iep.utm.edu/gilles-deleuze/"
+          }
+        ]
+      },
       "sections": [
+        {
+          "id": "deleuze:work:difference-and-repetition:sec:univocity-difference",
+          "kind": "chapter",
+          "name": "导论与第 1 章·存在单义性与“表象的四重铁环”",
+          "title": "《差异与重复》导论与第 1 章·存在单义性与“表象的四重铁环”",
+          "location": "Introduction & Ch. I: La différence en elle-même（PUF pp. 1–95）",
+          "text": "第 1 章破题追问“怎样才能不去借用任何先在的相同东西，而直接思考**差异本身**？”。自柏拉图和亚里士多德以来，西方主流“有机表象”与“无限表象”（黑格尔、莱布尼茨）一向把差异降格为次等附庸——差异总是“在同一个大概念属内部两个事物之间的不同”，死死套在**表象的四重铁环**（quadruple carcan de la représentation）内：**（1）概念的同一性**（$A=A$）；**（2）谓词的对立性**（非此即彼）；**（3）判断的类比性**（存在按等级比例分予上帝与万物）；**（4）知觉的相似性**。为了击碎这四重枷锁，德勒兹极其大胆地接续了一条贯穿中世纪到现代的激进地下谱系——**存在单义性**（univocité de l'être）：从约翰·邓斯·**司各脱**首次敢于宣告“存在以完全同一、中立的意义应用于上帝与一切受造物”（反击托马斯·阿奎那的存在类比等级制），经**斯宾诺莎**将万物一并拉平为单一实体（神即自然）的内在样态表现，直达**尼采**在永恒轮回中大翻转——不再是“同一之物归来”，而是**“存在只用同一个声音言说一切差异者，存在本身就是不断分异的生成”**！",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/deleuze/",
+          "readingNote": {
+            "title": "精读要点：“存在是单义的”难道不是在说“万物全都一模一样、毫无差别”吗？",
+            "summary": "恰好相反！阿奎那之所以要用等级“存在类比”，正是为了锁死造物主与微小事物之间绝对不可跨越的秩序阶梯；德勒兹说“存在声音完全平等均一”，意在解放万物不再听命于外在等级模版而自由分化！",
+            "location": "Ch. I（尤其 pp. 35–60: 表象四重铁环与司各脱—斯宾诺莎—尼采单义性三阶段）",
+            "closeReading": "精读第 1 章必须准确理解德勒兹如何区分**“单义性”（univocity）**与**“类比”（analogy）**：1）在亚里士多德与阿奎那那里，因为“存在（Being）”本身不是一个统一的最高属概念，存在只能靠类比勉强把实体与偶性、上帝与蚂蚁连成上下有序的金字塔（这正是“同一性支配差异”的根源）；2）司各脱用单义性在逻辑上放平了“存在”概念，却为了避开泛神论只敢说单义性是“中立抽象概念”；斯宾诺莎进一步将其改造成实在的内在表现实体，但似乎还有点把样态系在实体身上；唯有德勒兹把单义性推到最后一步（第 1 章末尾名言）——**把实体彻底交给样态去旋转**，也就是说，单义的“存在”说的不再是静止不动的大整体，而正是一切各自独一无二的奇异性（singularities）同等充分地爆发出来！",
+            "sources": [
+              {
+                "label": "SEP · Gilles Deleuze §3.1",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              },
+              {
+                "label": "SEP · John Duns Scotus",
+                "url": "https://plato.stanford.edu/entries/duns-scotus/"
+              }
+            ]
+          }
+        },
         {
           "id": "deleuze:work:difference-and-repetition:sec:image-of-thought",
           "kind": "chapter",
-          "name": "思维的教条形象与差异本身",
+          "name": "第 2–3 章·时间的三重被动综合与“思维的教条形象”",
           "title": "《差异与重复》思维的教条形象与差异本身",
-          "location": "第1、3章",
-          "text": "德勒兹剖析传统哲学默认“人人自然热爱真理、常识保证官能和谐”的教条预设，论证真正的思考并非识别已知事物，而是在与异质事物的“遭遇”中被迫开启的创造。",
+          "location": "Ch. II: La répétition pour elle-même & Ch. III: L'image de la pensée（PUF pp. 96–217）",
+          "text": "第 2 章借休谟、柏格森与康德重构**时间的三重被动综合**：（1）**习惯（Habitus）**是有机体在无意识中“收缩”反复流逝的独立瞬间而形成的活的当下；（2）**纯记忆（Mnemosyne）**是与每个当下同时并存的整座“潜在过去”锥体；（3）借助康德“我思”遭时间空形式撕裂为被动感受的自我与主动思维主体，迎来彻底炸毁既往秩序与同一自我的**第三综合（将来/永恒轮回）**——只让纯粹新异与差异通过。第 3 章随即将认识论积弊一网打尽，解剖阻碍真正创造的**思维的教条形象**（八大预设）：传统哲学总傲慢默认“思想者本性善良天生热爱真理”（cogitatio natura universalis）、假定视觉记忆想象理性各大官能由“常识/良知”（sens commun / bon sens）自动协调一致，并把“认出面前这正是桌子而非蜡烛”的平庸**再认模型**（récognition）供奉为思考典范！德勒兹疾呼：真正配称为思考的东西绝不是从常识起跑去认出旧货或做老师布置好的现成习题——**思考总是在感性与异质“符号”（signe）撞个正着、被暴力震撼得失魂落魄的一场“遭遇”（rencontre）中才被迫开始的！**",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/deleuze/",
+          "readingNote": {
+            "title": "精读要点：“不要做个只会填现成答案的乖学生！”——德勒兹对“真理 vs 问题（Problem）”的根本翻转",
+            "summary": "如果老师早已规定好了唯一可争论的问题框框、学生只是去判断“对或错”，那么最根本的意识形态驯化早已在“立问题”的那一步悄然完成了。",
+            "location": "Ch. II（三综合 PUF 96–128）& Ch. III（八大教条公设 PUF 169–217）",
+            "closeReading": "精读第 2–3 章最要抓住两条改变当代思想方法论的利刃：1）**“愚蠢（bêtise）比‘搞错计算’（erreur）危险一万倍”**（Ch. III, pp. 195–200）：古典笛卡尔派害怕“误判”（比如算错 `7+5=13`），结果教出来的哲学全去盯着“如何少犯低级事实错误”；德勒兹尖锐指出，真正可怕的不是算错账，而是把平庸、残忍、琐碎无聊的废话当成天经地义崇高命题去认真分析的“先验愚蠢”！；2）**“问题不是暂时的主观无知，而是存在本身的客观结构”**（第 6–7 公设）：传统教科书把问题想象成写完题目等待命题答案擦掉的临时梯子；对德勒兹而言，每一种生命、社会困境或艺术难题都是一组内在微分张力构成的真实“问题（Problem）”，哪怕解出一万个具体特例，问题本身依然作为孕育更多新解答的潜在源泉永存不灭。",
+            "sources": [
+              {
+                "label": "SEP · Gilles Deleuze §3.2–3.3",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              },
+              {
+                "label": "SEP · Henri Bergson",
+                "url": "https://plato.stanford.edu/entries/bergson/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "deleuze:work:difference-and-repetition:sec:virtual-actual",
+          "kind": "chapter",
+          "name": "第 4–5 章·“潜在（Virtual）”与“现实化（Actualization）”动力学",
+          "title": "《差异与重复》第 4–5 章·“潜在”与“现实化”动力学",
+          "location": "Ch. IV: Synthèse idéelle de la différence & Ch. V（PUF pp. 218–335）",
+          "text": "第 4–5 章完成了德勒兹形而上学最精严、也最常遭“虚拟现实（VR）”流行词误读的核心建构——严格区隔**“可能的 vs 实在的”（possible/real）**与**“潜在的 vs 现实的”（virtual/actual）**两对范畴！传统的“可能—实在”模型彻头彻尾是惰性的：**“可能”早已把最终事物的一切模样细节全写死在蓝图里，唯独缺了一点“存在”（就像口袋里假想的一百块钱），所谓“实现（realization）”无非靠“相似复制”外加“淘汰多余可能（限制）”把模版盖章变成现实**——里面一丝真正创造都没有！反之，德勒兹（取法柏格森与微分数学）宣告：**“潜在（the virtual）绝不缺乏任何实在性！它作为由纯微分关系（$dx/dy$）和奇点构成的‘理念（Idée）’，本身就已经 100% 是完全实在的（réel sans être actuel）”**。当胚胎从单细胞分化出神经与骨骼、当一门语言演化出新方言时，这一步叫**现实化（actualisation）**——现实化绝不是死板抄写潜在蓝图，而是一次跨越**强度（intensity，Ch. V）**差异落差的真正**分异（differenciation）与创造发明**：现实结果跟孕育它的潜在结构之间毫无表面“相似性”可言！",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/deleuze/",
+          "readingNote": {
+            "title": "精读要点：彻底分清“differentiation（分化/微分化，字母 t）”与“differenciation（现实分异，字母 c）”",
+            "summary": "德勒兹在第 4 章特意借一个拼写字母区分整个发生机制的两半：潜在理念自身内部是不同张力的“微分化”（t），而在时空里长出血肉器官则是向外界裂开的“分异”（c）。",
+            "location": "Ch. IV（潜在/实在 pp. 269–276；t vs c 拼写区分 p. 269）；Ch. V（强度、剧场化 pp. 286–335）",
+            "closeReading": "精读第 4–5 章可彻底破除两大流行误读：1）**“virtual”绝不是电脑模拟的假象（Virtual Reality）！**英汉翻译常把 virtual 翻成“虚拟”，极易让人以为德勒兹在谈飘渺的电子幻影；恰恰相反，德勒兹的“潜在”是构成实在物体得以生成并拥有变迁潜能的**最硬核深层实在**（正如基因分化场与热力学势能梯度虽然肉眼看不到像桌椅那样现成，却是决定一切现成器官何以长成的实在场）；2）**为什么第 5 章非要诉诸“强度（intensity）”与“剧场化（dramatization）”？**如果只停留在平铺直叙的数学理念关系，潜在怎么可能自己动起来变成活的动物或社会制度？全靠不同密度、温度、压强与张力构成的**非对称强度差**在时空里拉扯，像无声导演般把抽象微分问题“戏剧化”成看得见摸得着的物质质感。",
+            "sources": [
+              {
+                "label": "SEP · Gilles Deleuze §3.4",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              },
+              {
+                "label": "IEP · Gilles Deleuze",
+                "url": "https://iep.utm.edu/gilles-deleuze/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "deleuze:work:anti-oedipus",
       "title": "反俄狄浦斯（资本主义与精神分裂第一卷）",
-      "aliases": [],
+      "aliases": [
+        "L'Anti-Œdipe",
+        "Anti-Oedipus",
+        "反俄狄浦斯"
+      ],
       "year": "1972",
-      "maturity": "guided",
-      "description": "以“精神分裂分析”批判弗洛伊德主义把欲望囚禁在核心家庭俄狄浦斯三角中，剖析资本主义解域化与再域化的双重动力。",
-      "attribution": "与费利克斯·加塔利合著",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "1968 年五月风暴震撼后诞生的惊世哲学—社会政治奇书（《资本主义与精神分裂》第一卷），一经出版在法国知识界激起轩然大波（福柯亲作英译本序称其为“非法的反法西斯生活导言”）。全书四章以“精神分裂分析”（schizoanalysis）迎战弗洛伊德与拉康精神分析及正统结构主义马克思主义，把欲望从核心家庭“爸爸—妈妈—我”剧场里彻底解放进宏阔社会历史生产。",
+      "attribution": "与费利克斯·加塔利（Félix Guattari）合著",
+      "edition": "四章（Minuit 1972）；英译 Robert Hurley, Mark Seem & Helen R. Lane (Minnesota UP 1983)",
+      "source": "https://www.leseditionsdeminuit.fr/",
+      "catalog": "https://plato.stanford.edu/entries/deleuze/",
+      "readingNote": {
+        "title": "全书导读：为什么一场针对精神病学“俄狄浦斯情结”的批判，书名主标题却叫“资本主义与精神分裂”？",
+        "summary": "德勒兹与加塔利最颠覆性的论题在于：精神分析绝不只是一门无辜的临床医疗科学，而是资本主义社会把无穷奔涌的欲望重新塞回狭窄核心家庭监狱里驯服自责的精密警察装置。",
+        "location": "L'Anti-Œdipe, Chs. 1–4（Minuit 1972）",
+        "closeReading": "全书四章结构堪称“由微观机器向宏观世界史螺旋爆破”：第 1 章破天荒立起**“欲望机器”（machines désirantes）**模型与“无器官身体”（引自阿尔托），彻底拆穿柏拉图和拉康所谓“人之所以欲望是因为心里欠缺了不可得的对象”的匮乏论；第 2 章借斯宾诺莎和临床材料清算弗洛伊德与拉康如何强行把一切社会痛苦（阶级、殖民、战争）还原为“你渴望母亲并惧怕父亲阉割”；第 3 章铺开堪称人类学壮举的“普遍历史三大社会机器”——原始领土刻写、野蛮专制超编码与资本主义流解码公理；第 4 章则勾勒革命性“精神分裂分析”实践指南，警示革命者不要在打倒国家的同时不知不觉在自己内心造出“微观法西斯主义”。",
+        "sources": [
+          {
+            "label": "SEP · Gilles Deleuze §4",
+            "url": "https://plato.stanford.edu/entries/deleuze/"
+          },
+          {
+            "label": "IEP · Gilles Deleuze",
+            "url": "https://iep.utm.edu/gilles-deleuze/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "deleuze:work:anti-oedipus:sec:desiring-production",
+          "kind": "chapter",
+          "name": "第 1–2 章·欲望作为现实生产（而非匮乏）与反俄狄浦斯批判",
+          "title": "《反俄狄浦斯》第 1–2 章·欲望作为现实生产与精神分裂分析",
+          "location": "Ch. 1: Les machines désirantes & Ch. 2: Psychanalyse et familialisme",
+          "text": "开篇即挑战从柏拉图《会饮篇》直至弗洛伊德、拉康两千年来对欲望最根深蒂固的诅咒——**“匮乏（manque）假说”**：仿佛欲望永远源于内里缺少某个完美失去的对象（母体、阳具、大他者），只能靠幻想做白日梦演悲剧去弥补空洞！德勒兹与加塔利针锋相对提出**欲望生产**（production désirante）：欲望从不“缺乏”任何东西，相反，像器官与流体相互耦合（嘴接乳房、树根接雨水、工人的手指接车床），**欲望本身就是直接耦合在现实社会与自然机器中不断制造新联结的真实生产力**！第 2 章据此清算精神分析的**“家庭主义（familialisme）”暴力**：当一位病人在妄想中吐露出警察、黑人殖民、工厂压迫与纳粹屠杀的痛苦时，正统分析师却总摆出深奥微笑打断道：“这些全都是你父亲权威的象征替身！”——精神分析借“俄狄浦斯三角（爸—妈—我）”把宏大社会政治压迫强行关进狭小的卧室，令人在内疚顺从中屈服。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/deleuze/",
+          "readingNote": {
+            "title": "精读要点：什么是“无器官身体”（Body without Organs）？它不是在鼓励自残狂欢或赞美真实精神分裂症痛苦！",
+            "summary": "两位作者再三警示：真正的临床精神分裂症患者被困在崩溃痛苦中极其脆弱，“分裂过程”与被禁锢在医院里的“临床精神分裂病态”绝不可混为一谈。",
+            "location": "Ch. 1（Machines désirantes & Corps sans organes）& Ch. 2（批判拉康匮乏能指）",
+            "closeReading": "精读第 1–2 章务必打破两大极易被贴标签的流行误读：1）**对拉康（Lacan）的复杂吸收与背叛**：《反俄狄浦斯》高度称赞拉康在《文集》发明了不隶属于单一主体的“部分对象”（objet a）与能指流动，却批评拉康派终究又通过“父之名”与“象征界绝望匮乏”把欲望拉回了宗教般的悲剧禁欲循环；2）**“无器官身体”（BwO）并不是没有肉体器官的僵尸**：它的敌对靶子不是肉身器官本身，而是指那种把身体硬性固化成“嘴只能吃喝说话、手只能做苦工、所有部分都要听命于统一有机中心指挥”的**“有机体专制组织（organism）”**——就像在生产机器顺滑运转时突然卡住并重新洗牌的零度表面，它拒绝被僵化功能彻底绑死，为新联结腾出空间。",
+            "sources": [
+              {
+                "label": "SEP · Gilles Deleuze §4",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              },
+              {
+                "label": "SEP · Sigmund Freud",
+                "url": "https://plato.stanford.edu/entries/freud/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "deleuze:work:anti-oedipus:sec:capitalism-axiomatic",
+          "kind": "chapter",
+          "name": "第 3–4 章·三种社会机器、解域化与资本主义公理体系",
+          "title": "《反俄狄浦斯》第 3–4 章·三种社会机器、解域化与资本主义公理体系",
+          "location": "Ch. 3: Sauvages, barbares, civilisés & Ch. 4: Introduction à la schizoanalyse",
+          "text": "第 3 章接续马克思与尼采《道德的谱系》，挥笔绘就宏大“社会编码史”来回答一个困扰批判理论的总难题：**“人们为什么有时甚至会渴望自己受奴役，仿佛是为了自己的受压迫而战斗（借斯宾诺莎之问）？”**历史并非依循唯一线性进步，而是先后展现为三种**社会机器**对大地（socius）欲望流的编码与截流：（1）**原始领土机器**通过残酷纹身割礼直接在肉体上铭刻血缘与债的集体编码；（2）**野蛮专制机器**借高踞顶端的专制君王（法老/皇帝）超编码统一抽税，垄断一切意义；（3）唯有**资本主义**是一场史无前例的**解码与解域化（déterritorialisation）风暴**——它撕碎了一切神圣封建身份、家族血缘与土地归属，只剩下一无所有的自由劳动力流与赤裸货币流在市场里相撞！然则资本主义为何既如此自由狂飙又没有当场散架？因为资本同时借助不依赖固定神圣意义的**公理体系（axiomatique）**，冷酷地把刚解码的欲望重新**再域化（reterritorialisation）**回私人财产利润、国家警察机器与充满内疚的俄狄浦斯核心家庭牢笼之中！",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/deleuze/",
+          "readingNote": {
+            "title": "精读要点：从马克思“一切坚固的东西都烟消云散了”到“资本主义自身就是精神分裂的绝对极限（又拼命压制自己的极限）”",
+            "summary": "资本主义并不靠编织古老宗教神话来骗人；相反，它最擅长的恰恰是拆光旧传统、每遇到新反抗（如环保、酷儿或朋克文化）就迅速加一条新盈利公理将其吸纳收编。",
+            "location": "Ch. 3（原始编码、专制超编码与资本主义解码公理）& Ch. 4（精神分裂分析任务）",
+            "closeReading": "精读第 3–4 章能看见德勒兹与加塔利如何巧妙升级马克思历史唯物主义：1）**“为什么只有到了资本主义社会，才终于诞生了一套与旧意识形态信仰无关的‘公理机器’？”**传统帝国最怕老百姓不再信奉天地君亲师；而现代资本主义对任何道德信仰都持犬儒态度，只要你用钱购买、出卖自由劳动力、遵守纯粹数量等价交换公式就行，遇到新危机随时添一条金融监管或商业消费公理补丁即告摆平；2）**“彻底解码与法西斯陷阱的危险”**：书中第 4 章在著名处并未鼓吹盲目加快社会崩溃（后世某些“加速主义”极易断章取义），他们清醒警示解域化一旦失控绝不自动导向自由解放，极易引爆极权民族国家暴力“再域化”（即法西斯主义！），因此必须耐心区分“创造性逃逸线”与“毁灭性崩溃”。",
+            "sources": [
+              {
+                "label": "SEP · Gilles Deleuze §4",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              },
+              {
+                "label": "SEP · Karl Marx",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "deleuze:work:thousand-plateaus",
       "title": "千高原（资本主义与精神分裂第二卷）",
       "aliases": [
+        "Mille plateaux",
+        "A Thousand Plateaus",
         "千高原"
       ],
       "year": "1980",
-      "maturity": "guided",
-      "description": "以非线性“高原”结构编排的跨学科奇书，提出根茎、无器官身体、游牧战争机器与平滑/条纹空间等核心概念。",
-      "attribution": "与费利克斯·加塔利合著",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "二十世纪跨学科哲学与空间政治学的奇绝高峰，共由 15 个各自标以历史日期的“高原”（plateaus）交织而成（鼓励读者不按线性从头读到尾、如听一张可任意跳轨的唱片般穿行其间）。从开篇“根茎”方法论宣言与“如何打造无器官身体”，纵横地质层、语言指令词、生成—动物、叠韵、游牧战争机器直到平滑/条纹空间，全景展开差异内在性的宇宙制图。",
+      "attribution": "与费利克斯·加塔利（Félix Guattari）合著",
+      "edition": "十五个“高原”（Minuit 1980）；英译 Brian Massumi (Minnesota UP 1987)",
+      "source": "https://www.leseditionsdeminuit.fr/",
+      "catalog": "https://iep.utm.edu/gilles-deleuze/",
+      "readingNote": {
+        "title": "全书导读：为什么放弃“第 1 章—第 15 章”线形体系，而选用人类学家贝特森的“高原”体例？",
+        "summary": "传统写作和哲学推演总追逐一个走向“高潮爆点与最终综合结尾”的直线戏剧结构；“高原”则是一片自足持续震颤、却始终向周边其他高原与外部现实保持千百个接口的强度场域。",
+        "location": "Mille plateaux, Plateaus 1–15（Minuit 1980）",
+        "closeReading": "对照第一卷《反俄狄浦斯》侧重“砸碎精神分析与资本主义俄狄浦斯笼子”的激烈攻击姿态，八年后的《千高原》显得更为深邃庞大而慎思：1）不再把欲望机器只用来批判社会和心理，而是建立一套包容岩石地质分化、鸟鸣领地（叠韵）、语言指令词、草原游牧部落和数学拓扑的“装配（agencement）宇宙制图学”；2）全书反复发出极其老练的政治与存在警告（尤其在高原 6、9 与 14 结尾）——无论是推崇“根茎”“无器官身体”“平滑空间”还是“战争机器”，它们**全都不自带天然道德纯洁免死金牌**！平滑空间随时可以被纳粹帝国或跨国海运资本反过来利用，狂飙的逃逸线随时可能撞向自我毁灭的黑洞。",
+        "sources": [
+          {
+            "label": "SEP · Gilles Deleuze §4",
+            "url": "https://plato.stanford.edu/entries/deleuze/"
+          },
+          {
+            "label": "Les Éditions de Minuit 官网",
+            "url": "https://www.leseditionsdeminuit.fr/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "deleuze:work:thousand-plateaus:sec:rhizome-assemblage",
+          "kind": "chapter",
+          "name": "高原 1 与 6·“根茎”六原则与谨慎打造无器官身体",
+          "title": "《千高原》高原 1 与 6·“根茎”六原则与谨慎打造无器官身体",
+          "location": "Plateau 1: Introduction: Rhizome & Plateau 6: 28 novembre 1947: Comment se faire un corps sans organes?",
+          "text": "开篇高原 1 立下颠覆西方两千年知识谱系模型的**根茎（rhizome）**宣言：从笛卡尔知识大树、乔姆斯基生成语法树到政府科层图，传统体系一律遵循中心主干与二进制层层二分叉（**树状模型 arborescence**）。反之，犹如地下蔓生的姜块、兰花与黄蜂相互跨物种共生联结、或野草从中间而非顶端冒出，**根茎**依循六大原则运作：任意两点互联、异质性拼接、非依附“一”之纯粹**多元体（multiplicity）**、非意指断裂（在任何处被斩断立刻沿新线重长）、**地图绘制（cartography）而非死板描摹（decalcomania）**。继而高原 6 以惊人的审慎提出打造**“无器官身体”**的实验艺术：千万不要像吸毒过量者或狂热自毁者那样一夜之间拿铁锤彻底砸烂自己身上所有的生命、意义与主体地层（那样只会生出空虚身体、法西斯癌变身体乃至直接死亡！），而应当驻扎在地层边界，留下一小块安稳的存身之地做精细、审慎的微调解域。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/deleuze/",
+          "readingNote": {
+            "title": "精读要点：从“兰花与黄蜂”到“警惕把根茎神圣化为绝对好、树状绝对坏”",
+            "summary": "两位作者在本节亲口打破教条：“根茎里面同样会长出树状权力疙瘩，树状根须深处也会突然迸出根茎枝蔓；一切都是动态装配之间的争夺。”",
+            "location": "Plateau 1（六原则；兰花黄蜂互生成）& Plateau 6（空洞/癌变/完全无器官身体三区分）",
+            "closeReading": "把高原 1 与高原 6 合并精读最能修正网络时代对“去中心化根茎”的幼稚浪漫化想象：1）**“地图 vs 摹本（tracing）”的认识论锋芒**：精神分析或结构主义总是先拿画好的既成“摹本”（比如固定诊断表）去套活生生的人，只许人走入早画死的小道；“地图”则完全朝真实试验敞开，有千百个自由入口、随时随遇修改地形；2）**高原 6 对“彻底摧毁一切结构”的严厉制止**（Massumi p. 161）：“你得留下足够多的有机体使它天天能重新破晓，留一点温和的意指与主体化使你能回应占优势的现实，而不是莽撞一刀切断所有保护地层！”——这是德勒兹与加塔利最具实践智慧的一页。",
+            "sources": [
+              {
+                "label": "SEP · Gilles Deleuze §4",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              },
+              {
+                "label": "IEP · Gilles Deleuze",
+                "url": "https://iep.utm.edu/gilles-deleuze/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "deleuze:work:thousand-plateaus:sec:nomad-deterritorialization",
+          "kind": "chapter",
+          "name": "高原 12 与 14·游牧战争机器、国家捕获及平滑/条纹空间",
+          "title": "《千高原》高原 12 与 14·游牧战争机器、国家捕获及平滑/条纹空间",
+          "location": "Plateau 12: Traité de nomadologie — La machine de guerre & Plateau 14: Le lisse et le strié",
+          "text": "高原 12 借人类学家皮埃尔·克拉斯特等材料重塑国家起源哲学：与霍布斯—黑格尔把“国家”视作人类理性天生归宿截然相反，游牧民族及其创造力在存在论上**外在于国家装置**（appareil d'État）。由此提出最易被字面误解的**战争机器（machine de guerre）**：它的原初目的**根本不是屠杀流血打仗**，而是像草原骑手、科学先锋或艺术突变体那样凭**逃逸线**打破既定封锁并开辟空间！（“军事化战争”反而是国家装置为了强行**捕获（capture）**、驯服并垄断游牧战争机器之后，才变质出来的结果！）。紧接高原 14 以**平滑空间（l'espace lisse）**对比**条纹空间（l'espace strié）**：如同无边大洋、草原沙丘与手工毡毯（每一纤维非经纬垂直编织而任意交错延展），游牧者在**平滑空间**中凭风向质感与强度节点分布前行；而国家则借经纬度网格、户籍税收与正规经纬织布，将世界强行切割为可测量征税的**条纹空间**——同时提醒，切勿忘记“平滑空间绝不能单独自动拯救我们”（诸如跨国投机金融海洋与潜艇核威慑也正在完美利用平滑空间！）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/deleuze/",
+          "readingNote": {
+            "title": "精读要点：永远以高原 14 的结尾警句自省——“千万别以为平滑空间就足以拯救我们”",
+            "summary": "德勒兹哲学里没有任何一把万能的浪漫钥匙：平滑可与条纹相互转化，重要的永远是人在这组张力中如何具体开辟生命而非制造战争毁灭。",
+            "location": "Plateau 12（游牧学公理与命题）; Plateau 14（织布 vs 毡毯、航海、分形数学与末句警示）",
+            "closeReading": "精读这两座极具空间哲学魄力的高原时，抓住三个最精微的区分便不会迷路：1）**“移居者（migrant）”vs“游牧者（nomad）”**（Plateau 12）：移居者是从 A 点赶去更好 B 点定居，行程只是两点之间的临时过渡；游牧者却哪怕几乎待在原地不动也依然处于漫游之中——点从属于轨迹（chemin），路径永远没有被私有围墙占满；2）**解域化的相对与绝对**：有消极相对解域化（离开农村进工厂挨剥削）、积极相对解域化，还有在艺术和思想发明中不以毁灭自身为代价创造新大地的积极绝对解域化；3）**平滑/条纹空间的双向互渗**（Plateau 14 末尾，Massumi p. 500）：当代资本主义极度精明，不再只搞死板官僚条纹管控，更主动创造出全球无疆界“平滑”供应链与算法空间来做精细捕获。",
+            "sources": [
+              {
+                "label": "SEP · Gilles Deleuze §4",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              },
+              {
+                "label": "IEP · Gilles Deleuze",
+                "url": "https://iep.utm.edu/gilles-deleuze/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "deleuze:work:what-is-philosophy",
       "title": "什么是哲学？",
-      "aliases": [],
+      "aliases": [
+        "Qu'est-ce que la philosophie?",
+        "What Is Philosophy?"
+      ],
       "year": "1991",
-      "maturity": "guided",
-      "description": "晚年清晰界定哲学（创造概念）、科学（建构函数）与艺术（塑造感觉块）三种直面混沌的创造性思维方式。",
-      "attribution": "与费利克斯·加塔利合著",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "德勒兹与加塔利两位思想伙伴生命晚年最后的总结性合著（1991）。面对分析哲学逻辑语义简化、现象学生活世界退缩以及营销公关时代对“概念”词的滥用，全书用导论与两部七章清晰划出哲学（概念）、科学（函项）与艺术（感觉块）各自迎战混沌的三重疆界与创造尊严。",
+      "attribution": "与费利克斯·加塔利（Félix Guattari）合著",
+      "edition": "导论与两部七章（Minuit 1991）；英译 Hugh Tomlinson & Graham Burchell (Columbia UP 1994)",
+      "source": "https://www.leseditionsdeminuit.fr/",
+      "catalog": "https://plato.stanford.edu/entries/deleuze/",
+      "readingNote": {
+        "title": "全书导读：为什么德勒兹与加塔利说“只有到了晚年才能问出《什么是哲学？》”——并且断然反击现代营销学对“概念”的盗用？",
+        "summary": "当广告公司和商学院天天吹嘘自己“推销一款手机概念、创造新商业理念”时，哲学必须严厉收回并保卫“概念创造”这一古老而严谨的技艺。",
+        "location": "Qu'est-ce que la philosophie?, Introduction & Chs. 1–7（Minuit 1991）",
+        "closeReading": "本书文字清澈得令人惊讶，堪称步入德勒兹整个复杂宇宙的最佳总导游图：开篇《导论》一口否决掉把哲学等同于“沉思永恒理念（柏拉图主义）”“主观意识自我反思（笛卡尔/胡塞尔）”或“平等找共识沟通（暗指罗尔斯与哈贝马斯讨论俱乐部）”的三大流行定义——如果只为了在晚餐桌上和平讨论共识，根本不需要哲人！真正能证明哲学不可取代的唯一定义是：**哲学是以严格规则创造概念的学科**。全书第 1 部随后剖析围绕概念运作的三位一体要素：概念（Ch. 1）、内在性平面（Ch. 2）与概念人物（Ch. 3），并在第 4 章开创“地理哲学”探讨为何偏偏在古希腊城邦友谊争胜条件下爆发出内在性平面；第 2 部则一反“哲学傲居诸科学之上充当裁判女皇”的旧幻梦，将哲学与科学（Ch. 5）、逻辑（Ch. 6）与艺术（Ch. 7）平起平坐地置为人类抗击混沌的三大并行创造性思想。",
+        "sources": [
+          {
+            "label": "SEP · Gilles Deleuze §5",
+            "url": "https://plato.stanford.edu/entries/deleuze/"
+          },
+          {
+            "label": "Les Éditions de Minuit 官网",
+            "url": "https://www.leseditionsdeminuit.fr/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "deleuze:work:what-is-philosophy:sec:concept-plane",
+          "kind": "chapter",
+          "name": "第 1 部第 1–4 章·创造概念、内在性平面与概念人物",
+          "title": "《什么是哲学？》第 1 部第 1–4 章·创造概念、内在性平面与概念人物",
+          "location": "Part I, Chs. 1–4（Minuit pp. 21–108）",
+          "text": "第 1–4 章完整立起“哲学究竟怎样干活”的三元架构。其一，**概念（concept）**绝不是用来归类的抽象共相标签（如“红”或“椅子”），而是为了回应生活中迫切真实问题（比如笛卡尔“他人是否只是自动化机械？”引发的“他人概念”）而将几个异质成分强行粘合在一起的**不可分整体**——如笛卡尔我思就包含怀疑、思维与存在三成分的连续跨越。其二，概念只能移动在哲学家铺开的**内在性平面（plan d'immanence）**之上（Ch. 2）：平面本身不是概念，而是先于概念、像草原或沙漠般托起概念运动而不肯再向天外或“纯主体”借用任何**超验权威（transcendence）**的开放地平线（**斯宾诺莎堪称“哲学家中的基督”**，只因唯独他铺设出毫无一丝超验污染的最纯净内在性平面！）。其三，必须有活生生的**概念人物（personnages conceptuels）**在平面上代哲人奔走思考（Ch. 3）：不是柏拉图或尼采这几个生物学公民，而是苏格拉底、白痴（Idiot）、狄俄尼索斯与查拉图斯特拉，这些人物姿态本身直接规定了概念运动的方向与节奏。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/deleuze/",
+          "readingNote": {
+            "title": "精读要点：既然每个哲学家都自己“创造概念”，这岂不等于人人都可胡说八道？究竟靠什么检验概念好坏？",
+            "summary": "哲学绝对不是天马行空的诗意散文——概念受制于严苛的“内在一致性（endo-consistency）”、所应对的真实问题分量，以及是否真能开辟一条不被超验宗教或犬儒常识封死的生成通道。",
+            "location": "Part I Chs. 1–4（概念成分与桥梁 21–37；内在性平面与超验幻觉 38–60；概念人物 60–81；地理哲学 82–108）",
+            "closeReading": "精读第 1 部必须紧扣德勒兹反驳“相对主义任意性”与区分“哲学史 vs 哲学创造”的两大亮点：1）**“为什么不能随心所欲编造一个词就算概念？”**：正如柏拉图的“理念”、莱布尼茨的“单子”或康德的“先验统觉”，每一个伟大概念都在“自身内部成分紧扣在一起（内一致性）”与“和同平面其他相邻概念架桥互通（外一致性）”的双重严密约束中铸成；更重要的是，倘若某个哲学家悄悄把一个更高超验主宰（如“大写的上帝”或“唯一不变自然理性”）重新插回平面上方，平面瞬间崩裂生出“内在性幻觉”；2）**地理哲学与民主批判**（Ch. 4）：不仅阐述古希腊港口商贸自由结社如何催生出彼此平等争锋、不拜神王而拜道理的内在性平面，更冷酷提醒当代民主社会绝不要自我陶醉于“市场意见即真理”——真正刺激哲学家继续创造概念的，恰恰是面对今天平庸大众意见与消费愚昧时那份“因耻于身为当代人”而爆发出的反时代创造力！",
+            "sources": [
+              {
+                "label": "SEP · Gilles Deleuze §5",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              },
+              {
+                "label": "SEP · Baruch Spinoza",
+                "url": "https://plato.stanford.edu/entries/spinoza/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "deleuze:work:what-is-philosophy:sec:science-art-chaos",
+          "kind": "chapter",
+          "name": "第 2 部第 5–7 章·哲学概念、科学函项与艺术感觉块的混沌三分",
+          "title": "《什么是哲学？》第 2 部第 5–7 章·哲学概念、科学函项与艺术感觉块的混沌三分",
+          "location": "Part II, Chs. 5–7（Minuit pp. 111–206）",
+          "text": "第 2 部划定思想应对**混沌（chaos）**（一切确定性瞬间诞生又瞬间湮灭的无限速度深渊）的三条平权路径，彻底废除了“哲学站在科学和艺术头上指手画脚”的旧等级制：**（1）哲学**铺设**内在性平面**，保留混沌中的无限速度去凝结出表达纯粹**“事件（événement）”**的**概念**；**（2）科学**（Ch. 5–6）毫不贪恋无限，反而主动给混沌安上“刹车减慢器”——在**参照平面（plan de référence）**上划定坐标系与极限常数（如光速 $c$ 或绝对零度），创造出精准测量实在事态（states of affairs）的**函项（fonctifs / functions）**；而试图把哲学简化为逻辑命题检验（逻辑实证主义）不过是对科学函项的拙劣模仿（Ch. 6）；**（3）艺术**（Ch. 7）则在**构作平面（plan de composition）**上借颜料、石头与声波把脆弱流动的感受铸成能脱离作者私生活长久挺立的**感觉块（bloc de sensations）**——由非个人化的**知觉域（percepts）**与跨主体的**情动域（affects）**凝铸而成（如莫奈画出的并非私人眼睛记忆里的睡莲，而是一片能独自震撼百代观者的纯光色知觉存在）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/deleuze/",
+          "readingNote": {
+            "title": "精读要点：从“知觉（perception）vs 知觉域（percept）”与“情感（affection）vs 情动域（affect）”看艺术为何高于“表达个人情绪”",
+            "summary": "好小说与好画作从来不是艺术家个人日记伤春悲秋的自我倾诉；真正的艺术要把画室里的肉身情绪提炼成即便作者早已化作尘土，依然能在画框与书页里独自挺立几百年的感觉纪念碑。",
+            "location": "Part II Chs. 5–7（科学函项 111–127；逻辑前景反驳 128–153；艺术感觉块 154–188；结论混沌与大脑 189–206）",
+            "closeReading": "精读第 2 部最应铭记三处对跨学科交流极其清醒的防混界线：1）**坚决反对用哲学术语去“居高临下解释”或贬低科学**（Ch. 5）：德勒兹与加塔利由衷礼赞科学函项在减速冻结世界、确立精确坐标系上的不可取代伟大创造，只批驳把“哲学概念”当成二流科学逻辑命题的还原妄想（Ch. 6 直指弗雷格与罗素逻辑主义混淆概念与命题函数）；2）**“知觉域与情动域不是我脑中的感觉”**（Ch. 7）：正如塞尚画圣维克多山不是“塞尚此刻心情好不好”，而是在颜料画布上造出一种在没有人类观看者时也仿佛在震颤的“风与山的非人生成”；3）全书终章《从混沌到大脑》将三者的脑神经物理根基并置并收束全篇：“人民尚未在场”——思想永远向尚未诞生的新主体敞开呼唤。",
+            "sources": [
+              {
+                "label": "SEP · Gilles Deleuze §5",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              },
+              {
+                "label": "IEP · Gilles Deleuze",
+                "url": "https://iep.utm.edu/gilles-deleuze/"
+              }
+            ]
+          }
+        }
+      ]
     }
-  ],
-  "themeRelations": []
+  ]
 }

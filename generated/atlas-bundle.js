@@ -97,10 +97,59 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "politics",
       "maturity": "deep",
-      "summary": "法兰克福学派第一代最具哲学深度的批判理论家。阿多诺与霍克海默合著《启蒙辩证法》，揭示工具理性如何反噬自身而倒退回神话与法西斯野蛮；他以“否定的辩证法”捍卫不被概念同一性吞噬的“非同一者”，并在文化工业批判与现代美学中守护微弱的批判微光。",
+      "summary": "法兰克福学派第一代最具哲学深度的批判理论家与现代主义美学家。经历纳粹迫害与流亡美国的创伤，他与霍克海默合著《启蒙辩证法》，揭示旨在消除恐惧的工具理性如何倒退回统治人性与自然的新神话；在《最低限度的道德》痛陈“受损的生活”后，他在《否定的辩证法》针锋相对地反转黑格尔体系闭环，以“星丛”方法守护不被概念同一性强制吞噬的“非同一者”；遗著《美学理论》则论证自律现代艺术借形式断裂成为社会苦难的无声见证。",
+      "scopeNote": "早期师从作曲家贝尔格研习勋伯格十二音体系，1931 年法兰克福就职讲演《哲学的现实性》已受瓦尔特·本雅明“星丛”思想启发；流亡美期间与马克斯·霍克海默合著《启蒙辩证法》（1944 油印、1947 阿姆斯特丹正式出版）并独立撰写格言集《最低限度的道德》（1951）；1949 年重返法兰克福重建社会研究所后，一方面参与德国“实证主义之争”，另一方面清算海德格尔“本真性行话”并完成哲学主著《否定的辩证法》（1966）；1969 年猝逝于瑞士后，由遗孀格雷特尔·阿多诺与学生罗尔夫·蒂德曼整理刊行未最终定稿的遗著《美学理论》（1970），另有大量法兰克福大学讲演录收于《遗著集》与 20 卷本全集（GS）。",
       "source": "https://plato.stanford.edu/entries/adorno/",
+      "additionalSources": [
+        {
+          "label": "SEP · Critical Theory (Frankfurt School)",
+          "url": "https://plato.stanford.edu/entries/critical-theory/"
+        },
+        {
+          "label": "SEP · Max Horkheimer",
+          "url": "https://plato.stanford.edu/entries/horkheimer/"
+        },
+        {
+          "label": "IEP · Theodor Adorno",
+          "url": "https://iep.utm.edu/adorno/"
+        },
+        {
+          "label": "IEP · Frankfurt School and Critical Theory",
+          "url": "https://iep.utm.edu/critical-theory-frankfurt-school/"
+        }
+      ],
+      "corpus": {
+        "note": "德文标准全集由法兰克福 Suhrkamp 出版社刊行 20 卷本 Gesammelte Schriften（简称 GS，Rolf Tiedemann 主编，自 1970 年起出齐）：与霍克海默合著《启蒙辩证法》入 GS 3（单行本由 S. Fischer 刊行）；《最低限度的道德》入 GS 4（§§1–153）；《否定的辩证法》入 GS 6（单行本 stw 1706）；未完遗著《美学理论》入 GS 7（单行本 stw 2）。英译通行 Edmund Jephcott（Stanford UP 2002 版《启蒙辩证法》、Verso 版《最低限度的道德》）、E. B. Ashton（《否定的辩证法》）与 Robert Hullot-Kentor（Minnesota UP 1997 版《美学理论》）；中文通行渠敬东/曹卫东、张峰、王凤才、王柯平等译本。",
+        "references": [
+          {
+            "label": "SEP · Theodor W. Adorno 主条目",
+            "url": "https://plato.stanford.edu/entries/adorno/"
+          },
+          {
+            "label": "Suhrkamp · Gesammelte Schriften in 20 Bänden",
+            "url": "https://www.suhrkamp.de/buch/theodor-w-adorno-gesammelte-schriften-in-20-baenden-t-9783518065112"
+          },
+          {
+            "label": "S. Fischer · Dialektik der Aufklärung",
+            "url": "https://www.fischerverlage.de/buch/max-horkheimer-theodor-w-adorno-dialektik-der-aufklaerung-9783103971521"
+          },
+          {
+            "label": "Suhrkamp · Ästhetische Theorie",
+            "url": "https://www.suhrkamp.de/buch/theodor-w-adorno-aesthetische-theorie-t-9783518276020"
+          }
+        ]
+      },
+      "keywords": [
+        "启蒙辩证法",
+        "文化工业",
+        "同一性强制",
+        "非同一者",
+        "星丛方法",
+        "自律艺术真理内容"
+      ],
       "featuredWorkTitles": [
         "启蒙辩证法",
+        "最低限度的道德",
         "否定的辩证法",
         "美学理论"
       ],
@@ -108,96 +157,452 @@ window.philosophyAtlasData = {
         {
           "id": "adorno:theme:dialectic-enlightenment",
           "title": "启蒙辩证法与文化工业批判",
-          "guide": "旨在破除神话、支配自然的启蒙理性，一旦沦为纯工具计算，便会反过来支配人性并制造新的神话；现代“文化工业”将艺术标准化为商品，精准驯化大众的批判感官。",
+          "guide": "针对启蒙理性何以非但未能实现自由反而跌入法西斯与全面管理社会的悖论，阿多诺与霍克海默揭示“神话已是启蒙，启蒙退回神话”：当理性抽空实质目的而缩减为自我保存的工具计算，它既借克制内在自然造就了冷硬的资产阶级主体，又借助工业流水线规划的“文化工业”与伪个性化彻底阉割受众的否定想象。",
           "workIds": [
-            "adorno:work:dialectic-enlightenment",
+            "adorno:work:dialectic-enlightenment"
+          ]
+        },
+        {
+          "id": "adorno:theme:damaged-life",
+          "title": "受损生活、整体即虚假与救赎视点",
+          "guide": "在私人居家、礼品交换、战争新闻与学术行规的日常褶皱中解剖法西斯与晚期资本主义对人性的细微侵蚀，反转黑格尔“真理即整体”为“整体即虚假”；既拒斥退缩进小布尔乔亚温馨私宅的虚假清白（“在错误的生活中不可能有正确的生活”），亦坚守以“救赎的视点”穿透绝望的微弱批判之光。",
+          "workIds": [
             "adorno:work:minima-moralia"
           ]
         },
         {
           "id": "adorno:theme:negative-dialectics",
-          "title": "否定的辩证法与非同一性",
-          "guide": "反叛黑格尔最终归于肯定综合的同一性哲学，坚持概念永远无法穷尽具体事物；真正的辩证法必须持续敞开概念与对象之间的裂隙，为受苦与被抹平的“非同一者”保留发声空间。",
+          "title": "否定的辩证法、非同一性与星丛",
+          "guide": "正面清算以同一性概念强行吞并杂多殊相的西方第一哲学传统（从黑格尔绝对综合到海德格尔本体论行话），并追溯概念同一性与资本主义商品交换原则的历史同构；主张辩证法不再导向肯定和解，而以“客体优先性”与“星丛”方法环绕不可被言尽的具体受苦者与“非同一者”，回应奥斯维辛之后的道德绝对命令。",
           "workIds": [
             "adorno:work:negative-dialectics"
           ]
         },
         {
           "id": "adorno:theme:aesthetic-theory",
-          "title": "现代艺术自律与真理内容",
-          "guide": "拒绝肤浅的政治宣传与娱乐消费，认为像勋伯格音乐与贝克特戏剧那样难解的自律现代艺术，恰恰借形式本身的断裂与拒斥，无声抗议一个彻底商品化的虚假整体。",
+          "title": "现代艺术自律、谜团性与真理内容",
+          "guide": "现代艺术面临双面困境：既厌恶文化工业的商品娱乐欺骗，又拒斥萨特或布莱希特式沦为政治传单的“介入艺术”。阿多诺指出自律艺术具有“既是独立构造又是社会事实”的双重性格：正因它以不妥协的形式断裂（如勋伯格无调性音乐与贝克特荒诞沉默）拒绝现存世界，反而在“谜团性”之中沉淀出非命题式的社会真理内容。",
           "workIds": [
             "adorno:work:aesthetic-theory"
           ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "adorno:theme:dialectic-enlightenment",
+          "to": "adorno:theme:damaged-life",
+          "label": "日常显微",
+          "note": "《启蒙辩证法》从宏阔文明史诊断工具理性的自我倒退，《最低限度的道德》随即把镜头压近流亡者日常起居与人际伦理，查验宏观病理如何在微观生命里溃烂。"
+        },
+        {
+          "from": "adorno:theme:damaged-life",
+          "to": "adorno:theme:negative-dialectics",
+          "label": "认识论奠基",
+          "note": "格言集直觉到的“整体即虚假”亟需严密哲学概念体系从内部拆解——《否定的辩证法》将之推进为对概念同一性强制、交换原则与海德格尔存在论的系统清算。"
+        },
+        {
+          "from": "adorno:theme:negative-dialectics",
+          "to": "adorno:theme:aesthetic-theory",
+          "label": "审美庇护",
+          "note": "凡依赖话语判断的哲学即便不断自我否定仍困在概念牢笼里；《美学理论》转而在自律现代艺术的感性形式与非概念谜团性中，寻觅承载非同一者的独特避难所。"
+        },
+        {
+          "from": "adorno:theme:dialectic-enlightenment",
+          "to": "adorno:theme:aesthetic-theory",
+          "label": "双极对照",
+          "note": "文化工业以标准化、伪个性化制造顺从消费的艺术幻象，自律现代艺术则以刺耳不谐与拒斥沟通击碎虚假和谐，二者构成阿多诺文化批判的硬币两面。"
         }
       ],
       "works": [
         {
           "id": "adorno:work:dialectic-enlightenment",
           "title": "启蒙辩证法",
-          "aliases": [],
+          "aliases": [
+            "Dialektik der Aufklärung",
+            "启蒙的辩证法"
+          ],
           "year": "1944/1947",
           "maturity": "deep",
-          "description": "法兰克福学派最具震撼力的诊断之作，从奥德修斯绑在桅杆上听海妖歌声到好莱坞文化工业，追踪工具理性走向自我毁灭的历史轨迹。",
-          "attribution": "与马克斯·霍克海默合著",
-          "readingNote": null,
+          "description": "批判理论史上最具震撼力的现代性病理诊断。二战流亡加州期间，阿多诺与霍克海默面对法西斯集中营与美国大众消费工业的双重震惊，从荷马史诗《奥德赛》和萨德《朱丽叶》一直追踪到好莱坞电影工业与反犹宣传，揭示人类自古以来旨在摆脱自然恐惧的启蒙运动，如何因把理性简化为支配自然的工具计算而反过来把人本身推入新型神话与野蛮。",
+          "attribution": "与马克斯·霍克海默（Max Horkheimer）合著；1944 年油印《哲学断片》，1947 年阿姆斯特丹 Querido 初版，1969 年再版重序",
+          "edition": "导论与五章（含两篇附论及断片笔记）；Adorno GS 3 / S. Fischer 版；英译 Edmund Jephcott (Stanford UP 2002)",
+          "source": "https://www.fischerverlage.de/buch/max-horkheimer-theodor-w-adorno-dialektik-der-aufklaerung-9783103971521",
+          "catalog": "https://plato.stanford.edu/entries/adorno/",
+          "readingNote": {
+            "title": "全书导读：《启蒙辩证法》是反理性主义的绝望悲歌，还是“用启蒙拯救启蒙”？",
+            "summary": "两位作者在序言早已挑明全书真正靶子：他们批判启蒙的自我毁灭，恰恰是为了唤醒被工具理性遮蔽、能够反思自身支配冲动的实质理性。",
+            "location": "Dialektik der Aufklärung, Vorrede & Chs. I–V（GS 3:11–295）",
+            "closeReading": "读《启蒙辩证法》最常见的误读是把阿多诺与霍克海默当作“反现代保守派”或“彻头彻尾的理性敌人”（连哈贝马斯也一度质疑该书几乎封死了理性自救出口）。其实只要细读序言与第 1 章便见分晓：1）全书双命题“神话已经是启蒙，而启蒙却退化为神话”旨在打破把文明进步视作直线上升的廉价乐观主义——原始巫术仪式本已是用模仿去算计控制自然力的早期技术（故神话已是启蒙）；现代实证科学只承认数学可算计的等价规律并把一切价值质性当成迷信，结果令人只能盲从既定事实秩序（故启蒙退回神话）；2）全书随后借奥德修斯（资产阶级自我克制主体原型）、萨德（形式理性道德真空）、文化工业（感官标准化）与反犹主义（病态投射）展开五路解剖，立意正是在灾难废墟中为启蒙提供自我反思的“启蒙的启蒙”。",
+            "sources": [
+              {
+                "label": "SEP · Theodor W. Adorno §2",
+                "url": "https://plato.stanford.edu/entries/adorno/"
+              },
+              {
+                "label": "S. Fischer · Dialektik der Aufklärung",
+                "url": "https://www.fischerverlage.de/buch/max-horkheimer-theodor-w-adorno-dialektik-der-aufklaerung-9783103971521"
+              }
+            ]
+          },
           "sections": [
+            {
+              "id": "adorno:work:dialectic-enlightenment:sec:concept-enlightenment",
+              "kind": "chapter",
+              "name": "第 1 章与附论 I·启蒙即神话、奥德修斯狡计与主体自我牺牲",
+              "title": "《启蒙辩证法》第 1 章与附论 I·启蒙即神话、奥德修斯狡计与主体自我牺牲",
+              "location": "第 1 章《启蒙的概念》与附论 I《奥德修斯或神话与启蒙》（GS 3:19–99）",
+              "text": "第 1 章立起全书核心命题：**“神话已经是启蒙，而启蒙退化为神话”**。人类最初为克服未知自然的恐怖（即万物有灵论的原始颤栗），借符号命名与数学等价化使世界变得可预测、可操纵——一切不可测的“未知”在启蒙眼里皆可疑。然而，理性在剥除目的论意义、只追求统治效能的过程中，自身退化成了崇拜既定事实与盲目自我保存的机械神话，连主体自身都被改造成可随时替换的计算部件。附论 I 随即把荷马史诗《奥德赛》破译为西方资产阶级主体的“史前史”：面对魅惑致命的海妖塞壬歌声，**奥德修斯**让水手用蜂蜡堵住耳朵只顾划桨，自己却将身体死死绑在船桅上独自聆听——这幕震古烁今的场景精准凝缩了**工具理性的诞生结构**：统治外在自然与底层劳动者（水手）的前提，恰恰是主人必须先通过**狡计**（List）与残酷的**自我克制**（压抑自身内在自然冲动，假扮“无人”Niemand 骗过独眼巨人），以牺牲当下感性生命换取理智主体的抽象存续。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/adorno/",
+              "readingNote": {
+                "title": "精读要点：从“绑在桅杆上的奥德修斯”看为什么支配他人与压抑自己是一体两面",
+                "summary": "理性的胜利从来不是廉价白捡的——资产阶级主体之所以能建立统一严密的自私自我，是以把自身肉体愉悦降格为“必须被绑住管教的自然敌手”为代价。",
+                "location": "GS 3:19–99（塞壬段落 GS 3:49–53, 77–80；独眼巨人“无人”狡计 GS 3:80–89）",
+                "closeReading": "细读第 1 章与附论 I 需紧扣两处深层机制：1）**“模仿”（Mimesis）向“控制”（Beherrschung）的异化**：原始巫师通过化妆模仿雷神或野兽顺从并安抚自然，现代科学和工业理性却以严格概念抽象将独一无二的个体压平为可互换标本，彻底封杀向异质对象敞开的亲和能力（Mimesis）；2）**奥德修斯与水手的阶级隐喻（GS 3:51–53）**：塞壬的歌声化成了“艺术审美”——有钱的主人（奥德修斯）可以在捆绑安全的包厢里欣赏美妙音乐而不致失控堕落，而真正划船维持航行的劳工（水手）不仅必须堵上耳朵剥夺审美感受，连主人的享受也建立在双重的压抑之上。此处可与霍布斯自然状态及弗洛伊德《文明及其不满》对本能压抑的诊断对照阅读。",
+                "sources": [
+                  {
+                    "label": "SEP · Theodor W. Adorno §2",
+                    "url": "https://plato.stanford.edu/entries/adorno/"
+                  },
+                  {
+                    "label": "SEP · Max Horkheimer",
+                    "url": "https://plato.stanford.edu/entries/horkheimer/"
+                  }
+                ]
+              }
+            },
             {
               "id": "adorno:work:dialectic-enlightenment:sec:culture-industry",
               "kind": "chapter",
-              "name": "文化工业：作为大众欺骗的启蒙",
-              "title": "《启蒙辩证法》文化工业：作为大众欺骗的启蒙",
-              "location": "第4章",
-              "text": "剖析电影、广播与流行音乐如何用流水线模板制造“伪个性化”，把休闲时间彻底改造成劳动节奏的延续，使消费者在轻松娱乐中丧失否定现实的能力。",
+              "name": "第 4 章·文化工业：作为大众欺骗的启蒙",
+              "title": "《启蒙辩证法》第 4 章·文化工业：作为大众欺骗的启蒙",
+              "location": "第 4 章（GS 3:141–191；Jephcott 2002:94–136）",
+              "text": "两位作者刻意弃用令人误以为“源自人民自发创造”的“大众文化”（mass culture），改以**文化工业**（Kulturindustrie）一词点破真相：电影、广播、爵士乐与杂志并非草根表达，而是依照福特制工厂流水线严密规划、自上而下倾销的标准化意识形态商品。其最狡猾的骗术在于**伪个性化**（pseudo-individualization）：工业机器事先备妥 A 级大片、B 级片、微调过的明星怪癖或爵士切分音“小花样”，制造“消费者可以自由挑选、彰显独特品味”的幻觉，实则每一处转折和笑点早已为受众预先咀嚼定型。由此，下班后的**娱乐不再是对异化劳动的休憩逃离，而是劳动节奏在感官内的无缝延长**——观众在笑声与麻木消费中把现实痛苦当成“本来就如此”的自然宿命，彻底丧失想象“世界本可另有所是”的否定能力。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/critical-theory/",
+              "readingNote": {
+                "title": "精读要点：从本雅明“机械复制的解放潜能”到当代文化研究的争论——文化工业真把观众变成了全盘木偶吗？",
+                "summary": "理解本章必须对照阿多诺与挚友本雅明 1930 年代的著名书信交锋：本雅明期待电影蒙太奇唤醒无产阶级批判震惊，阿多诺却看到垄断资本早已反过来收编了蒙太奇。",
+                "location": "Kulturindustrie（GS 3:141–191；尤其标准与伪个性化、娱乐作为劳动的延续）",
+                "closeReading": "精读第 4 章时须辨明两项极易出现的片面解读：1）阿多诺绝非站在保守贵族立场上鄙视电影与流行乐而美化古典高雅艺术——恰恰相反，他在本章坦承古典“高雅”艺术本来也带有阶级特权虚伪性，问题在于文化工业并不是拉平等级实现民主，而是**通过强迫把有潜在反抗力的“低俗”与“高雅”一起压缩进千篇一律的票房盈利模板**，以致莫扎特交响曲也沦为牙膏广告背景音；2）后世伯明翰学派（如斯图亚特·霍尔）常批阿多诺把受众看成毫无抗拒能力的被动容器、忽视受众挪用解码的主动性；然而在算法精准喂养多巴胺与“个性化推荐”高度成熟的今天，本章关于“系统替你提前选择并伪装成你的自由品味”的穿透力反而越发冷峻惊人。",
+                "sources": [
+                  {
+                    "label": "SEP · Theodor W. Adorno §2",
+                    "url": "https://plato.stanford.edu/entries/adorno/"
+                  },
+                  {
+                    "label": "SEP · Critical Theory",
+                    "url": "https://plato.stanford.edu/entries/critical-theory/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "adorno:work:dialectic-enlightenment:sec:antisemitism",
+              "kind": "chapter",
+              "name": "附论 II 与第 5 章·形式理性中立化、反犹要素与病态投射",
+              "title": "《启蒙辩证法》附论 II 与第 5 章·形式理性中立化、反犹要素与病态投射",
+              "location": "附论 II《朱丽叶或启蒙与道德》与第 5 章《反犹主义要素》（GS 3:100–140, 192–234）",
+              "text": "附论 II 把康德的严格道德理性主义并置在萨德侯爵《朱丽叶》的残酷纵欲仪式旁边，提出石破天惊的诊断：当启蒙用“纯形式化、去实质目的化”的逻辑把一切善恶价值剥光（“自然本身没有任何道德目的”），康德虽仍企图凭借内在理性敬重拯救道德律，萨德却冷酷地走到了形式计算理性的逻辑终点——把他人身体仅仅视作精密计划愉悦施虐的纯粹材料，**没有任何工具理性自身能证明残忍在逻辑上犯了错**！第 5 章据此解剖现代法西斯大屠杀的社会心理机制：极度孤立无援又遭资本压榨的现代人不敢正面反抗支配体制，遂通过**病态投射**（pathic projection）把自身被压抑的憎恨与毁灭冲动投射到作为替罪羊的犹太人身上，并在法西斯“菜单式思维”（ticket mentality）中借助精密行政程序放纵最原始的嗜血模仿。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/horkheimer/",
+              "readingNote": {
+                "title": "精读要点：为什么说奥斯维辛不是现代文明的“偶然停电”，而是工具理性与病态模仿合谋的极端产物？",
+                "summary": "“把犹太人送进毒气室”靠的绝不仅是中世纪宗教狂热，更依赖极度精密的铁路时刻表、化学工程与去道德化的效率官僚。",
+                "location": "Exkurs II (GS 3:100–140) & Elemente des Antisemitismus §§1–7 (GS 3:192–234)",
+                "closeReading": "注意第 5 章最后由后来增写的第 7 节凝练出的经典概念**“菜单心态”（Ticketdenken）**：在垄断晚期社会，公民几乎丧失自行思考与逐一辩驳判断的耐心，政党宣传和大众媒体直接打包分发整套彼此捆绑的意识形态立场“套餐”，一旦选定一张“门票”，就自动全盘吞下其中的仇外、爱国口号与暴力动员。同时注意附论 II 对康德的严峻发问：并非康德鼓励暴行，而是康德抽干了自然和具体同情感受的实质善恶标准后，一旦失去对康德先验道德律的信仰，纯形式自我保存的逻辑竟可以毫无障碍地和萨德式绝对支配接轨（这正是后来阿多诺在《否定的辩证法》第 3 部重构康德自由论和肉身冲动伦理的先声）。",
+                "sources": [
+                  {
+                    "label": "SEP · Critical Theory",
+                    "url": "https://plato.stanford.edu/entries/critical-theory/"
+                  },
+                  {
+                    "label": "SEP · Max Horkheimer",
+                    "url": "https://plato.stanford.edu/entries/horkheimer/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "adorno:work:minima-moralia",
           "title": "最低限度的道德",
-          "aliases": [],
+          "aliases": [
+            "Minima Moralia",
+            "最低限度的道德：受损生活的反思"
+          ],
           "year": "1951",
-          "maturity": "guided",
-          "description": "流亡美国期间写就的格言体反思集，从日常生活细节中检视“受损的生活”，提出名言“在错误的生活中不可能有正确的生活”。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "流亡美国期间写就的哲理格言经典（副题《受损生活的反思》，献给霍克海默），全书共 153 节短论按流亡岁月分为三部。阿多诺一反宏大体系论文体例，将辩证法的探针刺入“如何送礼、为何今天已不可能真正居住、酒店与集中营、家庭温情虚伪与流亡知识分子孤寂”等微小切片，以此透视“整体即虚假”的现代社会全面物化。",
+          "edition": "三部共 153 节（1944 §§1–50；1945 §§51–100；1946–1947 §§101–153）及献词；Suhrkamp GS 4；英译 E. F. N. Jephcott",
+          "source": "https://www.suhrkamp.de/buch/theodor-w-adorno-minima-moralia-t-9783518012369",
+          "catalog": "https://plato.stanford.edu/entries/adorno/",
+          "readingNote": {
+            "title": "全书导读：为什么一部讨论“正确生活”的书，却故意取了反讽亚里士多德《大伦理学》的书名？",
+            "summary": "古希腊《大伦理学》（Magna Moralia）教人如何在良序城邦里培育美德与幸福；阿多诺则以《最低限度的道德》（Minima Moralia）宣告，在普遍非正义与物化的时代，哲学只能谦卑地从破碎经验里抢救“受损生活”的最后痛感。",
+            "location": "Minima Moralia: Reflexionen aus dem beschädigten Leben（GS 4:13–283）",
+            "closeReading": "全书开篇《献词》阐明为何“关于良好生活的教诲”（曾经是哲学最核心的使命）在当代已沦为学术边角料：当黑格尔宣布只有把握世界历史客观精神的宏大进程才算真实时，私人个体存在成了无关紧要的泡沫；可是在 20 世纪彻底管理化的灾难面前，宏大历史进步论彻底破产，**恰恰是被挤压萎缩、残缺不全的个人经验（“受损的生活”）反向暴露了整架社会机器的残暴真相**！全书不提供任何教你如何在坏世界里心安理得修身养性的鸡汤（那正是它严厉批判的幻觉），而是用刺痛人的锋锐文体迫使读者在日常细节里认出体制伤痕，并在第 153 节末段守住“从救赎的视点审视万物”的微弱希望。",
+            "sources": [
+              {
+                "label": "SEP · Theodor W. Adorno §3",
+                "url": "https://plato.stanford.edu/entries/adorno/"
+              },
+              {
+                "label": "Suhrkamp · Minima Moralia",
+                "url": "https://www.suhrkamp.de/buch/theodor-w-adorno-minima-moralia-t-9783518012369"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "adorno:work:minima-moralia:sec:wrong-life",
+              "kind": "chapter",
+              "name": "第 1 部 §§18, 29·“错误的生活”与“整体即虚假”",
+              "title": "《最低限度的道德》第 1 部 §§18, 29·“错误的生活”与“整体即虚假”",
+              "location": "第 1 部 §§18, 29（GS 4:42–43, 55–57）",
+              "text": "第 18 节《无家可归者的庇护所》以“如今真正的居住已不再可能”开篇：昔日资产阶级私宅沉闷压抑且早已沦为保护既得家族利益的堡垒；战后流行起来的冰冷极简功能主义公寓则像空荡兵营，随时准备被轰炸或把住户当作可互换零件塞进去；于是人们若逃进“私人田园诗”寻找温馨避风港，反而只能依靠对社会苦难闭目塞听才得以勉强成立。阿多诺据此写下二十世纪伦理学最震聋发聩的一句断语：**“在错误的生活中不可能有正确的生活”**（Es gibt kein richtiges Leben im falschen）。紧接着第 29 节《矮人与巨人》针对黑格尔《精神现象学》序言“真理即整体”完成决定性倒转：**“整体即虚假”**（Das Ganze ist das Unwahre）——在一个从经济交换到文化神经都被同一性支配锁死的封闭体系内，唯有拒斥虚假和解的零碎痛感才保有一丝真实。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/adorno/",
+              "readingNote": {
+                "title": "精读要点：彻底澄清“在错误的生活中不可能有正确的生活”的常见庸俗误读",
+                "summary": "这句话绝不是为“既然整个社会都不对，那我当个冷血混蛋或同流合污也无所谓”开绿灯；恰好相反，它苛刻地禁止任何人躲进个人道德优越感里自我感动。",
+                "location": "Minima Moralia §18 Asyl für Obdachlose (GS 4:42–43); §29 (GS 4:55–57)",
+                "closeReading": "精读 §18 与 §29 必须扭转两种流行误解：1）**不是犬儒主义免罪符**：当阿多诺在同一节写道“成为道德的一部分，就是不在自己家里感到自在”（Es gehört zur Moral, nicht bei sich selber zu Hause zu sein），他明确把无休止的自我警醒与不妥协确立为道德底线——虽然你无法靠个人买有机菜或拒绝看电视就在资本主义海洋里划出一块纯洁无罪的飞地（任何宣称“我已过上纯粹本真正确生活”的小布尔乔亚姿态都是谎言），但清醒承担这份愧疚和不安恰恰是抵制同化的唯一伦理姿态；2）**“整体即虚假”不是反黑格尔的简单口号**：它精确指认晚期现代性本身实现了某种扭曲化的“坏的整体性”——社会各领域不再有独立于交换价值的避难区，故批判只能靠“眼中沙砾”（Splitter im Auge）式片段揭破假象。",
+                "sources": [
+                  {
+                    "label": "SEP · Theodor W. Adorno §3",
+                    "url": "https://plato.stanford.edu/entries/adorno/"
+                  },
+                  {
+                    "label": "IEP · Theodor Adorno",
+                    "url": "https://iep.utm.edu/adorno/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "adorno:work:minima-moralia:sec:finale-redemption",
+              "kind": "chapter",
+              "name": "第 3 部 §153·《终曲》与“从救赎的视点审视万物”",
+              "title": "《最低限度的道德》第 3 部 §153·《终曲》与“从救赎的视点审视万物”",
+              "location": "第 3 部 §153 Zum Ende（GS 4:281–283）",
+              "text": "全书最后一节《终曲》（Zum Ende）浓缩了阿多诺哲学面临极端绝望时最惊心动魄的方法论宣告：**“在绝望面前唯一仍能担负责任的哲学，就是试图从救赎的视点（Standpunkt der Erlösung）去审视一切事物之所现。”**知识除了把救赎之光照耀在世界上而外再无其他光芒；其余一切都只停留在事后重塑、都只是技术把戏。必须制造出一种特殊的视野视角，使原本看似安稳熟悉的世界如在**弥赛亚光芒**照临之下那样显露出它每一条裂痕与扭曲——这虽在理论上要求思想与既定现实彻底拉出距离，却又是世上最容易又最难办到的事：最易，因为眼前苦难自身就迫使思想不得不发声；最难，因为思考者自己同样置身于这片受损的实在之中，任何宣称自己高高站在救赎彼岸指点江山的姿态都会瞬间化为新的谎言。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/adorno/",
+              "readingNote": {
+                "title": "精读要点：从本雅明《历史哲学论纲》到阿多诺的“无神学弥赛亚光线”",
+                "summary": "为什么无神论批判理论家阿多诺会在全书压轴一句使用“救赎”和“弥赛亚”词汇？这并不是宗教皈依，而是以极端反讽姿态保留一根揭穿现世虚幻完美的准绳。",
+                "location": "Minima Moralia §153（GS 4:281–283）",
+                "closeReading": "对照 §153 与本雅明遗作《历史哲学论纲》（阿多诺与汉娜·阿伦特曾共同全力保存传递该手稿）及《否定的辩证法》末章能读出两层极深用意：1）**拒绝正面描绘乌托邦蓝图（犹太教“禁止制造偶像”禁忌的世俗转化）**：人既然被困在异化语言与支配心理之中，拿现在这副受损头脑硬画出的“未来美好社会设计图”必定暗藏现存制度的翻版；唯一不撒谎的方式，就是借“假如被救赎的世界是可能的”那束虚拟反光，把眼前世界的伤痕、丑陋与扭曲照得无所遁形；2）**批判思维的双重悖论**：“它预设了一个即便仅离实存魔域一寸半步的立足点，然而哪怕连那微末一寸也根本不可能存在”——批判理论正是明知自身无洁净立足点却绝不肯向“实在即合理”屈服的持久张力。",
+                "sources": [
+                  {
+                    "label": "SEP · Theodor W. Adorno §3",
+                    "url": "https://plato.stanford.edu/entries/adorno/"
+                  },
+                  {
+                    "label": "Suhrkamp · Minima Moralia",
+                    "url": "https://www.suhrkamp.de/buch/theodor-w-adorno-minima-moralia-t-9783518012369"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "adorno:work:negative-dialectics",
           "title": "否定的辩证法",
-          "aliases": [],
+          "aliases": [
+            "Negative Dialektik"
+          ],
           "year": "1966",
           "maturity": "deep",
-          "description": "阿多诺哲学主著，正面清算海德格尔基础存在论与黑格尔体系哲学，在“奥斯维辛之后”重建面向具体苦难与非同一者的批判辩证法。",
-          "readingNote": null,
+          "description": "阿多诺毕生最具分量的纯哲学主著。自称旨在“以概念之力突破概念之强迫”，全书由长篇《导论》、第 1 部批判海德格尔基础存在论、第 2 部正面阐述“非同一性、客体优先性与星丛方法”，以及第 3 部三大思想史“范例”（康德自由论、黑格尔世界精神与奥斯维辛后的形而上学沉思）构成，试图把辩证法从肯定性同一闭环中彻底解放出来。",
+          "edition": "导论与三部（Part III 含三大 Models）；Suhrkamp GS 6 / stw 1706；英译 E. B. Ashton (1973)",
+          "source": "https://www.suhrkamp.de/buch/theodor-w-adorno-gesammelte-schriften-in-20-baenden-t-9783518293065",
+          "catalog": "https://plato.stanford.edu/entries/adorno/",
+          "readingNote": {
+            "title": "全书导读：为什么哲学在错过“实现自身”的时刻后，依然必须活下去？",
+            "summary": "开篇那句冷峻又滚烫的名言——“曾经显得过时的哲学之所以依然活着，是因为实现它的时刻被错过了”——既是对马克思名言的痛苦回望，也是全书展开否定辩证法的总起手式。",
+            "location": "Negative Dialektik, Vorrede & Teile I–III（GS 6:9–400）",
+            "closeReading": "全书架构精妙地与第一哲学传统背道而驰：导论开宗明义指出，马克思当年期待哲学通过无产阶级革命直接转化为改变世界的现实实践，如今由于实践在历史中被挫败耽搁，理论被迫折返自身展开严酷的自我批判；第 1 部攻击当代最红的德国本体论复兴（海德格尔），指责它用抽象空洞的“存在”重新制造伪神圣；第 2 部系统亮出阿多诺自己的方法论武器——“同一性思维 vs 非同一者”“客体优先性”与“星丛”；第 3 部则通过三个“范例”（Modelle）亲自示范如何深入康德、黑格尔体系内部实施“内在爆破”，最终收束在“奥斯维辛之后一切文化与形而上学皆成垃圾，却唯有不能停止沉思受苦的形而上学”之绝境追问。",
+            "sources": [
+              {
+                "label": "SEP · Theodor W. Adorno §5",
+                "url": "https://plato.stanford.edu/entries/adorno/"
+              },
+              {
+                "label": "Suhrkamp · GS 6 (Negative Dialektik)",
+                "url": "https://www.suhrkamp.de/buch/theodor-w-adorno-gesammelte-schriften-in-20-baenden-t-9783518293065"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "adorno:work:negative-dialectics:sec:non-identity",
               "kind": "chapter",
-              "name": "导论：同一性强制与非同一性",
-              "title": "《否定的辩证法》导论：同一性强制与非同一性",
-              "location": "导论、第2部",
-              "text": "阿多诺指出，传统概念思维总企图将杂多殊相强行压入普遍概念的同一性之中；否定的辩证法借助“星丛”方法环绕对象，不求终极闭环，而以概念反抗概念的霸权。",
+              "name": "导论与第 2 部·同一性强制、客体优先性与星丛方法",
+              "title": "《否定的辩证法》导论与第 2 部·同一性强制、客体优先性与星丛方法",
+              "location": "导论（GS 6:15–66）与第 2 部《否定的辩证法：概念与范畴》（GS 6:137–207）",
+              "text": "阿多诺直指两千年西方哲学从柏拉图到黑格尔一脉相承的致命病灶——**同一性思维**（Identitätsdenken）：所谓“下定义”或系统综合，总是强行把丰富、异质、转瞬即逝的个别事物削足适履般塞进抽象普遍概念的抽屉，将概念没抓住的一切余数贬成无足轻重的“偶然渣滓”。这种概念暴力的真正社会根源，正对应着马克思揭示的资本主义**交换原则**（Tauschprinzip）：正如货币抹掉两件商品质的区别使其强行等价，同一性思维把世界统一于主体的立法霸权。否定辩证法因此提出两点反转：其一，坚持**客体的优先性**（Vorrang des Objekts）——绝非倒退成朴素物理唯物论（认为客观物质不经任何认识就能赤裸呈现），而是揭示“即便思考者主体自身也无法摆脱物质性、肉身性与历史中介”，概念无法穷尽对象才是矛盾辩证的真正引擎；其二，以**星丛方法**（Konstellation）代替单一封闭定义——犹如天文学星座用多颗位置各异、互不吞并的恒星互相照亮一片夜空，用一组彼此张力环绕的历史概念去“以概念解锁非概念”，护卫那个顽强抗拒抹平的**非同一者**（das Nichtidentische）。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/adorno/",
+              "readingNote": {
+                "title": "精读要点：“客体优先性”不是朴素实在论，“星丛”也不是放弃严谨论证的散文拼贴",
+                "summary": "如果完全丢掉概念，哲学就变成哑巴指向或神秘直觉；阿多诺主张的恰好是“以概念自身的不自足，反抗概念的帝国主义”。",
+                "location": "Einleitung (GS 6:15–66) & Teil II (Vorrang des Objekts 184–192; Konstellation 164–168)",
+                "closeReading": "精读第 2 部要吃透三处最容易被粗浅概括的精致辨析：1）**“为什么主体是虚假的优先，而客体具有不对称的优先性？”**（GS 6:184–187）：认识论里主客相互依赖——没有主体就无从“认识”客体；但关键的不对称在于：离开思考的主体依然可以有独立存在的物质自然与客体过程，而离开客体性（离开有血有肉承受饥寒疼痛的身体载体），所谓纯粹先验主体连一秒钟都无法存在！；2）**“星丛”如何从马克斯·韦伯的“理想型”与本雅明改造而来**（GS 6:164–168）：就像打开一只复杂密码锁需要几个数字按特定组合同时落位而非靠一把万能锤砸开，星丛通过追问一件作品或社会现象周围积淀的历史概念网络，让被历史遮蔽的独特性自己浮现出来；3）**“非同一者”是否又变成了一个新的形而上学绝对本体？**阿多诺特意警告，“非同一者”不是某块在概念之外神秘发光的物自体实体，它恰恰只能在“概念宣称我已完全把握你”却遭遇对象顽强反驳与疼痛的那道裂缝里被体验到。",
+                "sources": [
+                  {
+                    "label": "SEP · Theodor W. Adorno §5",
+                    "url": "https://plato.stanford.edu/entries/adorno/"
+                  },
+                  {
+                    "label": "SEP · Georg [György] Lukács",
+                    "url": "https://plato.stanford.edu/entries/lukacs/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "adorno:work:negative-dialectics:sec:ontology-critique",
+              "kind": "chapter",
+              "name": "第 1 部·“对本体论的关系”：清算海德格尔基础存在论",
+              "title": "《否定的辩证法》第 1 部·“对本体论的关系”：清算海德格尔基础存在论",
+              "location": "第 1 部《与本体论的关系》（GS 6:67–136）",
+              "text": "全书第 1 部锋芒直指战后德国最显赫的哲学对手——海德格尔在《存在与时间》与后期转向中建构的基础存在论（亦呼应阿多诺 1964 年姊妹作《本真性的行话》）。阿多诺承认海德格尔察觉了胡塞尔主体先验主义及近代概念主义的危机，即人确实不满意实证主义把一切归结为碎片事实的“本体论需要”（ontologisches Bedürfnis）；但海德格尔的解法却是**用更隐蔽的同一性套话伪装成了超越**：海德格尔大谈“存在（Sein）既非纯精神主体又非经验存在者”，把存在彻底抽空一切具体历史、经济与社会痛苦内容后，反手将其神化为高高在上的原初命运（Seinsgeschick）。阿多诺尖锐拆穿：凡是一边声称自己无比源始具体（如“此在”“被抛性”“本真向死而在”）、一边却系统回避是什么具体社会体制造成了人们无家可归与异化的哲学，其**非历史的结构术语反而起到了为现存历史暴力涂脂抹粉的意识形态功能**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/adorno/",
+              "readingNote": {
+                "title": "精读要点：从卢卡奇“物化论”到阿多诺批海德格尔——为何历史学与社会学不能被“基础存在论”凌空超越？",
+                "summary": "海德格尔声称自己的生存论分析“在存在论上先于”一切社会学、心理学与经济学；阿多诺回击道，恰恰是“把社会历史条件剥皮抽干”这一步本身最深地打着阶级和历史印记。",
+                "location": "Teil I: Verhältnis zur Ontologie（GS 6:67–136；存在神学与时间化 104–136）",
+                "closeReading": "精读第 1 部应把握这场二十世纪德语哲学巅峰对决的实质核心：1）**针对“存在论差异”的唯物主义反问**（GS 6:104–128）：海德格尔最严厉的禁令是“绝不可把存在混同于任何存在者”；阿多诺冷峻追问——一个彻底剔除了任何具体存在者、任何特定感官物与社会关系规定性的“纯存在”，究竟还能意味着什么，除了重复“存在就是存在”这句与一切意识形态完全兼容的同义反复空壳？；2）**“历史性”（Geschichtlichkeit）竟是反历史的**（GS 6:131–136）：海德格尔把“历史性”定格为此在先天生存结构，反而让人安于把历史灾难看成存在自身派遣的宿命，忘掉压迫与剥削是可以经由人类实践改变的具体历史关系；3）学者（如 Fred Dallmayr, Iain Macdonald）亦公正评判：阿多诺某些修辞对《存在与时间》存在过度政治化归罪，但其“凡声称纯粹先于社会中介的源始性哲学皆暗含社会盲区”一击仍直中要害。",
+                "sources": [
+                  {
+                    "label": "SEP · Theodor W. Adorno §5",
+                    "url": "https://plato.stanford.edu/entries/adorno/"
+                  },
+                  {
+                    "label": "SEP · Martin Heidegger",
+                    "url": "https://plato.stanford.edu/entries/heidegger/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "adorno:work:negative-dialectics:sec:models-auschwitz",
+              "kind": "chapter",
+              "name": "第 3 部·“范例”：康德自由二律背反与“奥斯维辛之后的形而上学沉思”",
+              "title": "《否定的辩证法》第 3 部·“范例”：康德自由二律背反与“奥斯维辛之后的形而上学沉思”",
+              "location": "第 3 部《范例》I（自由，GS 6:211–294）与 III（形而上学沉思，GS 6:354–400）",
+              "text": "第 3 部以三组“范例”示范否定辩证法如何在哲学史原典裂缝中做外科手术。**范例 I《自由》**直击康德《实践理性批判》与第三二律背反的崇高幻象：康德为了守住道德责任，把纯粹自律意志高高悬置在超感性本体界，仿佛人随时能脱离因果支配自由立法；阿多诺指出，只要忽略推动人站起来抗拒暴政的那丝无法被纯推理算清的**肉身悸动与追加冲动**（das Hinzutretende，对他人流血的生理颤栗与反抗欲），康德式内在绝对自由反而容易在政治无力现实里沦为“自我惩罚的内化警察”。**范例 III《形而上学沉思》**则把“奥斯维辛之后写诗是野蛮的”早期警语彻底深化为哲学的终极追问：**“奥斯维辛之后还能再活着吗？”**阿多诺宣告一切宣称存在有目的、历史终归和解的体系神义论已在毒气室焚化炉里灰飞烟灭，唯有为人类立下一条**新的绝对命令**：调整全部思想与行动，使奥斯维辛不再重演；在此意义上，“一切文化及其后续批判全都沦为垃圾”，却正因**“恒久的痛苦犹如受刑者发出呐喊一般拥有表达自身的权利”**，哲学不能闭嘴，必须彻底转向具体肉身创伤。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/adorno/",
+              "readingNote": {
+                "title": "精读要点：从“奥斯维辛之后写诗是野蛮的”的自我修正，到“肉身化的新绝对命令”",
+                "summary": "晚年阿多诺在第 3 部亲自修正了自己 1949 年名言被过度字面化的误读：并非禁止艺术与哲学说话，而是任何文化若假装灾难没发生照常歌舞升平，才是真正的野蛮。",
+                "location": "Teil III: Freiheit (GS 6:211–294); Meditationen zur Metaphysik (GS 6:354–400, 尤 355–361)",
+                "closeReading": "精读第 3 部务必抓住两条深埋在德语学界最震撼的道德转型线索：1）**对康德“定言命令”的唯物主义翻转（GS 6:358）**：为什么阿多诺声称针对新绝对命令“试图去用逻辑推理证明它简直是暴行”（ein Frevel）？因为看见集中营孩童尸体而不容许其重演的冲动，恰恰不是靠形式普遍化推理推导出来的，它扎根于不可再还原的**肉体厌恶感与共感疼痛**（somatisches Moment）——这里深刻呼应叔本华与霍克海默对同情苦难的重视；2）**“文化是垃圾”与“痛苦的表达权利”的极度张力**：既然德国古典教养（歌德、贝多芬、康德）在历史上完全没能阻止毒气室，那么自我陶醉于“人类文化进步”就彻底破产；然则若连发声都全部闭嘴，就等于任由屠杀者赢得最终胜利，因此哲学与艺术唯有一条生路——变成永远无法愈合的历史伤口之忠实回音。",
+                "sources": [
+                  {
+                    "label": "SEP · Theodor W. Adorno §5",
+                    "url": "https://plato.stanford.edu/entries/adorno/"
+                  },
+                  {
+                    "label": "SEP · Critical Theory",
+                    "url": "https://plato.stanford.edu/entries/critical-theory/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "adorno:work:aesthetic-theory",
           "title": "美学理论",
-          "aliases": [],
+          "aliases": [
+            "Ästhetische Theorie"
+          ],
           "year": "1970",
-          "maturity": "guided",
-          "description": "二十世纪最重要的现代主义美学巨著，围绕艺术的双重性格（自律与社会事实）、自然美、丑与艺术的真理内容展开艰深辩证。",
-          "attribution": "未完遗著，身后整理出版",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "二十世纪最艰深也最宏阔的现代主义艺术哲学遗著。全书打破从开头向结尾线性推导的章节秩序，以开放“星丛—并置”结构环绕“艺术自律与社会事实的双重性格”“自然美与丑”“表象、谜团性与真理内容”展开辩证推进，将勋伯格无调性音乐与贝克特戏剧立为后奥斯维辛时代抵御全面物化的艺术典范。",
+          "attribution": "未完遗著：生前尚未完成最终定稿，1970 年由格雷特尔·阿多诺与罗尔夫·蒂德曼整理出版，并附《补遗》《未完导言草稿》与编者后记",
+          "edition": "主体十二主题节及 Paralipomena 等；Suhrkamp GS 7 / stw 2；英译 Robert Hullot-Kentor (Minnesota UP 1997)",
+          "source": "https://www.suhrkamp.de/buch/theodor-w-adorno-aesthetische-theorie-t-9783518276020",
+          "catalog": "https://plato.stanford.edu/entries/adorno/",
+          "readingNote": {
+            "title": "全书导读：为什么这部遗著特意写得“没有章节编号、围绕中心无限旋转”？",
+            "summary": "编者罗尔夫·蒂德曼揭示，阿多诺生前有意拒绝传统哲学教科书“第一原理—推论”的阶梯体例，追求一种“每一个局部段落都离中心同样近”的星丛式音乐结构。",
+            "location": "Ästhetische Theorie（GS 7:9–544；尤《编者后记》537–544）",
+            "closeReading": "全书开篇第一句便立下现代艺术的存在困境：“如今不言自明的是，关于艺术的一切已不再不言自明，既包括艺术内部，也包括它与整体的关系，甚至包括它的生存权利。”不同于康德从“旁观鉴赏者的主观无利害愉悦”出发，阿多诺坚定接过黑格尔“艺术是真理之感性显现”的衣钵，却反过来抽掉黑格尔的乐观绝对精神终点——现代艺术之所以看似晦涩古怪、充满不协和音，不是艺术背叛了民众，而是它用自身内在形式规律忠实记录了外在世界的碎裂。读本书最需把握三对张力：自律性 vs 社会事实、自然美 vs 艺术美、幻象表象 vs 真理内容。",
+            "sources": [
+              {
+                "label": "SEP · Theodor W. Adorno §4",
+                "url": "https://plato.stanford.edu/entries/adorno/"
+              },
+              {
+                "label": "Suhrkamp · Ästhetische Theorie",
+                "url": "https://www.suhrkamp.de/buch/theodor-w-adorno-aesthetische-theorie-t-9783518276020"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "adorno:work:aesthetic-theory:sec:double-character",
+              "kind": "chapter",
+              "name": "“艺术、社会、美学”与“自然美”·艺术的双重性格",
+              "title": "《美学理论》“艺术、社会、美学”与“自然美”·艺术的双重性格",
+              "location": "GS 7:9–122（Kunst, Gesellschaft, Ästhetik；Das Naturschöne）",
+              "text": "开篇即切入艺术在晚期资本主义社会最核心的辩证悖论——**双重性格**（Doppelcharakter）：艺术既彻底追求脱离商业实用与政治命令的**自律**（autonom），同时自身又是受社会劳动分工、市场机制与阶级历史塑形的**社会事实**（fait social）。阿多诺由此严厉双向批判：一方面驳斥粗陋马克思主义社会学只把艺术当作反映经济基础的被动传声筒；另一方面讽刺唯美主义把“为艺术而艺术”当作不食人间烟火的纯洁象牙塔——恰恰是历史分工解放出了看似“无用”的艺术空间，让艺术得以化身为**“社会的社会性对立面”**（die gesellschaftliche Antithesis zur Gesellschaft），靠冷峻拒绝迎合大众需求而无声揭露商品拜物教的荒谬！中间长节《自然美》则平反了自黑格尔以来遭轻蔑遗忘的自然美学：真正动人的自然之美不在于像风景明信片那样可供游客占有消费，而在于一片未遭征服的大地风景突然闪现的沉默非同一性——**艺术并不直接临摹自然物体，而是模仿自然美本身那种“仿佛还想诉说更多却欲言又止”的悬停姿态**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/adorno/",
+              "readingNote": {
+                "title": "精读要点：从“社会的社会性对立面”看为什么阿多诺偏爱“难懂的”先锋现代主义，却批评“进步口号介入文学”？",
+                "summary": "当政治标语式艺术试图用通俗感人故事直接号召反抗时，它反而早已顺从了文化工业那套“必须让每个消费者立刻看懂消费”的语言逻辑。",
+                "location": "Kunst, Gesellschaft, Ästhetik（GS 7:9–30）; Das Naturschöne（GS 7:97–122）",
+                "closeReading": "精读前段与自然美章能澄清阿多诺美学两大关键争议：1）**针对萨特与布莱希特“介入艺术”的批判**（见本卷《社会》与早年名文《介入》）：阿多诺绝不反对艺术在政治上尖锐——他热烈推崇毕加索《格尔尼卡》、卡夫卡与贝克特；但他论证，如果艺术直接借日常交际语言宣讲正确道理，世界原有的虚假语境毫无动摇，反而是看似不谈具体政治事件、把常规语法和调性秩序拆个粉碎的作品，才真正动摇了支配机制的感性根基；2）**“人工技术化的作品如何反倒拯救自然美？”**：现代艺术绝不是原始主义退回荒野，唯有动用最精细理性的形式构建（例如勋伯格十二音严密组织或保罗·克利绘画几何），作品才能从粗糙实用冲动中撕开一隙，替沉默被宰割的自然发出悲鸣。",
+                "sources": [
+                  {
+                    "label": "SEP · Theodor W. Adorno §4",
+                    "url": "https://plato.stanford.edu/entries/adorno/"
+                  },
+                  {
+                    "label": "SEP · Kant's Aesthetics and Teleology",
+                    "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "adorno:work:aesthetic-theory:sec:enigmaticalness-truth",
+              "kind": "chapter",
+              "name": "“谜团性、真理内容、形而上学”·表象、谜团与自律艺术的真理内容",
+              "title": "《美学理论》“谜团性、真理内容、形而上学”·表象、谜团与自律艺术的真理内容",
+              "location": "GS 7:154–205, 334–389（Schein und Ausdruck；Rätselhaftigkeit, Wahrheitsgehalt, Metaphysik）",
+              "text": "后半部围绕艺术认识论核心三角形展开——**表象（Schein）、谜团性（Rätselhaftigkeit）与真理内容（Wahrheitsgehalt）**。任何艺术只要还构作了一个独立感性形式，就逃不开制造虚幻“表象”的罪嫌（仿佛痛苦惨叫一旦谱成协奏曲竟然变“好听”了）；但若艺术彻底抛弃形式与表象直接混同现实物件，艺术即告消亡。于是现代主义艺术展开了一场以表象反抗表象的悲壮斗争：用刺耳不谐音撕破古典完满和谐的伪装。由此，真正伟大的作品必然呈现为令人无法一口吞咽的**谜团**——像萨缪尔·**贝克特**的戏剧《终局》或阿诺德·**勋伯格**的无调性乐章，它们既不像论文那样讲出一个现成命题，又不完全沉默，而是以冷峻的构造逼迫哲人开口解释。作品深处蕴含的**真理内容**绝非作者私下想表达的心意或教训，而是历史与社会的深层矛盾通过“形式法则”沉淀在材料内部、有待哲学批判唤醒的无言真理。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/adorno/",
+              "readingNote": {
+                "title": "精读要点：艺术为什么既“需要哲学才能说出其真理”，同时又不能被哲学摘要彻底翻译代替？",
+                "summary": "哲学批评像化学溶剂般揭示一首十二音奏鸣曲形式断裂里埋藏的历史异化，却永远无法凭哲学概念取代聆听音符本身那记颤栗的感性冲击。",
+                "location": "Rätselhaftigkeit, Wahrheitsgehalt, Metaphysik（GS 7:179–205）；Subjekt-Objekt；Kohärenz und Sinn",
+                "closeReading": "把本章“谜团性与真理内容”和《否定的辩证法》合看便见阿多诺思想最后的高峰合流：1）**非命题真理的辩护**：与把真理死死绑在陈述句“符合事实”的狭义科学观相反，阿多诺证明一首不发一言的弦乐四重奏或一幕荒诞独幕剧可以比十本社会学调查更深地说出“一个时代出了什么病”——不过它说出真理的方式不是陈述，而是靠“形式如何被迫破裂”；2）**为什么贝克特和勋伯格不是“无意义虚无主义”？**（GS 7:186–205, 370–376）：庸俗教条主义骂贝克特宣扬绝望荒诞；阿多诺恰好指出，正因贝克特把极权和消费毁掉意义后的废墟原原本本按最冷峻喜剧结构搭出来而拒不撒谎安抚观众，他的“无意义”才成为了对一个无意义世界最有力的哲学审判。",
+                "sources": [
+                  {
+                    "label": "SEP · Theodor W. Adorno §4–5",
+                    "url": "https://plato.stanford.edu/entries/adorno/"
+                  },
+                  {
+                    "label": "Suhrkamp · Ästhetische Theorie",
+                    "url": "https://www.suhrkamp.de/buch/theodor-w-adorno-aesthetische-theorie-t-9783518276020"
+                  }
+                ]
+              }
+            }
+          ]
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "althusser",
@@ -4506,26 +4911,73 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "metaphysics",
       "maturity": "deep",
-      "summary": "二十世纪最具创造力的形而上学革新者之一。德勒兹重构了一条贯穿司各脱、斯宾诺莎、莱布尼茨、休谟、尼采与柏格森的“内在性”地下脉络，在《差异与重复》中颠覆柏拉图以来的同一性表象思维，并与加塔利合著《资本主义与精神分裂》，以根茎、欲望机器与逃逸线展开对现代资本主义与主体哲学的激进批判。",
+      "summary": "二十世纪法国最具原创力的内在性形而上学家与差异哲学家。早年借休谟、尼采、柏格森与斯宾诺莎重绘反对超验等级的“地下哲学史”；在独著巅峰《差异与重复》中痛击把差异降格为同一性附庸的“表象四重铁环”与“思维教条形象”，主张存在单义性与“潜在—现实化”动态生成；随后与加塔利合著《反俄狄浦斯》《千高原》与《什么是哲学？》，将欲望正名为生产现实联结的机器，确立根茎、解域化与概念创造哲学。",
+      "scopeNote": "思想历程清楚跨越独著哲学史专论、独立形而上学建构与同费利克斯·加塔利（Félix Guattari）的集体创作三大板块：1953–1968 年先撰写休谟（1953）、《尼采与哲学》（1962）、康德（1963）、普鲁斯特（1964）、柏格森（1966）与斯宾诺莎（1968）等名著，以极具锋芒的创造性重构颠覆战后法国黑格尔主义主导格局；1968 年主博士论文《差异与重复》及次年《意义的逻辑》完成独立纯形而上学奠基；1969 年结识精神分析学家与激进社运家加塔利后，两人以“互融写作机器”模式合著《资本主义与精神分裂》两卷（1972《反俄狄浦斯》、1980《千高原》）、《卡夫卡》及收山合著《什么是哲学？》（1991）；其间德勒兹个人亦独立著有两卷本《电影》（1983/1985）、《福柯》（1986）与《褶子》（1988）。",
       "source": "https://plato.stanford.edu/entries/deleuze/",
+      "additionalSources": [
+        {
+          "label": "IEP · Gilles Deleuze",
+          "url": "https://iep.utm.edu/gilles-deleuze/"
+        },
+        {
+          "label": "SEP · Friedrich Nietzsche",
+          "url": "https://plato.stanford.edu/entries/nietzsche/"
+        },
+        {
+          "label": "SEP · Baruch Spinoza",
+          "url": "https://plato.stanford.edu/entries/spinoza/"
+        },
+        {
+          "label": "SEP · Henri Bergson",
+          "url": "https://plato.stanford.edu/entries/bergson/"
+        }
+      ],
+      "corpus": {
+        "note": "法文独著主要分见于巴黎大学出版社（PUF：《尼采与哲学》1962、《差异与重复》1968）与午夜出版社（Les Éditions de Minuit：《意义的逻辑》《电影》《福柯》《褶子》）；与加塔利全部合著（《反俄狄浦斯》1972、《千高原》1980、《什么是哲学？》1991）均由午夜出版社“批判”（Critique）丛书刊行。英译通行 Hugh Tomlinson（《尼采与哲学》Columbia UP）、Paul Patton（《差异与重复》Columbia UP 1994）、Hurley/Seem/Lane（《反俄狄浦斯》Minnesota UP 1983）、Brian Massumi（《千高原》Minnesota UP 1987）与 Tomlinson/Burchell（《什么是哲学？》Columbia UP 1994）；中文通行周颖、张宇凌、张子岳、姜宇辉、杨凯麟等译本。",
+        "references": [
+          {
+            "label": "SEP · Gilles Deleuze 主条目",
+            "url": "https://plato.stanford.edu/entries/deleuze/"
+          },
+          {
+            "label": "IEP · Gilles Deleuze",
+            "url": "https://iep.utm.edu/gilles-deleuze/"
+          },
+          {
+            "label": "Les Éditions de Minuit 官网（合著系列出版方）",
+            "url": "https://www.leseditionsdeminuit.fr/"
+          }
+        ]
+      },
+      "keywords": [
+        "存在单义性",
+        "表象四重铁环",
+        "思维教条形象",
+        "潜在与现实化",
+        "欲望生产与根茎",
+        "概念创造"
+      ],
       "featuredWorkTitles": [
+        "尼采与哲学",
         "差异与重复",
-        "千高原"
+        "反俄狄浦斯（资本主义与精神分裂第一卷）",
+        "千高原（资本主义与精神分裂第二卷）",
+        "什么是哲学？"
       ],
       "themes": [
         {
           "id": "deleuze:theme:difference-repetition",
-          "title": "纯粹差异、存在单义性与生成",
-          "guide": "西方传统习惯把差异隶属于先在的同一性与相似性；德勒兹主张存在是单义的，而“差异本身”与非机械的创造性重复才是世界不断生成的先验动力。",
+          "title": "纯粹差异、存在单义性与潜在生成",
+          "guide": "针对从柏拉图、亚里士多德到黑格尔把差异捆进“同一、对立、类比、相似”表象四重铁环并贬为负面的传统，德勒兹接续司各脱、斯宾诺莎与尼采“存在单义性”脉络，确立时间三重被动综合，以自身具有完全实在性的“潜在（virtual）”经微分强度的创造性“现实化”替代机械可能复制。",
           "workIds": [
-            "deleuze:work:difference-and-repetition",
-            "deleuze:work:nietzsche-philosophy"
+            "deleuze:work:nietzsche-philosophy",
+            "deleuze:work:difference-and-repetition"
           ]
         },
         {
           "id": "deleuze:theme:immanence-rhizome",
-          "title": "内在性平面、欲望机器与根茎思维",
-          "guide": "与加塔利合作拒斥以“匮乏”定义欲望的精神分析与树状等级思维，将欲望视为生产现实联结的“欲望机器”，以无中心、多向连通的“根茎”（rhizome）和解域化概念重写社会与思想地图。",
+          "title": "欲望机器、根茎制图与解域化",
+          "guide": "与加塔利联手粉碎精神分析把欲望贬低为“永远追逐缺失客体之匮乏”并囚禁在俄狄浦斯核心家庭舞台的教条，提出直接耦合社会生产的“欲望机器”，进而在《千高原》以非中心、多向互联的“根茎”、游牧战争机器、平滑/条纹空间及谨慎打造“无器官身体”重写社会政治哲学。",
           "workIds": [
             "deleuze:work:anti-oedipus",
             "deleuze:work:thousand-plateaus"
@@ -4533,82 +4985,487 @@ window.philosophyAtlasData = {
         },
         {
           "id": "deleuze:theme:concept-creation",
-          "title": "哲学作为概念创造",
-          "guide": "哲学既非静观永恒理念，也非纯粹语言反思，而是在内在性平面上针对真实问题创造新概念的实践活动。",
+          "title": "破除思维教条与哲学作为概念创造",
+          "guide": "早在《差异与重复》第 3 章已批判预设“人人天然好求真理、常识保证官能和谐再认”的“思维教条形象”，主张真正思考被迫始于与异质符号的暴烈“遭遇”；晚年合著《什么是哲学？》正面立宗：在混沌之上，哲学专司在内在性平面创造“概念”，区别于科学的参照“函项”与艺术的“感觉块”。",
           "workIds": [
+            "deleuze:work:difference-and-repetition",
             "deleuze:work:what-is-philosophy"
           ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "deleuze:theme:difference-repetition",
+          "to": "deleuze:theme:immanence-rhizome",
+          "label": "政治社会化",
+          "note": "五月风暴与结识加塔利后，纯粹差异单义性与内在性形而上学离开学院讲台，直接注入精神分裂分析、资本主义公理批判与游牧装配。"
+        },
+        {
+          "from": "deleuze:theme:difference-repetition",
+          "to": "deleuze:theme:concept-creation",
+          "label": "方法提纯",
+          "note": "先以《差异与重复》第 3 章拆解被动识别现成物的“思维教条形象”，晚年遂提纯为《什么是哲学？》的概念创造论与混沌三分架构。"
+        },
+        {
+          "from": "deleuze:theme:immanence-rhizome",
+          "to": "deleuze:theme:concept-creation",
+          "label": "平面收束",
+          "note": "《千高原》跨越地质、语言与战争机器的纵横装配实验，在《什么是哲学？》收束为严格限定在“内在性平面”而不坠回超验权威的思想法度。"
         }
       ],
       "works": [
         {
           "id": "deleuze:work:nietzsche-philosophy",
           "title": "尼采与哲学",
-          "aliases": [],
+          "aliases": [
+            "Nietzsche et la philosophie",
+            "Nietzsche and Philosophy"
+          ],
           "year": "1962",
-          "maturity": "guided",
-          "description": "重塑法国尼采复兴的经典解读，以主动/反动力量的谱系、权力意志与肯定性永恒轮回正面对决黑格尔否定辩证法。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "二十世纪战后彻底改变欧洲尼采研究风貌的里程碑著作。全书五章紧扣“主动力量 vs 反动力量”“权力意志的差异发生学”与“作为选择机器的永恒轮回”，将尼采塑造成反叛黑格尔否定辩证法与基督教怨恨心理的肯定性哲学大师。",
+          "edition": "五章及结论（PUF 1962）；英译 Hugh Tomlinson (Columbia UP 1983)",
+          "source": "https://plato.stanford.edu/entries/deleuze/",
+          "catalog": "https://plato.stanford.edu/entries/nietzsche/",
+          "readingNote": {
+            "title": "全书导读：为什么德勒兹说尼采《道德的谱系》的真正头号死敌既不是基督徒也不是边沁，而是黑格尔？",
+            "summary": "在 1960 年代被科耶夫与萨特式黑格尔主义统御的巴黎讲坛，德勒兹借重塑尼采，向“靠矛盾、否定与劳动苦痛推动历史和解”的辩证法发起了决定性反叛。",
+            "location": "Nietzsche et la philosophie, Chs. 1–5（PUF 1962）",
+            "closeReading": "全书构筑了极其严整而犀利的尼采概念体系：第 1 章《悲剧》拒斥辩证法的否定苦役（黑格尔的奴隶需要否定主人才能痛苦自我扬弃，尼采的高贵者却从自身丰盈差异出发直接肯定自身！）；第 2 章《主动与反动》区分力量量的差异与质的支配关系，彻底洗刷权力意志被庸俗曲解为“争夺政治强权”；第 3 章《批判》提出超越康德“假批判”（康德只批判了认识错误，却从不怀疑真理与道德本身为何值钱）的“价值创造新形象”；第 4–5 章剖析怨恨与良知谴责的反动胜利，最终以非同一性的**永恒轮回**淘汰一切虚无被动之物。",
+            "sources": [
+              {
+                "label": "SEP · Gilles Deleuze §2",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              },
+              {
+                "label": "SEP · Friedrich Nietzsche",
+                "url": "https://plato.stanford.edu/entries/nietzsche/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "deleuze:work:nietzsche-philosophy:sec:active-reactive",
+              "kind": "chapter",
+              "name": "第 1–2 章·主动与反动力量、权力意志及反黑格尔辩证法",
+              "title": "《尼采与哲学》第 1–2 章·主动与反动力量、权力意志及反黑格尔辩证法",
+              "location": "Ch. 1: Le tragique & Ch. 2: Actif et réactif",
+              "text": "德勒兹开篇将尼采彻底从纳粹庸俗暴力诠释中解救出来，以**力（force）与意志（will）**为核心铸造新的价值谱系学：一切事物与现象都不是孤立僵死实体，而是某种力量占据支配并赋予意义（sense）的结果。力量由此分出**主动力量**（积极外向创造、越过界限发挥潜能）与**反动力量**（依附反应、算计自保、限制阻挡主动性）。而核心术语**权力意志**（volonté de puissance）绝非粗鲁的“弱肉强食或抢劫他人认可的欲望”（那是反动的奴隶想象！），它恰恰是力量之间彼此差异化并决定力之**肯定（affirmative）或否定（negative）**特质的“内在发生要素”！据此第 1–2 章剑指黑格尔：黑格尔辩证法之所以彻底沦为反动意识形态，是因为它把一切生命创造力压缩进“先是否定他者、再痛苦否定之否定”的苦奴劳役循环——而尼采的狄俄尼索斯哲学从纯然差异与嬉戏掷骰开始，**否定不再是创造之父，而仅仅是肯定之愉悦伴随出的附带影踪**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/deleuze/",
+              "readingNote": {
+                "title": "精读要点：什么是“力变成反动（becoming-reactive）”？为什么劣等人没有变成强人却能战胜高贵者？",
+                "summary": "反动力量根本不需要“在力量数值上打败主动力量”——它只需巧妙地切断主动力量所能施展的条件，使主动力量反身转回折磨自己（这便是“内疚/内化良心”的由来）！",
+                "location": "Ch. 1（Against the Dialectic）& Ch. 2（The Becoming-Reactive of Forces; Will to Power）",
+                "closeReading": "精读第 1–2 章须紧紧盯住德勒兹极具穿透力的区分：1）**“主奴辩证法”的尼采式颠覆**：在黑格尔《精神现象学》里，主人只顾现成享受而懒惰僵化，奴隶通过畏死劳动终于获得真正自由；德勒兹反讽道，那分明是用奴隶价值观编造的故事！一个强壮者之所以会“屈服”，并不是因为弱者突然变强了，而是弱者靠“把强壮施展判定为道德罪恶”（见《道德的谱系》猛禽羔羊寓言）让主动力量自己产生羞愧自我阉割；2）**“权力意志绝不渴望权力”**（Ch. 2）：德勒兹特别提醒读尼采切忌把“Wille zur Macht”错译成“把权力当作追求目标的渴望”，在尼采语汇里权力意志就是**赠予与创造价值**的丰盈原则——把权力当作虚荣目标的，恰恰是渴望受人承认的小市民与政客（反动代表）。",
+                "sources": [
+                  {
+                    "label": "SEP · Gilles Deleuze §2",
+                    "url": "https://plato.stanford.edu/entries/deleuze/"
+                  },
+                  {
+                    "label": "SEP · Friedrich Nietzsche",
+                    "url": "https://plato.stanford.edu/entries/nietzsche/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deleuze:work:nietzsche-philosophy:sec:eternal-return-overman",
+              "kind": "chapter",
+              "name": "第 2、5 章·作为“选择机”的永恒轮回与超越人",
+              "title": "《尼采与哲学》第 2、5 章·作为“选择机”的永恒轮回与超越人",
+              "location": "Ch. 2 §5 & Ch. 5: Le surhomme : contre la dialectique",
+              "text": "本书对尼采最令人拍案叫绝的重塑在于彻底推翻“永恒轮回是同一件旧事原封不动机械重演一万遍”的宇宙论老调。德勒兹指出，如果永恒轮回真的让卑鄙的庸众、怨恨的祭司和虚无痛苦也无限重演，那查拉图斯特拉只会感到窒息作呕！恰恰相反，作为**生成自身的存在**，**永恒轮回是一架严酷的伦理与本体论离心“选择机器”**（une pensée sélective）：在第一轮选择里，唯有那些你真心敢意愿其“无限次重临”的积极行动才经得住考验，一切“算了吧、忍忍、怨恨、假装一半”的反动念头当场在意愿面前崩碎；在更深层的第二轮本体选择里，真正**轮回的只有差异、创造、积极肯定的生成（devenir）本身**——一切依赖固定同一性、反动否定力量与“末人”虚无主义的东西都在轮回离心力中一去不复返！正是由这双重肯定筛选，才孕育出打破旧人类否定循环的“超人”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/deleuze/",
+              "readingNote": {
+                "title": "精读要点：从“同一者绝不轮回”如何一步跃向六年后《差异与重复》的核心命题？",
+                "summary": "读完第 5 章立刻豁然开朗：在德勒兹这里，尼采的“永恒轮回”其实就是后来《差异与重复》第 2 章“时间的第三重综合”——唯一不断重复的，偏偏只能是绝对的“差异与新异”。",
+                "location": "Ch. 2 §5（First Aspect）& Ch. 5（Second Selective Synthesis; Overman vs Dialectics）",
+                "closeReading": "把这一节当作通向《差异与重复》的直通桥梁极为清晰：1）**“不要把永恒轮回读成古代斯多亚循环宇宙周期”**：古代宇宙论说“一万年后苏格拉底还会原封不动再喝一次毒芹汁”；德勒兹依据尼采“生成即存在”指出，宇宙根本不存在凝固不变的同一“存在状态”可以原样重复，真正永恒回归的是生成分化本身（“重复的不是同一，而是差异本身”）；2）**为何与黑格尔“否定之否定”彻底诀别？**传统辩证法哪怕不断向前走，每一步都在保存旧否定痕迹中搞折中调和；永恒轮回却要求彻底把“否定自身加以否定并清出存在舞台”（反动消亡），留下的只有彻底纯净的肯定创造（直接预告了《反俄狄浦斯》的肯定欲望生产）。",
+                "sources": [
+                  {
+                    "label": "SEP · Gilles Deleuze §2",
+                    "url": "https://plato.stanford.edu/entries/deleuze/"
+                  },
+                  {
+                    "label": "SEP · Friedrich Nietzsche",
+                    "url": "https://plato.stanford.edu/entries/nietzsche/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "deleuze:work:difference-and-repetition",
           "title": "差异与重复",
-          "aliases": [],
+          "aliases": [
+            "Différence et répétition",
+            "Difference and Repetition"
+          ],
           "year": "1968",
           "maturity": "deep",
-          "description": "德勒兹核心形而上学巨著，批判古典“表象的四重铁环”，提出时间的三重综合、潜在性（virtual）与现实化生成哲学。",
-          "readingNote": null,
+          "description": "德勒兹独立完成的最宏伟形而上学代表作（主博士论文），公认为二十世纪下半叶最重要、也最具体系野心的欧陆纯哲学巨著。全书由导论、五章及结论构成，从批判亚里士多德至黑格尔压制差异的“表象四重铁环”出发，重塑“存在单义性”形而上学、时间三重被动综合、“思维的教条形象”批判以及“潜在（virtual）—现实化（actualization）”微分强度动力学。",
+          "edition": "导论、五章与结论（PUF 1968）；英译 Paul Patton (Columbia UP 1994)",
+          "source": "https://plato.stanford.edu/entries/deleuze/",
+          "catalog": "https://iep.utm.edu/gilles-deleuze/",
+          "readingNote": {
+            "title": "全书导读：一部敢在后形而上学时代公然宣称自己是“纯粹形而上学”的奇书",
+            "summary": "当海德格尔宣布“形而上学已经终结”、分析哲学忙着拆解语言命题时，德勒兹却昂然宣告：我们需要的不是抛弃形而上学，而是造一座不再膜拜静止同一性、而由“纯差异与创造性重复”支撑的全新形而上学！",
+            "location": "Différence et répétition, Introduction, Chs. I–V & Conclusion（PUF 1968）",
+            "closeReading": "全书五章堪称环环相扣的形而上学交响曲：第 1 章《差异本身》正面攻破古典哲学用“大类属下的小种差”和黑格尔“无限矛盾”囚禁差异的笼子，请出司各脱、斯宾诺莎、尼采立起“存在单义性”；第 2 章《自为的重复》借休谟、柏格森与尼采构建“习惯—纯记忆—空时间/永恒轮回”三重被动时间综合，证明主体不过是时间在肉体和精神中折叠的被动效果；第 3 章《思维的形象》掀起认识论革命，列举八大教条公设拆穿“常识与再认模型”；第 4 章《差异的理念综合》借微积分微分关系与生物学发生论立起全书核心——实在而不现实的“潜在问题场”；第 5 章《感性的非对称综合》最终证明强度（intensity）才是驱动一切现实质性与广延空间生成的隐藏发动机。",
+            "sources": [
+              {
+                "label": "SEP · Gilles Deleuze §3",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              },
+              {
+                "label": "IEP · Gilles Deleuze",
+                "url": "https://iep.utm.edu/gilles-deleuze/"
+              }
+            ]
+          },
           "sections": [
+            {
+              "id": "deleuze:work:difference-and-repetition:sec:univocity-difference",
+              "kind": "chapter",
+              "name": "导论与第 1 章·存在单义性与“表象的四重铁环”",
+              "title": "《差异与重复》导论与第 1 章·存在单义性与“表象的四重铁环”",
+              "location": "Introduction & Ch. I: La différence en elle-même（PUF pp. 1–95）",
+              "text": "第 1 章破题追问“怎样才能不去借用任何先在的相同东西，而直接思考**差异本身**？”。自柏拉图和亚里士多德以来，西方主流“有机表象”与“无限表象”（黑格尔、莱布尼茨）一向把差异降格为次等附庸——差异总是“在同一个大概念属内部两个事物之间的不同”，死死套在**表象的四重铁环**（quadruple carcan de la représentation）内：**（1）概念的同一性**（$A=A$）；**（2）谓词的对立性**（非此即彼）；**（3）判断的类比性**（存在按等级比例分予上帝与万物）；**（4）知觉的相似性**。为了击碎这四重枷锁，德勒兹极其大胆地接续了一条贯穿中世纪到现代的激进地下谱系——**存在单义性**（univocité de l'être）：从约翰·邓斯·**司各脱**首次敢于宣告“存在以完全同一、中立的意义应用于上帝与一切受造物”（反击托马斯·阿奎那的存在类比等级制），经**斯宾诺莎**将万物一并拉平为单一实体（神即自然）的内在样态表现，直达**尼采**在永恒轮回中大翻转——不再是“同一之物归来”，而是**“存在只用同一个声音言说一切差异者，存在本身就是不断分异的生成”**！",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/deleuze/",
+              "readingNote": {
+                "title": "精读要点：“存在是单义的”难道不是在说“万物全都一模一样、毫无差别”吗？",
+                "summary": "恰好相反！阿奎那之所以要用等级“存在类比”，正是为了锁死造物主与微小事物之间绝对不可跨越的秩序阶梯；德勒兹说“存在声音完全平等均一”，意在解放万物不再听命于外在等级模版而自由分化！",
+                "location": "Ch. I（尤其 pp. 35–60: 表象四重铁环与司各脱—斯宾诺莎—尼采单义性三阶段）",
+                "closeReading": "精读第 1 章必须准确理解德勒兹如何区分**“单义性”（univocity）**与**“类比”（analogy）**：1）在亚里士多德与阿奎那那里，因为“存在（Being）”本身不是一个统一的最高属概念，存在只能靠类比勉强把实体与偶性、上帝与蚂蚁连成上下有序的金字塔（这正是“同一性支配差异”的根源）；2）司各脱用单义性在逻辑上放平了“存在”概念，却为了避开泛神论只敢说单义性是“中立抽象概念”；斯宾诺莎进一步将其改造成实在的内在表现实体，但似乎还有点把样态系在实体身上；唯有德勒兹把单义性推到最后一步（第 1 章末尾名言）——**把实体彻底交给样态去旋转**，也就是说，单义的“存在”说的不再是静止不动的大整体，而正是一切各自独一无二的奇异性（singularities）同等充分地爆发出来！",
+                "sources": [
+                  {
+                    "label": "SEP · Gilles Deleuze §3.1",
+                    "url": "https://plato.stanford.edu/entries/deleuze/"
+                  },
+                  {
+                    "label": "SEP · John Duns Scotus",
+                    "url": "https://plato.stanford.edu/entries/duns-scotus/"
+                  }
+                ]
+              }
+            },
             {
               "id": "deleuze:work:difference-and-repetition:sec:image-of-thought",
               "kind": "chapter",
-              "name": "思维的教条形象与差异本身",
+              "name": "第 2–3 章·时间的三重被动综合与“思维的教条形象”",
               "title": "《差异与重复》思维的教条形象与差异本身",
-              "location": "第1、3章",
-              "text": "德勒兹剖析传统哲学默认“人人自然热爱真理、常识保证官能和谐”的教条预设，论证真正的思考并非识别已知事物，而是在与异质事物的“遭遇”中被迫开启的创造。",
+              "location": "Ch. II: La répétition pour elle-même & Ch. III: L'image de la pensée（PUF pp. 96–217）",
+              "text": "第 2 章借休谟、柏格森与康德重构**时间的三重被动综合**：（1）**习惯（Habitus）**是有机体在无意识中“收缩”反复流逝的独立瞬间而形成的活的当下；（2）**纯记忆（Mnemosyne）**是与每个当下同时并存的整座“潜在过去”锥体；（3）借助康德“我思”遭时间空形式撕裂为被动感受的自我与主动思维主体，迎来彻底炸毁既往秩序与同一自我的**第三综合（将来/永恒轮回）**——只让纯粹新异与差异通过。第 3 章随即将认识论积弊一网打尽，解剖阻碍真正创造的**思维的教条形象**（八大预设）：传统哲学总傲慢默认“思想者本性善良天生热爱真理”（cogitatio natura universalis）、假定视觉记忆想象理性各大官能由“常识/良知”（sens commun / bon sens）自动协调一致，并把“认出面前这正是桌子而非蜡烛”的平庸**再认模型**（récognition）供奉为思考典范！德勒兹疾呼：真正配称为思考的东西绝不是从常识起跑去认出旧货或做老师布置好的现成习题——**思考总是在感性与异质“符号”（signe）撞个正着、被暴力震撼得失魂落魄的一场“遭遇”（rencontre）中才被迫开始的！**",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/deleuze/",
+              "readingNote": {
+                "title": "精读要点：“不要做个只会填现成答案的乖学生！”——德勒兹对“真理 vs 问题（Problem）”的根本翻转",
+                "summary": "如果老师早已规定好了唯一可争论的问题框框、学生只是去判断“对或错”，那么最根本的意识形态驯化早已在“立问题”的那一步悄然完成了。",
+                "location": "Ch. II（三综合 PUF 96–128）& Ch. III（八大教条公设 PUF 169–217）",
+                "closeReading": "精读第 2–3 章最要抓住两条改变当代思想方法论的利刃：1）**“愚蠢（bêtise）比‘搞错计算’（erreur）危险一万倍”**（Ch. III, pp. 195–200）：古典笛卡尔派害怕“误判”（比如算错 `7+5=13`），结果教出来的哲学全去盯着“如何少犯低级事实错误”；德勒兹尖锐指出，真正可怕的不是算错账，而是把平庸、残忍、琐碎无聊的废话当成天经地义崇高命题去认真分析的“先验愚蠢”！；2）**“问题不是暂时的主观无知，而是存在本身的客观结构”**（第 6–7 公设）：传统教科书把问题想象成写完题目等待命题答案擦掉的临时梯子；对德勒兹而言，每一种生命、社会困境或艺术难题都是一组内在微分张力构成的真实“问题（Problem）”，哪怕解出一万个具体特例，问题本身依然作为孕育更多新解答的潜在源泉永存不灭。",
+                "sources": [
+                  {
+                    "label": "SEP · Gilles Deleuze §3.2–3.3",
+                    "url": "https://plato.stanford.edu/entries/deleuze/"
+                  },
+                  {
+                    "label": "SEP · Henri Bergson",
+                    "url": "https://plato.stanford.edu/entries/bergson/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deleuze:work:difference-and-repetition:sec:virtual-actual",
+              "kind": "chapter",
+              "name": "第 4–5 章·“潜在（Virtual）”与“现实化（Actualization）”动力学",
+              "title": "《差异与重复》第 4–5 章·“潜在”与“现实化”动力学",
+              "location": "Ch. IV: Synthèse idéelle de la différence & Ch. V（PUF pp. 218–335）",
+              "text": "第 4–5 章完成了德勒兹形而上学最精严、也最常遭“虚拟现实（VR）”流行词误读的核心建构——严格区隔**“可能的 vs 实在的”（possible/real）**与**“潜在的 vs 现实的”（virtual/actual）**两对范畴！传统的“可能—实在”模型彻头彻尾是惰性的：**“可能”早已把最终事物的一切模样细节全写死在蓝图里，唯独缺了一点“存在”（就像口袋里假想的一百块钱），所谓“实现（realization）”无非靠“相似复制”外加“淘汰多余可能（限制）”把模版盖章变成现实**——里面一丝真正创造都没有！反之，德勒兹（取法柏格森与微分数学）宣告：**“潜在（the virtual）绝不缺乏任何实在性！它作为由纯微分关系（$dx/dy$）和奇点构成的‘理念（Idée）’，本身就已经 100% 是完全实在的（réel sans être actuel）”**。当胚胎从单细胞分化出神经与骨骼、当一门语言演化出新方言时，这一步叫**现实化（actualisation）**——现实化绝不是死板抄写潜在蓝图，而是一次跨越**强度（intensity，Ch. V）**差异落差的真正**分异（differenciation）与创造发明**：现实结果跟孕育它的潜在结构之间毫无表面“相似性”可言！",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/deleuze/",
+              "readingNote": {
+                "title": "精读要点：彻底分清“differentiation（分化/微分化，字母 t）”与“differenciation（现实分异，字母 c）”",
+                "summary": "德勒兹在第 4 章特意借一个拼写字母区分整个发生机制的两半：潜在理念自身内部是不同张力的“微分化”（t），而在时空里长出血肉器官则是向外界裂开的“分异”（c）。",
+                "location": "Ch. IV（潜在/实在 pp. 269–276；t vs c 拼写区分 p. 269）；Ch. V（强度、剧场化 pp. 286–335）",
+                "closeReading": "精读第 4–5 章可彻底破除两大流行误读：1）**“virtual”绝不是电脑模拟的假象（Virtual Reality）！**英汉翻译常把 virtual 翻成“虚拟”，极易让人以为德勒兹在谈飘渺的电子幻影；恰恰相反，德勒兹的“潜在”是构成实在物体得以生成并拥有变迁潜能的**最硬核深层实在**（正如基因分化场与热力学势能梯度虽然肉眼看不到像桌椅那样现成，却是决定一切现成器官何以长成的实在场）；2）**为什么第 5 章非要诉诸“强度（intensity）”与“剧场化（dramatization）”？**如果只停留在平铺直叙的数学理念关系，潜在怎么可能自己动起来变成活的动物或社会制度？全靠不同密度、温度、压强与张力构成的**非对称强度差**在时空里拉扯，像无声导演般把抽象微分问题“戏剧化”成看得见摸得着的物质质感。",
+                "sources": [
+                  {
+                    "label": "SEP · Gilles Deleuze §3.4",
+                    "url": "https://plato.stanford.edu/entries/deleuze/"
+                  },
+                  {
+                    "label": "IEP · Gilles Deleuze",
+                    "url": "https://iep.utm.edu/gilles-deleuze/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "deleuze:work:anti-oedipus",
           "title": "反俄狄浦斯（资本主义与精神分裂第一卷）",
-          "aliases": [],
+          "aliases": [
+            "L'Anti-Œdipe",
+            "Anti-Oedipus",
+            "反俄狄浦斯"
+          ],
           "year": "1972",
-          "maturity": "guided",
-          "description": "以“精神分裂分析”批判弗洛伊德主义把欲望囚禁在核心家庭俄狄浦斯三角中，剖析资本主义解域化与再域化的双重动力。",
-          "attribution": "与费利克斯·加塔利合著",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "1968 年五月风暴震撼后诞生的惊世哲学—社会政治奇书（《资本主义与精神分裂》第一卷），一经出版在法国知识界激起轩然大波（福柯亲作英译本序称其为“非法的反法西斯生活导言”）。全书四章以“精神分裂分析”（schizoanalysis）迎战弗洛伊德与拉康精神分析及正统结构主义马克思主义，把欲望从核心家庭“爸爸—妈妈—我”剧场里彻底解放进宏阔社会历史生产。",
+          "attribution": "与费利克斯·加塔利（Félix Guattari）合著",
+          "edition": "四章（Minuit 1972）；英译 Robert Hurley, Mark Seem & Helen R. Lane (Minnesota UP 1983)",
+          "source": "https://www.leseditionsdeminuit.fr/",
+          "catalog": "https://plato.stanford.edu/entries/deleuze/",
+          "readingNote": {
+            "title": "全书导读：为什么一场针对精神病学“俄狄浦斯情结”的批判，书名主标题却叫“资本主义与精神分裂”？",
+            "summary": "德勒兹与加塔利最颠覆性的论题在于：精神分析绝不只是一门无辜的临床医疗科学，而是资本主义社会把无穷奔涌的欲望重新塞回狭窄核心家庭监狱里驯服自责的精密警察装置。",
+            "location": "L'Anti-Œdipe, Chs. 1–4（Minuit 1972）",
+            "closeReading": "全书四章结构堪称“由微观机器向宏观世界史螺旋爆破”：第 1 章破天荒立起**“欲望机器”（machines désirantes）**模型与“无器官身体”（引自阿尔托），彻底拆穿柏拉图和拉康所谓“人之所以欲望是因为心里欠缺了不可得的对象”的匮乏论；第 2 章借斯宾诺莎和临床材料清算弗洛伊德与拉康如何强行把一切社会痛苦（阶级、殖民、战争）还原为“你渴望母亲并惧怕父亲阉割”；第 3 章铺开堪称人类学壮举的“普遍历史三大社会机器”——原始领土刻写、野蛮专制超编码与资本主义流解码公理；第 4 章则勾勒革命性“精神分裂分析”实践指南，警示革命者不要在打倒国家的同时不知不觉在自己内心造出“微观法西斯主义”。",
+            "sources": [
+              {
+                "label": "SEP · Gilles Deleuze §4",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              },
+              {
+                "label": "IEP · Gilles Deleuze",
+                "url": "https://iep.utm.edu/gilles-deleuze/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "deleuze:work:anti-oedipus:sec:desiring-production",
+              "kind": "chapter",
+              "name": "第 1–2 章·欲望作为现实生产（而非匮乏）与反俄狄浦斯批判",
+              "title": "《反俄狄浦斯》第 1–2 章·欲望作为现实生产与精神分裂分析",
+              "location": "Ch. 1: Les machines désirantes & Ch. 2: Psychanalyse et familialisme",
+              "text": "开篇即挑战从柏拉图《会饮篇》直至弗洛伊德、拉康两千年来对欲望最根深蒂固的诅咒——**“匮乏（manque）假说”**：仿佛欲望永远源于内里缺少某个完美失去的对象（母体、阳具、大他者），只能靠幻想做白日梦演悲剧去弥补空洞！德勒兹与加塔利针锋相对提出**欲望生产**（production désirante）：欲望从不“缺乏”任何东西，相反，像器官与流体相互耦合（嘴接乳房、树根接雨水、工人的手指接车床），**欲望本身就是直接耦合在现实社会与自然机器中不断制造新联结的真实生产力**！第 2 章据此清算精神分析的**“家庭主义（familialisme）”暴力**：当一位病人在妄想中吐露出警察、黑人殖民、工厂压迫与纳粹屠杀的痛苦时，正统分析师却总摆出深奥微笑打断道：“这些全都是你父亲权威的象征替身！”——精神分析借“俄狄浦斯三角（爸—妈—我）”把宏大社会政治压迫强行关进狭小的卧室，令人在内疚顺从中屈服。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/deleuze/",
+              "readingNote": {
+                "title": "精读要点：什么是“无器官身体”（Body without Organs）？它不是在鼓励自残狂欢或赞美真实精神分裂症痛苦！",
+                "summary": "两位作者再三警示：真正的临床精神分裂症患者被困在崩溃痛苦中极其脆弱，“分裂过程”与被禁锢在医院里的“临床精神分裂病态”绝不可混为一谈。",
+                "location": "Ch. 1（Machines désirantes & Corps sans organes）& Ch. 2（批判拉康匮乏能指）",
+                "closeReading": "精读第 1–2 章务必打破两大极易被贴标签的流行误读：1）**对拉康（Lacan）的复杂吸收与背叛**：《反俄狄浦斯》高度称赞拉康在《文集》发明了不隶属于单一主体的“部分对象”（objet a）与能指流动，却批评拉康派终究又通过“父之名”与“象征界绝望匮乏”把欲望拉回了宗教般的悲剧禁欲循环；2）**“无器官身体”（BwO）并不是没有肉体器官的僵尸**：它的敌对靶子不是肉身器官本身，而是指那种把身体硬性固化成“嘴只能吃喝说话、手只能做苦工、所有部分都要听命于统一有机中心指挥”的**“有机体专制组织（organism）”**——就像在生产机器顺滑运转时突然卡住并重新洗牌的零度表面，它拒绝被僵化功能彻底绑死，为新联结腾出空间。",
+                "sources": [
+                  {
+                    "label": "SEP · Gilles Deleuze §4",
+                    "url": "https://plato.stanford.edu/entries/deleuze/"
+                  },
+                  {
+                    "label": "SEP · Sigmund Freud",
+                    "url": "https://plato.stanford.edu/entries/freud/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deleuze:work:anti-oedipus:sec:capitalism-axiomatic",
+              "kind": "chapter",
+              "name": "第 3–4 章·三种社会机器、解域化与资本主义公理体系",
+              "title": "《反俄狄浦斯》第 3–4 章·三种社会机器、解域化与资本主义公理体系",
+              "location": "Ch. 3: Sauvages, barbares, civilisés & Ch. 4: Introduction à la schizoanalyse",
+              "text": "第 3 章接续马克思与尼采《道德的谱系》，挥笔绘就宏大“社会编码史”来回答一个困扰批判理论的总难题：**“人们为什么有时甚至会渴望自己受奴役，仿佛是为了自己的受压迫而战斗（借斯宾诺莎之问）？”**历史并非依循唯一线性进步，而是先后展现为三种**社会机器**对大地（socius）欲望流的编码与截流：（1）**原始领土机器**通过残酷纹身割礼直接在肉体上铭刻血缘与债的集体编码；（2）**野蛮专制机器**借高踞顶端的专制君王（法老/皇帝）超编码统一抽税，垄断一切意义；（3）唯有**资本主义**是一场史无前例的**解码与解域化（déterritorialisation）风暴**——它撕碎了一切神圣封建身份、家族血缘与土地归属，只剩下一无所有的自由劳动力流与赤裸货币流在市场里相撞！然则资本主义为何既如此自由狂飙又没有当场散架？因为资本同时借助不依赖固定神圣意义的**公理体系（axiomatique）**，冷酷地把刚解码的欲望重新**再域化（reterritorialisation）**回私人财产利润、国家警察机器与充满内疚的俄狄浦斯核心家庭牢笼之中！",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/deleuze/",
+              "readingNote": {
+                "title": "精读要点：从马克思“一切坚固的东西都烟消云散了”到“资本主义自身就是精神分裂的绝对极限（又拼命压制自己的极限）”",
+                "summary": "资本主义并不靠编织古老宗教神话来骗人；相反，它最擅长的恰恰是拆光旧传统、每遇到新反抗（如环保、酷儿或朋克文化）就迅速加一条新盈利公理将其吸纳收编。",
+                "location": "Ch. 3（原始编码、专制超编码与资本主义解码公理）& Ch. 4（精神分裂分析任务）",
+                "closeReading": "精读第 3–4 章能看见德勒兹与加塔利如何巧妙升级马克思历史唯物主义：1）**“为什么只有到了资本主义社会，才终于诞生了一套与旧意识形态信仰无关的‘公理机器’？”**传统帝国最怕老百姓不再信奉天地君亲师；而现代资本主义对任何道德信仰都持犬儒态度，只要你用钱购买、出卖自由劳动力、遵守纯粹数量等价交换公式就行，遇到新危机随时添一条金融监管或商业消费公理补丁即告摆平；2）**“彻底解码与法西斯陷阱的危险”**：书中第 4 章在著名处并未鼓吹盲目加快社会崩溃（后世某些“加速主义”极易断章取义），他们清醒警示解域化一旦失控绝不自动导向自由解放，极易引爆极权民族国家暴力“再域化”（即法西斯主义！），因此必须耐心区分“创造性逃逸线”与“毁灭性崩溃”。",
+                "sources": [
+                  {
+                    "label": "SEP · Gilles Deleuze §4",
+                    "url": "https://plato.stanford.edu/entries/deleuze/"
+                  },
+                  {
+                    "label": "SEP · Karl Marx",
+                    "url": "https://plato.stanford.edu/entries/marx/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "deleuze:work:thousand-plateaus",
           "title": "千高原（资本主义与精神分裂第二卷）",
           "aliases": [
+            "Mille plateaux",
+            "A Thousand Plateaus",
             "千高原"
           ],
           "year": "1980",
-          "maturity": "guided",
-          "description": "以非线性“高原”结构编排的跨学科奇书，提出根茎、无器官身体、游牧战争机器与平滑/条纹空间等核心概念。",
-          "attribution": "与费利克斯·加塔利合著",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "二十世纪跨学科哲学与空间政治学的奇绝高峰，共由 15 个各自标以历史日期的“高原”（plateaus）交织而成（鼓励读者不按线性从头读到尾、如听一张可任意跳轨的唱片般穿行其间）。从开篇“根茎”方法论宣言与“如何打造无器官身体”，纵横地质层、语言指令词、生成—动物、叠韵、游牧战争机器直到平滑/条纹空间，全景展开差异内在性的宇宙制图。",
+          "attribution": "与费利克斯·加塔利（Félix Guattari）合著",
+          "edition": "十五个“高原”（Minuit 1980）；英译 Brian Massumi (Minnesota UP 1987)",
+          "source": "https://www.leseditionsdeminuit.fr/",
+          "catalog": "https://iep.utm.edu/gilles-deleuze/",
+          "readingNote": {
+            "title": "全书导读：为什么放弃“第 1 章—第 15 章”线形体系，而选用人类学家贝特森的“高原”体例？",
+            "summary": "传统写作和哲学推演总追逐一个走向“高潮爆点与最终综合结尾”的直线戏剧结构；“高原”则是一片自足持续震颤、却始终向周边其他高原与外部现实保持千百个接口的强度场域。",
+            "location": "Mille plateaux, Plateaus 1–15（Minuit 1980）",
+            "closeReading": "对照第一卷《反俄狄浦斯》侧重“砸碎精神分析与资本主义俄狄浦斯笼子”的激烈攻击姿态，八年后的《千高原》显得更为深邃庞大而慎思：1）不再把欲望机器只用来批判社会和心理，而是建立一套包容岩石地质分化、鸟鸣领地（叠韵）、语言指令词、草原游牧部落和数学拓扑的“装配（agencement）宇宙制图学”；2）全书反复发出极其老练的政治与存在警告（尤其在高原 6、9 与 14 结尾）——无论是推崇“根茎”“无器官身体”“平滑空间”还是“战争机器”，它们**全都不自带天然道德纯洁免死金牌**！平滑空间随时可以被纳粹帝国或跨国海运资本反过来利用，狂飙的逃逸线随时可能撞向自我毁灭的黑洞。",
+            "sources": [
+              {
+                "label": "SEP · Gilles Deleuze §4",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              },
+              {
+                "label": "Les Éditions de Minuit 官网",
+                "url": "https://www.leseditionsdeminuit.fr/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "deleuze:work:thousand-plateaus:sec:rhizome-assemblage",
+              "kind": "chapter",
+              "name": "高原 1 与 6·“根茎”六原则与谨慎打造无器官身体",
+              "title": "《千高原》高原 1 与 6·“根茎”六原则与谨慎打造无器官身体",
+              "location": "Plateau 1: Introduction: Rhizome & Plateau 6: 28 novembre 1947: Comment se faire un corps sans organes?",
+              "text": "开篇高原 1 立下颠覆西方两千年知识谱系模型的**根茎（rhizome）**宣言：从笛卡尔知识大树、乔姆斯基生成语法树到政府科层图，传统体系一律遵循中心主干与二进制层层二分叉（**树状模型 arborescence**）。反之，犹如地下蔓生的姜块、兰花与黄蜂相互跨物种共生联结、或野草从中间而非顶端冒出，**根茎**依循六大原则运作：任意两点互联、异质性拼接、非依附“一”之纯粹**多元体（multiplicity）**、非意指断裂（在任何处被斩断立刻沿新线重长）、**地图绘制（cartography）而非死板描摹（decalcomania）**。继而高原 6 以惊人的审慎提出打造**“无器官身体”**的实验艺术：千万不要像吸毒过量者或狂热自毁者那样一夜之间拿铁锤彻底砸烂自己身上所有的生命、意义与主体地层（那样只会生出空虚身体、法西斯癌变身体乃至直接死亡！），而应当驻扎在地层边界，留下一小块安稳的存身之地做精细、审慎的微调解域。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/deleuze/",
+              "readingNote": {
+                "title": "精读要点：从“兰花与黄蜂”到“警惕把根茎神圣化为绝对好、树状绝对坏”",
+                "summary": "两位作者在本节亲口打破教条：“根茎里面同样会长出树状权力疙瘩，树状根须深处也会突然迸出根茎枝蔓；一切都是动态装配之间的争夺。”",
+                "location": "Plateau 1（六原则；兰花黄蜂互生成）& Plateau 6（空洞/癌变/完全无器官身体三区分）",
+                "closeReading": "把高原 1 与高原 6 合并精读最能修正网络时代对“去中心化根茎”的幼稚浪漫化想象：1）**“地图 vs 摹本（tracing）”的认识论锋芒**：精神分析或结构主义总是先拿画好的既成“摹本”（比如固定诊断表）去套活生生的人，只许人走入早画死的小道；“地图”则完全朝真实试验敞开，有千百个自由入口、随时随遇修改地形；2）**高原 6 对“彻底摧毁一切结构”的严厉制止**（Massumi p. 161）：“你得留下足够多的有机体使它天天能重新破晓，留一点温和的意指与主体化使你能回应占优势的现实，而不是莽撞一刀切断所有保护地层！”——这是德勒兹与加塔利最具实践智慧的一页。",
+                "sources": [
+                  {
+                    "label": "SEP · Gilles Deleuze §4",
+                    "url": "https://plato.stanford.edu/entries/deleuze/"
+                  },
+                  {
+                    "label": "IEP · Gilles Deleuze",
+                    "url": "https://iep.utm.edu/gilles-deleuze/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deleuze:work:thousand-plateaus:sec:nomad-deterritorialization",
+              "kind": "chapter",
+              "name": "高原 12 与 14·游牧战争机器、国家捕获及平滑/条纹空间",
+              "title": "《千高原》高原 12 与 14·游牧战争机器、国家捕获及平滑/条纹空间",
+              "location": "Plateau 12: Traité de nomadologie — La machine de guerre & Plateau 14: Le lisse et le strié",
+              "text": "高原 12 借人类学家皮埃尔·克拉斯特等材料重塑国家起源哲学：与霍布斯—黑格尔把“国家”视作人类理性天生归宿截然相反，游牧民族及其创造力在存在论上**外在于国家装置**（appareil d'État）。由此提出最易被字面误解的**战争机器（machine de guerre）**：它的原初目的**根本不是屠杀流血打仗**，而是像草原骑手、科学先锋或艺术突变体那样凭**逃逸线**打破既定封锁并开辟空间！（“军事化战争”反而是国家装置为了强行**捕获（capture）**、驯服并垄断游牧战争机器之后，才变质出来的结果！）。紧接高原 14 以**平滑空间（l'espace lisse）**对比**条纹空间（l'espace strié）**：如同无边大洋、草原沙丘与手工毡毯（每一纤维非经纬垂直编织而任意交错延展），游牧者在**平滑空间**中凭风向质感与强度节点分布前行；而国家则借经纬度网格、户籍税收与正规经纬织布，将世界强行切割为可测量征税的**条纹空间**——同时提醒，切勿忘记“平滑空间绝不能单独自动拯救我们”（诸如跨国投机金融海洋与潜艇核威慑也正在完美利用平滑空间！）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/deleuze/",
+              "readingNote": {
+                "title": "精读要点：永远以高原 14 的结尾警句自省——“千万别以为平滑空间就足以拯救我们”",
+                "summary": "德勒兹哲学里没有任何一把万能的浪漫钥匙：平滑可与条纹相互转化，重要的永远是人在这组张力中如何具体开辟生命而非制造战争毁灭。",
+                "location": "Plateau 12（游牧学公理与命题）; Plateau 14（织布 vs 毡毯、航海、分形数学与末句警示）",
+                "closeReading": "精读这两座极具空间哲学魄力的高原时，抓住三个最精微的区分便不会迷路：1）**“移居者（migrant）”vs“游牧者（nomad）”**（Plateau 12）：移居者是从 A 点赶去更好 B 点定居，行程只是两点之间的临时过渡；游牧者却哪怕几乎待在原地不动也依然处于漫游之中——点从属于轨迹（chemin），路径永远没有被私有围墙占满；2）**解域化的相对与绝对**：有消极相对解域化（离开农村进工厂挨剥削）、积极相对解域化，还有在艺术和思想发明中不以毁灭自身为代价创造新大地的积极绝对解域化；3）**平滑/条纹空间的双向互渗**（Plateau 14 末尾，Massumi p. 500）：当代资本主义极度精明，不再只搞死板官僚条纹管控，更主动创造出全球无疆界“平滑”供应链与算法空间来做精细捕获。",
+                "sources": [
+                  {
+                    "label": "SEP · Gilles Deleuze §4",
+                    "url": "https://plato.stanford.edu/entries/deleuze/"
+                  },
+                  {
+                    "label": "IEP · Gilles Deleuze",
+                    "url": "https://iep.utm.edu/gilles-deleuze/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "deleuze:work:what-is-philosophy",
           "title": "什么是哲学？",
-          "aliases": [],
+          "aliases": [
+            "Qu'est-ce que la philosophie?",
+            "What Is Philosophy?"
+          ],
           "year": "1991",
-          "maturity": "guided",
-          "description": "晚年清晰界定哲学（创造概念）、科学（建构函数）与艺术（塑造感觉块）三种直面混沌的创造性思维方式。",
-          "attribution": "与费利克斯·加塔利合著",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "德勒兹与加塔利两位思想伙伴生命晚年最后的总结性合著（1991）。面对分析哲学逻辑语义简化、现象学生活世界退缩以及营销公关时代对“概念”词的滥用，全书用导论与两部七章清晰划出哲学（概念）、科学（函项）与艺术（感觉块）各自迎战混沌的三重疆界与创造尊严。",
+          "attribution": "与费利克斯·加塔利（Félix Guattari）合著",
+          "edition": "导论与两部七章（Minuit 1991）；英译 Hugh Tomlinson & Graham Burchell (Columbia UP 1994)",
+          "source": "https://www.leseditionsdeminuit.fr/",
+          "catalog": "https://plato.stanford.edu/entries/deleuze/",
+          "readingNote": {
+            "title": "全书导读：为什么德勒兹与加塔利说“只有到了晚年才能问出《什么是哲学？》”——并且断然反击现代营销学对“概念”的盗用？",
+            "summary": "当广告公司和商学院天天吹嘘自己“推销一款手机概念、创造新商业理念”时，哲学必须严厉收回并保卫“概念创造”这一古老而严谨的技艺。",
+            "location": "Qu'est-ce que la philosophie?, Introduction & Chs. 1–7（Minuit 1991）",
+            "closeReading": "本书文字清澈得令人惊讶，堪称步入德勒兹整个复杂宇宙的最佳总导游图：开篇《导论》一口否决掉把哲学等同于“沉思永恒理念（柏拉图主义）”“主观意识自我反思（笛卡尔/胡塞尔）”或“平等找共识沟通（暗指罗尔斯与哈贝马斯讨论俱乐部）”的三大流行定义——如果只为了在晚餐桌上和平讨论共识，根本不需要哲人！真正能证明哲学不可取代的唯一定义是：**哲学是以严格规则创造概念的学科**。全书第 1 部随后剖析围绕概念运作的三位一体要素：概念（Ch. 1）、内在性平面（Ch. 2）与概念人物（Ch. 3），并在第 4 章开创“地理哲学”探讨为何偏偏在古希腊城邦友谊争胜条件下爆发出内在性平面；第 2 部则一反“哲学傲居诸科学之上充当裁判女皇”的旧幻梦，将哲学与科学（Ch. 5）、逻辑（Ch. 6）与艺术（Ch. 7）平起平坐地置为人类抗击混沌的三大并行创造性思想。",
+            "sources": [
+              {
+                "label": "SEP · Gilles Deleuze §5",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              },
+              {
+                "label": "Les Éditions de Minuit 官网",
+                "url": "https://www.leseditionsdeminuit.fr/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "deleuze:work:what-is-philosophy:sec:concept-plane",
+              "kind": "chapter",
+              "name": "第 1 部第 1–4 章·创造概念、内在性平面与概念人物",
+              "title": "《什么是哲学？》第 1 部第 1–4 章·创造概念、内在性平面与概念人物",
+              "location": "Part I, Chs. 1–4（Minuit pp. 21–108）",
+              "text": "第 1–4 章完整立起“哲学究竟怎样干活”的三元架构。其一，**概念（concept）**绝不是用来归类的抽象共相标签（如“红”或“椅子”），而是为了回应生活中迫切真实问题（比如笛卡尔“他人是否只是自动化机械？”引发的“他人概念”）而将几个异质成分强行粘合在一起的**不可分整体**——如笛卡尔我思就包含怀疑、思维与存在三成分的连续跨越。其二，概念只能移动在哲学家铺开的**内在性平面（plan d'immanence）**之上（Ch. 2）：平面本身不是概念，而是先于概念、像草原或沙漠般托起概念运动而不肯再向天外或“纯主体”借用任何**超验权威（transcendence）**的开放地平线（**斯宾诺莎堪称“哲学家中的基督”**，只因唯独他铺设出毫无一丝超验污染的最纯净内在性平面！）。其三，必须有活生生的**概念人物（personnages conceptuels）**在平面上代哲人奔走思考（Ch. 3）：不是柏拉图或尼采这几个生物学公民，而是苏格拉底、白痴（Idiot）、狄俄尼索斯与查拉图斯特拉，这些人物姿态本身直接规定了概念运动的方向与节奏。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/deleuze/",
+              "readingNote": {
+                "title": "精读要点：既然每个哲学家都自己“创造概念”，这岂不等于人人都可胡说八道？究竟靠什么检验概念好坏？",
+                "summary": "哲学绝对不是天马行空的诗意散文——概念受制于严苛的“内在一致性（endo-consistency）”、所应对的真实问题分量，以及是否真能开辟一条不被超验宗教或犬儒常识封死的生成通道。",
+                "location": "Part I Chs. 1–4（概念成分与桥梁 21–37；内在性平面与超验幻觉 38–60；概念人物 60–81；地理哲学 82–108）",
+                "closeReading": "精读第 1 部必须紧扣德勒兹反驳“相对主义任意性”与区分“哲学史 vs 哲学创造”的两大亮点：1）**“为什么不能随心所欲编造一个词就算概念？”**：正如柏拉图的“理念”、莱布尼茨的“单子”或康德的“先验统觉”，每一个伟大概念都在“自身内部成分紧扣在一起（内一致性）”与“和同平面其他相邻概念架桥互通（外一致性）”的双重严密约束中铸成；更重要的是，倘若某个哲学家悄悄把一个更高超验主宰（如“大写的上帝”或“唯一不变自然理性”）重新插回平面上方，平面瞬间崩裂生出“内在性幻觉”；2）**地理哲学与民主批判**（Ch. 4）：不仅阐述古希腊港口商贸自由结社如何催生出彼此平等争锋、不拜神王而拜道理的内在性平面，更冷酷提醒当代民主社会绝不要自我陶醉于“市场意见即真理”——真正刺激哲学家继续创造概念的，恰恰是面对今天平庸大众意见与消费愚昧时那份“因耻于身为当代人”而爆发出的反时代创造力！",
+                "sources": [
+                  {
+                    "label": "SEP · Gilles Deleuze §5",
+                    "url": "https://plato.stanford.edu/entries/deleuze/"
+                  },
+                  {
+                    "label": "SEP · Baruch Spinoza",
+                    "url": "https://plato.stanford.edu/entries/spinoza/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "deleuze:work:what-is-philosophy:sec:science-art-chaos",
+              "kind": "chapter",
+              "name": "第 2 部第 5–7 章·哲学概念、科学函项与艺术感觉块的混沌三分",
+              "title": "《什么是哲学？》第 2 部第 5–7 章·哲学概念、科学函项与艺术感觉块的混沌三分",
+              "location": "Part II, Chs. 5–7（Minuit pp. 111–206）",
+              "text": "第 2 部划定思想应对**混沌（chaos）**（一切确定性瞬间诞生又瞬间湮灭的无限速度深渊）的三条平权路径，彻底废除了“哲学站在科学和艺术头上指手画脚”的旧等级制：**（1）哲学**铺设**内在性平面**，保留混沌中的无限速度去凝结出表达纯粹**“事件（événement）”**的**概念**；**（2）科学**（Ch. 5–6）毫不贪恋无限，反而主动给混沌安上“刹车减慢器”——在**参照平面（plan de référence）**上划定坐标系与极限常数（如光速 $c$ 或绝对零度），创造出精准测量实在事态（states of affairs）的**函项（fonctifs / functions）**；而试图把哲学简化为逻辑命题检验（逻辑实证主义）不过是对科学函项的拙劣模仿（Ch. 6）；**（3）艺术**（Ch. 7）则在**构作平面（plan de composition）**上借颜料、石头与声波把脆弱流动的感受铸成能脱离作者私生活长久挺立的**感觉块（bloc de sensations）**——由非个人化的**知觉域（percepts）**与跨主体的**情动域（affects）**凝铸而成（如莫奈画出的并非私人眼睛记忆里的睡莲，而是一片能独自震撼百代观者的纯光色知觉存在）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/deleuze/",
+              "readingNote": {
+                "title": "精读要点：从“知觉（perception）vs 知觉域（percept）”与“情感（affection）vs 情动域（affect）”看艺术为何高于“表达个人情绪”",
+                "summary": "好小说与好画作从来不是艺术家个人日记伤春悲秋的自我倾诉；真正的艺术要把画室里的肉身情绪提炼成即便作者早已化作尘土，依然能在画框与书页里独自挺立几百年的感觉纪念碑。",
+                "location": "Part II Chs. 5–7（科学函项 111–127；逻辑前景反驳 128–153；艺术感觉块 154–188；结论混沌与大脑 189–206）",
+                "closeReading": "精读第 2 部最应铭记三处对跨学科交流极其清醒的防混界线：1）**坚决反对用哲学术语去“居高临下解释”或贬低科学**（Ch. 5）：德勒兹与加塔利由衷礼赞科学函项在减速冻结世界、确立精确坐标系上的不可取代伟大创造，只批驳把“哲学概念”当成二流科学逻辑命题的还原妄想（Ch. 6 直指弗雷格与罗素逻辑主义混淆概念与命题函数）；2）**“知觉域与情动域不是我脑中的感觉”**（Ch. 7）：正如塞尚画圣维克多山不是“塞尚此刻心情好不好”，而是在颜料画布上造出一种在没有人类观看者时也仿佛在震颤的“风与山的非人生成”；3）全书终章《从混沌到大脑》将三者的脑神经物理根基并置并收束全篇：“人民尚未在场”——思想永远向尚未诞生的新主体敞开呼唤。",
+                "sources": [
+                  {
+                    "label": "SEP · Gilles Deleuze §5",
+                    "url": "https://plato.stanford.edu/entries/deleuze/"
+                  },
+                  {
+                    "label": "IEP · Gilles Deleuze",
+                    "url": "https://iep.utm.edu/gilles-deleuze/"
+                  }
+                ]
+              }
+            }
+          ]
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "democritus",
@@ -4686,26 +5543,76 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "language",
       "maturity": "deep",
-      "summary": "解构主义哲学创始人。德里达在精读柏拉图、卢梭、胡塞尔、索绪尔与海德格尔的过程中，揭示西方哲学传统潜藏的“逻各斯中心主义”与“语音中心主义”偏见——总是把在场、口语和本源置于书写与延异之上；通过“延异”（différance）与细密解构阅读，他瓦解二元等级秩序，并在晚期转向正义、好客与幽灵学的伦理政治思考。",
+      "summary": "解构哲学创始人，二十世纪欧陆思想最具穿透力的文本细读大师。1967 年他连出《声音与现象》《论文字学》《书写与差异》三部震撼性著作，揭破西方哲学潜藏的“在场形而上学”与“语音中心主义”偏见——借解剖胡塞尔“自言自听”、索绪尔符号差异与卢梭“危险替补”，证明本源在场早已依赖痕迹与“延异”（différance）运作；晚期在《法律之力》与《马克思的幽灵》转入伦理政治追问，严辨可解构的实在法律与不可解构的“正义”、幽灵学及好客。",
+      "scopeNote": "思想脉络从早年深耕胡塞尔现象学出发（1954 硕士论文研究胡塞尔发生问题，1962 长篇导论并翻译胡塞尔《几何学的起源》），1967 年迎来哲学史罕见的“爆发年”，同一年推出《声音与现象》（PUF）、《论文字学》（Minuit）与《书写与差异》（Seuil）三部曲，奠定解构全盘基础；1970–1980 年代借《哲学边缘》（收 1968 年《延异》讲演与 1972 年《签名 事件 语境》引发与约翰·塞尔交锋）、《播撒》《丧钟》与《明信片》不断在哲学与文学边界推进踪迹与可引述性分析；1990 年代以后鲜明聚焦正义、法律、馈赠、宽恕、好客与政治传承，代表作为 1989/1994《法律之力》与 1993 年《马克思的幽灵》（Galilée），生后另有海量讲演录正系统结集出版。",
       "source": "https://plato.stanford.edu/entries/derrida/",
+      "additionalSources": [
+        {
+          "label": "IEP · Jacques Derrida",
+          "url": "https://iep.utm.edu/jacques-derrida/"
+        },
+        {
+          "label": "SEP · Postmodernism",
+          "url": "https://plato.stanford.edu/entries/postmodernism/"
+        },
+        {
+          "label": "SEP · Edmund Husserl",
+          "url": "https://plato.stanford.edu/entries/husserl/"
+        },
+        {
+          "label": "SEP · Emmanuel Levinas",
+          "url": "https://plato.stanford.edu/entries/levinas/"
+        }
+      ],
+      "corpus": {
+        "note": "1967 年奠基三部曲分属巴黎三大出版社：《声音与现象》（La Voix et le phénomène，PUF，Épiméthée 丛书）；《论文字学》（De la grammatologie，Les Éditions de Minuit，Critique 丛书）；《书写与差异》（L'Écriture et la différence，Éditions du Seuil，Tel Quel 丛书）；晚期代表作《马克思的幽灵》（Spectres de Marx，1993）与《法律之力》（Force de loi，1994 法文初单行本，原为 1989 年纽约卡多佐法学院演讲）均由 Éditions Galilée 刊行。英译分别由 David B. Allison / Leonard Lawlor（《声音与现象》）、Gayatri C. Spivak（《论文字学》Johns Hopkins UP）、Alan Bass（《书写与差异》Chicago UP）与 Peggy Kamuf（《马克思的幽灵》Routledge）执笔；中文通行方向鸿、汪堂家、张宁、何佩群等译本。",
+        "references": [
+          {
+            "label": "SEP · Jacques Derrida 主条目",
+            "url": "https://plato.stanford.edu/entries/derrida/"
+          },
+          {
+            "label": "IEP · Jacques Derrida",
+            "url": "https://iep.utm.edu/jacques-derrida/"
+          },
+          {
+            "label": "Les Éditions de Minuit 官网（《论文字学》出版方）",
+            "url": "https://www.leseditionsdeminuit.fr/"
+          },
+          {
+            "label": "Éditions du Seuil 官网（《书写与差异》出版方）",
+            "url": "https://www.seuil.com/"
+          }
+        ]
+      },
+      "keywords": [
+        "解构",
+        "在场形而上学",
+        "延异",
+        "危险的替补",
+        "文本之外别无他物",
+        "法律与正义"
+      ],
       "featuredWorkTitles": [
+        "声音与现象",
         "论文字学",
-        "书写与差异"
+        "书写与差异",
+        "马克思的幽灵"
       ],
       "themes": [
         {
           "id": "derrida:theme:logocentrism",
-          "title": "解构逻各斯与语音中心主义",
-          "guide": "西方哲学从柏拉图《斐德罗》到索绪尔，惯将口语视为直接贴近心灵真理的“在场”，把书写贬低为次生衍生物；德里达揭示所谓本源在场早已依赖“替补”与书写痕迹的运作。",
+          "title": "解构在场形而上学与语音中心主义",
+          "guide": "从柏拉图、卢梭、胡塞尔到索绪尔，西方哲学暗中把口语声音供奉为紧贴纯粹意识与真理本源的“绝对在场”，而将外在文字贬为次生危险的复制品；德里达借细读胡塞尔“自言自听”内的时间滞留裂隙与卢梭“替补”矛盾，证实一切所谓原初在场早已依赖书写痕迹方能成全。",
           "workIds": [
-            "derrida:work:grammatology",
-            "derrida:work:speech-and-phenomena"
+            "derrida:work:speech-and-phenomena",
+            "derrida:work:grammatology"
           ]
         },
         {
           "id": "derrida:theme:differance",
-          "title": "延异、踪迹与文本互涉",
-          "guide": "创造既含空间“差异”又含时间“延宕”的“延异”（différance）一词，说明意义永不会抵达最终自足的“先验所指”，而是不断在符号踪迹的无穷推延与语境改写中生成。",
+          "title": "延异、原初踪迹与文本互涉",
+          "guide": "借造字“延异”（différance，以静默字母 a 兼含空间差异与时间延宕），打破能指必须稳稳锚定在某个自足“先验所指”的封闭结构神话；彻底澄清“文本之外别无他物”（il n'y a pas de hors-texte）绝非否认物理现实的文字唯心论，而是指出没有跳过语境与差异网络即可直达的绝对无中介本源。",
           "workIds": [
             "derrida:work:grammatology",
             "derrida:work:writing-and-difference"
@@ -4713,68 +5620,399 @@ window.philosophyAtlasData = {
         },
         {
           "id": "derrida:theme:justice-hospitality",
-          "title": "不可解构的正义、幽灵与好客",
-          "guide": "晚期明确驳斥把解构等同于虚无主义的误解：法律条文总可被解构与修改，但回应具体他者的“正义”、无条件好客与面向未来的“即将到来的民主”恰恰构成了不可解构的伦理召唤。",
+          "title": "不可解构的正义、幽灵与好客伦理",
+          "guide": "从早期评列维纳斯揭示不可避免的“暴力经济”开始，至晚期正面击碎“解构等于虚无主义”的流俗诽谤：历史建制的“实在法律”因其暴力奠基与普遍条文始终可解构并必须改革，然而回应单一具体他者的“正义”、无条件好客与非教条弥赛亚性的“即将到来的民主”恰恰不可解构。",
           "workIds": [
+            "derrida:work:writing-and-difference",
             "derrida:work:specters-of-marx"
           ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "derrida:theme:logocentrism",
+          "to": "derrida:theme:differance",
+          "label": "内在反转",
+          "note": "深入拆解胡塞尔自我意识在场与索绪尔口语优先论后，必然被迫直面比在场/缺席二元对立更原初的动力机制——即同时产生空间间隔与时间推延的“延异”与原初踪迹。"
+        },
+        {
+          "from": "derrida:theme:differance",
+          "to": "derrida:theme:justice-hospitality",
+          "label": "伦理政治开启",
+          "note": "正因任何概念、宪章和历史当下都无法封闭为圆满自足的绝对在场，系统缝隙才永远向未知的将来、亡灵的嘱托与绝异的他者敞开正义召唤。"
+        },
+        {
+          "from": "derrida:theme:logocentrism",
+          "to": "derrida:theme:justice-hospitality",
+          "label": "破除相对主义诬陷",
+          "note": "攻击在场形而上学绝不等于取消一切判断责任；恰恰是拆除法条与强权体制借“神圣天然在场”自封绝对正义的护身符，才使批判性正义成为可能。"
         }
       ],
       "works": [
         {
           "id": "derrida:work:speech-and-phenomena",
           "title": "声音与现象",
-          "aliases": [],
+          "aliases": [
+            "La Voix et le phénomène",
+            "Speech and Phenomena"
+          ],
           "year": "1967",
-          "maturity": "guided",
-          "description": "深入解剖胡塞尔《逻辑研究》中的指号与表达区分，揭示“自我听见自己说话”的纯粹在场幻象已内含时间延异与他者裂隙。",
-          "readingNote": null,
-          "sections": []
-        },
-        {
-          "id": "derrida:work:writing-and-difference",
-          "title": "书写与差异",
-          "aliases": [],
-          "year": "1967",
-          "maturity": "guided",
-          "description": "收录《人文科学话语中的结构、符号与游戏》等奠基名篇，宣告超越经典结构主义中心概念的“自由游戏”视角。",
-          "source": "https://lacanianworksexchange.net/wp-content/uploads/2023/05/19661019DerridaStruc.PDF.pdf",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "德里达自认在哲学论证上最为严密凝练的 1967 年成名作（副题《胡塞尔现象学中的符号问题导论》）。全书七章紧盯胡塞尔《逻辑研究》第一研究与《内时间意识现象学》，通过剖析“表达 vs 指号”区分及“自言自听”内在声音之谜，直接攻入现象学最自豪的“先验纯粹自我在场”心脏地带。",
+          "edition": "导论与七章（PUF 1967）；英译 David B. Allison (Northwestern UP 1973) / Leonard Lawlor (2011)",
+          "source": "https://plato.stanford.edu/entries/derrida/",
+          "catalog": "https://plato.stanford.edu/entries/husserl/",
+          "readingNote": {
+            "title": "全书导读：为什么德里达专挑最严谨的反心理主义大师胡塞尔下手，而非去挑一个容易打的稻草人？",
+            "summary": "胡塞尔毕生倾尽全力要把逻辑客观真理从经验杂染中提纯出来；倘若连严密到极致胡塞尔现象学都守不住“纯净内在自我在场”，整个在场形而上学便已从最高壁垒处自行瓦解。",
+            "location": "La Voix et le phénomène, Introduction & Chs. 1–7（PUF 1967）",
+            "closeReading": "全书堪称一部微观精准的哲学手术刀：开篇（Ch. 1–4）盯住胡塞尔《逻辑研究》第一研究最关键的一刀——他为了将纯粹理念意义救出经验心理和物理传播泥淖，把“符号”一分为二，宣称唯独“表达”（Ausdruck）载有透明理念意义，并在一个人关起门来自言自语“孤独心灵生活”里根本无需任何外在“指号”（Anzeige）！德里达随即将《逻辑研究》与《内时间意识现象学》对质（Ch. 5–7）：（1）一切表达只要是符号就必须可重复（ideal iterability），而可重复意味着即便说话者死了不在场依然能读，即已包含外在指号结构；（2）最要命的是，在胡塞尔自己描述“活生生的当下”时，他被迫承认“此刻”必须与刚逝去的“滞留”（retention）交织才能被听见——非在场早已潜伏在自我听见自己声音的核心里！",
+            "sources": [
+              {
+                "label": "SEP · Jacques Derrida §2–3",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              },
+              {
+                "label": "SEP · Edmund Husserl",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "derrida:work:speech-and-phenomena:sec:expression-indication",
+              "kind": "chapter",
+              "name": "第 1–4 章·《逻辑研究》“表达”与“指号”二分的失守",
+              "title": "《声音与现象》第 1–4 章·《逻辑研究》“表达”与“指号”二分的失守",
+              "location": "Chs. 1–4（PUF 1967:1–66；重点 Chs. 2–4 对《逻辑研究》Inv. I §§1–10 的剖析）",
+              "text": "胡塞尔《逻辑研究》第一研究开宗明义将符号（Zeichen）一分为二：**表达**（Ausdruck，真正携带客观逻辑涵义与意指行为的语言表达式）与**指号**（Anzeige，仅在经验联想上提示另一未知物的外在记号——如火星运河或人际开口交谈时发声器官、表情动作向外人“指示”内心念头）。为替纯粹现象学划出一片绝不受时空、肉体与他者遮蔽的洁净地盘，胡塞尔必须把交流与指号全部悬搁出去，主张退回**“孤独心灵生活”**（im einsamen Seelenleben）：当我在心里默默对自己想“我在这里”时，我无需像指着天空告诉路人那样给自己发送经验“指示”，意义仿佛瞬间直接呈现在自身意识面前！德里达第 2–4 章敏锐反击：**语言之所以是语言，根本依赖符号的“可重复性/理念同一性”**——“我”或“红色”这词之所以能指称意义，必须即使在我不在场、死了之后依然能被他人重复使用；因此指号与表达原初交织（Verflechtung），所谓纯粹前交流的内心独白恰恰是虚构还原出来的幻影。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/derrida/",
+              "readingNote": {
+                "title": "精读要点：从“我在孤独心里不必跟自己沟通”拆解“自我认识早已被可重复书写结构穿透”",
+                "summary": "在胡塞尔眼里，“表达”只有摆脱“向外部传递”的通信包袱才能成为纯粹哲学理念；德里达却指出，若一个词不能跨越缺席与死亡反复运作，它连自己心里都讲不通！",
+                "location": "Chs. 1–4（表达/指号二分、孤独心灵生活 §8 与《哲学边缘·签名 事件 语境》遥相呼应）",
+                "closeReading": "细读前四章最要捕捉德里达如何用“以子之矛攻子之盾”式内在解构（而非粗暴从外部否定胡塞尔）：1）**反心理主义与“理念性”的 paradox**：德里达完全赞赏胡塞尔《导论》用“理念同一性”击溃心理主义——三角形概念不因张三头脑里闪过的模糊图像而改变；但悖论在于，胡塞尔为了挽救客观理念性，竟诉诸只能在“彻底可重复、哪怕作者缺席或死去依然有效”的符号系统里才成立的结构，这恰好正是**原初书写（archi-écriture）**的特征！；2）**“我”（Ich）作为极端的示明证明**（Ch. 7 预先埋线）：当你写出“我活着”时，即便说话者此刻已死去百年，这句话在语法和理念上依然完全合法可读——“我”的本质自始便预设着我的缺席与可死亡性。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Derrida §3",
+                    "url": "https://plato.stanford.edu/entries/derrida/"
+                  },
+                  {
+                    "label": "SEP · Edmund Husserl",
+                    "url": "https://plato.stanford.edu/entries/husserl/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "derrida:work:speech-and-phenomena:sec:voice-presence",
+              "kind": "chapter",
+              "name": "第 5–7 章·“自言自听”的纯粹在场幻象与时间延异之裂",
+              "title": "《声音与现象》第 5–7 章·“自言自听”的纯粹在场幻象与时间延异之裂",
+              "location": "Ch. 5: Le signe et le clin d'œil; Ch. 6: La voix qui garde le silence; Ch. 7（PUF pp. 67–117）",
+              "text": "为什么全西方哲学从苏格拉底到胡塞尔都近乎着魔般迷信声音（phōnē）高于一切书写？第 6 章揭示那桩隐秘的现象学魔术——**“自言自听”（s'entendre-parler / hearing-oneself-speak）**的绝对邻近效应：当我亲手在纸上写字或用眼神看一座雕塑时，物体立刻脱离我的肉身掉进外部空间，带有延迟与物质障碍；唯独当我开口（哪怕只在大脑里无声发声）“自己听自己说话”时，声波物质似乎在发出的刹那即刻消散融化，说话者与倾听者之间毫无任何空间间隙，仿佛灵魂得以**直接、零延迟地“自我在场”**（auto-affection）！然而第 5 章紧扣胡塞尔自己的《内时间意识现象学》予以致命一击：即便在“瞬间当下”（Augenblick / blink of an eye）的自我倾听之中，声音也绝不可能是一个几何零点！为了听懂一个音节、甚至为了感觉到“我此刻正在听自己”，当前瞬间（Urimpression）必须先天依赖**滞留**（retention——把“刚才已经不在了的过去”当作**踪迹**折进“现在”内部）与**前摄**（protention）！非在场与时间间隔（即**延异 différance**）自始便劈开了自我在场的心脏。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/derrida/",
+              "readingNote": {
+                "title": "精读要点：什么是“原初替补”（supplément d'origine）与“自我触发（auto-affection）”的内部裂隙？",
+                "summary": "不是先有一颗圆满自足的灵魂自我，然后才偶然开口说话或遇到时间流逝；恰恰是这种永远隔着一刹那“自己朝自己回响”的时间延宕与踪迹，才第一次生出了“我”的意识效应。",
+                "location": "Chs. 5–7（眨眼之间 Ch. 5；守持沉默之声音 Ch. 6；延异与替补之源 Ch. 7）",
+                "closeReading": "精读后三章是迈进整个解构哲学的绝对必经之路：1）**对“在场形而上学”的精确命名**：传统形而上学并非只在古希腊崇拜静态实体“存在即在场”，哪怕近代转向以时间、声音和意识流为中心的胡塞尔，仍执迷于把“此时此刻活生生的自我在场（lebendige Gegenwart）”当成不可置疑的绝对起点；2）**“滞留”（retention）与绝对纯洁当下的瓦解**：胡塞尔曾努力把“刚刚过去一瞬的滞留”和“很久以后翻旧账的再回忆”严格切开，以便保住当下的绝对纯洁；德里达一针见血指出，只要“现在”自身非得靠拥抱“已经非在场的过去痕迹”才能成立，“纯当下”与“非当下”之间的绝对边界就已经崩溃，剩下来的正是永恒不断延迟又分化的**踪迹（trace）**。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Derrida §2–3",
+                    "url": "https://plato.stanford.edu/entries/derrida/"
+                  },
+                  {
+                    "label": "IEP · Jacques Derrida",
+                    "url": "https://iep.utm.edu/jacques-derrida/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "derrida:work:grammatology",
           "title": "论文字学",
-          "aliases": [],
+          "aliases": [
+            "De la grammatologie",
+            "Of Grammatology"
+          ],
           "year": "1967",
           "maturity": "deep",
-          "description": "解构哲学的纲领性巨著，借索绪尔、列维-斯特劳斯与卢梭文本展开“替补逻辑”分析，并阐明“文本之外别无他物”的真实语境含义。",
-          "readingNote": null,
+          "description": "解构哲学最宏大的纲领性巨著，分两部解剖西方“逻各斯中心主义”与“语音中心主义”的千年结构。第 1 部直面索绪尔结构语言学和海德格尔存在之思，揭示文字并非口语卑微的派生替身；第 2 部借精读人类学家列维-斯特劳斯的南比克瓦拉“书写课”及卢梭《忏悔录》《论语言的起源》，立起著名的“替补逻辑”并厘清“文本之外别无他物”的真实学理边界。",
+          "edition": "两部（Minuit 1967）；英译 Gayatri C. Spivak (Johns Hopkins UP 1976 / 40th Anniv. 2016)",
+          "source": "https://www.leseditionsdeminuit.fr/",
+          "catalog": "https://plato.stanford.edu/entries/derrida/",
+          "readingNote": {
+            "title": "全书导读：德里达真的想创立一门叫“文字学（Grammatology）”的实证新科学吗？",
+            "summary": "恰恰相反！书中“文字学”这个副标题是带着深刻反讽策略提出的：既然一切科学实证本身都建立在逻各斯在场理想之上，那么追踪“原初书写（archi-writing）”的思索不可能封死成又一门实证主义学科，而只是从内部松动哲学之书的边界。",
+            "location": "De la grammatologie, Parties I–II（Minuit 1967）",
+            "closeReading": "全书两部构成“理论爆破（第 1 部）+ 文本深挖实战（第 2 部）”的完美呼应：第 1 部围绕索绪尔和海德格尔证明，即使最看重共时差异结构的现代语言学，一旦涉及“语音 vs 文字”仍不自觉继承亚里士多德《解释篇》“口语是心灵体验的直接符号，文字只是口语符号的二次抄写”这一语音中心主义等级；第 2 部则选定看似热情崇拜大自然与纯真声音的让-雅克·卢梭作为全书主战场，一层层追踪卢梭本人手稿里关于手淫、教育、政治代表与文字书写怎样反手击破了他自己向往的“自然充分在场”神话，并留下一句令英语世界反复误引半世纪的“文本之外别无他物”。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Derrida §2–4",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              },
+              {
+                "label": "IEP · Jacques Derrida",
+                "url": "https://iep.utm.edu/jacques-derrida/"
+              }
+            ]
+          },
           "sections": [
+            {
+              "id": "derrida:work:grammatology:sec:end-of-book",
+              "kind": "chapter",
+              "name": "第 1 部第 1–2 章·涂销中的存在、海德格尔解构与索绪尔语音中心矛盾",
+              "title": "《论文字学》第 1 部第 1–2 章·书的终结、海德格尔解构与索绪尔之矛盾",
+              "location": "Partie I Ch. 1: La fin du livre et le commencement de l'écriture & Ch. 2: Linguistique et grammatologie",
+              "text": "第 1 章破题区分**“书”（le livre）的理念与“书写”（l'écriture）**：从基督教“自然之书”到黑格尔百科全书，总幻想全部真理可以完满收束于一个总体封闭中心；而随着海德格尔提出“拆解存在论历史”（Destruktion，德里达据以锻造“解构”déconstruction）并把“存在”划上叉号以示其不可当成现成在场实体（**涂销书写 sous rature**），旧“书”之理念已告终结——然而海德格尔自身对原始希腊语与诗歌言说本源的倾慕，仍带着最后一点“逻各斯在场怀旧”。第 2 章随即转向现代符号学奠基人**索绪尔**：一方面，索绪尔天才地证明语言符号完全任意、“语言中只有差异而无肯定项”，这实际上已经说明口语声音和狭义文字一样全靠差异和缺席标记运作（即广义的**原初书写 archi-écriture**）；但另一方面，索绪尔竟又在《普通语言学教程》同一卷里怒斥拼音文字是“篡夺口语王位的暴虐外在衣服与病态污染”！正是索绪尔内部这场剧烈的自相矛盾，把整个西方的**语音中心主义**（phonocentrisme）彻底暴露在日光之下。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/derrida/",
+              "readingNote": {
+                "title": "精读要点：千万别把“原初书写（archi-writing）”理解为“用钢笔在纸上写字比开口说话历史更早”！",
+                "summary": "在物理和人类学编年史上，人类先开口说话后发明象形甲骨文字是毫无疑问的常识；德里达说的“原初书写”是指任何口语与文字能够意指意义之前就必须先运作的“差异、间隔与可重复踪迹结构”。",
+                "location": "Partie I Ch. 1–2（涂销 sous rature；海德格尔评析；索绪尔第 6 章“文字对语言的篡夺”批判）",
+                "closeReading": "精读第 1 部必须厘清两项经常被粗暴嘲笑的误读：1）**不是说文字在史前考古年代上早于嘴巴发声**：德里达把墨水字迹称作“狭义文字”（vulgar concept of writing），而把允许哪怕“今天早晨我喊出的‘妈妈’二字依然跟昨天喊的词听得出是同一个词”所需的**间隔化、延异、可脱离此时说话人重复之结构**命名为“原初书写”——在此意义上，**口语声音从一开头就已是“书写”的一种形式**！；2）**“涂销”（sous rature / under erasure）的双重姿态**：把“存在”二字写下来再打上一道叉（<s>Being</s>），既不是不用这词（我们根本跳不出西方形而上学语言去发明外星语！），也不天真相信它指涉稳固对象，而是在不得不借用旧形而上学概念工具的同时提醒自己必须抹掉它的霸权预设。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Derrida §2",
+                    "url": "https://plato.stanford.edu/entries/derrida/"
+                  },
+                  {
+                    "label": "SEP · Martin Heidegger",
+                    "url": "https://plato.stanford.edu/entries/heidegger/"
+                  }
+                ]
+              }
+            },
             {
               "id": "derrida:work:grammatology:sec:supplement",
               "kind": "chapter",
-              "name": "危险的替补与延异踪迹",
-              "title": "《论文字学》危险的替补与延异踪迹",
-              "location": "第1部第2章、第2部第2章",
-              "text": "剖析卢梭为何既称书写与教育是自然本源之外多余的“危险替补”，又不得不依赖它来填补自然的匮乏；替补逻辑颠覆了本源绝对自足的形而上学预设。",
+              "name": "第 2 部第 2–4 章·“危险的替补”与“文本之外别无他物”的真实语境",
+              "title": "《论文字学》第 2 部·危险的替补与“文本之外别无他物”",
+              "location": "Partie II Chs. 2–4（第 2 章列维-斯特劳斯“书写课”；第 4 章卢梭替补与 hors-texte，Minuit pp. 226–234）",
+              "text": "第 2 部首先剖析列维-斯特劳斯《忧郁的热带》名篇《书写课》（第 2 章）：这位人类学家哀叹白人传教士与自己带来文字污染并暴力奴役了原本纯真无文字的南比克瓦拉部落；德里达揭示部落本来严守“禁止说出本名”的命名等级暴力，恰恰说明排斥与差异秩序早就内在于无文字社会内部！第 3–4 章则转入**卢梭**《忏悔录》与《论语言的起源》中的**“危险的替补”（le dangereux supplément）**逻辑：在卢梭眼里，“自然、母亲直接亲吻、声音直达人心”是本源饱满完满的，而“文字、人工文明、甚至自慰”只是多余外加、甚至污染腐败自然的危险**替补**；然而法语词 *supplément* 偏偏同时包含两重彼此拆台的含义——它既指“在已满之物外面多加一笔的外在多余”，又指“**专门去填补原初欠缺、代替本源原本就不够用的必需补丁**”！换言之，假如所谓“纯净自然”果真完美无缺，它压根不需要任何替补物插手。就在细读卢梭与现实母体特蕾莎夫人关系这一节，德里达写下了最遭断章取义的一句名言：**“Il n'y a pas de hors-texte”（“文本之外别无他物”）**——精准的语境含义是：即便在我们指涉卢梭生母与具体现实欲望时，也绝不存在一个脱离了指涉链条、社会符号与**无限替补网络**的绝对赤裸在场本源物自体。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/derrida/",
+              "readingNote": {
+                "title": "精读要点：彻底平反“文本之外别无他物”（Il n'y a pas de hors-texte）的千年荒诞曲解",
+                "summary": "无数反后现代小册子把这句话骂成“德里达发疯宣称石头、饥饿、集中营都不存在，世上只有白纸黑字”；德里达本人后来忍无可忍地重申：这句话其实说的正是“没有什么东西在语境（context）之外”！",
+                "location": "Partie II Ch. 4（Minuit 1967:226–234 / Spivak pp. 158–164）；并参 Limited Inc 后记",
+                "closeReading": "细读第 2 部第 4 章中极其著名的“文本之外别无他物”段落（Spivak 英译 p. 158），必须记住三项实证依据：1）**德里达原意反对的是“把作品外面作者现实生平当成终极透明大实话来解释作品”的粗糙传记批评**：读者幻想跳过卢梭的文字进入卢梭真实母亲或“现实历史本质”，可实际上“真实生活本身早已被记忆、名称、禁忌、制度与差异踪迹结构化成了广义文本（general text）”；2）**他在 1988 年《有限有限公司》（Limited Inc）后记公开澄清**：“‘文本之外别无他物’无非意味着**‘语境之外毫无他物’（il n'y a rien hors du contexte）**——我从未说过物质世界或历史暴力不存在，恰恰相反，是要求我们更负责任地去检视一切意义赖以诞生的复杂历史—政治语境网络！”；3）由此可知解构主义绝非封闭的象牙塔文字游戏，而是对一切假装“超越语境的纯天然绝对真理”的拆穿。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Derrida §2, §4",
+                    "url": "https://plato.stanford.edu/entries/derrida/"
+                  },
+                  {
+                    "label": "SEP · Jean Jacques Rousseau",
+                    "url": "https://plato.stanford.edu/entries/rousseau/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "derrida:work:writing-and-difference",
+          "title": "书写与差异",
+          "aliases": [
+            "L'Écriture et la différence",
+            "Writing and Difference"
+          ],
+          "year": "1967",
+          "maturity": "deep",
+          "description": "汇集德里达 1959–1966 年间震撼欧洲文坛与哲坛的十一篇长文合集（Seuil 1967）。其中既有针对旧老师福柯《疯癫史》剖析笛卡尔怀疑极限的《我思与疯癫史》，有正面评析列维纳斯“绝对他者”却揭示“暴力经济”不可回避的《暴力与形而上学》，更有 1966 年在约翰斯·霍普金斯大学一举引爆英美“后结构主义转向”的奠基演说《人文科学话语中的结构、符号与游戏》。",
+          "edition": "十一篇长文及前后跋（Seuil 1967）；英译 Alan Bass (Chicago UP 1978)",
+          "source": "https://www.seuil.com/",
+          "catalog": "https://iep.utm.edu/jacques-derrida/",
+          "readingNote": {
+            "title": "全书导读：一部借“跟同时代最伟大思想家逐一硬碰硬”来磨砺解构刃口的实战论文集",
+            "summary": "不同于系统专著《论文字学》，《书写与差异》的魅力在于近距离直击笛卡尔/福柯、胡塞尔/海德格尔/列维纳斯、弗洛伊德、巴塔耶与列维-斯特劳斯的文本死结，逼出解构自身的思想定位。",
+            "location": "L'Écriture et la différence（Seuil 1967；十一篇）",
+            "closeReading": "若把全书作为 1960 年代法国哲学地形图来读最为震撼：先从《力与意指》挑战经典结构主义偏重静态空间几何图式却漏掉生成力量（force）的局限；继而在《我思与疯癫史》正面敲打风头正盛的福柯；在《暴力与形而上学》则写出二十世纪最敬重又最锋利的一篇伦理哲学长文，剖析列维纳斯向希腊本体论宣战时无可逃避的两难处境；后半部《弗洛伊德与书写舞台》借弗洛伊德“神奇写字板”喻推进精神分析踪迹论；压轴的《结构、符号与游戏》正式在北美学术舞台宣告结构主义“中心神话”破产，开启后结构主义时代。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Derrida §2, §5",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              },
+              {
+                "label": "IEP · Jacques Derrida",
+                "url": "https://iep.utm.edu/jacques-derrida/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "derrida:work:writing-and-difference:sec:cogito-madness",
+              "kind": "chapter",
+              "name": "《我思与疯癫史》·与福柯论争笛卡尔沉思与理性的界线",
+              "title": "《书写与差异·我思与疯癫史》·与福柯论争笛卡尔沉思与理性的界线",
+              "location": "Ch. 2: Cogito et histoire de la folie（1963 讲演 / Seuil 1967:51–97）",
+              "text": "1963 年这场著名演讲直指曾任自己高师导师的米歇尔·福柯 1961 年巨著《古典时代疯狂史》。福柯在书中指认笛卡尔《第一沉思》在审查睡梦错觉后，一句“我岂非像那些妄想自己是南瓜的疯子一样？”便粗暴地把“疯狂”排除出理性思辨大门外，宣告了近代大禁闭的哲学开端。德里达首先抛出一个极具杀伤力的认识论反诘：**既然今天我们借以撰写“疯狂史”本身的全部语法、逻辑概念与书本秩序统统属于“理性”这边的语言，那么“为疯狂本身写一部历史”岂非天然陷入悖论——除非你用理性的牢笼再一次关押并代言沉默的疯狂？**继而逐字重读笛卡尔文本指出：《第一沉思》排斥疯癫只是针对感官自然怀疑阶段；到了最后最极端的**“恶意欺骗者（Malin Génie）”普遍怀疑**时刻，“哪怕我可能完全疯了、一切秩序皆为骗局，只要我还怀疑着就我思故我在”的**我思**（cogito），反而在瞬间以近乎**超越并包摄疯狂的狂妄（hyperbole）**越出了理智与疯癫的日常历史界线——理性本身原就背负着与自身疯狂边界缠斗的印记。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/derrida/",
+              "readingNote": {
+                "title": "精读要点：从德里达反问“疯狂本身能被写进历史吗？”到 1972 年福柯《我的身体，这张纸，这团火》的猛烈反击",
+                "summary": "两位法国思想巨头因此陷入长达近十年的疏离，各自在交锋中把自身立场的界线划得极其鲜明：文本哲学无限超验夸张 vs 历史机构话语物质实践。",
+                "location": "Cogito et histoire de la folie（Seuil 1967:51–97）；并参福柯 1972《疯狂史》再版附录",
+                "closeReading": "精读这篇经典公案时务必兼听双方辩词：1）**德里达的高明处**：他精准抓住《第一沉思》“恶意魔鬼”假设把普通“疯狂错觉”的荒谬程度进一步推向极端宇宙普遍幻觉——换言之，笛卡尔不是在把疯癫踢出门外，而是连疯癫之疯都纳入了我思的普遍过激冒险（一旦我思落地成世俗历史体系，才重划理智与疯癫边界）；2）**福柯 1972 年的反击锋芒**：福柯痛批德里达把哲学史简化成一套“纯文本小把戏教学法”（pédagogisme），只顾着在拉丁文句里吹毛求疵，却完全无视 1656 年巴黎总医院建起高墙把成千上万流浪汉和疯人关进铁锁的历史实在事件，认为笛卡尔文本里恰恰烙着“作为合理思考主体之合格资格审查”的制度分割实践。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Derrida §2",
+                    "url": "https://plato.stanford.edu/entries/derrida/"
+                  },
+                  {
+                    "label": "SEP · Michel Foucault §3.1",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "derrida:work:writing-and-difference:sec:violence-metaphysics",
+              "kind": "chapter",
+              "name": "《暴力与形而上学》·评列维纳斯的“他者”与暴力经济",
+              "title": "《书写与差异·暴力与形而上学》·评列维纳斯的“他者”与暴力经济",
+              "location": "Ch. 4: Violence et métaphysique（Seuil 1967:117–228）",
+              "text": "长达百余页的《暴力与形而上学》是德里达早年已深刻埋下晚期伦理转向伏笔的扛鼎之作，专门精读挚友伊曼努尔·**列维纳斯**（《总体与无限》）。列维纳斯严厉控诉自巴门尼德经胡塞尔直到海德格尔的整个希腊存在论传统是一部充满认识暴力的侵略史——总想用“同一性之光”与“一般存在概念”去把握、吞并和驯服绝对异质的“他者”（Autrui），主张伦理学（面向他者面容的无限责任）必须先于一切存在论（“第一哲学是伦理学”）。德里达带着最高敬意发问：**列维纳斯为了谴责希腊哲学暴力，难道不用借助希腊概念、语言、名词与逻各斯才能把“无限他者”讲给人听吗？**不仅如此，胡塞尔在《第五沉思》里坚持“我们必须经由同感类比从我出发才能看见他者也是另一个自我（alter ego）”看似不如列维纳斯彻底，实则恰好守护了他者不被当成彻底不可沟通神灵的对称和平根基！故不存在绝对纯净无暴力的原初净土，一切正义言说都只能身处互相遏制更坏暴力的**“暴力的经济”（économie de la violence）**之中。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/levinas/",
+              "readingNote": {
+                "title": "精读要点：从“暴力的经济”看德里达如何迫使列维纳斯写出后期的《别于存在》（1974）",
+                "summary": "哲学史上罕见的彼此成全：列维纳斯认真消化了《暴力与形而上学》关于“用存在论旧词谈超越必然反咬自己”的致命批评，十年后彻底改写话语策略，发明“所说（le Dit）”与“正在说（le Dire）”的区分。",
+                "location": "Violence et métaphysique（Seuil 1967:117–228；尤评胡塞尔/海德格尔及末尾暴力经济）",
+                "closeReading": "精读这篇高难度杰作需把握两重极精微的交锋：1）**为什么非得经过“自我与另一个自我”的对称性才谈得上防止最恶劣暴力？**如果“他者”绝对高不可攀、跟我没有半点在存在与现象层面上的共同可理解处，那么他者对我究竟是神圣受苦面容还是随时袭击我的冷酷怪兽就根本无从分辨——甚至任何把他人仅仅当成“绝对他者”却不承认他也是一个跟我一样有自我意识、会疼的“另一个自我（ego）”，本身反而可能滑向新的暴力；2）**“光中之光” vs “语言之暴力”**：“沉默如果是为了回避言说暴力，反而是最坏的暴力（彻底不给他人回应空间）”；所以人类唯一诚实的伦理出路是在有限历史言说之中不断以微弱暴力抵抗、拆穿并限制更大暴力的“暴力经济学”。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Derrida §5",
+                    "url": "https://plato.stanford.edu/entries/derrida/"
+                  },
+                  {
+                    "label": "SEP · Emmanuel Levinas",
+                    "url": "https://plato.stanford.edu/entries/levinas/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "derrida:work:writing-and-difference:sec:structure-sign-play",
+              "kind": "chapter",
+              "name": "《结构、符号与游戏》·去中心化结构与肯定性自由游戏",
+              "title": "《书写与差异·人文科学话语中的结构、符号与游戏》·去中心化结构",
+              "location": "Ch. 10: La structure, le signe et le jeu（1966 年巴尔的摩演讲 / Seuil 1967:409–428）",
+              "text": "1966 年巴尔的摩约翰斯·霍普金斯大学经典结构主义大会上的传奇演讲，被公认为“后结构主义”破壳而出的历史性宣言。德里达开宗明义指出经典“结构”理念深藏一个自相矛盾的**“矛盾性连贯”**：人们总在结构里安放一个**“中心”**（例如本源 Arche、目的 Telos、上帝、人或理性自我），这中心既负责把整个结构限制稳固起来，同时**自身却高居游戏规则之外不受结构替代置换的管束——换言之，中心既在结构之中，又不在结构之中**！当尼采对真理与存在的批判、弗洛伊德对意识自足的拆解以及海德格尔对在场形而上学的解构共同触发“事件性断裂”（rupture）后，世界失去固定先验中心，一切化为语言符号无穷互换置换的场域。德里达接着细读列维-斯特劳斯的“修补匠”（bricoleur）对比工程神话，并在结尾精准划出面对“丧失中心”的**两种截然对立的诠释态度**：一派是**卢梭式的悲伤怀旧与愧疚**（苦苦悼念失落的纯净原点，渴望有朝一日能把所有碎片收拢回原点中心）；另一派则是**尼采式的肯定与自由游戏（jeu / play）**——不再为没有唯一绝对中心痛哭流涕，而是欢欣肯定没有固定根基的世界所打开的无穷替换余地与创造生机。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/derrida/",
+              "readingNote": {
+                "title": "精读要点：把“游戏”（jeu / play）理解为机械齿轮之间的“松动余隙”，而非“怎么胡闹都行”的轻佻享乐",
+                "summary": "法语词 jeu 在工程和哲学里极关键的一义正是“结构组件之间留出的晃动余地（give / leeway）”——正因没有彻底焊死，结构才得以运转、转化与被人改写！",
+                "location": "La structure, le signe et le jeu（Seuil 1967:409–428；中心矛盾 409–412；两种诠释结尾 426–428）",
+                "closeReading": "细读这篇北美高校人文学科必读经典须注意两重微妙转折：1）**对“结构主义”是超越而非全盘抛弃**：德里达绝不倡导回到传统浪漫天才作者，反而正借列维-斯特劳斯亲自拆穿“自然/文化”二分法却仍不愿放弃方法中心的故事，把结构差异分析推到底——直到结构自己不再拥有豁免于差异之外的“超级安全中心”；2）**结尾关于“怪物形态（monstruosité）”的冷静留白**：许多二手读本误以为德里达只吹捧尼采式轻松游戏而鄙视卢梭怀旧；其实最后一段非常审慎地写道，我们目前无法“在这两种不可调和的诠释之间随便挑一个”，且新诞生的无名未来必然显得像某种“畸形怪物”（因为旧分类网兜不住它），这就要求思考保持谦卑与警惕，而非盲目狂欢。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Derrida §2",
+                    "url": "https://plato.stanford.edu/entries/derrida/"
+                  },
+                  {
+                    "label": "SEP · Postmodernism",
+                    "url": "https://plato.stanford.edu/entries/postmodernism/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "derrida:work:specters-of-marx",
           "title": "马克思的幽灵",
-          "aliases": [],
+          "aliases": [
+            "Spectres de Marx",
+            "Specters of Marx",
+            "马克思的幽灵：债务国家、哀悼工作和新国际"
+          ],
           "year": "1993",
-          "maturity": "guided",
-          "description": "冷战结束后重访马克思的批判遗产，提出“幽灵学”（hauntology）与“即将到来的正义”，勾勒晚期伦理政治转向。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "苏联解体与冷战终结余波中诞生的晚期政治哲学代表作（1993 年加州河滨演讲拓展成书）。针锋相对迎战福山“历史终结论”胜利狂欢，通过细读《哈姆雷特》“时代脱节”、《共产党宣言》“幽灵游荡”与《资本论》商品拜物教幽灵舞桌，正式铸造“幽灵学”（hauntology）、“无弥赛亚主义的弥赛亚性”与“新国际”，并与 1989/1994《法律之力》共同阐明“法律可解构，正义不可解构”。",
+          "edition": "序言与五/七章架构（Galilée 1993）；英译 Peggy Kamuf (Routledge 1994)；并参 Force de loi (Galilée 1994)",
+          "source": "https://plato.stanford.edu/entries/derrida/",
+          "catalog": "https://iep.utm.edu/jacques-derrida/",
+          "readingNote": {
+            "title": "全书导读：所谓解构的“晚期伦理政治转向”是突发奇想吗？",
+            "summary": "德里达自己坚决驳斥将思想硬切成“早期纯玩文字游戏、晚期突然改谈伦理政治”的二分法——在他看来，早期拆解自我同一性的“延异”与晚期唤醒“正义”“幽灵”与“好客”的责任感原本是一脉相承。",
+            "location": "Spectres de Marx（Galilée 1993）兼涉 Force de loi（1989/1994）",
+            "closeReading": "1993 年问世时，西方学界曾惊愕于一向与法共保持审慎距离的德里达竟高调宣称“没有马克思，就没有未来”（不是教条党派的马克思，而是作为批判与正义嘱托的马克思多个幽灵）。全书先从《哈姆雷特》父亲鬼魂切入，指出幽灵既不属于“活着在场”也不属于“彻底死去缺席”，故能破除线性历史终点幻觉（“幽灵学”）；继而借批判福山新自由主义“福音书”（列出当时全球失业、贸易保护、核扩散、外债与种族冲突“十大伤口”）重提面向跨越国界与党籍的新团结“新国际”；最终第 5 章以超凡功力细读马克思《资本论》第 1 章第 4 节那张神秘“用头倒立跳舞的木桌”，指出连马克思自己想用“纯净使用价值”驱逐“商品幽灵”时都落入了在场本体论的迷思——继承马克思恰恰在于让自我批判精神永久保持开放。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Derrida §5",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              },
+              {
+                "label": "SEP · Karl Marx",
+                "url": "https://plato.stanford.edu/entries/marx/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "derrida:work:specters-of-marx:sec:hauntology-justice",
+              "kind": "chapter",
+              "name": "第 1、5 章·幽灵学（Hauntology）、脱节时间与弥赛亚式继承",
+              "title": "《马克思的幽灵》第 1、5 章·幽灵学（Hauntology）、脱节时间与弥赛亚式继承",
+              "location": "Ch. 1: Injonctions de Marx & Ch. 5: Apparition de l'inapparent（Galilée 1993）",
+              "text": "借法语谐音铸造的**幽灵学**（hantologie，与“本体论”ontologie 在法语几乎同音）向“唯有此刻现前实存才算真实”的本体论发起全面挑战：正如哈姆雷特面临先王鬼魂发出的哀叹**“时代脱节了（The time is out of joint）”**，任何历史“当下”从不曾封闭完美，总已经被已经逝去的受苦死者遗愿与尚未诞生的后代目光所缠绕（**“学会去跟幽灵生活在一起”，恰恰是正义得以向非当下者尽责的起点**）。针对福山高唱资本主义自由民主大获全胜、不再有任何替代可能，德里达提出贯穿晚期的核心理念——**“无弥赛亚主义的弥赛亚性”**（messianicité sans messianisme）：彻底舍弃一切把拯救包揽给具体党派、教会或历史必然规律的宗教和政党教条“弥赛亚主义”，却坚定守住面向不可预期未来的“弥赛亚式结构敞开性”——对依然呼唤正义之改造承诺保持醒觉。第 5 章更深入马克思《资本论》“商品拜物教”中那张用木头做成却跳出社会幻舞的奇异桌子，阐明连唯物主义批判也必须学会承接无法完全祛除的幽灵性（spectrality）而非追求死板实证本体。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/derrida/",
+              "readingNote": {
+                "title": "精读要点：从“学会向幽灵开口说话”看时间的非同步性与政治继承的真正难题",
+                "summary": "继承不是像继承一栋老房子那样原封不动把先辈遗物锁进陈列柜；真正的继承总是在先辈相互矛盾的多个“幽灵”之间做出批判性的筛选、回应与再发明。",
+                "location": "Ch. 1（Hamlet 与继承的选择性）& Ch. 5（重读马克思《资本论》1.4 拜物教跳舞木桌）",
+                "closeReading": "精读第 1、5 章最要把握两处极富洞察力的辨析：1）**“马克思主义的多个幽灵（复数）”**：为何书名特意用复数 *Spectres*？因为如果把马克思捆成一块铁板正统（苏联国家意识形态本体论），马克思就被杀死了；唯有坚持马克思思想内部同时交织着哲学批判、经济学分析、自由民主超越与政治实践等多个互不还原的“幽灵”，后人才能在冷战废墟里展开自由且负责的对话继承；2）**“幽灵学”怎么击中当代政治幻想？**不论是“自由主义历史终结论”还是极端怀旧“回到伟大古典黄金时代”，本质上都想赶走一切令现状不安的历史鬼魂，宣称时间已完全闭合于当下；“幽灵学”则确保历史的账目永远不能靠强力宣布清零而强行合拢。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Derrida §5",
+                    "url": "https://plato.stanford.edu/entries/derrida/"
+                  },
+                  {
+                    "label": "SEP · Karl Marx",
+                    "url": "https://plato.stanford.edu/entries/marx/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "derrida:work:specters-of-marx:sec:law-deconstructible",
+              "kind": "chapter",
+              "name": "第 1 章与《法律之力》·“法律可解构，正义不可解构”",
+              "title": "《马克思的幽灵》兼涉《法律之力》·“法律可解构，正义不可解构”",
+              "location": "Spectres Ch. 1（Dikē/Justice 讨论）及 Force de loi（1989/1994 第一部「从法权到正义」）",
+              "text": "与《马克思的幽灵》第 1 章对海德格尔《阿那克西曼德箴言》“作为与他者脱节关联的 Dikē（正义）”细读一脉相承，并在其直接先导文献《法律之力：权威的“神秘基础”》（1989/1994）得到最震撼人心的法哲学定格，德里达正面彻底驳斥了把解构污蔑为“犬儒拆毁一切道德正义尺度”的长期指责。他提出一道极其锐利的界分：**（1）实在法律/法权（le droit / law）本质上是可解构的（deconstructible）**——因为任何历史成文法典都建立在某场无法由先前更高条文预先证明合法的**奠基暴力**（coup de force，如制宪革命那一瞬的神秘沉默）之上，且受制于普遍条文僵固性，正因其可解构，人类才得以推翻奴隶制或恶劣旧法而不断推动法制进步！**（2）正义自身（la justice）则绝对不可解构（undeconstructible）**——正义绝不等同于照本宣科按规定计算打勾的执法机器，它是向眼下这位独一无二、不可替代的具体他者承担无穷责任的当下呼吁与绝境考验（aporias）。在此严密意义上，德里达立下晚期总纲：**“解构即正义”**（La déconstruction est la justice），并与**“即将到来的民主”**（démocratie à venir）及超越主权户籍计算的无条件**好客**（hospitalité）连成一体。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/derrida/",
+              "readingNote": {
+                "title": "精读要点：从法官判案的“三重绝境（aporias）”看“正义为何既不能脱离法律，又永远超出法律之外”",
+                "summary": "别把“正义不可解构”读成浪漫主义的“不要法律，凭主观良心乱判”！没有可执行的实在法律机器，所谓高调“正义”就会变成空洞无力的软弱口号或恐怖私刑。",
+                "location": "Force de loi 第一部（权威的神秘基础与绝境 1–3）对照 Spectres de Marx Ch. 1",
+                "closeReading": "精读这段集解构伦理之大成的论述，关键在抓牢**“法律与正义之间无法抹除、必须天天熬受的双向张力”**：1）**法官的困境**（《法律之力》第 1 部绝境一“规则的悬置”）：如果一名法官只是像计算机一样把法条往现成案件上一套，他是合法的（legal），却还算不上“公正的”（just）；要真正做到公正，法官必须在“绝对尊重既成法律文本”的同时，仿佛为眼前这宗独一无二的案情**重新发明并重申一次法律的精神**；2）**“即将到来的民主”（l'à-venir）不是拖延不行动的未来画饼**：“à-venir”恰恰不是“保证明天以后肯定会按计划慢慢来临的未来（le futur）”，而是**此刻此时就撕裂当前制度自满现状、强迫我们面对被排斥在公民名单之外的无证移民、穷人与他者立刻做出回应的紧迫伦理指令**。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Derrida §5",
+                    "url": "https://plato.stanford.edu/entries/derrida/"
+                  },
+                  {
+                    "label": "SEP · Justice",
+                    "url": "https://plato.stanford.edu/entries/justice/"
+                  }
+                ]
+              }
+            }
+          ]
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "descartes",
@@ -6540,9 +7778,52 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "mind",
       "maturity": "deep",
-      "summary": "法国思想史家与后结构主义核心哲学家。福柯毕生追问人如何经由知识分类、制度权力与自我技术被构成为“主体”：早期借知识考古学剖析疯癫、医学与人文科学的话语规则，中期以谱系学揭示规训、全景敞视、性话语与人口治理术，晚期则转向古希腊罗马的自我关怀与伦理实践。",
-      "scopeNote": "按早中晚期思想推进编排为考古学、谱系学与自我伦理六大问题脉络；1982 年《主体与权力》将毕生研究回溯为主体化的三条路径，但各时期文本仍有各自独立的问题重心。",
+      "summary": "法国思想史家与当代权力和主体哲学核心思想家。福柯毕生追问人如何经由知识分类、制度权力与自我技术被构成为“主体”：早期借《临床医学的诞生》与《知识考古学》解剖话语形成与陈述资格，中期借《尼采、谱系学、历史》《规训与惩罚》与《性史》第一卷剖析全景敞视规训与生命权力，随后在《安全、领土与人口》与《主体与权力》阐明人口治理术及以行动自由余地为前提的权力关系，晚期转向古希腊罗马伦理四轴与自我塑造实践。",
+      "scopeNote": "严格区分三类性质截然不同的文本来源：（1）生前亲自审定出版的专著，包括 1961《古典时代疯狂史》、1963《临床医学的诞生》、1966《词与物》、1969《知识考古学》、1975《规训与惩罚》及 1976/1984《性史》第一至三卷；（2）单篇方法与理论纲领（1971《尼采、谱系学、历史》；1982 附于德雷福斯与拉比诺合著书后的《主体与权力》，后均收入四卷本《言论与著述》Dits et Écrits）；（3）生前未刊、身后据现场录音与手稿整理的 1970–1984 年法兰西公学院课程讲义（如 1977–1978 年《安全、领土与人口》，2004 年方由 Gallimard-Seuil 刊行），以及 2018 年遗著《性史第四卷·肉身的忏悔》。全人物保留早中晚期 6 大主题、7 条内部演变与 8 部代表文本 15 个核心章段骨架，并逐一补全版本出处与精读细拆。",
       "source": "https://plato.stanford.edu/entries/foucault/",
+      "additionalSources": [
+        {
+          "label": "IEP · Michel Foucault",
+          "url": "https://iep.utm.edu/foucault/"
+        },
+        {
+          "label": "SEP · Postmodernism",
+          "url": "https://plato.stanford.edu/entries/postmodernism/"
+        },
+        {
+          "label": "Collège de France · 福柯讲席官方档案",
+          "url": "https://www.college-de-france.fr/fr/chaire/michel-foucault-histoire-des-systemes-de-pensee-chaire-statutaire"
+        }
+      ],
+      "corpus": {
+        "note": "法文专著主要由巴黎 Gallimard 出版（早期《临床医学的诞生》初版刊于 PUF，四卷本论文访谈集 Dits et Écrits 于 1994 年刊于 Gallimard，晚近已入七星文库两卷本 Œuvres）；法兰西公学院年度课程讲义（如《安全、领土与人口》）由 Gallimard 与 Éditions du Seuil 以“Hautes Études”丛书联合刊行。英译通行 Alan Sheridan（《临床》《考古学》《规训》）、Bouchard（《尼采、谱系学、历史》）、Robert Hurley（《性史》第一至三卷）与 Graham Burchell（《安全、领土与人口》）；中文通行刘北成、杨远婴、谢强、佘碧平、莫伟民、汪民安等译本。受版权保护著作之在线外部核验以 SEP、IEP、法兰西公学院档案及公开学术文本库为准。",
+        "references": [
+          {
+            "label": "SEP · Michel Foucault 主条目",
+            "url": "https://plato.stanford.edu/entries/foucault/"
+          },
+          {
+            "label": "IEP · Michel Foucault",
+            "url": "https://iep.utm.edu/foucault/"
+          },
+          {
+            "label": "Collège de France · Histoire des systèmes de pensée",
+            "url": "https://www.college-de-france.fr/fr/chaire/michel-foucault-histoire-des-systemes-de-pensee-chaire-statutaire"
+          },
+          {
+            "label": "Éditions du Seuil 官网（法文讲义联合出版方）",
+            "url": "https://www.seuil.com/"
+          }
+        ]
+      },
+      "keywords": [
+        "知识考古学",
+        "规训全景敞视",
+        "生命权力",
+        "人口治理术",
+        "行动余地与抵抗",
+        "自我伦理四轴"
+      ],
       "featuredWorkTitles": [
         "规训与惩罚",
         "性史·第一卷 知识的意志",
@@ -6552,7 +7833,7 @@ window.philosophyAtlasData = {
         {
           "id": "foucault:theme:knowledge",
           "title": "知识考古与话语形成",
-          "guide": "早期作品追问，为什么医者在不同年代能看见和描述不同的病。福柯把视线移向观察场所、发言资格和陈述规则，将知识变迁把握为历史中的话语形成规则。",
+          "guide": "早期绕开“天才作者心理”或“理性逐步觉醒”的传统思想史，追问不同历史时期医者与学者之所以能看见、分类和陈述特定对象的深层条件；将视线从孤立命题移向观察场所、发言资格与非连续性的“历史先验（épistémè）”，把知识变迁把握为话语形成的分布规则。",
           "workIds": [
             "foucault:work:clinic",
             "foucault:work:archaeology"
@@ -6561,7 +7842,7 @@ window.philosophyAtlasData = {
         {
           "id": "foucault:theme:prison",
           "title": "规训技术与监狱谱系",
-          "guide": "刑罚何以由公开施刑转向监禁？福柯把惩罚改革方案、训练身体的微观技术与监狱制度分开调查，追问监狱屡遭批评却仍被不断维护的深层社会机制。",
+          "guide": "吸纳尼采非起源论的谱系学，揭开现代刑罚何以绕过启蒙改革者设想的“公开道德符号惩罚”，转而全面采用封闭监禁与微观身体训练：通过时间表、层级监视、常态化裁决与考试档案生产驯顺有用的身体，并在“生产可控违法者群体”的隐秘循环中解释监狱屡遭批评却屹立不倒的谜题。",
           "workIds": [
             "foucault:work:discipline",
             "foucault:work:genealogy"
@@ -6570,7 +7851,7 @@ window.philosophyAtlasData = {
         {
           "id": "foucault:theme:sexuality",
           "title": "性话语与生命权力",
-          "guide": "打破“性压抑假说”：近代教会、学校与医学不断激励并组织关于性的言说。追查谁必须说、向谁说、谁来解释，更能揭示性如何成为个体身体与人口治理的交会点。",
+          "guide": "打破“现代社会一味压抑性的言说”的“性压抑假说”，揭示自特兰托宗教会议告解制度、教育规制直至 19 世纪精神医学如何反倒不断激励、编目并迫使人供述性秘密；进而在《性史》第一卷末章把微观身体规训（人体解剖政治）与宏观人口调节（生命政治）汇流进“生命权力”。",
           "workIds": [
             "foucault:work:will"
           ]
@@ -6578,7 +7859,7 @@ window.philosophyAtlasData = {
         {
           "id": "foucault:theme:government",
           "title": "治理术与人口安全",
-          "guide": "1978 年法兰西公学院课程以粮食短缺与天花防疫为材料，剖析现代治理如何从主权禁令与规训训练扩展至把握整体人口分布、概率风险与流通环境的“安全装置”。",
+          "guide": "1978 年法兰西公学院课程以谷物饥荒流通与天花种痘防疫为切口，剖析现代国家理性如何超越单纯维持领土安全的君主主权禁令与逐一矫正的规训装置，演化出依赖政治经济学统计知识、调控总体人口概率分布与风险阈值的“安全装置”与“治理术”（governmentality）。",
           "workIds": [
             "foucault:work:security"
           ]
@@ -6586,7 +7867,7 @@ window.philosophyAtlasData = {
         {
           "id": "foucault:theme:conduct",
           "title": "主体化与权力关系",
-          "guide": "1982 年福柯回望毕生工作，明确将“主体如何形成”定为核心主题，并把权力界定为“对他人可能行动的引导”，从而在权力关系内部为自由与抵抗留出结构空间。",
+          "guide": "1982 年福柯回望毕生工作，明确将“人如何通过科学对象化、分割实践与自我塑造成为主体”定为核心问题；尤为关键的是，他严格区分纯粹物理暴力支配与现代权力关系——将权力界定为“对他人可能行动场域的引导”（conduire des conduites），证明权力本就预设行动自由与抵抗余地。",
           "workIds": [
             "foucault:work:subject"
           ]
@@ -6594,7 +7875,7 @@ window.philosophyAtlasData = {
         {
           "id": "foucault:theme:ethics",
           "title": "古代伦理与自我实践",
-          "guide": "晚期转向古希腊罗马的节制与自我关怀，将外在道德规范与“自我对自我的工作”区分开来，把伦理理解为人在特定历史条件下将生活塑造成艺术的实践。",
+          "guide": "晚期重访古希腊罗马关于饮食、持家与爱欲节制的文本，严厉区隔外在戒律“道德法典”与主体如何将自己塑造成道德主体的“伦理关系”（经由伦理实体、屈从模式、自我操练与目的论四条轴线考察），提出脱离普世强制法典、又绝非抄袭古代奴隶主理想的“生存美学”。",
           "workIds": [
             "foucault:work:pleasure"
           ]
@@ -6648,255 +7929,650 @@ window.philosophyAtlasData = {
         {
           "id": "foucault:work:clinic",
           "title": "临床医学的诞生",
-          "aliases": [],
+          "aliases": [
+            "Naissance de la clinique",
+            "The Birth of the Clinic"
+          ],
           "year": "1963",
           "maturity": "deep",
-          "description": "从两份不同年代的医学病历描写差异切入，考察现代临床凝视如何同时重塑了“可见的病变”与“可说的医学语言”。",
-          "edition": "A. M. Sheridan 英译，Tavistock 1976",
-          "source": "https://studylib.net/doc/27880461/foucault-the-birth-of-the-clinic-1976-preface",
-          "readingNote": null,
+          "description": "副题《医学凝视的考古学》，接续老师乔治·康吉莱姆的法国历史认识论传统，通过对比 18 世纪末与 19 世纪初病理解剖学和教学医院诞生的文本档案，阐明现代医学的革命并非“医生终于摘掉迷信眼镜看见事实”，而是空间、语言与死亡在“临床凝视”中的整体认识型重组。",
+          "edition": "PUF 1963 法文初版（1972 年再版改写序言）；A. M. Sheridan Smith 英译，Tavistock 1973/1976",
+          "source": "https://plato.stanford.edu/entries/foucault/",
+          "catalog": "https://iep.utm.edu/foucault/",
+          "readingNote": {
+            "title": "全书导读：为什么福柯借“空间、语言与死亡”宣告临床医学与人文科学同源诞生？",
+            "summary": "当病理解剖学家第一次把死体打开去寻找活人器官表面的病变“坐落处”时，死亡不再是生命对立面的神秘终点，而变成了照亮生命与个体科学认识的绝对镜子。",
+            "location": "Naissance de la clinique, Préface & Chs. 1–10（1963）",
+            "closeReading": "这部承前启后的考古学名著常被误当作单纯医疗史：其实从序言并置波姆与巴耶开始，全书剖析了医学空间的三次迁徙（从按植物分类学绘制抽象“疾病表格”的家居治疗，转向集中教学观察与解剖室联动的新型医院），尤其第 8 章《打开几具尸体》点破决定性哲思——过去神学与形而上学把个体视为科学不可把握的偶然，唯有当比沙（Bichat）把死亡作为分析生命组织病变的核心透镜时，“个体本身首次成了理性话语与实证凝视的对象”（直接通向《词与物》“人之诞生”）。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §3.2",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "IEP · Michel Foucault",
+                "url": "https://iep.utm.edu/foucault/"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "foucault:work:clinic:sec:preface",
               "kind": "chapter",
-              "name": "两份描述之间发生了什么",
-              "title": "两份描述之间发生了什么",
-              "location": "序言 pp. ix–xiii",
-              "text": "福柯把波姆对癔症的叙述与后来巴耶对病变的陈述并置。差异不只是后一位医生更仔细，而在于所描述的形状、位置和病理过程以另一种方式获得意义。因此比较时，要考察医学所能区分的可见事物怎样与可用的描述方式一起变化。",
+              "name": "序言·两份描述之间发生了什么：可见与可说的重组",
+              "title": "《临床医学的诞生》序言·两份描述之间发生了什么：可见与可说的重组",
+              "location": "Préface（Sheridan 英译 pp. ix–xix / 重点 ix–xiii）",
+              "text": "福柯在开篇戏仿传统思想史观念，并置相隔不过半世纪的两份法国医学文献：18 世纪中叶皮埃尔·波姆（Pomme）描写水疗后“像湿羊皮纸般从神经系统剥落排出的膜状物”，与 1825 年安托万·巴耶（Bayle）细致测量脑膜灰白厚度与神经纤维黏连的解剖观察。常人本能以为后一位医生终于脱离幻想、擦亮眼睛“看见了客观真相”；然而福柯犀利追问：**波姆和巴耶根本并非在看同一个对象却得出对错两份报告，而是整个“感知与言说得以配合的格栅（知觉与陈述结构）”彻底改了道！**病变从漂浮在体液象征想象中的戏剧，重新定位在三维解剖组织表层之下，从而使医学所能辨认的**可见事物**（le visible）与合乎规范的**可说之词**（l'énonçable）同步发生断裂性重构。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/foucault/",
+              "readingNote": {
+                "title": "精读要点：从“医学凝视（le regard médical）”看为什么这绝对不是粗糙的相对主义“真理纯属瞎编”",
+                "summary": "指出 18 世纪与 19 世纪的医学话语依据不同历史先验运作，绝不否认细菌、脑膜炎或疼痛的物理存在，而是追问“什么历史制度与感知训练让医生学会把脑膜厚度当成决定性病理线索”。",
+                "location": "Préface（1963 版原序与 1972 年删改后序言之细微差异，pp. ix–xix）",
+                "closeReading": "精读此序言需抓住两层微妙之处：1）**针对“科学进步直线观”的认识论悬置**：借鉴巴什拉与康吉莱姆的“认识论断裂”，福柯拒绝用现代医学标准去嘲笑前人“愚昧盲目”，因为他关心的是任何一门实证经验科学如何在历史中开辟出属于自己的客体域（后来德勒兹在《福柯》专著中把“可见性”与“可陈述性”提炼为福柯考古学两大基本地层）；2）**1963 初版 vs 1972 再版删改**：初版序言尚带有略浓的结构主义术语（如“能指与所指”），福柯在写完《知识考古学》后于 1972 年再版特意抹去那些结构主义语汇，划清自己与经典语言结构主义的界线。",
+                "sources": [
+                  {
+                    "label": "SEP · Michel Foucault §3.2",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  },
+                  {
+                    "label": "IEP · Michel Foucault",
+                    "url": "https://iep.utm.edu/foucault/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "foucault:work:archaeology",
           "title": "知识考古学",
-          "aliases": [],
+          "aliases": [
+            "L'Archéologie du savoir",
+            "The Archaeology of Knowledge"
+          ],
           "year": "1969",
           "maturity": "deep",
-          "description": "系统总结早期历史研究的方法论，阐明话语的统一性并非来自共同主题或作者意图，而源于异质陈述之间有规律的分布与转换规则。",
-          "edition": "A. M. Sheridan Smith 英译，Routledge 2002",
-          "source": "https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/The-Archaeology-of-Knowledge-by-Michel-Foucault.pdf",
-          "readingNote": null,
+          "description": "福柯生前唯一一部专门阐明方法论的理论著作，对《疯癫史》《临床医学的诞生》《词与物》做出系统反省与严格重整。面对学界“结构主义忽视历史变迁与主体自由”的猛烈指责，全书弃用“精神/时代精神/作者意图”等连续性幻觉，以“话语形成、陈述（énoncé）、档案库与历史先验”重塑话语分析规则。",
+          "edition": "五大部分（重点第 2–3 部）；Gallimard 1969 法文原版；A. M. Sheridan Smith 英译，Tavistock/Routledge 1972/2002",
+          "source": "https://plato.stanford.edu/entries/foucault/",
+          "catalog": "https://iep.utm.edu/foucault/",
+          "readingNote": {
+            "title": "全书导读：为什么福柯在结尾的假想对话里怒斥“别问我是谁，也别要求我一成不变”？",
+            "summary": "许多读者只当《知识考古学》是一本枯燥的方法论词典，却不知全书是福柯面对 1968 年前后左翼与存在主义围攻时，针对“人文主体霸权”写下的最凛冽的反击宣言。",
+            "location": "L'Archéologie du savoir, Introduction & Parties II–V（1969）",
+            "closeReading": "全书首先清扫阻止人看清话语实存的“现成统一体幻象”（如“著作集”“学科”“时代精神”“作者意图”），随后第 2 部正面提出考察**话语形成**的四套规则——对象、陈述方式、概念与策略的形成；第 3 部区分**陈述**（énoncé，既非逻辑命题、亦非语法句子或纯粹言语行为，而是决定符号序列何以成为严肃知识事件的功能层）与**档案库**（archive，决定历史上什么能被说、什么会被忘却的总体规则系统）；第 4–5 部则直接与存在主义和正统科学史交锋，坦承考古学无法独自解释权力的物质斗争因果——恰恰为随后转向尼采“谱系学”埋下伏笔。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §3.3",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "IEP · Michel Foucault",
+                "url": "https://iep.utm.edu/foucault/"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "foucault:work:archaeology:sec:dispersion",
               "kind": "chapter",
-              "name": "少了共同教义，仍能辨认规律",
-              "title": "少了共同教义，仍能辨认规律",
-              "location": "第二部第2章「话语形成」",
-              "text": "假定一个领域总在谈同一个对象，很难说明对象本身如何改变。福柯因此改查各类对象、概念和陈述方式如何出现、并存和替换。找到这种分布的规则时，就能在承认差异的前提下描述一个话语形成。",
+              "name": "第 2 部第 2 章·少了共同教义，仍能辨认“散布的规律”",
+              "title": "《知识考古学》第 2 部第 2 章·少了共同教义，仍能辨认“散布的规律”",
+              "location": "第 2 部第 2 章「话语形成」（Les formations discursives）",
+              "text": "传统思想史习惯用四种省力假说把五花八门的文本强行捆成一个“学科或思潮”（比如精神病学史或政治经济学史）：要么假定它们都在谈同一个不变的**对象**（如疯癫），要么假定它们共用固定**风格**、不变**核心概念**或共通的**主题理论**。福柯第 2 部逐一击碎这四条预设——例如“疯癫”在 17 世纪法律条文、19 世纪脑神经病例与现代精神分析里指涉根本不是同一个物，而且同一话语域内常存在针锋相对、绝不相容的敌对理论！因此真正的统一性不在隐藏其后的相同本质，而恰好在于**“散布系统中的规律性”**（régularité dans la dispersion）：追踪哪些新对象、概念与敌对策略得以在特定规则网络下涌现、共存、分化并彼此替换，方能在不抹杀断裂的前提下描述一个**话语形成**。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/foucault/",
+              "readingNote": {
+                "title": "精读要点：“话语形成”不是黑格尔“时代精神”或库恩“共同共识范式”的法文翻版",
+                "summary": "库恩的“常规科学范式”强调科学共同体围绕成功解题模板达成共识；福柯的“话语形成”更看重划定“哪怕互相吵架的双方都必须先接受哪些问题才有资格被争论”的无意识规则网。",
+                "location": "Partie II Ch. 2（话语形成四假说破产与散布规律）",
+                "closeReading": "细读本节须严密分辨两组容易混同的概念：1）**“认识型”（épistémè）vs“知识”（savoir）vs“科学认知”（connaissance）**（对照第 4 部第 6 章）：*connaissance* 指某一具体学科内部主体与对象的关系（如林奈植物分类学或李嘉图劳动价值论），而 *savoir* / *épistémè* 则是底层允许这些互相争吵的理论共同诞生、甚至允许非科学日常争论发生的规则地基——正因同处一个“散布规则系统”里，正统派和反对派才打得起来！；2）**批判“作者意图与连续起源”**：不是废除说话者存在，而是拒绝把复杂历史规则还原成某位大师灵光一现的心理自白。",
+                "sources": [
+                  {
+                    "label": "SEP · Michel Foucault §3.3",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  },
+                  {
+                    "label": "SEP · Postmodernism",
+                    "url": "https://plato.stanford.edu/entries/postmodernism/"
+                  }
+                ]
+              }
             },
             {
               "id": "foucault:work:archaeology:sec:speaker",
               "kind": "chapter",
-              "name": "医疗陈述的位置由哪些关系支撑",
-              "title": "医疗陈述的位置由哪些关系支撑",
-              "location": "第二部第4章「陈述方式的形成」",
-              "text": "医生有资格发言还不够。医院、实验室和文献提供不同观察和发言的位置；提问者、观察者或登记者各自取得的材料也不同。追踪这些关系能说明何种陈述可被提出，而陈述的共同作者或意图本身无法交代这些条件。",
+              "name": "第 2 部第 4 章·医疗陈述的主体位置由哪些制度关系支撑",
+              "title": "《知识考古学》第 2 部第 4 章·医疗陈述的主体位置由哪些制度关系支撑",
+              "location": "第 2 部第 4 章「陈述方式的形成」（La formation des modalités énonciatives）",
+              "text": "面对19世纪临床医学中并存的定性描述、统计列表、实验推论与治疗格言，传统哲学惯于将一切话语的统一归功于居于中心的“先验统一认知主体”（仿佛是同一颗清醒的心灵统筹了所有观察）。福柯在第 2 部第 4 章发问：**究竟是谁有资格发出合乎真理规则的医疗陈述？**单靠个人医术经验或内心意愿远远不够——陈述的成立必先依赖三套非心理学的制度位置网络：（1）合法**发言资格与职业认证体系**（国家医师执照、学会、学派等级）；（2）受制度划界的**观察场所**（教学医院病房、尸体解剖室、实验档案库、人口统计登记处）；（3）说话者在信息流中占据的**主体功能位置**（如床边提问者、显微镜观察者、病历登记者或教学传授者）。主体并非话语之外的创造神，而是话语和制度交互确立的一个可替换位置。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/foucault/",
+              "readingNote": {
+                "title": "精读要点：考古学“去主体中心”究竟是否定“人在说话”，还是揭示“主体位置本身需要历史生产”？",
+                "summary": "福柯绝不否认此时此地有个活生生的张医生在写病历；他追问的是“为什么只有站在医院和执照交叉点上的人写出这行字，才被社会当作‘科学诊断’而非巫医胡言”。",
+                "location": "Partie II Ch. 4（三大条件：资格、制度场所、主体位置）",
+                "closeReading": "把本章与巴特《作者之死》及后期福柯《主体与权力》对照精读极有收获：1）**超越“孤立的文本内结构”**：早在 1969 年，尽管福柯尚聚焦话语分析，但他清晰指明制度场所（医院、实验室、政府档案馆）与社会准入资格如何直接镶嵌进陈述方式里——这就说明为什么《知识考古学》根本不是封闭的纯语言结构主义，而已然在叩击下一阶段“权力—知识”联合体的大门；2）**反击萨特式先验我思**：说话主体不是自由悬浮在社会制度上空发出意义的透明意识，恰恰是在各种提问、记录、检查的位置转换中，历史性地生成了特定样式的“认知主体”。",
+                "sources": [
+                  {
+                    "label": "SEP · Michel Foucault §3.3",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  },
+                  {
+                    "label": "IEP · Michel Foucault",
+                    "url": "https://iep.utm.edu/foucault/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "foucault:work:discipline",
           "title": "规训与惩罚",
-          "aliases": [],
+          "aliases": [
+            "Surveiller et punir",
+            "Discipline and Punish",
+            "规训与惩罚：监狱的诞生"
+          ],
           "year": "1975",
           "maturity": "deep",
-          "description": "分酷刑、惩罚、规训与监狱四部，剖析现代社会如何用微观时间表、检查档案与全景敞视机制生产“驯顺而有用的身体”。",
-          "edition": "Alan Sheridan 英译，Vintage 1995",
-          "source": "https://theanarchistlibrary.org/library/michel-foucault-discipline-and-punishment",
-          "readingNote": null,
+          "description": "福柯中期谱系学巅峰代表作，也是二十世纪社会哲学引用率最高的经典之一。全书分酷刑、惩罚、规训与监狱四部，开篇即以 1757 年弑君者达米安惨遭车裂与八十年后巴黎少年感化院严苛作息表形成骇人对照，彻底拆穿“取消酷刑改用监禁纯粹源于人道主义进步”的神话，剖析微观权力技术如何通过监视、常态裁决与检查档案把“驯顺身体”和“违法者阶层”一并制造出来。",
+          "edition": "四部分（酷刑、惩罚、规训、监狱）；Gallimard 1975 法文原版；Alan Sheridan 英译，Pantheon 1977 / Vintage 1995",
+          "source": "https://plato.stanford.edu/entries/foucault/",
+          "catalog": "https://iep.utm.edu/foucault/",
+          "readingNote": {
+            "title": "全书导读：为什么说“灵魂是身体的监狱”，而现代自由主义法律秩序藏着一片“规训地下室”？",
+            "summary": "不是先有了客观科学的人格心理学然后再应用到监狱改良里，恰恰是在军队、学校、工厂与监狱持续检查矫正身体的实践里，才生产出可供心理学测量的现代“灵魂/个体”。",
+            "location": "Surveiller et punir: Naissance de la prison, Parties I–IV（1975）",
+            "closeReading": "读《规训与惩罚》务必抓住全书打破自由主义法哲学叙述的惊天逆转：在启蒙宪政叙事里，现代人以公开透明的普遍法律契约废除了君主野蛮私刑，从而解放了自由平等的公民。福柯则在全书第 1–3 部严密指出两条历史暗线——表层的**契约平等法权**（给予人人抽象平等权利）之所以运转得动，底层全靠一整套隐秘且不对称的**微观规训技术**（第 3 部：空间封闭隔断、时间表细切、层级监视、常态化考试、边沁全景敞视监狱）托底支撑！正是这种“生产性权力”（不只压迫毁灭，更积极训练并制造出具备特定生产能力与顺从习性的个体）构成了福柯思想最致命也最深邃的转折。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §4.1–4.2",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "IEP · Michel Foucault",
+                "url": "https://iep.utm.edu/foucault/"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "foucault:work:discipline:sec:spectacle",
               "kind": "chapter",
-              "name": "从公开复仇到改革者的惩罚方案",
-              "title": "从公开复仇到改革者的惩罚方案",
-              "location": "第一部第1–2章、第二部第1–2章",
-              "text": "达米安受刑把侵犯法令公开表现为对主权者的冒犯。改革者希望使惩罚更可预期，并以能被公众读懂的惩罚表象牵制犯罪。监禁占据中心位置须另作解释，因为将刑罚按公共符号设计，无法直接推出封闭空间中长期训练犯人的制度。",
+              "name": "第 1–2 部·从公开主权酷刑到改革者的符号惩罚方案",
+              "title": "《规训与惩罚》第 1–2 部·从公开主权酷刑到改革者的符号惩罚方案",
+              "location": "第 1 部《酷刑》第 1–2 章、第 2 部《惩罚》第 1–2 章",
+              "text": "第 1 部以 1757 年谋刺路易十五未遂者达米安遭公开凌迟、烧灼与五马分尸开篇：在古典主权政体下，犯罪绝非普通民事纠纷，而是对君王物理权威的直接挑衅，故**公开酷刑**（supplice）是一场以极端不对称的血腥仪式向在场围观民众炫耀主权不可侵犯的政治剧场——然而刑场往往因民众同情受刑者或起哄劫法场而反倒激起骚乱！第 2 部转而考察 18 世纪末启蒙法学改革家（贝卡利亚、塞尔旺、勒佩勒捷）：他们绝非单纯心软，而是追求一种**“更经济、更细密且毫无遗漏的惩罚力学”**，构想把惩罚设计成透明易懂的**公共道德符号剧场**（如依不同罪行押往街市做公开苦役示众，令儿童观看立刻在心里建立“犯罪→丢脸痛苦”的联想）。然则令人惊诧的历史难题在于：改革者本极其反感暗箱封闭监禁，为什么短短数十年后，欧洲竟然抛弃了五花八门的公开符号刑，反而一致定型于“统一用铁窗监禁剥夺自由”？",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/foucault/",
+              "readingNote": {
+                "title": "精读要点：从第 1 部到第 2 部藏着全书最大的“历史悬念”——监禁不是改革者发明的！",
+                "summary": "启蒙法学家原本反对把所有犯人一视同仁关进阴暗监牢，恰恰因为监禁打破了“罪名与公开惩罚符号精确对应”的理性透明度。",
+                "location": "Partie I Chs. 1–2 (达米安酷刑与主权剧场); Partie II Chs. 1–2 (普遍惩罚与温和的符号惩罚)",
+                "closeReading": "读前两部不可匆匆滑过第 2 部：1）**“惩罚经济学的转变，而非人道主义觉醒”**：随着 18 世纪人口增长与工商业财富形式转向（仓库货栈、港口与小额商品流动激增），对底层的严厉打击焦点从“偶发暴力重罪”转向频繁微小的“财产盗窃与流浪”——主权酷刑既昂贵又容易激起底层暴动，资产阶级需要的是既不激怒人民、又能精确覆盖全体日常微罪的惩罚网；2）**留给第 3 部解开的谜题**：既然启蒙理想构想的是透明的“惩罚城市符号公园”，究竟是哪股独立生长的制度力量夺走了改革者的笔杆，硬生生把整座现代社会推向了封闭操练的监狱模型？答案就在第 3 部“规训”。",
+                "sources": [
+                  {
+                    "label": "SEP · Michel Foucault §4.2",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  },
+                  {
+                    "label": "IEP · Michel Foucault",
+                    "url": "https://iep.utm.edu/foucault/"
+                  }
+                ]
+              }
             },
             {
               "id": "foucault:work:discipline:sec:training",
               "kind": "chapter",
-              "name": "身体怎样成为可以详细训练的对象",
-              "title": "身体怎样成为可以详细训练的对象",
-              "location": "第三部第1–3章",
-              "text": "时间表、空间分配和分段练习把复杂活动变成可监督和改进的动作。检查将观察、评定和档案结合，能给个体安排后续训练。全景敞视进一步说明，随时可能被看见如何使监督即使间歇发生也能持续起作用。学校、军队和工场材料说明这些技术的用途早已超过刑罚。",
+              "name": "第 3 部·“规训”：身体微观训练、检查档案与全景敞视主义",
+              "title": "《规训与惩罚》第 3 部·“规训”：身体微观训练、检查档案与全景敞视主义",
+              "location": "第 3 部《规训》第 1–3 章（「驯顺的肉体」「良好训练的手段」「全景敞视主义」）",
+              "text": "第 3 部解开第 2 部遗留的谜案：监狱之所以脱颖而出，源于早期早在修道院、军营、寄宿学校与工场成熟起来的**规训权力**（pouvoir disciplinaire）。它不是靠暴力摧残身体，而是用格子空间封闭、精确到分钟的时间表与分段姿势操练，生产出**“政治上驯顺、经济上有用”的身体**（第 1 章）。第 2 章提炼出规训成功的三大精密器械：（1）**层级监视**；（2）**规范化裁决**（不再只分合法/非法两极，而是依据微细平均常态划分无数优劣等级）；（3）集二者大成的**检查/考试**（l'examen），把原本只属于国王伟业的传记记录“反转”向下倾泻到每个普通学生、病患和犯人身上，使每个人在密密麻麻的**档案个案**中成为可干预测量的独立个体。第 3 章将杰里米·边沁的环形**全景敞视建筑**（Panopticon）提炼为现代权力运作图解：四周环形牢房在逆光下完全暴露，中心塔楼百叶窗却遮蔽了监视者是否在场；由于被监视者永远无法确定此刻塔里有没有眼睛盯着自己，**“永久可见的潜在焦虑”迫使他自动接管监视权、开始自己管教自己**。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/foucault/",
+              "readingNote": {
+                "title": "精读要点：彻底纠偏“全景敞视＝老大哥无所不在的摄像头”，以及警惕“灵魂作为身体的监狱”",
+                "summary": "边沁全景敞视最冷酷高效的地方根本不是雇一百个看守死盯着，而是哪怕塔楼此刻完全空无一人，结构不对称性依然让房间里的人不敢越雷池一步。",
+                "location": "Partie III Chs. 1–3（尤 Ch. 2 检查与个案化；Ch. 3 全景敞视主义）",
+                "closeReading": "精读第 3 部必把握三处决定性洞见：1）**权力是“生产性”而非单纯压抑性**（Ch. 3 著名警句）：“我们必须彻底停止总用否定词描写权力的效果——说什么‘它排斥、它压制、它审查、它掩盖’；事实上，**权力生产实在，生产对象域和真理仪式**”；2）**与马克思主义的补足与分歧**：马克思揭示了资本怎样在工厂购买劳动力，福柯则在底盘追问：如果没有军营、学校与工场这套把散漫农民训练成习惯准点听铃响、守秩序动作精准之现代肉体的规训技术，资本主义机器大工业甚至无从启动！；3）**为何现代人文科学（心理学、教育学、犯罪学）生于规训档案？**因为只有当医院、学校、监狱持续对百万个体做量化打分对比，“智商”“常态”“偏差人格”这些客观知识对象才得以诞生。",
+                "sources": [
+                  {
+                    "label": "SEP · Michel Foucault §4.2",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  },
+                  {
+                    "label": "IEP · Michel Foucault",
+                    "url": "https://iep.utm.edu/foucault/"
+                  }
+                ]
+              }
             },
             {
               "id": "foucault:work:discipline:sec:delinquency",
               "kind": "chapter",
-              "name": "如何解释监狱长期被批评却又被保留",
-              "title": "如何解释监狱长期被批评却又被保留",
-              "location": "第四部第1–3章，尤第2章「非法活动与违法者」",
-              "text": "监狱把剥夺自由与持续矫正结合。反复出现的失败报告促使福柯提出另一种检验：若监狱使一部分违法者成为可追踪和分类的群体，按减少犯罪衡量的失败可以与某些管理效果并存。他把生产违法者群体作为解释假说，并考察警察与监狱怎样在这条循环里衔接。",
+              "name": "第 4 部·如何解释监狱屡遭批评“失败”却依然永存？",
+              "title": "《规训与惩罚》第 4 部·如何解释监狱长期被批评却又被保留",
+              "location": "第 4 部《监狱》第 1–3 章，尤第 2 章「非法活动与违法者」",
+              "text": "第 4 部直面令人哭笑不得的历史铁事：几乎从现代监狱诞生第一天起（1820 年代），监狱就被所有调查报告批评为“非但不能减少犯罪，反而增加累犯率、摧毁出狱者生计且孕育犯罪黑帮”——奇怪的是，一百五十年来每次改革开出的药方永远只是“建更多更好的监狱”！福柯据此提出震撼社会学的**战略倒转假说**：倘若我们把“监狱未能消灭犯罪”的失败，反过来当成它真正成功执行的秘诀来阅读呢？监狱绝非一视同仁铲除一切非法活动，而是**精细区分并制造出一个孤立、易识别、有案底且高度依赖警察线人网的特殊群体——“惯犯/违法者群体”（délinquance）**。一方面，这套可控的小偷、线人与地下黑帮生态既把底层的激进政治反抗（比如早期混杂在民众违法活动里的罢工暴动）分化瓦解成普通治安案件，使其失去中下层百姓同情；另一方面，警务与监控系统借着抓捕和利用“惯犯”成功把全社会的警察触角合理延伸至每一个角落！",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/foucault/",
+              "readingNote": {
+                "title": "精读要点：从“功能主义误读”中救出福柯——是“有阴谋的总体设计”，还是“战略性挪用”？",
+                "summary": "福柯并非在编造“一群坏政客密谋故意让监狱失败来搞政治分化”的阴谋论；他描述的是某种意外产出的体制副作用一旦吻合统治需求，便被警务—司法体系固定利用。",
+                "location": "Partie IV Chs. 1–3（尤其 Ch. 2 Illégalismes et délinquance；Ch. 3 监狱群岛）",
+                "closeReading": "精读终编第 4 部须仔细体会福柯如何用社会历史论证摆脱阴谋论陷阱：1）**“非法活动”（illégalismes）的阶级分化**（Ch. 2）：在旧制度下，农民偷采木柴、市民偷税与工匠反抗常交织成片；19 世纪资产阶级一方面保留了由民事商业法院处理的“财产权与税务金融非法活动”，另一方面将底层生存窃盗全部推入刑事监狱，用贴满标签的“有前科违法者”把人民彻底隔离开来；2）**“战略性再投资”而非密谋**：在《知识与权力》访谈中福柯说明，监狱确实真切生产了高累犯率这个失败结果，但恰好因为这群受警察严密监视、靠打零工和充当线人苟活的惯犯反而能替当局打破罢工、监视街头激进分子，这套本属失败的机制就顺理成章被反复复制延续下来，并把规训标准蔓延成整个现代社会的“**监狱群岛**”。",
+                "sources": [
+                  {
+                    "label": "SEP · Michel Foucault §4.2",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  },
+                  {
+                    "label": "IEP · Michel Foucault",
+                    "url": "https://iep.utm.edu/foucault/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "foucault:work:genealogy",
           "title": "尼采、谱系学、历史",
-          "aliases": [],
+          "aliases": [
+            "Nietzsche, la généalogie, l'histoire",
+            "Nietzsche, Genealogy, History"
+          ],
           "year": "1971",
           "maturity": "deep",
-          "description": "衔接尼采与自身中期方法的关键论文，反对寻找纯洁线性起源，主张追踪实践用途的争夺与权力在身体上刻下的痕迹。",
-          "edition": "Bouchard 与 Simon 英译，Language, Counter-Memory, Practice，Cornell 1977",
+          "description": "承前启后决定福柯中期转向的关键纲领长文（原为纪念黑格尔学者让·伊波利特逝世文集而作）。借细致梳理尼采著作中关于“根源（Ursprung）”与“谱系出身（Herkunft）/冒现（Entstehung）”的词源辨析，正式确立对抗形而上学目的论与线性历史观的“谱系学”方法论。",
+          "edition": "原刊 Hommage à Jean Hyppolite (PUF 1971)；Bouchard & Simon 英译本收于 Language, Counter-Memory, Practice (Cornell UP 1977:139–164)；法文载 Dits et Écrits II",
           "source": "https://cla.csulb.edu/departments/philosophy/wp-content/uploads/2024/09/Foucault-1977-Nietzsche-Genealogy-History.pdf",
-          "readingNote": null,
+          "catalog": "https://plato.stanford.edu/entries/foucault/",
+          "readingNote": {
+            "title": "全篇导读：为什么福柯必须借助尼采，从“静态知识地层”跨入“血肉权力斗争”？",
+            "summary": "《知识考古学》能精准拍出两座知识型地层之间的巨大断裂照片，却难说明地层为何移位；尼采谱系学为福柯注入了追踪微观冲突与身体伤痕的历史动力。",
+            "location": "Nietzsche, Genealogy, History §§1–7（Cornell 1977:139–164）",
+            "closeReading": "全篇七节层层破立：第 1–2 节直斥传统哲学迷信一个纯洁无瑕、早已藏好一切本质与真理的形而上学“本源”（Ursprung）——其实在历史开端看到的往往不是神圣天启，而是卑微荒唐的篡夺与巧合；第 3–4 节提出谱系学真正聚焦的两大维度：**出身（Herkunft）**追查力量在肉体神经与习惯上刻下的伤痕（身体即刻满历史的表面），**冒现（Entstehung）**则紧盯敌对势力在没有统一剧本的非场域（non-place）拼杀交锋而意外确立的支配规则；第 5–7 节据此清算传统“大历史”的超然客观幻觉，主张“真正有效的历史（wirkliche Historie）”甘愿放弃永恒不变基石，作为解构同一性、揭穿主体虚构和消解“求真意志”纯洁神话的外科手术刀。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §4.1",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "CSULB · Foucault (1977) Nietzsche, Genealogy, History PDF",
+                "url": "https://cla.csulb.edu/departments/philosophy/wp-content/uploads/2024/09/Foucault-1977-Nietzsche-Genealogy-History.pdf"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "foucault:work:genealogy:sec:emergence",
               "kind": "chapter",
-              "name": "刑罚的现有功能不能解释它的起源",
-              "title": "刑罚的现有功能不能解释它的起源",
-              "location": "§§3–4，pp. 148–149",
-              "text": "惩罚曾被用于复仇、补偿、排除和威吓。若由眼下的用途倒推出一贯的目的，就会抹去争夺和重新使用的过程。谱系分别追踪不同实践在身体上留下的痕迹，以及某种用途在何种力量关系中形成。",
+              "name": "§§3–4·刑罚的现有功能不能解释它的起源：出身与冒现",
+              "title": "《尼采、谱系学、历史》§§3–4·刑罚的现有功能不能解释它的起源",
+              "location": "§§3–4（pp. 145–152；尤其 pp. 148–149）",
+              "text": "第 3–4 节精准承接尼采《道德的谱系》第 2 篇第 12 节最锋利的一条方法铁律：**“一件事物的现有用途，绝不等于当初制造它的目的”**。例如刑罚，在历史上曾反复被征用来达成复仇泄愤、赔款赎罪、排斥疫病、示威威吓或近代所谓“矫正灵魂”——倘若史学家偷懒地从今天某项制度（比如监狱矫正功能或客观道德律）眼下的实用功能倒推出一条“向着今天逐步进化完善”的一贯目的链，便彻头彻尾抹去了历史上残酷的力量争夺、偶然劫持与意义重新涂改！谱系学因此坚决区分寻找单一神圣起点的 **Ursprung** 与两条清醒路数：**出身（Herkunft）**拒绝高攀纯洁血统，转而摸索不同碎片实践怎样交错刻在人的肉身姿势与疾病之中；**冒现（Entstehung）**则盯住对抗双方狭路相逢、胜方强行把一套规则和解释硬加给败方的**权力冲突瞬间**——法律与道德从来不是平和协商的结晶，而是战斗暂停时把暴力制度化刻入条文的界碑。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://cla.csulb.edu/departments/philosophy/wp-content/uploads/2024/09/Foucault-1977-Nietzsche-Genealogy-History.pdf",
+              "readingNote": {
+                "title": "精读要点：从“历史并非必然如此”看谱系学独有的批判解放力",
+                "summary": "谱系学不是为了沉溺悲观地说“反正一切真理都是抢来的”；相反，它证明眼下看似天经地义的制度（比如监狱、精神病分类、标准性规范）其实诞生于极其偶然的冲突，因而“今天完全可以改写”！",
+                "location": "§§3–4（Herkunft 与 Entstehung，pp. 145–152，对照尼采 GM II §12）",
+                "closeReading": "精读 §§3–4 最要紧扣它与日后《规训与惩罚》以及当代批判理论的衔接：1）**如何辨识“身体的历史刻痕”**：不同于传统观念史只盯着书房大脑想法演变，谱系学把肉体当成铭刻营养、劳动节奏、规训姿势与创伤记忆的羊皮纸——正因身体受习惯和规训塑造，历史并不是虚无缥缈的意识飘移；2）**“非目的论批判” vs 哈贝马斯之疑**：由于谱系学拒绝站在先验普遍理性高地发号施令、只揭示制度的偶然争夺由来，哈贝马斯后来批判福柯陷入了“隐匿规范基础”；福柯派学者（如 Judith Butler、Raymond Geuss）则反驳：揭示压迫制度原非自然必然，本身就已经为受到压迫的身体打开了拒斥“被如此这般治理”的现实行动空间。",
+                "sources": [
+                  {
+                    "label": "SEP · Michel Foucault §4.1",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  },
+                  {
+                    "label": "CSULB · Nietzsche, Genealogy, History PDF",
+                    "url": "https://cla.csulb.edu/departments/philosophy/wp-content/uploads/2024/09/Foucault-1977-Nietzsche-Genealogy-History.pdf"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "foucault:work:will",
           "title": "性史·第一卷 知识的意志",
-          "aliases": [],
+          "aliases": [
+            "La Volonté de savoir",
+            "The History of Sexuality, Vol. 1",
+            "知识的意志"
+          ],
           "year": "1976",
           "maturity": "deep",
-          "description": "批判单纯的“性压抑假说”，分析告解与性科学如何生产真理话语，并在末章正式提出“生命权力”概念。",
-          "edition": "Robert Hurley 英译，Pantheon 1978",
-          "source": "https://www.thetedkarchive.com/library/michel-foucault-the-history-of-sexuality-volume-1-an-introduction",
-          "readingNote": null,
+          "description": "《性史》总导论兼第一卷（随后八年计划几度转向，第二至三卷直待临终前 1984 年方以全新伦理视角出版）。全书开宗明义推翻 17 世纪维多利亚式“性压抑假说”，借宗教告解与精神医学剖析现代西方怎样靠“将性纳入话语”生产出围绕性别与欲念的真理装置，并在第 4–5 部经典提出“权力不等于主权法律禁令”与连接身体—人口的“生命权力”（biopouvoir）。",
+          "edition": "五部分（重点第 1–2、4–5 部）；Gallimard 1976 法文原版；Robert Hurley 英译，Pantheon 1978",
+          "source": "https://plato.stanford.edu/entries/foucault/",
+          "catalog": "https://iep.utm.edu/foucault/",
+          "readingNote": {
+            "title": "全书导读：为什么大喊“解放被压抑的性本能”，搞不好反而正中现代生命权力的下怀？",
+            "summary": "福柯并非否定历史上确有过性禁忌和审查；他敏锐指出“把自己的真实身份、最隐秘真相全都压在‘我的性本质是什么’上”，恰恰是一套近代才发明出来的权力陷阱。",
+            "location": "La Volonté de savoir, Parties I–V（1976）",
+            "closeReading": "全书虽仅百余页却密度惊人：第 1–2 部拆穿赖希、马尔库塞式“性压抑与性解放”二元剧本——近代社会非但没让人闭口不谈性，反而在教堂告解室、寄宿学校建筑布局与临床性科学期刊里制造了爆炸性的“性言说”；第 3 部区分西方现代独创的“性科学”（scientia sexualis，靠坦白告解提取隐藏心理真相）与古代“爱欲技艺”（ars erotica）；第 4 部写下福柯流传最广的“权力方法论命题”（权力从底层无数不平等关系向上涌动，非某个国王私有财产；“哪里有权力，哪里就有抵抗”）；第 5 部《死亡的权力与生命的权力》更一跃把目光从微观规训抬向国家层面的“生命政治”，开启 1976–1979 年《必须保卫社会》《安全、领土与人口》与《生命政治的诞生》全套研究。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §4.3",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "IEP · Michel Foucault",
+                "url": "https://iep.utm.edu/foucault/"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "foucault:work:will:sec:speech",
               "kind": "chapter",
-              "name": "限制言说与促使言说可以同时发生",
-              "title": "限制言说与促使言说可以同时发生",
-              "location": "第二部第1章、第四部第2章",
-              "text": "把公共场合的禁忌和制度里要求的陈述分开看。告解将说话变成受引导的义务，学校也会围绕学生的性安排监视和讨论。性由此在受规定的地点被细密地记录；规定何处必须沉默与何处必须说，可以是同一安排的两面。",
+              "name": "第 1–4 部·打破“性压抑假说”：限制言说与激励言说的共谋",
+              "title": "《性史·第一卷 知识的意志》第 1–4 部·限制言说与促使言说可以同时发生",
+              "location": "第 1–2 部（尤第 2 部第 1 章「言说的煽动」）与第 4 部第 2 章「方法」",
+              "text": "面对把 17–19 世纪描成“资产阶级为了专心劳动而残酷压抑沉默性的清教徒黑夜”之流行理论（赖希、早期弗洛伊德马克思主义），福柯提出三项怀疑反问并直捣核心机制：**在公共客厅禁止粗俗词句的同时，制度装置内部却在以前所未有的狂热煽动着关于性的无穷言说！**从 16 世纪天主教特兰托会议严格要求信徒连肉欲最幽微的念头、快感与姿态细节都必须向忏悔司铎坦白，到 18 世纪欧洲寄宿中学表面避谈淫秽、实则围绕男生寝室隔板、灯光监督、校医谈话与反手淫小册子密集布防，再到 19 世纪精神医学将短暂越轨行为凝固为“同性恋/性倒错物种”，性不仅未被消灭，反而借**“将性纳入话语”**（mise en discours）变成了一切人必须向专家（牧师、医生、心理师）求证自身秘密真理的核心钥匙！第 4 部由此立起新权力观：**把权力纯粹看成只会说“不”的法律禁令（司法—话语表象）已经彻底过时**——今天真正起效的权力正是通过**生产真理与欲望分类**来穿透身体。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/foucault/",
+              "readingNote": {
+                "title": "精读要点：从精神分析“自由联想”与“性取向标签”看《知识的意志》对现代自我认同的尖锐拷问",
+                "summary": "不是“自然天生的性本能被社会硬塞进笼子”，而是恰恰在“快讲出你内心最真实的性欲望是什么、否则你就没治好”的告解机制中，“性（sexuality）”被生产成了支配自我的核心真理！",
+                "location": "Partie II Ch. 1 (言说煽动); Partie III (性科学); Partie IV Ch. 2 (权力四原则)",
+                "closeReading": "精读第 2、4 部对理解后结构主义与酷儿理论（尤巴特勒《性别麻烦》）具有直接源头意义：1）**对精神分析的双重评估**：福柯并未一笔抹杀弗洛伊德打破血缘退化论的功绩，但他指出精神分析依然坐在那把传承自中世纪告解神父的椅子上——病人躺在躺椅上挖空心思坦白内心欲望秘密，而分析师手握“解释这番话究竟是什么意思”的真理特权！；2）**“断头台问题”与权力去中心化（Partie IV Ch. 2）**：西方政治哲学在“政治理论上至今还未砍掉国王的脑袋”，还老幻想权力就是某个最高主权者坐在宝座上颁布“禁止”法令；实际上权力的微观网络自下而上生长，“有权力必有抵抗”意指电阻点恰恰内生于权力关系网本身的多元冲突。",
+                "sources": [
+                  {
+                    "label": "SEP · Michel Foucault §4.3",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  },
+                  {
+                    "label": "SEP · Feminist Perspectives on Sex and Gender",
+                    "url": "https://plato.stanford.edu/entries/feminism-gender/"
+                  }
+                ]
+              }
             },
             {
               "id": "foucault:work:will:sec:life",
               "kind": "chapter",
-              "name": "性如何成为身体与人口的交会点",
-              "title": "性如何成为身体与人口的交会点",
-              "location": "第五部「死亡的权力与生命的权力」",
-              "text": "训练使个体身体的能力、时间及活动可以调度。另一类技术将出生、死亡和健康看作总体过程。性关系同时涉及作为行为者的身体和生育等人口变化，因此会受到两种尺度的干预。",
+              "name": "第 5 部·生命权力：人体解剖政治与人口生命政治的双极交会",
+              "title": "《性史·第一卷 知识的意志》第 5 部·性如何成为身体与人口的交会点",
+              "location": "第 5 部「死亡的权力与生命的权力」（Droit de mort et pouvoir sur la vie）",
+              "text": "第 5 部勾勒现代西方权力形态最具历史跨度的总图景。古典君主**主权权力**（pouvoir souverain）的实质不对称地系于“剑之权力”——要么强行**夺去生命**（处死叛徒或征战送死），要么消极地**放任生活**（faire mourir ou laisser vivre）。自 17 世纪起，现代西方社会权力发生根本转向，变成了积极**管理、增殖并优化生命的“生命权力”（biopouvoir）**——其座右铭反转成**“让人活并放任死”**（faire vivre et laisser mourir）。福柯精辟区分了生命权力展开的两极：（1）出现较早的**人体解剖政治**（anatomo-politique du corps humain），即在学校、军队与车间把单个人体当作机器来规训增效；（2）18 世纪中叶成形的**人口生命政治**（biopolitique de la population），把整个人类物种生物学过程——出生率、平均寿命、公共卫生、住房与迁徙分布——当作宏观政治监管对象。而**“性”（la sexualité）之所以骤然跃升为现代政治的核心焦点，正因它恰好横跨这两极的十字路口**：性行为既牵涉到微观身体的规训自控，又直接决定着后代繁衍、人口健康与民族种族的宏观生命延续！",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/foucault/",
+              "readingNote": {
+                "title": "精读要点：如果现代权力致力“保护与增殖生命”，那为什么 20 世纪却爆发了人类史上最惨绝人寰的屠杀？",
+                "summary": "福柯在第 5 部与同年讲义《必须保卫社会》给出冷峻回答：正因为国家以“保卫全物种生物生命健康”的名义行动，敌对者就不再是昔日平起平坐的政治宿敌，而变成了必须被彻底清除以防污染种群健康的“生物毒素”。",
+                "location": "Partie V（主权权力 vs 生命权力；人体解剖政治与人口生命政治；常态化社会取代单纯法权）",
+                "closeReading": "精读第 5 部是接通当代阿甘本（Agamben《神圣人》）、阿基莱·姆贝贝（Mbembe 死亡政治）及女性主义生殖政治的关键枢纽：1）**“法律”逐步向“常态（Norme）”退位**：并非废除宪政法典，而是一切司法机构越来越充当医学、人口学与社会安全标准的辅助接口——法律本身开始依照“何为健康常态人口曲线”而运转；2）**“国家种族主义”的现代悖论**：过去国王为了保卫王位和领土杀人，现代极权甚至民主福利国家的暴力却打着“让我们的整体人口活得更健康、更长寿、免遭劣质基因污染”的生物医学旗号发动（“为了让你活下去，必须清除那些危害人口健康的低等分子”）——这彻底刷新了人们对现代种族灭绝与优生学的理解。",
+                "sources": [
+                  {
+                    "label": "SEP · Michel Foucault §4.3",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  },
+                  {
+                    "label": "IEP · Michel Foucault",
+                    "url": "https://iep.utm.edu/foucault/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "foucault:work:security",
           "title": "安全、领土与人口",
-          "aliases": [],
+          "aliases": [
+            "Sécurité, territoire, population",
+            "Security, Territory, Population"
+          ],
           "year": "1978/2004",
           "maturity": "deep",
-          "description": "从安全装置与规训的差别切入，追溯近代牧领权力演变为以人口统计与政治经济学为手段的“治理术”（governmentality）。",
-          "attribution": "1977–1978 年法兰西公学院讲义整理出版",
-          "edition": "Graham Burchell 英译，Palgrave Macmillan 2007",
-          "source": "https://www.academia.edu/30531237/Michel_Foucault_Security_Territory_Population_pdf",
-          "readingNote": null,
+          "description": "福柯生前最受瞩目的法兰西公学院年度课程之一（1978 年 1–4 月十三讲）。全课程上承“生命政治”问题并率先正式提出核心概念“治理术”（governmentality），先以城市规划、谷物饥荒与天花防疫对比“法律主权—规训—安全装置”三种技术，随即溯源古代东方—基督教“牧领权力”（pastoral power）如何流变世俗化为近代国家理性与警察治理。",
+          "attribution": "讲义整理出版：1977–1978 年法兰西公学院课程录音与手稿由 Michel Senellart 整理，生前未刊，2004 年由 Gallimard / Seuil 联合出版",
+          "edition": "十三讲（1978 年 1 月 11 日–4 月 5 日）；Gallimard/Seuil Hautes Études 2004；Graham Burchell 英译，Palgrave Macmillan 2007",
+          "source": "https://www.college-de-france.fr/fr/chaire/michel-foucault-histoire-des-systemes-de-pensee-chaire-statutaire",
+          "catalog": "https://www.seuil.com/",
+          "readingNote": {
+            "title": "全讲义导读：福柯在讲台上如何“自己拆了自己的台”，不再把现代社会只讲成“全封闭大监狱”？",
+            "summary": "许多读者读完 1975《规训与惩罚》误以为福柯认为现代社会只有一味封闭隔离的“规训铁笼”；短短三年后在 1978 讲台上，他紧盯自由主义经济“顺应流通与概率计算”，展现出迥异于封闭牢房的开放安全装置。",
+            "location": "Sécurité, territoire, population（2004；重点第 1–4 讲及牧领权力第 5–9 讲）",
+            "closeReading": "作为现场授课讲义（务必区分于生前精雕出版专著的探索性风格），本课程完成了一项惊人的理论自我纠偏与拓宽：首先（第 1–3 讲），福柯辨明现代治理并不是把空间锁死、命令每个人听哨站队（那是规训），而是像 18 世纪法国重农学派废除饥荒粮价严控那样，**承认事物和市场人口自带自然自发规律、放开流通边界，在总体概率分布层面上做“成本—风险调控”**；其次（第 4 讲），他正式铸造“治理术”这一二十世纪末横扫政治社会学界的总纲领；最后（第 5–13 讲）则独具慧眼地把现代福利国家和个体化治理的远古血脉，追溯到古希伯来与基督教“牧羊人照管羊群每一头羊（omnes et singulatim）”的**牧领权力**——直通翌年《生命政治的诞生》剖析当代新自由主义！",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §4.4",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "Collège de France · 福柯讲席官方档案",
+                "url": "https://www.college-de-france.fr/fr/chaire/michel-foucault-histoire-des-systemes-de-pensee-chaire-statutaire"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "foucault:work:security:sec:risk",
               "kind": "chapter",
-              "name": "以天花辨认规训与安全的差别",
-              "title": "以天花辨认规训与安全的差别",
-              "location": "1978 年 1 月 25 日讲次",
-              "text": "训练通常先定标准，再按标准区分和矫正表现。天花材料中的另一种做法先辨认不同人群的发病与死亡分布，再问能否降低特别不利的风险。这类比较要求把病例置于某个总体中，也要保留群体之间的差异。",
+              "name": "1978 年 1 月 25 日讲次·借天花防疫辨认“规训”与“安全装置”之别",
+              "title": "《安全、领土与人口》1978 年 1 月 25 日讲次·以天花辨认规训与安全的差别",
+              "location": "第 3 讲（1978 年 1 月 25 日；英译 pp. 55–86）",
+              "text": "第 1 至 3 讲构建了极富辨识力的三型对照：中世纪对付**麻风病**靠“排斥分割”的主权法典；17 世纪对付**瘟疫**靠全城宵禁、逐户登记与消毒隔绝的**规训网格**（先定好绝对无菌理想标准 norm，再强迫每个个体向标准对齐）；而 18 世纪兴起的**天花人痘与牛痘接种**则标志着全新的**安全装置**（dispositif de sécurité）登场！安全装置绝不幻想彻底零感染消灭现实（那太贵且窒息流通），也**不从理想道德标准出发强迫每个人听话（normation）**，而是：（1）借助数学概率与医学统计掌握总体**人口**中不同年龄组、城乡之间的自然发病与死亡分布（常态曲线）；（2）在明确接受接种本身也有微弱死亡风险的前提下，用**常态化（normalisation）**策略——借重较安全群体的平均常态曲线去拉低并遏制风险极高群体的异常分布，在真实自然与经济波动内部算计最优风险代价。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/foucault/",
+              "readingNote": {
+                "title": "精读要点：从“规范化（normation）”到“常态化（normalisation）”的一字之差",
+                "summary": "规训先立一个完美理想人模型再拿它切割现实（故现实永远残缺有罪）；安全机制先承认现实数据里本来就有正常波动与不同曲线，再拿多数正常区去微调收敛少数危险峰值。",
+                "location": "Lecture 3 (25 January 1978, Burchell pp. 55–86；normation vs normalisation pp. 57–63)",
+                "closeReading": "这一讲是区分福柯中期规训论与后期治理术的黄金钥匙：1）**主权、规训与安全不是“谁灭掉谁的线性历史替代”**（Lecture 1, p. 8）：福柯反复澄清三者形成“三角联动”——在安全装置占主导的今天，刑法禁令（主权）与考勤监管（规训）非但没消失，反而随人口统计安全和数字风险防控的需要而重新调配升级；2）**从粮食饥荒到自由市场逻辑**（第 2 讲与第 3 讲互文）：过去重商主义遇灾必严禁囤积、官府定死最高粮价（规训逻辑），结果反而诱发更大黑市恐慌；重农学派则放任粮价涨落自由流通，认为饥荒虽然局部死人（在个体层面残忍），但宏观人口机制会在次年丰收流通中自我稳态——这揭示出自由主义治理与现代风控之间冷酷却深层的内在谱系。",
+                "sources": [
+                  {
+                    "label": "SEP · Michel Foucault §4.4",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  },
+                  {
+                    "label": "Collège de France · 福柯讲席官方档案",
+                    "url": "https://www.college-de-france.fr/fr/chaire/michel-foucault-histoire-des-systemes-de-pensee-chaire-statutaire"
+                  }
+                ]
+              }
             },
             {
               "id": "foucault:work:security:sec:population",
               "kind": "chapter",
-              "name": "人口如何改变治理的问题",
-              "title": "人口如何改变治理的问题",
-              "location": "1978 年 2 月 1 日讲次，治理术定义",
-              "text": "人口作为治理目标，使治理者要掌握许多个体行动累积出的过程。政治经济学与安全装置分别提供知识和手段。福柯据此把国家的治理实践作为历史问题，保留主权、规训和安全一同起作用的可能。",
+              "name": "1978 年 2 月 1 日讲次·“人口”与“治理术（Governmentality）”定义",
+              "title": "《安全、领土与人口》1978 年 2 月 1 日讲次·人口如何改变治理的问题",
+              "location": "第 4 讲（1978 年 2 月 1 日；Burchell pp. 87–114，治理术经典三义 pp. 108–109）",
+              "text": "第 4 讲成为当代政治哲学引证率最高的单讲之一。福柯先以 16 世纪中叶起欧洲涌现的大量反马基雅维利《君主论》“治理艺术”（art de gouverner）文献为参照：《君主论》的核心焦虑在于保护君王对外来**领土**与臣民的脆弱外在占有；而新治理艺术却提出要像审慎持家与掌舵航海般妥善“配置人与物各自合宜的关系”。早期这一艺术仍卡在“家庭经济管理模型”太窄与“大主权领土”太宽的僵局中，直到 18 世纪**人口**（population）这个带有自有出生率、死亡率、劳动力流向与流行病规律的客观实在主体浮出水面，困局骤然打通——家庭不再是统治原型，只是人口统计下的一个信息工具！福柯遂给出**治理术（gouvernementalité）**的经典界定：一套以**人口**为主要目标、以**政治经济学**为主要知识形式、以**安全装置**为主要技术工具的权势聚合体，揭示近代国家“并非吞噬社会的怪兽，而是被不断‘治理术化’了的权力网络”。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://www.college-de-france.fr/fr/chaire/michel-foucault-histoire-des-systemes-de-pensee-chaire-statutaire",
+              "readingNote": {
+                "title": "精读要点：从“主权—领土”到“人口—政治经济学”，以及为什么说“国家本身也是治理术的产物”？",
+                "summary": "别把“国家”想成天生一块铁板先站在外面，再走出来统治人口；恰恰是围绕怎样管好经济与人口的无数微观治理术竞争，才把松散的行政机器整合成了“现代国家”。",
+                "location": "Lecture 4 (1 February 1978, Burchell pp. 87–114；马基雅维利对照 89–95；治理术定义 108–109)",
+                "closeReading": "精读本讲应掌握两项足以重写近代政治史的视角转换：1）**对马基雅维利的精准定位**（pp. 89–95）：福柯没有像常人那样把马基雅维利当成“现代政治狡诈治理第一人”，反而敏锐看出《君主论》依然是“中世纪—文艺复兴主权循环”的终点，因为马基雅维利全部心血都在问“一个外来征服者怎样守住领土不丢”；真正的现代性在于把目光从“土地面积”转到“那群既有自己自发经济冲动、又会因政策失误而减产暴动的活生生人口”；2）**“主权—规训—治理术”三角形**（p. 107）：安全政治并没有取消法律与警察规训，反而要求更周密的行政立法和个人自律——这直接为翌年《生命政治的诞生》分析德国秩序自由主义与美国芝加哥学派“人力资本”新自由主义铺平了全盘道路。",
+                "sources": [
+                  {
+                    "label": "SEP · Michel Foucault §4.4",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  },
+                  {
+                    "label": "IEP · Michel Foucault",
+                    "url": "https://iep.utm.edu/foucault/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "foucault:work:subject",
           "title": "主体与权力",
-          "aliases": [],
+          "aliases": [
+            "Le Sujet et le pouvoir",
+            "The Subject and Power"
+          ],
           "year": "1982",
           "maturity": "deep",
-          "description": "清晰回望毕生三类主体化研究，并精确界定权力关系与纯粹物理暴力、统治及自由抵抗之间的区分。",
-          "edition": "Critical Inquiry 8(4), 1982, pp. 777–795",
+          "description": "福柯生前最重要的一篇方法自述与权力理论总收束（原为 Hubert Dreyfus 与 Paul Rabinow 专著撰写的长篇跋文）。开篇震惊学界地宣布“过去二十年我的研究核心其实不是权力，而是主体”，不仅把早中晚期梳理为三条主体化路径，而且从概念上严密澄清“权力关系不同于物理暴力，它必定以对方的行动自由余地为前提”。",
+          "edition": "1982 年附于 Dreyfus & Rabinow《Michel Foucault: Beyond Structuralism and Hermeneutics》书后（Critical Inquiry 8(4), 1982:777–795）；法文载 Dits et Écrits IV",
           "source": "https://foucault.info/documents/foucault.power/",
-          "readingNote": null,
+          "catalog": "https://plato.stanford.edu/entries/foucault/",
+          "readingNote": {
+            "title": "全篇导读：为什么福柯临近晚年突然回身重述“我的真正主题从来都是主体”？",
+            "summary": "面对外界多年指控自己“把人彻底消解在无所不在的冷酷权力铁牢里、令人绝望无力反抗”，福柯用《主体与权力》作出了最清澈的概念澄清与反击。",
+            "location": "The Subject and Power, Parts I–II（Critical Inquiry 1982:777–795）",
+            "closeReading": "全篇清晰分为两半：第一部分《为何研究权力：主体问题》罕见地像画一张总体航图般回溯了自己全部著作（知识科学对象化、疯狂/病患/犯人分割实践、自我性伦理转化），同时模仿康德《什么是启蒙？》将哲学定位为诊断“当下的我们究竟是什么”，主张**不要先站在书房里空想权力的抽象本质，而要从当代反精神病学、性别平权、青年与病人抗议这些具体的“反抗直接支配之斗争”反向侦测权力运作机制**；第二部分《权力如何行使？》则像分析哲学般精确拆解“权力关系 vs 客观技术能力 vs 符号传播交流”以及“权力 vs 纯粹暴力支配”，奠定了“自由正是权力行使的前提与对手”这一经典命题。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §5",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "Foucault.info · The Subject and Power",
+                "url": "https://foucault.info/documents/foucault.power/"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "foucault:work:subject:sec:retrospect",
               "kind": "chapter",
-              "name": "回顾的解释力和边界",
-              "title": "回顾的解释力和边界",
-              "location": "pp. 777–780，前段及抵抗分析",
-              "text": "福柯把语言、劳动及生命等领域的科学对象化，与疯癫或违法者等分割实践，以及人成为自身某种主体的工作并列，并主张从具体抵抗形态切入以辨认权力作用的边界。",
+              "name": "前半·回望三条主体化路径与“从抵抗出发诊断权力”",
+              "title": "《主体与权力》前半·回顾的解释力和边界",
+              "location": "Part I: Why Study Power? The Question of the Subject（pp. 777–785；尤 777–782）",
+              "text": "福柯在此破天荒给出极具回溯整合力的自我定位：二十年来他真正勾勒的是“在我们的文化中人类如何被转变为**主体**（subject）”的三重历史模式：（1）借助语言学、经济学与生物学把言说者、劳动者与生命体固定为**科学对象化**的模式；（2）在疯癫与理智、健康与病态、守法与违法之间不断施行的**分割实践**（dividing practices）；（3）人转而借助话语与操练将自身构成为性或道德主体的**自我主体化**。为免把权力神秘化成无形怪兽，他倡议效法以“神志清醒为参照分析疯癫、以健康检验疾病”的路径，从眼下活生生的**抵抗形态**（如反对家长式父权、医学专家特权、标准化行政压抑“我是谁的权力”的“即刻斗争”）入手，看清现代政治正是将昔日基督教牧领技术世俗化为同时执行“**个体化与总体化**”的双重政体——如今解放的当务之急已不仅是抢回国家政权，更是**“拒绝我们当下被强加的身份模式”**，发明全新的主体生活形态。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://foucault.info/documents/foucault.power/",
+              "readingNote": {
+                "title": "精读要点：回溯整合还是事后重构？以及“拒绝我们所是”的真正抗争含义",
+                "summary": "当法语词“主体”（sujet）本身同时自带“臣服于他人控制之下”与“受良心和自我认识捆绑的自我认同”双关义时，反抗恰恰要从这两重捆绑的交会处撕开缺口。",
+                "location": "Critical Inquiry 1982:777–785（三大主体化模式、直接抵抗六特征与牧领国家双重绑定）",
+                "closeReading": "精读前半部要注意保持清醒的方法论反思：1）**回溯叙事的界限**：诚如早期读《临床医学的诞生》与《知识考古学》时所见，福柯 1960 年代早期原意恰恰在于悬置主体地位，故 1982 年将一切统一归纳为“主体历史”既提供了绝佳的宏阔线索，亦多少带着晚期重塑自身连续性的事后眼光（此正本条目 scopeNote 特加辨明之处）；2）**为什么当代抗争不再主要是“反剥削或反宗教迷信”，而是“反对个体化本身”（pp. 781–782）？**现代国家与福利专家机器恰恰是通过不断替你颁布“正常/异常”“合格公民/风险群体”的精确身份档案来绑定你——因此“推进新的主体性形态，同时拒绝几百年来强加于我们身上的这种个体化样式”便成了当代政治最敏锐的战线。",
+                "sources": [
+                  {
+                    "label": "SEP · Michel Foucault §5",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  },
+                  {
+                    "label": "Foucault.info · The Subject and Power",
+                    "url": "https://foucault.info/documents/foucault.power/"
+                  }
+                ]
+              }
             },
             {
               "id": "foucault:work:subject:sec:response",
               "kind": "chapter",
-              "name": "行动场域为何是权力的条件",
-              "title": "行动场域为何是权力的条件",
-              "location": "pp. 789–794，权力如何行使",
-              "text": "他以对他人可能行动的作用来区分权力与直接的物理强制。当某个做法令其他行动更容易、难以选择或代价更大时，就算对方仍有应对余地，权力关系也可以存在；应对余地正解释了反抗为何伴随权力而生。",
+              "name": "后半·“对他人行动的引导”：行动自由余地何以是权力的前提",
+              "title": "《主体与权力》后半·行动场域为何是权力的条件",
+              "location": "Part II: How is Power Exercised?（pp. 785–795；重点 pp. 789–794）",
+              "text": "后半部在概念严密性上彻底洗刷了后结构主义“宿命决定论”恶名。福柯斩钉截铁区分**暴力支配（violence）**与**权力关系（relations of power）**：直接的物理暴力仅仅作用于物理肉体或物件——它可以折断肢体、锁死手脚、直接关闭一切可能性，暴力面前只有被动承受而谈不上权力博弈；恰恰相反，真正的权力总是一种**“对可能行动施加的行动”**（an action upon an action），即引导他人行为（conduire des conduites / conduct of conduct）——诱导、阻塞、加大代价或令某些路径显得更合理顺滑。由此推出极其关键的必然推论：**权力只能对“自由的主体”（只要在他面前尚存几种可能反应和逃避或反抗的余地）行使！**只要有权力关系，就必定存在着不顺从、挣脱和策略逆转（**agonism / 持久较量**）的缝隙；反倒是当一切抵抗可能彻底归零、奴隶被彻底绑死成木偶任凭鞭打时，剩下的已不是权力关系，而是赤裸的物理强制或僵化**统治状态**（domination）。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://foucault.info/documents/foucault.power/",
+              "readingNote": {
+                "title": "精读要点：这一定义如何正面回应哈贝马斯与萨特派的“权力虚无主义”质疑？",
+                "summary": "许多批福柯者以为福柯宣称“人人都是权力的牵线木偶、毫无自由可言”；《主体与权力》用逻辑证明：假如没有自由行动者，权力本身连概念上都根本无从谈起。",
+                "location": "Critical Inquiry 1982:785–795（暴力 vs 权力 789–790；自由作为权力条件 790；策略对抗 793–795）",
+                "closeReading": "精读后半部需彻底厘清三层概念梯次（亦可对照 1984 年晚期访谈《作为自由实践的自我关怀伦理》）：1）**“能力—沟通—权力”三领域不可混同**（pp. 786–788）：制造东西的技术能力、传情达意的符号交流和引导行动的权力关系永远彼此纠缠，却不可像极端话语决定论那样粗暴划等号；2）**“流动性权力关系” vs “僵固统治状态”（domination）**：两夫妻、师生或学者之间时刻存在互相引导说服的流动性权力关系，这种不对称只要可以借战略对抗逆转就绝非罪恶；唯有当不对称权力被社会体制彻底焊死、令弱势方（比如被监禁绝望的囚徒或无权反抗的受虐者）几乎失去翻转余地时，才蜕变为必须推翻的“统治”；3）正是在这里，晚期福柯稳健接通了“如何在权力博弈里少受支配、自我塑造”的伦理实践。",
+                "sources": [
+                  {
+                    "label": "SEP · Michel Foucault §5",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  },
+                  {
+                    "label": "Foucault.info · The Subject and Power",
+                    "url": "https://foucault.info/documents/foucault.power/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "foucault:work:pleasure",
           "title": "性史·第二卷 享乐的运用",
-          "aliases": [],
+          "aliases": [
+            "L'Usage des plaisirs",
+            "The Use of Pleasure",
+            "快感的享用"
+          ],
           "year": "1984",
           "maturity": "deep",
-          "description": "从古代希腊对饮食、婚姻与爱欲的节制实践切入，将伦理分析划分为伦理实体、屈从模式、自我操练与目的论四条轴线。",
-          "edition": "Robert Hurley 英译，Vintage 1990",
+          "description": "福柯生前亲自审定的最后两部专著之一（与第三卷《自我的关怀》同于 1984 年 6 月病逝前夕问世）。全书大幅改写 1976 年原定近代《性史》计划，退溯古典希腊公元前 4 世纪色诺芬、柏拉图与医学家文献，提出严格区分于戒律法规的“自我对自我之工作”伦理分析框架（伦理实体、屈从模式、自我操练与目的论四轴）。",
+          "edition": "导言（三节）及四章（节制与饮食、家政婚姻、少年爱欲与真爱哲学）；Gallimard 1984 法文原版；Robert Hurley 英译，Pantheon 1985 / Vintage 1990",
           "source": "https://foucault.info/documents/foucault.historyOfSexuality2.en/",
-          "readingNote": null,
+          "catalog": "https://plato.stanford.edu/entries/foucault/",
+          "readingNote": {
+            "title": "全书导读：福柯临终前八年的惊人大改道——为什么要把写到一半的近代《性史》搁置，去翻柏拉图与希腊医书？",
+            "summary": "他在导言第 1 节极其坦诚地告白：若只研究医学权力与基督教欲望告解，永远只看到人“被外部真话塑造”；要理解主体自身何以成为自己经验的道德创造者，必须追踪“人如何把自身作为问题”的漫长历史谱系。",
+            "location": "L'Usage des plaisirs, Introduction §§1–3（1984）",
+            "closeReading": "全书极具哲学分量的《导言》（尤其第 2–3 节）堪称“问题化方法论（problématisation）与伦理四轴总宪章”：第 1 节把思想史界定为“思想敢于从自己原本不言自明的前提出走出来、看一看还能否另有所思的考验（l'épreuve）”；第 2 节指出古典希腊与近代基督教在“忌讳过分纵欲、看重婚姻稳固、警惕少年爱恋危险”这些表面道德建议上竟惊人相似！——既然行为条文几乎差不多，两者天翻地覆的差异到底在哪？第 3 节遂解剖出千古伦理学最精微的“道德法典 vs 自我伦理四轴”之分，并在随后四章具体验证古希腊公民男性的饮食（diététique）、家政（économique）、爱欲（érotique）与哲学真爱。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §5",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "Foucault.info · Use of Pleasure Intro §3",
+                "url": "https://foucault.info/documents/foucault.historyOfSexuality2.en/"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "foucault:work:pleasure:sec:fidelity",
               "kind": "chapter",
-              "name": "为什么相同的忠贞行为可以属于不同的伦理",
-              "title": "为什么相同的忠贞行为可以属于不同的伦理",
-              "location": "导言第3节「道德与自我实践」",
-              "text": "规则只能告诉我们什么行为受到要求。两人即使同样忠贞，一人可能时时检查欲望，另一人可能注重相互感情。福柯据此比较实践着力于何处、为何承认义务、怎样自我训练以及追求何种生活方式。",
+              "name": "导言第 3 节前段·“道德法典”与“伦理自我实践”之辨",
+              "title": "《性史·第二卷 享乐的运用》为什么相同的忠贞行为可以属于不同的伦理",
+              "location": "导言第 3 节「道德与自我实践」（Morale et pratique de soi）前段",
+              "text": "伦理学史通常只盯着禁令清单（“不可奸淫”“不可说谎”），仿佛两套戒律文本相近就代表道德相同。福柯在第 3 节层层拆出**“道德”（morale）词义中混杂的三层截然不同实在**：（1）成文规训与教条构成的外在**道德法典**；（2）社会成员对规章实际服从或违背的**现实行为道德**；（3）最具创造性也长期遭忽视的维度——个体到底怎样看待自己并与自身打交道、把自己锻造成遵守规则之道德主体的**伦理（éthique / rapport à soi）**。即使两位丈夫在表面行为上做到了完全一致的“婚姻忠贞”，甲之所以守身如玉可能因为每天严苛审查自己内心每一闪念头是否藏着魔鬼试探、生怕违背上帝永生律法；而乙之所以节制欲望，或许只因把节制看作公民尊严与互信友爱的自由风格展现！福柯据之提出比较任何时代伦理形态的四把精密尺子（四轴）：伦理实体、屈从模式、自我操练（askēsis）与目的论（telos）。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://foucault.info/documents/foucault.historyOfSexuality2.en/",
+              "readingNote": {
+                "title": "精读要点：把握晚期福柯“伦理四轴（Four Axes of Ethics）”的精密概念工具箱",
+                "summary": "同一条行为规范在不同文明里之所以意味迥异，全靠追问这四个问题：“改造自己的哪块原材料？凭什么自愿服从？用什么日常体操锻造？最后想把自己塑造成什么样的人？”",
+                "location": "Introduction §3（Hurley 1990:25–32；道德三义 25–26；伦理四轴 26–28）",
+                "closeReading": "务必将第 3 节核心**伦理四轴**精确对应文本记实核验：1）**伦理实体**（substance éthique）：我把身上的哪部分拿来做道德雕琢的材料？（古典希腊重在由行动、欲望、快感统一构成的动感能量 *aphrodisia*，基督教重在隐藏的邪恶“肉欲意图”，康德则重在纯粹理性意向）；2）**屈从模式**（mode d'assujettissement）：人为何承认自己应受该义务约束？（是为了神圣启示法典，还是出于打造“生存美学”的理性自我期许？）；3）**伦理操练**（pratique de soi / askēsis）：为了改变自己做哪些实战训练（写自省笔记、节食、考验克制）？；4）**目的论**（téléologie）：终极要把自己修炼成怎样一种人（自足自主的自由公民，还是纯洁得救的灵魂）？——这四轴至今是比较伦理学与历史哲学最锋利的分析工具。",
+                "sources": [
+                  {
+                    "label": "SEP · Michel Foucault §5",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  },
+                  {
+                    "label": "Foucault.info · Use of Pleasure Intro §3",
+                    "url": "https://foucault.info/documents/foucault.historyOfSexuality2.en/"
+                  }
+                ]
+              }
             },
             {
               "id": "foucault:work:pleasure:sec:limits",
               "kind": "chapter",
-              "name": "古代材料可以为比较提供什么",
-              "title": "古代材料可以为比较提供什么",
-              "location": "导言第3节末，四条研究轴",
-              "text": "福柯把身体、妻子、男孩和真理列为研究材料的不同轴线。比较的是这些实践在古典希腊思想中如何被提出以及要求何种生活，而不把特定社会阶层的古代理想直接照搬为现代方案。",
+              "name": "导言第 3 节末与主体四轴·古典希腊材料的边界与拒斥复古神话",
+              "title": "《性史·第二卷 享乐的运用》古代材料可以为比较提供什么",
+              "location": "导言第 3 节末，身体、妻子、男孩与真理四轴及历史对比定位",
+              "text": "导言第 3 节末把全书对前 4 世纪希腊节制观的细读锚定在围绕“身体健康节律（饮食医疗）”“持家婚姻伴侣（妻子）”“公民少年培育（男孩）”与“通达哲学真理之爱（真爱）”四重场域展开的自我支配技艺之上：对于古典希腊自由男公民而言，性欲既非魔鬼原罪，也不需要国家律法条条写死禁令；然而一旦屈从于低级口腹与爱欲放纵而丧失自我主宰（**自制 enkrateia**），一个连自己身体都管不住的人又凭什么有尊严去在广场治理妻子、奴隶和自由城邦？极为关键的是，福柯在同一时间多次严肃划清自身边界：**古典希腊“自我伦理美学”绝不是供当代社会直接复刻照搬的浪漫黄金时代**——它彻头彻尾建立在成年自由男子支配妇女、奴隶和未成年少年的严酷阶级性别不平等之上；研究古代材料的真正价值，恰恰是打破“世上只有现代强迫性法典与压抑告解一种活法”的视野窄化，启发当代人在不再复制古代排斥的前提下，重新打开“将生存塑造为自由风格实践”的想象空间。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://foucault.info/documents/foucault.historyOfSexuality2.en/",
+              "readingNote": {
+                "title": "精读要点：从“绝不怀旧崇拜古希腊”回应皮埃尔·阿多与女性主义的双重批评",
+                "summary": "福柯生前亲口说过：“古典希腊那套阳刚支配的伦理十分令人厌恶！”他真正珍视的仅仅是古代“不靠国家神明发圣旨、而通过自由自省雕塑自身”的那条形式思路。",
+                "location": "Introduction §3 末及 Chs. 1–4 主题分布（饮食、家政、爱欲、真理与自我关怀边界）",
+                "closeReading": "读至《享乐的运用》末尾应结合两重当代顶级学术交锋：1）**与古典哲学家皮埃尔·阿多（Pierre Hadot）的切磋**：阿多启发了福柯注意古人把哲学当成“精神操练”（exercices spirituels），但阿多批评福柯过度沉迷“个体美学雕塑自我（唯美主义危险）”却漏掉了斯多亚与柏拉图精神操练旨在融入宇宙普遍逻各斯整体的维度；2）**从《性史》第二卷到第三卷《自我的关怀》及第四卷遗著《肉身的忏悔》（2018）**：在紧接的罗马帝国时代（塞涅卡、爱比克泰德）自我关怀中已悄悄强化了对称伴侣关系与良心自审，直至早期基督教教父彻底把古代的“自主节制操练”扭转进服从教阶导师与永恒窥探肉欲恶念的坦白机器，正好在历史终点严丝合缝地重新接回了第一卷《知识的意志》！",
+                "sources": [
+                  {
+                    "label": "SEP · Michel Foucault §5",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  },
+                  {
+                    "label": "IEP · Michel Foucault",
+                    "url": "https://iep.utm.edu/foucault/"
+                  }
+                ]
+              }
             }
           ]
         }
@@ -7551,82 +9227,339 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "language",
       "maturity": "deep",
-      "summary": "当代哲学诠释学（解释学）的集大成者。承接海德格尔关于理解之本体论地位的洞见，伽达默尔在《真理与方法》中为“前见”与传统正名，提出“视域融合”“效果历史意识”与对话的语言本体论，捍卫人文理解中无法被自然科学方法穷尽的真理经验。",
+      "summary": "二十世纪哲学诠释学集大成者，师承海德格尔并推动当代人文理解范式彻底转向。在代表作《真理与方法》中，他反对把自然科学实验方法当作真理唯一尺度，借艺术“游戏”本体论破除主观审美意识，继而为“前见”与传统正名，提出“效果历史意识”“视域融合”及理解即实践“应用”等核心范畴，终卷确立“能被理解的存在就是语言”；随后在《哲学诠释学》收编名篇中与哈贝马斯展开著名的诠释学与意识形态批判论战。",
+      "scopeNote": "百岁学术生涯严谨而一以贯之：1922 年于马堡在新康德主义者保罗·纳托普指导下获博士学位，随即自 1923 年起追随海德格尔（1928 年完成教授资格论文，1931 年出版《柏拉图的辩证伦理学》），深植古希腊实践哲学与语文学训练；二战后先任莱比锡大学校长，后长期执教海德堡大学，1960 年花甲之年出版体系主著《真理与方法》（全集 GW 1），引发埃米利奥·贝蒂方法论客观主义质疑与 1967–1971 年著名的“伽达默尔—哈贝马斯之争”（相关核心论文除汇入 GW 2《真理与方法补编》，英译选编本即 1976 年《哲学诠释学》）；1981 年巴黎更与德里达展开跨欧陆“理解融合 vs 解构断裂”交锋。",
       "source": "https://plato.stanford.edu/entries/gadamer/",
+      "additionalSources": [
+        {
+          "label": "SEP · Hermeneutics",
+          "url": "https://plato.stanford.edu/entries/hermeneutics/"
+        },
+        {
+          "label": "IEP · Hans-Georg Gadamer",
+          "url": "https://iep.utm.edu/gadamer/"
+        },
+        {
+          "label": "SEP · Friedrich Daniel Ernst Schleiermacher",
+          "url": "https://plato.stanford.edu/entries/schleiermacher/"
+        },
+        {
+          "label": "SEP · Wilhelm Dilthey",
+          "url": "https://plato.stanford.edu/entries/dilthey/"
+        }
+      ],
+      "corpus": {
+        "note": "德文标准全集为图宾根 Mohr Siebeck 出版社十卷本 Gesammelte Werke（GW 1–10，1985–1995）：GW 1 为主著《真理与方法》（Hermeneutik I: Wahrheit und Methode，分艺术、精神科学与语言三大部分）；GW 2 为《真理与方法补编》（Hermeneutik II: Ergänzungen, Register，收 1960 年后《诠释学问题的普遍性》《修辞学、诠释学与意识形态批判》等重要反思与答辩文章）。英译《真理与方法》通行 Joel Weinsheimer 与 Donald G. Marshall 修订全译本（1989 / Bloomsbury）；《哲学诠释学》（Philosophical Hermeneutics, 1976）由 David E. Linge 选编英译（UC Press）。中文通行洪汉鼎《真理与方法》修订全译本与夏镇平/宋建平《哲学解释学》译本。",
+        "references": [
+          {
+            "label": "SEP · Hans-Georg Gadamer 主条目",
+            "url": "https://plato.stanford.edu/entries/gadamer/"
+          },
+          {
+            "label": "Mohr Siebeck 官网（GW 全集出版方）",
+            "url": "https://www.mohrsiebeck.com/"
+          },
+          {
+            "label": "UC Press · Philosophical Hermeneutics",
+            "url": "https://www.ucpress.edu/books/philosophical-hermeneutics-30th-anniversary-edition/paper"
+          }
+        ]
+      },
+      "keywords": [
+        "哲学诠释学",
+        "游戏本体论",
+        "前见正名",
+        "效果历史意识",
+        "视域融合",
+        "语言本体论"
+      ],
       "featuredWorkTitles": [
-        "真理与方法"
+        "真理与方法",
+        "哲学诠释学"
       ],
       "themes": [
         {
+          "id": "gadamer:theme:art-play-ontology",
+          "title": "艺术真理体验与“游戏”本体论",
+          "guide": "为证明“真理绝不限于自然科学方法可控范围”，《真理与方法》第 1 部首先借人文主义教化传统与艺术经验破局：批判康德将审美鉴赏抽离真知范畴的“审美主体化”倾向，以不以玩家主观意识为中心的“游戏”（Spiel）及“向构造的转化”揭示艺术作品自有其发生真理的存在方式。",
+          "workIds": [
+            "gadamer:work:truth-and-method"
+          ]
+        },
+        {
           "id": "gadamer:theme:prejudice-tradition",
-          "title": "前见正名与效果历史意识",
-          "guide": "反驳启蒙运动“反对一切前见的前见”，指出人总是站在特定历史传统中发问；理解并非跨越时间去复原孤立的作者心理，而是在传统持续发生作用的“效果历史”中展开。",
+          "title": "前见正名、时间距离与传统权威",
+          "guide": "针对浪漫派诠释学（施莱尔马赫还原作者原意）与历史主义（狄尔泰借方法论重建过去客观性）的盲区，伽达默尔指出启蒙运动本身正抱持“反对一切前见的前见”。依托海德格尔的前理解结构，他论证时间距离与传统权威不是阻碍认识的灰尘，而是筛选真伪前见并让意义显现的生产性条件。",
           "workIds": [
             "gadamer:work:truth-and-method"
           ]
         },
         {
           "id": "gadamer:theme:fusion-horizons",
-          "title": "视域融合、应用与游戏本体论",
-          "guide": "以艺术作品的“游戏”结构破除主观审美意识，并说明真正的理解总包含解释者视域与文本视域的相互碰撞与“视域融合”，且理解始终内含当下的实践应用。",
+          "title": "效果历史意识、视域融合与实践应用",
+          "guide": "真正的人文理解既非逃回过去作者大脑，亦非黑格尔式的绝对精神自我透明，而是清醒自觉自身身处历史洪流中的“效果历史意识”。解释者携当下视域与文本视域展开碰撞交汇的“视域融合”，且如同亚里士多德实践智慧（phronesis）和法官判案一样，理解本身内在地包含当下处境的“应用”。",
           "workIds": [
             "gadamer:work:truth-and-method"
           ]
         },
         {
           "id": "gadamer:theme:language-dialogue",
-          "title": "问答逻辑与语言本体论",
-          "guide": "“能被理解的存在就是语言。”一切理解最终采取与文本及他人持续问答对话的形式，语言不是主体操纵的工具，而是世界向我们敞开的普遍媒介。",
+          "title": "问答逻辑、语言本体论与批判理论交锋",
+          "guide": "“能被理解的存在就是语言。”第 3 部与《哲学诠释学》把语言确立为使世界与事物得以向人类敞开的普遍存在论媒介，并将理解拆解为向文本发问且容文本反问的开放对话；面对哈贝马斯关于“系统扭曲交流与意识形态批判”的挑战，伽达默尔坚持批判反思自身永远运作于语言传统与对话内部。",
           "workIds": [
             "gadamer:work:truth-and-method",
             "gadamer:work:philosophical-hermeneutics"
           ]
         }
       ],
+      "themeRelations": [
+        {
+          "from": "gadamer:theme:art-play-ontology",
+          "to": "gadamer:theme:prejudice-tradition",
+          "label": "体验外延",
+          "note": "借艺术作品的“游戏”结构拆破纯主观“体验”与“审美分化”后，理解史学、法律与哲学文本同样从主客操纵方法还原为人在历史传统中的参与事件。"
+        },
+        {
+          "from": "gadamer:theme:prejudice-tradition",
+          "to": "gadamer:theme:fusion-horizons",
+          "label": "能动深化",
+          "note": "为前见与传统权威正名绝不等于被动守旧；正是经由效果历史意识的自觉、时间距离的沉淀筛选与具体实践应用，过去才在当下视域融合中获得新生。"
+        },
+        {
+          "from": "gadamer:theme:fusion-horizons",
+          "to": "gadamer:theme:language-dialogue",
+          "label": "存在论收束",
+          "note": "跨越古今两大视域何以可能彼此融通碰撞？全书第 3 部揭示问答对话与作为普遍存在媒介的“语言性”正是视域融合的根基。"
+        },
+        {
+          "from": "gadamer:theme:prejudice-tradition",
+          "to": "gadamer:theme:language-dialogue",
+          "label": "批判论辩",
+          "note": "伽达默尔赋予传统权威与语言前见的核心地位，直接激发了哈贝马斯从精神分析与意识形态批判立场发起的十年交锋与普遍性追问。"
+        }
+      ],
       "works": [
         {
           "id": "gadamer:work:truth-and-method",
           "title": "真理与方法",
-          "aliases": [],
+          "aliases": [
+            "Wahrheit und Methode",
+            "Truth and Method"
+          ],
           "year": "1960",
           "maturity": "deep",
-          "description": "哲学诠释学奠基巨著，分艺术真理、精神科学理解与语言本体论三部，系统论证人文理解的真理经验超越单纯的方法论控制。",
-          "readingNote": null,
+          "description": "二十世纪哲学诠释学当之无愧的奠基巨著（GW 1）。针对现代实证科学垄断“真理”定义并强令精神科学照搬客观方法的危机，全书以艺术体验、历史理解与语言媒介三大部分严密论证：理解不是人掌握的一套技术操作工具，而是人在历史存在之中遭遇真理的原初方式。",
+          "edition": "导论与三大部分；Mohr Siebeck GW 1（1960 初版，1965/1972/1986 增补）；英译 Weinsheimer & Marshall 2nd rev. ed.",
+          "source": "https://www.mohrsiebeck.com/",
+          "catalog": "https://plato.stanford.edu/entries/gadamer/",
+          "readingNote": {
+            "title": "全书导读：书名《真理与方法》的意思难道是“反对科学方法”吗？",
+            "summary": "伽达默尔自己反复澄清：书名绝非否定历史语文学方法或自然科学方法的必要价值，而是反问“科学方法之外并先于方法的真理经验是如何发生的”。",
+            "location": "Wahrheit und Methode, Einleitung & Teile I–III（GW 1:1–494）",
+            "closeReading": "全书结构在当代哲学中堪称建筑典范：在《导论》中，伽达默尔提出根本问题——“不仅在科学内部，而且在科学控制范围之外的艺术、哲学与历史传统里，究竟如何发生我们自身无法随意支配的真理经验？”第 1 部之所以不先谈文本解读、偏偏从“艺术体验”开讲，是为了先把从康德到 19 世纪美学把真理关进“纯粹主观快感”黑屋的成见彻底掀翻；第 2 部借此势头横扫施莱尔马赫与狄尔泰仍想讨好科学客观性的浪漫派诠释学，借海德格尔的存在论转向立起“前见—效果历史—视域融合—应用”四重柱石；第 3 部更一跃把哲学诠释学推向普遍语言本体论，回应“究竟什么是可被理解的存在”。",
+            "sources": [
+              {
+                "label": "SEP · Hans-Georg Gadamer §2–4",
+                "url": "https://plato.stanford.edu/entries/gadamer/"
+              },
+              {
+                "label": "SEP · Hermeneutics §3",
+                "url": "https://plato.stanford.edu/entries/hermeneutics/"
+              }
+            ]
+          },
           "sections": [
+            {
+              "id": "gadamer:work:truth-and-method:sec:play-aesthetic-truth",
+              "kind": "chapter",
+              "name": "第 1 部·批判审美主观化与艺术作品的“游戏”本体论",
+              "title": "《真理与方法》第 1 部·批判审美主观化与艺术作品的“游戏”本体论",
+              "location": "Teil I（GW 1:9–174；人文 Leitbegriffe 15–47；康德批判 48–86；游戏 107–139）",
+              "text": "第 1 部率先保卫被实证主义蔑视的人文教化传统（Bildung、共通感 sensus communis、判断力与趣味，Teil I.1.A），随即直击**康德《判断力批判》如何无意中酿成近代美学的致命收缩**（Teil I.1.B–C）：康德为了替“审美趣味”争得独立于科学概念与道德律的地盘，把美严格限定为不涉概念认识与利害的纯主观反思愉悦，结果顺带剥夺了艺术宣告客观真理的资格，滋生出 19 世纪把画作和音乐会从宗教与城邦生命里剥离进孤立博物馆、只供人搜集刹那心理震颤的“**审美分化**”（ästhetische Unterscheidung）与“体验美学”。为扭转这一主观主义，第 1 部第 2 章以**游戏（Spiel）**作为艺术存在论的向导：游戏绝不是玩家脑子里轻松随意的心理态度；恰恰相反，**是游戏玩弄玩家而非玩家操纵游戏**——无论水波往复、戏剧上演还是观画凝神，游戏都靠自身来回往返的秩序牵引参与者忘我投入，并通过**向构造的转化**（Verwandlung ins Gebilde）让世界混沌凝成比日常更真实的可理解整体。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/gadamer/",
+              "readingNote": {
+                "title": "精读要点：从“向构造的转化”看为什么《哈姆雷特》的演出不是原著“复制品”，而是作品存在的实现",
+                "summary": "对伽达默尔而言，一首贝多芬奏鸣曲若无人演奏、一幅画若无人凝视，绝不意味着它“本来完全现成地躲在乐谱纸张里”，而是每一次真诚演出和当代重读都在共同建构作品自身。",
+                "location": "Teil I.1.B（康德批判）& Teil I.2.A–C（Spiel、Verwandlung ins Gebilde、Gleichzeitigkeit，GW 1:48–174）",
+                "closeReading": "细读第 1 部要抓住两个高频考辩概念：1）**对康德《判断力批判》的精确批评**：伽达默尔非常尊重康德将审美判断锚定在普遍“共通感”，却指出当康德把“自由美”（壁纸花纹）设为纯粹示范、并把“天才”高抬为无规则神迹时，后继浪漫派就把美学彻底推入了脱离现实真伪的主观主义孤岛；2）**“同时代性”（Gleichzeitigkeit）与表演中介**：借鉴克尔凯郭尔术语，指出节日或悲剧演出将遥远过去拉入当下彻底在场（“同一时代”），绝不存在所谓脱离具体历史演出与理解视角的“唯一干瘪原初本貌”（这一洞见立刻在第 2 部化为理解一切历史文献的总模型）。",
+                "sources": [
+                  {
+                    "label": "SEP · Hans-Georg Gadamer §2",
+                    "url": "https://plato.stanford.edu/entries/gadamer/"
+                  },
+                  {
+                    "label": "SEP · Kant's Aesthetics and Teleology",
+                    "url": "https://plato.stanford.edu/entries/kant-aesthetics/"
+                  }
+                ]
+              }
+            },
             {
               "id": "gadamer:work:truth-and-method:sec:rehabilitation-prejudice",
               "kind": "chapter",
-              "name": "前见、传统与视域融合",
-              "title": "《真理与方法》前见、传统与视域融合",
-              "location": "第2部第2章第1节",
-              "text": "伽达默尔论证历史距离并非理解的障碍，而是筛选真假前见的生产性条件；在解释者向文本提问、文本亦反问解释者的过程中，过去与现在的视域彼此融合。",
+              "name": "第 2 部前段·历史主义困境、前见正名与时间距离",
+              "title": "《真理与方法》第 2 部前段·历史主义困境、前见正名与时间距离",
+              "location": "Teil II.1 & II.2.A（GW 1:177–305；重点前见与传统 270–305）",
+              "text": "第 2 部首先梳理 19 世纪浪漫派诠释学与历史学派（Teil II.1）：施莱尔马赫企图靠心理神入“比作者理解自己更透彻地重建原初创造瞬间”；狄尔泰则想在自然科学外替精神科学奠定同样客观严谨的认识论方法。伽达默尔指出狄尔泰仍困在“科学方法即唯一客观标准”的笛卡尔幻影里：人若真能彻底跳出自己所处的历史流变站在真空观测过去，那个人恰恰什么也看不懂！据此，他在第 2 编第 2 章亮出震动现代思想界的**前见正名**：启蒙运动狂热追求无前提的纯白理性，恰恰陷入了**“反对一切前见的前见”**（Vorurteil gegen Vorurteile）。人总已经在传统语言和历史先入之见（即海德格尔所说的前理解）中发问；**前见**（Vorurteil）在德语原义中只是“在一切证据终审前先行作出的初判”，它既有蒙蔽视线的盲目偏见，也有开启理解视野的建设性前见。真正分辨二者的过滤网不是自我清空，而是**时间距离**（Zeitenabstand）——历史流逝并非隔断真相的泥潭，恰恰是令同时代琐碎利害沉淀消散、让真正有价值的意义浮现出来的生产力。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/gadamer/",
+              "readingNote": {
+                "title": "精读要点：“权威”并不等于强权盲从！——伽达默尔对启蒙理性与传统权威的重释",
+                "summary": "伽达默尔冒天下之大不韪为“前见”与“权威”平反，绝不是替独裁或教条辩护；他严格区隔了“建基于权势强迫的服从”与“因承认对方洞察高于自己而产生的理性权威”。",
+                "location": "Teil II.1（施莱尔马赫/狄尔泰）& Teil II.2.A（前见、权威与时间距离 GW 1:270–305）",
+                "closeReading": "这一章最容易遭批评者（甚至早期哈贝马斯）贴上“传统保守主义”标签，读时务必紧盯三处辩证转折：1）**针对“恢复作者心理原意”的彻底否定**：如果读《理想国》只是去窥测柏拉图当时心情如何、读法条只是揣摩古代立法人私下脑瓜想什么，那么一切经典都会沦为死去的好古标本；理解不是“心理复原”，而是**与文本所言之“事象”（die Sache）共谋争论**；2）**权威的理性根基**（GW 1:284）：老师或经典享有的权威之所以区别于专制压迫，恰恰在于它必须靠“经受批判性承认：我目前还不如它洞见深邃”来维系，一旦强迫而非说服居主，权威就堕落成暴力；3）后来伽达默尔在再版注中也诚恳补充：并非非要隔开几百年历史才有时间距离，任何跨文化、跨他者的“间距”都能起到检验自我盲点的过滤作用。",
+                "sources": [
+                  {
+                    "label": "SEP · Hans-Georg Gadamer §3.1",
+                    "url": "https://plato.stanford.edu/entries/gadamer/"
+                  },
+                  {
+                    "label": "SEP · Friedrich Daniel Ernst Schleiermacher",
+                    "url": "https://plato.stanford.edu/entries/schleiermacher/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "gadamer:work:truth-and-method:sec:effective-history-application",
+              "kind": "chapter",
+              "name": "第 2 部后段·效果历史意识、视域融合与作为“应用”的实践智慧",
+              "title": "《真理与方法》第 2 部后段·效果历史意识、视域融合与作为“应用”的实践智慧",
+              "location": "Teil II.2.A 末–C（GW 1:305–384；应用 312–346；效果历史意识与对话 346–384）",
+              "text": "第 2 部后半段依次锻造出哲学诠释学三大核心基石。第一，**效果历史**（Wirkungsgeschichte）与**效果历史意识**（wirkungsgeschichtliches Bewusstsein）：历史传统绝非死在背后的陈列品，而是此刻就在悄然塑形我们提问方式与理解眼光的活力量；所谓效果历史意识，既是“被历史效果深刻造就的意识”，更是清醒自觉到自身有限性、决不妄称自己能像黑格尔“绝对知识”那样彻底穿透整个历史的意识（GW 1:346–368）。第二，**视域融合**（Horizontverschmelzung）：过去文本和当下解释者各自立身于自己的处境视野（视域既不完全封闭死寂，也非孤立漂浮）；理解既不能靠幻想抹掉自己走进古人心里，也不能粗暴用今天成见强奸古人，而是在不断遭遇他者反驳时拓展重塑双方边界，生成彼此融通的新视域。第三，重铸**应用**（Applikation）：借亚里士多德《尼各马可伦理学》卷六的**实践智慧**（phronesis，区别于背熟手册就能套用的制作技艺 techne）及法学、神学诠释传统，证明理解绝非“先关门想通纯文本原意，出门再找案例应用”；如同法官审案总要结合当下具体案情才真正领会法律条文意义，**“应用”从一开始就内在于每一次真实理解的核心之中**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/gadamer/",
+              "readingNote": {
+                "title": "精读要点：为什么说理解的真正逻辑是“问题与回答的辩证法”，而亚里士多德 phronesis 是其灵魂？",
+                "summary": "没有一个人能平白无故“客观看懂”一句话，除非他先重建出这句话究竟在回应生活与思想里哪一个紧迫的“问题”。",
+                "location": "Teil II.2.B（Applikation & Phronesis, GW 1:312–329）& II.2.C（我—你关系与问答逻辑 346–384）",
+                "closeReading": "精读本节应牢牢把握三条核心理路：1）**三种“我—你”（Ich-Du）体验阶梯**（GW 1:363–368）：第一层把他人/文本当作只求预测规律的客观对象（自然科学）；第二层虽在历史里看见“你”的独特性却反身自居全知权威（历史主义以为能居高临下替作者心理定性）；唯有第三层真正的诠释学经验，甘愿把文本视作一个有话对我说、随时能击碎我先前傲慢预设的活生生“你”；2）**“理解的三大要素统一”**：18–19 世纪把精微理解（subtilitas intelligendi）、清晰解释（explicandi）与现实应用（applicandi）切成三段流水线；伽达默尔证明它们是同一回事，缺了实践处境涉入就根本没有“理解”；3）借柯林武德（Collingwood）发展出的“问答逻辑”（GW 1:375–384）宣告了后续第 3 部的必然出场。",
+                "sources": [
+                  {
+                    "label": "SEP · Hans-Georg Gadamer §3.2",
+                    "url": "https://plato.stanford.edu/entries/gadamer/"
+                  },
+                  {
+                    "label": "SEP · Aristotle's Ethics",
+                    "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+                  }
+                ]
+              }
             },
             {
               "id": "gadamer:work:truth-and-method:sec:being-understood-language",
               "kind": "chapter",
-              "name": "语言作为诠释学经验的媒介",
-              "title": "《真理与方法》语言作为诠释学经验的媒介",
-              "location": "第3部第1、3章",
-              "text": "阐明理解、解释与语言的内在统一性，并提出名言“能被理解的存在就是语言”，确立诠释学作为普遍哲学视角的地位。",
+              "name": "第 3 部·语言作为诠释学经验的媒介与存在论转向",
+              "title": "《真理与方法》第 3 部·语言作为诠释学经验的媒介与存在论转向",
+              "location": "Teil III（GW 1:387–494；尤 Ch. 1 387–409 & Ch. 3 442–494）",
+              "text": "第 3 部将前述全部人文理解分析升华为全哲学视域下的**语言本体论**。面对柏拉图《克拉底鲁篇》开启的工具论偏见与近代唯名论习惯（将语词视作人类发明出来贴在现成思维或物理客体上的外在标签工具），伽达默尔取道奥古斯丁基督教“内在言辞”（verbum interius）与洪堡“世界观即语言观”，论证**思维与语言根本不能拆成两截**：既不存在全无语言依托的“纯思胚胎”，语言也绝非主体手心里任意摆布的操纵器械。对话双方并不是在各自使用语言工具说服对方，而是共同跌入并顺从“谈话自身引领出来的事象真理”（“我们越是一场真正的对话，我们就越不是由谁单方指挥这场对话”）。全书遂于终章第 3 节立下二十世纪名言：**“能被理解的存在就是语言”**（Sein, das verstanden werden kann, ist Sprache，GW 1:478）——语言不是把人与真实世界隔开的一堵墙，而是事物自身得以向人类敞开并成为世界（Welt，区别于动物死板反应的环境 Umwelt）的普遍栖居媒介。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/hermeneutics/",
+              "readingNote": {
+                "title": "精读要点：“能被理解的存在就是语言”是极端语言唯心论（断言石头和历史不存在于语言之外）吗？",
+                "summary": "恰恰相反！伽达默尔说的绝不是“存在等于一堆词汇”，而是“凡是能够走进人类领会之光中的存在，必以语言的敞开方式向我们道出自身”。",
+                "location": "Teil III Chs. 1–3（GW 1:387–494；尤 Ch. 3.C 语言性作为世界经验与思辨结构 442–494）",
+                "closeReading": "精读第 3 部最须防备两种误读并接通当代论争：1）**精准读懂那句名言的限定定语**（GW 1:478）：伽达默尔写的是“**能够被理解的**存在（Sein, das verstanden werden kann）”，同时一再承认存在本身永远带着语言说不尽的厚重余地与有限性——“语言正是由于言说了某个东西，才同时让尚待言说的无穷世界作为背景显现出来”（语言的**思辨性 Spekulative**，如同一面镜子映出远超框内的全景）；2）**翻译与理解的实质**：用一种外语翻译经典，为什么永远不可能只做逐词机械替换，而总带有一定程度的诠释改造甚至痛失某些韵味？正因语言就是承载生活世界的存在方式；3）这一主张立刻引发了 1960 年代哈贝马斯（质疑“语言外还存在着经济劳动和权力暴力！”）与 1981 年德里达（质疑“寻求视域融合是否在偷偷追求完满在场的逻各斯？”）的双重拷问。",
+                "sources": [
+                  {
+                    "label": "SEP · Hans-Georg Gadamer §4",
+                    "url": "https://plato.stanford.edu/entries/gadamer/"
+                  },
+                  {
+                    "label": "SEP · Hermeneutics §3.2",
+                    "url": "https://plato.stanford.edu/entries/hermeneutics/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "gadamer:work:philosophical-hermeneutics",
           "title": "哲学诠释学",
-          "aliases": [],
+          "aliases": [
+            "Philosophical Hermeneutics",
+            "哲学解释学"
+          ],
           "year": "1960–1972/1976",
-          "maturity": "guided",
-          "description": "收录伽达默尔 1960 年代深化诠释学普遍性并与哈贝马斯展开意识形态批判辩论的核心论文。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "集中展现《真理与方法》问世后伽达默尔与同时代欧陆哲学界正面交锋的思想精华集（以 1976 年 David E. Linge 选编英译本通行学界，核心德文篇目均收入全集 GW 2《补编》）。重点包含论证诠释学超越科学主义的《诠释学问题的普遍性》（1966），以及正面迎战法兰克福学派领军人物尤尔根·哈贝马斯意识形态批判的《修辞学、诠释学与意识形态批判》（1967）等名篇。",
+          "edition": "David E. Linge 选编英译本（UC Press 1976/2008）；德文原篇分见 Mohr Siebeck GW 2（Hermeneutik II）",
+          "source": "https://www.ucpress.edu/books/philosophical-hermeneutics-30th-anniversary-edition/paper",
+          "catalog": "https://plato.stanford.edu/entries/gadamer/",
+          "readingNote": {
+            "title": "全书导读：为什么说《真理与方法》出版后的二十年答辩，才真正擦亮了哲学诠释学的批判锋芒？",
+            "summary": "许多只停在 1960 年文本的读者常误判伽达默尔盲目护短传统；正是通过迎战阿佩尔、哈贝马斯与贝蒂的密集论战，伽达默尔严密划清了诠释反思与技术主义狂妄的界线。",
+            "location": "Philosophical Hermeneutics（Linge 1976:3–104；对照 GW 2:219–275）",
+            "closeReading": "本书第一部分收录的几篇核心理论论文（尤以 1966 年《诠释学问题的普遍性》与 1967 年《论诠释学反思的范围与功能》为双璧）清晰交代了两个在《真理与方法》里尚显隐含的关键问题：首先，现代社会最致命的威胁到底是什么？伽达默尔指认不是“传统太多”，而是把一切人类公共决断交由“冷酷专家技术统治与单向实证方法”接管的科学主义迷信；其次，当哈贝马斯质问“如果一切理解都在语言传统内发生，拿什么打破靠暴力维持的剥削性假传统？”，伽达默尔逐条回击了以“心理医生居高临下治疗愚昧病患”自居的意识形态批判野心，由此展开二十世纪下半叶最富教益的跨传统哲学大辩论。",
+            "sources": [
+              {
+                "label": "SEP · Hans-Georg Gadamer §5",
+                "url": "https://plato.stanford.edu/entries/gadamer/"
+              },
+              {
+                "label": "UC Press · Philosophical Hermeneutics",
+                "url": "https://www.ucpress.edu/books/philosophical-hermeneutics-30th-anniversary-edition/paper"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "gadamer:work:philosophical-hermeneutics:sec:universality-hermeneutics",
+              "kind": "chapter",
+              "name": "《诠释学问题的普遍性》·穿透两种异化与前科学生活世界",
+              "title": "《哲学诠释学·诠释学问题的普遍性》·穿透两种异化与前科学生活世界",
+              "location": "Linge 1976:3–17；德文原载 GW 2:219–231（1966）",
+              "text": "1966 年这篇纲领名文开宗明义回答：“为什么原本属于《圣经》释义与古典语文学的技术性解释学，在 20 世纪竟跃升为关乎整个人类生存的普遍哲学问题？”伽达默尔首先解剖阻碍人们接近真理的**双重现代异化**：（1）**审美意识的异化**（把艺术封存进脱离生活信仰的艺术欣赏画廊）；（2）**历史意识的异化**（把一切过去文明摆进博物馆标本柜，用冷冰冰的方法论客观测量替代活生生的叩问，仿佛我们自己完全独立于历史之外）。而现代技术专家统治正靠这两种异化垄断了理性定义权。破局之处在于揭示一切实证科学提出问题与验证命题之前，必然先栖身于前科学的**生活世界对话**与共同语言的开放视域之中：只有敢于暴露自己前见并把真正令自己困惑的疑问摆上台面，科学与日常生命之间的裂隙才得以在持续对话中被弥合。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/gadamer/",
+              "readingNote": {
+                "title": "精读要点：从胡塞尔“生活世界”到伽达默尔“诠释学的普遍性”",
+                "summary": "连最严密的现代物理学实验也无法用公式直接解释“为何此刻人类选择立这个课题而非那个课题”——科学提问的动机永远扎根于语言承载的生活世界问题域。",
+                "location": "The Universality of the Hermeneutical Problem（Linge 3–17 / GW 2:219–231）",
+                "closeReading": "把这篇 1966 年浓缩文本与《真理与方法》第 3 部对读最为省力清晰：1）**“前见的双重面孔”再次精炼出场**（Linge p. 9）：伽达默尔极其精彩地将前见喻为人类迎向世界的“开放偏向”（biases of our openness to the world）——若没有先行抱持某些关注焦点与期待视域，一张空白照相底片根本分不清哪些信息重要；2）**批判专家治国（Technocracy）**：当现代社会遇到伦理争议与公共危机时，只求寻找“绝对中立算法或民调工具”的冲动恰好逃避了公民本该在公共言语里互相说服并承担共同责任的实践智慧任务。",
+                "sources": [
+                  {
+                    "label": "SEP · Hans-Georg Gadamer §5",
+                    "url": "https://plato.stanford.edu/entries/gadamer/"
+                  },
+                  {
+                    "label": "SEP · Hermeneutics",
+                    "url": "https://plato.stanford.edu/entries/hermeneutics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "gadamer:work:philosophical-hermeneutics:sec:scope-reflection-habermas",
+              "kind": "chapter",
+              "name": "《论诠释学反思的范围与功能》·答哈贝马斯与意识形态批判论争",
+              "title": "《哲学诠释学·论诠释学反思的范围与功能》·答哈贝马斯与意识形态批判论争",
+              "location": "Linge 1976:18–43；德文《修辞学、诠释学与意识形态批判》（1967，GW 2:232–250）",
+              "text": "此文构成二十世纪下半叶著名的**“伽达默尔—哈贝马斯之争”**最具锋芒的正面交锋。此前哈贝马斯虽盛赞《真理与方法》击破实证主义的功绩，却犀利指控伽达默尔把传统权威与语言共识捧得太高——**既然现实语言本身常被物质劳动剥削与政治强制系统性地扭曲（即“意识形态”），单靠身处传统内部“视域融合”岂非无力识破暴政伪装？**哈贝马斯于是提议效法弗洛伊德精神分析治疗，由掌握解放社会科学的批判者从外部拆穿被压抑的虚假共识。伽达默尔针锋相对地打出两记沉重反击：**（1）批判反思永无“超脱语言的阿基米德支点”**：即便揭露某段传统是统治阶级的谎言，揭露者所用的规范尺度与解放诉求依然只能借由既有的语言与人类正义感才能被说服接受；**（2）“心理医生隐喻”的隐秘专制危险**：当社会批判家自诩醒着去替“昏迷不醒受意识形态洗脑的普通大众”做治疗时，他早已暗中把公民关系降格成了单向不平等的医患操纵，背离了平等商谈的民主初衷！",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/gadamer/",
+              "readingNote": {
+                "title": "精读要点：伽达默尔—哈贝马斯之争谁赢了？——保罗·利科提出的著名综合",
+                "summary": "这场持续数年的君子大辩论没有一方把对方打倒在地，反而逼出了当代哲学关于“传统归属 vs 批判疏离”最深刻的双向校正。",
+                "location": "On the Scope and Function of Hermeneutical Reflection（Linge 18–43 / GW 2:232–250）",
+                "closeReading": "精读此文须对照哈贝马斯《社会科学的逻辑》与后来保罗·利科（Paul Ricoeur）的经典仲裁：1）**哈贝马斯抓住了伽达默尔的真实软肋**：《真理与方法》往往假设经典传统自带理性的说服力，确实过少剖析暴力饥饿、传播垄断和经济剥削怎样在人开口说话之前就已经封住了弱者的喉咙（伽达默尔本人也在后续回应《答辩》中承认劳动与统治确实是推动诠释边界突破的实在条件）；2）**伽达默尔同样击中了哈贝马斯早年认识论的软肋**：借着这场争论的刺痛，哈贝马斯在 1970 年代以后彻底放弃了早期把“社会批判比作精神分析师治病”的危险隐喻，转而提出任何规范批判本身都必须走进平等公民日常言说可检验的**普遍语用学与商谈伦理学**（显著拉近了与诠释学对话观的距离）。",
+                "sources": [
+                  {
+                    "label": "SEP · Hans-Georg Gadamer §5",
+                    "url": "https://plato.stanford.edu/entries/gadamer/"
+                  },
+                  {
+                    "label": "SEP · Jürgen Habermas §2–3",
+                    "url": "https://plato.stanford.edu/entries/habermas/"
+                  }
+                ]
+              }
+            }
+          ]
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "ghazali",
@@ -25762,14 +27695,14 @@ window.philosophyAtlasData = {
       "id": "heidegger-gadamer",
       "fromPerson": "heidegger",
       "toPerson": "gadamer",
-      "fromNode": "heidegger:work:being-and-time",
+      "fromNode": "heidegger:work:being-and-time:sec:seinsfrage-dasein",
       "toNode": "gadamer:work:truth-and-method:sec:rehabilitation-prejudice",
       "type": "师承",
-      "note": "伽达默尔 1920 年代在马堡师从海德格尔，把海德格尔关于“理解的前结构”与解释学循环的本体论洞见系统发展为《真理与方法》中的效果历史意识与视域融合哲学。",
+      "note": "伽达默尔 1920 年代在马堡师从海德格尔，把海德格尔在《存在与时间》导论与 §§31–32 揭示的“理解的前结构”与解释学循环存在论洞见，系统发展为《真理与方法》中的前见正名、效果历史意识与视域融合哲学。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/gadamer/",
       "reference": {
-        "label": "伽达默尔《真理与方法》第 2 部第 2 章第 1 节",
+        "label": "伽达默尔《真理与方法》第 2 部第 2 章第 1 节（GW 1:270–295）对照海德格尔《存在与时间》§§2, 31–32",
         "kind": "primary"
       },
       "additionalReference": null
@@ -26291,13 +28224,13 @@ window.philosophyAtlasData = {
       "fromPerson": "spinoza",
       "toPerson": "deleuze",
       "fromNode": "spinoza:work:ethics:sec:part1",
-      "toNode": "deleuze:work:difference-and-repetition",
+      "toNode": "deleuze:work:difference-and-repetition:sec:univocity-difference",
       "type": "承接",
-      "note": "德勒兹尊斯宾诺莎为“哲学家中的基督”，将斯宾诺莎的单一实体内在性与情动（affect）力量观、司各脱的存在单义性熔为一炉，构建出反对超越等级制的内在性平面哲学。",
+      "note": "德勒兹尊斯宾诺莎为“哲学家中的基督”，在《斯宾诺莎与表现问题》和《差异与重复》第 1 章将斯宾诺莎的单一实体内在性、司各脱的存在单义性及情动力量观熔为一炉，把实体彻底交给样态旋转以瓦解超验等级制。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/deleuze/",
       "reference": {
-        "label": "德勒兹《斯宾诺莎与表现问题》（1968）、《差异与重复》第 1 章",
+        "label": "德勒兹《差异与重复》第 1 章（1968:58–61）与《斯宾诺莎与表现问题》（1968）对照斯宾诺莎《伦理学》第一部",
         "kind": "primary"
       },
       "additionalReference": null
@@ -26306,14 +28239,14 @@ window.philosophyAtlasData = {
       "id": "nietzsche-deleuze",
       "fromPerson": "nietzsche",
       "toPerson": "deleuze",
-      "fromNode": "nietzsche:work:genealogy-of-morals",
-      "toNode": "deleuze:work:nietzsche-philosophy",
+      "fromNode": "nietzsche:work:genealogy-of-morals:sec:essay1",
+      "toNode": "deleuze:work:nietzsche-philosophy:sec:active-reactive",
       "type": "承接",
-      "note": "德勒兹借《尼采与哲学》掀起战后法国尼采复兴，把尼采的主动力量、生成哲学与肯定性永恒轮回打造成对抗黑格尔否定辩证法与同一性表象思维的核心武器。",
+      "note": "德勒兹借《尼采与哲学》掀起战后法国尼采复兴，将《道德的谱系》中主动与反动力量的差异、权力意志以及选择性永恒轮回打造成对抗黑格尔否定辩证法与同一性表象思维的核心武器。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/deleuze/",
       "reference": {
-        "label": "德勒兹《尼采与哲学》（1962）第 1–2、5 章",
+        "label": "德勒兹《尼采与哲学》（1962）第 1–2、5 章对照尼采《道德的谱系》第一至二篇",
         "kind": "primary"
       },
       "additionalReference": null
@@ -26323,13 +28256,13 @@ window.philosophyAtlasData = {
       "fromPerson": "nietzsche",
       "toPerson": "foucault",
       "fromNode": "nietzsche:work:genealogy-of-morals:sec:essay2",
-      "toNode": "foucault:work:genealogy",
+      "toNode": "foucault:work:genealogy:sec:emergence",
       "type": "承接",
       "note": "福柯在 1971 年《尼采、谱系学、历史》中明确接过尼采在《道德的谱系》第 2 篇第 12 节开创的谱系学方法论，摒弃线性起源神话，追踪真理话语、刑罚制度与道德规范背后的权力争夺与重释史。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/foucault/",
       "reference": {
-        "label": "福柯《尼采、谱系学、历史》（1971）对照尼采《道德的谱系》II §12（KSA 5:313–316）",
+        "label": "福柯《尼采、谱系学、历史》§§3–4（1971）对照尼采《道德的谱系》II §12（KSA 5:313–316）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -26354,14 +28287,14 @@ window.philosophyAtlasData = {
       "id": "althusser-foucault",
       "fromPerson": "althusser",
       "toPerson": "foucault",
-      "fromNode": "althusser:work:ideology-isa",
-      "toNode": "foucault:work:subject",
+      "fromNode": "althusser:work:ideology-isa:sec:interpellation",
+      "toNode": "foucault:work:subject:sec:retrospect",
       "type": "师承",
-      "note": "福柯在巴黎高师求学时受教于阿尔都塞并长期保持思想对话，但后来放弃“国家机器”与“意识形态”概念，主张权力并非自上而下压制真相，而是遍布毛细血管并生产知识与主体。",
+      "note": "福柯在巴黎高师求学时受教于阿尔都塞并长期保持思想对话，但在《性史》第一卷与《主体与权力》中放弃“意识形态国家机器”与“询唤”框架，主张权力并非从上层国家机器出发欺骗意识，而是通过微观话语与规训在行动关系中生产知识与主体。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/foucault/",
       "reference": {
-        "label": "福柯《主体与权力》（1982）与《性史》第一卷第 4 部",
+        "label": "福柯《主体与权力》（1982）与《性史》第一卷第 4 部对照阿尔都塞《意识形态与意识形态国家机器》（1970）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -26370,14 +28303,14 @@ window.philosophyAtlasData = {
       "id": "adorno-habermas",
       "fromPerson": "adorno",
       "toPerson": "habermas",
-      "fromNode": "adorno:work:dialectic-enlightenment",
+      "fromNode": "adorno:work:dialectic-enlightenment:sec:concept-enlightenment",
       "toNode": "habermas:work:communicative-action:sec:ideal-speech-mead",
       "type": "师承",
       "note": "哈贝马斯曾任阿多诺助手，为走出法兰克福学派第一代把理性全盘等同于统治自然和物化的彻底悲观困境，他在《交往行动理论》第 1 卷第 4 章剖析阿多诺“意识哲学遗毒”并完成向日常语言“交往范式”的决定性转向。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/habermas/",
       "reference": {
-        "label": "哈贝马斯《交往行动理论》第 1 卷第 4 章「从卢卡奇到阿多诺」（Band 1:453–534）",
+        "label": "哈贝马斯《交往行动理论》第 1 卷第 4 章「从卢卡奇到阿多诺」（Band 1:453–534）对照《启蒙辩证法》第 1 章",
         "kind": "primary"
       },
       "additionalReference": null
@@ -26466,14 +28399,14 @@ window.philosophyAtlasData = {
       "id": "gadamer-habermas",
       "fromPerson": "gadamer",
       "toPerson": "habermas",
-      "fromNode": "gadamer:work:truth-and-method",
+      "fromNode": "gadamer:work:philosophical-hermeneutics:sec:scope-reflection-habermas",
       "toNode": "habermas:work:knowledge-interests",
       "type": "交往",
-      "note": "20 世纪 60–70 年代“伽达默尔—哈贝马斯之争”震动德国哲学界：哈贝马斯肯定诠释学打破实证主义的价值，但批评伽达默尔过度信赖传统权威，忽视语言本身可能被权力和意识形态系统扭曲。",
+      "note": "20 世纪 60–70 年代“伽达默尔—哈贝马斯之争”震动德国哲学界：哈贝马斯肯定《真理与方法》打破实证主义的价值，但批评伽达默尔过度信赖传统权威、忽视系统扭曲交流的意识形态；伽达默尔则在《修辞学、诠释学与意识形态批判》反驳精神分析治病隐喻潜藏的专家精英主义危险。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/gadamer/",
       "reference": {
-        "label": "哈贝马斯《对伽达默尔〈真理与方法〉的评论》（1967）与伽达默尔回应",
+        "label": "哈贝马斯《对伽达默尔〈真理与方法〉的评论》（1967）与伽达默尔《修辞学、诠释学与意识形态批判》（1967，GW 2:232–250）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -26498,14 +28431,14 @@ window.philosophyAtlasData = {
       "id": "foucault-habermas",
       "fromPerson": "foucault",
       "toPerson": "habermas",
-      "fromNode": "foucault:work:discipline",
+      "fromNode": "foucault:work:discipline:sec:training",
       "toNode": "habermas:work:philosophical-discourse",
       "type": "回应",
-      "note": "哈贝马斯在《现代性的哲学话语》中批评福柯的权力谱系学陷入“规范基础隐匿”的自我指涉困境——若一切真理都是权力效应，批判本身凭何立足？引发当代批判理论与后结构主义持久对话。",
+      "note": "哈贝马斯在《现代性的哲学话语》第 9–10 讲剖析福柯《规训与惩罚》等权力谱系学，批评其把一切真理科学还原为微观权力效应后陷入“隐匿规范主义”的自我指涉困境，引发当代批判理论与后结构主义持久交锋。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/habermas/",
       "reference": {
-        "label": "哈贝马斯《现代性的哲学话语》第 9–10 讲（1985）",
+        "label": "哈贝马斯《现代性的哲学话语》第 9–10 讲（1985）评福柯《规训与惩罚》与《知识的意志》",
         "kind": "primary"
       },
       "additionalReference": null
@@ -26515,9 +28448,9 @@ window.philosophyAtlasData = {
       "fromPerson": "husserl",
       "toPerson": "derrida",
       "fromNode": "husserl:work:logical-investigations:sec:first-fifth",
-      "toNode": "derrida:work:speech-and-phenomena",
+      "toNode": "derrida:work:speech-and-phenomena:sec:expression-indication",
       "type": "回应",
-      "note": "德里达从翻译注疏胡塞尔《几何学的起源》起步，在《声音与现象》中细密拆解胡塞尔《逻辑研究》第一研究对“表达”与“指号”的区分，揭露所谓“纯粹自我在场”早已渗透着时间延异与书写踪迹。",
+      "note": "德里达从翻译注疏胡塞尔《几何学的起源》起步，在《声音与现象》第 1–6 章细密拆解胡塞尔《逻辑研究》第一研究对“表达”与“指号”的区分，揭露所谓“纯粹自我在场”早已渗透着时间滞留延异与书写踪迹。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/derrida/",
       "reference": {
@@ -26531,7 +28464,7 @@ window.philosophyAtlasData = {
       "fromPerson": "heidegger",
       "toPerson": "derrida",
       "fromNode": "heidegger:work:being-and-time:sec:seinsfrage-dasein",
-      "toNode": "derrida:work:grammatology",
+      "toNode": "derrida:work:grammatology:sec:end-of-book",
       "type": "承接",
       "note": "德里达的“解构”（déconstruction）一词即源自对海德格尔《存在与时间》§6“拆解（Destruktion）存在论历史”的法译与改写，但他认为海德格尔仍保留了对本源在场与本真言说的乡愁。",
       "main": true,
@@ -26547,13 +28480,13 @@ window.philosophyAtlasData = {
       "fromPerson": "saussure",
       "toPerson": "derrida",
       "fromNode": "saussure:work:course-general-linguistics:sec:arbitrariness",
-      "toNode": "derrida:work:grammatology:sec:supplement",
+      "toNode": "derrida:work:grammatology:sec:end-of-book",
       "type": "回应",
-      "note": "德里达赞赏索绪尔揭示语言由纯粹差异构成，却在《论文字学》中剖析索绪尔把书写贬为口语“危险替补”的矛盾，借“延异”彻底解构西方语音中心主义。",
+      "note": "德里达赞赏索绪尔揭示语言由纯粹差异构成，却在《论文字学》第 1 部第 2 章剖析索绪尔把书写贬为口语外在污染的矛盾，借“原初书写”与“延异”彻底解构西方语音中心主义。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/derrida/",
       "reference": {
-        "label": "德里达《论文字学》第 1 部第 2 章「语言学与文字学」",
+        "label": "德里达《论文字学》第 1 部第 2 章「语言学与文字学」对照索绪尔《普通语言学教程》导论第 6 章",
         "kind": "primary"
       },
       "additionalReference": null
@@ -26578,14 +28511,14 @@ window.philosophyAtlasData = {
       "id": "foucault-butler",
       "fromPerson": "foucault",
       "toPerson": "butler",
-      "fromNode": "foucault:work:will",
-      "toNode": "butler:work:gender-trouble",
+      "fromNode": "foucault:work:will:sec:speech",
+      "toNode": "butler:work:gender-trouble:sec:gender-performativity",
       "type": "承接",
-      "note": "巴特勒大量吸收福柯《性史》第一卷关于“性本身是权力—知识装置的产物而非压抑前的自然实体”的洞见，将其与言语行为理论融合为性别操演性与主体臣服机制分析。",
+      "note": "巴特勒大量吸收福柯《性史》第一卷关于“性本身是权力—知识话语装置的产物而非压抑前的自然实体”的洞见，将其与言语行为理论融合为《性别麻烦》中的性别操演性与《权力的精神生活》主体臣服机制分析。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/feminism-gender/",
       "reference": {
-        "label": "巴特勒《性别麻烦》第 3 章第 2 节、《权力的精神生活》（1997）",
+        "label": "巴特勒《性别麻烦》第 3 章第 2 节（1990）与《权力的精神生活》（1997）对照福柯《知识的意志》",
         "kind": "primary"
       },
       "additionalReference": null
@@ -26594,14 +28527,14 @@ window.philosophyAtlasData = {
       "id": "derrida-butler",
       "fromPerson": "derrida",
       "toPerson": "butler",
-      "fromNode": "derrida:work:writing-and-difference",
+      "fromNode": "derrida:work:writing-and-difference:sec:structure-sign-play",
       "toNode": "butler:work:bodies-that-matter",
       "type": "承接",
-      "note": "巴特勒在《重要的身体》中直接借助德里达关于符号“可引述性”（citationality）与重复必伴差异的论述，说明性别规范为何须靠不断重复来维系、又为何总在重复中暴露颠覆缝隙。",
+      "note": "巴特勒在《重要的身体》中承接德里达（包括《书写与差异》的去中心重复观及《签名 事件 语境》的符号“可引述性” citationality）论证，说明性别规范为何须靠不断重复来维系、又为何总在重复错位中暴露颠覆缝隙。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/feminism-gender/",
       "reference": {
-        "label": "巴特勒《重要的身体》导论与第 8 章（1993）",
+        "label": "巴特勒《重要的身体》导论与第 8 章（1993）对照德里达《书写与差异》《哲学边缘》",
         "kind": "primary"
       },
       "additionalReference": null
@@ -27443,6 +29376,230 @@ window.philosophyAtlasData = {
       "source": "https://plato.stanford.edu/entries/merleau-ponty/",
       "reference": {
         "label": "梅洛-庞蒂《知觉现象学》第 3 部第 3 章（1945:496–520）及《可见的与不可见的》第 2 章（1964）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "kant-adorno",
+      "fromPerson": "kant",
+      "toPerson": "adorno",
+      "fromNode": "kant:work:practical-critique:sec:analytic-fact",
+      "toNode": "adorno:work:negative-dialectics:sec:models-auschwitz",
+      "type": "回应",
+      "note": "阿多诺在《否定的辩证法》第 3 部范例 I《自由》正面剖析康德第三二律背反与纯粹理性自律意志学说，指出脱离历史与肉身冲动（das Hinzutretende）的抽象自由容易在社会现实中异化为内在自我压抑，并在范例 III 重铸“奥斯维辛之后的新绝对命令”。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/adorno/",
+      "reference": {
+        "label": "阿多诺《否定的辩证法》第 3 部范例 I、III（GS 6:211–294, 358）对照康德《实践理性批判》",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "marx-adorno",
+      "fromPerson": "marx",
+      "toPerson": "adorno",
+      "fromNode": "marx:work:capital:sec:fetishism",
+      "toNode": "adorno:work:negative-dialectics:sec:non-identity",
+      "type": "承接",
+      "note": "阿多诺承接马克思《资本论》第一卷第一章“商品拜物教”与抽象劳动等价交换分析，论证哲学史上长期压迫具体差异的“同一性思维”恰恰具有资本主义商品交换原则（Tauschprinzip）的深刻社会历史根源。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/adorno/",
+      "reference": {
+        "label": "阿多诺《否定的辩证法》导论与第 2 部（GS 6:149–151, 178）对照马克思《资本论》I.1.4",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "nietzsche-adorno",
+      "fromPerson": "nietzsche",
+      "toPerson": "adorno",
+      "fromNode": "nietzsche:work:genealogy-of-morals:sec:essay2",
+      "toNode": "adorno:work:dialectic-enlightenment:sec:concept-enlightenment",
+      "type": "承接",
+      "note": "阿多诺与霍克海默在《启蒙辩证法》第 1 章与附论 II 高度评价尼采是极少数敢于戳穿启蒙进步与资产阶级道德伪善、洞悉理性伴随内化压抑共生的深刻思想家，但拒绝其对苦难与弱者的精英主义否定。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/adorno/",
+      "reference": {
+        "label": "霍克海默、阿多诺《启蒙辩证法》附论 II（GS 3:115–140）与《最低限度的道德》§§61, 98",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "aristotle-gadamer",
+      "fromPerson": "aristotle",
+      "toPerson": "gadamer",
+      "fromNode": "aristotle:work:nicomachean-ethics:sec:book6",
+      "toNode": "gadamer:work:truth-and-method:sec:effective-history-application",
+      "type": "承接",
+      "note": "伽达默尔在《真理与方法》第 2 部第 2 章专节《亚里士多德的诠释学现实意义》中直接汲取《尼各马可伦理学》卷六关于“实践智慧”（phronesis）的论述，反对把伦理和人文理解降格为先背规则再死板套用的技术制作（techne），确立“应用”即理解之内在要素。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/gadamer/",
+      "reference": {
+        "label": "伽达默尔《真理与方法》第 2 部第 2 章 B（GW 1:317–329）对照亚里士多德《尼各马可伦理学》VI",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "kant-gadamer",
+      "fromPerson": "kant",
+      "toPerson": "gadamer",
+      "fromNode": "kant:work:judgment:sec:beautiful-taste",
+      "toNode": "gadamer:work:truth-and-method:sec:play-aesthetic-truth",
+      "type": "回应",
+      "note": "伽达默尔在《真理与方法》第 1 部深入剖析康德《判断力批判》如何切断审美趣味与概念认识、实践真知的关联，诊断正是康德将美学“主观化”的转折诱发了后世将艺术封闭于孤立体验博物馆的危机，转而以“游戏”本体论重夺艺术真理。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/gadamer/",
+      "reference": {
+        "label": "伽达默尔《真理与方法》第 1 部第 1 章 B（GW 1:48–86）对照康德《判断力批判》§§1–22",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "hegel-gadamer",
+      "fromPerson": "hegel",
+      "toPerson": "gadamer",
+      "fromNode": "hegel:work:phenomenology:sec:religion-absolute",
+      "toNode": "gadamer:work:truth-and-method:sec:effective-history-application",
+      "type": "回应",
+      "note": "伽达默尔称许黑格尔揭示一切理解均须通过历史与精神的中介、优于施莱尔马赫单纯心理复原，但在《真理与方法》第 2 部第 2 章 C 坚决划清界限：有限的“效果历史意识”永远不可能封闭成黑格尔式自身透明的“绝对知识”。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/gadamer/",
+      "reference": {
+        "label": "伽达默尔《真理与方法》GW 1:172–174, 346–360 对照黑格尔《精神现象学》绝对知识章",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "hume-deleuze",
+      "fromPerson": "hume",
+      "toPerson": "deleuze",
+      "fromNode": "hume:work:treatise:sec:book1-causation",
+      "toNode": "deleuze:work:difference-and-repetition:sec:image-of-thought",
+      "type": "承接",
+      "note": "德勒兹首部专著《经验主义与主体性》（1953）即重读休谟《人性论》，主张主体并非先验既定，而是在“习惯”和情感联想原则中从流变的知觉经验内部被动生成；这一洞见在《差异与重复》第 2 章化为“习惯作为时间的第一次被动综合”。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/deleuze/",
+      "reference": {
+        "label": "德勒兹《经验主义与主体性》（1953）与《差异与重复》第 2 章（1968:96–108）对照休谟《人性论》1.3",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "scotus-deleuze",
+      "fromPerson": "scotus",
+      "toPerson": "deleuze",
+      "fromNode": "scotus:work:ordinatio",
+      "toNode": "deleuze:work:difference-and-repetition:sec:univocity-difference",
+      "type": "承接",
+      "note": "德勒兹在《差异与重复》第 1 章明确尊约翰·邓斯·司各脱为“存在单义性”伟大谱系的第一位开创者，高度评价司各脱在《牛津评注》以单义“存在”击破托马斯主义类比等级链、并借“此性”（haecceitas）启发了德勒兹的个体化事件理论。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/deleuze/",
+      "reference": {
+        "label": "德勒兹《差异与重复》第 1 章（1968:57–61）与《千高原》高原 10 对照司各脱《牛津评注》",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "freud-deleuze",
+      "fromPerson": "freud",
+      "toPerson": "deleuze",
+      "fromNode": "freud:work:interpretation-of-dreams:sec:wish-fulfillment",
+      "toNode": "deleuze:work:anti-oedipus:sec:desiring-production",
+      "type": "回应",
+      "note": "德勒兹与加塔利在《反俄狄浦斯》第 1–2 章既推崇弗洛伊德早期发现极具生产力的“无意识力比多”，又激烈批判其随后立刻将欲望拉回核心家庭“俄狄浦斯剧场”并将欲望定义成对缺失对象之匮乏，由此提出“欲望生产”与精神分裂分析。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/deleuze/",
+      "reference": {
+        "label": "德勒兹、加塔利《反俄狄浦斯》第 1–2 章（1972）评弗洛伊德俄狄浦斯化与欲望匮乏观",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "foucault-deleuze",
+      "fromPerson": "foucault",
+      "toPerson": "deleuze",
+      "fromNode": "foucault:work:discipline:sec:training",
+      "toNode": "deleuze:work:thousand-plateaus:sec:nomad-deterritorialization",
+      "type": "交往",
+      "note": "福柯与德勒兹长期互为战友与深度对话者：二人曾携手投身法国监狱信息小组（GIP）并发表名谈《知识分子与权力》（1972），福柯撰《戏剧哲学》评《差异与重复》并为《反俄狄浦斯》作序，德勒兹与加塔利则在《千高原》吸收规训与装置分析并在 1986 年《福柯》专著阐发可见性与陈述地层（二人仅在“欲望 vs 快感”之辨上有所分歧）。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/deleuze/",
+      "reference": {
+        "label": "福柯—德勒兹对话《知识分子与权力》（1972）、德勒兹《福柯》（1986）与《千高原》",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "rousseau-derrida",
+      "fromPerson": "rousseau",
+      "toPerson": "derrida",
+      "fromNode": "rousseau:work:confessions",
+      "toNode": "derrida:work:grammatology:sec:supplement",
+      "type": "回应",
+      "note": "德里达在《论文字学》第 2 部用了近半部篇幅细读卢梭《忏悔录》与《论语言的起源》，借解剖卢梭同时将文字与欲望称为“危险的替补”（supplément），揭示卢梭所向往的纯净自然与直接声音在场从一开始便已因原初匮乏而依赖替补与延异。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/derrida/",
+      "reference": {
+        "label": "德里达《论文字学》第 2 部第 2–4 章（Minuit 1967）细读卢梭《忏悔录》与《论语言的起源》",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "foucault-derrida",
+      "fromPerson": "foucault",
+      "toPerson": "derrida",
+      "fromNode": "foucault:theme:knowledge",
+      "toNode": "derrida:work:writing-and-difference:sec:cogito-madness",
+      "type": "回应",
+      "note": "德里达于 1963 年发表、后收入《书写与差异》的《我思与疯癫史》，对曾任自己导师的福柯 1961 年《古典时代疯狂史》提出犀利反诘，质疑能否以理性语言写出疯癫本身的历史，并论证笛卡尔“恶意欺骗者”普遍怀疑瞬间已越出理智/疯癫之历史界线，引来福柯 1972 年强硬撰文反驳。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/derrida/",
+      "reference": {
+        "label": "德里达《书写与差异》第 2 篇《我思与疯癫史》（1963/1967）对照福柯《古典时代疯狂史》及 1972 年附录《我的身体，这张纸，这团火》",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "derrida-habermas",
+      "fromPerson": "derrida",
+      "toPerson": "habermas",
+      "fromNode": "derrida:work:writing-and-difference:sec:structure-sign-play",
+      "toNode": "habermas:work:philosophical-discourse",
+      "type": "回应",
+      "note": "哈贝马斯在《现代性的哲学话语》（1985）第 7 讲及附论批评德里达的解构消弭了哲学的真实性、正当性检验尺度与诗意文学虚构修辞的体裁界线，随后两位思想巨头又在 2003 年围绕欧洲公共政治与国际法罕见联袂发声和解。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/habermas/",
+      "reference": {
+        "label": "哈贝马斯《现代性的哲学话语》第 7 讲（1985）评德里达《声音与现象》《论文字学》及《书写与差异》",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "marx-derrida",
+      "fromPerson": "marx",
+      "toPerson": "derrida",
+      "fromNode": "marx:work:capital:sec:fetishism",
+      "toNode": "derrida:work:specters-of-marx:sec:hauntology-justice",
+      "type": "承接",
+      "note": "德里达在冷战结束后的《马克思的幽灵》第 5 章对《资本论》第一卷第一章“商品拜物教”中那张“用头倒立跳舞的木桌”展开极细微重读，借助幽灵学揭示商品幽灵性恰恰无法被单一实在使用价值彻底驱散，从而提出以“无弥赛亚主义的弥赛亚性”继承马克思的批判精神。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/derrida/",
+      "reference": {
+        "label": "德里达《马克思的幽灵》第 1、5 章（Galilée 1993）重读马克思《资本论》I.1.4 与《共产党宣言》",
         "kind": "primary"
       },
       "additionalReference": null

@@ -12,9 +12,52 @@
   "era": "twentieth",
   "domain": "mind",
   "maturity": "deep",
-  "summary": "法国思想史家与后结构主义核心哲学家。福柯毕生追问人如何经由知识分类、制度权力与自我技术被构成为“主体”：早期借知识考古学剖析疯癫、医学与人文科学的话语规则，中期以谱系学揭示规训、全景敞视、性话语与人口治理术，晚期则转向古希腊罗马的自我关怀与伦理实践。",
-  "scopeNote": "按早中晚期思想推进编排为考古学、谱系学与自我伦理六大问题脉络；1982 年《主体与权力》将毕生研究回溯为主体化的三条路径，但各时期文本仍有各自独立的问题重心。",
+  "summary": "法国思想史家与当代权力和主体哲学核心思想家。福柯毕生追问人如何经由知识分类、制度权力与自我技术被构成为“主体”：早期借《临床医学的诞生》与《知识考古学》解剖话语形成与陈述资格，中期借《尼采、谱系学、历史》《规训与惩罚》与《性史》第一卷剖析全景敞视规训与生命权力，随后在《安全、领土与人口》与《主体与权力》阐明人口治理术及以行动自由余地为前提的权力关系，晚期转向古希腊罗马伦理四轴与自我塑造实践。",
+  "scopeNote": "严格区分三类性质截然不同的文本来源：（1）生前亲自审定出版的专著，包括 1961《古典时代疯狂史》、1963《临床医学的诞生》、1966《词与物》、1969《知识考古学》、1975《规训与惩罚》及 1976/1984《性史》第一至三卷；（2）单篇方法与理论纲领（1971《尼采、谱系学、历史》；1982 附于德雷福斯与拉比诺合著书后的《主体与权力》，后均收入四卷本《言论与著述》Dits et Écrits）；（3）生前未刊、身后据现场录音与手稿整理的 1970–1984 年法兰西公学院课程讲义（如 1977–1978 年《安全、领土与人口》，2004 年方由 Gallimard-Seuil 刊行），以及 2018 年遗著《性史第四卷·肉身的忏悔》。全人物保留早中晚期 6 大主题、7 条内部演变与 8 部代表文本 15 个核心章段骨架，并逐一补全版本出处与精读细拆。",
   "source": "https://plato.stanford.edu/entries/foucault/",
+  "additionalSources": [
+    {
+      "label": "IEP · Michel Foucault",
+      "url": "https://iep.utm.edu/foucault/"
+    },
+    {
+      "label": "SEP · Postmodernism",
+      "url": "https://plato.stanford.edu/entries/postmodernism/"
+    },
+    {
+      "label": "Collège de France · 福柯讲席官方档案",
+      "url": "https://www.college-de-france.fr/fr/chaire/michel-foucault-histoire-des-systemes-de-pensee-chaire-statutaire"
+    }
+  ],
+  "corpus": {
+    "note": "法文专著主要由巴黎 Gallimard 出版（早期《临床医学的诞生》初版刊于 PUF，四卷本论文访谈集 Dits et Écrits 于 1994 年刊于 Gallimard，晚近已入七星文库两卷本 Œuvres）；法兰西公学院年度课程讲义（如《安全、领土与人口》）由 Gallimard 与 Éditions du Seuil 以“Hautes Études”丛书联合刊行。英译通行 Alan Sheridan（《临床》《考古学》《规训》）、Bouchard（《尼采、谱系学、历史》）、Robert Hurley（《性史》第一至三卷）与 Graham Burchell（《安全、领土与人口》）；中文通行刘北成、杨远婴、谢强、佘碧平、莫伟民、汪民安等译本。受版权保护著作之在线外部核验以 SEP、IEP、法兰西公学院档案及公开学术文本库为准。",
+    "references": [
+      {
+        "label": "SEP · Michel Foucault 主条目",
+        "url": "https://plato.stanford.edu/entries/foucault/"
+      },
+      {
+        "label": "IEP · Michel Foucault",
+        "url": "https://iep.utm.edu/foucault/"
+      },
+      {
+        "label": "Collège de France · Histoire des systèmes de pensée",
+        "url": "https://www.college-de-france.fr/fr/chaire/michel-foucault-histoire-des-systemes-de-pensee-chaire-statutaire"
+      },
+      {
+        "label": "Éditions du Seuil 官网（法文讲义联合出版方）",
+        "url": "https://www.seuil.com/"
+      }
+    ]
+  },
+  "keywords": [
+    "知识考古学",
+    "规训全景敞视",
+    "生命权力",
+    "人口治理术",
+    "行动余地与抵抗",
+    "自我伦理四轴"
+  ],
   "featuredWorkTitles": [
     "规训与惩罚",
     "性史·第一卷 知识的意志",
@@ -24,7 +67,7 @@
     {
       "id": "foucault:theme:knowledge",
       "title": "知识考古与话语形成",
-      "guide": "早期作品追问，为什么医者在不同年代能看见和描述不同的病。福柯把视线移向观察场所、发言资格和陈述规则，将知识变迁把握为历史中的话语形成规则。",
+      "guide": "早期绕开“天才作者心理”或“理性逐步觉醒”的传统思想史，追问不同历史时期医者与学者之所以能看见、分类和陈述特定对象的深层条件；将视线从孤立命题移向观察场所、发言资格与非连续性的“历史先验（épistémè）”，把知识变迁把握为话语形成的分布规则。",
       "workIds": [
         "foucault:work:clinic",
         "foucault:work:archaeology"
@@ -33,7 +76,7 @@
     {
       "id": "foucault:theme:prison",
       "title": "规训技术与监狱谱系",
-      "guide": "刑罚何以由公开施刑转向监禁？福柯把惩罚改革方案、训练身体的微观技术与监狱制度分开调查，追问监狱屡遭批评却仍被不断维护的深层社会机制。",
+      "guide": "吸纳尼采非起源论的谱系学，揭开现代刑罚何以绕过启蒙改革者设想的“公开道德符号惩罚”，转而全面采用封闭监禁与微观身体训练：通过时间表、层级监视、常态化裁决与考试档案生产驯顺有用的身体，并在“生产可控违法者群体”的隐秘循环中解释监狱屡遭批评却屹立不倒的谜题。",
       "workIds": [
         "foucault:work:discipline",
         "foucault:work:genealogy"
@@ -42,7 +85,7 @@
     {
       "id": "foucault:theme:sexuality",
       "title": "性话语与生命权力",
-      "guide": "打破“性压抑假说”：近代教会、学校与医学不断激励并组织关于性的言说。追查谁必须说、向谁说、谁来解释，更能揭示性如何成为个体身体与人口治理的交会点。",
+      "guide": "打破“现代社会一味压抑性的言说”的“性压抑假说”，揭示自特兰托宗教会议告解制度、教育规制直至 19 世纪精神医学如何反倒不断激励、编目并迫使人供述性秘密；进而在《性史》第一卷末章把微观身体规训（人体解剖政治）与宏观人口调节（生命政治）汇流进“生命权力”。",
       "workIds": [
         "foucault:work:will"
       ]
@@ -50,7 +93,7 @@
     {
       "id": "foucault:theme:government",
       "title": "治理术与人口安全",
-      "guide": "1978 年法兰西公学院课程以粮食短缺与天花防疫为材料，剖析现代治理如何从主权禁令与规训训练扩展至把握整体人口分布、概率风险与流通环境的“安全装置”。",
+      "guide": "1978 年法兰西公学院课程以谷物饥荒流通与天花种痘防疫为切口，剖析现代国家理性如何超越单纯维持领土安全的君主主权禁令与逐一矫正的规训装置，演化出依赖政治经济学统计知识、调控总体人口概率分布与风险阈值的“安全装置”与“治理术”（governmentality）。",
       "workIds": [
         "foucault:work:security"
       ]
@@ -58,7 +101,7 @@
     {
       "id": "foucault:theme:conduct",
       "title": "主体化与权力关系",
-      "guide": "1982 年福柯回望毕生工作，明确将“主体如何形成”定为核心主题，并把权力界定为“对他人可能行动的引导”，从而在权力关系内部为自由与抵抗留出结构空间。",
+      "guide": "1982 年福柯回望毕生工作，明确将“人如何通过科学对象化、分割实践与自我塑造成为主体”定为核心问题；尤为关键的是，他严格区分纯粹物理暴力支配与现代权力关系——将权力界定为“对他人可能行动场域的引导”（conduire des conduites），证明权力本就预设行动自由与抵抗余地。",
       "workIds": [
         "foucault:work:subject"
       ]
@@ -66,7 +109,7 @@
     {
       "id": "foucault:theme:ethics",
       "title": "古代伦理与自我实践",
-      "guide": "晚期转向古希腊罗马的节制与自我关怀，将外在道德规范与“自我对自我的工作”区分开来，把伦理理解为人在特定历史条件下将生活塑造成艺术的实践。",
+      "guide": "晚期重访古希腊罗马关于饮食、持家与爱欲节制的文本，严厉区隔外在戒律“道德法典”与主体如何将自己塑造成道德主体的“伦理关系”（经由伦理实体、屈从模式、自我操练与目的论四条轴线考察），提出脱离普世强制法典、又绝非抄袭古代奴隶主理想的“生存美学”。",
       "workIds": [
         "foucault:work:pleasure"
       ]
@@ -120,255 +163,650 @@
     {
       "id": "foucault:work:clinic",
       "title": "临床医学的诞生",
-      "aliases": [],
+      "aliases": [
+        "Naissance de la clinique",
+        "The Birth of the Clinic"
+      ],
       "year": "1963",
       "maturity": "deep",
-      "description": "从两份不同年代的医学病历描写差异切入，考察现代临床凝视如何同时重塑了“可见的病变”与“可说的医学语言”。",
-      "edition": "A. M. Sheridan 英译，Tavistock 1976",
-      "source": "https://studylib.net/doc/27880461/foucault-the-birth-of-the-clinic-1976-preface",
-      "readingNote": null,
+      "description": "副题《医学凝视的考古学》，接续老师乔治·康吉莱姆的法国历史认识论传统，通过对比 18 世纪末与 19 世纪初病理解剖学和教学医院诞生的文本档案，阐明现代医学的革命并非“医生终于摘掉迷信眼镜看见事实”，而是空间、语言与死亡在“临床凝视”中的整体认识型重组。",
+      "edition": "PUF 1963 法文初版（1972 年再版改写序言）；A. M. Sheridan Smith 英译，Tavistock 1973/1976",
+      "source": "https://plato.stanford.edu/entries/foucault/",
+      "catalog": "https://iep.utm.edu/foucault/",
+      "readingNote": {
+        "title": "全书导读：为什么福柯借“空间、语言与死亡”宣告临床医学与人文科学同源诞生？",
+        "summary": "当病理解剖学家第一次把死体打开去寻找活人器官表面的病变“坐落处”时，死亡不再是生命对立面的神秘终点，而变成了照亮生命与个体科学认识的绝对镜子。",
+        "location": "Naissance de la clinique, Préface & Chs. 1–10（1963）",
+        "closeReading": "这部承前启后的考古学名著常被误当作单纯医疗史：其实从序言并置波姆与巴耶开始，全书剖析了医学空间的三次迁徙（从按植物分类学绘制抽象“疾病表格”的家居治疗，转向集中教学观察与解剖室联动的新型医院），尤其第 8 章《打开几具尸体》点破决定性哲思——过去神学与形而上学把个体视为科学不可把握的偶然，唯有当比沙（Bichat）把死亡作为分析生命组织病变的核心透镜时，“个体本身首次成了理性话语与实证凝视的对象”（直接通向《词与物》“人之诞生”）。",
+        "sources": [
+          {
+            "label": "SEP · Michel Foucault §3.2",
+            "url": "https://plato.stanford.edu/entries/foucault/"
+          },
+          {
+            "label": "IEP · Michel Foucault",
+            "url": "https://iep.utm.edu/foucault/"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "foucault:work:clinic:sec:preface",
           "kind": "chapter",
-          "name": "两份描述之间发生了什么",
-          "title": "两份描述之间发生了什么",
-          "location": "序言 pp. ix–xiii",
-          "text": "福柯把波姆对癔症的叙述与后来巴耶对病变的陈述并置。差异不只是后一位医生更仔细，而在于所描述的形状、位置和病理过程以另一种方式获得意义。因此比较时，要考察医学所能区分的可见事物怎样与可用的描述方式一起变化。",
+          "name": "序言·两份描述之间发生了什么：可见与可说的重组",
+          "title": "《临床医学的诞生》序言·两份描述之间发生了什么：可见与可说的重组",
+          "location": "Préface（Sheridan 英译 pp. ix–xix / 重点 ix–xiii）",
+          "text": "福柯在开篇戏仿传统思想史观念，并置相隔不过半世纪的两份法国医学文献：18 世纪中叶皮埃尔·波姆（Pomme）描写水疗后“像湿羊皮纸般从神经系统剥落排出的膜状物”，与 1825 年安托万·巴耶（Bayle）细致测量脑膜灰白厚度与神经纤维黏连的解剖观察。常人本能以为后一位医生终于脱离幻想、擦亮眼睛“看见了客观真相”；然而福柯犀利追问：**波姆和巴耶根本并非在看同一个对象却得出对错两份报告，而是整个“感知与言说得以配合的格栅（知觉与陈述结构）”彻底改了道！**病变从漂浮在体液象征想象中的戏剧，重新定位在三维解剖组织表层之下，从而使医学所能辨认的**可见事物**（le visible）与合乎规范的**可说之词**（l'énonçable）同步发生断裂性重构。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/foucault/",
+          "readingNote": {
+            "title": "精读要点：从“医学凝视（le regard médical）”看为什么这绝对不是粗糙的相对主义“真理纯属瞎编”",
+            "summary": "指出 18 世纪与 19 世纪的医学话语依据不同历史先验运作，绝不否认细菌、脑膜炎或疼痛的物理存在，而是追问“什么历史制度与感知训练让医生学会把脑膜厚度当成决定性病理线索”。",
+            "location": "Préface（1963 版原序与 1972 年删改后序言之细微差异，pp. ix–xix）",
+            "closeReading": "精读此序言需抓住两层微妙之处：1）**针对“科学进步直线观”的认识论悬置**：借鉴巴什拉与康吉莱姆的“认识论断裂”，福柯拒绝用现代医学标准去嘲笑前人“愚昧盲目”，因为他关心的是任何一门实证经验科学如何在历史中开辟出属于自己的客体域（后来德勒兹在《福柯》专著中把“可见性”与“可陈述性”提炼为福柯考古学两大基本地层）；2）**1963 初版 vs 1972 再版删改**：初版序言尚带有略浓的结构主义术语（如“能指与所指”），福柯在写完《知识考古学》后于 1972 年再版特意抹去那些结构主义语汇，划清自己与经典语言结构主义的界线。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §3.2",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "IEP · Michel Foucault",
+                "url": "https://iep.utm.edu/foucault/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "foucault:work:archaeology",
       "title": "知识考古学",
-      "aliases": [],
+      "aliases": [
+        "L'Archéologie du savoir",
+        "The Archaeology of Knowledge"
+      ],
       "year": "1969",
       "maturity": "deep",
-      "description": "系统总结早期历史研究的方法论，阐明话语的统一性并非来自共同主题或作者意图，而源于异质陈述之间有规律的分布与转换规则。",
-      "edition": "A. M. Sheridan Smith 英译，Routledge 2002",
-      "source": "https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/The-Archaeology-of-Knowledge-by-Michel-Foucault.pdf",
-      "readingNote": null,
+      "description": "福柯生前唯一一部专门阐明方法论的理论著作，对《疯癫史》《临床医学的诞生》《词与物》做出系统反省与严格重整。面对学界“结构主义忽视历史变迁与主体自由”的猛烈指责，全书弃用“精神/时代精神/作者意图”等连续性幻觉，以“话语形成、陈述（énoncé）、档案库与历史先验”重塑话语分析规则。",
+      "edition": "五大部分（重点第 2–3 部）；Gallimard 1969 法文原版；A. M. Sheridan Smith 英译，Tavistock/Routledge 1972/2002",
+      "source": "https://plato.stanford.edu/entries/foucault/",
+      "catalog": "https://iep.utm.edu/foucault/",
+      "readingNote": {
+        "title": "全书导读：为什么福柯在结尾的假想对话里怒斥“别问我是谁，也别要求我一成不变”？",
+        "summary": "许多读者只当《知识考古学》是一本枯燥的方法论词典，却不知全书是福柯面对 1968 年前后左翼与存在主义围攻时，针对“人文主体霸权”写下的最凛冽的反击宣言。",
+        "location": "L'Archéologie du savoir, Introduction & Parties II–V（1969）",
+        "closeReading": "全书首先清扫阻止人看清话语实存的“现成统一体幻象”（如“著作集”“学科”“时代精神”“作者意图”），随后第 2 部正面提出考察**话语形成**的四套规则——对象、陈述方式、概念与策略的形成；第 3 部区分**陈述**（énoncé，既非逻辑命题、亦非语法句子或纯粹言语行为，而是决定符号序列何以成为严肃知识事件的功能层）与**档案库**（archive，决定历史上什么能被说、什么会被忘却的总体规则系统）；第 4–5 部则直接与存在主义和正统科学史交锋，坦承考古学无法独自解释权力的物质斗争因果——恰恰为随后转向尼采“谱系学”埋下伏笔。",
+        "sources": [
+          {
+            "label": "SEP · Michel Foucault §3.3",
+            "url": "https://plato.stanford.edu/entries/foucault/"
+          },
+          {
+            "label": "IEP · Michel Foucault",
+            "url": "https://iep.utm.edu/foucault/"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "foucault:work:archaeology:sec:dispersion",
           "kind": "chapter",
-          "name": "少了共同教义，仍能辨认规律",
-          "title": "少了共同教义，仍能辨认规律",
-          "location": "第二部第2章「话语形成」",
-          "text": "假定一个领域总在谈同一个对象，很难说明对象本身如何改变。福柯因此改查各类对象、概念和陈述方式如何出现、并存和替换。找到这种分布的规则时，就能在承认差异的前提下描述一个话语形成。",
+          "name": "第 2 部第 2 章·少了共同教义，仍能辨认“散布的规律”",
+          "title": "《知识考古学》第 2 部第 2 章·少了共同教义，仍能辨认“散布的规律”",
+          "location": "第 2 部第 2 章「话语形成」（Les formations discursives）",
+          "text": "传统思想史习惯用四种省力假说把五花八门的文本强行捆成一个“学科或思潮”（比如精神病学史或政治经济学史）：要么假定它们都在谈同一个不变的**对象**（如疯癫），要么假定它们共用固定**风格**、不变**核心概念**或共通的**主题理论**。福柯第 2 部逐一击碎这四条预设——例如“疯癫”在 17 世纪法律条文、19 世纪脑神经病例与现代精神分析里指涉根本不是同一个物，而且同一话语域内常存在针锋相对、绝不相容的敌对理论！因此真正的统一性不在隐藏其后的相同本质，而恰好在于**“散布系统中的规律性”**（régularité dans la dispersion）：追踪哪些新对象、概念与敌对策略得以在特定规则网络下涌现、共存、分化并彼此替换，方能在不抹杀断裂的前提下描述一个**话语形成**。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/foucault/",
+          "readingNote": {
+            "title": "精读要点：“话语形成”不是黑格尔“时代精神”或库恩“共同共识范式”的法文翻版",
+            "summary": "库恩的“常规科学范式”强调科学共同体围绕成功解题模板达成共识；福柯的“话语形成”更看重划定“哪怕互相吵架的双方都必须先接受哪些问题才有资格被争论”的无意识规则网。",
+            "location": "Partie II Ch. 2（话语形成四假说破产与散布规律）",
+            "closeReading": "细读本节须严密分辨两组容易混同的概念：1）**“认识型”（épistémè）vs“知识”（savoir）vs“科学认知”（connaissance）**（对照第 4 部第 6 章）：*connaissance* 指某一具体学科内部主体与对象的关系（如林奈植物分类学或李嘉图劳动价值论），而 *savoir* / *épistémè* 则是底层允许这些互相争吵的理论共同诞生、甚至允许非科学日常争论发生的规则地基——正因同处一个“散布规则系统”里，正统派和反对派才打得起来！；2）**批判“作者意图与连续起源”**：不是废除说话者存在，而是拒绝把复杂历史规则还原成某位大师灵光一现的心理自白。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §3.3",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "SEP · Postmodernism",
+                "url": "https://plato.stanford.edu/entries/postmodernism/"
+              }
+            ]
+          }
         },
         {
           "id": "foucault:work:archaeology:sec:speaker",
           "kind": "chapter",
-          "name": "医疗陈述的位置由哪些关系支撑",
-          "title": "医疗陈述的位置由哪些关系支撑",
-          "location": "第二部第4章「陈述方式的形成」",
-          "text": "医生有资格发言还不够。医院、实验室和文献提供不同观察和发言的位置；提问者、观察者或登记者各自取得的材料也不同。追踪这些关系能说明何种陈述可被提出，而陈述的共同作者或意图本身无法交代这些条件。",
+          "name": "第 2 部第 4 章·医疗陈述的主体位置由哪些制度关系支撑",
+          "title": "《知识考古学》第 2 部第 4 章·医疗陈述的主体位置由哪些制度关系支撑",
+          "location": "第 2 部第 4 章「陈述方式的形成」（La formation des modalités énonciatives）",
+          "text": "面对19世纪临床医学中并存的定性描述、统计列表、实验推论与治疗格言，传统哲学惯于将一切话语的统一归功于居于中心的“先验统一认知主体”（仿佛是同一颗清醒的心灵统筹了所有观察）。福柯在第 2 部第 4 章发问：**究竟是谁有资格发出合乎真理规则的医疗陈述？**单靠个人医术经验或内心意愿远远不够——陈述的成立必先依赖三套非心理学的制度位置网络：（1）合法**发言资格与职业认证体系**（国家医师执照、学会、学派等级）；（2）受制度划界的**观察场所**（教学医院病房、尸体解剖室、实验档案库、人口统计登记处）；（3）说话者在信息流中占据的**主体功能位置**（如床边提问者、显微镜观察者、病历登记者或教学传授者）。主体并非话语之外的创造神，而是话语和制度交互确立的一个可替换位置。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/foucault/",
+          "readingNote": {
+            "title": "精读要点：考古学“去主体中心”究竟是否定“人在说话”，还是揭示“主体位置本身需要历史生产”？",
+            "summary": "福柯绝不否认此时此地有个活生生的张医生在写病历；他追问的是“为什么只有站在医院和执照交叉点上的人写出这行字，才被社会当作‘科学诊断’而非巫医胡言”。",
+            "location": "Partie II Ch. 4（三大条件：资格、制度场所、主体位置）",
+            "closeReading": "把本章与巴特《作者之死》及后期福柯《主体与权力》对照精读极有收获：1）**超越“孤立的文本内结构”**：早在 1969 年，尽管福柯尚聚焦话语分析，但他清晰指明制度场所（医院、实验室、政府档案馆）与社会准入资格如何直接镶嵌进陈述方式里——这就说明为什么《知识考古学》根本不是封闭的纯语言结构主义，而已然在叩击下一阶段“权力—知识”联合体的大门；2）**反击萨特式先验我思**：说话主体不是自由悬浮在社会制度上空发出意义的透明意识，恰恰是在各种提问、记录、检查的位置转换中，历史性地生成了特定样式的“认知主体”。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §3.3",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "IEP · Michel Foucault",
+                "url": "https://iep.utm.edu/foucault/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "foucault:work:discipline",
       "title": "规训与惩罚",
-      "aliases": [],
+      "aliases": [
+        "Surveiller et punir",
+        "Discipline and Punish",
+        "规训与惩罚：监狱的诞生"
+      ],
       "year": "1975",
       "maturity": "deep",
-      "description": "分酷刑、惩罚、规训与监狱四部，剖析现代社会如何用微观时间表、检查档案与全景敞视机制生产“驯顺而有用的身体”。",
-      "edition": "Alan Sheridan 英译，Vintage 1995",
-      "source": "https://theanarchistlibrary.org/library/michel-foucault-discipline-and-punishment",
-      "readingNote": null,
+      "description": "福柯中期谱系学巅峰代表作，也是二十世纪社会哲学引用率最高的经典之一。全书分酷刑、惩罚、规训与监狱四部，开篇即以 1757 年弑君者达米安惨遭车裂与八十年后巴黎少年感化院严苛作息表形成骇人对照，彻底拆穿“取消酷刑改用监禁纯粹源于人道主义进步”的神话，剖析微观权力技术如何通过监视、常态裁决与检查档案把“驯顺身体”和“违法者阶层”一并制造出来。",
+      "edition": "四部分（酷刑、惩罚、规训、监狱）；Gallimard 1975 法文原版；Alan Sheridan 英译，Pantheon 1977 / Vintage 1995",
+      "source": "https://plato.stanford.edu/entries/foucault/",
+      "catalog": "https://iep.utm.edu/foucault/",
+      "readingNote": {
+        "title": "全书导读：为什么说“灵魂是身体的监狱”，而现代自由主义法律秩序藏着一片“规训地下室”？",
+        "summary": "不是先有了客观科学的人格心理学然后再应用到监狱改良里，恰恰是在军队、学校、工厂与监狱持续检查矫正身体的实践里，才生产出可供心理学测量的现代“灵魂/个体”。",
+        "location": "Surveiller et punir: Naissance de la prison, Parties I–IV（1975）",
+        "closeReading": "读《规训与惩罚》务必抓住全书打破自由主义法哲学叙述的惊天逆转：在启蒙宪政叙事里，现代人以公开透明的普遍法律契约废除了君主野蛮私刑，从而解放了自由平等的公民。福柯则在全书第 1–3 部严密指出两条历史暗线——表层的**契约平等法权**（给予人人抽象平等权利）之所以运转得动，底层全靠一整套隐秘且不对称的**微观规训技术**（第 3 部：空间封闭隔断、时间表细切、层级监视、常态化考试、边沁全景敞视监狱）托底支撑！正是这种“生产性权力”（不只压迫毁灭，更积极训练并制造出具备特定生产能力与顺从习性的个体）构成了福柯思想最致命也最深邃的转折。",
+        "sources": [
+          {
+            "label": "SEP · Michel Foucault §4.1–4.2",
+            "url": "https://plato.stanford.edu/entries/foucault/"
+          },
+          {
+            "label": "IEP · Michel Foucault",
+            "url": "https://iep.utm.edu/foucault/"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "foucault:work:discipline:sec:spectacle",
           "kind": "chapter",
-          "name": "从公开复仇到改革者的惩罚方案",
-          "title": "从公开复仇到改革者的惩罚方案",
-          "location": "第一部第1–2章、第二部第1–2章",
-          "text": "达米安受刑把侵犯法令公开表现为对主权者的冒犯。改革者希望使惩罚更可预期，并以能被公众读懂的惩罚表象牵制犯罪。监禁占据中心位置须另作解释，因为将刑罚按公共符号设计，无法直接推出封闭空间中长期训练犯人的制度。",
+          "name": "第 1–2 部·从公开主权酷刑到改革者的符号惩罚方案",
+          "title": "《规训与惩罚》第 1–2 部·从公开主权酷刑到改革者的符号惩罚方案",
+          "location": "第 1 部《酷刑》第 1–2 章、第 2 部《惩罚》第 1–2 章",
+          "text": "第 1 部以 1757 年谋刺路易十五未遂者达米安遭公开凌迟、烧灼与五马分尸开篇：在古典主权政体下，犯罪绝非普通民事纠纷，而是对君王物理权威的直接挑衅，故**公开酷刑**（supplice）是一场以极端不对称的血腥仪式向在场围观民众炫耀主权不可侵犯的政治剧场——然而刑场往往因民众同情受刑者或起哄劫法场而反倒激起骚乱！第 2 部转而考察 18 世纪末启蒙法学改革家（贝卡利亚、塞尔旺、勒佩勒捷）：他们绝非单纯心软，而是追求一种**“更经济、更细密且毫无遗漏的惩罚力学”**，构想把惩罚设计成透明易懂的**公共道德符号剧场**（如依不同罪行押往街市做公开苦役示众，令儿童观看立刻在心里建立“犯罪→丢脸痛苦”的联想）。然则令人惊诧的历史难题在于：改革者本极其反感暗箱封闭监禁，为什么短短数十年后，欧洲竟然抛弃了五花八门的公开符号刑，反而一致定型于“统一用铁窗监禁剥夺自由”？",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/foucault/",
+          "readingNote": {
+            "title": "精读要点：从第 1 部到第 2 部藏着全书最大的“历史悬念”——监禁不是改革者发明的！",
+            "summary": "启蒙法学家原本反对把所有犯人一视同仁关进阴暗监牢，恰恰因为监禁打破了“罪名与公开惩罚符号精确对应”的理性透明度。",
+            "location": "Partie I Chs. 1–2 (达米安酷刑与主权剧场); Partie II Chs. 1–2 (普遍惩罚与温和的符号惩罚)",
+            "closeReading": "读前两部不可匆匆滑过第 2 部：1）**“惩罚经济学的转变，而非人道主义觉醒”**：随着 18 世纪人口增长与工商业财富形式转向（仓库货栈、港口与小额商品流动激增），对底层的严厉打击焦点从“偶发暴力重罪”转向频繁微小的“财产盗窃与流浪”——主权酷刑既昂贵又容易激起底层暴动，资产阶级需要的是既不激怒人民、又能精确覆盖全体日常微罪的惩罚网；2）**留给第 3 部解开的谜题**：既然启蒙理想构想的是透明的“惩罚城市符号公园”，究竟是哪股独立生长的制度力量夺走了改革者的笔杆，硬生生把整座现代社会推向了封闭操练的监狱模型？答案就在第 3 部“规训”。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §4.2",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "IEP · Michel Foucault",
+                "url": "https://iep.utm.edu/foucault/"
+              }
+            ]
+          }
         },
         {
           "id": "foucault:work:discipline:sec:training",
           "kind": "chapter",
-          "name": "身体怎样成为可以详细训练的对象",
-          "title": "身体怎样成为可以详细训练的对象",
-          "location": "第三部第1–3章",
-          "text": "时间表、空间分配和分段练习把复杂活动变成可监督和改进的动作。检查将观察、评定和档案结合，能给个体安排后续训练。全景敞视进一步说明，随时可能被看见如何使监督即使间歇发生也能持续起作用。学校、军队和工场材料说明这些技术的用途早已超过刑罚。",
+          "name": "第 3 部·“规训”：身体微观训练、检查档案与全景敞视主义",
+          "title": "《规训与惩罚》第 3 部·“规训”：身体微观训练、检查档案与全景敞视主义",
+          "location": "第 3 部《规训》第 1–3 章（「驯顺的肉体」「良好训练的手段」「全景敞视主义」）",
+          "text": "第 3 部解开第 2 部遗留的谜案：监狱之所以脱颖而出，源于早期早在修道院、军营、寄宿学校与工场成熟起来的**规训权力**（pouvoir disciplinaire）。它不是靠暴力摧残身体，而是用格子空间封闭、精确到分钟的时间表与分段姿势操练，生产出**“政治上驯顺、经济上有用”的身体**（第 1 章）。第 2 章提炼出规训成功的三大精密器械：（1）**层级监视**；（2）**规范化裁决**（不再只分合法/非法两极，而是依据微细平均常态划分无数优劣等级）；（3）集二者大成的**检查/考试**（l'examen），把原本只属于国王伟业的传记记录“反转”向下倾泻到每个普通学生、病患和犯人身上，使每个人在密密麻麻的**档案个案**中成为可干预测量的独立个体。第 3 章将杰里米·边沁的环形**全景敞视建筑**（Panopticon）提炼为现代权力运作图解：四周环形牢房在逆光下完全暴露，中心塔楼百叶窗却遮蔽了监视者是否在场；由于被监视者永远无法确定此刻塔里有没有眼睛盯着自己，**“永久可见的潜在焦虑”迫使他自动接管监视权、开始自己管教自己**。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/foucault/",
+          "readingNote": {
+            "title": "精读要点：彻底纠偏“全景敞视＝老大哥无所不在的摄像头”，以及警惕“灵魂作为身体的监狱”",
+            "summary": "边沁全景敞视最冷酷高效的地方根本不是雇一百个看守死盯着，而是哪怕塔楼此刻完全空无一人，结构不对称性依然让房间里的人不敢越雷池一步。",
+            "location": "Partie III Chs. 1–3（尤 Ch. 2 检查与个案化；Ch. 3 全景敞视主义）",
+            "closeReading": "精读第 3 部必把握三处决定性洞见：1）**权力是“生产性”而非单纯压抑性**（Ch. 3 著名警句）：“我们必须彻底停止总用否定词描写权力的效果——说什么‘它排斥、它压制、它审查、它掩盖’；事实上，**权力生产实在，生产对象域和真理仪式**”；2）**与马克思主义的补足与分歧**：马克思揭示了资本怎样在工厂购买劳动力，福柯则在底盘追问：如果没有军营、学校与工场这套把散漫农民训练成习惯准点听铃响、守秩序动作精准之现代肉体的规训技术，资本主义机器大工业甚至无从启动！；3）**为何现代人文科学（心理学、教育学、犯罪学）生于规训档案？**因为只有当医院、学校、监狱持续对百万个体做量化打分对比，“智商”“常态”“偏差人格”这些客观知识对象才得以诞生。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §4.2",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "IEP · Michel Foucault",
+                "url": "https://iep.utm.edu/foucault/"
+              }
+            ]
+          }
         },
         {
           "id": "foucault:work:discipline:sec:delinquency",
           "kind": "chapter",
-          "name": "如何解释监狱长期被批评却又被保留",
-          "title": "如何解释监狱长期被批评却又被保留",
-          "location": "第四部第1–3章，尤第2章「非法活动与违法者」",
-          "text": "监狱把剥夺自由与持续矫正结合。反复出现的失败报告促使福柯提出另一种检验：若监狱使一部分违法者成为可追踪和分类的群体，按减少犯罪衡量的失败可以与某些管理效果并存。他把生产违法者群体作为解释假说，并考察警察与监狱怎样在这条循环里衔接。",
+          "name": "第 4 部·如何解释监狱屡遭批评“失败”却依然永存？",
+          "title": "《规训与惩罚》第 4 部·如何解释监狱长期被批评却又被保留",
+          "location": "第 4 部《监狱》第 1–3 章，尤第 2 章「非法活动与违法者」",
+          "text": "第 4 部直面令人哭笑不得的历史铁事：几乎从现代监狱诞生第一天起（1820 年代），监狱就被所有调查报告批评为“非但不能减少犯罪，反而增加累犯率、摧毁出狱者生计且孕育犯罪黑帮”——奇怪的是，一百五十年来每次改革开出的药方永远只是“建更多更好的监狱”！福柯据此提出震撼社会学的**战略倒转假说**：倘若我们把“监狱未能消灭犯罪”的失败，反过来当成它真正成功执行的秘诀来阅读呢？监狱绝非一视同仁铲除一切非法活动，而是**精细区分并制造出一个孤立、易识别、有案底且高度依赖警察线人网的特殊群体——“惯犯/违法者群体”（délinquance）**。一方面，这套可控的小偷、线人与地下黑帮生态既把底层的激进政治反抗（比如早期混杂在民众违法活动里的罢工暴动）分化瓦解成普通治安案件，使其失去中下层百姓同情；另一方面，警务与监控系统借着抓捕和利用“惯犯”成功把全社会的警察触角合理延伸至每一个角落！",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/foucault/",
+          "readingNote": {
+            "title": "精读要点：从“功能主义误读”中救出福柯——是“有阴谋的总体设计”，还是“战略性挪用”？",
+            "summary": "福柯并非在编造“一群坏政客密谋故意让监狱失败来搞政治分化”的阴谋论；他描述的是某种意外产出的体制副作用一旦吻合统治需求，便被警务—司法体系固定利用。",
+            "location": "Partie IV Chs. 1–3（尤其 Ch. 2 Illégalismes et délinquance；Ch. 3 监狱群岛）",
+            "closeReading": "精读终编第 4 部须仔细体会福柯如何用社会历史论证摆脱阴谋论陷阱：1）**“非法活动”（illégalismes）的阶级分化**（Ch. 2）：在旧制度下，农民偷采木柴、市民偷税与工匠反抗常交织成片；19 世纪资产阶级一方面保留了由民事商业法院处理的“财产权与税务金融非法活动”，另一方面将底层生存窃盗全部推入刑事监狱，用贴满标签的“有前科违法者”把人民彻底隔离开来；2）**“战略性再投资”而非密谋**：在《知识与权力》访谈中福柯说明，监狱确实真切生产了高累犯率这个失败结果，但恰好因为这群受警察严密监视、靠打零工和充当线人苟活的惯犯反而能替当局打破罢工、监视街头激进分子，这套本属失败的机制就顺理成章被反复复制延续下来，并把规训标准蔓延成整个现代社会的“**监狱群岛**”。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §4.2",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "IEP · Michel Foucault",
+                "url": "https://iep.utm.edu/foucault/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "foucault:work:genealogy",
       "title": "尼采、谱系学、历史",
-      "aliases": [],
+      "aliases": [
+        "Nietzsche, la généalogie, l'histoire",
+        "Nietzsche, Genealogy, History"
+      ],
       "year": "1971",
       "maturity": "deep",
-      "description": "衔接尼采与自身中期方法的关键论文，反对寻找纯洁线性起源，主张追踪实践用途的争夺与权力在身体上刻下的痕迹。",
-      "edition": "Bouchard 与 Simon 英译，Language, Counter-Memory, Practice，Cornell 1977",
+      "description": "承前启后决定福柯中期转向的关键纲领长文（原为纪念黑格尔学者让·伊波利特逝世文集而作）。借细致梳理尼采著作中关于“根源（Ursprung）”与“谱系出身（Herkunft）/冒现（Entstehung）”的词源辨析，正式确立对抗形而上学目的论与线性历史观的“谱系学”方法论。",
+      "edition": "原刊 Hommage à Jean Hyppolite (PUF 1971)；Bouchard & Simon 英译本收于 Language, Counter-Memory, Practice (Cornell UP 1977:139–164)；法文载 Dits et Écrits II",
       "source": "https://cla.csulb.edu/departments/philosophy/wp-content/uploads/2024/09/Foucault-1977-Nietzsche-Genealogy-History.pdf",
-      "readingNote": null,
+      "catalog": "https://plato.stanford.edu/entries/foucault/",
+      "readingNote": {
+        "title": "全篇导读：为什么福柯必须借助尼采，从“静态知识地层”跨入“血肉权力斗争”？",
+        "summary": "《知识考古学》能精准拍出两座知识型地层之间的巨大断裂照片，却难说明地层为何移位；尼采谱系学为福柯注入了追踪微观冲突与身体伤痕的历史动力。",
+        "location": "Nietzsche, Genealogy, History §§1–7（Cornell 1977:139–164）",
+        "closeReading": "全篇七节层层破立：第 1–2 节直斥传统哲学迷信一个纯洁无瑕、早已藏好一切本质与真理的形而上学“本源”（Ursprung）——其实在历史开端看到的往往不是神圣天启，而是卑微荒唐的篡夺与巧合；第 3–4 节提出谱系学真正聚焦的两大维度：**出身（Herkunft）**追查力量在肉体神经与习惯上刻下的伤痕（身体即刻满历史的表面），**冒现（Entstehung）**则紧盯敌对势力在没有统一剧本的非场域（non-place）拼杀交锋而意外确立的支配规则；第 5–7 节据此清算传统“大历史”的超然客观幻觉，主张“真正有效的历史（wirkliche Historie）”甘愿放弃永恒不变基石，作为解构同一性、揭穿主体虚构和消解“求真意志”纯洁神话的外科手术刀。",
+        "sources": [
+          {
+            "label": "SEP · Michel Foucault §4.1",
+            "url": "https://plato.stanford.edu/entries/foucault/"
+          },
+          {
+            "label": "CSULB · Foucault (1977) Nietzsche, Genealogy, History PDF",
+            "url": "https://cla.csulb.edu/departments/philosophy/wp-content/uploads/2024/09/Foucault-1977-Nietzsche-Genealogy-History.pdf"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "foucault:work:genealogy:sec:emergence",
           "kind": "chapter",
-          "name": "刑罚的现有功能不能解释它的起源",
-          "title": "刑罚的现有功能不能解释它的起源",
-          "location": "§§3–4，pp. 148–149",
-          "text": "惩罚曾被用于复仇、补偿、排除和威吓。若由眼下的用途倒推出一贯的目的，就会抹去争夺和重新使用的过程。谱系分别追踪不同实践在身体上留下的痕迹，以及某种用途在何种力量关系中形成。",
+          "name": "§§3–4·刑罚的现有功能不能解释它的起源：出身与冒现",
+          "title": "《尼采、谱系学、历史》§§3–4·刑罚的现有功能不能解释它的起源",
+          "location": "§§3–4（pp. 145–152；尤其 pp. 148–149）",
+          "text": "第 3–4 节精准承接尼采《道德的谱系》第 2 篇第 12 节最锋利的一条方法铁律：**“一件事物的现有用途，绝不等于当初制造它的目的”**。例如刑罚，在历史上曾反复被征用来达成复仇泄愤、赔款赎罪、排斥疫病、示威威吓或近代所谓“矫正灵魂”——倘若史学家偷懒地从今天某项制度（比如监狱矫正功能或客观道德律）眼下的实用功能倒推出一条“向着今天逐步进化完善”的一贯目的链，便彻头彻尾抹去了历史上残酷的力量争夺、偶然劫持与意义重新涂改！谱系学因此坚决区分寻找单一神圣起点的 **Ursprung** 与两条清醒路数：**出身（Herkunft）**拒绝高攀纯洁血统，转而摸索不同碎片实践怎样交错刻在人的肉身姿势与疾病之中；**冒现（Entstehung）**则盯住对抗双方狭路相逢、胜方强行把一套规则和解释硬加给败方的**权力冲突瞬间**——法律与道德从来不是平和协商的结晶，而是战斗暂停时把暴力制度化刻入条文的界碑。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://cla.csulb.edu/departments/philosophy/wp-content/uploads/2024/09/Foucault-1977-Nietzsche-Genealogy-History.pdf",
+          "readingNote": {
+            "title": "精读要点：从“历史并非必然如此”看谱系学独有的批判解放力",
+            "summary": "谱系学不是为了沉溺悲观地说“反正一切真理都是抢来的”；相反，它证明眼下看似天经地义的制度（比如监狱、精神病分类、标准性规范）其实诞生于极其偶然的冲突，因而“今天完全可以改写”！",
+            "location": "§§3–4（Herkunft 与 Entstehung，pp. 145–152，对照尼采 GM II §12）",
+            "closeReading": "精读 §§3–4 最要紧扣它与日后《规训与惩罚》以及当代批判理论的衔接：1）**如何辨识“身体的历史刻痕”**：不同于传统观念史只盯着书房大脑想法演变，谱系学把肉体当成铭刻营养、劳动节奏、规训姿势与创伤记忆的羊皮纸——正因身体受习惯和规训塑造，历史并不是虚无缥缈的意识飘移；2）**“非目的论批判” vs 哈贝马斯之疑**：由于谱系学拒绝站在先验普遍理性高地发号施令、只揭示制度的偶然争夺由来，哈贝马斯后来批判福柯陷入了“隐匿规范基础”；福柯派学者（如 Judith Butler、Raymond Geuss）则反驳：揭示压迫制度原非自然必然，本身就已经为受到压迫的身体打开了拒斥“被如此这般治理”的现实行动空间。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §4.1",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "CSULB · Nietzsche, Genealogy, History PDF",
+                "url": "https://cla.csulb.edu/departments/philosophy/wp-content/uploads/2024/09/Foucault-1977-Nietzsche-Genealogy-History.pdf"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "foucault:work:will",
       "title": "性史·第一卷 知识的意志",
-      "aliases": [],
+      "aliases": [
+        "La Volonté de savoir",
+        "The History of Sexuality, Vol. 1",
+        "知识的意志"
+      ],
       "year": "1976",
       "maturity": "deep",
-      "description": "批判单纯的“性压抑假说”，分析告解与性科学如何生产真理话语，并在末章正式提出“生命权力”概念。",
-      "edition": "Robert Hurley 英译，Pantheon 1978",
-      "source": "https://www.thetedkarchive.com/library/michel-foucault-the-history-of-sexuality-volume-1-an-introduction",
-      "readingNote": null,
+      "description": "《性史》总导论兼第一卷（随后八年计划几度转向，第二至三卷直待临终前 1984 年方以全新伦理视角出版）。全书开宗明义推翻 17 世纪维多利亚式“性压抑假说”，借宗教告解与精神医学剖析现代西方怎样靠“将性纳入话语”生产出围绕性别与欲念的真理装置，并在第 4–5 部经典提出“权力不等于主权法律禁令”与连接身体—人口的“生命权力”（biopouvoir）。",
+      "edition": "五部分（重点第 1–2、4–5 部）；Gallimard 1976 法文原版；Robert Hurley 英译，Pantheon 1978",
+      "source": "https://plato.stanford.edu/entries/foucault/",
+      "catalog": "https://iep.utm.edu/foucault/",
+      "readingNote": {
+        "title": "全书导读：为什么大喊“解放被压抑的性本能”，搞不好反而正中现代生命权力的下怀？",
+        "summary": "福柯并非否定历史上确有过性禁忌和审查；他敏锐指出“把自己的真实身份、最隐秘真相全都压在‘我的性本质是什么’上”，恰恰是一套近代才发明出来的权力陷阱。",
+        "location": "La Volonté de savoir, Parties I–V（1976）",
+        "closeReading": "全书虽仅百余页却密度惊人：第 1–2 部拆穿赖希、马尔库塞式“性压抑与性解放”二元剧本——近代社会非但没让人闭口不谈性，反而在教堂告解室、寄宿学校建筑布局与临床性科学期刊里制造了爆炸性的“性言说”；第 3 部区分西方现代独创的“性科学”（scientia sexualis，靠坦白告解提取隐藏心理真相）与古代“爱欲技艺”（ars erotica）；第 4 部写下福柯流传最广的“权力方法论命题”（权力从底层无数不平等关系向上涌动，非某个国王私有财产；“哪里有权力，哪里就有抵抗”）；第 5 部《死亡的权力与生命的权力》更一跃把目光从微观规训抬向国家层面的“生命政治”，开启 1976–1979 年《必须保卫社会》《安全、领土与人口》与《生命政治的诞生》全套研究。",
+        "sources": [
+          {
+            "label": "SEP · Michel Foucault §4.3",
+            "url": "https://plato.stanford.edu/entries/foucault/"
+          },
+          {
+            "label": "IEP · Michel Foucault",
+            "url": "https://iep.utm.edu/foucault/"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "foucault:work:will:sec:speech",
           "kind": "chapter",
-          "name": "限制言说与促使言说可以同时发生",
-          "title": "限制言说与促使言说可以同时发生",
-          "location": "第二部第1章、第四部第2章",
-          "text": "把公共场合的禁忌和制度里要求的陈述分开看。告解将说话变成受引导的义务，学校也会围绕学生的性安排监视和讨论。性由此在受规定的地点被细密地记录；规定何处必须沉默与何处必须说，可以是同一安排的两面。",
+          "name": "第 1–4 部·打破“性压抑假说”：限制言说与激励言说的共谋",
+          "title": "《性史·第一卷 知识的意志》第 1–4 部·限制言说与促使言说可以同时发生",
+          "location": "第 1–2 部（尤第 2 部第 1 章「言说的煽动」）与第 4 部第 2 章「方法」",
+          "text": "面对把 17–19 世纪描成“资产阶级为了专心劳动而残酷压抑沉默性的清教徒黑夜”之流行理论（赖希、早期弗洛伊德马克思主义），福柯提出三项怀疑反问并直捣核心机制：**在公共客厅禁止粗俗词句的同时，制度装置内部却在以前所未有的狂热煽动着关于性的无穷言说！**从 16 世纪天主教特兰托会议严格要求信徒连肉欲最幽微的念头、快感与姿态细节都必须向忏悔司铎坦白，到 18 世纪欧洲寄宿中学表面避谈淫秽、实则围绕男生寝室隔板、灯光监督、校医谈话与反手淫小册子密集布防，再到 19 世纪精神医学将短暂越轨行为凝固为“同性恋/性倒错物种”，性不仅未被消灭，反而借**“将性纳入话语”**（mise en discours）变成了一切人必须向专家（牧师、医生、心理师）求证自身秘密真理的核心钥匙！第 4 部由此立起新权力观：**把权力纯粹看成只会说“不”的法律禁令（司法—话语表象）已经彻底过时**——今天真正起效的权力正是通过**生产真理与欲望分类**来穿透身体。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/foucault/",
+          "readingNote": {
+            "title": "精读要点：从精神分析“自由联想”与“性取向标签”看《知识的意志》对现代自我认同的尖锐拷问",
+            "summary": "不是“自然天生的性本能被社会硬塞进笼子”，而是恰恰在“快讲出你内心最真实的性欲望是什么、否则你就没治好”的告解机制中，“性（sexuality）”被生产成了支配自我的核心真理！",
+            "location": "Partie II Ch. 1 (言说煽动); Partie III (性科学); Partie IV Ch. 2 (权力四原则)",
+            "closeReading": "精读第 2、4 部对理解后结构主义与酷儿理论（尤巴特勒《性别麻烦》）具有直接源头意义：1）**对精神分析的双重评估**：福柯并未一笔抹杀弗洛伊德打破血缘退化论的功绩，但他指出精神分析依然坐在那把传承自中世纪告解神父的椅子上——病人躺在躺椅上挖空心思坦白内心欲望秘密，而分析师手握“解释这番话究竟是什么意思”的真理特权！；2）**“断头台问题”与权力去中心化（Partie IV Ch. 2）**：西方政治哲学在“政治理论上至今还未砍掉国王的脑袋”，还老幻想权力就是某个最高主权者坐在宝座上颁布“禁止”法令；实际上权力的微观网络自下而上生长，“有权力必有抵抗”意指电阻点恰恰内生于权力关系网本身的多元冲突。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §4.3",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "SEP · Feminist Perspectives on Sex and Gender",
+                "url": "https://plato.stanford.edu/entries/feminism-gender/"
+              }
+            ]
+          }
         },
         {
           "id": "foucault:work:will:sec:life",
           "kind": "chapter",
-          "name": "性如何成为身体与人口的交会点",
-          "title": "性如何成为身体与人口的交会点",
-          "location": "第五部「死亡的权力与生命的权力」",
-          "text": "训练使个体身体的能力、时间及活动可以调度。另一类技术将出生、死亡和健康看作总体过程。性关系同时涉及作为行为者的身体和生育等人口变化，因此会受到两种尺度的干预。",
+          "name": "第 5 部·生命权力：人体解剖政治与人口生命政治的双极交会",
+          "title": "《性史·第一卷 知识的意志》第 5 部·性如何成为身体与人口的交会点",
+          "location": "第 5 部「死亡的权力与生命的权力」（Droit de mort et pouvoir sur la vie）",
+          "text": "第 5 部勾勒现代西方权力形态最具历史跨度的总图景。古典君主**主权权力**（pouvoir souverain）的实质不对称地系于“剑之权力”——要么强行**夺去生命**（处死叛徒或征战送死），要么消极地**放任生活**（faire mourir ou laisser vivre）。自 17 世纪起，现代西方社会权力发生根本转向，变成了积极**管理、增殖并优化生命的“生命权力”（biopouvoir）**——其座右铭反转成**“让人活并放任死”**（faire vivre et laisser mourir）。福柯精辟区分了生命权力展开的两极：（1）出现较早的**人体解剖政治**（anatomo-politique du corps humain），即在学校、军队与车间把单个人体当作机器来规训增效；（2）18 世纪中叶成形的**人口生命政治**（biopolitique de la population），把整个人类物种生物学过程——出生率、平均寿命、公共卫生、住房与迁徙分布——当作宏观政治监管对象。而**“性”（la sexualité）之所以骤然跃升为现代政治的核心焦点，正因它恰好横跨这两极的十字路口**：性行为既牵涉到微观身体的规训自控，又直接决定着后代繁衍、人口健康与民族种族的宏观生命延续！",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/foucault/",
+          "readingNote": {
+            "title": "精读要点：如果现代权力致力“保护与增殖生命”，那为什么 20 世纪却爆发了人类史上最惨绝人寰的屠杀？",
+            "summary": "福柯在第 5 部与同年讲义《必须保卫社会》给出冷峻回答：正因为国家以“保卫全物种生物生命健康”的名义行动，敌对者就不再是昔日平起平坐的政治宿敌，而变成了必须被彻底清除以防污染种群健康的“生物毒素”。",
+            "location": "Partie V（主权权力 vs 生命权力；人体解剖政治与人口生命政治；常态化社会取代单纯法权）",
+            "closeReading": "精读第 5 部是接通当代阿甘本（Agamben《神圣人》）、阿基莱·姆贝贝（Mbembe 死亡政治）及女性主义生殖政治的关键枢纽：1）**“法律”逐步向“常态（Norme）”退位**：并非废除宪政法典，而是一切司法机构越来越充当医学、人口学与社会安全标准的辅助接口——法律本身开始依照“何为健康常态人口曲线”而运转；2）**“国家种族主义”的现代悖论**：过去国王为了保卫王位和领土杀人，现代极权甚至民主福利国家的暴力却打着“让我们的整体人口活得更健康、更长寿、免遭劣质基因污染”的生物医学旗号发动（“为了让你活下去，必须清除那些危害人口健康的低等分子”）——这彻底刷新了人们对现代种族灭绝与优生学的理解。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §4.3",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "IEP · Michel Foucault",
+                "url": "https://iep.utm.edu/foucault/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "foucault:work:security",
       "title": "安全、领土与人口",
-      "aliases": [],
+      "aliases": [
+        "Sécurité, territoire, population",
+        "Security, Territory, Population"
+      ],
       "year": "1978/2004",
       "maturity": "deep",
-      "description": "从安全装置与规训的差别切入，追溯近代牧领权力演变为以人口统计与政治经济学为手段的“治理术”（governmentality）。",
-      "attribution": "1977–1978 年法兰西公学院讲义整理出版",
-      "edition": "Graham Burchell 英译，Palgrave Macmillan 2007",
-      "source": "https://www.academia.edu/30531237/Michel_Foucault_Security_Territory_Population_pdf",
-      "readingNote": null,
+      "description": "福柯生前最受瞩目的法兰西公学院年度课程之一（1978 年 1–4 月十三讲）。全课程上承“生命政治”问题并率先正式提出核心概念“治理术”（governmentality），先以城市规划、谷物饥荒与天花防疫对比“法律主权—规训—安全装置”三种技术，随即溯源古代东方—基督教“牧领权力”（pastoral power）如何流变世俗化为近代国家理性与警察治理。",
+      "attribution": "讲义整理出版：1977–1978 年法兰西公学院课程录音与手稿由 Michel Senellart 整理，生前未刊，2004 年由 Gallimard / Seuil 联合出版",
+      "edition": "十三讲（1978 年 1 月 11 日–4 月 5 日）；Gallimard/Seuil Hautes Études 2004；Graham Burchell 英译，Palgrave Macmillan 2007",
+      "source": "https://www.college-de-france.fr/fr/chaire/michel-foucault-histoire-des-systemes-de-pensee-chaire-statutaire",
+      "catalog": "https://www.seuil.com/",
+      "readingNote": {
+        "title": "全讲义导读：福柯在讲台上如何“自己拆了自己的台”，不再把现代社会只讲成“全封闭大监狱”？",
+        "summary": "许多读者读完 1975《规训与惩罚》误以为福柯认为现代社会只有一味封闭隔离的“规训铁笼”；短短三年后在 1978 讲台上，他紧盯自由主义经济“顺应流通与概率计算”，展现出迥异于封闭牢房的开放安全装置。",
+        "location": "Sécurité, territoire, population（2004；重点第 1–4 讲及牧领权力第 5–9 讲）",
+        "closeReading": "作为现场授课讲义（务必区分于生前精雕出版专著的探索性风格），本课程完成了一项惊人的理论自我纠偏与拓宽：首先（第 1–3 讲），福柯辨明现代治理并不是把空间锁死、命令每个人听哨站队（那是规训），而是像 18 世纪法国重农学派废除饥荒粮价严控那样，**承认事物和市场人口自带自然自发规律、放开流通边界，在总体概率分布层面上做“成本—风险调控”**；其次（第 4 讲），他正式铸造“治理术”这一二十世纪末横扫政治社会学界的总纲领；最后（第 5–13 讲）则独具慧眼地把现代福利国家和个体化治理的远古血脉，追溯到古希伯来与基督教“牧羊人照管羊群每一头羊（omnes et singulatim）”的**牧领权力**——直通翌年《生命政治的诞生》剖析当代新自由主义！",
+        "sources": [
+          {
+            "label": "SEP · Michel Foucault §4.4",
+            "url": "https://plato.stanford.edu/entries/foucault/"
+          },
+          {
+            "label": "Collège de France · 福柯讲席官方档案",
+            "url": "https://www.college-de-france.fr/fr/chaire/michel-foucault-histoire-des-systemes-de-pensee-chaire-statutaire"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "foucault:work:security:sec:risk",
           "kind": "chapter",
-          "name": "以天花辨认规训与安全的差别",
-          "title": "以天花辨认规训与安全的差别",
-          "location": "1978 年 1 月 25 日讲次",
-          "text": "训练通常先定标准，再按标准区分和矫正表现。天花材料中的另一种做法先辨认不同人群的发病与死亡分布，再问能否降低特别不利的风险。这类比较要求把病例置于某个总体中，也要保留群体之间的差异。",
+          "name": "1978 年 1 月 25 日讲次·借天花防疫辨认“规训”与“安全装置”之别",
+          "title": "《安全、领土与人口》1978 年 1 月 25 日讲次·以天花辨认规训与安全的差别",
+          "location": "第 3 讲（1978 年 1 月 25 日；英译 pp. 55–86）",
+          "text": "第 1 至 3 讲构建了极富辨识力的三型对照：中世纪对付**麻风病**靠“排斥分割”的主权法典；17 世纪对付**瘟疫**靠全城宵禁、逐户登记与消毒隔绝的**规训网格**（先定好绝对无菌理想标准 norm，再强迫每个个体向标准对齐）；而 18 世纪兴起的**天花人痘与牛痘接种**则标志着全新的**安全装置**（dispositif de sécurité）登场！安全装置绝不幻想彻底零感染消灭现实（那太贵且窒息流通），也**不从理想道德标准出发强迫每个人听话（normation）**，而是：（1）借助数学概率与医学统计掌握总体**人口**中不同年龄组、城乡之间的自然发病与死亡分布（常态曲线）；（2）在明确接受接种本身也有微弱死亡风险的前提下，用**常态化（normalisation）**策略——借重较安全群体的平均常态曲线去拉低并遏制风险极高群体的异常分布，在真实自然与经济波动内部算计最优风险代价。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/foucault/",
+          "readingNote": {
+            "title": "精读要点：从“规范化（normation）”到“常态化（normalisation）”的一字之差",
+            "summary": "规训先立一个完美理想人模型再拿它切割现实（故现实永远残缺有罪）；安全机制先承认现实数据里本来就有正常波动与不同曲线，再拿多数正常区去微调收敛少数危险峰值。",
+            "location": "Lecture 3 (25 January 1978, Burchell pp. 55–86；normation vs normalisation pp. 57–63)",
+            "closeReading": "这一讲是区分福柯中期规训论与后期治理术的黄金钥匙：1）**主权、规训与安全不是“谁灭掉谁的线性历史替代”**（Lecture 1, p. 8）：福柯反复澄清三者形成“三角联动”——在安全装置占主导的今天，刑法禁令（主权）与考勤监管（规训）非但没消失，反而随人口统计安全和数字风险防控的需要而重新调配升级；2）**从粮食饥荒到自由市场逻辑**（第 2 讲与第 3 讲互文）：过去重商主义遇灾必严禁囤积、官府定死最高粮价（规训逻辑），结果反而诱发更大黑市恐慌；重农学派则放任粮价涨落自由流通，认为饥荒虽然局部死人（在个体层面残忍），但宏观人口机制会在次年丰收流通中自我稳态——这揭示出自由主义治理与现代风控之间冷酷却深层的内在谱系。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §4.4",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "Collège de France · 福柯讲席官方档案",
+                "url": "https://www.college-de-france.fr/fr/chaire/michel-foucault-histoire-des-systemes-de-pensee-chaire-statutaire"
+              }
+            ]
+          }
         },
         {
           "id": "foucault:work:security:sec:population",
           "kind": "chapter",
-          "name": "人口如何改变治理的问题",
-          "title": "人口如何改变治理的问题",
-          "location": "1978 年 2 月 1 日讲次，治理术定义",
-          "text": "人口作为治理目标，使治理者要掌握许多个体行动累积出的过程。政治经济学与安全装置分别提供知识和手段。福柯据此把国家的治理实践作为历史问题，保留主权、规训和安全一同起作用的可能。",
+          "name": "1978 年 2 月 1 日讲次·“人口”与“治理术（Governmentality）”定义",
+          "title": "《安全、领土与人口》1978 年 2 月 1 日讲次·人口如何改变治理的问题",
+          "location": "第 4 讲（1978 年 2 月 1 日；Burchell pp. 87–114，治理术经典三义 pp. 108–109）",
+          "text": "第 4 讲成为当代政治哲学引证率最高的单讲之一。福柯先以 16 世纪中叶起欧洲涌现的大量反马基雅维利《君主论》“治理艺术”（art de gouverner）文献为参照：《君主论》的核心焦虑在于保护君王对外来**领土**与臣民的脆弱外在占有；而新治理艺术却提出要像审慎持家与掌舵航海般妥善“配置人与物各自合宜的关系”。早期这一艺术仍卡在“家庭经济管理模型”太窄与“大主权领土”太宽的僵局中，直到 18 世纪**人口**（population）这个带有自有出生率、死亡率、劳动力流向与流行病规律的客观实在主体浮出水面，困局骤然打通——家庭不再是统治原型，只是人口统计下的一个信息工具！福柯遂给出**治理术（gouvernementalité）**的经典界定：一套以**人口**为主要目标、以**政治经济学**为主要知识形式、以**安全装置**为主要技术工具的权势聚合体，揭示近代国家“并非吞噬社会的怪兽，而是被不断‘治理术化’了的权力网络”。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://www.college-de-france.fr/fr/chaire/michel-foucault-histoire-des-systemes-de-pensee-chaire-statutaire",
+          "readingNote": {
+            "title": "精读要点：从“主权—领土”到“人口—政治经济学”，以及为什么说“国家本身也是治理术的产物”？",
+            "summary": "别把“国家”想成天生一块铁板先站在外面，再走出来统治人口；恰恰是围绕怎样管好经济与人口的无数微观治理术竞争，才把松散的行政机器整合成了“现代国家”。",
+            "location": "Lecture 4 (1 February 1978, Burchell pp. 87–114；马基雅维利对照 89–95；治理术定义 108–109)",
+            "closeReading": "精读本讲应掌握两项足以重写近代政治史的视角转换：1）**对马基雅维利的精准定位**（pp. 89–95）：福柯没有像常人那样把马基雅维利当成“现代政治狡诈治理第一人”，反而敏锐看出《君主论》依然是“中世纪—文艺复兴主权循环”的终点，因为马基雅维利全部心血都在问“一个外来征服者怎样守住领土不丢”；真正的现代性在于把目光从“土地面积”转到“那群既有自己自发经济冲动、又会因政策失误而减产暴动的活生生人口”；2）**“主权—规训—治理术”三角形**（p. 107）：安全政治并没有取消法律与警察规训，反而要求更周密的行政立法和个人自律——这直接为翌年《生命政治的诞生》分析德国秩序自由主义与美国芝加哥学派“人力资本”新自由主义铺平了全盘道路。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §4.4",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "IEP · Michel Foucault",
+                "url": "https://iep.utm.edu/foucault/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "foucault:work:subject",
       "title": "主体与权力",
-      "aliases": [],
+      "aliases": [
+        "Le Sujet et le pouvoir",
+        "The Subject and Power"
+      ],
       "year": "1982",
       "maturity": "deep",
-      "description": "清晰回望毕生三类主体化研究，并精确界定权力关系与纯粹物理暴力、统治及自由抵抗之间的区分。",
-      "edition": "Critical Inquiry 8(4), 1982, pp. 777–795",
+      "description": "福柯生前最重要的一篇方法自述与权力理论总收束（原为 Hubert Dreyfus 与 Paul Rabinow 专著撰写的长篇跋文）。开篇震惊学界地宣布“过去二十年我的研究核心其实不是权力，而是主体”，不仅把早中晚期梳理为三条主体化路径，而且从概念上严密澄清“权力关系不同于物理暴力，它必定以对方的行动自由余地为前提”。",
+      "edition": "1982 年附于 Dreyfus & Rabinow《Michel Foucault: Beyond Structuralism and Hermeneutics》书后（Critical Inquiry 8(4), 1982:777–795）；法文载 Dits et Écrits IV",
       "source": "https://foucault.info/documents/foucault.power/",
-      "readingNote": null,
+      "catalog": "https://plato.stanford.edu/entries/foucault/",
+      "readingNote": {
+        "title": "全篇导读：为什么福柯临近晚年突然回身重述“我的真正主题从来都是主体”？",
+        "summary": "面对外界多年指控自己“把人彻底消解在无所不在的冷酷权力铁牢里、令人绝望无力反抗”，福柯用《主体与权力》作出了最清澈的概念澄清与反击。",
+        "location": "The Subject and Power, Parts I–II（Critical Inquiry 1982:777–795）",
+        "closeReading": "全篇清晰分为两半：第一部分《为何研究权力：主体问题》罕见地像画一张总体航图般回溯了自己全部著作（知识科学对象化、疯狂/病患/犯人分割实践、自我性伦理转化），同时模仿康德《什么是启蒙？》将哲学定位为诊断“当下的我们究竟是什么”，主张**不要先站在书房里空想权力的抽象本质，而要从当代反精神病学、性别平权、青年与病人抗议这些具体的“反抗直接支配之斗争”反向侦测权力运作机制**；第二部分《权力如何行使？》则像分析哲学般精确拆解“权力关系 vs 客观技术能力 vs 符号传播交流”以及“权力 vs 纯粹暴力支配”，奠定了“自由正是权力行使的前提与对手”这一经典命题。",
+        "sources": [
+          {
+            "label": "SEP · Michel Foucault §5",
+            "url": "https://plato.stanford.edu/entries/foucault/"
+          },
+          {
+            "label": "Foucault.info · The Subject and Power",
+            "url": "https://foucault.info/documents/foucault.power/"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "foucault:work:subject:sec:retrospect",
           "kind": "chapter",
-          "name": "回顾的解释力和边界",
-          "title": "回顾的解释力和边界",
-          "location": "pp. 777–780，前段及抵抗分析",
-          "text": "福柯把语言、劳动及生命等领域的科学对象化，与疯癫或违法者等分割实践，以及人成为自身某种主体的工作并列，并主张从具体抵抗形态切入以辨认权力作用的边界。",
+          "name": "前半·回望三条主体化路径与“从抵抗出发诊断权力”",
+          "title": "《主体与权力》前半·回顾的解释力和边界",
+          "location": "Part I: Why Study Power? The Question of the Subject（pp. 777–785；尤 777–782）",
+          "text": "福柯在此破天荒给出极具回溯整合力的自我定位：二十年来他真正勾勒的是“在我们的文化中人类如何被转变为**主体**（subject）”的三重历史模式：（1）借助语言学、经济学与生物学把言说者、劳动者与生命体固定为**科学对象化**的模式；（2）在疯癫与理智、健康与病态、守法与违法之间不断施行的**分割实践**（dividing practices）；（3）人转而借助话语与操练将自身构成为性或道德主体的**自我主体化**。为免把权力神秘化成无形怪兽，他倡议效法以“神志清醒为参照分析疯癫、以健康检验疾病”的路径，从眼下活生生的**抵抗形态**（如反对家长式父权、医学专家特权、标准化行政压抑“我是谁的权力”的“即刻斗争”）入手，看清现代政治正是将昔日基督教牧领技术世俗化为同时执行“**个体化与总体化**”的双重政体——如今解放的当务之急已不仅是抢回国家政权，更是**“拒绝我们当下被强加的身份模式”**，发明全新的主体生活形态。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://foucault.info/documents/foucault.power/",
+          "readingNote": {
+            "title": "精读要点：回溯整合还是事后重构？以及“拒绝我们所是”的真正抗争含义",
+            "summary": "当法语词“主体”（sujet）本身同时自带“臣服于他人控制之下”与“受良心和自我认识捆绑的自我认同”双关义时，反抗恰恰要从这两重捆绑的交会处撕开缺口。",
+            "location": "Critical Inquiry 1982:777–785（三大主体化模式、直接抵抗六特征与牧领国家双重绑定）",
+            "closeReading": "精读前半部要注意保持清醒的方法论反思：1）**回溯叙事的界限**：诚如早期读《临床医学的诞生》与《知识考古学》时所见，福柯 1960 年代早期原意恰恰在于悬置主体地位，故 1982 年将一切统一归纳为“主体历史”既提供了绝佳的宏阔线索，亦多少带着晚期重塑自身连续性的事后眼光（此正本条目 scopeNote 特加辨明之处）；2）**为什么当代抗争不再主要是“反剥削或反宗教迷信”，而是“反对个体化本身”（pp. 781–782）？**现代国家与福利专家机器恰恰是通过不断替你颁布“正常/异常”“合格公民/风险群体”的精确身份档案来绑定你——因此“推进新的主体性形态，同时拒绝几百年来强加于我们身上的这种个体化样式”便成了当代政治最敏锐的战线。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §5",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "Foucault.info · The Subject and Power",
+                "url": "https://foucault.info/documents/foucault.power/"
+              }
+            ]
+          }
         },
         {
           "id": "foucault:work:subject:sec:response",
           "kind": "chapter",
-          "name": "行动场域为何是权力的条件",
-          "title": "行动场域为何是权力的条件",
-          "location": "pp. 789–794，权力如何行使",
-          "text": "他以对他人可能行动的作用来区分权力与直接的物理强制。当某个做法令其他行动更容易、难以选择或代价更大时，就算对方仍有应对余地，权力关系也可以存在；应对余地正解释了反抗为何伴随权力而生。",
+          "name": "后半·“对他人行动的引导”：行动自由余地何以是权力的前提",
+          "title": "《主体与权力》后半·行动场域为何是权力的条件",
+          "location": "Part II: How is Power Exercised?（pp. 785–795；重点 pp. 789–794）",
+          "text": "后半部在概念严密性上彻底洗刷了后结构主义“宿命决定论”恶名。福柯斩钉截铁区分**暴力支配（violence）**与**权力关系（relations of power）**：直接的物理暴力仅仅作用于物理肉体或物件——它可以折断肢体、锁死手脚、直接关闭一切可能性，暴力面前只有被动承受而谈不上权力博弈；恰恰相反，真正的权力总是一种**“对可能行动施加的行动”**（an action upon an action），即引导他人行为（conduire des conduites / conduct of conduct）——诱导、阻塞、加大代价或令某些路径显得更合理顺滑。由此推出极其关键的必然推论：**权力只能对“自由的主体”（只要在他面前尚存几种可能反应和逃避或反抗的余地）行使！**只要有权力关系，就必定存在着不顺从、挣脱和策略逆转（**agonism / 持久较量**）的缝隙；反倒是当一切抵抗可能彻底归零、奴隶被彻底绑死成木偶任凭鞭打时，剩下的已不是权力关系，而是赤裸的物理强制或僵化**统治状态**（domination）。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://foucault.info/documents/foucault.power/",
+          "readingNote": {
+            "title": "精读要点：这一定义如何正面回应哈贝马斯与萨特派的“权力虚无主义”质疑？",
+            "summary": "许多批福柯者以为福柯宣称“人人都是权力的牵线木偶、毫无自由可言”；《主体与权力》用逻辑证明：假如没有自由行动者，权力本身连概念上都根本无从谈起。",
+            "location": "Critical Inquiry 1982:785–795（暴力 vs 权力 789–790；自由作为权力条件 790；策略对抗 793–795）",
+            "closeReading": "精读后半部需彻底厘清三层概念梯次（亦可对照 1984 年晚期访谈《作为自由实践的自我关怀伦理》）：1）**“能力—沟通—权力”三领域不可混同**（pp. 786–788）：制造东西的技术能力、传情达意的符号交流和引导行动的权力关系永远彼此纠缠，却不可像极端话语决定论那样粗暴划等号；2）**“流动性权力关系” vs “僵固统治状态”（domination）**：两夫妻、师生或学者之间时刻存在互相引导说服的流动性权力关系，这种不对称只要可以借战略对抗逆转就绝非罪恶；唯有当不对称权力被社会体制彻底焊死、令弱势方（比如被监禁绝望的囚徒或无权反抗的受虐者）几乎失去翻转余地时，才蜕变为必须推翻的“统治”；3）正是在这里，晚期福柯稳健接通了“如何在权力博弈里少受支配、自我塑造”的伦理实践。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §5",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "Foucault.info · The Subject and Power",
+                "url": "https://foucault.info/documents/foucault.power/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "foucault:work:pleasure",
       "title": "性史·第二卷 享乐的运用",
-      "aliases": [],
+      "aliases": [
+        "L'Usage des plaisirs",
+        "The Use of Pleasure",
+        "快感的享用"
+      ],
       "year": "1984",
       "maturity": "deep",
-      "description": "从古代希腊对饮食、婚姻与爱欲的节制实践切入，将伦理分析划分为伦理实体、屈从模式、自我操练与目的论四条轴线。",
-      "edition": "Robert Hurley 英译，Vintage 1990",
+      "description": "福柯生前亲自审定的最后两部专著之一（与第三卷《自我的关怀》同于 1984 年 6 月病逝前夕问世）。全书大幅改写 1976 年原定近代《性史》计划，退溯古典希腊公元前 4 世纪色诺芬、柏拉图与医学家文献，提出严格区分于戒律法规的“自我对自我之工作”伦理分析框架（伦理实体、屈从模式、自我操练与目的论四轴）。",
+      "edition": "导言（三节）及四章（节制与饮食、家政婚姻、少年爱欲与真爱哲学）；Gallimard 1984 法文原版；Robert Hurley 英译，Pantheon 1985 / Vintage 1990",
       "source": "https://foucault.info/documents/foucault.historyOfSexuality2.en/",
-      "readingNote": null,
+      "catalog": "https://plato.stanford.edu/entries/foucault/",
+      "readingNote": {
+        "title": "全书导读：福柯临终前八年的惊人大改道——为什么要把写到一半的近代《性史》搁置，去翻柏拉图与希腊医书？",
+        "summary": "他在导言第 1 节极其坦诚地告白：若只研究医学权力与基督教欲望告解，永远只看到人“被外部真话塑造”；要理解主体自身何以成为自己经验的道德创造者，必须追踪“人如何把自身作为问题”的漫长历史谱系。",
+        "location": "L'Usage des plaisirs, Introduction §§1–3（1984）",
+        "closeReading": "全书极具哲学分量的《导言》（尤其第 2–3 节）堪称“问题化方法论（problématisation）与伦理四轴总宪章”：第 1 节把思想史界定为“思想敢于从自己原本不言自明的前提出走出来、看一看还能否另有所思的考验（l'épreuve）”；第 2 节指出古典希腊与近代基督教在“忌讳过分纵欲、看重婚姻稳固、警惕少年爱恋危险”这些表面道德建议上竟惊人相似！——既然行为条文几乎差不多，两者天翻地覆的差异到底在哪？第 3 节遂解剖出千古伦理学最精微的“道德法典 vs 自我伦理四轴”之分，并在随后四章具体验证古希腊公民男性的饮食（diététique）、家政（économique）、爱欲（érotique）与哲学真爱。",
+        "sources": [
+          {
+            "label": "SEP · Michel Foucault §5",
+            "url": "https://plato.stanford.edu/entries/foucault/"
+          },
+          {
+            "label": "Foucault.info · Use of Pleasure Intro §3",
+            "url": "https://foucault.info/documents/foucault.historyOfSexuality2.en/"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "foucault:work:pleasure:sec:fidelity",
           "kind": "chapter",
-          "name": "为什么相同的忠贞行为可以属于不同的伦理",
-          "title": "为什么相同的忠贞行为可以属于不同的伦理",
-          "location": "导言第3节「道德与自我实践」",
-          "text": "规则只能告诉我们什么行为受到要求。两人即使同样忠贞，一人可能时时检查欲望，另一人可能注重相互感情。福柯据此比较实践着力于何处、为何承认义务、怎样自我训练以及追求何种生活方式。",
+          "name": "导言第 3 节前段·“道德法典”与“伦理自我实践”之辨",
+          "title": "《性史·第二卷 享乐的运用》为什么相同的忠贞行为可以属于不同的伦理",
+          "location": "导言第 3 节「道德与自我实践」（Morale et pratique de soi）前段",
+          "text": "伦理学史通常只盯着禁令清单（“不可奸淫”“不可说谎”），仿佛两套戒律文本相近就代表道德相同。福柯在第 3 节层层拆出**“道德”（morale）词义中混杂的三层截然不同实在**：（1）成文规训与教条构成的外在**道德法典**；（2）社会成员对规章实际服从或违背的**现实行为道德**；（3）最具创造性也长期遭忽视的维度——个体到底怎样看待自己并与自身打交道、把自己锻造成遵守规则之道德主体的**伦理（éthique / rapport à soi）**。即使两位丈夫在表面行为上做到了完全一致的“婚姻忠贞”，甲之所以守身如玉可能因为每天严苛审查自己内心每一闪念头是否藏着魔鬼试探、生怕违背上帝永生律法；而乙之所以节制欲望，或许只因把节制看作公民尊严与互信友爱的自由风格展现！福柯据之提出比较任何时代伦理形态的四把精密尺子（四轴）：伦理实体、屈从模式、自我操练（askēsis）与目的论（telos）。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://foucault.info/documents/foucault.historyOfSexuality2.en/",
+          "readingNote": {
+            "title": "精读要点：把握晚期福柯“伦理四轴（Four Axes of Ethics）”的精密概念工具箱",
+            "summary": "同一条行为规范在不同文明里之所以意味迥异，全靠追问这四个问题：“改造自己的哪块原材料？凭什么自愿服从？用什么日常体操锻造？最后想把自己塑造成什么样的人？”",
+            "location": "Introduction §3（Hurley 1990:25–32；道德三义 25–26；伦理四轴 26–28）",
+            "closeReading": "务必将第 3 节核心**伦理四轴**精确对应文本记实核验：1）**伦理实体**（substance éthique）：我把身上的哪部分拿来做道德雕琢的材料？（古典希腊重在由行动、欲望、快感统一构成的动感能量 *aphrodisia*，基督教重在隐藏的邪恶“肉欲意图”，康德则重在纯粹理性意向）；2）**屈从模式**（mode d'assujettissement）：人为何承认自己应受该义务约束？（是为了神圣启示法典，还是出于打造“生存美学”的理性自我期许？）；3）**伦理操练**（pratique de soi / askēsis）：为了改变自己做哪些实战训练（写自省笔记、节食、考验克制）？；4）**目的论**（téléologie）：终极要把自己修炼成怎样一种人（自足自主的自由公民，还是纯洁得救的灵魂）？——这四轴至今是比较伦理学与历史哲学最锋利的分析工具。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §5",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "Foucault.info · Use of Pleasure Intro §3",
+                "url": "https://foucault.info/documents/foucault.historyOfSexuality2.en/"
+              }
+            ]
+          }
         },
         {
           "id": "foucault:work:pleasure:sec:limits",
           "kind": "chapter",
-          "name": "古代材料可以为比较提供什么",
-          "title": "古代材料可以为比较提供什么",
-          "location": "导言第3节末，四条研究轴",
-          "text": "福柯把身体、妻子、男孩和真理列为研究材料的不同轴线。比较的是这些实践在古典希腊思想中如何被提出以及要求何种生活，而不把特定社会阶层的古代理想直接照搬为现代方案。",
+          "name": "导言第 3 节末与主体四轴·古典希腊材料的边界与拒斥复古神话",
+          "title": "《性史·第二卷 享乐的运用》古代材料可以为比较提供什么",
+          "location": "导言第 3 节末，身体、妻子、男孩与真理四轴及历史对比定位",
+          "text": "导言第 3 节末把全书对前 4 世纪希腊节制观的细读锚定在围绕“身体健康节律（饮食医疗）”“持家婚姻伴侣（妻子）”“公民少年培育（男孩）”与“通达哲学真理之爱（真爱）”四重场域展开的自我支配技艺之上：对于古典希腊自由男公民而言，性欲既非魔鬼原罪，也不需要国家律法条条写死禁令；然而一旦屈从于低级口腹与爱欲放纵而丧失自我主宰（**自制 enkrateia**），一个连自己身体都管不住的人又凭什么有尊严去在广场治理妻子、奴隶和自由城邦？极为关键的是，福柯在同一时间多次严肃划清自身边界：**古典希腊“自我伦理美学”绝不是供当代社会直接复刻照搬的浪漫黄金时代**——它彻头彻尾建立在成年自由男子支配妇女、奴隶和未成年少年的严酷阶级性别不平等之上；研究古代材料的真正价值，恰恰是打破“世上只有现代强迫性法典与压抑告解一种活法”的视野窄化，启发当代人在不再复制古代排斥的前提下，重新打开“将生存塑造为自由风格实践”的想象空间。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://foucault.info/documents/foucault.historyOfSexuality2.en/",
+          "readingNote": {
+            "title": "精读要点：从“绝不怀旧崇拜古希腊”回应皮埃尔·阿多与女性主义的双重批评",
+            "summary": "福柯生前亲口说过：“古典希腊那套阳刚支配的伦理十分令人厌恶！”他真正珍视的仅仅是古代“不靠国家神明发圣旨、而通过自由自省雕塑自身”的那条形式思路。",
+            "location": "Introduction §3 末及 Chs. 1–4 主题分布（饮食、家政、爱欲、真理与自我关怀边界）",
+            "closeReading": "读至《享乐的运用》末尾应结合两重当代顶级学术交锋：1）**与古典哲学家皮埃尔·阿多（Pierre Hadot）的切磋**：阿多启发了福柯注意古人把哲学当成“精神操练”（exercices spirituels），但阿多批评福柯过度沉迷“个体美学雕塑自我（唯美主义危险）”却漏掉了斯多亚与柏拉图精神操练旨在融入宇宙普遍逻各斯整体的维度；2）**从《性史》第二卷到第三卷《自我的关怀》及第四卷遗著《肉身的忏悔》（2018）**：在紧接的罗马帝国时代（塞涅卡、爱比克泰德）自我关怀中已悄悄强化了对称伴侣关系与良心自审，直至早期基督教教父彻底把古代的“自主节制操练”扭转进服从教阶导师与永恒窥探肉欲恶念的坦白机器，正好在历史终点严丝合缝地重新接回了第一卷《知识的意志》！",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault §5",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "IEP · Michel Foucault",
+                "url": "https://iep.utm.edu/foucault/"
+              }
+            ]
+          }
         }
       ]
     }
