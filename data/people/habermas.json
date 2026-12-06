@@ -12,113 +12,535 @@
   "era": "twentieth",
   "domain": "politics",
   "maturity": "deep",
-  "summary": "法兰克福学派第二代领军人物与当代最具全球影响力的公共哲学家。为了走出阿多诺与霍克海默对工具理性的悲观绝境，哈贝马斯以主体间语言沟通重构理性，建立“交往行动理论”“商谈伦理学”与“商议民主”法治观，始终捍卫“现代性是一项未竟的工程”。",
+  "summary": "法兰克福学派第二代领军思想家与当代最具声望的公共哲学巨擘。面临阿多诺与霍克海默将全部理性等同于统治自然和人类的“工具理性”绝境，哈贝马斯发动批判理论的“交往语言转向”：早年追溯《公共领域的结构转型》并借《认识与兴趣》清算实证主义；在《交往行动理论》区分以相互理解为核心的三重言语有效性诉求，并诊断货币与权力“系统”对“生活世界”的殖民化；继而构建主体间商谈伦理学（原则 U 与原则 D），对抗后现代去中心化批判，并在《在事实与规范之间》奠立人权与民主“共源性”的双轨商议法治模型。",
+  "scopeNote": "半个多世纪高产思想轨迹涵盖从经验历史社会学到分析语用学与宪法哲学的全面演进：早年（1962 年教授资格论文《公共领域的结构转型》因遭霍克海默质疑过左而转赴马堡在阿本德罗特指导下完成；1968 年《认识与兴趣》并投身“实证主义之争”及与伽达默尔的“诠释学之争”）尚倚重认识兴趣与康德—黑格尔—马克思式自我反思批判；1970 年代在施塔恩贝格马普所转向奥斯汀—塞尔言语行为理论与普遍语用学，于 1981 年集大成写成两卷本《交往行动理论》；随后围绕商谈伦理（1983《道德意识与交往行动》、1991《商谈伦理学阐释》，长期与卡尔-奥托·阿佩尔切磋）、现代性辩护（1985《现代性的哲学话语》反击福柯与德里达）及法治民主（1992《在事实与规范之间》与 1995 年《答罗尔斯》论战）接连突破；21 世纪初更拓展至后民族格局、基因伦理及后世俗社会宗教宽容，2019 年出版巨著《又一部哲学史》。",
   "source": "https://plato.stanford.edu/entries/habermas/",
+  "additionalSources": [
+    {
+      "label": "SEP · Critical Theory (Frankfurt School)",
+      "url": "https://plato.stanford.edu/entries/critical-theory/"
+    },
+    {
+      "label": "SEP · Democracy",
+      "url": "https://plato.stanford.edu/entries/democracy/"
+    },
+    {
+      "label": "SEP · Public Reason",
+      "url": "https://plato.stanford.edu/entries/public-reason/"
+    },
+    {
+      "label": "SEP · Constitutionalism",
+      "url": "https://plato.stanford.edu/entries/constitutionalism/"
+    }
+  ],
+  "corpus": {
+    "note": "德文标准全本均由法兰克福 Suhrkamp 出版社刊行（常见 suhrkamp taschenbuch wissenschaft，简称 stw 口袋学术平装系列）：《公共领域的结构转型》stw 891（含 1990 年重要再版序言，§§1–25）；《认识与兴趣》stw 1；《交往行动理论》（2 卷本，stw 1175，Band 1《行动理性与社会合理化》Ch. I–IV，Band 2《功能主义理性批判》Ch. V–VIII）；《道德意识与交往行动》stw 422；《现代性的哲学话语》（12 讲）stw 749；《在事实与规范之间》stw 1261（Ch. I–IX 及 1994 年后记）。英译分别由 Burger、Shapiro、McCarthy、Lenhardt/Weber Nicholsen、Lawrence 与 William Rehg 执笔（MIT Press / Beacon Press），中文通行曹卫东、郭官义、洪佩郁、童世骏、章国锋等译本。",
+    "references": [
+      {
+        "label": "SEP · Jürgen Habermas 主条目",
+        "url": "https://plato.stanford.edu/entries/habermas/"
+      },
+      {
+        "label": "Suhrkamp · Theorie des kommunikativen Handelns",
+        "url": "https://www.suhrkamp.de/buch/juergen-habermas-theorie-des-kommunikativen-handelns-t-9783518287750"
+      },
+      {
+        "label": "Suhrkamp · Faktizität und Geltung",
+        "url": "https://www.suhrkamp.de/buch/juergen-habermas-faktizitaet-und-geltung-t-9783518289617"
+      }
+    ]
+  },
+  "keywords": [
+    "交往理性",
+    "公共领域",
+    "生活世界殖民化",
+    "商谈伦理",
+    "法治共源性"
+  ],
   "featuredWorkTitles": [
     "公共领域的结构转型",
     "交往行动理论",
+    "道德意识与交往行动",
     "在事实与规范之间"
   ],
   "themes": [
     {
       "id": "habermas:theme:public-sphere",
-      "title": "公共领域及其结构转型",
-      "guide": "追溯 18 世纪咖啡馆、沙龙与报刊如何孕育出独立于国家权力、凭公共理性辩论政治的资产阶级公共领域，并诊断大众传媒商业化与国家干预带来的公共性萎缩。",
+      "title": "资产阶级公共领域及其结构转型",
+      "guide": "结合历史社会学与规范政治哲学，追踪 18 世纪咖啡馆、沙龙、读书会与报刊如何打破宫廷“代表型公共性”，培育出私人市民凭“更好论证”公开批判国家权力的资产阶级公共领域；同时冷峻批判国家福利干预与商业大众传媒把批判商议公域倒退腐蚀成被动消费和公关操控“再封建化”的现代病症。",
       "workIds": [
         "habermas:work:public-sphere"
       ]
     },
     {
-      "id": "habermas:theme:communicative-action",
-      "title": "交往理性与生活世界殖民化",
-      "guide": "把理性从独白式的工具控制转向追求相互理解的言语“交往行动”——每次认真沟通都隐含真实性、正当性与真诚性三项有效性诉求；现代病灶在于金钱与行政权力“系统”对日常“生活世界”的殖民化。",
+      "id": "habermas:theme:knowledge-modernity",
+      "title": "认知兴趣批判与“现代性作为未竟工程”",
+      "guide": "早期拆穿实证科学自诩“价值中立纯粹镜像”的幻象，揭示经验分析科学（技术控制）、历史诠释科学（理解交流）与批判反思科学（解放）各自服务于人类三类认识兴趣；面对尼采、海德格尔、福柯与德里达对启蒙理性的全盘否定，坚称若把一切理性还原为权力效应，后现代批判自身必堕入自相矛盾的“隐匿规范主义”。",
       "workIds": [
-        "habermas:work:communicative-action",
-        "habermas:work:knowledge-interests"
+        "habermas:work:knowledge-interests",
+        "habermas:work:philosophical-discourse"
+      ]
+    },
+    {
+      "id": "habermas:theme:communicative-action",
+      "title": "交往理性、三重有效性诉求与生活世界殖民化",
+      "guide": "为摆脱第一代法兰克福学派彻底绝望的“主体工具理性”死胡同，在《交往行动理论》完成语言范式转向：每一次旨在“达成相互理解”的言语交往行动皆内置客观真实、规范正当与主观真诚三项可争辩兑现的有效性诉求；现代病灶不在于工具化分工本身，而在于受货币与行政权力导向的“系统”僭越侵入依赖语言共识再生产的“生活世界”。",
+      "workIds": [
+        "habermas:work:communicative-action"
       ]
     },
     {
       "id": "habermas:theme:discourse-democracy",
-      "title": "商谈伦理、商议民主与现代性辩护",
-      "guide": "把康德的道德普遍化原则改写为商谈原则（唯有所有受影响者在无强制对话中可能同意的规范才有效），并在《在事实与规范之间》论证法治与商议民主的共源性，回应后现代主义对启蒙理性的全盘怀疑。",
+      "title": "商谈伦理、法治共源性与双轨商议民主",
+      "guide": "把康德孤独内省的定言命令测试改造为主体间实际争辩的商谈伦理学（区别检验道德规范普遍可接受性的 U 原则与统括法政道德的 D 原则），并在《在事实与规范之间》攻克现代宪政最难公案——证明保护个人自由的“私法自治/人权”与人民主权集体立法的“公法自治/民主”绝非彼此压制，而是通过法权形式严格“共源”，最终在“弱公域/强公域”双轨流转中实现商议民主。",
       "workIds": [
-        "habermas:work:between-facts-norms",
-        "habermas:work:philosophical-discourse"
+        "habermas:work:moral-consciousness",
+        "habermas:work:between-facts-norms"
       ]
+    }
+  ],
+  "themeRelations": [
+    {
+      "from": "habermas:theme:public-sphere",
+      "to": "habermas:theme:knowledge-modernity",
+      "label": "规范奠基",
+      "note": "早年虽极具穿透力地诊断了历史公共领域蜕变，但其批判尺度尚未获得哲学奠基；《认识与兴趣》遂从人类解放兴趣入手对抗实证主义截肢。"
+    },
+    {
+      "from": "habermas:theme:knowledge-modernity",
+      "to": "habermas:theme:communicative-action",
+      "label": "语言转向",
+      "note": "觉察早期依赖弗洛伊德式“主体自我反思”仍未跳出意识哲学框架后，转向奥斯汀言语行为与普遍语用学，确立交往理性范式并迎击后结构主义。"
+    },
+    {
+      "from": "habermas:theme:communicative-action",
+      "to": "habermas:theme:discourse-democracy",
+      "label": "制度转化",
+      "note": "如何切实抵御金钱与权力对生活世界的殖民化？商谈伦理与《在事实与规范之间》把交往理性原则转化为可强制施行的宪政权利与双轨民主机制。"
+    },
+    {
+      "from": "habermas:theme:public-sphere",
+      "to": "habermas:theme:discourse-democracy",
+      "label": "重访公域",
+      "note": "三十年后在《在事实与规范之间》第 8 章汲取女性主义“反公共领域”批评与自身成熟系统论，重写早年公共领域衰落悲观论为更有韧性的民主“弱公域”模型。"
     }
   ],
   "works": [
     {
       "id": "habermas:work:public-sphere",
       "title": "公共领域的结构转型",
-      "aliases": [],
+      "aliases": [
+        "Strukturwandel der Öffentlichkeit"
+      ],
       "year": "1962",
-      "maturity": "guided",
-      "description": "成名代表作，综合历史社会学与政治哲学，系统梳理资产阶级公共领域的兴起、规范理念与当代商业化蜕变。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "哈贝马斯三十出头写成的轰动之作（1989 年英译本引爆英语政治学与传播学热潮）。全书融历史社会学、政治经济学与思想史于一体，系统钩沉 17–18 世纪英法德资产阶级“公共领域”如何从宫廷仪典威权中破壳而出，剖析康德、黑格尔与马克思对它的矛盾诊断，并冷峻追踪当代福利国家与商业大众传媒对其的消解蜕变。",
+      "edition": "七大部分 §§1–25（含 1990 年再版序言）；Suhrkamp stw 891",
+      "source": "https://www.suhrkamp.de/buch/juergen-habermas-strukturwandel-der-oeffentlichkeit-t-9783518284919",
+      "catalog": "https://plato.stanford.edu/entries/habermas/",
+      "readingNote": {
+        "title": "全书导读：“公共领域”既曾是资产阶级的虚伪面具，为何又蕴含值得捍卫的规范潜力？",
+        "summary": "不像传统马克思主义者一把把“市民公共舆论”当作有产阶级遮羞布扔掉，青年哈贝马斯坚持一种批判理论“内在超越”读法：资产阶级在宣称“人人平等公开论证”时，被迫发明了一把终将反过来批判其自身阶级排斥的尺子。",
+        "location": "Strukturwandel der Öffentlichkeit §§1–25（stw 891）",
+        "closeReading": "全书前四编（§§1–15）重点立起“理想型资产阶级公共领域”的双重面孔：一方面，在伦敦咖啡馆、巴黎沙龙和文学书信评论里首次浮现了“脱去贵族与教阶身份头衔、只凭理性论证说服力较量”的革命性原则；另一方面（§14–15），黑格尔与马克思早已无情揭露这个标榜“纯粹人（Homme）的普遍开放场域”实际上只向掌握财产与文化教养的有产男性敞开，把无产劳工与妇女关在门外！后三编（§§16–25）转而以法兰克福学派式的冷冽眼光追踪 20 世纪商业报业、广告公关、政党机器和消费文化如何把当年的理性讨论市民拆解成鼓掌看戏的孤立电视消费者——而哈贝马斯晚年在 1990 年长篇新序中亲自检讨早年叙事过于单一悲观，吸纳了“多极竞争性庶民反公共领域”视角。",
+        "sources": [
+          {
+            "label": "SEP · Jürgen Habermas §2",
+            "url": "https://plato.stanford.edu/entries/habermas/"
+          },
+          {
+            "label": "Suhrkamp · Strukturwandel der Öffentlichkeit",
+            "url": "https://www.suhrkamp.de/buch/juergen-habermas-strukturwandel-der-oeffentlichkeit-t-9783518284919"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "habermas:work:public-sphere:sec:bourgeois-ideal",
+          "kind": "chapter",
+          "name": "第 1–4 编·资产阶级公共领域的兴起与规范张力",
+          "title": "《公共领域的结构转型》第 1–4 编·资产阶级公共领域的兴起与规范张力",
+          "location": "Strukturwandel §§1–15",
+          "text": "第 1–2 编对比前现代欧洲的**代表型公共性**（repräsentative Öffentlichkeit，§2：领主贵族与教皇并不是跟老百姓平起平坐“讲道理”，而是披挂仪仗徽章直接在民众面前炫耀自身不可争辩的高贵神圣地位，民众只是在场观看的布景！）与近代市场货币兴起后催生的新空间：私人聚集起来首先围绕小说、戏剧与家信交流（**文学公共领域**，§§6–7，以亲密核心家庭内的主体意识为温床），随即携此理性评判习惯跨入政治领域，要求国家统治法律必须接受民间批判论坛（伦敦咖啡馆、巴黎沙龙、德意志桌友会，§5）的公开审查，奠定现代立宪法治“**真理而非权威造就法律**”（veritas non auctoritas facit legem，§11）！第 4 编（§§12–15）精彩检阅哲学史如何自我理解这一巨变：康德在《永久和平论》将其升华为普遍正义试金石“**公开性原则**”（Publizität，§13），然而黑格尔洞察市民社会利益撕裂之险（§14），马克思更尖锐拆穿“私人所有者（Bourgeois）冒充普遍人（Homme）”的意识形态虚幻，从而悬下全书核心张力。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/habermas/",
+          "readingNote": {
+            "title": "精读要点：南希·弗雷泽的女性主义“庶民反公共领域”批评及哈贝马斯 1990 年的坦诚修正",
+            "summary": "难道早期欧洲只存在过唯一一个由有产男性主导的资产阶级咖啡馆公共领域吗？",
+            "location": "Strukturwandel §§1–15（重点 §§2, 5–7, 11, 13–14）及 1990 Vorwort",
+            "closeReading": "精读前四编务必结合 1989 年英译本问世后最著名的学术交锋——**南希·弗雷泽（Nancy Fraser）对公共领域模型的四大质询**：1）弗雷泽结合历史学指出，早在 18 世纪资产阶级男性在沙龙高谈阔论的同时，早已活跃着独立抗争的工人阶级工会报刊、女性沙龙与黑人废奴联盟等**“庶民反公共领域”（subaltern counterpublics）**——资产阶级公域从第一天起就是建立在排斥性别与阶级基础上争夺霸权的场域，而非哈贝马斯初版略带怀旧色彩描写的“纯粹透明开端”；2）哈贝马斯在 1990 年新版德文序言慷慨致谢并接纳了该批评：承认自己初版过分同质化处理了单一“公共领域”并忽略了庶民对抗公域，同时辩称即使如此，“排除所有等级限制、只服从较好论证”这项规范原则的自我批判力量依旧不可抹杀。",
+            "sources": [
+              {
+                "label": "SEP · Jürgen Habermas §2",
+                "url": "https://plato.stanford.edu/entries/habermas/"
+              },
+              {
+                "label": "Suhrkamp · Strukturwandel der Öffentlichkeit",
+                "url": "https://www.suhrkamp.de/buch/juergen-habermas-strukturwandel-der-oeffentlichkeit-t-9783518284919"
+              }
+            ]
+          }
+        },
+        {
+          "id": "habermas:work:public-sphere:sec:structural-decay",
+          "kind": "chapter",
+          "name": "第 5–7 编·国家社会互渗与公共性的“再封建化”",
+          "title": "《公共领域的结构转型》第 5–7 编·国家社会互渗与公共性的“再封建化”",
+          "location": "Strukturwandel §§16–25",
+          "text": "后三编冷峻解码自由竞争资本主义转入垄断组织与现代福利国家后公共领域的结构性坍塌（§§16–19）：原本泾渭分明的“公共权力国家”与“私人市场市民”边界发生强烈互渗，国家深度接管福利经济调节，利益集团、工会与政党垄断政治讨价还价，而家庭彻底退缩为剥离公共责任的“伪私密消费据点”，致使昔日展开批判讨论的“文化评议公众”（kulturräsonierendes Publikum）溃散成各自面对媒体孤立消遣的**文化消费公众**（kulturkonsumierendes Publikum，§18）！第 6–7 编（§§20–25）进一步解剖现代商业新闻帝国与“公共关系学”（PR）的合谋：昔日独立文人办报的观点喉舌沦为追逐广告营收和政治营销的大众娱乐机器，“公开性”完全颠倒了原初批判方向——它不再服务于人民用理性公开监督政府，反而由大公司、游说团和公关专家刻意演出华丽议题与领导人魅力去**制造受众盲从的“人造公共性”**（hergestellte Öffentlichkeit，§§21–22），使现代民主倒退回中世纪式的戏剧化**再封建化**（Refeudalisierung，§21）！",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/critical-theory/",
+          "readingNote": {
+            "title": "精读要点：与阿多诺《文化工业》的同源与分歧——公共传播还有救吗？",
+            "summary": "后三编明显印刻着阿多诺与霍克海默批判大众娱乐操纵的浓重影子，但第 23–25 节暗埋了哈贝马斯决意突围出的结构缝隙。",
+            "location": "Strukturwandel §§16–25（文化消费 §18；PR 与再封建化 §§20–22；福利法治重构 §§23–25）",
+            "closeReading": "对照 1962 年后半部与三十年后《在事实与规范之间》第 8 章最能看清哈贝马斯思想耐力：1）1962 年的诊断极其黯淡，几乎把选民在广告操纵下的投票视作仪式性“赞同欢呼”（受卡尔·施米特与 C. 赖特·米尔斯大众社会论双重启发）；2）但即使在 1962 年最悲观的第 23 节末尾，哈贝马斯依然拒绝彻底绝望——现代福利国家宪法把“公开性义务”写进了议会、政党与社团内部，要求政党与利益组织本身内部民主化并向公众交代；3）到了数字时代（哈贝马斯 2022《公共领域的新结构转型》），他更将当年商业电视集中操控的难题精准推进至算法社交媒体平台碎片化与“半公共回音室”对民主共识根基的新侵蚀。",
+            "sources": [
+              {
+                "label": "SEP · Jürgen Habermas §2",
+                "url": "https://plato.stanford.edu/entries/habermas/"
+              },
+              {
+                "label": "SEP · Critical Theory",
+                "url": "https://plato.stanford.edu/entries/critical-theory/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "habermas:work:knowledge-interests",
       "title": "认识与兴趣",
-      "aliases": [],
+      "aliases": [
+        "Erkenntnis und Interesse"
+      ],
       "year": "1968",
       "maturity": "guided",
-      "description": "区分经验分析科学（技术控制兴趣）、历史解释科学（实践理解兴趣）与批判科学（解放兴趣）三种人类认知兴趣。",
+      "description": "哈贝马斯早期认识论总结巨著，从康德、黑格尔、马克思、孔德、马赫直至皮尔士、狄尔泰和弗洛伊德深度梳理“科学主义如何扼杀反思性认识论”。提出任何人类知识都由三大超验—人类学认知兴趣引导：经验分析科学依循“技术控制兴趣”、历史解释学依循“实践互相理解兴趣”、社会批判科学（以弗洛伊德精神分析打破压抑扭曲对话为典范）依循“解放兴趣”，后在 1973 年版后记中检讨并逐步转向普遍语用学。",
+      "edition": "三部分十二章及 1973 年重要后记；Suhrkamp stw 1",
+      "source": "https://www.suhrkamp.de/buch/juergen-habermas-erkenntnis-und-interesse-t-9783518276013",
+      "catalog": "https://plato.stanford.edu/entries/habermas/",
       "readingNote": null,
       "sections": []
     },
     {
       "id": "habermas:work:communicative-action",
       "title": "交往行动理论",
-      "aliases": [],
+      "aliases": [
+        "Theorie des kommunikativen Handelns",
+        "TCA"
+      ],
       "year": "1981",
       "maturity": "deep",
-      "description": "两卷本体系巨著，整合韦伯、米德、涂尔干、帕森斯与言语行为理论，建立交往理性与“系统/生活世界”双层社会理论。",
-      "readingNote": null,
+      "description": "二十世纪社会哲学与临界批判理论最宏伟的体系丰碑（两卷逾千页）。哈贝马斯横跨韦伯社会合理化理论、法兰克福学派物化批判、米德符号互动论、涂尔干宗教社会学、帕森斯系统论与奥斯汀言语行为理论，铸造以言语有效性诉求为核的“交往理性”，提出“系统与生活世界”双层社会模型，并以“系统对生活世界的内部殖民化”取代《启蒙辩证法》全盘悲观叙事。",
+      "edition": "两卷八章：Band 1（Ch. I–IV）与 Band 2（Ch. V–VIII）；Suhrkamp stw 1175",
+      "source": "https://www.suhrkamp.de/buch/juergen-habermas-theorie-des-kommunikativen-handelns-t-9783518287750",
+      "catalog": "https://plato.stanford.edu/entries/habermas/",
+      "readingNote": {
+        "title": "全书导读：如何靠一本社会学哲学巨著把韦伯的“理性铁笼”重新撬开？",
+        "summary": "马克斯·韦伯与阿多诺都看到了现代性把理性压缩成冷酷的效率计算（工具理性），哈贝马斯的秘密武器在于指出：现代分化恰恰也同步释放出了前所未有的“交往合理化”潜能。",
+        "location": "Theorie des kommunikativen Handelns, Bd. I–II（Ch. I–VIII）",
+        "closeReading": "全书采用“哲学论证 + 社会学史重建”双螺旋推进的惊人结构：第一卷先借分析哲学与言语行为理论提出“交往理性”（Ch. I & III），随即直入韦伯的西方现代性诊断与卢卡奇—阿多诺“物化即统治”死结（Ch. II & IV），证明第一代批判理论之所以走向彻底绝望，恰恰因为他们只懂“孤立主体对客体的控制理性”而看不见主体间语言沟通；第二卷借米德与涂尔干完成决定性的**交往范式转换**（Ch. V），提出“生活世界 vs 货币—行政系统”双层架构（Ch. VI），最终在重构帕森斯与马克思后得出经典诊断：现代社会病痛既不是“理性过多”，也不是必须砸毁现代市场与科层，而是**“功能系统超越自身边界、殖民化侵吞生活世界”**（Ch. VII–VIII）。",
+        "sources": [
+          {
+            "label": "SEP · Jürgen Habermas §3",
+            "url": "https://plato.stanford.edu/entries/habermas/"
+          },
+          {
+            "label": "SEP · Critical Theory §3–4",
+            "url": "https://plato.stanford.edu/entries/critical-theory/"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "habermas:work:communicative-action:sec:validity-claims",
           "kind": "chapter",
-          "name": "交往理性与三重有效性诉求",
-          "title": "《交往行动理论》交往理性与三重有效性诉求",
-          "location": "第1卷第1、3章",
-          "text": "哈贝马斯区分追求外在成功的策略行动与追求相互理解的交往行动，论证日常语言沟通本身内含可凭理由兑现的命题真实、规范正当与表达真诚三项理性标准。",
+          "name": "第 1 卷第 1、3 章·交往行动、策略行动与三重有效性诉求",
+          "title": "《交往行动理论》第 1 卷第 1、3 章·交往行动、策略行动与三重有效性诉求",
+          "location": "TCA I, Ch. I & Ch. III（Band 1:15–204, 369–452）",
+          "text": "颠覆性地把社会行动一分为二（第 1 卷第 3 章）：（1）**目的/策略行动**（以实现外在成功为导向——说话者用诱惑、恐吓或伪装操弄对方配合自己目的，即便依靠语言也只利用语言达致以言取效的算计目的）；（2）**交往行动**（以达成相互理解 Verständigung 为导向——行动者不把对方当作待改造的物，而是协调一致地寻求对局势的共同界定）。核心洞见在于证明：**交往行动在语言学上比策略行动更原初（策略算计只是寄生在日常沟通之上）**！每当我们认真开口向他人说出一句完整陈述、命令或诺言，哪怕看似极日常的一句“把那杯水递给我”，说话者实际上都在同时向听者提出三项（连同可理解性共四项）可接受理性质询、一旦遭质疑即须摆出理由兑现的**有效性诉求**（Geltungsansprüche）：（1）指向客观外在物理世界的**命题真实性**（Wahrheit）；（2）指向共同规范社会世界的**规范正当性**（Richtigkeit）；（3）指向说话者自身内心世界的**表达真诚性**（Wahrhaftigkeit）。理性从此不再神秘栖居于先验大主体头脑，而是落脚在语言共同体“凭较好论证兑现理性诉求”的日常实践之中。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/habermas/",
+          "readingNote": {
+            "title": "精读要点：从奥斯汀“以言行事 vs 以言取效”看交往范式如何击碎极度犬儒的权力还原论",
+            "summary": "哪怕是一个处心积虑想撒谎行骗的骗子，也必须借助听众先相信常规言语遵循“诚实和真实”有效性诉求才能骗到手——这就证明策略操控永远寄生于交往理解。",
+            "location": "TCA I, Ch. I.1–3; Ch. III（以言行事与三重诉求；Band 1:376–452）",
+            "closeReading": "精读第 1、3 章须把握哈贝马斯对英美日常语言哲学的创造性吸纳：1）在奥斯汀（Austin）的言语行为三分法中，“以言行事”（illocutionary，如“我保证”“我请求”“我断言”）把力量直接系于双方共同认可的理由与规范契约，“以言取效”（perlocutionary，如靠恐吓或误导让人吓得照办）则只能隐秘利用前提假装自己在严肃沟通——一旦对方看穿“你根本不真心讲道理只想利用我”，整个协调即刻崩盘，这就是哈贝马斯断言**“理解是人类语言的原初目的（telos）”**的严格分析论证；2）批评者（如 Rorty, Taylor）则质疑哈贝马斯过度理智化地把所有诗意表达、隐喻讽刺和宗教言说硬塞进这三项僵硬有效性检验网格。",
+            "sources": [
+              {
+                "label": "SEP · Jürgen Habermas §3.1–3.2",
+                "url": "https://plato.stanford.edu/entries/habermas/"
+              },
+              {
+                "label": "Suhrkamp · Theorie des kommunikativen Handelns",
+                "url": "https://www.suhrkamp.de/buch/juergen-habermas-theorie-des-kommunikativen-handelns-t-9783518287750"
+              }
+            ]
+          }
+        },
+        {
+          "id": "habermas:work:communicative-action:sec:ideal-speech-mead",
+          "kind": "chapter",
+          "name": "第 1 卷第 4 章、第 2 卷第 5 章·从阿多诺绝境到“神圣者的语言化”",
+          "title": "《交往行动理论》第 1 卷第 4 章、第 2 卷第 5 章·从阿多诺绝境到“神圣者的语言化”",
+          "location": "TCA I Ch. IV（Band 1:453–534）；TCA II Ch. V（Band 2:11–170）",
+          "text": "第 1 卷第 4 章深度清算从卢卡奇“物化论”到霍克海默/阿多诺《启蒙辩证法》的理论死局：为何导师阿多诺在目睹奥斯威辛与现代工业文明后陷入彻底悲观、仿佛一切概念统一化都在暴力压迫特殊客体、从而只能寄望于零碎审美艺术的绝望沉默？哈贝马斯一针见血诊断出病根——整条从康德经黑格尔到韦伯与早期法兰克福学派的脉络，始终受困于**“主体—客体意识哲学范式”**，一谈“理性”就只想到孤立主体对客体的计算征服与支配，故不得不把全部现代合理化悲观地等同于物化！第 2 卷第 5 章随即借 G.H. **米德**的姿态—符号交互作用论（证明自我意识原初就诞生于站在他人视角看自己的主客互动之中）与埃米尔·**涂尔干**的宗教社会学实现历史范式跃迁：古代部落凭神圣祭祀禁忌默然维系的“集体良知”权威，在人类现代演化进程中历经了一个不可逆的**“神圣者的语言化”**（Versprachlichung des Sakralen，Band 2:118–169）——神圣不可触犯的权威逐渐被彻底释放并转化进普通人必须彼此开口讲道理、相互承认的有效性商谈程序之中！",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/critical-theory/",
+          "readingNote": {
+            "title": "精读要点：从卢卡奇到阿多诺的“意识哲学遗毒”诊断——阿多诺学派是否真的无路可走了？",
+            "summary": "霍耐特与早期阿多诺学者激烈辩护：阿多诺的“否定辩证法”守护非同一性与肉身苦难的敏感度，恰恰揭穿了哈贝马斯式理性语言共识可能忽视的身体创伤盲区。",
+            "location": "TCA I Ch. IV; TCA II Ch. V（特别是“神圣语言化” Band 2:118–169）",
+            "closeReading": "把这两章并置细读能掌握法兰克福学派内部“两代交接棒”最痛彻的思想角力：1）哈贝马斯批评卢卡奇把韦伯的合理化简单套进马克思商品拜物教模板，结果令阿多诺把所有理性认识本身统统打成“同一性强制”，连他自己写出《否定辩证法》凭什么依然有效都陷入自我指涉悖论；2）**“神圣者的语言化”**（Ch. V.3）则是哈贝马斯最宏阔的历史社会学发现：世俗化并不是留下虚无主义荒原，而是宗教里昔日那份无声团结（“圣”）经由道德普遍化转化成了靠所有人理性互相负责的民主共识；3）但当代第三代如阿克塞尔·霍耐特在《承认的斗争》反驳哈贝马斯只盯着显性语言论证却丢掉了黑格尔与阿多诺对侮辱、尊严剥夺与物质生产压迫的敏感神经。",
+            "sources": [
+              {
+                "label": "SEP · Critical Theory §3–5",
+                "url": "https://plato.stanford.edu/entries/critical-theory/"
+              },
+              {
+                "label": "SEP · Jürgen Habermas §3.3",
+                "url": "https://plato.stanford.edu/entries/habermas/"
+              }
+            ]
+          }
         },
         {
           "id": "habermas:work:communicative-action:sec:colonization-lifeworld",
           "kind": "chapter",
-          "name": "系统对生活世界的殖民化",
-          "title": "《交往行动理论》系统对生活世界的殖民化",
-          "location": "第2卷第6、8章",
-          "text": "指出由货币与行政权力媒介引导的功能系统本应服务于社会再生产，但当它们侵入文化传承、社会整合与个体社会化的日常沟通领域时，便引发意义丧失与合法性危机。",
+          "name": "第 2 卷第 6、8 章·“系统与生活世界”脱耦及殖民化诊断",
+          "title": "《交往行动理论》第 2 卷第 6、8 章·“系统与生活世界”脱耦及殖民化诊断",
+          "location": "TCA II, Ch. VI & Ch. VIII（Band 2:171–293, 445–593）",
+          "text": "第 6 章吸纳并彻底改造胡塞尔与舒茨的现象学遗产，构建起理解现代社会的双层结构模型：（1）**生活世界**（Lebenswelt，非单纯意识视域，而是由文化传承、社会整合与个人社会化构成的共享语言背景土壤，一切协调必须靠交往共识达成）；（2）**系统**（Systeme，即由**货币**媒介驱动的资本主义市场经济与由**行政权力**媒介驱动的现代官僚国家机器，无需人们每次交易都坐下来从人生观谈妥共识，而能高效自动实现非意图功能协调）。哈贝马斯一反浪漫派幻想“废除市场与官僚回到手工村社”，明确指出：在高度复杂的现代大社会里，系统从生活世界**脱耦**（Entkopplung）原本是合理化的伟大进步！真正的当代社会病理爆发在于**“系统对生活世界的殖民化”**（Kolonialisierung der Lebenswelt，Ch. VI.2 & Ch. VIII.2–3）：当只认效率和盈利的货币与行政控制媒介越过经济生产和公共治理边界，霸道闯入原本只能靠理解、关心与自由认同再生产的家庭教育、医疗照护、校园科研、心理精神健康与公民政治公共域，甚至以密密麻麻的官僚“法制化”（Verrechtlichung）把公民和儿童变成依赖补贴审批的被动案主时，便爆发意义丧失、失范与合法性危机。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/habermas/",
+          "readingNote": {
+            "title": "精读要点：第 8 章如何借“殖民化论题”批判性地改造马克思“异化”与帕森斯系统论？",
+            "summary": "不是消灭市场经济或现代行政国家，而是必须在经济—权力系统与交往生活世界之间架起一道坚固的民主宪政“闸门”。",
+            "location": "TCA II Ch. VI（生活世界与系统 Band 2:173–293）; Ch. VIII（马克思与殖民化 489–593）",
+            "closeReading": "精读第 6、8 章要看穿两条极具现实穿透力的理论修正：1）**对马克思的修正（Band 2:500–525）**：传统马克思主义以为只要彻底废除市场交换全部收归单一国家计划，异化就告终结——哈贝马斯警示这恰恰把“金钱殖民”换成了更令人窒息的“行政权力官僚全面殖民”！市场与行政各有其不可取代的功能范围，问题出在资本与权力失控侵入生活世界再生产核心；2）**“法制化（Verrechtlichung）”的四波历史考察（Band 2:522–547）**：尤其分析第 4 波现代福利国家官僚法制化悖论——初衷是保护弱者（失业、老年、校园欺凌、家庭暴力），但一旦用机械定额审查与孤立诉讼把活生生的人际互助拆解成原子化案主，福利保护本身反而破坏了生活世界自发团结！但后来南希·弗雷泽也批评哈贝马斯把核心家庭划进纯洁无剥削的“生活世界”而掩盖了家庭内部的父权劳动与金钱权力支配。",
+            "sources": [
+              {
+                "label": "SEP · Jürgen Habermas §3.4",
+                "url": "https://plato.stanford.edu/entries/habermas/"
+              },
+              {
+                "label": "SEP · Critical Theory §4",
+                "url": "https://plato.stanford.edu/entries/critical-theory/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "habermas:work:moral-consciousness",
+      "title": "道德意识与交往行动",
+      "aliases": [
+        "Moralbewusstsein und kommunikatives Handeln"
+      ],
+      "year": "1983",
+      "maturity": "deep",
+      "description": "正式创立并系统证成“商谈伦理学”（Diskursethik）的枢纽文集（后由 1991《商谈伦理学阐释》补充推进）。正面继承又深刻改造康德义务伦理学：驳斥把道德简化为主观情绪宣泄的怀疑论，联手卡尔-奥托·阿佩尔以“施为性矛盾”反驳彻底道德怀疑者，确立交往普遍化原则（U）与商谈原则（D），并结合科尔伯格道德发展阶段区分普世“正义”与文化具体“善生活”。",
+      "edition": "四篇核心论文（重点第 3 章《商谈伦理学——论证纲领笔记》）；Suhrkamp stw 422",
+      "source": "https://www.suhrkamp.de/buch/juergen-habermas-moralbewusstsein-und-kommunikatives-handeln-t-9783518280225",
+      "catalog": "https://plato.stanford.edu/entries/habermas/",
+      "readingNote": {
+        "title": "全书导读：康德《奠基》的孤独灵魂“内心自问”不够用吗？——从独白走向商谈",
+        "summary": "康德定言命令让一个人关在书房里想象“大家是否都愿意遵守这条准则”，哈贝马斯警告：独自一人的想象力往往会偷偷把自己的阶级、文化偏见塞进“所有人”。",
+        "location": "Moralbewusstsein und kommunikatives Handeln, Ch. 3–4（stw 422）",
+        "closeReading": "全书灵魂在长达七十页的第 3 章《商谈伦理学：论证纲领笔记》：在分析哲学界普遍对认知主义伦理学持怀疑态度（认为“应当”不可能从“是”推出且只是情绪偏好）的时代，哈贝马斯坚决捍卫“规范正当性同样像科学真理一样可以经受理性论证检验（认知主义）”。第 4 章进而对接心理学家劳伦斯·科尔伯格（Kohlberg）的“前习俗—习俗—后习俗”六阶段道德发展模型，证明只有当人类告别盲从部落权威、进入相互平等换位商谈的第六阶段时，普遍正义原则才与具体人际团结达成和解。",
+        "sources": [
+          {
+            "label": "SEP · Jürgen Habermas §4",
+            "url": "https://plato.stanford.edu/entries/habermas/"
+          },
+          {
+            "label": "Suhrkamp · Moralbewusstsein",
+            "url": "https://www.suhrkamp.de/buch/juergen-habermas-moralbewusstsein-und-kommunikatives-handeln-t-9783518280225"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "habermas:work:moral-consciousness:sec:performative-contradiction",
+          "kind": "chapter",
+          "name": "第 3 章前部·施为性矛盾与弱先验语用学辩护",
+          "title": "《道德意识与交往行动》第 3 章前部·施为性矛盾与弱先验语用学辩护",
+          "location": "MCCA Ch. 3（Discourse Ethics: Notes on a Program of Justification 前半）",
+          "text": "迎战类似《理想国》色拉叙马霍斯或现代价值虚无主义的彻底道德怀疑者：既然你说“根本没有什么道德普遍规律，所有规范都是赤裸权力的伪装”，那么道德哲学凭什么反驳你？哈贝马斯借用卡尔-奥托·**阿佩尔**（Apel）的天才思路打出**施为性矛盾**（performativer Widerspruch）这记杀手锏：注意这不同于“圆形是方的”那种语义逻辑矛盾，而是**“话语命题宣称的内容”**与**“你此刻开口参加严谨说理辩论这一行动本身所必然隐含的语用前提”**正面相撞！只要怀疑论者不是闭嘴走开或掏枪杀人、而还想在课堂或论文里跟你“讲道理反驳道德有效性”，他就已经在行动上默认了论证游戏不可逃避的平等规则——人人有权发言、不得用拳头恐吓欺骗、唯独“较好论证的非强制性强制”作数！哪怕怀疑论者嘴上否定平等商谈道德前提，他的论证行动本身却时时刻刻靠借用这套道德规则才得以成立。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/habermas/",
+          "readingNote": {
+            "title": "精读要点：为什么哈贝马斯赞成“施为性矛盾”，却坚决拒绝阿佩尔的“终极先验奠基（Letztbegründung）”？",
+            "summary": "两位密友在这一步分道扬镳：阿佩尔坚称语用学规则享有如笛卡尔我思般绝对不可错的形而上学终极绝对性，哈贝马斯则坚持“可错论的经验重构”。",
+            "location": "MCCA Ch. 3（阿佩尔与施为性矛盾）",
+            "closeReading": "精读此节可看清商谈伦理学内部最精细的分歧与外部挑战：1）**阿佩尔 vs 哈贝马斯**：阿佩尔宣称论证前提的绝对无谬奠基可以取代康德先验意识，哈贝马斯却警惕一切重返“绝对第一哲学”的基础主义狂热，主张普遍语用学仅仅是在具体人类交往实践中“可被未来反例修正的经验重构科学假说”；2）**针对“只能约束想讲道理的人，管不住拒绝辩论的流氓或纳粹”这一质疑**（见 Ch. 3 末尾“怀疑论者的最后退路”）：哈贝马斯回应非常诚实冷峻——如果有人彻底退出一切言语沟通、像石头或纯暴力野兽一样拒绝进入任何日常交往，他连自我认同一并都保不住（精神分裂或社会性毁灭）；然而哲学论证本身也绝无可能单凭逻辑去强迫一个拔枪拒绝对话的人变善良——那属于社会制度、教育与政治斗争的领域。",
+            "sources": [
+              {
+                "label": "SEP · Jürgen Habermas §4",
+                "url": "https://plato.stanford.edu/entries/habermas/"
+              },
+              {
+                "label": "Suhrkamp · Moralbewusstsein",
+                "url": "https://www.suhrkamp.de/buch/juergen-habermas-moralbewusstsein-und-kommunikatives-handeln-t-9783518280225"
+              }
+            ]
+          }
+        },
+        {
+          "id": "habermas:work:moral-consciousness:sec:principle-u-d",
+          "kind": "chapter",
+          "name": "第 3–4 章·普遍化原则（U）、商谈原则（D）与正义/善之界",
+          "title": "《道德意识与交往行动》第 3–4 章·普遍化原则（U）、商谈原则（D）与正义/善之界",
+          "location": "MCCA Ch. 3–4（原则 U 与原则 D；道德 vs 伦理；黑格尔批判回应）",
+          "text": "依托论证规则与施为性矛盾，哈贝马斯严格立起商谈伦理两条核心原理（随后在《在事实与规范之间》进一步精准界分定位）：（1）道德论证规则**普遍化原则（U）**：“一条有效的道德规范必须满足的条件是：为了满足每个人的利益，其普遍遵守所可预见的后果及副作用，能够被所有受影响者毫无强制地一致接受”；（2）更宏阔统摄道德与法政的**商谈原则（D）**：“唯有那些所有可能受影响者作为理性商谈参与者能够同意的行动规范，才主张效力。”不同于康德个人内心独白式的普遍化推理（我独自想象自己能不能愿意他人那样做），原则 (U) 强制要求每个人亲身参与**真实的多方角色互换商谈**，把每个他人的真实利益解释摆在公开台面上交叉质询！面对黑格尔“道德形式主义脱离历史文化生活空洞无物”与吉利根（Gilligan）“关怀伦理学”质疑，哈贝马斯严厉界分普适的**道德（Moralität / 正义）**与具体文化共同体的**伦理（Sittlichkeit / 好生活价值观）**：商谈伦理不是高空空降道德教条，而是把历史生活世界里原本带着血肉冲突的具体价值诉求提纯检验，凡不能通过一切受影响者同意检验的特权规则皆告失效。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/habermas/",
+          "readingNote": {
+            "title": "精读要点：从原则 (U) 到“真实商谈 vs 理想商谈”，以及塞拉·本哈比与吉利根的女性主义重塑",
+            "summary": "哲学家凭什么替还没出生或无法开口的群体说“所有人都会同意”？哈贝马斯刻意将原则 (U) 留作一个向现实开放、永不封闭的程序检验标准。",
+            "location": "MCCA Ch. 3–4（U 与 D；道德与伦理；Ch. 4 科尔伯格与吉利根之争）",
+            "closeReading": "精读第 3–4 章应抓住三项学界核心交锋：1）**原则 (U) 与社会契约无知之幕的本质差异**：罗尔斯用“无知之幕”故意蒙蔽代表各自的独特价值观和性格使所有人在同一视角下做算术选择；哈贝马斯（如 1995 年批罗尔斯所言）绝不蒙住任何人的眼睛——恰恰相反，正是让你带着完全真实的身份、阶层痛点与宗教信仰走向**理想的、去除了权势不平等的角色互换商谈**，在相互逼问中修正彼此对各自利益的理解！2）**“道德 vs 伦理”的严厉切分（Ch. 3 末及 1991 论文集深化）**：什么是对我族最神圣、最幸福的生活方式属于“伦理问题”（只能在我群内部历史诠释中决定），唯有涉及一切人类互不伤害、互尽平等义务的普遍正义规范才属于“道德问题”；3）**塞拉·本哈比（Benhabib）的修正**：肯定哈贝马斯把黑格尔和吉利根对具体关切他人的敏锐融进对话结构，但批判其过度硬切“抽象正义”与“具体关怀”时易把私人照护压出公共商谈。",
+            "sources": [
+              {
+                "label": "SEP · Jürgen Habermas §4",
+                "url": "https://plato.stanford.edu/entries/habermas/"
+              },
+              {
+                "label": "SEP · Public Reason",
+                "url": "https://plato.stanford.edu/entries/public-reason/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "habermas:work:philosophical-discourse",
       "title": "现代性的哲学话语",
-      "aliases": [],
+      "aliases": [
+        "Der philosophische Diskurs der Moderne"
+      ],
       "year": "1985",
       "maturity": "guided",
-      "description": "正面回应尼采、海德格尔、福柯与德里达等后现代批判者，主张以交往范式而非彻底放弃理性来克服主体哲学的困境。",
+      "description": "十二讲宏大思想史交锋，系统捍卫“现代性是一项未竟的工程”。从黑格尔首次把现代性“须从自身内部创造规范标准”确立为哲学难题切入，逐一拆解青年黑格尔派与尼采的“酒神转向”、阿多诺、海德格尔、巴塔耶、德里达（消解哲学与文学体裁之分）与福柯（将真理全部还原为微观权力策略却陷入自相矛盾“隐匿规范主义”），在最后两讲提出以主体间交往理性克服“主体哲学”而非全盘抛弃启蒙。",
+      "edition": "十二讲及四篇附论（Exkurse）；Suhrkamp stw 749",
+      "source": "https://www.suhrkamp.de/buch/juergen-habermas-der-philosophische-diskurs-der-moderne-t-9783518283493",
+      "catalog": "https://plato.stanford.edu/entries/habermas/",
       "readingNote": null,
       "sections": []
     },
     {
       "id": "habermas:work:between-facts-norms",
       "title": "在事实与规范之间",
-      "aliases": [],
+      "aliases": [
+        "Faktizität und Geltung",
+        "BFN"
+      ],
       "year": "1992",
-      "maturity": "guided",
-      "description": "当代法哲学与民主理论巅峰之作，把商谈原则引入宪政与法律体系，阐释私法自治与公民公法自治的共源关系及双轨商议民主模型。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "二十世纪法哲学与商议民主理论的巅峰定鼎之作（副题《关于法律和民主法治国的商谈理论探讨》）。在彻底吃透《交往行动理论》的“系统/生活世界”难题与《道德意识》的商谈原则后，哈贝马斯终于解答：“在庞大匿名现代社会中，究竟何种机制既能让彼此陌生的行动者靠实在强制力遵守秩序，又能让自由公民发自内心认同其正当性？”——答案就是**现代法律体系**与人权/民主的“共源性”及双轨商议民主。",
+      "edition": "九章（Ch. I–IX）及 1994 年后记；Suhrkamp stw 1261",
+      "source": "https://www.suhrkamp.de/buch/juergen-habermas-faktizitaet-und-geltung-t-9783518289617",
+      "catalog": "https://plato.stanford.edu/entries/habermas/",
+      "readingNote": {
+        "title": "全书导读：为什么“实在法律”竟是连接微观言语沟通与宏观系统整合的唯一桥梁？",
+        "summary": "纯靠道德良心去约束跨国金融和匿名陌生人社会太脆弱，纯靠卢曼式冷血机器管理又彻底丧失合法性——唯有民主法治兼顾外在制裁（事实性）与理性认同（有效性）。",
+        "location": "Faktizität und Geltung, Ch. I–IX & Nachwort（1992/1994）",
+        "closeReading": "全书解决了一个《交往行动理论》遗留的紧迫工程问题：生活世界靠沟通共识实在太慢、太容易破裂，而货币与官僚系统一旦不管不顾又会反噬生活世界；究竟靠什么把民间自由商谈意愿合法地“翻译”进国家机器且不伤及个人隐私自主？全书第 1–2 章正面揭示法学实证主义与纯规范正义哲学各自只抓住了“事实性”或“有效性”的一半；第 3–4 章以理论神来之笔推演出人权（私法自治）与民主（公法自治）严格“共源”的五类基本权利体系；第 5–6 章展开对德沃金与违宪审查法院的精彩法哲学辩论；第 7–9 章最终描绘民间“弱公域”通过宪政闸门输入正式议会“强公域”的双轨商议民主蓝图。",
+        "sources": [
+          {
+            "label": "SEP · Jürgen Habermas §5",
+            "url": "https://plato.stanford.edu/entries/habermas/"
+          },
+          {
+            "label": "SEP · Democracy §3",
+            "url": "https://plato.stanford.edu/entries/democracy/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "habermas:work:between-facts-norms:sec:facticity-validity",
+          "kind": "chapter",
+          "name": "第 1–2 章·法律在“事实性”与“有效性”之间的中介张力",
+          "title": "《在事实与规范之间》第 1–2 章·法律在“事实性”与“有效性”之间的中介张力",
+          "location": "BFN Ch. I–II",
+          "text": "开篇即揭示人类一切语言沟通原本就悬在理想与现实的裂谷中：每当我们对别人宣称一条普遍有效命题，都是在当下有限语境里发出超越此地局限的“内在超越”诉求（Ch. I.1–2）。到了高度复杂分化的世俗现代社会，单纯靠传统宗教、习俗或个人道德良心根本不足以协调陌生人之间的日常冲突（道德要求太高且不知谁先履行才不吃亏）。**现代实在法（positives Recht）由此承担起独一无二的中介枢纽功能**（Ch. I.3 & Ch. II）：一方面，法律面对自私“策略行动者”展现为冷酷的**事实性**（Faktizität——国家法院、警察与罚款强制制裁使你出于算计利益也不得不守法）；另一方面，法律面对认真交往的公民又同时提出规范**有效性**诉求（Geltung——必须能经受民主程序辩护，令公民即使不怕警察也愿意出于对其正当性的理性尊重而自愿守法！）。哈贝马斯据此在 Ch. II 双向夹击两派片面法哲学：既批判尼克拉斯·卢曼（Luhmann）社会系统论“把法律去规范化为纯粹自我闭环的功能事实机器”，也批评纯粹自然法与罗尔斯式的正义哲学忽视了现代法律建制的社会学事实约束。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/habermas/",
+          "readingNote": {
+            "title": "精读要点：从韦伯“法律实证主义除魅”到法律与道德的“互补而非从属”关系",
+            "summary": "哈贝马斯断然拒绝旧自然法“把实在法律贬低成道德原则的二流翻版”——在世俗社会，法律反而替脆弱的个人道德扛起了制度重担。",
+            "location": "BFN Ch. I–II（并 Ch. III.2: Moral Norms and Legal Norms）",
+            "closeReading": "精读第 1–2 章要彻底理清“法律 vs 道德”常被混淆的关系：1）古典自然法与某些康德式读法常以为先有一套神圣不变道德法典站在高处，再派世俗法律去抄写执行，凡违背道德条文的法律一律自动无效；2）哈贝马斯（Ch. II–III.2）坚决拒斥这种“道德居高临下统治法律”模型，主张现代法律与理性道德**共同并立源自更底层的商谈原则 (D)** 并且互为补充——正因现代法律容许你在不损害他人合法边界内纯粹凭合法私利行事（无须要求每个合同签署者都像道德圣人那样怀抱纯洁无私动机！），而且法律具备统一确定执法程序解决“谁该先守规矩”集体行动难题，法律反而是对高难度个人道德不可或缺的功能性补足。",
+            "sources": [
+              {
+                "label": "SEP · Jürgen Habermas §5.1",
+                "url": "https://plato.stanford.edu/entries/habermas/"
+              },
+              {
+                "label": "SEP · Constitutionalism",
+                "url": "https://plato.stanford.edu/entries/constitutionalism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "habermas:work:between-facts-norms:sec:co-originality-rights",
+          "kind": "chapter",
+          "name": "第 3–4 章·私法自治与公法自治的“共源性”及权利体系",
+          "title": "《在事实与规范之间》第 3–4 章·私法自治与公法自治的“共源性”及权利体系",
+          "location": "BFN Ch. III–IV（重点 Ch. III.1 & III.3）",
+          "text": "正面拆解困扰近代政治哲学长达三百年的终极僵局（Ch. III.1）：一边是洛克—康德**自由主义传统**，主张前政治的个人“人权”（保护信仰、财产与隐私的**私法自治**，即“现代人的自由”）天然优先且永远像铁笼般限制哪怕全票通过的民主立法；另一边是卢梭**共和主义传统**，主张全体公民共同立法的“人民主权”（**公法自治**，即“古代人的自由”）才是唯一至高权威，自由权利不过是民主公意随时可收回的赐予。哈贝马斯通过把中性超然的**商谈原则（D）**逻辑地嫁接到**法律形式**（即赋予个人自由行动空间与明确主权边界的一般法律媒介）之上，惊人地证明了二者并非你死我活的零和敌手，而是严格**共源同构**（gleichursprünglich / co-original，Ch. III.3）：没有前三个保障平等个人自由、共同体成员籍与司法救济权利的基础框架（私法自治），公民在现实里根本站不起来成为平等自由的商议参与者；反过来，人权绝非从天而降的永恒自然法清单——这些基本权利的精确界定与法律效力唯有经由公民自己行使政治参与权（第 4 类权利：公法自治）才得以确立，并由第 5 类保障基本社会与生态生活条件的权利撑腰！",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/constitutionalism/",
+          "readingNote": {
+            "title": "精读要点：从“共源性”俯瞰哈贝马斯对康德、卢梭与罗尔斯的精妙超越",
+            "summary": "为什么哈贝马斯在 1995 年争论中批评罗尔斯把个人自由放进幕后原初状态提前定死，从而使公民后续真实政治生活沦为消极执行？",
+            "location": "BFN Ch. III–IV（五类权利系统 Ch. III.3）",
+            "closeReading": "第 3 章堪称当代法哲学和宪法理论最精湛的一章：1）**对康德与卢梭的双重超越**：康德在《道德形而上学》试图从道德先天法权推出政治，结果差点把人民主权缩水；卢梭则在《社会契约论》试图靠伦理同质“公意”消化个人权利，结果险些纵容多数派吞噬异见；哈贝马斯证明人权与人民主权互为成立前提——“除非同时彼此授予平等参与民主立法的话语权，公民甚至无从正当享有个体自由；而除非首先受到个体私法自由平等保障，民主立法便不可能产生真正自由共识”；2）**1995 年哈—罗之争的核心症结**：哈贝马斯敏锐质疑罗尔斯《正义论》中由哲学家在幕后一次性推导完毕两原则并写进宪法，岂非让后来活生生的每一代公民仿佛一觉醒来发现所有重要宪法本质都早已由前代哲学家封箱定好了，不再有重新开创政治自决的真实空间？这一批评迫使罗尔斯在《答哈贝马斯》深入重释“每代公民重新持续辩护宪法的政治自主”。",
+            "sources": [
+              {
+                "label": "SEP · Jürgen Habermas §5.2",
+                "url": "https://plato.stanford.edu/entries/habermas/"
+              },
+              {
+                "label": "SEP · Constitutionalism",
+                "url": "https://plato.stanford.edu/entries/constitutionalism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "habermas:work:between-facts-norms:sec:two-track-democracy",
+          "kind": "chapter",
+          "name": "第 7–9 章·双轨商议民主、弱公域与法治程序范式",
+          "title": "《在事实与规范之间》第 7–9 章·双轨商议民主、弱公域与法治程序范式",
+          "location": "BFN Ch. VII–IX & 1994 Postscript",
+          "text": "如何把高悬的理想商议民主拉回拥有八千万人口、利益冲突剧烈且科层密布的现代真实国家？第 7–8 章突破只盯着投票箱竞争的“经验主义自由派民主观”与幻想全国公民像古雅典广场集会的“高调共和派民主观”，构建极具工程现实感的**双轨商议民主**（Two-Track Deliberative Politics）与**水闸模型**（Sluice Model，吸纳伯恩哈德·彼得斯框架）：（1）外围非建制化的**弱公域**（即扎根生活世界的公民社会、草根抗议运动、女权生态团体、独立媒体与学术沙龙）虽无直接立法的强制权限，却正是整个社会敏锐感知苦难压迫的**“传感器”**（sensors），在开放辩论中源源不断聚拢形成**交往权力**（kommunikative Macht）；（2）这股奔涌自边缘民间的问题意识通过宪政程序与自由舆论**水闸**向上冲击正式建制化的**强公域**（议会、内阁与独立司法），在严格辩论程序中将交往权力转化为具强制效力的**行政权力**（Ch. VII–VIII）。终章第 9 章由此提出超越古典“自由放任私法范式”与父爱主义“福利国家实体法范式”的第三条道路——**法治程序主义范式**（Prozedurales Rechtsparadigma），确保公民自己通过公共辩论不断重新界定什么是公平自主，不再沦为资本或福利官僚的被保护客体。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/democracy/",
+          "readingNote": {
+            "title": "精读要点：从“无主体的交往网络”（Ch. VII）看“民主不是找回一个大写的超级人民主体”",
+            "summary": "人民主权彻底“去实体化”了——它不再是卢梭式的唯一神圣广场意志，而是在公民社会与宪政议会之间昼夜不息流通的公共论证程序网络。",
+            "location": "BFN Ch. VII–IX & Nachwort",
+            "closeReading": "精读终篇三章能深刻感受哈贝马斯从 1962 到 1992 三十年的思想大循环与大升华：1）**与汉娜·阿伦特的对话（Ch. IV.2 & Ch. VII）**：哈贝马斯热烈赞赏阿伦特把“权力（Power）”严格区分为众人联合行动沟通生发的正面“交往权力”而非物理暴力支配，同时批评阿伦特脱离现代经济行政约束的古希腊广场乡愁——因此双轨水闸模型保留了制度化的科层分工，只要求行政权力必须在合法性危机时服从公共交往商议流向；2）**第 9 章程序范式的锋芒**：当自由放任主义把女性与劳工抛入形式平等掩盖的实质饥饿、当传统福利官僚又以僵化补贴标准规定“什么是标准家庭或合格女性”而制造新父权依附时，唯有让受法律影响的公民自己走入公共辩论界定需求（例如“在生育假、就业平权上什么才算平等”），才不致被法律反过来剥夺尊严。",
+            "sources": [
+              {
+                "label": "SEP · Democracy §3",
+                "url": "https://plato.stanford.edu/entries/democracy/"
+              },
+              {
+                "label": "SEP · Jürgen Habermas §5.3–5.4",
+                "url": "https://plato.stanford.edu/entries/habermas/"
+              }
+            ]
+          }
+        }
+      ]
     }
-  ],
-  "themeRelations": []
+  ]
 }

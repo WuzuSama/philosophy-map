@@ -6368,115 +6368,537 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "politics",
       "maturity": "deep",
-      "summary": "法兰克福学派第二代领军人物与当代最具全球影响力的公共哲学家。为了走出阿多诺与霍克海默对工具理性的悲观绝境，哈贝马斯以主体间语言沟通重构理性，建立“交往行动理论”“商谈伦理学”与“商议民主”法治观，始终捍卫“现代性是一项未竟的工程”。",
+      "summary": "法兰克福学派第二代领军思想家与当代最具声望的公共哲学巨擘。面临阿多诺与霍克海默将全部理性等同于统治自然和人类的“工具理性”绝境，哈贝马斯发动批判理论的“交往语言转向”：早年追溯《公共领域的结构转型》并借《认识与兴趣》清算实证主义；在《交往行动理论》区分以相互理解为核心的三重言语有效性诉求，并诊断货币与权力“系统”对“生活世界”的殖民化；继而构建主体间商谈伦理学（原则 U 与原则 D），对抗后现代去中心化批判，并在《在事实与规范之间》奠立人权与民主“共源性”的双轨商议法治模型。",
+      "scopeNote": "半个多世纪高产思想轨迹涵盖从经验历史社会学到分析语用学与宪法哲学的全面演进：早年（1962 年教授资格论文《公共领域的结构转型》因遭霍克海默质疑过左而转赴马堡在阿本德罗特指导下完成；1968 年《认识与兴趣》并投身“实证主义之争”及与伽达默尔的“诠释学之争”）尚倚重认识兴趣与康德—黑格尔—马克思式自我反思批判；1970 年代在施塔恩贝格马普所转向奥斯汀—塞尔言语行为理论与普遍语用学，于 1981 年集大成写成两卷本《交往行动理论》；随后围绕商谈伦理（1983《道德意识与交往行动》、1991《商谈伦理学阐释》，长期与卡尔-奥托·阿佩尔切磋）、现代性辩护（1985《现代性的哲学话语》反击福柯与德里达）及法治民主（1992《在事实与规范之间》与 1995 年《答罗尔斯》论战）接连突破；21 世纪初更拓展至后民族格局、基因伦理及后世俗社会宗教宽容，2019 年出版巨著《又一部哲学史》。",
       "source": "https://plato.stanford.edu/entries/habermas/",
+      "additionalSources": [
+        {
+          "label": "SEP · Critical Theory (Frankfurt School)",
+          "url": "https://plato.stanford.edu/entries/critical-theory/"
+        },
+        {
+          "label": "SEP · Democracy",
+          "url": "https://plato.stanford.edu/entries/democracy/"
+        },
+        {
+          "label": "SEP · Public Reason",
+          "url": "https://plato.stanford.edu/entries/public-reason/"
+        },
+        {
+          "label": "SEP · Constitutionalism",
+          "url": "https://plato.stanford.edu/entries/constitutionalism/"
+        }
+      ],
+      "corpus": {
+        "note": "德文标准全本均由法兰克福 Suhrkamp 出版社刊行（常见 suhrkamp taschenbuch wissenschaft，简称 stw 口袋学术平装系列）：《公共领域的结构转型》stw 891（含 1990 年重要再版序言，§§1–25）；《认识与兴趣》stw 1；《交往行动理论》（2 卷本，stw 1175，Band 1《行动理性与社会合理化》Ch. I–IV，Band 2《功能主义理性批判》Ch. V–VIII）；《道德意识与交往行动》stw 422；《现代性的哲学话语》（12 讲）stw 749；《在事实与规范之间》stw 1261（Ch. I–IX 及 1994 年后记）。英译分别由 Burger、Shapiro、McCarthy、Lenhardt/Weber Nicholsen、Lawrence 与 William Rehg 执笔（MIT Press / Beacon Press），中文通行曹卫东、郭官义、洪佩郁、童世骏、章国锋等译本。",
+        "references": [
+          {
+            "label": "SEP · Jürgen Habermas 主条目",
+            "url": "https://plato.stanford.edu/entries/habermas/"
+          },
+          {
+            "label": "Suhrkamp · Theorie des kommunikativen Handelns",
+            "url": "https://www.suhrkamp.de/buch/juergen-habermas-theorie-des-kommunikativen-handelns-t-9783518287750"
+          },
+          {
+            "label": "Suhrkamp · Faktizität und Geltung",
+            "url": "https://www.suhrkamp.de/buch/juergen-habermas-faktizitaet-und-geltung-t-9783518289617"
+          }
+        ]
+      },
+      "keywords": [
+        "交往理性",
+        "公共领域",
+        "生活世界殖民化",
+        "商谈伦理",
+        "法治共源性"
+      ],
       "featuredWorkTitles": [
         "公共领域的结构转型",
         "交往行动理论",
+        "道德意识与交往行动",
         "在事实与规范之间"
       ],
       "themes": [
         {
           "id": "habermas:theme:public-sphere",
-          "title": "公共领域及其结构转型",
-          "guide": "追溯 18 世纪咖啡馆、沙龙与报刊如何孕育出独立于国家权力、凭公共理性辩论政治的资产阶级公共领域，并诊断大众传媒商业化与国家干预带来的公共性萎缩。",
+          "title": "资产阶级公共领域及其结构转型",
+          "guide": "结合历史社会学与规范政治哲学，追踪 18 世纪咖啡馆、沙龙、读书会与报刊如何打破宫廷“代表型公共性”，培育出私人市民凭“更好论证”公开批判国家权力的资产阶级公共领域；同时冷峻批判国家福利干预与商业大众传媒把批判商议公域倒退腐蚀成被动消费和公关操控“再封建化”的现代病症。",
           "workIds": [
             "habermas:work:public-sphere"
           ]
         },
         {
-          "id": "habermas:theme:communicative-action",
-          "title": "交往理性与生活世界殖民化",
-          "guide": "把理性从独白式的工具控制转向追求相互理解的言语“交往行动”——每次认真沟通都隐含真实性、正当性与真诚性三项有效性诉求；现代病灶在于金钱与行政权力“系统”对日常“生活世界”的殖民化。",
+          "id": "habermas:theme:knowledge-modernity",
+          "title": "认知兴趣批判与“现代性作为未竟工程”",
+          "guide": "早期拆穿实证科学自诩“价值中立纯粹镜像”的幻象，揭示经验分析科学（技术控制）、历史诠释科学（理解交流）与批判反思科学（解放）各自服务于人类三类认识兴趣；面对尼采、海德格尔、福柯与德里达对启蒙理性的全盘否定，坚称若把一切理性还原为权力效应，后现代批判自身必堕入自相矛盾的“隐匿规范主义”。",
           "workIds": [
-            "habermas:work:communicative-action",
-            "habermas:work:knowledge-interests"
+            "habermas:work:knowledge-interests",
+            "habermas:work:philosophical-discourse"
+          ]
+        },
+        {
+          "id": "habermas:theme:communicative-action",
+          "title": "交往理性、三重有效性诉求与生活世界殖民化",
+          "guide": "为摆脱第一代法兰克福学派彻底绝望的“主体工具理性”死胡同，在《交往行动理论》完成语言范式转向：每一次旨在“达成相互理解”的言语交往行动皆内置客观真实、规范正当与主观真诚三项可争辩兑现的有效性诉求；现代病灶不在于工具化分工本身，而在于受货币与行政权力导向的“系统”僭越侵入依赖语言共识再生产的“生活世界”。",
+          "workIds": [
+            "habermas:work:communicative-action"
           ]
         },
         {
           "id": "habermas:theme:discourse-democracy",
-          "title": "商谈伦理、商议民主与现代性辩护",
-          "guide": "把康德的道德普遍化原则改写为商谈原则（唯有所有受影响者在无强制对话中可能同意的规范才有效），并在《在事实与规范之间》论证法治与商议民主的共源性，回应后现代主义对启蒙理性的全盘怀疑。",
+          "title": "商谈伦理、法治共源性与双轨商议民主",
+          "guide": "把康德孤独内省的定言命令测试改造为主体间实际争辩的商谈伦理学（区别检验道德规范普遍可接受性的 U 原则与统括法政道德的 D 原则），并在《在事实与规范之间》攻克现代宪政最难公案——证明保护个人自由的“私法自治/人权”与人民主权集体立法的“公法自治/民主”绝非彼此压制，而是通过法权形式严格“共源”，最终在“弱公域/强公域”双轨流转中实现商议民主。",
           "workIds": [
-            "habermas:work:between-facts-norms",
-            "habermas:work:philosophical-discourse"
+            "habermas:work:moral-consciousness",
+            "habermas:work:between-facts-norms"
           ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "habermas:theme:public-sphere",
+          "to": "habermas:theme:knowledge-modernity",
+          "label": "规范奠基",
+          "note": "早年虽极具穿透力地诊断了历史公共领域蜕变，但其批判尺度尚未获得哲学奠基；《认识与兴趣》遂从人类解放兴趣入手对抗实证主义截肢。"
+        },
+        {
+          "from": "habermas:theme:knowledge-modernity",
+          "to": "habermas:theme:communicative-action",
+          "label": "语言转向",
+          "note": "觉察早期依赖弗洛伊德式“主体自我反思”仍未跳出意识哲学框架后，转向奥斯汀言语行为与普遍语用学，确立交往理性范式并迎击后结构主义。"
+        },
+        {
+          "from": "habermas:theme:communicative-action",
+          "to": "habermas:theme:discourse-democracy",
+          "label": "制度转化",
+          "note": "如何切实抵御金钱与权力对生活世界的殖民化？商谈伦理与《在事实与规范之间》把交往理性原则转化为可强制施行的宪政权利与双轨民主机制。"
+        },
+        {
+          "from": "habermas:theme:public-sphere",
+          "to": "habermas:theme:discourse-democracy",
+          "label": "重访公域",
+          "note": "三十年后在《在事实与规范之间》第 8 章汲取女性主义“反公共领域”批评与自身成熟系统论，重写早年公共领域衰落悲观论为更有韧性的民主“弱公域”模型。"
         }
       ],
       "works": [
         {
           "id": "habermas:work:public-sphere",
           "title": "公共领域的结构转型",
-          "aliases": [],
+          "aliases": [
+            "Strukturwandel der Öffentlichkeit"
+          ],
           "year": "1962",
-          "maturity": "guided",
-          "description": "成名代表作，综合历史社会学与政治哲学，系统梳理资产阶级公共领域的兴起、规范理念与当代商业化蜕变。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "哈贝马斯三十出头写成的轰动之作（1989 年英译本引爆英语政治学与传播学热潮）。全书融历史社会学、政治经济学与思想史于一体，系统钩沉 17–18 世纪英法德资产阶级“公共领域”如何从宫廷仪典威权中破壳而出，剖析康德、黑格尔与马克思对它的矛盾诊断，并冷峻追踪当代福利国家与商业大众传媒对其的消解蜕变。",
+          "edition": "七大部分 §§1–25（含 1990 年再版序言）；Suhrkamp stw 891",
+          "source": "https://www.suhrkamp.de/buch/juergen-habermas-strukturwandel-der-oeffentlichkeit-t-9783518284919",
+          "catalog": "https://plato.stanford.edu/entries/habermas/",
+          "readingNote": {
+            "title": "全书导读：“公共领域”既曾是资产阶级的虚伪面具，为何又蕴含值得捍卫的规范潜力？",
+            "summary": "不像传统马克思主义者一把把“市民公共舆论”当作有产阶级遮羞布扔掉，青年哈贝马斯坚持一种批判理论“内在超越”读法：资产阶级在宣称“人人平等公开论证”时，被迫发明了一把终将反过来批判其自身阶级排斥的尺子。",
+            "location": "Strukturwandel der Öffentlichkeit §§1–25（stw 891）",
+            "closeReading": "全书前四编（§§1–15）重点立起“理想型资产阶级公共领域”的双重面孔：一方面，在伦敦咖啡馆、巴黎沙龙和文学书信评论里首次浮现了“脱去贵族与教阶身份头衔、只凭理性论证说服力较量”的革命性原则；另一方面（§14–15），黑格尔与马克思早已无情揭露这个标榜“纯粹人（Homme）的普遍开放场域”实际上只向掌握财产与文化教养的有产男性敞开，把无产劳工与妇女关在门外！后三编（§§16–25）转而以法兰克福学派式的冷冽眼光追踪 20 世纪商业报业、广告公关、政党机器和消费文化如何把当年的理性讨论市民拆解成鼓掌看戏的孤立电视消费者——而哈贝马斯晚年在 1990 年长篇新序中亲自检讨早年叙事过于单一悲观，吸纳了“多极竞争性庶民反公共领域”视角。",
+            "sources": [
+              {
+                "label": "SEP · Jürgen Habermas §2",
+                "url": "https://plato.stanford.edu/entries/habermas/"
+              },
+              {
+                "label": "Suhrkamp · Strukturwandel der Öffentlichkeit",
+                "url": "https://www.suhrkamp.de/buch/juergen-habermas-strukturwandel-der-oeffentlichkeit-t-9783518284919"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "habermas:work:public-sphere:sec:bourgeois-ideal",
+              "kind": "chapter",
+              "name": "第 1–4 编·资产阶级公共领域的兴起与规范张力",
+              "title": "《公共领域的结构转型》第 1–4 编·资产阶级公共领域的兴起与规范张力",
+              "location": "Strukturwandel §§1–15",
+              "text": "第 1–2 编对比前现代欧洲的**代表型公共性**（repräsentative Öffentlichkeit，§2：领主贵族与教皇并不是跟老百姓平起平坐“讲道理”，而是披挂仪仗徽章直接在民众面前炫耀自身不可争辩的高贵神圣地位，民众只是在场观看的布景！）与近代市场货币兴起后催生的新空间：私人聚集起来首先围绕小说、戏剧与家信交流（**文学公共领域**，§§6–7，以亲密核心家庭内的主体意识为温床），随即携此理性评判习惯跨入政治领域，要求国家统治法律必须接受民间批判论坛（伦敦咖啡馆、巴黎沙龙、德意志桌友会，§5）的公开审查，奠定现代立宪法治“**真理而非权威造就法律**”（veritas non auctoritas facit legem，§11）！第 4 编（§§12–15）精彩检阅哲学史如何自我理解这一巨变：康德在《永久和平论》将其升华为普遍正义试金石“**公开性原则**”（Publizität，§13），然而黑格尔洞察市民社会利益撕裂之险（§14），马克思更尖锐拆穿“私人所有者（Bourgeois）冒充普遍人（Homme）”的意识形态虚幻，从而悬下全书核心张力。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/habermas/",
+              "readingNote": {
+                "title": "精读要点：南希·弗雷泽的女性主义“庶民反公共领域”批评及哈贝马斯 1990 年的坦诚修正",
+                "summary": "难道早期欧洲只存在过唯一一个由有产男性主导的资产阶级咖啡馆公共领域吗？",
+                "location": "Strukturwandel §§1–15（重点 §§2, 5–7, 11, 13–14）及 1990 Vorwort",
+                "closeReading": "精读前四编务必结合 1989 年英译本问世后最著名的学术交锋——**南希·弗雷泽（Nancy Fraser）对公共领域模型的四大质询**：1）弗雷泽结合历史学指出，早在 18 世纪资产阶级男性在沙龙高谈阔论的同时，早已活跃着独立抗争的工人阶级工会报刊、女性沙龙与黑人废奴联盟等**“庶民反公共领域”（subaltern counterpublics）**——资产阶级公域从第一天起就是建立在排斥性别与阶级基础上争夺霸权的场域，而非哈贝马斯初版略带怀旧色彩描写的“纯粹透明开端”；2）哈贝马斯在 1990 年新版德文序言慷慨致谢并接纳了该批评：承认自己初版过分同质化处理了单一“公共领域”并忽略了庶民对抗公域，同时辩称即使如此，“排除所有等级限制、只服从较好论证”这项规范原则的自我批判力量依旧不可抹杀。",
+                "sources": [
+                  {
+                    "label": "SEP · Jürgen Habermas §2",
+                    "url": "https://plato.stanford.edu/entries/habermas/"
+                  },
+                  {
+                    "label": "Suhrkamp · Strukturwandel der Öffentlichkeit",
+                    "url": "https://www.suhrkamp.de/buch/juergen-habermas-strukturwandel-der-oeffentlichkeit-t-9783518284919"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "habermas:work:public-sphere:sec:structural-decay",
+              "kind": "chapter",
+              "name": "第 5–7 编·国家社会互渗与公共性的“再封建化”",
+              "title": "《公共领域的结构转型》第 5–7 编·国家社会互渗与公共性的“再封建化”",
+              "location": "Strukturwandel §§16–25",
+              "text": "后三编冷峻解码自由竞争资本主义转入垄断组织与现代福利国家后公共领域的结构性坍塌（§§16–19）：原本泾渭分明的“公共权力国家”与“私人市场市民”边界发生强烈互渗，国家深度接管福利经济调节，利益集团、工会与政党垄断政治讨价还价，而家庭彻底退缩为剥离公共责任的“伪私密消费据点”，致使昔日展开批判讨论的“文化评议公众”（kulturräsonierendes Publikum）溃散成各自面对媒体孤立消遣的**文化消费公众**（kulturkonsumierendes Publikum，§18）！第 6–7 编（§§20–25）进一步解剖现代商业新闻帝国与“公共关系学”（PR）的合谋：昔日独立文人办报的观点喉舌沦为追逐广告营收和政治营销的大众娱乐机器，“公开性”完全颠倒了原初批判方向——它不再服务于人民用理性公开监督政府，反而由大公司、游说团和公关专家刻意演出华丽议题与领导人魅力去**制造受众盲从的“人造公共性”**（hergestellte Öffentlichkeit，§§21–22），使现代民主倒退回中世纪式的戏剧化**再封建化**（Refeudalisierung，§21）！",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/critical-theory/",
+              "readingNote": {
+                "title": "精读要点：与阿多诺《文化工业》的同源与分歧——公共传播还有救吗？",
+                "summary": "后三编明显印刻着阿多诺与霍克海默批判大众娱乐操纵的浓重影子，但第 23–25 节暗埋了哈贝马斯决意突围出的结构缝隙。",
+                "location": "Strukturwandel §§16–25（文化消费 §18；PR 与再封建化 §§20–22；福利法治重构 §§23–25）",
+                "closeReading": "对照 1962 年后半部与三十年后《在事实与规范之间》第 8 章最能看清哈贝马斯思想耐力：1）1962 年的诊断极其黯淡，几乎把选民在广告操纵下的投票视作仪式性“赞同欢呼”（受卡尔·施米特与 C. 赖特·米尔斯大众社会论双重启发）；2）但即使在 1962 年最悲观的第 23 节末尾，哈贝马斯依然拒绝彻底绝望——现代福利国家宪法把“公开性义务”写进了议会、政党与社团内部，要求政党与利益组织本身内部民主化并向公众交代；3）到了数字时代（哈贝马斯 2022《公共领域的新结构转型》），他更将当年商业电视集中操控的难题精准推进至算法社交媒体平台碎片化与“半公共回音室”对民主共识根基的新侵蚀。",
+                "sources": [
+                  {
+                    "label": "SEP · Jürgen Habermas §2",
+                    "url": "https://plato.stanford.edu/entries/habermas/"
+                  },
+                  {
+                    "label": "SEP · Critical Theory",
+                    "url": "https://plato.stanford.edu/entries/critical-theory/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "habermas:work:knowledge-interests",
           "title": "认识与兴趣",
-          "aliases": [],
+          "aliases": [
+            "Erkenntnis und Interesse"
+          ],
           "year": "1968",
           "maturity": "guided",
-          "description": "区分经验分析科学（技术控制兴趣）、历史解释科学（实践理解兴趣）与批判科学（解放兴趣）三种人类认知兴趣。",
+          "description": "哈贝马斯早期认识论总结巨著，从康德、黑格尔、马克思、孔德、马赫直至皮尔士、狄尔泰和弗洛伊德深度梳理“科学主义如何扼杀反思性认识论”。提出任何人类知识都由三大超验—人类学认知兴趣引导：经验分析科学依循“技术控制兴趣”、历史解释学依循“实践互相理解兴趣”、社会批判科学（以弗洛伊德精神分析打破压抑扭曲对话为典范）依循“解放兴趣”，后在 1973 年版后记中检讨并逐步转向普遍语用学。",
+          "edition": "三部分十二章及 1973 年重要后记；Suhrkamp stw 1",
+          "source": "https://www.suhrkamp.de/buch/juergen-habermas-erkenntnis-und-interesse-t-9783518276013",
+          "catalog": "https://plato.stanford.edu/entries/habermas/",
           "readingNote": null,
           "sections": []
         },
         {
           "id": "habermas:work:communicative-action",
           "title": "交往行动理论",
-          "aliases": [],
+          "aliases": [
+            "Theorie des kommunikativen Handelns",
+            "TCA"
+          ],
           "year": "1981",
           "maturity": "deep",
-          "description": "两卷本体系巨著，整合韦伯、米德、涂尔干、帕森斯与言语行为理论，建立交往理性与“系统/生活世界”双层社会理论。",
-          "readingNote": null,
+          "description": "二十世纪社会哲学与临界批判理论最宏伟的体系丰碑（两卷逾千页）。哈贝马斯横跨韦伯社会合理化理论、法兰克福学派物化批判、米德符号互动论、涂尔干宗教社会学、帕森斯系统论与奥斯汀言语行为理论，铸造以言语有效性诉求为核的“交往理性”，提出“系统与生活世界”双层社会模型，并以“系统对生活世界的内部殖民化”取代《启蒙辩证法》全盘悲观叙事。",
+          "edition": "两卷八章：Band 1（Ch. I–IV）与 Band 2（Ch. V–VIII）；Suhrkamp stw 1175",
+          "source": "https://www.suhrkamp.de/buch/juergen-habermas-theorie-des-kommunikativen-handelns-t-9783518287750",
+          "catalog": "https://plato.stanford.edu/entries/habermas/",
+          "readingNote": {
+            "title": "全书导读：如何靠一本社会学哲学巨著把韦伯的“理性铁笼”重新撬开？",
+            "summary": "马克斯·韦伯与阿多诺都看到了现代性把理性压缩成冷酷的效率计算（工具理性），哈贝马斯的秘密武器在于指出：现代分化恰恰也同步释放出了前所未有的“交往合理化”潜能。",
+            "location": "Theorie des kommunikativen Handelns, Bd. I–II（Ch. I–VIII）",
+            "closeReading": "全书采用“哲学论证 + 社会学史重建”双螺旋推进的惊人结构：第一卷先借分析哲学与言语行为理论提出“交往理性”（Ch. I & III），随即直入韦伯的西方现代性诊断与卢卡奇—阿多诺“物化即统治”死结（Ch. II & IV），证明第一代批判理论之所以走向彻底绝望，恰恰因为他们只懂“孤立主体对客体的控制理性”而看不见主体间语言沟通；第二卷借米德与涂尔干完成决定性的**交往范式转换**（Ch. V），提出“生活世界 vs 货币—行政系统”双层架构（Ch. VI），最终在重构帕森斯与马克思后得出经典诊断：现代社会病痛既不是“理性过多”，也不是必须砸毁现代市场与科层，而是**“功能系统超越自身边界、殖民化侵吞生活世界”**（Ch. VII–VIII）。",
+            "sources": [
+              {
+                "label": "SEP · Jürgen Habermas §3",
+                "url": "https://plato.stanford.edu/entries/habermas/"
+              },
+              {
+                "label": "SEP · Critical Theory §3–4",
+                "url": "https://plato.stanford.edu/entries/critical-theory/"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "habermas:work:communicative-action:sec:validity-claims",
               "kind": "chapter",
-              "name": "交往理性与三重有效性诉求",
-              "title": "《交往行动理论》交往理性与三重有效性诉求",
-              "location": "第1卷第1、3章",
-              "text": "哈贝马斯区分追求外在成功的策略行动与追求相互理解的交往行动，论证日常语言沟通本身内含可凭理由兑现的命题真实、规范正当与表达真诚三项理性标准。",
+              "name": "第 1 卷第 1、3 章·交往行动、策略行动与三重有效性诉求",
+              "title": "《交往行动理论》第 1 卷第 1、3 章·交往行动、策略行动与三重有效性诉求",
+              "location": "TCA I, Ch. I & Ch. III（Band 1:15–204, 369–452）",
+              "text": "颠覆性地把社会行动一分为二（第 1 卷第 3 章）：（1）**目的/策略行动**（以实现外在成功为导向——说话者用诱惑、恐吓或伪装操弄对方配合自己目的，即便依靠语言也只利用语言达致以言取效的算计目的）；（2）**交往行动**（以达成相互理解 Verständigung 为导向——行动者不把对方当作待改造的物，而是协调一致地寻求对局势的共同界定）。核心洞见在于证明：**交往行动在语言学上比策略行动更原初（策略算计只是寄生在日常沟通之上）**！每当我们认真开口向他人说出一句完整陈述、命令或诺言，哪怕看似极日常的一句“把那杯水递给我”，说话者实际上都在同时向听者提出三项（连同可理解性共四项）可接受理性质询、一旦遭质疑即须摆出理由兑现的**有效性诉求**（Geltungsansprüche）：（1）指向客观外在物理世界的**命题真实性**（Wahrheit）；（2）指向共同规范社会世界的**规范正当性**（Richtigkeit）；（3）指向说话者自身内心世界的**表达真诚性**（Wahrhaftigkeit）。理性从此不再神秘栖居于先验大主体头脑，而是落脚在语言共同体“凭较好论证兑现理性诉求”的日常实践之中。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/habermas/",
+              "readingNote": {
+                "title": "精读要点：从奥斯汀“以言行事 vs 以言取效”看交往范式如何击碎极度犬儒的权力还原论",
+                "summary": "哪怕是一个处心积虑想撒谎行骗的骗子，也必须借助听众先相信常规言语遵循“诚实和真实”有效性诉求才能骗到手——这就证明策略操控永远寄生于交往理解。",
+                "location": "TCA I, Ch. I.1–3; Ch. III（以言行事与三重诉求；Band 1:376–452）",
+                "closeReading": "精读第 1、3 章须把握哈贝马斯对英美日常语言哲学的创造性吸纳：1）在奥斯汀（Austin）的言语行为三分法中，“以言行事”（illocutionary，如“我保证”“我请求”“我断言”）把力量直接系于双方共同认可的理由与规范契约，“以言取效”（perlocutionary，如靠恐吓或误导让人吓得照办）则只能隐秘利用前提假装自己在严肃沟通——一旦对方看穿“你根本不真心讲道理只想利用我”，整个协调即刻崩盘，这就是哈贝马斯断言**“理解是人类语言的原初目的（telos）”**的严格分析论证；2）批评者（如 Rorty, Taylor）则质疑哈贝马斯过度理智化地把所有诗意表达、隐喻讽刺和宗教言说硬塞进这三项僵硬有效性检验网格。",
+                "sources": [
+                  {
+                    "label": "SEP · Jürgen Habermas §3.1–3.2",
+                    "url": "https://plato.stanford.edu/entries/habermas/"
+                  },
+                  {
+                    "label": "Suhrkamp · Theorie des kommunikativen Handelns",
+                    "url": "https://www.suhrkamp.de/buch/juergen-habermas-theorie-des-kommunikativen-handelns-t-9783518287750"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "habermas:work:communicative-action:sec:ideal-speech-mead",
+              "kind": "chapter",
+              "name": "第 1 卷第 4 章、第 2 卷第 5 章·从阿多诺绝境到“神圣者的语言化”",
+              "title": "《交往行动理论》第 1 卷第 4 章、第 2 卷第 5 章·从阿多诺绝境到“神圣者的语言化”",
+              "location": "TCA I Ch. IV（Band 1:453–534）；TCA II Ch. V（Band 2:11–170）",
+              "text": "第 1 卷第 4 章深度清算从卢卡奇“物化论”到霍克海默/阿多诺《启蒙辩证法》的理论死局：为何导师阿多诺在目睹奥斯威辛与现代工业文明后陷入彻底悲观、仿佛一切概念统一化都在暴力压迫特殊客体、从而只能寄望于零碎审美艺术的绝望沉默？哈贝马斯一针见血诊断出病根——整条从康德经黑格尔到韦伯与早期法兰克福学派的脉络，始终受困于**“主体—客体意识哲学范式”**，一谈“理性”就只想到孤立主体对客体的计算征服与支配，故不得不把全部现代合理化悲观地等同于物化！第 2 卷第 5 章随即借 G.H. **米德**的姿态—符号交互作用论（证明自我意识原初就诞生于站在他人视角看自己的主客互动之中）与埃米尔·**涂尔干**的宗教社会学实现历史范式跃迁：古代部落凭神圣祭祀禁忌默然维系的“集体良知”权威，在人类现代演化进程中历经了一个不可逆的**“神圣者的语言化”**（Versprachlichung des Sakralen，Band 2:118–169）——神圣不可触犯的权威逐渐被彻底释放并转化进普通人必须彼此开口讲道理、相互承认的有效性商谈程序之中！",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/critical-theory/",
+              "readingNote": {
+                "title": "精读要点：从卢卡奇到阿多诺的“意识哲学遗毒”诊断——阿多诺学派是否真的无路可走了？",
+                "summary": "霍耐特与早期阿多诺学者激烈辩护：阿多诺的“否定辩证法”守护非同一性与肉身苦难的敏感度，恰恰揭穿了哈贝马斯式理性语言共识可能忽视的身体创伤盲区。",
+                "location": "TCA I Ch. IV; TCA II Ch. V（特别是“神圣语言化” Band 2:118–169）",
+                "closeReading": "把这两章并置细读能掌握法兰克福学派内部“两代交接棒”最痛彻的思想角力：1）哈贝马斯批评卢卡奇把韦伯的合理化简单套进马克思商品拜物教模板，结果令阿多诺把所有理性认识本身统统打成“同一性强制”，连他自己写出《否定辩证法》凭什么依然有效都陷入自我指涉悖论；2）**“神圣者的语言化”**（Ch. V.3）则是哈贝马斯最宏阔的历史社会学发现：世俗化并不是留下虚无主义荒原，而是宗教里昔日那份无声团结（“圣”）经由道德普遍化转化成了靠所有人理性互相负责的民主共识；3）但当代第三代如阿克塞尔·霍耐特在《承认的斗争》反驳哈贝马斯只盯着显性语言论证却丢掉了黑格尔与阿多诺对侮辱、尊严剥夺与物质生产压迫的敏感神经。",
+                "sources": [
+                  {
+                    "label": "SEP · Critical Theory §3–5",
+                    "url": "https://plato.stanford.edu/entries/critical-theory/"
+                  },
+                  {
+                    "label": "SEP · Jürgen Habermas §3.3",
+                    "url": "https://plato.stanford.edu/entries/habermas/"
+                  }
+                ]
+              }
             },
             {
               "id": "habermas:work:communicative-action:sec:colonization-lifeworld",
               "kind": "chapter",
-              "name": "系统对生活世界的殖民化",
-              "title": "《交往行动理论》系统对生活世界的殖民化",
-              "location": "第2卷第6、8章",
-              "text": "指出由货币与行政权力媒介引导的功能系统本应服务于社会再生产，但当它们侵入文化传承、社会整合与个体社会化的日常沟通领域时，便引发意义丧失与合法性危机。",
+              "name": "第 2 卷第 6、8 章·“系统与生活世界”脱耦及殖民化诊断",
+              "title": "《交往行动理论》第 2 卷第 6、8 章·“系统与生活世界”脱耦及殖民化诊断",
+              "location": "TCA II, Ch. VI & Ch. VIII（Band 2:171–293, 445–593）",
+              "text": "第 6 章吸纳并彻底改造胡塞尔与舒茨的现象学遗产，构建起理解现代社会的双层结构模型：（1）**生活世界**（Lebenswelt，非单纯意识视域，而是由文化传承、社会整合与个人社会化构成的共享语言背景土壤，一切协调必须靠交往共识达成）；（2）**系统**（Systeme，即由**货币**媒介驱动的资本主义市场经济与由**行政权力**媒介驱动的现代官僚国家机器，无需人们每次交易都坐下来从人生观谈妥共识，而能高效自动实现非意图功能协调）。哈贝马斯一反浪漫派幻想“废除市场与官僚回到手工村社”，明确指出：在高度复杂的现代大社会里，系统从生活世界**脱耦**（Entkopplung）原本是合理化的伟大进步！真正的当代社会病理爆发在于**“系统对生活世界的殖民化”**（Kolonialisierung der Lebenswelt，Ch. VI.2 & Ch. VIII.2–3）：当只认效率和盈利的货币与行政控制媒介越过经济生产和公共治理边界，霸道闯入原本只能靠理解、关心与自由认同再生产的家庭教育、医疗照护、校园科研、心理精神健康与公民政治公共域，甚至以密密麻麻的官僚“法制化”（Verrechtlichung）把公民和儿童变成依赖补贴审批的被动案主时，便爆发意义丧失、失范与合法性危机。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/habermas/",
+              "readingNote": {
+                "title": "精读要点：第 8 章如何借“殖民化论题”批判性地改造马克思“异化”与帕森斯系统论？",
+                "summary": "不是消灭市场经济或现代行政国家，而是必须在经济—权力系统与交往生活世界之间架起一道坚固的民主宪政“闸门”。",
+                "location": "TCA II Ch. VI（生活世界与系统 Band 2:173–293）; Ch. VIII（马克思与殖民化 489–593）",
+                "closeReading": "精读第 6、8 章要看穿两条极具现实穿透力的理论修正：1）**对马克思的修正（Band 2:500–525）**：传统马克思主义以为只要彻底废除市场交换全部收归单一国家计划，异化就告终结——哈贝马斯警示这恰恰把“金钱殖民”换成了更令人窒息的“行政权力官僚全面殖民”！市场与行政各有其不可取代的功能范围，问题出在资本与权力失控侵入生活世界再生产核心；2）**“法制化（Verrechtlichung）”的四波历史考察（Band 2:522–547）**：尤其分析第 4 波现代福利国家官僚法制化悖论——初衷是保护弱者（失业、老年、校园欺凌、家庭暴力），但一旦用机械定额审查与孤立诉讼把活生生的人际互助拆解成原子化案主，福利保护本身反而破坏了生活世界自发团结！但后来南希·弗雷泽也批评哈贝马斯把核心家庭划进纯洁无剥削的“生活世界”而掩盖了家庭内部的父权劳动与金钱权力支配。",
+                "sources": [
+                  {
+                    "label": "SEP · Jürgen Habermas §3.4",
+                    "url": "https://plato.stanford.edu/entries/habermas/"
+                  },
+                  {
+                    "label": "SEP · Critical Theory §4",
+                    "url": "https://plato.stanford.edu/entries/critical-theory/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "habermas:work:moral-consciousness",
+          "title": "道德意识与交往行动",
+          "aliases": [
+            "Moralbewusstsein und kommunikatives Handeln"
+          ],
+          "year": "1983",
+          "maturity": "deep",
+          "description": "正式创立并系统证成“商谈伦理学”（Diskursethik）的枢纽文集（后由 1991《商谈伦理学阐释》补充推进）。正面继承又深刻改造康德义务伦理学：驳斥把道德简化为主观情绪宣泄的怀疑论，联手卡尔-奥托·阿佩尔以“施为性矛盾”反驳彻底道德怀疑者，确立交往普遍化原则（U）与商谈原则（D），并结合科尔伯格道德发展阶段区分普世“正义”与文化具体“善生活”。",
+          "edition": "四篇核心论文（重点第 3 章《商谈伦理学——论证纲领笔记》）；Suhrkamp stw 422",
+          "source": "https://www.suhrkamp.de/buch/juergen-habermas-moralbewusstsein-und-kommunikatives-handeln-t-9783518280225",
+          "catalog": "https://plato.stanford.edu/entries/habermas/",
+          "readingNote": {
+            "title": "全书导读：康德《奠基》的孤独灵魂“内心自问”不够用吗？——从独白走向商谈",
+            "summary": "康德定言命令让一个人关在书房里想象“大家是否都愿意遵守这条准则”，哈贝马斯警告：独自一人的想象力往往会偷偷把自己的阶级、文化偏见塞进“所有人”。",
+            "location": "Moralbewusstsein und kommunikatives Handeln, Ch. 3–4（stw 422）",
+            "closeReading": "全书灵魂在长达七十页的第 3 章《商谈伦理学：论证纲领笔记》：在分析哲学界普遍对认知主义伦理学持怀疑态度（认为“应当”不可能从“是”推出且只是情绪偏好）的时代，哈贝马斯坚决捍卫“规范正当性同样像科学真理一样可以经受理性论证检验（认知主义）”。第 4 章进而对接心理学家劳伦斯·科尔伯格（Kohlberg）的“前习俗—习俗—后习俗”六阶段道德发展模型，证明只有当人类告别盲从部落权威、进入相互平等换位商谈的第六阶段时，普遍正义原则才与具体人际团结达成和解。",
+            "sources": [
+              {
+                "label": "SEP · Jürgen Habermas §4",
+                "url": "https://plato.stanford.edu/entries/habermas/"
+              },
+              {
+                "label": "Suhrkamp · Moralbewusstsein",
+                "url": "https://www.suhrkamp.de/buch/juergen-habermas-moralbewusstsein-und-kommunikatives-handeln-t-9783518280225"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "habermas:work:moral-consciousness:sec:performative-contradiction",
+              "kind": "chapter",
+              "name": "第 3 章前部·施为性矛盾与弱先验语用学辩护",
+              "title": "《道德意识与交往行动》第 3 章前部·施为性矛盾与弱先验语用学辩护",
+              "location": "MCCA Ch. 3（Discourse Ethics: Notes on a Program of Justification 前半）",
+              "text": "迎战类似《理想国》色拉叙马霍斯或现代价值虚无主义的彻底道德怀疑者：既然你说“根本没有什么道德普遍规律，所有规范都是赤裸权力的伪装”，那么道德哲学凭什么反驳你？哈贝马斯借用卡尔-奥托·**阿佩尔**（Apel）的天才思路打出**施为性矛盾**（performativer Widerspruch）这记杀手锏：注意这不同于“圆形是方的”那种语义逻辑矛盾，而是**“话语命题宣称的内容”**与**“你此刻开口参加严谨说理辩论这一行动本身所必然隐含的语用前提”**正面相撞！只要怀疑论者不是闭嘴走开或掏枪杀人、而还想在课堂或论文里跟你“讲道理反驳道德有效性”，他就已经在行动上默认了论证游戏不可逃避的平等规则——人人有权发言、不得用拳头恐吓欺骗、唯独“较好论证的非强制性强制”作数！哪怕怀疑论者嘴上否定平等商谈道德前提，他的论证行动本身却时时刻刻靠借用这套道德规则才得以成立。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/habermas/",
+              "readingNote": {
+                "title": "精读要点：为什么哈贝马斯赞成“施为性矛盾”，却坚决拒绝阿佩尔的“终极先验奠基（Letztbegründung）”？",
+                "summary": "两位密友在这一步分道扬镳：阿佩尔坚称语用学规则享有如笛卡尔我思般绝对不可错的形而上学终极绝对性，哈贝马斯则坚持“可错论的经验重构”。",
+                "location": "MCCA Ch. 3（阿佩尔与施为性矛盾）",
+                "closeReading": "精读此节可看清商谈伦理学内部最精细的分歧与外部挑战：1）**阿佩尔 vs 哈贝马斯**：阿佩尔宣称论证前提的绝对无谬奠基可以取代康德先验意识，哈贝马斯却警惕一切重返“绝对第一哲学”的基础主义狂热，主张普遍语用学仅仅是在具体人类交往实践中“可被未来反例修正的经验重构科学假说”；2）**针对“只能约束想讲道理的人，管不住拒绝辩论的流氓或纳粹”这一质疑**（见 Ch. 3 末尾“怀疑论者的最后退路”）：哈贝马斯回应非常诚实冷峻——如果有人彻底退出一切言语沟通、像石头或纯暴力野兽一样拒绝进入任何日常交往，他连自我认同一并都保不住（精神分裂或社会性毁灭）；然而哲学论证本身也绝无可能单凭逻辑去强迫一个拔枪拒绝对话的人变善良——那属于社会制度、教育与政治斗争的领域。",
+                "sources": [
+                  {
+                    "label": "SEP · Jürgen Habermas §4",
+                    "url": "https://plato.stanford.edu/entries/habermas/"
+                  },
+                  {
+                    "label": "Suhrkamp · Moralbewusstsein",
+                    "url": "https://www.suhrkamp.de/buch/juergen-habermas-moralbewusstsein-und-kommunikatives-handeln-t-9783518280225"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "habermas:work:moral-consciousness:sec:principle-u-d",
+              "kind": "chapter",
+              "name": "第 3–4 章·普遍化原则（U）、商谈原则（D）与正义/善之界",
+              "title": "《道德意识与交往行动》第 3–4 章·普遍化原则（U）、商谈原则（D）与正义/善之界",
+              "location": "MCCA Ch. 3–4（原则 U 与原则 D；道德 vs 伦理；黑格尔批判回应）",
+              "text": "依托论证规则与施为性矛盾，哈贝马斯严格立起商谈伦理两条核心原理（随后在《在事实与规范之间》进一步精准界分定位）：（1）道德论证规则**普遍化原则（U）**：“一条有效的道德规范必须满足的条件是：为了满足每个人的利益，其普遍遵守所可预见的后果及副作用，能够被所有受影响者毫无强制地一致接受”；（2）更宏阔统摄道德与法政的**商谈原则（D）**：“唯有那些所有可能受影响者作为理性商谈参与者能够同意的行动规范，才主张效力。”不同于康德个人内心独白式的普遍化推理（我独自想象自己能不能愿意他人那样做），原则 (U) 强制要求每个人亲身参与**真实的多方角色互换商谈**，把每个他人的真实利益解释摆在公开台面上交叉质询！面对黑格尔“道德形式主义脱离历史文化生活空洞无物”与吉利根（Gilligan）“关怀伦理学”质疑，哈贝马斯严厉界分普适的**道德（Moralität / 正义）**与具体文化共同体的**伦理（Sittlichkeit / 好生活价值观）**：商谈伦理不是高空空降道德教条，而是把历史生活世界里原本带着血肉冲突的具体价值诉求提纯检验，凡不能通过一切受影响者同意检验的特权规则皆告失效。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/habermas/",
+              "readingNote": {
+                "title": "精读要点：从原则 (U) 到“真实商谈 vs 理想商谈”，以及塞拉·本哈比与吉利根的女性主义重塑",
+                "summary": "哲学家凭什么替还没出生或无法开口的群体说“所有人都会同意”？哈贝马斯刻意将原则 (U) 留作一个向现实开放、永不封闭的程序检验标准。",
+                "location": "MCCA Ch. 3–4（U 与 D；道德与伦理；Ch. 4 科尔伯格与吉利根之争）",
+                "closeReading": "精读第 3–4 章应抓住三项学界核心交锋：1）**原则 (U) 与社会契约无知之幕的本质差异**：罗尔斯用“无知之幕”故意蒙蔽代表各自的独特价值观和性格使所有人在同一视角下做算术选择；哈贝马斯（如 1995 年批罗尔斯所言）绝不蒙住任何人的眼睛——恰恰相反，正是让你带着完全真实的身份、阶层痛点与宗教信仰走向**理想的、去除了权势不平等的角色互换商谈**，在相互逼问中修正彼此对各自利益的理解！2）**“道德 vs 伦理”的严厉切分（Ch. 3 末及 1991 论文集深化）**：什么是对我族最神圣、最幸福的生活方式属于“伦理问题”（只能在我群内部历史诠释中决定），唯有涉及一切人类互不伤害、互尽平等义务的普遍正义规范才属于“道德问题”；3）**塞拉·本哈比（Benhabib）的修正**：肯定哈贝马斯把黑格尔和吉利根对具体关切他人的敏锐融进对话结构，但批判其过度硬切“抽象正义”与“具体关怀”时易把私人照护压出公共商谈。",
+                "sources": [
+                  {
+                    "label": "SEP · Jürgen Habermas §4",
+                    "url": "https://plato.stanford.edu/entries/habermas/"
+                  },
+                  {
+                    "label": "SEP · Public Reason",
+                    "url": "https://plato.stanford.edu/entries/public-reason/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "habermas:work:philosophical-discourse",
           "title": "现代性的哲学话语",
-          "aliases": [],
+          "aliases": [
+            "Der philosophische Diskurs der Moderne"
+          ],
           "year": "1985",
           "maturity": "guided",
-          "description": "正面回应尼采、海德格尔、福柯与德里达等后现代批判者，主张以交往范式而非彻底放弃理性来克服主体哲学的困境。",
+          "description": "十二讲宏大思想史交锋，系统捍卫“现代性是一项未竟的工程”。从黑格尔首次把现代性“须从自身内部创造规范标准”确立为哲学难题切入，逐一拆解青年黑格尔派与尼采的“酒神转向”、阿多诺、海德格尔、巴塔耶、德里达（消解哲学与文学体裁之分）与福柯（将真理全部还原为微观权力策略却陷入自相矛盾“隐匿规范主义”），在最后两讲提出以主体间交往理性克服“主体哲学”而非全盘抛弃启蒙。",
+          "edition": "十二讲及四篇附论（Exkurse）；Suhrkamp stw 749",
+          "source": "https://www.suhrkamp.de/buch/juergen-habermas-der-philosophische-diskurs-der-moderne-t-9783518283493",
+          "catalog": "https://plato.stanford.edu/entries/habermas/",
           "readingNote": null,
           "sections": []
         },
         {
           "id": "habermas:work:between-facts-norms",
           "title": "在事实与规范之间",
-          "aliases": [],
+          "aliases": [
+            "Faktizität und Geltung",
+            "BFN"
+          ],
           "year": "1992",
-          "maturity": "guided",
-          "description": "当代法哲学与民主理论巅峰之作，把商谈原则引入宪政与法律体系，阐释私法自治与公民公法自治的共源关系及双轨商议民主模型。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "二十世纪法哲学与商议民主理论的巅峰定鼎之作（副题《关于法律和民主法治国的商谈理论探讨》）。在彻底吃透《交往行动理论》的“系统/生活世界”难题与《道德意识》的商谈原则后，哈贝马斯终于解答：“在庞大匿名现代社会中，究竟何种机制既能让彼此陌生的行动者靠实在强制力遵守秩序，又能让自由公民发自内心认同其正当性？”——答案就是**现代法律体系**与人权/民主的“共源性”及双轨商议民主。",
+          "edition": "九章（Ch. I–IX）及 1994 年后记；Suhrkamp stw 1261",
+          "source": "https://www.suhrkamp.de/buch/juergen-habermas-faktizitaet-und-geltung-t-9783518289617",
+          "catalog": "https://plato.stanford.edu/entries/habermas/",
+          "readingNote": {
+            "title": "全书导读：为什么“实在法律”竟是连接微观言语沟通与宏观系统整合的唯一桥梁？",
+            "summary": "纯靠道德良心去约束跨国金融和匿名陌生人社会太脆弱，纯靠卢曼式冷血机器管理又彻底丧失合法性——唯有民主法治兼顾外在制裁（事实性）与理性认同（有效性）。",
+            "location": "Faktizität und Geltung, Ch. I–IX & Nachwort（1992/1994）",
+            "closeReading": "全书解决了一个《交往行动理论》遗留的紧迫工程问题：生活世界靠沟通共识实在太慢、太容易破裂，而货币与官僚系统一旦不管不顾又会反噬生活世界；究竟靠什么把民间自由商谈意愿合法地“翻译”进国家机器且不伤及个人隐私自主？全书第 1–2 章正面揭示法学实证主义与纯规范正义哲学各自只抓住了“事实性”或“有效性”的一半；第 3–4 章以理论神来之笔推演出人权（私法自治）与民主（公法自治）严格“共源”的五类基本权利体系；第 5–6 章展开对德沃金与违宪审查法院的精彩法哲学辩论；第 7–9 章最终描绘民间“弱公域”通过宪政闸门输入正式议会“强公域”的双轨商议民主蓝图。",
+            "sources": [
+              {
+                "label": "SEP · Jürgen Habermas §5",
+                "url": "https://plato.stanford.edu/entries/habermas/"
+              },
+              {
+                "label": "SEP · Democracy §3",
+                "url": "https://plato.stanford.edu/entries/democracy/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "habermas:work:between-facts-norms:sec:facticity-validity",
+              "kind": "chapter",
+              "name": "第 1–2 章·法律在“事实性”与“有效性”之间的中介张力",
+              "title": "《在事实与规范之间》第 1–2 章·法律在“事实性”与“有效性”之间的中介张力",
+              "location": "BFN Ch. I–II",
+              "text": "开篇即揭示人类一切语言沟通原本就悬在理想与现实的裂谷中：每当我们对别人宣称一条普遍有效命题，都是在当下有限语境里发出超越此地局限的“内在超越”诉求（Ch. I.1–2）。到了高度复杂分化的世俗现代社会，单纯靠传统宗教、习俗或个人道德良心根本不足以协调陌生人之间的日常冲突（道德要求太高且不知谁先履行才不吃亏）。**现代实在法（positives Recht）由此承担起独一无二的中介枢纽功能**（Ch. I.3 & Ch. II）：一方面，法律面对自私“策略行动者”展现为冷酷的**事实性**（Faktizität——国家法院、警察与罚款强制制裁使你出于算计利益也不得不守法）；另一方面，法律面对认真交往的公民又同时提出规范**有效性**诉求（Geltung——必须能经受民主程序辩护，令公民即使不怕警察也愿意出于对其正当性的理性尊重而自愿守法！）。哈贝马斯据此在 Ch. II 双向夹击两派片面法哲学：既批判尼克拉斯·卢曼（Luhmann）社会系统论“把法律去规范化为纯粹自我闭环的功能事实机器”，也批评纯粹自然法与罗尔斯式的正义哲学忽视了现代法律建制的社会学事实约束。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/habermas/",
+              "readingNote": {
+                "title": "精读要点：从韦伯“法律实证主义除魅”到法律与道德的“互补而非从属”关系",
+                "summary": "哈贝马斯断然拒绝旧自然法“把实在法律贬低成道德原则的二流翻版”——在世俗社会，法律反而替脆弱的个人道德扛起了制度重担。",
+                "location": "BFN Ch. I–II（并 Ch. III.2: Moral Norms and Legal Norms）",
+                "closeReading": "精读第 1–2 章要彻底理清“法律 vs 道德”常被混淆的关系：1）古典自然法与某些康德式读法常以为先有一套神圣不变道德法典站在高处，再派世俗法律去抄写执行，凡违背道德条文的法律一律自动无效；2）哈贝马斯（Ch. II–III.2）坚决拒斥这种“道德居高临下统治法律”模型，主张现代法律与理性道德**共同并立源自更底层的商谈原则 (D)** 并且互为补充——正因现代法律容许你在不损害他人合法边界内纯粹凭合法私利行事（无须要求每个合同签署者都像道德圣人那样怀抱纯洁无私动机！），而且法律具备统一确定执法程序解决“谁该先守规矩”集体行动难题，法律反而是对高难度个人道德不可或缺的功能性补足。",
+                "sources": [
+                  {
+                    "label": "SEP · Jürgen Habermas §5.1",
+                    "url": "https://plato.stanford.edu/entries/habermas/"
+                  },
+                  {
+                    "label": "SEP · Constitutionalism",
+                    "url": "https://plato.stanford.edu/entries/constitutionalism/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "habermas:work:between-facts-norms:sec:co-originality-rights",
+              "kind": "chapter",
+              "name": "第 3–4 章·私法自治与公法自治的“共源性”及权利体系",
+              "title": "《在事实与规范之间》第 3–4 章·私法自治与公法自治的“共源性”及权利体系",
+              "location": "BFN Ch. III–IV（重点 Ch. III.1 & III.3）",
+              "text": "正面拆解困扰近代政治哲学长达三百年的终极僵局（Ch. III.1）：一边是洛克—康德**自由主义传统**，主张前政治的个人“人权”（保护信仰、财产与隐私的**私法自治**，即“现代人的自由”）天然优先且永远像铁笼般限制哪怕全票通过的民主立法；另一边是卢梭**共和主义传统**，主张全体公民共同立法的“人民主权”（**公法自治**，即“古代人的自由”）才是唯一至高权威，自由权利不过是民主公意随时可收回的赐予。哈贝马斯通过把中性超然的**商谈原则（D）**逻辑地嫁接到**法律形式**（即赋予个人自由行动空间与明确主权边界的一般法律媒介）之上，惊人地证明了二者并非你死我活的零和敌手，而是严格**共源同构**（gleichursprünglich / co-original，Ch. III.3）：没有前三个保障平等个人自由、共同体成员籍与司法救济权利的基础框架（私法自治），公民在现实里根本站不起来成为平等自由的商议参与者；反过来，人权绝非从天而降的永恒自然法清单——这些基本权利的精确界定与法律效力唯有经由公民自己行使政治参与权（第 4 类权利：公法自治）才得以确立，并由第 5 类保障基本社会与生态生活条件的权利撑腰！",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/constitutionalism/",
+              "readingNote": {
+                "title": "精读要点：从“共源性”俯瞰哈贝马斯对康德、卢梭与罗尔斯的精妙超越",
+                "summary": "为什么哈贝马斯在 1995 年争论中批评罗尔斯把个人自由放进幕后原初状态提前定死，从而使公民后续真实政治生活沦为消极执行？",
+                "location": "BFN Ch. III–IV（五类权利系统 Ch. III.3）",
+                "closeReading": "第 3 章堪称当代法哲学和宪法理论最精湛的一章：1）**对康德与卢梭的双重超越**：康德在《道德形而上学》试图从道德先天法权推出政治，结果差点把人民主权缩水；卢梭则在《社会契约论》试图靠伦理同质“公意”消化个人权利，结果险些纵容多数派吞噬异见；哈贝马斯证明人权与人民主权互为成立前提——“除非同时彼此授予平等参与民主立法的话语权，公民甚至无从正当享有个体自由；而除非首先受到个体私法自由平等保障，民主立法便不可能产生真正自由共识”；2）**1995 年哈—罗之争的核心症结**：哈贝马斯敏锐质疑罗尔斯《正义论》中由哲学家在幕后一次性推导完毕两原则并写进宪法，岂非让后来活生生的每一代公民仿佛一觉醒来发现所有重要宪法本质都早已由前代哲学家封箱定好了，不再有重新开创政治自决的真实空间？这一批评迫使罗尔斯在《答哈贝马斯》深入重释“每代公民重新持续辩护宪法的政治自主”。",
+                "sources": [
+                  {
+                    "label": "SEP · Jürgen Habermas §5.2",
+                    "url": "https://plato.stanford.edu/entries/habermas/"
+                  },
+                  {
+                    "label": "SEP · Constitutionalism",
+                    "url": "https://plato.stanford.edu/entries/constitutionalism/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "habermas:work:between-facts-norms:sec:two-track-democracy",
+              "kind": "chapter",
+              "name": "第 7–9 章·双轨商议民主、弱公域与法治程序范式",
+              "title": "《在事实与规范之间》第 7–9 章·双轨商议民主、弱公域与法治程序范式",
+              "location": "BFN Ch. VII–IX & 1994 Postscript",
+              "text": "如何把高悬的理想商议民主拉回拥有八千万人口、利益冲突剧烈且科层密布的现代真实国家？第 7–8 章突破只盯着投票箱竞争的“经验主义自由派民主观”与幻想全国公民像古雅典广场集会的“高调共和派民主观”，构建极具工程现实感的**双轨商议民主**（Two-Track Deliberative Politics）与**水闸模型**（Sluice Model，吸纳伯恩哈德·彼得斯框架）：（1）外围非建制化的**弱公域**（即扎根生活世界的公民社会、草根抗议运动、女权生态团体、独立媒体与学术沙龙）虽无直接立法的强制权限，却正是整个社会敏锐感知苦难压迫的**“传感器”**（sensors），在开放辩论中源源不断聚拢形成**交往权力**（kommunikative Macht）；（2）这股奔涌自边缘民间的问题意识通过宪政程序与自由舆论**水闸**向上冲击正式建制化的**强公域**（议会、内阁与独立司法），在严格辩论程序中将交往权力转化为具强制效力的**行政权力**（Ch. VII–VIII）。终章第 9 章由此提出超越古典“自由放任私法范式”与父爱主义“福利国家实体法范式”的第三条道路——**法治程序主义范式**（Prozedurales Rechtsparadigma），确保公民自己通过公共辩论不断重新界定什么是公平自主，不再沦为资本或福利官僚的被保护客体。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/democracy/",
+              "readingNote": {
+                "title": "精读要点：从“无主体的交往网络”（Ch. VII）看“民主不是找回一个大写的超级人民主体”",
+                "summary": "人民主权彻底“去实体化”了——它不再是卢梭式的唯一神圣广场意志，而是在公民社会与宪政议会之间昼夜不息流通的公共论证程序网络。",
+                "location": "BFN Ch. VII–IX & Nachwort",
+                "closeReading": "精读终篇三章能深刻感受哈贝马斯从 1962 到 1992 三十年的思想大循环与大升华：1）**与汉娜·阿伦特的对话（Ch. IV.2 & Ch. VII）**：哈贝马斯热烈赞赏阿伦特把“权力（Power）”严格区分为众人联合行动沟通生发的正面“交往权力”而非物理暴力支配，同时批评阿伦特脱离现代经济行政约束的古希腊广场乡愁——因此双轨水闸模型保留了制度化的科层分工，只要求行政权力必须在合法性危机时服从公共交往商议流向；2）**第 9 章程序范式的锋芒**：当自由放任主义把女性与劳工抛入形式平等掩盖的实质饥饿、当传统福利官僚又以僵化补贴标准规定“什么是标准家庭或合格女性”而制造新父权依附时，唯有让受法律影响的公民自己走入公共辩论界定需求（例如“在生育假、就业平权上什么才算平等”），才不致被法律反过来剥夺尊严。",
+                "sources": [
+                  {
+                    "label": "SEP · Democracy §3",
+                    "url": "https://plato.stanford.edu/entries/democracy/"
+                  },
+                  {
+                    "label": "SEP · Jürgen Habermas §5.3–5.4",
+                    "url": "https://plato.stanford.edu/entries/habermas/"
+                  }
+                ]
+              }
+            }
+          ]
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "hegel",
@@ -7016,137 +7438,510 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "mind",
       "maturity": "deep",
-      "summary": "二十世纪最具影响力也最具争议的存在论思想家。海德格尔认为自柏拉图以来西方哲学把“存在”混淆为“存在者”，他在《存在与时间》中借此在（Dasein）的生存论分析重提存在之问，并在后期转向存在历史、语言与现代技术本质批判。",
+      "summary": "二十世纪最具革命性也最富争议的存在论思想家。海德格尔直指自柏拉图以来西方哲学陷入“存在的遗忘”（将存在本身混同于最高存在者），在《存在与时间》中借此在（Dasein）的“在世操劳”、常人沉沦、畏与向死而在的时间性分析重提存在之问；1930 年代“转向”（Kehre）后则放弃从人类主体筹划出发，转而追思存在本身的历史解蔽、艺术真理、语言诗思与现代技术的“座架”本质。",
+      "scopeNote": "早期（马堡与弗莱堡时期，1919–1929）融汇胡塞尔现象学与亚里士多德实践哲学，写成未竟的《存在与时间》（1927 年刊出第 1 部第 1–2 篇；原计划揭示“时间作为存在领会视域”的第 3 篇及解构康德、笛卡尔、亚里士多德的第 2 部未能成书，部分内容见《现象学基本问题》GA 24 与《康德与形而上学疑难》GA 3），1929 年弗莱堡就职演说《什么是形而上学？》提出“无本身无化”并引发卡尔纳普的逻辑实证主义攻击。1930 年代经历思想“转向”（Kehre），遗稿《哲学献稿（从本有而来）》（GA 65，1936–1938，1989 年首次出版）与荷尔德林、尼采讲座重塑存在历史观。与此同时，海德格尔 1933–1934 年任弗莱堡大学校长期间加入纳粹党并发表政治媚权演说，2014 年起陆续刊行的《黑色笔记本》（GA 94–97）更暴露其将反犹刻板印象混入“存在遗忘/计算机械化”叙述，成为当代哲学史评价无法回避的沉重道德—政治阴影。",
       "source": "https://plato.stanford.edu/entries/heidegger/",
+      "additionalSources": [
+        {
+          "label": "SEP · Phenomenology",
+          "url": "https://plato.stanford.edu/entries/phenomenology/"
+        },
+        {
+          "label": "SEP · Hermeneutics",
+          "url": "https://plato.stanford.edu/entries/hermeneutics/"
+        },
+        {
+          "label": "SEP · Philosophy of Technology",
+          "url": "https://plato.stanford.edu/entries/technology/"
+        }
+      ],
+      "corpus": {
+        "note": "德文标准全集为法兰克福 Vittorio Klostermann 出版社自 1975 年起刊行的《海德格尔全集》（Martin Heidegger Gesamtausgabe，简称 GA，规划 102 卷，分已刊著作、1919–1944 年讲座稿、未刊专题论文及笔记通信四辑）：**GA 2** 收《存在与时间》（国际学界一律加注 1927 年 Niemeyer 德文原版标准边码 **SZ 1–437**）；**GA 5** 收《林中路》（1950，含《艺术作品的本源》pp. 1–74 与《尼采的话“上帝死了”》pp. 209–267）；**GA 7** 收《演讲与论文集》（1954，含《技术的追问》pp. 5–36 与《筑·居·思》pp. 145–165）；**GA 9** 收《路标》（含《什么是形而上学？》pp. 103–122 与《关于“人道主义”的书信》pp. 313–364）；**GA 65** 收《哲学献稿》。中文通行陈嘉映/王庆节《存在与时间》、孙周兴《路标》《林中路》《演讲与论文集》等译本。",
+        "references": [
+          {
+            "label": "SEP · Martin Heidegger 主条目",
+            "url": "https://plato.stanford.edu/entries/heidegger/"
+          },
+          {
+            "label": "Vittorio Klostermann · 海德格尔全集（GA）官网目录",
+            "url": "https://www.klostermann.de/"
+          }
+        ]
+      },
+      "keywords": [
+        "存在论差异",
+        "此在在世",
+        "上手状态",
+        "向死而在",
+        "技术座架"
+      ],
       "featuredWorkTitles": [
         "存在与时间",
+        "艺术作品的本源",
+        "关于人道主义的书信",
         "技术的追问"
       ],
       "themes": [
         {
+          "id": "heidegger:theme:seinsfrage-destruction",
+          "title": "存在之问、存在论差异与形而上学解构",
+          "guide": "针对西方形而上学从柏拉图经亚里士多德到黑格尔始终把“存在”（Sein）偷换为某种最高“存在者”（Seiendes，即实体、上帝或绝对主体）的“存在—神—逻辑学”遗忘，海德格尔重申不可抹除的“存在论差异”，主张唯有先追问那天然就领会存在的特殊存在者——此在（Dasein），并拆解僵化传统概念，方能重获存在的意义地平。",
+          "workIds": [
+            "heidegger:work:being-and-time",
+            "heidegger:work:what-is-metaphysics"
+          ]
+        },
+        {
           "id": "heidegger:theme:being-in-world",
-          "title": "此在分析与在世界之中存在",
-          "guide": "人并非先封装于心灵胶囊再去认识外物的笛卡尔主体，而是始终已经投身于用具关联与共在世界中的“此在”；上手状态（操劳使用）先于现成状态（理论旁观）。",
+          "title": "此在分析、在世界之中存在与上手性",
+          "guide": "彻底推翻笛卡尔把意识锁入内心胶囊再追问外物如何认识的二元论前提：人不是孤立的“认识主体”，而是始终早已在实践与情感中栖居于意义关联网络里的“在世存在”（In-der-Welt-sein）。工具在顺手使用时呈现为隐而不显的“上手状态”（Zuhandenheit），唯有当工具断裂失效时，脱离开用网络而被理论凝视的“现成状态”（Vorhandenheit）才衍生浮现。",
           "workIds": [
             "heidegger:work:being-and-time"
           ]
         },
         {
           "id": "heidegger:theme:temporality",
-          "title": "畏、向死而在与时间性",
-          "guide": "在日常沉沦于“常人”的闲谈中，唯独面对无对象之“畏”与不可替代的死亡可能性，此在才得以决断地敞开本真存在，并显露自身以将来为首的源始时间性。",
+          "title": "常人沉沦、畏、向死而在与时间性",
+          "guide": "日常此在总是先按“常人”（das Man）不加署名的大众成规说话评判，从而逃避自身存在责任；唯当“畏”（Angst）的基本情绪令熟悉的日常世界意义整体滑落，此在才直面不可替代、最本己且无可逾越的死亡可能性（“向死而在”），在先行决断中由将来引领曾经与当前，显露出作为“操心”最终意义的绽出时间性。",
           "workIds": [
             "heidegger:work:being-and-time"
           ]
         },
         {
           "id": "heidegger:theme:kehre-technology",
-          "title": "存在历史、语言与现代技术座架",
-          "guide": "后期“转向”放弃从人类主体出发，转而聆听存在本身的澄明与遮蔽历史；现代技术的本质并非中性工具，而是把自然与人统统催逼为可调用持存物的“座架”（Gestell）。",
+          "title": "“转向”、艺术真理、语言与现代技术座架",
+          "guide": "1930 年代“转向”（Kehre）后告别了以人类此在筹划为核心视域的先验残留，转而倾听存在本身的历史性澄明与遮蔽：艺术作品开启历史世界与沉厚大地之间的争执；“语言是存在的家”，人是存在的看护者而非存在者的主宰；现代技术的本质绝非中性工具，而是将江河自然与人类皆催逼订造为可调度“持存物”的“座架”（Gestell）。",
           "workIds": [
-            "heidegger:work:letter-on-humanism",
             "heidegger:work:origin-artwork",
+            "heidegger:work:letter-on-humanism",
             "heidegger:work:question-technology"
           ]
         }
       ],
       "themeRelations": [
         {
+          "from": "heidegger:theme:seinsfrage-destruction",
+          "to": "heidegger:theme:being-in-world",
+          "label": "存在论奠基",
+          "note": "因为唯有“此在”在生存中关切着自身存在并对存在有所领会，重提存在之问在方法上必须先透过此在的日常在世操劳展开解释学剖析。"
+        },
+        {
           "from": "heidegger:theme:being-in-world",
           "to": "heidegger:theme:temporality",
-          "label": "由日常在世沉入时间性根基",
-          "note": "第一篇先刻画此在的日常操劳与操心结构，第二篇通过向死而在与良知召唤揭示时间性乃操心之意义。"
+          "label": "本真深化",
+          "note": "第一篇停留在日常非本真在世结构与“操心”总括；第二篇经由“畏”与“向死而在”收回常人沉沦，揭示三维统一的源始时间性乃操心之最终意义。"
         },
         {
           "from": "heidegger:theme:temporality",
           "to": "heidegger:theme:kehre-technology",
-          "label": "从基础存在论转向存在历史",
-          "note": "《存在与时间》第三篇未曾写就；后期海德格尔转向存在本身的发送史、艺术真理与技术座架的批判。"
+          "label": "转向超越",
+          "note": "《存在与时间》第三篇“时间与存在”因仍沿用主体先验筹划语言而难以为继；后期“转向”翻转为由存在自身的历史遣送与真理发生来思人、艺术与技术。"
+        },
+        {
+          "from": "heidegger:theme:seinsfrage-destruction",
+          "to": "heidegger:theme:kehre-technology",
+          "label": "遗忘极化",
+          "note": "早年追索的西方形而上学存在遗忘史，在后期彻底具象化为尼采强力意志形而上学向现代技术“座架”统治的必然演进。"
         }
       ],
       "works": [
         {
           "id": "heidegger:work:being-and-time",
           "title": "存在与时间",
-          "aliases": [],
+          "aliases": [
+            "Sein und Zeit",
+            "SZ"
+          ],
           "year": "1927",
           "maturity": "deep",
-          "description": "二十世纪哲学里程碑，通过对“此在”生存结构的现象学解释学剖析，重提被西方形而上学遗忘的“存在之意义”问题。",
-          "source": "https://altair.pw/pub/lib/Martin%20Heidegger%20-%20Being%20and%20Time%20%28translated%20by%20Macquarrie%20%26%20Robinson%29.pdf",
-          "catalog": "https://plato.stanford.edu/entries/heidegger/",
-          "readingNote": null,
+          "description": "二十世纪欧洲哲学公认的巅峰巨著（仅完成第一部第一、二篇共 §§1–83）。海德格尔以柏拉图《智者篇》“当你们说‘存在着的’时究竟意欲何指？”开卷，融汇胡塞尔现象学与解释学重构“基础存在论”，通过剖析此在的在世、上手性、共在常人、畏、操心、向死而在与时间性，彻底改写了现代心灵、语言、技术与历史哲学的思想版图。",
+          "edition": "导论 §§1–8、第一篇 §§9–44、第二篇 §§45–83；1927 年 Niemeyer 原版边码 SZ 1–437（GA 2）",
+          "source": "https://plato.stanford.edu/entries/heidegger/",
+          "catalog": "https://www.klostermann.de/",
+          "readingNote": {
+            "title": "全书导读：《存在与时间》既不是存在主义心理学，也不是尚未完成一半的残片？",
+            "summary": "切勿把“此在分析”误读为只谈人类孤独焦虑的人本主义指南——全书第 1 节即明确宣布，分析此在只是重提“一般存在意义”的基础跳板。",
+            "location": "Sein und Zeit §§1–83（SZ 1–437；GA 2）",
+            "closeReading": "理解这部未竟巨著必须紧盯一个结构悖论：全书原定第 1 部第 3 篇叫《时间与存在》（要从时间视域正面向一般存在本身翻转过渡），第 2 部则要逐一拆解康德图型论、笛卡尔“我思”和亚里士多德时间观——结果第 3 篇与第 2 部生前始终未能以原结构刊出！海德格尔在《关于“人道主义”的书信》（GA 9:328）中诚实解释：原因不是懒惰或外在干扰，而是“借助形而上学的语言去思考那颠倒（‘时间与存在’）根本走不通”。于是第 1–2 篇的巨大思想潜能一方面震荡了萨特与加缪的存在主义，另一方面又迫使海德格尔自身开启 1930 年代“转向”。",
+            "sources": [
+              {
+                "label": "SEP · Martin Heidegger §2",
+                "url": "https://plato.stanford.edu/entries/heidegger/"
+              },
+              {
+                "label": "Vittorio Klostermann · GA 2 目录",
+                "url": "https://www.klostermann.de/"
+              }
+            ]
+          },
           "sections": [
+            {
+              "id": "heidegger:work:being-and-time:sec:seinsfrage-dasein",
+              "kind": "chapter",
+              "name": "导论·存在之问、存在论差异与基础存在论筹划",
+              "title": "《存在与时间》导论·存在之问、存在论差异与基础存在论筹划",
+              "location": "SZ §§1–8（SZ 1–40）；GA 2:1–53",
+              "text": "第 1–2 节直斥两千年西方哲学用三条流行偏见埋葬了“存在问题”——声称存在是“最普遍的空洞概念”、是“不可定义的”、又是人人“不言自明”日常就在用的词（SZ 2–4）。海德格尔尖锐立下全书总纲：**存在（Sein）绝非任何一个存在者（Seiendes）**（无论是物、原子还是上帝），这正是不可混同的“存在论差异”。正因各门实证科学（物理、生物、史学）只顾研究自己划定圈子里的“存在者”，唯有当某个基础区域的存在领会陷入危机时，才被迫回溯追问存在本身（§3）。为什么这门“基础存在论”偏偏必须从分析**此在**（Dasein，§4）下手？因为此在不仅像石头那样出现，而且它在存在中关系到自己的存在本身（Existenz），并在“在世”之先就带有前存在论的存在领会——由此第 7 节重新界定现象学为“让显现者如其自身所显现的那样从其自身显现出来”（克服遮蔽而非停留意识内省），并结合第 6 节要求“解构”（Destruktion）传统存在论概念史。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/heidegger/",
+              "readingNote": {
+                "title": "精读要点：从“此在在存在者层次上最近、在存在论上却最远”（§5）看解释学循环",
+                "summary": "为什么海德格尔一再警告“我们不能把现成物范畴（物质、实体、属性）随便往人的存在上套”？",
+                "location": "SZ §§1–8（SZ 1–40；重点 §§2, 4, 5, 7）",
+                "closeReading": "导论的精微布局破除了传统认识论的“无前提神话”：1）针对“先通过分析此在再去追问一般存在岂不成了循环论证？”的质疑，第 2 节（SZ 7–8）干脆拥抱“存在的先行领会”——根本不是无中生有的恶性逻辑循环，而是一种“显著的前后指引”；2）第 4 节（SZ 12）提出“此在的‘本质’在于它的生存（Existenz）”，意思是人不像桌椅那样先有固定设计蓝图再去现成存在，而是永远投向“去存在（Zu-sein）”的敞开可能性（因此人没有传统意义上的不变属性，只能用“生存论结构” Existenzialien 而非“范畴” Kategorien 刻画）；3）第 6 节的“Destruktion”直接孕育了德里达的“解构”概念。",
+                "sources": [
+                  {
+                    "label": "SEP · Martin Heidegger §2.1–2.2",
+                    "url": "https://plato.stanford.edu/entries/heidegger/"
+                  },
+                  {
+                    "label": "SEP · Hermeneutics",
+                    "url": "https://plato.stanford.edu/entries/hermeneutics/"
+                  }
+                ]
+              }
+            },
             {
               "id": "heidegger:work:being-and-time:sec:ready-to-hand",
               "kind": "chapter",
-              "name": "世界之为世界与上手状态",
-              "title": "《存在与时间》世界之为世界与上手状态",
-              "location": "第1篇第3章 §§14–18",
-              "text": "海德格尔以锤子敲钉为例，说明我们最初不是以认识论主体去凝视一个具有物理属性的“现成物”，而是在顺手使用的用具整体关联中与世界打交道；唯当锤子损坏时，现成性才突显出来。",
+              "name": "第 1 篇第 3 章·世界之为世界与上手状态",
+              "title": "《存在与时间》第 1 篇第 3 章·世界之为世界与上手状态",
+              "location": "SZ §§14–18（SZ 63–88）；GA 2:84–118",
+              "text": "迎面摧毁自笛卡尔以来主导近代哲学的“认识主体 vs 外部客观广延实体”分裂图式（§§12–13, §§19–21）。海德格尔指出：平时我们在世界里打交道，最先碰到的根本不是由长宽高物理坐标拼成的“纯物质现成对象”，而是拿来做事的**用具**（Zeug，§§15–16）！以木匠用锤子钉钉子为例：越是全神贯注得心应手，木匠越不会去盯视这把锤子“多重、木柄多长、铁头呈什么形状”——锤子越用得好，它本身就越是退隐透明，把木匠带入与钉子、木料、房屋遮风挡雨目的相连的整张“因缘整体”（Bewandtnisganzheit）中——这便是比纯理论旁观更源始的**上手状态**（Zuhandenheit）。唯有当锤子忽然崩裂（显眼性）、钉子找不到（碍眼性）或某大件挡住干活道路（碍手性，§16）时，顺畅操劳瞬间中断，物才丧失了用具指引并赤裸地凸显为等待人站在外面测量的纯粹**现成状态**（Vorhandenheit）。“世界”不是装满物体的超级物理箱子，而是此在领会自身可能性的意蕴整体（§18）。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/heidegger/",
+              "readingNote": {
+                "title": "精读要点：上手状态真的能消解康德和笛卡尔的“外部世界存在证明”吗？",
+                "summary": "在 §43，海德格尔笑称“哲学的耻辱”绝非像康德感叹的那样在于“至今尚未证明外部世界存在”，而在于“哲学竟然一而再再而三地企图去证明它”！",
+                "location": "SZ §§14–18（SZ 63–88）并对照 §§19–21, §43（SZ 202–208）",
+                "closeReading": "第 3 章是 20 世纪认知科学、人工智能与心智哲学的思想震中：1）**对胡塞尔与古典表象主义的叛离**：德雷福斯（Dreyfus）借 §§15–18 猛烈攻击传统人工智能（GOFAI），指出人类智能本质上是在无缝技能应付（skillful coping）的上手网络中运作，根本无法还原为头脑里存储海量“关于锤子属性命题”的符号表；2）**“现成物”的派生地位**：自然科学家并不享有超越日常生活的神之视角——实验室物理测量的“客观对象”本身恰恰是在特定职业“操劳”中断日常上手关联之后才刻意剥离抽象出的派生模式（§69b）；3）当然学界如 Blattner 与 Carman 也细致争辩：这究竟意味着自然物脱离此在就不存在（时间性观念论），还是仅仅意味着“实在存在者唯在被领会时才作为科学对象显形”。",
+                "sources": [
+                  {
+                    "label": "SEP · Martin Heidegger §2.2",
+                    "url": "https://plato.stanford.edu/entries/heidegger/"
+                  },
+                  {
+                    "label": "SEP · Phenomenology §4",
+                    "url": "https://plato.stanford.edu/entries/phenomenology/"
+                  }
+                ]
+              }
             },
             {
               "id": "heidegger:work:being-and-time:sec:das-man-anxiety",
               "kind": "chapter",
-              "name": "常人、沉沦与畏的敞开",
-              "title": "《存在与时间》常人、沉沦与畏的敞开",
-              "location": "第1篇第4–6章 §§25–27, 40",
-              "text": "日常此在多半以非本真的“常人”（das Man）方式生活与判断；而在“畏”的基本情绪中，熟悉的日常意义整体滑脱，迫使此在独自直面自己在世存在的赤裸可能性。",
+              "name": "第 1 篇第 4–6 章·共在、常人沉沦、畏与操心",
+              "title": "《存在与时间》第 1 篇第 4–6 章·共在、常人沉沦、畏与操心",
+              "location": "SZ §§25–27（SZ 113–130）；§§38–41（SZ 175–196）；GA 2",
+              "text": "第 4 章追问日常此在究竟“是谁”，拒绝从孤立“我”出发再去设想“如何认识他人精神”——因为世界从一开始就是众人共同栖居的公共工作世界，所以**共在**（Mitsein）乃是此在原初生存结构（§26）。但在日常生活中，我们绝大多数时候并不是“本真的自己”，而是让匿名平均的**常人**（das Man）替我们作主：“别人怎么读报欣赏艺术，我们就怎么欣赏；别人为庸众感到愤怒，我们就义愤填膺”（§27），人通过闲谈、好奇与两可逃入公共安稳的“沉沦”（Verfallen，§§35–38）。那么沉沦的此在如何可能惊醒？第 40 节借助极具穿透力的现身情态——**畏**（Angst）打破僵局：不同于总是指向某个具体威胁物（老虎或失业）的“害怕”（Furcht），“畏”所畏的对象**什么也不是，也不在任何地方**——恰恰是“在世界之中存在自身”令人畏！“畏”瞬间抽空了日常常人赋予事物的全部现成安稳意义，把此在抛回“无家可归的惶惑”（Unheimlichkeit），迫使其直面自己选择存在的绝对自由，并将此在的整体存在结构统一收拢为**操心**（Sorge，§41）。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/heidegger/",
+              "readingNote": {
+                "title": "精读要点：“常人”与“沉沦”不是高傲精英对平庸大众的道德谴责，而是意义得以成立的结构前提",
+                "summary": "若没有常人确立起共享的语言规范、礼仪习惯与公共标准，任何个人根本连开口说话、使用工具和理解世界都办不到。",
+                "location": "SZ §§25–27, §§35–42（畏 §40 SZ 184–191；操心 §41 SZ 191–196）",
+                "closeReading": "精读第 4–6 章务必打破两项常见误读：1）海德格尔多次郑重声明，“非本真性”与“沉沦”绝不带道德堕落色彩，也不是指某种先有纯洁乐园随后退化的历史事件——常人是此在生存的正面结构成分（正因我们从小学会按“人皆如此”的方式坐地铁、讲母语，公共世界才可沟通）；真正的“本真存在”也绝不是逃进深山老林隔绝人群，而是从常人的麻木接管中清醒地“改造性地重新领会”同一个共有世界（§27, §38）；2）第 40 节的“畏”直接重塑克尔凯郭尔的宗教焦虑（同时启发了萨特《存在与虚无》对“自由眩晕”的刻画），并成为 1929 年《什么是形而上学？》展开“无本身无化”的直接桥梁。",
+                "sources": [
+                  {
+                    "label": "SEP · Martin Heidegger §2.2.3–2.2.5",
+                    "url": "https://plato.stanford.edu/entries/heidegger/"
+                  },
+                  {
+                    "label": "SEP · Phenomenology",
+                    "url": "https://plato.stanford.edu/entries/phenomenology/"
+                  }
+                ]
+              }
             },
             {
               "id": "heidegger:work:being-and-time:sec:being-towards-death",
               "kind": "chapter",
-              "name": "向死而在与源始时间性",
-              "title": "《存在与时间》向死而在与源始时间性",
-              "location": "第2篇第1、3章 §§46–53, 65",
-              "text": "死亡不是未来某个终将到来的事件，而是此在最本己、无所关联且不可逾越的可能性；先行领会死亡把此在从常人中拉回，揭示将来、曾在与当前统一的源始时间性。",
+              "name": "第 2 篇第 1–3 章·向死而在、良知决断与源始时间性",
+              "title": "《存在与时间》第 2 篇第 1–3 章·向死而在、良知决断与源始时间性",
+              "location": "SZ §§46–53（SZ 235–267）；§65（SZ 323–331）；GA 2",
+              "text": "第 1 篇只考察了日常非本真的“半个”此在；第 2 篇必须把此在作为一个“本真整体”纳入视野——可只要人活着就总还有“尚未完成”的未来，一旦真死掉又已不再此在，如何把握“整体性”？（§46）第 49–53 节严格区隔生物断气（Verenden）、医疗社会事件意义上的“亡故”（Ableben）与生存论的**死亡**（Tod）：死亡不是将来某天排队轮到我的外在事故（常人靠“终有一死，但眼下还不是我”自我麻痹，§51），而是打从出生起就悬在前面、任何他人无法代我赴死的“最本己、无所关联、不可逾越、确定而又何时来临不确定”的终极可能性（§§50, 52）。唯有借**先行向死而在**（Vorlaufen）迎上前去承受这一可能性彻底令其他所有局部打算相对化，同时响应不带任何神学说教、无声召唤自身负罪亏欠本质的“良知呼声”（§§54–60），此在才达到“先行决断”。第 65 节随后亮出全书核心底牌：操心的统一根基正是**源始时间性**（Zeitlichkeit）——向最本己可能性的先行（将来 Zukunft）使此在领回自身既定被抛处境（曾在 Gewesenheit），从而澄明当下行动的“瞬间”（当前 Gegenwart）。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/heidegger/",
+              "readingNote": {
+                "title": "精读要点：不是去思考肉体临终病床，而是“全部存在可能性的瓦解”——向死而在的哲学辩争",
+                "summary": "当代诠释者如 Blattner 与 Haugeland 辨明：海德格尔说的“死亡”甚至不是医学心跳停止，而是存在意义整体突然失灵的可能性；但也遭到阿伦特与勒维纳斯的激烈对抗。",
+                "location": "SZ §§46–66（重点 §§49–53, §65；并及历史性 §§72–77）",
+                "closeReading": "精读第 2 篇要把握三层交锋：1）**生物死亡 vs 生存论死亡**：既然人活着的时候就能亲身体验“一切日常熟悉意义在畏中骤然坍塌、整个生活筹划面临归零可能”，这种“存在上无路可走却又必须扛起存在之重”的结构正是生存论向死而在的真核（Blattner），而非临终病榻上的抑郁恐惧；2）**时间的反转顺序**：不同于亚里士多德与物理钟表把时间想成无穷流逝的“一个又一个现在点”（SZ §§79–81），海德格尔证明物理匀质现在流是从此在“将—曾经—现在”统一绽出时间中削平衍生出来的；3）**政治与伦理反思**：海德格尔的学生阿伦特在《人的境况》尖锐指出，沉迷孤独“向死而在”抹平了政治行动赖以生发的“诞生性（Natality）与复数性”；阿多诺与勒维纳斯亦批判本真决断论易滑向无内容空洞决断乃至集体殉道浪漫主义。",
+                "sources": [
+                  {
+                    "label": "SEP · Martin Heidegger §2.3",
+                    "url": "https://plato.stanford.edu/entries/heidegger/"
+                  },
+                  {
+                    "label": "Vittorio Klostermann · GA 2",
+                    "url": "https://www.klostermann.de/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
-          "id": "heidegger:work:origin-artwork",
-          "title": "艺术作品的本源",
-          "aliases": [],
-          "year": "1935–1936/1950",
+          "id": "heidegger:work:what-is-metaphysics",
+          "title": "什么是形而上学？",
+          "aliases": [
+            "Was ist Metaphysik?"
+          ],
+          "year": "1929",
           "maturity": "guided",
-          "description": "以梵高农鞋与希腊神庙为例，将艺术界定为“真理自行置入作品”，阐释世界敞开与大地自行锁闭之间的争执。",
+          "description": "1929 年继任胡塞尔弗莱堡大学教席时发表的震撼就职演说（后于 1943/1949 年增补后记与导言）。借“实证科学只研究存在者，此外‘别无他物’”的反讽切入，在深刻情绪“无聊”与“畏”中揭示使存在者整体得以显现的“无”（das Nichts）本身在“无化”（nichten），从而以“为什么竟然存在存在者，而不是一无所有？”重开形而上学追问；该文更因被卡尔纳普 1932 年论文选作“逻辑句法胡说八道”的头号靶子而成为欧陆与分析哲学百年分野的标志事件。",
+          "edition": "正文、1943 年《后记》与 1949 年《导言》；GA 9:103–122, 303–312, 365–383",
+          "source": "https://plato.stanford.edu/entries/heidegger/",
+          "catalog": "https://www.klostermann.de/",
           "readingNote": null,
           "sections": []
+        },
+        {
+          "id": "heidegger:work:origin-artwork",
+          "title": "艺术作品的本源",
+          "aliases": [
+            "Der Ursprung des Kunstwerkes"
+          ],
+          "year": "1935–1936/1950",
+          "maturity": "deep",
+          "description": "海德格尔转向时期最重要的美学—存在论名篇（1935–1936 年讲演，1950 年定稿收入《林中路》）。彻底绕开康德式主观鉴赏快感与模仿再现美学，通过拆解“物性”成见、凝视梵高画中农鞋与希腊神庙，论证伟大艺术是“存在者之真理自行置入作品”的历史性发生——在“世界”的澄明敞开与“大地”的自行锁闭之原始争执中建立起一个历史民族的真理尺度。",
+          "edition": "三节及 1956 年附录；GA 5:1–74（《林中路》）",
+          "source": "https://plato.stanford.edu/entries/heidegger/",
+          "catalog": "https://www.klostermann.de/",
+          "readingNote": {
+            "title": "全篇导读：为什么说“美学（Aesthetics）”本身恰恰是伟大艺术衰落与死亡的症状？",
+            "summary": "一旦艺术品被拆下来放进博物馆或豪宅里当成激发主观“审美体验（Erlebnis）”的精致消费物，它作为历史真理发生场所的生命便已死去。",
+            "location": "Der Ursprung des Kunstwerkes（GA 5:1–74）",
+            "closeReading": "全篇是《存在与时间》通往后期“真理作为去蔽（Aletheia）”的关键桥头堡：海德格尔借黑格尔《美学讲演录》“艺术就其最高使命而言对我们已成过去”的判词开场（GA 5:68），立志穿透主客对立的近代美学心理学——艺术既不是柏拉图所谓摹本的摹本，也不是天才向画布宣泄情感。相反，像希腊神庙、荷马史诗或《安提戈涅》这样的伟大作品，是在一个尚未有明确概念的混沌中首次“建立并切分”出一个历史共同体的神圣与凡俗、崇高与卑微的真理尺度。",
+            "sources": [
+              {
+                "label": "SEP · Martin Heidegger §3.2",
+                "url": "https://plato.stanford.edu/entries/heidegger/"
+              },
+              {
+                "label": "Vittorio Klostermann · GA 5 目录",
+                "url": "https://www.klostermann.de/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "heidegger:work:origin-artwork:sec:thing-work",
+              "kind": "chapter",
+              "name": "第 1–2 节·破除“物性”成见与梵高农鞋的去蔽",
+              "title": "《艺术作品的本源》第 1–2 节·破除“物性”成见与梵高农鞋的去蔽",
+              "location": "GA 5:1–25",
+              "text": "全篇以“艺术家与作品互为本源，而二者共同源自‘艺术’”的解释学循环破题（GA 5:1–2）。既想通过作品寻觅艺术本质，海德格尔便先拆穿历代哲学加在物理“物”（Ding）身上的三套僵化模板（GA 5:7–15）：（1）实体—偶性承载者；（2）感官杂多的统一体；（3）最具欺骗性的“质料—形式”（Stoff und Form）二分。他犀利揭露，把一切天地万物想成“质料被赋予形式”，实质上是以人类手工制造**用具**（如把皮革制成靴子）的粗暴逻辑强加于全体存在之上！转而细读梵高笔下一双磨损的农妇鞋（GA 5:18–21）：画中没有任何旁白或劳动场景，然而在厚重鞋底与敞开鞋口里，农妇踏过湿寒田埂的沉重步履、对面包稳妥与分娩死神的无声战栗竟豁然敞亮！正是艺术作品让人首次看见了平时默默藏在日常使用背后的**用具之可靠性**（Verlässlichkeit），证明艺术的本质绝非图像复制，而是“真理自行置入作品”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/heidegger/",
+              "readingNote": {
+                "title": "精读要点：夏皮罗的艺术史考证反击与德里达《归还（Restitutions）》的三方公案",
+                "summary": "艺术史家夏皮罗考据称梵高画的其实是艺术家自己的巴黎城里皮鞋而非农妇鞋；德里达介入拆解了二人争相把鞋子“归属某位主人”的形而上执念。",
+                "location": "GA 5:7–25（三大物论 7–15；梵高农鞋 18–21）",
+                "closeReading": "围绕这双“梵高农鞋”展开了一场 20 世纪最著名的哲学与艺术史跨界交锋：1）迈耶·夏皮罗（Meyer Schapiro，1968）引用梵高弟弟西奥通信与高更回忆，尖锐批评海德格尔不作艺术史实证就浪漫投射“土地—农妇神话”，其实那画的是梵高自己穿过的男鞋；2）德里达（《绘画中的真理·归还》，1978）则反过来借此调侃双方——夏皮罗忙着给画中无主散落的鞋子找回“市民作者本人”，海德格尔忙着找回“扎根大地的农妇”，其实恰恰证明那双既脱下又未成对的绘画残迹本身始终抗拒被任何主体占有！这反倒印证了海德格尔关于“艺术作品撕开日常习惯并保留大地缄默余留”的洞见。",
+                "sources": [
+                  {
+                    "label": "SEP · Martin Heidegger §3.2",
+                    "url": "https://plato.stanford.edu/entries/heidegger/"
+                  },
+                  {
+                    "label": "SEP · Hermeneutics",
+                    "url": "https://plato.stanford.edu/entries/hermeneutics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "heidegger:work:origin-artwork:sec:world-earth",
+              "kind": "chapter",
+              "name": "第 2–3 节·希腊神庙：世界敞开与大地的争执",
+              "title": "《艺术作品的本源》第 2–3 节·希腊神庙：世界敞开与大地的争执",
+              "location": "GA 5:25–74（重点 25–44, 58–74）",
+              "text": "为彻底摆脱“艺术模仿既有物体”的成见，海德格尔挑选根本不描摹任何对象的帕埃斯图姆希腊神庙（GA 5:27–30）：石头神庙静静矗立在岩石谷地，暴风雨撞击它的立柱，阳光照亮岩壁——非但不“模仿”，神庙反而首次把一个民族生与死、吉凶祸福、诸神庇佑与凡人劳作的整套意义格局确立起来。这一自行敞开的历史意义空间即是**世界**（Welt）；但同时，石材的沉重、色彩的幽深、金属的凛冽并没有像工具那样耗尽自己，而是在神庙托举中退缩回不可被科学分析穿透的自我封闭——这便是**大地**（Erde，试图砸碎石头称量或把颜色还原为光波频率，色彩即刻消逝！GA 5:32–33）。世界企图全面澄明敞开，大地则顽强隐匿自守，二者亲密又撕扯的**争执**（Streit）借作品“裂隙/构图”（Riss）定型，揭示出真理（aletheia）并非静态符合命题，而是“无蔽与双重遮蔽（拒绝与伪装）之间的原初搏斗”（GA 5:39–44），且本质上皆属诗意的开启（Dichtung，GA 5:59–62）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/heidegger/",
+              "readingNote": {
+                "title": "精读要点：从“真理即符合”向“真理即无蔽（Aletheia）与非真理的共在”的彻底翻转",
+                "summary": "“世界与大地”绝不是精神理念与死板物质的老二元论翻版；唯有在遮蔽背景的抵抗中，一切历史性历史意义的“澄明”（Lichtung）才站得住脚。",
+                "location": "GA 5:27–74（神庙 27–30；世界与大地 30–36；真理发生 37–50；诗意 58–66）",
+                "closeReading": "留意后期存在论两项极深微的转变：1）相比《存在与时间》还把“展开性”系于个别此在的决断，此刻的“澄明”（Lichtung）变成了比人类主观意愿更宏大的历史性“事件场域”（一个民族和时代正因为站进由神庙或诗开启的“林中空地”之内，才懂得分辨什么是神圣或卑琐）；2）“在真理的本质中也包含着非真理”（GA 5:41）：非真理不是人类算错账的逻辑失误，而是任何一种历史真理开启在照亮某些存在者面向的同时，必然把大地乃至其他可能开启方式排斥、遮蔽在幽暗之外的有限性宿命——这也直接预报了《技术的追问》对“座架”单一解蔽霸权的忧思。",
+                "sources": [
+                  {
+                    "label": "SEP · Martin Heidegger §3.1–3.2",
+                    "url": "https://plato.stanford.edu/entries/heidegger/"
+                  },
+                  {
+                    "label": "Vittorio Klostermann · GA 5",
+                    "url": "https://www.klostermann.de/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "heidegger:work:letter-on-humanism",
           "title": "关于人道主义的书信",
-          "aliases": [],
+          "aliases": [
+            "Brief über den Humanismus"
+          ],
           "year": "1947",
-          "maturity": "guided",
-          "description": "回应萨特的存在主义人道主义，阐明“语言是存在的家”“人是存在的看护者”，系统标定后期思想转向。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "海德格尔战后在遭到法国学界质询与萨特《存在主义是一种人道主义》风靡欧洲之际，写给法国哲学家让·博弗雷（Jean Beaufret）的纲领性长信（1946 年底作，1947 年刊印，后收《路标》）。全篇系统阐明自己为何拒绝“存在主义”与传统“人道主义”标签，正式公开阐释思想“转向”（Kehre）与“语言是存在的家”“人是存在的看护者”等后期核心命题。",
+          "edition": "1947 年伯尔尼单行本；GA 9:313–364（《路标》）",
+          "source": "https://plato.stanford.edu/entries/heidegger/",
+          "catalog": "https://www.klostermann.de/",
+          "readingNote": {
+            "title": "全篇导读：为什么说“存在主义”其实只是被倒立过来的柏拉图主义？",
+            "summary": "当萨特高喊“存在主义是人道主义”、人自由创造一切价值时，海德格尔却冷峻地看到这套豪言恰恰重演了近代主体性形而上学对存在本身的遗忘。",
+            "location": "Brief über den Humanismus（GA 9:313–364）",
+            "closeReading": "这封四万余字长信围绕让·博弗雷的三道追问展开，实则是海德格尔借回应法国战后存在主义热潮对自身前半生思想的系统自我定位：1）澄清《存在与时间》第三篇为何未能按原计划出版，公开解释何为不脱离存在追问的“转向”（GA 9:328）；2）批判萨特把拉丁传统 existentia 与 essentia 简单颠倒的哲学短视；3）在全篇尾声面对“不谈伦理学岂非纵容虚无主义？”的指责，借赫拉克利特残篇（ethos anthropoi daimon）重构“原初伦理学”——真正的思必须先于主客区分去守护人与存在之居所，比制定道德条规更紧迫。",
+            "sources": [
+              {
+                "label": "SEP · Martin Heidegger §3.1",
+                "url": "https://plato.stanford.edu/entries/heidegger/"
+              },
+              {
+                "label": "Vittorio Klostermann · GA 9 目录",
+                "url": "https://www.klostermann.de/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "heidegger:work:letter-on-humanism:sec:kehre-language",
+              "kind": "chapter",
+              "name": "书信前半·思想“转向”与“语言是存在的家”",
+              "title": "《关于人道主义的书信》书信前半·思想“转向”与“语言是存在的家”",
+              "location": "GA 9:313–338",
+              "text": "开篇即以震耳欲聋的警句颠覆“思只是生产理论知识”的成见：“思之所行（Handeln）绝非把理论套用于实践，而是让存在与人的本质发生关联——**语言是存在的家（Die Sprache ist das Haus des Seins），人就栖居在语言寓所之中，思想者与诗人是这座寓所的看护者**”（GA 9:313）。在随后剖析《存在与时间》停笔困境时，海德格尔系统界定何为**转向**（Kehre，GA 9:328）：绝不是放弃或推翻早年的存在问题，恰恰因为“把时间看作此在筹划的视域”仍然遗留了近代主体哲学的思维惯性，所以必须来一次根本逆转——不是人主动去“筹划”存在，而是被存在自身所“投掷”（Geworfenheit）并站在“存在之澄明”（Lichtung des Seins）当中去领受回应存在本身的遣送（Geschick）。因此《存在与时间》所说的“Ek-sistenz”（出位生存）必须彻底清洗一切生物心理学痕迹，重思为“站立在存在真理之中”（GA 9:323–326）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/heidegger/",
+              "readingNote": {
+                "title": "精读要点：“转向（Kehre）”是一分为二的“海德格尔 I vs 海德格尔 II”，还是同一条存在之路的倒转视向？",
+                "summary": "威廉·理查森提出著名的“Heidegger I / II”二分法，而海德格尔本人回应：唯有彻底走进早年“从存在出发思时间”的死胡同，才能真正触发后期转向。",
+                "location": "GA 9:313–338（“语言是存在的家” 313, 333；“转向” 328）",
+                "closeReading": "精读前半篇可理清当代海德格尔研究的两项大争辩：1）关于“语言是存在的家”，要警惕把它庸俗化为“语言建构世界相对主义”——海德格尔在这里严厉批判西方语言哲学和信息技术把语言降格成“传递主观观念信息的工具”（GA 9:317–318），强调人并不是先制造词典再说话，而是先被语言本身打开的澄明格局所招呼才成其为人；2）关于“转向”与 1933 年政治失足的时间重叠：诸多史家指出 1930 年代中期放弃“民族—此在英雄决断”固然包含哲学自我清理，却也有战后重塑“政治被动等待、唯听存在历史召命”自我开脱的复杂心理背景，须与《黑色笔记本》并置审视。",
+                "sources": [
+                  {
+                    "label": "SEP · Martin Heidegger §3.1",
+                    "url": "https://plato.stanford.edu/entries/heidegger/"
+                  },
+                  {
+                    "label": "SEP · Hermeneutics",
+                    "url": "https://plato.stanford.edu/entries/hermeneutics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "heidegger:work:letter-on-humanism:sec:shepherd-being",
+              "kind": "chapter",
+              "name": "书信后半·拒斥萨特存在主义与传统人道主义形而上学",
+              "title": "《关于人道主义的书信》书信后半·拒斥萨特存在主义与传统人道主义形而上学",
+              "location": "GA 9:338–364",
+              "text": "正面拆解让·博弗雷“如何赋予‘人道主义’一词以新意义？”的提问与萨特名言“存在先于本质”（l’existence précède l’essence）。海德格尔指出（GA 9:328–331）：无论是古罗马区分文雅与野蛮的 humanitas、基督教救赎人观、马克思主义解放人道主义还是萨特无神论存在主义，**一切既往人道主义的共同盲点皆在于它们全都在尚未追问“存在本身”之前就早已认定“人是理性动物（animal rationale）”这一形而上本质预设**！萨特以为把柏拉图“本质（蓝图）在存在之前”翻了个个儿变成“存在先于本质”，便逃出了传统形而上学——实则“颠倒过来的形而上命题依然还是一个形而上命题”（GA 9:328），依然受困于主客二分与主观意志制造价值的现代人类中心主义！由此海德格尔说出极高也极克制的判语：我不把人尊为居高临下衡量万物价值的“存在者的主宰”（Herr des Seienden），正因为我看重人更高贵无比的使命——**“人是存在的看护者（der Hirt des Seins）”**（GA 9:342），人因守望存在的澄明而获得比任何人类中心霸权更本源的尊严。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/heidegger/",
+              "readingNote": {
+                "title": "精读要点：从“反人道主义”到战后法国结构主义与环境伦理的思想余波",
+                "summary": "海德格尔并不是赞成“非人道”的野蛮残暴（GA 9:345–347），他反对的是把一切自然、真理与伦理价值全部压扁为人主观意志自封的“价值制造”。",
+                "location": "GA 9:321–364（批萨特 328–331；“看护者” 342；“价值批判” 349；“原初伦理” 354–356）",
+                "closeReading": "留意后半篇对近代哲学最彻底的三重颠覆：1）**对“价值”（Wert）一词的清算**（GA 9:349）：自洛采和尼采大谈“价值”起，任何事物（甚至上帝！）都被贬成了被人类主体评估、估价、赋予分数的对象，“宣布上帝是最高价值”反而正是对存在尊严最深沉的亵渎；2）**原初伦理学（ursprüngliche Ethik）**：海德格尔借赫拉克利特名言阐明“伦理（ethos）原指人的敞开栖居之所”，在没有思透人栖居于何处之前急着开列道德戒律毫无根基（但勒维纳斯日后尖锐反击：无视他人苦难面孔的“存在看护”，恰恰漏掉了伦理学最紧迫的道德义务！）；3）此信直接催生了福柯《词与物》“人之死”与德里达《人之终结》的反人类中心论浪潮。",
+                "sources": [
+                  {
+                    "label": "SEP · Martin Heidegger §3.1",
+                    "url": "https://plato.stanford.edu/entries/heidegger/"
+                  },
+                  {
+                    "label": "Vittorio Klostermann · GA 9",
+                    "url": "https://www.klostermann.de/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "heidegger:work:question-technology",
           "title": "技术的追问",
-          "aliases": [],
+          "aliases": [
+            "Die Frage nach der Technik"
+          ],
           "year": "1954",
           "maturity": "deep",
-          "description": "剖析现代技术如何作为一种促逼式的解蔽机制（座架）支配自然与人类自我理解，并借荷尔德林诗句思考“危险处亦生救渡”。",
-          "source": "https://sites.uci.edu/art12aw17/files/2017/01/Heidegger_TheQuestionConcerningTechnology.pdf",
-          "readingNote": null,
+          "description": "20 世纪技术哲学最重要且最具洞见的文献（源自 1949 年不来梅演讲《座架》，1953 年慕尼黑定稿演讲，1954 年收入《演讲与论文集》）。全篇穿透把技术仅仅看成“人类手头中性工具”的常识幻觉，从古希腊“产出解蔽”（poiesis）对比出当代技术作为一种霸权式“促逼解蔽”——**座架**（Gestell）的命运本质，同时指出极度危险中蕴藏着向思与诗意救渡翻转的可能。",
+          "edition": "GA 7:5–36（《演讲与论文集》）",
+          "source": "https://plato.stanford.edu/entries/technology/",
+          "catalog": "https://www.klostermann.de/",
+          "readingNote": {
+            "title": "全篇导读：为什么说“现代技术的本质绝非任何技术性的东西”？",
+            "summary": "不管我们热烈拥抱科技还是愤怒砸毁机器、呼吁伦理监管，只要我们还相信技术只是“受人控制的手段”，就早已成了座架支配下的盲目俘虏。",
+            "location": "Die Frage nach der Technik（GA 7:5–36）",
+            "closeReading": "全篇围绕“技术的本质（Wesen）”进行一场惊人的概念爆破：平时人们以为问技术本质就是回答“什么是机器、仪器、软件和工艺流程”——但正如树的本质本身并不一定是一棵具体树木，技术的本质也绝不是某个具体机器零件！海德格尔证明现代技术的本质是一种决定整个时代如何看待实在与人类自身的**解蔽方式**（Entbergen）：它甚至在近代物理学实验与工业蒸汽机发明之前就已经悄悄在西方笛卡尔主体性与莱布尼茨充足理由律中落定格局——把万物看作可量化、可预测、可随时待命提取的能量库。",
+            "sources": [
+              {
+                "label": "SEP · Philosophy of Technology §2–3",
+                "url": "https://plato.stanford.edu/entries/technology/"
+              },
+              {
+                "label": "SEP · Martin Heidegger §3.4",
+                "url": "https://plato.stanford.edu/entries/heidegger/"
+              }
+            ]
+          },
           "sections": [
+            {
+              "id": "heidegger:work:question-technology:sec:aletheia-poiesis",
+              "kind": "chapter",
+              "name": "前半篇·穿透“工具论定义”与古希腊产出解蔽",
+              "title": "《技术的追问》前半篇·穿透“工具论定义”与古希腊产出解蔽",
+              "location": "GA 7:5–17",
+              "text": "以破除“尽人皆知”的两条标准答案开篇（GA 7:7–9）：第一，技术是达成目的的**手段**（工具论定义）；第二，技术是**人类活动**（人类学定义）。海德格尔毫不否认此说“正确”（richtig，符合经验事实），却猛烈指出它远远未触及“真实”（wahr）：正因现代人深信技术是一套价值中立的手段、妄想“只要人善意地把技术握在手里就能驾驭它”，人在精神上反而被技术捆绑得最深！为此海德格尔回溯亚里士多德著名的“四因说”（质料、形式、目的、动力因）以追问何谓“引发带来”：制作一只祭祀用银爵（GA 7:10–13），银匠绝不是暴力征服白银的独裁造物主，而是引导尚未呈现的银爵进入澄明——即古希腊语的 **techne** 与 **poiesis**（产出，如同花朵自然绽放亦属产出）。故技术的原初本质并非制造器具的技艺，而是使隐蔽者步入无蔽的**解蔽**（Entbergen / aletheia）真理发生方式（GA 7:13–15）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/technology/",
+              "readingNote": {
+                "title": "精读要点：从“正确（Richtig）”到“真实（Wahr）”——为什么传统手工艺风车不同于现代火力发电厂？",
+                "summary": "古希腊工匠“协同（Verschulden）”质料顺应风水流势，而现代工业却迫使自然缴出不依时令、随时可储藏调用的能量。",
+                "location": "GA 7:5–17（工具论批判 7–9；四因与产出 9–13；技术即解蔽 13–17）",
+                "closeReading": "留意前半篇的精细概念过渡：1）一般读者常觉得“四因说”那段节奏太慢，其实这正是破除“现代工具论幻觉”的关键手术刀——因为我们习惯把“目的”和“手段”想象成“主人利用奴隶工具”，于是才错误地把亚里士多德的“致使原因（aitia）”当成现代物理学里的“撞击动力”，错失了四者共同“使某物到场”的礼让协同关系；2）古老的风车固然也利用风力转动磨盘，但它的叶片始终委身于风吹或不吹的自然节律，绝不会像现代水坝与核电站那样试图把整条大河的能量“装瓶储存”等待人类随叫随到——这就为下半篇“促逼解蔽”亮出了鲜明对比尺度。",
+                "sources": [
+                  {
+                    "label": "SEP · Philosophy of Technology §2",
+                    "url": "https://plato.stanford.edu/entries/technology/"
+                  },
+                  {
+                    "label": "SEP · Martin Heidegger §3.4",
+                    "url": "https://plato.stanford.edu/entries/heidegger/"
+                  }
+                ]
+              }
+            },
             {
               "id": "heidegger:work:question-technology:sec:gestell",
               "kind": "chapter",
-              "name": "座架与持存物",
-              "title": "《技术的追问》座架与持存物",
-              "location": "《演讲与论文集》",
-              "text": "区分古代技艺的顺应产出与现代技术的促逼订造：莱茵河被筑坝纳入电网而沦为“持存物”，人在座架的支配下也面临自我沦为可调度资源的危险。",
+              "name": "后半篇·促逼解蔽、“座架”持存物与危险救渡",
+              "title": "《技术的追问》后半篇·促逼解蔽、“座架”持存物与危险救渡",
+              "location": "GA 7:17–36",
+              "text": "正面界定现代技术的核心机制——不再是温和顺应的产出，而是强横逼索自然的**促逼**（Herausfordern，GA 7:15–19）：土地被机械化农化工厂榨取氮肥与矿脉，水电站横插在莱茵河上，将原本荷尔德林诗意流淌的大河强行压榨成发电涡轮机上可按千瓦时计价、并随时被风景旅游业打包售卖的“景观资源”（与传统跨河木桥形成惊心对照！）。一切被促逼解蔽之物均失去了自身作为独立“对象”（Gegenstand）的尊严，通通坍缩为等待盘点、调度、优化的**持存物**（Bestand）——甚至连人类自身也沦为“人力资源”或被算力统计的客户群（GA 7:18–20）。海德格尔把这种将人也裹挟其中、强迫一切只能按订造方式显现的命运总集称作**座架**（Gestell，GA 7:20–24）。它之所以成为“最高的危险”（das höchste Gefahr，GA 7:27–28），不仅因为核武生态危机，更因为人以为自己到处遇见的都是“自己制造的工具”，从而彻底封死了倾听其他一切真理显现（诗、艺术、敬畏）的退路。然而全篇末段引用荷尔德林诗句扭出幽深希望：**“但哪里有危险，哪里也生长着救渡。”**（GA 7:29–36）",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/technology/",
+              "readingNote": {
+                "title": "精读要点：“救渡”绝不是砸机器退回田园，而是看穿座架本身的“恩赐/历史遣送”两面性",
+                "summary": "为什么海德格尔一方面把座架视为现代最大危险，另一方面却又说唯有凝视座架的本质本身才孕育着救渡的曙光？",
+                "location": "GA 7:17–36（持存物 17–20；座架 20–24；危险与救渡 27–36）",
+                "closeReading": "精读下半篇务必弄清这三层深微辩证：1）**科学 vs 技术的先后颠倒**（GA 7:22–23）：常识总以为先有纯洁的牛顿/量子理论物理学，后来才“应用”成工业技术；海德格尔颠覆指出，近代实验物理学从一开始就已经把自然先验设定为“必须按数学因果方程向仪器交代报告的可计算能量系统”，因此本质上是“座架”已经在催生现代物理！2）**“救渡”（das Rettende）之谜**：如果技术只是单纯邪恶怪物，人就只需躲进深山；恰恰因为座架本身也仍然属于“存在向人说话并赋予人澄明参与权（Gewährendes）”的历史遣送方式之一，人一旦不再沉醉于控制欲而清醒“沉思默想”（Besinnung），就可能在极度算计的虚无裂隙中重返古希腊 *poiesis* 式的诗意守护（如后来的“泰然任之” Gelassenheit）；3）当代批判理论（如马尔库塞、芬伯格）批评此说过度本体论化而忽视资本主义利润制度对技术设计的具体政治塑造。",
+                "sources": [
+                  {
+                    "label": "SEP · Martin Heidegger §3.4",
+                    "url": "https://plato.stanford.edu/entries/heidegger/"
+                  },
+                  {
+                    "label": "SEP · Philosophy of Technology §2–3",
+                    "url": "https://plato.stanford.edu/entries/technology/"
+                  }
+                ]
+              }
             }
           ]
         }
@@ -8011,122 +8806,571 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "mind",
       "maturity": "deep",
-      "summary": "现象学运动创始人。从批判心理主义起步，胡塞尔提出“回到事情本身”，通过现象学悬搁、本质直观与先验主体性分析，试图为一切科学奠定严格无前提的哲学基础，并在晚期转向“生活世界”的历史危机。",
+      "summary": "现象学运动的奠基人与 20 世纪欧陆哲学总源头。面对自然主义与心理主义对理性客观性的瓦解，胡塞尔受布伦塔诺与弗雷格促动，在《逻辑研究》中借反心理主义和意向性分析开创本质现象学；继而经《观念I》的悬搁与先验还原转入“先验现象学”，剖析意向行为与意向相关项（noema）的构造关联，在《笛卡尔式的沉思》直面他我与主体间性难题，最终于《危机》中揭露近代科学数学化对前科学“生活世界”的遗忘。",
+      "scopeNote": "早期（哈勒时期，1891–1901）受师承布伦塔诺的描述心理学及弗雷格 1894 年对《算术哲学》书评的影响，从心理主义脱身并在《逻辑研究》（1900–1901）确立纯粹逻辑与意向性；中期（哥廷根时期，1901–1916）经 1907 年《现象学的观念》转向先验观念论，《观念I》（1913）确立悬搁与意向相关项，而《观念II–III》生前未刊（手稿深刻塑造了梅洛-庞蒂）；晚期（弗莱堡时期，1916–1938）发展出发生现象学与主动/被动综合，并在 1929 年巴黎演讲基础上写成《笛卡尔式的沉思》（1931 年法译本先行出版，德文原版 1950 年收入 Hua I）；《内时间意识现象学》（1928）系由海德格尔与埃迪特·施泰因据其 1905–1910 年讲稿编订；《危机》第 1–2 部 1936 年刊于贝尔格莱德，第 3 部与大量草稿则在胡塞尔逝世后由范·布雷达抢救至鲁汶胡塞尔档案馆，并于 1954 年整理刊出。",
       "source": "https://plato.stanford.edu/entries/husserl/",
+      "additionalSources": [
+        {
+          "label": "SEP · Phenomenology",
+          "url": "https://plato.stanford.edu/entries/phenomenology/"
+        },
+        {
+          "label": "SEP · Intentionality",
+          "url": "https://plato.stanford.edu/entries/intentionality/"
+        },
+        {
+          "label": "SEP · Temporal Consciousness",
+          "url": "https://plato.stanford.edu/entries/consciousness-temporal/"
+        },
+        {
+          "label": "SEP · Other Minds",
+          "url": "https://plato.stanford.edu/entries/other-minds/"
+        }
+      ],
+      "corpus": {
+        "note": "国际学界统一以鲁汶胡塞尔档案馆主持编纂、Nijhoff/Kluwer/Springer 出版的《胡塞尔全集》（Husserliana: Edmund Husserl Gesammelte Werke，简称 Hua）卷号与原版页码、节号引证：Hua I 收《笛卡尔式的沉思》（含《巴黎讲演》），Hua II 收《现象学的观念》（1907），Hua III/1–2 收《纯粹现象学与现象学哲学的观念·第一卷》（《观念I》，1913，含原版页码与胡塞尔手批增补），Hua IV–V 收《观念II–III》，Hua VI 收《欧洲科学的危机与超越论的现象学》（1936/1954），Hua X 收《内时间意识现象学》（1905/1928），Hua XVIII 收《逻辑研究》第一卷《纯粹逻辑学导论》，Hua XIX/1–2 收《逻辑研究》第二卷六篇研究。中文通行倪梁康、张宪、李幼蒸、王炳文等译本。",
+        "references": [
+          {
+            "label": "SEP · Edmund Husserl 主条目",
+            "url": "https://plato.stanford.edu/entries/husserl/"
+          },
+          {
+            "label": "Springer · Husserliana 批判全集目录（Series 6061）",
+            "url": "https://link.springer.com/series/6061"
+          }
+        ]
+      },
+      "keywords": [
+        "意向性",
+        "现象学悬搁",
+        "意向相关项",
+        "主体间性",
+        "生活世界"
+      ],
       "featuredWorkTitles": [
         "逻辑研究",
         "纯粹现象学通论",
+        "笛卡尔式的沉思",
         "欧洲科学的危机与超越论的现象学"
       ],
       "themes": [
         {
           "id": "husserl:theme:anti-psychologism",
-          "title": "反心理主义与意识意向性",
-          "guide": "逻辑规律的客观有效性不能还原为经验心理过程；一切意识都是“关于某物的意识”，意向行为（noesis）与意向对象（noema）构成意义显现的基本结构。",
+          "title": "反心理主义、观念意义与范畴直观",
+          "guide": "彻底驳斥将逻辑公理归结为人类大脑经验联想规律的心理主义，证明逻辑规律属非时空、理想自足的观念存在；进而在对布伦塔诺意向性的改造中，区分体验中的实项（reell）感性材料与立义赋义的意向行动，并以“范畴直观”阐明“是”“与”“全体”等逻辑形式本身亦可在奠基性直观中获得明证充实。",
           "workIds": [
-            "husserl:work:logical-investigations",
-            "husserl:work:ideas-i"
+            "husserl:work:logical-investigations"
           ]
         },
         {
           "id": "husserl:theme:epoche",
-          "title": "现象学悬搁与先验还原",
-          "guide": "把自然态度中对外部世界存在的素朴预设“放入括号”，使目光转向世界如何在纯粹先验意识中被构造、被给予和被明证地直观。",
+          "title": "现象学悬搁、先验还原与意向相关项",
+          "guide": "针对日常经验与实证科学不加审视便默许世界自在实存的“自然态度总命题”，胡塞尔主张悬搁（epoché）存在设定而非陷入笛卡尔式怀疑否定，由此打开作为纯粹意义发生场所的先验意识领域；在意向结构中严格区分主观体验侧的“意向行为”（noesis）与超越实项而作为意义核心显现的“意向相关项”（noema）。",
           "workIds": [
-            "husserl:work:ideas-i",
+            "husserl:work:ideas-i"
+          ]
+        },
+        {
+          "id": "husserl:theme:intersubjectivity",
+          "title": "内时间意识、发生构造与他我主体间性",
+          "guide": "从静态横截面分析深入时间意识的“原印象—滞留—前摄”活生生流动，追问自我如何通过被动与主动综合积淀出“习性”并构成自身同一性；直面先验还原引发的最尖锐指责——独我论困境，在第五沉思尝试借助本己域还原、身体结对联结与类比共现，从先验自我内构造出他人（alter ego）与共同客观世界。",
+          "workIds": [
+            "husserl:work:internal-time",
             "husserl:work:cartesian-meditations"
           ]
         },
         {
           "id": "husserl:theme:lifeworld",
-          "title": "时间意识、主体间性与生活世界",
-          "guide": "通过内时间意识分析揭示滞留、原印象与前摄的综合；晚期诊断现代自然科学遗忘了自身扎根的前科学“生活世界”，由此造成欧洲理性的意义危机。",
+          "title": "伽利略自然数学化、生活世界与主体性悖论",
+          "guide": "晚年诊断近代欧洲文明与实证科学的深层危机：实证主义截断了理性对人生价值问题的追问，而自伽利略起物理学更将可测量的数学几何模型替换掉前科学直观经验中的日常“生活世界”（Lebenswelt）。由此胡塞尔借生活世界开辟通往先验还原的新路径，并直面人“既是世界中的客体又是构造世界的主体”之终极悖论。",
           "workIds": [
-            "husserl:work:cartesian-meditations",
             "husserl:work:crisis"
           ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "husserl:theme:anti-psychologism",
+          "to": "husserl:theme:epoche",
+          "label": "先验推进",
+          "note": "《逻辑研究》虽确立了观念意义与意向性，却仍带有描述心理学的暧昧余留；《观念I》借悬搁与先验还原彻底清理自然主义立场，转向纯粹构造意识。"
+        },
+        {
+          "from": "husserl:theme:epoche",
+          "to": "husserl:theme:intersubjectivity",
+          "label": "发生深化",
+          "note": "静态的意向行为—相关项结构一旦追问自我习惯与客观世界如何历史生成，便必须下潜至时间综合，并破解先验自我能否通达他人的独我论拷问。"
+        },
+        {
+          "from": "husserl:theme:intersubjectivity",
+          "to": "husserl:theme:lifeworld",
+          "label": "历史拓展",
+          "note": "第五沉思的先验单子共同体在晚期进一步具象化为跨代沉淀语言、实践与日常知觉的前科学历史总视域——生活世界。"
+        },
+        {
+          "from": "husserl:theme:anti-psychologism",
+          "to": "husserl:theme:lifeworld",
+          "label": "地基回溯",
+          "note": "早年反对把纯粹逻辑还原为实证心理规律，晚年则进一步追问连形式数学与精确自然规律自身也必须向其直观源头即生活世界回溯奠基。"
         }
       ],
       "works": [
         {
           "id": "husserl:work:logical-investigations",
           "title": "逻辑研究",
-          "aliases": [],
+          "aliases": [
+            "Logische Untersuchungen"
+          ],
           "year": "1900–1901",
-          "maturity": "guided",
-          "description": "现象学的突破之作。第一卷彻底驳斥将逻辑归结为心理规律的心理主义，第二卷通过六篇研究系统展开意义、意向性与范畴直观分析。",
-          "catalog": "https://plato.stanford.edu/entries/husserl/",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "现象学运动的开山巨著（1913 年第 2 版作重要修订）。第一卷《纯粹逻辑学导论》彻底摧毁 19 世纪盛行的心理主义；第二卷六篇研究依次剖析表达与意义、共相与个别、整体与部分、纯语法、意向体验结构以及认识充实与“范畴直观”，奠定“回到事情本身”的描述现象学方法。",
+          "edition": "两卷（导论 + 六篇研究）；Hua XVIII, Hua XIX/1–2",
+          "source": "https://plato.stanford.edu/entries/husserl/",
+          "catalog": "https://link.springer.com/series/6061",
+          "readingNote": {
+            "title": "全书导读：反心理主义之后，为何仍要返回“意识体验”？",
+            "summary": "许多读者困惑：《逻辑研究》第一卷猛批把逻辑归入心理学，为何第二卷又重新大谈意识体验？胡塞尔正是要借意向性区分开经验心理因果与纯粹意义关联。",
+            "location": "Logische Untersuchungen, Prolegomena & Untersuchungen I–VI（Hua XVIII, XIX/1–2）",
+            "closeReading": "全书在两卷之间存在常被误解的张力：第一卷《导论》受弗雷格与波尔查诺启发，确立逻辑命题（如矛盾律）是绝对客观、非时空的观念（ideal）规律，绝非大脑神经反应的经验通则；然而，这些客观观念规律究竟如何在有限人类认识中被把握、被明证？若拒绝退回康德式先验建构主义又不想重陷经验心理学，就必须发明一门不依赖自然科学因果假设的“现象学”（在初版尚慎称“描述心理学”，二版则明确改写为纯本质科学）。第五与第六研究借此成为日后《观念I》及海德格尔《存在与时间》的共同起跳板。",
+            "sources": [
+              {
+                "label": "SEP · Edmund Husserl §2–3",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              },
+              {
+                "label": "Springer · Husserliana Series",
+                "url": "https://link.springer.com/series/6061"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "husserl:work:logical-investigations:sec:prolegomena",
+              "kind": "volume",
+              "name": "第一卷纯粹逻辑学导论·反心理主义论证",
+              "title": "《逻辑研究》第一卷纯粹逻辑学导论·反心理主义论证",
+              "location": "LU I, Prolegomena §§17–51（重点 §§17–39）；Hua XVIII:60–194",
+              "text": "19 世纪末穆勒、西格瓦特等经验论逻辑学家宣称逻辑只是研究“人类实际如何正确思维”的应用心理学分支。胡塞尔在《导论》第 4–7 章发动三步致命反击：（1）心理定律皆属模糊、概然且依赖经验归纳的因果通则，而逻辑法则（如“p 与非 p 不可同真”）具有先天的、毫无例外的精确必然性，绝不可能从概然事实中推导出严格必然（§§21–24）；（2）一旦把逻辑真理性挂靠在“智人这一生物物种的脑神经构造”上，即等价于自毁的相对主义（“种属相对主义”）——这意味着“人类大脑演化改变，矛盾律便成假”，而此断言本身却又要求读者把它当作普遍绝对真理接受（§§32–36）；（3）最深错误在于混淆了“实际发生的心理判断行为”（在时间中生灭）与该行为所指向的“观念命题内容”（如毕达哥拉斯定理永远唯一自同）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/husserl/",
+              "readingNote": {
+                "title": "精读要点：弗雷格 1894 年书评的推动与胡—弗二人对“观念性”的分歧",
+                "summary": "1894 年弗雷格狠批胡塞尔早期《算术哲学》混同了数与表象活动；胡塞尔在《导论》吸纳反心理主义，却与弗雷格在“意义如何通达”上分道扬镳。",
+                "location": "Hua XVIII §§17–40, §62–72（规范科学 vs 理论纯粹逻辑）",
+                "closeReading": "对照弗雷格与胡塞尔，能清晰定位现象学的独特边界：1）《导论》不仅反驳了把逻辑等同于描述心理学，还破除了“把逻辑看成纯粹指导思维的技术规范学科”的浅见（§§11–16），指出一切规范“应当如此推理”皆以纯理论的观念真理性关系为前提；2）弗雷格反心理主义后便止步于“第三领域”的客观思想，将主体把握思想的过程一概踢回心理学；胡塞尔却敏锐追问：倘若逻辑真理在彼岸高悬，认识主体究竟凭什么结构才能在有限直观中与之相遇？这正是第二卷六篇研究非写不可的哲学理由。",
+                "sources": [
+                  {
+                    "label": "SEP · Edmund Husserl §2",
+                    "url": "https://plato.stanford.edu/entries/husserl/"
+                  },
+                  {
+                    "label": "SEP · Phenomenology",
+                    "url": "https://plato.stanford.edu/entries/phenomenology/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "husserl:work:logical-investigations:sec:first-fifth",
+              "kind": "chapter",
+              "name": "第一与第五研究·指号/表达与意向性结构重构",
+              "title": "《逻辑研究》第一与第五研究·指号/表达与意向性结构重构",
+              "location": "LU II, Inv. I §§1–15（Hua XIX/1:30–59）；Inv. V §§9–21（Hua XIX/1:377–440）",
+              "text": "第一研究从符号现象学破局，严格剥离“指号”（Anzeichen，如烟指火、面部表情向听者“告知”说话人心理状态，其本身并不携带理想概念意义）与“表达”（Ausdruck，借“赋义行动”指涉理想同一意义的语言符号）；胡塞尔甚至举出“孤独心灵的独白”（§8）为例，宣称在此处无需向他人告知心理，纯粹意义的当下在场依然成立。第五研究正面接过并彻底改造布伦塔诺的“意向性”（Intentionalität）：首先批判“对象内存在意识之中”这一易致箱子隐喻的误导——我思念木星或半人马时，并不在脑子里另造一个微缩的心理木星副本（§11）；继而指出并非所有体验都是意向行动（纯感觉材料如痛感本身是非意向质料），而每一个真正的意向体验均由“立义”（Auffassung）将“质”（肯定、怀疑、愿望）与“质料”（确定指向何物及以何种方式规定之）统合而成（§§20–21）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/intentionality/",
+              "readingNote": {
+                "title": "精读要点：从“孤独心灵独白”到德里达《声音与现象》的解构突破口",
+                "summary": "胡塞尔试图在 Inv. I §8 把纯粹观念意义从外在指号与交往中介中提纯出来，恰恰成了半世纪后德里达拆解“在场形而上学”的精确靶心。",
+                "location": "Hua XIX/1, Inv. I §§1–10; Inv. V §§9–21",
+                "closeReading": "精读这两篇研究务必同时盯紧“意向性非箱子模型”与“符号分裂”两大枢纽：1）第五研究驳斥“表象论”（即认为人先感知心内图像再推论外物）：看见一棵树时，意向对象就是世界中的那棵树本身，而非心内照片——幻觉与真知的区别只在直观是否充实一致，而不在有无一个“内图像”（§11 附录）；2）然而在第一研究中，胡塞尔为了保卫不受实证交流污染的纯意义，不得不假设说话者在内心独白中能瞬间直接拥有完全在场的意义而无需指号中介；德里达在《声音与现象》中敏锐抓住此点结合《内时间意识》，论证哪怕最私密的“自我对自我说话”也必须跨越时间差延与可重复符号结构。",
+                "sources": [
+                  {
+                    "label": "SEP · Intentionality §3–4",
+                    "url": "https://plato.stanford.edu/entries/intentionality/"
+                  },
+                  {
+                    "label": "SEP · Edmund Husserl §3",
+                    "url": "https://plato.stanford.edu/entries/husserl/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "husserl:work:logical-investigations:sec:sixth-categorial",
+              "kind": "chapter",
+              "name": "第六研究·认识充实、明证性与“范畴直观”",
+              "title": "《逻辑研究》第六研究·认识充实、明证性与“范畴直观”",
+              "location": "LU II, Inv. VI §§1–48（重点 §§8–14, §§40–48）；Hua XIX/2:566–685",
+              "text": "第六研究把语言意义问题推进为现象学认识论与真理论。胡塞尔从“空洞的符号意向”（只理解词句“门外有雪松”）与“直观的充实”（Erfüllung，亲眼走到门外看见雪松）之动态关系入手，将“真理”现象学地刻画为意义意向与直观被给予性之间的“相合一致”（Deckung）体验，而其最高完满形式即是“明证性”（Evidenz，§§36–39）。全篇最富哲学爆发力的发明位于第 2 编“感性与知性”中的**范畴直观**（kategoriale Anschauung，§§40–48）：当我们判断“这张纸是白色的”时，感官眼睛能直接看到“白”与“纸”，却绝不可能在空间中找到一个对应“是”（Sein）、“与”、“或”、“全体”的感官斑点！然而这些逻辑范畴也并非康德式纯主观强加的框架——胡塞尔证明，立足于感性直观奠基之上，意识能实行高阶综合行动，从而使“纸是白的”这一**事态**（Sachverhalt）自身亲身直观地显现出来。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/husserl/",
+              "readingNote": {
+                "title": "精读要点：为什么年轻海德格尔把第六研究“范畴直观”称为《存在与时间》的救命启示？",
+                "summary": "第六研究打破了经验论“唯感官材料方可视作被给予”的教条，让“存在（is）”本身成为可被现象学直观的现象。",
+                "location": "Hua XIX/2, Inv. VI §§36–48（“范畴直观” §§40–48）",
+                "closeReading": "在 1925 年《时间概念史导论》及晚年《哲学的终结与思的任务》中，海德格尔反复坦言《第六研究》如何震撼了他：1）传统经验论认定一切不可眼见耳闻的系词“是”或关系词皆属主观抽象加工，康德也只敢将“存在”视作知性主观综合范畴；2）胡塞尔却借助“奠基性直观”论证，“是”（存在）虽非感性实项物，却是实实在在可在事态中被直观充实显现的结构；3）海德格尔由此看到突破亚里士多德以来将“存在”等同于感官“现成物”的可能——虽然他紧接着批判胡塞尔仍把“范畴直观”局限在纯理论判断领域而未追问“此在在世”的源始存在领会。",
+                "sources": [
+                  {
+                    "label": "SEP · Edmund Husserl §3.3",
+                    "url": "https://plato.stanford.edu/entries/husserl/"
+                  },
+                  {
+                    "label": "SEP · Phenomenology",
+                    "url": "https://plato.stanford.edu/entries/phenomenology/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "husserl:work:ideas-i",
           "title": "纯粹现象学通论",
           "aliases": [
             "纯粹现象学和现象学哲学的观念·第一卷",
-            "观念I"
+            "观念I",
+            "Ideen I"
           ],
           "year": "1913",
           "maturity": "deep",
-          "description": "标志胡塞尔转向先验现象学的纲领文献，系统界定自然态度、现象学悬搁（epoché）、本质还原与意向相关性。",
-          "readingNote": null,
+          "description": "标志胡塞尔由早期本质描述转向“先验现象学”的纲领巨著。全书四编首先确立“一切原则之原则”（以原初自明给予的直观为最终合法源泉），继而通过悬搁自然态度与现象学还原开辟先验意识领域，最终借“意向行为—意向相关项”精密图谱重建客观理性的构成结构。",
+          "edition": "四编 §§1–153；Hua III/1（依 1913 年初版原页码编注）",
+          "source": "https://plato.stanford.edu/entries/husserl/",
+          "catalog": "https://link.springer.com/series/6061",
+          "readingNote": {
+            "title": "全书导读：从“本质科学”迈向“先验观念论”的惊险跃迁",
+            "summary": "《观念I》以著名的第 24 节“一切原则之原则”立下现象学宪法，同时借第 49 节“世界毁灭”实验引发早期现象学派内部分裂。",
+            "location": "Ideen I, §§1–153（Hua III/1）",
+            "closeReading": "读懂《观念I》要同时把握两条主线：1）第 1 编区隔“事实科学”与“本质科学”（通过自由想象变更抽取不变本质 eidos），并在 §24 宣告不从任何空洞理论偏见出发，一切在原初直观中亲身给予之物皆应照其所给予者如实接受；2）第 2–3 编则在激进推进悬搁后，把纯粹意识宣告为“绝对存在”，把物理外物宣告为仅通过侧面投影显现的“相对存在”（§49）——这使普凡德尔、赖纳赫、英加登等早期慕尼黑—哥廷根实在论弟子痛心拒斥胡塞尔“退回康德—笛卡尔观念论”，却直接开启了现象学与 20 世纪心智哲学对 noema 本质的百年争辩。",
+            "sources": [
+              {
+                "label": "SEP · Edmund Husserl §4–5",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              },
+              {
+                "label": "SEP · Phenomenology §2–3",
+                "url": "https://plato.stanford.edu/entries/phenomenology/"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "husserl:work:ideas-i:sec:natural-attitude",
               "kind": "chapter",
-              "name": "自然态度与现象学悬搁",
-              "title": "《纯粹现象学通论》自然态度与现象学悬搁",
-              "location": "第2编第1–2章 §§27–32",
-              "text": "胡塞尔说明日常与实证科学都默认世界自在地现成存在；现象学并不否定世界，而是悬搁这一存在设定，使我们得以纯粹考察世界作为意义显现的方式。",
+              "name": "第 2 编第 1–2 章·自然态度总命题与现象学悬搁",
+              "title": "《纯粹现象学通论》第 2 编第 1–2 章·自然态度总命题与现象学悬搁",
+              "location": "Ideen I §§27–32；Hua III/1:56–66",
+              "text": "开宗明义刻画日常人乃至一切自然与社会科学家共同栖身的**自然态度**（natürliche Einstellung，§§27–30）：我们并非先在心里盘算一条哲学公理，而是始终在一种未明言的“总设定”（Generalthesis）中生活——即默认周围时空世界连同他人、工具与自身肉体都自在地、独立于意识之外现成实存着（哪怕某个局部出现幻觉，总体世界的实在底盘仍被毫无疑问地预设）。针对这一顽强朴素预设，胡塞尔在 §§31–32 提出划时代的**现象学悬搁**（epoché）：不同于笛卡尔式“假定一切感官世界或许是恶魔编造的幻象”的普遍怀疑（怀疑实质上把肯定命题倒换为否定或悬疑命题），悬搁决不否定也不怀疑世界的存在，而是将其“放入括号”（Einklammerung）、“中止执行”（außer Aktion setzen）——世界依旧一模一样地在眼前呈现，唯独我们不再盲目沿用它的存在设定，从而把视线从被设定的对象逆转回“世界作为意义向我显现的纯粹方式”。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/phenomenology/",
+              "readingNote": {
+                "title": "精读要点：为什么说“放入括号”既不是怀疑论否定，也不是关闭外部世界的内心内省？",
+                "summary": "初学者最常把 epoché 误读成“闭上眼睛只看自己大脑里的主观想法”；恰恰相反，现象学悬搁保留了全部“作为被经验现象的世界”。",
+                "location": "Ideen I §§27–32（Hua III/1:56–66）",
+                "closeReading": "留意第 31–32 节与实证心理学及怀疑论的精确切割：1）经验心理学仍然站在自然态度内部（把意识当成大脑神经网络里产生的一个物理—心理局部事实），因此注定犯把先验构造前提当成自然产物来解释的循环谬误；2）悬搁并不是把外部世界扔掉，而是将“树是客观实在物质”这一自然设定悬置为“被知觉到的树（就其显现而言）”，使原本隐藏在对象背后默默运作的意识构造关联首次进入视野；3）正因梅洛-庞蒂日后看到悬搁永远无法一劳永逸“彻底”切断我们与世界的前反思纽带，才会在《知觉现象学》序言留下一代名言：“彻底还原的最大教训恰在于彻底还原的不可能性。”",
+                "sources": [
+                  {
+                    "label": "SEP · Phenomenology §3",
+                    "url": "https://plato.stanford.edu/entries/phenomenology/"
+                  },
+                  {
+                    "label": "SEP · Edmund Husserl §4",
+                    "url": "https://plato.stanford.edu/entries/husserl/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "husserl:work:ideas-i:sec:transcendental-reduction",
+              "kind": "chapter",
+              "name": "第 2 编第 3–4 章·意识绝对性与“世界毁灭”实验",
+              "title": "《纯粹现象学通论》第 2 编第 3–4 章·意识绝对性与“世界毁灭”实验",
+              "location": "Ideen I §§46–55（重点 §§46, 49, 55）；Hua III/1:96–121",
+              "text": "经由悬搁打开纯粹体验之流后，第 3–4 章揭示两种根本存在方式的非对称裂隙（§§42–46）：一切空间物理**超越物**永远只能通过无穷尽、单面片断的**侧显**（Abschattungen，比如绕着桌子只能逐面看到不断变化的梯形投影）被给予，因而任何外物存在经验在逻辑上都始终保有“后续突然崩解、暴露为错觉”的偶然可撤销性；相反，**内在体验**本身并不通过侧显呈现，对反思中的当下体验流的感知具有不可置疑的绝对被给予性（§46）。胡塞尔据此在第 49 节设计了极富震撼力的“世界毁灭”（Weltvernichtung）思想实验：设想感性体验秩序彻底瓦解成一片互不协调的混沌杂乱，以至于再也无法统合出一个连贯客观物体世界——此时“空间物质世界”便化为乌有，而**纯粹意识却仍作为“现象学剩余”独立自存**（“意识不依赖任何物而存在，物却仅仅作为在意识中显现的相关项而具有相对存在”，§§49, 55）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/husserl/",
+              "readingNote": {
+                "title": "精读要点：第 49 节真的把外部物理世界变成了纯精神幻觉吗？——形而上观念论 vs 构造关联争论",
+                "summary": "“世界毁灭”向来被视为胡塞尔转向彻底先验观念论的铁证，但当代研究争论他主张的是“心灵创造宇宙”还是“存在意义依赖意识显现结构”。",
+                "location": "Ideen I §§41–55（重点 §§44, 46, 49, 55；Hua III/1:84–121）",
+                "closeReading": "精读第 49 节必须紧盯现代胡塞尔学界的两大诠释交锋：1）传统形而上实在论批评者（如早年哥廷根学派与萨特在《存在与虚无》导论）猛烈抗议：把客观物质存在贬低为“仅为意识而在的相对意义统一体”，无异于复辟贝克莱式主观唯心论，取消了世界“自在”的抗拒重量；2）扎哈维（Zahavi）与德拉蒙德（Drummond）等当代学者则提醒读全 §49–55 上下文：胡塞尔特意在 §55 澄清“世界不是存在于意识‘里面’的零件”，他强调的是存在者之**意义与可理解性（Sinnhaftigkeit）**必须在意向性关联中兑现（脱离一切可能经验主体的“绝对无相关性自在之物”概念本身即是空洞背理的）。",
+                "sources": [
+                  {
+                    "label": "SEP · Edmund Husserl §4–5",
+                    "url": "https://plato.stanford.edu/entries/husserl/"
+                  },
+                  {
+                    "label": "SEP · Intentionality",
+                    "url": "https://plato.stanford.edu/entries/intentionality/"
+                  }
+                ]
+              }
             },
             {
               "id": "husserl:work:ideas-i:sec:noesis-noema",
               "kind": "chapter",
-              "name": "意向行为与意向对象",
-              "title": "《纯粹现象学通论》意向行为与意向对象",
-              "location": "第3编第3章 §§87–96",
-              "text": "区分实项的意识体验流（意向行为）与在体验中呈现的意义核心（意向对象），说明感知、回忆与判断如何在不同模式下构造同一对象。",
+              "name": "第 3 编第 3–4 章·意向行为、意向相关项与“可规定之 X”",
+              "title": "《纯粹现象学通论》第 3 编第 3–4 章·意向行为、意向相关项与“可规定之 X”",
+              "location": "Ideen I §§87–97, §§128–131；Hua III/1:200–229, 295–303",
+              "text": "第 3 编展开精密的意识微观解剖学。首先严格区分属于时间流内部、实际发生的**实项**（reell）成分与超出实项体验流的**非实项**（irreell）对应端：前者包括粗糙的非意向感性材料（“质素” Hyle，如未加统整的色块声响）以及赋予意义与立义统觉的**意向行为**（Noesis，如正在看、回忆、质疑或期盼）；后者则是与之严格相对应的**意向相关项**（Noema），即“作为被意指之物本身”（如“正在花园中被欢喜凝望的盛开苹果树”）。第 89 节留下精彩区分：花园里那棵真实的自然苹果树可以着火烧成灰烬，但知觉中的“苹果树之意向相关项意义”既不能燃烧，也没有任何物理化学属性，却是无数次不同角度、不同主体重新感知同一棵树时共同保持不变的观念核心！第 128–131 节进一步剥开 Noema 内部双层结构：围绕具体不断变幻的谓词属性，核心深处稳坐着一个抽空一切谓词却承担统一指涉的纯身份极——**可规定之 X**（das bestimmbare X）。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/husserl/",
+              "readingNote": {
+                "title": "精读要点：当代分析哲学与现象学围绕 Noema 的世纪之战——弗雷格“涵义”说 vs 实在论对象说",
+                "summary": "Noema 究竟是一个介于意识和世界树之间、类似弗雷格“涵义”（Sinn）的抽象中介，还是就是被悬搁视角下那棵现实世界之树本身？",
+                "location": "Ideen I §§88–90, §97, §§128–135（Hua III/1:202–228, 295–311）",
+                "closeReading": "关于 Noema 的三大解释学派堪称 20 世纪现象学史最具技术含量的争论：1）**“西海岸 / 加州学派”**（Føllesdal 1969 开创，Dreyfus, McIntyre, Smith 推进）：援引未刊手稿与第 131 节将 Noema 等同于弗雷格式的“涵义（Sinn）”或抽象内包（intensional entity），介于意向行为与现实外物之间——于是即使独角兽不存在，思念独角兽仍有完整的 Noema（就像弗雷格《论涵义与指称》）；2）**“东海岸学派”**（Sokolowski, Drummond, Zahavi）：猛烈反驳称加州派把胡塞尔重新塞回“中介表象论”陷阱，主张 Noema 并不是世界树之外的另一个抽象第三实体，而正是世界上的那棵真实苹果树本身“作为被悬搁反思所揭示的意义面向”；3）**古尔维奇（Gurwitsch）格式塔知觉场说**：认为现实感知物体正是无数侧面 Noema 的无穷综合系统。",
+                "sources": [
+                  {
+                    "label": "SEP · Edmund Husserl §5.2",
+                    "url": "https://plato.stanford.edu/entries/husserl/"
+                  },
+                  {
+                    "label": "SEP · Intentionality §4",
+                    "url": "https://plato.stanford.edu/entries/intentionality/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
-          "id": "husserl:work:cartesian-meditations",
-          "title": "笛卡尔式的沉思",
-          "aliases": [],
-          "year": "1931",
+          "id": "husserl:work:internal-time",
+          "title": "内时间意识现象学",
+          "aliases": [
+            "Zur Phänomenologie des inneren Zeitbewußtseins"
+          ],
+          "year": "1928",
           "maturity": "guided",
-          "description": "在巴黎演讲基础上改写的先验现象学导论，尤其在第五沉思中通过移情与类比统觉正面应对他我与主体间性难题。",
-          "catalog": "https://plato.stanford.edu/entries/husserl/",
+          "description": "现象学最深微难解的构造地基文献。以聆听一段持续旋律为例，胡塞尔证明若无活生生“当下的延展”，人只能听到孤立瞬间的杂音碎片：一切当下的“原印象”（Urimpression）都同时紧扣着刚逝去音符的“滞留”（Retention，区别于事后刻意再造记忆）与将临趋势的“前摄”（Protention），借由滞留的“双重意向性”同时构造出客观流逝的旋律时间与主观绝对意识流自身的连续同一性。",
+          "attribution": "马丁·海德格尔与埃迪特·施泰因据胡塞尔 1905–1910 年哥廷根讲稿整理编订",
+          "edition": "两部分及附录；Hua X（1966 年 R. Boehm 增补权威校勘本）",
+          "source": "https://plato.stanford.edu/entries/consciousness-temporal/",
+          "catalog": "https://link.springer.com/series/6061",
           "readingNote": null,
           "sections": []
         },
         {
+          "id": "husserl:work:cartesian-meditations",
+          "title": "笛卡尔式的沉思",
+          "aliases": [
+            "Cartesianische Meditationen"
+          ],
+          "year": "1931",
+          "maturity": "deep",
+          "description": "胡塞尔晚年为整座先验现象学体系写下的最系统、最具雄心的导论。以 1929 年巴黎索邦演讲为蓝本，全书五篇沉思效法笛卡尔《第一哲学沉思录》追求绝对明证开端，从先验还原推进到发生现象学“习性自我”，并在最著名的第五沉思迎战“先验还原必然堕入独我论”的终极质问。",
+          "edition": "五篇沉思（§§1–64）；Hua I:41–183（1931 年莱维纳斯法译本率先问世，1950 年刊德文全集本）",
+          "source": "https://plato.stanford.edu/entries/husserl/",
+          "catalog": "https://link.springer.com/series/6061",
+          "readingNote": {
+            "title": "全书导读：向笛卡尔致敬，为何又批评笛卡尔错失了真正的先验领域？",
+            "summary": "胡塞尔盛赞《第一哲学沉思录》扭转了哲学史，却直指笛卡尔在找到“我思”后立刻将其歪曲成一片“尚留存于世界中的小残片”（心灵实体）。",
+            "location": "Cartesianische Meditationen §§1–64（Hua I:43–183）",
+            "closeReading": "全书前四沉思稳步搭建“自我学”（Egology）大厦：第一沉思立下**绝然明证**（apodictic evidence）取代笛卡尔演绎的严格起点；第二至三沉思澄清世界如何作为真实存在、可不断修正的视域意义在意识流中获得核实；第四沉思首次集中呈现发生现象学，把先验自我从空洞极点发展为不断通过主动与被动综合沉淀下持久信念和能力的“单子”（Monade）。然而前四沉思的巨大成功反过来制造了一场合法性危机——倘若一切世界与价值皆是在*我*的先验自我中构造出来的，那么他人难道也仅仅是我意识里的幻影吗？第五沉思几乎占据全书近半篇幅，正是一场惊心动魄的哲学突围。",
+            "sources": [
+              {
+                "label": "SEP · Edmund Husserl §6–7",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              },
+              {
+                "label": "SEP · Other Minds",
+                "url": "https://plato.stanford.edu/entries/other-minds/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "husserl:work:cartesian-meditations:sec:med1-epoche",
+              "kind": "chapter",
+              "name": "第一至二沉思·笛卡尔式激进开端与明证性区分",
+              "title": "《笛卡尔式的沉思》第一至二沉思·笛卡尔式激进开端与明证性区分",
+              "location": "CM Med. I–II §§1–18；Hua I:43–81",
+              "text": "第一沉思呼唤每一位真正的哲学初学者一生中至少一次经历彻底剥落一切既有科学、宗教与传统成见的“笛卡尔式转向”，试图把哲学建立在绝对无可置疑的基础之上（§§1–3）。然而胡塞尔在 §§5–10 精准剥离两项关键差异：首先严格区分**妥当明证性**（Adäquanz，对象毫无隐藏、一览无余地全部完满呈现，这连先验自我本身也无法在当下瞬间做到，因为它总携带着无限过去与未来的非明晰视域）与**绝然明证性**（Apodiktizität，无法设想其不存在或为假，即先验“我思”与纯粹体验的当下实在性）；其次指出笛卡尔虽发现了“我思故我在”，却急不可耐地把先验自我实体化为“一小块世界之残余”（ein kleines Endchen der Welt，即心理学意义下的灵魂实体），并靠漏洞百出的上帝证明勉强偷渡回物理外部世界，从而错失了纯粹先验现象学视域（§10）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/husserl/",
+              "readingNote": {
+                "title": "精读要点：彻底“无前提”的先验开端，为何胡塞尔自己后来在《危机》又质疑了这条“笛卡尔路径”？",
+                "summary": "通过悬搁一口气把整个生活世界和历史都括起来固然犀利，却很容易在读者心中造出“无世界、孤零零的纯粹自我幽灵”假象。",
+                "location": "CM §§1–18（明证区分 §§5–6；批判笛卡尔 §10；Hua I:48–64）",
+                "closeReading": "将第一沉思与晚期《危机》§43 对读，能看清胡塞尔最深刻的自我方法论反思：1）“笛卡尔式还原路径”一步到位越过日常世界直达孤立的“我思”，固然最迅捷地显示了先验意识的绝然明证性，却给自身招来三重麻烦——使先验自我看起来仿佛脱离身体和历史而悬空存在、被迫要在第五沉思费尽九牛二虎之力再把“他人和世界”救回来，而且容易让人误以为世界仅仅是个别心理学“我”的私产；2）正因察觉这一战略代价，晚年胡塞尔才转而开辟从历史公共“生活世界”反向回溯的本体论路径。",
+                "sources": [
+                  {
+                    "label": "SEP · Edmund Husserl §4 & §8",
+                    "url": "https://plato.stanford.edu/entries/husserl/"
+                  },
+                  {
+                    "label": "SEP · Phenomenology",
+                    "url": "https://plato.stanford.edu/entries/phenomenology/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "husserl:work:cartesian-meditations:sec:med4-genesis",
+              "kind": "chapter",
+              "name": "第四沉思·自我极、习性积淀与发生现象学",
+              "title": "《笛卡尔式的沉思》第四沉思·自我极、习性积淀与发生现象学",
+              "location": "CM Med. IV §§30–39；Hua I:99–114（并 §41 观念论宣言）",
+              "text": "前三沉思主要作静态的横截面分析，第四沉思则突破性地转向**发生现象学**（genetische Phänomenologie），全面考察“自我究竟如何作为同一主体而在时间中生成”。胡塞尔划分出自我的三重递进层面（§§31–33）：（1）作为一切当下体验行为发射源头的“同一自我极”；（2）超越瞬间消逝行为而持久保留下来的**习性**（Habitualitäten，即我一旦在先验立场上作出判断或抉择，这一信念便作为持久人格特征沉淀为“我是一个持有此见解的自我”，除非主动撤回，§32）；（3）包含整个生活史、周围世界与主动/被动综合机制的“具体单子自我”（§33）。第 38 节进而揭示一切主动理性判断皆扎根于前反射、联想性的**被动综合**（如视域融合、习性期待与空间动觉）之中；第 41 节则庄严宣告：先验现象学归根结底必然表现为彻底的“先验观念论”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/husserl/",
+              "readingNote": {
+                "title": "精读要点：从“静态现象学”到“发生现象学”——先验自我并非光秃秃的康德“我思”逻辑点",
+                "summary": "区别于康德那抽空一切个人历史的先验统觉形式统一，胡塞尔第四沉思赋予了先验自我以时间积淀、习惯养成与被动联想史。",
+                "location": "CM §§30–41（自我三层 §§31–33；被动发生 §§38–39；Hua I:99–121）",
+                "closeReading": "第四沉思扭转了外界对胡塞尔“纯粹逻辑主义主智论”的成见：1）康德的“我思”只是保证表象属于同一个主体的纯形式逻辑统一条件，本身没有历史、肉身与习惯；胡塞尔通过“习性”（Habitualität）概念说明，每次判断、体验和价值取向都会像地层一样沉淀在具体“单子自我”之中，塑造着他下一步如何自动“被动地”统觉新对象（这一思路直接影响了梅洛-庞蒂《知觉现象学》对身体习惯与布迪厄社会学“惯习” Habitus 的核心构想）；2）同时也在 §41 留下彻底观念论的最强断言，即存在的一切意义最终无非是单子主体自我展开的构造相关项。",
+                "sources": [
+                  {
+                    "label": "SEP · Edmund Husserl §6",
+                    "url": "https://plato.stanford.edu/entries/husserl/"
+                  },
+                  {
+                    "label": "SEP · Temporal Consciousness",
+                    "url": "https://plato.stanford.edu/entries/consciousness-temporal/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "husserl:work:cartesian-meditations:sec:med5-intersubjectivity",
+              "kind": "chapter",
+              "name": "第五沉思·本己域还原、结对联结与“他我”难题",
+              "title": "《笛卡尔式的沉思》第五沉思·本己域还原、结对联结与“他我”难题",
+              "location": "CM Med. V §§42–62（重点 §§44, 49–56）；Hua I:121–177",
+              "text": "迎战先验现象学史上最严峻的“先验独我论”拷问：一切客观自然与文化制度都要求“对所有人共同有效”的主体间意义，可是还原之后一切似乎都被收进了*我*的自我之中（§42）。胡塞尔以高度精巧的“第二重抽象”展开解围：先在先验域内部实施**本己域还原**（Eigenheitssphäre，§44），抽掉一切涉及他人精神和文化意义的成份，于是只剩纯粹感知中的自然与我自己活生生的肉身**活体**（Leib，唯一既作为物理物体又是直接感受、动觉支配器官的身体，区别于单纯物理躯体 Körper）。当另一具与我相似的肉身进入我的感知视野时，它立刻与我的活体发生非推理性的被动**结对联结**（Paarung，§51），将“自我作为动觉中心”的意义类比统觉过去。然而核心限制在于：我永远不可能直接“原初在场”地体验到他人的痛楚或思想（否则他人就退化成我自己的一个部分而不再是他人了！），因此他者只能通过**共现**（Appräsentation，如同看见房子正面时一并共现那永不直接正面入眼的背面）在行为的持续一致验证中被经验为另一个独立世界构造中心（§§50–55），进而共建开放的先验单子共同体（§56）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/other-minds/",
+              "readingNote": {
+                "title": "精读要点：第五沉思到底解决了“他我”难题，还是暴露了“先验独我论”的循环困境？",
+                "summary": "从舍勒、舒茨、萨特到梅洛-庞蒂与勒维纳斯，几乎整部战后欧陆哲学都在争论：单凭孤立自我的身体类比，真的能构造出“真正陌异的他者”吗？",
+                "location": "CM §§42–62（本己域 §44；结对联结 §51；共现与验证 §§52–55；Hua I:121–156）",
+                "closeReading": "精读第五沉思的论证张力须抓住这四层经典交锋：1）**非推理主义优势**：胡塞尔明确反对传统“类比推理”论（我先看见他人哭泣皱眉再由归纳逻辑推论他心里痛），主张“结对”（Paarung）是前反思的知觉联想迁移；2）**舒茨（Schütz）与萨特的反诘**：第一重质疑“本己域抽象是否暗含窃取论题？”——只要我还拥有区分“我的”和“非我的”甚至语言反思能力，社会主体间性岂非早已预先在场？3）**勒维纳斯的伦理控诉**：把他人始终放在“类比于我（alter ego）”的感知统觉与视域同化结构里，是否抹杀了真正打断自我主权的“绝对他异性”？4）**胡塞尔辩护（如 Zahavi）**：第五沉思恰恰借助“他人体验对我永远不可原初在场”（超越性裂隙）反过来奠定了客观实在性的前提——没有他者的不可还原陌异性，便连“客观世界”本身都不可能出现。",
+                "sources": [
+                  {
+                    "label": "SEP · Edmund Husserl §7",
+                    "url": "https://plato.stanford.edu/entries/husserl/"
+                  },
+                  {
+                    "label": "SEP · Other Minds",
+                    "url": "https://plato.stanford.edu/entries/other-minds/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
           "id": "husserl:work:crisis",
           "title": "欧洲科学的危机与超越论的现象学",
-          "aliases": [],
+          "aliases": [
+            "危机",
+            "Die Krisis der europäischen Wissenschaften"
+          ],
           "year": "1936/1954",
           "maturity": "deep",
-          "description": "晚期代表作，追溯伽利略自然数学化如何用几何理念遮蔽了日常经验的“生活世界”，呼吁以先验现象学重建理性与人文意义。",
-          "readingNote": null,
+          "description": "胡塞尔临终倾尽心力写成的历史—先验哲学巅峰遗作（生前受纳粹迫害仅发表前两部，第 3 部由比梅尔据遗稿整理出版）。全书在欧洲法西斯暗影下拷问现代实证科学与文化意义的断裂，借伽利略物理学数学化之剖析揭示被遮蔽的前科学“生活世界”，开辟以历史与世界为起点的现象学新途，并直面“人类主体性的悖论”。",
+          "edition": "三部分（§§1–73）及著名附录（含《几何学的起源》）；Hua VI",
+          "source": "https://plato.stanford.edu/entries/husserl/",
+          "catalog": "https://link.springer.com/series/6061",
+          "readingNote": {
+            "title": "全书导读：为什么实证科学越是技术上无比成功，人类越感到“危机”？",
+            "summary": "胡塞尔绝不是反对数学与物理学成功的反科学主义者，而是直指实证主义强行切断科学成果与“人类生活意义提问”的根脉联系。",
+            "location": "Die Krisis §§1–73（重点 §§1–9, §§28–38, §§53–55；Hua VI）",
+            "closeReading": "读懂《危机》切忌滑向浪漫反科学论调：第一部开篇（§§1–7）肯定近代物理学与数学的严谨与繁荣本身无懈可击，真正的危机在于 19 世纪下半叶以来**实证主义把“科学”狭隘截肢为纯事实科学**——“纯事实的科学只造就纯事实的人”（§2），当理性自甘退缩到“价值、自由与存在意义一概不属科学管辖”的虚无境地时，欧洲人文理性精神便崩溃于非理性主义与怀疑论之中。第 2–3 部则把这一危机的认识论根源精准追踪到文艺复兴伽利略那里，最终把历史追问与《几何学的起源》（德里达早期研究起点）一同焊入先验现象学底座。",
+            "sources": [
+              {
+                "label": "SEP · Edmund Husserl §8",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              },
+              {
+                "label": "SEP · Phenomenology",
+                "url": "https://plato.stanford.edu/entries/phenomenology/"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "husserl:work:crisis:sec:galileo-lifeworld",
               "kind": "chapter",
-              "name": "伽利略的数学化与生活世界的遗忘",
-              "title": "《欧洲科学的危机与超越论的现象学》伽利略的数学化与生活世界的遗忘",
-              "location": "第2部 §9、第3部A §§33–38",
-              "text": "指出近代物理学把高度抽象的数学模型误当成唯一真实的存在，从而抽离了科学赖以发生的前理论直观基础——生活世界。",
+              "name": "第 1–2 部·实证主义截肢与伽利略对自然的数学化",
+              "title": "《欧洲科学的危机与超越论的现象学》第 1–2 部·实证主义截肢与伽利略对自然的数学化",
+              "location": "Krisis §§1–9（重点 §2, §9a–h）；Hua VI:1–60",
+              "text": "第 1 部揭露现代理性在技术胜利背后丧失了指导人类生命的“目的论意义”（§§1–7）。第 2 部随即展开堪称科学哲学史上最细腻的历史观念考古（§9）：近代科学之所以出现客观主义异化，转折枢机就在**伽利略对自然的数学化**（Mathematisierung der Natur）。面对前科学直观经验中流动、粗糙、带有冷暖色彩的日常物象，古代几何学尚把理想圆周和直线当作对测量实践的抽象极限；伽利略却大步推进了两重操作——先是以“无限逼近的几何极限理念”替换直观粗糙形状（§9a），继而借“间接数学化”把色、声、热等主观“充实性特质”换算成波动波长或微粒运动等可计量函数（§9b–d）。这一操作在预测自然律上取得辉煌成就，却带来了致命的哲学错觉（§9h）：后世物理学家将这套原本只是**方法论工具与“观念外衣”**（Ideenkleid）的数学公式体系，反过来误认作“唯一真实自在的客观自然本身”，从而把原本孕育它的人类前科学感知世界彻底贬低为“纯主观幻觉”。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/husserl/",
+              "readingNote": {
+                "title": "精读要点：伽利略究竟是“发现天才”还是“遮蔽罪人”？——“观念外衣”的二重性",
+                "summary": "§9h 名言“伽利略既是发现的天才，又是掩盖的天才”，精准点出了数学形式化的双重效应：极大推进因果预测力，却悄然抽空了意义的直观源头。",
+                "location": "Krisis §§1–9（特别是 §9a–l；Hua VI:1–60）",
+                "closeReading": "精读 §9 务必抓住“代数学技术化与意义沉淀丧失”（§9f–g）的深刻机制：1）就像今天使用计算器或物理公式时人们无需重演当年几何公理如何从农田丈量诞生一样，科学越发展越沦为盲目操作抽象符号规则的“技术艺术”（Technisierung）；2）这种遗忘带来了物理主义和自然主义的独断逆转：把依靠人类生活直观与身体测量才建立起来的公式，反过来奉为主人，去宣判创造公式的人类意识不过是大脑神经化学反应的副产物；3）这一批判深刻影响了亚历山大·柯瓦雷的科学史研究，也直接启发了哈贝马斯对“实证主义科学意识形态”的剖析。",
+                "sources": [
+                  {
+                    "label": "SEP · Edmund Husserl §8",
+                    "url": "https://plato.stanford.edu/entries/husserl/"
+                  },
+                  {
+                    "label": "Springer · Husserliana Band VI",
+                    "url": "https://link.springer.com/series/6061"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "husserl:work:crisis:sec:lifeworld-ontology",
+              "kind": "chapter",
+              "name": "第 3 部 A·“生活世界”作为意义地基与康德批判",
+              "title": "《欧洲科学的危机与超越论的现象学》第 3 部 A·“生活世界”作为意义地基与康德批判",
+              "location": "Krisis §§28–38（重点 §28, §§33–38）；Hua VI:105–149",
+              "text": "在追认休谟揭露自然客体素朴预设（§§23–24）及剖析康德的成就与盲区后，胡塞尔在 §28 抛出惊人诊断：哪怕伟大如康德的先验哲学，依然暗中带着一桩“未明言的前提”（unausgesprochene Voraussetzung）——康德不加追问地把牛顿式日常周围世界及其既成科学有效性当作现成起跑线，却从未回溯挖掘这座经验世界更底层的构成土壤！第 33–38 节正面将这一被长期遗忘的地基命名为**生活世界**（Lebenswelt）：它绝不是主观诗意幻想，而是我们每天在其中身体力行、互相对话、观看日月星辰与使用桌椅仪器的唯一前理论、前科学的实在视域。哪怕最高深的爱因斯坦相对论或粒子加速器实验，也始终预设实验室里的科学家能凭借正常视觉读懂指针、互相用日常语言商讨数据——故科学不仅在历史发生上源出生活世界，在**意义有效性奠基**上亦永远依托生活世界（§§34–36）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/phenomenology/",
+              "readingNote": {
+                "title": "精读要点：从“生活世界本体论”如何重回先验现象学，而不只是退回日常经验相对主义？",
+                "summary": "胡塞尔警告切莫把“生活世界”读成廉价的非理性日常常识崇拜——恰恰相反，发掘生活世界一般结构（§§36–37）是为了开辟另一条通往先验还原的大道。",
+                "location": "Krisis §§28–42（康德 §28；生活世界结构 §§34–38；Hua VI:105–155）",
+                "closeReading": "留意第 3 部 A 极其关键的双重转向：1）**对“笛卡尔路径”的纠偏**（§43）：《观念I》那条一步悬搁整个世界的笛卡尔路径容易导致“无世界孤我”的误会；《危机》改走“经由生活世界本体论的先验还原路径”——先在自然态度中描述所有主体共同栖身的生活世界本质不变结构，再一步步追问这一“向我们预先给予（vorgegeben）”的视域如何在先验主体间性中不断历史生成；2）**学界回响**：海德格尔“在世存在”、梅洛-庞蒂“前反思知觉世界”、阿尔弗雷德·舒茨现象学社会学乃至哈贝马斯“系统与生活世界”理论，皆直接从中汲取核心养分（虽然哈贝马斯批评胡塞尔只停留在主观意识视域而未把生活世界彻底语言学—交往化）。",
+                "sources": [
+                  {
+                    "label": "SEP · Edmund Husserl §8",
+                    "url": "https://plato.stanford.edu/entries/husserl/"
+                  },
+                  {
+                    "label": "SEP · Phenomenology §3",
+                    "url": "https://plato.stanford.edu/entries/phenomenology/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "husserl:work:crisis:sec:paradox-subjectivity",
+              "kind": "chapter",
+              "name": "第 3 部 A·“人类主体性的悖论”及其先验消解",
+              "title": "《欧洲科学的危机与超越论的现象学》第 3 部 A·“人类主体性的悖论”及其先验消解",
+              "location": "Krisis §§53–55；Hua VI:182–193",
+              "text": "推进至先验还原核心深处，胡塞尔在第 53 节直面先验现象学最令世人晕眩的终极困局——**人类主体性的悖论**：人“同时既是为世界的主体（Subjekt für die Welt），又是处于世界之中的客体（Objekt in der Welt）”！一面看，整个时空宇宙与一切自然物理真理都必须在我及我们的先验构造意识中才能获得意义与合法性；另一面看，我们自身又明明只是地球上某个特定时代演化出来的脆弱血肉有机体，拥有受因果律支配的大脑和有限寿数——区区一个局部世界微粒，如何可能“包藏并构造”整个大千世界？第 54–55 节尝试彻底化解这一张力：那个作为心理生理微粒、栖居在经验宇宙中的“人类（Mensch）”，并非终极构造者本身，而是**终极运作着的先验主体间性**（fungierende transzendentale Intersubjektivität）在其自身构造历程中所实现出的“自我客体化”（Selbstobjektivation）呈现形态。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/husserl/",
+              "readingNote": {
+                "title": "精读要点：从 §53 的“主体—客体双重身份”到梅洛-庞蒂“肉身”与福柯“经验—先验双重体”",
+                "summary": "胡塞尔坚称“先验运作自我”与“经验世界人类”绝非两个互不搭界的鬼魂与机器，而是同一生命在先验自我客体化中的双重面向。",
+                "location": "Krisis §§53–55（Hua VI:182–193）",
+                "closeReading": "§53–55 不仅是胡塞尔生前对先验现象学的最后答卷，更埋下了战后法国思想史的核心分水岭：1）胡塞尔拒绝在“纯粹先验理性主体（唯心论）”与“还原为大脑物体的经验人（自然主义）”之间挑边站队，试图借第 54 节说明“作为现象学家的我”并不从宇宙之外降临，而是在彻底反思还原中把原本习惯性自视为世界小部件的“我”重新认作整场显现的运作原初现场，并在 §55 将“原我”直接向全体共同运作的他者共同体敞开；2）梅洛-庞蒂借此发展出“即世界又构造世界”的具身知觉“交叉交织”（chiasm），而福柯在《词与物》第 9 章则冷峻地把“人作为既在经验知识中被研究、又充当知识先验条件的经验—先验双重体”视为即将崩塌的现代人类学知识型困境。",
+                "sources": [
+                  {
+                    "label": "SEP · Edmund Husserl §8",
+                    "url": "https://plato.stanford.edu/entries/husserl/"
+                  },
+                  {
+                    "label": "SEP · Phenomenology §4",
+                    "url": "https://plato.stanford.edu/entries/phenomenology/"
+                  }
+                ]
+              }
             }
           ]
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "james",
@@ -13231,96 +14475,466 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "politics",
       "maturity": "deep",
-      "summary": "二十世纪下半叶复兴规范政治哲学的泰斗。面对功利主义忽视个体权利与冷战后多元社会的分歧，罗尔斯在《正义论》中复活社会契约传统，以“无知之幕”与“差异原则”提出“作为公平的正义”，并在《政治自由主义》中探索多元世界观下的重叠共识。",
+      "summary": "二十世纪下半叶力挽狂澜复兴规范政治哲学的头号大师。面对分析哲学元伦理学仅剩词义分析以及功利主义长期独占公共政策话语却漠视个体基本权利的格局，罗尔斯在《正义论》中复活洛克、卢梭、康德的社会契约传统，借“原初状态”“无知之幕”与“反思平衡”推出优先保障平等自由并向最不利者倾斜的“差异原则”；1990 年代面对不可消弭的现代价值多元事实完成“政治转向”，在《政治自由主义》提出独立自足政治观念、“判断的负担”、“重叠共识”与“公共理性”，最终在《万民法》延伸至国际宽容界限。",
+      "scopeNote": "生平核心著作可清楚划分三大递进阶段并须严辨版本修订：1951《伦理学决定程序大纲》与 1958《作为公平的正义》铺垫后，1971 年哈佛大学出版社首印《正义论》轰动全球；因应德文译本与 H.L.A. 哈特等学者批评，罗尔斯于 1975 年起修订正文并在 **1999 年出版《正义论》权威修订版**（调整了“最广泛平等基本自由体系”为“完全充分的平等基本自由方案”、重释基本益品并预埋政治转变）。第二阶段始于 1980 年杜威讲座《道德理论中的康德式建构主义》与 1985 年《作为公平的正义：政治的而非形而上学的》，针对《正义论》第 3 编稳定性论证暗含康德式整全学说的缺陷，汇成 **1993 年《政治自由主义》**（1996 年平装版增补关键导论，2005 年扩充版并收入 1995 年《答哈贝马斯》与 1997 年《再论公共理性》）。晚期完成《万民法》（1999）与讲义集大成《作为公平的正义：正义新论》（2001，埃琳·凯利整理），另有身后出版的两部哲学史讲演录。",
       "source": "https://plato.stanford.edu/entries/rawls/",
+      "additionalSources": [
+        {
+          "label": "SEP · Original Position",
+          "url": "https://plato.stanford.edu/entries/original-position/"
+        },
+        {
+          "label": "SEP · Reflective Equilibrium",
+          "url": "https://plato.stanford.edu/entries/reflective-equilibrium/"
+        },
+        {
+          "label": "SEP · Public Reason",
+          "url": "https://plato.stanford.edu/entries/public-reason/"
+        },
+        {
+          "label": "SEP · Distributive Justice",
+          "url": "https://plato.stanford.edu/entries/justice-distributive/"
+        }
+      ],
+      "corpus": {
+        "note": "国际引证一般并标章节号（§§1–87，1971 年首版与 1999 年修订版节号完全一致）及双版页码（由于修订删补，第 2 章起页码略有前移，例如 §13 在 1971 版为 pp. 75–83，在 1999 版为 pp. 65–73；§24 为 1971:136–142 / 1999:118–123；§40 为 1971:251–257 / 1999:221–227）。《政治自由主义》哥伦比亚大学出版社版按“讲次”（Lectures I–VIII，2005 年扩充版含 Lecture IX《答哈贝马斯》及《再论公共理性》）引证；《万民法》（1999）按四大部分及 §§1–18 引证。中文通行何怀宏/何包钢/廖申白《正义论》、万俊人《政治自由主义》、张晓辉等《万民法》及姚大志《正义新论》译本。",
+        "references": [
+          {
+            "label": "SEP · John Rawls 主条目",
+            "url": "https://plato.stanford.edu/entries/rawls/"
+          },
+          {
+            "label": "Columbia University Press · Political Liberalism 官网目录",
+            "url": "https://cup.columbia.edu/book/political-liberalism/9780231130899/"
+          },
+          {
+            "label": "SEP · Justice and Global Justice",
+            "url": "https://plato.stanford.edu/entries/justice-global/"
+          }
+        ]
+      },
+      "keywords": [
+        "无知之幕",
+        "差异原则",
+        "反思平衡",
+        "重叠共识",
+        "公共理性"
+      ],
       "featuredWorkTitles": [
         "正义论",
-        "政治自由主义"
+        "政治自由主义",
+        "万民法"
       ],
       "themes": [
         {
-          "id": "rawls:theme:justice-fairness",
-          "title": "原初状态、无知之幕与正义二原则",
-          "guide": "假设理性代表在遮蔽各自出身、天赋与人生观的“无知之幕”后订立社会基本结构原则，他们将优先保障平等基本自由，并只允许有利于最不利者的社会经济不平等（差异原则）。",
+          "id": "rawls:theme:reflective-equilibrium",
+          "title": "反功利主义批判与反思平衡方法论",
+          "guide": "针对古典功利主义仅凭全社会幸福总和最大化便不惜牺牲少数人的制度设计，罗尔斯痛斥其将单个人的审慎算计直接放大套用于全社会，根本“没有严肃对待人与人之间的区分”。道德和政治证成绝非冷冰冰的几何公理演绎，而是通过在深思熟虑的具体道德直觉与一般正义原则之间反复双向磨合修整，抵达稳固自洽的“反思平衡”。",
           "workIds": [
-            "rawls:work:theory-of-justice"
+            "rawls:work:theory-of-justice",
+            "rawls:work:restatement"
           ]
         },
         {
-          "id": "rawls:theme:reflective-equilibrium",
-          "title": "反思平衡与批判功利主义",
-          "guide": "功利主义试图汇总所有人的福利总和而严肃低估了“人与人之间的区分”；道德证成并非自上而下演绎，而是在深思熟虑的道德判断与一般原则之间双向调整，达到“反思平衡”。",
+          "id": "rawls:theme:justice-fairness",
+          "title": "原初状态、无知之幕与正义二原则",
+          "guide": "社会正义的第一主题不是个人善行而是分配基本权利与义务的社会基本结构。设想平等公民代表置身遮蔽其出身阶级、天然禀赋与特定人生观的“无知之幕”背后，在最大最小值原则引导下必将一致选择两条词典式优先排序的正义原则：首要不可交易的平等基本自由，其次才是结合公平机会均等与最大限度惠及最不利者的“差异原则”。",
           "workIds": [
-            "rawls:work:theory-of-justice"
+            "rawls:work:theory-of-justice",
+            "rawls:work:restatement"
           ]
         },
         {
           "id": "rawls:theme:political-liberalism",
           "title": "理性多元论、重叠共识与公共理性",
-          "guide": "现代自由社会中人们必然持有彼此不同却皆具合理性的宗教与哲学整全学说；稳定的宪政秩序无需统一人生观，只需各派从各自理由出发在政治正义观念上达成“重叠共识”。",
+          "guide": "自我检讨《正义论》把全体公民预设为认同康德式自主人格的稳定性盲区后，1990 年代完成“政治转向”：由于人类理性必然受制于“判断的负担”，自由宪政下必然长存相互冲突却各自合理的宗教、哲学与道德整全学说；长治久安的合法政治秩序不靠全面价值统一或强权暂定妥协，而须构建独立政治正义观念以赢得各方“重叠共识”并接受“公共理性”互惠约束。",
           "workIds": [
             "rawls:work:political-liberalism",
+            "rawls:work:restatement"
+          ]
+        },
+        {
+          "id": "rawls:theme:global-justice",
+          "title": "万民法、国际宽容界限与“现实乌托邦”",
+          "guide": "把社会契约构想推向全球万民社会，坚持“人民”（非唯我独尊的传统主权国家）之间的二次原初状态契约：自由民主人民不仅应彼此守望和平，更应出于相互尊重宽容非自由但守人权与具备协商机制的“合宜等级制人民”；同时主张援助“负担社会”实现自治制度即止，明确拒斥在全人类范围套用国内“差异原则”进行无止境全球财富再分配。",
+          "workIds": [
             "rawls:work:law-of-peoples"
           ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "rawls:theme:reflective-equilibrium",
+          "to": "rawls:theme:justice-fairness",
+          "label": "契约建构",
+          "note": "双向磨合的“宽广反思平衡”为我们筛选并辩护原初状态的无知之幕设置条件，从而使程序公平可靠地导出正义二原则。"
+        },
+        {
+          "from": "rawls:theme:justice-fairness",
+          "to": "rawls:theme:political-liberalism",
+          "label": "政治转向",
+          "note": "觉察《正义论》第 3 编把康德式道德自律当成稳定前提难以相容于现代多元社会后，《政治自由主义》将公平正义重铸为不依赖单一形而上学的政治观念。"
+        },
+        {
+          "from": "rawls:theme:political-liberalism",
+          "to": "rawls:theme:global-justice",
+          "label": "国际外推",
+          "note": "把国内针对宗教与哲理分歧的“理性宽容与公共理性”理念外推至国际政治，划定自由与合宜人民之间可共同接受的人权底线与非干预边界。"
+        },
+        {
+          "from": "rawls:theme:reflective-equilibrium",
+          "to": "rawls:theme:political-liberalism",
+          "label": "共识拓展",
+          "note": "从理论构建阶段哲学家与读者的“宽广反思平衡”，拓展为民主公共政治文化中全体合理公民共同达到的“一般且完全的反思平衡”。"
         }
       ],
       "works": [
         {
           "id": "rawls:work:theory-of-justice",
           "title": "正义论",
-          "aliases": [],
-          "year": "1971",
+          "aliases": [
+            "A Theory of Justice",
+            "TJ"
+          ],
+          "year": "1971 / 1999",
           "maturity": "deep",
-          "description": "二十世纪最重要的政治哲学著作，以社会契约论重构自由平等正义理论，直接催生了诺齐克、桑德尔、森与科恩等当代政治哲学大辩论。",
-          "source": "https://laisve.lt/wp-content/uploads/2023/04/Rawls-A-Theory-of-Justice.pdf",
-          "catalog": "https://plato.stanford.edu/entries/rawls/",
-          "readingNote": null,
+          "description": "二十世纪最雄辩且重新定义当代规范政治哲学议程的巨著（1971 年首版，1999 年权威修订版）。全书三编共九章：第一编立下公平正义理论体系与二原则推导，第二编勾勒基本自由、经济分配、市民不服从等制度架构，第三编探讨道德心理学、善与正当一致性及稳定社会根基，直接激发出诺齐克、桑德尔、阿马蒂亚·森与科恩的世纪大辩论。",
+          "edition": "三编九章 §§1–87；1971 年首版与 1999 年哈佛大学出版社修订版双版标准页码",
+          "source": "https://plato.stanford.edu/entries/rawls/",
+          "catalog": "https://plato.stanford.edu/entries/original-position/",
+          "readingNote": {
+            "title": "全书导读：为什么一部讨论社会契约的大部头，首先要把自己界定成“制度结构伦理学”？",
+            "summary": "全书第 1–2 节直奔主题：正义的评价对象不是某次偶然交易或个人私德，而是深刻决定每个公民一生起点机遇的“社会基本结构”（宪法、财产法、市场与家庭）。",
+            "location": "A Theory of Justice §§1–87（1971:3–587; 1999:3–514）",
+            "closeReading": "全书体大思精，三编各担重任却在收官处埋下了二十年后自我转向的伏笔：第一编（“理论”）精妙利用理性选择博弈论打造了无知之幕和词典式二原则；第二编（“制度”）落地检验宪法民主、代际储蓄正义（just savings principle）与非暴力“公民不服从”（civil disobedience，§§55–59）；往往被普通读者忽略却极为关键的第三编（“目的”）专门证明一个按正义二原则运行的良序社会能够靠家庭—社团—原则三阶段道德心理发展培育出稳定正义感（§72–76），并在 §§86–87 论证“正当（Right）与善（Good）”吻合一致——直到 1980 年代罗尔斯猛然意识到第三编其实偷偷预设了所有人皆共享康德式自律道德观。",
+            "sources": [
+              {
+                "label": "SEP · John Rawls §3–4",
+                "url": "https://plato.stanford.edu/entries/rawls/"
+              },
+              {
+                "label": "SEP · Original Position",
+                "url": "https://plato.stanford.edu/entries/original-position/"
+              }
+            ]
+          },
           "sections": [
+            {
+              "id": "rawls:work:theory-of-justice:sec:reflective-equilibrium",
+              "kind": "chapter",
+              "name": "第 1 编第 1 章·反功利主义“人之区分”与反思平衡方法",
+              "title": "《正义论》第 1 编第 1 章·反功利主义“人之区分”与反思平衡方法",
+              "location": "TJ §§1–2, 5, 9（1971:3–11, 22–27, 46–53; 1999:3–10, 19–24, 40–46）",
+              "text": "以宣言式第一句确立全书最高道德底线：**“正义是社会制度的首要美德，正像真理是思想体系的首要美德一样……每个人都拥有一种基于正义的不可侵犯性，哪怕以整个社会的福利为名也不可逾越。”**（§1, 1999:3）第 2 节锁定正义的首要主题为“社会基本结构”（宪法制度及主要经济分配规则）。第 5 节对数百年来统治英语世界的古典与平均功利主义发动致命狙击：对于单个人而言，为了明年享受更高福利而忍受今年拔牙之苦确实是“理性的”；功利主义却荒谬地把全社会所有个体捏成一个大胃王般的“中立旁观者”，幻想只要总幸福净余额上升，就可以拿少数人的痛苦或自由去抵充多数人的快乐——它致命地**“没有严肃对待人与人之间的独立区分”**（does not take seriously the distinction between persons，1999:24）。第 9 节继而确立哲学方法论基石**反思平衡**（Reflective Equilibrium）：道德哲学既不是纯直觉罗列，也不是凭空公理演绎，而是从“奴隶制与宗教迫害必不义”等深思熟虑的判断出发，在原则、背景理论与具体判断间往返双向调校直至彼此契合。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/reflective-equilibrium/",
+              "readingNote": {
+                "title": "精读要点：区分“狭义（Narrow）”与“广义（Wide）”反思平衡，以及“诺齐克式的反用”",
+                "summary": "反思平衡并不是为既有偏见背书的保守循环——广义反思平衡迫使你的直觉与各种竞争性政治哲学、社会学与道德心理理论正面对撞。",
+                "location": "TJ §5（1999:19–24）; §9（1999:40–46）",
+                "closeReading": "精读第 1 章要把握这两处当代最核心的方法与规范交锋：1）**狭义 vs 广义反思平衡**（§9 及罗尔斯 1974 年续篇深化）：狭义平衡只把你原本现有的几个道德直觉和大致能概括它们的规则配平；**广义反思平衡**则要求主体把各种相互竞争的备选正义理论（比如功利主义、自由至上主义、完美主义）连同它们背后关于人格平等、社会事实的背景哲学论证一并端上台面，在彻底冲击修正中重构连贯整体；2）**诺齐克对“人之区分”的倒打一耙**：在 1974《无政府、国家与乌托邦》中，诺齐克大赞罗尔斯在 §5 提出“人与人之间的独立性”，随即却反咬一口质问罗尔斯：你既然严厉禁止拿少数人牺牲去换取全社会幸福最大化，那么凭什么差异原则（§17）又要把高天赋者辛苦赚来的能力成果视作全社会共享“公共资产”拿去补贴他人呢？这正逼出第 2 章与第 3 章的深层论证。",
+                "sources": [
+                  {
+                    "label": "SEP · Reflective Equilibrium §1–3",
+                    "url": "https://plato.stanford.edu/entries/reflective-equilibrium/"
+                  },
+                  {
+                    "label": "SEP · John Rawls §2 & §4",
+                    "url": "https://plato.stanford.edu/entries/rawls/"
+                  }
+                ]
+              }
+            },
             {
               "id": "rawls:work:theory-of-justice:sec:original-position",
               "kind": "chapter",
-              "name": "原初状态与无知之幕",
-              "title": "《正义论》原初状态与无知之幕",
-              "location": "第1编第1、3章 §§3–4, 24",
-              "text": "罗尔斯设计“无知之幕”排除偶然的阶级出身与自然天赋优势，把公平的程序条件转化为对基本制度原则的实质选择，确保无人能借机为自己量身定做偏私规则。",
+              "name": "第 1 编第 1、3 章·原初状态、无知之幕与最大最小值推理",
+              "title": "《正义论》第 1 编第 1、3 章·原初状态、无知之幕与最大最小值推理",
+              "location": "TJ §§3–4, §§20–26（重点 §24: 1971:136–142 / 1999:118–123; §26: 1971:150–161 / 1999:130–139）",
+              "text": "把洛克、卢梭与康德的古典社会契约论提升到最高抽象层级（§3）：契约缔结的不再是某届政府或特定历史部落，而是规制整座社会基本结构的正义第一原则。为此设计纯假设性代表装置**原初状态**（Original Position，§4）与**无知之幕**（Veil of Ignorance，§24）：在幕布背后，各方代表虽通晓普遍的经济学、心理学与政治社会规律，却被彻底剥夺一切极易诱发自私偏私的信息——不知道自己未来的阶级出身、财产多寡、种族性别、先天智商体力气力、心理冒险偏好，甚至不知道自己信奉什么宗教或好生活观（唯独一致追求保障一切合法人生规划的基本通用手段即**基本益品** Primary Goods，§15：权利自由、机会、收入财富与自尊的社会基础）。当无人知道谁会落入最底层且一旦受歧视剥夺基本自由将带来灾难性不可承受之重时，第 26 节推演理性各方将拒绝豪赌“平均效用期望值”，而严格采纳博弈论中的**最大最小值规则**（Maximin Rule）——首先确保最坏情况下的最低下限尽可能最安全体面。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/original-position/",
+              "readingNote": {
+                "title": "精读要点：从海萨尼“等概率平均功利博弈”到桑德尔“无牵挂自我”的左右夹击",
+                "summary": "为什么理性人在无知之幕下不是按“各阶级概率均等”大胆去赌一把平均功利，而是极其审慎地死守底线保底（Maximin）？",
+                "location": "TJ §§3–4, §§24–29（无知之幕 §24；最大最小值 §26；对比平均功利 §27–28）",
+                "closeReading": "精读原初状态必须回应两条最犀利的学术挑战：1）**经济学家海萨尼（Harsanyi）的等概率反驳**：依照贝叶斯决策论，如果不知道自己处于哪个社会阶层，理应给每个位置赋以同等概率 `1/n` 然后选择**最大化社会平均期望效用**（平均功利主义），罗尔斯强加 Maximin 岂不是预设所有人极度厌恶风险的胆小心理？罗尔斯在 §26（及后来的 2001《正义新论》）严正回击：第一，各方代表并非为了自己赌博，而是为自己及子孙后代的基本宪制权益负起受托责任；第二，基本自由关系到人生尊严底线且可能产生“不可接受结果”（如沦为奴隶或宗教受迫害），在此处用平等概率去赌平均富裕毫无理性可言；2）**社群主义者迈克尔·桑德尔（Sandel, 1982）的本体论抨击**：指责无知之幕背后那个脱光一切历史记忆、信仰纽带与亲缘羁绊的“无牵挂自我（unencumbered self）”纯属虚幻抽空；罗尔斯后来解释无知之幕并非形而上人格本质论，而仅仅是模拟政治正义“不偏不倚”的**代表程序装置**（device of representation）。",
+                "sources": [
+                  {
+                    "label": "SEP · Original Position §1–5",
+                    "url": "https://plato.stanford.edu/entries/original-position/"
+                  },
+                  {
+                    "label": "SEP · John Rawls §4.2–4.3",
+                    "url": "https://plato.stanford.edu/entries/rawls/"
+                  }
+                ]
+              }
             },
             {
               "id": "rawls:work:theory-of-justice:sec:two-principles",
               "kind": "chapter",
-              "name": "平等自由与差异原则",
-              "title": "《正义论》平等自由与差异原则",
-              "location": "第1编第2章 §§11–17",
-              "text": "确立辞典式优先排序的两条正义原则：第一原则保障最广泛且与他人兼容的平等基本自由；第二原则要求职务机会公平开放，且社会经济不平等必须最大限度改善最不利群体的前景。",
+              "name": "第 1 编第 2 章·平等自由优先、公平机会均等与差异原则",
+              "title": "《正义论》第 1 编第 2 章·平等自由优先、公平机会均等与差异原则",
+              "location": "TJ §§11–17（§11: 1971:60–65 / 1999:52–56; §13: 1971:75–83 / 1999:65–73; §17: 1999:86–92）",
+              "text": "第 11–14 节正式确立构成全书规范核心的两条正义原则，并实行极其严格的**词典式优先顺序**（Lexical Priority：必须先彻底满足上位原则，绝不允许为了换取下位原则的更多经济收益而削弱上位原则！）：**第一原则（平等基本自由原则）**：每个人对与所有人类似的自由体系相容的、最广泛平等基本自由体系（1999 版因应哈特批评修正为“完全充分的平等基本自由方案”）拥有平等权利；**第二原则**分为两款，且第一款**公平机会均等**（2a，确保天赋和努力相当的人无论出身贫富皆拥有同等成功前景）优先于第二款**差异原则**（2b，社会与经济不平等的安排唯有在“最大限度地改善社会最不利代表群体之长期预期利益”时方才正当，§13）。第 12–17 节犀利论证为什么“天然自由体系”（古典放任市场）与“自由派机会均等”仍远远不够公正：不仅家庭阶级背景在道德上是任意偶然的，连每个人与生俱来的聪明才智或拼搏性格（甚至肯吃苦的意愿！）也是受**自然与社会抽彩**（natural lottery）决定的，谈不上先于制度的“道德应得”（moral desert），故应把自然禀赋分布视作共有资产（§17），让高天赋者仅在带动底层同船水涨船高时获得激励报酬。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/justice-distributive/",
+              "readingNote": {
+                "title": "精读要点：从右翼诺齐克到左翼科恩与阿马蒂亚·森——差异原则承受的三大经典炮火",
+                "summary": "为什么自由至上主义嫌差异原则太“均贫富”、马克思主义学者科恩却骂它居然纵容高能力者向社会勒索“贪婪激励奖金”？",
+                "location": "TJ §§11–17, §46（1999:52–92, 266–267）",
+                "closeReading": "精读第 2 章须精准把握围绕差异原则展开的三重现代大辩论：1）**右翼诺齐克“张伯伦论证”**：若百万球迷自愿每人塞 25 美分看明星张伯伦打球使其暴富，罗尔斯式“模式化再分配原则”难道要不断派警察干涉自由交换来维持最不利者优势吗？罗尔斯派（如 Pogge）反驳：基本结构必须靠税制与遗产法持续微调“背景正义”（§§14, 43），否则单靠表面自愿交易累积数代后必吞噬底层真实自由！2）**左翼分析马克思主义者 G.A. 科恩（《拯救正义与平等》）**：尖锐抓出 §13 内部张力——假如受过正义原则感召的高天赋医生和企业家自己也发自内心赞同“人人平等”，他们为什么还要拿“不给十倍高薪我就不肯努力工作、进而拖累底层收入”当筹码来制造不平等？科恩据此指控罗尔斯过于迁就市场自利动机、却忽视了“个人日常平等主义道德风尚（ethos）”；3）**阿马蒂亚·森《平等什么？》**：批评罗尔斯只盯着客观物质“基本益品（收入、财富）”却无视各人将其转化为真实“可行能力（Capabilities）”的生理差异（如残障人士需成倍医疗资源才获同等行动自由）。",
+                "sources": [
+                  {
+                    "label": "SEP · Distributive Justice §3–4",
+                    "url": "https://plato.stanford.edu/entries/justice-distributive/"
+                  },
+                  {
+                    "label": "SEP · John Rawls §4.1–4.4",
+                    "url": "https://plato.stanford.edu/entries/rawls/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "rawls:work:theory-of-justice:sec:kantian-congruence",
+              "kind": "chapter",
+              "name": "第 2–3 编·康德式诠释、自尊与稳定性论证危机",
+              "title": "《正义论》第 2–3 编·康德式诠释、自尊与稳定性论证危机",
+              "location": "TJ §40（1971:251–257 / 1999:221–227）；§§67, 77, 86–87（1999:386–391, 440–446, 496–514）",
+              "text": "第 40 节正式亮出《正义论》深层哲学底牌——“作为公平的正义的康德式诠释”：在无知之幕后摆脱了出身、欲望与偶然才能的牵扯，按二原则行动正是人作为自由平等理性存在者在具体社会中实现**康德式道德自律**的方式（借以绕开康德二元论本体玄学而在现世确立规范程序！）。第 67 节进而揭示最宝贵的基本益品实乃**自尊**（self-respect，包含相信自己人生计划值得追求的自信），若无平等公民自由的公共互相肯定，财富分配亦难挽尊严溃散。全书高潮在第 3 编第 8–9 章（§§76–87）着力论证“正当与善的一致性（congruence）”及社会稳定性：一个良序社会通过家庭权威道德、社团互惠道德和正义原则道德三阶段心理培育出公民的正义感（§§70–75），并把社会建成容许不同天赋彼此欣赏补足的“社会联合体之社会联合体”（§79），从而证成“出于自身之善而言，人人皆会发自内心地愿意过守约正义的生活”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/rawls/",
+              "readingNote": {
+                "title": "精读要点：正是第 3 编“正当与善一致性”的失败，亲手逼出了十年后的《政治自由主义》",
+                "summary": "为什么罗尔斯自己后来坦言，1971 年《正义论》第 3 编那段感人至深的稳定性论证与“社会联合体”其实犯了一个自相矛盾的大错？",
+                "location": "TJ §40（1999:221–227）；§§76–87（1999:434–514）",
+                "closeReading": "对照 1971《正义论》第 3 编与 1993《政治自由主义》导论，能捕捉当代政治哲学史上罕见的一场深刻自我革命：1）在 §§86–87，罗尔斯企图证明“秉持正义原则（Right）”本身就是人类最完满的“本真自律之善（Good）”——就像演奏交响乐团中人人彼此欣赏才能一样，追求自由自律构成所有人人生计划不可或缺的最高善；2）十年后他清醒地反思发现了一个**致命自我悖论**：如果《正义论》所保障的第一原则是言论信仰与良心自由，那么在这样一个自由民主社会中经过两三代人自由思考后，公民*必然*会分化成坚信上帝启示的基督徒、功利主义者、实用主义者、康德自律论者等各派整全学说，不可能大家都信奉康德式“自律最高善”！于是第 3 编那套“假设所有人都共享同一套康德式人生善观”的稳定性论证，与第一编的多元自由承诺正面冲突——为了拯救稳定性而不必靠强权洗脑，他不得不重写《政治自由主义》。",
+                "sources": [
+                  {
+                    "label": "SEP · John Rawls §4.6 & §5",
+                    "url": "https://plato.stanford.edu/entries/rawls/"
+                  },
+                  {
+                    "label": "Columbia UP · Political Liberalism",
+                    "url": "https://cup.columbia.edu/book/political-liberalism/9780231130899/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "rawls:work:political-liberalism",
           "title": "政治自由主义",
-          "aliases": [],
-          "year": "1993",
-          "maturity": "guided",
-          "description": "回应多元社会稳定性问题，将“作为公平的正义”重塑为独立的政治正义观念，系统阐述重叠共识与公共理性理念。",
-          "readingNote": null,
-          "sections": []
+          "aliases": [
+            "Political Liberalism",
+            "PL"
+          ],
+          "year": "1993 / 1996",
+          "maturity": "deep",
+          "description": "标志罗尔斯“政治转向”的晚期巅峰巨著（1993 年首版，1996 年增补核心导论，2005 年扩充版并收入《答哈贝马斯》与《再论公共理性》）。针对当代民主制下宗教、道德与哲学“合理多元论”的永久事实，全书把“作为公平的正义”从整全道德学说剥离出来，重塑为“政治的而非形而上学的”独立模块，以“判断的负担”“重叠共识”与“公共理性”破解多元自由社会的正当稳定性难题。",
+          "edition": "导论、三部分八讲（2005 扩充版含第 9 讲《答哈贝马斯》及《再论公共理性》）；哥伦比亚大学出版社",
+          "source": "https://cup.columbia.edu/book/political-liberalism/9780231130899/",
+          "catalog": "https://plato.stanford.edu/entries/rawls/",
+          "readingNote": {
+            "title": "全书导读：当“什么是好人生”永远无法统一时，民主社会凭什么不撕裂于冷战式停火？",
+            "summary": "如果《正义论》问的是“怎样的基本社会结构最公正？”，那么《政治自由主义》问的则是“在谁都说服不了谁改信对方宗教或哲学的多元民主里，大家凭什么真心服从同一部宪法？”",
+            "location": "Political Liberalism, Intro & Lectures I–IX",
+            "closeReading": "全书构架围绕一句核心设问推进：“一个由自由平等公民组成的稳定且正义的社会，尽管因各自合理却互不相容的宗教、哲学和道德整全学说而深刻分裂，何以仍能长期存在？”（PL p. xviii / 4）。答案绝不是把自由主义伪装成高于一切宗教的另一种世俗哲学“整全教义”（如康德的理性自律或密尔的个性实验——那样反而成了强迫宗教公民改宗的宗派！），而是建构一种可像模块般独立插入不同深层信仰的**政治正义观念**：第 1–2 讲诊断分歧并非愚蠢偏私而源自“判断的负担”，第 3 讲区分政治建构主义与道德实在论，第 4–5 讲确立超越暂定妥协的“重叠共识”与“正当优先于善”，第 6 讲（连同 1997 论文）详述规范公共辩论的“公共理性”。",
+            "sources": [
+              {
+                "label": "SEP · John Rawls §5",
+                "url": "https://plato.stanford.edu/entries/rawls/"
+              },
+              {
+                "label": "SEP · Public Reason",
+                "url": "https://plato.stanford.edu/entries/public-reason/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "rawls:work:political-liberalism:sec:pluralism-burdens",
+              "kind": "chapter",
+              "name": "导论与第 1–2 讲·政治转向、理性多元论与“判断的负担”",
+              "title": "《政治自由主义》导论与第 1–2 讲·政治转向、理性多元论与“判断的负担”",
+              "location": "PL Intro; Lectures I–II（重点 II §2 Burdens of Judgment）",
+              "text": "导论诚恳承认《正义论》把公平正义当成一种全面涵盖生命意义和道德本质的“整全学说”（comprehensive doctrine）在政治上行不通：哪怕是自由民主制度本身正常运转的长期结果，也必然催生**理性多元论的事实**（the fact of reasonable pluralism）——只要不再动用国家暴力压迫思想，受过同样教育、同样诚实善良的自由公民依然会永恒分歧于宗教信仰、形而上学乃至个人道德。第 2 讲 §2 通过**判断的负担**（Burdens of Judgment）给出震撼的认识论解释：分歧并不只是自私偏见或脑筋糊涂的产物，而是哪怕最理性善意的人类在评估复杂问题时亦无可摆脱的六重限制（经验数据矛盾复杂难以权衡、各人赋予不同价值的比重不同、概念本身带有模糊开放性、个人成长背景塑造判断视角等）。正因如此，政治哲学必须严格区分“合理性”（the reasonable，愿意在平等互惠前提下提出并遵守公平合作条款，且承认判断负担故不强迫他人信奉自己世界观）与纯工具算计的“理性”（the rational），进而把公平正义界定为只限于社会基本结构的**独立自足**（freestanding）政治模块。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/rawls/",
+              "readingNote": {
+                "title": "精读要点：“政治的，而非形而上学的”是不是在真理问题上搞“哲学躲避”或相对主义？",
+                "summary": "约瑟夫·拉兹（Raz）与哈贝马斯均质问：当一个人宣称“我不在政治辩论里诉诸宗教或哲学真理，只谈合理可接受”，这本身岂不是一种怀疑论？",
+                "location": "PL Intro; Lecture I §§1–3; Lecture II §§1–3",
+                "closeReading": "细读第 1–2 讲可看清罗尔斯极高超的辩护姿态（又称“认识论克制”）：1）罗尔斯并没有在哲学上宣称“世上根本不存在绝对宗教或形而上学真理”（那是怀疑论，反而会激怒一切虔诚有神论者和康德主义者）；恰恰相反，他完全允许你在教堂、大学讲坛或私生活中坚信自己掌握了终极真理，只要求你在动用**国家强制权**（政治权力永远是强制性的，PL 136）去给持有不同合理信念的同胞立法时，仅仅出于**政治互惠敬重**而克制不使用只有你那个宗派才信得过的整全前提；2）同时注意第 2 讲“判断的负担”为何能解释宽容——既然我明白哪怕最诚恳聪明的人也会因为人生阅历与证据复杂而跟我持不同信仰，那么强迫对方接受我的真理就不仅违宪，而且是无理（unreasonable）的。",
+                "sources": [
+                  {
+                    "label": "SEP · John Rawls §5.1–5.2",
+                    "url": "https://plato.stanford.edu/entries/rawls/"
+                  },
+                  {
+                    "label": "Columbia UP · Political Liberalism",
+                    "url": "https://cup.columbia.edu/book/political-liberalism/9780231130899/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "rawls:work:political-liberalism:sec:overlapping-consensus",
+              "kind": "chapter",
+              "name": "第 4–5 讲·重叠共识 vs 暂定妥协（Modus Vivendi）",
+              "title": "《政治自由主义》第 4–5 讲·重叠共识 vs 暂定妥协（Modus Vivendi）",
+              "location": "PL Lectures IV–V",
+              "text": "面对“既然大家终极信念无法统一，那稳定社会岂非只能靠各方暂时势均力敌、谁也吃不掉谁的冷战式休战？”第 4 讲提出全书核心枢纽概念**重叠共识**（Overlapping Consensus），并与仅凭武力/力量对比维持的**暂定妥协**（Modus Vivendi，如 16 世纪欧陆天主教徒与新教徒因精疲力竭签下的停火条约——一旦某方力量占上风便会撕毁协议重新镇压异端！）划下不可逾越的鸿沟：在重叠共识中，独立政治正义观念并不是各方出于私利在自己立场上各退半步捏出来的“政治大杂烩最小公约数”（从而显得既浅薄又充满投机性）；恰恰相反，天主教徒依据“上帝赋予人良心自由”、康德主义者依据“理性自律”、密尔派自由主义者依据“人性繁荣”、甚至不少宗教多元主义者各自从**自己那套截然不同的深层整全学说内部出发**，真诚地在道德上共同肯定这同一套宪政自由原则与公民基本权利！第 5 讲补充阐明这种共识下的“正当优先于善”并非排斥一切善观念，而是仅接纳那些尊重政治正义边界的“可容许生活善”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/rawls/",
+              "readingNote": {
+                "title": "精读要点：从哈贝马斯 1995 年著名发难看“重叠共识”是规范辩护，还是仅仅依赖历史好运？",
+                "summary": "在 1995 年《哲学杂志》著名论战中，哈贝马斯尖锐指责罗尔斯的“重叠共识”把“正确性（validity）”缩水成了刚好凑巧碰上的“社会可接受性”。",
+                "location": "PL Lecture IV; 并参 Lecture IX（1995/2005 Reply to Habermas）",
+                "closeReading": "将第 4 讲与第 9 讲（《答哈贝马斯》）对读，是掌握世纪末政治哲学最高水准交锋的捷径：1）**哈贝马斯的批评**：认为罗尔斯分了两步走——第一步先在原初状态推出公平正义，第二步再去乞求各种既有宗教和哲学教义是否碰巧“在各自体系里肯认领它”——如果某个现实社会里恰巧传统整全教义极其保守，岂非正义观念就失去了独立规范真理性？哈贝马斯主张唯有借交往商谈程序本身才能直接给出道德—法权正当性；2）**罗尔斯的精彩回击（第 9 讲）**：首先“政治正当性”的两阶段证明根本不是向现状妥协——第一阶段（pro tanto justification）政治观念自身内部用共享政治价值就已证成完毕，重叠共识是第二阶段检验这一自由政治制度在面对历史现实公民深层良知时究竟能否获得**为了正当理由的稳定性**（stability for the right reasons），而非依赖哈贝马斯那种依然悄悄带有浓厚欧陆全面启蒙哲学前提的商谈理路。",
+                "sources": [
+                  {
+                    "label": "SEP · John Rawls §5.3",
+                    "url": "https://plato.stanford.edu/entries/rawls/"
+                  },
+                  {
+                    "label": "SEP · Public Reason",
+                    "url": "https://plato.stanford.edu/entries/public-reason/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "rawls:work:political-liberalism:sec:public-reason",
+              "kind": "chapter",
+              "name": "第 6 讲与《再论公共理性》·公共理性、互惠准则与保留条件",
+              "title": "《政治自由主义》第 6 讲与《再论公共理性》·公共理性、互惠准则与保留条件",
+              "location": "PL Lecture VI; The Idea of Public Reason Revisited（1997 / 2005）",
+              "text": "如果人人都有权在投票或辩论宪法核心问题时仅掏出自己宗派的圣典或形而上公理来压服同胞，民主法治岂非变成票数决斗场？第 6 讲提出规训民主公民公共商议的规范标准——**公共理性**（Public Reason）。所谓公共理性，在适用对象上限定于**“宪法根本与基本正义问题”**（并不限制大学哲学课堂、宗教布道、茶余饭后文化讨论或媒体“背景文化”自由发言！），在适用主体上涵盖法官（“公共理性的典范”）、民选官员及选民投票时秉持的**公民道德义务**（duty of civility）：当你主张一项由国家暴力强制执行的法律时，你必须诚实地拿出自己真诚认为**所有作为自由平等公民的同胞皆可合理接受的共享政治理由**——此即民主政体最根本的**互惠准则**（Criterion of Reciprocity）。针对“难道马丁·路德·金引述《圣经》反对种族隔离、废奴主义者诉诸上帝谴责奴隶制都违反了公共理性？”这一猛烈抗议，罗尔斯在 1996 导论与 1997 年《再论公共理性》正式确立宽松且深邃的**保留条件**（the Proviso）：任何公民任何时候均可公开引入宗教或哲学整全学说理由，**只要在适当时候（in due course），他同样能够且愿意补上支撑同一结论的纯公共政治理由**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/public-reason/",
+              "readingNote": {
+                "title": "精读要点：从 1993“包容性观点”到 1997“宽广公共文化与保留条件”的演变及批评",
+                "summary": "罗尔斯一生最重视回应诚实公民的宗教良知困境——然而世俗激进派嫌保留条件放水，宗教哲学家（如 Wolterstorff）却仍抗议它对信徒构成不平等待遇。",
+                "location": "PL Lecture VI; Intro to Paperback Ed.（1996）; Public Reason Revisited（1997）",
+                "closeReading": "精读公共理性必须辨清两项常见错觉及核心攻防：1）**“背景文化（Background Culture） vs 公共政治论坛（Public Political Forum）”**：公共理性绝不审查报刊、教会、学会或文学讨论——它只约束涉及运用强制性公共权力的立法、司法、行政官及作为集体主权者投票的公民；2）**1993 到 1997 的演化**：1993 初版仅允许在社会尚未良序的紧急危机时刻（如废奴与民权运动）才破例引用宗教理由（“包容性观点”）；1997 年《再论公共理性》则慷慨开放任何时代任何议题都可引入整全教义，前提是须遵守著名的“保留条件（proviso）”（同时罗尔斯也承认“公共理性”自身并不只有《正义论》那一种，而包含一族同样尊重自由平等与互惠的政治自由主义观念！）；3）**保守派与后世俗派批评**（如 Wolterstorff, Eberle, 以及晚期哈贝马斯在《自然主义与宗教之间》提出“制度翻译保留条件”）：批评者指责要求虔诚教徒把自己最根本行动信念翻译成世俗政治语言，实质上在公共辩论起步线上就剥夺了宗教理由的真实分量。",
+                "sources": [
+                  {
+                    "label": "SEP · Public Reason §1–5",
+                    "url": "https://plato.stanford.edu/entries/public-reason/"
+                  },
+                  {
+                    "label": "SEP · John Rawls §5.4",
+                    "url": "https://plato.stanford.edu/entries/rawls/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "rawls:work:law-of-peoples",
           "title": "万民法",
-          "aliases": [],
+          "aliases": [
+            "The Law of Peoples"
+          ],
           "year": "1999",
-          "maturity": "guided",
-          "description": "把社会契约思路延伸至国际关系领域，探讨自由人民与合宜等级制社会之间的人权底线、宽容边界与国际援助义务。",
+          "maturity": "deep",
+          "description": "罗尔斯生前最后一部单行本体系著作，把社会契约构想由单一国内社会推向国际万民秩序（附《再论公共理性》定稿）。全书借“现实乌托邦”精神构造二次原初状态，提出自由人民对“合宜等级制人民”的宽容边界、最低限度急迫人权清单、正义战争法则以及颇具争议的“援助负担社会义务而非全球差异原则”。",
+          "edition": "四大部分 §§1–18；哈佛大学出版社 1999 年版（pp. 3–128，后附公共理性论文）",
+          "source": "https://plato.stanford.edu/entries/justice-global/",
           "catalog": "https://plato.stanford.edu/entries/rawls/",
+          "readingNote": {
+            "title": "全书导读：为什么曾以国内“极平等派”著称的罗尔斯，到了国际正义问题却显得出人意料地节制？",
+            "summary": "贝茨、波格等世界主义弟子原本盼着老师直接把无知之幕套用到全人类 80 亿个体上推出全球差异原则；罗尔斯却毅然拒绝并选择了更尊重历史多元的“万民社会”。",
+            "location": "The Law of Peoples, Parts I–IV §§1–18（1999:3–128）",
+            "closeReading": "读懂《万民法》必须先破除一种失望情绪：罗尔斯故意使用“人民（Peoples）”而非威斯特伐利亚主权“国家（States）”（§2），正是要剥夺传统主权国家那种“为了本国经济霸权或战略自保可以任意对外发动战争并残暴对待本国臣民”的绝对主权免责权！然而他同样坚决拒绝把全球变成一个消除国界的单一超级大福利国家（引用康德《永久和平论》“世界大一统帝国若非变成毫无生气的专制暴政，便会陷入无休止内战”，§4）。于是全书在“冷酷现实主义霸权”与“激进个人主义世界国家”之间走了一条极具争议却自洽的中间道路——政治宽容延伸至非自由的合宜社会。",
+            "sources": [
+              {
+                "label": "SEP · John Rawls §6",
+                "url": "https://plato.stanford.edu/entries/rawls/"
+              },
+              {
+                "label": "SEP · Global Justice",
+                "url": "https://plato.stanford.edu/entries/justice-global/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "rawls:work:law-of-peoples:sec:decent-peoples",
+              "kind": "chapter",
+              "name": "第 1–2 部·两步原初状态与“合宜等级制人民”的宽容边界",
+              "title": "《万民法》第 1–2 部·两步原初状态与“合宜等级制人民”的宽容边界",
+              "location": "LP Parts I–II §§1–12（1999:11–88）",
+              "text": "第 1 部构想自由民主人民的代表步入**第二次原初状态**（§3：各代表知道自己代表的是自由社会，却不知人口国土大小与自然资源富贫），一致推出八条传统国际法式的**万民法原则**（§4：人民自由独立、遵守条约、平等缔约、互不干涉、唯有自卫有权开战、尊重基本人权、遵守战时约束以及互助克服不利条件义务），并借历史“民主和平论”论证宪法民主社会之间罕有武力相向（§5）。全书最具胆识也最招自由派猛攻的转折落在第 2 部（§§7–12）：把自由主义内部的政治宽容原则推向国际场域，主张自由人民不仅应礼貌不侵略非自由但非扩张性的**合宜等级制人民**（decent hierarchical peoples，如虚构的具有非西式伊斯兰背景“卡赞尼斯坦” Kazanistan，§9），更应正式将其接纳为万民社会平等成员！条件是该社会必须同时满足对外和平、内部拥有真诚顾及全体成员福祉并接受异议申诉的**合宜协商等级制**、以及严格保障核心基本人权。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/rawls/",
+              "readingNote": {
+                "title": "精读要点：为什么要把《政治自由主义》的宽容延展到并未实施“一人一票选举”的合宜人民？",
+                "summary": "自由派批评罗尔斯背叛了个人平等权利底线去迎合父权宗法体制；罗尔斯则辩称强行以制裁或军事改造别国，恰恰背离了自由主义尊重民族自决的精神。",
+                "location": "LP §§3–12（两次原初状态 §3；合宜等级制 §§7–9）",
+                "closeReading": "精读第 1–2 部需聚焦两条尖锐分歧：1）**“宽容（Toleration）不是忍耐”**（§7）：自由社会在《政治自由主义》中承认哪怕某些宗教内部并未实行女性牧师选举，只要尊重自由政治宪法仍算合理；同理在国际场域，如果一个“合宜人民”真诚保障生命安全、免于奴役、良心宽容、允许集体申诉并听取异议、且绝不对邻邦发动侵略扩张，仅因为它的宪法并非西式个人主义一人一票自由民主制就加以经济惩罚甚至军事“解放”，这种文化帝国主义傲慢反而破坏了万民间的自尊与社会学习演进；2）**世界主义反驳**（Nussbaum, Pogge, Tan）：反问自由主义契约的最终道德单元归根结底应当是活生生的**个人**而非“群体人民”，若卡赞尼斯坦的底层民众或女性从未享有平等参政权，何以认为“人民代表”能代表他们拒绝全球自由正义？",
+                "sources": [
+                  {
+                    "label": "SEP · John Rawls §6.1–6.2",
+                    "url": "https://plato.stanford.edu/entries/rawls/"
+                  },
+                  {
+                    "label": "SEP · Global Justice",
+                    "url": "https://plato.stanford.edu/entries/justice-global/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "rawls:work:law-of-peoples:sec:human-rights-duty",
+              "kind": "chapter",
+              "name": "第 3–4 部·急迫人权底线、正义战争与拒绝全球差异原则",
+              "title": "《万民法》第 3–4 部·急迫人权底线、正义战争与拒绝全球差异原则",
+              "location": "LP Parts III–IV §§10, 13–18（1999:78–81, 89–128）",
+              "text": "第 10 节与第 3 部“非理想理论”（§§13–16）处理“法外国家”（outlaw states）与贫弱“负担社会”（burdened societies）。首先，万民法中的**人权**被刻意界定为一项紧急不可让步的最低公共尺度（§10：免遭种族屠杀、奴役强迫劳动、足够生存权、基本财产、法律面前形式平等及有限良心信仰自由，从而将普遍自由民主选举与全面言论自由区隔为自由公民独享权利），并直接充当国家主权不干预原则的合法界碑（§§13–14 详述正义战争与核武器伦理界限，严厉谴责广岛轰炸及一切针对平民的恐怖战略）。而全书最具炸裂争议的论点位于 §§15–16：面对极度贫困的“负担社会”，万民社会确实承担严格的**援助义务**（duty of assistance，以协助其建立起自主良序或合宜治理体制为**明确终点目标**）；然而罗尔斯极其明确地**拒绝将“差异原则”全球化**（§16）：国家贫富关键在于自身政治文化与制度品性，而非单纯自然资源或国际秩序使然，无终点的全球均贫富既忽略一国自立责任，亦缺乏政治可行性。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/justice-global/",
+              "readingNote": {
+                "title": "精读要点：从“日本 vs 阿根廷”对比看托马斯·波格对罗尔斯“制度解释盲区”的犀利批驳",
+                "summary": "罗尔斯声称“没有天然资源也能靠良好政治文化富裕（如日本），资源丰富若政治腐败照样破产（如阿根廷）”——世界主义者波格直接拿全球贸易和独裁资源特权反击。",
+                "location": "LP §§10, 13–18（人权 §10；援助义务 §§15–16；全球差异原则拒斥 §16）",
+                "closeReading": "精读 §§15–16 是理解当代全球正义（Global Justice）学派分裂的分水岭：1）罗尔斯（1999:108–119）认为一旦两个相邻国家同样起步后，一个国民勤俭节制、尊重人权女性平权而积累起富裕，另一个却挥霍人口无节制而停滞，难道前者应当世世代代无休止靠“全球差异原则”去补贴后者吗？这就需要设定明确“截止点（cut-off point）”；2）**查尔斯·贝茨（Beitz）与托马斯·波格（Pogge）的反驳**指出罗尔斯落入了严重的“解释性民族主义（explanatory nationalism）”错误——当今贫穷独裁国家之所以腐败内战，绝非孤立关起门来自造成的“本土文化问题”，而是早已深嵌在一个由西方跨国公司、国际借款规则（借贷特权）与军火资源贸易体系构成且极不公正的**全球基本结构**之中！这恰恰反过来触发了罗尔斯自己的“背景正义”原则应当向全球结构扩展。",
+                "sources": [
+                  {
+                    "label": "SEP · Global Justice §3–4",
+                    "url": "https://plato.stanford.edu/entries/justice-global/"
+                  },
+                  {
+                    "label": "SEP · John Rawls §6.3",
+                    "url": "https://plato.stanford.edu/entries/rawls/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "rawls:work:restatement",
+          "title": "作为公平的正义：正义新论",
+          "aliases": [
+            "Justice as Fairness: A Restatement"
+          ],
+          "year": "2001",
+          "maturity": "guided",
+          "description": "罗尔斯一生最后一部课堂教学定本精华，以极大篇幅回应了三十余年来各方质疑并统合《正义论》与《政治自由主义》。尤为震撼的是第 4 部系统对比五种政经体制，公开批判表面高福利实则纵容极少数巨富垄断生产资本的“福利国家资本主义”，鲜明倡导广泛分散生产资料与人力资本所有权以捍卫政治平等的**财产所有制民主**（Property-Owning Democracy）。",
+          "attribution": "哈佛大学多年课堂讲义定稿，2001 年由埃琳·凯利（Erin Kelly）整理出版",
+          "edition": "五大部分 §§1–60；哈佛大学出版社 2001 年版",
+          "source": "https://plato.stanford.edu/entries/rawls/",
+          "catalog": "https://plato.stanford.edu/entries/justice-distributive/",
           "readingNote": null,
           "sections": []
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "rousseau",
@@ -15250,33 +16864,86 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "language",
       "maturity": "deep",
-      "summary": "二十世纪语言哲学的双峰人物。早期《逻辑哲学论》以图像论为语言与世界划定清晰界限，启发了逻辑实证主义；后期《哲学研究》彻底反叛自身旧作，以“语言游戏”“生活形式”和“反私人语言论证”重塑了当代心灵与意义哲学。",
+      "summary": "二十世纪分析哲学史上独一无二的双重革命者。早期《逻辑哲学论》融合弗雷格与罗素的数理逻辑革命，以“图像论”和真值函项严厉划定可说经验事实与不可说逻辑/伦理/神秘之界限；中期陷入“颜色不相容难题”后自我反叛，后期《哲学研究》彻底颠覆词与物的指称图像，转向“语言游戏”“意义即用法”“遵守规则”与反私人语言论证的语法治疗，临终笔记《论确然性》更以“门轴”信念重塑现代怀疑论争论。",
+      "scopeNote": "极其罕见地前后创建了彼此激烈交锋的两套哲学典范，且生前与身后出版层界限分明：整个生前出版的哲学专著仅《逻辑哲学论》一部（1921 年《逻辑哲学论》德文刊行，1922 年拉姆齐助译英德对照版出版；另仅 1929 年短文《关于逻辑形式的若干评论》及小学拼写词典问世）。1929 年重返剑桥后经历剧烈过渡期（遗留《哲学评论》《大打字稿》及 1933–1935 年向学生口述的《蓝皮书与棕皮书》）。身后由安斯康姆、里斯、冯·赖特等文学遗嘱执行人整理刊出《哲学研究》（1953，第 1 部定稿于 1945–1946 年，第 2 部实为 1946–1949 年心理学哲学残篇——2009 年哈克/舒尔特第 4 版改题《心理学哲学片断》PPF）、《数学基础研究》（1956）及临终十八个月手稿《论确然性》（1969）。",
       "source": "https://plato.stanford.edu/entries/wittgenstein/",
+      "additionalSources": [
+        {
+          "label": "SEP · Wittgenstein's Logical Atomism",
+          "url": "https://plato.stanford.edu/entries/wittgenstein-atomism/"
+        },
+        {
+          "label": "SEP · Rule-Following and Intentionality",
+          "url": "https://plato.stanford.edu/entries/rule-following/"
+        },
+        {
+          "label": "SEP · Private Language",
+          "url": "https://plato.stanford.edu/entries/private-language/"
+        },
+        {
+          "label": "SEP · Certainty",
+          "url": "https://plato.stanford.edu/entries/certainty/"
+        }
+      ],
+      "corpus": {
+        "note": "《逻辑哲学论》（TLP）按十进制命题编号 §§1–7 全球通行引证，英译以 Ogden/Ramsey 版（1922，获维氏本人审校）与 Pears/McGuinness 版（1961）并称标准；开放德英对照数字版见 Kevin Klement 编校网站及古腾堡计划。《哲学研究》（PI）第 1 部以 §§1–693 节号引证，2009 年 Wiley-Blackwell 第 4 修订版（P.M.S. Hacker & Joachim Schulte 编注，含德英对照）将原第 2 部按 §§1–372 重新分节标为 PPF。《论确然性》（OC）按 §§1–676 节号引证。全部手稿（MS/TS 编号）已由挪威卑尔根大学维特根斯坦档案馆（WAB）数字化公开；中文通行贺绍甲、韩林合、陈嘉映、涂纪亮等译本。",
+        "references": [
+          {
+            "label": "SEP · Ludwig Wittgenstein 主条目",
+            "url": "https://plato.stanford.edu/entries/wittgenstein/"
+          },
+          {
+            "label": "WAB · 卑尔根大学维特根斯坦手稿档案馆",
+            "url": "https://wab.uib.no/"
+          },
+          {
+            "label": "Kevin Klement · Tractatus 德/英三版对照开放本",
+            "url": "https://people.umass.edu/klement/tlp/tlp.html"
+          }
+        ]
+      },
+      "keywords": [
+        "图像论",
+        "可说与不可说",
+        "语言游戏",
+        "遵守规则",
+        "私人语言"
+      ],
       "featuredWorkTitles": [
         "逻辑哲学论",
-        "哲学研究"
+        "哲学研究",
+        "论确然性"
       ],
       "themes": [
         {
           "id": "wittgenstein:theme:picture-theory",
-          "title": "图像论与可说/不可说界限",
-          "guide": "早期认为命题是事实的逻辑图像，与世界共享逻辑形式；凡属伦理、美学与世界整体意义皆在事实之外，只能“显示”而不能“言说”。",
+          "title": "逻辑原子主义、图像论与可说/不可说界限",
+          "guide": "主张哲学混乱源于误解语言逻辑，企图从思想内部为表达能力划界：基本命题借与原子事态共享逻辑形式而构成实在图像，一切复杂命题皆基本命题的真值函项；凡越出经验事实之物（逻辑形式自身、伦理价值、美学与人生意义）均“不可说而只可显示”，必须保持沉默。",
           "workIds": [
             "wittgenstein:work:tractatus"
           ]
         },
         {
           "id": "wittgenstein:theme:language-games",
-          "title": "语言游戏、家族相似与意义即用法",
-          "guide": "后期放弃寻找一切语言的共同本质，指出“意义就是词在语言中的用法”；概念之间如家族成员般交错相似，语言植根于共同的“生活形式”。",
+          "title": "意义即用法、语言游戏与家族相似",
+          "guide": "彻底打碎早年追求“一切语言共同逻辑本质”与“词即实体标签”的奥古斯丁语言图像，回到日常粗糙地面：语词像工具箱里各司其职的工具，其意义多半就是它在具体“语言游戏”中的公共用法；而像“游戏”这样缺乏唯一共同本质的家族概念，仅凭层层交叠的“家族相似”便已足够清晰运作。",
           "workIds": [
+            "wittgenstein:work:blue-brown-books",
             "wittgenstein:work:investigations"
           ]
         },
         {
           "id": "wittgenstein:theme:rule-private",
-          "title": "遵守规则、私人语言与确然性",
-          "guide": "反驳“只有说话者自己懂的私人感觉语言”之可能，揭示遵守规则本质上是公共实践；晚年《论确然性》探讨支撑一切怀疑与求证的“河床”信念。",
+          "title": "遵守规则悖论、生活形式与反私人语言论证",
+          "guide": "如果词的意义在于按规则使用，那么单凭内省心像或文字诠释永远不能决定下一步如何才算符合规则（遵守规则悖论）——遵守规则归根结底是经由训练扎根于共同“生活形式”的盲目惯例实践。正因没有脱离公共检验的“正确 vs 自以为正确”标准，一种原则上只指涉个人私密感觉的“私人语言”根本不可能成立。",
+          "workIds": [
+            "wittgenstein:work:investigations"
+          ]
+        },
+        {
+          "id": "wittgenstein:theme:certainty-therapy",
+          "title": "语法治疗方法与《论确然性》“门轴”信念",
+          "guide": "拒绝让哲学充当提供超物理理论假说的准科学，将哲学重建为驱散语言“空转”迷惑的概观治疗——“给苍蝇指出飞出捕蝇瓶的出路”。晚年回应摩尔常识证明时，揭示支撑人类一切怀疑与求证的并非先验绝对公理，而是随实践与时代“河床”缓缓流转的免疑“门轴”信念（hinges）。",
           "workIds": [
             "wittgenstein:work:investigations",
             "wittgenstein:work:on-certainty"
@@ -15287,92 +16954,377 @@ window.philosophyAtlasData = {
         {
           "from": "wittgenstein:theme:picture-theory",
           "to": "wittgenstein:theme:language-games",
-          "label": "由逻辑本质转向日常实践",
-          "note": "后期维特根斯坦明确把《逻辑哲学论》的结晶般的逻辑纯粹性当作核心批判对象，回到粗糙的日常语言地面。"
+          "label": "自我叛离",
+          "note": "1929 年颜色不相容难题击垮基本命题逻辑独立性假设；后期在《哲学研究》正面拆毁自身早年“结晶般的纯粹逻辑”与单一指称图像。"
         },
         {
           "from": "wittgenstein:theme:language-games",
           "to": "wittgenstein:theme:rule-private",
-          "label": "用法观的公共实践检验",
-          "note": "若意义即用法，规则如何约束下一步应用？私人语言论证排除了纯内在标准，确立了公共共同体的根本地位。"
+          "label": "公共检验",
+          "note": "一旦宣布“意义即用法”，就必须回答“谁保证我这次用法算遵守了规则？”——遵守规则与反私人语言论证最终锁定公共生活形式为终极准绳。"
+        },
+        {
+          "from": "wittgenstein:theme:picture-theory",
+          "to": "wittgenstein:theme:certainty-therapy",
+          "label": "治疗转型",
+          "note": "早年企图用一部一劳永逸的哲学真命题梯子结束全部形而上学；晚期转向逐案拆解语词脱离日常游戏引发的精神痉挛。"
+        },
+        {
+          "from": "wittgenstein:theme:rule-private",
+          "to": "wittgenstein:theme:certainty-therapy",
+          "label": "基底拓展",
+          "note": "生活形式共识进一步在《论确然性》中被刻画为嵌套于行动与语言训练中的“世界图像”与“门轴”结构，揭示笛卡尔式全面怀疑之语法无意义。"
         }
       ],
       "works": [
         {
           "id": "wittgenstein:work:tractatus",
           "title": "逻辑哲学论",
-          "aliases": [],
+          "aliases": [
+            "Tractatus Logico-Philosophicus",
+            "TLP"
+          ],
           "year": "1921",
           "maturity": "deep",
-          "description": "维特根斯坦生前唯一出版的哲学著作，以七条层层嵌套的格言式命题，界定语言表达思想的逻辑边界。",
+          "description": "二十世纪最具奇崛美学张力与逻辑野心的哲学奇书（维特根斯坦一战战壕笔记凝练而成，序言直言“书中所论问题已在根本上得到最终解决”）。全书以七条编号命题层层展开本体论、图像论、真值函项逻辑与伦理沉默观，旨在从语言逻辑内部清除全部伪哲学命题，同时在结尾自嘲式地宣告自身命题皆是必须跨过扔掉的梯子。",
+          "edition": "序言与七级十进制命题 §§1–7（Ogden/Ramsey 1922；Pears/McGuinness 1961）",
           "source": "https://people.umass.edu/klement/tlp/tlp.html",
-          "readingNote": null,
+          "catalog": "https://www.gutenberg.org/ebooks/5740",
+          "readingNote": {
+            "title": "全书导读：为什么维特根斯坦致出版商信中说“这部书没写出来的另一半才是伦理核心”？",
+            "summary": "维也纳学派把《逻辑哲学论》当作反形而上学的实证主义圣经；维特根斯坦本人却告诉冯·菲克：全书真正要点恰在于划清可说事实之后，为伦理与生命意义留出敬畏沉默。",
+            "location": "TLP Preface, §§1–7",
+            "closeReading": "全书结构严密得如同一架晶体时钟：从“世界是事实的总和”切入（§1），导出必然要求简单不变“对象”支撑意义确定性的逻辑原子论（§2），进而阐述思想和命题怎样通过“逻辑形式”充当实在图像（§§2.1–4）；随后将一切复杂科学句子还原为基本命题的真值函项并证明逻辑不过是空洞重言式（§§5–6.1）。真正令维也纳学派尴尬的是最后十余页（§§6.4–7）：维氏冷峻宣布科学即使解决了一切可能经验问题，“我们的生命问题还根本没有触及”（§6.52），并围绕 §6.54“梯子”留下了当代哲学最激烈的“传统可显示真理说 vs 坚决无意义读法”大论战。",
+            "sources": [
+              {
+                "label": "SEP · Ludwig Wittgenstein §2",
+                "url": "https://plato.stanford.edu/entries/wittgenstein/"
+              },
+              {
+                "label": "SEP · Wittgenstein's Logical Atomism",
+                "url": "https://plato.stanford.edu/entries/wittgenstein-atomism/"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "wittgenstein:work:tractatus:sec:world-facts",
               "kind": "chapter",
-              "name": "世界是事实的总和与图像论",
-              "title": "《逻辑哲学论》世界是事实的总和与图像论",
-              "location": "§§1–2.225, 3–4.06",
-              "text": "开篇断言“世界是一切发生的事情”，进而说明思想与基本命题通过与事态共享同一逻辑形式而成为实在的图像，复合命题则是基本命题的真值函项。",
+              "name": "命题 1–3.344·世界作为事实总和、简单对象与图像论",
+              "title": "《逻辑哲学论》命题 1–3.344·世界作为事实总和、简单对象与图像论",
+              "location": "TLP §§1–3.344（重点 §§1–1.1, 2.01–2.0271, 2.1–3.3）",
+              "text": "开卷以斩钉截铁的本体论反转破除传统实体哲学：“1 世界是一切发生的事情。1.1 世界是事实的总和，而非事物的总和。”之所以如此，因为孤立原子名称如“苏格拉底”本身没有真假；唯有把简单**对象**（Gegenstände）编织进某种结构关系的**原子事态**（Sachverhalte）之存在或不存在，才构成“事实”（§§2–2.06）。为何世上必须存在绝对不可毁灭、无复合性的“简单对象”？§2.0211 给出纯粹先验逻辑论证：假如没有简单对象充当终极指称基石，那么一个命题究竟有没有确定意义（Sinn），就得永远依赖另一个说明其复合名称存在与否的命题是否碰巧为真——这就永远无法画出世界的可靠图像！随后的**图像论**（§§2.1–3.1）论证：就像五线谱、黑胶唱片纹路与音乐声波共享相同的“投射规则”，命题作为事实通过与事态共有同一**逻辑形式**来描摹可能事态（从而具有真假两极性 bipolarity），并重申弗雷格语境原则（§3.3）：“只有命题才有意义；只有在命题语境中名称才有指称。”",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://people.umass.edu/klement/tlp/tlp.html",
+              "readingNote": {
+                "title": "精读要点：从 §2.0211 的“意义确定性先验要求”看为什么一个不曾举例的“简单对象”注定要崩塌",
+                "summary": "整部《逻辑哲学论》居然一个具体的“简单对象”或“基本命题”例子都没举出来！正是这个先验盲点在十年后亲手推翻了全书。",
+                "location": "TLP §§1–3.344（简单对象 §§2.02–2.0271；图像论 §§2.1–2.225；语境原则 §3.3）",
+                "closeReading": "精读开头三组命题要看清维特根斯坦当时与罗素的深刻分歧：1）罗素把逻辑原子想象成经验主义可亲知的“红色感官斑块”，维氏却走纯粹先验康德式路线（只靠 §2.0211 逻辑演绎“必须有简单对象以便任何句子能独立拥有清晰真值条件”，却根本拒绝从经验心理学里指定谁是简单对象）；2）恰恰因此，当 1929 年维氏重新面对“视野里某一点同时是全红和全绿必然矛盾”（颜色不相容难题）时，他突然发现原本相互彻底逻辑独立的“基本命题”幻想破产了——红与绿并不是孤立图像原子，而是属于“颜色空间”整套句法尺子系统！这一顿悟直接引爆《哲学研究》的诞生。",
+                "sources": [
+                  {
+                    "label": "SEP · Wittgenstein's Logical Atomism §2–4",
+                    "url": "https://plato.stanford.edu/entries/wittgenstein-atomism/"
+                  },
+                  {
+                    "label": "Kevin Klement · TLP §§1–3",
+                    "url": "https://people.umass.edu/klement/tlp/tlp.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "wittgenstein:work:tractatus:sec:logic-tautology",
+              "kind": "chapter",
+              "name": "命题 4–6.241·真值函项、重言式与“基本思想”",
+              "title": "《逻辑哲学论》命题 4–6.241·真值函项、重言式与“基本思想”",
+              "location": "TLP §§3.331–3.333, §§4.0312–6.241（重点 §4.0312, §5, §6, §6.1）",
+              "text": "第 4.0312 节亮出全书骄傲的**基本思想**（Grundgedanke）：“‘逻辑常项’并不作任何东西的代表，事实的逻辑是不能被图像描摹的！”针对弗雷格和罗素把“否定（~）”“蕴含（→）”等逻辑联结词当成某种神秘的“逻辑对象”或抽象真值关系，维特根斯坦发明真值表方法证明：一切复合命题无非是基本命题的**真值函项**（§5），甚至全部人类可表达经验命题均可通过反覆应用联合否定算子 `N(ξ)` 按唯一一般命题形式 `[p, ξ, N(ξ)]` 机械生成（§6）！在此照耀下，传统被捧上神坛的必然逻辑定律（如 `p ∨ ~p` 排中律）瞬间显形为**重言式**（Tautologie，§6.1）——它在基本命题一切真假组合下皆取“真”，矛盾式皆取“假”，因而二者皆**缺乏意义内容**（sinnlos，就像说“要么下雨要么不下雨”，其实对今天天气只字未提！§4.461）。同时藉 §3.331–3.333 驳倒罗素为避开集合悖论而强造的繁琐“类型论”：语法规则绝不能通过元语言自我陈述来兜底，而只能从符号用法本身显现。",
+              "editorialPassage": true,
+              "reference": "https://people.umass.edu/klement/tlp/tlp.html",
+              "readingNote": {
+                "title": "精读要点：从“逻辑命题不描摹事实（sinnlos）”到维也纳学派的“可证实性原则”挪用",
+                "summary": "维特根斯坦精准区分“缺乏实质内容的（sinnlos，逻辑重言式）”与“违背语法的无意义废话（unsinnig，哲学形而上学陈述）”。",
+                "location": "TLP §§4.0312, 4.46–4.4661, §§5–6.241",
+                "closeReading": "紧扣这一部分最容易看穿逻辑实证主义与早期维特根斯坦的“同床异梦”：1）卡尔纳普与石里克如获至宝地拿走“只有偶然可真可假的经验命题才算真正有意义画像，逻辑数学纯属同义反复重言式，其余形而上学一概属于误把形式概念当实体名词造成的无意义伪陈述（§4.003, §4.1272）”作为反玄学大棒；2）然而维特根斯坦在 §6.13 强调“逻辑不是一门学说，而是世界的镜像，逻辑是先验的（transcendental）”，又在 §6.375 指出自然因果“必然性”绝非逻辑必然性（只有逻辑必然性存在，没有超逻辑的物理铁律），彻底切断了唯科学主义傲慢，为 §6.4 伦理神秘留足位置。",
+                "sources": [
+                  {
+                    "label": "SEP · Ludwig Wittgenstein §2.2–2.3",
+                    "url": "https://plato.stanford.edu/entries/wittgenstein/"
+                  },
+                  {
+                    "label": "SEP · Wittgenstein's Logical Atomism §5–6",
+                    "url": "https://plato.stanford.edu/entries/wittgenstein-atomism/"
+                  }
+                ]
+              }
             },
             {
               "id": "wittgenstein:work:tractatus:sec:say-show",
               "kind": "chapter",
-              "name": "可说与不可说、梯子隐喻",
-              "title": "《逻辑哲学论》可说与不可说、梯子隐喻",
-              "location": "§§6.4–7",
-              "text": "伦理价值与生命意义不在世界事实之内；全书以著名的“过河拆梯”作结——理解这些命题的人终将看清它们是无意义的，而“对于不可说的东西，必须保持沉默”。",
+              "name": "序言与命题 6.4–7·可说与不可说、神秘之域与“梯子”争论",
+              "title": "《逻辑哲学论》序言与命题 6.4–7·可说与不可说、神秘之域与“梯子”争论",
+              "location": "TLP Preface; §§4.112–4.1212, §§6.4–7",
+              "text": "经由 §4.112 宣判“哲学不是自然科学之一，不是一套学说，而是阐明思想的活动”及 §4.1212“可以显示（gezeigt）的东西，不能被说（gesagt）出来”，全书第 6.4 节直转直下推向震撼人心的伦理—存在结论：“一切命题都具有同等价值”（§6.4）。凡发生在世界内部的一切事件皆是偶然事实——如果伦理善恶、美学与生命意义存在绝对价值，它就**必然位于世界之外**，绝无法被写进任何有真有假的经验命题之中（§§6.41–6.421）！“世界是怎样的，对高高在上的东西而言完全无关紧要……神秘的（das Mystische）不是世界是怎样的，而是**世界竟是存在的**”（§§6.432, 6.44）。全书最终在 §§6.54–7 以惊世自我消解收尾：读懂我的人最终会认出我写的这些哲学命题本身皆是**无意义的（unsinnig）**，犹如爬上去之后必须一脚踢开的梯子；唯当扔掉梯子正确地看待世界后，全书只留下一句终极律令：“7 对于不可说的东西，必须保持沉默。”",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://people.umass.edu/klement/tlp/tlp.html",
+              "readingNote": {
+                "title": "精读要点：传统“不可言说真理说” vs “坚决读法（Resolute Reading）”——梯子下面到底有没有秘密宝藏？",
+                "summary": "当代维氏学界半个世纪的最大公案：§6.54 里的“无意义”究竟指“言说失败却依然暗中显示出深奥形而上结构”，还是字面彻底的“纯粹胡说”？",
+                "location": "TLP Preface; §§4.12–4.1212; §§6.4–7（焦点 §6.54）",
+                "closeReading": "精读 §§6.4–7 必须掌握这场堪称 20 世纪解释学典范的世纪之辩：1）**传统正统读法**（Anscombe, Geach, Hacker）：严格坚持“说”与“显示”二元，认为像“世界由事实构成”“逻辑形式”这样的句子虽因违反逻辑句法而算无意义（unsinnig），却在“企图言说”的过程中巧妙“显示”出了真正存在却不可直说的世界—语言本质结构（即存在某种“实质性的深刻无意义”）；2）**坚决读法 / 新维特根斯坦派**（Cora Diamond, James Conant）：犀利抗议“把废话分成浅薄胡说和深奥却不可说真理的胡说”恰恰违背了序言与 §6.54——“无意义就是像‘小猪飞上天’一样的彻头彻尾废话！”。在坚决读法看来，整部《逻辑哲学论》从第 1 条到第 6 条根本就是故意迎合读者的形而上幻觉，让你爬到顶梯时突然发现脚下踩空、自觉放弃寻找超验哲学理论的冲动——这也就惊人地拉近了早晚期维特根斯坦“治疗性哲学”的内在连续性。",
+                "sources": [
+                  {
+                    "label": "SEP · Ludwig Wittgenstein §2.4",
+                    "url": "https://plato.stanford.edu/entries/wittgenstein/"
+                  },
+                  {
+                    "label": "Kevin Klement · TLP §§6.4–7",
+                    "url": "https://people.umass.edu/klement/tlp/tlp.html"
+                  }
+                ]
+              }
             }
           ]
         },
         {
+          "id": "wittgenstein:work:blue-brown-books",
+          "title": "蓝皮书与棕皮书",
+          "aliases": [
+            "The Blue and Brown Books"
+          ],
+          "year": "1958",
+          "maturity": "guided",
+          "description": "连接早晚期思想转向的关键过渡文献。针对《逻辑哲学论》被颜色不相容难题击垮后，维特根斯坦在讲堂中全面清算导致哲学形而上学痉挛的两大根源——对普遍本质的盲目渴求（craving for generality）与“寻找与实质名词对应的精神实体”误区，首次大篇幅引入“语言游戏”教学实验，拆解思想究竟是大脑内部神秘过程还是符号操作实践。",
+          "attribution": "1933–1935 年剑桥口述讲义整理，1958 年由里斯编校出版",
+          "edition": "Blue Book（1933–1934）与 Brown Book（1934–1935）；Blackwell 出版",
+          "source": "https://plato.stanford.edu/entries/wittgenstein/",
+          "catalog": "https://wab.uib.no/",
+          "readingNote": null,
+          "sections": []
+        },
+        {
           "id": "wittgenstein:work:investigations",
           "title": "哲学研究",
-          "aliases": [],
+          "aliases": [
+            "Philosophical Investigations",
+            "PI"
+          ],
           "year": "1953",
           "maturity": "deep",
-          "description": "二十世纪最具颠覆性的哲学著作之一，以对话与思想实验的方式将哲学重构为消除语言误用所生迷惑的“治疗”活动。",
-          "attribution": "身后由安斯康姆与里斯整理出版",
-          "source": "https://danielwharris.com/teaching/364/readings/WittgensteinInvestigations.pdf",
-          "readingNote": null,
+          "description": "二十世纪哲学最具颠覆力的格言对话体杰作（第 1 部 §§1–693 定稿于 1945 年，第 2 部为 1946–1949 年心理学哲学札记）。全书彻底破除早年《逻辑哲学论》“一切语言共有唯一本质”的结晶幻象，借“奥古斯丁语言图像”“建筑工语言游戏”“家族相似”“哲学治疗”“遵守规则悖论”与“反私人语言论证”彻底重写当代语言、心灵与行动哲学。",
+          "attribution": "身后由安斯康姆（G.E.M. Anscombe）与里斯（R. Rhees）整理出版",
+          "edition": "第 1 部 §§1–693；第 2 部（2009 年 Hacker/Schulte 第 4 版重编为 PPF §§1–372）",
+          "source": "https://plato.stanford.edu/entries/wittgenstein/",
+          "catalog": "https://www.wiley.com/en-us/shop/general-philosophy/philosophical-investigations-4th-edition-p-9781405159289",
+          "readingNote": {
+            "title": "全书导读：没有中心论点的“风景素描集”，如何发动了对西方两千年心智图像的爆破？",
+            "summary": "维氏在序言自述放弃长篇线性推论而写下一本“由不同方向反复穿越同一片思想原野的风景素描”，实则每一则譬喻都在治疗某种深层概念错觉。",
+            "location": "Philosophical Investigations Preface, Part I §§1–693 & PPF",
+            "closeReading": "阅读《哲学研究》最忌只挑出几句口号（如“意义就是用法”）：维特根斯坦在 §§1–88 循序拆解指称本质论与定义幻想；§§89–137 转而审视自身早年《逻辑哲学论》为何执迷于结晶般纯粹逻辑，并确立“无理论、只作语法治疗”的方法论准则；§§138–242 步步紧逼“哪怕心里瞬间闪过公式或图画，也无法决定下一步行为算不算遵守规则”；接着立刻无缝切入 §§243–315 震惊全学界的反私人语言论证，直击笛卡尔与洛克式“唯有自己最确知内心感觉对象”的内省哲学传统；后续章节及第 2 部（PPF §xi）更以“看作（seeing-as）鸭兔图”深化知觉与解释的交织。",
+            "sources": [
+              {
+                "label": "SEP · Ludwig Wittgenstein §3",
+                "url": "https://plato.stanford.edu/entries/wittgenstein/"
+              },
+              {
+                "label": "Wiley · Philosophical Investigations 4th ed.",
+                "url": "https://www.wiley.com/en-us/shop/general-philosophy/philosophical-investigations-4th-edition-p-9781405159289"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "wittgenstein:work:investigations:sec:builders-family",
               "kind": "chapter",
-              "name": "奥古斯丁语言图像、语言游戏与家族相似",
-              "title": "《哲学研究》奥古斯丁语言图像、语言游戏与家族相似",
-              "location": "第1部 §§1–23, 43, 65–71",
-              "text": "以《忏悔录》的学语片段为靶子，指出语词并非都像标签一样命名对象；通过建筑工人的简单指令与“游戏”概念的无共同本质，提出“家族相似”与“意义即用法”。",
+              "name": "第 1 部 §§1–88·奥古斯丁图像、语言游戏与家族相似",
+              "title": "《哲学研究》第 1 部 §§1–88·奥古斯丁图像、语言游戏与家族相似",
+              "location": "PI Part I §§1–88（重点 §§1–23, 28, 43, 65–71）",
+              "text": "开篇第 1 节特意摘引奥古斯丁《忏悔录》卷一回忆学语的片段，提炼出缠绕西方两千年的原初语言迷思：**“语言中的语词命名对象；句子就是这些名称的联结。”**为了打破“一切词都像‘桌子’或‘苏格拉底’一样对应实体标签”的错觉，维氏先构想极简的**建筑工语言游戏**（§2：工匠只喊“方石！柱石！板石！”，助手递去相应石料——在这里“板石”根本不是描述对象的椭圆句，而是完整呼唤协作行动的指令！），随即提出**工具箱**类比（§11：语词的真实功能像锤子、钳子、锯子、胶水和尺子一样千差万别，甚至从“发誓、说笑话、祷告、演戏”到陈述事实各有无数**语言游戏**，§23），揭示“实指定义”（§28：指着两枚核桃说“这叫二”，听者若未事先掌握数词语法根本不知你指的是数字、颜色还是核桃！），总结出名言：**“对于很大一类情况（虽非全部），语词的意义就是它在语言中的用法”**（§43）。第 65–71 节借“游戏”（棋类、球类、纸牌、独角接抛）彻底推翻柏拉图式共同本质搜寻：各种游戏之间根本找不到任何全员共享的一条本质属性，只有层层重叠交错的**家族相似**（Familienähnlichkeiten），且带有模糊边界的概念（§71）在日常交际中完全足够可靠。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/wittgenstein/",
+              "readingNote": {
+                "title": "精读要点：从“五个红苹果”商店实验（§1）看奥古斯丁图像究竟错在哪里，以及 §43 的限定条件",
+                "summary": "维特根斯坦并不是说“名词从来不指物”，而是说“把名词指称当成整个语言唯一基本模型”会立刻误导我们在找不到对应物理物时去瞎编精神幽灵。",
+                "location": "PI I §§1–88（§1 苹果商店；§2–23 语言游戏；§43 用法；§§65–71 家族相似）",
+                "closeReading": "细读开篇 88 节须谨防两处误解：1）为什么第 1 节紧接着奥古斯丁引言就讲“去买‘五个红苹果’”？因为店员收到纸条后对“五个”的反应是边念数字边数数、对“红”是对照色卡取颜色、对“苹果”才是看实物种类——三个词在同一张极简单纸条里的用法逻辑截然不同，偏偏形而上学哲学家一看到表面长得一样的字词，就非要给“五”“红”“思考”“时间”全部捏造出看不见的精神实体来当指称对象！2）注意 §43 加了括号谨慎限定“对于很大一类情况——虽然并非全部”——它并非另一条独断的“意义用法还原论大定理”，而是引导读者把视线从字典静态对应移开，去观察语词在人类生活流中的具体角色。",
+                "sources": [
+                  {
+                    "label": "SEP · Ludwig Wittgenstein §3.1–3.3",
+                    "url": "https://plato.stanford.edu/entries/wittgenstein/"
+                  },
+                  {
+                    "label": "Wiley · Philosophical Investigations",
+                    "url": "https://www.wiley.com/en-us/shop/general-philosophy/philosophical-investigations-4th-edition-p-9781405159289"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "wittgenstein:work:investigations:sec:philosophy-therapy",
+              "kind": "chapter",
+              "name": "第 1 部 §§89–137·回到粗糙地面与“治疗性哲学”方法",
+              "title": "《哲学研究》第 1 部 §§89–137·回到粗糙地面与“治疗性哲学”方法",
+              "location": "PI Part I §§89–137（并参 §38, §309）",
+              "text": "这组直接构成全书方法论枢纽的反思，把批判矛头对准了当年《逻辑哲学论》自己的幻想（§§89–108）：青年维特根斯坦曾以为日常模糊语言背后必藏着一颗如水晶般绝对纯粹坚硬的先验逻辑结构（§97），结果越是把先验理想逻辑磨得无比光滑，就越是走进“没有摩擦力、根本迈不开步子”的光滑冰面——**“我们要行走，需要摩擦，回到粗糙的地面上去！”**（§107）随后立下极具颠覆性的反理论哲学宣言：哲学的困惑并非需要发明科学新假设去解决的事实问题，而是“当语言去度假时”（§38）或我们被某种误导性“图像俘虏”时（§115）产生的概念缠结；因此“哲学不得以任何方式干扰语言的实际用法，它最终只能描述用法……它**让一切保持原样**”（§124）；哲学家的工作不是立下超验体系，而是通过**概观式呈现**（übersichtliche Darstellung，§122）把词从形而上学用法带回日常家乡（§116），就像**“给苍蝇指出飞出捕蝇瓶的路”**（§309），治好心灵里撞墙撞出的肿块（§119）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/wittgenstein/",
+              "readingNote": {
+                "title": "精读要点：“让一切保持原样”（§124）是政治文化保守主义，还是拒斥“元语言奠基”的哲学克制？",
+                "summary": "马尔库塞与盖尔纳曾猛批 §124 退回平庸常识而放弃批判；其实维特根斯坦指的是哲学家无权站在日常语言之外去“改良修正”逻辑文法。",
+                "location": "PI I §§89–137（结晶逻辑 §§97–108；治疗方法 §§109–133；§309）",
+                "closeReading": "精读方法论章段需理清常遭激烈攻击的两大争议：1）**“让一切保持原样”**（§124）：紧接前文讲的是逻辑与数学哲学——像罗素与早年维氏自己都曾以为日常算数或日常语言逻辑“不够精确有矛盾隐患”，需要用一套完美人工数理逻辑替代或替数学奠基；后期维氏彻底看清哲学无须也不可能充当各门实证科学的“超科学警察”，唯有看清日常语法运作本身就能消解伪悖论；2）**“静默主义（Quietism） vs 建设性理论”之争**：以哈克/贝克（Hacker/Baker）及麦克道威尔为代表的哲学治疗派强调维氏真正“没有提出任何哲学理论”；但批评者质疑“连说‘哲学不该建构任何理论、意义即用法’这本身难道不是一种宏大语言哲学元主张吗？”这一方法论张力恰是后期思想活力所在。",
+                "sources": [
+                  {
+                    "label": "SEP · Ludwig Wittgenstein §3.4",
+                    "url": "https://plato.stanford.edu/entries/wittgenstein/"
+                  },
+                  {
+                    "label": "SEP · Wittgenstein's Philosophy of Mathematics",
+                    "url": "https://plato.stanford.edu/entries/wittgenstein-mathematics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "wittgenstein:work:investigations:sec:rule-following",
+              "kind": "chapter",
+              "name": "第 1 部 §§138–242·遵守规则悖论、“盲目遵守”与生活形式",
+              "title": "《哲学研究》第 1 部 §§138–242·遵守规则悖论、“盲目遵守”与生活形式",
+              "location": "PI Part I §§138–242（重点 §§185–202, §§217–242）",
+              "text": "若语词意义系于按规则使用，那么一个规则究竟如何预先管住无限多未来案例？第 185 节设计著名的“+2”数列思想实验：学生已熟练写出 `...996, 998, 1000`，却接着写出 `1004, 1008, 1012`——当我大喊“错了！”时，他却诚恳回答“我以为刚才一直就是按这个意思做的：一千以前加二，一千以后加四呀！”第 198–201 节将这一危机推到极点，抛出震撼当代分析哲学的**遵守规则悖论**：任何有限数量的历史范例、心理图画或书面公式（若诉诸另一条规则来“诠释”它，又需要第三条规则无限倒退！），似乎都可以靠某种扭曲诠释而与“任何行动方式”强行吻合——如果一切行动都能被解释成符合规则，那么也就无所谓“符合”与“违背”了（§201a）！维氏紧接在 §201b 翻转破局：之所以产生悖论，是因为误以为理解规则必须经过一层**诠释**（Deutung）；事实上存在一种“不是诠释、而是直接在实践中显明什么叫遵守与违背”的把握规则方式（§201b）——当一切理由用尽、铲子碰到坚硬岩层反卷回来时，“我只能说：这就是我的所作所为”（§217），**“我盲目地遵守规则”**（§219）。于是 §202 与 §§241–242 得出基石结论：遵守规则是一种公共的**习俗、使用、制度**（§199），“并非在意见上一致，而是在**生活形式**（Lebensform）上一致”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/rule-following/",
+              "readingNote": {
+                "title": "精读要点：克里普克“怀疑论悖论（Kripkenstein）” vs 麦金/贝克/哈克的“语法消解派”之争",
+                "summary": "1982 年索尔·克里普克借 §§185–201 抛出震惊分析哲学的“加号/奎加（plus vs quus）”怀疑挑战，争论至今未休。",
+                "location": "PI I §§185–242（“+2” §185；悖论与破局 §§198–202；岩层与盲目 §§217–219；生活形式 §§241–242）",
+                "closeReading": "精读遵守规则章段必读克里普克《维特根斯坦论规则与私人语言》引发的大论战：1）**克里普克解读**：把 §201a 当成“维氏发现了一个极其恐怖的语义怀疑论——没有任何客观心理或历史事实能确定我过去用的是‘加（+）’还是‘奎加（⊕，大于57就输出5）’，因此根本不存在个人独立意义事实”，于是 §202 只能被迫采取类似休谟因果习惯的“怀疑论解决方案”（即靠整个语言共同体实际凑在一起一致认可来充当‘正确’断言条件）；2）**贝克/哈克与麦克道威尔反击**：指责克里普克完全看漏了 §201 的前半段与后半段——维氏恰恰用 §201a 归谬反证“把理解当成心灵内部死板公式再加上主观诠释”这条思路彻底荒唐，从而在 §201b 直接否定该怀疑前提并无须靠所谓“多数人投票表决真理”的社群相对主义来挽救意义！即便孤身在荒岛的鲁滨逊也能遵守自己习惯的实践规则，只要其行为在原则上具备可公共辨认的规范性背景。",
+                "sources": [
+                  {
+                    "label": "SEP · Rule-Following and Intentionality §1–4",
+                    "url": "https://plato.stanford.edu/entries/rule-following/"
+                  },
+                  {
+                    "label": "SEP · Ludwig Wittgenstein §3.5",
+                    "url": "https://plato.stanford.edu/entries/wittgenstein/"
+                  }
+                ]
+              }
             },
             {
               "id": "wittgenstein:work:investigations:sec:private-language",
               "kind": "chapter",
-              "name": "遵守规则悖论与反私人语言论证",
-              "title": "《哲学研究》遵守规则悖论与反私人语言论证",
-              "location": "第1部 §§185–202, 243–293",
-              "text": "论证任何有限范例都无法以纯心理诠释决定规则应用；并以“甲虫盒子”与私人感觉日记实验表明，脱离公共核验标准，所谓“正确使用感觉词”将失去意义。",
+              "name": "第 1 部 §§243–315·私人感觉日记、“甲虫盒子”与反私人语言论证",
+              "title": "《哲学研究》第 1 部 §§243–315·私人感觉日记、“甲虫盒子”与反私人语言论证",
+              "location": "PI Part I §§243–315（重点 §§243–246, 258, 265, 293）",
+              "text": "紧扣遵守规则结论，第 243 节正式迎战近代哲学（从笛卡尔到罗素感觉材料论）最根深蒂固的私密意识城堡——**私人语言**（Privatsprache）：即那种词汇只指向“只有说话者自己才可能知道的当下直接私密感觉、原则上绝对无法让任何他人理解”的语言是否可能？第 258 节设计著名的**私人感觉日记**实验：假设我在内心集中注意力指向一种痛感或怪异感觉，在日历上写下记号 `S` 发誓以后凡再出现同一感觉就记下 `S`。维氏犀利拆穿其虚幻：在完全隔绝外部公共身体表现与客观核对机制的情况下，过几天我再记下 `S` 时凭什么区分“我真正遵循了原先 `S` 的用法规则”还是“我只是错误地误以为它和上次是同一种感觉”？就像第 265 节设想“为了核实记忆里记住的火车时刻表是否准确，只能再掏出记忆里的另一页时刻表来对照，好比多买几份同一天的早报来证明报纸没撒谎”——当外在独立标准全部归零时，**“凡我觉得对的，就叫作对；这意味着这里根本谈不上什么‘对’”**（§258）！全篇第 293 节更以惊心动魄的**盒子里的甲虫**譬喻彻底击碎内心对象指称模型：假设每人手里都有一个绝不让别人窥见的盒子，各自都管里面东西叫“甲虫”——哪怕每个盒子里装着完全不同的怪物甚至**盒子里空无一物**，都不妨碍“甲虫”一词在公共社会里一模一样地流传使用，从而反证痛感词在语言游戏里的功能绝非指涉那个私密内观盒子里的怪物！",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/private-language/",
+              "readingNote": {
+                "title": "精读要点：“反私人语言论证”是不是粗暴否认人有真实痛觉的行为主义（Behaviorism）？",
+                "summary": "“你岂不是认为痛感不过是捂着脸哀嚎的外部行为动作、里面其实根本没有痛？”第 304 节正面迎击了这一流传最广的误读。",
+                "location": "PI I §§243–315（日记 §258；早报 §265；甲虫 §293；非行为主义澄清 §§304–308）",
+                "closeReading": "精读 §§243–315 务必划清两条最常被混为一谈的界线：1）**并非否定内在疼痛本身，而是摧毁“语法对象模型”**（§§304–308）：维氏在第 304 节大声反驳“痛不是某物（a something），却也不是无物（a nothing）！”，我们要拒斥的仅仅是“把‘痛’幻想成一种像脑海里的小石头/盒子甲虫那样只有你自己摸得着、然后靠私密贴标签来命名的私有内观物件”！婴儿先是自然哭喊，成年人教他用“我好痛”去替代原始哭喊表达痛楚（§244），从而将疼痛纳入了公共可理解的身体生活语法网络；2）**“我怎么知道自己在痛？”的语法荒谬性**（§246）：说“只有我知道自己是否真正疼痛”纯属哲学习惯制造的假语法——正因为“知道”在语言游戏里必然伴随“可能怀疑、查证、搞错”，对自己喊“我痛”根本谈不上“知道”，别人通过看我面色惨白和听我喊叫反而能“知道”我在痛！",
+                "sources": [
+                  {
+                    "label": "SEP · Private Language §1–5",
+                    "url": "https://plato.stanford.edu/entries/private-language/"
+                  },
+                  {
+                    "label": "SEP · Ludwig Wittgenstein §3.6",
+                    "url": "https://plato.stanford.edu/entries/wittgenstein/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "wittgenstein:work:on-certainty",
           "title": "论确然性",
-          "aliases": [],
+          "aliases": [
+            "On Certainty",
+            "Über Gewißheit",
+            "OC"
+          ],
           "year": "1950–1951/1969",
-          "maturity": "guided",
-          "description": "回应摩尔对外部世界存在的常识证明，指出基础常识命题既非经验证实也非武断假设，而是使一切怀疑得以展开的“铰链”与河床。",
-          "attribution": "临终笔记整理出版",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "维特根斯坦人生最后十八个月在抗癌病榻旁写下的临终巅峰笔记（1969 年由安斯康姆与冯·赖特整理刊出）。以 G.E. 摩尔著名的“常识辩护”（“这儿是一只手”）与笛卡尔外部世界怀疑论为切入点，彻底重构知识、怀疑与信念根基的关系，留下“世界图像”（Weltbild）、“思想河床”与“门轴命题”（hinges）三大不朽认识论隐喻。",
+          "attribution": "临终手稿（1949–1951）由安斯康姆与冯·赖特整理出版",
+          "edition": "§§1–676；Blackwell 德英对照本（1969）",
+          "source": "https://plato.stanford.edu/entries/certainty/",
+          "catalog": "https://www.wiley.com/en-us/shop/general-philosophy/on-certainty-p-9780631169406",
+          "readingNote": {
+            "title": "全书导读：为什么说“常识哲学家摩尔”和“极端怀疑论者”其实犯了同一个语法错误？",
+            "summary": "怀疑论者问“你凭什么知道自己有两只手？”，摩尔举起双手回答“我确知这儿有一只手！”——维特根斯坦却同时给双方亮出语法红牌。",
+            "location": "On Certainty §§1–676（重点 §§1–105, §§140–166, §§341–358）",
+            "closeReading": "全书起源于 1949 年维氏访美期间与学生诺曼·马尔科姆深入切磋摩尔 1925《捍卫常识》和 1939《外部世界的证明》。维特根斯坦洞见极深地指出：摩尔和怀疑论者都把“这儿是一只手”“地球早在我出生前就已经存在很多年了”当作跟“外头树上有只喜鹊”一样等待“寻找证据加以证实或反驳的普通经验认识命题”！然而一旦走进具体生活语境，恰恰因为没有任何比“我看清眼前自己这只手”更确定可靠的标准，所以在这个地方既谈不上合理“怀疑”，也根本无从谈起认知意义的“我知道”。知识与怀疑的大厦并不悬在空中，也并非锚定在柏拉图绝对天理上，而是牢牢卡在人类共同生活实践赖以运转的“门轴”上。",
+            "sources": [
+              {
+                "label": "SEP · Certainty",
+                "url": "https://plato.stanford.edu/entries/certainty/"
+              },
+              {
+                "label": "SEP · G. E. Moore",
+                "url": "https://plato.stanford.edu/entries/moore/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "wittgenstein:work:on-certainty:sec:moore-world-picture",
+              "kind": "chapter",
+              "name": "§§1–105·摩尔常识之手、世界图像与“思想河床”",
+              "title": "《论确然性》§§1–105·摩尔常识之手、世界图像与“思想河床”",
+              "location": "OC §§1–105（重点 §§1, 10–19, §§94–99）",
+              "text": "以正面审视摩尔名句“如果你知道这儿有一只手，我们就能把其余一切都承认给你”破题（§1）。维氏指出：在平常大白天我举起自己的手，“我*知道*这是一只手”这句话之所以听起来古怪无谓（§§10–19），因为“知道（wissen）”概念在语法上紧密绑定着“能摆出比断言本身更可靠的理由、且在逻辑上存在核对查证误判之可能”——假如我连自己眼皮底下的手都看不准，我拿什么证据去“核实”它呢？然而摩尔列出的一大批常识清单（“地球在我出生前早已存在”“我从未去过月球”“物体不会无缘无故凭空消失”）绝非毫无用处：它们恰恰构成了我无需特意学习证明、在成长训练中直接吞咽吸纳的遗传背景，即我的**世界图像**（Weltbild，§§94–95）。第 96–99 节写下全书最美哲理譬喻：看似像普通经验命题的几条信念硬结成了**“思想的河床”**，为其余流动不居、随时接受经验证伪的假设河水开出河道；而“河床并非万古不变的水泥岩层”，随着科学范式或文化世纪变迁，硬岩可能重新消融为流沙，昨日的假说也可能渐渐沉淀硬化成新的河床（§§96–99）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/certainty/",
+              "readingNote": {
+                "title": "精读要点：从“世界图像（Weltbild）”与库恩“科学范式”对比看基础主义的终结",
+                "summary": "维特根斯坦彻底抛弃了自笛卡尔至罗素“先找几块绝对不可怀疑的感知原子砖块、再一层层往上搭出知识大厦”的认识论基础主义。",
+                "location": "OC §§1–105（摩尔命题 §§1–55；世界图像 §§94–95；河床 §§96–99）",
+                "closeReading": "精读 §§94–105 需看清两条突破经典认识论的线头：1）**整体信念系统优先于孤立单条命题**（§§102–105, §141）：“儿童最先学到的不是单条孤立命题，而是整套互相支撑的判断体系——光渐渐照亮了整个房间！”这与同时期大洋彼岸奎因《经验论的两个教条》的信念整体论呼应，却更加突出行动实践而非纯语言翻译；2）**“河床移位”的动态性**（§§96–99）：对比 16 世纪没人能登月（当时“没人能去过月球”是河床基石）与 20 世纪宇航时代到来后这句话迅速退变成普通经验事实问题，“河床”绝不是康德式的永恒僵死先天范畴，既保持历史可塑性，又在任意给定时刻确保探究不致崩溃。",
+                "sources": [
+                  {
+                    "label": "SEP · Certainty §4",
+                    "url": "https://plato.stanford.edu/entries/certainty/"
+                  },
+                  {
+                    "label": "SEP · Ludwig Wittgenstein §4",
+                    "url": "https://plato.stanford.edu/entries/wittgenstein/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "wittgenstein:work:on-certainty:sec:hinges-doubt",
+              "kind": "chapter",
+              "name": "§§140–166, §§341–358·“门轴”信念与怀疑的逻辑边界",
+              "title": "《论确然性》§§140–166, §§341–358·“门轴”信念与怀疑的逻辑边界",
+              "location": "OC §§115, 140–166, 204–205, 341–358, 450",
+              "text": "直捣笛卡尔《第一沉思》“普遍系统怀疑”的逻辑底座（§§115, 160, 450）：日常一切合理怀疑都必须拥有具体理由并发生在某套既定检验规则之内——“假如一位怀疑一切的人，那么他根本无法怀疑到任何东西；就连怀疑行为自身也预设了某种确然性”（§115）。第 140–166 节阐明孩子在学会问“这是真是假”之前，必须先出于盲目信赖大人而接住整套行动实践与命名体系（§160：“儿童不是凭核对证据才相信大人，怀疑发生在相信之后！”）。第 341–344 节遂提炼出当代“门轴认识论”（Hinge Epistemology）的原点：我们提出的问题与怀疑，建立在“某些命题免于怀疑、仿佛**使门扇得以转动的门轴（Angeln / hinges）**稳稳卡在墙框里”这一前提之上——如果我想让一扇门开关转动，门轴本身就不能跟着晃动脱落！而且这种居于根基处的确然性，归根到底既不是先验理性的神圣灵感，也不是经验归纳得来的稳妥定理，而是“无根据的行为方式”（§204：“在开端处是行动”，引用歌德《浮士德》）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/certainty/",
+              "readingNote": {
+                "title": "精读要点：“门轴（Hinges）”究竟是可判真假的命题知识，还是前认知的“非命题行动确信”？",
+                "summary": "当代“门轴认识论”围绕“既然我们不能说自己‘知道’门轴命题，那它算不算一种‘非证据性认知权利’”分裂为三大阵营。",
+                "location": "OC §§115, 140–166, 204, 341–358, 608–612",
+                "closeReading": "紧盯《论确然性》引发的当代认识论最前沿争辩：1）**克里斯平·赖特（Crispin Wright）的“认知资格（Epistemic Entitlement）”说**：承认我们在怀疑论前无法用不循环的证据去“证明”外部世界存在，但理性探究结构赋予我们无需预先证明即合法信赖门轴命题的“默认资格”；2）**普里查德（Duncan Pritchard）的非认知门轴说**：主张“我的两只手存在”根本不是在参与真值辩护游戏，它不属于“可能被证据支持的信念（knowledge-apt belief）”，而是使认知评估成为可能的非理性/前认知框架承诺（故摩尔闭合推理在此处失效）；3）**莫亚尔-沙罗克（Moyal-Sharrock）的“彻底行动解”**：认为 §204“在开端处是行动”揭示出真正底层门轴连命题句子都不是，而是像我们毫不思索抬脚迈步、伸手抓杯子一样的动物性具身信任（animal certainty），从而彻底摆脱认识论相对主义幽灵。",
+                "sources": [
+                  {
+                    "label": "SEP · Certainty §4–5",
+                    "url": "https://plato.stanford.edu/entries/certainty/"
+                  },
+                  {
+                    "label": "Wiley · On Certainty",
+                    "url": "https://www.wiley.com/en-us/shop/general-philosophy/on-certainty-p-9780631169406"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -17401,13 +19353,13 @@ window.philosophyAtlasData = {
       "fromPerson": "brentano",
       "toPerson": "husserl",
       "fromNode": "brentano:work:psychology",
-      "toNode": "husserl:work:logical-investigations",
+      "toNode": "husserl:work:logical-investigations:sec:first-fifth",
       "type": "师承",
-      "note": "胡塞尔 1884–1886 年在维也纳师从布伦塔诺并由此决意献身哲学，他在《逻辑研究》第五研究中系统吸收并改造布伦塔诺的“意向性”概念，使之成为整个现象学运动的起点。",
+      "note": "胡塞尔 1884–1886 年在维也纳师从布伦塔诺并由此决意献身哲学，他在《逻辑研究》第五研究中系统吸收并改造布伦塔诺的“意向性”概念，辨清实项体验与意向对象，使之成为整个现象学运动的起点。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/husserl/",
       "reference": {
-        "label": "胡塞尔《逻辑研究》第五研究 §§9–11",
+        "label": "胡塞尔《逻辑研究》第五研究 §§9–21（Hua XIX/1:377–440）对照布伦塔诺《心理学》2.1.5",
         "kind": "primary"
       },
       "additionalReference": null
@@ -17417,13 +19369,13 @@ window.philosophyAtlasData = {
       "fromPerson": "frege",
       "toPerson": "husserl",
       "fromNode": "frege:work:foundations-arithmetic",
-      "toNode": "husserl:work:logical-investigations",
+      "toNode": "husserl:work:logical-investigations:sec:prolegomena",
       "type": "回应",
-      "note": "弗雷格在 1894 年尖锐批评胡塞尔早期《算术哲学》混同了客观数理概念与主观心理活动；随后胡塞尔在《逻辑研究》第一卷全面清算心理主义，完成向纯粹逻辑与现象学的决定性转折。",
+      "note": "弗雷格在 1894 年尖锐批评胡塞尔早期《算术哲学》混同了客观数理概念与主观心理活动；随后胡塞尔在《逻辑研究》第一卷《纯粹逻辑学导论》全面清算心理主义，完成向纯粹逻辑与现象学的决定性转折。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/husserl/",
       "reference": {
-        "label": "弗雷格评胡塞尔《算术哲学》（1894）与胡塞尔《逻辑研究》第一卷",
+        "label": "弗雷格评胡塞尔《算术哲学》（1894）与胡塞尔《逻辑研究》第一卷 §§17–51（Hua XVIII）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -17433,13 +19385,45 @@ window.philosophyAtlasData = {
       "fromPerson": "descartes",
       "toPerson": "husserl",
       "fromNode": "descartes:work:meditations:sec:med1",
-      "toNode": "husserl:work:cartesian-meditations",
+      "toNode": "husserl:work:cartesian-meditations:sec:med1-epoche",
       "type": "承接",
-      "note": "胡塞尔将笛卡尔的普遍怀疑重释为“现象学悬搁”的先驱，并在巴黎索邦演讲《笛卡尔式的沉思》中尝试借先验自我彻底完成笛卡尔开启却未竟的严格科学奠基事业。",
+      "note": "胡塞尔将笛卡尔的普遍怀疑重释为“现象学悬搁”的先驱，并在巴黎索邦演讲《笛卡尔式的沉思》第一沉思中批评笛卡尔将先验我思误实体化为“世界残片”，尝试借先验自我彻底完成严格科学奠基事业。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/husserl/",
       "reference": {
-        "label": "胡塞尔《笛卡尔式的沉思》导论与第一沉思",
+        "label": "胡塞尔《笛卡尔式的沉思》第一沉思 §§1–11（Hua I:43–64）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "hume-husserl",
+      "fromPerson": "hume",
+      "toPerson": "husserl",
+      "fromNode": "hume:work:treatise:sec:book1-self-skepticism",
+      "toNode": "husserl:work:ideas-i:sec:transcendental-reduction",
+      "type": "回应",
+      "note": "胡塞尔屡次推崇休谟《人性论》在彻底揭露自然客体素朴预设上是“第一部先验现象学草图”，但批判休谟把因果与自我还原为经验印象联合后堕入自然主义怀疑论崩溃，遂借先验还原重构世界构造合法性。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/husserl/",
+      "reference": {
+        "label": "胡塞尔《观念I》§62、《危机》§§23–24（Hua VI:88–95）对照休谟《人性论》1.4.6",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "kant-husserl",
+      "fromPerson": "kant",
+      "toPerson": "husserl",
+      "fromNode": "kant:work:pure-critique:sec:deduction",
+      "toNode": "husserl:work:crisis:sec:lifeworld-ontology",
+      "type": "回应",
+      "note": "胡塞尔高度肯定康德先验统觉与客观经验条件之追问，但批评康德拒绝先验直观且从预先默认的牛顿科学图景倒推范畴（《危机》§28“未明言的前提”），主张须回溯挖掘前科学“生活世界”中的主动与被动构造。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/husserl/",
+      "reference": {
+        "label": "胡塞尔《危机》§§28–34（Hua VI:105–138）、《观念I》§62 对照康德《纯粹理性批判》先验演绎",
         "kind": "primary"
       },
       "additionalReference": null
@@ -17576,14 +19560,14 @@ window.philosophyAtlasData = {
       "id": "aristotle-heidegger",
       "fromPerson": "aristotle",
       "toPerson": "heidegger",
-      "fromNode": "aristotle:work:metaphysics",
-      "toNode": "heidegger:work:being-and-time",
+      "fromNode": "aristotle:work:metaphysics:sec:gamma",
+      "toNode": "heidegger:work:being-and-time:sec:seinsfrage-dasein",
       "type": "承接",
-      "note": "海德格尔早年受布伦塔诺《论亚里士多德所说的存在的多重意义》启发，将《存在与时间》的全部追问锚定在重思亚里士多德与柏拉图所提出却被后世僵化的“存在问题”上。",
+      "note": "海德格尔早年受布伦塔诺《论亚里士多德所说的存在的多重意义》启发，将《存在与时间》导论的全部追问锚定在重思亚里士多德《形而上学》“存在之为存在”问题却被后世遮蔽的本源之上。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/heidegger/",
       "reference": {
-        "label": "海德格尔《存在与时间》导论 §§1–2、《我的现象学之路》",
+        "label": "海德格尔《存在与时间》导论 §§1–2（SZ 1–8）对照亚里士多德《形而上学》Γ.1 / Ζ.1",
         "kind": "primary"
       },
       "additionalReference": null
@@ -17599,7 +19583,7 @@ window.philosophyAtlasData = {
       "main": false,
       "source": "https://plato.stanford.edu/entries/heidegger/",
       "reference": {
-        "label": "海德格尔《存在与时间》§40 脚注、§45、§68",
+        "label": "海德格尔《存在与时间》§40 脚注（SZ 190）、§45、§68",
         "kind": "primary"
       },
       "additionalReference": null
@@ -17609,13 +19593,13 @@ window.philosophyAtlasData = {
       "fromPerson": "nietzsche",
       "toPerson": "heidegger",
       "fromNode": "nietzsche:work:gay-science:sec:madman-god-is-dead",
-      "toNode": "heidegger:work:question-technology",
+      "toNode": "heidegger:work:question-technology:sec:gestell",
       "type": "回应",
       "note": "海德格尔在 1936–1946 年《尼采》讲演与名篇《尼采的话“上帝死了”》中，将尼采的反柏拉图主义、权力意志与价值重估诠释为西方存在遗忘与主体性形而上学的最终完成，从而通向对现代“座架”（Gestell）技术的追问。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/heidegger/",
       "reference": {
-        "label": "海德格尔《林中路·尼采的话“上帝死了”》（1943）与《尼采》（1961）",
+        "label": "海德格尔《林中路·尼采的话“上帝死了”》（GA 5:209–267）与《技术的追问》（GA 7:17–36）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -17625,13 +19609,13 @@ window.philosophyAtlasData = {
       "fromPerson": "frege",
       "toPerson": "wittgenstein",
       "fromNode": "frege:work:sense-and-reference",
-      "toNode": "wittgenstein:work:tractatus",
+      "toNode": "wittgenstein:work:tractatus:sec:world-facts",
       "type": "交往",
-      "note": "青年维特根斯坦三度赴耶拿拜访弗雷格，后者建议他去剑桥追随罗素；《逻辑哲学论》序言明确向“弗雷格的宏伟著作”致敬，并吸收了语境原则与真值函项思想。",
+      "note": "青年维特根斯坦三度赴耶拿拜访弗雷格，后者建议他去剑桥追随罗素；《逻辑哲学论》序言明确向“弗雷格的宏伟著作”致敬，并吸收了语境原则（§3.3）与涵义/指称思路。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/wittgenstein/",
       "reference": {
-        "label": "维特根斯坦《逻辑哲学论》序言与 §3.3",
+        "label": "维特根斯坦《逻辑哲学论》序言与 §§3.3–3.314",
         "kind": "primary"
       },
       "additionalReference": null
@@ -17641,13 +19625,13 @@ window.philosophyAtlasData = {
       "fromPerson": "russell",
       "toPerson": "wittgenstein",
       "fromNode": "russell:work:logical-atomism",
-      "toNode": "wittgenstein:work:tractatus",
+      "toNode": "wittgenstein:work:tractatus:sec:logic-tautology",
       "type": "师承",
-      "note": "维特根斯坦在剑桥师从罗素期间展开激烈辩论，深刻影响了罗素的《逻辑原子主义哲学》，又在《逻辑哲学论》中彻底推翻罗素类型论与逻辑常项指称观，转而提出图像论与重言式观。",
+      "note": "维特根斯坦在剑桥师从罗素期间展开激烈辩论，深刻影响了罗素的《逻辑原子主义哲学》，又在《逻辑哲学论》中彻底推翻罗素类型论与逻辑常项指称观，转而提出真值函项与重言式观。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/wittgenstein/",
       "reference": {
-        "label": "维特根斯坦《逻辑哲学论》序言、§§3.33–3.333, 5.4",
+        "label": "维特根斯坦《逻辑哲学论》序言、§§3.33–3.333, 4.0312, 5.4",
         "kind": "primary"
       },
       "additionalReference": null
@@ -17720,14 +19704,14 @@ window.philosophyAtlasData = {
       "id": "wittgenstein-carnap",
       "fromPerson": "wittgenstein",
       "toPerson": "carnap",
-      "fromNode": "wittgenstein:work:tractatus",
+      "fromNode": "wittgenstein:work:tractatus:sec:logic-tautology",
       "toNode": "carnap:work:elimination-metaphysics",
       "type": "承接",
-      "note": "维也纳学派逐句精读《逻辑哲学论》，卡尔纳普深受其“逻辑命题是重言式、形而上学命题无认知意义”观点的激发，将其改造为逻辑经验主义的可证实性原则与逻辑句法纲领。",
+      "note": "维也纳学派逐句精读《逻辑哲学论》，卡尔纳普深受其“逻辑命题是重言式、形而上学命题违背句法而无认知意义”观点的激发，将其改造为逻辑经验主义的可证实性原则与逻辑句法纲领。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/carnap/",
       "reference": {
-        "label": "卡尔纳普《知识自传》与《通过语言的逻辑分析清除形而上学》（1932）",
+        "label": "卡尔纳普《知识自传》与《通过语言的逻辑分析清除形而上学》（1932）对照 TLP §§4.003, 6.1",
         "kind": "primary"
       },
       "additionalReference": null
@@ -17736,14 +19720,14 @@ window.philosophyAtlasData = {
       "id": "heidegger-carnap",
       "fromPerson": "heidegger",
       "toPerson": "carnap",
-      "fromNode": "heidegger:work:being-and-time",
+      "fromNode": "heidegger:work:what-is-metaphysics",
       "toNode": "carnap:work:elimination-metaphysics",
       "type": "回应",
-      "note": "卡尔纳普在 1932 年著名论文中直接摘引海德格尔《什么是形而上学？》里的“无本身无化”作为违反逻辑句法的伪陈述典型，标志二十世纪分析哲学与欧陆哲学的标志性分野。",
+      "note": "卡尔纳普在 1932 年著名论文中直接摘引海德格尔 1929 年《什么是形而上学？》里的“无本身无化”作为违反逻辑句法的伪陈述典型，标志二十世纪分析哲学与欧陆哲学的标志性分野。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/carnap/",
       "reference": {
-        "label": "卡尔纳普《通过语言的逻辑分析清除形而上学》第 5 节（1932）",
+        "label": "卡尔纳普《通过语言的逻辑分析清除形而上学》第 5 节（1932）对照海德格尔 GA 9:114",
         "kind": "primary"
       },
       "additionalReference": null
@@ -17912,14 +19896,14 @@ window.philosophyAtlasData = {
       "id": "husserl-sartre",
       "fromPerson": "husserl",
       "toPerson": "sartre",
-      "fromNode": "husserl:work:ideas-i",
+      "fromNode": "husserl:work:ideas-i:sec:transcendental-reduction",
       "toNode": "sartre:work:being-and-nothingness",
       "type": "承接",
-      "note": "萨特 1933–1934 年赴柏林研习胡塞尔现象学，欣喜地从中看到走出主观唯心论“消化哲学”的出路——意向性把意识直接抛向世界，但萨特拒斥先验自我，把意识彻底清空为虚无化的自由。",
+      "note": "萨特 1933–1934 年赴柏林研习胡塞尔现象学，欣喜地从中看到走出主观唯心论“消化哲学”的出路——意向性把意识直接抛向世界，但萨特在《自我的超越性》拒斥先验自我，把意识彻底清空为虚无化的自由。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/sartre/",
       "reference": {
-        "label": "萨特《自我的超越性》（1936）与《存在与虚无》导论",
+        "label": "萨特《自我的超越性》（1936）与《存在与虚无》导论对照胡塞尔《观念I》§§49–57",
         "kind": "primary"
       },
       "additionalReference": null
@@ -17931,11 +19915,11 @@ window.philosophyAtlasData = {
       "fromNode": "heidegger:work:being-and-time",
       "toNode": "sartre:work:being-and-nothingness",
       "type": "承接",
-      "note": "萨特从海德格尔处大量吸收被抛性、操心、虚无与本真性概念，在《存在与虚无》中将其铸造成激进的自由主体哲学；海德格尔则在《关于人道主义的书信》中明确划清界限。",
+      "note": "萨特从海德格尔《存在与时间》大量吸收被抛性、操心、畏与虚无概念，在《存在与虚无》中将其铸造成激进的自由主体哲学；海德格尔随后在《关于人道主义的书信》中明确批判萨特仍未跳出主体形而上学。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/sartre/",
       "reference": {
-        "label": "萨特《存在与虚无》第 1 部第 1 章对照海德格尔《关于人道主义的书信》",
+        "label": "萨特《存在与虚无》第 1 部第 1 章对照海德格尔《关于人道主义的书信》（GA 9:328–331）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -17944,14 +19928,14 @@ window.philosophyAtlasData = {
       "id": "heidegger-arendt",
       "fromPerson": "heidegger",
       "toPerson": "arendt",
-      "fromNode": "heidegger:work:being-and-time",
+      "fromNode": "heidegger:work:being-and-time:sec:being-towards-death",
       "toNode": "arendt:work:human-condition",
       "type": "师承",
       "note": "阿伦特早年在马堡随海德格尔求学，但她的政治哲学在根本立场上扭转了导师的“向死而在”——以人被生入复数世界的“诞生性”（natality）和自由公共行动取代孤独的死亡沉思。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/arendt/",
       "reference": {
-        "label": "阿伦特《人的境况》§1、§24",
+        "label": "阿伦特《人的境况》§1、§24 对照海德格尔《存在与时间》§§49–53",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18072,14 +20056,14 @@ window.philosophyAtlasData = {
       "id": "husserl-merleau-ponty",
       "fromPerson": "husserl",
       "toPerson": "merleau-ponty",
-      "fromNode": "husserl:work:crisis:sec:galileo-lifeworld",
+      "fromNode": "husserl:work:crisis:sec:lifeworld-ontology",
       "toNode": "merleau-ponty:work:phenomenology-perception:sec:lived-body",
       "type": "承接",
-      "note": "梅洛-庞蒂 1939 年率先赴鲁汶档案馆研读胡塞尔未刊遗稿，极大地吸收了晚期胡塞尔的“生活世界”与动觉身体现象学，在《知觉现象学》中把现象学还原重新理解为惊奇地回到前反思的具身世界。",
+      "note": "梅洛-庞蒂 1939 年率先赴鲁汶档案馆研读胡塞尔未刊遗稿，极大地吸收了晚期胡塞尔《危机》的“生活世界”与《观念II》动觉身体现象学，在《知觉现象学》中把现象学还原重释为惊奇地回到前反思的具身世界。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/merleau-ponty/",
       "reference": {
-        "label": "梅洛-庞蒂《知觉现象学》序言",
+        "label": "梅洛-庞蒂《知觉现象学》序言对照胡塞尔《危机》§§33–38（Hua VI）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18185,13 +20169,13 @@ window.philosophyAtlasData = {
       "fromPerson": "kant",
       "toPerson": "rawls",
       "fromNode": "kant:work:groundwork:sec:sec2",
-      "toNode": "rawls:work:theory-of-justice:sec:original-position",
+      "toNode": "rawls:work:theory-of-justice:sec:kantian-congruence",
       "type": "承接",
       "note": "罗尔斯明确指出其“原初状态”是对康德自律立法观念的程序化解释：在无知之幕后达成正义二原则，正相当于把理性公民当作自由平等的目的本身而非实现总体效用的工具。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/rawls/",
       "reference": {
-        "label": "罗尔斯《正义论》§40「作为公平的正义的康德式解释」",
+        "label": "罗尔斯《正义论》§40「作为公平的正义的康德式解释」（1971:251–257 / 1999:221–227）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18203,11 +20187,43 @@ window.philosophyAtlasData = {
       "fromNode": "locke:work:two-treatises",
       "toNode": "rawls:work:theory-of-justice:sec:original-position",
       "type": "承接",
-      "note": "罗尔斯在《正义论》序言中宣称，自己的目标是把洛克、卢梭与康德所代表的传统社会契约论提升到更高层次的抽象水平，以提供足以替代功利主义的系统道德基础。",
+      "note": "罗尔斯在《正义论》序言与第 3 节中宣称，自己的目标是把洛克、卢梭与康德所代表的传统社会契约论提升到更高层次的抽象水平，以提供足以替代功利主义的系统道德基础。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/rawls/",
       "reference": {
-        "label": "罗尔斯《正义论》第 1 章 §3",
+        "label": "罗尔斯《正义论》第 1 章 §3（1971:11–17 / 1999:10–15）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "rousseau-rawls",
+      "fromPerson": "rousseau",
+      "toPerson": "rawls",
+      "fromNode": "rousseau:work:social-contract:sec:book2-general-will",
+      "toNode": "rawls:work:theory-of-justice:sec:original-position",
+      "type": "承接",
+      "note": "罗尔斯在《正义论》§3 明确援引卢梭《社会契约论》并在晚期政治哲学讲演录与《万民法》深研卢梭：无知之幕背后去除偏私以求公共正义原则的设定，正与卢梭公意（volonté générale）追求共同自由互惠之理路呼应。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/rawls/",
+      "reference": {
+        "label": "罗尔斯《正义论》§3、《政治哲学史讲义》卢梭编对照《社会契约论》卷二第 3–4 章",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "hume-rawls",
+      "fromPerson": "hume",
+      "toPerson": "rawls",
+      "fromNode": "hume:work:treatise:sec:book3-morals-justice",
+      "toNode": "rawls:work:theory-of-justice:sec:original-position",
+      "type": "承接",
+      "note": "罗尔斯在《正义论》§22 明确借鉴休谟《人性论》3.2.2 与《道德原则研究》第 3 节对“正义环境”（温和稀缺性与有限慷慨，使正义既必要又可能）的经典刻画，作为原初状态缔约背景条件。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/rawls/",
+      "reference": {
+        "label": "罗尔斯《正义论》§22（1971:126–130 / 1999:109–112）对照休谟《人性论》3.2.2",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18217,13 +20233,13 @@ window.philosophyAtlasData = {
       "fromPerson": "mill",
       "toPerson": "rawls",
       "fromNode": "mill:work:utilitarianism:sec:ch5-justice",
-      "toNode": "rawls:work:theory-of-justice:sec:two-principles",
+      "toNode": "rawls:work:theory-of-justice:sec:reflective-equilibrium",
       "type": "回应",
       "note": "罗尔斯把古典功利主义作为《正义论》的首要对照靶子，虽然肯定密尔在《功利主义》第 5 章力图以社会安全效用保卫正义权利的努力，仍批判功利加总框架允许牺牲少数人基本自由来换取总福利最大化，严肃忽视了“人与人之间的独立性”。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/rawls/",
       "reference": {
-        "label": "罗尔斯《正义论》§§5–6 对照密尔《功利主义》第 5 章（CW X:240–259）",
+        "label": "罗尔斯《正义论》§§5–6（1999:19–30）对照密尔《功利主义》第 5 章（CW X:240–259）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18345,13 +20361,45 @@ window.philosophyAtlasData = {
       "fromPerson": "adorno",
       "toPerson": "habermas",
       "fromNode": "adorno:work:dialectic-enlightenment",
-      "toNode": "habermas:work:communicative-action:sec:validity-claims",
+      "toNode": "habermas:work:communicative-action:sec:ideal-speech-mead",
       "type": "师承",
-      "note": "哈贝马斯曾任阿多诺助手，为走出法兰克福学派第一代对工具理性的彻底悲观困境，他完成“交往范式转向”，在日常语言的相互理解结构中重新为理性批判与启蒙现代性奠基。",
+      "note": "哈贝马斯曾任阿多诺助手，为走出法兰克福学派第一代把理性全盘等同于统治自然和物化的彻底悲观困境，他在《交往行动理论》第 1 卷第 4 章剖析阿多诺“意识哲学遗毒”并完成向日常语言“交往范式”的决定性转向。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/habermas/",
       "reference": {
-        "label": "哈贝马斯《交往行动理论》第 1 卷第 4 章「从卢卡奇到阿多诺」",
+        "label": "哈贝马斯《交往行动理论》第 1 卷第 4 章「从卢卡奇到阿多诺」（Band 1:453–534）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "hegel-habermas",
+      "fromPerson": "hegel",
+      "toPerson": "habermas",
+      "fromNode": "hegel:work:philosophy-of-right:sec:preface-abstract-morality",
+      "toNode": "habermas:work:moral-consciousness:sec:principle-u-d",
+      "type": "回应",
+      "note": "哈贝马斯尊黑格尔为首位把现代性“自我确证”确立为哲学难题的先驱，在商谈伦理学中正视黑格尔《法哲学原理》对康德“空洞形式道德”的批判，借普遍正义（Moralität）与具体伦理生活（Sittlichkeit）之分予以改造回应。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/habermas/",
+      "reference": {
+        "label": "哈贝马斯《道德意识与交往行动》第 3 章、《现代性的哲学话语》第 2–3 讲对照黑格尔《法哲学原理》§§135–140",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "marx-habermas",
+      "fromPerson": "marx",
+      "toPerson": "habermas",
+      "fromNode": "marx:work:capital:sec:fetishism",
+      "toNode": "habermas:work:communicative-action:sec:colonization-lifeworld",
+      "type": "回应",
+      "note": "哈贝马斯长期致力于重构历史唯物主义，在《交往行动理论》第 2 卷第 8 章专节检讨马克思把社会合理化狭隘还原为“生产劳动范式”的局限，并将《资本论》拜物教批判重铸为货币与权力系统对生活世界的“内部殖民化”。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/habermas/",
+      "reference": {
+        "label": "哈贝马斯《交往行动理论》第 2 卷第 8 章第 2 节「马克思与内部殖民化论题」（Band 2:489–547）",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18361,13 +20409,45 @@ window.philosophyAtlasData = {
       "fromPerson": "kant",
       "toPerson": "habermas",
       "fromNode": "kant:work:groundwork:sec:sec2",
-      "toNode": "habermas:work:between-facts-norms",
+      "toNode": "habermas:work:between-facts-norms:sec:co-originality-rights",
       "type": "承接",
-      "note": "哈贝马斯将康德的独白式道德普遍化检验改造为主体间的“商谈伦理学”，并在《在事实与规范之间》与世界公民法论文中继承康德的启蒙公共理性与永久和平构想。",
+      "note": "哈贝马斯将康德的独白式道德普遍化检验改造为主体间的“商谈伦理学”，并在《在事实与规范之间》第 3 章与后民族民主论文中继承康德的启蒙公共理性与永久和平法权构想。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/habermas/",
       "reference": {
         "label": "哈贝马斯《道德意识与交往行动》（1983）、《在事实与规范之间》第 3 章",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "husserl-habermas",
+      "fromPerson": "husserl",
+      "toPerson": "habermas",
+      "fromNode": "husserl:work:crisis:sec:lifeworld-ontology",
+      "toNode": "habermas:work:communicative-action:sec:colonization-lifeworld",
+      "type": "承接",
+      "note": "哈贝马斯在《交往行动理论》第 2 卷第 6 章直接吸纳胡塞尔《危机》与舒茨开创的“生活世界”（Lebenswelt）概念，但剥除先验意识哲学外壳而将其重构为靠日常语言交往共识维系的文化、社会与人格背景资源。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/habermas/",
+      "reference": {
+        "label": "哈贝马斯《交往行动理论》第 2 卷第 6 章第 1 节（Band 2:173–228）对照胡塞尔《危机》§§33–38",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "wittgenstein-habermas",
+      "fromPerson": "wittgenstein",
+      "toPerson": "habermas",
+      "fromNode": "wittgenstein:work:investigations:sec:rule-following",
+      "toNode": "habermas:work:communicative-action:sec:validity-claims",
+      "type": "承接",
+      "note": "哈贝马斯早在《社会科学的逻辑》与《交往行动理论》中便深入借鉴后期维特根斯坦“遵守规则”“语言游戏”与“生活形式”论证，认为遵循公共可检验的语义规则打破了独我论意识哲学，为交往理性提供了分析语言哲学奠基。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/habermas/",
+      "reference": {
+        "label": "哈贝马斯《交往行动理论》第 2 卷第 5 章第 1 节（Band 2:30–42）对照维特根斯坦 PI §§198–242",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18392,14 +20472,14 @@ window.philosophyAtlasData = {
       "id": "rawls-habermas",
       "fromPerson": "rawls",
       "toPerson": "habermas",
-      "fromNode": "rawls:work:political-liberalism",
-      "toNode": "habermas:work:between-facts-norms",
+      "fromNode": "rawls:work:political-liberalism:sec:public-reason",
+      "toNode": "habermas:work:between-facts-norms:sec:co-originality-rights",
       "type": "交往",
-      "note": "1995 年《哲学杂志》刊发著名的“哈贝马斯—罗尔斯争论”，两位当代政治哲学巨擘围绕原初状态、重叠共识、公共理性与商议民主的合法性边界展开正面交锋。",
+      "note": "1995 年《哲学杂志》刊发著名的“哈贝马斯—罗尔斯争论”，两位当代政治哲学巨擘围绕原初状态、重叠共识、公共理性与商议民主中私法/公法自治共源性展开正面交锋。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/habermas/",
       "reference": {
-        "label": "Journal of Philosophy 92(3) (1995): Habermas & Rawls 专题辩论",
+        "label": "Journal of Philosophy 92(3) (1995): Habermas《通过公共理性使用实现和解》& Rawls《答哈贝马斯》",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18424,14 +20504,14 @@ window.philosophyAtlasData = {
       "id": "husserl-derrida",
       "fromPerson": "husserl",
       "toPerson": "derrida",
-      "fromNode": "husserl:work:logical-investigations",
+      "fromNode": "husserl:work:logical-investigations:sec:first-fifth",
       "toNode": "derrida:work:speech-and-phenomena",
       "type": "回应",
-      "note": "德里达从翻译注疏胡塞尔《几何学的起源》起步，在《声音与现象》中细密拆解胡塞尔对“表达”与“指号”的区分，揭露所谓“纯粹自我在场”早已渗透着时间延异与书写踪迹。",
+      "note": "德里达从翻译注疏胡塞尔《几何学的起源》起步，在《声音与现象》中细密拆解胡塞尔《逻辑研究》第一研究对“表达”与“指号”的区分，揭露所谓“纯粹自我在场”早已渗透着时间延异与书写踪迹。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/derrida/",
       "reference": {
-        "label": "德里达《声音与现象》（1967）第 1–6 章",
+        "label": "德里达《声音与现象》（1967）第 1–6 章对照胡塞尔《逻辑研究》Inv. I §§1–10",
         "kind": "primary"
       },
       "additionalReference": null
@@ -18440,14 +20520,14 @@ window.philosophyAtlasData = {
       "id": "heidegger-derrida",
       "fromPerson": "heidegger",
       "toPerson": "derrida",
-      "fromNode": "heidegger:work:being-and-time",
+      "fromNode": "heidegger:work:being-and-time:sec:seinsfrage-dasein",
       "toNode": "derrida:work:grammatology",
       "type": "承接",
-      "note": "德里达的“解构”（déconstruction）一词即源自对海德格尔《存在与时间》“拆解（Destruktion）存在论历史”的法译与改写，但他认为海德格尔仍保留了对本源在场与本真言说的乡愁。",
+      "note": "德里达的“解构”（déconstruction）一词即源自对海德格尔《存在与时间》§6“拆解（Destruktion）存在论历史”的法译与改写，但他认为海德格尔仍保留了对本源在场与本真言说的乡愁。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/derrida/",
       "reference": {
-        "label": "德里达《论文字学》第 1 部第 1 章、《哲学的边缘·延异》",
+        "label": "德里达《论文字学》第 1 部第 1 章对照海德格尔《存在与时间》§6（SZ 19–27）",
         "kind": "primary"
       },
       "additionalReference": null

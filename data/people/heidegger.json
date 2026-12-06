@@ -12,137 +12,510 @@
   "era": "twentieth",
   "domain": "mind",
   "maturity": "deep",
-  "summary": "二十世纪最具影响力也最具争议的存在论思想家。海德格尔认为自柏拉图以来西方哲学把“存在”混淆为“存在者”，他在《存在与时间》中借此在（Dasein）的生存论分析重提存在之问，并在后期转向存在历史、语言与现代技术本质批判。",
+  "summary": "二十世纪最具革命性也最富争议的存在论思想家。海德格尔直指自柏拉图以来西方哲学陷入“存在的遗忘”（将存在本身混同于最高存在者），在《存在与时间》中借此在（Dasein）的“在世操劳”、常人沉沦、畏与向死而在的时间性分析重提存在之问；1930 年代“转向”（Kehre）后则放弃从人类主体筹划出发，转而追思存在本身的历史解蔽、艺术真理、语言诗思与现代技术的“座架”本质。",
+  "scopeNote": "早期（马堡与弗莱堡时期，1919–1929）融汇胡塞尔现象学与亚里士多德实践哲学，写成未竟的《存在与时间》（1927 年刊出第 1 部第 1–2 篇；原计划揭示“时间作为存在领会视域”的第 3 篇及解构康德、笛卡尔、亚里士多德的第 2 部未能成书，部分内容见《现象学基本问题》GA 24 与《康德与形而上学疑难》GA 3），1929 年弗莱堡就职演说《什么是形而上学？》提出“无本身无化”并引发卡尔纳普的逻辑实证主义攻击。1930 年代经历思想“转向”（Kehre），遗稿《哲学献稿（从本有而来）》（GA 65，1936–1938，1989 年首次出版）与荷尔德林、尼采讲座重塑存在历史观。与此同时，海德格尔 1933–1934 年任弗莱堡大学校长期间加入纳粹党并发表政治媚权演说，2014 年起陆续刊行的《黑色笔记本》（GA 94–97）更暴露其将反犹刻板印象混入“存在遗忘/计算机械化”叙述，成为当代哲学史评价无法回避的沉重道德—政治阴影。",
   "source": "https://plato.stanford.edu/entries/heidegger/",
+  "additionalSources": [
+    {
+      "label": "SEP · Phenomenology",
+      "url": "https://plato.stanford.edu/entries/phenomenology/"
+    },
+    {
+      "label": "SEP · Hermeneutics",
+      "url": "https://plato.stanford.edu/entries/hermeneutics/"
+    },
+    {
+      "label": "SEP · Philosophy of Technology",
+      "url": "https://plato.stanford.edu/entries/technology/"
+    }
+  ],
+  "corpus": {
+    "note": "德文标准全集为法兰克福 Vittorio Klostermann 出版社自 1975 年起刊行的《海德格尔全集》（Martin Heidegger Gesamtausgabe，简称 GA，规划 102 卷，分已刊著作、1919–1944 年讲座稿、未刊专题论文及笔记通信四辑）：**GA 2** 收《存在与时间》（国际学界一律加注 1927 年 Niemeyer 德文原版标准边码 **SZ 1–437**）；**GA 5** 收《林中路》（1950，含《艺术作品的本源》pp. 1–74 与《尼采的话“上帝死了”》pp. 209–267）；**GA 7** 收《演讲与论文集》（1954，含《技术的追问》pp. 5–36 与《筑·居·思》pp. 145–165）；**GA 9** 收《路标》（含《什么是形而上学？》pp. 103–122 与《关于“人道主义”的书信》pp. 313–364）；**GA 65** 收《哲学献稿》。中文通行陈嘉映/王庆节《存在与时间》、孙周兴《路标》《林中路》《演讲与论文集》等译本。",
+    "references": [
+      {
+        "label": "SEP · Martin Heidegger 主条目",
+        "url": "https://plato.stanford.edu/entries/heidegger/"
+      },
+      {
+        "label": "Vittorio Klostermann · 海德格尔全集（GA）官网目录",
+        "url": "https://www.klostermann.de/"
+      }
+    ]
+  },
+  "keywords": [
+    "存在论差异",
+    "此在在世",
+    "上手状态",
+    "向死而在",
+    "技术座架"
+  ],
   "featuredWorkTitles": [
     "存在与时间",
+    "艺术作品的本源",
+    "关于人道主义的书信",
     "技术的追问"
   ],
   "themes": [
     {
+      "id": "heidegger:theme:seinsfrage-destruction",
+      "title": "存在之问、存在论差异与形而上学解构",
+      "guide": "针对西方形而上学从柏拉图经亚里士多德到黑格尔始终把“存在”（Sein）偷换为某种最高“存在者”（Seiendes，即实体、上帝或绝对主体）的“存在—神—逻辑学”遗忘，海德格尔重申不可抹除的“存在论差异”，主张唯有先追问那天然就领会存在的特殊存在者——此在（Dasein），并拆解僵化传统概念，方能重获存在的意义地平。",
+      "workIds": [
+        "heidegger:work:being-and-time",
+        "heidegger:work:what-is-metaphysics"
+      ]
+    },
+    {
       "id": "heidegger:theme:being-in-world",
-      "title": "此在分析与在世界之中存在",
-      "guide": "人并非先封装于心灵胶囊再去认识外物的笛卡尔主体，而是始终已经投身于用具关联与共在世界中的“此在”；上手状态（操劳使用）先于现成状态（理论旁观）。",
+      "title": "此在分析、在世界之中存在与上手性",
+      "guide": "彻底推翻笛卡尔把意识锁入内心胶囊再追问外物如何认识的二元论前提：人不是孤立的“认识主体”，而是始终早已在实践与情感中栖居于意义关联网络里的“在世存在”（In-der-Welt-sein）。工具在顺手使用时呈现为隐而不显的“上手状态”（Zuhandenheit），唯有当工具断裂失效时，脱离开用网络而被理论凝视的“现成状态”（Vorhandenheit）才衍生浮现。",
       "workIds": [
         "heidegger:work:being-and-time"
       ]
     },
     {
       "id": "heidegger:theme:temporality",
-      "title": "畏、向死而在与时间性",
-      "guide": "在日常沉沦于“常人”的闲谈中，唯独面对无对象之“畏”与不可替代的死亡可能性，此在才得以决断地敞开本真存在，并显露自身以将来为首的源始时间性。",
+      "title": "常人沉沦、畏、向死而在与时间性",
+      "guide": "日常此在总是先按“常人”（das Man）不加署名的大众成规说话评判，从而逃避自身存在责任；唯当“畏”（Angst）的基本情绪令熟悉的日常世界意义整体滑落，此在才直面不可替代、最本己且无可逾越的死亡可能性（“向死而在”），在先行决断中由将来引领曾经与当前，显露出作为“操心”最终意义的绽出时间性。",
       "workIds": [
         "heidegger:work:being-and-time"
       ]
     },
     {
       "id": "heidegger:theme:kehre-technology",
-      "title": "存在历史、语言与现代技术座架",
-      "guide": "后期“转向”放弃从人类主体出发，转而聆听存在本身的澄明与遮蔽历史；现代技术的本质并非中性工具，而是把自然与人统统催逼为可调用持存物的“座架”（Gestell）。",
+      "title": "“转向”、艺术真理、语言与现代技术座架",
+      "guide": "1930 年代“转向”（Kehre）后告别了以人类此在筹划为核心视域的先验残留，转而倾听存在本身的历史性澄明与遮蔽：艺术作品开启历史世界与沉厚大地之间的争执；“语言是存在的家”，人是存在的看护者而非存在者的主宰；现代技术的本质绝非中性工具，而是将江河自然与人类皆催逼订造为可调度“持存物”的“座架”（Gestell）。",
       "workIds": [
-        "heidegger:work:letter-on-humanism",
         "heidegger:work:origin-artwork",
+        "heidegger:work:letter-on-humanism",
         "heidegger:work:question-technology"
       ]
     }
   ],
   "themeRelations": [
     {
+      "from": "heidegger:theme:seinsfrage-destruction",
+      "to": "heidegger:theme:being-in-world",
+      "label": "存在论奠基",
+      "note": "因为唯有“此在”在生存中关切着自身存在并对存在有所领会，重提存在之问在方法上必须先透过此在的日常在世操劳展开解释学剖析。"
+    },
+    {
       "from": "heidegger:theme:being-in-world",
       "to": "heidegger:theme:temporality",
-      "label": "由日常在世沉入时间性根基",
-      "note": "第一篇先刻画此在的日常操劳与操心结构，第二篇通过向死而在与良知召唤揭示时间性乃操心之意义。"
+      "label": "本真深化",
+      "note": "第一篇停留在日常非本真在世结构与“操心”总括；第二篇经由“畏”与“向死而在”收回常人沉沦，揭示三维统一的源始时间性乃操心之最终意义。"
     },
     {
       "from": "heidegger:theme:temporality",
       "to": "heidegger:theme:kehre-technology",
-      "label": "从基础存在论转向存在历史",
-      "note": "《存在与时间》第三篇未曾写就；后期海德格尔转向存在本身的发送史、艺术真理与技术座架的批判。"
+      "label": "转向超越",
+      "note": "《存在与时间》第三篇“时间与存在”因仍沿用主体先验筹划语言而难以为继；后期“转向”翻转为由存在自身的历史遣送与真理发生来思人、艺术与技术。"
+    },
+    {
+      "from": "heidegger:theme:seinsfrage-destruction",
+      "to": "heidegger:theme:kehre-technology",
+      "label": "遗忘极化",
+      "note": "早年追索的西方形而上学存在遗忘史，在后期彻底具象化为尼采强力意志形而上学向现代技术“座架”统治的必然演进。"
     }
   ],
   "works": [
     {
       "id": "heidegger:work:being-and-time",
       "title": "存在与时间",
-      "aliases": [],
+      "aliases": [
+        "Sein und Zeit",
+        "SZ"
+      ],
       "year": "1927",
       "maturity": "deep",
-      "description": "二十世纪哲学里程碑，通过对“此在”生存结构的现象学解释学剖析，重提被西方形而上学遗忘的“存在之意义”问题。",
-      "source": "https://altair.pw/pub/lib/Martin%20Heidegger%20-%20Being%20and%20Time%20%28translated%20by%20Macquarrie%20%26%20Robinson%29.pdf",
-      "catalog": "https://plato.stanford.edu/entries/heidegger/",
-      "readingNote": null,
+      "description": "二十世纪欧洲哲学公认的巅峰巨著（仅完成第一部第一、二篇共 §§1–83）。海德格尔以柏拉图《智者篇》“当你们说‘存在着的’时究竟意欲何指？”开卷，融汇胡塞尔现象学与解释学重构“基础存在论”，通过剖析此在的在世、上手性、共在常人、畏、操心、向死而在与时间性，彻底改写了现代心灵、语言、技术与历史哲学的思想版图。",
+      "edition": "导论 §§1–8、第一篇 §§9–44、第二篇 §§45–83；1927 年 Niemeyer 原版边码 SZ 1–437（GA 2）",
+      "source": "https://plato.stanford.edu/entries/heidegger/",
+      "catalog": "https://www.klostermann.de/",
+      "readingNote": {
+        "title": "全书导读：《存在与时间》既不是存在主义心理学，也不是尚未完成一半的残片？",
+        "summary": "切勿把“此在分析”误读为只谈人类孤独焦虑的人本主义指南——全书第 1 节即明确宣布，分析此在只是重提“一般存在意义”的基础跳板。",
+        "location": "Sein und Zeit §§1–83（SZ 1–437；GA 2）",
+        "closeReading": "理解这部未竟巨著必须紧盯一个结构悖论：全书原定第 1 部第 3 篇叫《时间与存在》（要从时间视域正面向一般存在本身翻转过渡），第 2 部则要逐一拆解康德图型论、笛卡尔“我思”和亚里士多德时间观——结果第 3 篇与第 2 部生前始终未能以原结构刊出！海德格尔在《关于“人道主义”的书信》（GA 9:328）中诚实解释：原因不是懒惰或外在干扰，而是“借助形而上学的语言去思考那颠倒（‘时间与存在’）根本走不通”。于是第 1–2 篇的巨大思想潜能一方面震荡了萨特与加缪的存在主义，另一方面又迫使海德格尔自身开启 1930 年代“转向”。",
+        "sources": [
+          {
+            "label": "SEP · Martin Heidegger §2",
+            "url": "https://plato.stanford.edu/entries/heidegger/"
+          },
+          {
+            "label": "Vittorio Klostermann · GA 2 目录",
+            "url": "https://www.klostermann.de/"
+          }
+        ]
+      },
       "sections": [
+        {
+          "id": "heidegger:work:being-and-time:sec:seinsfrage-dasein",
+          "kind": "chapter",
+          "name": "导论·存在之问、存在论差异与基础存在论筹划",
+          "title": "《存在与时间》导论·存在之问、存在论差异与基础存在论筹划",
+          "location": "SZ §§1–8（SZ 1–40）；GA 2:1–53",
+          "text": "第 1–2 节直斥两千年西方哲学用三条流行偏见埋葬了“存在问题”——声称存在是“最普遍的空洞概念”、是“不可定义的”、又是人人“不言自明”日常就在用的词（SZ 2–4）。海德格尔尖锐立下全书总纲：**存在（Sein）绝非任何一个存在者（Seiendes）**（无论是物、原子还是上帝），这正是不可混同的“存在论差异”。正因各门实证科学（物理、生物、史学）只顾研究自己划定圈子里的“存在者”，唯有当某个基础区域的存在领会陷入危机时，才被迫回溯追问存在本身（§3）。为什么这门“基础存在论”偏偏必须从分析**此在**（Dasein，§4）下手？因为此在不仅像石头那样出现，而且它在存在中关系到自己的存在本身（Existenz），并在“在世”之先就带有前存在论的存在领会——由此第 7 节重新界定现象学为“让显现者如其自身所显现的那样从其自身显现出来”（克服遮蔽而非停留意识内省），并结合第 6 节要求“解构”（Destruktion）传统存在论概念史。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/heidegger/",
+          "readingNote": {
+            "title": "精读要点：从“此在在存在者层次上最近、在存在论上却最远”（§5）看解释学循环",
+            "summary": "为什么海德格尔一再警告“我们不能把现成物范畴（物质、实体、属性）随便往人的存在上套”？",
+            "location": "SZ §§1–8（SZ 1–40；重点 §§2, 4, 5, 7）",
+            "closeReading": "导论的精微布局破除了传统认识论的“无前提神话”：1）针对“先通过分析此在再去追问一般存在岂不成了循环论证？”的质疑，第 2 节（SZ 7–8）干脆拥抱“存在的先行领会”——根本不是无中生有的恶性逻辑循环，而是一种“显著的前后指引”；2）第 4 节（SZ 12）提出“此在的‘本质’在于它的生存（Existenz）”，意思是人不像桌椅那样先有固定设计蓝图再去现成存在，而是永远投向“去存在（Zu-sein）”的敞开可能性（因此人没有传统意义上的不变属性，只能用“生存论结构” Existenzialien 而非“范畴” Kategorien 刻画）；3）第 6 节的“Destruktion”直接孕育了德里达的“解构”概念。",
+            "sources": [
+              {
+                "label": "SEP · Martin Heidegger §2.1–2.2",
+                "url": "https://plato.stanford.edu/entries/heidegger/"
+              },
+              {
+                "label": "SEP · Hermeneutics",
+                "url": "https://plato.stanford.edu/entries/hermeneutics/"
+              }
+            ]
+          }
+        },
         {
           "id": "heidegger:work:being-and-time:sec:ready-to-hand",
           "kind": "chapter",
-          "name": "世界之为世界与上手状态",
-          "title": "《存在与时间》世界之为世界与上手状态",
-          "location": "第1篇第3章 §§14–18",
-          "text": "海德格尔以锤子敲钉为例，说明我们最初不是以认识论主体去凝视一个具有物理属性的“现成物”，而是在顺手使用的用具整体关联中与世界打交道；唯当锤子损坏时，现成性才突显出来。",
+          "name": "第 1 篇第 3 章·世界之为世界与上手状态",
+          "title": "《存在与时间》第 1 篇第 3 章·世界之为世界与上手状态",
+          "location": "SZ §§14–18（SZ 63–88）；GA 2:84–118",
+          "text": "迎面摧毁自笛卡尔以来主导近代哲学的“认识主体 vs 外部客观广延实体”分裂图式（§§12–13, §§19–21）。海德格尔指出：平时我们在世界里打交道，最先碰到的根本不是由长宽高物理坐标拼成的“纯物质现成对象”，而是拿来做事的**用具**（Zeug，§§15–16）！以木匠用锤子钉钉子为例：越是全神贯注得心应手，木匠越不会去盯视这把锤子“多重、木柄多长、铁头呈什么形状”——锤子越用得好，它本身就越是退隐透明，把木匠带入与钉子、木料、房屋遮风挡雨目的相连的整张“因缘整体”（Bewandtnisganzheit）中——这便是比纯理论旁观更源始的**上手状态**（Zuhandenheit）。唯有当锤子忽然崩裂（显眼性）、钉子找不到（碍眼性）或某大件挡住干活道路（碍手性，§16）时，顺畅操劳瞬间中断，物才丧失了用具指引并赤裸地凸显为等待人站在外面测量的纯粹**现成状态**（Vorhandenheit）。“世界”不是装满物体的超级物理箱子，而是此在领会自身可能性的意蕴整体（§18）。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/heidegger/",
+          "readingNote": {
+            "title": "精读要点：上手状态真的能消解康德和笛卡尔的“外部世界存在证明”吗？",
+            "summary": "在 §43，海德格尔笑称“哲学的耻辱”绝非像康德感叹的那样在于“至今尚未证明外部世界存在”，而在于“哲学竟然一而再再而三地企图去证明它”！",
+            "location": "SZ §§14–18（SZ 63–88）并对照 §§19–21, §43（SZ 202–208）",
+            "closeReading": "第 3 章是 20 世纪认知科学、人工智能与心智哲学的思想震中：1）**对胡塞尔与古典表象主义的叛离**：德雷福斯（Dreyfus）借 §§15–18 猛烈攻击传统人工智能（GOFAI），指出人类智能本质上是在无缝技能应付（skillful coping）的上手网络中运作，根本无法还原为头脑里存储海量“关于锤子属性命题”的符号表；2）**“现成物”的派生地位**：自然科学家并不享有超越日常生活的神之视角——实验室物理测量的“客观对象”本身恰恰是在特定职业“操劳”中断日常上手关联之后才刻意剥离抽象出的派生模式（§69b）；3）当然学界如 Blattner 与 Carman 也细致争辩：这究竟意味着自然物脱离此在就不存在（时间性观念论），还是仅仅意味着“实在存在者唯在被领会时才作为科学对象显形”。",
+            "sources": [
+              {
+                "label": "SEP · Martin Heidegger §2.2",
+                "url": "https://plato.stanford.edu/entries/heidegger/"
+              },
+              {
+                "label": "SEP · Phenomenology §4",
+                "url": "https://plato.stanford.edu/entries/phenomenology/"
+              }
+            ]
+          }
         },
         {
           "id": "heidegger:work:being-and-time:sec:das-man-anxiety",
           "kind": "chapter",
-          "name": "常人、沉沦与畏的敞开",
-          "title": "《存在与时间》常人、沉沦与畏的敞开",
-          "location": "第1篇第4–6章 §§25–27, 40",
-          "text": "日常此在多半以非本真的“常人”（das Man）方式生活与判断；而在“畏”的基本情绪中，熟悉的日常意义整体滑脱，迫使此在独自直面自己在世存在的赤裸可能性。",
+          "name": "第 1 篇第 4–6 章·共在、常人沉沦、畏与操心",
+          "title": "《存在与时间》第 1 篇第 4–6 章·共在、常人沉沦、畏与操心",
+          "location": "SZ §§25–27（SZ 113–130）；§§38–41（SZ 175–196）；GA 2",
+          "text": "第 4 章追问日常此在究竟“是谁”，拒绝从孤立“我”出发再去设想“如何认识他人精神”——因为世界从一开始就是众人共同栖居的公共工作世界，所以**共在**（Mitsein）乃是此在原初生存结构（§26）。但在日常生活中，我们绝大多数时候并不是“本真的自己”，而是让匿名平均的**常人**（das Man）替我们作主：“别人怎么读报欣赏艺术，我们就怎么欣赏；别人为庸众感到愤怒，我们就义愤填膺”（§27），人通过闲谈、好奇与两可逃入公共安稳的“沉沦”（Verfallen，§§35–38）。那么沉沦的此在如何可能惊醒？第 40 节借助极具穿透力的现身情态——**畏**（Angst）打破僵局：不同于总是指向某个具体威胁物（老虎或失业）的“害怕”（Furcht），“畏”所畏的对象**什么也不是，也不在任何地方**——恰恰是“在世界之中存在自身”令人畏！“畏”瞬间抽空了日常常人赋予事物的全部现成安稳意义，把此在抛回“无家可归的惶惑”（Unheimlichkeit），迫使其直面自己选择存在的绝对自由，并将此在的整体存在结构统一收拢为**操心**（Sorge，§41）。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/heidegger/",
+          "readingNote": {
+            "title": "精读要点：“常人”与“沉沦”不是高傲精英对平庸大众的道德谴责，而是意义得以成立的结构前提",
+            "summary": "若没有常人确立起共享的语言规范、礼仪习惯与公共标准，任何个人根本连开口说话、使用工具和理解世界都办不到。",
+            "location": "SZ §§25–27, §§35–42（畏 §40 SZ 184–191；操心 §41 SZ 191–196）",
+            "closeReading": "精读第 4–6 章务必打破两项常见误读：1）海德格尔多次郑重声明，“非本真性”与“沉沦”绝不带道德堕落色彩，也不是指某种先有纯洁乐园随后退化的历史事件——常人是此在生存的正面结构成分（正因我们从小学会按“人皆如此”的方式坐地铁、讲母语，公共世界才可沟通）；真正的“本真存在”也绝不是逃进深山老林隔绝人群，而是从常人的麻木接管中清醒地“改造性地重新领会”同一个共有世界（§27, §38）；2）第 40 节的“畏”直接重塑克尔凯郭尔的宗教焦虑（同时启发了萨特《存在与虚无》对“自由眩晕”的刻画），并成为 1929 年《什么是形而上学？》展开“无本身无化”的直接桥梁。",
+            "sources": [
+              {
+                "label": "SEP · Martin Heidegger §2.2.3–2.2.5",
+                "url": "https://plato.stanford.edu/entries/heidegger/"
+              },
+              {
+                "label": "SEP · Phenomenology",
+                "url": "https://plato.stanford.edu/entries/phenomenology/"
+              }
+            ]
+          }
         },
         {
           "id": "heidegger:work:being-and-time:sec:being-towards-death",
           "kind": "chapter",
-          "name": "向死而在与源始时间性",
-          "title": "《存在与时间》向死而在与源始时间性",
-          "location": "第2篇第1、3章 §§46–53, 65",
-          "text": "死亡不是未来某个终将到来的事件，而是此在最本己、无所关联且不可逾越的可能性；先行领会死亡把此在从常人中拉回，揭示将来、曾在与当前统一的源始时间性。",
+          "name": "第 2 篇第 1–3 章·向死而在、良知决断与源始时间性",
+          "title": "《存在与时间》第 2 篇第 1–3 章·向死而在、良知决断与源始时间性",
+          "location": "SZ §§46–53（SZ 235–267）；§65（SZ 323–331）；GA 2",
+          "text": "第 1 篇只考察了日常非本真的“半个”此在；第 2 篇必须把此在作为一个“本真整体”纳入视野——可只要人活着就总还有“尚未完成”的未来，一旦真死掉又已不再此在，如何把握“整体性”？（§46）第 49–53 节严格区隔生物断气（Verenden）、医疗社会事件意义上的“亡故”（Ableben）与生存论的**死亡**（Tod）：死亡不是将来某天排队轮到我的外在事故（常人靠“终有一死，但眼下还不是我”自我麻痹，§51），而是打从出生起就悬在前面、任何他人无法代我赴死的“最本己、无所关联、不可逾越、确定而又何时来临不确定”的终极可能性（§§50, 52）。唯有借**先行向死而在**（Vorlaufen）迎上前去承受这一可能性彻底令其他所有局部打算相对化，同时响应不带任何神学说教、无声召唤自身负罪亏欠本质的“良知呼声”（§§54–60），此在才达到“先行决断”。第 65 节随后亮出全书核心底牌：操心的统一根基正是**源始时间性**（Zeitlichkeit）——向最本己可能性的先行（将来 Zukunft）使此在领回自身既定被抛处境（曾在 Gewesenheit），从而澄明当下行动的“瞬间”（当前 Gegenwart）。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/heidegger/",
+          "readingNote": {
+            "title": "精读要点：不是去思考肉体临终病床，而是“全部存在可能性的瓦解”——向死而在的哲学辩争",
+            "summary": "当代诠释者如 Blattner 与 Haugeland 辨明：海德格尔说的“死亡”甚至不是医学心跳停止，而是存在意义整体突然失灵的可能性；但也遭到阿伦特与勒维纳斯的激烈对抗。",
+            "location": "SZ §§46–66（重点 §§49–53, §65；并及历史性 §§72–77）",
+            "closeReading": "精读第 2 篇要把握三层交锋：1）**生物死亡 vs 生存论死亡**：既然人活着的时候就能亲身体验“一切日常熟悉意义在畏中骤然坍塌、整个生活筹划面临归零可能”，这种“存在上无路可走却又必须扛起存在之重”的结构正是生存论向死而在的真核（Blattner），而非临终病榻上的抑郁恐惧；2）**时间的反转顺序**：不同于亚里士多德与物理钟表把时间想成无穷流逝的“一个又一个现在点”（SZ §§79–81），海德格尔证明物理匀质现在流是从此在“将—曾经—现在”统一绽出时间中削平衍生出来的；3）**政治与伦理反思**：海德格尔的学生阿伦特在《人的境况》尖锐指出，沉迷孤独“向死而在”抹平了政治行动赖以生发的“诞生性（Natality）与复数性”；阿多诺与勒维纳斯亦批判本真决断论易滑向无内容空洞决断乃至集体殉道浪漫主义。",
+            "sources": [
+              {
+                "label": "SEP · Martin Heidegger §2.3",
+                "url": "https://plato.stanford.edu/entries/heidegger/"
+              },
+              {
+                "label": "Vittorio Klostermann · GA 2",
+                "url": "https://www.klostermann.de/"
+              }
+            ]
+          }
         }
       ]
     },
     {
-      "id": "heidegger:work:origin-artwork",
-      "title": "艺术作品的本源",
-      "aliases": [],
-      "year": "1935–1936/1950",
+      "id": "heidegger:work:what-is-metaphysics",
+      "title": "什么是形而上学？",
+      "aliases": [
+        "Was ist Metaphysik?"
+      ],
+      "year": "1929",
       "maturity": "guided",
-      "description": "以梵高农鞋与希腊神庙为例，将艺术界定为“真理自行置入作品”，阐释世界敞开与大地自行锁闭之间的争执。",
+      "description": "1929 年继任胡塞尔弗莱堡大学教席时发表的震撼就职演说（后于 1943/1949 年增补后记与导言）。借“实证科学只研究存在者，此外‘别无他物’”的反讽切入，在深刻情绪“无聊”与“畏”中揭示使存在者整体得以显现的“无”（das Nichts）本身在“无化”（nichten），从而以“为什么竟然存在存在者，而不是一无所有？”重开形而上学追问；该文更因被卡尔纳普 1932 年论文选作“逻辑句法胡说八道”的头号靶子而成为欧陆与分析哲学百年分野的标志事件。",
+      "edition": "正文、1943 年《后记》与 1949 年《导言》；GA 9:103–122, 303–312, 365–383",
+      "source": "https://plato.stanford.edu/entries/heidegger/",
+      "catalog": "https://www.klostermann.de/",
       "readingNote": null,
       "sections": []
+    },
+    {
+      "id": "heidegger:work:origin-artwork",
+      "title": "艺术作品的本源",
+      "aliases": [
+        "Der Ursprung des Kunstwerkes"
+      ],
+      "year": "1935–1936/1950",
+      "maturity": "deep",
+      "description": "海德格尔转向时期最重要的美学—存在论名篇（1935–1936 年讲演，1950 年定稿收入《林中路》）。彻底绕开康德式主观鉴赏快感与模仿再现美学，通过拆解“物性”成见、凝视梵高画中农鞋与希腊神庙，论证伟大艺术是“存在者之真理自行置入作品”的历史性发生——在“世界”的澄明敞开与“大地”的自行锁闭之原始争执中建立起一个历史民族的真理尺度。",
+      "edition": "三节及 1956 年附录；GA 5:1–74（《林中路》）",
+      "source": "https://plato.stanford.edu/entries/heidegger/",
+      "catalog": "https://www.klostermann.de/",
+      "readingNote": {
+        "title": "全篇导读：为什么说“美学（Aesthetics）”本身恰恰是伟大艺术衰落与死亡的症状？",
+        "summary": "一旦艺术品被拆下来放进博物馆或豪宅里当成激发主观“审美体验（Erlebnis）”的精致消费物，它作为历史真理发生场所的生命便已死去。",
+        "location": "Der Ursprung des Kunstwerkes（GA 5:1–74）",
+        "closeReading": "全篇是《存在与时间》通往后期“真理作为去蔽（Aletheia）”的关键桥头堡：海德格尔借黑格尔《美学讲演录》“艺术就其最高使命而言对我们已成过去”的判词开场（GA 5:68），立志穿透主客对立的近代美学心理学——艺术既不是柏拉图所谓摹本的摹本，也不是天才向画布宣泄情感。相反，像希腊神庙、荷马史诗或《安提戈涅》这样的伟大作品，是在一个尚未有明确概念的混沌中首次“建立并切分”出一个历史共同体的神圣与凡俗、崇高与卑微的真理尺度。",
+        "sources": [
+          {
+            "label": "SEP · Martin Heidegger §3.2",
+            "url": "https://plato.stanford.edu/entries/heidegger/"
+          },
+          {
+            "label": "Vittorio Klostermann · GA 5 目录",
+            "url": "https://www.klostermann.de/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "heidegger:work:origin-artwork:sec:thing-work",
+          "kind": "chapter",
+          "name": "第 1–2 节·破除“物性”成见与梵高农鞋的去蔽",
+          "title": "《艺术作品的本源》第 1–2 节·破除“物性”成见与梵高农鞋的去蔽",
+          "location": "GA 5:1–25",
+          "text": "全篇以“艺术家与作品互为本源，而二者共同源自‘艺术’”的解释学循环破题（GA 5:1–2）。既想通过作品寻觅艺术本质，海德格尔便先拆穿历代哲学加在物理“物”（Ding）身上的三套僵化模板（GA 5:7–15）：（1）实体—偶性承载者；（2）感官杂多的统一体；（3）最具欺骗性的“质料—形式”（Stoff und Form）二分。他犀利揭露，把一切天地万物想成“质料被赋予形式”，实质上是以人类手工制造**用具**（如把皮革制成靴子）的粗暴逻辑强加于全体存在之上！转而细读梵高笔下一双磨损的农妇鞋（GA 5:18–21）：画中没有任何旁白或劳动场景，然而在厚重鞋底与敞开鞋口里，农妇踏过湿寒田埂的沉重步履、对面包稳妥与分娩死神的无声战栗竟豁然敞亮！正是艺术作品让人首次看见了平时默默藏在日常使用背后的**用具之可靠性**（Verlässlichkeit），证明艺术的本质绝非图像复制，而是“真理自行置入作品”。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/heidegger/",
+          "readingNote": {
+            "title": "精读要点：夏皮罗的艺术史考证反击与德里达《归还（Restitutions）》的三方公案",
+            "summary": "艺术史家夏皮罗考据称梵高画的其实是艺术家自己的巴黎城里皮鞋而非农妇鞋；德里达介入拆解了二人争相把鞋子“归属某位主人”的形而上执念。",
+            "location": "GA 5:7–25（三大物论 7–15；梵高农鞋 18–21）",
+            "closeReading": "围绕这双“梵高农鞋”展开了一场 20 世纪最著名的哲学与艺术史跨界交锋：1）迈耶·夏皮罗（Meyer Schapiro，1968）引用梵高弟弟西奥通信与高更回忆，尖锐批评海德格尔不作艺术史实证就浪漫投射“土地—农妇神话”，其实那画的是梵高自己穿过的男鞋；2）德里达（《绘画中的真理·归还》，1978）则反过来借此调侃双方——夏皮罗忙着给画中无主散落的鞋子找回“市民作者本人”，海德格尔忙着找回“扎根大地的农妇”，其实恰恰证明那双既脱下又未成对的绘画残迹本身始终抗拒被任何主体占有！这反倒印证了海德格尔关于“艺术作品撕开日常习惯并保留大地缄默余留”的洞见。",
+            "sources": [
+              {
+                "label": "SEP · Martin Heidegger §3.2",
+                "url": "https://plato.stanford.edu/entries/heidegger/"
+              },
+              {
+                "label": "SEP · Hermeneutics",
+                "url": "https://plato.stanford.edu/entries/hermeneutics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "heidegger:work:origin-artwork:sec:world-earth",
+          "kind": "chapter",
+          "name": "第 2–3 节·希腊神庙：世界敞开与大地的争执",
+          "title": "《艺术作品的本源》第 2–3 节·希腊神庙：世界敞开与大地的争执",
+          "location": "GA 5:25–74（重点 25–44, 58–74）",
+          "text": "为彻底摆脱“艺术模仿既有物体”的成见，海德格尔挑选根本不描摹任何对象的帕埃斯图姆希腊神庙（GA 5:27–30）：石头神庙静静矗立在岩石谷地，暴风雨撞击它的立柱，阳光照亮岩壁——非但不“模仿”，神庙反而首次把一个民族生与死、吉凶祸福、诸神庇佑与凡人劳作的整套意义格局确立起来。这一自行敞开的历史意义空间即是**世界**（Welt）；但同时，石材的沉重、色彩的幽深、金属的凛冽并没有像工具那样耗尽自己，而是在神庙托举中退缩回不可被科学分析穿透的自我封闭——这便是**大地**（Erde，试图砸碎石头称量或把颜色还原为光波频率，色彩即刻消逝！GA 5:32–33）。世界企图全面澄明敞开，大地则顽强隐匿自守，二者亲密又撕扯的**争执**（Streit）借作品“裂隙/构图”（Riss）定型，揭示出真理（aletheia）并非静态符合命题，而是“无蔽与双重遮蔽（拒绝与伪装）之间的原初搏斗”（GA 5:39–44），且本质上皆属诗意的开启（Dichtung，GA 5:59–62）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/heidegger/",
+          "readingNote": {
+            "title": "精读要点：从“真理即符合”向“真理即无蔽（Aletheia）与非真理的共在”的彻底翻转",
+            "summary": "“世界与大地”绝不是精神理念与死板物质的老二元论翻版；唯有在遮蔽背景的抵抗中，一切历史性历史意义的“澄明”（Lichtung）才站得住脚。",
+            "location": "GA 5:27–74（神庙 27–30；世界与大地 30–36；真理发生 37–50；诗意 58–66）",
+            "closeReading": "留意后期存在论两项极深微的转变：1）相比《存在与时间》还把“展开性”系于个别此在的决断，此刻的“澄明”（Lichtung）变成了比人类主观意愿更宏大的历史性“事件场域”（一个民族和时代正因为站进由神庙或诗开启的“林中空地”之内，才懂得分辨什么是神圣或卑琐）；2）“在真理的本质中也包含着非真理”（GA 5:41）：非真理不是人类算错账的逻辑失误，而是任何一种历史真理开启在照亮某些存在者面向的同时，必然把大地乃至其他可能开启方式排斥、遮蔽在幽暗之外的有限性宿命——这也直接预报了《技术的追问》对“座架”单一解蔽霸权的忧思。",
+            "sources": [
+              {
+                "label": "SEP · Martin Heidegger §3.1–3.2",
+                "url": "https://plato.stanford.edu/entries/heidegger/"
+              },
+              {
+                "label": "Vittorio Klostermann · GA 5",
+                "url": "https://www.klostermann.de/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "heidegger:work:letter-on-humanism",
       "title": "关于人道主义的书信",
-      "aliases": [],
+      "aliases": [
+        "Brief über den Humanismus"
+      ],
       "year": "1947",
-      "maturity": "guided",
-      "description": "回应萨特的存在主义人道主义，阐明“语言是存在的家”“人是存在的看护者”，系统标定后期思想转向。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "海德格尔战后在遭到法国学界质询与萨特《存在主义是一种人道主义》风靡欧洲之际，写给法国哲学家让·博弗雷（Jean Beaufret）的纲领性长信（1946 年底作，1947 年刊印，后收《路标》）。全篇系统阐明自己为何拒绝“存在主义”与传统“人道主义”标签，正式公开阐释思想“转向”（Kehre）与“语言是存在的家”“人是存在的看护者”等后期核心命题。",
+      "edition": "1947 年伯尔尼单行本；GA 9:313–364（《路标》）",
+      "source": "https://plato.stanford.edu/entries/heidegger/",
+      "catalog": "https://www.klostermann.de/",
+      "readingNote": {
+        "title": "全篇导读：为什么说“存在主义”其实只是被倒立过来的柏拉图主义？",
+        "summary": "当萨特高喊“存在主义是人道主义”、人自由创造一切价值时，海德格尔却冷峻地看到这套豪言恰恰重演了近代主体性形而上学对存在本身的遗忘。",
+        "location": "Brief über den Humanismus（GA 9:313–364）",
+        "closeReading": "这封四万余字长信围绕让·博弗雷的三道追问展开，实则是海德格尔借回应法国战后存在主义热潮对自身前半生思想的系统自我定位：1）澄清《存在与时间》第三篇为何未能按原计划出版，公开解释何为不脱离存在追问的“转向”（GA 9:328）；2）批判萨特把拉丁传统 existentia 与 essentia 简单颠倒的哲学短视；3）在全篇尾声面对“不谈伦理学岂非纵容虚无主义？”的指责，借赫拉克利特残篇（ethos anthropoi daimon）重构“原初伦理学”——真正的思必须先于主客区分去守护人与存在之居所，比制定道德条规更紧迫。",
+        "sources": [
+          {
+            "label": "SEP · Martin Heidegger §3.1",
+            "url": "https://plato.stanford.edu/entries/heidegger/"
+          },
+          {
+            "label": "Vittorio Klostermann · GA 9 目录",
+            "url": "https://www.klostermann.de/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "heidegger:work:letter-on-humanism:sec:kehre-language",
+          "kind": "chapter",
+          "name": "书信前半·思想“转向”与“语言是存在的家”",
+          "title": "《关于人道主义的书信》书信前半·思想“转向”与“语言是存在的家”",
+          "location": "GA 9:313–338",
+          "text": "开篇即以震耳欲聋的警句颠覆“思只是生产理论知识”的成见：“思之所行（Handeln）绝非把理论套用于实践，而是让存在与人的本质发生关联——**语言是存在的家（Die Sprache ist das Haus des Seins），人就栖居在语言寓所之中，思想者与诗人是这座寓所的看护者**”（GA 9:313）。在随后剖析《存在与时间》停笔困境时，海德格尔系统界定何为**转向**（Kehre，GA 9:328）：绝不是放弃或推翻早年的存在问题，恰恰因为“把时间看作此在筹划的视域”仍然遗留了近代主体哲学的思维惯性，所以必须来一次根本逆转——不是人主动去“筹划”存在，而是被存在自身所“投掷”（Geworfenheit）并站在“存在之澄明”（Lichtung des Seins）当中去领受回应存在本身的遣送（Geschick）。因此《存在与时间》所说的“Ek-sistenz”（出位生存）必须彻底清洗一切生物心理学痕迹，重思为“站立在存在真理之中”（GA 9:323–326）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/heidegger/",
+          "readingNote": {
+            "title": "精读要点：“转向（Kehre）”是一分为二的“海德格尔 I vs 海德格尔 II”，还是同一条存在之路的倒转视向？",
+            "summary": "威廉·理查森提出著名的“Heidegger I / II”二分法，而海德格尔本人回应：唯有彻底走进早年“从存在出发思时间”的死胡同，才能真正触发后期转向。",
+            "location": "GA 9:313–338（“语言是存在的家” 313, 333；“转向” 328）",
+            "closeReading": "精读前半篇可理清当代海德格尔研究的两项大争辩：1）关于“语言是存在的家”，要警惕把它庸俗化为“语言建构世界相对主义”——海德格尔在这里严厉批判西方语言哲学和信息技术把语言降格成“传递主观观念信息的工具”（GA 9:317–318），强调人并不是先制造词典再说话，而是先被语言本身打开的澄明格局所招呼才成其为人；2）关于“转向”与 1933 年政治失足的时间重叠：诸多史家指出 1930 年代中期放弃“民族—此在英雄决断”固然包含哲学自我清理，却也有战后重塑“政治被动等待、唯听存在历史召命”自我开脱的复杂心理背景，须与《黑色笔记本》并置审视。",
+            "sources": [
+              {
+                "label": "SEP · Martin Heidegger §3.1",
+                "url": "https://plato.stanford.edu/entries/heidegger/"
+              },
+              {
+                "label": "SEP · Hermeneutics",
+                "url": "https://plato.stanford.edu/entries/hermeneutics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "heidegger:work:letter-on-humanism:sec:shepherd-being",
+          "kind": "chapter",
+          "name": "书信后半·拒斥萨特存在主义与传统人道主义形而上学",
+          "title": "《关于人道主义的书信》书信后半·拒斥萨特存在主义与传统人道主义形而上学",
+          "location": "GA 9:338–364",
+          "text": "正面拆解让·博弗雷“如何赋予‘人道主义’一词以新意义？”的提问与萨特名言“存在先于本质”（l’existence précède l’essence）。海德格尔指出（GA 9:328–331）：无论是古罗马区分文雅与野蛮的 humanitas、基督教救赎人观、马克思主义解放人道主义还是萨特无神论存在主义，**一切既往人道主义的共同盲点皆在于它们全都在尚未追问“存在本身”之前就早已认定“人是理性动物（animal rationale）”这一形而上本质预设**！萨特以为把柏拉图“本质（蓝图）在存在之前”翻了个个儿变成“存在先于本质”，便逃出了传统形而上学——实则“颠倒过来的形而上命题依然还是一个形而上命题”（GA 9:328），依然受困于主客二分与主观意志制造价值的现代人类中心主义！由此海德格尔说出极高也极克制的判语：我不把人尊为居高临下衡量万物价值的“存在者的主宰”（Herr des Seienden），正因为我看重人更高贵无比的使命——**“人是存在的看护者（der Hirt des Seins）”**（GA 9:342），人因守望存在的澄明而获得比任何人类中心霸权更本源的尊严。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/heidegger/",
+          "readingNote": {
+            "title": "精读要点：从“反人道主义”到战后法国结构主义与环境伦理的思想余波",
+            "summary": "海德格尔并不是赞成“非人道”的野蛮残暴（GA 9:345–347），他反对的是把一切自然、真理与伦理价值全部压扁为人主观意志自封的“价值制造”。",
+            "location": "GA 9:321–364（批萨特 328–331；“看护者” 342；“价值批判” 349；“原初伦理” 354–356）",
+            "closeReading": "留意后半篇对近代哲学最彻底的三重颠覆：1）**对“价值”（Wert）一词的清算**（GA 9:349）：自洛采和尼采大谈“价值”起，任何事物（甚至上帝！）都被贬成了被人类主体评估、估价、赋予分数的对象，“宣布上帝是最高价值”反而正是对存在尊严最深沉的亵渎；2）**原初伦理学（ursprüngliche Ethik）**：海德格尔借赫拉克利特名言阐明“伦理（ethos）原指人的敞开栖居之所”，在没有思透人栖居于何处之前急着开列道德戒律毫无根基（但勒维纳斯日后尖锐反击：无视他人苦难面孔的“存在看护”，恰恰漏掉了伦理学最紧迫的道德义务！）；3）此信直接催生了福柯《词与物》“人之死”与德里达《人之终结》的反人类中心论浪潮。",
+            "sources": [
+              {
+                "label": "SEP · Martin Heidegger §3.1",
+                "url": "https://plato.stanford.edu/entries/heidegger/"
+              },
+              {
+                "label": "Vittorio Klostermann · GA 9",
+                "url": "https://www.klostermann.de/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "heidegger:work:question-technology",
       "title": "技术的追问",
-      "aliases": [],
+      "aliases": [
+        "Die Frage nach der Technik"
+      ],
       "year": "1954",
       "maturity": "deep",
-      "description": "剖析现代技术如何作为一种促逼式的解蔽机制（座架）支配自然与人类自我理解，并借荷尔德林诗句思考“危险处亦生救渡”。",
-      "source": "https://sites.uci.edu/art12aw17/files/2017/01/Heidegger_TheQuestionConcerningTechnology.pdf",
-      "readingNote": null,
+      "description": "20 世纪技术哲学最重要且最具洞见的文献（源自 1949 年不来梅演讲《座架》，1953 年慕尼黑定稿演讲，1954 年收入《演讲与论文集》）。全篇穿透把技术仅仅看成“人类手头中性工具”的常识幻觉，从古希腊“产出解蔽”（poiesis）对比出当代技术作为一种霸权式“促逼解蔽”——**座架**（Gestell）的命运本质，同时指出极度危险中蕴藏着向思与诗意救渡翻转的可能。",
+      "edition": "GA 7:5–36（《演讲与论文集》）",
+      "source": "https://plato.stanford.edu/entries/technology/",
+      "catalog": "https://www.klostermann.de/",
+      "readingNote": {
+        "title": "全篇导读：为什么说“现代技术的本质绝非任何技术性的东西”？",
+        "summary": "不管我们热烈拥抱科技还是愤怒砸毁机器、呼吁伦理监管，只要我们还相信技术只是“受人控制的手段”，就早已成了座架支配下的盲目俘虏。",
+        "location": "Die Frage nach der Technik（GA 7:5–36）",
+        "closeReading": "全篇围绕“技术的本质（Wesen）”进行一场惊人的概念爆破：平时人们以为问技术本质就是回答“什么是机器、仪器、软件和工艺流程”——但正如树的本质本身并不一定是一棵具体树木，技术的本质也绝不是某个具体机器零件！海德格尔证明现代技术的本质是一种决定整个时代如何看待实在与人类自身的**解蔽方式**（Entbergen）：它甚至在近代物理学实验与工业蒸汽机发明之前就已经悄悄在西方笛卡尔主体性与莱布尼茨充足理由律中落定格局——把万物看作可量化、可预测、可随时待命提取的能量库。",
+        "sources": [
+          {
+            "label": "SEP · Philosophy of Technology §2–3",
+            "url": "https://plato.stanford.edu/entries/technology/"
+          },
+          {
+            "label": "SEP · Martin Heidegger §3.4",
+            "url": "https://plato.stanford.edu/entries/heidegger/"
+          }
+        ]
+      },
       "sections": [
+        {
+          "id": "heidegger:work:question-technology:sec:aletheia-poiesis",
+          "kind": "chapter",
+          "name": "前半篇·穿透“工具论定义”与古希腊产出解蔽",
+          "title": "《技术的追问》前半篇·穿透“工具论定义”与古希腊产出解蔽",
+          "location": "GA 7:5–17",
+          "text": "以破除“尽人皆知”的两条标准答案开篇（GA 7:7–9）：第一，技术是达成目的的**手段**（工具论定义）；第二，技术是**人类活动**（人类学定义）。海德格尔毫不否认此说“正确”（richtig，符合经验事实），却猛烈指出它远远未触及“真实”（wahr）：正因现代人深信技术是一套价值中立的手段、妄想“只要人善意地把技术握在手里就能驾驭它”，人在精神上反而被技术捆绑得最深！为此海德格尔回溯亚里士多德著名的“四因说”（质料、形式、目的、动力因）以追问何谓“引发带来”：制作一只祭祀用银爵（GA 7:10–13），银匠绝不是暴力征服白银的独裁造物主，而是引导尚未呈现的银爵进入澄明——即古希腊语的 **techne** 与 **poiesis**（产出，如同花朵自然绽放亦属产出）。故技术的原初本质并非制造器具的技艺，而是使隐蔽者步入无蔽的**解蔽**（Entbergen / aletheia）真理发生方式（GA 7:13–15）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/technology/",
+          "readingNote": {
+            "title": "精读要点：从“正确（Richtig）”到“真实（Wahr）”——为什么传统手工艺风车不同于现代火力发电厂？",
+            "summary": "古希腊工匠“协同（Verschulden）”质料顺应风水流势，而现代工业却迫使自然缴出不依时令、随时可储藏调用的能量。",
+            "location": "GA 7:5–17（工具论批判 7–9；四因与产出 9–13；技术即解蔽 13–17）",
+            "closeReading": "留意前半篇的精细概念过渡：1）一般读者常觉得“四因说”那段节奏太慢，其实这正是破除“现代工具论幻觉”的关键手术刀——因为我们习惯把“目的”和“手段”想象成“主人利用奴隶工具”，于是才错误地把亚里士多德的“致使原因（aitia）”当成现代物理学里的“撞击动力”，错失了四者共同“使某物到场”的礼让协同关系；2）古老的风车固然也利用风力转动磨盘，但它的叶片始终委身于风吹或不吹的自然节律，绝不会像现代水坝与核电站那样试图把整条大河的能量“装瓶储存”等待人类随叫随到——这就为下半篇“促逼解蔽”亮出了鲜明对比尺度。",
+            "sources": [
+              {
+                "label": "SEP · Philosophy of Technology §2",
+                "url": "https://plato.stanford.edu/entries/technology/"
+              },
+              {
+                "label": "SEP · Martin Heidegger §3.4",
+                "url": "https://plato.stanford.edu/entries/heidegger/"
+              }
+            ]
+          }
+        },
         {
           "id": "heidegger:work:question-technology:sec:gestell",
           "kind": "chapter",
-          "name": "座架与持存物",
-          "title": "《技术的追问》座架与持存物",
-          "location": "《演讲与论文集》",
-          "text": "区分古代技艺的顺应产出与现代技术的促逼订造：莱茵河被筑坝纳入电网而沦为“持存物”，人在座架的支配下也面临自我沦为可调度资源的危险。",
+          "name": "后半篇·促逼解蔽、“座架”持存物与危险救渡",
+          "title": "《技术的追问》后半篇·促逼解蔽、“座架”持存物与危险救渡",
+          "location": "GA 7:17–36",
+          "text": "正面界定现代技术的核心机制——不再是温和顺应的产出，而是强横逼索自然的**促逼**（Herausfordern，GA 7:15–19）：土地被机械化农化工厂榨取氮肥与矿脉，水电站横插在莱茵河上，将原本荷尔德林诗意流淌的大河强行压榨成发电涡轮机上可按千瓦时计价、并随时被风景旅游业打包售卖的“景观资源”（与传统跨河木桥形成惊心对照！）。一切被促逼解蔽之物均失去了自身作为独立“对象”（Gegenstand）的尊严，通通坍缩为等待盘点、调度、优化的**持存物**（Bestand）——甚至连人类自身也沦为“人力资源”或被算力统计的客户群（GA 7:18–20）。海德格尔把这种将人也裹挟其中、强迫一切只能按订造方式显现的命运总集称作**座架**（Gestell，GA 7:20–24）。它之所以成为“最高的危险”（das höchste Gefahr，GA 7:27–28），不仅因为核武生态危机，更因为人以为自己到处遇见的都是“自己制造的工具”，从而彻底封死了倾听其他一切真理显现（诗、艺术、敬畏）的退路。然而全篇末段引用荷尔德林诗句扭出幽深希望：**“但哪里有危险，哪里也生长着救渡。”**（GA 7:29–36）",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/technology/",
+          "readingNote": {
+            "title": "精读要点：“救渡”绝不是砸机器退回田园，而是看穿座架本身的“恩赐/历史遣送”两面性",
+            "summary": "为什么海德格尔一方面把座架视为现代最大危险，另一方面却又说唯有凝视座架的本质本身才孕育着救渡的曙光？",
+            "location": "GA 7:17–36（持存物 17–20；座架 20–24；危险与救渡 27–36）",
+            "closeReading": "精读下半篇务必弄清这三层深微辩证：1）**科学 vs 技术的先后颠倒**（GA 7:22–23）：常识总以为先有纯洁的牛顿/量子理论物理学，后来才“应用”成工业技术；海德格尔颠覆指出，近代实验物理学从一开始就已经把自然先验设定为“必须按数学因果方程向仪器交代报告的可计算能量系统”，因此本质上是“座架”已经在催生现代物理！2）**“救渡”（das Rettende）之谜**：如果技术只是单纯邪恶怪物，人就只需躲进深山；恰恰因为座架本身也仍然属于“存在向人说话并赋予人澄明参与权（Gewährendes）”的历史遣送方式之一，人一旦不再沉醉于控制欲而清醒“沉思默想”（Besinnung），就可能在极度算计的虚无裂隙中重返古希腊 *poiesis* 式的诗意守护（如后来的“泰然任之” Gelassenheit）；3）当代批判理论（如马尔库塞、芬伯格）批评此说过度本体论化而忽视资本主义利润制度对技术设计的具体政治塑造。",
+            "sources": [
+              {
+                "label": "SEP · Martin Heidegger §3.4",
+                "url": "https://plato.stanford.edu/entries/heidegger/"
+              },
+              {
+                "label": "SEP · Philosophy of Technology §2–3",
+                "url": "https://plato.stanford.edu/entries/technology/"
+              }
+            ]
+          }
         }
       ]
     }

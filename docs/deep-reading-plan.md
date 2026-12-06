@@ -58,7 +58,7 @@
 | **Batch 1** | 古典轴心：`plato` 柏拉图、`aristotle` 亚里士多德、`epicurus` 伊壁鸠鲁、`epictetus` 爱比克泰德、`augustine` 奥古斯丁 | ✅ 已完成 | 5 人全数升至 `deep`，完成 16 部核心原著共 56 个章段、72 份 `readingNote` 及本批 44 条边（其中 29 条锚定至章段） |
 | **Batch 2** | 中世纪与近代核心：`aquinas` 阿奎那、`descartes` 笛卡尔、`spinoza` 斯宾诺莎、`hume` 休谟、`rousseau` 卢梭 | ✅ 已完成 | 5 人全数升至 `deep`，完成 16 部核心原著共 57 个章段、73 份 `readingNote` 及本批 43 条边（其中 34 条锚定至章段） |
 | **Batch 3** | 德意志观念论与 19 世纪：`kant` 康德、`hegel` 黑格尔、`marx` 马克思、`nietzsche` 尼采、`mill` 密尔 | ✅ 已完成 | 5 人全数升至 `deep`，完成 18 部核心原著共 58 个章段、76 份 `readingNote` 及本批 42 条边（其中 33 条锚定至章段） |
-| **Batch 4** | 20 世纪主干：`husserl` 胡塞尔、`heidegger` 海德格尔、`wittgenstein` 维特根斯坦、`rawls` 罗尔斯、`habermas` 哈贝马斯 | ⏳ 进行中 | 兼顾现象学、分析哲学与当代政治哲学主干 |
+| **Batch 4** | 20 世纪主干：`husserl` 胡塞尔、`heidegger` 海德格尔、`wittgenstein` 维特根斯坦、`rawls` 罗尔斯、`habermas` 哈贝马斯 | ✅ 已完成 | 5 人全数升至 `deep`，完成 18 部核心原著共 50 个章段、68 份 `readingNote` 及本批 42 条边（其中 31 条锚定至章段） |
 | **Batch 5** | 近代与启蒙深化：`hobbes` 霍布斯、`locke` 洛克、`leibniz` 莱布尼茨、`berkeley` 贝克莱、`pascal` 帕斯卡 | ⬜ 待启动 | 补齐近代理性论/经验论与契约论精读 |
 | **Batch 6** | 19–20 世纪语言、科学、存在与批判：`frege` 弗雷格、`russell` 罗素、`quine` 蒯因、`kuhn` 库恩、`popper` 波普尔 | ⬜ 待启动 | 逻辑、语言与科学哲学主干 |
 | **Batch 7** | 欧陆现当代与实践哲学：`kierkegaard` 克尔凯郭尔、`sartre` 萨特、`beauvoir` 波伏娃、`arendt` 阿伦特、`merleau-ponty` 梅洛-庞蒂 | ⬜ 待启动 | 存在主义、现象学与政治/女性主义主干 |

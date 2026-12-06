@@ -1860,13 +1860,13 @@
     "fromPerson": "brentano",
     "toPerson": "husserl",
     "fromNode": "brentano:work:psychology",
-    "toNode": "husserl:work:logical-investigations",
+    "toNode": "husserl:work:logical-investigations:sec:first-fifth",
     "type": "师承",
-    "note": "胡塞尔 1884–1886 年在维也纳师从布伦塔诺并由此决意献身哲学，他在《逻辑研究》第五研究中系统吸收并改造布伦塔诺的“意向性”概念，使之成为整个现象学运动的起点。",
+    "note": "胡塞尔 1884–1886 年在维也纳师从布伦塔诺并由此决意献身哲学，他在《逻辑研究》第五研究中系统吸收并改造布伦塔诺的“意向性”概念，辨清实项体验与意向对象，使之成为整个现象学运动的起点。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/husserl/",
     "reference": {
-      "label": "胡塞尔《逻辑研究》第五研究 §§9–11",
+      "label": "胡塞尔《逻辑研究》第五研究 §§9–21（Hua XIX/1:377–440）对照布伦塔诺《心理学》2.1.5",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1876,13 +1876,13 @@
     "fromPerson": "frege",
     "toPerson": "husserl",
     "fromNode": "frege:work:foundations-arithmetic",
-    "toNode": "husserl:work:logical-investigations",
+    "toNode": "husserl:work:logical-investigations:sec:prolegomena",
     "type": "回应",
-    "note": "弗雷格在 1894 年尖锐批评胡塞尔早期《算术哲学》混同了客观数理概念与主观心理活动；随后胡塞尔在《逻辑研究》第一卷全面清算心理主义，完成向纯粹逻辑与现象学的决定性转折。",
+    "note": "弗雷格在 1894 年尖锐批评胡塞尔早期《算术哲学》混同了客观数理概念与主观心理活动；随后胡塞尔在《逻辑研究》第一卷《纯粹逻辑学导论》全面清算心理主义，完成向纯粹逻辑与现象学的决定性转折。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/husserl/",
     "reference": {
-      "label": "弗雷格评胡塞尔《算术哲学》（1894）与胡塞尔《逻辑研究》第一卷",
+      "label": "弗雷格评胡塞尔《算术哲学》（1894）与胡塞尔《逻辑研究》第一卷 §§17–51（Hua XVIII）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -1892,13 +1892,45 @@
     "fromPerson": "descartes",
     "toPerson": "husserl",
     "fromNode": "descartes:work:meditations:sec:med1",
-    "toNode": "husserl:work:cartesian-meditations",
+    "toNode": "husserl:work:cartesian-meditations:sec:med1-epoche",
     "type": "承接",
-    "note": "胡塞尔将笛卡尔的普遍怀疑重释为“现象学悬搁”的先驱，并在巴黎索邦演讲《笛卡尔式的沉思》中尝试借先验自我彻底完成笛卡尔开启却未竟的严格科学奠基事业。",
+    "note": "胡塞尔将笛卡尔的普遍怀疑重释为“现象学悬搁”的先驱，并在巴黎索邦演讲《笛卡尔式的沉思》第一沉思中批评笛卡尔将先验我思误实体化为“世界残片”，尝试借先验自我彻底完成严格科学奠基事业。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/husserl/",
     "reference": {
-      "label": "胡塞尔《笛卡尔式的沉思》导论与第一沉思",
+      "label": "胡塞尔《笛卡尔式的沉思》第一沉思 §§1–11（Hua I:43–64）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hume-husserl",
+    "fromPerson": "hume",
+    "toPerson": "husserl",
+    "fromNode": "hume:work:treatise:sec:book1-self-skepticism",
+    "toNode": "husserl:work:ideas-i:sec:transcendental-reduction",
+    "type": "回应",
+    "note": "胡塞尔屡次推崇休谟《人性论》在彻底揭露自然客体素朴预设上是“第一部先验现象学草图”，但批判休谟把因果与自我还原为经验印象联合后堕入自然主义怀疑论崩溃，遂借先验还原重构世界构造合法性。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/husserl/",
+    "reference": {
+      "label": "胡塞尔《观念I》§62、《危机》§§23–24（Hua VI:88–95）对照休谟《人性论》1.4.6",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "kant-husserl",
+    "fromPerson": "kant",
+    "toPerson": "husserl",
+    "fromNode": "kant:work:pure-critique:sec:deduction",
+    "toNode": "husserl:work:crisis:sec:lifeworld-ontology",
+    "type": "回应",
+    "note": "胡塞尔高度肯定康德先验统觉与客观经验条件之追问，但批评康德拒绝先验直观且从预先默认的牛顿科学图景倒推范畴（《危机》§28“未明言的前提”），主张须回溯挖掘前科学“生活世界”中的主动与被动构造。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/husserl/",
+    "reference": {
+      "label": "胡塞尔《危机》§§28–34（Hua VI:105–138）、《观念I》§62 对照康德《纯粹理性批判》先验演绎",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2035,14 +2067,14 @@
     "id": "aristotle-heidegger",
     "fromPerson": "aristotle",
     "toPerson": "heidegger",
-    "fromNode": "aristotle:work:metaphysics",
-    "toNode": "heidegger:work:being-and-time",
+    "fromNode": "aristotle:work:metaphysics:sec:gamma",
+    "toNode": "heidegger:work:being-and-time:sec:seinsfrage-dasein",
     "type": "承接",
-    "note": "海德格尔早年受布伦塔诺《论亚里士多德所说的存在的多重意义》启发，将《存在与时间》的全部追问锚定在重思亚里士多德与柏拉图所提出却被后世僵化的“存在问题”上。",
+    "note": "海德格尔早年受布伦塔诺《论亚里士多德所说的存在的多重意义》启发，将《存在与时间》导论的全部追问锚定在重思亚里士多德《形而上学》“存在之为存在”问题却被后世遮蔽的本源之上。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/heidegger/",
     "reference": {
-      "label": "海德格尔《存在与时间》导论 §§1–2、《我的现象学之路》",
+      "label": "海德格尔《存在与时间》导论 §§1–2（SZ 1–8）对照亚里士多德《形而上学》Γ.1 / Ζ.1",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2058,7 +2090,7 @@
     "main": false,
     "source": "https://plato.stanford.edu/entries/heidegger/",
     "reference": {
-      "label": "海德格尔《存在与时间》§40 脚注、§45、§68",
+      "label": "海德格尔《存在与时间》§40 脚注（SZ 190）、§45、§68",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2068,13 +2100,13 @@
     "fromPerson": "nietzsche",
     "toPerson": "heidegger",
     "fromNode": "nietzsche:work:gay-science:sec:madman-god-is-dead",
-    "toNode": "heidegger:work:question-technology",
+    "toNode": "heidegger:work:question-technology:sec:gestell",
     "type": "回应",
     "note": "海德格尔在 1936–1946 年《尼采》讲演与名篇《尼采的话“上帝死了”》中，将尼采的反柏拉图主义、权力意志与价值重估诠释为西方存在遗忘与主体性形而上学的最终完成，从而通向对现代“座架”（Gestell）技术的追问。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/heidegger/",
     "reference": {
-      "label": "海德格尔《林中路·尼采的话“上帝死了”》（1943）与《尼采》（1961）",
+      "label": "海德格尔《林中路·尼采的话“上帝死了”》（GA 5:209–267）与《技术的追问》（GA 7:17–36）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2084,13 +2116,13 @@
     "fromPerson": "frege",
     "toPerson": "wittgenstein",
     "fromNode": "frege:work:sense-and-reference",
-    "toNode": "wittgenstein:work:tractatus",
+    "toNode": "wittgenstein:work:tractatus:sec:world-facts",
     "type": "交往",
-    "note": "青年维特根斯坦三度赴耶拿拜访弗雷格，后者建议他去剑桥追随罗素；《逻辑哲学论》序言明确向“弗雷格的宏伟著作”致敬，并吸收了语境原则与真值函项思想。",
+    "note": "青年维特根斯坦三度赴耶拿拜访弗雷格，后者建议他去剑桥追随罗素；《逻辑哲学论》序言明确向“弗雷格的宏伟著作”致敬，并吸收了语境原则（§3.3）与涵义/指称思路。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/wittgenstein/",
     "reference": {
-      "label": "维特根斯坦《逻辑哲学论》序言与 §3.3",
+      "label": "维特根斯坦《逻辑哲学论》序言与 §§3.3–3.314",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2100,13 +2132,13 @@
     "fromPerson": "russell",
     "toPerson": "wittgenstein",
     "fromNode": "russell:work:logical-atomism",
-    "toNode": "wittgenstein:work:tractatus",
+    "toNode": "wittgenstein:work:tractatus:sec:logic-tautology",
     "type": "师承",
-    "note": "维特根斯坦在剑桥师从罗素期间展开激烈辩论，深刻影响了罗素的《逻辑原子主义哲学》，又在《逻辑哲学论》中彻底推翻罗素类型论与逻辑常项指称观，转而提出图像论与重言式观。",
+    "note": "维特根斯坦在剑桥师从罗素期间展开激烈辩论，深刻影响了罗素的《逻辑原子主义哲学》，又在《逻辑哲学论》中彻底推翻罗素类型论与逻辑常项指称观，转而提出真值函项与重言式观。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/wittgenstein/",
     "reference": {
-      "label": "维特根斯坦《逻辑哲学论》序言、§§3.33–3.333, 5.4",
+      "label": "维特根斯坦《逻辑哲学论》序言、§§3.33–3.333, 4.0312, 5.4",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2179,14 +2211,14 @@
     "id": "wittgenstein-carnap",
     "fromPerson": "wittgenstein",
     "toPerson": "carnap",
-    "fromNode": "wittgenstein:work:tractatus",
+    "fromNode": "wittgenstein:work:tractatus:sec:logic-tautology",
     "toNode": "carnap:work:elimination-metaphysics",
     "type": "承接",
-    "note": "维也纳学派逐句精读《逻辑哲学论》，卡尔纳普深受其“逻辑命题是重言式、形而上学命题无认知意义”观点的激发，将其改造为逻辑经验主义的可证实性原则与逻辑句法纲领。",
+    "note": "维也纳学派逐句精读《逻辑哲学论》，卡尔纳普深受其“逻辑命题是重言式、形而上学命题违背句法而无认知意义”观点的激发，将其改造为逻辑经验主义的可证实性原则与逻辑句法纲领。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/carnap/",
     "reference": {
-      "label": "卡尔纳普《知识自传》与《通过语言的逻辑分析清除形而上学》（1932）",
+      "label": "卡尔纳普《知识自传》与《通过语言的逻辑分析清除形而上学》（1932）对照 TLP §§4.003, 6.1",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2195,14 +2227,14 @@
     "id": "heidegger-carnap",
     "fromPerson": "heidegger",
     "toPerson": "carnap",
-    "fromNode": "heidegger:work:being-and-time",
+    "fromNode": "heidegger:work:what-is-metaphysics",
     "toNode": "carnap:work:elimination-metaphysics",
     "type": "回应",
-    "note": "卡尔纳普在 1932 年著名论文中直接摘引海德格尔《什么是形而上学？》里的“无本身无化”作为违反逻辑句法的伪陈述典型，标志二十世纪分析哲学与欧陆哲学的标志性分野。",
+    "note": "卡尔纳普在 1932 年著名论文中直接摘引海德格尔 1929 年《什么是形而上学？》里的“无本身无化”作为违反逻辑句法的伪陈述典型，标志二十世纪分析哲学与欧陆哲学的标志性分野。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/carnap/",
     "reference": {
-      "label": "卡尔纳普《通过语言的逻辑分析清除形而上学》第 5 节（1932）",
+      "label": "卡尔纳普《通过语言的逻辑分析清除形而上学》第 5 节（1932）对照海德格尔 GA 9:114",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2371,14 +2403,14 @@
     "id": "husserl-sartre",
     "fromPerson": "husserl",
     "toPerson": "sartre",
-    "fromNode": "husserl:work:ideas-i",
+    "fromNode": "husserl:work:ideas-i:sec:transcendental-reduction",
     "toNode": "sartre:work:being-and-nothingness",
     "type": "承接",
-    "note": "萨特 1933–1934 年赴柏林研习胡塞尔现象学，欣喜地从中看到走出主观唯心论“消化哲学”的出路——意向性把意识直接抛向世界，但萨特拒斥先验自我，把意识彻底清空为虚无化的自由。",
+    "note": "萨特 1933–1934 年赴柏林研习胡塞尔现象学，欣喜地从中看到走出主观唯心论“消化哲学”的出路——意向性把意识直接抛向世界，但萨特在《自我的超越性》拒斥先验自我，把意识彻底清空为虚无化的自由。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/sartre/",
     "reference": {
-      "label": "萨特《自我的超越性》（1936）与《存在与虚无》导论",
+      "label": "萨特《自我的超越性》（1936）与《存在与虚无》导论对照胡塞尔《观念I》§§49–57",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2390,11 +2422,11 @@
     "fromNode": "heidegger:work:being-and-time",
     "toNode": "sartre:work:being-and-nothingness",
     "type": "承接",
-    "note": "萨特从海德格尔处大量吸收被抛性、操心、虚无与本真性概念，在《存在与虚无》中将其铸造成激进的自由主体哲学；海德格尔则在《关于人道主义的书信》中明确划清界限。",
+    "note": "萨特从海德格尔《存在与时间》大量吸收被抛性、操心、畏与虚无概念，在《存在与虚无》中将其铸造成激进的自由主体哲学；海德格尔随后在《关于人道主义的书信》中明确批判萨特仍未跳出主体形而上学。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/sartre/",
     "reference": {
-      "label": "萨特《存在与虚无》第 1 部第 1 章对照海德格尔《关于人道主义的书信》",
+      "label": "萨特《存在与虚无》第 1 部第 1 章对照海德格尔《关于人道主义的书信》（GA 9:328–331）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2403,14 +2435,14 @@
     "id": "heidegger-arendt",
     "fromPerson": "heidegger",
     "toPerson": "arendt",
-    "fromNode": "heidegger:work:being-and-time",
+    "fromNode": "heidegger:work:being-and-time:sec:being-towards-death",
     "toNode": "arendt:work:human-condition",
     "type": "师承",
     "note": "阿伦特早年在马堡随海德格尔求学，但她的政治哲学在根本立场上扭转了导师的“向死而在”——以人被生入复数世界的“诞生性”（natality）和自由公共行动取代孤独的死亡沉思。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/arendt/",
     "reference": {
-      "label": "阿伦特《人的境况》§1、§24",
+      "label": "阿伦特《人的境况》§1、§24 对照海德格尔《存在与时间》§§49–53",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2531,14 +2563,14 @@
     "id": "husserl-merleau-ponty",
     "fromPerson": "husserl",
     "toPerson": "merleau-ponty",
-    "fromNode": "husserl:work:crisis:sec:galileo-lifeworld",
+    "fromNode": "husserl:work:crisis:sec:lifeworld-ontology",
     "toNode": "merleau-ponty:work:phenomenology-perception:sec:lived-body",
     "type": "承接",
-    "note": "梅洛-庞蒂 1939 年率先赴鲁汶档案馆研读胡塞尔未刊遗稿，极大地吸收了晚期胡塞尔的“生活世界”与动觉身体现象学，在《知觉现象学》中把现象学还原重新理解为惊奇地回到前反思的具身世界。",
+    "note": "梅洛-庞蒂 1939 年率先赴鲁汶档案馆研读胡塞尔未刊遗稿，极大地吸收了晚期胡塞尔《危机》的“生活世界”与《观念II》动觉身体现象学，在《知觉现象学》中把现象学还原重释为惊奇地回到前反思的具身世界。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/merleau-ponty/",
     "reference": {
-      "label": "梅洛-庞蒂《知觉现象学》序言",
+      "label": "梅洛-庞蒂《知觉现象学》序言对照胡塞尔《危机》§§33–38（Hua VI）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2644,13 +2676,13 @@
     "fromPerson": "kant",
     "toPerson": "rawls",
     "fromNode": "kant:work:groundwork:sec:sec2",
-    "toNode": "rawls:work:theory-of-justice:sec:original-position",
+    "toNode": "rawls:work:theory-of-justice:sec:kantian-congruence",
     "type": "承接",
     "note": "罗尔斯明确指出其“原初状态”是对康德自律立法观念的程序化解释：在无知之幕后达成正义二原则，正相当于把理性公民当作自由平等的目的本身而非实现总体效用的工具。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/rawls/",
     "reference": {
-      "label": "罗尔斯《正义论》§40「作为公平的正义的康德式解释」",
+      "label": "罗尔斯《正义论》§40「作为公平的正义的康德式解释」（1971:251–257 / 1999:221–227）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2662,11 +2694,43 @@
     "fromNode": "locke:work:two-treatises",
     "toNode": "rawls:work:theory-of-justice:sec:original-position",
     "type": "承接",
-    "note": "罗尔斯在《正义论》序言中宣称，自己的目标是把洛克、卢梭与康德所代表的传统社会契约论提升到更高层次的抽象水平，以提供足以替代功利主义的系统道德基础。",
+    "note": "罗尔斯在《正义论》序言与第 3 节中宣称，自己的目标是把洛克、卢梭与康德所代表的传统社会契约论提升到更高层次的抽象水平，以提供足以替代功利主义的系统道德基础。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/rawls/",
     "reference": {
-      "label": "罗尔斯《正义论》第 1 章 §3",
+      "label": "罗尔斯《正义论》第 1 章 §3（1971:11–17 / 1999:10–15）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "rousseau-rawls",
+    "fromPerson": "rousseau",
+    "toPerson": "rawls",
+    "fromNode": "rousseau:work:social-contract:sec:book2-general-will",
+    "toNode": "rawls:work:theory-of-justice:sec:original-position",
+    "type": "承接",
+    "note": "罗尔斯在《正义论》§3 明确援引卢梭《社会契约论》并在晚期政治哲学讲演录与《万民法》深研卢梭：无知之幕背后去除偏私以求公共正义原则的设定，正与卢梭公意（volonté générale）追求共同自由互惠之理路呼应。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/rawls/",
+    "reference": {
+      "label": "罗尔斯《正义论》§3、《政治哲学史讲义》卢梭编对照《社会契约论》卷二第 3–4 章",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hume-rawls",
+    "fromPerson": "hume",
+    "toPerson": "rawls",
+    "fromNode": "hume:work:treatise:sec:book3-morals-justice",
+    "toNode": "rawls:work:theory-of-justice:sec:original-position",
+    "type": "承接",
+    "note": "罗尔斯在《正义论》§22 明确借鉴休谟《人性论》3.2.2 与《道德原则研究》第 3 节对“正义环境”（温和稀缺性与有限慷慨，使正义既必要又可能）的经典刻画，作为原初状态缔约背景条件。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/rawls/",
+    "reference": {
+      "label": "罗尔斯《正义论》§22（1971:126–130 / 1999:109–112）对照休谟《人性论》3.2.2",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2676,13 +2740,13 @@
     "fromPerson": "mill",
     "toPerson": "rawls",
     "fromNode": "mill:work:utilitarianism:sec:ch5-justice",
-    "toNode": "rawls:work:theory-of-justice:sec:two-principles",
+    "toNode": "rawls:work:theory-of-justice:sec:reflective-equilibrium",
     "type": "回应",
     "note": "罗尔斯把古典功利主义作为《正义论》的首要对照靶子，虽然肯定密尔在《功利主义》第 5 章力图以社会安全效用保卫正义权利的努力，仍批判功利加总框架允许牺牲少数人基本自由来换取总福利最大化，严肃忽视了“人与人之间的独立性”。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/rawls/",
     "reference": {
-      "label": "罗尔斯《正义论》§§5–6 对照密尔《功利主义》第 5 章（CW X:240–259）",
+      "label": "罗尔斯《正义论》§§5–6（1999:19–30）对照密尔《功利主义》第 5 章（CW X:240–259）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2804,13 +2868,45 @@
     "fromPerson": "adorno",
     "toPerson": "habermas",
     "fromNode": "adorno:work:dialectic-enlightenment",
-    "toNode": "habermas:work:communicative-action:sec:validity-claims",
+    "toNode": "habermas:work:communicative-action:sec:ideal-speech-mead",
     "type": "师承",
-    "note": "哈贝马斯曾任阿多诺助手，为走出法兰克福学派第一代对工具理性的彻底悲观困境，他完成“交往范式转向”，在日常语言的相互理解结构中重新为理性批判与启蒙现代性奠基。",
+    "note": "哈贝马斯曾任阿多诺助手，为走出法兰克福学派第一代把理性全盘等同于统治自然和物化的彻底悲观困境，他在《交往行动理论》第 1 卷第 4 章剖析阿多诺“意识哲学遗毒”并完成向日常语言“交往范式”的决定性转向。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/habermas/",
     "reference": {
-      "label": "哈贝马斯《交往行动理论》第 1 卷第 4 章「从卢卡奇到阿多诺」",
+      "label": "哈贝马斯《交往行动理论》第 1 卷第 4 章「从卢卡奇到阿多诺」（Band 1:453–534）",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hegel-habermas",
+    "fromPerson": "hegel",
+    "toPerson": "habermas",
+    "fromNode": "hegel:work:philosophy-of-right:sec:preface-abstract-morality",
+    "toNode": "habermas:work:moral-consciousness:sec:principle-u-d",
+    "type": "回应",
+    "note": "哈贝马斯尊黑格尔为首位把现代性“自我确证”确立为哲学难题的先驱，在商谈伦理学中正视黑格尔《法哲学原理》对康德“空洞形式道德”的批判，借普遍正义（Moralität）与具体伦理生活（Sittlichkeit）之分予以改造回应。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/habermas/",
+    "reference": {
+      "label": "哈贝马斯《道德意识与交往行动》第 3 章、《现代性的哲学话语》第 2–3 讲对照黑格尔《法哲学原理》§§135–140",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "marx-habermas",
+    "fromPerson": "marx",
+    "toPerson": "habermas",
+    "fromNode": "marx:work:capital:sec:fetishism",
+    "toNode": "habermas:work:communicative-action:sec:colonization-lifeworld",
+    "type": "回应",
+    "note": "哈贝马斯长期致力于重构历史唯物主义，在《交往行动理论》第 2 卷第 8 章专节检讨马克思把社会合理化狭隘还原为“生产劳动范式”的局限，并将《资本论》拜物教批判重铸为货币与权力系统对生活世界的“内部殖民化”。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/habermas/",
+    "reference": {
+      "label": "哈贝马斯《交往行动理论》第 2 卷第 8 章第 2 节「马克思与内部殖民化论题」（Band 2:489–547）",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2820,13 +2916,45 @@
     "fromPerson": "kant",
     "toPerson": "habermas",
     "fromNode": "kant:work:groundwork:sec:sec2",
-    "toNode": "habermas:work:between-facts-norms",
+    "toNode": "habermas:work:between-facts-norms:sec:co-originality-rights",
     "type": "承接",
-    "note": "哈贝马斯将康德的独白式道德普遍化检验改造为主体间的“商谈伦理学”，并在《在事实与规范之间》与世界公民法论文中继承康德的启蒙公共理性与永久和平构想。",
+    "note": "哈贝马斯将康德的独白式道德普遍化检验改造为主体间的“商谈伦理学”，并在《在事实与规范之间》第 3 章与后民族民主论文中继承康德的启蒙公共理性与永久和平法权构想。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/habermas/",
     "reference": {
       "label": "哈贝马斯《道德意识与交往行动》（1983）、《在事实与规范之间》第 3 章",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "husserl-habermas",
+    "fromPerson": "husserl",
+    "toPerson": "habermas",
+    "fromNode": "husserl:work:crisis:sec:lifeworld-ontology",
+    "toNode": "habermas:work:communicative-action:sec:colonization-lifeworld",
+    "type": "承接",
+    "note": "哈贝马斯在《交往行动理论》第 2 卷第 6 章直接吸纳胡塞尔《危机》与舒茨开创的“生活世界”（Lebenswelt）概念，但剥除先验意识哲学外壳而将其重构为靠日常语言交往共识维系的文化、社会与人格背景资源。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/habermas/",
+    "reference": {
+      "label": "哈贝马斯《交往行动理论》第 2 卷第 6 章第 1 节（Band 2:173–228）对照胡塞尔《危机》§§33–38",
+      "kind": "primary"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "wittgenstein-habermas",
+    "fromPerson": "wittgenstein",
+    "toPerson": "habermas",
+    "fromNode": "wittgenstein:work:investigations:sec:rule-following",
+    "toNode": "habermas:work:communicative-action:sec:validity-claims",
+    "type": "承接",
+    "note": "哈贝马斯早在《社会科学的逻辑》与《交往行动理论》中便深入借鉴后期维特根斯坦“遵守规则”“语言游戏”与“生活形式”论证，认为遵循公共可检验的语义规则打破了独我论意识哲学，为交往理性提供了分析语言哲学奠基。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/habermas/",
+    "reference": {
+      "label": "哈贝马斯《交往行动理论》第 2 卷第 5 章第 1 节（Band 2:30–42）对照维特根斯坦 PI §§198–242",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2851,14 +2979,14 @@
     "id": "rawls-habermas",
     "fromPerson": "rawls",
     "toPerson": "habermas",
-    "fromNode": "rawls:work:political-liberalism",
-    "toNode": "habermas:work:between-facts-norms",
+    "fromNode": "rawls:work:political-liberalism:sec:public-reason",
+    "toNode": "habermas:work:between-facts-norms:sec:co-originality-rights",
     "type": "交往",
-    "note": "1995 年《哲学杂志》刊发著名的“哈贝马斯—罗尔斯争论”，两位当代政治哲学巨擘围绕原初状态、重叠共识、公共理性与商议民主的合法性边界展开正面交锋。",
+    "note": "1995 年《哲学杂志》刊发著名的“哈贝马斯—罗尔斯争论”，两位当代政治哲学巨擘围绕原初状态、重叠共识、公共理性与商议民主中私法/公法自治共源性展开正面交锋。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/habermas/",
     "reference": {
-      "label": "Journal of Philosophy 92(3) (1995): Habermas & Rawls 专题辩论",
+      "label": "Journal of Philosophy 92(3) (1995): Habermas《通过公共理性使用实现和解》& Rawls《答哈贝马斯》",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2883,14 +3011,14 @@
     "id": "husserl-derrida",
     "fromPerson": "husserl",
     "toPerson": "derrida",
-    "fromNode": "husserl:work:logical-investigations",
+    "fromNode": "husserl:work:logical-investigations:sec:first-fifth",
     "toNode": "derrida:work:speech-and-phenomena",
     "type": "回应",
-    "note": "德里达从翻译注疏胡塞尔《几何学的起源》起步，在《声音与现象》中细密拆解胡塞尔对“表达”与“指号”的区分，揭露所谓“纯粹自我在场”早已渗透着时间延异与书写踪迹。",
+    "note": "德里达从翻译注疏胡塞尔《几何学的起源》起步，在《声音与现象》中细密拆解胡塞尔《逻辑研究》第一研究对“表达”与“指号”的区分，揭露所谓“纯粹自我在场”早已渗透着时间延异与书写踪迹。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/derrida/",
     "reference": {
-      "label": "德里达《声音与现象》（1967）第 1–6 章",
+      "label": "德里达《声音与现象》（1967）第 1–6 章对照胡塞尔《逻辑研究》Inv. I §§1–10",
       "kind": "primary"
     },
     "additionalReference": null
@@ -2899,14 +3027,14 @@
     "id": "heidegger-derrida",
     "fromPerson": "heidegger",
     "toPerson": "derrida",
-    "fromNode": "heidegger:work:being-and-time",
+    "fromNode": "heidegger:work:being-and-time:sec:seinsfrage-dasein",
     "toNode": "derrida:work:grammatology",
     "type": "承接",
-    "note": "德里达的“解构”（déconstruction）一词即源自对海德格尔《存在与时间》“拆解（Destruktion）存在论历史”的法译与改写，但他认为海德格尔仍保留了对本源在场与本真言说的乡愁。",
+    "note": "德里达的“解构”（déconstruction）一词即源自对海德格尔《存在与时间》§6“拆解（Destruktion）存在论历史”的法译与改写，但他认为海德格尔仍保留了对本源在场与本真言说的乡愁。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/derrida/",
     "reference": {
-      "label": "德里达《论文字学》第 1 部第 1 章、《哲学的边缘·延异》",
+      "label": "德里达《论文字学》第 1 部第 1 章对照海德格尔《存在与时间》§6（SZ 19–27）",
       "kind": "primary"
     },
     "additionalReference": null

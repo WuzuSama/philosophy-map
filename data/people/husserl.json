@@ -12,120 +12,569 @@
   "era": "twentieth",
   "domain": "mind",
   "maturity": "deep",
-  "summary": "现象学运动创始人。从批判心理主义起步，胡塞尔提出“回到事情本身”，通过现象学悬搁、本质直观与先验主体性分析，试图为一切科学奠定严格无前提的哲学基础，并在晚期转向“生活世界”的历史危机。",
+  "summary": "现象学运动的奠基人与 20 世纪欧陆哲学总源头。面对自然主义与心理主义对理性客观性的瓦解，胡塞尔受布伦塔诺与弗雷格促动，在《逻辑研究》中借反心理主义和意向性分析开创本质现象学；继而经《观念I》的悬搁与先验还原转入“先验现象学”，剖析意向行为与意向相关项（noema）的构造关联，在《笛卡尔式的沉思》直面他我与主体间性难题，最终于《危机》中揭露近代科学数学化对前科学“生活世界”的遗忘。",
+  "scopeNote": "早期（哈勒时期，1891–1901）受师承布伦塔诺的描述心理学及弗雷格 1894 年对《算术哲学》书评的影响，从心理主义脱身并在《逻辑研究》（1900–1901）确立纯粹逻辑与意向性；中期（哥廷根时期，1901–1916）经 1907 年《现象学的观念》转向先验观念论，《观念I》（1913）确立悬搁与意向相关项，而《观念II–III》生前未刊（手稿深刻塑造了梅洛-庞蒂）；晚期（弗莱堡时期，1916–1938）发展出发生现象学与主动/被动综合，并在 1929 年巴黎演讲基础上写成《笛卡尔式的沉思》（1931 年法译本先行出版，德文原版 1950 年收入 Hua I）；《内时间意识现象学》（1928）系由海德格尔与埃迪特·施泰因据其 1905–1910 年讲稿编订；《危机》第 1–2 部 1936 年刊于贝尔格莱德，第 3 部与大量草稿则在胡塞尔逝世后由范·布雷达抢救至鲁汶胡塞尔档案馆，并于 1954 年整理刊出。",
   "source": "https://plato.stanford.edu/entries/husserl/",
+  "additionalSources": [
+    {
+      "label": "SEP · Phenomenology",
+      "url": "https://plato.stanford.edu/entries/phenomenology/"
+    },
+    {
+      "label": "SEP · Intentionality",
+      "url": "https://plato.stanford.edu/entries/intentionality/"
+    },
+    {
+      "label": "SEP · Temporal Consciousness",
+      "url": "https://plato.stanford.edu/entries/consciousness-temporal/"
+    },
+    {
+      "label": "SEP · Other Minds",
+      "url": "https://plato.stanford.edu/entries/other-minds/"
+    }
+  ],
+  "corpus": {
+    "note": "国际学界统一以鲁汶胡塞尔档案馆主持编纂、Nijhoff/Kluwer/Springer 出版的《胡塞尔全集》（Husserliana: Edmund Husserl Gesammelte Werke，简称 Hua）卷号与原版页码、节号引证：Hua I 收《笛卡尔式的沉思》（含《巴黎讲演》），Hua II 收《现象学的观念》（1907），Hua III/1–2 收《纯粹现象学与现象学哲学的观念·第一卷》（《观念I》，1913，含原版页码与胡塞尔手批增补），Hua IV–V 收《观念II–III》，Hua VI 收《欧洲科学的危机与超越论的现象学》（1936/1954），Hua X 收《内时间意识现象学》（1905/1928），Hua XVIII 收《逻辑研究》第一卷《纯粹逻辑学导论》，Hua XIX/1–2 收《逻辑研究》第二卷六篇研究。中文通行倪梁康、张宪、李幼蒸、王炳文等译本。",
+    "references": [
+      {
+        "label": "SEP · Edmund Husserl 主条目",
+        "url": "https://plato.stanford.edu/entries/husserl/"
+      },
+      {
+        "label": "Springer · Husserliana 批判全集目录（Series 6061）",
+        "url": "https://link.springer.com/series/6061"
+      }
+    ]
+  },
+  "keywords": [
+    "意向性",
+    "现象学悬搁",
+    "意向相关项",
+    "主体间性",
+    "生活世界"
+  ],
   "featuredWorkTitles": [
     "逻辑研究",
     "纯粹现象学通论",
+    "笛卡尔式的沉思",
     "欧洲科学的危机与超越论的现象学"
   ],
   "themes": [
     {
       "id": "husserl:theme:anti-psychologism",
-      "title": "反心理主义与意识意向性",
-      "guide": "逻辑规律的客观有效性不能还原为经验心理过程；一切意识都是“关于某物的意识”，意向行为（noesis）与意向对象（noema）构成意义显现的基本结构。",
+      "title": "反心理主义、观念意义与范畴直观",
+      "guide": "彻底驳斥将逻辑公理归结为人类大脑经验联想规律的心理主义，证明逻辑规律属非时空、理想自足的观念存在；进而在对布伦塔诺意向性的改造中，区分体验中的实项（reell）感性材料与立义赋义的意向行动，并以“范畴直观”阐明“是”“与”“全体”等逻辑形式本身亦可在奠基性直观中获得明证充实。",
       "workIds": [
-        "husserl:work:logical-investigations",
-        "husserl:work:ideas-i"
+        "husserl:work:logical-investigations"
       ]
     },
     {
       "id": "husserl:theme:epoche",
-      "title": "现象学悬搁与先验还原",
-      "guide": "把自然态度中对外部世界存在的素朴预设“放入括号”，使目光转向世界如何在纯粹先验意识中被构造、被给予和被明证地直观。",
+      "title": "现象学悬搁、先验还原与意向相关项",
+      "guide": "针对日常经验与实证科学不加审视便默许世界自在实存的“自然态度总命题”，胡塞尔主张悬搁（epoché）存在设定而非陷入笛卡尔式怀疑否定，由此打开作为纯粹意义发生场所的先验意识领域；在意向结构中严格区分主观体验侧的“意向行为”（noesis）与超越实项而作为意义核心显现的“意向相关项”（noema）。",
       "workIds": [
-        "husserl:work:ideas-i",
+        "husserl:work:ideas-i"
+      ]
+    },
+    {
+      "id": "husserl:theme:intersubjectivity",
+      "title": "内时间意识、发生构造与他我主体间性",
+      "guide": "从静态横截面分析深入时间意识的“原印象—滞留—前摄”活生生流动，追问自我如何通过被动与主动综合积淀出“习性”并构成自身同一性；直面先验还原引发的最尖锐指责——独我论困境，在第五沉思尝试借助本己域还原、身体结对联结与类比共现，从先验自我内构造出他人（alter ego）与共同客观世界。",
+      "workIds": [
+        "husserl:work:internal-time",
         "husserl:work:cartesian-meditations"
       ]
     },
     {
       "id": "husserl:theme:lifeworld",
-      "title": "时间意识、主体间性与生活世界",
-      "guide": "通过内时间意识分析揭示滞留、原印象与前摄的综合；晚期诊断现代自然科学遗忘了自身扎根的前科学“生活世界”，由此造成欧洲理性的意义危机。",
+      "title": "伽利略自然数学化、生活世界与主体性悖论",
+      "guide": "晚年诊断近代欧洲文明与实证科学的深层危机：实证主义截断了理性对人生价值问题的追问，而自伽利略起物理学更将可测量的数学几何模型替换掉前科学直观经验中的日常“生活世界”（Lebenswelt）。由此胡塞尔借生活世界开辟通往先验还原的新路径，并直面人“既是世界中的客体又是构造世界的主体”之终极悖论。",
       "workIds": [
-        "husserl:work:cartesian-meditations",
         "husserl:work:crisis"
       ]
+    }
+  ],
+  "themeRelations": [
+    {
+      "from": "husserl:theme:anti-psychologism",
+      "to": "husserl:theme:epoche",
+      "label": "先验推进",
+      "note": "《逻辑研究》虽确立了观念意义与意向性，却仍带有描述心理学的暧昧余留；《观念I》借悬搁与先验还原彻底清理自然主义立场，转向纯粹构造意识。"
+    },
+    {
+      "from": "husserl:theme:epoche",
+      "to": "husserl:theme:intersubjectivity",
+      "label": "发生深化",
+      "note": "静态的意向行为—相关项结构一旦追问自我习惯与客观世界如何历史生成，便必须下潜至时间综合，并破解先验自我能否通达他人的独我论拷问。"
+    },
+    {
+      "from": "husserl:theme:intersubjectivity",
+      "to": "husserl:theme:lifeworld",
+      "label": "历史拓展",
+      "note": "第五沉思的先验单子共同体在晚期进一步具象化为跨代沉淀语言、实践与日常知觉的前科学历史总视域——生活世界。"
+    },
+    {
+      "from": "husserl:theme:anti-psychologism",
+      "to": "husserl:theme:lifeworld",
+      "label": "地基回溯",
+      "note": "早年反对把纯粹逻辑还原为实证心理规律，晚年则进一步追问连形式数学与精确自然规律自身也必须向其直观源头即生活世界回溯奠基。"
     }
   ],
   "works": [
     {
       "id": "husserl:work:logical-investigations",
       "title": "逻辑研究",
-      "aliases": [],
+      "aliases": [
+        "Logische Untersuchungen"
+      ],
       "year": "1900–1901",
-      "maturity": "guided",
-      "description": "现象学的突破之作。第一卷彻底驳斥将逻辑归结为心理规律的心理主义，第二卷通过六篇研究系统展开意义、意向性与范畴直观分析。",
-      "catalog": "https://plato.stanford.edu/entries/husserl/",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "现象学运动的开山巨著（1913 年第 2 版作重要修订）。第一卷《纯粹逻辑学导论》彻底摧毁 19 世纪盛行的心理主义；第二卷六篇研究依次剖析表达与意义、共相与个别、整体与部分、纯语法、意向体验结构以及认识充实与“范畴直观”，奠定“回到事情本身”的描述现象学方法。",
+      "edition": "两卷（导论 + 六篇研究）；Hua XVIII, Hua XIX/1–2",
+      "source": "https://plato.stanford.edu/entries/husserl/",
+      "catalog": "https://link.springer.com/series/6061",
+      "readingNote": {
+        "title": "全书导读：反心理主义之后，为何仍要返回“意识体验”？",
+        "summary": "许多读者困惑：《逻辑研究》第一卷猛批把逻辑归入心理学，为何第二卷又重新大谈意识体验？胡塞尔正是要借意向性区分开经验心理因果与纯粹意义关联。",
+        "location": "Logische Untersuchungen, Prolegomena & Untersuchungen I–VI（Hua XVIII, XIX/1–2）",
+        "closeReading": "全书在两卷之间存在常被误解的张力：第一卷《导论》受弗雷格与波尔查诺启发，确立逻辑命题（如矛盾律）是绝对客观、非时空的观念（ideal）规律，绝非大脑神经反应的经验通则；然而，这些客观观念规律究竟如何在有限人类认识中被把握、被明证？若拒绝退回康德式先验建构主义又不想重陷经验心理学，就必须发明一门不依赖自然科学因果假设的“现象学”（在初版尚慎称“描述心理学”，二版则明确改写为纯本质科学）。第五与第六研究借此成为日后《观念I》及海德格尔《存在与时间》的共同起跳板。",
+        "sources": [
+          {
+            "label": "SEP · Edmund Husserl §2–3",
+            "url": "https://plato.stanford.edu/entries/husserl/"
+          },
+          {
+            "label": "Springer · Husserliana Series",
+            "url": "https://link.springer.com/series/6061"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "husserl:work:logical-investigations:sec:prolegomena",
+          "kind": "volume",
+          "name": "第一卷纯粹逻辑学导论·反心理主义论证",
+          "title": "《逻辑研究》第一卷纯粹逻辑学导论·反心理主义论证",
+          "location": "LU I, Prolegomena §§17–51（重点 §§17–39）；Hua XVIII:60–194",
+          "text": "19 世纪末穆勒、西格瓦特等经验论逻辑学家宣称逻辑只是研究“人类实际如何正确思维”的应用心理学分支。胡塞尔在《导论》第 4–7 章发动三步致命反击：（1）心理定律皆属模糊、概然且依赖经验归纳的因果通则，而逻辑法则（如“p 与非 p 不可同真”）具有先天的、毫无例外的精确必然性，绝不可能从概然事实中推导出严格必然（§§21–24）；（2）一旦把逻辑真理性挂靠在“智人这一生物物种的脑神经构造”上，即等价于自毁的相对主义（“种属相对主义”）——这意味着“人类大脑演化改变，矛盾律便成假”，而此断言本身却又要求读者把它当作普遍绝对真理接受（§§32–36）；（3）最深错误在于混淆了“实际发生的心理判断行为”（在时间中生灭）与该行为所指向的“观念命题内容”（如毕达哥拉斯定理永远唯一自同）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/husserl/",
+          "readingNote": {
+            "title": "精读要点：弗雷格 1894 年书评的推动与胡—弗二人对“观念性”的分歧",
+            "summary": "1894 年弗雷格狠批胡塞尔早期《算术哲学》混同了数与表象活动；胡塞尔在《导论》吸纳反心理主义，却与弗雷格在“意义如何通达”上分道扬镳。",
+            "location": "Hua XVIII §§17–40, §62–72（规范科学 vs 理论纯粹逻辑）",
+            "closeReading": "对照弗雷格与胡塞尔，能清晰定位现象学的独特边界：1）《导论》不仅反驳了把逻辑等同于描述心理学，还破除了“把逻辑看成纯粹指导思维的技术规范学科”的浅见（§§11–16），指出一切规范“应当如此推理”皆以纯理论的观念真理性关系为前提；2）弗雷格反心理主义后便止步于“第三领域”的客观思想，将主体把握思想的过程一概踢回心理学；胡塞尔却敏锐追问：倘若逻辑真理在彼岸高悬，认识主体究竟凭什么结构才能在有限直观中与之相遇？这正是第二卷六篇研究非写不可的哲学理由。",
+            "sources": [
+              {
+                "label": "SEP · Edmund Husserl §2",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              },
+              {
+                "label": "SEP · Phenomenology",
+                "url": "https://plato.stanford.edu/entries/phenomenology/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "husserl:work:logical-investigations:sec:first-fifth",
+          "kind": "chapter",
+          "name": "第一与第五研究·指号/表达与意向性结构重构",
+          "title": "《逻辑研究》第一与第五研究·指号/表达与意向性结构重构",
+          "location": "LU II, Inv. I §§1–15（Hua XIX/1:30–59）；Inv. V §§9–21（Hua XIX/1:377–440）",
+          "text": "第一研究从符号现象学破局，严格剥离“指号”（Anzeichen，如烟指火、面部表情向听者“告知”说话人心理状态，其本身并不携带理想概念意义）与“表达”（Ausdruck，借“赋义行动”指涉理想同一意义的语言符号）；胡塞尔甚至举出“孤独心灵的独白”（§8）为例，宣称在此处无需向他人告知心理，纯粹意义的当下在场依然成立。第五研究正面接过并彻底改造布伦塔诺的“意向性”（Intentionalität）：首先批判“对象内存在意识之中”这一易致箱子隐喻的误导——我思念木星或半人马时，并不在脑子里另造一个微缩的心理木星副本（§11）；继而指出并非所有体验都是意向行动（纯感觉材料如痛感本身是非意向质料），而每一个真正的意向体验均由“立义”（Auffassung）将“质”（肯定、怀疑、愿望）与“质料”（确定指向何物及以何种方式规定之）统合而成（§§20–21）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/intentionality/",
+          "readingNote": {
+            "title": "精读要点：从“孤独心灵独白”到德里达《声音与现象》的解构突破口",
+            "summary": "胡塞尔试图在 Inv. I §8 把纯粹观念意义从外在指号与交往中介中提纯出来，恰恰成了半世纪后德里达拆解“在场形而上学”的精确靶心。",
+            "location": "Hua XIX/1, Inv. I §§1–10; Inv. V §§9–21",
+            "closeReading": "精读这两篇研究务必同时盯紧“意向性非箱子模型”与“符号分裂”两大枢纽：1）第五研究驳斥“表象论”（即认为人先感知心内图像再推论外物）：看见一棵树时，意向对象就是世界中的那棵树本身，而非心内照片——幻觉与真知的区别只在直观是否充实一致，而不在有无一个“内图像”（§11 附录）；2）然而在第一研究中，胡塞尔为了保卫不受实证交流污染的纯意义，不得不假设说话者在内心独白中能瞬间直接拥有完全在场的意义而无需指号中介；德里达在《声音与现象》中敏锐抓住此点结合《内时间意识》，论证哪怕最私密的“自我对自我说话”也必须跨越时间差延与可重复符号结构。",
+            "sources": [
+              {
+                "label": "SEP · Intentionality §3–4",
+                "url": "https://plato.stanford.edu/entries/intentionality/"
+              },
+              {
+                "label": "SEP · Edmund Husserl §3",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "husserl:work:logical-investigations:sec:sixth-categorial",
+          "kind": "chapter",
+          "name": "第六研究·认识充实、明证性与“范畴直观”",
+          "title": "《逻辑研究》第六研究·认识充实、明证性与“范畴直观”",
+          "location": "LU II, Inv. VI §§1–48（重点 §§8–14, §§40–48）；Hua XIX/2:566–685",
+          "text": "第六研究把语言意义问题推进为现象学认识论与真理论。胡塞尔从“空洞的符号意向”（只理解词句“门外有雪松”）与“直观的充实”（Erfüllung，亲眼走到门外看见雪松）之动态关系入手，将“真理”现象学地刻画为意义意向与直观被给予性之间的“相合一致”（Deckung）体验，而其最高完满形式即是“明证性”（Evidenz，§§36–39）。全篇最富哲学爆发力的发明位于第 2 编“感性与知性”中的**范畴直观**（kategoriale Anschauung，§§40–48）：当我们判断“这张纸是白色的”时，感官眼睛能直接看到“白”与“纸”，却绝不可能在空间中找到一个对应“是”（Sein）、“与”、“或”、“全体”的感官斑点！然而这些逻辑范畴也并非康德式纯主观强加的框架——胡塞尔证明，立足于感性直观奠基之上，意识能实行高阶综合行动，从而使“纸是白的”这一**事态**（Sachverhalt）自身亲身直观地显现出来。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/husserl/",
+          "readingNote": {
+            "title": "精读要点：为什么年轻海德格尔把第六研究“范畴直观”称为《存在与时间》的救命启示？",
+            "summary": "第六研究打破了经验论“唯感官材料方可视作被给予”的教条，让“存在（is）”本身成为可被现象学直观的现象。",
+            "location": "Hua XIX/2, Inv. VI §§36–48（“范畴直观” §§40–48）",
+            "closeReading": "在 1925 年《时间概念史导论》及晚年《哲学的终结与思的任务》中，海德格尔反复坦言《第六研究》如何震撼了他：1）传统经验论认定一切不可眼见耳闻的系词“是”或关系词皆属主观抽象加工，康德也只敢将“存在”视作知性主观综合范畴；2）胡塞尔却借助“奠基性直观”论证，“是”（存在）虽非感性实项物，却是实实在在可在事态中被直观充实显现的结构；3）海德格尔由此看到突破亚里士多德以来将“存在”等同于感官“现成物”的可能——虽然他紧接着批判胡塞尔仍把“范畴直观”局限在纯理论判断领域而未追问“此在在世”的源始存在领会。",
+            "sources": [
+              {
+                "label": "SEP · Edmund Husserl §3.3",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              },
+              {
+                "label": "SEP · Phenomenology",
+                "url": "https://plato.stanford.edu/entries/phenomenology/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "husserl:work:ideas-i",
       "title": "纯粹现象学通论",
       "aliases": [
         "纯粹现象学和现象学哲学的观念·第一卷",
-        "观念I"
+        "观念I",
+        "Ideen I"
       ],
       "year": "1913",
       "maturity": "deep",
-      "description": "标志胡塞尔转向先验现象学的纲领文献，系统界定自然态度、现象学悬搁（epoché）、本质还原与意向相关性。",
-      "readingNote": null,
+      "description": "标志胡塞尔由早期本质描述转向“先验现象学”的纲领巨著。全书四编首先确立“一切原则之原则”（以原初自明给予的直观为最终合法源泉），继而通过悬搁自然态度与现象学还原开辟先验意识领域，最终借“意向行为—意向相关项”精密图谱重建客观理性的构成结构。",
+      "edition": "四编 §§1–153；Hua III/1（依 1913 年初版原页码编注）",
+      "source": "https://plato.stanford.edu/entries/husserl/",
+      "catalog": "https://link.springer.com/series/6061",
+      "readingNote": {
+        "title": "全书导读：从“本质科学”迈向“先验观念论”的惊险跃迁",
+        "summary": "《观念I》以著名的第 24 节“一切原则之原则”立下现象学宪法，同时借第 49 节“世界毁灭”实验引发早期现象学派内部分裂。",
+        "location": "Ideen I, §§1–153（Hua III/1）",
+        "closeReading": "读懂《观念I》要同时把握两条主线：1）第 1 编区隔“事实科学”与“本质科学”（通过自由想象变更抽取不变本质 eidos），并在 §24 宣告不从任何空洞理论偏见出发，一切在原初直观中亲身给予之物皆应照其所给予者如实接受；2）第 2–3 编则在激进推进悬搁后，把纯粹意识宣告为“绝对存在”，把物理外物宣告为仅通过侧面投影显现的“相对存在”（§49）——这使普凡德尔、赖纳赫、英加登等早期慕尼黑—哥廷根实在论弟子痛心拒斥胡塞尔“退回康德—笛卡尔观念论”，却直接开启了现象学与 20 世纪心智哲学对 noema 本质的百年争辩。",
+        "sources": [
+          {
+            "label": "SEP · Edmund Husserl §4–5",
+            "url": "https://plato.stanford.edu/entries/husserl/"
+          },
+          {
+            "label": "SEP · Phenomenology §2–3",
+            "url": "https://plato.stanford.edu/entries/phenomenology/"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "husserl:work:ideas-i:sec:natural-attitude",
           "kind": "chapter",
-          "name": "自然态度与现象学悬搁",
-          "title": "《纯粹现象学通论》自然态度与现象学悬搁",
-          "location": "第2编第1–2章 §§27–32",
-          "text": "胡塞尔说明日常与实证科学都默认世界自在地现成存在；现象学并不否定世界，而是悬搁这一存在设定，使我们得以纯粹考察世界作为意义显现的方式。",
+          "name": "第 2 编第 1–2 章·自然态度总命题与现象学悬搁",
+          "title": "《纯粹现象学通论》第 2 编第 1–2 章·自然态度总命题与现象学悬搁",
+          "location": "Ideen I §§27–32；Hua III/1:56–66",
+          "text": "开宗明义刻画日常人乃至一切自然与社会科学家共同栖身的**自然态度**（natürliche Einstellung，§§27–30）：我们并非先在心里盘算一条哲学公理，而是始终在一种未明言的“总设定”（Generalthesis）中生活——即默认周围时空世界连同他人、工具与自身肉体都自在地、独立于意识之外现成实存着（哪怕某个局部出现幻觉，总体世界的实在底盘仍被毫无疑问地预设）。针对这一顽强朴素预设，胡塞尔在 §§31–32 提出划时代的**现象学悬搁**（epoché）：不同于笛卡尔式“假定一切感官世界或许是恶魔编造的幻象”的普遍怀疑（怀疑实质上把肯定命题倒换为否定或悬疑命题），悬搁决不否定也不怀疑世界的存在，而是将其“放入括号”（Einklammerung）、“中止执行”（außer Aktion setzen）——世界依旧一模一样地在眼前呈现，唯独我们不再盲目沿用它的存在设定，从而把视线从被设定的对象逆转回“世界作为意义向我显现的纯粹方式”。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/phenomenology/",
+          "readingNote": {
+            "title": "精读要点：为什么说“放入括号”既不是怀疑论否定，也不是关闭外部世界的内心内省？",
+            "summary": "初学者最常把 epoché 误读成“闭上眼睛只看自己大脑里的主观想法”；恰恰相反，现象学悬搁保留了全部“作为被经验现象的世界”。",
+            "location": "Ideen I §§27–32（Hua III/1:56–66）",
+            "closeReading": "留意第 31–32 节与实证心理学及怀疑论的精确切割：1）经验心理学仍然站在自然态度内部（把意识当成大脑神经网络里产生的一个物理—心理局部事实），因此注定犯把先验构造前提当成自然产物来解释的循环谬误；2）悬搁并不是把外部世界扔掉，而是将“树是客观实在物质”这一自然设定悬置为“被知觉到的树（就其显现而言）”，使原本隐藏在对象背后默默运作的意识构造关联首次进入视野；3）正因梅洛-庞蒂日后看到悬搁永远无法一劳永逸“彻底”切断我们与世界的前反思纽带，才会在《知觉现象学》序言留下一代名言：“彻底还原的最大教训恰在于彻底还原的不可能性。”",
+            "sources": [
+              {
+                "label": "SEP · Phenomenology §3",
+                "url": "https://plato.stanford.edu/entries/phenomenology/"
+              },
+              {
+                "label": "SEP · Edmund Husserl §4",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "husserl:work:ideas-i:sec:transcendental-reduction",
+          "kind": "chapter",
+          "name": "第 2 编第 3–4 章·意识绝对性与“世界毁灭”实验",
+          "title": "《纯粹现象学通论》第 2 编第 3–4 章·意识绝对性与“世界毁灭”实验",
+          "location": "Ideen I §§46–55（重点 §§46, 49, 55）；Hua III/1:96–121",
+          "text": "经由悬搁打开纯粹体验之流后，第 3–4 章揭示两种根本存在方式的非对称裂隙（§§42–46）：一切空间物理**超越物**永远只能通过无穷尽、单面片断的**侧显**（Abschattungen，比如绕着桌子只能逐面看到不断变化的梯形投影）被给予，因而任何外物存在经验在逻辑上都始终保有“后续突然崩解、暴露为错觉”的偶然可撤销性；相反，**内在体验**本身并不通过侧显呈现，对反思中的当下体验流的感知具有不可置疑的绝对被给予性（§46）。胡塞尔据此在第 49 节设计了极富震撼力的“世界毁灭”（Weltvernichtung）思想实验：设想感性体验秩序彻底瓦解成一片互不协调的混沌杂乱，以至于再也无法统合出一个连贯客观物体世界——此时“空间物质世界”便化为乌有，而**纯粹意识却仍作为“现象学剩余”独立自存**（“意识不依赖任何物而存在，物却仅仅作为在意识中显现的相关项而具有相对存在”，§§49, 55）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/husserl/",
+          "readingNote": {
+            "title": "精读要点：第 49 节真的把外部物理世界变成了纯精神幻觉吗？——形而上观念论 vs 构造关联争论",
+            "summary": "“世界毁灭”向来被视为胡塞尔转向彻底先验观念论的铁证，但当代研究争论他主张的是“心灵创造宇宙”还是“存在意义依赖意识显现结构”。",
+            "location": "Ideen I §§41–55（重点 §§44, 46, 49, 55；Hua III/1:84–121）",
+            "closeReading": "精读第 49 节必须紧盯现代胡塞尔学界的两大诠释交锋：1）传统形而上实在论批评者（如早年哥廷根学派与萨特在《存在与虚无》导论）猛烈抗议：把客观物质存在贬低为“仅为意识而在的相对意义统一体”，无异于复辟贝克莱式主观唯心论，取消了世界“自在”的抗拒重量；2）扎哈维（Zahavi）与德拉蒙德（Drummond）等当代学者则提醒读全 §49–55 上下文：胡塞尔特意在 §55 澄清“世界不是存在于意识‘里面’的零件”，他强调的是存在者之**意义与可理解性（Sinnhaftigkeit）**必须在意向性关联中兑现（脱离一切可能经验主体的“绝对无相关性自在之物”概念本身即是空洞背理的）。",
+            "sources": [
+              {
+                "label": "SEP · Edmund Husserl §4–5",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              },
+              {
+                "label": "SEP · Intentionality",
+                "url": "https://plato.stanford.edu/entries/intentionality/"
+              }
+            ]
+          }
         },
         {
           "id": "husserl:work:ideas-i:sec:noesis-noema",
           "kind": "chapter",
-          "name": "意向行为与意向对象",
-          "title": "《纯粹现象学通论》意向行为与意向对象",
-          "location": "第3编第3章 §§87–96",
-          "text": "区分实项的意识体验流（意向行为）与在体验中呈现的意义核心（意向对象），说明感知、回忆与判断如何在不同模式下构造同一对象。",
+          "name": "第 3 编第 3–4 章·意向行为、意向相关项与“可规定之 X”",
+          "title": "《纯粹现象学通论》第 3 编第 3–4 章·意向行为、意向相关项与“可规定之 X”",
+          "location": "Ideen I §§87–97, §§128–131；Hua III/1:200–229, 295–303",
+          "text": "第 3 编展开精密的意识微观解剖学。首先严格区分属于时间流内部、实际发生的**实项**（reell）成分与超出实项体验流的**非实项**（irreell）对应端：前者包括粗糙的非意向感性材料（“质素” Hyle，如未加统整的色块声响）以及赋予意义与立义统觉的**意向行为**（Noesis，如正在看、回忆、质疑或期盼）；后者则是与之严格相对应的**意向相关项**（Noema），即“作为被意指之物本身”（如“正在花园中被欢喜凝望的盛开苹果树”）。第 89 节留下精彩区分：花园里那棵真实的自然苹果树可以着火烧成灰烬，但知觉中的“苹果树之意向相关项意义”既不能燃烧，也没有任何物理化学属性，却是无数次不同角度、不同主体重新感知同一棵树时共同保持不变的观念核心！第 128–131 节进一步剥开 Noema 内部双层结构：围绕具体不断变幻的谓词属性，核心深处稳坐着一个抽空一切谓词却承担统一指涉的纯身份极——**可规定之 X**（das bestimmbare X）。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/husserl/",
+          "readingNote": {
+            "title": "精读要点：当代分析哲学与现象学围绕 Noema 的世纪之战——弗雷格“涵义”说 vs 实在论对象说",
+            "summary": "Noema 究竟是一个介于意识和世界树之间、类似弗雷格“涵义”（Sinn）的抽象中介，还是就是被悬搁视角下那棵现实世界之树本身？",
+            "location": "Ideen I §§88–90, §97, §§128–135（Hua III/1:202–228, 295–311）",
+            "closeReading": "关于 Noema 的三大解释学派堪称 20 世纪现象学史最具技术含量的争论：1）**“西海岸 / 加州学派”**（Føllesdal 1969 开创，Dreyfus, McIntyre, Smith 推进）：援引未刊手稿与第 131 节将 Noema 等同于弗雷格式的“涵义（Sinn）”或抽象内包（intensional entity），介于意向行为与现实外物之间——于是即使独角兽不存在，思念独角兽仍有完整的 Noema（就像弗雷格《论涵义与指称》）；2）**“东海岸学派”**（Sokolowski, Drummond, Zahavi）：猛烈反驳称加州派把胡塞尔重新塞回“中介表象论”陷阱，主张 Noema 并不是世界树之外的另一个抽象第三实体，而正是世界上的那棵真实苹果树本身“作为被悬搁反思所揭示的意义面向”；3）**古尔维奇（Gurwitsch）格式塔知觉场说**：认为现实感知物体正是无数侧面 Noema 的无穷综合系统。",
+            "sources": [
+              {
+                "label": "SEP · Edmund Husserl §5.2",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              },
+              {
+                "label": "SEP · Intentionality §4",
+                "url": "https://plato.stanford.edu/entries/intentionality/"
+              }
+            ]
+          }
         }
       ]
     },
     {
-      "id": "husserl:work:cartesian-meditations",
-      "title": "笛卡尔式的沉思",
-      "aliases": [],
-      "year": "1931",
+      "id": "husserl:work:internal-time",
+      "title": "内时间意识现象学",
+      "aliases": [
+        "Zur Phänomenologie des inneren Zeitbewußtseins"
+      ],
+      "year": "1928",
       "maturity": "guided",
-      "description": "在巴黎演讲基础上改写的先验现象学导论，尤其在第五沉思中通过移情与类比统觉正面应对他我与主体间性难题。",
-      "catalog": "https://plato.stanford.edu/entries/husserl/",
+      "description": "现象学最深微难解的构造地基文献。以聆听一段持续旋律为例，胡塞尔证明若无活生生“当下的延展”，人只能听到孤立瞬间的杂音碎片：一切当下的“原印象”（Urimpression）都同时紧扣着刚逝去音符的“滞留”（Retention，区别于事后刻意再造记忆）与将临趋势的“前摄”（Protention），借由滞留的“双重意向性”同时构造出客观流逝的旋律时间与主观绝对意识流自身的连续同一性。",
+      "attribution": "马丁·海德格尔与埃迪特·施泰因据胡塞尔 1905–1910 年哥廷根讲稿整理编订",
+      "edition": "两部分及附录；Hua X（1966 年 R. Boehm 增补权威校勘本）",
+      "source": "https://plato.stanford.edu/entries/consciousness-temporal/",
+      "catalog": "https://link.springer.com/series/6061",
       "readingNote": null,
       "sections": []
     },
     {
+      "id": "husserl:work:cartesian-meditations",
+      "title": "笛卡尔式的沉思",
+      "aliases": [
+        "Cartesianische Meditationen"
+      ],
+      "year": "1931",
+      "maturity": "deep",
+      "description": "胡塞尔晚年为整座先验现象学体系写下的最系统、最具雄心的导论。以 1929 年巴黎索邦演讲为蓝本，全书五篇沉思效法笛卡尔《第一哲学沉思录》追求绝对明证开端，从先验还原推进到发生现象学“习性自我”，并在最著名的第五沉思迎战“先验还原必然堕入独我论”的终极质问。",
+      "edition": "五篇沉思（§§1–64）；Hua I:41–183（1931 年莱维纳斯法译本率先问世，1950 年刊德文全集本）",
+      "source": "https://plato.stanford.edu/entries/husserl/",
+      "catalog": "https://link.springer.com/series/6061",
+      "readingNote": {
+        "title": "全书导读：向笛卡尔致敬，为何又批评笛卡尔错失了真正的先验领域？",
+        "summary": "胡塞尔盛赞《第一哲学沉思录》扭转了哲学史，却直指笛卡尔在找到“我思”后立刻将其歪曲成一片“尚留存于世界中的小残片”（心灵实体）。",
+        "location": "Cartesianische Meditationen §§1–64（Hua I:43–183）",
+        "closeReading": "全书前四沉思稳步搭建“自我学”（Egology）大厦：第一沉思立下**绝然明证**（apodictic evidence）取代笛卡尔演绎的严格起点；第二至三沉思澄清世界如何作为真实存在、可不断修正的视域意义在意识流中获得核实；第四沉思首次集中呈现发生现象学，把先验自我从空洞极点发展为不断通过主动与被动综合沉淀下持久信念和能力的“单子”（Monade）。然而前四沉思的巨大成功反过来制造了一场合法性危机——倘若一切世界与价值皆是在*我*的先验自我中构造出来的，那么他人难道也仅仅是我意识里的幻影吗？第五沉思几乎占据全书近半篇幅，正是一场惊心动魄的哲学突围。",
+        "sources": [
+          {
+            "label": "SEP · Edmund Husserl §6–7",
+            "url": "https://plato.stanford.edu/entries/husserl/"
+          },
+          {
+            "label": "SEP · Other Minds",
+            "url": "https://plato.stanford.edu/entries/other-minds/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "husserl:work:cartesian-meditations:sec:med1-epoche",
+          "kind": "chapter",
+          "name": "第一至二沉思·笛卡尔式激进开端与明证性区分",
+          "title": "《笛卡尔式的沉思》第一至二沉思·笛卡尔式激进开端与明证性区分",
+          "location": "CM Med. I–II §§1–18；Hua I:43–81",
+          "text": "第一沉思呼唤每一位真正的哲学初学者一生中至少一次经历彻底剥落一切既有科学、宗教与传统成见的“笛卡尔式转向”，试图把哲学建立在绝对无可置疑的基础之上（§§1–3）。然而胡塞尔在 §§5–10 精准剥离两项关键差异：首先严格区分**妥当明证性**（Adäquanz，对象毫无隐藏、一览无余地全部完满呈现，这连先验自我本身也无法在当下瞬间做到，因为它总携带着无限过去与未来的非明晰视域）与**绝然明证性**（Apodiktizität，无法设想其不存在或为假，即先验“我思”与纯粹体验的当下实在性）；其次指出笛卡尔虽发现了“我思故我在”，却急不可耐地把先验自我实体化为“一小块世界之残余”（ein kleines Endchen der Welt，即心理学意义下的灵魂实体），并靠漏洞百出的上帝证明勉强偷渡回物理外部世界，从而错失了纯粹先验现象学视域（§10）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/husserl/",
+          "readingNote": {
+            "title": "精读要点：彻底“无前提”的先验开端，为何胡塞尔自己后来在《危机》又质疑了这条“笛卡尔路径”？",
+            "summary": "通过悬搁一口气把整个生活世界和历史都括起来固然犀利，却很容易在读者心中造出“无世界、孤零零的纯粹自我幽灵”假象。",
+            "location": "CM §§1–18（明证区分 §§5–6；批判笛卡尔 §10；Hua I:48–64）",
+            "closeReading": "将第一沉思与晚期《危机》§43 对读，能看清胡塞尔最深刻的自我方法论反思：1）“笛卡尔式还原路径”一步到位越过日常世界直达孤立的“我思”，固然最迅捷地显示了先验意识的绝然明证性，却给自身招来三重麻烦——使先验自我看起来仿佛脱离身体和历史而悬空存在、被迫要在第五沉思费尽九牛二虎之力再把“他人和世界”救回来，而且容易让人误以为世界仅仅是个别心理学“我”的私产；2）正因察觉这一战略代价，晚年胡塞尔才转而开辟从历史公共“生活世界”反向回溯的本体论路径。",
+            "sources": [
+              {
+                "label": "SEP · Edmund Husserl §4 & §8",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              },
+              {
+                "label": "SEP · Phenomenology",
+                "url": "https://plato.stanford.edu/entries/phenomenology/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "husserl:work:cartesian-meditations:sec:med4-genesis",
+          "kind": "chapter",
+          "name": "第四沉思·自我极、习性积淀与发生现象学",
+          "title": "《笛卡尔式的沉思》第四沉思·自我极、习性积淀与发生现象学",
+          "location": "CM Med. IV §§30–39；Hua I:99–114（并 §41 观念论宣言）",
+          "text": "前三沉思主要作静态的横截面分析，第四沉思则突破性地转向**发生现象学**（genetische Phänomenologie），全面考察“自我究竟如何作为同一主体而在时间中生成”。胡塞尔划分出自我的三重递进层面（§§31–33）：（1）作为一切当下体验行为发射源头的“同一自我极”；（2）超越瞬间消逝行为而持久保留下来的**习性**（Habitualitäten，即我一旦在先验立场上作出判断或抉择，这一信念便作为持久人格特征沉淀为“我是一个持有此见解的自我”，除非主动撤回，§32）；（3）包含整个生活史、周围世界与主动/被动综合机制的“具体单子自我”（§33）。第 38 节进而揭示一切主动理性判断皆扎根于前反射、联想性的**被动综合**（如视域融合、习性期待与空间动觉）之中；第 41 节则庄严宣告：先验现象学归根结底必然表现为彻底的“先验观念论”。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/husserl/",
+          "readingNote": {
+            "title": "精读要点：从“静态现象学”到“发生现象学”——先验自我并非光秃秃的康德“我思”逻辑点",
+            "summary": "区别于康德那抽空一切个人历史的先验统觉形式统一，胡塞尔第四沉思赋予了先验自我以时间积淀、习惯养成与被动联想史。",
+            "location": "CM §§30–41（自我三层 §§31–33；被动发生 §§38–39；Hua I:99–121）",
+            "closeReading": "第四沉思扭转了外界对胡塞尔“纯粹逻辑主义主智论”的成见：1）康德的“我思”只是保证表象属于同一个主体的纯形式逻辑统一条件，本身没有历史、肉身与习惯；胡塞尔通过“习性”（Habitualität）概念说明，每次判断、体验和价值取向都会像地层一样沉淀在具体“单子自我”之中，塑造着他下一步如何自动“被动地”统觉新对象（这一思路直接影响了梅洛-庞蒂《知觉现象学》对身体习惯与布迪厄社会学“惯习” Habitus 的核心构想）；2）同时也在 §41 留下彻底观念论的最强断言，即存在的一切意义最终无非是单子主体自我展开的构造相关项。",
+            "sources": [
+              {
+                "label": "SEP · Edmund Husserl §6",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              },
+              {
+                "label": "SEP · Temporal Consciousness",
+                "url": "https://plato.stanford.edu/entries/consciousness-temporal/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "husserl:work:cartesian-meditations:sec:med5-intersubjectivity",
+          "kind": "chapter",
+          "name": "第五沉思·本己域还原、结对联结与“他我”难题",
+          "title": "《笛卡尔式的沉思》第五沉思·本己域还原、结对联结与“他我”难题",
+          "location": "CM Med. V §§42–62（重点 §§44, 49–56）；Hua I:121–177",
+          "text": "迎战先验现象学史上最严峻的“先验独我论”拷问：一切客观自然与文化制度都要求“对所有人共同有效”的主体间意义，可是还原之后一切似乎都被收进了*我*的自我之中（§42）。胡塞尔以高度精巧的“第二重抽象”展开解围：先在先验域内部实施**本己域还原**（Eigenheitssphäre，§44），抽掉一切涉及他人精神和文化意义的成份，于是只剩纯粹感知中的自然与我自己活生生的肉身**活体**（Leib，唯一既作为物理物体又是直接感受、动觉支配器官的身体，区别于单纯物理躯体 Körper）。当另一具与我相似的肉身进入我的感知视野时，它立刻与我的活体发生非推理性的被动**结对联结**（Paarung，§51），将“自我作为动觉中心”的意义类比统觉过去。然而核心限制在于：我永远不可能直接“原初在场”地体验到他人的痛楚或思想（否则他人就退化成我自己的一个部分而不再是他人了！），因此他者只能通过**共现**（Appräsentation，如同看见房子正面时一并共现那永不直接正面入眼的背面）在行为的持续一致验证中被经验为另一个独立世界构造中心（§§50–55），进而共建开放的先验单子共同体（§56）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/other-minds/",
+          "readingNote": {
+            "title": "精读要点：第五沉思到底解决了“他我”难题，还是暴露了“先验独我论”的循环困境？",
+            "summary": "从舍勒、舒茨、萨特到梅洛-庞蒂与勒维纳斯，几乎整部战后欧陆哲学都在争论：单凭孤立自我的身体类比，真的能构造出“真正陌异的他者”吗？",
+            "location": "CM §§42–62（本己域 §44；结对联结 §51；共现与验证 §§52–55；Hua I:121–156）",
+            "closeReading": "精读第五沉思的论证张力须抓住这四层经典交锋：1）**非推理主义优势**：胡塞尔明确反对传统“类比推理”论（我先看见他人哭泣皱眉再由归纳逻辑推论他心里痛），主张“结对”（Paarung）是前反思的知觉联想迁移；2）**舒茨（Schütz）与萨特的反诘**：第一重质疑“本己域抽象是否暗含窃取论题？”——只要我还拥有区分“我的”和“非我的”甚至语言反思能力，社会主体间性岂非早已预先在场？3）**勒维纳斯的伦理控诉**：把他人始终放在“类比于我（alter ego）”的感知统觉与视域同化结构里，是否抹杀了真正打断自我主权的“绝对他异性”？4）**胡塞尔辩护（如 Zahavi）**：第五沉思恰恰借助“他人体验对我永远不可原初在场”（超越性裂隙）反过来奠定了客观实在性的前提——没有他者的不可还原陌异性，便连“客观世界”本身都不可能出现。",
+            "sources": [
+              {
+                "label": "SEP · Edmund Husserl §7",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              },
+              {
+                "label": "SEP · Other Minds",
+                "url": "https://plato.stanford.edu/entries/other-minds/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "husserl:work:crisis",
       "title": "欧洲科学的危机与超越论的现象学",
-      "aliases": [],
+      "aliases": [
+        "危机",
+        "Die Krisis der europäischen Wissenschaften"
+      ],
       "year": "1936/1954",
       "maturity": "deep",
-      "description": "晚期代表作，追溯伽利略自然数学化如何用几何理念遮蔽了日常经验的“生活世界”，呼吁以先验现象学重建理性与人文意义。",
-      "readingNote": null,
+      "description": "胡塞尔临终倾尽心力写成的历史—先验哲学巅峰遗作（生前受纳粹迫害仅发表前两部，第 3 部由比梅尔据遗稿整理出版）。全书在欧洲法西斯暗影下拷问现代实证科学与文化意义的断裂，借伽利略物理学数学化之剖析揭示被遮蔽的前科学“生活世界”，开辟以历史与世界为起点的现象学新途，并直面“人类主体性的悖论”。",
+      "edition": "三部分（§§1–73）及著名附录（含《几何学的起源》）；Hua VI",
+      "source": "https://plato.stanford.edu/entries/husserl/",
+      "catalog": "https://link.springer.com/series/6061",
+      "readingNote": {
+        "title": "全书导读：为什么实证科学越是技术上无比成功，人类越感到“危机”？",
+        "summary": "胡塞尔绝不是反对数学与物理学成功的反科学主义者，而是直指实证主义强行切断科学成果与“人类生活意义提问”的根脉联系。",
+        "location": "Die Krisis §§1–73（重点 §§1–9, §§28–38, §§53–55；Hua VI）",
+        "closeReading": "读懂《危机》切忌滑向浪漫反科学论调：第一部开篇（§§1–7）肯定近代物理学与数学的严谨与繁荣本身无懈可击，真正的危机在于 19 世纪下半叶以来**实证主义把“科学”狭隘截肢为纯事实科学**——“纯事实的科学只造就纯事实的人”（§2），当理性自甘退缩到“价值、自由与存在意义一概不属科学管辖”的虚无境地时，欧洲人文理性精神便崩溃于非理性主义与怀疑论之中。第 2–3 部则把这一危机的认识论根源精准追踪到文艺复兴伽利略那里，最终把历史追问与《几何学的起源》（德里达早期研究起点）一同焊入先验现象学底座。",
+        "sources": [
+          {
+            "label": "SEP · Edmund Husserl §8",
+            "url": "https://plato.stanford.edu/entries/husserl/"
+          },
+          {
+            "label": "SEP · Phenomenology",
+            "url": "https://plato.stanford.edu/entries/phenomenology/"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "husserl:work:crisis:sec:galileo-lifeworld",
           "kind": "chapter",
-          "name": "伽利略的数学化与生活世界的遗忘",
-          "title": "《欧洲科学的危机与超越论的现象学》伽利略的数学化与生活世界的遗忘",
-          "location": "第2部 §9、第3部A §§33–38",
-          "text": "指出近代物理学把高度抽象的数学模型误当成唯一真实的存在，从而抽离了科学赖以发生的前理论直观基础——生活世界。",
+          "name": "第 1–2 部·实证主义截肢与伽利略对自然的数学化",
+          "title": "《欧洲科学的危机与超越论的现象学》第 1–2 部·实证主义截肢与伽利略对自然的数学化",
+          "location": "Krisis §§1–9（重点 §2, §9a–h）；Hua VI:1–60",
+          "text": "第 1 部揭露现代理性在技术胜利背后丧失了指导人类生命的“目的论意义”（§§1–7）。第 2 部随即展开堪称科学哲学史上最细腻的历史观念考古（§9）：近代科学之所以出现客观主义异化，转折枢机就在**伽利略对自然的数学化**（Mathematisierung der Natur）。面对前科学直观经验中流动、粗糙、带有冷暖色彩的日常物象，古代几何学尚把理想圆周和直线当作对测量实践的抽象极限；伽利略却大步推进了两重操作——先是以“无限逼近的几何极限理念”替换直观粗糙形状（§9a），继而借“间接数学化”把色、声、热等主观“充实性特质”换算成波动波长或微粒运动等可计量函数（§9b–d）。这一操作在预测自然律上取得辉煌成就，却带来了致命的哲学错觉（§9h）：后世物理学家将这套原本只是**方法论工具与“观念外衣”**（Ideenkleid）的数学公式体系，反过来误认作“唯一真实自在的客观自然本身”，从而把原本孕育它的人类前科学感知世界彻底贬低为“纯主观幻觉”。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/husserl/",
+          "readingNote": {
+            "title": "精读要点：伽利略究竟是“发现天才”还是“遮蔽罪人”？——“观念外衣”的二重性",
+            "summary": "§9h 名言“伽利略既是发现的天才，又是掩盖的天才”，精准点出了数学形式化的双重效应：极大推进因果预测力，却悄然抽空了意义的直观源头。",
+            "location": "Krisis §§1–9（特别是 §9a–l；Hua VI:1–60）",
+            "closeReading": "精读 §9 务必抓住“代数学技术化与意义沉淀丧失”（§9f–g）的深刻机制：1）就像今天使用计算器或物理公式时人们无需重演当年几何公理如何从农田丈量诞生一样，科学越发展越沦为盲目操作抽象符号规则的“技术艺术”（Technisierung）；2）这种遗忘带来了物理主义和自然主义的独断逆转：把依靠人类生活直观与身体测量才建立起来的公式，反过来奉为主人，去宣判创造公式的人类意识不过是大脑神经化学反应的副产物；3）这一批判深刻影响了亚历山大·柯瓦雷的科学史研究，也直接启发了哈贝马斯对“实证主义科学意识形态”的剖析。",
+            "sources": [
+              {
+                "label": "SEP · Edmund Husserl §8",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              },
+              {
+                "label": "Springer · Husserliana Band VI",
+                "url": "https://link.springer.com/series/6061"
+              }
+            ]
+          }
+        },
+        {
+          "id": "husserl:work:crisis:sec:lifeworld-ontology",
+          "kind": "chapter",
+          "name": "第 3 部 A·“生活世界”作为意义地基与康德批判",
+          "title": "《欧洲科学的危机与超越论的现象学》第 3 部 A·“生活世界”作为意义地基与康德批判",
+          "location": "Krisis §§28–38（重点 §28, §§33–38）；Hua VI:105–149",
+          "text": "在追认休谟揭露自然客体素朴预设（§§23–24）及剖析康德的成就与盲区后，胡塞尔在 §28 抛出惊人诊断：哪怕伟大如康德的先验哲学，依然暗中带着一桩“未明言的前提”（unausgesprochene Voraussetzung）——康德不加追问地把牛顿式日常周围世界及其既成科学有效性当作现成起跑线，却从未回溯挖掘这座经验世界更底层的构成土壤！第 33–38 节正面将这一被长期遗忘的地基命名为**生活世界**（Lebenswelt）：它绝不是主观诗意幻想，而是我们每天在其中身体力行、互相对话、观看日月星辰与使用桌椅仪器的唯一前理论、前科学的实在视域。哪怕最高深的爱因斯坦相对论或粒子加速器实验，也始终预设实验室里的科学家能凭借正常视觉读懂指针、互相用日常语言商讨数据——故科学不仅在历史发生上源出生活世界，在**意义有效性奠基**上亦永远依托生活世界（§§34–36）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/phenomenology/",
+          "readingNote": {
+            "title": "精读要点：从“生活世界本体论”如何重回先验现象学，而不只是退回日常经验相对主义？",
+            "summary": "胡塞尔警告切莫把“生活世界”读成廉价的非理性日常常识崇拜——恰恰相反，发掘生活世界一般结构（§§36–37）是为了开辟另一条通往先验还原的大道。",
+            "location": "Krisis §§28–42（康德 §28；生活世界结构 §§34–38；Hua VI:105–155）",
+            "closeReading": "留意第 3 部 A 极其关键的双重转向：1）**对“笛卡尔路径”的纠偏**（§43）：《观念I》那条一步悬搁整个世界的笛卡尔路径容易导致“无世界孤我”的误会；《危机》改走“经由生活世界本体论的先验还原路径”——先在自然态度中描述所有主体共同栖身的生活世界本质不变结构，再一步步追问这一“向我们预先给予（vorgegeben）”的视域如何在先验主体间性中不断历史生成；2）**学界回响**：海德格尔“在世存在”、梅洛-庞蒂“前反思知觉世界”、阿尔弗雷德·舒茨现象学社会学乃至哈贝马斯“系统与生活世界”理论，皆直接从中汲取核心养分（虽然哈贝马斯批评胡塞尔只停留在主观意识视域而未把生活世界彻底语言学—交往化）。",
+            "sources": [
+              {
+                "label": "SEP · Edmund Husserl §8",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              },
+              {
+                "label": "SEP · Phenomenology §3",
+                "url": "https://plato.stanford.edu/entries/phenomenology/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "husserl:work:crisis:sec:paradox-subjectivity",
+          "kind": "chapter",
+          "name": "第 3 部 A·“人类主体性的悖论”及其先验消解",
+          "title": "《欧洲科学的危机与超越论的现象学》第 3 部 A·“人类主体性的悖论”及其先验消解",
+          "location": "Krisis §§53–55；Hua VI:182–193",
+          "text": "推进至先验还原核心深处，胡塞尔在第 53 节直面先验现象学最令世人晕眩的终极困局——**人类主体性的悖论**：人“同时既是为世界的主体（Subjekt für die Welt），又是处于世界之中的客体（Objekt in der Welt）”！一面看，整个时空宇宙与一切自然物理真理都必须在我及我们的先验构造意识中才能获得意义与合法性；另一面看，我们自身又明明只是地球上某个特定时代演化出来的脆弱血肉有机体，拥有受因果律支配的大脑和有限寿数——区区一个局部世界微粒，如何可能“包藏并构造”整个大千世界？第 54–55 节尝试彻底化解这一张力：那个作为心理生理微粒、栖居在经验宇宙中的“人类（Mensch）”，并非终极构造者本身，而是**终极运作着的先验主体间性**（fungierende transzendentale Intersubjektivität）在其自身构造历程中所实现出的“自我客体化”（Selbstobjektivation）呈现形态。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/husserl/",
+          "readingNote": {
+            "title": "精读要点：从 §53 的“主体—客体双重身份”到梅洛-庞蒂“肉身”与福柯“经验—先验双重体”",
+            "summary": "胡塞尔坚称“先验运作自我”与“经验世界人类”绝非两个互不搭界的鬼魂与机器，而是同一生命在先验自我客体化中的双重面向。",
+            "location": "Krisis §§53–55（Hua VI:182–193）",
+            "closeReading": "§53–55 不仅是胡塞尔生前对先验现象学的最后答卷，更埋下了战后法国思想史的核心分水岭：1）胡塞尔拒绝在“纯粹先验理性主体（唯心论）”与“还原为大脑物体的经验人（自然主义）”之间挑边站队，试图借第 54 节说明“作为现象学家的我”并不从宇宙之外降临，而是在彻底反思还原中把原本习惯性自视为世界小部件的“我”重新认作整场显现的运作原初现场，并在 §55 将“原我”直接向全体共同运作的他者共同体敞开；2）梅洛-庞蒂借此发展出“即世界又构造世界”的具身知觉“交叉交织”（chiasm），而福柯在《词与物》第 9 章则冷峻地把“人作为既在经验知识中被研究、又充当知识先验条件的经验—先验双重体”视为即将崩塌的现代人类学知识型困境。",
+            "sources": [
+              {
+                "label": "SEP · Edmund Husserl §8",
+                "url": "https://plato.stanford.edu/entries/husserl/"
+              },
+              {
+                "label": "SEP · Phenomenology §4",
+                "url": "https://plato.stanford.edu/entries/phenomenology/"
+              }
+            ]
+          }
         }
       ]
     }
-  ],
-  "themeRelations": []
+  ]
 }
