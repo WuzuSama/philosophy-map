@@ -11,50 +11,321 @@
   "dates": "前341–前270",
   "era": "ancient",
   "domain": "ethics",
-  "maturity": "catalog",
-  "summary": "希腊化时期最具治疗气质的伦理哲学家。伊壁鸠鲁改造德谟克利特原子论（引入“偏斜”打破决定论），并将自然学直接服务于伦理目标：祛除对神罚与死亡的恐惧，追求身体无痛与灵魂宁静的节制快乐。",
+  "maturity": "deep",
+  "summary": "希腊化时期最具治疗气质的自然主义伦理学家。伊壁鸠鲁修正德谟克利特机械原子论（引入重量向下运动、物理极小单元与原子“偏斜”以破除铁律宿命），建立以感觉、前概念与苦乐感受为真理标准的准则学，借自然解释祛除神罚与死亡恐怖，并将人生至善界定为身体无痛（aponia）与灵魂宁静（ataraxia）的简朴快乐、审慎智慧与友爱共处。",
+  "scopeNote": "原著逾三百卷大多散佚，主要依托第欧根尼·拉尔修《名哲言行录》卷十保存的三封长信与四十条《主要学说》，辅以梵蒂冈箴言集、赫库兰尼姆纸草及卢克莱修《物性论》补证。",
   "source": "https://plato.stanford.edu/entries/epicurus/",
+  "additionalSources": [
+    {
+      "label": "SEP · Ancient Atomism",
+      "url": "https://plato.stanford.edu/entries/atomism-ancient/"
+    },
+    {
+      "label": "SEP · Lucretius",
+      "url": "https://plato.stanford.edu/entries/lucretius/"
+    },
+    {
+      "label": "Diogenes Laertius Book X (Attalus 英译)",
+      "url": "https://www.attalus.org/old/diogenes10a.html"
+    }
+  ],
+  "corpus": {
+    "note": "现存一手核心文本保存于第欧根尼·拉尔修《名哲言行录》卷十（DL X.1–154），包括《致希罗多德信》（X.35–83）、《致皮托克勒斯信》（X.84–116）、《致美诺凯信》（X.122–135）与 40 条《主要学说》（Kyriai Doxai，X.139–154）。另有 1888 年发现于梵蒂冈抄本的 81 条《梵蒂冈箴言集》（VS），以及赫库兰尼姆火山灰纸草保存的 37 卷本《论自然》残篇（以第 25 卷最为关键）。权威辑校本包括 Hermann Usener《Epicurea》（1887）、Cyril Bailey 校译本（1926）、Graziano Arrighetti《Epicuro: Opere》（1973）及 Long & Sedley《希腊化哲学家》（1987）。",
+    "references": [
+      {
+        "label": "SEP · Epicurus 主条目",
+        "url": "https://plato.stanford.edu/entries/epicurus/"
+      },
+      {
+        "label": "Diogenes Laertius X · 生平与准则学概要",
+        "url": "https://www.attalus.org/old/diogenes10a.html"
+      }
+    ]
+  },
   "keywords": [
     "快乐主义",
     "免于痛苦",
     "原子偏斜",
-    "死亡无害"
+    "死亡无害",
+    "四药方"
   ],
   "themes": [
     {
       "id": "epicurus:theme:ataraxia",
-      "title": "节制快乐与灵魂宁静",
-      "guide": "伊壁鸠鲁的快乐绝非纵欲享乐，而是“身体无痛苦、灵魂无纷扰”（ataraxia）；明智区分自然必要欲求与空虚欲求，推崇简朴生活与真挚友谊。",
+      "title": "静态快乐、欲望节制与实践明智",
+      "guide": "伊壁鸠鲁的快乐主义绝非纵欲主义：他区别处于运动满足中的动态快乐与作为痛苦彻底消除之平衡态的“静态快乐”（身体无痛 aponia 与灵魂无扰 ataraxia），借“自然且必要”“自然但不必要”“空虚妄念”三分欲望，论证唯有依托实践智慧（phronesis）的简朴自足生活才能通向至乐。",
       "workIds": [
-        "epicurus:work:letters"
+        "epicurus:work:letters",
+        "epicurus:work:principal-doctrines"
       ]
     },
     {
       "id": "epicurus:theme:death-gods",
-      "title": "祛除神惧与死亡恐惧",
-      "guide": "名言“我们存在时死亡不在，死亡来临时我们已不在”；众神居于星际间安享至福而不干预人间，以此为人类解除宗教与生死焦虑。",
+      "title": "破除神惧与“死亡与我们无关”",
+      "guide": "针对支配人类焦虑的两大精神根源，伊壁鸠鲁一方面从“神乃永生至福之物”推出神明绝无愤怒与烦扰、不干预尘世祸福；另一方面以灵魂随肉体瓦解而丧失一切感知论证“死亡与我们无关”——我们存在时死亡不在，死亡来临时我们已不在，凝练为学派核心“四药方”。",
       "workIds": [
-        "epicurus:work:letters"
+        "epicurus:work:letters",
+        "epicurus:work:principal-doctrines"
       ]
     },
     {
       "id": "epicurus:theme:atom-swerve",
-      "title": "原子偏斜与自由可能",
-      "guide": "主张原子在下落中会发生微小自发偏斜，既解释原子碰撞生成万物，也为人类行动留出不受铁律宿命吞噬的自由空间。",
+      "title": "原子与虚空、自然学祛魅及自由能动性",
+      "guide": "遵循“无不能生有、有不能归无”，确立宇宙唯由不可分割的原子与无限虚空构成；既以自然多重解释取代天象神罚恐惧，又在《论自然》第 25 卷与后学卢克莱修所传“原子偏斜”（clinamen）学说中打破严格因果宿命论，为自主理性选择（ta par' hemas）留下空间。",
       "workIds": [
-        "epicurus:work:letters"
+        "epicurus:work:letters",
+        "epicurus:work:on-nature"
+      ]
+    },
+    {
+      "id": "epicurus:theme:canon-justice",
+      "title": "感觉准则学、友爱与契约正义",
+      "guide": "在准则学（Canonics）中确立感觉（“一切感觉皆真”）、前概念（prolepsis）与苦乐感受为真理标准，把谬误严格归于心灵妄加的臆断（doxa）；在社会伦理中拒绝柏拉图式超越正义理念，将正义界定为“彼此不伤害也不受伤害的互利契约”，而把退出政治纷争后的真挚友爱誉为幸福最可靠的护盾。",
+      "workIds": [
+        "epicurus:work:letters",
+        "epicurus:work:principal-doctrines"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "epicurus:theme:canon-justice",
+      "to": "epicurus:theme:atom-swerve",
+      "label": "准则奠基",
+      "note": "感觉的绝对可靠性与词语原初前概念为“物体与虚空”物理公理提供经验判准。"
+    },
+    {
+      "from": "epicurus:theme:atom-swerve",
+      "to": "epicurus:theme:death-gods",
+      "label": "自然祛魅",
+      "note": "原子重组分解的自然学证明灵魂可朽且天象无需神意操纵，从而彻底拔除恐惧根源。"
+    },
+    {
+      "from": "epicurus:theme:death-gods",
+      "to": "epicurus:theme:ataraxia",
+      "label": "治疗扫障",
+      "note": "只有摆脱神谴与死后受苦的阴霾，节制欲望与灵魂安宁（ataraxia）才能真正实现。"
+    },
+    {
+      "from": "epicurus:theme:ataraxia",
+      "to": "epicurus:theme:canon-justice",
+      "label": "花园共同体",
+      "note": "远离功名逐鹿而与友人结盟、守持互不伤害的契约正义，为个体持久的宁静快乐提供现实保障。"
+    }
+  ],
   "works": [
     {
       "id": "epicurus:work:letters",
-      "title": "致赫罗多德、致美诺凯信与主要学说",
-      "aliases": [],
+      "title": "致希罗多德、致皮托克勒斯与致美诺凯信",
+      "aliases": [
+        "致赫罗多德、致美诺凯信与主要学说"
+      ],
       "year": "约前300",
+      "maturity": "deep",
+      "description": "完整传世的三封教学纲要长信（保存于第欧根尼·拉尔修《名哲言行录》卷十 DL X.35–135），依次浓缩伊壁鸠鲁的原子自然学、天象多重解释法与治疗伦理学。",
+      "edition": "Diogenes Laertius 卷十（DL X.35–135）；Cyril Bailey / Graziano Arrighetti 校勘本",
+      "source": "https://classics.mit.edu/Epicurus/menoec.html",
+      "catalog": "https://www.attalus.org/old/diogenes10b.html",
+      "additionalSources": [
+        {
+          "label": "Diogenes Laertius X.35–116（希罗多德与皮托克勒斯信）",
+          "url": "https://www.attalus.org/old/diogenes10b.html"
+        },
+        {
+          "label": "Diogenes Laertius X.122–154（美诺凯信与主要学说）",
+          "url": "https://www.attalus.org/old/diogenes10c.html"
+        }
+      ],
+      "readingNote": {
+        "title": "全编导读：作为随身记忆工具的“纲要书信”",
+        "summary": "三封长信并非供学者消遣的玄谈，而是供花园学派弟子随时背诵演练、以自然哲学支撑心灵安宁的压缩纲要。",
+        "location": "DL X.35–135",
+        "closeReading": "伊壁鸠鲁明确将自然学置于伦理治疗之下（KD 11：“如果我们不畏惧天象与死亡，就不必研究自然学”）。读这三封信应留意其严格层递结构：《致希罗多德信》夯实物质不可灭、原子与虚空、感知映象（eidola）与灵魂可朽等“唯一必然真理”；《致皮托克勒斯信》示范如何用不拘泥于单一猜想的“多重自然解释法”去神秘化；《致美诺凯信》则直接开出破除神惧、死惧、区分欲望与追求明智至乐的伦理总方。",
+        "sources": [
+          {
+            "label": "SEP · Epicurus §3–4",
+            "url": "https://plato.stanford.edu/entries/epicurus/"
+          },
+          {
+            "label": "Attalus · DL X.35–116",
+            "url": "https://www.attalus.org/old/diogenes10b.html"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "epicurus:work:letters:sec:herodotus",
+          "kind": "chapter",
+          "name": "致希罗多德信：原子、虚空与灵魂可朽",
+          "title": "《致希罗多德信》：原子、虚空与灵魂可朽",
+          "location": "DL X.35–83",
+          "text": "以“无不能生有、有不能归无”（38–39）立论，论证宇宙在物体数目与虚空广延上皆无限，不可分割且仅具大小、形状与重量三种内在性质的原子在虚空中以同等极速运动（39–62）。物体表面持续脱落极薄原子膜（eidola）撞击感官引起知觉，一切感觉皆真，谬误唯生于心灵擅自添附的臆断（46–52）。第 63–68 节论证灵魂亦是由如风、热、气及更精细微粒构成的物质聚合，依赖躯体包裹才能产生感觉，躯体一旦解体灵魂随之离散。",
+          "editorialPassage": true,
+          "reference": "https://www.attalus.org/old/diogenes10b.html",
+          "readingNote": {
+            "title": "精读要点：物理极小元、“一切感觉皆真”与灵魂物性",
+            "summary": "伊壁鸠鲁修改了德谟克利特原子论：承认物体在思想与物理上的极小有限单位（elachista），并捍卫感觉本身绝不犯错。",
+            "location": "DL X.35–83（守恒 38–39；映象与真理 46–52；极小元与等速 56–62；灵魂 63–68）",
+            "closeReading": "注意两个常被误解的精妙论点：1）“一切感觉皆真”（结合 DL X.31–32）并非说远看方塔显圆就是真的存在一个圆塔，而是说视觉感官忠实被动地接纳了撞入眼膜的、边角在长途空气碰撞中磨圆的“映象”物理事实——判断“那个塔本身是圆的”才是心灵附加的易错意见（doxa），须靠走近后的正面见证（epimartyresis）检验；2）关于极小单元（56–59）与原子在虚空中不受重量影响均以等速移动（61–62），是伊壁鸠鲁超越早先德谟克利特的关键物理修正。本信并未直接提及“原子偏斜”（clinamen），该环节须结合卢克莱修《物性论》II.216–293 对读。",
+            "sources": [
+              {
+                "label": "SEP · Epicurus §3",
+                "url": "https://plato.stanford.edu/entries/epicurus/"
+              },
+              {
+                "label": "SEP · Ancient Atomism §4",
+                "url": "https://plato.stanford.edu/entries/atomism-ancient/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "epicurus:work:letters:sec:pythocles",
+          "kind": "chapter",
+          "name": "致皮托克勒斯信：天象与“多重解释法”",
+          "title": "《致皮托克勒斯信》：天象与“多重解释法”",
+          "location": "DL X.84–116",
+          "text": "系统探讨日月星辰运行、日月食、雷电、飓风、地震与彗星等遥远天象及气象变化，确立著名的“多重解释方法”（pleonachos tropos，§§86–88）：与“万物由原子与虚空构成”等唯一真实的第一原理不同，对于距人类感官遥远而无法近距检证的天体与气象事件，凡与地面可观察现象相符的自然原因均应并存接纳，不可在缺乏确证时独断锁定单一解释，以免重新跌回神话臆测与宗教恐怖。",
+          "editorialPassage": true,
+          "reference": "https://www.attalus.org/old/diogenes10b.html",
+          "readingNote": {
+            "title": "精读要点：为什么追求灵魂安宁不要求天文学定于一尊？",
+            "summary": "与柏拉图、亚里士多德追求几何天球单一精确模型相反，伊壁鸠鲁认为只要排除了神意干预，多种自然假说并存恰恰最符合经验审慎。",
+            "location": "DL X.84–116（方法原则 85–88）",
+            "closeReading": "这封信深刻体现了伊壁鸠鲁的经验论节制与实用目的：天文学和气象学本身并不独立具有至高尊严（不像亚里士多德尊奉天体为神圣永恒），研究它们的唯一目标是消除因无知而生的敬畏与战栗。既然地面生活经验显示同一现象（例如风雷或阴影遮蔽）可由不止一种物质过程造成，强行挑出唯一解释反而违背“以可见推不可见”的准则而沦为神学化的独断论（87）。",
+            "sources": [
+              {
+                "label": "SEP · Epicurus §3",
+                "url": "https://plato.stanford.edu/entries/epicurus/"
+              },
+              {
+                "label": "Attalus · Letter to Pythocles (DL X.84–116)",
+                "url": "https://www.attalus.org/old/diogenes10b.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "epicurus:work:letters:sec:menoeceus",
+          "kind": "chapter",
+          "name": "致美诺凯信：神明、死亡、欲望分类与至乐",
+          "title": "《致美诺凯信》：神明、死亡、欲望分类与至乐",
+          "location": "DL X.122–135",
+          "text": "伊壁鸠鲁伦理学的皇冠文本。开篇呼吁无论少长皆应投入哲学以疗愈灵魂（122）；继而重申神乃不朽至福之生灵，绝不降祸也不施恩（123–124）；提出经典的死亡对称与感知论证——一切善恶皆在感觉之中，死亡既是感觉之剥夺，则“我们在时死不在，死在时我们已不在”（124–127）。第 127–132 节划分三类欲望，澄清“快乐乃幸福生活之始与终”绝非纸醉金迷，而是身体免痛与灵魂无忧，且须以实践明智（phronesis）为诸德之母；末段斥责自然哲学家的铁律宿命，号召勤习此道以“如神明般生活于人间”（133–135）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Epicurus/menoec.html",
+          "readingNote": {
+            "title": "精读要点：静乐上限、神明之争与超越命运",
+            "summary": "伊壁鸠鲁既在古代罕见地把明智、正义与快乐紧密绑定，又留下了“神明究竟是真实原子实体还是思维理想范型”的注疏公案。",
+            "location": "DL X.122–135（神明 123–124；死亡 124–127；欲望与静乐 127–132；拒宿命 133–135）",
+            "closeReading": "精读时须盯住三大关键细节：1）第 131–132 节正本清源，反驳把快乐主义污蔑为酒色豪宴的诽谤——简朴的清水麦饼在解除饥渴时即带来至高快乐；2）第 132 节称明智（phronesis）比哲学本身更可贵，表明没有明智对长远苦乐的审慎权衡，既谈不上快乐也无从成为德性之人；3）第 134 节宣称“宁信众神神话，也不愿做自然哲学家命运（heimarmene）的奴隶”，因为前者尚可通过祈祷和解，严格决定论却毫无转圜余地，这直接呼应后文或《论自然》对自由能动性的捍卫。另外关于 123 节“众神存在”：学界仍有“实在论”（居于世界间隙 intermundia 的极微原子复合体）与“理想论”（由前概念凝成的至福理想典范）之争。",
+            "sources": [
+              {
+                "label": "SEP · Epicurus §4",
+                "url": "https://plato.stanford.edu/entries/epicurus/"
+              },
+              {
+                "label": "MIT Classics · Letter to Menoeceus",
+                "url": "https://classics.mit.edu/Epicurus/menoec.html"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "epicurus:work:principal-doctrines",
+      "title": "主要学说与梵蒂冈箴言集",
+      "aliases": [
+        "主要学说",
+        "Kyriai Doxai"
+      ],
+      "year": "约前300–前270",
+      "maturity": "deep",
+      "description": "伊壁鸠鲁学派日常背诵默想的格言精粹，涵盖第欧根尼·拉尔修传录的 40 条《主要学说》（含开篇“四药方”与末段契约正义论）及 1888 年发现的 81 条《梵蒂冈箴言集》。",
+      "edition": "《主要学说》（KD 1–40，DL X.139–154）；《梵蒂冈箴言集》（VS 1–81，Cod. Vat. gr. 1950）",
+      "source": "https://classics.mit.edu/Epicurus/princdoc.html",
+      "catalog": "https://www.attalus.org/old/diogenes10c.html",
+      "readingNote": {
+        "title": "全编导读：格言编次与花园学派的治疗仪式",
+        "summary": "前四条凝成著名的“四药方”（Tetrapharmakos），随后逐次展开快乐上限、明智德性、认识检验、友爱安全与契约正义。",
+        "location": "KD 1–40（DL X.139–154）；VS 1–81",
+        "closeReading": "与长篇学术论文不同，KD 与 VS 的句式专为记忆与即时心理自救而打造。前四条在赫库兰尼姆纸草菲洛德谟残篇（PHerc. 1005）中被称作“四重良药”（勿畏神，勿忧死；善易得，恶易忍）；中间多条辨析时间与自然欲求的极限（无尽时间与有限时间只要以理智界定极限，快乐同样圆满，KD 19–21）；末段（KD 31–40）则以冷静罕见的实用契约论重新界定自然正义，并把《梵蒂冈箴言集》中对公共名利囚笼的逃离（VS 58）与友爱的自身价值（VS 23）紧密衔接起来。",
+        "sources": [
+          {
+            "label": "SEP · Epicurus §4–6",
+            "url": "https://plato.stanford.edu/entries/epicurus/"
+          },
+          {
+            "label": "MIT Classics · Principal Doctrines",
+            "url": "https://classics.mit.edu/Epicurus/princdoc.html"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "epicurus:work:principal-doctrines:sec:tetrapharmakos",
+          "kind": "chapter",
+          "name": "“四药方”与德性—快乐不可分",
+          "title": "《主要学说》“四药方”与德性—快乐不可分",
+          "location": "KD 1–5（DL X.139–140）",
+          "text": "开篇五条立下伊壁鸠鲁治疗哲学的总纲：其一，至福不朽之存在既无烦扰亦不施烦扰于人，无怒无私（KD 1）；其二，死亡与我们无关，分解之物毫无感觉（KD 2）；其三，快乐数量之极限正在于一切痛苦的消除——凡达到免痛之境，快乐不再递增只能变化（KD 3、18）；其四，肉体剧痛短暂，久痛则轻，故不难承受（KD 4）。KD 5 随即确立双向蕴含定理：不活得明智、高尚与正义便不能活得快乐，反之不活得快乐亦不能活得明智、高尚与正义。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Epicurus/princdoc.html",
+          "readingNote": {
+            "title": "精读要点：静态快乐的“上限”与德性的工具论张力",
+            "summary": "为什么“消除一切痛苦”就已经是快乐的最大极限？这正是伊壁鸠鲁对抗昔兰尼派纯感官享乐的关键防线。",
+            "location": "KD 1–5（兼参 KD 18–21、VS 4）",
+            "closeReading": "KD 3 的“消除痛苦即快乐极限”极其反直觉却逻辑严谨：昔兰尼派把快乐仅看作感官刺痛般的动态愉悦（缺乏即痛苦、填补即快乐），必然导致欲望无止境膨胀；伊壁鸠鲁主张饥寒之痛一旦彻底消除，健康平静的“静态快乐”便已达致饱和顶点（山珍海味只能“变化”快乐滋味，不能令上限无限加倍，KD 18）。KD 5 与《致美诺凯信》132 则引起长期争论：若德性本质上服务于快乐目标，花园学派如何保证正义者在看似不会暴露的时刻仍信守德性（KD 34–35）？",
+            "sources": [
+              {
+                "label": "SEP · Epicurus §4",
+                "url": "https://plato.stanford.edu/entries/epicurus/"
+              },
+              {
+                "label": "Attalus · Principal Doctrines (DL X.139–154)",
+                "url": "https://www.attalus.org/old/diogenes10c.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "epicurus:work:principal-doctrines:sec:friendship-justice",
+          "kind": "chapter",
+          "name": "友爱之道与契约正义论",
+          "title": "《主要学说》友爱之道与契约正义论",
+          "location": "KD 27–40；VS 23, 58",
+          "text": "KD 27–28 盛赞智慧为整个人生幸福备办的诸般事物中“莫大于获得友爱”，共同体中的安全信任令“一切恶皆有尽期”。KD 31–38 提出古代最彻底的社会契约正义论：自然正义既非柏拉图式先验理念亦非神授律条，而是人们出于彼此不伤害亦不受害之共同利益而订立的互利契约（KD 31）；不能立约的动物或部族无所谓正义与不义（KD 32）；法律仅当对共同生活有益时才算正义，若情境变迁不再有益便随之失效（KD 36–38）。《梵蒂冈箴言集》第 23 条更称“一切友爱皆因自身而值得选择，虽最初起于互助”，VS 58 则劝人挣脱“日常事务与政治牢笼”。",
+          "editorialPassage": true,
+          "reference": "https://www.attalus.org/old/diogenes10c.html",
+          "readingNote": {
+            "title": "精读要点：从隐居“无声生活”到近代社会契约先声",
+            "summary": "伊壁鸠鲁一边冷峻剖析政治法律的实用约定本质，一边把友爱提升为超越纯粹算计的精神家园。",
+            "location": "KD 27–40（重点 KD 27–28、31–38）；VS 23, 58",
+            "closeReading": "注意 KD 31–38 与 VS 23 之间极富魅力的学说张力：在城邦层面，伊壁鸠鲁把正义完全去神圣化——不义自身并非恶（KD 34），之所以不应违约行恶，是因为犯罪者永远无法确保自己终生逃脱惩罚恐惧（KD 35），这套“契约互不伤害”思路后来经卢克莱修卷五直接开启了霍布斯与近代契约论传统。但在花园小圈子内部，“友爱”却由最初出于安全需求发展到最终为朋友自身而爱甚至愿为友人受死（DL X.120；VS 23、28、52），体现出利己快乐论内部如何生长出真实利他纽带。",
+            "sources": [
+              {
+                "label": "SEP · Epicurus §5–6",
+                "url": "https://plato.stanford.edu/entries/epicurus/"
+              },
+              {
+                "label": "MIT Classics · Principal Doctrines",
+                "url": "https://classics.mit.edu/Epicurus/princdoc.html"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "epicurus:work:on-nature",
+      "title": "论自然（赫库兰尼姆纸草残篇）",
+      "aliases": [],
+      "year": "约前300–前270",
       "maturity": "guided",
-      "description": "伊壁鸠鲁传世核心文本（保存于第欧根尼·拉尔修《名哲言行录》第十卷），简明概括原子自然学、感觉准则与快乐伦理。",
+      "description": "伊壁鸠鲁 37 卷本物理学与心灵哲学的宏篇巨著，现仅存赫库兰尼姆火山灰纸草残片。其中第 25 卷集中批判德谟克利特式还原决定论，论证随着理性成熟，心灵获得脱离初始原子构型约束的独立能动性（ta par' hemas），与卢克莱修所载“原子偏斜”共同构成自由意志争论的核心一手材料。",
+      "edition": "PHerc. 1191/1420/1056/697 等（Arrighetti / Laursen / Sedley 辑校）",
+      "source": "https://plato.stanford.edu/entries/epicurus/",
       "readingNote": null,
       "sections": []
     }

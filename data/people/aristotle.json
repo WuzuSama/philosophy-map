@@ -12,8 +12,44 @@
   "era": "ancient",
   "domain": "metaphysics",
   "maturity": "deep",
-  "summary": "古典希腊哲学的百科全书式集大成者。亚里士多德批判柏拉图将理念与感性事物分离，创立形式逻辑与分类科学体系，以实体、潜能与现实、四因说、中道德性与城邦政治学构建起统治西方与伊斯兰世界近两千年的学术范式。",
+  "summary": "古典希腊哲学的百科全书式集大成者。亚里士多德批判柏拉图将普遍“理念”与具体感性事物分离，创立形式三段论逻辑与分科科学体系，以实体、形式与质料（质形论）、潜能与现实、四因说、德性中道及城邦政治学确立起贯通自然与人文的学术范式，深远塑造了伊斯兰与拉丁经院哲学近两千年。",
+  "scopeNote": "现存著作为吕克昂学园内部讲义与研究笔记汇编，区别于早年面向公众发表却几乎失传的对话录；早期《范畴篇》与中期《形而上学》Z 卷对“第一实体”的界定存在著名的学说张力。",
   "source": "https://plato.stanford.edu/entries/aristotle/",
+  "additionalSources": [
+    {
+      "label": "SEP · Aristotle's Metaphysics",
+      "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+    },
+    {
+      "label": "SEP · Aristotle's Ethics",
+      "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+    },
+    {
+      "label": "SEP · Aristotle's Politics",
+      "url": "https://plato.stanford.edu/entries/aristotle-politics/"
+    },
+    {
+      "label": "SEP · Aristotle's Psychology",
+      "url": "https://plato.stanford.edu/entries/aristotle-psychology/"
+    }
+  ],
+  "corpus": {
+    "note": "现存亚里士多德全集（Corpus Aristotelicum）通行以 Immanuel Bekker 于 1831 年普鲁士科学院版页码、栏号（a/b）与行号（1a–1462b）引证；《形而上学》等书卷乃后世编者（相传罗德岛的安德罗尼柯）按讲稿编排。希腊文权威校勘本为牛津古典丛书（OCT）：Bywater 校《尼各马可伦理学》（1894）、Minio-Paluello 校《范畴篇》（1949）、Ross 校《物理学》（1950）《论灵魂》（1956）《政治学》（1957）及 Jaeger 校《形而上学》（1957）；英文权威译本为 Jonathan Barnes 主编 Revised Oxford Translation 两卷本（1984）。",
+    "references": [
+      {
+        "label": "SEP · Aristotle 主条目",
+        "url": "https://plato.stanford.edu/entries/aristotle/"
+      },
+      {
+        "label": "SEP · Aristotle's Logic",
+        "url": "https://plato.stanford.edu/entries/aristotle-logic/"
+      },
+      {
+        "label": "SEP · Aristotle's Natural Philosophy",
+        "url": "https://plato.stanford.edu/entries/aristotle-natphil/"
+      }
+    ]
+  },
   "keywords": [
     "实体",
     "形式与质料",
@@ -25,7 +61,7 @@
     {
       "id": "aristotle:theme:logic-method",
       "title": "三段论逻辑与科学证明",
-      "guide": "首次将逻辑形式化为独立学科（《工具论》），区分必然证明的科学知识与从通行意见出发的辩证推理，确立西方演绎方法根基。",
+      "guide": "首次将形式推理系统化为一切科学的工具（《工具论》），区分基于真而首要前因的必然证明（apodeixis）与从通行意见（endoxa）出发的辩证检验，并设定各门科学各自的领域本原。",
       "workIds": [
         "aristotle:work:categories",
         "aristotle:work:prior-analytics",
@@ -35,7 +71,7 @@
     {
       "id": "aristotle:theme:substance-metaphysics",
       "title": "存在之为存在、实体与形式质料",
-      "guide": "指出“存在”具有以实体为核心的多重意义，借质料与形式、潜能与现实解释具体个体的同一与变化，并将“不动的推动者”确立为最高现实。",
+      "guide": "“存在”有多种说法，却都以“焦点意义”（pros hen）指向核心的“实体”；早年《范畴篇》以具体个体为第一实体，而《形而上学》Z 卷进而追问使复合物成为其所是的内在形式因，并在 Λ 卷将纯现实的“不动的推动者”确立为最高存在。",
       "workIds": [
         "aristotle:work:categories",
         "aristotle:work:physics",
@@ -45,7 +81,7 @@
     {
       "id": "aristotle:theme:nature-soul",
       "title": "四因说、自然目的与灵魂论",
-      "guide": "以质料因、形式因、动力因与目的因解释自然生成；主张灵魂是有机身体的现实形式而非寄居肉身的异质实体。",
+      "guide": "以质料因、形式因、动力因与目的因全面解释自然运动（运动是从潜能向现实的实现）；在《论灵魂》中拒绝柏拉图身心二元寄居说，界定灵魂为自然有机身体的第一现实，唯独主动理智（nous poietikos）留下分离不灭之谜。",
       "workIds": [
         "aristotle:work:physics",
         "aristotle:work:de-anima"
@@ -54,7 +90,7 @@
     {
       "id": "aristotle:theme:ethics-virtue",
       "title": "幸福（Eudaimonia）与德性中道",
-      "guide": "伦理学不追求抽象的善本身，而追问人的最高实践善——合乎德性的灵魂活动；道德德性是在实践中养成的“中道”品质，需实践智慧指引。",
+      "guide": "批评柏拉图脱离具体实践的普遍善理念，从人的特有理性功能出发论证最高善即灵魂合乎完满德性的现实活动；道德品格由习惯养成而得“中道”，并须与实践智慧（phronesis）双向依托，末卷又探讨沉思至乐与德性生活的张力。",
       "workIds": [
         "aristotle:work:nicomachean-ethics"
       ]
@@ -62,7 +98,7 @@
     {
       "id": "aristotle:theme:politics-poetics",
       "title": "人是城邦动物与诗艺净化",
-      "guide": "主张人在城邦共同生活中才能充分实现善；通过比较政体寻求法治与中产稳定的混合宪制，并在《诗学》中为悲剧摹仿与情感净化正名。",
+      "guide": "论证城邦在目的和本性上先于个人与家庭，唯有人类凭言说（logos）辨明善恶正义而成为政治动物；通过比较政体寻求中产稳定的法治“共和政体”（politeia），并在《修辞学》与《诗学》中阐明说服理性与悲剧净化（catharsis）。",
       "workIds": [
         "aristotle:work:politics",
         "aristotle:work:poetics",
@@ -75,13 +111,25 @@
       "from": "aristotle:theme:logic-method",
       "to": "aristotle:theme:substance-metaphysics",
       "label": "范畴奠基",
-      "note": "《范畴篇》的主词—谓词分析直接导向《形而上学》对第一实体的追问。"
+      "note": "《范畴篇》对主词与谓述结构的分析直接引出“什么是不依附他物而独立自存的第一实体”。"
+    },
+    {
+      "from": "aristotle:theme:nature-soul",
+      "to": "aristotle:theme:substance-metaphysics",
+      "label": "质形与潜能",
+      "note": "自然生成中质料与形式、潜能与现实的分化，构成《形而上学》Z—Θ 卷实体分析的物理蓝本。"
+    },
+    {
+      "from": "aristotle:theme:substance-metaphysics",
+      "to": "aristotle:theme:ethics-virtue",
+      "label": "本性与功能",
+      "note": "实体形式与目的论把“什么是人的特有功能（ergon）”确立为界定人类幸福的形而上学支点。"
     },
     {
       "from": "aristotle:theme:ethics-virtue",
       "to": "aristotle:theme:politics-poetics",
       "label": "实践延续",
-      "note": "个体幸福与德性养成必须在良善城邦的立法与公共教育中完成。"
+      "note": "《尼各马可伦理学》末章明言个体习惯与德性养成必须依靠良善城邦的立法与公共教育完成。"
     }
   ],
   "works": [
@@ -91,7 +139,8 @@
       "aliases": [],
       "year": "前4世纪",
       "maturity": "guided",
-      "description": "划分实体、数量、性质、关系等十范畴，将具体个别事物确立为不依附他物的“第一实体”。",
+      "description": "划分实体、数量、性质、关系等十范畴，把具体个别事物（如“这个苏格拉底”）确立为最根本的“第一实体”，成为中世纪共相问题与拉丁“旧逻辑”的起点。",
+      "edition": "Bekker 1a1–15b33（OCT Minio-Paluello 校本，1949）",
       "source": "https://classics.mit.edu/Aristotle/categories.html",
       "readingNote": null,
       "sections": []
@@ -102,7 +151,8 @@
       "aliases": [],
       "year": "前4世纪",
       "maturity": "guided",
-      "description": "系统建立三段论形式逻辑，分析前提格式与有效推理规则。",
+      "description": "人类思想史上首部形式逻辑专著，通过变元符号系统建立直言三段论的格与式，并论证所有有效推理均可化归为第一格完善式。",
+      "edition": "Bekker 24a10–70b38（OCT Ross 校本）",
       "source": "https://classics.mit.edu/Aristotle/prior.html",
       "readingNote": null,
       "sections": []
@@ -113,7 +163,8 @@
       "aliases": [],
       "year": "前4世纪",
       "maturity": "guided",
-      "description": "阐明科学证明的结构：真正知识必须从真实、首要、不可证的第一原理经演绎推出。",
+      "description": "阐明严格科学知识（episteme）的公理证明结构：证明前提必须真实、首要、更易知且为结论之原因，而第一原理则通过经验归纳与理智直观（nous）把握。",
+      "edition": "Bekker 71a1–100b17（OCT Ross 校本）",
       "source": "https://classics.mit.edu/Aristotle/posterior.html",
       "readingNote": null,
       "sections": []
@@ -124,8 +175,10 @@
       "aliases": [],
       "year": "前4世纪",
       "maturity": "guided",
-      "description": "全面探讨自然运动、四因说、无限、地点、虚空、时间以及回应芝诺悖论的连续统理论。",
+      "description": "阐述内在具有运动静止本原的自然事物理论：建立四因说、澄清偶然与目的、批驳虚空并借助潜无限与连续统理论破解芝诺运动悖论，终以永恒运动推证第一推动者。",
+      "edition": "Bekker 184a10–267b26（OCT Ross 校本，1950）",
       "source": "https://classics.mit.edu/Aristotle/physics.html",
+      "catalog": "https://plato.stanford.edu/entries/aristotle-natphil/",
       "readingNote": null,
       "sections": []
     },
@@ -134,11 +187,107 @@
       "title": "论灵魂",
       "aliases": [],
       "year": "前4世纪",
-      "maturity": "guided",
-      "description": "以形式—质料论界定灵魂为生命体的第一现实，依次分析营养、感觉、想象与主动/被动理智。",
+      "maturity": "deep",
+      "description": "跨越生物学、心灵哲学与认识论的奠基之作，将灵魂界定为潜在具有生命之自然有机体的第一现实，逐级剖析营养、感觉、想象与理智活动。",
+      "edition": "Bekker 402a1–435b25（OCT W. D. Ross 校勘本，1956）",
       "source": "https://classics.mit.edu/Aristotle/soul.html",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/aristotle-psychology/",
+      "readingNote": {
+        "title": "全书导读：质形论灵魂观与主动理智难题",
+        "summary": "《论灵魂》把生命与意识重新植根于有机身体的功能组织之中，却在卷三第 5 章留下千年争论。",
+        "location": "Bekker 402a1–435b25（三卷）",
+        "closeReading": "全书结构极为严谨：卷一检视德谟克利特与柏拉图将灵魂看作“自我运动的微粒或数”的难题；卷二开篇提出灵魂即身体“第一现实”（如同眼睛的视觉能力），继而沿植物（营养生殖）—动物（感觉与欲求）逐层上升；卷三讨论想象与思想，并在 III.4–5 区分可受万物影响的“潜能理智”与永恒无混杂的“主动理智”，引发阿威罗伊“唯一公共理智”与阿奎那“个体灵魂不灭”等绵延中世纪的激烈交锋。",
+        "sources": [
+          {
+            "label": "SEP · Aristotle's Psychology",
+            "url": "https://plato.stanford.edu/entries/aristotle-psychology/"
+          },
+          {
+            "label": "MIT Classics · On the Soul",
+            "url": "https://classics.mit.edu/Aristotle/soul.html"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "aristotle:work:de-anima:sec:book1-2-def",
+          "kind": "volume",
+          "name": "第一至二卷第2章·灵魂作为有机体的第一现实",
+          "title": "《论灵魂》第一至二卷第2章·灵魂作为有机体的第一现实",
+          "location": "402a1–414a28",
+          "text": "在卷一剖析前人把灵魂当作独立运动实体或身体和谐说的困境后，卷二第 1–2 章借质形论提出经典定义：灵魂是“潜在拥有生命的自然有机身体（soma organikon）的第一现实（entelecheia）”（412a27–b6）。正如切砍之于斧头、视觉之于眼睛，灵魂与身体并非两物强合，而是统一活体的形式与质料面向，故“无需追问灵魂与身体是否为一，正如同无需追问蜡与印痕是否为一”。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/soul.html",
+          "readingNote": {
+            "title": "精读要点：“第一现实”与“有机（organikon）”",
+            "summary": "区分作为能力拥有的“第一现实”与当下正在运用的“第二现实”，一举化解心身分离伪问题。",
+            "location": "412a1–414a28（核心 412a19–413a10）",
+            "closeReading": "注意两个精准概念：1）“第一现实”好比熟睡的几何学家已具备却尚未此刻运思的几何知识，由此界定哪怕睡眠中生命体依然具有灵魂；2）“有机身体”（organikon）在此不仅指有诸多器官，更意指整个身体本身就是灵魂得以发挥生命功能的“工具”。由此推论，灵魂既不是无身体的幽灵，也不等于脱离形式组织的纯粹物理质料——但亚里士多德在 413a4–8 仍谨慎留白：若理智并无专属身体器官，它是否可能分离？",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Psychology §2–3",
+                "url": "https://plato.stanford.edu/entries/aristotle-psychology/"
+              },
+              {
+                "label": "MIT Classics · On the Soul",
+                "url": "https://classics.mit.edu/Aristotle/soul.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "aristotle:work:de-anima:sec:book2-sense",
+          "kind": "volume",
+          "name": "第二卷第3至12章·生命层级与感觉“无质料接收形式”",
+          "title": "《论灵魂》第二卷第3至12章·生命层级与感觉“无质料接收形式”",
+          "location": "414a28–424b18",
+          "text": "第 3 章提出灵魂能力呈嵌套序列（营养—感觉—理智，如同三角形含于四边形中）。第 5–12 章系统构建感觉机制理论：感觉是特定感官从潜在可感向现实同化的被动变化，感官自身处于可感性质的“中道”（如眼睛本身无色）；最终在第 12 章给出影响深远的表述：感觉是“接收可感事物的形式而不接收其质料”，犹如蜡块仅承接黄金印章的纹样而不吸收黄金本身（424a17–24）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/soul.html",
+          "readingNote": {
+            "title": "精读要点：形式接收之争（字面物理派 vs 精神认知派）",
+            "summary": "“蜡块印记”比喻究竟意味着眼果冻真的变红，还是一种非物理性的纯粹认知意向化？",
+            "location": "414a28–424b18（核心 II.5 416b32–418a6；II.12 424a17–b18）",
+            "closeReading": "关于 II.12“无质料接收形式”，当代亚里士多德学界（Sorabji 与 Burnyeat 著名争论）分化为两派：物理派认为感官器官发生了物理同化但没有摄入对象质料（眼液呈现颜色比喻的物理状态）；精神派则主张这里并不存在普通物理变红，所谓接收形式纯粹是心灵意向性地“觉察到红”，后来被布伦塔诺与阿奎那发展为“意向性内在存在”（intentional inexistence）。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Psychology §4–5",
+                "url": "https://plato.stanford.edu/entries/aristotle-psychology/"
+              },
+              {
+                "label": "MIT Classics · On the Soul",
+                "url": "https://classics.mit.edu/Aristotle/soul.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "aristotle:work:de-anima:sec:book3-nous",
+          "kind": "volume",
+          "name": "第三卷·想象、主动理智与实践欲求",
+          "title": "《论灵魂》第三卷·想象、主动理智与实践欲求",
+          "location": "424b22–435b25",
+          "text": "卷三依次剖析通感（koine aisthesis）、连接感觉与思维的想象（phantasia，III.3 427a17–429a9），以及核心的理智理论（III.4–5 429a10–430a25）：既然理智能思考一切普遍形式，它自身必定“不与任何身体相混杂”、原本只是纯粹潜能的空白书写板；同时如同光使潜能颜色变为现实可见，亦必存在一个“能制造一切的主动理智”（nous poietikos）——它是分离的、不受影响的、本质即现实且“唯独它是不朽与永恒的”。末段（III.9–11）说明行动由实践理智与欲求（orexis）共同发动。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/soul.html",
+          "readingNote": {
+            "title": "精读要点：III.5 仅十余行的千年悬案",
+            "summary": "主动理智究竟是上帝自身、全人类共有的宇宙分离智体，还是每个人灵魂内部更高的永恒能力？",
+            "location": "424b22–435b25（重点 III.4–5 429a10–430a25）",
+            "closeReading": "430a10–25 短短十余行引发了古典与中世纪最长久的诠释冲突：1）亚历山大·阿弗罗狄西亚将其等同于《形而上学》Λ 卷的神圣第一原因；2）法拉比、阿维森纳视之为管辖月下界的第十分离智体，阿威罗伊更激进主张甚至连被动理智也全人类唯一共享；3）阿奎那在《论理智的统一性》中反驳阿威罗伊，坚持每个个体灵魂自身就拥有能抽象普遍共相的主动理智之光，从而捍卫个人思考责任与不朽。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Psychology §7",
+                "url": "https://plato.stanford.edu/entries/aristotle-psychology/"
+              },
+              {
+                "label": "MIT Classics · On the Soul",
+                "url": "https://classics.mit.edu/Aristotle/soul.html"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "aristotle:work:metaphysics",
@@ -146,50 +295,156 @@
       "aliases": [],
       "year": "前4世纪",
       "maturity": "deep",
-      "description": "西方第一哲学的奠基经典，系统探讨“作为存在的存在”、矛盾律、实体、质料形式、潜能现实与神圣不动推动者。",
-      "edition": "Bekker 标准页码（980a–1093b）",
+      "description": "西方“第一哲学”的奠基巨著，汇编十四卷关于“作为存在的存在”、非矛盾律、实体（ousia）、质料与形式、潜能与现实及最高不动推动者的根本追问。",
+      "edition": "Bekker 980a21–1093b29（OCT Werner Jaeger 校勘本，1957）",
       "source": "https://classics.mit.edu/Aristotle/metaphysics.html",
-      "readingNote": null,
+      "catalog": "https://plato.stanford.edu/entries/aristotle-metaphysics/",
+      "readingNote": {
+        "title": "全书导读：核心十四卷的结构与“实体转向”",
+        "summary": "《形而上学》意指“在物理学之后编排的著作”，核心围绕“什么才是根本意义上的实体”以及“最高超感性本原为何”展开。",
+        "location": "Bekker 980a21–1093b29（Α 至 Ν 共十四卷）",
+        "closeReading": "注意本书并非一次性写就的单一系统论文，而是由核心哲学群组编纂而成：Α—Ε 卷奠定探究第一原因与“存在之为存在”的学科边界与核心疑难（aporiai）；中坚卷 Ζ—Η—Θ（7–9 卷）构成全书本体论心脏，借形式质料与潜能现实重新界定感性复合实体的核心即内在形式；Λ 卷独立上升至永恒不动的神圣推动者；而 Μ—Ν 卷则集中清算柏拉图学园的数论与分离理念论。",
+        "sources": [
+          {
+            "label": "SEP · Aristotle's Metaphysics",
+            "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+          },
+          {
+            "label": "MIT Classics · Metaphysics",
+            "url": "https://classics.mit.edu/Aristotle/metaphysics.html"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "aristotle:work:metaphysics:sec:alpha",
           "kind": "volume",
-          "name": "第一卷（Α）·智慧与四因史",
-          "title": "《形而上学》第一卷（Α）·智慧与四因史",
-          "location": "980a–993a",
-          "text": "从“求知是人的本性”出发梳理前苏格拉底至柏拉图的原因学说，将哲学确立为探求第一原因的最高智慧，并批判理念论无法解释运动。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第一卷（Α）·智慧、四因史与理念论批判",
+          "title": "《形而上学》第一卷（Α）·智慧、四因史与理念论批判",
+          "location": "980a21–993a27（A.9 990a33–993a10）",
+          "text": "以名言“求知是所有人的本性”（980a21）开篇，勾勒由感觉、记忆、经验到技艺与纯粹理论智慧的认识阶梯，将“智慧”界定为追寻第一原因与本原的最高科学。随后系统回溯泰勒斯以降前苏格拉底至柏拉图的原因学说（首次形成哲学史叙事，983a–988b），并在第 9 章（990a33–993a10）犀利抨击柏拉图分离理念论：理念徒然使事物数目翻倍，借“第三人论证”陷入无限回归，且既无法解释感性世界运动变化，也无助于认识此处具体事物。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.html",
+          "readingNote": {
+            "title": "精读要点：自由科学之起源与 A.9 批评柏拉图",
+            "summary": "哲学始于摆脱生活急需后的“惊异”（thaumazein），而批评师说则瞄准形式与具体的分离。",
+            "location": "980a21–993a27（核心 A.1–2；A.9 990a33–993a10）",
+            "closeReading": "亚里士多德批判前人并非否定其贡献，而是检验“四因说”是否已穷尽所有哲学解释类型（他认为前人皆未超出四因，只是含糊其辞）。针对柏拉图 A.9 的批评核心极精准：把共相“马本身”抽离到感性马匹之外当作独立实体，既不提供动力因（静态理念怎能引起生成变化？），又把“分有”留成空洞诗意隐喻。这就迫使亚里士多德自己必须建构一种“内在形式即实体”的替代方案。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Metaphysics §1–3",
+                "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+              },
+              {
+                "label": "MIT Classics · Metaphysics Book I",
+                "url": "https://classics.mit.edu/Aristotle/metaphysics.html"
+              }
+            ]
+          }
         },
         {
           "id": "aristotle:work:metaphysics:sec:gamma",
           "kind": "volume",
-          "name": "第四卷（Γ）·存在之为存在与矛盾律",
-          "title": "《形而上学》第四卷（Γ）·存在之为存在与矛盾律",
-          "location": "1003a–1012b",
-          "text": "确立第一哲学的研究对象是“作为存在的存在”，阐明存在围绕实体展开的焦点意义，并以反驳式论证捍卫非矛盾律为最确定原理。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第四卷（Γ）·存在之为存在与非矛盾律",
+          "title": "《形而上学》第四卷（Γ）·存在之为存在与非矛盾律",
+          "location": "1003a21–1012b31",
+          "text": "宣布有一门研究“作为存在的存在”（to on he on）及其自身固有属性的科学，区别于仅切割某一领域的各门特殊科学（1003a21–32）。为化解“存在并非单一属”的难题，亚里士多德提出“焦点意义”（pros hen homonymy）：如“健康”一词虽用于饮食、面色与身体却皆围绕有机体健康而言，存在的多重含义亦皆以“实体”（ousia）为核心参照（1003a33–b19）。第 3–8 章转而保卫一切思想与存在最确定公理——非矛盾律（同一事物不能同时在同一方面既属于又不属于同一事物，1005b19–20），采用“反驳式辩护”（elenchos）逼迫否认者只要开口意指某个确定词义即已默认该律成立。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.html",
+          "readingNote": {
+            "title": "精读要点：焦点意义（Pros Hen）与超越性辩护",
+            "summary": "凭焦点意义在“单义存在”与“纯粹歧义”之间开辟第三条路，并用言语条件反证非矛盾律。",
+            "location": "1003a21–1012b31（Γ.1–2 1003a21–1005a18；Γ.3–4 1005a19–1009a5）",
+            "closeReading": "因为最基本原理本身无法再由更高前提演绎证明，Γ.4 的论证极具启发性：你不能要求非矛盾律的否定者先承认前提，只需请他说出一个有确定意义的词（如“人”）。一旦“人”意指某种确定含义（比如两足动物）而非同时什么都是又什么都不是，他就已承认“意指 X 就排除了非 X”——任何彻底拒斥非矛盾律的人将失去说话与思想能力，形同植物。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Metaphysics §4–6",
+                "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+              },
+              {
+                "label": "MIT Classics · Metaphysics Book IV",
+                "url": "https://classics.mit.edu/Aristotle/metaphysics.html"
+              }
+            ]
+          }
         },
         {
           "id": "aristotle:work:metaphysics:sec:zeta",
           "kind": "volume",
           "name": "第七卷（Ζ）·实体与本质追问",
           "title": "《形而上学》第七卷（Ζ）·实体与本质追问",
-          "location": "1028a–1041b",
-          "text": "形而上学核心卷：依次检验基质、本质、共相与属，最终确立形式作为具体事物成为其所是的根本实体原因。",
-          "editorialPassage": false,
-          "readingNote": null
+          "location": "1028a10–1041b33",
+          "text": "全书最幽微艰深的中央卷，明确“自古及今永远追问的问题——什么是存在，其实就是什么是实体”（1028b2–4）。亚里士多德依次检验四位“实体候选者”：基质（Z.3 排除无定形的纯质料，因它缺乏“这一个”的独立确定性）、本质（to ti en einai，Z.4–12 证明只有实体有严格定义而其本质即其自身）、共相（Z.13–16 断然否定普遍共相能做任何事物的实体，彻底切断柏拉图路径）与属；最终在 Z.17 转换视角，将实体确立为使某堆质料构成这个统一体（如这栋房屋或这个人）的根本原因——即内在“形式”（eidos）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.html",
+          "readingNote": {
+            "title": "精读要点：《范畴篇》个体 vs Z 卷“形式即第一实体”",
+            "summary": "Z 卷要解决一个极棘手的三难张力：实体须既是“这一个”（个体可分离），又是定义与科学之对象（形式/普遍），却又绝不能把共相变成实体。",
+            "location": "1028a10–1041b33（Z.1 1028a10–b7；Z.3 1028b33–1029b12；Z.13 1038b1–1039a23；Z.17 1041a6–b33）",
+            "closeReading": "学者长期争论《范畴篇》（具体个人“苏格拉底”是第一实体）与 Z 卷（“形式/灵魂”是第一实体，1032b1–2、1037a5–7）之间究竟是体系断裂还是解释深化：在 Z.17 看来，问“为何这些砖瓦是房屋”或“为何这堆肉骨是人”，追问的是结构性原因而非新增加的一块材料；形式不是脱离个体的普遍共相，而是使该复合个体得以现实存在的组织原因。关于 Z 卷“形式”究竟是“个体形式”还是“物种共有形式”，仍是当代古代哲学最核心的辩论之一。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Metaphysics §7–10",
+                "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+              },
+              {
+                "label": "MIT Classics · Metaphysics Book VII",
+                "url": "https://classics.mit.edu/Aristotle/metaphysics.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "aristotle:work:metaphysics:sec:theta",
+          "kind": "volume",
+          "name": "第九卷（Θ）·潜能、现实与现实性优先",
+          "title": "《形而上学》第九卷（Θ）·潜能、现实与现实性优先",
+          "location": "1045b27–1052a11",
+          "text": "承接 Η 卷“质料即潜能、形式即现实”以解决复合实体统一性问题，Θ 卷系统辨析能动与被动潜能（dynamis）、非理性能力与可朝相反方向运用的理性能力（Θ.1–5）、超越单纯未完成运动（kinesis）而每时每刻皆已包含自身目的的完满“现实活动”（energeia，如看见、思想、幸福生活，Θ.6），并在 Θ.8 论证重大的形而上学原理：现实性在定义、时间（就物种而非单一个体而言）尤其是实体本质与永恒性上绝对优先于潜能（1049b4–1051a3）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.html",
+          "readingNote": {
+            "title": "精读要点：运动（Kinesis）与现实活动（Energeia）之别",
+            "summary": "“现实绝对优先于潜能”为宇宙必须以纯现实本原而非原始混沌质料为开端奠定铁律。",
+            "location": "1045b27–1052a11（Θ.6 1048a25–b36；Θ.8 1049b4–1051a3）",
+            "closeReading": "Θ.6 的语法时态检验极富洞见：建房子或减肥等“运动”朝着外在终点行进，当它正在被建造时尚未建成；而“看见”“思索”或“活得好”等“现实活动”自身就是目的，只要你此刻正在看或正在思想，你就“同时已经看过且正在看着、已经思想且正在思想着”。Θ.8 据此否定了认为“宇宙先有一团纯潜能混沌然后才生成现实秩序”的早期自然哲学：纯潜能永无可能自己推动自己成为现实，必然已经存在某种永恒现实之物。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Metaphysics §11",
+                "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+              },
+              {
+                "label": "MIT Classics · Metaphysics Book IX",
+                "url": "https://classics.mit.edu/Aristotle/metaphysics.html"
+              }
+            ]
+          }
         },
         {
           "id": "aristotle:work:metaphysics:sec:lambda",
           "kind": "volume",
           "name": "第十二卷（Λ）·永恒运动与不动的推动者",
           "title": "《形而上学》第十二卷（Λ）·永恒运动与不动的推动者",
-          "location": "1069a–1076a",
-          "text": "论证宇宙永恒运动要求一个纯现实、无质料的终极本原——“思想自身的思想”，作为目的因吸引天体运转。",
-          "editorialPassage": false,
-          "readingNote": null
+          "location": "1069a18–1076a4（Λ.6–10 1071b3–1076a4）",
+          "text": "Λ 卷以三分实体总览全书：可毁灭的感性实体、永恒不变的感性实体（天体）以及非感性的永恒不变实体。第 6–10 章由“运动与时间绝不可能有起点或终点”出发推证：若一切本原都包含潜能，永恒运动就可能中断，故必有本质即纯现实、绝无质料的第一本原——“不动的推动者”（1071b3–1072a26）。它不是用推挤方式施力，而是“如同被爱慕者一样”作为最终目的因引发第一恒星天的永恒圆周运动（1072b3–4）；它永恒处于沉思幸福之中，其生命活动即以最高最善的对象——“思想自身的思想”（noesis noeseos，1074b34）——为内容。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.html",
+          "readingNote": {
+            "title": "精读要点：何为“思想自身的思想”与目的因牵引",
+            "summary": "亚里士多德的神明不从无中创世，也不操心世间琐事，而是作为完满现实的善吸引宇宙仿效其永恒秩序。",
+            "location": "1069a18–1076a4（重点 Λ.6–9 1071b3–1075a10）",
+            "closeReading": "Λ 卷把物理天文学与神学紧密扣合（Λ.8 甚至依据欧多克索斯天球层数推算 47 或 55 个天球各自对应一个不动推动者，但居首者为一）。这里的关键张力在于：第一推动者既然“如被爱者那样引起运动”，它自己既不认知变动不居的卑微个体（否则思维将因思及低劣事物而贬损自身，1074b25–35），也不具有意志与创世计划——后世普罗提诺反击此神明仍保留“思者与被思者”之微弱二重性，阿维森纳、迈蒙尼德与阿奎那则费尽心血将这位冷峻的自思理智改造为能认知万物的创造主。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Metaphysics §12",
+                "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+              },
+              {
+                "label": "MIT Classics · Metaphysics Book XII",
+                "url": "https://classics.mit.edu/Aristotle/metaphysics.html"
+              }
+            ]
+          }
         }
       ]
     },
@@ -199,50 +454,130 @@
       "aliases": [],
       "year": "前4世纪",
       "maturity": "deep",
-      "description": "西方德性伦理学的最高典范，系统论述幸福、习惯养成、中道、自愿选择、实践智慧、友爱与沉思生活。",
-      "edition": "Bekker 标准页码（1094a–1181b）",
+      "description": "西方德性伦理学的巅峰经典，十卷系统阐发人类最高善（幸福 eudaimonia）、习惯养成、相对中道、自愿选择（prohairesis）、实践智慧、自制与不能自制、友爱及理性沉思。",
+      "edition": "Bekker 1094a1–1181b23（OCT Ingram Bywater 校勘本，1894）",
       "source": "https://classics.mit.edu/Aristotle/nicomachaen.html",
-      "readingNote": null,
+      "catalog": "https://plato.stanford.edu/entries/aristotle-ethics/",
+      "readingNote": {
+        "title": "全书导读：实践科学限度与“包容论 vs 理智主义”之争",
+        "summary": "伦理学不是求取如几何学般精确的抽象规则，而是帮助本就立志良善的公民在变动情境中活出完满幸福（eudaimonia）。",
+        "location": "Bekker 1094a1–1181b23（十卷）",
+        "closeReading": "研读本书须把握两条贯穿全篇的方法与张力：其一，方法上“只求合乎题材本性的精确度”（I.3 1094b11–27），因为善与高尚之事充满实践变异；其二，学界持久围绕“幸福究竟是什么”展开争论——究竟是涵盖所有德性、友爱与适度外在条件的“包容性完满生活”（卷一与卷六指向），还是以理论沉思（theoria）为压倒性核心的“单一主导善”（卷十第 7–8 章的激进推高）。末章（X.9）明确把伦理学移交给《政治学》立法探究。",
+        "sources": [
+          {
+            "label": "SEP · Aristotle's Ethics",
+            "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+          },
+          {
+            "label": "MIT Classics · Nicomachean Ethics",
+            "url": "https://classics.mit.edu/Aristotle/nicomachaen.html"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "aristotle:work:nicomachean-ethics:sec:book1",
           "kind": "volume",
-          "name": "第一卷·人类功能与幸福",
-          "title": "《尼各马可伦理学》第一卷·人类功能与幸福",
-          "location": "1094a–1103a",
-          "text": "指出一切行动皆趋向某种善，最高善是自足的幸福（eudaimonia），即灵魂在完整一生中合乎德性的现实活动。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第一卷·人类功能论证与幸福",
+          "title": "《尼各马可伦理学》第一卷·人类功能论证与幸福",
+          "location": "1094a1–1103a10（I.7 1097b22–1098a20）",
+          "text": "开篇指出一切技艺与行动皆趋向某种善，而“政治学”统摄诸善以追求最高目的——自足且终极的“幸福”（eudaimonia，既非放纵享乐，亦非受制于他人的荣誉或仅充当手段的财富）。I.6 驳斥柏拉图抽象“善本身”（“吾爱吾师，尤爱真理”，1096a11–17）；随后 I.7 提出著名的“功能论证”（ergon argument）：正如琴师之善在于把琴弹好，人特有的功能不是与植物共享的营养生长或与动物共享的感觉，而是“灵魂合乎理性逻各斯的现实活动”，故人的幸福即“在完满的一生中灵魂合乎完满德性的现实活动”（1098a16–18）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.html",
+          "readingNote": {
+            "title": "精读要点：I.7 功能论证与道德运气",
+            "summary": "幸福不是短暂愉悦或被动状态，而是一生持续的卓越活动，且仍需要适度外在条件配合。",
+            "location": "1094a1–1103a10（I.6 1096a11–b35；I.7 1097b22–1098a20；I.9–11）",
+            "closeReading": "注意“功能论证”的两层深意：首先，它把“幸福”（eudaimonia，更近于“繁荣卓越地活着”）从纯主观感受拉回对人之为人的内在潜能实现；其次，I.8–11 坦诚承认人不是完全免疫于际遇的神明——若遭遇普里阿摩斯式的毁灭性灾难，即便高贵德性也难言“极乐”（makarios），但真正有德者绝不会因此沦为卑劣之人，这在后世引发“亚里士多德如何对待道德运气”的广泛探讨。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Ethics §2–3",
+                "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+              },
+              {
+                "label": "MIT Classics · Nicomachean Ethics Book I",
+                "url": "https://classics.mit.edu/Aristotle/nicomachaen.html"
+              }
+            ]
+          }
         },
         {
           "id": "aristotle:work:nicomachean-ethics:sec:book2-3",
           "kind": "volume",
-          "name": "第二至三卷·习惯、中道与选择",
+          "name": "第二至三卷·习惯、中道与选择责任",
           "title": "《尼各马可伦理学》第二至三卷·习惯、中道与选择",
-          "location": "1103a–1119b",
-          "text": "区分理智德性与道德德性，提出德性处于过度与不及之间的“相对中道”，并剖析自愿行为、慎思与责任。",
-          "editorialPassage": false,
-          "readingNote": null
+          "location": "1103a14–1119b18（II.6 1106a14–1107a27；III.1–5）",
+          "text": "卷二区分借教导获得的理智德性与通过习惯实践养成的道德德性（“我们做正义的事而成为正义之人”，1103b1–2）。II.6 界定道德德性是一种关乎选择的品质（hexis），处于“相对于我们的中道”（meson pros hemas）——既非机械算术中点，也非庸俗折中，而是随时间、对象、动机与方式而由实践智慧精准把握的恰当顶点（如勇敢居于鲁莽与怯懦之间，而奸淫、谋杀本身即属恶行，无所谓“中道”）。卷三第 1–5 章精细分析强迫、无知与自愿行为，并把品格责任锚定在经过审慎考虑（bouleusis）的“选择”（prohairesis）之中。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.html",
+          "readingNote": {
+            "title": "精读要点：“相对于我们的中道”与品格责任",
+            "summary": "中道并非平庸折中，而是从价值维度看居于顶峰；选择只关乎“可控达成目的之手段”。",
+            "location": "1103a14–1119b18（II.1–6；III.1–5 1109b30–1115a3）",
+            "closeReading": "理解“中道”必须防避两大误解：1）量的方面它是中道，但就至善与合宜而言它却是“极端顶点”（1107a6–8），例如运动员米罗所需的食量远高于常人；2）中道绝不适用于本质为恶的事物（“不能讲适度地通奸”）。在卷三的意志理论中，亚里士多德针对苏格拉底“无人明知为恶而行恶”铺平道路：恶行同样出于自愿选择，因为人虽不能直接选定最后呈现出的品格直观，却对当初放纵养成的习惯负有共同责任（1114a–b）。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Ethics §4–5",
+                "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+              },
+              {
+                "label": "MIT Classics · Nicomachean Ethics Books II–III",
+                "url": "https://classics.mit.edu/Aristotle/nicomachaen.html"
+              }
+            ]
+          }
         },
         {
           "id": "aristotle:work:nicomachean-ethics:sec:book6",
           "kind": "volume",
-          "name": "第六卷·实践智慧（Phronesis）",
+          "name": "第六卷·实践智慧（Phronesis）与德性统一",
           "title": "《尼各马可伦理学》第六卷·实践智慧（Phronesis）",
-          "location": "1138b–1145a",
-          "text": "阐明技术、科学、实践智慧、理智与理论智慧五种理智德性，论证道德德性离不开在具体处境中善作判断的实践智慧。",
-          "editorialPassage": false,
-          "readingNote": null
+          "location": "1138b18–1145a11",
+          "text": "为回答“何谓划定中道的正确逻各斯（orthos logos）”，卷六划出灵魂追求真理的五种理智德性：技术（techne，制作可变之物）、科学（episteme，证明不变必然之物）、实践智慧（phronesis，审慎筹划有益于整体良善生活的可变行动）、理智直观（nous，把握不可证明的第一原则）与理论智慧（sophia = nous + episteme）。第 12–13 章确立道德德性与实践智慧的双向循环：道德德性确保人持守正确目的（使人不至沦为仅善算计的“机灵”），实践智慧则保证通往善目的的具体道路正确；故有实践智慧者必兼有全套道德德性（德性统一论）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.html",
+          "readingNote": {
+            "title": "精读要点：制作（Poiesis）vs 实践（Praxis）与智慧双分",
+            "summary": "哲学史上首次严格把“求真的理论智慧”与“善作伦理政治判断的实践智慧”分立出来。",
+            "location": "1138b18–1145a11（VI.3–7；VI.12–13 1143b18–1145a11）",
+            "closeReading": "第六卷包含三大枢纽洞见：1）区分制作与实践（VI.4–5）：工艺（如造船）的善在产品自身且可允许故意犯错测试手艺，但伦理行动（praxis）本身就是目的；2）批评柏拉图式理智主义只谈抽象“理性知识”，指出如阿那克萨戈拉等“有智慧却缺实践明智”的学者并不天然善于治理人事（1141b3–8）；3）但第六卷末（1145a6–11）又明言实践智慧“并非凌驾于理论智慧之上”，而像管家侍奉主人一样为人的静观自由准备条件，悄悄埋下第十卷高扬沉思的伏笔。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Ethics §6",
+                "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+              },
+              {
+                "label": "MIT Classics · Nicomachean Ethics Book VI",
+                "url": "https://classics.mit.edu/Aristotle/nicomachaen.html"
+              }
+            ]
+          }
         },
         {
           "id": "aristotle:work:nicomachean-ethics:sec:book8-10",
           "kind": "volume",
-          "name": "第八至十卷·友爱、快乐与沉思",
-          "title": "《尼各马可伦理学》第八至十卷·友爱、快乐与沉思",
-          "location": "1155a–1181b",
-          "text": "划分实用、快乐与德性三种友爱，并在末卷将神圣的理性沉思确立为最高幸福形态，同时指向立法与政治学。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第八至十卷·友爱、沉思生活与转向政治学",
+          "title": "《尼各马可伦理学》第八至十卷·友爱、沉思生活与转向政治学",
+          "location": "1155a3–1181b23（X.6–9 1176a30–1181b23）",
+          "text": "占全书五分之一篇幅的卷八至卷九系统解剖“友爱”（philia）：依次划分实用友爱、快乐友爱与立足彼此品格相善相知的“完满德性友爱”（“朋友是另一个自己”，1166a31–32），并强调政体亦须由公民友爱维系。第十卷第 1–5 章重启快乐论（视快乐为伴随完美现实活动自然圆成之花），随后第 6–8 章将完全自足、无须外在对象、最接近神圣活动的理论沉思（theoria）推尊为“第一等幸福”，而把公民实践德性生活称为“第二等幸福”（1178a9）；末章（X.9）转回立法必要性，直接衔接入《政治学》。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/nicomachaen.html",
+          "readingNote": {
+            "title": "精读要点：自私还是共同善？第一等与第二等幸福的张力",
+            "summary": "第十卷突如其来的沉思礼赞与前九卷公民德性画卷构成西方伦理史上最著名的结构张力。",
+            "location": "1155a3–1181b23（VIII.1–4；IX.8–9；X.6–9）",
+            "closeReading": "读完卷八–十须留意两重精妙处理：首先在 IX.8 关于“高尚的自爱者”的辩护中，亚里士多德消解了“利己与利他”的僵化对立——真正的自爱者珍视自己高贵的理性部分，故甘愿把财富让与朋友而把高尚行动留给自己；其次在 X.7–8 中，亚里士多德之所以说沉思比政治与战争更幸福，是因为它最具“闲暇性”与“自足性”，然而“就人是人且必须与他人共处而言，他仍会选择按德性行事”（1178b5–7），这又在末章（X.9）自然重归集体立法教育。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Ethics §7–9",
+                "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+              },
+              {
+                "label": "MIT Classics · Nicomachean Ethics Books VIII–X",
+                "url": "https://classics.mit.edu/Aristotle/nicomachaen.html"
+              }
+            ]
+          }
         }
       ]
     },
@@ -251,11 +586,133 @@
       "title": "政治学",
       "aliases": [],
       "year": "前4世纪",
-      "maturity": "guided",
-      "description": "提出“人天生是政治动物”，比较君主、贵族、共和及其变态政体，探讨公民资格、法治、奴隶制争议与城邦教育。",
+      "maturity": "deep",
+      "description": "古典城邦政治科学的集大成著作，系统探讨政治共同体的自然本原、公民资格、六种政体分类、法治权威、中产稳定宪制与理想城邦公共教育。",
+      "edition": "Bekker 1252a1–1342b34（OCT W. D. Ross 校勘本，1957）",
       "source": "https://classics.mit.edu/Aristotle/politics.html",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/aristotle-politics/",
+      "readingNote": {
+        "title": "全书导读：经验政体比较与“善好生活”的共同体",
+        "summary": "《政治学》把城邦界定为“为了活得好（eu zen）”的最高人类共同体，在“理想城邦构想”与“现实宪制稳定性”之间展开双重视野。",
+        "location": "Bekker 1252a1–1342b34（八卷）",
+        "closeReading": "各卷逻辑常被分作三大部分阅读：卷一至卷三建构一般政治学原理（自然政治性、家政区别于公域、批驳《理想国》、界定公民与六大政体）；卷四至卷六是极具经验色彩的比较宪制病理学（如何在贫富冲突中借广泛中产阶层建立稳定的“混合共和政体 politeia”，以及党争内讧 stasis 之防备）；卷七至卷八则重返理想城邦的地理规模、人口节度、闲暇与音乐教育蓝图。",
+        "sources": [
+          {
+            "label": "SEP · Aristotle's Politics",
+            "url": "https://plato.stanford.edu/entries/aristotle-politics/"
+          },
+          {
+            "label": "MIT Classics · Politics",
+            "url": "https://classics.mit.edu/Aristotle/politics.html"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "aristotle:work:politics:sec:book1",
+          "kind": "volume",
+          "name": "第一卷·人是城邦动物与家政、奴隶制争议",
+          "title": "《政治学》第一卷·人是城邦动物与家政、奴隶制争议",
+          "location": "1252a1–1260b24",
+          "text": "从家庭、村落向自足的城邦自然演进出发，宣告城邦乃出于自然存在且目的上先于个人，“人天生是城邦动物”（zoon politikon，1253a2–3）——唯有拥有言说能力（logos）以辨析利害、善恶与正义的人，方能在政治共治中成其为人，离群独处者非兽即神。随即严厉区隔主人治家与自由平等公民之间的城邦政治统治，但又在第 4–7 章为“自然奴隶制”辩护，声称某些缺乏自主审慎能力者受理性主人支配乃对其有益。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/politics.html",
+          "readingNote": {
+            "title": "精读要点：言说（Logos）城邦论与自然奴隶的自相矛盾",
+            "summary": "卷一既奠定了古典公民政治（自由和平等者轮流治理）的崇高准则，又暴露了为奴隶制辩护的内在逻辑裂缝。",
+            "location": "1252a1–1260b24（I.2 1252a24–1253a39；I.4–7 1253b23–1255b40）",
+            "closeReading": "注意两个后世反复回响的重点：1）阿伦特在《人的境况》中直接重拾卷一的二重区分——城邦自由公共生活（polis）必须建立在解决维持生存必需品的家庭经济（oikos）之上，二者绝不能混为一谈；2）亚里士多德本人其实意识到了“希腊人绝非天生该被奴役”的现实冲突，他自己给出的自然奴隶判准（彻底欠缺独立筹划理智、只能用体力理解他人指令）几乎在任何现实奴隶（往往因战争俘获）身上都不成立，暴露出制度辩护的内在破产。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Politics §1–3",
+                "url": "https://plato.stanford.edu/entries/aristotle-politics/"
+              },
+              {
+                "label": "MIT Classics · Politics Book I",
+                "url": "https://classics.mit.edu/Aristotle/politics.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "aristotle:work:politics:sec:book2-3",
+          "kind": "volume",
+          "name": "第二至三卷·批驳《理想国》、公民与六大政体",
+          "title": "《政治学》第二至三卷·批驳《理想国》、公民与六大政体",
+          "location": "1260b27–1288b6",
+          "text": "卷二批评柏拉图《理想国》的“公妻公产”妄图把城邦强行划归单调“一体”，指出过度统一反会毁灭多元互补的城邦本性，且“所有人共同拥有之物最无人爱惜”（1261b33–35）。卷三围绕政体核心问题展开：界定“公民”乃有权参与法庭裁决与官职议事之人（1275a22–24）；依“统治人数”与“服务共同善还是私利”划分三种正宗政体（君主、贵族、共和 politeia）与三种变态政体（僭主、寡头、平民制，1279a22–b10）；在分析民主（以人数平等求权）与寡头（以财富优劣求权）的分配正义之争后，着力论证“法治优于人治”以及众人集合的集体判断智慧（1281a40–1287b）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/politics.html",
+          "readingNote": {
+            "title": "精读要点：私有与共用之别、公民定义与法治尊严",
+            "summary": "批判柏拉图过度合一而倡导“财产私有、使用公有”，并将法治誉为“没有欲望的纯粹理性”。",
+            "location": "1260b27–1288b6（II.1–5；III.1–16，重点 1275a、1279a–1282b、1287a）",
+            "closeReading": "卷二批判《理想国》的洞见极其深刻：城邦本质上是“多”，而非一个放大个人；若取消私有财产与亲属血缘，反而连慷慨施与节制这些德性本身的依托也一并取消（1263b5–14）。卷三第 11 章则给出了政治思想史上最早的“群体智慧聚集论”之一：普通大众单个来看或许不及少数贤能，但合在一处“犹如众人凑份举行的盛宴往往胜过一人独办”（1281b2–3），尽管全卷末尾仍留出绝对卓越德性君主（pambasileia）的理论例外。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Politics §4–5",
+                "url": "https://plato.stanford.edu/entries/aristotle-politics/"
+              },
+              {
+                "label": "MIT Classics · Politics Books II–III",
+                "url": "https://classics.mit.edu/Aristotle/politics.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "aristotle:work:politics:sec:book4-6",
+          "kind": "volume",
+          "name": "第四至六卷·现实混合宪制（Politeia）与防党争",
+          "title": "《政治学》第四至六卷·现实混合宪制（Politeia）与防党争",
+          "location": "1288b10–1323a10（IV.11 1295a25–1296b12）",
+          "text": "政治科学不仅要构思最好理想，更要能救助和改良大多城邦切实可行的现实宪制（1288b–1289a）。为此，卷四聚焦大多数城邦可企及的最佳政体——巧妙融合寡头（选举/财产制）与平民（多数/抽签制）要素的混合“共和政体”（politeia），并在 IV.11 论证拥有庞大中产阶层（hoi mesoi）的国家最安定可靠，因中产既不贪图他人财产也不招致赤贫嫉妒，最容易顺从理性（1295a25–1296b12）。卷五、六系统调查各政体因“对不平等或平等的错误正义理解”爆发党争叛乱（stasis）的因果机制与稳定策略。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/politics.html",
+          "readingNote": {
+            "title": "精读要点：混合政体与中产阶级社会学",
+            "summary": "将伦理学的“中道”原则移入社会阶级结构分析，开西方混合宪政与宪制均衡先河。",
+            "location": "1288b10–1323a10（核心 IV.8–11 1293b31–1296b12；V.1–4）",
+            "closeReading": "第四卷 IV.11 把“黄金中道”直接社会化为政治稳定定理：当少数富豪与大量赤贫者直接对峙时，城邦不再是自由人共同体，而变成“主人与奴隶的仇视阵营”（1295b21–23）；唯有规模足够厚实、能在两极间担当仲裁者的中产阶层能防止派系夺权和暴政轮回。这一混合政体架构后来深刻影响波利比乌斯、西塞罗《论共和国》乃至近代孟德斯鸠的均衡宪政论。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Politics §6–7",
+                "url": "https://plato.stanford.edu/entries/aristotle-politics/"
+              },
+              {
+                "label": "MIT Classics · Politics Books IV–VI",
+                "url": "https://classics.mit.edu/Aristotle/politics.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "aristotle:work:politics:sec:book7-8",
+          "kind": "volume",
+          "name": "第七至八卷·理想城邦、闲暇与公共教育",
+          "title": "《政治学》第七至八卷·理想城邦、闲暇与公共教育",
+          "location": "1323a14–1342b34",
+          "text": "卷七回归“最值得向往的理想政制”追问：个体幸福与城邦幸福本质同一，最优城邦绝不以对外军事征服为目的（批评斯巴达尚武体制），而以培养公民在高尚“闲暇”（schole）中践行德性与哲学智慧为终极追求，一切劳役与生计则分配给非公民阶层（1323a14–1330a）。据此设计适宜的人口限度（全体公民彼此熟识）、领土规划及优生婚龄；未竟的卷八转入儿童“公共教育”（paideia），强调教育绝不可听任私人任意而须由城邦立法统筹，重点讨论体操、识字、绘画与陶冶性情的音乐教育（1337a11–1342b34）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/politics.html",
+          "readingNote": {
+            "title": "精读要点：战争服从和平、劳作服从闲暇（Schole）",
+            "summary": "最高公共政治的目的不是扩张与增殖，而是护佑全体公民在和平闲暇中涵养德性与沉思。",
+            "location": "1323a14–1342b34（VII.1–3；VII.14–15；VIII.1–7）",
+            "closeReading": "理解卷七–八的关键在于区分“闲暇”（schole，英文 school 即源于此）与“消遣/休息”（paidia）：劳作是为了换取和平，和平与消遣则服务于自由人从事哲学思考、政治友爱与艺术审美的高贵闲暇。亚里士多德甚至在政治上也容留这一哲学出口（1325b16–23）：虽然城邦需要公共行动，但单纯内心思辨活动本身亦是最高意义上的“实践”（praxis），与自身之内完成目的。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Politics §8",
+                "url": "https://plato.stanford.edu/entries/aristotle-politics/"
+              },
+              {
+                "label": "MIT Classics · Politics Books VII–VIII",
+                "url": "https://classics.mit.edu/Aristotle/politics.html"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "aristotle:work:rhetoric",
@@ -263,7 +720,8 @@
       "aliases": [],
       "year": "前4世纪",
       "maturity": "guided",
-      "description": "将修辞重新纳入理性说服技艺，系统分析品格（ethos）、情感（pathos）与逻辑论证（logos）三重说服机制。",
+      "description": "将修辞重新定位为辩证法的对应技艺（antistrophos），系统分析说服力的三重来源——演说者品格（ethos）、听众情感引导（pathos）与省略三段论逻辑论证（logos/enthymeme）。",
+      "edition": "Bekker 1354a1–1420b4（三卷）",
       "source": "https://classics.mit.edu/Aristotle/rhetoric.html",
       "readingNote": null,
       "sections": []
@@ -274,7 +732,8 @@
       "aliases": [],
       "year": "前4世纪",
       "maturity": "guided",
-      "description": "以悲剧为中心建立西方文学理论基石，阐明情节整一性、突转发现与恐惧怜悯的情感净化（catharsis）。",
+      "description": "以悲剧摹仿为核心建立西方文学与美学理论基石，阐述“诗比历史更富哲学意味”、情节（mythos）整一性、突转与发现（hamartia）以及怜悯恐惧的情感净化（catharsis）。",
+      "edition": "Bekker 1447a8–1462b19（现存第一卷，论悲剧与史诗）",
       "source": "https://classics.mit.edu/Aristotle/poetics.html",
       "readingNote": null,
       "sections": []

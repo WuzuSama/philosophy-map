@@ -745,8 +745,44 @@ window.philosophyAtlasData = {
       "era": "ancient",
       "domain": "metaphysics",
       "maturity": "deep",
-      "summary": "古典希腊哲学的百科全书式集大成者。亚里士多德批判柏拉图将理念与感性事物分离，创立形式逻辑与分类科学体系，以实体、潜能与现实、四因说、中道德性与城邦政治学构建起统治西方与伊斯兰世界近两千年的学术范式。",
+      "summary": "古典希腊哲学的百科全书式集大成者。亚里士多德批判柏拉图将普遍“理念”与具体感性事物分离，创立形式三段论逻辑与分科科学体系，以实体、形式与质料（质形论）、潜能与现实、四因说、德性中道及城邦政治学确立起贯通自然与人文的学术范式，深远塑造了伊斯兰与拉丁经院哲学近两千年。",
+      "scopeNote": "现存著作为吕克昂学园内部讲义与研究笔记汇编，区别于早年面向公众发表却几乎失传的对话录；早期《范畴篇》与中期《形而上学》Z 卷对“第一实体”的界定存在著名的学说张力。",
       "source": "https://plato.stanford.edu/entries/aristotle/",
+      "additionalSources": [
+        {
+          "label": "SEP · Aristotle's Metaphysics",
+          "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+        },
+        {
+          "label": "SEP · Aristotle's Ethics",
+          "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+        },
+        {
+          "label": "SEP · Aristotle's Politics",
+          "url": "https://plato.stanford.edu/entries/aristotle-politics/"
+        },
+        {
+          "label": "SEP · Aristotle's Psychology",
+          "url": "https://plato.stanford.edu/entries/aristotle-psychology/"
+        }
+      ],
+      "corpus": {
+        "note": "现存亚里士多德全集（Corpus Aristotelicum）通行以 Immanuel Bekker 于 1831 年普鲁士科学院版页码、栏号（a/b）与行号（1a–1462b）引证；《形而上学》等书卷乃后世编者（相传罗德岛的安德罗尼柯）按讲稿编排。希腊文权威校勘本为牛津古典丛书（OCT）：Bywater 校《尼各马可伦理学》（1894）、Minio-Paluello 校《范畴篇》（1949）、Ross 校《物理学》（1950）《论灵魂》（1956）《政治学》（1957）及 Jaeger 校《形而上学》（1957）；英文权威译本为 Jonathan Barnes 主编 Revised Oxford Translation 两卷本（1984）。",
+        "references": [
+          {
+            "label": "SEP · Aristotle 主条目",
+            "url": "https://plato.stanford.edu/entries/aristotle/"
+          },
+          {
+            "label": "SEP · Aristotle's Logic",
+            "url": "https://plato.stanford.edu/entries/aristotle-logic/"
+          },
+          {
+            "label": "SEP · Aristotle's Natural Philosophy",
+            "url": "https://plato.stanford.edu/entries/aristotle-natphil/"
+          }
+        ]
+      },
       "keywords": [
         "实体",
         "形式与质料",
@@ -758,7 +794,7 @@ window.philosophyAtlasData = {
         {
           "id": "aristotle:theme:logic-method",
           "title": "三段论逻辑与科学证明",
-          "guide": "首次将逻辑形式化为独立学科（《工具论》），区分必然证明的科学知识与从通行意见出发的辩证推理，确立西方演绎方法根基。",
+          "guide": "首次将形式推理系统化为一切科学的工具（《工具论》），区分基于真而首要前因的必然证明（apodeixis）与从通行意见（endoxa）出发的辩证检验，并设定各门科学各自的领域本原。",
           "workIds": [
             "aristotle:work:categories",
             "aristotle:work:prior-analytics",
@@ -768,7 +804,7 @@ window.philosophyAtlasData = {
         {
           "id": "aristotle:theme:substance-metaphysics",
           "title": "存在之为存在、实体与形式质料",
-          "guide": "指出“存在”具有以实体为核心的多重意义，借质料与形式、潜能与现实解释具体个体的同一与变化，并将“不动的推动者”确立为最高现实。",
+          "guide": "“存在”有多种说法，却都以“焦点意义”（pros hen）指向核心的“实体”；早年《范畴篇》以具体个体为第一实体，而《形而上学》Z 卷进而追问使复合物成为其所是的内在形式因，并在 Λ 卷将纯现实的“不动的推动者”确立为最高存在。",
           "workIds": [
             "aristotle:work:categories",
             "aristotle:work:physics",
@@ -778,7 +814,7 @@ window.philosophyAtlasData = {
         {
           "id": "aristotle:theme:nature-soul",
           "title": "四因说、自然目的与灵魂论",
-          "guide": "以质料因、形式因、动力因与目的因解释自然生成；主张灵魂是有机身体的现实形式而非寄居肉身的异质实体。",
+          "guide": "以质料因、形式因、动力因与目的因全面解释自然运动（运动是从潜能向现实的实现）；在《论灵魂》中拒绝柏拉图身心二元寄居说，界定灵魂为自然有机身体的第一现实，唯独主动理智（nous poietikos）留下分离不灭之谜。",
           "workIds": [
             "aristotle:work:physics",
             "aristotle:work:de-anima"
@@ -787,7 +823,7 @@ window.philosophyAtlasData = {
         {
           "id": "aristotle:theme:ethics-virtue",
           "title": "幸福（Eudaimonia）与德性中道",
-          "guide": "伦理学不追求抽象的善本身，而追问人的最高实践善——合乎德性的灵魂活动；道德德性是在实践中养成的“中道”品质，需实践智慧指引。",
+          "guide": "批评柏拉图脱离具体实践的普遍善理念，从人的特有理性功能出发论证最高善即灵魂合乎完满德性的现实活动；道德品格由习惯养成而得“中道”，并须与实践智慧（phronesis）双向依托，末卷又探讨沉思至乐与德性生活的张力。",
           "workIds": [
             "aristotle:work:nicomachean-ethics"
           ]
@@ -795,7 +831,7 @@ window.philosophyAtlasData = {
         {
           "id": "aristotle:theme:politics-poetics",
           "title": "人是城邦动物与诗艺净化",
-          "guide": "主张人在城邦共同生活中才能充分实现善；通过比较政体寻求法治与中产稳定的混合宪制，并在《诗学》中为悲剧摹仿与情感净化正名。",
+          "guide": "论证城邦在目的和本性上先于个人与家庭，唯有人类凭言说（logos）辨明善恶正义而成为政治动物；通过比较政体寻求中产稳定的法治“共和政体”（politeia），并在《修辞学》与《诗学》中阐明说服理性与悲剧净化（catharsis）。",
           "workIds": [
             "aristotle:work:politics",
             "aristotle:work:poetics",
@@ -808,13 +844,25 @@ window.philosophyAtlasData = {
           "from": "aristotle:theme:logic-method",
           "to": "aristotle:theme:substance-metaphysics",
           "label": "范畴奠基",
-          "note": "《范畴篇》的主词—谓词分析直接导向《形而上学》对第一实体的追问。"
+          "note": "《范畴篇》对主词与谓述结构的分析直接引出“什么是不依附他物而独立自存的第一实体”。"
+        },
+        {
+          "from": "aristotle:theme:nature-soul",
+          "to": "aristotle:theme:substance-metaphysics",
+          "label": "质形与潜能",
+          "note": "自然生成中质料与形式、潜能与现实的分化，构成《形而上学》Z—Θ 卷实体分析的物理蓝本。"
+        },
+        {
+          "from": "aristotle:theme:substance-metaphysics",
+          "to": "aristotle:theme:ethics-virtue",
+          "label": "本性与功能",
+          "note": "实体形式与目的论把“什么是人的特有功能（ergon）”确立为界定人类幸福的形而上学支点。"
         },
         {
           "from": "aristotle:theme:ethics-virtue",
           "to": "aristotle:theme:politics-poetics",
           "label": "实践延续",
-          "note": "个体幸福与德性养成必须在良善城邦的立法与公共教育中完成。"
+          "note": "《尼各马可伦理学》末章明言个体习惯与德性养成必须依靠良善城邦的立法与公共教育完成。"
         }
       ],
       "works": [
@@ -824,7 +872,8 @@ window.philosophyAtlasData = {
           "aliases": [],
           "year": "前4世纪",
           "maturity": "guided",
-          "description": "划分实体、数量、性质、关系等十范畴，将具体个别事物确立为不依附他物的“第一实体”。",
+          "description": "划分实体、数量、性质、关系等十范畴，把具体个别事物（如“这个苏格拉底”）确立为最根本的“第一实体”，成为中世纪共相问题与拉丁“旧逻辑”的起点。",
+          "edition": "Bekker 1a1–15b33（OCT Minio-Paluello 校本，1949）",
           "source": "https://classics.mit.edu/Aristotle/categories.html",
           "readingNote": null,
           "sections": []
@@ -835,7 +884,8 @@ window.philosophyAtlasData = {
           "aliases": [],
           "year": "前4世纪",
           "maturity": "guided",
-          "description": "系统建立三段论形式逻辑，分析前提格式与有效推理规则。",
+          "description": "人类思想史上首部形式逻辑专著，通过变元符号系统建立直言三段论的格与式，并论证所有有效推理均可化归为第一格完善式。",
+          "edition": "Bekker 24a10–70b38（OCT Ross 校本）",
           "source": "https://classics.mit.edu/Aristotle/prior.html",
           "readingNote": null,
           "sections": []
@@ -846,7 +896,8 @@ window.philosophyAtlasData = {
           "aliases": [],
           "year": "前4世纪",
           "maturity": "guided",
-          "description": "阐明科学证明的结构：真正知识必须从真实、首要、不可证的第一原理经演绎推出。",
+          "description": "阐明严格科学知识（episteme）的公理证明结构：证明前提必须真实、首要、更易知且为结论之原因，而第一原理则通过经验归纳与理智直观（nous）把握。",
+          "edition": "Bekker 71a1–100b17（OCT Ross 校本）",
           "source": "https://classics.mit.edu/Aristotle/posterior.html",
           "readingNote": null,
           "sections": []
@@ -857,8 +908,10 @@ window.philosophyAtlasData = {
           "aliases": [],
           "year": "前4世纪",
           "maturity": "guided",
-          "description": "全面探讨自然运动、四因说、无限、地点、虚空、时间以及回应芝诺悖论的连续统理论。",
+          "description": "阐述内在具有运动静止本原的自然事物理论：建立四因说、澄清偶然与目的、批驳虚空并借助潜无限与连续统理论破解芝诺运动悖论，终以永恒运动推证第一推动者。",
+          "edition": "Bekker 184a10–267b26（OCT Ross 校本，1950）",
           "source": "https://classics.mit.edu/Aristotle/physics.html",
+          "catalog": "https://plato.stanford.edu/entries/aristotle-natphil/",
           "readingNote": null,
           "sections": []
         },
@@ -867,11 +920,107 @@ window.philosophyAtlasData = {
           "title": "论灵魂",
           "aliases": [],
           "year": "前4世纪",
-          "maturity": "guided",
-          "description": "以形式—质料论界定灵魂为生命体的第一现实，依次分析营养、感觉、想象与主动/被动理智。",
+          "maturity": "deep",
+          "description": "跨越生物学、心灵哲学与认识论的奠基之作，将灵魂界定为潜在具有生命之自然有机体的第一现实，逐级剖析营养、感觉、想象与理智活动。",
+          "edition": "Bekker 402a1–435b25（OCT W. D. Ross 校勘本，1956）",
           "source": "https://classics.mit.edu/Aristotle/soul.html",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://plato.stanford.edu/entries/aristotle-psychology/",
+          "readingNote": {
+            "title": "全书导读：质形论灵魂观与主动理智难题",
+            "summary": "《论灵魂》把生命与意识重新植根于有机身体的功能组织之中，却在卷三第 5 章留下千年争论。",
+            "location": "Bekker 402a1–435b25（三卷）",
+            "closeReading": "全书结构极为严谨：卷一检视德谟克利特与柏拉图将灵魂看作“自我运动的微粒或数”的难题；卷二开篇提出灵魂即身体“第一现实”（如同眼睛的视觉能力），继而沿植物（营养生殖）—动物（感觉与欲求）逐层上升；卷三讨论想象与思想，并在 III.4–5 区分可受万物影响的“潜能理智”与永恒无混杂的“主动理智”，引发阿威罗伊“唯一公共理智”与阿奎那“个体灵魂不灭”等绵延中世纪的激烈交锋。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Psychology",
+                "url": "https://plato.stanford.edu/entries/aristotle-psychology/"
+              },
+              {
+                "label": "MIT Classics · On the Soul",
+                "url": "https://classics.mit.edu/Aristotle/soul.html"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "aristotle:work:de-anima:sec:book1-2-def",
+              "kind": "volume",
+              "name": "第一至二卷第2章·灵魂作为有机体的第一现实",
+              "title": "《论灵魂》第一至二卷第2章·灵魂作为有机体的第一现实",
+              "location": "402a1–414a28",
+              "text": "在卷一剖析前人把灵魂当作独立运动实体或身体和谐说的困境后，卷二第 1–2 章借质形论提出经典定义：灵魂是“潜在拥有生命的自然有机身体（soma organikon）的第一现实（entelecheia）”（412a27–b6）。正如切砍之于斧头、视觉之于眼睛，灵魂与身体并非两物强合，而是统一活体的形式与质料面向，故“无需追问灵魂与身体是否为一，正如同无需追问蜡与印痕是否为一”。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/soul.html",
+              "readingNote": {
+                "title": "精读要点：“第一现实”与“有机（organikon）”",
+                "summary": "区分作为能力拥有的“第一现实”与当下正在运用的“第二现实”，一举化解心身分离伪问题。",
+                "location": "412a1–414a28（核心 412a19–413a10）",
+                "closeReading": "注意两个精准概念：1）“第一现实”好比熟睡的几何学家已具备却尚未此刻运思的几何知识，由此界定哪怕睡眠中生命体依然具有灵魂；2）“有机身体”（organikon）在此不仅指有诸多器官，更意指整个身体本身就是灵魂得以发挥生命功能的“工具”。由此推论，灵魂既不是无身体的幽灵，也不等于脱离形式组织的纯粹物理质料——但亚里士多德在 413a4–8 仍谨慎留白：若理智并无专属身体器官，它是否可能分离？",
+                "sources": [
+                  {
+                    "label": "SEP · Aristotle's Psychology §2–3",
+                    "url": "https://plato.stanford.edu/entries/aristotle-psychology/"
+                  },
+                  {
+                    "label": "MIT Classics · On the Soul",
+                    "url": "https://classics.mit.edu/Aristotle/soul.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "aristotle:work:de-anima:sec:book2-sense",
+              "kind": "volume",
+              "name": "第二卷第3至12章·生命层级与感觉“无质料接收形式”",
+              "title": "《论灵魂》第二卷第3至12章·生命层级与感觉“无质料接收形式”",
+              "location": "414a28–424b18",
+              "text": "第 3 章提出灵魂能力呈嵌套序列（营养—感觉—理智，如同三角形含于四边形中）。第 5–12 章系统构建感觉机制理论：感觉是特定感官从潜在可感向现实同化的被动变化，感官自身处于可感性质的“中道”（如眼睛本身无色）；最终在第 12 章给出影响深远的表述：感觉是“接收可感事物的形式而不接收其质料”，犹如蜡块仅承接黄金印章的纹样而不吸收黄金本身（424a17–24）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/soul.html",
+              "readingNote": {
+                "title": "精读要点：形式接收之争（字面物理派 vs 精神认知派）",
+                "summary": "“蜡块印记”比喻究竟意味着眼果冻真的变红，还是一种非物理性的纯粹认知意向化？",
+                "location": "414a28–424b18（核心 II.5 416b32–418a6；II.12 424a17–b18）",
+                "closeReading": "关于 II.12“无质料接收形式”，当代亚里士多德学界（Sorabji 与 Burnyeat 著名争论）分化为两派：物理派认为感官器官发生了物理同化但没有摄入对象质料（眼液呈现颜色比喻的物理状态）；精神派则主张这里并不存在普通物理变红，所谓接收形式纯粹是心灵意向性地“觉察到红”，后来被布伦塔诺与阿奎那发展为“意向性内在存在”（intentional inexistence）。",
+                "sources": [
+                  {
+                    "label": "SEP · Aristotle's Psychology §4–5",
+                    "url": "https://plato.stanford.edu/entries/aristotle-psychology/"
+                  },
+                  {
+                    "label": "MIT Classics · On the Soul",
+                    "url": "https://classics.mit.edu/Aristotle/soul.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "aristotle:work:de-anima:sec:book3-nous",
+              "kind": "volume",
+              "name": "第三卷·想象、主动理智与实践欲求",
+              "title": "《论灵魂》第三卷·想象、主动理智与实践欲求",
+              "location": "424b22–435b25",
+              "text": "卷三依次剖析通感（koine aisthesis）、连接感觉与思维的想象（phantasia，III.3 427a17–429a9），以及核心的理智理论（III.4–5 429a10–430a25）：既然理智能思考一切普遍形式，它自身必定“不与任何身体相混杂”、原本只是纯粹潜能的空白书写板；同时如同光使潜能颜色变为现实可见，亦必存在一个“能制造一切的主动理智”（nous poietikos）——它是分离的、不受影响的、本质即现实且“唯独它是不朽与永恒的”。末段（III.9–11）说明行动由实践理智与欲求（orexis）共同发动。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/soul.html",
+              "readingNote": {
+                "title": "精读要点：III.5 仅十余行的千年悬案",
+                "summary": "主动理智究竟是上帝自身、全人类共有的宇宙分离智体，还是每个人灵魂内部更高的永恒能力？",
+                "location": "424b22–435b25（重点 III.4–5 429a10–430a25）",
+                "closeReading": "430a10–25 短短十余行引发了古典与中世纪最长久的诠释冲突：1）亚历山大·阿弗罗狄西亚将其等同于《形而上学》Λ 卷的神圣第一原因；2）法拉比、阿维森纳视之为管辖月下界的第十分离智体，阿威罗伊更激进主张甚至连被动理智也全人类唯一共享；3）阿奎那在《论理智的统一性》中反驳阿威罗伊，坚持每个个体灵魂自身就拥有能抽象普遍共相的主动理智之光，从而捍卫个人思考责任与不朽。",
+                "sources": [
+                  {
+                    "label": "SEP · Aristotle's Psychology §7",
+                    "url": "https://plato.stanford.edu/entries/aristotle-psychology/"
+                  },
+                  {
+                    "label": "MIT Classics · On the Soul",
+                    "url": "https://classics.mit.edu/Aristotle/soul.html"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "aristotle:work:metaphysics",
@@ -879,50 +1028,156 @@ window.philosophyAtlasData = {
           "aliases": [],
           "year": "前4世纪",
           "maturity": "deep",
-          "description": "西方第一哲学的奠基经典，系统探讨“作为存在的存在”、矛盾律、实体、质料形式、潜能现实与神圣不动推动者。",
-          "edition": "Bekker 标准页码（980a–1093b）",
+          "description": "西方“第一哲学”的奠基巨著，汇编十四卷关于“作为存在的存在”、非矛盾律、实体（ousia）、质料与形式、潜能与现实及最高不动推动者的根本追问。",
+          "edition": "Bekker 980a21–1093b29（OCT Werner Jaeger 校勘本，1957）",
           "source": "https://classics.mit.edu/Aristotle/metaphysics.html",
-          "readingNote": null,
+          "catalog": "https://plato.stanford.edu/entries/aristotle-metaphysics/",
+          "readingNote": {
+            "title": "全书导读：核心十四卷的结构与“实体转向”",
+            "summary": "《形而上学》意指“在物理学之后编排的著作”，核心围绕“什么才是根本意义上的实体”以及“最高超感性本原为何”展开。",
+            "location": "Bekker 980a21–1093b29（Α 至 Ν 共十四卷）",
+            "closeReading": "注意本书并非一次性写就的单一系统论文，而是由核心哲学群组编纂而成：Α—Ε 卷奠定探究第一原因与“存在之为存在”的学科边界与核心疑难（aporiai）；中坚卷 Ζ—Η—Θ（7–9 卷）构成全书本体论心脏，借形式质料与潜能现实重新界定感性复合实体的核心即内在形式；Λ 卷独立上升至永恒不动的神圣推动者；而 Μ—Ν 卷则集中清算柏拉图学园的数论与分离理念论。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Metaphysics",
+                "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+              },
+              {
+                "label": "MIT Classics · Metaphysics",
+                "url": "https://classics.mit.edu/Aristotle/metaphysics.html"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "aristotle:work:metaphysics:sec:alpha",
               "kind": "volume",
-              "name": "第一卷（Α）·智慧与四因史",
-              "title": "《形而上学》第一卷（Α）·智慧与四因史",
-              "location": "980a–993a",
-              "text": "从“求知是人的本性”出发梳理前苏格拉底至柏拉图的原因学说，将哲学确立为探求第一原因的最高智慧，并批判理念论无法解释运动。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第一卷（Α）·智慧、四因史与理念论批判",
+              "title": "《形而上学》第一卷（Α）·智慧、四因史与理念论批判",
+              "location": "980a21–993a27（A.9 990a33–993a10）",
+              "text": "以名言“求知是所有人的本性”（980a21）开篇，勾勒由感觉、记忆、经验到技艺与纯粹理论智慧的认识阶梯，将“智慧”界定为追寻第一原因与本原的最高科学。随后系统回溯泰勒斯以降前苏格拉底至柏拉图的原因学说（首次形成哲学史叙事，983a–988b），并在第 9 章（990a33–993a10）犀利抨击柏拉图分离理念论：理念徒然使事物数目翻倍，借“第三人论证”陷入无限回归，且既无法解释感性世界运动变化，也无助于认识此处具体事物。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/metaphysics.html",
+              "readingNote": {
+                "title": "精读要点：自由科学之起源与 A.9 批评柏拉图",
+                "summary": "哲学始于摆脱生活急需后的“惊异”（thaumazein），而批评师说则瞄准形式与具体的分离。",
+                "location": "980a21–993a27（核心 A.1–2；A.9 990a33–993a10）",
+                "closeReading": "亚里士多德批判前人并非否定其贡献，而是检验“四因说”是否已穷尽所有哲学解释类型（他认为前人皆未超出四因，只是含糊其辞）。针对柏拉图 A.9 的批评核心极精准：把共相“马本身”抽离到感性马匹之外当作独立实体，既不提供动力因（静态理念怎能引起生成变化？），又把“分有”留成空洞诗意隐喻。这就迫使亚里士多德自己必须建构一种“内在形式即实体”的替代方案。",
+                "sources": [
+                  {
+                    "label": "SEP · Aristotle's Metaphysics §1–3",
+                    "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+                  },
+                  {
+                    "label": "MIT Classics · Metaphysics Book I",
+                    "url": "https://classics.mit.edu/Aristotle/metaphysics.html"
+                  }
+                ]
+              }
             },
             {
               "id": "aristotle:work:metaphysics:sec:gamma",
               "kind": "volume",
-              "name": "第四卷（Γ）·存在之为存在与矛盾律",
-              "title": "《形而上学》第四卷（Γ）·存在之为存在与矛盾律",
-              "location": "1003a–1012b",
-              "text": "确立第一哲学的研究对象是“作为存在的存在”，阐明存在围绕实体展开的焦点意义，并以反驳式论证捍卫非矛盾律为最确定原理。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第四卷（Γ）·存在之为存在与非矛盾律",
+              "title": "《形而上学》第四卷（Γ）·存在之为存在与非矛盾律",
+              "location": "1003a21–1012b31",
+              "text": "宣布有一门研究“作为存在的存在”（to on he on）及其自身固有属性的科学，区别于仅切割某一领域的各门特殊科学（1003a21–32）。为化解“存在并非单一属”的难题，亚里士多德提出“焦点意义”（pros hen homonymy）：如“健康”一词虽用于饮食、面色与身体却皆围绕有机体健康而言，存在的多重含义亦皆以“实体”（ousia）为核心参照（1003a33–b19）。第 3–8 章转而保卫一切思想与存在最确定公理——非矛盾律（同一事物不能同时在同一方面既属于又不属于同一事物，1005b19–20），采用“反驳式辩护”（elenchos）逼迫否认者只要开口意指某个确定词义即已默认该律成立。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/metaphysics.html",
+              "readingNote": {
+                "title": "精读要点：焦点意义（Pros Hen）与超越性辩护",
+                "summary": "凭焦点意义在“单义存在”与“纯粹歧义”之间开辟第三条路，并用言语条件反证非矛盾律。",
+                "location": "1003a21–1012b31（Γ.1–2 1003a21–1005a18；Γ.3–4 1005a19–1009a5）",
+                "closeReading": "因为最基本原理本身无法再由更高前提演绎证明，Γ.4 的论证极具启发性：你不能要求非矛盾律的否定者先承认前提，只需请他说出一个有确定意义的词（如“人”）。一旦“人”意指某种确定含义（比如两足动物）而非同时什么都是又什么都不是，他就已承认“意指 X 就排除了非 X”——任何彻底拒斥非矛盾律的人将失去说话与思想能力，形同植物。",
+                "sources": [
+                  {
+                    "label": "SEP · Aristotle's Metaphysics §4–6",
+                    "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+                  },
+                  {
+                    "label": "MIT Classics · Metaphysics Book IV",
+                    "url": "https://classics.mit.edu/Aristotle/metaphysics.html"
+                  }
+                ]
+              }
             },
             {
               "id": "aristotle:work:metaphysics:sec:zeta",
               "kind": "volume",
               "name": "第七卷（Ζ）·实体与本质追问",
               "title": "《形而上学》第七卷（Ζ）·实体与本质追问",
-              "location": "1028a–1041b",
-              "text": "形而上学核心卷：依次检验基质、本质、共相与属，最终确立形式作为具体事物成为其所是的根本实体原因。",
-              "editorialPassage": false,
-              "readingNote": null
+              "location": "1028a10–1041b33",
+              "text": "全书最幽微艰深的中央卷，明确“自古及今永远追问的问题——什么是存在，其实就是什么是实体”（1028b2–4）。亚里士多德依次检验四位“实体候选者”：基质（Z.3 排除无定形的纯质料，因它缺乏“这一个”的独立确定性）、本质（to ti en einai，Z.4–12 证明只有实体有严格定义而其本质即其自身）、共相（Z.13–16 断然否定普遍共相能做任何事物的实体，彻底切断柏拉图路径）与属；最终在 Z.17 转换视角，将实体确立为使某堆质料构成这个统一体（如这栋房屋或这个人）的根本原因——即内在“形式”（eidos）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/metaphysics.html",
+              "readingNote": {
+                "title": "精读要点：《范畴篇》个体 vs Z 卷“形式即第一实体”",
+                "summary": "Z 卷要解决一个极棘手的三难张力：实体须既是“这一个”（个体可分离），又是定义与科学之对象（形式/普遍），却又绝不能把共相变成实体。",
+                "location": "1028a10–1041b33（Z.1 1028a10–b7；Z.3 1028b33–1029b12；Z.13 1038b1–1039a23；Z.17 1041a6–b33）",
+                "closeReading": "学者长期争论《范畴篇》（具体个人“苏格拉底”是第一实体）与 Z 卷（“形式/灵魂”是第一实体，1032b1–2、1037a5–7）之间究竟是体系断裂还是解释深化：在 Z.17 看来，问“为何这些砖瓦是房屋”或“为何这堆肉骨是人”，追问的是结构性原因而非新增加的一块材料；形式不是脱离个体的普遍共相，而是使该复合个体得以现实存在的组织原因。关于 Z 卷“形式”究竟是“个体形式”还是“物种共有形式”，仍是当代古代哲学最核心的辩论之一。",
+                "sources": [
+                  {
+                    "label": "SEP · Aristotle's Metaphysics §7–10",
+                    "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+                  },
+                  {
+                    "label": "MIT Classics · Metaphysics Book VII",
+                    "url": "https://classics.mit.edu/Aristotle/metaphysics.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "aristotle:work:metaphysics:sec:theta",
+              "kind": "volume",
+              "name": "第九卷（Θ）·潜能、现实与现实性优先",
+              "title": "《形而上学》第九卷（Θ）·潜能、现实与现实性优先",
+              "location": "1045b27–1052a11",
+              "text": "承接 Η 卷“质料即潜能、形式即现实”以解决复合实体统一性问题，Θ 卷系统辨析能动与被动潜能（dynamis）、非理性能力与可朝相反方向运用的理性能力（Θ.1–5）、超越单纯未完成运动（kinesis）而每时每刻皆已包含自身目的的完满“现实活动”（energeia，如看见、思想、幸福生活，Θ.6），并在 Θ.8 论证重大的形而上学原理：现实性在定义、时间（就物种而非单一个体而言）尤其是实体本质与永恒性上绝对优先于潜能（1049b4–1051a3）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/metaphysics.html",
+              "readingNote": {
+                "title": "精读要点：运动（Kinesis）与现实活动（Energeia）之别",
+                "summary": "“现实绝对优先于潜能”为宇宙必须以纯现实本原而非原始混沌质料为开端奠定铁律。",
+                "location": "1045b27–1052a11（Θ.6 1048a25–b36；Θ.8 1049b4–1051a3）",
+                "closeReading": "Θ.6 的语法时态检验极富洞见：建房子或减肥等“运动”朝着外在终点行进，当它正在被建造时尚未建成；而“看见”“思索”或“活得好”等“现实活动”自身就是目的，只要你此刻正在看或正在思想，你就“同时已经看过且正在看着、已经思想且正在思想着”。Θ.8 据此否定了认为“宇宙先有一团纯潜能混沌然后才生成现实秩序”的早期自然哲学：纯潜能永无可能自己推动自己成为现实，必然已经存在某种永恒现实之物。",
+                "sources": [
+                  {
+                    "label": "SEP · Aristotle's Metaphysics §11",
+                    "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+                  },
+                  {
+                    "label": "MIT Classics · Metaphysics Book IX",
+                    "url": "https://classics.mit.edu/Aristotle/metaphysics.html"
+                  }
+                ]
+              }
             },
             {
               "id": "aristotle:work:metaphysics:sec:lambda",
               "kind": "volume",
               "name": "第十二卷（Λ）·永恒运动与不动的推动者",
               "title": "《形而上学》第十二卷（Λ）·永恒运动与不动的推动者",
-              "location": "1069a–1076a",
-              "text": "论证宇宙永恒运动要求一个纯现实、无质料的终极本原——“思想自身的思想”，作为目的因吸引天体运转。",
-              "editorialPassage": false,
-              "readingNote": null
+              "location": "1069a18–1076a4（Λ.6–10 1071b3–1076a4）",
+              "text": "Λ 卷以三分实体总览全书：可毁灭的感性实体、永恒不变的感性实体（天体）以及非感性的永恒不变实体。第 6–10 章由“运动与时间绝不可能有起点或终点”出发推证：若一切本原都包含潜能，永恒运动就可能中断，故必有本质即纯现实、绝无质料的第一本原——“不动的推动者”（1071b3–1072a26）。它不是用推挤方式施力，而是“如同被爱慕者一样”作为最终目的因引发第一恒星天的永恒圆周运动（1072b3–4）；它永恒处于沉思幸福之中，其生命活动即以最高最善的对象——“思想自身的思想”（noesis noeseos，1074b34）——为内容。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/metaphysics.html",
+              "readingNote": {
+                "title": "精读要点：何为“思想自身的思想”与目的因牵引",
+                "summary": "亚里士多德的神明不从无中创世，也不操心世间琐事，而是作为完满现实的善吸引宇宙仿效其永恒秩序。",
+                "location": "1069a18–1076a4（重点 Λ.6–9 1071b3–1075a10）",
+                "closeReading": "Λ 卷把物理天文学与神学紧密扣合（Λ.8 甚至依据欧多克索斯天球层数推算 47 或 55 个天球各自对应一个不动推动者，但居首者为一）。这里的关键张力在于：第一推动者既然“如被爱者那样引起运动”，它自己既不认知变动不居的卑微个体（否则思维将因思及低劣事物而贬损自身，1074b25–35），也不具有意志与创世计划——后世普罗提诺反击此神明仍保留“思者与被思者”之微弱二重性，阿维森纳、迈蒙尼德与阿奎那则费尽心血将这位冷峻的自思理智改造为能认知万物的创造主。",
+                "sources": [
+                  {
+                    "label": "SEP · Aristotle's Metaphysics §12",
+                    "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+                  },
+                  {
+                    "label": "MIT Classics · Metaphysics Book XII",
+                    "url": "https://classics.mit.edu/Aristotle/metaphysics.html"
+                  }
+                ]
+              }
             }
           ]
         },
@@ -932,50 +1187,130 @@ window.philosophyAtlasData = {
           "aliases": [],
           "year": "前4世纪",
           "maturity": "deep",
-          "description": "西方德性伦理学的最高典范，系统论述幸福、习惯养成、中道、自愿选择、实践智慧、友爱与沉思生活。",
-          "edition": "Bekker 标准页码（1094a–1181b）",
+          "description": "西方德性伦理学的巅峰经典，十卷系统阐发人类最高善（幸福 eudaimonia）、习惯养成、相对中道、自愿选择（prohairesis）、实践智慧、自制与不能自制、友爱及理性沉思。",
+          "edition": "Bekker 1094a1–1181b23（OCT Ingram Bywater 校勘本，1894）",
           "source": "https://classics.mit.edu/Aristotle/nicomachaen.html",
-          "readingNote": null,
+          "catalog": "https://plato.stanford.edu/entries/aristotle-ethics/",
+          "readingNote": {
+            "title": "全书导读：实践科学限度与“包容论 vs 理智主义”之争",
+            "summary": "伦理学不是求取如几何学般精确的抽象规则，而是帮助本就立志良善的公民在变动情境中活出完满幸福（eudaimonia）。",
+            "location": "Bekker 1094a1–1181b23（十卷）",
+            "closeReading": "研读本书须把握两条贯穿全篇的方法与张力：其一，方法上“只求合乎题材本性的精确度”（I.3 1094b11–27），因为善与高尚之事充满实践变异；其二，学界持久围绕“幸福究竟是什么”展开争论——究竟是涵盖所有德性、友爱与适度外在条件的“包容性完满生活”（卷一与卷六指向），还是以理论沉思（theoria）为压倒性核心的“单一主导善”（卷十第 7–8 章的激进推高）。末章（X.9）明确把伦理学移交给《政治学》立法探究。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Ethics",
+                "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+              },
+              {
+                "label": "MIT Classics · Nicomachean Ethics",
+                "url": "https://classics.mit.edu/Aristotle/nicomachaen.html"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "aristotle:work:nicomachean-ethics:sec:book1",
               "kind": "volume",
-              "name": "第一卷·人类功能与幸福",
-              "title": "《尼各马可伦理学》第一卷·人类功能与幸福",
-              "location": "1094a–1103a",
-              "text": "指出一切行动皆趋向某种善，最高善是自足的幸福（eudaimonia），即灵魂在完整一生中合乎德性的现实活动。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第一卷·人类功能论证与幸福",
+              "title": "《尼各马可伦理学》第一卷·人类功能论证与幸福",
+              "location": "1094a1–1103a10（I.7 1097b22–1098a20）",
+              "text": "开篇指出一切技艺与行动皆趋向某种善，而“政治学”统摄诸善以追求最高目的——自足且终极的“幸福”（eudaimonia，既非放纵享乐，亦非受制于他人的荣誉或仅充当手段的财富）。I.6 驳斥柏拉图抽象“善本身”（“吾爱吾师，尤爱真理”，1096a11–17）；随后 I.7 提出著名的“功能论证”（ergon argument）：正如琴师之善在于把琴弹好，人特有的功能不是与植物共享的营养生长或与动物共享的感觉，而是“灵魂合乎理性逻各斯的现实活动”，故人的幸福即“在完满的一生中灵魂合乎完满德性的现实活动”（1098a16–18）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/nicomachaen.html",
+              "readingNote": {
+                "title": "精读要点：I.7 功能论证与道德运气",
+                "summary": "幸福不是短暂愉悦或被动状态，而是一生持续的卓越活动，且仍需要适度外在条件配合。",
+                "location": "1094a1–1103a10（I.6 1096a11–b35；I.7 1097b22–1098a20；I.9–11）",
+                "closeReading": "注意“功能论证”的两层深意：首先，它把“幸福”（eudaimonia，更近于“繁荣卓越地活着”）从纯主观感受拉回对人之为人的内在潜能实现；其次，I.8–11 坦诚承认人不是完全免疫于际遇的神明——若遭遇普里阿摩斯式的毁灭性灾难，即便高贵德性也难言“极乐”（makarios），但真正有德者绝不会因此沦为卑劣之人，这在后世引发“亚里士多德如何对待道德运气”的广泛探讨。",
+                "sources": [
+                  {
+                    "label": "SEP · Aristotle's Ethics §2–3",
+                    "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+                  },
+                  {
+                    "label": "MIT Classics · Nicomachean Ethics Book I",
+                    "url": "https://classics.mit.edu/Aristotle/nicomachaen.html"
+                  }
+                ]
+              }
             },
             {
               "id": "aristotle:work:nicomachean-ethics:sec:book2-3",
               "kind": "volume",
-              "name": "第二至三卷·习惯、中道与选择",
+              "name": "第二至三卷·习惯、中道与选择责任",
               "title": "《尼各马可伦理学》第二至三卷·习惯、中道与选择",
-              "location": "1103a–1119b",
-              "text": "区分理智德性与道德德性，提出德性处于过度与不及之间的“相对中道”，并剖析自愿行为、慎思与责任。",
-              "editorialPassage": false,
-              "readingNote": null
+              "location": "1103a14–1119b18（II.6 1106a14–1107a27；III.1–5）",
+              "text": "卷二区分借教导获得的理智德性与通过习惯实践养成的道德德性（“我们做正义的事而成为正义之人”，1103b1–2）。II.6 界定道德德性是一种关乎选择的品质（hexis），处于“相对于我们的中道”（meson pros hemas）——既非机械算术中点，也非庸俗折中，而是随时间、对象、动机与方式而由实践智慧精准把握的恰当顶点（如勇敢居于鲁莽与怯懦之间，而奸淫、谋杀本身即属恶行，无所谓“中道”）。卷三第 1–5 章精细分析强迫、无知与自愿行为，并把品格责任锚定在经过审慎考虑（bouleusis）的“选择”（prohairesis）之中。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/nicomachaen.html",
+              "readingNote": {
+                "title": "精读要点：“相对于我们的中道”与品格责任",
+                "summary": "中道并非平庸折中，而是从价值维度看居于顶峰；选择只关乎“可控达成目的之手段”。",
+                "location": "1103a14–1119b18（II.1–6；III.1–5 1109b30–1115a3）",
+                "closeReading": "理解“中道”必须防避两大误解：1）量的方面它是中道，但就至善与合宜而言它却是“极端顶点”（1107a6–8），例如运动员米罗所需的食量远高于常人；2）中道绝不适用于本质为恶的事物（“不能讲适度地通奸”）。在卷三的意志理论中，亚里士多德针对苏格拉底“无人明知为恶而行恶”铺平道路：恶行同样出于自愿选择，因为人虽不能直接选定最后呈现出的品格直观，却对当初放纵养成的习惯负有共同责任（1114a–b）。",
+                "sources": [
+                  {
+                    "label": "SEP · Aristotle's Ethics §4–5",
+                    "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+                  },
+                  {
+                    "label": "MIT Classics · Nicomachean Ethics Books II–III",
+                    "url": "https://classics.mit.edu/Aristotle/nicomachaen.html"
+                  }
+                ]
+              }
             },
             {
               "id": "aristotle:work:nicomachean-ethics:sec:book6",
               "kind": "volume",
-              "name": "第六卷·实践智慧（Phronesis）",
+              "name": "第六卷·实践智慧（Phronesis）与德性统一",
               "title": "《尼各马可伦理学》第六卷·实践智慧（Phronesis）",
-              "location": "1138b–1145a",
-              "text": "阐明技术、科学、实践智慧、理智与理论智慧五种理智德性，论证道德德性离不开在具体处境中善作判断的实践智慧。",
-              "editorialPassage": false,
-              "readingNote": null
+              "location": "1138b18–1145a11",
+              "text": "为回答“何谓划定中道的正确逻各斯（orthos logos）”，卷六划出灵魂追求真理的五种理智德性：技术（techne，制作可变之物）、科学（episteme，证明不变必然之物）、实践智慧（phronesis，审慎筹划有益于整体良善生活的可变行动）、理智直观（nous，把握不可证明的第一原则）与理论智慧（sophia = nous + episteme）。第 12–13 章确立道德德性与实践智慧的双向循环：道德德性确保人持守正确目的（使人不至沦为仅善算计的“机灵”），实践智慧则保证通往善目的的具体道路正确；故有实践智慧者必兼有全套道德德性（德性统一论）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/nicomachaen.html",
+              "readingNote": {
+                "title": "精读要点：制作（Poiesis）vs 实践（Praxis）与智慧双分",
+                "summary": "哲学史上首次严格把“求真的理论智慧”与“善作伦理政治判断的实践智慧”分立出来。",
+                "location": "1138b18–1145a11（VI.3–7；VI.12–13 1143b18–1145a11）",
+                "closeReading": "第六卷包含三大枢纽洞见：1）区分制作与实践（VI.4–5）：工艺（如造船）的善在产品自身且可允许故意犯错测试手艺，但伦理行动（praxis）本身就是目的；2）批评柏拉图式理智主义只谈抽象“理性知识”，指出如阿那克萨戈拉等“有智慧却缺实践明智”的学者并不天然善于治理人事（1141b3–8）；3）但第六卷末（1145a6–11）又明言实践智慧“并非凌驾于理论智慧之上”，而像管家侍奉主人一样为人的静观自由准备条件，悄悄埋下第十卷高扬沉思的伏笔。",
+                "sources": [
+                  {
+                    "label": "SEP · Aristotle's Ethics §6",
+                    "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+                  },
+                  {
+                    "label": "MIT Classics · Nicomachean Ethics Book VI",
+                    "url": "https://classics.mit.edu/Aristotle/nicomachaen.html"
+                  }
+                ]
+              }
             },
             {
               "id": "aristotle:work:nicomachean-ethics:sec:book8-10",
               "kind": "volume",
-              "name": "第八至十卷·友爱、快乐与沉思",
-              "title": "《尼各马可伦理学》第八至十卷·友爱、快乐与沉思",
-              "location": "1155a–1181b",
-              "text": "划分实用、快乐与德性三种友爱，并在末卷将神圣的理性沉思确立为最高幸福形态，同时指向立法与政治学。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第八至十卷·友爱、沉思生活与转向政治学",
+              "title": "《尼各马可伦理学》第八至十卷·友爱、沉思生活与转向政治学",
+              "location": "1155a3–1181b23（X.6–9 1176a30–1181b23）",
+              "text": "占全书五分之一篇幅的卷八至卷九系统解剖“友爱”（philia）：依次划分实用友爱、快乐友爱与立足彼此品格相善相知的“完满德性友爱”（“朋友是另一个自己”，1166a31–32），并强调政体亦须由公民友爱维系。第十卷第 1–5 章重启快乐论（视快乐为伴随完美现实活动自然圆成之花），随后第 6–8 章将完全自足、无须外在对象、最接近神圣活动的理论沉思（theoria）推尊为“第一等幸福”，而把公民实践德性生活称为“第二等幸福”（1178a9）；末章（X.9）转回立法必要性，直接衔接入《政治学》。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/nicomachaen.html",
+              "readingNote": {
+                "title": "精读要点：自私还是共同善？第一等与第二等幸福的张力",
+                "summary": "第十卷突如其来的沉思礼赞与前九卷公民德性画卷构成西方伦理史上最著名的结构张力。",
+                "location": "1155a3–1181b23（VIII.1–4；IX.8–9；X.6–9）",
+                "closeReading": "读完卷八–十须留意两重精妙处理：首先在 IX.8 关于“高尚的自爱者”的辩护中，亚里士多德消解了“利己与利他”的僵化对立——真正的自爱者珍视自己高贵的理性部分，故甘愿把财富让与朋友而把高尚行动留给自己；其次在 X.7–8 中，亚里士多德之所以说沉思比政治与战争更幸福，是因为它最具“闲暇性”与“自足性”，然而“就人是人且必须与他人共处而言，他仍会选择按德性行事”（1178b5–7），这又在末章（X.9）自然重归集体立法教育。",
+                "sources": [
+                  {
+                    "label": "SEP · Aristotle's Ethics §7–9",
+                    "url": "https://plato.stanford.edu/entries/aristotle-ethics/"
+                  },
+                  {
+                    "label": "MIT Classics · Nicomachean Ethics Books VIII–X",
+                    "url": "https://classics.mit.edu/Aristotle/nicomachaen.html"
+                  }
+                ]
+              }
             }
           ]
         },
@@ -984,11 +1319,133 @@ window.philosophyAtlasData = {
           "title": "政治学",
           "aliases": [],
           "year": "前4世纪",
-          "maturity": "guided",
-          "description": "提出“人天生是政治动物”，比较君主、贵族、共和及其变态政体，探讨公民资格、法治、奴隶制争议与城邦教育。",
+          "maturity": "deep",
+          "description": "古典城邦政治科学的集大成著作，系统探讨政治共同体的自然本原、公民资格、六种政体分类、法治权威、中产稳定宪制与理想城邦公共教育。",
+          "edition": "Bekker 1252a1–1342b34（OCT W. D. Ross 校勘本，1957）",
           "source": "https://classics.mit.edu/Aristotle/politics.html",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://plato.stanford.edu/entries/aristotle-politics/",
+          "readingNote": {
+            "title": "全书导读：经验政体比较与“善好生活”的共同体",
+            "summary": "《政治学》把城邦界定为“为了活得好（eu zen）”的最高人类共同体，在“理想城邦构想”与“现实宪制稳定性”之间展开双重视野。",
+            "location": "Bekker 1252a1–1342b34（八卷）",
+            "closeReading": "各卷逻辑常被分作三大部分阅读：卷一至卷三建构一般政治学原理（自然政治性、家政区别于公域、批驳《理想国》、界定公民与六大政体）；卷四至卷六是极具经验色彩的比较宪制病理学（如何在贫富冲突中借广泛中产阶层建立稳定的“混合共和政体 politeia”，以及党争内讧 stasis 之防备）；卷七至卷八则重返理想城邦的地理规模、人口节度、闲暇与音乐教育蓝图。",
+            "sources": [
+              {
+                "label": "SEP · Aristotle's Politics",
+                "url": "https://plato.stanford.edu/entries/aristotle-politics/"
+              },
+              {
+                "label": "MIT Classics · Politics",
+                "url": "https://classics.mit.edu/Aristotle/politics.html"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "aristotle:work:politics:sec:book1",
+              "kind": "volume",
+              "name": "第一卷·人是城邦动物与家政、奴隶制争议",
+              "title": "《政治学》第一卷·人是城邦动物与家政、奴隶制争议",
+              "location": "1252a1–1260b24",
+              "text": "从家庭、村落向自足的城邦自然演进出发，宣告城邦乃出于自然存在且目的上先于个人，“人天生是城邦动物”（zoon politikon，1253a2–3）——唯有拥有言说能力（logos）以辨析利害、善恶与正义的人，方能在政治共治中成其为人，离群独处者非兽即神。随即严厉区隔主人治家与自由平等公民之间的城邦政治统治，但又在第 4–7 章为“自然奴隶制”辩护，声称某些缺乏自主审慎能力者受理性主人支配乃对其有益。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/politics.html",
+              "readingNote": {
+                "title": "精读要点：言说（Logos）城邦论与自然奴隶的自相矛盾",
+                "summary": "卷一既奠定了古典公民政治（自由和平等者轮流治理）的崇高准则，又暴露了为奴隶制辩护的内在逻辑裂缝。",
+                "location": "1252a1–1260b24（I.2 1252a24–1253a39；I.4–7 1253b23–1255b40）",
+                "closeReading": "注意两个后世反复回响的重点：1）阿伦特在《人的境况》中直接重拾卷一的二重区分——城邦自由公共生活（polis）必须建立在解决维持生存必需品的家庭经济（oikos）之上，二者绝不能混为一谈；2）亚里士多德本人其实意识到了“希腊人绝非天生该被奴役”的现实冲突，他自己给出的自然奴隶判准（彻底欠缺独立筹划理智、只能用体力理解他人指令）几乎在任何现实奴隶（往往因战争俘获）身上都不成立，暴露出制度辩护的内在破产。",
+                "sources": [
+                  {
+                    "label": "SEP · Aristotle's Politics §1–3",
+                    "url": "https://plato.stanford.edu/entries/aristotle-politics/"
+                  },
+                  {
+                    "label": "MIT Classics · Politics Book I",
+                    "url": "https://classics.mit.edu/Aristotle/politics.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "aristotle:work:politics:sec:book2-3",
+              "kind": "volume",
+              "name": "第二至三卷·批驳《理想国》、公民与六大政体",
+              "title": "《政治学》第二至三卷·批驳《理想国》、公民与六大政体",
+              "location": "1260b27–1288b6",
+              "text": "卷二批评柏拉图《理想国》的“公妻公产”妄图把城邦强行划归单调“一体”，指出过度统一反会毁灭多元互补的城邦本性，且“所有人共同拥有之物最无人爱惜”（1261b33–35）。卷三围绕政体核心问题展开：界定“公民”乃有权参与法庭裁决与官职议事之人（1275a22–24）；依“统治人数”与“服务共同善还是私利”划分三种正宗政体（君主、贵族、共和 politeia）与三种变态政体（僭主、寡头、平民制，1279a22–b10）；在分析民主（以人数平等求权）与寡头（以财富优劣求权）的分配正义之争后，着力论证“法治优于人治”以及众人集合的集体判断智慧（1281a40–1287b）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/politics.html",
+              "readingNote": {
+                "title": "精读要点：私有与共用之别、公民定义与法治尊严",
+                "summary": "批判柏拉图过度合一而倡导“财产私有、使用公有”，并将法治誉为“没有欲望的纯粹理性”。",
+                "location": "1260b27–1288b6（II.1–5；III.1–16，重点 1275a、1279a–1282b、1287a）",
+                "closeReading": "卷二批判《理想国》的洞见极其深刻：城邦本质上是“多”，而非一个放大个人；若取消私有财产与亲属血缘，反而连慷慨施与节制这些德性本身的依托也一并取消（1263b5–14）。卷三第 11 章则给出了政治思想史上最早的“群体智慧聚集论”之一：普通大众单个来看或许不及少数贤能，但合在一处“犹如众人凑份举行的盛宴往往胜过一人独办”（1281b2–3），尽管全卷末尾仍留出绝对卓越德性君主（pambasileia）的理论例外。",
+                "sources": [
+                  {
+                    "label": "SEP · Aristotle's Politics §4–5",
+                    "url": "https://plato.stanford.edu/entries/aristotle-politics/"
+                  },
+                  {
+                    "label": "MIT Classics · Politics Books II–III",
+                    "url": "https://classics.mit.edu/Aristotle/politics.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "aristotle:work:politics:sec:book4-6",
+              "kind": "volume",
+              "name": "第四至六卷·现实混合宪制（Politeia）与防党争",
+              "title": "《政治学》第四至六卷·现实混合宪制（Politeia）与防党争",
+              "location": "1288b10–1323a10（IV.11 1295a25–1296b12）",
+              "text": "政治科学不仅要构思最好理想，更要能救助和改良大多城邦切实可行的现实宪制（1288b–1289a）。为此，卷四聚焦大多数城邦可企及的最佳政体——巧妙融合寡头（选举/财产制）与平民（多数/抽签制）要素的混合“共和政体”（politeia），并在 IV.11 论证拥有庞大中产阶层（hoi mesoi）的国家最安定可靠，因中产既不贪图他人财产也不招致赤贫嫉妒，最容易顺从理性（1295a25–1296b12）。卷五、六系统调查各政体因“对不平等或平等的错误正义理解”爆发党争叛乱（stasis）的因果机制与稳定策略。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/politics.html",
+              "readingNote": {
+                "title": "精读要点：混合政体与中产阶级社会学",
+                "summary": "将伦理学的“中道”原则移入社会阶级结构分析，开西方混合宪政与宪制均衡先河。",
+                "location": "1288b10–1323a10（核心 IV.8–11 1293b31–1296b12；V.1–4）",
+                "closeReading": "第四卷 IV.11 把“黄金中道”直接社会化为政治稳定定理：当少数富豪与大量赤贫者直接对峙时，城邦不再是自由人共同体，而变成“主人与奴隶的仇视阵营”（1295b21–23）；唯有规模足够厚实、能在两极间担当仲裁者的中产阶层能防止派系夺权和暴政轮回。这一混合政体架构后来深刻影响波利比乌斯、西塞罗《论共和国》乃至近代孟德斯鸠的均衡宪政论。",
+                "sources": [
+                  {
+                    "label": "SEP · Aristotle's Politics §6–7",
+                    "url": "https://plato.stanford.edu/entries/aristotle-politics/"
+                  },
+                  {
+                    "label": "MIT Classics · Politics Books IV–VI",
+                    "url": "https://classics.mit.edu/Aristotle/politics.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "aristotle:work:politics:sec:book7-8",
+              "kind": "volume",
+              "name": "第七至八卷·理想城邦、闲暇与公共教育",
+              "title": "《政治学》第七至八卷·理想城邦、闲暇与公共教育",
+              "location": "1323a14–1342b34",
+              "text": "卷七回归“最值得向往的理想政制”追问：个体幸福与城邦幸福本质同一，最优城邦绝不以对外军事征服为目的（批评斯巴达尚武体制），而以培养公民在高尚“闲暇”（schole）中践行德性与哲学智慧为终极追求，一切劳役与生计则分配给非公民阶层（1323a14–1330a）。据此设计适宜的人口限度（全体公民彼此熟识）、领土规划及优生婚龄；未竟的卷八转入儿童“公共教育”（paideia），强调教育绝不可听任私人任意而须由城邦立法统筹，重点讨论体操、识字、绘画与陶冶性情的音乐教育（1337a11–1342b34）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/politics.html",
+              "readingNote": {
+                "title": "精读要点：战争服从和平、劳作服从闲暇（Schole）",
+                "summary": "最高公共政治的目的不是扩张与增殖，而是护佑全体公民在和平闲暇中涵养德性与沉思。",
+                "location": "1323a14–1342b34（VII.1–3；VII.14–15；VIII.1–7）",
+                "closeReading": "理解卷七–八的关键在于区分“闲暇”（schole，英文 school 即源于此）与“消遣/休息”（paidia）：劳作是为了换取和平，和平与消遣则服务于自由人从事哲学思考、政治友爱与艺术审美的高贵闲暇。亚里士多德甚至在政治上也容留这一哲学出口（1325b16–23）：虽然城邦需要公共行动，但单纯内心思辨活动本身亦是最高意义上的“实践”（praxis），与自身之内完成目的。",
+                "sources": [
+                  {
+                    "label": "SEP · Aristotle's Politics §8",
+                    "url": "https://plato.stanford.edu/entries/aristotle-politics/"
+                  },
+                  {
+                    "label": "MIT Classics · Politics Books VII–VIII",
+                    "url": "https://classics.mit.edu/Aristotle/politics.html"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "aristotle:work:rhetoric",
@@ -996,7 +1453,8 @@ window.philosophyAtlasData = {
           "aliases": [],
           "year": "前4世纪",
           "maturity": "guided",
-          "description": "将修辞重新纳入理性说服技艺，系统分析品格（ethos）、情感（pathos）与逻辑论证（logos）三重说服机制。",
+          "description": "将修辞重新定位为辩证法的对应技艺（antistrophos），系统分析说服力的三重来源——演说者品格（ethos）、听众情感引导（pathos）与省略三段论逻辑论证（logos/enthymeme）。",
+          "edition": "Bekker 1354a1–1420b4（三卷）",
           "source": "https://classics.mit.edu/Aristotle/rhetoric.html",
           "readingNote": null,
           "sections": []
@@ -1007,7 +1465,8 @@ window.philosophyAtlasData = {
           "aliases": [],
           "year": "前4世纪",
           "maturity": "guided",
-          "description": "以悲剧为中心建立西方文学理论基石，阐明情节整一性、突转发现与恐惧怜悯的情感净化（catharsis）。",
+          "description": "以悲剧摹仿为核心建立西方文学与美学理论基石，阐述“诗比历史更富哲学意味”、情节（mythos）整一性、突转与发现（hamartia）以及怜悯恐惧的情感净化（catharsis）。",
+          "edition": "Bekker 1447a8–1462b19（现存第一卷，论悲剧与史诗）",
           "source": "https://classics.mit.edu/Aristotle/poetics.html",
           "readingNote": null,
           "sections": []
@@ -1029,27 +1488,67 @@ window.philosophyAtlasData = {
       "era": "medieval",
       "domain": "religion",
       "maturity": "deep",
-      "summary": "拉丁教父哲学巅峰与西方“内在自我”的发现者。奥古斯丁创造性融汇新柏拉图主义与基督教神学，对时间的主观延展、恶作为善的匮乏、意志分裂、光照认识论及人类历史意义的剖析，深远塑造了中世纪与笛卡尔之后的近代哲学。",
+      "summary": "拉丁教父哲学的巅峰与西方“内在自我”的发现者。奥古斯丁将新柏拉图主义的非物质本体论熔铸进基督教神学视野，围绕反怀疑论的自我确证（Si fallor, sum）、神圣光照认识论、恶作为“善的匮乏”（privatio boni）、时间作为“心灵之延展”（distentio animi）以及早期自由意志捍卫向晚期恩典前定论的深刻转向与“双城”历史神学，奠定整个拉丁中世纪并深远影响笛卡尔、维特根斯坦与阿伦特。",
+      "scopeNote": "著作跨度逾四十年，其思想在 396 年《致辛普利奇阿努斯问》及反伯拉纠论战前后发生显著转向——由早期凸显人类自由选择逐步转向强调堕落后的绝对恩典与拣选；奥古斯丁晚年特撰《修订录》（Retractationes）自评早先文本。",
       "source": "https://plato.stanford.edu/entries/augustine/",
+      "additionalSources": [
+        {
+          "label": "SEP · Divine Illumination",
+          "url": "https://plato.stanford.edu/entries/illumination/"
+        },
+        {
+          "label": "SEP · Medieval Political Philosophy (§4 Augustine)",
+          "url": "https://plato.stanford.edu/entries/medieval-political/"
+        },
+        {
+          "label": "O'Donnell · Confessions 拉丁文本与评注",
+          "url": "https://faculty.georgetown.edu/jod/conf/"
+        }
+      ],
+      "corpus": {
+        "note": "现存拉丁文著作极其宏富，奥古斯丁晚年在《修订录》（Retractationes）中亲自编目校评了自己（除书信与讲道外）93 部作品。通行拉丁校勘权威本为《拉丁基督教丛书》（CCSL：第 27 卷《忏悔录》、29 卷《论自由意志》、47–48 卷《上帝之城》、50–50A 卷《论三位一体》）及 CSEL / Migne《拉丁教父集》（PL）。现代西方标准英译及注疏包括 James J. O'Donnell 三卷本《忏悔录》注疏（1992）、Henry Chadwick 译《忏悔录》（1991）、Thomas Williams 译《论自由意志》（1993）、Edmund Hill 译《论三位一体》（1991）与 R. W. Dyson 译《上帝之城》（1998）。",
+        "references": [
+          {
+            "label": "SEP · Augustine 主条目",
+            "url": "https://plato.stanford.edu/entries/augustine/"
+          },
+          {
+            "label": "O'Donnell · Confessions 线上校勘评注",
+            "url": "https://faculty.georgetown.edu/jod/conf/"
+          }
+        ]
+      },
       "keywords": [
-        "时间",
+        "时间延展",
         "自由意志",
-        "恶的缺失",
-        "双城记"
+        "恶的匮乏",
+        "双城记",
+        "神圣光照"
       ],
       "themes": [
         {
-          "id": "augustine:theme:inwardness-time",
-          "title": "内在自我、记忆与时间延展",
-          "guide": "在《忏悔录》中向内审视记忆深渊，并提出著名的“时间即心灵的延展”（记忆过去、注意当下、期待未来），打破纯物理时间观。",
+          "id": "augustine:theme:truth-certainty",
+          "title": "“即使我受骗，我也存在”与神圣光照",
+          "guide": "提前笛卡尔千余年以反学园怀疑论论证确立自我思考与存在的不可怀疑性（Si dubitat, vivit / Si fallor, sum），并改造柏拉图回忆说为“神圣光照”：由于受造心灵变动而数字与真理永恒不变，理性唯有凭内在真理之师（Magister Interior）的照亮才能把握必然知识。",
           "workIds": [
-            "augustine:work:confessions"
+            "augustine:work:free-choice",
+            "augustine:work:on-trinity",
+            "augustine:work:city-of-god"
+          ]
+        },
+        {
+          "id": "augustine:theme:inwardness-time",
+          "title": "内在自我、记忆深渊与时间延展",
+          "guide": "劝诫“不要向外流连，要回到你自身之内，真理居住在内在的人之中”。《忏悔录》卷十将记忆刻画为广袤深邃的心灵宫殿，卷十一则拒绝把时间混同于天体运动，将时间解释为心灵对过去的记忆、当下的注意与未来的期待三重“延展”（distentio animi）。",
+          "workIds": [
+            "augustine:work:confessions",
+            "augustine:work:on-trinity"
           ]
         },
         {
           "id": "augustine:theme:evil-will",
-          "title": "恶的匮乏说与自由意志",
-          "guide": "反驳摩尼教善恶二元论，论证上帝所造皆善，恶不是独立实体而是善的缺损；道德恶源自受造物自由意志背离最高善而转向低级事物。",
+          "title": "恶的匮乏说、意志分裂与恩典张力",
+          "guide": "反驳摩尼教善恶二元实体论，借新柏拉图主义界定上帝所造一切皆善，恶并非实体而只是“善的匮乏”（privatio boni）；道德恶根源于自由意志背离最高不变之善。早年《论自由意志》重申道德自决，晚年面对堕落后的“无知与软弱”则深究意志分裂与不可抗拒的恩典。",
           "workIds": [
             "augustine:work:free-choice",
             "augustine:work:confessions"
@@ -1057,34 +1556,146 @@ window.philosophyAtlasData = {
         },
         {
           "id": "augustine:theme:two-cities",
-          "title": "上帝之城与历史神学",
-          "guide": "罗马陷落之际撰写《上帝之城》，以“爱上帝至于轻己”与“爱己至于轻上帝”划分两种历史共同体，奠定西方线性历史哲学原型。",
+          "title": "上帝之城、共同所爱与历史神学",
+          "guide": "回应 410 年罗马被劫后的异教指责，提出贯穿整部人类史的“爱上帝至于轻己”的天城与“爱己至于轻上帝”的地上之城交织共生；在《上帝之城》卷十九拆穿罗马帝国的正义神话，把地上政治改写为维系“秩序之宁静”（tranquillitas ordinis）的有限世俗和平，并借创世“开端”（initium）启迪阿伦特。",
           "workIds": [
             "augustine:work:city-of-god"
           ]
-        },
-        {
-          "id": "augustine:theme:truth-certainty",
-          "title": "“即使我受骗，我也存在”与神圣光照",
-          "guide": "提前千余年以反怀疑论论证确立自我存在的不可怀疑性（Si fallor, sum），并主张人类理智凭内在永恒真理之光照见必然知识。",
-          "workIds": [
-            "augustine:work:free-choice",
-            "augustine:work:on-trinity"
-          ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "augustine:theme:truth-certainty",
+          "to": "augustine:theme:inwardness-time",
+          "label": "向内回返",
+          "note": "怀疑外物把心灵推回不可动摇的内在自我确证，进而展开对记忆深渊与时间延展的考察。"
+        },
+        {
+          "from": "augustine:theme:truth-certainty",
+          "to": "augustine:theme:evil-will",
+          "label": "存在等级",
+          "note": "把握上帝作为最高不变之善与真理，才能将恶界定为低级存在向善的偏离而非独立恶本原。"
+        },
+        {
+          "from": "augustine:theme:evil-will",
+          "to": "augustine:theme:two-cities",
+          "label": "爱的双分",
+          "note": "个体意志之爱的方向分裂（爱神或自爱）在宏观历史上聚成交错演进的两座城邦。"
+        },
+        {
+          "from": "augustine:theme:inwardness-time",
+          "to": "augustine:theme:two-cities",
+          "label": "时间与末世",
+          "note": "对时间作为受造有限延展的哲学沉思，奠定了线性救恩史与现世暂居者（saeculum）的历史观。"
+        }
+      ],
       "works": [
         {
           "id": "augustine:work:free-choice",
           "title": "论自由意志",
           "aliases": [],
           "year": "388–395",
-          "maturity": "guided",
-          "description": "以对话体系统回应“若上帝全善全能，恶从何来”，论证自由意志是道德责任的必要条件。",
+          "maturity": "deep",
+          "description": "三卷本早年哲学对话，围绕“若上帝全善全能，恶从何来”这一神义论根本难题，系统论证自由意志作为“居中之善”、理性三阶上帝证明以及神圣预知与人类选择自由的相容性。",
+          "edition": "全三卷（De Libero Arbitrio）；CCSL 29 / CSEL 74（参《修订录》I.9）",
           "source": "https://www.augustinus.it/latino/libero_arbitrio/copertina.htm",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://plato.stanford.edu/entries/augustine/",
+          "readingNote": {
+            "title": "全书导读：早年自由意志辩护与晚年恩典重读",
+            "summary": "写作跨越归信初年与任司铎时期，既展现敏锐的新柏拉图主义理性推演，也藏着早晚期转向的伏笔。",
+            "location": "卷一（388 年罗马初稿）与卷二至三（391–395 年希波续完）",
+            "closeReading": "本书旨在以纯粹理性而非仅凭圣经权威反驳摩尼教“恶乃永恒恶神所造”的二元论。奥古斯丁先将恶追溯到人类贪恋低级可灭之物的自由意志，再以数学真理之普遍不变证明神的存在与理性之善。然而后来伯拉纠派反过来援引卷三“自由意志无外力强迫”来否定原罪与恩典必要性，迫使奥古斯丁在《修订录》I.9 辩解：即便在此书中，自由意志已然需要恩典助佑方能摆脱堕落后的“无知与软弱”（3.18–22）。",
+            "sources": [
+              {
+                "label": "SEP · Augustine §7.4–7.6",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "Augustinus.it · De Libero Arbitrio 拉丁原文",
+                "url": "https://www.augustinus.it/latino/libero_arbitrio/copertina.htm"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "augustine:work:free-choice:sec:book1",
+              "kind": "volume",
+              "name": "第一卷·恶的起源与欲望转向",
+              "title": "《论自由意志》第一卷·恶的起源与欲望转向",
+              "location": "卷一（De Lib. Arb. I）",
+              "text": "与友人埃伏狄乌斯对话开篇，先区分“受恶”（遭惩受苦）与“作恶”（主动犯罪），指出一切作恶的本质皆在于非秩序的贪欲（libido / cupiditas）——即背弃永恒不变的共同真理与美德，转而盲目执着随时可能被夺走的肉身、财富或世俗名利（1.3–4、1.11–16）。由此初步确立：罪责既不在造出良善自然的上帝，也不在于受人支配的外物本身，唯源于心灵自愿屈从欲望而颠倒了“永恒律”（lex aeterna）所规定的爱之秩序。",
+              "editorialPassage": true,
+              "reference": "https://www.augustinus.it/latino/libero_arbitrio/copertina.htm",
+              "readingNote": {
+                "title": "精读要点：永恒律 vs 世俗法，以及“恶不在物而在爱之失序”",
+                "summary": "同一件事物（如财富或荣誉）本身是善的，罪恶只发生在心灵将其置于高于美德与神的位置之时。",
+                "location": "De Libero Arbitrio I.5–16",
+                "closeReading": "第一卷提出一个极其深刻而自由主义色彩鲜明的观点（1.13）：人只要有“善的意志”（bona voluntas），就能随时在自己掌控之内过上正派而幸福的生活，因为没有任何外力或暴君能强迫善良心灵去贪求必朽之物——这种近似斯多葛式自决的早年论调，在奥古斯丁读透保罗书信《罗马书》并写完卷三后被大幅修正。",
+                "sources": [
+                  {
+                    "label": "SEP · Augustine §7.4–7.5",
+                    "url": "https://plato.stanford.edu/entries/augustine/"
+                  },
+                  {
+                    "label": "Augustinus.it · De Libero Arbitrio",
+                    "url": "https://www.augustinus.it/latino/libero_arbitrio/copertina.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "augustine:work:free-choice:sec:book2",
+              "kind": "volume",
+              "name": "第二卷·“居中之善”与三阶上帝证明",
+              "title": "《论自由意志》第二卷·“居中之善”与三阶上帝证明",
+              "location": "卷二（De Lib. Arb. II.1–20）",
+              "text": "面对“上帝为何赐予人可能犯罪的自由意志”之诘问，奥古斯丁（2.1–2）答道：唯有拥有自由意志，人才可能行出真正的道德善并受公正赏罚。随后将一切善分为三等（2.18–19）：无上之善（德性与正直，绝不可误用）、最低之善（外在躯体美貌）以及“居中之善”（media bona，含自由意志、眼睛或理性本身——可善用亦可用以作恶，缺之却无以正当生活）。中间部分（2.3–15）沿着“存在—生命—理智”及“外感官—内感官—理性”逐层攀升，借助人人共享而绝非私人所有的“数”（numeri）与不变智慧证明比人类理智更高的永恒真理本身即上帝。",
+              "editorialPassage": true,
+              "reference": "https://www.augustinus.it/latino/libero_arbitrio/copertina.htm",
+              "readingNote": {
+                "title": "精读要点：数学真理的公共性如何证明超越心灵的上帝？",
+                "summary": "两个人各自用感官只能分尝不同的面包，却能同时直观到“七加三等于十”这同一个不变永恒的数理真理。",
+                "location": "De Libero Arbitrio II.3–15, II.18–19",
+                "closeReading": "卷二的“三阶上升证明”是基督教柏拉图主义最典雅的认识论示范：1）人类理性能够评判视觉与内感官是否出错，因此理性高于一切感官与物体；2）理性虽能做出正确判断，但它自己会从无知变成有知、从错误转向真理，可见理性是“可变的”，绝非真理的创造者；3）数学法则与智慧原则（“应避恶趋善”“不朽优于必朽”）是公共不变、高于一切个体心灵的客观规范——凡高于人类理性的永恒不变之存在者，只能是上帝。",
+                "sources": [
+                  {
+                    "label": "SEP · Augustine §5.2",
+                    "url": "https://plato.stanford.edu/entries/augustine/"
+                  },
+                  {
+                    "label": "SEP · Divine Illumination",
+                    "url": "https://plato.stanford.edu/entries/illumination/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "augustine:work:free-choice:sec:book3",
+              "kind": "volume",
+              "name": "第三卷·神圣预知与自由选择及堕落后果",
+              "title": "《论自由意志》第三卷·神圣预知与自由选择及堕落后果",
+              "location": "卷三（De Lib. Arb. III.1–25）",
+              "text": "埃伏狄乌斯进一步发难：若上帝预先确知亚当必犯罪，那么亚当岂非必然只能犯罪（神圣预知与自由意志冲突）？奥古斯丁（3.2–4）机敏反驳：预知一件事会发生绝不等于强迫它发生——正如我确定预见某人明天将“自愿”选择某事，上帝预知到的恰恰是人将“自由而非被迫地”做出该选择，否则预知反倒落空（后被波爱修斯《哲学的慰藉》卷五推到永恒视角高度）。卷三后半段（3.18–22）诚实转入现实困境：堕落之后的人性遭受“无知”（ignorantia，不知何为应行）与“软弱/艰难”（difficultas，明知却无力行善）双重惩罚，不再能靠一己之力复归正直。",
+              "editorialPassage": true,
+              "reference": "https://www.augustinus.it/latino/libero_arbitrio/copertina.htm",
+              "readingNote": {
+                "title": "精读要点：从“为什么恶的意愿无有效原因”到晚年恩典转折",
+                "summary": "一方面为神义论澄清上帝预知不取消自由，另一方面在卷三末尾首次显露出人性无力自救的暗礁。",
+                "location": "De Libero Arbitrio III.2–4, III.17–22",
+                "closeReading": "卷三第 17 章面对“自由意志最初为何会偏离最高善”的追问给出极耐人寻味的双重答案：首先，“恶的意志运动”是作为善的匮乏（defectus）发生的，不存在一个能充当积极动因的“恶因”（就像人不能看见黑暗或听见寂静）；其次，在 3.18–22 中，奥古斯丁区分了原初完好自由与堕落人类如今背负的“无知与艰难”惩罚状态——这一清醒诊断几年后在伊拉斯谟与路德论战及阿奎那对自由意志的论述中继续激烈发酵。",
+                "sources": [
+                  {
+                    "label": "SEP · Augustine §7.4–7.6",
+                    "url": "https://plato.stanford.edu/entries/augustine/"
+                  },
+                  {
+                    "label": "Augustinus.it · De Libero Arbitrio",
+                    "url": "https://www.augustinus.it/latino/libero_arbitrio/copertina.htm"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "augustine:work:confessions",
@@ -1092,40 +1703,130 @@ window.philosophyAtlasData = {
           "aliases": [],
           "year": "397–400",
           "maturity": "deep",
-          "description": "融精神自传与深刻哲思于一体的千古杰作，后四卷深入剖析记忆、语言学习、时间本质与创世秩序。",
-          "edition": "全十三卷",
-          "source": "https://www.ccel.org/ccel/augustine/confessions/confessions.html",
-          "readingNote": null,
+          "description": "融心灵自传、反摩尼教/新柏拉图主义哲学自辩、记忆现象学、时间本质剖析与《创世记》阐释于一体的十三卷千古杰作。",
+          "edition": "全十三卷（Confessiones）；CCSL 27 / James J. O'Donnell 校注本（1992）",
+          "source": "https://www.newadvent.org/fathers/1101.htm",
+          "catalog": "https://faculty.georgetown.edu/jod/conf/",
+          "readingNote": {
+            "title": "全书导读：为什么前九卷自传与后四卷哲学时间沉思是一体？",
+            "summary": "《忏悔录》（confessio 兼具“认罪”“赞美”“见证”三重含义）从向内回溯破碎的往昔，推进到卷十当下的记忆自我审视，再跃入卷十一至十三对永恒与时间的宇宙思辨。",
+            "location": "Confessiones Books I–XIII",
+            "closeReading": "许多现代读者习惯把前九卷视作文学传记、后四卷视作附庸，实则全书在结构上浑然一体：前八卷展示在时间流逝中被“分散”（distentio）于各色欲望与错谬信仰的心灵如何分裂；第九卷奥斯蒂亚（Ostia）母子神圣经验瞥见超越时间的永恒一瞬；第十卷回到此时此刻的“记忆深渊”追问人如何在遗忘中寻找幸福与上帝；第十一至十三卷则借助“时间即心灵在期待、注意与记忆中的延展”说明受造之灵魂必须在时间撕裂中借由指向永恒的爱（intentio）才能被重新凝聚。",
+            "sources": [
+              {
+                "label": "SEP · Augustine §1–2, §5.4, §10",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "O'Donnell · Confessions 线上校勘评注",
+                "url": "https://faculty.georgetown.edu/jod/conf/"
+              }
+            ]
+          },
           "sections": [
             {
-              "id": "augustine:work:confessions:sec:book1-8",
+              "id": "augustine:work:confessions:sec:book1-3",
               "kind": "volume",
-              "name": "第一至八卷·语言习得与意志分裂",
-              "title": "《忏悔录》第一至八卷·语言习得与意志分裂",
-              "location": "卷一至卷八",
-              "text": "从幼年借指称与模仿习得语言（后被维特根斯坦《哲学研究》开篇引为批判靶子）写起，直至米兰花园中经历意志自我撕裂与皈依。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第一至三卷·语言习得、哲思觉醒与恶的困惑",
+              "title": "《忏悔录》第一至三卷·语言习得、哲思觉醒与恶的困惑",
+              "location": "卷一至三（1.8.13；2.4.9；3.4.7；3.7.12）",
+              "text": "卷一第 8 章（1.8.13）追忆婴儿如何观察大人用手指指向对象、配合声音表情与全身动作而学会语言的指称与表达愿望——这段描述日后被维特根斯坦置于《哲学研究》第 1 节开篇，当作“每个词都命名一个对象”的典型语言图像加以剖析。卷二以少年偷梨剖析为作恶而作恶的无端虚妄（2.4.9）。卷三先记叙十九岁读到西塞罗失传对话《霍尔滕修斯》时被瞬间点燃对智慧（philosophia）的渴望（3.4.7），随即因追问“恶从何来”（unde malum）而在不理解非物质实体前投身摩尼教善恶二元论（3.7.12）。",
+              "editorialPassage": true,
+              "reference": "https://www.newadvent.org/fathers/1101.htm",
+              "readingNote": {
+                "title": "精读要点：维特根斯坦与“奥古斯丁语言图像”",
+                "summary": "在《忏悔录》1.8.13 中语言被预设为心灵内部已有思想向外部指称对象的翻译工具，而在《论教师》中奥古斯丁另有更深的符号限度分析。",
+                "location": "1.8.13；2.4.9–10；3.4.7；3.7.12",
+                "closeReading": "对照维特根斯坦《哲学研究》§§1–3 读 1.8.13 尤须细辨：奥古斯丁在该段描述幼童似乎“早已在内心拥有一套先天思考语汇，只是学会用成年人的声音符号去逐一贴标”；维特根斯坦借此反衬语言并非单纯的指称贴标游戏，而是嵌入多样生活形式里的工具箱。但公平而论，奥古斯丁在同期的《论教师》（De Magistro）中也已敏锐论证：词句指号本身永远无法直接“教给”听者某个概念，真认识必须靠倾听者内心借助“内在教师”（Christus / 真理本身）亲自照见实事。",
+                "sources": [
+                  {
+                    "label": "SEP · Augustine §5.4",
+                    "url": "https://plato.stanford.edu/entries/augustine/"
+                  },
+                  {
+                    "label": "New Advent · Confessions Book I–III",
+                    "url": "https://www.newadvent.org/fathers/1101.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "augustine:work:confessions:sec:book7-8",
+              "kind": "volume",
+              "name": "第七至八卷·“柏拉图派的书”与意志撕裂",
+              "title": "《忏悔录》第七至八卷·“柏拉图派的书”与意志撕裂",
+              "location": "卷七至八（7.9.13–7.16.22；8.5.10–8.12.29）",
+              "text": "卷七记录了决定性的思想转折：奥古斯丁读到若干译成拉丁文的“柏拉图派的书”（普罗提诺与波菲利著作，7.9.13），终于冲破只能把上帝和世界想象为物质团块的思维桎梏，向内看见超越可变心灵的非物质永恒真理（7.10.16），并彻悟一切存在者皆善、恶并非独立实体而是“善的匮乏”（privatio boni，7.12.18）。然而理智确信尚未带来道德自由：卷八转入对“意志自我撕裂”的经典解剖（8.5.10、8.9.21），感叹心灵能命令手脚却无力命令“自己完全愿意”，直至米兰花园中听见“拿起来读”（Tolle, lege，8.12.29）才获决断皈依。",
+              "editorialPassage": true,
+              "reference": "https://www.newadvent.org/fathers/1101.htm",
+              "readingNote": {
+                "title": "精读要点：知善而不行善——反对古典理智主义的“双意志分裂”",
+                "summary": "柏拉图与斯多葛均倾向把恶归为认知无知，奥古斯丁在卷八则揭破“理性已知，意志却只愿意一半”的心理深渊。",
+                "location": "7.9.13–7.17.23；8.5.10–8.12.29",
+                "closeReading": "卷七—卷八呈现西方哲学史上一场双重的思想交接：1）在形而上学上，新柏拉图主义送给奥古斯丁两件利器——“非空间性的精神实体”与“恶即存在和善的缺损”，帮他一举清除了摩尼教宇宙大战幻想（7.12–16），但他又严厉区分柏拉图派“只看到彼岸祖国却找不到‘道成肉身’归途”的傲慢（7.20–21）；2）在道德心理学上，8.9.21 驳斥了摩尼教用“两个对立灵魂”解释内心挣扎的借口，指出是同一个自我在部分愿意、部分不愿的惯性撕扯中陷入软弱。",
+                "sources": [
+                  {
+                    "label": "SEP · Augustine §4 & §7.4",
+                    "url": "https://plato.stanford.edu/entries/augustine/"
+                  },
+                  {
+                    "label": "New Advent · Confessions Books VII–VIII",
+                    "url": "https://www.newadvent.org/fathers/1101.htm"
+                  }
+                ]
+              }
             },
             {
               "id": "augustine:work:confessions:sec:book10",
               "kind": "volume",
               "name": "第十卷·记忆宫殿与自我深渊",
               "title": "《忏悔录》第十卷·记忆宫殿与自我深渊",
-              "location": "卷十",
-              "text": "将记忆描绘为浩瀚无垠的内在殿堂，追问人如何在遗忘中寻找早已隐伏于心灵深处的幸福与真理。",
-              "editorialPassage": false,
-              "readingNote": null
+              "location": "卷十（10.8.12–10.27.38）",
+              "text": "自传叙事在第九卷戛然而止，卷十将目光直刺写作当下（“我现在是谁？”）。第 8–26 章展开西方古代最详尽的记忆现象学：记忆不仅是存放感官图像、数学理则、情感乃至“记忆‘遗忘’自身”的浩瀚殿堂，更是自我在时间流中保持连续与认识自身的根本所在——“这片辽阔无垠的内在深渊，正是我的心灵，就是我自己”（10.8.15、10.17.26）。由此引出著名的认出悖论（10.20–23）：所有人皆渴望真福与真理，人在探寻它们时能认出目标，表明记忆深处必定早存某种微弱印记；而第 27 章名句“我爱得太晚了，太古而又常新之美！你在我之内，我却在外追寻”（10.27.38）把神圣真理彻底锚定于灵魂最深处。",
+              "editorialPassage": true,
+              "reference": "https://www.newadvent.org/fathers/1101.htm",
+              "readingNote": {
+                "title": "精读要点：如何能够“在记忆中记得遗忘”，并寻找从未见过的幸福？",
+                "summary": "记忆（memoria）在此远不止于回顾往事的仓库，而是构成“自我觉知”与“先天寻求能力”的内在深度空间。",
+                "location": "10.8.12–10.27.38（核心 10.16.24–10.24.35）",
+                "closeReading": "注意卷十对“美诺悖论”的基督教化转化：柏拉图用前世灵魂回忆（anamnesis）解释人何以寻找未知真理，奥古斯丁则不能接受基督教所否认的灵魂前世轮回说；于是他在 10.16–23 提出更为幽微的记忆结构——人不仅记得曾尝过的感官事物，甚至在心灵深处保有着“幸福生活”和“真理之光”的结构性在场（10.23.33“我从未见过任何人想受欺骗，却人人只愿因真理而喜悦”），使他得以在“越过记忆而又在记忆之中发现你”的吊诡中走向第十一卷的时间沉思。",
+                "sources": [
+                  {
+                    "label": "SEP · Augustine §5–6",
+                    "url": "https://plato.stanford.edu/entries/augustine/"
+                  },
+                  {
+                    "label": "O'Donnell · Confessions Book X",
+                    "url": "https://faculty.georgetown.edu/jod/conf/"
+                  }
+                ]
+              }
             },
             {
               "id": "augustine:work:confessions:sec:book11",
               "kind": "volume",
-              "name": "第十一卷·永恒与时间之谜",
-              "title": "《忏悔录》第十一卷·永恒与时间之谜",
-              "location": "卷十一",
-              "text": "直面“创世之前上帝在做什么”的诘问，论证时间与世界同创，提出“时间是心灵之延展”的经典哲学分析。",
-              "editorialPassage": false,
-              "readingNote": null
+              "name": "第十一卷·永恒与时间作为“心灵之延展”",
+              "title": "《忏悔录》第十一卷·永恒与时间作为“心灵之延展”",
+              "location": "卷十一（11.10.12–11.29.39，重点 11.14–28）",
+              "text": "迎击摩尼教嘲讽“上帝在创世前虚度永恒都在做什么”（11.10–13），奥古斯丁断言没有世界便无变化可言，故时间本身亦与万物同被创造，神居于“万古常在的永恒当下”（11.13.16）。接着发出哲学史上著名的叹问：“时间究竟是什么？无人问我，我倒清楚；有人问我、想说明，我便茫然不解”（11.14.17）。若过去已不在、将来尚未至、现在若不消逝即成永恒而非时间，我们凭何谈论“长时段”或度量时间？在驳斥“时间等于日月星辰旋转运动”（11.23–24）之后，第 26–28 章以朗诵诗篇测量音节长短证明：唯有“心灵的延展”（distentio animi）能使逝去的音节留于记忆（memoria）、当下的吟诵居于注意（contuitus/attentio）、未至的词句系于期待（expectatio）——实则唯有“过去之现在、现在之现在、将来之现在”存于心灵之内。",
+              "editorialPassage": true,
+              "reference": "https://www.newadvent.org/fathers/1101.htm",
+              "readingNote": {
+                "title": "精读要点：测量悖论与时间性（Distentio vs Intentio）",
+                "summary": "时间之所以可度量，是因为期待通过注意逐字缩减并转化为记忆；而这种“拉伸”同时也是有限生命散落破碎的标志。",
+                "location": "11.14.17–11.29.39（核心 11.20.26；11.23–28）",
+                "closeReading": "卷十一常被现象学（胡塞尔《内时间意识现象学》、海德格尔《存在与时间》、利科《时间与叙事》）尊为时间哲学的现代起点。精读须把握两重维度：1）认识论破局：针对亚里士多德把时间系于物理运动数目的思路，奥古斯丁反问“即使太阳停止而陶轮还在转，时间岂非照旧流逝？甚至连‘一天’本身都可加快变短”（11.23），物理运动本身要在时间里测量，故时间尺度必须在能留存与预期的心灵中寻找；2）存在论悲情：11.29 区分在往昔未来间焦灼撕裂的“延展”（distentio）与超越时间分心、专一归向永恒真理的“聚神专注”（intentio）。",
+                "sources": [
+                  {
+                    "label": "SEP · Augustine §10",
+                    "url": "https://plato.stanford.edu/entries/augustine/"
+                  },
+                  {
+                    "label": "New Advent · Confessions Book XI",
+                    "url": "https://www.newadvent.org/fathers/1101.htm"
+                  }
+                ]
+              }
             }
           ]
         },
@@ -1134,22 +1835,240 @@ window.philosophyAtlasData = {
           "title": "论三位一体",
           "aliases": [],
           "year": "399–419",
-          "maturity": "guided",
-          "description": "通过人类心灵中“记忆、理智与意志”的三重统一结构探寻神圣形象，并提出著名的反怀疑论自我确证论证。",
-          "source": "https://www.newadvent.org/fathers/130101.htm",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "奥古斯丁耗时二十年写就的十五卷神学哲学巨制。前半部（卷一至七）辨正尼西亚三一教义，第八卷过渡至向内爱与真理上升，后半部（卷九至十五）通过“心灵肖像”（记忆—理智—意志）展开精微的自我认知与反怀疑论哲学推演。",
+          "edition": "全十五卷（De Trinitate）；CCSL 50–50A / Gareth Matthews 编订后八卷英译本",
+          "source": "https://www.newadvent.org/fathers/1301.htm",
+          "catalog": "https://plato.stanford.edu/entries/augustine/",
+          "readingNote": {
+            "title": "全书导读：作为“心灵体操”的三一肖像探求",
+            "summary": "后半部不是企图用逻辑证明三位一体奥秘，而是将人性心灵转化为锻炼理性直观“复归神圣肖像”的阶梯。",
+            "location": "De Trinitate Books I–XV",
+            "closeReading": "全书在结构上截然分为前半部的“权威圣经辨析”（I–VII）与后半部的“哲学理性沉思”（VIII–XV）。第八卷确立转折关键：在不能直接见及上帝时，心灵最稳固的起点便是“爱”的经验（爱者、被爱者与爱本身）。由此第九至十四卷展开多层三一心理结构（精神—认识—爱；记忆—理智—意志），最终在第十五卷自我退省，坦陈人类心灵三个能力各自仍依附于统一实体、而非神圣三个平等位格，从而在“最大相似之中保持更大的不相似”。",
+            "sources": [
+              {
+                "label": "SEP · Augustine §5.1 & §6.2",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "New Advent · On the Trinity",
+                "url": "https://www.newadvent.org/fathers/1301.htm"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "augustine:work:on-trinity:sec:book1-8",
+              "kind": "volume",
+              "name": "第一至八卷·关系范畴与爱之上升",
+              "title": "《论三位一体》第一至八卷·关系范畴与爱之上升",
+              "location": "卷一至八（De Trin. V–VIII）",
+              "text": "卷一至四系统驳斥阿里乌派从属论，强调圣父、圣子与圣灵本性绝对平等且不可分割地协同行事。卷五至七创造性改造亚里士多德十范畴，指出上帝之中不存在可变“偶性”（accidens）：称谓神“全能”或“良善”是就实体自身而言，唯独“父”与“子”是永恒相对的“关系”（ad aliquid）谓词，绝不降低实体统一性。第八卷转向哲学性向内上升：心灵无需借助物体意象即已知道何为“真理本身”“善本身”与“正义”，甚至借爱别人灵魂的正义即已触及作为爱的神圣三一维形（爱者、所爱者与爱，8.8.12–8.10.14）。",
+              "editorialPassage": true,
+              "reference": "https://www.newadvent.org/fathers/1301.htm",
+              "readingNote": {
+                "title": "精读要点：哲学与神学转折点——从实体/偶性到关系谓词",
+                "summary": "卷五至七解决了“神若纯一不变，圣父如何生圣子却不构成实体裂变”的逻辑难题，为后世安瑟尔谟奠定范式。",
+                "location": "De Trinitate V.4–8; VIII.3–10",
+                "closeReading": "注意奥古斯丁如何改造亚里士多德《范畴篇》：对人类而言，“成为父亲”是人生某个时段加在个人上的偶性；但在永恒之神那里，不存在时间生成中的偶性——“父”与“子”纯然按关系互相定义却共占同一神圣本质（substantia）。安瑟尔谟后来在《独白》（Monologion）序言中坦承全篇理路以奥古斯丁《论三位一体》为典范，正是沿循第八卷从不变的善与真理向上直观的路径。",
+                "sources": [
+                  {
+                    "label": "SEP · Augustine §6.2",
+                    "url": "https://plato.stanford.edu/entries/augustine/"
+                  },
+                  {
+                    "label": "New Advent · On the Trinity Books V–VIII",
+                    "url": "https://www.newadvent.org/fathers/1301.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "augustine:work:on-trinity:sec:book9-10",
+              "kind": "volume",
+              "name": "第九至十卷·心灵自知与“记忆—理智—意志”",
+              "title": "《论三位一体》第九至十卷·心灵自知与“记忆—理智—意志”",
+              "location": "卷九至十（X.10.14–X.11.18）",
+              "text": "卷九发现心灵（mens）、其自我知识（notitia）与自我之爱（amor）构成不可分割却彼此有别的统一体。卷十深入反驳物质主义灵魂观与怀疑论：心灵之所以有时误以为自己是气、火或大脑，只因它把向外感官“添加的影像”混同于本身；其实心灵在寻求认识自己时已直接“在场于自己”（10.3–9）。第 10 章第 14 节给出划时代论证：哪怕一个人对一切外物和自身本性全都怀疑，“他不可能怀疑自己活着、记得、理解、愿意、思考、知道并判断；因为只要他在怀疑，他就在活着（si dubitat, vivit）”（X.10.14）。随即提出经典三元组：记忆（memoria）、理智（intellegentia）与意志（voluntas）虽各有不同关系却同为一体一生命（X.11.17–18）。",
+              "editorialPassage": true,
+              "reference": "https://www.newadvent.org/fathers/1301.htm",
+              "readingNote": {
+                "title": "精读要点：X.10.14 为什么心灵能肯定自己不是物质？",
+                "summary": "对奥古斯丁而言，“怀疑即思想和活着”不仅击退怀疑论，更直接证明了灵魂的非物质性。",
+                "location": "De Trinitate X.10.13–X.11.18",
+                "closeReading": "把这段文本和笛卡尔《第二沉思》对照极有启发：二者均使用“即使怀疑一切亦无法怀疑正在怀疑的思维活动本身”。但奥古斯丁（X.10.13–16）更进一步推出反物理主义结论：如果心灵真的是一团火或空气，它就应该在同样彻底的怀疑中把“自己是火还是空气”悬置起来；然而心灵却对“自己正在思想、活着、怀疑”拥有绝对确定性，却唯独对任何物质特性心存疑窦——既然同一事物不可能以如此截然相反的方式（绝对确知 vs 可被怀疑）既在场又不在场，心灵本身绝不是物质！",
+                "sources": [
+                  {
+                    "label": "SEP · Augustine §5.1 & §6.1",
+                    "url": "https://plato.stanford.edu/entries/augustine/"
+                  },
+                  {
+                    "label": "New Advent · On the Trinity Book X",
+                    "url": "https://www.newadvent.org/fathers/1301.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "augustine:work:on-trinity:sec:book14-15",
+              "kind": "volume",
+              "name": "第十四至十五卷·肖像限度与 Si fallor, sum",
+              "title": "《论三位一体》第十四至十五卷·肖像限度与 Si fallor, sum",
+              "location": "卷十四至十五（XV.12.21）",
+              "text": "卷十一至十三曾辨析面向感官暂存的“知识”（scientia）与沉思永恒真理的“智慧”（sapientia），卷十四据此宣布：唯有当人的记忆、理智与意志不再沦于短暂流俗而能够记得、理解并热爱造物主上帝时，人类心灵才真正成为至高的“神圣肖像”（imago Dei，XIV.8–12）。卷十五（15.12.21）再次迎战学园派极端怀疑论，针对“或许我以为自己活着却只是在梦中受骗”反击道：“无论谁受骗，只要他能够受骗，他就必然活着（Non enim potest falli qui non vivit）”——受骗本身以“活着且具备认知行动”为不可推翻的前提，由此确立知识体系的一块确定无疑的基石；全书最终诚实标明人类心灵三元结构终究不及三位一体神圣奥秘之大异。",
+              "editorialPassage": true,
+              "reference": "https://www.newadvent.org/fathers/1301.htm",
+              "readingNote": {
+                "title": "精读要点：奥古斯丁反怀疑论与“三一类比”的自我解构",
+                "summary": "XV.12.21 甚至正面回应“梦境怀疑”，却始终保持与近代唯我论不同的非重构旨趣。",
+                "location": "De Trinitate XIV.8–12; XV.12.21; XV.20–23",
+                "closeReading": "注意 XV.12.21 同样反驳了后世笛卡尔常提的“梦境与疯狂”假说：哪怕人疯了或睡着梦见自己活着，只要他有“我以为自己活着”或“我正在犯错”的念头，他事实上仍无可否认地活着（并由此反证“我知道我知道我活着”可以无限迭代却全属真知）。但在目的上，奥古斯丁并非像笛卡尔那样借此推翻一切感官科学、然后依靠神明保证重新建筑力学物理学；他的目的是消除学园派对“智慧不可能拥有确定真理”的绝望，引导人心谦卑穿过有限类比，在祷告而非概念占有中收束全书。",
+                "sources": [
+                  {
+                    "label": "SEP · Augustine §5.1",
+                    "url": "https://plato.stanford.edu/entries/augustine/"
+                  },
+                  {
+                    "label": "New Advent · On the Trinity Book XV",
+                    "url": "https://www.newadvent.org/fathers/1301.htm"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "augustine:work:city-of-god",
           "title": "上帝之城",
           "aliases": [],
           "year": "413–426",
-          "maturity": "guided",
-          "description": "二十二卷宏篇巨制，回应异教对基督教导致罗马衰落的指责，系统比较地上帝国政治与永恒上帝之城的终极目的。",
-          "source": "https://www.newadvent.org/fathers/120101.htm",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "二十二卷西方政治哲学与历史神学巨著。因 410 年西哥特人洗劫罗马引发的宗教归罪而作，前十卷彻底清算罗马多神信仰与异教哲学，后十二卷宏阔铺陈“天上之城”与“地上之城”从创世起源、历史交织到终末结局的壮丽图景。",
+          "edition": "全二十二卷（De Civitate Dei）；CCSL 47–48（Dombart–Kalb 校勘本）",
+          "source": "https://www.newadvent.org/fathers/1201.htm",
+          "catalog": "https://plato.stanford.edu/entries/medieval-political/",
+          "readingNote": {
+            "title": "全书导读：历史辩护、双城交错与世俗和平",
+            "summary": "《上帝之城》彻底打破古代史观的永恒循环与帝国中心神话，将政治共同体重新界定于意志所爱。",
+            "location": "De Civitate Dei Books I–XXII（卷一至十护教辩驳；卷十一至二十二正面建构）",
+            "closeReading": "全书二十二卷结构对称严谨：前五卷驳斥“崇拜罗马众神可保现世帝国繁荣”的神话（指出罗马陷落早在基督教兴起前便因道德腐败与扩张贪欲而注定）；六至十卷逐一检讨瓦罗神学与柏拉图派（尤重波菲利）关于魂灵救赎的局限；十一至十四卷追溯双城起源于天使堕落与亚当始祖；十五至十八卷梳理两城在人间历史中不可分离的混合历程（saeculum）；十九至二十二卷则裁定各自终局——地上政治不是天堂，只是借共同所爱维系暂时“秩序之宁静”的必要框架。",
+            "sources": [
+              {
+                "label": "SEP · Augustine §8",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "SEP · Medieval Political Philosophy §4",
+                "url": "https://plato.stanford.edu/entries/medieval-political/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "augustine:work:city-of-god:sec:book1-10",
+              "kind": "volume",
+              "name": "第一至十卷·驳罗马多神论与柏拉图派评析",
+              "title": "《上帝之城》第一至十卷·驳罗马多神论与柏拉图派评析",
+              "location": "卷一至十（De Civ. Dei IV.4；VIII.4–12；X）",
+              "text": "前五卷痛批异教士绅把 410 年罗马被劫归咎基督教：指出罗马远在基督降生前便充斥内战暴虐，且世俗帝国的真正驱动力是“称霸之欲”（libido dominandi）；在著名的 IV.4 中质问：“若抽去正义，庞大的王国不过是大帮盗匪（magna latrocinia）而已。”卷八至十则对古典哲学做出高度却有节制的敬重评判（VIII.4–12）：盛赞柏拉图在“上帝作为非物质造物主、真理之光与至善”上远胜一切自然哲学家与斯多葛、伊壁鸠鲁唯物派，最接近基督教真理，唯独缺乏对谦卑中保的认知。",
+              "editorialPassage": true,
+              "reference": "https://www.newadvent.org/fathers/1201.htm",
+              "readingNote": {
+                "title": "精读要点：无正义则王国等于大盗帮（IV.4）与“柏拉图为何居首”",
+                "summary": "卷四把权力的合法性剥离出单纯武力规模，卷八则厘清了基督教对柏拉图主义“既钦敬又划界”的态度。",
+                "location": "De Civitate Dei IV.4; V.12–21; VIII.4–12",
+                "closeReading": "IV.4 亚历山大大帝与海盗的著名问答极具现实震撼力：海盗不过驾一条小船劫掠被称为盗，大王率领舰队横行四海便自命皇帝——二者在脱离正义之后的贪欲结构上毫无本质区别，这在十九卷重评“共和国”定义时再度爆发。同时，第八卷是奥古斯丁思想史评估最系统的一笔：他虽高度赞扬柏拉图从《蒂迈欧》等作品逼近“永恒不变之神”并超越原子论与斯多葛物质主义，却在第十卷（尤其针对波菲利）揭破新柏拉图派不肯接受道成肉身谦卑之路的精神傲慢。",
+                "sources": [
+                  {
+                    "label": "SEP · Augustine §4 & §8",
+                    "url": "https://plato.stanford.edu/entries/augustine/"
+                  },
+                  {
+                    "label": "New Advent · City of God Books IV & VIII",
+                    "url": "https://www.newadvent.org/fathers/1201.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "augustine:work:city-of-god:sec:book11-12",
+              "kind": "volume",
+              "name": "第十一至十二卷·Si fallor, sum 与“人类作为新开端”",
+              "title": "《上帝之城》第十一至十二卷·Si fallor, sum 与“人类作为新开端”",
+              "location": "卷十一至十二（XI.26；XII.20–21；XIV.28）",
+              "text": "卷十一第 26 章在人类存在经验中辨认出“存在、认知与热爱此存在与认知”（esse, nosse, amare）的三位一体微光，并面对学园派怀疑论发出响彻哲学史的名言：“若我受骗，我就存在（Si enim fallor, sum）——因为不存在者根本不可能受骗！”卷十二系统反驳希腊哲学的永恒轮回史观，在 XII.20–21（标准 Dombart–Kalb 拉丁校本列于第 21 章末，汉娜·阿伦特传统按旧章号引作 XII.20）中宣告上帝开创了前所未有的线性历史时间并独自造出一人类始祖：“为了能有开端，人才被创造，在他之前别无他人”（Initium ergo ut esset, creatus est homo）。卷十四末（14.28）点出双城根基：两种爱建起两座城。",
+              "editorialPassage": true,
+              "reference": "https://www.newadvent.org/fathers/1201.htm",
+              "readingNote": {
+                "title": "精读要点：从先验自我确证到阿伦特“诞生性”（Natality）源头",
+                "summary": "同一两卷文字既在笛卡尔《沉思集》发表时即刻被阿尔诺引为先驱，又在二十世纪启发了阿伦特的行动开端哲学。",
+                "location": "De Civitate Dei XI.26; XII.13–21（旧分章 XII.20）; XIV.28",
+                "closeReading": "留意两处跨时代哲思交汇：1）1640–1641 年间梅森、科尔维乌斯与阿尔诺先后指出《沉思集》第二沉思“我思”与《上帝之城》XI.26 如出一辙；笛卡尔在答复中礼貌致谢，同时申明奥古斯丁用它证示心灵中三一神像并反驳怀疑，自己则用来破除感官偏见并证明灵魂与有广延物质实体严格二分；2）阿伦特在《人的境况》及《极权主义的起源》末尾反复引用 XII.20/21“为了有开端，人被创造”，将奥古斯丁反抗希腊循环必然论的创世开端转化为政治自由开启全新事态的“诞生性”。",
+                "sources": [
+                  {
+                    "label": "SEP · Augustine §5.1 & §8",
+                    "url": "https://plato.stanford.edu/entries/augustine/"
+                  },
+                  {
+                    "label": "New Advent · City of God Books XI–XII",
+                    "url": "https://www.newadvent.org/fathers/1201.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "augustine:work:city-of-god:sec:book19",
+              "kind": "volume",
+              "name": "第十九卷·秩序之宁静、驳西塞罗与“共同所爱”",
+              "title": "《上帝之城》第十九卷·秩序之宁静、驳西塞罗与“共同所爱”",
+              "location": "卷十九（XIX.13–24）",
+              "text": "奥古斯丁政治神学的最高结晶。第 13 章界定宇宙普遍平和之本质：“万物之和平乃秩序之宁静（Pax omnium rerum tranquillitas ordinis）”，连抢劫犯内部与地上恶人也都渴求某种扭曲形式的局部和平。第 21 与 24 章正面挑战西塞罗《论共和国》关于“人民基于法权共识与共同利益结合、故共和国即人民之公业（res publica）”的定义：既然异教罗马不把真神应得敬拜归于真神，便根本谈不上真正义（iustitia），依西塞罗自己标准罗马其实从未成为真正共和国！为此奥古斯丁在 19.24 改立更现实的新定义：“人民是因共同热爱（concors communio）某种事物而聚居一处的理性群体”——以此承认世俗政权虽非至善，却能维系天城客旅与地上居民共享的现世和平（19.17）。",
+              "editorialPassage": true,
+              "reference": "https://www.newadvent.org/fathers/1201.htm",
+              "readingNote": {
+                "title": "精读要点：从完美正义神话退回“共同所爱”的政治现实主义",
+                "summary": "第十九卷既彻底去除了国家与帝国的神圣救赎光环，又为基督徒参与和顺从世俗公共和平留下合法依据。",
+                "location": "De Civitate Dei XIX.13, XIX.17, XIX.21, XIX.24",
+                "closeReading": "这一卷奠定了西方“政教分工与世俗领域（saeculum）”争论的核心文本（参见 R. A. Markus 对“世俗性”的著名阐释）：奥古斯丁并非无政府主义者，相反他比柏拉图与西塞罗更加清醒地降低对人间政治的预期——人间律法不能让人变圣洁、连审讯官在严刑拷打中亦常误判无辜（19.6），然而地上和平与有限公义仍是天上之城在现世寄居期间必须珍惜使用的共有善果（19.17、19.26）。评价一个国家好坏，只需看它共同热爱的是什么（19.24）。",
+                "sources": [
+                  {
+                    "label": "SEP · Medieval Political Philosophy §4",
+                    "url": "https://plato.stanford.edu/entries/medieval-political/"
+                  },
+                  {
+                    "label": "New Advent · City of God Book XIX",
+                    "url": "https://www.newadvent.org/fathers/1201.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "augustine:work:city-of-god:sec:book22",
+              "kind": "volume",
+              "name": "第二十二卷·永恒安息、身体复活与全书收束",
+              "title": "《上帝之城》第二十二卷·永恒安息、身体复活与全书收束",
+              "location": "卷二十二（De Civ. Dei XXII.1–30）",
+              "text": "迎着末卷的终极追问，奥古斯丁拒绝柏拉图主义“唯有灵魂逃离肉身牢笼才得彻底解脱”的二元论，费大力反驳异教哲学家对“肉身如何复活并居于天国”的物理嘲弄（22.4–20），坚持真正完满的人类福乐必包含“灵性化且不再朽坏的复活肉身”与心灵一同永恒安息（22.29–30）。结尾以人类在堕落之后所受苦难与所得救赎、神圣自由恩典与“既不愿作恶、亦不可能再作恶”的终极自由为壮阔收尾，照亮永恒的“第八日”大安息。",
+              "editorialPassage": true,
+              "reference": "https://www.newadvent.org/fathers/1201.htm",
+              "readingNote": {
+                "title": "精读要点：从“能不犯罪”到“不能再犯罪”的最高自由",
+                "summary": "卷二十二末章清晰界定了堕落前后与终末救赎中三种形态各异的人类自由，反驳“没有作恶能力就不算自由”的浅见。",
+                "location": "De Civitate Dei XXII.29–30",
+                "closeReading": "全书最后几段（22.30）给出了理解奥古斯丁整个自由观的钥匙：亚当最初拥有“能够不犯罪”（posse non peccare）的自由，堕落者沦为“不能不犯罪”（non posse non peccare，除非蒙恩）；而在上帝之城的终末成全中，得救者被赐予“不能犯罪”（non posse peccare）的至高自由——恰如上帝与圣洁天使并非因为不能行恶而失去自由，反而因彻底爱慕并直观至善而摆脱了摇摆动摇的假自由。",
+                "sources": [
+                  {
+                    "label": "SEP · Augustine §7.4 & §8",
+                    "url": "https://plato.stanford.edu/entries/augustine/"
+                  },
+                  {
+                    "label": "New Advent · City of God Book XXII",
+                    "url": "https://www.newadvent.org/fathers/1201.htm"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -2841,19 +3760,49 @@ window.philosophyAtlasData = {
       "dates": "约55–约135",
       "era": "ancient",
       "domain": "ethics",
-      "maturity": "catalog",
-      "summary": "出身奴隶的罗马斯多葛大师。爱比克泰德以极其纯粹凌厉的口吻提出“控制二分法”：区分“取决于我们的事”（判断、欲求与意志）与“不取决于我们的事”（肉身、财产与名声），将人的尊严与自由彻底锚定在内在道德选择之中。",
+      "maturity": "deep",
+      "summary": "出身弗里吉亚奴隶、获释后被罗马帝国放逐并在尼科波利斯设帐授徒的晚期斯多葛大师。爱比克泰德把早期斯多葛逻辑、自然学与伦理体系重塑为直击日常抉择的三重修习纲领（topoi），以“取决于我们之事（eph' hemin）”与“道德意愿（prohairesis）”的严格划界，将人的尊严与不可征服的自由彻底锚定在对心灵表象的理性审查之中。",
+      "scopeNote": "爱比克泰德本人述而不作，现存《谈话录》（原八卷存四卷）与《手册》均出自其弟子、历史学家阿里安的课堂记录与摘编。",
       "source": "https://plato.stanford.edu/entries/epictetus/",
+      "additionalSources": [
+        {
+          "label": "SEP · Stoicism",
+          "url": "https://plato.stanford.edu/entries/stoicism/"
+        },
+        {
+          "label": "Standard Ebooks · Discourses (George Long)",
+          "url": "https://standardebooks.org/ebooks/epictetus/discourses/george-long"
+        }
+      ],
+      "corpus": {
+        "note": "爱比克泰德生前未著一书。公元 108 年前后受业于尼科波利斯的罗马元老兼史家弗拉维乌斯·阿里安（Flavius Arrianus）在致卢修斯·格利乌斯信中说明，他将课堂实录（hypomnemata）整理为八卷《谈话录》（现仅存前四卷共 95 章及若干由斯托拜乌斯、奥卢斯·格利乌斯与马可·奥勒留保存的残篇），另从《谈话录》中浓缩出 53 节《手册》（Enchiridion，6 世纪新柏拉图主义者辛普利修曾为其作长篇评注）。希腊文权威校勘本为 Heinrich Schenkl Teubner 本（1916）及 Gerard Boter《手册》校本（2007）；英译通行 W. A. Oldfather Loeb 两卷本（1925–1928）与 Robin Hard / Christopher Gill 牛津世界经典本（2014）。",
+        "references": [
+          {
+            "label": "SEP · Epictetus 主条目",
+            "url": "https://plato.stanford.edu/entries/epictetus/"
+          },
+          {
+            "label": "Standard Ebooks · Discourses",
+            "url": "https://standardebooks.org/ebooks/epictetus/discourses/george-long"
+          },
+          {
+            "label": "Standard Ebooks · Enchiridion & Fragments",
+            "url": "https://standardebooks.org/ebooks/epictetus/short-works/george-long"
+          }
+        ]
+      },
       "keywords": [
         "控制二分法",
-        "道德选择",
-        "内在自由"
+        "道德意愿",
+        "表象检验",
+        "内在自由",
+        "角色伦理"
       ],
       "themes": [
         {
           "id": "epictetus:theme:dichotomy-of-control",
-          "title": "控制二分法与内在自由",
-          "guide": "困扰人的不是事物本身，而是人对事物的判断。只要把善恶完全放进自己可控的意志选择（prohairesis）中，哪怕身陷枷锁也无人能夺走自由。",
+          "title": "“取决于我们”与道德意愿（Prohairesis）",
+          "guide": "爱比克泰德借用并改造亚里士多德术语 prohairesis 来界定真正不可剥夺的自我——判断、欲求、厌恶与使用表象的能力本性自由且不受阻拦；肉身、财产、官爵与生死则“不取决于我们”（ouk eph' hemin）。唯有把善恶严格限于 prohairesis，暴君与枷锁才失去奴役人心的权柄。",
           "workIds": [
             "epictetus:work:discourses",
             "epictetus:work:enchiridion"
@@ -2861,26 +3810,177 @@ window.philosophyAtlasData = {
         },
         {
           "id": "epictetus:theme:impressions-training",
-          "title": "表象检验与日常操练",
-          "guide": "哲学不是背诵逻辑书卷，而是面对每一次突如其来的印象立即停顿检验：这究竟属于我所能掌控的领域吗？",
+          "title": "三重修习纲领（Topoi）与表象检验",
+          "guide": "哲学进步的尺度绝非背诵克里西波斯逻辑注解，而在于《谈话录》3.2 确立的三重修习：其一治理欲求与厌恶以断绝非理性激情，其二依据恰当行动（kathekonta）指引行为冲动，其三在面对突发心理表象（phantasiai）时守住理智同意（synkatathesis），不让未经拷问的印象偷走判断。",
+          "workIds": [
+            "epictetus:work:discourses",
+            "epictetus:work:enchiridion"
+          ]
+        },
+        {
+          "id": "epictetus:theme:roles-providence",
+          "title": "天命秩序、宇宙公民与角色伦理（Prosopa）",
+          "guide": "绝非孤绝隐遁的犬儒个人主义：人既是分有宙斯理性碎片的宇宙公民，又在人类大家庭与城邦中领受多重具体“名分与角色”（prosopa——父母、子女、兄弟、元老、残障或贫民）。信任宇宙天命之整体安排，并以克己而不失温情的方式演好被派定的人生角色，方是完整斯多葛实践。",
           "workIds": [
             "epictetus:work:discourses",
             "epictetus:work:enchiridion"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "epictetus:theme:dichotomy-of-control",
+          "to": "epictetus:theme:impressions-training",
+          "label": "判断把关",
+          "note": "先划清何者取决于我、何者属于外在无所谓物，表象检验与三重修习才有清晰靶向。"
+        },
+        {
+          "from": "epictetus:theme:impressions-training",
+          "to": "epictetus:theme:roles-providence",
+          "label": "恰当行动",
+          "note": "经由同意与欲求训练，人才能在具体家庭与公共关系中沉稳履行角色义务（kathekonta）。"
+        },
+        {
+          "from": "epictetus:theme:roles-providence",
+          "to": "epictetus:theme:dichotomy-of-control",
+          "label": "天命根基",
+          "note": "对宙斯和宇宙理性秩序的信任，说明为何外在际遇的安排“并不取决于我们”却仍值得坦然承接。"
+        }
+      ],
       "works": [
         {
           "id": "epictetus:work:discourses",
           "title": "谈话录",
           "aliases": [],
           "year": "约108",
-          "maturity": "guided",
-          "description": "生动还原爱比克泰德课堂上直逼灵魂的问答与训诫，全面阐发道德选择、天命信任与公民角色义务。",
-          "attribution": "由弟子阿里安（Arrian）记录整理",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "现存四卷 95 章课堂实录（原八卷），以鲜活犀利的通俗希腊语（Koine）苏格拉底式对话，系统展开“取决于我们之事”、表象检验、天命、角色义务、三重修习与内在自由。",
+          "attribution": "弟子弗拉维乌斯·阿里安据尼科波利斯课堂记录整理",
+          "edition": "卷一至四（共 95 章）；H. Schenkl Teubner 本（1916）/ W. A. Oldfather Loeb 本（1925–1928）",
+          "source": "https://classics.mit.edu/Epictetus/discourses.html",
+          "catalog": "https://standardebooks.org/ebooks/epictetus/discourses/george-long",
+          "readingNote": {
+            "title": "全书导读：阿里安致格利乌斯信与苏格拉底式课堂",
+            "summary": "阿里安强调这些并非雕琢文辞，而是当年亲耳所闻、旨在当场震醒听众心灵的随堂笔录（hypomnemata）。",
+            "location": "现存四卷（卷一 30 章、卷二 26 章、卷三 26 章、卷四 13 章）",
+            "closeReading": "研读《谈话录》时，不可把爱比克泰德误解为冷漠宿命论者或纯粹学术逻辑讲师：他在序信之后开宗明义（1.1）即追随“理性使用表象”这一神圣馈赠，把苏格拉底面对死亡与暴政的从容（1.9、1.29、4.1）作为活榜样，又将斯多葛三部曲转化为“欲求—冲动—同意”三大实操课程（3.2）。各卷反复用角斗士、球赛、舞台演员与旅馆过客等生活譬喻，迫使学子立刻把抽象命题译成当下反应。",
+            "sources": [
+              {
+                "label": "SEP · Epictetus §1–5",
+                "url": "https://plato.stanford.edu/entries/epictetus/"
+              },
+              {
+                "label": "MIT Classics · The Discourses",
+                "url": "https://classics.mit.edu/Epictetus/discourses.html"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "epictetus:work:discourses:sec:book1-power",
+              "kind": "chapter",
+              "name": "卷一·取决于我们与道德意愿（Prohairesis）",
+              "title": "《谈话录》卷一·取决于我们与道德意愿（Prohairesis）",
+              "location": "1.1、1.4、1.6、1.18、1.28–29",
+              "text": "1.1 开篇确立全书基石：众神已将一切外在事物的支配权收归宇宙序列，唯独将“对表象的正确使用”赋予人手，使之天然不受阻拦——暴君能斩断颈项却永远无从强迫一个人的“道德意愿”（prohairesis）。1.4 锋芒直指沉迷注释克里西波斯书卷的虚荣学究，指出真正的进步只在于按“善恶唯在自己选择”重整欲求与厌恶。1.18 与 1.28 借悲剧《美狄亚》揭示苏格拉底式认知心理：作恶者皆被“此事于我有利”的错误表象所蒙蔽，故对待过错者不应愤怒，而应像怜悯盲人那样予以启导。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Epictetus/discourses.html",
+              "readingNote": {
+                "title": "精读要点：何谓“甚至宙斯也不能强迫的意愿”？",
+                "summary": "爱比克泰德把“我”缩微却又无限巩固到纯粹的理智同意与道德选择能力之中，从而立于不败之地。",
+                "location": "1.1.7–32；1.4.1–27；1.28.1–10",
+                "closeReading": "注意 1.1.23–25 中赫尔维迪乌斯·普里斯库斯与韦帕芗皇帝的经典对峙：“我可以让你掉脑袋——但我何时说过我是不死的？你是主宰尸体，我主宰自己的意愿。”同样深刻的是 1.28 对《美狄亚》手刃亲子的剖析：人绝不会在当下清醒地承认一件事总体上对自己是“真恶”却依然去同意它（只是出于对“复仇比留住孩子更可取”的扭曲误判）；这解释了为何道德教化在爱比克泰德看来本质上是认知表象的澄清训练。",
+                "sources": [
+                  {
+                    "label": "SEP · Epictetus §4.3–4.5",
+                    "url": "https://plato.stanford.edu/entries/epictetus/"
+                  },
+                  {
+                    "label": "MIT Classics · Discourses Book I",
+                    "url": "https://classics.mit.edu/Epictetus/discourses.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "epictetus:work:discourses:sec:book2-roles",
+              "kind": "chapter",
+              "name": "卷二·自信与谨慎并存、球戏譬喻及角色伦理",
+              "title": "《谈话录》卷二·自信与谨慎并存、球戏譬喻及角色伦理",
+              "location": "2.1、2.5、2.10、2.18",
+              "text": "2.1 颠覆常人习惯，教导“向取决于自己选择之事怀有谨慎（eulabeia），向不取决于自己的外物怀有自信（tharros）”。2.5 以“传球游戏”示范如何兼顾“大度超脱”与“认真投入”：皮球本身无所谓好坏（生死财产皆然），但传接球时的专注技艺与品格却极为重要——犹如苏格拉底在法庭上既把身体性命当作身外之球，又精审打磨自己的灵魂。2.10 推出著名的“名分与角色”（prosopa）推理：先认识自己作为“理智之人”“宇宙公民”，再推知儿子、父亲、兄长、议员各自相应的恰当职责（kathekonta）。2.18 则传授迎战诱人或惊惧印象的格斗法则。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Epictetus/discourses.html",
+              "readingNote": {
+                "title": "精读要点：“球戏”如何破解斯多葛虚无怠惰指责？",
+                "summary": "外物（健康、财富、胜败）在道德价值上虽属无所谓物（adiaphora），但在“如何善用这些材料”上仍要求全力以赴的技艺。",
+                "location": "2.1.1–13；2.5.1–29；2.10.1–23；2.18.23–32",
+                "closeReading": "外部批评者常诘难斯多葛：既然健康与疾病、胜负与财产都算不上真正的善恶，人何必还要认真谋生、从政或照顾家人？2.5 的球戏隐喻精准答复：正因为生活提供给我们的“材料”（hyle，好比球或棋子）是中立的，我们恰恰要通过“如何严谨、公正、沉着地使用这些材料”来彰显德性。2.18 末尾甚至喊出斯多葛最著名的心理停顿咒语：“且慢，表象！让我先看清你究竟是什么、从何而来，并把你放进规则之尺下检验。”",
+                "sources": [
+                  {
+                    "label": "SEP · Epictetus §4.4–4.6",
+                    "url": "https://plato.stanford.edu/entries/epictetus/"
+                  },
+                  {
+                    "label": "MIT Classics · Discourses Book II",
+                    "url": "https://classics.mit.edu/Epictetus/discourses.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "epictetus:work:discourses:sec:book3-topoi",
+              "kind": "chapter",
+              "name": "卷三·三重修习纲领、克己操练与犬儒使命",
+              "title": "《谈话录》卷三·三重修习纲领、克己操练与犬儒使命",
+              "location": "3.2、3.12、3.22、3.24",
+              "text": "3.2 完整给出爱比克泰德教育法的核心框架——进步者必须演练的三大领域（topoi）：1）欲求与厌恶的训练（绝不向无法掌控之事伸手，免于受挫与激情）；2）行动冲动与恰当义务的训练（顺理而不鲁莽无情）；3）不轻率同意模糊印象与逻辑悖论的防误训练。3.12 批评哗众取宠的自虐表演，主张操练（askesis）须暗中矫治自身积习；3.22 刻画不谋私产、受宙斯派遣向世人宣告“善恶不在肉体而在内在选择”的理想犬儒侦察兵；3.24 则严厉训练内心不依恋随时可能归还主人的亲友与居所。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Epictetus/discourses.html",
+              "readingNote": {
+                "title": "精读要点：3.2 三重修习（Topoi）的教育次第",
+                "summary": "爱比克泰德把传统斯多葛学院的伦理、自然学与逻辑三科重组为由浅入深的心灵操练顺序。",
+                "location": "3.2.1–18；3.12.1–17；3.22；3.24",
+                "closeReading": "现代思想史家皮埃尔·阿多（Pierre Hadot）对 3.2 的解读影响深远：爱比克泰德倒转了一般学校先狂背三段论逻辑的做法——初学者的第一要务是整顿欲求与厌恶（先学会不抱怨、不被激怒、接受宇宙必然秩序），其次才能在家庭城邦关系中稳妥履职，最后才有资格研习模态逻辑与“主宰论证”（3.2.5、3.2.6–18）来加固已有品格；否则一个连妻儿灾病都应付不了的学者跑去沉迷逻辑诡辩，只会越学越傲慢虚妄。",
+                "sources": [
+                  {
+                    "label": "SEP · Epictetus §3 & §5",
+                    "url": "https://plato.stanford.edu/entries/epictetus/"
+                  },
+                  {
+                    "label": "MIT Classics · Discourses Book III",
+                    "url": "https://classics.mit.edu/Epictetus/discourses.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "epictetus:work:discourses:sec:book4-freedom",
+              "kind": "chapter",
+              "name": "卷四·论真正的自由与持续警醒（Prosoche）",
+              "title": "《谈话录》卷四·论真正的自由与持续警醒（Prosoche）",
+              "location": "4.1、4.4、4.12",
+              "text": "卷四第 1 章《论自由》（全书最长一章）以出身奴隶的切身洞察彻底重估自由概念：“自由人就是按自己意愿生活、既不受强迫也不受阻拦或强求之人”（4.1.1）。爱比克泰德辛辣拆穿罗马执政官与富豪的隐形奴役——凡渴求皇帝宠幸、官职或安逸清闲者，哪怕获释脱籍仍带着更沉重的内心锁链（4.1.6–58；4.4）；唯有把欲望只投向“取决于自己”之事、将外物视同随时交还的租借旅社者，才如第欧根尼和苏格拉底般拥有绝对自由。4.12 警醒道：一旦把“注意”（prosoche）推迟到“明天”，今天松懈的一刻就会养成习惯性败退。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Epictetus/discourses.html",
+              "readingNote": {
+                "title": "精读要点：外在奴籍、内在不自由与“明天再说”的陷阱",
+                "summary": "4.1 揭示自由与欲望结构直接相关：只要我极度渴求他人手中的东西，他人便立即成了我的主人。",
+                "location": "4.1.1–177；4.12.1–21",
+                "closeReading": "经历过罗马宫廷宠臣埃帕夫洛狄托斯家奴生涯的爱比克泰德写下 4.1 极具震撼力：人往往幻想“只要得到自由身份/升任元老/退休归隐就自由了”，却不知那不过是换了一位要求更苛刻的隐形暴君（荣华或对失去的恐惧）。只有像 4.1.81–110 所指出的“把城堡交出去”——不再用肉身与私产去和命运对赌，而是守护那座“任何人都无法攻破的小小堡垒”（即拒绝向虚假表象低头），自由才成为当下的现实。这正是《沉思录》反复自我提醒并最终引向萨特对读的思想源头。",
+                "sources": [
+                  {
+                    "label": "SEP · Epictetus §4.7 & §6",
+                    "url": "https://plato.stanford.edu/entries/epictetus/"
+                  },
+                  {
+                    "label": "MIT Classics · Discourses Book IV",
+                    "url": "https://classics.mit.edu/Epictetus/discourses.html"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "epictetus:work:enchiridion",
@@ -2890,11 +3990,108 @@ window.philosophyAtlasData = {
             "Enchiridion"
           ],
           "year": "约125",
-          "maturity": "guided",
-          "description": "53 条凝练如格言的斯多葛实践纲要，开篇即确立控制二分法，历代被奉为逆境修身经典。",
+          "maturity": "deep",
+          "description": "阿里安自《谈话录》精炼编成的 53 节实用格言集（原意“随时握于手中的短剑/指南”），以凌厉警策的口吻浓缩控制二分法、表象防卫与日常自省法度，自晚古辛普利修评注至文艺复兴与近代影响极深。",
           "attribution": "阿里安自《谈话录》摘编",
-          "readingNote": null,
-          "sections": []
+          "edition": "全 53 节（§§1–53）；Gerard Boter Teubner 校勘本（2007）",
+          "source": "https://classics.mit.edu/Epictetus/epicench.html",
+          "catalog": "https://standardebooks.org/ebooks/epictetus/short-works/george-long",
+          "readingNote": {
+            "title": "全书导读：随身短刃般的“精神急救手册”",
+            "summary": "《手册》略去课堂长篇辩论，只留下危机发生瞬间足以立刻定神的 53 条行动指令。",
+            "location": "§§1–53",
+            "closeReading": "切忌把《手册》当作一套脱节于神学和逻辑的浅薄自助格言。它在内部依循与《谈话录》一致的修习结构推进：开宗明义划出“取决于我们 vs 不取决于我们”（§§1–14），随即讨论如何在人生舞台与社会角色中恰当行动（§§15–33），接着密集针对虚荣、炫学与空谈下药（§§46–52），最终在第 53 节将斯多葛宗教顺服（克莱安忒斯《宙斯颂》）与苏格拉底面对迫害和死刑的镇定誓言（《克里同》《申辩》）熔为一炉，标明全书真正的精神谱系。",
+            "sources": [
+              {
+                "label": "SEP · Epictetus §1 & §6",
+                "url": "https://plato.stanford.edu/entries/epictetus/"
+              },
+              {
+                "label": "MIT Classics · Enchiridion",
+                "url": "https://classics.mit.edu/Epictetus/epicench.html"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "epictetus:work:enchiridion:sec:control-judgments",
+              "kind": "chapter",
+              "name": "控制二分法与“扰乱人的是判断”",
+              "title": "《手册》控制二分法与“扰乱人的是判断”",
+              "location": "§§1–11（重点 §§1、5、8、11）",
+              "text": "第 1 节劈头区分两类事物：观念、冲动、欲求与厌恶“取决于我们”，本性自由无碍；身体、财产、名声与权位“不取决于我们”，既脆弱又受制于他人——并警告向那迎面而来的苛严表象直呼“你只是表象，绝非你表面充当的东西”。第 5 节道出全书最著名心理洞见：“扰乱人们的并非事物本身，而是人们对事物的判断（dogmata）”；故死亡并不可怕，可怕的是“死亡可怕”的判断。第 8 节确立接纳顺应原则（不求事顺我意，唯愿事如其然），第 11 节提出把失去改称为“归还”。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Epictetus/epicench.html",
+              "readingNote": {
+                "title": "精读要点：认知判断如何制造痛苦，以及“归还”之心",
+                "summary": "第 1 与第 5 节奠定了后来从蒙田、帕斯卡到现代认知行为疗法（CBT）共同追认的核心原理。",
+                "location": "§§1–11",
+                "closeReading": "注意第 11 节“永远不要对任何事物说‘我失去了它’，而要说‘我归还了它’”（哪怕是心爱的配偶或孩子离世）常引起现代读者“是否过于冷酷”的质疑；但结合第 3 节与《谈话录》3.24 可知，爱比克泰德并非禁止爱人，而是提醒人在爱与陪伴的每一刻都清醒记得对方不是永久归我所有的私有物，犹如在人生旅舍短住的同行者——正因不幻想永占，反而消除了日后痛失时的怨天尤人与暴怒（第 5 节：指责他人无知、怨己初步、唯有谁也不怨方成哲人）。",
+                "sources": [
+                  {
+                    "label": "SEP · Epictetus §4.5",
+                    "url": "https://plato.stanford.edu/entries/epictetus/"
+                  },
+                  {
+                    "label": "MIT Classics · Enchiridion §§1–11",
+                    "url": "https://classics.mit.edu/Epictetus/epicench.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "epictetus:work:enchiridion:sec:roles-nature",
+              "kind": "chapter",
+              "name": "人生舞台角色与自然尺度",
+              "title": "《手册》人生舞台角色与自然尺度",
+              "location": "§§17、26、29–33",
+              "text": "第 17 节将人生喻为剧作家派定戏份的戏剧：剧本长短及扮演乞丐、残障者、执政官还是平民并不由演员挑选，演员唯一的责任是“把派给自己的角色（prosopon）演得出色”。第 26 节传授极具洞察力的“旁观祛魅法”：邻居奴仆打破杯子时我们能平静安慰“常有之事”，轮到自家杯子碎裂却暴跳如雷，唯有借用他处已然承认的自然法则才可恢复平常心。第 29–33 节依次指导行前权衡代价（29）、从父子公民等具体关系推出本分（30）、对众神持正见与恰当占卜（31–32）以及审慎节制的日常言行准则（33）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Epictetus/epicench.html",
+              "readingNote": {
+                "title": "精读要点：从社会关系（Scheseis）度量义务与冷静换位",
+                "summary": "角色戏份不由自己选，演好戏份的尊严却完全在己；职责永远是具体关系中的恰当回应。",
+                "location": "§§17, 26, 29–33",
+                "closeReading": "第 30 节精炼总结了斯多葛义务论：“职责（kathekonta）大致按关系来衡量”——即便对方是个坏父亲，自然赋予你的关系名称仍是“父亲”而非“好父亲”，因此仍须保持儿子应有的忍让敬重与忠诚。这并非提倡屈从恶行，而是坚守：别人的不公只会损害别人的品格，唯独我若因此报复失节，才真正伤害了自己（参 §20“辱骂你的不是打人者或骂人者，而是你把这看作侮辱的判断”）。",
+                "sources": [
+                  {
+                    "label": "SEP · Epictetus §4.6",
+                    "url": "https://plato.stanford.edu/entries/epictetus/"
+                  },
+                  {
+                    "label": "MIT Classics · Enchiridion §§17–33",
+                    "url": "https://classics.mit.edu/Epictetus/epicench.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "epictetus:work:enchiridion:sec:practice-hymn",
+              "kind": "chapter",
+              "name": "以行动代空谈与克莱安忒斯赞神诗",
+              "title": "《手册》以行动代空谈与克莱安忒斯赞神诗",
+              "location": "§§46–53",
+              "text": "末段集中打击哲学学院里的口头炫耀：第 46 节斥责在庸众前大谈原则，比喻“绵羊不会吐出吃下的草证明自己吃得多，而是暗中消化后长出羊毛与乳汁”；第 48 节对比平庸者（专把损益归咎外界）、初进者（不再责怪别人只暗责自己）与成熟哲人（既不怪人亦不自责）；第 49–52 节提醒读懂克里西波斯并非为了拿来吹嘘，当即此时此地就要投入奥林匹克赛场般的实战演练，行动实践永远先于空洞理论论证。最后第 53 节以克莱安忒斯《宙斯颂》（“宙斯与命运请引我前行，纵使抗拒亦必相随，甘愿从之岂非贤者”）、《克里同》（43d）及《申辩》（30c–d，“阿尼图斯与美勒图斯能杀我，却不能害我”）作结。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Epictetus/epicench.html",
+              "readingNote": {
+                "title": "精读要点：消化原则如长羊毛，与三重结语的精神定位",
+                "summary": "第 53 节以斯多葛天命礼赞与苏格拉底受死誓言收束全书，明示爱比克泰德自我定位为“斯多葛化的苏格拉底”。",
+                "location": "§§46–53（重点 §§46、48、51–53）",
+                "closeReading": "第 52 节精准划分了哲学的三个层级：第一最迫切的是“实行原则”（不可撒谎）；第二是“逻辑论证”（为何不可撒谎）；第三是“夯实并剖析论证自身”（何谓证明、矛盾与真假）。爱比克泰德辛辣吐槽当代人彻底把秩序颠倒——倾尽全力精研第三层的逻辑反驳技巧，却在第一层的撒谎与贪婪中照行不误。而第 53 节并置克莱安忒斯诗句与柏拉图《申辩》名言，既显示晚期斯多葛对苏格拉底人格典范的崇高认同，也提示后世“命运拖着不愿者走，引领愿者前行”的宇宙伦理态度。",
+                "sources": [
+                  {
+                    "label": "SEP · Epictetus §2 & §5",
+                    "url": "https://plato.stanford.edu/entries/epictetus/"
+                  },
+                  {
+                    "label": "MIT Classics · Enchiridion §§46–53",
+                    "url": "https://classics.mit.edu/Epictetus/epicench.html"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -2911,50 +4108,321 @@ window.philosophyAtlasData = {
       "dates": "前341–前270",
       "era": "ancient",
       "domain": "ethics",
-      "maturity": "catalog",
-      "summary": "希腊化时期最具治疗气质的伦理哲学家。伊壁鸠鲁改造德谟克利特原子论（引入“偏斜”打破决定论），并将自然学直接服务于伦理目标：祛除对神罚与死亡的恐惧，追求身体无痛与灵魂宁静的节制快乐。",
+      "maturity": "deep",
+      "summary": "希腊化时期最具治疗气质的自然主义伦理学家。伊壁鸠鲁修正德谟克利特机械原子论（引入重量向下运动、物理极小单元与原子“偏斜”以破除铁律宿命），建立以感觉、前概念与苦乐感受为真理标准的准则学，借自然解释祛除神罚与死亡恐怖，并将人生至善界定为身体无痛（aponia）与灵魂宁静（ataraxia）的简朴快乐、审慎智慧与友爱共处。",
+      "scopeNote": "原著逾三百卷大多散佚，主要依托第欧根尼·拉尔修《名哲言行录》卷十保存的三封长信与四十条《主要学说》，辅以梵蒂冈箴言集、赫库兰尼姆纸草及卢克莱修《物性论》补证。",
       "source": "https://plato.stanford.edu/entries/epicurus/",
+      "additionalSources": [
+        {
+          "label": "SEP · Ancient Atomism",
+          "url": "https://plato.stanford.edu/entries/atomism-ancient/"
+        },
+        {
+          "label": "SEP · Lucretius",
+          "url": "https://plato.stanford.edu/entries/lucretius/"
+        },
+        {
+          "label": "Diogenes Laertius Book X (Attalus 英译)",
+          "url": "https://www.attalus.org/old/diogenes10a.html"
+        }
+      ],
+      "corpus": {
+        "note": "现存一手核心文本保存于第欧根尼·拉尔修《名哲言行录》卷十（DL X.1–154），包括《致希罗多德信》（X.35–83）、《致皮托克勒斯信》（X.84–116）、《致美诺凯信》（X.122–135）与 40 条《主要学说》（Kyriai Doxai，X.139–154）。另有 1888 年发现于梵蒂冈抄本的 81 条《梵蒂冈箴言集》（VS），以及赫库兰尼姆火山灰纸草保存的 37 卷本《论自然》残篇（以第 25 卷最为关键）。权威辑校本包括 Hermann Usener《Epicurea》（1887）、Cyril Bailey 校译本（1926）、Graziano Arrighetti《Epicuro: Opere》（1973）及 Long & Sedley《希腊化哲学家》（1987）。",
+        "references": [
+          {
+            "label": "SEP · Epicurus 主条目",
+            "url": "https://plato.stanford.edu/entries/epicurus/"
+          },
+          {
+            "label": "Diogenes Laertius X · 生平与准则学概要",
+            "url": "https://www.attalus.org/old/diogenes10a.html"
+          }
+        ]
+      },
       "keywords": [
         "快乐主义",
         "免于痛苦",
         "原子偏斜",
-        "死亡无害"
+        "死亡无害",
+        "四药方"
       ],
       "themes": [
         {
           "id": "epicurus:theme:ataraxia",
-          "title": "节制快乐与灵魂宁静",
-          "guide": "伊壁鸠鲁的快乐绝非纵欲享乐，而是“身体无痛苦、灵魂无纷扰”（ataraxia）；明智区分自然必要欲求与空虚欲求，推崇简朴生活与真挚友谊。",
+          "title": "静态快乐、欲望节制与实践明智",
+          "guide": "伊壁鸠鲁的快乐主义绝非纵欲主义：他区别处于运动满足中的动态快乐与作为痛苦彻底消除之平衡态的“静态快乐”（身体无痛 aponia 与灵魂无扰 ataraxia），借“自然且必要”“自然但不必要”“空虚妄念”三分欲望，论证唯有依托实践智慧（phronesis）的简朴自足生活才能通向至乐。",
           "workIds": [
-            "epicurus:work:letters"
+            "epicurus:work:letters",
+            "epicurus:work:principal-doctrines"
           ]
         },
         {
           "id": "epicurus:theme:death-gods",
-          "title": "祛除神惧与死亡恐惧",
-          "guide": "名言“我们存在时死亡不在，死亡来临时我们已不在”；众神居于星际间安享至福而不干预人间，以此为人类解除宗教与生死焦虑。",
+          "title": "破除神惧与“死亡与我们无关”",
+          "guide": "针对支配人类焦虑的两大精神根源，伊壁鸠鲁一方面从“神乃永生至福之物”推出神明绝无愤怒与烦扰、不干预尘世祸福；另一方面以灵魂随肉体瓦解而丧失一切感知论证“死亡与我们无关”——我们存在时死亡不在，死亡来临时我们已不在，凝练为学派核心“四药方”。",
           "workIds": [
-            "epicurus:work:letters"
+            "epicurus:work:letters",
+            "epicurus:work:principal-doctrines"
           ]
         },
         {
           "id": "epicurus:theme:atom-swerve",
-          "title": "原子偏斜与自由可能",
-          "guide": "主张原子在下落中会发生微小自发偏斜，既解释原子碰撞生成万物，也为人类行动留出不受铁律宿命吞噬的自由空间。",
+          "title": "原子与虚空、自然学祛魅及自由能动性",
+          "guide": "遵循“无不能生有、有不能归无”，确立宇宙唯由不可分割的原子与无限虚空构成；既以自然多重解释取代天象神罚恐惧，又在《论自然》第 25 卷与后学卢克莱修所传“原子偏斜”（clinamen）学说中打破严格因果宿命论，为自主理性选择（ta par' hemas）留下空间。",
           "workIds": [
-            "epicurus:work:letters"
+            "epicurus:work:letters",
+            "epicurus:work:on-nature"
+          ]
+        },
+        {
+          "id": "epicurus:theme:canon-justice",
+          "title": "感觉准则学、友爱与契约正义",
+          "guide": "在准则学（Canonics）中确立感觉（“一切感觉皆真”）、前概念（prolepsis）与苦乐感受为真理标准，把谬误严格归于心灵妄加的臆断（doxa）；在社会伦理中拒绝柏拉图式超越正义理念，将正义界定为“彼此不伤害也不受伤害的互利契约”，而把退出政治纷争后的真挚友爱誉为幸福最可靠的护盾。",
+          "workIds": [
+            "epicurus:work:letters",
+            "epicurus:work:principal-doctrines"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "epicurus:theme:canon-justice",
+          "to": "epicurus:theme:atom-swerve",
+          "label": "准则奠基",
+          "note": "感觉的绝对可靠性与词语原初前概念为“物体与虚空”物理公理提供经验判准。"
+        },
+        {
+          "from": "epicurus:theme:atom-swerve",
+          "to": "epicurus:theme:death-gods",
+          "label": "自然祛魅",
+          "note": "原子重组分解的自然学证明灵魂可朽且天象无需神意操纵，从而彻底拔除恐惧根源。"
+        },
+        {
+          "from": "epicurus:theme:death-gods",
+          "to": "epicurus:theme:ataraxia",
+          "label": "治疗扫障",
+          "note": "只有摆脱神谴与死后受苦的阴霾，节制欲望与灵魂安宁（ataraxia）才能真正实现。"
+        },
+        {
+          "from": "epicurus:theme:ataraxia",
+          "to": "epicurus:theme:canon-justice",
+          "label": "花园共同体",
+          "note": "远离功名逐鹿而与友人结盟、守持互不伤害的契约正义，为个体持久的宁静快乐提供现实保障。"
+        }
+      ],
       "works": [
         {
           "id": "epicurus:work:letters",
-          "title": "致赫罗多德、致美诺凯信与主要学说",
-          "aliases": [],
+          "title": "致希罗多德、致皮托克勒斯与致美诺凯信",
+          "aliases": [
+            "致赫罗多德、致美诺凯信与主要学说"
+          ],
           "year": "约前300",
+          "maturity": "deep",
+          "description": "完整传世的三封教学纲要长信（保存于第欧根尼·拉尔修《名哲言行录》卷十 DL X.35–135），依次浓缩伊壁鸠鲁的原子自然学、天象多重解释法与治疗伦理学。",
+          "edition": "Diogenes Laertius 卷十（DL X.35–135）；Cyril Bailey / Graziano Arrighetti 校勘本",
+          "source": "https://classics.mit.edu/Epicurus/menoec.html",
+          "catalog": "https://www.attalus.org/old/diogenes10b.html",
+          "additionalSources": [
+            {
+              "label": "Diogenes Laertius X.35–116（希罗多德与皮托克勒斯信）",
+              "url": "https://www.attalus.org/old/diogenes10b.html"
+            },
+            {
+              "label": "Diogenes Laertius X.122–154（美诺凯信与主要学说）",
+              "url": "https://www.attalus.org/old/diogenes10c.html"
+            }
+          ],
+          "readingNote": {
+            "title": "全编导读：作为随身记忆工具的“纲要书信”",
+            "summary": "三封长信并非供学者消遣的玄谈，而是供花园学派弟子随时背诵演练、以自然哲学支撑心灵安宁的压缩纲要。",
+            "location": "DL X.35–135",
+            "closeReading": "伊壁鸠鲁明确将自然学置于伦理治疗之下（KD 11：“如果我们不畏惧天象与死亡，就不必研究自然学”）。读这三封信应留意其严格层递结构：《致希罗多德信》夯实物质不可灭、原子与虚空、感知映象（eidola）与灵魂可朽等“唯一必然真理”；《致皮托克勒斯信》示范如何用不拘泥于单一猜想的“多重自然解释法”去神秘化；《致美诺凯信》则直接开出破除神惧、死惧、区分欲望与追求明智至乐的伦理总方。",
+            "sources": [
+              {
+                "label": "SEP · Epicurus §3–4",
+                "url": "https://plato.stanford.edu/entries/epicurus/"
+              },
+              {
+                "label": "Attalus · DL X.35–116",
+                "url": "https://www.attalus.org/old/diogenes10b.html"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "epicurus:work:letters:sec:herodotus",
+              "kind": "chapter",
+              "name": "致希罗多德信：原子、虚空与灵魂可朽",
+              "title": "《致希罗多德信》：原子、虚空与灵魂可朽",
+              "location": "DL X.35–83",
+              "text": "以“无不能生有、有不能归无”（38–39）立论，论证宇宙在物体数目与虚空广延上皆无限，不可分割且仅具大小、形状与重量三种内在性质的原子在虚空中以同等极速运动（39–62）。物体表面持续脱落极薄原子膜（eidola）撞击感官引起知觉，一切感觉皆真，谬误唯生于心灵擅自添附的臆断（46–52）。第 63–68 节论证灵魂亦是由如风、热、气及更精细微粒构成的物质聚合，依赖躯体包裹才能产生感觉，躯体一旦解体灵魂随之离散。",
+              "editorialPassage": true,
+              "reference": "https://www.attalus.org/old/diogenes10b.html",
+              "readingNote": {
+                "title": "精读要点：物理极小元、“一切感觉皆真”与灵魂物性",
+                "summary": "伊壁鸠鲁修改了德谟克利特原子论：承认物体在思想与物理上的极小有限单位（elachista），并捍卫感觉本身绝不犯错。",
+                "location": "DL X.35–83（守恒 38–39；映象与真理 46–52；极小元与等速 56–62；灵魂 63–68）",
+                "closeReading": "注意两个常被误解的精妙论点：1）“一切感觉皆真”（结合 DL X.31–32）并非说远看方塔显圆就是真的存在一个圆塔，而是说视觉感官忠实被动地接纳了撞入眼膜的、边角在长途空气碰撞中磨圆的“映象”物理事实——判断“那个塔本身是圆的”才是心灵附加的易错意见（doxa），须靠走近后的正面见证（epimartyresis）检验；2）关于极小单元（56–59）与原子在虚空中不受重量影响均以等速移动（61–62），是伊壁鸠鲁超越早先德谟克利特的关键物理修正。本信并未直接提及“原子偏斜”（clinamen），该环节须结合卢克莱修《物性论》II.216–293 对读。",
+                "sources": [
+                  {
+                    "label": "SEP · Epicurus §3",
+                    "url": "https://plato.stanford.edu/entries/epicurus/"
+                  },
+                  {
+                    "label": "SEP · Ancient Atomism §4",
+                    "url": "https://plato.stanford.edu/entries/atomism-ancient/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "epicurus:work:letters:sec:pythocles",
+              "kind": "chapter",
+              "name": "致皮托克勒斯信：天象与“多重解释法”",
+              "title": "《致皮托克勒斯信》：天象与“多重解释法”",
+              "location": "DL X.84–116",
+              "text": "系统探讨日月星辰运行、日月食、雷电、飓风、地震与彗星等遥远天象及气象变化，确立著名的“多重解释方法”（pleonachos tropos，§§86–88）：与“万物由原子与虚空构成”等唯一真实的第一原理不同，对于距人类感官遥远而无法近距检证的天体与气象事件，凡与地面可观察现象相符的自然原因均应并存接纳，不可在缺乏确证时独断锁定单一解释，以免重新跌回神话臆测与宗教恐怖。",
+              "editorialPassage": true,
+              "reference": "https://www.attalus.org/old/diogenes10b.html",
+              "readingNote": {
+                "title": "精读要点：为什么追求灵魂安宁不要求天文学定于一尊？",
+                "summary": "与柏拉图、亚里士多德追求几何天球单一精确模型相反，伊壁鸠鲁认为只要排除了神意干预，多种自然假说并存恰恰最符合经验审慎。",
+                "location": "DL X.84–116（方法原则 85–88）",
+                "closeReading": "这封信深刻体现了伊壁鸠鲁的经验论节制与实用目的：天文学和气象学本身并不独立具有至高尊严（不像亚里士多德尊奉天体为神圣永恒），研究它们的唯一目标是消除因无知而生的敬畏与战栗。既然地面生活经验显示同一现象（例如风雷或阴影遮蔽）可由不止一种物质过程造成，强行挑出唯一解释反而违背“以可见推不可见”的准则而沦为神学化的独断论（87）。",
+                "sources": [
+                  {
+                    "label": "SEP · Epicurus §3",
+                    "url": "https://plato.stanford.edu/entries/epicurus/"
+                  },
+                  {
+                    "label": "Attalus · Letter to Pythocles (DL X.84–116)",
+                    "url": "https://www.attalus.org/old/diogenes10b.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "epicurus:work:letters:sec:menoeceus",
+              "kind": "chapter",
+              "name": "致美诺凯信：神明、死亡、欲望分类与至乐",
+              "title": "《致美诺凯信》：神明、死亡、欲望分类与至乐",
+              "location": "DL X.122–135",
+              "text": "伊壁鸠鲁伦理学的皇冠文本。开篇呼吁无论少长皆应投入哲学以疗愈灵魂（122）；继而重申神乃不朽至福之生灵，绝不降祸也不施恩（123–124）；提出经典的死亡对称与感知论证——一切善恶皆在感觉之中，死亡既是感觉之剥夺，则“我们在时死不在，死在时我们已不在”（124–127）。第 127–132 节划分三类欲望，澄清“快乐乃幸福生活之始与终”绝非纸醉金迷，而是身体免痛与灵魂无忧，且须以实践明智（phronesis）为诸德之母；末段斥责自然哲学家的铁律宿命，号召勤习此道以“如神明般生活于人间”（133–135）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Epicurus/menoec.html",
+              "readingNote": {
+                "title": "精读要点：静乐上限、神明之争与超越命运",
+                "summary": "伊壁鸠鲁既在古代罕见地把明智、正义与快乐紧密绑定，又留下了“神明究竟是真实原子实体还是思维理想范型”的注疏公案。",
+                "location": "DL X.122–135（神明 123–124；死亡 124–127；欲望与静乐 127–132；拒宿命 133–135）",
+                "closeReading": "精读时须盯住三大关键细节：1）第 131–132 节正本清源，反驳把快乐主义污蔑为酒色豪宴的诽谤——简朴的清水麦饼在解除饥渴时即带来至高快乐；2）第 132 节称明智（phronesis）比哲学本身更可贵，表明没有明智对长远苦乐的审慎权衡，既谈不上快乐也无从成为德性之人；3）第 134 节宣称“宁信众神神话，也不愿做自然哲学家命运（heimarmene）的奴隶”，因为前者尚可通过祈祷和解，严格决定论却毫无转圜余地，这直接呼应后文或《论自然》对自由能动性的捍卫。另外关于 123 节“众神存在”：学界仍有“实在论”（居于世界间隙 intermundia 的极微原子复合体）与“理想论”（由前概念凝成的至福理想典范）之争。",
+                "sources": [
+                  {
+                    "label": "SEP · Epicurus §4",
+                    "url": "https://plato.stanford.edu/entries/epicurus/"
+                  },
+                  {
+                    "label": "MIT Classics · Letter to Menoeceus",
+                    "url": "https://classics.mit.edu/Epicurus/menoec.html"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "epicurus:work:principal-doctrines",
+          "title": "主要学说与梵蒂冈箴言集",
+          "aliases": [
+            "主要学说",
+            "Kyriai Doxai"
+          ],
+          "year": "约前300–前270",
+          "maturity": "deep",
+          "description": "伊壁鸠鲁学派日常背诵默想的格言精粹，涵盖第欧根尼·拉尔修传录的 40 条《主要学说》（含开篇“四药方”与末段契约正义论）及 1888 年发现的 81 条《梵蒂冈箴言集》。",
+          "edition": "《主要学说》（KD 1–40，DL X.139–154）；《梵蒂冈箴言集》（VS 1–81，Cod. Vat. gr. 1950）",
+          "source": "https://classics.mit.edu/Epicurus/princdoc.html",
+          "catalog": "https://www.attalus.org/old/diogenes10c.html",
+          "readingNote": {
+            "title": "全编导读：格言编次与花园学派的治疗仪式",
+            "summary": "前四条凝成著名的“四药方”（Tetrapharmakos），随后逐次展开快乐上限、明智德性、认识检验、友爱安全与契约正义。",
+            "location": "KD 1–40（DL X.139–154）；VS 1–81",
+            "closeReading": "与长篇学术论文不同，KD 与 VS 的句式专为记忆与即时心理自救而打造。前四条在赫库兰尼姆纸草菲洛德谟残篇（PHerc. 1005）中被称作“四重良药”（勿畏神，勿忧死；善易得，恶易忍）；中间多条辨析时间与自然欲求的极限（无尽时间与有限时间只要以理智界定极限，快乐同样圆满，KD 19–21）；末段（KD 31–40）则以冷静罕见的实用契约论重新界定自然正义，并把《梵蒂冈箴言集》中对公共名利囚笼的逃离（VS 58）与友爱的自身价值（VS 23）紧密衔接起来。",
+            "sources": [
+              {
+                "label": "SEP · Epicurus §4–6",
+                "url": "https://plato.stanford.edu/entries/epicurus/"
+              },
+              {
+                "label": "MIT Classics · Principal Doctrines",
+                "url": "https://classics.mit.edu/Epicurus/princdoc.html"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "epicurus:work:principal-doctrines:sec:tetrapharmakos",
+              "kind": "chapter",
+              "name": "“四药方”与德性—快乐不可分",
+              "title": "《主要学说》“四药方”与德性—快乐不可分",
+              "location": "KD 1–5（DL X.139–140）",
+              "text": "开篇五条立下伊壁鸠鲁治疗哲学的总纲：其一，至福不朽之存在既无烦扰亦不施烦扰于人，无怒无私（KD 1）；其二，死亡与我们无关，分解之物毫无感觉（KD 2）；其三，快乐数量之极限正在于一切痛苦的消除——凡达到免痛之境，快乐不再递增只能变化（KD 3、18）；其四，肉体剧痛短暂，久痛则轻，故不难承受（KD 4）。KD 5 随即确立双向蕴含定理：不活得明智、高尚与正义便不能活得快乐，反之不活得快乐亦不能活得明智、高尚与正义。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Epicurus/princdoc.html",
+              "readingNote": {
+                "title": "精读要点：静态快乐的“上限”与德性的工具论张力",
+                "summary": "为什么“消除一切痛苦”就已经是快乐的最大极限？这正是伊壁鸠鲁对抗昔兰尼派纯感官享乐的关键防线。",
+                "location": "KD 1–5（兼参 KD 18–21、VS 4）",
+                "closeReading": "KD 3 的“消除痛苦即快乐极限”极其反直觉却逻辑严谨：昔兰尼派把快乐仅看作感官刺痛般的动态愉悦（缺乏即痛苦、填补即快乐），必然导致欲望无止境膨胀；伊壁鸠鲁主张饥寒之痛一旦彻底消除，健康平静的“静态快乐”便已达致饱和顶点（山珍海味只能“变化”快乐滋味，不能令上限无限加倍，KD 18）。KD 5 与《致美诺凯信》132 则引起长期争论：若德性本质上服务于快乐目标，花园学派如何保证正义者在看似不会暴露的时刻仍信守德性（KD 34–35）？",
+                "sources": [
+                  {
+                    "label": "SEP · Epicurus §4",
+                    "url": "https://plato.stanford.edu/entries/epicurus/"
+                  },
+                  {
+                    "label": "Attalus · Principal Doctrines (DL X.139–154)",
+                    "url": "https://www.attalus.org/old/diogenes10c.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "epicurus:work:principal-doctrines:sec:friendship-justice",
+              "kind": "chapter",
+              "name": "友爱之道与契约正义论",
+              "title": "《主要学说》友爱之道与契约正义论",
+              "location": "KD 27–40；VS 23, 58",
+              "text": "KD 27–28 盛赞智慧为整个人生幸福备办的诸般事物中“莫大于获得友爱”，共同体中的安全信任令“一切恶皆有尽期”。KD 31–38 提出古代最彻底的社会契约正义论：自然正义既非柏拉图式先验理念亦非神授律条，而是人们出于彼此不伤害亦不受害之共同利益而订立的互利契约（KD 31）；不能立约的动物或部族无所谓正义与不义（KD 32）；法律仅当对共同生活有益时才算正义，若情境变迁不再有益便随之失效（KD 36–38）。《梵蒂冈箴言集》第 23 条更称“一切友爱皆因自身而值得选择，虽最初起于互助”，VS 58 则劝人挣脱“日常事务与政治牢笼”。",
+              "editorialPassage": true,
+              "reference": "https://www.attalus.org/old/diogenes10c.html",
+              "readingNote": {
+                "title": "精读要点：从隐居“无声生活”到近代社会契约先声",
+                "summary": "伊壁鸠鲁一边冷峻剖析政治法律的实用约定本质，一边把友爱提升为超越纯粹算计的精神家园。",
+                "location": "KD 27–40（重点 KD 27–28、31–38）；VS 23, 58",
+                "closeReading": "注意 KD 31–38 与 VS 23 之间极富魅力的学说张力：在城邦层面，伊壁鸠鲁把正义完全去神圣化——不义自身并非恶（KD 34），之所以不应违约行恶，是因为犯罪者永远无法确保自己终生逃脱惩罚恐惧（KD 35），这套“契约互不伤害”思路后来经卢克莱修卷五直接开启了霍布斯与近代契约论传统。但在花园小圈子内部，“友爱”却由最初出于安全需求发展到最终为朋友自身而爱甚至愿为友人受死（DL X.120；VS 23、28、52），体现出利己快乐论内部如何生长出真实利他纽带。",
+                "sources": [
+                  {
+                    "label": "SEP · Epicurus §5–6",
+                    "url": "https://plato.stanford.edu/entries/epicurus/"
+                  },
+                  {
+                    "label": "MIT Classics · Principal Doctrines",
+                    "url": "https://classics.mit.edu/Epicurus/princdoc.html"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "epicurus:work:on-nature",
+          "title": "论自然（赫库兰尼姆纸草残篇）",
+          "aliases": [],
+          "year": "约前300–前270",
           "maturity": "guided",
-          "description": "伊壁鸠鲁传世核心文本（保存于第欧根尼·拉尔修《名哲言行录》第十卷），简明概括原子自然学、感觉准则与快乐伦理。",
+          "description": "伊壁鸠鲁 37 卷本物理学与心灵哲学的宏篇巨著，现仅存赫库兰尼姆火山灰纸草残片。其中第 25 卷集中批判德谟克利特式还原决定论，论证随着理性成熟，心灵获得脱离初始原子构型约束的独立能动性（ta par' hemas），与卢克莱修所载“原子偏斜”共同构成自由意志争论的核心一手材料。",
+          "edition": "PHerc. 1191/1420/1056/697 等（Arrighetti / Laursen / Sedley 辑校）",
+          "source": "https://plato.stanford.edu/entries/epicurus/",
           "readingNote": null,
           "sections": []
         }
@@ -7284,8 +8752,44 @@ window.philosophyAtlasData = {
       "era": "ancient",
       "domain": "metaphysics",
       "maturity": "deep",
-      "summary": "西方哲学体系的奠基巨匠。柏拉图以戏剧性对话体裁建构起跨越理念论、知识与意见之分、灵魂三分、爱欲上升与正义城邦的宏阔哲学世界，并在晚期对话中自我批判理念论的逻辑难题。",
+      "summary": "西方系统哲学的奠基巨匠。柏拉图从苏格拉底式的伦理诘问出发，在中期对话中确立永恒不变的“理念”（相）、灵魂三分与哲学王城邦，彻底重构了存在、知识与正义的尺度；晚年又在《巴门尼德篇》《泰阿泰德篇》与《法律篇》中直面分有悖论、知识定义难题与制度限度，开启西方两千余年形而上学、认识论与政治哲学的核心论争。",
+      "scopeNote": "按“早期诘问对话—中期建设对话—晚期批判与立法对话”的通行学界分期编排，兼顾统一论（unitarian）与演变论（developmentalist）的阐释张力。",
       "source": "https://plato.stanford.edu/entries/plato/",
+      "additionalSources": [
+        {
+          "label": "SEP · Plato: Middle Period Metaphysics and Epistemology",
+          "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+        },
+        {
+          "label": "SEP · Plato's Ethics and Politics in The Republic",
+          "url": "https://plato.stanford.edu/entries/plato-ethics-politics/"
+        },
+        {
+          "label": "SEP · Plato's Parmenides",
+          "url": "https://plato.stanford.edu/entries/plato-parmenides/"
+        },
+        {
+          "label": "SEP · Plato on Knowledge in the Theaetetus",
+          "url": "https://plato.stanford.edu/entries/plato-theaetetus/"
+        }
+      ],
+      "corpus": {
+        "note": "现存对话通行按 1578 年 Henri Estienne（Stephanus）印本页码与栏号（如 509d–511e）引证。希腊文权威校勘本为牛津古典丛书（OCT）：E. A. Duke 等校第 1 卷（1995）、S. R. Slings 校《理想国》（2003）及 John Burnet 全五卷本（1900–1907）；英文全集通行 John M. Cooper 主编 Hackett 本（1997）。早期以《申辩》《美诺》展现苏格拉底诘问；中期《斐多》《会饮》《理想国》建构理念论与城邦蓝图；晚期《巴门尼德》《泰阿泰德》《蒂迈欧》《法律篇》转向概念辩证、自然宇宙与法治政体。另有“未成文学说”（图宾根学派据亚里士多德转述重构的“一与不定之二”本原论）的文献边界争议。",
+        "references": [
+          {
+            "label": "SEP · Plato 主条目",
+            "url": "https://plato.stanford.edu/entries/plato/"
+          },
+          {
+            "label": "SEP · Plato's Ethics",
+            "url": "https://plato.stanford.edu/entries/plato-ethics/"
+          },
+          {
+            "label": "SEP · Plato's Timaeus",
+            "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+          }
+        ]
+      },
       "keywords": [
         "理念论",
         "正义城邦",
@@ -7296,10 +8800,10 @@ window.philosophyAtlasData = {
         {
           "id": "plato:theme:forms",
           "title": "理念论与分有难题",
-          "guide": "变动不居的感性事物无法成为确定知识的对象，唯有永恒不变的“理念”（善、美、正义本身）是存在与认识的根基；晚期《巴门尼德篇》更坦诚检验理念分有的逻辑困境。",
+          "guide": "针对感性流变与智者派相对主义，柏拉图将美、善与正义等永恒不变的“相”（eidos）确立为存在与因果解释的真实根基；晚年《巴门尼德篇》更以“帆布困境”和“第三人论证”严厉拷问相与具体事物的分有关系。",
           "workIds": [
-            "plato:work:republic",
             "plato:work:phaedo",
+            "plato:work:republic",
             "plato:work:parmenides",
             "plato:work:timaeus"
           ]
@@ -7307,7 +8811,7 @@ window.philosophyAtlasData = {
         {
           "id": "plato:theme:knowledge-education",
           "title": "知识、意见与灵魂转向",
-          "guide": "以线段之喻与洞穴之喻区分影像、信念、推论与理性直观，强调真正的教育不是灌输信息，而是引导灵魂从阴影转向善的理念。",
+          "guide": "拒绝把学习当作向空容器灌输信息，而以回忆说、线段之喻和洞穴之喻划分影像、信念与理性直观；《泰阿泰德篇》脱离对超验理念的直接诉求，系统检验知觉、真信念与逻各斯能否穷尽“知识”定义。",
           "workIds": [
             "plato:work:meno",
             "plato:work:republic",
@@ -7317,9 +8821,10 @@ window.philosophyAtlasData = {
         {
           "id": "plato:theme:justice-polis",
           "title": "正义、灵魂三分与城邦秩序",
-          "guide": "针对“正义只是强者利益”的挑战，以城邦为放大镜对照灵魂的理性、激情与欲望三部分，论证正义本身即灵魂与共同体的内在和谐。",
+          "guide": "迎战色拉叙马霍斯“强权即正义”与格劳孔的契约自利假说，以城邦三阶层放大检视灵魂的理性、激情与欲望，论证正义本身即内在和谐；晚年《法律篇》则从哲学王理想转向混合政体与成文法制。",
           "workIds": [
             "plato:work:apology",
+            "plato:work:gorgias",
             "plato:work:republic",
             "plato:work:laws"
           ]
@@ -7327,11 +8832,11 @@ window.philosophyAtlasData = {
         {
           "id": "plato:theme:eros-soul",
           "title": "灵魂不朽、爱欲与善的生活",
-          "guide": "在《斐多篇》与《会饮篇》中将哲学界定为对智慧与美的阶梯式爱欲上升，超越肉身流逝而趋近永恒实在。",
+          "guide": "在《斐多篇》和《会饮篇》中，哲学被视为穿透生死流逝的生命修行：借灵魂不朽的四重论证与从个别形体之美攀升至美本身的“爱欲阶梯”，把欲望重新定向于永恒真理与善。",
           "workIds": [
+            "plato:work:gorgias",
             "plato:work:phaedo",
-            "plato:work:symposium",
-            "plato:work:gorgias"
+            "plato:work:symposium"
           ]
         }
       ],
@@ -7340,13 +8845,25 @@ window.philosophyAtlasData = {
           "from": "plato:theme:knowledge-education",
           "to": "plato:theme:forms",
           "label": "认识根基",
-          "note": "区分真知与流变意见必然要求稳定不变的理念对象。"
+          "note": "从《美诺》回忆说到《理想国》线段之喻，确定知识必须预设稳定不变的理念对象。"
+        },
+        {
+          "from": "plato:theme:eros-soul",
+          "to": "plato:theme:forms",
+          "label": "爱欲上升",
+          "note": "《会饮》与《斐多》借助对纯美本身的向往与灵魂亲缘性，打通感性欲望向理念直观的通道。"
         },
         {
           "from": "plato:theme:forms",
           "to": "plato:theme:justice-polis",
           "label": "城邦尺度",
-          "note": "《理想国》把善的理念确立为哲学王立法与城邦正义的终极参照。"
+          "note": "《理想国》以“善的理念”作为哲学王立法和灵魂各司其职的终极本体论参照。"
+        },
+        {
+          "from": "plato:theme:forms",
+          "to": "plato:theme:knowledge-education",
+          "label": "晚期自省",
+          "note": "《巴门尼德》揭示分离理念论的逻辑困境后，《泰阿泰德》在不直接求助理念的前提下重审知识本质。"
         }
       ],
       "works": [
@@ -7356,7 +8873,8 @@ window.philosophyAtlasData = {
           "aliases": [],
           "year": "约前399–前390",
           "maturity": "guided",
-          "description": "重现苏格拉底在雅典法庭上的著名自辩，提出“未经省察的人生不值得过”，确立哲学独立于政治迎合的尊严。",
+          "description": "重现苏格拉底在雅典法庭的三段陈词，提出“未经省察的人生不值得过”，把哲学家的自知无知与灵魂关怀置于城邦迎合与生死畏惧之上。",
+          "edition": "Stephanus 17a–42a（OCT Duke 等校本，1995）",
           "source": "https://classics.mit.edu/Plato/apology.html",
           "readingNote": null,
           "sections": []
@@ -7367,7 +8885,8 @@ window.philosophyAtlasData = {
           "aliases": [],
           "year": "约前385",
           "maturity": "guided",
-          "description": "从“德性可教吗”引出探究悖论，借几何回忆说与真意见之分探讨先天知识的可能。",
+          "description": "从“德性能否传授”的难题引出美诺悖论，通过引导奴童推演几何定理阐发学习即回忆说，并首次清晰区分易逝的真意见与凭原因系住的知识。",
+          "edition": "Stephanus 70a–100b（OCT Burnet 校本）",
           "source": "https://classics.mit.edu/Plato/meno.html",
           "readingNote": null,
           "sections": []
@@ -7378,7 +8897,8 @@ window.philosophyAtlasData = {
           "aliases": [],
           "year": "约前385",
           "maturity": "guided",
-          "description": "围绕修辞术与哲学之争，批判强权即正义论，论证“行不义比遭受不义更糟”。",
+          "description": "围绕修辞术与政治技艺之争，层层击破波洛斯与卡里克勒斯的自然强权论，捍卫“行不义比遭受不义更为可耻且毁伤灵魂”。",
+          "edition": "Stephanus 447a–527e（OCT Burnet 校本）",
           "source": "https://classics.mit.edu/Plato/gorgias.html",
           "readingNote": null,
           "sections": []
@@ -7390,11 +8910,133 @@ window.philosophyAtlasData = {
             "斐多"
           ],
           "year": "约前380",
-          "maturity": "guided",
-          "description": "借苏格拉底临终对话提出四重灵魂不朽论证，并阐明以理念为因果解释的“第二次航行”。",
+          "maturity": "deep",
+          "description": "以苏格拉底临终当天的狱中长谈为舞台，系统提出四重灵魂不朽论证与“第二次航行”假设法，是中期理念论与灵魂学的核心文本。",
+          "edition": "Stephanus 57a–118a（OCT Duke 等校本，1995）",
           "source": "https://classics.mit.edu/Plato/phaedo.html",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://plato.stanford.edu/entries/plato-metaphysics/",
+          "readingNote": {
+            "title": "全篇导读：临终辩证与理念因果律",
+            "summary": "《斐多篇》在苏格拉底饮鸩前的最后时刻，把“哲学作为死亡练习”的伦理态度推进为关于灵魂不朽与理念实在性的严密论证。",
+            "location": "Stephanus 57a–118a",
+            "closeReading": "全篇按三重推进展开：首先从“哲学家为何不惧死”引出“对立转化”“回忆说”与“亲缘论证”前三步；继而由底比斯学子辛弥阿斯与刻贝斯提出“竖琴和谐”与“织工斗篷”两项尖锐反驳，迫使苏格拉底回溯早年迷失于自然机械因果的经历，转而采取求助逻各斯与理念假设的“第二次航行”；最后凭“生命理念与灵魂的本质承载”完成终极论证，并以真大地神话与平静的服毒场景收束。",
+            "sources": [
+              {
+                "label": "SEP · Plato: Middle Period Metaphysics",
+                "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+              },
+              {
+                "label": "MIT Classics · Phaedo",
+                "url": "https://classics.mit.edu/Plato/phaedo.html"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "plato:work:phaedo:sec:death-recollection",
+              "kind": "chapter",
+              "name": "前三轮不朽论证：对立、回忆与亲缘",
+              "title": "《斐多篇》前三轮不朽论证：对立、回忆与亲缘",
+              "location": "57a–84b",
+              "text": "苏格拉底首先把哲学界定为灵魂脱离肉体迷障的自我净化（64a–69e），随后依次提出三组论证：生与死如清醒与睡眠般彼此转化（69e–72e）；感官所见的“等物”总有缺憾，人能判断相等本身必然预设出生前对“绝对相等”理念的回忆（72e–78b）；灵魂在不可见、单纯与不变性上与神圣理念同构，因而不同于易于离散的有形复合肉体（78b–84b）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/phaedo.html",
+              "readingNote": {
+                "title": "精读要点：从回忆说跃入先验理念",
+                "summary": "回忆论证（74a–77a）是柏拉图中期第一次明确将“等本身”等超验理念作为先天认知前提。",
+                "location": "69e–84b（重点 72e–78b）",
+                "closeReading": "注意三个论证逐层深化：对立论证仅能证明生死循环却未证明灵魂保有清醒理智；回忆论证从几何与价值概念的普遍规范性切入——木石等物既显相等又显不等，“绝对相等”本身却绝不显为不等，因此经验只能唤起而非产生理念认知；亲缘论证进一步将认识主体与被认识对象在本体结构上绑在一起，但仍止步于“极可能不灭”的概率推论。",
+                "sources": [
+                  {
+                    "label": "SEP · Plato: Middle Period Metaphysics §2–4",
+                    "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+                  },
+                  {
+                    "label": "MIT Classics · Phaedo",
+                    "url": "https://classics.mit.edu/Plato/phaedo.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "plato:work:phaedo:sec:harmony-objections",
+              "kind": "chapter",
+              "name": "辛弥阿斯与刻贝斯的双重反驳",
+              "title": "《斐多篇》辛弥阿斯与刻贝斯的双重反驳",
+              "location": "84c–95e",
+              "text": "面对前三轮论证的未尽之处，辛弥阿斯以毕达哥拉斯派式的比喻诘问：若灵魂只是身体各元素调和而成的“和谐”，便会像七弦琴碎裂后琴音随之消散一样先于躯体毁灭（85e–86d）；刻贝斯则指出灵魂即使比肉体更长寿、曾反复更换躯壳，也像织工穿破多件斗篷后终将老死一样无法自证彻底不朽（86e–88b）。苏格拉底随后警告切勿因论证受挫而沦为“憎恶逻各斯者”（89d–91c），并从“回忆说在先”及“和谐有程度而灵魂与美德绝非如此”反驳谐音论（91c–95a）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/phaedo.html",
+              "readingNote": {
+                "title": "精读要点：反驳功能论与“憎恶论证”",
+                "summary": "柏拉图借对话者之口自设最强异议，区分灵魂作为独立主导者与单纯身体附随属性。",
+                "location": "84c–95e（重点 85e–95a）",
+                "closeReading": "辛弥阿斯的“和谐说”在哲学史上堪比现代“心灵即身体结构副现象”的唯物挑战：如果灵魂仅仅是身体张力的结果，它就无力反抗身体的欲望（如节制渴欲），也不可能具备先于出生的回忆知识，更无法解释善恶灵魂的本质差异（“和谐之中又有和谐”将导致逻辑矛盾）。刻贝斯的反驳则更难缠——它要求证明灵魂在本质上就不容许毁灭，从而迫使对话转入全书哲学方法的核心转向。",
+                "sources": [
+                  {
+                    "label": "SEP · Plato: Middle Period Metaphysics",
+                    "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+                  },
+                  {
+                    "label": "MIT Classics · Phaedo",
+                    "url": "https://classics.mit.edu/Plato/phaedo.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "plato:work:phaedo:sec:second-sailing",
+              "kind": "chapter",
+              "name": "“第二次航行”与理念因果假设法",
+              "title": "《斐多篇》“第二次航行”与理念因果假设法",
+              "location": "96a–102a",
+              "text": "为正面回应刻贝斯关于“生灭之因”的追问，苏格拉底追述早年研习自然哲学的幻灭：他原以为阿那克萨戈拉的“心灵”（Nous）会按“何为最好”来安排宇宙，却发现对方仍只用骨肉、空气与涡旋解释行动（97b–99c）。于是他开启“第二次航行”（deuteros plous）：不再直视感官事物以免目盲，而先设定最稳固的“理念”（如美本身、大本身）作为安全假说，断言万物之所以美只是由于分有“美本身”，并检验假说推论自身及更高假说的一致性（99c–102a）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/phaedo.html",
+              "readingNote": {
+                "title": "精读要点：什么是“第二次航行”",
+                "summary": "以目的论与形式因取代纯物质机械论，并把理念界定为哲学解释的“最安全假说”。",
+                "location": "96a–102a（核心 99c–101e）",
+                "closeReading": "“第二次航行”在古希腊航海语境中指无风时弃帆划桨——既表明人无法直接窥见纯粹物理目的全貌，只能靠理性话语（logoi）迂回求索，又确立了划时代的方法论：1）严格区分“真正原因”（理性之善与理念形式）与“必要条件”（骨肉筋腱，若无之虽不能坐于狱中，却非苏格拉底拒不逃亡的理由）；2）先用“安全但略显笨拙”的理念本身解释属性，再在必要时上升至足够解释矛盾的更高假说，奠定后来亚里士多德四因说分化的直接靶点。",
+                "sources": [
+                  {
+                    "label": "SEP · Plato: Middle Period Metaphysics §5",
+                    "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+                  },
+                  {
+                    "label": "MIT Classics · Phaedo",
+                    "url": "https://classics.mit.edu/Plato/phaedo.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "plato:work:phaedo:sec:final-myth",
+              "kind": "chapter",
+              "name": "终极不朽论证、真大地神话与从容饮鸩",
+              "title": "《斐多篇》终极不朽论证、真大地神话与从容饮鸩",
+              "location": "102a–118a",
+              "text": "在理念因果论基础上，苏格拉底引入“精致因果”（火必然带来热而绝不容纳冷，三必然带来奇数）推演第四重论证：灵魂既是一切生物生命之本原，便与“生命”理念本质绑定，绝不容纳其对立面“死亡”，因而本质上“不死”且“不可毁灭”（102a–107b）。随后以大地穹隆与冥界审判神话劝勉行善（107c–115a），并在安抚哭泣亲友后平静沐浴饮下毒芹汁，留下一句对阿斯克勒庇俄斯的献祭嘱托（115a–118a）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/phaedo.html",
+              "readingNote": {
+                "title": "精读要点：从不死（athanaton）到不朽（anolethron）的跃迁",
+                "summary": "终极论证试图证明灵魂不仅绝不接纳死亡属性，而且像神一样绝不毁灭。",
+                "location": "102a–118a（重点 105b–107b）",
+                "closeReading": "后世注疏家敏锐指出，从“灵魂在场时必带生命（绝不能是死的灵魂）”能否直接推出“灵魂不会连同生命一起停止存在”，正是本段论证最富争议的逻辑一跃（类似雪遇到火时既可撤离也可融化消亡）。柏拉图本人在此保留了审慎节制：苏格拉底在结论处仍说“即便如此，关于灵魂来世仍须以自我辩护般的理性不断检验”（107b），再用神话而非假说证明来安顿面对未知的道德勇气。",
+                "sources": [
+                  {
+                    "label": "SEP · Plato: Middle Period Metaphysics",
+                    "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+                  },
+                  {
+                    "label": "MIT Classics · Phaedo",
+                    "url": "https://classics.mit.edu/Plato/phaedo.html"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "plato:work:symposium",
@@ -7404,7 +9046,8 @@ window.philosophyAtlasData = {
           ],
           "year": "约前380",
           "maturity": "guided",
-          "description": "通过众宾客对爱神厄洛斯的颂辞，借狄奥提玛之口描绘由具体之美攀升至美本身的“爱欲阶梯”。",
+          "description": "记述雅典宴席上众宾客对爱神厄洛斯的七篇颂辞，借女先知狄奥提玛之口揭示爱欲乃匮乏与丰盈之子，描绘由形体之美攀升至制度、知识乃至“美本身”的爱欲阶梯。",
+          "edition": "Stephanus 172a–223d（重点狄奥提玛阶梯 201d–212c）",
           "source": "https://classics.mit.edu/Plato/symposium.html",
           "readingNote": null,
           "sections": []
@@ -7418,10 +9061,26 @@ window.philosophyAtlasData = {
           ],
           "year": "约前375",
           "maturity": "deep",
-          "description": "柏拉图中期哲学巅峰，以正义为轴心贯通灵魂三分、哲学王教育、太阳/线段/洞穴三喻、政体蜕变与诗艺批判。",
-          "edition": "Stephanus 标准页码（327a–621d）",
+          "description": "柏拉图中期哲学的宏伟建筑。全书十卷围绕“正义本身是否优于不义”这一核心追问，层层打通灵魂三分、城邦三阶层、哲学王教育、太阳/线段/洞穴三喻、政体蜕变以及诗艺批判。",
+          "edition": "Stephanus 标准页码（327a–621d）；OCT S. R. Slings 校勘本（2003）",
           "source": "https://classics.mit.edu/Plato/republic.html",
-          "readingNote": null,
+          "catalog": "https://plato.stanford.edu/entries/plato-ethics-politics/",
+          "readingNote": {
+            "title": "全书导读：城邦放大镜与“正义本身”之辩",
+            "summary": "《理想国》既非单纯的政治乌托邦设计图，亦非纯心理修身书，而是通过城邦与灵魂的结构同构，回应“正义本身为何值得选择”。",
+            "location": "Stephanus 327a–621d（十卷）",
+            "closeReading": "第一卷以早期的诘问 aporia 开场，随后第二卷借格劳孔与阿德曼托斯重述挑战：必须剥除名声与神罚，证明正义本身如健康一样构成灵魂的内在完善。为此，二至四卷建构“言辞中的城邦”以照见灵魂三分；五至七卷推出最激进的“三次浪潮”与哲学王命题，并以太阳、线段、洞穴三喻提供形而上学与认识论支撑；八至十卷剖析正义秩序失衡后的政体与人格堕落链条，最终在批判摹仿诗艺之后以厄尔神话将宇宙赏罚重新合拢。",
+            "sources": [
+              {
+                "label": "SEP · Plato's Ethics and Politics in The Republic",
+                "url": "https://plato.stanford.edu/entries/plato-ethics-politics/"
+              },
+              {
+                "label": "MIT Classics · The Republic",
+                "url": "https://classics.mit.edu/Plato/republic.html"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "plato:work:republic:sec:book1",
@@ -7429,9 +9088,25 @@ window.philosophyAtlasData = {
               "name": "第一卷·正义之辩",
               "title": "《理想国》第一卷·正义之辩",
               "location": "327a–354c",
-              "text": "依次检视刻法洛斯的“欠债还钱”、波勒马霍斯的“助友害敌”与色拉叙马霍斯的“强权即正义”，揭示将正义简化为外在规则或权力工具的内在矛盾。",
-              "editorialPassage": false,
-              "readingNote": null
+              "text": "在比雷埃夫斯港的对话中，苏格拉底依次检视刻法洛斯的“实话实说、欠债还钱”、波勒马霍斯的“助友害敌”以及智者派色拉叙马霍斯极具挑衅性的“正义不过是强者的利益”。苏格拉底借技艺类比指出统治技艺本应顾及被统治者之善、不义者在自身与群体中必致分裂内耗，但第一卷仍以不知“正义本身为何”的困惑收束。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/republic.html",
+              "readingNote": {
+                "title": "精读要点：从习俗正义到权力颠覆论",
+                "summary": "第一卷以“什么是正义”的诘问挫败三种传统与激进立场，为第二卷的重构清扫地基。",
+                "location": "327a–354c（重点 336b–354c）",
+                "closeReading": "色拉叙马霍斯的挑战直击政治哲学根本：若“正义”只是统治集团借法律包装私利的工具，那么做不义之人且逃脱惩罚岂非更精明？苏格拉底的三重反驳（统治者作为技艺专家追求被治者之善、正义者彼此节制而不互相胜过、哪怕盗匪同伙也须内部守信才能协作）虽压倒了对方，却因为先争论“正义是否有利”而未界定“正义本身是什么”，遂在 354b 诚实退回起点。",
+                "sources": [
+                  {
+                    "label": "SEP · Plato's Ethics and Politics in The Republic §1–2",
+                    "url": "https://plato.stanford.edu/entries/plato-ethics-politics/"
+                  },
+                  {
+                    "label": "MIT Classics · Republic Book I",
+                    "url": "https://classics.mit.edu/Plato/republic.html"
+                  }
+                ]
+              }
             },
             {
               "id": "plato:work:republic:sec:book2-4",
@@ -7439,9 +9114,25 @@ window.philosophyAtlasData = {
               "name": "第二至四卷·城邦与灵魂三分",
               "title": "《理想国》第二至四卷·城邦与灵魂三分",
               "location": "357a–445e",
-              "text": "回应格劳孔的隐身戒指挑战，以城邦三阶层放大检视灵魂的理性、激情与欲望，确立正义为“各司其职”的内在秩序。",
-              "editorialPassage": false,
-              "readingNote": null
+              "text": "格劳孔提出“古革斯隐身戒指”思想实验，要求撇开一切外在声誉与奖惩来证明正义本身的价值。苏格拉底转而从“大字”（城邦）中辨认“小字”（灵魂）：由生产者、辅助者与护国者构成理想城邦，借礼乐与体操培育勇敢与节制；继而在第四卷依循“同一物不能同时朝同一对象做出相反反应”（436b）确立灵魂的理性（logistikon）、激情（thymoeides）与欲望（epithymetikon）三部分，界定正义为“各自完成分内之事”。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/republic.html",
+              "readingNote": {
+                "title": "精读要点：三重善的划分与灵魂三分论证",
+                "summary": "以心理冲突事实推证灵魂并非单一整体，并将正义内化为心灵主宰秩序的健康状态。",
+                "location": "357a–445e（重点 357a–362c、434d–445e）",
+                "closeReading": "第二卷开篇（357b–d）将善分为三类：自身可欲、兼为自身与结果可欲、本身痛苦唯后果可欲；苏格拉底将正义归入最高一类。第四卷以“人极度口渴却克制不饮”证明欲望与理性相分，以“莱昂提俄斯痛恨自己窥视尸体”证明激情既能抵抗欲望又可与理性结盟。关键争论在于：这种内在“心灵和谐”式的柏拉图正义，究竟能否确保灵魂内在和谐的人绝不违背日常“不偷盗、不背约”的他人正义？",
+                "sources": [
+                  {
+                    "label": "SEP · Plato's Ethics and Politics in The Republic §3–4",
+                    "url": "https://plato.stanford.edu/entries/plato-ethics-politics/"
+                  },
+                  {
+                    "label": "MIT Classics · Republic Books II–IV",
+                    "url": "https://classics.mit.edu/Plato/republic.html"
+                  }
+                ]
+              }
             },
             {
               "id": "plato:work:republic:sec:book5-7",
@@ -7449,9 +9140,25 @@ window.philosophyAtlasData = {
               "name": "第五至七卷·哲学王与三喻",
               "title": "《理想国》第五至七卷·哲学王与三喻",
               "location": "449a–541b",
-              "text": "集中展开理念论与认识论核心：借太阳之喻说明善的理念，以线段之喻划分认识等级，以洞穴之喻描绘灵魂从幻影走向光明的哲学教育。",
-              "editorialPassage": false,
-              "readingNote": null
+              "text": "迎着“男女护国者平等”“共有家庭财产”与“除非哲学家成为国王否则城邦灾难不止”（473c–d）三股浪潮，苏格拉底严格区分认识永恒理念的“爱智者”与流连多变外貌的“爱观奇者”（474b–480a）。随后在第六、七卷以太阳之喻象征“善的理念”赋予存在以可理解性与实在（507b–509c），以线段之喻划分想象、信念、推论（dianoia）与理性直观（noesis）四级认知（509d–511e），并以洞穴之喻揭示教育乃灵魂掉头转向的艰苦攀登（514a–521b）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/republic.html",
+              "readingNote": {
+                "title": "精读要点：善的理念“超越存在”与三喻同构",
+                "summary": "三喻构成西方哲学最凝练的本体论—认识论—教育学对应体系，核心在于善的理念与辩证法上升。",
+                "location": "449a–541b（太阳 507b–509c；线段 509d–511e；洞穴 514a–521b）",
+                "closeReading": "注意三喻并非松散修辞：1）太阳喻提出“善超越存在（epekeina tes ousias）而在尊严与力量上更高”（509b），既是真理之光亦是实在之源；2）线段喻区分数学推论（dianoia 仍依赖图形并视假设为当然前提）与哲学辩证法（noesis 把假设当踏脚石上升至无假设的第一本原）；3）洞穴喻最耐人寻味的是第 VII 卷 519c–521b：见及阳光的哲学家本愿留居沉思，却必须被正义法则说服“重返洞穴”掌舵。",
+                "sources": [
+                  {
+                    "label": "SEP · Plato's Ethics and Politics in The Republic §5",
+                    "url": "https://plato.stanford.edu/entries/plato-ethics-politics/"
+                  },
+                  {
+                    "label": "SEP · Plato: Middle Period Metaphysics",
+                    "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+                  }
+                ]
+              }
             },
             {
               "id": "plato:work:republic:sec:book8-10",
@@ -7459,9 +9166,25 @@ window.philosophyAtlasData = {
               "name": "第八至十卷·政体蜕变与摹仿批判",
               "title": "《理想国》第八至十卷·政体蜕变与摹仿批判",
               "location": "543a–621d",
-              "text": "剖析城邦与灵魂由荣誉政体滑向寡头、民主直至僭主制的过程，并在末卷借摹仿说批判诗艺、以厄尔神话收束正义报偿。",
-              "editorialPassage": false,
-              "readingNote": null
+              "text": "从贤能贵族政体的不可避免衰退出发，第八、九卷以极具穿透力的政治心理学剖析荣誉政体、寡头制、民主制与僭主制的逐级蜕变，并以欲望失控、终日惊惧孤立的僭主灵魂反衬哲学沉思生活的三重幸福优越（571a–592b）。第十卷基于“床之理念—木匠造床—画家摹仿表象”的三层结构严厉质疑荷马与悲剧诗艺远离真理三层并煽动灵魂低劣部分（595a–608b），最后以“厄尔神话”展示灵魂穿越生死后的自我选择与宇宙正义（614b–621d）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/republic.html",
+              "readingNote": {
+                "title": "精读要点：政体衰退心理学与“哲学与诗之古争”",
+                "summary": "末三卷既检验欲望放纵的政治代价，又在哲学超越诗艺之后用理性神话重申自由责任。",
+                "location": "543a–621d（政体蜕变 543a–576b；摹仿批判 595a–608b；厄尔神话 614b–621d）",
+                "closeReading": "第八卷的“政体五态”并非历史编年史，而是主宰灵魂的原则如何从理性退向好胜、贪财、放纵平等欲望乃至单极暴虐专欲的结构病理学：过度的自由与无辨别平等反而催生极权僭主。第十卷批判荷马与悲剧时，柏拉图仍留下一道敞开之门（607d–e）：只要诗艺能以散文或韵文自证有益于城邦与人生，哲学乐意迎回她。结尾厄尔神话点明“责任在于选择者，神明无咎”（617e），呼应全书对正义自主选择的捍卫。",
+                "sources": [
+                  {
+                    "label": "SEP · Plato's Ethics and Politics in The Republic §6",
+                    "url": "https://plato.stanford.edu/entries/plato-ethics-politics/"
+                  },
+                  {
+                    "label": "MIT Classics · Republic Books VIII–X",
+                    "url": "https://classics.mit.edu/Plato/republic.html"
+                  }
+                ]
+              }
             }
           ]
         },
@@ -7470,22 +9193,214 @@ window.philosophyAtlasData = {
           "title": "巴门尼德篇",
           "aliases": [],
           "year": "约前365",
-          "maturity": "guided",
-          "description": "柏拉图对自身理念论最犀利的自我审视，提出著名的“第三人论证”并展开关于“一”的八组辩证推演。",
+          "maturity": "deep",
+          "description": "柏拉图晚期最重要的自我反思对话。前半部借老哲学家巴门尼德向青年苏格拉底发起犀利拷问，提出“第三人论证”等著名悖论；后半部转而演示关于“一”的八组辩证假设操练。",
+          "edition": "Stephanus 126a–166c（OCT Burnet 校本）",
           "source": "https://classics.mit.edu/Plato/parmenides.html",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://plato.stanford.edu/entries/plato-parmenides/",
+          "readingNote": {
+            "title": "全篇导读：理念论危机还是辩证自我检验？",
+            "summary": "《巴门尼德篇》一分为二：前半部彻底暴露分离理念论与分有隐喻的逻辑破绽，后半部通过关于“一”的极度抽象推演示范救治方法。",
+            "location": "Stephanus 126a–166c",
+            "closeReading": "全篇是区分柏拉图学说史“统一论”与“演变论”的关键分水岭。面对前半部对“大本身”“像本身”分有机制的严厉打击，学者争论焦点在于：柏拉图究竟借巴门尼德之口宣告自己放弃了中期的分离理念论，还是借此诊断出青年苏格拉底把理念当作“自我述谓的大事物”或物理覆盖物这一错误理解，从而逼出后半部（及《智者篇》“通种论”）更精密的关系分析。而新柏拉图主义则把后半部八组假言推演读作宇宙层级“太一”流溢神学。",
+            "sources": [
+              {
+                "label": "SEP · Plato's Parmenides",
+                "url": "https://plato.stanford.edu/entries/plato-parmenides/"
+              },
+              {
+                "label": "MIT Classics · Parmenides",
+                "url": "https://classics.mit.edu/Plato/parmenides.html"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "plato:work:parmenides:sec:sail-third-man",
+              "kind": "chapter",
+              "name": "分有难题、帆布困境与“第三人论证”",
+              "title": "《巴门尼德篇》分有难题、帆布困境与“第三人论证”",
+              "location": "126a–133a",
+              "text": "青年苏格拉底提出理念论以化解芝诺的“一与多”悖论后，巴门尼德立即追问：头发、污泥与污垢等卑微事物是否也有理念（130a–e）？接着他以“帆布之喻”摧毁整体与部分分有说——若每个具体事物都分有整个理念，一便自身分离；若只分有一部分，则大、等或小理念都将碎裂并陷入矛盾（130e–131e）。紧接着在 132a–b 提出著名的“第三人论证”（后由亚里士多德定名）：若诸多个别大物因共同分享“大本身”而大，那么当“大本身”与诸大物一起被视为大时，又须预设第二个“大本身”统摄它们，从而陷入无穷后退（132c–133a 对“相似”亦然）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/parmenides.html",
+              "readingNote": {
+                "title": "精读要点：第三人论证的两个隐含前提",
+                "summary": "“大本身无穷后退”揭示了将理念视同具体大物加以“自我述谓”的致命后果。",
+                "location": "130a–133a（帆布 130e–131e；大回归 132a–b；相似回归 132c–133a）",
+                "closeReading": "当代分析哲学家（如 Vlastos）精辟拆解出 132a–b 无穷后退依赖两条关键前提：1）**自我述谓**（Self-Predication：大本身自己也是大的）；2）**非同一性**（Non-Identity：凡使 x 成为 F 的理念 F 本身不能等同于 x）。二者一旦并用，立刻生出“第二大”“第三大”的无穷序列。苏格拉底试图退守“理念只是心灵中的思想”（132b–c）或“范型与摹本的相似”（132c–133a），又分别被“万物岂不皆由思想构成”与“相似必对称”的回归论证逐一堵死。",
+                "sources": [
+                  {
+                    "label": "SEP · Plato's Parmenides §3–5",
+                    "url": "https://plato.stanford.edu/entries/plato-parmenides/"
+                  },
+                  {
+                    "label": "MIT Classics · Parmenides",
+                    "url": "https://classics.mit.edu/Plato/parmenides.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "plato:work:parmenides:sec:two-worlds",
+              "kind": "chapter",
+              "name": "“最大困难”与辩证训练转向",
+              "title": "《巴门尼德篇》“最大困难”与辩证训练转向",
+              "location": "133a–137c",
+              "text": "巴门尼德进一步亮出号称“最大困难”（megiste aporia）的分离悖论：既然理念是自在存在而不存于我们之中，它们就只彼此相关，犹如主人的本质只相对于奴隶的本质，而不相对于我们中某位具体的主人；同理，神所拥有的绝对知识只能认识理念界，无从认识变动的人间事物，而我们的相对知识也无法认识理念本身与神（133b–134e）。即便如此，巴门尼德在 135b–c 断言：若彻底否定永恒理念，思想将无所依归、辩证谈话也将化为乌有；因此青年苏格拉底尚欠充分的“辩证体操训练”（135d–137c）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/parmenides.html",
+              "readingNote": {
+                "title": "精读要点：彻底分离与理念不可放弃的张力",
+                "summary": "一方面彻底分离使理念沦为不可知“两个世界”，另一方面取消理念又将摧毁一切理性对话。",
+                "location": "133a–137c（核心 133b–135d）",
+                "closeReading": "这段转折深刻体现了柏拉图的哲学诚实：他既不遮掩“两个世界彻底割裂”带来的神学与认识论荒谬（神不能认识或统治人类，人类也不能认识真理），又坚决不放弃理念作为言语与思考稳定性的必要前提（135b–c）。关键出口落在 135d–136c 的方法论建议：不仅要考察某假说“是”的后果，还要考察它“不是”的后果，以及对自身与对“他者”各自蕴含什么。",
+                "sources": [
+                  {
+                    "label": "SEP · Plato's Parmenides §6–7",
+                    "url": "https://plato.stanford.edu/entries/plato-parmenides/"
+                  },
+                  {
+                    "label": "MIT Classics · Parmenides",
+                    "url": "https://classics.mit.edu/Plato/parmenides.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "plato:work:parmenides:sec:eight-hypotheses",
+              "kind": "chapter",
+              "name": "关于“一”的八组辩证假设推演",
+              "title": "《巴门尼德篇》关于“一”的八组辩证假设推演",
+              "location": "137c–166c",
+              "text": "后半部由巴门尼德亲自示范“体操练习”，以“一”（to hen）为题展开八组（或九组）严密推演：在第一假设（137c–142a）中，若“一”绝对单纯唯一，它既无部分亦无边界、形状、运动、时间乃至“存在”与可知可说性；在第二假设（142a–155e）中，若“一分有存在”，它便同时分裂为无穷的多、兼有全部分量与一切相反属性，并经“瞬间”（exaiphnes，155e–157b）在动静生灭间跃迁；随后三至八组依次穷尽“一存在”与“一不存在”对“他者”及“一自身”的正反后果，直至看似一切皆可成立又皆可否定的惊人尾声（166c）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/parmenides.html",
+              "readingNote": {
+                "title": "精读要点：逻辑歧义排查与新柏拉图主义读法之争",
+                "summary": "同一套关于“一”的推演，后世或读作训练概念区分的逻辑试金石，或奉为太一流溢神学圣经。",
+                "location": "137c–166c（H1 137c–142a；H2 142a–155e；H3–8 157b–166c）",
+                "closeReading": "从分析视角看，第一与第二假设之所以得出截然相反的结论，关键在于“一是一”（绝对自同而排斥任何杂多述谓）与“一是存在的”（任何真实存在者均不可避免地同时具有诸多性质与关系）之间的语义歧义——这直接铺垫了《智者篇》通过“存在、运动、静止、相同、相异”五最高通种相互结合以拯救述谓逻辑的工作。而从普罗提诺、普罗克洛斯到黑格尔，另一条宏大传统则视第一假设为“超越存在与言说之太一”，视第二假设为包含诸理念的理智层级。",
+                "sources": [
+                  {
+                    "label": "SEP · Plato's Parmenides §8–10",
+                    "url": "https://plato.stanford.edu/entries/plato-parmenides/"
+                  },
+                  {
+                    "label": "MIT Classics · Parmenides",
+                    "url": "https://classics.mit.edu/Plato/parmenides.html"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "plato:work:theaetetus",
           "title": "泰阿泰德篇",
           "aliases": [],
           "year": "约前365",
-          "maturity": "guided",
-          "description": "系统检验“知识即知觉”“知识即真信念”“知识即附有逻各斯的真信念”三种定义，奠定西方认识论经典问题框架。",
+          "maturity": "deep",
+          "description": "西方知识论的奠基对话。苏格拉底以“精神助产术”引导年轻数学家泰阿泰德接连检验“知识即知觉”“知识即真信念”“知识即附有逻各斯的真信念”三种经典定义，最终以开放悬疑作结。",
+          "edition": "Stephanus 142a–210d（OCT Duke 等校本，1995）",
           "source": "https://classics.mit.edu/Plato/theatu.html",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://plato.stanford.edu/entries/plato-theaetetus/",
+          "readingNote": {
+            "title": "全篇导读：不诉诸理念论的知识定义追问",
+            "summary": "《泰阿泰德篇》重回早期诘问体裁却展现晚期概念分析深度，奠定了“信念 + 真 + 辩护（logos）”的认识论问题版图。",
+            "location": "Stephanus 142a–210d",
+            "closeReading": "该篇最显著的特征在于全程刻意搁置了《理想国》式的分离理念论与回忆说，纯粹从认知心理、知觉物理与语言分析角度逼近“知识（episteme）究竟是什么”。全书三重检验逐次排除了感觉经验相对主义（知觉只是身体被动遭遇，唯有心灵自身才能判断存在与真伪）、单纯巧合正确的真信念（陪审团可被演说家诱导得出正确结论却无知识），以及将整体简化为无从解释之简单元素的三种逻各斯解释——许多学者认为其无果而终恰恰暗示“真信念之外还缺少对理念本性的直接把握”。",
+            "sources": [
+              {
+                "label": "SEP · Plato on Knowledge in the Theaetetus",
+                "url": "https://plato.stanford.edu/entries/plato-theaetetus/"
+              },
+              {
+                "label": "MIT Classics · Theaetetus",
+                "url": "https://classics.mit.edu/Plato/theatu.html"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "plato:work:theaetetus:sec:perception-flux",
+              "kind": "chapter",
+              "name": "精神助产术、“知识即知觉”与相对主义批判",
+              "title": "《泰阿泰德篇》精神助产术、“知识即知觉”与相对主义批判",
+              "location": "149a–186e",
+              "text": "苏格拉底自称像母亲法伊娜瑞忒一样施行“精神助产术”辨别思想真伪（149a–151d），随后泰阿泰德提出第一定义：“知识就是知觉”（151e）。苏格拉底立即将其与普罗泰戈拉“人是万物的尺度”及赫拉克利特极端流变“秘传学说”绑定，展示知觉如何生于感官与对象的瞬间碰撞（152a–160e）；在穿插对比哲学家与讼师品格的著名“插曲”（172c–177c）后，依次以“自我驳斥论证”（170a–171c）、未来预测权与激进流变取消语言本身（179c–183c）予以瓦解，并最终指出眼耳只是工具，把握“存在”与“真”的是心灵本身（184b–186e）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/theatu.html",
+              "readingNote": {
+                "title": "精读要点：自反驳论证与感官“工具论”",
+                "summary": "既揭示相对主义的自我吞噬，又以感官仅作为心灵“通过它们”（dia）而非“凭借它们”感知的区分终结经验论。",
+                "location": "149a–186e（重点 170a–171c、184b–186e）",
+                "closeReading": "184b–186e 是西方认识论史上极其精彩的一击：感官并非各自孤立的小主体（仿佛人如木马腹中藏着互不统属的感官战士），视觉、听觉的资料皆汇入统一的心灵（psyche）；更重要的是，各感官各自受限于颜色、声音等专有性质，而“存在（ousia）”“相同与相异”“一与多”“美丑善恶”等共同范畴绝非感官器官所能感知，全凭心灵自身反身推究。若不知觉不到存在，便根本够不着真理，因而知觉绝不可能是知识。",
+                "sources": [
+                  {
+                    "label": "SEP · Plato on Knowledge in the Theaetetus §4–7",
+                    "url": "https://plato.stanford.edu/entries/plato-theaetetus/"
+                  },
+                  {
+                    "label": "MIT Classics · Theaetetus",
+                    "url": "https://classics.mit.edu/Plato/theatu.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "plato:work:theaetetus:sec:true-belief",
+              "kind": "chapter",
+              "name": "“知识即真信念”、蜡块喻与鸟笼喻",
+              "title": "《泰阿泰德篇》“知识即真信念”、蜡块喻与鸟笼喻",
+              "location": "187a–201c",
+              "text": "既然判断真伪是心灵自身之事，泰阿泰德提出第二定义：“知识即真信念（doxa alethes）”（187b）。苏格拉底随即追问一个前提困局：“错误信念”（判断非存在或错认甲为乙）究竟如何可能？为此他构设著名的“蜡块喻”（记忆犹如印模，错认仅在感知与既有印痕配对失误时发生，190e–196c）与“鸟笼喻”（区分潜在“拥有”知识与当下“抓取”知识以解释纯算术错误如 5+7=11，196d–200d）；然而两喻均陷于悖论，最终苏格拉底凭“高明演说家使陪审团恰好信真却无亲见”的简洁反例直接击破第二定义（200d–201c）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/theatu.html",
+              "readingNote": {
+                "title": "精读要点：认识论的“盖梯尔原型”与陪审团反例",
+                "summary": "陪审团反例直截了当表明：偶然碰对或被修辞说服的真信念仍不等于知识。",
+                "location": "187a–201c（蜡块 190e–196c；鸟笼 196d–200d；反例 200d–201c）",
+                "closeReading": "这一卷揭示的认知难题至今仍在激荡当代心灵哲学：1）蜡块与鸟笼两喻之所以失败，是因为它们只把概念当成一粒粒孤立静态的心智标记（非熟知即完全不知），而未能把握命题判断的语句复合结构（这要等到《智者篇》解决）；2）201a–c 的陪审团反例（只有目击者才能拥有关于罪案的知识，而听信雄辩的陪审员即便恰巧判对也只有真信念）精准戳中了“信念虽真却缺乏正当认识根基”的核心裂隙，直接引向现代“知识 = 得到辩护的真信念”（JTB）框架。",
+                "sources": [
+                  {
+                    "label": "SEP · Plato on Knowledge in the Theaetetus §8–9",
+                    "url": "https://plato.stanford.edu/entries/plato-theaetetus/"
+                  },
+                  {
+                    "label": "MIT Classics · Theaetetus",
+                    "url": "https://classics.mit.edu/Plato/theatu.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "plato:work:theaetetus:sec:logos-aporia",
+              "kind": "chapter",
+              "name": "“附有逻各斯的真信念”与悬疑结尾",
+              "title": "《泰阿泰德篇》“附有逻各斯的真信念”与悬疑结尾",
+              "location": "201c–210d",
+              "text": "泰阿泰德回忆起曾听闻的第三定义：“附有逻各斯（meta logou）的真信念才是知识”（201c）。苏格拉底借一段“梦境理论”（201d–202c）分析其中预设：原始简单元素只能被命名却不可解释，唯由元素拼合的复合物才能以拆解方式陈述逻各斯；随即在逻辑上攻破“整体与部分和”的困境（203a–205e），继而逐一驳倒逻各斯的三种含义——仅说出心中想法、逐一列举所有组成要素（会列出车轮车轴却不懂造车）、以及指出对象区别于一切他物的独有特征（陷入必须“早已认识此特征”的循环，206c–210b）。苏格拉底以诚恳谦逊的“知道自己并不知道”收尾并赴王执政官法庭应诉（210b–d）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/theatu.html",
+              "readingNote": {
+                "title": "精读要点：逻各斯三重歧义与“不可知元素”困局",
+                "summary": "若将知识归结为对复合物拆解到底的说明，底层的简单元素本身岂非成了永不可知之物？",
+                "location": "201c–210d（梦境论 201d–206b；三种 logos 206c–210b）",
+                "closeReading": "第三定义的破产极具讽刺与深意：试图用分析性拆解（如“音节 SO 由 S 与 O 构成”）为真信念加上“逻各斯”以升格为知识，结果却陷入两难——要么“整体不过是部分之和”，从而整体并不比不可知的单音要素更可知；要么“整体是不可拆分的单一新形式”，从而同样失去可拆解的逻各斯。至于“独有特征”，若没有对该特征本身的真知识（而不仅仅是又一条真信念），所谓附带说明便永远无法从“真信念”层面跃升一步。",
+                "sources": [
+                  {
+                    "label": "SEP · Plato on Knowledge in the Theaetetus §10–11",
+                    "url": "https://plato.stanford.edu/entries/plato-theaetetus/"
+                  },
+                  {
+                    "label": "MIT Classics · Theaetetus",
+                    "url": "https://classics.mit.edu/Plato/theatu.html"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "plato:work:timaeus",
@@ -7493,8 +9408,10 @@ window.philosophyAtlasData = {
           "aliases": [],
           "year": "约前360",
           "maturity": "guided",
-          "description": "描绘工匠神依照永恒理念与几何比例创制宇宙的宏大宇宙论，深刻塑造整个中世纪对自然秩序的理解。",
+          "description": "阐述工匠神（Demiurge）以永恒理念为蓝本、借几何多面体与比例秩序将混沌“必然性”与容受空间（chora）塑造成有灵魂有理性的活宇宙，是整个拉丁中世纪最主要的柏拉图自然哲学典籍。",
+          "edition": "Stephanus 17a–92c（工匠神 27c–47e；空间载体 47e–69a）",
           "source": "https://classics.mit.edu/Plato/timaeus.html",
+          "catalog": "https://plato.stanford.edu/entries/plato-timaeus/",
           "readingNote": null,
           "sections": []
         },
@@ -7504,7 +9421,8 @@ window.philosophyAtlasData = {
           "aliases": [],
           "year": "约前350",
           "maturity": "guided",
-          "description": "柏拉图晚年最宏大的政治立法著作，从理想哲学王转向以混合政体与成文法维系次优现实城邦。",
+          "description": "柏拉图晚年未及最后润色即辞世的最大篇幅立法巨著，面对“非神之子”的现实人性退居次优政制，在迈格尼西亚城邦蓝图中细密设计混合宪政、法治监督与带说理序言的成文法典。",
+          "edition": "Stephanus 624a–969d（十二卷）",
           "source": "https://classics.mit.edu/Plato/laws.html",
           "readingNote": null,
           "sections": []
@@ -9607,7 +11525,7 @@ window.philosophyAtlasData = {
       "fromPerson": "parmenides",
       "toPerson": "plato",
       "fromNode": "parmenides:work:on-nature",
-      "toNode": "plato:work:parmenides",
+      "toNode": "plato:work:parmenides:sec:two-worlds",
       "type": "承接",
       "note": "柏拉图一方面在相论中继承巴门尼德“真存在永恒不变”的理想，另一方面在《巴门尼德》《智者》中公开“弑父”，论证非存在作为“相异”的可说性。",
       "main": true,
@@ -9623,7 +11541,7 @@ window.philosophyAtlasData = {
       "fromPerson": "protagoras",
       "toPerson": "plato",
       "fromNode": "protagoras:work:truth",
-      "toNode": "plato:work:theaetetus",
+      "toNode": "plato:work:theaetetus:sec:perception-flux",
       "type": "回应",
       "note": "柏拉图在《普罗泰戈拉》与《泰阿泰德》中系统检审“人是万物的尺度”相对主义，指出感觉相对论将取消知识与意见、专家与外行之分，最终自相矛盾。",
       "main": true,
@@ -9654,8 +11572,8 @@ window.philosophyAtlasData = {
       "id": "plato-aristotle",
       "fromPerson": "plato",
       "toPerson": "aristotle",
-      "fromNode": "plato:work:republic",
-      "toNode": "aristotle:work:metaphysics",
+      "fromNode": "plato:work:republic:sec:book5-7",
+      "toNode": "aristotle:work:metaphysics:sec:alpha",
       "type": "师承",
       "note": "亚里士多德在学园师从柏拉图二十年，既继承对普遍形式与城邦善生活的追问，又在《形而上学》和《尼各马可伦理学》中严厉批评分离的“理念论”与公妻公产设想。",
       "main": true,
@@ -9671,7 +11589,7 @@ window.philosophyAtlasData = {
       "fromPerson": "democritus",
       "toPerson": "epicurus",
       "fromNode": "democritus:work:atomism",
-      "toNode": "epicurus:work:letters",
+      "toNode": "epicurus:work:letters:sec:herodotus",
       "type": "承接",
       "note": "伊壁鸠鲁承接德谟克利特的原子与虚空物理学来破除对神明与死亡的恐惧，但加入原子的微小“偏斜”（clinamen），以打破严格决定论、保全人的自由选择。",
       "main": true,
@@ -9686,14 +11604,30 @@ window.philosophyAtlasData = {
       "id": "epicurus-lucretius",
       "fromPerson": "epicurus",
       "toPerson": "lucretius",
-      "fromNode": "epicurus:work:letters",
-      "toNode": "lucretius:work:de-rerum-natura",
+      "fromNode": "epicurus:work:letters:sec:herodotus",
+      "toNode": "lucretius:work:de-rerum-natura:sec:book1-2",
       "type": "承接",
       "note": "罗马诗人卢克莱修尊伊壁鸠鲁为驱散宗教迷信黑暗的解放者，以六卷拉丁长诗《物性论》系统传译并艺术化呈现了伊壁鸠鲁的原子论与伦理安宁之道。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/lucretius/",
       "reference": {
         "label": "卢克莱修《物性论》卷一 62–79、卷三 1–30",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "epicurus-cicero",
+      "fromPerson": "epicurus",
+      "toPerson": "cicero",
+      "fromNode": "epicurus:work:principal-doctrines:sec:tetrapharmakos",
+      "toNode": "cicero:work:de-finibus",
+      "type": "回应",
+      "note": "西塞罗在《论善恶之极》第一至二卷借伊壁鸠鲁派托尔夸图斯系统陈述静态快乐与“四药方”伦理学，随后站在斯多葛与学园派立场驳难其能否把美德仅仅当作快乐工具。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/epicurus/",
+      "reference": {
+        "label": "西塞罗《论善恶之极》（De Finibus）卷一至卷二",
         "kind": "primary"
       },
       "additionalReference": null
@@ -9767,7 +11701,7 @@ window.philosophyAtlasData = {
       "fromPerson": "zeno-citium",
       "toPerson": "epictetus",
       "fromNode": "zeno-citium:work:stoic-fragments",
-      "toNode": "epictetus:work:discourses",
+      "toNode": "epictetus:work:discourses:sec:book1-power",
       "type": "承接",
       "note": "爱比克泰德直接承接早期斯多亚逻辑与印象同意学说，将其凝练为清晰刚毅的“控制二分法”——唯有自己的道德意愿（prohairesis）不可被任何暴君剥夺。",
       "main": true,
@@ -9782,7 +11716,7 @@ window.philosophyAtlasData = {
       "id": "epictetus-marcus-aurelius",
       "fromPerson": "epictetus",
       "toPerson": "marcus-aurelius",
-      "fromNode": "epictetus:work:discourses",
+      "fromNode": "epictetus:work:discourses:sec:book3-topoi",
       "toNode": "marcus-aurelius:work:meditations",
       "type": "承接",
       "note": "罗马皇帝马可·奥勒留少年时经由老师鲁斯提库斯获赠爱比克泰德《谈话录》，终生在《沉思录》中反复引述并操练这位曾为奴隶的哲学家的内心自由训诫。",
@@ -9814,7 +11748,7 @@ window.philosophyAtlasData = {
       "id": "plato-plotinus",
       "fromPerson": "plato",
       "toPerson": "plotinus",
-      "fromNode": "plato:work:parmenides",
+      "fromNode": "plato:work:parmenides:sec:eight-hypotheses",
       "toNode": "plotinus:work:enneads",
       "type": "承接",
       "note": "普罗提诺把柏拉图《理想国》“超越存在的善”与《巴门尼德》关于“一”的推演综合为严密的新柏拉图主义体系，建立太一、理智、灵魂三本体流溢宇宙论。",
@@ -9847,7 +11781,7 @@ window.philosophyAtlasData = {
       "fromPerson": "cicero",
       "toPerson": "augustine",
       "fromNode": "cicero:work:de-re-publica",
-      "toNode": "augustine:work:confessions:sec:book1-8",
+      "toNode": "augustine:work:confessions:sec:book1-3",
       "type": "承接",
       "note": "奥古斯丁在《忏悔录》卷三追忆十九岁读到西塞罗《霍尔滕修斯》时被瞬间点燃对智慧的热爱；后来在《上帝之城》中又逐条检验西塞罗关于“共和国即共同正义之民”的定义。",
       "main": false,
@@ -9863,13 +11797,29 @@ window.philosophyAtlasData = {
       "fromPerson": "plotinus",
       "toPerson": "augustine",
       "fromNode": "plotinus:work:enneads",
-      "toNode": "augustine:work:confessions:sec:book1-8",
+      "toNode": "augustine:work:confessions:sec:book7-8",
       "type": "承接",
       "note": "奥古斯丁阅读新柏拉图派著作（“柏拉图派的书”）后，终于摆脱摩尼教物质二元论，领悟上帝作为非物质纯善实在、恶只是善的匮乏，奠定了拉丁基督教哲学的柏拉图底色。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/augustine/",
       "reference": {
         "label": "奥古斯丁《忏悔录》7.9.13–7.12.18",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "plato-augustine",
+      "fromPerson": "plato",
+      "toPerson": "augustine",
+      "fromNode": "plato:work:phaedo:sec:second-sailing",
+      "toNode": "augustine:work:city-of-god:sec:book1-10",
+      "type": "承接",
+      "note": "奥古斯丁在《上帝之城》卷八高度赞扬柏拉图超越一切异教自然哲学家与唯物论者，认识到非物质永恒之神是存在、真理与善的源头（兼及以西塞罗拉丁译本研读《蒂迈欧》），唯惜其缺乏道成肉身中保。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/augustine/",
+      "reference": {
+        "label": "奥古斯丁《上帝之城》8.4–8.12、12.27",
         "kind": "primary"
       },
       "additionalReference": null
@@ -9894,7 +11844,7 @@ window.philosophyAtlasData = {
       "id": "augustine-boethius",
       "fromPerson": "augustine",
       "toPerson": "boethius",
-      "fromNode": "augustine:work:free-choice",
+      "fromNode": "augustine:work:free-choice:sec:book3",
       "toNode": "boethius:work:consolation",
       "type": "承接",
       "note": "波爱修斯在《哲学的慰藉》卷五承接奥古斯丁对上帝永恒超越时间的洞见，提出“永恒是对无限生命的同时完全占有”，借此调和神圣预知与人类自由意志。",
@@ -9910,7 +11860,7 @@ window.philosophyAtlasData = {
       "id": "plato-farabi",
       "fromPerson": "plato",
       "toPerson": "farabi",
-      "fromNode": "plato:work:republic",
+      "fromNode": "plato:work:republic:sec:book5-7",
       "toNode": "farabi:work:virtuous-city",
       "type": "承接",
       "note": "法拉比将柏拉图《理想国》的哲学王构想与伊斯兰启示先知传统创造性结合，把德性之城的首领刻画为同时具备理性哲学直观与宗教象征表达能力的先知—立法者。",
@@ -9926,7 +11876,7 @@ window.philosophyAtlasData = {
       "id": "aristotle-farabi",
       "fromPerson": "aristotle",
       "toPerson": "farabi",
-      "fromNode": "aristotle:work:de-anima",
+      "fromNode": "aristotle:work:de-anima:sec:book3-nous",
       "toNode": "farabi:work:enumeration",
       "type": "承接",
       "note": "法拉比因系统注疏亚里士多德逻辑与科学分类而被伊斯兰传统尊为亚里士多德之后的“第二导师”，其主动理智与流溢框架直接开启了阿维森纳的形而上学。",
@@ -9958,7 +11908,7 @@ window.philosophyAtlasData = {
       "id": "aristotle-avicenna",
       "fromPerson": "aristotle",
       "toPerson": "avicenna",
-      "fromNode": "aristotle:work:metaphysics",
+      "fromNode": "aristotle:work:metaphysics:sec:gamma",
       "toNode": "avicenna:work:healing",
       "type": "承接",
       "note": "阿维森纳以“存在之为存在”重构亚里士多德形而上学，通过可能存在与必然存在的模态分析，把第一推动者推进为赋予万物存在的“必然存在者”。",
@@ -10038,7 +11988,7 @@ window.philosophyAtlasData = {
       "id": "aristotle-averroes",
       "fromPerson": "aristotle",
       "toPerson": "averroes",
-      "fromNode": "aristotle:work:de-anima",
+      "fromNode": "aristotle:work:de-anima:sec:book3-nous",
       "toNode": "averroes:work:de-anima-commentary",
       "type": "承接",
       "note": "阿威罗伊为亚里士多德全集撰写大中小三类注疏，被拉丁经院界尊为“注疏家”；其“全人类共享唯一理智”的解释在 13 世纪巴黎大学掀起轩然大波。",
@@ -10054,7 +12004,7 @@ window.philosophyAtlasData = {
       "id": "aristotle-maimonides",
       "fromPerson": "aristotle",
       "toPerson": "maimonides",
-      "fromNode": "aristotle:work:metaphysics",
+      "fromNode": "aristotle:work:metaphysics:sec:lambda",
       "toNode": "maimonides:work:guide",
       "type": "承接",
       "note": "迈蒙尼德高度敬重亚里士多德对月下世界的哲学论证，但在《迷途指津》中指出其“世界永恒论”并未得到严格证明，从而为犹太教创世启示保留理性空间。",
@@ -10086,7 +12036,7 @@ window.philosophyAtlasData = {
       "id": "aristotle-aquinas",
       "fromPerson": "aristotle",
       "toPerson": "aquinas",
-      "fromNode": "aristotle:work:metaphysics",
+      "fromNode": "aristotle:work:metaphysics:sec:lambda",
       "toNode": "aquinas:work:summa:sec:five-ways",
       "type": "承接",
       "note": "阿奎那尊亚里士多德为“哲学家”，全面融汇其质料形式论、动因目的论与德性伦理，构建出以自然理性为恩典基础的托马斯主义大综合。",
@@ -10102,7 +12052,7 @@ window.philosophyAtlasData = {
       "id": "augustine-aquinas",
       "fromPerson": "augustine",
       "toPerson": "aquinas",
-      "fromNode": "augustine:work:city-of-god",
+      "fromNode": "augustine:work:city-of-god:sec:book19",
       "toNode": "aquinas:work:summa:sec:natural-law",
       "type": "承接",
       "note": "阿奎那在神学总框架与永恒法学说上深度承接奥古斯丁，但在认识论上用亚里士多德抽象论修正了奥古斯丁的“神圣光照”说，强调灵魂是身体唯一实体形式。",
@@ -10198,7 +12148,7 @@ window.philosophyAtlasData = {
       "id": "augustine-erasmus",
       "fromPerson": "augustine",
       "toPerson": "erasmus",
-      "fromNode": "augustine:work:free-choice",
+      "fromNode": "augustine:work:free-choice:sec:book3",
       "toNode": "erasmus:work:free-will",
       "type": "回应",
       "note": "伊拉斯谟作为人文主义学者编校教父文献，但在与路德的自由意志论战中避开奥古斯丁晚期严厉的前定论，坚持人的自由选择在救恩中仍保留微小的合作空间。",
@@ -10374,7 +12324,7 @@ window.philosophyAtlasData = {
       "id": "augustine-descartes",
       "fromPerson": "augustine",
       "toPerson": "descartes",
-      "fromNode": "augustine:work:city-of-god",
+      "fromNode": "augustine:work:city-of-god:sec:book11-12",
       "toNode": "descartes:work:meditations:sec:med2",
       "type": "承接",
       "note": "阿尔诺等同时代人立即指出笛卡尔“我思故我在”与奥古斯丁《上帝之城》“即使我受骗，我也存在”（si fallor, sum）的高度共鸣；笛卡尔致信致谢并说明二者在证明身心二元上的不同用途。",
@@ -10446,6 +12396,22 @@ window.philosophyAtlasData = {
       "source": "https://plato.stanford.edu/entries/pascal/",
       "reference": {
         "label": "帕斯卡《思想录》第 277、430 节",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "epictetus-pascal",
+      "fromPerson": "epictetus",
+      "toPerson": "pascal",
+      "fromNode": "epictetus:work:enchiridion:sec:control-judgments",
+      "toNode": "pascal:work:pensees",
+      "type": "回应",
+      "note": "帕斯卡在 1655 年《与萨西先生谈爱比克泰德和蒙田》中将爱比克泰德与蒙田并置对勘：赞叹其清晰洞见人对理性本分与天命顺服的义务，同时批判斯多葛自负人性仅凭己力便足以成德的骄傲。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/pascal/",
+      "reference": {
+        "label": "帕斯卡《与萨西先生谈爱比克泰德和蒙田》（1655）、《思想录》第 465 节",
         "kind": "primary"
       },
       "additionalReference": null
@@ -10979,6 +12945,22 @@ window.philosophyAtlasData = {
       "additionalReference": null
     },
     {
+      "id": "epicurus-mill",
+      "fromPerson": "epicurus",
+      "toPerson": "mill",
+      "fromNode": "epicurus:work:letters:sec:menoeceus",
+      "toNode": "mill:work:utilitarianism",
+      "type": "承接",
+      "note": "密尔在《功利主义》第 2 章直接援引伊壁鸠鲁反驳“功利主义是猪的学说”的讥讽，指出从伊壁鸠鲁起快乐主义者便始终将智识、审美与心灵安宁等高级快乐置于纯感官享乐之上。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/mill/",
+      "reference": {
+        "label": "密尔《功利主义》第 2 章（1861）对照伊壁鸠鲁《致美诺凯信》131–132",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
       "id": "bentham-mill",
       "fromPerson": "bentham",
       "toPerson": "mill",
@@ -11094,7 +13076,7 @@ window.philosophyAtlasData = {
       "id": "aristotle-brentano",
       "fromPerson": "aristotle",
       "toPerson": "brentano",
-      "fromNode": "aristotle:work:de-anima",
+      "fromNode": "aristotle:work:de-anima:sec:book2-sense",
       "toNode": "brentano:work:psychology",
       "type": "承接",
       "note": "布伦塔诺以研究亚里士多德存在论与灵魂论成名，并直接从经院亚里士多德主义重新发掘出“意向性内在存在”（intentional inexistence），将其确立为区分心理现象与物理现象的根本标志。",
@@ -11430,7 +13412,7 @@ window.philosophyAtlasData = {
       "id": "augustine-wittgenstein",
       "fromPerson": "augustine",
       "toPerson": "wittgenstein",
-      "fromNode": "augustine:work:confessions:sec:book1-8",
+      "fromNode": "augustine:work:confessions:sec:book1-3",
       "toNode": "wittgenstein:work:investigations:sec:builders-family",
       "type": "回应",
       "note": "后期维特根斯坦特意用奥古斯丁《忏悔录》卷一描述儿童学语的段落作为《哲学研究》开篇第 1 节，借此剖析“每个词都命名一个对象”这一支配哲学史的误导性语言图像。",
@@ -11718,7 +13700,7 @@ window.philosophyAtlasData = {
       "id": "augustine-arendt",
       "fromPerson": "augustine",
       "toPerson": "arendt",
-      "fromNode": "augustine:work:city-of-god",
+      "fromNode": "augustine:work:city-of-god:sec:book11-12",
       "toNode": "arendt:work:human-condition:sec:action-natality",
       "type": "承接",
       "note": "阿伦特博士论文即研究《奥古斯丁爱的概念》，她在《人的境况》和《极权主义的起源》末尾反复引述奥古斯丁《上帝之城》名言“为了有开端，人被创造”，作为自由新开端的哲思根基。",
@@ -11734,7 +13716,7 @@ window.philosophyAtlasData = {
       "id": "aristotle-arendt",
       "fromPerson": "aristotle",
       "toPerson": "arendt",
-      "fromNode": "aristotle:work:politics",
+      "fromNode": "aristotle:work:politics:sec:book1",
       "toNode": "arendt:work:human-condition:sec:public-private",
       "type": "承接",
       "note": "阿伦特重访亚里士多德城邦（polis）与家庭（oikos）、实践行动（praxis）与制作（poiesis）的古典区分，以此照亮现代社会将政治降格为家政经济管理的隐忧。",

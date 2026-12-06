@@ -13,27 +13,67 @@
   "era": "medieval",
   "domain": "religion",
   "maturity": "deep",
-  "summary": "拉丁教父哲学巅峰与西方“内在自我”的发现者。奥古斯丁创造性融汇新柏拉图主义与基督教神学，对时间的主观延展、恶作为善的匮乏、意志分裂、光照认识论及人类历史意义的剖析，深远塑造了中世纪与笛卡尔之后的近代哲学。",
+  "summary": "拉丁教父哲学的巅峰与西方“内在自我”的发现者。奥古斯丁将新柏拉图主义的非物质本体论熔铸进基督教神学视野，围绕反怀疑论的自我确证（Si fallor, sum）、神圣光照认识论、恶作为“善的匮乏”（privatio boni）、时间作为“心灵之延展”（distentio animi）以及早期自由意志捍卫向晚期恩典前定论的深刻转向与“双城”历史神学，奠定整个拉丁中世纪并深远影响笛卡尔、维特根斯坦与阿伦特。",
+  "scopeNote": "著作跨度逾四十年，其思想在 396 年《致辛普利奇阿努斯问》及反伯拉纠论战前后发生显著转向——由早期凸显人类自由选择逐步转向强调堕落后的绝对恩典与拣选；奥古斯丁晚年特撰《修订录》（Retractationes）自评早先文本。",
   "source": "https://plato.stanford.edu/entries/augustine/",
+  "additionalSources": [
+    {
+      "label": "SEP · Divine Illumination",
+      "url": "https://plato.stanford.edu/entries/illumination/"
+    },
+    {
+      "label": "SEP · Medieval Political Philosophy (§4 Augustine)",
+      "url": "https://plato.stanford.edu/entries/medieval-political/"
+    },
+    {
+      "label": "O'Donnell · Confessions 拉丁文本与评注",
+      "url": "https://faculty.georgetown.edu/jod/conf/"
+    }
+  ],
+  "corpus": {
+    "note": "现存拉丁文著作极其宏富，奥古斯丁晚年在《修订录》（Retractationes）中亲自编目校评了自己（除书信与讲道外）93 部作品。通行拉丁校勘权威本为《拉丁基督教丛书》（CCSL：第 27 卷《忏悔录》、29 卷《论自由意志》、47–48 卷《上帝之城》、50–50A 卷《论三位一体》）及 CSEL / Migne《拉丁教父集》（PL）。现代西方标准英译及注疏包括 James J. O'Donnell 三卷本《忏悔录》注疏（1992）、Henry Chadwick 译《忏悔录》（1991）、Thomas Williams 译《论自由意志》（1993）、Edmund Hill 译《论三位一体》（1991）与 R. W. Dyson 译《上帝之城》（1998）。",
+    "references": [
+      {
+        "label": "SEP · Augustine 主条目",
+        "url": "https://plato.stanford.edu/entries/augustine/"
+      },
+      {
+        "label": "O'Donnell · Confessions 线上校勘评注",
+        "url": "https://faculty.georgetown.edu/jod/conf/"
+      }
+    ]
+  },
   "keywords": [
-    "时间",
+    "时间延展",
     "自由意志",
-    "恶的缺失",
-    "双城记"
+    "恶的匮乏",
+    "双城记",
+    "神圣光照"
   ],
   "themes": [
     {
-      "id": "augustine:theme:inwardness-time",
-      "title": "内在自我、记忆与时间延展",
-      "guide": "在《忏悔录》中向内审视记忆深渊，并提出著名的“时间即心灵的延展”（记忆过去、注意当下、期待未来），打破纯物理时间观。",
+      "id": "augustine:theme:truth-certainty",
+      "title": "“即使我受骗，我也存在”与神圣光照",
+      "guide": "提前笛卡尔千余年以反学园怀疑论论证确立自我思考与存在的不可怀疑性（Si dubitat, vivit / Si fallor, sum），并改造柏拉图回忆说为“神圣光照”：由于受造心灵变动而数字与真理永恒不变，理性唯有凭内在真理之师（Magister Interior）的照亮才能把握必然知识。",
       "workIds": [
-        "augustine:work:confessions"
+        "augustine:work:free-choice",
+        "augustine:work:on-trinity",
+        "augustine:work:city-of-god"
+      ]
+    },
+    {
+      "id": "augustine:theme:inwardness-time",
+      "title": "内在自我、记忆深渊与时间延展",
+      "guide": "劝诫“不要向外流连，要回到你自身之内，真理居住在内在的人之中”。《忏悔录》卷十将记忆刻画为广袤深邃的心灵宫殿，卷十一则拒绝把时间混同于天体运动，将时间解释为心灵对过去的记忆、当下的注意与未来的期待三重“延展”（distentio animi）。",
+      "workIds": [
+        "augustine:work:confessions",
+        "augustine:work:on-trinity"
       ]
     },
     {
       "id": "augustine:theme:evil-will",
-      "title": "恶的匮乏说与自由意志",
-      "guide": "反驳摩尼教善恶二元论，论证上帝所造皆善，恶不是独立实体而是善的缺损；道德恶源自受造物自由意志背离最高善而转向低级事物。",
+      "title": "恶的匮乏说、意志分裂与恩典张力",
+      "guide": "反驳摩尼教善恶二元实体论，借新柏拉图主义界定上帝所造一切皆善，恶并非实体而只是“善的匮乏”（privatio boni）；道德恶根源于自由意志背离最高不变之善。早年《论自由意志》重申道德自决，晚年面对堕落后的“无知与软弱”则深究意志分裂与不可抗拒的恩典。",
       "workIds": [
         "augustine:work:free-choice",
         "augustine:work:confessions"
@@ -41,34 +81,146 @@
     },
     {
       "id": "augustine:theme:two-cities",
-      "title": "上帝之城与历史神学",
-      "guide": "罗马陷落之际撰写《上帝之城》，以“爱上帝至于轻己”与“爱己至于轻上帝”划分两种历史共同体，奠定西方线性历史哲学原型。",
+      "title": "上帝之城、共同所爱与历史神学",
+      "guide": "回应 410 年罗马被劫后的异教指责，提出贯穿整部人类史的“爱上帝至于轻己”的天城与“爱己至于轻上帝”的地上之城交织共生；在《上帝之城》卷十九拆穿罗马帝国的正义神话，把地上政治改写为维系“秩序之宁静”（tranquillitas ordinis）的有限世俗和平，并借创世“开端”（initium）启迪阿伦特。",
       "workIds": [
         "augustine:work:city-of-god"
       ]
-    },
-    {
-      "id": "augustine:theme:truth-certainty",
-      "title": "“即使我受骗，我也存在”与神圣光照",
-      "guide": "提前千余年以反怀疑论论证确立自我存在的不可怀疑性（Si fallor, sum），并主张人类理智凭内在永恒真理之光照见必然知识。",
-      "workIds": [
-        "augustine:work:free-choice",
-        "augustine:work:on-trinity"
-      ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "augustine:theme:truth-certainty",
+      "to": "augustine:theme:inwardness-time",
+      "label": "向内回返",
+      "note": "怀疑外物把心灵推回不可动摇的内在自我确证，进而展开对记忆深渊与时间延展的考察。"
+    },
+    {
+      "from": "augustine:theme:truth-certainty",
+      "to": "augustine:theme:evil-will",
+      "label": "存在等级",
+      "note": "把握上帝作为最高不变之善与真理，才能将恶界定为低级存在向善的偏离而非独立恶本原。"
+    },
+    {
+      "from": "augustine:theme:evil-will",
+      "to": "augustine:theme:two-cities",
+      "label": "爱的双分",
+      "note": "个体意志之爱的方向分裂（爱神或自爱）在宏观历史上聚成交错演进的两座城邦。"
+    },
+    {
+      "from": "augustine:theme:inwardness-time",
+      "to": "augustine:theme:two-cities",
+      "label": "时间与末世",
+      "note": "对时间作为受造有限延展的哲学沉思，奠定了线性救恩史与现世暂居者（saeculum）的历史观。"
+    }
+  ],
   "works": [
     {
       "id": "augustine:work:free-choice",
       "title": "论自由意志",
       "aliases": [],
       "year": "388–395",
-      "maturity": "guided",
-      "description": "以对话体系统回应“若上帝全善全能，恶从何来”，论证自由意志是道德责任的必要条件。",
+      "maturity": "deep",
+      "description": "三卷本早年哲学对话，围绕“若上帝全善全能，恶从何来”这一神义论根本难题，系统论证自由意志作为“居中之善”、理性三阶上帝证明以及神圣预知与人类选择自由的相容性。",
+      "edition": "全三卷（De Libero Arbitrio）；CCSL 29 / CSEL 74（参《修订录》I.9）",
       "source": "https://www.augustinus.it/latino/libero_arbitrio/copertina.htm",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/augustine/",
+      "readingNote": {
+        "title": "全书导读：早年自由意志辩护与晚年恩典重读",
+        "summary": "写作跨越归信初年与任司铎时期，既展现敏锐的新柏拉图主义理性推演，也藏着早晚期转向的伏笔。",
+        "location": "卷一（388 年罗马初稿）与卷二至三（391–395 年希波续完）",
+        "closeReading": "本书旨在以纯粹理性而非仅凭圣经权威反驳摩尼教“恶乃永恒恶神所造”的二元论。奥古斯丁先将恶追溯到人类贪恋低级可灭之物的自由意志，再以数学真理之普遍不变证明神的存在与理性之善。然而后来伯拉纠派反过来援引卷三“自由意志无外力强迫”来否定原罪与恩典必要性，迫使奥古斯丁在《修订录》I.9 辩解：即便在此书中，自由意志已然需要恩典助佑方能摆脱堕落后的“无知与软弱”（3.18–22）。",
+        "sources": [
+          {
+            "label": "SEP · Augustine §7.4–7.6",
+            "url": "https://plato.stanford.edu/entries/augustine/"
+          },
+          {
+            "label": "Augustinus.it · De Libero Arbitrio 拉丁原文",
+            "url": "https://www.augustinus.it/latino/libero_arbitrio/copertina.htm"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "augustine:work:free-choice:sec:book1",
+          "kind": "volume",
+          "name": "第一卷·恶的起源与欲望转向",
+          "title": "《论自由意志》第一卷·恶的起源与欲望转向",
+          "location": "卷一（De Lib. Arb. I）",
+          "text": "与友人埃伏狄乌斯对话开篇，先区分“受恶”（遭惩受苦）与“作恶”（主动犯罪），指出一切作恶的本质皆在于非秩序的贪欲（libido / cupiditas）——即背弃永恒不变的共同真理与美德，转而盲目执着随时可能被夺走的肉身、财富或世俗名利（1.3–4、1.11–16）。由此初步确立：罪责既不在造出良善自然的上帝，也不在于受人支配的外物本身，唯源于心灵自愿屈从欲望而颠倒了“永恒律”（lex aeterna）所规定的爱之秩序。",
+          "editorialPassage": true,
+          "reference": "https://www.augustinus.it/latino/libero_arbitrio/copertina.htm",
+          "readingNote": {
+            "title": "精读要点：永恒律 vs 世俗法，以及“恶不在物而在爱之失序”",
+            "summary": "同一件事物（如财富或荣誉）本身是善的，罪恶只发生在心灵将其置于高于美德与神的位置之时。",
+            "location": "De Libero Arbitrio I.5–16",
+            "closeReading": "第一卷提出一个极其深刻而自由主义色彩鲜明的观点（1.13）：人只要有“善的意志”（bona voluntas），就能随时在自己掌控之内过上正派而幸福的生活，因为没有任何外力或暴君能强迫善良心灵去贪求必朽之物——这种近似斯多葛式自决的早年论调，在奥古斯丁读透保罗书信《罗马书》并写完卷三后被大幅修正。",
+            "sources": [
+              {
+                "label": "SEP · Augustine §7.4–7.5",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "Augustinus.it · De Libero Arbitrio",
+                "url": "https://www.augustinus.it/latino/libero_arbitrio/copertina.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "augustine:work:free-choice:sec:book2",
+          "kind": "volume",
+          "name": "第二卷·“居中之善”与三阶上帝证明",
+          "title": "《论自由意志》第二卷·“居中之善”与三阶上帝证明",
+          "location": "卷二（De Lib. Arb. II.1–20）",
+          "text": "面对“上帝为何赐予人可能犯罪的自由意志”之诘问，奥古斯丁（2.1–2）答道：唯有拥有自由意志，人才可能行出真正的道德善并受公正赏罚。随后将一切善分为三等（2.18–19）：无上之善（德性与正直，绝不可误用）、最低之善（外在躯体美貌）以及“居中之善”（media bona，含自由意志、眼睛或理性本身——可善用亦可用以作恶，缺之却无以正当生活）。中间部分（2.3–15）沿着“存在—生命—理智”及“外感官—内感官—理性”逐层攀升，借助人人共享而绝非私人所有的“数”（numeri）与不变智慧证明比人类理智更高的永恒真理本身即上帝。",
+          "editorialPassage": true,
+          "reference": "https://www.augustinus.it/latino/libero_arbitrio/copertina.htm",
+          "readingNote": {
+            "title": "精读要点：数学真理的公共性如何证明超越心灵的上帝？",
+            "summary": "两个人各自用感官只能分尝不同的面包，却能同时直观到“七加三等于十”这同一个不变永恒的数理真理。",
+            "location": "De Libero Arbitrio II.3–15, II.18–19",
+            "closeReading": "卷二的“三阶上升证明”是基督教柏拉图主义最典雅的认识论示范：1）人类理性能够评判视觉与内感官是否出错，因此理性高于一切感官与物体；2）理性虽能做出正确判断，但它自己会从无知变成有知、从错误转向真理，可见理性是“可变的”，绝非真理的创造者；3）数学法则与智慧原则（“应避恶趋善”“不朽优于必朽”）是公共不变、高于一切个体心灵的客观规范——凡高于人类理性的永恒不变之存在者，只能是上帝。",
+            "sources": [
+              {
+                "label": "SEP · Augustine §5.2",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "SEP · Divine Illumination",
+                "url": "https://plato.stanford.edu/entries/illumination/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "augustine:work:free-choice:sec:book3",
+          "kind": "volume",
+          "name": "第三卷·神圣预知与自由选择及堕落后果",
+          "title": "《论自由意志》第三卷·神圣预知与自由选择及堕落后果",
+          "location": "卷三（De Lib. Arb. III.1–25）",
+          "text": "埃伏狄乌斯进一步发难：若上帝预先确知亚当必犯罪，那么亚当岂非必然只能犯罪（神圣预知与自由意志冲突）？奥古斯丁（3.2–4）机敏反驳：预知一件事会发生绝不等于强迫它发生——正如我确定预见某人明天将“自愿”选择某事，上帝预知到的恰恰是人将“自由而非被迫地”做出该选择，否则预知反倒落空（后被波爱修斯《哲学的慰藉》卷五推到永恒视角高度）。卷三后半段（3.18–22）诚实转入现实困境：堕落之后的人性遭受“无知”（ignorantia，不知何为应行）与“软弱/艰难”（difficultas，明知却无力行善）双重惩罚，不再能靠一己之力复归正直。",
+          "editorialPassage": true,
+          "reference": "https://www.augustinus.it/latino/libero_arbitrio/copertina.htm",
+          "readingNote": {
+            "title": "精读要点：从“为什么恶的意愿无有效原因”到晚年恩典转折",
+            "summary": "一方面为神义论澄清上帝预知不取消自由，另一方面在卷三末尾首次显露出人性无力自救的暗礁。",
+            "location": "De Libero Arbitrio III.2–4, III.17–22",
+            "closeReading": "卷三第 17 章面对“自由意志最初为何会偏离最高善”的追问给出极耐人寻味的双重答案：首先，“恶的意志运动”是作为善的匮乏（defectus）发生的，不存在一个能充当积极动因的“恶因”（就像人不能看见黑暗或听见寂静）；其次，在 3.18–22 中，奥古斯丁区分了原初完好自由与堕落人类如今背负的“无知与艰难”惩罚状态——这一清醒诊断几年后在伊拉斯谟与路德论战及阿奎那对自由意志的论述中继续激烈发酵。",
+            "sources": [
+              {
+                "label": "SEP · Augustine §7.4–7.6",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "Augustinus.it · De Libero Arbitrio",
+                "url": "https://www.augustinus.it/latino/libero_arbitrio/copertina.htm"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "augustine:work:confessions",
@@ -76,40 +228,130 @@
       "aliases": [],
       "year": "397–400",
       "maturity": "deep",
-      "description": "融精神自传与深刻哲思于一体的千古杰作，后四卷深入剖析记忆、语言学习、时间本质与创世秩序。",
-      "edition": "全十三卷",
-      "source": "https://www.ccel.org/ccel/augustine/confessions/confessions.html",
-      "readingNote": null,
+      "description": "融心灵自传、反摩尼教/新柏拉图主义哲学自辩、记忆现象学、时间本质剖析与《创世记》阐释于一体的十三卷千古杰作。",
+      "edition": "全十三卷（Confessiones）；CCSL 27 / James J. O'Donnell 校注本（1992）",
+      "source": "https://www.newadvent.org/fathers/1101.htm",
+      "catalog": "https://faculty.georgetown.edu/jod/conf/",
+      "readingNote": {
+        "title": "全书导读：为什么前九卷自传与后四卷哲学时间沉思是一体？",
+        "summary": "《忏悔录》（confessio 兼具“认罪”“赞美”“见证”三重含义）从向内回溯破碎的往昔，推进到卷十当下的记忆自我审视，再跃入卷十一至十三对永恒与时间的宇宙思辨。",
+        "location": "Confessiones Books I–XIII",
+        "closeReading": "许多现代读者习惯把前九卷视作文学传记、后四卷视作附庸，实则全书在结构上浑然一体：前八卷展示在时间流逝中被“分散”（distentio）于各色欲望与错谬信仰的心灵如何分裂；第九卷奥斯蒂亚（Ostia）母子神圣经验瞥见超越时间的永恒一瞬；第十卷回到此时此刻的“记忆深渊”追问人如何在遗忘中寻找幸福与上帝；第十一至十三卷则借助“时间即心灵在期待、注意与记忆中的延展”说明受造之灵魂必须在时间撕裂中借由指向永恒的爱（intentio）才能被重新凝聚。",
+        "sources": [
+          {
+            "label": "SEP · Augustine §1–2, §5.4, §10",
+            "url": "https://plato.stanford.edu/entries/augustine/"
+          },
+          {
+            "label": "O'Donnell · Confessions 线上校勘评注",
+            "url": "https://faculty.georgetown.edu/jod/conf/"
+          }
+        ]
+      },
       "sections": [
         {
-          "id": "augustine:work:confessions:sec:book1-8",
+          "id": "augustine:work:confessions:sec:book1-3",
           "kind": "volume",
-          "name": "第一至八卷·语言习得与意志分裂",
-          "title": "《忏悔录》第一至八卷·语言习得与意志分裂",
-          "location": "卷一至卷八",
-          "text": "从幼年借指称与模仿习得语言（后被维特根斯坦《哲学研究》开篇引为批判靶子）写起，直至米兰花园中经历意志自我撕裂与皈依。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第一至三卷·语言习得、哲思觉醒与恶的困惑",
+          "title": "《忏悔录》第一至三卷·语言习得、哲思觉醒与恶的困惑",
+          "location": "卷一至三（1.8.13；2.4.9；3.4.7；3.7.12）",
+          "text": "卷一第 8 章（1.8.13）追忆婴儿如何观察大人用手指指向对象、配合声音表情与全身动作而学会语言的指称与表达愿望——这段描述日后被维特根斯坦置于《哲学研究》第 1 节开篇，当作“每个词都命名一个对象”的典型语言图像加以剖析。卷二以少年偷梨剖析为作恶而作恶的无端虚妄（2.4.9）。卷三先记叙十九岁读到西塞罗失传对话《霍尔滕修斯》时被瞬间点燃对智慧（philosophia）的渴望（3.4.7），随即因追问“恶从何来”（unde malum）而在不理解非物质实体前投身摩尼教善恶二元论（3.7.12）。",
+          "editorialPassage": true,
+          "reference": "https://www.newadvent.org/fathers/1101.htm",
+          "readingNote": {
+            "title": "精读要点：维特根斯坦与“奥古斯丁语言图像”",
+            "summary": "在《忏悔录》1.8.13 中语言被预设为心灵内部已有思想向外部指称对象的翻译工具，而在《论教师》中奥古斯丁另有更深的符号限度分析。",
+            "location": "1.8.13；2.4.9–10；3.4.7；3.7.12",
+            "closeReading": "对照维特根斯坦《哲学研究》§§1–3 读 1.8.13 尤须细辨：奥古斯丁在该段描述幼童似乎“早已在内心拥有一套先天思考语汇，只是学会用成年人的声音符号去逐一贴标”；维特根斯坦借此反衬语言并非单纯的指称贴标游戏，而是嵌入多样生活形式里的工具箱。但公平而论，奥古斯丁在同期的《论教师》（De Magistro）中也已敏锐论证：词句指号本身永远无法直接“教给”听者某个概念，真认识必须靠倾听者内心借助“内在教师”（Christus / 真理本身）亲自照见实事。",
+            "sources": [
+              {
+                "label": "SEP · Augustine §5.4",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "New Advent · Confessions Book I–III",
+                "url": "https://www.newadvent.org/fathers/1101.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "augustine:work:confessions:sec:book7-8",
+          "kind": "volume",
+          "name": "第七至八卷·“柏拉图派的书”与意志撕裂",
+          "title": "《忏悔录》第七至八卷·“柏拉图派的书”与意志撕裂",
+          "location": "卷七至八（7.9.13–7.16.22；8.5.10–8.12.29）",
+          "text": "卷七记录了决定性的思想转折：奥古斯丁读到若干译成拉丁文的“柏拉图派的书”（普罗提诺与波菲利著作，7.9.13），终于冲破只能把上帝和世界想象为物质团块的思维桎梏，向内看见超越可变心灵的非物质永恒真理（7.10.16），并彻悟一切存在者皆善、恶并非独立实体而是“善的匮乏”（privatio boni，7.12.18）。然而理智确信尚未带来道德自由：卷八转入对“意志自我撕裂”的经典解剖（8.5.10、8.9.21），感叹心灵能命令手脚却无力命令“自己完全愿意”，直至米兰花园中听见“拿起来读”（Tolle, lege，8.12.29）才获决断皈依。",
+          "editorialPassage": true,
+          "reference": "https://www.newadvent.org/fathers/1101.htm",
+          "readingNote": {
+            "title": "精读要点：知善而不行善——反对古典理智主义的“双意志分裂”",
+            "summary": "柏拉图与斯多葛均倾向把恶归为认知无知，奥古斯丁在卷八则揭破“理性已知，意志却只愿意一半”的心理深渊。",
+            "location": "7.9.13–7.17.23；8.5.10–8.12.29",
+            "closeReading": "卷七—卷八呈现西方哲学史上一场双重的思想交接：1）在形而上学上，新柏拉图主义送给奥古斯丁两件利器——“非空间性的精神实体”与“恶即存在和善的缺损”，帮他一举清除了摩尼教宇宙大战幻想（7.12–16），但他又严厉区分柏拉图派“只看到彼岸祖国却找不到‘道成肉身’归途”的傲慢（7.20–21）；2）在道德心理学上，8.9.21 驳斥了摩尼教用“两个对立灵魂”解释内心挣扎的借口，指出是同一个自我在部分愿意、部分不愿的惯性撕扯中陷入软弱。",
+            "sources": [
+              {
+                "label": "SEP · Augustine §4 & §7.4",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "New Advent · Confessions Books VII–VIII",
+                "url": "https://www.newadvent.org/fathers/1101.htm"
+              }
+            ]
+          }
         },
         {
           "id": "augustine:work:confessions:sec:book10",
           "kind": "volume",
           "name": "第十卷·记忆宫殿与自我深渊",
           "title": "《忏悔录》第十卷·记忆宫殿与自我深渊",
-          "location": "卷十",
-          "text": "将记忆描绘为浩瀚无垠的内在殿堂，追问人如何在遗忘中寻找早已隐伏于心灵深处的幸福与真理。",
-          "editorialPassage": false,
-          "readingNote": null
+          "location": "卷十（10.8.12–10.27.38）",
+          "text": "自传叙事在第九卷戛然而止，卷十将目光直刺写作当下（“我现在是谁？”）。第 8–26 章展开西方古代最详尽的记忆现象学：记忆不仅是存放感官图像、数学理则、情感乃至“记忆‘遗忘’自身”的浩瀚殿堂，更是自我在时间流中保持连续与认识自身的根本所在——“这片辽阔无垠的内在深渊，正是我的心灵，就是我自己”（10.8.15、10.17.26）。由此引出著名的认出悖论（10.20–23）：所有人皆渴望真福与真理，人在探寻它们时能认出目标，表明记忆深处必定早存某种微弱印记；而第 27 章名句“我爱得太晚了，太古而又常新之美！你在我之内，我却在外追寻”（10.27.38）把神圣真理彻底锚定于灵魂最深处。",
+          "editorialPassage": true,
+          "reference": "https://www.newadvent.org/fathers/1101.htm",
+          "readingNote": {
+            "title": "精读要点：如何能够“在记忆中记得遗忘”，并寻找从未见过的幸福？",
+            "summary": "记忆（memoria）在此远不止于回顾往事的仓库，而是构成“自我觉知”与“先天寻求能力”的内在深度空间。",
+            "location": "10.8.12–10.27.38（核心 10.16.24–10.24.35）",
+            "closeReading": "注意卷十对“美诺悖论”的基督教化转化：柏拉图用前世灵魂回忆（anamnesis）解释人何以寻找未知真理，奥古斯丁则不能接受基督教所否认的灵魂前世轮回说；于是他在 10.16–23 提出更为幽微的记忆结构——人不仅记得曾尝过的感官事物，甚至在心灵深处保有着“幸福生活”和“真理之光”的结构性在场（10.23.33“我从未见过任何人想受欺骗，却人人只愿因真理而喜悦”），使他得以在“越过记忆而又在记忆之中发现你”的吊诡中走向第十一卷的时间沉思。",
+            "sources": [
+              {
+                "label": "SEP · Augustine §5–6",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "O'Donnell · Confessions Book X",
+                "url": "https://faculty.georgetown.edu/jod/conf/"
+              }
+            ]
+          }
         },
         {
           "id": "augustine:work:confessions:sec:book11",
           "kind": "volume",
-          "name": "第十一卷·永恒与时间之谜",
-          "title": "《忏悔录》第十一卷·永恒与时间之谜",
-          "location": "卷十一",
-          "text": "直面“创世之前上帝在做什么”的诘问，论证时间与世界同创，提出“时间是心灵之延展”的经典哲学分析。",
-          "editorialPassage": false,
-          "readingNote": null
+          "name": "第十一卷·永恒与时间作为“心灵之延展”",
+          "title": "《忏悔录》第十一卷·永恒与时间作为“心灵之延展”",
+          "location": "卷十一（11.10.12–11.29.39，重点 11.14–28）",
+          "text": "迎击摩尼教嘲讽“上帝在创世前虚度永恒都在做什么”（11.10–13），奥古斯丁断言没有世界便无变化可言，故时间本身亦与万物同被创造，神居于“万古常在的永恒当下”（11.13.16）。接着发出哲学史上著名的叹问：“时间究竟是什么？无人问我，我倒清楚；有人问我、想说明，我便茫然不解”（11.14.17）。若过去已不在、将来尚未至、现在若不消逝即成永恒而非时间，我们凭何谈论“长时段”或度量时间？在驳斥“时间等于日月星辰旋转运动”（11.23–24）之后，第 26–28 章以朗诵诗篇测量音节长短证明：唯有“心灵的延展”（distentio animi）能使逝去的音节留于记忆（memoria）、当下的吟诵居于注意（contuitus/attentio）、未至的词句系于期待（expectatio）——实则唯有“过去之现在、现在之现在、将来之现在”存于心灵之内。",
+          "editorialPassage": true,
+          "reference": "https://www.newadvent.org/fathers/1101.htm",
+          "readingNote": {
+            "title": "精读要点：测量悖论与时间性（Distentio vs Intentio）",
+            "summary": "时间之所以可度量，是因为期待通过注意逐字缩减并转化为记忆；而这种“拉伸”同时也是有限生命散落破碎的标志。",
+            "location": "11.14.17–11.29.39（核心 11.20.26；11.23–28）",
+            "closeReading": "卷十一常被现象学（胡塞尔《内时间意识现象学》、海德格尔《存在与时间》、利科《时间与叙事》）尊为时间哲学的现代起点。精读须把握两重维度：1）认识论破局：针对亚里士多德把时间系于物理运动数目的思路，奥古斯丁反问“即使太阳停止而陶轮还在转，时间岂非照旧流逝？甚至连‘一天’本身都可加快变短”（11.23），物理运动本身要在时间里测量，故时间尺度必须在能留存与预期的心灵中寻找；2）存在论悲情：11.29 区分在往昔未来间焦灼撕裂的“延展”（distentio）与超越时间分心、专一归向永恒真理的“聚神专注”（intentio）。",
+            "sources": [
+              {
+                "label": "SEP · Augustine §10",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "New Advent · Confessions Book XI",
+                "url": "https://www.newadvent.org/fathers/1101.htm"
+              }
+            ]
+          }
         }
       ]
     },
@@ -118,22 +360,240 @@
       "title": "论三位一体",
       "aliases": [],
       "year": "399–419",
-      "maturity": "guided",
-      "description": "通过人类心灵中“记忆、理智与意志”的三重统一结构探寻神圣形象，并提出著名的反怀疑论自我确证论证。",
-      "source": "https://www.newadvent.org/fathers/130101.htm",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "奥古斯丁耗时二十年写就的十五卷神学哲学巨制。前半部（卷一至七）辨正尼西亚三一教义，第八卷过渡至向内爱与真理上升，后半部（卷九至十五）通过“心灵肖像”（记忆—理智—意志）展开精微的自我认知与反怀疑论哲学推演。",
+      "edition": "全十五卷（De Trinitate）；CCSL 50–50A / Gareth Matthews 编订后八卷英译本",
+      "source": "https://www.newadvent.org/fathers/1301.htm",
+      "catalog": "https://plato.stanford.edu/entries/augustine/",
+      "readingNote": {
+        "title": "全书导读：作为“心灵体操”的三一肖像探求",
+        "summary": "后半部不是企图用逻辑证明三位一体奥秘，而是将人性心灵转化为锻炼理性直观“复归神圣肖像”的阶梯。",
+        "location": "De Trinitate Books I–XV",
+        "closeReading": "全书在结构上截然分为前半部的“权威圣经辨析”（I–VII）与后半部的“哲学理性沉思”（VIII–XV）。第八卷确立转折关键：在不能直接见及上帝时，心灵最稳固的起点便是“爱”的经验（爱者、被爱者与爱本身）。由此第九至十四卷展开多层三一心理结构（精神—认识—爱；记忆—理智—意志），最终在第十五卷自我退省，坦陈人类心灵三个能力各自仍依附于统一实体、而非神圣三个平等位格，从而在“最大相似之中保持更大的不相似”。",
+        "sources": [
+          {
+            "label": "SEP · Augustine §5.1 & §6.2",
+            "url": "https://plato.stanford.edu/entries/augustine/"
+          },
+          {
+            "label": "New Advent · On the Trinity",
+            "url": "https://www.newadvent.org/fathers/1301.htm"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "augustine:work:on-trinity:sec:book1-8",
+          "kind": "volume",
+          "name": "第一至八卷·关系范畴与爱之上升",
+          "title": "《论三位一体》第一至八卷·关系范畴与爱之上升",
+          "location": "卷一至八（De Trin. V–VIII）",
+          "text": "卷一至四系统驳斥阿里乌派从属论，强调圣父、圣子与圣灵本性绝对平等且不可分割地协同行事。卷五至七创造性改造亚里士多德十范畴，指出上帝之中不存在可变“偶性”（accidens）：称谓神“全能”或“良善”是就实体自身而言，唯独“父”与“子”是永恒相对的“关系”（ad aliquid）谓词，绝不降低实体统一性。第八卷转向哲学性向内上升：心灵无需借助物体意象即已知道何为“真理本身”“善本身”与“正义”，甚至借爱别人灵魂的正义即已触及作为爱的神圣三一维形（爱者、所爱者与爱，8.8.12–8.10.14）。",
+          "editorialPassage": true,
+          "reference": "https://www.newadvent.org/fathers/1301.htm",
+          "readingNote": {
+            "title": "精读要点：哲学与神学转折点——从实体/偶性到关系谓词",
+            "summary": "卷五至七解决了“神若纯一不变，圣父如何生圣子却不构成实体裂变”的逻辑难题，为后世安瑟尔谟奠定范式。",
+            "location": "De Trinitate V.4–8; VIII.3–10",
+            "closeReading": "注意奥古斯丁如何改造亚里士多德《范畴篇》：对人类而言，“成为父亲”是人生某个时段加在个人上的偶性；但在永恒之神那里，不存在时间生成中的偶性——“父”与“子”纯然按关系互相定义却共占同一神圣本质（substantia）。安瑟尔谟后来在《独白》（Monologion）序言中坦承全篇理路以奥古斯丁《论三位一体》为典范，正是沿循第八卷从不变的善与真理向上直观的路径。",
+            "sources": [
+              {
+                "label": "SEP · Augustine §6.2",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "New Advent · On the Trinity Books V–VIII",
+                "url": "https://www.newadvent.org/fathers/1301.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "augustine:work:on-trinity:sec:book9-10",
+          "kind": "volume",
+          "name": "第九至十卷·心灵自知与“记忆—理智—意志”",
+          "title": "《论三位一体》第九至十卷·心灵自知与“记忆—理智—意志”",
+          "location": "卷九至十（X.10.14–X.11.18）",
+          "text": "卷九发现心灵（mens）、其自我知识（notitia）与自我之爱（amor）构成不可分割却彼此有别的统一体。卷十深入反驳物质主义灵魂观与怀疑论：心灵之所以有时误以为自己是气、火或大脑，只因它把向外感官“添加的影像”混同于本身；其实心灵在寻求认识自己时已直接“在场于自己”（10.3–9）。第 10 章第 14 节给出划时代论证：哪怕一个人对一切外物和自身本性全都怀疑，“他不可能怀疑自己活着、记得、理解、愿意、思考、知道并判断；因为只要他在怀疑，他就在活着（si dubitat, vivit）”（X.10.14）。随即提出经典三元组：记忆（memoria）、理智（intellegentia）与意志（voluntas）虽各有不同关系却同为一体一生命（X.11.17–18）。",
+          "editorialPassage": true,
+          "reference": "https://www.newadvent.org/fathers/1301.htm",
+          "readingNote": {
+            "title": "精读要点：X.10.14 为什么心灵能肯定自己不是物质？",
+            "summary": "对奥古斯丁而言，“怀疑即思想和活着”不仅击退怀疑论，更直接证明了灵魂的非物质性。",
+            "location": "De Trinitate X.10.13–X.11.18",
+            "closeReading": "把这段文本和笛卡尔《第二沉思》对照极有启发：二者均使用“即使怀疑一切亦无法怀疑正在怀疑的思维活动本身”。但奥古斯丁（X.10.13–16）更进一步推出反物理主义结论：如果心灵真的是一团火或空气，它就应该在同样彻底的怀疑中把“自己是火还是空气”悬置起来；然而心灵却对“自己正在思想、活着、怀疑”拥有绝对确定性，却唯独对任何物质特性心存疑窦——既然同一事物不可能以如此截然相反的方式（绝对确知 vs 可被怀疑）既在场又不在场，心灵本身绝不是物质！",
+            "sources": [
+              {
+                "label": "SEP · Augustine §5.1 & §6.1",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "New Advent · On the Trinity Book X",
+                "url": "https://www.newadvent.org/fathers/1301.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "augustine:work:on-trinity:sec:book14-15",
+          "kind": "volume",
+          "name": "第十四至十五卷·肖像限度与 Si fallor, sum",
+          "title": "《论三位一体》第十四至十五卷·肖像限度与 Si fallor, sum",
+          "location": "卷十四至十五（XV.12.21）",
+          "text": "卷十一至十三曾辨析面向感官暂存的“知识”（scientia）与沉思永恒真理的“智慧”（sapientia），卷十四据此宣布：唯有当人的记忆、理智与意志不再沦于短暂流俗而能够记得、理解并热爱造物主上帝时，人类心灵才真正成为至高的“神圣肖像”（imago Dei，XIV.8–12）。卷十五（15.12.21）再次迎战学园派极端怀疑论，针对“或许我以为自己活着却只是在梦中受骗”反击道：“无论谁受骗，只要他能够受骗，他就必然活着（Non enim potest falli qui non vivit）”——受骗本身以“活着且具备认知行动”为不可推翻的前提，由此确立知识体系的一块确定无疑的基石；全书最终诚实标明人类心灵三元结构终究不及三位一体神圣奥秘之大异。",
+          "editorialPassage": true,
+          "reference": "https://www.newadvent.org/fathers/1301.htm",
+          "readingNote": {
+            "title": "精读要点：奥古斯丁反怀疑论与“三一类比”的自我解构",
+            "summary": "XV.12.21 甚至正面回应“梦境怀疑”，却始终保持与近代唯我论不同的非重构旨趣。",
+            "location": "De Trinitate XIV.8–12; XV.12.21; XV.20–23",
+            "closeReading": "注意 XV.12.21 同样反驳了后世笛卡尔常提的“梦境与疯狂”假说：哪怕人疯了或睡着梦见自己活着，只要他有“我以为自己活着”或“我正在犯错”的念头，他事实上仍无可否认地活着（并由此反证“我知道我知道我活着”可以无限迭代却全属真知）。但在目的上，奥古斯丁并非像笛卡尔那样借此推翻一切感官科学、然后依靠神明保证重新建筑力学物理学；他的目的是消除学园派对“智慧不可能拥有确定真理”的绝望，引导人心谦卑穿过有限类比，在祷告而非概念占有中收束全书。",
+            "sources": [
+              {
+                "label": "SEP · Augustine §5.1",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "New Advent · On the Trinity Book XV",
+                "url": "https://www.newadvent.org/fathers/1301.htm"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "augustine:work:city-of-god",
       "title": "上帝之城",
       "aliases": [],
       "year": "413–426",
-      "maturity": "guided",
-      "description": "二十二卷宏篇巨制，回应异教对基督教导致罗马衰落的指责，系统比较地上帝国政治与永恒上帝之城的终极目的。",
-      "source": "https://www.newadvent.org/fathers/120101.htm",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "二十二卷西方政治哲学与历史神学巨著。因 410 年西哥特人洗劫罗马引发的宗教归罪而作，前十卷彻底清算罗马多神信仰与异教哲学，后十二卷宏阔铺陈“天上之城”与“地上之城”从创世起源、历史交织到终末结局的壮丽图景。",
+      "edition": "全二十二卷（De Civitate Dei）；CCSL 47–48（Dombart–Kalb 校勘本）",
+      "source": "https://www.newadvent.org/fathers/1201.htm",
+      "catalog": "https://plato.stanford.edu/entries/medieval-political/",
+      "readingNote": {
+        "title": "全书导读：历史辩护、双城交错与世俗和平",
+        "summary": "《上帝之城》彻底打破古代史观的永恒循环与帝国中心神话，将政治共同体重新界定于意志所爱。",
+        "location": "De Civitate Dei Books I–XXII（卷一至十护教辩驳；卷十一至二十二正面建构）",
+        "closeReading": "全书二十二卷结构对称严谨：前五卷驳斥“崇拜罗马众神可保现世帝国繁荣”的神话（指出罗马陷落早在基督教兴起前便因道德腐败与扩张贪欲而注定）；六至十卷逐一检讨瓦罗神学与柏拉图派（尤重波菲利）关于魂灵救赎的局限；十一至十四卷追溯双城起源于天使堕落与亚当始祖；十五至十八卷梳理两城在人间历史中不可分离的混合历程（saeculum）；十九至二十二卷则裁定各自终局——地上政治不是天堂，只是借共同所爱维系暂时“秩序之宁静”的必要框架。",
+        "sources": [
+          {
+            "label": "SEP · Augustine §8",
+            "url": "https://plato.stanford.edu/entries/augustine/"
+          },
+          {
+            "label": "SEP · Medieval Political Philosophy §4",
+            "url": "https://plato.stanford.edu/entries/medieval-political/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "augustine:work:city-of-god:sec:book1-10",
+          "kind": "volume",
+          "name": "第一至十卷·驳罗马多神论与柏拉图派评析",
+          "title": "《上帝之城》第一至十卷·驳罗马多神论与柏拉图派评析",
+          "location": "卷一至十（De Civ. Dei IV.4；VIII.4–12；X）",
+          "text": "前五卷痛批异教士绅把 410 年罗马被劫归咎基督教：指出罗马远在基督降生前便充斥内战暴虐，且世俗帝国的真正驱动力是“称霸之欲”（libido dominandi）；在著名的 IV.4 中质问：“若抽去正义，庞大的王国不过是大帮盗匪（magna latrocinia）而已。”卷八至十则对古典哲学做出高度却有节制的敬重评判（VIII.4–12）：盛赞柏拉图在“上帝作为非物质造物主、真理之光与至善”上远胜一切自然哲学家与斯多葛、伊壁鸠鲁唯物派，最接近基督教真理，唯独缺乏对谦卑中保的认知。",
+          "editorialPassage": true,
+          "reference": "https://www.newadvent.org/fathers/1201.htm",
+          "readingNote": {
+            "title": "精读要点：无正义则王国等于大盗帮（IV.4）与“柏拉图为何居首”",
+            "summary": "卷四把权力的合法性剥离出单纯武力规模，卷八则厘清了基督教对柏拉图主义“既钦敬又划界”的态度。",
+            "location": "De Civitate Dei IV.4; V.12–21; VIII.4–12",
+            "closeReading": "IV.4 亚历山大大帝与海盗的著名问答极具现实震撼力：海盗不过驾一条小船劫掠被称为盗，大王率领舰队横行四海便自命皇帝——二者在脱离正义之后的贪欲结构上毫无本质区别，这在十九卷重评“共和国”定义时再度爆发。同时，第八卷是奥古斯丁思想史评估最系统的一笔：他虽高度赞扬柏拉图从《蒂迈欧》等作品逼近“永恒不变之神”并超越原子论与斯多葛物质主义，却在第十卷（尤其针对波菲利）揭破新柏拉图派不肯接受道成肉身谦卑之路的精神傲慢。",
+            "sources": [
+              {
+                "label": "SEP · Augustine §4 & §8",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "New Advent · City of God Books IV & VIII",
+                "url": "https://www.newadvent.org/fathers/1201.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "augustine:work:city-of-god:sec:book11-12",
+          "kind": "volume",
+          "name": "第十一至十二卷·Si fallor, sum 与“人类作为新开端”",
+          "title": "《上帝之城》第十一至十二卷·Si fallor, sum 与“人类作为新开端”",
+          "location": "卷十一至十二（XI.26；XII.20–21；XIV.28）",
+          "text": "卷十一第 26 章在人类存在经验中辨认出“存在、认知与热爱此存在与认知”（esse, nosse, amare）的三位一体微光，并面对学园派怀疑论发出响彻哲学史的名言：“若我受骗，我就存在（Si enim fallor, sum）——因为不存在者根本不可能受骗！”卷十二系统反驳希腊哲学的永恒轮回史观，在 XII.20–21（标准 Dombart–Kalb 拉丁校本列于第 21 章末，汉娜·阿伦特传统按旧章号引作 XII.20）中宣告上帝开创了前所未有的线性历史时间并独自造出一人类始祖：“为了能有开端，人才被创造，在他之前别无他人”（Initium ergo ut esset, creatus est homo）。卷十四末（14.28）点出双城根基：两种爱建起两座城。",
+          "editorialPassage": true,
+          "reference": "https://www.newadvent.org/fathers/1201.htm",
+          "readingNote": {
+            "title": "精读要点：从先验自我确证到阿伦特“诞生性”（Natality）源头",
+            "summary": "同一两卷文字既在笛卡尔《沉思集》发表时即刻被阿尔诺引为先驱，又在二十世纪启发了阿伦特的行动开端哲学。",
+            "location": "De Civitate Dei XI.26; XII.13–21（旧分章 XII.20）; XIV.28",
+            "closeReading": "留意两处跨时代哲思交汇：1）1640–1641 年间梅森、科尔维乌斯与阿尔诺先后指出《沉思集》第二沉思“我思”与《上帝之城》XI.26 如出一辙；笛卡尔在答复中礼貌致谢，同时申明奥古斯丁用它证示心灵中三一神像并反驳怀疑，自己则用来破除感官偏见并证明灵魂与有广延物质实体严格二分；2）阿伦特在《人的境况》及《极权主义的起源》末尾反复引用 XII.20/21“为了有开端，人被创造”，将奥古斯丁反抗希腊循环必然论的创世开端转化为政治自由开启全新事态的“诞生性”。",
+            "sources": [
+              {
+                "label": "SEP · Augustine §5.1 & §8",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "New Advent · City of God Books XI–XII",
+                "url": "https://www.newadvent.org/fathers/1201.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "augustine:work:city-of-god:sec:book19",
+          "kind": "volume",
+          "name": "第十九卷·秩序之宁静、驳西塞罗与“共同所爱”",
+          "title": "《上帝之城》第十九卷·秩序之宁静、驳西塞罗与“共同所爱”",
+          "location": "卷十九（XIX.13–24）",
+          "text": "奥古斯丁政治神学的最高结晶。第 13 章界定宇宙普遍平和之本质：“万物之和平乃秩序之宁静（Pax omnium rerum tranquillitas ordinis）”，连抢劫犯内部与地上恶人也都渴求某种扭曲形式的局部和平。第 21 与 24 章正面挑战西塞罗《论共和国》关于“人民基于法权共识与共同利益结合、故共和国即人民之公业（res publica）”的定义：既然异教罗马不把真神应得敬拜归于真神，便根本谈不上真正义（iustitia），依西塞罗自己标准罗马其实从未成为真正共和国！为此奥古斯丁在 19.24 改立更现实的新定义：“人民是因共同热爱（concors communio）某种事物而聚居一处的理性群体”——以此承认世俗政权虽非至善，却能维系天城客旅与地上居民共享的现世和平（19.17）。",
+          "editorialPassage": true,
+          "reference": "https://www.newadvent.org/fathers/1201.htm",
+          "readingNote": {
+            "title": "精读要点：从完美正义神话退回“共同所爱”的政治现实主义",
+            "summary": "第十九卷既彻底去除了国家与帝国的神圣救赎光环，又为基督徒参与和顺从世俗公共和平留下合法依据。",
+            "location": "De Civitate Dei XIX.13, XIX.17, XIX.21, XIX.24",
+            "closeReading": "这一卷奠定了西方“政教分工与世俗领域（saeculum）”争论的核心文本（参见 R. A. Markus 对“世俗性”的著名阐释）：奥古斯丁并非无政府主义者，相反他比柏拉图与西塞罗更加清醒地降低对人间政治的预期——人间律法不能让人变圣洁、连审讯官在严刑拷打中亦常误判无辜（19.6），然而地上和平与有限公义仍是天上之城在现世寄居期间必须珍惜使用的共有善果（19.17、19.26）。评价一个国家好坏，只需看它共同热爱的是什么（19.24）。",
+            "sources": [
+              {
+                "label": "SEP · Medieval Political Philosophy §4",
+                "url": "https://plato.stanford.edu/entries/medieval-political/"
+              },
+              {
+                "label": "New Advent · City of God Book XIX",
+                "url": "https://www.newadvent.org/fathers/1201.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "augustine:work:city-of-god:sec:book22",
+          "kind": "volume",
+          "name": "第二十二卷·永恒安息、身体复活与全书收束",
+          "title": "《上帝之城》第二十二卷·永恒安息、身体复活与全书收束",
+          "location": "卷二十二（De Civ. Dei XXII.1–30）",
+          "text": "迎着末卷的终极追问，奥古斯丁拒绝柏拉图主义“唯有灵魂逃离肉身牢笼才得彻底解脱”的二元论，费大力反驳异教哲学家对“肉身如何复活并居于天国”的物理嘲弄（22.4–20），坚持真正完满的人类福乐必包含“灵性化且不再朽坏的复活肉身”与心灵一同永恒安息（22.29–30）。结尾以人类在堕落之后所受苦难与所得救赎、神圣自由恩典与“既不愿作恶、亦不可能再作恶”的终极自由为壮阔收尾，照亮永恒的“第八日”大安息。",
+          "editorialPassage": true,
+          "reference": "https://www.newadvent.org/fathers/1201.htm",
+          "readingNote": {
+            "title": "精读要点：从“能不犯罪”到“不能再犯罪”的最高自由",
+            "summary": "卷二十二末章清晰界定了堕落前后与终末救赎中三种形态各异的人类自由，反驳“没有作恶能力就不算自由”的浅见。",
+            "location": "De Civitate Dei XXII.29–30",
+            "closeReading": "全书最后几段（22.30）给出了理解奥古斯丁整个自由观的钥匙：亚当最初拥有“能够不犯罪”（posse non peccare）的自由，堕落者沦为“不能不犯罪”（non posse non peccare，除非蒙恩）；而在上帝之城的终末成全中，得救者被赐予“不能犯罪”（non posse peccare）的至高自由——恰如上帝与圣洁天使并非因为不能行恶而失去自由，反而因彻底爱慕并直观至善而摆脱了摇摆动摇的假自由。",
+            "sources": [
+              {
+                "label": "SEP · Augustine §7.4 & §8",
+                "url": "https://plato.stanford.edu/entries/augustine/"
+              },
+              {
+                "label": "New Advent · City of God Book XXII",
+                "url": "https://www.newadvent.org/fathers/1201.htm"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

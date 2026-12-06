@@ -11,19 +11,49 @@
   "dates": "约55–约135",
   "era": "ancient",
   "domain": "ethics",
-  "maturity": "catalog",
-  "summary": "出身奴隶的罗马斯多葛大师。爱比克泰德以极其纯粹凌厉的口吻提出“控制二分法”：区分“取决于我们的事”（判断、欲求与意志）与“不取决于我们的事”（肉身、财产与名声），将人的尊严与自由彻底锚定在内在道德选择之中。",
+  "maturity": "deep",
+  "summary": "出身弗里吉亚奴隶、获释后被罗马帝国放逐并在尼科波利斯设帐授徒的晚期斯多葛大师。爱比克泰德把早期斯多葛逻辑、自然学与伦理体系重塑为直击日常抉择的三重修习纲领（topoi），以“取决于我们之事（eph' hemin）”与“道德意愿（prohairesis）”的严格划界，将人的尊严与不可征服的自由彻底锚定在对心灵表象的理性审查之中。",
+  "scopeNote": "爱比克泰德本人述而不作，现存《谈话录》（原八卷存四卷）与《手册》均出自其弟子、历史学家阿里安的课堂记录与摘编。",
   "source": "https://plato.stanford.edu/entries/epictetus/",
+  "additionalSources": [
+    {
+      "label": "SEP · Stoicism",
+      "url": "https://plato.stanford.edu/entries/stoicism/"
+    },
+    {
+      "label": "Standard Ebooks · Discourses (George Long)",
+      "url": "https://standardebooks.org/ebooks/epictetus/discourses/george-long"
+    }
+  ],
+  "corpus": {
+    "note": "爱比克泰德生前未著一书。公元 108 年前后受业于尼科波利斯的罗马元老兼史家弗拉维乌斯·阿里安（Flavius Arrianus）在致卢修斯·格利乌斯信中说明，他将课堂实录（hypomnemata）整理为八卷《谈话录》（现仅存前四卷共 95 章及若干由斯托拜乌斯、奥卢斯·格利乌斯与马可·奥勒留保存的残篇），另从《谈话录》中浓缩出 53 节《手册》（Enchiridion，6 世纪新柏拉图主义者辛普利修曾为其作长篇评注）。希腊文权威校勘本为 Heinrich Schenkl Teubner 本（1916）及 Gerard Boter《手册》校本（2007）；英译通行 W. A. Oldfather Loeb 两卷本（1925–1928）与 Robin Hard / Christopher Gill 牛津世界经典本（2014）。",
+    "references": [
+      {
+        "label": "SEP · Epictetus 主条目",
+        "url": "https://plato.stanford.edu/entries/epictetus/"
+      },
+      {
+        "label": "Standard Ebooks · Discourses",
+        "url": "https://standardebooks.org/ebooks/epictetus/discourses/george-long"
+      },
+      {
+        "label": "Standard Ebooks · Enchiridion & Fragments",
+        "url": "https://standardebooks.org/ebooks/epictetus/short-works/george-long"
+      }
+    ]
+  },
   "keywords": [
     "控制二分法",
-    "道德选择",
-    "内在自由"
+    "道德意愿",
+    "表象检验",
+    "内在自由",
+    "角色伦理"
   ],
   "themes": [
     {
       "id": "epictetus:theme:dichotomy-of-control",
-      "title": "控制二分法与内在自由",
-      "guide": "困扰人的不是事物本身，而是人对事物的判断。只要把善恶完全放进自己可控的意志选择（prohairesis）中，哪怕身陷枷锁也无人能夺走自由。",
+      "title": "“取决于我们”与道德意愿（Prohairesis）",
+      "guide": "爱比克泰德借用并改造亚里士多德术语 prohairesis 来界定真正不可剥夺的自我——判断、欲求、厌恶与使用表象的能力本性自由且不受阻拦；肉身、财产、官爵与生死则“不取决于我们”（ouk eph' hemin）。唯有把善恶严格限于 prohairesis，暴君与枷锁才失去奴役人心的权柄。",
       "workIds": [
         "epictetus:work:discourses",
         "epictetus:work:enchiridion"
@@ -31,26 +61,177 @@
     },
     {
       "id": "epictetus:theme:impressions-training",
-      "title": "表象检验与日常操练",
-      "guide": "哲学不是背诵逻辑书卷，而是面对每一次突如其来的印象立即停顿检验：这究竟属于我所能掌控的领域吗？",
+      "title": "三重修习纲领（Topoi）与表象检验",
+      "guide": "哲学进步的尺度绝非背诵克里西波斯逻辑注解，而在于《谈话录》3.2 确立的三重修习：其一治理欲求与厌恶以断绝非理性激情，其二依据恰当行动（kathekonta）指引行为冲动，其三在面对突发心理表象（phantasiai）时守住理智同意（synkatathesis），不让未经拷问的印象偷走判断。",
+      "workIds": [
+        "epictetus:work:discourses",
+        "epictetus:work:enchiridion"
+      ]
+    },
+    {
+      "id": "epictetus:theme:roles-providence",
+      "title": "天命秩序、宇宙公民与角色伦理（Prosopa）",
+      "guide": "绝非孤绝隐遁的犬儒个人主义：人既是分有宙斯理性碎片的宇宙公民，又在人类大家庭与城邦中领受多重具体“名分与角色”（prosopa——父母、子女、兄弟、元老、残障或贫民）。信任宇宙天命之整体安排，并以克己而不失温情的方式演好被派定的人生角色，方是完整斯多葛实践。",
       "workIds": [
         "epictetus:work:discourses",
         "epictetus:work:enchiridion"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "epictetus:theme:dichotomy-of-control",
+      "to": "epictetus:theme:impressions-training",
+      "label": "判断把关",
+      "note": "先划清何者取决于我、何者属于外在无所谓物，表象检验与三重修习才有清晰靶向。"
+    },
+    {
+      "from": "epictetus:theme:impressions-training",
+      "to": "epictetus:theme:roles-providence",
+      "label": "恰当行动",
+      "note": "经由同意与欲求训练，人才能在具体家庭与公共关系中沉稳履行角色义务（kathekonta）。"
+    },
+    {
+      "from": "epictetus:theme:roles-providence",
+      "to": "epictetus:theme:dichotomy-of-control",
+      "label": "天命根基",
+      "note": "对宙斯和宇宙理性秩序的信任，说明为何外在际遇的安排“并不取决于我们”却仍值得坦然承接。"
+    }
+  ],
   "works": [
     {
       "id": "epictetus:work:discourses",
       "title": "谈话录",
       "aliases": [],
       "year": "约108",
-      "maturity": "guided",
-      "description": "生动还原爱比克泰德课堂上直逼灵魂的问答与训诫，全面阐发道德选择、天命信任与公民角色义务。",
-      "attribution": "由弟子阿里安（Arrian）记录整理",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "现存四卷 95 章课堂实录（原八卷），以鲜活犀利的通俗希腊语（Koine）苏格拉底式对话，系统展开“取决于我们之事”、表象检验、天命、角色义务、三重修习与内在自由。",
+      "attribution": "弟子弗拉维乌斯·阿里安据尼科波利斯课堂记录整理",
+      "edition": "卷一至四（共 95 章）；H. Schenkl Teubner 本（1916）/ W. A. Oldfather Loeb 本（1925–1928）",
+      "source": "https://classics.mit.edu/Epictetus/discourses.html",
+      "catalog": "https://standardebooks.org/ebooks/epictetus/discourses/george-long",
+      "readingNote": {
+        "title": "全书导读：阿里安致格利乌斯信与苏格拉底式课堂",
+        "summary": "阿里安强调这些并非雕琢文辞，而是当年亲耳所闻、旨在当场震醒听众心灵的随堂笔录（hypomnemata）。",
+        "location": "现存四卷（卷一 30 章、卷二 26 章、卷三 26 章、卷四 13 章）",
+        "closeReading": "研读《谈话录》时，不可把爱比克泰德误解为冷漠宿命论者或纯粹学术逻辑讲师：他在序信之后开宗明义（1.1）即追随“理性使用表象”这一神圣馈赠，把苏格拉底面对死亡与暴政的从容（1.9、1.29、4.1）作为活榜样，又将斯多葛三部曲转化为“欲求—冲动—同意”三大实操课程（3.2）。各卷反复用角斗士、球赛、舞台演员与旅馆过客等生活譬喻，迫使学子立刻把抽象命题译成当下反应。",
+        "sources": [
+          {
+            "label": "SEP · Epictetus §1–5",
+            "url": "https://plato.stanford.edu/entries/epictetus/"
+          },
+          {
+            "label": "MIT Classics · The Discourses",
+            "url": "https://classics.mit.edu/Epictetus/discourses.html"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "epictetus:work:discourses:sec:book1-power",
+          "kind": "chapter",
+          "name": "卷一·取决于我们与道德意愿（Prohairesis）",
+          "title": "《谈话录》卷一·取决于我们与道德意愿（Prohairesis）",
+          "location": "1.1、1.4、1.6、1.18、1.28–29",
+          "text": "1.1 开篇确立全书基石：众神已将一切外在事物的支配权收归宇宙序列，唯独将“对表象的正确使用”赋予人手，使之天然不受阻拦——暴君能斩断颈项却永远无从强迫一个人的“道德意愿”（prohairesis）。1.4 锋芒直指沉迷注释克里西波斯书卷的虚荣学究，指出真正的进步只在于按“善恶唯在自己选择”重整欲求与厌恶。1.18 与 1.28 借悲剧《美狄亚》揭示苏格拉底式认知心理：作恶者皆被“此事于我有利”的错误表象所蒙蔽，故对待过错者不应愤怒，而应像怜悯盲人那样予以启导。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Epictetus/discourses.html",
+          "readingNote": {
+            "title": "精读要点：何谓“甚至宙斯也不能强迫的意愿”？",
+            "summary": "爱比克泰德把“我”缩微却又无限巩固到纯粹的理智同意与道德选择能力之中，从而立于不败之地。",
+            "location": "1.1.7–32；1.4.1–27；1.28.1–10",
+            "closeReading": "注意 1.1.23–25 中赫尔维迪乌斯·普里斯库斯与韦帕芗皇帝的经典对峙：“我可以让你掉脑袋——但我何时说过我是不死的？你是主宰尸体，我主宰自己的意愿。”同样深刻的是 1.28 对《美狄亚》手刃亲子的剖析：人绝不会在当下清醒地承认一件事总体上对自己是“真恶”却依然去同意它（只是出于对“复仇比留住孩子更可取”的扭曲误判）；这解释了为何道德教化在爱比克泰德看来本质上是认知表象的澄清训练。",
+            "sources": [
+              {
+                "label": "SEP · Epictetus §4.3–4.5",
+                "url": "https://plato.stanford.edu/entries/epictetus/"
+              },
+              {
+                "label": "MIT Classics · Discourses Book I",
+                "url": "https://classics.mit.edu/Epictetus/discourses.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "epictetus:work:discourses:sec:book2-roles",
+          "kind": "chapter",
+          "name": "卷二·自信与谨慎并存、球戏譬喻及角色伦理",
+          "title": "《谈话录》卷二·自信与谨慎并存、球戏譬喻及角色伦理",
+          "location": "2.1、2.5、2.10、2.18",
+          "text": "2.1 颠覆常人习惯，教导“向取决于自己选择之事怀有谨慎（eulabeia），向不取决于自己的外物怀有自信（tharros）”。2.5 以“传球游戏”示范如何兼顾“大度超脱”与“认真投入”：皮球本身无所谓好坏（生死财产皆然），但传接球时的专注技艺与品格却极为重要——犹如苏格拉底在法庭上既把身体性命当作身外之球，又精审打磨自己的灵魂。2.10 推出著名的“名分与角色”（prosopa）推理：先认识自己作为“理智之人”“宇宙公民”，再推知儿子、父亲、兄长、议员各自相应的恰当职责（kathekonta）。2.18 则传授迎战诱人或惊惧印象的格斗法则。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Epictetus/discourses.html",
+          "readingNote": {
+            "title": "精读要点：“球戏”如何破解斯多葛虚无怠惰指责？",
+            "summary": "外物（健康、财富、胜败）在道德价值上虽属无所谓物（adiaphora），但在“如何善用这些材料”上仍要求全力以赴的技艺。",
+            "location": "2.1.1–13；2.5.1–29；2.10.1–23；2.18.23–32",
+            "closeReading": "外部批评者常诘难斯多葛：既然健康与疾病、胜负与财产都算不上真正的善恶，人何必还要认真谋生、从政或照顾家人？2.5 的球戏隐喻精准答复：正因为生活提供给我们的“材料”（hyle，好比球或棋子）是中立的，我们恰恰要通过“如何严谨、公正、沉着地使用这些材料”来彰显德性。2.18 末尾甚至喊出斯多葛最著名的心理停顿咒语：“且慢，表象！让我先看清你究竟是什么、从何而来，并把你放进规则之尺下检验。”",
+            "sources": [
+              {
+                "label": "SEP · Epictetus §4.4–4.6",
+                "url": "https://plato.stanford.edu/entries/epictetus/"
+              },
+              {
+                "label": "MIT Classics · Discourses Book II",
+                "url": "https://classics.mit.edu/Epictetus/discourses.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "epictetus:work:discourses:sec:book3-topoi",
+          "kind": "chapter",
+          "name": "卷三·三重修习纲领、克己操练与犬儒使命",
+          "title": "《谈话录》卷三·三重修习纲领、克己操练与犬儒使命",
+          "location": "3.2、3.12、3.22、3.24",
+          "text": "3.2 完整给出爱比克泰德教育法的核心框架——进步者必须演练的三大领域（topoi）：1）欲求与厌恶的训练（绝不向无法掌控之事伸手，免于受挫与激情）；2）行动冲动与恰当义务的训练（顺理而不鲁莽无情）；3）不轻率同意模糊印象与逻辑悖论的防误训练。3.12 批评哗众取宠的自虐表演，主张操练（askesis）须暗中矫治自身积习；3.22 刻画不谋私产、受宙斯派遣向世人宣告“善恶不在肉体而在内在选择”的理想犬儒侦察兵；3.24 则严厉训练内心不依恋随时可能归还主人的亲友与居所。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Epictetus/discourses.html",
+          "readingNote": {
+            "title": "精读要点：3.2 三重修习（Topoi）的教育次第",
+            "summary": "爱比克泰德把传统斯多葛学院的伦理、自然学与逻辑三科重组为由浅入深的心灵操练顺序。",
+            "location": "3.2.1–18；3.12.1–17；3.22；3.24",
+            "closeReading": "现代思想史家皮埃尔·阿多（Pierre Hadot）对 3.2 的解读影响深远：爱比克泰德倒转了一般学校先狂背三段论逻辑的做法——初学者的第一要务是整顿欲求与厌恶（先学会不抱怨、不被激怒、接受宇宙必然秩序），其次才能在家庭城邦关系中稳妥履职，最后才有资格研习模态逻辑与“主宰论证”（3.2.5、3.2.6–18）来加固已有品格；否则一个连妻儿灾病都应付不了的学者跑去沉迷逻辑诡辩，只会越学越傲慢虚妄。",
+            "sources": [
+              {
+                "label": "SEP · Epictetus §3 & §5",
+                "url": "https://plato.stanford.edu/entries/epictetus/"
+              },
+              {
+                "label": "MIT Classics · Discourses Book III",
+                "url": "https://classics.mit.edu/Epictetus/discourses.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "epictetus:work:discourses:sec:book4-freedom",
+          "kind": "chapter",
+          "name": "卷四·论真正的自由与持续警醒（Prosoche）",
+          "title": "《谈话录》卷四·论真正的自由与持续警醒（Prosoche）",
+          "location": "4.1、4.4、4.12",
+          "text": "卷四第 1 章《论自由》（全书最长一章）以出身奴隶的切身洞察彻底重估自由概念：“自由人就是按自己意愿生活、既不受强迫也不受阻拦或强求之人”（4.1.1）。爱比克泰德辛辣拆穿罗马执政官与富豪的隐形奴役——凡渴求皇帝宠幸、官职或安逸清闲者，哪怕获释脱籍仍带着更沉重的内心锁链（4.1.6–58；4.4）；唯有把欲望只投向“取决于自己”之事、将外物视同随时交还的租借旅社者，才如第欧根尼和苏格拉底般拥有绝对自由。4.12 警醒道：一旦把“注意”（prosoche）推迟到“明天”，今天松懈的一刻就会养成习惯性败退。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Epictetus/discourses.html",
+          "readingNote": {
+            "title": "精读要点：外在奴籍、内在不自由与“明天再说”的陷阱",
+            "summary": "4.1 揭示自由与欲望结构直接相关：只要我极度渴求他人手中的东西，他人便立即成了我的主人。",
+            "location": "4.1.1–177；4.12.1–21",
+            "closeReading": "经历过罗马宫廷宠臣埃帕夫洛狄托斯家奴生涯的爱比克泰德写下 4.1 极具震撼力：人往往幻想“只要得到自由身份/升任元老/退休归隐就自由了”，却不知那不过是换了一位要求更苛刻的隐形暴君（荣华或对失去的恐惧）。只有像 4.1.81–110 所指出的“把城堡交出去”——不再用肉身与私产去和命运对赌，而是守护那座“任何人都无法攻破的小小堡垒”（即拒绝向虚假表象低头），自由才成为当下的现实。这正是《沉思录》反复自我提醒并最终引向萨特对读的思想源头。",
+            "sources": [
+              {
+                "label": "SEP · Epictetus §4.7 & §6",
+                "url": "https://plato.stanford.edu/entries/epictetus/"
+              },
+              {
+                "label": "MIT Classics · Discourses Book IV",
+                "url": "https://classics.mit.edu/Epictetus/discourses.html"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "epictetus:work:enchiridion",
@@ -60,11 +241,108 @@
         "Enchiridion"
       ],
       "year": "约125",
-      "maturity": "guided",
-      "description": "53 条凝练如格言的斯多葛实践纲要，开篇即确立控制二分法，历代被奉为逆境修身经典。",
+      "maturity": "deep",
+      "description": "阿里安自《谈话录》精炼编成的 53 节实用格言集（原意“随时握于手中的短剑/指南”），以凌厉警策的口吻浓缩控制二分法、表象防卫与日常自省法度，自晚古辛普利修评注至文艺复兴与近代影响极深。",
       "attribution": "阿里安自《谈话录》摘编",
-      "readingNote": null,
-      "sections": []
+      "edition": "全 53 节（§§1–53）；Gerard Boter Teubner 校勘本（2007）",
+      "source": "https://classics.mit.edu/Epictetus/epicench.html",
+      "catalog": "https://standardebooks.org/ebooks/epictetus/short-works/george-long",
+      "readingNote": {
+        "title": "全书导读：随身短刃般的“精神急救手册”",
+        "summary": "《手册》略去课堂长篇辩论，只留下危机发生瞬间足以立刻定神的 53 条行动指令。",
+        "location": "§§1–53",
+        "closeReading": "切忌把《手册》当作一套脱节于神学和逻辑的浅薄自助格言。它在内部依循与《谈话录》一致的修习结构推进：开宗明义划出“取决于我们 vs 不取决于我们”（§§1–14），随即讨论如何在人生舞台与社会角色中恰当行动（§§15–33），接着密集针对虚荣、炫学与空谈下药（§§46–52），最终在第 53 节将斯多葛宗教顺服（克莱安忒斯《宙斯颂》）与苏格拉底面对迫害和死刑的镇定誓言（《克里同》《申辩》）熔为一炉，标明全书真正的精神谱系。",
+        "sources": [
+          {
+            "label": "SEP · Epictetus §1 & §6",
+            "url": "https://plato.stanford.edu/entries/epictetus/"
+          },
+          {
+            "label": "MIT Classics · Enchiridion",
+            "url": "https://classics.mit.edu/Epictetus/epicench.html"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "epictetus:work:enchiridion:sec:control-judgments",
+          "kind": "chapter",
+          "name": "控制二分法与“扰乱人的是判断”",
+          "title": "《手册》控制二分法与“扰乱人的是判断”",
+          "location": "§§1–11（重点 §§1、5、8、11）",
+          "text": "第 1 节劈头区分两类事物：观念、冲动、欲求与厌恶“取决于我们”，本性自由无碍；身体、财产、名声与权位“不取决于我们”，既脆弱又受制于他人——并警告向那迎面而来的苛严表象直呼“你只是表象，绝非你表面充当的东西”。第 5 节道出全书最著名心理洞见：“扰乱人们的并非事物本身，而是人们对事物的判断（dogmata）”；故死亡并不可怕，可怕的是“死亡可怕”的判断。第 8 节确立接纳顺应原则（不求事顺我意，唯愿事如其然），第 11 节提出把失去改称为“归还”。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Epictetus/epicench.html",
+          "readingNote": {
+            "title": "精读要点：认知判断如何制造痛苦，以及“归还”之心",
+            "summary": "第 1 与第 5 节奠定了后来从蒙田、帕斯卡到现代认知行为疗法（CBT）共同追认的核心原理。",
+            "location": "§§1–11",
+            "closeReading": "注意第 11 节“永远不要对任何事物说‘我失去了它’，而要说‘我归还了它’”（哪怕是心爱的配偶或孩子离世）常引起现代读者“是否过于冷酷”的质疑；但结合第 3 节与《谈话录》3.24 可知，爱比克泰德并非禁止爱人，而是提醒人在爱与陪伴的每一刻都清醒记得对方不是永久归我所有的私有物，犹如在人生旅舍短住的同行者——正因不幻想永占，反而消除了日后痛失时的怨天尤人与暴怒（第 5 节：指责他人无知、怨己初步、唯有谁也不怨方成哲人）。",
+            "sources": [
+              {
+                "label": "SEP · Epictetus §4.5",
+                "url": "https://plato.stanford.edu/entries/epictetus/"
+              },
+              {
+                "label": "MIT Classics · Enchiridion §§1–11",
+                "url": "https://classics.mit.edu/Epictetus/epicench.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "epictetus:work:enchiridion:sec:roles-nature",
+          "kind": "chapter",
+          "name": "人生舞台角色与自然尺度",
+          "title": "《手册》人生舞台角色与自然尺度",
+          "location": "§§17、26、29–33",
+          "text": "第 17 节将人生喻为剧作家派定戏份的戏剧：剧本长短及扮演乞丐、残障者、执政官还是平民并不由演员挑选，演员唯一的责任是“把派给自己的角色（prosopon）演得出色”。第 26 节传授极具洞察力的“旁观祛魅法”：邻居奴仆打破杯子时我们能平静安慰“常有之事”，轮到自家杯子碎裂却暴跳如雷，唯有借用他处已然承认的自然法则才可恢复平常心。第 29–33 节依次指导行前权衡代价（29）、从父子公民等具体关系推出本分（30）、对众神持正见与恰当占卜（31–32）以及审慎节制的日常言行准则（33）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Epictetus/epicench.html",
+          "readingNote": {
+            "title": "精读要点：从社会关系（Scheseis）度量义务与冷静换位",
+            "summary": "角色戏份不由自己选，演好戏份的尊严却完全在己；职责永远是具体关系中的恰当回应。",
+            "location": "§§17, 26, 29–33",
+            "closeReading": "第 30 节精炼总结了斯多葛义务论：“职责（kathekonta）大致按关系来衡量”——即便对方是个坏父亲，自然赋予你的关系名称仍是“父亲”而非“好父亲”，因此仍须保持儿子应有的忍让敬重与忠诚。这并非提倡屈从恶行，而是坚守：别人的不公只会损害别人的品格，唯独我若因此报复失节，才真正伤害了自己（参 §20“辱骂你的不是打人者或骂人者，而是你把这看作侮辱的判断”）。",
+            "sources": [
+              {
+                "label": "SEP · Epictetus §4.6",
+                "url": "https://plato.stanford.edu/entries/epictetus/"
+              },
+              {
+                "label": "MIT Classics · Enchiridion §§17–33",
+                "url": "https://classics.mit.edu/Epictetus/epicench.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "epictetus:work:enchiridion:sec:practice-hymn",
+          "kind": "chapter",
+          "name": "以行动代空谈与克莱安忒斯赞神诗",
+          "title": "《手册》以行动代空谈与克莱安忒斯赞神诗",
+          "location": "§§46–53",
+          "text": "末段集中打击哲学学院里的口头炫耀：第 46 节斥责在庸众前大谈原则，比喻“绵羊不会吐出吃下的草证明自己吃得多，而是暗中消化后长出羊毛与乳汁”；第 48 节对比平庸者（专把损益归咎外界）、初进者（不再责怪别人只暗责自己）与成熟哲人（既不怪人亦不自责）；第 49–52 节提醒读懂克里西波斯并非为了拿来吹嘘，当即此时此地就要投入奥林匹克赛场般的实战演练，行动实践永远先于空洞理论论证。最后第 53 节以克莱安忒斯《宙斯颂》（“宙斯与命运请引我前行，纵使抗拒亦必相随，甘愿从之岂非贤者”）、《克里同》（43d）及《申辩》（30c–d，“阿尼图斯与美勒图斯能杀我，却不能害我”）作结。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Epictetus/epicench.html",
+          "readingNote": {
+            "title": "精读要点：消化原则如长羊毛，与三重结语的精神定位",
+            "summary": "第 53 节以斯多葛天命礼赞与苏格拉底受死誓言收束全书，明示爱比克泰德自我定位为“斯多葛化的苏格拉底”。",
+            "location": "§§46–53（重点 §§46、48、51–53）",
+            "closeReading": "第 52 节精准划分了哲学的三个层级：第一最迫切的是“实行原则”（不可撒谎）；第二是“逻辑论证”（为何不可撒谎）；第三是“夯实并剖析论证自身”（何谓证明、矛盾与真假）。爱比克泰德辛辣吐槽当代人彻底把秩序颠倒——倾尽全力精研第三层的逻辑反驳技巧，却在第一层的撒谎与贪婪中照行不误。而第 53 节并置克莱安忒斯诗句与柏拉图《申辩》名言，既显示晚期斯多葛对苏格拉底人格典范的崇高认同，也提示后世“命运拖着不愿者走，引领愿者前行”的宇宙伦理态度。",
+            "sources": [
+              {
+                "label": "SEP · Epictetus §2 & §5",
+                "url": "https://plato.stanford.edu/entries/epictetus/"
+              },
+              {
+                "label": "MIT Classics · Enchiridion §§46–53",
+                "url": "https://classics.mit.edu/Epictetus/epicench.html"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

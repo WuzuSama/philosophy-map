@@ -12,8 +12,44 @@
   "era": "ancient",
   "domain": "metaphysics",
   "maturity": "deep",
-  "summary": "西方哲学体系的奠基巨匠。柏拉图以戏剧性对话体裁建构起跨越理念论、知识与意见之分、灵魂三分、爱欲上升与正义城邦的宏阔哲学世界，并在晚期对话中自我批判理念论的逻辑难题。",
+  "summary": "西方系统哲学的奠基巨匠。柏拉图从苏格拉底式的伦理诘问出发，在中期对话中确立永恒不变的“理念”（相）、灵魂三分与哲学王城邦，彻底重构了存在、知识与正义的尺度；晚年又在《巴门尼德篇》《泰阿泰德篇》与《法律篇》中直面分有悖论、知识定义难题与制度限度，开启西方两千余年形而上学、认识论与政治哲学的核心论争。",
+  "scopeNote": "按“早期诘问对话—中期建设对话—晚期批判与立法对话”的通行学界分期编排，兼顾统一论（unitarian）与演变论（developmentalist）的阐释张力。",
   "source": "https://plato.stanford.edu/entries/plato/",
+  "additionalSources": [
+    {
+      "label": "SEP · Plato: Middle Period Metaphysics and Epistemology",
+      "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+    },
+    {
+      "label": "SEP · Plato's Ethics and Politics in The Republic",
+      "url": "https://plato.stanford.edu/entries/plato-ethics-politics/"
+    },
+    {
+      "label": "SEP · Plato's Parmenides",
+      "url": "https://plato.stanford.edu/entries/plato-parmenides/"
+    },
+    {
+      "label": "SEP · Plato on Knowledge in the Theaetetus",
+      "url": "https://plato.stanford.edu/entries/plato-theaetetus/"
+    }
+  ],
+  "corpus": {
+    "note": "现存对话通行按 1578 年 Henri Estienne（Stephanus）印本页码与栏号（如 509d–511e）引证。希腊文权威校勘本为牛津古典丛书（OCT）：E. A. Duke 等校第 1 卷（1995）、S. R. Slings 校《理想国》（2003）及 John Burnet 全五卷本（1900–1907）；英文全集通行 John M. Cooper 主编 Hackett 本（1997）。早期以《申辩》《美诺》展现苏格拉底诘问；中期《斐多》《会饮》《理想国》建构理念论与城邦蓝图；晚期《巴门尼德》《泰阿泰德》《蒂迈欧》《法律篇》转向概念辩证、自然宇宙与法治政体。另有“未成文学说”（图宾根学派据亚里士多德转述重构的“一与不定之二”本原论）的文献边界争议。",
+    "references": [
+      {
+        "label": "SEP · Plato 主条目",
+        "url": "https://plato.stanford.edu/entries/plato/"
+      },
+      {
+        "label": "SEP · Plato's Ethics",
+        "url": "https://plato.stanford.edu/entries/plato-ethics/"
+      },
+      {
+        "label": "SEP · Plato's Timaeus",
+        "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+      }
+    ]
+  },
   "keywords": [
     "理念论",
     "正义城邦",
@@ -24,10 +60,10 @@
     {
       "id": "plato:theme:forms",
       "title": "理念论与分有难题",
-      "guide": "变动不居的感性事物无法成为确定知识的对象，唯有永恒不变的“理念”（善、美、正义本身）是存在与认识的根基；晚期《巴门尼德篇》更坦诚检验理念分有的逻辑困境。",
+      "guide": "针对感性流变与智者派相对主义，柏拉图将美、善与正义等永恒不变的“相”（eidos）确立为存在与因果解释的真实根基；晚年《巴门尼德篇》更以“帆布困境”和“第三人论证”严厉拷问相与具体事物的分有关系。",
       "workIds": [
-        "plato:work:republic",
         "plato:work:phaedo",
+        "plato:work:republic",
         "plato:work:parmenides",
         "plato:work:timaeus"
       ]
@@ -35,7 +71,7 @@
     {
       "id": "plato:theme:knowledge-education",
       "title": "知识、意见与灵魂转向",
-      "guide": "以线段之喻与洞穴之喻区分影像、信念、推论与理性直观，强调真正的教育不是灌输信息，而是引导灵魂从阴影转向善的理念。",
+      "guide": "拒绝把学习当作向空容器灌输信息，而以回忆说、线段之喻和洞穴之喻划分影像、信念与理性直观；《泰阿泰德篇》脱离对超验理念的直接诉求，系统检验知觉、真信念与逻各斯能否穷尽“知识”定义。",
       "workIds": [
         "plato:work:meno",
         "plato:work:republic",
@@ -45,9 +81,10 @@
     {
       "id": "plato:theme:justice-polis",
       "title": "正义、灵魂三分与城邦秩序",
-      "guide": "针对“正义只是强者利益”的挑战，以城邦为放大镜对照灵魂的理性、激情与欲望三部分，论证正义本身即灵魂与共同体的内在和谐。",
+      "guide": "迎战色拉叙马霍斯“强权即正义”与格劳孔的契约自利假说，以城邦三阶层放大检视灵魂的理性、激情与欲望，论证正义本身即内在和谐；晚年《法律篇》则从哲学王理想转向混合政体与成文法制。",
       "workIds": [
         "plato:work:apology",
+        "plato:work:gorgias",
         "plato:work:republic",
         "plato:work:laws"
       ]
@@ -55,11 +92,11 @@
     {
       "id": "plato:theme:eros-soul",
       "title": "灵魂不朽、爱欲与善的生活",
-      "guide": "在《斐多篇》与《会饮篇》中将哲学界定为对智慧与美的阶梯式爱欲上升，超越肉身流逝而趋近永恒实在。",
+      "guide": "在《斐多篇》和《会饮篇》中，哲学被视为穿透生死流逝的生命修行：借灵魂不朽的四重论证与从个别形体之美攀升至美本身的“爱欲阶梯”，把欲望重新定向于永恒真理与善。",
       "workIds": [
+        "plato:work:gorgias",
         "plato:work:phaedo",
-        "plato:work:symposium",
-        "plato:work:gorgias"
+        "plato:work:symposium"
       ]
     }
   ],
@@ -68,13 +105,25 @@
       "from": "plato:theme:knowledge-education",
       "to": "plato:theme:forms",
       "label": "认识根基",
-      "note": "区分真知与流变意见必然要求稳定不变的理念对象。"
+      "note": "从《美诺》回忆说到《理想国》线段之喻，确定知识必须预设稳定不变的理念对象。"
+    },
+    {
+      "from": "plato:theme:eros-soul",
+      "to": "plato:theme:forms",
+      "label": "爱欲上升",
+      "note": "《会饮》与《斐多》借助对纯美本身的向往与灵魂亲缘性，打通感性欲望向理念直观的通道。"
     },
     {
       "from": "plato:theme:forms",
       "to": "plato:theme:justice-polis",
       "label": "城邦尺度",
-      "note": "《理想国》把善的理念确立为哲学王立法与城邦正义的终极参照。"
+      "note": "《理想国》以“善的理念”作为哲学王立法和灵魂各司其职的终极本体论参照。"
+    },
+    {
+      "from": "plato:theme:forms",
+      "to": "plato:theme:knowledge-education",
+      "label": "晚期自省",
+      "note": "《巴门尼德》揭示分离理念论的逻辑困境后，《泰阿泰德》在不直接求助理念的前提下重审知识本质。"
     }
   ],
   "works": [
@@ -84,7 +133,8 @@
       "aliases": [],
       "year": "约前399–前390",
       "maturity": "guided",
-      "description": "重现苏格拉底在雅典法庭上的著名自辩，提出“未经省察的人生不值得过”，确立哲学独立于政治迎合的尊严。",
+      "description": "重现苏格拉底在雅典法庭的三段陈词，提出“未经省察的人生不值得过”，把哲学家的自知无知与灵魂关怀置于城邦迎合与生死畏惧之上。",
+      "edition": "Stephanus 17a–42a（OCT Duke 等校本，1995）",
       "source": "https://classics.mit.edu/Plato/apology.html",
       "readingNote": null,
       "sections": []
@@ -95,7 +145,8 @@
       "aliases": [],
       "year": "约前385",
       "maturity": "guided",
-      "description": "从“德性可教吗”引出探究悖论，借几何回忆说与真意见之分探讨先天知识的可能。",
+      "description": "从“德性能否传授”的难题引出美诺悖论，通过引导奴童推演几何定理阐发学习即回忆说，并首次清晰区分易逝的真意见与凭原因系住的知识。",
+      "edition": "Stephanus 70a–100b（OCT Burnet 校本）",
       "source": "https://classics.mit.edu/Plato/meno.html",
       "readingNote": null,
       "sections": []
@@ -106,7 +157,8 @@
       "aliases": [],
       "year": "约前385",
       "maturity": "guided",
-      "description": "围绕修辞术与哲学之争，批判强权即正义论，论证“行不义比遭受不义更糟”。",
+      "description": "围绕修辞术与政治技艺之争，层层击破波洛斯与卡里克勒斯的自然强权论，捍卫“行不义比遭受不义更为可耻且毁伤灵魂”。",
+      "edition": "Stephanus 447a–527e（OCT Burnet 校本）",
       "source": "https://classics.mit.edu/Plato/gorgias.html",
       "readingNote": null,
       "sections": []
@@ -118,11 +170,133 @@
         "斐多"
       ],
       "year": "约前380",
-      "maturity": "guided",
-      "description": "借苏格拉底临终对话提出四重灵魂不朽论证，并阐明以理念为因果解释的“第二次航行”。",
+      "maturity": "deep",
+      "description": "以苏格拉底临终当天的狱中长谈为舞台，系统提出四重灵魂不朽论证与“第二次航行”假设法，是中期理念论与灵魂学的核心文本。",
+      "edition": "Stephanus 57a–118a（OCT Duke 等校本，1995）",
       "source": "https://classics.mit.edu/Plato/phaedo.html",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/plato-metaphysics/",
+      "readingNote": {
+        "title": "全篇导读：临终辩证与理念因果律",
+        "summary": "《斐多篇》在苏格拉底饮鸩前的最后时刻，把“哲学作为死亡练习”的伦理态度推进为关于灵魂不朽与理念实在性的严密论证。",
+        "location": "Stephanus 57a–118a",
+        "closeReading": "全篇按三重推进展开：首先从“哲学家为何不惧死”引出“对立转化”“回忆说”与“亲缘论证”前三步；继而由底比斯学子辛弥阿斯与刻贝斯提出“竖琴和谐”与“织工斗篷”两项尖锐反驳，迫使苏格拉底回溯早年迷失于自然机械因果的经历，转而采取求助逻各斯与理念假设的“第二次航行”；最后凭“生命理念与灵魂的本质承载”完成终极论证，并以真大地神话与平静的服毒场景收束。",
+        "sources": [
+          {
+            "label": "SEP · Plato: Middle Period Metaphysics",
+            "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+          },
+          {
+            "label": "MIT Classics · Phaedo",
+            "url": "https://classics.mit.edu/Plato/phaedo.html"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "plato:work:phaedo:sec:death-recollection",
+          "kind": "chapter",
+          "name": "前三轮不朽论证：对立、回忆与亲缘",
+          "title": "《斐多篇》前三轮不朽论证：对立、回忆与亲缘",
+          "location": "57a–84b",
+          "text": "苏格拉底首先把哲学界定为灵魂脱离肉体迷障的自我净化（64a–69e），随后依次提出三组论证：生与死如清醒与睡眠般彼此转化（69e–72e）；感官所见的“等物”总有缺憾，人能判断相等本身必然预设出生前对“绝对相等”理念的回忆（72e–78b）；灵魂在不可见、单纯与不变性上与神圣理念同构，因而不同于易于离散的有形复合肉体（78b–84b）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/phaedo.html",
+          "readingNote": {
+            "title": "精读要点：从回忆说跃入先验理念",
+            "summary": "回忆论证（74a–77a）是柏拉图中期第一次明确将“等本身”等超验理念作为先天认知前提。",
+            "location": "69e–84b（重点 72e–78b）",
+            "closeReading": "注意三个论证逐层深化：对立论证仅能证明生死循环却未证明灵魂保有清醒理智；回忆论证从几何与价值概念的普遍规范性切入——木石等物既显相等又显不等，“绝对相等”本身却绝不显为不等，因此经验只能唤起而非产生理念认知；亲缘论证进一步将认识主体与被认识对象在本体结构上绑在一起，但仍止步于“极可能不灭”的概率推论。",
+            "sources": [
+              {
+                "label": "SEP · Plato: Middle Period Metaphysics §2–4",
+                "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+              },
+              {
+                "label": "MIT Classics · Phaedo",
+                "url": "https://classics.mit.edu/Plato/phaedo.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "plato:work:phaedo:sec:harmony-objections",
+          "kind": "chapter",
+          "name": "辛弥阿斯与刻贝斯的双重反驳",
+          "title": "《斐多篇》辛弥阿斯与刻贝斯的双重反驳",
+          "location": "84c–95e",
+          "text": "面对前三轮论证的未尽之处，辛弥阿斯以毕达哥拉斯派式的比喻诘问：若灵魂只是身体各元素调和而成的“和谐”，便会像七弦琴碎裂后琴音随之消散一样先于躯体毁灭（85e–86d）；刻贝斯则指出灵魂即使比肉体更长寿、曾反复更换躯壳，也像织工穿破多件斗篷后终将老死一样无法自证彻底不朽（86e–88b）。苏格拉底随后警告切勿因论证受挫而沦为“憎恶逻各斯者”（89d–91c），并从“回忆说在先”及“和谐有程度而灵魂与美德绝非如此”反驳谐音论（91c–95a）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/phaedo.html",
+          "readingNote": {
+            "title": "精读要点：反驳功能论与“憎恶论证”",
+            "summary": "柏拉图借对话者之口自设最强异议，区分灵魂作为独立主导者与单纯身体附随属性。",
+            "location": "84c–95e（重点 85e–95a）",
+            "closeReading": "辛弥阿斯的“和谐说”在哲学史上堪比现代“心灵即身体结构副现象”的唯物挑战：如果灵魂仅仅是身体张力的结果，它就无力反抗身体的欲望（如节制渴欲），也不可能具备先于出生的回忆知识，更无法解释善恶灵魂的本质差异（“和谐之中又有和谐”将导致逻辑矛盾）。刻贝斯的反驳则更难缠——它要求证明灵魂在本质上就不容许毁灭，从而迫使对话转入全书哲学方法的核心转向。",
+            "sources": [
+              {
+                "label": "SEP · Plato: Middle Period Metaphysics",
+                "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+              },
+              {
+                "label": "MIT Classics · Phaedo",
+                "url": "https://classics.mit.edu/Plato/phaedo.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "plato:work:phaedo:sec:second-sailing",
+          "kind": "chapter",
+          "name": "“第二次航行”与理念因果假设法",
+          "title": "《斐多篇》“第二次航行”与理念因果假设法",
+          "location": "96a–102a",
+          "text": "为正面回应刻贝斯关于“生灭之因”的追问，苏格拉底追述早年研习自然哲学的幻灭：他原以为阿那克萨戈拉的“心灵”（Nous）会按“何为最好”来安排宇宙，却发现对方仍只用骨肉、空气与涡旋解释行动（97b–99c）。于是他开启“第二次航行”（deuteros plous）：不再直视感官事物以免目盲，而先设定最稳固的“理念”（如美本身、大本身）作为安全假说，断言万物之所以美只是由于分有“美本身”，并检验假说推论自身及更高假说的一致性（99c–102a）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/phaedo.html",
+          "readingNote": {
+            "title": "精读要点：什么是“第二次航行”",
+            "summary": "以目的论与形式因取代纯物质机械论，并把理念界定为哲学解释的“最安全假说”。",
+            "location": "96a–102a（核心 99c–101e）",
+            "closeReading": "“第二次航行”在古希腊航海语境中指无风时弃帆划桨——既表明人无法直接窥见纯粹物理目的全貌，只能靠理性话语（logoi）迂回求索，又确立了划时代的方法论：1）严格区分“真正原因”（理性之善与理念形式）与“必要条件”（骨肉筋腱，若无之虽不能坐于狱中，却非苏格拉底拒不逃亡的理由）；2）先用“安全但略显笨拙”的理念本身解释属性，再在必要时上升至足够解释矛盾的更高假说，奠定后来亚里士多德四因说分化的直接靶点。",
+            "sources": [
+              {
+                "label": "SEP · Plato: Middle Period Metaphysics §5",
+                "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+              },
+              {
+                "label": "MIT Classics · Phaedo",
+                "url": "https://classics.mit.edu/Plato/phaedo.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "plato:work:phaedo:sec:final-myth",
+          "kind": "chapter",
+          "name": "终极不朽论证、真大地神话与从容饮鸩",
+          "title": "《斐多篇》终极不朽论证、真大地神话与从容饮鸩",
+          "location": "102a–118a",
+          "text": "在理念因果论基础上，苏格拉底引入“精致因果”（火必然带来热而绝不容纳冷，三必然带来奇数）推演第四重论证：灵魂既是一切生物生命之本原，便与“生命”理念本质绑定，绝不容纳其对立面“死亡”，因而本质上“不死”且“不可毁灭”（102a–107b）。随后以大地穹隆与冥界审判神话劝勉行善（107c–115a），并在安抚哭泣亲友后平静沐浴饮下毒芹汁，留下一句对阿斯克勒庇俄斯的献祭嘱托（115a–118a）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/phaedo.html",
+          "readingNote": {
+            "title": "精读要点：从不死（athanaton）到不朽（anolethron）的跃迁",
+            "summary": "终极论证试图证明灵魂不仅绝不接纳死亡属性，而且像神一样绝不毁灭。",
+            "location": "102a–118a（重点 105b–107b）",
+            "closeReading": "后世注疏家敏锐指出，从“灵魂在场时必带生命（绝不能是死的灵魂）”能否直接推出“灵魂不会连同生命一起停止存在”，正是本段论证最富争议的逻辑一跃（类似雪遇到火时既可撤离也可融化消亡）。柏拉图本人在此保留了审慎节制：苏格拉底在结论处仍说“即便如此，关于灵魂来世仍须以自我辩护般的理性不断检验”（107b），再用神话而非假说证明来安顿面对未知的道德勇气。",
+            "sources": [
+              {
+                "label": "SEP · Plato: Middle Period Metaphysics",
+                "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+              },
+              {
+                "label": "MIT Classics · Phaedo",
+                "url": "https://classics.mit.edu/Plato/phaedo.html"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "plato:work:symposium",
@@ -132,7 +306,8 @@
       ],
       "year": "约前380",
       "maturity": "guided",
-      "description": "通过众宾客对爱神厄洛斯的颂辞，借狄奥提玛之口描绘由具体之美攀升至美本身的“爱欲阶梯”。",
+      "description": "记述雅典宴席上众宾客对爱神厄洛斯的七篇颂辞，借女先知狄奥提玛之口揭示爱欲乃匮乏与丰盈之子，描绘由形体之美攀升至制度、知识乃至“美本身”的爱欲阶梯。",
+      "edition": "Stephanus 172a–223d（重点狄奥提玛阶梯 201d–212c）",
       "source": "https://classics.mit.edu/Plato/symposium.html",
       "readingNote": null,
       "sections": []
@@ -146,10 +321,26 @@
       ],
       "year": "约前375",
       "maturity": "deep",
-      "description": "柏拉图中期哲学巅峰，以正义为轴心贯通灵魂三分、哲学王教育、太阳/线段/洞穴三喻、政体蜕变与诗艺批判。",
-      "edition": "Stephanus 标准页码（327a–621d）",
+      "description": "柏拉图中期哲学的宏伟建筑。全书十卷围绕“正义本身是否优于不义”这一核心追问，层层打通灵魂三分、城邦三阶层、哲学王教育、太阳/线段/洞穴三喻、政体蜕变以及诗艺批判。",
+      "edition": "Stephanus 标准页码（327a–621d）；OCT S. R. Slings 校勘本（2003）",
       "source": "https://classics.mit.edu/Plato/republic.html",
-      "readingNote": null,
+      "catalog": "https://plato.stanford.edu/entries/plato-ethics-politics/",
+      "readingNote": {
+        "title": "全书导读：城邦放大镜与“正义本身”之辩",
+        "summary": "《理想国》既非单纯的政治乌托邦设计图，亦非纯心理修身书，而是通过城邦与灵魂的结构同构，回应“正义本身为何值得选择”。",
+        "location": "Stephanus 327a–621d（十卷）",
+        "closeReading": "第一卷以早期的诘问 aporia 开场，随后第二卷借格劳孔与阿德曼托斯重述挑战：必须剥除名声与神罚，证明正义本身如健康一样构成灵魂的内在完善。为此，二至四卷建构“言辞中的城邦”以照见灵魂三分；五至七卷推出最激进的“三次浪潮”与哲学王命题，并以太阳、线段、洞穴三喻提供形而上学与认识论支撑；八至十卷剖析正义秩序失衡后的政体与人格堕落链条，最终在批判摹仿诗艺之后以厄尔神话将宇宙赏罚重新合拢。",
+        "sources": [
+          {
+            "label": "SEP · Plato's Ethics and Politics in The Republic",
+            "url": "https://plato.stanford.edu/entries/plato-ethics-politics/"
+          },
+          {
+            "label": "MIT Classics · The Republic",
+            "url": "https://classics.mit.edu/Plato/republic.html"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "plato:work:republic:sec:book1",
@@ -157,9 +348,25 @@
           "name": "第一卷·正义之辩",
           "title": "《理想国》第一卷·正义之辩",
           "location": "327a–354c",
-          "text": "依次检视刻法洛斯的“欠债还钱”、波勒马霍斯的“助友害敌”与色拉叙马霍斯的“强权即正义”，揭示将正义简化为外在规则或权力工具的内在矛盾。",
-          "editorialPassage": false,
-          "readingNote": null
+          "text": "在比雷埃夫斯港的对话中，苏格拉底依次检视刻法洛斯的“实话实说、欠债还钱”、波勒马霍斯的“助友害敌”以及智者派色拉叙马霍斯极具挑衅性的“正义不过是强者的利益”。苏格拉底借技艺类比指出统治技艺本应顾及被统治者之善、不义者在自身与群体中必致分裂内耗，但第一卷仍以不知“正义本身为何”的困惑收束。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/republic.html",
+          "readingNote": {
+            "title": "精读要点：从习俗正义到权力颠覆论",
+            "summary": "第一卷以“什么是正义”的诘问挫败三种传统与激进立场，为第二卷的重构清扫地基。",
+            "location": "327a–354c（重点 336b–354c）",
+            "closeReading": "色拉叙马霍斯的挑战直击政治哲学根本：若“正义”只是统治集团借法律包装私利的工具，那么做不义之人且逃脱惩罚岂非更精明？苏格拉底的三重反驳（统治者作为技艺专家追求被治者之善、正义者彼此节制而不互相胜过、哪怕盗匪同伙也须内部守信才能协作）虽压倒了对方，却因为先争论“正义是否有利”而未界定“正义本身是什么”，遂在 354b 诚实退回起点。",
+            "sources": [
+              {
+                "label": "SEP · Plato's Ethics and Politics in The Republic §1–2",
+                "url": "https://plato.stanford.edu/entries/plato-ethics-politics/"
+              },
+              {
+                "label": "MIT Classics · Republic Book I",
+                "url": "https://classics.mit.edu/Plato/republic.html"
+              }
+            ]
+          }
         },
         {
           "id": "plato:work:republic:sec:book2-4",
@@ -167,9 +374,25 @@
           "name": "第二至四卷·城邦与灵魂三分",
           "title": "《理想国》第二至四卷·城邦与灵魂三分",
           "location": "357a–445e",
-          "text": "回应格劳孔的隐身戒指挑战，以城邦三阶层放大检视灵魂的理性、激情与欲望，确立正义为“各司其职”的内在秩序。",
-          "editorialPassage": false,
-          "readingNote": null
+          "text": "格劳孔提出“古革斯隐身戒指”思想实验，要求撇开一切外在声誉与奖惩来证明正义本身的价值。苏格拉底转而从“大字”（城邦）中辨认“小字”（灵魂）：由生产者、辅助者与护国者构成理想城邦，借礼乐与体操培育勇敢与节制；继而在第四卷依循“同一物不能同时朝同一对象做出相反反应”（436b）确立灵魂的理性（logistikon）、激情（thymoeides）与欲望（epithymetikon）三部分，界定正义为“各自完成分内之事”。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/republic.html",
+          "readingNote": {
+            "title": "精读要点：三重善的划分与灵魂三分论证",
+            "summary": "以心理冲突事实推证灵魂并非单一整体，并将正义内化为心灵主宰秩序的健康状态。",
+            "location": "357a–445e（重点 357a–362c、434d–445e）",
+            "closeReading": "第二卷开篇（357b–d）将善分为三类：自身可欲、兼为自身与结果可欲、本身痛苦唯后果可欲；苏格拉底将正义归入最高一类。第四卷以“人极度口渴却克制不饮”证明欲望与理性相分，以“莱昂提俄斯痛恨自己窥视尸体”证明激情既能抵抗欲望又可与理性结盟。关键争论在于：这种内在“心灵和谐”式的柏拉图正义，究竟能否确保灵魂内在和谐的人绝不违背日常“不偷盗、不背约”的他人正义？",
+            "sources": [
+              {
+                "label": "SEP · Plato's Ethics and Politics in The Republic §3–4",
+                "url": "https://plato.stanford.edu/entries/plato-ethics-politics/"
+              },
+              {
+                "label": "MIT Classics · Republic Books II–IV",
+                "url": "https://classics.mit.edu/Plato/republic.html"
+              }
+            ]
+          }
         },
         {
           "id": "plato:work:republic:sec:book5-7",
@@ -177,9 +400,25 @@
           "name": "第五至七卷·哲学王与三喻",
           "title": "《理想国》第五至七卷·哲学王与三喻",
           "location": "449a–541b",
-          "text": "集中展开理念论与认识论核心：借太阳之喻说明善的理念，以线段之喻划分认识等级，以洞穴之喻描绘灵魂从幻影走向光明的哲学教育。",
-          "editorialPassage": false,
-          "readingNote": null
+          "text": "迎着“男女护国者平等”“共有家庭财产”与“除非哲学家成为国王否则城邦灾难不止”（473c–d）三股浪潮，苏格拉底严格区分认识永恒理念的“爱智者”与流连多变外貌的“爱观奇者”（474b–480a）。随后在第六、七卷以太阳之喻象征“善的理念”赋予存在以可理解性与实在（507b–509c），以线段之喻划分想象、信念、推论（dianoia）与理性直观（noesis）四级认知（509d–511e），并以洞穴之喻揭示教育乃灵魂掉头转向的艰苦攀登（514a–521b）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/republic.html",
+          "readingNote": {
+            "title": "精读要点：善的理念“超越存在”与三喻同构",
+            "summary": "三喻构成西方哲学最凝练的本体论—认识论—教育学对应体系，核心在于善的理念与辩证法上升。",
+            "location": "449a–541b（太阳 507b–509c；线段 509d–511e；洞穴 514a–521b）",
+            "closeReading": "注意三喻并非松散修辞：1）太阳喻提出“善超越存在（epekeina tes ousias）而在尊严与力量上更高”（509b），既是真理之光亦是实在之源；2）线段喻区分数学推论（dianoia 仍依赖图形并视假设为当然前提）与哲学辩证法（noesis 把假设当踏脚石上升至无假设的第一本原）；3）洞穴喻最耐人寻味的是第 VII 卷 519c–521b：见及阳光的哲学家本愿留居沉思，却必须被正义法则说服“重返洞穴”掌舵。",
+            "sources": [
+              {
+                "label": "SEP · Plato's Ethics and Politics in The Republic §5",
+                "url": "https://plato.stanford.edu/entries/plato-ethics-politics/"
+              },
+              {
+                "label": "SEP · Plato: Middle Period Metaphysics",
+                "url": "https://plato.stanford.edu/entries/plato-metaphysics/"
+              }
+            ]
+          }
         },
         {
           "id": "plato:work:republic:sec:book8-10",
@@ -187,9 +426,25 @@
           "name": "第八至十卷·政体蜕变与摹仿批判",
           "title": "《理想国》第八至十卷·政体蜕变与摹仿批判",
           "location": "543a–621d",
-          "text": "剖析城邦与灵魂由荣誉政体滑向寡头、民主直至僭主制的过程，并在末卷借摹仿说批判诗艺、以厄尔神话收束正义报偿。",
-          "editorialPassage": false,
-          "readingNote": null
+          "text": "从贤能贵族政体的不可避免衰退出发，第八、九卷以极具穿透力的政治心理学剖析荣誉政体、寡头制、民主制与僭主制的逐级蜕变，并以欲望失控、终日惊惧孤立的僭主灵魂反衬哲学沉思生活的三重幸福优越（571a–592b）。第十卷基于“床之理念—木匠造床—画家摹仿表象”的三层结构严厉质疑荷马与悲剧诗艺远离真理三层并煽动灵魂低劣部分（595a–608b），最后以“厄尔神话”展示灵魂穿越生死后的自我选择与宇宙正义（614b–621d）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/republic.html",
+          "readingNote": {
+            "title": "精读要点：政体衰退心理学与“哲学与诗之古争”",
+            "summary": "末三卷既检验欲望放纵的政治代价，又在哲学超越诗艺之后用理性神话重申自由责任。",
+            "location": "543a–621d（政体蜕变 543a–576b；摹仿批判 595a–608b；厄尔神话 614b–621d）",
+            "closeReading": "第八卷的“政体五态”并非历史编年史，而是主宰灵魂的原则如何从理性退向好胜、贪财、放纵平等欲望乃至单极暴虐专欲的结构病理学：过度的自由与无辨别平等反而催生极权僭主。第十卷批判荷马与悲剧时，柏拉图仍留下一道敞开之门（607d–e）：只要诗艺能以散文或韵文自证有益于城邦与人生，哲学乐意迎回她。结尾厄尔神话点明“责任在于选择者，神明无咎”（617e），呼应全书对正义自主选择的捍卫。",
+            "sources": [
+              {
+                "label": "SEP · Plato's Ethics and Politics in The Republic §6",
+                "url": "https://plato.stanford.edu/entries/plato-ethics-politics/"
+              },
+              {
+                "label": "MIT Classics · Republic Books VIII–X",
+                "url": "https://classics.mit.edu/Plato/republic.html"
+              }
+            ]
+          }
         }
       ]
     },
@@ -198,22 +453,214 @@
       "title": "巴门尼德篇",
       "aliases": [],
       "year": "约前365",
-      "maturity": "guided",
-      "description": "柏拉图对自身理念论最犀利的自我审视，提出著名的“第三人论证”并展开关于“一”的八组辩证推演。",
+      "maturity": "deep",
+      "description": "柏拉图晚期最重要的自我反思对话。前半部借老哲学家巴门尼德向青年苏格拉底发起犀利拷问，提出“第三人论证”等著名悖论；后半部转而演示关于“一”的八组辩证假设操练。",
+      "edition": "Stephanus 126a–166c（OCT Burnet 校本）",
       "source": "https://classics.mit.edu/Plato/parmenides.html",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/plato-parmenides/",
+      "readingNote": {
+        "title": "全篇导读：理念论危机还是辩证自我检验？",
+        "summary": "《巴门尼德篇》一分为二：前半部彻底暴露分离理念论与分有隐喻的逻辑破绽，后半部通过关于“一”的极度抽象推演示范救治方法。",
+        "location": "Stephanus 126a–166c",
+        "closeReading": "全篇是区分柏拉图学说史“统一论”与“演变论”的关键分水岭。面对前半部对“大本身”“像本身”分有机制的严厉打击，学者争论焦点在于：柏拉图究竟借巴门尼德之口宣告自己放弃了中期的分离理念论，还是借此诊断出青年苏格拉底把理念当作“自我述谓的大事物”或物理覆盖物这一错误理解，从而逼出后半部（及《智者篇》“通种论”）更精密的关系分析。而新柏拉图主义则把后半部八组假言推演读作宇宙层级“太一”流溢神学。",
+        "sources": [
+          {
+            "label": "SEP · Plato's Parmenides",
+            "url": "https://plato.stanford.edu/entries/plato-parmenides/"
+          },
+          {
+            "label": "MIT Classics · Parmenides",
+            "url": "https://classics.mit.edu/Plato/parmenides.html"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "plato:work:parmenides:sec:sail-third-man",
+          "kind": "chapter",
+          "name": "分有难题、帆布困境与“第三人论证”",
+          "title": "《巴门尼德篇》分有难题、帆布困境与“第三人论证”",
+          "location": "126a–133a",
+          "text": "青年苏格拉底提出理念论以化解芝诺的“一与多”悖论后，巴门尼德立即追问：头发、污泥与污垢等卑微事物是否也有理念（130a–e）？接着他以“帆布之喻”摧毁整体与部分分有说——若每个具体事物都分有整个理念，一便自身分离；若只分有一部分，则大、等或小理念都将碎裂并陷入矛盾（130e–131e）。紧接着在 132a–b 提出著名的“第三人论证”（后由亚里士多德定名）：若诸多个别大物因共同分享“大本身”而大，那么当“大本身”与诸大物一起被视为大时，又须预设第二个“大本身”统摄它们，从而陷入无穷后退（132c–133a 对“相似”亦然）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/parmenides.html",
+          "readingNote": {
+            "title": "精读要点：第三人论证的两个隐含前提",
+            "summary": "“大本身无穷后退”揭示了将理念视同具体大物加以“自我述谓”的致命后果。",
+            "location": "130a–133a（帆布 130e–131e；大回归 132a–b；相似回归 132c–133a）",
+            "closeReading": "当代分析哲学家（如 Vlastos）精辟拆解出 132a–b 无穷后退依赖两条关键前提：1）**自我述谓**（Self-Predication：大本身自己也是大的）；2）**非同一性**（Non-Identity：凡使 x 成为 F 的理念 F 本身不能等同于 x）。二者一旦并用，立刻生出“第二大”“第三大”的无穷序列。苏格拉底试图退守“理念只是心灵中的思想”（132b–c）或“范型与摹本的相似”（132c–133a），又分别被“万物岂不皆由思想构成”与“相似必对称”的回归论证逐一堵死。",
+            "sources": [
+              {
+                "label": "SEP · Plato's Parmenides §3–5",
+                "url": "https://plato.stanford.edu/entries/plato-parmenides/"
+              },
+              {
+                "label": "MIT Classics · Parmenides",
+                "url": "https://classics.mit.edu/Plato/parmenides.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "plato:work:parmenides:sec:two-worlds",
+          "kind": "chapter",
+          "name": "“最大困难”与辩证训练转向",
+          "title": "《巴门尼德篇》“最大困难”与辩证训练转向",
+          "location": "133a–137c",
+          "text": "巴门尼德进一步亮出号称“最大困难”（megiste aporia）的分离悖论：既然理念是自在存在而不存于我们之中，它们就只彼此相关，犹如主人的本质只相对于奴隶的本质，而不相对于我们中某位具体的主人；同理，神所拥有的绝对知识只能认识理念界，无从认识变动的人间事物，而我们的相对知识也无法认识理念本身与神（133b–134e）。即便如此，巴门尼德在 135b–c 断言：若彻底否定永恒理念，思想将无所依归、辩证谈话也将化为乌有；因此青年苏格拉底尚欠充分的“辩证体操训练”（135d–137c）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/parmenides.html",
+          "readingNote": {
+            "title": "精读要点：彻底分离与理念不可放弃的张力",
+            "summary": "一方面彻底分离使理念沦为不可知“两个世界”，另一方面取消理念又将摧毁一切理性对话。",
+            "location": "133a–137c（核心 133b–135d）",
+            "closeReading": "这段转折深刻体现了柏拉图的哲学诚实：他既不遮掩“两个世界彻底割裂”带来的神学与认识论荒谬（神不能认识或统治人类，人类也不能认识真理），又坚决不放弃理念作为言语与思考稳定性的必要前提（135b–c）。关键出口落在 135d–136c 的方法论建议：不仅要考察某假说“是”的后果，还要考察它“不是”的后果，以及对自身与对“他者”各自蕴含什么。",
+            "sources": [
+              {
+                "label": "SEP · Plato's Parmenides §6–7",
+                "url": "https://plato.stanford.edu/entries/plato-parmenides/"
+              },
+              {
+                "label": "MIT Classics · Parmenides",
+                "url": "https://classics.mit.edu/Plato/parmenides.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "plato:work:parmenides:sec:eight-hypotheses",
+          "kind": "chapter",
+          "name": "关于“一”的八组辩证假设推演",
+          "title": "《巴门尼德篇》关于“一”的八组辩证假设推演",
+          "location": "137c–166c",
+          "text": "后半部由巴门尼德亲自示范“体操练习”，以“一”（to hen）为题展开八组（或九组）严密推演：在第一假设（137c–142a）中，若“一”绝对单纯唯一，它既无部分亦无边界、形状、运动、时间乃至“存在”与可知可说性；在第二假设（142a–155e）中，若“一分有存在”，它便同时分裂为无穷的多、兼有全部分量与一切相反属性，并经“瞬间”（exaiphnes，155e–157b）在动静生灭间跃迁；随后三至八组依次穷尽“一存在”与“一不存在”对“他者”及“一自身”的正反后果，直至看似一切皆可成立又皆可否定的惊人尾声（166c）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/parmenides.html",
+          "readingNote": {
+            "title": "精读要点：逻辑歧义排查与新柏拉图主义读法之争",
+            "summary": "同一套关于“一”的推演，后世或读作训练概念区分的逻辑试金石，或奉为太一流溢神学圣经。",
+            "location": "137c–166c（H1 137c–142a；H2 142a–155e；H3–8 157b–166c）",
+            "closeReading": "从分析视角看，第一与第二假设之所以得出截然相反的结论，关键在于“一是一”（绝对自同而排斥任何杂多述谓）与“一是存在的”（任何真实存在者均不可避免地同时具有诸多性质与关系）之间的语义歧义——这直接铺垫了《智者篇》通过“存在、运动、静止、相同、相异”五最高通种相互结合以拯救述谓逻辑的工作。而从普罗提诺、普罗克洛斯到黑格尔，另一条宏大传统则视第一假设为“超越存在与言说之太一”，视第二假设为包含诸理念的理智层级。",
+            "sources": [
+              {
+                "label": "SEP · Plato's Parmenides §8–10",
+                "url": "https://plato.stanford.edu/entries/plato-parmenides/"
+              },
+              {
+                "label": "MIT Classics · Parmenides",
+                "url": "https://classics.mit.edu/Plato/parmenides.html"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "plato:work:theaetetus",
       "title": "泰阿泰德篇",
       "aliases": [],
       "year": "约前365",
-      "maturity": "guided",
-      "description": "系统检验“知识即知觉”“知识即真信念”“知识即附有逻各斯的真信念”三种定义，奠定西方认识论经典问题框架。",
+      "maturity": "deep",
+      "description": "西方知识论的奠基对话。苏格拉底以“精神助产术”引导年轻数学家泰阿泰德接连检验“知识即知觉”“知识即真信念”“知识即附有逻各斯的真信念”三种经典定义，最终以开放悬疑作结。",
+      "edition": "Stephanus 142a–210d（OCT Duke 等校本，1995）",
       "source": "https://classics.mit.edu/Plato/theatu.html",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/plato-theaetetus/",
+      "readingNote": {
+        "title": "全篇导读：不诉诸理念论的知识定义追问",
+        "summary": "《泰阿泰德篇》重回早期诘问体裁却展现晚期概念分析深度，奠定了“信念 + 真 + 辩护（logos）”的认识论问题版图。",
+        "location": "Stephanus 142a–210d",
+        "closeReading": "该篇最显著的特征在于全程刻意搁置了《理想国》式的分离理念论与回忆说，纯粹从认知心理、知觉物理与语言分析角度逼近“知识（episteme）究竟是什么”。全书三重检验逐次排除了感觉经验相对主义（知觉只是身体被动遭遇，唯有心灵自身才能判断存在与真伪）、单纯巧合正确的真信念（陪审团可被演说家诱导得出正确结论却无知识），以及将整体简化为无从解释之简单元素的三种逻各斯解释——许多学者认为其无果而终恰恰暗示“真信念之外还缺少对理念本性的直接把握”。",
+        "sources": [
+          {
+            "label": "SEP · Plato on Knowledge in the Theaetetus",
+            "url": "https://plato.stanford.edu/entries/plato-theaetetus/"
+          },
+          {
+            "label": "MIT Classics · Theaetetus",
+            "url": "https://classics.mit.edu/Plato/theatu.html"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "plato:work:theaetetus:sec:perception-flux",
+          "kind": "chapter",
+          "name": "精神助产术、“知识即知觉”与相对主义批判",
+          "title": "《泰阿泰德篇》精神助产术、“知识即知觉”与相对主义批判",
+          "location": "149a–186e",
+          "text": "苏格拉底自称像母亲法伊娜瑞忒一样施行“精神助产术”辨别思想真伪（149a–151d），随后泰阿泰德提出第一定义：“知识就是知觉”（151e）。苏格拉底立即将其与普罗泰戈拉“人是万物的尺度”及赫拉克利特极端流变“秘传学说”绑定，展示知觉如何生于感官与对象的瞬间碰撞（152a–160e）；在穿插对比哲学家与讼师品格的著名“插曲”（172c–177c）后，依次以“自我驳斥论证”（170a–171c）、未来预测权与激进流变取消语言本身（179c–183c）予以瓦解，并最终指出眼耳只是工具，把握“存在”与“真”的是心灵本身（184b–186e）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/theatu.html",
+          "readingNote": {
+            "title": "精读要点：自反驳论证与感官“工具论”",
+            "summary": "既揭示相对主义的自我吞噬，又以感官仅作为心灵“通过它们”（dia）而非“凭借它们”感知的区分终结经验论。",
+            "location": "149a–186e（重点 170a–171c、184b–186e）",
+            "closeReading": "184b–186e 是西方认识论史上极其精彩的一击：感官并非各自孤立的小主体（仿佛人如木马腹中藏着互不统属的感官战士），视觉、听觉的资料皆汇入统一的心灵（psyche）；更重要的是，各感官各自受限于颜色、声音等专有性质，而“存在（ousia）”“相同与相异”“一与多”“美丑善恶”等共同范畴绝非感官器官所能感知，全凭心灵自身反身推究。若不知觉不到存在，便根本够不着真理，因而知觉绝不可能是知识。",
+            "sources": [
+              {
+                "label": "SEP · Plato on Knowledge in the Theaetetus §4–7",
+                "url": "https://plato.stanford.edu/entries/plato-theaetetus/"
+              },
+              {
+                "label": "MIT Classics · Theaetetus",
+                "url": "https://classics.mit.edu/Plato/theatu.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "plato:work:theaetetus:sec:true-belief",
+          "kind": "chapter",
+          "name": "“知识即真信念”、蜡块喻与鸟笼喻",
+          "title": "《泰阿泰德篇》“知识即真信念”、蜡块喻与鸟笼喻",
+          "location": "187a–201c",
+          "text": "既然判断真伪是心灵自身之事，泰阿泰德提出第二定义：“知识即真信念（doxa alethes）”（187b）。苏格拉底随即追问一个前提困局：“错误信念”（判断非存在或错认甲为乙）究竟如何可能？为此他构设著名的“蜡块喻”（记忆犹如印模，错认仅在感知与既有印痕配对失误时发生，190e–196c）与“鸟笼喻”（区分潜在“拥有”知识与当下“抓取”知识以解释纯算术错误如 5+7=11，196d–200d）；然而两喻均陷于悖论，最终苏格拉底凭“高明演说家使陪审团恰好信真却无亲见”的简洁反例直接击破第二定义（200d–201c）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/theatu.html",
+          "readingNote": {
+            "title": "精读要点：认识论的“盖梯尔原型”与陪审团反例",
+            "summary": "陪审团反例直截了当表明：偶然碰对或被修辞说服的真信念仍不等于知识。",
+            "location": "187a–201c（蜡块 190e–196c；鸟笼 196d–200d；反例 200d–201c）",
+            "closeReading": "这一卷揭示的认知难题至今仍在激荡当代心灵哲学：1）蜡块与鸟笼两喻之所以失败，是因为它们只把概念当成一粒粒孤立静态的心智标记（非熟知即完全不知），而未能把握命题判断的语句复合结构（这要等到《智者篇》解决）；2）201a–c 的陪审团反例（只有目击者才能拥有关于罪案的知识，而听信雄辩的陪审员即便恰巧判对也只有真信念）精准戳中了“信念虽真却缺乏正当认识根基”的核心裂隙，直接引向现代“知识 = 得到辩护的真信念”（JTB）框架。",
+            "sources": [
+              {
+                "label": "SEP · Plato on Knowledge in the Theaetetus §8–9",
+                "url": "https://plato.stanford.edu/entries/plato-theaetetus/"
+              },
+              {
+                "label": "MIT Classics · Theaetetus",
+                "url": "https://classics.mit.edu/Plato/theatu.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "plato:work:theaetetus:sec:logos-aporia",
+          "kind": "chapter",
+          "name": "“附有逻各斯的真信念”与悬疑结尾",
+          "title": "《泰阿泰德篇》“附有逻各斯的真信念”与悬疑结尾",
+          "location": "201c–210d",
+          "text": "泰阿泰德回忆起曾听闻的第三定义：“附有逻各斯（meta logou）的真信念才是知识”（201c）。苏格拉底借一段“梦境理论”（201d–202c）分析其中预设：原始简单元素只能被命名却不可解释，唯由元素拼合的复合物才能以拆解方式陈述逻各斯；随即在逻辑上攻破“整体与部分和”的困境（203a–205e），继而逐一驳倒逻各斯的三种含义——仅说出心中想法、逐一列举所有组成要素（会列出车轮车轴却不懂造车）、以及指出对象区别于一切他物的独有特征（陷入必须“早已认识此特征”的循环，206c–210b）。苏格拉底以诚恳谦逊的“知道自己并不知道”收尾并赴王执政官法庭应诉（210b–d）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/theatu.html",
+          "readingNote": {
+            "title": "精读要点：逻各斯三重歧义与“不可知元素”困局",
+            "summary": "若将知识归结为对复合物拆解到底的说明，底层的简单元素本身岂非成了永不可知之物？",
+            "location": "201c–210d（梦境论 201d–206b；三种 logos 206c–210b）",
+            "closeReading": "第三定义的破产极具讽刺与深意：试图用分析性拆解（如“音节 SO 由 S 与 O 构成”）为真信念加上“逻各斯”以升格为知识，结果却陷入两难——要么“整体不过是部分之和”，从而整体并不比不可知的单音要素更可知；要么“整体是不可拆分的单一新形式”，从而同样失去可拆解的逻各斯。至于“独有特征”，若没有对该特征本身的真知识（而不仅仅是又一条真信念），所谓附带说明便永远无法从“真信念”层面跃升一步。",
+            "sources": [
+              {
+                "label": "SEP · Plato on Knowledge in the Theaetetus §10–11",
+                "url": "https://plato.stanford.edu/entries/plato-theaetetus/"
+              },
+              {
+                "label": "MIT Classics · Theaetetus",
+                "url": "https://classics.mit.edu/Plato/theatu.html"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "plato:work:timaeus",
@@ -221,8 +668,10 @@
       "aliases": [],
       "year": "约前360",
       "maturity": "guided",
-      "description": "描绘工匠神依照永恒理念与几何比例创制宇宙的宏大宇宙论，深刻塑造整个中世纪对自然秩序的理解。",
+      "description": "阐述工匠神（Demiurge）以永恒理念为蓝本、借几何多面体与比例秩序将混沌“必然性”与容受空间（chora）塑造成有灵魂有理性的活宇宙，是整个拉丁中世纪最主要的柏拉图自然哲学典籍。",
+      "edition": "Stephanus 17a–92c（工匠神 27c–47e；空间载体 47e–69a）",
       "source": "https://classics.mit.edu/Plato/timaeus.html",
+      "catalog": "https://plato.stanford.edu/entries/plato-timaeus/",
       "readingNote": null,
       "sections": []
     },
@@ -232,7 +681,8 @@
       "aliases": [],
       "year": "约前350",
       "maturity": "guided",
-      "description": "柏拉图晚年最宏大的政治立法著作，从理想哲学王转向以混合政体与成文法维系次优现实城邦。",
+      "description": "柏拉图晚年未及最后润色即辞世的最大篇幅立法巨著，面对“非神之子”的现实人性退居次优政制，在迈格尼西亚城邦蓝图中细密设计混合宪政、法治监督与带说理序言的成文法典。",
+      "edition": "Stephanus 624a–969d（十二卷）",
       "source": "https://classics.mit.edu/Plato/laws.html",
       "readingNote": null,
       "sections": []
