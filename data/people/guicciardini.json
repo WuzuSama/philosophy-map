@@ -11,56 +11,450 @@
   "dates": "1483–1540",
   "era": "renaissance",
   "domain": "politics",
-  "maturity": "catalog",
-  "summary": "意大利文艺复兴时期最冷静的史学家与政治思考者，马基雅维利的挚友与最敏锐的批评者。圭恰迪尼怀疑从古罗马照搬普适政治法则的可能，强调一切政治决断都依赖面向具体变局的敏锐审慎（discrezione）。",
-  "source": "https://plato.stanford.edu/entries/machiavelli/",
+  "maturity": "deep",
+  "summary": "意大利文艺复兴时期最具冷峻经验深度的政治思想家与近代史学奠基人，马基雅维利的毕生挚友与最锋利的理论对手。历任佛罗伦萨驻西班牙大使、教皇国总督与教廷军政大员，圭恰迪尼从第一手乱世政务中提炼出彻底反教条的政治经验主义：他在《政治与民事箴言录》与《对马基雅维利〈李维史论〉的思考》中猛烈质疑照搬古罗马先例与抽象政治通则的幻想，主张唯有面向瞬息万变具体情境的敏锐“审慎分辨”（discrezione）与稳健混合共和宪制，方能在无常命运与人性“自身利害”（particulare）间维系秩序。",
+  "scopeNote": "出身佛罗伦萨显赫贵族世家，研习民法并早年入仕：1512–1513 年出使西班牙阿拉贡宫廷，1516–1527 年先后在美第奇教皇利奥十世与克莱门特七世麾下出任摩德纳、雷焦、帕尔马及罗马涅总督，后任科尼亚克同盟军副统帅，亲历 1527 年“罗马之劫”与佛罗伦萨末代共和国覆灭的惨痛崩塌。其理论著作几乎全部在生前秘而不宣、仅供自省与亲友传阅：《论佛罗伦萨政制对话录》（1521–1526）、《对马基雅维利〈李维史论〉的思考》（约 1530）与历经多轮修订的《政治与民事箴言录》（1512–1530 定稿 C 辑 221 条）均迟至 19 世纪中叶（1857 年由朱塞佩·卡内斯特里尼首次从家族档案发掘）才完整面世；唯独晚年退隐乡居撰就的二十卷宏篇《意大利史》（1537–1540）于 1561 年逝世后首刊，随即风靡全欧并奠定近代欧洲均势史学典范。",
+  "source": "https://www.treccani.it/enciclopedia/francesco-guicciardini/",
+  "additionalSources": [
+    {
+      "label": "Treccani · Dizionario Biografico degli Italiani: Francesco Guicciardini",
+      "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini_(Dizionario-Biografico)/"
+    },
+    {
+      "label": "SEP · Niccolò Machiavelli（含与圭恰迪尼之思想对话背景）",
+      "url": "https://plato.stanford.edu/entries/machiavelli/"
+    },
+    {
+      "label": "SEP · Republicanism",
+      "url": "https://plato.stanford.edu/entries/republicanism/"
+    }
+  ],
+  "corpus": {
+    "note": "意大利文《政治与民事箴言录》（Ricordi）现代唯一权威批判本为 Raffaele Spongano 校订版（Firenze: Sansoni, 1951），完整区分早稿 Q、A、B 辑与 1530 年最终定稿 C 辑（共 221 条，学界通行以 C6、C28、C110 等编号引证）；《对马基雅维利〈李维史论〉的思考》与《论佛罗伦萨政制对话录》通行 Emanuella Lugnani Scarano 编 UTET《圭恰迪尼全集》（Opere, Torino）与 Roberto Palmarocchi 编 Laterza 批判版；《意大利史》（Storia d'Italia，20 卷）通行 Silvana Seidel Menchi 校注本（Einaudi）。英译通行 Mario Domandi（《箴言录》）、Cecil Grayson（《思考》）与 Alison Brown（剑桥政治思想史经典本《论佛罗伦萨政制对话录》，1994）；中文通行李小均、吕健忠等译介。",
+    "references": [
+      {
+        "label": "Treccani · Francesco Guicciardini（意文百科主条）",
+        "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini/"
+      },
+      {
+        "label": "Treccani · Dizionario Biografico: Francesco Guicciardini",
+        "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini_(Dizionario-Biografico)/"
+      },
+      {
+        "label": "SEP · Niccolò Machiavelli",
+        "url": "https://plato.stanford.edu/entries/machiavelli/"
+      }
+    ]
+  },
   "keywords": [
-    "历史情境判断",
-    "审慎（Discrezione）",
-    "共和批评"
+    "审慎分辨",
+    "自身利害",
+    "历史情境",
+    "混合共和",
+    "命运偶然性",
+    "均势史学"
+  ],
+  "featuredWorkTitles": [
+    "政治与民事箴言录",
+    "对马基雅维利《李维史论》的思考",
+    "论佛罗伦萨政制对话录"
   ],
   "themes": [
     {
       "id": "guicciardini:theme:discrezione",
-      "title": "具体情境判断与历史不可照搬",
-      "guide": "反驳马基雅维利对罗马先例的过度依赖，指出历史细节瞬息万变，没有放之四海而皆准的抽象政治规则，唯有靠贴近现实的审慎分辨行事。",
+      "title": "审慎分辨（Discrezione）与历史不可照搬",
+      "guide": "针对马基雅维利及人文主义者热衷从古罗马历史中提炼普适政治法则的倾向，圭恰迪尼提出彻底的历史情境主义批判：世间事务因微小细节之差便会产生天壤之别，书本通则与过往先例一旦脱离具体条件就会谬之千里；政治行动唯一靠得住的罗盘，不是抽象规则，而是贴近具体局势、逐一辨析细微差异的实践洞察力——“审慎分辨”（discrezione）。",
       "workIds": [
         "guicciardini:work:ricordi",
         "guicciardini:work:considerations"
       ]
     },
     {
-      "id": "guicciardini:theme:mixed-republic",
-      "title": "务实共和与审慎制衡",
-      "guide": "主张在佛罗伦萨建立由贵族元老院、执政官与公民大会相互制衡的稳健混合政体，防范僭主专制亦警惕民粹动荡。",
+      "id": "guicciardini:theme:particulare-fortuna",
+      "title": "自身利害（Particulare）、人性限度与命运无常",
+      "guide": "圭恰迪尼比马基雅维利更不相信个体德能可以凭孤勇征服命运：在剧烈动荡的欧洲强权博弈中，偶然变故的巨力往往远超人类筹划，连最睿智的远期推演也会因一个微小变量的偏移而全盘落空。与此同时，他直视人类普遍受制于“自身利害”（particulare）的现实——但真正的利害绝非狭隘贪财，而应包含名誉、尊严与审慎自保。",
       "workIds": [
-        "guicciardini:work:considerations"
+        "guicciardini:work:ricordi",
+        "guicciardini:work:history-of-italy"
+      ]
+    },
+    {
+      "id": "guicciardini:theme:mixed-republic",
+      "title": "审慎混合共和、元老院制衡与反民粹",
+      "guide": "与马基雅维利信任平民阶层与肯定冲突活力针锋相对，圭恰迪尼站在佛罗伦萨资深精英与实务政治家立场，力主以“治理实效”而非空洞口号评判政体。他既警惕美第奇式个人僭政，又深忧无序群众的盲动与短视，构想出一套以终身执政官、贤能元老院与公民大议会相互制衡、兼顾自由与专业决策的威尼斯式稳健混合共和蓝图。",
+      "workIds": [
+        "guicciardini:work:considerations",
+        "guicciardini:work:dialogue-florence"
+      ]
+    },
+    {
+      "id": "guicciardini:theme:empirical-historiography",
+      "title": "多因因果史学与欧洲均势视野",
+      "guide": "在晚年巨著《意大利史》中，圭恰迪尼彻底跳出单一城邦编年史的狭隘框架，将 1494 年法军入侵以来的半岛浩劫放进整个欧洲列强均势网络中加以剖析。他拒斥神意天罚或单线道德说教，坚持以原始外交文书、档案与人物心理动机重构复杂的多因因果链，开创了近代冷静客观的政治史学范式。",
+      "workIds": [
+        "guicciardini:work:history-of-italy",
+        "guicciardini:work:dialogue-florence"
       ]
     }
   ],
-  "themeRelations": [],
-  "works": [
+  "themeRelations": [
     {
-      "id": "guicciardini:work:considerations",
-      "title": "对马基雅维利《李维史论》的思考",
-      "aliases": [],
-      "year": "约1530",
-      "maturity": "guided",
-      "description": "逐章评点好友马基雅维利的共和理论，展现历史经验主义对宏大政治通则的犀利校正。",
-      "readingNote": null,
-      "sections": []
+      "from": "guicciardini:theme:discrezione",
+      "to": "guicciardini:theme:particulare-fortuna",
+      "label": "现实基底",
+      "note": "正因为命运变幻莫测、人性普遍为自身利害与短视所困，任何试图以固定理论一劳永逸推演未来的做法都注定失算，唯有随时随地运用的“审慎分辨”方能减少失误。"
     },
+    {
+      "from": "guicciardini:theme:discrezione",
+      "to": "guicciardini:theme:mixed-republic",
+      "label": "宪制校准",
+      "note": "既然复杂政务高度依赖经过历练的“审慎分辨”而非盲目激情，共和国的宪制设计就必须在公民大议会保底自由的同时，由具备经验与见识的元老院掌握核心审议权。"
+    },
+    {
+      "from": "guicciardini:theme:particulare-fortuna",
+      "to": "guicciardini:theme:empirical-historiography",
+      "label": "史学展开",
+      "note": "在《箴言录》中凝练的人性动机、利害算计与偶然事件冲击，在晚年《意大利史》中铺展为贯穿四十余年欧洲外交与战局的精密多因历史叙事。"
+    },
+    {
+      "from": "guicciardini:theme:mixed-republic",
+      "to": "guicciardini:theme:empirical-historiography",
+      "label": "兴亡印证",
+      "note": "佛罗伦萨未能建立稳健混合宪制而在僭政与动荡间反复失血，正是《意大利史》中整个意大利在法、西强权面前丧失均势与自主命运的惨痛缩影。"
+    }
+  ],
+  "works": [
     {
       "id": "guicciardini:work:ricordi",
       "title": "政治与民事箴言录",
       "aliases": [
+        "Ricordi",
+        "Ricordi politici e civili",
         "回忆录",
-        "箴言录"
+        "箴言录",
+        "札记"
       ],
       "year": "1512–1530",
+      "maturity": "deep",
+      "description": "文艺复兴最冷峻深邃的政治与人生格言集。圭恰迪尼从出使西班牙至 1530 年近二十年间反复删改增订，最终定稿为 C 辑 221 条短小锋利的箴言（ricordi，本义为“备忘警语”），彻底剥离学院体系与道德粉饰，逐条剖解历史规律之不可靠、审慎分辨（discrezione）、自身利害（particulare）、教会虚伪与命运无常。",
+      "attribution": "1512–1530 年间历经 Q、A、B 辑至 1530 年最终定稿 C 辑（221 条）；生前秘藏家族，1576 年曾有残缺盗印本，1857 年始依手稿完整刊行",
+      "edition": "Ricordi（Spongano 1951 历史批判版，C 辑 C1–C221）；英译 Mario Domandi（Maxims and Reflections of a Renaissance Statesman）",
+      "catalog": "https://www.treccani.it/enciclopedia/francesco-guicciardini/",
+      "readingNote": {
+        "title": "全书导读：为什么圭恰迪尼把政治思考写成互不封口的 221 条“备忘录”，而不是系统专论？",
+        "summary": "形式本身就是哲学主张——既然政治世界不存在包打天下的抽象公理体系，零散、多视角且反复修订的箴言体反而是最诚实的思想载体。",
+        "location": "Ricordi, Redazione C, C1–C221（Spongano 1951 批判版）",
+        "closeReading": "精读《政治与民事箴言录》必须摆脱将其看作“犬儒官场厚黑学”的浅薄印象：1）**从 A/B 辑到 C 辑的思想淬炼**：随着 1527 年罗马之劫与佛罗伦萨共和覆灭，圭恰迪尼在 1530 年 C 辑中大幅抹去了早期尚存的乐观预期，把文字锤炼得如手术刀般清澈冷冽；2）**反体系的知识论自觉**：正如 C6 明言“即便我写进这本册子里的提醒，也不能死板套用”，全书连自身都在不断自我校准，这种对人类理性边界的深切自知，使圭恰迪尼比马基雅维利更接近近代早期的经验怀疑论（直接预示了蒙田的《随笔集》）；3）**与《李维史论》的暗线交锋**：C6、C110、C114、C117 四条堪称全书方法论枢纽，几乎句句直指好友马基雅维利“以古罗马立万世通则”的理论激情。",
+        "sources": [
+          {
+            "label": "Treccani · Francesco Guicciardini",
+            "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini/"
+          },
+          {
+            "label": "Treccani · Dizionario Biografico: Guicciardini",
+            "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini_(Dizionario-Biografico)/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "guicciardini:work:ricordi:sec:discrezione-rules",
+          "kind": "chapter",
+          "name": "C6、C110、C114、C117·拒斥书本通则、驳盲从罗马与审慎分辨",
+          "title": "《政治与民事箴言录》C6、C110、C114、C117·拒斥书本通则、驳盲从罗马与审慎分辨",
+          "location": "C 辑第 6、110、114、117 条（Spongano 批判版：C6, C110, C114, C117）",
+          "text": "这四条箴言共同铸就了圭恰迪尼最具开创性的历史认识论。**C6** 直言：笼统绝对、按统一“规则”谈论世事乃是大错，因为几乎所有人事都因千变万化的情境而充满区分与例外，无法写死在任何书本里，唯有天生敏锐并经实战磨砺的**“审慎分辨”（discrezione）**方能当场权衡。**C110** 随即发出对马基雅维利与人文主义复古派最著名的讽刺：**“那些动辄援引古罗马人的人错得何等离谱！你必须先拥有一座条件与罗马一模一样的城邦，才能照搬罗马先例；条件悬殊而硬学罗马，就像硬要一头驴子跑出骏马的速度一样荒谬。”** **C117** 进一步从逻辑上拆解“以史为鉴”的陷阱：靠历史先例做判断最易自欺，只要当下与往例在一个微小细节（particulare）上有所不同，结果就可能发生剧烈逆转。**C114** 则嘲笑书斋里的长篇“未来局势推演”：既然推论环环相扣，只要一个微小前提生变，整条推导链便全盘作废，故世事只能贴着现场“一分钟接一分钟地审慎决断”。",
+          "editorialPassage": true,
+          "reference": "https://www.treccani.it/enciclopedia/francesco-guicciardini/",
+          "readingNote": {
+            "title": "精读要点：从“驴子学骏马”看圭恰迪尼如何终结文艺复兴的“历史典范模仿论”",
+            "summary": "如果说马基雅维利拆毁了中世纪道德政治学，那么圭恰迪尼则紧接着拆毁了马基雅维利自己的“古典史学通则梦”。",
+            "location": "Ricordi C6, C110, C114, C117（Spongano 1951；参看 C186 对自然规律与人事变易之辩）",
+            "closeReading": "细读这组箴言须把握三层方法论突破：1）**对“历史是生活之师”（historia magistra vitae）的彻底解构**：西塞罗至马基雅维利都假定人性恒定、历史循环，故可从古史萃取普遍定律；圭恰迪尼并不否认人性有稳定欲望，但他尖锐指出，历史结果由无数具体条件与偶然变量交织而成，**局部相似绝不保证整体可移植**；2）**“审慎分辨”（discrezione）的哲学渊源与新意**：该词脱胎于亚里士多德的实践智慧（phronēsis），但在圭恰迪尼手里完全去除了目的论宇宙秩序的依托，变成一种高度个体化、面向非确定世界辨认“微小差异”的锐利眼光（occhio buono e perspicace，C117）；3）**经验主义政治学的诞生**：政治不再是几何推演或古典复刻，而是一种在信息残缺与时间紧迫下持续试错校准的实践技艺。",
+            "sources": [
+              {
+                "label": "Treccani · Francesco Guicciardini",
+                "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini/"
+              },
+              {
+                "label": "SEP · Niccolò Machiavelli",
+                "url": "https://plato.stanford.edu/entries/machiavelli/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "guicciardini:work:ricordi:sec:particulare-church",
+          "kind": "chapter",
+          "name": "C28、C218·“自身利害”（Particulare）、教廷虚伪与名誉之辨",
+          "title": "《政治与民事箴言录》C28、C218·“自身利害”（Particulare）、教廷虚伪与名誉之辨",
+          "location": "C 辑第 28、218 条（Spongano 批判版：C28, C218）",
+          "text": "在全书最震撼人心、也最常遭误读的 **C28** 中，身为两位美第奇教皇手下高官的圭恰迪尼撕开一切伪饰，坦率剖白自己对罗马教廷的厌恶：世上没有人比他更痛恨神职人员的贪婪、野心与荒淫，因为这一“群恶之徒”本应以德垂范却最败坏公义；他直言，**“若非迫于我自己的‘自身利害’（particulare）”**——因历任数位教皇麾下要职而身家系于教廷——**“我原本会爱马丁·路德如同爱我自己”**，并非为了摆脱基督教信仰律法，而是盼望路德能将这群恶棍的世俗僭政剪除羽翼、逼回本分。然而紧接着在 **C218** 等处，圭恰迪尼坚决澄清人们对“自身利害”的庸俗误解：凡真正洞察世事者绝不把自身利害等同于鼠目寸光的金钱盘剥，**“真正高明的自身利害，恰恰在于持守正直、维护良好名誉与可信的公众声望”**——因为失信与贪鄙终究会在长远博弈中摧毁一个人的根本立足点。",
+          "editorialPassage": true,
+          "reference": "https://www.treccani.it/enciclopedia/francesco-guicciardini_(Dizionario-Biografico)/",
+          "readingNote": {
+            "title": "精读要点：为“圭恰迪尼式自身利害（particulare）”平反——它究竟是卑劣自私，还是清醒的自我审视？",
+            "summary": "19 世纪浪漫派史家德·桑克蒂斯曾斥责 C28 是意大利知识分子失去理想的自私告白，但将 C28 与 C218 对读，可见圭恰迪尼追求的是一种毫不自欺的伦理诚实。",
+            "location": "Ricordi C28 & C218（并参 C15 论荣誉渴望与伟大事业，C44 论诚实美名胜于欺诈）",
+            "closeReading": "准确理解 *particulare* 须抓住两处重要张力：1）**反伪善的冷峻诚实**：比起许多嘴上满口宗教大义、暗中争权夺利的文艺复兴政客，圭恰迪尼拒绝给自己侍奉教廷的仕途涂脂抹粉，赤裸裸承认职业依存与内心道德反感之间的撕裂，同时在政治上与马基雅维利《李维史论》I.12 一样痛陈教廷腐败（但不同于马基雅维利，他在《思考》I.12 中仍谨慎指出教廷客观上也曾令意大利维持多元邦国繁荣）；2）**狭隘私利 vs 开明自利（C218）**：圭恰迪尼明确区分“蝇头小利”与“荣誉、诚信、德性所构成的长远自身利害”，这一把名誉与诚信纳入理性自利计算的思路，深刻影响了 17–18 世纪欧洲关于“开明自利”与名誉伦理的近代讨论；3）**蒙田的著名批评**：蒙田在《随笔集》II.10《论书籍》中盛赞圭恰迪尼史笔精审，却也犀利指出他几乎从不把人的行为归功于纯粹美德或良心，总是往私利上揣度，这恰恰点中了圭恰迪尼经验现实主义的双刃剑。",
+            "sources": [
+              {
+                "label": "Treccani · Dizionario Biografico: Guicciardini",
+                "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini_(Dizionario-Biografico)/"
+              },
+              {
+                "label": "Treccani · Francesco Guicciardini",
+                "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "guicciardini:work:ricordi:sec:fortuna-prudence",
+          "kind": "chapter",
+          "name": "C30、C186、C189·命运巨力、人谋之限与审时度势",
+          "title": "《政治与民事箴言录》C30、C186、C189·命运巨力、人谋之限与审时度势",
+          "location": "C 辑第 30、186、189 条（Spongano 批判版：C30, C186, C189）",
+          "text": "与马基雅维利高呼“命运只占一半、须以猛进德能驯服命运”相比，圭恰迪尼对人类掌控历史的能力抱持远为深沉的敬畏与悲观。**C30** 明确断言：**“凡深思熟虑者皆不能否认，命运在人事中握有无比巨大的权柄”**，因为一切事业随时都会被人力既无法预见、又无从规避的偶然变故剧烈改道；虽然人的精明与勤勉能缓和不少灾祸，却绝不足以单独致胜，仍须仰赖好运眷顾。**C186** 与 **C189** 继而剖析人在剧变世界中的行动边界：人类常以为凭借抽象智慧便能驾驭全局，殊不知自然与历史中隐匿着无穷难以测度的偶然因素，而一切世俗权位与城邦兴衰皆受制于时间的缓慢消磨与突发转折；正因如此，真正老练的政治家既不陷入绝望躺平，也不盲目豪赌，而是在看清大势不可逆转时懂得收敛锋芒、留足退路、顺势微调。",
+          "editorialPassage": true,
+          "reference": "https://www.treccani.it/enciclopedia/francesco-guicciardini/",
+          "readingNote": {
+            "title": "精读要点：从“筑堤抗洪”到“与不确定性共处”——圭恰迪尼的悲剧现实主义",
+            "summary": "经历了 1527 年罗马之劫（他亲手主导反帝同盟却眼睁睁看着罗马遭雇佣兵洗劫）后，圭恰迪尼彻底告别了文艺复兴早期“人是万物主宰”的乐观神话。",
+            "location": "Ricordi C30, C186, C189（并参 C31 论命运与谨慎之胜算，C136 论鲁莽者偶得之险）",
+            "closeReading": "对照马基雅维利《君主论》第 25 章与圭恰迪尼 C30，可见两位佛罗伦萨思想家在气质与哲学底层上的根本分野：1）**英雄式猛进 vs 审慎式防险**：马基雅维利偏爱年轻果敢、敢于破釜沉舟的创制者，认为在乱世里“猛进胜于谨慎”；圭恰迪尼则在 C30、C31 等条指出，鲁莽豪赌偶尔因撞上大运而一鸣惊人，但放长周期看，大多数鲁莽者终将死无葬身之地，唯有清醒评估下行风险的审慎者能撑过更长风暴；2）**现代历史偶然性意识的觉醒**：圭恰迪尼既拒绝中世纪神意包办一切，又拒绝近代早期试图把历史压缩成力学规律的冲动，率先把“结构性偶然与不完全信息”置于政治判断的核心，赋予《箴言录》历久弥新的现代穿透力。",
+            "sources": [
+              {
+                "label": "Treccani · Francesco Guicciardini",
+                "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini/"
+              },
+              {
+                "label": "Treccani · Dizionario Biografico: Guicciardini",
+                "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini_(Dizionario-Biografico)/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "guicciardini:work:considerations",
+      "title": "对马基雅维利《李维史论》的思考",
+      "aliases": [
+        "评马基雅维利《论李维》",
+        "Considerazioni intorno ai Discorsi del Machiavelli sopra la prima deca di Tito Livio"
+      ],
+      "year": "约1530",
+      "maturity": "deep",
+      "description": "思想史上罕见的挚友逐章巅峰交锋录。1530 年马基雅维利逝世三年后，退居罗马的圭恰迪尼手捧尚未正式刊行的《李维史论》抄本，挑选其中三十八章逐条撰写犀利评注，从罗马平民与元老院冲突、教廷角色、民众智慧到军事要塞利弊，以冷峻的经验史学逐一拆解好友的宏大共和理论。",
+      "attribution": "约 1530 年写于罗马（马基雅维利已于 1527 年逝世，此时《李维史论》尚未于 1531 年首印），1857 年由卡内斯特里尼首次从家族档案刊行",
+      "edition": "Considerazioni intorno ai Discorsi del Machiavelli（涵盖卷一 28 章、卷二 9 章、卷三 1 章）；标准本见 Palmarocchi / Lugnani Scarano《全集》；英译 Cecil Grayson（Selected Writings, Oxford UP）",
+      "catalog": "https://www.treccani.it/enciclopedia/francesco-guicciardini/",
+      "readingNote": {
+        "title": "全书导读：两位佛罗伦萨大师为何在“罗马共和国”这个同一对象上读出截然不同的教训？",
+        "summary": "马基雅维利把罗马当作激发意大利复兴激情的典范标尺，圭恰迪尼却把罗马放回历史显微镜下，揭穿将其奉为普适模板的危险。",
+        "location": "Considerazioni intorno ai Discorsi del Machiavelli（评卷一第 1–58 章选章、卷二选章及卷三第 1 章）",
+        "closeReading": "阅读《思考》宛如旁听文艺复兴最顶级的政治辩论赛：1）**对“极端手段”与“单一通则”的持续刹车**：马基雅维利行文喜走极端、惯用非此即彼的二元断言以震撼人心；圭恰迪尼则几乎每评一章都要说一句“此事不可一概而论，必须分辨具体情形”——在他看来，马基雅维利“总是对非凡与剧烈的手段抱有过度偏爱”；2）**冲突共和主义 vs 精英稳健共和主义**：两人虽同属佛罗伦萨共和传统的继承者，但马基雅维利将自由寄托于平民的持续抗争与扩张活力，圭恰迪尼却认为真正珍贵的自由需要有序法律、贵族元老院的专业审议与社会安宁，绝不该拿城邦存亡去赌动荡内斗的偶然红利。",
+        "sources": [
+          {
+            "label": "Treccani · Francesco Guicciardini",
+            "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini/"
+          },
+          {
+            "label": "SEP · Niccolò Machiavelli §6",
+            "url": "https://plato.stanford.edu/entries/machiavelli/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "guicciardini:work:considerations:sec:tumults-tribunes",
+          "kind": "chapter",
+          "name": "评卷一第 2–6 章·反驳阶层冲突生自由说与稳健秩序优先",
+          "title": "《对马基雅维利〈李维史论〉的思考》评卷一第 2–6 章·反驳阶层冲突生自由说与稳健秩序优先",
+          "location": "评《李维史论》卷一第 2、3、4、6 章",
+          "text": "面对马基雅维利最具独创性的命题——“罗马平民与元老院的不和造就了罗马的自由与强盛”（《李维史论》I.4），圭恰迪尼展开针锋相对的逐条拆解。在评 **I.2–I.3** 时，他首先质疑僵硬的波利比乌斯政体循环论，指出政体演变远比几何循环复杂，且人性并非绝对纯恶，而是多倾向于善却容易受诱惑动摇，因此良法应重在引导与防范而非假定人人皆恶。在评 **I.4** 时，他抛出那句传世反驳：**“赞美罗马的内乱不和，就像因为一位病重患者吃下烈药侥幸痊愈，就去赞美那场致命高烧本身一样！”** 罗马之所以没有在平民与贵族的冲突中解体，靠的是早期尚武风气、极强的军纪与扩张红利，绝非内乱本身有益；事实上，一旦扩张带来巨额财富与护民官野心膨胀，正是这同一条冲突裂痕把罗马推入了格拉古兄弟之后的血腥内战与凯撒僭政。在评 **I.6** 时，他据此力挺**威尼斯式内部和谐稳健的混合共和**，直言宁要长久安宁而不过度扩张的自由城邦，也不要靠危险骚动豪赌帝国霸业的罗马模式。",
+          "editorialPassage": true,
+          "reference": "https://www.treccani.it/enciclopedia/francesco-guicciardini/",
+          "readingNote": {
+            "title": "精读要点：“赞美发烧”之喻如何划出近代共和主义内部的两大阵营？",
+            "summary": "马基雅维利与圭恰迪尼在此的正面碰撞，确立了西方共和主义此后数百年的核心分水岭：激进的平民冲突共和 vs 稳健的宪制平衡共和。",
+            "location": "Considerazioni, I.2, I.3, I.4, I.6（回应 Machiavelli, Discorsi I.2–6）",
+            "closeReading": "细读这四章评注，能体会圭恰迪尼历史眼光之老辣：1）**直击马基雅维利的因果倒置**：马基雅维利把罗马“三百年内斗未流血而产出护民官”当成内乱生自由的铁证；圭恰迪尼却提醒，恰恰是因为罗马人在最初几百年保留了罕见的公民节制与外敌压力，才暂时压住了内斗的毒性——若把这一经验照搬到缺乏军纪与节制的佛罗伦萨，党争只会立刻演变为流血放逐与外敌入侵；2）**“扩张型帝国”还是“守成型自由邦”**：马基雅维利认为城邦不扩张就会被邻国吞并，故必须武装平民、容忍冲突；圭恰迪尼则指出，盲目追求扩张反而往往透支城邦道德与宪制根基，历史证明长期保持内部安宁与审慎防御的威尼斯远比动荡的佛罗伦萨更能守护公民自由。",
+            "sources": [
+              {
+                "label": "Treccani · Francesco Guicciardini",
+                "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini/"
+              },
+              {
+                "label": "SEP · Republicanism",
+                "url": "https://plato.stanford.edu/entries/republicanism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "guicciardini:work:considerations:sec:church-multitude",
+          "kind": "chapter",
+          "name": "评卷一第 12、58 章·教廷角色再评与质疑民众智慧论",
+          "title": "《对马基雅维利〈李维史论〉的思考》评卷一第 12、58 章·教廷角色再评与质疑民众智慧论",
+          "location": "评《李维史论》卷一第 12 章、第 58 章",
+          "text": "在评 **I.12** 时，圭恰迪尼对马基雅维利痛斥教廷的猛烈论断给出了出人意料的细腻校正：他完全同意罗马教廷腐败恶行令人发指（与《箴言录》C28 一致），也承认教廷确实阻挠了意大利统一为单一君主国；但他紧接着反问一个极具穿透力的历史问题——**意大利未能沦为单一专制大帝国，究竟纯粹是灾难，还是恰恰促成了众多自由城邦、文化繁荣与多元自治的温床？** 如若统一在单一君主之下，无数曾辉煌一时的意大利名城恐怕早已沦为边陲荒镇。转至评 **I.58**，面对马基雅维利盛赞“民众比君主更明智、更恒常”，圭恰迪尼毫不留情地从经验立场予以反击：哪怕受到法律约束，庞杂的群众在面对复杂外交机密、紧急战局与长远财政时，仍天然容易轻信煽动、反复无常、既缺乏连贯判断又无人承担具体责任；真正稳妥的政治智慧，既不在反复无常的暴民手里，也不在肆意妄为的独夫君主手里，而在**受法律制约、由有识之士构成的审慎元老院**之中。",
+          "editorialPassage": true,
+          "reference": "https://www.treccani.it/enciclopedia/francesco-guicciardini_(Dizionario-Biografico)/",
+          "readingNote": {
+            "title": "精读要点：多元城邦自由 vs 民族统一国家——圭恰迪尼为何在 I.12 与 I.58 同时挑战近代主流直觉？",
+            "summary": "他既拒斥为统一不惜牺牲地方自由的集权幻想，又拒斥浪漫化群众集体智慧的民粹乐观，展现出高度冷静的自由主义—精英主义防线。",
+            "location": "Considerazioni, I.12 & I.58（回应 Machiavelli, Discorsi I.12 & I.58）",
+            "closeReading": "这两章评注充分彰显了圭恰迪尼独立不倚的思考锋芒：1）**对“单一民族国家”迷思的早期质疑（I.12）**：后世民族主义史学常为马基雅维利渴望统一意大利的激情喝彩，而把圭恰迪尼视作保守的邦国主义者；然而圭恰迪尼敏锐看到，古典与文艺复兴意大利的艺术、商业与共和自由之所以生机勃勃，恰与多中心城邦格局密不可分——单一集权王朝的秩序往往以抹平地方自治活力为代价；2）**民主参与与专业审慎的永恒张力（I.58）**：圭恰迪尼并非盲目拥护专制君主，他同意马基雅维利对独断暴君的警惕，却精准击中大规模群众直接决策的信息盲区与情绪波动，为后世孟德斯鸠与代议制宪政“以审议机构过滤民意激情”的制度逻辑提供了直白先声。",
+            "sources": [
+              {
+                "label": "Treccani · Dizionario Biografico: Guicciardini",
+                "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini_(Dizionario-Biografico)/"
+              },
+              {
+                "label": "SEP · Niccolò Machiavelli §7",
+                "url": "https://plato.stanford.edu/entries/machiavelli/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "guicciardini:work:considerations:sec:fortresses-particulars",
+          "kind": "chapter",
+          "name": "评卷二第 24 章·要塞利弊取决于情境而非通则",
+          "title": "《对马基雅维利〈李维史论〉的思考》评卷二第 24 章·要塞利弊取决于情境而非通则",
+          "location": "评《李维史论》卷二第 24 章",
+          "text": "马基雅维利在《李维史论》卷二第 24 章提出一条斩钉截铁的军事政治通则：**“要塞总体而言弊大于利”**，认为要塞既助长统治者傲慢虐民，又抵挡不住近代重炮围城，更无法挽救失去民心的政权。圭恰迪尼在评注中并未简单站到反面去宣称“要塞永远有用”，而是给出了一堂堪称典范的**情境分辨（discrezione）示范课**：他逐一拆解建塞的地形条件、驻军忠诚、补给纵深、属地民心与外敌兵力对比，指出若将领刚愎自用、轻视民心，要塞固然无济于事；但在战略咽喉、边疆新附重镇或应对突袭兵变之时，一座修筑得法、守军精干的要塞往往能拖延强敌攻势、稳住摇摆局势、为援军和外交斡旋赢得生死攸关的时间窗口。因此，真正的错不在要塞本身，而在**把随具体条件而异的战术工具强行抽象为“一概有害”的绝对教条**。",
+          "editorialPassage": true,
+          "reference": "https://www.treccani.it/enciclopedia/francesco-guicciardini/",
+          "readingNote": {
+            "title": "精读要点：从一道具体军事议题看“经验情境分析”如何压倒“宏大格言修辞”",
+            "summary": "评 II.24 虽谈城堡要塞，骨子里却是圭恰迪尼把《箴言录》C6、C117 的方法论原则直接落进现实军事与治理决策的经典范例。",
+            "location": "Considerazioni, II.24（回应 Machiavelli, Discorsi II.24，并参 Ricordi C6）",
+            "closeReading": "这一短章极其凝练地暴露了两位思想家思维习惯的差异：1）**修辞震撼 vs 实务权衡**：马基雅维利为了击破当时诸侯盲目迷信城堡、忽视民心与野战的陋习，刻意把论断推到“一律弊大于利”的极端高度；曾亲自担任教皇国前线总督与盟军副统帅的圭恰迪尼却深知，实战中并不存在零风险的理想选项，决策者必须在“民心向背”“地形纵深”“补给时间”等多重变量之间做边际权衡；2）**方法论启示**：优秀的政治与战略判断绝非熟背几条响亮格言，而是对“在何种条件下成立、在何种边界外失效”的精确界定——这也正是圭恰迪尼超越一般讽刺格言家、晋身一流政治思想家的硬核所在。",
+            "sources": [
+              {
+                "label": "Treccani · Francesco Guicciardini",
+                "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini/"
+              },
+              {
+                "label": "Treccani · Dizionario Biografico: Guicciardini",
+                "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini_(Dizionario-Biografico)/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "guicciardini:work:dialogue-florence",
+      "title": "论佛罗伦萨政制对话录",
+      "aliases": [
+        "Dialogo del reggimento di Firenze",
+        "佛罗伦萨政体对话录"
+      ],
+      "year": "1521–1526",
+      "maturity": "deep",
+      "description": "圭恰迪尼篇幅最完整、正面建构色彩最鲜明的政治哲学对话录。全书分上下两卷，虚拟 1494 年美第奇家族刚遭驱逐的转折时刻，安排老成持重的贝尔纳多·德尔·内罗与三位佛罗伦萨贵族政要展开长谈：卷一剥除“自由”“共和”等华丽名号，以“治理实效”冷峻比较美第奇寡头政体与民众政体；卷二则正面绘制出一套立足佛罗伦萨国情、借鉴威尼斯宪制的三元平衡混合共和方案。",
+      "attribution": "1521–1526 年写定，生前秘不示人，1858 年由卡内斯特里尼首次刊印",
+      "edition": "Dialogo del reggimento di Firenze（两卷）；标准意文本见 Palmarocchi / Lugnani Scarano《全集》；英译 Alison Brown（Cambridge Texts in the History of Political Thought, 1994）",
+      "catalog": "https://www.treccani.it/enciclopedia/francesco-guicciardini/",
+      "readingNote": {
+        "title": "全书导读：当圭恰迪尼放下反驳的笔，他心目中“可行的最好共和国”长什么样？",
+        "summary": "如果只读《箴言录》，容易以为圭恰迪尼只有冷眼解构而无正面政治理想；《论佛罗伦萨政制对话录》证明他是一位极其精细的宪制工程师。",
+        "location": "Dialogo del reggimento di Firenze, Books I–II（Cambridge 1994: 1–169）",
+        "closeReading": "全书上下两卷的推进结构极富哲学张力：1）**去意识形态的实效标准（卷一）**：借老政客贝尔纳多之口，圭恰迪尼像解剖刀一样剖开“民众自由”与“寡头秩序”的宣传外衣，坚持判断一种政体好坏不看它标榜什么动听名义，而看它实际产出怎样的司法公正、和平安全、赋税公平与城邦体面；2）**“国家理由”（ragione di stato）的早期明确表述**：在卷二结尾讨论对外霸权与战争时，贝尔纳多坦承一切世俗帝国几乎都建立在暴力与掠夺之上，完全依照基督教良心根本无法守住大邦，这一极其冷峻的政治坦白丝毫不逊于马基雅维利；3）**三元混合宪制的精细落地（卷二）**：为防止佛罗伦萨既滑向美第奇僭政又陷入民众大议会混乱，他设计了终身执政官—贤能元老院—公民大议会各司其职的精密制衡架构。",
+        "sources": [
+          {
+            "label": "Treccani · Dizionario Biografico: Guicciardini",
+            "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini_(Dizionario-Biografico)/"
+          },
+          {
+            "label": "SEP · Republicanism",
+            "url": "https://plato.stanford.edu/entries/republicanism/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "guicciardini:work:dialogue-florence:sec:book1-legitimacy-effects",
+          "kind": "chapter",
+          "name": "卷一·评判政体凭治理实效而非空洞名号",
+          "title": "《论佛罗伦萨政制对话录》卷一·评判政体凭治理实效而非空洞名号",
+          "location": "卷一（贝尔纳多·德尔·内罗与皮耶罗·圭恰迪尼等人的政体实效之辩）",
+          "text": "卷一开篇就把矛头指向佛罗伦萨市民最爱挂在嘴边的抽象政治口号。在三位对话者争论新成立的民众大议会是否天然优于刚被推翻的美第奇政权时，饱经沧桑的**贝尔纳多·德尔·内罗**提出一条颠覆性的现实主义判准：**“评判一种政体不能只听它叫什么名字，而必须检验它结出的实际果实（effetti）。”** 他承认美第奇家族实质上是披着共和外衣的寡头甚至僭主，常以私意干预司法、压制显贵；但他也毫不客气地指出，倘若所谓“民众自由政体”因缺乏经验与纪律而导致外交昏招迭出、司法偏袒派系、税收苛重混乱，那么它对普通公民的危害未必轻于相对开明有序的一人统治。贝尔纳多甚至直言，人群中大多数人呼喊“自由”时，骨子里追求的并非人人平等的公共正义，而是不甘居人之下、渴望轮到自己掌权支配他人——由此把政治合法性从纯道德宣称彻底拉回**治理效能、法治平等与公共安全**的实证检验。",
+          "editorialPassage": true,
+          "reference": "https://www.treccani.it/enciclopedia/francesco-guicciardini_(Dizionario-Biografico)/",
+          "readingNote": {
+            "title": "精读要点：从“治理果实”看圭恰迪尼如何破除政体崇拜？",
+            "summary": "这一卷打破了非黑即白的“共和必善、君主必恶”教条，却并非为僭政辩护，而是为卷二寻求“既保有自由又具备治理能力”的混合宪制清扫地基。",
+            "location": "Dialogo del reggimento di Firenze, Book I（尤其贝尔纳多论 effeti 与“自由”名号背后的权力欲）",
+            "closeReading": "细读卷一须注意两层微妙平衡：1）**与马基雅维利“有效真实”的同源异流**：两人都拒斥空洞名号而盯着现实效果，但马基雅维利在《君主论》聚焦权力的夺取与维系，圭恰迪尼在此则把“效果”进一步细化为市民日常体验到的法治安全、财产保障、公平课税与外交体面；2）**揭穿“自由”修辞背后的阶层私心**：贝尔纳多冷静指出，民众憎恶寡头傲慢，显贵厌恶庸众无知，双方都爱把本阶层利益包装成“公共福祉”——正因为没有任何单一阶层天然无私，才绝不能把绝对权力单独交给某一人、某少数家族或不受约束的大众，从而自然导出卷二的制度制衡方案。",
+            "sources": [
+              {
+                "label": "Treccani · Dizionario Biografico: Guicciardini",
+                "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini_(Dizionario-Biografico)/"
+              },
+              {
+                "label": "Treccani · Francesco Guicciardini",
+                "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "guicciardini:work:dialogue-florence:sec:book2-venetian-model",
+          "kind": "chapter",
+          "name": "卷二·终身执政官、元老院与大议会三元平衡蓝图",
+          "title": "《论佛罗伦萨政制对话录》卷二·终身执政官、元老院与大议会三元平衡蓝图",
+          "location": "卷二（佛罗伦萨混合宪制方案及结尾论政治与宗教之裂隙）",
+          "text": "在拆解完各种单一政体的弊端后，卷二正面铺开圭恰迪尼精心设计的**“适度混合共和国”**（governo misto）宪制蓝图，兼采威尼斯总督制之长又贴合佛罗伦萨平等商民习俗。其核心由三大支柱相互咬合：其一，设**终身制正义旗手（执政官）**，赋予其足够尊严与连续性以统筹政务，却以严密监督与禁止私兵杜绝其蜕变为世袭僭主；其二，设**公民大议会**作为主权基座，掌管立法最终批准权与公职选举权，以此根绝寡头暗箱操控、满足广大市民的自由尊严；其三，在两者之间立起由百余名历经政务历练的贤能公民组成的**终身元老院**，专门负责审议复杂外交、财政与军事政策，既缓冲执政官的个人专断，又弥补大议会在机密与专业判断上的短板。全书临近收尾，贝尔纳多更坦言在强权环伺的现实世界里，捍卫共和国有时不得不诉诸合乎**“国家理由”（ragione e uso degli stati）**而非严苛基督教律令的冷峻手段，为理想宪制添上一抹清醒的悲剧底色。",
+          "editorialPassage": true,
+          "reference": "https://www.treccani.it/enciclopedia/francesco-guicciardini/",
+          "readingNote": {
+            "title": "精读要点：为什么说圭恰迪尼的“元老院轴心”是近代代议制分权的重要先驱？",
+            "summary": "他把“主权认可”（大议会）、“专业审议”（元老院）与“行政连续”（执政官）清晰拆分为三种互锁职能，远远超前于单纯的古典阶层拼盘。",
+            "location": "Dialogo del reggimento di Firenze, Book II（三元宪制结构与结尾论 ragione degli stati）",
+            "closeReading": "精读卷二可把握两项深远贡献：1）**从“贵族特权”转向“贤能审议”**：尽管后世常将圭恰迪尼归为保守贵族派，但在卷二具体条文中，他强调元老院席位不应靠血统世袭垄断，而须凭德望、学识与政务实绩经大议会推选产生，目的是在民主正当性与行政专业性之间搭建缓冲带——这一构想与两个半世纪后美国制宪会议关于参议院与众议院分工的辩论惊人呼应；2）**“国家理由”（ragione degli stati）的清醒自觉**：与马基雅维利一样，圭恰迪尼在卷二末尾直面政治伦理与基督教伦理的悲剧冲突，但他从未将其浪漫化为英雄美学，而是带着沉痛的道德清醒承认：凡治理尘世国家者，终究无法彻底洗净沾染在双手上的尘埃。",
+            "sources": [
+              {
+                "label": "Treccani · Francesco Guicciardini",
+                "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini/"
+              },
+              {
+                "label": "SEP · Republicanism",
+                "url": "https://plato.stanford.edu/entries/republicanism/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "guicciardini:work:history-of-italy",
+      "title": "意大利史",
+      "aliases": [
+        "Storia d'Italia"
+      ],
+      "year": "1537–1540（1561出版）",
       "maturity": "guided",
-      "description": "数百条精炼冷峻的政治洞察，浓缩文艺复兴佛罗伦萨外交官对人性、利益与偶然性的深刻体察。",
-      "readingNote": null,
+      "description": "欧洲近代史学的开山丰碑（共二十卷）。圭恰迪尼晚年失势退隐乡居，凭借毕生掌管教廷与佛罗伦萨机密档案的第一手积淀，冷静详尽地叙述从 1494 年法王查理八世入侵意大利直至 1534 年教皇克莱门特七世去世的四十载沧桑，首次打破地方编年史格局，在全欧列强均势网络中以多因心理与外交分析揭示意大利如何沦为强权鱼肉。",
+      "attribution": "1537–1540 年乡居撰成，1561 年于佛罗伦萨首刊前十六卷，1564 年于威尼斯刊行后四卷全本",
+      "edition": "Storia d'Italia（二十卷）；标准意文本 Silvana Seidel Menchi（Torino: Einaudi, 1971）；英译节本 Sidney Alexander（Princeton UP）",
+      "catalog": "https://www.treccani.it/enciclopedia/francesco-guicciardini/",
+      "readingNote": {
+        "title": "导读提示：从“均势崩溃”到近代客观史学的诞生",
+        "summary": "开篇对 1494 年前“洛伦佐·德·美第奇维系意大利五强均势”的经典追忆，连同全书严谨的档案考证与多因剖析，深深折服了蒙田、培根与启蒙史家。",
+        "location": "Storia d'Italia, Books I–XX（尤其 I.1 论 1494 年前的均势平衡与动荡开端）",
+        "closeReading": "圭恰迪尼拒绝像中世纪史家那样动辄将灾祸归咎于天谴，也拒绝像传统人文主义史家那样为城邦歌功颂德；他借助冷峻繁复的拉丁式长句，一层层剥开教皇、法王、西班牙王、威尼斯与佛罗伦萨各自短视的“自身利害”如何在偶然事件催化下连锁酿成半岛浩劫。蒙田在《随笔集》II.10《论书籍》中专段点评此书，赞其叙事之精确诚实堪称当代史家翘楚。",
+        "sources": [
+          {
+            "label": "Treccani · Francesco Guicciardini",
+            "url": "https://www.treccani.it/enciclopedia/francesco-guicciardini/"
+          }
+        ]
+      },
       "sections": []
     }
   ]

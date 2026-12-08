@@ -11,55 +11,467 @@
   "dates": "1561–1626",
   "era": "modern",
   "domain": "epistemology",
-  "maturity": "catalog",
-  "summary": "近代实验科学方法的号角手。培根猛烈批判亚里士多德三段论只擅长辩论而无助于发现新知，在《新工具》中系统剖析遮蔽人类心智的“四种假象”，提出有组织的观察、反例排除与渐进归纳法，确立“知识就是力量”的现代科学理想。",
+  "maturity": "deep",
+  "summary": "近代实验科学方法与现代知识制度的号角手。面对中世纪经院哲学沉溺于三段论辩论、既无力发现自然新知又无益民生的停滞困境，培根提出宏大的“伟大复兴”（Instauratio Magna）纲领：在《学术的进展》中重绘人类理智分科总图，在《新工具》中系统剖析遮蔽心智的“四种假象”并示范以三表与反例排除为核心的科学归纳法，最终在遗著《新大西岛》中借“所罗门之宫”构想集体实验科学制度，确立了“知识即力量”与“改善人类境遇”的现代科学理想。",
+  "scopeNote": "出身伊丽莎白朝廷掌玺大臣之家，早年入剑桥三一学院便对僵化的亚里士多德经院教学深感不满，后习法律步入政坛，在詹姆斯一世朝历任检察总长、大法官与圣奥尔本斯子爵，1621 年因国会弹劾受贿案罢职退隐，此后五年集中全力撰写自然哲学与拉丁全集。1597 年初版《论说文集》（1612、1625 年两度大幅扩编至 58 篇）；1605 年以英文发表《学术的进展》（1623 年大幅扩写为九卷拉丁文本《论学术的尊严与增进》，作为“伟大复兴”第一部）；1620 年刊行拉丁文《新工具》（“伟大复兴”第二部）及《伟大复兴》全书六部总纲；1626 年因冬日冒雪试做冰雪防腐实验受寒病逝，秘书威廉·劳利次年整理刊行未竟名篇《新大西岛》（1627，附于《林中林》之后）。",
   "source": "https://plato.stanford.edu/entries/francis-bacon/",
+  "additionalSources": [
+    {
+      "label": "SEP · Scientific Method",
+      "url": "https://plato.stanford.edu/entries/scientific-method/"
+    },
+    {
+      "label": "IEP · Francis Bacon",
+      "url": "https://iep.utm.edu/bacon/"
+    },
+    {
+      "label": "Project Gutenberg · Novum Organum",
+      "url": "https://www.gutenberg.org/ebooks/45988"
+    },
+    {
+      "label": "Project Gutenberg · The Advancement of Learning",
+      "url": "https://www.gutenberg.org/ebooks/5500"
+    }
+  ],
+  "corpus": {
+    "note": "传统标准全集为 James Spedding、Robert Leslie Ellis 与 Douglas Denon Heath 合编 14 卷本 The Works of Francis Bacon（London, 1857–1874，简称 SEH；含 7 卷著作与 7 卷书信生平：《新工具》拉丁文本入 SEH I、英译入 SEH IV；《学术的进展》与《新大西岛》入 SEH III）；当代最高学术批判版为牛津大学出版社多卷本 The Oxford Francis Bacon（Graham Rees 等主编，简称 OFB：《学术的进展》入 OFB IV，Michael Kiernan 校订；《新工具》拉英对照本入 OFB XI，Graham Rees & Maria Wakely 校订，2004）。《新工具》另有 Lisa Jardine & Michael Silverthorne 剑桥英译本；中文通行许宝骙、刘运同、何新等译本。",
+    "references": [
+      {
+        "label": "SEP · Francis Bacon 主条目",
+        "url": "https://plato.stanford.edu/entries/francis-bacon/"
+      },
+      {
+        "label": "OLL · Novum Organum（Fowler 校注本 PDF）",
+        "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1432/Bacon_0415_EBk_v6.0.pdf"
+      },
+      {
+        "label": "Project Gutenberg · The Advancement of Learning",
+        "url": "https://www.gutenberg.org/ebooks/5500"
+      },
+      {
+        "label": "Project Gutenberg · New Atlantis",
+        "url": "https://www.gutenberg.org/ebooks/2434"
+      }
+    ]
+  },
   "keywords": [
-    "新工具",
     "四假象说",
-    "科学归纳法"
+    "排除归纳法",
+    "形式",
+    "判决性事例",
+    "知识即力量",
+    "所罗门之宫"
+  ],
+  "featuredWorkTitles": [
+    "新工具",
+    "学术的进展",
+    "新大西岛"
   ],
   "themes": [
     {
-      "id": "bacon:theme:idols",
-      "title": "四种假象与心智祛蔽",
-      "guide": "将人类认识偏见归为种族假象（人性通病）、洞穴假象（个人局限）、市场假象（语言误导）与剧场假象（盲从旧体系），主张科学始于彻底清理偏见。",
+      "id": "bacon:theme:classification-learning",
+      "title": "人类理智分科与“伟大复兴”蓝图",
+      "guide": "培根以“记忆—想象—理性”三种人类心智官能为坐标，在《学术的进展》中将全部人类知识重划为历史、诗歌与哲学三大部类，逐一盘点既有学术的空缺与三种积弊（重辞藻的虚饰、重琐辩的烦琐、轻信附会的虚幻）。他把全部著述纳入六部结构的“伟大复兴”（Instauratio Magna），宣告知识重建不能靠个人灵光一闪，而须像新大陆远航般有计划地系统推进。",
       "workIds": [
+        "bacon:work:advancement-of-learning",
         "bacon:work:novum-organum"
       ]
     },
     {
+      "id": "bacon:theme:idols",
+      "title": "四种假象、心智祛蔽与反经院逻辑",
+      "guide": "人类理智绝非一面纤尘不染的平整镜子，而是凹凸不平、自带曲折的魔镜。培根在《新工具》卷一猛烈抨击亚里士多德三段论只能用来制服辩手、却无法逼近自然隐微结构，并将根深蒂固的认识偏见系统归纳为种族假象（人性通病）、洞穴假象（个体癖性）、市场假象（语言混淆）与剧场假象（盲从旧体系），主张真科学始于彻底清理心智积垢。",
+      "workIds": [
+        "bacon:work:novum-organum",
+        "bacon:work:advancement-of-learning"
+      ]
+    },
+    {
       "id": "bacon:theme:induction-power",
-      "title": "排除归纳法与科学造福人类",
-      "guide": "反对急于从少量事例跳向宏大公理的简单枚举，提倡用存在表、缺席表与程度表系统排除假因，使自然哲学服务于改善人类境遇。",
+      "title": "排除归纳法、形式探索与知识即力量",
+      "guide": "打破“盲目收集零散事实的蚂蚁”与“凭空吐丝织网的蜘蛛”两种极端，培根提出“蜜蜂式”的真归纳法：先编纂详备的自然史与实验史，再借助存在表、缺席表与程度表系统排除假因，并用“判决性事例”（instantia crucis）锁定事物的内在结构定律——“形式”（Form）。正因为自然只能通过顺从其规律才能被驾驭，“人类知识与人类力量归于一体”。",
       "workIds": [
         "bacon:work:novum-organum",
         "bacon:work:new-atlantis"
       ]
+    },
+    {
+      "id": "bacon:theme:institutional-science",
+      "title": "集体实验科学制度与仁爱目的",
+      "guide": "培根率先意识到，现代实验科学绝非孤立隐士在书斋里的个人消遣，而是一项需要国家资助、精密仪器、长期积累与严密分工的集体事业。在《新大西岛》的“所罗门之宫”中，他细致设计了资料采集、实验测试、规律提炼与应用转化的科研分工链，并反复申明科学的终极目的不是虚荣争胜或谋取私利，而是出于基督教仁爱（charity）以缓解人类苦难、扩展人类文明边界。",
+      "workIds": [
+        "bacon:work:new-atlantis",
+        "bacon:work:advancement-of-learning",
+        "bacon:work:essays"
+      ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "bacon:theme:classification-learning",
+      "to": "bacon:theme:idols",
+      "label": "清障前提",
+      "note": "在《学术的进展》清点出既有学术的三大弊病与大片空白后，培根追问人类理智为何千年裹足不前，由此在《新工具》卷一深入剖析“四种假象”这一根本认识障碍。"
+    },
+    {
+      "from": "bacon:theme:idols",
+      "to": "bacon:theme:induction-power",
+      "label": "方法重建",
+      "note": "批判与清理（破除假象与三段论）只是准备地基；只有紧接着建立由三表、反例排除与判决性事例构成的科学归纳法，心智才能真正走出假象而“解释自然”。"
+    },
+    {
+      "from": "bacon:theme:induction-power",
+      "to": "bacon:theme:institutional-science",
+      "label": "制度实现",
+      "note": "系统编纂自然史与海量对照实验远远超出单个哲人的精力与寿命，因此排除归纳法在现实中必然要求“所罗门之宫”式的公共科研机构与跨代协作。"
+    },
+    {
+      "from": "bacon:theme:classification-learning",
+      "to": "bacon:theme:institutional-science",
+      "label": "宏图闭环",
+      "note": "从《学术的进展》呼吁君主设立学院、填补知识版图空缺，到《新大西岛》描画所罗门之宫的立体蓝图，培根把“知识的分类规划”推进为“知识生产的制度蓝图”。"
+    }
+  ],
   "works": [
     {
       "id": "bacon:work:novum-organum",
       "title": "新工具",
-      "aliases": [],
+      "aliases": [
+        "Novum Organum",
+        "新工具论"
+      ],
       "year": "1620",
-      "maturity": "guided",
-      "description": "以格言体裁重塑科学方法论：第一卷批判旧学并阐述四假象说，第二卷以“热的本性”为例示范系统排除归纳法。",
+      "maturity": "deep",
+      "description": "近代科学方法论的宣言与奠基经典。全书作为培根六部《伟大复兴》的第二部以拉丁文格言体写就：卷一（130 条箴言）彻底清算亚里士多德三段论与“四种假象”，呼唤经验与理性的真正联姻；卷二（52 条箴言）提出系统排除归纳法，以“热的本性”为例演示三表归纳，并详列二十七种“特权事例”（含著名的“判决性事例”）。",
+      "attribution": "1620 年于伦敦以拉丁文首刊，书前冠《伟大复兴》总序与六部纲目（Distributio Operis），扉页绘有帆船驶出赫拉克勒斯之柱（旧世界边界）的经典铜版画",
+      "edition": "Novum Organum（卷一 §§1–130，卷二 §§1–52）；标准拉英批判版 OFB XI（Graham Rees & Maria Wakely, Oxford UP 2004）/ SEH I & IV",
       "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1432/Bacon_0415_EBk_v6.0.pdf",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/francis-bacon/",
+      "readingNote": {
+        "title": "全书导读：培根是“盲目收集事实的朴素归纳主义者”吗？",
+        "summary": "将培根贬低为“不懂理论假说、只会死记观察笔记的粗浅经验论者”是 19–20 世纪最广为流传的哲学史误读；细读《新工具》卷一与卷二便见其核心绝非简单枚举，而是以反例淘汰假说的“排除法”。",
+        "location": "Novum Organum, Book I §§1–130 & Book II §§1–52（OFB XI:64–447）",
+        "closeReading": "把握《新工具》的真正方法论锋芒须厘清三点：1）**针对的真正靶子**：培根并不轻视数学与理论演绎（他只在意演绎不能建立在未经检验的日常语词之上）；他攻击的是亚里士多德经院派的“简单枚举归纳”——仅凭寥寥几个正面事例便贸然跳上最高公理，再拿三段论反复推导空洞名词；2）**反例的决定性权重**：在卷一 §46 与 §105 中，培根明确宣布“反面事例的力量更大”（major est vis instantiae negativae），这使他的“排除归纳法”在逻辑内核上比后世所嘲讽的“归纳主义”严密得多，甚至暗含近代假说检验与证伪筛选的萌芽；3）**两卷之间的有机咬合**：卷一完成“破”（心智祛蔽与科学观重塑），卷二完成“立”（三表排除、第一收获与特权事例），二者合为“解释自然”而非“臆测自然”的新逻辑。",
+        "sources": [
+          {
+            "label": "SEP · Francis Bacon §§3–4",
+            "url": "https://plato.stanford.edu/entries/francis-bacon/"
+          },
+          {
+            "label": "SEP · Scientific Method",
+            "url": "https://plato.stanford.edu/entries/scientific-method/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "bacon:work:novum-organum:sec:book1-syllogism-anticipation",
+          "kind": "chapter",
+          "name": "卷一箴言 1–37·知识即力量、驳三段论与“自然预测”之弊",
+          "title": "《新工具》卷一箴言 1–37·知识即力量、驳三段论与“自然预测”之弊",
+          "location": "卷一箴言 1–37（OFB XI:64–79 / SEH IV:47–53）",
+          "text": "卷一开篇数条箴言如钟鼓齐鸣，瞬间改写西方求知的方向。**箴言 1** 界定人的位置：**“人作为自然的仆役与解释者，他所能作为和理解的，限于他在事实上或思想上对自然秩序所观察到的那么多。”** **箴言 3** 随即立下近代科学最响亮的格言：**“人类知识与人类力量归于一体，因为不知原因便无从产生结果；要驾驭自然，必先顺从自然（Natura non nisi parendo vincitur）。”** 紧接着在**箴言 11–14** 中，培根正面挑战亚里士多德《工具论》：三段论由命题构成，命题由语词构成，而日常语词只是对事物的粗糙抽象——若起点概念本就模糊混乱，再严密的三段论也只能固化谬误，故旧逻辑“适于在辩论中压倒对手，却无力在实事上把握自然”。**箴言 19–28** 据此划出全书方法论分界线：旧学术走的是从感官急剧跃向最高抽象公理的**“自然之预测”**（Anticipationes Naturae），捷径诱人却空洞无果；新科学必须走从感官与个别事例逐级攀升、步步受验的**“自然之解释”**（Interpretationes Naturae）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/francis-bacon/",
+          "readingNote": {
+            "title": "精读要点：“知识即力量”究竟是在歌颂粗暴征服自然，还是揭示因果规律与实践效能的同一？",
+            "summary": "箴言 3 的后半句“顺从自然方能驾驭自然”常被断章取义者漏读——培根的意思是：凡违背自然真实机制的幻想（如炼金魔术与空言思辨）终究徒劳，唯有洞悉真因才能化知识为造福人类的实效。",
+            "location": "Novum Organum, I §§1, 3, 11–14, 19–26（OFB XI:64–75）",
+            "closeReading": "细读开篇 37 条箴言要注意两层深意：1）**对亚里士多德《后分析篇》的直接替代**：书名 *Novum Organum* 明指要取代亚里士多德的逻辑学全集《工具论》（Organon）；培根指出，三段论的致命伤不在推理形式本身有错，而在“亚里士多德式自然哲学”跳过了精密观察与实验检验，直接把日常常识名词（如重、轻、湿、干、生成、腐灭）当成了科学第一原理（I §§14–16）；2）**“实用果实”作为真理的验金石（I §§3, 73, 124）**：培根并非浅薄的急功近利者（他明确区分“带来光明的实验”experimenta lucifera 与“带来果实的实验”experimenta fructifera，强调前者更优先），但他坚信**真知识必能生出改造现实的有效运作**，而两千年结不出新果实的经院辩论本身就是其方法失败的铁证。",
+            "sources": [
+              {
+                "label": "SEP · Francis Bacon §3",
+                "url": "https://plato.stanford.edu/entries/francis-bacon/"
+              },
+              {
+                "label": "OLL · Novum Organum PDF",
+                "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1432/Bacon_0415_EBk_v6.0.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "bacon:work:novum-organum:sec:book1-idols",
+          "kind": "chapter",
+          "name": "卷一箴言 38–68·四种假象：种族、洞穴、市场与剧场",
+          "title": "《新工具》卷一箴言 38–68·四种假象：种族、洞穴、市场与剧场",
+          "location": "卷一箴言 38–68（OFB XI:78–109 / SEH IV:53–69）",
+          "text": "在系统建立新方法前，培根先为人类理智做了一次彻底的认知病理诊断——著名的**“四种假象说”（Idola）**，揭示纠缠心智、阻碍真理透入的四类深层错觉：**种族假象（Idola Tribus，§§41, 45–52）** 植根于人类共同天性，例如总爱凭空想象自然界存在比实际更多的齐整秩序（如执迷行星必作正圆运动）、只记证实自己成见的正面事例而忽视反例（即今日所称“确认偏误”，§46）、轻信肉眼感官而不借助实验仪器；**洞穴假象（Idola Specus，§§42, 53–58）** 源于每个个体独有的禀赋、教育、阅读偏好与职业习惯（有的人只看事物共性，有的人只盯细枝末节，各有私己“洞穴”）；**市场假象（Idola Fori，§§43, 59–60）** 最为顽固隐蔽，源自日常交际语言的粗糙与歧义——人们以为自己在驾驭语词，实则语词反过来用虚构名目（如“原动天”“命运”）或含混概念把理智拖入无休止的口舌空战；**剧场假象（Idola Theatri，§§44, 61–68）** 则指各种宏大哲学体系与陈旧教条（培根点名批评经院诡辩派、偏狭经验派与迷信神学派），它们如同舞台上编排精巧的虚构剧本，令人沉醉其中却与真实自然隔绝。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/francis-bacon/",
+          "readingNote": {
+            "title": "精读要点：“市场假象”与确认偏误——培根为何把四假象说比作科学认识论的“驱魔术”？",
+            "summary": "与笛卡尔主张靠一次“普遍怀疑”瞬间清空所有旧观念不同，培根清醒认识到前三种假象（种族、洞穴、市场）内嵌于人性与语言之中，永远无法一劳永逸根除，只能依靠制度化实验与严谨方法持续校正。",
+            "location": "Novum Organum, I §§38–68（尤其 §46 确认偏误与海神庙献画喻、§59–60 市场假象、§62–65 剧场假象三流派）",
+            "closeReading": "精读四假象说，有三处细节历久弥新：1）**§46 的“海神庙画像”经典寓言**：有人向怀疑者展示挂满海神庙的获救水手还愿画，以证明向海神祈祷灵验；智者反问：“可那些祈祷过却淹死在海里的人，他们的画像挂在哪里？”培根借此一针见血揭示了人类心智忽视反例、偏爱幸存者偏差的深层本能；2）**“市场假象”对语言哲学的先驱意义（§§59–60）**：培根把语言误导列为“最棘手的假象”，这一思路直接启发了曾担任其秘书的霍布斯（《利维坦》第 4–5 章）以及洛克《人类理智论》卷三对语词滥用的批判；3）**剧场假象的三类反面教材（§§62–65）**：他既批评亚里士多德式“诡辩哲学”把自然硬塞进逻辑词盒，也批评吉尔伯特式“狭隘经验哲学”单凭磁铁一种现象就妄构整个宇宙体系，还批评毕达哥拉斯—柏拉图式“迷信哲学”将神学幻想混入自然因果，精准亮出自己的中道科学立场。",
+            "sources": [
+              {
+                "label": "SEP · Francis Bacon §3.1",
+                "url": "https://plato.stanford.edu/entries/francis-bacon/"
+              },
+              {
+                "label": "IEP · Francis Bacon",
+                "url": "https://iep.utm.edu/bacon/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "bacon:work:novum-organum:sec:book1-ants-spiders-bees",
+          "kind": "chapter",
+          "name": "卷一箴言 69–130·蚂蚁、蜘蛛与蜜蜂：经验与理性的真正联姻",
+          "title": "《新工具》卷一箴言 69–130·蚂蚁、蜘蛛与蜜蜂：经验与理性的真正联姻",
+          "location": "卷一箴言 69–130，尤其箴言 84、95、104–105、129（OFB XI:110–195）",
+          "text": "在剖析学术长期停滞的根源（如盲目崇古——培根在 **§84** 巧妙反转：“真正的古代其实是我们自己的时代”，因为现代人类累积了远比古人漫长的世界历史经验）后，培根在 **箴言 95** 铸就了科学哲学史上最脍炙人口的昆虫三喻：治学者分为三类——**经验派如同蚂蚁**，只会机械搬运堆砌零散材料；**独断理性派如同蜘蛛**，只凭自己腹中分泌的抽象概念织就精巧却空虚的网；唯独**真正的科学家应当效法蜜蜂**，从田野花丛中广采经验素材，再凭借自身内在理智的消化加工，把它们酿成甘甜有用的真知蜜糖——这就是**“经验官能与理性官能之间真正合法的联姻”**。临近卷一收尾，**箴言 129** 以印刷术、火药与指南针三大发明改变世界面貌的震撼实例，将求知志业推向最高境界：比起个人逐利野心或一国扩张野心，**扩展全人类统驭自然的知识与技艺疆界**才是最纯洁高贵的宏愿。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/francis-bacon/",
+          "readingNote": {
+            "title": "精读要点：从“蜜蜂之喻”与“三大发明”看培根如何奠定现代进步观念？",
+            "summary": "箴言 95 彻底粉碎了“培根只懂堆砌观察”的刻板标签，而箴言 84 与 129 则一举击碎中世纪“今不如古”的退化史观，确立了现代科学累积进步的信心。",
+            "location": "Novum Organum, I §§84, 95, 104–105, 129（OFB XI:132–135, 152–155, 160–163, 192–195）",
+            "closeReading": "细读卷一后半段的三处枢纽，可见近代世界观诞生的清晰轨迹：1）**“时间是真理的女儿，而非权威的女儿”（I §84）**：文艺复兴人文主义常把古希腊罗马尊为不可企及的黄金时代；培根却以地理大发现和三大发明为证，反转“古人=长者”的修辞，指出古人其实处于人类的童年期，现代人才是见识更广博的“长者”，由此打通近代启蒙进步观；2）**“蜜蜂”式的双向阶梯（I §§95, 104–105）**：真科学既不是无理论的经验堆砌，也不是无事实的概念空转，而是沿着连续不断的“中间公理”阶梯，从个别实验上升至一般法则，再从法则下推检验全新实验；3）**跨世纪影响**：后来休谟在《人性论》导言明确称誉“培根勋爵”为实验哲学先驱，孔德在《实证哲学教程》第 1 讲亦将培根奉为挣脱神学与形而上学思辨、开启实证观察纪元的旗手。",
+            "sources": [
+              {
+                "label": "SEP · Francis Bacon §§3–4",
+                "url": "https://plato.stanford.edu/entries/francis-bacon/"
+              },
+              {
+                "label": "SEP · Scientific Method",
+                "url": "https://plato.stanford.edu/entries/scientific-method/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "bacon:work:novum-organum:sec:book2-tables-heat",
+          "kind": "chapter",
+          "name": "卷二箴言 1–52·三表排除归纳法、热的本质与判决性事例",
+          "title": "《新工具》卷二箴言 1–52·三表排除归纳法、热的本质与判决性事例",
+          "location": "卷二箴言 1–52（形式 §§1–10，三表与热之第一收获 §§11–20，判决性事例 §36；OFB XI:200–447）",
+          "text": "卷二从理论宣言步入实操示范。**箴言 1–10** 首先重新界定自然哲学的核心目标——发现事物的**“形式”（Form）**，培根将其彻底剥离柏拉图理念与经院实体形式，改写为支配物质微粒结构与隐秘运动的**客观自然规律**（如“隐秘过程”与“隐秘结构”）。**箴言 11–20** 遂以**“热的本性”**为经典案例，系统展示**排除归纳法**的三大检索表：**存在表**（列举日光、火焰、摩擦、发酵等一切发热事例）、**缺席表**（列举与前者高度相似却不发热的对照反例，如月光、萤火虫光）与**程度表**（追踪热随运动剧烈程度同步增减的变化）。通过逐一排除“光亮”“天体属性”“特定元素”等在反例中不成立的假因，培根在 **§20** 得出惊人超前的**“第一收获”**：**热的本质乃是一种受约束、向微粒内部激荡扩张的运动**！后半部（§§21–52）则归纳出二十七种加速发现的“特权事例”，其中 **§36 的“十字路口事例”（即判决性事例，instantia crucis）** 尤为著名：当两种竞争假说难分轩轾时，设计一项唯有其中一种假说成立才能出现的决定性检验，一举斩断歧路。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/francis-bacon/",
+          "readingNote": {
+            "title": "精读要点：培根的“热即微粒运动”与“判决性事例”如何预先勾勒出近代科学推理框架？",
+            "summary": "尽管培根的归纳表格显得繁复且缺乏伽利略式的定量数学公式，但其“对照排除”逻辑与“判决性实验”构想直接孕育了密尔五法与现代实验设计。",
+            "location": "Novum Organum, II §§1–20（热之研究）& §36（Instantia Crucis / 判决性事例；OFB XI:200–273, 318–341）",
+            "closeReading": "细读卷二可澄清两项关键的科学哲学史定位：1）**“形式”的近代机械论转向**：培根借用亚里士多德“四因说”中的“形式因”旧瓶装新酒——他把目的因请出自然物理学（称其如“献给上帝的修女般不育”），将“形式”界定为某种简单性质必然伴随、缺之即无、同步增减的内在微粒运动法则，因此他在 1620 年便借排除法得出“热是微粒运动”这一高度契合近代热分子运动论的洞见；2）**从“十字路口事例”到波普尔与迪昂的当代论争**：卷二 §36 提出的 *instantia crucis* 经罗伯特·胡克与牛顿光学实验发扬光大，成为“判决性实验”（crucial experiment）的标准术语；二十世纪迪昂、蒯因与波普尔围绕“单一判决性实验究竟能否孤立证伪某个假说”展开的持久辩论，源头正系于此。",
+            "sources": [
+              {
+                "label": "SEP · Francis Bacon §4",
+                "url": "https://plato.stanford.edu/entries/francis-bacon/"
+              },
+              {
+                "label": "SEP · Scientific Method",
+                "url": "https://plato.stanford.edu/entries/scientific-method/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon:work:advancement-of-learning",
+      "title": "学术的进展",
+      "aliases": [
+        "The Advancement of Learning",
+        "Of the Proficience and Advancement of Learning, Divine and Human",
+        "论学术的尊严与增进"
+      ],
+      "year": "1605（1623拉丁扩编）",
+      "maturity": "deep",
+      "description": "培根第一部系统性哲学巨著，献给刚即位不久的英王詹姆斯一世。全书分上下两卷：卷一雄辩回应神学家、政客与世俗对学术的种种贬损，并犀利诊断既有学术的三种顽疾；卷二按“记忆、想象、理性”三大心智官能重绘全人类知识总图，逐科清点尚待开拓的“空白地带”，1623 年扩写为九卷拉丁文本《论学术的尊严与增进》，正式成为《伟大复兴》第一部。",
+      "attribution": "1605 年于伦敦以英文首刊；1623 年大幅扩编并译为拉丁文 De Dignitate et Augmentis Scientiarum（九卷），列入《伟大复兴》第一部",
+      "edition": "The Advancement of Learning（两卷）；标准批判本 OFB IV（Michael Kiernan, Oxford UP 2000）/ SEH III:253–491",
+      "source": "https://www.gutenberg.org/ebooks/5500",
+      "catalog": "https://plato.stanford.edu/entries/francis-bacon/",
+      "readingNote": {
+        "title": "全书导读：从“学术三弊”到启蒙百科全书派的“人类知识之树”",
+        "summary": "一百五十年后，狄德罗与达朗贝尔在法国《百科全书》著名的“人类知识系统图”序言中明确致敬培根——其蓝本正是本书卷二的知识大分类。",
+        "location": "The Advancement of Learning, Books I–II（OFB IV:3–192 / SEH III:261–491）",
+        "closeReading": "把《学术的进展》当作《新工具》的序曲来读，能看清培根思想宏阔的文化与制度野心：1）**为自然研究正名（卷一）**：面对神学界援引“知识使人自高自大”与“亚当偷食禁果”来压制科学探索的传统戒惧，培根巧妙区分“妄图自行规定善恶的骄傲之知”（那是堕落之源）与“谦卑研究上帝受造自然之书的纯洁之知”（那是仁爱与敬虔的体现），替近代科学解除了神学紧箍咒；2）**“知识地球仪”（globus intellectualis）的空白清单（卷二）**：培根不只是静态给老学科贴标签，而是像大航海时代的制图师一样，在历史、自然哲学、医学、政治与伦理各门学科里明确标出“尚未勘测的未知海域”（desiderata），直接勾勒出近代学科分化的蓝图。",
+        "sources": [
+          {
+            "label": "SEP · Francis Bacon §§2–3",
+            "url": "https://plato.stanford.edu/entries/francis-bacon/"
+          },
+          {
+            "label": "Project Gutenberg · The Advancement of Learning",
+            "url": "https://www.gutenberg.org/ebooks/5500"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "bacon:work:advancement-of-learning:sec:book1-distempers",
+          "kind": "chapter",
+          "name": "卷一·为学辩护与学术的三种弊病（虚饰、烦琐与虚幻）",
+          "title": "《学术的进展》卷一·为学辩护与学术的三种弊病（虚饰、烦琐与虚幻）",
+          "location": "卷一（OFB IV:3–54 / SEH III:261–321）",
+          "text": "卷一首先逐条驳斥神学家（惧怕理性动摇信仰）与实务政客（嘲笑书生优柔寡断）对学术的偏见，断言浅尝辄止的哲学或许令人滑向无神论，但**“深湛的哲学必将把人心引回敬畏与真理”**，而熟稔史籍与公理的政治家远胜盲目凭狭隘经验摸索的官僚。紧接着，培根以犀利笔触切开文艺复兴与中世纪学术界自毁声誉的**“三种弊病”（three distempers of learning）**：第一是**“虚饰之学”（delicate learning）**，指某些人文主义者一味追摹西塞罗拉丁词藻的华美声律，重言辞而轻实事；第二是**“烦琐之学”（contentious learning）**，指经院学者幽闭修院、不读自然大书，只抱着亚里士多德少数典籍像蜘蛛一样从脑中织出无穷晦涩辩题；第三是**“虚幻之学”（fantastical learning）**，指占星术、炼金术与自然魔术把夸大轻信与神秘欺骗伪装成高深奥义。卷一最后申明：求知的真正终极目的绝非换取虚名、口舌争胜或升官发财，而是**“为了造物主的荣耀与缓解人类境遇的苦难”**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/francis-bacon/",
+          "readingNote": {
+            "title": "精读要点：既批经院烦琐，又批人文虚饰——培根如何与文艺复兴修辞传统划清界限？",
+            "summary": "这一节精准标定了培根在思想史上的独特坐标：他不仅告别中世纪经院哲学，也对同时代沉溺拉丁词章雕琢的书斋人文主义保持清醒距离。",
+            "location": "The Advancement of Learning, Book I（“三弊”见 OFB IV:22–28 / SEH III:282–290；求知目的见 OFB IV:32）",
+            "closeReading": "细读“学术三弊”可见培根极强的历史诊断力：1）**对人文主义“辞胜于物”的反省**：培根深谙修辞之美（他本人的散文与格言堪称英语典范），但他指出西塞罗崇拜者把语言本身当成崇拜偶像，恰是后来《新工具》“市场假象”的先声；2）**“上帝两部书”的巧妙护教策略**：为给自由探索自然劈开合法空间，培根提出上帝启示了《圣经》（昭示神旨）与《自然之书》（昭示神能），二者绝不冲突，探索自然规律反而是对造物智慧的最高颂赞；3）**仁爱（charity）对知识权力的伦理锚定**：培根绝非唯技术至上者，他在卷一反复用“仁爱”校正知识的野心，防止无德的知识沦为压迫与自毁的利器。",
+            "sources": [
+              {
+                "label": "SEP · Francis Bacon §2",
+                "url": "https://plato.stanford.edu/entries/francis-bacon/"
+              },
+              {
+                "label": "Project Gutenberg · The Advancement of Learning",
+                "url": "https://www.gutenberg.org/ebooks/5500"
+              }
+            ]
+          }
+        },
+        {
+          "id": "bacon:work:advancement-of-learning:sec:book2-globe-of-learning",
+          "kind": "chapter",
+          "name": "卷二·记忆—想象—理性三官能与人类知识总图谱",
+          "title": "《学术的进展》卷二·记忆—想象—理性三官能与人类知识总图谱",
+          "location": "卷二（OFB IV:55–192 / SEH III:322–491）",
+          "text": "卷二开篇呼吁国王出面资助大学改革、添置实验设备、加强欧洲跨国学者交流，随即依照人类心智的三种核心官能——**记忆、想象与理性**——将浩瀚的人类世俗知识系统划分为三大主干：**历史**（对应记忆，分自然史与民事史，其中培根特别强调长期被轻视的**机械技艺史**对揭示自然奥秘的宝贵价值）、**诗歌**（对应想象，以虚构叙事满足灵魂对高于现实的宏伟与公义的向往）以及**哲学**（对应理性，再分神学自然哲学、自然哲学与人类哲学）。在自然哲学内部，培根破天荒地将**物理学**（研究质料因与动力因）与**形而上学**（专攻自然“形式”的深层法则，剥离神学）清楚分立，又将“目的因”从自然因果解释中划出以免阻碍实证探究，并在最后将“神圣启示神学”与“理性哲学”严格分界，使自然科学得以在不受神学越界干预的轨道上独立前行。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/francis-bacon/",
+          "readingNote": {
+            "title": "精读要点：将“工匠机械技艺”请进哲学殿堂——卷二知识分类为何具有革命性？",
+            "summary": "从古希腊以来，动手的工匠技艺一直被视为卑贱的奴隶劳作；培根却将其正式纳入自然史核心，打破了长达两千年的“思辨哲人 vs 手工匠人”等级高墙。",
+            "location": "The Advancement of Learning, Book II（三官能分科见 OFB IV:62–63；技艺史与自然哲学分科见 OFB IV:64–86）",
+            "closeReading": "卷二的知识分类在近代思想史上留下了两座丰碑：1）**工匠实验与高深哲学的合流**：培根敏锐洞察到，冶金、制药、造船、染色与农业工匠在“迫使自然变形”的实践里积累了大量书斋学者从未见过的自然奥秘——自然在受约束、受实验“逼问”时（nature vexed），往往比放任自流时暴露更多真相；2）**启蒙《百科全书》的直接源头**：1751 年达朗贝尔撰写《百科全书·绪论》时公开宣称，编纂者绘制整座“人类知识系统树”所依据的记忆（历史）—理性（哲学）—想象（美术/诗歌）三叉结构正是直接脱胎于培根《学术的进展》与《论学术的增进》，足见其架构跨越百五十年的持久生命力。",
+            "sources": [
+              {
+                "label": "SEP · Francis Bacon §3",
+                "url": "https://plato.stanford.edu/entries/francis-bacon/"
+              },
+              {
+                "label": "Project Gutenberg · The Advancement of Learning",
+                "url": "https://www.gutenberg.org/ebooks/5500"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "bacon:work:new-atlantis",
       "title": "新大西岛",
-      "aliases": [],
+      "aliases": [
+        "New Atlantis",
+        "Nova Atlantis"
+      ],
       "year": "1627",
+      "maturity": "deep",
+      "description": "西方第一部现代科学乌托邦经典（未完遗著）。培根一改莫尔《乌托邦》着重财产制度重塑的路数，虚构一艘迷航太平洋的欧洲商船抵达富庶祥和的本萨冷岛（Bensalem），借岛上至高科研殿堂“所罗门之宫”长老的娓娓道来，描绘出集国家资助、地下实验室、精密观测塔与全球情报采集于一体的集体科研机构蓝图，直接催生了 1660 年英国皇家学会的成立。",
+      "attribution": "约 1624 年撰成（末尾标注“余稿未竟”），培根逝世次年 1627 年由秘书威廉·劳利编入《林中林》（Sylva Sylvarum）附录首刊",
+      "edition": "New Atlantis；标准本 SEH III:125–166 / Jerry Weinberger 校注本；拉丁译本 Nova Atlantis（1638）",
+      "source": "https://www.gutenberg.org/ebooks/2434",
+      "catalog": "https://plato.stanford.edu/entries/francis-bacon/",
+      "readingNote": {
+        "title": "全书导读：从莫尔的《乌托邦》到培根的《新大西岛》——现代理想社会为何转向了“科技引擎”？",
+        "summary": "如果说莫尔试图通过节制欲望、废除私产来消灭匮乏，培根则开创了另一条彻底现代的道路：用有组织的科学技术不断做大人类改造自然的增量蛋糕。",
+        "location": "New Atlantis（SEH III:127–166）",
+        "closeReading": "将《新大西岛》与前辈莫尔《乌托邦》对照细读，近代世界的范式大转换赫然在目：1）**制度节欲 vs 科技增能**：莫尔笔下的乌托邦人不崇尚技术奇观而注重伦理平等与六小时朴素生活；本萨冷岛既保留私有家庭、等级尊卑与审慎君主礼法，又把社会富足与健康延寿的核心引擎完全押在“所罗门之宫”持续不断的实验发明之上；2）**开放求知与审慎保密的政治张力**：本萨冷严禁陌生人随意窥探本岛，却定期派“光之商人”（Merchants of Light）化装奔赴世界各地搜集一切科学书籍与工艺样本，而且所罗门之宫的院士们有权自行开会决定哪些危险发明可以向国家公开、哪些必须连国家都要严加保密——培根早在四百年前便敏锐预见了“科学共同体自治”与“高危科技伦理审查”这一极具当代紧迫性的难题。",
+        "sources": [
+          {
+            "label": "SEP · Francis Bacon §6",
+            "url": "https://plato.stanford.edu/entries/francis-bacon/"
+          },
+          {
+            "label": "Project Gutenberg · New Atlantis",
+            "url": "https://www.gutenberg.org/ebooks/2434"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "bacon:work:new-atlantis:sec:bensalem-order",
+          "kind": "chapter",
+          "name": "前半部·本萨冷的开放探知、犹太哲人约阿宾与审慎礼法",
+          "title": "《新大西岛》前半部·本萨冷的开放探知、犹太哲人约阿宾与审慎礼法",
+          "location": "前半部（登岛、异乡人之家与家族盛宴；SEH III:127–155）",
+          "text": "故事从一艘自秘鲁启航、在南太平洋断粮绝望的欧洲船只偶遇隐秘富饶的**本萨冷岛**展开。岛民对落难异乡人展现高度洁净、廉洁拒贿与宽厚人道：他们将船员妥善安置在“异乡人之家”并悉心医治病患，却同时通过冷静审慎的外事法度守护自身秩序。经总督讲述，读者得以窥见本萨冷古圣王**所罗门纳**（Solamona）的立国智慧：他既严控外人入境以防道德败坏与政局动荡，又深知闭关锁国终将陷入愚昧僵化，遂创立“所罗门之宫”，每十二年秘密派遣船队周游列国，**“我们不交易金银珠宝与香料，我们只交易上帝最初创造之物——光明（知识）”**。随后透过犹太智者约阿宾的视角（呈现岛上平和的宗教共处），培根描绘了尊崇繁衍与贞洁伦理的“家族盛宴”，刻意对比莫尔《乌托邦》的公有婚姻安排，表明科技昌盛须与稳健礼法秩序相辅相成。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/francis-bacon/",
+          "readingNote": {
+            "title": "精读要点：为什么培根把科技乌托邦安置在传统家庭礼法与“只交易光明”的政治外衣之中？",
+            "summary": "培根深知剧烈的技术革新极易引发社会失序与宗教疑惧，因此刻意将本萨冷塑造成既虔敬有序又宽容求知的稳健共同体，以打消当权者与教会对新科学的戒心。",
+            "location": "New Atlantis（所罗门纳立法与“只交易光明”见 SEH III:144–147；约阿宾与家族盛宴见 SEH III:147–155）",
+            "closeReading": "前半部的政治隐微修辞常被只看末尾科技清单的读者忽略：1）**对柏拉图《蒂迈欧篇》《克里提阿篇》亚特兰蒂斯神话的改写**：古代亚特兰蒂斯因骄横扩张而遭洪水毁灭，培根的“新大西岛”却靠审慎自守与追求“光明”而非领土征服得以长存；2）**“光之贸易”的文明理想**：在欧洲列强疯狂奔赴美洲掠夺金银香料的 17 世纪初，培根让本萨冷的远航者只带回各国的新知、实验与工艺，赋予近代大航海以截然不同的精神高度；3）**约阿宾与宗教宽容**：尽管本萨冷是基督教岛国，却允许犹太人约阿宾自由持守律法并受人敬重，悄然呼应莫尔《乌托邦》与伊拉斯谟的人文宽容精神。",
+            "sources": [
+              {
+                "label": "SEP · Francis Bacon §6",
+                "url": "https://plato.stanford.edu/entries/francis-bacon/"
+              },
+              {
+                "label": "Project Gutenberg · New Atlantis",
+                "url": "https://www.gutenberg.org/ebooks/2434"
+              }
+            ]
+          }
+        },
+        {
+          "id": "bacon:work:new-atlantis:sec:salomons-house",
+          "kind": "chapter",
+          "name": "后半部·所罗门之宫：集体实验分工与“扩展人类帝国边界”",
+          "title": "《新大西岛》后半部·所罗门之宫：集体实验分工与“扩展人类帝国边界”",
+          "location": "后半部（所罗门之宫长老自述；SEH III:156–166）",
+          "text": "全书最高潮落在**所罗门之宫**（Salomon's House，又称“六日创世学院”）一位长老对船员的庄严自述。他一语道破这座研究院的宏伟宗旨：**“本院立基之目的，在于认识万物的原因与隐秘运动，并扩展人类帝国的边界，以成就一切可能之事。”** 长老随即展示了一座令 17 世纪读者目眩神迷的现代综合科研基地：深挖地底数英里的低温窑洞、高耸山巅的气象观测塔、人工盐湖与药用植物园、加速动植物杂交育种的生物实验室、精密光学镜室、声学传音廊、机械工坊，甚至设想了潜水艇、飞行器与人造新材料。更为深远的是其**九重科研分工体系**：从海外搜集文献的“光之商人”、整理旧籍实验的“掠夺者”、动手验证的“先驱者”、汇总列表的“汇编者”，一路递升至提炼实用技术的“赠礼者”、设计高阶新实验的“灯火者”与最终归纳普遍自然公理的“自然解释者”——这正是《新工具》方法论在社会组织上的完整化身。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/francis-bacon/",
+          "readingNote": {
+            "title": "精读要点：从“所罗门之宫”到英国皇家学会与现代大科学（Big Science）",
+            "summary": "培根不仅预言了一系列惊人技术，更发明了比单项发明重要百倍的“发明机器”——制度化、分工合作且拥有伦理审议机制的现代科研共同体。",
+            "location": "New Atlantis（宗旨宣言 SEH III:156；设施清单 SEH III:156–164；九重分工与保密审议 SEH III:164–166）",
+            "closeReading": "细读所罗门之宫章段须留意三处历史与当代价值：1）**直接催生英国皇家学会**：1660 年罗伯特·玻意耳、罗伯特·胡克与克里斯托弗·雷恩等人创立英国皇家学会（Royal Society）时，公开奉培根为精神鼻祖，托马斯·斯普拉特在《皇家学会史》（1667）扉页更将培根塑像置于学会创始人之侧；2）**科研伦理的自我节制（SEH III:165）**：长老明确指出，院士们会集体审议哪些发明有益民生而公开，哪些发明一旦滥用可能危及人类故必须发誓保密、连朝廷也不得告知——这说明培根绝非毫无底线的技术狂热者，而是早早思考了科学家对全人类的独立伦理责任；3）**“扩展人类帝国边界”的现代双面性**：20 世纪法兰克福学派（阿多诺与霍克海默在《启蒙辩证法》开篇即点名培根）与生态哲学家也正是从这句话切入，反思近代“主宰自然”的科学规划如何在工具理性膨胀中潜藏生态与技术异化的隐忧。",
+            "sources": [
+              {
+                "label": "SEP · Francis Bacon §6",
+                "url": "https://plato.stanford.edu/entries/francis-bacon/"
+              },
+              {
+                "label": "Project Gutenberg · New Atlantis",
+                "url": "https://www.gutenberg.org/ebooks/2434"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bacon:work:essays",
+      "title": "培根论说文集",
+      "aliases": [
+        "Essays",
+        "The Essays or Counsels, Civil and Moral",
+        "培根随笔"
+      ],
+      "year": "1597/1612/1625",
       "maturity": "guided",
-      "description": "未竟科学乌托邦名篇，构想由“所罗门之宫”有组织开展集体实验研究，直接启发英国皇家学会的创立。",
-      "source": "https://en.wikisource.org/wiki/The_Harvard_Classics_Vol._3/The_New_Atlantis",
-      "readingNote": null,
+      "description": "英国散文与世务智慧的巅峰经典。由 1597 年初版 10 篇一路增修至 1625 年定本 58 篇，涵盖《论真理》《论读书》《论高位》《论伪装与掩饰》《论帝国》等名篇，在蒙田随笔体之外另辟精炼冷峻、充满格言警句的政治与道德实务分析传统。",
+      "attribution": "1597 年初版（10 篇）、1612 年增订（38 篇）、1625 年最终定本（58 篇），并有培根亲审拉丁译本 Sermones Fideles",
+      "edition": "The Essayes or Counsels, Civill and Morall（58 篇）；标准批判本 OFB XV（Michael Kiernan, Oxford UP 1985）/ SEH VI",
+      "source": "https://www.gutenberg.org/ebooks/575",
+      "catalog": "https://plato.stanford.edu/entries/francis-bacon/",
+      "readingNote": {
+        "title": "导读提示：培根随笔如何与蒙田、马基雅维利形成跨海对话？",
+        "summary": "不同于蒙田向内凝视自我流动的坦率自白，培根的《论说文集》冷峻凝练地剖析权力、名誉、利害与读书方法，展现出与马基雅维利遥相呼应的现实政治洞察。",
+        "location": "Essays (1625), Nos. 1–58（尤其《论真理》《论伪装与掩饰》《论读书》；OFB XV）",
+        "closeReading": "培根在《学术的进展》中曾明确赞赏马基雅维利“如实写出了人实际怎样行事，而非人应当怎样行事”；这一冷峻现实主义在《论说文集》里化为对宫廷权谋、人情世故与国家强盛之道的敏锐剖析，构成其自然哲学之外“民事与道德哲学”的精粹结晶。",
+        "sources": [
+          {
+            "label": "SEP · Francis Bacon §5",
+            "url": "https://plato.stanford.edu/entries/francis-bacon/"
+          },
+          {
+            "label": "Project Gutenberg · The Essays",
+            "url": "https://www.gutenberg.org/ebooks/575"
+          }
+        ]
+      },
       "sections": []
     }
   ]

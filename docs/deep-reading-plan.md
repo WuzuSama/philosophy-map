@@ -63,6 +63,16 @@
 | **Batch 6** | 19–20 世纪语言、科学、存在与批判：`frege` 弗雷格、`russell` 罗素、`quine` 蒯因、`kuhn` 库恩、`popper` 波普尔 | ✅ 已完成 | 5 人全数升至 `deep`，完成 17 部核心原著共 41 个章段、58 份 `readingNote` 及本批 30 条边（其中 26 条锚定至章段） |
 | **Batch 7** | 欧陆现当代与实践哲学：`kierkegaard` 克尔凯郭尔、`sartre` 萨特、`beauvoir` 波伏娃、`arendt` 阿伦特、`merleau-ponty` 梅洛-庞蒂 | ✅ 已完成 | 5 人全数升至 `deep`，完成 17 部核心原著共 44 个章段、66 份 `readingNote` 及本批 26 条边（其中 21 条锚定至章段） |
 | **Batch 8** | 当代批判与后结构深化：`adorno` 阿多诺、`gadamer` 伽达默尔、`foucault` 福柯、`deleuze` 德勒兹、`derrida` 德里达 | ✅ 已完成 | 5 人全数升至 `deep`，完成 23 部核心原著共 51 个章段、74 份 `readingNote` 及本批 34 条边（其中 30 条锚定至章段），并完成福柯旧外链核校与替代 |
+| **Batch 9** | 后康德观念论与十九世纪转折：`fichte` 费希特、`schelling` 谢林、`schopenhauer` 叔本华、`comte` 孔德、`tocqueville` 托克维尔 | ✅ 已完成 | 5 人全数升至 `deep`，完成 13 部核心原著（+6 辅助）共 37 个章段、55 份 `readingNote` 及 12 条边升级 + 4 条新边，修复 `montesquieu-tocqueville` 失效 SEP 链接 |
+| **Batch 10** | 心理学、实用主义与马克思主义：`brentano` 布伦塔诺、`peirce` 皮尔士、`james` 威廉·詹姆斯、`engels` 恩格斯、`lenin` 列宁 | ✅ 已完成 | 5 人全数升至 `deep`，完成 19 部核心原著（+6 辅助，含列宁 4 部主著 12 节）共 52 个章段、77 份 `readingNote` 及 9 条边升级 + 10 条新边 |
+| **Batch 11** | 文艺复兴人文与近代开端：`machiavelli` 马基雅维利、`erasmus` 伊拉斯谟、`thomas-more` 托马斯·莫尔、`guicciardini` 圭恰迪尼、`bacon` 培根 | ✅ 已完成 | 5 人全数升至 `deep`，完成 13 部核心原著（+7 辅助）共 38 个章段、58 份 `readingNote` 及 10 条边升级 + 5 条新边，并与 Batch 9 双端合拢 `bacon-comte` 至章段级 |
+| **Batch 12** | 近代自然法、心身问题与启蒙：`grotius` 格劳秀斯、`elisabeth` 波希米亚的伊丽莎白、`vico` 维柯、`montesquieu` 孟德斯鸠、`voltaire` 伏尔泰 | ⏳ 待开始 | — |
+| **Batch 13** | 功利与早期女权 + 拉丁经院上：`bentham` 边沁、`wollstonecraft` 沃斯通克拉夫特、`boethius` 波爱修、`anselm` 安瑟伦、`abelard` 阿伯拉尔 | ⏳ 待开始 | — |
+| **Batch 14** | 经院晚期与伊斯兰哲学上：`scotus` 邓斯·司各脱、`ockham` 奥卡姆的威廉、`farabi` 法拉比、`avicenna` 伊本·西那、`ghazali` 安萨里 | ⏳ 待开始 | — |
+| **Batch 15** | 伊斯兰—犹太下与晚古罗马：`averroes` 阿威罗伊、`maimonides` 迈蒙尼德、`plotinus` 普罗提诺、`sextus` 塞克斯都·恩披里柯、`cicero` 西塞罗 | ⏳ 待开始 | — |
+| **Batch 16** | 罗马斯多葛与雅典智者/苏格拉底：`seneca` 塞涅卡、`marcus-aurelius` 马可·奥勒留、`zeno-citium` 基提翁的芝诺、`socrates` 苏格拉底、`protagoras` 普罗泰戈拉 | ⏳ 待开始 | — |
+| **Batch 17** | 埃利亚存在论与前苏格拉底上：`parmenides` 巴门尼德、`zeno-elea` 埃利亚的芝诺、`heraclitus` 赫拉克利特、`democritus` 德谟克利特、`pythagoras` 毕达哥拉斯 | ⏳ 待开始 | — |
+| **Batch 18** | 前苏格拉底自然哲学收官：`thales` 泰勒斯、`anaximander` 阿那克西曼德、`anaxagoras` 阿那克萨戈拉、`empedocles` 恩培多克勒 | ⏳ 待开始 | 4 人收官，102 位哲学家全员完成深度精读 |
 
 ---
 

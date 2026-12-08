@@ -11,66 +11,525 @@
   "dates": "1842–1910",
   "era": "nineteenth",
   "domain": "epistemology",
-  "maturity": "catalog",
-  "summary": "美国实用主义最具感召力的传播者与现代心理学之父。詹姆斯提出著名的“意识流”概念，把实用主义从意义准则拓展为动态的真理观（真理是在经验中被“兑现/证实”的事件），并以“彻底经验论”捍卫多元开放宇宙与个体宗教经验价值。",
+  "maturity": "deep",
+  "summary": "美国现代心理学之父、经典实用主义最具感召力的代言人与“彻底经验论”创立者。他在《心理学原理》中以“意识流”、习惯可塑性与身心情绪理论重塑现代心灵观；在《相信的意志》中为证据未决处的人生信念辩护；在《实用主义》中把皮尔士的意义方法拓展为在经验中不断被“兑现/证实”的动态真理观；晚年借“纯粹经验”与多元开放宇宙融通心物二元裂痕。",
+  "scopeNote": "威廉·詹姆斯早年习画与学医（哈佛医学院毕业），在 1870 年前后经历严重抑郁与自由意志危机后，受法国哲学家勒努维耶启发走出决定论阴影，由生理学、实验心理学逐步步入哲学与宗教研究。其学术演进大致分三阶段：1878–1890 年历时十二年写成两卷本《心理学原理》，奠定功能主义心理学；1896–1902 年聚焦信念伦理与宗教心理学，出版《相信的意志》（1897）与爱丁堡吉福德讲演《宗教经验之种种》（1902）；1904–1910 年进入纯哲学成熟期，一方面以《实用主义》（1907）与《真理的意义》（1909）系统阐发并回应学界批评，另一方面自 1904 年发表《意识存在吗？》等系列论文构建“彻底经验论”与《多元的宇宙》（1909），相关论文于逝后由拉尔夫·巴顿·佩里编为遗著《彻底经验论论文集》（1912）。",
   "source": "https://plato.stanford.edu/entries/james/",
+  "additionalSources": [
+    {
+      "label": "SEP · Pragmatism",
+      "url": "https://plato.stanford.edu/entries/pragmatism/"
+    },
+    {
+      "label": "SEP · Pragmatic Arguments and Belief in God",
+      "url": "https://plato.stanford.edu/entries/pragmatic-belief-god/"
+    },
+    {
+      "label": "SEP · Neutral Monism",
+      "url": "https://plato.stanford.edu/entries/neutral-monism/"
+    }
+  ],
+  "corpus": {
+    "note": "英文权威学术全集为哈佛大学出版社 19 卷本《威廉·詹姆斯著作集》（The Works of William James, Frederick H. Burkhardt / Fredson Bowers / Ignas K. Skrupskelis 主编，1975–1988），涵括《心理学原理》（3 卷）、《相信的意志》、《宗教经验之种种》、《实用主义》、《真理的意义》、《多元的宇宙》及《彻底经验论论文集》全部定本与手稿校勘；通信集另见弗吉尼亚大学出版社 12 卷本《威廉·詹姆斯书信集》（1992–2004）。约克大学心理学经典库（psychclassics.yorku.ca）与布鲁克大学米德计划（brocku.ca）提供《心理学原理》与《实用主义》公版英文本；中文通行唐钺、陈羽纶、孙瑞禾、庞景仁、刘华初等译本。",
+    "references": [
+      {
+        "label": "SEP · William James 主条目",
+        "url": "https://plato.stanford.edu/entries/james/"
+      },
+      {
+        "label": "Classics in the History of Psychology · The Principles of Psychology (1890)",
+        "url": "https://psychclassics.yorku.ca/James/Principles/index.htm"
+      },
+      {
+        "label": "Brock University Mead Project · Pragmatism (1907)",
+        "url": "https://brocku.ca/MeadProject/James/James_1907/James_1907_toc.html"
+      }
+    ]
+  },
   "keywords": [
     "意识流",
-    "实用主义真理观",
+    "习惯",
     "相信的意志",
-    "彻底经验论"
+    "实用主义真理观",
+    "彻底经验论",
+    "纯粹经验",
+    "多元宇宙"
+  ],
+  "featuredWorkTitles": [
+    "心理学原理",
+    "相信的意志",
+    "实用主义",
+    "彻底经验论论文集"
   ],
   "themes": [
     {
+      "id": "james:theme:stream-will-to-believe",
+      "title": "意识流、习惯可塑性与相信的意志",
+      "guide": "针对英国联想主义把意识肢解为静态感觉原子与决定论抹杀人类能动性的双弊，詹姆斯在《心理学原理》中刻画奔流不息、具有选择性注意与边缘晕圈的“意识流”，并揭示习惯与身体反应对自我和情绪的塑造；进而在《相信的意志》中论证，面对鲜活、被迫且重大的无定论人生抉择，人有正当权利依激情先作信任承诺。",
+      "workIds": [
+        "james:work:principles-psychology",
+        "james:work:will-to-believe"
+      ]
+    },
+    {
       "id": "james:theme:pragmatic-truth",
-      "title": "实用主义真理观与多元宇宙",
-      "guide": "真理不是静态摹本，而是能够带领我们顺畅衔接经验、在实践中被不断兑现与证实的活观念；借此调和“硬心肠”经验派与“软心肠”理性派的分裂。",
+      "title": "实用主义方法、真理兑现与向善论",
+      "guide": "詹姆斯接过皮尔士准则并将其发扬为调和“硬心肠”经验派与“软心肠”理性派的哲学方法：任何概念和形而上学争执都须追问其在具体经验中的“兑现价值”（cash-value）。真理不是意识对静止客体的死板临摹，而是观念在引导行动、衔接新旧经验过程中不断被“证实”的动态事件；宇宙由此成为尚未封顶、待人参与改塑的开放向善世界。",
       "workIds": [
         "james:work:pragmatism"
       ]
     },
     {
-      "id": "james:theme:stream-will-to-believe",
-      "title": "意识流、彻底经验论与相信的意志",
-      "guide": "打破原子化感觉拼盘观，揭示意识如奔流不息的河水；并论证在攸关人生、迫切且理性证据未决的重大抉择中，人有正当权利依热情先作出信任选择。",
+      "id": "james:theme:radical-empiricism",
+      "title": "彻底经验论、纯粹经验与中立一元论",
+      "guide": "晚年詹姆斯直面近代哲学最顽固的心物二元僵局，断言作为独立实体或透明容器的“意识”根本不存在。世界最原初的质料既非纯物质亦非纯精神，而是前主客分化的“纯粹经验”；同一片经验放进个人传记序列即成“观念”，放进物理因果序列即成“外物”。更关键的是，连结与过渡关系本身就和事物一样被直接经验到，彻底超越休谟式碎片经验论。",
       "workIds": [
-        "james:work:principles-psychology",
-        "james:work:will-to-believe"
+        "james:work:radical-empiricism",
+        "james:work:principles-psychology"
+      ]
+    },
+    {
+      "id": "james:theme:religious-pluralism",
+      "title": "宗教经验心理学与多元开放宇宙",
+      "guide": "詹姆斯摒弃教条神学与冷漠的还原唯物论，主张按“由其果实而非根源”的实用标准考察个人内在的宗教体验——从健康心灵的乐观到病态灵魂的绝望、皈依与神秘体验。他捍卫非全能、非铁板一块的多元宇宙构想，认为个体道德勇气与宗教信任能切实改变一个仍在生成中的世界。",
+      "workIds": [
+        "james:work:varieties-religious",
+        "james:work:will-to-believe",
+        "james:work:pragmatism"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "james:theme:stream-will-to-believe",
+      "to": "james:theme:pragmatic-truth",
+      "label": "功能延伸",
+      "note": "《心理学原理》把意识刻画为服务于有机体生存选择的目的性工具，《实用主义》顺势将这一生物功能主义视角推进为动态真理观。"
+    },
+    {
+      "from": "james:theme:stream-will-to-believe",
+      "to": "james:theme:radical-empiricism",
+      "label": "本体深化",
+      "note": "意识流的连续过渡体验（“晕圈”与“过渡部分”）在晚年彻底摆脱了心物二元预设，升华为连结关系直接可感的“纯粹经验”本体论。"
+    },
+    {
+      "from": "james:theme:pragmatic-truth",
+      "to": "james:theme:religious-pluralism",
+      "label": "价值展开",
+      "note": "依实践果实与经验敞开性衡量信仰，使詹姆斯得以拒绝铁板一块的一元绝对主义，捍卫多元宇宙与个体宗教经验的鲜活价值。"
+    },
+    {
+      "from": "james:theme:radical-empiricism",
+      "to": "james:theme:pragmatic-truth",
+      "label": "互为表里",
+      "note": "詹姆斯虽在序言声称实用主义与彻底经验论在逻辑上彼此独立，但“观念经由连续经验过渡引向对象”的真理证实机制正以彻底经验论的关系连续性为根基。"
+    }
+  ],
   "works": [
     {
       "id": "james:work:principles-psychology",
       "title": "心理学原理",
-      "aliases": [],
+      "aliases": [
+        "The Principles of Psychology"
+      ],
       "year": "1890",
-      "maturity": "guided",
-      "description": "现代心理学与心灵哲学双料巨著，提出著名的“意识流”、习惯塑造与情绪生理反应理论。",
+      "maturity": "deep",
+      "description": "横跨现代心理学与心灵哲学的里程碑巨著（两卷、28 章、逾千页）。詹姆斯熔实验神经生理学、达尔文进化视角与细腻第一人称现象描述于一炉，提出“意识流”“习惯作为社会飞轮”“经验自我分层”以及“詹姆斯—兰格情绪理论”，深刻启迪了胡塞尔现象学、杜威工具主义与维特根斯坦后期心灵哲学。",
+      "edition": "两卷本共 28 章（New York: Henry Holt, 1890）；哈佛全集本（1981）第 8–10 卷；中译唐钺、田平译本",
       "source": "https://psychclassics.yorku.ca/James/Principles/prin9.htm",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://psychclassics.yorku.ca/James/Principles/index.htm",
+      "readingNote": {
+        "title": "全书导读：为何一部 1890 年的心理学教科书能同时震撼胡塞尔、杜威与维特根斯坦？",
+        "summary": "詹姆斯虽自称暂守自然科学的“心物平行二元假设”，其敏锐的意识描述却彻底炸毁了近代经验论的“心理原子拼接图景”，催生了现象学视域与实用主义功能观。",
+        "location": "The Principles of Psychology, Vols. I–II, Chs. 4, 9, 10, 25（1890）",
+        "closeReading": "这部逾千页巨著写得如文学大师散文般鲜活，切忌把它当成过时的老旧实验室报告来读。其核心哲学突破集中在三条主线：1）**功能主义目的论**：心灵不是被动反射镜，而是进化中为有机体在纷繁世界里筛选目标的能动器官（杜威自述正是这一点将他从黑格尔绝对论彻底拉向实验主义）；2）**第 9 章《思想之流》的准现象学分析**：詹姆斯发现意识里充斥着“实体停驻部分”与“飞跃过渡部分”（如“而且”“如果”“但是”的感觉），每个焦点念头四周都环绕着模糊而指引方向的“晕圈（fringe）”，胡塞尔读后大受震动并由此发展出“视域（Horizont）”理论；3）**具身化与习惯**：第 4 章论习惯与第 25 章论情绪将精神品格与情感体验牢牢锚定在神经通路与身体反应之上。",
+        "sources": [
+          {
+            "label": "SEP · William James §2",
+            "url": "https://plato.stanford.edu/entries/james/"
+          },
+          {
+            "label": "Classics in the History of Psychology · Principles",
+            "url": "https://psychclassics.yorku.ca/James/Principles/index.htm"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "james:work:principles-psychology:sec:habit",
+          "kind": "chapter",
+          "name": "第 4 章·习惯：神经可塑性与“社会的巨大飞轮”",
+          "title": "《心理学原理》第 4 章·习惯：神经可塑性与“社会的巨大飞轮”",
+          "location": "卷一第 4 章《习惯》（1890, I:104–127）",
+          "text": "詹姆斯从物理与神经组织的**可塑性**（plasticity）入手解释习惯：反复通过的电流或水流会在河床冲刷出固定沟槽，神经中枢同样因重复行为而降低阻力，将原本费力的有意识动作自动化，从而解放高级注意去应对新挑战。由此，习惯构成了**“社会的巨大飞轮，最宝贵的保守力量”**——它既维系阶级秩序与日常稳定，又是个人伦理品格雕塑的决定性杠杆：每一个细微的善举或放纵都在神经纤维中刻下不可磨灭的账目，青年时期立定习惯堪称一生自由与德性的现实基石。",
+          "editorialPassage": true,
+          "reference": "https://psychclassics.yorku.ca/James/Principles/prin4.htm",
+          "readingNote": {
+            "title": "精读要点：从神经生理可塑性到亚里士多德式“习惯伦理学”的现代复兴",
+            "summary": "詹姆斯不把伦理教诲悬在抽象意志上，而是告诫读者：若不借具体行动迅速兑现每一次道德冲动，情感就会在空转中麻木萎缩。",
+            "location": "Vol. I, Ch. 4（“习惯的伦理推论”与四条实践格言，I:120–127）",
+            "closeReading": "本章后半段的伦理格言历来广为传诵，却绝非廉价励志鸡汤，而是严密神经可塑性分析的逻辑落点：1）**“让神经系统成为我们的盟友而非敌人”**：如果每件琐事（起床、专注、克制）都要靠临场道德意志硬撑，人很快就会心力交瘁；唯有把有益选择沉淀为自动习惯，高级理智才能腾出空间从事创造与重大决断；2）**“绝不放任一次空洞的情感激动而不付诸实际行动”**（I:125）：詹姆斯讽刺那些在音乐厅里为虚构悲剧涕泪横流、出门却对冻馁乞丐视若无睹的“俄国贵妇”，指出缺乏行动出口的情绪只会腐蚀意志纤维——这一洞见深刻影响了杜威《人性与行为》把习惯视作道德生活核心的进路。",
+            "sources": [
+              {
+                "label": "Classics in the History of Psychology · Ch. 4 Habit",
+                "url": "https://psychclassics.yorku.ca/James/Principles/prin4.htm"
+              },
+              {
+                "label": "SEP · William James §2",
+                "url": "https://plato.stanford.edu/entries/james/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "james:work:principles-psychology:sec:stream-of-thought",
+          "kind": "chapter",
+          "name": "第 9 章·思想之流：连续性、选择性注意与边缘晕圈",
+          "title": "《心理学原理》第 9 章·思想之流：连续性、选择性注意与边缘晕圈",
+          "location": "卷一第 9 章《思想之流》（1890, I:224–290）",
+          "text": "詹姆斯以犀利反讽戳破传统经验论的“心理学家谬误”：我们体验到的意识从来不是像积木或火车车厢那样一节节拼凑起来的“简单观念”，而是一条奔涌不息的**思想之流（stream of thought / 意识流）**。他归纳出意识流的五大特征：① 每一种思想都趋向归属于某个**个人意识**；② 意识处于**永不停歇的变化**中（人不可能两次拥有完全同一的感觉状态）；③ 在个人意识内部是**感知上连续的**（即便睡眠中断，醒来时过去自我仍自带温暖亲切感）；④ 意识总与独立于自身的**对象**打交道；⑤ 意识永远依据兴趣在杂多刺激中**主动选择**、聚焦与舍弃。正如小鸟飞翔由“栖息停顿”与“振翅飞跃”交替构成，意识流中同样充满被语言忽视的**过渡感与边缘晕圈（fringe）**。",
+          "editorialPassage": true,
+          "reference": "https://psychclassics.yorku.ca/James/Principles/prin9.htm",
+          "readingNote": {
+            "title": "精读要点：从“过渡感觉（of/and/if）”到胡塞尔现象学视域与维特根斯坦的反复引述",
+            "summary": "詹姆斯指出，我们不仅感觉得到“红”与“桌”，同样真切地体验着“但是感”“如果感”以及舌尖呼之欲出的“空缺感”——这正是彻底经验论的胚胎。",
+            "location": "Vol. I, Ch. 9（五大特征、实体与过渡部分、晕圈 I:239–258）",
+            "closeReading": "精读第 9 章要抓住三处足以震动整个 20 世纪哲学的核心洞见：1）**“舌尖现象”（tip-of-the-tongue, I:251）**：忘记某人名字时，意识里的空缺绝非一片空白，而是一个极其具体、能立刻排斥错误名字的“活生生的空白轮廓”——这雄辩证明了非具象的“边缘晕圈”与意向倾向的实在性；2）**“如果感与但是感”（I:245–246）**：传统经验论只认名词对应的感觉图像，不得不把关系交给康德先验范畴去缝合；詹姆斯大声宣告：“我们应当像说蓝色感、冷感一样，理直气壮地说出‘而且感’‘如果感’‘但是感’和‘按感’！”这一步已为晚年《彻底经验论》埋下全部火种；3）**历史回响**：维特根斯坦《哲学研究》多次直接点名批判又对话詹姆斯此处关于“如果感”的论述，将其转化为“意义在于使用而非伴随体验”的经典交锋。",
+            "sources": [
+              {
+                "label": "Classics in the History of Psychology · Ch. 9 The Stream of Thought",
+                "url": "https://psychclassics.yorku.ca/James/Principles/prin9.htm"
+              },
+              {
+                "label": "SEP · William James §2",
+                "url": "https://plato.stanford.edu/entries/james/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "james:work:principles-psychology:sec:emotions-self",
+          "kind": "chapter",
+          "name": "第 10、25 章·经验自我分层与詹姆斯—兰格情绪理论",
+          "title": "《心理学原理》第 10、25 章·经验自我分层与詹姆斯—兰格情绪理论",
+          "location": "卷一第 10 章《自我意识》（I:291–401）与卷二第 25 章《情绪》（II:442–485）",
+          "text": "在第 10 章，詹姆斯把**自我**拆解为作为经验对象的**客我（Me）**——含物质自我（身体、衣物、家宅）、社会自我（他在多少人眼中就有多少个社会自我）与精神自我——以及作为当下统摄者的**主我（I）**；他大胆悬搁超验灵魂实体，提出“**当下的思想本身就是思考者**”，每一瞬思想像遗产继承人一样接管并占有前一瞬记忆。在第 25 章，他与丹麦生理学家兰格各自独立提出颠覆常识的**情绪生理理论**：并非“先看见熊、心里感到恐惧，再发抖逃跑”，而是“知觉到危险直接引发心跳加速、肌肉颤栗等身体变化，我们对这些**正在发生的身体变化的感受本身就是情绪**”——抽干一切心跳、屏息、泪水与肌肉紧张，剩下的不过是冷冰冰的纯理智判断。",
+          "editorialPassage": true,
+          "reference": "https://psychclassics.yorku.ca/James/Principles/prin25.htm",
+          "readingNote": {
+            "title": "精读要点：从“因为流泪所以悲伤”看现代具身认知科学，以及“主我/客我”如何启迪米德",
+            "summary": "詹姆斯既把灵魂实体化为流动的“当下思绪继承链”，又把看似最精神化的情绪深深扎回身体内脏与自主神经反馈之中。",
+            "location": "Vol. I, Ch. 10 (I:291–305, 338–342) & Vol. II, Ch. 25 (II:449–453)",
+            "closeReading": "把第 10 章与第 25 章合读，可见詹姆斯对“具身主体性”的深刻把握：1）**反驳对詹姆斯—兰格理论的庸俗漫画化**：批评者常嘲笑说“难道我一边假笑一边心跳就能凭空感到开心吗？”其实詹姆斯强调的是复杂而精细的内脏与外周神经反馈模式（且明确将其限定在恐惧、愤怒、悲恸等“粗情绪”上，另为审美道德的“精微情绪”留有余地）；当代神经科学家安东尼奥·达马西奥的“躯体标记假说”正是对詹姆斯本章的直接致敬；2）**“多重社会自我”与符号互动论**：詹姆斯断言“一个人在多大程度上被不同的社会群体所承认，他就拥有多少个不同的社会自我”，这一名言直接喂养了库利“镜中我”与乔治·赫伯特·米德的“I / Me”社会自我理论。",
+            "sources": [
+              {
+                "label": "Classics in the History of Psychology · Ch. 25 The Emotions",
+                "url": "https://psychclassics.yorku.ca/James/Principles/prin25.htm"
+              },
+              {
+                "label": "SEP · William James §2",
+                "url": "https://plato.stanford.edu/entries/james/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "james:work:will-to-believe",
       "title": "相信的意志",
-      "aliases": [],
+      "aliases": [
+        "The Will to Believe",
+        "相信的意志及其他通俗哲学论文"
+      ],
       "year": "1897",
-      "maturity": "guided",
-      "description": "回应克利福德严格证据主义，论证在鲜活、被迫且重大的信仰与道德抉择面前采取先验信念的合理性。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "詹姆斯献给挚友皮尔士的通俗哲学论文集，核心同名篇（1896 年向耶鲁与布朗大学哲学俱乐部讲演）正面迎战英国数学家 W. K. 克利福德“在证据不足时相信任何事永远是错误的”这一严苛证据主义，精准界定在“活的、被迫的、重大的”真正选项面前，激情抉择介入信仰与道德的合法边界；全集并收《决定论的困境》《道德哲学家与道德生活》等名篇。",
+      "edition": "共 10 篇论文（New York: Longmans, Green, 1897）；哈佛全集本（1979）第 6 卷",
+      "source": "https://plato.stanford.edu/entries/pragmatic-belief-god/",
+      "catalog": "https://plato.stanford.edu/entries/james/",
+      "readingNote": {
+        "title": "全书导读：《相信的意志》绝不是“想信什么就瞎信什么”的盲信通行证",
+        "summary": "詹姆斯晚年屡次感叹自己书名起坏了——他真正要捍卫的不是“无视证据硬信的意志”，而是在证据必然沉默的人生关键抉择中“相信的合法权利”（The Right to Believe）。",
+        "location": "The Will to Believe and Other Essays in Popular Philosophy（1897），同名篇 §§I–X 及《决定论的困境》",
+        "closeReading": "本书常遭逻辑实证主义者与罗素讽刺为“一厢情愿的自我安慰”（wishful thinking），但只要细核原著就会发现詹姆斯设定了极其严格的适用门槛：1）只要科学实验或逻辑证据能够决断（例如实验室数据、历史事实），我们就必须听从客观证据、绝不允许偏好插手；2）唯有当一个选项同时满足**活的、被迫的、重大的**三大条件，且按其本质无法仅凭理智证据在当下决断（如宗教假设、根本道德承诺、乃至“你是否愿意先信任眼前这个陌生人”），此时“拒不表态、永远悬搁”本身就已是一种充满激情偏见的抉择（极度害怕上当胜过渴望获真）。理解这一限定，就能看出詹姆斯论辩的严密与克制。",
+        "sources": [
+          {
+            "label": "SEP · William James §3",
+            "url": "https://plato.stanford.edu/entries/james/"
+          },
+          {
+            "label": "SEP · Pragmatic Arguments and Belief in God §4",
+            "url": "https://plato.stanford.edu/entries/pragmatic-belief-god/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "james:work:will-to-believe:sec:genuine-option",
+          "kind": "chapter",
+          "name": "同名篇 §§I–IV·驳克利福德证据主义与“真正选项”三要件",
+          "title": "《相信的意志》同名篇 §§I–IV·驳克利福德证据主义与“真正选项”三要件",
+          "location": "The Will to Believe, §§I–IV（1897:1–11）",
+          "text": "英国数学家 W. K. 克利福德在《信仰的伦理》中立下铁律：“任何人在任何时候、任何地方，凭不充分证据相信任何事，都是错误的。”詹姆斯开篇先做严密概念切分，界定何为**真正选项（genuine option）**：它必须在两个假设之间同时满足三要件——① **活的（living）**：对抉择者而言两方都具有真实情感号召力（而非死去的古神话）；② **被迫的（forced）**：不存在“两不选择”的第三条退路（如“要么接纳这个真理，要么不接纳”）；③ **重大的（momentous）**：机会唯一、赌注极大且不可逆转（如加入北极探险而非决定是否带伞）。他借此点明，克利福德把一切信仰都当成可无限延期核查的船体安检，根本忽略了人类生活里充满不可悬搁的真正选项。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/pragmatic-belief-god/",
+          "readingNote": {
+            "title": "精读要点：从帕斯卡赌注到詹姆斯“真正选项”——既吸收其勇决，又纠正其功利算计",
+            "summary": "詹姆斯明确把“活假设”当成前提，指出帕斯卡赌注若面对毫无宗教感应的冷漠听众便纯属无效纸面算计，由此把问题转向认识论的两条独立戒律。",
+            "location": "The Will to Believe, §§II–IV & §VII（1897:5–11, 17–19）",
+            "closeReading": "精读此节可对照帕斯卡《思想录》与克利福德原文把握三层推进：1）**批判帕斯卡赌注的机械性（§II）**：詹姆斯说，如果某人对天主教弥撒与圣水毫无内心共鸣（“死假设”），再怎么算无限期望收益也催生不出真诚信仰，反而显得庸俗；2）**揭露克利福德准则隐藏的“激情偏好”（§VII）**：理智生活同时面对两条彼此独立甚至冲突的戒律——“追求真理”与“避免谬误”。克利福德把“避免受骗”奉为绝对最高戒律，宁可永远错失真相也绝不冒一丝上当风险；詹姆斯反唇相讥：这本身绝非纯冷静理性，而是一种极度胆怯的恐惧激情（好比将军下令“绝不许冒输仗风险”于是永远不准开战）；3）**立论边界**：只有当选项既真切重大又无法由理智裁决时，我们的激情本性才不仅合法，而且必然作出决断。",
+            "sources": [
+              {
+                "label": "SEP · Pragmatic Arguments and Belief in God §4",
+                "url": "https://plato.stanford.edu/entries/pragmatic-belief-god/"
+              },
+              {
+                "label": "SEP · William James §3",
+                "url": "https://plato.stanford.edu/entries/james/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "james:work:will-to-believe:sec:passional-decision",
+          "kind": "chapter",
+          "name": "同名篇 §§V–X 与《决定论的困境》·信念创造事实与反硬决定论",
+          "title": "《相信的意志》同名篇 §§V–X 与《决定论的困境》·信念创造事实与反硬决定论",
+          "location": "The Will to Believe, §§VIII–X（1897:19–31）与 The Dilemma of Determinism（1897:145–183）",
+          "text": "詹姆斯进一步提出最具杀伤力的论证：**在许多关乎人际信任、社会合作与道德勇气的领域里，对某一事实的预先相信恰恰是该事实得以实现的必要条件**。比如你能否赢得某人友谊，取决于你愿不愿意在尚无铁证前先迈出善意信任的一步；跳越山涧的登山者，信心本身就赋予他肌肉跃过深渊的力量。面对宗教与宇宙是否有道德意义这类被迫且重大的终极问题，冷眼旁观着“等证据凑齐再说”实质上已先一步选择了拒绝。而在同集《决定论的困境》中，他更借对谋杀与恶行的真实“懊悔（regret）”反驳铁板一块的硬决定论：若一切皆早已注定、绝无“本可另样”的真实可能（chance），宇宙便沦为冷酷的宿命牢笼或虚无悲观的深渊。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/james/",
+          "readingNote": {
+            "title": "精读要点：“信任创造事实”如何打通个体行动与开放宇宙的道德赌注？",
+            "summary": "詹姆斯将“悬崖一跃”与“友谊破冰”这类日常自证机制升华到宗教与自由意志哲学，为现代不确定世界里的道德担当提供辩护。",
+            "location": "The Will to Believe §§IX–X (1897:22–31) & Dilemma of Determinism (1897:158–175)",
+            "closeReading": "细读这两篇呼应之作，能体会詹姆斯哲学最动人的生命底色：1）**两类特殊案例的精细区别**：在“跃过山涧”或“赢得友谊”中，相信本身直接参与制造了未来的经验事实；而在“宗教假设”（宇宙深处是否存在永恒良善的呼应）上，我们的相信虽不能凭空造出上帝，却决定我们能否进入与该“你”（Thou）相遇的敞开姿态——若一味以怀疑筑墙，即使对方真的存在，我们也永远错过了相逢的可能；2）**《决定论的困境》里的两难**：面对惨绝人寰的布罗克顿谋杀案，若硬决定论为真，宇宙从创世之初就必然产下这场惨剧，于是我们连真诚地说一句“这事本不该发生”都成了荒谬——要么堕入悲观主义（整个必然宇宙本身是坏的），要么堕入冷血的主观主义（为给必然宇宙开脱，把恶当成欣赏悲剧的浪漫佐料）。唯有承认宇宙存在真实未定性与自由选择，道德懊悔与向善努力才有意义。",
+            "sources": [
+              {
+                "label": "SEP · William James §3 & §6",
+                "url": "https://plato.stanford.edu/entries/james/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "james:work:pragmatism",
       "title": "实用主义",
-      "aliases": [],
+      "aliases": [
+        "Pragmatism",
+        "Pragmatism: A New Name for Some Old Ways of Thinking",
+        "实用主义：一些旧思维方式的新名称"
+      ],
       "year": "1907",
-      "maturity": "guided",
-      "description": "八场经典公开演讲，以明快迷人的文笔系统阐述实用主义方法、真理的兑现价值与开放多元世界观。",
+      "maturity": "deep",
+      "description": "詹姆斯于 1906–1907 年在波士顿洛厄尔研究所与哥伦比亚大学发表的八场经典公开演讲，以极富感染力的修辞把实用主义推向世界舞台。全书将实用主义界定为既是消解无休形而上学争执的方法，又是把真理刻画为“在经验中被兑现与证实的动态过程”的真理理论，并由此展开对一与多、常识、人本论与向善开放宇宙的宏阔阐发。",
+      "edition": "共 8 讲（New York: Longmans, Green, 1907）；哈佛全集本（1975）第 1 卷；中译陈羽纶、孙瑞禾译本（商务印书馆）",
       "source": "https://brocku.ca/MeadProject/James/James_1907/James_1907_02.html",
-      "readingNote": null,
+      "catalog": "https://brocku.ca/MeadProject/James/James_1907/James_1907_toc.html",
+      "readingNote": {
+        "title": "全书导读：一部被误解最深的经典——“兑现价值（cash-value）”究竟是不是商业铜臭味？",
+        "summary": "詹姆斯用通俗明快的演讲语言与“旅馆走廊”“兑现价值”等比喻向大众传播实用主义，却也因此引来罗素、摩尔乃至挚友皮尔士的猛烈批评，促使他两年后再著《真理的意义》详加澄清。",
+        "location": "Pragmatism, Lectures I–VIII（1907）",
+        "closeReading": "阅读《实用主义》八讲，最核心的线索是把握詹姆斯把实用主义一分为二的“双重身份”：1）作为**哲学方法**（第 1–2 讲），它像意大利实用主义者帕皮尼形容的“大旅馆走廊”——通往无神论、有神论、实证论、观念论各间客房的人都要经过这条走廊，共同把各自宏大词藻拉回具体经验差异来检验；2）作为**真理理论**（第 6 讲），詹姆斯不再像皮尔士那样把真理留在无限遥远的共同体终局，而是追问“一个观念在我们的具体生活流里成为真、被证实到底发生了什么”。切记结合《真理的意义》（1909）避开庸俗误读：詹姆斯反复申明，真理必须同时受**既定感官事实**与**既有真信念体系**双重硬约束，绝不等于“让我开心就是真”。",
+        "sources": [
+          {
+            "label": "Brock University · Pragmatism 全文",
+            "url": "https://brocku.ca/MeadProject/James/James_1907/James_1907_toc.html"
+          },
+          {
+            "label": "SEP · Pragmatism §2.4",
+            "url": "https://plato.stanford.edu/entries/pragmatism/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "james:work:pragmatism:sec:temperament-method",
+          "kind": "chapter",
+          "name": "第 1–2 讲·硬心肠与软心肠气质、松鼠绕树谜题与实用主义方法",
+          "title": "《实用主义》第 1–2 讲·硬心肠与软心肠气质、松鼠绕树谜题与实用主义方法",
+          "location": "Lecture I《当代哲学的困境》& Lecture II《实用主义意味着什么》（1907:3–81）",
+          "text": "第 1 讲把整部哲学史的争执归结为两种气质的拉锯：**软心肠（tender-minded）**理性派崇尚原则、唯心、自由意志、乐观与宗教一元论，却悬浮于半空；**硬心肠（tough-minded）**经验派崇尚事实、唯物、决定论、悲观与多元论，却冷酷无情。第 2 讲随后用一个著名的露营趣闻引入**实用主义方法**：一群人争得面红耳赤——猎人绕着树干追松鼠，松鼠始终把树干挡在自己和猎人之间，猎人究竟有没有“绕着松鼠走一圈”？詹姆斯指出，只需分辨“绕圈”在具体实践上的两种含义（按东南西北方位环绕 vs 绕到其前后左右四面），整场激烈争吵瞬间烟消云散。实用主义方法正是把目光从“第一性原理、抽象范畴、先验必然性”转向“**最后的事物、果实、后果与事实**”，追问每个词在经验之流里的**兑现价值**（cash-value）。",
+          "editorialPassage": true,
+          "reference": "https://brocku.ca/MeadProject/James/James_1907/James_1907_02.html",
+          "readingNote": {
+            "title": "精读要点：从松鼠绕树到“大旅馆走廊”——詹姆斯如何把皮尔士准则改造成调解哲学两极的利器？",
+            "summary": "在追认皮尔士 1878 年首创之功的同时，詹姆斯悄然把准则从“科学概念的一般实验条件”拓展到了形而上学与宗教观念的个体生活差异。",
+            "location": "Lecture I (1907:9–25) & Lecture II (1907:43–55)",
+            "closeReading": "细读第 2 讲须留意一处极为微妙的思想史位移：1）詹姆斯在讲演中热情礼赞 1878 年皮尔士《如何使我们的观念清晰》是实用主义发源地，并把准则改述为：“如果某一种学说而非另一种学说为真，会对任何人造成怎样的具体经验差异？倘若找不到丝毫实践差异，那么二者实质上意味着同一件事，一切争论都是空谈”；2）不过，皮尔士关注的是普遍性的实验室操作规律（第三性），詹姆斯却紧接着在第 3 讲把这一检验用在了“唯物论 vs 有神论”之争上——即使两者对“过去已发生的事实”解释完全一样，但面向未来时，有神论许诺宇宙中永恒道德秩序不会随热寂彻底湮灭，从而赋予当下人生截然不同的希望与勇气。正是这种把“情感与道德后果”也算作实用差异的做法，引发了皮尔士 1905 年的改名分家。",
+            "sources": [
+              {
+                "label": "Brock University · Pragmatism Lecture II",
+                "url": "https://brocku.ca/MeadProject/James/James_1907/James_1907_02.html"
+              },
+              {
+                "label": "SEP · William James §4",
+                "url": "https://plato.stanford.edu/entries/james/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "james:work:pragmatism:sec:conception-of-truth",
+          "kind": "chapter",
+          "name": "第 6 讲·实用主义真理观：真理的兑现价值与证实事件",
+          "title": "《实用主义》第 6 讲·实用主义真理观：真理的兑现价值与证实事件",
+          "location": "Lecture VI《实用主义的真理观》（1907:197–236）",
+          "text": "第 6 讲是全书最具争议也最具原创性的篇章。詹姆斯并不否认“真理即观念与实在相符合”这一词典定义，但他追问：**“符合”（agreement）在具体经验里究竟意味着什么？** 绝不是脑子里挂着一幅静态复刻画（很多真观念如“电力”或“时钟内部构造”根本不靠临摹外貌而真）。实用主义给出了动态回答：**真观念就是我们能够同化、生效、确证并证实（verify）的观念**；真理不是静态附着在观念上的死属性，而是**发生在观念身上的事件**——观念由种种事件**变成真的（becomes true）、被证实过程造就为真**。正如纸币依靠背后的金库储备在金融网络中流通、无需每次交易都当场搬出金条一样，绝大多数真理靠“间接证实（信用体系）”运转，只要在必要时刻能顺畅引导我们直抵具体感官经验的“现金兑现”，它就在经验之流中起着真观念的引导作用。",
+          "editorialPassage": true,
+          "reference": "https://brocku.ca/MeadProject/James/James_1907/James_1907_06.html",
+          "readingNote": {
+            "title": "精读要点：正面拆解罗素对詹姆斯“有用即真”的著名反驳",
+            "summary": "詹姆斯说出“真只是我们在思维方式上合宜的东西”，招致罗素狠批其把“相信上帝对我有用”混同于“上帝存在”；但细读原文可见詹姆斯远比口号审慎。",
+            "location": "Lecture VI（1907:200–225，尤其“信用体系”比喻与“从长远和总体而言”限定）",
+            "closeReading": "精读第 6 讲必须把詹姆斯那句最招骂的名言放回完整语境里审视：“真只是我们在思维方式上合宜（expedient）的东西，正如正当只是我们在行为方式上合宜的东西——**在几乎一切方式上，从长远和总体而言（in the long run and on the whole）**，因为当前合宜于应付眼下经验的东西，未必同样合宜于应付未来的全部后续经验。”1）注意詹姆斯同时设下了严酷的双重“石磨”夹击（1907:211–215）：任何新真理一方面必须**不违背铁一般顽固的既定感官事实**，另一方面必须**以最小代价融贯于人类已积累的庞大旧真理库**；2）罗素在《哲学论文集》（1910）中仍尖锐反驳：即便加上“长远合宜”，知道“某命题有用”和知道“该命题为真”仍是两回事（因为判断“它是否真的有用”本身就预设了非实用意义的“真”）。这场交锋成为 20 世纪真理理论史的经典公案。",
+            "sources": [
+              {
+                "label": "Brock University · Pragmatism Lecture VI",
+                "url": "https://brocku.ca/MeadProject/James/James_1907/James_1907_06.html"
+              },
+              {
+                "label": "SEP · The Pragmatic Theory of Truth §2",
+                "url": "https://plato.stanford.edu/entries/truth-pragmatic/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "james:work:pragmatism:sec:pluralistic-meliorism",
+          "kind": "chapter",
+          "name": "第 4、7–8 讲·一与多、实用主义人本论与向善论开放宇宙",
+          "title": "《实用主义》第 4、7–8 讲·一与多、实用主义人本论与向善论开放宇宙",
+          "location": "Lecture IV《一与多》、Lecture VII《实用主义与人本论》、Lecture VIII《实用主义与宗教》（1907:127–161, 239–301）",
+          "text": "后半部演讲将实用主义升华成一幅大气磅礴的世界图景：在第 4 讲，詹姆斯拆解了一元论把世界封死成“铁板一块绝对整体（block universe）”的执念，主张宇宙在经验上呈现为**既部分联结又保留松散缝隙的多元世界**（各种事物经由不同网络局部相通，却无须由单一绝对精神从头到尾锁死）；在第 7 讲，他呼应席勒的**人本论**，提出“人的蛇迹遍布一切”，我们无法在彻底剥离人类兴趣、分类与视角的情况下谈论“纯然现成的世界”，正如一块大理石可以任雕塑家雕出不同塑像，人类认知同样参与塑形实在；第 8 讲据此在盲目乐观论（世界注定得救）与绝望悲观论（世界注定毁灭）之间立起**向善论（meliorism）**：世界的拯救既非必然亦非不可能，而是**有条件的可能**——端赖你我每一个具体行动者是否挺身加入这场真实的宇宙奋斗。",
+          "editorialPassage": true,
+          "reference": "https://brocku.ca/MeadProject/James/James_1907/James_1907_08.html",
+          "readingNote": {
+            "title": "精读要点：从“块状宇宙”批判到“向善论”——实用主义最深沉的民主与责任伦理",
+            "summary": "詹姆斯之所以敌视黑格尔式绝对一元论，不仅出于认识论理由，更因为“一切早已在永恒绝对中圆满解决”的哲学悄悄瓦解了现实世界反抗苦难的紧迫感。",
+            "location": "Lecture IV (1907:136–161), Lecture VII (242–260) & Lecture VIII (285–301)",
+            "closeReading": "第 8 讲结尾堪称英语哲学史上最富感染力的段落之一：詹姆斯设想上帝在创世前向你提出一个不包赢的真实冒险——这个世界充满真实危险与不确定性，你若不出力，某些善就真的会永久落空；你愿不愿意欣然加入这样一个“真刀真枪而非走过场”的世界？1）**反绝对论的道德动机**：在绝对唯心论（如布拉德雷与罗伊斯）看来，现世一切罪恶与苦难在永恒绝对视角下早已被和谐抵消；在詹姆斯看来，这不仅是对具体受苦者的冒犯，更令道德奋斗沦为“排练好的木偶戏”；2）**向善论（Meliorism）的思想史回响**：这种拒绝历史宿命论、坚持开放多元与人类实践参与的向善精神，随后成为杜威民主哲学与理查德·罗蒂新实用主义的共同血脉。",
+            "sources": [
+              {
+                "label": "Brock University · Pragmatism Lecture VIII",
+                "url": "https://brocku.ca/MeadProject/James/James_1907/James_1907_08.html"
+              },
+              {
+                "label": "SEP · William James §4 & §6",
+                "url": "https://plato.stanford.edu/entries/james/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "james:work:radical-empiricism",
+      "title": "彻底经验论论文集",
+      "aliases": [
+        "Essays in Radical Empiricism"
+      ],
+      "year": "1904–1905/1912",
+      "maturity": "deep",
+      "description": "詹姆斯晚年形而上学与认识论的巅峰之作，汇编了他 1904–1905 年间密集发表于《哲学、心理学与科学方法杂志》的《意识存在吗？》《纯粹经验的世界》等十二篇论文（逝后由学生拉尔夫·巴顿·佩里整理出版）。他在此提出震动分析哲学与现象学界的“纯粹经验”中立一元论，彻底取消作为实体的“意识”，并论证事物间的连结关系本身即是直接经验的实在成分。",
+      "attribution": "1904–1905 年期刊核心论文；1912 年由 Ralph Barton Perry 身后整理结集出版",
+      "edition": "共 12 篇论文（New York: Longmans, Green, 1912）；哈佛全集本（1976）第 3 卷；中译庞景仁译本（上海人民出版社）",
+      "source": "https://plato.stanford.edu/entries/neutral-monism/",
+      "catalog": "https://plato.stanford.edu/entries/james/",
+      "readingNote": {
+        "title": "全书导读：詹姆斯如何借“彻底经验论”同时超越笛卡尔二元论、休谟原子论与新黑格尔绝对论？",
+        "summary": "相比大众熟知的《实用主义》，学界普遍认为《彻底经验论论文集》代表了詹姆斯最具原创性与技术深度的哲学体系，直接激发了罗素《心的分析》与京都学派西田几多郎《善的研究》。",
+        "location": "Essays in Radical Empiricism, Essays I–II（1912:1–91）",
+        "closeReading": "全书围绕两条相辅相成的大纲展开：1）**方法论公设与事实陈述**：哲学辩论不得引入任何不可经验的超验实体（如灵魂、物自体、先验自我），但同时也绝不得把任何**直接被经验到的成分**排斥在外——休谟的旧经验论不够“彻底”，是因为它只承认孤立的感觉印象，把因果、连续、过渡等**连结关系**统统踢出了经验之外；2）**纯粹经验（Pure Experience）的中立一元论**：既取消独立于内容之外的“透明意识实体”，又拒绝把心灵粗暴还原为物理原子，而是把“当下的纯粹经验流”视作中立质料，依不同关系脉络功能性地分化出认识主体与外在客体。这一架构后来经由罗素《心的分析》（1921）深刻融入 20 世纪分析心灵哲学。",
+        "sources": [
+          {
+            "label": "SEP · William James §5 (Radical Empiricism)",
+            "url": "https://plato.stanford.edu/entries/james/"
+          },
+          {
+            "label": "SEP · Neutral Monism §3",
+            "url": "https://plato.stanford.edu/entries/neutral-monism/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "james:work:radical-empiricism:sec:does-consciousness-exist",
+          "kind": "chapter",
+          "name": "第 1 篇《意识存在吗？》·纯粹经验、功能语境与中立一元论",
+          "title": "《彻底经验论论文集》第 1 篇《意识存在吗？》·纯粹经验、功能语境与中立一元论",
+          "location": "Essay I: Does 'Consciousness' Exist?（1904/1912:1–38）",
+          "text": "詹姆斯开篇便投下震撼弹：二十年来他一直在怀疑“意识”的存在，如今终于时机成熟，公开宣告**作为独立实体（entity）的“意识”并不存在**——它不过是日渐淡去的“灵魂实体”留下的最后一缕幽灵薄雾；真正存在的只是**作为认识功能（function）的意识**。世界仅由一种原初质料构成，即**纯粹经验**（pure experience）。正如十字路口交叉点上的那块地皮同时属于两条街道，一间此刻被你看见的房间也同时出现在两个不同的语境系列中：放进这栋建筑的建造史与物理声光因果系列里，它是**物理客体（房间）**；放进你个人生平的记忆、情绪与联想系列里，它就是**心理观念（你对房间的知觉）**。心与物并非两种异质实体，而是同一份纯粹经验在不同关系脉络中扮演的双重角色。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/neutral-monism/",
+          "readingNote": {
+            "title": "精读要点：“油漆桶里的颜料”与“十字路口”——如何避免把中立一元论误读成贝克莱主观唯心论？",
+            "summary": "詹姆斯明确强调，纯粹经验在被分派进心/物语境之前既非主观心理的也非客观物理的，这正是他与贝克莱“存在即被感知”的本质分水岭。",
+            "location": "Essay I（油漆比喻 1912:9–10；房间与双脉络比喻 1912:12–15）",
+            "closeReading": "细读这篇里程碑短文须紧扣两个著名比喻：1）**“油漆桶里的颜料”（1912:9–10）**：同一桶油漆，在商店账本上被当成可买卖的商品，涂到画布上则成了画作的精神意象——油漆本身并未分裂出“物质油漆”与“精神油漆”两种本体；2）**“两个心灵如何共享同一房间”的追问**：若主客区分仅是经验系列的不同，那么两个人同时看同一张桌子时，怎么保证他们看的是同一张物理桌子？詹姆斯在后续论文《两个心灵如何能认识同一事物》中回答：两束个人经验流在“那张桌子”这一公共交叉节点上实际相交，正如两条河流汇过同一个河心岛。罗素最初在 1914 年曾严厉批驳詹姆斯此文，却在 1921 年《心的分析》中彻底折服并采纳了这一中立一元论框架。",
+            "sources": [
+              {
+                "label": "SEP · Neutral Monism §§2–3",
+                "url": "https://plato.stanford.edu/entries/neutral-monism/"
+              },
+              {
+                "label": "SEP · William James §5",
+                "url": "https://plato.stanford.edu/entries/james/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "james:work:radical-empiricism:sec:world-of-pure-experience",
+          "kind": "chapter",
+          "name": "第 2 篇《纯粹经验的世界》·连结关系的直接经验性与批休谟原子论",
+          "title": "《彻底经验论论文集》第 2 篇《纯粹经验的世界》·连结关系的直接经验性与批休谟原子论",
+          "location": "Essay II: A World of Pure Experience（1904/1912:39–91）",
+          "text": "詹姆斯正式亮出**彻底经验论**（radical empiricism）的宣言：若要成为真正彻底的经验论，既不能把任何未经直接经验的成分塞进体系，也**绝不能把任何已被直接经验到的成分逐出体系**；对于这样一种哲学，**把经验彼此连接起来的各种关系，其本身也必定是被经验到的关系，任何被经验到的关系都必须被承认为与体系中任何其他事物同等实在**。经典英国经验论（休谟、密尔）只看到“分离关系”，把世界拆成了互不粘连的感觉沙粒，才被迫逼出康德的先验统觉与黑格尔的绝对精神来强行充当“超验胶水”；而在彻底经验论看来，从念头迈向验证、从此刻滑向下一刻的**连续过渡与连结关系**就活生生流淌在经验自身之内，世界是自行粘连的镶嵌画，无需悬置在经验之外的绝对支座。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/james/",
+          "readingNote": {
+            "title": "精读要点：从“纪念厅”案例看彻底经验论如何用经验过渡彻底消解“主客鸿沟”",
+            "summary": "詹姆斯借“坐在书房里想着哈佛纪念厅，然后起身步行走到纪念厅面前”的寻常体验，将神秘莫测的“认识论超越指向”改写成了可亲历的经验连续路径。",
+            "location": "Essay II（彻底经验论定义 1912:42；纪念厅认知过渡案例 1912:54–67）",
+            "closeReading": "此文堪称把《心理学原理》第 9 章与《实用主义》第 6 讲贯通一气的拱顶石：1）**“镶嵌哲学”（Mosaic Philosophy, 1912:42, 86）**：传统唯心论像把马赛克粘在底板上那样，为杂多经验设想一个超验底板（绝对精神）；詹姆斯的彻底经验论则是一幅没有底层硬板的马赛克——每一片经验依靠彼此边缘直接体验到的过渡关系（相似、紧邻、延续、因果牵引）相互咬合；2）**“纪念厅”认识论分析（1912:54–56）**：我此刻头脑里的“纪念厅意象”究竟凭什么指向几百米外的实体大楼？不是凭某种跨时空的神秘心灵射线，而是凭一系列实际可走的中间经验环节——起身出门、穿行街巷、直至眼前亲见红砖高塔并产生“正是它！”的充实契合感。这种把“认识”还原为经验内部连续引导的洞见，构成了实用主义认识论最精湛的哲学内核。",
+            "sources": [
+              {
+                "label": "SEP · William James §5",
+                "url": "https://plato.stanford.edu/entries/james/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "james:work:varieties-religious",
+      "title": "宗教经验之种种",
+      "aliases": [
+        "The Varieties of Religious Experience"
+      ],
+      "year": "1902",
+      "maturity": "guided",
+      "description": "詹姆斯 1901–1902 年在爱丁堡大学发表的二十场吉福德讲演，宗教心理学与宗教哲学的永恒经典。全书绕开教会体制与神学教条，直探个体独处时与“神圣者”相遇的鲜活心理文献，区分“健康心灵的宗教”与“病态灵魂的皈依”，归纳神秘体验的不可言说性、真知性、瞬时性与被动性四大特征，并主张以道德实践果实而非医学起源评判宗教价值。",
+      "edition": "共 20 讲与后记（New York: Longmans, Green, 1902）；哈佛全集本（1985）第 15 卷；中译唐钺、尚新建译本",
+      "source": "https://plato.stanford.edu/entries/james/",
+      "catalog": "https://plato.stanford.edu/entries/james/",
+      "readingNote": {
+        "title": "全书导读：拒绝“医学唯物论”还原——为什么癫痫或忧郁的生理诱因丝毫不减损精神体验的真理价值？",
+        "summary": "詹姆斯开篇便批判用“圣保罗患癫痫、克尔凯郭尔或托尔斯泰患忧郁症”就一笔勾销其精神洞见的“医学唯物论”，确立“按果实而非按根源评判”的实用准则。",
+        "location": "The Varieties of Religious Experience, Lectures I, IV–X, XVI–XVII, XX（1902）",
+        "closeReading": "全书在宗教研究史上掀起双重范式转向：1）**区分“存在判断（起源）”与“价值判断（意义）”**：哪怕某位圣徒或天才的思想伴随神经亢奋，决定其价值的仍旧是它带来的直接明晰、理智融贯与慈悲勇气（“由其果实认出他们”）；2）**“一次诞生者”与“二次诞生者”**：健康心灵（如惠特曼）天然洋溢生命喜悦，而病态灵魂（如托尔斯泰、约翰·班扬）却直面深渊绝望、经由破碎与“皈依”获得更深邃的重生；3）**神秘主义四标志**（第 16–17 讲）：不可言喻、真知品质、转瞬即逝、被动领受——它们对亲历者具有无可抗拒的权威，但对未曾亲历者绝不构成强制义务，充分彰显詹姆斯既尊重超越体验又坚守多元宽容的哲学风度。",
+        "sources": [
+          {
+            "label": "SEP · William James §7 (Religion)",
+            "url": "https://plato.stanford.edu/entries/james/"
+          }
+        ]
+      },
       "sections": []
     }
   ]

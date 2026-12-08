@@ -11,20 +11,74 @@
   "dates": "1788–1860",
   "era": "nineteenth",
   "domain": "metaphysics",
-  "maturity": "catalog",
-  "summary": "近代唯意志论与哲学悲观主义的伟大旗手。叔本华创造性改写康德哲学，将不可知的“物自身”破译为盲目、永不满足的宇宙“生命意志”，揭示人生在匮乏痛苦与满足无聊之间摇摆的悲剧，并提出审美静观（尤其是音乐）与同情禁欲两条解脱之路，深刻影响了尼采、弗洛伊德与维特根斯坦。",
+  "maturity": "deep",
+  "summary": "近代非理性主义、唯意志论与哲学悲观主义的伟大旗手。叔本华自居康德唯一真正的继承人，严厉痛斥费希特、谢林与黑格尔的学院思辨；他在《充足理由律的四重根》重铸认识论之后，在主著《作为意志和表象的世界》中借身体内在经验揭开康德“物自身”的真相——盲目、永不满足的宇宙“生命意志”。他诊断人生在匮乏痛苦与满足无聊之间摇摆的悲剧，并提出无欲审美静观（尤以音乐为最高）与穿透“摩耶之幕”的同情及意志否定两条解脱之路，深刻震撼尼采、瓦格纳、弗洛伊德与维特根斯坦。",
+  "scopeNote": "与费希特、谢林历经多次体系大转向截然不同，叔本华早在 30 岁出版《作为意志和表象的世界》初版（1818 年底印行、扉页署 1819 年）时便已铸就一以贯之的“单一思想”，此后四十余年主要是不断充实经验科学、美学与伦理学的丰厚羽翼：1813 年博士论文《充足理由律的四重根》（1847 年大幅修订再版）；1841 年结集《伦理学的两个基本问题》（收录获挪威奖《论意志自由》与未获丹麦奖的《论道德的基础》）；1844 年推出《作为意志和表象的世界》第二版，增补篇幅超出一倍的详尽第二卷（共 50 章补论，1859 年三版定型）；1851 年出版格言随笔集《附录与补遗》（含风靡欧陆的《人生的智慧》），令其晚年享誉欧洲思想界。",
   "source": "https://plato.stanford.edu/entries/schopenhauer/",
+  "additionalSources": [
+    {
+      "label": "SEP · Schopenhauer's Aesthetics",
+      "url": "https://plato.stanford.edu/entries/schopenhauer-aesthetics/"
+    },
+    {
+      "label": "IEP · Arthur Schopenhauer",
+      "url": "https://iep.utm.edu/schopenh/"
+    },
+    {
+      "label": "SEP · Immanuel Kant",
+      "url": "https://plato.stanford.edu/entries/kant/"
+    }
+  ],
+  "corpus": {
+    "note": "德文标准学术全集为 Arthur Hübscher 校订的 7 卷本 Sämtliche Werke（Brockhaus, 第 4 版 1988）及 5 卷本手稿遗著（Der handschriftliche Nachlaß），另有 Ludger Lütkehaus 编订的 5 卷本 Werke in fünf Bänden（Haffmans/Diogenes，依最后定稿版排版）。英译最新学术权威为 Christopher Janaway 主编的剑桥版 The Cambridge Edition of the Works of Schopenhauer（Cambridge UP 2009–2018，含 Judith Norman / Alistair Welchman 译《作为意志和表象的世界》两卷），旧通行本为 E. F. J. Payne 译本（Dover）。中文通行石冲白译《作为意志和表象的世界》（商务印书馆）、韦启昌译《叔本华美学随笔》《伦理学的两个基本问题》及韦启昌/任立等译本。",
+    "references": [
+      {
+        "label": "SEP · Arthur Schopenhauer 主条目",
+        "url": "https://plato.stanford.edu/entries/schopenhauer/"
+      },
+      {
+        "label": "SEP · Schopenhauer's Aesthetics",
+        "url": "https://plato.stanford.edu/entries/schopenhauer-aesthetics/"
+      },
+      {
+        "label": "Project Gutenberg · On the Fourfold Root of the Principle of Sufficient Reason",
+        "url": "https://www.gutenberg.org/ebooks/50966"
+      },
+      {
+        "label": "Wikisource · The World as Will and Idea (Vol. 1)",
+        "url": "https://en.wikisource.org/wiki/The_World_as_Will_and_Idea/Volume_1"
+      }
+    ]
+  },
   "keywords": [
-    "意志与表象",
-    "生命痛苦",
+    "充足理由律",
+    "表象",
+    "生命意志",
+    "个体化原则",
     "审美静观",
-    "同情伦理"
+    "同情伦理",
+    "意志否定"
+  ],
+  "featuredWorkTitles": [
+    "作为意志和表象的世界",
+    "充足理由律的四重根",
+    "论道德的基础",
+    "附录与补遗"
   ],
   "themes": [
     {
+      "id": "schopenhauer:theme:fourfold-reason",
+      "title": "充足理由律与康德认识论重铸",
+      "guide": "叔本华精简康德繁复的十二范畴表，只保留时间、空间与因果性（并归总为充足理由律的四种形态：生成、认识、存在与行动），主张一切知觉都是知性瞬间由感官结果反推原因的直观建构；同时严厉区分因果与概念理由，清除把上帝或世界整体当成“第一因”的独断形而上学偷渡。",
+      "workIds": [
+        "schopenhauer:work:fourfold-root",
+        "schopenhauer:work:world-as-will"
+      ]
+    },
+    {
       "id": "schopenhauer:theme:world-will-representation",
       "title": "世界作为表象与盲目生命意志",
-      "guide": "一方面，“世界是我的表象”，受时空因果（充足理由律）支配；另一方面，透过身体内在冲动我们直接触及世界本质——永无休止、毫无终极目的的“意志”。",
+      "guide": "“世界是我的表象”揭示一切客观现象都受制于主客分裂与时空因果（个体化原则），宛如印度哲学所言的“摩耶之幕”；但人并非只是一颗带翅膀的天使头颅，我们通过身体内部无需因果中介的直接冲动与行动体验，破译出康德认为不可知的物自身本质——盲目、无目的、永不止息的单一宇宙“生命意志”。",
       "workIds": [
         "schopenhauer:work:world-as-will",
         "schopenhauer:work:fourfold-root"
@@ -32,35 +86,368 @@
     },
     {
       "id": "schopenhauer:theme:suffering-aesthetics-compassion",
-      "title": "痛苦诊断、音乐解脱与同情伦理",
-      "guide": "欲求即匮乏，满足即空虚；人唯有在纯粹无欲的审美静观（音乐直接摹写意志本身）中暂获宁静，或在穿透个体化幻象、与众生同苦的“同情”（Mitleid）与意志否定中走向根本解脱。",
+      "title": "痛苦诊断、艺术静观与意志否定",
+      "guide": "欲求根源于匮乏即痛苦，满足随即坠入空虚无聊，故人生犹如在痛苦与无聊之间摆动的钟摆。艺术审美带来短暂解脱：当主体挣脱利害欲求成为“纯粹无意志的认识主体”，便能在静观中直面永恒的柏拉图理念，而音乐更是跳过理念直接摹写意志本身；根本解脱则在于经由洞穿自我幻象的禁欲与“生命意志的否定”，彻底熄灭贪爱之火。",
       "workIds": [
+        "schopenhauer:work:world-as-will",
+        "schopenhauer:work:parerga-paralipomena"
+      ]
+    },
+    {
+      "id": "schopenhauer:theme:compassion-ethics",
+      "title": "反康德义务论与同情伦理奠基",
+      "guide": "批判康德“定言命令”本质上是披着理性外衣的神学诫命与隐蔽利己算计，叔本华坚持哲学伦理学只能解释而非颁布律令；他在利己主义、恶意与同情三种基本人类动机中，确立唯有直接分担他人苦痛的“同情”（Mitleid）具有真正道德价值，并从之推演出正义与仁爱两德，终极根基则在于洞见“汝即彼”（Tat tvam asi）的形而上学众生一体。",
+      "workIds": [
+        "schopenhauer:work:basis-of-morality",
         "schopenhauer:work:world-as-will"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "schopenhauer:theme:fourfold-reason",
+      "to": "schopenhauer:theme:world-will-representation",
+      "label": "表象破壁",
+      "note": "《四重根》将现象世界的全部必然规律归结为充足理由律；正因动机律揭示了从内部体验的意志行动，叔本华才得以在主著第二卷突破表象帷幕，直指世界内在的盲目意志。"
+    },
+    {
+      "from": "schopenhauer:theme:world-will-representation",
+      "to": "schopenhauer:theme:suffering-aesthetics-compassion",
+      "label": "悲剧诊治",
+      "note": "一旦世界本质被破译为无目的、永不满足的生命意志，生命本身的苦难便不再是偶然不幸而是本体必然，由此引出审美静观的暂歇与否定意志的终极解脱。"
+    },
+    {
+      "from": "schopenhauer:theme:world-will-representation",
+      "to": "schopenhauer:theme:compassion-ethics",
+      "label": "一元奠基",
+      "note": "现象层面的时空个体化制造了彼此吞噬的利己假象，而形而上学层面的单一意志则说明善人之所以能感同身受他者苦痛，正是穿透了你我壁垒、直觉到众生同源一体。"
+    },
+    {
+      "from": "schopenhauer:theme:compassion-ethics",
+      "to": "schopenhauer:theme:suffering-aesthetics-compassion",
+      "label": "从仁爱到寂灭",
+      "note": "在叔本华的伦理阶梯中，同情先引导人践行不害人（正义）与助人（仁爱），而当对众生普遍苦难的洞察深化到极致时，便从肯定他人转向彻底熄灭自身生命执着（禁欲解脱）。"
+    }
+  ],
   "works": [
     {
       "id": "schopenhauer:work:fourfold-root",
       "title": "充足理由律的四重根",
-      "aliases": [],
-      "year": "1813",
-      "maturity": "guided",
-      "description": "博士论文名作，清晰划分生成、认识、存在与行动四种充足理由律形态，为其主著奠定认识论基础。",
-      "source": "https://www.gutenberg.org/cache/epub/50966/pg50966-images.html",
-      "readingNote": null,
-      "sections": []
+      "aliases": [
+        "Ueber die vierfache Wurzel des Satzes vom zureichenden Grunde",
+        "论充足理由律的四重根"
+      ],
+      "year": "1813/1847",
+      "maturity": "deep",
+      "description": "叔本华 25 岁在耶拿大学提交的博士论文（1847 年大幅修订增补为第二版），被他本人视作阅读《作为意志和表象的世界》不可或缺的认识论入门。全书严密解剖“凡存在皆有其理由”这条西方哲学古老律令，揭露历代哲人混淆逻辑理由与物理原因的谬误，按人类表象对象的四大类别清晰划定生成、认识、存在与行动四重充足理由律。",
+      "edition": "八章共 §§1–52（1847 年修订第二版为定本）；Hübscher SW I；英译 David E. Cartwright et al. (Cambridge UP 2012) / Karl Hillebrand (Project Gutenberg)",
+      "source": "https://www.gutenberg.org/ebooks/50966",
+      "catalog": "https://plato.stanford.edu/entries/schopenhauer/",
+      "readingNote": {
+        "title": "全书导读：为什么要把“充足理由律”拆成四条互不相混的根？",
+        "summary": "叔本华指出，笛卡尔、斯宾诺莎与莱布尼茨之所以能用几行三段论就“证明”上帝存在，全靠偷偷把“概念推导的理由”和“物理生成的因果”混为一谈。",
+        "location": "Ueber die vierfache Wurzel, §§1–52（1847 第二版，Hübscher SW I）",
+        "closeReading": "全书以惊人的清晰度为叔本华的整个先验观念论奠基：1）**划清“理由”（Grund）与“原因”（Ursache）的界线**：在 §§5–15 历史梳理中，叔本华痛批斯宾诺莎的“自因”（causa sui）和本体论证明——物理原因只能连接时间中先后发生的状态变化，绝不能拿来推出超验实体存在；逻辑理由只连接判断真假，同样无权凭空造出外在事物。2）**四种表象对应四重根**：一切成为我们表象的对象不外乎四类——完整经验直观客体（因果律/生成）、抽象概念判断（逻辑理由/认识）、纯粹时空直观（数学结构/存在）、以及作为意愿主体的自我（动机律/行动）。3）**直通主著的暗门**：第四根“动机律”揭示动机其实就是“从内部看到的因果性”，这正是四年后他在《作为意志和表象的世界》第二卷解开物自身之谜的关键钥匙。",
+        "sources": [
+          {
+            "label": "SEP · Arthur Schopenhauer §2",
+            "url": "https://plato.stanford.edu/entries/schopenhauer/"
+          },
+          {
+            "label": "Project Gutenberg · On the Fourfold Root",
+            "url": "https://www.gutenberg.org/ebooks/50966"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "schopenhauer:work:fourfold-root:sec:becoming-causality",
+          "kind": "chapter",
+          "name": "第 1–4 章 §§1–25·生成的充足理由律与知性的因果直观",
+          "title": "《充足理由律的四重根》第 1–4 章 §§1–25·生成的充足理由律与知性的因果直观",
+          "location": "第 1–4 章 §§1–25（尤见 §§20–21 论知性的理智直观）",
+          "text": "叔本华先指出充足理由律并非独立于意识的宇宙法则，而是**一切客体呈现给主体时必然遵循的先天联结形式**（“没有无主体的客体，也没有无客体的主体”）。在第一类表象（完整经验实在客体）中，该律表现为**生成的充足理由律**（因果律）：任何物质状态的变化都必有先在状态作为其必然原因，而因果律绝不适用于作为整体的物质本身，故“宇宙第一因”纯属滥用范畴。在极具独创性的 §21 中，叔本华反驳康德把直观与知性截然二分，证明**全部感官知觉本身就是理智的（intellektual）**：视网膜上原本只有平面的、倒立的二维光点刺激，正是大脑（知性）瞬间无意识地运用因果律由果溯因，把感官刺激投射为三维立体、正立清晰的外在客体世界。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/50966",
+          "readingNote": {
+            "title": "精读要点：从“倒立的视网膜图像”看叔本华对康德先验感性论的神经生理改写",
+            "summary": "在赫尔姆霍茨“无意识推理”之前数十年，叔本华已经论证我们并非先“看见”外物再“思考”因果，而是知性运用因果律才让我们真正“看见”外物。",
+            "location": "第 4 章 §§20–21（1847 年修订版大幅扩充视觉心理学论证）",
+            "closeReading": "精读 §21 能看出叔本华融合康德先验论与近代生理学的独特风格：1）**知性与理性的严格分野**：在叔本华词典里，**知性**（Verstand）是人和高等动物共有的直接因果直观能力（猎犬听见脚步声立刻推知主人到来），完全不需要语言和概念；**理性**（Vernunft）才是人类独有的形成抽象概念与逻辑推演的能力。2）**驳斥“因果律是后天习惯”（反休谟）**：既然连形成最起码的立体空间知觉本身就预设了知性先天运用因果律（将视网膜微弱平面刺激转译为外部立体物体），那么休谟所谓“先反复看到两个现成客体相继出现，再习惯性联想到因果”就倒果为因了。3）**物质即“作用性”（Wirklichkeit）**：时空单独自立时是空洞的，唯有因果律把时间与空间焊合在一起，才构成可感知的实在物质世界。",
+            "sources": [
+              {
+                "label": "SEP · Arthur Schopenhauer §2",
+                "url": "https://plato.stanford.edu/entries/schopenhauer/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "schopenhauer:work:fourfold-root:sec:knowing-being-acting",
+          "kind": "chapter",
+          "name": "第 5–7 章 §§26–45·认识、存在与行动的三重根（动机律作为内在因果）",
+          "title": "《充足理由律的四重根》第 5–7 章 §§26–45·认识、存在与行动的三重根（动机律作为内在因果）",
+          "location": "第 5–7 章 §§26–45（认识律 §§29–33、存在律 §§35–39、动机律 §§41–44）",
+          "text": "第 5 章处理第二类表象（抽象概念），其法则为**认识的充足理由律**：一个判断若要表达真理，必须拥有充足的认识根据（逻辑推演、经验直观、先验时空或元逻辑思维律）；叔本华借此提醒，一切抽象概念不过是“表象的表象”，一旦脱离感性直观根基就会沦为经院空谈。第 6 章处理第三类表象（纯粹时间与空间直观），即**存在的充足理由律**（ratio essendi）：几何图形中角与边的相互规定、算术序列中数位的先后衔接，皆非物理因果而是时空位置间的必然结构决定。第 7 章迎来全书最具哲学深度的第四类对象——唯一仅由内感官直接把握的**意愿主体**，受**行动的充足理由律（动机律）**支配：人的每一次具体决断都在性格与动机结合下必然发生，然而不同于外在物理碰撞（原因）或植物反应（刺激），**动机是穿过意识表象而起作用的因果性**，即“从内部直接观看到的因果性”。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/50966",
+          "readingNote": {
+            "title": "精读要点：为什么说“动机律是从内部看到的因果性”是叔本华哲学的阿基米德支点？",
+            "summary": "外在自然界的因果链条对我们而言永远隔着一层神秘黑箱，唯独在自身动机引发行动的刹那，我们得以钻进黑箱内部偷窥驱动一切的真相。",
+            "location": "第 7 章 §§41–44（动机律与“奇迹中的奇迹”——认识主体与意愿主体的同一）",
+            "closeReading": "细读 §§41–44 可清晰把握《四重根》与《作为意志和表象的世界》的无缝接口：1）**因果性的三种阶梯**：在无机物界表现为物理**原因**（碰撞力与结果严格成比例）；在植物与动物生理层表现为**刺激**（微弱光照或药物即可激发剧烈反应）；在有意识的动物与人身上表现为**动机**（经过认知媒介表象的诱因）。2）**“奇迹中的奇迹”（§42）**：作为纯粹认识者的“我”无法把正在认识的自己当成客体来观察（正如眼睛看不见眼睛本身），却能在内感官中直接发现“正在意愿的我”与“正在认识的我”竟然是同一个“我”——叔本华将这种主客神秘合一称为“无条件的奇迹”。3）**为反击自由意志幻觉埋下伏笔**：每个具体行动在既定性格（esse）遭遇既定动机时都严格必然，因此行动层面没有“无理由的任意自由”，自由只属于超验的意志本体本身。",
+            "sources": [
+              {
+                "label": "SEP · Arthur Schopenhauer §2",
+                "url": "https://plato.stanford.edu/entries/schopenhauer/"
+              },
+              {
+                "label": "IEP · Arthur Schopenhauer",
+                "url": "https://iep.utm.edu/schopenh/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "schopenhauer:work:world-as-will",
       "title": "作为意志和表象的世界",
-      "aliases": [],
-      "year": "1818 / 1844",
-      "maturity": "guided",
-      "description": "文笔极其优美犀利的四卷体系巨著，融合康德认识论、柏拉图理念美学与印度奥义书/佛教解脱智慧。",
+      "aliases": [
+        "Die Welt als Wille und Vorstellung",
+        "意志和表象的世界"
+      ],
+      "year": "1818/1844",
+      "maturity": "deep",
+      "description": "19 世纪德语世界文笔最锋利优美的体系巨著（第一卷 1818/1819 年初版含四篇及附录《康德哲学批判》，1844 年二版增补 50 章第二卷补论）。叔本华以清晰的有机架构贯穿认识论、意志形而上学、艺术哲学（音乐至上）与悲观解脱伦理，将康德先验观念论、柏拉图理念论与印度奥义书及佛教智慧熔于一炉。",
+      "edition": "第一卷四篇 §§1–71 及附录《康德哲学批判》（1819/1844/1859），第二卷补论 50 章（1844/1859）；Hübscher SW II–III；中文通行石冲白译本（商务印书馆），英译 Judith Norman / Alistair Welchman / Christopher Janaway (Cambridge UP 2010/2018)",
       "source": "https://en.wikisource.org/wiki/The_World_as_Will_and_Idea/Volume_1",
-      "readingNote": null,
+      "catalog": "https://plato.stanford.edu/entries/schopenhauer/",
+      "readingNote": {
+        "title": "全书导读：如何把握叔本华宣称全书只传达“一个单一思想”的四重交响结构？",
+        "summary": "全书四卷不是线性堆砌，而是像四声部赋格一样，从认识论、形而上学、美学到伦理学层层翻转同一主题：世界在表象中分裂，在意志中合一，在静观中暂歇，在否定中解脱。",
+        "location": "Die Welt als Wille und Vorstellung, Band I §§1–71 & Anhang（Hübscher SW II）",
+        "closeReading": "读懂这部传世巨著须留意第一版序言中叔本华亲自给出的阅读铁律：1）**有机整体而非单向链条**：正如第一卷开头那句震动思想史的宣言“世界是我的表象”，必须直到第四卷才真正显露其惊人分量——从第一卷“受充足理由律捆绑的表象”过渡到第二卷“作为表象内核的盲目意志”，再由第三卷“挣脱利害的审美静观”跃升至第四卷“意志的自我认识与自我否定”，前后首尾呼应，建议读完第四卷后再回读第一卷。2）**东西方思想的首次深层哲学共振**：叔本华并非用东方名词做异国点缀，他敏锐发现康德的“现象 vs. 物自身”、柏拉图的“幻影 vs. 理念”与印度《奥义书》的“摩耶之幕（Māyā） vs. 梵我一体”指向了同一个存在论困境。3）**第二卷（1844 补论）的价值**：第二卷 50 章文风更为酣畅淋漓（如著名的《论死亡》《性爱的形而上学》《论音乐的形而上学》），是深化第一卷抽象论点的极佳对读材料。",
+        "sources": [
+          {
+            "label": "SEP · Arthur Schopenhauer §§1, 3–5",
+            "url": "https://plato.stanford.edu/entries/schopenhauer/"
+          },
+          {
+            "label": "Wikisource · The World as Will and Idea (Vol. 1)",
+            "url": "https://en.wikisource.org/wiki/The_World_as_Will_and_Idea/Volume_1"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "schopenhauer:work:world-as-will:sec:book1-representation-kant",
+          "kind": "chapter",
+          "name": "第一卷与附录·“世界是我的表象”、个体化原则与康德哲学批判",
+          "title": "《作为意志和表象的世界》第一卷与附录·“世界是我的表象”、个体化原则与康德哲学批判",
+          "location": "第一卷 §§1–16 及附录《康德哲学批判》（Hübscher SW II:3–110, 491–633）",
+          "text": "开篇第一句石破天惊：**“世界是我的表象”**——凡属我们能认知的一切太阳、大地与肉身，绝非脱离认知者独立自在的物，而是只相对于认识主体存在的客体，且无一不受时空与因果构成的**个体化原则**（principium individuationis）切割为彼此分离的纷繁殊相。在长篇附录《康德哲学批判》中，叔本华一方面高度礼赞康德最伟大的历史功绩——彻底区分了**现象**与**物自身**，并证明时空因果只是先验直观与知性形式；另一方面又毫不留情地指出康德体系的致命硬伤：康德先用因果律限定于现象之内，随后却偷偷把“物自身”当作刺激感官产生表象的**外在原因**，犯下了越界滥用因果律的自我矛盾；且康德繁琐的十二范畴表不过是对称强迫症的产物，全部知性功能其实只需唯一一条**因果律**即可涵括。",
+          "editorialPassage": true,
+          "reference": "https://en.wikisource.org/wiki/The_World_as_Will_and_Idea/Volume_1",
+          "readingNote": {
+            "title": "精读要点：叔本华对康德“既盛赞又痛拆”的双重手术",
+            "summary": "不同于费希特和黑格尔通过彻底废除物自身来拯救康德，叔本华保留了“物自身”的独立实在性，却彻底斩断了从现象靠因果推断物自身的旧路。",
+            "location": "第一卷 §§1–7 & Anhang《康德哲学批判》（SW II:491–545）",
+            "closeReading": "细读第一卷与附录能清晰看到叔本华与德国观念论三巨头（费希特、谢林、黑格尔）的根本分岔：1）**对唯物论与唯心论的双重超越（§7）**：叔本华指出，唯物论试图从客体（物质、大脑）推导出主体，却忘了“客体本身一出场就已经是主体眼中的表象”；费希特式主观观念论则企图从孤立主体推导出客体，同样违背了“主客同源互依、谁也不是谁的原因”这一先验铁律。2）**保留“表象”的经验实在性**：说世界是表象，绝不是说现实生活和梦境毫无区别（正如贝克莱常遭庸俗误解），现实与梦境的区别在于前者严格服从充足理由律构成无间断的连贯因果网。3）**为第二卷铺路**：既然单从外部表象世界沿着因果链条走永远只是绕圈子——就像绕着城堡外墙徒劳兜圈、画了一百张外墙素描却永远进不去城门——我们究竟如何才能窥见城堡内部（物自身）？答案就在第二卷的“身体密道”。",
+            "sources": [
+              {
+                "label": "SEP · Arthur Schopenhauer §3",
+                "url": "https://plato.stanford.edu/entries/schopenhauer/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "schopenhauer:work:world-as-will:sec:book2-body-will",
+          "kind": "chapter",
+          "name": "第二卷·身体双重经验与作为盲目生命意志的物自身",
+          "title": "《作为意志和表象的世界》第二卷·身体双重经验与作为盲目生命意志的物自身",
+          "location": "第二卷 §§17–29（核心论证见 §§18–23，Hübscher SW II:113–196）",
+          "text": "倘若认识主体只是一颗没有肉身的“带翅膀的天使头颅”，世界对我们而言就永远只是一幅平面幻灯片。然而，我们自身就扎根在世界之中，并以**两种截然不同的方式**同时经验着自己的**身体**（§18）：一方面，身体像桌子石头一样是空间中的外在表象客体；另一方面，每当我举起手臂、躲避剧痛或涌起渴望时，我无需任何因果推论便从内部**直接**经验到它就是**意志**（Wille）！叔本华由此指出：身体的运动不是意志活动所“引起的结果”，而是**同一个事件的两面**——意志的行动本身即身体的外在显现（“客体化”）。进而按类比推及整个宇宙（§§19–23）：从人类欲求、动物本能、植物向光生长，直到磁铁相吸与万有引力，万物表象之下奔涌着同一种无时间、无空间、无终极目的、盲目而永不止息的单一宇宙冲动——**生命意志**（Wille zum Leben）。",
+          "editorialPassage": true,
+          "reference": "https://en.wikisource.org/wiki/The_World_as_Will_and_Idea/Volume_1",
+          "readingNote": {
+            "title": "精读要点：从“盲目意志”到弗洛伊德无意识、尼采权力意志的现代思想大地震",
+            "summary": "叔本华一举颠覆了柏拉图以来两千年“理性统帅欲望”的西方核心信条：理性与大脑根本不是灵魂的国王，只是盲目意志为了觅食求生而长出的探路灯笼。",
+            "location": "第二卷 §§18–24 及第二卷补论第 18–19 章《论意志在自我意识中的优先性》",
+            "closeReading": "精读第二卷须辨清三处极易滑过的学术细节：1）**“意志”绝不等于日常所谓“经过深思熟虑的理性决定”**：叔本华借用“意志”命名物自身，特意选择最亲近人类内在体验的名称（denomintio a potiori），但反复强调宇宙意志本质上是**无认识的、盲目的冲动与渴求**——人甚至不是因为发现某物好才想要它，恰恰是因为盲目意志先想要它，理智才事后编造出“它很好”的理由。2）**“意志与物自身”在晚年补论中的审慎微调（第二卷第 18 章）**：由于内感官体验身体意志仍带有“时间先后”形式，晚年叔本华在 1844 年补论中诚实承认，严格来说我们所体验到的意志仍是物自身“摘掉除时间之外几乎所有面纱”后最直接的显现，而非彻底剥离一切认识条件的绝对未知物。3）**自然界的内在残酷性（§27）**：由于单一意志在个体化现象中分裂为无数相互竞食的生物与物种，生命意志本质上是“吞噬自身的饥饿意志”，这就彻底击碎了莱布尼茨“最好可能世界”与黑格尔“世界历史理性进步”的廉价乐观神话。",
+            "sources": [
+              {
+                "label": "SEP · Arthur Schopenhauer §3",
+                "url": "https://plato.stanford.edu/entries/schopenhauer/"
+              },
+              {
+                "label": "IEP · Arthur Schopenhauer",
+                "url": "https://iep.utm.edu/schopenh/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "schopenhauer:work:world-as-will:sec:book3-aesthetics-music",
+          "kind": "chapter",
+          "name": "第三卷·无欲审美静观、柏拉图理念与音乐的形而上学特权",
+          "title": "《作为意志和表象的世界》第三卷·无欲审美静观、柏拉图理念与音乐的形而上学特权",
+          "location": "第三卷 §§30–52（静观主体 §§34–38；音乐形而上学 §52，Hübscher SW II:199–316）",
+          "text": "平日里，我们的认识能力像奴隶一样拴在个人欲求与充足理由律的磨盘上，只关心事物“何时、何地、对我有什么利害”。但在**审美静观**的奇迹刹那（§34），认识突然挣脱意志的奴役，个人不再追问利害得失，而彻底遗忘自我与肉身忧虑，化作一面映照世界的清晰明镜——**“纯粹无意志、无痛苦、无时间的认识主体”**。此时呈现在眼前的不再是变动不居的单个凡物，而是意志在自然各阶梯上的永恒原型——**柏拉图理念**（Ideen）。叔本华据此将建筑、绘画、雕塑、悲剧诗按显现意志客体化的等级排成阶梯，并在压轴的 §52 赋予**音乐**至高无上的形而上学特权：其他一切艺术都在摹写理念（意志的间接影象），唯有音乐彻底越过理念与现象，**直接摹写意志本身**——低音和声对应无机重力，旋律的起伏、悬留与回归正是人类生命意志永无止境的渴望、受阻与暂得宽慰的直白声响。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/schopenhauer-aesthetics/",
+          "readingNote": {
+            "title": "精读要点：从“伊克西翁暂歇的火轮”到瓦格纳乐剧与尼采《悲剧的诞生》",
+            "summary": "审美静观让饱受欲望炙烤的人暂时跳出痛苦之轮，而 §52 对音乐的礼赞更直接重塑了整个 19 世纪欧洲的艺术观与悲剧哲学。",
+            "location": "§§34–38（审美静观与伊克西翁火轮喻 SW II:231）与 §52（音乐形而上学 SW II:302–316）",
+            "closeReading": "细读第三卷可把握三条影响深远的脉络：1）**对康德“无利害快感”的本体论升华**：康德在《判断力批判》中指出审美判断不带占有欲，叔本华进一步揭示，正因生命痛苦的根源正是永不满足的意志冲动，所以审美瞬间的“无意志状态”立刻让人感受到“伊克西翁的火轮骤然停转”（§38）般的宁静极乐——艺术绝非饭后消遣，而是苦难人生的“镇静剂”（Quietiv）。2）**悲剧作为语言艺术的巅峰（§51）**：真正伟大的悲剧不靠反派奸计或偶然横祸，而是展现善良而寻常的人物如何被彼此冲突的意志必然性碾碎，从而唤醒观者看破生命幻梦的“退让精神”（Resignation）。3）**直通尼采《悲剧的诞生》**：青年尼采几乎全盘借用第三卷的“个体化原则”与 §52 音乐直接表达意志本体之说，构造出“日神造型表象 vs. 酒神音乐意志”的双神对立，只是随后尼采彻底反叛了叔本华把悲剧导向“放弃生命”的悲观结论。",
+            "sources": [
+              {
+                "label": "SEP · Schopenhauer's Aesthetics",
+                "url": "https://plato.stanford.edu/entries/schopenhauer-aesthetics/"
+              },
+              {
+                "label": "SEP · Arthur Schopenhauer §4",
+                "url": "https://plato.stanford.edu/entries/schopenhauer/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "schopenhauer:work:world-as-will:sec:book4-suffering-denial",
+          "kind": "chapter",
+          "name": "第四卷·痛苦钟摆、穿透摩耶之幕与生命意志的否定",
+          "title": "《作为意志和表象的世界》第四卷·痛苦钟摆、穿透摩耶之幕与生命意志的否定",
+          "location": "第四卷 §§53–71（痛苦钟摆 §§56–59；摩耶之幕与同情 §§63–67；意志否定 §§68–71，Hübscher SW II:319–487）",
+          "text": "艺术静观只能带来转瞬即逝的喘息，真正的哲学终章必须直面人生苦难的根本出路。叔本华在 §§56–58 提出著名的**悲观主义诊断**：一切意愿皆源于匮乏（痛苦）；一旦欲望得逞，片刻快感旋即蒸发，剩下的只有空虚与**无聊**（Langeweile），因此“人生就像钟摆，在痛苦与无聊之间来回摆动”，快乐本质上是消极的（仅仅是痛苦的暂时解除），而痛苦才是积极实在的。被时空个体化幻象（**摩耶之幕**）蒙蔽的常人沉溺于弱肉强食的利己争夺，连行恶者在吞噬他者时其实也在噬咬同一宇宙意志的自身。唯有当人借深刻洞察或切肤大苦穿透摩耶之幕，先经由**同情**把他人之苦视如己苦，进而彻底看破一切现世欲求的虚幻，就会迎来唯一超越必然律的自由奇迹——**生命意志的自我否定**（Verneinung des Willens zum Leben）：并非源于厌世贪生之反面的自杀（自杀反而是因求美好生活不得而仍在肯定意志），而是像佛教涅槃与基督教圣徒那般彻底熄灭贪爱、进入不可言说的澄明寂静。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/schopenhauer/",
+          "readingNote": {
+            "title": "精读要点：为什么叔本华坚决反对“自杀”，却把“否定意志”称为终极解脱？",
+            "summary": "许多读者误以为悲观主义等于鼓吹自杀，其实叔本华在 §69 用极为冷峻的逻辑指出：自杀者恰恰是热爱生命执着最深的人，绝非真正的解脱。",
+            "location": "§§56–59（痛苦钟摆）、§69（论自杀）与 §§68, 71（意志否定与“无”）",
+            "closeReading": "精读第四卷尾声须辨清三处极富哲学张力的要害：1）**自杀不是否定意志，反而是对意志的极端肯定（§69）**：自杀者并不厌恶生命本身，他只是不甘心承受当下的苦境，企图通过毁灭个体表象来逃避痛苦，内心其实依然狂热渴求着顺遂享乐——因此自杀丝毫未能触动盲目意志的根基。2）**全书终句“在那些意志已然转向并否定自身的人眼中，我们这个如此实在的世界连同全部太阳与银河，不过是——无”（§71）**：叔本华特别借用康德“相对的无”（nihil privativum）强调，这种寂灭只在执着于现象世界的我们看来是“虚无”，对已然脱胎换骨的解脱者而言，反而可能是无法用充足理由律概念言说的澄明实在（如涅槃）。3）**早年维特根斯坦的深切回响**：年轻的维特根斯坦在战壕中反复研读第四卷，将其中“主客界限”“幸福人的世界与不幸人的世界截然不同”以及伦理的神秘不可说，悄然熔铸进了《逻辑哲学论》6.4–7 的经典格言之中。",
+            "sources": [
+              {
+                "label": "SEP · Arthur Schopenhauer §5",
+                "url": "https://plato.stanford.edu/entries/schopenhauer/"
+              },
+              {
+                "label": "IEP · Arthur Schopenhauer",
+                "url": "https://iep.utm.edu/schopenh/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "schopenhauer:work:basis-of-morality",
+      "title": "论道德的基础",
+      "aliases": [
+        "Über die Grundlage der Moral",
+        "道德的基础"
+      ],
+      "year": "1840/1841",
+      "maturity": "deep",
+      "description": "叔本华应丹麦皇家科学院 1837 年悬赏征文所撰的伦理学名篇，后与获挪威皇家科学院首奖的《论意志自由》合刊为《伦理学的两个基本问题》（1841）。全书先以犀利讽刺彻底解构康德的义务伦理与定言命令，继而通过对人类真实心理动机的实证筛查，确立“同情”（Mitleid）为唯一真正无私的道德泉源，并给予形而上学奠基。",
+      "attribution": "1840 年呈交丹麦皇家科学院（虽为唯一投稿却因“对多位大哲学家出言不敬”遭拒奖），1841 年收入《伦理学的两个基本问题》公开发表",
+      "edition": "四篇共 §§1–22；Hübscher SW IV；中文通行韦启昌译本（商务印书馆），英译 Christopher Janaway (Cambridge UP 2009)",
+      "source": "https://plato.stanford.edu/entries/schopenhauer/",
+      "catalog": "https://iep.utm.edu/schopenh/",
+      "readingNote": {
+        "title": "全书导读：西方近代伦理学史上对康德定言命令最猛烈、也最具洞察力的正面挑战",
+        "summary": "当康德把道德高悬在脱离一切人类情感的抽象理性律令之上时，叔本华一针见血地反问：没有任何切身感受与同情共鸣，冷冰冰的“应当”究竟凭什么驱动活生生的人行善？",
+        "location": "Über die Grundlage der Moral, §§1–22（Hübscher SW IV:103–275）",
+        "closeReading": "本书以极高的论证清晰度构成反康德情感伦理的巅峰：1）**彻底告别“命令式伦理学”**：叔本华指出，凡带“你应当”（du sollst）的法则在逻辑上都只能是有条件的（隐含着奖励或惩罚的威吓）；所谓“绝对无条件的定言命令”纯属把摩西十诫偷偷换上哲学马甲的语词矛盾（§4）。2）**从经验人性的阴暗真相出发**：叔本华毫不美化人性——他坦承绝大多数人类日常行为的底层引擎都是贪婪自私的“利己主义”，甚至夹杂着幸灾乐祸的“恶意”；正因如此，一旦出现一个完全不为自己谋利、只为减轻他人苦难而挺身而出的瞬间，才显得如此不可思议，堪称“伦理学的伟大奥秘”。3）**超越人类中心主义的伦理拓展**：叔本华也是近代西方主流哲学家中最早猛烈抨击康德“对动物只有间接义务”之说、将无言受苦的动物直接纳入同情道德共同体的先驱（§19）。",
+        "sources": [
+          {
+            "label": "SEP · Arthur Schopenhauer §5",
+            "url": "https://plato.stanford.edu/entries/schopenhauer/"
+          },
+          {
+            "label": "IEP · Arthur Schopenhauer",
+            "url": "https://iep.utm.edu/schopenh/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "schopenhauer:work:basis-of-morality:sec:critique-kant-motives",
+          "kind": "chapter",
+          "name": "第二篇 §§4–15·批判康德义务伦理与人类行为三重基本动机",
+          "title": "《论道德的基础》第二篇 §§4–15·批判康德义务伦理与人类行为三重基本动机",
+          "location": "第二篇 §§4–11 与第三篇 §§12–15（Hübscher SW IV:119–204）",
+          "text": "叔本华首先对康德《道德形而上学奠基》发起抽丝剥茧的批判：康德断言伦理学必须脱离一切经验人性与情感、建立在绝对无条件的“定言命令”之上，这实则是未经审视便从神学律法传统中偷渡来的“命令形式”——脱离了上帝赏罚后，“绝对应当”只是没有主词的空中楼阁；更糟糕的是，康德在用“普遍化准则”检验是否帮助遇困者时，归根结底仍悄悄诉诸“我将来万一落难也需要别人帮我”的**隐蔽利己主义**（§7）。随后，叔本华转向经验观察，提出检验真正道德价值的严格标准：**唯有排除一切自私图谋的行动才具有真正道德价值**。人类一切行动归根结底只受三种基本动机驱动（§14）：**利己主义**（追求自身福祉，无边无际）、**恶意**（追求他人痛苦，乃至残忍施虐）以及**同情**（Mitleid，直接希求他人福祉、减轻他人苦痛）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/schopenhauer/",
+          "readingNote": {
+            "title": "精读要点：道德哲学是颁布律法的法官，还是解释真实人性的解剖师？",
+            "summary": "叔本华写下名言“宣讲道德很容易，为道德奠基却很难”，他拒绝靠空洞说教训斥人性，而追问现实中究竟什么力量能制衡无底洞般的利己心。",
+            "location": "§§4–7（康德批判）与 §§13–15（反道德动机与三重原动力）",
+            "closeReading": "细读第二篇至第三篇开头可捕捉叔本华伦理学的冷峻现实主义：1）**驳康德“唯有克制情感、纯出于义务才具道德价值”的冷酷悖论（§6）**：叔本华辛辣讽刺，照康德的苛刻公式，一个天生冷血、毫无爱心却硬着头皮按规章救人的人竟比满怀热忱怜悯去救人的人更高尚——这恰恰颠倒了人类真实道德良知的直觉！2）**对“利己主义”深渊的清醒评估（§14）**：叔本华描写人的自然自我中心到了令人震颤的地步——每个个体都本能地把自己当成宇宙中心，为了给自己靴子上涂一层油，甚至不惜毁灭整个世界（若不受法律与同情约束）。3）**排除虚假道德**：守法怕坐牢、行善求名声或盼来世上天堂，全都是精明伪装的利己主义，绝非真正的道德；唯有在自私算计彻底退场的地方，真正道德的奥秘才会浮现。",
+            "sources": [
+              {
+                "label": "SEP · Arthur Schopenhauer §5",
+                "url": "https://plato.stanford.edu/entries/schopenhauer/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "schopenhauer:work:basis-of-morality:sec:compassion-metaphysics",
+          "kind": "chapter",
+          "name": "第三至四篇 §§16–22·同情（Mitleid）作为唯一真正道德泉源与“汝即彼”",
+          "title": "《论道德的基础》第三至四篇 §§16–22·同情（Mitleid）作为唯一真正道德泉源与“汝即彼”",
+          "location": "第三篇 §§16–19 与第四篇 §§21–22（Hübscher SW IV:204–275）",
+          "text": "在 §16 中，叔本华揭晓伦理学的核心机制：**同情**（Mitleid，字面即“共苦”）是一个日常真实却神秘无比的现象——他人的痛苦并没有长在我的神经末梢上，却能**直接**像我自己的痛苦一样成为我行动的动机，暂时消融了“我”与“他者”之间那道看似不可逾越的铁壁。由此，同情按由浅入深两个层级自然演生出全部人类基本美德（§§17–18）：第一级是消极克制的**正义**（“切勿伤害任何人”，Neminem laede），即因体察他者苦痛而克制自己的利己冲动；第二级是积极施助的**仁爱**（“尽力帮助所有人”，Omnes, quantum potes, juva），主动分担并解除一切众生（包括不会说话的动物，§19）的苦难。终篇 §22 给出终极**形而上学解释**：同情之所以可能，是因为个体化原则只属于时空表象的幻象，而在物自身层面一切生命同属唯一意志；善人凭借直觉活出了印度《奥义书》的至高智慧——**“汝即彼”（Tat tvam asi）**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/schopenhauer/",
+          "readingNote": {
+            "title": "精读要点：从叔本华的“共苦同情”到尼采对“同情伦理”的激烈反叛",
+            "summary": "同一条“同情即道德基石”的命题，既是叔本华穿透利己幻象的慈悲高峰，也成了后来尼采全力猛攻“虚弱奴隶道德”的靶心。",
+            "location": "§§16–19（同情、正义、仁爱与动物保护）与 §22（形而上学解释“汝即彼”）",
+            "closeReading": "精读 §§16–22 须注意三处哲学辨析：1）**“同情”绝不是心理错觉或自我投射（§16）**：叔本华坚决反驳卡西纳等人“我同情他人是因为幻想自己落入他的处境”的心理学化约——恰恰相反，我在同情时极其清醒地知道痛苦发生在**他**身上而非我身上，却依然为**他**而非为我自己感同身受，正因如此，同情才具有震撼人心的形而上学穿透力。2）**为何“同情”针对痛苦而非快乐？** 因为依据第四卷悲观诊断，快乐是消极暂时的，只有痛苦是积极迫切的；面对他人得意炫耀，人性往往生出嫉妒而非共喜，唯有面对赤裸裸的受苦时，同情才会击穿冷漠。3）**尼采的针锋相对**：尼采在《道德的谱系》序言与《反基督者》中猛烈批判恩师叔本华的“同情伦理”，指责同情只会倍增世界上的痛苦、削弱生命强者的创造力；将叔本华的 §16–22 与尼采对读，堪称 19 世纪伦理思想最具张力的交锋。",
+            "sources": [
+              {
+                "label": "SEP · Arthur Schopenhauer §5",
+                "url": "https://plato.stanford.edu/entries/schopenhauer/"
+              },
+              {
+                "label": "IEP · Arthur Schopenhauer",
+                "url": "https://iep.utm.edu/schopenh/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "schopenhauer:work:parerga-paralipomena",
+      "title": "附录与补遗",
+      "aliases": [
+        "Parerga und Paralipomena",
+        "人生的智慧"
+      ],
+      "year": "1851",
+      "maturity": "guided",
+      "description": "叔本华晚年出版的两卷哲学随笔与格言总集，原意是作为主著体系的补充与副产品，却意外以机智辛辣、通透世事的文学魅力轰动欧洲，令久遭学院冷落的叔本华在暮年一夜成名。其中第一卷收录脍炙人口的《人生的智慧》（Aphorismen zur Lebensweisheit），从“人的自身、人所拥有、人在他人眼中的表象”三维度提供世俗避苦与独处修养之道。",
+      "edition": "两卷（Parerga 6 篇长文含《人生的智慧》，Paralipomena 31 章专题短论）；Hübscher SW V–VI；英译 Sabine Roehr / Christopher Janaway & Adrian Del Caro (Cambridge UP 2014/2015)",
+      "source": "https://plato.stanford.edu/entries/schopenhauer/",
+      "catalog": "https://iep.utm.edu/schopenh/",
+      "readingNote": {
+        "title": "阅读导引：悲观主义哲学家为什么也能写出最受世俗读者欢迎的《人生的智慧》？",
+        "summary": "叔本华在导言中坦诚声明：《人生的智慧》有意暂时放下第四卷“彻底否定意志”的崇高标准，退回世俗幸福论立场，探讨如何在这场注定不易的人生里尽量少受折磨、守住内心丰盈。",
+        "location": "Parerga und Paralipomena, Vol. I《人生的智慧》导言与第 1–6 章（Hübscher SW V:333–530）",
+        "closeReading": "书中流传最广的譬喻便是第二卷第 31 章著名的**“豪猪困境”**：冬日里的豪猪为了取暖紧紧靠拢，却立刻被彼此尖刺扎痛而弹开；受不了寒冷又再次靠近，反复折腾后终于找到了既能感受微温又互不刺伤的适度社交距离——这就是礼貌与教养的真相。叔本华由此告诫读者：外在财富与世人虚名（“他人眼中的表象”）皆如浮云，唯有丰厚的内在精神与独立人格（“人自身是什么”）能在独处中抵御无聊，让人不必靠迎合庸众来填补空虚。",
+        "sources": [
+          {
+            "label": "SEP · Arthur Schopenhauer §1",
+            "url": "https://plato.stanford.edu/entries/schopenhauer/"
+          }
+        ]
+      },
       "sections": []
     }
   ]

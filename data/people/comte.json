@@ -11,42 +11,345 @@
   "dates": "1798–1857",
   "era": "nineteenth",
   "domain": "epistemology",
-  "maturity": "catalog",
-  "summary": "古典实证主义与“社会学”学科的创立者。孔德提出人类智识演进的“三阶段法则”（神学 → 形而上学 → 实证科学），主张放弃追问不可检验的终极本质与第一原因，转而以观察规律和科学层级重组现代工业社会秩序。",
+  "maturity": "deep",
+  "summary": "古典实证主义与“社会学”（sociologie）学科的创立者。目睹法国大革命后的思想撕裂与社会动荡，孔德在六卷巨著《实证哲学教程》中提出人类智识演进的“三阶段法则”与百科全书式的科学层级，主张放弃追问不可检验的终极本质与第一原因，把实证科学精神推进至研究人类社会秩序与进步的社会物理学；晚年在《实证政治体系》中更由智识转向情感优先，首创“利他主义”（altruisme）一词并构想世俗“人道教”，深刻影响密尔、涂尔干与近代科学哲学史。",
+  "scopeNote": "孔德的著述生涯常被学界（自密尔与利特雷起）划分为前后两期，尽管他本人极力强调其内在连续性：青年时期曾任圣西门秘书（1817–1824），1822 年发表纲领性短文《重组社会必需的科学作业计划》已勾勒出三阶段法则；中期以历时十二年写成的六卷《实证哲学教程》（1830–1842）与普及名篇《论实证精神》（1844）奠定科学哲学与社会学基石（即“将科学转化为哲学”）；1845 年与克洛蒂尔德·德·沃（Clotilde de Vaux）的短暂挚恋与丧痛促成强烈情感转向，晚期在四卷《实证政治体系》（1851–1854）与《实证主义教理问答》（1852）中建立“利他主义”道德观与以人类为“大存在”的世俗人道教（即“将哲学转化为宗教”）。",
   "source": "https://plato.stanford.edu/entries/comte/",
+  "additionalSources": [
+    {
+      "label": "SEP · John Stuart Mill",
+      "url": "https://plato.stanford.edu/entries/mill/"
+    },
+    {
+      "label": "IEP · Philosophy of Social Science",
+      "url": "https://iep.utm.edu/soc-sci/"
+    },
+    {
+      "label": "SEP · Francis Bacon",
+      "url": "https://plato.stanford.edu/entries/francis-bacon/"
+    }
+  ],
+  "corpus": {
+    "note": "法文原著核心为六卷本 Cours de philosophie positive（Paris: Bachelier 1830–1842，共 60 讲；现代校注本由 Michel Serres、François Dagognet、Allal Sinaceur 等整理，Hermann 1975 出版两卷本）与四卷本 Système de politique positive（Paris: Mathias / Carilian-Gœury 1851–1854），以及单行导论 Discours sur l'esprit positif（1844）。1853 年英国作家 Harriet Martineau 经孔德本人赞许编译出版两卷精简英译本 The Positive Philosophy of Auguste Comte（影响英语世界最广），完整四卷本《实证政治体系》英译由 J. H. Bridges、Frederic Harrison 等合译（1875–1877）。中文通行黄建华译《论实证精神》（商务印书馆）及《实证哲学教程》选译本。",
+    "references": [
+      {
+        "label": "SEP · Auguste Comte 主条目",
+        "url": "https://plato.stanford.edu/entries/comte/"
+      },
+      {
+        "label": "Wikisource (FR) · Cours de philosophie positive",
+        "url": "https://fr.wikisource.org/wiki/Cours_de_philosophie_positive"
+      },
+      {
+        "label": "Wikisource (FR) · Discours sur l'esprit positif",
+        "url": "https://fr.wikisource.org/wiki/Discours_sur_l%E2%80%99esprit_positif"
+      }
+    ]
+  },
   "keywords": [
     "实证主义",
     "三阶段法则",
-    "社会学创立"
+    "科学层级",
+    "社会学",
+    "社会静力学",
+    "社会动力学",
+    "利他主义",
+    "人道教"
+  ],
+  "featuredWorkTitles": [
+    "实证哲学教程",
+    "实证政治体系",
+    "论实证精神"
   ],
   "themes": [
     {
       "id": "comte:theme:three-stages",
       "title": "三阶段法则与实证科学观",
-      "guide": "人类认识先后告别拟人神祇解释（神学）与抽象本质力量（形而上学），迈入只凭观察与推理探寻现象恒常规律的实证阶段。",
+      "guide": "孔德提出人类智识演进的普遍定律：每一门主要知识部门都必然依次经历神学阶段（以拟人神祇意志解释自然）、形而上学阶段（以抽象本质、自然权利或玄虚力量取代神灵）以及成熟的实证阶段——放弃追问不可检验的终极原因与“为什么”，转而凭观察与推理确立现象间恒常的相继与相似规律（“如何”），达致“观察为了预见，预见为了行动”。",
       "workIds": [
-        "comte:work:positive-philosophy"
+        "comte:work:positive-philosophy",
+        "comte:work:discourse-positive-spirit"
       ]
     },
     {
       "id": "comte:theme:hierarchy-sociology",
       "title": "科学层级与社会物理学创立",
-      "guide": "按从简单普遍到复杂具体的秩序排列数学、天文、物理、化学、生物与最高层的“社会学”，主张以科学理性重建大革命后的社会共识。",
+      "guide": "按“普遍性递减、复杂性递增且后者依赖前者却不可化约为前者”的原则，孔德将人类基础科学排成严密阶梯：数学 → 天文学 → 物理学 → 化学 → 生物学 → 社会学（原名“社会物理学”）。由此，他在反驳机械还原论的同时，首次确立社会学作为一门独立实证科学的学科边界与历史比较方法。",
       "workIds": [
         "comte:work:positive-philosophy"
       ]
+    },
+    {
+      "id": "comte:theme:social-statics-dynamics",
+      "title": "社会静力学、动力学与秩序进步调和",
+      "guide": "面对法国大革命后复辟保守派只讲“秩序”而否定进步、革命激进派只讲“进步”而摧毁秩序的僵局，孔德将社会学划分为研究社会结构共识与团结机制的“社会静力学”，以及研究历史演进规律的“社会动力学”；二者合而为一，旨在以共享的实证知识重建现代工业社会的精神统一与稳定进步。",
+      "workIds": [
+        "comte:work:positive-philosophy",
+        "comte:work:discourse-positive-spirit"
+      ]
+    },
+    {
+      "id": "comte:theme:altruism-religion-humanity",
+      "title": "情感优先、利他主义与人道教转向",
+      "guide": "晚期孔德体认到单靠冷静科学理智无法独自凝聚人心，遂在《实证政治体系》中提出“智识应当充当情感的仆人”，正式铸造“利他主义”（altruisme）一词，以“为他人而活”（Vivre pour autrui）作为最高道德格言，并构想以整个人类历史共同体作为崇拜对象（“大存在”）的世俗“人道教”，引发密尔等自由主义者关于精神威权主义的激烈争辩。",
+      "workIds": [
+        "comte:work:positive-polity",
+        "comte:work:discourse-positive-spirit"
+      ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "comte:theme:three-stages",
+      "to": "comte:theme:hierarchy-sociology",
+      "label": "演进标尺",
+      "note": "三阶段法则并非各学科齐步迈进：越简单普遍的学科（天文、物理）越早进入实证阶段，最复杂的人类社会现象则最后才摆脱神学与形而上学束缚，因此科学层级同时是一张人类知识成熟的时间表。"
+    },
+    {
+      "from": "comte:theme:hierarchy-sociology",
+      "to": "comte:theme:social-statics-dynamics",
+      "label": "学科落地",
+      "note": "确立社会学居于科学层级之巅后，必须为这门新学科建立专门的分析架构——社会静力学剖析横向有机共识，社会动力学追踪纵向历史演进。"
+    },
+    {
+      "from": "comte:theme:social-statics-dynamics",
+      "to": "comte:theme:altruism-religion-humanity",
+      "label": "晚期宗教转向",
+      "note": "当孔德追问究竟什么精神纽带能真正支撑社会静力学所要求的深层“共识”时，他从早期倚重科学智识转向晚期的情感优先、利他主义伦理与人道教制度设计。"
+    }
+  ],
   "works": [
     {
       "id": "comte:work:positive-philosophy",
       "title": "实证哲学教程",
-      "aliases": [],
+      "aliases": [
+        "Cours de philosophie positive"
+      ],
       "year": "1830–1842",
+      "maturity": "deep",
+      "description": "古典实证主义与现代社会学的奠基巨著，全书六卷共 60 讲，历时十二年写成。孔德从第 1–2 讲的“三阶段法则”与“科学层级分类”总纲出发，依次纵览数学、天文、物理、化学与生物学方法论，并在第 4–6 卷（第 46–60 讲）正式命名并奠立“社会学”（sociologie），提出社会静力学、社会动力学及历史比较法。",
+      "edition": "六卷共 60 讲（Paris: Bachelier 1830–1842）；Hermann 两卷标准校本（1975）；英译精简权威版 Harriet Martineau (1853)",
+      "source": "https://fr.wikisource.org/wiki/Cours_de_philosophie_positive",
+      "catalog": "https://plato.stanford.edu/entries/comte/",
+      "readingNote": {
+        "title": "全书导读：孔德的“实证主义”绝非简单的“只收集事实、反对一切理论”",
+        "summary": "当代人常把“实证主义”当作枯燥数据堆砌或机械还原论的代名词，但只要重读《教程》便会发现，孔德既猛批无理论的盲目经验主义，又坚决反对用物理学去化约生物学与社会学。",
+        "location": "Cours de philosophie positive, Tomes I–VI, Leçons 1–60（1830–1842）",
+        "closeReading": "细读《实证哲学教程》需澄清三项流传甚广的误解：1）**反对“纯经验收集”**：孔德在第 1 讲和第 48 讲反复声明，如果心中没有任何先行理论假设作为引导，观察者连看什么、记什么都无从分辨（几乎预告了后世科学哲学“观察渗透理论”的洞见）；真正实证的科学是**想象力从属于观察、理论受规律检验**的动态结合。2）**反还原论（anti-reductionism）**：孔德的科学层级坚决拒绝把高层科学压缩为低层科学的机械运动——虽然社会学不能违背生物学与物理学定律，但社会现象拥有不可还原为个体生理或心理的整体规律（这直接开启了涂尔干“社会事实”传统）。3）**拒斥绝对主义、拥抱相对知识观**：实证精神承认一切人类知识都相对于我们的有机体构造与历史阶段，因此放弃徒劳追问“绝对终极本质”，转向可验证、可修正、服务于人类福祉的相对规律知识。",
+        "sources": [
+          {
+            "label": "SEP · Auguste Comte §§2–3",
+            "url": "https://plato.stanford.edu/entries/comte/"
+          },
+          {
+            "label": "Wikisource (FR) · Cours de philosophie positive",
+            "url": "https://fr.wikisource.org/wiki/Cours_de_philosophie_positive"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "comte:work:positive-philosophy:sec:lesson1-three-stages",
+          "kind": "chapter",
+          "name": "第 1 讲·人类智识演进的三阶段法则与实证精神界定",
+          "title": "《实证哲学教程》第 1 讲·人类智识演进的三阶段法则与实证精神界定",
+          "location": "第 1 卷第 1 讲（Tome I, Leçon 1, 1830）",
+          "text": "全书开篇提出孔德一生最核心的重大发现——**人类智识发展的三阶段法则**（loi des trois états）：人类每一门主要知识部门都必然依次经过三个理论状态。首先是**神学（虚构）阶段**，心智追问万物的第一因与终极目的，把现象归诸超自然神祇（从拜物教、多神教演进至一神教）的任意意志；其次是作为过渡桥梁的**形而上学（抽象）阶段**，用拟人化的抽象实体或玄虚力量（如“自然”“本质”“生命力”“天赋主权”）替换人格神；最后抵达成熟的**实证（科学）阶段**，心智清醒地认识到绝对知识不可企及，遂放弃探寻宇宙起源与内在本质，转而凭借严格结合的**推理与观察**，去发现现象之间恒常不变的相继与相似关系——即科学**规律**。孔德高度赞誉培根、笛卡尔与伽利略开启了近代实证转型，但指出唯有当最后一块阵地（人类社会现象）也完成实证化，欧洲现代性的深层思想危机方能真正平息。",
+          "editorialPassage": true,
+          "reference": "https://fr.wikisource.org/wiki/Cours_de_philosophie_positive",
+          "readingNote": {
+            "title": "精读要点：从培根到孔德——为何说“神学”与“形而上学”在孔德眼里并非毫无历史价值？",
+            "summary": "不同于 18 世纪启蒙派把宗教一棍子打死为“祭司欺骗”，孔德历史主义地肯定神学阶段曾为早期人类提供了不可或缺的观察框架与社会凝聚力。",
+            "location": "Tome I, Leçon 1（三阶段法则、培根致敬及反内省心理学论点）",
+            "closeReading": "精读第 1 讲须留意三处关键论证：1）**对历史先行的宽容与辩证眼光**：孔德指出，如果原初人类没有神学假说作为暂时的解释框架，面对纷杂莫测的自然界甚至无法启动任何系统观察——神学就像建造拱桥时的木架，历史成熟后须拆除，但当初若无木架根本建不起拱桥；而形而上学阶段（含启蒙自然权利学说）擅长拆毁旧神学权威，却因只善于抽象批判而无力建设新秩序，故法国大革命后欧洲陷入长期动荡。2）**驳斥“内省心理学”的著名论证**：在同一讲中，孔德认为心灵无法一分为二去同时“正在思考”又“观察自己思考”，因此拒绝把传统哲学内省心理学列为独立实证科学，主张心灵研究应分属脑生理学与社会学。3）**认识与实践的格言**：实证科学的目的不是无聊的猎奇堆砌，而是“由科学得预见，由预见得行动”（Savoir pour prévoir, afin de pouvoir）。",
+            "sources": [
+              {
+                "label": "SEP · Auguste Comte §2.1",
+                "url": "https://plato.stanford.edu/entries/comte/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "comte:work:positive-philosophy:sec:lesson2-science-hierarchy",
+          "kind": "chapter",
+          "name": "第 2 讲·百科全书式的科学层级分类：普遍性递减与复杂性递增",
+          "title": "《实证哲学教程》第 2 讲·百科全书式的科学层级分类：普遍性递减与复杂性递增",
+          "location": "第 1 卷第 2 讲（Tome I, Leçon 2, 1830）",
+          "text": "如何把日益分化的近代各门科学整合成一幅统一地图？第 2 讲剔除具体应用学科，仅保留探求基本规律的六门抽象基础科学，依照一条既合乎逻辑又契合历史发展顺序的**百科全书式层级律**加以排列：**数学 → 天文学 → 物理学 → 化学 → 生物学 → 社会物理学（社会学）**。在这条阶梯上，越靠前的学科研究对象越简单、越普遍、越独立于人类自身（如天体引力），因而越早摆脱神学与形而上学、最先达致实证精准；越靠后的学科研究对象越复杂、越特殊、越易受多重因素变动干扰（如生命与人类社会），必须以先前学科为认识工具与前提，却同时展现出无法被低层规律吞并的新质与更大的人类实践**可修饰性**（modifiabilité）——我们无法改变行星轨道，却能凭借社会规律审慎改良制度与民生。",
+          "editorialPassage": true,
+          "reference": "https://fr.wikisource.org/wiki/Cours_de_philosophie_positive",
+          "readingNote": {
+            "title": "精读要点：为什么“复杂性递增”反而赋予了人类改造社会的希望，同时又警示了“唯物还原论”？",
+            "summary": "孔德的科学阶梯绝不是把一切化归为数学公式的“大一统物理学霸权”，反而通过确立各层级的不可化约性，为生物学与社会学赢得了独立尊严。",
+            "location": "Tome I, Leçon 2（科学分类双标准：普遍性递减与复杂性递增）",
+            "closeReading": "细读第 2 讲能发现孔德在科学哲学史上的罕见敏锐：1）**双向防线（反“唯物还原”与反“玄学割裂”）**：一方面，不懂物理与生物学规律就空谈社会改革是无根玄想（即孔德批评的形而上学政治家）；另一方面，妄图把生命有机体或人类社会硬塞进纯力学方程或统计概率公式，则是孔德严厉痛斥的“唯物主义篡权”（后世逻辑实证主义的“物理主义统一科学”反而在这点上偏离了孔德！）。2）**方法随层级递增而丰盈**：每一级新科学不仅继承上一级的方法，还新增专属工具——天文学重直接**观察**，物理学与化学发展出受控**实验**，生物学引入跨物种**比较法**，而最高层的社会学更独创**历史演进法**。3）**科学史即人类教育史**：孔德主张未来通识教育必须严格沿着这一阶梯由简入繁，防止过度细分的专业“专家盲区”吞噬对人类整体的视野。",
+            "sources": [
+              {
+                "label": "SEP · Auguste Comte §3.1",
+                "url": "https://plato.stanford.edu/entries/comte/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "comte:work:positive-philosophy:sec:lessons46-48-sociology",
+          "kind": "chapter",
+          "name": "第 46–48 讲·“社会学”命名、历史比较法与反原子论整体视角",
+          "title": "《实证哲学教程》第 46–48 讲·“社会学”命名、历史比较法与反原子论整体视角",
+          "location": "第 4 卷第 46–48 讲（Tome IV, Leçons 46–48, 1839；“sociologie”首见于第 47 讲注）",
+          "text": "步入第 4 卷，孔德为避免与比利时统计学家凯特莱把人类行为硬套概率分布的“社会物理学”混淆，在第 47 讲正式铸造新词**“社会学”**（sociologie），宣告人类社会研究终于告别神学君权神授与启蒙抽象契约论，跨入实证科学殿堂。第 48 讲详密阐明社会学的独特方法论：因为社会是一个各要素息息相关的有机整体（**共识 / consensus**），不同于物理化学可以任意拆解孤立变量做受控实验，社会学必须采取**整体优先于部分**的视角——绝不能从虚构的孤立原子化个人去拼凑社会，而必须从整个人类社会结构去理解个体。在研究手段上，社会学除借助直接观察、以社会革命或危机充当“自然病理实验”以及共时跨文明比较外，其最核心的专属利器是**历史法**（méthode historique）：通过纵向追踪人类文明连续世代的演变序列，甄别出历史前进的恒常规律。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/comte/",
+          "readingNote": {
+            "title": "精读要点：从孔德第 48 讲的“历史法”到密尔《逻辑体系》第六卷的“逆演绎法”",
+            "summary": "孔德首次清晰界定了社会科学为何既不能照抄牛顿力学实验，又不能退回琐碎史料编年，这一方法论突破直接启发了密尔的《逻辑体系》。",
+            "location": "Tome IV, Leçons 47–48（“sociologie”命名、社会共识、病理实验与历史法）",
+            "closeReading": "精读第 46–48 讲可看清古典社会学诞生的三大基石：1）**对孟德斯鸠与孔多塞的批判继承（第 47 讲）**：孔德高度赞誉孟德斯鸠首次试图把政治法律纳入客观规律视野、孔多塞首次设想人类精神进步史，却批评前者缺乏历史演进观、后者仍困在反宗教的形而上学偏见之中。2）**整体论与反统计学滥用**：孔德严厉批评把社会问题简化成冷冰冰的数学概率算计，坚持社会各制度（经济、法律、宗教、家庭、观念）构成不可分割的有机关联网络——这一点直接孕育了涂尔干社会学与 20 世纪功能主义。3）**与约翰·斯图亚特·密尔的直接呼应**：密尔读完第 4 卷后赞叹不已，迅速在《逻辑体系》第六卷第 10 章吸收了孔德的“历史法”，将其命名为**“逆演绎法”**（先由历史经验归纳社会演进趋势，再反过来用人性与心理学基本定律加以验证），成为 19 世纪英法思想交流史上一段佳话。",
+            "sources": [
+              {
+                "label": "SEP · Auguste Comte §3.2",
+                "url": "https://plato.stanford.edu/entries/comte/"
+              },
+              {
+                "label": "SEP · John Stuart Mill",
+                "url": "https://plato.stanford.edu/entries/mill/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "comte:work:positive-philosophy:sec:lessons50-51-statics-dynamics",
+          "kind": "chapter",
+          "name": "第 50–51 讲·社会静力学（秩序共识）与社会动力学（进步法则）",
+          "title": "《实证哲学教程》第 50–51 讲·社会静力学（秩序共识）与社会动力学（进步法则）",
+          "location": "第 4 卷第 50–51 讲（Tome IV, Leçons 50–51, 1839）",
+          "text": "仿照生物学对解剖结构与生理机能的划分，孔德将社会学系统分为相互依存的两翼。第 50 讲**社会静力学**（statique sociale）研究社会得以维系凝聚的普遍共存条件（**秩序**）：他指出真正的社会基本细胞并非孤立的个人，而是以情感纽带与代际传承相连的**家庭**；随着社会规模扩大，**劳动分工**虽极大提升了物质合作效率，却也滋生出阶层狭隘与离心分裂，因此必须依靠超越局部私利的公共政府与共同信仰体系维持社会整体**共识**。第 51 讲**社会动力学**（dynamique sociale）则研究人类社会历时演进的根本定律（**进步**）：推动历史演进的核心主轴正是人类智识沿着三阶段法则的演进，并与社会形态从“神学—军事时代”、经“形而上学—法学家过渡时代”向现代“实证—工业时代”的转型严密对应。由此，孔德调和了大革命后的世纪对立：**进步无非是秩序的展开，秩序则是进步的根基**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/comte/",
+          "readingNote": {
+            "title": "精读要点：从劳动分工的“团结与分裂”双刃剑到涂尔干《社会分工论》的伏笔",
+            "summary": "孔德既不像保守派那样痛恨现代工业分工，也不像古典自由市场派那样迷信分工会自动造就和谐，而是敏锐警觉分工带来的社会离心危机。",
+            "location": "Tome IV, Leçon 50（家庭细胞、劳动分工与共识）& Leçon 51（社会动力学与三阶段历史对应）",
+            "closeReading": "细读第 50–51 讲须留意两重深刻张力：1）**对亚当·斯密分工论的社会学纠偏（第 50 讲）**：孔德认为，高度专业化的劳动分工在制造物质繁荣的同时，也会把每个从业者困在狭隘的职业视角与集团私利里，削弱对公共整体的关怀；因此社会需要独立于世俗行政与财富之外的“精神权力”（哲学家与科学教育共同体）来维系普遍共识——这正是半个世纪后涂尔干剖析“反常分工与失范”的直接思想先导。2）**观念动力与工业物质条件的双线交织（第 51 讲）**：尽管孔德常被视作把智识演进当作历史主因的观念史观代表，但他在第 51 讲同样考察了人口增长、寿命节律与从军事征服转向和平工业生产对历史节奏的塑形。3）**隐藏的威权种子**：对“高度统一思想共识”的执念（甚至主张取消社会科学领域里无休止的“良心自由”争议，正如天文学不再允许人人自由争辩地心说），已经悄悄为晚年《实证政治体系》的严密精神管控埋下了伏笔。",
+            "sources": [
+              {
+                "label": "SEP · Auguste Comte §3.2",
+                "url": "https://plato.stanford.edu/entries/comte/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "comte:work:positive-polity",
+      "title": "实证政治体系",
+      "aliases": [
+        "Système de politique positive",
+        "实证政治体系：确立人道教的社会学论著"
+      ],
+      "year": "1851–1854",
+      "maturity": "deep",
+      "description": "孔德晚期耗尽心血写成的四卷体系总构想，副题《确立人道教的社会学论著》。如果说《实证哲学教程》是“将科学转化为哲学”，本书则是“将哲学转化为宗教”：孔德将情感与道德置于智识之上，首创“利他主义”（altruisme）概念，提出以整个人类过去、现在与未来优秀成果的统一体（“大存在”）作为崇拜对象的世俗“人道教”，详尽规划了现代社会的道德教化、礼仪与世俗/精神双权分立蓝图。",
+      "edition": "四卷（Vol. I 1851《实证主义总论》与导言；Vol. II 1852 社会静力学；Vol. III 1853 社会动力学；Vol. IV 1854 人类未来图景）；英译 J. H. Bridges / Frederic Harrison 等四卷本 (London: Longmans 1875–1877)",
+      "source": "https://plato.stanford.edu/entries/comte/",
+      "catalog": "https://plato.stanford.edu/entries/comte/",
+      "readingNote": {
+        "title": "全书导读：如何公允评价争议极大的“第二个孔德”——荒诞的世俗教皇，还是现代道德凝聚力的激进探索者？",
+        "summary": "密尔怒斥本书设计出“哲学史上最完备的精神与世俗专制体系”，然而它同时铸造了影响现代伦理与生物学的“利他主义”一词，触及了现代世俗社会“上帝退场后人心何以相系”的真难题。",
+        "location": "Système de politique positive, Tomes I–IV（1851–1854）",
+        "closeReading": "读《实证政治体系》切忌简单猎奇嘲笑孔德设计的“实证历法”与“人道教礼拜”，而应看清其背后严肃的现代性问题意识：1）**从“客观法”到“主观法”的转向**：早期《教程》采用从宇宙世界向人类推进的客观科学路线，晚期《体系》则采用以人类自身幸福与道德完善为中心的“主观综合”路线——科学不再为了纯好奇而无限繁衍，而必须服务于人类共同体。2）**格言的凝练**：“以爱为原则，以秩序为基础，以进步为目的”（L'amour pour principe et l'ordre pour base; le progrès pour but），其中“秩序与进步”两词甚至跨越重洋被镌刻在巴西国旗上。3）**密尔的尖锐警醒**：1865 年密尔在《奥古斯特·孔德与实证主义》中一分为二，热烈赞扬前期科学方法论，同时严厉批判晚期把个人私生活、思想言论与教育悉数纳入“人道教祭司团”规范之下的家长制狂热，这场交锋成为 19 世纪自由主义与有机整体论碰撞的经典缩影。",
+        "sources": [
+          {
+            "label": "SEP · Auguste Comte §4",
+            "url": "https://plato.stanford.edu/entries/comte/"
+          },
+          {
+            "label": "SEP · John Stuart Mill",
+            "url": "https://plato.stanford.edu/entries/mill/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "comte:work:positive-polity:sec:preliminary-altruism",
+          "kind": "chapter",
+          "name": "第一卷总论·情感统摄智识与“利他主义”（Altruisme）道德原则",
+          "title": "《实证政治体系》第一卷总论·情感统摄智识与“利他主义”（Altruisme）道德原则",
+          "location": "第 1 卷《实证主义总论》（Discours sur l'ensemble du positivisme, 1848/1851）及大脑功能表",
+          "text": "第一卷开宗明义实现孔德哲学最深刻的内在翻转：单靠理性智识既无力克制赤裸裸的阶层私利，也无法自动生发出行动热忱，因此**“理智永远应当是心灵（情感）的仆人，绝不该充当它的奴隶或暴君”**。孔德借助当时的大脑机能学说分析人性中的两种原初倾向——强悍而本能的个人利己冲动，以及较弱却同样天然存在的社会同情本能。为打破近代功利主义把一切善行都化约为“精明自利”的局限，孔德在卷中正式铸造影响全世界的经典词汇**“利他主义”**（altruisme，源自拉丁语 alter“他人”），并将其升华为实证伦理的最高律令：**“为他人而活”**（Vivre pour autrui）。道德教化的全部使命，就是通过家庭温情、女性感化、艺术审美与无产阶级朴素团结感，不断滋养社会利他本能，使之逐步压倒并导引自私本能。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/comte/",
+          "readingNote": {
+            "title": "精读要点：“利他主义”（Altruisme）的诞生背景与孔德对自由市场利己论的反击",
+            "summary": "今天被哲学、心理学与演化生物学日常使用的“altruism”一词，正是孔德在 1851 年为对抗“自利即唯一人性引擎”而亲手铸造的新词。",
+            "location": "Système de politique positive, Tome I（1851，尤见 Ch. 1 及结语论道德科学作为第七门最高科学）",
+            "closeReading": "精读第一卷总论可留意三项耐人寻味的推进：1）**第七门科学——“道德学”（Morale）的增设**：在《教程》中社会学原本居于六门科学之巅；到了《体系》，孔德在社会学之上再增设研究具体个体情感与德性养成的“道德学”，表明他晚年日益意识到制度结构之外，个人灵魂的内在转化同样不可或缺。2）**与边沁功利主义的决裂**：孔德猛烈批评近代古典经济学与功利主义把社会仅仅当作自私个体讨价还价的冷漠市场，主张唯有把“义务”而非原子化“个人权利”置于核心，社会团结才能免于解体。3）**矛盾的性别观**：受挚爱克洛蒂尔德·德·沃启发，孔德在情感道德层面高度歌颂女性是人类利他温情的最高化身，却在政治制度上把女性排除出公共职权与财富竞争之外——这也成为后来密尔在通信与《妇女的屈从地位》中与之激烈决裂的直接导火索之一。",
+            "sources": [
+              {
+                "label": "SEP · Auguste Comte §4.1",
+                "url": "https://plato.stanford.edu/entries/comte/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "comte:work:positive-polity:sec:religion-of-humanity",
+          "kind": "chapter",
+          "name": "第二至四卷·人道教、“大存在”（Grand-Être）与世俗精神权力重构",
+          "title": "《实证政治体系》第二至四卷·人道教、“大存在”（Grand-Être）与世俗精神权力重构",
+          "location": "第 2 卷第 1 章《宗教的实证理论》与第 4 卷（1852–1854）",
+          "text": "孔德认为，人类告别超自然上帝之后，并不意味着告别宗教的根本社会功能——**“联结”**（religare，即在个体内部统一情智，在群体之间凝聚人心）。为此，他在第二至四卷系统构建了不含任何超自然神灵的**人道教**（Religion de l'Humanité），把崇拜对象从天上的上帝转向活生生的**“大存在”**（Grand-Être）：一切过去、现在与未来曾为人类文明做出贡献的汇聚整体——孔德名言**“人类是由死者比生者更多地构成的”**，意指我们每一代人都继承着先哲、工匠与无数普通先辈留下的语言、科学、制度与爱。在社会治理设计上，他仿照中世纪“教权与王权分离”原则，主张将**世俗权力**（由银行家与工业企业家负责物质生产）与**精神权力**（由不掌财权、不拥武力的实证哲学家与科学教师组成）严格分立，借由公众舆论、全民教育、纪念伟大先贤的实证历法与共同礼仪，无暴力地约束资本贪婪并维持社会和谐。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/comte/",
+          "readingNote": {
+            "title": "精读要点：从“没有上帝的宗教”到 19 世纪“世俗公民宗教”的得失镜鉴",
+            "summary": "孔德敏锐洞察到现代世俗社会需要某种共享的记忆与情感礼仪来防止精神虚无，却因把这套制度设计得过于包办严苛而沦为自由主义的反面教材。",
+            "location": "Tome II, Ch. 1 & Tome IV（Grand-Être、双权分立与精神权力构想）",
+            "closeReading": "精读人道教方案可从正反两面辨析其思想史意义：1）**对“代际连续性”的深刻洞见**：名言“活人越来越受死人统治”（指语言、科学积淀与文化遗产构成的“大存在”）打破了启蒙激进派“把历史推倒重来”的傲慢幻想，与伯克和涂尔干关于集体记忆的思考遥相呼应，且在 19 世纪后期对英国乔治·艾略特、巴西共和运动与拉美现代化思潮产生了惊人的实际影响。2）**双权分立中的危险盲点**：孔德本意是防止工业资本家垄断暴力与思想双重权力，所以把教育和舆论道德评判交给独立的实证哲学家“祭司团”；但正如密尔一针见血指出的，一旦某个学派垄断了全社会统一的教义、审定书目（孔德甚至开出“实证图书馆”百余本标准书单、主张淘汰多余杂书）并深入规范私生活，无论它名义上多么科学仁慈，实质上都在复辟一种令人窒息的**世俗神权体制**。",
+            "sources": [
+              {
+                "label": "SEP · Auguste Comte §4.2",
+                "url": "https://plato.stanford.edu/entries/comte/"
+              },
+              {
+                "label": "SEP · John Stuart Mill",
+                "url": "https://plato.stanford.edu/entries/mill/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "comte:work:discourse-positive-spirit",
+      "title": "论实证精神",
+      "aliases": [
+        "Discours sur l'esprit positif"
+      ],
+      "year": "1844",
       "maturity": "guided",
-      "description": "六卷古典实证主义奠基巨著，系统阐发三阶段法则、科学分类体系以及社会静力学与社会动力学。",
-      "readingNote": null,
+      "description": "孔德在巴黎开设免费大众天文学公开课的导言单行本，篇幅凝练却囊括其全盛期思想精华，堪称阅读实证主义的最佳入门阶梯。全书不仅简明重述三阶段法则，还系统界定了“实证”（positif）一词的六重核心含义——真实、有用、确定、精确、组织（而非单纯破坏）与相对，并初步显露面向工人大众与道德重构的晚期关怀。",
+      "edition": "三部（巴黎 1844 原刊）；中文通行黄建华译本（商务印书馆），英译 Edward Spencer Beesly (1903)",
+      "source": "https://fr.wikisource.org/wiki/Discours_sur_l%E2%80%99esprit_positif",
+      "catalog": "https://plato.stanford.edu/entries/comte/",
+      "readingNote": {
+        "title": "阅读导引：一文读懂“实证”（positif）的六重语义与孔德前后期过渡枢纽",
+        "summary": "若无暇通读六卷《实证哲学教程》，《论实证精神》便是把握孔德思想脉络最精粹的原典入口。",
+        "location": "Discours sur l'esprit positif, Partie I–III（1844，尤见第一部第 3 章论“实证”六义）",
+        "closeReading": "书中第一部第 3 章对“positif”的辨析极具澄清价值：1）**真实**（réel，对抗空洞虚构）；2）**有用**（utile，服务改善人类处境而非无益思辨）；3）**确定**（certain，克服怀疑主义无休止摇摆）；4）**精确**（précis，符合对象本性的准确度）；5）**肯定/组织**（positif 相对于 négatif，重在建设社会秩序而非像 18 世纪形而上学批判那样只会拆毁）；6）**相对**（relatif，取代僵化绝对论）。同时，全书第三部热情呼吁向产业工人普及免费科学通识教育，已然架起通向晚期《实证政治体系》的桥梁。",
+        "sources": [
+          {
+            "label": "SEP · Auguste Comte §2",
+            "url": "https://plato.stanford.edu/entries/comte/"
+          },
+          {
+            "label": "Wikisource (FR) · Discours sur l'esprit positif",
+            "url": "https://fr.wikisource.org/wiki/Discours_sur_l%E2%80%99esprit_positif"
+          }
+        ]
+      },
       "sections": []
     }
   ]

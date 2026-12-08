@@ -4,62 +4,561 @@
   "shortName": "皮尔士",
   "latin": "Charles Sanders Peirce",
   "aliases": [
-    "查尔斯·桑德斯·皮尔士"
+    "查尔斯·桑德斯·皮尔士",
+    "皮尔斯"
   ],
   "born": 1839,
   "died": 1914,
   "dates": "1839–1914",
   "era": "nineteenth",
   "domain": "epistemology",
-  "maturity": "catalog",
-  "summary": "美国实用主义的真正创立者、现代符号学奠基人与数理逻辑先驱。皮尔士拒绝笛卡尔式“纸面怀疑”，将信念理解为行动的习惯，提出实用主义意义准则、可错论（fallibilism）、溯因推理，以及图像/指示/象征三元符号体系。",
+  "maturity": "deep",
+  "summary": "美国实用主义的真正创立者、现代三元符号学奠基人与数理逻辑先驱（独立于弗雷格发明关系逻辑与量词）。他彻底清算笛卡尔“纸面怀疑”与直觉基础主义，将信念定义为行动习惯，在《信念的确定》《如何使我们的观念清晰》中提出科学探究共同体与实用主义意义准则，并在中晚期构建涵盖第一/二/三性范畴、可错论、溯因推理与“符号—对象—解释项”无限释义的宏阔体系。",
+  "scopeNote": "皮尔士一生受聘于美国海岸与大地测量局并长期孤居宾夕法尼亚米尔福德，生前从未出版过一部完整的哲学专著，全部思想散见于期刊系列论文、讲演录（如 1903 年哈佛实用主义七讲）及逾十万页手稿。其思想演进清晰可辨：早期（1867–1878）以 1868 年反笛卡尔《思辨哲学杂志》三篇论文立下符号思维与经院实在论基石，并以 1877–1878 年《科学逻辑示例》系列奠基实用主义；中期（1880s–1890s）拓展数理逻辑（存在图）、演化宇宙论（偶然论/连续论）与可错论；晚期（1902–1914）痛感詹姆斯等人将实用主义引向主观化与心理主义，于 1905 年《一元论者》系列文章中刻意改称己说为“实用方义论”（pragmaticism），并借显象学三范畴与三元符号学为其提供严格逻辑证明。",
   "source": "https://plato.stanford.edu/entries/peirce/",
+  "additionalSources": [
+    {
+      "label": "SEP · Peirce's Theory of Signs",
+      "url": "https://plato.stanford.edu/entries/peirce-semiotics/"
+    },
+    {
+      "label": "SEP · Peirce's Logic",
+      "url": "https://plato.stanford.edu/entries/peirce-logic/"
+    },
+    {
+      "label": "SEP · Pragmatism",
+      "url": "https://plato.stanford.edu/entries/pragmatism/"
+    }
+  ],
+  "corpus": {
+    "note": "学界引述皮尔士通行三套标准版本：① 哈佛大学出版社八卷本《皮尔士文集》（Collected Papers of Charles Sanders Peirce, 简称 CP，Hartshorne / Weiss / Burks 编，1931–1958），按“卷号.段落号”索引（如 CP 5.388）；② 印第安纳大学出版社两卷本《皮尔士精华集》（The Essential Peirce, 简称 EP 1–2，1992/1998），按年代精选全部核心论文与讲演；③ 印第安纳大学出版社编年全集（Writings of Charles S. Peirce: A Chronological Edition, 简称 W，1982 起仍在续出）。Peirce.org 亦提供 1877–1878 年关键论文公版在线全文。",
+    "references": [
+      {
+        "label": "SEP · Charles Sanders Peirce 主条目",
+        "url": "https://plato.stanford.edu/entries/peirce/"
+      },
+      {
+        "label": "Peirce.org · The Fixation of Belief (1877)",
+        "url": "https://www.peirce.org/writings/p107.html"
+      },
+      {
+        "label": "Peirce.org · How to Make Our Ideas Clear (1878)",
+        "url": "https://www.peirce.org/writings/p119.html"
+      },
+      {
+        "label": "Arisbe · The Peirce Gateway (peirce.org)",
+        "url": "https://www.peirce.org/"
+      }
+    ]
+  },
   "keywords": [
     "实用主义准则",
+    "实用方义论",
     "可错论",
+    "溯因推理",
     "三元符号学",
-    "溯因推理"
+    "范畴三分",
+    "经院实在论"
+  ],
+  "featuredWorkTitles": [
+    "信念的确定",
+    "如何使我们的观念清晰",
+    "实用主义讲演与〈一元论者〉实用方义论系列",
+    "符号学与逻辑文稿选"
   ],
   "themes": [
     {
       "id": "peirce:theme:pragmatic-maxim",
       "title": "实用主义准则与科学探究共同体",
-      "guide": "概念的清晰意义完全在于其对象在实践上可能产生的一切可设想效果；真理不是孤立个体的瞬间直觉，而是科学共同体经长期自我纠错探究最终趋近的共识。",
+      "guide": "皮尔士将探究重新定义为摆脱真实疑念刺痛、建立稳定行动习惯的过程，提出著名的“实用主义准则”：概念的全部理智意义在于其对象在实践上可能产生的可设想效果。真理与实在既不取决于个人主观满意，也不悬置在不可知物自体彼岸，而是不受时空限制的探究共同体经长期自我纠错必然趋近的最终共识。",
       "workIds": [
         "peirce:work:fixation-belief",
-        "peirce:work:clear-ideas"
+        "peirce:work:clear-ideas",
+        "peirce:work:harvard-monist-pragmaticism"
       ]
     },
     {
       "id": "peirce:theme:semiotics-fallibilism",
-      "title": "三元符号学、可错论与溯因推理",
-      "guide": "提出“符号—对象—解释项”三元结构与图像/指示/象征分类；主张一切人类知识皆可错且处于持续演化中，在演绎与归纳之外确立提出科学假说的“溯因推理”。",
+      "title": "三元符号学、可错论与无限释义",
+      "guide": "皮尔士拒绝一切“无中介的纯粹直觉”，断言人类全部思维皆以符号进行，并创立与索绪尔二元论截然不同的“符号—对象—解释项”三元不可约符号学，依符号与对象之关系区分图像、指示与象征三类。由于每个解释项又化作新符号进入下一轮解释，人类认识本质上处于开放可错（fallibilism）的持续演化之中。",
       "workIds": [
+        "peirce:work:semiotics-writings",
+        "peirce:work:cognition-series",
         "peirce:work:clear-ideas"
+      ]
+    },
+    {
+      "id": "peirce:theme:categories-abduction",
+      "title": "三范畴显象学与溯因推理逻辑",
+      "guide": "在重审康德范畴表后，皮尔士提炼出贯穿现象、逻辑与宇宙的三条普遍范畴：第一性（纯粹质性可能）、第二性（硬碰硬的事实抗拒）与第三性（普遍法则、习惯与符号中介）。在此基础上，他在演绎与归纳之外确立产生一切科学新假说的“溯因推理”（abduction），并将实用主义准则最终刻画为检验溯因假说的逻辑规范。",
+      "workIds": [
+        "peirce:work:harvard-monist-pragmaticism",
+        "peirce:work:semiotics-writings"
+      ]
+    },
+    {
+      "id": "peirce:theme:anti-cartesian-realism",
+      "title": "反笛卡尔主义与经院实在论",
+      "guide": "早在 1868 年皮尔士便系统批判笛卡尔式“普遍纸面怀疑”、唯我内省与不可错直觉基点，主张哲学只能从我们已然背负的既有成见与公共探究中起步。中晚期他更坚定站在司各脱式“经院实在论”一边，承认一般法则与“假若……就会……”的实在倾向性（第三性）真实存在于自然之中，由此划清己说“实用方义论”与唯名论实用主义的界线。",
+      "workIds": [
+        "peirce:work:cognition-series",
+        "peirce:work:fixation-belief",
+        "peirce:work:harvard-monist-pragmaticism"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "peirce:theme:anti-cartesian-realism",
+      "to": "peirce:theme:pragmatic-maxim",
+      "label": "破旧立新",
+      "note": "拆除了笛卡尔“孤立主体先怀疑一切再靠清晰明辨观念重建知识”的地基后，皮尔士转而以“疑念—信念习惯”与实践效果准则重建公共探究逻辑。"
+    },
+    {
+      "from": "peirce:theme:pragmatic-maxim",
+      "to": "peirce:theme:categories-abduction",
+      "label": "逻辑深化",
+      "note": "为纠正詹姆斯等人把实用主义心理化与唯名论化的倾向，晚期皮尔士借三范畴显象学与溯因推理重新为实用方义论提供严格证明。"
+    },
+    {
+      "from": "peirce:theme:categories-abduction",
+      "to": "peirce:theme:semiotics-fallibilism",
+      "label": "结构对应",
+      "note": "第一性、第二性、第三性三范畴直接构成符号分类（图像/指示/象征）与三元不可约符号关系（符号/对象/解释项）的骨架。"
+    },
+    {
+      "from": "peirce:theme:semiotics-fallibilism",
+      "to": "peirce:theme:anti-cartesian-realism",
+      "label": "互证闭环",
+      "note": "“一切思维皆为符号过程”既彻底否定了笛卡尔式无中介直觉，又要求承认符号解释项背后存在持续起作用的普遍法则与经院实在性。"
+    }
+  ],
   "works": [
     {
       "id": "peirce:work:fixation-belief",
       "title": "信念的确定",
-      "aliases": [],
+      "aliases": [
+        "The Fixation of Belief"
+      ],
       "year": "1877",
-      "maturity": "guided",
-      "description": "对比固执法、权威法、先验法与科学实验法四种消除怀疑、确立信念的路径，奠定实用主义认识论。",
+      "maturity": "deep",
+      "description": "发表于《大众科学月刊》的《科学逻辑示例》六篇系列首作，是实用主义认识论的真正发轫之作。文章从探究的生物学与心理动力学切入，对比固执法、权威法、先验法与科学实验法四种平息怀疑、确立信念的路径，阐明科学之所以唯一胜出，在于其以独立于人主观意愿的“实在”为约束并内建自我纠错机制。",
+      "edition": "共 5 节（I–V）；CP 5.358–387 / EP 1:109–123 / W 3:242–257（1877 年 11 月《大众科学月刊》初刊）",
       "source": "https://www.peirce.org/writings/p107.html",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/peirce/",
+      "readingNote": {
+        "title": "全篇导读：摆脱“真假命题堆砌”，把知识论重构为平息真实疑念的动态探究",
+        "summary": "皮尔士不问“我怎样找到绝对不可错的基础”，而问“当活生生的疑念刺痛我们的行动习惯时，哪种确定信念的方法能够经得起社会碰撞与长远检验”。",
+        "location": "The Fixation of Belief, §§I–V（CP 5.358–387 / EP 1:109–123）",
+        "closeReading": "全篇结构紧凑如一部微缩思想史剧：1）第 I–IV 节先彻底重写认识论起跑线——笛卡尔坐在炉火旁假装怀疑世界存在的只是“纸面怀疑”，真正发动探究的必然是因预期落空而引发的不安与停滞（真实疑念），而信念的本质则是“准备在特定情境下如此这般行动的习惯”；2）第 V 节随即逐层检验四种固定信念的方法，让读者亲眼看到固执法败给人的社会天性、权威法败给跨时空文化视野、先验法败给美学品味般的学派摇摆，唯有科学方法通过引入一个不受个人意愿左右的外部实在假设，使分歧能在公开实验与长期纠错中逐步收敛。",
+        "sources": [
+          {
+            "label": "Peirce.org · The Fixation of Belief 全文",
+            "url": "https://www.peirce.org/writings/p107.html"
+          },
+          {
+            "label": "SEP · Charles Sanders Peirce §3",
+            "url": "https://plato.stanford.edu/entries/peirce/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "peirce:work:fixation-belief:sec:doubt-belief-inquiry",
+          "kind": "chapter",
+          "name": "第 I–IV 节·反笛卡尔纸面怀疑、疑念刺痛与信念即行动习惯",
+          "title": "《信念的确定》第 I–IV 节·反笛卡尔纸面怀疑、疑念刺痛与信念即行动习惯",
+          "location": "§§I–IV（CP 5.358–376 / EP 1:109–115）",
+          "text": "皮尔士指出，逻辑学并非脱离生活的纸上推演，其核心在于分辨好坏推理的“引导原则”（guiding principles）。他据此直刺近代哲学源头：我们不可能像笛卡尔所宣称的那样仅凭意志决定就对一切发起普遍怀疑——纸上写下问号绝不等于心里真的在怀疑。**真实的疑念**是一种令人焦躁不安、迫使行动暂停的鲜活刺痛；相反，**信念**是一种平静满意的状态，它实质上在我们的本性中建立起一条**行动规则或习惯**（habit），指导我们一旦时机到来便如此这般行动。从疑念的刺痛挣脱出来、重新抵达稳定信念的斗争，就是**探究**（inquiry），探究的唯一直接目标就是信念的稳固确立。",
+          "editorialPassage": true,
+          "reference": "https://www.peirce.org/writings/p107.html",
+          "readingNote": {
+            "title": "精读要点：从英国心理学家亚历山大·贝恩到“信念即准备行动之习惯”",
+            "summary": "把信念从“脑海里的一幅静物图像”改成“随时准备付诸行动的倾向习惯”，一举打通了逻辑认识论与行动实践的鸿沟。",
+            "location": "CP 5.367–375（EP 1:113–115）",
+            "closeReading": "细读此处极易产生一个常见误解：皮尔士说“探究的唯一目标是平息疑念、确立信念”，岂不是根本不在乎信念本身是真是假？切莫断章取义！皮尔士紧接着澄清：1）我们固然只要一相信某事就以为它为真，因此口头上喊“追求真理”并未增添超出“追求不可动摇之稳固信念”的新操作标准；2）然而，虚假或任意拼凑的信念恰恰经不起现实撞击与他者质疑，迟早会再次被疑念撕裂——因此真正能**永久稳固**的信念，归根结底只能由能够自我纠错的科学方法逼近。皮尔士晚年更坦承，实用主义几乎只是亚历山大·贝恩“信念即人准备据此行动之物”定义的自然推论。",
+            "sources": [
+              {
+                "label": "Peirce.org · The Fixation of Belief",
+                "url": "https://www.peirce.org/writings/p107.html"
+              },
+              {
+                "label": "SEP · Pragmatism §2.1",
+                "url": "https://plato.stanford.edu/entries/pragmatism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "peirce:work:fixation-belief:sec:three-failed-methods",
+          "kind": "chapter",
+          "name": "第 V 节（上）·固执法、权威法与先验法的内在瓦解",
+          "title": "《信念的确定》第 V 节（上）·固执法、权威法与先验法的内在瓦解",
+          "location": "§V 前半（CP 5.377–383 / EP 1:115–119）",
+          "text": "皮尔士依次解剖人类历史上三种非科学固定信念的路径，且极其公允地先承认其各自的心理慰藉力，再从其内部揭示必然崩溃点：**固执法**（tenacity）像把头埋进沙里的鸵鸟，借刻意回避异见死守己见，但人的社会冲动终将令他发现他人与己看法迥异且同样理智，从而动摇信心；**权威法**（authority）由教会或国家以强制机器统一思想、镇压异端，虽在历史上创造了宏伟文明，却永远封不住一切裂缝，一旦有人见识他邦异俗，便会怀疑现行教条只是历史偶然；**先验法**（a priori）听任各路形而上学家依“合乎理性直观”自由论辩，结果却把哲学变成了类似建筑风尚或审美口味的摇摆游戏，数百年难有共识。",
+          "editorialPassage": true,
+          "reference": "https://www.peirce.org/writings/p107.html",
+          "readingNote": {
+            "title": "精读要点：为什么说皮尔士对“先验法”的嘲讽精准命中了整部近代形而上学史？",
+            "summary": "从固执到权威再到先验，皮尔士把认识论方法的演变写成一部不断扩大“自我纠错视野”的社会辩证史。",
+            "location": "CP 5.377–383（三种方法的结构对比与社会冲动瓦解机制）",
+            "closeReading": "注意皮尔士行文极富反讽与洞察力：1）**对固执法的评价**：他并未道德谴责鸵鸟，反而冷峻地说，只要你真能隔绝一切异见，固执法的确带来极佳的心理安宁——它失败不是因为“不够高尚”，而是因为人类本就是群居动物，“社会冲动”迫使个人信念必须在公共空间经受他人目光；2）**把笛卡尔、黑格尔式传统形而上学归入先验法**：在皮尔士眼里，先验哲学家自以为诉诸永恒纯粹理性，其实不过是把自己恰好觉得顺眼、合胃口的预设打扮成“自明公理”，所以才一会儿流行唯物论、一会儿时兴唯心论，就像裙摆长短随潮流摆动。唯有跳出“合乎主观口味”的圈套，才轮到第四种方法登场。",
+            "sources": [
+              {
+                "label": "Peirce.org · The Fixation of Belief",
+                "url": "https://www.peirce.org/writings/p107.html"
+              },
+              {
+                "label": "SEP · Charles Sanders Peirce §3",
+                "url": "https://plato.stanford.edu/entries/peirce/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "peirce:work:fixation-belief:sec:scientific-method",
+          "kind": "chapter",
+          "name": "第 V 节（下）·科学方法、独立实在假设与自我纠错共同体",
+          "title": "《信念的确定》第 V 节（下）·科学方法、独立实在假设与自我纠错共同体",
+          "location": "§V 后半（CP 5.384–387 / EP 1:119–123）",
+          "text": "要让信念不再受人的任性或群体偏见摆布，必须依赖某种并非人为、且对所有人同样起作用的**外在恒常性**——这正是**科学方法**的根本假设：存在着**实在之物**（real things），其性状完全独立于我们对它们的任何看法；这些实在依照恒定规律作用于我们的感官，虽然各人起点与处境不同，但只要经由公开检验与足够长远的理性推理，所有人终将被引向同一个唯一正确的结论。科学方法独一无二的优越之处在于它自带**纠错标准**——固执与权威只需不改口就永不“犯错”，唯独科学承认自己随时可能出错，并在被实在撞击时主动修正自身。",
+          "editorialPassage": true,
+          "reference": "https://www.peirce.org/writings/p107.html",
+          "readingNote": {
+            "title": "精读要点：“实在假设”本身怎么证明？皮尔士给出的不是循环论证，而是探究实践辩护",
+            "summary": "科学方法的底气不在于先验保证永不犯错，而在于它是唯一能够通过自身实践检测错误并借共同体持续逼近实在的公开机制。",
+            "location": "CP 5.384–387（EP 1:120–123）",
+            "closeReading": "皮尔士在结尾敏锐地预见到反驳者会问：“你说科学基于‘存在独立实在’这一假设，可你岂不是先假定了科学有效才能验证这一假设？”他给出四点精妙回应：1）如果真要靠实验证伪“实在存在”，实验结果反而永远不会给出反例——恰恰因为怀疑本身就预设了答案真假之别；2）人天生拥有社会性的探究本能，我们都在实际使用科学推理修正日常判断，并不曾真怀疑实在之存在；3）更核心的是，科学方法是唯一区分“正确路径与错误路径”的方法，它的失败本身就能暴露线索；4）这篇结语直接勾勒出皮尔士终生坚守的**可错论（fallibilism）与公共探究伦理**——真理不属于孤芳自赏的天才，而属于世代接力的开放共同体。",
+            "sources": [
+              {
+                "label": "Peirce.org · The Fixation of Belief",
+                "url": "https://www.peirce.org/writings/p107.html"
+              },
+              {
+                "label": "SEP · Pragmatism §2.1",
+                "url": "https://plato.stanford.edu/entries/pragmatism/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "peirce:work:clear-ideas",
       "title": "如何使我们的观念清晰",
-      "aliases": [],
+      "aliases": [
+        "How to Make Our Ideas Clear"
+      ],
       "year": "1878",
+      "maturity": "deep",
+      "description": "《科学逻辑示例》第二篇，美国实用主义的正式诞生宣言。皮尔士批判笛卡尔与莱布尼茨的“清晰明辨”旧标准，提出清晰的第三重阶梯——著名的“实用主义准则”，并通过硬度、重量、力与圣餐变质争论示范概念澄清，最后以无限探究的终极共识重新界定真理与实在。",
+      "edition": "共 4 节（I–IV）；CP 5.388–410 / EP 1:124–141 / W 3:257–276（1878 年 1 月《大众科学月刊》初刊）",
+      "source": "https://www.peirce.org/writings/p119.html",
+      "catalog": "https://plato.stanford.edu/entries/peirce/",
+      "readingNote": {
+        "title": "全篇导读：一部改写现代意义理论的短文——为何实用主义首先是“清晰方法”而非“有用即真”？",
+        "summary": "本文虽未直接出现“pragmatism”一词（由詹姆斯 1898 年正式追认），却给出了实用主义最经典、也最常被误解的准则文本。",
+        "location": "How to Make Our Ideas Clear, §§I–IV（CP 5.388–410 / EP 1:124–141）",
+        "closeReading": "精读此文须警惕把皮尔士的准则误读为庸俗功利主义或实证主义可证实原则：1）全文按“破旧清晰观（§I）→立行动习惯与实用主义准则（§II）→四项科学/神学范例演示（§III）→界定真理与实在（§IV）”四步推进；2）值得注意的是，1878 年初版在谈论“一颗从未被划擦过的钻石究竟算不算硬”时一度流露出过于狭隘的实证操作主义口吻（似乎未受检验就只是命名问题），晚年皮尔士在 1905 年《实用方义论》中郑重反悔并修正——钻石之硬在于**反事实的实在倾向**（“倘若去划擦，它就会抗拒划痕”），而非一定要实际发生过划擦。",
+        "sources": [
+          {
+            "label": "Peirce.org · How to Make Our Ideas Clear 全文",
+            "url": "https://www.peirce.org/writings/p119.html"
+          },
+          {
+            "label": "SEP · Pragmatism §2.2",
+            "url": "https://plato.stanford.edu/entries/pragmatism/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "peirce:work:clear-ideas:sec:three-grades-clarity",
+          "kind": "chapter",
+          "name": "第 I–II 节·批笛卡尔与莱布尼茨：清晰度的三重阶梯",
+          "title": "《如何使我们的观念清晰》第 I–II 节·批笛卡尔与莱布尼茨：清晰度的三重阶梯",
+          "location": "§§I–II（CP 5.388–401 / EP 1:124–132）",
+          "text": "传统逻辑教科书沿袭笛卡尔与莱布尼茨，将观念的完善停留在两重层次：第一重是**日常熟悉之清晰**，即在日常交际中能毫不迟疑地辨认某个概念而不与其他混淆，但这往往沦为主观“自以为懂”的错觉；第二重是**抽象定义之明辨**，即将概念拆解为逻辑定义条款，可莱布尼茨这套方法至多把旧货箱里的词项重新整理一遍，永远无法检验概念本身是否空转无物。皮尔士援引“信念即行动习惯”的前提指出：思维的全部功能就是产出行动习惯；若两种信念导致的全部可感实践差异完全相同，它们就只是同一信念的不同说法。由此他越过前两重，立起了概念清晰的**第三重阶梯**。",
+          "editorialPassage": true,
+          "reference": "https://www.peirce.org/writings/p119.html",
+          "readingNote": {
+            "title": "精读要点：从“脑中清晰图像”到“可检验的习惯差异”——意义论的范式革命",
+            "summary": "皮尔士一举戳穿了近代理性论把“逻辑定义顺口”当成“概念有真实内容”的幻象。",
+            "location": "CP 5.388–401（EP 1:124–132）",
+            "closeReading": "阅读前两节时可留心皮尔士的两处妙喻与一处深意：1）**音乐旋律的比喻（CP 5.397）**：思维就像一支在时间中流淌的乐曲，一个个音符本身不是音乐，贯通音符的关系模式才是——同理，信念不是静止停在意识里的观念珠子，而是由一连串感官刺激与行动反应编织成的“半休止符（习惯）”；2）**第三重清晰并不废除前两重，而是超越并统摄前两重**：科学概念仍需要日常辨认与精确定义，但唯有经受第三重实践效果准则的筛洗，才能剔除形而上学里那些“听起来定义工整、实际毫无经验差别”的伪争论（他随即拿天主教与新教关于圣餐变质论的争执作例，指出若饼酒的一切感官可检验效果丝毫未变，所谓“实体已变”在理智意义上便是空洞的）。",
+            "sources": [
+              {
+                "label": "Peirce.org · How to Make Our Ideas Clear",
+                "url": "https://www.peirce.org/writings/p119.html"
+              },
+              {
+                "label": "SEP · Charles Sanders Peirce §4",
+                "url": "https://plato.stanford.edu/entries/peirce/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "peirce:work:clear-ideas:sec:pragmatic-maxim",
+          "kind": "chapter",
+          "name": "第 II–III 节·实用主义准则与硬度、重量、力的操作分析",
+          "title": "《如何使我们的观念清晰》第 II–III 节·实用主义准则与硬度、重量、力的操作分析",
+          "location": "§§II–III（CP 5.402–404 / EP 1:132–137）",
+          "text": "皮尔士正式写下日后震动英语世界哲学史的**实用主义准则**（Pragmatic Maxim）：**“设想我们所构想的对象可能会产生哪些可设想地具有实践关涉的效果；那么，我们对这些效果的构想，就是我们对这一对象的全部构想。”** 他随即以物理学概念逐一示范：说一物“硬”，全部理智含义无非是它在多数他物刮擦下不会留下划痕；说一物有“重量”，是指若撤去支撑它就会笔直下落；至于物理学史上喋喋不休争论“力究竟是什么神秘实体”，依实用主义准则看，力无非是把分加速度按平行四边形法则合成总加速度的数学规律——除此之外，追问“力背后的神秘本体”纯属语言迷雾。",
+          "editorialPassage": true,
+          "reference": "https://www.peirce.org/writings/p119.html",
+          "readingNote": {
+            "title": "精读要点：准则里五个“设想/可能”（conceive / might conceivably）为何绝非多余赘词？",
+            "summary": "皮尔士把“可设想的实践关涉”写得如此繁复拗口，正是为了防止人把它简化成粗糙的“眼前实利”或狭隘实证主义。",
+            "location": "CP 5.402–404（准则原文与硬度、重量、力三例）",
+            "closeReading": "精读 CP 5.402 这句名言必须逐词品鉴：1）**针对“理智概念”而非情绪感叹**：皮尔士用的是“构想/概念（conception）”，准则衡量的是概念的客观语义与实验条件句（“若施以操作 X，则必出现可感现象 Y”），绝非宣称“谁听了舒服谁就对”；2）**1878 钻石案与晚年修正**：在 §III 讨论硬度时，1878 年的皮尔士随口说，一颗生在棉花堆里直到烧毁都从未被划擦过的钻石，“说它硬还是软似乎只是措辞问题”（CP 5.403）；然而到 1905 年（CP 5.453）他痛切自省，强调实用主义准则中的 **might conceivably** 指的是**反事实条件句（would-be）**——即使从未被划擦，只要其分子结构决定了“倘若划擦就会抗拒”，它就是实在地硬！这一修正标志着他彻底摆脱唯名论残余、走向成熟的经院实在论。",
+            "sources": [
+              {
+                "label": "Peirce.org · How to Make Our Ideas Clear",
+                "url": "https://www.peirce.org/writings/p119.html"
+              },
+              {
+                "label": "SEP · Pragmatism §2.2 & §2.3",
+                "url": "https://plato.stanford.edu/entries/pragmatism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "peirce:work:clear-ideas:sec:truth-reality-convergence",
+          "kind": "chapter",
+          "name": "第 IV 节·真理作为无限探究的终极共识与实在论界定",
+          "title": "《如何使我们的观念清晰》第 IV 节·真理作为无限探究的终极共识与实在论界定",
+          "location": "§IV（CP 5.405–410 / EP 1:137–141）",
+          "text": "最后，皮尔士把实用主义准则对准哲学最宏大的概念——**实在（reality）**与**真理（truth）**。按照第二重抽象定义，“实在”是独立于任何人怎么想的东西；但若放进第三重清晰度里检验，脱离探究实践的“不可知物自体”毫无实践效果可言。皮尔士由此给出名垂青史的收敛式定义：**注定最终会被所有探究者达成一致的那种意见，就是我们所谓的真理；而这一意见所表征的对象，就是实在**。即便光速测量或历史考证在不同实验室、不同起点各有偏差，只要坚持科学方法持续推进，各路探究终将像不同溪流汇入同一大海那样趋向同一极限，既不随个人臆想转移，又不把真理锁死在人类认识力永不可及的彼岸。",
+          "editorialPassage": true,
+          "reference": "https://www.peirce.org/writings/p119.html",
+          "readingNote": {
+            "title": "精读要点：皮尔士真理观的深层张力——“注定（fated）收敛”是形而上学保证还是范导希望？",
+            "summary": "这一收敛定义既清算了康德不可知物自体，又与詹姆斯“当下兑现为真”拉开距离，后来更直接启发了阿佩尔与哈贝马斯的共识真理观。",
+            "location": "CP 5.407–410（EP 1:138–141）",
+            "closeReading": "理解 §IV 须分辨两重精细含义与一处经典质疑：1）**“实在独立于你我怎么想，却不独立于一般思维”**：皮尔士在 CP 5.408 特意说明，实在不受你、我或某一有限群体当下念头的摆布，但倘若某种东西原则上永远不能在任何可能经验与长远探究中产生丝毫痕迹，谈论它就毫无意义；2）**“历史遗失事实”的难题**：批评者常拿皮尔士自己举的“海底沉睡的花朵”或“凯撒当年打了几个喷嚏”发难——如果人类灭绝前永远查不清，难道它就没有真假了吗？对此，晚年皮尔士将“注定会被达成（will be agreed）”柔化为虚拟反事实与范导希望（**“倘若探究持续得足够长远，就会趋近于此”**），以保留真理的客观独立性，同时拒绝把当前多数共识当成最终真理。",
+            "sources": [
+              {
+                "label": "Peirce.org · How to Make Our Ideas Clear",
+                "url": "https://www.peirce.org/writings/p119.html"
+              },
+              {
+                "label": "SEP · Charles Sanders Peirce §5",
+                "url": "https://plato.stanford.edu/entries/peirce/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "peirce:work:harvard-monist-pragmaticism",
+      "title": "实用主义讲演与〈一元论者〉实用方义论系列",
+      "aliases": [
+        "Harvard Lectures on Pragmatism",
+        "What Pragmatism Is",
+        "何谓实用主义"
+      ],
+      "year": "1903/1905",
+      "maturity": "deep",
+      "description": "皮尔士晚年思想的集大成文献群，合指 1903 年应詹姆斯促成在哈佛大学发表的七场实用主义讲演，以及 1905 年发表于《一元论者》（The Monist）的《何谓实用主义》《实用方义论的诸问题》系列论文。他在此以三范畴显象学、规范科学与溯因推理全面重构实用主义，并刻意新造丑词“实用方义论”（pragmaticism）以与流行实用主义划清界线。",
+      "edition": "1903 哈佛七讲（CP 5.14–212 / EP 2:133–241）与 1905《一元论者》系列（CP 5.411–463 / EP 2:331–397）",
+      "source": "https://plato.stanford.edu/entries/peirce/",
+      "catalog": "https://plato.stanford.edu/entries/pragmatism/",
+      "readingNote": {
+        "title": "文本群导读：为什么实用主义创始人要在晚年把自己的学说改名为“丑得没人想绑架”的实用方义论？",
+        "summary": "1903 与 1905 这两组晚年文献揭示了皮尔士与詹姆斯的深层分歧：皮尔士坚持实用主义是服务于普遍法则与实在论的逻辑学说，而非强调个体感受与当下效用的世界观。",
+        "location": "EP 2:133–241（1903 哈佛讲演）& EP 2:331–397（1905《一元论者》系列）",
+        "closeReading": "仅读 1877–1878 年两篇早期名文远远不足以把握成熟皮尔士的体系高度。在 1903–1905 年文献中，皮尔士把早期看似零散的方法论纳入了严谨的哲学建筑学：最底层是独立于真假判断的**显象学（Phaneroscopy）三范畴**；其上是美学、伦理学与逻辑学（符号学）三门**规范科学**（逻辑推理本质上是一种自我控制的理智伦理）；而**实用主义准则**最终在哈佛第七讲被精确界定为**溯因推理的逻辑法则**（决定哪些假说值得进入科学检验）。与此同时，他明确把“实在的普遍性与反事实条件（第三性）”确立为实用方义论的基石，以彻底阻断把真理降格为个体满意感的唯名论滑坡。",
+        "sources": [
+          {
+            "label": "SEP · Charles Sanders Peirce §§6–9",
+            "url": "https://plato.stanford.edu/entries/peirce/"
+          },
+          {
+            "label": "SEP · Pragmatism §2.3",
+            "url": "https://plato.stanford.edu/entries/pragmatism/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "peirce:work:harvard-monist-pragmaticism:sec:three-categories",
+          "kind": "chapter",
+          "name": "1903 哈佛第 2–4 讲·显象学与第一性、第二性、第三性三范畴",
+          "title": "《实用主义讲演》第 2–4 讲·显象学与第一性、第二性、第三性三范畴",
+          "location": "Harvard Lectures II–IV（CP 5.41–119 / EP 2:145–195）",
+          "text": "皮尔士以一门他称为**显象学**（Phaneroscopy，亦即不受先见遮蔽的现象描述）为哲学奠基，并借助关系逻辑的拓扑化约证明：凡呈现于心灵的一切元素都且只需归入三大不可再简化的普遍范畴。**第一性**（Firstness）是不牵涉他物的纯粹质性可能与即时感受（如一抹单纯的红、无名痛感之质）；**第二性**（Secondness）是两物迎面碰撞的粗粝事实、阻力与行动—反作用（如肩膀猛然撞上未开之门）；**第三性**（Thirdness）则是把一与二联结起来的普遍法则、连续性、习惯与符号中介（如“甲把乙赠予丙”绝不能拆成两个孤立递送动作）。皮尔士断言，近代经验论的最大盲点正是把世界压缩进第一性感觉与第二性碰撞，彻底抹杀了第三性的实在性。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/peirce/",
+          "readingNote": {
+            "title": "精读要点：从“赠予”例子看为什么“第三性”绝不能拆解为若干二元物理碰撞",
+            "summary": "三范畴不是随手凑数的黑格尔三段式，而是皮尔士借关系逻辑（化约定理）证明的最小完备结构，且一举奠定了其经院实在论与符号学根基。",
+            "location": "CP 5.41–119（尤其是第三性实在性证明，CP 5.93–107）",
+            "closeReading": "皮尔士在哈佛第四讲做了一个精彩的课堂实验来捍卫**第三性的实在性**（CP 5.93–101）：他手持一块石头问听众，“假如我松手，它一定会往下掉——我怎么知道？难道只因为过去掉过？”若自然界不存在真实起作用的普遍法则（第三性），那么所有未来预测都不过是碰运气，任何实验室规律都会化为巧合堆砌；反过来，正因为普遍规律（第三性）真实支配着具体事件（第二性），科学预测与人类习惯才成为可能。注意皮尔士对黑格尔的微妙批评：黑格尔虽然极其深刻地把握了第三性，却企图把硬邦邦的事实抗拒（第二性）与鲜活质性（第一性）统统消融进纯概念辩证法，因此丢失了实在世界的“撞击感”。",
+            "sources": [
+              {
+                "label": "SEP · Charles Sanders Peirce §6",
+                "url": "https://plato.stanford.edu/entries/peirce/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "peirce:work:harvard-monist-pragmaticism:sec:abduction-logic",
+          "kind": "chapter",
+          "name": "1903 哈佛第 6–7 讲·溯因推理、感知判断与探究经济原则",
+          "title": "《实用主义讲演》第 6–7 讲·溯因推理、感知判断与探究经济原则",
+          "location": "Harvard Lectures VI–VII（CP 5.151–212 / EP 2:208–241）",
+          "text": "传统逻辑只讲必然保真的**演绎**（deduction）与抽样检验的**归纳**（induction），却解释不了科学史上的任何新观念究竟从何而来——演绎只展开既有前提，归纳只核验现成假说，唯有**溯因推理**（abduction / retroduction）能引入全新解释性观念。其逻辑形式为：“观察到令人惊讶的事实 C；若假说 A 为真，C 便是理所当然之事；故有理由猜想 A 为真。”皮尔士更震撼地指出，连最基本的**感知判断**都是不受意识控制的极端溯因；而**实用主义准则**归根结底正是溯因推理的准入法则：只有那些能够推导出可检验经验预期、且符合**探究经济原则**（低成本、易证伪、广覆面）的假说，才配进入科学探究流程。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/peirce-logic/",
+          "readingNote": {
+            "title": "精读要点：从“发现语境”里拯救科学创造力——溯因推理与当代“最佳解释推理”",
+            "summary": "20 世纪逻辑实证主义把科学假说的诞生逐出逻辑学、扔给心理学，皮尔士却早已将“提出假说”纳入规范逻辑，并将之与实用主义准则无缝合一。",
+            "location": "CP 5.171–205（溯因公式 CP 5.189；三大实用主义纲领命题 CP 5.181）",
+            "closeReading": "哈佛第七讲堪称皮尔士认识论最耀眼的结晶，包含三条环环相扣的定理（CP 5.181）：1）“理智中无一物不先存在于感知判断之中”；2）“感知判断中包含着一般要素（第三性）”，也就是说，我们看到的从来不是杂乱无章的裸感官像素，而是带着分类与规则期待的解释性感知；3）“溯因推论悄然过渡到感知判断，两者并无截然鸿沟”。由此他解答了“为何人类在无穷多种可能假说中竟能一次次猜中自然奥秘”的奇迹：人类心智本是在自然演化中塑造出的猜想器官，加之**探究经济学**（优先检验最容易被推翻、一旦推翻能省最多功夫的假说），构成了整个科学进步的引擎。",
+            "sources": [
+              {
+                "label": "SEP · Charles Sanders Peirce §8",
+                "url": "https://plato.stanford.edu/entries/peirce/"
+              },
+              {
+                "label": "SEP · Peirce's Logic",
+                "url": "https://plato.stanford.edu/entries/peirce-logic/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "peirce:work:harvard-monist-pragmaticism:sec:what-pragmatism-is",
+          "kind": "chapter",
+          "name": "1905《何谓实用主义》·改称“实用方义论”、批主观化与批判常识论",
+          "title": "《〈一元论者〉实用方义论系列》·改称“实用方义论”、批主观化与批判常识论",
+          "location": "What Pragmatism Is & Issues of Pragmaticism（CP 5.411–463 / EP 2:331–359）",
+          "text": "眼见自己早年命名的“实用主义”在文学期刊上遭到滥用，甚至在詹姆斯与席勒笔下偏向个体情感满足与主观真理观，皮尔士在《何谓实用主义》中幽默又决绝地宣布向旧词告别，新造**实用方义论**（pragmaticism）一词——“丑得足以免遭绑架者觊觎”。他重申：己说源于康德《纯粹理性批判》中区分于道德“实践（praktisch）”的经验法则“实用（pragmatisch）”，其本质是一种实验室心智的**逻辑意义方法**；随后在《实用方义论的诸问题》中，他明确将己说锚定于两大支柱：**批判常识论**（承认人类拥有一批虽模糊可错却暂不可真怀疑的底层本能信念）与**经院实在论**（承认普遍规律与反事实可能性的真实存在）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/pragmatism/",
+          "readingNote": {
+            "title": "精读要点：皮尔士 vs 詹姆斯——美国实用主义内部最根本的哲学分叉",
+            "summary": "改名不是文人意气之争，而是“实在论逻辑方法”与“唯名论经验效用论”之间的实质哲学决裂。",
+            "location": "CP 5.411–437（What Pragmatism Is）& CP 5.438–463（Issues of Pragmaticism）",
+            "closeReading": "把 1905 年两篇《一元论者》论文与詹姆斯 1907 年《实用主义》对照阅读，能瞬间看清经典实用主义的两条分岔路：1）**对“效果”的理解不同**：詹姆斯看重信念给具体个体当下生活带来的实际效益、情感振奋与经验兑现；皮尔士坚决拒绝把真理还原为个体满足或已发生的孤立事件，强调概念意义在于**一般性的自我控制行为习惯**以及“倘若如此操作，就会如此发生”的普遍条件法则；2）**批判常识论（Critical Common-sensism）**：在苏格兰常识学派与激进怀疑论之间，皮尔士指出我们确有一批无可真疑的常识底色（如“火会烫伤人”），但它们永远是模糊的、在科学演进边界上仍接受批判修正的——这使他的可错论既有稳固起点，又不陷入教条僵化。",
+            "sources": [
+              {
+                "label": "SEP · Pragmatism §2.3",
+                "url": "https://plato.stanford.edu/entries/pragmatism/"
+              },
+              {
+                "label": "SEP · Charles Sanders Peirce §9",
+                "url": "https://plato.stanford.edu/entries/peirce/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "peirce:work:semiotics-writings",
+      "title": "符号学与逻辑文稿选",
+      "aliases": [
+        "Logic as Semiotic",
+        "Writings on Semeiotic",
+        "皮尔士符号学文选"
+      ],
+      "year": "1867–1908",
+      "maturity": "deep",
+      "description": "皮尔士横跨四十年的符号学（Semeiotic）核心文稿，涵盖早期《论新范畴表》（1867）、1903 年《大纲》（Syllabus）中的符号分类理论（CP 2.227–308 / EP 2:272–299）以及晚年致维多利亚·韦尔比夫人的经典通信（EP 2:477–491）。他将广义逻辑等同于普遍符号学，建立“符号—对象—解释项”三元不可约模型与著名的图像/指示/象征三分法。",
+      "attribution": "按主题汇集之核心论文、讲义大纲与书信（CP 2.227–308; EP 2:272–299, 477–491）",
+      "edition": "CP Vol. 2 Book II；EP 2 Chs. 20–21 & Ch. 32（致韦尔比夫人信）",
+      "source": "https://plato.stanford.edu/entries/peirce-semiotics/",
+      "catalog": "https://plato.stanford.edu/entries/peirce-semiotics/",
+      "readingNote": {
+        "title": "文稿导读：为什么皮尔士把整个逻辑学都称作“符号学”？",
+        "summary": "与索绪尔把符号学限定为社会语言系统中的“能指—所指”不同，皮尔士从逻辑与认识论出发，把宇宙间一切表意与推理活动都纳入动态三元符号过程。",
+        "location": "EP 2:272–299（1903 Syllabus）& EP 2:477–491（1908 致韦尔比夫人信）",
+        "closeReading": "当代符号学有两大源头：瑞士语言学家索绪尔与美国哲学家皮尔士。研读皮尔士符号学文稿最要紧的是跳出“符号=语言文字”的狭隘视野：在皮尔士眼里，风向标指示风向、体温计水银柱升高、蜜蜂摇摆舞、几何图表乃至人类大脑中的全部思想，都是符号运作（semiosis）。他先后构建了包含 3 组三分法（共计 10 类基础符号，晚年更扩充至 66 类）的精密分类学，其中以依据符号与对象之关系所分的**图像（icon）、指示（index）、象征（symbol）**流传最广，深刻塑造了莫里斯、雅各布森、艾柯与德勒兹电影理论。",
+        "sources": [
+          {
+            "label": "SEP · Peirce's Theory of Signs",
+            "url": "https://plato.stanford.edu/entries/peirce-semiotics/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "peirce:work:semiotics-writings:sec:triadic-sign",
+          "kind": "chapter",
+          "name": "《逻辑作为符号学》·符号—对象—解释项三元关系与无限释义",
+          "title": "《符号学与逻辑文稿选》·符号—对象—解释项三元关系与无限释义",
+          "location": "CP 2.227–232 & 1908 致韦尔比夫人信（EP 2:272–275, 477–482）",
+          "text": "皮尔士给出经典的三元定义：**符号（Sign / Representamen）**是在某一方面或以某种能力对某人代表某物之物；它诉诸该人，在其心灵中创造出一个等价的或更发达的符号，后者称为原符号的**解释项（Interpretant）**；而原符号所代表之物，即是其**对象（Object）**。这三个项构成一条不可拆分的第三性关系：脱离对象，符号只是无意义的物理痕迹；脱离解释项，黑烟与火焰仅是纯因果关联而非“烟作为火的符号”。更进一步，由于解释项自身又是新的符号，它必然唤起下一轮解释项，形成开放延展的**无限释义链**（unlimited semiosis），直至在实践行动中沉淀为终极的**习惯改变**（最终逻辑解释项）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/peirce-semiotics/",
+          "readingNote": {
+            "title": "精读要点：皮尔士“解释项”绝不是“解释者这个人”，而无限释义也不会滑向德里达式虚无漂移",
+            "summary": "区分“动力对象 vs 直接对象”以及“最终解释项作为行动习惯”，才能避开后现代符号学对皮尔士的最大误读。",
+            "location": "CP 2.228, CP 5.475–491（终极逻辑解释项与习惯）；EP 2:477–482",
+            "closeReading": "细读三元符号模型须辨清两个极易混淆的枢纽：1）**解释项（Interpretant）≠ 解释者（Interpreter）**：解释项是符号在解释者（或解释系统）中所激发出的**意义效应或译释符号**（例如听到“火！”这一声喊叫，脑中涌出的火灾意象、奔跑动作或对“着火”的定义）；2）**两重对象与反相对主义锚点**：皮尔士在晚年通信中细致区分了符号内显露的**直接对象**（immediate object）与独立于符号之外、不断迫使符号修正的**动力对象**（dynamical object）；与此同时，他明确指出无限符号转换并非漫无边际的文字游戏——最终逻辑解释项不是又一个词，而是**行动习惯的真实改塑**（CP 5.491），这就把符号学与实用主义准则严密焊合在了一起。",
+            "sources": [
+              {
+                "label": "SEP · Peirce's Theory of Signs §§1–3",
+                "url": "https://plato.stanford.edu/entries/peirce-semiotics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "peirce:work:semiotics-writings:sec:icon-index-symbol",
+          "kind": "chapter",
+          "name": "《符号分类大纲》·图像、指示与象征三分法及其逻辑功能",
+          "title": "《符号学与逻辑文稿选》·图像、指示与象征三分法及其逻辑功能",
+          "location": "1903 Syllabus《命名与分类》（CP 2.243–253, 2.274–308 / EP 2:291–299）",
+          "text": "在符号的诸种分类中，最具跨学科穿透力的是皮尔士依“符号凭何指向对象”确立的三分法，恰好一一对应他的三范畴：**图像（Icon，第一性）**凭借自身固有质性与对象的相似性表意（如肖像画、地图、代数公式结构），哪怕对象不存在仍具相似潜能；**指示（Index，第二性）**凭借与对象的真实时空接触或物理因果牵连指向对象（如风向标指风、烟雾示火、人称代词“这/我”、脚印），强行把注意力拉向现实个别物；**象征（Symbol，第三性）**则纯粹依靠社会约定、习惯或普遍法则与对象挂钩（如绝大多数语言词汇、交通红灯与数学常数符号）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/peirce-semiotics/",
+          "readingNote": {
+            "title": "精读要点：为什么说一个完整科学命题必须同时调动图像、指示与象征三者？",
+            "summary": "切忌把三类符号当成互斥的死抽屉——在皮尔士眼里，最精密的科学思维与日常语言恰恰是三者的复合协同。",
+            "location": "CP 2.247–249, CP 2.274–308（EP 2:291–299）",
+            "closeReading": "这一三分法的惊人哲学深度在于它解决了“语言如何锚定真实世界”的古老难题：1）单靠**象征**（纯约定的普遍词项，如“苹果”“红色”），话语永远悬浮在抽象一般性里，指不出究竟在说现实中的哪一只苹果；2）因此命题必须借助**指示**（如“这只”“此刻”“坐标位置”）像手指一样把普遍概念强行钉在当下的实在对象（第二性）上；3）至于推理和发现新关系，则离不开**图像**（特别是“图表式图像”diagram，如几何图形、化学结构式与皮尔士自创的逻辑“存在图”）——因为通过操作图表本身，就能直接“看”出隐含其中的新逻辑推论。日常一帧摄影照片就同时具有物理感光因果（指示）与视觉酷似（图像）的双重属性。",
+            "sources": [
+              {
+                "label": "SEP · Peirce's Theory of Signs §2",
+                "url": "https://plato.stanford.edu/entries/peirce-semiotics/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "peirce:work:cognition-series",
+      "title": "认识能力论争三篇",
+      "aliases": [
+        "Journal of Speculative Philosophy Series",
+        "关于人所声称的某些能力的若干问题",
+        "四无能的若干后果"
+      ],
+      "year": "1868–1869",
       "maturity": "guided",
-      "description": "首次正式提出著名的“实用主义准则”，以硬度、重量与力为例示范从可检验实践后果界定科学概念。",
-      "readingNote": null,
+      "description": "青年皮尔士发表于《思辨哲学杂志》的三篇奠基论文（《关于人所声称的某些能力的若干问题》《四无能的若干后果》《有效定律之依据》）。他逐条击碎笛卡尔主义的四大迷思——内省能力、无前提直觉、脱离符号的思维以及不可知之物概念——宣告人本身即是一个演化中的符号，并首次阐发经院实在论与无限探究共同体构想。",
+      "edition": "CP 5.213–357 / EP 1:11–82 / W 2:193–272（1868–1869《思辨哲学杂志》）",
+      "source": "https://plato.stanford.edu/entries/peirce/",
+      "catalog": "https://plato.stanford.edu/entries/peirce/",
+      "readingNote": {
+        "title": "文本群导读：29 岁皮尔士对笛卡尔主义发起的“四无能”总清算",
+        "summary": "早在《信念的确定》问世前九年，皮尔士已在这组论文中立起反基础主义、符号中介论与反唯我论的整个哲学地基。",
+        "location": "CP 5.213–357（尤其“四无能”总纲 CP 5.265；“人即符号” CP 5.313–314）",
+        "closeReading": "《四无能的若干后果》开篇列出的四项“人类无能”（CP 5.265）堪称近代认识论转向的分水岭：① 我们没有脱离外在事实推论的纯粹内省力；② 我们没有不依赖先前认识的无中介直觉；③ 我们没有脱离符号的思维能力；④ 我们根本无法构想绝对不可知之物。基于这四条，皮尔士指出自我意识并非先天透明起点，而是儿童在遭遇他人证言与自身错误（无知与谬误）时逐步推论出来的；一切认识皆为连续的符号推理流，而非立在某一绝对孤点上的几何大厦。",
+        "sources": [
+          {
+            "label": "SEP · Charles Sanders Peirce §2",
+            "url": "https://plato.stanford.edu/entries/peirce/"
+          }
+        ]
+      },
       "sections": []
     }
   ]

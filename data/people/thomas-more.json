@@ -11,44 +11,367 @@
   "dates": "1478–1535",
   "era": "renaissance",
   "domain": "politics",
-  "maturity": "catalog",
-  "summary": "英国文艺复兴人文主义大师与现代“乌托邦”政治想象的开创者。莫尔在《乌托邦》中借“羊吃人”的圈地批判直指私有制与贫富撕裂，并以公有制海岛反照欧洲现实政治的荒谬。",
+  "maturity": "deep",
+  "summary": "英国文艺复兴人文主义大师、法学家与现代“乌托邦”政治想象的开创者。莫尔在代表作《乌托邦》中构筑起双层反讽对话：卷一借“羊吃人”的圈地控诉与“入仕之辩”直击近代早期欧洲的贫困、酷刑与宫廷腐败；卷二则以废除私有制与货币的乌托邦公社为镜，将人类社会一切顽疾的根源追至“骄傲”（superbia）。晚年出任英格兰大法官后，他因拒绝违背良心宣誓承认亨利八世的教会至尊而入狱伦敦塔，在狱中撰成《逆境慰藉对话录》，最终以身殉良心。",
+  "scopeNote": "早年受教于牛津并研习英格兰普通法，在伦敦卡尔特会修院体验隐修四年后选择在俗从政与著述，与伊拉斯谟、约翰·科利特结成北方人文主义核心圈。约 1513–1518 年以拉丁与英语双语撰写未竟的僭政解剖名篇《理查三世史》；1515 年出使佛兰德斯期间构思并先写定《乌托邦》卷二，1516 年返英后补写卷一“入仕之辩”框架，托伊拉斯谟与彼得·吉尔斯协助于 1516 年底在鲁汶首刊（1518 年巴塞尔弗罗本定本最具权威）。1520 年代卷入反路德与反廷代尔的护教论战（如《驳异端对话录》），1529 年出任英格兰大法官，1532 年因反对亨利八世离婚与王权凌驾教会而辞职；1534 年拒绝签署《王位继承法》誓词被囚伦敦塔，在狱中写就《逆境慰藉对话录》（1553 年首刊）与《基督受难记》未完稿，1535 年 7 月被处斩，其英文全集由侄子威廉·拉斯泰尔于 1557 年整理刊行。",
   "source": "https://plato.stanford.edu/entries/thomas-more/",
+  "additionalSources": [
+    {
+      "label": "Center for Thomas More Studies · Digital Library",
+      "url": "https://thomasmorestudies.org/library/"
+    },
+    {
+      "label": "Center for Thomas More Studies · Utopia（拉英对照研究本）",
+      "url": "https://thomasmorestudies.org/wp-content/uploads/2023/05/CTMS-Utopia-2023.pdf"
+    },
+    {
+      "label": "Project Gutenberg · Utopia",
+      "url": "https://www.gutenberg.org/ebooks/2130"
+    }
+  ],
+  "corpus": {
+    "note": "国际学界唯一标准批判全集为耶鲁大学出版社 15 卷本 The Complete Works of St. Thomas More（1963–1997，简称 CWTM）：《理查三世史》入 CWTM 2（Richard S. Sylvester 编），《乌托邦》拉丁校本与英译长注本入 CWTM 4（Edward Surtz & J. H. Hexter 编，1965），《逆境慰藉对话录》入 CWTM 12（Louis L. Martz & Frank Manley 编，1976）。《乌托邦》通行简明英译另有 George M. Logan & Robert M. Adams 剑桥政治思想史本；中文通行戴镏龄、刘麟生等译本。",
+    "references": [
+      {
+        "label": "SEP · Thomas More 主条目",
+        "url": "https://plato.stanford.edu/entries/thomas-more/"
+      },
+      {
+        "label": "Center for Thomas More Studies · Utopia PDF",
+        "url": "https://thomasmorestudies.org/wp-content/uploads/2023/05/CTMS-Utopia-2023.pdf"
+      },
+      {
+        "label": "Center for Thomas More Studies · Library",
+        "url": "https://thomasmorestudies.org/library/"
+      },
+      {
+        "label": "Project Gutenberg · Utopia（英译全文）",
+        "url": "https://www.gutenberg.org/ebooks/2130"
+      }
+    ]
+  },
   "keywords": [
     "乌托邦",
-    "财产制度批判",
+    "私有制批判",
+    "委婉哲学",
+    "骄傲",
+    "宗教宽容",
     "良心自由"
+  ],
+  "featuredWorkTitles": [
+    "乌托邦",
+    "逆境慰藉对话录",
+    "理查三世史"
   ],
   "themes": [
     {
       "id": "thomas-more:theme:utopia-property",
-      "title": "乌托邦构想与私有制批判",
-      "guide": "第一卷痛陈圈地运动和严刑峻法如何制造盗贼，第二卷构想废除私有财产与货币的乌托邦社会，以理想反镜检验现实制度的正义。",
+      "title": "私有制、骄傲病根与公有共同体",
+      "guide": "莫尔并非停留在对贫穷的泛泛同情，而是把英国圈地运动“羊吃人”的惨状与欧洲严刑峻法的荒谬追溯到制度根源：私有财产与货币制度把荣誉绑在炫耀与占有之上，滋长了一切瘟疫之母——“骄傲”（superbia）。《乌托邦》卷二由此展开一场思想实验：若废除私有制与货币、实行普遍六小时劳作与公共分配，一个仅凭自然理性的共同体究竟能达到何种公正与富足？",
       "workIds": [
         "thomas-more:work:utopia"
       ]
     },
     {
       "id": "thomas-more:theme:counsel-conscience",
-      "title": "哲人入仕与良心底线",
-      "guide": "深思人文主义学者究竟应远离污浊宫廷还是入朝劝谏君主；莫尔最终因拒绝违背良心承认亨利八世的宗教至尊而从容赴死。",
+      "title": "哲人入仕、委婉哲学与良心底线",
+      "guide": "贯穿莫尔一生著述与从政生涯的最尖锐张力，是人文主义者究竟应当像拉斐尔·希斯拉德那样因厌恶宫廷腐败而拒绝入仕，还是像对话中的“莫尔”那样践履“委婉哲学”（philosophia civilior）——留在浑浊政治舞台上竭力“化大恶为小恶”。当亨利八世要求臣下在违背良心与丧失性命间抉择时，莫尔以沉默和赴死划出了政治妥协不可逾越的良心底线。",
+      "workIds": [
+        "thomas-more:work:utopia",
+        "thomas-more:work:dialogue-of-comfort"
+      ]
+    },
+    {
+      "id": "thomas-more:theme:pleasure-toleration",
+      "title": "德性快乐论与理性宗教宽容",
+      "guide": "在《乌托邦》卷二中，莫尔别出心裁地把伊壁鸠鲁式快乐论、斯多葛“顺应自然”与基督教永生盼望熔于一炉，论证真正持久的快乐在于健康、理性求知与行善助人，而非虚荣享乐。在宗教制度上，乌托邦缔造者乌托普斯王规定信仰不得以暴力强迫，只要不否定灵魂不朽与神明赏善罚恶的公共道德底线，一切和平辩论与多元礼拜均受法律保护。",
       "workIds": [
         "thomas-more:work:utopia"
       ]
+    },
+    {
+      "id": "thomas-more:theme:tribulation-tyranny",
+      "title": "僭政批判与逆境中的灵性慰藉",
+      "guide": "从早年未竟的《理查三世史》对冷酷僭主阴谋心理的犀利刻画，到晚年伦敦塔狱中所著《逆境慰藉对话录》，莫尔始终直面世俗强权如何借恐惧与伪善摧折人性。他在狱中以奥斯曼压境下的匈牙利为隐喻，逐层检验古典斯多葛与自然哲学的慰藉限度，指出面对剥夺自由、严刑与死亡的终极考验，唯有超越尘世成败的信仰盼望与清明良心能赋予人真正的内在自由。",
+      "workIds": [
+        "thomas-more:work:dialogue-of-comfort",
+        "thomas-more:work:richard-iii"
+      ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "thomas-more:theme:counsel-conscience",
+      "to": "thomas-more:theme:utopia-property",
+      "label": "结构诊断",
+      "note": "《乌托邦》卷一关于“哲人能否劝谏君主”的辩论之所以陷入僵局，正因为希斯拉德指出：只要私有制与金钱至上的结构不除，一切枝节改良都如同给绝症病人敷止痛膏。"
+    },
+    {
+      "from": "thomas-more:theme:utopia-property",
+      "to": "thomas-more:theme:pleasure-toleration",
+      "label": "伦理展开",
+      "note": "公有制与六小时劳作的最终目的不是集体苦行，而是把民众从无休止的糊口焦虑和攀比虚荣中解放出来，使心灵有余暇追求高尚快乐、博雅求知与平和的宗教信仰。"
+    },
+    {
+      "from": "thomas-more:theme:counsel-conscience",
+      "to": "thomas-more:theme:tribulation-tyranny",
+      "label": "悲剧收束",
+      "note": "早年主张以“委婉哲学”入朝纠偏的莫尔，最终在亨利八世专制王权面前碰到了无法再迂回妥协的硬墙，《逆境慰藉对话录》正是这一入仕理想走到良心绝境后的灵魂答卷。"
+    },
+    {
+      "from": "thomas-more:theme:pleasure-toleration",
+      "to": "thomas-more:theme:tribulation-tyranny",
+      "label": "理信张力",
+      "note": "乌托邦展示的是“仅凭自然理性所能企及的最高伦理与宽容”，而伦敦塔狱中的对话录进一步追问：当现实暴政粉碎一切世俗安乐时，自然理性之外的恩典与殉道良心何以托底。"
+    }
+  ],
   "works": [
     {
       "id": "thomas-more:work:utopia",
       "title": "乌托邦",
-      "aliases": [],
+      "aliases": [
+        "Utopia",
+        "De optimo rei publicae statu deque nova insula Utopia"
+      ],
       "year": "1516",
-      "maturity": "guided",
-      "description": "以虚构航海家拉斐尔的对话体裁揭示近代早期资本主义原始积累的残酷，开创西方现代理想国叙事传统。",
+      "maturity": "deep",
+      "description": "西方现代“乌托邦”政治想象与资本主义原始积累批判的开山之作。全书拉丁文正题为《关于最完美国家制度与乌托邦新岛的既有益又有趣的金书》，分上下两卷：卷一借与虚构航海家拉斐尔·希斯拉德的安特卫普对话剖析英国圈地惨剧与哲人入仕困境，卷二系统呈现公有制海岛乌托邦的政治、经济、伦理与宗教制度，并在结尾留下极具人文主义反讽深度的开放悬念。",
+      "attribution": "1515 年先在佛兰德斯写成卷二主体，1516 年返英后补写卷一“入仕之辩”与书信框架；1516 年 12 月经伊拉斯谟协助于鲁汶初版，1518 年巴塞尔弗罗本刊行修订定本",
+      "edition": "Utopia（卷一、卷二及人文主义友人序跋信札）；标准本 CWTM 4（Surtz & Hexter, Yale UP 1965）；简明英译 Logan & Adams（Cambridge UP）",
       "source": "https://thomasmorestudies.org/wp-content/uploads/2023/05/CTMS-Utopia-2023.pdf",
       "catalog": "https://plato.stanford.edu/entries/thomas-more/",
-      "readingNote": null,
+      "readingNote": {
+        "title": "全书导读：拉丁语双关“乌托邦”（无何有之乡 / 美好之乡）里的严肃反讽",
+        "summary": "切勿把《乌托邦》简单读成莫尔毫无保留的政治施政纲领——它是一场以柏拉图与卢奇安为模范、借多重希腊语双关人名地名布设的苏格拉底式思想实验。",
+        "location": "Utopia, Books I–II（CWTM 4:46–247）",
+        "closeReading": "读懂《乌托邦》必须同时抓住“成书次序”与“语言游戏”两把钥匙：1）**先卷二、后卷一的结构秘密**：历史学家赫克斯特（J. H. Hexter）考证，莫尔 1515 年先写就卷二对乌托邦的描述，1516 年面对亨利八世招揽入阁的切身抉择，才补写卷一紧张无比的“入仕之辩”，令全书从单纯异域游记升华为对政治实践限度的深层反思；2）**希腊语双关提示反讽距离**：书名 *Utopia* 双关“乌有之地”（ou-topos）与“至善之地”（eu-topos），主讲人姓氏 *Hythlodaeus* 意为“胡言乱语的专家”，乌托邦首都 *Amaurotum* 意为“朦胧之城”，河流 *Anydrus* 意为“无水之河”——莫尔借此不断提醒读者保持审慎批判距离，既不可把乌托邦当成可直接照搬的蓝图，更不可因其理想化而无视它对欧洲现实不义的尖锐照妖镜功能。",
+        "sources": [
+          {
+            "label": "SEP · Thomas More §3",
+            "url": "https://plato.stanford.edu/entries/thomas-more/"
+          },
+          {
+            "label": "Center for Thomas More Studies · Utopia",
+            "url": "https://thomasmorestudies.org/wp-content/uploads/2023/05/CTMS-Utopia-2023.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "thomas-more:work:utopia:sec:book1-enclosure",
+          "kind": "chapter",
+          "name": "卷一前半·“羊吃人”的圈地运动与酷刑治盗之谬",
+          "title": "《乌托邦》卷一前半·“羊吃人”的圈地运动与酷刑治盗之谬",
+          "location": "卷一（莫顿枢机餐桌对话；CWTM 4:58–85）",
+          "text": "卷一借拉斐尔回忆在坎特伯雷大主教莫顿枢机餐桌上的辩论，撕开都铎王朝繁华表象下触目惊心的社会伤口。面对一位英格兰律师炫耀“哪怕一次绞死二十名窃贼，盗贼仍层出不穷”的困惑，拉斐尔痛斥严刑峻法既不公义又毫无实效：把偷窃微薄财物与杀人同处绞刑，只会逼迫窃贼为灭口而杀人。真正的罪魁祸首不在穷人本性堕落，而在欧洲与英国的结构性掠夺——贵族供养大批不事生产的闲散家丁，一旦裁员便流为盗匪；更惨烈的是**“绵羊吃人”的圈地运动**：贪婪的领主、乡绅乃至修道院长为牟取羊毛厚利，拆毁农舍与村镇，把大片耕地圈为牧场，致使世代耕作的佃农携老扶幼流离失所，落入“先制造出窃贼，再把他们送上绞架”的冷血闭环。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/thomas-more/",
+          "readingNote": {
+            "title": "精读要点：为什么马克思在《资本论》原始积累章专门征引这一段落？",
+            "summary": "莫尔是欧洲最早从政治经济学结构而非单纯个人道德缺陷来解释贫困与犯罪的思想家之一。",
+            "location": "Utopia, Book I（“羊吃人”段见 CWTM 4:64–71；波利勒里特人劳役惩戒替代死刑见 CWTM 4:74–79）",
+            "closeReading": "精读餐桌辩论可见三层穿透力：1）**犯罪的社会归因转向**：中世纪常规说教往往把行窃归咎于个人原罪与懒惰，莫尔却通过细致追踪解甲士兵、失地佃农与垄断畜牧业的经济链条，揭示大规模犯罪是特定财产与生产关系的系统性产物——三个半世纪后，马克思在《资本论》第一卷第 24 章第 2–3 节专门引用《乌托邦》本段，作为英国资本主义原始积累血腥开端的头号见证；2）**现代刑罚预防观的先声**：借虚构的波利勒里特人（Polylerites）以有期公益劳动和补偿被害人取代死刑的方案，莫尔比贝卡利亚早两百五十年提出罪刑相称与教化更生原则；3）**莫顿枢机的开放倾听**：莫尔特意把早年提携自己的莫顿塑造成肯压制顽固律师、认真思索改革试点的贤明政治家，微妙暗示开明劝谏并非全无可能。",
+            "sources": [
+              {
+                "label": "SEP · Thomas More §3",
+                "url": "https://plato.stanford.edu/entries/thomas-more/"
+              },
+              {
+                "label": "Center for Thomas More Studies · Utopia",
+                "url": "https://thomasmorestudies.org/wp-content/uploads/2023/05/CTMS-Utopia-2023.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "thomas-more:work:utopia:sec:book1-counsel",
+          "kind": "chapter",
+          "name": "卷一后半·哲人入仕之辩、委婉哲学与柏拉图先声",
+          "title": "《乌托邦》卷一后半·哲人入仕之辩、委婉哲学与柏拉图先声",
+          "location": "卷一后半（入仕之辩与私有制总评；CWTM 4:86–109）",
+          "text": "听完拉斐尔洞见后，彼得·吉尔斯与对话中的“莫尔”力劝他效法柏拉图所望，出任欧洲君王顾问以造福苍生。拉斐尔却冷峻回绝：当今国王满脑子只想扩土征战与搜刮税赋，御前会议里全是阿谀之徒，若哲人进宫直言反战与爱民，必被斥为疯子或反被同化为暴政帮凶。针对拉斐尔的决绝，“莫尔”随即亮出著名的**“委婉哲学”**（philosophia civilior，亦有译“公民哲学”）：不同于不看场合硬套教条的学院哲学，审慎的公民哲学懂得辨识眼前正在上演的剧目，绝不在普劳图斯喜剧演到一半时跳上台硬背塞涅卡悲剧台词；“当你不能从根本上根除错误观念时，不可就此弃船而逃，而应以迂回策略尽力引导，**凡不能化为至善者，至少设法使其为害最轻**”。拉斐尔却断然驳回这种妥协只会迫使哲人替坏政策背书，并直接援引柏拉图《理想国》宣告：**“凡私有制存在、一切以金钱衡量之处，公义与普遍繁荣绝无可能”**，由此自然引出卷二对乌托邦的全面讲述。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/thomas-more/",
+          "readingNote": {
+            "title": "精读要点：谁在《乌托邦》卷一里代表真正的托马斯·莫尔——拉斐尔，还是对话中的“莫尔”？",
+            "summary": "二者并非简单的一正一反，而是莫尔本人在 1516 年面临亨利八世延揽入阁前夕，把内心撕扯成两半所展开的公开自我辩难。",
+            "location": "Utopia, Book I（philosophia civilior 与演剧/暴风雨航船喻见 CWTM 4:98–103；柏拉图与私有制争论见 CWTM 4:102–107）",
+            "closeReading": "卷一后半是文艺复兴政治哲学最精彩的“知识分子与权力”辩论：1）**两种古典范式的碰撞**：拉斐尔立于激进柏拉图主义立场（若君主不为哲人，哲人宁可置身事外，以免弄脏双手），而角色“莫尔”立于西塞罗式积极公民人文主义（vita activa），主张以审慎与修辞介入现实政治，减轻人间疾苦；2）**令人唏嘘的历史反讽**：现实中的托马斯·莫尔在写完卷一不到两年便选择了角色“莫尔”的道路，踏入亨利八世宫廷并官至大法官，可最终命运却惨烈应验了拉斐尔的预言——当暴君要求绝对服从时，迂回演戏的空间终究耗尽；3）**对话中“莫尔”对公有制的当场质疑（CWTM 4:106–107）**：值得注意的是，角色“莫尔”当即提出亚里士多德《政治学》卷二式的经典反驳——若无私产激励，人人懒惰推诿，岂不陷入普遍匮乏与失序？卷二正是拉斐尔对这一经典难题的系统回应。",
+            "sources": [
+              {
+                "label": "SEP · Thomas More §3",
+                "url": "https://plato.stanford.edu/entries/thomas-more/"
+              },
+              {
+                "label": "Center for Thomas More Studies · Utopia",
+                "url": "https://thomasmorestudies.org/wp-content/uploads/2023/05/CTMS-Utopia-2023.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "thomas-more:work:utopia:sec:book2-commonwealth",
+          "kind": "chapter",
+          "name": "卷二前半·公有制经济、六小时劳作与共和城邦构造",
+          "title": "《乌托邦》卷二前半·公有制经济、六小时劳作与共和城邦构造",
+          "location": "卷二前半（地理、城邦、官制、劳作与公共生活；CWTM 4:110–159）",
+          "text": "卷二细致描摹乌托邦这座由五十四座布局整齐的城市构成的半月形海岛联邦。政治上实行自下而上的代议共和：每三十户公选一名官员（Syphogrant），层层推举出终身制但若企图僭政即遭罢黜的行政首脑（Princeps），一切重大决议须经公民讨论且严禁在议会外密谋以防僭政。经济上彻底**废除私有财产与货币**：房屋每十年抽签轮换，门不上锁，所需物资凭需要从公共仓库自由领取；为羞辱世人对金银的病态迷恋，乌托邦人专门用黄金打造便溺器皿与罪犯脚镣。面对“公有制会导致懒惰短缺”的质疑，拉斐尔算了一笔犀利的政治经济账：欧洲之所以大多数人终日苦作却衣食无着，只因无数贵族、僧侣、仆从与奢侈品匠人不事有用生产；乌托邦消除一切寄生阶层、男女全员务农习艺并实行城乡两年轮耕，因此每人每天**只需工作六小时**，便足以创造充裕物资并享有大量闲暇从事公共讲座与心智修养。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/thomas-more/",
+          "readingNote": {
+            "title": "精读要点：莫尔的乌托邦公有制与柏拉图《理想国》有何本质区别？",
+            "summary": "柏拉图只要求少数卫士阶层废除私产与家庭，而莫尔却把公有制推广到全体普通劳动者，同时坚定保留了作为社会细胞的一夫一妻核心家庭。",
+            "location": "Utopia, Book II（官制 CWTM 4:122–125；六小时劳作与消除寄生阶层 CWTM 4:126–135；金银作便器 CWTM 4:150–153）",
+            "closeReading": "细读卷二前半的制度设计，能发现莫尔既超前又严峻的双重面相：1）**对柏拉图的基督教人文主义改造**：莫尔没有照搬柏拉图《理想国》卷五“公妻共子”和等级分化的卫士精英制，而是以血缘家庭、公共食堂（兼含修道院集体用膳色彩）和农艺轮作支撑全民平等，把“闲暇与博雅求知”从特权贵族的专利变成了普通手工业者的日常权利；2）**隐藏的纪律与监控张力**：现代学者也敏锐指出乌托邦秩序的严密甚至压抑一面——衣着统一简朴、离城旅行需持通行证、废除酒馆与暗室以使人“时刻处于众人注视之下”（omnium oculi），且保留由战俘与重罪犯充当的苦役奴隶承担屠宰等脏活。这种“平等富足”与“高度齐一规训”的并存，恰恰埋下了此后五百年乌托邦与反乌托邦文学绵延不绝的核心张力。",
+            "sources": [
+              {
+                "label": "SEP · Thomas More §3",
+                "url": "https://plato.stanford.edu/entries/thomas-more/"
+              },
+              {
+                "label": "Project Gutenberg · Utopia",
+                "url": "https://www.gutenberg.org/ebooks/2130"
+              }
+            ]
+          }
+        },
+        {
+          "id": "thomas-more:work:utopia:sec:book2-ethics-pride",
+          "kind": "chapter",
+          "name": "卷二后半·德性快乐论、宗教宽容、骄傲病根与反讽收束",
+          "title": "《乌托邦》卷二后半·德性快乐论、宗教宽容、骄傲病根与反讽收束",
+          "location": "卷二后半（伦理、战争、宗教、骄傲总论与结尾；CWTM 4:160–247）",
+          "text": "卷二后半深入乌托邦的精神内核。在伦理学上，乌托邦人将**“顺应自然地生活”**（即遵从理性）与追求**真实快乐**结合起来，并以灵魂不朽与上帝赏善罚恶的理性预设为支撑：凡以炫耀华服、宝石或虐杀猎物为乐者皆属虚妄伪乐，唯有身体健康、心智求知、审美愉悦与助人行善才是值得追求的真乐。在宗教上，缔造者乌托普斯王目睹教派纷争之祸，立法确立**和平的宗教宽容**——人人可自由信仰并用温和说理传道，但严禁暴力强迫与谩骂狂热；唯独公开否定灵魂不朽与天意公义者不得担任公职，以免其暗中践踏法律。全书临近尾声，拉斐尔痛斥现世欧洲国家不过是“富人借公共名义谋取私利的共谋”，而唯有连根拔除**“骄傲”（superbia）——这一“以他人苦难衬托自身优越的万恶之母”**——人类才可能得救。然而全书最后两页，“莫尔”却悄然保留异议：虽钦佩乌托邦诸多制度，却坦言自己“难以苟同其废除货币与共有财物”，并留下一句意味深长的名言：**“乌托邦共和国里有许多制度，我极愿在我们自己的城邦中见到，尽管说实话，是愿望多于期待。”**",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/thomas-more/",
+          "readingNote": {
+            "title": "精读要点：从“骄傲”到莫尔结尾的审慎保留——为什么乌托邦既是镜子又是问号？",
+            "summary": "乌托邦人在未获基督教启示之前便单凭自然理性实现了博爱、勤俭与宽容，这本身就是对自诩虔诚却贪婪好战的欧洲基督教世界最辛辣的羞辱。",
+            "location": "Utopia, Book II（快乐论 CWTM 4:160–179；宗教宽容 CWTM 4:218–225；骄傲 superbia 与结尾 CWTM 4:240–247）",
+            "closeReading": "细读收尾段落需把握三处深意：1）**“自然理性羞煞堕落基督徒”的修辞格局**：就像伊拉斯谟在《愚人颂》中用“锡勒努斯反转”羞辱伪善教会一样，莫尔刻意把乌托邦人塑造成尚未受洗的“理性异教徒”，连他们都以黄金为便器、痛恨侵略战争（尽管其雇佣雇佣兵与殖民荒地章节同样极具争议和反讽），自称信奉贫穷谦卑的基督的欧洲君臣岂非更应无地自容？2）**基督教原罪与“骄傲”诊断**：拉斐尔把制度变革的终极障碍定性为奥古斯丁神学中的首罪 *superbia*（骄傲）——因为骄傲的本性不是拥有足够，而是“比别人多”，它恰如毒蛇盘踞人心阻止人走向公义；3）**结尾的反讽留白**：角色“莫尔”既不赞同公有制（称其摧毁贵族威仪与尊卑装饰，实则暗讽欧洲人的虚荣），又拉着疲惫的拉斐尔先去吃晚饭、改日再谈，以典型的苏格拉底开放对话把评判权永久留给了读者。",
+            "sources": [
+              {
+                "label": "SEP · Thomas More §3",
+                "url": "https://plato.stanford.edu/entries/thomas-more/"
+              },
+              {
+                "label": "Center for Thomas More Studies · Utopia",
+                "url": "https://thomasmorestudies.org/wp-content/uploads/2023/05/CTMS-Utopia-2023.pdf"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "thomas-more:work:dialogue-of-comfort",
+      "title": "逆境慰藉对话录",
+      "aliases": [
+        "A Dialogue of Comfort against Tribulation",
+        "患难慰藉对话录"
+      ],
+      "year": "1534（1553出版）",
+      "maturity": "deep",
+      "description": "莫尔因拒绝宣誓承认亨利八世教会至尊地位、被囚伦敦塔等待行刑期间写就的晚年哲理与灵修绝唱。全书三卷假托 1527–1528 年奥斯曼土耳其大军压境前夕的匈牙利，借年迈睿智的舅父安东尼与惊惶不安的外甥文森特的对话，逐层探讨苦难的哲理慰藉、诱惑与恐惧心理，以及面对强权迫害与死亡时如何守住良心与自由。",
+      "attribution": "1534 年囚于伦敦塔期间撰写，1553 年伦敦首刊，1557 年收入拉斯泰尔编《莫尔英文全集》",
+      "edition": "A Dialogue of Comfort against Tribulation（三卷）；标准本 CWTM 12（Louis L. Martz & Frank Manley, Yale UP 1976）",
+      "catalog": "https://plato.stanford.edu/entries/thomas-more/",
+      "readingNote": {
+        "title": "全书导读：当《乌托邦》的理想舞台化为伦敦塔囚室，莫尔如何安顿良心？",
+        "summary": "这部狱中遗著接续柏拉图《斐多篇》与波爱修《哲学的慰藉》的古老死囚哲学传统，却以温和幽默和心理洞察超越了冷峻的斯多葛禁欲论。",
+        "location": "A Dialogue of Comfort against Tribulation, Books I–III（CWTM 12:3–320）",
+        "closeReading": "将《逆境慰藉对话录》与十八年前的《乌托邦》对读，能完整看见莫尔思想从公共政治到终极存在论的纵深弧线：1）**双层历史隐喻**：书中的“大土耳其苏丹”明指席卷匈牙利的奥斯曼帝国，暗喻则指向既强迫臣民屈服良心的亨利八世专制王权，也指向宗教改革撕裂下的信仰危机；2）**对波爱修与古典斯多葛的超越**：卷一开篇即直指塞涅卡与西塞罗式“哲学慰藉”虽能训练理性克制，但在真正灭顶之灾面前宛如无药可医的空话，唯有将自然理性嵌入对永恒神恩与基督受难的信心，灵魂才能真正不为死惧所奴役；3）**心理幽默与反狂热**：卷二、卷三详尽辨析恐惧、抑郁、自杀冲动与盲目求死（狂热殉道冲动），莫尔始终强调良心殉道不是狂热挑衅，而是在穷尽合法自保之后仍绝不撒谎背信的沉静尊严。",
+        "sources": [
+          {
+            "label": "SEP · Thomas More §4",
+            "url": "https://plato.stanford.edu/entries/thomas-more/"
+          },
+          {
+            "label": "Center for Thomas More Studies · Library",
+            "url": "https://thomasmorestudies.org/library/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "thomas-more:work:dialogue-of-comfort:sec:book1-limits-of-reason",
+          "kind": "chapter",
+          "name": "卷一·自然哲学慰藉之限与患难的灵性意义",
+          "title": "《逆境慰藉对话录》卷一·自然哲学慰藉之限与患难的灵性意义",
+          "location": "卷一第 1–20 章（CWTM 12:3–76）",
+          "text": "面对外甥文森特对土耳其入侵与国破家亡的深重恐惧，老安东尼首先审视古代异教哲学家（尤其是斯多葛派）提供的理性慰藉：哲学固然能指出世俗荣华易逝、劝人克制惊慌，却像不懂病因的庸医一样**缺乏真正治本的良药**——自然理性无法保证受难者得获永恒补偿，也无法解释为何无辜者竟在暴政下蒙难。安东尼随即区分三类苦难：人自找的灾祸、因过失召致的惩戒，以及无辜蒙受的试炼；他进而颠覆常人把“一帆风顺”视为神明赐福的世俗幻想，指出持续的安逸荣华反而最易麻醉良心、滋生骄傲，而逆境恰如苦药，迫使灵魂从尘世虚幻依赖中清醒过来，重新校准真正不可剥夺的善。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/thomas-more/",
+          "readingNote": {
+            "title": "精读要点：莫尔如何以人文主义方式改写《哲学的慰藉》？",
+            "summary": "安东尼既不否定自然理性的辅助价值，也不陷入盲目苦行主义，而是借鲜活的日常寓言与机智反诘，在理智与信仰之间搭建起平实可亲的慰藉阶梯。",
+            "location": "A Dialogue of Comfort, Book I, Chs. 1–3, 12–19（CWTM 12:7–18, 42–74）",
+            "closeReading": "卷一展现了莫尔成熟期极其老练的哲学对话功力：1）**对比波爱修《哲学的慰藉》**：同为遭君主猜忌入狱待决的文官大臣，波爱修在狱中召唤“哲学女神”以新柏拉图主义理性抚慰灵魂；莫尔则有意向前迈出一步，坦承纯自然理性在血淋淋的暴力迫害前终究力有不逮，但信仰并不消灭理性，而是把理性从绝望的死胡同中托举出来；2）**“祈求免难并不羞耻”的温厚人道**：安东尼驳斥假装不怕痛的斯多葛硬汉姿态，承认人天然畏惧痛苦与死亡，连基督在客西马尼园也曾祈求撤去苦杯——真正的勇气不是没有恐惧，而是怀着恐惧仍不背叛良心。",
+            "sources": [
+              {
+                "label": "SEP · Thomas More §4",
+                "url": "https://plato.stanford.edu/entries/thomas-more/"
+              },
+              {
+                "label": "Center for Thomas More Studies · Library",
+                "url": "https://thomasmorestudies.org/library/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "thomas-more:work:dialogue-of-comfort:sec:book3-persecution-conscience",
+          "kind": "chapter",
+          "name": "卷三·面对暴政迫害、监禁与殉道的良心坚守",
+          "title": "《逆境慰藉对话录》卷三·面对暴政迫害、监禁与殉道的良心坚守",
+          "location": "卷三第 1–27 章（尤其第 18–20 章论监禁，第 23–27 章论苦刑与死；CWTM 12:190–320）",
+          "text": "卷三直面伦敦塔囚徒最切身的终极试炼：当暴君剥夺家产、革除官爵、投入幽暗牢狱，并以凌迟斩首威逼人背弃信仰与良心时，灵魂如何站立？安东尼逐一拆解恐惧的幻象：官爵与地产不过是随时可被收回的临时租赁物，失去它们并未损及人本身分毫；至于**监禁**（第 18–20 章），整个世界原本就是等待死亡判决的巨大监狱，国王与大臣在宫廷里其实同样被私欲、猜忌和宫廷礼仪锁得比囚徒更紧，而心怀清明良心者在方寸斗室中反而享有任何暴君都无法剥夺的内在自由。面对最后的死刑威胁，安东尼提醒：世上并无长生不老之人，因畏死而违心发伪誓，不过是用永恒良心的毁灭去换取几年惶恐苟活；唯有守住良心清白，纵使身赴刑场，暴君的刀斧也永远无法征服人的自由意志。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/thomas-more/",
+          "readingNote": {
+            "title": "精读要点：“整个世界皆是监狱”——莫尔如何将良心自由铸造成对抗绝对王权的最后堡垒？",
+            "summary": "当外在法律与国家暴力被绝对王权收编，莫尔把自由的支点沉降到不可强迫的个人良心（conscience），开启了近代良心自由传统的悲壮序幕。",
+            "location": "A Dialogue of Comfort, Book III, Chs. 18–20 & 23–27（CWTM 12:256–280, 294–320）",
+            "closeReading": "卷三最动人的力量在于毫无矫饰的自传真切感：1）**对“大监狱”隐喻的哲学反转**：安东尼用苏格拉底式的层层反问逼问文森特——若不能随意出国就是坐牢，岂非所有受限之人都在牢中？真正的枷锁不在铁窗，而在屈服于暴君淫威的恐惧与贪恋；2）**沉默权与良心尊严**：莫尔在现实审判中始终坚持“法律只能管辖公开言行，不能强迫拷问臣民内心沉默的良心”，临刑前留下名言“我死为国王忠仆，但首先是上帝的仆人”，正与卷三把政治服从限定在良心底线之内的哲学立场严丝合缝；3）**跨时代回响**：莫尔以温和理性捍卫个人良心不可为国家权力强行改写的立场，不仅震撼了同时代全欧人文主义界（伊拉斯谟闻讯深为哀痛），也成为近代宪政保护良心与思想自由的重要精神坐标。",
+            "sources": [
+              {
+                "label": "SEP · Thomas More §§1, 4",
+                "url": "https://plato.stanford.edu/entries/thomas-more/"
+              },
+              {
+                "label": "Center for Thomas More Studies · Library",
+                "url": "https://thomasmorestudies.org/library/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "thomas-more:work:richard-iii",
+      "title": "理查三世史",
+      "aliases": [
+        "The History of King Richard III",
+        "Historia Richardi Tertii"
+      ],
+      "year": "约1513–1518（未完稿）",
+      "maturity": "guided",
+      "description": "莫尔同步以拉丁文和英文撰写的文艺复兴政治史名篇（未竟），深刻剖析英王理查三世如何凭借冷酷伪装、精密阴谋与操弄公意篡夺王位。全书把塔西佗式冷峻心理洞察与戏剧反讽融为一体，不仅成为莎士比亚同名悲剧的直接蓝本，更与马基雅维利《君主论》同一年段各自剖解僭政权力机制。",
+      "attribution": "约 1513–1518 年未完稿，1557 年拉斯泰尔首刊英文完整遗稿，1565 年鲁汶拉丁文全集刊行拉丁文本",
+      "edition": "The History of King Richard III；标准本 CWTM 2（Richard S. Sylvester, Yale UP 1963）",
+      "catalog": "https://plato.stanford.edu/entries/thomas-more/",
+      "readingNote": {
+        "title": "导读提示：莫尔的“反马基雅维利”僭政解剖",
+        "summary": "与《君主论》同期成稿的《理查三世史》用冷峻的政治舞台隐喻揭示：僭主即便骗过一时，其赖以夺权的欺诈与恐怖也终将摧毁共同体信任与自身安宁。",
+        "location": "The History of King Richard III（CWTM 2:1–93；“国王的游戏如舞台戏剧”见 CWTM 2:80–81）",
+        "closeReading": "书中伦敦市民旁观理查三世上演假意推辞王位闹剧的著名段落，直白点破高高在上的“国王游戏”本质上如同脚手架搭起的舞台戏，观众心里雪亮却因畏惧强权不敢贸然拆台——这一“政治戏剧”隐喻直接呼应《乌托邦》卷一的委婉哲学思考。",
+        "sources": [
+          {
+            "label": "SEP · Thomas More §2",
+            "url": "https://plato.stanford.edu/entries/thomas-more/"
+          }
+        ]
+      },
       "sections": []
     }
   ]

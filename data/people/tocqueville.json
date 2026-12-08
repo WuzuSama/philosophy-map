@@ -11,54 +11,388 @@
   "dates": "1805–1859",
   "era": "nineteenth",
   "domain": "politics",
-  "maturity": "catalog",
-  "summary": "19 世纪最具预见力的现代民主诊断家。托克维尔敏锐看穿身份平等化是不可逆转的现代历史浪潮，同时警告民主社会中隐藏着原子化个体主义、“多数暴政”与温和家长式专制的危险，主张以地方自治、公民结社与新闻自由守护现代自由。",
+  "maturity": "deep",
+  "summary": "19 世纪最具穿透力的现代民主诊断家与比较政治社会学大师。出身法国贵族却以冷峻理智直面时代剧变，托克维尔在《论美国的民主》中宣称“身份平等化”是势不可挡的现代历史天命，同时深刻警觉民主社会潜藏的原子化个体主义、“多数的暴政”与新型“温和家长式专制”，力主借乡镇自治、自由结社、独立司法与健康民情（mœurs）守护自由；晚年在《旧制度与大革命》中更揭示中央行政集权跨越革命的深层延续，并道破“改革松动反而引爆革命”的著名悖论，深刻影响密尔、雷蒙·阿隆与当代公民社会理论。",
+  "scopeNote": "托克维尔绝非书斋抽象思辨者，而是一生穿梭于实地田野考察、议会政治实践与历史档案研究的“新型自由主义者”：1831–1832 年携友博蒙（Gustave de Beaumont）以考察美国监狱为名赴美九个月，归国后分两卷写出不朽巨著《论美国的民主》（上卷 1835 年侧重美国宪政制度与多数暴政，下卷 1840 年深入平等社会对民情、思想、个体主义与柔和专制的长远塑形）；1839–1851 年历任法国众议员、制宪委员会成员与第二共和国外交部长，亲历 1848 年革命并撰就犀利冷峻的《回忆录》（生前未刊，1893 年遗著出版）；路易-拿破仑政变后退隐书房，遍查法国各地原始行政档案，于 1856 年推出历史社会学巅峰《旧制度与大革命》（原计划续写大革命与帝国卷，未竟而逝）。同时须诚实指出，他在阿尔及利亚殖民报告（1841/1847）中曾为法国殖民征服辩护，构成了其自由主义遗产中广受当代学界批判的显著张力。",
   "source": "https://plato.stanford.edu/entries/democracy/",
+  "additionalSources": [
+    {
+      "label": "SEP · Constitutionalism",
+      "url": "https://plato.stanford.edu/entries/constitutionalism/"
+    },
+    {
+      "label": "SEP · Civic Education",
+      "url": "https://plato.stanford.edu/entries/civic-education/"
+    },
+    {
+      "label": "SEP · Federalism",
+      "url": "https://plato.stanford.edu/entries/federalism/"
+    },
+    {
+      "label": "SEP · Colonialism",
+      "url": "https://plato.stanford.edu/entries/colonialism/"
+    }
+  ],
+  "corpus": {
+    "note": "法文权威全集为 Gallimard 出版的 Œuvres complètes（J.-P. Mayer 与 André Jardin 等主编，1951 起）及三卷本七星文库版 Œuvres（Bibliothèque de la Pléiade, André Jardin 主编，1991–2004；其中卷 II 收《论美国的民主》，卷 III 收《旧制度与大革命》及《回忆录》）。英译最新学术权威为 Harvey C. Mansfield & Delba Winthrop 译本（Chicago UP 2000）与 Arthur Goldhammer 译本（Library of America 2004《论美国的民主》、Cambridge UP 2011《旧制度与大革命》）。中文通行董果良译《论美国的民主》（商务印书馆）、冯棠译《旧制度与大革命》（商务印书馆）及董果良译《托克维尔回忆录》。",
+    "references": [
+      {
+        "label": "Wikisource (FR) · De la démocratie en Amérique",
+        "url": "https://fr.wikisource.org/wiki/De_la_d%C3%A9mocratie_en_Am%C3%A9rique"
+      },
+      {
+        "label": "Wikisource (FR) · L’Ancien Régime et la Révolution",
+        "url": "https://fr.wikisource.org/wiki/L%E2%80%99Ancien_R%C3%A9gime_et_la_R%C3%A9volution"
+      },
+      {
+        "label": "Project Gutenberg · Democracy in America (Vol. 1)",
+        "url": "https://www.gutenberg.org/ebooks/815"
+      },
+      {
+        "label": "SEP · Constitutionalism (论托克维尔与多数暴政)",
+        "url": "https://plato.stanford.edu/entries/constitutionalism/"
+      }
+    ]
+  },
   "keywords": [
-    "论美国的民主",
+    "身份平等",
     "多数暴政",
-    "公民结社",
-    "平等与自由"
+    "民情",
+    "个体主义",
+    "自由结社",
+    "温和专制",
+    "行政集权",
+    "托克维尔悖论"
+  ],
+  "featuredWorkTitles": [
+    "论美国的民主",
+    "旧制度与大革命",
+    "回忆录"
   ],
   "themes": [
     {
       "id": "tocqueville:theme:equality-tyranny",
       "title": "身份平等浪潮与多数暴政警讯",
-      "guide": "民主虽消除旧贵族特权，却可能催生对主流舆论的盲从与“多数的暴政”，使孤立无援的原子化公民甘愿将自由交给包办一切的温和专制国家。",
+      "guide": "托克维尔把“民主”首先界定为一种不可逆转的社会状态——身份平等化（égalité des conditions）。在拆毁旧贵族等级特权的同时，平等也可能赋予多数派近乎绝对的立法与舆论权威，制造出比君主酷刑更具精神窒息力的“多数的暴政”，令异见者在无形社会排斥面前自动噤声。",
       "workIds": [
         "tocqueville:work:democracy-in-america"
       ]
     },
     {
       "id": "tocqueville:theme:associations-revolution",
-      "title": "公民结社、地方自治与旧制度延续",
-      "guide": "自由的真正堡垒在于乡镇自治、独立司法与活跃的民间结社艺术；而在《旧制度与大革命》中，他更揭示集权官僚体制如何跨越革命本身延续下来。",
+      "title": "乡镇自治、自由结社与民情护栏",
+      "guide": "民主社会若要避免滑向专制，单靠纸面宪法远远不够，关键在于涵养健康的“民情”（mœurs，即心灵习惯）与重建替代旧贵族的现代中间屏障：乡镇地方自治如同“自由的小学”，陪审团与法学家精神驯化多数冲动，而独立报刊与活跃的民间自由结社则把孤立微弱的平等个体重新编织为能够制衡国家机器的公民共同体。",
       "workIds": [
         "tocqueville:work:democracy-in-america",
         "tocqueville:work:old-regime"
       ]
+    },
+    {
+      "id": "tocqueville:theme:individualism-soft-despotism",
+      "title": "民主个体主义与温和家长式专制",
+      "guide": "平等斩断了代际与等级链条，催生出一种冷静退缩进小家庭与私人物质享乐的“个体主义”（individualisme）。当人人只顾私事、漠视公共生活时，一个庞大、琐碎、包办一切福利与秩序的“监护型权力”便悄然凌驾于众人头顶——它不残酷虐杀，却以温和耐心的家长式照料把公民驯化成只需温顺服从的羊群。",
+      "workIds": [
+        "tocqueville:work:democracy-in-america",
+        "tocqueville:work:recollections"
+      ]
+    },
+    {
+      "id": "tocqueville:theme:centralization-revolution-paradox",
+      "title": "行政集权延续与“托克维尔悖论”",
+      "guide": "在《旧制度与大革命》中，托克维尔颠覆了把 1789 年视作彻底断裂的传统叙事：法国高度集中的官僚行政机器早已在波旁专制王朝成型，大革命只是扫除了阻碍其运转的残余封建碎片并把集权推向极致；同时他揭示革命往往并不爆发在压迫最沉重麻木的时刻，而恰恰在经济趋于繁荣、旧政权开始松动改良之际猛然引爆。",
+      "workIds": [
+        "tocqueville:work:old-regime",
+        "tocqueville:work:recollections"
+      ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "tocqueville:theme:equality-tyranny",
+      "to": "tocqueville:theme:individualism-soft-despotism",
+      "label": "从激进到温和",
+      "note": "《论美国的民主》上卷主要警觉多数派公开压迫少数的“多数暴政”，五年后的下卷则把目光投向更深沉隐蔽的危险：平等引发的原子化个体主义如何主动邀请“温和家长式专制”接管一切。"
+    },
+    {
+      "from": "tocqueville:theme:individualism-soft-despotism",
+      "to": "tocqueville:theme:associations-revolution",
+      "label": "药方对治",
+      "note": "既然平等社会不再有旧式世袭贵族充当抗衡王权的中间力量，唯一能治愈个体主义冷漠、阻挡柔和专制吞噬自由的现代药方，便是乡镇自治、自由结社与“正确理解的自我利益”。"
+    },
+    {
+      "from": "tocqueville:theme:associations-revolution",
+      "to": "tocqueville:theme:centralization-revolution-paradox",
+      "label": "美法对照",
+      "note": "美国因保留充沛的地方自治与结社传统而将平等导向自由民主；法国则在旧制度下早已摧毁地方自治、瓦解阶级纽带，结果平等浪潮袭来时只能沿着行政集权滑轨跌入大革命与反复专制的循环。"
+    }
+  ],
   "works": [
     {
       "id": "tocqueville:work:democracy-in-america",
       "title": "论美国的民主",
-      "aliases": [],
-      "year": "1835 / 1840",
-      "maturity": "guided",
-      "description": "政治社会学永恒经典，上卷剖析美国宪政、乡镇自治与陪审团制度，下卷深刻预言平等社会对民情、原子化与柔和专制的深层塑形。",
-      "readingNote": null,
-      "sections": []
+      "aliases": [
+        "De la démocratie en Amérique"
+      ],
+      "year": "1835/1840",
+      "maturity": "deep",
+      "description": "近代政治哲学与比较社会学的永恒经典，分上下两卷先后问世（1835 年上卷聚焦美国制度实践，1840 年下卷提升为现代平等社会的一般社会学诊断）。托克维尔声明自己在美国看到的“不止是美国，而是民主本身的形象”：他在全书贯穿着对“平等”与“自由”微妙张力的冷峻审视，剖析了多数暴政、乡镇自治、民情、个体主义、自由结社与新型温和专制。",
+      "edition": "上卷两部（1835）与下卷四部（1840）；Gallimard Pléiade 卷 II（1992）；中文通行董果良译本（商务印书馆），英译 Harvey C. Mansfield & Delba Winthrop (Chicago UP 2000) / Henry Reeve (Project Gutenberg)",
+      "source": "https://fr.wikisource.org/wiki/De_la_d%C3%A9mocratie_en_Am%C3%A9rique",
+      "catalog": "https://www.gutenberg.org/ebooks/815",
+      "readingNote": {
+        "title": "全书导读：托克维尔究竟是民主的赞美者还是批评者？——“为全新的世界创建一门全新的政治科学”",
+        "summary": "托克维尔既不站在怀旧贵族立场诅咒民主，也不盲目歌颂人民主权万能；他怀着“宗教般的敬畏”承认平等已成历史天命，全部心血只为一件事——教导民主学会如何保住自由。",
+        "location": "De la démocratie en Amérique, Tome I (1835) & Tome II (1840)",
+        "closeReading": "读懂两卷本《论美国的民主》须注意上下卷之间五年间隔带来的视野跃升：1）**不是游记，而是理想型比较社会学**：托克维尔始终用美国这面镜子反观革命后动荡不宁的法国，把“美国民主何以大体维持自由”分解为地理环境、法律制度与**民情**（mœurs）三大因素，并斩钉截铁地指出制度不如民情关键。2）**上卷与下卷的焦距转移**：1835 年上卷担心的还是强悍多数压制少数（多数暴政）乃至美国种族奴隶制与印第安人惨剧（上卷终章《论当前居住在美国领土上的三个种族》极其冷峻犀利，丝毫未美化美国）；1840 年下卷则转向所有平等工业社会的普遍病理——物质享乐主义、思想趋同、个体原子化与“温和专制”。3）**关键二分**：托克维尔区分**政治集权**（关乎国防外交与全国统一立法，必要）与**行政集权**（国家包办地方修路、办学与日常事务，致命），这是他全部制度处方的总开关。",
+        "sources": [
+          {
+            "label": "SEP · Constitutionalism",
+            "url": "https://plato.stanford.edu/entries/constitutionalism/"
+          },
+          {
+            "label": "SEP · Civic Education",
+            "url": "https://plato.stanford.edu/entries/civic-education/"
+          },
+          {
+            "label": "Wikisource (FR) · De la démocratie en Amérique",
+            "url": "https://fr.wikisource.org/wiki/De_la_d%C3%A9mocratie_en_Am%C3%A9rique"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "tocqueville:work:democracy-in-america:sec:equality-township",
+          "kind": "chapter",
+          "name": "上卷导论与第一部第 5 章·身份平等浪潮与乡镇自治自由",
+          "title": "《论美国的民主》上卷导论与第一部第 5 章·身份平等浪潮与乡镇自治自由",
+          "location": "上卷导论与第一部第 5 章（Vol. I, Introduction & Part I, ch. 5, 1835）",
+          "text": "导论开篇便指出，在旅美期间最令他震撼的新奇事物不是某个精巧宪法条文，而是**身份平等**（égalité des conditions）这一主宰现代社会一切风俗与法律的“原始事实”。七百年欧洲史无论国王削藩、商业兴起还是印刷普及，都在不自觉地推动平等浪潮——妄图阻挡它无异于逆天而行，真正的选择早已不是“贵族制还是民主制”，而是**“自由的民主”还是“专制的民主”**。在第一部第 5 章剖析新英格兰乡镇制度时，托克维尔亮出守护自由的第一道防线：**“乡镇组织之于自由，犹如小学之于科学”**——没有日常亲身参与修路、税款、学校管理的地方自治训练，一个国家纵然建立了自由的中央政府，也不可能拥有真正懂得行使自由的公民精神；同时他严格区分必要的**政府（政治）集权**与扼杀公民活力的**行政集权**。",
+          "editorialPassage": true,
+          "reference": "https://fr.wikisource.org/wiki/De_la_d%C3%A9mocratie_en_Am%C3%A9rique",
+          "readingNote": {
+            "title": "精读要点：为什么说“自由不是从中央议会自上而下赐予的，而是在乡镇日常治理中练出来的”？",
+            "summary": "托克维尔把孟德斯鸠“中间团体分权”的古老智慧成功转译为民主时代的基层地方自治理论。",
+            "location": "Vol. I, Introduction & Part I, ch. 5（论乡镇精神、政治集权 vs. 行政集权）",
+            "closeReading": "精读导论与第 5 章需紧扣两条分析脉络：1）**对“民主”的社会学扩充**：在古典政治学（亚里士多德、孟德斯鸠）那里，民主只是一种政体形式；托克维尔则将其扩展为一种全面改写家庭继承、文学品位、宗教感情与阶层关系的“社会状态”（état social）。2）**行政分权的深层教育意义**：托克维尔坦承，从纯行政效率看，中央委派精干官僚统一打理地方事务往往更整齐、更迅速；但民主地方自治的真正价值不在于把路修得最笔直，而在于把无数原本冷漠自私的居民卷入公共事务，让他们亲手尝到运用自由的滋味，学会妥协、担当与彼此协作——没有这所“自由的小学”，一旦中央政权发生动荡，毫无自治能力的原子化民众除了跪迎新强人别无他法。",
+            "sources": [
+              {
+                "label": "SEP · Civic Education",
+                "url": "https://plato.stanford.edu/entries/civic-education/"
+              },
+              {
+                "label": "SEP · Federalism",
+                "url": "https://plato.stanford.edu/entries/federalism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tocqueville:work:democracy-in-america:sec:tyranny-of-majority",
+          "kind": "chapter",
+          "name": "上卷第二部第 7–9 章·多数的暴政、法学家制衡、陪审团与民情（Mœurs）",
+          "title": "《论美国的民主》上卷第二部第 7–9 章·多数的暴政、法学家制衡、陪审团与民情（Mœurs）",
+          "location": "上卷第二部第 7–9 章（Vol. I, Part II, chs. 7–9, 1835）",
+          "text": "第 7 章敲响近代政治思想史上最振聋发聩的警钟——**多数的暴政**（tyrannie de la majorité）。在主权在民的体制里，多数不仅握有立法、行政与武力，更披上了“道义上永远正确”的崇高光环；君主专制只能折磨反抗者的肉体却触不到灵魂，民主多数的舆论暴力却直接封杀灵魂——它对异见者冷酷宣告：“你可以保留生命和财产，但在同胞中间你将沦为贱民，没有人再敢靠近你”，由此酿成无形的思想恐惧与随大流平庸。第 8–9 章随即开出遏制多数暴政的现实制衡机制：一是缺乏行政集权使多数意志难以瞬间碾压一切；二是酷爱程序秩序、自带保守克制气质的**法学家阶层**与**司法审查**构成民主内部的“无形贵族”；三是**民事陪审团**作为免费向全民开放的公共法制学校；而归根结底（第 9 章），维护美国民主共和的三大因素——地理环境、法制与**民情**（mœurs，即心灵习惯、宗教道德与公共风尚）——之中，民情远远比纸面法律更为决定性。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/constitutionalism/",
+          "readingNote": {
+            "title": "精读要点：从托克维尔的“舆论多数暴政”到密尔《论自由》第 1 章的直接思想接力",
+            "summary": "当旧式专制君王退场之后，现代自由最隐蔽的敌人往往不是暴君的铡刀，而是无孔不入的多数舆论强制与社会从众压力。",
+            "location": "Vol. I, Part II, ch. 7（多数全能与思想自由危机）、ch. 8（法学家与陪审团）、ch. 9（民情首要性）",
+            "closeReading": "精读第 7–9 章可见托克维尔惊人的现代穿透力：1）**对约翰·斯图亚特·密尔的直接塑形**：密尔在 1835 年与 1840 年为本书撰写两篇轰动英国思想界的长评，并将第 7 章关于“社会舆论暴政比法律刑罚更深入灵魂”的诊断几乎原封不动地写入《论自由》第 1 章，奠定了近代自由主义捍卫少数异见与个性自由的基石。2）**宗教与自由的奇妙共生（第 9 章）**：不同于法国启蒙派把宗教视作自由死敌，托克维尔敏锐观察到，美国实行彻底的**政教分离**后，宗教反因脱离世俗权力的腐化而保持了纯洁道义威望，为民主社会划出了不可逾越的道德底线——正如他所言，“专制可以不要信仰，自由却离不开信仰”。3）**陪审团的政治功能（第 8 章）**：托克维尔尤其看重日常**民事陪审团**，因为它把法律意识、公正衡平与公民责任感持续注入千家万户的日常生活，远胜空洞说教。",
+            "sources": [
+              {
+                "label": "SEP · Constitutionalism",
+                "url": "https://plato.stanford.edu/entries/constitutionalism/"
+              },
+              {
+                "label": "SEP · John Stuart Mill",
+                "url": "https://plato.stanford.edu/entries/mill/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tocqueville:work:democracy-in-america:sec:individualism-associations",
+          "kind": "chapter",
+          "name": "下卷第二部第 2–8 章·民主个体主义、自由结社艺术与“正确理解的自我利益”",
+          "title": "《论美国的民主》下卷第二部第 2–8 章·民主个体主义、自由结社艺术与“正确理解的自我利益”",
+          "location": "下卷第二部第 2–8 章（Vol. II, Part II, chs. 2–8, 1840）",
+          "text": "五年后问世的下卷对平等社会心理展开了外科手术般精准的剖析。第 2 章首次严格区分古老的**利己主义**（égoïsme，盲目贪婪的本能）与民主时代特有的**个体主义**（individualisme）：这是一种成熟而冷静的感情，促使平等而互不亏欠的公民心平气和地退出公共事务，退守由家人与密友组成的小圈子，“心甘情愿把大社会留给它自己去管”。一旦人人各自为政，民主便陷入孤立无援的沙化危局。如何唤醒沉睡的公共精神？第 4–7 章指向**自由结社的科学**与**独立报刊**：美国公民无论办医院、建学校、戒酒还是推动改革，都不伸手仰仗政府恩赐，而是立刻自发结社协作，报刊则如灯塔般让分散的同行彼此看见、联合发声。第 8 章更提出极为务实的现代公民伦理——**“正确理解的自我利益”**（intérêt bien entendu）：民主时代不再指望人人像古代英雄那样无私献身，而是让公民在日常合作中切身明白，为公共福祉付出少许时间与利益，恰恰是保全自身长远利益与自由的最聪明之道。",
+          "editorialPassage": true,
+          "reference": "https://fr.wikisource.org/wiki/De_la_d%C3%A9mocratie_en_Am%C3%A9rique",
+          "readingNote": {
+            "title": "精读要点：“结社科学是一切民主国家的基础科学”——为何现代社会原子化比贫穷更威胁自由？",
+            "summary": "托克维尔把“公民自发结社”确立为民主社会替代旧贵族中间阶层的新脊椎，这一洞见在当代演化为“公民社会”与“社会资本”理论的核心范式。",
+            "location": "Vol. II, Part II, ch. 2（个体主义界定）、chs. 5–7（民间结社与政治结社互动）、ch. 8（正确理解的自我利益）",
+            "closeReading": "细读下卷第二部第 2–8 章可把握三层精微逻辑：1）**民间结社与政治结社的互哺（第 7 章）**：许多威权统治者幻想可以禁止危险的政治结社、只放开无害的商业与公益社团，托克维尔却指出两者实为一体——政治结社是全民免费学习如何组织大型协作的“大课堂”，倘若扼杀公共政治参与，连民间商业与慈善组织也会迅速萎缩并变得胆小依附。2）**“正确理解的自我利益”的现代清醒（第 8 章）**：托克维尔既不像卢梭那样要求现代公民化身苦行斯巴达人彻底消灭私心，也不放任霍布斯式的短视丛林自私，而是借由日常公共协作把狭隘私利慢慢“驯化、拉长”，使其与公共善达成稳固重叠。3）**当代深远回响**：从罗伯特·帕特南《独自打保龄球》对美国社会资本流失的忧思，到哈贝马斯对现代公共领域活力的重建，无不直接回响着托克维尔这几章的经典诊断。",
+            "sources": [
+              {
+                "label": "SEP · Civic Education",
+                "url": "https://plato.stanford.edu/entries/civic-education/"
+              },
+              {
+                "label": "SEP · Democracy",
+                "url": "https://plato.stanford.edu/entries/democracy/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tocqueville:work:democracy-in-america:sec:soft-despotism",
+          "kind": "chapter",
+          "name": "下卷第四部第 6–8 章·平等导向中央集权与新型“温和家长式专制”",
+          "title": "《论美国的民主》下卷第四部第 6–8 章·平等导向中央集权与新型“温和家长式专制”",
+          "location": "下卷第四部第 6–8 章（Vol. II, Part IV, chs. 6–8, 1840）",
+          "text": "全书压轴的第 6 章《民主国家惧怕哪种专制》堪称 19 世纪最具惊人预见力的政治预言。托克维尔断言，如果专制在平等民主社会卷土重来，它绝不会重演罗马暴君尼禄式的血腥酷刑——那种旧词已不足以命名这种前所未见的新怪物。当无数平等而孤立的个体沉溺于琐碎物质享乐、彼此冷漠如陌生人时，一个**庞大、仁慈、监护式**（pouvoir tutélaire）的中央权力便悄然矗立在众人之上：它事无巨细地替民众包办安全、福利、娱乐、工业、遗产与日常规章，甚至想方设法替公民省去“思考的劳累与生活的烦恼”。这种新型**温和专制**（despotisme doux）并不折断人的意志，而是把意志软化、弯曲并引向顺从；它“极少强迫行动，却处处阻挠行动”，最终把整个民族驯化成“一群胆怯而勤劳的牲畜，而政府则是它的牧羊人”。全书尾声（第 7–8 章）庄严宣告：平等已成不可逆转的命运，但平等究竟把人类带向奴役还是自由、文明还是野蛮，仍然取决于我们今天捍卫自治与权利的自由抉择。",
+          "editorialPassage": true,
+          "reference": "https://fr.wikisource.org/wiki/De_la_d%C3%A9mocratie_en_Am%C3%A9rique/%C3%89dition_1848/Tome_4/Quatri%C3%A8me_partie/Chapitre_6",
+          "readingNote": {
+            "title": "精读要点：从“温和家长式专制”到 20 世纪福利官僚危机与“驯顺社会”批判",
+            "summary": "托克维尔冷峻地指出：把“人民选举一次监护人、此后四年把全部自由拱手相让”当作自由，不过是在投票箱边短暂甩掉主子，随即又心满意足地重新套上缰绳。",
+            "location": "Vol. II, Part IV, ch. 6《民主国家惧怕哪种专制》（1840）",
+            "closeReading": "细读第 6 章的每一段几乎都像为 20–21 世纪写就的诊断书：1）**“选举外壳”无法自动阻止温和专制**：托克维尔极其清醒地看到，现代人同时渴望“被人照料”与“保持独立感”，于是他们发明了一种自欺欺人的妥协——想象只要最高监护人是由普选选出来的，自己就是自由的主人；殊不知在两次投票之间，包办一切行政细则的官僚网早已把公民彻底婴儿化。2）**比残暴更难反抗的统治术**：旧式暴君因凶残而激起反抗与尊严，温和专制却靠提供安稳琐碎的小康舒适让公民主动交出自由，甚至对束缚自己的网产生依赖——这与百年后阿多诺对“全面管理社会”及福柯对“牧领权力”（pouvoir pastoral）的剖析呈现出惊人的跨时代呼应。3）**拒绝历史宿命论（第 8 章）**：尽管全书充满冷峻忧思，托克维尔终章却坚决反对任何铁板钉钉的决定论——天意划定了宿命的大圆圈，但在圆圈之内，人类依然保有塑造自身自由命运的强大力量。",
+            "sources": [
+              {
+                "label": "Wikisource (FR) · De la démocratie en Amérique, Tome 4, IV, ch. 6",
+                "url": "https://fr.wikisource.org/wiki/De_la_d%C3%A9mocratie_en_Am%C3%A9rique/%C3%89dition_1848/Tome_4/Quatri%C3%A8me_partie/Chapitre_6"
+              },
+              {
+                "label": "SEP · Democracy",
+                "url": "https://plato.stanford.edu/entries/democracy/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "tocqueville:work:old-regime",
       "title": "旧制度与大革命",
-      "aliases": [],
+      "aliases": [
+        "L'Ancien Régime et la Révolution"
+      ],
       "year": "1856",
+      "maturity": "deep",
+      "description": "托克维尔晚年潜心翻阅法国地方财政与行政原始档案写就的历史社会学高峰。全书以严密机制分析颠覆了保守派与激进派关于 1789 年法国大革命的传统神话，一举揭示三大深刻发现：中央行政集权并非大革命的发明而是对旧王朝的直接继承；封建特权空心化与阶级孤立化催生了脱离现实的抽象“文人政治”；而革命危机恰恰往往在经济走向繁荣、专制政权开始松动改良之际猛然引爆。",
+      "edition": "前言与三编（1856 原刊）；Gallimard Pléiade 卷 III（2004）；中文通行冯棠译本（商务印书馆），英译 Arthur Goldhammer (Cambridge UP 2011) / Alan S. Kahan (Chicago UP 1998)",
+      "source": "https://fr.wikisource.org/wiki/L%E2%80%99Ancien_R%C3%A9gime_et_la_R%C3%A9volution",
+      "catalog": "https://plato.stanford.edu/entries/democracy/",
+      "readingNote": {
+        "title": "全书导读：为什么说《旧制度与大革命》彻底改写了现代人理解“革命”与“国家建构”的思维方式？",
+        "summary": "表面上看似把旧世界炸得粉碎的大革命，在深层行政骨骼上却成了波旁绝对君主制最忠实、最彻底的继承人与完工者。",
+        "location": "L'Ancien Régime et la Révolution, Avant-propos & Livres I–III（1856）",
+        "closeReading": "阅读这部凝练犀利的历史社会学杰作，需把握托克维尔的三个独特方法论特征：1）**档案实证而非观念空谈**：托克维尔没有只读巴黎沙龙与革命演说，而是钻进图尔等地省行政档案库，翻检税单、总督公文与三级会议陈情书，从而发现早在路易十四至路易十六时期，中央派驻的“总督”（intendant）已将全法国从修教堂屋顶到征税摊派的大权牢牢收归巴黎御前会议。2）**“社会机制”分析的鼻祖**：当代社会科学哲学家（如乔恩·埃尔斯特）高度推崇本书揭示的心理—制度微观机制，例如“相对剥夺感”“期望上升与容忍度下降”以及“空有特权却丧失治理责任的贵族如何激起比真正农奴制更炽烈的仇恨”。3）**终极发问（前言）**：法国人为何宁愿一再牺牲自由去换取平等，最终把革命推向拿破仑式专制？答案恰在于旧制度早在百年间抽干了法国的自治习惯，却只留下了对平等的狂热渴望。",
+        "sources": [
+          {
+            "label": "Wikisource (FR) · L’Ancien Régime et la Révolution",
+            "url": "https://fr.wikisource.org/wiki/L%E2%80%99Ancien_R%C3%A9gime_et_la_R%C3%A9volution"
+          },
+          {
+            "label": "SEP · Democracy",
+            "url": "https://plato.stanford.edu/entries/democracy/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "tocqueville:work:old-regime:sec:centralization-continuity",
+          "kind": "chapter",
+          "name": "第一编与第二编第 1–6 章·大革命的宗教式普遍性与中央集权的旧制度基因",
+          "title": "《旧制度与大革命》第一编与第二编第 1–6 章·大革命的宗教式普遍性与中央集权的旧制度基因",
+          "location": "第一编第 1–5 章与第二编第 1–6 章（Livre I, chs. 1–5 & Livre II, chs. 1–6）",
+          "text": "第一编首先点破法国大革命迥异于以往朝代更替的惊人特质：尽管它看似猛烈反宗教，其运作方式却极像一场**普世宗教革命**——它不只为法国谋福利，而宣称解放抽象的“全人类”，无视国界、语言与传统习俗，以传教狂热向全欧输出普遍原则。紧接着，第二编第 1–6 章抛出全书最具颠覆性的核心论断：**中央行政集权绝非大革命或拿破仑的产物，而是旧制度王朝留下的核心遗产**。早在 1789 年之前，国王御前会议及其派驻各省的**总督**（intendants）与代理官已经架空了旧贵族领主与地方三级会议，把全法连修一座桥、补一面村教堂墙都收归中央审批，并创立凌驾普通法院之上的行政司法特权；所谓大革命，只是铲除了阻碍这套集权机器畅通无阻的残余封建碎片，从而使中央集权变得比旧王朝时代更整齐、更无孔不入。",
+          "editorialPassage": true,
+          "reference": "https://fr.wikisource.org/wiki/L%E2%80%99Ancien_R%C3%A9gime_et_la_R%C3%A9volution",
+          "readingNote": {
+            "title": "精读要点：为什么封建压迫在法国其实比德意志更轻，法国农民对封建残余的痛恨却反而最炽烈？",
+            "summary": "第二编第 1 章给出石破天惊的比较史解答：恰恰因为法国贵族早已被王权剥夺了治理地方与保护农民的政治职责，却仍死死攥着收租免税的金钱特权，才显得格外丑恶不可容忍。",
+            "location": "Livre I, ch. 3（宗教式革命）& Livre II, ch. 1（农民解放与仇恨）、chs. 2–6（总督集权体制）",
+            "closeReading": "细读第一编与第二编前半，能看见托克维尔比较历史方法的巅峰功力：1）**“空心特权”最易招致毁灭（第二编第 1 章）**：当时法国农民早已大多成为小土地所有者、摆脱了中世纪农奴人身依附，按理说处境远胜易北河以东的农奴；但正因如此，农民成了土地主人后，再看到早已搬去凡尔赛享乐、既不修路也不审案的领主仍凭旧契约强收磨坊税与狩猎费，这种**权责彻底脱节的寄生特权**便显得毫无合法性，激发出远超农奴制时代的滔天怒火。2）**破除“革命创造新秩序”与“复辟怀念旧黄金时代”的双重神话**：大革命歌颂者以为拿破仑集权是革命崭新伟业，保守派则把一切中央官僚罪恶怪罪给大革命；托克维尔凭冰冷档案戳穿双方幻想——正是旧王朝自己为了削弱贵族而亲手拆毁了一切地方自治壁垒，最终让王朝在革命浪潮面前毫无缓冲地带、一击即溃。",
+            "sources": [
+              {
+                "label": "Wikisource (FR) · L’Ancien Régime et la Révolution",
+                "url": "https://fr.wikisource.org/wiki/L%E2%80%99Ancien_R%C3%A9gime_et_la_R%C3%A9volution"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tocqueville:work:old-regime:sec:isolation-men-of-letters",
+          "kind": "chapter",
+          "name": "第二编第 8–10 章与第三编第 1–2 章·阶级孤立化、抽象文人政治与巴黎支配全国",
+          "title": "《旧制度与大革命》第二编第 8–10 章与第三编第 1–2 章·阶级孤立化、抽象文人政治与巴黎支配全国",
+          "location": "第二编第 7–10 章与第三编第 1–2 章（Livre II, chs. 7–10 & Livre III, chs. 1–2）",
+          "text": "为什么 1789 年的法国各阶层不仅无法联手推行温和宪政改革，反而迅速滑向血腥的阶级撕裂与雅各宾激进乌托邦？第二编第 8–10 章揭示了旧王朝“分而治之”的致命后果：王权通过**卖官鬻爵**和极不公正的**免税特权**（贵族免缴人头税，富裕资产阶级靠买官挤进免税行列，把沉重税负全压在孤立无助的农民肩上），把贵族、资产阶级与农民切割成彼此猜忌、互不往来的封闭孤岛——在法国，“人们变得彼此越来越相似（平等化），却同时越来越陌生孤立”。与此同时（第三编第 1 章），由于一切政治公共生活被王权封锁，法国人完全丧失了实务议政经验，致使毫无从政实践的**抽象文人（启蒙哲人）**顺理成章地成为了全国唯一政治领袖：他们以纯理性几何公理在书房里设计十全十美的社会蓝图，把轻蔑传统与推倒重来的**文人习惯**（esprit littéraire）直接搬上了国家政治舞台。",
+          "editorialPassage": true,
+          "reference": "https://fr.wikisource.org/wiki/L%E2%80%99Ancien_R%C3%A9gime_et_la_R%C3%A9volution/Livre_3",
+          "readingNote": {
+            "title": "精读要点：从“文人政治”看缺少实践政治训练的启蒙理性何以转向激进乌托邦",
+            "summary": "托克维尔并非反对思想启蒙，而是痛惜专制体制剥夺了精英参与现实治理的机会，逼使所有政治想象都退缩进脱离经验阻力的抽象纸面构想。",
+            "location": "Livre II, chs. 7–10（巴黎独大、卖官与税收隔离）& Livre III, chs. 1–2（文人主导政治与反宗教情绪）",
+            "closeReading": "精读这组章节须对比英国与法国的分岔命运：1）**英国与法国的关键分野（第二编第 9 章）**：在英国，贵族阶层保持开放、与富裕绅士联姻且共同承担税负与议会地方治理，故“贵族”不是封闭种姓而是流动统治阶层；在法国，旧王朝用免税特权贿赂贵族放弃政治自由，结果把贵族变成了一个孤立招恨的“种姓”（caste），让自由与阶级团结双双死于非命。2）**“文人政治”的致命缺陷（第三编第 1 章）**：在真正拥有代议与地方自治的国家里，改革者每天要面对税率、选民、妥协与意外后果，因此懂得在既有现实里渐进修补；而在被专制阉割公共生活的旧法国，作家们只需追求逻辑整齐与修辞壮丽——正如托克维尔辛辣指出的，“在作家眼里构成美德的东西（大胆、抽象、彻底推翻），在政治家身上有时却成了灾难”。3）**重农学派与专制情结（第三编第 3 章）**：连当时许多追求经济理性的重农学派，都迷恋借助“绝对开明王权”一纸政令砸碎旧习俗，早已预先演练了大革命的极端国家主义。",
+            "sources": [
+              {
+                "label": "Wikisource (FR) · L’Ancien Régime et la Révolution/Livre 3",
+                "url": "https://fr.wikisource.org/wiki/L%E2%80%99Ancien_R%C3%A9gime_et_la_R%C3%A9volution/Livre_3"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tocqueville:work:old-regime:sec:paradox-of-reform",
+          "kind": "chapter",
+          "name": "第三编第 4–8 章·“托克维尔悖论”：繁荣与改革松动何以反而引爆革命",
+          "title": "《旧制度与大革命》第三编第 4–8 章·“托克维尔悖论”：繁荣与改革松动何以反而引爆革命",
+          "location": "第三编第 4–8 章（Livre III, chs. 4–8，尤见 chs. 4–5）",
+          "text": "第三编第 4–5 章写下了政治社会学史上最脍炙人口的经典定律——后世所称**“托克维尔悖论”**。档案统计铁证如山：路易十六在位的二十年非但不是波旁王朝最贫困黑暗的年代，反而是整个旧制度时期**经济最繁荣、增长最迅速、统治最温和宽容**的黄金期；然而，恰恰是在繁荣蒸蒸日上、国王与大臣（如杜尔哥、内克尔）真切尝试减轻苛政并推行自上而下改革之际，社会不满情绪非但没有平息，反而如干柴烈火般猛然炸裂。托克维尔深刻揭示了背后的人心机制：**“被人们当作不可避免而默默忍受的痛苦，一旦出现摆脱的希望，便立刻变得无法忍受”**——任何已被革除的弊政，都会把尚未革除的残余不公映照得加倍刺眼；因此，**“对于一个坏政府来说，最危险的时刻通常就是它开始改革的时刻”**。加之旧王朝在 1787 年仓促全面改组地方行政，等于亲手打碎了自己最后一点残存的统治惯性，大革命遂无可挽回地从混乱废墟中破壳而出。",
+          "editorialPassage": true,
+          "reference": "https://fr.wikisource.org/wiki/L%E2%80%99Ancien_R%C3%A9gime_et_la_R%C3%A9volution/Livre_3",
+          "readingNote": {
+            "title": "精读要点：从“坏政府最危险的时刻是开始改革”看政治转型的深层心理与制度陷阱",
+            "summary": "革命往往并非绝望至极的动物式本能挣扎，而是期望陡然抬升、旧秩序合法性在自我松动中骤然失重时爆发的政治地震。",
+            "location": "Livre III, ch. 4《路易十六统治时期是旧君主制最繁荣的时期，这种繁荣如何加速了大革命》& ch. 5《如何因试图减轻人民痛苦反而激怒了人民》",
+            "closeReading": "精读第 4–5 章须防范两种庸俗误读：1）**托克维尔绝非劝阻改革、替顽固守旧辩护**：他恰恰强调，旧制度之所以陷入改革即崩溃的绝境，是因为长期拒绝赋予公民政治自由、早已积重难返，且统治阶级自己在公开诏书里用极其煽动的词句痛斥现存制度的不公（第 5 章指出国王御旨与贵族抱怨亲手把仇恨词汇教给了底层民众），却又无力或无心真正兑现制度重构。2）**经济繁荣与政治停滞的错位**：法国工商业与国债的迅速膨胀把越来越多市民的身家命运与国家财政绑在一起，人人急切关心政局却依然被拒于政治参与大门之外，这种“经济现代性与政治专制性的剧烈脱节”才是引爆革命的真正火药桶。3）**后世社会科学回响**：20 世纪詹姆斯·戴维斯的“J 型曲线革命理论”、亨廷顿对现代化进程中政治失序的分析，均直接植根于托克维尔这两章的天才洞见。",
+            "sources": [
+              {
+                "label": "Wikisource (FR) · L’Ancien Régime et la Révolution/Livre 3",
+                "url": "https://fr.wikisource.org/wiki/L%E2%80%99Ancien_R%C3%A9gime_et_la_R%C3%A9volution/Livre_3"
+              },
+              {
+                "label": "SEP · Democracy",
+                "url": "https://plato.stanford.edu/entries/democracy/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tocqueville:work:recollections",
+      "title": "回忆录",
+      "aliases": [
+        "Souvenirs",
+        "托克维尔回忆录"
+      ],
+      "year": "1850–1851/1893",
       "maturity": "guided",
-      "description": "以历史社会学视角颠覆传统革命叙事，揭示中央集权早已在旧王朝成型，且危机往往爆发于专制开始松动改革之际。",
-      "readingNote": null,
+      "description": "托克维尔退出政坛养病期间秘密写下的私密政治手记（1893 年由其侄孙首次出版），以毫不留情的辛辣笔触刻画 1848 年法国二月革命、六月工人起义与第二共和国迅速滑向路易-拿破仑帝制的全过程，堪称与马克思《路易·波拿巴的雾月十八日》互为绝佳对照的 19 世纪政治现场杰作。",
+      "attribution": "1850–1851 年私密撰写，生前明令不得发表，1893 年逝世三十余年后首次刊行完整遗著",
+      "edition": "三部；Gallimard Pléiade 卷 III（2004）；中文通行董果良译本（商务印书馆），英译 J.-P. Mayer & A. P. Kerr / Olivier Zunz (Virginia UP 2016)",
+      "source": "https://fr.wikisource.org/wiki/Souvenirs_(Tocqueville)",
+      "catalog": "https://plato.stanford.edu/entries/democracy/",
+      "readingNote": {
+        "title": "阅读导引：与马克思《雾月十八日》并读——托克维尔如何面对 1848 年的阶级战争与自由崩塌？",
+        "summary": "这部绝不打算取悦读者的私密手记，既展现了托克维尔对七月王朝庸俗资产阶级寡头的厌恶，也赤裸裸暴露了他面对 1848 年六月无产阶级起义时的恐惧与复杂立场。",
+        "location": "Souvenirs, Parties I–III（1850–1851 撰写，1893 遗著刊行）",
+        "closeReading": "书中开篇便精准预言了 1848 年 2 月革命的火山爆发（1848 年 1 月他在众议院留下名言“我们正睡在火山口上”），并痛斥七月王朝把政府办成了一家“资产阶级独占分红的股份公司”。同时，本书在方法论上提出一条反宿命论名言：“我既憎恨那些把历史一切归结为必然大法则、把人从人类历史中抹去的绝对体系，也不赞同把重大革命纯粹归咎于偶然琐事的肤浅眼光”——恰如社会转型由深层结构诱发，却永远由具体人物的胆识、失误与偶然抉择收官。",
+        "sources": [
+          {
+            "label": "Wikisource (FR) · Souvenirs (Tocqueville)",
+            "url": "https://fr.wikisource.org/wiki/Souvenirs_(Tocqueville)"
+          }
+        ]
+      },
       "sections": []
     }
   ]

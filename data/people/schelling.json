@@ -4,62 +4,433 @@
   "shortName": "谢林",
   "latin": "Friedrich Wilhelm Joseph Schelling",
   "aliases": [
-    "弗里德里希·谢林"
+    "弗里德里希·谢林",
+    "弗里德里希·威廉·约瑟夫·谢林"
   ],
   "born": 1775,
   "died": 1854,
   "dates": "1775–1854",
   "era": "nineteenth",
   "domain": "metaphysics",
-  "maturity": "catalog",
-  "summary": "德国观念论中最富浪漫诗性与转折深度的思想家。青年谢林把自然恢复为活生生的“可见的精神”，将艺术确立为哲学的最高工具；中晚期则深刻反思人类自由行善亦能作恶的深渊，转而批判黑格尔纯逻辑“否定哲学”无法把握实存本身，直接启发克尔凯郭尔与存在主义。",
+  "maturity": "deep",
+  "summary": "德国观念论中最富变奏张力与现代回响的思想家。青年谢林反驳费希特把自然贬作自我障碍的立场，将自然恢复为活生生自我组织的“可见的精神”，在《先验观念论体系》中把艺术直观推上哲学之巅；中期《论人类自由的本质》破开理性乐观主义，深潜神中“暗基”与人作恶的实在深渊；晚年柏林讲座则严词清算黑格尔只管本质的“否定哲学”，开创直面实存本身的“肯定哲学”，深刻震撼克尔凯郭尔、恩格斯与海德格尔。",
+  "scopeNote": "谢林生前思想历经多次深刻自我刷新，学界常划分为五段：早期费希特式先验起步与自然哲学（1794–1799，代表作《自然哲学理念》）、《先验观念论体系》（1800）与绝对同一哲学（1801–1806）、中期自由与“世界时代”转折（1809–1815，代表作《论人类自由的本质》及三稿未完的《世界时代》）、以及慕尼黑与柏林晚期的神话哲学与启示哲学（1827–1854）。须注意，其 1809 年后绝大部分重要体系文献（包括《世界时代》各稿与《神话哲学》《启示哲学》）生前皆未定稿付梓，主要依其子编订的《全集》（SW）及 20 世纪新出土讲稿（如 1992 年刊行的 1831/32 年《启示哲学原稿本》）传世。",
   "source": "https://plato.stanford.edu/entries/schelling/",
+  "additionalSources": [
+    {
+      "label": "IEP · Friedrich Wilhelm Joseph von Schelling",
+      "url": "https://iep.utm.edu/schellin/"
+    },
+    {
+      "label": "IEP · German Idealism",
+      "url": "https://iep.utm.edu/germidea/"
+    },
+    {
+      "label": "SEP · Søren Kierkegaard",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/"
+    }
+  ],
+  "corpus": {
+    "note": "国际通行引用标尺为其子 Karl Friedrich August Schelling 编订的 14 卷本《谢林全集》（Sämmtliche Werke，简称 SW，Stuttgart: Cotta 1856–1861，分第一部 I–X 卷与第二部 XI–XIV 卷），同时巴伐利亚科学院正在持续出版历史批判全集（Historisch-kritische Ausgabe，简称 HKA，Frommann-Holzboog 1976 起）。核心文本标准页码：《自然哲学理念》入 SW II:1–343；《先验观念论体系》入 SW III:327–634；《论人类自由的本质》入 SW VII:331–416；晚年《启示哲学导论》与《启示哲学》入 SW XIII–XIV（另参 Walter E. Ehrhardt 1992 年校订刊行的《启示哲学原稿本》Urfassung）。中文通行先刚主编《谢林著作集》（北京大学出版社）及梁志学、石泉译本。",
+    "references": [
+      {
+        "label": "SEP · Friedrich Wilhelm Joseph von Schelling 主条目",
+        "url": "https://plato.stanford.edu/entries/schelling/"
+      },
+      {
+        "label": "IEP · Friedrich Wilhelm Joseph von Schelling",
+        "url": "https://iep.utm.edu/schellin/"
+      },
+      {
+        "label": "Frommann-Holzboog · Schelling Historisch-kritische Ausgabe (HKA)",
+        "url": "https://www.frommann-holzboog.de/editionen/127000020"
+      }
+    ]
+  },
   "keywords": [
     "自然哲学",
-    "主客同一",
+    "先验观念论",
     "艺术直观",
-    "人类自由与恶"
+    "人类自由",
+    "根据与实存",
+    "原初非根据",
+    "肯定哲学"
+  ],
+  "featuredWorkTitles": [
+    "先验观念论体系",
+    "论人类自由的本质",
+    "启示哲学导论",
+    "自然哲学理念"
   ],
   "themes": [
     {
       "id": "schelling:theme:nature-identity",
       "title": "活的自然哲学与艺术直观",
-      "guide": "反驳费希特把自然降格为自我的消极障碍，宣称“自然是可见的精神，精神是不可见的自然”，唯有艺术天才的无意识与有意识统一能直觉绝对同一性。",
+      "guide": "针对近代机械论把自然削成僵死物质、费希特又把自然降格为自我消极障碍的弊病，青年谢林以“极性力场”与“潜能阶次”重构生机盎然的动态自然，宣称“自然是可见的精神，精神是不可见的自然”；而在《先验观念论体系》中，唯有艺术天才把无意识自然冲动与有意识自由创造融为一体的艺术作品，能客观直觉主客绝对同一。",
+      "workIds": [
+        "schelling:work:ideas-nature",
+        "schelling:work:transcendental-idealism"
+      ]
+    },
+    {
+      "id": "schelling:theme:identity-absolute",
+      "title": "自我意识史、历史天意与绝对同一",
+      "guide": "将康德和费希特静态的意识分析改写为一部动态的“自我意识演进史”，从最初的感性限制一路推进到反思、自由意志与法治历史共同体；面对个体行动自由与历史宏观规律之间的古老矛盾，谢林主张人类历史如同绝对精神不断自我启示的宏大戏剧，在无数自由抉择背后隐秘运行着无意识的合目的性。",
       "workIds": [
         "schelling:work:transcendental-idealism"
       ]
     },
     {
       "id": "schelling:theme:freedom-positive",
-      "title": "人类自由的深渊与肯定哲学转向",
-      "guide": "把自由界定为“行善与作恶的双重能力”；晚年猛烈批评黑格尔只推演“物是什么”（本质），却无法从逻辑推导出“世界究竟为何存在”（实存）。",
+      "title": "人类自由的深渊与恶的实在性",
+      "guide": "打破把恶轻描淡写为“善的匮乏”的古典神义论传统，1809 年《自由论文》正面定义人类自由是“行善与作恶的实在能力”。通过在神自身内部区分幽暗渴求的“根据”（Grund）与光明启示的“实存”（Existenz），谢林揭示人何以能把本应服务于普遍精神的私己意志反转为主导原则，从而将恶揭示为一种真实而可怕的精神倒错。",
       "workIds": [
+        "schelling:work:human-freedom"
+      ]
+    },
+    {
+      "id": "schelling:theme:negative-positive",
+      "title": "否定哲学与肯定哲学：实存优先于本质",
+      "guide": "晚年谢林对包括黑格尔逻辑学乃至自己早期同一哲学在内的整个纯粹理性主义传统发起总清算：纯概念推演的“否定哲学”顶多只能阐明事物“是什么”（Was/本质），却永远无法从逻辑概念里推出世界“究竟为何实际存在”（Dass/实存）。唯有从不可前思的实际存在出发、向神话与启示等历史实事敞开的“肯定哲学”，才能触及活生生的现实。",
+      "workIds": [
+        "schelling:work:philosophy-of-revelation",
         "schelling:work:human-freedom"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "schelling:theme:nature-identity",
+      "to": "schelling:theme:identity-absolute",
+      "label": "双极对称",
+      "note": "自然哲学从客观自然向上推演至主体意识，先验观念论则从主观自我向下推演至客观自然与历史进程，二者在艺术直观与绝对同一性中汇合。"
+    },
+    {
+      "from": "schelling:theme:identity-absolute",
+      "to": "schelling:theme:freedom-positive",
+      "label": "深渊裂变",
+      "note": "早年审美和谐的“同一哲学”难以解释世界何以堕入有限、撕裂与残酷之恶；1809 年《自由论文》毅然撕开理性光滑表面，直面存在背后的幽暗根据与自由深渊。"
+    },
+    {
+      "from": "schelling:theme:freedom-positive",
+      "to": "schelling:theme:negative-positive",
+      "label": "晚年总清算",
+      "note": "既然自由与神圣创世都包含无法被逻辑必然性吞尽的“不可还原余数”，晚年谢林遂把这种反纯理性主义的洞见系统提升为“否定哲学 vs. 肯定哲学”的宏大方法划界。"
+    }
+  ],
   "works": [
+    {
+      "id": "schelling:work:ideas-nature",
+      "title": "自然哲学理念",
+      "aliases": [
+        "Ideen zu einer Philosophie der Natur"
+      ],
+      "year": "1797/1803",
+      "maturity": "guided",
+      "description": "青年谢林 22 岁奠定自然哲学独立地位的成名作，1803 年修订再版并增补同一哲学导言。针对牛顿机械物理观与费希特主观观念论，他援引当时前沿的电学、磁学与化学成果，论证自然不是死的原子堆积，而是由吸引与排斥两种极性力量不断自我组织、逐步跃升出有机生命与意识的动态过程。",
+      "edition": "导论与两卷；标准引用依 SW II:1–343；英译 Errol E. Harris & Peter Heath (Cambridge UP 1988)",
+      "source": "https://plato.stanford.edu/entries/schelling/",
+      "catalog": "https://www.frommann-holzboog.de/editionen/127000020",
+      "readingNote": {
+        "title": "阅读导引：“自然应当是可见的精神，精神应当是不可见的自然”",
+        "summary": "谢林并不反对经验自然科学，而是反对把自然简化为脱离主体与目的的冷硬机器，为近代生态与有机体哲学开辟先声。",
+        "location": "Ideen zu einer Philosophie der Natur, Einleitung（SW II:1–56，名句见 SW II:56）",
+        "closeReading": "导论中那句传诵两百年的名言“自然应当是可见的精神，精神应当是不可见的自然”（SW II:56），针对的正是笛卡尔心物二元论留下的死结：倘若自然彻底是外在于心灵的死机械，我们便永远无法解释物质世界何以能与理性法则严丝合缝，也无法说明会思考的人类意识何以能从自然史中诞生。谢林因此提出“生产力（natura naturans）优先于既成产物（natura naturata）”的动态自然观，把自然界的磁、电、化学过程与生命有机体看作同一生产原则由低到高展开的“潜能阶次”（Potenzen）。",
+        "sources": [
+          {
+            "label": "SEP · Friedrich Wilhelm Joseph von Schelling §2",
+            "url": "https://plato.stanford.edu/entries/schelling/"
+          }
+        ]
+      },
+      "sections": []
+    },
     {
       "id": "schelling:work:transcendental-idealism",
       "title": "先验观念论体系",
-      "aliases": [],
+      "aliases": [
+        "System des transcendentalen Idealismus",
+        "先验唯心论体系"
+      ],
       "year": "1800",
-      "maturity": "guided",
-      "description": "25 岁写就的德国浪漫主义哲学高峰，系统推演自我意识历程并在终章将艺术美学置于哲学之巅。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "25 岁写就的德国浪漫主义哲学与古典观念论双高峰。全书与自然哲学反向互补，从自我意识的理智直观起步，把理论认识、实践伦理、法权历史与自然目的论织入一部连贯的“自我意识演进史”，并在终篇震撼性地将艺术直观确立为哲学的最高工具与拱顶石。",
+      "edition": "前言、导论与六篇；标准引用依 SW III:327–634；中文通行梁志学/石泉译本（商务印书馆），英译 Peter Heath (University Press of Virginia 1978)",
+      "source": "https://plato.stanford.edu/entries/schelling/",
+      "catalog": "https://www.frommann-holzboog.de/editionen/127000020",
+      "readingNote": {
+        "title": "全书导读：谢林为什么把“艺术”而不是逻辑概念安放在整个哲学体系的最高冠冕上？",
+        "summary": "在《先验观念论体系》中，哲学家只能在主观理智直观里隐约瞥见主客同一，唯有艺术天才的作品能把这种同一性客观地呈现在全人类感官面前。",
+        "location": "System des transcendentalen Idealismus（SW III:327–634）",
+        "closeReading": "阅读这部结构宛如交响乐的早年杰作，须把握其独步一时的三层架构：1）**对费希特的继承与悄悄背离**：全书借用了费希特“自我意识先验演进”的叙述方式，却在导论即平起平坐地把“自然哲学”列为另一半同等必然的科学，拒绝让自然充当自我的垫脚石。2）**历史哲学的深刻洞察**：在第四篇中，谢林把历史界定为“自由与必然的持续统一”——个体虽按主观自由意图行事，但所有自由行为交织出的整体历史秩序却体现出某种不受单个意志掌控的客观天意。3）**艺术作为“哲学的普遍工具与唯一永恒文献”（SW III:627）**：天才创作既离不开有意识的构思技艺，又涌动着无法完全由意识操控的无意识灵感；当作品完成时，必然（自然/无意识）与自由（精神/有意识）在感性形式中达成完美和解，艺术因而完成了哲学概念本身难以客观化展示的终极任务。",
+        "sources": [
+          {
+            "label": "SEP · Friedrich Wilhelm Joseph von Schelling §3",
+            "url": "https://plato.stanford.edu/entries/schelling/"
+          },
+          {
+            "label": "IEP · Friedrich Wilhelm Joseph von Schelling",
+            "url": "https://iep.utm.edu/schellin/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "schelling:work:transcendental-idealism:sec:intro-parallel",
+          "kind": "chapter",
+          "name": "导论·自然哲学与先验观念论的双极互补",
+          "title": "《先验观念论体系》导论·自然哲学与先验观念论的双极互补",
+          "location": "导论 §§1–4（SW III:339–351）",
+          "text": "一切知识的本质都在于**主观（表象者）与客观（自然界）的一致**。谢林据此将全部基础哲学劈分为方向相反却同等必要的两门根本科学：第一条道路以客观自然为起点，追问盲目的物质与自然力如何层层自我组织、最终在人类理智中苏醒为自我意识——这就是**自然哲学**；第二条道路则以主观自我意识为起点，追问纯粹主体活动何以必然在自身面前建立起一个受客观规律支配的外在自然世界——这就是**先验哲学**。谢林强调，自然哲学绝不是先验观念论的附庸或应用分支，因为若缺少自然哲学从客体一端向上攀升的印证，先验哲学就容易退化为主观幻想；两条道路犹如从山脚两端同时向山顶掘进的隧道，共同指向主客尚未分裂的原初绝对同一。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/schelling/",
+          "readingNote": {
+            "title": "精读要点：青年谢林与费希特分道扬镳的第一个公开宣言",
+            "summary": "表面上谢林仍在用费希特的先验词汇写作，实质上“双极对称”架构已经彻底颠覆了费希特“自我单向统领非我”的一元起点。",
+            "location": "Einleitung §§1–4（SW III:339–351）",
+            "closeReading": "细读导论这短短十余页，便能看清德国观念论从主观走向客观的关键转折：1）**针对费希特的隐性商榷**：费希特在收到该书后立刻写信抗议，认为自然只能作为先验自我的派生环节，绝不可能存在与先验哲学平起平坐的“自然哲学”；谢林则反唇相讥，指出不赋予自然以独立实在生产力的观念论不过是贫乏的“反思哲学”。2）**“先验”的动态化重释**：不同于康德把先验条件当作静止不变的十二范畴表，谢林在导论中把整个先验体系构想为一场让读者亲身在内心重演的“意识发生史”。3）**为后续“同一哲学”埋下伏笔**：既然从客体到主体与从主体到客体可以完全对称互推，那么比双方更本原的就必然是既非纯主体也非纯客体的“绝对无差别”（Indifferenz）——这正是谢林 1801 年开启“同一哲学”的逻辑起点。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Wilhelm Joseph von Schelling §3",
+                "url": "https://plato.stanford.edu/entries/schelling/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "schelling:work:transcendental-idealism:sec:epochs-history",
+          "kind": "chapter",
+          "name": "第三至四篇·自我意识的历时演进与历史中的无意识合目的性",
+          "title": "《先验观念论体系》第三至四篇·自我意识的历时演进与历史中的无意识合目的性",
+          "location": "第三篇“理论哲学体系”与第四篇“实践哲学体系”（SW III:388–605）",
+          "text": "第三篇将人类理论认识重构为**自我意识的三个历时纪元**：从最初的原始感觉与生产性直观，经由反思分离出主客与时空因果，直至绝对抽象行动把理智从直接产物中解放出来，为实践自由铺平道路。由此迈入第四篇实践哲学：受费希特启迪，谢林同样论证自我只有在遭遇其他自由理智的共同体中才能意识到自己的意志，进而推演出保障众主体自由共存的**法权宪制**与国际世界联盟理念。在此基础上，谢林提出了极为深邃的**历史哲学**：在历史舞台上，每个行动者都完全出于自由选择去追逐私利或理想，然而超越一切个人算计之上，整部人类历史却呈现出连贯进步的客观必然秩序——仿佛无数演员即兴演出一部由“隐秘诗人”（绝对者）通过演员本身逐步创作的宏大戏剧，既不剥夺个体自由，又借历史展现绝对者的渐进启示。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/schelling/",
+          "readingNote": {
+            "title": "精读要点：从“自我意识纪元”到黑格尔《精神现象学》与“理性狡计”的直接先声",
+            "summary": "谢林比黑格尔早七年把意识结构写成了历时发展史，更率先用“自由行动编织出无意识客观历史秩序”破题历史哲学。",
+            "location": "SW III:388–450（理论三纪元）与 SW III:587–605（历史哲学与戏剧隐喻）",
+            "closeReading": "精读三、四两篇可见谢林对黑格尔的巨大隐秘馈赠：1）**《精神现象学》的原型**：第三篇把感性、知觉、反思与自我意识排成“由低到高自我发现的历时阶梯”，且明确区分“正在经历的意识”与“从旁洞察其全貌的哲学家视角”，这一叙事框架后来被图宾根老友黑格尔在 1807 年发挥到了登峰造极的地步。2）**历史戏剧隐喻的深意（SW III:602）**：谢林拒绝两种庸俗历史观——既反对把历史说成毫无规律的偶然碎片，也反对把历史当成上帝提前写死剧本的机械宿命论；他说，若剧本早已写好，演员便没有自由；若毫无作者，戏剧便杂乱无章，唯有“诗人通过自由演员自身不断创作”才能保全自由与秩序的统一。3）**从历史走向美学**：然而历史中的自由与必然统一永远处于未完成的未来进程之中，要想在**当下**直接目睹两者的绝对圆满统一，哲学必须跨越到终篇的艺术直观。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Wilhelm Joseph von Schelling §3",
+                "url": "https://plato.stanford.edu/entries/schelling/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "schelling:work:transcendental-idealism:sec:philosophy-of-art",
+          "kind": "chapter",
+          "name": "第六篇·艺术直观作为哲学的普遍工具与拱顶石",
+          "title": "《先验观念论体系》第六篇·艺术直观作为哲学的普遍工具与拱顶石",
+          "location": "第六篇 §§1–3（SW III:612–629）",
+          "text": "全书在第六篇迎来震动整个浪漫主义时代的巅峰。哲学家在书斋里依赖**理智直观**把握主客同一，但理智直观纯属内在主观体验，无法直接向他人客观展示；唯有**艺术作品**是“客观化了的理智直观”。在真正的**艺术天才**（Genie）创作中，两种截然相反的力量发生了奇迹般的交汇：一方面是艺术家清醒自觉的构思与技巧（有意识的自由），另一方面则是涌自灵魂深处、连创作者本人也无法完全掌控的灵感命运（无意识的自然必然）。当两者在有限的感性形式中达成浑然天成的和解，作品便向观者敞开一种“无限和谐的静谧与崇高”，展现出无穷尽的阐释深度。因此，谢林庄严宣告：**艺术是哲学唯一真正且永恒的工具（Organon）与文献**——哲学宛如从诗的海洋发源的众川，终将借由一种全新的现代神话重归于诗的汪洋。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/schelling/",
+          "readingNote": {
+            "title": "精读要点：“艺术高于哲学”与黑格尔“艺术终结论”的世纪对决",
+            "summary": "谢林把艺术推上人类真理的最高神殿，而黑格尔后来恰恰在此与老友针锋相对，主张概念哲学终将超越感性艺术。",
+            "location": "Sechster Hauptabschnitt §§1–3（SW III:612–629）",
+            "closeReading": "细读第六篇需注意三个核心坐标：1）**对康德《判断力批判》的激进跃升**：康德虽已把“天才”界定为“自然借以给艺术立法的天赋”，仍小心翼翼地将审美判断限定为反思性主观合目的性；青年谢林则干脆拆掉康德的谨慎栅栏，直接把艺术天才升格为揭示宇宙绝对本体同一性的最高启示器官。2）**审美真理的不可穷尽性（SW III:619）**：真正伟大的艺术作品之所以历经千年仍能常读常新，正是因为它凝聚了连艺术家本人意识都未能彻底言尽的“无意识无限性”——这一洞见直接滋养了现代诠释学与阿多诺的艺术谜团性思想。3）**与黑格尔美学的分水岭**：黑格尔在柏林《美学讲演录》中反驳谢林，认为感性形象总有局限，在现代反思时代唯有哲学概念能承担绝对精神的最高自我认识；而谢林晚年重申理性概念永远无法穷尽存在，使得这场“艺术直观 vs. 概念哲学”之争至今仍激荡在现当代思想脉络里。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Wilhelm Joseph von Schelling §3",
+                "url": "https://plato.stanford.edu/entries/schelling/"
+              },
+              {
+                "label": "IEP · Friedrich Wilhelm Joseph von Schelling",
+                "url": "https://iep.utm.edu/schellin/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "schelling:work:human-freedom",
       "title": "论人类自由的本质",
-      "aliases": [],
+      "aliases": [
+        "Philosophische Untersuchungen über das Wesen der menschlichen Freiheit",
+        "自由论文",
+        "对人类自由的本质及其相关对象的哲学研究"
+      ],
       "year": "1809",
-      "maturity": "guided",
-      "description": "哲学史上剖析恶与自由最深邃的文本之一，开启对纯粹理性体系的深刻内在反叛。",
-      "catalog": "https://plato.stanford.edu/entries/schelling/",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "谢林生前发表的最后一部长篇哲学杰作，也是西方哲学史上剖析自由、神性与恶之根源最深邃震撼的文本之一。受斯宾诺莎泛神论之争与雅各布·波墨神秘神智学激发，谢林拒绝把恶轻描淡写为“存在的缺失”，在神自身内部区分幽暗“根据”与光明“实存”，从而将人类自由正面界定为“行善与作恶的双重实在能力”。",
+      "edition": "标准引用依 SW VII:331–416（亦附原刊页码）；中文通行先刚译本（北京大学出版社），英译 Jeff Love & Johannes Schmidt (SUNY Press 2006)",
+      "source": "https://plato.stanford.edu/entries/schelling/",
+      "catalog": "https://www.frommann-holzboog.de/editionen/127000020",
+      "readingNote": {
+        "title": "全书导读：海德格尔为何盛赞《自由论文》是“德国观念论的真正巅峰”？",
+        "summary": "1809 年的谢林不再迷恋青年时代的静谧和谐，而是撕开理性体系的暗面，证明唯有把恶的实在性与自由深渊纳入本体论，哲学才配得上谈论活生生的人。",
+        "location": "Philosophische Untersuchungen über das Wesen der menschlichen Freiheit（SW VII:331–416）",
+        "closeReading": "这部不足百页的短篇巨著彻底改写了 19 世纪以后的存在哲学地貌：1）**对“泛神论必然毁灭自由”的正面迎战**：当时雅可比断言“凡严格哲学体系皆导向斯宾诺莎决定论与宿命论”，谢林却回应说，真正的错误不在体系与泛神论本身，而在把神和统一性理解成僵死的几何同一（SW VII:340–350）。2）**从“意志即原初存在”开辟现代本体论**：谢林写下震古烁今的名言“在最后最高的审级上，除了意愿之外再无其他存在；意愿就是原初存在（Wollen ist Urseyn）”（SW VII:350），直接打通了后来叔本华、尼采乃至海德格尔的思潮脉络。3）**自由不是做善事的乖顺机器**：若自由只意味着服从理性法则（如康德式自律在狭隘解读下的困境），人为何会明知故犯地选择邪恶？谢林坚持，只有能真正作恶的自由，才是活生生的人类自由。",
+        "sources": [
+          {
+            "label": "SEP · Friedrich Wilhelm Joseph von Schelling §5",
+            "url": "https://plato.stanford.edu/entries/schelling/"
+          },
+          {
+            "label": "IEP · Friedrich Wilhelm Joseph von Schelling",
+            "url": "https://iep.utm.edu/schellin/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "schelling:work:human-freedom:sec:pantheism-copula",
+          "kind": "chapter",
+          "name": "开篇·泛神论难题、动态系词与自由体系的可能性",
+          "title": "《论人类自由的本质》开篇·泛神论难题、动态系词与自由体系的可能性",
+          "location": "SW VII:336–357",
+          "text": "全书开宗明义直面近代思想界最尖锐的死结：**“体系”与“自由”究竟能否兼容？** 若世界万物皆存在于唯一无限的神之中（泛神论），一切有限行动岂非早已锁死在神圣必然链条里，人类自由岂不沦为空话？谢林剖析了这一指控背后的逻辑盲点：人们误把命题“A 是 B”中的**系词“是”**（Copula）当作死板的数学全等（A = A），误以为“万物在神之中”就意味着万物与神毫无差别、毫无独立性。实则系词表达的是**根据与结果、孕育与独立涌现之间的活生生联系**——正如眼睛只有长在活体之内才能独立看见，受造物唯有依托于活生生的神才能获得自身独立的自由生命（“派生的绝对性”）。因此，斯宾诺莎的毛病不在于泛神论本身，而在于他把神与实体当作没有生命意志的僵死客体；当观念论将原初存在领会为活的**意愿**（Wollen ist Urseyn），自由与体系不仅不互斥，反而互为前提。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/schelling/",
+          "readingNote": {
+            "title": "精读要点：从“泛神论之争”到“意愿即原初存在”的本体论大挪移",
+            "summary": "谢林以一句精妙的系词辨析解除了“凡整体论必沦为决定论”的魔咒，同时把斯宾诺莎的静态实体改造成动态生成的生命自由体系。",
+            "location": "SW VII:336–357（动态系词辨析 SW VII:341–346；“意愿即原初存在”SW VII:350）",
+            "closeReading": "细读开篇部分须抓住两个关键枢纽：1）**回应对手雅可比与莱辛遗产**：自 1785 年雅可比公开莱辛“信奉斯宾诺莎”的谈话以来，德国思想界一直深陷“要么选择严密理性体系而牺牲自由（斯宾诺莎），要么抛弃理性跳入非理性信仰（雅可比）”的两难。谢林用“依赖性并不取消独立性”打破这一假二选一——恰恰因为神是自由活生生的创造者，神所孕育的才不是木偶，而是同样拥有自由意志的存在者。2）**超越康德与费希特的“形式自由”**：谢林称赞观念论发现了自由是核心原则，却批评康德与费希特只给出了一个“纯粹形式化、仿佛只适用于理性法则的抽象自由概念”（SW VII:352），根本没有触及人类自由的血肉实在与令人战栗的深渊——这就是“善与恶的实在能力”。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Wilhelm Joseph von Schelling §5",
+                "url": "https://plato.stanford.edu/entries/schelling/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "schelling:work:human-freedom:sec:ground-existence",
+          "kind": "chapter",
+          "name": "核心论断·存在与其根据（Grund vs. Existenz）：神中之暗基与作恶之源",
+          "title": "《论人类自由的本质》核心论断·存在与其根据（Grund vs. Existenz）：神中之暗基与作恶之源",
+          "location": "SW VII:357–373",
+          "text": "若人真有作恶的实在能力，恶究竟从何而来？倘若神是绝对纯粹的光明与善，恶要么是来自神之外的另一恶神（二元论），要么是神自己造了恶（亵渎神圣），要么只能像奥古斯丁和莱布尼茨那样把恶淡化为纯粹“善的缺乏”（否认恶的实在张力）。谢林以极其大胆的本体论区分劈开死局：任何活生生的存在者内部都必然包含两重原则——一是**作为实存者的存在**（Existenz，光明、理智与普遍之爱），二是**仅仅作为其实存之根据的存在**（Grund，幽暗、盲目渴求与自然本能）。即使在神自身之内，也存在着“神之中尚非神自身的东西”，即那股渴望自我诞生的幽暗自然根据（犹如重力之于光明，以及永远无法被知性完全除尽的**“不可化约的余数”**，der nie aufgehende Rest）。在神之内，幽暗的私己根据与光明的普遍理智永不可分；唯有在作为自由精神的人类身上，这两条原则变得**可分离**——正是这种可分离性，打开了善与恶的真实深渊。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/schelling/",
+          "readingNote": {
+            "title": "精读要点：“不可化约的余数”（der nie aufgehende Rest）与谢林对古典神义论的爆破",
+            "summary": "世界基底里永远留着一块无法被概念逻辑彻底除尽的幽暗余数，没有这股原始冲力，就既不会有生命诞生，也不会有自由抉择。",
+            "location": "SW VII:357–365（“不可化约的余数”名句见 SW VII:360）",
+            "closeReading": "这十几页堪称德国哲学史上最具震撼力的深水段落：1）**对莱布尼茨与经院“恶即缺乏说”的彻底清算**：如果恶只是像“少了一块亮度”那样的消极匮乏，那就根本无法解释人间冷酷狡诈、蓄意毁灭的积极精神力量——动物只有盲目本能而不会作恶，恰恰因为恶是一种**高度精神性的错位**。2）**“根据”与“实存”不是因果先后，而是同源共生**：神中的暗基（Grund）绝不是某种邪恶物质，它是催生万物的原始“渴望”（Sehnsucht），犹如子宫中的黑暗孕育光明；只有光明（理智/道）照亮这股渴望，有序世界才得以诞生。3）**思想史暗流**：谢林吸收了 17 世纪鞋匠神秘家雅各布·波墨（Jakob Böhme）的深邃直觉，把“非理性的幽暗基底”正式请入近代西方本体论核心，为后来克尔凯郭尔的“焦虑”、弗洛伊德的无意识驱动与齐泽克的谢林复兴埋下了震荡两百年的火种。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Wilhelm Joseph von Schelling §5",
+                "url": "https://plato.stanford.edu/entries/schelling/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "schelling:work:human-freedom:sec:evil-unground-love",
+          "kind": "chapter",
+          "name": "下半部·恶的实在性、原初非根据（Ungrund）与超越精神之爱",
+          "title": "《论人类自由的本质》下半部·恶的实在性、原初非根据（Ungrund）与超越精神之爱",
+          "location": "SW VII:373–416",
+          "text": "在人身上，私己意志（源自暗基）与普遍意志（源自光明）可以分离并发生倒错：所谓**善**，是让私己意志甘愿充当普遍精神之爱的载体与工具；所谓**恶**，则是傲慢的私己意志篡位登基、强行把普遍理智降为替私欲效劳的奴仆——犹如人体某一器官脱离整体协调而疯狂增生为致死**疾病**（SW VII:366）。因此，恶绝非消极匮乏，而是一种积极炽热的**颠倒的统一**，其发生甚至带来令人眩晕的“自由之焦虑”（Angst des Lebens）。而在全书尾声，谢林追问：既然根据与实存已然对立，更高一层的原初统一何在？他将之命名为先于一切二元分裂的**原初非根据**（Ungrund）——一种纯粹的无差别深渊；它之所以甘愿分裂出暗基与光明、冒着人类可能作恶的巨大风险去创生自由世界，唯一的目的便是让**爱**（Liebe）成为可能，因为唯有原本彼此独立甚至可以背叛对方的存在者，在自由中重新联结，才配称为高于一切必然同一性的真正之爱。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/schelling/",
+          "readingNote": {
+            "title": "精读要点：从“疾病的恶”“生命的焦虑”到“爱的本体论”",
+            "summary": "谢林以“自由之眩晕”直接预告了克尔凯郭尔《焦虑的概念》，又以“爱必须以自由分离为前提”回应了为何允许恶的可能存在。",
+            "location": "SW VII:365–390（疾病喻与自由抉择）与 SW VII:406–416（Ungrund 与爱）",
+            "closeReading": "精读全书后半部须细辨三处精微论证：1）**为何作恶不是一时的冲动，而是超越时间性的根本抉择（SW VII:385–389）**：谢林呼应康德“理智性格”学说，提出人在世间具体行善或作恶并非毫无来由的盲目任意（自由意志不等于抛硬币式的冷漠无所谓），而是植根于先于经验时间、决定个体根本生存姿态的原初自由行动。2）**对克尔凯郭尔与海德格尔的直接启发**：谢林描写人类站在悬崖边面对自由深渊时的“眩晕”与“生命的焦虑”（SW VII:381），后来几乎原样激荡在克尔凯郭尔《焦虑的概念》里；而海德格尔 1936 年专门开设《谢林论人类自由的本质》讲座，盛赞其突破传统本体论的勇气。3）**爱高于单纯的同一（SW VII:408）**：谢林留下全书最动人的洞见——倘若万物原本就是不可分离的铁板一块，那就只有枯燥的同一而没有爱；“爱的秘密在于，它把原本各自独立存在、却又不愿彼此分离的存在者结合在一起。”",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Wilhelm Joseph von Schelling §5",
+                "url": "https://plato.stanford.edu/entries/schelling/"
+              },
+              {
+                "label": "IEP · Friedrich Wilhelm Joseph von Schelling",
+                "url": "https://iep.utm.edu/schellin/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "schelling:work:philosophy-of-revelation",
+      "title": "启示哲学导论",
+      "aliases": [
+        "Philosophie der Offenbarung",
+        "柏林启示哲学讲座",
+        "Einleitung in die Philosophie der Offenbarung"
+      ],
+      "year": "1841/1858",
+      "maturity": "deep",
+      "description": "晚年谢林最具历史影响力的思想总决算。1841 年普鲁士国王召请年近七旬的谢林赴柏林大学执掌黑格尔生前教席，“根除黑格尔泛神论的龙牙”；在克尔凯郭尔、恩格斯、巴枯宁与布克哈特齐聚一堂的著名讲坛上，谢林以“否定哲学与肯定哲学”的划界系统批判纯概念理性主义，直指逻辑本质永远无法推导出真实实存。",
+      "attribution": "1831–1832 年慕尼黑首讲（1992 年由 Walter E. Ehrhardt 校订刊行《原稿本》Urfassung），1841–1842 年起在柏林多次讲授；逝世后由其子 K. F. A. Schelling 整理刊行于 SW XIII–XIV（1858）",
+      "edition": "柏林导论讲演（SW XIII:1–174）及启示哲学正文（SW XIII:175–530, XIV:1–334）；英译选本 Bruce Matthews (SUNY Press 2007，依 Paulus 1843 年记录本与柏林首讲校订)",
+      "source": "https://plato.stanford.edu/entries/schelling/",
+      "catalog": "https://www.frommann-holzboog.de/editionen/127000020",
+      "readingNote": {
+        "title": "全书导读：1841 年柏林讲坛为何成为 19 世纪思想史的“分水岭事件”？",
+        "summary": "坐在台下记笔记的年轻人——克尔凯郭尔、恩格斯与巴枯宁——虽都对老谢林后半程的基督教启示体系感到失望，却全盘接过了他对黑格尔纯逻辑闭环的致命一击。",
+        "location": "Philosophie der Offenbarung, Einleitung（SW XIII:1–174）",
+        "closeReading": "理解晚年谢林绝不能轻信“老迈保守的反动宫廷哲学家”这一肤浅标签：1）**对黑格尔的精准解剖**：谢林并非全盘否定逻辑与理性（他称自己的早期同一哲学同样属于“否定哲学”），而是精准刺中黑格尔体系最脆弱的关节——《逻辑学》最后声称绝对理念“自由地释放自己为自然界”，纯属用诗意隐喻偷渡现实存在！纯概念最多只能说明“如果世界存在，它必然符合何种本质结构”，却丝毫不能证明“为什么竟有世界存在，而不是一无所有”。2）**开启“存在先于本质”的现代转向**：谢林用拉丁与德语区分 **Was（是什么/本质）** 与 **Dass（存在着/实存）**，强调纯理性面对赤裸裸的“不可前思的存在”时必须经历一场谦卑的**理性狂喜**（Ekstasis der Vernunft），从而直接开启了后黑格尔时代向具体历史、感性实践与个体生存回归的百年大潮。",
+        "sources": [
+          {
+            "label": "SEP · Friedrich Wilhelm Joseph von Schelling §6",
+            "url": "https://plato.stanford.edu/entries/schelling/"
+          },
+          {
+            "label": "SEP · Søren Kierkegaard",
+            "url": "https://plato.stanford.edu/entries/kierkegaard/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "schelling:work:philosophy-of-revelation:sec:negative-vs-positive",
+          "kind": "chapter",
+          "name": "第一至八讲·“是什么”（Was）与“存在”（Dass）：批判黑格尔否定哲学",
+          "title": "《启示哲学导论》第一至八讲·“是什么”（Was）与“存在”（Dass）：批判黑格尔否定哲学",
+          "location": "SW XIII:57–156（尤见第 3–8 讲论纯理性哲学界限）",
+          "text": "晚年谢林把自柏拉图、笛卡尔一路推进至黑格尔与自己早期体系的纯先天概念科学统称为**否定哲学**（negative Philosophie）。之所以称其“否定”，并非贬低其无用，而是指出它的内在界限：纯理性可以凭借概念必然性排除一切逻辑不可能，严密勾勒出万物可能具有的本质结构（**Was-sein / 是什么**），但它永远无法越过思维栅栏去担保任何一件事物**实际上存在**（**Dass-sein / 存在着**）。谢林直斥黑格尔的致命僭越在于把“否定哲学”冒充成包打天下的绝对真理——纯概念本身绝不会自己迈出一步变成血肉自然与活生生的历史事件；倘若没有已经预先在场的现实世界作为前提，逻辑推演不过是悬在真空中的纯可能性空壳。因此，哲学必须由另一门截然不同的**肯定哲学**（positive Philosophie）加以补完：它不再试图从概念推出存在，而是直面实际存在，在历史与经验的检验中逐层理解其自由意义。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/schelling/",
+          "readingNote": {
+            "title": "精读要点：从康德批判上帝本体论证明到谢林对黑格尔的“存在论重击”",
+            "summary": "康德曾说“一百元真实硬币在概念上丝毫不比想象的一百元多”，谢林则把这把利刃刺向了整个黑格尔绝对观念论大厦。",
+            "location": "SW XIII:57–156（黑格尔逻辑向自然过渡批判参 SW X:152–155 及 SW XIII:80–95）",
+            "closeReading": "细读前八讲须把握两处思想史要害：1）**肯定哲学并非退回庸俗经验论**：谢林明确反对把肯定哲学当成琐碎事实的零散罗列，而称之为“哲学经验论”——它承认实在先于概念，但仍要求理性通过漫长的历史实事（人类神话意识的演进与历史启示事件）不断验证自由原则的真理性，这是一种向未来敞开、永不封闭的开放体系。2）**台下听众的戏剧性分化**：1841 年冬，28 岁的克尔凯郭尔在笔记本里兴奋写下“当谢林说出‘现实性’（Wirklichkeit）一词时，我腹中的思想胚胎欢呼雀跃”，尽管数月后因厌倦谢林繁琐的基督论推演而提前离去，但“逻辑体系无法容纳实存个体”的利剑已铸成；与此同时，21 岁的青年恩格斯也在同一间教室里旁听并连写三篇评论《谢林与启示》，虽痛批老谢林的神学立场，却同样敏锐捕捉到了“黑格尔纯概念体系亟需向现实物质存在翻转”的时代症候。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Wilhelm Joseph von Schelling §6",
+                "url": "https://plato.stanford.edu/entries/schelling/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "schelling:work:philosophy-of-revelation:sec:unprethinkable-being",
+          "kind": "chapter",
+          "name": "第八至十三讲·“不可前思的存在”、理性狂喜与历史启示",
+          "title": "《启示哲学导论》第八至十三讲·“不可前思的存在”、理性狂喜与历史启示",
+          "location": "SW XIII:157–174 及启示哲学第 9–13 讲（SW XIII:175–270）",
+          "text": "否定哲学走到尽头时，理性不得不面对自身无法预先推导出来的绝对边界——谢林称之为**“不可前思的存在”**（das unvordenkliche Sein），即先于一切思想构拟、早已赤裸裸在场的纯粹实际存在（纯现实性）。面对这一无法被概念吞噬的事实深渊，理性不再高踞宝座傲慢立法，而是被抛到自身之外、进入一种彻底敞开的**“理性狂喜”**（Ekstasis der Vernunft，意为“站出自身之外”），由此实现从否定哲学向肯定哲学的倒转。站在肯定哲学的地基上，谢林把世界史、各民族**神话**（不是文人编造的寓言，而是人类意识客观经历的神圣自然史）与基督教**启示**视作自由人格之神在时间中的真实历史行动，从而打破循环封闭的必然性，将历史重新敞开为不可预知的自由创造事件。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/schelling/",
+          "readingNote": {
+            "title": "精读要点：“不可前思的存在”与 20 世纪存在哲学、事实性（Faktizität）思潮的隐秘源头",
+            "summary": "当理性承认存在永远走在思维前面一步、自身只能在“站出自身之外”的敞开中回应存在时，现代存在主义与后形而上学思考已然破晓。",
+            "location": "SW XIII:157–174（“理性狂喜”与“不可前思的存在”）",
+            "closeReading": "精读这组晚年核心概念能看见谢林惊人的超前视野：1）**“不可前思”（unvordenklich）的哲学穿透力**：德语词根直指“任何思维都来不及赶在它之前去预先设想的东西”——无论理性怎样回溯，存在已经先于思想而在场。这一洞见直接预示了海德格尔的“被抛性”（Geworfenheit）与事实性，以及阿多诺强调的“客体优先性”。2）**重新估值神话的现代洞见**：不同于启蒙时代把神话轻蔑地视作祭司骗局或原始无知，晚年谢林指出神话具有真实的意识史必然性，是人类集体意识在与自然和绝对者遭遇中生成的真实意义结构，这一路向深刻启发了卡西尔的符号形式哲学与 20 世纪宗教学。3）**晚年讲座的未竟张力**：正如克尔凯郭尔与后世学者敏锐指出的，谢林一方面极有洞见地戳破了泛逻辑主义，另一方面在展开具体启示教义时又常常重新滑向庞杂的潜能阶次图式——然而正是他留下的这条“裂隙”，成了整部后黑格尔现代哲学的起点。",
+            "sources": [
+              {
+                "label": "SEP · Friedrich Wilhelm Joseph von Schelling §6",
+                "url": "https://plato.stanford.edu/entries/schelling/"
+              },
+              {
+                "label": "IEP · Friedrich Wilhelm Joseph von Schelling",
+                "url": "https://iep.utm.edu/schellin/"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

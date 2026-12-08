@@ -11,54 +11,428 @@
   "dates": "1762–1814",
   "era": "nineteenth",
   "domain": "mind",
-  "maturity": "catalog",
-  "summary": "康德之后德国观念论的急先锋。费希特毅然抛弃康德不可知的“物自身”，将哲学建立在绝对自我的自由“本原行动”（Tathandlung）之上，并通过“自我设定非我”与“他者召唤”开创了影响黑格尔与整个现代哲学的相互承认理论。",
+  "maturity": "deep",
+  "summary": "后康德德国观念论的真正奠基者。面对雅可比与舒尔策对康德“物自身”的猛烈质疑，费希特果断取消不可知的外在物自身，把全部哲学奠基在自我设定自身的自由“本原行动”（Tathandlung）之上；他以实践理性统领理论认识，并在《自然法权基础》中开创“他者召唤”与“相互承认”的先验论证，直接开启谢林、黑格尔乃至现代主体间性哲学的枢纽转型。",
+  "scopeNote": "思想演进通常分为耶拿时期（1794–1799）与柏林时期（1800–1814）两大阶段：耶拿时期以《全部知识学的基础》（1794/95）、《自然法权基础》（1796/97）与《伦理学体系》（1798）构成严格演绎的古典体系，同时撰写《新方法知识学》（1796–1799 讲义）；1799 年“无神论之争”被逐离耶拿后，先以面向公众的《人的使命》（1800）过渡，再在柏林多次重写《知识学》（尤以 1804 年第二轮讲座为峰），把第一原则从“自我”深化为作为“绝对存在之显现”的光与真理，并于法军占领下发表《对德意志民族的演讲》（1808）。多数后期《知识学》均为生前未刊的课堂讲义，须借巴伐利亚科学院全集（GA）与原刊本加以区分。",
   "source": "https://plato.stanford.edu/entries/johann-fichte/",
+  "additionalSources": [
+    {
+      "label": "IEP · Johann Gottlieb Fichte",
+      "url": "https://iep.utm.edu/fichte/"
+    },
+    {
+      "label": "IEP · German Idealism",
+      "url": "https://iep.utm.edu/germidea/"
+    },
+    {
+      "label": "SEP · Immanuel Kant",
+      "url": "https://plato.stanford.edu/entries/kant/"
+    }
+  ],
+  "corpus": {
+    "note": "德文最高权威历史批判全集为巴伐利亚科学院编纂的 42 卷本 J. G. Fichte-Gesamtausgabe（简称 GA，Reinhard Lauth 等主编，Frommann-Holzboog 1964–2012），分四辑（I 已刊著作、II 遗稿、III 书信、IV 听讲笔记）；旧标准版为其子编订的 8 卷本 Sämmtliche Werke（简称 SW，1845–1846）。核心三书对应位置：《全部知识学的基础》入 GA I/2（SW I:83–328）；《自然法权基础》入 GA I/3–I/4（SW III:1–385）；《伦理学体系》入 GA I/5（SW IV:1–365）；《人的使命》入 GA I/6（SW II:165–319）。中文通行梁志学主编五卷本《费希特著作选集》（商务印书馆），英译通行 Daniel Breazeale、Frederick Neuhouser、Allen Wood 与 Günter Zöller 等剑桥版。",
+    "references": [
+      {
+        "label": "SEP · Johann Gottlieb Fichte 主条目",
+        "url": "https://plato.stanford.edu/entries/johann-fichte/"
+      },
+      {
+        "label": "IEP · Johann Gottlieb Fichte",
+        "url": "https://iep.utm.edu/fichte/"
+      },
+      {
+        "label": "Frommann-Holzboog · J. G. Fichte-Gesamtausgabe (GA)",
+        "url": "https://www.frommann-holzboog.de/editionen/127000010"
+      }
+    ]
+  },
   "keywords": [
     "绝对自我",
     "本原行动",
+    "知识学",
+    "激发",
+    "他者召唤",
     "相互承认",
-    "知识学"
+    "监察官制度"
+  ],
+  "featuredWorkTitles": [
+    "全部知识学的基础",
+    "自然法权基础",
+    "伦理学体系",
+    "人的使命"
   ],
   "themes": [
     {
       "id": "fichte:theme:absolute-ego",
       "title": "绝对自我与自由本原行动",
-      "guide": "意识不是被动接受外物刺激的容器，而是自我设定自身的纯粹自由行动；哲学选择独断论还是观念论，取决于人是什么样的人。",
+      "guide": "为解决康德“物自身既不可知又作为感性刺激原因”的内在悖论，费希特断言哲学必须从无条件的统一第一原则出发——它不是现成“事实”（Tatsache），而是自我通过理智直观当下设定自身的纯粹自由“本原行动”（Tathandlung）。选择以物为先的独断论还是以自由为先的观念论，归根结底取决于主体自身的道德品格。",
       "workIds": [
-        "fichte:work:science-of-knowledge"
+        "fichte:work:science-of-knowledge",
+        "fichte:work:vocation-of-man"
       ]
     },
     {
       "id": "fichte:theme:intersubjectivity",
       "title": "他者召唤与相互承认法权",
-      "guide": "首次严格论证“没有他者的自由召唤，个体甚至无法形成完整的自我意识”，由此将法权共同体奠基在自由主体间的相互承认之上。",
+      "guide": "反驳近代社会契约论把孤立个体预设为现成起点的原子论，费希特在《自然法权基础》中开创性地论证：有限理性存在者若未在感性世界中遭遇另一自由主体的“召唤”（Aufforderung），就根本无法意识到自身作为自由个体的存在。由此，身体、相互承认与以宪法保障自由共在的法权共同体被确立为自我意识本身的先验条件。",
       "workIds": [
         "fichte:work:natural-right"
       ]
+    },
+    {
+      "id": "fichte:theme:practical-ethics",
+      "title": "实践优先、自由冲动与良知伦理",
+      "guide": "费希特彻底翻转传统理论哲学对实践哲学的支配：客体世界之所以向意识呈现阻力（Anstoß），归根结底是自我为了展开无限实践努力（Streben）所需的现实场域。在《伦理学体系》中，他把康德的定言命令推进为追求“绝对独立性”的自由冲动，并以不可错的“良知”确信与克服人类原初“惰性”来联结个体德性与社会分工。",
+      "workIds": [
+        "fichte:work:science-of-knowledge",
+        "fichte:work:system-of-ethics"
+      ]
+    },
+    {
+      "id": "fichte:theme:late-science-vocation",
+      "title": "无神论之争、信仰转向与共同体使命",
+      "guide": "1799 年因把上帝界定为“活生生的道德世界秩序”而遭控无神论、被迫辞离耶拿教席后，费希特在《人的使命》中借助“怀疑—知识—信仰”三重递进，揭示纯理论知识终究陷入表象梦境，唯有实践信仰能赋予世界以真实重量；柏林时期进而将知识学深化为“绝对存在之显现”的学说，并在国难之际提出国民教育重塑民族自由的方案。",
+      "workIds": [
+        "fichte:work:vocation-of-man",
+        "fichte:work:addresses-german-nation"
+      ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "fichte:theme:absolute-ego",
+      "to": "fichte:theme:practical-ethics",
+      "label": "实践奠基",
+      "note": "理论知识学推演至“激发”（Anstoß）边界后无法仅凭认识论解释为何非我限制自我，必须转入实践知识学，以无限努力与绝对独立冲动给出最终根据。"
+    },
+    {
+      "from": "fichte:theme:absolute-ego",
+      "to": "fichte:theme:intersubjectivity",
+      "label": "主体间突破",
+      "note": "若仅有单一绝对自我与非我对抗，体系仍面临唯我论嫌疑；《自然法权基础》通过“他者召唤”证明，有限自我只有在多个自由个体相互限制与承认的法权关系中才能真正个体化。"
+    },
+    {
+      "from": "fichte:theme:intersubjectivity",
+      "to": "fichte:theme:practical-ethics",
+      "label": "法德分际",
+      "note": "费希特严格区分不诉诸内心动机的外在强制法权与以纯粹义务为标的的道德伦理，前者保障众主体共在的外部自由空间，后者则指引个体经由良知与社会交流趋近理性统一。"
+    },
+    {
+      "from": "fichte:theme:practical-ethics",
+      "to": "fichte:theme:late-science-vocation",
+      "label": "后期深化",
+      "note": "无神论之争促使费希特反思纯主观“自我”表述的局限，从《人的使命》的实践信仰过渡到柏林时期把有限主体理解为绝对存在之显现与历史共同体使命的承担者。"
+    }
+  ],
   "works": [
     {
       "id": "fichte:work:science-of-knowledge",
       "title": "全部知识学的基础",
-      "aliases": [],
-      "year": "1794",
-      "maturity": "guided",
-      "description": "以自我设定自身、自我设定非我、自我与非我相互限制三条本原原则重构康德先验体系的德国观念论里程碑。",
-      "catalog": "https://plato.stanford.edu/entries/johann-fichte/",
-      "readingNote": null,
-      "sections": []
+      "aliases": [
+        "Grundlage der gesammten Wissenschaftslehre",
+        "知识学基础"
+      ],
+      "year": "1794/1795",
+      "maturity": "deep",
+      "description": "德国观念论的开山纲领，原为费希特在耶拿大学首年授课的印行讲义。全书以“自我设定自身”“自我反设定非我”“可分自我与可分非我相互限制”三条本原原则为枢纽，取消康德不可知的物自身，先后展开理论知识学与实践知识学的严格先验演绎，将生产性想象力与实践努力确立为人类经验得以可能的深层动力。",
+      "attribution": "耶拿大学授课讲义分册刊行（1794 年秋至 1795 年夏）；另有 1797 年《知识学第一、第二导论》作为关键方法说明",
+      "edition": "三部共 §§1–11；标准引用依 GA I/2:249–451 与 SW I:83–328；中文通行王玖兴译本（商务印书馆）",
+      "source": "https://plato.stanford.edu/entries/johann-fichte/",
+      "catalog": "https://www.frommann-holzboog.de/editionen/127000010",
+      "readingNote": {
+        "title": "全书导读：费希特的“绝对自我”究竟是不是荒诞的唯我论造物主？",
+        "summary": "初学者最常把“自我设定非我”误解为“我闭眼冥想便凭空造出桌子与山河”；费希特真正要做的是用先验发生学重构康德未曾统一的意识结构。",
+        "location": "Grundlage der gesammten Wissenschaftslehre, §§1–11（GA I/2:251–451 / SW I:86–328）",
+        "closeReading": "读懂 1794 年《基础》须把握三把钥匙：1）**“知识学”（Wissenschaftslehre）取代旧形而上学**：费希特不是在谈论宇宙创生史，而是在追问“一切具有必然性伴随感的经验表象如何可能”。2）**“绝对自我”并非经验张三的个人心灵**：它是所有有限意识之所以能说“我思考”“我行动”的纯粹先验活动原则（Tathandlung），绝非某个坐在世界之外变魔术的大脑。3）**从理论推向实践的倒转结构**：全书第二部证明单靠理论认识永远无法解释外部对象为何突如其来地触动我们（激发 Anstoß），直至第三部才点破谜底——若没有一个必须不断克服的界限，自由意志便无从施展其实践努力，因此“不是因为我们认识世界才行动，而是为了能自由行动才必须有一个客观世界”。",
+        "sources": [
+          {
+            "label": "SEP · Johann Gottlieb Fichte §§3–4",
+            "url": "https://plato.stanford.edu/entries/johann-fichte/"
+          },
+          {
+            "label": "IEP · Johann Gottlieb Fichte",
+            "url": "https://iep.utm.edu/fichte/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "fichte:work:science-of-knowledge:sec:three-principles",
+          "kind": "chapter",
+          "name": "第一部 §§1–3·绝对自我“本原行动”与三条基本原则",
+          "title": "《全部知识学的基础》第一部 §§1–3·绝对自我“本原行动”与三条基本原则",
+          "location": "第一部 §§1–3（GA I/2:255–282 / SW I:91–123）",
+          "text": "费希特从人人承认的逻辑同一律“A = A”切入，指出这条形式命题只担保“若 A 被设定，则 A = A”，真正支撑其必然联系的是背后执行设定活动的**自我**。由此提出第一条绝对无条件原则（§1）：**“自我原初地、绝对地设定它自己的存在”**。这里没有先于行动的现成实体，行动者与行动结果合而为一，故称**本原行动**（Tathandlung）。第二条原则（§2）形式上无条件、内容上有条件：从“非 A 不等于 A”的反设定活动中引出**“自我绝对地给自身反设定一个非我（Nicht-Ich）”**。然而前两条原则在意识中直接冲突——非我若存在就会取消自我。于是第三条原则（§3）引入**可分性**（Teilbarkeit）与限制概念加以综合：**“自我在自我之中给可分的自我反设定一个可分的非我”**，由此一次性演生出实在性、否定性与限制性三组质之范畴，并划定后续理论与实践两大部分的总纲。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/johann-fichte/",
+          "readingNote": {
+            "title": "精读要点：从“事实”（Tatsache）到“本原行动”（Tathandlung）的哲学革命",
+            "summary": "费希特用“自我设定自身”打通了康德《纯粹理性批判》中最高点“先验统觉”与《实践理性批判》中“自由自律”之间的鸿沟。",
+            "location": "§1–§3（GA I/2:255–282 / SW I:91–123）",
+            "closeReading": "精读 §§1–3 需留心三个常被混为一谈的细节：1）**为何必须造词 Tathandlung？** 在德语日常用法中，“事实”（Tatsache）总暗示某种已然凝固在意识面前的死对象（Sache），而自我意识的根本特征在于“唯有在我反思自己时我才作为我而存在”，它是纯粹的自发活动，不存在藏在行动背后的静物基底；2）**“反设定非我”不是逻辑推导出的，而是不可再还原的第二步**：费希特坦承第二原则在形式上是绝对行动，否则单凭同一性永远推不出差异与客体；3）**三原则与辩证法的渊源**：后世常把“正题—反题—合题”直接归给黑格尔，其实明确使用“设定—反设定—综合”（Thetik—Antithetik—Synthetik）并把矛盾综合作为系统展开引擎的，正是费希特这三节文本（尽管黑格尔后来批判这种综合未能彻底扬弃对立）。",
+            "sources": [
+              {
+                "label": "SEP · Johann Gottlieb Fichte §4.1",
+                "url": "https://plato.stanford.edu/entries/johann-fichte/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fichte:work:science-of-knowledge:sec:theoretical-anstoss",
+          "kind": "chapter",
+          "name": "第二部 §4·相互规定、“激发”（Anstoß）与生产性想象力",
+          "title": "《全部知识学的基础》第二部 §4·相互规定、“激发”（Anstoß）与生产性想象力",
+          "location": "第二部 §4（GA I/2:283–384 / SW I:123–246）",
+          "text": "理论知识学紧扣“自我把自己设定为受非我规定的”这一命题，试图在不偷渡康德“物自身因果刺激”的前提下，说明客观表象何以带有不可任意更改的实在感。费希特通过**相互规定**（Wechselbestimmung）、因果性与实体性的层层综合，推进到最关键的转折点：自我原本向外无限延展的纯粹活动，在某一点上遭遇一种无法单靠理论概念消解的边界回折——费希特称之为**“激发”**（Anstoß，亦译“撞击”或“阻遏”）。自我并未因此被动接受外物印痕，而是借**生产性想象力**（produktive Einbildungskraft）在无限活动与有限界限之间往复“悬荡”（Schweben），将刹那的界限固定为延展的时空直观与连贯客体世界。由此，一切所谓现成的自然物，实质上都是前意识的想象力把活动受阻之点客观化为表象的产物。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/johann-fichte/",
+          "readingNote": {
+            "title": "精读要点：“激发”（Anstoß）是不是换了马甲的康德“物自身”？",
+            "summary": "“激发”并非站在意识之外推挤心灵的物理砖块，而是理论认识内部发现的一道必须交由实践理性去阐明其意义的界限。",
+            "location": "§4 E 综合及“理论知识学的演绎”（GA I/2:354–384 / SW I:210–246）",
+            "closeReading": "理解 §4 是突破德国观念论高门槛的核心关隘：1）**批判观念论与独断论的分水岭**：独断实在论认为外在事物先存并因果作用在感官上，独断观念论则幻想自我全凭自己生产一切；费希特的“实在-观念论”（Real-Idealismus）既不否认经验中存在不受我任意摆布的受阻感（Anstoß），又坚决指出“激发”只在自我的活动本身之中才有意义——若没有自我向外伸展的活动，根本无所谓撞击或限制。2）**生产性想象力的核心地位**：在康德那里，想象力还是夹在感性与知性之间的中介图型，费希特则将之提升为产生全部客观实在感的根本能力——它在有限与无限两极之间“悬荡”的张力，直接撑开了时间流与感性直观。3）**留下的悬案**：第二部坦承，理论哲学只能断言“若要有表象，就必然先有激发”，却无法回答“为何一开始就会发生激发”，这就逼出了第三部的实践飞跃。",
+            "sources": [
+              {
+                "label": "SEP · Johann Gottlieb Fichte §4.2",
+                "url": "https://plato.stanford.edu/entries/johann-fichte/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fichte:work:science-of-knowledge:sec:practical-striving",
+          "kind": "chapter",
+          "name": "第三部 §5·无限努力（Streben）、实践优先与理论知识的奠基",
+          "title": "《全部知识学的基础》第三部 §5·无限努力（Streben）、实践优先与理论知识的奠基",
+          "location": "第三部 §§5–11（GA I/2:385–451 / SW I:246–328）",
+          "text": "实践知识学从“自我把自己设定为规定着非我的”出发，彻底解开第二部留下的谜团。绝对自我就其本质而言追求完全的自主统一，但若没有任何对立面，自我就无法反思自身、也无从展示其因果效力；因此，自我的无限活动在面对不可彻底抹除的界限时，便表现为永不止息的**努力**（Streben）与克服阻力的**冲动**（Trieb）。费希特由此确立了哲学史上最彻底的**实践理性优先原则**：非我与“激发”之所以必然存在，是因为有限理性存在者必须在一个独立抗拒自身的感性世界中，通过不断劳作、改造与道德奋斗去实现自由。客观世界不是供沉思者消极描摹的静态画卷，而是“我们义务的感性化材料”；唯有站在实践努力的立场上，理论认识中的主客对立与客观必然性才获得最终的先验说明。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/johann-fichte/",
+          "readingNote": {
+            "title": "精读要点：从“无限努力”到黑格尔对费希特“应当”（Sollen）的著名批判",
+            "summary": "费希特把自由界定为永无止境地改造非我的趋近过程，这一极具现代进取精神的洞见，也成了后来黑格尔猛攻的焦点。",
+            "location": "§5（GA I/2:385–416 / SW I:246–285）",
+            "closeReading": "第三部 §5 在思想史上引发了长达两百年的回响：1）**对康德实践优先的激进化**：康德在《实践理性批判》中仅认为实践理性在“上帝、自由、灵魂不朽”公设上享有优先权，理论认知本身仍自给自足；费希特则指出，连最基础的感性对象认知本身都依赖于实践冲动与自我限制的感受（Gefühl）——没有冲动受阻的“渴望”（Sehnen），根本不会形成客体表象。2）**无法终结的“应当”悖论**：若非我被彻底克服、主客完全合一，那么激发与限制便会消失，连自我意识本身也会随之一同熄灭！因此费希特明确主张，绝对同一性只能是无限趋近而永不可在有限时间中彻底抵达的理念。3）**后世回响**：谢林批评这把自然贬低为供人类意志反复摩擦的消极障碍；黑格尔在《差别》与《逻辑学》中则讥之为永无和解的“坏无限”；但现代实用主义与行动哲学却正从中看到了认识奠基于实践行动的深刻先声。",
+            "sources": [
+              {
+                "label": "SEP · Johann Gottlieb Fichte §4.3",
+                "url": "https://plato.stanford.edu/entries/johann-fichte/"
+              },
+              {
+                "label": "IEP · Johann Gottlieb Fichte",
+                "url": "https://iep.utm.edu/fichte/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "fichte:work:natural-right",
       "title": "自然法权基础",
-      "aliases": [],
-      "year": "1796",
+      "aliases": [
+        "Grundlage des Naturrechts",
+        "根据知识学原则的自然法权基础"
+      ],
+      "year": "1796/1797",
+      "maturity": "deep",
+      "description": "西方现代法哲学与主体间性理论的分水岭之作，全名《根据知识学原则的自然法权基础》，分两部分先后刊行（1796 年总论、1797 年应用自然法权）。费希特突破孤立意识框架，通过“他者召唤”与“相互承认”先验演绎出身体、法权共同体、强制法、防专制“监察官”（Ephorat）以及保障人人靠劳动维生的社会财产权。",
+      "edition": "导论、三篇总论（§§1–16）及应用自然法权（§§17–21 与附录家庭/国际法权）；标准引用依 GA I/3:311–460、GA I/4:5–165 与 SW III:1–385；中文通行谢地坤/程志民译本（商务印书馆），英译 Frederick Neuhouser / Michael Baur (Cambridge UP 2000)",
+      "source": "https://plato.stanford.edu/entries/johann-fichte/",
+      "catalog": "https://www.frommann-holzboog.de/editionen/127000010",
+      "readingNote": {
+        "title": "全书导读：为什么说费希特比黑格尔更早奠定了“相互承认”的哲学地基？",
+        "summary": "哲学史常把“承认理论”直接归功于黑格尔的主奴辩证法，其实《自然法权基础》才首次在先验哲学层面证明了“无他者，无自我”。",
+        "location": "Grundlage des Naturrechts, §§1–21（GA I/3–I/4 / SW III:1–385）",
+        "closeReading": "阅读本书须紧扣两大革命性突破：1）**法权独立于道德（导论与 §4）**：不同于传统自然法把法权当作道德义务的附属品，费希特坚持法权科学绝不要求公民怀有善良动机——哪怕人人都是精于算计的利己者，只要他们希望作为自由存在者在共同感性世界中并存，就必须服从外在的、可强制执行的相互限制法则。2）**从先验主体间性到现代社会国家**：费希特不仅先于黑格尔十年提出“人唯有在人与人之间才成为人”（§3），更在应用法权部分发展出极具现代性的社会福利雏形——财产权不是对物的绝对独占，而是“自由行动的专属领域”，国家必须保证每一位守法公民都能依靠自身劳动过上体面生活（§18），同时设立拥有否决停权之责的独立“监察官”以防范行政专断（§16）。",
+        "sources": [
+          {
+            "label": "SEP · Johann Gottlieb Fichte §5",
+            "url": "https://plato.stanford.edu/entries/johann-fichte/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "fichte:work:natural-right:sec:summons-recognition",
+          "kind": "chapter",
+          "name": "第一篇 §§1–4·他者“召唤”（Aufforderung）与相互承认的先验演绎",
+          "title": "《自然法权基础》第一篇 §§1–4·他者“召唤”（Aufforderung）与相互承认的先验演绎",
+          "location": "第一篇 §§1–4（GA I/3:329–358 / SW III:17–56）",
+          "text": "费希特在 §§1–3 中面对一个尖锐的先验循环难题：有限理性主体要意识到自己的自由效用，必须先有一个供其施展行动的客体世界；但要意识到外在客体，又必须先已经具备自由行动的自我意识！要打破这一死循环，主体的自由行动能力必须同时在某种客体经验中“现成地被给予”，却又不能像物理因果那样强迫主体——唯一满足这一条件的现象，便是另一个自由理性存在者发出的**“召唤”**（Aufforderung）：他者以尊重我自由的方式邀请我自我规定（例如抚养与教育），我既可以响应也可以拒绝。由此，费希特在 §3 得出名言**“人唯有在人与人之间才成为人”**。紧接着 §4 推演出**法权关系**：我唯有把对方当作自由理性者来对待并主动限制自己的外部行动范围，才能在对方眼中被承认为自由人；这种双向的**相互承认**（Anerkennung）便是全部法权的先验根基。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/johann-fichte/",
+          "readingNote": {
+            "title": "精读要点：从“召唤”到“承认”——费希特与黑格尔主奴辩证法的微妙分歧",
+            "summary": "费希特的“召唤”以和平的交互邀请与教育为原型，而黑格尔则将其改写为充满历史血腥味的主奴生死搏斗。",
+            "location": "§§1–4（GA I/3:329–358 / SW III:17–56）",
+            "closeReading": "细读 §§1–4 应对比两重思想脉络：1）**对笛卡尔与康德主体哲学的根本超越**：此前近代哲学总先假设一个封闭孤独的“我思”，再去费力证明“他人心灵存在”（他心问题）；费希特则倒转了提问方向——不是先有完整的单个“我”再去推测他者，而是**如果没有他者的自由召唤，连“我是一个个体”这种意识本身都不可能诞生**。2）**召唤的规范性结构**：面对他者的召唤，哪怕我选择拒绝回应，这一拒绝本身仍然是在行使自由，因而依然在实践中承认了召唤者的自由理性身份。3）**与黑格尔《精神现象学》的对照**：黑格尔在 1807 年接过费希特的“承认”概念，但批评费希特的法权推导过于先验和平、忽视了历史中的暴力支配与劳动教化；然而当代承认理论家（如霍耐特、诺伊豪泽）也指出，费希特从对称交往与教育出发的“召唤”模型，反而保留了不被斗争逻辑吞噬的规范潜能。",
+            "sources": [
+              {
+                "label": "SEP · Johann Gottlieb Fichte §5.1",
+                "url": "https://plato.stanford.edu/entries/johann-fichte/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fichte:work:natural-right:sec:embodiment-original-right",
+          "kind": "chapter",
+          "name": "第二篇 §§5–12·肉身化（Leiblichkeit）、原始法权与强制法权",
+          "title": "《自然法权基础》第二篇 §§5–12·肉身化（Leiblichkeit）、原始法权与强制法权",
+          "location": "第二篇 §§5–12（GA I/3:361–411 / SW III:56–120）",
+          "text": "如果自由主体间的相互承认必须在共同感性世界中落地，那么主体本身就绝不能只是脱离物质的幽灵心灵。费希特在 §§5–6 中做出了西方哲学史上罕见的**身体先验演绎**：为了能在外部世界施展意志并接收他者的召唤，每个理性存在者都必然拥有一具**有机分节的身体**（artikulierter Leib），其感官结构同时面向物质阻力与他者表达（声音、目光、直立姿态）。正是凭借肉身，他者才能在感性领域直接辨识出“这是一个同类自由人”。由此，第二篇下半部引出**原始法权**（Urrecht：身体不可侵犯以及在外部世界持续自由行动的权利），但同时冷峻指出：原始法权只是一种分析抽象，一旦某人违背相互承认而侵犯他人，仅靠个人私力报复无法确立普遍信任，故必须将**强制法权**（Zwangsrecht）移交给高于任何个人的公共强制机关，从而必然过渡到国家法权。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/johann-fichte/",
+          "readingNote": {
+            "title": "精读要点：德国观念论并非“轻视身体”——费希特对肉身与原始法权的先验奠基",
+            "summary": "在梅洛-庞蒂之前一百五十年，费希特已从主体间承认的条件出发，证明身体不是心灵的监狱，而是自由在世显现的必要中介。",
+            "location": "§§5–6 & §§8–12（GA I/3:361–411 / SW III:56–120）",
+            "closeReading": "精读第二篇可重点留意两项独特贡献：1）**对人类身体可塑性的精彩分析（§6）**：费希特指出动物生来就由本能刻写好固定身体技能，而人类婴儿却极度脆弱、四肢未定型——这种“未完成性”恰恰是自由的生理印记，它使人类身体必须通过他者的抚育召唤与自主练习来塑形，把肉身变成表达自由意志的活媒介。2）**对洛克式“自然状态个人权利”的批判（§§8–11）**：费希特尖锐指出，脱离共同体互认而孤立谈论“天赋原始权利”只是一种哲学虚构；在没有公共法权担保的状态下，甲无法确信乙明天是否还会尊重甲的自由，因此双方都没有义务单方面束缚自己。正是为了把抽象的自由可能变成可信赖的现实安全，公共法治国家才不是对自由的限制，而是自由得以实存的唯一条件。",
+            "sources": [
+              {
+                "label": "SEP · Johann Gottlieb Fichte §5.1",
+                "url": "https://plato.stanford.edu/entries/johann-fichte/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fichte:work:natural-right:sec:state-ephorate-property",
+          "kind": "chapter",
+          "name": "第三篇 §§16–19·国家契约、防专制“监察官”（Ephorat）与生存财产权",
+          "title": "《自然法权基础》第三篇 §§16–19·国家契约、防专制“监察官”（Ephorat）与生存财产权",
+          "location": "第三篇 §16 与应用自然法权 §§17–19（GA I/3:432–460; GA I/4:5–58 / SW III:150–259）",
+          "text": "如何既赋予国家足够强大的公共强制力以维护法权，又防止掌权者滥用公权力压迫公民？在 §16 中，费希特批评单纯的“三权分立”仍可能陷入政府内部勾结，遂仿古斯巴达制度构想出完全独立的**监察官**（Ephorat）机制：监察官不掌握任何日常行政或司法实权，仅握有绝对的**消极监督权**——一旦发现执政者违宪专横，即有权宣布政府一切法令失效（发布“国家禁令”），并立即召集全体人民共同体作为最高主权者公审执政者。而在应用法权 §§17–19 的**公民契约**与**财产权契约**中，费希特更提出惊人的现代社会正义原则：财产权的核心不是静态占有土地，而是“人人能够靠自身劳动存活的自由活动领域”；倘若国内还有人因贫困无法维生，则社会契约对其已然失效，国家负有通过公共调节与分配保障基本生计的法定义务。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/johann-fichte/",
+          "readingNote": {
+            "title": "精读要点：从自由宪政“监察官”到“生存权即财产权”的张力与双面遗产",
+            "summary": "费希特的国家理论一面展现出防范行政暴政的激进共和警觉，另一面又因追求万无一失的社会安全而埋下严密警察管制的隐患。",
+            "location": "§§16–19（GA I/3:432–460; GA I/4:5–58 / SW III:150–259）",
+            "closeReading": "细读 §§16–19 必须直面费希特政治哲学的鲜明张力：1）**对财产权的深刻重释（§18）**：与洛克把财产绑定于先占劳动并容忍贫富悬殊不同，费希特明确写道“一切财产契约的唯一目的在于人人都能靠劳动生存”，由此他甚至成为德国古典哲学中最早系统提出“国家保障就业与生存权”的思想家（后来在 1800 年《封闭商业国》中进一步推向国家计划经济）。2）**自由与过度监控的悖论（§16 & §21）**：极具讽刺意味的是，同一部高举防专制“监察官”大旗的著作，在 §21 谈及治安警察时却设计了极其繁琐的身份通行证制度以彻底杜绝犯罪——黑格尔后来在《差别》中尖锐讽刺费希特的国家简直把每个公民都变成了受警察盯梢的囚徒。这种“在保障基本自由平等与防止国家过度管控之间如何平衡”的难题，至今仍是现代福利法治国的核心争论。",
+            "sources": [
+              {
+                "label": "SEP · Johann Gottlieb Fichte §5.2",
+                "url": "https://plato.stanford.edu/entries/johann-fichte/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "fichte:work:system-of-ethics",
+      "title": "伦理学体系",
+      "aliases": [
+        "Das System der Sittenlehre",
+        "根据知识学原则的伦理学体系"
+      ],
+      "year": "1798",
+      "maturity": "deep",
+      "description": "费希特耶拿时期最成熟严密的道德哲学巨著。全书先从自我意识本原结构演绎道德法则与自由冲动，继而以“良知”（Gewissen）作为确切无疑的道德判断准则，剖析道德败坏的根源在于人类自然惰性（Trägheit），并在第三篇详述学者、艺术与教会等社会职业共同体的具体伦理义务。",
+      "edition": "导论与三篇（§§1–33）；标准引用依 GA I/5:19–317 与 SW IV:1–365；英译 Daniel Breazeale & Günter Zöller (Cambridge UP 2005)",
+      "source": "https://plato.stanford.edu/entries/johann-fichte/",
+      "catalog": "https://www.frommann-holzboog.de/editionen/127000010",
+      "readingNote": {
+        "title": "全书导读：《伦理学体系》如何把康德的“形式定言命令”改造成鲜活的冲动与良知伦理？",
+        "summary": "费希特既高度捍卫康德的道德自律，又不满康德把自然欲望与道德义务彻底撕裂的二元对立，试图用统一的“原始冲动”架起桥梁。",
+        "location": "Das System der Sittenlehre, §§1–33（GA I/5:19–317 / SW IV:1–365）",
+        "closeReading": "与《自然法权基础》成姊妹篇，本书展现出费希特道德哲学的两个突出特征：1）**克服康德伦理的“空洞形式主义”**：费希特指出，定言命令并不只是冷冰冰的抽象无矛盾检验，而必须在有限肉身主体的具体情境中落地为“在一切情况下始终依照你关于义务的确信去行动”（§13）——良知通过内在和谐与确信感，为个体指明当下唯一具体的义务。2）**道德不是孤芳自赏，而是交往与共识**：既然没有任何单个有限理性者能单凭己力穷尽真理，每个人都有义务就道德判断与他人展开平等商议、在共同体分工中履行特定天职（学者、教师、公职人员），这使本书在康德自律伦理与黑格尔“伦理生活”（Sittlichkeit）之间构成了关键过渡。",
+        "sources": [
+          {
+            "label": "SEP · Johann Gottlieb Fichte §6",
+            "url": "https://plato.stanford.edu/entries/johann-fichte/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "fichte:work:system-of-ethics:sec:drive-autonomy",
+          "kind": "chapter",
+          "name": "第一至二篇 §§1–13·纯粹冲动、自然冲动与绝对独立性的伦理法则",
+          "title": "《伦理学体系》第一至二篇 §§1–13·纯粹冲动、自然冲动与绝对独立性的伦理法则",
+          "location": "第一篇 §§1–3 与第二篇 §§4–13（GA I/5:33–147 / SW IV:13–156）",
+          "text": "费希特并非假定一条从天而降的道德诫命，而是从“自我发现自己作为意愿者”这一根本事实出发演绎伦理法则：自我本质上是追求**绝对独立性**（absolute Selbständigkeit）的纯粹活动，当这一活动在有限自然身体中展开时，便分化为指向感性享受与自我保存的**自然冲动**（Naturtrieb）与指向纯粹自由自律的**纯粹冲动**（reiner Trieb）。二者在具体行动中结合为**伦理冲动**（sittlicher Trieb）——它并不要求像苦行僧那样消灭肉体与自然需求，而是要求主体把全部自然欲望与物质条件转化为实现理性自由的工具。由此推导出费希特式的定言命令核心公式：**“永远按照你的使命去行动，只为义务而履行义务”**，即在每一个具体行动系列中不断拓展自由对自然的掌控，却绝不以感官享受作为最终目的。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/johann-fichte/",
+          "readingNote": {
+            "title": "精读要点：费希特如何把“自然冲动”纳入道德而不跌入功利主义？",
+            "summary": "肉体冲动本身并非恶的根源，关键在于它是统帅意志的主人，还是被自由理性所统摄的感性载体。",
+            "location": "§§8–13（GA I/5:104–147 / SW IV:104–156）",
+            "closeReading": "精读一、二篇可把握费希特对康德伦理学的两处关键推进：1）**统一“原始冲动”（Urtrieb）的双面性**：康德在《奠基》中几乎把所有偏好（Neigung）与义务对立起来，费希特则论证纯粹冲动与自然冲动原本同出于一个统一的人类原始冲动——没有自然冲动提供的感性素材与行动指向，纯粹自由冲动将沦为空洞虚无；反过来，若只服从自然冲动，人就降格为受因果链条摆布的物理物。2）**道德是持续逼近的行动链条**：因为有限理性者永远处于自然界限之中，“绝对独立性”无法一蹴而就，它表现为每一时刻选择那个最能促进理性自由的行动，从而把抽象义务转化为连贯的人生使命规划。",
+            "sources": [
+              {
+                "label": "SEP · Johann Gottlieb Fichte §6",
+                "url": "https://plato.stanford.edu/entries/johann-fichte/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fichte:work:system-of-ethics:sec:conscience-community",
+          "kind": "chapter",
+          "name": "第三篇 §§14–18·良知确信、克服“惰性”与学者共同体使命",
+          "title": "《伦理学体系》第三篇 §§14–18·良知确信、克服“惰性”与学者共同体使命",
+          "location": "第三篇 §§14–18（GA I/5:148–228 / SW IV:156–253）",
+          "text": "如何知道自己当下的道德判断究竟合不合乎义务？费希特在 §15 提出著名的**良知**（Gewissen）学说：理论判断力可以不断提出各种行动方案，但单靠推演永无止境；唯有当判断力所选的方案与原初纯粹冲动完全契合时，主体内心会涌现出一种直接、不可动摇的**确信感**（Gefühl der Gewissheit），这就是“绝不犯错的良知”。既然良知如此明晰，世上何以仍有遍地恶行？§16 给出极具心理洞察力的诊断：人类恶的根本源头既非纯粹魔鬼般的恶意，也非单纯肉欲，而是源自自然界的根本惯性——**惰性**（Trägheit），即逃避反思自由、贪恋陈规安逸的怯懦与昏沉。为对抗惰性并避免个人良知滑向狂热独断，§18 强调道德共同体必须建立在**自由商谈与相互启蒙**之上：哪怕面对既定国家与教会权威，学者阶层也负有公开发表理性批判、推动共同体持续自我革新的神圣义务。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/johann-fichte/",
+          "readingNote": {
+            "title": "精读要点：从“绝不犯错的良知”看费希特的“惰性之恶”与黑格尔的尖锐批评",
+            "summary": "费希特用“惰性”为康德的“根本恶”提供了世俗心理学解释，却也因过度信赖个体良知确信而引来黑格尔对“伪善主观主义”的猛烈警告。",
+            "location": "§§15–18（GA I/5:156–228 / SW IV:166–253）",
+            "closeReading": "精读 §§15–18 需留意三层张力：1）**“良知绝不犯错”的真实含义**：费希特并非宣称任何人的道德直觉在客观结果上永远无误，而是说“是否真正尽己所能反思并依确信行动”这一形式真诚度无法欺骗自己——倘若明知犹豫怀疑却仍贸然行动，便已违背义务。2）**“惰性”（Trägheit）与现代平庸之恶的远距离共鸣**：费希特认为大多数人作恶并非因为热爱邪恶本身，而是懒于站立起来承担反思与自由抉择的重担，甘愿躲在习惯与权威背后；这一洞见远隔一个半世纪遥遥呼应汉娜·阿伦特对“不思考”的分析。3）**黑格尔在《法哲学原理》§140 的反击**：黑格尔指出，若把绝对权威交给个体主观的“确信感”，任何狂热分子都可以宣称自己凭良知行事，故必须以客观公共制度（伦理生活）予以制约——其实费希特本人在 §18 中已经通过“自由公众商议与共同体共识”试图弥合这一缺口。",
+            "sources": [
+              {
+                "label": "SEP · Johann Gottlieb Fichte §6",
+                "url": "https://plato.stanford.edu/entries/johann-fichte/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "fichte:work:vocation-of-man",
+      "title": "人的使命",
+      "aliases": [
+        "Die Bestimmung des Menschen"
+      ],
+      "year": "1800",
       "maturity": "guided",
-      "description": "开创主体间性“召唤与承认”理论，将身体与法权关系确立为个体自我意识的先验条件。",
-      "catalog": "https://plato.stanford.edu/entries/johann-fichte/",
+      "description": "费希特经历 1799 年“无神论之争”被迫离开耶拿后写就的经典通俗哲学名篇，以第一人称独白与对话体分“怀疑”“知识”“信仰”三卷展开：先呈现机械决定论带来的存在焦虑，再借观念论剖析纯理论知识如何把实在化作无根梦影，最终经由道德实践的“信仰”重获外部世界与绝对道德秩序的真实根基。",
+      "edition": "三卷（怀疑、知识、信仰）；标准引用依 GA I/6:183–309 与 SW II:165–319；中文通行梁志学/沈真译本（商务印书馆）",
+      "source": "https://plato.stanford.edu/entries/johann-fichte/",
+      "catalog": "https://www.frommann-holzboog.de/editionen/127000010",
+      "readingNote": {
+        "title": "阅读导引：从耶拿“自我哲学”向柏林“绝对存在显现论”转折的最佳入门窗",
+        "summary": "本书既是费希特文笔最富感染力的思想自白，也是回应雅可比指责知识学陷入“虚无主义”的正面答卷。",
+        "location": "Die Bestimmung des Menschen, Books I–III（GA I/6:183–309 / SW II:165–319）",
+        "closeReading": "全书三卷构成严谨的辩证阶梯：第一卷“怀疑”把斯宾诺莎式自然决定论推到极致，令人在铁一般因果链条前感到自由幻灭；第二卷“知识”借一个“精神”的对话彻底展示先验观念论的解构威力——一切外物原来只是意识自身的表象图像，却也随之暴露出雅可比所警告的“纯知识虚无主义”（生活仿佛梦中之梦）；第三卷“信仰”于是亮出费希特的底牌：冲破虚无的不是新一套理论证明，而是道德良知发出的“我必须自由行动”的实践确信，由此将世界重新确立为道德共同体与永恒神圣意志显现的真实舞台。",
+        "sources": [
+          {
+            "label": "SEP · Johann Gottlieb Fichte §7",
+            "url": "https://plato.stanford.edu/entries/johann-fichte/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "fichte:work:addresses-german-nation",
+      "title": "对德意志民族的演讲",
+      "aliases": [
+        "Reden an die deutsche Nation"
+      ],
+      "year": "1808",
+      "maturity": "guided",
+      "description": "1807–1808 年冬费希特在拿破仑法军占领下的柏林科学院发表的十四篇公开演说。面对普鲁士惨败与旧邦国崩溃，他主张彻底革新旧式功利教育，以裴斯泰洛齐式全民道德教育重塑独立自由的国民人格，并在历史语言与文化统一性上阐述“德意志民族”的自我更新。",
+      "attribution": "1807 年 12 月至 1808 年 3 月柏林公开讲演集（共 14 讲）；须结合反拿破仑战争语境审慎辨析其文化共和主义初衷与 20 世纪被极端民族主义挪用的接受史",
+      "edition": "14 讲；标准引用依 GA I/10:97–298 与 SW VII:259–499；英译 Gregory Moore (Cambridge UP 2008)",
+      "source": "https://plato.stanford.edu/entries/johann-fichte/",
+      "catalog": "https://www.frommann-holzboog.de/editionen/127000010",
       "readingNote": null,
       "sections": []
     }

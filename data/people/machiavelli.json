@@ -11,56 +11,458 @@
   "dates": "1469–1527",
   "era": "renaissance",
   "domain": "politics",
-  "maturity": "catalog",
-  "summary": "近代政治哲学的分水岭。马基雅维利决然告别古典“理想城邦”与基督教君主镜鉴，直面权力运行的“有效真实”，一方面在《君主论》中冷峻分析新君主驾驭命运的政治技艺，另一方面在《李维史论》中热情捍卫罗马式自由共和国。",
+  "maturity": "deep",
+  "summary": "近代政治哲学的真正分水岭。亲历佛罗伦萨共和国兴亡与意大利沦为欧陆强权战场，马基雅维利决然告别古典理想城邦与基督教“君主镜鉴”，将政治分析锚定在事物的“有效真实”。他在《君主论》中冷峻剖析新君主如何凭借政治德能（virtù）抗衡无常命运（fortuna），又在《论李维罗马史前十卷》中盛赞罗马平民与元老院的合法博弈催生了自由与强盛，由此同时开启了近代政治现实主义与现代共和主义两大传统。",
+  "scopeNote": "马基雅维利 1498–1512 年出任佛罗伦萨共和国第二国务办公厅秘书兼十人军事委员会书记，多次出使法、德及教廷并主持组建佛罗伦萨民兵；1512 年美第奇家族复辟后遭罢黜流放至圣安德烈亚乡居，始集中撰写理论主著。生前唯一正式刊行的重大政治军事著作为《战争艺术》（1521）；《君主论》（写于 1513 年，初献朱利亚诺、后改献洛伦佐·德·美第奇）与《论李维罗马史前十卷》（约 1513–1519 年断续写定）均在逝世后于 1531–1532 年由罗马与佛罗伦萨书商首次付印，1559 年旋即列入罗马教廷《禁书目录》。晚年应美第奇枢机（后来的教皇克莱门特七世）之托撰成《佛罗伦萨史》（1525 年呈献，1532 年刊行）。",
   "source": "https://plato.stanford.edu/entries/machiavelli/",
+  "additionalSources": [
+    {
+      "label": "SEP · Republicanism",
+      "url": "https://plato.stanford.edu/entries/republicanism/"
+    },
+    {
+      "label": "IEP · Niccolò Machiavelli",
+      "url": "https://iep.utm.edu/machiave/"
+    },
+    {
+      "label": "Project Gutenberg · The Prince",
+      "url": "https://www.gutenberg.org/ebooks/1232"
+    },
+    {
+      "label": "Project Gutenberg · Discourses on the First Decade of Titus Livius",
+      "url": "https://www.gutenberg.org/ebooks/10827"
+    }
+  ],
+  "corpus": {
+    "note": "意大利文通行全集以 Mario Martelli 主编单卷本 Tutte le opere（Firenze: Sansoni, 1971；Bompiani 再版）与罗马 Salerno 出版社 Edizione Nazionale delle Opere di Niccolò Machiavelli 为权威标准；《君主论》（Il Principe）共 26 章，《论李维罗马史前十卷》（Discorsi sopra la prima deca di Tito Livio）分三卷共 142 章。英译学界通行 Harvey C. Mansfield 精校直译本（Chicago UP）及 Quentin Skinner / Russell Price 剑桥政治思想史经典本；中文通行潘汉典、吕健忠、冯克利等译本。",
+    "references": [
+      {
+        "label": "SEP · Niccolò Machiavelli 主条目",
+        "url": "https://plato.stanford.edu/entries/machiavelli/"
+      },
+      {
+        "label": "Project Gutenberg · The Prince（英译全文）",
+        "url": "https://www.gutenberg.org/ebooks/1232"
+      },
+      {
+        "label": "Project Gutenberg · Discourses on Livy（英译全文）",
+        "url": "https://www.gutenberg.org/ebooks/10827"
+      },
+      {
+        "label": "Project Gutenberg · History of Florence（英译全文）",
+        "url": "https://www.gutenberg.org/ebooks/2464"
+      }
+    ]
+  },
   "keywords": [
-    "政治现实主义",
-    "德能与命运",
-    "共和自由"
+    "有效真实",
+    "政治德能",
+    "命运",
+    "混合宪制",
+    "公民宗教",
+    "公民武装"
+  ],
+  "featuredWorkTitles": [
+    "君主论",
+    "论李维罗马史前十卷",
+    "战争艺术"
   ],
   "themes": [
     {
       "id": "machiavelli:theme:virtu-fortuna",
       "title": "有效真实、政治德能与命运",
-      "guide": "政治判断不能建立在“人应当如何生活”的幻想上；统治者须凭敏锐决断的政治德能（virtù）对抗无常命运（fortuna），必要时必须懂得“如何不为善”。",
+      "guide": "针对从柏拉图到人文主义“君主镜鉴”惯于空谈“人应当如何生活”的传统，马基雅维利主张政治思考必须追寻事物的“有效真实”（verità effettuale）。统治者面临的不是秩序井然的道德宇宙，而是瞬息万变的命运（fortuna）；唯有凭果断、审势与敢于破格的政治德能（virtù）预先筑堤，方能在世事剧变中立国保邦。",
       "workIds": [
-        "machiavelli:work:the-prince"
+        "machiavelli:work:the-prince",
+        "machiavelli:work:discourses"
+      ]
+    },
+    {
+      "id": "machiavelli:theme:civic-religion-morality",
+      "title": "政治自主、公民宗教与手段伦理",
+      "guide": "马基雅维利并非鼓励毫无底线的私人作恶，而是揭示政治共同体的存亡法则与个人救赎道德之间存在结构性裂隙。在《君主论》第 15–18 章中，他颠覆西塞罗关于君主须恪守信义、鄙弃狮暴狐狡的古典教诲；在《李维史论》卷一中，他又以罗马公民宗教为镜，痛斥基督教重谦卑隐忍而轻世俗尚武的流弊，并指责教廷世俗领地令意大利陷于永久分裂。",
+      "workIds": [
+        "machiavelli:work:the-prince",
+        "machiavelli:work:discourses"
       ]
     },
     {
       "id": "machiavelli:theme:republican-freedom",
       "title": "共和自由与制度冲突活力",
-      "guide": "颠覆传统视党争为祸患的观念，论证罗马平民与贵族之间的合法制度博弈恰恰催生了守护自由的良法与护民官制。",
+      "guide": "彻底翻转古典与文艺复兴视城邦派系冲突为致命祸患的共识。马基雅维利指出，每个城邦天然存在贵人“欲支配”与民众“不愿受支配”两种体液（umori）；罗马共和国的伟大恰在于没有强行窒息分歧，而是借护民官制、公开控诉与混合宪制，将平民与元老院的摩擦转化为制定良法与捍卫公共自由的持续动力。",
       "workIds": [
-        "machiavelli:work:discourses"
+        "machiavelli:work:discourses",
+        "machiavelli:work:florentine-histories"
+      ]
+    },
+    {
+      "id": "machiavelli:theme:citizen-arms",
+      "title": "公民武装与国家自主根基",
+      "guide": "一切好法律都必须以好军队为根基，因为缺乏自卫能力的城邦不可能保有自由。马基雅维利反复痛陈文艺复兴意大利依赖雇佣军与外国援军的惨痛教训——雇佣兵平时贪婪、战时怯战，援军更会将借兵者置于附庸境地；无论是新君主还是共和国，唯有建立植根于本土公民荣誉与利害的自主民兵，方能把命运握在自己手中。",
+      "workIds": [
+        "machiavelli:work:the-prince",
+        "machiavelli:work:discourses",
+        "machiavelli:work:art-of-war"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "machiavelli:theme:virtu-fortuna",
+      "to": "machiavelli:theme:civic-religion-morality",
+      "label": "伦理突破",
+      "note": "既然政治场域受制于“有效真实”与无常命运，统治者便无法死守常规私人德性，必须直面政治自主法则与公民宗教对共同体凝聚力的功能。"
+    },
+    {
+      "from": "machiavelli:theme:virtu-fortuna",
+      "to": "machiavelli:theme:citizen-arms",
+      "label": "实力落地",
+      "note": "政治德能绝非纸上谋略，其最硬核的物质载体就是不假外求的本土公民武装——只有“武装的先知”才能在命运反噬时稳住新秩序。"
+    },
+    {
+      "from": "machiavelli:theme:civic-religion-morality",
+      "to": "machiavelli:theme:republican-freedom",
+      "label": "制度转化",
+      "note": "在《李维史论》中，马基雅维利把个人君主的权变技艺升级为制度化的公民宗教、公共法治与周期性“重返立国原则”，以此对抗共和国的自然腐化。"
+    },
+    {
+      "from": "machiavelli:theme:citizen-arms",
+      "to": "machiavelli:theme:republican-freedom",
+      "label": "自由保障",
+      "note": "武装公民既是城邦抵御外敌的屏障，也是平民制衡贵族野心、迫使元老院在宪制内让步以保全共和自由的现实支点。"
+    }
+  ],
   "works": [
     {
       "id": "machiavelli:work:the-prince",
       "title": "君主论",
-      "aliases": [],
+      "aliases": [
+        "Il Principe",
+        "霸术"
+      ],
       "year": "1513（1532出版）",
-      "maturity": "guided",
-      "description": "近代现实主义政治学奠基作，犀利剖析君主国兴衰、军队自主、爱戴与畏惧、守信与权变以及德能抗衡命运。",
-      "source": "https://www.marxists.org/reference/archive/machiavelli/works/prince/",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "近代现实主义政治学奠基作。全书 26 章直面意大利在法、西强权夹击下的危局，从新君主国的创立与守成、自主武装、有效真实、狮狐权术一路推至德能驾驭命运与解放意大利的激昂呼告。",
+      "attribution": "1513 年底乡居写就，献辞初拟献予朱利亚诺·德·美第奇，1516 年改献洛伦佐·德·美第奇；1532 年于罗马首次印行",
+      "edition": "Il Principe（共 26 章）；标准本见 Martelli《全集》pp. 255–298 / Inglese 校注本；英译 Harvey C. Mansfield（Chicago UP 1998）",
+      "source": "https://www.gutenberg.org/ebooks/1232",
+      "catalog": "https://plato.stanford.edu/entries/machiavelli/",
+      "readingNote": {
+        "title": "全书导读：《君主论》究竟是暴君教科书、共和讽刺剧，还是危机时刻的立国技艺？",
+        "summary": "理解《君主论》的钥匙在于把握它所针对的特定难题——不是已稳固的传统王朝，而是缺乏习俗根基、危机四伏的“全新君主国”如何在乱世中定鼎秩序。",
+        "location": "Il Principe, Dedica & Chs. 1–26（Martelli: 255–298）",
+        "closeReading": "围绕《君主论》的争论延续五百年，三大代表读法值得并置审视：1）启蒙与卢梭、斯宾诺莎的“共和揭秘论”认为马基雅维利表面教导君主，实则向自由人民暴露僭主的一切把戏；2）斯金纳与剑桥学派将其放回文艺复兴拉丁修辞传统，指出第 15–18 章逐条反讽西塞罗《论义务》与人文主义君主镜鉴的德目清单，以颠覆道德说教；3）结构细读更显示，全书四段（第 1–11 章政体与立国、第 12–14 章军队、第 15–23 章君主德性与臣僚、第 24–26 章意大利时局与命运）彼此紧扣，指向的不是为残暴辩护，而是在缺乏制度根基的乱局里，创立者如何借一次性的决断、自主武装与收揽民心把不稳定权力转化为稳固国家（lo stato）。",
+        "sources": [
+          {
+            "label": "SEP · Niccolò Machiavelli §§2–4",
+            "url": "https://plato.stanford.edu/entries/machiavelli/"
+          },
+          {
+            "label": "IEP · Niccolò Machiavelli",
+            "url": "https://iep.utm.edu/machiave/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "machiavelli:work:the-prince:sec:new-principalities",
+          "kind": "chapter",
+          "name": "第 1–11 章·新君主国、武装先知与暴行的善用",
+          "title": "《君主论》第 1–11 章·新君主国、武装先知与暴行的善用",
+          "location": "第 1–11 章，尤其第 6、7、8 章（Martelli: 258–275）",
+          "text": "开篇即把天下国家一分为二——共和国与君主国，旋即聚焦最棘手的**全新君主国**。第 6 章以摩西、居鲁士、罗慕路斯与忒修斯四位伟大创制者为例，点破创新秩序的铁律：受益于旧制者必拼死反抗，而未来新制的受益者却半信半疑，故**“一切武装的先知都胜利了，非武装的先知都毁灭了”**（暗指手无寸铁最终被焚的萨沃纳罗拉）。第 7 章深析切萨雷·博尔吉亚虽借父荫与命运得势，却以冷酷手腕平定罗马涅并斩杀替罪总督雷米罗以收民心，功败垂成只因恰逢教皇暴毙且自身重病。第 8 章继而以叙拉古僭主阿加托克利斯为例，提出**“善用暴行”与“滥用暴行”**的冷峻界分：若出于立国自保之必需，严酷打击须一次性集中施展且此后转为惠民；若随时间推移越杀越频，则徒增仇恨而自取灭亡。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/machiavelli/",
+          "readingNote": {
+            "title": "精读要点：为什么马基雅维利既赞赏博尔吉亚的德能，又拒绝把阿加托克利斯归入“光荣”？",
+            "summary": "第 8 章那句“杀害同胞、背叛朋友、不讲信义可以赢得权力（imperio），却不能赢得光荣（gloria）”暴露了马基雅维利并非纯粹的唯实力论者。",
+            "location": "Il Principe, Chs. 6–8（Martelli: 264–270）",
+            "closeReading": "细读第 6–8 章必须区分三组概念：1）**靠自身德能与武装得国（第 6 章）vs 靠他人武力与命运得国（第 7 章）**：前者创业最难但根基稳固，后者暴得大位却如无根浮萍，故博尔吉亚拼命试图摆脱法军与教廷依赖，将“借来的命运”夯实为“自己的根基”；2）**权力与光荣的张力（第 8 章）**：阿加托克利斯的果敢忍耐毫不逊色于伟大统帅，但马基雅维利明确将无止境的背信屠戮排斥在古典政治最高奖赏“光荣”之外，说明其政治标准仍以长久秩序与共同体福祉为衡尺；3）**第 9 章“市民君主国”的伏笔**：君主若靠贵人拥立，难以满足贵人压迫民众的贪欲；若以人民为后盾，人民只求不受压迫，反而更容易维持统治——这已悄然连通《李维史论》的共和视野。",
+            "sources": [
+              {
+                "label": "SEP · Niccolò Machiavelli §2",
+                "url": "https://plato.stanford.edu/entries/machiavelli/"
+              },
+              {
+                "label": "Project Gutenberg · The Prince",
+                "url": "https://www.gutenberg.org/ebooks/1232"
+              }
+            ]
+          }
+        },
+        {
+          "id": "machiavelli:work:the-prince:sec:citizen-arms",
+          "kind": "chapter",
+          "name": "第 12–14 章·雇佣军之弊与自主公民武装",
+          "title": "《君主论》第 12–14 章·雇佣军之弊与自主公民武装",
+          "location": "第 12–14 章（Martelli: 275–280）",
+          "text": "第 12 章立下斩钉截铁的命题：一切国家的主要根基无非**良法与精兵**，而没有精兵就不可能有良法，凡有精兵处则必有良法。马基雅维利随即把炮火对准文艺复兴意大利普遍依赖的**雇佣军**（mercenarie）与外国**援军**（ausiliarie）：雇佣兵只为微薄薪饷效命，既无忠诚亦无献身意愿，若统帅庸碌则战时溃逃，若统帅能干又随时反噬雇主；至于向强邻借来的援军更为致命，打输了己方随之覆灭，打赢了己方反成援军的俘虏。第 13–14 章以大卫拒穿扫罗沉重盔甲而用自家投石器击败歌利亚作喻，断言**“非自家武备的君主国绝无安全可言”**，君主在和平时期亦须时刻考察地形、研习史籍与治军之道，以免在风暴来临之际束手待毙。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/machiavelli/",
+          "readingNote": {
+            "title": "精读要点：从佛罗伦萨民兵实践看军事自主为何是马基雅维利政治学的轴心",
+            "summary": "马基雅维利对雇佣军的痛恨绝非书斋空谈，而是 1494 年法王查理八世“用粉笔划着宿营地就拿下意大利”这一惨痛国耻的直接制度诊断。",
+            "location": "Il Principe, Chs. 12–14（Martelli: 275–280）",
+            "closeReading": "这一组章节将中世纪骑士伦理彻底转化为近代主权国家的军事政治学：1）**政治与军事的一体性**：在马基雅维利眼中，国防外包本质上是把政治主权交托给命运；威尼斯、佛罗伦萨等商业富邦宁愿花钱雇佣雇佣军首领（condottieri）也不愿武装本国市民，结果一旦遭遇法国和西班牙的近代常备军与火炮便一触即溃；2）**公民武装的制度意涵**：武装本国臣民或公民看似增加了内部风险，却把军事力量与共同体存亡重新绑定，也为《李维史论》与《战争艺术》中“武装的公民共同体才配享有自由”奠定了现实基础；3）**历史阅读作为军事演练（第 14 章）**：君主效法亚历山大仿效阿喀琉斯、凯撒仿效亚历山大，正预告了他在《李维史论》中系统展开的“历史典范模仿法”。",
+            "sources": [
+              {
+                "label": "SEP · Niccolò Machiavelli §2",
+                "url": "https://plato.stanford.edu/entries/machiavelli/"
+              },
+              {
+                "label": "Project Gutenberg · The Prince",
+                "url": "https://www.gutenberg.org/ebooks/1232"
+              }
+            ]
+          }
+        },
+        {
+          "id": "machiavelli:work:the-prince:sec:effectual-truth",
+          "kind": "chapter",
+          "name": "第 15–18 章·有效真实、畏惧与爱戴及狮狐之术",
+          "title": "《君主论》第 15–18 章·有效真实、畏惧与爱戴及狮狐之术",
+          "location": "第 15–18 章（Martelli: 280–284）",
+          "text": "第 15 章构成近代政治思想史上最具震撼力的宣言：前人构想了无数现实中从未见过的理想共和国与君主国，但**“人实际如何生活”与“应当如何生活”相去甚远**，凡在充满不善者的世界里执意事事行善者必遭毁灭，因此他决意追寻事物的**“有效真实”**（verità effettuale della cosa），直言君主为了保邦必须学会**“如何不为善”**，并按必然性决定用与不用。第 16–17 章紧接着重估古典美德：虚荣的慷慨终将耗竭国库、迫使横征暴敛，而审慎的节俭才是真慷慨；过分仁慈会纵容骚乱与流血，故在不能兼得时**“受人畏惧比受人爱戴更可靠”**——只要绝不侵夺臣民财产与妻女以避免招致憎恨。第 18 章公然挑战西塞罗《论义务》1.41，宣称政治斗争兼具法律（属人）与武力（属兽）两道，君主须效法人马凯龙，同时具备**狮子的威猛**（震慑豺狼）与**狐狸的狡黠**（识破陷阱），在履约不利于己或立约情势已变时不必死守信义，但外表仍须维持仁慈、守信与虔敬的声誉。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/machiavelli/",
+          "readingNote": {
+            "title": "精读要点：精准拆解“狮狐隐喻”如何逐条反写西塞罗《论义务》",
+            "summary": "马基雅维利不是粗暴抛弃道德词汇，而是像外科医生般证明：在高压政治竞争中，遵循传统德目清单反而常常制造出更深重的公共灾难。",
+            "location": "Il Principe, Chs. 15–18（尤其 Ch. 18 对照 Cicero, De Officiis 1.41）",
+            "closeReading": "精读第 15–18 章须抓住三层修辞与论证锋芒：1）**对西塞罗的直接颠覆**：西塞罗在《论义务》1.41 明确斥责暴力如狮、欺诈如狐，二者皆“最不配为人”（alienissimum ab homine）；马基雅维利刻意借用同一对意象，反指在人人不守信的政治丛林中，只做狮子会掉进陷阱、只做狐狸会遭豺狼吞噬，唯有兼效狮狐才能护住国家；2）**“避免憎恨”的底线约束（第 17、19 章）**：马基雅维利极力区分“畏惧”与“憎恨”——畏惧源自对惩罚的敬畏，可与秩序共存；憎恨则源自贪婪掠夺臣民身家与肆意羞辱，一旦招恨则任何城堡都保不住君主；3）**表象与公众判断（第 18 章）**：世人多凭眼观而少凭手触，只有少数人能洞察实质，故政治声誉的经营本身就是国家稳定的结构要素，并非单纯虚伪。",
+            "sources": [
+              {
+                "label": "SEP · Niccolò Machiavelli §4",
+                "url": "https://plato.stanford.edu/entries/machiavelli/"
+              },
+              {
+                "label": "IEP · Niccolò Machiavelli",
+                "url": "https://iep.utm.edu/machiave/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "machiavelli:work:the-prince:sec:fortuna-virtu",
+          "kind": "chapter",
+          "name": "第 25–26 章·命运激流、德能筑堤与解放意大利呼告",
+          "title": "《君主论》第 25–26 章·命运激流、德能筑堤与解放意大利呼告",
+          "location": "第 25–26 章（Martelli: 295–298）",
+          "text": "第 25 章正面回应意大利沦陷后盛行的宿命论：许多人以为世事全由命运与上帝主宰、人力徒劳无功；马基雅维利却主张**命运大概主宰我们行动的一半，而将另一半或近半留给我们自己支配**。他把命运比作暴涨时吞噬田园的**狂暴河水**——泛滥之际固然无可阻挡，但人却可以在风平浪静时预先修筑堤坝与泄洪渠，让洪水改道受控。然而人之困局在于性情难改：顺势而行者成，逆时而动者败（如教皇尤利乌斯二世凭鲁莽果决屡屡得手，只因时势恰好偏爱猛进）；由于命运多变，总体而言**“果敢猛进胜于瞻前顾后”**。第 26 章笔锋陡转，由冷峻解剖升腾为炽烈政治号召：正因意大利此刻破碎凌辱到极点，恰如当年待救的以色列人与波斯人，历史已为具德能的新君主备好绝佳时机（occasione），呼吁美第奇家族高举义旗、组建本土精兵，将“蛮族”逐出意大利。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/machiavelli/",
+          "readingNote": {
+            "title": "精读要点：从“筑堤抗洪”到葛兰西的“现代君主”——第 25–26 章为何是全书真正的高潮？",
+            "summary": "第 25 章用“德能 vs 命运”打破中世纪神意宿命论，第 26 章则把前面 25 章冷冰冰的技术分析瞬间点燃为历史行动的政治召唤。",
+            "location": "Il Principe, Chs. 25–26（Martelli: 295–298）",
+            "closeReading": "理解末尾两章要注意两重张力：1）**命运与性情僵化的深层悲剧**：第 25 章表面上高歌勇毅征服命运（并抛出极具争议的性别隐喻），实则暗藏清醒悲观——单个君主受制于天生脾性，几乎不可能随时代风向自由在“谨慎”与“果敢”间切换；而这恰好埋下了《李维史论》III.9 偏爱共和国的哲学理由，因为共和国拥有气质各异的多元公民，能随时推举契合时势的领袖；2）**第 26 章的修辞转向与后世回响**：全书前 25 章一直用冷静的医学剖析口吻行文，第 26 章末尾却引彼特拉克诗句作结，将“理论手册”转化为“行动宣言”；四百年后安东尼奥·葛兰西在《狱中札记》中正是抓住第 26 章，把《君主论》解读为唤醒民族—人民集体意志的政治神话。",
+            "sources": [
+              {
+                "label": "SEP · Niccolò Machiavelli §3",
+                "url": "https://plato.stanford.edu/entries/machiavelli/"
+              },
+              {
+                "label": "Project Gutenberg · The Prince",
+                "url": "https://www.gutenberg.org/ebooks/1232"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "machiavelli:work:discourses",
       "title": "论李维罗马史前十卷",
       "aliases": [
-        "李维史论"
+        "李维史论",
+        "Discorsi sopra la prima deca di Tito Livio"
       ],
       "year": "约1517（1531出版）",
+      "maturity": "deep",
+      "description": "近代共和主义政治哲学的奠基巨著。全书三卷以古罗马史家李维的著述为经纬，系统探讨共和国的立国与内政（卷一）、对外扩张与军事（卷二）及制度更新与个人典范（卷三）。",
+      "attribution": "约 1513–1519 年间陆续撰成，献予佛罗伦萨鲁切拉伊花园共和派友人扎诺比·布翁德尔蒙蒂与科西莫·鲁切拉伊；1531 年于罗马和佛罗伦萨首刊",
+      "edition": "Discorsi（三卷，共 142 章）；标准本见 Martelli《全集》pp. 75–254 / Bausi 校注本；英译 Harvey C. Mansfield & Nathan Tarcov（Chicago UP 1996）",
+      "source": "https://www.gutenberg.org/ebooks/10827",
+      "catalog": "https://plato.stanford.edu/entries/machiavelli/",
+      "readingNote": {
+        "title": "全书导读：《李维史论》与《君主论》是自相矛盾的两张面孔，还是同一政治科学的双面展开？",
+        "summary": "两书共享相同的人性前提与历史现实主义，只是分别面对“乱世新创君主国”与“自由共和共同体的长治久安”两种不同政治处境。",
+        "location": "Discorsi sopra la prima deca di Tito Livio, Books I–III（Martelli: 75–254）",
+        "closeReading": "把《君主论》与《李维史论》割裂成“邪恶的权谋家 vs 高尚的共和派”是对马基雅维利最常见的误读。事实上：1）两书对人性的判断高度一致——人类天生易忘恩、贪利、善变，制度设计必须“假定所有人都可能作恶”（I.3）才能有效约束权力；2）但《李维史论》明确论证，在公民尚未彻底腐化的社会里，**自由共和国远比单一君主国更富活力、更能顺应时势、也更能促进公共福祉**（I.58, II.2, III.9），因为民众集体的审慎和多元人才储备胜过个人禀赋的局限；3）只有在建国伊始或城邦极度腐化、法治荡然无存的紧急时刻，才需要类似罗慕路斯的单一创制者以超常手段重立纲纪（I.9, I.18），这恰与《君主论》形成严密互补。",
+        "sources": [
+          {
+            "label": "SEP · Niccolò Machiavelli §§6–7",
+            "url": "https://plato.stanford.edu/entries/machiavelli/"
+          },
+          {
+            "label": "SEP · Republicanism",
+            "url": "https://plato.stanford.edu/entries/republicanism/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "machiavelli:work:discourses:sec:tumults-liberty",
+          "kind": "chapter",
+          "name": "卷一第 2–6 章·混合政体与平民—元老院冲突的自由活力",
+          "title": "《论李维罗马史前十卷》卷一第 2–6 章·混合政体与平民—元老院冲突的自由活力",
+          "location": "卷一第 2–6 章（Martelli: 78–86）",
+          "text": "卷一第 2 章借波利比乌斯政体循环论（君主、贵族、民主各自蜕变为僭政、寡头、暴民）指出，任何单一政体都短命易腐，唯独融合三要素的**混合政体**可借相互牵制而长久；但与斯巴达靠莱库古一次性立法不同，罗马的完美宪制是在**偶然事变与阶级冲突**中锻造出来的。第 4 章遂抛出震动西方政治思想史的命题：**“平民与元老院之间的不和，造就了罗马共和国的自由与强盛”**。一切城邦都内蕴贵族“欲支配”与人民“不愿受支配”两种体液，正是罗马平民的抗争与骚动逼出了**护民官制**与合法控诉渠道（第 7 章），在长达三百余年间几乎未酿成流血内战便不断产出守护自由的良法。第 5–6 章进一步指出，比起托付给贵族（如威尼斯），把**自由的守护权**交予只求不受压迫的民众更合乎扩张型大共和国的生机。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/machiavelli/",
+          "readingNote": {
+            "title": "精读要点：马基雅维利为何把“党争”从城邦毒药改写为自由引擎？",
+            "summary": "从柏拉图、西塞罗到同时代的佛罗伦萨人文主义者，几乎所有思想家都将“和谐一致”奉为最高美德，唯独马基雅维利指出死水般的安静往往掩盖着寡头奴役。",
+            "location": "Discorsi I.2–7（尤其 I.4 论平民与元老院不和，I.7 论公开控诉与私下诽谤之别）",
+            "closeReading": "细读卷一第 2–7 章需留意马基雅维利极具分寸的制度限定：1）**合法冲突 vs 毁灭性私斗**：他绝非笼统赞美一切内乱——在 I.7 与《佛罗伦萨史》中，他明确区分罗马式的**公开制度冲突**（以立法、护民官与公开弹劾收束怨气，不诉诸私兵与外援）与佛罗伦萨式的**派系私斗与暗中诽谤**（靠家族私党与引狼入室谋私）；2）**与好友圭恰迪尼的针锋相对**：圭恰迪尼在《对马基雅维利〈李维史论〉的思考》I.4 与 I.6 中直言，称赞罗马骚动等于“为了发烧催生的退烧药而赞美发烧本身”，坚持威尼斯式的贵族稳健共和更安全；3）**历史回响**：这一“制度化冲突守护自由”的洞见经孟德斯鸠与麦迪逊（《联邦党人文集》第 10、51 篇）流布，成为近代宪政分权制衡思想的源头活水。",
+            "sources": [
+              {
+                "label": "SEP · Niccolò Machiavelli §6",
+                "url": "https://plato.stanford.edu/entries/machiavelli/"
+              },
+              {
+                "label": "SEP · Republicanism",
+                "url": "https://plato.stanford.edu/entries/republicanism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "machiavelli:work:discourses:sec:civic-religion",
+          "kind": "chapter",
+          "name": "卷一第 11–14 章·罗马公民宗教与教廷分裂意大利之责",
+          "title": "《论李维罗马史前十卷》卷一第 11–14 章·罗马公民宗教与教廷分裂意大利之责",
+          "location": "卷一第 11–14 章（并参卷二第 2 章；Martelli: 93–98, 149–150）",
+          "text": "在卷一第 11 章中，马基雅维利惊人地把罗马第二代国王、创立祭祀仪轨的**努马**排在建城者罗慕路斯之上：因为武力容易在有信仰处重建，但若失去对神明的敬畏，再好的法律也无从落地。罗马人靠誓言神圣、占卜仪轨与公职敬畏（第 13–14 章）使公民宁违法律不敢背誓，把宗教锻造成了统率军队、凝聚民心与驯服悍民的**公民宗教**。第 12 章随即将锋芒刺向当代罗马教廷，提出两项石破天惊的控诉：其一，教皇与神职人员的腐败恶行反而让距离教廷最近的意大利人最缺乏宗教虔诚；其二，教廷在意大利中部坐拥世俗领地，实力不足以统一半岛，却又足以屡屡勾结外国势力阻挠任何强邦统一意大利，正是半岛长期四分五裂与惨遭外族践踏的罪魁祸首。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/machiavelli/",
+          "readingNote": {
+            "title": "精读要点：马基雅维利批判基督教的真正靶子是什么？",
+            "summary": "他并不从神学真伪讨论宗教，而是站在共同体自由与政治德能的尺度上，追问一种信仰究竟是在培育勇敢积极的公民，还是在制造驯顺软弱的臣民。",
+            "location": "Discorsi I.11–14 & II.2（论古今宗教与自由之爱）",
+            "closeReading": "将 I.11–14 与 II.2 并读，可见马基雅维利对宗教政治功能的完整解剖：1）**古代异教 vs 当代基督教（II.2）**：古罗马宗教崇尚世俗荣耀、宏大灵魂与体魄强健，其血祭庄严冷峻；当代基督教（按“懒惰的解释者”而非本源德能去阐释）却把最高善放在谦卑、卑微与逆来顺受的受苦上，无意间把世界拱手让给了肆无忌惮的恶人；2）**“懒惰（ozio）”而非福音本身**：马基雅维利谨慎留出余地，称基督教本亦允许热爱并保卫祖国，错在后世神职将其曲解为逃避公共责任的消极顺从；3）**直通卢梭《社会契约论》IV.8**：两百余年后，卢梭正是接过马基雅维利对基督教“双重主权分裂公民忠诚”的诊断，专门撰就《公民宗教》一章。",
+            "sources": [
+              {
+                "label": "SEP · Niccolò Machiavelli §4",
+                "url": "https://plato.stanford.edu/entries/machiavelli/"
+              },
+              {
+                "label": "Project Gutenberg · Discourses on Livy",
+                "url": "https://www.gutenberg.org/ebooks/10827"
+              }
+            ]
+          }
+        },
+        {
+          "id": "machiavelli:work:discourses:sec:multitude-corruption",
+          "kind": "chapter",
+          "name": "卷一第 16–18、58 章·腐化城邦的救治与民众智慧优于君主",
+          "title": "《论李维罗马史前十卷》卷一第 16–18、58 章·腐化城邦的救治与民众智慧优于君主",
+          "location": "卷一第 16–18 章、第 58 章（Martelli: 100–104, 140–142）",
+          "text": "第 16–18 章正视共和政治最严酷的难题：习惯了君主奴役或已陷入严重**腐化**（corruzione）的民族，即便偶然获得自由，也难以长久维持。原因在于良法须有良俗支撑，而在民风败坏、贫富悬殊与私党横行的社会里，原有温和的共和法度反会被权贵操弄为压迫工具，因此彻底革新腐化城邦几乎不可能靠常规议会渐进完成，往往陷入两难——**善人不愿用非法暴力夺权，恶人夺权后又不愿行善**。然而面对“人民轻浮易变”的千年偏见，第 58 章正面挑战李维及历代史家，力陈**“民众比单一君主更明智、更恒常”**：若同受法律约束，民众在选拔公职、体察公共利害和拒绝低劣人物方面远比君主更少受私欲蒙蔽；即便是失控的群众，其狂躁亦可用正直长者的雄辩安抚，而失控的恶君却唯有刀剑方能制止。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/machiavelli/",
+          "readingNote": {
+            "title": "精读要点：民众为何“比君主更明智”，却又受制于“腐化”的边界？",
+            "summary": "第 58 章不是盲目的民粹歌颂，它的前提是“受法律规范的民众（moltitudine regolata dalle leggi）”，这恰构成马基雅维利共和民主观的冷静锋芒。",
+            "location": "Discorsi I.16–18 & I.58（Martelli: 100–104, 140–142）",
+            "closeReading": "把 I.18 与 I.58 对照细读，可以廓清两层关键误解：1）**守法民众的集体判断力（I.58）**：马基雅维利反驳“民众轻浮”的指控时指出，人们常常拿**不受约束的暴民**去对比**受法律约束的贤君**，这根本不公平；如果把同样受法律制约的民众与君主并列，或把同样不受约束的二者并列，民众在两者中都明显更胜一筹，因为君主的私欲往往与公共福祉背道而驰，而民众的利益天然贴近共同体存续；2）**民主参与的现实前提（I.16–18）**：自由共和并非凭空降临，它要求公民保有起码的平等、守法习俗与公共德性；一旦公民高度腐化，常规制度就会失灵——这一“良法依赖良俗”的深刻洞见后来直接启发了孟德斯鸠与卢梭关于共和美德的讨论，也引发圭恰迪尼在《思考》I.58 中从精英审慎立场发出的猛烈反击。",
+            "sources": [
+              {
+                "label": "SEP · Niccolò Machiavelli §7",
+                "url": "https://plato.stanford.edu/entries/machiavelli/"
+              },
+              {
+                "label": "Project Gutenberg · Discourses on Livy",
+                "url": "https://www.gutenberg.org/ebooks/10827"
+              }
+            ]
+          }
+        },
+        {
+          "id": "machiavelli:work:discourses:sec:return-beginnings",
+          "kind": "chapter",
+          "name": "卷三第 1、9 章·重返立国原则与顺应时势的困难",
+          "title": "《论李维罗马史前十卷》卷三第 1、9 章·重返立国原则与顺应时势的困难",
+          "location": "卷三第 1 章、第 9 章（Martelli: 195–197, 213–214）",
+          "text": "卷三开篇第 1 章揭示一切混合体（包括宗教团体与共和国）共有的生命定律：凡事物皆有寿限，随着时间流逝必然积累腐化；**欲使宗教或共和国长存，就必须定期将其拉回“立国之初的原则”**（ridurla verso il suo principio）。重返本源既可能由惨痛的外患冲击触发（如高卢人攻陷罗马迫使城邦痛定思痛），更应当依靠内部制度机制或杰出公民的凛然执法定期实现——例如罗马执政官布鲁图斯大义灭亲处死叛国之子，借震撼人心的严格行法每十年重振一次对法律的敬畏，而圣方济各与圣多明我当年亦是以清贫苦行把濒临堕落的教会拉回福音本源。第 9 章随即呼应《君主论》第 25 章的命运之问：既然个人性格难随风向逆转（法比乌斯长于拖延却不善猛攻，西庇阿则相反），**共和国恰因能在不同时局起用不同禀性的公民，而比单一君主国拥有远为悠长的生命力**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/machiavelli/",
+          "readingNote": {
+            "title": "精读要点：“重返立国原则”如何成为近代革命与宪政自我更新的哲学母题？",
+            "summary": "马基雅维利不相信任何一劳永逸的“永动宪制”；政治体唯有通过周期性的自我警醒、严明法纪与人才更替，才能与时间的熵增抗衡。",
+            "location": "Discorsi III.1 & III.9（并参 Spinoza, Tractatus Politicus X.1 的直接引述）",
+            "closeReading": "卷三第 1、9 章将全书推向高度成熟的历史时间观：1）**反乌托邦的动态稳态**：不同于柏拉图试图借一成不变的静态等级冻结历史变迁，马基雅维利承认腐化不可避免，故宪制智慧不在消灭变化，而在内置**周期性自我校准（rinnovazione）**的机制——正如人体须定期排毒一样，共和国必须借严厉问责与典范人物唤醒建国时的恐惧与敬畏；2）**斯宾诺莎的直接承接**：斯宾诺莎在《政治论》第 10 章第 1 节明确点名引述“最敏锐的佛罗伦萨人”此处论断，讨论如何将这种周期性返本更新制度化而不诉诸危险的个人独裁；3）**共和优越性的终极哲学根据（III.9）**：面对无常命运，个体的“不变性情”注定会在时代换挡时折戟，唯有具备多元选才机制的共和国能够跨越世代适应剧变。",
+            "sources": [
+              {
+                "label": "SEP · Niccolò Machiavelli §§6–7",
+                "url": "https://plato.stanford.edu/entries/machiavelli/"
+              },
+              {
+                "label": "Project Gutenberg · Discourses on Livy",
+                "url": "https://www.gutenberg.org/ebooks/10827"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "machiavelli:work:art-of-war",
+      "title": "战争艺术",
+      "aliases": [
+        "兵法",
+        "Dell'arte della guerra"
+      ],
+      "year": "1521",
       "maturity": "guided",
-      "description": "系统阐发近代共和主义的经典，探讨共和国的创立、混合宪制、阶级制衡、宗教的公民功能与腐化防范。",
-      "source": "https://rosenfels.org/pll-v5/pdf/Machiavelli_0076-02_EBk_v5.pdf",
-      "readingNote": null,
+      "description": "马基雅维利生前唯一正式刊行的重大政治军事对话录（共七卷）。以佛罗伦萨鲁切拉伊花园为场景，借名将法布里齐奥·科隆纳之口系统阐发步兵民兵制、军事纪律与公民德性密不可分的理念，将军事改革直接锚定于政治复兴。",
+      "attribution": "1519–1520 年写就，1521 年于佛罗伦萨由 Filippo di Giunta 正式印行",
+      "edition": "Dell'arte della guerra（七卷）；Martelli《全集》pp. 299–389；英译 Christopher Lynch（Chicago UP 2003）",
+      "catalog": "https://plato.stanford.edu/entries/machiavelli/",
+      "readingNote": {
+        "title": "导读提示：军制作为公民教育的延伸",
+        "summary": "《战争艺术》绝非纯战术手册，而是《君主论》第 12–14 章与《李维史论》公民武装思想的系统落地。",
+        "location": "Dell'arte della guerra, Books I–VII（Martelli: 299–389）",
+        "closeReading": "科隆纳在开篇即申明：战争不应沦为职业雇佣兵的终身行当（那只会滋生劫掠、欺诈与叛乱），而应当是和平市民在保卫城邦时尽责、战后回归农商本业的公民义务。尽管马基雅维利在具体技术上相对低估了近代火炮与火枪的长期变革，但他对“军队形态折射政治体质”的洞察深刻影响了近代军事思想史。",
+        "sources": [
+          {
+            "label": "SEP · Niccolò Machiavelli §1",
+            "url": "https://plato.stanford.edu/entries/machiavelli/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "machiavelli:work:florentine-histories",
+      "title": "佛罗伦萨史",
+      "aliases": [
+        "Istorie fiorentine"
+      ],
+      "year": "1525（1532出版）",
+      "maturity": "guided",
+      "description": "受美第奇枢机（后来的教皇克莱门特七世）委托撰写的八卷本佛罗伦萨通史，起自罗马帝国崩溃、迄于 1492 年洛伦佐·德·美第奇去世。全书以史论政，鲜明对比罗马以法律化解阶级分歧与佛罗伦萨因家族私斗与商业寡头倾轧而不断丧失自由的命运。",
+      "attribution": "1520–1525 年受托撰写，1525 年呈献教皇克莱门特七世，1532 年于罗马与佛罗伦萨初版",
+      "edition": "Istorie fiorentine（八卷）；Martelli《全集》pp. 629–844；英译 Laura F. Banfield & Harvey C. Mansfield（Princeton UP 1988）",
+      "source": "https://www.gutenberg.org/ebooks/2464",
+      "catalog": "https://plato.stanford.edu/entries/machiavelli/",
+      "readingNote": {
+        "title": "导读提示：为什么佛罗伦萨的内斗毁了自由，而罗马的冲突却壮大了自由？",
+        "summary": "卷三开篇的著名对比直接回应了《李维史论》卷一的理论命题，为“公共冲突 vs 私党倾轧”提供了最详实的历史解剖。",
+        "location": "Istorie fiorentine, Proemio & III.1（Martelli: 632–633, 690–691）",
+        "closeReading": "马基雅维利指出，罗马平民与贵族之争旨在分享公共荣誉与官职，终以制定法律收场；佛罗伦萨的派系斗争却以彻底放逐或毁灭对手、独占私利为目的，胜者只为私党立法而非为公益立法，致使城邦屡屡在暴民起义（如梳毛工起义）与家族僭政之间反复摇摆，最终难逃沦为美第奇家族隐蔽霸权的结局。",
+        "sources": [
+          {
+            "label": "SEP · Niccolò Machiavelli §6",
+            "url": "https://plato.stanford.edu/entries/machiavelli/"
+          },
+          {
+            "label": "Project Gutenberg · History of Florence",
+            "url": "https://www.gutenberg.org/ebooks/2464"
+          }
+        ]
+      },
       "sections": []
     }
   ]

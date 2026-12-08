@@ -11,42 +11,477 @@
   "dates": "1838–1917",
   "era": "nineteenth",
   "domain": "mind",
-  "maturity": "catalog",
-  "summary": "现象学传统与现代心灵哲学的共同源头（胡塞尔与弗洛伊德之师）。布伦塔诺在《从经验立场看心理学》中复兴中世纪“意向性”概念，将其确立为区分心理现象与物理现象的根本标志——一切意识总是“关于某物的意识”。",
+  "maturity": "deep",
+  "summary": "现象学运动、奥地利价值哲学与现代心灵哲学的共同源头，胡塞尔、迈农、施通普夫、特瓦尔多夫斯基与青年弗洛伊德之师。他在《从经验立场看心理学》中借亚里士多德与经院传统复兴“意向性”，以“意向内在存在”划清心理现象与物理现象之界，并创立描述心理学、存在判断论与“恰当之爱”的客观价值伦理学；1904 年后转向激进的“实在物论”（Reism），主张唯有具体个别事物可成为思考与存在之对象。",
+  "scopeNote": "布伦塔诺生前仅正式出版少量核心专著，其思想存在鲜明分期：早期受特伦德伦堡指导深耕亚里士多德哲学（1862 年博士论文《论亚里士多德所说的存在的多重意义》曾直接点燃青年海德格尔的存在之问）；1874 年任教维也纳大学期间出版代表作《从经验立场看心理学》（原计划六卷，生前仅成第一卷及第二卷大部），并于 1887–1891 年讲授《描述心理学》、1889 年发表伦理学讲演《论道德认识的起源》；1895 年退隐佛罗伦萨并于 1904 年前后发生“实在物论”（Reism）本体论转向，废除早期承认的“内容”“事态”等非实在对象（反映于 1911 年增订版《心理现象分类》附录及双目失明后口述的遗稿《范畴论》《真理与明证》等）。因大量讲义与晚年口述由奥斯卡·克劳斯、阿尔弗雷德·卡斯蒂尔等人身后编纂，研读时须严格区分 1874 年初版立场与 1904 年后的晚期修正。",
   "source": "https://plato.stanford.edu/entries/brentano/",
+  "additionalSources": [
+    {
+      "label": "SEP · Brentano's Theory of Judgement",
+      "url": "https://plato.stanford.edu/entries/brentano-judgement/"
+    },
+    {
+      "label": "SEP · Intentionality",
+      "url": "https://plato.stanford.edu/entries/intentionality/"
+    },
+    {
+      "label": "SEP · Consciousness and Intentionality",
+      "url": "https://plato.stanford.edu/entries/consciousness-intentionality/"
+    }
+  ],
+  "corpus": {
+    "note": "德文标准本以汉堡 Felix Meiner 出版社“哲学丛书”（Philosophische Bibliothek）编校版为主，新近有 Thomas Binder 与 Arkadiusz Chrudzimski 主编的批判版《布伦塔诺著作集》（Sämtliche veröffentlichte Schriften, Ontos / De Gruyter, 2008 起）。《从经验立场看心理学》初版于 1874 年（Leipzig: Duncker & Humblot），1911 年以《心理现象分类》（Von der Klassifikation der psychischen Phänomene）增补附录再版，英译通行 Rancurello / Terrell / McAlister 译本（Routledge 1995/2015）；《论道德认识的起源》（1889）英译通行 Chisholm / Schneewind 译本（Routledge 1969）；遗稿讲义《描述心理学》（Deskriptive Psychologie, Meiner 1982）由 Chisholm 与 Baumgartner 编校。中文学界有郝亿春译《从经验立场看心理学》及相关现象学史译介。",
+    "references": [
+      {
+        "label": "SEP · Franz Brentano 主条目",
+        "url": "https://plato.stanford.edu/entries/brentano/"
+      },
+      {
+        "label": "SEP · Brentano's Theory of Judgement",
+        "url": "https://plato.stanford.edu/entries/brentano-judgement/"
+      },
+      {
+        "label": "Deutsches Textarchiv · Psychologie vom empirischen Standpunkt (1874)",
+        "url": "https://www.deutschestextarchiv.de/book/show/brentano_psychologie01_1874"
+      }
+    ]
+  },
   "keywords": [
     "意向性",
+    "意向内在存在",
+    "内知觉",
     "描述心理学",
-    "心理现象分类"
+    "存在判断论",
+    "恰当之爱",
+    "实在物论"
+  ],
+  "featuredWorkTitles": [
+    "从经验立场看心理学",
+    "论道德认识的起源",
+    "描述心理学"
   ],
   "themes": [
     {
       "id": "brentano:theme:intentionality",
       "title": "意向性作为心理现象的本质标志",
-      "guide": "物理现象不指向他物，而表象、判断、爱恨等一切心理活动都内在地指向某个对象（“意向内存在”），直接奠基胡塞尔现象学与当代心智哲学。",
+      "guide": "为给经验心理学确立独立于自然科学的学科界限，布伦塔诺借用经院哲学“意向内在存在”刻画意识的本质结构：颜色、声音、冷热等物理现象不指向任何对象，而表象、判断与爱恨等一切心理行为都内在地指向某个对象。这一界定既为胡塞尔现象学与迈农对象论奠基，又引出“指向虚构或不存在之物如何可能”的世纪难题。",
       "workIds": [
-        "brentano:work:psychology"
+        "brentano:work:psychology",
+        "brentano:work:descriptive-psychology"
       ]
     },
     {
       "id": "brentano:theme:descriptive-psychology",
-      "title": "描述心理学与判断/情感三分",
-      "guide": "区分研究因果生理条件的发生心理学与纯粹刻画意识结构的描述心理学，并将心理活动划分为表象、判断与情感意愿三大基本类。",
+      "title": "描述心理学、内知觉与心理现象三分",
+      "guide": "布伦塔诺严格区分追问生理因果条件的“发生心理学”与剖析意识内在要素结构的“描述心理学（心理志）”。他拒绝将内知觉混同于易扭曲对象的“内省观察”，主张一切心理行为皆附带直接明证的次级自我意识，并打破传统“知情意”三分，改按意向关系方式将心理活动重组为表象、判断与情感意愿（爱恨）三大基本类。",
       "workIds": [
+        "brentano:work:psychology",
+        "brentano:work:descriptive-psychology"
+      ]
+    },
+    {
+      "id": "brentano:theme:value-ethics",
+      "title": "恰当之爱与客观价值伦理学",
+      "guide": "伦理学如何摆脱实证法权威、休谟式主观情绪论与康德空洞形式律令？布伦塔诺在《论道德认识的起源》中提出判断与情感的严格类比：正如“真”植根于具有内在明证的肯定判断，“善”与“更佳”植根于自身显现为“恰当”的爱、恨与偏好体验；客观价值由此获得先验而具体的心理明证根基。",
+      "workIds": [
+        "brentano:work:origin-right-wrong",
+        "brentano:work:psychology"
+      ]
+    },
+    {
+      "id": "brentano:theme:reism-ontology",
+      "title": "亚里士多德存在论与晚期实在物论转向",
+      "guide": "从青年时代系统梳理亚里士多德“存在”的四重含义，到 1904 年前后经历的激进“实在物论”（Reism）危机，布伦塔诺始终在存在论层面追问思考究竟指向何物。晚期他彻底清除抽象共相、事态、非存在对象与所谓“意向内存在实体”，断言只有具体的个别实在物（Res）能够存在并被表象，其余词项皆属语境性“共义表达”。",
+      "workIds": [
+        "brentano:work:manifold-being",
+        "brentano:work:reism-categories",
         "brentano:work:psychology"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "brentano:theme:intentionality",
+      "to": "brentano:theme:descriptive-psychology",
+      "label": "方法展开",
+      "note": "意向性确立了心理现象的专属领地，描述心理学进而依据意向指向的不同方式系统分类意识行为并拆解其内在部分。"
+    },
+    {
+      "from": "brentano:theme:descriptive-psychology",
+      "to": "brentano:theme:value-ethics",
+      "label": "伦理奠基",
+      "note": "把判断与“爱恨”并列为两种带正负对立的意向行为后，布伦塔诺得以用“明证判断”类比“恰当之爱”，建立客观价值伦理学。"
+    },
+    {
+      "from": "brentano:theme:intentionality",
+      "to": "brentano:theme:reism-ontology",
+      "label": "本体论回撤",
+      "note": "早期“意向内在存在”易被学生（如迈农与特瓦尔多夫斯基）引向承认非存在对象或内在双重对象，迫使晚期布伦塔诺转向实在物论加以清算。"
+    },
+    {
+      "from": "brentano:theme:reism-ontology",
+      "to": "brentano:theme:descriptive-psychology",
+      "label": "晚期重释",
+      "note": "1911 年附录将早期意向关系改写为“类关系”（Relativliches），把涉及抽象内容的语句重新翻译为指称思考中具体主体的描述。"
+    }
+  ],
   "works": [
     {
       "id": "brentano:work:psychology",
       "title": "从经验立场看心理学",
-      "aliases": [],
-      "year": "1874",
+      "aliases": [
+        "Psychologie vom empirischen Standpunkt",
+        "心理现象分类"
+      ],
+      "year": "1874/1911",
+      "maturity": "deep",
+      "description": "现代心灵哲学与现象学运动的共同奠基之作。全书分卷一《心理学作为科学》与卷二《心理现象概论》，旨在以严格经验科学而非思辨形而上学方式重建心理学，由此提出影响深远的“意向内在存在”判准、无意识批判、内知觉明证论以及“表象—判断—爱恨”三分类与存在判断论。",
+      "edition": "卷一（4 章）与卷二（9 章）；1874 年莱比锡初版，1911 年以《心理现象分类》附带晚期附录再版（Meiner PhB 192/193）；英译 Rancurello / Terrell / McAlister (Routledge 1995)",
+      "source": "https://www.deutschestextarchiv.de/book/show/brentano_psychologie01_1874",
+      "catalog": "https://plato.stanford.edu/entries/brentano/",
+      "readingNote": {
+        "title": "全书导读：一部未完成的心理学纲领何以同时催生现象学与分析心灵哲学？",
+        "summary": "布伦塔诺原本打算撰写六卷本巨著，仅出版前两卷便停笔，却在这两卷中定下了 20 世纪意识研究的几乎全部核心议题。",
+        "location": "Psychologie vom empirischen Standpunkt, Books I–II（1874）及 1911 附录（Meiner PhB 192–193）",
+        "closeReading": "阅读本书须把握一条贯穿全书的架构主线与一次关键的晚年转折：1）**架构主线**：卷一先将心理学界定为“心理现象的科学”而非预设实体灵魂的学问，并捍卫内知觉的不可错明证性；卷二第 1 章随即抛出“意向性”作为心理与物理的试金石，第 2–4 章扫清“无意识心理”疑难并阐明意识统一体，第 5–9 章则以新的三分类改写传统逻辑判断学说（所有判断均可还原为对对象的肯定或否定存在判断）；2）**1874 与 1911 的版本张力**：1874 年初版谈“对象在心理行为中的意向内在存在”仍带有经院色彩，易令读者以为头脑里多出一个“内在对象”；1911 年再版附录中，步入实在物论期的布伦塔诺明确收回此类本体论承诺，强调意向性只是“类似关系的东西”，只需思考主体真实存在即可成立。",
+        "sources": [
+          {
+            "label": "SEP · Franz Brentano §§2–4",
+            "url": "https://plato.stanford.edu/entries/brentano/"
+          },
+          {
+            "label": "SEP · Brentano's Theory of Judgement",
+            "url": "https://plato.stanford.edu/entries/brentano-judgement/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "brentano:work:psychology:sec:empirical-inner-perception",
+          "kind": "chapter",
+          "name": "卷一第 1–2 章·无灵魂之心理学、内知觉明证与反内省观察",
+          "title": "《从经验立场看心理学》卷一第 1–2 章·无灵魂之心理学、内知觉明证与反内省观察",
+          "location": "卷一第 1 章《心理学的概念与任务》、第 2 章《心理学方法，尤其是经验基础》（Meiner I:3–60 / Routledge:3–43）",
+          "text": "书名中的“经验立场”并不意味着盲从孔德实证主义，而是强调心理学必须从直接经验出发，暂且悬搁关于“灵魂实体是否不朽”的形而上学争论，成为一门**“不预设灵魂实体的心理学”**。面对孔德指责心理学缺乏可靠观察源的攻击，布伦塔诺作出至关重要的区分：**内观察（innere Beobachtung / 内省）**确实不可能，因为一旦刻意把注意力转去观察自己的愤怒，愤怒本身立刻冷却变形；但心理学真正依托的是**内知觉（innere Wahrnehmung）**——它与当下的听觉、思考或愤怒同步伴随，无需另起观察行为，却具备笛卡尔式的直接自明性（Evidenz）。至于精细研究，则依靠刚逝体验在短期**记忆**中的滞留复核与对他者表达的间接推论。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/brentano/",
+          "readingNote": {
+            "title": "精读要点：内知觉（innere Wahrnehmung）为什么不是内省（innere Beobachtung）？",
+            "summary": "布伦塔诺把孔德对内省法的致命反驳反手化为武器，通过区分“伴随觉知”与“刻意盯视”，为第一人称意识科学赢得坚实起点。",
+            "location": "Book I, Ch. 1 §3 & Ch. 2 §§1–3（Routledge:11–18, 29–35）",
+            "closeReading": "这一区分是读懂整部《心理学》方法论的钥匙：1）**外知觉（äußere Wahrnehmung）不可靠，内知觉方为真知觉**：我们通过感官看到的颜色、听到的声音作为物理现象，其“是否真如所见那样存在于外部空间”永远可能出错（光影幻觉、幻听），因此外知觉在词源上其实是“假知觉”；相反，当我感到“我此刻正在看红、正在思考”时，内知觉呈现的就是意识行为本身，这里不存在“显现与实在的裂缝”；2）**为什么不能“内观察”**：观察要求把全部注意力聚焦于对象，可我们无法同时全神贯注地发怒又全神贯注地观察发怒；故布伦塔诺指出，心理学必须以**附带的内知觉**把握当下，再借**记忆中的回溯观察**精细剖析——这一洞见日后深刻启发了胡塞尔对“滞留”与反思的现象学分析。",
+            "sources": [
+              {
+                "label": "SEP · Franz Brentano §2.2",
+                "url": "https://plato.stanford.edu/entries/brentano/"
+              },
+              {
+                "label": "Deutsches Textarchiv · Psychologie (1874)",
+                "url": "https://www.deutschestextarchiv.de/book/show/brentano_psychologie01_1874"
+              }
+            ]
+          }
+        },
+        {
+          "id": "brentano:work:psychology:sec:intentional-inexistence",
+          "kind": "chapter",
+          "name": "卷二第 1 章 §5·意向内在存在：心理与物理现象的根本分界",
+          "title": "《从经验立场看心理学》卷二第 1 章 §5·意向内在存在：心理与物理现象的根本分界",
+          "location": "卷二第 1 章《心理现象与物理现象之区分》§5（Meiner I:124–132 / Routledge:88–94）",
+          "text": "为了给出心理现象最准确且独一无二的本质界定，布伦塔诺写下了现代哲学史上被引述最频繁的一段名言：每一个心理现象都以中世纪经院哲学家所说的对象的**意向（亦即心灵的）内在存在**（intentionale Inexistenz），或曰**指向一个内容、朝向一个客体**（Beziehung auf einen Inhalt, Richtung auf ein Objekt）为特征。在表象中有某物被表象，在判断中有某物被承认或拒绝，在爱中有某物被爱，在恨中有某物被恨，在欲求中有某物被欲求。这种意向内在存在专属于心理现象，没有任何物理现象表现出类似特性；据此，心理现象即可定义为“在自身之内意向地包含着一个对象的现象”。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/intentionality/",
+          "readingNote": {
+            "title": "精读要点：切忌望文生义——“意向内在存在”里的 inexistence 不是“不存在”",
+            "summary": "拉丁词根 in-existentia 意为“在……之中存在”，源自亚里士多德《灵魂论》与经院哲学“无质料接收形式”的传统，却在 1874 年文本中埋下内在对象论的歧义。",
+            "location": "Book II, Ch. 1 §§5–9（Meiner I:124–138 / Routledge:88–98）",
+            "closeReading": "细读卷二第 1 章 §5 须同时抓牢三层含义与历史后效：1）**区分物理现象与心理现象的例子**：布伦塔诺把“被听到的声音”“被看到的色彩景观”归为**物理现象**，而把“听这个声音的行为”“想象风景的行为”归为**心理现象**——换言之，颜色与声音不是物理教科书里的光波声波，而是感官意向所指向的内容；2）**“内在存在”的双重遗产**：若把“对象在心中存在”按字面理解，似乎人想到独角兽时心里真的住着一只微缩独角兽——正是为了澄清这个歧义，特瓦尔多夫斯基区分了行为、内容与对象，迈农发展出非存在对象论，胡塞尔则在《逻辑研究》第五研究彻底区分了实项体验内容与超越的意向对象；3）**布伦塔诺的自我修正**：1911 年版他加注说明，“意向内在存在”本来就是对亚里士多德所说“被思之物在思维中”的借用，核心只是意识的指向性而非头脑内的实体复制品。",
+            "sources": [
+              {
+                "label": "SEP · Franz Brentano §3",
+                "url": "https://plato.stanford.edu/entries/brentano/"
+              },
+              {
+                "label": "SEP · Intentionality §2",
+                "url": "https://plato.stanford.edu/entries/intentionality/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "brentano:work:psychology:sec:consciousness-unity",
+          "kind": "chapter",
+          "name": "卷二第 2–4 章·驳无意识心理、次级意识与意识统一体",
+          "title": "《从经验立场看心理学》卷二第 2–4 章·驳无意识心理、次级意识与意识统一体",
+          "location": "卷二第 2 章《论内意识》、第 3–4 章《意识的统一》（Meiner I:141–249 / Routledge:101–176）",
+          "text": "既然一切心理现象皆为意识现象，是否存在“无意识的心理行为”？布伦塔诺逐一反驳哈特曼等人的无意识假说，论证所谓无意识效应要么可归结为尚未触发意识的物理生理条件，要么只是微弱或遗忘的意识，断言**不存在无意识的心理行为**。但这立刻带来无穷倒退疑难：若听见声音的行为必被意识到，岂不还需第二个行为去意识“听”？布伦塔诺以经典的**初级对象与次级对象**结构破局：听见声音这同一个心理行为，一方面以声音为**初级对象**（primäres Objekt），另一方面同时附带地以自身为**次级对象**（sekundäres Objekt）——无需叠加第二层反思，每一次意识都自带自反觉知；且同一主体同时体验到的听、看、思并不分裂为多束孤立流，而是归属于同一个真实的**意识统一体**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/consciousness-intentionality/",
+          "readingNote": {
+            "title": "精读要点：从布伦塔诺“次级意识”看自我意识理论，以及他与学生弗洛伊德的正面分歧",
+            "summary": "布伦塔诺以“同一行为兼含初/次双对象”化解自我意识的无穷倒退，既启迪萨特“前反思我思”与当代自反意识理论，也划出了他与弗洛伊德无意识论的根本裂痕。",
+            "location": "Book II, Ch. 2 §§7–12 & Ch. 4（Routledge:121–137, 155–176）",
+            "closeReading": "本章在心灵哲学史上有两重不容错过的对话坐标：1）**破解无穷倒退的“一行为双对象”模型**：若主张意识靠更高一阶的监视心智状态（HOT 理论）赋予意识性，就会面临高阶状态自身如何有意识的倒退；布伦塔诺则直接继承亚里士多德《灵魂论》卷三第 2 章，主张“听声”与“觉知自己在听声”在实存上只是同一个不可分割的心理行为，区别仅在于概念指向（指向声音为初级、附带指向自身为次级）；2）**与弗洛伊德的思想张力**：青年弗洛伊德曾在维也纳连续五个学期选修布伦塔诺的课并在信中盛赞其才华，但精神分析立身之本恰恰是“被压抑的动力无意识”——布伦塔诺在此彻底否认无意识心理活动，恰恰反衬出弗洛伊德从意识心理学跃入深层无意识心理学的激进跨度。",
+            "sources": [
+              {
+                "label": "SEP · Franz Brentano §3.3",
+                "url": "https://plato.stanford.edu/entries/brentano/"
+              },
+              {
+                "label": "SEP · Consciousness and Intentionality",
+                "url": "https://plato.stanford.edu/entries/consciousness-intentionality/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "brentano:work:psychology:sec:three-classes-judgment",
+          "kind": "chapter",
+          "name": "卷二第 5–7 章·表象、判断与爱恨三分及存在判断论",
+          "title": "《从经验立场看心理学》卷二第 5–7 章·表象、判断与爱恨三分及存在判断论",
+          "location": "卷二第 5–7 章《心理现象基本分类》（Meiner II:1–123 / Routledge:177–259）",
+          "text": "布伦塔诺摒弃自康德以来占统治地位的“认识—情感—意志”三分法，改按意识指向对象的根本方式，将全部心理活动重划为三大基本类：**表象**（Vorstellungen，单纯使对象显现于心中，不含肯定或否定，构成一切意识的基础）、**判断**（Urteile，对所表象的对象予以承认或拒绝）与**爱恨现象**（Phänomene der Liebe und des Hasses，即涵盖情感与意志的兴趣/偏好领域）。这一重组带来颠覆传统的**存在判断论**：判断绝非把两个概念用系词拼合起来（“S 是 P”），而是对单一对象作出肯定或否定的存在裁决（如“有上帝”“没有方圆”）；甚至全称命题“凡人皆有死”在逻辑深层也等价于否定存在判断“不存在不死之人”。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/brentano-judgement/",
+          "readingNote": {
+            "title": "精读要点：为什么布伦塔诺把“情感”与“意志”合并，却把“表象”与“判断”劈开？",
+            "summary": "这一改写看似违背直觉，却基于极其严密的意向结构对称性：表象没有正反对立，而判断（肯/否）与爱恨（爱/恨）皆自带二元规范对立。",
+            "location": "Book II, Ch. 6–7 & Ch. 8（Meiner II:38–123 / Routledge:198–259）",
+            "closeReading": "理解布伦塔诺三分类的革命性，可紧扣两处关键突破：1）**拆解传统逻辑的主谓判断观**：亚里士多德以来逻辑学家大多把判断看作两个表象的联结，可布伦塔诺敏锐发问：当我说“天在下雨”或“上帝存在”时，哪里有两个独立概念在联结？把单纯表象一匹飞马与判断“飞马存在”混为一谈，正是本体论证明等诸多谬误的根源——判断不是加添一个叫“存在”的谓词，而是采取“承认/拒斥”的独特意向姿态；由此他提出一套精简的一元存在逻辑，把全部四类直言命题改写为存在命题，竟与弗雷格几乎同时挑战了传统主谓逻辑；2）**合并情感与意志**：悲伤、渴望、希望、决心直至意愿之间存在着连续无断层的渐变光谱，共同特征是“喜爱或厌恶地指向对象”，这为他日后在伦理学中把一切价值统一于“恰当的爱与恨”铺平了道路。",
+            "sources": [
+              {
+                "label": "SEP · Brentano's Theory of Judgement §§1–3",
+                "url": "https://plato.stanford.edu/entries/brentano-judgement/"
+              },
+              {
+                "label": "SEP · Franz Brentano §4",
+                "url": "https://plato.stanford.edu/entries/brentano/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "brentano:work:origin-right-wrong",
+      "title": "论道德认识的起源",
+      "aliases": [
+        "Vom Ursprung sittlicher Erkenntnis",
+        "道德认识的起源"
+      ],
+      "year": "1889",
+      "maturity": "deep",
+      "description": "布伦塔诺最具影响力的伦理学名篇，原为 1889 年向维也纳法学会发表的演讲《论自然制裁》（后附详尽学术注释出版）。他借描述心理学的判断—爱恨类比，提出“善即配得上被恰当地爱之物”，开启 20 世纪客观价值论（Axiology）与“恰当态度价值分析”（fitting-attitude analysis）传统，令 G. E. 摩尔盛赞其优于历史上绝大多数伦理学说。",
+      "attribution": "1889 年维也纳法学会演讲及作者自注；后由奥斯卡·克劳斯增补遗稿注释再版（1921）",
+      "edition": "正文 §§1–38 及长篇学术注释；Meiner PhB 55；英译 Chisholm & Schneewind (Routledge 1969)",
+      "source": "https://plato.stanford.edu/entries/brentano/",
+      "catalog": "https://plato.stanford.edu/entries/brentano/",
+      "readingNote": {
+        "title": "全书导读：如何既拒绝主观相对主义，又不退回康德抽象形式命令？",
+        "summary": "布伦塔诺把伦理学核心从“外在服从法则”移回“内在明证的爱恨与偏好体验”，成为现代价值哲学与“恰当态度分析”的开山之作。",
+        "location": "Vom Ursprung sittlicher Erkenntnis, §§1–38 及注释（1889）",
+        "closeReading": "全书虽源自一场法学界演讲，论证密度却极高，按三步层层推进：1）首先批驳“道德即法律命令或社会契约”的实证法化约，指出外在强制绝非“自然制裁”（natürliche Sanktion），真正约束良知的必须是内在正当的实践善；2）接着援引《心理学》的三大心理分类，建立“明证判断→真理”与“恰当之爱→善”的平行结构，阐明我们对知识、喜悦、正义之爱何以自带不可怀疑的恰当明证；3）最后进入现实道德抉择最棘手的“择优（Vorziehen）”领域，提出若干客观偏好法则，并对康德定言命令的空洞性与功利主义的狭隘享乐观展开尖锐批评。",
+        "sources": [
+          {
+            "label": "SEP · Franz Brentano §5 (Ethics)",
+            "url": "https://plato.stanford.edu/entries/brentano/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "brentano:work:origin-right-wrong:sec:natural-sanction",
+          "kind": "chapter",
+          "name": "导论与 §§1–18·自然制裁之问与实践善的规范基础",
+          "title": "《论道德认识的起源》导论与 §§1–18·自然制裁之问与实践善的规范基础",
+          "location": "§§1–18（Meiner PhB 55 / Routledge 1969:3–17）",
+          "text": "面对法学家“是否存在独立于人为成文法之外的自然法与自然道德制裁”的质询，布伦塔诺拒绝简单回到中世纪自然法神学或纯靠奖惩威慑的外在制裁。他指出，法律与道德命令之所以具有真正约束力，并非出于立法者权威或社会多数的武断意志，而是因为其中存在着**自身即善的终极实践目的**。若要判定何种行为合乎自然道德规范，伦理学不能仅停留在收集习俗的历史比较或演绎空泛公理，而必须深入人的意识结构，追问“善”与“更好”这些根本价值概念究竟源自何种心理体验。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/brentano/",
+          "readingNote": {
+            "title": "精读要点：从法哲学“自然法”追问转向描述心理学的价值起源考察",
+            "summary": "布伦塔诺以伦理认识论的“起源”为切口，拆除了自然法与实证主义之间非此即彼的僵局。",
+            "location": "§§1–18（含关于自然法与实在法之分的开篇论证）",
+            "closeReading": "细读开篇部分须注意“起源（Ursprung）”一词在布伦塔诺这里的严格含义：1）它不是达尔文进化史或社会学意义上的“道德风俗怎样从原始部落演变而来”（那是发生学问题），而是**概念与明证的描述心理学来源**——就像我们若从未在明证判断中体验过真与假，就根本无法理解“真理”一词的意义一样，若从未体验过某种带有内在正当性的情感评价，我们也永远无法形成“善”的概念；2）由此他顺理成章地将法学问题转化为伦理价值论的奠基问题：唯有确立独立于主观喜好的“内在善”，公正法律与道德义务才能站稳脚跟。",
+            "sources": [
+              {
+                "label": "SEP · Franz Brentano §5",
+                "url": "https://plato.stanford.edu/entries/brentano/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "brentano:work:origin-right-wrong:sec:correct-love-hate",
+          "kind": "chapter",
+          "name": "§§19–27·“恰当的爱与恨”作为伦理明证的类比源泉",
+          "title": "《论道德认识的起源》§§19–27·“恰当的爱与恨”作为伦理明证的类比源泉",
+          "location": "§§19–27（Meiner PhB 55 / Routledge 1969:17–24）",
+          "text": "在心理现象三大类中，表象无所谓对错，判断却分真假，爱恨则分**恰当与否**（als richtig charakterisiert）。布伦塔诺由此提出全书核心定义：**我们称某物为善，是指对它的爱是恰当的；凡可以恰当地去爱、值得去爱之物，即是真正意义上的善**。正如人在面对盲目偏见与明证判断（例如“2+2=4”或内知觉自明）时能直接分辨何者带有理智明证一样，在情感领域里，我们也区分出于本能冲动的“盲目之爱”（如嗜好雪茄）与自身显现为**明证恰当之爱**（如爱护真知、喜悦清明洞见、憎恶无端痛苦与谬误）。由此，伦理客观性既无需虚构柏拉图式独立价值实体，又不沦为个人口味的相对主义。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/brentano/",
+          "readingNote": {
+            "title": "精读要点：当代“恰当态度分析”（Fitting-Attitude Account）的百年源头",
+            "summary": "布伦塔诺不把“善”当成物体的神秘自然属性，也不把道德还原成无根的个人偏好，而是用“恰当之爱”的规范明证打通认识论与价值论。",
+            "location": "§§21–27（善与恰当之爱的界定及盲目情感 vs 明证情感）",
+            "closeReading": "这一核心论断在 20 世纪元伦理学中回响极深：1）**与休谟情绪论的根本差别**：休谟认为道德赞许只是人性碰巧具有的同情感觉，无所谓真假对错；布伦塔诺却指出，“恰当的爱”受类似逻辑矛盾律的规范法则约束——同一对象不可能同时既被恰当地爱又被恰当地恨，且“爱认识、恨谬误”的恰当性具有普遍先验明证，对任何理性存在者皆有效；2）**与当代元伦理学的接轨**：当今价值哲学界极热的“恰当态度理论”（FA 理论，如 Scanlon 的“给出理由分析”）明确追溯到布伦塔诺此节；但批评者也常追问著名的“错误理由难题”（若恶魔威胁不爱泥巴就杀你，爱泥巴虽划算却不使泥巴变善），这恰恰凸显布伦塔诺强调“内在恰当性”而非外在功利诱因的用心。",
+            "sources": [
+              {
+                "label": "SEP · Franz Brentano §5",
+                "url": "https://plato.stanford.edu/entries/brentano/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "brentano:work:origin-right-wrong:sec:preferability-good",
+          "kind": "chapter",
+          "name": "§§28–38 及附注·优劣偏好法则、客观价值序位与批康德",
+          "title": "《论道德认识的起源》§§28–38 及附注·优劣偏好法则、客观价值序位与批康德",
+          "location": "§§28–38 及注释 27–33（Meiner PhB 55 / Routledge 1969:24–38）",
+          "text": "伦理生活很少只在纯善与纯恶之间二选一，绝大多数实践难题都要求在多个善之间权衡**何者更佳**（das Bessere）。布伦塔诺据此把“恰当的偏好”（richtiges Vorziehen）提升为与爱恨同等基础的明证源泉，并列举了数条自明的优先原则：善之存在优于其不存在，善之叠加（量或时长增加）优于单一之善，纯粹的善优于掺杂恶的善，善与善的有机整体优于孤立局部。在文末与注释中，他进而批评康德的**定言命令**仅凭无矛盾形式检验无法推出实质义务（甚至可能为荒谬准则放行），主张最高实践律令应当表述为：**在力所能及的范围内，选择并促成所有可及之善中最大、最优的善**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/brentano/",
+          "readingNote": {
+            "title": "精读要点：从布伦塔诺偏好法则到舍勒现象学价值伦理与摩尔《伦理学原理》",
+            "summary": "布伦塔诺不仅区分善恶，更试图建构严谨的“更佳”逻辑，在义务论与后果论之间开辟了以“内在价值与有机整体”为核的新路线。",
+            "location": "§§28–38（优劣偏好法则与对康德定言命令的批判）",
+            "closeReading": "精读收尾段落须抓住两条历史伏笔：1）**对康德形式主义的精准击打**：布伦塔诺在附注中举了一个著名反例——“绝不收受贿赂”固然可普遍化，可如果某人立下“绝不接受任何善意礼物”甚至“绝不帮助贫困者”的准则，单靠逻辑无矛盾性很难像康德所言那样彻底封堵，除非暗中已经引入了对诸种实质善（知识、友爱、免于痛苦）的价值评估；2）**“有机统一体”（organic unities）与价值叠加的复杂性**：布伦塔诺同时提醒，某些场合价值并不能机械加减（例如幸灾乐祸的快乐非但不是善反而加倍可憎），这一洞见不仅被 G. E. 摩尔在《伦理学原理》序言与正文热烈吸收，也直接孕育了胡塞尔早期形式价值论与舍勒的实质价值伦理学。",
+            "sources": [
+              {
+                "label": "SEP · Franz Brentano §5",
+                "url": "https://plato.stanford.edu/entries/brentano/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "brentano:work:descriptive-psychology",
+      "title": "描述心理学",
+      "aliases": [
+        "Deskriptive Psychologie",
+        "描述的心理学"
+      ],
+      "year": "1887–1891/1982",
+      "maturity": "deep",
+      "description": "布伦塔诺 1887–1891 年在维也纳大学多次讲授的描述心理学课程讲义合集，身后由奇泽姆与鲍姆加特纳整理出版。该讲义系统阐明“心理志”（Psychognosie）作为严格先验本质科学的方法论，精细拆解意识的“可分离部分”与“仅可区分部分”，为胡塞尔《逻辑研究》第三研究（部分与整体理论）及现象学本质直观提供直接蓝本。",
+      "attribution": "1887–1891 年维也纳大学讲义遗稿；1982 年由 Roderick M. Chisholm 与 Wilhelm Baumgartner 编校出版",
+      "edition": "两部分及附录；Meiner PhB 349 (1982)；英译 Benito Müller (Routledge 1995)",
+      "source": "https://plato.stanford.edu/entries/brentano/",
+      "catalog": "https://plato.stanford.edu/entries/brentano/",
+      "readingNote": {
+        "title": "全书导读：描述心理学如何把“部分与整体”分析变成现象学的精密手术刀？",
+        "summary": "这部讲义是连接 1874 年《心理学》与胡塞尔现象学的隐秘桥梁，首次全面系统地将“心理志”同生理因果的“发生心理学”彻底脱钩。",
+        "location": "Deskriptive Psychologie, Parts I–II（Meiner PhB 349 / Routledge 1995）",
+        "closeReading": "1874 年版《心理学》尚把经验规律与概念分析混在一起，直到 1880 年代末这组维也纳讲义中，布伦塔诺才清晰立起**描述心理学（心理志）vs 发生心理学**的双轨学科结构：前者像数学几何一样追求无例外的精确本质法则，旨在枚举人类意识的基本构成要素及其必然联结方式；后者则依赖解剖学、神经生理学与经验归纳，探寻心理状态何以在时间中产生与消失。正是这种对“意识的纯粹先验解剖”以及“可分离部分 vs 仅可区分部分”的细腻分梳，直接喂养了胡塞尔《逻辑研究》第三研究关于独立部分与非独立部分（契机）的奠基分析。",
+        "sources": [
+          {
+            "label": "SEP · Franz Brentano §2.1 & §3",
+            "url": "https://plato.stanford.edu/entries/brentano/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "brentano:work:descriptive-psychology:sec:psychognosy-genetic",
+          "kind": "chapter",
+          "name": "第一部分·心理志（描述心理学）与发生心理学的严格二分",
+          "title": "《描述心理学》第一部分·心理志（描述心理学）与发生心理学的严格二分",
+          "location": "第一部分《心理志的任务与方法》（Meiner PhB 349:1–9 / Routledge 1995:3–12）",
+          "text": "布伦塔诺开宗明义将心理学劈为两门性质迥异的学科：**心理志（Psychognosie / 描述心理学）**与**发生心理学（genetische Psychologie）**。发生心理学探求心理现象依附于大脑与神经过程的物理化学因果规律，因此是一门带有例外和经验近似性的不精确科学；心理志则抛开生理成因，专门解剖人类意识的全部基本要素及其结合法则，如同化学绘制元素周期表、几何学揭示空间必然结构一样，是一门**精确的本质科学**。而且心理志在逻辑上居于优先地位：若连意识本身包含哪些要素、彼此如何依存都尚未弄清，发生心理学就根本无从寻找其因果条件。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/brentano/",
+          "readingNote": {
+            "title": "精读要点：一门“不靠实验室仪器却比生理心理学更精确”的意识科学如何可能？",
+            "summary": "布伦塔诺把描述心理学比作“纯粹数学”，将之确立为哲学（逻辑学、伦理学、美学）共同的底层基础科学。",
+            "location": "Part I, Sections 1–2（Psychognosy vs. Genetic Psychology）",
+            "closeReading": "读懂这一二分就能明白胡塞尔早期为何称现象学为“描述心理学”，后来又为何与心理主义决裂：1）**精确性的来源**：布伦塔诺指出，虽然感官物理测量总有误差，但我们通过内知觉直接把握“一切判断都以表象为基础”“任何色彩体验都必然带有空间延展”这类意识结构关联时，所获法则像“三角形内角和为两直角”一样不含经验例外；2）**与胡塞尔的分岔**：布伦塔诺仍视心理志为逻辑学与伦理学的基础，胡塞尔在《逻辑研究》第一卷反心理主义论证中则进一步将纯粹逻辑观念从任何实在心理行为中抽离出来，把布伦塔诺的“心理志”改造为“先验现象学”。",
+            "sources": [
+              {
+                "label": "SEP · Franz Brentano §2.1",
+                "url": "https://plato.stanford.edu/entries/brentano/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "brentano:work:descriptive-psychology:sec:parts-consciousness",
+          "kind": "chapter",
+          "name": "第二部分·意识的可分离部分与仅可区分部分",
+          "title": "《描述心理学》第二部分·意识的可分离部分与仅可区分部分",
+          "location": "第二部分《心理志的要素分析》（Meiner PhB 349:10–27 / Routledge 1995:13–30）",
+          "text": "为了精准剖析“意识统一体”内部并非铁板一块的复杂层次，布伦塔诺提出影响深远的分体论（mereology）区分：**可分离部分**（ablösbare Teile）与**仅可区分部分**（distinktionelle Teile）。当一个人同时看见颜色又听见声音时，看与听可以彼此脱离而单独存在，属于相互可分离部分；又如“判断”单方面依赖于底层的“表象”（表象可脱离判断存在，判断却绝不能脱离表象），属于单向可分离关系。相反，一个声音的音高与响度、一个心理行为的初级指向与伴随的次级自我觉知、乃至持续意识流里的连续瞬间，虽然可被理智清晰分辨，在实存上却绝不可能剥离独存——它们正是意识中相互渗透的**仅可区分部分**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/brentano/",
+          "readingNote": {
+            "title": "精读要点：从布伦塔诺的“单向可分离”直通胡塞尔的“奠基”（Fundierung）理论",
+            "summary": "布伦塔诺用精密的分体学工具打破了英国经验论“原子观念机械拼接”的旧心灵图景，揭示意识是一个多层次相互依存的有机整体。",
+            "location": "Part II（Separable Parts vs. Distinctional Parts）",
+            "closeReading": "此处展示了布伦塔诺分析哲学的惊人功力，可重点留意两项理论成果：1）**单向依存揭示心理层级**：既然“表象”可独立于“判断”和“爱恨”存在，而后者离开表象便无法成立，布伦塔诺就用严格的本体论依存关系证明了“表象是一切心理行为的共同地基”，这直接化身为胡塞尔《逻辑研究》第三研究中大名鼎鼎的**奠基关系（Fundierung）**；2）**四类仅可区分部分**：布伦塔诺进一步细分出互相渗透部分（如同一行为中的判断与内知觉）、逻辑部分（属与种的关系）、意向相关对（听的行为与被听的声音）以及修正性部分，为 20 世纪形式本体论（Formal Ontology）树立了典范。",
+            "sources": [
+              {
+                "label": "SEP · Franz Brentano §3.4",
+                "url": "https://plato.stanford.edu/entries/brentano/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "brentano:work:manifold-being",
+      "title": "论亚里士多德所说的存在的多重意义",
+      "aliases": [
+        "Von der mannigfachen Bedeutung des Seienden nach Aristoteles"
+      ],
+      "year": "1862",
       "maturity": "guided",
-      "description": "现代心灵哲学与现象学的奠基名著，重新发掘意向性概念并构建严谨的描述心理学框架。",
-      "readingNote": null,
+      "description": "布伦塔诺 24 岁完成的博士论文，系统考辨亚里士多德《形而上学》中“存在”的四重含义——偶性存在、作为真的存在、潜能与现实、以及范畴表中的实体与偶性——并尝试论证十范畴体系源自存在对实体的类比统一。1907 年青年海德格尔获赠此书，从此踏上追问“引导这一切多重意义的统一存在含义究竟是什么”的哲学之路。",
+      "edition": "1862 年弗莱堡初版；英译 Rolf George (University of California Press 1975)",
+      "source": "https://plato.stanford.edu/entries/brentano/",
+      "catalog": "https://plato.stanford.edu/entries/brentano/",
+      "readingNote": {
+        "title": "版本与历史地位导读：点亮青年海德格尔“存在之问”的亚里士多德考据名著",
+        "summary": "此书既奠定了布伦塔诺深厚的亚里士多德学养，又在半个世纪后通过海德格尔间接改写了 20 世纪欧陆存在论的走向。",
+        "location": "Von der mannigfachen Bedeutung des Seienden nach Aristoteles（1862），导论与第 1–5 章",
+        "closeReading": "青年布伦塔诺以精湛的希腊文考据，反驳了康德以来指责亚里士多德十范畴表“缺乏统一推导原则、纯属胡乱拼凑”的通行成见，力图证明所有非实体范畴都围绕核心实体（ousia）按“类比统一（pros hen）”井然有序地展开。海德格尔晚年在《我的现象学之路》中深情回忆：正是这本 1862 年的博士论文，让他在中学时代首次直面“如果存在以多种方式被说出，那么支配这一切的基本存在意义究竟是什么”的震颤，由此开启《存在与时间》的基础存在论筹划。",
+        "sources": [
+          {
+            "label": "SEP · Franz Brentano §1 & §6",
+            "url": "https://plato.stanford.edu/entries/brentano/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "brentano:work:reism-categories",
+      "title": "范畴论",
+      "aliases": [
+        "Kategorienlehre",
+        "实在物论与范畴讲稿"
+      ],
+      "year": "1907–1917/1933",
+      "maturity": "guided",
+      "description": "布伦塔诺晚年双目失明后口述的本体论遗稿汇编，由阿尔弗雷德·卡斯蒂尔整理出版。全书集中展现布伦塔诺 1904 年后彻底的“实在物论”（Reism）转向：坚决否认共相、抽象性质、事态、非存在对象或独立“意向内容”的实在性，主张一切真言说最终都只能指涉具体个别的事物（实体及承载于实体的实在偶性整体）。",
+      "attribution": "晚期口述遗稿，1933 年由 Alfred Kastil 编校出版",
+      "edition": "Meiner PhB 203 (1933)；英译 Chisholm & Guterman (Nijhoff 1981)",
+      "source": "https://plato.stanford.edu/entries/brentano/",
+      "catalog": "https://plato.stanford.edu/entries/brentano/",
+      "readingNote": {
+        "title": "版本与晚期转向导读：为何晚年布伦塔诺亲手清算了自己早年“非实在对象”的语言？",
+        "summary": "实在物论（Reism）是一场极度吝啬的奥卡姆式本体论革命：世界上唯有具体个别事物（物与思考中的心灵），所谓“红性”“圆方”或“某事之存在”统统只是语法简称。",
+        "location": "Kategorienlehre（1933），第一至三部分",
+        "closeReading": "进入 20 世纪初，布伦塔诺痛感昔日弟子（迈农的“对象论”、胡塞尔的“观念对象”与早期马蒂的“事态”）把早期《心理学》里的意向内容本体化成了林林总总的幽灵实体。他在《范畴论》中痛下手术刀：凡思考必然思考某个**实在物（Reales / Ding）**；当我们说“缺乏光亮”或“正义存在”时，表面上像是谈论抽象实体，其实只是一种语境便捷表达（synsemantisch），必须还原为关于具体事物或正在恰当判断/爱恨的具体思考者的陈述。这一转向深刻影响了波兰利沃夫—华沙学派（尤其是科塔尔宾斯基的唯物实在物论）。",
+        "sources": [
+          {
+            "label": "SEP · Franz Brentano §6 (Ontology and Reism)",
+            "url": "https://plato.stanford.edu/entries/brentano/"
+          }
+        ]
+      },
       "sections": []
     }
   ]

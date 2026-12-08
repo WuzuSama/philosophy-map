@@ -11,54 +11,472 @@
   "dates": "1469–1536",
   "era": "renaissance",
   "domain": "ethics",
-  "maturity": "catalog",
-  "summary": "欧洲北方文艺复兴人文主义的领袖。伊拉斯谟以敏锐讽刺揭露教会腐败与经院迂腐，回归古典与圣经原典校勘，并在宗教改革撕裂欧洲之际与马丁·路德展开自由意志论战，坚持温和教化与和平宽容。",
+  "maturity": "deep",
+  "summary": "欧洲北方文艺复兴人文主义的精神领袖，被誉为“人文主义之王”。伊拉斯谟高举“回到原典”（ad fontes）旗帜，以严谨的希腊文《新约》与教父校勘动摇经院神学独断，借《愚人颂》的反讽机锋揭露教会腐败与世俗虚荣，在《基督教君主教育》中正面构筑反战仁政蓝图，并在宗教改革撕裂欧洲的紧要关头，于《论自由意志》中援引怀疑论审慎与马丁·路德交锋，至死坚守内在仁爱、温和教化与和平宽容的“基督哲学”。",
+  "scopeNote": "生年学界在 1466–1469 年间有所考辨（传统多系 1466/1469 年）。早年在代芬特尔受“共同生活兄弟会”敬虔教育并入奥古斯丁修会，后获教皇特许脱离修院生活，游学巴黎、英格兰、意大利、鲁汶与巴塞尔。1500 年初刊《格言集》（Adagia）声名鹊起，1503 年撰《基督精兵手册》奠定“基督哲学”（philosophia Christi）纲领；1511 年巴黎首刊献予托马斯·莫尔的《愚人颂》（1515 年附利斯特留斯详注再版）；1516 年于巴塞尔刊行欧洲首部印本希腊文《新约》附新拉丁译注（Novum Instrumentum），同年撰成《基督教君主教育》，翌年发表《和平的诉冤》。1517 年路德宗教改革爆发后，伊拉斯谟拒绝盲从两极狂热，1524 年以《论自由意志》正式回应路德的“被奴役意志说”，并在路德 1525 年猛烈反击后于 1526–1527 年再撰两卷《盾牌辩护》（Hyperaspistes）申明立场，最终客逝于巴塞尔。",
   "source": "https://plato.stanford.edu/entries/erasmus/",
+  "additionalSources": [
+    {
+      "label": "IEP · Desiderius Erasmus",
+      "url": "https://iep.utm.edu/erasmus/"
+    },
+    {
+      "label": "SEP · Skepticism",
+      "url": "https://plato.stanford.edu/entries/skepticism/"
+    },
+    {
+      "label": "Project Gutenberg · The Praise of Folly",
+      "url": "https://www.gutenberg.org/ebooks/9371"
+    }
+  ],
+  "corpus": {
+    "note": "拉丁文传统全集以 Jean Leclerc（Clericus）莱顿十卷本 Opera Omnia（1703–1706，简称 LB）为基准，现代权威历史批判版为阿姆斯特丹皇家科学院主持编纂的 Opera Omnia Desiderii Erasmi Roterodami（1969 年起陆续刊行，简称 ASD）：《愚人颂》收于 ASD IV-3、《基督教君主教育》收于 ASD IV-1、《基督精兵手册》收于 ASD V-1、《论自由意志》拉丁本仍通用 LB IX 1215–1248。现代英译最权威标准为多伦多大学出版社多卷本 Collected Works of Erasmus（简称 CWE：《愚人颂》与《基督教君主教育》入 CWE 27，《基督精兵手册》入 CWE 66，《论自由意志》入 CWE 76）；中文通行许崇信、李晖、赵林等译介。",
+    "references": [
+      {
+        "label": "SEP · Desiderius Erasmus 主条目",
+        "url": "https://plato.stanford.edu/entries/erasmus/"
+      },
+      {
+        "label": "IEP · Desiderius Erasmus",
+        "url": "https://iep.utm.edu/erasmus/"
+      },
+      {
+        "label": "Project Gutenberg · The Praise of Folly（英译全文）",
+        "url": "https://www.gutenberg.org/ebooks/9371"
+      }
+    ]
+  },
   "keywords": [
-    "愚人颂",
+    "基督哲学",
+    "锡勒努斯反转",
     "自由意志",
-    "和平与宽容"
+    "怀疑论审慎",
+    "文本校勘",
+    "和平主义"
+  ],
+  "featuredWorkTitles": [
+    "愚人颂",
+    "论自由意志",
+    "基督教君主教育"
   ],
   "themes": [
     {
+      "id": "erasmus:theme:philosophy-of-christ",
+      "title": "回归原典与内在“基督哲学”",
+      "guide": "伊拉斯谟拒绝将基督教窄化为经院逻辑诡辩或机械的外在苦修仪轨，倡导“回到原典”（ad fontes），以人文主义语文学重新校勘希腊文《新约》与早期教父文献。他称之为“基督哲学”（philosophia Christi）的理想，本质上是将古典修养与纯朴的福音仁爱熔于一炉，使信仰重归内心转化与日常德行，而非僧侣垄断的晦涩教条。",
+      "workIds": [
+        "erasmus:work:enchiridion",
+        "erasmus:work:praise-of-folly"
+      ]
+    },
+    {
       "id": "erasmus:theme:folly-satire",
-      "title": "讽刺批判与教会革新",
-      "guide": "借“愚蠢女神”自颂反讽经院神学家、贪婪僧侣与好战君王，主张宗教核心不在繁琐仪轨，而在朴素的内在仁爱与基督哲学。",
+      "title": "反讽修辞、锡勒努斯反转与教会批判",
+      "guide": "借古希腊“愚蠢女神”自颂的悖论体裁，伊拉斯谟以幽默与多声部反讽剖析人类社会的一切虚荣与伪善：从自恋的文法家、沉溺繁琐名相的经院神学家、兜售赎罪券的贪婪僧侣，直到穷兵黩武的君王与披甲上阵的教皇。借助“阿尔西比亚德斯的锡勒努斯像”意象，他反转世俗表象与精神实质，最终引向保罗式的“神圣愚蠢”。",
       "workIds": [
         "erasmus:work:praise-of-folly"
       ]
     },
     {
       "id": "erasmus:theme:free-will",
-      "title": "自由意志与人文教化",
-      "guide": "针对路德的“被奴役意志说”，援引怀疑论审慎态度捍卫人类在道德选择与合作向善中仍保留自由意志空间。",
+      "title": "自由意志、怀疑论审慎与解经边界",
+      "guide": "在宗教改革分裂基督教世界之际，伊拉斯谟于《论自由意志》中正面回应马丁·路德的“被奴役意志说”。他自觉援引古典学院怀疑论的审慎态度，主张在《圣经》本身晦暗不明的奥秘处切忌独断妄断；人在得救上虽根本仰赖神恩，仍须保留回应或拒绝恩典的微小自由选择空间，否则道德劝诫、悔改责任与上帝公义都将随之坍塌。",
       "workIds": [
         "erasmus:work:free-will"
       ]
+    },
+    {
+      "id": "erasmus:theme:peace-education",
+      "title": "基督教君主教育与普遍和平主义",
+      "guide": "与几乎同时成书的马基雅维利《君主论》构成鲜明双极，伊拉斯谟在《基督教君主教育》与《和平的诉冤》中系统批驳王朝扩张、宫廷奉承与所谓“正义战争”借口。他坚持世袭君主唯有通过人文与德性教育方能免于沦为暴君，国家正当性以谋求公共福祉、轻税良法与维系基督教世界普遍和平为唯一尺规。",
+      "workIds": [
+        "erasmus:work:education-christian-prince",
+        "erasmus:work:complaint-of-peace"
+      ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "erasmus:theme:philosophy-of-christ",
+      "to": "erasmus:theme:folly-satire",
+      "label": "反讽显影",
+      "note": "正因心中确立了重内在精神、轻外在仪轨的“基督哲学”标尺，《愚人颂》才得以用犀利反讽把沉溺于繁琐仪文与权力虚荣的经院和教会现状照得纤毫毕现。"
+    },
+    {
+      "from": "erasmus:theme:philosophy-of-christ",
+      "to": "erasmus:theme:peace-education",
+      "label": "公共实践",
+      "note": "内在仁爱与博雅教化不能止步于个人灵修，必须延伸为对世袭君主的心智塑形与对欧洲诸侯无休止混战的道德抗议。"
+    },
+    {
+      "from": "erasmus:theme:folly-satire",
+      "to": "erasmus:theme:free-will",
+      "label": "反独断延续",
+      "note": "《愚人颂》嘲讽经院学者自以为洞悉天机，《论自由意志》则以同样的反独断审慎转向路德，拒绝将奥秘难测的恩典神学强行压缩为非此即彼的必然律。"
+    },
+    {
+      "from": "erasmus:theme:free-will",
+      "to": "erasmus:theme:peace-education",
+      "label": "宽容底线",
+      "note": "在经文隐晦处悬置独断、区分核心信仰与次要争端（adiaphora），正是伊拉斯谟试图避免教派互相焚杀、守护欧洲和平与良心宽容的思想基石。"
+    }
+  ],
   "works": [
     {
       "id": "erasmus:work:praise-of-folly",
       "title": "愚人颂",
-      "aliases": [],
+      "aliases": [
+        "Moriae Encomium",
+        "Stultitiae Laus",
+        "愚神礼赞"
+      ],
       "year": "1511",
-      "maturity": "guided",
-      "description": "献给挚友托马斯·莫尔的拉丁讽刺杰作，以反话机锋剖析世俗虚荣、权力傲慢与宗教虚伪。",
+      "maturity": "deep",
+      "description": "西方讽刺文学与文艺复兴人文主义的不朽经典。全书构思于翻越阿尔卑斯山赴英途中、写就于挚友托马斯·莫尔宅邸，书名拉丁语 Moria 巧妙双关“愚蠢”与莫尔姓氏，借愚蠢女神的滑稽演说逐层剖开人性自欺、经院迂腐、教会堕落与基督教神圣颠倒的深层真理。",
+      "attribution": "1509 年秋在莫尔伦敦寓所草成，1511 年巴黎首刊，1514–1515 年大幅增补教会批判并附利斯特留斯注释于巴塞尔刊行",
+      "edition": "Moriae encomium id est Stultitiae laus（68 节）；标准拉丁本 ASD IV-3（C. H. Miller 校订）；英译 Betty Radice（CWE 27:77–153）",
+      "source": "https://www.gutenberg.org/ebooks/9371",
       "catalog": "https://plato.stanford.edu/entries/erasmus/",
-      "readingNote": null,
-      "sections": []
+      "readingNote": {
+        "title": "全书导读：如何穿过“愚蠢女神”的三层反讽面具读懂伊拉斯谟？",
+        "summary": "《愚人颂》绝非单一调性的滑稽戏，而是按古典修辞学精心设计的三段变奏——从温和自嘲的“自然愚蠢”，跃入冷峻辛辣的“社会腐败批判”，最终升华为反转世俗价值的“基督神圣愚蠢”。",
+        "location": "Moriae Encomium, Prefatory Letter to More & §§1–68（ASD IV-3 / CWE 27:83–153）",
+        "closeReading": "阅读《愚人颂》最易陷入的陷阱是把愚蠢女神的每句话都当成单纯反话或单纯正话。其实全书运用了高度流动的“反讽叠层”：1）在前半部（§§1–37），愚蠢女神的辩护带有半真半假的洞见——如果没有一点善意错觉与激情“愚昧”，冷冰冰的斯多葛式纯理性连婚姻、友谊与人生戏剧都维系不下去；2）进入中部（§§38–61），语调骤然转利，女神看似夸赞经院神学家、修道士、君王与教皇皆是她的忠实门徒，实则是伊拉斯谟借讽刺之刀直劈中世纪晚期最顽固的制度与思想积弊；3）终章（§§62–68）再度惊人反转，将柏拉图《斐德罗篇》的灵魂迷狂与圣保罗“世人眼中的愚拙在神眼中却是智慧”合流，完成对世俗价值尺度的彻底翻转。",
+        "sources": [
+          {
+            "label": "SEP · Desiderius Erasmus §§2–3",
+            "url": "https://plato.stanford.edu/entries/erasmus/"
+          },
+          {
+            "label": "IEP · Desiderius Erasmus",
+            "url": "https://iep.utm.edu/erasmus/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "erasmus:work:praise-of-folly:sec:natural-folly",
+          "kind": "chapter",
+          "name": "献辞与前半部·自然愚蠢、生命幻觉与锡勒努斯反转",
+          "title": "《愚人颂》献辞与前半部·自然愚蠢、生命幻觉与锡勒努斯反转",
+          "location": "致托马斯·莫尔献辞与第 1–37 节（ASD IV-3 / CWE 27:83–117）",
+          "text": "伊拉斯谟在献给莫尔的序信中说明，自己并非刻意恶毒诋毁某人，而是沿袭古典“悖论颂辞”（如卢奇安讽刺传统），借喜剧戏言点破严肃真理。开场后，身披弄臣衣帽的愚蠢女神登台自夸：从婴儿天真、恋爱盲目、友谊容忍彼此瑕疵到老来忘忧，人间一切生机与温情都仰赖她与随从“自爱”（Philautia）播撒的柔和错觉；反观斯多葛学派鼓吹的无情“哲人”，活脱脱是一尊令人生畏的石雕怪胎。第 29 节旋即祭出全书最具哲学深度的核心隐喻——**阿尔西比亚德斯的锡勒努斯像**（典出柏拉图《会饮篇》）：世间万物皆具表里双面，外表丑陋寒酸者内藏神圣宝藏，外表尊贵庄严者揭开木壳却往往污秽空虚；人生既是一出人人戴着面具演出的舞台剧，盲目撕下面具破坏幻象反倒未必是明智之举。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/erasmus/",
+          "readingNote": {
+            "title": "精读要点：“锡勒努斯反转”为何是伊拉斯谟全部人文主义思想的哲学钥匙？",
+            "summary": "通过剥离表象与实质的虚伪捆绑，伊拉斯谟既打击了僵硬的斯多葛道德傲慢，也为下半部戳穿华服权贵与神职伪装埋下了锋利的认识论伏笔。",
+            "location": "Moriae Encomium §§1–37（锡勒努斯隐喻见 §29，并参伊拉斯谟同名格言 Sileni Alcibiadis, Adagia III.iii.1）",
+            "closeReading": "精读前半部需体会两层深意：1）**对人类有限性的温厚理解**：愚蠢女神攻击冷酷的理性主义并非反智，而是揭示人类作为有血有肉的感性存在，无法单靠冷冰冰的几何推理活下去——真正的人文智慧懂得接纳人性的脆弱与情感润滑，这与托马斯·莫尔在《乌托邦》卷一倡导的“审时度势、融入眼前剧目”的*委婉哲学*（philosophia civilior）遥相呼应；2）**锡勒努斯（Silenus）的多义穿透力**：在后文及《格言集》长文《阿尔西比亚德斯的锡勒努斯》中，伊拉斯谟把苏格拉底、先知乃至谦卑受难的基督都比作“外拙内圣”的锡勒努斯像，而把身披紫袍却贪财好战的红衣主教和君主比作“外华内朽”的倒置锡勒努斯，赋予了反讽修辞极强的社会批判能量。",
+            "sources": [
+              {
+                "label": "SEP · Desiderius Erasmus §3",
+                "url": "https://plato.stanford.edu/entries/erasmus/"
+              },
+              {
+                "label": "Project Gutenberg · The Praise of Folly",
+                "url": "https://www.gutenberg.org/ebooks/9371"
+              }
+            ]
+          }
+        },
+        {
+          "id": "erasmus:work:praise-of-folly:sec:satire-scholastics-clergy",
+          "kind": "chapter",
+          "name": "中部·经院神学家、修道士与好战君王教皇群像",
+          "title": "《愚人颂》中部·经院神学家、修道士与好战君王教皇群像",
+          "location": "第 38–61 节（ASD IV-3 / CWE 27:118–143）",
+          "text": "自第 38 节起，嬉笑欢闹渐变为锋芒毕露的社会与宗教病理解剖。愚蠢女神逐一点名她最得意的追随者：沉溺于迷信圣物崇拜与花钱买赎罪券的愚民、炫耀虚荣的文法家与律师，继而在第 53–54 节集中火力痛斥**经院神学家**与**托钵修道士**——前者把简明救人的福音撕碎成“瞬间、关系、形式性、个体性”等蜘蛛网般的晦涩术语，争论上帝能否化身为南瓜或魔鬼，连使徒保罗复活也听不懂他们的行话；后者紧抓袍服颜色、腰带绳结和诵经次数等外在琐节，却将基督的谦卑仁爱抛诸脑后。紧接着第 55–59 节直指**世俗君王与罗马教皇**：君主耽于享乐阿谀而忘却公义牧民之责，身居圣彼得宝座的教皇（暗讽亲披战甲出征的尤利乌斯二世）竟将“彼得之剑”变为流血厮杀的世俗兵戈，把本该照料灵魂的教会变成追逐财富与霸权的世俗帝国。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/erasmus/",
+          "readingNote": {
+            "title": "精读要点：“伊拉斯谟下了蛋，路德把它孵出来”——中部批判为何引爆整个欧洲？",
+            "summary": "伊拉斯谟戳破的不是基督教信仰本身，而是垄断解释权、把活生生福音变成概念游戏和生财工具的中世纪体制外壳。",
+            "location": "Moriae Encomium §§53–59（经院术语批判 §53，修道士 §54，君王与教皇 §§55–59）",
+            "closeReading": "细读中部群像须注意三点历史坐标：1）**语文学对经院辩证法的宣战**：伊拉斯谟对经院神学家的嘲讽，呼应着他毕生推动的“回到原典”运动——当学者不再读希腊文《新约》原文与早期教父，而只靠拉丁译本碎片拼凑亚里士多德三段论时，神学便脱离了生命转化与伦理实践；2）**1514–1515 年的增补火力**：教皇尤利乌斯二世 1513 年去世后，伊拉斯谟在增订版中进一步加重了对好战教廷与修道士虚伪的批判，这也招致鲁汶和巴黎索邦神学院长期围攻；3）**与宗教改革的分岔点**：尽管新教改革家欢呼《愚人颂》替他们扫清了舆论障碍，但伊拉斯谟的本意始终是从内部以讽刺与教育唤醒教会悔改，而非打碎普世教会的统一——这一根本差异在十年后的自由意志论战中彻底摊牌。",
+            "sources": [
+              {
+                "label": "SEP · Desiderius Erasmus §§2–3",
+                "url": "https://plato.stanford.edu/entries/erasmus/"
+              },
+              {
+                "label": "IEP · Desiderius Erasmus",
+                "url": "https://iep.utm.edu/erasmus/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "erasmus:work:praise-of-folly:sec:christian-folly",
+          "kind": "chapter",
+          "name": "终章·基督徒的“神圣愚蠢”与柏拉图迷狂",
+          "title": "《愚人颂》终章·基督徒的“神圣愚蠢”与柏拉图迷狂",
+          "location": "第 62–68 节（ASD IV-3 / CWE 27:144–153）",
+          "text": "全书最后几节完成了一次石破天惊的语义升华。愚蠢女神收起嬉笑，引证《圣经》经文宣称：真正的基督教精神在精明算计的世人眼里恰恰是一种彻底的“愚蠢”。正如使徒保罗在《哥林多前书》中所言，**“上帝的愚拙总比人智慧”**，上帝特意拣选了世间愚拙、软弱、卑微之物，借“十字架的愚拙之道”拯救人类，而基督自己也甘愿骑着温顺的驴驹、如同孩童与羔羊般舍弃世俗荣华。女神继而援引柏拉图《斐德罗篇》关于“神圣迷狂”与洞穴比喻的教诲：当虔诚的灵魂摆脱肉身感官与世俗名利的束缚，沉醉于对永恒不可见之善的爱慕中时，他在沉溺洞穴影子的常人眼里便显得恍惚疯癫——而这种超越俗智的**“神圣愚蠢”**，恰恰是天堂永恒极乐的尘世预尝。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/erasmus/",
+          "readingNote": {
+            "title": "精读要点：从卢奇安式冷嘲到基督教柏拉图主义的终极跃升",
+            "summary": "终章证明《愚人颂》并非虚无主义犬儒笑话，它以保罗的“十字架愚拙”为高标，令前文对世俗精明与权力算计的批判获得了庄严的正面根基。",
+            "location": "Moriae Encomium §§62–68（引《哥林多前书》1:21–27 及柏拉图《斐德罗篇》《理想国》洞穴喻）",
+            "closeReading": "理解这一收尾可把握北方文艺复兴人文主义最独特的精神气质：1）**古典柏拉图主义与福音的融合**：伊拉斯谟毫不生硬地把柏拉图“灵魂出离感官洞穴、趋向不可见真理”与保罗“轻看肉体与世俗智慧、唯独爱慕属灵实相”织为一体，这正是《基督精兵手册》所确立的“从可见物升向不可见物”的内在灵修路径；2）**“愚蠢”一词的辩证反转**：全书开头“愚蠢”指人类维系世俗生活的自欺本能，中部指堕落体制的荒谬傲慢，末尾则翻转成彻底放下自我算计、无条件爱人的圣洁超越——同一词汇的三重变奏让整部演说结构浑然天成；3）**戏剧性收场**：女神最后倏然收住高论，一句“别指望我记住自己刚才讲了什么，我可恨透了记性好的听众，鼓掌、活下去、畅饮吧”，又轻巧退回喜剧面具，留给读者无穷回味。",
+            "sources": [
+              {
+                "label": "SEP · Desiderius Erasmus §3",
+                "url": "https://plato.stanford.edu/entries/erasmus/"
+              },
+              {
+                "label": "Project Gutenberg · The Praise of Folly",
+                "url": "https://www.gutenberg.org/ebooks/9371"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "erasmus:work:free-will",
       "title": "论自由意志",
-      "aliases": [],
+      "aliases": [
+        "De libero arbitrio diatribe sive collatio",
+        "自由意志讨论"
+      ],
       "year": "1524",
-      "maturity": "guided",
-      "description": "与路德正面交锋的人文主义辩论名篇，强调圣经文本的解释审慎与人类道德责任。",
+      "maturity": "deep",
+      "description": "宗教改革时代最具思想分量的神学—哲学交锋名篇。伊拉斯谟在罗马教廷与新教阵营双重施压下，避开次要教仪争议而直切马丁·路德思想核心——人的意志究竟在救恩中完全被奴役，还是仍保留回应恩典的自由选择能力，由此引发路德翌年以《论被奴役的意志》猛烈回击。",
+      "attribution": "1524 年 9 月于巴塞尔由约翰·弗罗本初版；针对马丁·路德 1520 年《驳教皇通谕断言》中第 36 条“自由意志纯属虚名”之说",
+      "edition": "De libero arbitrio diatribe sive collatio（导论、三主体部分及结语）；拉丁标准本 LB IX 1215–1248 / Johannes von Walter 校订本；英译 Peter Macardle & Clarence H. Miller（CWE 76:1–89）",
       "catalog": "https://plato.stanford.edu/entries/erasmus/",
-      "readingNote": null,
+      "readingNote": {
+        "title": "全书导读：为什么一场关于《圣经》注疏的辩论，会成为近代怀疑论与宽容思想的转折点？",
+        "summary": "伊拉斯谟与路德的对决远不止于神学教义分歧，它实质上是两种真理观的正面碰撞：人文主义审慎的“文本解释与和解之道”vs 宗教改革毫不妥协的“绝对确信与唯独恩典”。",
+        "location": "De libero arbitrio, Parts I–IV（LB IX 1215–1248 / CWE 76:5–89）",
+        "closeReading": "理解 1524–1525 年伊拉斯谟与路德之争，必须同时看到双方击中的痛点：1）路德后来亲自致谢伊拉斯谟没有拿赎罪券、炼狱等枝节纠缠自己，而是精准扼住了“咽喉”（自由意志与恩典）；2）伊拉斯谟在体裁上刻意命名为 *diatribe sive collatio*（审慎探讨与比对），拒绝以教皇判官口吻宣判异端，并公开宣告自己在经文晦暗处“乐于采取怀疑论者的态度”，这对 16 世纪后期蒙田与近代早期怀疑论复兴产生了深远催化；3）双方的深层张力至今仍在哲学生长：路德用彻底的无条件恩典保障了信徒灵魂的绝对安稳，伊拉斯谟则顽强守卫人类道德能动性、教育可塑力与文明教化的最后防线。",
+        "sources": [
+          {
+            "label": "SEP · Desiderius Erasmus §§4–5",
+            "url": "https://plato.stanford.edu/entries/erasmus/"
+          },
+          {
+            "label": "SEP · Skepticism",
+            "url": "https://plato.stanford.edu/entries/skepticism/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "erasmus:work:free-will:sec:skeptical-preface",
+          "kind": "chapter",
+          "name": "导论·学院怀疑论审慎与经文隐晦处的克制",
+          "title": "《论自由意志》导论·学院怀疑论审慎与经文隐晦处的克制",
+          "location": "导论（LB IX 1215–1220 / CWE 76:5–22）",
+          "text": "开篇即亮明全书的方法论底色：伊拉斯谟坦言自己天生厌恶武断断言，甚至宣称**“若非圣经与教会权威的明文定案，我乐于随时站在怀疑论者一边”**。他指出，《圣经》中关乎敬虔生活的善恶准则清澈明白，但在上帝预知、前定与人类自由如何并存这类深邃隐秘的“阿喀琉斯迷宫”里，上帝刻意留下晦暗地带以提醒人类谦卑，绝非让人把思辨猜想升级为逼死异己的铁律。既然连历代圣师与教父在自由意志问题上亦各有侧重，把“人毫无自由、万事出于绝对必然”这种极端论断抛给普通民众，只会助长宿命懒惰与道德放纵。面对路德宣称“圣经清晰无比、不须依赖教会传统”的立场，伊拉斯谟反诘：若圣经真如此明晰，为何千年以来如此多圣洁博学之士仍众说纷纭？因此，在隐晦处持守语文学审慎与谦逊克制，远比自诩独得圣灵启示的刚愎断言更合乎基督徒本分。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/erasmus/",
+          "readingNote": {
+            "title": "精读要点：从“厌恶断言”到路德名言“圣灵不是怀疑论者”",
+            "summary": "伊拉斯谟在此率先把古典怀疑论的“悬置判断”转化为宗教宽容与解经谦逊的武器，却也正因如此激起了路德最猛烈的神学反弹。",
+            "location": "De libero arbitrio, Preface（LB IX 1215C–1220B / CWE 76:5–22）",
+            "closeReading": "精读导论需把握两项认识论关键：1）**清晰教义与隐晦奥秘的二分（adiaphora 传统先声）**：伊拉斯谟并非对一切真理持相对主义怀疑，他对基督核心伦理戒律坚信不疑，怀疑论仅用于克制人类理智在形而上学神学迷宫中的僭越——正因为某些教义本身无法达成排他性确证，教会才应当容忍适度差异而非诉诸火刑与分裂；2）**认识论判准之争**：理查德·波普金（Richard Popkin）指出，伊拉斯谟反问路德“谁来裁定何种解经真正出于圣灵”无意间重新引爆了古代塞克斯图斯·恩披里柯的“判准难题”（problem of the criterion），促使路德在《论被奴役的意志》中怒斥“圣灵不是怀疑论者，拿掉断言就拿掉了基督教”，成为近代早期认识论危机的重要导火索。",
+            "sources": [
+              {
+                "label": "SEP · Desiderius Erasmus §5",
+                "url": "https://plato.stanford.edu/entries/erasmus/"
+              },
+              {
+                "label": "SEP · Skepticism",
+                "url": "https://plato.stanford.edu/entries/skepticism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "erasmus:work:free-will:sec:scriptural-evidence",
+          "kind": "chapter",
+          "name": "主体·新旧约中的选择呼召与恩典—意志协同",
+          "title": "《论自由意志》主体·新旧约中的选择呼召与恩典—意志协同",
+          "location": "第二、三部分（LB IX 1220–1242 / CWE 76:23–78）",
+          "text": "伊拉斯谟先给**自由意志**（liberum arbitrium）下了一个极为审慎克制的界定：**“人类意志能够将自身转向通往永恒救恩之物，或背离之的能力。”**紧接着他系统排比旧约与新约大量经文（如《申命记》“我将生死祸福陈明在你面前，你可以拣选生命”、《便西拉智训》及福音书中无数“若你愿意”“悔改吧”的呼召），论证圣经通篇将人视作能够回应诫命的道德主体。面对路德重点援引的“上帝使法老心硬”“窑匠与泥土”等看似否定自由的经文，伊拉斯谟借助早期教父奥利金的灵意解经与语境分析，说明“使之心硬”意指上帝容忍罪人自甘堕落而非直接强迫人作恶，且上帝的**预知**（praescientia）并不等于施加**因果必然性**。在救恩归功上，他刻意避开晚期奥古斯丁近乎严酷的前定论，也不采纳高估人力的伯拉纠派，而是主张**“温和协同论”**：神恩在始、中、终皆占绝对主导，但人的自由意志仍如同被父亲牵扶学步的幼童，虽离不开托举，却仍须迈出微小的配合之步。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/erasmus/",
+          "readingNote": {
+            "title": "精读要点：伊拉斯谟如何在伯拉纠与晚期奥古斯丁之间走出“幼童学步”的中间道路？",
+            "summary": "他把救恩中“百分之九十九的功劳”都归给神恩，却死死守住那微不足道的“百分之一回应空间”，只为保住人的选择尊严。",
+            "location": "De libero arbitrio, Parts II–III（定义见 LB IX 1220F / CWE 76:20；幼童喻与农夫喻见 LB IX 1244–1246）",
+            "closeReading": "细读主体论证可见伊拉斯谟精妙的文本与神学策略：1）**对奥古斯丁的审慎抽离**：虽然同为教父文献校勘者，伊拉斯谟深知路德极度倚重奥古斯丁晚年反伯拉纠著作中的严厉恩典论，于是他策略性地诉诸希腊教父（尤其是奥利金与克里索斯托）及早期奥古斯丁《论自由意志》的道德责任传统，指出绝对前定会令上帝沦为罪恶的幕后推手；2）**预知不等于必然**：他援引经典哲学区分——我预见明日日食并不意味着是我造成日食，同理上帝在永恒中预知犹大背叛，并不剥夺犹大当下的选择自由；3）**协同比喻的微妙处**：正如耕耘播种虽不能脱离阳光雨露却仍须农夫动手，自由意志虽无力独自赚取救恩，却构成了人拒绝或顺服恩典的必要支点。",
+            "sources": [
+              {
+                "label": "SEP · Desiderius Erasmus §4",
+                "url": "https://plato.stanford.edu/entries/erasmus/"
+              },
+              {
+                "label": "IEP · Desiderius Erasmus",
+                "url": "https://iep.utm.edu/erasmus/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "erasmus:work:free-will:sec:moral-responsibility",
+          "kind": "chapter",
+          "name": "结语·驳绝对必然论与道德劝诫的存立",
+          "title": "《论自由意志》结语·驳绝对必然论与道德劝诫的存立",
+          "location": "第四部分结语（LB IX 1242–1248 / CWE 76:79–89）",
+          "text": "在总结辩驳时，伊拉斯谟将目光从经文细节抬升至神义论与伦理秩序的根本后果：如果如路德所言，人类意志只是一头被动受骑的牲口——上帝骑上去就向善、撒旦骑上去就作恶，人本身丝毫无力挣脱——那么整个道德世界就会瞬间瓦解。试问：如果人根本无力遵守诫命，上帝为何还要反复颁布律法、苦口婆心劝人悔改，并在末日因人无力避免的罪行而施以永恒烈火惩罚？那岂不是把仁慈公义的上帝描绘成比世间最残忍暴君更荒谬的施虐者？伊拉斯谟最后呼吁折中与和解：承认人在坠落后极度软弱、必须全心仰望神恩以绝骄傲之念，同时保留自由意志的一线火种，方能使**悔改、努力、教育与社会法纪**不至于沦为荒诞空话。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/erasmus/",
+          "readingNote": {
+            "title": "精读要点：自由意志为什么是整个文艺复兴人文主义教育理想的底线？",
+            "summary": "一旦人被彻底剥夺向善或向恶的内在能动性，不仅神学陷入神义论困境，人文主义赖以立命的“通过古典与福音教育陶冶品格”也会全盘破产。",
+            "location": "De libero arbitrio, Conclusion（LB IX 1242–1248 / CWE 76:79–89）",
+            "closeReading": "把结语放回 16 世纪思想大局中，其深远意义一目了然：1）**伦理实践的先决条件**：伊拉斯谟敏锐地看到，即便“唯独恩典”在书斋或神秘经验中听来虔诚，但一旦向大众宣讲“无论怎么做都全由必然决定”，必然在社会层面打开反律法主义与道德虚无的缺口；2）**“人不是天生的，而是被塑造的”**：伊拉斯谟另一名言 *Homines non nascuntur, sed finguntur*（出自《论儿童早期博雅教育》）把人的尊严寄托于后天教化与自我修持，这与绝对宿命论水火不容；3）**历史后果与续篇**：路德 1525 年以《论被奴役的意志》毫不留情地粉碎了伊拉斯谟的调和企图，此后伊拉斯谟两度撰就长篇《盾牌辩护》（1526–1527）坚守立场，但也从此在天主教保守派与新教激进派两头受夹，成为近代早期“中间宽容派”悲剧命运的缩影。",
+            "sources": [
+              {
+                "label": "SEP · Desiderius Erasmus §4",
+                "url": "https://plato.stanford.edu/entries/erasmus/"
+              },
+              {
+                "label": "IEP · Desiderius Erasmus",
+                "url": "https://iep.utm.edu/erasmus/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "erasmus:work:education-christian-prince",
+      "title": "基督教君主教育",
+      "aliases": [
+        "Institutio principis Christiani"
+      ],
+      "year": "1516",
+      "maturity": "deep",
+      "description": "献给年方十六的勃艮第公爵查理（后来的神圣罗马帝国皇帝查理五世）的政治哲学名著。全书十一章以古典哲王理想与基督教仁爱为尺规，从君主幼年品格塑形、良法轻税、官员选拔一直写到严厉抨击侵略战争，与几乎同时写就的马基雅维利《君主论》构成文艺复兴政治伦理最鲜明的双极对峙。",
+      "attribution": "1515–1516 年撰成，1516 年 5 月由巴塞尔弗罗本出版社与伊拉斯谟译伊索克拉底《致尼科克勒斯》合刊",
+      "edition": "Institutio principis Christiani（十一章）；标准拉丁本 ASD IV-1（O. Herding 校订）；英译 Neil M. Cheshire & Michael J. Heath（CWE 27:199–288）",
+      "catalog": "https://plato.stanford.edu/entries/erasmus/",
+      "readingNote": {
+        "title": "全书导读：同处 1513–1516 年，伊拉斯谟为何给出与马基雅维利截然相反的政治处方？",
+        "summary": "马基雅维利假设人性恶且权力即争夺，教导新君主兼效狮狐；伊拉斯谟却面对手握庞大世袭帝国的年轻嗣君，力图在权力尚未固化为暴政之前，以人文教化与宪制限制驯服君心。",
+        "location": "Institutio principis Christiani, Chs. 1–11（ASD IV-1 / CWE 27:203–288）",
+        "closeReading": "把《基督教君主教育》简单贬为“天真的道德说教”是极大的误解：1）**面对不同政治现实**：马基雅维利面对的是缺乏合法性根基的意大利分裂乱局，而伊拉斯谟面对的是正崛起为欧洲霸主的哈布斯堡世袭王朝——既然无法废除世袭王权，唯一防止它蜕变为大陆级暴政的现实杠杆，就是对储君的早期教育、建立贵族与民众共同制衡的混合宪制，以及借舆论和道德羞耻约束君主野心；2）**深刻的反战经济学**：伊拉斯谟敏锐揭示，王公们动辄以“王朝继承权”发动的联姻与战争，本质上是让千百万无辜平民流血破产来满足少数统治者的虚荣；3）**托马斯·莫尔的同步呼应**：本书与莫尔《乌托邦》同年（1516）刊行，二人皆借柏拉图哲王传统痛斥欧洲宫廷的穷兵黩武与盘剥穷人。",
+        "sources": [
+          {
+            "label": "SEP · Desiderius Erasmus §3",
+            "url": "https://plato.stanford.edu/entries/erasmus/"
+          },
+          {
+            "label": "IEP · Desiderius Erasmus",
+            "url": "https://iep.utm.edu/erasmus/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "erasmus:work:education-christian-prince:sec:tyrant-vs-prince",
+          "kind": "chapter",
+          "name": "第 1–3 章·君主与暴君的界分、哲王理想与反权术德性",
+          "title": "《基督教君主教育》第 1–3 章·君主与暴君的界分、哲王理想与反权术德性",
+          "location": "第 1–3 章（ASD IV-1 / CWE 27:203–254）",
+          "text": "开篇即点破世袭君主制的内在危险：选举制尚可择贤而立，世袭制却把万民性命交付给偶然出生的幼童，因此**审慎而严格的早期教育**就是补救血统偶然性的首要防线。伊拉斯谟重新界定柏拉图的“哲王”：哲人并非沉迷烦琐三段论的学究，而是**摆脱世俗虚荣幻觉、能分辨真善与假荣的清醒灵魂**。全书核心对照随即展开——**真君主与暴君之别**不在头衔冠冕，而在目的指向：君主视国家为托管于己的公器、甘为众人仆役，治理的是自由公民，靠仁政赢得自愿爱戴；暴君则视国土为私产、把臣民当牲畜榨取，靠挑拨离间、恐怖与雇佣兵维系霸权。伊拉斯谟直言，若必须在牺牲公义和失去王位之间抉择，宁可坦然弃位亦不可沦为不义暴君，并主张以贵族与民众要素适度**混合制衡**君权以防专断。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/erasmus/",
+          "readingNote": {
+            "title": "精读要点：为什么说伊拉斯谟的“真君主”是披着古典外衣的宪制公仆观？",
+            "summary": "他把“主权属于共同体而非君主私产”的理念悄悄植入世袭王权的道德心脏，明确宣称国家可以没有君主而存在，君主却不能脱离国家而存在。",
+            "location": "Institutio principis Christiani, Ch. 1（君主与暴君对照，引柏拉图、亚里士多德与塞涅卡；CWE 27:206–234）",
+            "closeReading": "细读第 1–3 章可捕捉三处极具锋芒的政治哲学判断：1）**对“狮狐权术”的正面反击**：与马基雅维利宣称君主须学狮狐、受畏惧胜过受爱戴针锋相对，伊拉斯谟断言凡靠恐惧维系的统治必在仇恨中崩塌，把王座建立在欺诈与暴力上不过是披着王冠的强盗；2）**去神圣化的君臣契约感**：伊拉斯谟反复提醒查理，称基督徒为“奴隶”是亵渎，因为福音已使所有人成为弟兄，君主对自由人的治理源于共同体福祉之托付；3）**警惕阿谀奉承（第 2 章）**：暴政最致命的帮凶是把恶行粉饰为“威严”“果断”的宫廷佞臣，因此君主必须保护敢于直言批评的忠直顾问与历史镜鉴。",
+            "sources": [
+              {
+                "label": "SEP · Desiderius Erasmus §3",
+                "url": "https://plato.stanford.edu/entries/erasmus/"
+              },
+              {
+                "label": "IEP · Desiderius Erasmus",
+                "url": "https://iep.utm.edu/erasmus/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "erasmus:work:education-christian-prince:sec:peace-and-laws",
+          "kind": "chapter",
+          "name": "第 6–11 章·良法轻税、缔约诚信与战争即最后恶策",
+          "title": "《基督教君主教育》第 6–11 章·良法轻税、缔约诚信与战争即最后恶策",
+          "location": "第 6–11 章，尤其第 11 章《论开战》（ASD IV-1 / CWE 27:262–288）",
+          "text": "后半部从治国实务切入，要求君主把立法、赋税与外交全部收束到民众安居乐业之上：法律贵在简明公正且着眼**预防犯罪而非酷刑报复**（与莫尔《乌托邦》卷一痛斥绞杀窃贼如出一辙）；赋税应优先课征富人的奢侈浪费而非穷人的日常面包与食盐；外交条约与王室联姻不得把整个行省和居民当成嫁妆任意割让买卖。压卷的第 11 章《论开战》则以沉痛犀利的笔调系统解构欧洲王室频频开战的借口：即便表面看似最“正义”的战争，也会迅速拖出屠杀、饥荒、瘟疫、道德崩坏与兵痞横行的无底深渊，其惨烈代价永远远超所能赢得的些微领土。因此，基督教君主应竭尽谈判、让步乃至第三方**国际仲裁**来消弭争端，绝不轻易点燃战火，更不得假借“十字军”或维护教会之名煽动流血。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/erasmus/",
+          "readingNote": {
+            "title": "精读要点：从“国际仲裁”到近代和平主义——伊拉斯谟如何颠覆中世纪“正义战争论”？",
+            "summary": "他并未空洞宣称绝对不许自卫，而是用冷静的后果核算揭穿绝大多数所谓“正义战争”其实只是王朝虚荣与财政掠夺的遮羞布。",
+            "location": "Institutio principis Christiani, Chs. 6–11（税制与民瘼 Ch. 4 & 6，论开战与国际仲裁 Ch. 11，CWE 27:282–288）",
+            "closeReading": "第 11 章是欧洲和平主义思想史上的里程碑文献：1）**对“正义战争论”的严格收紧**：自奥古斯丁与阿奎那以来，神学家允许出于正当理由开战，但现实中任何君主都能轻易找到宣战借口；伊拉斯谟转而要求把“战争必然带来的无辜平民灾难”纳入道德总账，并提出在开战前必须征得整个国民共同体同意，且优先交由无利害关系的贤明仲裁者调停；2）**现代经济民生视野**：第 4、6 章主张限制闲散贵族与宫廷奢靡、打击垄断与货币贬值、鼓励实用手艺与公共工程，展现北方人文主义对早期近代社会经济痛点的敏锐体察；3）**次年续篇**：1517 年发表的《和平的诉冤》（Querela Pacis）进一步将本章反战呼号扩展为拟人化的“和平女神”控诉，成为康德《永久和平论》之前的早期欧洲和平宣言。",
+            "sources": [
+              {
+                "label": "SEP · Desiderius Erasmus §3",
+                "url": "https://plato.stanford.edu/entries/erasmus/"
+              },
+              {
+                "label": "IEP · Desiderius Erasmus",
+                "url": "https://iep.utm.edu/erasmus/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "erasmus:work:enchiridion",
+      "title": "基督精兵手册",
+      "aliases": [
+        "Enchiridion militis Christiani"
+      ],
+      "year": "1503",
+      "maturity": "guided",
+      "description": "伊拉斯谟系统提出“基督哲学”（philosophia Christi）的早期灵修与伦理纲领。全书面向普通在俗信徒而非修院修士，主张真正虔敬不在机械守斋、朝圣或繁文缛节，而在借读经、祷告与理性自省克服贪欲愤怒，将柏拉图“由可见物升向不可见物”的灵魂阶梯融入日常基督徒伦理。",
+      "attribution": "1501 年写就，1503 年于安特卫普初刊，1518 年附致沃尔茨长序再版并风靡欧洲",
+      "edition": "Enchiridion militis Christiani；标准拉丁本 ASD V-1；英译 Charles Fantazzi（CWE 66:1–127）",
+      "catalog": "https://plato.stanford.edu/entries/erasmus/",
+      "readingNote": {
+        "title": "导读提示：伊拉斯谟“基督哲学”的奠基之作",
+        "summary": "以“手册/匕首”（enchiridion）双关意象，为在俗公民提供一套不依赖烦琐修院仪轨的内在灵修与德性指南。",
+        "location": "Enchiridion militis Christiani（ASD V-1 / CWE 66:1–127）",
+        "closeReading": "书中二十二条生活准则反复贯彻一条核心原理：一切外在宗教仪式都只是辅助手段，若把手段错当成目的，基督教就会退化为新的律法主义迷信；唯有将内心转向基督的谦卑与邻人之爱，才能让读古典文学与读《圣经》彼此滋养。",
+        "sources": [
+          {
+            "label": "SEP · Desiderius Erasmus §2",
+            "url": "https://plato.stanford.edu/entries/erasmus/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "erasmus:work:complaint-of-peace",
+      "title": "和平的诉冤",
+      "aliases": [
+        "Querela Pacis"
+      ],
+      "year": "1517",
+      "maturity": "guided",
+      "description": "与《愚人颂》呼应的拟人化反战雄文。借“和平女神”遍访欧洲宫廷、修院、大学与教会却处处遭逐的悲愤独白，痛斥以基督之名自相残杀的荒谬，疾呼欧洲诸侯以理性、公义与普世人性终结王朝战争。",
+      "attribution": "1517 年 12 月于巴塞尔由弗罗本初版，应勃艮第大臣让·勒索瓦日促成欧洲和约之请而作",
+      "edition": "Querela Pacis；标准拉丁本 ASD IV-2（O. Herding 校订）；英译 Betty Radice（CWE 27:289–322）",
+      "catalog": "https://plato.stanford.edu/entries/erasmus/",
+      "readingNote": {
+        "title": "导读提示：当和平女神敲遍基督教世界的每一扇门",
+        "summary": "以极具感染力的修辞将自然和谐、理性人道与福音博爱铸为近代早期最有力的反战宣言。",
+        "location": "Querela Pacis（ASD IV-2 / CWE 27:289–322）",
+        "closeReading": "伊拉斯谟痛陈连猛兽尚知同类相惜，唯独领受仁爱福音的基督徒高举十字架彼此屠戮，进而主张通过划定稳定边界、限制君主私自宣战权与建立公正仲裁机制来根除战祸。",
+        "sources": [
+          {
+            "label": "SEP · Desiderius Erasmus §3",
+            "url": "https://plato.stanford.edu/entries/erasmus/"
+          }
+        ]
+      },
       "sections": []
     }
   ]
