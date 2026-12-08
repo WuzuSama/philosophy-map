@@ -116,14 +116,21 @@ select:focus-visible,
   inset: 0;
   width: 100%;
   height: 100%;
-  z-index: 0;
   pointer-events: none;
+}
+
+.sky-static {
+  z-index: 0;
+}
+
+.sky-dynamic {
+  z-index: 1;
 }
 
 .map-panel {
   position: absolute;
   inset: 0;
-  z-index: 1;
+  z-index: 2;
 }
 
 #viewport {
@@ -136,6 +143,10 @@ select:focus-visible,
   cursor: grab;
 }
 
+#viewport.is-edge-hover {
+  cursor: pointer;
+}
+
 #viewport:active {
   cursor: grabbing;
 }
@@ -145,8 +156,7 @@ select:focus-visible,
   outline: none;
 }
 
-/* Canvas / SVG Layers */
-.chart-art,
+/* DOM Overlay Layers above Dual Canvas */
 .chart-zones,
 .chart-stars,
 .chart-beyond,
@@ -158,67 +168,39 @@ select:focus-visible,
   pointer-events: none;
 }
 
-.chart-art { z-index: 1; }
 .chart-zones { z-index: 2; }
 .chart-stars { z-index: 3; }
 .chart-beyond { z-index: 4; }
 .chart-time { z-index: 2; }
 
-/* ==========================================================================
-   Edges & Hyperlanes (SVG) — Crisp Hover & Reliable Click Hit-Testing
-   ========================================================================== */
-
-.edge-group {
+/* Keyboard-accessible visible edge navigator (hidden until keyboard focused) */
+.edge-navigator {
+  position: absolute;
+  left: var(--gutter);
+  bottom: 74px;
+  z-index: 6;
+  max-width: min(380px, calc(100vw - 2 * var(--gutter)));
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--gold-hairline);
+  background: var(--cosmos-surface-strong);
+  color: var(--gold-bright);
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  opacity: 0;
   pointer-events: none;
-  outline: none;
+  transform: translateY(6px);
+  transition: opacity 0.16s ease, transform 0.16s ease;
 }
 
-.edge-group:focus,
-.edge-group:focus-visible {
-  outline: none;
-}
-
-.edge-group .connection {
-  fill: none;
-  pointer-events: none;
-  transition: stroke-opacity 0.22s ease, stroke-width 0.22s ease;
-}
-
-.edge-group .connection-arrow {
-  fill: none;
-  pointer-events: none;
-  transition: stroke-opacity 0.22s ease;
-}
-
-.edge-group .connection-hit {
-  fill: none;
-  stroke: transparent;
-  stroke-width: 14px;
-  pointer-events: stroke;
-  cursor: pointer;
-}
-
-.edge-group[data-strength="all"] .connection,
-.edge-group[data-strength="all"] .connection-arrow {
-  stroke-opacity: 0.28;
-  stroke-width: 0.85px;
-}
-
-.edge-group[data-strength="local"] .connection,
-.edge-group[data-strength="local"] .connection-arrow {
-  stroke-opacity: 0.34;
-  stroke-width: 0.85px;
-}
-
-.edge-group[data-strength="focus"] .connection,
-.edge-group[data-strength="focus"] .connection-arrow,
-.edge-group:hover .connection,
-.edge-group:hover .connection-arrow,
-.edge-group:focus-visible .connection,
-.edge-group:focus-visible .connection-arrow {
-  stroke-opacity: 0.95;
-  stroke-width: 1.65px;
-  filter: drop-shadow(0 0 4px rgba(244, 216, 155, 0.45));
+.edge-navigator:focus-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
 }
 
 /* ==========================================================================
@@ -234,8 +216,11 @@ select:focus-visible,
   justify-content: center;
   pointer-events: auto;
   border-radius: 50%;
-  will-change: transform, opacity;
   outline: none;
+}
+
+.star-node[hidden] {
+  display: none;
 }
 
 .star-node:focus,

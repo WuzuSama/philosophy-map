@@ -356,6 +356,10 @@ export function createHud({ graph, state, actions }) {
   get("zoom-in").addEventListener("click", () => actions.zoom(1.42));
   get("zoom-out").addEventListener("click", () => actions.zoom(1 / 1.42));
   get("line-switch").addEventListener("click", () => state.change({ mainOnly: !state.value.mainOnly }));
+  const orbitSwitch = get("orbit-switch");
+  if (orbitSwitch) {
+    orbitSwitch.addEventListener("click", () => state.change({ orbitEnabled: !state.value.orbitEnabled }));
+  }
   const dialogueSwitch = get("dialogue-switch");
   if (dialogueSwitch) {
     dialogueSwitch.addEventListener("click", () => state.change({ showDialogues: !state.value.showDialogues }));
@@ -391,7 +395,8 @@ export function createHud({ graph, state, actions }) {
   function update(next, before) {
     if (next.panel !== before?.panel) renderPanel(next.panel.at(-1), before?.panel.at(-1));
     if (next.mode === before?.mode && next.filters === before.filters && next.region === before.region
-      && next.mainOnly === before.mainOnly && next.showDialogues === before.showDialogues) return;
+      && next.mainOnly === before.mainOnly && next.showDialogues === before.showDialogues
+      && next.orbitEnabled === before.orbitEnabled) return;
     atlas.dataset.mode = next.mode;
     get("mode-history").setAttribute("aria-pressed", String(next.mode === "history"));
     get("mode-structure").setAttribute("aria-pressed", String(next.mode === "structure"));
@@ -414,6 +419,11 @@ export function createHud({ graph, state, actions }) {
     get("line-switch").setAttribute("aria-pressed", String(!next.mainOnly));
     if (dialogueSwitch) {
       dialogueSwitch.setAttribute("aria-pressed", String(Boolean(next.showDialogues)));
+    }
+    if (orbitSwitch) {
+      const enabled = Boolean(next.orbitEnabled);
+      orbitSwitch.setAttribute("aria-pressed", String(enabled));
+      orbitSwitch.textContent = enabled ? "星仪运转" : "星仪静止";
     }
   }
 

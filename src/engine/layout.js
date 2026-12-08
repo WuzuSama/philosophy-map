@@ -43,6 +43,7 @@ export function createSystems(graph) {
     const { root, themes, works, sectionsByWork } = system;
     const points = new Map();
     const orbits = [];
+    const workMeta = new Map();
     let radius = 0;
 
     function place(node, point) {
@@ -72,15 +73,23 @@ export function createSystems(graph) {
     if (works.length) orbits.push({ nodeId: root.id, depth: 1, radius: outerRing.radius });
     planets.forEach(({ work, sections, satellites }, index) => {
       const point = outerRing.points[index];
-      place(work, point);
-      if (sections.length) orbits.push({ nodeId: work.id, depth: 2, radius: satellites.radius });
+      const satelliteRadius = sections.length ? satellites.radius : 0;
+      const maxSectionRadius = sections.length ? glyphRadii.chapter : 0;
+      workMeta.set(work.id, { satelliteRadius, maxSectionRadius, sectionCount: sections.length });
+      place(work, { ...point, satelliteRadius, maxSectionRadius });
+      if (sections.length) {
+        radius = Math.max(radius, Math.hypot(point.x, point.y) + satelliteRadius + maxSectionRadius);
+        orbits.push({ nodeId: work.id, depth: 2, radius: satelliteRadius });
+      }
       sections.forEach((section, sectionIndex) => {
         const offset = satellites.points[sectionIndex];
-        place(section, { x: point.x + offset.x, y: point.y + offset.y });
+        place(section, { x: point.x + offset.x, y: point.y + offset.y, localX: offset.x, localY: offset.y });
       });
     });
 
-    geometries.set(root.id, { points, orbits, radius });
+    geometries.set(root.id, {
+      points, orbits, radius, workMeta, themeOrbitRadius: themeRing.radius, workOrbitRadius: outerRing.radius,
+    });
   }
   return geometries;
 }

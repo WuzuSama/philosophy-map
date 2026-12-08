@@ -1,3 +1,4 @@
+import { hitTestEdges } from "../engine/edge-geometry.js";
 import { nodeLabels } from "../engine/graph-model.js";
 import { inside } from "../engine/scene.js";
 
@@ -14,16 +15,19 @@ const colorByEra = new Map(eras.map(era => [era.id, era.color]));
 export const lineStyles = {
   师承: { color: "#e6bf78" },
   承接: { color: "#84bbd1" },
-  回应: { color: "#d8846a", dash: "4 5" },
-  交往: { color: "#9ac6a8", dash: "1.5 5" },
-  对读: { color: "#c5a9e6", dash: "2 6" },
+  回应: { color: "#d8846a", dash: [4, 5] },
+  交往: { color: "#9ac6a8", dash: [1.5, 5] },
+  对读: { color: "#c5a9e6", dash: [2, 6] },
   "theme-work": { color: "#d6b57c" },
-  "theme-relation": { color: "#b6aed8", dash: "4 5" },
-  "work-section": { color: "#e8d2a2", dash: "1.5 4" },
+  "theme-relation": { color: "#b6aed8", dash: [4, 5] },
+  "work-section": { color: "#e8d2a2", dash: [1.5, 4] },
 };
 
 const SVG_NS = "http://www.w3.org/2000/svg";
-const GLYPH_BASE = 40; // Fixed DOM box size; scaled purely on GPU via transform: scale() — zero layout reflow!
+const GLYPH_BASE = 40;
+const NODE_CACHE_LIMIT = 260;
+const GRID_CELL = 48;
+const TAU = Math.PI * 2;
 const svg = tag => document.createElementNS(SVG_NS, tag);
 const dom = (tag, className) => Object.assign(document.createElement(tag), { className });
 const setAttr = (element, attrs) => {
@@ -32,7 +36,7 @@ const setAttr = (element, attrs) => {
 };
 
 function placeGpu(element, x, y) {
-  element.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) translate(-50%, -50%)`;
+  element.style.transform = `translate3d(${x.toFixed(3)}px, ${y.toFixed(3)}px, 0) translate(-50%, -50%)`;
 }
 
 function sync(cache, items, key, create, update) {
@@ -56,19 +60,24 @@ function hexToRgb(hex) {
   return [(num >> 16) & 255, (num >> 8) & 255, num & 255];
 }
 
+function shortestAngleDelta(from, to) {
+  let diff = ((to - from) % TAU + TAU) % TAU;
+  if (diff > Math.PI) diff -= TAU;
+  return diff;
+}
+
 /* ==========================================================================
-   Hardware-Accelerated Canvas Layer:
-   Deep-Space Nebula + 2.5D Parallax Stars + Region Clouds + Orbits + Baroque Astrolabe Reticle
-   (Zero SVG feGaussianBlur, zero per-frame DOM orbit churn!)
+   Layer 1 — Static Sky Canvas (Zero Redraws During Steady Orbit!)
+   Baked Deep-Space Prussian Nebula + 2.5D Parallax Micro-Stars + Domain Clouds
    ========================================================================== */
 
-function createCosmosCanvas(canvas, domains) {
+function createStaticSkyCanvas(canvas, domains) {
   let baked = null;
   let stars = [];
   let bakedWidth = 0;
   let bakedHeight = 0;
-  let reticleAlpha = 0;
-  let reticleState = null;
+  let lastKey = "";
+  let lastRatio = 0;
 
   function seededRandom(initial) {
     let seed = initial >>> 0;
@@ -98,7 +107,7 @@ function createCosmosCanvas(canvas, domains) {
     ctx.fillStyle = base;
     ctx.fillRect(0, 0, bw, bh);
 
-    // Painterly cosmic dust filaments (baked once per resize!)
+    // Painterly cosmic dust filaments (baked once per resize)
     const clouds = [
       { x: 0.22, y: 0.34, rx: 0.28, ry: 0.16, rot: -0.35, color: [198, 154, 86], alpha: 0.085 },
       { x: 0.36, y: 0.44, rx: 0.32, ry: 0.18, rot: -0.25, color: [88, 140, 168], alpha: 0.075 },
@@ -124,7 +133,7 @@ function createCosmosCanvas(canvas, domains) {
         grad.addColorStop(1, "rgba(0, 0, 0, 0)");
         ctx.fillStyle = grad;
         ctx.beginPath();
-        ctx.arc(0, 0, radius, 0, Math.PI * 2);
+        ctx.arc(0, 0, radius, 0, TAU);
         ctx.fill();
         ctx.restore();
       }
@@ -144,7 +153,7 @@ function createCosmosCanvas(canvas, domains) {
       dark.addColorStop(1, "rgba(2, 6, 13, 0)");
       ctx.fillStyle = dark;
       ctx.beginPath();
-      ctx.arc(0, 0, radius, 0, Math.PI * 2);
+      ctx.arc(0, 0, radius, 0, TAU);
       ctx.fill();
       ctx.restore();
     }
@@ -165,7 +174,7 @@ function createCosmosCanvas(canvas, domains) {
           : `rgba(226, 232, 242, ${alpha.toFixed(3)})`;
       ctx.fillStyle = tint;
       ctx.beginPath();
-      ctx.arc(x, py, radius, 0, Math.PI * 2);
+      ctx.arc(x, py, radius, 0, TAU);
       ctx.fill();
     }
 
@@ -178,7 +187,7 @@ function createCosmosCanvas(canvas, domains) {
     const unit = Math.min(bw, bh);
     for (const ratio of [0.22, 0.37, 0.52]) {
       ctx.beginPath();
-      ctx.arc(cx, cy, unit * ratio, 0, Math.PI * 2);
+      ctx.arc(cx, cy, unit * ratio, 0, TAU);
       ctx.stroke();
     }
     ctx.setLineDash([2, 8]);
@@ -203,64 +212,15 @@ function createCosmosCanvas(canvas, domains) {
     }));
   }
 
-  function drawAstrolabeReticle(ctx, x, y, radius, alpha) {
-    ctx.save();
-    ctx.translate(x, y);
-    ctx.globalAlpha = alpha;
-
-    // Outer brass degree ring
-    ctx.strokeStyle = "rgba(214, 178, 111, 0.45)";
-    ctx.lineWidth = 0.95;
-    ctx.beginPath();
-    ctx.arc(0, 0, radius, 0, Math.PI * 2);
-    ctx.stroke();
-
-    // Inner dashed ecliptic ring
-    ctx.strokeStyle = "rgba(244, 216, 155, 0.25)";
-    ctx.lineWidth = 0.65;
-    ctx.setLineDash([3, 4]);
-    ctx.beginPath();
-    ctx.arc(0, 0, radius * 0.88, 0, Math.PI * 2);
-    ctx.stroke();
-    ctx.setLineDash([]);
-
-    // 72 engraved degree ticks
-    const tickShort = Math.max(3, radius * 0.036);
-    const tickLong = Math.max(6, radius * 0.072);
-    for (let i = 0; i < 72; i++) {
-      const a = (i * Math.PI * 2) / 72;
-      const major = i % 6 === 0;
-      const cos = Math.cos(a);
-      const sin = Math.sin(a);
-      const r2 = radius + (major ? tickLong : tickShort);
-      ctx.strokeStyle = major ? "rgba(244, 216, 155, 0.72)" : "rgba(214, 178, 111, 0.44)";
-      ctx.lineWidth = major ? 1 : 0.7;
-      ctx.beginPath();
-      ctx.moveTo(cos * radius, sin * radius);
-      ctx.lineTo(cos * r2, sin * r2);
-      ctx.stroke();
-    }
-
-    // Classical cardinal Roman numerals when ring is large enough
-    if (radius >= 52) {
-      const nDist = radius + tickLong + 11;
-      ctx.fillStyle = "rgba(236, 206, 148, 0.68)";
-      ctx.font = `500 ${Math.min(13, Math.max(9.5, radius * 0.07))}px "Noto Serif SC", Georgia, serif`;
-      ctx.textAlign = "center";
-      ctx.textBaseline = "middle";
-      ctx.fillText("XII", 0, -nDist);
-      ctx.fillText("III", nDist, 0);
-      ctx.fillText("VI", 0, nDist);
-      ctx.fillText("IX", -nDist, 0);
-    }
-
-    ctx.restore();
-  }
-
   function render(snapshot) {
     const { width, height } = snapshot.size;
-    const pose = snapshot.pose || { x: 0, y: 0, zoom: 1 };
     const ratio = Math.min(devicePixelRatio || 1, 2);
+    const key = snapshot.staticKey || "";
+    if (baked && key && key === lastKey && ratio === lastRatio) return false;
+    lastKey = key;
+    lastRatio = ratio;
+
+    const pose = snapshot.pose || { x: 0, y: 0, zoom: 1 };
     const targetW = Math.round(width * ratio);
     const targetH = Math.round(height * ratio);
     if (!baked || Math.abs(bakedWidth - (width + 320)) > 24 || Math.abs(bakedHeight - (height + 320)) > 24) {
@@ -289,12 +249,12 @@ function createCosmosCanvas(canvas, domains) {
       ctx.fillStyle = star.tint;
       ctx.globalAlpha = star.a;
       ctx.beginPath();
-      ctx.arc(sx, sy, star.r, 0, Math.PI * 2);
+      ctx.arc(sx, sy, star.r, 0, TAU);
       ctx.fill();
     }
     ctx.globalAlpha = 1;
 
-    // 3. Soft hardware-accelerated domain/tradition nebula glows (replaces slow SVG feGaussianBlur!)
+    // 3. Soft hardware-accelerated domain/tradition nebula glows
     if (snapshot.regions.length) {
       for (const region of snapshot.regions) {
         const reveal = region.reveal ?? 1;
@@ -311,19 +271,300 @@ function createCosmosCanvas(canvas, domains) {
         grad.addColorStop(1, `rgba(${r}, ${g}, ${b}, 0)`);
         ctx.fillStyle = grad;
         ctx.beginPath();
-        ctx.arc(0, 0, region.rx, 0, Math.PI * 2);
+        ctx.arc(0, 0, region.rx, 0, TAU);
         ctx.fill();
         ctx.restore();
       }
     }
+    return true;
+  }
 
-    // 4. Precision Hairline Orbits drawn directly on Canvas (zero SVG DOM elements!)
+  return { render };
+}
+
+/* ==========================================================================
+   Layer 2 — Dynamic Astrolabe & Unified Canvas Edges Layer
+   Hairline Orbits + Museum-Grade 3-Piece Baroque Astrolabe + Unified Paths
+   ========================================================================== */
+
+function traceSegments(ctx, segments) {
+  if (!segments || !segments.length) return false;
+  ctx.beginPath();
+  const first = segments[0];
+  if (first.type === "arc") {
+    ctx.moveTo(first.cx + first.r * Math.cos(first.start), first.cy + first.r * Math.sin(first.start));
+  } else {
+    ctx.moveTo(first.x1, first.y1);
+  }
+  for (const s of segments) {
+    if (s.type === "quad") {
+      ctx.quadraticCurveTo(s.cx, s.cy, s.x2, s.y2);
+    } else if (s.type === "arc") {
+      ctx.arc(s.cx, s.cy, s.r, s.start, s.end, Boolean(s.anticlockwise));
+    } else {
+      ctx.lineTo(s.x2, s.y2);
+    }
+  }
+  return true;
+}
+
+function drawArrowhead(ctx, arrow, color, alpha, width) {
+  if (!arrow?.show) return;
+  const { tipX, tipY, angle } = arrow;
+  const wing = 5.8;
+  ctx.save();
+  ctx.strokeStyle = color;
+  ctx.globalAlpha = alpha;
+  ctx.lineWidth = width;
+  ctx.lineCap = "round";
+  ctx.lineJoin = "round";
+  ctx.beginPath();
+  ctx.moveTo(tipX - wing * Math.cos(angle + 0.52), tipY - wing * Math.sin(angle + 0.52));
+  ctx.lineTo(tipX, tipY);
+  ctx.lineTo(tipX - wing * Math.cos(angle - 0.52), tipY - wing * Math.sin(angle - 0.52));
+  ctx.stroke();
+  ctx.restore();
+}
+
+function createDynamicCanvas(canvas) {
+  let dialAngle = 0;
+  let reteAngle = 0;
+  let subDialAngle = 0;
+  let lastClock = null;
+  let alidadeOwner = null;
+  let alidadeAngle = 0;
+
+  function drawBatchedTicks(ctx, radius, count, majorStep, shortLen, longLen, rotation, alpha) {
+    // Major ticks (12 or 4)
+    ctx.strokeStyle = `rgba(244, 216, 155, ${(0.76 * alpha).toFixed(3)})`;
+    ctx.lineWidth = 1.05;
+    ctx.beginPath();
+    for (let i = 0; i < count; i += majorStep) {
+      const a = rotation + (i * TAU) / count;
+      const cos = Math.cos(a);
+      const sin = Math.sin(a);
+      ctx.moveTo(cos * radius, sin * radius);
+      ctx.lineTo(cos * (radius + longLen), sin * (radius + longLen));
+    }
+    ctx.stroke();
+
+    // Minor ticks (60 or 20)
+    ctx.strokeStyle = `rgba(214, 178, 111, ${(0.42 * alpha).toFixed(3)})`;
+    ctx.lineWidth = 0.7;
+    ctx.beginPath();
+    for (let i = 0; i < count; i++) {
+      if (i % majorStep === 0) continue;
+      const a = rotation + (i * TAU) / count;
+      const cos = Math.cos(a);
+      const sin = Math.sin(a);
+      ctx.moveTo(cos * radius, sin * radius);
+      ctx.lineTo(cos * (radius + shortLen), sin * (radius + shortLen));
+    }
+    ctx.stroke();
+  }
+
+  function drawHeroAstrolabe(ctx, x, y, radius, alpha, pointerTargetAngle) {
+    ctx.save();
+    ctx.translate(x, y);
+
+    // 1. Engraved Double Brass Bezel + Rotating 72-Tick Degree Scale
+    ctx.strokeStyle = `rgba(214, 178, 111, ${(0.48 * alpha).toFixed(3)})`;
+    ctx.lineWidth = 0.95;
+    ctx.beginPath();
+    ctx.arc(0, 0, radius, 0, TAU);
+    ctx.stroke();
+
+    if (radius >= 44) {
+      ctx.strokeStyle = `rgba(244, 216, 155, ${(0.20 * alpha).toFixed(3)})`;
+      ctx.lineWidth = 0.6;
+      ctx.beginPath();
+      ctx.arc(0, 0, radius + 2.8, 0, TAU);
+      ctx.stroke();
+    }
+
+    // Strictly capped tick lengths so deep zoom stays fine brass engraving, never a picket fence
+    const tickShort = Math.min(4.2, Math.max(2.6, radius * 0.022));
+    const tickLong = Math.min(9.2, Math.max(5.2, radius * 0.048));
+    drawBatchedTicks(ctx, radius, 72, 6, tickShort, tickLong, dialAngle, alpha);
+
+    // Stationary upright Roman numerals (fixed classical reference frame as degree ticks glide past)
+    if (radius >= 54) {
+      const nDist = radius + tickLong + 12;
+      ctx.fillStyle = `rgba(236, 206, 148, ${(0.70 * alpha).toFixed(3)})`;
+      ctx.font = `500 ${Math.min(12.5, Math.max(9.5, radius * 0.055)).toFixed(1)}px "Noto Serif SC", Georgia, serif`;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("XII", 0, -nDist);
+      ctx.fillText("III", nDist, 0);
+      ctx.fillText("VI", 0, nDist);
+      ctx.fillText("IX", -nDist, 0);
+    }
+
+    // 2. Counter-Rotating Eccentric Ecliptic Ring (Rete) with Gilded Index Jewel
+    if (radius >= 48) {
+      const ecc = Math.min(13, radius * 0.072);
+      const reteR = radius * 0.855;
+      const ex = Math.cos(reteAngle) * ecc;
+      const ey = Math.sin(reteAngle) * ecc;
+
+      ctx.strokeStyle = `rgba(244, 216, 155, ${(0.28 * alpha).toFixed(3)})`;
+      ctx.lineWidth = 0.78;
+      ctx.beginPath();
+      ctx.arc(ex, ey, reteR, 0, TAU);
+      ctx.stroke();
+
+      // Delicate inner counter-horizon dashed arc when dial is spacious
+      if (radius >= 92) {
+        ctx.save();
+        ctx.strokeStyle = `rgba(138, 194, 207, ${(0.18 * alpha).toFixed(3)})`;
+        ctx.lineWidth = 0.6;
+        ctx.setLineDash([2, 6]);
+        ctx.beginPath();
+        ctx.arc(ex, ey, reteR - 4.5, 0, TAU);
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      // Gilded index jewel riding the eccentric apogee
+      const jx = ex + Math.cos(reteAngle) * reteR;
+      const jy = ey + Math.sin(reteAngle) * reteR;
+      ctx.fillStyle = `rgba(244, 216, 155, ${(0.24 * alpha).toFixed(3)})`;
+      ctx.beginPath();
+      ctx.arc(jx, jy, 4.4, 0, TAU);
+      ctx.fill();
+      ctx.fillStyle = `rgba(255, 246, 222, ${(0.88 * alpha).toFixed(3)})`;
+      ctx.beginPath();
+      ctx.arc(jx, jy, 1.55, 0, TAU);
+      ctx.fill();
+    }
+
+    // 3. Shortened Gilded Alidade Pointer (confined strictly inside outer bezel — never slices text!)
+    if (pointerTargetAngle !== null && radius >= 46) {
+      ctx.save();
+      ctx.rotate(pointerTargetAngle);
+      const innerR = Math.max(radius - 13, radius * 0.82);
+      const outerR = radius + tickLong + 3;
+      ctx.strokeStyle = `rgba(252, 232, 184, ${(0.90 * alpha).toFixed(3)})`;
+      ctx.lineWidth = 1.25;
+      ctx.beginPath();
+      ctx.moveTo(innerR, 0);
+      ctx.lineTo(outerR, 0);
+      ctx.stroke();
+
+      // Miniature brass sighting diamond seated on the bezel
+      ctx.fillStyle = `rgba(252, 234, 188, ${(0.92 * alpha).toFixed(3)})`;
+      ctx.beginPath();
+      ctx.moveTo(radius - 4.2, 0);
+      ctx.lineTo(radius, -2.6);
+      ctx.lineTo(radius + 4.2, 0);
+      ctx.lineTo(radius, 2.6);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+
+    ctx.restore();
+  }
+
+  function drawWorkSubAstrolabe(ctx, x, y, radius, alpha, satPointerAngle) {
+    ctx.save();
+    ctx.translate(x, y);
+
+    ctx.strokeStyle = `rgba(244, 216, 155, ${(0.44 * alpha).toFixed(3)})`;
+    ctx.lineWidth = 0.9;
+    ctx.beginPath();
+    ctx.arc(0, 0, radius, 0, TAU);
+    ctx.stroke();
+
+    ctx.save();
+    ctx.strokeStyle = `rgba(138, 194, 207, ${(0.26 * alpha).toFixed(3)})`;
+    ctx.lineWidth = 0.65;
+    ctx.setLineDash([2, 5]);
+    ctx.beginPath();
+    ctx.arc(0, 0, radius * 0.89, subDialAngle, subDialAngle + TAU);
+    ctx.stroke();
+    ctx.restore();
+
+    const count = radius >= 48 ? 24 : 12;
+    const majorStep = radius >= 48 ? 6 : 3;
+    const tickShort = Math.min(3.5, Math.max(2.2, radius * 0.032));
+    const tickLong = Math.min(6.8, Math.max(4.4, radius * 0.062));
+    drawBatchedTicks(ctx, radius, count, majorStep, tickShort, tickLong, -subDialAngle * 0.7, alpha);
+
+    if (satPointerAngle !== null) {
+      ctx.save();
+      ctx.rotate(satPointerAngle);
+      ctx.fillStyle = `rgba(252, 234, 188, ${(0.90 * alpha).toFixed(3)})`;
+      ctx.beginPath();
+      ctx.moveTo(radius - 5.5, 0);
+      ctx.lineTo(radius + 1.5, -2.4);
+      ctx.lineTo(radius + 1.5, 2.4);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+
+    ctx.restore();
+  }
+
+  function drawEdgePath(ctx, segments, style, alpha, lineWidth, glow) {
+    if (!traceSegments(ctx, segments)) return;
+    if (glow) {
+      ctx.save();
+      ctx.strokeStyle = "#f4d89b";
+      ctx.globalAlpha = Math.min(0.28, alpha * 0.28);
+      ctx.lineWidth = lineWidth + 3.2;
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      ctx.stroke();
+      ctx.restore();
+    }
+    ctx.save();
+    ctx.strokeStyle = style.color;
+    ctx.globalAlpha = alpha;
+    ctx.lineWidth = lineWidth;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    if (style.dash) ctx.setLineDash(style.dash);
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  function render(snapshot, { now = performance.now(), astrolabeActive = false, explicitTarget = null } = {}) {
+    const { width, height } = snapshot.size;
+    const ratio = Math.min(devicePixelRatio || 1, 2);
+    const targetW = Math.round(width * ratio);
+    const targetH = Math.round(height * ratio);
+    if (canvas.width !== targetW || canvas.height !== targetH) {
+      canvas.width = targetW;
+      canvas.height = targetH;
+    }
+
+    const dt = astrolabeActive && lastClock !== null
+      ? Math.min(0.05, Math.max(0, (now - lastClock) / 1000))
+      : 0;
+    lastClock = astrolabeActive ? now : null;
+
+    if (astrolabeActive && dt > 0) {
+      dialAngle = (dialAngle + 0.052 * dt) % TAU;
+      reteAngle = (reteAngle - 0.082 * dt) % TAU;
+      subDialAngle = (subDialAngle - 0.075 * dt) % TAU;
+    }
+
+    const ctx = canvas.getContext("2d");
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    ctx.clearRect(0, 0, width, height);
+
+    // 1. Hairline Orbits + Whisper-Thin 4-Cardinal Compass Marks on Expanded Ambient Systems
     if (snapshot.orbits.length) {
       const minThemeRadiusByOwner = new Map();
+      const maxOuterRadiusByOwner = new Map();
       for (const orbit of snapshot.orbits) {
         if (orbit.depth === 1) {
-          const prev = minThemeRadiusByOwner.get(orbit.nodeId);
-          if (prev === undefined || orbit.radius < prev) minThemeRadiusByOwner.set(orbit.nodeId, orbit.radius);
+          const prevMin = minThemeRadiusByOwner.get(orbit.nodeId);
+          if (prevMin === undefined || orbit.radius < prevMin) minThemeRadiusByOwner.set(orbit.nodeId, orbit.radius);
+          const prevMax = maxOuterRadiusByOwner.get(orbit.nodeId);
+          if (prevMax === undefined || orbit.radius > prevMax) maxOuterRadiusByOwner.set(orbit.nodeId, orbit.radius);
         }
       }
       for (const orbit of snapshot.orbits) {
@@ -333,41 +574,139 @@ function createCosmosCanvas(canvas, domains) {
         ctx.save();
         if (orbit.depth === 1) {
           const isInner = Math.abs(orbit.radius - minThemeRadiusByOwner.get(orbit.nodeId)) < 0.01;
+          const isOuter = Math.abs(orbit.radius - maxOuterRadiusByOwner.get(orbit.nodeId)) < 0.01;
           ctx.strokeStyle = isInner
             ? `rgba(214, 178, 111, ${(0.24 * reveal).toFixed(3)})`
-            : `rgba(138, 194, 207, ${(0.20 * reveal).toFixed(3)})`;
-          ctx.lineWidth = isInner ? 0.8 : 0.75;
+            : `rgba(138, 194, 207, ${(0.21 * reveal).toFixed(3)})`;
+          ctx.lineWidth = isInner ? 0.8 : 0.78;
           if (isInner) ctx.setLineDash([2, 5]);
+          ctx.beginPath();
+          ctx.arc(orbit.screen.x, orbit.screen.y, screenR, 0, TAU);
+          ctx.stroke();
+
+          // Subtle 4-cardinal compass micro-ticks on ambient expanded outer orbits
+          if (isOuter && reveal > 0.35 && screenR >= 30) {
+            ctx.setLineDash([]);
+            ctx.strokeStyle = `rgba(214, 178, 111, ${(0.24 * reveal).toFixed(3)})`;
+            ctx.lineWidth = 0.75;
+            const mark = 4;
+            const ox = orbit.screen.x;
+            const oy = orbit.screen.y;
+            ctx.beginPath();
+            ctx.moveTo(ox, oy - screenR - mark);
+            ctx.lineTo(ox, oy - screenR + 1.5);
+            ctx.moveTo(ox, oy + screenR - 1.5);
+            ctx.lineTo(ox, oy + screenR + mark);
+            ctx.moveTo(ox - screenR - mark, oy);
+            ctx.lineTo(ox - screenR + 1.5, oy);
+            ctx.moveTo(ox + screenR - 1.5, oy);
+            ctx.lineTo(ox + screenR + mark, oy);
+            ctx.stroke();
+          }
         } else {
-          ctx.strokeStyle = `rgba(244, 216, 155, ${(0.25 * reveal).toFixed(3)})`;
-          ctx.lineWidth = 0.7;
+          ctx.strokeStyle = `rgba(244, 216, 155, ${(0.26 * reveal).toFixed(3)})`;
+          ctx.lineWidth = 0.72;
           ctx.setLineDash([1.5, 4]);
+          ctx.beginPath();
+          ctx.arc(orbit.screen.x, orbit.screen.y, screenR, 0, TAU);
+          ctx.stroke();
         }
-        ctx.beginPath();
-        ctx.arc(orbit.screen.x, orbit.screen.y, screenR, 0, Math.PI * 2);
-        ctx.stroke();
         ctx.restore();
       }
     }
 
-    // 5. Baroque Astrolabe Focus Reticle around active/hovered philosopher system
-    const activeNode = snapshot.nodes.find(node => node.selected)
-      || snapshot.nodes.find(node => node.highlighted && node.kind === "person")
-      || snapshot.nodes.find(node => node.highlighted);
-    const personNode = activeNode ? snapshot.nodes.find(node => node.id === activeNode.personId) : null;
+    // 2. Museum-Grade Baroque Astrolabe (Only on Explicit Focus/Hover/Selection!)
+    let reticleVisible = false;
+    let alidadeSettling = false;
+    const nodeById = new Map(snapshot.nodes.map(node => [node.id, node]));
+    const activeNode = explicitTarget ? nodeById.get(explicitTarget) : null;
 
-    if (personNode) {
-      const sysOrbits = snapshot.orbits.filter(orbit => orbit.nodeId === personNode.id && orbit.depth === 1);
-      const maxOrbit = sysOrbits.reduce((max, item) => Math.max(max, item.radius * snapshot.scale), 0);
-      const radius = snapshot.sysAlpha > 0.25 && maxOrbit > 36 ? maxOrbit + 28 : 34;
-      reticleState = { x: personNode.screen.x, y: personNode.screen.y, radius };
-      reticleAlpha = 1;
+    if (activeNode) {
+      const workId = activeNode.depth === 2 ? activeNode.workId : activeNode.kind === "work" ? activeNode.id : null;
+      const workOrbit = workId && snapshot.secAlpha > 0.45
+        ? snapshot.orbits.find(orbit => orbit.depth === 2 && orbit.nodeId === workId)
+        : null;
+
+      if (workOrbit) {
+        const satR = workOrbit.radius * snapshot.scale;
+        const subRadius = Math.max(30, satR + 20);
+        const satAngle = activeNode.depth === 2
+          ? Math.atan2(activeNode.screen.y - workOrbit.screen.y, activeNode.screen.x - workOrbit.screen.x)
+          : null;
+        drawWorkSubAstrolabe(ctx, workOrbit.screen.x, workOrbit.screen.y, subRadius, snapshot.secAlpha, satAngle);
+        reticleVisible = true;
+      } else {
+        const personNode = nodeById.get(activeNode.personId);
+        if (personNode) {
+          const sysOrbits = snapshot.orbits.filter(orbit => orbit.nodeId === personNode.id && orbit.depth === 1);
+          const maxOrbit = sysOrbits.reduce((max, item) => Math.max(max, item.radius * snapshot.scale), 0);
+          const radius = snapshot.sysAlpha > 0.25 && maxOrbit > 36 ? maxOrbit + 26 : 34;
+
+          let pointerAngle = null;
+          if (activeNode.id !== personNode.id && radius >= 46) {
+            const desired = Math.atan2(
+              activeNode.screen.y - personNode.screen.y,
+              activeNode.screen.x - personNode.screen.x,
+            );
+            if (alidadeOwner !== personNode.id || !astrolabeActive) {
+              alidadeOwner = personNode.id;
+              alidadeAngle = desired;
+            } else {
+              const diff = shortestAngleDelta(alidadeAngle, desired);
+              if (Math.abs(diff) > 0.004) {
+                const step = 1 - Math.exp(-(dt || 0.016) / 0.095);
+                alidadeAngle = (alidadeAngle + diff * step + TAU) % TAU;
+                alidadeSettling = true;
+              } else {
+                alidadeAngle = desired;
+              }
+            }
+            pointerAngle = alidadeAngle;
+          } else {
+            alidadeOwner = null;
+          }
+
+          drawHeroAstrolabe(ctx, personNode.screen.x, personNode.screen.y, radius, 1, pointerAngle);
+          reticleVisible = true;
+        }
+      }
     } else {
-      reticleAlpha = 0;
+      alidadeOwner = null;
     }
-    if (reticleAlpha > 0.01 && reticleState) {
-      drawAstrolabeReticle(ctx, reticleState.x, reticleState.y, reticleState.radius, reticleAlpha);
+
+    // 3. Unified Canvas Edges (Pass A: Ambient, Pass B: Release Cross-Fade, Pass C: Focused Glow)
+    let hasEdgeFade = false;
+    const focusedEdges = [];
+    for (const item of snapshot.edges) {
+      if (item.fadeSegments && item.fadeAlpha > 0.01) hasEdgeFade = true;
+      if (item.selected || item.highlighted) {
+        focusedEdges.push(item);
+        continue;
+      }
+      const style = lineStyles[item.edge.kind === "history" ? item.edge.type : item.edge.kind] ?? lineStyles.承接;
+      const baseAlpha = (item.edge.kind === "history" ? 0.28 : 0.34) * (item.reveal ?? 1);
+      if (item.fadeSegments && item.fadeAlpha > 0.01) {
+        drawEdgePath(ctx, item.fadeSegments, style, baseAlpha * item.fadeAlpha, 0.85, false);
+        drawEdgePath(ctx, item.segments, style, baseAlpha * (1 - item.fadeAlpha * 0.5), 0.85, false);
+      } else {
+        drawEdgePath(ctx, item.segments, style, baseAlpha, 0.85, false);
+      }
+      drawArrowhead(ctx, item.arrow, style.color, baseAlpha, 0.9);
     }
+
+    for (const item of focusedEdges) {
+      const style = lineStyles[item.edge.kind === "history" ? item.edge.type : item.edge.kind] ?? lineStyles.承接;
+      const alpha = 0.96 * (item.reveal ?? 1);
+      if (item.fadeSegments && item.fadeAlpha > 0.01) {
+        drawEdgePath(ctx, item.fadeSegments, style, alpha * item.fadeAlpha * 0.65, 1.35, false);
+      }
+      drawEdgePath(ctx, item.segments, style, alpha, 1.75, true);
+      drawArrowhead(ctx, item.arrow, style.color, alpha, 1.65);
+    }
+
+    return {
+      animating: (astrolabeActive && reticleVisible) || alidadeSettling || hasEdgeFade,
+    };
   }
 
   return { render };
@@ -474,7 +813,6 @@ function createGlyphSvg(node) {
     return icon;
   }
 
-  // Enlarged, clearly legible Volume & Chapter Satellites (Level 2)
   if (node.kind === "volume") {
     icon.append(
       setAttr(svg("circle"), { cx: 0, cy: 0, r: 14.5, fill: "#f0d396", "fill-opacity": "0.14" }),
@@ -498,27 +836,74 @@ function createGlyphSvg(node) {
    Main Renderer Factory
    ========================================================================== */
 
-export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion, onHover, onBackground }) {
+export function createRenderer({
+  graph, viewport, skyStatic, skyDynamic, onNode, onEdge, onRegion, onHover, onPointer, onFocusNode, onBackground,
+}) {
   const domains = new Map(graph.data.layouts.structure.domains.map(domain => [domain.id, domain]));
-  const cosmosCanvas = createCosmosCanvas(sky, domains);
-
-  const art = setAttr(svg("svg"), { class: "chart-art" });
-  const wires = svg("g");
-  art.append(wires);
+  const staticLayer = createStaticSkyCanvas(skyStatic, domains);
+  const dynamicLayer = createDynamicCanvas(skyDynamic);
 
   const zones = dom("div", "chart-zones");
   const stars = dom("div", "chart-stars");
   const beyond = dom("div", "chart-beyond");
   const time = dom("div", "chart-time");
   time.setAttribute("aria-hidden", "true");
-  viewport.append(art, zones, stars, beyond, time);
+  viewport.append(zones, stars, beyond, time);
 
-  viewport.addEventListener("click", event => {
-    if (!event.target.closest("button, .edge-group")) onBackground();
+  let lastSnapshot = null;
+  let hoveredEdgeId = null;
+
+  function localPoint(event) {
+    const box = viewport.getBoundingClientRect();
+    return { x: event.clientX - box.left, y: event.clientY - box.top };
+  }
+
+  viewport.addEventListener("pointermove", event => {
+    const point = localPoint(event);
+    onPointer?.(event.pointerType === "touch" ? null : point);
+    if (event.target.closest("button")) {
+      if (hoveredEdgeId) {
+        hoveredEdgeId = null;
+        viewport.classList.remove("is-edge-hover");
+      }
+      return;
+    }
+    if (!lastSnapshot) return;
+    const hit = hitTestEdges(lastSnapshot.edges, point.x, point.y, 7);
+    const nextId = hit ? hit.edge.id : null;
+    if (nextId !== hoveredEdgeId) {
+      hoveredEdgeId = nextId;
+      viewport.classList.toggle("is-edge-hover", Boolean(nextId));
+      onHover(nextId);
+    }
   });
 
-  const nodeElements = new Map();
-  const edgeElements = new Map();
+  viewport.addEventListener("pointerleave", () => {
+    onPointer?.(null);
+    if (hoveredEdgeId) {
+      hoveredEdgeId = null;
+      viewport.classList.remove("is-edge-hover");
+      onHover(null);
+    }
+  });
+
+  viewport.addEventListener("click", event => {
+    if (event.target.closest("button")) return;
+    if (lastSnapshot) {
+      const point = localPoint(event);
+      const hit = hitTestEdges(lastSnapshot.edges, point.x, point.y, 7);
+      if (hit) {
+        onEdge(hit.edge.id);
+        return;
+      }
+    }
+    onBackground();
+  });
+
+  // Bounded ID-keyed off-screen DOM cache (preserves closures, SVG glyphs & keyboard focus!)
+  const nodePool = new Map();
+  const labelCache = new Map();
+  const labelQuadrant = new Map();
   const zoneElements = new Map();
   const timeElements = new Map();
   const remoteElements = new Map();
@@ -532,17 +917,24 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
   }
 
   function displayLabel(node) {
-    if (node.kind === "work") return `《${node.label}》`;
-    if (node.depth === 2) {
+    let cached = labelCache.get(node.id);
+    if (cached) return cached;
+    let text = node.label;
+    if (node.kind === "work") {
+      text = `《${node.label}》`;
+    } else if (node.depth === 2) {
       const raw = (node.record.name || node.label || "").trim();
       const workTitle = graph.nodes.get(node.workId)?.label;
       if (workTitle) {
         const stripped = raw.replace(new RegExp(`^《${workTitle.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&")}》\\s*[·：:\\-]?\\s*`, "u"), "");
-        if (stripped) return stripped;
+        text = stripped || raw;
+      } else {
+        text = raw;
       }
-      return raw;
     }
-    return node.label;
+    cached = { text, width: Math.min(185, Math.max(30, Array.from(text).length * 12.6)) };
+    labelCache.set(node.id, cached);
+    return cached;
   }
 
   function computeGlyphDiameter(node, snapshot) {
@@ -558,11 +950,10 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
       const base = node.maturity === "deep" ? 34 : node.maturity === "guided" ? 26 : 22;
       return base + (node.maturity === "deep" ? 8 : 3) * secBoost;
     }
-    // Generous, crisp volume & chapter satellites
     return 24;
   }
 
-  function makeNode(node) {
+  function makeNodeEntry(node) {
     const button = dom("button", "star-node star-" + node.kind);
     button.type = "button";
     button.dataset.nodeId = node.id;
@@ -587,79 +978,155 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
     const label = dom("span", "star-label");
     label.setAttribute("aria-hidden", "true");
     const caption = dom("span", "star-name");
-    caption.textContent = displayLabel(node);
+    caption.textContent = displayLabel(node).text;
     label.append(caption);
 
     button.append(visual, label);
     button.addEventListener("click", () => onNode(node.id));
-    button.addEventListener("pointerenter", () => onHover(node.id));
+    button.addEventListener("pointerenter", () => {
+      if (hoveredEdgeId) {
+        hoveredEdgeId = null;
+        viewport.classList.remove("is-edge-hover");
+      }
+      onHover(node.id);
+    });
     button.addEventListener("pointerleave", () => onHover(null));
+    button.addEventListener("focus", () => onFocusNode?.(node.id));
+    button.addEventListener("blur", () => onFocusNode?.(null));
     stars.append(button);
-    return button;
+    return {
+      button, visual, visible: true, lastTransform: "", lastScale: "", lastOpacity: "",
+      lastPointer: "", lastPicked: false, lastHighlighted: false, lastLandmark: false,
+      lastHasLabel: false, lastLx: "", lastLy: "",
+    };
   }
 
-  function makeEdge({ edge }) {
-    const group = setAttr(svg("g"), { class: "edge-group" });
-    group.dataset.edgeId = edge.id;
-    const style = lineStyles[edge.kind === "history" ? edge.type : edge.kind] ?? lineStyles.承接;
+  function syncNodes(snapshot) {
+    const activeIds = new Set();
+    for (const node of snapshot.nodes) {
+      activeIds.add(node.id);
+      let entry = nodePool.get(node.id);
+      if (!entry) {
+        entry = makeNodeEntry(node);
+      } else {
+        // LRU touch
+        nodePool.delete(node.id);
+      }
+      nodePool.set(node.id, entry);
 
-    const path = setAttr(svg("path"), { class: "connection", stroke: style.color });
-    if (style.dash) path.setAttribute("stroke-dasharray", style.dash);
-    const arrow = setAttr(svg("path"), { class: "connection-arrow", stroke: style.color });
+      const { button, visual } = entry;
+      if (!entry.visible) {
+        button.hidden = false;
+        button.style.display = "";
+        entry.visible = true;
+      }
 
-    group.append(path, arrow);
+      const transform = `translate3d(${node.screen.x.toFixed(3)}px, ${node.screen.y.toFixed(3)}px, 0) translate(-50%, -50%)`;
+      if (transform !== entry.lastTransform) {
+        button.style.transform = transform;
+        entry.lastTransform = transform;
+      }
 
-    if (edge.kind !== "work-section") {
-      const hit = setAttr(svg("path"), { class: "connection-hit" });
-      group.append(hit);
-      group.setAttribute("role", "button");
-      group.setAttribute("tabindex", "0");
-      const { from, to } = graph.resolveEdgeEndpoints(edge, edge.kind === "history" ? 2 : 1);
-      const title = svg("title");
-      title.textContent = edge.title ?? edge.label ?? [graph.nodes.get(from).label, edge.type ?? "关联", graph.nodes.get(to).label].join(" · ");
-      group.append(title);
-      group.setAttribute("aria-label", title.textContent);
-      hit.addEventListener("click", event => {
-        event.stopPropagation();
-        onEdge(edge.id);
-      });
-      group.addEventListener("keydown", event => {
-        if (event.key !== "Enter" && event.key !== " ") return;
-        event.preventDefault();
-        onEdge(edge.id);
-      });
-      hit.addEventListener("pointerenter", () => onHover(edge.id));
-      hit.addEventListener("pointerleave", () => onHover(null));
+      const reveal = node.reveal ?? 1;
+      const opacity = reveal.toFixed(3);
+      if (opacity !== entry.lastOpacity) {
+        button.style.opacity = opacity;
+        entry.lastOpacity = opacity;
+      }
+
+      const pointer = reveal > 0.35 ? "auto" : "none";
+      if (pointer !== entry.lastPointer) {
+        button.style.pointerEvents = pointer;
+        entry.lastPointer = pointer;
+      }
+
+      if (node.selected !== entry.lastPicked) {
+        button.classList.toggle("is-picked", node.selected);
+        entry.lastPicked = node.selected;
+      }
+      if (node.highlighted !== entry.lastHighlighted) {
+        button.classList.toggle("is-link-endpoint", node.highlighted);
+        entry.lastHighlighted = node.highlighted;
+      }
+      const isLandmark = node.landmark && node.kind === "person";
+      if (isLandmark !== entry.lastLandmark) {
+        button.classList.toggle("star-landmark", isLandmark);
+        entry.lastLandmark = isLandmark;
+      }
+
+      const diameter = computeGlyphDiameter(node, snapshot) * (0.65 + 0.35 * reveal);
+      const scale = `scale(${Math.max(0.28, diameter / GLYPH_BASE).toFixed(3)})`;
+      if (scale !== entry.lastScale) {
+        visual.style.transform = scale;
+        entry.lastScale = scale;
+      }
     }
 
-    wires.append(group);
-    return group;
-  }
-
-  function updateEdge(group, item) {
-    const { a, b, edge } = item;
-    group.dataset.strength = item.selected || item.highlighted ? "focus" : edge.kind === "history" ? "all" : "local";
-    group.dataset.from = item.from;
-    group.dataset.to = item.to;
-
-    const curve = edge.kind === "history" ? 0.11 : edge.kind === "theme-work" ? 0.06 : 0.04;
-    const c = { x: (a.x + b.x) / 2 - (b.y - a.y) * curve, y: (a.y + b.y) / 2 + (b.x - a.x) * curve };
-    const d = `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} Q ${c.x.toFixed(1)} ${c.y.toFixed(1)} ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
-    group.style.opacity = (item.reveal ?? 1).toFixed(3);
-    group.children[0].setAttribute("d", d);
-    if (edge.kind === "work-section") return;
-
-    const angle = Math.atan2(b.y - c.y, b.x - c.x);
-    const directed = edge.kind === "history" && edge.type !== "对读" && edge.type !== "交往";
-    const showArrow = directed && item.end === 1 && (item.highlighted || Math.hypot(b.x - a.x, b.y - a.y) > 36);
-    const tip = { x: b.x - 10 * Math.cos(angle), y: b.y - 10 * Math.sin(angle) };
-    const wing = offset => `${(tip.x - 5.5 * Math.cos(angle + offset)).toFixed(1)} ${(tip.y - 5.5 * Math.sin(angle + offset)).toFixed(1)}`;
-    group.children[1].setAttribute("d", showArrow ? `M ${wing(0.52)} L ${tip.x.toFixed(1)} ${tip.y.toFixed(1)} L ${wing(-0.52)}` : "");
-    group.children[2].setAttribute("d", d);
+    // Hide off-screen cached nodes and evict oldest hidden non-focused nodes beyond limit
+    for (const [id, entry] of nodePool) {
+      if (activeIds.has(id)) continue;
+      if (entry.visible) {
+        if (document.activeElement === entry.button) entry.button.blur();
+        entry.button.hidden = true;
+        entry.button.style.display = "none";
+        if (entry.lastHasLabel) {
+          entry.button.classList.remove("has-label");
+          entry.lastHasLabel = false;
+        }
+        entry.visible = false;
+      }
+    }
+    if (nodePool.size > NODE_CACHE_LIMIT) {
+      for (const [id, entry] of nodePool) {
+        if (nodePool.size <= NODE_CACHE_LIMIT) break;
+        if (activeIds.has(id) || document.activeElement === entry.button) continue;
+        entry.button.remove();
+        nodePool.delete(id);
+        labelQuadrant.delete(id);
+      }
+    }
   }
 
   function labelNodes(snapshot, preOccupied) {
-    const occupied = [...preOccupied];
+    const grid = new Map();
+    function insertBox(box) {
+      const minX = Math.floor((box.left - 5) / GRID_CELL);
+      const maxX = Math.floor((box.right + 5) / GRID_CELL);
+      const minY = Math.floor((box.top - 4) / GRID_CELL);
+      const maxY = Math.floor((box.bottom + 4) / GRID_CELL);
+      for (let gx = minX; gx <= maxX; gx++) {
+        for (let gy = minY; gy <= maxY; gy++) {
+          const key = gx * 65536 + gy;
+          let bucket = grid.get(key);
+          if (!bucket) {
+            bucket = [];
+            grid.set(key, bucket);
+          }
+          bucket.push(box);
+        }
+      }
+    }
+
+    function overlaps(box) {
+      const minX = Math.floor((box.left - 5) / GRID_CELL);
+      const maxX = Math.floor((box.right + 5) / GRID_CELL);
+      const minY = Math.floor((box.top - 4) / GRID_CELL);
+      const maxY = Math.floor((box.bottom + 4) / GRID_CELL);
+      for (let gx = minX; gx <= maxX; gx++) {
+        for (let gy = minY; gy <= maxY; gy++) {
+          const bucket = grid.get(gx * 65536 + gy);
+          if (!bucket) continue;
+          for (const other of bucket) {
+            if (other.left < box.right + 5 && other.right + 5 > box.left
+              && other.top < box.bottom + 4 && other.bottom + 4 > box.top) return true;
+          }
+        }
+      }
+      return false;
+    }
+
+    for (const box of preOccupied) insertBox(box);
+
     const labelBounds = {
       left: snapshot.area.left,
       right: snapshot.area.right,
@@ -670,18 +1137,19 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
       + (node.kind === "person" ? (node.landmark ? 9 : 4) : node.depth === snapshot.level ? 6 : 2);
     const ordered = [...snapshot.nodes].sort((a, b) => priority(b) - priority(a));
 
-    const overlaps = box => occupied.some(other =>
-      other.left < box.right + 5 && other.right + 5 > box.left &&
-      other.top < box.bottom + 4 && other.bottom + 4 > box.top);
-
     for (const node of ordered) {
-      const button = nodeElements.get(node.id);
+      const entry = nodePool.get(node.id);
+      if (!entry) continue;
+      const { button } = entry;
       if ((node.reveal ?? 1) < 0.48 && !node.selected) {
-        button.classList.remove("has-label");
+        if (entry.lastHasLabel) {
+          button.classList.remove("has-label");
+          entry.lastHasLabel = false;
+        }
         continue;
       }
-      const text = displayLabel(node);
-      const width = Math.min(185, Math.max(30, Array.from(text).length * 12.6));
+
+      const { width } = displayLabel(node);
       const height = 18;
       const { x, y } = node.screen;
       const offset = Math.round(computeGlyphDiameter(node, snapshot) * 0.56) + 7;
@@ -693,8 +1161,13 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
         [-(width / 2 + offset), -height / 2],
       ];
 
+      // Prefer previous successful quadrant first to prevent label hopping while orbiting!
+      const prevIdx = labelQuadrant.get(node.id) ?? 0;
+      const order = [prevIdx, 0, 1, 2, 3].filter((idx, pos, arr) => arr.indexOf(idx) === pos);
+
       let placed = null;
-      for (const [lx, ly] of candidates) {
+      for (const idx of order) {
+        const [lx, ly] = candidates[idx];
         const box = {
           left: x + lx - width / 2,
           right: x + lx + width / 2,
@@ -704,30 +1177,45 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
         if (inside({ x: box.left, y: box.top }, labelBounds)
           && inside({ x: box.right, y: box.bottom }, labelBounds)
           && !overlaps(box)) {
-          placed = { lx, ly, box };
+          placed = { idx, lx, ly, box };
           break;
         }
       }
 
       if (placed) {
-        button.classList.add("has-label");
-        button.style.setProperty("--lx", placed.lx.toFixed(1) + "px");
-        button.style.setProperty("--ly", placed.ly.toFixed(1) + "px");
-        occupied.push(placed.box);
+        labelQuadrant.set(node.id, placed.idx);
+        if (!entry.lastHasLabel) {
+          button.classList.add("has-label");
+          entry.lastHasLabel = true;
+        }
+        const lxStr = placed.lx.toFixed(1) + "px";
+        const lyStr = placed.ly.toFixed(1) + "px";
+        if (lxStr !== entry.lastLx) {
+          button.style.setProperty("--lx", lxStr);
+          entry.lastLx = lxStr;
+        }
+        if (lyStr !== entry.lastLy) {
+          button.style.setProperty("--ly", lyStr);
+          entry.lastLy = lyStr;
+        }
+        insertBox(placed.box);
       } else {
-        button.classList.remove("has-label");
-        button.style.setProperty("--lx", "0px");
-        button.style.setProperty("--ly", offset + "px");
+        if (entry.lastHasLabel) {
+          button.classList.remove("has-label");
+          entry.lastHasLabel = false;
+        }
       }
     }
   }
 
-  function draw(snapshot) {
-    // 1. Single fast canvas pass: sky, parallax stars, domain clouds, orbits & astrolabe reticle
-    cosmosCanvas.render(snapshot);
+  function draw(snapshot, options = {}) {
+    lastSnapshot = snapshot;
 
-    // 2. Edges & Historical Hyperlanes
-    sync(edgeElements, snapshot.edges, item => item.edge.id, makeEdge, updateEdge);
+    // 1. Static Sky Layer — 0 redraws during steady orbit!
+    staticLayer.render(snapshot);
+
+    // 2. Dynamic Astrolabe + Unified Canvas Edges Layer
+    const dynamicStatus = dynamicLayer.render(snapshot, options);
 
     // 3. Region / Domain Celestial Inscriptions
     const labelTraditions = snapshot.size.width < 840 ? compactTraditions : overviewTraditions;
@@ -758,13 +1246,13 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
       regionBoxes.push({ left: region.center.x - w / 2, right: region.center.x + w / 2, top: y - 10, bottom: y + 10 });
     });
 
-    // 4. Remote Off-Screen Relation Beacons
+    // 4. Remote Off-Screen Relation Beacons (on True Curve Intersections!)
     const placedRemotes = [];
     const remoteBoxes = [];
     sync(remoteElements, snapshot.remotes, item => item.node.id, ({ node }) => {
       const button = dom("button", "beyond-node");
       button.type = "button";
-      button.textContent = displayLabel(node);
+      button.textContent = displayLabel(node).text;
       button.title = graph.nodes.get(node.personId).label + " · " + node.label;
       button.style.setProperty("--tone", nodeColor(node));
       button.addEventListener("click", () => onNode(node.id));
@@ -782,24 +1270,13 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
         }
       }
       placedRemotes.push({ x, y });
-      const w = Math.min(180, Array.from(displayLabel(item.node)).length * 12 + 34);
+      const w = Math.min(180, Array.from(displayLabel(item.node).text).length * 12 + 34);
       remoteBoxes.push({ left: x - w / 2, right: x + w / 2, top: y - 14, bottom: y + 14 });
       placeGpu(button, x, y);
     });
 
-    // 5. Pure Celestial Nodes — Zero width/height reflows! Pure GPU transform + scale!
-    sync(nodeElements, snapshot.nodes, node => node.id, makeNode, (button, node) => {
-      placeGpu(button, node.screen.x, node.screen.y);
-      const reveal = node.reveal ?? 1;
-      button.style.opacity = reveal.toFixed(3);
-      button.style.pointerEvents = reveal > 0.35 ? "auto" : "none";
-      button.classList.toggle("is-picked", node.selected);
-      button.classList.toggle("is-link-endpoint", node.highlighted);
-      button.classList.toggle("star-landmark", node.landmark && node.kind === "person");
-      const diameter = computeGlyphDiameter(node, snapshot) * (0.65 + 0.35 * reveal);
-      const scale = Math.max(0.28, diameter / GLYPH_BASE);
-      button.firstElementChild.style.transform = `scale(${scale.toFixed(3)})`;
-    });
+    // 5. Pure Celestial Nodes + Spatial-Grid Hysteresis Labels
+    syncNodes(snapshot);
     labelNodes(snapshot, [...regionBoxes, ...remoteBoxes]);
 
     // 6. Chronological Hairline Ticks
@@ -820,6 +1297,8 @@ export function createRenderer({ graph, viewport, sky, onNode, onEdge, onRegion,
       time.append(mark);
       return mark;
     }, (mark, tick) => placeGpu(mark, tick.x, timeY - 10));
+
+    return dynamicStatus;
   }
 
   return { draw };

@@ -13,9 +13,11 @@
 </head>
 <body>
   <main class="atlas" id="atlas" data-level="0" data-mode="history">
-    <canvas class="sky" id="sky" aria-hidden="true"></canvas>
+    <canvas class="sky sky-static" id="sky-static" aria-hidden="true"></canvas>
+    <canvas class="sky sky-dynamic" id="sky-dynamic" aria-hidden="true"></canvas>
     <section id="map-panel" class="map-panel" aria-label="西方思想史图谱">
       <div id="viewport" tabindex="0" role="region" aria-label="哲学地图。滚轮、双指或加减键缩放，拖动或方向键平移，Home 键返回全景。"></div>
+      <div id="edge-navigator" class="edge-navigator" tabindex="0" role="button" aria-label="可见关系导航：按左右方向键切换当前屏幕内的关系连线，按回车打开详情"></div>
     </section>
 
     <header class="masthead">
@@ -61,6 +63,7 @@
     <footer class="map-footer">
       <div class="map-legend" id="map-legend" aria-label="连线图例"></div>
       <div class="map-tools" aria-label="图谱视图控制">
+        <button id="orbit-switch" class="control mode-toggle" type="button" aria-pressed="true" title="开启或暂停星系与卫星的星仪公转">星仪运转</button>
         <button id="dialogue-switch" class="control mode-toggle" type="button" aria-pressed="false" title="显示跨时代哲学家核心问题对读线（非有向历史影响）">问题对读</button>
         <button id="line-switch" class="control mode-toggle" type="button" aria-pressed="false">主线</button>
         <div class="zoom-tools">

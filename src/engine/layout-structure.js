@@ -78,7 +78,8 @@ export function layoutStructure(graph, systems = createSystems(graph)) {
       const members = byTradition.get(id);
       members.sort((a, b) => Number(landmarks.has(b.root.id)) - Number(landmarks.has(a.root.id))
         || a.root.record.born - b.root.record.born);
-      const points = placeTraditionMembers(members, { x: center.x + offset.x, y: center.y + offset.y }, 15);
+      const wider = (domain.id === "metaphysics" || domain.id === "politics") && members.length >= 5;
+      const points = placeTraditionMembers(members, { x: center.x + offset.x, y: center.y + offset.y }, wider ? 17 : 15);
       for (const [personId, point] of points) {
         anchors.set(personId, point);
         radii.set(personId, landmarks.has(personId) ? 14 : 11);

@@ -51,25 +51,31 @@ export function createGraph(data) {
     const domainId = (person.domain && validDomains.has(person.domain))
       ? person.domain
       : domainByTradition.get(primaryId);
+    const internalEdges = [];
+    function addInternalEdge(edge) {
+      internalEdges.push(edge);
+      addEdge(edge, [edge.from, edge.to]);
+    }
+
     systems.set(person.id, {
       root, themes, works, sectionsByWork, traditions, primaryId,
-      domainId,
+      domainId, internalEdges, sections: Array.from(sectionsByWork.values()).flat(),
     });
 
     for (const theme of themes) {
       for (const workId of theme.record.workIds) {
-        addEdge({ id: JSON.stringify(["theme-work", theme.id, workId]), kind: "theme-work",
-          from: theme.id, to: workId }, [theme.id, workId]);
+        addInternalEdge({ id: JSON.stringify(["theme-work", theme.id, workId]), kind: "theme-work",
+          from: theme.id, to: workId });
       }
     }
     for (const { from, to, label, note } of person.themeRelations) {
-      addEdge({ id: JSON.stringify(["theme-relation", from, to, label]), kind: "theme-relation",
-        from, to, label, note }, [from, to]);
+      addInternalEdge({ id: JSON.stringify(["theme-relation", from, to, label]), kind: "theme-relation",
+        from, to, label, note });
     }
     for (const [workId, sections] of sectionsByWork) {
       for (const section of sections) {
-        addEdge({ id: JSON.stringify(["work-section", workId, section.id]), kind: "work-section",
-          from: workId, to: section.id }, [workId, section.id]);
+        addInternalEdge({ id: JSON.stringify(["work-section", workId, section.id]), kind: "work-section",
+          from: workId, to: section.id });
       }
     }
   }
@@ -85,6 +91,7 @@ export function createGraph(data) {
     if (!Object.hasOwn(edge, "fromPerson")) {
       return { from: edge.from, to: edge.to };
     }
+    if (edge.endpoints?.[level]) return edge.endpoints[level];
     return {
       from: resolveEndpoint(edge.fromPerson, edge.fromNode, level),
       to: resolveEndpoint(edge.toPerson, edge.toNode, level),
@@ -93,8 +100,8 @@ export function createGraph(data) {
 
   const historyEdges = data.edges.map(record => ({ ...record, kind: "history" }));
   for (const edge of historyEdges) {
-    const endpoints = [0, 1, 2].flatMap(level => Object.values(resolveEdgeEndpoints(edge, level)));
-    addEdge(edge, endpoints);
+    edge.endpoints = [0, 1, 2].map(level => resolveEdgeEndpoints(edge, level));
+    addEdge(edge, edge.endpoints.flatMap(({ from, to }) => [from, to]));
   }
 
   return { data, nodes, systems, edges, historyEdges, edgesByNode, traditionById, resolveEdgeEndpoints };

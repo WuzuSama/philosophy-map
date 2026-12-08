@@ -14,6 +14,10 @@ export function semanticLevel(zoom) {
   return zoom >= SYSTEM_ZOOM ? 1 : 0;
 }
 
+export function orbitHandoff(zoom) {
+  return smooth(clamp((zoom - 18) / (SECTION_ZOOM - 18), 0, 1));
+}
+
 export function expandMix(zoom) {
   return smooth(clamp((zoom - 2.2) / (SYSTEM_ZOOM - 2.2), 0, 1));
 }
@@ -56,6 +60,13 @@ export function createCamera(invalidate, { reducedMotion = () => false } = {}) {
   let frame = area;
   let pose = { x: 0, y: 0, zoom: 1, unit: 1 };
   let flight = null;
+  let gestureActive = false;
+
+  function setGestureActive(active) {
+    if (gestureActive === Boolean(active)) return;
+    gestureActive = Boolean(active);
+    invalidate();
+  }
 
   const project = (point, view = pose) => ({
     x: (point.x - view.x) * view.zoom * view.unit + size.width / 2,
@@ -127,6 +138,7 @@ export function createCamera(invalidate, { reducedMotion = () => false } = {}) {
   }
 
   return {
+    isMoving: () => Boolean(flight), isGestureActive: () => gestureActive, setGestureActive,
     measure, fitUnit, project, unproject, locate, zoomBy, pan, tick,
     get pose() { return pose; },
     get size() { return size; },
@@ -134,10 +146,15 @@ export function createCamera(invalidate, { reducedMotion = () => false } = {}) {
   };
 }
 
-export function bindCameraInput(viewport, { zoom, pan, home }) {
+export function bindCameraInput(viewport, { zoom, pan, home, setGestureActive = () => {} }) {
   const contacts = new Map();
   let suppressClick = false;
   let previous;
+  let wheelTimer;
+
+  function updateGesture() {
+    setGestureActive(Boolean(wheelTimer || contacts.size && suppressClick));
+  }
 
   function gesture() {
     const [a, b] = contacts.values();
@@ -153,6 +170,12 @@ export function bindCameraInput(viewport, { zoom, pan, home }) {
 
   viewport.addEventListener("wheel", event => {
     event.preventDefault();
+    clearTimeout(wheelTimer);
+    wheelTimer = setTimeout(() => {
+      wheelTimer = null;
+      updateGesture();
+    }, 160);
+    updateGesture();
     const step = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? viewport.clientHeight : 1;
     // Gentle logarithmic wheel factor with smooth eased glide
     const factor = Math.exp(clamp(-event.deltaY * step * .00165, -.38, .38));
@@ -164,6 +187,7 @@ export function bindCameraInput(viewport, { zoom, pan, home }) {
     if (!contacts.size) suppressClick = false;
     contacts.set(event.pointerId, local(event));
     if (contacts.size > 1) suppressClick = true;
+    updateGesture();
     previous = gesture();
   });
 
@@ -176,6 +200,7 @@ export function bindCameraInput(viewport, { zoom, pan, home }) {
     const dy = next.y - previous.y;
     if (!suppressClick && Math.hypot(dx, dy) < 5) return;
     suppressClick = true;
+    updateGesture();
     if (!viewport.hasPointerCapture(event.pointerId)) viewport.setPointerCapture(event.pointerId);
     pan(dx, dy);
     if (next.gap && previous.gap) zoom(next.gap / previous.gap, next, 0);
@@ -184,6 +209,7 @@ export function bindCameraInput(viewport, { zoom, pan, home }) {
 
   function release(event) {
     contacts.delete(event.pointerId);
+    updateGesture();
     previous = gesture();
   }
 

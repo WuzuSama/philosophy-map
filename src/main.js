@@ -1,8 +1,13 @@
-import { bindCameraInput, centerOf, createCamera, semanticLevel, SYSTEM_ZOOM, SECTION_ZOOM, SYSTEM_FOCUS, MAX_ZOOM } from "./engine/camera.js";
+import {
+  bindCameraInput, centerOf, createCamera, semanticLevel, systemReveal,
+  SYSTEM_ZOOM, SECTION_ZOOM, SYSTEM_FOCUS, MAX_ZOOM,
+} from "./engine/camera.js";
+import { createEdgeRoutingMemory } from "./engine/edge-geometry.js";
 import { createGraph } from "./engine/graph-model.js";
 import { boundsOf, createSystems, mixPoint } from "./engine/layout.js";
 import { layoutHistory } from "./engine/layout-history.js";
 import { layoutStructure } from "./engine/layout-structure.js";
+import { createOrbitController } from "./engine/orbit.js";
 import { makeSnapshot, nodePosition, rootPosition } from "./engine/scene.js";
 import { createState } from "./engine/state.js";
 import { createRenderer } from "./ui/canvas-renderer.js";
@@ -14,15 +19,24 @@ const layouts = { history: layoutHistory(graph, geometries), structure: layoutSt
 const landmarks = new Set(graph.data.layouts.history.landmarkIds);
 const state = createState(graph);
 const viewport = document.getElementById("viewport");
+const edgeNav = document.getElementById("edge-navigator");
 const navigation = document.querySelector(".map-navigation");
 const footer = document.querySelector(".map-footer");
 const sheet = document.getElementById("reading-panel");
 const reducedMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 const layout = () => layouts[state.value.mode];
 
+const orbit = createOrbitController({ graph, reducedMotion });
+const routingMemory = createEdgeRoutingMemory();
+
 let frame = 0;
 let transition = null;
 let tracked = null;
+let lastVisibleSystems = [];
+let lastSnapshot = null;
+let keyboardFocusId = null;
+let navEdgeId = null;
+let resetPhasesAtHome = false;
 
 function invalidate() {
   if (!frame) frame = requestAnimationFrame(draw);
@@ -35,9 +49,31 @@ function positionRoot(id, zoom) {
   return transition ? mixPoint(transition.origin(id, zoom), target, transition.mix) : target;
 }
 
+function positionNode(node, zoom) {
+  return nodePosition(layout(), node, rootPosition(layout(), node.personId, zoom), zoom, orbit);
+}
+
+function resolveAstrolabeTarget(level) {
+  for (const id of [keyboardFocusId, state.value.hovered, state.value.selected]) {
+    if (!id) continue;
+    if (graph.nodes.has(id)) return id;
+    const edge = graph.edges.get(id);
+    if (edge) {
+      if (tracked?.kind === "edge-end" && graph.nodes.has(tracked.id)) return tracked.id;
+      const { from } = graph.resolveEdgeEndpoints(edge, level);
+      if (graph.nodes.has(from)) return from;
+    }
+  }
+  return null;
+}
+
 function draw(now) {
   frame = 0;
+  const wasMoving = camera.isMoving();
   const moving = camera.tick(now);
+  if (wasMoving && !moving) {
+    orbit.unlockTransient("flight");
+  }
   if (transition && semanticLevel(camera.pose.zoom) === 0) {
     transition.start ??= now;
     const progress = Math.min(1, (now - transition.start) / 420);
@@ -46,10 +82,32 @@ function draw(now) {
   } else if (transition?.start != null || transition && !moving) {
     transition = null;
   }
-  const snapshot = makeSnapshot({ graph, layout: layout(), state, camera, positionRoot, landmarks });
-  renderer.draw(snapshot);
+
+  if (resetPhasesAtHome && systemReveal(camera.pose.zoom) <= 0.01) {
+    orbit.resetPhases();
+    resetPhasesAtHome = false;
+  }
+
+  const orbitStatus = orbit.step(now, {
+    layout: layout(), state, camera, visibleSystems: lastVisibleSystems,
+    activeHoveredEdge: state.value.hovered,
+  });
+
+  const snapshot = makeSnapshot({
+    graph, layout: layout(), state, camera, positionRoot, landmarks,
+    orbit, routingMemory, now, transitionMix: transition ? transition.mix : 1,
+  });
+  lastVisibleSystems = snapshot.visibleSystems;
+  lastSnapshot = snapshot;
+
+  const astrolabeActive = Boolean(state.value.orbitEnabled) && !reducedMotion() && !document.hidden;
+  const explicitTarget = resolveAstrolabeTarget(snapshot.level);
+  const dynamicStatus = renderer.draw(snapshot, { now, astrolabeActive, explicitTarget });
   hud.updateCamera(snapshot);
-  if (moving || transition) invalidate();
+
+  if (moving || transition || orbitStatus.animating || dynamicStatus.animating || (wasMoving && !moving)) {
+    invalidate();
+  }
 }
 
 function measure() {
@@ -58,14 +116,14 @@ function measure() {
   const y = navigation.getBoundingClientRect().bottom;
   const bottom = footer.getBoundingClientRect().top;
   const top = Math.min(y + 12, height - 1);
-  const frame = { left: 18, top, right: width - 18, bottom: Math.max(top + 1, bottom - 20) };
+  const frameBox = { left: 18, top, right: width - 18, bottom: Math.max(top + 1, bottom - 20) };
   sheet.style.setProperty("--panel-top", Math.ceil(top + 2) + "px");
   sheet.style.setProperty("--panel-bottom", Math.ceil(Math.max(58, height - bottom + 12)) + "px");
   const obstruction = sheet.inert ? null : {
     left: sheet.offsetLeft, top: sheet.offsetTop, right: sheet.offsetLeft + sheet.offsetWidth,
     bottom: sheet.offsetTop + sheet.offsetHeight,
   };
-  camera.measure({ width, height }, frame, obstruction);
+  camera.measure({ width, height }, frameBox, obstruction);
 }
 
 function overviewBounds() {
@@ -90,15 +148,12 @@ function locateHome(duration) {
 }
 
 function home() {
+  resetPhasesAtHome = true;
   state.close();
   state.change({ selected: null, hovered: null });
   state.clearFilters();
   measure();
   locateHome();
-}
-
-function positionNode(node, zoom) {
-  return nodePosition(layout(), node, rootPosition(layout(), node.personId, zoom), zoom);
 }
 
 function clampZoom(value, min, max) {
@@ -120,10 +175,9 @@ function personSystemZoom(personId, safeSpan, unit) {
 
 function workSatelliteZoom(workNode, safeSpan, unit) {
   const geometry = geometries.get(workNode.personId);
-  const orbit = geometry?.orbits.find(item => item.depth === 2 && item.nodeId === workNode.id);
-  const satRadius = orbit?.radius ?? 3.4;
+  const orbitRing = geometry?.orbits.find(item => item.depth === 2 && item.nodeId === workNode.id);
+  const satRadius = orbitRing?.radius ?? 3.4;
   const count = workNode.record.sections.length;
-  // Scale ring radius to section count so multi-chapter works (e.g. 6 chapters) have clean label clearance.
   const desiredRingPx = Math.min(safeSpan * 0.34, Math.max(125, 100 + count * 22));
   return clampZoom(desiredRingPx / Math.max(1e-4, satRadius * unit), 28, 66);
 }
@@ -168,10 +222,23 @@ function nodeZoom(node, preserveHigher = false) {
   return preserveHigher ? Math.max(camera.pose.zoom, target) : target;
 }
 
+function lockFlightForNodes(nodes) {
+  const personIds = [];
+  const workIds = [];
+  for (const node of nodes) {
+    if (!node) continue;
+    personIds.push(node.personId);
+    if (node.kind === "work") workIds.push(node.id);
+    if (node.workId) workIds.push(node.workId);
+  }
+  orbit.lockTransient("flight", personIds, workIds);
+}
+
 function locateNode(id, duration, preserveHigher = false) {
   const node = graph.nodes.get(id);
+  resetPhasesAtHome = false;
+  lockFlightForNodes([node]);
   tracked = { kind: "node", id };
-  // Use stable full-frame baseUnit so opening/closing the reading sheet never shrinks the cosmos.
   camera.locate(zoom => positionNode(node, zoom), nodeZoom(node, preserveHigher), baseUnit(), duration);
 }
 
@@ -189,9 +256,9 @@ function filtersFor(ids) {
 function selectNode(id, nested = false) {
   const previous = state.value.selected ? graph.nodes.get(state.value.selected) : null;
   const node = graph.nodes.get(id);
+  lockFlightForNodes([node]);
   state.select(id, { kind: "node", id }, nested, filtersFor([node.personId]));
   measure();
-  // Never zoom out when drilling deeper or clicking sibling nodes; re-frame cleanly when switching person or stepping up a tier.
   const preserveHigher = Boolean(
     !previous
     || (previous.personId === node.personId && focusTier(node) >= focusTier(previous)),
@@ -201,6 +268,8 @@ function selectNode(id, nested = false) {
 
 function selectEdge(id, nested = false) {
   const edge = graph.edges.get(id);
+  const ep2 = graph.resolveEdgeEndpoints(edge, 2);
+  lockFlightForNodes([graph.nodes.get(ep2.from), graph.nodes.get(ep2.to)]);
   state.select(id, { kind: "relation", id }, nested);
   measure();
   const { from, to } = graph.resolveEdgeEndpoints(edge, semanticLevel(camera.pose.zoom));
@@ -216,6 +285,8 @@ function selectEdge(id, nested = false) {
 }
 
 function fitEdge(edge, duration) {
+  const ep2 = graph.resolveEdgeEndpoints(edge, 2);
+  lockFlightForNodes([graph.nodes.get(ep2.from), graph.nodes.get(ep2.to)]);
   const filters = filtersFor([edge.fromPerson, edge.toPerson]);
   if (Object.keys(filters).some(key => filters[key] !== state.value.filters[key])) state.change({ filters });
   measure();
@@ -252,8 +323,9 @@ function refocus(duration) {
   if (tracked.kind === "edge") return fitEdge(tracked.edge, duration);
   if (tracked.kind === "edge-end") {
     const { id, zoom } = tracked;
-    return camera.locate(value => positionNode(graph.nodes.get(id), value), zoom,
-      baseUnit(), duration);
+    const target = graph.nodes.get(id);
+    lockFlightForNodes([target]);
+    return camera.locate(value => positionNode(target, value), zoom, baseUnit(), duration);
   }
   locateHome(duration);
 }
@@ -277,8 +349,10 @@ function toggleDomainFilter() {
 
 function setTradition(id) {
   state.close();
-  state.change({ filters: { ...state.value.filters, tradition: id }, hovered: null,
-    selected: null, region: state.value.mode === "history" ? id : state.value.region });
+  state.change({
+    filters: { ...state.value.filters, tradition: id }, hovered: null,
+    selected: null, region: state.value.mode === "history" ? id : state.value.region,
+  });
   measure();
   if (id) fitPeople(state.filterPeople().map(system => system.root.id));
   else if (state.value.region) setDomain(state.value.region);
@@ -306,6 +380,7 @@ function setMode(mode) {
 }
 
 function zoom(multiplier, screen = centerOf(camera.area), duration = 220) {
+  resetPhasesAtHome = false;
   tracked = null;
   camera.zoomBy(multiplier, screen, (world, before, after) => {
     let nearest;
@@ -336,22 +411,109 @@ function backPanel() {
   measure();
   if (entry?.kind === "node") locateNode(entry.id);
   else if (entry?.kind === "relation") {
-    const { from } = graph.resolveEdgeEndpoints(graph.edges.get(entry.id), semanticLevel(camera.pose.zoom));
+    const edge = graph.edges.get(entry.id);
+    const { from } = graph.resolveEdgeEndpoints(edge, semanticLevel(camera.pose.zoom));
     const target = graph.nodes.get(from);
+    lockFlightForNodes([target]);
     tracked = { kind: "edge-end", id: from, zoom: camera.pose.zoom };
     camera.locate(zoom => positionNode(target, zoom), camera.pose.zoom);
   } else refocus();
 }
 
-const hud = createHud({ graph, state, actions: {
-  selectNode, selectEdge, locateNode, fitEdge, setEra, setDomain, toggleDomainFilter,
-  setTradition, setMode, home, zoom, closePanel, backPanel,
-} });
+/* ==========================================================================
+   Keyboard-Accessible Visible Edge Navigator (Preserves Full Edge A11y on Canvas)
+   ========================================================================== */
+
+function interactiveVisibleEdges() {
+  if (!lastSnapshot) return [];
+  return lastSnapshot.edges
+    .filter(item => item.edge.kind !== "work-section" && (item.reveal ?? 1) > 0.15)
+    .sort((a, b) => a.edge.id.localeCompare(b.edge.id));
+}
+
+function describeEdge(item) {
+  const { edge, from, to } = item;
+  const a = graph.nodes.get(from)?.label ?? "";
+  const b = graph.nodes.get(to)?.label ?? "";
+  const type = edge.type ?? (edge.kind === "theme-work" ? "问题与著作" : edge.label || "关联");
+  return `${a} · ${type} · ${b}`;
+}
+
+function updateEdgeNavigator(step = 0) {
+  if (!edgeNav) return;
+  const list = interactiveVisibleEdges();
+  if (!list.length) {
+    navEdgeId = null;
+    edgeNav.textContent = "当前视野暂无可交互关系连线";
+    edgeNav.setAttribute("aria-label", edgeNav.textContent);
+    return;
+  }
+  let idx = list.findIndex(item => item.edge.id === (navEdgeId || state.value.selected || state.value.hovered));
+  if (idx < 0) idx = 0;
+  else if (step) idx = (idx + step + list.length) % list.length;
+  const chosen = list[idx];
+  navEdgeId = chosen.edge.id;
+  keyboardFocusId = navEdgeId;
+  orbit.setKeyboardFocus(navEdgeId);
+  if (state.value.hovered !== navEdgeId) state.change({ hovered: navEdgeId });
+  const text = `可见关系 (${idx + 1}/${list.length})：${describeEdge(chosen)}`;
+  edgeNav.textContent = text;
+  edgeNav.setAttribute("aria-label", `${text}。按左右方向键切换，回车打开详情。`);
+}
+
+if (edgeNav) {
+  edgeNav.addEventListener("focus", () => updateEdgeNavigator(0));
+  edgeNav.addEventListener("blur", () => {
+    if (keyboardFocusId === navEdgeId) {
+      keyboardFocusId = null;
+      orbit.setKeyboardFocus(null);
+    }
+    if (state.value.hovered === navEdgeId) state.change({ hovered: null });
+    navEdgeId = null;
+  });
+  edgeNav.addEventListener("keydown", event => {
+    if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+      event.preventDefault();
+      event.stopPropagation();
+      updateEdgeNavigator(1);
+    } else if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+      event.preventDefault();
+      event.stopPropagation();
+      updateEdgeNavigator(-1);
+    } else if ((event.key === "Enter" || event.key === " ") && navEdgeId) {
+      event.preventDefault();
+      event.stopPropagation();
+      selectEdge(navEdgeId);
+    }
+  });
+}
+
+const hud = createHud({
+  graph, state, actions: {
+    selectNode, selectEdge, locateNode, fitEdge, setEra, setDomain, toggleDomainFilter,
+    setTradition, setMode, home, zoom, closePanel, backPanel,
+  },
+});
+
 const renderer = createRenderer({
-  graph, viewport, sky: document.getElementById("sky"),
-  onNode: selectNode, onEdge: selectEdge,
+  graph, viewport,
+  skyStatic: document.getElementById("sky-static"),
+  skyDynamic: document.getElementById("sky-dynamic"),
+  onNode: selectNode,
+  onEdge: selectEdge,
   onRegion: (kind, id) => kind === "domain" ? setDomain(id) : setTradition(id),
-  onHover: id => state.value.hovered !== id && state.change({ hovered: id }),
+  onHover: id => {
+    if (state.value.hovered !== id) state.change({ hovered: id });
+  },
+  onPointer: point => {
+    orbit.setPointer(point);
+    if (systemReveal(camera.pose.zoom) > 0.05 && state.value.orbitEnabled) invalidate();
+  },
+  onFocusNode: id => {
+    keyboardFocusId = id;
+    orbit.setKeyboardFocus(id);
+    invalidate();
+  },
   onBackground: () => {
     tracked = null;
     state.change({ selected: null });
@@ -365,9 +527,27 @@ state.subscribe((next, before) => {
   if (next.panel !== before.panel) measure();
   if (next.mode !== before.mode || next.filters !== before.filters || next.region !== before.region
     || next.selected !== before.selected || next.hovered !== before.hovered || next.mainOnly !== before.mainOnly
-    || next.showDialogues !== before.showDialogues || next.panel !== before.panel) invalidate();
+    || next.showDialogues !== before.showDialogues || next.orbitEnabled !== before.orbitEnabled
+    || next.panel !== before.panel) invalidate();
 });
-bindCameraInput(viewport, { zoom, home, pan(dx, dy) { tracked = null; camera.pan(dx, dy); } });
+
+document.addEventListener("visibilitychange", () => {
+  orbit.setHidden(document.hidden);
+  if (!document.hidden && state.value.orbitEnabled && systemReveal(camera.pose.zoom) > 0.05) {
+    invalidate();
+  }
+});
+
+bindCameraInput(viewport, {
+  zoom, home,
+  setGestureActive: camera.setGestureActive,
+  pan(dx, dy) {
+    resetPhasesAtHome = false;
+    tracked = null;
+    camera.pan(dx, dy);
+  },
+});
+
 const resizing = new ResizeObserver(() => {
   measure();
   refocus(0);

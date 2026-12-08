@@ -28,7 +28,7 @@ export function createState(graph) {
     mode: "history", filters: { era: "", domain: "", tradition: "" }, region: "",
     selected: null, hovered: null, panel: [], query: "", category: "person", indexPerson: "",
     indexQuery: "", traditionQuery: "",
-    mainOnly: true, showDialogues: false,
+    orbitEnabled: true, mainOnly: true, showDialogues: false,
   };
 
   function change(next) {
@@ -37,11 +37,17 @@ export function createState(graph) {
     for (const listener of listeners) listener(value, before);
   }
 
+  const filtered = new WeakMap();
+  let lastHighlight;
+
   function filterPeople(filters = value.filters) {
-    return Array.from(graph.systems.values()).filter(system =>
+    if (filtered.has(filters)) return filtered.get(filters);
+    const systems = Array.from(graph.systems.values()).filter(system =>
       (!filters.era || system.root.record.era === filters.era)
       && (!filters.domain || system.domainId === filters.domain)
       && (!filters.tradition || system.traditions.some(member => member.traditionId === filters.tradition)));
+    filtered.set(filters, systems);
+    return systems;
   }
 
   function search(query, category, personId) {
@@ -65,6 +71,9 @@ export function createState(graph) {
   }
 
   function highlight(level) {
+    const { selected, hovered } = value;
+    if (lastHighlight && lastHighlight.selected === selected && lastHighlight.hovered === hovered
+      && lastHighlight.level === level) return lastHighlight.result;
     const nodeIds = new Set();
     const edgeIds = new Set();
     for (const id of [value.selected, value.hovered]) {
@@ -81,7 +90,9 @@ export function createState(graph) {
         nodeIds.add(to);
       }
     }
-    return { nodeIds, edgeIds };
+    const result = { nodeIds, edgeIds };
+    lastHighlight = { selected, hovered, level, result };
+    return result;
   }
 
   return {

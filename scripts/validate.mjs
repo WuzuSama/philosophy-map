@@ -264,7 +264,7 @@ function validateGeometry(data) {
   const graph = createGraph(data);
   const systems = createSystems(graph);
   const radii = new Map();
-  for (const [id, { points, radius }] of systems) {
+  for (const [id, { points, radius, workMeta }] of systems) {
     radii.set(id, radius);
     const nodeRadii = new Map();
     for (const [nodeId, point] of points) {
@@ -275,6 +275,21 @@ function validateGeometry(data) {
     const system = graph.systems.get(id);
     for (const work of system.works) {
       const sections = system.sectionsByWork.get(work.id);
+      const meta = workMeta.get(work.id);
+      assert.equal(meta.sectionCount, sections.length, work.id);
+      const point = points.get(work.id);
+      assert.equal(point.satelliteRadius, meta.satelliteRadius, work.id);
+      assert.equal(point.maxSectionRadius, meta.maxSectionRadius, work.id);
+      for (const section of sections) {
+        const offset = points.get(section.id);
+        assert(Math.hypot(offset.x - point.x - offset.localX, offset.y - point.y - offset.localY) <= 1e-9, section.id);
+        assert(Math.abs(Math.hypot(offset.localX, offset.localY) - meta.satelliteRadius) <= 1e-9, section.id);
+        assert(offset.radius <= meta.maxSectionRadius, section.id);
+      }
+      if (sections.length) {
+        assert(Math.hypot(point.x, point.y) + meta.satelliteRadius + meta.maxSectionRadius <= radius + 1e-9,
+          `${work.id}: satellite orbit exceeds system envelope`);
+      }
       assert.deepEqual(sections.map(section => section.id), work.record.sections.map(section => section.id));
       assert(sections.every(section => section.depth === 2 && section.workId === work.id && points.has(section.id)));
     }
