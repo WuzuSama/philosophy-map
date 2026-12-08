@@ -11,43 +11,412 @@
   "dates": "1759–1797",
   "era": "modern",
   "domain": "ethics",
-  "maturity": "catalog",
-  "summary": "现代女性主义哲学的伟大先驱。针对法国大革命人权宣言将女性排除在外的虚伪以及卢梭《爱弥儿》对女性顺从天性的设定，沃斯通克拉夫特雄辩地论证：女性展现的软弱与虚荣并非天性，而是匮乏理性教育的制度产物。",
+  "maturity": "deep",
+  "summary": "现代女性主义政治哲学与启蒙激进共和主义的奠基先驱。在 1790 年代“英国大革命论战”中，她先以《人权辩护》率先正面反击柏克对世袭等级与骑士风度的辩护；继而在《女权辩护》中直指法国革命制宪者与卢梭《爱弥儿》将女性排斥出公民理性的自相矛盾，雄辩论证所谓软弱虚荣的“女性天性”实为匮乏教育与依附婚姻的制度造物，要求以理性平等、男女同校公共教育及经济独立重建自由共和国。",
+  "scopeNote": "早年因家道中落先后任伴读、创办女子寄宿学校并担任爱尔兰贵族家庭女教师，亲身尝尽 18 世纪女性在教育与谋生上的结构困境；后结识伦敦激进出版人约瑟夫·约翰逊与理性异议派（理查德·普莱斯等人），成为专职撰稿人与书评人。1787 年初著《关于女儿教育的思考》，1790 年底仅用数周写成《人权辩护》率先迎战柏克《法国革命反思录》；1792 年初刊行代表作《女权辩护》（原拟续写第二部专论女性法律与政治地位而未竟）；1792 年底亲赴巴黎目睹法国革命风云并撰写《法国大革命历史与道德观》（1794）；1796 年出版畅销游记《瑞典、挪威与丹麦短居书简》；1797 年与哲学家威廉·戈德温结婚，产下女儿玛丽（即后来《弗兰肯斯坦》作者玛丽·雪莱）十余日后因产褥热早逝，戈德温次年整理出版其未完遗著小说《玛丽亚，或女性的冤屈》（1798）与《回忆录》。",
   "source": "https://plato.stanford.edu/entries/wollstonecraft/",
+  "additionalSources": [
+    {
+      "label": "SEP · Feminist Political Philosophy",
+      "url": "https://plato.stanford.edu/entries/feminism-political/"
+    },
+    {
+      "label": "SEP · Feminist Ethics",
+      "url": "https://plato.stanford.edu/entries/feminism-ethics/"
+    },
+    {
+      "label": "SEP · Edmund Burke",
+      "url": "https://plato.stanford.edu/entries/burke/"
+    },
+    {
+      "label": "Early Modern Texts · Mary Wollstonecraft 现代整理本",
+      "url": "https://www.earlymoderntexts.com/authors/wollstonecraft"
+    }
+  ],
+  "corpus": {
+    "note": "当代学术标准全集为 Janet Todd 与 Marilyn Butler 合编 7 卷本 The Works of Mary Wollstonecraft（Pickering & Chatto / New York UP, 1989：《人权辩护》与《女权辩护》收于 Vol. 5，《玛丽亚》收于 Vol. 1）。通行精校研究本包括剑桥政治思想史经典系列 A Vindication of the Rights of Men with A Vindication of the Rights of Woman（Sylvana Tomaselli 编注，Cambridge UP 1995）及牛津世界经典版（Janet Todd 编注）；Early Modern Texts 与 OLL、Project Gutenberg 提供公共领域全文。中文通行王蓁译《女权辩护》、杨丽等译《人权辩护·女权辩护》等。",
+    "references": [
+      {
+        "label": "SEP · Mary Wollstonecraft 主条目",
+        "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+      },
+      {
+        "label": "OLL · A Vindication of the Rights of Woman",
+        "url": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-woman"
+      },
+      {
+        "label": "OLL · A Vindication of the Rights of Men",
+        "url": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-men"
+      },
+      {
+        "label": "Project Gutenberg · Maria; Or, The Wrongs of Woman",
+        "url": "https://www.gutenberg.org/ebooks/134"
+      }
+    ]
+  },
   "keywords": [
     "女权辩护",
     "理性平等",
-    "公民教育"
+    "单一德性标准",
+    "批判苏菲教育",
+    "婚姻财产权",
+    "男女同校国民教育",
+    "反柏克保守主义"
+  ],
+  "featuredWorkTitles": [
+    "女权辩护",
+    "人权辩护",
+    "玛丽亚，或女性的冤屈"
   ],
   "themes": [
     {
-      "id": "wollstonecraft:theme:rational-equality",
-      "title": "理性平等与批判“女性天性论”",
-      "guide": "直指卢梭等人为男女设置双重德性标准的自相矛盾：如果德性建立在理性自主之上，剥夺女性的理性教育就是把她们贬为取悦男性的依附品。",
+      "id": "wollstonecraft:theme:natural-rights-burke",
+      "title": "驳柏克保守主义、自然权利与反世袭等级",
+      "guide": "在《人权辩护》中，沃斯通克拉夫特率先反击埃德蒙·柏克以“古老先例、崇敬偏见与贵族骑士风度”为法国旧制度辩护的保守立场，指出“先例”从来不能使暴政合法化，权利源于人类共享的理性与自然法；同时锋利揭穿柏克把美与软弱、崇高与威权绑定的性别化美学，揭示等级与财产垄断对底层民众的真实压迫。",
       "workIds": [
+        "wollstonecraft:work:rights-of-men",
         "wollstonecraft:work:rights-of-woman"
       ]
     },
     {
-      "id": "wollstonecraft:theme:republican-education",
-      "title": "平等教育与共和公民资格",
-      "guide": "主张男女同校的公共教育、经济独立与平等公民身份，论证没有家庭中的平等伙伴关系，就不可能建成真正自由的共和国。",
+      "id": "wollstonecraft:theme:rational-equality",
+      "title": "理性平等、单一德性与批判卢梭“女性天性论”",
+      "guide": "针对法国革命制宪者塔列朗拟将女孩排斥出公共学校以及卢梭《爱弥儿》卷五专为取悦男性而设的“苏菲式驯化教育”，沃斯通克拉夫特提出不可辩驳的道德哲学论证：如果德性只能建立在自主理性的自由选择之上，那么“德性并无性别之分”；剥夺女性的理性训练，实质上是把她们降格为精巧柔顺的感官玩物。",
       "workIds": [
-        "wollstonecraft:work:rights-of-woman"
+        "wollstonecraft:work:rights-of-woman",
+        "wollstonecraft:work:rights-of-men"
+      ]
+    },
+    {
+      "id": "wollstonecraft:theme:marriage-independence",
+      "title": "婚姻契约批判、财产权与女性经济公民独立",
+      "guide": "拒绝把性别压迫仅仅归咎于坏男人的私德，沃斯通克拉夫特敏锐切入经济依附与普通法“夫妻一体”（coverture）制度：当法律剥夺已婚女性的独立财产权与谋生职业，婚姻便沦为“合法卖淫”，迫使女性以矫饰顺从与阴谋狡黠换取生计。唯有保障女性拥有职业尊严、财产与公民代表权，婚姻才能从主奴支配升华为平等友谊。",
+      "workIds": [
+        "wollstonecraft:work:rights-of-woman",
+        "wollstonecraft:work:maria"
+      ]
+    },
+    {
+      "id": "wollstonecraft:theme:republican-education",
+      "title": "男女同校国民教育与共和公民德性",
+      "guide": "将共和主义“无支配即自由”（freedom as non-domination）理念彻底贯彻到家庭与学校之中：若家庭内部盛行丈夫专断与妻子狡黠周旋，就不可能培育出真正独立正直的共和国公民。沃斯通克拉夫特在《女权辩护》第 12 章据此设计了不分贫富与性别的公立走读学校方案，把平等公共教育确立为全面社会革命的枢纽。",
+      "workIds": [
+        "wollstonecraft:work:rights-of-woman",
+        "wollstonecraft:work:rights-of-men"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "wollstonecraft:theme:natural-rights-burke",
+      "to": "wollstonecraft:theme:rational-equality",
+      "label": "革命延伸",
+      "note": "在《人权辩护》以普遍理性击破贵族世袭等级后，沃斯通克拉夫特紧接着质问启蒙阵营本身：为何反抗君主专制的革命者却在家庭门口保留了男性对女性的“神圣君权”？"
+    },
+    {
+      "from": "wollstonecraft:theme:rational-equality",
+      "to": "wollstonecraft:theme:marriage-independence",
+      "label": "制度解剖",
+      "note": "单靠口头承认女性拥有理性还远远不够：只要婚姻法、财产权与体面职业继续向女性关闭，理性人格就必然在生存依附的锁链下枯萎变形。"
+    },
+    {
+      "from": "wollstonecraft:theme:marriage-independence",
+      "to": "wollstonecraft:theme:republican-education",
+      "label": "改革出路",
+      "note": "为彻底打破“缺乏教育→被迫依附婚姻→丧失公民独立”的恶性循环，男女同校、跨阶层走读的国民公共教育方案成为兼顾职业谋生与理智启蒙的根本制度出路。"
+    },
+    {
+      "from": "wollstonecraft:theme:natural-rights-burke",
+      "to": "wollstonecraft:theme:republican-education",
+      "label": "共和奠基",
+      "note": "反抗君权与反抗夫权共享同一共和自由内核——“不依附于任何人的任意意志”；公共教育既瓦解世袭等级傲慢，也锻造男女共治的公民德性。"
+    }
+  ],
   "works": [
     {
       "id": "wollstonecraft:work:rights-of-woman",
       "title": "女权辩护",
-      "aliases": [],
+      "aliases": [
+        "A Vindication of the Rights of Woman",
+        "为女权辩护"
+      ],
       "year": "1792",
+      "maturity": "deep",
+      "description": "现代女性主义政治与道德哲学的开山经典。面对法国大革命制宪报告把女性限制在家庭教育内的退步，以及卢梭等启蒙与礼仪作家把女性塑造成取悦男性附庸的流行教条，全书十三章以犀利的理性平等原则展开全面反击，把性别解放、婚姻改革与男女同校国民教育熔铸为一场“女性风尚的革命”。",
+      "attribution": "1792 年 1 月伦敦初版，同年推出修订二版；作者原计划撰写侧重法律权利的第二卷，因早逝未竟",
+      "edition": "献辞、导论及 13 章；Todd & Butler 全集 Vol. 5；剑桥政治思想史经典本（Sylvana Tomaselli 编注，1995）；中文通行王蓁等译本",
+      "source": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-woman",
+      "catalog": "https://www.gutenberg.org/ebooks/3420",
+      "additionalSources": [
+        {
+          "label": "Early Modern Texts · A Vindication of the Rights of Woman (PDF)",
+          "url": "https://www.earlymoderntexts.com/assets/pdfs/wollstonecraft1792.pdf"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：《女权辩护》绝非仅仅要求“女子读书识字”，而是一场直击启蒙双重标准的共和自由革命",
+        "summary": "读本书最须留意的是它的内在推演战略：沃斯通克拉夫特并不站在启蒙理性之外另起炉灶，而是用启蒙与共和主义自身奉为圭臬的“理性—德性—自由”三联柱，反戈一击戳穿男性启蒙者的自相矛盾。",
+        "location": "A Vindication of the Rights of Woman, Dedication & Chs. 1–13（Tomaselli 1995:65–294）",
+        "closeReading": "全书虽写作仓促、结构偶有重复，却贯穿着一条异常严密的哲学脉络：1）**先立普遍德性公理（献辞与第 1–4 章）**：在理性异议派神学与洛克联想心理学的基础上，论证人类一切真德性皆源自理性克制激情与独立判断，因此不可能存在一套男性的“自主德性”与另一套女性的“顺从德性”；2）**集中火力拆解父权教育意识形态（第 5–8 章）**：逐一解剖卢梭《爱弥儿》、福代斯布道集、格雷戈里《父亲给女儿们的遗训》如何联手把女性塑造成终生依附的感官玩偶；3）**转向制度、财产与公共教育重构（第 9–13 章）**：把女性从属地位与常备军、教士等级及世袭贵族等“非自然社会区分”并列，直指经济依附与封闭闺阁才是病根，并以男女同校国民教育收束全书。全书在 19 世纪直接启发了约翰·密尔《妇女的屈从地位》，在 20 世纪与波伏娃《第二性》形成纵深呼应。",
+        "sources": [
+          {
+            "label": "SEP · Mary Wollstonecraft §4",
+            "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+          },
+          {
+            "label": "OLL · A Vindication of the Rights of Woman",
+            "url": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-woman"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "wollstonecraft:work:rights-of-woman:sec:dedication-ch1-2-virtue",
+          "kind": "chapter",
+          "name": "致塔列朗献辞与第 1–2 章·理性无性别、单一德性与驳“女性顺从美德”",
+          "title": "《女权辩护》致塔列朗献辞与第 1–2 章·理性无性别、单一德性与驳“女性顺从美德”",
+          "location": "Dedicatory Letter to M. Talleyrand-Périgord；Ch. 1–2（Tomaselli 1995:67–108）",
+          "text": "书首献辞直面法国制宪会议代表塔列朗（其 1791 年《公共教育报告》仅向女孩开放至八岁的基础私塾）：沃斯通克拉夫特严辞质问，既然法国新宪法宣称人权建立在普遍理性之上，把占人口一半的女性排斥出公共教育与公民权利，岂非重演暴君凭武力压服臣民的旧戏？第 1–2 章随即构筑全书核心的**单一德性论证**：人类高于禽兽在于**理性**，通过理性克制冲动获得知识方能成就**德性**；若女性像男性一样拥有不朽的理性灵魂，德性就绝无男女双标之理。所谓温柔、顺从、娇弱与取悦他人的“女性特有美德”，根本不是美德，而是被刻意剥夺智识训练后养成的奴性；正如常备军士兵被军纪与炫耀制服驯化得只知盲从，中产阶层女性也在闺阁中被礼仪教条驯化成了只会用美貌与眼泪操弄主人的精致囚徒。",
+          "editorialPassage": true,
+          "reference": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-woman",
+          "readingNote": {
+            "title": "精读要点：“我并不希望女性拥有凌驾于男性之上的权力，而是希望她们拥有驾驭自身的权力”",
+            "summary": "这一经典警句精准界定了沃斯通克拉夫特的自由观：解放不是颠倒主奴位置，而是让每个理性存在者摆脱对他者任意意志的依附、实现道德自律。",
+            "location": "Ch. 2（On the Prevailing Opinion of a Sexual Character Discussed）& Ch. 4（Tomaselli 1995:87–108, 134）",
+            "closeReading": "精读开篇三节须抓住两处极其犀利的论证策略：1）**把“常备军”与“上流妇女”并列类比（第 2 章）**：当时英国共和派最痛恨腐化自由的常备军，沃斯通克拉夫特借用这一熟悉的政治修辞指出，士兵与贵族/中产女性所受的训练惊人相似——二者都被剥夺独立谋生与自主思考、沉迷于服饰仪态与浅薄礼节、只为取悦上级而活，从而一举证明女性的虚荣软弱绝非“生理天性”，而是**社会结构与早期联想习惯（呼应洛克《教育漫话》与《人类理智论》）**所塑造的畸形产物；2）**道德责任的两难逼问**：如果男性坚称女性天生缺乏理性而必须终生服从丈夫，那么就等于宣告女性不是完整道德主体、也无需为自身德行负责——男权论者一边剥夺女性理性工具，一边又苛责她们轻浮无德，实属彻头彻尾的逻辑自毁。",
+            "sources": [
+              {
+                "label": "SEP · Mary Wollstonecraft §4",
+                "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+              },
+              {
+                "label": "Early Modern Texts · Rights of Woman (Chs. 1–2)",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/wollstonecraft1792.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wollstonecraft:work:rights-of-woman:sec:ch5-critique-rousseau",
+          "kind": "chapter",
+          "name": "第 5 章第 1 节·正面驳斥卢梭《爱弥儿》“苏菲教育”与感性规训",
+          "title": "《女权辩护》第 5 章第 1 节·正面驳斥卢梭《爱弥儿》“苏菲教育”与感性规训",
+          "location": "Ch. 5 §1（Animadversions on Some of the Writers Who Have Rendered Women Objects of Pity, Bordering on Contempt；Tomaselli 1995:154–172）",
+          "text": "第 5 章第 1 节是思想史上最精彩的跨代正面交锋之一，锋芒直指沃斯通克拉夫特既钦佩其政治激进又深恶其性别专制的**卢梭**。在《爱弥儿》卷五中，卢梭一边为男孩爱弥儿精心设计了摆脱偏见、追寻真理的自主教育，一边却为女孩**苏菲**定下截然相反的法则：“女人专被造来取悦男人并受其征服”，因此女孩的整个教育必须围绕讨好男性、顺从权威、在乎舆论名声与从小压抑自身意志展开。沃斯通克拉夫特逐段引用并痛加剖析：卢梭竟公然主张“男孩须独立思考，女孩却应直接沿袭母亲与丈夫的宗教与意见”——这种为女性铺设的**“命运铁床”**彻底背叛了他自己在《社会契约论》高举的“服从自己为自己立的法才是自由”原则，反倒把狡诈奉承与感官魅惑塑造成女性在依附状态下唯一能动用的奴隶武器。",
+          "editorialPassage": true,
+          "reference": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-woman",
+          "readingNote": {
+            "title": "精读要点：从卢梭“爱弥儿与苏菲”到格雷戈里《遗训》——为何“过度感性化”（sensibility）是性别奴役的温柔陷阱？",
+            "summary": "沃斯通克拉夫特最痛心的发现是：18 世纪启蒙与感伤小说并没有用铁链锁住女性，而是通过赞美她们的脆弱、娇羞与“天然多情”，诱使她们主动把受奴役当成赞美。",
+            "location": "Ch. 5 §§1–3（逐条批驳卢梭《爱弥儿》卷五、福代斯与格雷戈里；Tomaselli 1995:154–189）",
+            "closeReading": "细读第 5 章需把握三处深层交锋：1）**戳穿卢梭“女孩天生爱玩洋娃娃”的假经验论**：卢梭辩称女孩从小爱打扮玩偶证明顺从取悦乃天性使然；沃斯通克拉夫特以敏锐的经验观察反击——被关在室内禁止奔跑游戏的小女孩除了模仿身旁母亲缝补装扮外别无他物可玩，把后天封闭环境逼出的偏好硬贴上“自然”标签，正是循环论证；2）**揭露“依附必然滋生阴谋”的权力辩证法**：卢梭其实承认苏菲会借眼泪、娇嗔与欲擒故纵暗中摆布爱弥儿，竟称之为两性巧妙互补；沃斯通克拉夫特犀利指出，这不过是暴君与宠妾之间彼此腐化的肮脏交易，绝无真爱与尊重可言；3）**延伸批判感伤主义**：本章后半段顺势批评苏格兰医生格雷戈里劝告女儿“即便健康聪慧也要假装虚弱无知以讨男人喜欢”，指出这种教导直接把虚假伪装制度化为女性的生存策略。",
+            "sources": [
+              {
+                "label": "SEP · Mary Wollstonecraft §4.2",
+                "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+              },
+              {
+                "label": "SEP · Feminist Political Philosophy",
+                "url": "https://plato.stanford.edu/entries/feminism-political/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wollstonecraft:work:rights-of-woman:sec:ch9-property-independence",
+          "kind": "chapter",
+          "name": "第 9 章·非自然等级之害、婚姻依附与女性经济及公民独立",
+          "title": "《女权辩护》第 9 章·非自然等级之害、婚姻依附与女性经济及公民独立",
+          "location": "Ch. 9（Of the Pernicious Effects Which Arise from the Unnatural Distinctions Established in Society；Tomaselli 1995:229–241）",
+          "text": "第 9 章将性别批判直接嵌入更宏阔的社会经济与政治结构分析，堪称全书最具激进锋芒的一章。沃斯通克拉夫特指出，世袭财富与非自然等级如同毒雾，同时腐化上位者的傲慢与下位者的谄媚——而**性别特权正是渗透每个家庭内部的世袭贵族制**。只要社会只给体面女性留下“嫁人求生”这一条窄路，婚姻就不可避免地堕落为**“合法卖淫”**；哪怕女性渴望成为合格的公民与贤明的母亲，缺乏经济独立与自主判断力的依附者既无法抵抗丈夫的荒唐专断，也无力教育出热爱自由的下一代。她由此大胆呼吁：女性必须拥有独立的**公民人格与法律保障**、可以体面行医、经商与务农等各类**谋生职业**，并且——尽管明知会让保守派捧腹大笑——**女性理应在议会与政府中拥有自己的政治代表，而不应被永远排除在她们必须服从的法律制定之外。**",
+          "editorialPassage": true,
+          "reference": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-woman",
+          "readingNote": {
+            "title": "精读要点：从“婚姻即友谊”到“女性政治代表权”——第 9 章如何超越单纯的母职贤妻论？",
+            "summary": "不少读者误以为沃斯通克拉夫特只在为“更有教养的家庭主妇”辩护，但第 9 章清晰证明，她早已将经济独立、职业开放与参政代表权确立为女性免于支配的硬性条件。",
+            "location": "Ch. 9（Tomaselli 1995:235–240；尤其女性从医、经商与议会代表权段落）",
+            "closeReading": "精读第 9 章能澄清现代女性主义研究对沃斯通克拉夫特的两大误解：1）**她的“理性母职”并非退守家庭**：沃斯通克拉夫特确实认为多数女性在现实中仍会承担妻子与母亲角色，但她一再强调，母职与公民义务绝不排斥独立职业——未婚女性与寡妇更迫切需要医生、助产士、农场主与商铺经营者等体面职业通道，而不是被迫充当受气家庭女教师或沦落街头；2）**“独立是一切美德的基石”的共和命题**：她一语道破，凡靠他人施舍衣食者，即便心怀善意也必然在人格上屈膝讨好（“没有人能从自己必须仰视并取悦的恩主面前守住完整尊严”），这一论断直接接通了现代共和主义关于**经济独立与无支配自由**的深刻洞见，并为晚年遗著《玛丽亚》对英国普通法“夫妻一体”财产掠夺的控诉埋下伏笔。",
+            "sources": [
+              {
+                "label": "SEP · Mary Wollstonecraft §§3–4",
+                "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+              },
+              {
+                "label": "SEP · Feminist Ethics",
+                "url": "https://plato.stanford.edu/entries/feminism-ethics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wollstonecraft:work:rights-of-woman:sec:ch12-national-education",
+          "kind": "chapter",
+          "name": "第 12 章·男女同校国民教育、打破闺阁封闭与共和公民养成",
+          "title": "《女权辩护》第 12 章·男女同校国民教育、打破闺阁封闭与共和公民养成",
+          "location": "Ch. 12（On National Education；Tomaselli 1995:250–274）",
+          "text": "为了把前文的道德与政治批判落实为切实可行的社会蓝图，第 12 章提出了一套超越时代的**公立国民教育**改革纲领。沃斯通克拉夫特双线批判当时英国两大弊政：一方面，封闭的男子寄宿公学滋生霸凌、虚伪与放荡；另一方面，狭隘的家庭闺阁私教令女孩困于虚荣攀比与闭塞短视。她由此主张设立由国家兴办的免费**公立走读学校**：儿童每日早出晚归，既保留健康的家庭亲情，又在公共校园中习得平等交往；**五至九岁期间不分贫富阶层、一律男女同校穿着统一朴素校服**，共同学习读写、算术、自然史、体育体操与苏格拉底式对话，九岁以后则依个人天赋而非性别或门第分流研习技艺、科学或政治历史。正是在朝夕相处、彼此切磋的平等童年同伴关系中，神秘化的两性诱惑才能退场，为日后建立在友谊与理性尊重之上的共和婚姻与公民社会奠定地基。",
+          "editorialPassage": true,
+          "reference": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-woman",
+          "readingNote": {
+            "title": "精读要点：为何沃斯通克拉夫特把“男女同校走读制”视作拆解两性神秘化与阶层偏见的双重杠杆？",
+            "summary": "她敏锐看到，只有把男孩和女孩从小放在同一片操场与同一间教室里平等切磋，才能彻底终结把女性视作神秘猎物或附属品的性别隔离文化。",
+            "location": "Ch. 12（On National Education；Tomaselli 1995:260–270）",
+            "closeReading": "细读第 12 章可捕捉沃斯通克拉夫特教育哲学中三处令人惊叹的前瞻洞见：1）**对卢梭孤立式“私塾导师制”的超越**：《爱弥儿》把男孩隔绝在庄园里由一位全能导师一对一雕琢，沃斯通克拉夫特反唇相讥——一个脱离同龄人公共群体、只在温顺仆人与导师包围下长大的孩子，永远学不会在平等公民中间抑制骄纵、学会互惠尊重；2）**体育锻炼与身体解放**：她坚决主张女孩与男孩一样每天在广阔操场上奔跑运动，一举打破把苍白病弱、紧身束胸当作“女性娇美”的审美毒害；3）**跨阶层共学与公民团结**：要求富家与贫家子女在初等阶段身穿相同朴素服装同堂受教，旨在趁世袭傲慢尚未在幼童心中扎根前便将其连根拔除，体现出她将阶级平等与性别平等融为一炉的彻底共和视野。",
+            "sources": [
+              {
+                "label": "SEP · Mary Wollstonecraft §2 & §4",
+                "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+              },
+              {
+                "label": "Project Gutenberg · A Vindication of the Rights of Woman",
+                "url": "https://www.gutenberg.org/ebooks/3420"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "wollstonecraft:work:rights-of-men",
+      "title": "人权辩护",
+      "aliases": [
+        "A Vindication of the Rights of Men"
+      ],
+      "year": "1790",
+      "maturity": "deep",
+      "description": "率先正面迎战埃德蒙·柏克《法国革命反思录》的激进政治檄文，早于托马斯·潘恩《人权论》问世。全书以致柏克公开信的形式，锋利批驳柏克崇尚世袭传统、先例偏见与贵族骑士风度的保守政治美学，从自然权利、理性自主与财产正义出发捍卫法国革命初衷，同时已埋下两年后《女权辩护》的全部哲学母题。",
+      "attribution": "1790 年 11 月末匿名初版，同年 12 月署名再版并作修订",
+      "edition": "Todd & Butler 全集 Vol. 5；剑桥政治思想史经典本（Sylvana Tomaselli 编注，1995:1–64）",
+      "source": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-men",
+      "catalog": "https://www.gutenberg.org/ebooks/73917",
+      "readingNote": {
+        "title": "全书导读：读懂《人权辩护》，才能看清沃斯通克拉夫特绝非“只谈女性议题的单面作家”，而是完整意义上的现代政治哲学家",
+        "summary": "本书在短短一个月内以火山喷发般的激情写成，不仅确立了沃斯通克拉夫特反抗世袭特权与财产垄断的共和立场，更首创性地拆穿了保守派把“美”与“服从”捆绑的性别修辞。",
+        "location": "A Vindication of the Rights of Men（Tomaselli 1995:5–64）",
+        "closeReading": "把《人权辩护》与两年后的《女权辩护》连读，会发现两者原是一体两面的姐妹篇：1）**论战导火索**：1790 年 11 月 1 日柏克发表《法国革命反思录》，猛烈嘲讽伦敦理性异议派牧师理查德·普莱斯对法国大革命的欢呼，盛赞英国世袭宪制、既定偏见与“骑士时代”；二十八天后，身为普莱斯挚友的沃斯通克拉夫特即抛出本书迎头痛击；2）**三重层层递进的火力**：她先从洛克式自然权利出发斩断“古老先例即正当”的诡辩，再以手术刀剖开柏克早年《论崇高与美》中“男性崇高威严 vs 女性娇美柔弱”的美学成见如何被偷运进政治话语，最后将矛头直指英国长子继承制、圈地大地产、奴隶贸易与济贫惨状，逼问柏克为何对失势王后的丝绸裙摆挥泪如雨，却对千万被剥夺土地的饥饿穷人铁石心肠。",
+        "sources": [
+          {
+            "label": "SEP · Mary Wollstonecraft §3",
+            "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+          },
+          {
+            "label": "SEP · Edmund Burke",
+            "url": "https://plato.stanford.edu/entries/burke/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "wollstonecraft:work:rights-of-men:sec:natural-rights-reason",
+          "kind": "chapter",
+          "name": "前半部·反驳柏克“先例与偏见”崇拜：自然权利的理性根基",
+          "title": "《人权辩护》前半部·反驳柏克“先例与偏见”崇拜：自然权利的理性根基",
+          "location": "A Vindication of the Rights of Men, 前半（Tomaselli 1995:7–28）",
+          "text": "针对柏克将英国宪制与“先祖遗留的古老权利”奉为不容理性盘查的神圣遗产、甚至赞颂“未经反思的偏见”维系社会稳定，沃斯通克拉夫特针锋相对地给出了**人的出生权利**（birthright of man）定义：这种权利绝非泛黄羊皮纸上国王恩赐的特许状，而是**“凡与社会中他人自由相容的最大程度的公民与宗教自由，以及人人凭借作为理性存在者之天性而享有的尊严”**。她锋利反诘：如果单纯靠“自古以来如此”就能赋予一项制度合法性，那么暴政、奴隶贸易与猎巫审判岂不统统万岁？既然人的理性本身就是上帝赋予并随历史演进的能力，每一代活人都享有凭理性真理审视并重塑不义法律的权利，绝无义务向早已化作尘土的封建先例匍匐致敬。",
+          "editorialPassage": true,
+          "reference": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-men",
+          "readingNote": {
+            "title": "精读要点：以理性神学与洛克自然法双剑合璧，斩断“古老即合法”的保守主义锁链",
+            "summary": "沃斯通克拉夫特并不像边沁那样抛弃自然权利，而是将自然权利牢固锚定在“上帝不立任意暴政、一切正当法则必合乎普遍理性”的启蒙信念上。",
+            "location": "Rights of Men（Tomaselli 1995:7–15，权利定义与反先例论证）",
+            "closeReading": "精读本段可见她与同时代两位论敌的微妙三角关系：1）**对柏克的逻辑反杀**：柏克一边指责法国革命者背叛了祖宗传下来的自然秩序，一边却在 1688 年光荣革命问题上竭力辩解英国当年驱逐国王合乎先例——沃斯通克拉夫特一针见血地指出，柏克口中的“传统”不过是按当下贵族利益精心筛选的修辞魔术，倘若真要诉诸最古老先例，一切文明进步都将停摆；2）**对奴隶贸易的正面控诉**：就在拆穿英国《大宪章》神话的同时，她把目光投向当时英国议会仍竭力护卫的跨大西洋黑奴贸易，怒斥“用铁链贩卖活人的自由宪制”纯属虚伪；3）**与边沁《无政府谬论》的鲜明对照**：沃斯通克拉夫特坚守道德实在论与自然权利话语，认为恰恰是超越实定法的普遍权利底线，才给了被压迫者审判现行恶法的独立道德支点。",
+            "sources": [
+              {
+                "label": "OLL · A Vindication of the Rights of Men",
+                "url": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-men"
+              },
+              {
+                "label": "SEP · Mary Wollstonecraft §3",
+                "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wollstonecraft:work:rights-of-men:sec:sublime-beautiful-chivalry",
+          "kind": "chapter",
+          "name": "中段·拆解柏克“崇高与美”的性别政治修辞与骑士风度神话",
+          "title": "《人权辩护》中段·拆解柏克“崇高与美”的性别政治修辞与骑士风度神话",
+          "location": "A Vindication of the Rights of Men, 中段（Tomaselli 1995:28–48）",
+          "text": "全书最具原创哲学洞见的段落，在于沃斯通克拉夫特把柏克政治演说里的华丽感伤拉回到他早年美学名著《关于崇高与美观念起源的哲学探讨》加以对照剖解。柏克曾把**“崇高”**（sublime）等同于宏大、威严、令人敬畏的阳刚力量（进而映射君权、父权与正义），却把**“美”**（beautiful）定义为渺小、光滑、娇弱、顺从的阴柔特质（映射讨人怜爱的女性）。当柏克在《反思录》中痛哭“骑士时代已逝”、哀叹法国王后玛丽·安托瓦内特惨遭亵渎时，沃斯通克拉夫特一眼看破这出剧场悲情的政治伎俩：**柏克把受压迫者美化成柔弱无能的观赏品，用廉价怜悯取代平等正义**——一旦女性接受“渺小顺从才是美”的审美敕令，她们便在精神上自动沦为男性保护者的附庸，这正是两年后《女权辩护》全部性别分析的直接孕育点。",
+          "editorialPassage": true,
+          "reference": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-men",
+          "readingNote": {
+            "title": "精读要点：为什么说“审美范畴从来不是中立的”——沃斯通克拉夫特对政治性别化的先驱洞察",
+            "summary": "她比现当代女性主义早了两百年便发现：保守派用来捍卫等级统治的“柔美”与“骑士保护”修辞，本质上是通过把美与理性割裂开来，让屈从显得优雅动人。",
+            "location": "Rights of Men（Tomaselli 1995:45–48；直指柏克《论崇高与美》）",
+            "closeReading": "精读中段须体会两重犀利反转：1）**反击柏克对“理性冷酷”的指控**：柏克嘲讽革命哲学家只有冰冷算计而无高尚情感；沃斯通克拉夫特倒打一耙，指出柏克自己才是被戏剧化伤感蒙蔽双眼的“多愁善感演说家”——他对着华服王后流泪的感伤，恰好与他对凡尔赛宫外饥民与伦敦贫民窟的麻木不仁一体两面；2）**打破“敬畏 vs 怜爱”的二元美学**：她严正宣告，如果“真、善、美”真有内在统一，那么真正的美只能与健康、智慧、诚实与尊严相伴，凡把柔弱无知和刻意讨好标榜为女性之美的美学体系，本质上都是维护父权与贵族等级的意识形态工具。",
+            "sources": [
+              {
+                "label": "SEP · Mary Wollstonecraft §3",
+                "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+              },
+              {
+                "label": "SEP · Edmund Burke",
+                "url": "https://plato.stanford.edu/entries/burke/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wollstonecraft:work:rights-of-men:sec:property-poverty-republic",
+          "kind": "chapter",
+          "name": "后半部·清算长子继承制与大地产垄断：财产平等与真实自由",
+          "title": "《人权辩护》后半部·清算长子继承制与大地产垄断：财产平等与真实自由",
+          "location": "A Vindication of the Rights of Men, 后半（Tomaselli 1995:48–64）",
+          "text": "书末转向尖锐的政治经济学批判，直击柏克对“世袭财产神圣不可侵犯”的极端崇拜。沃斯通克拉夫特痛陈，英国的**长子继承制**（primogeniture）不仅把所有弟弟妹妹变成依附长兄的寄生者、把贵族女儿当成联姻筹码在婚姻市场上待价而沽，而且让大片肥沃土地被围成专供少数勋爵纵马打猎的荒芜猎场，把成千上万劳苦农人逼成依赖济贫法苟活的流民。她据此提出极具激进色彩的共和社会诊断：**“财产权的魔鬼从来都在侵犯人权的神圣殿堂”**——当极端贫富悬殊迫使穷人为了糊口出卖良心与选票、任凭富人凌驾法律之上，所谓“英国人的自由”不过是专属于地产主俱乐部的特权幻影；只有拆分大地产、鼓励小农耕作独立与废除腐败选区，平等公民德性才具备坚实的物质根基。",
+          "editorialPassage": true,
+          "reference": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-men",
+          "readingNote": {
+            "title": "精读要点：从批判“世袭财产垄断”看沃斯通克拉夫特为何既不是纯粹的古典自由放任派，也不是复古田园派",
+            "summary": "她承认勤劳劳动所得的合法财产保障个体独立，却猛烈抨击靠血统垄断与圈地剥夺维持的不劳而获世袭财富，主张将财产制度严格置于普遍公民自由之下。",
+            "location": "Rights of Men（Tomaselli 1995:23–25, 56–62；论长子继承制、狩猎法与荒地分垦）",
+            "closeReading": "对照洛克《政府论》下篇第 5 章与卢梭《论人类不平等的起源》，沃斯通克拉夫特在书末的立场清晰而独到：1）**对洛克劳动财产权的激进重释**：洛克原本已提出土地占有的合理边界，但在 18 世纪英国议会政治中，“财产权神圣”却成了贵族霸占公地与维护腐败选区的护身符；沃斯通克拉夫特尖锐质问，凭什么穷人偷一只野兔就被处以绞刑（《狩猎法》），而勋爵霸占大片可耕荒地任其杂草丛生却受法律嘉奖？2）**将家族内部不公与宏观阶级压迫贯通**：她敏锐看到长子继承制既是贵族政治垄断的经济引擎，也是逼迫贵族与乡绅女儿沦为“无产联姻货品”的家庭暴政根源，由此自然打通了《人权辩护》与《女权辩护》之间的理论通道。",
+            "sources": [
+              {
+                "label": "Project Gutenberg · A Vindication of the Rights of Men",
+                "url": "https://www.gutenberg.org/ebooks/73917"
+              },
+              {
+                "label": "SEP · Mary Wollstonecraft §3",
+                "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "wollstonecraft:work:maria",
+      "title": "玛丽亚，或女性的冤屈",
+      "aliases": [
+        "Maria: or, The Wrongs of Woman",
+        "The Wrongs of Woman",
+        "女性的冤屈"
+      ],
+      "year": "1798",
       "maturity": "guided",
-      "description": "现代女性主义政治哲学开山宣言，将启蒙理性、共和自由与平等教育原则彻底贯彻到性别关系之中。",
-      "source": "https://www.britlit.org/pub/5v9vgtqk/release/5",
-      "readingNote": null,
+      "description": "沃斯通克拉夫特晚年未竟的哲学小说遗著，可被视作《女权辩护》未能写成的“法律与政治续篇”的文学化身。作品借遭贪婪丈夫非法囚入疯人院并剥夺财产与幼女的女主角玛丽亚，以及底层女看守杰迈玛的悲惨自述，冷峻控诉英国普通法“夫妻一体”（coverture）将已婚女性变为丈夫合法动产的制度暴力，并探索跨越阶层的女性互助与尊严抗争。",
+      "attribution": "1796–1797 年撰写未完，1798 年由丈夫威廉·戈德温整理遗稿并附多种拟议结局提纲编入《遗著集》刊行",
+      "edition": "Todd & Butler 全集 Vol. 1；Oxford World's Classics 版（Gary Kelly 编注）",
+      "source": "https://www.gutenberg.org/ebooks/134",
+      "catalog": "https://plato.stanford.edu/entries/wollstonecraft/",
+      "readingNote": {
+        "title": "导读提示：为何晚年沃斯通克拉夫特要借疯人院与法庭独白来补写《女权辩护》未尽的法律批判？",
+        "summary": "《玛丽亚》把《女权辩护》偏重中产阶级教育的视角大幅下沉至普通法婚姻制度与底层女性的生存绝境，展现出她思想临终前的深刻深化。",
+        "location": "Maria: or, The Wrongs of Woman, Preface, Ch. 5（杰迈玛自述）& Ch. 17（玛丽亚法庭陈词）",
+        "closeReading": "虽然只是未定稿遗作，全书有两处思想高度堪与《女权辩护》并肩：1）**对“夫妻一体”法理的正面起诉**：书中第 17 章玛丽亚写给法官的辩护书直白宣告，英国婚姻法“令妻子成为丈夫的绝对财产”，丈夫即便挥霍妻子嫁妆、企图出卖妻子肉体乃至将其强锁进疯人院，法律竟然依然偏向丈夫的“监护权”，由此将婚姻囚笼与精神病院直接叠合为一体隐喻；2）**突破阶层边界的女性团结**：不同于《女权辩护》主要呼吁中产女性觉醒，本书借饱受强暴、贫困、堕胎与监狱折磨的底层女看守杰迈玛（Jemima）的悲惨经历，揭示阶级压迫与性别压迫如何彼此叠加，使沃斯通克拉夫特成为近现代交叉性（intersectionality）意识的早期先声。",
+        "sources": [
+          {
+            "label": "SEP · Mary Wollstonecraft §5",
+            "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+          },
+          {
+            "label": "Project Gutenberg · Maria; Or, The Wrongs of Woman",
+            "url": "https://www.gutenberg.org/ebooks/134"
+          }
+        ]
+      },
       "sections": []
     }
   ]

@@ -11,67 +11,556 @@
   "dates": "1694–1778",
   "era": "modern",
   "domain": "politics",
-  "maturity": "catalog",
-  "summary": "18 世纪欧洲启蒙运动的旗手与公共良心。伏尔泰向法语世界大力引介洛克经验主义与牛顿物理学，终生以犀利讽刺与司法平反行动痛击宗教狂热、司法酷刑与莱布尼茨式廉价乐观主义。",
+  "maturity": "deep",
+  "summary": "18 世纪欧洲启蒙运动的旗手、“公共哲人”（philosophe）典范与时代良心。早年流亡英国后，伏尔泰以《哲学通信》向欧陆大力引介英国宗教宽容、洛克经验主义与牛顿实验物理学，并与夏特莱侯爵夫人协力撼动笛卡尔漩涡物理学的独尊地位；1755 年里斯本大地震后，他借《老实人》彻底击碎莱布尼茨式形而上学乐观主义，晚年更定居费尔内以《论宽容》与《哲学辞典》直面卡拉斯冤案，高呼“粉碎卑鄙”，把哲学化作捍卫理性、司法公正与良心自由的公共行动。",
+  "scopeNote": "原名弗朗索瓦-马利·阿鲁埃，生于巴黎，早年以悲剧与史诗成名，1726 年遭贵族罗昂骑士羞辱并被关入巴士底狱后流亡英国（1726–1729），由此转向启蒙哲学批评：1733 年先在伦敦刊行英文版《英国书简》，1734 年法文定本《哲学通信》（增补第 25 封评帕斯卡信）旋即遭巴黎高等法院下令焚毁。1734–1749 年与卓越女物理学家、数学家艾米莉·杜·夏特莱侯爵夫人（Émilie du Châtelet）长居西雷庄园深度研习牛顿力学与莱布尼茨哲学，合议并刊行《牛顿哲学原理》（1738，后屡次增订）。1750–1753 年应普鲁士腓特烈大帝之邀驻留柏林，决裂后于 1755 年迁居日内瓦近郊及法瑞边境费尔内庄园（“费尔内族长”）；里斯本大地震（1755）激发其写就《里斯本灾难诗》（1756）与不朽哲理小说《老实人》（1759），1762 年起倾力为图卢兹新教徒让·卡拉斯冤案奔走平反，相继撰成《论宽容》（1763）与便携批判百科《哲学辞典》（1764 初版，后不断扩编并入《百科全书问题》）。",
   "source": "https://plato.stanford.edu/entries/voltaire/",
+  "additionalSources": [
+    {
+      "label": "SEP · Enlightenment",
+      "url": "https://plato.stanford.edu/entries/enlightenment/"
+    },
+    {
+      "label": "SEP · Toleration",
+      "url": "https://plato.stanford.edu/entries/toleration/"
+    },
+    {
+      "label": "SEP · Émilie du Châtelet",
+      "url": "https://plato.stanford.edu/entries/emilie-du-chatelet/"
+    },
+    {
+      "label": "SEP · Newton’s Philosophy",
+      "url": "https://plato.stanford.edu/entries/newton-philosophy/"
+    }
+  ],
+  "corpus": {
+    "note": "法文终极权威批判全集为牛津大学伏尔泰基金会（Voltaire Foundation）历经半个世纪编纂出齐的 205 卷本 Œuvres complètes de Voltaire（OCV，1968–2022，取代 19 世纪 Louis Moland 52 卷旧版），涵盖著作、剧本、史学与近两万封书信（Theodore Besterman 编定本）。英译通行 John Leigh / Prudence L. Steiner 译《哲学通信》（Hackett）、Theo Cuffe / Roger Pearson 译《老实人》、Brian Masters / Simon Harvey 编《论宽容》（Cambridge UP）及 Peter Gay / Theodore Besterman 译《哲学辞典》；中文通行高达观、傅雷、徐继曾、梁守锵、王燕生等译本。",
+    "references": [
+      {
+        "label": "SEP · Voltaire 主条目",
+        "url": "https://plato.stanford.edu/entries/voltaire/"
+      },
+      {
+        "label": "Project Gutenberg · Letters on England（英译全文）",
+        "url": "https://www.gutenberg.org/ebooks/2445"
+      },
+      {
+        "label": "Project Gutenberg · Candide（英译全文）",
+        "url": "https://www.gutenberg.org/ebooks/19942"
+      },
+      {
+        "label": "Project Gutenberg · Toleration and other essays（含《论宽容》英译）",
+        "url": "https://www.gutenberg.org/ebooks/64858"
+      },
+      {
+        "label": "Project Gutenberg · Voltaire's Philosophical Dictionary（英译本）",
+        "url": "https://www.gutenberg.org/ebooks/18569"
+      }
+    ]
+  },
   "keywords": [
-    "启蒙公共知识分子",
     "宗教宽容",
-    "反独断乐观主义"
+    "自然神论",
+    "牛顿实验哲学",
+    "反乐观主义",
+    "司法平反",
+    "公共哲人"
+  ],
+  "featuredWorkTitles": [
+    "哲学通信",
+    "老实人",
+    "论宽容",
+    "哲学辞典"
   ],
   "themes": [
     {
-      "id": "voltaire:theme:enlightenment-tolerance",
-      "title": "宗教宽容与反狂热压迫",
-      "guide": "痛斥以神明之名施加的异端迫害与司法酷刑，主张宽容是有限理性人类彼此共存的自然法底线。",
+      "id": "voltaire:theme:empirical-newtonianism",
+      "title": "洛克经验论、牛顿科学与反体系形而上学",
+      "guide": "针对法国学界根深蒂固的笛卡尔先天观念与以太漩涡宇宙论，伏尔泰以英国经验科学为杠杆掀起思想革命：他盛赞培根为实验哲学之父、推崇洛克谦逊审视人类理智界限（乃至激赏“思维物质”假说），并在与夏特莱侯爵夫人协作中将牛顿万有引力与光学计算引入法语世界，主张“无形而上空想的经验科学”——只测量自然现象规律，不杜撰无法验证的实体神话。",
       "workIds": [
         "voltaire:work:letters-english",
-        "voltaire:work:treatise-tolerance"
+        "voltaire:work:elements-newton",
+        "voltaire:work:philosophical-dictionary"
       ]
     },
     {
       "id": "voltaire:theme:anti-optimism",
-      "title": "讽刺形而上学乐观主义与实验理性",
-      "guide": "面对里斯本大地震的惨剧，借《老实人》嘲讽“一切皆在最佳可能世界中安排妥当”的空谈，呼吁“耕耘我们自己的园地”。",
+      "title": "反形而上学乐观主义、恶的问题与实践耕耘",
+      "guide": "直面 1755 年里斯本大地震的惨绝人寰以及七年战争与殖民奴役的残酷现实，伏尔泰与莱布尼茨“最佳可能世界”及蒲柏“凡存在的皆合理”彻底决裂。他拒斥任何用宇宙和谐空谈粉饰具体痛苦的神义论，也反对帕斯卡式把人贬入原罪绝望的厌世悲观，借《老实人》终句“必须耕耘我们自己的园地”号召人类放弃玄虚争吵，投身切实减轻人间疾苦的日常劳作与社会改良。",
       "workIds": [
         "voltaire:work:candide",
-        "voltaire:work:letters-english"
+        "voltaire:work:letters-english",
+        "voltaire:work:philosophical-dictionary"
+      ]
+    },
+    {
+      "id": "voltaire:theme:enlightenment-tolerance",
+      "title": "宗教宽容、司法平反与“粉碎卑鄙”",
+      "guide": "伏尔泰将后半生献给一场以笔代剑的公共正义战役（名言 Écrasez l’infâme，“粉碎那卑鄙之物”——直指宗教狂热、迷信与司法暴政）。从礼赞伦敦证券交易所多元教派和平交易，到亲自为遭车裂冤杀的图卢兹新教徒让·卡拉斯、西尔旺与拉巴尔骑士翻案，他论证易谬有限的人类唯有互恕彼此的弱点与偏见，才能恪守宽容这一自然法第一律。",
+      "workIds": [
+        "voltaire:work:treatise-tolerance",
+        "voltaire:work:letters-english",
+        "voltaire:work:philosophical-dictionary"
+      ]
+    },
+    {
+      "id": "voltaire:theme:deism-public-critique",
+      "title": "自然神论、批判史学与公共哲人实践",
+      "guide": "伏尔泰并非无神论者，而是坚定的自然神论者（有神论者）：他从宇宙精妙秩序推断存在一位“大钟表匠”造物主，并认为道德善恶普世共通（公正、仁爱、不害人），但彻底拒斥一切宣称垄断神谕、引发教派屠杀的启示教条与教会特权。他首创短小犀利的便携哲理小说与《哲学辞典》，使哲学走出晦涩学院讲堂，化为塑造欧洲公共舆论的锐利武器。",
+      "workIds": [
+        "voltaire:work:philosophical-dictionary",
+        "voltaire:work:treatise-tolerance",
+        "voltaire:work:candide"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "voltaire:theme:empirical-newtonianism",
+      "to": "voltaire:theme:anti-optimism",
+      "label": "反体系贯通",
+      "note": "正因信守洛克对人类理性界限的谦卑审视与牛顿拒斥臆测假说的经验原则，伏尔泰决然拒斥莱布尼茨用先验形而上学为现实灾祸强作“最佳世界”辩护。"
+    },
+    {
+      "from": "voltaire:theme:empirical-newtonianism",
+      "to": "voltaire:theme:enlightenment-tolerance",
+      "label": "认识论奠基",
+      "note": "有限且易谬的经验理性决定了没有任何个人或教会手握绝对无误的神学真理，这为反抗异端迫害、主张宗教多元共存提供了坚实的认识论前提。"
+    },
+    {
+      "from": "voltaire:theme:anti-optimism",
+      "to": "voltaire:theme:enlightenment-tolerance",
+      "label": "实践转向",
+      "note": "《老实人》结语“耕耘自己的园地”并非逃避政治的独善其身——短短三年后，伏尔泰便将之兑现为震惊全欧的卡拉斯冤案平反运动与《论宽容》的疾呼。"
+    },
+    {
+      "from": "voltaire:theme:enlightenment-tolerance",
+      "to": "voltaire:theme:deism-public-critique",
+      "label": "武器升级",
+      "note": "由具体司法冤案的辩护推进至全面思想清扫，《哲学辞典》以自然神论的普世道德常识为尺规，逐条拆解迷信、狂热与旧制度法律的合法性基础。"
+    }
+  ],
   "works": [
     {
       "id": "voltaire:work:letters-english",
       "title": "哲学通信",
       "aliases": [
-        "英国书简"
+        "Lettres philosophiques",
+        "英国书简",
+        "Letters Concerning the English Nation"
       ],
       "year": "1734",
-      "maturity": "guided",
-      "description": "盛赞英国宗教宽容、议会制度、洛克经验哲学与牛顿自然哲学，点燃法国启蒙思想之火。",
-      "source": "https://www.stephenhicks.org/wp-content/uploads/2023/08/Voltaire-Letters-on-England-text-full.pdf",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "点燃法国启蒙运动的第一把火炬。写于伏尔泰流亡英国之后，借 25 封机智辛辣的书信系统评介英国贵格会与宗教多元、议会宪政与商业荣誉、接种天花疫苗、培根与洛克经验论、牛顿万有引力以及莎士比亚戏剧，并在压轴第 25 封信正面挑战帕斯卡《思想录》的原罪悲观观，出版后旋即遭巴黎高等法院下令公开焚毁。",
+      "attribution": "1733 年伦敦先出英文版《英国书简》（24 封信），1734 年鲁昂秘密印行法文版《哲学通信》（增补第 25 封评帕斯卡信）",
+      "edition": "共 25 封信；法文标准本 OCV Vol. 6A；英译 John Leigh / Prudence L. Steiner (Hackett 2007)；中译高达观等（上海人民出版社）",
+      "source": "https://www.gutenberg.org/ebooks/2445",
+      "catalog": "https://plato.stanford.edu/entries/voltaire/",
+      "additionalSources": [
+        {
+          "label": "Stephen Hicks Archive · Letters on England 完整英译 PDF",
+          "url": "https://www.stephenhicks.org/wp-content/uploads/2023/08/Voltaire-Letters-on-England-text-full.pdf"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：“法国启蒙的第一枚炸弹”——伏尔泰如何借赞美英国向法兰西旧制度全面宣战？",
+        "summary": "全书表面是旅英见闻录，实则步步暗讽法国：用商业宽容讽刺教派迫害，用洛克与牛顿击穿笛卡尔经院遗风，用现世尊严反击帕斯卡原罪悲观。",
+        "location": "Lettres philosophiques, Letters I–XXV（1734）",
+        "closeReading": "朗松称《哲学通信》是“扔向旧制度的第一枚炸弹”，其精妙布局体现于四重主题渐进：1）**宗教与社会制度（第 1–10 信）**：从看似古怪却和平朴素的贵格会起笔，经英国国教与长老会，在第 6 信“伦敦证券交易所”写下启蒙名段——多种教派共处反能化干戈为商贸和平，并盛赞英国议会限制王权与贵族尊商传统；2）**经验科学革命（第 11–17 信）**：从天花接种讲起，依次礼赞培根归纳法、洛克谦逊剖析人类理智（第 13 信因赞叹“思维物质”假说在法国引发轩然大波）与牛顿万有引力全面胜过笛卡尔以太漩涡（第 14–17 信）；3）**文学艺术与文化自由（第 18–24 信）**：评介莎士比亚、蒲柏与皇家学会；4）**压轴哲学对决（第 25 信）**：正面迎战 17 世纪法国最崇高的宗教天才帕斯卡，高调宣告启蒙时代对人性、现世幸福与社会协作的自信。",
+        "sources": [
+          {
+            "label": "SEP · Voltaire §§1.2–1.3",
+            "url": "https://plato.stanford.edu/entries/voltaire/"
+          },
+          {
+            "label": "Project Gutenberg · Letters on England",
+            "url": "https://www.gutenberg.org/ebooks/2445"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "voltaire:work:letters-english:sec:letters1-10-toleration-commerce",
+          "kind": "chapter",
+          "name": "第 1–10 封信·贵格会、伦敦证券交易所与宗教多元共处",
+          "title": "《哲学通信》第 1–10 封信·贵格会、伦敦证券交易所与宗教多元共处",
+          "location": "Lettres philosophiques, Letters I–X（尤第 6 信《论长老会教徒》与第 10 信《论商业》）",
+          "text": "伏尔泰刻意把全书开篇四封信献给在法国眼中离经叛道的**贵格会**——他们不设牧师、不施圣礼、拒绝起誓与佩剑参战，却凭借淳朴诚实与和平友爱在宾夕法尼亚建起繁荣公义的良政，无声讽刺了欧洲建制教会的繁文缛节与血腥争斗。**第 6 封信**随即推出启蒙史上最脍炙人口的宽容名画——**伦敦皇家证券交易所**：在这座“比许多宫廷更受尊敬的场所”，犹太人、穆斯林与基督徒彼此交易如同信奉同一宗教，唯独把破产失信者称作“异端”；散市之后，有人去犹太会堂，有人去洗礼教堂，人人各自心满意足离去。伏尔泰一锤定音：**“倘若英格兰只有一种宗教，它就将面临专制的危险；倘若有两种宗教，它们必将割断彼此的喉咙；但既然有三十种宗教，它们便在和平与幸福中共同生活！”**第 8–10 信顺势把这种宽容与英国议会宪政及商业荣誉连成一体：正是靠自由通商而非军功掠夺，英格兰市民才赢得财富与自由。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/2445",
+          "readingNote": {
+            "title": "精读要点：从“证券交易所多元论”看启蒙商业社会如何消解宗教战争",
+            "summary": "伏尔泰并不靠神学折中去说服各教派达成教义一致，而是借多元竞争与和平商业把狂热垄断拆解成无害的私人信仰选择。",
+            "location": "Letters I–IV（贵格会与佩恩）、Letter VI（证券交易所与三十种宗教）、Letters VIII–X（议会与商业）",
+            "closeReading": "细读第 1–10 封信能体察伏尔泰极为老辣的修辞策略与政治经济学视野：1）**对法国“一王一法一教”绝对主义的精准爆破**：1685 年路易十四废除《南特敕令》驱逐胡格诺派新教徒，令法国元气大伤；伏尔泰故意借夸赞英国“三十种教派和平共处”，戳破“宗教统一才能保国家安宁”的旧制度神话（后来麦迪逊在《联邦党人文集》第 51 篇论证“多元教派相互制衡最利宗教自由”即与此同调）；2）**商人与贵族的价值倒转（第 10 信）**：伏尔泰辛辣质问，究竟是浑身涂满香粉、整日在凡尔赛宫打听国王几点起床的骄傲贵族更有益于国家，还是把物资运往苏拉特与开罗、令英格兰海军称雄海上的勤勉商人更有贡献？这一诘问彻底动摇了旧制度以门第血统定尊卑的等级意识形态。",
+            "sources": [
+              {
+                "label": "SEP · Voltaire §§1.2, 2.1",
+                "url": "https://plato.stanford.edu/entries/voltaire/"
+              },
+              {
+                "label": "SEP · Toleration",
+                "url": "https://plato.stanford.edu/entries/toleration/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "voltaire:work:letters-english:sec:letters12-17-locke-newton",
+          "kind": "chapter",
+          "name": "第 12–17 封信·培根、洛克“思维物质”假说与牛顿引力胜过笛卡尔漩涡",
+          "title": "《哲学通信》第 12–17 封信·培根、洛克“思维物质”假说与牛顿引力胜过笛卡尔漩涡",
+          "location": "Lettres philosophiques, Letters XII–XVII（尤第 12 信培根、第 13 信洛克、第 14 信笛卡尔与牛顿）",
+          "text": "第 12 封信热情礼赞弗朗西斯·培根为“实验哲学之父”，称其《新工具》宛如搭建大厦的脚手架。**第 13 封信《论洛克先生》**则是全书最触怒教会的哲学宣言：面对千百年来无数妄图空口撰写“灵魂罗曼史”的形而上学家，洛克如同一位严谨的解剖学家谦逊地写出“人类理智的真实历史”，从感官经验出发拒斥天赋观念；伏尔泰更兴致勃勃地放大了洛克《人类理智论》（IV.3.6）的著名揣测——既然人类根本不知道物质与灵魂的终极本质，那么**断言全能的上帝不能赋予有组织的物质以思维能力（“思维物质”，thinking matter）才是真正的傲慢渎神**！紧接着**第 14 封信**以传神笔触对比英法两座科学宇宙：一位法国人渡海来到伦敦，恍如进入另一颗星球——在巴黎宇宙填满笛卡尔假想的以太漩涡，在伦敦却空旷澄明；在巴黎引力靠看不见的推挤解释，在伦敦则遵循牛顿精确的数学定律。伏尔泰直言，笛卡尔虽是天才几何学家，其物理学却沦为一部“精巧的哲理小说”，唯有牛顿借观测、实验与计算揭示了自然真实规律。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/voltaire/",
+          "readingNote": {
+            "title": "精读要点：从“灵魂罗曼史”到“思维物质”——伏尔泰为何偏偏挑中洛克这一句来引爆论战？",
+            "summary": "伏尔泰借洛克的“思维物质”并非要走向霍尔巴赫式的无神论唯物主义，而是要借认识论上的谦卑怀疑彻底堵死神学家凭先验教条迫害科学的嘴。",
+            "location": "Letter XII（培根）、Letter XIII（洛克《人类理智论》IV.3.6 思维物质）、Letters XIV–XVII（笛卡尔漩涡 vs 牛顿引力与光学）",
+            "closeReading": "精读第 12–17 封信须把握两项极具 18 世纪科学史价值的脉络：1）**洛克“思维物质”的爆炸效应（第 13 信）**：洛克在《人类理智论》中原本极为谨慎地提出“上帝全能，或许能附加思维能力于物质”，伏尔泰却将这段审慎怀疑改造成痛击经院实体二元论与灵魂不朽教条的尖刀——他的立场与其说是独断唯物论，不如说是反独断的**认识论谦卑主义**：凡超出感官经验与数学检验的实体本质（无论灵魂还是引力本质），人类都应坦承“我不知道”；2）**开启法国“牛顿战争”（第 14–17 信）**：1730 年代初法兰西科学院仍由丰特内尔等笛卡尔派主导，斥责牛顿超距引力是“经院隐秘性质复活”；伏尔泰此信与他随后同夏特莱侯爵夫人合作完成的《牛顿哲学原理》（1738）在欧陆掀起舆论风暴，一举为牛顿力学与实验科学在法语世界赢得决定性胜利。",
+            "sources": [
+              {
+                "label": "SEP · Voltaire §§1.4, 2.3–2.5",
+                "url": "https://plato.stanford.edu/entries/voltaire/"
+              },
+              {
+                "label": "SEP · Newton’s Philosophy",
+                "url": "https://plato.stanford.edu/entries/newton-philosophy/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "voltaire:work:letters-english:sec:letter25-pascal",
+          "kind": "chapter",
+          "name": "第 25 封信·《评帕斯卡〈思想录〉》：捍卫现世人性对抗原罪厌世观",
+          "title": "《哲学通信》第 25 封信·《评帕斯卡〈思想录〉》：捍卫现世人性对抗原罪厌世观",
+          "location": "Lettres philosophiques, Letter XXV《Sur les Pensées de M. Pascal》（1734，共 57 条批注）",
+          "text": "1734 年法文版压轴增补的**第 25 封信**，上演了近代法国思想史上最壮观的跨世纪正面交锋。伏尔泰坦承对天才帕斯卡怀有敬意，却毅然拔剑宣战：**“我敢站在全人类一边，来反对这位崇高的厌世者！”**面对帕斯卡《思想录》借人类伟大与悲惨的撕裂来论证“唯有原罪堕落与隐藏上帝方能解释人性矛盾”，伏尔泰逐条拆招：第一，人性充满欲望、不安与局限根本不是什么神秘堕落，而是受造物在宇宙中应有的自然位置——正如人有两只手而不是四只手，欲望与自爱正是驱动人类创造科学、法律、艺术与社会协作的健康引擎；第二，抨击帕斯卡把人爱社交与日常忙碌污名化为逃避死亡的“消遣”（divertissement），断言**人生来就是为了行动，正如火向上燃烧、石向下坠落**；第三，辛辣拆穿“帕斯卡赌注”把庄严信仰庸俗化为赌场投机押宝的荒谬，认为靠恐惧下注换来的绝非真诚理性。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/voltaire/",
+          "readingNote": {
+            "title": "精读要点：17 世纪奥古斯丁主义 vs 18 世纪启蒙人文主义的分水岭",
+            "summary": "伏尔泰并不否认人生充满苦难，但他坚决拒绝帕斯卡要求人类憎恶自身、把此岸生活贬低为待决死囚牢笼的宗教严酷感。",
+            "location": "Letter XXV（尤开头宣言、评帕斯卡赌注、评“消遣”与人性悖论各条）",
+            "closeReading": "把第 25 封信与帕斯卡《思想录》并置对读，几乎能一目了然地看清近代欧洲精神气象的剧变：1）**对“自爱”与现世文明的正名**：帕斯卡承袭奥古斯丁与詹森派，视人的自爱（amour-propre）为万恶之源，把世俗社会看作掩饰深渊的浮华幻影；伏尔泰则承袭洛克与英国商业人文传统，肯定适度的感官愉悦、自爱与社会交往乃文明进步的正常动因——正如他在批注中打趣，“读完帕斯卡，人甚至觉得自己活得太凄惨，但我瞧瞧巴黎，这里远不如帕斯卡想得那么悲惨”；2）**伏尔泰自身的早晚期张力**：值得注意的是，1734 年意气风发的伏尔泰在反驳帕斯卡时对现世生活尚带几分明快自信，待到 1755 年里斯本大地震后写下《老实人》，他对人间深重苦难的体察已远比青年时代冷峻沉重——然而即便在最深沉的幻灭里，他依然坚持走向行动（“耕耘园地”）而非退回帕斯卡的出世苦修。",
+            "sources": [
+              {
+                "label": "SEP · Voltaire §§1.3, 2.2",
+                "url": "https://plato.stanford.edu/entries/voltaire/"
+              },
+              {
+                "label": "Project Gutenberg · Letters on England",
+                "url": "https://www.gutenberg.org/ebooks/2445"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "voltaire:work:candide",
       "title": "老实人",
-      "aliases": [],
+      "aliases": [
+        "Candide, ou l'Optimisme",
+        "老实人，或乐观主义",
+        "憨第德"
+      ],
       "year": "1759",
-      "maturity": "guided",
-      "description": "以连环灾祸与辛辣幽默彻底粉碎空洞形而上学乐观主义的启蒙哲理小说典范。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "启蒙哲理小说的巅峰杰作。1755 年里斯本大地震、七年战争与卢梭《论天命信》多重冲击之下，伏尔泰以电光石火的讽刺节奏让天真青年老实人历经战乱、地震、火刑、殖民屠杀与人间骗局，彻底撕碎邦葛罗斯博士所念叨的莱布尼茨式“最佳可能世界”神义论空谈，终以“必须耕耘我们自己的园地”开启务实行动哲学。",
+      "attribution": "1759 年匿名初版于日内瓦（托名译自“拉尔夫博士德文遗稿”），旋即风靡全欧",
+      "edition": "共 30 章；法文标准本 OCV Vol. 48；英译 Roger Pearson / Theo Cuffe；中译傅雷经典译本（人民文学出版社）",
+      "source": "https://www.gutenberg.org/ebooks/19942",
+      "catalog": "https://plato.stanford.edu/entries/voltaire/",
+      "additionalSources": [
+        {
+          "label": "Project Gutenberg · Candide, ou l'optimisme（法文原著）",
+          "url": "https://www.gutenberg.org/ebooks/4650"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：《老实人》到底是在嘲笑莱布尼茨本人，还是嘲笑一切用宏大体系替苦难洗地的傲慢？",
+        "summary": "短短三十章像一台高速运转的思想粉碎机：接连砸碎了形而上学乐观主义、空想乌托邦逃避、犬儒彻底绝望，最后在小小菜园里为现代实践理性腾出立足之地。",
+        "location": "Candide, ou l'Optimisme, Chs. I–XXX（1759）",
+        "closeReading": "细读《老实人》切忌只停留在“讽刺莱布尼茨”的单一标签上：1）**复杂论战背景**：1755 年 11 月 1 日诸圣节早晨里斯本毁灭性大地震夺走数万无辜性命，伏尔泰写下沉痛的《里斯本灾难诗》质疑“一切皆善”；卢梭随于 1756 年致信伏尔泰辩护天命，反指灾难源头是人类自己建起高楼密聚城市，伏尔泰虽表面客套却在三年后以《老实人》作出最辛辣的哲学回击；2）**三重人物辩证**：书中的邦葛罗斯（Pangloss）代表执迷不悟的**先验乐观主义**（即便身染梅毒、挨绞刑也硬扯“充分理由律”）；半途同行的新摩尼教徒马丁（Martin）代表看穿世道却陷入瘫痪的**彻底悲观主义**；居中徘徊的老实人历经黄金国乌托邦与苏里南血腥黑奴的剧烈反差，终于在第 30 章摒弃二者，借土耳其老农的日常劳作道出务实担当的真谛。尽管伏尔泰笔下的邦葛罗斯刻意把莱布尼茨精妙的《神义论》漫画化了，但它提出的存在性拷问至今震耳发聩：面对无辜者的剧痛，任何高高在上的“全局最优”解释在道德上都是冷酷无耻的。",
+        "sources": [
+          {
+            "label": "SEP · Voltaire §§1.6, 2.3",
+            "url": "https://plato.stanford.edu/entries/voltaire/"
+          },
+          {
+            "label": "SEP · The Problem of Evil",
+            "url": "https://plato.stanford.edu/entries/evil/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "voltaire:work:candide:sec:ch1-6-lisbon-optimism",
+          "kind": "chapter",
+          "name": "第 1–6 章·邦葛罗斯的“最佳可能世界”、里斯本大地震与宗教裁判所火刑",
+          "title": "《老实人》第 1–6 章·邦葛罗斯的“最佳可能世界”、里斯本大地震与宗教裁判所火刑",
+          "location": "Candide, Chs. I–VI（威斯特伐利亚城堡、保加利亚屠杀、里斯本大地震与宗教火刑）",
+          "text": "第 1 章便在威斯特伐利亚男爵城堡里勾勒出神义论的绝妙漫画：家庭教师**邦葛罗斯博士**讲授“形而上—神学—宇宙—愚蠢学”，高调宣称“万物皆有原因与结果，我们生鼻子是为了架眼镜，所以在这个**一切可能世界中最美好的世界**里，一切必然都是为了最好”。然而老实人一旦被逐出城堡，立刻迎头撞上七年战争式的血腥屠杀（第 3 章，交战双方在废墟与尸堆上竟各自高唱感恩赞美诗！），继而在第 5 章随恩人雅克船长遭遇惊涛骇浪与 **1755 年里斯本大地震**——善良的再洗礼派雅克救人反溺亡，邦葛罗斯却拉住想去施救的老实人，一本正经论证“里斯本海湾本来就是为了让雅克淹死而造的”；地震吞没三万生灵，邦葛罗斯仍在瓦砾堆边向垂死灾民宣讲“充分理由律”。第 6 章荒诞达于极点：科英布拉大学的博士们判定，防止再震的绝妙良方是举办一场隆重的**宗教裁判所火刑（auto-da-fé）**，遂活活烧死数名“异端”、绞吊邦葛罗斯并鞭笞流血的老实人——结果同一天大地再度剧烈震动！",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/19942",
+          "readingNote": {
+            "title": "精读要点：从“自然恶”到“制度恶”——伏尔泰对神义论与宗教迷信的双重爆破",
+            "summary": "里斯本大地震戳破了自然界处处合目的的幻想，紧随其后的宗教火刑更证明：人类把天灾强解为天谴并大开杀戒，比地震本身更加荒谬邪恶。",
+            "location": "Candide, Ch. I（邦葛罗斯教条）、Ch. V（里斯本大地震与雅克溺亡）、Ch. VI（宗教裁判所火刑）",
+            "closeReading": "细读开篇六章可看清伏尔泰反驳“恶的问题”神义论的两把利刃：1）**对目的论诡辩的逻辑拆解**：邦葛罗斯把“鼻子为戴眼镜而生、石头为建城堡而生”的倒果为因当作证明，讽刺的正是沃尔夫—莱布尼茨庸俗化派别在面对一切现实灾难时总能事后硬编出“全局最优”借口的循环论证——这种理论看似无懈可击，实则因为无论发生多么惨绝人寰的罪行都能被它合理化，而在实践上丧失了辨别善恶与推动改革的一切动力；2）**天灾与人祸的残酷叠印（第 5–6 章）**：地震固然揭示了自然界对人类善恶的冷漠（好人雅克淹死、恶棍水手劫掠生还），但第 6 章的 `auto-da-fé` 更加触目惊心——真正令伏尔泰怒不可遏的，是教会权威把不可控的自然灾祸扭曲成恐吓民众、虐杀异见的意识形态工具。",
+            "sources": [
+              {
+                "label": "SEP · Voltaire §1.6",
+                "url": "https://plato.stanford.edu/entries/voltaire/"
+              },
+              {
+                "label": "SEP · The Problem of Evil",
+                "url": "https://plato.stanford.edu/entries/evil/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "voltaire:work:candide:sec:ch17-19-eldorado-surinam",
+          "kind": "chapter",
+          "name": "第 17–19 章·黄金国自然神论乌托邦与苏里南断肢黑奴的残酷对照",
+          "title": "《老实人》第 17–19 章·黄金国自然神论乌托邦与苏里南断肢黑奴的残酷对照",
+          "location": "Candide, Chs. XVII–XIX（黄金国与苏里南遇断肢黑奴）",
+          "text": "第 17–18 章让饱经劫难的老实人与仆人卡甘博误入群山绝壁隔绝的**黄金国（Eldorado）**：这里孩童把金块与宝石当泥石踢着玩，没有法庭、监狱、神父与教派仇杀，人人只向唯一的造物主献上感恩而不必祈求私恩，宽宏睿智的国王热心资助科学宫并把一切公民视作平等兄弟——这正是伏尔泰笔下**自然神论与启蒙宽容的理想镜象**。然而讽刺的是，老实人竟因怀念居内贡德、且忍不住想携巨富回欧洲炫耀出人头地而执意离开（第 18 章），反衬出人类虚荣本性难以安居完美乌托邦。紧接着第 19 章，刚走出黄金国的二人便在荷属殖民地**苏里南**路旁撞见全书最令读者心碎的一幕：一名左腿右手俱被斩断的黑人奴隶赤身躺在地上——手指卷入甘蔗榨糖机就被砍手，试图逃跑就被斩腿——他平静地道出控诉欧洲殖民经济的千古痛语：**“这就是你们在欧洲吃糖所付出的代价！”**此刻，老实人终于热泪纵横，首次当众宣告放弃乐观主义：“啊，邦葛罗斯！你万万没想到有这种惨绝人寰的暴行！罢了，我终究不得不抛弃你的乐观主义——它简直是在我们身陷苦难时偏要硬说一切都好的发疯病！”",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/19942",
+          "readingNote": {
+            "title": "精读要点：为何“走出黄金国”立刻撞上“苏里南黑奴”？——伏尔泰对乌托邦与欧洲奴隶贸易的双重省思",
+            "summary": "黄金国标示了理性宽容的理想尺度，但人类不能永远躲在隔绝尘世的桃花源里；唯有直面“欧洲吃糖的血腥代价”，老实人才真正从盲目乐观中惊醒。",
+            "location": "Candide, Chs. XVII–XVIII（黄金国宗教与科学）、Ch. XIX（苏里南断肢黑奴与放弃乐观主义）",
+            "closeReading": "把第 17–18 章与第 19 章紧挨着精读，能看到伏尔泰极具震撼力的艺术与哲学结构：1）**黄金国为何不可久留？**伏尔泰显然将自己梦寐以求的自然神论（无教士、无教条、唯感恩上帝）、科学繁荣与消除宗教迫害全浓缩进了黄金国；但他没有让老实人定居于此，一方面调侃人天性好攀比炫耀、难以在人人平等无差别的国度久安，另一方面更表明**乌托邦只能充当批判现实的标尺，而不能成为逃避真实罪恶的退路**；2）**“蔗糖的代价”的启蒙觉醒（第 19 章）**：老实人之前挨过鞭打、见识过地震与屠杀，却仍嘴硬附和邦葛罗斯；唯独面对殖民奴隶制赤裸的制度性暴行（连奴隶主都是以“荷兰自由贸易”闻名的商人，且奴隶母亲还被教会教导“为白人效劳是光荣”），他才彻底撕掉乐观主义的遮羞布——这段话与孟德斯鸠《论法的精神》卷 15 第 5 章遥相呼应，共同构成了法国启蒙抨击奴隶贸易的最高强音。",
+            "sources": [
+              {
+                "label": "SEP · Voltaire §1.6",
+                "url": "https://plato.stanford.edu/entries/voltaire/"
+              },
+              {
+                "label": "Project Gutenberg · Candide",
+                "url": "https://www.gutenberg.org/ebooks/19942"
+              }
+            ]
+          }
+        },
+        {
+          "id": "voltaire:work:candide:sec:ch30-garden",
+          "kind": "chapter",
+          "name": "第 30 章·土耳其老农与“必须耕耘我们自己的园地”",
+          "title": "《老实人》第 30 章·土耳其老农与“必须耕耘我们自己的园地”",
+          "location": "Candide, Ch. XXX（全书终章）",
+          "text": "历经环球流离，老实人终于在君士坦丁堡近郊买下一座小小田庄，与容颜老去变得暴躁的居内贡德、老妪、马丁以及死里逃生的邦葛罗斯重聚。然而众人一闲下来便百无聊赖、互相抱怨，连去请教当地最负盛名的苦行僧“人为何受造、恶从何来”，也只换来一声怒斥“你管世上是善是恶干什么，闭嘴吧”并吃了一记闭门羹。归途上他们遇见一位在橘树荫下乘凉的**土耳其老农**：老人对伊斯坦布尔宫廷里宰相换了谁、谁被绞杀一概不问，只凭自己与儿女耕种二十亩果园，笑言**“劳作替我们驱走了三大祸害：无聊、恶习与贫困”**。老实人顿然大悟，回到田庄让各人依所长种菜、刺绣、做木工、烤糕点；当邦葛罗斯还想喋喋不休背诵一长串“倘若没挨鞭打、没经海难，怎能坐在这里吃蜜饯橘皮与开心果”的因果链条时，老实人平静却坚决地打断了全书最后的形而上空谈：**“您说得固然不错，但我们必须耕耘我们自己的园地（il faut cultiver notre jardin）。”**",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/voltaire/",
+          "readingNote": {
+            "title": "精读要点：“耕耘我们自己的园地”是犬儒退隐，还是启蒙实践理性的真正起点？",
+            "summary": "伏尔泰并非号召读者两耳不闻窗外事去当隐士，而是要求把消耗在玄虚神义论与空洞思辨上的精力，转化为力所能及、切实改善人间处境的具体行动。",
+            "location": "Candide, Ch. XXX（苦行僧闭门羹、土耳其老农与全书终句）",
+            "closeReading": "围绕全书终句的诠释，学界素有“政治退隐说”与“务实改良说”之争，结合伏尔泰生平与文本细节自见分晓：1）**超越两种形而上绝路**：全章同时否定了邦葛罗斯的盲目乐观空谈与马丁的“人注定在焦虑抽搐或无聊麻木之间摇摆”的绝望虚无，也拒绝了装腔作势的苦行僧神学；答案不在追问上帝为何允许恶存在，而在**承认理性有界，转而动手减少触手可及的恶**；2）**“园地”是集体协作而非孤僻独居**：细看第 30 章结尾，田庄里的每个人不再空等奇迹或彼此攀比，而是各尽所能合作劳作，连原本怨天尤人的居内贡德也成了出色糕点师——这正是对小规模文明互助共同体的朴素礼赞；3）**伏尔泰本人的后半生注脚**：写完《老实人》的伏尔泰恰在费尔内买下庄园，他不仅亲手植树开荒、兴办钟表丝绸作坊，更在随后十余年间把整个欧洲变成了他的“大园地”，接连为卡拉斯、西尔旺、拉巴尔冤案奋笔疾呼，亲身证明“耕耘园地”正是脚踏实地的公共启蒙实践。",
+            "sources": [
+              {
+                "label": "SEP · Voltaire §§1.6, 2.5",
+                "url": "https://plato.stanford.edu/entries/voltaire/"
+              },
+              {
+                "label": "Project Gutenberg · Candide",
+                "url": "https://www.gutenberg.org/ebooks/19942"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "voltaire:work:treatise-tolerance",
       "title": "论宽容",
-      "aliases": [],
+      "aliases": [
+        "Traité sur la tolérance",
+        "Traité sur la tolérance à l'occasion de la mort de Jean Calas",
+        "因让·卡拉斯之死而作的论宽容"
+      ],
       "year": "1763",
+      "maturity": "deep",
+      "description": "近代公共知识分子干预司法不公与捍卫良心自由的不朽经典。因图卢兹新教商人让·卡拉斯蒙冤惨遭车裂而写，伏尔泰结合严密案情还原、古今宽容史考辨与动人哲学雄辩，猛烈抨击宗教狂热对司法程序的毒害，最终于 1765 年促成法国王室枢密院正式撤销原判、恢复卡拉斯全家名誉，使宗教宽容与废除司法酷刑成为全欧公共议程。",
+      "attribution": "1763 年匿地印行，1765 年卡拉斯案平反后作者于再版增补第 25 章《后续与结语》",
+      "edition": "共 25 章；法文标准本 OCV Vol. 56C；英译 Simon Harvey 编 Brian Masters 译 (Cambridge UP 2000) 及 Joseph McCabe 译本；中译梁守锵（商务印书馆）",
+      "source": "https://www.gutenberg.org/ebooks/64858",
+      "catalog": "https://plato.stanford.edu/entries/voltaire/",
+      "readingNote": {
+        "title": "全书导读：一部为冤死者翻案的“公共辩护状”，如何升华为现代宽容哲学的宪法宣言？",
+        "summary": "伏尔泰巧妙融合新闻调查、法理反诘、历史考证与道德祈祷，证明不宽容既违背自然法也违背福音本义，更会把国家推向内乱与司法谋杀。",
+        "location": "Traité sur la tolérance, Chs. I–XXV（1763/1765）",
+        "closeReading": "与洛克偏重政教契约法理的《论宗教宽容》相比，伏尔泰的《论宽容》展现出截然不同的公共行动锋芒：1）**从活生生的具体冤案切入（第 1–3 章）**：全书不从抽象定义开讲，而直接把 1762 年 3 月 10 日图卢兹 68 岁老人让·卡拉斯被酷刑折断四肢、车裂绞死的惨状摆在全欧洲良心面前，逐条拆穿“老父为阻子改宗而勒死壮年长子”在物理事实与人情常理上的荒诞；2）**以子之矛攻子之盾的宽容史考据（第 4–21 章）**：伏尔泰广引古希腊罗马、中国儒家、犹太旧约乃至早期基督教圣经本身，指出反而是罗马帝国容忍多元信仰、基督教义宣讲温和仁爱，真正把欧洲拖入圣巴托罗缪大屠杀与宗教法庭火海的，是后世借神明名义揽权夺利的狂热教派；3）**普世自然法与终极祈祷（第 22–23 章）**：全书最终超越一案一时，确立宽容乃有限易谬人类彼此共存的自然法，并以感人至深的《向神祈祷文》向整个人类呼吁四海手足之谊。",
+        "sources": [
+          {
+            "label": "SEP · Voltaire §1.6",
+            "url": "https://plato.stanford.edu/entries/voltaire/"
+          },
+          {
+            "label": "SEP · Toleration",
+            "url": "https://plato.stanford.edu/entries/toleration/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "voltaire:work:treatise-tolerance:sec:ch1-6-calas-affair",
+          "kind": "chapter",
+          "name": "第 1–6 章·图卢兹卡拉斯冤案剖析与宗教狂热对司法程序的扭曲",
+          "title": "《论宽容》第 1–6 章·图卢兹卡拉斯冤案剖析与宗教狂热对司法程序的扭曲",
+          "location": "Traité sur la tolérance, Chs. I–VI（卡拉斯冤案始末、宗教不宽容的政治后果与反异端狂热）",
+          "text": "第 1 章冷静而沉痛地还原了 **1761–1762 年图卢兹卡拉斯冤案**：68 岁素以宽厚闻名的新教商人让·卡拉斯长子马克-安托万因受新教徒不得任律师等歧视法案压抑，在自家店铺悬梁自尽；然而恰逢图卢兹狂热天主教徒准备盛大纪念两百年前屠杀四千名胡格诺派的“凯旋节”，街头谣言瞬间沸腾，诬称卡拉斯全家因长子欲改信天主教而合谋勒死了亲生儿子。市政官与图卢兹高等法院在狂热民意裹挟下，无视年迈双亲体力上根本不可能制服身强力壮青年的显明事实，更无视家中尚有虔诚天主教女仆全程在场、连被冤杀者生前还长期资助已改宗天主教的次子等铁证，竟凭八比五多数判处老卡拉斯严刑拷打并施以残酷**车裂**，老人临死仍坚称清白且宽恕法官。第 2–6 章由此切中制度要害：正是剥夺新教徒公民权的不宽容恶法与秘密酷刑审讯程序，令流言化作合法谋杀；唯有理性哲学与公共舆论的监督，才能令狂热羞惭退却，还法国以真正的公民安宁与人口繁荣。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/64858",
+          "readingNote": {
+            "title": "精读要点：从卡拉斯冤案到贝卡利亚刑法改革——现代“公共知识分子”如何诞生？",
+            "summary": "伏尔泰借卡拉斯案证明，思想家的职责不止于书房推理，而是运用证据、出版与舆论动员，把隐藏在司法暗室里的狂热与酷刑暴露在欧洲阳光之下。",
+            "location": "Traité sur la tolérance, Ch. I（卡拉斯案实录）、Ch. IV（宽容是否有害国家）、Ch. VI（不宽容是否属自然法）",
+            "closeReading": "精读第 1–6 章可把握两重历史意义：1）**司法理性与废除酷刑的先锋战役**：伏尔泰敏锐看出，卡拉斯悲剧不仅是几个法官的昏庸，而是旧制度“秘密审理+刑讯逼供+有罪推定+宗教歧视法”的制度恶果；他在为卡拉斯、西尔旺与被残酷处决的青年拉巴尔骑士奔走之余，还热情撰写《论犯罪与刑罚评注》（1766）力挺意大利法学家贝卡利亚，成为欧洲废除刑讯逼供与思想入罪的头号推手；2）**第 6 章的法理铁律**：伏尔泰严正界定——凡基于人类共同本性者方为自然法，“己所不欲，勿施于人”乃人法根基；任何企图以“不信我的教条就该死”冒充自然法或人法者，本质上都是把食人野蛮人的“强权法”搬进了文明法庭。",
+            "sources": [
+              {
+                "label": "SEP · Voltaire §1.6",
+                "url": "https://plato.stanford.edu/entries/voltaire/"
+              },
+              {
+                "label": "Project Gutenberg · Toleration and other essays",
+                "url": "https://www.gutenberg.org/ebooks/64858"
+              }
+            ]
+          }
+        },
+        {
+          "id": "voltaire:work:treatise-tolerance:sec:ch22-23-universal-prayer",
+          "kind": "chapter",
+          "name": "第 22–23 章·普遍宽容作为自然法与《向神祈祷文》",
+          "title": "《论宽容》第 22–23 章·普遍宽容作为自然法与《向神祈祷文》",
+          "location": "Traité sur la tolérance, Ch. XXII《论普遍宽容》& Ch. XXIII《向神祈祷文》",
+          "text": "第 22 章把视野从欧洲天主教与新教之争猛然拉升至整颗星球：在浩瀚无垠的宇宙里，地球不过一粒微尘，基督徒仅占全球人口少数，难道我们竟要妄称土耳其人、中国人、暹罗人与美洲土著统统活该永堕地狱？伏尔泰庄严呼吁：**人类皆为同一造物主的子女，彼此皆是手足兄弟**，宽容不应局限于基督教内部，而须成为贯穿四海的**普遍宽容**。紧随其后的**第 23 章《向神祈祷文》**堪称启蒙文学与宗教哲学最动人的抒情丰碑：伏尔泰不再同人争辩，转而径直向“万有、万世与一切世界之上帝”祈祷——人类衣饰、语言、律法、风俗与神学意见之间的微小差别，在无限神明眼中何其渺小，愿这些微末差异永不再成为彼此憎恨、迫害与流血屠杀的信号！愿从暹罗到加利福尼亚、身穿白棉袍与黑毛呢的人们，在宇宙这颗小泥球上短暂相逢的须臾光阴里，永远互相帮扶、彼此宽容，而不是彼此撕咬毁灭。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/toleration/",
+          "readingNote": {
+            "title": "精读要点：从洛克“排除无神论与天主教”到伏尔泰的“普遍宽容”",
+            "summary": "借宇宙尺度上的谦卑视点，伏尔泰打碎了欧洲中心与教派本位的狭隘围墙，把宽容奠基在全人类共享的脆弱性、有限性与手足尊严之上。",
+            "location": "Traité sur la tolérance, Ch. XXII（普遍宽容与地球微尘视角）与 Ch. XXIII（向神祈祷文）",
+            "closeReading": "细读第 22–23 章能见出伏尔泰宽容理论超越前人的思想高度与内在限度：1）**较洛克更宽广的世界主义视野**：洛克《论宗教宽容》（1689）基于 17 世纪英国政局，仍明确把效忠罗马教皇的天主教徒与不信神圣誓言的无神论者排除在宽容范围之外；伏尔泰则以宇宙微尘视角呼吁跨越欧洲与亚非美的**普遍宽容**，甚至认为只要行为奉公守法，和平善良的异见者（乃至不煽动暴力的斯宾诺莎式哲人）同样不应受世俗刑罚；2）**宽容的边界**：伏尔泰并非主张“连迫害本身也要宽容”——他明确指出，唯独**不宽容与煽动流血的狂热**不能被放任，国家法律的铁腕必须只用来制止侵犯他人生命、财产与自由的实际暴行，而把思想与崇拜彻底交还给良心与上帝。",
+            "sources": [
+              {
+                "label": "SEP · Toleration",
+                "url": "https://plato.stanford.edu/entries/toleration/"
+              },
+              {
+                "label": "Project Gutenberg · Toleration and other essays",
+                "url": "https://www.gutenberg.org/ebooks/64858"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "voltaire:work:philosophical-dictionary",
+      "title": "哲学辞典",
+      "aliases": [
+        "Dictionnaire philosophique",
+        "袖珍哲学辞典"
+      ],
+      "year": "1764",
+      "maturity": "deep",
+      "description": "伏尔泰晚年亲手铸造的便携启蒙战书。不同于狄德罗等编纂的浩繁巨帙《百科全书》，伏尔泰刻意以轻巧可揣入衣袋的字母序短文集形式（1764 年初版 73 个词条，后屡经扩充），以锋利反讽、圣经历史考证与常识哲学逐条狙击宗教狂热、独断神学、酷刑恶法与专制偏见，是“粉碎卑鄙”战役最具传播力的思想武器。",
+      "attribution": "1764 年匿名初版《袖珍哲学辞典》（Dictionnaire philosophique portatif，73 条），1765–1769 年多次增订至 118 条；19 世纪编者常将《百科全书问题》等合编为大本《哲学辞典》",
+      "edition": "1764/1769 权威校本 OCV Vols. 35–36；英译 Peter Gay (1962) 与 Theodore Besterman (Penguin 1972)；中译王燕生（商务印书馆）",
+      "source": "https://www.gutenberg.org/ebooks/18569",
+      "catalog": "https://plato.stanford.edu/entries/voltaire/",
+      "readingNote": {
+        "title": "全书导读：为什么要把哲学装进“可放进口袋的小辞典”？",
+        "summary": "伏尔泰深知二十大卷对开本吓不倒教廷与暴君，真正能点燃整个欧洲客厅与街头思想变革的，是短小辛辣、随手可翻的字母序批判词条。",
+        "location": "Dictionnaire philosophique portatif（1764–1769）",
+        "closeReading": "阅读《哲学辞典》要懂得区分两个版本史事实与一项核心写作美学：1）**版本辨析**：伏尔泰生前亲自编定的原著是篇幅精悍的《袖珍哲学辞典》（1764 年仅 73 条，1769 年定名《按字母排列的理性》增至 118 条），后世许多通俗全译本把晚年另一部九卷巨作《百科全书问题》（1770–1772）及杂文混编进去，查考引用时需留意出处；2）**游击战式的启蒙文体**：按字母顺序将“宽容”“狂热”“有神论者”“自由”“法律”“奇迹”“平等”“战争”等词条错落排列，表面看似客观工具书，实则每一条都是精炼的思想手术刀——用日常常识拆穿神学绕口令，用历史对照揭穿宗教裁判所与专制恶法，在欢笑与惊愕中瓦解旧意识形态的威严。",
+        "sources": [
+          {
+            "label": "SEP · Voltaire §§1.6, 2",
+            "url": "https://plato.stanford.edu/entries/voltaire/"
+          },
+          {
+            "label": "Project Gutenberg · Voltaire's Philosophical Dictionary",
+            "url": "https://www.gutenberg.org/ebooks/18569"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "voltaire:work:philosophical-dictionary:sec:fanaticism-tolerance",
+          "kind": "chapter",
+          "name": "“狂热”与“宽容”词条·虚假良心诊断与易谬人类的相互宽恕",
+          "title": "《哲学辞典》“狂热”与“宽容”词条·虚假良心诊断与易谬人类的相互宽恕",
+          "location": "Dictionnaire philosophique, entries \"Fanatisme\"（狂热）& \"Tolérance\"（宽容）",
+          "text": "在**“狂热”（Fanatisme）**词条中，伏尔泰对这一毒害欧洲数百年的精神瘟疫作出犀利病理诊断：“狂热之于迷信，犹如谵妄之于高烧、暴怒之于愤怒”——当一个人深信自己听见了神启幻象、并理直气壮地把暗杀国王（如拉瓦亚克刺杀亨利四世）与屠杀异端当成侍奉上帝的善行时，宗教便异化成了令正常人沦为怪物的**“虚假良心”**；狂热比冷酷的谋财害命更可怕，因为行凶者毫不愧疚甚至自以为神圣，唯一能持续冷却并治愈这种致命高烧的解药正是冷静清醒的**哲学精神**。在相邻的**“宽容”（Tolérance）**词条开篇，伏尔泰写下流传最广的宽容定义：**“什么是宽容？它是人性应有的属性。我们全体都由脆弱与谬误铸就；让我们彼此宽恕各自的愚蠢吧——这就是自然法的第一条法则。”**他紧接着重申证券交易所多元法则，并借孔子与中国古史礼赞不以教条刀剑迫害良心的仁恕精神。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/18569",
+          "readingNote": {
+            "title": "精读要点：从“脆弱与谬误”推导出“自然法第一律”——伏尔泰式反狂热伦理的内核",
+            "summary": "狂热根源于自诩掌握绝对无误真理的傲慢；一旦诚实承认全人类皆易犯错，迫害他人的道德借口便瞬间瓦解。",
+            "location": "Dictionnaire philosophique, \"Fanatisme\" & \"Tolérance\"",
+            "closeReading": "并置细读这两个相生相克的词条，可以精准把握伏尔泰启蒙精神的本质：1）**对“狂热”的心理与政治双层解剖**：伏尔泰指出，绝大多数底层狂热分子是被精明掌权者煽动利用的盲目工具，而煽动者往往自己并不真信那些神话——因此启蒙的任务既在于用理性与反讽戳穿幕后编造神话的骗子，也在于借普及教育与法治阻断狂热向暴力的转化；2）**弱者平等主义的宽容基础**：“宽容”词条不诉诸深奥的先验契约或高不可攀的圣人德性，而诉诸人人皆能体认的常识事实——**易谬性（fallibility）**。正因你也错、我也错，谁若举起火把去烧死意见不同者，实际上都是在用自身同样可能出错的偏见去谋杀同类。这一论证直接奠定了后来约翰·斯图亚特·密尔《论自由》第 2 章思想自由辩护的第一块基石。",
+            "sources": [
+              {
+                "label": "SEP · Toleration",
+                "url": "https://plato.stanford.edu/entries/toleration/"
+              },
+              {
+                "label": "Project Gutenberg · Voltaire's Philosophical Dictionary",
+                "url": "https://www.gutenberg.org/ebooks/18569"
+              }
+            ]
+          }
+        },
+        {
+          "id": "voltaire:work:philosophical-dictionary:sec:theism-free-will-laws",
+          "kind": "chapter",
+          "name": "“有神论者”“自由”“法律”词条·自然神论底线与反独断道德常识",
+          "title": "《哲学辞典》“有神论者”“自由”“法律”词条·自然神论底线与反独断道德常识",
+          "location": "Dictionnaire philosophique, entries \"Théiste\"（有神论者）, \"Liberté\"（自由）& \"Lois\"（法律）",
+          "text": "在**“有神论者”（Théiste）**词条中，伏尔泰清晰勾勒出自己的自然神论信仰宣言：有神论者坚信存在一位至高、智慧、赏善罚恶的宇宙造物主，却谦卑承认凡人无从臆测上帝究竟如何运行与惩罚；他不隶属任何互相攻伐的宗派，因为一切真正宗教的核心道德律本就放之四海而皆准——**“敬神、行义、不害同胞、宽宥他人，这就是全人类共同的唯一宗教”**。在**“自由”（Liberté）**词条中，伏尔泰明确拒斥“无原因的任意意志自由”这一经院空谈，采纳洛克式相容论定义：**自由不是“想愿意什么就能愿意什么”，而是“拥有去做自己所愿意之事的能力”**，意志本身必然受当下最后的理智判断所推动。而在**“法律”（Lois）**与“公民法”词条中，他痛斥法国各省习惯法互相冲突、如同驿马每换一次马就要换一套法律的荒唐旧制，呼吁制定简明统一、保障人身财产自由、以公道而非王室特权与教派偏见为准绳的现代成文法典。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/voltaire/",
+          "readingNote": {
+            "title": "精读要点：为何伏尔泰坚决反对教会独断，却又与霍尔巴赫等无神论激进派划清界限？",
+            "summary": "对伏尔泰而言，去除一切神学教条的极简自然神论既能顺应牛顿宇宙的秩序感，又能为社会底线道德留住敬畏，同时彻底抽空教士阶层的寄生特权。",
+            "location": "Dictionnaire philosophique, \"Théiste\", \"Liberté\"（相容论自由）& \"Lois\"（法制统一改革）",
+            "closeReading": "精读这组基础哲学词条能纠正对伏尔泰“浅薄反宗教文人”的刻板成见：1）**自然神论的双面战线**：伏尔泰一生同时在两条战线作战——一面以雷霆讽刺扫荡教会迷信与启示排他性，另一面又在晚年公开批评霍尔巴赫《自然的体系》等激进无神论，坚持牛顿式的“钟表必有钟表匠”设计直觉，并留下了著名警句“即便上帝不存在，也有必要发明一个”（意在警示缺乏道德敬畏的统治者与社会风险）；2）**承接洛克的自由行动论（\"Liberté\"）**：伏尔泰顺着洛克《人类理智论》卷二第 21 章指出，所谓“无动机的绝对自由”毫无意义，真正的自由是行动不受外在强迫奴役的实践能力——由此他的哲学自由观顺理成章地无缝对接至人身保护、出版自由与废除农奴制的政治法治诉求（\"Lois\"）。",
+            "sources": [
+              {
+                "label": "SEP · Voltaire §§2.1, 2.4–2.5",
+                "url": "https://plato.stanford.edu/entries/voltaire/"
+              },
+              {
+                "label": "Project Gutenberg · Voltaire's Philosophical Dictionary",
+                "url": "https://www.gutenberg.org/ebooks/18569"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "voltaire:work:elements-newton",
+      "title": "牛顿哲学原理",
+      "aliases": [
+        "Éléments de la philosophie de Newton",
+        "牛顿哲学要义"
+      ],
+      "year": "1738",
       "maturity": "guided",
-      "description": "因卡拉斯冤案而写的公共辩护名著，将宗教自由与司法公正推上欧洲公共舆论中心。",
-      "source": "https://www.gutenberg.org/cache/epub/64858/pg64858-images.html",
+      "description": "伏尔泰在西雷庄园与法国杰出女数学物理学家艾米莉·杜·夏特莱侯爵夫人深度协作撰成的牛顿科学阐释巨著（1738 年初版，1740–1745 年屡次增补形而上学导论）。以明晰优雅的法语向欧洲大陆全面介绍牛顿的光学折射理论与万有引力天体力学，正面驳倒笛卡尔以太漩涡物理学，在 18 世纪欧陆“牛顿革命”的舆论胜利中居功至伟。",
+      "attribution": "1738 年阿姆斯特丹初版；西雷庄园时期与艾米莉·杜·夏特莱侯爵夫人（Émilie du Châtelet）共同研习实验与数学推演的结晶，初版卷首题献夏特莱夫人",
+      "edition": "1738 年初版及 1741/1745 年增订三部定本；法文标准本 OCV Vol. 15",
+      "catalog": "https://plato.stanford.edu/entries/emilie-du-chatelet/",
       "readingNote": null,
       "sections": []
     }

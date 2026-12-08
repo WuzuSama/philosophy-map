@@ -4,48 +4,281 @@
   "shortName": "波希米亚的伊丽莎白",
   "latin": "Princess Elisabeth of Bohemia",
   "aliases": [
-    "伊丽莎白公主"
+    "伊丽莎白公主",
+    "普法尔茨的伊丽莎白"
   ],
   "born": 1618,
   "died": 1680,
   "dates": "1618–1680",
   "era": "modern",
   "domain": "mind",
-  "maturity": "catalog",
-  "summary": "17 世纪最敏锐的心身问题批判者。她在与笛卡尔的著名哲学通信中直击二元论命门：毫无广延的纯思维灵魂究竟如何触碰并推动遵循接触力学规律的物质身体？同时她也在流亡逆境中发展出深沉的实践伦理反思。",
+  "maturity": "deep",
+  "summary": "17 世纪最具穿透力的心身问题批判者与实践伦理思想家。流亡海牙期间，她与笛卡尔展开历时七年的高水准哲学通信，开篇即直击实体二元论命门：毫无广延的纯思维灵魂如何通过机械接触推动广延身体？她继而在代数几何、自然哲学、塞涅卡伦理与马基雅维利政治评注中，揭示肉体病痛与现实处境对理性判断的深层制约，不仅直接催生笛卡尔《灵魂的激情》，更展现出独立而深沉的具身哲学立场。",
+  "scopeNote": "伊丽莎白生于海德堡，为“冬王”普法尔茨选帝侯腓特烈五世与英王詹姆斯一世之女伊丽莎白·斯图亚特的长女，自幼受流亡与三十年战争动荡洗礼，精通拉丁、希腊、法、德、英、荷多语（因博学获誉“希腊女士”La Grecque）。生前未出版体系专著，且曾婉拒皮埃尔·沙努公开其致笛卡尔信件的请求；其哲学遗存以 1643–1649 年与笛卡尔的 58 封往来书信（含伊丽莎白来信 26 封、笛卡尔复信 32 封）为核心——克莱塞利埃生前只印行了笛卡尔一方书信，伊丽莎白一方的 18 世纪抄本迟至 1879 年始由富歇·德·卡雷伊（Foucher de Careil）据荷兰罗森达尔馆藏首次刊布，后收入亚当—塔纳里标准版《笛卡尔全集》（AT）。晚年自 1667 年起出任德国威斯特伐利亚赫尔福德（Herford）新教帝国女修道院院长，以审慎治院并庇护拉巴迪派与贵格会等受迫害教派，留有 1676–1677 年与威廉·佩恩、罗伯特·巴克莱的宗教与良心通信。",
   "source": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
+  "additionalSources": [
+    {
+      "label": "Project Vox · Princess Elisabeth (1618–1680)",
+      "url": "https://projectvox.org/princess-elisabeth-1618-1680/"
+    },
+    {
+      "label": "SEP · Dualism",
+      "url": "https://plato.stanford.edu/entries/dualism/"
+    },
+    {
+      "label": "SEP · Descartes’ Ethics",
+      "url": "https://plato.stanford.edu/entries/descartes-ethics/"
+    },
+    {
+      "label": "SEP · 17th and 18th Century Theories of Emotions",
+      "url": "https://plato.stanford.edu/entries/emotions-17th18th/"
+    }
+  ],
+  "corpus": {
+    "note": "法文原件标准校本收入 Charles Adam & Paul Tannery 主编 Œuvres de Descartes（简称 AT，第 III–V 卷，1897–1913 / Vrin 再版），书信日期常同时并存荷兰格里高利新历（N.S.）与伊丽莎白偶用的儒略旧历（O.S.，相差十日，如 1643 年 5 月 6/16 日与 6 月 10/20 日）。当代学界权威英译与全编见 Lisa Shapiro 编注 The Correspondence between Princess Elisabeth of Bohemia and René Descartes（University of Chicago Press, 2007，完整收录双边 58 封通信并附赫尔福德时期与威廉·佩恩、罗伯特·巴克莱往来书简）；另有 Jonathan Bennett 现代英语全译版在线开放获取。",
+    "references": [
+      {
+        "label": "SEP · Elisabeth, Princess of Bohemia 主条目",
+        "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+      },
+      {
+        "label": "Project Vox · Princess Elisabeth 档案与书目",
+        "url": "https://projectvox.org/princess-elisabeth-1618-1680/"
+      },
+      {
+        "label": "Early Modern Texts · 笛卡尔与伊丽莎白通信全集（1643–1649）",
+        "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1643.pdf"
+      },
+      {
+        "label": "SEP · Descartes’ Physics",
+        "url": "https://plato.stanford.edu/entries/descartes-physics/"
+      }
+    ]
+  },
   "keywords": [
     "心身交互难题",
-    "与笛卡尔通信",
-    "德性与处境"
+    "机械动力因",
+    "具身理性",
+    "道德运气",
+    "热情定义",
+    "政治审慎"
+  ],
+  "featuredWorkTitles": [
+    "与笛卡尔的哲学通信",
+    "赫尔福德与贵格会书简"
   ],
   "themes": [
     {
       "id": "elisabeth:theme:interaction-problem",
-      "title": "心身因果交互反例",
-      "guide": "精准追问非广延心灵如何推动广延身体，迫使笛卡尔承认心身结合是不同于纯心与纯物的“第三种原始概念”，并直接催生了《灵魂的激情》。",
+      "title": "心身因果交互与机械论质询",
+      "guide": "针对笛卡尔在《第一哲学沉思集》中确立的实体二元论，伊丽莎白一针见血地指出：近代物理学将一切运动改变归结为物体间的接触、推挤与广延表面作用，毫无广延的非物质灵魂既无接触面亦无广延，究竟如何推动动物精气与身体运动？她坚决驳回笛卡尔借经院“重力”实有性质作比拟的回避策略，甚至直指病痛蒸气遮蔽理智的经验使人更易设想灵魂具有某种广延或物质性。",
+      "workIds": [
+        "elisabeth:work:correspondence"
+      ]
+    },
+    {
+      "id": "elisabeth:theme:natural-philosophy-math",
+      "title": "代数几何、自然哲学与具身理性",
+      "guide": "伊丽莎白绝非仅限于形而上质疑的贵族爱好者，而是深度掌握 17 世纪新科学的数学家与自然哲学家。她在 1643 年末运用单变量代数几何法解出阿波罗尼乌斯三圆相切难题，其简洁对称令笛卡尔叹服；1644 年笛卡尔将《哲学原理》献给她后，她又坦率批评书中关于磁力吸引与水银重度的机械假说，并终生坚持以严格动力因解释自然现象与人体疾病。",
       "workIds": [
         "elisabeth:work:correspondence"
       ]
     },
     {
       "id": "elisabeth:theme:virtue-adversity",
-      "title": "逆境处境与情感伦理",
-      "guide": "对照斯多葛塞涅卡的理想，坦诚指出肉体病痛与流亡悲剧真实制约着理智清明，质疑脱离具体境遇的纯粹意志自足说。",
+      "title": "逆境处境、道德运气与热情伦理",
+      "guide": "围绕 1645 年共读塞涅卡《论幸福生活》的伦理长信，伊丽莎白以流亡患病的切身处境挑战笛卡尔“只需善意决断即可获得德性与满足”的内在主义道德观。她指出肉体衰弱与外部厄运不仅妨碍善意兑现为实效，更会直接侵蚀人的推理清明；若缺乏预知行动全部后果的“无限科学”，德性便无法彻底免疫懊悔，她进而敦促笛卡尔“明确界定各种热情”，直接催生了《灵魂的激情》。",
       "workIds": [
         "elisabeth:work:correspondence"
       ]
+    },
+    {
+      "id": "elisabeth:theme:statecraft-toleration",
+      "title": "政治审慎、治国与宗教庇护",
+      "guide": "面对欧洲三十年战争与英国清教徒内战撕裂其王室家族的冷酷现实，伊丽莎白在 1646 年评点马基雅维利《君主论》的通信中，展现出超越抽象道德劝谕的政治现实感：她肯定马氏对失序邦国权谋的冷峻诊断，却指出其无法充当稳态良治的常法，并在 1649 年点破君主限时决断与哲人从容沉思在情感构造上的深刻张力；晚年主政赫尔福德女修道院时，她将审慎治理与宗教良心宽容付诸实践。",
+      "workIds": [
+        "elisabeth:work:correspondence",
+        "elisabeth:work:herford-quaker-letters"
+      ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "elisabeth:theme:interaction-problem",
+      "to": "elisabeth:theme:natural-philosophy-math",
+      "label": "方法一贯",
+      "note": "伊丽莎白之所以毫不留情地戳穿笛卡尔借经院“重力”类比心身作用的权宜之计，正因为她在数学与自然哲学上严格恪守新科学的机械动力因解释标准。"
+    },
+    {
+      "from": "elisabeth:theme:interaction-problem",
+      "to": "elisabeth:theme:virtue-adversity",
+      "label": "具身深化",
+      "note": "心身纠缠的形而上学疑难在 1645 年的伦理通信中进一步落实为肉身处境：既然发烧与忧郁能实质撼动灵魂的清晰思考，脱离身体与运气的纯意志自足说便难以为继。"
+    },
+    {
+      "from": "elisabeth:theme:virtue-adversity",
+      "to": "elisabeth:theme:statecraft-toleration",
+      "label": "实践外推",
+      "note": "由个人道德判断受限于有限知识与自利偏见出发，伊丽莎白自然转向公共政治领域，追问统治者在信息残缺、众欲交锋的乱世中如何凭借审慎维系和平。"
+    },
+    {
+      "from": "elisabeth:theme:natural-philosophy-math",
+      "to": "elisabeth:theme:statecraft-toleration",
+      "label": "知行张力",
+      "note": "她在晚年致笛卡尔信中敏锐指出沉思哲学与政治政务在时间压迫和情感机制上的冲突，最终在赫尔福德女修道院的长期治理中探寻治政、求知与良心宽容的平衡。"
+    }
+  ],
   "works": [
     {
       "id": "elisabeth:work:correspondence",
       "title": "与笛卡尔的哲学通信",
-      "aliases": [],
+      "aliases": [
+        "The Correspondence between Princess Elisabeth of Bohemia and René Descartes",
+        "笛卡尔—伊丽莎白通信集"
+      ],
       "year": "1643–1649",
+      "maturity": "deep",
+      "description": "17 世纪早期近代哲学最具思想密度的双边哲学通信（现存 58 封，伊丽莎白 26 封、笛卡尔 32 封）。从心身因果交互难题切入，历经代数几何与自然哲学交锋、塞涅卡《论幸福生活》伦理共读与热情生理学探讨，延伸至马基雅维利《君主论》与治国实践，既推动笛卡尔写就《灵魂的激情》，更清晰勾勒出伊丽莎白自身独立而犀利的哲学立场。",
+      "attribution": "1643 年 5 月至 1649 年 12 月往来书信；笛卡尔方书信由克莱塞利埃于 17 世纪刊行，伊丽莎白方抄本 1879 年由 Foucher de Careil 首次刊布，合编入 AT 第 III–V 卷",
+      "edition": "法文原件标准卷页：Adam & Tannery (AT) III–V；权威英译评注本：Lisa Shapiro (University of Chicago Press, 2007)；现代化英译本：Jonathan Bennett (Early Modern Texts)",
+      "source": "https://www.earlymoderntexts.com/assets/pdfs/descartes1643.pdf",
+      "catalog": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
+      "readingNote": {
+        "title": "全书导读：不只是“向笛卡尔提了一个好问题”——如何把伊丽莎白读成独立哲学家？",
+        "summary": "传统哲学史常把伊丽莎白缩减为 1643 年那封质疑二元论书信的注脚；通读七年通信可见，她在因果论、具身伦理与政治审慎上始终保持贯通一气的独立视角。",
+        "location": "AT III:660–695, IV:1–600 passim, V:45–452；Shapiro (2007): 59–184",
+        "closeReading": "研读这套通信集时应避免只从笛卡尔体系的“答疑附庸”视角切入，而要循着伊丽莎白四重连贯的推进线读出她的核心哲学关切：1）**1643 年春夏（心身交互）**：她以严格的机械动力因标准追问非广延心灵如何推动广延物体，迫使笛卡尔退向“心身结合的第三种原始概念”；2）**1643 年冬至 1644 年夏（数学与物理）**：她用单变量代数优雅求解阿波罗尼乌斯三圆题，又批评《哲学原理》磁力与水银解释；3）**1645–1646 年（塞涅卡、德性与热情）**：她结合自身病痛流亡经验，戳穿纯内在意志自足说，抛出“无限科学”与价值衡度难题，并要求笛卡尔系统界定热情；4）**1646–1649 年（马基雅维利与治国）**：她走出书斋，讨论不完美世界里的政治审慎与治理者和哲人的角色分化。正是在这四幕连续追问中，一位拒绝抽象教条、直面肉身与历史脆弱性的近代哲学家跃然纸上。",
+        "sources": [
+          {
+            "label": "SEP · Elisabeth, Princess of Bohemia §4",
+            "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+          },
+          {
+            "label": "Early Modern Texts · Correspondence (1643–1649)",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1643.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "elisabeth:work:correspondence:sec:1643-mind-body",
+          "kind": "chapter",
+          "name": "1643 年 5–7 月信·心身因果交互质询与驳经院“重力”类比",
+          "title": "《与笛卡尔的哲学通信》1643 年 5–7 月信·心身因果交互质询与驳经院“重力”类比",
+          "location": "1643 年 5 月 6/16 日（AT III:660–662；Shapiro 61–62）、6 月 10/20 日（AT III:684–685；Shapiro 68）与 7 月 1 日（AT IV:1–3；Shapiro 72–73）",
+          "text": "1643 年 5 月 6/16 日首封来信直切实体二元论要害：既然一切物体运动的决定皆依赖推挤者与被推者的物理接触、推动方式以及接触面的广延与形状，那么**纯粹非物质的灵魂（既无广延也无法与物体接触）究竟如何推动肉体的“动物精气”去完成自愿动作？**（AT III:661）。面对笛卡尔 5 月 21 日抛出“心身结合乃第三种原始概念”并援引经院哲学“重力（pesanteur）均匀散布于物体并向下拉动”作类比的回避答复，伊丽莎白在 6 月 10/20 日寸步不让地反击：笛卡尔本人在物理学中早已废除经院“实有性质”，如今怎能拿一个本身就不明晰且虚妄的旧概念来解释真实的心身作用？她继而举出身体病态蒸气瞬间紊乱推理能力的日常事实，大胆指出：**“我发现与其承认非物质之物能够推动物体并受物体推动，还不如把物质性与广延归于灵魂更容易理解。”**（AT III:685）",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
+          "readingNote": {
+            "title": "精读要点：伊丽莎白的反驳为什么比霍布斯与伽桑狄更具毁灭性？",
+            "summary": "她不靠外部唯物主义立场硬顶，而是直接用笛卡尔自己的机械物理学规则反戈一击，逼出了实体二元论最难自圆其说的内部裂口。",
+            "location": "AT III:660–662 (Shapiro 61–62), AT III:684–685 (Shapiro 68), AT IV:1–3 (Shapiro 72–73)",
+            "closeReading": "细读 1643 年这组奠基性交锋，须留意三处当代哲学史研究高度重视的细节：1）**因果异质性（heterogeneity）与接触力学**：伊丽莎白并非简单问“两件不同东西怎么互动”，而是精准瞄准笛卡尔新物理学的核心承诺——自然界只有动力因与接触传递；一旦剥去灵魂的一切广延属性，灵魂就根本没有可施力的物理抓手；2）**戳穿“重力”类比的自相矛盾（6 月 10/20 日）**：笛卡尔企图说明我们误把心身结合的原始经验错投射到落体上才构想出经院“重力”，伊丽莎白敏锐回击：用已被科学证明为虚假的经院形式因去比拟心身交互，恰恰证明心身交互在清晰理智中无法被说明；3）**非还原的具身张力（7 月 1 日）**：即便笛卡尔在 6 月 28 日劝她“别用理智而要用日常生活感官去体会心身结合”，伊丽莎白仍坚持追问身体失调何以削弱思维能力——她既不把思维粗暴还原为纯物质运动，也拒绝承认人类心灵在现实中能脱离肉身状况而独立运作，由此直接开启了近代心身因果难题（及马勒伯朗士偶因论、斯宾诺莎平行论、莱布尼茨前定和谐）的整个问题史。",
+            "sources": [
+              {
+                "label": "SEP · Elisabeth, Princess of Bohemia §4.2",
+                "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+              },
+              {
+                "label": "SEP · Dualism",
+                "url": "https://plato.stanford.edu/entries/dualism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "elisabeth:work:correspondence:sec:1643-44-math-physics",
+          "kind": "chapter",
+          "name": "1643 年 11 月–1644 年 8 月信·阿波罗尼乌斯三圆题与《哲学原理》物理批评",
+          "title": "《与笛卡尔的哲学通信》1643 年 11 月–1644 年 8 月信·阿波罗尼乌斯三圆题与《哲学原理》物理批评",
+          "location": "1643 年 11 月 21 日（AT IV:44–46；Shapiro 77–79）与 1644 年 8 月 1 日（AT IV:131–133；Shapiro 82–84）",
+          "text": "1643 年深秋，笛卡尔向伊丽莎白出了一道古典几何名题——**阿波罗尼乌斯三圆相切问题**（求作一圆同时与平面上三个已知圆相切），以测试代数解析几何的威力。伊丽莎白早年研习过斯唐皮翁（Stampioen）的代数教材，旋即交出仅用一个未知变量便完成求解的方案；尽管原稿今已佚失，但笛卡尔在 11 月回信中由衷赞叹她的解法比自己所用的多变量繁琐推演更具**对称性与透明性**（AT IV:45–46），并在次年将体系巨著《哲学原理》（1644）郑重题献给伊丽莎白，誉之为唯一透彻理解其全部数学与形而上学著作之人。然而伊丽莎白收到献本后毫无阿谀之词，在 1644 年 8 月 1 日的回信中直率批评《哲学原理》第四部关于**磁力螺旋微粒**与**水银重度**的机械假说，质疑其如何与地球自转及内部漩涡相协调，彰显出她一以贯之的严格自然哲学批判精神。",
+          "editorialPassage": true,
+          "reference": "https://projectvox.org/princess-elisabeth-1618-1680/",
+          "readingNote": {
+            "title": "精读要点：从三圆几何题到磁力质疑——为什么数学与物理学是读懂伊丽莎白的钥匙？",
+            "summary": "她对《哲学原理》的物理挑刺与此前对心身二元论的质询同出一源：她要求自然哲学的一切假说都必须经得起清晰数学构造与连贯动力因的检验。",
+            "location": "AT IV:37–50（1643 年 11 月三圆题往来）与 AT IV:131–133（1644 年 8 月 1 日评《哲学原理》）",
+            "closeReading": "这一组常被入门读物略过的书信对重新评估伊丽莎白的哲学地位至关重要：1）**对新科学的正面承诺**：正如丽莎·夏皮罗（Lisa Shapiro）指出，在自然哲学方法上伊丽莎白其实是彻底的“近代机械论者”——正因为她由衷信服通过代数几何与粒子运动（动力因）解释世界，她才在 1643 年无法容忍笛卡尔回退到经院“重力”实有性质，并在 1644 年连笛卡尔自己的漩涡磁力假说也照样审视；2）**破解“天才弟子”刻板印象**：笛卡尔在《哲学原理》献辞中高度称赞伊丽莎白将数学的明晰与形而上学的深邃集于一身；她随后还参与举荐莱顿大学数学教授范·斯霍滕（Frans van Schooten），并应英国数学家约翰·佩尔请求协助阐释笛卡尔《几何学》，且在笛卡尔逝世后依然致力于在德意志地区传播近代自然哲学。",
+            "sources": [
+              {
+                "label": "SEP · Elisabeth, Princess of Bohemia §4.3",
+                "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+              },
+              {
+                "label": "SEP · Descartes’ Physics",
+                "url": "https://plato.stanford.edu/entries/descartes-physics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "elisabeth:work:correspondence:sec:1645-seneca-passions",
+          "kind": "chapter",
+          "name": "1645 年 5 月–1646 年 4 月信·塞涅卡《论幸福生活》、“无限科学”与热情定义",
+          "title": "《与笛卡尔的哲学通信》1645 年 5 月–1646 年 4 月信·塞涅卡《论幸福生活》、“无限科学”与热情定义",
+          "location": "1645 年 5 月 24 日（AT IV:208）、8 月 16 日（AT IV:269；Shapiro 100）、9 月 13 日（AT IV:288–290；Shapiro 110）与 1646 年 4 月 25 日（AT IV:404–406；Shapiro 134–136）",
+          "text": "1645 年春，伊丽莎白因家族流亡与英国内战噩耗缠绵低热，笛卡尔遂尝试“借医治灵魂来疗愈她的身体”（5 月 24 日，AT IV:208），提议共读罗马斯多葛哲人**塞涅卡的《论幸福生活》**。两人都很快嫌塞涅卡论述缺乏条理，笛卡尔于是系统阐发自身的新斯多葛伦理：只要坚定遵循理性判断去做自己认为最好之事，便拥有德性与免于懊悔的内在满足。伊丽莎白在 8 月 16 日与 9 月 13 日接连给出三记精准反诘：其一，疾病与肉体失调会直接削弱理性判断本身，连“正确运用理性”都受制于运气与处境（AT IV:269）；其二，凡人难免善意办错事，除非拥有预知一切行动后果的**“无限科学”**（une science infinie，AT IV:289），否则一旦酿成灾祸便不可能无动于衷、免于懊悔；其三，人们各怀气质与私利偏见，根本缺乏客观尺规去权衡诸善。在 9 月 13 日同一封信中，她正式敦促笛卡尔**“界定各种热情，以便更透彻地认识它们”**（AT IV:289），并指出经验表明某些热情并非理性之敌，反能助推合乎理性的行动——这直接催生了笛卡尔起草并于 1646 年 4 月呈交伊丽莎白审阅评论的《灵魂的激情》初稿（AT IV:404–406）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/descartes-ethics/",
+          "readingNote": {
+            "title": "精读要点：从“无限科学”反驳到《灵魂的激情》的真正助产士",
+            "summary": "伊丽莎白把亚里士多德的“道德运气”与古典斯多葛“德性—满足不可割裂”拧在一起，揭露了笛卡尔内在主义伦理的盲区，并把哲学引向激情生理学。",
+            "location": "AT IV:208, 269 (Shapiro 100), 288–290 (Shapiro 110), 404–406 (Shapiro 134–136)",
+            "closeReading": "精读 1645–1646 年伦理与激情书信可见伊丽莎白惊人的论辩纵深：1）**内在主义 vs 外在脆弱性**：笛卡尔企图用“尽力而为的良善意志”替人筑起一座免受命运打击的城堡；伊丽莎白却一针见血地指出，不仅行动的外部成败受命运摆布，连人类借以作出判断的身体器官与认知状态本身也暴露在疾病、悲伤与历史风暴之下，因此幸福绝非纯靠意志克制即可自给自足；2）**拒绝以形而上学安慰取代价值权衡**：当笛卡尔在 9 月 15 日搬出“上帝存在、灵魂不朽、宇宙宏大与个人乃社会一部分”四条形而上学真理来安抚她（AT IV:291–296），她旋即追问：承认万物全凭上帝安排怎能保住人的自由意志？强调灵魂不朽岂不反而诱人轻生？3）**《灵魂的激情》的思想共创者**：若无伊丽莎白 9 月 13 日要求精确界定激情并在 1646 年 4 月 25 日逐节质疑初稿中“生理迹象与内在情感何以错位”以及“如何实际驯化猛烈激情”，1649 年那部标志笛卡尔伦理转向的《灵魂的激情》便不会以今日之面貌问世。",
+            "sources": [
+              {
+                "label": "SEP · Elisabeth, Princess of Bohemia §4.4",
+                "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+              },
+              {
+                "label": "SEP · Descartes’ Ethics",
+                "url": "https://plato.stanford.edu/entries/descartes-ethics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "elisabeth:work:correspondence:sec:1646-machiavelli-politics",
+          "kind": "chapter",
+          "name": "1646 年 4 月–1649 年 12 月信·评马基雅维利《君主论》与治国、哲学之张力",
+          "title": "《与笛卡尔的哲学通信》1646 年 4 月–1649 年 12 月信·评马基雅维利《君主论》与治国、哲学之张力",
+          "location": "1646 年 4 月 25 日（AT IV:406；Shapiro 135–136）、10 月 10 日（AT IV:519–522；Shapiro 143–147）与 1649 年 12 月 4 日（AT V:452；Shapiro 183–184）",
+          "text": "由“凡人如何在偏见与信息不全中权衡他人利益”的伦理困境出发，伊丽莎白在 1646 年 4 月 25 日请求笛卡尔阐述关于**公民生活的核心准则**（AT IV:406），并邀其品评**马基雅维利的《君主论》**。笛卡尔在 9 月复信中总体持道德保留立场，主张君主对正派盟友仍应坚守正义与信义（AT IV:486–493）；伊丽莎白则在 10 月 10 日给出了远为老练务实的独立判读（AT IV:519–522）：马基雅维利所刻画的本就是最难驾驭、充满觊觎与背叛的危乱新邦，其苛烈手段对在恶意充斥的现实中勉力止乱确有警示价值，尽管它并不足以指导已趋稳固的良政邦国；相反，若君主轻信抽象善意，往往反而招致无辜百姓遭殃。临近通信尾声，她在 1649 年 12 月 4 日（AT V:452）谈及瑞典女王克里斯蒂娜时进一步点破**“治国与治哲之间看似难以调和的冲突”**：统治者受制于紧迫决断压力与复杂政务羁绊，其心智节奏与情感结构天然不同于从容沉思的哲学家。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
+          "readingNote": {
+            "title": "精读要点：从流亡公主到赫尔福德院长——伊丽莎白独特的“现实审慎政治学”",
+            "summary": "面对马基雅维利，伊丽莎白既没有像笛卡尔那样靠天命与纯善意图乐观化解政治恶，也没有滑向无底线犬儒，而是探索“自然法在充满恶意的世界里如何落地”。",
+            "location": "AT IV:406 (25 Apr 1646), AT IV:519–522 (10 Oct 1646), AT V:452 (4 Dec 1649)",
+            "closeReading": "学界近年对伊丽莎白晚期政治书信的发掘，大大拓宽了她的思想版图：1）**与笛卡尔的政治分歧**：笛卡尔倾向把治国化约为私人德性的延伸并寄望天意佑善，而出身流亡王室、亲历威斯特伐利亚外交斡旋与英王查理一世（其舅父）被处决悲剧的伊丽莎白深知，政治场域是无数怀抱自利与激情的行动者彼此角力的险境，统治者必须在信息高度残缺且不容拖延的时刻为万民安危作出次优抉择；2）**治国与哲学的双栖探索（AT V:452）**：她敏锐观察到，政治责任要求统治者顺应公职节奏不断调校自身情感，难以享有笛卡尔《谈谈方法》所推崇的隐居清闲；耐人寻味的是，她在 1667 年就任赫尔福德帝国女修道院院长后，恰恰在一座战后残破却享有帝国直辖主权的邦域里，将审慎政务、理性探索与庇护宗教异见者融为一体，以亲身实践回应了早年向笛卡尔提出的政治难题。",
+            "sources": [
+              {
+                "label": "SEP · Elisabeth, Princess of Bohemia §4.5",
+                "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+              },
+              {
+                "label": "Project Vox · Princess Elisabeth (1618–1680)",
+                "url": "https://projectvox.org/princess-elisabeth-1618-1680/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "elisabeth:work:herford-quaker-letters",
+      "title": "赫尔福德与贵格会书简",
+      "aliases": [
+        "Correspondence with William Penn and Robert Barclay",
+        "与威廉·佩恩、罗伯特·巴克莱通信"
+      ],
+      "year": "1676–1677",
       "maturity": "guided",
-      "description": "围绕心身交互机制、激情生理学、塞涅卡《论幸福生活》与政治现实展开的高水准近代哲学对话。",
+      "description": "伊丽莎白晚年出任威斯特伐利亚赫尔福德新教帝国女修道院院长期间，与来访的早期贵格会核心人物威廉·佩恩及神学家罗伯特·巴克莱往来留存的书信。虽篇幅精短、重心转向内在良心与信仰实践而非体系思辨，却生动印证了她在动荡德意志邦国中捍卫良心自由、公开庇护拉巴迪派与贵格会等受迫害教派的宗教宽容政治实践。",
+      "attribution": "1676–1677 年往来书简，现完整辑录于 Lisa Shapiro (2007) 编《波希米亚的伊丽莎白与笛卡尔通信集》附录",
+      "edition": "Lisa Shapiro 编注附录（University of Chicago Press, 2007）；早期刊本见 William Penn《欧洲纪行》（1694）",
+      "catalog": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
       "readingNote": null,
       "sections": []
     }

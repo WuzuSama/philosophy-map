@@ -5,49 +5,471 @@
   "latin": "John Duns Scotus",
   "aliases": [
     "精微博士",
-    "司各脱"
+    "司各脱",
+    "约翰·邓斯·司各脱"
   ],
   "born": 1266,
   "died": 1308,
   "dates": "约1266–1308",
   "era": "medieval",
   "domain": "religion",
-  "maturity": "catalog",
-  "summary": "以论证极度精密著称的“精微博士”。司各脱打破阿奎那的“存在类比说”，提出“存在单义性”为独立形而上学奠基，以“此性”（haecceitas）解释个体的不可还原独特性，并大力捍卫意志高于理智的自由决定能力。",
+  "maturity": "deep",
+  "summary": "方济各会最具原创力的形而上学家，因论证严密纤细被尊为“精微博士”（Doctor Subtilis）。在 1277 年巴黎大谴责与托马斯主义兴起的双重合流中，司各脱打破阿奎那与根特的亨利的存在类比说，确立“存在单义性”作为独立第一哲学的基石；借助“形式区分”与“此性”（haecceitas）重塑温和实在论与个体化原理，并以“共时偶然性”和意志优先论彻底革新中世纪的自由、模态与神圣创造学说。",
+  "scopeNote": "司各脱生于苏格兰邓斯，先后就学并任教于牛津、巴黎与科隆，四十二岁英年早逝，故多部鸿篇未能最终定稿。对彼得·隆巴德《语录》的评注存有早晚三套系统：牛津初讲笔记《讲演录》（Lectura）、亲手修订备印但未竟的定本《牛津评注》（Ordinatio，旧称 Opus Oxoniense）及巴黎讲授记录《巴黎记录》（Reportatio Parisiensis）。此外，《第一原理篇》（De primo principio）系晚年据《牛津评注》卷一第 2 区分提纯改写的独立形而上学专论；《亚里士多德〈形而上学〉疑难问答》与《自由辩论问答集》则分别集中体现其潜能理论、直观认识与伦理意志学说。",
   "source": "https://plato.stanford.edu/entries/duns-scotus/",
+  "additionalSources": [
+    {
+      "label": "IEP · John Duns Scotus",
+      "url": "https://iep.utm.edu/john-duns-scotus/"
+    },
+    {
+      "label": "SEP · Medieval Theories of Haecceity",
+      "url": "https://plato.stanford.edu/entries/medieval-haecceity/"
+    },
+    {
+      "label": "SEP · Medieval Theories of Analogy",
+      "url": "https://plato.stanford.edu/entries/analogy-medieval/"
+    },
+    {
+      "label": "SEP · Medieval Theories of Modality",
+      "url": "https://plato.stanford.edu/entries/modality-medieval/"
+    }
+  ],
+  "corpus": {
+    "note": "司各脱拉丁文标准校勘本分两大系列：神学著作（《牛津评注》卷 1–14 与《讲演录》卷 16–21）由罗马司各脱委员会编纂《梵蒂冈评注本》（Opera Omnia, Editio Vaticana, 1950–2013）；哲学著作（《逻辑问答》《形而上学疑难问答》等）由圣方济各研究院编纂《圣博纳文图拉哲学全集》（Opera Philosophica, 5 卷, 1997–2006）。《第一原理篇》通行 Allan B. Wolter 拉英对照校勘本（1966 / 1982 修订，Hackett 1983）；《自由辩论问答集》通行 Felix Alluntis 与 Wolter 合译《God and Creatures》（Princeton UP 1975）。中译选本可参雷思温、陈越骅、吴天岳等学者的专题译注与研究。",
+    "references": [
+      {
+        "label": "SEP · John Duns Scotus 主条目",
+        "url": "https://plato.stanford.edu/entries/duns-scotus/"
+      },
+      {
+        "label": "Hackett · Treatise on the First Principle (Wolter)",
+        "url": "https://hackettpublishing.com/treatise-on-the-first-principle"
+      },
+      {
+        "label": "Aristotelophile · 司各脱《牛津评注》拉英译本合集",
+        "url": "https://www.aristotelophile.com/current.htm"
+      },
+      {
+        "label": "SEP · Theological Voluntarism",
+        "url": "https://plato.stanford.edu/entries/voluntarism-theological/"
+      }
+    ]
+  },
   "keywords": [
     "存在单义性",
-    "此性（个体化）",
-    "意志优先"
+    "形式区分",
+    "共同本性",
+    "此性个体化",
+    "共时偶然性",
+    "意志优先",
+    "本质有序因果"
+  ],
+  "featuredWorkTitles": [
+    "牛津评注（Ordinatio）",
+    "第一原理篇",
+    "亚里士多德〈形而上学〉疑难问答",
+    "自由辩论问答集"
   ],
   "themes": [
     {
       "id": "scotus:theme:univocity-being",
-      "title": "存在单义性与第一哲学",
-      "guide": "主张“存在”一词用于上帝和受造物时共享同一核心概念（单义性），否则一切以受造物经验为起点的自然神学推理都将陷入语词歧义。",
+      "title": "存在单义性与独立第一哲学",
+      "guide": "直面根特的亨利与阿奎那的“存在类比说”，司各脱论证：“存在”作为最原初概念必须以严格相同的逻辑含义（单义性）同时谓述上帝与受造物，否则任何从受造物推证上帝的三段论都将犯四词项谬误；神与受造物之别不在“存在”概念本身，而在“无限”与“有限”的内在强度模式。",
       "workIds": [
-        "scotus:work:ordinatio"
+        "scotus:work:ordinatio",
+        "scotus:work:de-primo-principio",
+        "scotus:work:questions-metaphysics"
+      ]
+    },
+    {
+      "id": "scotus:theme:formal-distinction-nature",
+      "title": "共同本性与形式区分",
+      "guide": "承接并深化伊本·西那“马性只是马性”的洞见，主张先于心智抽象，实在物中即存在具有“小于数的统一性”的共同本性（natura communis），作为科学普遍知识的实在根基；又创立介于实在区分与理性区分之间的“形式区分”，既维持神圣单纯性与个体实体统一，又保障诸本质形式与神圣属性在物中的客观界别。",
+      "workIds": [
+        "scotus:work:ordinatio",
+        "scotus:work:questions-metaphysics"
       ]
     },
     {
       "id": "scotus:theme:haecceitas-will",
-      "title": "此性个体化与意志自由优先",
-      "guide": "反驳“质料决定个体化”，提出每个个体皆拥有独一无二的肯定性形式原则——“此性”；同时强调意志不是被理智善恶判断机械驱动的奴仆，而具备自我决定自由。",
+      "title": "此性个体化、意志优先与共时偶然性",
+      "guide": "逐一驳倒托马斯主义“定量质料个体化”与否定性个体化诸说，提出每一受造个体皆由不可复制的肯定性终极实体——“此性”（haecceitas）将共同本性收缩为“这一个”；同时将意志界定为面向对立面的自由“理性潜能”，借“共时偶然性”与安瑟伦式双情感学说捍卫意志不为理智善恶判断所强制的自我决定能力。",
       "workIds": [
-        "scotus:work:ordinatio"
+        "scotus:work:ordinatio",
+        "scotus:work:questions-metaphysics",
+        "scotus:work:quodlibet"
+      ]
+    },
+    {
+      "id": "scotus:theme:first-principle-cognition",
+      "title": "无限第一原理证明与直观认识",
+      "guide": "超越亚里士多德从物理运动出发的证明局限，在纯粹模态形而上学中区分“本质有序”与“偶性有序”因果链，循动力因、目的因与崇高性的“三重首要性”严格推证无限第一存在者并润色安瑟伦本体论论证；在认识论上批驳神圣光照论，率先系统界定面向当下实存的“直观认识”与抽离实存的“抽象认识”。",
+      "workIds": [
+        "scotus:work:ordinatio",
+        "scotus:work:de-primo-principio",
+        "scotus:work:quodlibet"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "scotus:theme:univocity-being",
+      "to": "scotus:theme:first-principle-cognition",
+      "label": "语义奠基",
+      "note": "唯有确立“存在”对无限上帝与有限受造物的单义概念，形而上学方能脱离物理学束缚与概念歧义，以本质有序因果与模态论证严格推证无限第一原理。"
+    },
+    {
+      "from": "scotus:theme:univocity-being",
+      "to": "scotus:theme:formal-distinction-nature",
+      "label": "本体细化",
+      "note": "单义存在覆盖实在界的一切肯定实在，却要求精密刻画同一实体内部诸属性与本质层级的关系，由此催生“形式区分”与实在论意义上的“共同本性”。"
+    },
+    {
+      "from": "scotus:theme:formal-distinction-nature",
+      "to": "scotus:theme:haecceitas-will",
+      "label": "个体收缩",
+      "note": "既然共同本性在物中先于心智便拥有微弱的真实统一性，就必须解释它如何收缩为不可复现的个体，从而引出与共同本性形式相异的“此性”。"
+    },
+    {
+      "from": "scotus:theme:first-principle-cognition",
+      "to": "scotus:theme:haecceitas-will",
+      "label": "创造自由",
+      "note": "在《第一原理篇》与《牛津评注》中，无限第一存在者并非以必然流溢产出宇宙，而是以自由意志引发一切偶然性；共时偶然性由此把神圣创造与人类意志自由纳入同一模态框架。"
+    }
+  ],
   "works": [
     {
       "id": "scotus:work:ordinatio",
       "title": "牛津评注（Ordinatio）",
-      "aliases": [],
+      "aliases": [
+        "Ordinatio",
+        "Opus Oxoniense",
+        "牛津讲义",
+        "彼得·隆巴德〈语录〉牛津定本评注"
+      ],
       "year": "约1300–1308",
+      "maturity": "deep",
+      "description": "司各脱对彼得·隆巴德《语录》四卷的鸿篇定本评注（旧称《牛津著作》），汇聚了他在牛津和巴黎修订的全部核心思辨：从存在单义性与神圣光照批判，到形式区分、无限存在者证明、共同本性与“此性”个体化，再到共时偶然性与意志优先伦理学，堪称晚期经院形而上学的巅峰之作。",
+      "attribution": "司各脱亲手据早期牛津讲稿（Lectura）修订备印之定本，未及全书完稿而卒，部分缺失区分（如 I d.39）由梵蒂冈编者据《讲演录》与《巴黎记录》补校",
+      "edition": "四卷（Libri I–IV），梵蒂冈评注本 Editio Vaticana 卷 1–14（1950–2013）；拉英选译见 Allan B. Wolter《Philosophical Writings》（Hackett 1987）与 Peter Simpson 译本",
+      "source": "https://www.aristotelophile.com/current.htm",
+      "catalog": "https://plato.stanford.edu/entries/duns-scotus/",
+      "additionalSources": [
+        {
+          "label": "SEP · John Duns Scotus",
+          "url": "https://plato.stanford.edu/entries/duns-scotus/"
+        },
+        {
+          "label": "IEP · John Duns Scotus",
+          "url": "https://iep.utm.edu/john-duns-scotus/"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：为何一部神学教科书评注竟成了西方独立形而上学的分水岭？",
+        "summary": "《牛津评注》表面沿袭彼得·隆巴德《语录》的四卷神学架构（上帝、创造、道成肉身、圣事），实则在逐题辨析中重写了西方存在论、模态逻辑与个体化哲学。",
+        "location": "Ordinatio, Prologus & Libri I–IV（Editio Vaticana, Vols. I–XIV）",
+        "closeReading": "进入《牛津评注》须先把握其三层结构与独特文风：1）**文本层级**：司各脱习惯先极其忠实地重构论敌（尤其是巴黎大师根特的亨利与阿奎那）的最强论证，再以精密的区分与反证逐层剥离，故初读极易迷失在反驳链中，务必紧盯“我回应道（Respondeo）”之后的正面立场；2）**四大枢纽坐标**：卷一第 2 区分立“无限存在证明”与“形式区分”，卷一第 3 区分立“存在单义性”与“批神圣光照论”，卷一第 39 区分（附录 A）立“共时偶然性”，卷二第 3 区分立“共同本性与此性”；3）**历史分水岭**：正是在《牛津评注》里，形而上学从托马斯式的“存在活动（esse）类比等级”转向以“单义存在者”与“逻辑可能域”为对象的近代本体论先声，深刻回响于苏亚雷斯、莱布尼茨、皮尔士与德勒兹。",
+        "sources": [
+          {
+            "label": "SEP · John Duns Scotus §1–2",
+            "url": "https://plato.stanford.edu/entries/duns-scotus/"
+          },
+          {
+            "label": "Aristotelophile · Ordinatio 译本",
+            "url": "https://www.aristotelophile.com/current.htm"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "scotus:work:ordinatio:sec:univocity-being",
+          "kind": "chapter",
+          "name": "卷一第 3 区分第 1 部·存在单义性与批神圣光照论",
+          "title": "《牛津评注》卷一第 3 区分第 1 部·存在单义性与批神圣光照论",
+          "location": "Ordinatio I, d. 3, p. 1, qq. 1–4（Ed. Vat. III:1–200；核心单义性论证 qq. 1–2, nn. 26–55）",
+          "text": "针对根特的亨利与托马斯主义传统关于“存在”仅能类比谓述上帝与受造物的立场，司各脱在卷一第 3 区分提出振聋发聩的**存在单义性**（univocatio entis）学说。他以语义判准界定“单义概念”：其统一性足以令同一命题同时肯定与否定它产生矛盾，且足以充当三段论中项而不致堕入四词项谬误。据此他给出著名的**“确知而存疑”论证**：人可以完全确定上帝是“存在者”，却同时怀疑其究竟是有限还是无限、是受造还是非受造；既然“被确知的概念”不可能等同于“被怀疑的概念”，存在概念本身便必然独立于有限与无限，对神与受造物保持严格同一。随后在第 4 问中，他严厉批判奥古斯丁派的神圣光照论，指出若无自然理智自身对基本原则的确定把握，诉诸变幻莫测的特殊光照反而会让人类知识陷入怀疑主义深渊。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/duns-scotus/",
+          "readingNote": {
+            "title": "精读要点：存在单义性绝非“把上帝拉低为受造物同类”，而是用“内在模式”重写神人鸿沟",
+            "summary": "许多读者误以为司各脱的“单义性”把上帝和石头塞进同一个属（genus），实则司各脱严格区分“属种差”与“内在强度模式”，并借此拯救了自然神学的逻辑有效性。",
+            "location": "Ordinatio I, d. 3, p. 1, qq. 1–2, nn. 26–55；q. 4, nn. 202–270；参 I, d. 8, p. 1, q. 3",
+            "closeReading": "细读卷一第 3 区分需紧扣三项精微分辨：1）**对类比论的致命一击**：亨利主张人对上帝与受造物拥有两个虽相似却本质不同的“存在”概念，只是因极其相近而被心灵混为一谈；司各脱反诘，若凡由受造物经验抽象出的概念都不含真正适用于上帝的单义核心，那么一切从受造物出发推证上帝的形而上学三段论都隐含歧义，人类今生将对上帝一无所知；2）**单义性不等于“属”（I d.8 q.3）**：上帝与受造物不共享某个更高“属”，因为“无限”与“有限”并非外加于“存在”之上的种差，而是类似“光亮之强弱程度”的**内在模式**（modus intrinsecus），它们把同一单义存在限定为绝对迥异的本体域；3）**拒斥光照论（q.4）**：司各脱认为凭自然理智即可通过命题词项关系自明地确知第一原理、归纳律与自身内在行动，不再需要亨利式的额外“非受造之光”，标志着中世纪方济各会认识论的重大转向。",
+            "sources": [
+              {
+                "label": "SEP · John Duns Scotus §2.1 & §3.2",
+                "url": "https://plato.stanford.edu/entries/duns-scotus/"
+              },
+              {
+                "label": "SEP · Medieval Theories of Analogy §6",
+                "url": "https://plato.stanford.edu/entries/analogy-medieval/"
+              },
+              {
+                "label": "SEP · Divine Illumination §6",
+                "url": "https://plato.stanford.edu/entries/illumination/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "scotus:work:ordinatio:sec:formal-distinction",
+          "kind": "chapter",
+          "name": "卷一第 2、8 区分·形式区分与神圣单纯性",
+          "title": "《牛津评注》卷一第 2、8 区分·形式区分与神圣单纯性",
+          "location": "Ordinatio I, d. 2, p. 2, qq. 1–4（Ed. Vat. II:349–366）；I, d. 8, p. 1, q. 4（Ed. Vat. IV:230–279）",
+          "text": "经院哲学一向只承认两种区分：可彼此独立分离之物间的**实在区分**（distinctio realis），以及仅仅源于人类理智不同考察角度的**理性区分**（distinctio rationis）。然而，若上帝的理智与意志、善与公义仅是人脑构造的理性区分，神圣诸属性在神自身之内便失去真实差异，甚至使“智慧自身就是意志”荒谬地成立；反之，若将它们视为实在区分的部件，又会撕裂上帝的绝对单纯性。司各脱遂于卷一第 2、8 区分创立著名的**先于心智之形式区分**（distinctio formalis a parte rei）：上帝的诸属性（以及受造物中的属与种差、共同本性与此性）在现实上完全同一于单一实体而不可分离，但在先于任何人类思考的**形式定义（ratio formalis）**层面，彼此的界定互不包含——正因如此，它们既不构成复合物件，又为真命题提供客观实在根据。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/duns-scotus/",
+          "readingNote": {
+            "title": "精读要点：司各脱最富争议的“精微手术刀”——为何奥卡姆视之为最大靶子？",
+            "summary": "形式区分试图在“纯粹语言构造”与“实体物理拼装”之间辟出一条客观的中间通道，既是司各脱体系的粘合剂，也成为奥卡姆挥刀砍向实在论的首要箭垛。",
+            "location": "Ordinatio I, d. 2, p. 2, qq. 1–4, nn. 388–410；I, d. 8, p. 1, q. 4, nn. 191–218",
+            "closeReading": "理解形式区分需辨明司各脱早晚期的细微调适及其逻辑后果：1）**三层区分谱系**：实在区分允许两物至少借神圣大能彼此分离（如质料与形式）；理性区分只在心智运作后才出现；而**形式非同一性**（non-identitas formalis）既发生于“物的一侧”（ex natura rei），又不蕴含实体组合或分离可能——正如一块无限白光同时拥有“无限的亮度”与“无限的穿透力”，并不因可定义不同而裂成两物；2）**从神学到受造物本体论的扩散**：形式区分最初用于捍卫三位一体与神圣属性，随后被司各脱广泛用于解析受造灵魂的诸官能、实体中的属差结构以及“共同本性”与“此性”的结合；3）**招致奥卡姆反击的逻辑死穴**：奥卡姆在《逻辑大全》与《牛津评注》中步步紧逼，坚持“不可分之同物不能同时既被肯定又被否定”（矛盾律）——凡非纯粹理性区分者必属实在区分，由此彻底封杀了司各脱的中间地带（除极少数教义特例如三位一体外）。",
+            "sources": [
+              {
+                "label": "SEP · John Duns Scotus §2.2",
+                "url": "https://plato.stanford.edu/entries/duns-scotus/"
+              },
+              {
+                "label": "SEP · The Medieval Problem of Universals §7",
+                "url": "https://plato.stanford.edu/entries/universals-medieval/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "scotus:work:ordinatio:sec:haecceitas-individuation",
+          "kind": "chapter",
+          "name": "卷二第 3 区分第 1 部·共同本性与“此性”个体化",
+          "title": "《牛津评注》卷二第 3 区分第 1 部·共同本性与“此性”个体化",
+          "location": "Ordinatio II, d. 3, p. 1, qq. 1–6（Ed. Vat. VII:391–516；共同本性 q.1；此性 qq.5–6）",
+          "text": "在经院哲学关于“何物使苏格拉底成为独一无二的这个个体”的经典论战中，司各脱展开六问连环推理。第 1 问援引伊本·西那“马性自身只是马性”的命题指出：**共同本性**（natura communis，如人性）自身既非个体也非严格逻辑共相，但在物中先于心智即拥有一种**“小于数的统一性”**（unitas minor unitate numerali），否则两匹马的相似性便沦为空洞错觉。第 2–5 问逐一否决了“凭否定（不可分性）”“凭现实存在”“凭偶性数量”以及托马斯·阿奎那“凭定量质料”实现个体化的方案——因为质料与数量本身同样是可复现的普遍属性，且无法解释无质料天使何以可同属多种。第 6 问遂亮出正面答案：每一受造实体皆包含一个与共同本性呈**形式区分**的终极肯定性个体差——后世称作**此性**（haecceitas），它把可共通的本性收缩为不可复制、不可再分的“这一个”。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/medieval-haecceity/",
+          "readingNote": {
+            "title": "精读要点：“此性”不是再添一条可描述的属性，而是赋予个体终极尊严的非质性实在",
+            "summary": "司各脱既反对把个体降格为共相的“质料次品”（托马斯主义困境），又拒绝彻底唯名论，由此在西方哲学史首次把个体性提升为肯定的形而上学完满。",
+            "location": "Ordinatio II, d. 3, p. 1, q. 1, nn. 30–34；q. 6, nn. 169–191",
+            "closeReading": "精读卷二第 3 区分须厘清三处极易混淆的要点：1）**驳阿奎那的“定量质料”说（q.4）**：阿奎那认为质料承载着空间维度量才把同种形式区隔为多个个体，但司各脱尖锐指出，偶性（数量）在本体上后于实体，岂能让“后在的偶性”去奠定“先在实体”的个体性？何况若两个天使共享同一种类，没有质料将根本无法区分；2）**“此性”的非质性特征（q.6）**：此性绝不是“高个子、塌鼻子、生于雅典”这类性质清单的叠加——即便两个双胞胎或两滴水拥有全部相同的质性特征，它们仍因各自独有的“此性”而彼此相异；3）**术语考证与深远回响**：司各脱在《牛津评注》中更常使用“个体差”（differentia individualis）或“终极实体实在”（ultima realitas entis），“haecceitas”一词偶见于《形而上学问答》并经后学发扬；近代皮尔士的“第二性（thisness）”与德勒兹的“事件个体化”均明确致敬此论。",
+            "sources": [
+              {
+                "label": "SEP · Medieval Theories of Haecceity §2",
+                "url": "https://plato.stanford.edu/entries/medieval-haecceity/"
+              },
+              {
+                "label": "SEP · John Duns Scotus §2.3",
+                "url": "https://plato.stanford.edu/entries/duns-scotus/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "scotus:work:ordinatio:sec:will-synchronic-contingency",
+          "kind": "chapter",
+          "name": "卷一第 39 区分与卷二第 6 区分·共时偶然性、意志优先与双情感",
+          "title": "《牛津评注》卷一第 39 区分与卷二第 6 区分·共时偶然性、意志优先与双情感",
+          "location": "Ordinatio I, d. 39, qq. 1–5（Ed. Vat. VI 附录 A:401–444，据 Lectura I d.39 校补）；Ordinatio II, d. 6, q. 2（Ed. Vat. VIII:34–59）",
+          "text": "古代希腊与伊斯兰流溢哲学多将“必然”等同于“永恒恒常”，把“偶然”仅仅理解为“随时间前后变易”（历时偶然），以致亚里士多德甚至得出“当某事正在发生时，它即必然发生”的困境。司各脱在卷一第 39 区分完成模态哲学史上的惊人革命，提出**共时偶然性**（contingentia synchronica）：一个意志在**同一个时刻 t** 实际意愿 A 的同时，在同一时刻（并非等到下一刻）便拥有意愿非 A 的真实潜能——并非说 A 与非 A 可同时成真，而是逻辑上在 t 刻完全可能发生相反抉择；正是神圣意志的这种共时自由，使世界摆脱必然流溢而真正成为偶然受造界。在卷二第 6 区分第 2 问，司各脱承袭安瑟伦，区分意志内禀的**利益情感**（affectio commodi，自然趋乐避苦）与**正义情感**（affectio iustitiae，按事物自身价值去爱），证明意志能够凭正义情感节制自利欲望，独立于理智的善恶判定而自由自我决定。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/modality-medieval/",
+          "readingNote": {
+            "title": "精读要点：从“时间上的可能”到“共时的可能世界”——司各脱如何重塑自由意志与现代模态语义",
+            "summary": "共时偶然性与意志优先论并非宣扬毫无理性的任性，而是将自由彻底从自然必然性与理智决定论中解放出来，成为莱布尼茨“可能世界”与现代模态逻辑的远程源头。",
+            "location": "Lectura / Ordinatio I, d. 39, nn. 45–60；Ordinatio II, d. 6, q. 2, nn. 49–58；参《形而上学问答》IX, q. 15",
+            "closeReading": "精读本节应牢牢把握两大理论突破：1）**打破“充实原则”（Principle of Plenitude）**：自亚里士多德至阿维森纳，凡在无穷时间内永不实现的可能性往往被视作不可能；司各脱在 I d.39 中以“**自然先后顺序**（instans naturae）”拆解了同一物理时间瞬间的结构——在逻辑先在的一步里，意志面对 A 与非 A 完全敞开，故即便在现实世界里某事始终如此，其反面依然构成一个自洽的“替代可能状态”，这就从根基上动摇了阿维森纳式宇宙必然论，并预演了莱布尼茨的可能世界语义学；2）**“正义情感”与康德义务论的远程遥呼**：阿奎那认为人在清晰看见最高善时意志必然趋之，司各脱却借安瑟伦的双情感论指出，若人只有“利益情感”（哪怕追求最高幸福），本质上仍是高级的自然必然趋向；唯有超越自身利害、纯粹因善自身之配得而爱的“正义情感”，才使意志成为真正的自由德性主体。",
+            "sources": [
+              {
+                "label": "SEP · Medieval Theories of Modality §5",
+                "url": "https://plato.stanford.edu/entries/modality-medieval/"
+              },
+              {
+                "label": "SEP · John Duns Scotus §4–5",
+                "url": "https://plato.stanford.edu/entries/duns-scotus/"
+              },
+              {
+                "label": "SEP · Theological Voluntarism §2.1",
+                "url": "https://plato.stanford.edu/entries/voluntarism-theological/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scotus:work:de-primo-principio",
+      "title": "第一原理篇",
+      "aliases": [
+        "De primo principio",
+        "Tractatus de primo principio",
+        "论第一原理"
+      ],
+      "year": "约1305–1308",
+      "maturity": "deep",
+      "description": "司各脱晚年撰写的最精炼、最严密的独立自然神学专论，全书以向“主我们的上帝”的简短祈祷起笔，旋即以近乎欧几里得几何公理化的推演风格，借本质有序因果、三重首要性、模态转化与无限性论证，系统证明唯一、单纯、全知、自由且无限的第一存在者，堪称中世纪理性神学的登峰造极之作。",
+      "attribution": "司各脱晚年（多半在巴黎或科隆时期）亲自编纂，第 3–4 章大量吸收并提纯自《牛津评注》I d.2 p.1 qq.1–2",
+      "edition": "全四章；Allan B. Wolter 拉英对照修订校勘本（Franciscan Herald Press 1982 / Hackett 1983）；德文对照本 Wolfgang Kluxen（WBG 1974）",
+      "source": "https://hackettpublishing.com/treatise-on-the-first-principle",
+      "catalog": "https://plato.stanford.edu/entries/duns-scotus/",
+      "readingNote": {
+        "title": "全书导读：中世纪理性神学最精密的“几何证明”——为何司各脱坚决拒绝从物理运动出发？",
+        "summary": "不同于阿奎那《神学大全》“五路”立足于经验观察到的运动与生成，司各脱把证明完全建立在必然的模态前提（“某种本性可能被产生”）与本质有序结构之上。",
+        "location": "De primo principio, Chs. 1–4（Wolter §§1.1–4.96）",
+        "closeReading": "全书四章结构如精密咬合的钟表齿轮：**第 1–2 章**完全不谈上帝，只以严格公理推导存在者之间的“本质有序”关系网络（动力因、目的因、质料因、形式因与崇高秩序），建立诸如“本质有序链绝不可能循环、绝不可能无限倒退”的十六条定理；**第 3 章**仅凭一个无法被任何哲学家否认的模态起点——“某物有可能被动力产生（aliqua natura est effectibilis）”——便严密推出必定现实存在着居于动力、目的与崇高“三重首要性”的同一第一本性；**第 4 章**进而层层推证该第一存在者必具理智、自由意志、绝对单纯性、内在无限性与唯一性，并顺手给出对安瑟伦《宣讲》本体论论证的著名“润色”。全书完美体现了司各脱“把形而上学从物理学里解放出来”的纲领。",
+        "sources": [
+          {
+            "label": "Hackett · Treatise on the First Principle",
+            "url": "https://hackettpublishing.com/treatise-on-the-first-principle"
+          },
+          {
+            "label": "SEP · John Duns Scotus §2.4",
+            "url": "https://plato.stanford.edu/entries/duns-scotus/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "scotus:work:de-primo-principio:sec:essential-order",
+          "kind": "chapter",
+          "name": "第 1–2 章·本质有序与偶性有序的因果秩序定理",
+          "title": "《第一原理篇》第 1–2 章·本质有序与偶性有序的因果秩序定理",
+          "location": "De primo principio, Chs. 1–2（Wolter §§1.1–2.50）",
+          "text": "为了避开亚里士多德世界永恒论可能允许“祖父生父、父生子”无限回溯的攻击，司各脱在开篇两章严格划分两类因果链：**偶性有序**（per accidens）链条中，前因只负责触发后因的产生，后因一旦存在便不再依赖前因持续起作用（如父逝后子仍能生育），这种历时链条在逻辑上甚至可以无限延伸；而在**本质有序**（per se）因果链中，次级原因在**当下施行因果作用的每一刻**都必须同步依赖更高原因的支托，且各层级原因分属不同实在等级、同时协同运作。司各脱继而系统证明：本质有序关系具有非自反性、非对称性与传递性，其全体依赖于不可循环、必然收敛于顶端的**第一因**，且整个“偶性有序”的无限世代链本身作为一个依赖性整体，也必须本质有序地依附于一个超越该链条的永恒第一原因。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/duns-scotus/",
+          "readingNote": {
+            "title": "精读要点：彻底绕开“宇宙有没有时间开端”之争的因果拓扑学",
+            "summary": "通过把焦点从“历史先后接力”转向“当下同步本体依存”，司各脱使上帝存在证明对宇宙永恒论或时间有限论完全免疫。",
+            "location": "De primo principio, Ch. 1 §§1.1–1.15；Ch. 2 §§2.1–2.50（尤其动力因本质有序三特征，参 Ch. 3 §3.11）",
+            "closeReading": "细读前两章可见司各脱如何吸收伊本·西那《治疗论》与阿奎那，又在逻辑严谨度上大幅超越前人：1）**三种本质有序差异**：在典型表述（Ch. 3 §3.11）中，本质有序因果有三大标志——后因在“施行因果作用本身”上依赖前因、前因与后因属于不同层级之因果性（前者更完满）、全部原因必须**同时并存运作**；2）**即便世界永恒，依然需要第一因**：即使“无穷多代父母依次繁衍”在时间上没有起点，每一代父母之所以此刻能持续存在并生育，整个不断更迭的偶然链条本身就需要一个不属于该链条的持续本体支撑者；3）这套“本质有序（依存）”分析直接将中世纪宇宙论证明从脆弱的古代天球物理学剥离出来，转化为纯粹的模态—依存形而上学。",
+            "sources": [
+              {
+                "label": "SEP · John Duns Scotus §2.4",
+                "url": "https://plato.stanford.edu/entries/duns-scotus/"
+              },
+              {
+                "label": "Hackett · Treatise on the First Principle",
+                "url": "https://hackettpublishing.com/treatise-on-the-first-principle"
+              }
+            ]
+          }
+        },
+        {
+          "id": "scotus:work:de-primo-principio:sec:triple-primacy",
+          "kind": "chapter",
+          "name": "第 3 章·动力、目的与崇高性的三重首要性及模态证明",
+          "title": "《第一原理篇》第 3 章·动力、目的与崇高性的三重首要性及模态证明",
+          "location": "De primo principio, Ch. 3（Wolter §§3.1–3.61）",
+          "text": "第 3 章是全书存在证明的引擎。司各脱刻意不用偶然经验前提（“某物实际被产生了”），而改用必然的模态前提：**“某种本性有可能被产生（effectibilis）”**——因为某物偶然存在即蕴含其被产生在逻辑上可能。由此出发，他循五步推进：首先，既然被产生可能，能产生他物的**可造因**（effectivum）也必可能；其次，在本质有序链中既无循环亦无无限倒退，故必定存在某种**不可能被他物产生**的**第一可造因**；再次，最关键的模态飞跃在于：**如果这个第一可造因“可能存在”，它就必定“现实存在”**——因为一个本质上不能由他物产生者，倘若此刻并不现实存在，便永远没有任何原因能使它从无变有，从而陷入“既可能又不可能”的矛盾！司各脱随即用对称步骤推出第一目的因与最崇高存在者，并证明这**三重首要性必然合归于同一绝对第一本性**。",
+          "editorialPassage": true,
+          "reference": "https://iep.utm.edu/john-duns-scotus/",
+          "readingNote": {
+            "title": "精读要点：从“可能被造”跃向“必然实存”——中世纪最严密的模态宇宙论证明",
+            "summary": "司各脱敏锐避开从偶然事实直接推必然结论的逻辑短板，以“凡不受他因所生者，只要可能存在便必现实存在”的模态法则架起桥梁。",
+            "location": "De primo principio, Ch. 3, Conclusiones 1–16（Wolter §§3.4–3.61）",
+            "closeReading": "精读第 3 章须逐一检验其核心推演节点：1）**为何必须改用模态前提（§3.6）？**亚里士多德《后分析篇》要求严格科学证明的前提必须是必然命题；“此树此刻存在”只是偶然事实，而“存在某种可能被产生的本性”却在一切可能世界中必然为真；2）**“可能即现实”的模态跃升（Conclusio 3, §§3.18–3.21）**：现代模态逻辑（S5 公理系统）称之为“若可能必然存在，则必然存在”。司各脱的表述极其朴素而犀利：无因的第一因不可能靠他物获得存在，也不可能靠“无”获得存在，因此若它不存在，它就是根本不可能存在的；既然先前已证明它可能存在，故它不仅现实存在，而且**凭自身必然存在**（ex se necesse esse）；3）**三重首要性的合一（§§3.41–3.61）**：第一动力因不可能为高于自身的目的而行动，故它必是终极目的因，且因无任何原因能超越它而必为最崇高者。",
+            "sources": [
+              {
+                "label": "SEP · John Duns Scotus §2.4",
+                "url": "https://plato.stanford.edu/entries/duns-scotus/"
+              },
+              {
+                "label": "IEP · John Duns Scotus §2.b",
+                "url": "https://iep.utm.edu/john-duns-scotus/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "scotus:work:de-primo-principio:sec:infinity-simplicity-will",
+          "kind": "chapter",
+          "name": "第 4 章·无限性、神圣意志自由与安瑟伦论证的润色",
+          "title": "《第一原理篇》第 4 章·无限性、神圣意志自由与安瑟伦论证的润色",
+          "location": "De primo principio, Ch. 4（Wolter §§4.1–4.96；意志自由 §§4.15–4.35；无限性与润色安瑟伦 §§4.47–4.68）",
+          "text": "确立第一本性存在后，第 4 章将其推进为基督教一神论所崇拜的**无限且自由的人格神**。针对阿维森纳式“第一因必然流溢出宇宙”的新柏拉图主义决定论，司各脱以简洁而凌厉的归谬法发难：既然世界中确实存在**偶然事件**（本来可以不发生之事），如果第一因按自然必然性行动，由必然原因经必然环节推出的一切结果必皆必然，宇宙中将毫无偶然可言；因此，第一因必兼具**理智与自由意志**，唯有凭意志的自由抉择方能在万物根源处引入偶然性。继而，他借“无穷可理解对象同时呈现于神圣理智”与“完满性无任何外在限制”论证第一存在者具有**内在无限性**（infinitas intensiva）与**绝对唯一性**，并在 §4.65 对安瑟伦《宣讲》的本体论论证加以著名的**“润色”（coloratio）**：只要补证“最崇高的可设想存在者”在逻辑上**无矛盾且可能**，其现实存在便随之必然确立。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/duns-scotus/",
+          "readingNote": {
+            "title": "精读要点：为什么“无限性”而非“单纯性”或“存在本身”成了司各脱眼中最恰当的上帝概念？",
+            "summary": "本章既是司各脱与阿维森纳必然流溢论的正面决战，也是对安瑟伦本体论论证的经典补强——四百年后莱布尼茨补证笛卡尔本体论论证的思路竟与此如出一辙。",
+            "location": "De primo principio, Ch. 4, §§4.15–4.20（偶然性证意志）；§§4.47–4.68（无限性与 coloratio）",
+            "closeReading": "细读第 4 章可发现两处贯通古今哲学史的闪光点：1）**对安瑟伦的“润色”（§4.65）**：高尼罗与阿奎那曾质疑，仅凭“不可设想更伟大者”的定义并不能保证其不自相矛盾（正如“最大自然数”看似可想实则矛盾）。司各脱补上一句限定——“凡可无矛盾地设想而无更伟大者”——并借前文第 3 章与无限性论证表明“无限存在者”确实没有逻辑矛盾（因为“存在”与“无限”互不排斥），进而导出其必然实存；莱布尼茨后来批笛卡尔未先证明“最完满者可能”并试图补证，正是沿着司各脱的这条轨道前进；2）**“无限存在者”取代阿奎那“自存的存在本身”**：司各脱认为，在所有今生自然理性能够构造的上帝概念中，**“无限存在者”（ens infinitum）**最为简洁完备，因为它以单义的“存在”为底色，又以“无限”这一内在强度模式一步将上帝与一切有限受造物彻底区隔。",
+            "sources": [
+              {
+                "label": "SEP · John Duns Scotus §2.4",
+                "url": "https://plato.stanford.edu/entries/duns-scotus/"
+              },
+              {
+                "label": "SEP · Theological Voluntarism",
+                "url": "https://plato.stanford.edu/entries/voluntarism-theological/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "scotus:work:questions-metaphysics",
+      "title": "亚里士多德〈形而上学〉疑难问答",
+      "aliases": [
+        "Quaestiones super libros Metaphysicorum Aristotelis",
+        "形而上学问答"
+      ],
+      "year": "约1297–1308",
       "maturity": "guided",
-      "description": "司各脱对彼得·隆巴德《语录》的鸿篇评注，集中展现存在单义性、无限存在证明、此性个体化与意志优先论。",
-      "readingNote": null,
+      "description": "司各脱横跨整个学术生涯陆续修订的亚里士多德《形而上学》前九卷问答集。尤其卷九第 15 问关于“自然潜能与理性潜能”的经典辨析，以最凝练的方式论证唯有意志才是真正能够自我决定朝向相反结果（自由）的理性潜能，而理智本身反而归属受对象驱动的“自然潜能”。",
+      "attribution": "涵盖《形而上学》卷一至卷九（卷十、十二部分未收录），圣方济各研究院《哲学全集》卷 3–4 校勘，显现早晚期思想演进痕迹",
+      "edition": "Opera Philosophica III–IV（R. Andrews 等校勘，1997）；英译 Girard J. Etzkorn & Allan B. Wolter《Questions on the Metaphysics of Aristotle》（2 卷，1997–1998）",
+      "source": "https://plato.stanford.edu/entries/duns-scotus/",
+      "catalog": "https://iep.utm.edu/john-duns-scotus/",
+      "readingNote": {
+        "title": "导读提示：卷九第 15 问——为何司各脱把“理智”划归自然必然、唯独把“意志”留给理性自由？",
+        "summary": "该书虽系评注体裁，却处处突破亚里士多德原意：尤其卷七第 13 问论个体化与卷九第 15 问论意志自由，是与《牛津评注》互证的关键姊妹文本。",
+        "location": "Quaestiones super libros Metaphysicorum, esp. VII q. 13 & IX q. 15（OPh IV:675–699）",
+        "closeReading": "在卷九第 15 问中，司各脱创造性地颠覆了亚里士多德《形而上学》Θ 卷第 2 章的原初划分：亚里士多德将“理性潜能”理解为能产出对立效果的技术或知识（如医术既能治病也能下毒），司各脱却尖锐指出，**理智面对充分证据时只能必然同意真理，因此理智在运作机制上其实属于“自然潜能”**——唯有**意志**既能选择甲、又能选择乙、还能悬搁不选，是整个存在界唯一真正的自由**理性潜能**。此外，卷七第 13 问与《牛津评注》II d.3 呼应，罕见地直接使用 *haecceitas* 一词刻画个体化原则，是追踪司各脱思想演变不可或缺的文献。",
+        "sources": [
+          {
+            "label": "SEP · John Duns Scotus §4.1",
+            "url": "https://plato.stanford.edu/entries/duns-scotus/"
+          },
+          {
+            "label": "IEP · John Duns Scotus §4",
+            "url": "https://iep.utm.edu/john-duns-scotus/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "scotus:work:quodlibet",
+      "title": "自由辩论问答集",
+      "aliases": [
+        "Quaestiones quodlibetales",
+        "Quodlibet",
+        "巴黎自由辩论集"
+      ],
+      "year": "约1306–1307",
+      "maturity": "guided",
+      "description": "司各脱在巴黎大学担任神学硕士期间主持的唯一一次大型公开自由辩论定稿，共 21 题。其第 6、13 题对“直观认识与抽象认识”给出了最成熟的界定，第 16、18 题则系统探讨自由与必然的兼容、道德行为善恶的构成条件，对后继者奥卡姆产生了直接而深远的激发。",
+      "edition": "21 题（Vivès 版卷 25–26，Noone & Roberts 现代校勘推进中）；英译 Felix Alluntis & Allan B. Wolter《God and Creatures: The Quodlibetal Questions》（Princeton UP 1975）",
+      "source": "https://plato.stanford.edu/entries/duns-scotus/",
+      "catalog": "https://iep.utm.edu/john-duns-scotus/",
+      "readingNote": {
+        "title": "导读提示：晚期巴黎定本中的“直观认识”定义——直接开启奥卡姆认识论的枢纽文本",
+        "summary": "司各脱在自由辩论第 6、13 题中明确把认识分为直接把握当下实存对象的“直观认识”与无关于对象是否在场的“抽象认识”，奠定了 14 世纪经验认识论的核心术语框架。",
+        "location": "Quodlibet, qq. 6, 13, 16, 18（Alluntis & Wolter 1975）",
+        "closeReading": "全书 21 题中，第 1–13 题聚焦神圣本质、三位一体与受造物认识论，第 14–21 题聚焦神圣大能、意志自由与伦理行动。其中第 6 题与第 13 题尤为关键：司各脱指出，**直观认识**（cognitio intuitiva）以对象当下实存与在场为直接动机，使人不仅在感官上、也在理智上能直接把握具体事物的存在；而**抽象认识**（cognitio abstractiva）则抽离实存与否，仅把握对象的本质内容。奥卡姆随后正是从司各脱这一对概念出发，彻底砍掉多余的“理智影像”并追问无对象直观的极限问题。",
+        "sources": [
+          {
+            "label": "SEP · John Duns Scotus §3.3",
+            "url": "https://plato.stanford.edu/entries/duns-scotus/"
+          },
+          {
+            "label": "SEP · Mental Representation in Medieval Philosophy §5",
+            "url": "https://plato.stanford.edu/entries/representation-medieval/"
+          }
+        ]
+      },
       "sections": []
     }
   ]

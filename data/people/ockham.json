@@ -4,62 +4,517 @@
   "shortName": "奥卡姆的威廉",
   "latin": "William of Ockham",
   "aliases": [
-    "奥卡姆"
+    "奥卡姆",
+    "不可战胜博士"
   ],
   "born": 1287,
   "died": 1347,
   "dates": "约1287–1347",
   "era": "medieval",
   "domain": "religion",
-  "maturity": "catalog",
-  "summary": "晚期中世纪经院哲学的颠覆者与近代经验认识论先声。奥卡姆以彻底唯名论和简约原则（“如无必要，勿增实体”）扫清共相实体预设，强调对个别事物的直接“直观认识”，并在政治上捍卫世俗皇权独立于教宗干涉。",
+  "maturity": "deep",
+  "summary": "十四世纪最富颠覆力的方济各会逻辑学家、神学家与政治思想家。早年在牛津与伦敦期间，他以彻底唯名论、心理语言语义学和简约原则（“奥卡姆剃刀”）扫清司各脱的共同本性与形式区分，确立对个别实存的“直观认识”并借神圣“绝对权力／常规权力”凸显受造秩序的根本偶然性；1328 年因神贫论战流亡慕尼黑后，他全力转向政教哲学，批驳教宗绝对全权、捍卫世俗皇权独立与主观自然权利，开启近代经验论与宪政思想之先声。",
+  "scopeNote": "奥卡姆的学术生涯清晰地以 1328 年逃离阿维尼翁教廷为分水岭。前期（约 1317–1325）在牛津与伦敦写成神学与哲学巨著：《彼得·隆巴德〈语录〉卷一评注定本》（Ordinatio）与卷二至四《讲演记录》（Reportatio）、《亚里士多德〈工具论〉与〈物理学〉注疏》、系统逻辑杰作《逻辑大全》（Summa Logicae）以及汇总伦敦公开辩论的《自由辩论集》（Quodlibeta Septem）。后期（1328–1347）在神圣罗马皇帝路易四世庇护下的慕尼黑写成《九十日作》《论教宗权力的八个问题》《暴政简论》及鸿篇巨制《对话录》（Dialogus），由早期经院逻辑大师蜕变为欧洲最具影响力的教会限权与自然法论辩家。",
   "source": "https://plato.stanford.edu/entries/ockham/",
+  "additionalSources": [
+    {
+      "label": "IEP · William of Ockham",
+      "url": "https://iep.utm.edu/ockham/"
+    },
+    {
+      "label": "SEP · Medieval Theories of Terms",
+      "url": "https://plato.stanford.edu/entries/medieval-terms/"
+    },
+    {
+      "label": "SEP · Nominalism in Metaphysics",
+      "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/"
+    },
+    {
+      "label": "SEP · Medieval Political Philosophy",
+      "url": "https://plato.stanford.edu/entries/medieval-political/"
+    }
+  ],
+  "corpus": {
+    "note": "奥卡姆哲学与神学著作的权威校勘全集由美国圣博纳文图拉大学圣方济各研究院编纂出版，分《哲学全集》（Opera Philosophica, OPh, 7 卷, 1974–1988，卷一即《逻辑大全》）与《神学全集》（Opera Theologica, OTh, 10 卷, 1967–1986，卷九即《自由辩论集》）。政治著作由曼彻斯特大学出版社与英国学术院先后刊行《政治全集》（Opera Politica, 4 卷, H. S. Offler 等编），巨著《对话录》由英国学术院主持拉英对照评注版与在线全文库（John Kilcullen 等编）。《逻辑大全》与《自由辩论集》英译通行 Michael J. Loux、Alfred J. Freddoso & Francis E. Kelley 等译本；中译选介可参赵敦华、吴天岳与近年来国内中世纪哲学译丛。",
+    "references": [
+      {
+        "label": "SEP · William of Ockham 主条目",
+        "url": "https://plato.stanford.edu/entries/ockham/"
+      },
+      {
+        "label": "British Academy · William of Ockham's Dialogus 拉英评注在线库",
+        "url": "https://www.ockhamdialogus.net/"
+      },
+      {
+        "label": "IEP · William of Ockham",
+        "url": "https://iep.utm.edu/ockham/"
+      },
+      {
+        "label": "SEP · Mental Representation in Medieval Philosophy",
+        "url": "https://plato.stanford.edu/entries/representation-medieval/"
+      }
+    ]
+  },
   "keywords": [
-    "唯名论",
+    "彻底唯名论",
     "奥卡姆剃刀",
+    "心理语言",
+    "词项指代理论",
     "直观认识",
-    "政教分界"
+    "绝对权力与常规权力",
+    "政教分界与自然权利"
+  ],
+  "featuredWorkTitles": [
+    "逻辑大全",
+    "自由辩论集",
+    "对话录",
+    "论教宗权力的八个问题"
   ],
   "themes": [
     {
       "id": "ockham:theme:nominalism-razor",
-      "title": "彻底唯名论与简约原则",
-      "guide": "世间实际存在的唯有具体个别事物，共相只是心智或语言中用以指称相似个体的符号；以此大幅削减中世纪繁复的中间实体设定。",
+      "title": "彻底唯名论、概念符号与简约原则",
+      "guide": "断言心外世界只存在不可还原的具体个别事物，彻底否决柏拉图理念、阿奎那温和实在论乃至司各脱的“共同本性”与“形式区分”；遵循方法论简约原则（“无必要不预设多数”，后称奥卡姆剃刀），将共相归结为自然指意多个相似个体的心灵概念，并把亚里士多德十范畴的实在承诺压缩至仅个别实体与个别性质两类。",
+      "workIds": [
+        "ockham:work:summa-logicae",
+        "ockham:work:quodlibeta"
+      ]
+    },
+    {
+      "id": "ockham:theme:mental-language-supposition",
+      "title": "心理语言、词项指代与命题真值语义",
+      "guide": "将日常口语与书面文字从属于全人类共通、由自然因果形成的“心理语言”（oratio mentalis），并区分“绝对词项”与“内涵词项”；借人称指代、简单指代与质料指代的严密“指代理论”（suppositio），在绝不预设共相实体的前提下为全称命题、关系命题与亚里士多德三段论确立严谨真值条件。",
       "workIds": [
         "ockham:work:summa-logicae"
       ]
     },
     {
       "id": "ockham:theme:intuitive-cognition",
-      "title": "直观认识与神圣绝对大能",
-      "guide": "将知识的根基建立在对当下个别实存的直接“直观认识”上，同时追问上帝凭绝对大能是否能在无对象时引发类似印象，悄然预告笛卡尔怀疑论。",
+      "title": "直观与抽象认识、绝对权力与常规权力",
+      "guide": "挥动剃刀废除经院心理学冗余的“可感影像／理智影像”（species）中介，将经验偶然知识的根基立于心智对个别对象的直接“直观认识”；进而借助神圣“绝对权力”（逻辑无矛盾即可为）与“常规权力”（上帝已确立的自然与救恩法则）之别，剖析无对象直观与因果偶然性的极限问题，却坚持上帝不会借此欺骗自然秩序中的真判断。",
       "workIds": [
-        "ockham:work:summa-logicae",
-        "ockham:work:quodlibeta"
+        "ockham:work:quodlibeta",
+        "ockham:work:summa-logicae"
+      ]
+    },
+    {
+      "id": "ockham:theme:church-state-rights",
+      "title": "政教分界、教宗限权与主观自然权利",
+      "guide": "流亡慕尼黑期间系统反击教宗若望二十二世的“教宗绝对全权”（plenitudo potestatis）主张，论证教宗与大公会议皆可堕入异端，世俗皇权直接出自自然法与人民同意而非教宗恩赐；更从方济各会神贫论战中的“事实使用”与“使用权”之辨出发，结合三重自然法学说，锻造出以个体合法权能为核心的近代“主观权利”先声。",
+      "workIds": [
+        "ockham:work:dialogus",
+        "ockham:work:octo-quaestiones"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "ockham:theme:nominalism-razor",
+      "to": "ockham:theme:mental-language-supposition",
+      "label": "语义重构",
+      "note": "彻底清除了心外共相实体与多余范畴后，科学普遍命题何以成立、关系语词何以为真，全部转由“心理语言”符号机制与词项在命题中的“指代理论”承接解答。"
+    },
+    {
+      "from": "ockham:theme:nominalism-razor",
+      "to": "ockham:theme:intuitive-cognition",
+      "label": "认识论瘦身",
+      "note": "简约原则同样砍掉了横亘在主体与外物之间的“理智影像”和“共同本性”滤镜，使人类理智得以直接与当下实存的个别事物相遇，形成无中介的直观认识。"
+    },
+    {
+      "from": "ockham:theme:intuitive-cognition",
+      "to": "ockham:theme:church-state-rights",
+      "label": "个体与偶然性",
+      "note": "自然秩序与神圣救恩皆出于上帝自由意志的偶然设立而非封闭必然等级链——这种反实体化、重个体自由的视野延伸至政治领域，催生了基于自然衡平与被治者同意的限权政体观。"
+    },
+    {
+      "from": "ockham:theme:mental-language-supposition",
+      "to": "ockham:theme:church-state-rights",
+      "label": "法权语义剖析",
+      "note": "奥卡姆在慕尼黑政教论战中屡屡动用逻辑语义分析工具，拆解“教会”“全权”“所有权”等抽象集体名词，防止论敌把抽象制度词项实体化为凌驾个体良知与权利的专断霸权。"
+    }
+  ],
   "works": [
     {
       "id": "ockham:work:summa-logicae",
       "title": "逻辑大全",
-      "aliases": [],
+      "aliases": [
+        "Summa Logicae",
+        "逻辑总论"
+      ],
       "year": "约1323",
-      "maturity": "guided",
-      "description": "系统建立中世纪词项指代理论与唯名论语义学，彻底改写逻辑学与形而上学的边界。",
-      "source": "https://scholarworks.iu.edu/dspace/bitstream/handle/2022/18966/OCKHAM.pdf?isAllowed=y&sequence=1",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "奥卡姆最系统的逻辑与语义学杰作，分“词项论”“命题论”“推理与证明论”三部。全书以心理语言为根基、以指代理论为枢纽、以唯名论与简约原则重铸亚里士多德《工具论》全部议题，不仅彻底改写了中世纪共相论战与范畴学说，也预告了当代分析哲学的语言转向与本体论节俭纲领。",
+      "edition": "全三部（Partes I–III，第 3 部再分四篇）；圣方济各研究院校勘本 Opera Philosophica I（P. Boehner, G. Gál & S. Brown 编，1974）；英译 Michael J. Loux（Part I, 1974）与 Alfred J. Freddoso & Henry Schuurman（Part II, 1980）",
+      "source": "https://plato.stanford.edu/entries/ockham/",
+      "catalog": "https://plato.stanford.edu/entries/medieval-terms/",
+      "additionalSources": [
+        {
+          "label": "SEP · Medieval Theories of Terms",
+          "url": "https://plato.stanford.edu/entries/medieval-terms/"
+        },
+        {
+          "label": "SEP · Medieval Theories of the Categories",
+          "url": "https://plato.stanford.edu/entries/medieval-categories/"
+        },
+        {
+          "label": "SEP · Medieval Theories of the Syllogism",
+          "url": "https://plato.stanford.edu/entries/medieval-syllogism/"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：如何用一套纯粹的“符号指代逻辑”把臃肿的经院形而上学削成极简本体论？",
+        "summary": "《逻辑大全》绝非干巴巴的规则手册，而是一场以语义学重写本体论的哲学革命：奥卡姆证明，只要弄懂词项在命题中如何指代个体，就完全不必为形容词、关系词和共相虚构神秘实体。",
+        "location": "Summa Logicae, Partes I–III（OPh I:1–845）",
+        "closeReading": "全书三部环环相扣：**第 1 部（词项论，77 章）**从书写、口语与心理三层词项出发，借第 10 章“绝对词项 vs 内涵词项”拆解抽象名词，于第 14–17 章集中击溃包括司各脱在内的诸种共相实在论，于第 40–62 章将亚里士多德十范畴削减为仅实体与性质两类心外实在，并在第 63–77 章筑起中世纪最精严的“指代理论”；**第 2 部（命题论，37 章）**直接用指代给出直言、模态、过去/未来时态命题的真值条件（“S 是 P”为真，当且仅当 S 与 P 指代同一个个体）；**第 3 部（推理论）**则系统覆盖直言与模态三段论、科学证明、一般推论（consequentiae）与谬误辨析。切记：奥卡姆并非宣称“共相只是嘴里发出的声音（flatus vocis）”，而是主张共相是**心灵中自然表意的真实概念行动**（成熟期“理智行动说”）。",
+        "sources": [
+          {
+            "label": "SEP · William of Ockham §2–3",
+            "url": "https://plato.stanford.edu/entries/ockham/"
+          },
+          {
+            "label": "SEP · Medieval Theories of Terms",
+            "url": "https://plato.stanford.edu/entries/medieval-terms/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "ockham:work:summa-logicae:sec:mental-language-terms",
+          "kind": "chapter",
+          "name": "第 1 部第 1–13 章·心理语言、自然符号与绝对／内涵词项",
+          "title": "《逻辑大全》第 1 部第 1–13 章·心理语言、自然符号与绝对／内涵词项",
+          "location": "Summa Logicae I, cc. 1–13（OPh I:7–47；心理语言 cc. 1–3；绝对与内涵词项 c. 10）",
+          "text": "开篇援引波爱修对亚里士多德《解释篇》的注疏，将词项与命题划分为**书写、口说与心理**（scriptus, prolatus, conceptus）三个层级：文字从属于语音，语音凭社会约定（ad placitum）从属于心灵中的**心理语言**（oratio mentalis）；而心理词项本身不靠人为约定，是在心智与外物直接接触时**自然表意**（naturaliter significat）的普遍思维符号，一切民族的心灵共享这套底层逻辑语法。随后第 10 章立下极富威力的**绝对词项**（terminus absolutus）与**内涵词项**（terminus connotativus）之分：“人”“白度”等绝对词项直接平等地指意各自所指的个别事物，并无名义定义；而“白的”“父亲”“因果”“相似”等内涵词项则一边首要指意某主体、一边附带暗示另一物或某种状态，须借**名义定义**（definitio quid nominis）展开，从而揭穿人们把内涵词项误当成独立实体的语言幻觉。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/ockham/",
+          "readingNote": {
+            "title": "精读要点：从“心理语言”到“内涵词项名义定义”——奥卡姆如何提前六百年实践逻辑分析？",
+            "summary": "这套看似技术性的词项分类，实则是奥卡姆拆解经院实在论与冗余范畴的手术刀：很多被当作独立实体的“关系”与“属性”，经名义定义还原后瞬间烟消云散。",
+            "location": "Summa Logicae I, c. 1（三层语言）；c. 10（绝对 vs 内涵词项）；c. 12（第一与第二意向）",
+            "closeReading": "精读前 13 章须注意三项核心思想史亮点：1）**告别“心灵图像（fictum）”转向“理智行动（intellectio）”**：早年在《牛津评注》初稿中，奥卡姆一度设想概念是心灵制造出的纯意向客体（fictum）；但在《逻辑大全》（I c.12）与《自由辩论集》中，他毅然用剃刀连 fictum 也一并削去，主张概念本身就是灵魂中实在发生的一个个别“理智认识行动”（qualitas animae）；2）**内涵词项与现代分析哲学**：诸如“白人”或“因果关系”并不指称实体之外的神秘“关系物”，名义定义将其翻译为关于具体实体与具体性质的逻辑陈述，其思路直逼罗素摹状词理论与当代哲学家福多（Jerry Fodor）的“思维语言假说”；3）**心理语言的精简特征**：奥卡姆指出心理语言只保留影响命题真值的语法特征（名词、动词、助词、数、格等），剔除口语中纯属装饰的同义词与词性变格。",
+            "sources": [
+              {
+                "label": "SEP · William of Ockham §2.1–2.2",
+                "url": "https://plato.stanford.edu/entries/ockham/"
+              },
+              {
+                "label": "SEP · Mental Representation in Medieval Philosophy §6",
+                "url": "https://plato.stanford.edu/entries/representation-medieval/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ockham:work:summa-logicae:sec:universals-nominalism",
+          "kind": "chapter",
+          "name": "第 1 部第 14–17、40–51 章·共相唯名论、批司各脱与范畴精简",
+          "title": "《逻辑大全》第 1 部第 14–17、40–51 章·共相唯名论、批司各脱与范畴精简",
+          "location": "Summa Logicae I, cc. 14–17（OPh I:47–62）；I, cc. 40–51（OPh I:111–171）",
+          "text": "第 14–17 章向一切形式的共相实在论发动总攻：奥卡姆指出，心外存在的一切事物本身**必然在数上是一（即个别事物）**，根本无须再问“何种原则使它个体化”。如果心外真有某项单一共相同时内在于苏格拉底与柏拉图，那么当苏格拉底受谴责而柏拉图得救、或上帝毁灭苏格拉底时，同一共相将同时既存在又被毁灭、既受罚又蒙恩，陷入赤裸的逻辑矛盾。第 16 章更是正面锁定**邓斯·司各脱**的“共同本性”与“形式区分”：只要两个外延可被相反谓词区分，它们就绝不可能在受造物中实在同一——司各脱的“小于数的统一性”纯属自相矛盾的虚构。据此，第 40–51 章重解亚里士多德《范畴篇》，断言十范畴不是十种分立的心外实体类别，而是十类不同的词项表意方式；现实世界中真正独立存在的绝对物，唯有个别**实体**与个别**性质**（如个别白度与热），数量、关系、位置等皆是内涵词项。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/universals-medieval/",
+          "readingNote": {
+            "title": "精读要点：奥卡姆唯名论为何直击司各脱，以及“亚里士多德本人其实也是唯名论者”的大胆辩护",
+            "summary": "奥卡姆既不把共相变成空洞废话，也不把亚里士多德扫地出门，而是以极度严厉的矛盾律把“个体之外别无实在”贯彻到底。",
+            "location": "Summa Logicae I, c. 15（反实在论诸证）；c. 16（专驳司各脱）；c. 44（数量）；c. 49–51（关系）",
+            "closeReading": "细读这组章节需澄清两项经久流传的误解：1）**奥卡姆并不是“极端唯名论”（把共相说成无客观根据的任意标签）**：两个白物之所以同被心灵概念“白”所指意，并非出于人类随心所欲的贴标签，而是因为这两个个别白度之间本身具有客观的**相似性**，这种相似性不需要一个第三者“共相白性”来解释——两个白对象本身就足够构成“它们彼此相似”的真值使者；2）**“奥卡姆剃刀”的真实语境**：奥卡姆在《逻辑大全》I c.12 与范畴章节中反复援引“用更少便能做到之事，用更多去做便是徒劳”（Frustra fit per plura quod potest fieri per pauciora），他并不否认上帝可以凭绝对权力多造实体，而是坚持在**哲学解释与本体论承诺**上，凡单凭实体与性质即可真切解释的现象（如空间伸展、因果关系、运动），绝不可再凭空增设独立“数量物”或“关系物”。",
+            "sources": [
+              {
+                "label": "SEP · The Medieval Problem of Universals §8",
+                "url": "https://plato.stanford.edu/entries/universals-medieval/"
+              },
+              {
+                "label": "SEP · Medieval Theories of the Categories §4",
+                "url": "https://plato.stanford.edu/entries/medieval-categories/"
+              },
+              {
+                "label": "SEP · Nominalism in Metaphysics",
+                "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ockham:work:summa-logicae:sec:supposition-truth",
+          "kind": "chapter",
+          "name": "第 1 部第 63–77 章与第 2 部第 2–4 章·词项指代理论与命题真值条件",
+          "title": "《逻辑大全》第 1 部第 63–77 章与第 2 部第 2–4 章·词项指代理论与命题真值条件",
+          "location": "Summa Logicae I, cc. 63–77（OPh I:193–238）；II, cc. 2–4（OPh I:249–266）",
+          "text": "废除心外共相之后，人们立刻质问：“‘人是一个种（species）’与‘所有人都会死’岂不都成了假话？”奥卡姆借精细的**指代理论**（suppositio，词项在命题语境中“替何物站立”）给出完美解答，将指代严分三类：**人称指代**（suppositio personalis）指词项代表其正常指意的具体个体（如“所有人都会死”中“人”指代苏格拉底、柏拉图等每一个体）；**简单指代**（suppositio simplex）在奥卡姆笔下彻底改写了实在论传统——它不再指代什么心外共相本性，而直接指代心灵中的那个**普遍概念本身**（如“人是一个种”意即“人”这一心理概念在逻辑分类上属于种词项）；**质料指代**（suppositio materialis）则指代语音或书面字形本身（如“‘人’是一个单音节词”）。借此他在第 2 部确立了极简的真值规则：一个肯定直言命题为真，无须任何“本质内属”，只需主词与谓词**指代同一个别事物**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/medieval-terms/",
+          "readingNote": {
+            "title": "精读要点：重写“简单指代”如何让唯名论完胜“科学只研究普遍者”的古典难题",
+            "summary": "实在论者总以“科学命题谈论种属而非具体个人”来逼迫唯名论就范，奥卡姆则以“简单指代指向心理概念、人称指代指向具体个体”的巧妙分流化解了千年困局。",
+            "location": "Summa Logicae I, c. 64（三种指代划分）；cc. 70–74（人称指代的下降规则）；II, cc. 2–4（真值条件）",
+            "closeReading": "精读指代理论可重点体会两处极其现代的逻辑洞察：1）**改造“简单指代”的哲学含金量**：像彼得·希斯帕努斯和瓦尔特·伯利等实在论逻辑学家认为，“人是一个种”里的“人”以简单指代指向“人性这一普遍实体”；奥卡姆反击，若此说为真，“苏格拉底是人”就会推出“苏格拉底是一个种”！而一旦将简单指代重新定义为**不带表意功能地指代心理概念自身**，既忠实保留了“人是一个种”为真，又彻底杜绝了共相实在化；2）**“向个体下降”（descensus ad singularia）规则（I cc.70–74）**：奥卡姆把全称、特称与混淆人称指代系统化为与逻辑合取（且）、析取（或）对应的单称命题展开规则，在没有现代量词符号的时代，已然构建出一套近乎等价于一阶谓词逻辑量化展开的语义机制。",
+            "sources": [
+              {
+                "label": "SEP · William of Ockham §3.2–3.3",
+                "url": "https://plato.stanford.edu/entries/ockham/"
+              },
+              {
+                "label": "SEP · Medieval Theories of Terms §4",
+                "url": "https://plato.stanford.edu/entries/medieval-terms/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ockham:work:quodlibeta",
       "title": "自由辩论集",
-      "aliases": [],
+      "aliases": [
+        "Quodlibeta Septem",
+        "七卷自由辩论集",
+        "自由问答集"
+      ],
       "year": "约1322–1325",
+      "maturity": "deep",
+      "description": "汇集奥卡姆在伦敦方济各会学院主持的七组公开自由辩论（后于阿维尼翁修订定稿），共 178 题。全书节奏明快、直击要害，集中呈现奥卡姆最成熟的认识论、自然哲学与神学思想：直观与抽象认识的严密区分、上帝“绝对权力”与“常规权力”的界碑、对“无对象直观”的精妙剖析，以及将剃刀原则施用于动力因果与关系范畴的经典论证。",
+      "attribution": "1322–1324 年辩论于伦敦方济各会学院，1324–1325 年在阿维尼翁等候教廷审查期间修订编定",
+      "edition": "七卷（Quodlibeta I–VII），圣方济各研究院校勘本 Opera Theologica IX（J. C. Wey 编，1980）；英译 Alfred J. Freddoso & Francis E. Kelley《Quodlibetal Questions》（Yale UP 1991 两卷本）",
+      "source": "https://iep.utm.edu/ockham/",
+      "catalog": "https://plato.stanford.edu/entries/ockham/",
+      "readingNote": {
+        "title": "全书导读：为什么想读懂最成熟、最锐利的奥卡姆，绕不开《自由辩论集》？",
+        "summary": "相比篇幅浩繁的《语录评注》，《自由辩论集》诞生于奥卡姆哲学成熟顶点，诸多早期立场（如放弃 fictum 概念论、澄清无对象直观的判断机制）皆在此定型。",
+        "location": "Quodlibeta Septem I–VII（OTh IX:1–786；Freddoso & Kelley 1991）",
+        "closeReading": "由于自由辩论面向听众即席发问，全书 178 题横跨神学、形而上学、心理学、伦理学与物理学，读时宜按专题主线切入：1）**认识论主线**聚焦 Quodl. I q.13、V q.5 与 VI q.6，看奥卡姆如何定义直观认识并回应对“神圣欺骗／怀疑论”的诘难；2）**神圣大能主线**必读 Quodl. VI q.1，厘清极易被后世曲解的“绝对权力 vs 常规权力”——它们绝非上帝口袋里两套交替使用的权力，而是“上帝在逻辑上原本能够做的一切”与“上帝自由承诺并一贯施行的现实法则”之间的区分；3）**剃刀与因果主线**紧盯 Quodl. IV q.1 与 VI q.12，观察奥卡姆如何只用“一物存在或呈现即随之出现他物”来界定动力因，同时剔除多余的“因果关系实体”。",
+        "sources": [
+          {
+            "label": "SEP · William of Ockham §4–5",
+            "url": "https://plato.stanford.edu/entries/ockham/"
+          },
+          {
+            "label": "IEP · William of Ockham §3–4",
+            "url": "https://iep.utm.edu/ockham/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "ockham:work:quodlibeta:sec:intuitive-abstractive",
+          "kind": "chapter",
+          "name": "卷一第 13 题与卷五第 5 题·直观认识与抽象认识的界定",
+          "title": "《自由辩论集》卷一第 13 题与卷五第 5 题·直观认识与抽象认识的界定",
+          "location": "Quodlibet I, q. 13（OTh IX:72–78）；Quodlibet V, q. 5（OTh IX:495–500）",
+          "text": "奥卡姆一扫经院心理学把感官与理智割裂、在心灵与外物间堆砌“可感影像／理智影像”（species）的繁琐惯例，于卷一第 13 题直言：理智本身同样能够**直接、首要地认识个别事物**，而一切关于偶然事实的明证知识皆奠基于**直观认识**（notitia intuitiva）。在卷五第 5 题中，他精炼地以“认知功能”而非“对象是否在场”来区隔两种简单认知：**直观认识**是使理智借此能够明证地判断“该物此刻存在”（若其存在）或“该物此刻不存在”（若其不存在），并知晓其当下偶然属性（如“苏格拉底此刻是白的”）的认知；而**抽象认识**（notitia abstractiva）则彻底抽离对象的实存与否，既不能凭之明证地断定对象存在，也不能明证地断定其不存在（例如回忆已逝友人或构想金座大山）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/ockham/",
+          "readingNote": {
+            "title": "精读要点：废除“影像（species）”中介与直接实在论——奥卡姆并非近代表象主义的始作俑者",
+            "summary": "通过把直观认识定义为与个别对象直接相遇而触发真判断的认知行动，奥卡姆既为自然经验科学奠定个体基础，也避免了“观念帷幕”把心灵封锁在内部图像中。",
+            "location": "Quodlibet I, q. 13（个别认知）；Quodlibet V, q. 5（直观与抽象区分）；参 Reportatio II, qq. 12–13",
+            "closeReading": "细读这两题须辨明奥卡姆与司各脱及笛卡尔的双重距离：1）**为何删去司各脱保留的 species？**司各脱虽已区分直观与抽象认识，但在抽象认识与记忆中仍保留“理智影像”作媒介；奥卡姆按剃刀原则反问：一个不在场的物体既可通过自然因果（光、感官、直观行为）在灵魂中直接留下**习惯（habitus）**以供日后抽象回忆，再在对象与心灵之间夹塞一层看不见的“影像复制品”纯属画蛇添足，反而会遮蔽外物本身；2）**直接实在论底色**：直观认识不是“先看脑中图像再猜外面有没有物”，而就是灵魂直接指向外部个体本身的认知行动，正因这一因果直接性，奥卡姆主张经验科学的起点绝非空洞共相，而是可反复核验的具体单称观察命题。",
+            "sources": [
+              {
+                "label": "SEP · William of Ockham §4.1",
+                "url": "https://plato.stanford.edu/entries/ockham/"
+              },
+              {
+                "label": "SEP · Mental Representation in Medieval Philosophy §6",
+                "url": "https://plato.stanford.edu/entries/representation-medieval/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ockham:work:quodlibeta:sec:potentia-absoluta",
+          "kind": "chapter",
+          "name": "卷六第 1、6 题·绝对权力、常规权力与无对象直观之辨",
+          "title": "《自由辩论集》卷六第 1、6 题·绝对权力、常规权力与无对象直观之辨",
+          "location": "Quodlibet VI, q. 1（OTh IX:585–589）；Quodlibet VI, q. 6（OTh IX:604–607）",
+          "text": "卷六第 1 题系统澄清了晚期中世纪最具爆炸力的神学区分：**上帝的绝对权力**（potentia absoluta）与**常规权力**（potentia ordinata）。奥卡姆明确警示，这绝不意味着上帝拥有两种彼此冲突的权力，好像上帝有时守法、有时违规；实则上帝只有一种权力，“绝对权力”仅指上帝在不违背逻辑矛盾律的前提下**原则上能够做的一切**，“常规权力”则指上帝按自己自由立定的自然秩序与救恩律法**实际意愿去做的事**。卷六第 6 题随即以此叩击认识论极限：既然外部对象与心灵中的直观认知是两件**实在相异的绝对物**，上帝凭绝对权力能否在毁灭该对象后仍单独维系心灵中对它的直观认识？奥卡姆回答“可以”——但他紧接着给出令人拍案的防怀疑论转折：倘若上帝果真超自然地引发对**不存在之物**的直观认识，该直观按本性只会令理智明证地判断**“该物并不存在”**，绝不会迫使理智把不存在之物错判为存在！",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/ockham/",
+          "readingNote": {
+            "title": "精读要点：把奥卡姆简单贴成“笛卡尔式恶魔怀疑论鼻祖”为何是严重的思想史误读？",
+            "summary": "奥卡姆确实打开了“上帝大能可以脱离外物单独维系心理状态”的思辨闸门，但他本人竭力区分“超自然直觉非存在”与“引发虚假信念”，坚守自然秩序的认识可靠度。",
+            "location": "Quodlibet VI, q. 1（绝对/常规权力）；q. 6（无对象直观）；参 Quodlibet V, q. 5",
+            "closeReading": "精读卷六第 1、6 题能一眼识破旧哲学史教科书里广为流传的“奥卡姆怀疑论神话”：1）**对“无对象直观”的严密防线**：在自然秩序（常规权力）下，直观认识必须由实存对象本身引发，故必然导向“对象存在”的真判断；即便上帝凭绝对权力在无对象时直接造成该直观认知（例如先知看见尚未出现的异象，或上帝抹去星辰却保留视觉行动），按直观认识的定义，理智此时看到的恰恰是“某物不在场”的明证真判断，而非虚假幻觉；2）**真正的怀疑论隐患在哪里？**奥卡姆在别处（如 Quodl. V q.5）确实承认上帝凭绝对权力也可以直接制造一个错误的“信念／同意行为”，只是那已不再叫明证的“直观认识”——恰是这个逻辑缺口，后来经由沙特雷的瓦尔特、奥特雷库尔的尼古拉不断发酵，最终在三个世纪后借笛卡尔《第一哲学沉思集》中“全能欺骗者”假设彻底引爆近代认识论危机。",
+            "sources": [
+              {
+                "label": "SEP · William of Ockham §4.1–4.2",
+                "url": "https://plato.stanford.edu/entries/ockham/"
+              },
+              {
+                "label": "IEP · William of Ockham §4",
+                "url": "https://iep.utm.edu/ockham/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ockham:work:quodlibeta:sec:razor-causality",
+          "kind": "chapter",
+          "name": "卷四第 1 题与卷六第 12 题·奥卡姆剃刀、动力因与关系去实体化",
+          "title": "《自由辩论集》卷四第 1 题与卷六第 12 题·奥卡姆剃刀、动力因与关系去实体化",
+          "location": "Quodlibet IV, q. 1（OTh IX:293–301）；Quodlibet VI, q. 12（OTh IX:629–632）；参 Quodlibet II, q. 1",
+          "text": "经院自然哲学常将“因果联结”想象为附着于原因与结果之间的某种神秘“因果关系实体”（relatio realis）或流动传递的“影响物”（influentia）。奥卡姆在卷四第 1 题中给出极具经验主义锋芒的**动力因定义**：所谓动力因，无非是**“只要它存在或在场，便随之自然出现另一物”**（illud ad cuius esse sive praesentiam sequitur aliud）；由于原因与结果是两件实在相异的绝对物，我们绝不能单凭对原因的先验概念分析就逻辑推导出必然结果，而必须借助反复的**经验观察与对照排除**（如观察到有火则热、无火则不热）方可确认自然因果。卷六第 12 题进而直接挥起**奥卡姆剃刀**剖析动力因果关系本身：除了火、木柴以及木柴中新生出的热这些个别实体与绝对性质之外，根本无须在它们之间额外预设一个名叫“因果性”的独立小实体（res）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/ockham/",
+          "readingNote": {
+            "title": "精读要点：从“经验恒常伴随”到“剃刀削关系”——奥卡姆与休谟之间的深刻异同",
+            "summary": "奥卡姆提前四百年以经验观察和逻辑偶然性重塑因果认知，却依然坚定承认自然物拥有真实的次级因果效能，而非彻底偶因论或休谟式心理习惯论。",
+            "location": "Quodlibet IV, q. 1（动力因定义）；Quodlibet VI, q. 12（因果关系非独立实体）；参 Ordinatio Prol. q. 2",
+            "closeReading": "精读本节应牢记两点精细区分：1）**批“关系实体”，并非否认“关系事实”**：说“因果关系不是一项独立于因果双方的 res”，并不是说世界是一盘毫无联系的散沙，而是说“火引起热”这一命题之所以为真，其全部实在根据就在于火、热以及热在火在场时真实生起的事实，无须再虚构一条看不见的“关系胶水”；2）**奥卡姆不是偶因论者（区别于安萨里与奥特雷库尔）**：虽然上帝凭绝对权力随时可以阻断火烧木柴（例如圣经中火窑未伤三青年），但在常规自然秩序下，奥卡姆明确承认火确实拥有引发热的真实自然因果能力，只是人类无法单靠先天演绎、而必须靠控制变量的经验归纳（类似后世密尔求同求异法的雏形）去发现这些自然规律。",
+            "sources": [
+              {
+                "label": "SEP · William of Ockham §4.3 & §5",
+                "url": "https://plato.stanford.edu/entries/ockham/"
+              },
+              {
+                "label": "IEP · William of Ockham §3",
+                "url": "https://iep.utm.edu/ockham/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ockham:work:dialogus",
+      "title": "对话录",
+      "aliases": [
+        "Dialogus",
+        "Dialogus inter magistrum et discipulum",
+        "关于教宗与皇帝权力的对话录"
+      ],
+      "year": "约1334–1346",
+      "maturity": "deep",
+      "description": "奥卡姆流亡慕尼黑期间以“师徒问答”体裁倾力撰写的庞大政治—教会法哲学巨著（未完成三部曲）。面对教宗若望二十二世与本笃十二世对神贫教义和世俗皇权的强势干预，奥卡姆借“老师”客观列举各方意见的辩证笔法，系统论证教宗可错论、信徒个体良知对抗异端教宗的权利、帝国权力独立于教廷的合法性，以及著名的“三重自然法”与政治衡平原则。",
+      "attribution": "流亡巴伐利亚慕尼黑期间分阶段写作，全书计划三部（第 3 部计划九篇，仅完成前两篇），通篇以匿名“老师（Magister）与学生（Discipulus）”问答展开",
+      "edition": "英国学术院（British Academy）Auctores Britannici Medii Aevi 评注本与在线拉英对照全本（John Kilcullen, George Knysh, Volker Leppin 等编）",
+      "source": "https://www.ockhamdialogus.net/",
+      "catalog": "https://plato.stanford.edu/entries/medieval-political/",
+      "readingNote": {
+        "title": "全书导读：为何奥卡姆在《对话录》里刻意隐藏“老师”的唯一立场，却写出了中世纪最具颠覆性的宪政蓝本？",
+        "summary": "以“只列举各派理由、请读者自行分辨真理”的客观辩证体例，《对话录》既规避了独断论陷阱，又为宗教改革的教宗可错论与近代自然法契约论埋下了丰厚火种。",
+        "location": "1 Dialogus（7 卷）；2 Dialogus；3.1 Dialogus（4 卷）& 3.2 Dialogus（3 卷）",
+        "closeReading": "阅读《对话录》须先识破其独特修辞策略与三部架构：1）**“老师不替学生做决定”的写法**：学生要求老师不要直接宣布己见，而把正反各方论证都忠实摆上台面，以免读者因作者权威而非理据盲从——这一写法看似中立，实则每当触及教宗全权论时，反驳论证总是绵密犀利、直抵要害；2）**三部核心议题**：第 1 部（1 Dial.）彻底重塑“何为异端”与“谁能审判异端教宗”，打破教廷自我裁判的闭环；第 2 部直斥若望二十二世关于死后荣福直观的争议言论；第 3 部第 1 篇与第 2 篇（3.1 & 3.2 Dial.）则将焦点转向教会宪政与罗马帝国权力，于 3.2 Dial. 卷三第 6 章给出影响深远的“三重自然法”理论，把政府、私有财产与法律正当性全部回溯至自然理性与共同体同意。",
+        "sources": [
+          {
+            "label": "British Academy · Ockham's Dialogus 评注在线库",
+            "url": "https://www.ockhamdialogus.net/"
+          },
+          {
+            "label": "SEP · William of Ockham §7",
+            "url": "https://plato.stanford.edu/entries/ockham/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "ockham:work:dialogus:sec:papal-fallibility",
+          "kind": "chapter",
+          "name": "第 1 部卷五至卷六·教宗可错论、异端判准与教会代表性",
+          "title": "《对话录》第 1 部卷五至卷六·教宗可错论、异端判准与教会代表性",
+          "location": "1 Dialogus, Books 5–6（英国学术院评注版）",
+          "text": "面对教廷“教宗决断即普世教会无误真理”的强硬主张，奥卡姆在《对话录》第 1 部卷五至卷六展开系统拆解。他论证，**真教会**并非某个高踞神坛的抽象法人机构或罗马教廷官僚集团，按唯名论视野看，教会归根结底是由**一切真实持守正信的个别基督徒**所组成的共同体。因此，不仅教宗个人可能堕入顽固异端，连由主教们组成的**大公会议**（General Council）在历史上也曾犯错并无绝对无误保障；若教宗公然违背圣经明文与普世公认信条，任何有能力的基督徒——包括世俗君主、学者乃至普通信徒——皆有权也有义务公开揭露、抵制并经由合适程序予以罢黜，甚至在极端危机下，正统信仰哪怕仅靠一位普通女性（如昔日十字架下的圣母）或一名受洗婴孩也能得以延续。",
+          "editorialPassage": true,
+          "reference": "https://www.ockhamdialogus.net/",
+          "readingNote": {
+            "title": "精读要点：当唯名论遭遇教会法——“教会无非是个别信徒之和”的激进宪政后果",
+            "summary": "奥卡姆打破了“教宗—大公会议”垄断真理解释权的制度神话，把信仰护卫权分散回具备良知与理性判断的全体信徒共同体，直通后世公会议运动与宗教改革。",
+            "location": "1 Dialogus, Book 5, cc. 1–35（谁可能犯错）；Book 6, cc. 1–100（罢黜异端教宗的程序）",
+            "closeReading": "细读第 1 部卷五至卷六可见奥卡姆早期逻辑思想与晚期政治思想的隐秘血脉：1）**反集体实体化**：教廷法学家将教会与教宗职权神圣化为凌驾于个别成员之上的神秘整体，奥卡姆却坚持集体只是由真实个体构成的集合，故无所谓独立于具体信徒之外永不犯错的官僚机关；2）**区别于马西利乌斯与公会议至上论**：奥卡姆既反对教宗绝对专制，也没有像某些激进公会议派那样把“绝对无误”简单从教宗手里转交给大公会议——他清醒地看到任何人类代表机构都可能被收买或误导，因而把最终护栏置于圣经、普世共识与危机时刻个体挺身而出的**合法反抗权**；3）**历史回响**：马丁·路德年轻时深受奥卡姆派熏陶，并在莱比锡辩论中公开质疑教宗与大公会议皆可出错，其思想脉络正可上溯至此。",
+            "sources": [
+              {
+                "label": "British Academy · Ockham's Dialogus",
+                "url": "https://www.ockhamdialogus.net/"
+              },
+              {
+                "label": "SEP · Medieval Political Philosophy §5",
+                "url": "https://plato.stanford.edu/entries/medieval-political/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ockham:work:dialogus:sec:imperial-independence",
+          "kind": "chapter",
+          "name": "第 3 部第 1–2 篇·世俗皇权独立、限权牧职与被治者同意",
+          "title": "《对话录》第 3 部第 1–2 篇·世俗皇权独立、限权牧职与被治者同意",
+          "location": "3.1 Dialogus, Book 1；3.2 Dialogus, Books 1–2（英国学术院评注版）",
+          "text": "针对教廷坚称“世俗皇权系由教宗代理基督授予、教宗在属灵与世俗两界皆握有绝对全权（plenitudo potestatis）”的教皇至上论，奥卡姆在第 3 部展开有力反驳。他强调，基督福音本质上是**“自由之律法”**而非奴役之轭：教宗职权仅限于关乎灵魂得救的属灵牧养与教导，绝无权随意剥夺信徒或世俗君主固有的财产与自由权利，否则基督徒反而比旧约奴仆活得更加卑屈。相应地，罗马帝国的合法世俗统治权在基督降生之前即已存在（基督本人亦曾顺服凯撒缴税），其正当性并非来自教宗加冕授权，而是直接源自**自然法、历史演进与人民的自由同意**（consensus populi）；即便在极端紧急状态下教宗或皇帝可以临时介入对方辖区以救危局，那也纯属例外的紧急衡平（casualiter），而非日常常态管辖权。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/ockham/",
+          "readingNote": {
+            "title": "精读要点：从“福音是自由之律法”到世俗国家自主性——中世纪政教二元论的宪政转化",
+            "summary": "奥卡姆既不鼓吹君主神权专制，也不屈从教皇神权专制，而是以“服务共同善”和“不侵害既有权利”同时为教会与世俗皇权划出宪法边界。",
+            "location": "3.1 Dialogus, Book 1, cc. 1–17（教会最佳政体与福音自由）；3.2 Dialogus, Book 1, cc. 18–27（皇权起源与人民同意）",
+            "closeReading": "精读第 3 部前两篇须避免把奥卡姆简单归为“皇帝御用文人”：1）**对皇权同样设限**：在 3.2 Dial. 中，皇帝的权力虽不来自教宗，却绝不是无限专断的——君主之设只为维护共同善（bonum commune）、惩恶扬善，一旦皇帝践踏自然法与臣民既有权利，共同体便有权纠偏甚至废黜；2）**“常态（regulariter）”与“偶发紧急（casualiter）”的精妙区分**：奥卡姆极具政治现实感，承认常规分权体制面对突发崩溃时不能坐视不管（例如无世俗执法者时教会可临时维持秩序，教廷陷于异端瘫痪时皇帝可协助召集公会议），但坚决防止把危机时的例外干预偷换成常态的“绝对全权”——这一思维方式极具现代紧急状态法与分权制衡精神。",
+            "sources": [
+              {
+                "label": "SEP · William of Ockham §7",
+                "url": "https://plato.stanford.edu/entries/ockham/"
+              },
+              {
+                "label": "British Academy · Ockham's Dialogus",
+                "url": "https://www.ockhamdialogus.net/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ockham:work:dialogus:sec:natural-rights-equity",
+          "kind": "chapter",
+          "name": "第 3 部第 2 篇卷三第 6 章·三重自然法、私有产权与政治衡平",
+          "title": "《对话录》第 3 部第 2 篇卷三第 6 章·三重自然法、私有产权与政治衡平",
+          "location": "3.2 Dialogus, Book 3, Ch. 6（英国学术院评注版；参《九十日作》与《暴政简论》III.7–14）",
+          "text": "在追问罗马人民究竟凭何种法律拥有选举教宗与立君之权时，奥卡姆借“老师”之口提出流芳后世的**三重自然法**（ius naturale）分类：第一重是符合永不谬误之自然理性的**绝对不可变自然法**（如不可偷盗、不可说谎），任何世俗或教会权威皆无权豁免；第二重是原初无罪状态下的**自然衡平法**，在此状态下一切大地资源归人类共有、无人奴役他人，直至人类堕落之后方因现实需要而容许划分私有财产与设立统治权；第三重则是**预设条件的推论自然法**（ex suppositione），即在预设了既定历史制度或紧急情境的前提下（如既已存在私有产权或暴政威胁），由自然理性必然推得的权利与义务（如归还寄存物、暴力自卫与建立合宜政体）。正是在此框架下，奥卡姆把罗马法的客观“法（ius）”推进为个体所享有的**合法权能（potestas licita）**，奠定了近代主观自然权利理论的基石。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/medieval-political/",
+          "readingNote": {
+            "title": "精读要点：从客观自然秩序到个体“合法权能”——奥卡姆在近代人权谱系中的关键枢纽",
+            "summary": "三重自然法巧妙解释了为何原初“万物共有、人人自由”的自然法竟然能合法地生出私有制、国家与契约政府，又为穷人在极端危难中保留了不可剥夺的生存使用权。",
+            "location": "3.2 Dialogus, Book 3, Ch. 6（三重自然法）；参《九十日作》（Opus nonaginta dierum）cc. 2, 61–65",
+            "closeReading": "细读卷三第 6 章（并结合奥卡姆在《九十日作》中对“事实使用”与“使用权”的辨析）可见其对近代政治哲学的深远馈赠：1）**解释社会制度的历史弹性**：第二重自然法守住了“原初自由与共有”的批判准绳，第三重“条件自然法”则说明，人类堕落后借共同同意创设的产权与政府既非神圣不可更改的永恒实体，也非毫无理性约束的强盗分赃，只要服务于共同善便具备自然法效力，但一旦情境剧变仍受第二重自然衡平制约；2）**主观权利的诞生**：在反驳若望二十二世“吃面包必然拥有面包所有权”的论战中，奥卡姆界定“自然使用权（ius utendi naturale）”是人凭自然所享有的**合法行使某行动的权能（potestas licita）**——它属于个体主体本身，即便放弃了可诉讼的民事所有权（dominium），人在危急饥馑中依自然法仍保有维持生命的不可让渡使用权，由此成为格劳秀斯与洛克自然权利论的重要先声。",
+            "sources": [
+              {
+                "label": "British Academy · Ockham's Dialogus",
+                "url": "https://www.ockhamdialogus.net/"
+              },
+              {
+                "label": "SEP · Medieval Political Philosophy §4–5",
+                "url": "https://plato.stanford.edu/entries/medieval-political/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ockham:work:octo-quaestiones",
+      "title": "论教宗权力的八个问题",
+      "aliases": [
+        "Octo quaestiones de potestate papae",
+        "八问"
+      ],
+      "year": "约1340–1341",
       "maturity": "guided",
-      "description": "涵盖直观与抽象认识区分、自然因果偶然性及意志自由等关键论题的晚期经院名著。",
-      "readingNote": null,
+      "description": "奥卡姆慕尼黑时期应皇帝路易四世阵营所托撰写的八篇政教法权专题论辩，结构较《对话录》更为紧凑明晰。全书逐一剖析精神权力与世俗权力可否归于同一人、世俗皇权是否源于教宗、何为最佳政体（比较绝对王权与受法律制约的温和王权）以及德意志选帝侯选举即具合法皇权等核心宪政问题。",
+      "edition": "Opera Politica I（H. S. Offler 校勘，Manchester UP 1974 修订版）；英译选本见 A. S. McGrade & John Kilcullen《A Letter to the Friars Minor and Other Writings》（Cambridge UP 1995）",
+      "source": "https://plato.stanford.edu/entries/ockham/",
+      "catalog": "https://plato.stanford.edu/entries/medieval-political/",
+      "readingNote": {
+        "title": "导读提示：第 1 问与第 3 问——理解奥卡姆“温和限权政体”与政教分立最凝练的入门窗口",
+        "summary": "相较于百万言级别的《对话录》，《八问》以高度浓缩的经院问答体例正面回应了 14 世纪帝国与教廷争锋的全部法权焦灼点。",
+        "location": "Octo quaestiones de potestate papae, qq. 1–8（OPol I:13–217；尤见 q. 1 & q. 3）",
+        "closeReading": "全书八问中，**第 1 问**正面论证精神最高权力与世俗最高权力在常态下绝不应合并于一人之手（以免世俗政务腐化属灵牧职或神权吞噬公民自由）；**第 2 问**与**第 8 问**着力证明皇帝之权来自选帝侯代表人民的选举与上帝的普遍眷顾，绝无须等待教宗加冕批准方具法律效力；**第 3 问**借评注亚里士多德《政治学》系统权衡不同王权形态，清晰显露奥卡姆更推崇“受自然法、成文法与臣民权利制约”而非不受约束的专制主权。全书虽同样采取“列举各方观点”的谨慎体例，但立场脉络远比《对话录》集中，极适合与《对话录》互参。",
+        "sources": [
+          {
+            "label": "SEP · William of Ockham §7",
+            "url": "https://plato.stanford.edu/entries/ockham/"
+          },
+          {
+            "label": "SEP · Medieval Political Philosophy",
+            "url": "https://plato.stanford.edu/entries/medieval-political/"
+          }
+        ]
+      },
       "sections": []
     }
   ]

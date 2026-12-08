@@ -4,53 +4,381 @@
   "shortName": "塞克斯都·恩披里柯",
   "latin": "Sextus Empiricus",
   "aliases": [
-    "塞克斯都"
+    "塞克斯都",
+    "塞克斯图斯·恩披里柯"
   ],
   "born": 160,
   "died": 210,
   "dates": "约160–约210",
   "era": "ancient",
   "domain": "epistemology",
-  "maturity": "catalog",
-  "summary": "古代皮浪主义怀疑论最完整的保存者与系统阐述者。他通过“十论式”与“阿格里帕五论式”瓦解一切独断论知识宣称，其著作在 16 世纪译成拉丁文后直接引爆蒙田、笛卡尔与休谟的近代认识论危机。",
+  "maturity": "deep",
+  "summary": "古代皮浪主义怀疑论最系统、最完整的保存者与阐释者，身兼经验派医师与哲学家。他在《皮浪主义纲要》与《反学者》中全面梳理并重构了以“等力对立（isostheneia）→ 悬搁判断（epochē）→ 不动心（ataraxia）”为节律的怀疑实践，借埃奈西德穆十论式与阿格里帕五论式逐一瓦解斯多葛派、伊壁鸠鲁派与亚里士多德派对真理标准、指示记号、因果与自然善恶的独断宣称；16 世纪拉丁译本的刊行更直接引爆了蒙田、笛卡尔、培尔与休谟的近代欧洲“皮浪主义危机”。",
+  "scopeNote": "塞克斯都生平细节留存甚少，活跃于公元 2 世纪末至 3 世纪初，绰号“恩披里柯”（Empiricus，意为“经验派”）表明其归属古代医学的经验学派（或一度亲近方法学派），并很可能在雅典、亚历山大里亚或罗马执教行医。其现存希腊文著作全部围绕皮浪主义怀疑论展开，主要包括两大部分：一是三卷本简明体系总纲《皮浪主义纲要》（Pyrrhoniae Hypotyposes，简称 PH）；二是传统合编为十一卷的巨著《反学者》（Adversus Mathematicos，简称 M），学界已考定它实由两部独立著作拼接而成——前六卷（M I–VI，《反诸学科教授》）针对语法、修辞、几何、算术、占星与音乐六门专门技艺，后五卷（M VII–XI，《反独断论者》）则对应并大幅扩写 PH 卷二至三，分攻逻辑学、自然学与伦理学。1562 年亨利·埃蒂安首次出版 PH 拉丁译本、1569 年让蒂安·埃尔韦出版 M 拉丁译本后，塞克斯都成为塑造近代早期认识论革命的关键催化剂。",
   "source": "https://plato.stanford.edu/entries/sextus-empiricus/",
+  "additionalSources": [
+    {
+      "label": "SEP · Ancient Skepticism",
+      "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+    },
+    {
+      "label": "SEP · Skepticism",
+      "url": "https://plato.stanford.edu/entries/skepticism/"
+    },
+    {
+      "label": "SEP · Pyrrho",
+      "url": "https://plato.stanford.edu/entries/pyrrho/"
+    },
+    {
+      "label": "IEP · Ancient Greek Skepticism",
+      "url": "https://iep.utm.edu/ancient-greek-skepticism/"
+    }
+  ],
+  "corpus": {
+    "note": "希腊文标准校本为 Hermann Mutschmann 与 Jürgen Mau 编订的 Teubner 全集三卷本（含索引卷，1912–1961）；双语通行 R. G. Bury 洛布古典丛书四卷本（Harvard UP 1933–1949：卷一 PH、卷二 M VII–VIII、卷三 M IX–X 与 XI、卷四 M I–VI）。现代英语学术界以 Julia Annas 与 Jonathan Barnes 译注本 Outlines of Scepticism（Cambridge UP 1994/2000）以及 Richard Bett 译注的 Against the Ethicists / Against the Logicians / Against the Physicists / Against Those in the Disciplines（Oxford / Cambridge UP）为标准；中文有包利民等《皮浪学说纲要》译本。",
+    "references": [
+      {
+        "label": "SEP · Sextus Empiricus 主条目",
+        "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+      },
+      {
+        "label": "SEP · Ancient Skepticism",
+        "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+      },
+      {
+        "label": "Wabash College · Outlines of Pyrrhonism 选译讲义 PDF",
+        "url": "https://persweb.wabash.edu/facstaff/helmang/phi109-01-1011F/phi10901handouts/sextusempiricus.pdf"
+      },
+      {
+        "label": "Project Gutenberg · Sextus Empiricus and Greek Scepticism（含 PH 卷一英译）",
+        "url": "https://www.gutenberg.org/ebooks/17556"
+      }
+    ]
+  },
   "keywords": [
-    "悬置判断",
-    "论式",
-    "不动心"
+    "等力对立",
+    "悬搁判断",
+    "不动心",
+    "十论式与阿格里帕五论式",
+    "真理标准与指示记号",
+    "四重生活准则"
+  ],
+  "featuredWorkTitles": [
+    "皮浪主义纲要",
+    "反学者"
   ],
   "themes": [
     {
       "id": "sextus:theme:epoche",
-      "title": "等价对立、悬置判断与不动心",
-      "guide": "面对任何关于事物隐秘本质的独断主张，怀疑论者总能找到同等有力的反面论证，从而自然步入悬置判断（epoche），并意外获得灵魂的宁静（ataraxia）。",
+      "title": "等力对立、悬搁判断与不动心",
+      "guide": "塞克斯都严格区分三种哲学立场：宣称已找到真理的“独断论者”、断定真理不可知的“学园派”（负独断论），以及持续探询的真正“怀疑论者”。皮浪主义者不主张任何肯定或否定教条，而是凭借将任意命题与等值反命题对置（isostheneia）的技艺进入悬搁判断（epochē），并如“影随形”般意外收获远离独断焦虑的心灵宁静（ataraxia）。",
+      "workIds": [
+        "sextus:work:outlines",
+        "sextus:work:against-mathematicians"
+      ]
+    },
+    {
+      "id": "sextus:theme:agrippa-modes",
+      "title": "埃奈西德穆十论式与阿格里帕五论式",
+      "guide": "为系统诱导悬搁判断，塞克斯都汇编了两套威力递进的论证工具箱：源于埃奈西德穆的“十论式”从动物差异、感官冲突、情境变动与风俗分歧瓦解感性显现的客观确定性；更具形式逻辑摧毁力的“阿格里帕五论式”则以分歧、相对、无穷倒退、循环论证与独断假设五环锁死一切知识辩护，铸就现代认识论“阿格里帕三难困境”的古典原型。",
       "workIds": [
         "sextus:work:outlines"
       ]
     },
     {
-      "id": "sextus:theme:agrippa-modes",
-      "title": "阿格里帕五论式与证明困境",
-      "guide": "系统总结无穷后退、循环论证与独断假设三重证明绝境，成为当代认识论“明希豪森三难困境”的古典原型。",
+      "id": "sextus:theme:criterion-sign-cause",
+      "title": "真理标准、指示记号与因果独断批判",
+      "guide": "将怀疑技艺精准射向希腊化哲学（尤其是斯多葛派与伊壁鸠鲁派）的三大核心柱石：若宣称拥有“真理标准”，如何无循环地证明该标准可靠？若主张凭可见现象推知隐秘本质的“指示记号”，记号与被指者如何同时被认识？若把“原因”与“结果”强行实体化，它们在时间上究竟先于、同时还是后于彼此？由此层层逼出悬搁判断。",
       "workIds": [
-        "sextus:work:outlines"
+        "sextus:work:outlines",
+        "sextus:work:against-mathematicians"
+      ]
+    },
+    {
+      "id": "sextus:theme:practical-life-disciplines",
+      "title": "四重生活准则与反诸学科独断论",
+      "guide": "针对独断论者“悬搁判断会导致瘫痪无法行动（apraxia 诘难）”的反复攻讦，塞克斯都以“显现（phainomena）作为实践标准”作出经典回应：怀疑论者不带独断信念地顺应自然指引、情感迫促、习俗法律与技艺传授过好日常人生；而在《反学者》中，他更将治疗性拆解推广至语法、修辞、几何、占星、音乐与伦理“生活技艺”，只批其自命洞悉隐秘本质的傲慢。",
+      "workIds": [
+        "sextus:work:outlines",
+        "sextus:work:against-mathematicians"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "sextus:theme:epoche",
+      "to": "sextus:theme:agrippa-modes",
+      "label": "方法武装",
+      "note": "怀疑论并非泛泛表态“我不确定”，而是通过十论式与阿格里帕五论式这套可重复施行的程序化论证武器，把任何具体主张推向等力对立与悬搁判断。"
+    },
+    {
+      "from": "sextus:theme:agrippa-modes",
+      "to": "sextus:theme:criterion-sign-cause",
+      "label": "精准爆破",
+      "note": "PH 卷二至三与 M VII–XI 正是把五论式中的“无穷倒退—循环—独断假设”逻辑刀锋逐一刺入真理标准、指示记号、三段论证明与自然因果的核心战场。"
+    },
+    {
+      "from": "sextus:theme:epoche",
+      "to": "sextus:theme:practical-life-disciplines",
+      "label": "生活辩护",
+      "note": "全面悬搁信念如何不致于让人寸步难行？塞克斯都借“显现”与四重日常准则证明：放弃关于事物隐秘本性的独断执念，非但无碍正常行动，反使生活更轻盈从容。"
+    },
+    {
+      "from": "sextus:theme:criterion-sign-cause",
+      "to": "sextus:theme:practical-life-disciplines",
+      "label": "治疗解脱",
+      "note": "拆解逻辑标准、因果实体与“自然之善恶”的最终用意并非卖弄破坏，而是如仁慈医师对症下药，借消除“追逐绝对善、逃避绝对恶”的狂热焦虑而抵达不动心与适度承受。"
+    }
+  ],
   "works": [
     {
       "id": "sextus:work:outlines",
       "title": "皮浪主义纲要",
       "aliases": [
-        "皮浪学说纲要"
+        "皮浪学说纲要",
+        "Pyrrhoniae Hypotyposes"
       ],
       "year": "约200",
-      "maturity": "guided",
-      "description": "三卷古代怀疑主义总览，首卷详述皮浪主义原则与诸论式，后两卷逐一拆解斯多葛与亚里士多德派的逻辑、自然学与伦理学。",
+      "maturity": "deep",
+      "description": "古代皮浪主义怀疑论最精炼、影响最深远的三卷本总纲。卷一界定怀疑论的本质、目的、四重生活准则、怀疑论短语以及十论式、五论式等核心方法；卷二与卷三则将这套方法逐项应用于哲学三大部门——逻辑学、自然学与伦理学，以精辟紧凑的攻防瓦解一切独断体系。",
+      "attribution": "约公元 200 年以希腊文撰成，简称 PH；1562 年亨利·埃蒂安（Henri Estienne）首次译为拉丁文刊行，直接震撼近代欧洲哲学界",
+      "edition": "三卷（PH I.1–241、II.1–259、III.1–281）；希腊文校本 Mutschmann–Mau（Teubner）；权威英译 Julia Annas & Jonathan Barnes（Cambridge UP 2000）及 R. G. Bury（Loeb Vol. 1）",
       "source": "https://persweb.wabash.edu/facstaff/helmang/phi109-01-1011F/phi10901handouts/sextusempiricus.pdf",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/sextus-empiricus/",
+      "readingNote": {
+        "title": "全书导读：《皮浪主义纲要》不是另一套“知识论教条”，而是一种哲学疗法",
+        "summary": "塞克斯都在卷一开篇与全书末尾都刻意采用医学隐喻：怀疑论短语犹如“连同自身一起排出体外的泻药”，用完即止，绝不固化成新的“一切皆不可知”教条。",
+        "location": "PH I.1–241, II.1–259, III.1–281（Annas & Barnes 2000: 3–216）",
+        "closeReading": "理解《皮浪主义纲要》须跳出近代笛卡尔式的“书斋怀疑实验”框架，把握三项古典特质：1）**探询（skepsis）即生活方式**：塞克斯都在 PH I.1–4 把古代哲学一分为三——独断论者（亚里士多德、伊壁鸠鲁、斯多葛）自称已找到真理，学园派（克利托马库斯、卡涅阿德斯）却独断地宣告真理不可把握，唯有皮浪派继续开放探询；2）**“画家阿佩莱斯掷海绵”寓言（PH I.28–29）**：怀疑论者最初其实和独断论者一样想靠辨明真假求得安宁，却因论据势均力敌而陷入悬搁，不料安宁竟如画家绝望掷出调色海绵反而恰好画出马口泡沫般“如影随形”降临；3）**PH III.280–281 的仁爱医师结语**：塞克斯都坦言怀疑论者之所以有时故意使用力量较弱的论证，正如同医生针对轻症病人只用温和药剂，一切论证皆为治愈人类“轻率独断”（propeteia）之病。",
+        "sources": [
+          {
+            "label": "SEP · Sextus Empiricus §§1–3",
+            "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+          },
+          {
+            "label": "Project Gutenberg · Sextus Empiricus and Greek Scepticism",
+            "url": "https://www.gutenberg.org/ebooks/17556"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "sextus:work:outlines:sec:book1-definition-ataraxia",
+          "kind": "chapter",
+          "name": "卷一第 1–34 节·怀疑论定义、等力对立、悬搁判断与四重生活准则",
+          "title": "《皮浪主义纲要》卷一第 1–34 节·怀疑论定义、等力对立、悬搁判断与四重生活准则",
+          "location": "PH I.1–34（尤见 I.8–12 定义、I.21–24 四重生活准则、I.25–30 不动心与阿佩莱斯喻）",
+          "text": "卷一开篇给出皮浪主义的经典定义：怀疑论是一种**将显现之物与思考之物以一切可能方式互相对置的能力**（dynamis antithetikē）；借由对立双方在说服力上的**等力平衡**（isostheneia），我们首先步入**悬搁判断**（epochē，既不肯定亦不否定事物隐秘本性），随后便在观念之事上自然臻于**不动心**（ataraxia），在不可避免的饥寒痛楚中则达致**适度承受**（metriopatheia，I.8–10, 25–30）。针对“若怀疑论者拒绝一切独断信念（dogma），岂不寸步难行、与草木无异？”的致命反驳，塞克斯都在 I.21–24 确立了著名的**实践四重准则**：怀疑论者虽不判断蜜糖“本性上”是否甜美，却从不推翻当下“显得甜”的被动**显现**（phainomena），并在日常生活中不带独断执念地依循四重指引——**自然的引导**（凭感官与思维之自然能力）、**情感的迫促**（饿则食、渴则饮）、**习俗与法律的传统**（以虔诚为善、不敬为恶）以及**技艺的传授**（如医生行医）。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/17556",
+          "readingNote": {
+            "title": "精读要点：当代学界热议的“乡野怀疑论 vs 都会怀疑论”——皮浪派究竟有没有日常信念？",
+            "summary": "PH I.13–24 关于“信念（dogma）的双重含义”与“不带信念地生活（adoxastōs）”引发了伯尼特、弗雷德与巴恩斯等当代古代哲学家的著名大辩论。",
+            "location": "PH I.13–15（信念之辨）、I.19–24（显现与四重生活准则）、I.28–30（阿佩莱斯掷海绵喻与适度承受）",
+            "closeReading": "精读卷一前 34 节务必厘清两大深层问题：1）**“乡村派”与“都会派”诠释之争**：塞克斯都究竟只悬搁哲学家关于“不可见隐秘实在”（如原子、虚空、自然善恶）的理论独断（都会派读法，如 Michael Frede），还是连日常关于外物真实状态的普通信念也一并悬搁、仅被动顺随感官显现（乡野派读法，如 Jonathan Barnes 与 Myles Burnyeat）？文本中 I.13 对“被迫同意显现”与“同意非显现科学命题”的微妙区分让两派各执一词；2）**与近代休谟的对照**：塞克斯都与休谟同样拒绝用理性证明日常习俗，但休谟在《人类理解研究》第 12 节批评皮浪主义会导致行动瘫痪而主张退守温和怀疑；实际上塞克斯都早在 I.23–24 就已用“自然、情感、习俗、技艺”四重准则预演了依靠日常惯习生活而非依靠形而上确证的实践智慧。",
+            "sources": [
+              {
+                "label": "SEP · Sextus Empiricus §§2–3",
+                "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+              },
+              {
+                "label": "SEP · Ancient Skepticism §4",
+                "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sextus:work:outlines:sec:book1-modes",
+          "kind": "chapter",
+          "name": "卷一第 35–186 节·埃奈西德穆十论式与阿格里帕五论式",
+          "title": "《皮浪主义纲要》卷一第 35–186 节·埃奈西德穆十论式与阿格里帕五论式",
+          "location": "PH I.35–163（十论式）、I.164–177（阿格里帕五论式）、I.178–179（两论式）",
+          "text": "为了使怀疑论者面对任何独断主张都能迅速构造出势均力敌的反面论证，塞克斯都在卷一系统保存了古代怀疑论的两套王牌论式。其一是归于埃奈西德穆的**十论式**（I.35–163），从感知主体与对象关系全面展示显现的相对性：不同动物感官构造迥异、人类个体体质与偏好各殊、同一人的视听触嗅彼此矛盾、清醒与梦境或健康与病态状态变动、距离与视角改变表象（如远方方塔显圆）、混杂环境、分量组成、普遍相对性、常见与罕见之习惯差异，乃至各民族迥异的法律、风俗与神话信仰（第十论式）。然而更具普遍逻辑杀伤力的则是晚期怀疑论者凝练的**阿格里帕五论式**（I.164–177）：先以**分歧**（diaphōria）与**相对性**（pros ti）表明某命题绝非不证自明、亟须辩护；一旦独断论者试图提供理由，立即被锁死在**无穷倒退**（每个前提又需新前提）、**循环论证**（A 证 B、B 又反过来证 A）与**任意假设**（干脆武断设定一个未经证明的起点）三重绝境之中。",
+          "editorialPassage": true,
+          "reference": "https://persweb.wabash.edu/facstaff/helmang/phi109-01-1011F/phi10901handouts/sextusempiricus.pdf",
+          "readingNote": {
+            "title": "精读要点：阿格里帕五论式如何演化为横跨两千年的认识论“明希豪森三难困境”？",
+            "summary": "若说十论式主要攻击感官直觉与文化习俗的客观性，阿格里帕五论式则直接切入“理性辩护结构本身”，成为人类认识论史上最难撼动的逻辑铁钳。",
+            "location": "PH I.36–163（十论式总纲与细目）；PH I.164–177（阿格里帕五论式：分歧、无穷倒退、相对、假设、循环）",
+            "closeReading": "精读这一经典段落需抓紧三层思想史脉络：1）**从五论式到“两论式”（I.178–179）**：塞克斯都随后还给出更极简的浓缩版——凡物要么凭自身被把握（但无休止分歧表明无物不证自明），要么凭他物被把握（立即陷入无穷倒退或循环论证）；2）**直通当代认识论三大流派**：近代以来几乎所有知识辩护理论都在回应阿格里帕三难——**基础主义**（如笛卡尔我思）试图为“假设”找到绝对自明起点，**融贯论**试图把“循环”改造成宏大信念网络，**无限主义**则硬吞“无穷倒退”——至今仍无一派能彻底封死塞克斯都的追问；3）**蒙田与黑格尔的双向挪用**：蒙田在《雷蒙·塞邦德辩护》中大段直译塞克斯都十论式（尤其是动物与风俗差异）摧毁人类傲慢；黑格尔则在 1802 年《怀疑主义与哲学的关系》中盛赞阿格里帕五论式是对知性有限思维最彻底的否定辩证法，并将之锻造成《精神现象学》“自我完成的怀疑主义”阶梯。",
+            "sources": [
+              {
+                "label": "SEP · Sextus Empiricus §4",
+                "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+              },
+              {
+                "label": "SEP · Ancient Skepticism §4.2",
+                "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sextus:work:outlines:sec:book2-logic-criterion-sign",
+          "kind": "chapter",
+          "name": "卷二·驳逻辑独断论：真理标准难题、指示记号与证明循环",
+          "title": "《皮浪主义纲要》卷二·驳逻辑独断论：真理标准难题、指示记号与证明循环",
+          "location": "PH II.14–79（真理标准）、II.97–133（记号二分与驳指示记号）、II.134–204（证明与三段论循环）",
+          "text": "卷二正式把五论式的逻辑利刃刺入独断哲学（尤其是斯多葛派）最自豪的堡垒——逻辑学与认识论。首先在**真理标准**之争中（II.18–20），塞克斯都抛出震古烁今的**标准问题**（problem of the criterion）：各派对“什么是真理标准”（感觉、理智、斯多葛“把握性印象”还是两者结合）众说纷纭；要裁决哪套标准为真，必须先有一条已被确证的标准；而要确证那条标准，又须仰赖已被确证的证明，由此在“标准需证明、证明需标准”之间陷入无解循环（diallelos）。其次在**记号论**（II.97–103）中，他作出极为精细的区分：怀疑论者乐于接受日常经验关联中的**提醒性记号**（hypomnēstikon，如见烟忆火、见疤知伤），只猛烈拆解独断论者赖以从可见表象偷渡到不可见隐秘实在（如从皮肤出汗推知“不可见微孔”、从身体运动推知“灵魂实体”）的**指示性记号**（endeiktikon）。再次在**三段论批判**（II.195–204）中，他直指亚里士多德经典三段论（“凡人皆死，苏格拉底是人，故苏格拉底必死”）实则隐藏窃取论题的循环——若不先确知苏格拉底在内的每个个体必死，如何能确立“凡人皆死”的普遍大前提？",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/sextus-empiricus/",
+          "readingNote": {
+            "title": "精读要点：“标准之轮”与三段论窃取论题——从塞克斯都直抵蒙田、密尔与当代认识论",
+            "summary": "PH 卷二短短数章几乎预演了近代全部核心认识论疑难：真理标准的循环、不可观测实体的推理合法性，以及演绎三段论是否产生新知。",
+            "location": "PH II.20（标准与证明的循环）、II.100–102（提醒性记号 vs 指示性记号）、II.195–197（驳归纳与三段论循环）",
+            "closeReading": "精读卷二可清晰识别三颗引爆近代哲学的定时炸弹：1）**“真理标准”与蒙田《塞邦德辩护》的“车轮论证”**：蒙田几乎一字不差地重述 PH II.20（要判断表象需要裁判工具，要验证工具又需要证明，要验证证明又需要工具——就此陷入打转），直接逼出笛卡尔在《第一哲学沉思集》中寻找不假外求的“我思”与上帝担保（乃至同样招致阿尔诺指责的“笛卡尔循环”）；2）**两种记号与经验医学立场**：塞克斯都承认“提醒性记号”恰反映其经验派医师身份——医师凭过往并发经验见脉象开药，无需假托解剖之外的隐秘“气质/原子微孔”形而上学；这一划界也遥遥呼应近代科学哲学对可观察规律与不可观察理论实体的争论；3）**对演绎三段论的批判（II.195–197）**：这正是 19 世纪约翰·斯图亚特·密尔在《逻辑体系》卷二第 3 章提出“一切三段论皆隐含循环（petitio principii）”的直接古典先声。",
+            "sources": [
+              {
+                "label": "SEP · Sextus Empiricus §5",
+                "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+              },
+              {
+                "label": "SEP · Ancient Skepticism §4.3",
+                "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sextus:work:outlines:sec:book3-cause-ethics",
+          "kind": "chapter",
+          "name": "卷三·驳自然学因果独断与“自然之善恶”伦理幻觉",
+          "title": "《皮浪主义纲要》卷三·驳自然学因果独断与“自然之善恶”伦理幻觉",
+          "location": "PH III.13–29（因果悖论）、III.168–238（驳自然善恶与伦理宁静）",
+          "text": "卷三把怀疑之镜转向自然学与伦理学两大核心领域。在**自然学**部分，除剖析上帝、运动、时间与生成概念的内部矛盾外，塞克斯都重点炮轰“原因”（aition）的独断概念（III.13–29）：首先，“原因”与“结果”是彼此相对的概念，无法离开结果先构想原因，亦无法离开原因先构想结果；其次，从时间关系追问，原因究竟是**先于、同时还是后于**结果存在？若原因先于结果，则在结果尚未存在时它还不是“某结果的原因”；若同时存在，则无从分辨究竟谁产生了谁；至于后于结果更属荒谬。由此他并不武断宣称“不存在因果”，而是令对立论证等力平衡、步入悬搁。在**伦理学**部分（III.168–238），他以更具人文关怀的笔触指出，世人一切焦灼、贪婪与恐惧的真正病根，恰在于深信世间存在**“本性上绝对的善”与“本性上绝对的恶”**——谁相信财富或名誉本性上是善，未得时便备受折磨，既得时又终日惶恐失去；谁看穿一切所谓善恶不过因民族、法俗与处境而异（再次征引各地迥异的葬俗与伦理规约，III.198–234），放下对绝对善恶的执着，纵使遭受肉体病痛亦不额外叠加“我正在遭受绝对之恶”的精神折磨，从而收获皮浪式的清明宁静。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/sextus-empiricus/",
+          "readingNote": {
+            "title": "精读要点：从塞克斯都因果时间悖论到“无绝对善恶信念反而减轻痛苦”的伦理治疗",
+            "summary": "PH 卷三既构成了近代因果怀疑论（尤其是休谟）的重要前史，又以最直白的方式展示了皮浪怀疑论归根结底是一门追求内心安宁的伦理治疗学。",
+            "location": "PH III.17–28（原因的相对性与时间三难）；III.179–187（自然善恶之驳与焦虑机制）；III.235–238（怀疑论者的轻盈生活）",
+            "closeReading": "精读卷三可把握两处极其深刻的对读坐标：1）**因果批判的异同（塞克斯都 vs 休谟）**：不同于休谟立足于“经验中看不见必然联系印象”的认识论/心理学质疑，塞克斯都的因果批判（III.25–28）首先抓住“原因/结果”概念的逻辑相对性与时间先后悖论，同时在 III.17 也明确列出支持因果存在的常识与医学论据以形成**等力对立**——须牢记皮浪主义绝不等于“否定因果的负独断论”；2）**为什么“没有绝对善恶观”不会让人沦为道德冷血？**：面对“若不信暴政本性上是恶，岂非会顺从暴君？”的尖锐追问，塞克斯都在 PH III.235–238 与 M XI.162–166 坦陈，怀疑论者虽不持形而上善恶教条，却依然受制于自己所属共同体的法律、教养与自然同情习惯，面对暴君逼迫时自会依循既有品性抉择，甚至因免于“受苦即绝对灾祸”的过度恐慌而表现得比满口崇高教条的独断论者更加镇定。",
+            "sources": [
+              {
+                "label": "SEP · Sextus Empiricus §§5–6",
+                "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+              },
+              {
+                "label": "IEP · Ancient Greek Skepticism",
+                "url": "https://iep.utm.edu/ancient-greek-skepticism/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sextus:work:against-mathematicians",
+      "title": "反学者",
+      "aliases": [
+        "Adversus Mathematicos",
+        "反教授",
+        "反独断论者"
+      ],
+      "year": "约200",
+      "maturity": "deep",
+      "description": "传统合编为十一卷的塞克斯都大型论辩总集，现代文献学已明辨其包含两部相对独立的作品：前六卷（M I–VI《反诸学科教授》）针对语法、修辞、几何、算术、占星与音乐六门专门学科的理论自负；后五卷（M VII–XI《反独断论者》）则以远超《皮浪主义纲要》的篇幅与一手引文深度，逐一围剿逻辑学家、自然学家与伦理学家，为后世保存了大量珍贵的前苏格拉底与希腊化哲学残篇。",
+      "attribution": "传统拉丁题名 Adversus Mathematicos（简称 M）合收十一卷：实为 M I–VI（《反诸学科教授》）与 M VII–XI（《反独断论者》，一般导论卷已佚）两部作品之合编",
+      "edition": "十一卷（M I–VI 与 M VII–XI）；希腊文校本 Mutschmann–Mau（Teubner）；双语通行 R. G. Bury（Loeb Vols. 2–4）；现代权威学术英译 Richard Bett（Cambridge / Oxford UP 系列四卷）",
+      "source": "https://plato.stanford.edu/entries/sextus-empiricus/",
+      "catalog": "https://plato.stanford.edu/entries/skepticism-ancient/",
+      "readingNote": {
+        "title": "全书导读：不只是“纲要的扩写”——为什么《反学者》是研究希腊化哲学不可或缺的宝库？",
+        "summary": "《反学者》不仅保存了比 PH 更详尽严密的论证交锋，更因其翔实引述斯多葛、伊壁鸠鲁与新学园派原话而成为重建失传希腊化哲学的头号史料库。",
+        "location": "Adversus Mathematicos I–VI（反六艺）& VII–XI（反逻辑、自然与伦理独断论者）",
+        "closeReading": "阅读《反学者》须先厘清其文献结构与学术价值：1）**两部分的不同标靶**：M I–VI（《反诸学科教授》）并不反对实用的识字、算账或演奏，而是精准拆穿“语法学、几何学、占星术、乐理学”自诩拥有严密普遍理论原理的学科傲慢（例如 M I 区分有用的识字技艺 grammatistikē 与虚妄的理论语法学 grammatikē）；M VII–XI 则对应并大幅拓展了 PH 卷二至三，其中 M VII–VIII（《反逻辑学家》）几乎完整呈现了斯多葛派克律西波斯与学园派卡涅阿德斯之间关于“把握性印象”的巅峰攻防；2）**晚年微妙张力**：学界（如 Richard Bett）注意到 M XI（《反伦理学家》）部分段落似乎显露接近早期皮浪主义“直言并无本性之善恶”的较强表述，与 PH III 更严格的悬搁姿态形成饶有趣味的文献分层对照。",
+        "sources": [
+          {
+            "label": "SEP · Sextus Empiricus §§1, 5–7",
+            "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+          },
+          {
+            "label": "SEP · Ancient Skepticism",
+            "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "sextus:work:against-mathematicians:sec:m1-6-professors",
+          "kind": "chapter",
+          "name": "卷一至六（M I–VI）·《反诸学科教授》：六艺理论根基的逐一拆解",
+          "title": "《反学者》卷一至六（M I–VI）·《反诸学科教授》：六艺理论根基的逐一拆解",
+          "location": "M I（反语法）、M II（反修辞）、M III（反几何）、M IV（反算术）、M V（反占星）、M VI（反音乐）",
+          "text": "在独立成篇的《反诸学科教授》（M I–VI）中，塞克斯都把怀疑技艺从抽象哲学殿堂带入古希腊罗马通识教育（enkyklios paideia）的六大专门领域：**语法、修辞、几何、算术、占星与音乐**。他明确表态，自己绝非像伊壁鸠鲁派那样出于轻视文化而全面排斥技艺，也绝不反对生活中切合实用的读写计算（M I.49–54）；他真正瞄准的是各类“教授”自命掌握了普遍客观法则与不可动摇第一原理的独断企图。例如，在**《反语法学家》**（M I）中，他力证语言规范纯属民众共同习惯（synētheia）而非什么自然必然“类比法则”；在**《反几何学家》**（M III）中，他以严厉的认识论锋芒质疑“无部分之点”“无宽度之线”既无法凭感官经验感知，也无法凭无矛盾假设确立（M III.1–64）；在**《反占星学家》**（M V）中，他则以精准的天文观测误差、双胞胎同生异命与战死沙场者生辰各异等经验反例，干脆利落地粉碎了星辰宿命决定论。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/sextus-empiricus/",
+          "readingNote": {
+            "title": "精读要点：从“反对理论语法”到“质疑几何点线公设”——塞克斯都的实用主义底色",
+            "summary": "M I–VI 揭示了皮浪主义绝非反智虚无，而是极具分辨力地划开了“服务生活的经验技艺”与“假借科学之名的形而上虚构”。",
+            "location": "M I.49–54, 176–240（实用识字 vs 理论语法、语言惯习论）；M III.1–64（驳几何假设法与点线定义）；M V.65–106（驳占星宿命）",
+            "closeReading": "细读 M I–VI 可捕捉两处常被哲学史忽略的惊人洞见：1）**对几何学“假设法”的早熟批判（M III.1–17）**：面对几何学家辩称“点、线、面只是作为起点‘假设’下来的”，塞克斯都祭出阿格里帕“假设论式”犀利反驳——若未加证明的假设就能充当真理基石，那对手只需提出完全相反的假设便拥有同等效力，且“假设一件事物为真”丝毫不能使实际上不存在的东西变成真的（这遥遥呼应了近代经验论者如贝克莱、休谟对无限可分几何抽象的怀疑）；2）**语言作为生活惯习（M I.176–240）**：塞克斯都反对亚历山大里亚语法学家用呆板“规则”凌驾于活生生的日常说话习惯之上，主张衡量词句妥当与否的唯一准绳是日常沟通的共同习俗——这一观念在二十世纪晚期维特根斯坦的日常语言转向中获得了跨越千年的回响。",
+            "sources": [
+              {
+                "label": "SEP · Sextus Empiricus §7",
+                "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+              },
+              {
+                "label": "SEP · Ancient Skepticism",
+                "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sextus:work:against-mathematicians:sec:m7-8-logicians",
+          "kind": "chapter",
+          "name": "卷七至八（M VII–VIII）·《反逻辑学家》：真理标准、把握性印象与证明攻防",
+          "title": "《反学者》卷七至八（M VII–VIII）·《反逻辑学家》：真理标准、把握性印象与证明攻防",
+          "location": "M VII（《反逻辑学家》卷一：真理标准，§§27–446）& M VIII（卷二：真、记号与证明，§§1–481）",
+          "text": "《反逻辑学家》两卷是古代认识论论辩的最高峰。在 **M VII** 中，塞克斯都先以详尽的哲学史笔法梳理从前苏格拉底（色诺芬尼、赫拉克利特、巴门尼德、普罗泰戈拉、德谟克利特）直到柏拉图、亚里士多德、伊壁鸠鲁与斯多葛派关于**真理标准**的百年纷争（M VII.46–260），再集中全力迎战斯多葛派最精锐的知识论基石——**把握性印象**（katalēptikē phantasia，即“源自实在对象、精确摹写对象、且绝不可能源自非实在对象的清晰印象”，M VII.247–252, 401–435）。塞克斯都征引并深化新学园派卡涅阿德斯的经典反例（狂人赫拉克勒斯误杀妻儿、梦境逼真、双胞胎与两枚完全相同的鸡蛋），证明**不存在任何内在特征能绝对区分真印象与极度逼真的假印象**。**M VIII** 继而向“真/真理”、指示记号与演绎证明发起总攻，并在著名结尾以**“攀登后踢翻梯子”**与**“连自身一同排出的泻药”**两个经典比喻回应“若你证明了不存在证明，岂非自相矛盾？”的逻辑反噬（M VIII.479–481）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/sextus-empiricus/",
+          "readingNote": {
+            "title": "精读要点：从“踢翻梯子”到笛卡尔梦境论证——M VII–VIII 在哲学史上的绵长回响",
+            "summary": "维特根斯坦《逻辑哲学论》6.54 著名的“爬上梯子后扔掉梯子”隐喻，其最早的古典源头正是塞克斯都《反逻辑学家》M VIII.481！",
+            "location": "M VII.247–260, 401–435（斯多葛把握性印象与不可分辨假象）；M VIII.463–481（反驳“自相矛盾”指控与梯子/泻药喻）",
+            "closeReading": "精读 M VII–VIII 务必留意两处闪耀哲学史的经典节点：1）**对“把握性印象”的不可分辨性攻击（M VII.402–410）**：斯多葛派试图以某种“自带不可错印记的清晰表象”封死怀疑论，但塞克斯都指出，梦者与发狂者在当下感到的清晰与确信程度丝毫不亚于清醒者，而且连后来斯多葛派自己也不得不给定义加上“除非存在障碍”的妥协补丁——这场关于“主观明晰能否担保客观实在”的辩论，直接铸就了笛卡尔《第一沉思》的疯癫与梦境怀疑；2）**“自我取消”（peritropē）与梯子隐喻（M VIII.480–481）**：当独断论者得意洋洋地反唇相讥“既然你论证‘不存在证明’，你的论证本身若是证明便自打耳光”，塞克斯都从容应答：反证明论证就像烧尽木柴后连自身也一同熄灭的火焰、或人攀上高处后一脚踢翻的梯子——它无需作为永恒教条存留，只要把独断论的“证明”一同拉下神坛即告功德圆满。",
+            "sources": [
+              {
+                "label": "SEP · Sextus Empiricus §5",
+                "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+              },
+              {
+                "label": "SEP · Ancient Skepticism §3–4",
+                "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sextus:work:against-mathematicians:sec:m9-11-physicists-ethicists",
+          "kind": "chapter",
+          "name": "卷九至十一（M IX–XI）·《反自然学家与反伦理学家》：神性、因果与“生活技艺”之幻",
+          "title": "《反学者》卷九至十一（M IX–XI）·《反自然学家与反伦理学家》：神性、因果与“生活技艺”之幻",
+          "location": "M IX–X（《反自然学家》：神、因果、物体、空间、运动与时间）& M XI（《反伦理学家》：善恶与生活技艺，§§1–257）",
+          "text": "《反自然学家》（M IX–X）详尽检讨古代神学与物理学根基：在关于**神是否存在**的著名长篇论辩（M IX.13–194）中，塞克斯都一边忠实记录斯多葛派宇宙设计论与普遍共识论，一边完整保存卡涅阿德斯的连锁推论（sorites）反驳与恶之难题（若神既全能又全善，为何世间充满恶？），使双方旗鼓相当，同时申明怀疑论者在日常礼仪中顺应传统敬神，唯悬搁关于神圣本质的独断断言；继而逐一拆解能动因果、物体接触、空间、运动与时间（保存了大量芝诺悖论与第奥多鲁斯·克罗努斯的论证）。压轴的**《反伦理学家》（M XI）**则以雷霆万钧之势反击一切声称能教导“幸福生活技艺”（technē peri ton bion，尤指斯多葛与伊壁鸠鲁学派）的独断哲学：若某物在本性上是绝对的善或恶，就应当像火对一切人皆热、雪对一切人皆冷一样对全人类产生一致效应（M XI.68–78）；既然世人对善恶聚讼纷纭，任何标榜传授“人生必胜法门”的独断伦理学非但不能带来安宁，反而凭借无尽欲望与恐惧不断制造新的痛苦。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/sextus-empiricus/",
+          "readingNote": {
+            "title": "精读要点：从卡涅阿德斯神学悖论到 M XI 对“人生教条学派”的彻底解毒",
+            "summary": "M IX 保存的古代无神论与设计论交锋成为休谟《自然宗教对话录》的重要灵感来源，而 M XI 则把怀疑论的实践旨归推至最锋利的境界。",
+            "location": "M IX.49–194（论神与卡涅阿德斯反驳）；M XI.68–78（火热雪冷类比驳自然善恶）、M XI.110–167（焦虑诊断与暴君难题）、M XI.168–257（驳“生活技艺”）",
+            "closeReading": "精读 M IX–XI 可重点体会两项珍贵遗产：1）**火热雪冷类比（M XI.69–71）**：塞克斯都区分“客观自然性质”与“主观相对评价”——火烧灼一切可燃物、雪令一切正常感官觉冷，而所谓财富、荣耀、快乐乃至哲学家标榜的某项德性却令此人狂喜、令彼人厌恶，由此动摇了客观固有价值的独断基石；2）**M XI 的独特文献面貌**：相较于 PH III 严格坚持“对于是否存在自然善恶，怀疑论者悬搁判断”，M XI 中段（如 XI.118, 140）屡次显得像在直接主张“没有什么东西在本性上是善或恶”——现代研究者（如 Richard Bett）据此推测 M XI 保留了较早阶段（接近皮浪与埃奈西德穆）的强版本怀疑论素材，这也使并置精读 PH III 与 M XI 成为洞察古代皮浪主义内部演变的绝佳窗口。",
+            "sources": [
+              {
+                "label": "SEP · Sextus Empiricus §6",
+                "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+              },
+              {
+                "label": "SEP · Ancient Skepticism §4.4",
+                "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

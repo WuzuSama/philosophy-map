@@ -4,61 +4,459 @@
   "shortName": "安萨里",
   "latin": "Al-Ghazali",
   "aliases": [
-    "加扎利"
+    "加扎利",
+    "伊斯兰的明证",
+    "阿布·哈米德·安萨里"
   ],
   "born": 1058,
   "died": 1111,
   "dates": "1058–1111",
   "era": "medieval",
   "domain": "religion",
-  "maturity": "catalog",
-  "summary": "伊斯兰凯拉姆神学与苏菲神秘主义的巅峰思想家。他在《哲学家的矛盾》中运用极其严密的哲学逻辑反击伊本·西那等人，并率先提出“火与棉花接触未必包含逻辑必然因果关系”的著名论证，提前数百年呼应休谟因果怀疑。",
+  "maturity": "deep",
+  "summary": "古典伊斯兰艾什尔里派凯拉姆神学、法理学与苏菲神秘主义的巅峰人物（尊号“伊斯兰的明证” Ḥujjat al-Islām）。安萨里并非反理性的保守狂热者，而是彻底吃透亚里士多德逻辑与伊本·西那哲学后，在《哲学家的矛盾》中以子之矛攻子之盾，逐一瓦解世界永恒论、神不知个别事物与自然必然因果论，率先以“火接触棉花未必必然燃烧”预演近代因果怀疑论；经历巴格达任教巅峰的彻底怀疑危机后，他在《迷误的拯救》与《宗教科学的复兴》中借苏菲直觉“品尝”重铸信仰与理性的平衡。",
+  "scopeNote": "安萨里生于波斯呼罗珊图斯，师从大儒朱韦尼，三十三岁即获塞尔柱权相尼扎姆·穆勒克延聘出任巴格达尼扎米耶学院首席教授。1094–1095 年间，他先后写成客观复述哲学家立场的《哲学家的意图》（Maqāṣid al-Falāsifa）与凌厉反击的《哲学家的矛盾》（Tahāfut al-Falāsifa）；1095 年底因剧烈灵性与认识危机突发失语，毅然辞去最高教席离京隐修十年，于大马士革、耶路撒冷与故乡写成四十卷本《宗教科学的复兴》（Iḥyāʾ ʿUlūm al-Dīn），晚年应邀复出内沙布尔并写成精神自传《迷误的拯救》（al-Munqidh min al-Ḍalāl）。需注意：拉丁中世纪因只译了缺失序言的《哲学家的意图》，曾数百年将“Algazel”误读为阿维森纳的追随者。",
   "source": "https://plato.stanford.edu/entries/al-ghazali/",
+  "additionalSources": [
+    {
+      "label": "SEP · Causation in Arabic and Islamic Thought",
+      "url": "https://plato.stanford.edu/entries/arabic-islamic-causation/"
+    },
+    {
+      "label": "SEP · Occasionalism",
+      "url": "https://plato.stanford.edu/entries/occasionalism/"
+    },
+    {
+      "label": "IEP · Al-Ghazali",
+      "url": "https://iep.utm.edu/al-ghazali/"
+    },
+    {
+      "label": "SEP · Arabic and Islamic Philosophy of Religion",
+      "url": "https://plato.stanford.edu/entries/arabic-islamic-religion/"
+    }
+  ],
+  "corpus": {
+    "note": "安萨里一生著述七十余部，跨足法学原理、亚里士多德逻辑教材（《知识的标准》Miʿyār al-ʿIlm）、凯拉姆神学（《信仰中道》）、哲学批判与苏菲灵修。《哲学家的矛盾》权威校勘与英译通行 Michael E. Marmura 阿英对照本《The Incoherence of the Philosophers》（BYU Press 2000 修订版）；《迷误的拯救》通行 Richard J. McCarthy 英译评注本《Freedom and Fulfillment》（1980 / 2000）与 W. Montgomery Watt 译本；《宗教科学的复兴》四十卷现由剑桥 Islamic Texts Society 陆续出齐分卷精译。国际学术在线文献库见 ghazali.org；中文学术研究与节译可参王俊荣、张志林、马明良等学者论著。",
+    "references": [
+      {
+        "label": "SEP · al-Ghazali 主条目",
+        "url": "https://plato.stanford.edu/entries/al-ghazali/"
+      },
+      {
+        "label": "Al-Ghazali's Website (ghazali.org 学术文献库)",
+        "url": "https://www.ghazali.org/"
+      },
+      {
+        "label": "ghazali.org · Tahafut al-Falasifa 专题页",
+        "url": "https://www.ghazali.org/books/tf/index.htm"
+      },
+      {
+        "label": "ghazali.org · Sufism & Ethics Oeuvre 目录",
+        "url": "https://www.ghazali.org/site/oeuvre-s.htm"
+      }
+    ]
+  },
   "keywords": [
     "因果必然性批判",
+    "火与棉花论证",
+    "偶因论与神圣习惯",
+    "世界前永恒批判",
+    "怀疑危机与神赐之光",
+    "四类求真者",
+    "苏菲品尝"
+  ],
+  "featuredWorkTitles": [
     "哲学家的矛盾",
-    "苏菲直觉"
+    "迷误的拯救",
+    "哲学家的意图",
+    "宗教科学的复兴"
   ],
   "themes": [
     {
       "id": "ghazali:theme:causality-critique",
-      "title": "自然因果必然性批判",
-      "guide": "我们观察到的只是“火接触棉花”与“棉花燃烧”相继发生，而非火自身必然引起燃烧；真正起决定作用的是上帝的持续创生意志（偶因论）。",
+      "title": "自然因果必然性批判与偶因论之辩",
+      "guide": "在《哲学家的矛盾》第 17 题直击亚里士多德—伊本·西那派的自然必然因果律，以“火接触棉花”论证自然因与果之间并不存在逻辑必然联结，人们所见只是上帝按其“习惯”（ʿāda）持续安排的恒常伴随；既捍卫了神圣自由与先知奇迹的逻辑可能，又保留审慎的次级因果备选说明，引发阿威罗伊反攻并遥呼休谟。",
       "workIds": [
         "ghazali:work:incoherence"
       ]
     },
     {
       "id": "ghazali:theme:limits-of-philosophy",
-      "title": "哲学理性的界限与精神确证",
-      "guide": "批判哲学家在世界永恒、神知个别事物等问题上的独断越界，并在精神危机后转向苏菲直接体验寻求不可动摇的真理确信。",
+      "title": "哲学理性越界批判与三项异端判准",
+      "guide": "秉持“先忠实复述再从内部拆解”的严密学风，一方面大力肯定数学与三段论逻辑的中立工具价值并将其引入正统伊斯兰教法与神学，另一方面在《哲学家的矛盾》中逐项证明法拉比与伊本·西那的二十项形而上学命题均未达到其自诩的严格证明标准，尤其就世界永恒、上帝不知个别事物与否认肉身复活三项定性为背离启示核心。",
       "workIds": [
         "ghazali:work:incoherence",
+        "ghazali:work:deliverance",
+        "ghazali:work:intentions"
+      ]
+    },
+    {
+      "id": "ghazali:theme:skepticism-sufi-certainty",
+      "title": "怀疑危机、四类求真者与苏菲“品尝”",
+      "guide": "在精神自传《迷误的拯救》中痛陈自己于事业顶峰遭遇的彻底怀疑危机——从动摇感官错觉一路怀疑至必然理性公理，最终凭非逻辑推演所得的“神赐之光”重获立足点；继而逐一权衡凯拉姆神学家、哲学家、伊斯玛仪派“权威教导派”与苏菲四路求真之道，断定唯有苏菲的直接灵性体验（“品尝” dhawq）方能通达超越言辞辩论的确信。",
+      "workIds": [
+        "ghazali:work:deliverance"
+      ]
+    },
+    {
+      "id": "ghazali:theme:revival-ethics",
+      "title": "宗教科学复兴、心性炼净与独一托靠",
+      "guide": "痛感沦为官禄争逐工具的僵化经院教法与口舌神学已失去灵魂生命力，遂于十年隐修间写成《宗教科学的复兴》四十卷，把苏菲内观修持、美德伦理与“独一与托靠”神学重新安放于逊尼正统律法框架之内，并在灵魂心理与宇宙秩序观中创造性暗含和转化了伊本·西那的诸多哲学概念。",
+      "workIds": [
+        "ghazali:work:revival",
         "ghazali:work:deliverance"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "ghazali:theme:limits-of-philosophy",
+      "to": "ghazali:theme:causality-critique",
+      "label": "核心破口",
+      "note": "拆穿哲学家二十项独断形而上学命题的决定性枢纽，正是在第 17 题斩断“自然因果具有逻辑必然性”这一核心预设，从而一举为自由创世、奇迹与肉身复活夺回逻辑可能空间。"
+    },
+    {
+      "from": "ghazali:theme:limits-of-philosophy",
+      "to": "ghazali:theme:skepticism-sufi-certainty",
+      "label": "危机转向",
+      "note": "彻底清点哲学与凯拉姆辩证理性的边界之后，安萨里深切体会到书本推理本身无力治愈灵魂对终极确信的焦渴，遂在 1095 年毅然抛弃巴格达显赫教席转向苏菲实践之路。"
+    },
+    {
+      "from": "ghazali:theme:causality-critique",
+      "to": "ghazali:theme:revival-ethics",
+      "label": "托靠实践",
+      "note": "既然宇宙间并无独立于真主之外自主施效的盲目自然力，一切现实效能终归于独一真主的持续创造与安排，这一形而上学洞见在《宗教科学的复兴》中化作“独一与托靠”的灵修伦理基石。"
+    },
+    {
+      "from": "ghazali:theme:skepticism-sufi-certainty",
+      "to": "ghazali:theme:revival-ethics",
+      "label": "体系落地",
+      "note": "《迷误的拯救》以自传体论证苏菲直觉“品尝”高于纯理论思辨，《宗教科学的复兴》则把这种个人灵性觉醒系统建设为涵盖外在礼法、日常习俗与内在心性净化的宏大教育体系。"
+    }
+  ],
   "works": [
     {
       "id": "ghazali:work:incoherence",
       "title": "哲学家的矛盾",
-      "aliases": [],
+      "aliases": [
+        "Tahafut al-Falasifa",
+        "哲学家的自相矛盾",
+        "哲学家的不一致"
+      ],
       "year": "1095",
-      "maturity": "guided",
-      "description": "逐项拆解伊斯兰新柏拉图—亚里士多德派二十项核心论题，第十七问的因果批判堪称中世纪认识论杰作，引发阿威罗伊专著反驳。",
+      "maturity": "deep",
+      "description": "伊斯兰哲学史上最具震撼力的辩证批判巨著，成书于安萨里巴格达执教巅峰。全书锁定法拉比与伊本·西那所代表的阿拉伯亚里士多德—新柏拉图主义，不诉诸盲目经文权威，而是严格采用哲学家自身标榜的逻辑证明标准，对十六项形而上学论题与四项自然学论题展开逐条拆解——其中第 1 题批判世界永恒论、第 13 题捍卫上帝知晓个别、第 17 题瓦解自然因果必然性、第 18–20 题审问灵魂与肉身复活，引发一个世纪后阿威罗伊撰写《矛盾的矛盾》逐段反击。",
+      "edition": "四篇序言、20 论题（形而上学 1–16 题 + 自然学 17–20 题）与结语；Michael E. Marmura 阿英对照评注本《The Incoherence of the Philosophers》（BYU Press 2000 修订版）",
+      "source": "https://www.ghazali.org/books/tf/index.htm",
       "catalog": "https://plato.stanford.edu/entries/al-ghazali/",
-      "readingNote": null,
-      "sections": []
+      "additionalSources": [
+        {
+          "label": "SEP · Causation in Arabic and Islamic Thought",
+          "url": "https://plato.stanford.edu/entries/arabic-islamic-causation/"
+        },
+        {
+          "label": "SEP · Occasionalism",
+          "url": "https://plato.stanford.edu/entries/occasionalism/"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：为什么安萨里在序言声明自己只做“拆墙手”而不急于建新房，并且公开为几何学与天文学辩护？",
+        "summary": "《哲学家的矛盾》不是反科学的宗教狂热檄文，而是一场极度冷静的内在逻辑清算：安萨里先明确排除数学、天文和纯逻辑，专挑哲学家把猜测伪装成“严格证明”的形而上学越界开火。",
+        "location": "Tahāfut al-Falāsifa, Prefaces, Discussions 1–20 & Conclusion（Marmura 2000:1–230）",
+        "closeReading": "进入《哲学家的矛盾》务必先读四篇序言与结尾结语，否则极易落入陈旧刻板印象：1）**精准划清论战靶心（序言）**：安萨里直言，那些蠢人竟以为攻击日食月食的天文计算就能保卫宗教，殊不知反驳无可辩驳的数学几何事实只会令智者耻笑宗教！他要打的绝非数学与逻辑（相反，他盛赞三段论逻辑是精确衡量思想的天平），而是法拉比与伊本·西那把未经证明的形而上学玄想（如十重理智流溢与世界永恒）包装成与几何定理同等确然的“证明”；2）**“纯批判”的战术自由**：安萨里声明本书不拘泥单一凯拉姆教派，只要能用对方自身的逻辑前提暴露其“自相矛盾（tahāfut）”即告胜利——因此他在第 17 题甚至同时允许偶因论与修正次级因果两种图景；3）**严分“异端（kufr）”与“标新（bidʿa）”（结语）**：全书 20 题中，安萨里仅就**世界永恒（第 1 题）、上帝不知个别事物（第 13 题）与否认肉身复活（第 20 题）**三项判定为根本违背伊斯兰基石的“不信（kufr）”，其余 17 题则仅视为可辩论的异说偏差。",
+        "sources": [
+          {
+            "label": "SEP · al-Ghazali §3–5",
+            "url": "https://plato.stanford.edu/entries/al-ghazali/"
+          },
+          {
+            "label": "ghazali.org · Tahafut al-Falasifa",
+            "url": "https://www.ghazali.org/books/tf/index.htm"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "ghazali:work:incoherence:sec:discussion-1-eternity",
+          "kind": "chapter",
+          "name": "第 1 题·批判世界前永恒论与神圣意志的永恒拣选",
+          "title": "《哲学家的矛盾》第 1 题·批判世界前永恒论与神圣意志的永恒拣选",
+          "location": "Discussion 1（Marmura 2000:12–46；尤其四项主要哲学论证之反驳）",
+          "text": "全书篇幅最宏大、交锋最激烈的第 1 题直指法拉比与伊本·西那的核心教条——**世界前永恒无时间开端**。哲学家诘难：若真主永恒不变且万物创生条件永恒齐备，为何真主偏偏在“某一时刻”而非更早创世？毕竟在世界尚未存在前，一切空虚时刻彼此毫无差别，没有任何理由能解释为何选此不选彼。安萨里祭出惊人的**自由意志拣选论**正面反击：哲学家之所以陷入困境，正是因为他们把“神圣意志”错当成受外在理由机械驱动的自然力；恰恰相反，**意志（irāda）的本质定义就是“能在两个完全无差别的相似选项中自主拣选其一”**——譬如饥渴之人面对两颗完全相同的椰枣，岂会因找不到差别而活活饿死？真主凭借永恒不变的自由意志，在永恒中即已决意让世界连同**时间本身**一起在恰当界点被创生；至于“创世之前”，不过是人类想象力的语言错觉，犹如追问“宇宙边界之外还有什么空间”。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/al-ghazali/",
+          "readingNote": {
+            "title": "精读要点：从“两颗完全相同的椰枣”到“时间随宇宙同生”——一场提前六百年预演莱布尼茨与克拉克之争的辩论",
+            "summary": "安萨里既承接奥古斯丁式“时间随世界同创”的洞见，又犀利反击哲学家的“充足理由必然论”，捍卫了超越自然必然性的绝对自由意志概念。",
+            "location": "Discussion 1, First & Second Proofs（Marmura 2000:14–36；椰枣之喻 p. 23；时间与空间边界类比 pp. 31–36）",
+            "closeReading": "精读第 1 题能发现两处贯穿千年哲学史的思想奇观：1）**“布里丹之驴”的早产原型与反莱布尼茨充足理由律**：哲学家假定若两物完全等同则无法做出选择（后来莱布尼茨据此提出充足理由律与不可分辨者同一律）；安萨里却反问：天球运转为何偏偏选东向西而非西向东？两极为何偏偏定在此处而非彼处？既然哲学家自己的天球宇宙里都充满无法单凭纯粹必然性解释的对称破缺，便不得不承认**自由拣选的意志**远比机械流溢更能解释现实世界；2）**“创世之前无时间”的相对时空观**：哲学家以“上帝先于世界”必意味着有一段漫长空虚时间为难创世论，安萨里犀利指出，正如有限宇宙之外既无“外”亦无空虚空间，时间只是物体运动的度量，上帝先于世界是**本体地位的在先**而非时间长河里的等待——连后来在《矛盾的矛盾》中反驳他的阿威罗伊，也不得不对第 1 题的论证锋芒倍加敬畏。",
+            "sources": [
+              {
+                "label": "SEP · al-Ghazali §4",
+                "url": "https://plato.stanford.edu/entries/al-ghazali/"
+              },
+              {
+                "label": "IEP · Al-Ghazali §3.a",
+                "url": "https://iep.utm.edu/al-ghazali/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ghazali:work:incoherence:sec:discussion-13-particulars",
+          "kind": "chapter",
+          "name": "第 13 题·反驳“上帝只以普遍方式知晓个别事物”",
+          "title": "《哲学家的矛盾》第 13 题·反驳“上帝只以普遍方式知晓个别事物”",
+          "location": "Discussion 13（Marmura 2000:134–143；尤见日食范例与关系变化论证）",
+          "text": "伊本·西那在《治疗论》卷八第 6 章中唯恐时间性变化污染上帝的永恒不变性，断言上帝不能像人一样感知“此刻正在发生的个别事件”，而只能“以普遍方式”知晓一切因果规律（如同天文学家通晓凡日月地成一线必生某类日食，却不知此刻天上究竟是否正在日食）。安萨里在第 13 题痛斥这一学说彻底掏空了伊斯兰一神论与先知启示的根基：倘若上帝只知普遍类属，上帝便根本不知道宰德究竟是信道还是叛教，甚至连**穆罕默德是否奉命传教**这样具体的历史事实都一无所知！为了破解哲学家的逻辑枷锁，安萨里给出极具现代分析哲学气质的反驳：对象从“尚未发生”变为“此刻发生”再变为“已然过去”，只是客体与永恒神知之间**外在关系（iḍāfa）的变更**，绝不意味着上帝自身内在知识本质发生了改变——正如某人从你右侧走到左侧，你的空间关系变了，你的身体本质丝毫未变。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/al-ghazali/",
+          "readingNote": {
+            "title": "精读要点：“你站在右边还是左边”——用外在关系变动化解神圣全知与永恒不变的古老悖论",
+            "summary": "安萨里敏锐识破伊本·西那把“认知对象的变化”误等同于“认知者本质的变化”，以“纯关系变化（Cambridge change）”捍卫了上帝对每一个具体人生与历史瞬间的亲切洞悉。",
+            "location": "Discussion 13（Marmura 2000:134–143；日食批判 pp. 136–139；左右关系之喻 pp. 140–142）",
+            "closeReading": "精读第 13 题值得对照三条中世纪思想脉络：1）**对伊本·西那的致命软肋打击**：伊本·西那其实非常希望说上帝“连微尘重量都无所不知”，于是巧借“普遍方式”打圆场；但安萨里毫不留情地用日食实例拆穿其文字游戏——知道“每逢甲乙丙条件齐备就会发生日食”与知道“此时此刻巴格达上空正在发生日食”完全是两回事（在当代语言哲学里即“非索引命题”无法替代“此刻/这一个”的索引知识）；2）**与西方经院哲学的呼应**：安萨里关于“外在关系改变不牵动实体自身改变”的经典论证（后来当代哲学称作“剑桥变化”），与托马斯·阿奎那在《神学大全》I q.14 中捍卫上帝借永恒直观通晓一切个别受造物的策略遥相呼应，足见其逻辑洞察力之精纯。",
+            "sources": [
+              {
+                "label": "SEP · al-Ghazali §4",
+                "url": "https://plato.stanford.edu/entries/al-ghazali/"
+              },
+              {
+                "label": "SEP · Arabic and Islamic Philosophy of Religion",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-religion/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ghazali:work:incoherence:sec:discussion-17-causality",
+          "kind": "chapter",
+          "name": "第 17 题·火与棉花：自然因果必然性批判与偶因论",
+          "title": "《哲学家的矛盾》第 17 题·火与棉花：自然因果必然性批判与偶因论",
+          "location": "Discussion 17（Marmura 2000:166–177；火与棉花论证 pp. 166–170；两种立场与习惯法则 pp. 170–177）",
+          "text": "第 17 题以哲学史上光耀千秋的开篇名句破题：**“在习惯上被视为原因之物与被视为结果之物之间的联结，按我们看来绝非必然的（laysa ḍarūriyyan）。”** 喝水与解渴、进食与饱腹、火接触棉花与棉花化为黑灰，凡此类两件彼此独立的事物，肯定其一绝不逻辑蕴含肯定其二，否定其二亦绝无逻辑矛盾。针对哲学家坚称“火按自身本性必然烧毁棉花”，安萨里提出两步直击要害的反驳：**其一在认识论上**，感官观察所能证明的仅仅是燃烧发生**“于火接触之际”（ʿindahu）**，而绝非**“由火自身所致”（bihi）**——正如天生盲人骤然复明看见万物色彩，误以为色彩全凭阳光白昼造成，实则另有看不见的真实施动者；**其二在本体论上**，火是无生命无知觉的死物，真正的唯一施动者是上帝（或经由天使），世间规律只是上帝出于慈悯与智慧持续创造的**神圣习惯（ʿāda）**，使人类得以正常认知世界，同时为先知奇迹（如火窑不烧亚伯拉罕）留出毫无矛盾的可能空间。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/arabic-islamic-causation/",
+          "readingNote": {
+            "title": "精读要点：安萨里真是反科学的彻底偶因论者吗？——破解第 17 题中常被忽视的“第二因果理论”",
+            "summary": "第 17 题不仅以“观察只能见先后伴随”比休谟早六百年震撼认识论，更在后半段审慎区分了两种兼容奇迹的因果模型，打破了“安萨里扼杀伊斯兰科学”的粗糙神话。",
+            "location": "Discussion 17（Marmura 2000:166–177；反驳“书本变骏马”怪诞推论 pp. 170–172；第二因果路径 pp. 173–176）",
+            "closeReading": "精读第 17 题须牢牢掌握现代安萨里学界（如 Marmura、Frank Griffel、SEP）强调的三层深度：1）**“书本会不会突然变成骏马？”的精彩自辩（pp. 170–172）**：哲学家嘲笑说，若自然无必然规律，我离家时把书放在桌上，回家岂不该提防书本变成了一匹马或一个少年？安萨里从容回应：逻辑上这确实不自相矛盾，但上帝已在我们心中创造出对常规秩序稳定延续的**确然知识**，正如我们知道城里的国王不会突然无故把我们斩首一样，上帝只会在印证先知使命的极罕见奇迹中暂停习惯，绝不胡乱颠覆日常与科学认知；2）**“第二因果路径”（pp. 173–176）**：安萨里为了证明无论采纳哪种本体模型哲学家的必然论都站不住脚，竟主动给出一个**非偶因论的备选方案**——即便承认火确实拥有产生燃烧的自然秉性，只要承认这种秉性受上帝意志随时赐予或阻隔（如给棉花披上抗火特性或改变火的性质），奇迹依然可能！3）**与休谟及阿威罗伊的三方坐标**：阿威罗伊在《矛盾的矛盾》第 17 题反攻称“取消事物固有因果本性就是取消事物自身定义与一切科学知识”；而休谟则在彻底世俗化的经验论中重现了安萨里的逻辑分析，却以人类心理联想习惯取代了安萨里的“神圣习惯”。",
+            "sources": [
+              {
+                "label": "SEP · Causation in Arabic and Islamic Thought §4",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-causation/"
+              },
+              {
+                "label": "SEP · Occasionalism §2.1",
+                "url": "https://plato.stanford.edu/entries/occasionalism/"
+              },
+              {
+                "label": "SEP · al-Ghazali §5",
+                "url": "https://plato.stanford.edu/entries/al-ghazali/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ghazali:work:incoherence:sec:discussions-18-20-soul-resurrection",
+          "kind": "chapter",
+          "name": "第 18–20 题与结语·灵魂实体证明批判、肉身复活与三项异端判准",
+          "title": "《哲学家的矛盾》第 18–20 题与结语·灵魂实体证明批判、肉身复活与三项异端判准",
+          "location": "Discussions 18–20 & Conclusion（Marmura 2000:178–226；灵魂证明 18–19 题；肉身复活 20 题；结语 pp. 225–226）",
+          "text": "全书最后三题直击伊本·西那心理学与来世论的要害。在第 18–19 题，安萨里并不反对“人类拥有不朽的精神灵魂”这一结论本身（他甚至认同启示教导灵魂独立于腐朽肉身），而是冷静展示哲学家号称“仅凭纯粹理性即可严格证明灵魂是非物质且永不毁灭”的十项论证（包括“单一理智概念不可寄居可分物质器官”及“悬空之人”式自知论证）皆存在逻辑漏洞，不足以脱离启示独立确立结论。第 20 题则火力全开，痛批哲学家把《古兰经》明文描绘的**肉身复活**（al-maʿād al-jismānī）与乐园火狱的感官苦乐统统寓言化为“只针对无知大众的粗俗比喻”，坚称唯有纯粹理智的灵魂来世。安萨里借助第 17 题已经打通的神圣全能逻辑反击：灵魂重返原有质料或新造相宜肉身绝无任何逻辑矛盾，既然启示字面毫无矛盾且明晰无疑，哲学家强行做寓言化曲解便属僭越，遂在结语将其与世界永恒、神不知个别并列为**三大不信之罪**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/al-ghazali/",
+          "readingNote": {
+            "title": "精读要点：一个极具戏剧性的思想史反讽——安萨里拆了伊本·西那的“理性证明”，却在后半生悄悄接纳了他的灵魂观",
+            "summary": "细读第 18–20 题方能理解安萨里精细的释经法则：凡启示字面不违背逻辑必然律者，必须按字面信受；唯有字面确含逻辑矛盾（如把上帝拟人化为有血肉之手）方许象征释义。",
+            "location": "Discussions 18–20（Marmura 2000:178–226；肉身复活与释经界线 pp. 208–224）",
+            "closeReading": "细读最后三题应把握两处极富深意的学术发现：1）**严格区分“结论为真”与“哲学证明成立”**：在第 18 题，安萨里公开承认“灵魂是非物质自存实体”并未违背宗教信仰，但他要打击的是哲学家“单凭纯理性就能彻底看穿灵魂与来世奥秘、无须启示指导”的傲慢；耐人寻味的是，他在隐修后撰写的《宗教科学的复兴》与《幸福的炼金术》中，反而大量吸收了伊本·西那的灵魂非物质性与理智喜悦学说，同时仍坚定持守肉身复活；2）**释经规则（qānūn al-taʾwīl）的正面交锋**：在安萨里看来，上帝让死尸起死回生并无逻辑矛盾（凭第 17 题已破除自然必然枷锁），因此哲学家无权擅自把复活经文改译成寓言——一个世纪后，阿威罗伊在《决定性论文》与《矛盾的矛盾》中恰恰从“释经法权归属于精通证明的哲学家”切入，围绕第 20 题与安萨里展开了惊心动魄的法理与哲学交锋。",
+            "sources": [
+              {
+                "label": "SEP · al-Ghazali §3–4",
+                "url": "https://plato.stanford.edu/entries/al-ghazali/"
+              },
+              {
+                "label": "IEP · Al-Ghazali §3.c",
+                "url": "https://iep.utm.edu/al-ghazali/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "ghazali:work:deliverance",
       "title": "迷误的拯救",
-      "aliases": [],
+      "aliases": [
+        "Al-Munqidh min al-Dalal",
+        "救迷录",
+        "摆脱迷误"
+      ],
       "year": "约1108",
+      "maturity": "deep",
+      "description": "古典伊斯兰思想史上堪与奥古斯丁《忏悔录》及笛卡尔《谈谈方法》鼎足而立的精神与认识论自传。晚年复出教坛后，安萨里在书中娓娓道来自己从青年打破盲从（taqlīd）、陷入动摇感官与数学公理的彻底怀疑危机，到系统检阅凯拉姆神学家、哲学家、伊斯玛仪派权威教导派与苏菲四类求真者，最终因巴格达突发失语危机而舍弃世俗荣华、在苏菲“品尝”与先知之光中重寻确信的心路历程。",
+      "edition": "J. Salība & K. ʿAyyād 阿拉伯文校勘本；英译通行 Richard J. McCarthy《Freedom and Fulfillment》（Twayne 1980 / Fons Vitae 2000，标 §§1–168）与 W. Montgomery Watt《The Faith and Practice of Al-Ghazali》（1953）",
+      "source": "https://www.ghazali.org/site/oeuvre-s.htm",
+      "catalog": "https://iep.utm.edu/al-ghazali/",
+      "readingNote": {
+        "title": "全书导读：不要只把《迷误的拯救》当私人回忆录——它是一份精密的认识论路线图与苏菲正统化宣言",
+        "summary": "全书以“如何获得毫无怀疑余地的确然知识（ʿilm yaqīnī）”贯穿始终，借自我解剖完成了对 11 世纪伊斯兰世界全部主流知识权威的重新排序。",
+        "location": "Al-Munqidh min al-Ḍalāl（McCarthy §§1–168）",
+        "closeReading": "阅读《迷误的拯救》须穿透其真挚动人的自传笔法，看清背后的三层战略设计：1）**对“盲从传统（taqlīd）”的决绝告别**：安萨里自述幼年即察觉基督徒的孩子随父母信基督、犹太人的孩子随父母信犹太、穆斯林的孩子随父母信伊斯兰，故一旦产生反思，素朴的传统盲从便如碎玻璃般再难拼合，人必须亲身追寻不受丝毫动摇的确然真理；2）**逻辑与认识的阶梯结构**：全书依次经历“感官→必然理性→神赐之光”的初次脱困，再借“凯拉姆→哲学→权威派→苏菲”四路巡礼完成实证比选，最后上升至“高于理智之眼”的**先知之光**；3）**晚年复出的自我辩护**：写成此书时安萨里已应塞尔柱大臣之请重返内沙布尔任教，面对昔日隐修誓言与政敌诬告，本书既阐明自己并非退回追名逐利的旧我，也正式将温和守法的苏菲主义确立为振兴逊尼伊斯兰精神命脉的正统通道。",
+        "sources": [
+          {
+            "label": "SEP · al-Ghazali §1 & §6",
+            "url": "https://plato.stanford.edu/entries/al-ghazali/"
+          },
+          {
+            "label": "IEP · Al-Ghazali §1–2",
+            "url": "https://iep.utm.edu/al-ghazali/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "ghazali:work:deliverance:sec:skeptical-crisis",
+          "kind": "chapter",
+          "name": "第 1 节·寻求确然知识、怀疑危机与神赐之光",
+          "title": "《迷误的拯救》第 1 节·寻求确然知识、怀疑危机与神赐之光",
+          "location": "Al-Munqidh min al-Ḍalāl（McCarthy §§1–24）",
+          "text": "安萨里开宗明义确立了极严苛的**确然知识**（al-ʿilm al-yaqīnī）标准：对象必须如此彻底清晰地显露，以致连把拐杖变巨蛇的神迹都无法在心中唤起一丝怀疑。依此苛尺检视，**感官知识**率先坍塌：肉眼看星辰宛如一枚金币，几何计算却证明它远大于大地；眼见树影静止不动，稍顷却已悄然移位。他转而依托看似铁板钉钉的**必然理性公理**（如“十大于三”、矛盾律），却被感官反唇相讥：“你怎敢保证理性之上没有一种更高级的认知官能在等待着推翻理性？正如你在梦里对梦境坚信不疑，醒来才惊觉虚幻；也许整个今世清醒生活，相对于某种更高觉醒状态而言也不过是一场大梦！”由此安萨里堕入长达近两月的彻底怀疑深渊，并非靠编造新三段论自救（因为一切推论都须先预设第一公理），而是真主将一道**神赐之光**（nūr）投入他心房，才令理性必然原理重新恢复清晰可靠。",
+          "editorialPassage": true,
+          "reference": "https://iep.utm.edu/al-ghazali/",
+          "readingNote": {
+            "title": "精读要点：从“星辰如金币”“今世或是大梦”到“神赐之光”——比笛卡尔早五百年的怀疑实验",
+            "summary": "安萨里不仅以梦境论证一路推到怀疑数学与逻辑公理的极限，更极其敏锐地指出“理性公理无法被理性自身无循环地证明”，从而揭示了第一原理的基础性位置。",
+            "location": "Al-Munqidh min al-Ḍalāl（McCarthy §§8–24；星辰与树影 §§12–13；梦境反诘 §§15–18；神赐之光 §§20–23）",
+            "closeReading": "精读这段千古绝唱的怀疑自述，可对比笛卡尔《第一沉思》看清两处惊人巧合与关键分叉：1）**高度相似的怀疑阶梯**：从感官远近错觉（星辰如钱币 vs 笛卡尔远方高塔）升级到**梦境论证**（醒来推翻梦境，莫非更高觉醒将推翻清醒理智？），安萨里甚至同样把怀疑推进到了“十大于三”的数学算术公理；2）**截然不同的脱困机制**：笛卡尔试图凭“我思故我在”与良善上帝不欺骗的严密演绎走出怀疑；安萨里却极其冷峻地指出，凡三段论演绎本身都必须依托不证自明的第一原理，一旦第一原理本身遭到怀疑，靠逻辑推理去抢救第一原理必然陷入无穷循环——因此心灵重新信任第一原理绝不是“推出来”的，而是直接领受自真主赋予理智本性的**原初之光**（这一认识论洞见在现代反基础主义与基础信仰论视野中依然熠熠生辉）。",
+            "sources": [
+              {
+                "label": "IEP · Al-Ghazali §2",
+                "url": "https://iep.utm.edu/al-ghazali/"
+              },
+              {
+                "label": "SEP · al-Ghazali §2",
+                "url": "https://plato.stanford.edu/entries/al-ghazali/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ghazali:work:deliverance:sec:four-seekers",
+          "kind": "chapter",
+          "name": "第 2 节·四类求真者评估与哲学六分科甄别",
+          "title": "《迷误的拯救》第 2 节·四类求真者评估与哲学六分科甄别",
+          "location": "Al-Munqidh min al-Ḍalāl（McCarthy §§25–80；凯拉姆 §§26–30；哲学六分科 §§31–59；权威教导派 §§60–80）",
+          "text": "走出怀疑危机后，安萨里把当时伊斯兰世界的求真阵营尽数归入四类并逐一亲自深入研判。**其一凯拉姆神学家**：虽忠实护卫正统信条免受异端侵扰，但他们往往直接借用论敌或经训的既定前提，不足以给寻求第一原理终极真相的灵魂提供彻底确信。**其二哲学家**：安萨里自述利用授课余暇两年自学通透哲学全貌，并公允将其拆为六科分别评判——**数学与逻辑学**本身严谨中立、无涉信仰对错（拒绝逻辑反而害人）；**自然学**如同医学研究自然物体，只须纠正其否认自然依存上帝的偏差；真正暗藏剧毒的是**形而上学**（尤其世界永恒、神不知个别与否认肉身复活三端）；至于**政治学与伦理学**，实则多借自先知经训与古代苏菲格言，反需提防读者因迷恋其道德金句而误吞形而上学毒药。**其三伊斯玛仪派“权威教导派”（Taʿlīmiyya）**：宣称唯靠无谬隐藏伊玛目方可识真理，安萨里则一针见血驳斥其遇新问题便支吾推诿、实已拥有作为先知明师的穆罕默德而无须另觅隐秘教主。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/al-ghazali/",
+          "readingNote": {
+            "title": "精读要点：公平到令人敬畏的“哲学六分科体检”——安萨里如何把亚里士多德逻辑正式迎入伊斯兰经学院？",
+            "summary": "安萨里既严厉拒斥把“有哲人说的话一律全盘封杀”的蠢笨卫道士，也警惕因爱慕数学严谨而盲目迷信哲学家形而上学权威的轻信青年。",
+            "location": "Al-Munqidh（McCarthy §§39–59，哲学六科评估；尤其数学双刃剑效应 §§41–44 与逻辑中立论 §§45–47）",
+            "closeReading": "精读第 2 节关于“哲学六分科”的精辟裁断，即可彻底扭转“安萨里是中世纪反理性主义者”的误传：1）**对数学与逻辑的双向警示**：他明确指出，数学与逻辑里没有任何一条定理与宗教冲突——危险在于**两类糊涂人**：一类是无知信徒，以为数学家都是异端便盲目抵制日食天文计算，结果反让聪明青年觉得伊斯兰建立在愚昧之上；另一类是轻率青年，见哲学家几何推算丝毫不差，便天真地以为他们的形而上学也同样无懈可击，从而盲目跟风轻视礼拜与启示！2）**“逻辑合法化”的历史功勋**：安萨里晚年干脆把亚里士多德三段论写进自己的法学原理名著《法学精义》（al-Mustaṣfā）导论，宣称“不懂逻辑者其学问不可信赖”——这一举措非但没有终结伊斯兰理性，反而使逻辑学成为此后八百年伊斯兰宗教学院的必修基础课。",
+            "sources": [
+              {
+                "label": "SEP · al-Ghazali §2–3",
+                "url": "https://plato.stanford.edu/entries/al-ghazali/"
+              },
+              {
+                "label": "IEP · Al-Ghazali §2",
+                "url": "https://iep.utm.edu/al-ghazali/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ghazali:work:deliverance:sec:sufi-taste-prophecy",
+          "kind": "chapter",
+          "name": "第 3–4 节·巴格达弃教、苏菲“品尝”与先知启示的超越性",
+          "title": "《迷误的拯救》第 3–4 节·巴格达弃教、苏菲“品尝”与先知启示的超越性",
+          "location": "Al-Munqidh min al-Ḍalāl（McCarthy §§81–137；苏菲品尝 §§81–88；巴格达危机 §§89–98；高于理智的先知之眼 §§105–137）",
+          "text": "走完前三路后，安萨里将目光投向第四类求真者——**苏菲修士**。他立刻领悟到苏菲之道的独特本质：它绝不是单靠读书听课就能穷尽的理论知识，而必须经由**“品尝”（dhawq）与生命状态的真实转化**方能抵达——正如医生对“健康”与“醉酒”的定义倒背如流，与亲身康复或亲历微醺截然不同。自省在巴格达尼扎米耶学院声名显赫、门生三百却动机混杂着虚荣与名利后，安萨里陷入长达半年的撕裂煎熬，甚至在讲台上突发**失语、食不下咽**。1095 年底，他毅然散财托孤、微服离京，历经大马士革、耶路撒冷与麦加十年隐修。在苏菲澄明心境中，他终于切身体证：**人类认识不止感官与理智两层，在理智之上还开启着“先知之眼”**——正如理智能够看清感官盲区（星辰大小），先知启示亦能洞见纯理智无力单独抵达的灵性幽微与灵魂疗愈之方。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/al-ghazali/",
+          "readingNote": {
+            "title": "精读要点：“知醉酒之定义” vs “亲身微醺”——苏菲“品尝（dhawq）”与超越理智的认知阶梯",
+            "summary": "安萨里既没有抛弃理性去拥抱放纵无律的狂热神秘主义，也没有把宗教简化为冷冰冰的逻辑公式，而是以“感官→辨别→理智→先知品尝”四阶认知谱系完成了精神综合。",
+            "location": "Al-Munqidh（McCarthy §§83–85 醉酒之喻；§§93–98 失语弃教；§§108–125 认知四阶与先知灵医之喻）",
+            "closeReading": "精读最后两节须留心两处极具穿透力的认识论与伦理比喻：1）**对“理智之限”的温和类比（§§108–118）**：婴儿仅有触觉，长大渐开视觉、听觉，七岁后生出辨别力，成年后开显理性抽象力；若一个天生失明者断言世界绝无色彩，只因为他没有视觉器官，岂不可笑？同理，某些哲学家因未亲历先知与圣徒之灵性开启，便宣称凡超越抽象理智之境皆属虚妄，无异于以井蛙视角裁断天海；2）**“先知即心灵医师”的实用确证（§§126–137）**：普通人即使自己不是先知，如何确证先知所传礼拜与戒律真实有效？安萨里回答——无须像迷信者只盯着分海变蛇的奇事，而要像服药愈病的患者，亲自践行先知开出的礼拜、斋戒与治心良方，只要在生命实践里真正**品尝**到心灵由焦躁虚荣转为澄明安宁，便获得了无可摧毁的内在确证。",
+            "sources": [
+              {
+                "label": "SEP · al-Ghazali §6",
+                "url": "https://plato.stanford.edu/entries/al-ghazali/"
+              },
+              {
+                "label": "ghazali.org · Sufism & Ethics Oeuvre",
+                "url": "https://www.ghazali.org/site/oeuvre-s.htm"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ghazali:work:intentions",
+      "title": "哲学家的意图",
+      "aliases": [
+        "Maqasid al-Falasifa",
+        "哲学家的宗旨"
+      ],
+      "year": "约1094",
       "maturity": "guided",
-      "description": "精神自传名作，记载安萨里经历彻底感官与理性怀疑危机后，在神学、哲学与苏菲修持之间寻求确信的心路历程。",
-      "readingNote": null,
+      "description": "安萨里撰写《哲学家的矛盾》前夕所作的导引性总述，依次简明精准地复述了伊本·西那与法拉比派的逻辑、形而上学与自然学体系。因十二世纪托莱多拉丁译本遗漏了安萨里表明“此书仅作客观转述以便随后予以驳斥”的序言与结语，中世纪欧洲经院哲学家（包括托马斯·阿奎那与阿尔伯特）竟长期将“Algazel”误当成阿维森纳的忠实门徒，酿成东西方思想交流史上一桩著名奇案。",
+      "edition": "Sulaymān Dunyā 阿拉伯文校勘本（开罗 1961）；拉丁古译本 Logica et philosophia Algazelis Arabis（J. T. Muckle 校勘，Toronto 1933）",
+      "source": "https://plato.stanford.edu/entries/al-ghazali/",
+      "catalog": "https://www.ghazali.org/",
+      "readingNote": {
+        "title": "导读提示：一部过于忠实的“对手说明书”，如何阴差阳错地把反阿维森纳斗士变成了拉丁世界的“阿维森纳代言人”？",
+        "summary": "《哲学家的意图》展示了安萨里极高的学术公允：在发动批判之前，先把对手的逻辑、形而上学与自然学写得比对手自己还清楚顺畅。",
+        "location": "Maqāṣid al-Falāsifa: Preface, Logic, Metaphysics, Physics",
+        "closeReading": "此书在思想史上有两重独特意义：1）**学术方法典范**：安萨里在原序中声明，若未吃透一家学派的深层理路便盲目斥责，无异于向黑夜胡乱射箭，故特将伊本·西那波斯文哲学概论《致阿莱的哲学书》（Dānishnāma）改写融通为流畅精练的阿拉伯文《意图》，再于紧随其后的《矛盾》中逐一拆解；2）**跨文明文本流传的吊诡**：贡迪萨利努斯在 12 世纪托莱多翻译此书为拉丁文时删去了头尾声明，而《哲学家的矛盾》直至 14 世纪才经阿威罗伊反驳本间接入欧，导致整个 13 世纪拉丁经院界读到“Algazel”时，完全把他当成了阿维森纳流溢形而上学的精简注释家来引用！",
+        "sources": [
+          {
+            "label": "SEP · al-Ghazali §3",
+            "url": "https://plato.stanford.edu/entries/al-ghazali/"
+          },
+          {
+            "label": "SEP · Influence of Arabic and Islamic Philosophy on the Latin West",
+            "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "ghazali:work:revival",
+      "title": "宗教科学的复兴",
+      "aliases": [
+        "Ihya' 'Ulum al-Din",
+        "宗教学科的复兴"
+      ],
+      "year": "约1096–1105",
+      "maturity": "guided",
+      "description": "安萨里隐修十年间写就的四十卷传世巨著，被逊尼派伊斯兰文明尊为仅次于经典与圣训的精神百科。全书工整分为四编（礼仪、日常习俗、致毁恶习、得救美德）各十卷，旨在挽救日趋官僚化、形式化的外在教法学与口舌神学，把苏菲心性炼净、美德伦理与深邃的灵魂心理学重新嫁接回伊斯兰正统律法之中，其中第 21 卷《心灵之奇》与第 35 卷《独一与托靠》尤富哲学深度。",
+      "edition": "四编四十卷；剑桥 Islamic Texts Society 陆续出版权威分卷英译本（如 T. J. Winter 译《涵养灵魂》，David Burrell 译第 35 卷《Faith in Divine Unity and Trust in Divine Providence》）",
+      "source": "https://www.ghazali.org/",
+      "catalog": "https://www.ghazali.org/site/oeuvre-s.htm",
+      "readingNote": {
+        "title": "导读提示：为何当代学者发现《宗教科学的复兴》暗藏着安萨里对伊本·西那哲学最深沉的创造性吸纳？",
+        "summary": "表面上《复兴》是一部面向穆斯林日常礼仪与灵修的宏大伦理典籍，深层则蕴含着融合了亚里士多德中道美德伦理、伊本·西那心性心理学与神圣主权偶因论的宏阔世界观。",
+        "location": "Iḥyāʾ ʿUlūm al-Dīn, Quarters I–IV（尤见第 21 卷《心灵之奇》、第 22 卷《涵养灵魂》与第 35 卷《独一与托靠》）",
+        "closeReading": "读《复兴》可着重留意两座哲学高峰：1）**第 35 卷《独一与托靠》（Kitāb al-Tawḥīd wa-l-Tawakkul）**：安萨里在此提出震撼伊斯兰神学界、后来引发数百年论争的“**现有世界是最可能善的世界**”（laysa fī l-imkān abdaʿ mimmā kān）命题——颇令人联想到七百年后莱布尼茨的“最好可能世界”神正论，同时把真主独一施动者（偶因论／神圣主权）转化为信徒在尽人事之后将结果全然交托真主的心理自由；2）**第 21–22 卷的心灵与德性论**：安萨里娴熟借用柏拉图—亚里士多德的灵魂三分（理性、怒气、欲望）与四枢德中道理论，甚至吸收了伊本·西那关于“非物质灵魂镜照真理”的意象，将古典希腊哲学伦理与伊斯兰苏菲灵修融铸为浑然一体的文明典范。",
+        "sources": [
+          {
+            "label": "SEP · al-Ghazali §6–7",
+            "url": "https://plato.stanford.edu/entries/al-ghazali/"
+          },
+          {
+            "label": "Al-Ghazali's Website",
+            "url": "https://www.ghazali.org/"
+          }
+        ]
+      },
       "sections": []
     }
   ]

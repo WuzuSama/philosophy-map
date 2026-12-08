@@ -4,60 +4,500 @@
   "shortName": "安瑟伦",
   "latin": "Anselm of Canterbury",
   "aliases": [
-    "坎特伯雷的安瑟伦"
+    "坎特伯雷的安瑟伦",
+    "安瑟尔谟"
   ],
   "born": 1033,
   "died": 1109,
   "dates": "1033–1109",
   "era": "medieval",
   "domain": "religion",
-  "maturity": "catalog",
-  "summary": "早期经院辩证神学的奠基者。安瑟伦以“信仰寻求理解”为座右铭，在《宣讲》中提出哲学史上最具争议也最具生命力的纯先验“本体论论证”，从“不可设想比之更伟大者”的概念本身推出上帝必然存在。",
+  "maturity": "deep",
+  "summary": "被誉为“经院哲学之父”的十一世纪辩证神学家与哲学家。安瑟伦高举“信仰寻求理解”（fides quaerens intellectum）的方法论旗帜，在《独白》中不援圣经、单凭存在与善的等级推证最高本性；在《宣讲》第 2–4 章进一步凝练出轰动千年的纯先验“本体论论证”，从“不可设想比之更伟大者”的概念本身推出上帝必然实存，并与高尼罗展开逻辑史上首次“最完美失落之岛”攻防；晚年名著《上帝为何化身为人》则以严格“必然理据”重构基督教补赎救赎论。",
+  "scopeNote": "生于意大利北部奥斯塔贵族之家，青年游学法兰西后入诺曼底贝克修道院（Bec），师从著名辩证法家与神学家兰弗朗克，先后任副院长（1063）与院长（1078）。在贝克修院执教期间完成了绝大部分奠基性哲学著作：《独白》（1076）、《宣讲》（1077–1078，附高尼罗反驳及安瑟伦答辩）、语言逻辑对话《论语法家》（约 1080–1085）以及探讨真理、自由意志与恶的《论真理》《论自由选择》《论魔鬼的堕落》三篇对话（约 1080–1090）。1093 年出任英格兰坎特伯雷大主教，屡因教权独立问题与英王威廉二世、亨利一世激烈冲突并两度流亡；流亡意大利期间完成神学哲理巨著《上帝为何化身为人》（1095–1098），晚年著《论上帝的预知、预定、恩典与自由选择的和谐》（1107–1108）。",
   "source": "https://plato.stanford.edu/entries/anselm/",
+  "additionalSources": [
+    {
+      "label": "SEP · Ontological Arguments",
+      "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+    },
+    {
+      "label": "IEP · Anselm: Ontological Argument for God's Existence",
+      "url": "https://iep.utm.edu/anselm-ontological-argument/"
+    },
+    {
+      "label": "SEP · Divine Simplicity",
+      "url": "https://plato.stanford.edu/entries/divine-simplicity/"
+    },
+    {
+      "label": "The Latin Library · Anselm 拉丁原典索引",
+      "url": "https://www.thelatinlibrary.com/anselm.html"
+    }
+  ],
+  "corpus": {
+    "note": "当代学术界唯一通用的标准拉丁批判全集为 F. S. Schmitt 主编 6 卷本 S. Anselmi Cantuariensis Archiepiscopi Opera Omnia（Seckau / Rome / Edinburgh, 1938–1961，简称 Schmitt 版：《独白》《宣讲》及高尼罗往复辩论与三篇自由/真理对话入 Vol. I；《上帝为何化身为人》入 Vol. II）。权威英译全集/选集通行 Brian Davies & G. R. Evans 编注牛津世界经典版 Anselm of Canterbury: The Major Works（Oxford UP 1998）、Thomas Williams 译本（Hackett 2007）及 Jasper Hopkins & Herbert Richardson 全译本；中文通行傅乐安译《安瑟伦著作集》、浦立民等译《宣讲》《上帝为何化身为人》。",
+    "references": [
+      {
+        "label": "SEP · Anselm of Canterbury 主条目",
+        "url": "https://plato.stanford.edu/entries/anselm/"
+      },
+      {
+        "label": "Fordham Medieval Sourcebook · Proslogion（含高尼罗反驳与安瑟伦答辩）",
+        "url": "https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp"
+      },
+      {
+        "label": "Fordham Medieval Sourcebook · Monologion 全文",
+        "url": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp"
+      },
+      {
+        "label": "Fordham Medieval Sourcebook · Cur Deus Homo 全文",
+        "url": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp"
+      }
+    ]
+  },
   "keywords": [
+    "信仰寻求理解",
     "本体论论证",
-    "信仰寻求理解"
+    "存在等级论证",
+    "高尼罗失落之岛",
+    "补赎论",
+    "意志正当性",
+    "必然理据"
+  ],
+  "featuredWorkTitles": [
+    "独白",
+    "宣讲",
+    "上帝为何化身为人",
+    "论真理、论自由选择与论魔鬼的堕落"
   ],
   "themes": [
     {
+      "id": "anselm:theme:faith-reason",
+      "title": "“信仰寻求理解”与单凭必然理据的经院方法",
+      "guide": "继承奥古斯丁“我信，故我理解”（Credo ut intelligam）的沉思传统，安瑟伦将《宣讲》原题定为“信仰寻求理解”：理性并不凌驾或取代启示信仰，但在已然相信的基础上，思想者有责任不援引圣经权威、单凭严密的“必然理据”（rationes necessariae）从内部阐明上帝存在、三位一体与道成肉身的内在逻辑必然性。",
+      "workIds": [
+        "anselm:work:monologion",
+        "anselm:work:proslogion",
+        "anselm:work:cur-deus-homo",
+        "anselm:work:three-treatises"
+      ]
+    },
+    {
+      "id": "anselm:theme:degrees-of-being",
+      "title": "存在等级推证、最高本性与无中生有",
+      "guide": "在早期体系性长论《独白》中，安瑟伦完全不引经据典，从经验世界里善、伟大与存在的程度差异出发，借柏拉图式“分有”逻辑逐层推出必有一个凭自身（per se）而存在、绝对单纯且无中生有创造万物的最高本性，并通过人类心灵记忆、理智与爱的内在言说类比勾勒三位一体的理性结构。",
+      "workIds": [
+        "anselm:work:monologion"
+      ]
+    },
+    {
       "id": "anselm:theme:ontological-argument",
-      "title": "上帝存在的本体论论证",
-      "guide": "若“不可设想比之更伟大者”仅存在于理智中而不存在于现实中，我们就能设想一个同时在现实中存在的更伟大者，由此陷入矛盾。此论证引发从高尼罗、阿奎那到笛卡尔、康德的千年辩难。",
+      "title": "“不可设想比之更伟大者”本体论论证与高尼罗之辩",
+      "guide": "因不满《独白》论证链条过于繁复，安瑟伦在《宣讲》中苦苦求得“唯一自足的论证”（unum argumentum）：若“不可设想比之更伟大者”仅存于理智中而不在现实中存在，我们便能设想一个兼具现实存在的更伟大者，从而陷入自相矛盾；第 3 章更推进为“连设想其不存在也不可能”。此论引发从高尼罗“最完美海岛”、阿奎那到笛卡尔、莱布尼茨与康德的千年大辩难。",
       "workIds": [
         "anselm:work:proslogion"
       ]
     },
     {
-      "id": "anselm:theme:faith-reason",
-      "title": "信仰寻求理解与自由意志",
-      "guide": "主张理性论证不取代信仰，却能单凭必然理据阐明神圣属性与救赎的合理性。",
+      "id": "anselm:theme:justice-freedom-atonement",
+      "title": "意志正当性、自由选择与“补赎论”救赎逻辑",
+      "guide": "突破把自由简单等同于“既能行善也能作恶”的流行误解，安瑟伦将自由选择定义为“为了正当性自身而持守意志正当性的能力”，并区分趋向幸福与趋向正义两种根本意志冲动；在《上帝为何化身为人》中，他更借封建荣誉与秩序正义逻辑废除“向魔鬼付赎金”旧说，论证唯有同时身为无限上帝与有债之人的“神人”（Deus-Homo）方能完成人类亏欠上帝荣耀的补赎。",
       "workIds": [
-        "anselm:work:monologion",
-        "anselm:work:proslogion"
+        "anselm:work:cur-deus-homo",
+        "anselm:work:three-treatises"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "anselm:theme:faith-reason",
+      "to": "anselm:theme:degrees-of-being",
+      "label": "方法初试",
+      "note": "应贝克修道院修士恳请，《独白》率先践行“不引一句圣经权威、唯凭理性必然性”的方法论试验，以四重存在等级论证推导出至高神圣本性。"
+    },
+    {
+      "from": "anselm:theme:degrees-of-being",
+      "to": "anselm:theme:ontological-argument",
+      "label": "化繁为一",
+      "note": "安瑟伦在《宣讲》序言自述，回顾《独白》繁复交织的多重论证链后，立志寻觅一个本身即自给自足、无需其他前提辅助的“唯一论证”，由此诞生第 2–4 章本体论证明。"
+    },
+    {
+      "from": "anselm:theme:faith-reason",
+      "to": "anselm:theme:justice-freedom-atonement",
+      "label": "教义推证",
+      "note": "安瑟伦在《上帝为何化身为人》中把“唯凭理性”推向大胆极境：提出“暂且撇开基督不谈”（remoto Christo），单凭罪、正义与人类理性的必然逻辑推证道成肉身何以不可或缺。"
+    },
+    {
+      "from": "anselm:theme:ontological-argument",
+      "to": "anselm:theme:justice-freedom-atonement",
+      "label": "属性张力",
+      "note": "《宣讲》第 9–11 章已追问“至高公正的上帝何以又能慈悲宽恕罪人”；《上帝为何化身为人》正是以“非惩罚即补赎”的严密框架正面化解神圣正义与怜悯之间的深层张力。"
+    }
+  ],
   "works": [
     {
       "id": "anselm:work:monologion",
       "title": "独白",
-      "aliases": [],
+      "aliases": [
+        "Monologion",
+        "信仰理据沉思录"
+      ],
       "year": "1076",
-      "maturity": "guided",
-      "description": "不援引圣经权威，仅凭善与存在的等级推理探求最高本原的早期经院名篇。",
+      "maturity": "deep",
+      "description": "安瑟伦首部体系性哲学巨著，原题《关于信仰理据的沉思范例》。应修士请求，全书八十章完全不诉诸圣经权威，模拟一位仅凭自然理性默默自省的思想者，先由经验事物善、伟大与存在的程度差推证唯一最高本性的存在，继而系统论证无中生有创造、神圣单纯性与超越时空属性，并循奥古斯丁心灵类比阐明三位一体。",
+      "attribution": "1076 年写于贝克修道院，初稿寄呈老师兰弗朗克审阅，后因与《宣讲》配对改定现名《独白》（Monologion）",
+      "edition": "序言及 80 章；Schmitt 标准拉丁版 Opera Omnia I:1–87；英译 Davies & Evans（Oxford 1998:5–81）",
+      "source": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp",
       "catalog": "https://plato.stanford.edu/entries/anselm/",
-      "readingNote": null,
-      "sections": []
+      "readingNote": {
+        "title": "全书导读：没有《独白》的漫长攀登，就读不懂《宣讲》为何如此执着于“唯一论证”",
+        "summary": "不同于《宣讲》的纯先验一击，《独白》走的是从经验万象的善与存在等级向最高原因回溯的后验柏拉图主义进路，直接影响了托马斯·阿奎那的“第四路证明”。",
+        "location": "Monologion, Prologue & Chs. 1–80（Schmitt I:7–87）",
+        "closeReading": "全书呈现出一座逻辑极为严密的理性神学大厦：1）**序言的惊人承诺**：安瑟伦坦白写下“修士们要求我绝不用圣经权威压服读者，凡结论必以理性必然性使人信服”，同时声明凡与奥古斯丁《论三位一体》抵触之处绝非本意；2）**四重起步论证（第 1–4 章）**：由善、伟大、存在本身与存在尊严等级四路出击，一步步锁死“存在且仅存在一个凭自身而为至善至大者的最高本性”；3）**属性与创世演绎（第 5–28 章）**：严密区分“由某物所造”与“无中生有”（ex nihilo，强调“无”绝非某种原材料），证明最高本性必绝对单纯、不占空间且超越时间流逝；4）**圣言与三位一体（第 29–65 章）**：借鉴奥古斯丁心灵结构，论证最高本性借内在自我言说生发永恒“圣言”，并与之互爱流溢出圣灵。",
+        "sources": [
+          {
+            "label": "SEP · Anselm of Canterbury §2",
+            "url": "https://plato.stanford.edu/entries/anselm/"
+          },
+          {
+            "label": "Fordham Medieval Sourcebook · Monologion",
+            "url": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "anselm:work:monologion:sec:ch1-4-degrees-goodness",
+          "kind": "chapter",
+          "name": "第 1–4 章·“唯凭理性”的四重存在等级论证：从分有之善到至上本性",
+          "title": "《独白》第 1–4 章·“唯凭理性”的四重存在等级论证：从分有之善到至上本性",
+          "location": "Monologion, Prologue & Chs. 1–4（Schmitt I:7–18）",
+          "text": "假定世间存在一位从未听过福音或拒信启示的人，他单凭日常经验与理性能否发现上帝？第 1–4 章给出四条层层加固的柏拉图式后验路径：第 1 章从**善的多样性**切入——马匹之善、正义之善与有用之善虽各不相同，却共同分有“善”这一性质，因此必有一个**凭自身而善的至高之善**（per se bonum），一切他物皆因分有它才称为善；第 2 章以“伟大”（非空间尺寸，而是智性尊严）重演同一推演；第 3 章直击**存在本身**——凡存在者必有所凭以存在，既然多物不能互为存在原因、也不可能出自“无”，万有终须追溯到唯一**凭自身而存在者**；第 4 章由马高于木、人高于马的**存在尊严等级**指出，阶梯绝不能无限向上延伸，必在唯一不可超越的最高本性处封顶。",
+          "editorialPassage": true,
+          "reference": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp",
+          "readingNote": {
+            "title": "精读要点：从柏拉图理念分有到阿奎那“第四路证明”——《独白》前四章的隐含公理是什么？",
+            "summary": "安瑟伦把经验中“或多或少的善与存在”当作必须追溯到唯一终极源头的阶梯，其核心隐含前提是“凡凭他者而具备某完满属性者，皆低于凭自身而具备该属性者”。",
+            "location": "Monologion, Chs. 1–4（尤其 Ch. 3 存在因果与 Ch. 4 排除无限倒退）",
+            "closeReading": "精读前四章最值得玩味之处在于比较第 1、4 章与第 3 章的逻辑强度：1）**对柏拉图式实在论的强依赖**：现代逻辑学家常质疑第 1 章的“单一原因公理”——为什么许多好东西（一把锋利的刀和一颗仁慈的心）必须分享同一个至高之善，而不是各自满足不同的好标准？安瑟伦背后依托的正是奥古斯丁与波爱修《哲学的慰藉》卷三的古典形而上学共识，即“善”与“存在”同构可比；2）**第 3 章的严密归谬**：安瑟伦细致排除“甲造乙、乙造甲”的循环因果与“无中自生”，进而证明“凭自身而存在者”只能唯一而非复数（若有多个凭自身存在者，它们所共享的“凭自身存在之能力”又会成为更根本的唯一本原）；3）**与阿奎那《神学大全》第四路的血缘**：阿奎那虽在《神学大全》拒绝了《宣讲》的先验本体论证明，其著名的“第四路（由完满等级推证最高存在）”却与《独白》第 1–4 章一脉相承。",
+            "sources": [
+              {
+                "label": "SEP · Anselm of Canterbury §2.1",
+                "url": "https://plato.stanford.edu/entries/anselm/"
+              },
+              {
+                "label": "Fordham Medieval Sourcebook · Monologion Chs. 1–4",
+                "url": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp"
+              }
+            ]
+          }
+        },
+        {
+          "id": "anselm:work:monologion:sec:ch7-15-creation-attributes",
+          "kind": "chapter",
+          "name": "第 7–15 章·“无中生有”语义辨析、最高本性的单纯性与诸完满属性",
+          "title": "《独白》第 7–15 章·“无中生有”语义辨析、最高本性的单纯性与诸完满属性",
+          "location": "Monologion, Chs. 7–8, 15–17（Schmitt I:20–32）",
+          "text": "既已证成最高本性创造万有，第 7–8 章立即遭遇棘手的语义陷阱：说上帝**“从无中造出万物”（ex nihilo）**，难道是把“无”（nihil）当成一块隐形黏土加以塑形？安瑟伦展现出典型的经院语义辨析功力，细数“由无而生”的三种可能读法，澄清它绝不意味“无”是某种原材料，而仅意指**“万物并非由任何先在质料造成，且在受造之前原本并不存在”**（正如说某人“无故悲伤”并非说有个叫“无故”的东西让他悲伤）。继而在第 15–17 章，安瑟伦确立推演神圣属性的黄金判准：**凡是“是之比非之绝对更好”（quod melius est ipsum quam non ipsum）的一切纯完满性质**（如生命、智慧、公正、真、善），都必须归于最高本性；且因最高本性绝无组成部分，它并非“拥有”公正，而是**“它自身就是公正本身”**——由此奠定绝对的**神圣单纯性**。",
+          "editorialPassage": true,
+          "reference": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp",
+          "readingNote": {
+            "title": "精读要点：“是之比非之绝对更好”规则——《宣讲》本体论论证的“伟大性”标准早在《独白》第 15 章就已锻造完成",
+            "summary": "安瑟伦把相对优势（如“金子比铅贵但人不如金子则荒谬”）与无条件纯完满（如智慧、公正）严格剥离，为推演全部神圣属性提供了统一公式。",
+            "location": "Monologion, Ch. 8（辨析 ex nihilo）& Ch. 15–17（单纯性与绝对完满属性）",
+            "closeReading": "精读第 7–17 章能看到安瑟伦作为杰出逻辑语义学家的另一面：1）**消解量化词“无”的实体化幻觉（第 8 章）**：通过分析日常拉丁语里 *nihil* 的语法欺骗性，安瑟伦示范了如何借语言分析破除形而上学伪问题——这一思路几乎与当代分析哲学解散“无”（nothingness）的语法谬误如出一辙；2）**“正义而非有正义”（第 16–17 章）**：如果上帝只是“分有正义”，那正义就会高于上帝，破坏上帝作为最高本性的定义；因此上帝的一切属性在本体上全数合一，不存在“上帝实体 + 一堆附挂属性”的复合结构，这也直接衔接了《宣讲》第 5 章对“不可设想比之更伟大者必具备一切绝对更好属性”的演绎。",
+            "sources": [
+              {
+                "label": "SEP · Anselm of Canterbury §2.2",
+                "url": "https://plato.stanford.edu/entries/anselm/"
+              },
+              {
+                "label": "SEP · Divine Simplicity",
+                "url": "https://plato.stanford.edu/entries/divine-simplicity/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "anselm:work:monologion:sec:ch29-65-word-trinity",
+          "kind": "chapter",
+          "name": "第 29–65 章·内在言说（locutio）、永恒圣言与三位一体之理性类比",
+          "title": "《独白》第 29–65 章·内在言说（locutio）、永恒圣言与三位一体之理性类比",
+          "location": "Monologion, Chs. 10, 29–36, 48–65（Schmitt I:24–25, 47–55, 63–77）",
+          "text": "如何单凭理性理解最高本性何以“三位一体”？安瑟伦先在第 10 章区分三种“言说”——发声说出的字词、心里默念的符号，以及工匠动手造物前在心智中直观事物的**自然普遍内在概念（locutio mentis）**。第 29–36 章据此论证：最高本性在创世之前即在自身理智中以完满内在言说构想万物并认识自身，这种对自身完满无缺的自我认识便是与最高本性同体共永的**圣言（Verbum / 子）**；继而在第 48–65 章，如同人类理性灵魂在**记忆、理智与爱**（直承奥古斯丁《论三位一体》卷九至十）的彼此涌流中构成统一镜像，最高本性与其圣言之间永恒对等的互爱便生发出与二者同质同尊的**爱（圣灵）**，从而以“同一本质内的源出关系”说明何以一神而三位。",
+          "editorialPassage": true,
+          "reference": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp",
+          "readingNote": {
+            "title": "精读要点：从奥古斯丁“心灵三一镜像”到经院语言哲学中的“自然概念”",
+            "summary": "安瑟伦把所有人类语言背后的共通心智表征称为“自然语词”，既借此架通三位一体神学，也为中世纪心灵语言（mental language）传统埋下重要伏笔。",
+            "location": "Monologion, Ch. 10（三重言说区分）& Chs. 64–67（理性认识最高本性的限度与类比镜像）",
+            "closeReading": "读至《独白》后半部尤其不可错过第 64–65 章极为清醒的**认识论自省**：尽管全书以惊人勇气试图“唯凭理性”推证三位一体，安瑟伦在第 64 章坦承人类有限理智根本无法像把握受造物那样直接穿透最高本性的不可言说之奥秘——我们借由人类灵魂这座“最接近上帝的镜子”（第 66–67 章）获得的不是对神性本质的穷尽直视，而是透过类比与必然理据所窥见的真实折射。这种既大胆动用逻辑推理、又敬畏神圣不可穷尽性的平衡姿态，恰恰是安瑟伦经院精神的真髓。",
+            "sources": [
+              {
+                "label": "SEP · Anselm of Canterbury §2.3",
+                "url": "https://plato.stanford.edu/entries/anselm/"
+              },
+              {
+                "label": "Fordham Medieval Sourcebook · Monologion",
+                "url": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "anselm:work:proslogion",
       "title": "宣讲",
-      "aliases": [],
+      "aliases": [
+        "Proslogion",
+        "信仰寻求理解"
+      ],
       "year": "1077–1078",
+      "maturity": "deep",
+      "description": "西洋哲学史上最凝练也最具争议的短篇奇作。安瑟伦将原书题为《信仰寻求理解》，以向神祈祷沉思的优美文体，在第 2–4 章浓缩出影响千年的纯先验“本体论论证”——仅凭“不可设想比之更伟大者”这一定义本身推出上帝必然在现实中存在且不能被设想为不存在，并收录同时代修士高尼罗以“最完美失落之岛”发难的反驳及安瑟伦的犀利答辩。",
+      "attribution": "1077–1078 年撰于贝克修道院；后依安瑟伦本人嘱咐，抄本须将马尔穆捷修士高尼罗《代愚人辩》（Liber pro insipiente）与安瑟伦《答高尼罗》（Responsio）一并附刻于卷末流传",
+      "edition": "序言、26 章及附高尼罗往复辩论；Schmitt 标准拉丁版 Opera Omnia I:89–139；英译 Davies & Evans（Oxford 1998:82–122）；中文通行傅乐安、浦立民等译本",
+      "source": "https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp",
+      "catalog": "https://plato.stanford.edu/entries/anselm/",
+      "readingNote": {
+        "title": "全书导读：《宣讲》绝不只包含第 2–4 章几百字——全书 26 章是一场从“不可设想更伟大者”推出全部神圣属性的宏大祈祷沉思",
+        "summary": "安瑟伦把全书写成与上帝对话的“宣讲”（allocutio），先用“唯一论证”突破存在关隘，再用同一公式在后续 22 章里逐一推证全能、慈悲、永恒与超越可思之光。",
+        "location": "Proslogion, Prooemium, Chs. 1–26 & Gaunilo Exchange（Schmitt I:93–139）",
+        "closeReading": "精读《宣讲》须打破两项顽固的教科书成见：1）**《宣讲》并非无视信仰的纯世俗逻辑游戏**：第 1 章是一篇深情撼人的向上帝祈求光照的祷词，结尾铸就千古名言**“我绝非为了相信而寻求理解，而是为了理解而相信（Credo ut intelligam）”**；2）**第 15 章的惊人反转**：许多读者以为安瑟伦狂妄地宣称人类理性完全框定了上帝，却忘了他在第 15 章赫然写道——上帝不仅是“不可设想比之更伟大者”，而且是**“比所能设想的一切更为伟大者”（quiddam maius quam cogitari possit）**！因为若上帝不是比人类有限心智所能穷尽设想的一切还要伟大，我们反而能设想某种超出自身心智的更伟大者。正是这一辩证翻转，把《宣讲》推入了逻辑严密性与神秘敬畏感浑然交融的崇高境界。",
+        "sources": [
+          {
+            "label": "SEP · Anselm of Canterbury §3",
+            "url": "https://plato.stanford.edu/entries/anselm/"
+          },
+          {
+            "label": "SEP · Ontological Arguments",
+            "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "anselm:work:proslogion:sec:ch1-2-unum-argumentum",
+          "kind": "chapter",
+          "name": "序言与第 1–2 章·“信仰寻求理解”与本体论核心推证",
+          "title": "《宣讲》序言与第 1–2 章·“信仰寻求理解”与本体论核心推证",
+          "location": "Proslogion, Prooemium & Chs. 1–2（Schmitt I:93–102）",
+          "text": "序言交代全书缘起：安瑟伦遍寻一个单凭自身便足以证明上帝存在与至善的**“唯一论证”（unum argumentum）**，终于在绝望欲弃之际豁然贯通。第 1 章以“我信，故我理解”恳求开启理智后，第 2 章以震撼哲史的归谬法展开推证：我们相信上帝是**“不可设想比之更伟大者”（aliquid quo nihil maius cogitari possit）**。纵使《诗篇》中那位“心里说没有上帝的**愚人**”（insipiens）听见这句话，也明白其含义，故“不可设想比之更伟大者”至少**存在于他的理智中**（in intellectu，犹如画家动手前心里的画作）。然而，它绝不可能**仅仅**存在于理智中：因为倘若它只存于理智中，我们便可以设想它同时在**现实中存在**（in re），而同时在现实中存在比仅仅存在于理智中**更为伟大**；于是，那个原本“不可设想比之更伟大者”竟然变成了“可以设想比之更伟大者”，陷入彻底的逻辑矛盾！由此必得结论：它毫无疑问既存在于理智中，也存在于现实中。",
+          "editorialPassage": true,
+          "reference": "https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp",
+          "readingNote": {
+            "title": "精读要点：从“理智中存在”一跃跨入“现实中存在”——千年论战的真正火药桶究竟埋在哪一步？",
+            "summary": "安瑟伦这一步极简归谬像试金石般照出了西方哲学关于“存在究竟是不是一种属性/完满性”的全部根本分歧。",
+            "location": "Proslogion, Ch. 2（Schmitt I:101–102；对照阿奎那 ST I q.2 a.1 与康德 CPR A592/B620）",
+            "closeReading": "细拆第 2 章推证，历史上几乎所有重量级反驳都精准命中其中两处关节：1）**“现实存在是否让一物更伟大？”（康德式批判）**：安瑟伦明确预设“既在心中又在现实中存在”比“只在心中存在”更伟大；七百年后，康德在《纯粹理性批判·先验理想》给出经典一击——**“存在不是实在的谓词”**（一百个现实银币的概念内容绝不比一百个想象银币多出哪怕一个铜板，存在只是把概念连同其全部谓词一起实存于世的系词位置），因而把存在塞进定义里只是同语反复；2）**“定义本身能否被清晰理解？”（阿奎那与莱布尼茨式追问）**：托马斯·阿奎那在《神学大全》I, q.2, a.1 指出，并非人人听到“上帝”一词就承认它意指“不可设想更伟大者”，即便承认，概念中的推演也无法越过心智界限断言心外实存；而莱布尼茨在重审笛卡尔第五沉思的本体论证明时也提醒，必须先证明“最完满者”这一概念本身无内在矛盾（可能存在），否则论证尚不完备。",
+            "sources": [
+              {
+                "label": "SEP · Ontological Arguments §2",
+                "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+              },
+              {
+                "label": "IEP · Anselm: Ontological Argument",
+                "url": "https://iep.utm.edu/anselm-ontological-argument/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "anselm:work:proslogion:sec:ch3-4-necessary-existence",
+          "kind": "chapter",
+          "name": "第 3–4 章·“不能设想其不存在”的模态跃升与辨析“愚人心里说”",
+          "title": "《宣讲》第 3–4 章·“不能设想其不存在”的模态跃升与辨析“愚人心里说”",
+          "location": "Proslogion, Chs. 3–4（Schmitt I:102–104）",
+          "text": "第 3 章将论证推进到更深的模态维度，被二十世纪哲学家（如马尔科姆、哈茨霍恩与普兰丁格）视作比第 2 章更具免疫力的**“模态本体论论证”**：我们完全可以设想某种**“不可能被设想为不存在”**的存在者，而这种必然存在者显然比任何**“可以被设想为不存在”**的偶然存在者更为伟大；因此，倘若“不可设想比之更伟大者”竟能被设想为不存在，那它就不再是“不可设想比之更伟大者”——矛盾！故上帝不仅事实上存在，而且**真实存在到根本不能被设想为不存在**，唯有上帝拥有此种绝对必然存在，其余一切受造物皆可被设想为不存在。第 4 章随即回应显见的反问：既然上帝不能被设想为不存在，愚人为何还能“在心里说没有上帝”？安瑟伦区分了**两种“思想”（cogitare）方式**：一是只机械念出**字词语音**（如嘴里念叨“火是水”），二是真正领会语词所指的**事物本质本身**——愚人只在第一种表层字面意义上说出了“没有上帝”，凡真正洞彻上帝本质之人绝无可能设想其不存在。",
+          "editorialPassage": true,
+          "reference": "https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp",
+          "readingNote": {
+            "title": "精读要点：第 3 章究竟是“第二个独立的模态证明”，还是第 2 章的深化延伸？",
+            "summary": "当代分析哲学围绕第 3 章爆发了热烈重估：它不再主张“单纯存在是完满性”，而是主张“必然存在（而非偶然存在）属于最高伟大性”，从而试图绕开康德对“存在非谓词”的经典封杀。",
+            "location": "Proslogion, Chs. 3–4（Schmitt I:102–104）",
+            "closeReading": "精读第 3–4 章能看清本体论论证为何历千年而不死：1）**现代模态逻辑的复活**：20 世纪哲学家诺曼·马尔科姆指出，康德虽驳倒了“存在本身是谓词”，却未驳倒“必然存在（独立不依赖他物、无始无终）高于偶然存在”这一模态层级；普兰丁格更利用 S5 模态逻辑推演“倘若一个具有最大伟大性（在所有可能世界中都存在）的存在者至少在某个可能世界中是可能的，那么它就在现实世界中必然存在”——不过批评者随即回击：我们凭什么在证明上帝存在前，先验断言这样一个必然存在者是“可能的”？2）**第 4 章的语义洞见**：安瑟伦对“想一个词”与“想词所指的事物本身”的敏锐划分，展现了他深厚的逻辑语言功底，也直接呼应他在《答高尼罗》中对概念理解边界的精密辩护。",
+            "sources": [
+              {
+                "label": "SEP · Anselm of Canterbury §3.2",
+                "url": "https://plato.stanford.edu/entries/anselm/"
+              },
+              {
+                "label": "SEP · Ontological Arguments §§4–5",
+                "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "anselm:work:proslogion:sec:gaunilo-reply",
+          "kind": "chapter",
+          "name": "附《高尼罗代愚人辩》与《安瑟伦答辩》·“最完美失落之岛”攻防战",
+          "title": "《宣讲》附《高尼罗代愚人辩》与《安瑟伦答辩》·“最完美失落之岛”攻防战",
+          "location": "Gaunilonis Liber pro Insipiente §§1–8 & Anselmi Responsio §§1–10（Schmitt I:125–139）",
+          "text": "《宣讲》甫一传抄，法国马尔穆捷修道院年迈修士**高尼罗**便以一篇锋利短文《代愚人辩》向安瑟伦发难，核心推出哲学史上最著名的**类比归谬反例（§6）**：有人传说大洋深处有一座富饶胜过世间一切岛屿的**“失落之岛”**（比任何其他岛屿更完美的岛）；如果照搬安瑟伦的推理，既然我听懂了“比所有岛屿都更完美的岛”，它若不存在于现实中，任何一块真实荒岛岂不都比它更伟大？于是这座神话海岛竟单凭定义就被“证明”真实存在了！高尼罗直言，任何听众都会认为发此议论者简直是个大傻瓜。**安瑟伦《答高尼罗》**毫无愠怒，反倒盛赞高尼罗的锐利并嘱托后世务必把双方辩论合抄流传，继而以精准逻辑反击（§§1–3）：你的反例把我的公式篡改成了“比所有**既定同类物**（岛屿）更伟大者”，而一座海岛无论多么丰饶，本质上仍是受时空局限、可以被设想为不存在的偶然有限物；**唯有“不可设想比之更伟大者”这一绝对无上限概念**，因其既无开端亦无终结与局限，才能推出“不可设想其不存在”的必然实存。",
+          "editorialPassage": true,
+          "reference": "https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp",
+          "readingNote": {
+            "title": "精读要点：为何安瑟伦坚持认为“最完美海岛”的荒谬根本伤不到“不可设想比之更伟大者”？",
+            "summary": "这场十一世纪的修道院书信交锋堪称哲学史上最优雅的同行评审范本——安瑟伦直指“岛屿”这一有限概念本身就容不下无上限的“最大伟大性”。",
+            "location": "Pro Insipiente §6；Responsio §§1–4, 8（Schmitt I:128, 130–134, 137）",
+            "closeReading": "细读这场千年交锋，可见双方各自击中对方的要害：1）**安瑟伦对“最大海岛”概念内爆的揭露（《答辩》§3）**：凡属于空间有限体（如岛屿、骏马、数字）的东西，都没有内在的“最大上限”——无论一座岛多富饶，你总能再多加一棵椰子树或一里海岸线，因此“不可设想比之更完美的岛”本身就是一个自相矛盾的空概念；反观知识、善、力量与必然存在则具备无局限的纯完满顶点，故安瑟伦的逻辑独独适用于绝对至高者而不适用于海岛；2）**高尼罗另一记常被忽视的暗箭（§4–5）**：高尼罗还质疑，我们根本不像认识眼前的人那样认识上帝的本质，听到“不可设想比之更伟大者”时只是一串抽象字音，何以证明它真在理智中被清晰理解了？安瑟伦在《答辩》§8 巧妙回应：我们可以借**由低至高的等级类推**（从较小之善向上攀登至无上之善）真正形成这一概念的理智把握——从而悄悄把《独白》的等级思想重新接回《宣讲》之中。",
+            "sources": [
+              {
+                "label": "Fordham Medieval Sourcebook · Gaunilo & Anselm's Reply",
+                "url": "https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp"
+              },
+              {
+                "label": "SEP · Anselm of Canterbury §3.3",
+                "url": "https://plato.stanford.edu/entries/anselm/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "anselm:work:cur-deus-homo",
+      "title": "上帝为何化身为人",
+      "aliases": [
+        "Cur Deus Homo",
+        "Why God Became Man"
+      ],
+      "year": "1095–1098",
+      "maturity": "deep",
+      "description": "西方基督教救赎论史上划时代的哲理对话录。安瑟伦与聪敏的门生博索展开步步紧逼的问答，果断宣布“暂且撇开基督不谈”（remoto Christo），彻底清算教父时期流行的“向魔鬼付赎金论”，单凭罪的本质、宇宙秩序正义与人的无限债负，系统建构起影响整个中世纪与宗教改革的“补赎论”（satisfaction theory），论证上帝化身为人并自愿受死何以具有严格的理性必然性。",
+      "attribution": "1095 年动笔于坎特伯雷，1098 年流亡意大利南部的卡普阿围城营地与圣萨尔瓦多修院定稿，全书分两卷",
+      "edition": "序言及两卷（卷一 25 章、卷二 22 章）；Schmitt 标准拉丁版 Opera Omnia II:37–133；英译 Davies & Evans（Oxford 1998:260–356）",
+      "source": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp",
+      "catalog": "https://plato.stanford.edu/entries/anselm/",
+      "readingNote": {
+        "title": "全书导读：《上帝为何化身为人》不是封闭的教内说教，而是安瑟伦用理性对话回应“非信徒最尖锐质疑”的巅峰之作",
+        "summary": "门生博索直言不讳地转述犹太教徒、穆斯林与理性批评者的诘难：“全能上帝为何不直接一句话赦免人类，反要降格受苦惨死在十字架上？”安瑟伦由此展开一场气势磅礴的必然理据推演。",
+        "location": "Cur Deus Homo, Preface, Lib. I Chs. 1–25 & Lib. II Chs. 1–22（Schmitt II:42–133）",
+        "closeReading": "读本书最须注意安瑟伦如何彻底改写了此前千年的救赎范式：1）**废除“魔鬼权利论”**：自奥利金、奥古斯丁以降，古代教父常把十字架解释成上帝向魔鬼支付赎金（甚至设“鱼钩诱饵”骗魔鬼吞下基督神性）以赎回堕落人类；安瑟伦在卷一第 7 章一举斥之为荒谬——魔鬼本是反叛的奴仆，对人类和上帝丝毫没有任何合法“权利”，救赎绝非上帝与魔鬼之间的交易，而是恢复**宇宙道德秩序的正义**；2）**“暂置基督不论”的方法论魄力**：序言声明全书先假装世上从未听闻基督其人，仅凭人性受造目的与罪的后果推导，最终必然推出“唯有神人合一者自愿献出无限价值的生命，人类才可能得救”；3）**后世回响与争论**：阿奎那高度吸收了安瑟伦的补赎结构，而 12 世纪的阿伯拉尔（在《罗马书注疏》中）则转而强调十字架重在以无限大爱唤醒人类内在悔改的“道德典范论”，形成基督教伦理史上两大经典对照。",
+        "sources": [
+          {
+            "label": "SEP · Anselm of Canterbury §5",
+            "url": "https://plato.stanford.edu/entries/anselm/"
+          },
+          {
+            "label": "Fordham Medieval Sourcebook · Cur Deus Homo",
+            "url": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "anselm:work:cur-deus-homo:sec:book1-honor-debt",
+          "kind": "chapter",
+          "name": "卷一前半·“暂置基督不论”、罪作为亏欠荣耀与“非惩罚即补赎”律",
+          "title": "《上帝为何化身为人》卷一前半·“暂置基督不论”、罪作为亏欠荣耀与“非惩罚即补赎”律",
+          "location": "Cur Deus Homo, Preface & Lib. I Chs. 7, 11–15（Schmitt II:42–43, 55–59, 68–73）",
+          "text": "在卷一第 7 章彻底否定魔鬼对人类拥有任何合法权利之后，安瑟伦在第 11–15 章直指问题的哲学核心：**什么是罪？为什么全能上帝不能仅凭一声宽恕令便一笔勾销罪过？**安瑟伦界定，一切理性受造物的全部意志本应顺服上帝旨意，这正是受造物亏欠造物主的“荣耀”；因此**“犯罪无非是不归还上帝所当得之物”**（non reddere Deo debitum）。如果上帝不经任何补偿或惩戒就凭空免罪，那么在宇宙道德秩序中，违法者与守法者、不义与正义就会落得同等下场，整个宇宙的合宜之美（pulchritudo ordinis）便告失序，这是违背上帝自身至高正义的。由此立起全书铁律：**一切罪过必循“非惩罚即补赎”（aut poena aut satisfactio）二择其一**——要么罪人承受公义惩罚，要么他不仅偿还原本夺走之物，还须额外奉上超过冒犯重量的**补赎**（satisfactio），以抚平对神圣荣耀的损伤。",
+          "editorialPassage": true,
+          "reference": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp",
+          "readingNote": {
+            "title": "精读要点：“上帝的荣耀并非虚荣自尊”——读懂安瑟伦“宇宙正义秩序”而非狭隘封建面子观",
+            "summary": "常见浅读把安瑟伦说成照搬封建领主“伤面子就得赔礼”的狭隘法理，但卷一第 15 章早已明言上帝自身完美无缺、丝毫不会受损，受损的实是宇宙秩序与人自身的存在归宿。",
+            "location": "Cur Deus Homo, Lib. I Chs. 11–15（尤其 Ch. 15 辨析上帝荣耀自身不可增减）",
+            "closeReading": "细读第 11–15 章须避开一大误读：1）**“荣耀”（honor）的本体论深度**：安瑟伦确实借用了中世纪罗马法与封建法中 *satisfactio*（补赎，而非现代新教后来演变的“代受刑罚”penal substitution！）的语汇，但他在第 15 章郑重澄清，没有任何受造物的悖逆能真正减损上帝自身的完满幸福；所谓“维护上帝荣耀”，实质上是维护万有按各自位分顺从至善的**客观正义秩序**——就像一个违抗自然律的病人最终摧毁的是自己的秩序与尊严；2）**补赎与惩罚的根本区别**：注意安瑟伦绝不是说“基督替人类挨了上帝暴怒的鞭子”（那是十六世纪以后刑罚替代论的改写）；恰恰相反，在安瑟伦的“非惩罚即补赎”公式里，**补赎正是为了避免惩罚而以甘心顺服献上的超额荣耀礼物**。",
+            "sources": [
+              {
+                "label": "SEP · Anselm of Canterbury §5",
+                "url": "https://plato.stanford.edu/entries/anselm/"
+              },
+              {
+                "label": "Fordham Medieval Sourcebook · Cur Deus Homo Book I",
+                "url": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp"
+              }
+            ]
+          }
+        },
+        {
+          "id": "anselm:work:cur-deus-homo:sec:book1-end-impossibility",
+          "kind": "chapter",
+          "name": "卷一第 20–25 章·罪的无限分量与人类无力自救的终极僵局",
+          "title": "《上帝为何化身为人》卷一第 20–25 章·罪的无限分量与人类无力自救的终极僵局",
+          "location": "Cur Deus Homo, Lib. I Chs. 20–25（Schmitt II:86–96）",
+          "text": "博索追问：人类能否靠日后痛悔行善、祷告斋戒与一生顺服来向神补赎？安瑟伦在卷一第 20–21 章抛出震撼人心的思想实验：倘若你面前摆着整个受造宇宙乃至无数个世界，只要你轻轻违背上帝旨意哪怕仅仅“瞥一眼”，便能拯救全部宇宙免于毁灭——你该不该犯这极微小的一罪？博索答曰“绝不该”，因为上帝的无限尊严胜过一切受造物之和！这便暴露出罪的惊人份量：**任何一桩违逆无限上帝的罪，其补赎价值都必须大于“除上帝以外的一切受造存在之和”**。更致命的是，人日后所能做到的一切善行、顺服与敬虔，本就是他作为受造物**当下原本就欠上帝的义务**，根本拿不出任何多余的“盈余”去抵偿旧债！卷一遂在第 25 章收束于一场冷酷绝境：人类既然连分毫旧债都无力偿还，单凭自身便彻底与得救无缘。",
+          "editorialPassage": true,
+          "reference": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp",
+          "readingNote": {
+            "title": "精读要点：“你所做的一切善行本来就已经欠着上帝”——安瑟伦如何锁死功德自救的后路？",
+            "summary": "卷一末尾那场关于“极小之罪 vs 整个宇宙”的思想实验，将人类伦理困境推至逻辑死角，从而把全书戏剧性地逼向卷二“神人合一”的唯一出口。",
+            "location": "Cur Deus Homo, Lib. I Ch. 21（Quanti ponderis sit peccatum）& Chs. 22–25",
+            "closeReading": "精读卷一第 21 章博索感叹“你把罪的分量说得太令我惊骇了”的名场面，可见安瑟伦步步封堵的严密推理：1）**“欠债无法用未来的本分义务抵销”**：正如一个已经欠下巨债的仆人，哪怕明天开始每天按时干活不偷懒，那也只是履行明天的本职，丝毫无法减少昨天欠下的本金；2）**“无法偿还并不免除责任”**：博索曾试探发问，既然人类因堕落彻底丧失了还债能力，无能为力岂非应当免责？安瑟伦在第 24 章严厉驳回——倘若一个仆人明知主人交代重任，却自己跳进无底深坑摔断双腿导致无法履职，这种自招的“无能”非但不能开脱罪责，反而正是他原初过犯的延续，由此把“人必须还债、却绝无能力还债”的悖论锁死到了极致。",
+            "sources": [
+              {
+                "label": "Fordham Medieval Sourcebook · Cur Deus Homo I.20–25",
+                "url": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp"
+              },
+              {
+                "label": "SEP · Anselm of Canterbury §5",
+                "url": "https://plato.stanford.edu/entries/anselm/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "anselm:work:cur-deus-homo:sec:book2-god-man-satisfaction",
+          "kind": "chapter",
+          "name": "卷二·神人合一（Deus-Homo）的必然性与自愿献祭的超额补赎",
+          "title": "《上帝为何化身为人》卷二·神人合一（Deus-Homo）的必然性与自愿献祭的超额补赎",
+          "location": "Cur Deus Homo, Lib. II Chs. 6–7, 11, 14, 18–20（Schmitt II:101–103, 108–115, 126–132）",
+          "text": "卷二开篇即亮出全书题旨的必然解：既然上帝创世造人的崇高目的（使理性受造物共享永恒幸福）绝不会因人类堕落而落空，补赎就必须完成；然而，**唯有上帝有能力支付**大于全部受造物之和的无限补赎，**唯有作为亚当后裔的人类负有义务支付**这一债负——**因此，完成补赎者必然同时是完全的上帝与完全的人，即“神人”（Deus-Homo）！**更进一步（卷二第 11、14、18 章），神人基督因全然无罪，本不负有任何受死的义务（死仅是罪人的工价）；当他并非被迫、而是为了坚守真理与公义而**全然自愿地献出自己价值无限的生命**，这份无义务之赠礼就构成了超越全人类古往今来一切罪债的**超额功德**。上帝慈悲与正义遂在十字架上臻于完美和解：父神既未纵容罪恶，又将基督因无私献祭所赢得的无限奖赏转赠给与他血脉相连的受造人类。",
+          "editorialPassage": true,
+          "reference": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp",
+          "readingNote": {
+            "title": "精读要点：从“必然性”与“自由”的微妙辩证看基督受死何以既合乎理性必然又出于绝对自由？",
+            "summary": "安瑟伦在卷二第 17 章精妙区分“外在强制的必然”（necessitas praecedens）与“发自神圣信实与自由选择的后续必然”（necessitas sequens），破解了“必然救赎是否剥夺上帝自由”的终极追问。",
+            "location": "Cur Deus Homo, Lib. II Chs. 6–7, 11, 17–19（Schmitt II:101–102, 122–131）",
+            "closeReading": "精读卷二须留意两处与波爱修遥相呼应的精深论证：1）**两类必然性的模态区分（II.17）**：博索质问，既然你说上帝“必然”化身为人救赎人类，岂不把上帝绑在了宿命铁律上？安瑟伦借用自波爱修《哲学的慰藉》卷五的逻辑利器作答——上帝不受任何先在外部力量强迫（无“先在必然”），所谓必然乃是上帝既已自由立意造人至善、便永不背弃自身永恒良善品格的“后续必然”，这种不可动摇的信实非但不是自由的欠缺，反而是自由的最高完满；2）**“谁曾杀害无罪者”的终极价码（II.14）**：博索承认，宁可令无数世界毁灭也不能伤害无罪神人的生命——因此基督自愿交出这一生命所换得的正面道德价值，在逻辑上必然压倒并淹没宇宙间全部罪恶的负面分量，全书由此以博索心悦诚服的叹服圆满收束。",
+            "sources": [
+              {
+                "label": "SEP · Anselm of Canterbury §5",
+                "url": "https://plato.stanford.edu/entries/anselm/"
+              },
+              {
+                "label": "Fordham Medieval Sourcebook · Cur Deus Homo Book II",
+                "url": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "anselm:work:three-treatises",
+      "title": "论真理、论自由选择与论魔鬼的堕落",
+      "aliases": [
+        "De Veritate, De Libertate Arbitrii, De Casu Diaboli",
+        "三篇对话录"
+      ],
+      "year": "约1080–1090",
       "maturity": "guided",
-      "description": "第二至四章提出著名的上帝存在本体论论证，并附收录同时代修士高尼罗“最完美海岛”反驳及安瑟伦的答辩。",
-      "readingNote": null,
+      "description": "安瑟伦在贝克修院执教期间相继撰写的姊妹篇哲理对话三部曲，共同构筑了中世纪最具独创性的真理观与意志自由学说：以“唯心智可觉察的正当性”（rectitudo）统一命题真理、行动真理与存在真理；将自由选择重新界定为持守正义而非任性犯罪的能力；并借天使堕落剖析“趋向自身福祉”（affectio commodi）与“趋向正义本身”（affectio iustitiae）的双重意志冲动。",
+      "attribution": "约 1080–1090 年师徒对话体写就；安瑟伦本人在《论真理》序言声明此三篇彼此衔接、宜按序连读",
+      "edition": "Schmitt 标准拉丁版 Opera Omnia I:169–276；英译 Davies & Evans（Oxford 1998:151–232）",
+      "source": "https://sourcebooks.fordham.edu/basis/anselm-intro.asp",
+      "catalog": "https://plato.stanford.edu/entries/anselm/",
+      "readingNote": {
+        "title": "导读提示：为什么安瑟伦说“能够犯罪不仅不是自由，反而会减损自由”？",
+        "summary": "这组三部曲以“正当性”（rectitudo）一根金线贯穿认识论与伦理学，其首创的“双重意志冲动论”两百年后成为邓斯·司各脱意志主义伦理学的直接源头。",
+        "location": "De Veritate Ch. 11–12；De Libertate Arbitrii Ch. 1–3；De Casu Diaboli Ch. 12–14（Schmitt I:191–196, 207–212, 251–258）",
+        "closeReading": "精读此三部曲可见安瑟伦绝非仅有本体论证明一位独门绝技：1）**“真理即正当性”**（《论真理》第 11 章）：一个陈述句为真，是因为它履行了表达实情的应有功用；一件事物为真，是因为它符合神圣理念的应然；一种意志为正义，则是为了正当性本身而持守正当性；2）**颠覆性的自由定义**（《论自由选择》第 1、3 章）：如果自由等于“能犯罪也能不犯罪”，那么永不能犯罪的上帝与善天使岂非最不自由？安瑟伦遂将自由选择重新定义为“为了正当性自身而持守意志正当性的能力”（potestas servandi rectitudinem voluntatis propter ipsam rectitudinem）；3）**“双冲动论”与自由抉择的诞生**（《论魔鬼的堕落》第 12–14 章）：倘若一个天使只有追求自身快乐的冲动（affectio commodi），他就会机械追利而无从自主；正是上帝同时赋予了“为正义本身爱正义”的第二冲动（affectio iustitiae），理性主体才首次获得克制私利或纵欲堕落的真实道德自由。",
+        "sources": [
+          {
+            "label": "SEP · Anselm of Canterbury §4",
+            "url": "https://plato.stanford.edu/entries/anselm/"
+          },
+          {
+            "label": "The Latin Library · Anselm",
+            "url": "https://www.thelatinlibrary.com/anselm.html"
+          }
+        ]
+      },
       "sections": []
     }
   ]

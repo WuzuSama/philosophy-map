@@ -66,10 +66,10 @@
 | **Batch 9** | 后康德观念论与十九世纪转折：`fichte` 费希特、`schelling` 谢林、`schopenhauer` 叔本华、`comte` 孔德、`tocqueville` 托克维尔 | ✅ 已完成 | 5 人全数升至 `deep`，完成 13 部核心原著（+6 辅助）共 37 个章段、55 份 `readingNote` 及 12 条边升级 + 4 条新边，修复 `montesquieu-tocqueville` 失效 SEP 链接 |
 | **Batch 10** | 心理学、实用主义与马克思主义：`brentano` 布伦塔诺、`peirce` 皮尔士、`james` 威廉·詹姆斯、`engels` 恩格斯、`lenin` 列宁 | ✅ 已完成 | 5 人全数升至 `deep`，完成 19 部核心原著（+6 辅助，含列宁 4 部主著 12 节）共 52 个章段、77 份 `readingNote` 及 9 条边升级 + 10 条新边 |
 | **Batch 11** | 文艺复兴人文与近代开端：`machiavelli` 马基雅维利、`erasmus` 伊拉斯谟、`thomas-more` 托马斯·莫尔、`guicciardini` 圭恰迪尼、`bacon` 培根 | ✅ 已完成 | 5 人全数升至 `deep`，完成 13 部核心原著（+7 辅助）共 38 个章段、58 份 `readingNote` 及 10 条边升级 + 5 条新边，并与 Batch 9 双端合拢 `bacon-comte` 至章段级 |
-| **Batch 12** | 近代自然法、心身问题与启蒙：`grotius` 格劳秀斯、`elisabeth` 波希米亚的伊丽莎白、`vico` 维柯、`montesquieu` 孟德斯鸠、`voltaire` 伏尔泰 | ⏳ 待开始 | — |
-| **Batch 13** | 功利与早期女权 + 拉丁经院上：`bentham` 边沁、`wollstonecraft` 沃斯通克拉夫特、`boethius` 波爱修、`anselm` 安瑟伦、`abelard` 阿伯拉尔 | ⏳ 待开始 | — |
-| **Batch 14** | 经院晚期与伊斯兰哲学上：`scotus` 邓斯·司各脱、`ockham` 奥卡姆的威廉、`farabi` 法拉比、`avicenna` 伊本·西那、`ghazali` 安萨里 | ⏳ 待开始 | — |
-| **Batch 15** | 伊斯兰—犹太下与晚古罗马：`averroes` 阿威罗伊、`maimonides` 迈蒙尼德、`plotinus` 普罗提诺、`sextus` 塞克斯都·恩披里柯、`cicero` 西塞罗 | ⏳ 待开始 | — |
+| **Batch 12** | 近代自然法、心身问题与启蒙：`grotius` 格劳秀斯、`elisabeth` 波希米亚的伊丽莎白、`vico` 维柯、`montesquieu` 孟德斯鸠、`voltaire` 伏尔泰 | ✅ 已完成 | 5 人全数升至 `deep`，完成 12 部核心原著（+7 辅助）共 35 个章段、47 份 `readingNote` 及 11 条边升级 + 12 条新边（48/48 外链 HTTP 200） |
+| **Batch 13** | 功利与早期女权 + 拉丁经院上：`bentham` 边沁、`wollstonecraft` 沃斯通克拉夫特、`boethius` 波爱修、`anselm` 安瑟伦、`abelard` 阿伯拉尔 | ✅ 已完成 | 5 人全数升至 `deep`，完成 14 部核心原著（+4 辅助）共 42 个章段、60 份 `readingNote` 及 12 条边升级 + 10 条新边（59/59 外链 HTTP 200，修复 2 处失效链接） |
+| **Batch 14** | 经院晚期与伊斯兰哲学上：`scotus` 邓斯·司各脱、`ockham` 奥卡姆的威廉、`farabi` 法拉比、`avicenna` 伊本·西那、`ghazali` 安萨里 | ✅ 已完成 | 5 人全数升至 `deep`，完成 12 部核心原著（+8 辅助）共 38 个章段、58 份 `readingNote` 及 13 条边升级 + 9 条新边（44/44 外链 HTTP 200） |
+| **Batch 15** | 伊斯兰—犹太下与晚古罗马：`averroes` 阿威罗伊、`maimonides` 迈蒙尼德、`plotinus` 普罗提诺、`sextus` 塞克斯都·恩披里柯、`cicero` 西塞罗 | ✅ 已完成 | 5 人全数升至 `deep`，完成 11 部核心原著（+7 辅助）共 35 个章段、53 份 `readingNote` 及 17 条边升级 + 8 条新边（59/59 外链 HTTP 200），并与 Batch 12/13/14 完成 7 条跨批边双端章段合拢 |
 | **Batch 16** | 罗马斯多葛与雅典智者/苏格拉底：`seneca` 塞涅卡、`marcus-aurelius` 马可·奥勒留、`zeno-citium` 基提翁的芝诺、`socrates` 苏格拉底、`protagoras` 普罗泰戈拉 | ⏳ 待开始 | — |
 | **Batch 17** | 埃利亚存在论与前苏格拉底上：`parmenides` 巴门尼德、`zeno-elea` 埃利亚的芝诺、`heraclitus` 赫拉克利特、`democritus` 德谟克利特、`pythagoras` 毕达哥拉斯 | ⏳ 待开始 | — |
 | **Batch 18** | 前苏格拉底自然哲学收官：`thales` 泰勒斯、`anaximander` 阿那克西曼德、`anaxagoras` 阿那克萨戈拉、`empedocles` 恩培多克勒 | ⏳ 待开始 | 4 人收官，102 位哲学家全员完成深度精读 |

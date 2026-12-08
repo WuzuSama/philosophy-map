@@ -4,78 +4,502 @@
   "shortName": "阿伯拉尔",
   "latin": "Peter Abelard",
   "aliases": [
-    "彼得·阿伯拉尔"
+    "彼得·阿伯拉尔",
+    "阿贝拉尔"
   ],
   "born": 1079,
   "died": 1142,
   "dates": "1079–1142",
   "era": "medieval",
   "domain": "religion",
-  "maturity": "catalog",
-  "summary": "12 世纪巴黎逻辑学与伦理学的耀眼革新者。阿伯拉尔在共相之争中力挫极端实在论，主张共相不是独立物而是指称事物共同状态的语词；在伦理学上大胆提出“善恶不在于外在行为结果，而在于行动者的内在同意与意图”。",
+  "maturity": "deep",
+  "summary": "十二世纪巴黎文艺复兴最具锋芒的逻辑学家、语言哲学家与伦理革新者。在共相大论战中，阿伯拉尔以犀利归谬击溃香浦的威廉先后两版实在论，主张共相不是独立于个体的实体，而是凭借个体共享的客观“状态”（status）执行普遍述谓的语词与概念；在《是与非》中以“由怀疑而探求真理”的辩证方法并列 158 组教父矛盾命题，奠定经院问难教学法；在晚年《伦理学（认识你自己）》中更颠覆重外在后果与苦修价目的旧传统，把“对恶的内在同意与意向”确立为善恶评判的唯一核心。",
+  "scopeNote": "出身布列塔尼骑士家庭，舍弃长子封地游学法兰西，先后师从极端唯名论者洛色林与巴黎圣母院名师、实在论领袖香浦的威廉，并在公开辩论中迫使后者两度修改共相立场而名震巴黎。约 1117 年因与才女爱洛伊丝秘密成婚遭其叔父雇凶阉割，二人双双遁入修道院却留下不朽书信；自传《苦难史》（Historia Calamitatum，约 1132）详记其跌宕生涯。其哲学神学著述横跨四大脉络：一是逻辑与共相评注《初学逻辑学》（Logica Ingredientibus，约 1115–1120）、《应请逻辑学》（Logica Nostrorum Petitioni Sociorum，约 1120–1124）及独立体系巨著《辩证法》（Dialectica）；二是辩证神学方法论《是与非》（Sic et Non，约 1121–1126）与屡遭教会谴责的三位一体神学论著（1121 年苏瓦松会议与 1140 年桑斯会议在明谷圣伯尔纳推动下两次判其命题异端）；三是晚年巅峰伦理名著《伦理学（认识你自己）》（Ethica / Scito te ipsum，约 1138–1139）与未完跨宗教对话《一位哲学家、一位犹太人与一位基督徒的对话》。",
   "source": "https://plato.stanford.edu/entries/abelard/",
+  "additionalSources": [
+    {
+      "label": "SEP · The Medieval Problem of Universals",
+      "url": "https://plato.stanford.edu/entries/universals-medieval/"
+    },
+    {
+      "label": "IEP · Peter Abelard",
+      "url": "https://iep.utm.edu/abelard/"
+    },
+    {
+      "label": "IEP · Abelard: Logic",
+      "url": "https://iep.utm.edu/abelard-logic/"
+    },
+    {
+      "label": "SEP · Medieval Theories of Conscience",
+      "url": "https://plato.stanford.edu/entries/conscience-medieval/"
+    }
+  ],
+  "corpus": {
+    "note": "《初学逻辑学》与《应请逻辑学》的标准拉丁批判版为 Bernhard Geyer 校订的 Peter Abaelards Philosophische Schriften（BGPTM 21, Münster 1919–1933），《解释篇评注》另有 Klaus Jacobi & Christian Strub 现代精校本（CCCM 206, 2010）；《辩证法》标准版为 L. M. de Rijk（Assen 1956/1970）；《是与非》标准批判版为 Blanche Boyer & Richard McKeon（University of Chicago Press 1976–1977）；《伦理学（认识你自己）》通行 David E. Luscombe 拉英对照精校本（Clarendon Press 1971）及 Rainer Ilgner 批判本（CCCM 190, 2001）。英译选集推荐 Paul Vincent Spade《Five Texts on the Mediaeval Problem of Universals》（Hackett 1994）与 Paul Vincent Spade 译《Ethical Writings》（Hackett 1995）。",
+    "references": [
+      {
+        "label": "SEP · Peter Abelard 主条目",
+        "url": "https://plato.stanford.edu/entries/abelard/"
+      },
+      {
+        "label": "The Logic Museum · Peter Abelard 逻辑原典与译文",
+        "url": "https://www.logicmuseum.com/wiki/Authors/Abelard"
+      },
+      {
+        "label": "The Latin Library · Peter Abelard 拉丁文典籍索引",
+        "url": "https://www.thelatinlibrary.com/abelard.html"
+      },
+      {
+        "label": "Fordham Medieval Sourcebook · Historia Calamitatum（《苦难史》全文）",
+        "url": "https://sourcebooks.fordham.edu/basis/abelard-histcal.asp"
+      }
+    ]
+  },
   "keywords": [
-    "唯名论/概念论",
+    "语词唯名论",
+    "共同状态（status）",
+    "命题所言（dictum）",
+    "由怀疑而探求",
+    "是与非158题",
     "意向伦理学",
-    "是与非"
+    "内在同意（consent）"
+  ],
+  "featuredWorkTitles": [
+    "初学逻辑学",
+    "是与非",
+    "伦理学（认识你自己）",
+    "辩证法"
   ],
   "themes": [
     {
       "id": "abelard:theme:universals",
-      "title": "共相批判与语词指称",
-      "guide": "反对“同一个本质实体同时存在于苏格拉底和柏拉图之中”的实在论，提出共相是具有普遍述谓功能的语词，凭借个体共享的客观“状态”（status）获得意义。",
+      "title": "共相批判、语词唯名论/概念论与客观“状态”（status）",
+      "guide": "直面波爱修留下的波菲利共相三问，阿伯拉尔以严密逻辑彻底瓦解了香浦的威廉的“本质同一论”与“无差别论”两种实在论，坚持世间实存者无一例外皆是个体（res）；共相只能是具有普遍述谓功能的有意义语词（vox/sermo），其指称的客观根基既非神秘实体，也不是空穴来风，而是众多同类个体共同处于的客观“状态”（status，如“成为人”这一非物之状况）。",
       "workIds": [
+        "abelard:work:logica",
+        "abelard:work:dialectica"
+      ]
+    },
+    {
+      "id": "abelard:theme:logic-semantics",
+      "title": "命题所言（dictum）、推论逻辑与语义革命",
+      "guide": "在评注《解释篇》与撰写《辩证法》时，阿伯拉尔将反实体化的唯名立场推进至整个语言与逻辑领域：命题的真假承担者与推理联结项不是外在事物也不是语词本身，而是非实体性的“命题所言”（dictum propositionis，即“苏格拉底在奔跑”这件事态）；借此他厘清了否定作用域、模态词“从言/从物”（de dicto / de re）之分与严格相关蕴涵逻辑。",
+      "workIds": [
+        "abelard:work:logica",
+        "abelard:work:dialectica",
+        "abelard:work:sic-et-non"
+      ]
+    },
+    {
+      "id": "abelard:theme:sic-et-non",
+      "title": "辩证怀疑、解释学准则与权威文本调和",
+      "guide": "在《是与非》中，阿伯拉尔不加武断裁决地并列了 158 个核心神学问题下教父与圣经文献里看似针锋相对的正反引文，并在著名的《序言》中系统提出校勘讹误、分辨撤回、考察语词多义与区分劝诫/律令等批判解释学规则，高扬“由怀疑而探求，由探求而得真理”的大学辩证精神，直接催生了十三世纪经院“大全”的问难体裁。",
+      "workIds": [
+        "abelard:work:sic-et-non",
         "abelard:work:logica"
       ]
     },
     {
       "id": "abelard:theme:intention-ethics",
-      "title": "意向伦理学与良心审查",
-      "guide": "在《伦理学》中论证外在行动本身在道德上是中性的，罪与德性完全取决于主体内心对所认知之善恶的“同意”（consent）。",
+      "title": "意向伦理学、内在“同意”与良心无知之辩",
+      "guide": "针对中世纪早期只按外在行为清单照表罚苦修的“忏悔手册”传统，阿伯拉尔在《伦理学（认识你自己）》中发起彻底的道德内化革命：外在行为本身在道德上是中性的，人的天然恶欲倾向亦非罪过；真正的罪唯在于理性主体对明知不当之事的“内在同意”（consensus），即对上帝的藐视——甚至推至“出自无知而真诚以为遵行神命的基督迫害者无罪”的惊世推论。",
       "workIds": [
         "abelard:work:ethics"
       ]
-    },
-    {
-      "id": "abelard:theme:sic-et-non",
-      "title": "辩证问难与权威调和",
-      "guide": "在《是与非》中并列教父文献里看似相互矛盾的 158 个神学命题而不强行裁决，催生了中世纪大学标准的辩证质询教学法。",
-      "workIds": [
-        "abelard:work:sic-et-non"
-      ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "abelard:theme:universals",
+      "to": "abelard:theme:logic-semantics",
+      "label": "语义拓展",
+      "note": "既已彻底拒绝把共相和抽象属性当作独立“事物”（res），阿伯拉尔必须用非实体化的语义理论重新解释整个命题与推理世界，由此催生了“命题所言”（dictum）与严格逻辑蕴涵学说。"
+    },
+    {
+      "from": "abelard:theme:logic-semantics",
+      "to": "abelard:theme:sic-et-non",
+      "label": "经文批判",
+      "note": "在逻辑评注中千锤百炼的词义辨析、语法作用域与语境区分工具，在《是与非》序言中转化为一整套拆解教父权威表面矛盾的精密文本解释学方法。"
+    },
+    {
+      "from": "abelard:theme:sic-et-non",
+      "to": "abelard:theme:intention-ethics",
+      "label": "内在转向",
+      "note": "敢于质疑机械权威、要求理性亲自辨别真伪的批判精神，在伦理领域自然落脚为对僵化外在苦修清单的全面反叛，把善恶法庭搬回理性主体的内在良心与意向之中。"
+    },
+    {
+      "from": "abelard:theme:universals",
+      "to": "abelard:theme:intention-ethics",
+      "label": "反实体化",
+      "note": "阿伯拉尔思想底层贯穿着一致的反实体化直觉：正如普遍性不附着在幽灵般的形而上实体中，道德善恶也绝不是附着在物理肢体动作上的物性，而只存在于理性主体的同意与意向。"
+    }
+  ],
   "works": [
     {
       "id": "abelard:work:logica",
       "title": "初学逻辑学",
-      "aliases": [],
+      "aliases": [
+        "Logica Ingredientibus",
+        "逻辑学导论",
+        "波菲利导论注疏"
+      ],
       "year": "约1115–1120",
-      "maturity": "guided",
-      "description": "围绕波菲利与亚里士多德逻辑文本展开犀利评注，系统阐述中世纪早期最具影响力的非实在论共相观。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "十二世纪拉丁逻辑学的巅峰评注集，因拉丁文开篇词“致初入逻辑学门径者”（Ingredientibus logicam）得名。全书依循波爱修传下的“旧逻辑”次序，逐一详注波菲利《导论》、亚里士多德《范畴篇》《解释篇》与波爱修《论论题差异》，以犀利归谬击溃实在论共相观，系统确立语词唯名论/概念论、“共同状态”（status）及“命题所言”（dictum）语义学说。",
+      "attribution": "约 1115–1120 年巴黎执教期间写成；后于约 1120–1124 年另撰续注《应请逻辑学》（Logica Nostrorum Petitioni Sociorum），进一步以带意义的“语词”（sermo）取代物理语音（vox）界定共相",
+      "edition": "Bernhard Geyer 批判版（BGPTM 21.1–3, Münster 1919–1927）；《波菲利评注》共相段英译 Paul Vincent Spade（Hackett 1994:26–56）",
+      "source": "https://www.logicmuseum.com/wiki/Authors/Abelard",
+      "catalog": "https://plato.stanford.edu/entries/abelard/",
+      "readingNote": {
+        "title": "全书导读：阿伯拉尔究竟是“唯名论者”还是“概念论者”？——读懂《初学逻辑学》绕开粗暴标签",
+        "summary": "阿伯拉尔既反对把共相当作独立“事物”（实在论），也反对早期老师洛色林把共相贬作纯粹“一阵吹过的语音气息”（flatus vocis），而是将语词述谓、心智抽象概念与客观非物之“状态”三者精密咬合。",
+        "location": "Logica Ingredientibus, Glosses on Porphyry（Geyer 1919:1–32）& Glosses on De Interpretatione（Geyer 1927:307–503）",
+        "closeReading": "精读本书须留意两大关键演进与澄清：1）**对波爱修与香浦的威廉的双重超越**：在《波菲利〈导论〉评注》中，阿伯拉尔逐条把香浦的威廉两代实在论驳得体无完肤，进而把波菲利三问扩展为**四问**（新增“倘若世上不再有一朵玫瑰存在，‘玫瑰’这一共相词是否仍有意义？”——并给出肯定回答，因其仍唤起心灵概念！）；2）**从 vox 到 sermo 的后期精炼**：在《初学逻辑学》中，他一度把共相称作“具有普遍述谓功能的语音”（vox）；很快他在续作《应请逻辑学》中意识到物理声波（vox）本身也是转瞬即逝的个别物理事件，于是改铸更具语义精准度的术语 **sermo**（经人类约定赋予普遍指称功能的有意义语词），奠定了严谨的语义唯名论范式。",
+        "sources": [
+          {
+            "label": "SEP · Peter Abelard §§2–3",
+            "url": "https://plato.stanford.edu/entries/abelard/"
+          },
+          {
+            "label": "SEP · The Medieval Problem of Universals §3",
+            "url": "https://plato.stanford.edu/entries/universals-medieval/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "abelard:work:logica:sec:refutation-realism",
+          "kind": "chapter",
+          "name": "《波菲利〈导论〉评注》前半·彻底清算香浦的威廉两种实在论",
+          "title": "《初学逻辑学·波菲利评注》前半·彻底清算香浦的威廉两种实在论",
+          "location": "Glossae super Porphyrium（Geyer 1919:10–16；Spade 1994:29–37）",
+          "text": "承接波爱修留下的波菲利共相三问，阿伯拉尔首先把矛头对准昔日业师**香浦的威廉**先后抛出的两版实在论。第一版**“本质同一论”**（Material Essence Realism）主张：同一份单一本质实体（如“动物”）完整存在于苏格拉底与一头驴之中，仅靠外附的偶性形式（理性 vs 非理性）区分彼此。阿伯拉尔给出致命反杀：若真是同一份数字上单一的实体同时存在于苏格拉底与驴子体内，那么**同一实体就在同一瞬间既拥有理性又拥有非理性——直接践踏非矛盾律**！威廉被迫退守第二版**“无差别论”**（Indifference Theory），声称苏格拉底与柏拉图各自拥有独立本质，但在“身为人类”这一点上彼此“无差别”。阿伯拉尔再次步步拆穿：要么所谓“无差别”仅是消极的“互不相同”的否定说法（那苏格拉底和石头在“都不是驴”上也无差别，荒谬！），要么仍暗中预设了某种共同实在东西，再度跌回本质同一的死胡同。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/universals-medieval/",
+          "readingNote": {
+            "title": "精读要点：“理性与非理性岂能同驻一物”——阿伯拉尔如何凭严苛的同一性逻辑终结早期极端实在论？",
+            "summary": "这场发生在巴黎圣母院讲堂上的师生激辩载入了《苦难史》，它向整个中世纪宣告：任何企图把“普遍性”硬塞进实在事物（res）内部的理论，终将撞上不可挽回的逻辑矛盾。",
+            "location": "Glossae super Porphyrium（Geyer 1919:10–16）；对照《苦难史》自述与威廉交锋",
+            "closeReading": "精读这两轮交锋能直观领略阿伯拉尔“铁锤辩证法”的威力：1）**对“本质同一论”的另一记重击（数量荒谬）**：如果苏格拉底身上的“人类本质”与柏拉图身上的“人类本质”实为同一个东西，那么当苏格拉底身在罗马、柏拉图身在雅典时，这同一个东西就既在罗马又不在罗马，且全人类加起来实质上只有一个实体、全部差别全降格为无关紧要的偶性；2）**一并扫除“集合论实在论”（Collective Realism）**：阿伯拉尔还顺手驳倒了把共相视作“全人类集合整体”的变体——如果共相是所有人的总合，那苏格拉底单人就只占全人类的一小片，不能说“苏格拉底是人”，且每当一人出生或死去，人类的本质就会不断改变；3）**结论的彻底性**：由此奠定阿伯拉尔本体论第一铁律——**没有任何事物（res）可以是普遍的；普遍性只属于语词的述谓功能。**",
+            "sources": [
+              {
+                "label": "SEP · The Medieval Problem of Universals §3.1",
+                "url": "https://plato.stanford.edu/entries/universals-medieval/"
+              },
+              {
+                "label": "IEP · Peter Abelard §2",
+                "url": "https://iep.utm.edu/abelard/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "abelard:work:logica:sec:vox-sermo-status",
+          "kind": "chapter",
+          "name": "《波菲利〈导论〉评注》中后段·语词普遍述谓、“共同状态”（status）与心智抽象",
+          "title": "《初学逻辑学·波菲利评注》中后段·语词普遍述谓、“共同状态”（status）与心智抽象",
+          "location": "Glossae super Porphyrium（Geyer 1919:16–32；Spade 1994:37–56）",
+          "text": "彻底清除实在论后，阿伯拉尔正面回答共相何以有客观根据而不沦为空洞噪音：**共相本身是能够被正确述谓于多个个体的语词（vox / 后期作 sermo）**。但为何“人”这个词能同时真确地称呼苏格拉底和柏拉图，却不能称呼一头牛？阿伯拉尔抛出极富独创性的核心概念——**“状态”（status）**：苏格拉底与柏拉图并不共享任何叫做“人性”的第三件实体，但他们在**“是人”（esse hominem）这一客观“状态”**上彼此契合；而**“状态本身绝不是一件事物（non est res）”**，它只是个体自身本性所处的客观状况，充当语言命名者创立普遍语词的“共同原因”（communis causa）。在认识论层面，听见共相词时，人类心智借抽象聚焦于这组共同状态，构成一幅模糊而普遍的共通心象（communis et confusa imago）；由此，阿伯拉尔在回答波菲利三问之外更增添了第四问——即便最后一朵玫瑰凋零殆尽，“玫瑰”一词仍凭借心灵理解保有意义。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/abelard/",
+          "readingNote": {
+            "title": "精读要点：“成为人（esse hominem）不是一件东西，却是客观事实”——status 概念如何架起唯名论与科学客观性的桥梁？",
+            "summary": "阿伯拉尔用动词短语“是人”替代名词实体“人性”，在坚持世界只由个体构成的同时，依然守住了自然种类分类不是人类随心胡编的客观底线。",
+            "location": "Glossae super Porphyrium（Geyer 1919:19–21, 24–30；论 status 与“零玫瑰”第四问）",
+            "closeReading": "精读中后段须特别辨明三层精细区分：1）**“不是事物，也非纯粹虚无”的 status**：正如“不身处房屋之中”并不是一个藏在屋外的神秘物体，却真实地成立为甲乙二人的共同情形，“苏格拉底与柏拉图同样处于‘是人’的状态”正是无需增添任何额外形而上实体即可说明客观相似性的绝妙解法；2）**“模糊共通心象”与“上帝的理念蓝图”**：在解释心智如何理解共相时，阿伯拉尔区分了工匠胸中的清晰蓝图（比拟上帝心中的创世理念）与凡人感官经验抽象出的模糊共通意象（如心中浮现一幅既非特指这只也非特指那只的“狮子的草图”），从而同时安顿了经验抽象与神圣原型；3）**第四问的现代语义锋芒**：提出“玫瑰灭绝后‘没有玫瑰’这句话依然有意义且为真”，精准剥离了语词的**涵义（significatio）**与现实**指称物（nominatio）**，直接预告近代弗雷格的意义/指称区分。",
+            "sources": [
+              {
+                "label": "SEP · Peter Abelard §2.3",
+                "url": "https://plato.stanford.edu/entries/abelard/"
+              },
+              {
+                "label": "IEP · Peter Abelard §2",
+                "url": "https://iep.utm.edu/abelard/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "abelard:work:logica:sec:de-interpretatione-dictum",
+          "kind": "chapter",
+          "name": "《解释篇评注》·命题所言（dictum）、模态“从言/从物”区分与语义结构",
+          "title": "《初学逻辑学·解释篇评注》·命题所言（dictum）、模态“从言/从物”区分与语义结构",
+          "location": "Glossae super Peri Hermeneias（Geyer 1927:365–370, 488–495；Jacobi & Strub 2010）",
+          "text": "在评注亚里士多德《解释篇》时，阿伯拉尔把自己的反实体化革命推向了命题与逻辑真理的核心：当我们说“苏格拉底在奔跑”为真，或者推出“如果苏格拉底是人，那么苏格拉底是动物”时，究竟是什么东西在承担真假与逻辑必然性？不是转瞬即逝的句子声波，不是人的主观念头，也不是苏格拉底本人（因为“如果苏格拉底不存在”在没有苏格拉底时依然可以参与真推论）。阿伯拉尔据此提出划时代的**“命题所言”（dictum propositionis）**概念——即句子所表达的“某物如此这般”的事态（如“苏格拉底是人”这件事），它如同共相的 status 一样**“根本不是一件事物”（nulla omnino res）**，却是逻辑必然性、真假评价与条件蕴涵的真正承担者。他更由此系统清晰化了模态句中**“从言”（de sensu / de dicto）与“从物”（de re）**的语法逻辑歧义（如“站着的人可能坐着”），令中世纪模态逻辑脱胎换骨。",
+          "editorialPassage": true,
+          "reference": "https://iep.utm.edu/abelard-logic/",
+          "readingNote": {
+            "title": "精读要点：从“命题所言”（dictum）到现代“命题/事态”（proposition / state of affairs）的跨越八百年先声",
+            "summary": "阿伯拉尔早在十二世纪就洞察到：逻辑规律谈论的既不是纸上墨迹，也不是大脑心理图像，更不是孤立物理对象，而是客观非物性的“命题内容”。",
+            "location": "Glossae super Peri Hermeneias（论 dictum propositionis、否定前置与模态 de sensu / de re）",
+            "closeReading": "精读《解释篇评注》的语义突破，能看到阿伯拉尔为何被当代逻辑史家公认为亚里士多德与弗雷格之间屈指可数的顶尖逻辑天才：1）**彻底区分“命题内容”（dictum）与“断言力”（force）**：在分析条件句“如果天在下雨，地面就湿”时，阿伯拉尔尖锐指出前后件本身并未被说话人断定为真，逻辑联结词连结的是两个未被断言的 *dicta*——这一洞见直到七百多年后才由弗雷格重新独立发现；2）**“站着的人可能坐着”的模态拆解**：按**从言（de dicto）**读法，“‘一个正站着的人同时在坐着’这件事是可能的”显然为假；按**从物（de re）**读法，“那个此刻恰好站着的人拥有坐下的潜能”显然为真——这种严密作用域分析迅速成为整个后期经院逻辑与当代模态逻辑的标配工具。",
+            "sources": [
+              {
+                "label": "IEP · Abelard: Logic",
+                "url": "https://iep.utm.edu/abelard-logic/"
+              },
+              {
+                "label": "SEP · Peter Abelard §3",
+                "url": "https://plato.stanford.edu/entries/abelard/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "abelard:work:sic-et-non",
       "title": "是与非",
-      "aliases": [],
-      "year": "约1122",
-      "maturity": "guided",
-      "description": "汇集正反权威引文以训练批判性文本辨析，为经院哲学“问题—异议—答辩”体裁铺平道路。",
-      "readingNote": null,
-      "sections": []
+      "aliases": [
+        "Sic et Non",
+        "正与反"
+      ],
+      "year": "约1121–1126",
+      "maturity": "deep",
+      "description": "中世纪经院方法论与大学辩证教学法的奠基里程碑。全书汇编了 158 个涵盖教义、宇宙论与道德实践的重大神学难题，在每题之下冷静并列圣经与奥古斯丁、哲罗姆等历代教父看似截然对立的“是”（肯定）与“非”（否定）权威引文而不强作定论；著名的《序言》则系统总结历史批判解释学准则，高呼“由怀疑而探求，由探求而得真理”，为彼得·伦巴德《箴言四书》与阿奎那《神学大全》的“异议—答辩”体裁直接开路。",
+      "attribution": "约 1121–1126 年陆续编纂并经多次增补修订（早版约 150 余题，定本共 158 题）",
+      "edition": "序言及 158 题；标准批判版 Blanche Boyer & Richard McKeon（University of Chicago Press, 1976–1977）；《序言》拉英对照亦见多种中世纪选集",
+      "source": "https://www.thelatinlibrary.com/abelard.html",
+      "catalog": "https://plato.stanford.edu/entries/abelard/",
+      "readingNote": {
+        "title": "全书导读：《是与非》是在讽刺拆台基督教教父自相矛盾，还是在打造拯救权威的“辩证熔炉”？",
+        "summary": "十九世纪启蒙史家常把阿伯拉尔浪漫化为暗中拆穿教会的怀疑主义叛徒，实则《序言》写得清清楚楚：暴露表面矛盾的目的，是训练学生动用理性工具在表面分歧深处辨认统一真理。",
+        "location": "Sic et Non, Prologus & Quaestiones 1–158（Boyer & McKeon 1976:89–104 ff.）",
+        "closeReading": "准确把握《是与非》的历史定位，须平衡两种对立形象：1）**并非反信仰的怀疑论**：阿伯拉尔在《序言》严正声明，圣经正典的真实性不容置疑，倘若看似出现抵触，要么是传抄笔误或译文失真，要么是我们自己未能领会作者在不同语境中的微妙词义；2）**却确确实实是一场权威民主化的教育革命**：在阿伯拉尔之前，修道院神学往往视教父语录为只许背诵顺从的封闭圣谕；阿伯拉尔把 158 组“针尖对麦芒”的权威引文直接摊在年轻学生眼前且刻意留白不给标准答案，等于强迫每一位学习者亲自上手检验文本、分析词义、权衡理据——从此，“以辩论解疑”（quaestio disputata）取代机械背诵，成为了欧洲中世纪大学最核心的心智体操。",
+        "sources": [
+          {
+            "label": "SEP · Peter Abelard §1 & §5",
+            "url": "https://plato.stanford.edu/entries/abelard/"
+          },
+          {
+            "label": "SEP · Literary Forms of Medieval Philosophy",
+            "url": "https://plato.stanford.edu/entries/medieval-literary/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "abelard:work:sic-et-non:sec:prologue-hermeneutics",
+          "kind": "chapter",
+          "name": "序言前半·语词多义、文本校勘与权威分层的七项解释学准则",
+          "title": "《是与非》序言前半·语词多义、文本校勘与权威分层的七项解释学准则",
+          "location": "Sic et Non, Prologus 前半（Boyer & McKeon 1976:89–99）",
+          "text": "面对教父著作间令人目眩的表面冲突，阿伯拉尔在《序言》前半系统提出了一套极具现代文献学与语言学眼光的**批判解释学法则**：首先须警惕**语词多义与习惯变迁**——同一拉丁词在不同教父笔下甚至同一作者前后篇章中常指涉截然不同的涵义，而且教父为适应通俗听众常采用日常修辞而非严密哲学定义；其次须展开严格**版本校勘与真伪甄别**——查核抄写员是否漏字误抄、托名伪作是否混入圣哲名下、以及原著作者晚年是否曾公开**撤回修正**（如奥古斯丁晚年专著《订正录》）；再次须辨清文句究竟是在**转述他人观点**还是表达己见，以及指令究竟属于**普遍律令、弹性宽容还是特定情境劝告**；最后，当上述手段仍无法化解教父之间的实质分歧时，则须依据权威层级比较并**优先采信最具理性说服力者**——唯独圣经正典享有无谬地位，一切后续教父著作皆须接受审慎检视而非盲从。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/abelard/",
+          "readingNote": {
+            "title": "精读要点：从教父学“盲目引证”到历史语境化文献批判——阿伯拉尔如何赋予读者评判教父的合法权利？",
+            "summary": "他巧妙地引述奥古斯丁本人“除了正典圣经外，读者皆应以自由判断审阅我的书”的名言，用教父之矛打开了理性独立评判一切人类著作的合法大门。",
+            "location": "Sic et Non, Prologus（Boyer & McKeon 1976:89–99）",
+            "closeReading": "精读《序言》前半令人惊叹其规则的精密与前瞻：1）**语义优先于教条裁决**：阿伯拉尔指出，绝大多数神学争吵其实都是“用同一个词说着两回事”的语言误会——把《初学逻辑学》里锤炼出的歧义消解术搬进神学文献，瞬间化解了大量僵局；2）**正典圣经与教父权威的清醒切割**：此前教会习惯把历代教父言论与圣经混为一谈，阿伯拉尔明确划界——即便圣奥古斯丁与圣哲罗姆也是会笔误、会晚年自我修正的凡人，对他们的敬重绝不等于放弃读者的理性审察（甚至允许用更具公信力的理据修正单篇教父意见），这份历史批判意识直接预告了文艺复兴人文主义校勘学。",
+            "sources": [
+              {
+                "label": "SEP · Peter Abelard",
+                "url": "https://plato.stanford.edu/entries/abelard/"
+              },
+              {
+                "label": "SEP · Literary Forms of Medieval Philosophy",
+                "url": "https://plato.stanford.edu/entries/medieval-literary/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "abelard:work:sic-et-non:sec:prologue-dubitando",
+          "kind": "chapter",
+          "name": "序言后段·“由怀疑而探求，由探求而得真理”（Dubitando）的辩证宣言",
+          "title": "《是与非》序言后段·“由怀疑而探求，由探求而得真理”（Dubitando）的辩证宣言",
+          "location": "Sic et Non, Prologus 末段（Boyer & McKeon 1976:103–104）",
+          "text": "《序言》结尾迸发出十二世纪学术觉醒最响亮的宣言：为何我把这么多看似自相矛盾的圣贤引文不加调和地直接并列呈现？正是为了激起青年读者追寻真理的**最大热情与敏锐洞察**！阿伯拉尔援引亚里士多德“善于设疑方能善求其解”的古训，铸就了响彻西方大学史的千古警句：**“持续而频繁的提问乃是智慧的第一把钥匙（Clavis sapientiae assidua seu frequens interrogatio）……因为正是通过怀疑，我们走向探求；而通过探求，我们洞见真理（Dubitando quippe ad inquisitionem venimus; inquirendo veritatem percipimus）。”**他甚至提醒信徒，连十二岁少年耶稣在圣殿中也是端坐律法博士中间“一面听、一面问”，以示范提问与思辨绝非傲慢不敬，而是通向真知的必由之路。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/abelard/",
+          "readingNote": {
+            "title": "精读要点：对比阿伯拉尔“方法论提问”与笛卡尔“普遍怀疑”——同样赞美怀疑，两者有何根本不同？",
+            "summary": "笛卡尔借恶魔假设推倒全部既有信念以寻觅“我思”这一孤立个人地基；阿伯拉尔的怀疑则是立足共同体文献传统内部，通过正反辩难逼出深层一致的对话式探求。",
+            "location": "Sic et Non, Prologus 末段（Boyer & McKeon 1976:103–104）",
+            "closeReading": "把《序言》末段放在思想史长河中对照，其精妙边界立刻凸显：1）**对“权威自足”守旧派的当头棒喝**：以明谷圣伯尔纳为代表的十二世纪修院保守派痛恨阿伯拉尔把神圣奥秘放上辩论席解剖，讥讽他“对天地间万事万物除了‘我不知道’之外无所不知”；然而正是阿伯拉尔这套“提问—质疑—辨析”的学术风气，奠定了巴黎大学与牛津大学的精神气质；2）**“辩证怀疑”而非“虚无怀疑”**：阿伯拉尔明确说明，怀疑不是目的而是通道——通过把最锋利的反方证据摆上台面，排除肤浅顺从与含糊折衷，读者收获的真理才不再是人云亦云的陈词滥调，而是经受过逻辑烈火淬炼的真知。",
+            "sources": [
+              {
+                "label": "IEP · Peter Abelard",
+                "url": "https://iep.utm.edu/abelard/"
+              },
+              {
+                "label": "SEP · Literary Forms of Medieval Philosophy",
+                "url": "https://plato.stanford.edu/entries/medieval-literary/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "abelard:work:sic-et-non:sec:158-questions",
+          "kind": "chapter",
+          "name": "正文 158 题架构·从信仰理性、神圣全能到道德律令的正反并列训练场",
+          "title": "《是与非》正文 158 题架构·从信仰理性、神圣全能到道德律令的正反并列训练场",
+          "location": "Sic et Non, Quaestiones 1–158（如 Q.1 信仰与理性、Q.35 神圣全能、Q.117 上帝善恶、Q.155 谎言与自杀）",
+          "text": "正文全书依神学系统次序编排 **158 道辩题**，每一题均以标准经院问句“是否……，以及反面”（Quod… et contra）起首：第 1 题直奔核心——**“人类信仰究竟应由理性确立，还是不应凭理性佐证？”**前段列出圣经与奥古斯丁鼓励理性理解的引文，后段旋即摆出格里高利大教宗“凡由理性提供证明的信仰便无功德”的相反警句。全书依次纵贯**神圣属性与三位一体**（如第 35 题“上帝是否能做一切事”）、**创世、罪与恩典**、**基督论与圣事**，直至末尾的**实践伦理尖锐考题**（如第 154–158 题辩论“是否永远绝不可说谎”“何种情形下允许自杀或处决恶人”）。这套“先列反方、再列正方、逼出综合分辨”的体例，经门人彼得·伦巴德《箴言四书》加工后，在一百年后化作托马斯·阿奎那《神学大全》“异议—反证—正文解答—逐条答复”的标准经院架构。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/medieval-literary/",
+          "readingNote": {
+            "title": "精读要点：从《是与非》158 题到《神学大全》——经院“问题体”（Quaestio）是如何炼成的？",
+            "summary": "《是与非》刻意省去“作者裁决”而只保留正反材料，正是它把原始教父注疏正式推入了以辩证辨析为核心的成熟经院“问题体”。",
+            "location": "Sic et Non, Q.1, Q.35, Q.154–158（对照彼得·伦巴德《箴言四书》与阿奎那《神学大全》结构）",
+            "closeReading": "翻检 158 题的布局可发现两处与阿伯拉尔其余著作紧密呼应的脉络：1）**教义与逻辑的深度联动**：例如围绕上帝全能与预知（Q.35 等），正反教父看似各执一词，实际必须动用阿伯拉尔自己在《初学逻辑学》与《基督教神学》中精细区分的模态作用域才能解扣；2）**伦理末篇的自我铺垫**：书末多道关于“撒谎是否必为罪”“无心之失是否有罪”的尖锐对立引文，恰好预演了阿伯拉尔十余年后在《伦理学（认识你自己）》里彻底清算外在行为清单、转而聚焦内在意向与良心的理论大爆发。",
+            "sources": [
+              {
+                "label": "SEP · Literary Forms of Medieval Philosophy",
+                "url": "https://plato.stanford.edu/entries/medieval-literary/"
+              },
+              {
+                "label": "SEP · Peter Abelard",
+                "url": "https://plato.stanford.edu/entries/abelard/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "abelard:work:ethics",
       "title": "伦理学（认识你自己）",
-      "aliases": [],
-      "year": "约1138",
+      "aliases": [
+        "Ethica",
+        "Scito te ipsum",
+        "Ethics: Know Yourself",
+        "认识你自己"
+      ],
+      "year": "约1138–1139",
+      "maturity": "deep",
+      "description": "中世纪伦理学史上最具颠覆性的“意向伦理学”名篇，副题直取德尔菲古训“认识你自己”（Scito te ipsum）。阿伯拉尔层层剥离心理癖好、天然恶欲、罪过与外在行为四重概念，雄辩论证外在肢体动作与行为结果在道德上皆属中性，罪的本质唯在于理性主体对不当之事的“内在同意”（即藐视上帝），并顺着这一彻底逻辑推导出震撼当时教会的“无知迫害基督者无罪论”。",
+      "attribution": "约 1138–1139 年晚年写成；原计划分两卷（卷一论罪与忏悔，卷二论善德），卷二仅写完开篇不久便因 1140 年桑斯会议风波与离世而中断未竟",
+      "edition": "卷一（26 节）及卷二残篇；David E. Luscombe 拉英对照批判版 Peter Abelard's Ethics（Clarendon Press 1971）；Rainer Ilgner 批判版（CCCM 190, 2001）；Paul Vincent Spade 英译（Hackett 1995）",
+      "source": "https://plato.stanford.edu/entries/abelard/",
+      "catalog": "https://iep.utm.edu/abelard/",
+      "readingNote": {
+        "title": "全书导读：为什么说阿伯拉尔比康德早了六百五十年，就在中世纪发起了第一场彻底的“动机与良心伦理革命”？",
+        "summary": "当十二世纪欧洲仍习惯对照《忏悔手册》按杀伤部位和行为次数机械折算苦修年限时，阿伯拉尔一针见血地宣告：上帝审察的不是外在行动清单，而是人心深处的意向与同意。",
+        "location": "Ethica (Scito te ipsum), Book I（Luscombe 1971:2–127）",
+        "closeReading": "精读《伦理学》须紧扣全书严丝合缝的四阶解剖，并澄清一桩常见误读：1）**不是道德相对主义！**：不少初学者误以为阿伯拉尔主张“只要你自我感觉良好，做什么都是善的”；恰恰相反，卷一第 12 节明确写明——**一项意向绝不因为“看起来好”就真的好，唯有它客观上确实合乎上帝的真实善旨（不是错把恶当善），这项意向才是善的**！阿伯拉尔只是严格区分了“客观上做错了事”与“主观上犯了应受谴责之罪（藐视上帝）”；2）**为什么“自我认识”是伦理前提？**：副题 *Scito te ipsum* 点破全书主旨——既然善恶法庭不在外在名声与礼仪动作，而隐匿在心灵对诱惑的细微“同意”瞬间，人唯有向内进行极其诚实的良心省察，才可能真正识别自己的罪与德。",
+        "sources": [
+          {
+            "label": "SEP · Peter Abelard §6",
+            "url": "https://plato.stanford.edu/entries/abelard/"
+          },
+          {
+            "label": "SEP · Medieval Theories of Conscience",
+            "url": "https://plato.stanford.edu/entries/conscience-medieval/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "abelard:work:ethics:sec:book1-vice-sin-consent",
+          "kind": "chapter",
+          "name": "卷一第 1–3 节·心灵癖好、恶欲倾向与罪之本质：“内在同意即藐视上帝”",
+          "title": "《伦理学（认识你自己）》卷一第 1–3 节·心灵癖好、恶欲倾向与罪之本质：“内在同意即藐视上帝”",
+          "location": "Scito te ipsum, Lib. I §§1–3（Luscombe 1971:2–23）",
+          "text": "开篇即用手术刀精准切开三个长期混为一谈的道德心理层次：**心灵癖好（vitium）**、**不良欲望（mala voluntas）**与真正的**罪（peccatum）**。天生脾气暴躁或易动淫念只是一种使人容易滑向恶的“癖好”（正如跛足是身体缺陷而非罪过），它本身反而是德性锤炼的战场——若没有待克服的剧烈诱惑，克己忍耐便无从赢得德性荣冠。同样，偶发的欲望冲动甚至生理愉悦也并非罪本身（如同饥肠辘辘者见邻人果园鲜果垂涎欲滴，或被迫处境下的自然趋避）。那么罪究竟藏身何处？阿伯拉尔在第 2–3 节立下震古烁今的核心定义：**罪绝不是有形之物，而是理性主体对明知不应当之事作出的“内在同意”（consensus）——即在内心做好了只要条件允许便付诸实施的决断，这种明知故违构成了对造物主的“藐视”（contemptus Dei）。**",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/abelard/",
+          "readingNote": {
+            "title": "精读要点：区分“生出念头/感受愉悦”与“理性同意”——阿伯拉尔如何替人类正常感官生命松绑？",
+            "summary": "他大胆推论连夫妻性爱与品尝美食时的天然肉体快感本身也毫无罪过，因为自然感受不受意志直接开关控制，唯有超越戒律界线的“意志同意”才负道德责任。",
+            "location": "Scito te ipsum, Lib. I §§1–3（尤其“饥民见果”与“肉体自然快感非罪”论证；Luscombe 1971:14–23）",
+            "closeReading": "精读前三节可见阿伯拉尔极具现代心理学敏锐度的洞见：1）**对极端禁欲苦行观的正面拆解**：当时严厉的修院道德家常把婚姻中的感官欢愉甚至吃佳肴时的愉悦统统斥为轻罪；阿伯拉尔犀利反诘——既然上帝造出果子的甘甜与人的味蕾，若连味蕾自然感到美味都算犯罪，岂非等于指责造物主设下无法逃脱的陷阱？2）**“同意”与“单纯愿望”之辨（“被迫杀主”案）**：卷一第 2 节举了一则经典案例——一名无辜奴仆遭凶残主人拔剑追杀，走投无路被迫反杀自卫；他心里满怀恐惧、绝不“愿意”杀人（无杀人欲望），却为了保命最终“同意”了不当杀戮（或者相反，一位极度渴望偷窃却因敬畏律法咬牙压住不肯同意者，虽有恶欲却无罪过），借此把道德归责精准锁定在理性主体的自由**同意**瞬间。",
+            "sources": [
+              {
+                "label": "SEP · Peter Abelard §6.1",
+                "url": "https://plato.stanford.edu/entries/abelard/"
+              },
+              {
+                "label": "IEP · Peter Abelard §5",
+                "url": "https://iep.utm.edu/abelard/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "abelard:work:ethics:sec:book1-deed-indifference",
+          "kind": "chapter",
+          "name": "卷一第 4–10 节·外在行为的道德中性与意向评判原则",
+          "title": "《伦理学（认识你自己）》卷一第 4–10 节·外在行为的道德中性与意向评判原则",
+          "location": "Scito te ipsum, Lib. I §§4–10（Luscombe 1971:23–55）",
+          "text": "顺着“罪即内在同意”的前提，阿伯拉尔在第 4–10 节推出更具震撼力的推论：**外在行为（operatio）本身在道德上是完全中性的（indifferens）**，成败与否既不增加一分罪恶，也不增添一丝善德！他举出两则锋利思想实验：其一，**两位富人同样打算建济贫院**，甲顺利落成，乙却在动工前夕遭窃倾家荡产未能建成——在上帝眼里，难道钱财多寡与窃贼运气竟能决定乙的德性低于甲？其二，**两人合谋吊死同一名罪犯**，甲出于维护公义之爱，乙出于私仇嫉恨，外在动作丝毫不差，善恶却有天壤之别！反之，同样“交付圣子”的外在举动，父神出于大爱救世、基督出于顺服献身、犹大出于贪财出卖，动作同一而道德性质截然相反。至于世俗法庭为何惩罚既遂而非单纯意图？阿伯拉尔清醒分辨（第 7–8 节）：**人间法律因无法看透人心且须维护公共秩序威慑，才按外在恶果施罚**（如失手压死婴儿的穷母亲仍须受教会公开警戒以警后人），但切不可把世俗威慑刑罚混同于灵魂在上帝面前的真实道德罪责。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/abelard/",
+          "readingNote": {
+            "title": "精读要点：“道德运气”与“世俗刑法 vs 内在道德”的惊人预见",
+            "summary": "阿伯拉尔不仅比当代哲学早八百年直击“道德运气”（moral luck）难题，还极其冷静地划开了“公共司法的威慑必要性”与“道德良心的内在归责”。",
+            "location": "Scito te ipsum, Lib. I §§5–9（建济贫院案、双人绞刑案、失手压死婴儿的穷母案；Luscombe 1971:28–49）",
+            "closeReading": "精读第 4–10 节可捕捉两处极富张力的哲学锋芒：1）**对“建济贫院被盗”案的道德平等主义**：若外在达成结果能增加善德，那么腰缠万贯的大富豪就会仅凭荷包更鼓而比赤贫圣徒更有美德——阿伯拉尔直言这荒谬绝伦，正如康德在《道德形而上学奠基》第 1 章盛赞“善良意志哪怕因命运继母般的吝啬而一事无成，仍如宝石般凭自身熠熠生辉”；2）**“穷母压死怀中婴”的法治洞察（第 8 节）**：一名赤贫母亲冬夜为替幼子保暖将其搂在怀中，睡梦中意外压死婴儿；阿伯拉尔断定她在道德良心上毫无罪责（因全无害意与同意），却认可主教对其处以公开补赎——理由纯粹是**功利威慑性的**（警示其余母亲照看幼童切勿疏忽），这种对道德罪责与社会预防功能的冷静切割，足令后世法哲人击节叹赏。",
+            "sources": [
+              {
+                "label": "SEP · Peter Abelard §6.2",
+                "url": "https://plato.stanford.edu/entries/abelard/"
+              },
+              {
+                "label": "SEP · Medieval Theories of Conscience",
+                "url": "https://plato.stanford.edu/entries/conscience-medieval/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "abelard:work:ethics:sec:book1-ignorance-conscience",
+          "kind": "chapter",
+          "name": "卷一第 11–14 节·无知与良心的极限检验：“钉死基督的迫害者有无罪责？”",
+          "title": "《伦理学（认识你自己）》卷一第 11–14 节·无知与良心的极限检验：“钉死基督的迫害者有无罪责？”",
+          "location": "Scito te ipsum, Lib. I §§11–14（Luscombe 1971:55–69）",
+          "text": "第 11–14 节将意向伦理学推到了令当时教会大为震惊的逻辑极限——这一推论直接招致 1140 年桑斯宗教会议对阿伯拉尔的严厉谴责。他先在第 12 节划清底线：**只有当意向客观上确实符合上帝善旨（而非仅仅主观自以为善），行动才称得上是“善”**；然而紧接着他追问：如果一个人陷入**无可归责的无知**（ignorantia），诚心诚意以为某件客观上极其可怕的事乃是上帝命令他必须履行的义务，那么他照此行事究竟有没有犯“藐视上帝之罪”？阿伯拉尔毅然拿出基督教世界最烫手的案例：**那些出于无知、真心相信自己在捍卫律法而钉死基督与司提反的迫害者！**他援引十字架上“父啊，赦免他们，因为他们所做的他们不晓得”大胆断定：**他们客观上酿成了弥天大祸，却并未犯下藐视上帝的道德之罪——相反，倘若他们当时明明深信上帝命令处决却违背良心将其放走，那倒真成了明知故犯的藐视上帝！**",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/conscience-medieval/",
+          "readingNote": {
+            "title": "精读要点：从“被迫害者无罪论”到“错误良心依然具有约束力”——阿伯拉尔如何逼出中世纪良心学说大转折？",
+            "summary": "尽管这一惊世论断在 1140 年遭桑斯会议明文判罪，一个世纪后，托马斯·阿奎那却在《神学大全》中谨慎接纳了它的核心洞见：违背真诚但错误的良心必然犯罪。",
+            "location": "Scito te ipsum, Lib. I §§12–14（Luscombe 1971:55–67；对照阿奎那 ST I–II, q.19, a.5–6）",
+            "closeReading": "细读第 11–14 节务必辨明阿伯拉尔绝没有说“钉死基督是一件善事”：1）**严格三分法解开误会**：阿伯拉尔精微地区分了三种道德评价——① **客观为善**（意向既真诚又符合真实神旨）、② **客观做错但主观免于道德罪责**（出于非自愿无知而真诚遵从错误良心，如迫害基督者所犯仅是广义过失而非“藐视上帝”之罪）、③ **主观有罪**（明知不当仍故意同意，或故意逃避求知之“可责无知”）；2）**历史逆转**：明谷圣伯尔纳在 1140 年痛斥阿伯拉尔为“替弑主凶手辩护的异端”，然而当良心自主性问题成为 13 世纪经院伦理焦点时，托马斯·阿奎那在《神学大全》I–II, q.19, a.5–6 几乎沿着阿伯拉尔铺出的轨道得出结论：任何意志只要违背自身理性良心的判断（哪怕良心判断客观有误）便必然构成罪过——唯有当无知本身源自本人的疏忽与恶念时，顺从错误良心才同样无法免责。",
+            "sources": [
+              {
+                "label": "SEP · Medieval Theories of Conscience §3",
+                "url": "https://plato.stanford.edu/entries/conscience-medieval/"
+              },
+              {
+                "label": "SEP · Peter Abelard §6.3",
+                "url": "https://plato.stanford.edu/entries/abelard/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "abelard:work:dialectica",
+      "title": "辩证法",
+      "aliases": [
+        "Dialectica"
+      ],
+      "year": "约1117–1135",
       "maturity": "guided",
-      "description": "颠覆当时偏重外在忏悔与行为后果的道德传统，将内在意向与良心确立为道德评判的核心。",
-      "catalog": "https://plato.stanford.edu/entries/abelard/",
-      "readingNote": null,
+      "description": "阿伯拉尔脱离逐句注疏传统、以独立系统论著体裁写成的逻辑学巨著，也是西欧自波爱修以后首部全面重构形式逻辑的原创体系书。全书五编涵盖词项与范畴、直言命题与三段论、论题学与假言推论（条件句）、划分与定义等全部“旧逻辑”议题，首次系统提出要求前后件意义紧密关联的“相关蕴涵”理论并严密批判“从矛盾可推出一切”的古典假言律。",
+      "attribution": "约 1117–1135 年间历时多年写成并多次增订，现存唯一手稿缺失第一编前半与卷尾",
+      "edition": "五编体系本；L. M. de Rijk 标准拉丁批判版（Assen: Van Gorcum, 1956; 1970 修订二版）",
+      "source": "https://www.logicmuseum.com/wiki/Authors/Abelard",
+      "catalog": "https://iep.utm.edu/abelard-logic/",
+      "readingNote": {
+        "title": "导读提示：为何当代非经典逻辑学家把阿伯拉尔《辩证法》追认为“相关逻辑”与“次协调逻辑”的遥远先驱？",
+        "summary": "不同于现代经典逻辑把“如果 P 则 Q”简化为真值表上的实质蕴涵，阿伯拉尔坚持真条件句的前件意义必须在内含上“包含”后件，由此大胆拒绝了“假命题蕴涵任意命题”。",
+        "location": "Dialectica, Tractatus III（Topica & Hypotheticae, 尤其论 consequentia 完美蕴涵与矛盾爆炸律批判；de Rijk 1970:253–329）",
+        "closeReading": "在《辩证法》第三编讨论推论（consequentia）与论题规则时，阿伯拉尔提出了一套令 20 世纪逻辑学家拍案叫绝的严格条件句理论：1）**“意义包含”标准**：只有当后件的涵义（sensus）已经客观蕴含在前件涵义之中（如“若苏格拉底是人，则苏格拉底是动物”），而非仅仅因为前件碰巧永假或后件永真时，条件句才真正成立；2）**抵制“爆炸原则”（ex falso quodlibet）**：他直觉敏锐地反驳同代逻辑家凭“若苏格拉底是人又不是人，则苏格拉底是一块石头”之类的矛盾爆炸推导，论证相容的意义联结绝不允许任意胡说从矛盾中合法推出——尽管同时代巴黎学者阿尔贝里克后来发现阿伯拉尔自己的几条公理合在一起仍暗含矛盾，这场十二世纪围绕蕴涵逻辑的高峰攻防依然代表了拉丁中世纪形式逻辑的惊人高度。",
+        "sources": [
+          {
+            "label": "IEP · Abelard: Logic §5",
+            "url": "https://iep.utm.edu/abelard-logic/"
+          },
+          {
+            "label": "SEP · Peter Abelard §3",
+            "url": "https://plato.stanford.edu/entries/abelard/"
+          }
+        ]
+      },
       "sections": []
     }
   ]

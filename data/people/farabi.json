@@ -5,60 +5,481 @@
   "latin": "Al-Farabi",
   "aliases": [
     "阿尔法拉比",
-    "第二导师"
+    "第二导师",
+    "阿布·纳斯尔·法拉比"
   ],
   "born": 870,
   "died": 950,
   "dates": "约870–950",
   "era": "medieval",
   "domain": "religion",
-  "maturity": "catalog",
-  "summary": "伊斯兰哲学奠基人，被阿拉伯学术传统尊为仅次于亚里士多德的“第二导师”。法拉比融会柏拉图政治哲学、亚里士多德逻辑与新柏拉图主义宇宙流溢论，将先知启示与哲学理性纳入统一的“美德之城”架构。",
+  "maturity": "deep",
+  "summary": "古典伊斯兰哲学体系真正的奠基者，因精通亚里士多德逻辑与诸学规划而被阿拉伯世界尊为亚里士多德之后的“第二导师”（al-Muʿallim al-Thānī）。法拉比以严谨的逻辑—语言工具厘定知识谱系，融汇亚里士多德宇宙论与新柏拉图主义十重理智流溢体系，并借“主动理智”与“先知想象力”将柏拉图《理想国》哲学王转化为伊斯兰“美德之城”的先知—立法者，深刻塑造了伊本·西那、迈蒙尼德与阿威罗伊的哲学版图。",
+  "scopeNote": "法拉比约生于中亚法拉布（今哈萨克斯坦南部一带），青年移居巴格达，师从巴格达亚里士多德学派基督教逻辑学家尤哈纳·伊本·海兰与马塔，晚年辗转大马士革、开罗与阿勒颇哈姆丹王朝宫廷。其传世著作涵盖逻辑注疏、音乐理论（《音乐大全》）、学科规划（《科学分类论》）、认识论心理学（《理智论》）、形而上学短篇（《亚里士多德〈形而上学〉的宗旨》——直接点醒青年伊本·西那）及政治—宇宙论双璧（《美德之城居民的观点》与《政制论》）。学界对其归名作品如《两哲人意见和谐论》的真伪仍有审慎辨析。",
   "source": "https://plato.stanford.edu/entries/al-farabi/",
+  "additionalSources": [
+    {
+      "label": "SEP · al-Farabi's Metaphysics",
+      "url": "https://plato.stanford.edu/entries/al-farabi-metaphysics/"
+    },
+    {
+      "label": "SEP · al-Farabi's Psychology and Epistemology",
+      "url": "https://plato.stanford.edu/entries/al-farabi-psych/"
+    },
+    {
+      "label": "SEP · al-Farabi's Philosophy of Society and Religion",
+      "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+    },
+    {
+      "label": "SEP · al-Farabi's Philosophy of Logic and Language",
+      "url": "https://plato.stanford.edu/entries/al-farabi-logic/"
+    }
+  ],
+  "corpus": {
+    "note": "法拉比原著以阿拉伯文写成，现存核心文本多有权威现代校勘与英译本：《美德之城居民的观点》通行 Richard Walzer 阿拉伯文校勘、英译与长篇注疏本《Al-Farabi on the Perfect State》（Oxford UP 1985）；《科学分类论》通行 ʿUthmān Amīn 校勘本（开罗 1968），中世纪经克雷莫纳的杰拉德与贡迪萨利努斯译成拉丁文《De scientiis》深远影响拉丁大学学科分科；《理智论》通行 Maurice Bouyges 校勘本（1938）与 Jon McGinnis & David C. Reisman 英译（Hackett 2007）；《政制论》等政治文献通行 Muhsin Mahdi 与 Charles E. Butterworth 系列英译（Cornell UP）。",
+    "references": [
+      {
+        "label": "SEP · al-Farabi 主条目",
+        "url": "https://plato.stanford.edu/entries/al-farabi/"
+      },
+      {
+        "label": "al-Farabi's Website (MuslimPhilosophy.com)",
+        "url": "https://www.muslimphilosophy.com/farabi/"
+      },
+      {
+        "label": "SEP · Arabic and Islamic Psychology and Philosophy of Mind",
+        "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+      },
+      {
+        "label": "SEP · Arabic and Islamic Philosophy of Religion",
+        "url": "https://plato.stanford.edu/entries/arabic-islamic-religion/"
+      }
+    ]
+  },
   "keywords": [
     "第二导师",
+    "第一因流溢",
+    "主动理智",
+    "先知想象力",
     "美德之城",
-    "理智流溢"
+    "科学分类层级",
+    "获得理智"
+  ],
+  "featuredWorkTitles": [
+    "美德之城居民的观点",
+    "科学分类论",
+    "理智论",
+    "政制论"
   ],
   "themes": [
     {
-      "id": "farabi:theme:virtuous-city",
-      "title": "美德之城与先知政治哲学",
-      "guide": "仿效柏拉图《理想国》构建以实现共同幸福为目标的“美德之城”，论证最高立法者兼备哲学理性证明与向大众传达真理的先知想象力。",
+      "id": "farabi:theme:intellect-emanation",
+      "title": "第一因流溢与十重天球理智",
+      "guide": "将亚里士多德《形而上学》Λ 卷“自我思维的思维”与新柏拉图主义太一流溢体系严密嫁接：从绝对单纯、自足完满的“第一因”经由自我思考必然流溢出十重分离理智与对应天球；居于月下界之上的第十理智即“主动理智”，上承天界秩序、下统人类理智与自然形式的生成。",
       "workIds": [
+        "farabi:work:virtuous-city",
+        "farabi:work:letter-on-intellect",
+        "farabi:work:political-regime"
+      ]
+    },
+    {
+      "id": "farabi:theme:virtuous-city",
+      "title": "美德之城、先知想象力与政体谱系",
+      "guide": "以柏拉图《理想国》的整体有机城邦为蓝本，论证人类须在分工协作的“美德之城”中达成最高理智幸福（saʿāda）；第一统治者既借获得理智与主动理智接合把握哲学证明真理，又借高度完满的“想象力”将抽象真理转化为启示象征与律法，与追求享乐、财富或征服的各类“无知之城”构成鲜明对照。",
+      "workIds": [
+        "farabi:work:virtuous-city",
+        "farabi:work:political-regime"
+      ]
+    },
+    {
+      "id": "farabi:theme:sciences-logic",
+      "title": "逻辑工具、科学分类与宗教定位",
+      "guide": "在《科学分类论》中建立从语言学、广义八卷亚里士多德逻辑（纳入修辞学与诗学）、数学、自然学、形而上学到政治科学的完整知识阶梯；尤为深刻地把法学（fiqh）与凯拉姆辩证神学（kalām）归入政治科学之下的从属实践学科，确立“哲学凭证明把握本真、宗教凭象征教化大众”的经典范式。",
+      "workIds": [
+        "farabi:work:enumeration",
         "farabi:work:virtuous-city"
       ]
     },
     {
-      "id": "farabi:theme:intellect-emanation",
-      "title": "十重理智流溢与科学分类",
-      "guide": "结合新柏拉图主义流溢与亚里士多德天球论，说明人类理智如何与“主动理智”结合获得真知，并系统规划语言、逻辑与政治诸学科。",
+      "id": "farabi:theme:human-intellect",
+      "title": "人类理智的四重阶梯与灵魂完满",
+      "guide": "系统厘清亚里士多德《论灵魂》卷三以降聚讼纷纭的“理智”（ʿaql）六重用法，并将人类认知升华细分为“潜能理智—现实理智—获得理智”三阶进程：犹如阳光使潜在颜色变为现实可见，超越的主动理智照亮人类灵魂中的潜能理智，助其晋升为摆脱质料羁绊的获得理智并赢得理智不朽。",
       "workIds": [
-        "farabi:work:virtuous-city",
-        "farabi:work:enumeration"
+        "farabi:work:letter-on-intellect",
+        "farabi:work:virtuous-city"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "farabi:theme:sciences-logic",
+      "to": "farabi:theme:intellect-emanation",
+      "label": "方法攀升",
+      "note": "语言与逻辑确立普遍思维语法与严格证明规范，经由数学和自然学层层递进，最终通向以第一因流溢与分离理智为顶点的神圣科学（形而上学）。"
+    },
+    {
+      "from": "farabi:theme:intellect-emanation",
+      "to": "farabi:theme:human-intellect",
+      "label": "宇宙照亮心灵",
+      "note": "宇宙流溢阶梯最末端的第十理智（主动理智）恰是人类认知的超越光源，使月下界人类灵魂得以从潜能理智一路跃升至纯粹理智形态的“获得理智”。"
+    },
+    {
+      "from": "farabi:theme:human-intellect",
+      "to": "farabi:theme:virtuous-city",
+      "label": "先知—哲王合流",
+      "note": "当一个人不仅借获得理智与主动理智接合，而且主动理智进一步溢流至其完善的想象力时，哲学家便化身为能以象征和律法治理民众的先知—立法者，奠定“美德之城”的统治正当性。"
+    },
+    {
+      "from": "farabi:theme:sciences-logic",
+      "to": "farabi:theme:virtuous-city",
+      "label": "证明与象征分工",
+      "note": "《科学分类论》依据逻辑确定性区分证明、辩证、修辞与诗意模仿，这直接对应美德之城内部“少数哲人直契证明真理、多数公民经由宗教象征获得幸福”的政治教化结构。"
+    }
+  ],
   "works": [
     {
       "id": "farabi:work:virtuous-city",
       "title": "美德之城居民的观点",
-      "aliases": [],
+      "aliases": [
+        "Mabadi' Ara' Ahl al-Madina al-Fadila",
+        "德性之城居民意见原理",
+        "理想国居民观点书"
+      ],
       "year": "约940",
-      "maturity": "guided",
-      "description": "法拉比代表作，从第一因流溢宇宙论一直铺展至人类灵魂、先知启示与理想政治共同体结构。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "法拉比晚年最具代表性的体系巨著，全书六编十九章，从第一因的完满单纯性与十重天球理智流溢一路下贯至月下自然界、人类灵魂官能、主动理智与先知想象力，最终在最后两编展开“美德之城”与各类无知、邪恶、迷误城邦的政治—宗教图景，构建起天人同构的古典伊斯兰政治哲学范本。",
+      "edition": "六编十九章；Richard Walzer 阿拉伯文校勘、英译与评注本《Al-Farabi on the Perfect State》（Oxford UP 1985）；中译参照国内选译与相关研究译介",
+      "source": "https://www.muslimphilosophy.com/farabi/",
+      "catalog": "https://plato.stanford.edu/entries/al-farabi/",
+      "additionalSources": [
+        {
+          "label": "SEP · al-Farabi's Metaphysics",
+          "url": "https://plato.stanford.edu/entries/al-farabi-metaphysics/"
+        },
+        {
+          "label": "SEP · al-Farabi's Philosophy of Society and Religion",
+          "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：为何一部谈“城邦政治”的书，前三分之二却在讲上帝、天球、解剖学与梦境心理学？",
+        "summary": "法拉比把柏拉图《理想国》放进了宏大的亚里士多德—新柏拉图宇宙阶梯之中：唯有先弄清第一因如何统摄宇宙、心脏如何统摄身体、理智如何统摄灵魂，才能真正理解哲人—先知何以统摄美德之城。",
+        "location": "Mabādiʾ Ārāʾ Ahl al-Madīna al-Fāḍila, Sections I–VI / Chs. 1–19（Walzer 1985:56–329）",
+        "closeReading": "全书结构呈现严格的自上而下同构秩序：**第 1–3 章**确立第一因（上帝）的绝对唯一、无质料、自我思维与十重分离理智流溢；**第 4–9 章**下探质料、四元素与天球运动对月下界的生成治理；**第 10–14 章**转向人类身体与灵魂官能（营养、感觉、想象、理性、意欲），于第 13–14 章完成主动理智照亮理智并溢流至想象力的经典先知理论；**第 15–19 章**落脚政治与宗教——第 15 章将城邦比作以心脏为核心的健康人体，提出第一统治者十二项天资与“无知之城”诸类型，第 16 章辨析不同城邦居民灵魂的死后命运，第 17 章则以震撼思想史的笔法指出：哲学与宗教表达的是同一宇宙真理，只是前者用**严格证明**、后者用**象征模仿**（因此世间可有多种不同的真正德性宗教，却只有一种哲学真理）。",
+        "sources": [
+          {
+            "label": "SEP · al-Farabi's Philosophy of Society and Religion",
+            "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+          },
+          {
+            "label": "al-Farabi's Website",
+            "url": "https://www.muslimphilosophy.com/farabi/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "farabi:work:virtuous-city:sec:first-cause-emanation",
+          "kind": "chapter",
+          "name": "第 1–3 章·第一因的完满单纯性与十重理智流溢",
+          "title": "《美德之城居民的观点》第 1–3 章·第一因的完满单纯性与十重理智流溢",
+          "location": "Chs. 1–3（Walzer 1985:56–105；第一因 Ch. 1–2；次级流溢理智 Ch. 3）",
+          "text": "全书直奔宇宙顶点——**第一存在者即第一因**（al-Sabab al-Awwal）。法拉比论证，第一因毫无欠缺、无质料亦无形式分割，没有对立面亦无定义（因无属种可分），其本质就是纯粹现实的**理智、思维者与被思维者三者合一**（ʿaql, ʿāqil, maʿqūl）。尤为关键的是，万物并非出自第一因为了弥补某种匮乏而起的“外在目的”，而是从其充盈完满的存在中自然而必然地**流溢**（fayḍ）而出：第一因思考自身，便流溢出“第二存在者”（第一分离理智）；这第二存在者一方面思考第一因从而流溢出第三存在者，另一方面思考自身从而流溢出最外层天球。如此逐层推演，共流溢出九重天球与十重分离理智，直至居于月球天球之上的**第十理智——主动理智**（al-ʿaql al-faʿʿāl），圆满解答了“绝对单纯的一如何生出杂多宇宙”的新柏拉图难题。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/al-farabi-metaphysics/",
+          "readingNote": {
+            "title": "精读要点：从“一只能生一”到十重天球阶梯——伊斯兰流溢宇宙论的定型之作",
+            "summary": "法拉比以精密的双重思维机制（每重理智同时思考第一因与自身）巧妙协调了普罗提诺太一流溢、托勒密九重天球体系与亚里士多德永恒不动推动者。",
+            "location": "Ch. 1 §§1–6（第一因无对立无定义）；Ch. 2 §§1–5（流溢非为外在目的）；Ch. 3 §§1–10（十重理智序列）",
+            "closeReading": "细读第 1–3 章须留意三处关键理论创新及其引发的百年论战：1）**超越亚里士多德与普罗提诺的折中**：普罗提诺的“太一”高踞理智之上、不可言说；亚里士多德的第一推动者虽是“思维自身的思维”，却只作为目的因吸引天球而不赋予存在。法拉比将两者融为一炉——把第一因既保留为纯粹理智，又赋予它向万物赐予存在的流溢动力；2）**“必然永恒流溢”的隐伏火种**：在法拉比这里，流溢既不伴随时间先后、也不带拟人化的“自由犹豫”，第一因存在，宇宙便永恒必然地随之流溢——这一立场随后被伊本·西那接续强化为三元流溢（理智、天球灵魂、天球形体），也成为一个半世纪后安萨里在《哲学家的矛盾》第 1 题猛烈抨击“哲学家否定神圣自由创造”的首要靶子。",
+            "sources": [
+              {
+                "label": "SEP · al-Farabi's Metaphysics §3",
+                "url": "https://plato.stanford.edu/entries/al-farabi-metaphysics/"
+              },
+              {
+                "label": "SEP · al-Farabi §3",
+                "url": "https://plato.stanford.edu/entries/al-farabi/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "farabi:work:virtuous-city:sec:active-intellect-prophecy",
+          "kind": "chapter",
+          "name": "第 13–14 章·人类理智、主动理智与先知想象力启示论",
+          "title": "《美德之城居民的观点》第 13–14 章·人类理智、主动理智与先知想象力启示论",
+          "location": "Chs. 13–14（Walzer 1985:196–227；主动理智与意愿 Ch. 13；想象力与预言 Ch. 14）",
+          "text": "在剖析完身体器官与感觉官能后，第 13 章聚焦人类**理性官能**的觉醒：生来处于潜在状态的人类理智犹如黑暗中的眼睛，唯有在宇宙第十理智——**主动理智**如阳光般的照耀下，才能将感官留下的意象转化为现实可理解的普遍原理（如几何公理、善恶第一原则与自然本质），进而借由理性抉择（ikhtiyār）迈向至高幸福。第 14 章则献出伊斯兰哲学史上最具原创性的**先知心理学**：居于感觉与理智之间的**想象力**（al-quwwa al-mutakhayyila）不仅能保存与重组感性意象，更拥有独特的**模仿与象征转换**能力（muḥākāh）。当某人的想象力臻于极致，便能在睡梦乃至清醒状态直接承接主动理智溢流而来的普遍真理与未来个别事件，并将抽象无形的理智实在转译为极度优美、震撼人心的感性异象与言辞——法拉比借此为**先知启示**（waḥy）给出了严密的哲学—心理学机制。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/al-farabi-psych/",
+          "readingNote": {
+            "title": "精读要点：先知不是放弃理性的狂迷者，而是同时打通“获得理智”与“完满想象力”的桥梁",
+            "summary": "法拉比以自然化的认识论机制打通了希腊理性心理学与伊斯兰启示先知观，既不贬低启示为编造寓言，也不将启示与哲学证明割裂为水火。",
+            "location": "Ch. 13 §§1–7（阳光比喻与主动理智）；Ch. 14 §§1–10（想象力模仿机制与清醒预言）；参 Ch. 15 §§8–10",
+            "closeReading": "精读第 13–14 章（须结合第 15 章第 8–10 节最高启示段互看）要分清两个层次的“预言”：1）**仅凭想象力接通主动理智的较低预言/占梦（Ch. 14）**：部分人理智尚未完满，单靠发达的想象力即可在梦境或清醒时接收有关当下与未来个别事件的象征预兆；2）**最高等级的立法先知启示（Ch. 15 §§8–10）**：真正的“美德之城”第一统治者必须**首先**在理论理智上攀升至“获得理智”并与主动理智接合（因此他本质上是完满的哲学家），**然后**其主动理智之光再向下溢流至他极度敏锐的想象力，使他能把玄奥形而上学真理化作民众听得懂、受感召的宗教律法、比喻与礼仪。这套先知理论后来被伊本·西那与犹太哲人迈蒙尼德在《迷途指津》卷二直接发扬光大。",
+            "sources": [
+              {
+                "label": "SEP · al-Farabi's Psychology and Epistemology §4–5",
+                "url": "https://plato.stanford.edu/entries/al-farabi-psych/"
+              },
+              {
+                "label": "SEP · Arabic and Islamic Psychology and Philosophy of Mind",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "farabi:work:virtuous-city:sec:virtuous-ignorant-cities",
+          "kind": "chapter",
+          "name": "第 15–17 章·美德之城、无知城邦谱系与哲学—宗教关系",
+          "title": "《美德之城居民的观点》第 15–17 章·美德之城、无知城邦谱系与哲学—宗教关系",
+          "location": "Chs. 15–17（Walzer 1985:228–285；美德之城与无知城邦 Ch. 15；灵魂归宿 Ch. 16；哲学与宗教 Ch. 17）",
+          "text": "第 15 章以“人天生是政治动物、单凭一己之力无从实现生存与理智完满”破题，将**美德之城**（al-madīna al-fāḍila）比作由心脏统摄诸器官的完满有机体：全城公民按天资分工协作，共同奔赴灵魂的终极幸福（saʿāda）。其第一统治者须兼备体魄、领悟力、记忆力、爱真理、轻财货、重正义等十二项天资（当无完人同时兼备时，则由哲人、立法守护者与贤臣联合执政）。与美德之城相对立的则是四大偏离政体：**无知之城**（不知真幸福为何物，细分为仅求温饱的必需之城、唯利是图的卑劣之城、纵欲享乐之城、争名逐誉之城、以强凌弱的征服之城与无节制的民主之城）、**邪恶之城**（明知真幸福却行恶）、**变质之城**与**迷误之城**（统治者蓄意欺骗）。第 17 章进而点破全书最深远的见解：哲学通过**严格证明**直识宇宙与城邦真相，宗教（milla）则是以**象征模仿**向大众呈现同一真理的政治技艺。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/al-farabi-soc-rel/",
+          "readingNote": {
+            "title": "精读要点：从柏拉图《理想国》到“真理为一、象征为多”的多元宗教观",
+            "summary": "法拉比既忠实承接柏拉图按灵魂欲望划分退化政体的经典思路，又凭“宗教即哲学真理之地方性象征模仿”的命题，在中世纪罕见地为不同文化民族的善政宗教留出了哲学合法性。",
+            "location": "Ch. 15 §§1–19（美德之城与六类无知之城）；Ch. 16 §§1–10（不同居民死后命运）；Ch. 17 §§1–6（证明 vs 象征）",
+            "closeReading": "精读第 15–17 章应聚焦三项震撼中世纪的政治哲学特质：1）**对“灵魂归宿”的哲学化裁决（Ch. 16）**：美德之城居民死后灵魂脱离质料、彼此结合共享永增的理智喜悦；邪恶之城居民因知善行恶而陷于永恒痛苦；而**无知之城**居民的灵魂从未获得非物质理智形式，死后便随肉体一同彻底消散归无——这一“非普遍肉身复活”观与伊斯兰正统教义存在显明张力；2）**宗教多元与真理统一（Ch. 17）**：既然各民族的风俗、语言与最易感动的意象各不相同，因此完全可能同时存在多个制度和象征体系各异却同样良善的“美德宗教与美德城邦”，因为它们模仿的是同一个由证明哲学把握的宇宙秩序；3）**政治现实主义弹性（Ch. 15 §14）**：法拉比深知兼具十二德性的哲人—先知千载难逢，故设计出继承者六条件与“贤能共治”的次优制度方案。",
+            "sources": [
+              {
+                "label": "SEP · al-Farabi's Philosophy of Society and Religion §2–4",
+                "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+              },
+              {
+                "label": "SEP · Arabic and Islamic Philosophy of Religion",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-religion/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "farabi:work:enumeration",
       "title": "科学分类论",
-      "aliases": [],
+      "aliases": [
+        "Ihsa' al-'Ulum",
+        "科学列举",
+        "诸学枚举"
+      ],
       "year": "约945",
+      "maturity": "deep",
+      "description": "古典伊斯兰世界影响最广的学科百科导论，全书精练分五章：语言学、逻辑学、数学、自然学与形而上学、政治科学（附法学与凯拉姆神学）。本书不仅确立了阿拉伯哲学界“八卷广义亚里士多德逻辑”的经典范式，更通过克雷莫纳的杰拉德与贡迪萨利努斯的十二世纪拉丁译本（De scientiis），直接塑造了中世纪欧洲大学人文学科与哲学课程体系。",
+      "edition": "全五章；ʿUthmān Amīn 阿拉伯文校勘本（开罗，1968 第三版）；拉丁古译本 De scientiis；英译选本见 Charles Butterworth《Alfarabi: The Political Writings, Vol. I》（第 5 章）与 McGinnis & Reisman《Classical Arabic Philosophy》",
+      "source": "https://plato.stanford.edu/entries/al-farabi-logic/",
+      "catalog": "https://plato.stanford.edu/entries/al-farabi/",
+      "readingNote": {
+        "title": "全书导读：一部不到百页的学科地图，如何悄悄改写了“哲学”与“神学／法学”的权力位次？",
+        "summary": "表面上《科学分类论》只是一份供学者检索的客观学科手册，实则它用看似平静的分类学不动声色地把逻辑奠定为普世语法，并把伊斯兰法学与凯拉姆神学安置在政治科学之下。",
+        "location": "Iḥṣāʾ al-ʿUlūm, Chs. 1–5（Amīn 1968:53–138）",
+        "closeReading": "阅读《科学分类论》切忌只把它当成书目清单，务必留意其三大架构深意：1）**回应巴格达著名的“语法学 vs 逻辑学”大辩论（932 年马塔与西拉菲之争）**：阿拉伯传统语法学家曾讽刺亚里士多德逻辑不过是希腊语的方言规则，法拉比在第 1–2 章妙笔化解——语法管辖**某一特定民族的语言表达**，逻辑则管辖**全人类共通的心灵可理解物与普遍推理规则**，二者互补而逻辑更具普世性；2）**“亚历山大里亚传统”的八卷工具论**：法拉比把亚里士多德的《修辞学》与《诗学》也正式编入逻辑学八部曲，按照推理确定性从证明（真知）→辩证→诡辩→修辞（说服）→诗学（想象激发）排成连续光谱；3）**第 5 章的惊人分类**：法拉比没有把凯拉姆神学放进第 4 章的“神圣科学（形而上学）”，而把它与法学一并置于第 5 章“政治科学”之下，借此明确界定神学只是护卫特定宗教律法的辩证技艺，而真正探究存在与第一因的最高理论科学归属哲学形而上学。",
+        "sources": [
+          {
+            "label": "SEP · al-Farabi's Philosophy of Logic and Language",
+            "url": "https://plato.stanford.edu/entries/al-farabi-logic/"
+          },
+          {
+            "label": "SEP · al-Farabi §2 & §5",
+            "url": "https://plato.stanford.edu/entries/al-farabi/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "farabi:work:enumeration:sec:language-logic",
+          "kind": "chapter",
+          "name": "第 1–2 章·语言学与八卷逻辑学的普遍语法定位",
+          "title": "《科学分类论》第 1–2 章·语言学与八卷逻辑学的普遍语法定位",
+          "location": "Chs. 1–2（Amīn 1968:53–91；语言学七分科 Ch. 1；逻辑学八分部 Ch. 2）",
+          "text": "第 1 章把每一民族的**语言学**系统拆为七大分支：单音词、复合语辞、单辞规律（形态）、复合规律（句法）、书写正字法、诵读法与韵律诗法。紧接着第 2 章以极具战略眼光的方式定位**逻辑学**：语法学提供纠正某一特定语言（如阿拉伯语或希腊语）用词失误的规则，逻辑学则提供规范人类**理智思维与一切语言共通推理**的普遍法则——“逻辑之于理智和概念，恰如语法之于语言和语辞”。法拉比继而将亚里士多德逻辑扩编为完整的**八部曲**：前导三部（《范畴篇》《解释篇》《前分析篇》）剖析概念、命题与三段论形式；核心五部（《后分析篇》《论题篇》《辩谬篇》《修辞学》《诗学》）分别主司严格证明、辩证论辩、识破谬误、公众说服与诗意想象，其中唯有《后分析篇》的**证明**（burhān）能产出绝对确然的科学知识。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/al-farabi-logic/",
+          "readingNote": {
+            "title": "精读要点：为什么法拉比坚持把《修辞学》与《诗学》也算进“逻辑学”？",
+            "summary": "这种“语境化的广义逻辑观”（Context Theory）成为整个伊斯兰古典哲学与迈蒙尼德、阿威罗伊沟通“精英哲学”与“大众宗教话语”的共同方法论底座。",
+            "location": "Iḥṣāʾ al-ʿUlūm, Ch. 1–2（尤其逻辑与语法类比及五种推理技艺分级）",
+            "closeReading": "精读前两章要看懂两个历史与理论纵深：1）**为希腊逻辑在伊斯兰世界赢得合法“身份证”**：10 世纪巴格达保守语文学家排斥逻辑学为异邦希腊语法，法拉比一方面赋予阿拉伯语言学独立崇高的起点地位（全书第一章就是语言学），另一方面把逻辑锚定在跨民族的“内在言语”（al-nuṭq al-dākhil）之上，彻底瓦解了“逻辑只是希腊语规则”的指责；2）**逻辑五艺与政治社会分层**：把修辞与诗学纳入逻辑学绝非误读亚里士多德，而是深谙社会沟通真相——科学真理只能由证明三段论发现，但大多数民众无法经历漫长的数学与形而上学训练，因此先知与政治家必须借助**修辞说服**与**诗意比喻（激发想象模仿）**将同一真理准确转译给公民共同体。",
+            "sources": [
+              {
+                "label": "SEP · al-Farabi's Philosophy of Logic and Language §2–3",
+                "url": "https://plato.stanford.edu/entries/al-farabi-logic/"
+              },
+              {
+                "label": "SEP · Arabic and Islamic Philosophy of Language and Logic",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-language/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "farabi:work:enumeration:sec:math-physics-metaphysics",
+          "kind": "chapter",
+          "name": "第 3–4 章·数学、自然学与形而上学的三重探究",
+          "title": "《科学分类论》第 3–4 章·数学、自然学与形而上学的三重探究",
+          "location": "Chs. 3–4（Amīn 1968:93–123；数学七科 Ch. 3；自然学八部与神圣科学三部 Ch. 4）",
+          "text": "第 3 章将**数学**（taʿālīm）展开为七大分支——算术、几何、光学、天文学、音乐学、重力学与机械工程技艺（ḥiyal），且逐一区分其纯理论部与工匠应用部，展现古典阿拉伯科学高度重视数学与经验技术的传统。第 4 章并置**自然学**（al-ʿilm al-ṭabīʿī）与**神圣科学／形而上学**（al-ʿilm al-ilāhī）：自然学顺循亚里士多德自然哲学全书序列（《物理学》《论天》《论生灭》《气象学》《矿物植物动物论》与《论灵魂》），研究附着于质料、处于运动变化中的自然物体；而**形而上学**则严格分为三大主题部类：其一考察作为“存在者”本身及其普遍属性（本体论）；其二考察一切特殊理论科学（逻辑、数学、自然学）所借用的第一公理与基本原理；其三才攀升至无质料且不存于质料中的**非物质存在者**，层层上溯至绝对独一、赐予万物存在的**第一因**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/al-farabi-metaphysics/",
+          "readingNote": {
+            "title": "精读要点：第 4 章对形而上学“三大部类”的划界，如何成为伊本·西那悟道的钥匙？",
+            "summary": "法拉比精准廓清了后世聚讼千年的“形而上学究竟是存在论还是神学”之谜：形而上学以普遍存在者为首要对象，而以非物质第一因（自然神学）为其最高归宿。",
+            "location": "Iḥṣāʾ al-ʿUlūm, Ch. 4（神圣科学三部分）；参法拉比短文《亚里士多德〈形而上学〉的宗旨》（Aghrāḍ）",
+            "closeReading": "细读第 4 章后半段，即可立刻明白为何伊本·西那在自传里感叹“读了四十遍亚里士多德《形而上学》仍不知所云，直到在书摊花三迪拉姆买到法拉比的小册子才豁然开朗”：1）早期伊斯兰读者（如肯迪）往往把《形而上学》简单当成一本专讲真主创世的“伊斯兰神学书”，结果读到亚里士多德大篇幅讨论实体、潜能、数学对象和公理时满头雾水；2）法拉比在《科学分类论》第 4 章与《〈形而上学〉宗旨》中一针见血地指明，**“神圣科学”并不只谈神，而是先以“存在之为存在”涵盖一切存在者并为其下诸科学奠基，最后才将无质料存在者与第一因作为全书最高顶峰**——伊本·西那《治疗论·形而上学》卷一第 1–2 章正是顺此直接奠基。",
+            "sources": [
+              {
+                "label": "SEP · al-Farabi's Metaphysics §1–2",
+                "url": "https://plato.stanford.edu/entries/al-farabi-metaphysics/"
+              },
+              {
+                "label": "SEP · Ibn Sina's Metaphysics §1",
+                "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "farabi:work:enumeration:sec:political-fiqh-kalam",
+          "kind": "chapter",
+          "name": "第 5 章·政治科学与法学、凯拉姆神学的从属地位",
+          "title": "《科学分类论》第 5 章·政治科学与法学、凯拉姆神学的从属地位",
+          "location": "Ch. 5（Amīn 1968:125–138；政治科学、法学 fiqh 与辩证神学 kalām）",
+          "text": "全书压轴的第 5 章将**政治科学**（al-ʿilm al-madanī）确立为探究人类有意愿的行动、品格德性与真假幸福之分，并辨明何种王道技艺与城邦制度方能引导公民实现真幸福的实践总学——其既包含普遍哲学原则，又要求统治者借助长期实践经验（taʿaqqul）因时因地制宜。令人拍案的是，法拉比紧随政治科学之后，直接把伊斯兰两大核心传统宗教学科——**法学（fiqh）**与**凯拉姆神学（kalām）**——安放在政治科学之下：法学负责从特定立法者已颁布的经训条文中类推演译出未明文规定的具体行为裁决；凯拉姆神学则负责运用辩证论辩、修辞甚至护教权术来捍卫特定宗教既定的观点与行动、驳斥异说。由此，哲学保留对普遍真理的终极裁判权，而特定宗教的法学与神学则是落实于具体历史共同体的从属实践技艺。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/al-farabi-soc-rel/",
+          "readingNote": {
+            "title": "精读要点：法拉比如何用一章分类学温和却彻底地“降维”了正统辩证神学（kalām）？",
+            "summary": "把凯拉姆神学移出“形而上学”而划归“政治科学”之下，并非轻蔑宗教社会功能，而是划清了“追求普世证明的哲学”与“护卫特定共同体信条的护教学”之方法边界。",
+            "location": "Iḥṣāʾ al-ʿUlūm, Ch. 5（Amīn 1968:130–138，尤见凯拉姆神学家五类护教策略的冷静剖析）",
+            "closeReading": "精读第 5 章后半段对凯拉姆神学家的冷峻刻画，可见法拉比非凡的洞察力与幽默感：1）他冷静罗列了当时凯拉姆护教派捍卫信仰的五种策略——有的宣称启示超越理性故不得质疑；有的把经文与感官和常识强行调和；有的只管抓对方学说的漏洞来反攻；更有甚者甚至认为只要是为了护教胜利，不惜动用谎言与诡辩也在所不惜！法拉比不动声色地把这五路悉数摆出，便让读者一眼看出凯拉姆本质上属于**辩证／修辞护教术**而非严格证明科学；2）这套“哲学居于普遍理论顶端、宗教法学与神学落实具体城邦治理”的定位，成为日后阿威罗伊《决定性论文》捍卫哲学独立地位的直接先导，也激发了安萨里以《哲学家的矛盾》反击哲学家越界的世纪大辩论。",
+            "sources": [
+              {
+                "label": "SEP · al-Farabi's Philosophy of Society and Religion §1 & §3",
+                "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+              },
+              {
+                "label": "SEP · al-Farabi §5",
+                "url": "https://plato.stanford.edu/entries/al-farabi/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "farabi:work:letter-on-intellect",
+      "title": "理智论",
+      "aliases": [
+        "Risala fi al-'Aql",
+        "论理智",
+        "De intellectu"
+      ],
+      "year": "约930–945",
+      "maturity": "deep",
+      "description": "古典阿拉伯认识论与心灵哲学最具影响力的纲领性短论，12 世纪译为拉丁文《De intellectu》后深深震动阿尔伯特、阿奎那与拉丁阿威罗伊派。法拉比系统梳理“理智（ʿaql）”在日常、神学与亚里士多德诸经典中的六重含义，并以精微阶梯刻画人类理智从“潜能—现实—获得”跃升并与超越的“主动理智”接合的全过程。",
+      "edition": "Maurice Bouyges 阿拉伯文校勘本（贝鲁特，1938）；拉丁古译本 De intellectu（Étienne Gilson 1929 校刊）；英译 Jon McGinnis & David C. Reisman《Classical Arabic Philosophy》（Hackett 2007:68–78）",
+      "source": "https://plato.stanford.edu/entries/al-farabi-psych/",
+      "catalog": "https://plato.stanford.edu/entries/al-farabi/",
+      "readingNote": {
+        "title": "全篇导读：如何一举梳理亚里士多德《论灵魂》卷三留下的千年“主动理智”公案？",
+        "summary": "法拉比不仅把“理智”的六重词义拆解得清清楚楚，更将阿芙洛狄西亚的亚历山大以降的注疏传统定型为中世纪伊斯兰与拉丁经院共用的“四重理智”阶梯。",
+        "location": "Risāla fī l-ʿAql（Bouyges 1938:3–36；McGinnis & Reisman 2007:68–78）",
+        "closeReading": "这部不足万字的小书堪称中世纪认识论的“罗塞塔石碑”：1）**语义廓清（§§1–12）**：先剥离日常所谓“明智审慎”（实即亚里士多德《尼各马可伦理学》的实践智慧 phronēsis）、凯拉姆神学家口中含糊的“常识理性”以及《后分析篇》把握不证自明第一原理的先天官能；2）**四重理智架构（§§13–36）**：核心聚焦亚里士多德《论灵魂》III.4–5，系统阐明**潜能理智**（接收抽象形式的质料性预备）、**现实理智**（已吸纳可理解形式并能自思）、**获得理智**（完全脱离感性中介、反观纯粹抽象形式的顶峰）与超越于人类灵魂之外的**主动理智**四者之间的递进关系；3）**值得注意的宇宙论微调**：SEP 特别指出，在《理智论》末尾，法拉比赋予主动理智直接向月下质料颁布自然形式的宇宙职责（由天球运动作预备），为伊本·西那著名的“形式赋予者（Wāhib al-Ṣuwar）”学说直接铺平道路。",
+        "sources": [
+          {
+            "label": "SEP · al-Farabi's Psychology and Epistemology §1–3",
+            "url": "https://plato.stanford.edu/entries/al-farabi-psych/"
+          },
+          {
+            "label": "SEP · Arabic and Islamic Psychology and Philosophy of Mind",
+            "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "farabi:work:letter-on-intellect:sec:six-senses-intellect",
+          "kind": "chapter",
+          "name": "第 1–4 节·日常、神学与亚里士多德诸语境下的“理智”六义",
+          "title": "《理智论》第 1–4 节·日常、神学与亚里士多德诸语境下的“理智”六义",
+          "location": "Risāla fī l-ʿAql（Bouyges 1938 §§1–12；McGinnis & Reisman 2007:68–71）",
+          "text": "法拉比敏锐察觉到阿拉伯语中的“理智”（ʿaql）一词常在大众、神学家与哲学家之间混用滋生歧义，遂在开篇厘定其**六重严格语义**：其一是大众日常所谓“有理智的人”，其实指兼具道德品行与处事明断的**实践智慧**（《尼各马可伦理学》卷六之 taʿaqqul，绝非奸诈狡猾）；其二是凯拉姆神学家口中“理智所要求或禁止之事”，实指大众公认的**普遍意见**（mashhūrāt），往往与严格哲学理智相去甚远；其三是《后分析篇》中灵魂凭本性确知“整体大于部分”等**不证自明第一原理**的能力；其四是伦理学中经长期生活阅历养成的辨别善恶的实践直觉；其五则是全篇主角——《论灵魂》卷三的四重理智阶梯；其六是《形而上学》Λ 卷中作为宇宙最高第一因的**神圣第一理智**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/al-farabi-psych/",
+          "readingNote": {
+            "title": "精读要点：一笔温和却犀利的语词诊断——揭穿凯拉姆神学家所谓的“理性共识”",
+            "summary": "通过把同一词项按经典文本精准归位，法拉比既划清了理论理智与实践智慧的界限，又悄然将凯拉姆神学所倚仗的“理性”揭露为仅具辩证公认度的日常常识。",
+            "location": "Risāla fī l-ʿAql, §§1–12（Bouyges 1938:3–12）",
+            "closeReading": "精读这前四重语义的剖析，能鲜明体会法拉比作为“第二导师”的语义学功夫：1）**伦理实践理智的严正界定（§1, §4）**：法拉比特意反驳把“精明算计坏事”称作“有理智”的俗语——在亚里士多德意义上，精于谋恶叫“狡猾（dahāʾ）”，唯有朝向真正善目的的明智决断才配称理智；2）**暗贬凯拉姆的修辞妙招（§2）**：法拉比说神学家常自以为引用的是《后分析篇》里的第一理智，实则他们所凭据的不过是多数人习以为常的“公认意见”（亚里士多德《论题篇》所谓的 endoxa）；3）通过这一前置清场，法拉比把读者的视线精准收束到接下来最具形而上学深度的《论灵魂》理论理智阶梯。",
+            "sources": [
+              {
+                "label": "SEP · al-Farabi's Psychology and Epistemology §1",
+                "url": "https://plato.stanford.edu/entries/al-farabi-psych/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "farabi:work:letter-on-intellect:sec:four-intellects-active",
+          "kind": "chapter",
+          "name": "第 5–6 节·潜能、现实、获得与主动理智的层级跃升",
+          "title": "《理智论》第 5–6 节·潜能、现实、获得与主动理智的层级跃升",
+          "location": "Risāla fī l-ʿAql（Bouyges 1938 §§13–36；McGinnis & Reisman 2007:71–78）",
+          "text": "在阐释亚里士多德《论灵魂》卷三时，法拉比将人类认知推向宇宙形而上学高度，严格区分四阶理智：**潜能理智**（al-ʿaql bi-l-quwwa）犹如等待塑形的蜡块，是灵魂中能够从感性质料里剥离并接纳普遍形式的预备能力；一旦它实际吸纳了抽象形式，可理解形式便与理智本身合而为一，晋升为**现实理智**（al-ʿaql bi-l-fiʿl）；当现实理智积累完备，能够不再依赖感官质料、转而把自身已掌握的纯粹理智形式乃至非物质分离理智作为直接思考对象时，它便跃升为人类认知的顶峰——**获得理智**（al-ʿaql al-mustafād）。驱动这一整场飞跃的超越引擎，正是永恒处于纯粹现实中的**主动理智**（al-ʿaql al-faʿʿāl）：正如太阳赐予眼睛视觉光亮并使物体潜在色彩变为现实可见，主动理智不断向人类潜能理智辐射理智之光；人类唯有臻于获得理智并与主动理智接合，方能在脱离肉体后赢得终极幸福。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/al-farabi-psych/",
+          "readingNote": {
+            "title": "精读要点：从“蜡块比喻”到“获得理智”——为什么亚里士多德短短半页《论灵魂》III.5 会引发中世纪跨文明论战？",
+            "summary": "法拉比将超越的主动理智确立为宇宙第十理智，而非每个人灵魂内部自带的私有零件，由此奠定了整个阿拉伯亚里士多德主义的认识论基调。",
+            "location": "Risāla fī l-ʿAql, §§13–36（蜡块比喻 §13；太阳与视觉比喻 §24–26；主动理智赋予自然形式 §28–31）",
+            "closeReading": "细读后半篇需注意三项思想史脉络的衔接：1）**外置化的“主动理智”**：亚里士多德《论灵魂》III.5 对“能造一切的理智”语焉不详，法拉比继承阿芙洛狄西亚的亚历山大注疏思路（但避开把主动理智直接等同于上帝），将其定位在宇宙流溢阶梯的最底层分离理智（第十理智）；2）**为何“获得理智”是质料与非质料世界的分水岭？**在潜能与现实理智阶段，人类仍需借助感官与想象从质料物体中抽取形式；唯有在**获得理智**层级，人类理智本身成了独立于质料的“纯粹形式”，充当联结人类灵魂与天界分离理智的接口——但法拉比晚年据传在失传的《尼各马可伦理学》注疏中一度怀疑凡人今生能否与主动理智完全合体，这一张力后来在伊本·巴哲与阿威罗伊那里掀起剧烈争辩；3）**拉丁西方的深远回响**：经由 12 世纪拉丁译本，阿奎那在《论理智的统一性》与《神学大全》中正是为反驳这种外置唯一主动理智说，才坚决主张每个人的灵魂内部各自拥有属于自己的主动理智。",
+            "sources": [
+              {
+                "label": "SEP · al-Farabi's Psychology and Epistemology §2–3",
+                "url": "https://plato.stanford.edu/entries/al-farabi-psych/"
+              },
+              {
+                "label": "SEP · Arabic and Islamic Psychology and Philosophy of Mind §2",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "farabi:work:political-regime",
+      "title": "政制论",
+      "aliases": [
+        "Kitab al-Siyasa al-Madaniyya",
+        "存在物原理书",
+        "政治治理书"
+      ],
+      "year": "约942",
       "maturity": "guided",
-      "description": "系统界定语言学、逻辑、数学、自然学、形而上学与政治法学的关系，传入拉丁世界后深远影响中世纪大学学科体系。",
-      "readingNote": null,
+      "description": "又称《存在物原理书》（Mabādiʾ al-Mawjūdāt），是与《美德之城居民的观点》并肩而立的姊妹代表作。全书上半部以更精炼的“六重存在物原理”（第一因、次级分离理智、主动理智、灵魂、形式、质料）重构宇宙形而上学；下半部则大幅扩充对各类无知城邦、民主城邦多样性及良善城邦内部异见者“杂草（nawābit）”的深沉政治分析，被迈蒙尼德赞誉“字字皆如精纯细面”。",
+      "edition": "Fauzi M. Najjar 阿拉伯文校勘本（贝鲁特，1964）；英译 Charles E. Butterworth《Alfarabi: The Political Writings, Vol. II》（Cornell UP 2015）",
+      "source": "https://plato.stanford.edu/entries/al-farabi-soc-rel/",
+      "catalog": "https://plato.stanford.edu/entries/al-farabi/",
+      "readingNote": {
+        "title": "导读提示：为何迈蒙尼德在致译者信中特别向读者首推《政制论》？",
+        "summary": "相比《美德之城》，《政制论》略去了人体解剖学细节，却在“六重本体原理”的凝练度与对民主城邦、独行哲人（“杂草”）的复杂政治剖析上更胜一筹。",
+        "location": "Kitāb al-Siyāsa al-Madaniyya（Najjar 1964:31–107；Butterworth 2015）",
+        "closeReading": "将《政制论》与《美德之城》对读可见法拉比政治哲学最耐人寻味的一面：1）**对民主城邦的微妙评估**：在六类无知城邦中，法拉比虽批评民主城邦缺乏统一德性目标、鱼龙混杂，却极其敏锐地指出——恰因为民主城邦容许各种生活方式自由并存，它反而最有可能自发孕育出热爱真理的哲学家与演说家，从而成为在非理想现实中转向良政的沃土；2）**“杂草”（nawābit）概念**：意指生于美德之城却抱持异端或败坏动机的个体（而在堕落城邦中，少数坚守美德的孤独哲人反过来如同“异乡客”），这一意象深刻影响了西班牙伊斯兰哲人伊本·巴哲的《孤独者指南》与迈蒙尼德的隐微写作观。",
+        "sources": [
+          {
+            "label": "SEP · al-Farabi's Philosophy of Society and Religion §2",
+            "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+          },
+          {
+            "label": "SEP · al-Farabi",
+            "url": "https://plato.stanford.edu/entries/al-farabi/"
+          }
+        ]
+      },
       "sections": []
     }
   ]

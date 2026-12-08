@@ -4,60 +4,456 @@
   "shortName": "孟德斯鸠",
   "latin": "Charles-Louis de Secondat, Baron de Montesquieu",
   "aliases": [
-    "查理·路易·孟德斯鸠"
+    "查理·路易·孟德斯鸠",
+    "孟德斯鸠男爵"
   ],
   "born": 1689,
   "died": 1755,
   "dates": "1689–1755",
   "era": "modern",
   "domain": "politics",
-  "maturity": "catalog",
-  "summary": "现代宪政分权学说与比较政治社会学的伟大奠基者。孟德斯鸠拒绝单一抽象的普适法典，在《论法的精神》中系统考察法律与政体、气候、商业及民风的深层关系，并提出“以权力制约权力”的三权分立宪政架构。",
+  "maturity": "deep",
+  "summary": "现代宪政分权学说与比较政治社会学的伟大奠基者。拒绝把政治简化为脱离历史土壤的单一抽象法典，孟德斯鸠先在《波斯人信札》以异域陌生化视角痛刺专制虚伪，继在《罗马盛衰原因论》发掘支配帝国兴亡的一般结构原因，终在毕生巨构《论法的精神》中统合三种政体原则、三权分立制衡、气候地理、民族“一般精神”与“温和商业”，为现代自由立宪与比较社会科学立下不朽基石。",
+  "scopeNote": "孟德斯鸠生于波尔多附近拉布雷德城堡的穿袍贵族世家，1716 年承袭叔父男爵爵位及波尔多高等法院院长职务，1726 年出售官职后于 1728–1731 年漫游奥地利、意大利、德国、荷兰与英国（留英近两年，深入考察英国议会制与普通法并获选皇家学会会员）。三大代表作均初采匿名境外刊行以规避法国书报审查：《波斯人信札》（1721 年阿姆斯特丹初版，1754 年增补定本共 161 封信）、《罗马盛衰原因论》（1734 年阿姆斯特丹初版，共 23 章）、《论法的精神》（1748 年日内瓦初版，全书六部三十一卷）；面对耶稣会与詹森派的联合围攻，他于 1750 年撰成《〈论法的精神〉辩护》，但该书仍于 1751 年被罗马教廷列入《禁书目录》。另有身后始刊的大量《随想录》（Mes Pensées）与游记笔记。",
   "source": "https://plato.stanford.edu/entries/montesquieu/",
+  "additionalSources": [
+    {
+      "label": "SEP · Constitutionalism",
+      "url": "https://plato.stanford.edu/entries/constitutionalism/"
+    },
+    {
+      "label": "SEP · Republicanism",
+      "url": "https://plato.stanford.edu/entries/republicanism/"
+    },
+    {
+      "label": "SEP · Enlightenment",
+      "url": "https://plato.stanford.edu/entries/enlightenment/"
+    },
+    {
+      "label": "Project Gutenberg · De l’esprit des lois（法文原著）",
+      "url": "https://www.gutenberg.org/ebooks/27573"
+    }
+  ],
+  "corpus": {
+    "note": "法文标准全集通行 Roger Caillois 编七星文库本 Œuvres complètes（Gallimard Bibliothèque de la Pléiade, 2 卷，1949–1951），以及牛津伏尔泰基金会与里昂高等师范学校联合推出的历史评注版 Œuvres complètes de Montesquieu。英译权威本以 Anne M. Cohler, Basia Carolyn Miller & Harold Samuel Stone 合译《论法的精神》（Cambridge UP, 1989，取代 18 世纪 Thomas Nugent 旧译）、David Lowenthal 译《罗马盛衰原因论》及 Margaret Mauldon 译《波斯人信札》（Oxford World's Classics）为学界通行；中文通行张雁深、许明龙、婉玲、罗大冈等译本。",
+    "references": [
+      {
+        "label": "SEP · Baron de Montesquieu 主条目",
+        "url": "https://plato.stanford.edu/entries/montesquieu/"
+      },
+      {
+        "label": "OLL PDF · The Spirit of Laws Vol. 1（Thomas Nugent 英译）",
+        "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/837/Montesquieu_0171-01_EBk_v6.0.pdf"
+      },
+      {
+        "label": "Project Gutenberg · Lettres persanes, tome I（法文原著）",
+        "url": "https://www.gutenberg.org/ebooks/30268"
+      },
+      {
+        "label": "Project Gutenberg · Lettres persanes, tome II（法文原著）",
+        "url": "https://www.gutenberg.org/ebooks/33856"
+      }
+    ]
+  },
   "keywords": [
     "三权分立",
     "政体原则",
-    "法律与风俗"
+    "政治自由",
+    "一般精神",
+    "温和商业",
+    "专制主义"
+  ],
+  "featuredWorkTitles": [
+    "论法的精神",
+    "波斯人信札",
+    "罗马盛衰原因论"
   ],
   "themes": [
     {
-      "id": "montesquieu:theme:separation-of-powers",
-      "title": "政治自由与三权分立制衡",
-      "guide": "“一切有权力的人都容易滥用权力，直到遇有界限之处。”唯有将立法、行政与司法权分立并相互制衡，才能守护公民免于恐惧的政治自由。",
+      "id": "montesquieu:theme:regimes-spirit",
+      "title": "三种政体原则与专制恐惧剖析",
+      "guide": "打破亚里士多德单纯按统治人数划分政体的古典范式，孟德斯鸠同时依据“性质”（谁掌权及如何掌权）与驱动运转的“原则”（人类核心激情）区分三种政体：依赖公民政治美德的共和制、以荣誉与中间权力为骨架构成的君主制，以及仅凭恐惧维系、摧毁一切法律与人性尊严的专制主义——终生对专制的深切警惧构成他全部政治哲学的核心底色。",
       "workIds": [
-        "montesquieu:work:spirit-of-laws"
+        "montesquieu:work:spirit-of-laws",
+        "montesquieu:work:persian-letters",
+        "montesquieu:work:romans"
       ]
     },
     {
-      "id": "montesquieu:theme:regimes-spirit",
-      "title": "三种政体原则与法律的社会处境",
-      "guide": "按性质与驱动原则区分共和制（美德）、君主制（荣誉）与专制（恐惧），揭示良法必须契合特定民族的地理、经济、宗教与习惯总和——即“法的精神”。",
+      "id": "montesquieu:theme:separation-of-powers",
+      "title": "政治自由与三权分立制衡",
+      "guide": "“一切有权力的人都容易滥用权力，直到遇有界限之处。”孟德斯鸠将政治自由重新界定为“在法律许可范围内行事的权利”以及公民彼此免于畏惧的心境安全；鉴于人性的权力扩张冲动，唯有借温和政制的宪法设计实现“以权力制约权力”，将立法、行政与独立司法三权分置并互为掣肘，方能把自由从统治者的偶然德性手中解放出来。",
       "workIds": [
         "montesquieu:work:spirit-of-laws",
-        "montesquieu:work:persian-letters"
+        "montesquieu:work:romans",
+        "montesquieu:work:defense"
+      ]
+    },
+    {
+      "id": "montesquieu:theme:climate-mores-commerce",
+      "title": "气候、一般精神、民风与温和商业",
+      "guide": "首创宏阔的比较法社会学视野，揭示法律并非凭空设计的抽象格言，而是深深嵌入气候地理、土壤农耕、宗教信仰、风俗习惯（mœurs）与“民族一般精神”的多维因果网络之中。他在批判酷刑与殖民奴隶制的同时，提出著名的“温和商业”（doux commerce）论断：跨国商贸、汇票信用与动产流动驯化了野蛮偏见，成为现代社会遏制君主专横的新型结构力量。",
+      "workIds": [
+        "montesquieu:work:spirit-of-laws",
+        "montesquieu:work:persian-letters",
+        "montesquieu:work:defense"
+      ]
+    },
+    {
+      "id": "montesquieu:theme:historical-causation",
+      "title": "历史一般原因与陌生化文化批判",
+      "guide": "在《波斯人信札》中借波斯旅人陌生化之眼拆解巴黎宫廷、教会权威与启蒙者自身暗藏的后宫专制；在《罗马盛衰原因论》中明确否定历史受盲目“命运”或孤立战役支配，主张每一个帝国的崛起与崩塌背后皆有深刻的一般道德原因与物理原因在持续起效，这一方法论自觉直接引领了近代历史社会学与托克维尔的比较政治分析。",
+      "workIds": [
+        "montesquieu:work:romans",
+        "montesquieu:work:persian-letters",
+        "montesquieu:work:spirit-of-laws"
       ]
     }
   ],
-  "themeRelations": [],
-  "works": [
+  "themeRelations": [
     {
-      "id": "montesquieu:work:persian-letters",
-      "title": "波斯人信札",
-      "aliases": [],
-      "year": "1721",
-      "maturity": "guided",
-      "description": "借两位波斯贵族游历巴黎的书信，以陌生化视角辛辣讽刺法国绝对君主制、宗教不宽容与社会虚饰。",
-      "readingNote": null,
-      "sections": []
+      "from": "montesquieu:theme:historical-causation",
+      "to": "montesquieu:theme:regimes-spirit",
+      "label": "类型提炼",
+      "note": "《波斯人信札》对后宫专制心理的文学解剖与《罗马盛衰原因论》对共和扩张机制的因果分析，共同沉淀为《论法的精神》的三种政体原则类型学。"
     },
+    {
+      "from": "montesquieu:theme:regimes-spirit",
+      "to": "montesquieu:theme:separation-of-powers",
+      "label": "制度防御",
+      "note": "既然古典共和美德极难在现代领土大国维系，而君主制稍有失衡便会滑向以恐惧立国的专制，保障公民安全的唯一出路便是建构以权力制衡权力的分权温和政制。"
+    },
+    {
+      "from": "montesquieu:theme:regimes-spirit",
+      "to": "montesquieu:theme:climate-mores-commerce",
+      "label": "语境展开",
+      "note": "法律不仅受政体性质与原则支配，还与气候、风俗礼仪、宗教及商业贸易交织成“法的精神”，立法者必须懂得区分须靠法律强制之事与宜借风俗涵养之事。"
+    },
+    {
+      "from": "montesquieu:theme:climate-mores-commerce",
+      "to": "montesquieu:theme:separation-of-powers",
+      "label": "社会支撑",
+      "note": "商业流动与汇票制度令专横君主难以肆意抄没财富，而独立的民情、荣誉传统与中间团体则是宪法分权条文不沦为一纸空文的真实社会护栏。"
+    }
+  ],
+  "works": [
     {
       "id": "montesquieu:work:spirit-of-laws",
       "title": "论法的精神",
-      "aliases": [],
+      "aliases": [
+        "De l'esprit des lois",
+        "法意"
+      ],
       "year": "1748",
-      "maturity": "guided",
-      "description": "启蒙政治哲学与比较法社会学巅峰巨著，其中第十一卷第六章关于英国宪制三权分立的分析直接塑造了美国宪法与现代法治架构。",
+      "maturity": "deep",
+      "description": "启蒙政治哲学与比较法社会学的巅峰巨构。全书耗时二十年写成，分六部三十一卷，从法的本质与三种政体原则出发，层层展开英国宪制三权分立、刑法宽仁、气候地理、反奴隶制、民族一般精神、温和商业、宗教宽容与法兰克封建法史，直接塑造了美国宪法与现代宪政法治架构。",
+      "attribution": "1748 年匿名初版于日内瓦，1750 年作者撰《辩护》回应神学攻击，1751 年仍遭罗马教廷列入《禁书目录》",
+      "edition": "共六部三十一卷；法文标准本 Pléiade 卷 II；英译 Anne M. Cohler 等 (Cambridge UP 1989)；中译张雁深（商务印书馆）、许明龙（商务印书馆）",
       "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/837/Montesquieu_0171-01_EBk_v6.0.pdf",
+      "catalog": "https://plato.stanford.edu/entries/montesquieu/",
+      "readingNote": {
+        "title": "全书导读：三十一卷浩瀚百科背后，究竟什么才是“法的精神”？",
+        "summary": "孟德斯鸠在卷一第 3 章已点破书名真义：“法的精神”既非单一自然法公理，也非无序的相对主义杂烩，而是法律与政体、气候、风俗、商业和宗教之间多重必然关系的总和。",
+        "location": "De l'esprit des lois, Parts I–VI, Books I–XXXI（1748）",
+        "closeReading": "初读《论法的精神》容易迷失在看似零散的三十一卷与数百篇短章之中，其实全书严密围绕六部骨架展开：1）**第一部（卷 1–8）**：界定法的必然关系与共和、君主、专制三大政体的性质、原则、教育法、民刑法与腐化规律；2）**第二部（卷 9–13）**：转入自由与安全，从国防联邦推进至最负盛名的卷 11 英国宪制三权分立、卷 12 刑事程序与公民安全自由及卷 13 赋税原则；3）**第三部（卷 14–19）**：探讨气候与土壤对法律、奴隶制（含卷 15 第 5 章震撼人心的反黑奴讽刺）和女性地位的影响，并在卷 19 归结出统摄一切的“民族一般精神”；4）**第四至五部（卷 20–26）**：分析“温和商业”、货币汇票、人口与宗教宽容，清晰划定神法、自然法、政治法与民法的管辖界限；5）**第六部（卷 27–31）**：回到立法艺术与罗马、法兰克封建法史，驳斥王权绝对主义的伪史叙事。通盘观之，审慎的温和（modération）与对专制的警惕正是贯通全书的灵魂。",
+        "sources": [
+          {
+            "label": "SEP · Baron de Montesquieu §4",
+            "url": "https://plato.stanford.edu/entries/montesquieu/"
+          },
+          {
+            "label": "Project Gutenberg · De l’esprit des lois",
+            "url": "https://www.gutenberg.org/ebooks/27573"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "montesquieu:work:spirit-of-laws:sec:books1-3-regimes",
+          "kind": "volume",
+          "name": "卷一至卷三·法的必然关系与三种政体的性质和原则",
+          "title": "《论法的精神》卷一至卷三·法的必然关系与三种政体的性质和原则",
+          "location": "Books I–III（尤 1.1, 1.3, 2.1–5, 3.1–11）",
+          "text": "卷一第 1 章开宗明义给出经典定义：**“从最广泛的意义来说，法是由事物的本性产生出来的必然关系。”**（1.1）人为制定法之前已存在客观的正义关系；但进入现实人类社会，各国法律又必须与特定政体、气候、生活方式、宗教和风俗相匹配——这些关系的总和便构成**“法的精神”**（1.3）。卷二与卷三随即重构政体分类学，区分决定政体结构的**性质（nature）**与驱动政体运转的人类激情**原则（principe）**（3.1）：**共和制**（含民主制与贵族制）由全体或部分人民掌权，其民主原则是热爱祖国与平等的**政治美德（vertu）**（3.3）；**君主制**由一人按既定成文法统治，并须依赖贵族、教会、高等法院等**中间从属权力**充当护渠，其原则是渴求特权与名声的**荣誉（honneur）**（2.4, 3.6–7）；**专制政体**则由一人凭反复无常的个人意志独断专行，抹平一切中间屏障，唯一驱动原则是令臣民瑟瑟发抖的**恐惧（crainte）**（2.5, 3.9）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/montesquieu/",
+          "readingNote": {
+            "title": "精读要点：从“荣誉的悖论”看孟德斯鸠为何认为现代大国无法简单模仿古希腊罗马共和国",
+            "summary": "古典民主制要求公民持续牺牲私利去成全公益（美德），而现代君主制则靠贵族各争名分与特权的“荣誉”在无意中牵制王权、成全公共秩序。",
+            "location": "Book I Ch. 1, 3；Book II Ch. 1, 4–5；Book III Ch. 3, 6–9",
+            "closeReading": "细读卷一至卷三须注意两处极易误解的概念：1）**“美德”（vertu）专指政治爱公而非私人道德**：孟德斯鸠在 1757 年版说明中刻意澄清，共和制所要求的 `vertu` 是对公共利益与法律平等的忘我热爱，它高度苛刻，只有在小国寡民、财富相对均等的古代城邦方能持久；2）**“荣誉”（honneur）的社会学妙用（3.7）**：孟德斯鸠犀利发现，君主制里的荣誉从哲学上看甚至带点“虚荣偏见”，人人都想出人头地，但正因贵族与法官珍视自身荣誉与阶层特权，才敢于抗拒国王违背惯例的卑鄙命令——“每个人以为自己奔向私人利益，实则奔向公共利益”；3）**对专制的绝对道德宣判（3.8–10, 5.14）**：尽管孟德斯鸠对不同气候与政体总体持温和比较态度，唯有面对专制主义时毫不妥协：专制如同野蛮人为了摘果子而砍倒果树，它连自身的稳定都无法维持，本质上就是反人性的政治腐败。",
+            "sources": [
+              {
+                "label": "SEP · Baron de Montesquieu §4.1 Forms of Government",
+                "url": "https://plato.stanford.edu/entries/montesquieu/"
+              },
+              {
+                "label": "SEP · Republicanism",
+                "url": "https://plato.stanford.edu/entries/republicanism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "montesquieu:work:spirit-of-laws:sec:book11-12-liberty",
+          "kind": "volume",
+          "name": "卷十一至十二·政治自由、英国宪制与三权分立制衡",
+          "title": "《论法的精神》卷十一至十二·政治自由、英国宪制与三权分立制衡",
+          "location": "Book XI（尤 11.3–4, 11.6《论英格兰政制》）& Book XII（12.1–4 公民安全与刑法）",
+          "text": "卷十一第 3–4 章彻底重塑了现代自由观：政治自由绝不是“想做什么就做什么”的放纵，而是**“做法律所许可的一切事情的权利”**（11.3）；但千古经验反复昭示：**“一切有权力的人都容易滥用权力，这是万古不易的经验……要防止滥用权力，就必须以权力制约权力（le pouvoir arrête le pouvoir）。”**（11.4）闻名世界的**卷十一第 6 章《论英格兰政制》**据此将国家权力三分：**立法权**、**有关国际法事项的执行权（行政权）**与**有关民法事项的执行权（司法权）**。如果立法与行政合于一身，或司法未从前二者彻底分立，自由便荡然无存——因为同一机构既制定暴虐法律又亲自执法裁断，臣民的生命与财产将沦为任人宰割的玩物。此外，孟德斯鸠将政治自由与公民内心的安全感紧扣在一起，故卷十二紧接着补上宪政的另一半柱石：**公正、公开且罪刑相称的刑事程序**（12.2），强调单靠宪法条文分权还不够，唯有废除思想言论入罪与滥用叛国罪，普通公民才真正享有免于恐惧的自由。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/constitutionalism/",
+          "readingNote": {
+            "title": "精读要点：从洛克“二权分立”到孟德斯鸠“独立司法”——三权分立为何是“分立且相互掣肘”？",
+            "summary": "孟德斯鸠并非机械把政府切成三个老死不相往来的孤岛，而是刻意把司法权从行政中独立出来，并让立法与行政借否决权与财权彼此咬合制衡。",
+            "location": "Book XI Ch. 4（以权力制约权力）、Ch. 6（英国宪制与三权制衡）；Book XII Ch. 2, 12（刑法与言论不入罪）",
+            "closeReading": "精读卷十一第 6 章与卷十二须辨明三点常被教材忽略的精微之处：1）**对洛克的决定性超越**：洛克《政府论》下篇第 12 章只分立法权、执行权与对外权，尚未把司法权单列出来；孟德斯鸠出身波尔多高等法院院长，深谙独立司法对保护公民免受行政迫害的致命重要性，因而首次将**司法权**确立为与立法、行政鼎足而三的独立分支，且力主由临时抽签组成的平民陪审团行使审判，令司法权成为“在某种意义上看不见、近乎为零的权力”（11.6），让人敬畏的是法官职务而非某个掌权者；2）**制衡（checks and balances）而非僵硬孤立**：立法分设贵族院与平民院相互节制，国王（行政）享有立法否决权却不得自行征税，议会掌握财政预算与大臣弹劾权却不得直接干涉具体审判——诸权力“因事物必然趋势被迫协同前行”；3）**历史影响**：麦迪逊在《联邦党人文集》第 47 篇尊称孟德斯鸠为三权分立的“神谕”，但同时纠正误读，强调孟德斯鸠所反对的是“全部权力集于一手”，而非各部门间必要的交叉制衡。",
+            "sources": [
+              {
+                "label": "SEP · Baron de Montesquieu §4.2 Liberty",
+                "url": "https://plato.stanford.edu/entries/montesquieu/"
+              },
+              {
+                "label": "SEP · Constitutionalism",
+                "url": "https://plato.stanford.edu/entries/constitutionalism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "montesquieu:work:spirit-of-laws:sec:books14-19-climate-spirit",
+          "kind": "volume",
+          "name": "卷十四至十九·气候地理、奴隶制反讽与民族“一般精神”",
+          "title": "《论法的精神》卷十四至十九·气候地理、奴隶制反讽与民族“一般精神”",
+          "location": "Books XIV–XIX（尤 14.1–5, 15.1–5《论黑人奴隶制》, 19.4–14《一般精神》）",
+          "text": "卷十四至十八开创了近代政治地理学与法律社会学，系统考察气温寒暑、湿度与岛屿平原地形如何借神经纤维张力影响各民族的脾性、勤惰与政体倾向（14.2）。然而孟德斯鸠绝非粗暴的“地理决定论者”：他明言**越是恶劣的气候，越需要良善的立法者以制度去矫正自然惰性**（14.5）。尤为震撼的是卷十五第 5 章《论黑人奴隶制》：在前面第 1–2 章正面宣告奴隶制既违背自然法也腐蚀主人与奴隶双方的道德之后，孟德斯鸠笔锋骤冷，装作殖民者的口吻大发反讽——“若要我替我们奴役黑人的权利辩护，我会说：欧洲人既已灭绝美洲土著，便不得不奴役非洲人开垦新土；不靠奴隶劳作，蔗糖岂不贵得离谱？他们肤色漆黑、鼻梁扁平，上帝怎会把明智的灵魂装进漆黑身躯？”——以锋利如刀的反语将跨大西洋奴隶贸易的贪婪与种族伪善剥得体无完肤。卷十九随即把全书诸变量统摄为**“民族的一般精神”（esprit général）**（19.4）：气候、宗教、法律、先例、风俗（mœurs）与礼仪共同铸就了一个民族的性格，审慎的立法者绝不可用粗暴法令去强行改易风俗，而应“用法律改法律，用风俗改风俗”（19.14）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/montesquieu/",
+          "readingNote": {
+            "title": "精读要点：驳“气候决定论”误解与卷十九“一般精神”对现代社会学的奠基",
+            "summary": "孟德斯鸠谈气候绝不是替暴政和奴隶制找自然借口，而是借多元因果图谱证明政治制度须扎根民族民情，并警示强制移风易俗必然酿成暴政。",
+            "location": "Book XIV Ch. 2, 5；Book XV Ch. 2, 5（反黑奴讽刺）；Book XIX Ch. 4, 14（一般精神与法俗之辨）",
+            "closeReading": "精读这一核心板块须注意三层深刻张力：1）**因果说明不等于道德辩护**：18 世纪以来不少人误指孟德斯鸠为“环境决定论者”，甚至被 19 世纪奴隶主断章取义；只要对照 14.5（良法抵御恶气候）与 15.5（辛辣反讽殖民蔗糖经济学与种族偏见），便知他正是用冷峻讽刺把“经济利益冒充自然法”的虚伪钉在耻辱柱上；2）**区分法律、风俗（mœurs）与礼仪（manières）（19.16）**：法律规范公民外部行为，风俗规范人之内在品行，礼仪规范社交仪表；彼得大帝强行下令剃胡须虽意图现代化却采取了专制手段，真正高明的改革者应借示范与风气渐变引导风俗；3）**直通卢梭与托克维尔的桥梁**：卢梭在《社会契约论》卷三（3.8）直接吸收了孟德斯鸠的气候与政体适配论，而托克维尔更在《论美国的民主》中将 `mœurs`（民情）与“一般精神”升华为理解民主自由能否免于多数暴政的核心概念。",
+            "sources": [
+              {
+                "label": "SEP · Baron de Montesquieu §4.3 Climate and Geography",
+                "url": "https://plato.stanford.edu/entries/montesquieu/"
+              },
+              {
+                "label": "OLL PDF · The Spirit of Laws",
+                "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/837/Montesquieu_0171-01_EBk_v6.0.pdf"
+              }
+            ]
+          }
+        },
+        {
+          "id": "montesquieu:work:spirit-of-laws:sec:books20-25-commerce-religion",
+          "kind": "volume",
+          "name": "卷二十至二十五·“温和商业”（Doux Commerce）、汇票制衡与宗教宽容",
+          "title": "《论法的精神》卷二十至二十五·“温和商业”（Doux Commerce）、汇票制衡与宗教宽容",
+          "location": "Books XX–XXV（尤 20.1–2 温和商业、21.20 汇票治愈马基雅维利主义、25.9–13 宗教宽容）",
+          "text": "卷二十开篇便提出响彻现代政治经济学的**“温和商业”（doux commerce）**命题：“商业能治愈破坏性的偏见；几乎成了一条普遍规律：凡是有温和风俗之处，便有商业；凡是有商业之处，便有温和风俗。”（20.1）商业的自然效应在于导引和平，使彼此贸易的民族因互相依存而放弃赤裸征服（20.2）；尽管孟德斯鸠也清醒承认商业会使人斤斤计较、冲淡古典无私待客之道，但它远比野蛮劫掠更利于自由与安定。卷二十一第 20 章更给出惊艳的制度史洞见：中世纪遭迫害的犹太商人发明了**汇票（lettres de change）**，使巨额财富化为看不见的跨国信用流动，君主再也无法像往昔掠夺土地那样肆意没收商产——从此欧洲君主们被迫学会更明智地治国，**“人类开始从马基雅维利主义中痊愈，暴虐的政变大计从此既愚蠢又无利可图”**（21.20）。卷二十四至二十五则以温和政治视角审视宗教，借一位犹太少女控诉里斯本宗教裁判所火刑的沉痛抗议书（25.13），呼吁国家容忍既成多元信仰并严禁刑法沦为宗教迫害工具。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/enlightenment/",
+          "readingNote": {
+            "title": "精读要点：从“汇票治愈马基雅维利主义”看现代商业社会如何改写权力边界",
+            "summary": "孟德斯鸠没有靠说教劝君主行善，而是发现跨国资本与动产信用本身构成了一种逼迫绝对王权自我克制的现代结构约束。",
+            "location": "Book XX Ch. 1–2（doux commerce）；Book XXI Ch. 20（汇票与反马基雅维利主义）；Book XXV Ch. 9, 13（宽容与反裁判所）",
+            "closeReading": "这一组篇章令阿尔伯特·赫希曼（Albert Hirschman）在名著《欲望与利益》中将其奉为现代资本主义正当性论证的枢纽：1）**“利益”驯化“激情”**：面对马基雅维利时代君主为虚荣与征服欲肆意发动战争、巧取豪夺的困境，孟德斯鸠指出温和稳定的经济利益诉求能够压制暴烈无常的政治狂热；金融信用一旦形成跨国网络，专制掠夺就会立即引发资本外逃与财政枯竭，从而客观上护卫了宪政自由；2）**现代商业共和国 vs 古典尚武共和国**：通过对比雅典/斯巴达的军事美德与荷兰/英国的商业自由，孟德斯鸠清晰勾勒出“古代人的自由”与“现代人的自由”的分野（直接启发了休谟、亚当·斯密与邦雅曼·贡斯当）；3）**法域划界与宽容（卷 25–26）**：孟德斯鸠认为宗教关乎灵魂内在信念与劝善，刑法则仅惩罚损害公共安宁的外部罪行，凡以世俗刑罚强迫信仰者，不仅残忍而且注定制造虚伪与内乱。",
+            "sources": [
+              {
+                "label": "SEP · Baron de Montesquieu §§4.4–4.5",
+                "url": "https://plato.stanford.edu/entries/montesquieu/"
+              },
+              {
+                "label": "SEP · Enlightenment",
+                "url": "https://plato.stanford.edu/entries/enlightenment/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "montesquieu:work:persian-letters",
+      "title": "波斯人信札",
+      "aliases": [
+        "Lettres persanes"
+      ],
+      "year": "1721",
+      "maturity": "deep",
+      "description": "法国启蒙书信体哲理小说的开山名作。借两位波斯贵族郁斯贝克与黎加游历路易十四晚年及摄政时期巴黎的 161 封往来书信，以局外人“陌生化”目光辛辣讽刺法国绝对王权、教会教条、财政投机与社交虚饰，同时以留在伊斯法罕的后宫崩塌悲剧作为暗线，深刻揭露启蒙知识分子自身潜藏的专制暴力与奴役的自我毁灭逻辑。",
+      "attribution": "1721 年匿名初版于阿姆斯特丹（150 封信），1754 年增订本扩至 161 封信并附作者《若干思考》",
+      "edition": "共 161 封信（1754 定本编号）；法文标准本 Pléiade 卷 I；英译 Margaret Mauldon (Oxford UP 2008)；中译罗大冈（人民文学出版社）",
+      "source": "https://www.gutenberg.org/ebooks/30268",
+      "catalog": "https://plato.stanford.edu/entries/montesquieu/",
+      "readingNote": {
+        "title": "全书导读：喜剧讽刺外壳下的双层悲剧——为什么郁斯贝克一边在巴黎高谈自由，一边在波斯维持残酷后宫？",
+        "summary": "《波斯人信札》绝非单纯的巴黎风俗漫画，其真正哲学深度在于“欧洲批判”与“波斯后宫崩塌”两条叙事线的残酷互文。",
+        "location": "Lettres persanes, Letters 1–161（1721/1754）",
+        "closeReading": "把《波斯人信札》仅仅当成轻快的启蒙讽刺读物会错失孟德斯鸠最深沉的政治洞见：全书编织了明暗双线——明线上，敏锐轻快的黎加与深沉善思的郁斯贝克抵达巴黎，用毫无先入之见的异邦之眼，把法国国王（“大魔术师”路易十四）、教皇、巴黎沙龙虚荣、约翰·劳纸币泡沫与经院神学争端剥得原形毕露（如第 24、37 封信），又在第 11–14 封信借“穴居人寓言”探讨自然正义与共和美德何以难以长存；暗线上，在巴黎大谈理性、正义与宗教宽容的哲学家郁斯贝克，自己却正是伊斯法罕后宫的铁腕暴君，依靠太监与恐惧囚禁着一群妻妾。当后宫在多年压迫中一步步走向失控、暴动并以爱妻罗克珊娜的第 161 封绝命控诉彻底炸裂时，孟德斯鸠一举击碎了“东方专制 vs 欧洲文明”的浅薄二分，证明专制是深埋于权力结构与人性支配欲中的普遍瘟疫。",
+        "sources": [
+          {
+            "label": "SEP · Baron de Montesquieu §3 The Persian Letters",
+            "url": "https://plato.stanford.edu/entries/montesquieu/"
+          },
+          {
+            "label": "Project Gutenberg · Lettres persanes, tome I",
+            "url": "https://www.gutenberg.org/ebooks/30268"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "montesquieu:work:persian-letters:sec:troglodytes-paris",
+          "kind": "chapter",
+          "name": "第 11–14、24、37 封信·穴居人寓言与陌生化视角下的巴黎专制讽刺",
+          "title": "《波斯人信札》第 11–14、24、37 封信·穴居人寓言与陌生化视角下的巴黎专制讽刺",
+          "location": "Lettres persanes, Letters 11–14（穴居人寓言）, 24（大魔术师国王与教皇）, 37（路易十四画像）",
+          "text": "第 11–14 封信嵌入著名的**穴居人寓言**（Troglodytes），正面回应霍布斯与曼德维尔关于人性自私的争论：第一代穴居人彻底抛弃正义与法律，人人奉行极端利己，结果旱灾与瘟疫袭来时彼此见死不救，全族覆灭（第 11 信）；幸存的两户仁善之家重建第二代穴居人社会，崇尚简朴、互助与公民美德，不设君主便享繁荣安宁（第 12–13 信）。然而第 14 信急转直下：随着人口富足，穴居人感到“美德的重担太沉重了”，竟请求推举一位国王来替自己承担法治责任——老长者含泪叹息，人民选择君主只因不愿再凭自觉行善，这正是孟德斯鸠后来“共和美德极难维持”论断的先声！随后抵达巴黎的黎加在第 24 封信戏称法国国王是“欧洲最厉害的魔术师”，能让臣民把废纸当真金、让民众为虚荣勋章赴汤蹈火，而更厉害的魔术师则是教皇（竟能让人相信三即是一、面包非面包）；第 37 封信中郁斯贝克则冷峻勾勒垂暮路易十四的深刻矛盾：既沉迷排场奢华又压榨国库，既宠信佞臣又艳羡东方专制。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/30268",
+          "readingNote": {
+            "title": "精读要点：从“穴居人厌倦美德”到异域陌生化——孟德斯鸠早期政治思想的完整蓝图",
+            "summary": "穴居人寓言既驳倒了“纯利己可自发维系社会”，也点破了“纯靠道德自觉的小国共和在富足膨胀后注定难以维系”，由此引出对法治与温和政制的追寻。",
+            "location": "Letters 11–14（穴居人兴衰）、Letter 24（巴黎“魔术师”）、Letter 37（路易十四专制倾向）",
+            "closeReading": "细读这组书信可以看到《论法的精神》几乎所有核心母题的早期萌芽：1）**穴居人寓言的双重批判（第 11–14 信）**：第一阶段狠狠驳斥了缺乏自然正义约束的赤裸利己主义（霍布斯式自然状态会自我毁灭）；第二阶段则冷静剖析了古典共和美德的脆弱性——一旦共同体脱离清贫匮乏、走向富庶繁华，依靠无私自律维持的“无王美德社会”就会令普通公民不堪重负，迫使人类寻找不依赖人人皆成圣贤的**成文法与制度约束**；2）**文化陌生化的认识论威力（第 24、30、37 信）**：通过让波斯人像观察奇风异俗般打量巴黎咖啡馆、天主教圣餐礼与太阳王宫廷，孟德斯鸠剥掉了法国旧制度习以为常的“神圣自然外衣”，让欧洲读者突然惊觉：自己嘲笑东方专制与迷信时，身处的法兰西宫廷早已染上同样的专横病症。",
+            "sources": [
+              {
+                "label": "SEP · Baron de Montesquieu §3",
+                "url": "https://plato.stanford.edu/entries/montesquieu/"
+              },
+              {
+                "label": "Project Gutenberg · Lettres persanes, tome I",
+                "url": "https://www.gutenberg.org/ebooks/30268"
+              }
+            ]
+          }
+        },
+        {
+          "id": "montesquieu:work:persian-letters:sec:seraglio-roxana",
+          "kind": "chapter",
+          "name": "后宫悲剧与第 161 封信·罗克珊娜的反抗与专制主义的内在崩塌",
+          "title": "《波斯人信札》后宫悲剧与第 161 封信·罗克珊娜的反抗与专制主义的内在崩塌",
+          "location": "Lettres persanes, Letters 147–161（尤第 161 封信罗克珊娜绝命书）",
+          "text": "当全书滑向尾声，巴黎沙龙的诙谐调侃骤然被伊斯法罕后宫的血腥悲剧撕碎。郁斯贝克久居欧洲九年，却始终凭远程密令与太监鞭笞严控家中女眷；一旦他下令清洗失序的后宫，长期被视为最温顺贞洁的宠妻**罗克珊娜**（Roxane）被当场捉住与真正所爱之人私会，爱人遭太监当场杀害，罗克珊娜服下烈性毒药并在临终之际写下震动全书的终篇**第 161 封信**。她直斥郁斯贝克的虚伪与狂妄：“你怎么会天真到以为，我生在世上只配崇拜你那一套任性怪癖？……不，我虽然活在奴役之中，却始终是自由的！我依照自然的法则改写了你的律法，我的精神永远保持独立！”这声控诉彻底撕下了哲学家郁斯贝克温和启蒙的面具——他在巴黎越是头头是道地批判绝对君主与宗教压迫，他自家后宫的彻底崩塌就越残酷地证明：**专制制度本身注定在恐惧、背叛与毁灭中从内部自我瓦解**。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/33856",
+          "readingNote": {
+            "title": "精读要点：为什么第 161 封信让《波斯人信札》升格为 18 世纪最冷峻的专制主义诊断书？",
+            "summary": "郁斯贝克的悲剧告诉读者，专制不仅毁灭被奴役者的生命，也让奴役者自身沦为多疑、残忍且一无所有的囚徒。",
+            "location": "Letters 147–161（后宫清洗与罗克珊娜终篇绝命信）",
+            "closeReading": "精读后宫终局线至少有三层深刻意涵：1）**专制权力的自我反噬**：郁斯贝克以为靠太监监守和严刑峻法就能在万里之外锁住绝对服从，结果太监借主子之威作福作威、妻妾因仇恨而彻底离心，连他最信任、自以为“发自内心爱戴自己”的罗克珊娜其实对他恨之入骨——这恰恰印证了孟德斯鸠在《论法的精神》中的核心判断：建立在恐惧之上的专制看似全能，实则最脆弱、最盲目；2）**自然法反抗暴政的女性强音**：罗克珊娜在第 161 信中明确以“自然的法则”（les lois de la nature）对抗主人强加的奴役律法，使整部小说在性别伦理与反奴役主题上达到惊人高度；3）**对启蒙理智自欺的警醒**：郁斯贝克不是愚昧暴君，而是博学多思的哲人，可他依然对自己身边的家内暴政视而不见——孟德斯鸠借此深沉提醒，仅靠口头启蒙观念远不足以消灭专制，必须从制度结构上根除不受制约的绝对支配关系。",
+            "sources": [
+              {
+                "label": "SEP · Baron de Montesquieu §3",
+                "url": "https://plato.stanford.edu/entries/montesquieu/"
+              },
+              {
+                "label": "Project Gutenberg · Lettres persanes, tome II",
+                "url": "https://www.gutenberg.org/ebooks/33856"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "montesquieu:work:romans",
+      "title": "罗马盛衰原因论",
+      "aliases": [
+        "Considérations sur les causes de la grandeur des Romains et de leur décadence",
+        "罗马盛衰原因思考"
+      ],
+      "year": "1734",
+      "maturity": "deep",
+      "description": "近代历史哲学与比较帝国史研究的典范之作。全书二十三章以冷静结构分析解剖罗马从弹丸城邦崛起为地中海霸主、又最终在帝国膨胀中腐朽崩溃的全过程，明确拒绝把兴衰归因于盲目“命运”或神迹，提出支配历史进程的一般道德与物理原因法则，同时成为《论法的精神》的直接方法论预演。",
+      "attribution": "1734 年匿名初版于阿姆斯特丹，1748 年重订增补",
+      "edition": "共 23 章；法文标准本 Pléiade 卷 II；英译 David Lowenthal (Hackett 1999)；中译婉玲（商务印书馆）",
+      "catalog": "https://plato.stanford.edu/entries/montesquieu/",
+      "readingNote": {
+        "title": "全书导读：不把罗马捧成盲目崇拜的圣像，而是解剖“何以伟大之因恰恰埋下毁灭之种”",
+        "summary": "孟德斯鸠打破文艺复兴以来把罗马共和国神化的习气，证明促成罗马向外无休止征服的制度引擎，最终正是摧毁罗马自由与帝国的致命毒药。",
+        "location": "Considérations sur les causes de la grandeur des Romains et de leur décadence, Chs. I–XXIII（1734）",
+        "closeReading": "本书在孟德斯鸠思想发展中起着承前启后的关键作用：1）**对马基雅维利《李维史论》的承接与翻转**：前 8 章承接马基雅维利，盛赞罗马平民与元老院的冲突活力、不断吸取外敌军事长处的务实机制与连年征战锻炼出的公民尚武精神；但第 9 章陡然揭破马基雅维利未及深挖的结构悖论——当罗马越过阿尔卑斯山与大海征服世界，专为紧凑城邦设计的共和机构便彻底超载，军队从公民民兵异化为效忠苏拉、凯撒个人的职业私兵，**罗马正是毁于它自己的伟大**；2）**摆脱波舒哀神学史观**：与路易十四宫廷主教波舒哀把罗马兴亡归结为天意神秘安排截然不同，第 18 章明确宣告“统治世界的不是命运”，而是持续作用的一般道德与物理原因——这一历史因果原则直接启发了吉本《罗马帝国衰亡史》与现代历史社会学。",
+        "sources": [
+          {
+            "label": "SEP · Baron de Montesquieu §2 Major Works",
+            "url": "https://plato.stanford.edu/entries/montesquieu/"
+          },
+          {
+            "label": "SEP · Enlightenment",
+            "url": "https://plato.stanford.edu/entries/enlightenment/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "montesquieu:work:romans:sec:ch1-9-expansion-ruin",
+          "kind": "chapter",
+          "name": "第 1–9 章·共和扩张机制与吞并帝国反噬自由的“双重衰败原因”",
+          "title": "《罗马盛衰原因论》第 1–9 章·共和扩张机制与吞并帝国反噬自由的“双重衰败原因”",
+          "location": "Considérations, Chs. I–IX（尤 Ch. VIII 党争和谐与 Ch. IX《罗马衰败的两大原因》）",
+          "text": "前 8 章剖析罗马共和国何以所向披靡：它从不因暂败求和、善于向强敌（从萨莫奈人到迦太基海军）虚心仿造精良武器与阵法、并将战利土地均分给自耕公民兵；而在第 8 章，孟德斯鸠沿袭马基雅维利指出，凡是拥有真正政治自由的国家都不可能死寂无声，罗马平民与贵族的合法纷争正如音乐中不谐和音彼此呼应，共同汇成自由共和国的**总体和谐**。然而**第 9 章《罗马衰败的两大原因》**笔锋直转，揭露这一扩张机器的宿命反噬：其一，**帝国疆域过度膨胀**——远征亚非迫使将领长期掌握重兵与行省财政，士兵不再是保卫家园的公民，而是只认苏拉、庞培与凯撒军饷的职业雇佣武装；其二，**意大利各邦普遍获授公民权后，罗马城失去了单一城邦的精神凝聚力**，涌入元老院与公民大会的庞杂人群令原有城市自治机制彻底失灵，党争遂由立法辩论蜕变为流血内战与军事独裁。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/montesquieu/",
+          "readingNote": {
+            "title": "精读要点：从“自由城邦”到“军事帝国”——为何共和制与无止境帝国扩张天生不相容？",
+            "summary": "罗马不是因为外敌太强或道德偶然败坏而丧失自由，而是因为城邦共和制的尺度极限被世界帝国的领土野心从内部撑破。",
+            "location": "Considérations, Ch. VIII（平民与贵族分歧）与 Ch. IX（帝国疆域与公民权扩张的双重反噬）",
+            "closeReading": "第 8–9 章不仅是对罗马史的经典诊断，更是 18 世纪欧美宪政辩论的直接教材：1）**对“小国共和”律的实证奠基**：孟德斯鸠由此总结出著名的政体尺度对应——共和国宜小、君主国宜中、大帝国极易坠入专制（后来系统写入《论法的精神》卷 8 第 16–20 章）；正是为了破解“大领土必毁共和”的孟德斯鸠魔咒，美国制宪者麦迪逊在《联邦党人文集》第 9–10 篇专门借联邦制与代议分权回应并升级了孟德斯鸠的命题；2）**告别崇古政治幻想**：孟德斯鸠特意通过罗马教训告诫欧洲同时代人，不要拿古罗马的军事尚武和对外征服当作现代国家的理想样板——现代自由国家的生命力不在于吞并邻邦，而在于温和宪制与互利商业。",
+            "sources": [
+              {
+                "label": "SEP · Baron de Montesquieu §2",
+                "url": "https://plato.stanford.edu/entries/montesquieu/"
+              },
+              {
+                "label": "SEP · Republicanism",
+                "url": "https://plato.stanford.edu/entries/republicanism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "montesquieu:work:romans:sec:ch18-general-causes",
+          "kind": "chapter",
+          "name": "第 18 章·驳“命运主宰世界”与历史的一般道德/物理原因",
+          "title": "《罗马盛衰原因论》第 18 章·驳“命运主宰世界”与历史的一般道德/物理原因",
+          "location": "Considérations, Ch. XVIII（1734）",
+          "text": "在追踪罗马帝国分裂、雇佣蛮族入伍与军政崩解之际，**第 18 章**凝练出孟德斯鸠历史哲学最著名的方法论宣言：**“统治世界的并不是命运（fortune）。问一问罗马人就知道了：当他们遵循某一恒定政略时，接连不断的都是胜利；而当他们改行另一套政略时，接连不断的便都是溃败。在每一个君主国与国家中，都存在着一些一般原因——或是道德的，或是物理的——正是它们促使国家兴起、维系或倾覆。一切偶然事件都受制于这些原因；如果一场战役的偶然失利毁灭了一个国家，那必然是因为早就存在着一种一般原因，使得这个国家注定会因区区一战之败而亡。一言以蔽之，决定大局的主流趋势会裹挟着全部细枝末节的偶发事件一并前行。”**",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/montesquieu/",
+          "readingNote": {
+            "title": "精读要点：“偶然战役毁灭国家”背后的结构因果论——近代历史社会学的破晓宣言",
+            "summary": "孟德斯鸠既告别了神学天意史观，也告别了把历史说成帝王奇闻与战场偶发的编年史习气，主张透过偶发表面挖掘深层制度与社会结构原因。",
+            "location": "Considérations, Ch. XVIII（一般道德原因与物理原因支配偶然事件）",
+            "closeReading": "第 18 章这短短数行在现代社会科学史上分量极重：1）**因果分层方法**：孟德斯鸠并非否认历史中存在偶然事件（如某场瘟疫、某位将领阵亡或某场败仗），而是区隔了**触发性的近因（偶然事件）**与**决定脆弱性的深层一般原因**——健康的罗马共和国在坎尼惨败损失数万主力后仍能迅速重整旗鼓击败汉尼拔，而肌体朽坏的晚期帝国却在一次边境溃败后轰然倒塌，差别正在于制度韧性与一般民情结构；2）**承前启后的社会学脉络**：雷蒙·阿隆在《社会学主要思潮》中把孟德斯鸠尊为社会学第一位奠基人，正是着眼于他将浩繁杂乱的历史现象还原为可把握的“一般原因”与类型规律——这一分析范式上承亚里士多德经验比较，下启托克维尔《旧制度与大革命》及现代比较历史社会学。",
+            "sources": [
+              {
+                "label": "SEP · Baron de Montesquieu §§2, 4",
+                "url": "https://plato.stanford.edu/entries/montesquieu/"
+              },
+              {
+                "label": "SEP · Enlightenment",
+                "url": "https://plato.stanford.edu/entries/enlightenment/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "montesquieu:work:defense",
+      "title": "《论法的精神》辩护",
+      "aliases": [
+        "Défense de l'Esprit des lois"
+      ],
+      "year": "1750",
+      "maturity": "guided",
+      "description": "孟德斯鸠针对詹森派刊物《教会新闻》指责《论法的精神》宣扬斯宾诺莎自然神论、气候决定论与反基督教倾向所撰写的机智辩驳文本。全书分三部，逐条澄清自己考察自然原因绝非否定自由意志与神圣启示，清晰界定了政治法学家分析社会规律与神学家论争教义的学科边界，展现出高度克制却犀利反讽的启蒙辩术。",
+      "attribution": "1750 年日内瓦初版，回应 1749 年詹森派与耶稣会神学评论者的连番指控",
+      "edition": "共三部；法文标准本 Pléiade 卷 II",
+      "catalog": "https://plato.stanford.edu/entries/montesquieu/",
       "readingNote": null,
       "sections": []
     }

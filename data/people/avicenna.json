@@ -4,65 +4,462 @@
   "shortName": "伊本·西那",
   "latin": "Avicenna (Ibn Sina)",
   "aliases": [
-    "阿维森纳"
+    "阿维森纳",
+    "首席大师"
   ],
   "born": 975,
   "died": 1037,
   "dates": "约975–1037",
   "era": "medieval",
   "domain": "metaphysics",
-  "maturity": "catalog",
-  "summary": "中世纪最具原创力的体系哲学家与医学家。伊本·西那提出“本质与存在之分”与“必然存在者”证明，并以著名的“悬空之人”思想实验论证灵魂的自我意识独立于肉身感觉，同时深刻塑造了伊斯兰与拉丁经院形而上学。",
+  "maturity": "deep",
+  "summary": "古典伊斯兰哲学集大成者与享誉欧亚的医学大师（尊称“首席大师” al-Shaykh al-Raʾīs）。伊本·西那彻底重塑了亚里士多德第一哲学：确立“本质与存在之分”及“自身必然存在者”与“自身可能存在者”的模态二分，以“马性只是马性”奠定中世纪共相论战的三重存在框架，并借“悬空之人”思想实验在笛卡尔之前六百年论证灵魂对自我存在的无中介觉知；其思想横跨伊斯兰与拉丁经院双世界，同时激发了阿奎那、司各脱与安萨里的深层回响与激烈交锋。",
+  "scopeNote": "伊本·西那生于中亚布哈拉近郊阿夫沙纳（现代学界据其自传与弟子朱兹贾尼续传考订其生年约在 970–980 年间，历来多记 980 或约 975 年），十八岁便因治愈萨曼王朝苏丹而获准出入皇家图书馆，毕生在波斯诸宫廷担任医师与宰相，于颠沛流离与戎马行旅间著述逾百种。其著作体系以三大哲学总集为脊梁：鸿篇百科全书《治疗论》（al-Shifāʾ）、精简手边本《拯救论》（al-Najāt）与晚年格言体巅峰《指示与提醒》（al-Ishārāt wa-l-Tanbīhāt），外加统治欧亚医学界数百年的《医典》（al-Qānūn fī al-Ṭibb）。",
   "source": "https://plato.stanford.edu/entries/ibn-sina/",
+  "additionalSources": [
+    {
+      "label": "SEP · Ibn Sina's Metaphysics",
+      "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+    },
+    {
+      "label": "SEP · Ibn Sina's Logic",
+      "url": "https://plato.stanford.edu/entries/ibn-sina-logic/"
+    },
+    {
+      "label": "SEP · Ibn Sina's Natural Philosophy",
+      "url": "https://plato.stanford.edu/entries/ibn-sina-natural/"
+    },
+    {
+      "label": "IEP · Avicenna (Ibn Sina)",
+      "url": "https://iep.utm.edu/avicenna-ibn-sina/"
+    }
+  ],
+  "corpus": {
+    "note": "《治疗论》阿拉伯文标准校勘本由开罗委员会自 1952 年起出齐；其《形而上学卷》（Ilāhiyyāt）通行 Michael E. Marmura 阿英对照本《The Metaphysics of The Healing》（BYU Press 2005），《灵魂论卷》（Kitāb al-Nafs）通行 Fazlur Rahman 校勘本（Oxford UP 1959）及 12 世纪托莱多拉丁译本《Liber de anima》（Simone Van Riet 校勘，1968–1972）。《指示与提醒》通行 Sulaymān Dunyā 附纳西尔丁·图西注疏校勘本及 Shams C. Inati 三卷英译本（Columbia UP 等）。《拯救论》心理学卷通行 Rahman 英译；中文学术研究与节译可参王俊荣、陈中耀、吴天岳等学者的专题著述。",
+    "references": [
+      {
+        "label": "SEP · Ibn Sina (Avicenna) 主条目",
+        "url": "https://plato.stanford.edu/entries/ibn-sina/"
+      },
+      {
+        "label": "Ibn Sina (Avicenna): Website (MuslimPhilosophy.com)",
+        "url": "https://www.muslimphilosophy.com/sina/"
+      },
+      {
+        "label": "SEP · Influence of Arabic and Islamic Philosophy on the Latin West",
+        "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/"
+      },
+      {
+        "label": "SEP · Arabic and Islamic Metaphysics",
+        "url": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/"
+      }
+    ]
+  },
   "keywords": [
-    "本质与存在",
-    "必然存在者",
-    "悬空之人"
+    "本质与存在之分",
+    "自身必然存在者",
+    "马性只是马性",
+    "悬空之人",
+    "本体因果与流溢",
+    "真实者证明",
+    "理性神秘主义"
+  ],
+  "featuredWorkTitles": [
+    "治疗论",
+    "指示与提醒",
+    "拯救论",
+    "医典"
   ],
   "themes": [
     {
       "id": "avicenna:theme:essence-existence",
       "title": "本质与存在之分及必然存在者",
-      "guide": "除上帝外，一切受造物的“是什么”（本质）都不包含“实际存在”；唯有自身即必然存在者（Wajib al-Wujud）赋予一切偶然存在者以实在。",
+      "guide": "将“存在者”“物”“必然”确立为无需定义而直接铭刻于灵魂的原初概念，进而划出中世纪形而上学最具创造力的模态二分：除上帝外，一切事物的“本质”（māhiyya）皆不包含其现实“存在”（wujūd），仅是“自身可能的存在者”；唯独“自身必然存在者”（Wājib al-Wujūd）本质即存在，是一切可能物现实化的终极根源。",
       "workIds": [
         "avicenna:work:healing",
-        "avicenna:work:remarks"
+        "avicenna:work:remarks",
+        "avicenna:work:salvation"
+      ]
+    },
+    {
+      "id": "avicenna:theme:common-nature-causation",
+      "title": "共同本性、本体因果与宇宙流溢",
+      "guide": "以著名格言“马性自身只是马性”界定本质对普遍性与个别性的“无差异性”，奠定拉丁经院共相论战（阿奎那与司各脱）的共同起点；同时将亚里士多德动力因升格为持续维系受造物存在的形而上学“本体因”，借助必然三元流溢与第十理智“形式赋予者”构建严密有序的宇宙架构。",
+      "workIds": [
+        "avicenna:work:healing",
+        "avicenna:work:remarks",
+        "avicenna:work:canon-of-medicine"
       ]
     },
     {
       "id": "avicenna:theme:flying-man",
-      "title": "悬空之人与灵魂独立自知",
-      "guide": "设想一位被瞬间创生、悬于虚空且隔绝一切感官接触的人：他虽不知肢体存在，却仍直接确证“自我存在”——比笛卡尔早六百年预告心身二元论。",
+      "title": "悬空之人、灵魂实体性与内感官心理学",
+      "guide": "以震撼思想史的“悬空之人”思想实验证明：即便被彻底剥离一切感官接触与肢体感知，人依然能直接确证“自我”之存在，从而揭示理性灵魂是非物质的独立实体；同时建构精密的五内感官体系（尤以把握非感性意图的“估量力”wahm 与理智直觉 ḥads 著称），说明人类认识与先知启示的内在机制。",
       "workIds": [
         "avicenna:work:healing",
-        "avicenna:work:remarks"
+        "avicenna:work:remarks",
+        "avicenna:work:salvation"
+      ]
+    },
+    {
+      "id": "avicenna:theme:truthful-mysticism",
+      "title": "真实者证明与理性神秘主义",
+      "guide": "在晚年精粹《指示与提醒》中彻底脱离物理运动前提，从纯粹存在分析推演出著名的“真实者证明”（Burhān al-Ṣiddīqīn）；并在全书后三篇融通严密逻辑与灵性修持，把“知者”（ʿārif）借持续理智沉思摆脱肉身羁绊、直观必然存在者之美的精神阶梯纳入纯粹哲学视野。",
+      "workIds": [
+        "avicenna:work:remarks",
+        "avicenna:work:salvation"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "avicenna:theme:essence-existence",
+      "to": "avicenna:theme:common-nature-causation",
+      "label": "本体展开",
+      "note": "既然“本质”与“存在”在受造物中相分离，便须追问本质自身究竟处于何种状态（由此导出“马性只是马性”），以及自身可能者何以在当下每一刻都须由永恒“本体因”与必然流溢托举其存在。"
+    },
+    {
+      "from": "avicenna:theme:essence-existence",
+      "to": "avicenna:theme:truthful-mysticism",
+      "label": "证明提纯",
+      "note": "《治疗论》以原初概念和模态二分确立必然存在者，《指示与提醒》进一步滤去自然学辅线，将其浓缩为直指纯粹存在本体的“真实者证明”。"
+    },
+    {
+      "from": "avicenna:theme:common-nature-causation",
+      "to": "avicenna:theme:flying-man",
+      "label": "主动理智与灵魂",
+      "note": "宇宙流溢末端的主动理智（形式赋予者）既是月下界质料形式的泉源，也是人类非物质理性灵魂获取普遍真理的接口；“悬空之人”则从内在第一人称觉知反向确证灵魂的独立非物质性。"
+    },
+    {
+      "from": "avicenna:theme:flying-man",
+      "to": "avicenna:theme:truthful-mysticism",
+      "label": "知者升华",
+      "note": "既然灵魂是能借直觉捷径（ḥads）接通主动理智的非物质实体，其最高完满便在《指示与提醒》后三篇升华为“知者”超越感官欲求、直契必然存在者的理智喜悦与灵性直观。"
+    }
+  ],
   "works": [
     {
       "id": "avicenna:work:healing",
       "title": "治疗论",
       "aliases": [
         "医治论",
-        "Kitab al-Shifa"
+        "Kitab al-Shifa",
+        "治疗书"
       ],
       "year": "约1020–1027",
-      "maturity": "guided",
-      "description": "卷帙浩繁的哲学百科全书，涵盖逻辑、自然学、心理学（含“悬空之人”论证）与形而上学（本质与存在论）。",
-      "catalog": "https://plato.stanford.edu/entries/ibn-sina/",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "伊本·西那卷帙浩繁的哲学与科学百科全书（旨在“治疗”灵魂的无知），纵贯逻辑、自然学（含著名的《灵魂论》）、数学与形而上学四部二十二卷。全书并非逐字抄注亚里士多德，而是以恢弘原创力重建整座古典哲学大厦：本质与存在之分、必然存在者、共同本性无差异论、本体因果流溢与“悬空之人”思想实验皆在此臻于宏阔定型，并通过拉丁译本塑造了整个十三世纪欧洲经院哲学。",
+      "edition": "四部二十二卷（开罗校勘本）；形而上学卷（Ilāhiyyāt）通行 Michael E. Marmura 阿英对照本《The Metaphysics of The Healing》（BYU Press 2005）；灵魂论卷（Kitāb al-Nafs）通行 Fazlur Rahman 校勘本（Oxford UP 1959）",
+      "source": "https://www.muslimphilosophy.com/sina/",
+      "catalog": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/",
+      "additionalSources": [
+        {
+          "label": "SEP · Ibn Sina's Metaphysics",
+          "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+        },
+        {
+          "label": "SEP · Arabic and Islamic Psychology and Philosophy of Mind",
+          "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：中世纪伊斯兰与拉丁经院哲学的共同“母本”——如何抓住《治疗论》的两大核心卷？",
+        "summary": "虽然《治疗论》包罗二十二卷，但改写西方与伊斯兰思想史进程的两大高地无比清晰：自然学第六部《灵魂论》与压轴的《形而上学》十卷。",
+        "location": "Kitāb al-Shifāʾ: al-Ilāhiyyāt (Books I–X, Marmura 2005) & Kitāb al-Nafs (Books I–V, Rahman 1959)",
+        "closeReading": "进入《治疗论》时须把握伊本·西那对亚里士多德体系的三处革命性改写：1）**重定形而上学对象（Ilāhiyyāt I.1–2）**：依循法拉比启示，伊本·西那明确宣布“上帝的存在”并非形而上学的前提（任何科学不能预设自身对象的存在），而是形而上学待证明的最高**追求目标（maṭlūb）**，形而上学真正的主题是普遍的**“存在之为存在”**；2）**从“运动物理学”转向“存在形而上学”**：亚里士多德从物理运动推证第一推动者，伊本·西那则凭“本质/存在”与“必然/可能”的模态分析在纯粹形而上学内证明赋予万物存在的第一因，并由此重塑了动力因与宇宙流溢；3）**灵魂独立实体化（Kitāb al-Nafs）**：表面保留亚里士多德“灵魂是身体之第一完满”的形式定义，实则借“悬空之人”将理性灵魂确立为可以脱离身体独立永存的非物质实体，既成就其深邃心理学，也埋下了安萨里在《矛盾》第 18–20 题反攻的伏笔。",
+        "sources": [
+          {
+            "label": "SEP · Ibn Sina's Metaphysics §1–3",
+            "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+          },
+          {
+            "label": "SEP · Ibn Sina §2–4",
+            "url": "https://plato.stanford.edu/entries/ibn-sina/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "avicenna:work:healing:sec:ilahiyyat-essence-necessary",
+          "kind": "chapter",
+          "name": "形而上学卷一第 5–6 章·原初概念、本质与存在及必然存在者",
+          "title": "《治疗论·形而上学》卷一第 5–6 章·原初概念、本质与存在及必然存在者",
+          "location": "Ilāhiyyāt I.5–6（Marmura 2005:22–34；原初概念 I.5；必然与可能二分 I.6）",
+          "text": "在卷一第 5 章，伊本·西那提出著名的**原初概念学说**：正如命题证明必须止步于不证自明的第一原理，概念定义也必须止步于无需更先在概念便可直接铭刻于灵魂的**原初概念**——**“存在者”（mawjūd）、“物”（shayʾ）与“必然”（ḍarūrī）**。其中“物”指向事物的“所是”或**本质**（māhiyya / ḥaqīqa），而“存在者”指向其现实**存在**（wujūd）：我可以完整理解“三角形”或“凤凰”的本质，却完全不知道它此刻是否存在于外部世界。据此，第 6 章划出撼动千年的模态二分：凡存在者要么是**自身必然存在者**（Wājib al-Wujūd bi-dhātihi，假设其不存在即导致逻辑矛盾），要么是**自身可能存在者**（Mumkin al-Wujūd bi-dhātihi，其本质对存在与不存在保持中性）。任何“自身可能者”只要现实存在，就必然是“借他因成为必然”（wājib bi-ghayrihi），唯有本质即存在、无任何外因的**自身必然存在者**才能为整个可能界奠基。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/",
+          "readingNote": {
+            "title": "精读要点：“存在者”与“物”的区分如何引爆了贯穿阿奎那、司各脱与迈蒙尼德的本体论革命？",
+            "summary": "亚里士多德从未把受造物的“本质”与“存在”当作两个需要外因黏合的维度；伊本·西那凭“自身可能／借他必然”的模态棱镜，首次让“万物为何存在而非一无所有”成为核心形而上学问题。",
+            "location": "Ilāhiyyāt I.5（Marmura 2005:22–29）；I.6（Marmura 2005:29–34）",
+            "closeReading": "精读卷一第 5–6 章须厘清两处学界高度强调的细微之处：1）**不要把伊本·西那简单读成“存在只是贴在本质外壳上的偶性”**：后来阿威罗伊与部分托马斯派曾批评伊本·西那把存在当成类似“白色”那样的普通偶性；其实伊本·西那在 I.5 与 V.1 中强调的是，存在虽**外在于本质定义本身**（拉丁译为 accidens 实指“逻辑上外附于定义者”而非九范畴里的物理偶性），但它绝不是先有一个悬空本质再贴上存在，而是任何受造物的现实存在都必须由外在本体因持续赐予；2）**“自身可能，借他必然”的微妙后果**：既然任何现实发生之事都必有其充分原因使它从可能转为必然，这意味着在伊本·西那的宇宙里，一切既成现实相对于其完整原因链都是**必然的**（包括宇宙从上帝必然流溢）——这既启发了斯宾诺莎式的必然论，也成为安萨里与司各脱坚决捍卫“神圣自由意志与偶然性”的头号靶标。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Sina's Metaphysics §2–3",
+                "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+              },
+              {
+                "label": "SEP · Arabic and Islamic Metaphysics §3",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "avicenna:work:healing:sec:ilahiyyat-common-nature",
+          "kind": "chapter",
+          "name": "形而上学卷五第 1–2 章·“马性只是马性”与共相的三重存在",
+          "title": "《治疗论·形而上学》卷五第 1–2 章·“马性只是马性”与共相的三重存在",
+          "location": "Ilāhiyyāt V.1–2（Marmura 2005:148–161；“马性只是马性” V.1 §§4–10）",
+          "text": "如何既避免柏拉图把“马的理念”悬置在天上的极端实在论，又避免把共相贬低为空洞声音的唯名论？伊本·西那在卷五第 1 章写下传诵整个中世纪的名言：**“马性自身只是马性”（equinitas est tantum equinitas）**。他精妙论证：仅就本质自身考察，“马性”既不是一也不是多、既不普遍也不个别、既不在心外个体中也不在人类理智中——如果“普遍性”属于马性的定义本身，那世上就绝不可能存在一匹个别的马；反之，如果“个别性”属于马性的定义，那世上就只能有一匹马！因此，本质存在三种考察方式：作为**自在纯粹本质**（对一多完全无差异）、作为**结合于质料与偶性的具体个别物**（心外实存），以及作为**被理智抽象出来可谓述众多个体的共相**（仅存于灵魂之中）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/",
+          "readingNote": {
+            "title": "精读要点：一句话奠定拉丁经院百年共相论战——从阿奎那《论存在者与本质》到司各脱的“共同本性”",
+            "summary": "“马性只是马性”把“本质自身的内容”同“本质的存在方式（普遍或个别）”一刀切开，成为十三世纪整个拉丁大学处理共相问题的标准母式。",
+            "location": "Ilāhiyyāt V.1（Marmura 2005:148–157）；V.2（Marmura 2005:157–161）",
+            "closeReading": "细读卷五第 1–2 章可清楚看到阿奎那与邓斯·司各脱如何沿着同一句伊本·西那名言走向分岔：1）**三重考察与严防实体化**：伊本·西那明确提醒，所谓“自在纯粹本质”绝不是悬浮在柏拉图理念界里的第三种神秘物体；现实中马性要么作为具体这匹马存在于外部，要么作为普遍概念存在于理智，但就逻辑与本体定义而言，其内涵本身独立于这两种存在附加条件；2）**阿奎那 vs 司各脱的继承分歧**：阿奎那在《论存在者与本质》第 3 章直接援引这一段落，坚持共同本质自身没有任何实在的“统一性”，统一性只在成为个体（数的一）或进入心智（共相的一）时才获得；而司各脱在《牛津评注》II d.3 p.1 q.1 则同样高举“马性只是马性”，却推进了一步——断言共同本性在物中先于心智便拥有“小于数的实在统一性”，由此引出了著名的“此性”个体化学说。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Sina's Metaphysics §4",
+                "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+              },
+              {
+                "label": "SEP · The Medieval Problem of Universals §5–7",
+                "url": "https://plato.stanford.edu/entries/universals-medieval/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "avicenna:work:healing:sec:ilahiyyat-first-cause-emanation",
+          "kind": "chapter",
+          "name": "形而上学卷八至卷九·第一因单纯性、本体因果与宇宙流溢",
+          "title": "《治疗论·形而上学》卷八至卷九·第一因单纯性、本体因果与宇宙流溢",
+          "location": "Ilāhiyyāt VIII.1–7 & IX.1–4（Marmura 2005:257–334；本质即存在 VIII.4；知识普遍方式 VIII.6；三元流溢 IX.4）",
+          "text": "卷八与卷九将全书推向神学与宇宙论顶峰。伊本·西那在卷八第 1–3 章证明本质因果链不可能无限倒退（强调真正的形而上学**本体动力因**不是造完房子即可离去的工匠，而是每一瞬间与结果**同时并存、持续维系其存在**的赋予者），随即于第 4–7 章确立自身必然存在者的绝对特性：它无本质与存在之分（其“所是”就是纯存在本身）、无属种无定义、绝对唯一且是纯善与纯理智。为维持神圣绝对单纯与不变性，卷八第 6 章提出引发轩然大波的命题——上帝**“以普遍方式知晓个别事物”**（从一切原因的永恒秩序中通晓日食等事件，而非随时间流转感知“此刻正在日食”）。卷九第 1–4 章则确立“自一仅生一”的永恒**三元流溢**法则：第一因思己生第一理智，第一理智凭三重沉思（思第一因、思自身借因必然、思自身本质可能）依次生出次级理智、天球灵魂与天球形体，直抵赋予月下界一切形式的第十理智——**形式赋予者**（Wāhib al-Ṣuwar）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/",
+          "readingNote": {
+            "title": "精读要点：为什么卷八与卷九成了安萨里《哲学家的矛盾》集中火力轰炸的三大核心靶场？",
+            "summary": "伊本·西那以极致严密的逻辑推导出了一个无懈可击的必然流溢宇宙，却也在“世界永恒”“上帝不知时间性个别”“自然必然因果”三点上与一神论自由创世观迎面相撞。",
+            "location": "Ilāhiyyāt VI.1–2（本体因与结果共存）；VIII.4–6（神圣单纯与知识）；IX.1, IX.4（世界永恒与三元流溢）",
+            "closeReading": "精读卷八至卷九务必把握两处里程碑式的哲学推进与一处致命神学张力：1）**“本体因”革新亚里士多德因果论（VI.1–2）**：自然学家眼中的动力因（如父亲生子）仅引发运动变化，父亡子仍存；但形而上学家考察的**真动力因**（本体因）持续赐予并维系受造物的存在，因果必然严格**同时并存**——正因为第一因永恒完满、无任何新起条件等待满足，宇宙作为其必然结果也便**永恒无时间开端**（非“时间上先无后有”，而是“本体上永远依赖上帝的永恒创造” ibdāʿ）；2）**为何安萨里怒斥其为异端？**在安萨里看来，永恒流溢剥夺了真主自由选择“何时创世”的主权意志，而“仅以普遍方式知晓个别”等于让真主不知晓某个信徒此刻的祈祷与悔改，于是《治疗论》卷八、卷九直接引爆了伊斯兰哲学史上最壮阔的《矛盾》与《矛盾的矛盾》三方百年大战。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Sina's Metaphysics §3 & §5",
+                "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+              },
+              {
+                "label": "SEP · Causation in Arabic and Islamic Thought",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-causation/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "avicenna:work:healing:sec:nafs-flying-man",
+          "kind": "chapter",
+          "name": "灵魂论卷一第 1 章与卷五第 7 章·“悬空之人”思想实验与灵魂非物质性",
+          "title": "《治疗论·灵魂论》卷一第 1 章与卷五第 7 章·“悬空之人”思想实验与灵魂非物质性",
+          "location": "Kitāb al-Nafs I.1 & V.7（Rahman 1959:15–16, 255–257；拉丁译本 Liber de anima I.1, V.7）",
+          "text": "为了向读者直指灵魂的本质独立于肉身，伊本·西那在《灵魂论》卷一第 1 章构想了哲学史上最负盛名的思想实验之一——**“悬空之人”**（al-insān al-ṭāʾir）：设想一个人瞬间以健全理智被造出，蒙蔽双眼、悬停于清澈虚空之中，四肢彼此分开互不碰触，连空气流动亦无从感知，彻底断绝一切外在感官与身体部位的觉察。试问，此人还会怀疑自己存在吗？伊本·西那断言：他绝不会怀疑**“自我（dhāt）之存在”**，却不会肯定自己拥有任何四肢、内脏、心脏或大脑——甚至在此时他若试图想象一只手，也不会把它想象成构成自己本质的部分。既然被肯定的“自我”与被怀疑、被排除的“身体一切部位”在认识上截然分离，就显明人的理性灵魂（自我）本质上是非物质的独立实体，而非肉体的质料组合。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/arabic-islamic-mind/",
+          "readingNote": {
+            "title": "精读要点：比笛卡尔“我思故我在”早六百年的思想实验——“悬空之人”究竟在证明什么？",
+            "summary": "切勿把“悬空之人”草率当成反怀疑论的认识论基础；在伊本·西那原著里，它首先是一枚“提醒／指示”（tanbīh），旨在唤醒读者直觉灵魂对自身存在的原初无中介自知。",
+            "location": "Kitāb al-Nafs I.1（引入灵魂实质）；V.7（重申灵魂统一与独立）；参《指示与提醒》Namat III Ch. 1",
+            "closeReading": "将“悬空之人”与笛卡尔《第二沉思》严谨对读，能辨出三层迷人异同：1）**论证定位不同**：笛卡尔借普遍怀疑与恶魔假说把“我思故我在”打造成重建整个科学知识大厦的阿基米德支点；伊本·西那并未怀疑外部世界存在，他特意称“悬空之人”为一则面向敏锐读者的**“提醒”（tanbīh）**，意在让人摆脱“灵魂不过是某种精细气体或肉体机能”的俗见，直接体认人类拥有一种**永恒持续、无须经由感官或表象中介的原始自我觉知**（shuʿūr bi-l-dhāt）；2）**严格的灵魂非物质证明在卷五第 2–4 章**：悬空之人唤醒直觉后，伊本·西那在卷五另行给出严格三段论证明——理性灵魂能够承载不可分割的普遍理智概念（若其居于可分割的物质器官如大脑，则单一概念也将被物理切割），故理性灵魂必非物质且不随肉体腐朽；3）**历史传播考证**：《灵魂论》拉丁译本虽在 12 世纪传入欧洲并影响奥弗涅的威廉等人，但目前尚无直接证据证明笛卡尔亲自读过该文本，故两家宜作结构性“对读”而非硬凑直接师承。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Sina §3",
+                "url": "https://plato.stanford.edu/entries/ibn-sina/"
+              },
+              {
+                "label": "SEP · Arabic and Islamic Psychology and Philosophy of Mind §3",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+              },
+              {
+                "label": "IEP · Avicenna (Ibn Sina) §4",
+                "url": "https://iep.utm.edu/avicenna-ibn-sina/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "avicenna:work:remarks",
       "title": "指示与提醒",
-      "aliases": [],
-      "year": "约1030",
+      "aliases": [
+        "Al-Isharat wa-l-Tanbihat",
+        "指点与提醒",
+        "提示与警戒"
+      ],
+      "year": "约1030–1034",
+      "maturity": "deep",
+      "description": "伊本·西那晚年最凝练、最具独创格调的哲学总成，摒弃了百科全书式的平铺直叙，改以充满启迪张力的格言体“指示”（ishāra）与“提醒”（tanbīh）引领读者自主推演。全书涵盖逻辑十通则与自然—形而上学十篇（Namat），不仅在第 4 篇铸就流传千古的“真实者证明”，更在最后三篇（第 8–10 篇）破天荒地将“知者（ʿārif）”的灵性修持与苏菲体验纳入理性哲学体系，成为后世东方伊斯兰照明派与萨德拉哲学注释不绝的经典母本。",
+      "edition": "逻辑 10 通则 + 哲学 10 篇（Namats I–X）；Sulaymān Dunyā 附纳西尔丁·图西注疏校勘本（开罗 1957–1960）；英译 Shams C. Inati 三卷本（Logic 1984; Ibn Sina and Mysticism 1996; Physics and Metaphysics 2014, Columbia UP）",
+      "source": "https://plato.stanford.edu/entries/ibn-sina/",
+      "catalog": "https://iep.utm.edu/avicenna-ibn-sina/",
+      "readingNote": {
+        "title": "全书导读：格言体背后的哲学深意——晚期伊本·西那究竟是背离了理性主义，还是把神秘主义“理性化”了？",
+        "summary": "《指示与提醒》的写作方式本身就是一种哲学筛选：作者故意只给出关键路标（指示）与破迷警语（提醒），把中间推演留给具备直觉悟性（ḥads）的读者自行打通。",
+        "location": "Al-Ishārāt wa-l-Tanbīhāt, Part II: Namats I–X（尤见 Namats III, IV & VIII–X）",
+        "closeReading": "全书哲学部分十篇布局严谨：第 1–3 篇论物理物体、天球方向与灵魂心理学（第 3 篇开篇即重提更精炼的“悬空之人”）；第 4–7 篇论形而上学核心——存在与原因（第 4 篇“真实者证明”）、创造永恒性（第 5 篇）、目的与神圣眷顾（第 6 篇）及灵魂抽象与复生（第 7 篇）；第 8–10 篇则罕见地转向“喜悦与幸福”“知者的阶梯（Maqāmāt al-ʿārifīn）”与“神迹之秘”。学界百年来争论晚期伊本·西那是否转向非理性“东方神秘主义”（如亨利·科尔宾所主张）；而迪米特里·古塔斯（Dimitri Gutas）等学者结合文本精读指出，第 8–10 篇从未抛弃亚里士多德三段论与主动理智心理学——相反，伊本·西那正是用自己成熟的**直觉（ḥads）与理智接合理论**，为苏菲苦修、灵性狂喜与先知奇迹提供了一套彻底**自然化、理性化**的哲学解释。",
+        "sources": [
+          {
+            "label": "SEP · Ibn Sina §1 & §5",
+            "url": "https://plato.stanford.edu/entries/ibn-sina/"
+          },
+          {
+            "label": "IEP · Avicenna (Ibn Sina)",
+            "url": "https://iep.utm.edu/avicenna-ibn-sina/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "avicenna:work:remarks:sec:namat3-self-awareness",
+          "kind": "chapter",
+          "name": "第 3 篇·重述“悬空之人”、灵魂自知与理智直觉（ḥads）",
+          "title": "《指示与提醒》第 3 篇·重述“悬空之人”、灵魂自知与理智直觉（ḥads）",
+          "location": "Namat III（论陆地与天界灵魂），Chs. 1–12（Inati 2014:94–112）",
+          "text": "第 3 篇开篇以极为冷峻精悍的笔触重申“悬空之人”提醒：即使你在酣睡、酒醉或隔绝一切外界感官的绝境中，你的自我（dhāt）也从未有一瞬停止觉知自身；因此感知“我”的绝不是任何外感官或内感官器官，而是灵魂本身对自身的直接呈现。随后，伊本·西那在本篇集中阐发他整个认识论的王牌机制——**理智直觉**（ḥads）：所谓人类思考的推进，本质上是在三段论中寻觅联结大词与小词的**中项**（al-ḥadd al-awsaṭ）。普通人须苦苦思索检索记忆方能借主动理智悟出中项，但天资卓绝者凭借极度敏锐的直觉力（ḥads），几乎无须外师教导便能在电光石火间自发接通主动理智、洞穿全部中项链条——而达到此种“神圣理智”（al-ʿaql al-qudsī）最高极限之人，正是接受启示的先知。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/ibn-sina/",
+          "readingNote": {
+            "title": "精读要点：以“瞬间击中三段论中项（ḥads）”打通科学天才与先知启示",
+            "summary": "伊本·西那把法拉比侧重“想象力”的先知论进一步推向纯粹理智维度：先知首先是具备最高级“神圣直觉”的理智天才，在刹那间洞察所有证明的逻辑结构。",
+            "location": "Namat III, Ch. 1（重述悬空之人）；Chs. 9–12（五级理智与神圣直觉 ḥads）",
+            "closeReading": "精读第 3 篇应注意两处思想史上的重大推进：1）**与法拉比先知论的对照**：法拉比强调先知之所以能向民众传达启示，依赖主动理智向**想象力**溢流；伊本·西那虽也保留想象力象征机制，却在《治疗论》与《指示与提醒》第 3 篇突出**理论理智的最高直觉捷径（ḥads）**——牛顿或爱因斯坦式的科学灵光与先知的启示领悟处于同一人类理智潜能的光谱之上，只是先知凭“神圣理智”在顷刻间贯通从第一因到万物的全部中项，无须经由缓慢的书本学习；2）**“光之经文”（《古兰经》24:35）的哲学释义**：第 3 篇末，伊本·西那罕见地以壁龛、玻璃、明灯、橄榄油与火光逐一对应人类潜能理智、习得理智、神圣直觉与宇宙主动理智，成为伊斯兰经典释经哲学化的典范（后来安萨里在《光龛》中直接效法此喻）。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Sina §3",
+                "url": "https://plato.stanford.edu/entries/ibn-sina/"
+              },
+              {
+                "label": "SEP · Arabic and Islamic Psychology and Philosophy of Mind §3",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "avicenna:work:remarks:sec:namat4-truthful-proof",
+          "kind": "chapter",
+          "name": "第 4 篇·“真实者证明”：从纯粹存在推导必然存在者",
+          "title": "《指示与提醒》第 4 篇·“真实者证明”：从纯粹存在推导必然存在者",
+          "location": "Namat IV（论存在及其原因），Chs. 9–29（Inati 2014:123–132；命名“真实者”见 Ch. 29）",
+          "text": "第 4 篇凝铸了伊斯兰哲学史上声望最隆的上帝存在论证——**“真实者证明”**（Burhān al-Ṣiddīqīn）。伊本·西那刻意摒弃从物理运动（亚里士多德）或世界时间受造（凯拉姆神学）出发的间接路径，直言最高贵的证明只须凝视**“存在本身”**：无须借助任何经验细节，只要承认“有物存在”（哪怕只是你此刻的自我觉知），该存在者便必归属“自身必然”或“自身可能”两者之一。若它自身必然，则证明已然完成；若它自身可能，则将其连同引起它的全部可能存在者汇为一个**总集合**（jumla）。这个由全部可能存在者构成的整体本身依然是“自身可能者”（因其依赖其诸可能部分），故它绝不能由自身或集合内部的任何可能成员赋予存在——其外部必定存在一个绝非可能、唯凭自身必然实存的**自身必然存在者**！结尾第 29 章盛赞：这正是《古兰经》所言只凭“真理本身”见证真理的“真实者”（ṣiddīqūn）之路。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/",
+          "readingNote": {
+            "title": "精读要点：“真实者证明”究竟是本体论证明还是宇宙论证明？——一场跨越千年的逻辑辨析",
+            "summary": "它既不靠观察天体运动或时间开端，也不像安瑟伦仅凭“上帝定义”变出存在，而是以极简的“存在本身 + 可能总体必有外因”架构了介于两者之间的模态形而上学证明。",
+            "location": "Namat IV, Chs. 9–15（核心推演）；Chs. 16–28（唯一性与单纯性）；Ch. 29（真实者之名）",
+            "closeReading": "细读第 4 篇的证明链条须特别注意两项逻辑关键：1）**对“组合谬误”的预先拆招**：近代休谟与罗素曾质问宇宙论证明——“每个部分都有原因，凭什么整体也有原因？”伊本·西那早在千年之前就堵上了漏洞（Chs. 11–13）：他证明，一个由“自身可能者”组成的整体要么整体自身必然（但这不可能，因为整体的存在依赖于各个可不存在的部分，依赖于他者之物绝不可能是自身必然的），要么整体自身依然是可能的——而一个自身可能的整体既不能凭空存在，也不能以自己内部某个可能成员作全部整体的原因（否则该成员将先于自身并成为自身之因，陷入循环！），因此必然指向集合之外的自身必然存在者；2）**深远谱系**：该论证既滋养了后世伊斯兰莫拉·萨德拉的“存在实有论”，也借拉丁译本与迈蒙尼德深刻塑造了阿奎那“第三路”、司各脱模态证明以及莱布尼茨的充足理由律证明。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Sina's Metaphysics §3",
+                "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+              },
+              {
+                "label": "IEP · Avicenna (Ibn Sina) §2.c",
+                "url": "https://iep.utm.edu/avicenna-ibn-sina/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "avicenna:work:remarks:sec:namat8-10-knowers",
+          "kind": "chapter",
+          "name": "第 8–10 篇·喜悦、知者的灵性阶梯与理性神秘主义",
+          "title": "《指示与提醒》第 8–10 篇·喜悦、知者的灵性阶梯与理性神秘主义",
+          "location": "Namats VIII–X（Inati 1996:69–108；喜悦与幸福 Namat VIII；知者的阶梯 Namat IX；奇迹之秘 Namat X）",
+          "text": "全书最后三篇展开一场令人惊叹的哲学与灵性交响。第 8 篇先重塑“快乐”定义——快乐无非是每一种官能切中其最相契合之完满对象的直接觉知；感官欢愉受限于粗重肉体、转瞬即逝，唯有脱离质料束缚的**理智欢愉**（直观第一真理与宇宙秩序的永恒之美）方是至纯至高之福。第 9 篇进而细绘**“知者”（al-ʿārif）**迥异于单纯禁欲者（zāhid）与功利礼拜者（ʿābid）的灵性进阶：禁欲者与礼拜者仍在用今世克制换取来世报酬，宛如做生意；唯有**知者**纯粹为了真理自身之配得而渴慕必然存在者，历经立志（irāda）、炼心修持（riyāḍa）、刹那灵光闪烁（awqāt）、渐趋澄明定境（sakīna）直至最终抵达浑然忘我的**直观接合（wuṣūl）**——灵魂化作一面纤尘不染的明镜，与圣洁之境彼此映照。第 10 篇则运用强大灵魂的想象—意志作用，理性阐释知者长期辟谷、预知隐秘与施行异能的心理物理机制。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/ibn-sina/",
+          "readingNote": {
+            "title": "精读要点：把苏菲修持写进亚里士多德逻辑体系——“知者”为何比单纯苦行者更高一筹？",
+            "summary": "伊本·西那并非在晚年投向反智神秘主义，而是把苏菲灵修体验吸收为理性哲学沉思的最高完满形态：真知与挚爱在抵达第一真理处本是一体两面。",
+            "location": "Namat VIII, Chs. 1–18；Namat IX, Chs. 1–27（知者与禁欲者之别 Ch. 2；接合阶梯 Chs. 7–20）；Namat X",
+            "closeReading": "细读第 8–10 篇可见古典伊斯兰哲学中极富诗意与深度的精神维度：1）**对“交易式宗教伦理”的超克（Namat IX Ch. 2）**：伊本·西那对只求死后上天堂吃喝享乐的功利信仰作出含蓄而高贵的批判——真正的知者崇拜第一真理，并非因惧怕地狱火或贪恋乐园果，而是因为第一真理自身值得被爱与被知；这一高贵心志颇可与斯宾诺莎《伦理学》卷五的“对上帝的理智之爱”以及司各脱的“正义情感”隔空对照；2）**“神迹”的去神话化解释（Namat X）**：在面对知者绝食不饿、预见未来甚至以念力扰动外物等奇闻时，伊本·西那并不简单斥为荒诞，也不诉诸打破自然规律的奇诡神意，而是援引他严密的灵魂—身体交互因果论（既然普通人的想象怒气都能令身体发烧颤抖，高度纯粹强大的知者灵魂自然也能在更高程度上调动元素质料），彻底贯彻了哲学自然主义的一贯性。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Sina §5",
+                "url": "https://plato.stanford.edu/entries/ibn-sina/"
+              },
+              {
+                "label": "Ibn Sina Website",
+                "url": "https://www.muslimphilosophy.com/sina/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "avicenna:work:salvation",
+      "title": "拯救论",
+      "aliases": [
+        "Kitab al-Najat",
+        "拯救书"
+      ],
+      "year": "约1026–1027",
       "maturity": "guided",
-      "description": "晚年精炼哲思之作，集中展示必然存在论证、因果必然性与理智沉思的阶梯。",
-      "readingNote": null,
+      "description": "伊本·西那应门生请求亲自将庞大的《治疗论》精选改写而成的精炼哲学手边本，涵盖逻辑、自然学（尤为完整的《灵魂论》提要）、数学与形而上学四部。全书删繁就简、论证紧凑，其心理学卷与必然存在者证明段落在现代学术研究中一直是进入伊本·西那体系最清晰高效的入门标准文本。",
+      "edition": "M. T. Dānishpazhūh 阿拉伯文校勘本（德黑兰，1985）；心理学卷通行 Fazlur Rahman 英译注本《Avicenna's Psychology》（Oxford UP 1952）",
+      "source": "https://plato.stanford.edu/entries/ibn-sina/",
+      "catalog": "https://iep.utm.edu/avicenna-ibn-sina/",
+      "readingNote": {
+        "title": "导读提示：如何把《拯救论》当作通读《治疗论》的最佳路标与速查浓缩本？",
+        "summary": "《拯救论》保留了伊本·西那几乎全部核心理论骨架，并把《治疗论》中长达数百页的论辩压缩为纲目分明的条文，尤其心理学卷的 Rahman 译注堪称经典。",
+        "location": "Kitāb al-Najāt: Logic, Physics (Psychology II.6), Metaphysics",
+        "closeReading": "阅读《拯救论》时有两处特别值得留意：1）**与《治疗论》的互补性**：伊本·西那在编纂《拯救论》时大量直接裁剪复用自己早年短作与《治疗论》的核心章段，因此在“五内感官（常识、储象、想象、估量、记忆）”“灵魂不朽论证”与“必然存在者不可无限倒退”等关键议题上条理极度清晰，是读者对照《治疗论》复核论证步骤的绝佳案头本；2）**拉丁与希伯来传统之外的伊斯兰流通**：在伊朗与东伊斯兰经院教育传统中，《拯救论》长期与《指示与提醒》并列为必读哲学教材。",
+        "sources": [
+          {
+            "label": "SEP · Ibn Sina",
+            "url": "https://plato.stanford.edu/entries/ibn-sina/"
+          },
+          {
+            "label": "IEP · Avicenna (Ibn Sina)",
+            "url": "https://iep.utm.edu/avicenna-ibn-sina/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "avicenna:work:canon-of-medicine",
+      "title": "医典",
+      "aliases": [
+        "Al-Qanun fi al-Tibb",
+        "医学法典"
+      ],
+      "year": "约1012–1025",
+      "maturity": "guided",
+      "description": "中世纪伊斯兰与欧洲影响最深远的医学百科巨著，全五卷系统统合希波克拉底、盖伦体液论与亚里士多德自然哲学及临床观察。其卷二提出著名的“药物临床试验七项条件”（要求药物纯净、对单一病症测试、区分本质药效与偶发效应、记录剂量与重复验证），堪称前近代经验科学方法论的辉煌结晶，十二世纪译为拉丁文后统治欧洲大学医学院数百年。",
+      "edition": "全五卷（总论、单味药、局部病症、全身病症、复方药典）；12 世纪克雷莫纳的杰拉德拉丁译本（Canon medicinae）；现代研究参 Jon McGinnis《Avicenna》（Oxford UP 2010）与 SEP 自然哲学条目",
+      "source": "https://plato.stanford.edu/entries/ibn-sina-natural/",
+      "catalog": "https://plato.stanford.edu/entries/ibn-sina/",
+      "readingNote": {
+        "title": "导读提示：莫把“医学家阿维森纳”与“哲学家伊本·西那”割裂——《医典》中的经验方法论光芒",
+        "summary": "在伊本·西那眼里，医学是自然哲学的下游应用学科，他在《医典》卷二确立的药物试验七准则，直接与《治疗论·后分析篇》的科学“经验”（tajriba）理论严密呼应。",
+        "location": "Al-Qānūn fī al-Ṭibb, Book I（生理与哲学原理）& Book II, Tract 1, Ch. 2（药物试验七条件）",
+        "closeReading": "读《医典》的哲学价值至少有二：1）**对亚里士多德“单靠归纳无法得必然知识”的修正**：伊本·西那在逻辑学中把系统重复、排除干扰因子的受控**经验测试（tajriba）**提升为能够产出可靠因果规律的科学方法，而《医典》卷二关于药物须在人体而非仅动物身上验证、须排除伴随冷热质料、须核验恒常重复性的七大规则，正是这一经验认识论的临床样板；2）**身心交互观的实证基础**：作为一生行医的临床大家，伊本·西那深谙情绪（如相思脉象诊断）对躯体气血的真实作用，这使他在哲学上既坚持灵魂非物质，又细致研究了灵魂与身体体液之间的双向因果机制。",
+        "sources": [
+          {
+            "label": "SEP · Ibn Sina's Natural Philosophy",
+            "url": "https://plato.stanford.edu/entries/ibn-sina-natural/"
+          },
+          {
+            "label": "SEP · Ibn Sina's Logic",
+            "url": "https://plato.stanford.edu/entries/ibn-sina-logic/"
+          }
+        ]
+      },
       "sections": []
     }
   ]

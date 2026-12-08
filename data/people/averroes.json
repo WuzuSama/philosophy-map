@@ -12,76 +12,528 @@
   "dates": "1126–1198",
   "era": "medieval",
   "domain": "metaphysics",
-  "maturity": "catalog",
-  "summary": "西方中世纪尊称的“大注疏家”。阿威罗伊一方面以长篇注疏将纯正亚里士多德哲学重新引入拉丁欧洲，一方面在《矛盾的矛盾》中正面反击安萨里，论证哲学证明与宗教律法出于同一真理、互不违背。",
+  "maturity": "deep",
+  "summary": "安达卢斯伊斯兰哲学的集大成者，拉丁中世纪尊为“大注疏家”。出身科尔多瓦法学家世家，兼任大法官与宫廷御医，阿威罗伊既在《决定性论文》中以教法裁定严格哲学论证与启示律法归于同一真理，又在《矛盾的矛盾》中逐条反击安萨里偶因论、同时清洗阿维森纳的新柏拉图附会以回归纯粹亚里士多德；其《〈论灵魂〉大注疏》提出的“全人类共享唯一分离质料理智”学说更在 13 世纪巴黎大学掀起震撼基督教经院界的阿威罗伊主义大论战。",
+  "scopeNote": "阿威罗伊 1126 年生于科尔多瓦马利克派法学家世家，1169 年起受穆瓦希德王朝哈里发阿布·雅各布·优素福资助，系统撰写亚里士多德著作的简注（Jawāmiʿ）、中注（Talkhīṣ）与逐句大注（Tafsīr / Sharḥ）三类注疏，并历任塞维利亚与科尔多瓦大法官。1179–1180 年集中完成《决定性论文》《教义证明方法揭秘》与《矛盾的矛盾》三部护教—论辩名著；约 1186 年定稿《〈论灵魂〉大注疏》，晚年一度因政治与教义风波被流放卢塞纳，后获平反并卒于马拉喀什。由于部分阿拉伯语原稿散佚，其核心大注疏（尤其是《〈论灵魂〉大注疏》）主要经 13 世纪迈克尔·斯科特的拉丁译本与中世纪希伯来译本存世并深刻塑造了拉丁经院哲学。",
   "source": "https://plato.stanford.edu/entries/ibn-rushd/",
+  "additionalSources": [
+    {
+      "label": "SEP · Ibn Rushd's Natural Philosophy",
+      "url": "https://plato.stanford.edu/entries/ibn-rushd-natural/"
+    },
+    {
+      "label": "SEP · Arabic and Islamic Metaphysics",
+      "url": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/"
+    },
+    {
+      "label": "SEP · Causation in Arabic and Islamic Thought",
+      "url": "https://plato.stanford.edu/entries/arabic-islamic-causation/"
+    },
+    {
+      "label": "SEP · Influence of Arabic and Islamic Philosophy on the Latin West",
+      "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/"
+    },
+    {
+      "label": "IEP · Ibn Rushd (Averroes)",
+      "url": "https://iep.utm.edu/ibn-rushd-averroes/"
+    }
+  ],
+  "corpus": {
+    "note": "阿威罗伊现存著作跨阿拉伯语、拉丁语与希伯来语三大文献传统：《决定性论文》（Faṣl al-Maqāl）阿拉伯文校本通行 George F. Hourani（Brill 1959）与 Charles E. Butterworth（BYU Press / Chicago UP 2001 阿英对照本）；《矛盾的矛盾》（Tahāfut al-Tahāfut）阿拉伯文权威校本为 Maurice Bouyges（Beirut 1930），英译通行 Simon Van den Bergh 两卷本（Gibb Memorial Trust 1954）；《〈论灵魂〉大注疏》阿拉伯原文已佚，标准拉丁校本为 F. Stuart Crawford（Mediaeval Academy of America 1953），权威英译为 Richard C. Taylor（Yale UP 2009）。中文有王太庆、马坚、张晓明、张卜天等选译与研究文献。",
+    "references": [
+      {
+        "label": "SEP · Ibn Rushd 主条目",
+        "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+      },
+      {
+        "label": "MuslimPhilosophy · Decisive Treatise（Hourani 英译全文）",
+        "url": "https://www.muslimphilosophy.com/ir/fasl.htm"
+      },
+      {
+        "label": "MuslimPhilosophy · Tahafut al-Tahafut（Van den Bergh 英译全文）",
+        "url": "https://www.muslimphilosophy.com/ir/tt/"
+      },
+      {
+        "label": "Yale UP · Long Commentary on the De Anima of Aristotle（Taylor 译本）",
+        "url": "https://yalebooks.yale.edu/book/9780300115871/long-commentary-on-the-de-anima-of-aristotle/"
+      }
+    ]
+  },
   "keywords": [
     "大注疏家",
-    "哲学与律法和谐",
-    "理智统一性"
+    "真理不与真理相矛盾",
+    "三类受众与寓言释义",
+    "自然因果与反偶因论",
+    "单一质料理智",
+    "拉丁阿威罗伊主义"
+  ],
+  "featuredWorkTitles": [
+    "决定性论文",
+    "矛盾的矛盾",
+    "〈论灵魂〉大注疏"
   ],
   "themes": [
     {
       "id": "averroes:theme:truth-harmony",
       "title": "哲学证明与启示律法的和谐",
-      "guide": "“真理不与真理相矛盾”——当经文字面与严格哲学证明冲突时，学者须依理性作寓言释义，但不可强求大众放弃形象信仰。",
+      "guide": "针对安萨里等人指控哲学家背离信仰的攻击，阿威罗伊以法学家身份宣布“真理不与真理相矛盾”：严格哲学论证（burhān）与宗教启示律法同源互补。凡经文字面与确证结论相抵之处，唯有具备论证能力者须依阿拉伯语规则作寓言释义（taʾwīl），同时严禁向只适于修辞形象信仰的民众公开隐秘释义，以免动摇共同体根基。",
       "workIds": [
         "averroes:work:decisive-treatise",
+        "averroes:work:al-kashf",
         "averroes:work:incoherence-incoherence"
       ]
     },
     {
       "id": "averroes:theme:causality-defense",
-      "title": "捍卫自然因果与大注疏传统",
-      "guide": "反击安萨里偶因论，指出否认事物具有稳定自然本性与因果效力，将彻底摧毁人类知识与科学本身。",
+      "title": "捍卫自然因果与反击偶因论",
+      "guide": "正面迎击安萨里在《哲学家的矛盾》第 17 题提出的艾什尔里派偶因论。阿威罗伊论证，每一受造物皆具稳定自然本性与特定现实行为——火之所以灼烧棉花并非单纯的习惯伴随，而是出于火的本质效能；一旦取消事物内在因果力，事物的定义、名称与人类全部科学认知都将土崩瓦解，甚至连借自然秩序认识造物主智慧的道路也会断绝。",
       "workIds": [
         "averroes:work:incoherence-incoherence",
-        "averroes:work:de-anima-commentary"
+        "averroes:work:metaphysics-commentary"
       ]
     },
     {
       "id": "averroes:theme:unity-of-intellect",
-      "title": "人类可能理智的统一性争议",
-      "guide": "诠释亚里士多德《论灵魂》时提出全人类共享唯一分离的“质料理智”，此说传入巴黎大学后震动拉丁经院界，引发阿奎那专著反驳。",
+      "title": "单一质料理智与理智统一性",
+      "guide": "在诠释亚里士多德《论灵魂》卷三关于“不受混合、纯属潜能”的理智时，阿威罗伊历经早晚期演变，最终在《大注疏》中得出震动中世纪的结论：能接收一切普遍可理智形式的“质料理智”绝非附着于个别肉体的官能，而是全人类共享的唯一永恒分离实体；个体借助各自想象表象与之结合而思维，由此引发阿奎那与巴黎经院界的猛烈论战。",
       "workIds": [
         "averroes:work:de-anima-commentary"
       ]
+    },
+    {
+      "id": "averroes:theme:aristotelian-purification",
+      "title": "清洗新柏拉图附会与回归纯粹亚里士多德",
+      "guide": "阿威罗伊认为安萨里之所以能抓住伊斯兰哲学家的把柄，很大程度上是因为法拉比与阿维森纳把新柏拉图式流溢论与“本质—存在实在区分”塞进了亚里士多德体系。他通过三类注疏与《矛盾的矛盾》逐一剥离这些非亚氏成分，以永恒天体推动、质形实体论与自然目的论重建严整的亚里士多德哲学。",
+      "workIds": [
+        "averroes:work:incoherence-incoherence",
+        "averroes:work:de-anima-commentary",
+        "averroes:work:metaphysics-commentary"
+      ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "averroes:theme:truth-harmony",
+      "to": "averroes:theme:causality-defense",
+      "label": "论证护法",
+      "note": "《决定性论文》先从教法原则确立哲学论证的合法地位，《矛盾的矛盾》随即进入实质形而上学与自然哲学战场，逐条粉碎安萨里对因果律与世界永恒的怀疑攻势。"
+    },
+    {
+      "from": "averroes:theme:aristotelian-purification",
+      "to": "averroes:theme:causality-defense",
+      "label": "双线清理",
+      "note": "阿威罗伊并非替阿维森纳全盘背书，而是先厘清阿维森纳流溢与“形式赠予者”学说偏离亚里士多德之处，再以纯正自然本性与四因体系稳固因果防线。"
+    },
+    {
+      "from": "averroes:theme:aristotelian-purification",
+      "to": "averroes:theme:unity-of-intellect",
+      "label": "文本推演",
+      "note": "沿着亚里士多德《论灵魂》“理智无器官、无混合”的字面逻辑贯彻到底，阿威罗伊放弃早期受伊本·巴哲影响的方案，最终把质料理智推向唯一分离实体的惊人定论。"
+    },
+    {
+      "from": "averroes:theme:unity-of-intellect",
+      "to": "averroes:theme:truth-harmony",
+      "label": "历史张力",
+      "note": "全人类共享唯一理智的推论似乎消解了个体灵魂死后赏罚的传统教义，正是这一张力让 13 世纪拉丁反对派误将阿威罗伊贴上“双重真理说”标签，尽管他本人坚信真理唯有一元。"
+    }
+  ],
   "works": [
     {
       "id": "averroes:work:decisive-treatise",
       "title": "决定性论文",
-      "aliases": [],
+      "aliases": [
+        "Faṣl al-Maqāl",
+        "论宗教与哲学关系的决定性论文"
+      ],
       "year": "约1179",
-      "maturity": "guided",
-      "description": "以法学家与哲学家双重身份论证研习哲学不仅是律法所允许，对具论证能力者甚至是宗教义务。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "阿威罗伊以马利克派大法官兼哲学家的双重身份写就的教法裁决书（fatwā）。全篇篇幅精悍却立意深远，依《古兰经》经文论证研习逻辑与哲学对具备理智禀赋者属于宗教义务，确立“真理不与真理相矛盾”的释经铁律，并依亚里士多德逻辑区分论证、辩证、修辞三类受众，为哲学在启示社会中的公共处境划定清晰边界。",
+      "attribution": "约 1179 年撰于安达卢斯，原名《阐明律法与智慧之关联的决定性论文》（Kitāb Faṣl al-Maqāl），常与《附录》（Ḍamīma）及《教义证明方法揭秘》合读",
+      "edition": "阿拉伯文校本 G. F. Hourani（Brill 1959）/ M. Mahdi；阿英对照本 Charles E. Butterworth（BYU Press 2001）；经典英译 Hourani（1961）",
+      "source": "https://www.muslimphilosophy.com/ir/fasl.htm",
+      "catalog": "https://plato.stanford.edu/entries/ibn-rushd/",
+      "readingNote": {
+        "title": "全书导读：不是“双重真理”，而是“同一真理的三种抵达层级”",
+        "summary": "拉丁中世纪常把阿威罗伊派曲解为宣称“哲学为真、神学为假”的双重真理说，实则《决定性论文》全文都在力证真理绝不分裂，分裂的只是不同人群接收真理的认知方式。",
+        "location": "Faṣl al-Maqāl §§1–65（Butterworth 2001: 1–32；Hourani 1961: 44–71）",
+        "closeReading": "全篇结构宛如一份严密法庭判决书，分为三大乐章：第一部分（§§1–15）援引《古兰经》多处召唤“省察存在物”的经文，把研究古希腊逻辑三段论类比于法学家运用教法类比推理（qiyās），推翻“逻辑系异教工具”的成见；第二部分（§§16–39）确立释经核心原则——若严格论证结论与经文字面冲突，须在阿拉伯语语义容许范围内作寓言释义（taʾwīl），并逐一回应安萨里对世界永恒、神知个别事物与肉身复活三项“叛教”指控；第三部分（§§40–65）提出三类受众理论，严厉批评凯拉姆神学家（尤其是艾什尔里派）以似是而非的辩证法向大众胡乱解经，指其才是撕裂信仰共同体的罪魁祸首。",
+        "sources": [
+          {
+            "label": "SEP · Ibn Rushd §5",
+            "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+          },
+          {
+            "label": "MuslimPhilosophy · Decisive Treatise",
+            "url": "https://www.muslimphilosophy.com/ir/fasl.htm"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "averroes:work:decisive-treatise:sec:legal-obligation",
+          "kind": "chapter",
+          "name": "前半部·教法裁定：研习哲学与古人逻辑乃宗教义务",
+          "title": "《决定性论文》前半部·教法裁定：研习哲学与古人逻辑乃宗教义务",
+          "location": "Faṣl al-Maqāl §§1–15（Butterworth: 1–8；Hourani: 44–50）",
+          "text": "开篇即按伊斯兰法学（fiqh）五等行为分类发问：研习哲学与逻辑学在律法上究竟属于被禁止、被允许、被推荐还是**必须履行的义务**？阿威罗伊定义哲学不过是“以存在物指向造物主的视角考察万物”——越深刻认识受造技艺，就越深刻认识造物主。既然《古兰经》反复命令人“省察”（iʿtibār，如 59:2、7:185），而最完备的省察莫过于从已知推求未知的**证明三段论**（burhān），那么律法不仅允许、而且**命令**具备天赋与道德正派者先掌握逻辑工具，再进修自然学与形而上学。面对“亚里士多德等古人并非穆斯林”的责难，他以屠宰器具为喻：只要工具合乎效用，我们绝不因工匠信仰不同而弃之不用，反当择善吸收、去芜存菁，因为人类知识必须世代累积，绝无一人能闭门重造全部科学。",
+          "editorialPassage": true,
+          "reference": "https://www.muslimphilosophy.com/ir/fasl.htm",
+          "readingNote": {
+            "title": "精读要点：把“法学类比”无缝升级为“哲学论证”的修辞与法理巧思",
+            "summary": "阿威罗伊没有站在律法之外要求“学术自由”，而是直接以正统大法官口吻站在律法内部，把哲学定义为律法本身所要求的最高省察义务。",
+            "location": "Faṣl al-Maqāl §§1–15（省察与法学类比 §§3–7；借助古人遗产 §§8–14）",
+            "closeReading": "注意此处极具战略眼光的法理转折：1）保守派法学家并不排斥教法类比推理（qiyās fiqhī），阿威罗伊据此步步紧逼——既然无人因早期圣门弟子未编纂法学推理手册就指责法学系异端创新（bidʿa），那么系统钻研亚里士多德逻辑推理手册（qiyās ʿaqlī）就更理直气壮；2）针对“有人读哲学后走火入魔”的现实担忧，他以“喝水噎死人”作妙喻：若有人因资质欠缺、情欲支配或无明师指导而在研习哲学中迷失，那是偶发意外，绝不能据此禁止有能力者求知，正如同不会因有人呛水而禁止世人饮水；3）这也为后文严格限制哲学释义传播圈层埋下了伏笔。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Rushd §5",
+                "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+              },
+              {
+                "label": "IEP · Ibn Rushd (Averroes)",
+                "url": "https://iep.utm.edu/ibn-rushd-averroes/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "averroes:work:decisive-treatise:sec:truth-and-tawil",
+          "kind": "chapter",
+          "name": "中部·“真理不与真理相矛盾”与寓言释义（taʾwīl）准则",
+          "title": "《决定性论文》中部·“真理不与真理相矛盾”与寓言释义（taʾwīl）准则",
+          "location": "Faṣl al-Maqāl §§16–39（Butterworth: 8–22；Hourani: 50–61）",
+          "text": "确立哲学的宗教合法性后，阿威罗伊亮出全篇最耀眼的纲领命题：**“真理不会与真理相矛盾，相反它与真理彼此符合并互为见证。”**由此，凡严格哲学证明所达成的确切结论，绝不可能违背真正的启示律法。若某条经文的字面义（ẓāhir）与确证结论表面冲突，就必须依据阿拉伯语修辞惯例进行**寓言释义**（taʾwīl），将词语从本义引申至比喻义（正如经文中说上帝“坐于宝座”必非指肉身端坐）。接着他逐一化解安萨里在《哲学家的矛盾》末尾判哲学家“叛教”（kufr）的三条重罪：在“上帝知晓个别事物”问题上，他指出安萨里把神圣知识（原因性知识）误等同于人类被动受象的感性知识；在“世界永恒”问题上，指出经文字面并未明言世界生于纯无，哲学家与神学家不过是对“永恒”一词的命名分歧；在“理论问题是否存在共识（ijmāʿ）”上，他强调不同于实践法条，理论释义本就允许隐秘留白，因而不可轻率定罪。",
+          "editorialPassage": true,
+          "reference": "https://www.muslimphilosophy.com/ir/fasl.htm",
+          "readingNote": {
+            "title": "精读要点：阿威罗伊如何从教法内部瓦解安萨里的“叛教”判决？",
+            "summary": "这一段展示了阿威罗伊同时驾驭阿拉伯语修辞学、法理学“共识”（ijmāʿ）原则与哲学认识论的高超手腕。",
+            "location": "Faṣl al-Maqāl §§16–39（真理同一原则 §18；共识界限 §§20–24；驳安萨里三项叛教指控 §§25–38）",
+            "closeReading": "细读此处可把握三层精微逻辑：1）**对“共识”（ijmāʿ）范围的精准限定**：阿威罗伊指出，教法共识只能在全部合格学者意见均已公开且被如实传述的实践事务中成立，而在深奥理论经文上，连早期贤哲都认为存在不宜公开的隐义，故根本无法确证形成排斥释义的普遍共识——这釜底抽薪地取消了安萨里宣判哲学家叛教的法理依据；2）**“可宽恕的错误”类比**：法学家勤勉推求教法纵有判断失误尚且获一份奖赏，真正训练有素的哲学家在深奥形而上学中偶有失误亦属可宽恕之误，唯有外行妄解才构成罪责；3）注意此处释经规则与迈蒙尼德《迷途指津》的深刻呼应，以及数世纪后斯宾诺莎在《神学政治论》第 7 章对“以理性强解圣经”路线的彻底决裂。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Rushd §5",
+                "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+              },
+              {
+                "label": "SEP · Arabic and Islamic Philosophy of Religion",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-religion/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "averroes:work:decisive-treatise:sec:three-classes",
+          "kind": "chapter",
+          "name": "后半部·论证、辩证与修辞三类受众及释经传播禁令",
+          "title": "《决定性论文》后半部·论证、辩证与修辞三类受众及释经传播禁令",
+          "location": "Faṣl al-Maqāl §§40–65（Butterworth: 22–32；Hourani: 61–71）",
+          "text": "既然启示旨在引导**全人类**而非少数哲人走上正道，经文就必须同时照顾人类本性上分殊的三类信服路径（援引《古兰经》16:125 与亚里士多德逻辑体系）：其一为**论证类**（哲学家），唯借严密证明三段论方能确信；其二为**辩证类**（凯拉姆神学家），止步于普遍公认前提的论辩；其三为**修辞类**（绝大多数民众），凭借生动意象、比喻与情感感召而诚心信从。由此推出一条刚性政治—教育禁令：**严禁在面向大众的书籍中披露哲学寓言释义**。因为大众听闻“某经文字面并非实指”后，既无力领会背后的抽象论证，又丧失了赖以安身的形象信仰，必将堕入虚无与教派分裂。阿威罗伊据此反戈一击，痛斥艾什尔里派、穆尔太齐赖派乃至安萨里本人在公共读物中肆意散播辩证释义，反而破坏了“同乳异母的姐妹”——哲学与律法——原有的和谐秩序。",
+          "editorialPassage": true,
+          "reference": "https://www.muslimphilosophy.com/ir/fasl.htm",
+          "readingNote": {
+            "title": "精读要点：从“三类受众”看伊斯兰政治哲学的精英审慎与安萨里批判",
+            "summary": "阿威罗伊借医生与江湖郎中的比喻说明：律法宛如高明医师为普罗大众开出的保命良方，辩证神学家却四处散布“药方其实另有隐意”，终令病人拒药丧命。",
+            "location": "Faṣl al-Maqāl §§40–65（三类受众 §§40–46；禁止公开释义 §§47–58；医师比喻 §§59–64）",
+            "closeReading": "此处有两层值得深思的哲学史坐标：1）**对法拉比逻辑—政治传统的创造性转化**：亚里士多德《工具论》在阿拉伯传统中被扩展至包含《修辞学》与《诗学》，法拉比据此将宗教定位为哲学真理的想象性摹本，阿威罗伊则更进一步，把三类推理直接对接进伊斯兰教法管治架构，论证启示本身的奇迹正在于能用同一部文本同时喂养三类心灵；2）**批判矛头直指中间层**：阿威罗伊认为最危险的既不是只守字面的淳朴民众，也不是在秘传圈内严肃论证的哲学家，而是夹在中间、掌握半吊子辩证法却热衷在大众市场掀起教义论战的凯拉姆神学家（包括他指责“见人说人话”的安萨里），此一洞见后来也深刻回响在近代启蒙以前的隐微写作传统中。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Rushd §5",
+                "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+              },
+              {
+                "label": "MuslimPhilosophy · Decisive Treatise",
+                "url": "https://www.muslimphilosophy.com/ir/fasl.htm"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "averroes:work:incoherence-incoherence",
       "title": "矛盾的矛盾",
-      "aliases": [],
+      "aliases": [
+        "Tahāfut al-Tahāfut",
+        "自相矛盾的自相矛盾",
+        "哲学家之矛盾的矛盾"
+      ],
       "year": "约1180",
-      "maturity": "guided",
-      "description": "逐条回应安萨里《哲学家的矛盾》，大力捍卫自然因果律、世界永恒性与亚里士多德理智哲学。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "中世纪思想史上最震撼人心的跨世纪哲学对决。阿威罗伊逐段抄录安萨里《哲学家的矛盾》的全部二十个论题（十六项形而上学、四项自然学）并逐一反驳，一方面猛烈捍卫世界永恒创生与自然因果必然性，另一方面犀利指出安萨里所击中的许多软肋其实源于阿维森纳偏离亚里士多德的新柏拉图式混杂，借反驳完成了一场清理伊斯兰亚里士多德主义的哲学重塑。",
+      "attribution": "约 1180 年撰于安达卢斯，全书依安萨里《哲学家的矛盾》结构逐段引述并回应，共二十论题",
+      "edition": "阿拉伯文权威校本 Maurice Bouyges（Beirut 1930，按页码标引）；权威英译与注释本 Simon Van den Bergh（Gibb Memorial Trust 1954，两卷）",
+      "source": "https://www.muslimphilosophy.com/ir/tt/",
+      "catalog": "https://plato.stanford.edu/entries/ibn-rushd/",
+      "readingNote": {
+        "title": "全书导读：阿威罗伊并非阿维森纳的保镖，而是“双线作战”的亚里士多德重构者",
+        "summary": "读《矛盾的矛盾》切忌误以为阿威罗伊在替全部“哲学家”辩护——他往往先同意安萨里驳倒了阿维森纳，再把纯正亚里士多德推上擂台击溃安萨里。",
+        "location": "Tahāfut al-Tahāfut, Discussions 1–20（Bouyges: 1–588；Van den Bergh Vol. 1: 1–363）",
+        "closeReading": "全书分十六项形而上学论题与四项自然学论题，呈现出清晰的三方角力格局（安萨里 vs 阿维森纳 vs 亚里士多德/阿威罗伊）：1）在**第一论题**（世界永恒），阿威罗伊化解“永恒上帝何以在特定时刻创世”的悖论，以“永恒持续创生”概念超越无中生有与无因永恒的僵硬对立；2）在**第三至四论题**，他果断切割阿维森纳“一只能生一”的层层流溢与“本质/存在实在区分”，指出那不过是神学家与新柏拉图派的混血；3）在全书高潮**第十七论题**（因果与奇迹），他以著名的“火烧棉花”交锋直指安萨里偶因论的致命后果——若抹去事物内在因果效力，人类理性、语言定义乃至科学本身都将荡然无存。",
+        "sources": [
+          {
+            "label": "SEP · Ibn Rushd §§3–4",
+            "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+          },
+          {
+            "label": "MuslimPhilosophy · Tahafut al-Tahafut",
+            "url": "https://www.muslimphilosophy.com/ir/tt/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "averroes:work:incoherence-incoherence:sec:disc1-eternity",
+          "kind": "chapter",
+          "name": "第一论题·世界永恒性与“永恒持续创生”之辩",
+          "title": "《矛盾的矛盾》第一论题·世界永恒性与“永恒持续创生”之辩",
+          "location": "Discussion 1（Bouyges: 3–118；Van den Bergh Vol. 1: 1–69）",
+          "text": "安萨里在第一论题集中炮轰哲学家的“世界永恒论”，反驳“永恒原因必生永恒结果”：他主张上帝的永恒意志本就具有**在毫无外在差别的情况下自主择定某一时刻创世**的特权（正如同人面对两颗完全相同的枣子也能任意先挑其一）。阿威罗伊逐层拆解此论：首先，枣子之喻根本不成立，因为饥饿者挑选任何一颗都能解饿，决定行动的是“止饥”而非枣子本身，但创世前根本不存在“先于时间的时间”可供区分“此时”与“彼时”；其次，把神圣意志等同于人类因匮乏而起意、受外物触发的有限选择，恰是粗鄙的拟人化。阿威罗伊进而提出**永恒持续创生**（ḥudūth dāʾim）观：世界并非脱离造物主独立自存的“死物”，而是永恒处于运动与生成之中、每一瞬间都以第一推动者为存在与运动根基的受造宇宙。",
+          "editorialPassage": true,
+          "reference": "https://www.muslimphilosophy.com/ir/tt/",
+          "readingNote": {
+            "title": "精读要点：“两颗枣子”与充足理由律的先声——为何永恒不等于无需造物主？",
+            "summary": "阿威罗伊通过区分“时间中的起点”与“本体论上的因果依赖”，指出永恒持续依附于造物主的世界比一次性造完就撇开不管的世界更彰显神圣全能。",
+            "location": "Discussion 1（Bouyges: 19–41, 80–97；Van den Bergh Vol. 1: 10–25, 48–58）",
+            "closeReading": "细读第一论题可发现两项深远的思想史线索：1）**对“无差别选择”的驳斥**：安萨里的“两颗同质枣子”（以及天球两极何以定于此处的空间类比）旨在捍卫超越理性约束的绝对神圣自由意志，而阿威罗伊反驳无理由的任意择定并非更高贵的自由而是非理性缺憾——这场交锋数百年后在莱布尼茨与克拉克关于时空绝对性与充足理由律的通信中几乎原样重演；2）**“创生”的双重语义**：阿威罗伊指出，木匠造完房子离开后房子仍可存立，此乃低阶的时间性制作；若世界每一刻的存在维系皆系于永恒第一原因，那么“永恒创生”比神学家想象的“时间中开端”更彻底地保证了世界对上帝的绝对依赖。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Rushd §4",
+                "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+              },
+              {
+                "label": "SEP · Arabic and Islamic Metaphysics",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "averroes:work:incoherence-incoherence:sec:disc3-4-emanation-avicenna",
+          "kind": "chapter",
+          "name": "第三至四论题·清理阿维森纳流溢附会与回归纯粹亚里士多德",
+          "title": "《矛盾的矛盾》第三至四论题·清理阿维森纳流溢附会与回归纯粹亚里士多德",
+          "location": "Discussions 3–4（Bouyges: 147–276；Van den Bergh Vol. 1: 87–164）",
+          "text": "安萨里在第三论题嘲讽哲学家既宣称上帝是“行动者”（fāʿil），又把创世描绘成太阳发光般的必然机械流出，更以“自绝对之一只能生一”原则构造出层层叠叠的十重天球理智流溢体系，直斥其纯属毫无根据的臆想。令人惊叹的是，阿威罗伊在此几乎**毫不留情地与阿维森纳划清界限**：他公开承认“一只能生一”与通过三元思辨逐级流溢天球、灵魂与天体的图景**根本不是亚里士多德的学说**，而是法拉比与阿维森纳受新柏拉图主义浸染而杜撰的漏洞，理当被安萨里击破。阿威罗伊重构真正的亚里士多德方案：第一本原并非如工匠般分步制造零件，亦非靠逐级降格衍生复多，而是作为永恒的**终极目的因与形式统一原理**，通过令诸天球理智爱慕并效法其完满秩序，使整个宇宙在多样差异中结为一个有机协调的整体。",
+          "editorialPassage": true,
+          "reference": "https://www.muslimphilosophy.com/ir/tt/",
+          "readingNote": {
+            "title": "精读要点：从“本质—存在区分”到“第一推动者”——阿威罗伊如何清洗伊斯兰哲学中的阿维森纳印记？",
+            "summary": "理解本段便看清了阿威罗伊在伊斯兰哲学史上的独特站位：他既反对艾什尔里派反理性神学，也坚决拒绝阿维森纳的本质主义与新柏拉图流溢论。",
+            "location": "Discussion 3（Bouyges: 173–195, 229–256；Van den Bergh Vol. 1: 103–117, 136–153）",
+            "closeReading": "精读第三至四论题需抓牢两条隐线：1）**批判阿维森纳的“存在作为偶性”**：阿威罗伊在《矛盾的矛盾》与《〈形而上学〉大注疏》中反复批评阿维森纳把“存在”视作附加于“本质”之上的外在偶性，指出“存在”即事物现实地是其所是（现实实体），若“存在”再是附加属性便会堕入无穷倒退；2）**重释“行动者”与神圣统一**：阿威罗伊反驳安萨里把“自由行动者”窄化为时间中犹豫抉择的人类意志，指出在第一本原那里，理智、知识与意愿彻底合一，宇宙万象的统一犹如统帅军令将全军不同兵种统合为单一秩序，既免于阿维森纳繁琐的流溢阶梯，又守住了宇宙的理性可知性。",
+            "sources": [
+              {
+                "label": "SEP · Arabic and Islamic Metaphysics",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/"
+              },
+              {
+                "label": "SEP · Ibn Rushd §4",
+                "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "averroes:work:incoherence-incoherence:sec:disc17-causality",
+          "kind": "chapter",
+          "name": "第十七论题·反驳安萨里偶因论与捍卫自然因果必然性",
+          "title": "《矛盾的矛盾》第十七论题·反驳安萨里偶因论与捍卫自然因果必然性",
+          "location": "Discussion 17（Bouyges: 517–542；Van den Bergh Vol. 1: 316–333）",
+          "text": "面对全书最具哲学爆发力的第十七论题，安萨里提出震撼后世（甚至令学界常与休谟对照）的**偶因论**挑战：我们感官只看见火接触棉花时棉花变黑燃烧（“随之发生”，ʿindahu），却从未看见“由火引起”（bihi）；真正使棉花燃烧的是上帝在每一瞬间的直接造化，因而上帝完全可令火触棉花而不焚（从而为亚伯拉罕入火不伤等先知神迹留出空间）。阿威罗伊针锋相对地发动了认识论与本体论总反攻：第一，**否定必然因果即否定事物本质与定义**——每件事物之所以有其特定名称与实质形式，全凭其固有的特定行为与效能；若火不再具有灼烧本性、水不再解渴，那么世间一切皆可瞬间化为他物，词语与定义彻底失效；第二，**否定因果即毁灭全部人类知识与理性**——因为科学知识（ʿilm）的定义正是“通过原因认识事物”，取消原因就等于宣称理性本身无法认知任何真理，连神学家借宇宙秩序论证造物主智慧的根基也一并塌毁。",
+          "editorialPassage": true,
+          "reference": "https://www.muslimphilosophy.com/ir/tt/",
+          "readingNote": {
+            "title": "精读要点：火烧棉花之争——为何阿威罗伊说“取消原因就是取消理性本身”？",
+            "summary": "第十七论题不仅是一场神迹与自然律的宗教论辩，更是中世纪关于“事物有没有内在因果效能”还是“仅有恒常伴随”的巅峰认识论交锋。",
+            "location": "Discussion 17（Bouyges: 517–527；Van den Bergh Vol. 1: 316–323）",
+            "closeReading": "精读这段千古名辩需注意三处关键辨析：1）**对“习惯”（ʿāda）概念的犀利拆穿**：安萨里称自然规律不过是“上帝行事的习惯”或人类感官养成的习惯，阿威罗伊反诘——“习惯”本是带有被动性的有生命者反复习得的倾向，若归于永恒不变的上帝则亵渎神圣不变性，若归于无生命物体则根本就是“自然本性”（ṭabīʿa）的换汤不换药，若仅指人类主观心理则整个客观世界都成了幻象；2）**审慎对待神迹**：阿威罗伊并未粗暴否认先知神迹，而是指出真正伟大的神迹（如《古兰经》本身）属于启示与道德律法层面，无需用“把书变成马、令火不烧棉”的任意自然破坏来羞辱上帝赋予宇宙的恒常智慧；3）**区分第一因与次级因**：承认火灼棉花的次级因果效能丝毫不减损上帝主权，反倒彰显上帝所创自然秩序的精密与实在——这一“次级因果实在论”后来经托马斯·阿奎那《反异教大全》卷三第 69 章发扬光大，成为拉丁经院哲学的正统防线。",
+            "sources": [
+              {
+                "label": "SEP · Causation in Arabic and Islamic Thought §4",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-causation/"
+              },
+              {
+                "label": "SEP · Ibn Rushd's Natural Philosophy",
+                "url": "https://plato.stanford.edu/entries/ibn-rushd-natural/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "averroes:work:de-anima-commentary",
       "title": "〈论灵魂〉大注疏",
       "aliases": [
-        "对《论灵魂》的大注疏"
+        "对《论灵魂》的大注疏",
+        "Commentarium Magnum in Aristotelis De Anima libros"
       ],
       "year": "约1186",
-      "maturity": "guided",
-      "description": "拉丁中世纪影响最深远的亚里士多德注疏之一，引发著名的“拉丁阿威罗伊主义”理智统一性大论战。",
-      "source": "https://revistas.ucm.es/index.php/ASHF/es/article/download/ASHF0505110065A/4708/5635",
+      "maturity": "deep",
+      "description": "阿威罗伊历时多年、三易其稿而成的灵魂与理智哲学巅峰注疏。阿拉伯原文已佚，凭借 13 世纪迈克尔·斯科特译出的拉丁文通行整个欧洲大学；其中卷三第 5 注与第 36 注系统确立“全人类共享唯一分离的质料理智”学说，成为引发巴黎大学 1270/1277 年谴责事件与托马斯·阿奎那专著反驳的震源。",
+      "attribution": "约 1186 年写成最终大注疏版本；阿拉伯语原稿已失，完整文本赖 13 世纪迈克尔·斯科特（Michael Scot）拉丁译本传世",
+      "edition": "拉丁文标准校本 F. Stuart Crawford（Mediaeval Academy of America 1953，卷三第 5 注 pp. 387–413、第 36 注 pp. 479–502）；权威英译 Richard C. Taylor（Yale UP 2009）",
+      "source": "https://yalebooks.yale.edu/book/9780300115871/long-commentary-on-the-de-anima-of-aristotle/",
       "catalog": "https://plato.stanford.edu/entries/ibn-rushd/",
-      "readingNote": null,
+      "additionalSources": [
+        {
+          "label": "UCM ASHF · Averroes's Long Commentary on De Anima 研究文献",
+          "url": "https://revistas.ucm.es/index.php/ASHF/es/article/download/ASHF0505110065A/4708/5635"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：阿威罗伊为何一步步走向“全人类只有一个质料理智”的惊世结论？",
+        "summary": "“单智论”（monopsychism）绝非阿威罗伊标新立异的狂想，而是他在简注、中注与大注三阶段反复权衡亚历山大与泰米斯提乌分歧后，对亚里士多德文本逻辑推演到极致的严密结果。",
+        "location": "Commentarium Magnum in De Anima, Book III, Comments 4–5, 18–20, 36（Crawford: 383–413, 437–454, 479–502；Taylor: 301–329, 349–363, 381–401）",
+        "closeReading": "理解这部巨著的钥匙在于把握阿威罗伊**早、中、晚三期理智论的演进**：1）早期《简注》（约 1158）追随安达卢斯前辈伊本·巴哲，把质料理智视为附着于人类想象力的某种可灭准备态（类似亚历山大）；2）中期《中注》（约 1174）转向强调理智的超越与非肉体性，但仍试图保留其与个体灵魂的结合；3）晚期《大注疏》（约 1186）彻底直面“普遍科学知识何以跨个体客观共享”与“质料必然个体化”的形而上学铁律——若质料理智落入每个肉体成为“此一特定存在物”（hoc aliquid），它就只能接收个别形式而失去接收一切普遍本质的能力！由此他毅然宣告质料理智与主动理智一样皆为全人类唯一的分离实体，同时以“双主体理论”和“理智结合（ittiṣāl）”艰难解释为何“正是我在思考”。",
+        "sources": [
+          {
+            "label": "SEP · Ibn Rushd §2",
+            "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+          },
+          {
+            "label": "Yale UP · Long Commentary on the De Anima of Aristotle",
+            "url": "https://yalebooks.yale.edu/book/9780300115871/long-commentary-on-the-de-anima-of-aristotle/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "averroes:work:de-anima-commentary:sec:book3-comm5-material-intellect",
+          "kind": "chapter",
+          "name": "卷三第 5 注（上）·质料理智作为全人类唯一的永恒分离实体",
+          "title": "《〈论灵魂〉大注疏》卷三第 5 注（上）·质料理智作为全人类唯一的永恒分离实体",
+          "location": "Book III, Comment 5（注亚氏 De Anima III.4, 429a21–24；Crawford: 387–405；Taylor: 304–321）",
+          "text": "诠释亚里士多德《论灵魂》429a21–24 关于理智“除了是潜能之外别无本性，不与身体混合”的名句时，阿威罗伊提出了中世纪心理学最具爆炸性的命题：能接收一切普遍可理智形式的**质料理智**（intellectus materialis，即潜在理智）绝不是附着在肉体器官里的可毁灭能力，而是**永恒的、非肉体的、全人类在数量上唯一共享的分离实体**。他的核心论证直截了当：一切落入质料与肉体中的形式都会被质料**个体化**为具体的“此物”（hoc aliquid）；假若质料理智在张三与李四体内各有一份，那么张三脑中的“马”概念与李四脑中的“马”概念就会各自沦为私有的个别实体，既不再是真正普遍的科学本质，也无法解释师徒二人何以在教学中共享同一个普遍概念、甚至人类科学何以世代累积而不随个体死亡归零。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/ibn-rushd/",
+          "readingNote": {
+            "title": "精读要点：单智论背后的认识论硬核——“普遍知识客观性”与“个体灵魂不朽”的迎头相撞",
+            "summary": "阿威罗伊宁可承受神学风暴也要坚持质料理智的唯一性，是因为在他看来，只有剥离肉体个体化条件，才能保住普遍真理与跨主体科学交流的客观基础。",
+            "location": "Book III, Comm. 5（Crawford: 387–405；Taylor: 304–321；评亚历山大与泰米斯提乌）",
+            "closeReading": "细读卷三第 5 注前半部需把握三项关键细节：1）**对“第四类存在物”的本体论发明**：质料理智既非纯质料（否则无知觉能力），亦非具象形式（否则被既有性质遮蔽而无法通盘接收万象），而是居于理智阶梯最底层的纯粹接受性分离实体；2）**对前辈注疏家的综合扬弃**：阿威罗伊批评亚历山大把潜在理智降为肉体混合产生的可朽预备态（无法解释超越肉体的普遍抽象），又批评阿维森纳把个体理智灵魂看成脱离肉体仍无限增殖的复多非物质实体（违背亚氏“唯质料才导致同种个体复多”的个体化原则）；3）**13 世纪风暴**：巴黎艺学院大师布拉班特的西格尔等接受此说后，阿奎那在《论理智的统一性》中痛批该说把人降格为被外在理智借壳思考的墙面（“正如墙并不看见颜色，只是颜色所在的载体”），从而彻底拆毁个人道德责任与死后不朽。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Rushd §2",
+                "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+              },
+              {
+                "label": "SEP · Arabic and Islamic Philosophy of Mind",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "averroes:work:de-anima-commentary:sec:book3-comm5-individual-thinking",
+          "kind": "chapter",
+          "name": "卷三第 5 注（下）·“双主体”方案：共享理智如何实现个体思考",
+          "title": "《〈论灵魂〉大注疏》卷三第 5 注（下）·“双主体”方案：共享理智如何实现个体思考",
+          "location": "Book III, Comment 5（Crawford: 400–413；Taylor: 316–329）",
+          "text": "若全人类只有一个共用的质料理智，最致命的诘难立即扑面而来：为什么我说“**我**在思考”，而不是“那个共同理智在思考”？而且一旦张三学会了几何定理，为何远在天边的李四不会瞬间自动学会？为了回答这一难题，阿威罗伊在卷三第 5 注后半提出了极其精巧的**理论可理智物双主体说**（duo subiecta）：每一个现实被思考的普遍概念都同时依托两个主体——就其**存在与永恒真理性**而言，它依托于全人类唯一共享的质料理智；就其**被某一具体个人现实触发与领悟**而言，它则依托于张三或李四各自肉体内部由感觉与**思虑能力**（cogitativa）加工而成的**想象表象**（phantasmata / intentiones imaginatae）。正因每人脑中的想象表象各不相同，唯一分离理智通过与我此刻的想象表象发生即时**结合**（continuatio），才使普遍思维成为“我的”自主思考。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/ibn-rushd/",
+          "readingNote": {
+            "title": "精读要点：从“太阳照壁”到阿奎那“正是这个人在思考”的反击",
+            "summary": "双主体说是阿威罗伊为挽救个体认知主权所筑的最高防线，但它究竟成功连接了人与理智，还是反而暴露了外在拼接的裂缝？",
+            "location": "Book III, Comm. 5（Crawford: 400–413；Taylor: 316–329；并见 Comm. 20 论被动可朽理智）",
+            "closeReading": "精读此段须看清阿威罗伊的区分如何直接引出阿奎那的绝杀一击：1）阿威罗伊借视觉作类比——阳光照亮墙上的颜色并将颜色映入眼睛，在思维中，主动理智如同太阳，个人脑中的想象表象如同墙上的颜色，而全人类唯一的质料理智则如同接收颜色的眼睛；2）然而托马斯·阿奎那在《论理智的统一性》第 3 章敏锐抓住这个比喻的破绽反将一军：墙虽然承载了颜色，但**看见颜色的是眼睛而非墙**！同理，倘若个体仅仅提供想象表象而接收普遍概念的是外在的质料理智，那么个体人只是“被思考的对象仓库”而非“正在思考的主体”——这句“hic homo singularis intelligit”（正是这个具体的人在思考）成为经院心灵哲学史上最经典的论断之一；3）同时注意，阿威罗伊在此保留了属人个体可朽的**思虑能力**（vis cogitativa，又称被动理智），负责整理个别意象与实践判断，与永恒的分离理智分工协作。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Rushd §2",
+                "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+              },
+              {
+                "label": "SEP · Thomas Aquinas",
+                "url": "https://plato.stanford.edu/entries/aquinas/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "averroes:work:de-anima-commentary:sec:book3-comm36-agent-conjunction",
+          "kind": "chapter",
+          "name": "卷三第 36 注·主动理智光照、抽象与理智结合（ittiṣāl）",
+          "title": "《〈论灵魂〉大注疏》卷三第 36 注·主动理智光照、抽象与理智结合（ittiṣāl）",
+          "location": "Book III, Comment 36（注亚氏 De Anima III.7, 431b17–19；Crawford: 479–502；Taylor: 381–401）",
+          "text": "在全注疏最为深邃艰涩的卷三第 36 注中，阿威罗伊逐一检讨亚历山大、泰米斯提乌、法拉比与伊本·巴哲关于人类能否认识分离实体的百年公案，并勾勒出自己完整的**抽象与结合（ittiṣāl）理论**。他将**主动理智**（intellectus agens）同样确立为唯一永恒的分离实体，但彻底拒绝阿维森纳视之为向人脑灌输现成理念的“形式赠予者”：主动理智的作用恰如光线把潜在颜色变为现实可见之色，它照亮个体想象表象中的潜在共相，将其**抽象**转移为质料理智中的现实普遍知识。当哲人通过毕生钻研积累起日益完满的理论科学，主动理智不仅充当外在的动力因，更日益内化为人类心智的**形式因**——达到与分离主动理智的最高结合状态，这便是亚里士多德《尼各马可伦理学》卷十所盛赞的、人类今生所能臻至的终极理智幸福。",
+          "editorialPassage": true,
+          "reference": "https://yalebooks.yale.edu/book/9780300115871/long-commentary-on-the-de-anima-of-aristotle/",
+          "readingNote": {
+            "title": "精读要点：拒斥“天降理念”、坚持“经验抽象”——阿威罗伊与阿维森纳认识论的分水岭",
+            "summary": "尽管阿威罗伊把主动与质料两个理智都放到个体肉体之外，他在知识来源上却比阿维森纳更忠实于亚里士多德的经验抽象论。",
+            "location": "Book III, Comm. 36（Crawford: 479–502；Taylor: 381–401；并见 Comm. 18 论抽象与光照）",
+            "closeReading": "细读卷三第 36 注可厘清两大极易混淆的哲学史误解：1）**阿威罗伊 vs 阿维森纳的抽象观**：阿维森纳认为人类审视感性意象只是做“心理热身”，真正的可理智形式是由第十重天的主动理智从天上直接流溢进人心的；阿威罗伊坚决排斥这种带有柏拉图回忆论色彩的流溢认识论，坚持普遍概念是主动理智作用于感性表象后**真实抽象**出来的，没有感觉与想象便绝无人类理智认知；2）**晚年法拉比怀疑论的清算**：阿威罗伊在注 36 专门提及法拉比在已佚《〈尼各马可伦理学〉注疏》中竟视“与主动理智结合”为“老妇人童话”，并严正驳斥之——对阿威罗伊而言，如果人类理智不能经由科学研习在今生实现与主动理智的结合，那么自然界赋予人类求知潜能便沦为徒劳，这恰违背亚里士多德“自然不做徒劳之事”的第一原理。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Rushd §2",
+                "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+              },
+              {
+                "label": "SEP · Arabic and Islamic Philosophy of Mind",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "averroes:work:al-kashf",
+      "title": "教义证明方法揭秘",
+      "aliases": [
+        "Kitāb al-Kashf ʿan Manāhij al-Adilla",
+        "论宗教教义证明方法的揭秘"
+      ],
+      "year": "约1179–1180",
+      "maturity": "guided",
+      "description": "《决定性论文》的姊妹篇。阿威罗伊逐一检验艾什尔里派、穆尔太齐赖派、苏菲派与字面主义派关于上帝存在、独一性、属性、前定与正义的公共证明，痛斥凯拉姆神学家以晦涩失效的辩证推理误导民众，代之以忠实于《古兰经》字面而又暗合自然目的论的“眷顾论证”与“创造论证”。",
+      "attribution": "约 1179–1180 年紧接《决定性论文》写成，面向受过教育的穆斯林公共读者",
+      "edition": "阿拉伯文校本 M. J. Müller（1859）/ M. A. al-Jabri（1998）；英译 Ibrahim Najjar（Faith and Reason in Islam, Oneworld 2001）",
+      "catalog": "https://plato.stanford.edu/entries/ibn-rushd/",
+      "readingNote": {
+        "title": "导读提示：如何为普通信众建立既忠于经文又不违背理性的自然神学？",
+        "summary": "若说《决定性论文》确立了释经法理原则，《教义证明方法揭秘》便是阿威罗伊亲自示范“公共教义应如何正确讲授”的建设性样板。",
+        "location": "Kitāb al-Kashf, Chs. 1–5（上帝存在两路证明、属性、行动与前定问题）",
+        "closeReading": "书中阿威罗伊系统批判了凯拉姆神学用“原子与偶性暂时性”证明上帝存在的路线（认为既逻辑脆弱又超越民众理解力），代之以从《古兰经》提炼出的两条平易而坚实的目的论证明——**眷顾论证**（万物秩序合乎人类生存之需）与**创造论证**（无生命物不可能自发赋予生命与感知），由此为后世自然神学与宗教哲学提供了兼顾清晰性与哲学严谨性的典范。",
+        "sources": [
+          {
+            "label": "SEP · Ibn Rushd §5",
+            "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "averroes:work:metaphysics-commentary",
+      "title": "〈形而上学〉大注疏",
+      "aliases": [
+        "Tafsīr mā baʿd al-ṭabīʿa",
+        "对《形而上学》的大注疏"
+      ],
+      "year": "约1190",
+      "maturity": "guided",
+      "description": "阿威罗伊晚年最重要的形而上学巨制，完整保存了阿拉伯原文并经迈克尔·斯科特译成拉丁文。全书以亚里士多德《形而上学》为核心，尤其在卷十二（Lambda）详尽阐释第一推动者作为纯粹现实的自我思想理智如何作为目的因与形式因统摄宇宙运动，同时系统清算阿维森纳的存在—本质区分与流溢论。",
+      "attribution": "晚年定稿（约 1190 年），阿拉伯语原稿与拉丁译本双轨传世",
+      "edition": "阿拉伯文权威校本 Maurice Bouyges（Beirut 1938–1952，三卷）；卷十二英译 Charles Genequand（Brill 1984）",
+      "catalog": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/",
+      "readingNote": {
+        "title": "导读提示：形而上学究竟以“存在之为存在”还是以“上帝”为学科主题？",
+        "summary": "卷十二（Lambda）与卷四（Gamma）的注疏深刻影响了邓斯·司各脱与阿奎那关于“自然哲学还是形而上学证明上帝存在”的百年论争。",
+        "location": "Tafsīr mā baʿd al-ṭabīʿa, Books Gamma, Zeta & Lambda（Bouyges Vol. 1–3）",
+        "closeReading": "不同于阿维森纳主张在形而上学内部凭“必然存在者/可能存在者”纯概念分析证明上帝存在，阿威罗伊在《〈形而上学〉大注疏》中坚持：唯有自然哲学通过永恒天体运动才能确证分离不动的推动者存在，形而上学则以此为既定前提进而探究其作为第一实体与纯粹理智的本质。这场“物理学进路 vs 本体论进路”的方法分歧直接塑造了 13–14 世纪拉丁经院哲学的形而上学版图。",
+        "sources": [
+          {
+            "label": "SEP · Ibn Rushd §4",
+            "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+          },
+          {
+            "label": "SEP · Arabic and Islamic Metaphysics",
+            "url": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/"
+          }
+        ]
+      },
       "sections": []
     }
   ]

@@ -11,20 +11,68 @@
   "dates": "前106–前43",
   "era": "ancient",
   "domain": "politics",
-  "maturity": "catalog",
-  "summary": "罗马共和国最重要的政治哲学家与文化桥梁。西塞罗以优美拉丁文系统转译并评述希腊各派哲学，将斯多葛自然法、混合政体与公民义务融为一体，深刻塑造了奥古斯丁、文艺复兴人文主义与近代宪政思想。",
+  "maturity": "deep",
+  "summary": "罗马共和国晚期最具影响力的政治哲学家、演说家与拉丁哲学语言缔造者。西塞罗以新学园派温和怀疑论为方法，在共和国濒临崩解的危机时刻，先以《论共和国》与《论法律》熔铸罗马混合宪制与斯多葛普遍自然法，又在晚年以惊人速度用拉丁文写就希腊各派哲学对话总汇（《论善恶之极》《学园派论争录》《论神性》）及临终遗训《论义务》，确立了道义（honestum）与真有益（utile）的统一，深刻塑造了奥古斯丁、文艺复兴人文主义、格劳秀斯自然法与马基雅维利的反讽颠覆。",
+  "scopeNote": "西塞罗生于意大利阿尔皮努姆骑士阶层，早年赴雅典与罗德岛受业于新学园派菲洛、旧学园派安提奥库斯及斯多葛派波西多尼乌斯，前 63 年出任执政官并镇压喀提林阴谋。其哲学创作鲜明分为两波高峰：第一期（前 54–前 51）针对前三头政治架空元老院的宪政危机，仿效柏拉图体例撰成《论演说家》《论共和国》与未竟之《论法律》；第二期（前 45–前 44）则在凯撒独裁、爱女图莉娅早逝的绝境中，于短短两年内系统转译并批判评述希腊化诸派哲学（《霍尔滕修斯》[已佚]、《学园派论争录》《论善恶之极》《图斯库卢姆谈话录》《论神性》《论命运》），并在凯撒遇刺后起草讨伐安东尼《反腓力辞》的烽火间以《论义务》作为政治伦理绝笔，次年惨遭后三头清洗遇害。他不仅为西方创造了 qualitas（性质）、moralis（道德）、evidentia（明证）、humanitas（人文）等基础拉丁哲学术语，而且《论共和国》残稿历经中世纪仅存卷六《西庇阿之梦》（赖马克罗比乌斯评注传世），直至 1819–1820 年梵蒂冈图书馆重抄本重见天日方复现真容。",
   "source": "https://plato.stanford.edu/entries/cicero/",
+  "additionalSources": [
+    {
+      "label": "SEP · The Natural Law Tradition in Ethics",
+      "url": "https://plato.stanford.edu/entries/natural-law-ethics/"
+    },
+    {
+      "label": "SEP · Republicanism",
+      "url": "https://plato.stanford.edu/entries/republicanism/"
+    },
+    {
+      "label": "SEP · Stoicism",
+      "url": "https://plato.stanford.edu/entries/stoicism/"
+    },
+    {
+      "label": "IEP · Cicero",
+      "url": "https://iep.utm.edu/cicero-roman-philosopher/"
+    }
+  ],
+  "corpus": {
+    "note": "拉丁文标准校本通行牛津古典丛书（OCT，如 J. G. F. Powell 校《论共和国》《论法律》、L. D. Reynolds 校《论善恶之极》、M. Winterbottom 校《论义务》）及 Teubner 丛书；双语本通行洛布古典丛书（Loeb）西塞罗全集 29 卷。现代学术英译广泛采用剑桥政治思想史与伦理学经典本（James E. G. Zetzel 译《论共和国》《论法律》、Raphael Woolf 译《论善恶之极》、M. T. Griffin & E. M. Atkins 译《论义务》）；中文有王焕生、沈叔平、石敏敏、梁中和等全译本与研究著作。",
+    "references": [
+      {
+        "label": "SEP · Cicero 主条目",
+        "url": "https://plato.stanford.edu/entries/cicero/"
+      },
+      {
+        "label": "The Latin Library · Cicero《论共和国》拉丁原文",
+        "url": "https://www.thelatinlibrary.com/cicero/repub.shtml"
+      },
+      {
+        "label": "LacusCurtius · De Finibus（Rackham 洛布英译全文）",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Finibus/home.html"
+      },
+      {
+        "label": "LacusCurtius · De Officiis（Miller 洛布英译全文）",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/home.html"
+      }
+    ]
+  },
   "keywords": [
-    "自然法",
-    "共和国",
-    "公民义务",
-    "拉丁哲学语言"
+    "共和国与混合政体",
+    "普遍自然法",
+    "西庇阿之梦",
+    "高尚与有益统一",
+    "最高善三方对辩",
+    "学园温和怀疑论"
+  ],
+  "featuredWorkTitles": [
+    "论共和国",
+    "论法律",
+    "论善恶之极",
+    "论义务"
   ],
   "themes": [
     {
       "id": "cicero:theme:natural-law-republic",
       "title": "普遍自然法与共和国正义",
-      "guide": "主张“真正的法律是与自然一致的正确理性”，普适于一切民族与时代；国家（res publica）不是君主私产，而是基于法权共识与共同利益的公民共同体。",
+      "guide": "将希腊斯多葛宇宙理性与罗马法政经验熔铸为一体：共和国（res publica）不是君主或派系的私产，而是基于法权共识与共同利益结成的人民公产，其最佳守护者是兼具王政、贵族与民主因素的罗马混合政体；高于一切城邦成文法的则是普适永恒的“真正法律”——与自然一致的正确理性，违背自然法的恶法根本不配称为法律。",
       "workIds": [
         "cicero:work:de-re-publica",
         "cicero:work:de-legibus"
@@ -32,61 +80,598 @@
     },
     {
       "id": "cicero:theme:duties-honestum",
-      "title": "公共义务与道义优于功利",
-      "guide": "在《论义务》中剖析道义（honestum）与实用利益（utile）的冲突，论证真正持久的利益绝不可能违背正义与诚信。",
+      "title": "公共义务、四枢德与道义优于功利",
+      "guide": "针对罗马内战时期权贵为了权势财富肆意践踏信义的政治溃败，西塞罗在临终绝笔《论义务》中借四枢德（智慧、正义、刚毅、节制）重建公民伦理，强调诚信（fides）乃正义基石，并借“狮暴狐狡”与雷古卢斯守信等范例痛陈：凡违背高尚道义（honestum）者绝不可能是真正持久的有益（utile），暴君一旦毁灭人类共同体便失去受法律保护的资格。",
       "workIds": [
-        "cicero:work:de-officiis"
+        "cicero:work:de-officiis",
+        "cicero:work:de-re-publica"
+      ]
+    },
+    {
+      "id": "cicero:theme:highest-good-ethics",
+      "title": "最高善三方对辩与灵魂德性慰藉",
+      "guide": "系统检讨希腊化三大伦理学派关于人生终极目的（telos / finis）的百年争衡：驳斥伊壁鸠鲁派将美德降格为快乐工具的自相矛盾，欣赏斯多葛派从自我保存延伸至理性的“亲和论（oikeiōsis）”却质疑其否定身体善的词藻僵化，并在《论善恶之极》与《图斯库卢姆谈话录》中追问美德是否足以单独担保逆境中的灵魂幸福。",
+      "workIds": [
+        "cicero:work:de-finibus",
+        "cicero:work:tusculan-disputations"
       ]
     },
     {
       "id": "cicero:theme:academic-dialogue",
-      "title": "学园怀疑论与跨学派对话",
-      "guide": "以宽松怀疑论立场并置斯多葛、伊壁鸠鲁与逍遥学派论辩，为后世保存了大量希腊化哲学一手资料并创立拉丁哲学术语体系。",
+      "title": "学园温和怀疑论、多声部对话与拉丁哲学语言",
+      "guide": "反对任何盲从宗师的独断权威，西塞罗秉持新学园派（卡涅阿德斯、菲洛）正反双面论辩（in utramque partem）方法：人类虽难获斯多葛派宣称的绝对无误“把握性印象”，却完全可以凭借审慎权衡追随最具说服力的“盖然之理”（probabile）来行动；他借多声部对话体把全部希腊哲学成功植入拉丁语境，成为连接古代希腊与拉丁欧洲的头号桥梁。",
       "workIds": [
-        "cicero:work:de-finibus"
+        "cicero:work:de-finibus",
+        "cicero:work:academica",
+        "cicero:work:de-natura-deorum"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "cicero:theme:academic-dialogue",
+      "to": "cicero:theme:highest-good-ethics",
+      "label": "正反辨析",
+      "note": "《论善恶之极》正是新学园派“双面论辩”的典范演练：先让伊壁鸠鲁派、斯多葛派与旧学园派各自倾力申辩，再由西塞罗逐一诘难，在开放对照中权衡最具说服力的伦理图景。"
+    },
+    {
+      "from": "cicero:theme:highest-good-ethics",
+      "to": "cicero:theme:duties-honestum",
+      "label": "由理入行",
+      "note": "不同于讨论贤哲抽象最高善的《论善恶之极》，《论义务》将斯多葛与中期学园伦理拉回罗马公民的日常公共生活，把理论上的“高尚”转化为可践行的四枢德与公共责任。"
+    },
+    {
+      "from": "cicero:theme:natural-law-republic",
+      "to": "cicero:theme:duties-honestum",
+      "label": "法政贯通",
+      "note": "普遍自然法确立了全人类共享理性与法权的宇宙共同体，这正是《论义务》禁止以强权欺诈谋私、要求公民在危难中坚守诚信与公共利益的深层法理根基。"
+    },
+    {
+      "from": "cicero:theme:academic-dialogue",
+      "to": "cicero:theme:natural-law-republic",
+      "label": "审慎边界",
+      "note": "在《论法律》1.39 中西塞罗饶富意味地请“新学园派保持静默”——表明其学园怀疑论并非破坏城邦法治的虚无主义，而是以实践盖然理性主动护持自然法与共和宪政。"
+    }
+  ],
   "works": [
     {
       "id": "cicero:work:de-re-publica",
       "title": "论共和国",
-      "aliases": [],
+      "aliases": [
+        "De Re Publica",
+        "国家篇"
+      ],
       "year": "前54–前51",
-      "maturity": "guided",
-      "description": "以罗马宪政为典范阐发混合政体优势与公民公共精神，末卷“西庇阿之梦”歌颂为国尽责者的永恒归宿。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "罗马共和主义政治哲学的巅峰之作。六卷对话以小西庇阿（Scipio Aemilianus）与莱利乌斯等前贤为主角，既直面柏拉图《理想国》的抽象乌托邦传统，以罗马数百年历史演进成的混合政体替代哲王蓝图，又在卷三展开震撼后世的自然法与正义之辩，终以光辉璀璨的卷六《西庇阿之梦》把公民献身精神升华至宇宙永恒高度。",
+      "attribution": "前 54–前 51 年撰成，原六卷；中世纪除卷六《西庇阿之梦》（借马克罗比乌斯评注）及教会教父零星引文外全本失传，1819–1820 年红衣主教安杰洛·迈在梵蒂冈图书馆奥古斯丁《诗篇注疏》重抄本底层奇迹般发现约三分之一残卷",
+      "edition": "六卷（卷一、二较完整，卷三至五多残缺，卷六存《西庇阿之梦》）；拉丁文 OCT 校本 J. G. F. Powell（2006）；英译 James E. G. Zetzel（Cambridge UP 1999/2017）；公版英译见 Project Gutenberg #54161",
+      "source": "https://www.thelatinlibrary.com/cicero/repub.shtml",
+      "catalog": "https://plato.stanford.edu/entries/cicero/",
+      "additionalSources": [
+        {
+          "label": "Project Gutenberg · The Republic of Cicero（英译本）",
+          "url": "https://www.gutenberg.org/ebooks/54161"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：仿效柏拉图《理想国》，却把理想城邦从云端拉回罗马历史大地",
+        "summary": "西塞罗借小西庇阿之口直言：他不打算像柏拉图那样凭空捏造一座从未存在过的虚幻城邦，而是要从罗马几代公民集体淬炼的真实宪制中提炼最佳政体典范。",
+        "location": "De Re Publica, Books I–VI（卷一至二政体与历史、卷三至四正义与习俗、卷五政治家、卷六《西庇阿之梦》）",
+        "closeReading": "全书三组两两呼应的对话构建起宏阔的罗马政治宇宙：第一日（卷一至二）由小西庇阿提出“共和国即人民之公产”的经典定义，比较君主、贵族、民主三种纯粹政体各自的腐化周期，论证唯混合政体（执政官的王权、元老院的权威、公民大会的自由彼此制衡）方能稳固持久，并以罗马史实印证它并非一人天才设计而是世代经验累积（II.2）；第二日（卷三至四）直面菲卢斯转述卡涅阿德斯的现实主义挑衅（“治国必行不义”），由莱利乌斯以普遍自然法正面反击；第三日（卷五至六）刻画护国政治家（rector rei publicae）的德性典范，并以《西庇阿之梦》呼应柏拉图《理想国》末卷的“厄尔神话”，宣告真正拯救护持城邦的公民灵魂将在银河天界享有永恒归宿。",
+        "sources": [
+          {
+            "label": "SEP · Cicero §5.1",
+            "url": "https://plato.stanford.edu/entries/cicero/"
+          },
+          {
+            "label": "SEP · Ancient Political Philosophy",
+            "url": "https://plato.stanford.edu/entries/ancient-political/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "cicero:work:de-re-publica:sec:book1-2-mixed-constitution",
+          "kind": "chapter",
+          "name": "卷一至二·“共和国即人民之公产”与罗马混合政体论",
+          "title": "《论共和国》卷一至二·“共和国即人民之公产”与罗马混合政体论",
+          "location": "De Re Publica 1.39–71（共和国定义与三种政体分析）& 2.1–69（罗马混合宪制演进）",
+          "text": "卷一开篇驳斥伊壁鸠鲁派“隐居避世”劝诫后，小西庇阿在 1.39 铸就了西方政治哲学史上引用最广的共和国定义：**“共和国乃是人民的公产（res publica res populi）；而所谓人民，绝非以任何方式乌合而成的人群，而是由法权共识（iuris consensu）与共同利益的分享（utilitatis communione）联结而成的众多人群共同体。”**其首要凝聚力并非出于人类软弱，而是出于人类天生的社会群居本性。紧接着在 1.41–69 中，他承接波利比乌斯的政体循环论，剖析单一的君主制易滑向僭主制、贵族制易堕为寡头派阀、民主制易失控为暴民统治，并据此推举第四种**混合平衡政体**（1.45, 69）——执政官体现最高行政权威、元老院承载审慎远见、人民掌握自由与监督权，三力相互牵制而臻于“公平均衡”（aequabilitas）。卷二随即借老加图的名言强调，罗马混合宪制胜过斯巴达莱库古或柏拉图理想城邦之处，正在于它不是某位立法天才一时脑中臆造，而是无数代公民在历史实践中不断磨砺而成的活体制度（2.2, 21–22）。",
+          "editorialPassage": true,
+          "reference": "https://www.thelatinlibrary.com/cicero/repub.shtml",
+          "readingNote": {
+            "title": "精读要点：从“人民即法权共识”到奥古斯丁《上帝之城》第 19 卷的颠覆性诘问",
+            "summary": "1.39 的定义暗藏一把双刃政治利剑：一旦某政权沦为暴君或寡头私产、丧失“法权共识与公益”，它不仅是一个坏共和国，而是**根本不再是共和国**（3.43–45）！",
+            "location": "De Re Publica 1.39（res publica 定义）、1.45 & 69（混合政体）、2.2（罗马集体历史智慧）、3.43–45（僭主之下无共和国）",
+            "closeReading": "精读卷一至二须抓紧两条跨越千年的思想传承链：1）**对“合法性”而非仅“有效性”的宪政标尺**：西塞罗在 3.43 顺着 1.39 的逻辑推出震撼结论——在叙拉古僭主狄奥尼修斯或雅典三十僭主治下，城邦纵有宏伟城墙与军队，却根本不存在“共和国”，因为人民的公产已被劫夺为私产；2）**奥古斯丁《上帝之城》19.21 的著名狙击**：五百年后，奥古斯丁逐字援引小西庇阿的 1.39 定义并反戈一击——既然真正正义要求把上帝应得的敬拜归给真神，那么崇拜多神偶像的异教罗马其实从未拥有真正正义，按西塞罗自己的标准罗马从来就不是共和国！奥古斯丁随即把“法权共识”改写为“理性人群因共同热爱同一对象而结合”（19.24），开启了基督教政治现实主义；而马基雅维利与孟德斯鸠后来又重新发掘西塞罗的混合宪制与权力制衡精神。",
+            "sources": [
+              {
+                "label": "SEP · Cicero §5.1",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              },
+              {
+                "label": "SEP · Republicanism",
+                "url": "https://plato.stanford.edu/entries/republicanism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cicero:work:de-re-publica:sec:book3-justice-natural-law",
+          "kind": "chapter",
+          "name": "卷三·卡涅阿德斯正义论辩与“真正法律即正确理性”",
+          "title": "《论共和国》卷三·卡涅阿德斯正义论辩与“真正法律即正确理性”",
+          "location": "De Re Publica 3.8–41（尤见 3.33 莱利乌斯自然法宣言，赖拉克坦提乌斯《神圣教义》6.8.6–9 完整保存）",
+          "text": "卷三上演了古代政治哲学最惊心动魄的正反交锋。菲卢斯首先极不情愿地扮演“恶魔辩护人”，重演新学园派大师卡涅阿德斯前 155 年出使罗马时震动元老院的著名演说：倘若正义是自然的，为何各国法律风俗千差万别？现实政治中，罗马帝国正是靠不断吞并弱邻才从蕞尔小邦跃居世界霸主，若真要恪守正义归还掠夺所得，罗马人只能退回茅草棚过赤贫生活——由此推出**“智慧（求利）与正义（守公）根本对立，无不义便无以治国”**（3.8–28）。紧接着莱利乌斯挺身驳斥，在 3.33 发出传诵两千年的西方自然法总宣言：**“真正的法律乃是与自然相一致的正确理性（vera lex recta ratio naturae congruens）；它遍及万物、恒常不变、永恒不朽。”**它以命令召人履责、以禁令止人作恶；无论是元老院决议还是公民大会投票，都无权废除或削减此法分毫；在罗马与雅典、在今日与后世，绝不会存在两种不同的自然法，而是由作为宇宙共同主宰的上帝制定并颁行的一部永恒不变之法，违背它的人无异于背叛自身人性。",
+          "editorialPassage": true,
+          "reference": "https://www.thelatinlibrary.com/cicero/repub.shtml",
+          "readingNote": {
+            "title": "精读要点：从卡涅阿德斯“海盗与亚历山大”到格劳秀斯与近代国际法",
+            "summary": "卷三虽然残缺，却因拉克坦提乌斯与奥古斯丁的珍贵摘引，完整保存了古代“强权即公理”现实主义与“普遍自然法”之间的终极对决。",
+            "location": "De Re Publica 3.24（海盗反诘亚历山大大帝）、3.33（自然法经典宣言）、3.34–37（正义战争与统治正当性）",
+            "closeReading": "细读卷三断片可把握两处极其深远的历史回响：1）**“海盗与亚历山大”的尖锐讽喻（3.24）**：被俘海盗反问亚历山大大帝“我凭一艘小船行劫叫海盗，你凭庞大舰队劫掠天下却叫统帅，我们究竟有何分别？”——奥古斯丁《上帝之城》4.4 后来直接引用这则典故说出名言“若无正义，王国岂不就是大型强盗团伙？”；2）**自然法与“正义战争”源头**：莱利乌斯不仅借 3.33 奠定了后来托马斯·阿奎那《神学大全》自然法论与格劳秀斯《战争与和平法》导论直接引证的文本母本，也在 3.34–35（连同《论义务》1.34–38）系统界定了**正义战争**（bellum iustum）原则——唯有为保卫信义与安全、且经正式宣战与索赔程序后发动的战争方属正当，这也是西方国际法理学的最早基石之一。",
+            "sources": [
+              {
+                "label": "SEP · The Natural Law Tradition in Ethics",
+                "url": "https://plato.stanford.edu/entries/natural-law-ethics/"
+              },
+              {
+                "label": "SEP · Cicero §5.1",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cicero:work:de-re-publica:sec:book6-somnium-scipionis",
+          "kind": "chapter",
+          "name": "卷六·《西庇阿之梦》：天球秩序、灵魂不朽与公民荣光",
+          "title": "《论共和国》卷六·《西庇阿之梦》：天球秩序、灵魂不朽与公民荣光",
+          "location": "De Re Publica 6.9–29（即《西庇阿之梦》Somnium Scipionis §§1–21）",
+          "text": "作为全书压轴，《西庇阿之梦》以宏伟壮丽的宇宙视野回答“忠贞的共和政治家若在人间遭遇忌妒、放逐甚至杀害，其坚守正义究竟有何归宿？”小西庇阿梦中升临银河星海，养祖父大西庇阿与生父保卢斯现身指引：俯瞰九重天球旋转奏响的**天体谐音**（6.18–19），显赫一时的罗马帝国在地球上不过是微不足道的沧海一粟，人间的虚荣声名跨越不了高加索山与恒河，更经不起岁月洪荒（6.20–25）。由此，大西庇阿揭晓宇宙终极慰藉：凡**保全、援助与壮大祖国者**，天界早为其备妥永恒安乐之所（6.13）；同时援引柏拉图《斐德罗篇》“自我运动者必不朽”论证（6.27–28），宣告驱动这具可朽躯体的真正“你”并非血肉而是神圣不朽的灵魂——唯有通过投身保卫城邦正义这一最高德性操练，灵魂方能在离身之际轻盈飞升，重返最初降临的星辰故乡。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/54161",
+          "readingNote": {
+            "title": "精读要点：从柏拉图“哲人沉思”到罗马“公民政治家的永恒不朽”",
+            "summary": "《西庇阿之梦》是整个中世纪欧洲阅读量最高的西塞罗文本之一，巧妙把柏拉图神秘主义灵魂观改造成激励共和公民献身公共事务的精神引擎。",
+            "location": "De Re Publica 6.13（爱国者永恒天国）、6.17–19（九重天球与天体音乐）、6.20–25（俯视地球破除世俗虚名）、6.26–29（灵魂自我运动不朽证明）",
+            "closeReading": "细读《西庇阿之梦》务必注意西塞罗对柏拉图《理想国》末卷“厄尔神话”的一处深刻“罗马式改写”：1）柏拉图把灵魂最高归宿留给脱离洞穴、纯粹观照理念的哲学沉思者；西塞罗却明确把最高神圣恩宠颁给**积极投身城邦公共治理、守护法律与自由的政治家**（6.13：“在尘世诸事中，最令执掌宇宙之至高神明喜悦的，莫过于依法结成的人类集会与共同体，即所谓城邦”），以此调和积极政治生活（vita activa）与超越宇宙视野之间的张力；2）由于新柏拉图主义者马克罗比乌斯（Macrobius，约公元 400 年）为《西庇阿之梦》撰写了详尽评注，该篇成为整个拉丁中世纪（从波爱修到但丁《神曲》）传递九重天球宇宙观与柏拉图灵魂不朽论的主要通道。",
+            "sources": [
+              {
+                "label": "SEP · Cicero §5.1",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              },
+              {
+                "label": "Project Gutenberg · The Republic of Cicero",
+                "url": "https://www.gutenberg.org/ebooks/54161"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "cicero:work:de-legibus",
       "title": "论法律",
-      "aliases": [],
+      "aliases": [
+        "De Legibus",
+        "法律篇"
+      ],
       "year": "约前52",
-      "maturity": "guided",
-      "description": "系统阐明高于成文法的普遍理性自然法，奠定西方自然法与法理学传统基石。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "《论共和国》的直接姊妹篇。西塞罗仿照柏拉图《法律篇》将对话设定在故乡阿尔皮努姆乡间林荫下，与胞弟昆图斯、挚友阿提库斯共论法律的哲学根基与罗马理想宪政法典：卷一追本溯源确立普适永恒的理性自然法与全人类正义共同体，卷二与卷三则分别拟定融合罗马传统精神的宗教礼法与共和官制法典。",
+      "attribution": "约前 52 年动笔、未最终定稿即因内战搁笔，生前未正式刊行；原规划疑为五卷或六卷，今仅存卷一至卷三（卷三后部残缺）",
+      "edition": "现存三卷（卷一自然法哲学、卷二宗教法、卷三官制法）；拉丁文 OCT 校本 J. G. F. Powell（2006）；英译 James E. G. Zetzel（Cambridge UP 1999/2017）",
+      "source": "https://www.thelatinlibrary.com/cicero/leg.shtml",
+      "catalog": "https://plato.stanford.edu/entries/cicero/",
+      "readingNote": {
+        "title": "全书导读：拒绝把法学降格为“琐碎诉讼条文”，将法律直接锚定在人的理性本性之上",
+        "summary": "西塞罗在卷一开篇公开批评罗马传统法学家只知钻研《十二铜表法》与屋檐滴水官司，断言法学的真正源头必须从哲学深处关于人性的理解中汲取。",
+        "location": "De Legibus, Books I–III（卷一 1.16–63 自然法根基；卷二 2.8–14 恶法非法与宗教法；卷三 3.6–11 共和官制法典）",
+        "closeReading": "全书最震撼后世的理论飞跃集中在卷一与卷二开篇：1）西塞罗打破了“正义源于成文法或实用协议”的智者/伊壁鸠鲁传统，通过一条极其工整的三段论链条——**神人共有理性 → 正确理性即法律 → 共有法律即共有正义 → 全人类与神明构成一座统一的世界城邦（1.22–23）**——为西方自然法传统奠下牢不可破的理性本体论基石；2）他进一步推出近代宪政法治的先声命题：强盗团伙的规矩或暴君经由暴力强行通过的法案（哪怕经过表决）都根本不具有法律效力（1.42, 2.11–13），并立下洛克《政府论》逐字引用的经典宪政格言：**“人民的福祉应当是最高法律”（Salus populi suprema lex esto，3.8）**。",
+        "sources": [
+          {
+            "label": "SEP · Cicero §5.2",
+            "url": "https://plato.stanford.edu/entries/cicero/"
+          },
+          {
+            "label": "SEP · The Natural Law Tradition in Ethics",
+            "url": "https://plato.stanford.edu/entries/natural-law-ethics/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "cicero:work:de-legibus:sec:book1-natural-law",
+          "kind": "chapter",
+          "name": "卷一·自然法根源于神人共享理性与普遍正义共同体",
+          "title": "《论法律》卷一·自然法根源于神人共享理性与普遍正义共同体",
+          "location": "De Legibus 1.16–63（尤见 1.18–19 法律定义、1.22–33 神人共同体与人类平等、1.42–48 驳实证法约定论）",
+          "text": "卷一开篇即明确宣告：探寻正义的本源绝不能从裁判官告示或《十二铜表法》出发，而必须直探哲学最深处与人的本性（1.17）。西塞罗随即给出影响深远的**自然法定义**（1.18）：**“法律是植入自然之中的最高理性，它命令应当做之事并禁止相反之事；当此理性在人类心灵中确立并臻于完满时，便是法律。”**由此展开层层递进的宇宙法理推演（1.22–33）：人与神明之间首要的共同纽带便是**理性**；既然理性共通，那么“正确理性”即法律亦必共通；凡共享同一法律者必共享同一法权，故全人类与神明共同构成一座统一的宇宙城邦（civitas）。西塞罗更在 1.29–30 发出超越民族疆界的**人类本性平等**强音——一切民族虽习俗各异，却无一不具备理智、语言与辨别善恶之潜能，“世间绝无任何物种与自身同类如此相似，宛如人类彼此之间的相似”。据此他在 1.42–45 痛斥“凡国家成文法皆为正义”的极端实证主义：若暴君法令或民众投票就能把抢劫、通奸、伪造遗嘱定为合法，那无异于宣称“一纸表决就能把毒药变成良药”。",
+          "editorialPassage": true,
+          "reference": "https://www.thelatinlibrary.com/cicero/leg.shtml",
+          "readingNote": {
+            "title": "精读要点：从“人类理性平等”到格劳秀斯世俗自然法与近代人权源流",
+            "summary": "卷一第 18–48 节完成了自然法从希腊宇宙物理学向罗马普遍法理学的历史性转译，成为格劳秀斯、普芬道夫与洛克反复征引的头号古典权威。",
+            "location": "De Legibus 1.18–19（最高理性即法）、1.22–23（神人法权共同体）、1.29–32（全人类本性相似）、1.39（请新学园派静默）、1.42–45（驳暴力立法）",
+            "closeReading": "细读卷一须注意两处极富张力的哲学细节：1）**1.39“请卡涅阿德斯与新学园派保持静默”**：作为一生忠实于新学园怀疑论的西塞罗，为何在此罕见地恳求新学园派别来搅局？因为他深知当讨论触及维系城邦正义与公民信任的自然法根基时，无止境的认识论怀疑会撕碎共同体凝聚力——这生动展示了西塞罗“理论审慎怀疑、实践坚定护法”的罗马政治家品格；2）**连接格劳秀斯与近代国际法**：胡果·格劳秀斯在《战争与和平法》导论 §§6–11 明确承接西塞罗此处关于人类天生倾向社会协作与共享理性的论证，把原本植根于斯多葛神圣理性的自然法进一步推进为跨越宗教教派分裂的普遍国际法基石。",
+            "sources": [
+              {
+                "label": "SEP · Cicero §5.2",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              },
+              {
+                "label": "SEP · The Natural Law Tradition in Ethics",
+                "url": "https://plato.stanford.edu/entries/natural-law-ethics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cicero:work:de-legibus:sec:book2-3-roman-constitution",
+          "kind": "chapter",
+          "name": "卷二至三·“恶法非法”原则、宗教礼法与共和官制蓝图",
+          "title": "《论法律》卷二至三·“恶法非法”原则、宗教礼法与共和官制蓝图",
+          "location": "De Legibus 2.8–14（恶法非法与“双重祖国” 2.5）、2.19–22（宗教法典）& 3.6–11, 19–39（共和官制、Salus populi 与护民官之辩）",
+          "text": "卷二开篇（2.5）先以深情的“**双重祖国**”说（自然出生的乡土祖国阿尔皮努姆与依法享有公民权的政治祖国罗马）点明古典公民认同的普遍性，随即在 2.8–14 给出最斩钉截铁的**“恶法非法”**论断：正如江湖郎中开出的致命毒方绝不配称为医学处方，民众或独裁者制定的邪恶有害法令根本不是法律（例如前 58 年克洛狄乌斯强行流放西塞罗的针对性法令），因为法律本应是“正义与非正义的准绳”，其效力源于永恒理性而非一时强力。随后卷二拟定以“心灵纯洁胜于奢华祭品”为核心的公共宗教礼法（2.19–24），卷三则系统勾勒理想共和官制（3.6–11）：强调**“官吏乃是会说话的法律，法律乃是沉默的官吏”**（3.2），规定任期有限、同僚制衡、依法问责，并在 3.8 颁布流芳百世的执政最高戒律：**“人民的福祉应当是最高法律”（Salus populi suprema lex esto）**；后半部更就颇具争议的**平民护民官制**与**秘密投票法**展开兄弟交锋，西塞罗辩称设立护民官看似削弱元老院权威，实则通过给平民合法发声渠道而避免了更为惨烈的暴力动乱（3.23–25）。",
+          "editorialPassage": true,
+          "reference": "https://www.thelatinlibrary.com/cicero/leg.shtml",
+          "readingNote": {
+            "title": "精读要点：“人民福祉即最高法”与护民官制衡——西塞罗对近代宪政与洛克的直接馈赠",
+            "summary": "卷二至三不是枯燥的古罗马条文摘录，而是把卷一抽象自然法具体化为分权官制、司法问责与危机安全阀的古典宪政设计图。",
+            "location": "De Legibus 2.5（双重祖国）、2.11–13（毒药类比驳恶法）、3.2（官吏即活法律）、3.8（Salus populi suprema lex esto）、3.23–25（为护民官制辩护）",
+            "closeReading": "精读卷二至三可清晰辨识三项极具现代穿透力的制度洞见：1）**洛克《政府论》对 3.8 的直接援引**：约翰·洛克在《政府论（下篇）》§158 逐字引述西塞罗“Salus populi suprema lex”作为检验行政特权与立法信托的终极标尺——任何政府权力皆非统治者私产，唯以公共福祉为界限；2）**“禁止针对特定个人立法”（privata / privilegia，3.11, 44）**：西塞罗结合自身被政敌克洛狄乌斯借追溯性法案流放的惨痛经历，在法典中明确禁绝针对单个公民量身定做的惩罚性立法，这正是现代法治原则“法律一般性”与美国宪法禁止剥夺公权法案（Bill of Attainder）的古典先声；3）**护民官作为社会减压阀（3.23–25）**：面对弟弟昆图斯痛批护民官煽动民粹，西塞罗冷静反驳——没有合法领袖引导的民众怒火远比受制于十人同僚否决权的护民官更危险，这一现实主义制度眼光后来也深深启发了马基雅维利《李维史论》卷一对罗马护民官制的赞颂。",
+            "sources": [
+              {
+                "label": "SEP · Cicero §5.2",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              },
+              {
+                "label": "IEP · Cicero",
+                "url": "https://iep.utm.edu/cicero-roman-philosopher/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "cicero:work:de-finibus",
       "title": "论善恶之极",
-      "aliases": [],
+      "aliases": [
+        "De Finibus Bonorum et Malorum",
+        "论至善与至恶"
+      ],
       "year": "前45",
-      "maturity": "guided",
-      "description": "以对话体系统比较并评析伊壁鸠鲁派、斯多葛派与柏拉图—亚里士多德传统关于最高善的争论。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "西方古代伦理学史最具系统性的比较对话巨著。西塞罗以五卷三组对话并置希腊化三大伦理劲旅——伊壁鸠鲁派（卷一至二）、斯多葛派（卷三至四）与安提奥库斯重构的旧学园—逍遥派（卷五）——围绕“什么是人生的终极之善（finis / telos）？”展开势均力敌的正面交锋，既是极佳的拉丁哲学杰作，更是现代研究伊壁鸠鲁与斯多葛伦理（尤其是亲和论 oikeiōsis）不可替代的一手文献宝库。",
+      "attribution": "前 45 年夏天撰成，献予马库斯·尤尼乌斯·布鲁图斯；全书五卷分设三处别墅场景与三组历史人物对话",
+      "edition": "五卷（卷一至二库迈别墅、卷三至四图斯库卢姆图书馆、卷五雅典学园）；拉丁文 OCT 校本 L. D. Reynolds（1998）；英译 Raphael Woolf（Cambridge UP 2001）& H. Rackham（Loeb 1914）",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Finibus/home.html",
+      "catalog": "https://plato.stanford.edu/entries/cicero/",
+      "additionalSources": [
+        {
+          "label": "The Latin Library · De Finibus 拉丁原文",
+          "url": "https://www.thelatinlibrary.com/cicero/fin.shtml"
+        },
+        {
+          "label": "Project Gutenberg · Academic Questions, De Finibus & Tusculan Disputations",
+          "url": "https://www.gutenberg.org/ebooks/29247"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：一部结构宛如交响乐的古代伦理学“三方擂台赛”",
+        "summary": "每组对话均严格遵循新学园派先“全力替对手立论”、再“逐条拆解其内在裂缝”的双面辩论结构，令读者一眼看透快乐、纯德性与综合完满三种人生观的优劣得失。",
+        "location": "De Finibus Bonorum et Malorum, Books I–V（1.1–5.96；Woolf 2001: 3–149）",
+        "closeReading": "全书结构高度工整且深具历史讽喻感：1）**第一回合（卷一至二）**：托尔夸图斯精辟阐发伊壁鸠鲁“无痛即至乐”的静态快乐论，西塞罗在卷二直击要害——用同一词“快乐”混同感官快感与无痛状态纯属文字戏法，且把德性降为换取快乐的工具根本无力解释人类为何甘愿为正义牺牲；2）**第二回合（卷三至四）**：小加图在图斯库卢姆满室藏书间系统呈现斯多葛**亲和论（oikeiōsis）**与“唯德是善、其余皆无所谓物”的严峻体系，西塞罗在卷四反问——既然你们又悄悄把健康、富足称作“受偏爱的无所谓物”，那与亚里士多德派把它们叫作“次要善”究竟除了发明新术语外有何实质差别？3）**第三回合（卷五）**：皮索在雅典学园林荫下代表安提奥库斯折衷提出“身心整全完善”说（德性虽占压倒首位，但彻底圆满的幸福仍需基本身体与外在条件），西塞罗则在末尾温和质疑：若外在苦难真属“恶”，那贤哲落入酷刑时岂非无法单凭德性保持幸福？全书在悬而未决的开放思辨中落幕，尽显新学园派风骨。",
+        "sources": [
+          {
+            "label": "SEP · Cicero §4.1",
+            "url": "https://plato.stanford.edu/entries/cicero/"
+          },
+          {
+            "label": "LacusCurtius · De Finibus",
+            "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Finibus/home.html"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "cicero:work:de-finibus:sec:book1-2-epicureanism",
+          "kind": "chapter",
+          "name": "卷一至二·托尔夸图斯陈述伊壁鸠鲁快乐论与西塞罗反驳",
+          "title": "《论善恶之极》卷一至二·托尔夸图斯陈述伊壁鸠鲁快乐论与西塞罗反驳",
+          "location": "De Finibus 1.1–72（托尔夸图斯辩护）& 2.1–119（西塞罗逐条驳难）",
+          "text": "卷一开篇西塞罗先慷慨反击“拉丁文贫乏不适于哲学写作”的偏见（1.1–10），随即请伊壁鸠鲁派托尔夸图斯在库迈别墅展开精彩辩护：依“摇篮论证”，一切生灵初生便本能追逐快乐、逃避痛苦，故**快乐乃最高善**（1.29–30）；但真正明智的快乐绝非纵欲享乐，而是“身体无痛（aponia）与灵魂无扰（ataraxia）”的**静态快乐**（1.37–41），节制、勇敢、正义与友爱之所以值得珍视，正是因为唯有德性才能消除恐惧焦虑、确保长久安宁（1.42–70）。卷二西塞罗发起凌厉反攻：第一，他在 2.6–19 戳破伊壁鸠鲁偷换概念——世人所谓“快乐”本指愉悦的感官活动（动态快乐），而“没有痛苦”只是中性的无痛状态，强行把二者混为一谈恰暴露体系自相矛盾；第二，若美德仅仅是换取私己快乐的工具，那么倘若某人在绝对无人知晓的密室里能靠背信弃义牟取巨利，伊壁鸠鲁派便拿不出任何内在理由劝阻他作恶（2.52–59），也完全无法解释托尔夸图斯自己的先祖为何宁可牺牲生命也要守护罗马公共荣誉（2.60–73）。",
+          "editorialPassage": true,
+          "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Finibus/home.html",
+          "readingNote": {
+            "title": "精读要点：静态快乐 vs 动态快乐、以及“德性只是快乐婢女”的伦理软肋",
+            "summary": "卷一至二不仅是现存最完整清晰的拉丁文伊壁鸠鲁伦理学文献，也精准命中了功利—享乐主义迄今最难回避的两大核心诘难。",
+            "location": "De Finibus 1.29–42（摇篮论证与静态快乐）、1.55–70（四药方与友爱）；2.6–19（批判两类快乐混同）、2.52–69（密室作恶与高尚荣誉）",
+            "closeReading": "精读卷一至二可重点体会西塞罗对伊壁鸠鲁的两处经典定位：1）**对“工具性德性”的致命追问（2.69）**：西塞罗借画师克律安忒斯的名画讽刺道——伊壁鸠鲁派让“高尚德性”像谦卑侍女一样团团围着端坐王座的“快乐女王”听候差遣，这彻底颠倒了人类道德体验的真相；真正吸引人类仰慕的并非精明算计后的舒适，而是不计个人得失的荣誉与高尚本身（honestum）；2）**公允保存对手精华**：尽管西塞罗在立场上猛烈批评伊壁鸠鲁远离政治的“隐居”态度，他在卷一借托尔夸图斯之口却把伊壁鸠鲁区分自然必要欲望与虚妄欲望、以及用友爱消解孤独恐惧的精义陈述得条分缕析、充满说服力——正因如此，近代从伽桑狄、托马斯·莫尔到托马斯·杰斐逊重估伊壁鸠鲁伦理时，《论善恶之极》卷一始终是必读文本。",
+            "sources": [
+              {
+                "label": "SEP · Epicurus §5",
+                "url": "https://plato.stanford.edu/entries/epicurus/"
+              },
+              {
+                "label": "SEP · Cicero §4.1",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cicero:work:de-finibus:sec:book3-4-stoicism",
+          "kind": "chapter",
+          "name": "卷三至四·小加图阐发斯多葛亲和论（oikeiōsis）与唯德是善之辩",
+          "title": "《论善恶之极》卷三至四·小加图阐发斯多葛亲和论（oikeiōsis）与唯德是善之辩",
+          "location": "De Finibus 3.1–76（小加图系统阐述斯多葛伦理）& 4.1–80（西塞罗批判斯多葛悖论）",
+          "text": "卷三堪称西方思想史保存最完整的斯多葛伦理学经典专论。西塞罗巧遇共和烈士小加图在图斯库卢姆图书馆手不释卷，遂请他系统阐述芝诺与克律西波斯的严密学说。小加图首先抛出**亲和论**（oikeiōsis / conciliatio，3.16–22）正面反驳伊壁鸠鲁的“摇篮论证”：婴儿初生时首要本能绝非追求快乐，而是对**自身存续与自然构造的自我亲和与保全**；随着理性成长，人逐渐领悟到“顺应自然、依理性内在融贯（homologia）而行”本身远比最初那些自然选择对象（如健康、食物）更为高贵，由此实现价值飞跃——**唯有德性（高尚 honestum）是唯一的善，唯有恶行是唯一的恶**，而生死、健康、财富全属既非善亦非恶的**“无所谓物”**（adiaphora），只是其中合乎自然者属于“受偏爱的”（proēgmena，3.50–54）；更在 3.62–68 把自我亲和向外扩展为父母爱子乃至对全人类的**社会亲和与世界公民正义**。卷四西塞罗则以敏锐的辨析力直指斯多葛体系的内在裂缝：你们一边声称健康、感官与生命根本不是“善”，一边又靠它们出发确立“合乎自然的起点”并把它们捧为“受偏爱者”——这岂不等于先把人脚下的阶梯抽掉、再悄悄换个生僻词偷运回来？归根结底，斯多葛派只不过是用更夸张奇特的术语重说了亚里士多德与旧学园派的老道理（4.19–23, 56–60）。",
+          "editorialPassage": true,
+          "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Finibus/home.html",
+          "readingNote": {
+            "title": "精读要点：斯多葛“亲和论”（oikeiōsis）如何打通自我保全与全人类正义？",
+            "summary": "卷三第 16–22 与 62–68 节是研究古代斯多葛伦理学的“罗塞塔石碑”，揭示了理性如何把生物本能升华为普世道德法则。",
+            "location": "De Finibus 3.16–22（个体亲和与理性飞跃）、3.50–58（受偏爱与受排斥的无所谓物）、3.62–68（社会亲和与世界城邦）；4.56–61（西塞罗批斯多葛偷换术语）",
+            "closeReading": "细读卷三至四可洞察西方伦理学史上两场历久弥新的大争论：1）**从自我保存跃向无条件义务（3.20–21）**：小加图打了个精妙比喻——人因朋友引荐结识了一位品格高尚的贵人，此后珍爱这位新友远远超过当初作介绍的朋友；同样，自然本能最初虽引导我们寻求健康食物，但一旦理性觉醒，理性本身的秩序与高尚便反客为主成为唯一绝对之善（此说后来直接启迪亚当·斯密《道德情操论》与康德对自然倾向和绝对道德法则的区分）；2）**“善”与“受偏爱者”究竟是本质差异还是文字游戏？（卷四）**：西塞罗借波利克莱图斯“两种尺子”的批评迫使后世反复追问——斯多葛派坚持美德与外在福祉属于不可通约的两种价值尺度（正如烛光在太阳下微不足道，3.45），究竟是捍卫了道德尊严的绝对纯净，还是脱离了人类作为有血有肉身心统一体的真实处境？",
+            "sources": [
+              {
+                "label": "SEP · Stoicism §5",
+                "url": "https://plato.stanford.edu/entries/stoicism/"
+              },
+              {
+                "label": "SEP · Cicero §4.1",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cicero:work:de-finibus:sec:book5-old-academy",
+          "kind": "chapter",
+          "name": "卷五·皮索转述安提奥库斯旧学园—逍遥派的“本性完满”综合",
+          "title": "《论善恶之极》卷五·皮索转述安提奥库斯旧学园—逍遥派的“本性完满”综合",
+          "location": "De Finibus 5.1–96（皮索在雅典学园的长篇阐述 5.9–74 与西塞罗的最终质询 5.75–96）",
+          "text": "卷五把舞台移至暮色苍茫的雅典柏拉图学园故址，由皮索系统阐发西塞罗早年恩师**阿斯卡隆的安提奥库斯**（Antiochus of Ascalon）融汇柏拉图旧学园与亚里士多德逍遥学派而成的“折衷综合论”。皮索指出，任何伦理体系若要免于斯多葛派那样否认肉体存在的偏狭，就必须如实承认**人是灵魂与身体的整全结合体**（5.34–37）：人类最高善在于“依照完满本性生活”，既以灵魂诸德（理智求知与公民实践德性）居于无可争辩的主导核心，也诚实承认健康、体格完好、无痛与基本外在条件属于虽居次位却真实存在的“身体之善”。尤为精妙的是，安提奥库斯在 5.71 & 81 试图兼得斯多葛的崇高与亚里士多德的通达，区分了**“幸福的生活”（vita beata）**与**“最幸福的生活”（vita beatissima）**：单凭德性已足以令贤哲即便身处困厄仍享有“幸福的生活”，而增添身体与外在诸善则使之成为“最幸福的生活”。面对这一煞费苦心的调和，西塞罗在全书压轴（5.77–86）露出新学园派犀利本色：只要你承认病痛、失明与贫穷是真正的“恶”，那么当这些“恶”堆积到酷刑程度时，怎能一面说贤哲正身陷重恶、一面又硬说他依然幸福？反倒是芝诺“唯德是善”虽苛刻却逻辑一贯！",
+          "editorialPassage": true,
+          "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Finibus/home.html",
+          "readingNote": {
+            "title": "精读要点：美德本身足以带来幸福吗？——卷五留下的开放式古典终极拷问",
+            "summary": "卷五把古代伦理学最核心的张力（德性自足性 vs 人的脆弱肉身处境）推向白热化，展现出西塞罗绝非人云亦云的“折衷抄录者”，而是极具逻辑穿透力的哲学裁判。",
+            "location": "De Finibus 5.34–40（身心整全本性）、5.55–65（人类天生求知与社会爱）、5.71 & 81（幸福 vs 最幸福之分）、5.77–95（西塞罗的逻辑反诘）",
+            "closeReading": "精读卷五时可从两处细节品出西塞罗的哲学匠心：1）**对人类“天生爱智”与“社会之爱”的动人刻画（5.48–66）**：皮索援引荷马《奥德赛》塞壬的歌声指出，真正诱惑奥德修斯的并非悦耳旋律，而是塞壬许诺赋予他**无所不知的求知欲**（5.49）——人类即便在孩提时代不求任何外在报酬也会为发现新事物而欣喜，正如人在社会中也天然怀有由家而邦、直至全人类共同体（caritas generis humani，5.65）的仁爱；2）**“幸福 vs 最幸福”的张力与开放收尾**：安提奥库斯试图挽救亚里士多德《尼各马可伦理学》卷一（1100b–1101a 普里阿摩斯厄运）留下的“德性是否足以保幸福”难题，西塞罗虽同情其对人性的全面体认，却毫不手软地揭穿其内在逻辑裂痕（而在紧接着撰写的《图斯库卢姆谈话录》卷五中，西塞罗面对爱女亡故与共和覆灭的个人剧痛，干脆转向以全副激情为“德性单独足以致幸福”作辩护），让读者在理性严谨与生命安顿之间亲身体验哲学的重量。",
+            "sources": [
+              {
+                "label": "SEP · Cicero §4.1",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              },
+              {
+                "label": "IEP · Cicero",
+                "url": "https://iep.utm.edu/cicero-roman-philosopher/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "cicero:work:de-officiis",
       "title": "论义务",
-      "aliases": [],
+      "aliases": [
+        "De Officiis",
+        "论职责"
+      ],
       "year": "前44",
+      "maturity": "deep",
+      "description": "西塞罗生平最后一部哲学杰作，以致正在雅典求学的儿子马库斯的公开长信写于凯撒遇刺后的政治风暴之中。全书卷一至二承接中期斯多葛大师帕奈提乌（Panaetius）阐发四枢德构成的“高尚”（honestum）与赢得人心的“有益”（utile），卷三则独立迎击帕奈提乌未竟之题——深入解剖“高尚与有益似乎冲突”的道德困境，成为自教会教父安布罗斯、文艺复兴人文主义到休谟与康德长达两千年欧洲公共伦理的第一教科书，亦是马基雅维利《君主论》最直接的颠覆靶心。",
+      "attribution": "前 44 年 10–11 月仓促写就于流离奔波之中，献予儿子马库斯；卷一至二依循帕奈提乌《论适当行为》（已佚）但自由改写并融入罗马政治实例，卷三完全由西塞罗独立创撰",
+      "edition": "三卷（卷一 1.1–161 论高尚、卷二 2.1–90 论有益、卷三 3.1–121 论二者冲突）；拉丁文 OCT 校本 M. Winterbottom（1994）；权威英译 M. T. Griffin & E. M. Atkins（Cambridge UP 1991）& Walter Miller（Loeb 1913）",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/home.html",
+      "catalog": "https://plato.stanford.edu/entries/cicero/",
+      "additionalSources": [
+        {
+          "label": "The Latin Library · De Officiis 拉丁原文",
+          "url": "https://www.thelatinlibrary.com/cicero/off.shtml"
+        },
+        {
+          "label": "Project Gutenberg · De Officiis（Miller 英译全文）",
+          "url": "https://www.gutenberg.org/ebooks/47001"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：不是写给完美圣贤的空谈，而是写给动荡乱世公民的“中阶适当行为（officium）”指南",
+        "summary": "理解《论义务》必须读懂它背后惊心动魄的政治底色：书中的每一句斥责暴君、谴责毁约、歌颂诚信，都剑指刚遇刺的凯撒与正夺权肆虐的安东尼。",
+        "location": "De Officiis, Books I–III（1.1–3.121；Griffin & Atkins 1991: 1–147）",
+        "closeReading": "全书构架简明而极富实践爆发力：西塞罗开宗明义（1.8, 3.14）表明本书讨论的不是斯多葛派唯有罕见圣哲才能做到的“完美行为（katorthōma）”，而是凡受过教育、立志服务城邦的普通公民皆可践行的**“适当义务”（kathekon / officium）**。全书三卷环环相扣：卷一从人类理性与社会本性导出**四枢德**（求知智慧、社会正义与仁惠、刚毅大度、得体节制，并首创著名的“四重人格面具”persona 理论，1.107–115），在 1.41 留下鄙弃“狮暴狐狡”的千古名言；卷二扭转世俗权谋观，雄辩指出统治者真正的“有益”在于赢得公民爱戴与信任，靠恐怖统治者终必自焚（2.23–29）；卷三则以“商粮隐情”、“古格斯戒指”、战俘雷古卢斯宁死守信回返迦太基以及“诛杀暴君乃最崇高义举”（3.19, 32）等惊人案例，强力论证**一切违背高尚的所谓利益皆属自毁幻觉**。",
+        "sources": [
+          {
+            "label": "SEP · Cicero §4.2",
+            "url": "https://plato.stanford.edu/entries/cicero/"
+          },
+          {
+            "label": "LacusCurtius · De Officiis",
+            "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/home.html"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "cicero:work:de-officiis:sec:book1-honestum-virtues",
+          "kind": "chapter",
+          "name": "卷一·四枢德体系、诚信基石与斥“狮暴狐狡”（1.41）",
+          "title": "《论义务》卷一·四枢德体系、诚信基石与斥“狮暴狐狡”（1.41）",
+          "location": "De Officiis 1.11–45（四枢德与正义）、1.41（狮暴与狐狡）、1.107–121（四重人格角色论）",
+          "text": "卷一将全部高尚德性（honestum）归结为源于人类理性本性的**四大源泉（四枢德）**：辨明真理的**智慧**、维系人类共同体的**正义与仁惠**（被西塞罗尊为最光辉的“诸德之王”，1.20）、临危不屈的**刚毅大度**，以及合宜有度的**节制得体（decorum）**。在剖析正义的两条基本戒律——“既不主动侵害他人，又须制止不公侵害、共保公私财产”（1.20–23）——时，西塞罗确立了整个社会秩序的头号基石：**诚信（fides）即“言出必行、信守约定”**（1.23），即便对敌交战亦须恪守战法与誓言（1.34–40）。紧接着在 1.41，他发出震动文艺复兴政治思想史的著名警句：**“施加不义的方式唯有两途——暴力（vis）或欺诈（fraus）；欺诈犹如狐狸（vulpecula），暴力犹如狮子（leo）；二者皆与人之本性最为格格不入，而欺诈尤堪深恶痛绝。”**随后在 1.107–121 中，他又借帕奈提乌开创性地提出**“四重人格面具（personae）”**理论：人的具体道德义务须同时兼顾①全人类共有的理性人格、②个人独特的天性禀赋、③时代与际遇赋予的处境，以及④个人自由择定的职业生涯。",
+          "editorialPassage": true,
+          "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/home.html",
+          "readingNote": {
+            "title": "精读要点：从 1.41 “狮暴狐狡”到马基雅维利《君主论》第 18 章的正面颠覆",
+            "summary": "马基雅维利在《君主论》第 18 章教导新君主必须“兼效狐狸与狮子”，正是对着西塞罗《论义务》1.41 逐词唱出的一曲震碎古典伦理的惊天反调！",
+            "location": "De Officiis 1.20–23（正义双律与诚信）、1.34–40（战争法与对敌守信）、1.41（狮暴与狐狡）、1.107–115（四重 persona 理论）",
+            "closeReading": "精读卷一须把握两处影响现代伦理与政治的里程碑坐标：1）**马基雅维利对 1.41 的精准翻转**：西塞罗斥责狮子暴力与狐狸欺诈“最不配为人”，坚信唯有人性化的法律与诚信方能维系共和国；一千五百年后，马基雅维利在《君主论》第 18 章一针见血地反击：既然单靠法律（人的方式）在险恶世局中常不足以自保，君主就必须熟练运用野兽的方式——既做雄狮吓退豺狼，又做狐狸识破陷阱！这一直接文本交锋清晰划出了“古典公民德性政治”与“近代现实主义权术政治”的分水岭；2）**“四重人格”对个性伦理的解放（1.107–115）**：不同于刻板统一的道德模子，西塞罗强调连小加图在内战败局中自杀合乎其刚烈天性，而其他人却不必盲目效仿（1.112）——人必须在守住普遍人性尊严的前提下活出契合自身独特天性的得体之美，这为后世个体道德责任与职业伦理开辟了宽广空间。",
+            "sources": [
+              {
+                "label": "SEP · Cicero §4.2",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              },
+              {
+                "label": "SEP · Niccolò Machiavelli §2",
+                "url": "https://plato.stanford.edu/entries/machiavelli/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cicero:work:de-officiis:sec:book2-utile-glory",
+          "kind": "chapter",
+          "name": "卷二·真有益（utile）在于赢得爱戴与信任而非制造恐惧",
+          "title": "《论义务》卷二·真有益（utile）在于赢得爱戴与信任而非制造恐惧",
+          "location": "De Officiis 2.11–38（社会协作、爱戴胜于恐惧 2.23–29、真荣耀源于正义）& 2.73–85（保护私产与反激进免债）",
+          "text": "卷二直面人类对现实功利（utile）的关切：人世间一切最大福祉与最大灾祸皆不是来自天灾猛兽，而是来自**人与人彼此之间的协助或倾轧**（2.12–19）；因此，获取持久利益的最高法门便是赢得同胞发自内心的合作与支持。接着在 2.23–29 中，西塞罗以凯撒刚被刺杀的鲜血为前车之鉴，发出振聋发聩的政治忠告：**“维系权力最可靠的手段莫过于受人爱戴（diligi），而最拙劣的手段莫过于令人畏惧（metui）。”**因为“凡令人畏惧者，人皆恨之；凡为人所恨者，人皆欲其速亡”——暴君哪怕拥兵百万、遍布耳目，却终日生活在被刺杀的梦魇中，最终无一不身败名裂（2.23–26）。只有凭借公认的正义、审慎与诚实赢得公民信任与**真正荣耀**（2.31–43），才能享有稳固长久的威望。而在卷二后半（2.73–85），西塞罗又提出影响深远的私有财产保护论：人们设立国家与城邦的首要目的之一便是守护各自财产安全，故执政者须严防滥征重税、强行平均田产与任意废除债务等讨好民粹的毁约恶政。",
+          "editorialPassage": true,
+          "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/home.html",
+          "readingNote": {
+            "title": "精读要点：“受人爱戴胜于令人畏惧”与保护私产——再度与马基雅维利、洛克正面交汇",
+            "summary": "卷二 2.23–29 恰恰是马基雅维利《君主论》第 17 章著名命题“若爱戴与畏惧不能兼得，令民畏惧远比受民爱戴安全”的另一个直接反击标靶！",
+            "location": "De Officiis 2.23–29（爱戴 vs 恐惧与暴君覆灭）、2.31–43（信任与真荣耀）、2.73 & 78–84（城邦护产职责与反对废债均田）",
+            "closeReading": "细读卷二可发现两处塑造近代政治哲学的重磅文本锚点：1）**马基雅维利《君主论》第 17 章的镜像反驳**：西塞罗在 2.23–24 援引诗人恩尼乌斯名句“人所畏者，人必恨之”，断言恐怖统治必招灭顶之灾（并隐指刚刚遇刺的凯撒）；马基雅维利针锋相对地指出，民众的爱戴全系于民众喜怒无常的意愿、唯有利害相关时才忠心，而畏惧却系于君主牢牢握在手中的惩罚恐惧——只要君主懂得“令人畏惧而不致招人憎恨”（尤其不染指臣民财产与妻女），畏惧反而更可靠！2）**古典护产宪政的强音（2.73, 78）**：西塞罗明确反对罗马平民党人屡屡动用的废除债务与重新分配土地法案，称其动摇“人与人之间信用（fides）与契约安全”，直接瓦解共和国存立的根基——这种把财产权契约安全与法治正义紧密绑定的立场，后来经洛克与苏格兰启蒙（大卫·休谟在 1739 年致哈奇森信中直言“我愿从西塞罗《论义务》而非《人的全部责任》汲取我的德性清单”）深刻融入了近代自由宪政传统。",
+            "sources": [
+              {
+                "label": "SEP · Cicero §4.2",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              },
+              {
+                "label": "SEP · Niccolò Machiavelli §2",
+                "url": "https://plato.stanford.edu/entries/machiavelli/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cicero:work:de-officiis:sec:book3-honestum-vs-utile",
+          "kind": "chapter",
+          "name": "卷三·道义与功利的虚假冲突、雷古卢斯守信与暴君可诛论",
+          "title": "《论义务》卷三·道义与功利的虚假冲突、雷古卢斯守信与暴君可诛论",
+          "location": "De Officiis 3.11–39（总原则、暴君可诛 3.19 & 32、古格斯戒指 3.38）、3.50–67（罗德岛粮商辩）、3.99–115（雷古卢斯守信赴死）",
+          "text": "由于帕奈提乌生前未及动笔写完“当高尚与有益冲突时何去何从”，西塞罗在卷三独立扛起这一最具现实考验的难题，一举确立总则（3.11, 21–28）：**真正的高尚（honestum）与真正的有益（utile）绝无可能发生实质冲突**；凡以损人利己方式掠夺他人的行为，表面看似获利，实则从内部瓦解人类共同体的自然秩序——正如身体某器官若吸干邻近器官鲜血以自肥，终将导致整具身躯与自身一同毁灭（3.22）。沿着这一总则，他展开一系列传颂千古的道德决疑案例：其一，**暴君可诛论**（3.19, 32）——暴君已彻底斩断与人类社会的共同纽带，犹如危害机体的坏疽肢体，将其切除不仅不违正义，反属最高尚的公共义举（直指刺杀凯撒）；其二，借**古格斯隐身戒指**（3.38）与**罗德岛饥荒粮商隐瞒后续粮船到港之辩**（3.50–57），力斥“只要不撒谎就可以隐瞒关键真相牟暴利”的市侩诡辩；其三，压轴颂扬第一次布匿战争战俘**雷古卢斯**（3.99–115）——明知发誓必返迦太基等待自己的是酷刑死难，仍劝罗马元老院拒绝不利于国的换俘条款并履约返敌受刑，以生命证明违背誓言的苟活绝非“有益”。",
+          "editorialPassage": true,
+          "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/home.html",
+          "readingNote": {
+            "title": "精读要点：罗德岛粮商信息不对称之辩与“坏疽肢体”暴君论的双重回响",
+            "summary": "卷三展示了古代伦理决疑学（casuistry）的最高水准：从商业交易诚实披露义务到反抗僭政的终极正当性，每一案例都在迫使读者直面“原则 vs 生存算计”的极限考题。",
+            "location": "De Officiis 3.19 & 32（暴君如坏疽肢体）、3.21–28（有机体原则）、3.50–57（巴比伦第欧根尼 vs 安提帕特粮商之辩）、3.99–115（雷古卢斯誓言）",
+            "closeReading": "精读卷三可提炼两处跨时代经典交锋：1）**商业伦理的古典先河（3.50–57）**：罗德岛闹饥荒，一位亚历山大里亚粮商率先运粮抵达，明知身后还有大批粮船正驶来却可借瞒报卖出高价——斯多葛派学者巴比伦的第欧根尼认为“不违反民法且未撒谎便无须自报底牌”，其弟子安提帕特（及西塞罗本人）则严词反驳：既然全人类共享利益共同体，刻意利用他人无知牟取暴利就是违背自然法的隐蔽欺诈！这场交锋在近代商法、格劳秀斯《战争与和平法》与契约诚实信用原则中反复被征引；2）**“高尚即有益”的终极检验（雷古卢斯）与近代转向**：面对雷古卢斯的悲壮抉择，康德后来敏锐指出，西塞罗仍试图在某种崇高意义上说服人“守信也是对你最有益的”，而康德本人在回应加尔韦 1783 年《论义务》德译注本时撰写《道德形而上学奠基》，干脆彻底斩断义务与任何“有益/幸福”算计的纠缠，将道德律确立为纯粹无条件的定言命令。",
+            "sources": [
+              {
+                "label": "SEP · Cicero §4.2",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              },
+              {
+                "label": "IEP · Cicero",
+                "url": "https://iep.utm.edu/cicero-roman-philosopher/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cicero:work:academica",
+      "title": "学园派论争录",
+      "aliases": [
+        "Academica",
+        "学术问题"
+      ],
+      "year": "前45",
       "maturity": "guided",
-      "description": "西塞罗临终致子之作，探讨公民四枢德、诚信与公共责任，成为中世纪与近代欧洲最具影响力的伦理政治读本之一。",
-      "readingNote": null,
+      "description": "西塞罗认识论的核心代表作，详尽记录斯多葛派与新学园派（阿尔凯西劳、卡涅阿德斯、菲洛）围绕“是否存在绝对不可错的把握性印象（katalēptikē phantasia）”的经典攻防，并系统阐明西塞罗终身信奉的温和学园怀疑论：悬搁独断确信，依审慎权衡后的“盖然之理”（probabile）自由判断与行动。",
+      "attribution": "前 45 年两易其稿：初版两卷今存卷二《卢库卢斯》（Academica Priora / Lucullus），修订版四卷今仅存卷一残篇（Academica Posteriora / Varro）",
+      "edition": "标准拉丁本 Plasberg（Teubner）；权威英译 Charles Brittain（Cicero: On Academic Scepticism, Hackett 2006）",
+      "source": "https://www.thelatinlibrary.com/cicero/acad.shtml",
+      "catalog": "https://plato.stanford.edu/entries/cicero/",
+      "readingNote": {
+        "title": "导读提示：为什么学园怀疑论既不同于皮浪主义，又成了文艺复兴人文主义的理性盾牌？",
+        "summary": "《学园派论争录》以生动论辩表明，拒绝斯多葛独断确定性并不意味着瘫痪无为，反而保护了独立思考不被学派教条奴役的智识自由。",
+        "location": "Academica Priora (Lucullus) §§19–39, 64–111（把握性印象之争与 probabile 准则）",
+        "closeReading": "不同于塞克斯都皮浪主义连“盖然性”也一并悬搁，西塞罗在《卢库卢斯》§§99–105 阐发的卡涅阿德斯—菲洛路线允许智者依据清晰且未经反驳的“可信/盖然表象”（probabile / veri simile）作出审慎判断与公共抉择，同时随时准备在更强证据面前修正观点——这一谦逊审慎的认识论深刻启发了伊拉斯谟在《论自由意志》开篇对抗路德教条独断的学园怀疑论姿态，以及奥古斯丁早期对话《反学园派》的正面回应。",
+        "sources": [
+          {
+            "label": "SEP · Cicero §3",
+            "url": "https://plato.stanford.edu/entries/cicero/"
+          },
+          {
+            "label": "The Latin Library · Academica",
+            "url": "https://www.thelatinlibrary.com/cicero/acad.shtml"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "cicero:work:tusculan-disputations",
+      "title": "图斯库卢姆谈话录",
+      "aliases": [
+        "Tusculanae Disputationes",
+        "图斯库卢姆辩论集"
+      ],
+      "year": "前45",
+      "maturity": "guided",
+      "description": "爱女图莉娅早逝且共和国覆灭后，西塞罗在图斯库卢姆庄园写就的五卷灵魂疗愈哲学杰作。全书按五日谈话逐一迎击人类最深切的五重生存恐惧与困苦——轻视死亡、忍受肉体痛楚、缓解悲恸、平息其余激情，并最终高呼“美德本身足以保障幸福生活”。",
+      "attribution": "前 45 年夏秋撰于图斯库卢姆，献予布鲁图斯；全书五卷，采用师徒命题诘难体（schola）",
+      "edition": "五卷；拉丁文校本 M. Pohlenz（Teubner）；权威英译 Margaret Graver（Cicero on the Emotions, 卷三至四）& J. E. King（Loeb 1927）；公版英译 Project Gutenberg #14988",
+      "source": "https://www.gutenberg.org/ebooks/14988",
+      "catalog": "https://plato.stanford.edu/entries/cicero/",
+      "readingNote": {
+        "title": "导读提示：哲学作为“灵魂的医学”（medicina animi）",
+        "summary": "卷三开篇明确将哲学界定为治疗灵魂情欲疾苦的医术，其对悲痛与激情的斯多葛认知分析深刻影响了塞涅卡、蒙田与斯宾诺莎的情感理论。",
+        "location": "Tusculanae Disputationes, Books I–V（尤见 3.6 哲学即灵魂医学、4.11–22 激情四分法、5.1–121 德性自足论）",
+        "closeReading": "不同于《论善恶之极》中冷静挑剔斯多葛术语的批判者姿态，饱尝丧女与亡国双重剧痛的西塞罗在《图斯库卢姆谈话录》中把情感剖析为**错误价值判断引发的灵魂紊乱**（卷三至四），并在卷五以炽烈修辞论证纵使身处公牛酷刑之中，真正有德者依然保有不可剥夺的内在幸福；书末 5.10 盛赞苏格拉底“第一个把哲学从天上请回人间、安置于城邦与家庭之中”，更成为西方哲学史最广为传诵的经典评语。",
+        "sources": [
+          {
+            "label": "SEP · Cicero §4.1",
+            "url": "https://plato.stanford.edu/entries/cicero/"
+          },
+          {
+            "label": "The Latin Library · Tusculanae Disputationes",
+            "url": "https://www.thelatinlibrary.com/cicero/tusc.shtml"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "cicero:work:de-natura-deorum",
+      "title": "论神性",
+      "aliases": [
+        "De Natura Deorum",
+        "论神之本性"
+      ],
+      "year": "前45–前44",
+      "maturity": "guided",
+      "description": "西方自然神学与宗教哲学批判的经典对话蓝本。三卷分别由伊壁鸠鲁派韦莱乌斯（主张诸神居于世界间隙、毫不干涉人间）、斯多葛派巴尔布斯（以宏伟的宇宙目的论与设计论证歌颂神圣天意）及新学园派大祭司科塔（以锋利理性逐一拆解二派神学论证，却坚持维护城邦祖先宗教礼仪）三方论辩，成为休谟《自然宗教对话录》最直接的体裁与论证母本。",
+      "attribution": "前 45 年底至前 44 年初撰成，与《论占卜》《论命运》合称西塞罗“宗教哲学三部曲”",
+      "edition": "三卷；拉丁文校本 A. S. Pease（Harvard UP 1955–1958）；英译 P. G. Walsh（Oxford World's Classics 1997）& H. Rackham（Loeb 1933）",
+      "source": "https://www.thelatinlibrary.com/cicero/nd.shtml",
+      "catalog": "https://plato.stanford.edu/entries/cicero/",
+      "readingNote": {
+        "title": "导读提示：从巴尔布斯的“宇宙钟表/浑仪设计论”到休谟《自然宗教对话录》的隔空回响",
+        "summary": "卷二保存了古代最完备的宇宙设计论证，卷三则借科塔之口预演了针对神义论、恶之难题与机械宇宙类比的致命反击。",
+        "location": "De Natura Deorum, Books I–III（卷二 2.87–97 阿基米德天球仪设计论证；卷三 3.65–93 科塔论恶之难题与驳天意）",
+        "closeReading": "大卫·休谟在撰写《自然宗教对话录》时几乎全盘复刻了《论神性》的三人戏剧架构与结尾悬念：巴尔布斯在 2.88 质问“若把波西多尼乌斯制造的精密天球仪带到野蛮之地，谁会怀疑它是智慧造物？那宏大亿万倍的宇宙岂能源于原子偶然碰撞？”（即近代“钟表匠论证”的古典原型）；科塔则在卷三犀利反问“倘若神明既全善又关怀人间，为何良善义人常遭厄运、奸佞暴君却享尽荣华，而神明赐予人类的理性竟成了行凶作恶最致命的凶器？”全书末句西塞罗意味深长地判巴尔布斯的论述“更近于似真”，这种克制反讽的笔法连同论证锋芒一起被休谟精准继承下来。",
+        "sources": [
+          {
+            "label": "SEP · Cicero §3",
+            "url": "https://plato.stanford.edu/entries/cicero/"
+          },
+          {
+            "label": "The Latin Library · De Natura Deorum",
+            "url": "https://www.thelatinlibrary.com/cicero/nd.shtml"
+          }
+        ]
+      },
       "sections": []
     }
   ]

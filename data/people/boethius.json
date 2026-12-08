@@ -11,54 +11,464 @@
   "dates": "约480–524",
   "era": "medieval",
   "domain": "religion",
-  "maturity": "catalog",
-  "summary": "“最后的罗马人与第一位经院哲学家”。波爱修将亚里士多德逻辑著作译注成拉丁文并开启中世纪共相之争；入狱待决之际写下的《哲学的慰藉》以永恒当下调和神圣预知与人类自由意志。",
+  "maturity": "deep",
+  "summary": "横跨古典晚古与拉丁中世纪的“最后的罗马人与第一位经院哲学家”。他立志把柏拉图与亚里士多德全集译为拉丁文并加以调和，虽因政争入狱受戮而未竟，其所留《波菲利〈导论〉》及《工具论》译注却垄断西欧六百年逻辑教育，并以“共相三问”引燃整个中世纪共相大论战；狱中绝笔《哲学的慰藉》以“永恒即对无限生命的同时完全占有”与条件必然性化解神圣预知与自由意志冲突，五篇《神学小册》更确立了“存在/所是”与“位格”等经院核心范畴。",
+  "scopeNote": "生于罗马显赫基督教贵族阿尼基乌斯氏族，精通希腊文古典哲学与数学四艺（最早系统提出 quadrivium“四艺”概念，著《算术导论》《音乐导论》）。在东哥特国王狄奥多里克朝历任执政官（510）与朝廷总管（Magister Officiorum，522），后因替被控通敌拜占庭的元老院同僚阿尔比努斯辩护而遭构陷叛国与行巫术罪，囚于帕维亚并于约 524/525 年遭处决。学术生涯分三大板块：一是以亚里士多德逻辑译注（《范畴篇》《解释篇》、波菲利《导论》及独立逻辑专著）为中世纪提供“旧逻辑”（Logica Vetus）文本基础；二是《神学小册集》（Opuscula Sacra，约 512–523），以严密亚里士多德逻辑与新柏拉图形而上学剖析三位一体、善与存在、基督位格问题；三是狱中绝笔《哲学的慰藉》（约 524），全书采“诗文交替体”（prosimetrum），竟然未显性引用一句圣经或基督名号，却成为中世纪注释最多、影响最广的哲学名篇。",
   "source": "https://plato.stanford.edu/entries/boethius/",
+  "additionalSources": [
+    {
+      "label": "SEP · The Medieval Problem of Universals",
+      "url": "https://plato.stanford.edu/entries/universals-medieval/"
+    },
+    {
+      "label": "SEP · Eternity in Christian Thought",
+      "url": "https://plato.stanford.edu/entries/eternity/"
+    },
+    {
+      "label": "SEP · Foreknowledge and Free Will",
+      "url": "https://plato.stanford.edu/entries/free-will-foreknowledge/"
+    },
+    {
+      "label": "IEP · Anicius Manlius Severinus Boethius",
+      "url": "https://iep.utm.edu/boethius/"
+    }
+  ],
+  "corpus": {
+    "note": "《哲学的慰藉》与五篇《神学小册》（Opuscula Theologica）的当代最高拉丁批判版为 Claudio Moreschini 校订的 Teubner/De Gruyter 版（2000/2005 修订）；经典拉英对照本为哈佛洛布古典丛书 LCL 74（H. F. Stewart, E. K. Rand & S. J. Tester 校译，1918 年初版已入公有领域）。《波菲利〈导论〉两部评注》标准拉丁版为 Samuel Brandt（CSEL 48, 1906），《解释篇两部评注》为 Karl Meiser（Teubner, 1877–1880）；《共相三问》英译通行 Paul Vincent Spade《Five Texts on the Mediaeval Problem of Universals》（Hackett 1994）。中文《哲学的慰藉》通行黄作、陈越、朱东华、王晓朝等译本。",
+    "references": [
+      {
+        "label": "SEP · Boethius 主条目",
+        "url": "https://plato.stanford.edu/entries/boethius/"
+      },
+      {
+        "label": "Project Gutenberg · The Theological Tractates and The Consolation of Philosophy（LCL 公有领域版）",
+        "url": "https://www.gutenberg.org/ebooks/13316"
+      },
+      {
+        "label": "OLL · The Consolation of Philosophy（H. R. James 英译 PDF）",
+        "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1178/Boethius_0543_EBk_v6.0.pdf"
+      },
+      {
+        "label": "The Logic Museum · Boethius 逻辑与评注文本库",
+        "url": "https://www.logicmuseum.com/wiki/Authors/Boethius"
+      }
+    ]
+  },
   "keywords": [
+    "共相三问",
+    "旧逻辑",
     "哲学的慰藉",
-    "永恒与预知",
-    "共相之争"
+    "命运之轮",
+    "天命与命运",
+    "神圣永恒",
+    "条件必然性",
+    "位格定义"
+  ],
+  "featuredWorkTitles": [
+    "波菲利《导论》评注与逻辑译注",
+    "哲学的慰藉",
+    "神学小册集"
   ],
   "themes": [
     {
+      "id": "boethius:theme:universals-logic",
+      "title": "共相三问、旧逻辑译注与拉丁哲学词汇奠基",
+      "guide": "借由翻译并双重评注波菲利《导论》与亚里士多德《范畴篇》《解释篇》，波爱修在希腊学术于西欧几近断绝的六世纪铸造了全套拉丁逻辑与形而上学核心术语；他在《波菲利〈导论〉第二评注》中展开波菲利悬而未决的“共相三问”，并给出承自阿芙罗狄西亚的亚历山大的抽象方案，直接引燃自阿伯拉尔至奥卡姆的千年共相之争。",
+      "workIds": [
+        "boethius:work:isagoge-commentary",
+        "boethius:work:theological-tractates"
+      ]
+    },
+    {
+      "id": "boethius:theme:fortune-highest-good",
+      "title": "命运之轮、虚假幸福批判与至善归神",
+      "guide": "身陷死牢、家破人亡之际，波爱修在《哲学的慰藉》卷一至卷三借哲学女神之口诊断自身失魂之病，指出变幻无常本就是“命运之轮”的固有本性，而财富、权位、名声与享乐皆属彼此割裂的虚假幸福；真正的完满幸福只能是不可分割的“至善”，且该至善在本体上与上帝本身完全同一。",
+      "workIds": [
+        "boethius:work:consolation",
+        "boethius:work:theological-tractates"
+      ]
+    },
+    {
       "id": "boethius:theme:eternity-freewill",
-      "title": "神圣永恒与人类自由意志",
-      "guide": "区分时间中的“绵延无尽”与超越时间的“永恒”（完整同时占有无限生命）：上帝在永恒当下“看见”而非“强迫”我们的自由选择。",
+      "title": "天命与命运之别、神圣永恒与人类自由意志",
+      "guide": "面对“既然全知上帝早已预见我的未来抉择，人类自由岂非空谈”的千古困局，波爱修先区分居于神圣理智中的单纯“天命”与展开于时间序列的“命运”，继而在卷五第 6 散文提出“永恒即对无限生命的同时完全占有”与“简单必然 vs 条件必然”的精妙区分：上帝从永恒当下直接“看见”我们的自由选择，并不强加因果必然。",
       "workIds": [
         "boethius:work:consolation"
       ]
     },
     {
-      "id": "boethius:theme:universals-logic",
-      "title": "共相问题与拉丁逻辑传承",
-      "guide": "评注波菲利《导论》时提出“属与种究竟独立实存还是仅存于心智”的三重追问，直接引燃整个中世纪经院哲学的共相大论战。",
+      "id": "boethius:theme:theological-ontology",
+      "title": "存在与所是之辨、三位一体关系与“位格”定义",
+      "guide": "五篇《神学小册》率先示范了以严密逻辑工具和公理方法处理基督教核心教义的“经院风格”：在《论三位一体》中用亚里士多德“关系”范畴解释三位何以不裂解神圣单纯性；在《论七公理》中提出“存在”（esse）与“所是者”（id quod est）之分（后世阿奎那亲撰评注）；在《驳欧提克斯》中将“位格”（persona）定格为“理性本性的个体实体”。",
       "workIds": [
+        "boethius:work:theological-tractates",
         "boethius:work:isagoge-commentary"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "boethius:theme:universals-logic",
+      "to": "boethius:theme:theological-ontology",
+      "label": "逻辑入神学",
+      "note": "波爱修将译注《范畴篇》与波菲利《导论》锻造出的实体、偶性、关系、属种与定义工具，直接引入《神学小册》用以澄清三位一体与基督二性一位的教义争端。"
+    },
+    {
+      "from": "boethius:theme:fortune-highest-good",
+      "to": "boethius:theme:eternity-freewill",
+      "label": "辩证升华",
+      "note": "在《哲学的慰藉》中，一旦确立“至善即上帝”，随即引爆更尖锐的神义论与自由难题：为何至善上帝治下好人受难？全知上帝的预见又如何不消灭人的自由？卷四与卷五正是对此逐层攀升的解答。"
+    },
+    {
+      "from": "boethius:theme:theological-ontology",
+      "to": "boethius:theme:fortune-highest-good",
+      "label": "善在合一",
+      "note": "《论七公理》证明受造物唯因分有至高第一善方得其善，这一新柏拉图式“存在与善同一”的形而上学支点，在《哲学的慰藉》卷三至卷四化作“恶乃无实存之匮乏”的哲学慰藉。"
+    },
+    {
+      "from": "boethius:theme:universals-logic",
+      "to": "boethius:theme:eternity-freewill",
+      "label": "模态支点",
+      "note": "卷五调和神圣预知与自由意志所依赖的“简单必然性 vs 条件必然性”工具，直接源自波爱修早年评注亚里士多德《解释篇》第 9 章“明日海战”未来偶然命题时锤炼出的模态逻辑。"
+    }
+  ],
   "works": [
     {
       "id": "boethius:work:isagoge-commentary",
       "title": "波菲利《导论》评注与逻辑译注",
-      "aliases": [],
+      "aliases": [
+        "In Isagogen Porphyrii Commenta",
+        "波菲利导论第二注疏",
+        "旧逻辑译注"
+      ],
       "year": "约508–520",
-      "maturity": "guided",
-      "description": "为早期中世纪拉丁世界保存了亚里士多德《范畴篇》《解释篇》与共相争论的核心文本基础。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "波爱修宏大“柏拉图—亚里士多德合译计划”中幸存下来的逻辑工程结晶。包括《波菲利〈导论〉》拉丁译本与两部详注、《范畴篇》与《解释篇》拉丁译注以及《论论题差异》等逻辑专论，在十二世纪新亚里士多德文本传入前，独力撑起整个拉丁中世纪的“旧逻辑”（Logica Vetus）课程与共相论争舞台。",
+      "attribution": "约 508–520 年陆续写成；含两版《波菲利〈导论〉评注》（先以对话体释维多利努斯旧译，后据波爱修本人重译本撰写更精深的《第二评注》）及两版《解释篇评注》",
+      "edition": "In Isagogen Porphyrii Commenta（Samuel Brandt 校订，CSEL 48, 1906）；In librum Aristotelis Peri hermeneias（Karl Meiser 校订，Teubner 1877–1880）；Spade 选译（1994）",
+      "source": "https://www.logicmuseum.com/wiki/Authors/Boethius",
+      "catalog": "https://plato.stanford.edu/entries/boethius/",
+      "readingNote": {
+        "title": "全书导读：为何一段区区数页的《波菲利〈导论〉第二评注》竟能牵动中世纪七百年的哲学大论战？",
+        "summary": "新柏拉图学者波菲利在《导论》开篇明智地把“属与种究竟如何存在”这三个烫手问题按下不表，波爱修却在《第二评注》中迎难而上给出精巧解答——而他的解答本身既埋下了实在论种子，也埋下了概念论与唯名论的伏笔。",
+        "location": "In Isagogen Porphyrii Commenta, editio secunda, Book I §§10–11（Brandt 1906:159–167）",
+        "closeReading": "理解波爱修在经院逻辑史上的枢纽地位，须把握两点历史实情：1）**六百年间的“逻辑独木桥”**：从公元 524 年波爱修遇害到 12 世纪中叶亚里士多德其余《工具论》重现西欧，拉丁世界几乎只靠波爱修翻译评注的《导论》《范畴篇》《解释篇》及其关于三段论与论题学的自撰教科书研习逻辑，后世沿用的 *substantia*（实体）、*accidens*（偶性）、*subiectum*（主词/主体）、*universale*（共相）、*contingens*（偶然）等拉丁哲学核心词汇，大半经他之手定型；2）**悬置柏拉图与亚里士多德之争的微妙收尾**：波爱修在《第二评注》里先借阿芙罗狄西亚的亚历山大之说提出温和抽象方案，却在段末特意补了一句“我此处遵从亚里士多德之见并非因我判定柏拉图错了，而是因为波菲利《导论》原是为亚里士多德《范畴篇》作序”——这句充满悬念的留白直接诱发了香浦的威廉与阿伯拉尔的针锋相对。",
+        "sources": [
+          {
+            "label": "SEP · Boethius §2",
+            "url": "https://plato.stanford.edu/entries/boethius/"
+          },
+          {
+            "label": "SEP · The Medieval Problem of Universals §2",
+            "url": "https://plato.stanford.edu/entries/universals-medieval/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "boethius:work:isagoge-commentary:sec:three-questions-universals",
+          "kind": "chapter",
+          "name": "《波菲利〈导论〉第二评注》卷一 §§10–11·共相三问与抽象解法",
+          "title": "《波菲利〈导论〉第二评注》卷一 §§10–11·共相三问与抽象解法",
+          "location": "In Isagogen Porphyrii Commenta (editio secunda), Lib. I §§10–11（CSEL 48:159–167）",
+          "text": "波菲利在《导论》开篇曾抛出三个高深难题并宣布暂不作答：① 属与种（如“动物”“人”）究竟是**独立实存的事物，还是仅存于纯粹理智概念之中**？② 若它们实存，究竟是**有形体的还是无形体的**？③ 若无形体，它们是**脱离可感物独立存在，还是寓于可感物之中并依附于可感物**？波爱修在《第二评注》中先以犀利归谬证明“共相绝不可能是单个实在事物”——因为任何实存之物在数量上必是“一”，绝不可能在同一时刻完整地为众多殊相共同拥有而不被割裂。但若共相只是理智虚构，岂不沦为虚假空想？波爱修借**抽象**（abstractio）化解困局：正如几何学家能将一条“线”从实体物体中抽离出来单独思考而不致作假，理智也能从众多相似个体（苏格拉底、柏拉图）中抽取出它们共享的**实质相似性**——因此，**属与种就其存在方式而言是可感与个别的，就其被理智思考的方式而言则是无形与普遍的**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/universals-medieval/",
+          "readingNote": {
+            "title": "精读要点：“同一本性在物中为个别、在心中为普遍”——波爱修如何既封杀极端实在论又保留知识客观性？",
+            "summary": "波爱修的“几何线条抽象类比”区分了“错误拼凑”（如臆造人马兽）与“合法分解抽象”（抽离共性），既拒绝了脱离个体的实在共相，也拒绝把共相贬为胡乱编造。",
+            "location": "In Isag. II, I.10–11（CSEL 48:161–167；Spade 1994:20–25）",
+            "closeReading": "细读 §§10–11 须抓住两处直接催生 12 世纪阿伯拉尔革命的细微裂缝：1）**反对“一物同时为众物所共有”的三重反证**：波爱修指出，共享之物要么像奴隶一样各分一部分（则每人不再是完整的人），要么像戏剧演出一样依次轮用（则不能同时构成众人的本质），要么像公共剧场一样人人同时观赏却不构成观看者的实体；既然属与种必须同时、完整、实质地构成每个个体，共相就不可能是某种独立的物理或形而上实体；2）**隐藏的含混点**：波爱修宣称“这同一个本性（similitudo）寓于个体中是单数的，被理智抽象后变成普遍的”，但究竟何谓个体间客观的“相似性”？阿伯拉尔在《初学逻辑学》中正是逐字抓住波爱修这几页评注，一边借波爱修的反证痛击香浦的威廉的实在论，一边进一步将“共同本质”彻底降维为非实体性的**“状态”（status）**与普遍述谓语词。",
+            "sources": [
+              {
+                "label": "SEP · The Medieval Problem of Universals §2",
+                "url": "https://plato.stanford.edu/entries/universals-medieval/"
+              },
+              {
+                "label": "SEP · Porphyry",
+                "url": "https://plato.stanford.edu/entries/porphyry/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "boethius:work:isagoge-commentary:sec:organon-latin-terminology",
+          "kind": "chapter",
+          "name": "《范畴篇》《解释篇》译注与“旧逻辑”奠基·术语体系与未来偶然命题",
+          "title": "《波菲利〈导论〉评注与逻辑译注》·《范畴篇》《解释篇》译注、拉丁术语与未来偶然命题",
+          "location": "In Categorias Aristotelis；In Peri Hermeneias（editio secunda, 尤其 Lib. III 释第 9 章“明日海战”）",
+          "text": "在翻译并评注亚里士多德《范畴篇》与《解释篇》的过程中，波爱修完成了一项深刻塑造西方哲学语言的基础工程：他一反西塞罗偏重修辞优雅的意译传统，坚持**逐字精准对应希腊哲学概念**，为拉丁语系统铸造了实体、偶性、质料、形式、主词、谓词与模态等一整套标准化词汇，使拉丁语首次具备承担精密逻辑与形而上学推理的表达力。尤为关键的是在《解释篇第二评注》释第 9 章“明日是否发生海战”的经典长论中，波爱修系统剖析了**“真值确定性”与“因果必然性”**的差异，主张关于未来偶然事件的断言虽必一真一假，但其真假在事发前尚未“确定地”（definite）分配，以此保卫行动的偶然余地——这份对模态区分的精湛把控，正是他在狱中写就《哲学的慰藉》卷五的逻辑底稿。",
+          "editorialPassage": true,
+          "reference": "https://www.logicmuseum.com/wiki/Authors/Boethius",
+          "readingNote": {
+            "title": "精读要点：从“明日海战”到“论题学”——波爱修逻辑遗产如何为经院辩论术奠基？",
+            "summary": "波爱修不仅传递了亚里士多德，还把斯多葛派与西塞罗的假言三段论、论题学（Topica）整合进拉丁逻辑教材，造就了中世纪大学辩证法的基本武器库。",
+            "location": "In Peri Hermeneias II, Lib. III（Meiser 1880:185–250）；De Topicis Differentiis",
+            "closeReading": "读波爱修逻辑著作时常被忽略但极其关键的两点历史贡献：1）**语义三角（语词—心灵概念—事物）的定型**：在《解释篇评注》中，波爱修将亚里士多德开篇的语义关系定格为“口语符号首先指称心灵中的理解（intellectus），并经由理解指称事物”，这套语义框架后来成为阿伯拉尔、阿奎那与奥卡姆语言哲学的共同出发点；2）**《论论题差异》与经院论证规则**：除了亚里士多德直言三段论，波爱修还撰写了《论假言三段论》与《论论题差异》（De Topicis Differentiis），系统总结了“最大命题”（maximae propositiones）这一辩论公理工具，12 世纪的阿伯拉尔正是在评注波爱修《论论题差异》时建构起了自己极具现代色彩的蕴涵逻辑理论。",
+            "sources": [
+              {
+                "label": "SEP · Medieval Theories of the Categories",
+                "url": "https://plato.stanford.edu/entries/medieval-categories/"
+              },
+              {
+                "label": "SEP · Medieval Theories of the Syllogism",
+                "url": "https://plato.stanford.edu/entries/medieval-syllogism/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "boethius:work:consolation",
       "title": "哲学的慰藉",
-      "aliases": [],
+      "aliases": [
+        "De Consolatione Philosophiae",
+        "The Consolation of Philosophy",
+        "哲学的安慰"
+      ],
       "year": "524",
-      "maturity": "guided",
-      "description": "狱中写就的诗文交替名著，借哲学女神之口抚慰命运无常之痛，并给出调和神圣预知与自由意志的经典论证。",
+      "maturity": "deep",
+      "description": "西方古典晚期最具震撼力的狱中哲理名著。在帕维亚铁窗待决的最后岁月中，波爱修以诗文交替的五卷对话，写下受冤囚徒与降临牢房的“哲学女神”层层剥离痛苦的辩证升华之路：从认清“命运之轮”的必然无常，攀升至勘破虚假幸福、证成“至善即上帝”与“恶乃无力”，终极落脚于借神圣“永恒”与条件必然性调和上帝全知与人类自由意志的千古名论。",
+      "attribution": "约 524 年写于帕维亚狱中待决之际，全书五卷，共 39 篇散文与 39 首韵诗交替编排",
+      "edition": "五卷诗文交替本（Prosa & Metrum）；标准拉丁批判版 Claudio Moreschini（Teubner/De Gruyter 2005）；洛布版 LCL 74（Stewart, Rand & Tester）；中文通行黄作、陈越、朱东华等译本",
       "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1178/Boethius_0543_EBk_v6.0.pdf",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://www.gutenberg.org/ebooks/14328",
+      "readingNote": {
+        "title": "全书导读：身为虔诚基督徒的波爱修，为何在临刑前的《哲学的慰藉》中竟对圣经与基督只字未提？",
+        "summary": "这不是信仰动摇，而是刻意的哲学方法论抉择：波爱修要检验，单凭苏格拉底、柏拉图、斯多葛与新柏拉图主义的纯粹人类理性，究竟能在绝境中为受苦灵魂提供多深的慰藉与真理。",
+        "location": "De Consolatione Philosophiae, Lib. I–V（Moreschini 2005:1–162）",
+        "closeReading": "全书是一部结构严密如交响乐的**哲学疗愈阶梯**（从低阶“温和药剂”逐步过渡到高阶“猛烈药剂”）：1）**卷一诊断**：囚徒自怜失忆，哲学女神驱逐只会助长悲情的诗艺缪斯，借三道考题查明病因——他虽记得世界由上帝掌管，却忘了“世界的终极目的”与“人自己的真正本质”；2）**卷二去执**：用斯多葛与修辞辩护驯服对财富、荣誉与“命运之轮”的留恋；3）**卷三登峰**：借柏拉图式辩证法与著名的卷三第 9 诗《永恒主宰颂》（*O qui perpetua*，直承柏拉图《蒂迈欧篇》）抵达“至善即唯一上帝”的高峰；4）**卷四神义与卷五自由**：正面迎战“恶人得意、善人受冤”与“全知预见消灭自由”两座终极险峰。尤其注意诗歌（Metra）并非文饰插曲，而是凝聚形而上学直觉与情感升华的核心枢纽。",
+        "sources": [
+          {
+            "label": "SEP · Boethius §6",
+            "url": "https://plato.stanford.edu/entries/boethius/"
+          },
+          {
+            "label": "Project Gutenberg · The Consolation of Philosophy",
+            "url": "https://www.gutenberg.org/ebooks/14328"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "boethius:work:consolation:sec:book1-2-fortune-wheel",
+          "kind": "chapter",
+          "name": "卷一至卷二·哲学女神驱逐缪斯、精神诊断与“命运之轮”",
+          "title": "《哲学的慰藉》卷一至卷二·哲学女神驱逐缪斯、精神诊断与“命运之轮”",
+          "location": "Lib. I, Prosa 1–6 & Lib. II, Prosa 1–8（尤其 I.6 精神诊断三问与 II.2 命运女神辩护辞）",
+          "text": "卷一开篇，憔悴待决的波爱修正在哀歌缪斯陪伴下悲叹无辜蒙冤，一位头顶苍穹、长袍下摆绣着希腊字母 **Π**（实践哲学）与上襟绣着 **Θ**（理论哲学）、中间以阶梯相连的庄严**哲学女神**降临囚室，断然斥走只会用甜蜜毒药加重失魂的诗艺缪斯。面对囚徒痛诉自己效法柏拉图“哲学家涉政以免恶人掌权”的教诲却换来死狱，女神在卷一第 6 散文以三问诊断其“失忆症”：你仍记得宇宙有神圣主宰，却忘了人究竟是什么、宇宙的终极目的何在。卷二随即施以第一味药剂——女神干脆替**命运女神**（Fortuna）开口辩护：财富、权位与名望本就是我随手借予又随时收回的玩物，**“流变无常恰恰是我恒定不变的本性”**；你既然曾自愿登上高速旋转的**命运之轮**（rota Fortunae），就没有理由在转到轮底时指责车轮停不下来，唯有转向你内心不可被外物夺走的自我主权，方能免于外在兴衰奴役。",
+          "editorialPassage": true,
+          "reference": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1178/Boethius_0543_EBk_v6.0.pdf",
+          "readingNote": {
+            "title": "精读要点：从“衣袍撕裂的哲学女神”到“逆境比顺境更诚实”的斯多葛式疗愈",
+            "summary": "哲学女神被各派狂徒撕扯却依然挺立的衣袍象征古典哲学的统一性，而卷二末尾“逆境揭穿伪友、显现真友”的反转则为卷三追求不可丧失的至善做好心理铺垫。",
+            "location": "Consolation, I.1（Π 与 Θ 阶梯长袍）, I.4（引柏拉图《理想国》）, I.6 & II.1–8",
+            "closeReading": "精读前两卷须留意三处极其精巧的象征与论证设计：1）**衣袍上 Π 到 Θ 的阶梯（I.1）**：下摆 Π（*praxis*）经阶梯通往上端 Θ（*theoria*），预告整部《慰藉》正是引导灵魂从悲痛失序的实践伦理逐步攀升至神圣永恒的理论沉思，而被撕碎带走的布片暗讽伊壁鸠鲁派与斯多葛派各执一端；2）**“幸福不在外物而在自足”（II.4–5）**：女神以苏格拉底式反问拆解世俗财富——宝石的闪耀属于石头而非佩戴者，黄金聚于一人便必夺自众人，真正属于你的善绝不可能像财宝一样被人劫走或因政变丧失；3）**逆境的启示价值（II.8）**：顺境用虚假甜蜜蒙蔽人心，逆境却用冷酷清醒教会人分辨谁是攀附权势的酒肉之交、谁是患难与共的挚友——因而从哲学眼光看，厄运竟比好运更能造福灵魂。",
+            "sources": [
+              {
+                "label": "SEP · Boethius §6.1",
+                "url": "https://plato.stanford.edu/entries/boethius/"
+              },
+              {
+                "label": "IEP · Boethius",
+                "url": "https://iep.utm.edu/boethius/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "boethius:work:consolation:sec:book3-highest-good",
+          "kind": "chapter",
+          "name": "卷三（含第 9 诗 *O qui perpetua*）·驳五种残缺幸福与“至善即上帝”",
+          "title": "《哲学的慰藉》卷三（含第 9 诗 *O qui perpetua*）·驳五种残缺幸福与“至善即上帝”",
+          "location": "Lib. III, Prosa 1–12 & Metrum 9（O qui perpetua mundum ratione gubernas）",
+          "text": "卷三进入全书哲理的中央顶峰，直奔“何为真正幸福（beatitudo）”的核心追问。哲学女神把凡人汲汲营营的五大目标——**财富（求自足）、权位（求尊严）、王权（求力量）、声名（求显耀）与享乐（求喜乐）**——逐一剥皮：人们并非追求恶，而是把原本一体不可分割的完满幸福拆成了五块相互冲突的碎片（例如积攒财富反惹窃贼焦虑，大权在握却时刻防备刺客），结果追逐局部碎片反而失去整体。在著名的中心祷诗**卷三第 9 诗《永恒主宰颂》**（凝缩柏拉图《蒂迈欧篇》创世宇宙论的 28 行六步格杰作）之后，女神在卷三第 10 散文完成决定性形而上学跃升：既然世间一切残缺之善皆预设着完满无缺的**至善**，而没有任何事物能比万有本原更善，那么**完满幸福、至善与上帝本身在实体上彻底同一**——人唯有通过分有神圣至善（divinitas），方能抵达真正不可动摇的幸福。",
+          "editorialPassage": true,
+          "reference": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1178/Boethius_0543_EBk_v6.0.pdf",
+          "readingNote": {
+            "title": "精读要点：卷三第 9 诗《永恒主宰颂》与“由不完满推证至善”如何沟通柏拉图与经院神学？",
+            "summary": "卷三不仅以“残缺碎片论”优雅重构了亚里士多德与新柏拉图幸福观，其第 10 散文“万有皆趋向善与一”的论证更直接预示了安瑟伦《独白》的存在等级推证。",
+            "location": "Consolation, III.2–9（五种虚假幸福）, III.m9（《蒂迈欧篇》缩影）, III.10–12（至善与上帝同一）",
+            "closeReading": "精读卷三可把握三处思想史枢纽：1）**“卷三第 9 诗”的中世纪至尊地位**：全诗以“你以永恒理性统御世界，作为万有创造者令时间从永恒流淌，自身恒定不动却令万物运转”起笔，将柏拉图《蒂迈欧篇》的造物主（Demiurge）、世界灵魂与善的理念无缝熔入基督教一神宇宙观，整个中世纪竟涌现出数十部专门只注释这一首 28 行短诗的哲学专著；2）**“一”与“善”的互换（III.11）**：女神证明凡存在者只要解体分裂就即刻毁灭，故万有本能趋向维系统一，而“一”与“善”正是同一实体的两面；3）**“凡幸福者皆因分有而成神”（III.10）**：波爱修大胆借用新柏拉图与东方教父的“神化”（deification）语汇，同时谨守“本性上上帝唯一，人仅凭分有（participatione）成善”的本体边界。",
+            "sources": [
+              {
+                "label": "SEP · Boethius §6.2",
+                "url": "https://plato.stanford.edu/entries/boethius/"
+              },
+              {
+                "label": "SEP · Divine Simplicity",
+                "url": "https://plato.stanford.edu/entries/divine-simplicity/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "boethius:work:consolation:sec:book4-providence-fate",
+          "kind": "chapter",
+          "name": "卷四·恶的无力性、“天命”（Providentia）与“命运”（Fatum）同心圆",
+          "title": "《哲学的慰藉》卷四·恶的无力性、“天命”（Providentia）与“命运”（Fatum）同心圆",
+          "location": "Lib. IV, Prosa 1–7（尤其 IV.2–4 恶人实乃无力、IV.6 天命与命运的同心圆车轮喻）",
+          "text": "卷三刚证成全善全能的上帝统御宇宙，囚徒在卷四开篇立即抛出最刺心的神义论反诘：**倘若至善主宰一切，为何世间仍有恶，且恶人偏偏高居庙堂、善人反遭囚杀？**哲学女神给出双层震耳解答：首先在卷四第 2–4 散文重演柏拉图《高尔吉亚篇》悖论——一切人本性上皆趋向善，恶人偏离至善与存在本身，实质上陷入了**本体论上的“无力”**（impotentia）与自我降格为兽类；恶人作恶不受惩罚反而是最大的不幸，因为公正惩戒恰是矫正灵魂病态的良药。其次在卷四第 6 散文，女神提出著名的**同心圆模型**厘清**天命**（Providentia）与**命运**（Fatum）之别：**天命**是驻守神圣理智高塔中单纯不动、一眼统摄全局的蓝图，如同静立不动的圆心；**命运**则是天命蓝图在时空流转中层层展开的因果链条，如同环绕圆心旋转的同心圆环——灵魂越贴近神圣圆心，越不受外在命运流转的摆布；而人间看似荒谬的顺逆遭遇，实皆是天命借命运之手对不同灵魂量身配制的试炼或药石。",
+          "editorialPassage": true,
+          "reference": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1178/Boethius_0543_EBk_v6.0.pdf",
+          "readingNote": {
+            "title": "精读要点：“离圆心越近，受命运摆布越少”——波爱修如何用几何同心圆收编宿命论？",
+            "summary": "命运并非凌驾于上帝之上的盲目星辰铁律，而是神圣天命在时间里的投影；由此，人的自由与尊严恰恰在于借理性向圆心靠拢。",
+            "location": "Consolation, IV.2–4（恶人无力与恶即非存在）& IV.6（Providentia 与 Fatum 之辨）",
+            "closeReading": "精读卷四须辨明两处极富穿透力的哲思：1）**对“恶即匮乏”（privatio boni）的严密化**：承接普罗提诺与奥古斯丁，波爱修并非闭眼否认酷刑与谋杀的现实痛苦，而是指出“恶”没有独立于善的肯定性本体根基——行恶不是能力的展露，而是灵魂理智与意志的瘫痪（就像跛足不是行走的能力而是行走能力的缺失），故“恶人能作恶”恰证明其软弱而非强大；2）**“一切命运都是好的”（IV.7）的震撼结论**：如果所有外在际遇最终皆由至善天命调度，那么凡临到善人或正在向善者身上的厄运皆是磨砺德性的工具，临到恶人身上的厄运则是警醒惩戒——卷四由此把全书从“抱怨命运不公”彻底推入卷五的终极决战：如果天命与命运织成了如此严密的因果天网，**人类自由意志还有立足之地吗？**",
+            "sources": [
+              {
+                "label": "SEP · Boethius §6.3",
+                "url": "https://plato.stanford.edu/entries/boethius/"
+              },
+              {
+                "label": "Project Gutenberg · The Consolation of Philosophy",
+                "url": "https://www.gutenberg.org/ebooks/14328"
+              }
+            ]
+          }
+        },
+        {
+          "id": "boethius:work:consolation:sec:book5-eternity-freewill",
+          "kind": "chapter",
+          "name": "卷五（尤其第 6 散文）·神圣“永恒”定义、认识者模式原则与条件必然性",
+          "title": "《哲学的慰藉》卷五（尤其第 6 散文）·神圣“永恒”定义、认识者模式原则与条件必然性",
+          "location": "Lib. V, Prosa 3–6（尤其 V.4 认识者模式原则、V.6 永恒定义与两种必然性区分）",
+          "text": "卷五正面迎战哲学与神学史上最冷峻的二难推理：若上帝全知无误地预见我明日必做某事，那么该事必不能不发生；若它必然发生，我的**自由意志**与道德奖惩岂不化为泡影？哲学女神在卷五第 4–6 散文动用三把精密手术刀解开死结：第一，立起**“认识者模式原则”**——一切事物不是按被认识者自身的本性被认识，而是按**认识者的认知能力**被认识（感官、想象、理性与神圣直智逐级跃升）；第二，在卷五第 6 散文写下传诵千年的**永恒（aeternitas）经典定义**：**“永恒即是对无始无终之生命的同时而完满的占有”（interminabilis vitae tota simul et perfecta possessio）**，它绝非在时间线上无限拉长的“绵延无尽”（perpetuitas），而是站在时间之外、将过去现在未来一览无余地收摄于一个“永恒当下”的俯瞰；第三，区分**简单必然性**（如人皆有一死）与**条件必然性**（如“假如我此刻正看见你在行走，那么你正在行走必然为真”，但这丝毫不强迫你迈出脚步）。同理，上帝在永恒当下“看见”你自由作出的明日抉择，只赋予它“被看见即如此”的条件必然，而绝未剥夺你行动本性的自由偶然。",
+          "editorialPassage": true,
+          "reference": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1178/Boethius_0543_EBk_v6.0.pdf",
+          "readingNote": {
+            "title": "精读要点：“永恒当下”与“看人散步”类比，真的彻底解决了全知与自由的冲突吗？",
+            "summary": "波爱修把上帝的知识从“提前预测”（praevidentia）改写为“高处俯视”（providentia），奠定了从安瑟伦、阿奎那直至当代分析宗教哲学的“永恒论”主流解答。",
+            "location": "Consolation, V.4（认识者模式原则）& V.6（aeternitas 定义、简单必然 vs 条件必然；Moreschini 2005:155–162）",
+            "closeReading": "精读卷五第 6 散文应抓住三个决定性推进与一项后世悬案：1）**区分永恒（aeternitas）与绵延（perpetuitas）**：即便按柏拉图或亚里士多德假设宇宙在时间里无始无终，世界依然只能一秒接一秒地丧失过去、等待未来，绝无法“同时占有全部生命”；唯有上帝超越时间流逝，故其对未来的认识并非从“昨天”锁定“明天”，从而绕开了“过去不可改变故未来随之锁死”的宿命陷阱；2）**“马车夫与旁观者”类比**：正如站在山巅俯视赛马场不会强迫车手向左或向右拐弯，上帝从永恒高塔注视一切时间点也不对人的自由意志施加外力；3）**后世检视的张力**：托马斯·阿奎那在《神学大全》I, q.10 与 q.14 全盘吸纳了波爱修的永恒定义，但现代哲学家仍追问——如果上帝不仅在永恒中“观看”世界，而且还是创造并维系万有的第一因，那么“旁观者观看散步”的类比是否低估了神圣因果对人类意志的介入？这一追问至今仍在当代自由意志论战中回荡。",
+            "sources": [
+              {
+                "label": "SEP · Eternity in Christian Thought §3",
+                "url": "https://plato.stanford.edu/entries/eternity/"
+              },
+              {
+                "label": "SEP · Foreknowledge and Free Will §2.1",
+                "url": "https://plato.stanford.edu/entries/free-will-foreknowledge/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "boethius:work:theological-tractates",
+      "title": "神学小册集",
+      "aliases": [
+        "Opuscula Sacra",
+        "Opuscula Theologica",
+        "Theological Tractates",
+        "神学短论集"
+      ],
+      "year": "约512–523",
+      "maturity": "deep",
+      "description": "波爱修以严密亚里士多德逻辑与新柏拉图公理方法撰写的五篇神学短论合集（其中《论三位一体》《论七公理》《驳欧提克斯与涅斯托里》影响尤为深远）。它首创以精准哲学分析辨析三位一体关系、受造物存在与善之区分、以及“位格”（persona）定义，被十二世纪沙特尔学派与十三世纪托马斯·阿奎那奉为反复评注的经院奠基文本。",
+      "attribution": "共五篇：I.《论三位一体》（De Trinitate）、II.《论父、子、圣灵能否就神性作实体述谓》、III.《论实体何以就其存在而善》（习称《论七公理》De Hebdomadibus）、IV.《论公教信仰》（作者归属曾有争议，今多肯定）、V.《驳欧提克斯与涅斯托里》（Contra Eutychen）",
+      "edition": "标准拉丁批判版 Claudio Moreschini（Teubner/De Gruyter 2005）；洛布拉英对照版 LCL 74（Stewart, Rand & Tester，1918 年初版已入公有领域）",
+      "source": "https://www.gutenberg.org/ebooks/13316",
+      "catalog": "https://plato.stanford.edu/entries/boethius/",
+      "readingNote": {
+        "title": "全书导读：五篇薄薄的《神学小册》如何直接催生了阿奎那的“存在与本质区分”与中世纪公理神学？",
+        "summary": "若说《逻辑译注》给了中世纪思维工具、《哲学的慰藉》给了中世纪心灵指南，五篇《神学小册》则直接示范了把哲学逻辑嫁接到基督教神学的“经院范式”。",
+        "location": "Opuscula Sacra I, III, V（Moreschini 2005:165–241；LCL 74:2–127）",
+        "closeReading": "中世纪拉丁哲学史上最耐人寻味的思想接力之一，就是托马斯·阿奎那一生仅亲手逐句评注过两部非亚里士多德、非伪狄奥尼修斯的独立哲学著作，而这两部恰好都是波爱修的《神学小册》——即《论三位一体》与《论七公理》！1）在《论三位一体》中，波爱修不仅确立了物理、数学与神学三门思辨科学的经典划分，更示范了如何用亚里士多德十范畴辨析“实体合一而关系有别”；2）在《论七公理》中，他罕见地模仿欧几里得几何先列出九条公理，借 *esse*（存在）与 *id quod est*（所是者）的差异破解“受造物如何既非绝对之善又就其存在而言是善的”难题；3）在《驳欧提克斯》中，他锤炼出的“位格”定义统治了整个拉丁哲学与法学传统逾千年。",
+        "sources": [
+          {
+            "label": "SEP · Boethius §5",
+            "url": "https://plato.stanford.edu/entries/boethius/"
+          },
+          {
+            "label": "Project Gutenberg · The Theological Tractates (LCL 74)",
+            "url": "https://www.gutenberg.org/ebooks/13316"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "boethius:work:theological-tractates:sec:de-trinitate",
+          "kind": "chapter",
+          "name": "《论三位一体》·思辨科学三分、十范畴入神性与“关系”区分位格",
+          "title": "《神学小册集·论三位一体》·思辨科学三分、十范畴入神性与“关系”区分位格",
+          "location": "De Trinitate（Opusculum I）, §§2–6（LCL 74:8–31）",
+          "text": "面对“父、子、圣灵各是上帝，何以不是三位上帝而是一位上帝”的逻辑尖刺，波爱修先在第 2 节确立思辨科学的三重分域——**自然哲学**（处理运动且不离质料的形式）、**数学**（抽象考察不离质料却不动的形式）与**神学**（沉思无质料亦无运动的纯粹形式），指明上帝是无任何质料与偶性复合的**纯形式与纯存在**。继而在第 4–6 节，他把亚里士多德《范畴篇》的**十范畴**逐一施用于上帝：当实体、数量、性质等内在范畴述谓神性时，它们因神圣单纯性而彼此同一（上帝之伟大即上帝本身）；唯有**“关系”**（ad aliquid）范畴本身既不增减事物实体，又能成立实在区分（如同“左与右”或“父与子”）。由此得出奠基性的经院定理：**“实体保守其一，关系繁衍其三”（Substantia continet unitatem, relatio multiplicat trinitatem）。**",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/13316",
+          "readingNote": {
+            "title": "精读要点：从奥古斯丁直觉到亚里士多德范畴分析——波爱修如何奠定经院神学的语言纪律？",
+            "summary": "波爱修在序言坦承继承奥古斯丁《论三位一体》的洞见，但他首次用系统化范畴论语法把“关系区分”改造成可严格推理的经院逻辑命题。",
+            "location": "De Trinitate, Preface & §§2, 4–6（Moreschini 2005:165–181）",
+            "closeReading": "精读本篇需注意两项深刻影响阿奎那与中世纪大学教育的遗产：1）**思辨科学三分法（§2）**：阿奎那著名的《评波爱修〈论三位一体〉》第 5–6 题（专论人类科学分科与抽象层级）正是逐句围绕本篇第 2 节展开的，确立了自然哲学、数学与形而上学/神学各自独特的方法论边界；2）**“纯形式”（forma sine materia）与数字差别的源头**：波爱修在第 1–2 节阐明，同类个体（如三个人）在数量上之所以相异，根源在于偶性（尤其是占据不同空间位置）；上帝既无质料亦无偶性，因此不能像三个并列的人那样按实体计数为“三个神”，三位之间的区分只能纯粹建立在源出关系之上。",
+            "sources": [
+              {
+                "label": "SEP · Boethius §5.1",
+                "url": "https://plato.stanford.edu/entries/boethius/"
+              },
+              {
+                "label": "SEP · Medieval Theories of the Categories",
+                "url": "https://plato.stanford.edu/entries/medieval-categories/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "boethius:work:theological-tractates:sec:de-hebdomadibus",
+          "kind": "chapter",
+          "name": "《论七公理（实体何以善）》·公理演绎法与“存在”（esse）和“所是者”之辨",
+          "title": "《神学小册集·论七公理》·公理演绎法与“存在”（esse）和“所是者”（id quod est）之辨",
+          "location": "Quomodo Substantiae in eo quod sint bonae sint（De Hebdomadibus, Opusculum III）, 公理 I–IX 与正文（LCL 74:38–51）",
+          "text": "执事约翰来信请教一个极易导向泛神论的形而上学难题：**“实体既非实体性之善（即非上帝本身），何以单就其存在而言便是善的？”**因为若受造物凭实体本身为善，它就与上帝无异；若仅靠外在分有为善（如同白物分有白色），那它单就自身存在而言就不必是善的。波爱修破天荒地仿照几何学先立下**九条自明公理**，核心即第二条公理：**“存在（esse）与所是者（id quod est）不同”**——唯有绝对单纯的第一本原（上帝）其“存在”与“所是”完全合一，一切受造复合体则既有其所是，又领受其存在。波爱修随后做了一个精妙的思想实验：倘若在心智中暂且抽离第一至善，受造物即便仍是善的，其“善”与“存在”也会分道扬镳；**唯有因为受造物的整个存在本身就是直接从第一至善的意志流溢而来的，受造物才既“就其存在而言是善的”，又不等于“实体性至善本身”。**",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/13316",
+          "readingNote": {
+            "title": "精读要点：波爱修的“存在（esse）vs 所是者（id quod est）”等同于阿奎那的“存在实现 vs 本质”吗？",
+            "summary": "历史考证与阿奎那评注之间存在着饶有兴味的创造性转化：波爱修原初更偏向“抽象形式 vs 具体复合体”之分，阿奎那则借此跃升为存在实现（esse）与本质（essentia）的实在区分。",
+            "location": "De Hebdomadibus, Axioms II, VII–VIII & 思想实验段（LCL 74:40–49）",
+            "closeReading": "精读这篇仅一千余词却极其烧脑的杰作，可体会中世纪哲学的两重魅力：1）**公理化神学方法的先河**：波爱修在开篇仿欧几里得《几何原本》列举“公共概念”（communes animi conceptiones）作为推演前提，开创了中世纪公理演绎法传统（后来经沙特尔学派、里尔的阿兰一直回响到斯宾诺莎《伦理学》的几何顺序）；2）**阿奎那对波爱修的创造性诠释**：现代学者指出，波爱修在《论七公理》中用 *esse* 指的往往是使一物成其所是的“构成形式”（如人性），用 *id quod est* 指承载该形式的具体个体（如某个人）；而托马斯·阿奎那在《评波爱修〈论七公理〉》与《论存在者与本质》中，将这一对概念深化为**存在实现（actus essendi）与本质潜能**的形而上学根本区分，从而将波爱修的短论铸成了托马斯存在论的奠基石。",
+            "sources": [
+              {
+                "label": "SEP · Boethius §5.2",
+                "url": "https://plato.stanford.edu/entries/boethius/"
+              },
+              {
+                "label": "Project Gutenberg · The Theological Tractates (De Hebdomadibus)",
+                "url": "https://www.gutenberg.org/ebooks/13316"
+              }
+            ]
+          }
+        },
+        {
+          "id": "boethius:work:theological-tractates:sec:contra-eutychen-persona",
+          "kind": "chapter",
+          "name": "《驳欧提克斯与涅斯托里》·“位格”（Persona）经典定义与基督二性之辨",
+          "title": "《神学小册集·驳欧提克斯与涅斯托里》·“位格”（Persona）经典定义与基督二性之辨",
+          "location": "Contra Eutychen et Nestorium（Opusculum V）, §§1–4（LCL 74:72–97）",
+          "text": "针对五至六世纪撕裂东西方教会的基督论争端——涅斯托里因承认基督兼具神人二性而滑向“两位格”，欧提克斯因坚持基督仅有一位格而滑向“单一本性”——波爱修指出双方病根皆在于混淆了**“本性”（natura）与“位格”（persona）**两个哲学概念。他先逐层剖析“本性”的四重含义，最终锁定与亚里士多德逻辑接轨的定义（“赋予每一事物独特构造的种差”）；继而在第 3 节排除偶性、无生命体与非理性动物后，铸就了西方思想史上最经久不衰的**位格（人格）经典定义**：**“位格是理性本性的个体实体”（Persona est naturae rationalis individua substantia）。**凭此严密区分，波爱修阐明基督身上“神性与人性两种完满本性毫不混淆地结合于唯一一个个体位格之中”，既粉碎了两个极端异端，也为中世纪与近代“人格”（person）概念立下千古基石。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/13316",
+          "readingNote": {
+            "title": "精读要点：从戏台“面具”（persona）到“理性本性的个体实体”——一个神学定义如何重塑西方“人格”观？",
+            "summary": "波爱修将原本指代罗马戏剧面具与法学角色的拉丁词 persona，彻底升华为兼具“个体独立性”与“理性自觉本性”的本体论核心范畴。",
+            "location": "Contra Eutychen, §3（LCL 74:84–93；对照阿奎那《神学大全》I, q.29, a.1）",
+            "closeReading": "细读第 3 节的推演逻辑，可见波爱修令人惊叹的术语雕琢功力：1）**层层排除法导出定义**：位格不能是偶性（不能说白色或奔跑是一个位格），故必为**实体**；不能是普遍共相（“人”作为种不是位格，唯有苏格拉底、西塞罗才是），故必为**个体实体**；又不能是石头、树木或牛马，故必限定为**理性本性**的个体实体；2）**从神学到现代伦理的长程回响**：托马斯·阿奎那在《神学大全》第一部第 29 题第 1 节直接以波爱修这一定义为全文核心标靶加以辩护与精密化（强调个体实体意指“凭自身独立存在且不可转让”）；到了近代，尽管洛克在《人类理智论》卷二第 27 章改用连续意识记忆重塑“人格同一性”，康德以道德自律重塑“人格尊严”，二者仍是在回应与改写波爱修留下的“个体理性实体”古典定义。",
+            "sources": [
+              {
+                "label": "SEP · Boethius §5.3",
+                "url": "https://plato.stanford.edu/entries/boethius/"
+              },
+              {
+                "label": "Project Gutenberg · The Theological Tractates (Contra Eutychen)",
+                "url": "https://www.gutenberg.org/ebooks/13316"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

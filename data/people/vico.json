@@ -4,49 +4,388 @@
   "shortName": "维柯",
   "latin": "Giambattista Vico",
   "aliases": [
-    "詹巴蒂斯塔·维柯"
+    "詹巴蒂斯塔·维柯",
+    "维科"
   ],
   "born": 1668,
   "died": 1744,
   "dates": "1668–1744",
   "era": "modern",
   "domain": "politics",
-  "maturity": "catalog",
-  "summary": "近代历史哲学与文化人类学的先驱奇才。当整个欧洲沉醉于笛卡尔几何理性时，维柯逆流提出“真理即创造”（verum factum）：自然由上帝创造，唯有历史、语言、神话与制度是人类亲手创造的，因而人能真正从内部理解历史科学。",
+  "maturity": "deep",
+  "summary": "近代历史哲学、人文诠释学与文化人类学的先驱奇才。当欧洲思想界倾倒于笛卡尔几何分析方法时，维柯逆流而上，在《论最古老的意大利人的智慧》中提出“真理即创造”（verum ipsum factum），进而在《新科学》中宣告：自然界由上帝造就，唯有语言、神话、法律与制度构成的“民政世界”出自人类之手，故人类得以从心灵演变内部科学理解历史；他以“诗性智慧”、三时代循环与“反思的野蛮”重塑了现代人对历史与文化的认知。",
+  "scopeNote": "维柯毕生栖居那不勒斯，自 1699 年起长期担任那不勒斯大学修辞学教授，1723 年竞聘民法教席落选后反而倾力完成平生巨构。早期重要著作包括就职讲演增订本《论我们时代的研究方法》（1709，旨在增补培根学术图谱并捍卫人文修辞教育）与仅完成形而上学卷的拉丁文论著《论最古老的意大利人的智慧》（1710），以及《普遍法权》（1720–1722）。核心代表作《新科学》（Scienza Nuova）生前历经三次巨幅改写：1725 年初版（第一版，常称 SN 1725）、1730 年第二版（改组为五卷并添卷首寓意版画），以及逝世当年问世的 1744 年第三版定本（SN 1744，共 1112 节，学界通称标准本）；另有应邀撰写并续补的《维柯自传》（1728 / 1731），自陈以柏拉图、塔西佗、培根与格劳秀斯为“四大宗师”。",
   "source": "https://plato.stanford.edu/entries/vico/",
+  "additionalSources": [
+    {
+      "label": "IEP · Giambattista Vico",
+      "url": "https://iep.utm.edu/vico/"
+    },
+    {
+      "label": "SEP · Philosophy of History and Historiography",
+      "url": "https://plato.stanford.edu/entries/history/"
+    },
+    {
+      "label": "Project Gutenberg · Croce, The Philosophy of Giambattista Vico",
+      "url": "https://www.gutenberg.org/ebooks/52814"
+    },
+    {
+      "label": "Project Gutenberg · Michelet 法译《历史哲学原理》（新科学选译）",
+      "url": "https://www.gutenberg.org/ebooks/43307"
+    }
+  ],
+  "corpus": {
+    "note": "意大利文权威校本长期以 Fausto Nicolini 编 Laterza 出版社八卷本 Opere 为基准——学界通行引注《新科学》1744 年第三版（SN 1744）即采用 Nicolini 编定的连续节号 §§1–1112（现代新校本见 Andrea Battistini 编 Mondadori 两卷本 Opere, 1990）。英译经典见 Thomas Goddard Bergin & Max Harold Fisch 合译《新科学》第三版全本（Cornell UP, 1948/1984，保留 Nicolini 节号）、L. M. Palmer 译《论最古老的意大利人的智慧》（Cornell UP, 1988）、Elio Gianturco 译《论我们时代的研究方法》（Cornell UP, 1990）及 Fisch & Bergin 译《维柯自传》；中文通行朱光潜经典译本《新科学》（人民文学出版社/商务印书馆）与张小勇等译本。",
+    "references": [
+      {
+        "label": "SEP · Giambattista Vico 主条目",
+        "url": "https://plato.stanford.edu/entries/vico/"
+      },
+      {
+        "label": "Cornell UP · The New Science of Giambattista Vico（Bergin & Fisch 译本）",
+        "url": "https://www.cornellpress.cornell.edu/book/9780801492655/the-new-science-of-giambattista-vico/"
+      },
+      {
+        "label": "Cornell UP · The Autobiography of Giambattista Vico（Fisch & Bergin 译本）",
+        "url": "https://www.cornellpress.cornell.edu/book/9780801490880/the-autobiography-of-giambattista-vico/"
+      },
+      {
+        "label": "Cornell UP · On the Study Methods of Our Time（Gianturco 译本）",
+        "url": "https://www.cornellpress.cornell.edu/book/9780801497780/on-the-study-methods-of-our-time/"
+      }
+    ]
+  },
   "keywords": [
     "真理即创造",
-    "新科学",
     "诗性智慧",
-    "历史循环"
+    "想象共相",
+    "共通感",
+    "理想永恒历史",
+    "反思的野蛮"
+  ],
+  "featuredWorkTitles": [
+    "新科学",
+    "论最古老的意大利人的智慧",
+    "论我们时代的研究方法"
   ],
   "themes": [
     {
       "id": "vico:theme:verum-factum",
       "title": "“真理即创造”与反笛卡尔认识论",
-      "guide": "批判笛卡尔把清晰几何直观当作唯一真理标准而贬低历史与修辞；人只能彻底理解自己所创造之物，因而“民政世界”的历史文化比自然界更具内在可理解性。",
+      "guide": "正面挑战笛卡尔以“清晰明白的几何直观”作为唯一真理判准的独断。维柯借拉丁语词源提出“真与造互换”（verum et factum convertuntur）：唯创造者能彻底洞察事物的生成原因；自然由上帝造就，人类充其量只获外在表象，但数学公设与全部语言、法律、历史构成的“民政世界”出自人类之手，因而人文历史科学具有不亚于甚至超越自然物理的内在确定性。",
+      "workIds": [
+        "vico:work:de-antiquissima",
+        "vico:work:new-science",
+        "vico:work:study-methods"
+      ]
+    },
+    {
+      "id": "vico:theme:humanistic-topica",
+      "title": "修辞论题学、共通感与才智",
+      "guide": "批评现代教育迷信笛卡尔批判分析而过早扼杀青年的记忆、想象与修辞辨析能力。维柯重申人文传统中的论题学（topica）、实践审慎（prudentia）与社群判断力“共通感”（sensus communis），强调人类借以联结殊异事物、开创新意的创造力不是僵化三段论推演，而是敏锐综合的“才智”（ingenium），这一脉络在 20 世纪被伽达默尔确立为精神科学诠释学的奠基石。",
+      "workIds": [
+        "vico:work:study-methods",
+        "vico:work:de-antiquissima",
+        "vico:work:autobiography"
+      ]
+    },
+    {
+      "id": "vico:theme:poetic-wisdom",
+      "title": "诗性智慧、想象共相与“真正的荷马”",
+      "guide": "破除启蒙学者以当代抽象理性去倒推上古文明的“学者自负”。维柯揭示早期先民并无哲学概念，而是凭借充沛感官与具象隐喻构造世界（诗性智慧）：雷鸣即朱庇特发怒，勇武即阿喀琉斯——这种“想象共相”（universali fantastici）正是神话、礼仪与原始法权的真正母体，而荷马史诗亦非孤立哲人的寓言创作，而是英雄时代整个希腊民族集体吟唱的口述历史。",
       "workIds": [
         "vico:work:new-science"
       ]
     },
     {
-      "id": "vico:theme:poetic-wisdom",
-      "title": "诗性智慧与民族历史三阶段",
-      "guide": "揭示早期人类并非靠抽象哲学而是靠隐喻、神话与仪式理解世界（诗性智慧），各民族皆历经神权、英雄与平民理性三时代并面临“复归”循环。",
+      "id": "vico:theme:corso-ricorso",
+      "title": "理想永恒历史、天命护理与“反思的野蛮”",
+      "guide": "将哲学的“真理”与语文学考证的“确凿事实”结为同盟，勾勒各民族共同经历的神权时代、英雄时代与平民理性时代三重演进进程（corso）。维柯同时以“目的异化”诠释天命护理（provvidenza）如何把人类狭隘私欲引导成公义制度，却冷峻警告：当高度理性的文明滑向唯利是图、诡辩孤立的“反思的野蛮”（barbarie della riflessione），社会将在内部瓦解并坠入历史复归（ricorso）。",
       "workIds": [
-        "vico:work:new-science"
+        "vico:work:new-science",
+        "vico:work:autobiography"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "vico:theme:humanistic-topica",
+      "to": "vico:theme:verum-factum",
+      "label": "认识论升华",
+      "note": "在《论我们时代的研究方法》为人文修辞、共通感与实践审慎辩护的基础上，《论最古老的意大利人的智慧》将反笛卡尔立场提炼为“真理即创造”的严密认识论公理。"
+    },
+    {
+      "from": "vico:theme:verum-factum",
+      "to": "vico:theme:poetic-wisdom",
+      "label": "历史转向",
+      "note": "《新科学》把“真理即创造”的领地从抽象几何推向人类亲手建构的民政历史，发现打开上古历史大门的钥匙恰恰在于破译前理性时代的“诗性智慧”与想象共相。"
+    },
+    {
+      "from": "vico:theme:poetic-wisdom",
+      "to": "vico:theme:corso-ricorso",
+      "label": "演进律展开",
+      "note": "由感官隐喻逐步演化出英雄礼法与平等理性，这正是各民族语言、法权与政体同步经历神权—英雄—平民三阶段并面向“历史复归”的理想永恒进程。"
+    },
+    {
+      "from": "vico:theme:humanistic-topica",
+      "to": "vico:theme:corso-ricorso",
+      "label": "危机呼应",
+      "note": "片面崇拜冷冰冰的几何分析、轻弃共通感与社群纽带的现代理智偏执，在晚年《新科学》结语中被诊断为足以摧毁成熟文明的“反思的野蛮”。"
+    }
+  ],
   "works": [
     {
       "id": "vico:work:new-science",
       "title": "新科学",
-      "aliases": [],
-      "year": "1725 / 1744",
+      "aliases": [
+        "Scienza Nuova",
+        "关于各民族共同本性的新科学原理"
+      ],
+      "year": "1725 / 1730 / 1744",
+      "maturity": "deep",
+      "description": "近代历史哲学、比较神话学与文化社会学的奠基巨著。历经 1725 年初版、1730 年重组与 1744 年第三版定稿，维柯将哲学思辨与语文学考证融为一炉，借“真理即创造”和“诗性智慧”揭示各民族共同演进的“理想永恒历史”，并破天荒地将荷马还原为古代希腊民族的集体诗性人格。",
+      "attribution": "1725 年初版（SN 1725），1730 年大幅改组为五卷第二版，1744 年临终定稿第三版（SN 1744，学界引注通行基准）",
+      "edition": "卷首寓意图解与五卷正文加结语（Nicolini 标准节号 §§1–1112）；英译 Bergin & Fisch (Cornell UP 1984)；中译朱光潜（商务印书馆）",
+      "source": "https://www.cornellpress.cornell.edu/book/9780801492655/the-new-science-of-giambattista-vico/",
+      "catalog": "https://plato.stanford.edu/entries/vico/",
+      "readingNote": {
+        "title": "全书导读：《新科学》为何敢称“新”？——哲学与语文学的伟大联姻",
+        "summary": "维柯反对把历史拆成互不往来的抽象哲学与琐碎史料，他用“哲学观真理、语文学察确凿事实”打造出一门与近代物理学并驾齐驱的历史科学。",
+        "location": "Scienza Nuova (1744), Idea of the Work & Books I–V + Conclusion（§§1–1112）",
+        "closeReading": "初读《新科学》常觉其体例奇特——既有仿几何学公理的 114 条“要素”，又充斥词源考据与神话掌故。把握全书只需紧扣五卷递进脉络：1）**卷一（原则建立，§§1–360）**：以年表、公理与原则立起地基，揭穿“民族自负”与“学者自负”，借 §331 宣布人类自己创造了民政世界，并指出宗教、婚姻与丧葬三项制度构成一切文明的共通基岩；2）**卷二（诗性智慧，§§361–779）**：占全书近半篇幅的理论心脏，说明原始人类用肉身感官和隐喻思维创造神话、语言、家庭、法权与政治；3）**卷三（发现真正的荷马，§§780–914）**：以荷马问题作为检验新方法的试金石；4）**卷四与卷五（进程与复归，§§915–1112）**：把语言、文字、法律与政体统一归入神权—英雄—平民三时代循环，最后在 §1106 留下关于“反思的野蛮”的千古警世箴言。",
+        "sources": [
+          {
+            "label": "SEP · Giambattista Vico §3 The New Science",
+            "url": "https://plato.stanford.edu/entries/vico/"
+          },
+          {
+            "label": "IEP · Giambattista Vico",
+            "url": "https://iep.utm.edu/vico/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "vico:work:new-science:sec:book1-principles",
+          "kind": "volume",
+          "name": "卷一《原则的建立》§§114–360·“真理即创造”、两大自负与人类三项普遍制度",
+          "title": "《新科学》卷一《原则的建立》§§114–360·“真理即创造”、两大自负与人类三项普遍制度",
+          "location": "Book I, Section II（Elements §§114–329）& Section III–IV（Principles & Method §§330–360, 尤 §331–349）",
+          "text": "卷一首先借 114 条公理揭破阻碍历史认识的**两大自负**：**“民族自负”**（各民族竞相夸称自家起源最古，§125）与**“学者自负”**（学者总误以为自己熟知的抽象哲学早就为远古先民所拥有，§127），并批评格劳秀斯、塞尔登与普芬道夫等自然法大师将成熟理性强行投射给洪荒人类（§§318, 329）。随即，**§331** 迸发出照亮全书的黑夜明光：**“这个民政世界确实是由人类自己创造的，因此它的原则必然可以而且应当在我们人类心灵自身的各种演变（modificazioni）中去寻找。”**哲学家们耗尽心血研究唯有造物主方能洞悉的自然界，却忽视了最可供人类真正认识的自身历史世界！据此，维柯指出全球彼此隔绝的民族虽习俗各异，却无一例外共有三项**普遍永恒的人类制度**：信仰神明（宗教）、庄严婚配（婚姻）与埋葬先人（丧葬）（§§332–333），而哲学与语文学的结合将从这些制度中发掘出支配万邦的共通心理辞典（§§138–140, 342–349）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/vico/",
+          "readingNote": {
+            "title": "精读要点：从 §331 看维柯如何把“真理即创造”从数学课堂搬进人类历史剧场",
+            "summary": "哲学求普遍必然之“真”（verum），语文学查人类自由意志造就之“确”（certum）；唯有二者合流，历史才不再是偶然掌故堆砌，而成为严格科学。",
+            "location": "SN 1744 §§125–127（两大自负）、§§138–140（哲学与语文学）、§§331–333（核心原则与三制度）、§349",
+            "closeReading": "细读卷一须牢牢把握三处核心思想机制：1）**对近代自然法学派的“历史化”改造**：格劳秀斯虽是维柯尊奉的“四大宗师”之一，但维柯严厉指出自然法大师们犯了典型的“学者自负”——以为洪荒时期的自然人一上来就具备平等理性与契约意识；真实自然法其实是从迷信恐惧与英雄习惯里一步步历史演化出来的；2）**“真”（verum）与“确”（certum）的辩证（§§138–140）**：以往哲学家只看抽象理性而轻视历史事实，语文学家只啃典籍铭文而欠缺普遍原理；维柯的新科学要求用哲学洞察事实背后的必然人性演变，用语文学确证哲学推演的历史真实；3）**深远回响**：马克思在《资本论》第一卷第 15 章著名脚注中公开引述 §331 精髓（“人类史同自然史的区别在于，人类史是我们自己制造的，而自然史不是我们制造的”），将其转化为构建批判技术史与唯物史观的认识论灵感。",
+            "sources": [
+              {
+                "label": "SEP · Giambattista Vico §3",
+                "url": "https://plato.stanford.edu/entries/vico/"
+              },
+              {
+                "label": "SEP · Philosophy of History and Historiography",
+                "url": "https://plato.stanford.edu/entries/history/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "vico:work:new-science:sec:book2-poetic-wisdom",
+          "kind": "volume",
+          "name": "卷二《诗性智慧》§§361–779·想象共相、雷鸣朱庇特与隐喻逻辑",
+          "title": "《新科学》卷二《诗性智慧》§§361–779·想象共相、雷鸣朱庇特与隐喻逻辑",
+          "location": "Book II（Poetic Wisdom §§361–779，尤 §§374–385, 404–409）",
+          "text": "占全书篇幅最大的卷二彻底推翻了“神话是古代哲人为教化愚民而编造的精巧寓言”这一流传千年的偏见。维柯指出，大洪水之后游荡于莽林中的原始巨人迟钝粗野、理性尚未萌发，却拥有极其强健的感官与惊人的**想象力（fantasia）**（§§374–376）。当苍穹首次电闪雷鸣，受惊的先民把整个天空想象成一个因暴怒而发出咆哮的巨大活体——**朱庇特**由此诞生（§§377–379）；敬畏迫使他们停止滥交、携伴躲入洞穴，从而催生了宗教、羞耻感、婚姻、家族与定居农耕。原始先民因此是天生的“神学诗人”：他们不会使用抽象类概念（理智共相），而是通过具象人格化的**想象共相（universali fantastici）**把握世界——阿喀琉斯就是一切勇武英雄的原型，奥德修斯就是一切机智谋略的化身（§403）；同样，**隐喻、转喻与提喻**绝非文人卖弄的修辞点缀，而是原始人类借自身肉体投射理解宇宙（如山脚、河口、天怒）的根本认知模式（§§404–409）。",
+          "editorialPassage": true,
+          "reference": "https://iep.utm.edu/vico/",
+          "readingNote": {
+            "title": "精读要点：“想象共相”为什么是打开整部《新科学》的“万能钥匙”？",
+            "summary": "维柯坦言自己耗费二十年心血才克服现代人的思维习惯，真正领悟到先民不是“拙劣的哲学家”，而是用诗意具象建构整套生活世界的创造者。",
+            "location": "SN 1744 §§34, 374–385（诗性形而上学与雷鸣朱庇特）、§§400–409（诗性逻辑与隐喻）",
+            "closeReading": "理解卷二需紧扣两项突破性洞见：1）**人因无知而以己度物（§180, §405）**：现代理性通过抽象剥离感性去定义自然，而原始诗性形而上学恰恰相反——人越不理解某事物，越倾向把自身肉体器官与激情投射进去，把无生命自然化作活生生的神灵；因此“诗性逻辑”并非对客观世界的歪曲，而是人类心灵借以从野蛮恐惧中建起秩序与意义的原初理性；2）**“诗性”贯穿一切制度**：卷二不仅讨论诗性逻辑，还依次展开诗性道德、诗性经济（家长制与保护人制度）、诗性政治（贵族英雄城邦）、诗性地理与诗性宇宙，意味着法律、国家与社会分层最初都诞生于庄严的象征仪式与神话叙事之中——这种把语言、神话与制度视作有机整体的“文化历史主义”，深刻预告了赫尔德、浪漫派、卡西尔《符号形式哲学》与现代结构人类学。",
+            "sources": [
+              {
+                "label": "SEP · Giambattista Vico §3",
+                "url": "https://plato.stanford.edu/entries/vico/"
+              },
+              {
+                "label": "IEP · Giambattista Vico",
+                "url": "https://iep.utm.edu/vico/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "vico:work:new-science:sec:book3-true-homer",
+          "kind": "volume",
+          "name": "卷三《发现真正的荷马》§§780–914·作为希腊民族集体诗性人物的荷马",
+          "title": "《新科学》卷三《发现真正的荷马》§§780–914·作为希腊民族集体诗性人物的荷马",
+          "location": "Book III（Discovery of the True Homer §§780–914，尤 §§780–809, 873–890）",
+          "text": "卷三把卷二的“想象共相”学说付诸一场惊世骇俗的古典语文学革命。自柏拉图与普鲁塔克以来，西方传统始终把荷马神化为博通深奥哲理的绝世个人诗人；维柯却细查《伊利亚特》与《奥德赛》文本内部无法掩盖的粗犷残酷、诸神市井争吵、多地区方言混杂以及两部史诗间明显的时代风俗落差（§§780–805），断然指出荷马绝无可能是一位怀揣抽象玄思的哲人。恰恰相反，**真正的荷马根本不是某一个历史个体，而是一个“想象共相”或英雄诗性人物——即古代希腊民族自身在英雄时代借无数盲人游吟诗人（rhapsodes）之口世代传唱集体历史的总化身（§873）**。正因如此，古代各希腊城邦才争相自称是荷马故乡（因为每一城邦都在史诗里认出了自家祖先的吟唱与方言），而荷马失明的传说也恰与民间游吟艺人凭惊人记忆口耳相传的习俗相互印证（§871）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/vico/",
+          "readingNote": {
+            "title": "精读要点：比沃尔夫早半个世纪破解“荷马问题”——为何《荷马史诗》不是失败的哲学，而是最高的史料？",
+            "summary": "拆掉“哲人荷马”的神坛并非贬低荷马，而是把荷马归还给英雄时代的活历史，并颠覆了“哲学成熟度越高诗歌就越伟大”的启蒙线性史观。",
+            "location": "SN 1744 §§780–809（驳荷马玄奥智慧）、§§873–879（荷马即希腊民族集体诗性人物）、§§902–904",
+            "closeReading": "卷三在古典学史与美学史上具有双重里程碑意义：1）**开启现代“荷马问题”研究**：维柯以历史语言学与文化演化论拆解单一作者神话，比德国古典学家 F. A. 沃尔夫《荷马导论》（1795）早整整半个世纪，连沃尔夫后来都撰专文致敬维柯；2）**历史不可逆的艺术审美洞见（§821, §896）**：维柯借阿喀琉斯代表早年炽热狂暴的《伊利亚特》、奥德修斯代表晚年机巧反思的《奥德赛》，提出了一个震惊启蒙时代的观点——真正崇高的史诗只能诞生于想象力浑厚、抽象概念尚未干涸的英雄时代，因此**高度理性的文明在科学法权上进步了，在伟大史诗创造力上却必然伴随不可挽回的丧失**。这种拒斥“一切文化维度同步进步”的敏锐眼光，正是以赛亚·伯林将维柯奉为“反启蒙多元化先驱”的核心依据。",
+            "sources": [
+              {
+                "label": "SEP · Giambattista Vico §§1, 3",
+                "url": "https://plato.stanford.edu/entries/vico/"
+              },
+              {
+                "label": "Cornell UP · The New Science of Giambattista Vico",
+                "url": "https://www.cornellpress.cornell.edu/book/9780801492655/the-new-science-of-giambattista-vico/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "vico:work:new-science:sec:books4-5-corso-ricorso",
+          "kind": "volume",
+          "name": "卷四至卷五与结语 §§915–1112·三时代进程、天命护理与“反思的野蛮”",
+          "title": "《新科学》卷四至卷五与结语 §§915–1112·三时代进程、天命护理与“反思的野蛮”",
+          "location": "Book IV（§§915–1045）、Book V（§§1046–1096）& Conclusion（§§1097–1112，尤 §1106, §1108）",
+          "text": "卷四全景勾勒各民族在时间中必然经历的**三时代进程（corso）**：**神权时代**（神明凭兆头与神谕统治、使用象形神圣符号）、**英雄时代**（贵族以出身与武勇凌驾平民、使用纹章隐喻与严苛字面法权）以及**人的时代**（理性觉醒、承认人人本性平等、使用通俗字母文字、以理性衡平立法并建立自由平民共和国或仁慈君主国，§§915–979）。维柯在结语盛赞**天命护理（provvidenza）**的奇妙作用：人类本出于凶残、贪婪与野心各自逐利，却在无意间借社会机制将其转化为国防、商业与政治秩序（§132, §1108）。然而卷五与 **§1106** 随即敲响振聋发聩的警钟：一旦步入高度理性化的人的时代，腐化便会滋生出比洪荒时期“感官的野蛮”更加阴险可怕的**“反思的野蛮”（barbarie della riflessione）**——人们口吐温雅辞令却心怀阴谋算计，在繁华都市的拥挤人群中陷入彻底的精神孤寂，彼此像恶毒野兽般拆台吞噬；至此天命只得借内战、外族征服或文明崩解令其重返粗朴虔诚的新开端，展开如中世纪封建时代重演英雄时代一般的**历史复归（ricorso）**（§§1046–1056, 1106）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/vico/",
+          "readingNote": {
+            "title": "精读要点：从“目的异化”到“反思的野蛮”——维柯的循环论是宿命悲观，还是现代性预警？",
+            "summary": "维柯以天命引导私欲成公善预告了黑格尔“理性的狡计”，却不像进步主义那样相信历史直线抵达终点，而是把极端原子化与狡猾冷漠视作文明自毁的临界点。",
+            "location": "SN 1744 §§915–979（三时代对应谱系）、§§1046–1056（中世纪复归）、§1106（反思的野蛮）、§1108（天命与私欲转化）",
+            "closeReading": "精读卷四、卷五及结语最宜辨明两项极易被简化的命题：1）**天命护理与“非意图后果”**：维柯反复强调天命护理并非靠奇迹外力强行干预历史，而是通过人类自身激情与制度互动的“自然途径”运作——这既呼应曼德维尔与亚当·斯密的“看不见的手”，更直接先于黑格尔的“理性的狡计”；但与启蒙单线乐观论不同，维柯坚称理性本身不能自动维系共同体；2）**“感官的野蛮”vs“反思的野蛮”（§1106）**：洪荒粗野虽凶猛却坦直尚武，尚能凭敬畏与荣誉缔结信任；而过度启蒙、脱离宗教敬畏与共通感的“反思的野蛮”以高度发达的工具理智掩饰彻底的自我中心，把法律与言辞变成坑害亲友的凶器。正因如此，维柯的 `ricorso`（复归）并非机械原地打转，而是在揭示任何文明若丧失社群凝聚力与敬畏底线，都可能从理性的巅峰陡然跌回新的野蛮。",
+            "sources": [
+              {
+                "label": "SEP · Giambattista Vico §3",
+                "url": "https://plato.stanford.edu/entries/vico/"
+              },
+              {
+                "label": "IEP · Giambattista Vico",
+                "url": "https://iep.utm.edu/vico/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vico:work:de-antiquissima",
+      "title": "论最古老的意大利人的智慧",
+      "aliases": [
+        "De antiquissima Italorum sapientia",
+        "论从拉丁语词源发掘最古老的意大利人的智慧"
+      ],
+      "year": "1710",
+      "maturity": "deep",
+      "description": "维柯早期最具原创性的拉丁文形而上学与认识论论著（原规划含形而上学、物理学、伦理学三卷，仅刊行第一卷《形而上学卷》）。借剖析拉丁语中 verum（真）与 factum（造）同义的词源线索，首次系统提出“真理即创造”公理以狙击笛卡尔“我思”基础主义，并借“形而上学点”“努力（conatus）”与“才智（ingenium）”重构物理生成与人类创造力理论。",
+      "attribution": "1710 年那不勒斯初版，仅完成第一卷《形而上学卷》（Liber metaphysicus），1711–1712 年维柯并撰《两篇答辩》回应《意大利文人杂志》匿名批评",
+      "edition": "《形而上学卷》共八章；英译 L. M. Palmer (Cornell UP 1988) 与 Jason Taylor 译、Robert Miner 导言拉英对照本 (Yale UP 2010)",
+      "catalog": "https://plato.stanford.edu/entries/vico/",
+      "readingNote": {
+        "title": "全书导读：从拉丁语词源劈开笛卡尔主义铁幕——《新科学》之前的认识论实验室",
+        "summary": "本书虽仍保留了维柯后来在《新科学》中放弃的“古代意大利深奥哲人智慧”假说，却正是在这里锻造出奠基其毕生思想的 verum-factum 公理与 ingenium 概念。",
+        "location": "De antiquissima Italorum sapientia, Liber metaphysicus, Chs. I–VIII（1710）",
+        "closeReading": "阅读这部 1710 年的早期杰作，关键在于看出它与 1744 年《新科学》之间“破”与“立”的演变：1）**一脉相承的认识论核心**：第 1 章首次将“真与造互换”（verum et factum convertuntur）铸成反击笛卡尔“我思故我在”的利剑，指出怀疑论者并非不意识到自己在思考（那是意识 conscientia，不是科学 scientia），而是不知道思维得以生成的内在原因；2）**向历史转向前的过渡形态**：此时维柯尚未发现“民政历史世界”才是人类创造力的最大舞台，他仍主要以几何学与实验物理学作为人类构造知识的典范，且一度误以为拉丁语里藏着古代伊特鲁里亚与爱奥尼亚哲人的玄奥形而上学（这恰恰是他在《新科学》里亲手清算的“学者自负”！）。正因如此，把本书与《新科学》对读，能清晰追踪一位大师如何自我超越、最终跃入历史哲学新大陆。",
+        "sources": [
+          {
+            "label": "SEP · Giambattista Vico §2 Early Works",
+            "url": "https://plato.stanford.edu/entries/vico/"
+          },
+          {
+            "label": "IEP · Giambattista Vico",
+            "url": "https://iep.utm.edu/vico/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "vico:work:de-antiquissima:sec:ch1-verum-factum",
+          "kind": "chapter",
+          "name": "第 1 章《论真与造》·真理即创造（Verum Factum）与驳笛卡尔“我思”",
+          "title": "《论最古老的意大利人的智慧》第 1 章《论真与造》·真理即创造（Verum Factum）与驳笛卡尔“我思”",
+          "location": "Liber metaphysicus, Ch. I §§1–4（1710）",
+          "text": "第 1 章开篇从古代拉丁人将 **verum（真）** 与 **factum（已造之物）** 互换使用的语言习惯切入，确立全书第一原理：**“真理正是被创造出来的东西”（verum esse ipsum factum）**（I.1）。由此衍生出神人知识划界：上帝是万物的第一创造者，掌握事物生成的全部内在要素，故唯上帝拥有立体完满的**理智洞见（intelligere）**；有限人类只能从外部拼凑自然界表面轮廓（cogitare），因此自然科学充其量是概然性的。相反，当人类在心智中借点、线、面自主构作**几何学与算术**时，人便如同几何世界的造物主，能够按生成法则进行严格证明——**“我们之所以能证明几何真理，乃是因为我们创造了它们”**（I.2）。以此为剑，维柯直刺笛卡尔《沉思集》基石（I.4）：笛卡尔以为“我思故我在”击溃了怀疑论，但怀疑论者从未否认自己拥有思维的**意识（conscientia）**；他们否认的是人能借此获得关于自身存在原因的**科学知识（scientia）**——因为我并非创造出我自己的原因！",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/vico/",
+          "readingNote": {
+            "title": "精读要点：区分“意识（conscientia）”与“科学（scientia）”——维柯击中笛卡尔基础主义的致命一枪",
+            "summary": "即使我清清楚楚感到自己在思想，这种主观明证性也只证明了一件心理事实，绝不等于洞悉了思维主体如何生成的因果真理。",
+            "location": "De antiquissima, Ch. I §§1–4（verum-factum、几何构造与驳笛卡尔“我思”）",
+            "closeReading": "精读第 1 章可清晰辨识维柯反笛卡尔认识论的独创锋芒：1）**把“科学”重新定义为“生成原因之知”（per causas）**：维柯借亚里士多德与霍布斯的“发生定义”传统，把知识标准从笛卡尔静观式的“清晰明白表象”（心理确定性）扭转为动力式的“动手构造法则”；2）**精准拆解笛卡尔“我思”**：维柯指出，即便普劳图斯喜剧里糊涂的奴隶索西亚也能清楚意识到自己在思考、在存在，但这只是无须证明的日常意识（conscientia），而不是洞悉生成机制的科学（scientia）；若连心灵自身如何构成、心灵与肉体如何交感都无法靠内省构造出来，笛卡尔把“我思”当作全部科学第一原理便成了空壳；3）**通向实验科学与历史科学的双轨**：维柯并非反对实验科学——恰恰相反，他赞赏培根与伽利略式的实验，因为在可控实验里人类至少局部“仿造”了自然过程；而当他十余年后意识到整个文明史正是人类集体亲手造就的巨型作品时，`verum-factum` 便瞬间爆发出创立现代历史哲学的惊人威力。",
+            "sources": [
+              {
+                "label": "SEP · Giambattista Vico §2",
+                "url": "https://plato.stanford.edu/entries/vico/"
+              },
+              {
+                "label": "IEP · Giambattista Vico",
+                "url": "https://iep.utm.edu/vico/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "vico:work:de-antiquissima:sec:ch4-7-conatus-ingenium",
+          "kind": "chapter",
+          "name": "第 4、7 章·形而上学点、努力（Conatus）与人类创造才智（Ingenium）",
+          "title": "《论最古老的意大利人的智慧》第 4、7 章·形而上学点、努力（Conatus）与人类创造才智（Ingenium）",
+          "location": "Liber metaphysicus, Ch. IV §§1–3（形而上学点与努力）& Ch. VII §§1–5（官能、才智与论题法）",
+          "text": "为了架通不可分割的形而上神圣本源与无限可分的广延物理世界之间的鸿沟，第 4 章提出了著名的**“形而上学点”（puncta metaphysica）**与**“努力”（conatus）**学说。维柯既拒绝把物质简单等同于呆板几何广延的笛卡尔物理学，又反对伊壁鸠鲁式机械原子论，主张在广延物体之前存在着非广延的动力潜能——即作为运动开端与内在趋向的 `conatus`（努力/微动），它如几何点生出线条般把神圣的生成活力传导进运动变化之中（IV.1–2）。第 7 章随即转向人类心灵的创造官能，极力推崇被理性主义学派贬低的**才智（ingenium）**与**记忆/想象**：不同于仅仅检验既有前提是否无矛盾的批判分析（critica），`ingenium` 是发现遥远殊异事物之间隐秘相似性并加以综合联结的敏锐能力（VII.4）。维柯断言，**才智是人类一切技艺、隐喻、几何发明与科学发现的真正母体**，而培养才智的摇篮正是广涉诸般论点与语境的古典**论题学（topica）**。",
+          "editorialPassage": true,
+          "reference": "https://iep.utm.edu/vico/",
+          "readingNote": {
+            "title": "精读要点：从物理动力 conatus 到伦理克制与创造才智 ingenium 的思想伏笔",
+            "summary": "早期形而上学中的“努力”与“才智”并非死掉的旧概念，它们在后来的《新科学》里脱胎换骨，分别演变为道德自我克制与原始诗性隐喻的源泉。",
+            "location": "De antiquissima, Ch. IV（puncta metaphysica & conatus）与 Ch. VII（ingenium、topica 与 critica 之辨）",
+            "closeReading": "细读第 4 章与第 7 章能看到维柯早期与晚期体系之间极为迷人的概念变形：1）**从“形而上学点”到莱布尼茨式活力论共鸣**：维柯借古希腊埃利亚学派芝诺之名构想非广延的动力点与 `conatus`，与莱布尼茨几乎同时期批判笛卡尔“物质即惰性广延”、以单子与活力重建动力学有着惊人的时代共鸣；更关键的是，到了《新科学》（§340, §388），维柯将 `conatus` 彻底移入人类道德世界，指代雷鸣惊醒后原始巨人抑制兽欲、开启人类自由意志的精神努力；2）**论题学（topica）先于批判学（critica）（VII.5）**：维柯犀利指出，笛卡尔式的逻辑批判只能对“已经找到的命题”做真伪筛查，却根本教不会人如何发现新问题、提出新假设；正如自然先让孩子长出想象与记忆而后才发育抽象推理，教育与学术必须先借 `topica` 磨砺发现相似性的 `ingenium`，否则冷酷的分析批判只会让头脑变得贫瘠干枯。",
+            "sources": [
+              {
+                "label": "SEP · Giambattista Vico §2",
+                "url": "https://plato.stanford.edu/entries/vico/"
+              },
+              {
+                "label": "IEP · Giambattista Vico",
+                "url": "https://iep.utm.edu/vico/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vico:work:study-methods",
+      "title": "论我们时代的研究方法",
+      "aliases": [
+        "De nostri temporis studiorum ratione",
+        "论当今时代的学术研究方法"
+      ],
+      "year": "1709",
       "maturity": "guided",
-      "description": "近代历史哲学奠基巨著，将语文学、神话学、法学与哲学熔为一炉，探寻支配各民族兴衰演变的“理想永恒历史”。",
+      "description": "维柯 1708 年 10 月在那不勒斯大学开学典礼所作拉丁文讲演的增订刊本（1709）。旨在增补弗朗西斯·培根的学术图谱，系统比较古今治学方法之得失：在肯定近代科学仪具与分析优势的同时，严正警示笛卡尔几何法独霸教育将摧毁公民生活赖以运转的“共通感”（sensus communis）、实践审慎（prudentia）、修辞雄辩与历史想象，20 世纪被伽达默尔《真理与方法》奉为人文诠释学复兴的经典源头。",
+      "attribution": "1708 年 10 月 18 日开学讲演，1709 年大幅增订刊行于那不勒斯",
+      "edition": "共 15 节；英译 Elio Gianturco (Cornell UP 1990)",
+      "source": "https://www.cornellpress.cornell.edu/book/9780801497780/on-the-study-methods-of-our-time/",
+      "catalog": "https://plato.stanford.edu/entries/vico/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "vico:work:autobiography",
+      "title": "维柯自传",
+      "aliases": [
+        "Vita di Giambattista Vico scritta da se medesimo",
+        "詹巴蒂斯塔·维柯自传"
+      ],
+      "year": "1728 / 1731",
+      "maturity": "guided",
+      "description": "近代首部系统以第三人称思想史笔法写成的哲学家自传。应威尼斯学者波尔基亚伯爵之邀撰写，1728 年首刊并由维柯于 1731 年续补至《新科学》第二版问世，以反笛卡尔《谈谈方法》的自觉姿态，如实追溯自身由经院哲学、柏拉图主义、塔西佗史学、培根归纳法与格劳秀斯自然法（“四大宗师”）一步步蜕变为《新科学》创始人的漫长学术历程。",
+      "attribution": "1725 年写定初稿（1728 年刊），1731 年自撰续篇补述至 1730 年代初",
+      "edition": "英译 Max Harold Fisch & Thomas Goddard Bergin (Cornell UP 1944/1963)；中译陆晓光（生活·读书·新知三联书店）",
+      "source": "https://www.cornellpress.cornell.edu/book/9780801490880/the-autobiography-of-giambattista-vico/",
+      "catalog": "https://plato.stanford.edu/entries/vico/",
       "readingNote": null,
       "sections": []
     }

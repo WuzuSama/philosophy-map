@@ -4,50 +4,331 @@
   "shortName": "迈蒙尼德",
   "latin": "Moses Maimonides",
   "aliases": [
-    "摩西·迈蒙尼德"
+    "摩西·迈蒙尼德",
+    "拉姆巴姆（Rambam）",
+    "摩西·本·迈蒙"
   ],
   "born": 1138,
   "died": 1204,
   "dates": "1138–1204",
   "era": "medieval",
   "domain": "religion",
-  "maturity": "catalog",
-  "summary": "中世纪犹太哲学的最高权威。迈蒙尼德在《迷途指津》中致力于为精通亚里士多德哲学却困惑于圣经拟人化表述的读者化解张力，系统阐发“否定神学”，深刻影响了托马斯·阿奎那与斯宾诺莎。",
+  "maturity": "deep",
+  "summary": "中世纪犹太哲学与犹太律法学的最高权威。生于科尔多瓦而流寓埃及，兼具拉比法学家、宫廷御医与亚里士多德主义哲人三重身份；他在用犹太阿拉伯语写就的《迷途指津》中直面宗教信仰与理性科学之间的深层张力，系统建构彻底的“否定神学”，在世界创生与永恒之争中精妙界定人类理性的证明边界，并以理智流溢论重释先知、天意、恶与律法目的，深刻塑造了托马斯·阿奎那、斯宾诺莎与近代宗教哲学。",
+  "scopeNote": "迈蒙尼德 1138 年生于西班牙科尔多瓦（与阿威罗伊同城且仅小十二岁），1148 年因穆瓦希德王朝宗教迫害随家族流亡北非摩洛哥非斯，后经巴勒斯坦定居埃及福斯塔特（开罗），任阿尤布王朝萨拉丁宫廷御医及埃及犹太社群领袖（Nagid）。其一生著作横跨犹太教法与哲学两界：早年以犹太阿拉伯语撰成《密西拿注疏》（约 1168，其《先贤篇》导论即著名的伦理心理学名篇《八章论》）；中年以典雅拉比希伯来语编成十四卷巨制《托拉重述》（Mishneh Torah，1170–1180），首卷《知识之书》已将一神论与亚里士多德宇宙论铸入教法根基；晚年则以犹太阿拉伯语写成哲学巅峰《迷途指津》（Dalālat al-ḥāʾirīn，约 1190），旋即由撒母耳·伊本·提本译成希伯来文《Moreh Nevukhim》（1204）并经拉丁译本《Dux neutrorum》震撼拉丁经院学界。",
   "source": "https://plato.stanford.edu/entries/maimonides/",
+  "additionalSources": [
+    {
+      "label": "SEP · The Influence of Islamic Thought on Maimonides",
+      "url": "https://plato.stanford.edu/entries/maimonides-islamic/"
+    },
+    {
+      "label": "SEP · Divine Simplicity",
+      "url": "https://plato.stanford.edu/entries/divine-simplicity/"
+    },
+    {
+      "label": "SEP · Creation and Conservation",
+      "url": "https://plato.stanford.edu/entries/creation-conservation/"
+    },
+    {
+      "label": "IEP · Maimonides",
+      "url": "https://iep.utm.edu/maimonid/"
+    }
+  ],
+  "corpus": {
+    "note": "哲学主著《迷途指津》原文为希伯来字母拼写的犹太阿拉伯语（Dalālat al-ḥāʾirīn），标准校本为 Salomon Munk / Issachar Joel（Jerusalem 1931）；中世纪通行撒母耳·伊本·提本（Samuel ibn Tibbon）希伯来译本与拉丁译本 Dux neutrorum。现代英语学术界以 Shlomo Pines 精校直译本（University of Chicago Press 1963，附列奥·施特劳斯长篇导论）为唯一标准引用本，另通行 M. Friedländer 经典公版英译（1904）；中文有傅有德、李晋等译本与研究著作。法典《托拉重述》与伦理名篇《八章论》共同构成理解其哲学—教法体系的必读辅翼。",
+    "references": [
+      {
+        "label": "SEP · Maimonides 主条目",
+        "url": "https://plato.stanford.edu/entries/maimonides/"
+      },
+      {
+        "label": "SEP · The Influence of Islamic Thought on Maimonides",
+        "url": "https://plato.stanford.edu/entries/maimonides-islamic/"
+      },
+      {
+        "label": "Project Gutenberg · The Guide for the Perplexed（Friedländer 英译全文）",
+        "url": "https://www.gutenberg.org/ebooks/73584"
+      },
+      {
+        "label": "IEP · Maimonides 条目",
+        "url": "https://iep.utm.edu/maimonid/"
+      }
+    ]
+  },
   "keywords": [
     "迷途指津",
     "否定神学",
-    "理性与启示"
+    "创世与证明之限",
+    "先知理智—想象",
+    "理智天意与恶",
+    "律法理性目的"
+  ],
+  "featuredWorkTitles": [
+    "迷途指津",
+    "托拉重述",
+    "八章论"
   ],
   "themes": [
     {
       "id": "maimonides:theme:negative-theology",
-      "title": "否定神学与神圣超越性",
-      "guide": "任何肯定性谓词（如智慧、能力）用于上帝都隐含受造物的局限与复多；人越是通过“否定上帝不是什么”排除缺陷，就越接近对神圣单一性的真知。",
+      "title": "否定神学、神圣单一性与圣经释义",
+      "guide": "为化解精通哲学却困惑于圣经“神之手、神之怒”等拟人措辞的读者之迷惘，迈蒙尼德逐一辨析圣经多义词并确立严格的否定神学：上帝乃绝对单一的必然存在者，任何肯定性本质属性都会引入复多与受造局限；人只能通过“行动属性”认识神在自然中的作为，或通过不断“否定上帝不是什么”逼近真知，最高赞美归于沉默。",
+      "workIds": [
+        "maimonides:work:guide",
+        "maimonides:work:mishneh-torah"
+      ]
+    },
+    {
+      "id": "maimonides:theme:creation-prophecy",
+      "title": "创世论证明之限与先知理性",
+      "guide": "针对亚里士多德“世界永恒论”与《创世记》“无中生有”的正面撞击，迈蒙尼德敏锐划出人类理性的证明边界：亚里士多德对月下世界物理规律极为可靠，却未能严格演绎证明天体与宇宙永恒，由此为神圣自由意志创世与奇迹保留了理性空间；同时他承接法拉比传统，把先知阐释为理智与想象力俱臻完满者接收主动理智流溢的结果，而唯独摩西超越想象、纯以理智直契神谕。",
       "workIds": [
         "maimonides:work:guide"
       ]
     },
     {
-      "id": "maimonides:theme:creation-prophecy",
-      "title": "创世论限度与先知理性",
-      "guide": "指出亚里士多德的“世界永恒论”并未得到严格演绎证明，从而为启示创世论留出理性空间，并将先知理解为理智与想象力俱臻完善的立法者。",
+      "id": "maimonides:theme:providence-evil",
+      "title": "恶的根源、理智天意与约伯难题",
+      "guide": "回应“全善上帝何以容忍恶与义人受苦”的千古神义论难题，迈蒙尼德承接新柏拉图—亚里士多德思路，论证恶并非上帝创造的独立实体而是质料匮乏与人类无知恶行所致的缺失；进而在天意论中突破机械宿命与大众泛佑观，提出个体神圣护佑与人的理智现实化程度成正比，借《约伯记》揭示超越狭隘人类中心主义的宇宙视野。",
       "workIds": [
-        "maimonides:work:guide"
+        "maimonides:work:guide",
+        "maimonides:work:eight-chapters"
+      ]
+    },
+    {
+      "id": "maimonides:theme:law-perfection",
+      "title": "律法理性目的、德性中道与终极完善",
+      "guide": "拒绝把犹太教律法视作毫无理由的任意神圣命令，迈蒙尼德论证《托拉》全部诫命皆具双重理性目的——保障身体安宁与社会正义（外在福祉），并以此为阶梯培育灵魂的真理认知（内在福祉）；在《迷途指津》终章更将人类完善分为财富、体质、道德与理智四级，指向以认识上帝为根基而在人间效法神圣慈爱、公义与正直的实践归宿。",
+      "workIds": [
+        "maimonides:work:guide",
+        "maimonides:work:mishneh-torah",
+        "maimonides:work:eight-chapters"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "maimonides:theme:negative-theology",
+      "to": "maimonides:theme:creation-prophecy",
+      "label": "理性划界",
+      "note": "否定神学确立了人类语言与概念无法直指神圣本质；卷二将同一认识论谦逊推进至宇宙论，指出人类理智同样无法对“世界创生或永恒”给出绝对演绎证明。"
+    },
+    {
+      "from": "maimonides:theme:creation-prophecy",
+      "to": "maimonides:theme:providence-evil",
+      "label": "意志护佑",
+      "note": "只有当世界出于神圣意志而非机械永恒必然性被创造时，神圣天意与有目的的宇宙秩序才获得存立依据，继而引出对恶的本质与理智护佑等级的深入追问。"
+    },
+    {
+      "from": "maimonides:theme:providence-evil",
+      "to": "maimonides:theme:law-perfection",
+      "label": "实践归宿",
+      "note": "既然大多数苦难源于人类无知与放纵，且天意系于理智联结，神圣律法便通过涵养德性、清除偶像崇拜与引导哲学沉思，把人带往最高理智完善与效法神圣行动之路。"
+    },
+    {
+      "from": "maimonides:theme:negative-theology",
+      "to": "maimonides:theme:law-perfection",
+      "label": "行动效法",
+      "note": "既然人无法肯定地把握上帝的“本质属性”，却可以认识上帝治理万物的“行动属性”（慈爱、公义、正直），《迷途指津》末章遂将否定神学的终点转化为伦理政治上的效法神性（imitatio Dei）。"
+    }
+  ],
   "works": [
     {
       "id": "maimonides:work:guide",
       "title": "迷途指津",
-      "aliases": [],
+      "aliases": [
+        "Dalālat al-ḥāʾirīn",
+        "Moreh Nevukhim",
+        "困惑者指南"
+      ],
       "year": "约1190",
+      "maturity": "deep",
+      "description": "中世纪犹太哲学的巅峰巨著，以致弟子约瑟夫·本·犹大的书信体写成。全书分三卷共 177 章，专为既笃信《托拉》又受过严格逻辑与自然科学训练、因圣经字面与哲学理性冲突而陷入“迷途”的读者解惑；内容贯穿圣经隐喻释义、否定神学、创世与永恒之争、先知机制、恶与天意、律法理性目的及人类最高完善。",
+      "attribution": "约 1190 年以犹太阿拉伯语完稿于开罗，1204 年经撒母耳·伊本·提本译为希伯来文；作者在导言声明刻意采用“打散章节标题”的隐微写作法以防未受训练者误读",
+      "edition": "三卷共 177 章（卷一 76 章、卷二 48 章、卷三 54 章，含卷首导言与卷二 25 条前提）；阿拉伯原文校本 Munk–Joel（1931）；权威英译 Shlomo Pines（Chicago UP 1963）及公版译本 M. Friedländer（1904）",
+      "source": "https://www.gutenberg.org/ebooks/73584",
+      "catalog": "https://plato.stanford.edu/entries/maimonides/",
+      "readingNote": {
+        "title": "全书导读：为谁指津？《迷途指津》的双重读者、隐微章法与三卷宏图",
+        "summary": "迈蒙尼德在导言开门见山：本书既不写给只满足于字面信仰的民众，也不写给拒绝宗教的哲学家，而是写给夹在《托拉》与亚里士多德科学之间痛苦撕裂的“困惑者”。",
+        "location": "Guide of the Perplexed, Epistle Dedicatory, Introduction & Parts I–III（Pines: 3–638）",
+        "closeReading": "精读《迷途指津》必须先领会导言定下的“写作契约”：由于犹太传统禁止公开宣讲《创世记》“创世之工”（自然学）与《以西结书》“战车之工”（形而上学），迈蒙尼德坦承书中存在刻意安排的**七类矛盾**（尤其第五、七类），将深层哲理拆散埋入不同章节的“章首提示”之中，留待敏锐读者自行贯通（这一线索后来成为列奥·施特劳斯“隐微写作”诠释学的经典范本）。全书三卷层层递进：卷一破除圣经拟人化迷障，建立严格否定神学并清算凯拉姆神学偶因论；卷二直面亚里士多德宇宙论，辨明世界创生与先知机制；卷三转入《以西结书》异象、恶与天意、律法理性目的（taʿamei ha-mitzvot），最终以“王宫寓言”与四重人类完善合拢理论沉思与实践慈爱。",
+        "sources": [
+          {
+            "label": "SEP · Maimonides §§1–2",
+            "url": "https://plato.stanford.edu/entries/maimonides/"
+          },
+          {
+            "label": "Project Gutenberg · The Guide for the Perplexed",
+            "url": "https://www.gutenberg.org/ebooks/73584"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "maimonides:work:guide:sec:part1-negative-theology",
+          "kind": "chapter",
+          "name": "卷一第 1–76 章（核心第 50–60 章）·圣经隐喻解经与彻底否定神学",
+          "title": "《迷途指津》卷一第 1–76 章（核心第 50–60 章）·圣经隐喻解经与彻底否定神学",
+          "location": "Part I, Chs. 1–49（多义词辨析）& Chs. 50–60（属性与否定神学，Pines: 21–147）",
+          "text": "卷一前半（1–49 章）堪称一部精密的圣经语词词典：迈蒙尼德逐一剖析《希伯来圣经》中“形象”（tzelem）、“端坐”、“下降”、“眼目”等易生肉体联想的词项，证明它们皆属**同音多义词或比喻词**——所谓人按上帝的“形象”受造（I.1），指的绝非身形外貌，而是人类分享理智认识能力。清除粗糙拟人论后，卷一第 50–60 章进一步把刀锋指向更精致的哲学属性论：既然上帝是阿维森纳意义上绝对单一、本质即存在的必然存在者，就不可能承载任何附加于本质之上的**肯定性本质属性**，因为“上帝是智慧的、全能的”若按字面理解便暗示神性内部存在主体与属性的复合。他将神性谓词严格限定为两类：一类是借自然界结果反推的**行动属性**（如称神“仁慈”不过是说自然秩序如仁慈者所为，绝非指神有情绪变动）；另一类则是**否定属性**（I.58）——说上帝“活着、智慧、全能”，实则只是逐层排除“非死物、非无知、非无力”等一切受造缺陷。由此，人类越能从上帝身上剥离不配称的观念，就越接近真理，而对神圣本质的最高赞美只能归于《诗篇》65:2 的**沉默**（I.59）。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/73584",
+          "readingNote": {
+            "title": "精读要点：迈蒙尼德“纯同名异义”与阿奎那“类比言说”的世纪分岔",
+            "summary": "第 56–60 章把否定神学推至极限——宣布“存在”“智慧”用于上帝与用于受造物之间没有任何共同意义，只剩纯粹同名异义（equivocation）。",
+            "location": "Guide I.51–60（属性五分法 I.52；行动属性 I.54；纯同名异义 I.56；否定属性与船只比喻 I.58–60）",
+            "closeReading": "精读卷一第 56–60 章须抓牢两处核心枢纽：1）**I.60 的“船只比喻”**：一个人若不断排除了“船不是矿物、不是植物、不是动物、不是球体……”，虽未亲眼见过船的肯定定义，却已比误把船当成马的人远远更接近真理；迈蒙尼德据此回应“纯否定岂非让人一无所知”的质疑，说明每一重科学否定都在实质性地净化人类对上帝的认知；2）**引发阿奎那与斯宾诺莎的双向回应**：托马斯·阿奎那在《神学大全》I, q.13, a.2 & a.5 直接点名反驳“拉比摩西”，指出纯否定与纯同名异义会让一切关于上帝的肯定论证陷于语词 equivocation 谬误，遂以**类比言说**（analogia）修正之；而卷一前 49 章“凡违背理性者皆作寓言改写”的释经路线，则在数百年后遭到斯宾诺莎《神学政治论》第 7 章的猛烈抨击。",
+            "sources": [
+              {
+                "label": "SEP · Maimonides §3",
+                "url": "https://plato.stanford.edu/entries/maimonides/"
+              },
+              {
+                "label": "SEP · Divine Simplicity",
+                "url": "https://plato.stanford.edu/entries/divine-simplicity/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "maimonides:work:guide:sec:part2-creation",
+          "kind": "chapter",
+          "name": "卷二第 13–25 章·创世三说、世界永恒证明之限与奇迹空间",
+          "title": "《迷途指津》卷二第 13–25 章·创世三说、世界永恒证明之限与奇迹空间",
+          "location": "Part II, Chs. 13–25（Pines: 281–330）",
+          "text": "在卷二开篇以 25 条亚里士多德物理学前提严密证明上帝存在、唯一与非肉体性之后，迈蒙尼德在第 13–25 章直面哲学与启示最尖锐的正面撞击——宇宙起源问题。他在 II.13 清晰列出三种立场：**摩西律法派**主张上帝凭自由意志从绝对虚无中创世（含时间本身）；**柏拉图派**（《蒂迈欧篇》）主张造物主依永恒原始质料塑造宇宙；**亚里士多德派**则坚持宇宙永恒无始、依不变自然必然性运转。迈蒙尼德在 II.25 作出震古烁今的声明：之所以拒绝把《创世记》强行寓意化来迁就永恒论，**并非因为经文字面无法改写**（毕竟卷一已把无数拟人经文成功寓意化），而是出于两条决定性理由——第一，**亚里士多德本人也并未严格演绎证明世界永恒**，他的论证至多只具盖然性（正如同在孤岛长大的少年无法靠现存成年人生理规律推翻胎儿曾处于母腹的事实，II.17）；第二，承认永恒机械必然性将彻底封死**奇迹与神圣自由立法**的可能，等于从根基上摧毁整部《托拉》。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/73584",
+          "readingNote": {
+            "title": "精读要点：“理性诚实”与天文学危机——为何迈蒙尼德说永恒论既未被证明，也未能被严格驳倒？",
+            "summary": "迈蒙尼德借当时托勒密本轮天文学与亚里士多德同心球物理学的深刻裂痕，敏锐指出人类对月上天界的认识存在结构性边界。",
+            "location": "Guide II.13–25（孤岛少年比喻 II.17；特殊化论证 II.19；天文学“真正困惑” II.24；拒斥寓意改写创世 II.25）",
+            "closeReading": "细读卷二第 13–25 章是把握迈蒙尼德“批判理性主义”精髓的关键：1）**II.24 的“真正的困惑”与谦逊科学观**：迈蒙尼德坦言，亚里士多德关于月下世界（地上物理学）的一切论断都已得到严密确证，但一旦仰望月上天界，亚氏同心球体系便与托勒密本轮偏心圆观测数据尖锐冲突；既然连行星轨道机制都未能确证，天界为何按此速度与方向旋转的“特殊化”（particularization，II.19）反倒更强烈指向一位具目的意愿的自由创世者；2）**托马斯·阿奎那的直接采纳**：阿奎那在《神学大全》I, q.46, a.2 几乎原封不动继承了迈蒙尼德的中间立场——既批评哲学家妄称证明了世界永恒，也批评神学家妄称靠理性证明了世界有始，断定“世界在时间中受造”唯凭信仰接受；3）现代学界（如列奥·施特劳斯等）亦常争论迈蒙尼德在隐微层面是否暗中倾向柏拉图说甚至亚氏永恒说，但文本表层的核心哲学贡献无可争议：划清“确证科学”与“越界独断”的边界。",
+            "sources": [
+              {
+                "label": "SEP · Maimonides §4",
+                "url": "https://plato.stanford.edu/entries/maimonides/"
+              },
+              {
+                "label": "SEP · Creation and Conservation",
+                "url": "https://plato.stanford.edu/entries/creation-conservation/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "maimonides:work:guide:sec:part2-prophecy",
+          "kind": "chapter",
+          "name": "卷二第 32–48 章·先知本质、理智—想象双重流溢与摩西例外",
+          "title": "《迷途指津》卷二第 32–48 章·先知本质、理智—想象双重流溢与摩西例外",
+          "location": "Part II, Chs. 32–48（尤其 II.32, 35–38, 45；Pines: 360–412）",
+          "text": "迈蒙尼德在 II.32 首先区分了关于先知的三种观念：普通民众以为上帝可随心所欲挑中任何无知者（只要品行端正）令其说预言；哲学家则视先知为人类自然禀赋的极致完善——只要某人在道德、理智与想象三方面俱达巅峰，便**必然**成为先知；迈蒙尼德宣称《托拉》的立场与哲学家高度重合，仅保留一项神圣主权保留条款：即便某人具备全部自然条件，上帝仍可通过奇迹**阻止**其发预言（却绝不随意赋予无知愚人以先知之能）。接着在 II.36–37 中，他承接法拉比与阿维森纳的心理学给出著名定义：常规先知乃是神圣流溢经由**主动理智**先涌入**理性能力**、再溢及**想象能力**的产物——单靠理智流溢造就哲学家，单靠想象流溢造就政治家、立法者与占卜者，唯有**理智与想象双重充盈**才成就以象征异象与梦境转译形而上真理的先知。而在 II.35 他则将**摩西**悬置于一切先知之上：唯有摩西不借梦境、不经想象力滤镜，在清醒状态下纯以理智“口对口”直承神圣律法。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/73584",
+          "readingNote": {
+            "title": "精读要点：从法拉比“先知—哲王”到斯宾诺莎《神学政治论》的反转",
+            "summary": "迈蒙尼德把先知彻底“去神棍化”，将其奠基于严格的道德修养、哲学理智训练与卓越想象沟通力的自然阶梯之上。",
+            "location": "Guide II.32–48（先知三说 II.32；摩西四重独特性 II.35；双流溢机制 II.36–37；先知十一等级 II.45）",
+            "closeReading": "精读卷二先知论须辨明两项极富张力的思想史连接：1）**对法拉比与阿维森纳的深层吸收**：迈蒙尼德在致撒母耳·伊本·提本的信中盛赞法拉比著作“尽是精纯细面”，此处“理智 + 想象”双通道与将先知界定为向大众传达抽象真理的政治—道德立法者，正直接承袭法拉比《美德之城》的政治哲学构架；2）**斯宾诺莎的针锋颠覆**：数百年后，斯宾诺莎在《神学政治论》第 1–2 章正面拆解迈蒙尼德的先知学说——斯宾诺莎同意先知依赖高度发达的**想象力**，却毫不留情地砍掉了迈蒙尼德硬塞给先知的**哲学理智完善**，断言圣经先知（连同摩西在内）只是拥有炽烈虔诚与鲜活想象的道德劝善者，对自然哲学和几何真理往往一无所知，从而彻底割断了哲学与神学的联姻。",
+            "sources": [
+              {
+                "label": "SEP · Maimonides §5",
+                "url": "https://plato.stanford.edu/entries/maimonides/"
+              },
+              {
+                "label": "SEP · The Influence of Islamic Thought on Maimonides",
+                "url": "https://plato.stanford.edu/entries/maimonides-islamic/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "maimonides:work:guide:sec:part3-providence-law",
+          "kind": "chapter",
+          "name": "卷三第 10–26、51–54 章·三重恶、理智天意、律法目的与终极完善",
+          "title": "《迷途指津》卷三第 10–26、51–54 章·三重恶、理智天意、律法目的与终极完善",
+          "location": "Part III, Chs. 10–24（恶、天意与约伯）、Chs. 25–49（律法理性目的）& Chs. 51–54（王宫寓言与终极完善，Pines: 438–638）",
+          "text": "卷三集中回应人类存在最切肤的三大实践与神义论难题。首先（III.10–12），迈蒙尼德论证恶并非上帝所造的实在物而是**善的匮乏**（privation），将人间苦难归为三类：源自身体生灭必然性的自然之恶（仅占极少）、人与人因权力私欲互相倾轧的暴力之恶、以及个人放纵情欲自招的祸患（后二者占压倒多数，皆属人祸而非天咎）。其次（III.17–23），他审视伊壁鸠鲁（纯偶然）、亚里士多德（只护物种不护个体）、艾什尔里派（片叶飘落皆由神意）与穆尔太齐赖派四种天意论后，提出独创的**理智天意论**：在月下世界，唯有具备理智的人类享有**个体天意**，且受护佑的深浅严格取决于其理智现实化并与神圣流溢保持联结的程度（III.51 更以著名的“**王宫寓言**”分疏人群接近君王的诸等级）。再次（III.25–49），他坚决反驳律法毫无缘由的任意意志论，系统阐明全部《托拉》诫命皆具清晰的**理性目的**——既安顿社会公义与身心健康，又通过历史化引导（如礼仪祭祀对古人习惯的渐进脱敏，III.32）根除偶像崇拜、树立真观念。终章（III.54）则把人类完善分为财富、体质、道德与**理智完善**四阶，但令人惊叹的是，最高理智认知并未停留在孤绝沉思，而是援引《耶利米书》9:22–23，要求真正认识上帝行动的智者在世间践行**慈爱、公义与正直**。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/73584",
+          "readingNote": {
+            "title": "精读要点：从“王宫寓言”到终章反转——沉思生活与实践慈爱的惊人合拢",
+            "summary": "全书最后四章构成迈蒙尼德哲学的桂冠：他既大胆提出最具智识精英色彩的“理智天意”，又在最后一页以伦理政治实践为哲学沉思加冕。",
+            "location": "Guide III.12（三重恶）、III.17–18（理智天意）、III.22–23（约伯记释义）、III.27–32（律法双重目的与历史调适）、III.51 & 54（王宫寓言与四重完善）",
+            "closeReading": "精读卷三可体会迈蒙尼德体系最耐人寻味的思想张力：1）**对《约伯记》的革命性解经（III.22–23）**：迈蒙尼德指出约伯开头虽“完全正直”却独缺“智慧”——当约伯误把财富、子孙与健康当成最高善时，便无法忍受义人遭殃；直到在旋风中领悟神圣天意与人类狭隘预期绝非同名，转而把握真正的理智认知，外在祸福才再也动摇不了其灵魂；2）**对律法史的惊人历史感（III.32）**：解释为何上帝不一步废除动物献祭而保留圣殿祭礼，他提出“神圣狡计”（gracious ruse）——人类本性无法骤然抛弃世代习惯，神遂借旧形式逐步转移崇拜对象至独一真神，这种历史演化眼光对后来维柯与启蒙宗教史观极具启发；3）**III.54 的终极综合**：既然第一卷已断定上帝的本质不可肯定言说、唯有行动属性可知，那么最高理智完善的自然结果就不是逃世独修，而是在人间社会效法上帝治理宇宙的慈爱、公义与正直。",
+            "sources": [
+              {
+                "label": "SEP · Maimonides §§6–8",
+                "url": "https://plato.stanford.edu/entries/maimonides/"
+              },
+              {
+                "label": "IEP · Maimonides",
+                "url": "https://iep.utm.edu/maimonid/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "maimonides:work:mishneh-torah",
+      "title": "托拉重述",
+      "aliases": [
+        "Mishneh Torah",
+        "密西拿·托拉",
+        "强壮之手"
+      ],
+      "year": "1170–1180",
       "maturity": "guided",
-      "description": "以阿拉伯文写成的中世纪犹太哲学巅峰之作，系统探讨圣经隐喻释义、否定神学、创世与永恒、天命与恶以及人类理智完善。",
-      "source": "https://www.sefaria.org/Guide_for_the_Perplexed%2C_Part_1.58?lang=bi",
-      "readingNote": null,
+      "description": "十四卷本犹太教法典总集，以明晰典雅的拉比希伯来文写就。其开篇第一卷《知识之书》（Sefer ha-Madda）开创性地把“认识上帝存在与绝对非肉体性”、亚里士多德天球宇宙论与《伦理学》德性中道直接确立为犹太律法的首要宗教义务。",
+      "attribution": "1170–1180 年用拉比希伯来文写就于埃及，全书十四卷（又称 Yad ha-Chazakah《强壮之手》）",
+      "edition": "标准十四卷希伯来文本；《知识之书》英译 Moses Hyamson / Raymond L. Weiss & Charles E. Butterworth（Ethical Writings of Maimonides）",
+      "catalog": "https://plato.stanford.edu/entries/maimonides/",
+      "readingNote": {
+        "title": "导读提示：把哲学认识论写进宗教法典第一条的划时代创举",
+        "summary": "在《托拉重述·知识之书》中，迈蒙尼德直接将物理学与形而上学纳入“认识并爱上帝”的教法诫命，打通了大众律法生活与精英哲学沉思之间的隔墙。",
+        "location": "Mishneh Torah, Book I: Sefer ha-Madda（《托拉根基法》Chs. 1–4；《品格法》Chs. 1–7）",
+        "closeReading": "不同于许多教法学家只关注仪式与民事裁决，迈蒙尼德在全书第一卷《托拉根基法》开篇第一句便宣称：“根基中的根基、智慧的支柱，乃是**知道**有一第一存在者使一切存在物存在。”他紧接着在《品格法》中吸收亚里士多德“中道”伦理（仅在骄傲与愤怒两项上要求走向彻底谦卑与克制的极端），证明哲学真理与日常律法实践在其体系里本为一体两面。",
+        "sources": [
+          {
+            "label": "SEP · Maimonides §1",
+            "url": "https://plato.stanford.edu/entries/maimonides/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "maimonides:work:eight-chapters",
+      "title": "八章论",
+      "aliases": [
+        "Shemonah Perakim",
+        "《先贤篇》注疏导论"
+      ],
+      "year": "约1168",
+      "maturity": "guided",
+      "description": "迈蒙尼德早年《密西拿注疏》中为《先贤篇》（Pirkei Avot）撰写的独立伦理心理学导论。全篇融汇亚里士多德《论灵魂》《尼各马可伦理学》与法拉比伦理观，以“灵魂医师”类比界定德性中道、情感治疗、理智统摄与人类道德自由意志。",
+      "attribution": "约 1168 年以犹太阿拉伯语写成，原为《密西拿注疏·先贤篇》序论，后作为独立伦理哲学名篇广为传抄",
+      "edition": "标准英译 Raymond L. Weiss & Charles E. Butterworth（Ethical Writings of Maimonides, Dover 1975）",
+      "catalog": "https://plato.stanford.edu/entries/maimonides/",
+      "readingNote": {
+        "title": "导读提示：中世纪版的“灵魂医学”与自由意志辩护",
+        "summary": "第八章对占星宿命论与凯拉姆神学决定论的猛烈反驳，为理解迈蒙尼德关于人类道德责任与神圣预知的张力提供了最明快的入门文本。",
+        "location": "Eight Chapters, Chs. 1–8（尤其 Ch. 4 德性中道与灵魂诊治、Ch. 8 自由意志与神圣预知）",
+        "closeReading": "迈蒙尼德借自己作为职业医师的经验，把道德教化类比为对症纠偏的灵魂医术：若某人已染吝啬恶习，短期内须矫枉过正偏向慷慨，待失衡归正再守中道。第 8 章则正面直击“上帝全知是否消灭人的选择自由”的经院难题，承接否定神学先声指出：神圣知识与神圣本质合一，与人类依赖外物获取的知识绝非同类，故不可拿人类预知逻辑去推翻人类的真实行动自由。",
+        "sources": [
+          {
+            "label": "SEP · Maimonides §7",
+            "url": "https://plato.stanford.edu/entries/maimonides/"
+          },
+          {
+            "label": "IEP · Maimonides",
+            "url": "https://iep.utm.edu/maimonid/"
+          }
+        ]
+      },
       "sections": []
     }
   ]

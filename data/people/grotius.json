@@ -4,48 +4,415 @@
   "shortName": "格劳秀斯",
   "latin": "Hugo Grotius",
   "aliases": [
-    "胡果·格劳秀斯"
+    "胡果·格劳秀斯",
+    "胡果·德·赫罗特"
   ],
   "born": 1583,
   "died": 1645,
   "dates": "1583–1645",
   "era": "modern",
   "domain": "politics",
-  "maturity": "catalog",
-  "summary": "近代自然法与现代国际法的奠基人。面对宗教战争撕裂欧洲，格劳秀斯大胆提出“即使假设上帝不存在，自然法依然有效”，把自然法奠基于人的理性社会本性与自我保存权利，开启霍布斯、洛克与卢梭的近代权利政治学。",
+  "maturity": "deep",
+  "summary": "近代自然法与现代国际法体系的奠基人。面对三十年战争与教派流血撕裂欧洲，格劳秀斯在《战争与和平法》中驳斥卡涅阿德斯式道德怀疑论，将自然法奠基于人类固有的理性社会本性（appetitus societatis），并提出著名的“即便假设上帝不存在，自然法依然有效”命题；他推动“法权”（ius）转向个体可主张的主观道德资格，阐发公海自由、正当战争理由与战时人道节制，直接开启霍布斯、洛克与卢梭的近代权利政治学。",
+  "scopeNote": "格劳秀斯（荷兰语原名 Hugo de Groot）生于代尔夫特，11 岁入莱顿大学，15 岁获奥尔良大学法学博士。1604–1606 年受荷属东印度公司（VOC）委托撰写《捕获法评注》（De Jure Praedae），生前仅于 1609 年匿名抽印其中第 12 章即《海洋自由论》（全稿迟至 1864 年始在荷兰发现、1868 年初刊）。1618 年因卷入荷兰阿米尼乌斯派与正统加尔文派教政之争被判终身监禁于卢弗斯坦城堡，狱中撰成跨教派护教名作《论基督教之真谛》（荷兰语诗体 1622，拉丁语散文定本 1627）；1621 年藏身书箱越狱流亡巴黎，于 1625 年刊行毕生巨著《战争与和平法》（生前历经 1631、1632、1642 年多次大幅增修，1646 年遗本收入最后校订），晚年出任瑞典驻法大使直至逝世。",
   "source": "https://plato.stanford.edu/entries/grotius/",
+  "additionalSources": [
+    {
+      "label": "IEP · Hugo Grotius",
+      "url": "https://iep.utm.edu/grotius/"
+    },
+    {
+      "label": "SEP · Natural Law Theories",
+      "url": "https://plato.stanford.edu/entries/natural-law-theories/"
+    },
+    {
+      "label": "SEP · War",
+      "url": "https://plato.stanford.edu/entries/war/"
+    },
+    {
+      "label": "SEP · Sovereignty",
+      "url": "https://plato.stanford.edu/entries/sovereignty/"
+    }
+  ],
+  "corpus": {
+    "note": "拉丁文标准校勘本以 B. J. A. de Kanter-van Hettinga Tromp（1939，1993 年 R. Feenstra 增补）与 P. C. Molhuysen 版《战争与和平法》（De Jure Belli ac Pacis，含《导言》及三卷）为学界通行依据；《海洋自由论》（Mare Liberum）与《捕获法评注》拉丁底本分别见 H. G. Hamaker（1868）与 R. Feenstra（2009）校本。英译通行 Francis W. Kelsey（Carnegie Classics of International Law，1925）、Richard Tuck 编校 1738 年 Jean Barbeyrac 注译三卷本（Liberty Fund，2005）、David Armitage 编校 Richard Hakluyt 译《海洋自由论》（Liberty Fund，2004）及 Ralph Van Deman Magoffin 译本；中文通行何勤华等译《战争与和平法》、马忠法译《海洋自由论》。",
+    "references": [
+      {
+        "label": "SEP · Hugo Grotius 主条目",
+        "url": "https://plato.stanford.edu/entries/grotius/"
+      },
+      {
+        "label": "Project Gutenberg · The Rights of War and Peace（A. C. Campbell 英译）",
+        "url": "https://www.gutenberg.org/ebooks/46564"
+      },
+      {
+        "label": "Project Gutenberg · The Freedom of the Seas（Magoffin 英译）",
+        "url": "https://www.gutenberg.org/ebooks/75962"
+      },
+      {
+        "label": "Project Gutenberg · Traité de la Vérité de la Religion Chrétienne（法译本）",
+        "url": "https://www.gutenberg.org/ebooks/15739"
+      }
+    ]
+  },
   "keywords": [
     "自然法世俗化",
+    "自然社会性",
     "主观权利",
-    "国际法"
+    "公海自由",
+    "正义战争",
+    "战时节制"
+  ],
+  "featuredWorkTitles": [
+    "战争与和平法",
+    "海洋自由论",
+    "捕获法评注"
   ],
   "themes": [
     {
       "id": "grotius:theme:secular-natural-law",
       "title": "理性自然法与世俗正当性",
-      "guide": "为了在天主教与新教冲突之外重建普遍道德与法权底线，主张自然法植根于人类的社会性（appetitus societatis）与理性，不以特定教派神学为前提。",
+      "guide": "为终结宗教改革后天主教与新教各执启示诠释而引发的连年内战，格劳秀斯针对怀疑论者卡涅阿德斯“世间只有逐利强权而无自然正义”的挑战，主张自然法植根于人类理性的社会欲求（appetitus societatis）与正当理性命令；即便作一假想退步——设想上帝不存在——这套道德与法权底线依然凭人性本身具有约束力，从而为跨教派国际秩序奠定共通规范基石。",
       "workIds": [
-        "grotius:work:war-and-peace"
+        "grotius:work:war-and-peace",
+        "grotius:work:de-veritate"
       ]
     },
     {
       "id": "grotius:theme:subjective-rights-ius",
-      "title": "主观自然权利与国际法秩序",
-      "guide": "推动“法权”（ius）从客观正义秩序转向个体所拥有的“道德资格/权利”，并系统界定主权国家间战争正义、公海自由与条约信守原则。",
+      "title": "主观自然权利、财产与主权契约",
+      "guide": "推动古典“法权”（ius）概念发生决定性现代转折：从客观事物间的正当比例，转化为个体随身携带的道德资格（facultas），涵盖人身自由、私有财产所有权（dominium）与契约债权。格劳秀斯借原初共有到占有同意的演变解释财产与主权国家诞生，却也因将自由视作可处分的财产权而承认臣民可自愿让渡主权，由此引发后世卢梭的激烈抨击。",
       "workIds": [
-        "grotius:work:war-and-peace"
+        "grotius:work:war-and-peace",
+        "grotius:work:de-jure-praedae"
+      ]
+    },
+    {
+      "id": "grotius:theme:just-war-moderation",
+      "title": "正义战争、自然惩罚权与战时节制",
+      "guide": "既反对伊拉斯谟式绝对和平主义，又痛斥马基雅维利式战时无法无天，格劳秀斯将合法诉诸战争的正当理由（jus ad bellum）严限为自卫、追索失物与惩罚严重违背自然法之罪行；更在战时行为规范（jus in bello）中区分宽容暴力的外在万民法与合乎良知的内在正义，借“战时节制”（temperamenta belli）要求保全非战斗员并恪守敌我信约。",
+      "workIds": [
+        "grotius:work:war-and-peace",
+        "grotius:work:de-jure-praedae"
+      ]
+    },
+    {
+      "id": "grotius:theme:mare-liberum-commerce",
+      "title": "公海自由、国际通商与万民法",
+      "guide": "针对葡萄牙与西班牙凭教皇敕令及先占宣称垄断东印度航道与香料贸易的霸权主张，格劳秀斯论证浩瀚海洋如空气般流动无垠、无法被实际占有围圈，天然属于全人类共有物（res communis）。他同时提出各国间享有自然通商与航行权，既肯定了非基督教东印度土著王公的主权完整，也在客观上为荷兰商业扩张与武装护航提供了近代国际法辩护。",
+      "workIds": [
+        "grotius:work:mare-liberum",
+        "grotius:work:war-and-peace",
+        "grotius:work:de-jure-praedae"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "grotius:theme:secular-natural-law",
+      "to": "grotius:theme:subjective-rights-ius",
+      "label": "概念转向",
+      "note": "确立独立于教派神学的理性自然法后，格劳秀斯将抽象法理具体化为个体所拥有的“主观道德资格”（facultas），借占有、同意与信守契约推导出财产与主权架构。"
+    },
+    {
+      "from": "grotius:theme:subjective-rights-ius",
+      "to": "grotius:theme:just-war-moderation",
+      "label": "法权延伸",
+      "note": "既然个人与国家在缺乏共同裁判者的自然状态中享有生命、财产与自然惩罚权，正当战争便成为以武力救济权利受损的最后手段，但也因此必须受人道节制约束。"
+    },
+    {
+      "from": "grotius:theme:subjective-rights-ius",
+      "to": "grotius:theme:mare-liberum-commerce",
+      "label": "疆界划定",
+      "note": "私有财产的成立严格依赖可消耗性与物理占有边界，这一法权标准恰恰反向证明浩瀚流动的公海不可被任何帝国私占，从而确立了海洋自由原则。"
+    },
+    {
+      "from": "grotius:theme:mare-liberum-commerce",
+      "to": "grotius:theme:just-war-moderation",
+      "label": "帝国张力",
+      "note": "捍卫自由通商权在早期《捕获法评注》中直接服务于荷属东印度公司武力夺取葡萄牙商船的合法性辩护，揭示了近代自然权利与商业殖民扩张之间深刻的内在张力。"
+    }
+  ],
   "works": [
     {
       "id": "grotius:work:war-and-peace",
       "title": "战争与和平法",
-      "aliases": [],
+      "aliases": [
+        "De Jure Belli ac Pacis",
+        "战争与和平的法权"
+      ],
       "year": "1625",
+      "maturity": "deep",
+      "description": "近代自然法与现代国际法体系的奠基巨著。全书由著名的《导言》（Prolegomena）与三卷正文构成，在三十年战争的惨烈背景中系统驳斥道德怀疑论，界定主观自然权利、私有财产、主权国家、开战正当理由、战时人道节制以及条约信守原则。",
+      "attribution": "1625 年巴黎初版，生前经 1631、1632、1642 年持续增订，1646 年遗本收录作者最后修订",
+      "edition": "导言（§§1–61）与三卷正文；拉丁校本 B. J. A. de Kanter-van Hettinga Tromp / R. Feenstra (1993)；英译 Kelsey (1925) 与 Tuck 编 Barbeyrac 本 (Liberty Fund 2005)；中译何勤华等（上海人民出版社）",
+      "source": "https://www.gutenberg.org/ebooks/46564",
+      "catalog": "https://plato.stanford.edu/entries/grotius/",
+      "readingNote": {
+        "title": "全书导读：《战争与和平法》如何在宗教撕裂的欧洲废墟上搭起世俗国际法骨架？",
+        "summary": "全书并非零散战法汇编，而是沿着“自然法根基—权利与主权—开战正因—战时节制与和约”四层结构展开的严密法哲学体系。",
+        "location": "De Jure Belli ac Pacis, Prolegomena & Libri I–III（1625/1646）",
+        "closeReading": "阅读《战争与和平法》最宜先抓准其双线架构：1）**方法与规范根基（导言与卷一）**：格劳秀斯在导言借驳斥古代学园怀疑论者卡涅阿德斯，确立自然法不以狭隘利己或特定教派神学为转移，进而在卷一第 1 章剥离“法权”（ius）的客观与主观含义，把权利定义为属于个人的道德资格（facultas）；2）**权利清单与战争两翼（卷二与卷三）**：卷二几乎穷尽私法与公法的所有权利起源（自卫、原初共有到私有财产、契约、外交豁免、自然惩罚权），以此框定“何时可战”（jus ad bellum）；卷三则正面处理“战时可为何”（jus in bello），先如实交代万民法允许的残酷惯例，再于第 11–16 章大篇幅引入“战时节制”（temperamenta），以良知与人道收缩杀戮与劫掠范围，最后收束于信守诺言（fides）与缔结和平。",
+        "sources": [
+          {
+            "label": "SEP · Hugo Grotius §§2–5",
+            "url": "https://plato.stanford.edu/entries/grotius/"
+          },
+          {
+            "label": "IEP · Hugo Grotius",
+            "url": "https://iep.utm.edu/grotius/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "grotius:work:war-and-peace:sec:prolegomena-etiamsi",
+          "kind": "chapter",
+          "name": "导言 §§5–16·驳卡涅阿德斯、自然社会性与“即便假设上帝不存在”",
+          "title": "《战争与和平法》导言 §§5–16·驳卡涅阿德斯、自然社会性与“即便假设上帝不存在”",
+          "location": "Prolegomena §§5–16（1625/1646 标准节号）",
+          "text": "格劳秀斯一开篇便把古希腊怀疑论者**卡涅阿德斯**立为头号论敌：卡氏断言世上并无普遍自然法，一切生灵只循自然冲动追逐私利，所谓正义不过是人为权宜甚至愚蠢的自我牺牲（§5）。格劳秀斯援引斯多亚传统与西塞罗反击指出，人固然关心自我保存，但人区别于野兽的根本特质在于拥有理性的**社会欲求**（appetitus societatis）——即与同类和平有序共处的内在倾向（§6–8）。由此衍生出不侵占他人之物、归还所得、信守诺言（pacta sunt servanda）、赔偿损害与依法惩恶等核心自然法原则。第 11 节随即掷出震撼思想史的假言命题：**“即便我们退一步假定那若非极度渎神便绝不可假定之事——即上帝并不存在，或上帝毫不关切人类事务（etiamsi daremus non esse Deum）——上述自然法仍将在一定程度上有效。”**第 16 节进而点明，市民法之母是出于同意的契约义务，而同意的约束力本身源自自然法，故人性乃是市民法的“曾祖母”。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/grotius/",
+          "readingNote": {
+            "title": "精读要点：etiamsi daremus 是宣告“无神论”，还是把自然法从教派神学争吵中解放出来？",
+            "summary": "格劳秀斯本人是虔诚的基督徒，提出“即便假设上帝不存在”绝非否定造物主，而是要论证自然法的客观理性效力独立于意志主义神令。",
+            "location": "Prolegomena §§5–16（尤 §6 appetitus societatis、§11 etiamsi daremus、§16 契约之母）",
+            "closeReading": "细读《导言》须辨清学界长期讨论的三处关键：1）**并非现代无神论，而是反神学意志主义**：格劳秀斯在紧接的第 12 节立刻补充，人之所以具备这种理性社会本性，归根结底仍应归功于上帝的自由创造；他真正反对的是认为“善恶仅取决于上帝任意颁布的命令”的神学意志论（如奥卡姆一脉），并继承了西班牙晚期经院学派（如苏亚雷斯、瓦斯克兹）将道德法则锚定在事物理性本性的路径，只不过他把这一论证提炼成了跨越天主教、新教乃至非基督教民族的世俗法理基石；2）**最小化的“薄”自然法**：格劳秀斯的社会欲求不是亚里士多德城邦追求崇高德性的厚重目的论，而是以不伤害、守契约、保全和平为核心的底线正义，这使他在直面卡涅阿德斯与蒙田怀疑论时站稳了脚跟；3）**开启近代契约论分岔**：霍布斯承接他直面自我保存与怀疑论的起点，却果断抽掉“自然社会性”前提；洛克与普芬道夫则沿着理性自然法与同意义务继续改造这一框架。",
+            "sources": [
+              {
+                "label": "SEP · Hugo Grotius §3 Natural Law",
+                "url": "https://plato.stanford.edu/entries/grotius/"
+              },
+              {
+                "label": "SEP · Natural Law Theories",
+                "url": "https://plato.stanford.edu/entries/natural-law-theories/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "grotius:work:war-and-peace:sec:book1-ius-sovereignty",
+          "kind": "chapter",
+          "name": "卷一第 1、3 章·法权三重义、主观权利（Facultas）与主权可让渡争议",
+          "title": "《战争与和平法》卷一第 1、3 章·法权三重义、主观权利（Facultas）与主权可让渡争议",
+          "location": "Book I, Ch. 1 §§3–10 & Ch. 3 §§7–9（1625/1646）",
+          "text": "卷一第 1 章对拉丁核心词 **ius（法权/权利）** 作出影响深远的三重界分（I.1.3–9）：其一指客观上“不正义的反面”，即不违背理性共同体本性之事；其二指**附着于人格之上的主观道德品质**，再细分为严格可强制主张的**权能（facultas）**——包括对自身（自由）与他人的支配权、物权所有权（dominium）与契约债权——以及仅关涉分配相称而不可强制索取的**适宜性（aptitudo）**；其三则等同于约束行为的规则或法律（lex）。第 10 节正式界定**自然法是正当理性的命令（dictatum rectae rationis）**，它指明某行为因其契合或悖离理性社会本性而固有道德必然性或道德卑劣性，连上帝自身也不能将自然法之恶变为善，正如不能让二加二不等于四。然而进入第 3 章探讨最高权力（summa potestas）时，格劳秀斯竟沿用“自由如同可转让财产”的类比，主张正如个人为保命可自愿卖身为奴，整个民族亦可通过契约将主权永久且不可撤销地让渡给君主（I.3.8），并由此在 I.4 原则上排斥臣民的反抗权。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/rights/",
+          "readingNote": {
+            "title": "精读要点：从客观正义到“个体持有的权能（facultas）”——为何现代权利之父也会为专制主权辩护？",
+            "summary": "将自由理解为可像财产一样处分的主观权能，一面催生了近代个体权利话语，另一面却意外为“自愿为奴”与绝对君主制敞开了理论后门。",
+            "location": "Book I, Ch. 1 §§3–10（ius 三义与自然法定义）与 Ch. 3 §8（主权可让渡论）",
+            "closeReading": "这一对看似悖反的文本正是理解 17 世纪自然权利革命的关键枢纽：1）**严格正义与宽泛德性的剥离（I.1.4–8）**：格劳秀斯把亚里士多德的矫正正义压缩为保障 `facultas`（完满权利）的“履行正义”（iustitia expletrix），而把分配正义与仁慈降格为不具备强制诉讼力的 `aptitudo`（不完满适宜性），自此“权利”不再主要意味着城邦中的应得位置，而是个体不容他人侵犯的私人领地；2）**财产权化的自由观与绝对主义后果（I.3.8）**：因为把自由（libertas）视作一种属于主体的可处分财物（dominium），格劳秀斯顺理成章推论出人民可以像典卖田产一样把统治权彻底交给君主（以换取免遭屠戮或内乱的和平）；3）**卢梭的正面狙击**：近一个半世纪后，卢梭在《社会契约论》卷一第 2、4 章点名痛斥格劳秀斯“总以事实推导权利”，针锋相对地指出自由不同于外在财产，放弃自由即放弃做人的道德资格，任何奴役契约在法理上自始无效。",
+            "sources": [
+              {
+                "label": "SEP · Hugo Grotius §4 Political Philosophy",
+                "url": "https://plato.stanford.edu/entries/grotius/"
+              },
+              {
+                "label": "SEP · Sovereignty",
+                "url": "https://plato.stanford.edu/entries/sovereignty/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "grotius:work:war-and-peace:sec:book2-property-punishment",
+          "kind": "chapter",
+          "name": "卷二第 1–2、20 章·原初共有、私有财产起源与自然惩罚权",
+          "title": "《战争与和平法》卷二第 1–2、20 章·原初共有、私有财产起源与自然惩罚权",
+          "location": "Book II, Ch. 1 §§1–3, Ch. 2 §§1–6 & Ch. 20 §§1–40（1625/1646）",
+          "text": "卷二系统盘点构成正当战争理由（causae belli）的三类权利侵害：自卫、追索失物与惩罚罪行（II.1.2）。第 2 章追踪财产起源：起初上帝将大地赠予全人类共同享用，形成无排他所有权的**原初共有**（communio）；随着人口繁衍、技艺发展与纷争滋生，人类借明示分割协议或默示承认先占（occupatio）建立了排他性**私有财产权（dominium）**。不过格劳秀斯仍保留了两项深刻限制：凡遭遇生死攸关的**极端紧急状况（ius necessitatis）**，原有共有权便短暂复活，饥饿者取用他人余粮不构成盗窃（II.2.6）；同时各国须容许无害通行（II.2.13）。第 20 章更抛出极具现代回响的**自然惩罚权（ius puniendi）**学说：在自然状态或无共同上级的主权国家之间，惩罚严重违背自然法之恶行并非受害国专利，任何自身清白的君主皆可代表人类共同体兴师问罪（II.20.40）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/property/",
+          "readingNote": {
+            "title": "精读要点：从“共有到私有”的契约难题，到自然惩罚权的双刃剑遗产",
+            "summary": "格劳秀斯的财产同意论逼出了洛克的劳动财产权革命，而其普遍自然惩罚权既孕育了现代人道干预理念，也曾被欧洲列强用于殖民扩张借口。",
+            "location": "Book II, Ch. 2 §§2–13（财产与紧急避险权）与 Ch. 20 §§3, 40（自然惩罚权）",
+            "closeReading": "精读卷二第 2 章与第 20 章可看清格劳秀斯在近代政治思想史中的两重深远影响：1）**对洛克《政府论》下篇第 5 章的直接刺激**：格劳秀斯与普芬道夫依赖“人类明示或默示同意”解释共有物如何变为私产，但在罗伯特·菲尔默讽刺“难道全球人类曾开会表决同意分地吗”之后，洛克在《政府论》下篇 §§25–32 刻意改用“劳动混入”取代普遍同意，绕开了格劳秀斯的契约瓶颈；不过洛克在第 2 章主张“自然状态中人人皆有执行自然法的惩罚权”（《政府论》下篇 §§7–13），则明显直承格劳秀斯 II.20 的自然惩罚权思路；2）**普遍管辖还是殖民利器（II.20.40）**：格劳秀斯允许君主惩罚域外食人、海盗与反自然暴行，看似开创了超越主权边界的人道干涉先河，但理查德·塔克（Richard Tuck）等学者敏锐指出，这条准则在 17 世纪同时充当了欧洲商业帝国指责美洲与亚洲部族违背自然法、进而合法武装介入的理论支点。",
+            "sources": [
+              {
+                "label": "SEP · Hugo Grotius §§4–5",
+                "url": "https://plato.stanford.edu/entries/grotius/"
+              },
+              {
+                "label": "SEP · Property and Ownership",
+                "url": "https://plato.stanford.edu/entries/property/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "grotius:work:war-and-peace:sec:book3-temperamenta",
+          "kind": "chapter",
+          "name": "卷三第 1、11–16、25 章·战时法、人道节制（Temperamenta Belli）与信守条约",
+          "title": "《战争与和平法》卷三第 1、11–16、25 章·战时法、人道节制（Temperamenta Belli）与信守条约",
+          "location": "Book III, Ch. 1, Ch. 4, Ch. 11–16 & Ch. 25（1625/1646）",
+          "text": "面对三十年战争中屠城、虐俘与焦土劫掠的惨剧，格劳秀斯在卷三着力建构**战时法（jus in bello）**。他敏锐区分两层“允许”：按照各国习惯形成的**外在万民法（ius gentium）**，凡正式宣战的公开战争双方，其杀伤敌方臣民与掳掠财产在国际法形式上皆享免责（III.4），这解释了战争何以常沦为合法屠场；但在第 10–16 章，格劳秀斯笔锋陡转，转入**内在正义与战时节制（temperamenta belli）**，坚决申明“外在法律不予惩处，绝不等于道德良知允许”。他逐项列明必须赦免的对象——儿童、妇女、老者、神职人员、学者、手工业者、耕作农夫以及放下武器的投降战俘（III.11）——并主张尽量限制摧毁农田与神圣建筑（III.12）、节制掠夺与奴役战俘（III.13–14）。全书末章第 25 章以**信守诺言（fides）**收束：即便面对敌人乃至异教徒与暴君，缔结的停战协定与和约亦必须严格恪守，因为唯有信义尚存，战争才保留回归和平的门扉。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/war/",
+          "readingNote": {
+            "title": "精读要点：先承认残酷的“外在万民法”，再以“战时节制”步步收网——格劳秀斯现实主义的人道策略",
+            "summary": "格劳秀斯没有空喊废除战争，而是借区分形式合法（external justice）与良知正当（internal justice），把人道底线一点点嵌进主权国家的现实规则之中。",
+            "location": "Book III, Ch. 4（万民法战时免责）、Ch. 11（杀戮节制）、Ch. 12–16（财产与俘虏节制）与 Ch. 25（终结与信义）",
+            "closeReading": "读懂卷三的结构张力，便能化解后世对格劳秀斯“究竟是人道先驱还是战争辩护士”的尖锐分歧：1）**为何卷三前半（III.4–9）显得格外冷酷？**格劳秀斯清醒意识到，若在无世界政府状态下坚持只有“正义一方”才享有战时合法身份，交战双方必会互相把对方定性为“叛匪”而展开毫无底线的灭绝战；因此他先通过形式化的公开宣战（bellum solenne）赋予交战双方平等的万民法地位，先把无秩序厮杀框入法律程序；2）**“节制”（temperamenta）的真正分量**：紧接着在第 11–16 章，他几乎逐条推翻前半卷的形式放纵，以自然理性、荣誉感与基督教仁爱为依据，确立“区分战斗员与平民”和“军事必要性”两项核心原则——这正是后来《日内瓦公约》与现代国际人道法的思想源头；3）**作为和平枢纽的 fides（III.19–25）**：战争本身不是目的，和平才是终极归宿，若允许对战败者或异端背信弃义，人类就将永久锁死在无尽复仇之中。",
+            "sources": [
+              {
+                "label": "SEP · Hugo Grotius §5 Just War Doctrine",
+                "url": "https://plato.stanford.edu/entries/grotius/"
+              },
+              {
+                "label": "SEP · War",
+                "url": "https://plato.stanford.edu/entries/war/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "grotius:work:mare-liberum",
+      "title": "海洋自由论",
+      "aliases": [
+        "Mare Liberum",
+        "The Free Sea",
+        "自由海论"
+      ],
+      "year": "1609",
+      "maturity": "deep",
+      "description": "现代海洋法与自由贸易法理的开山短论。原为格劳秀斯 1604–1606 年受荷属东印度公司委托所撰《捕获法评注》的第 12 章，1609 年匿名刊行于莱顿，逐条驳斥葡萄牙对东印度航道与香料贸易的排他垄断，确立公海属于全人类共有、各国享有航行与自由通商权的里程碑原则。",
+      "attribution": "1609 年莱顿 Elzevier 书局匿名初版，系未刊手稿《捕获法评注》第 12 章的修订单行本",
+      "edition": "共 13 章；拉丁校本 R. Feenstra (Brill 2009)；英译 Richard Hakluyt / David Armitage 编 (Liberty Fund 2004) 与 Ralph Van Deman Magoffin (1916)；中译马忠法（上海人民出版社）",
+      "source": "https://www.gutenberg.org/ebooks/75962",
+      "catalog": "https://plato.stanford.edu/entries/grotius/",
+      "readingNote": {
+        "title": "全书导读：一纸服务荷兰东印度公司的辩护状，何以奠定全人类的“公海自由”法则？",
+        "summary": "《海洋自由论》以敏锐的罗马法物权分类击碎了伊比利亚教皇分界垄断，同时也折射出近代自由贸易法理与欧洲海洋帝国竞争的双面性。",
+        "location": "Mare Liberum, Chs. I–XIII（1609）",
+        "closeReading": "理解《海洋自由论》绝不能脱离其具体的历史案情与法理飞跃：1603 年荷兰东印度公司船长范·海姆斯凯尔克在新加坡海峡俘获载满丝绸瓷器的葡萄牙巨舰“圣卡塔琳娜号”，引发公司内部门诺派股东关于“商业捕获是否违背基督教良知”的强烈道德抗议。年仅 21 岁的格劳秀斯应邀撰成《捕获法评注》，并于 1609 年荷西停战谈判前夕抽出第 12 章刊行。全书步步为营：前 4 章拆穿葡萄牙凭发现、教皇赠与或征服占领东印度主权的法理虚妄，反而援引西班牙经院学者维多利亚肯定东印度土著王公的独立主权；第 5–7 章祭出全书核心——依据物理不可占有性将海洋归入“万民共有物”（res communis）；第 8–13 章推导出万民自由通商权及以武力捍卫通商自由的正当性。该书随即激起苏格兰法学家威尔伍德与英国学者约翰·塞尔登（《闭海论》Mare Clausum，1635）的激烈反击，塑造了此后四百年的国际海洋法格局。",
+        "sources": [
+          {
+            "label": "SEP · Hugo Grotius §1.2 Works",
+            "url": "https://plato.stanford.edu/entries/grotius/"
+          },
+          {
+            "label": "Project Gutenberg · The Freedom of the Seas",
+            "url": "https://www.gutenberg.org/ebooks/75962"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "grotius:work:mare-liberum:sec:ch1-4-sovereignty-title",
+          "kind": "chapter",
+          "name": "第 1–4 章·驳发现权、教皇赠与与东印度土著主权承认",
+          "title": "《海洋自由论》第 1–4 章·驳发现权、教皇赠与与东印度土著主权承认",
+          "location": "Mare Liberum, Chs. I–IV（1609）",
+          "text": "格劳秀斯开宗明义立下万民法首条准则：**任何民族皆有自由前往他国并与之通商的权利**（第 1 章）。随后他逐一拆解葡萄牙封锁东印度航道的全部法理依据：第一，驳“发现权”（第 2 章）——罗马法上的先占仅适用于无主之地（res nullius），而爪哇、锡兰与马鲁古群岛早已拥有本土国王、法律与公民秩序，不仅非无主之地，且早在欧洲人到来前便与阿拉伯及亚洲商旅互通有无，所谓“发现”既虚假亦不能剥夺合法所有者的主权；第二，驳“教皇赠与”（第 3 章）——援引阿奎那与萨拉曼卡学派维多利亚、巴斯克斯的权威论断指出，教皇仅掌管精神事务而无权分割世俗尘世疆土，更无权把不属于自己的非基督教领土赠予葡萄牙（指 1493 年教皇亚历山大六世敕令与《托尔德西里亚斯条约》）；第三，驳“战争征服权”（第 4 章）——葡萄牙既未遭受东印度居民侵犯，便无正当开战理由，连拒绝改信基督教也不构成发动征服战争的合法借口。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/colonialism/",
+          "readingNote": {
+            "title": "精读要点：新教法学家为何频频援引西班牙天主教经院学派来承认亚洲土著主权？",
+            "summary": "格劳秀斯巧妙借用萨拉曼卡学派（维多利亚、巴斯克斯）的文本“以子之矛攻子之盾”，将主权与财产权彻底从基督教信仰资格中剥离。",
+            "location": "Mare Liberum, Ch. I（万民通商准则）、Ch. II（东印度非无主地）、Ch. III（教皇无世俗处置权）",
+            "closeReading": "细读第 1–4 章能体味格劳秀斯极具策略眼光又富理论突破的论证：1）**宗教与法权的彻底脱钩**：第 2 章明确引述托马斯·阿奎那与弗朗西斯科·德·维多利亚指出，“不信教（infidelity）并不能剥夺任何人依据自然法与人类法享有的公法主权与私法财产权”——爪哇与摩鹿加的穆斯林与异教徒统治者拥有与其欧洲同行同等的统治正当性；2）**反讽的论战艺术**：作为新教荷兰共和国的法学家，格劳秀斯在面对天主教西班牙—葡萄牙共主帝国时，几乎通篇援引天主教经院大师与西班牙本土法学权威，令对手在自身神学传统内部无从辩驳；3）**历史限度**：必须同时保持清醒——承认东印度王公的主权在格劳秀斯此处意在证明他们有权自由与荷兰签约通商，而当荷属东印度公司日后凭借排他性条约反过来强迫摩鹿加群岛交出香料垄断权时，这套“契约主权”逻辑又会被倒转服务于荷兰自身的新型殖民霸权。",
+            "sources": [
+              {
+                "label": "SEP · Colonialism",
+                "url": "https://plato.stanford.edu/entries/colonialism/"
+              },
+              {
+                "label": "Project Gutenberg · The Freedom of the Seas",
+                "url": "https://www.gutenberg.org/ebooks/75962"
+              }
+            ]
+          }
+        },
+        {
+          "id": "grotius:work:mare-liberum:sec:ch5-7-res-communis",
+          "kind": "chapter",
+          "name": "第 5–7 章·公海共有物（Res Communis）与不可占有性论证",
+          "title": "《海洋自由论》第 5–7 章·公海共有物（Res Communis）与不可占有性论证",
+          "location": "Mare Liberum, Chs. V–VII（1609）",
+          "text": "第 5 章是全书最具哲学分量的核心篇章：格劳秀斯从财产的物理与法理生成条件出发，追问究竟何物能够从原初共有转化为排他私有（dominium）。他指出，凡能成为私有之物必须具备两项条件：其一，使用必然导致消耗或排斥他人同时使用（如食物、衣物与需耕作围栏的土地）；其二，该物在物理上能够被**实际占有（occupatio）**、固定边界并加以排他看管。依此双标准检验海洋，结论立判：广阔公海如空气与阳光一样流动不居、无边无际，船舶驶过不留痕迹、捕鱼航行亦不损及他人同等使用，既无法筑墙圈占，亦无排他消费之必要，因而天然且永恒地属于全人类的**共有物（res communis）**。第 6–7 章顺势驳倒葡萄牙以教皇特许或“长期时效取得（prescriptio）”独占航道的说法：时效制度仅适用于同一市民法管辖下的私产，绝不能用来在万民法领域窃取人类永恒共有之海洋。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/ebooks/75962",
+          "readingNote": {
+            "title": "精读要点：从“流动不可圈占”到塞尔登《闭海论》的世纪交锋",
+            "summary": "格劳秀斯将财产权建立在“消耗性”与“物理边界占有”之上，但这一论证立刻引来主张海军实力即可控制近海的英国学者塞尔登针锋相对的反驳。",
+            "location": "Mare Liberum, Ch. V（财产起源与海洋共有性）与 Ch. VII（驳时效取得）",
+            "closeReading": "精读第 5–7 章须注意两条关键脉络：1）**对近代自然法物权论的铺路**：第 5 章关于“原初万物共有→因消耗与耕作逐步确立私有占有”的简要叙事，正是日后《战争与和平法》卷二第 2 章乃至洛克财产理论的直接雏形；格劳秀斯亦细心区分了可被岸边围垦管辖的狭小海湾、港口（后世“领海”概念萌芽）与广阔无垠的远洋公海；2）**《自由海论》vs《闭海论》**：英国正值斯图亚特王朝企图向在北海捕鲱鱼的荷兰渔船征税，遂由博学的约翰·塞尔登撰成《闭海论》（Mare Clausum，1618 年起草，1635 年奉查理一世之命刊行）反驳格劳秀斯：塞尔登指出海洋并非取之不尽（如珍珠与渔业资源可被枯竭），且依靠经纬度定位与强大舰队巡弋完全可以划定海上疆界实行排他管辖。这场自由海洋与海洋主权之争，最终促成了现代《联合国海洋法公约》在领海、专属经济区与公海之间的分层妥协。",
+            "sources": [
+              {
+                "label": "SEP · Hugo Grotius §1.2 Works",
+                "url": "https://plato.stanford.edu/entries/grotius/"
+              },
+              {
+                "label": "IEP · Hugo Grotius",
+                "url": "https://iep.utm.edu/grotius/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "grotius:work:mare-liberum:sec:ch8-13-free-trade",
+          "kind": "chapter",
+          "name": "第 8–13 章·万民通商自由与武力护航的商业帝国张力",
+          "title": "《海洋自由论》第 8–13 章·万民通商自由与武力护航的商业帝国张力",
+          "location": "Mare Liberum, Chs. VIII–XIII（1609）",
+          "text": "确立公海共有后，第 8–12 章进一步将论证推进至**商业与贸易自由（ius commercii）**。格劳秀斯援引自然目的论指出，造物主刻意让不同气候与地域出产各异的物产与技艺，正是为了促使四海民族借互通有无缔结友好纽带；因此，自由交换既源于万民法也植根于自然法，任何国家强行垄断跨洋贸易、阻止第三方与自愿交易的东印度居民往来，都是对全人类共同自由的公然剥夺（第 8、12 章）。第 13 章由此得出颇具火药味的实践结语：既然荷兰人依法享有前往东印度航行与通商的绝对自然权利，那么当葡萄牙以炮舰强加阻挠时，荷兰无论处于和平、休战还是战争状态，皆有权诉诸**正当武力**自卫护商并追索战利赔偿——由此在法理上为荷属东印度公司在亚洲水域的武装贸易与海上捕获完成了全面辩护。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/grotius/",
+          "readingNote": {
+            "title": "精读要点：自由通商权的双面脸孔——反伊比利亚垄断与新型特许公司武装贸易",
+            "summary": "格劳秀斯把“阻挠自由通商”提升为可诉诸武力的自然法侵害，既打破了旧帝国封锁，也赋予跨国商业公司以准主权战争能力。",
+            "location": "Mare Liberum, Ch. VIII（万民通商权）、Ch. XII（反商业垄断）与 Ch. XIII（武力捍卫通商）",
+            "closeReading": "重读第 8–13 章能看到现代国际政治经济秩序诞生之初最耐人寻味的悖论：1）**从地理差异推导互利贸易伦理**：格劳秀斯借塞涅卡与利巴尼乌斯“自然让各地物产互补以促成人类友爱”的古典修辞，为现代全球自由贸易奠定了道德叙事（后来孟德斯鸠“温和商业”论与康德“世界公民普遍友善权”均与这一脉络相呼应）；2）**特许公司的准国家暴力权**：在格劳秀斯背后站立的并非无武装散商，而是获荷兰三级会议授予宣战、筑堡与缔约特权的荷属东印度公司（VOC）。他在第 13 章论证私人或商业团体在缺乏法庭的公海遭遇妨害时可直接行使其自然自卫与强制权，这使他实际上在国际法中打开了“武装贸易公司发动正当私战”的先例；而讽刺的是，当 1613–1615 年英荷殖民会议中英国代表反过来援引《海洋自由论》要求进入荷兰已独占的马鲁古香料群岛时，作为荷兰谈判代表的格劳秀斯本人不得不转而辩称，荷兰凭与土著王公签订的“自愿排他供货契约”享有合法优先权。",
+            "sources": [
+              {
+                "label": "SEP · Hugo Grotius §§1.1–1.2",
+                "url": "https://plato.stanford.edu/entries/grotius/"
+              },
+              {
+                "label": "SEP · Colonialism",
+                "url": "https://plato.stanford.edu/entries/colonialism/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "grotius:work:de-jure-praedae",
+      "title": "捕获法评注",
+      "aliases": [
+        "De Jure Praedae Commentarius",
+        "论捕获法"
+      ],
+      "year": "1604–1606 / 1868",
       "maturity": "guided",
-      "description": "近代自然法与国际法开山巨著，在“导论”中驳斥道德怀疑论，系统论证普遍自然权利、私有财产起源、正义战争与国际条约约束力。",
+      "description": "格劳秀斯青年时期应荷属东印度公司委托撰写的法哲学长篇论著，旨在论证荷兰捕获葡萄牙商船“圣卡塔琳娜号”的合法性；其中第 12 章于 1609 年抽印为《海洋自由论》，其余 15 章手稿尘封两百余年，迟至 1864 年始在荷兰拍卖会重现、1868 年首次刊布全本，集中呈现了其早期以自我保存与个体自然惩罚权为核心的理论雏形。",
+      "attribution": "1604–1606 年成稿，生前未刊全本；1864 年发现遗稿，1868 年由 H. G. Hamaker 首刊于海牙",
+      "edition": "共 15 章（含“导论”九条规则与十三条法则）；英译 Gwladys L. Williams / Martine Julia van Ittersum 编 (Liberty Fund 2006)",
+      "catalog": "https://plato.stanford.edu/entries/grotius/",
+      "readingNote": null,
+      "sections": []
+    },
+    {
+      "id": "grotius:work:de-veritate",
+      "title": "论基督教之真谛",
+      "aliases": [
+        "De Veritate Religionis Christianae",
+        "基督教真理之证"
+      ],
+      "year": "1627",
+      "maturity": "guided",
+      "description": "格劳秀斯系狱卢弗斯坦城堡期间构思、流亡巴黎后以拉丁散文定稿的跨教派护教名著。面向远航海外的荷兰水手与饱受教派战火撕裂的欧洲读者，刻意淡化加尔文派、路德派与天主教之间的教义纷争，转以历史证据与自然理性论证基督教的道德简明性与普遍和平精神，17–18 世纪在欧洲译本与印次远超《战争与和平法》。",
+      "attribution": "初为 1622 年荷兰语长诗《基督教真理之证》（Bewijs van den waren godsdienst），1627 年改写为拉丁散文六卷定本",
+      "edition": "共六卷；1627 年莱顿拉丁初版；18 世纪法译本与 John Clarke 英译本广为流传",
+      "source": "https://www.gutenberg.org/ebooks/15739",
+      "catalog": "https://plato.stanford.edu/entries/grotius/",
       "readingNote": null,
       "sections": []
     }

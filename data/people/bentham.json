@@ -11,55 +11,470 @@
   "dates": "1748–1832",
   "era": "modern",
   "domain": "ethics",
-  "maturity": "catalog",
-  "summary": "经典功利主义与现代激进法律改革的奠基者。边沁主张自然界将人类置于痛苦与快乐两位主宰之下，以“最大多数人的最大幸福”作为衡量道德与立法的唯一客观尺度，力主废除模糊自然法传统并推动普选、刑法理性化与动物福利。",
+  "maturity": "deep",
+  "summary": "经典功利主义、分析法实证主义与英国激进制度改革的奠基人。面对自然法空谈与英国普通法积弊，边沁以“苦乐两位主宰”和功利原则重塑道德与立法尺度，设计苦乐量化计算与罪刑比例律，将道德关怀突破理性界线延展至一切能感受苦痛的生命；同时以环形“全景敞视监狱”与反自然权利批判，展现出启蒙工具理性既追求透明改革又内含规训支配的复杂张力。",
+  "scopeNote": "出身伦敦律师世家，早年入牛津王后学院听布莱克斯通讲英国法即生强烈反感；1776 年匿名发表《政府片论》猛批布莱克斯通并点明休谟《人性论》对自己的启蒙；1780 年即已印成《道德与立法原理导论》初稿，因继续撰写续篇《法律总论》（生前未刊，1945/1970 年方陆续整理问世）而延至 1789 年正式出版；1787 年旅居俄国探望胞弟塞缪尔时草就《全景敞视监狱书简》（1791 年刊行并补两篇附言），此后近二十年奔走游说英国政府建狱未果，这段受挫经历促使他在 1809 年后彻底看清既得利益集团的“邪恶利益”（sinister interest），从早期寄望开明专制转向激进代议民主、普选、无记名投票与《宪法典》起草。法国大革命后写于 1795–1796 年的《无政府谬论》先经日内瓦编者艾蒂安·迪蒙节译为法文（1816），后于 1824 年始出英文本；逝后按遗嘱遗体防腐制为“自身遗像”（Auto-Icon）陈列于伦敦大学学院（UCL）。",
   "source": "https://plato.stanford.edu/entries/bentham/",
+  "additionalSources": [
+    {
+      "label": "SEP · The History of Utilitarianism",
+      "url": "https://plato.stanford.edu/entries/utilitarianism-history/"
+    },
+    {
+      "label": "SEP · Legal Positivism",
+      "url": "https://plato.stanford.edu/entries/legal-positivism/"
+    },
+    {
+      "label": "SEP · The Moral Status of Animals",
+      "url": "https://plato.stanford.edu/entries/moral-animal/"
+    },
+    {
+      "label": "IEP · Jeremy Bentham",
+      "url": "https://iep.utm.edu/jeremy-bentham/"
+    }
+  ],
+  "corpus": {
+    "note": "十九世纪通行全集为遗嘱执行人约翰·鲍林主编 11 卷本 The Works of Jeremy Bentham（Edinburgh, 1838–1843，简称 Bowring 版：《道德与立法原理导论》与《政府片论》入 Vol. 1，《无政府谬论》入 Vol. 2，《全景敞视监狱书简》及附言入 Vol. 4），但删改与编校瑕疵颇多。当代最高学术批判版为伦敦大学学院（UCL）边沁计划主持的多卷本 The Collected Works of Jeremy Bentham（简称 CW，牛津大学出版社 / UCL Press 陆续刊行）：其中《道德与立法原理导论》由 J. H. Burns 与 H. L. A. Hart 校订（1970；F. Rosen 增序 1996），《政府片论》由 Burns 与 Hart 校订（1977），《无政府谬论（踩高跷的胡话）》收于 Rights, Representation, and Reform（Philip Schofield 等校订，2002）。中文通行时殷弘译《道德与立法原理导论》、沈叔平译《政府片论》等。",
+    "references": [
+      {
+        "label": "SEP · Jeremy Bentham 主条目",
+        "url": "https://plato.stanford.edu/entries/bentham/"
+      },
+      {
+        "label": "Early Modern Texts · 边沁著作选（Jonathan Bennett 现代英译整理）",
+        "url": "https://www.earlymoderntexts.com/authors/bentham"
+      },
+      {
+        "label": "OLL · Jeremy Bentham 专题与鲍林版全集数字藏书",
+        "url": "https://oll.libertyfund.org/people/jeremy-bentham"
+      },
+      {
+        "label": "SEP · Legal Punishment",
+        "url": "https://plato.stanford.edu/entries/legal-punishment/"
+      }
+    ]
+  },
   "keywords": [
-    "最大幸福原则",
-    "苦乐计算",
+    "功利原则",
+    "苦乐计算法",
+    "罪刑比例",
+    "感知苦痛标准",
     "全景敞视监狱",
-    "法律改革"
+    "分析法实证主义",
+    "踩高跷的胡话"
+  ],
+  "featuredWorkTitles": [
+    "道德与立法原理导论",
+    "全景敞视监狱书简",
+    "无政府谬论",
+    "政府片论"
   ],
   "themes": [
     {
       "id": "bentham:theme:utility-calculus",
       "title": "功利原则与苦乐量化计算",
-      "guide": "摒弃诉诸自然权利或个人直觉的道德争论，主张从强度、持续性、确定性、广度等维度客观衡量行为后果带来的净快乐总和，且“每人算作一人，无人多于一人”。",
+      "guide": "摒弃诉诸自然法、禁欲主义或主观“同情与反感”的独断道德判断，边沁从“自然把人类置于痛苦与快乐两位主宰之下”出发，确立以行为趋向增减利益相关者净幸福为唯一客观准绳的功利原则，并提出涵盖强度、持续性、确定性、迫近性、丰饶性、纯粹性与广度的七维苦乐计算法，将道德与立法转化为可公度、可检验的理性核算。",
       "workIds": [
-        "bentham:work:morals-legislation"
+        "bentham:work:morals-legislation",
+        "bentham:work:fragment-on-government"
       ]
     },
     {
-      "id": "bentham:theme:law-panopticon",
-      "title": "成文法改革与全景敞视治理",
-      "guide": "批判晦涩习惯法与酷刑，设计通过透明监视与利益诱导规范行为的“全景敞视监狱”——两百年后成为福柯剖析现代规训权力的核心原型。",
+      "id": "bentham:theme:punishment-animal",
+      "title": "理性刑罚比例与感知苦痛界限",
+      "guide": "既然一切刑罚本身都是制造痛苦的恶，国家便不能凭复仇冲动施刑，而只能在刑罚可防止更大社会恶害的限度内精算动用；边沁据此界定四种“不宜施刑”情形与罪刑比例律。更富革命性的是，他顺着快乐与痛苦的经验根基，在《导论》第 17 章注脚中将道德地位判准从理性与语言下移至“感知苦痛的能力”，开启现代动物伦理先河。",
       "workIds": [
         "bentham:work:morals-legislation",
         "bentham:work:panopticon"
       ]
+    },
+    {
+      "id": "bentham:theme:law-panopticon",
+      "title": "法实证主义、成文法改革与全景敞视治理",
+      "guide": "针对英国普通法晦涩神秘、法官造法与酷刑流放的弊端，边沁严分“解说法理学”（法律是什么）与“评判法理学”（法律应当是什么），继承霍布斯主权命令论以推动全盘成文法典化（pannomion）；在监狱与公共机构改革中构想出以环形可见性不对称和公开账目监督为核心的“全景敞视监狱”，两个世纪后成为福柯剖析现代规训社会的核心原型。",
+      "workIds": [
+        "bentham:work:morals-legislation",
+        "bentham:work:panopticon",
+        "bentham:work:fragment-on-government",
+        "bentham:work:anarchical-fallacies"
+      ]
+    },
+    {
+      "id": "bentham:theme:rights-critique-democracy",
+      "title": "批判自然权利虚构与激进代议民主转向",
+      "guide": "在剖析法国 1789 年《人权宣言》的《无政府谬论》中，边沁以严苛的语言逻辑批判“先于政府而不可剥夺的自然权利”是“踩高跷的胡话”，断言真实权利只能是实在法的产物。随着游说全景敞视监狱屡遭权贵敷衍，晚年边沁洞察执政者追逐“邪恶利益”的制度根源，由早期开明改革论彻底转向普选、公开问责与宪政民主设计。",
+      "workIds": [
+        "bentham:work:fragment-on-government",
+        "bentham:work:anarchical-fallacies"
+      ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "bentham:theme:utility-calculus",
+      "to": "bentham:theme:punishment-animal",
+      "label": "立法推演",
+      "note": "苦乐主宰与七维计算法直接落地为刑事与伦理边界：既要求每一份刑罚的痛苦都必须以更大威慑收益为正当理由，又将一切能感受苦痛的动物纳入广度计算。"
+    },
+    {
+      "from": "bentham:theme:punishment-animal",
+      "to": "bentham:theme:law-panopticon",
+      "label": "制度落地",
+      "note": "反对流放酷刑并追求最低痛苦成本的威慑改造，催生出以空间光学与利益绑定替代肉体折磨的“全景敞视监狱”及系统成文法典方案。"
+    },
+    {
+      "from": "bentham:theme:utility-calculus",
+      "to": "bentham:theme:rights-critique-democracy",
+      "label": "批判武器",
+      "note": "一旦功利原则被奉为唯一可检验的政治正当性标准，脱离法律保障的“原始契约”与“天赋自然权利”便一律被剥去光环，斥为无从核实的法律虚构。"
+    },
+    {
+      "from": "bentham:theme:law-panopticon",
+      "to": "bentham:theme:rights-critique-democracy",
+      "label": "权力反转",
+      "note": "晚年边沁把全景敞视式的公开透明原则（publicity）反转指向统治者本身：唯有借舆论公开、定期改选与代议制衡，才能压制掌权者的“邪恶利益”。"
+    }
+  ],
   "works": [
     {
       "id": "bentham:work:morals-legislation",
       "title": "道德与立法原理导论",
-      "aliases": [],
+      "aliases": [
+        "An Introduction to the Principles of Morals and Legislation",
+        "IPML"
+      ],
       "year": "1789",
-      "maturity": "guided",
-      "description": "经典功利主义奠基作，开篇确立苦乐主宰与功利原则，系统设计苦乐计算法与理性刑罚体系。",
+      "maturity": "deep",
+      "description": "经典功利主义与现代功利刑法理论的奠基巨著。全书十七章原本作为一部庞大刑法典的总纲写就，开篇即以“痛苦与快乐两位主宰”确立功利原则，继而逐一拆解苦乐测量维度、行动意图与动机、不宜施刑的边界与罪刑比例律，并在终章注脚以“它们能否感受苦痛”改写西方动物伦理史。",
+      "attribution": "1780 年即已印成主体书稿，延至 1789 年补写序言与末章注脚正式出版，1823 年出修订版",
+      "edition": "全书 17 章；UCL 标准批判版 CW（J. H. Burns & H. L. A. Hart 校订，1970/1996）；鲍林版 Vol. 1；中文通行时殷弘译本",
       "source": "https://www.earlymoderntexts.com/assets/pdfs/bentham1780.pdf",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://oll.libertyfund.org/titles/bentham-an-introduction-to-the-principles-of-morals-and-legislation",
+      "readingNote": {
+        "title": "全书导读：《导论》不是闲谈个人幸福的伦理散文，而是一部为重造刑法典设计的精密“立法工程蓝图”",
+        "summary": "把握本书的关键在于看清它的法学雄心：边沁要为“法律与道德的科学”找到像牛顿力学一样客观可算的第一原理，用清晰定义取代法官随心所欲的专断。",
+        "location": "IPML, Preface & Chs. I–XVII（Burns & Hart 1996:1–300）",
+        "closeReading": "初学者常只截取第 1 章前几句与第 4 章的苦乐计算，却忽略了全书大半篇幅（第 7–16 章）都在极其繁密地分类人类行动、意识、意图、动机、犯罪后果与惩罚比例：1）前六章奠定心理与规范地基（功利原则、竞争性假原则、四重制裁、苦乐计算、苦乐种类与个体敏感度差异）；2）第 7–12 章构筑精密的行为归责理论，力证“世上没有天生的坏动机”——贪欲、愤怒或怜悯作为纯心理驱动皆属中性，善恶取决于特定处境下预期后果的好坏；3）第 13–17 章集中讨论刑罚经济学、罪行分类以及私人伦理与强制立法的界限。全书读完便会明白，边沁对后来约翰·密尔的启发与冲击（尤其是单纯量化取向引发的“质的功利主义”修正）全部根植于此。",
+        "sources": [
+          {
+            "label": "SEP · Jeremy Bentham §§2–4",
+            "url": "https://plato.stanford.edu/entries/bentham/"
+          },
+          {
+            "label": "OLL · An Introduction to the Principles of Morals and Legislation",
+            "url": "https://oll.libertyfund.org/titles/bentham-an-introduction-to-the-principles-of-morals-and-legislation"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "bentham:work:morals-legislation:sec:ch1-2-utility-principle",
+          "kind": "chapter",
+          "name": "第 1–2 章·苦乐两位主宰、功利原则与驳竞争性假原则",
+          "title": "《道德与立法原理导论》第 1–2 章·苦乐两位主宰、功利原则与驳竞争性假原则",
+          "location": "Ch. I §§1–14（Of the Principle of Utility）& Ch. II §§1–19（Of Principles Adverse to that of Utility）",
+          "text": "全书以哲学史上最具锋芒的开篇宣言破题：**“自然把人类置于两位至高主宰——痛苦与快乐——的统治之下。”**这两位主宰不仅决定我们事实上将会做什么，而且独一无二地指示我们应当做什么。据此确立的**功利原则**（principle of utility）根据每一行为增进还是减少相关各方幸福的倾向来赞许或反对之；而“共同体”并非超验有机体，只是构成它的**所有个体成员之和**（a fictitious body），共同体利益即全体成员利益的总和。第 2 章随即清算功利原则的两大对手：一是把痛苦本身当美德的**禁欲主义原则**（修道苦行与斯多葛清教），它在公共立法上彻底不可贯彻；二是伪装成“道德感”“常识”“自然法”或“正确理性”的**同情与反感原则**——边沁一针见血地揭穿，这些高贵名目不过是把说话人自己的个人好恶伪装成无需给理由的专制律令。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/bentham1780.pdf",
+          "readingNote": {
+            "title": "精读要点：从心理享乐主义到规范功利主义，以及为何“功利原则不能被直接证明”？",
+            "summary": "边沁清醒地指出，像几何公理一样，功利原则作为一切证明链条的起点本身无法由更根本的前提推出，但凡企图驳倒它的人却往往暗中已在动用它。",
+            "location": "IPML, Ch. I §§1–11（尤其 §4 共同体虚构体、§11 证明限度）& Ch. II §§11–18",
+            "closeReading": "精读前两章须辨明三个极易混淆的枢纽：1）**心理命题与规范命题的张力**：边沁既宣称人事实上永远受苦乐驱使（心理享乐主义），又要求立法者追求共同体总幸福（规范功利主义）；这并不自相矛盾，因为在边沁看来，正是因为普通个人只追求自身私利，才需要立法者巧妙借助赏罚制度（第 3 章的物理、政治、道德、宗教“四重制裁”）使私利与公益人为重合（artificial identification of interests）；2）**个人主义拆解国家神话**：第 1 章 §4 声明“共同体是虚构体”，彻底堵死了以抽象“国家荣耀”牺牲具体活人痛苦的通道；3）**为何猛批“道德直觉”与“自然法”**：在第 2 章 §14 的著名长注中，边沁把诉诸“道德感”“自然法”的学说全部归为“同情与反感原则”，指出它们没有外部公共判准，在政治上必然沦为独裁镇压异见的借口。",
+            "sources": [
+              {
+                "label": "SEP · Jeremy Bentham §2",
+                "url": "https://plato.stanford.edu/entries/bentham/"
+              },
+              {
+                "label": "SEP · The History of Utilitarianism §2.1",
+                "url": "https://plato.stanford.edu/entries/utilitarianism-history/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "bentham:work:morals-legislation:sec:ch4-felicific-calculus",
+          "kind": "chapter",
+          "name": "第 4 章·苦乐计算法（七大维度）与立法量化尺度",
+          "title": "《道德与立法原理导论》第 4 章·苦乐计算法（七大维度）与立法量化尺度",
+          "location": "Ch. IV §§1–8（Value of a Lot of Pleasure or Pain, How to be Measured）",
+          "text": "既然立法者的唯一目标是最大化净快乐，快乐与痛苦就必须具备可比较的客观尺度。第 4 章据此提出著名的**苦乐计算法**（felicific calculus），列出衡量任意一份快乐或痛苦总值的七个维度：单就单个体验者而言，须考量**强度**（intensity）、**持续性**（duration）、**确定性或不确定性**（certainty）与**迫近性或遥远性**（propinquity）；若着眼于行为的后续连锁效应，则须增计**丰饶性**（fecundity，引发同类体验的概率）与**纯粹性**（purity，不夹杂相反体验的概率）；最后若涉及多名个体乃至整个共同体，还必须计入**广度**（extent），即受该行为影响的个体总数。汇总全体受影响者的快乐总值与痛苦总值并求净差，即得出该行为或法案善恶倾向的总体评价。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/bentham1780.pdf",
+          "readingNote": {
+            "title": "精读要点：边沁真的要求人人每天拿算盘做加减法吗？以及纯量化尺度为何招致密尔与罗尔斯的夹击？",
+            "summary": "边沁明言七维计算不是每次日常抉择前的机械算术，而是检验法律制度与公共政策优劣的理性框架；但“只算总量、不分高下、不看分配”也暴露出经典功利主义最深的两处软肋。",
+            "location": "IPML, Ch. IV §§2–6（对照 Ch. VI 个体敏感度差异）",
+            "closeReading": "精读第 4 章应注意三层辩难：1）**反漫画化澄清**：第 4 章 §6 边沁自己就写明，不必指望每次日常行动或司法判决前都严丝合缝地演练这套计算，但只要立法者时刻把它悬在视野里，算法越逼近它就越理性；2）**“质的缺席”与密尔的反叛**：边沁刻意把快乐视作同质的数量（后来在《奖赏原理》中留下一句名言：只要快乐总量相等，“推针游戏与诗歌一样好”），其目的原本是反贵族傲慢的平等主义，却使约翰·密尔在《功利主义》第 2 章中奋起区分“高级快乐”与“低级快乐”；3）**“聚合加总”与罗尔斯的批判**：七维算法把千百个体的苦乐加总成一张社会总账，这意味着若牺牲少数人的自由与痛苦能换来多数人更大的净快乐总和，该牺牲在逻辑上竟可能显得正当——这正是罗尔斯在《正义论》开篇痛斥功利主义“未能严肃对待人与人之间的区分”的核心靶标。",
+            "sources": [
+              {
+                "label": "SEP · Jeremy Bentham §2.3",
+                "url": "https://plato.stanford.edu/entries/bentham/"
+              },
+              {
+                "label": "SEP · Consequentialism",
+                "url": "https://plato.stanford.edu/entries/consequentialism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "bentham:work:morals-legislation:sec:ch13-14-punishment",
+          "kind": "chapter",
+          "name": "第 13–14 章·刑罚皆恶、不宜施刑四情形与罪刑比例律",
+          "title": "《道德与立法原理导论》第 13–14 章·刑罚皆恶、不宜施刑四情形与罪刑比例律",
+          "location": "Ch. XIII §§1–17（Cases Unmeet for Punishment）& Ch. XIV §§1–28（Of the Proportion between Punishments and Offences）",
+          "text": "第 13 章以冷峻命题立起现代功利刑法学基石：**“所有刑罚都是恶害（mischief）；一切刑罚就其本身而言都是恶。”**因此唯有当刑罚有望排除更大恶害（主要是防止未来再犯与威慑潜在犯罪人）时，它才获准存在。边沁据此划出四类**不宜施刑**的红线：无害可防的**毫无根据**之罚（如当事人事先自由同意）；无法对意志起威慑作用的**无效果**之罚（如溯及既往法、幼童、精神失常或醉酒失控者）；刑罚之痛重于罪行之害的**得不偿失**之罚；以及可用教育或民事手段更低廉预防的**无必要**之罚。第 14 章进而制定**罪刑比例律**：刑罚的预期痛苦必须恰好压过犯罪预期获利；在两种竞合罪行中，重罪之罚必须明显重于轻罪，诱导即便决意作恶者也选择伤害更小的恶行；同时严禁施加超过最低有效威慑所需的任何一分多余残酷。",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/bentham1780.pdf",
+          "readingNote": {
+            "title": "精读要点：彻底斩断“以眼还眼”报应论后，功利刑法带来哪些人道突破与潜在隐忧？",
+            "summary": "边沁以向前看的“威慑预防”全面取代向后看的“道义报应”，有力推动了废除苛刑、死刑与无受害者犯罪的近代刑法革命，却也留下了“可否惩罚无辜者以安抚骚乱”的尖锐难题。",
+            "location": "IPML, Ch. XIII §§1–2, 3–17；Ch. XIV Rules 1–13",
+            "closeReading": "对照康德的绝对报应刑论（在《道德形而上学》中主张即便明日社会解体也必须处死最后一个杀人犯）与贝卡里亚《论犯罪与刑罚》，第 13–14 章的思想坐标尤为清晰：1）**“表象痛苦大于实际痛苦”的威慑经济学**：边沁指出，对威慑公众真正起作用的是刑罚看起来有多可怕（apparent value），而实际落在犯人身上的折磨（real value）则是净社会成本，因而最理想的刑罚应最大化公开警示效果而最小化真实肉体折磨——这一思路直接通向《全景敞视监狱书简》；2）**四类红线的进步锋芒**：将双方自愿且不伤及第三人的私生活排除出“毫无根据”的刑罚范围，使边沁早在 1785 年未刊手稿中便激烈主张非刑事化同性性行为；3）**报应论者的反击**：若刑罚只问未来威慑效果，那么在极端情况下（如冤杀替罪羊能阻止全城暴动），单纯的功利算术似难以提供原则性禁令。",
+            "sources": [
+              {
+                "label": "SEP · Legal Punishment §4",
+                "url": "https://plato.stanford.edu/entries/legal-punishment/"
+              },
+              {
+                "label": "SEP · Jeremy Bentham §4.2",
+                "url": "https://plato.stanford.edu/entries/bentham/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "bentham:work:morals-legislation:sec:ch17-sentience-limits",
+          "kind": "chapter",
+          "name": "第 17 章及注脚·私人伦理与立法界限：“它们能否感受苦痛？”",
+          "title": "《道德与立法原理导论》第 17 章及注脚·私人伦理与立法界限：“它们能否感受苦痛？”",
+          "location": "Ch. XVII §1（§4 note b, Of the Limits of the Penal Branch of Jurisprudence）",
+          "text": "终章系统界定**私人伦理**（劝导自我节制与仁爱的艺术）与**强制立法**（动用国家刑罚的界限）的疆界，重申凡法律介入会制造比原初恶害更大痛苦的私人失德领域，立法者皆须克制止步。就在讨论“谁的利益应被纳入普遍仁爱与法律保护圈”时，边沁在 §4 留下一条载入哲学史册的著名注脚：正如法国殖民地已开始承认肤色黝黑之人不应沦为奴主恣意折磨的物件，**“终有一天，动物界其余成员也将获得那些唯有暴政之手才曾剥夺的权利”**；决定一存在者是否配受道德与法律保护的界线，绝不是腿的数量、皮毛疏密或骶骨末端——**“问题不在于：它们能推理吗？也不在于：它们能说话吗？而在于：它们能感受苦痛吗？（Can they suffer?）”**",
+          "editorialPassage": true,
+          "reference": "https://www.earlymoderntexts.com/assets/pdfs/bentham1780.pdf",
+          "readingNote": {
+            "title": "精读要点：为何“能否感受苦痛”一举颠覆了从笛卡尔到康德的传统理性中心伦理学？",
+            "summary": "当笛卡尔把动物视作无灵魂自动机、康德仅把虐待动物算作“对人性的间接损害”时，边沁凭感受苦痛这一纯粹经验事实，首次赋予非人类动物独立的直接道德地位。",
+            "location": "IPML, Ch. XVII §1 n. b（1789 年增补长注；Burns & Hart 1996:282–283）",
+            "closeReading": "重读这条短短数百字的注脚，有三处细节值得细究：1）**对人类“边际情形”的反讽推演**：边沁紧接着一针见血地反问——一匹成年的马或狗，就理性与交流能力而言，远比出生一日、一周乃至一月的人类婴儿更为敏锐；若道德资格只绑在理性能力上，不仅动物遭殃，连婴儿与重度失智者也会跌出保护圈；2）**慎用“权利”一词的微妙语境**：边沁一贯斥责抽象的“自然权利”，所以他在这条注脚里说的是动物终将借法律改革获得实在的**法律保护权利**（禁止无谓虐待），而非主张动物享有不可侵犯的自然权——实际上他仍允许为了人类合理饮食或防卫而以无痛方式宰杀动物，但坚决斥责纵容虐待与斗兽取乐；3）**历史回响**：这条注脚在二十世纪经彼得·辛格《动物解放》高举重读，成为当代反物种歧视与感知中心主义（sentientism）伦理学的公认源头。",
+            "sources": [
+              {
+                "label": "SEP · The Moral Status of Animals",
+                "url": "https://plato.stanford.edu/entries/moral-animal/"
+              },
+              {
+                "label": "SEP · Jeremy Bentham §2",
+                "url": "https://plato.stanford.edu/entries/bentham/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "bentham:work:panopticon",
       "title": "全景敞视监狱书简",
-      "aliases": [],
+      "aliases": [
+        "Panopticon; or, The Inspection-House",
+        "全景敞视建筑",
+        "圆形监狱"
+      ],
       "year": "1791",
+      "maturity": "deep",
+      "description": "启蒙功利理性转向空间与视觉治理技术的里程碑文献。书简源自边沁旅俄期间对其弟塞缪尔环形工场构想的哲学升华，提出由外环单人囚室与中央百叶瞭望塔构成的“全景敞视”建筑：以“可见但不可验知是否正在被看”的光学不对称取代锁链酷刑，并将其设计为可通用于监狱、工厂、医院、疯人院与学校的现代规训原型。",
+      "attribution": "1787 年撰于白俄罗斯克里切夫（21 封书简），1791 年在都柏林与伦敦正式刊行并附两篇长篇《附言》（Postscript I & II）",
+      "edition": "Letters I–XXI 及两篇 Postscripts；鲍林版 Vol. 4（pp. 37–172）；UCL 批判版相关卷 The Panopticon versus 'New South Wales'（Causer & Schofield, UCL Press 2022）",
+      "source": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-4",
+      "catalog": "https://plato.stanford.edu/entries/bentham/",
+      "readingNote": {
+        "title": "全书导读：边沁眼中的“人道高效改革机器”，何以在福柯笔下变成现代规训权力的冷峻寓言？",
+        "summary": "读《全景敞视监狱书简》切忌只凭二手转述将其当成单纯的反乌托邦恐怖屋——只有把边沁原初的反酷刑、公开问责意图与其中潜藏的全面监控逻辑并置对照，才能看清现代治理的双刃剑本质。",
+        "location": "Panopticon; or, The Inspection-House, Letters I–XXI & Postscripts（Bowring IV:37–172）",
+        "closeReading": "全书呈现的其实是一种极具悖论张力的现代性方案：1）**对 18 世纪阴暗瘟疫旧狱的激烈革新**：边沁亲眼目睹当时英国监狱臭气熏天、牢头索贿、男女老幼混关且流行把罪犯流放澳洲的残酷现实，因此他才满怀启蒙热情地构想出一座采光通风、无酷刑、强迫劳动挣薪并保障生计的建筑机器，在开篇甚至豪言它能“以史无前例的新模式获得驾驭心灵的心灵力量”；2）**被福柯刻意淡化却对边沁至关重要的“公众反监视”**：边沁在书简中反复强调，中央瞭望塔必须随时向任何普通公民、法官与议会委员敞开大门，让公众同样能全天候“俯视监视者”；3）**规训逻辑的不可逆溢出**：然而，当边沁信心满满地把这套监视架构顺手推广到济贫院、学校、工厂乃至医院时，福柯在《规训与惩罚》中敏锐击中的内核便暴露无遗——权力不再靠偶尔炫耀的血腥镇压运作，而是靠建筑几何与规范化时间表把自我审查精准植入每个人的神经日常。",
+        "sources": [
+          {
+            "label": "OLL · The Works of Jeremy Bentham, vol. 4 (Panopticon)",
+            "url": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-4"
+          },
+          {
+            "label": "SEP · Jeremy Bentham §5",
+            "url": "https://plato.stanford.edu/entries/bentham/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "bentham:work:panopticon:sec:letters-1-6-inspection",
+          "kind": "chapter",
+          "name": "第 1–6 书简·环形建筑、“无处不在的注视”与可见性不对称",
+          "title": "《全景敞视监狱书简》第 1–6 书简·环形建筑、“无处不在的注视”与可见性不对称",
+          "location": "Letters I–VI（Idea of the Inspection Principle；Plan & Essential Advantages；Bowring IV:39–46）",
+          "text": "前六封书简以简练的几何语言勾勒出**全景敞视原则**（Inspection Principle）的核心构造：建筑呈环形，外周分割为一间间彼此隔绝的单人房间，背窗采光透亮，内侧铁栅面向中庭；中心矗立着装有百叶窗与暗格的监控塔楼。由此制造出一种颠覆性的**光学不对称**——居于中心的监视者随时能将外环每个囚徒的一举一动尽收眼底，而被监视者却永远无从知晓此刻塔内究竟是否有人凝望自己。边沁坦率道出其心理杠杆：**既然不可能真正做到每一秒钟都在注视，次优却几乎等效的办法，就是让受监管者在每一瞬间都有理由相信自己正被注视。**这种“表面上的无所不在”（apparent omnipresence）令犯人主动内化纪律，从而大幅缩减狱警编制与暴虐体罚的必要性。",
+          "editorialPassage": true,
+          "reference": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-4",
+          "readingNote": {
+            "title": "精读要点：从“锁链与鞭笞”转向“灯光与百叶窗”——边沁如何以建筑物理学替代外在暴力？",
+            "summary": "全景敞视的核心发明不在高墙厚度，而在把“随时可能被看见”的不确定性转化为全天候自动运转的内在威慑。",
+            "location": "Letters II, V–VI（Bowring IV:40–46；对照福柯《规训与惩罚》第三部第 3 章）",
+            "closeReading": "精读这六封书简能直观体会边沁极致的功利工程思维：1）**成本与仁慈的双重宣称**：在边沁看来，只要监禁空间完全透明、无从合谋越狱，沉重的脚镣手铐与地下黑牢就失去了实用理由，囚犯既免受物理折磨又能呼吸新鲜空气，国家也省下巨额看守薪饷；2）**听觉管与全面透明的延伸**：书简中他甚至设想铺设从中央塔通往每间囚室的传声锡管，让典狱长无需迈出一步就能低声呵斥任何违规动作；3）**与福柯《规训与惩罚》的精确对接**：米歇尔·福柯正是在细读第 1–6 书简后，将这一建筑图解提炼为**“全景敞视主义”**（Panopticism）——权力彻底去人格化、自动化，不再取决于君主的暴怒，哪怕塔楼里站的是个好奇的路人或干脆空无一人，这套视线机器依然在被监视者心头源源不断地生产顺从。",
+            "sources": [
+              {
+                "label": "OLL · The Works of Jeremy Bentham, vol. 4 (Letters I–VI)",
+                "url": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-4"
+              },
+              {
+                "label": "SEP · Jeremy Bentham §5",
+                "url": "https://plato.stanford.edu/entries/bentham/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "bentham:work:panopticon:sec:postscripts-publicity",
+          "kind": "chapter",
+          "name": "第 14–21 书简与两篇附言·利益绑定、多用途推广与公开透明监督",
+          "title": "《全景敞视监狱书简》第 14–21 书简与两篇附言·利益绑定、多用途推广与公开透明监督",
+          "location": "Letters XIV–XXI & Postscript II（Contract Management, Publicity, Schools/Hospitals/Manufactories；Bowring IV:48–66, 121–172）",
+          "text": "在后半部书简与 1791 年增写的《附言》中，边沁着力解决两大深层难题：**谁来监督典狱长？以及这套原理还能扩展到何处？**对前者，他设计了著名的**“责任与利益合流”**（duty and interest junction）承包制：由私人承包商（边沁甚至毛遂自荐）自负盈亏地经营监狱并分享犯人劳动产出，同时规定每有一名犯人病故承包商就必须缴纳高额罚金，从而迫使经营者出于逐利动机也必得善待犯人卫生健康；再叠加**“向全体公众开放参观与账目公开”**（publicity），令“公众舆论法庭”反过来无死角地监督典狱长。对后者，边沁在第 17–21 书简毫不讳言地将全景敞视模板一举推广至**工场、济贫院、医院、疯人院乃至儿童学校**，勾画出整套以效率、统计和可见性运转的现代福利与教育机构蓝图。",
+          "editorialPassage": true,
+          "reference": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-4",
+          "readingNote": {
+            "title": "精读要点：“公众监督监视者”与“把一切机构都变成全景敞视体”之间的深刻悖论",
+            "summary": "边沁试图用市场契约激励和新闻舆论公开来驯服典狱长专权，却因迷信透明计算的万能性，毫无保留地将监狱监视构型扩张进工厂、诊所与教室。",
+            "location": "Letters XIV–XXI（尤其 Letter XXI Schools）& Postscript II（Bowring IV:48–66, 125–134）",
+            "closeReading": "把后半部书简与晚年政治哲学合读，可见两处极具深意的历史回环：1）**“以私利制衡私利”的制度经济学**：边沁深不信任官僚出于抽象美德尽职尽责（他后来在《宪法典》中称此为“把责任与利益焊在一起”），但由承包商从囚犯劳动中牟利的方案也遭到同时代人与后世学者的尖锐批评——它极易把改造机构异化为追逐廉价强迫劳动的私营血汗工厂；2）**“公开性”（Publicity）的双重命运**：边沁后来确实把“全民注视统治者”的逆向全景敞视原则发展为代议民主的舆论监督理论（Public Opinion Tribunal），但在具体空间设计上，他将“无秘密、全记录、零闲散”当作普遍福祉直接移植到学校和济贫院，恰恰印证了现代理性化治理“解放与全面规训同源共生”的深层困境。",
+            "sources": [
+              {
+                "label": "OLL · The Works of Jeremy Bentham, vol. 4 (Panopticon)",
+                "url": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-4"
+              },
+              {
+                "label": "IEP · Jeremy Bentham",
+                "url": "https://iep.utm.edu/jeremy-bentham/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bentham:work:anarchical-fallacies",
+      "title": "无政府谬论",
+      "aliases": [
+        "Anarchical Fallacies",
+        "Nonsense upon Stilts",
+        "踩高跷的胡话"
+      ],
+      "year": "1795–1796/1816",
+      "maturity": "deep",
+      "description": "边沁对法国大革命 1789 年《人权与公民权宣言》逐条展开的锋利语义与法哲学批判。他借法实证主义立场斥责先于实在法且“不可剥夺的自然权利”不仅在概念上是自相矛盾的虚构——即“踩高跷的胡话”——而且在政治上赋予任何不满者以暴力反叛一切合法立法的借口。",
+      "attribution": "约 1795–1796 年以英文草成手稿（原题 Nonsense upon Stilts），1816 年先由艾蒂安·迪蒙编入法文《立法诡辩论》，1824 年始刊英译节本，1843 年收于鲍林版 Vol. 2",
+      "edition": "UCL 批判版 Rights, Representation, and Reform: Nonsense upon Stilts and Other Writings on the French Revolution（P. Schofield, C. Pease-Watkin & C. Blamires 校订，Oxford UP 2002）；鲍林版 Vol. 2（pp. 489–534）",
+      "source": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-2",
+      "catalog": "https://plato.stanford.edu/entries/bentham/",
+      "readingNote": {
+        "title": "全书导读：边沁批判法国《人权宣言》，是站在柏克式的保守立场上反对改革吗？",
+        "summary": "绝非如此！与拥护世袭贵族传统的埃德蒙·柏克截然不同，边沁痛击“自然权利”恰恰是为了用可落实、可核验的功利立法取代华而不实的革命修辞。",
+        "location": "Anarchical Fallacies, Preliminary Observations & Art. I–XVII（Bowring II:489–534；CW 2002:317–401）",
+        "closeReading": "把边沁这篇檄文与柏克《法国革命反思录》及沃斯通克拉夫特《人权辩护》并读，能立体展现 1790 年代“英国大革命论战”的第三极立场：1）边沁最初热烈欢迎法国革命并被国民公会授予荣誉公民称号，直到雅各宾恐怖爆发后才痛定思痛写下此文；2）他反感的绝不是言论自由、宗教宽容或废除特权（这些恰恰都是他终生鼓吹的改革目标），而是把这些本应通过具体成文法精巧设计的政治目标包装成“生而俱来、绝对无条件、高于任何法律”的自然权利；3）在法哲学史上，本文把休谟对“实然与应然”的区分推向极端：人们心里强烈“希望”拥有某项法律保护，并不意味着世界里已经客观挂着一份先于法律的“自然权利”——“渴望面包绝不等于面包本身”。",
+        "sources": [
+          {
+            "label": "OLL · The Works of Jeremy Bentham, vol. 2 (Anarchical Fallacies)",
+            "url": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-2"
+          },
+          {
+            "label": "SEP · Jeremy Bentham §4.1",
+            "url": "https://plato.stanford.edu/entries/bentham/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "bentham:work:anarchical-fallacies:sec:preliminary-nonsense-stilts",
+          "kind": "chapter",
+          "name": "总论与对《人权宣言》第 1–2 条批判·“自然权利是踩高跷的胡话”",
+          "title": "《无政府谬论》总论与对《人权宣言》第 1–2 条批判·“自然权利是踩高跷的胡话”",
+          "location": "Preliminary Observations & Art. I–II（Bowring II:496–502；CW 2002:322–330）",
+          "text": "面对 1789 年《人权宣言》第 1 条“人生来且始终自由并在权利上平等”与第 2 条“一切政治结合的目的在于保存人的自然的和不可动摇的权利”，边沁以外科手术般的语义分析逐字拆解：就事实而言，婴儿一出生便处于完全无助与依附状态，谈何“生来自由”？就法律而言，一切真实**权利**都是对应着法律义务与强制救济的法律造物，脱离法律谈“自然权利”，犹如谈论“没有父亲的儿子”或“干燥的冷水”。由此迸发出那句震动法哲学的判词：**“自然权利纯粹是胡话：天赋且不可剥夺的权利则是修辞胡话——踩在高跷上的胡话（nonsense upon stilts）。”**边沁痛斥，把应当争得的政治目标伪装成早已拥有的神圣自然权，只会煽动暴民随时宣布一切令其不满的实定法无效，将社会拖入恐怖无政府状态。",
+          "editorialPassage": true,
+          "reference": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-2",
+          "readingNote": {
+            "title": "精读要点：从法实证主义语义批判看“自然权利”与“道德理由”究竟错位在哪里？",
+            "summary": "边沁并不否认人有充分的功利理由去要求政府赋予公民自由与安全权利，但他坚决反对把“应该立法设立的权利”偷换成“已先于法律存在的神秘实体”。",
+            "location": "Anarchical Fallacies, Art. II（Bowring II:500–501）",
+            "closeReading": "精读这一名段须抓住边沁的两层杀招：1）**“饥饿不是面包”的范畴混淆批判**：边沁打了个极妙的比方——一个急需某项权利的理由，绝不等于该权利本身，就像饥饿是极其充分的求食理由，却不能把饥饿当成面包吞进肚子；正因《宣言》把“理应通过立法保障自由”写成“人天生已有不可剥夺的绝对自由”，反而掩盖了权利必须靠具体法庭、警察与程序成本逐项落实的艰苦现实；2）**“不可剥夺”（imprescriptible）的绝对主义悖论**：如果任何法律限制都被指控为侵犯“不可剥夺的自由与财产权”，那么连收税、征兵、逮捕杀人犯乃至设立公共道路都将沦为非法的暴政——一切文明政府的运转恰恰建立在为更大公共安全而合理界定与限制个体自由之上。",
+            "sources": [
+              {
+                "label": "SEP · Legal Positivism",
+                "url": "https://plato.stanford.edu/entries/legal-positivism/"
+              },
+              {
+                "label": "SEP · Human Rights",
+                "url": "https://plato.stanford.edu/entries/rights-human/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "bentham:work:anarchical-fallacies:sec:legal-rights-security",
+          "kind": "chapter",
+          "name": "对《人权宣言》后续条款批判·实在法律权利与安全/平等的功利权衡",
+          "title": "《无政府谬论》对《人权宣言》后续条款批判·实在法律权利与安全/平等的功利权衡",
+          "location": "Examination of Art. III–XVII（尤其安全、反抗压迫与财产权条款；Bowring II:502–524）",
+          "text": "顺着《人权宣言》其余条款，边沁拆解了“反抗压迫权”“绝对言论自由”与“神圣财产权”背后的立法自相矛盾：例如《宣言》第 2 条刚把“自由、财产、安全、反抗压迫”奉为绝对不可侵犯的自然权，第 4、11、17 条却不得不接连补上“除法律规定情形外”的但书——边沁尖锐嘲讽，这无异于前脚高呼权利凌驾于法律之上，后脚又偷偷把裁量权全数交还给普通立法者。取而代之，边沁提出实在法应围绕**生计、富裕、平等与安全**四大从属功利目标精细权衡：其中**安全**（对合法预期与人身的稳定保障）居于优先地位，因为没有稳定法律预期，既无生产积累亦无真正自由；而任何权利冲突都须诉诸公开透明的功利辩论与选举问责，而非空喊神圣不可侵犯的口号。",
+          "editorialPassage": true,
+          "reference": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-2",
+          "readingNote": {
+            "title": "精读要点：彻底抛弃“自然权利”后，功利主义还能守住个人免受多数暴政吞噬的底线吗？",
+            "summary": "边沁把“安全”列为仅次于总功利的最高从属目标，并靠普选与舆论监督防范政府作恶，但这也凸显出功利权利始终具有“可依总体效用撤销”的条件性。",
+            "location": "Anarchical Fallacies, Art. IV–XVII（Bowring II:502–524）；对照边沁《民法典原理》四大从属目标",
+            "closeReading": "此处正好开启法哲学史上跨越两百年的核心论战：1）**边沁的现实洞见**：现代国际人权公约与宪法权利法案在实践中确实不得不附带各种“公共安全、公共卫生或比例原则”的限制条款，恰恰印证了边沁所言“不存在脱离制度权衡的零边界绝对权利”；2）**自由主义权利论者的强力反驳**：从密尔《功利主义》第 5 章对“权利作为社会理当强力保护的重大利益”的苦心修补，到当代德沃金（“权利作为王牌”）与罗尔斯（基本自由的词典式优先），批评者都追问边沁：如果少数人的言论或人身安全仅仅因为“大多数人觉得那样总体更满意”就可以合法取消，那么单靠功利计算而缺乏基本人权底线，终究难以抵御系统性的多数暴政。",
+            "sources": [
+              {
+                "label": "OLL · The Works of Jeremy Bentham, vol. 2",
+                "url": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-2"
+              },
+              {
+                "label": "SEP · Jeremy Bentham §4",
+                "url": "https://plato.stanford.edu/entries/bentham/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bentham:work:fragment-on-government",
+      "title": "政府片论",
+      "aliases": [
+        "A Fragment on Government",
+        "政府论断片"
+      ],
+      "year": "1776",
       "maturity": "guided",
-      "description": "提出环形透明监控建筑构想，展现启蒙功利理性向现代制度监控技术转化的复杂面向。",
-      "readingNote": null,
+      "description": "边沁一鸣惊人的首部公开著作，脱胎于对英国法学泰斗布莱克斯通《英国法释义》的长篇批注。全书以犀利明快的笔锋戳穿普通法崇古传统与“原始社会契约”虚构，首度将“最大多数人的最大幸福”奉为衡量政体优劣与臣民服从界限的根本公理，并严分“解说法理学”与“评判法理学”。",
+      "attribution": "1776 年匿名初版，1823 年边沁署名再版并补写长篇历史导言",
+      "edition": "UCL 标准批判版 A Comment on the Commentaries and A Fragment on Government（J. H. Burns & H. L. A. Hart 校订，1977/2008）；鲍林版 Vol. 1（pp. 221–295）；中文通行沈叔平译本",
+      "source": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-1",
+      "catalog": "https://plato.stanford.edu/entries/bentham/",
+      "readingNote": {
+        "title": "导读提示：为何边沁在《政府片论》中说读到休谟《人性论》时“眼上的鳞片顿时脱落”？",
+        "summary": "本书既是边沁宣告与自然法及社会契约论决裂的独立宣言，也清晰保存了他直接承接休谟效用论与霍布斯主权命令论的双重思想血脉。",
+        "location": "A Fragment on Government, Preface & Ch. I §§36–48（尤其 Ch. I §36 n. 论休谟《人性论》卷三；Bowring I:227–272）",
+        "closeReading": "细读《政府片论》有三处不可或缺的定位点：1）**序言的“两大法理学”划分**：边沁指出布莱克斯通把“解释现行法是什么”（expositorial jurisprudence）和“阿谀颂扬现行法多么完美”混为一谈，必须独立出立足功利原则的“评判法理学”（censorial jurisprudence）来大刀阔斧地改革恶法；2）**第 1 章对休谟的致敬与清算契约论**：边沁在著名注脚中追忆，正是读了休谟《人性论》卷三关于正义与效用的论证，才顿悟“原始契约”纯属无稽神话——公民服从政府不是因为祖先签过什么契约，而是因为“服从的益处大于反抗的恶害”；3）**政治社会与主权的实证定义**：承接霍布斯主权论，边沁以臣民对特定统治者的“习惯性服从”（habit of obedience）定义政治社会，为近代分析法实证主义（边沁—奥斯丁—哈特脉络）奠定最初基石。",
+        "sources": [
+          {
+            "label": "OLL · The Works of Jeremy Bentham, vol. 1 (Fragment on Government)",
+            "url": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-1"
+          },
+          {
+            "label": "SEP · Jeremy Bentham §§1, 4",
+            "url": "https://plato.stanford.edu/entries/bentham/"
+          }
+        ]
+      },
       "sections": []
     }
   ]

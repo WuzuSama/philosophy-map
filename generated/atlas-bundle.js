@@ -7,78 +7,502 @@ window.philosophyAtlasData = {
       "shortName": "阿伯拉尔",
       "latin": "Peter Abelard",
       "aliases": [
-        "彼得·阿伯拉尔"
+        "彼得·阿伯拉尔",
+        "阿贝拉尔"
       ],
       "born": 1079,
       "died": 1142,
       "dates": "1079–1142",
       "era": "medieval",
       "domain": "religion",
-      "maturity": "catalog",
-      "summary": "12 世纪巴黎逻辑学与伦理学的耀眼革新者。阿伯拉尔在共相之争中力挫极端实在论，主张共相不是独立物而是指称事物共同状态的语词；在伦理学上大胆提出“善恶不在于外在行为结果，而在于行动者的内在同意与意图”。",
+      "maturity": "deep",
+      "summary": "十二世纪巴黎文艺复兴最具锋芒的逻辑学家、语言哲学家与伦理革新者。在共相大论战中，阿伯拉尔以犀利归谬击溃香浦的威廉先后两版实在论，主张共相不是独立于个体的实体，而是凭借个体共享的客观“状态”（status）执行普遍述谓的语词与概念；在《是与非》中以“由怀疑而探求真理”的辩证方法并列 158 组教父矛盾命题，奠定经院问难教学法；在晚年《伦理学（认识你自己）》中更颠覆重外在后果与苦修价目的旧传统，把“对恶的内在同意与意向”确立为善恶评判的唯一核心。",
+      "scopeNote": "出身布列塔尼骑士家庭，舍弃长子封地游学法兰西，先后师从极端唯名论者洛色林与巴黎圣母院名师、实在论领袖香浦的威廉，并在公开辩论中迫使后者两度修改共相立场而名震巴黎。约 1117 年因与才女爱洛伊丝秘密成婚遭其叔父雇凶阉割，二人双双遁入修道院却留下不朽书信；自传《苦难史》（Historia Calamitatum，约 1132）详记其跌宕生涯。其哲学神学著述横跨四大脉络：一是逻辑与共相评注《初学逻辑学》（Logica Ingredientibus，约 1115–1120）、《应请逻辑学》（Logica Nostrorum Petitioni Sociorum，约 1120–1124）及独立体系巨著《辩证法》（Dialectica）；二是辩证神学方法论《是与非》（Sic et Non，约 1121–1126）与屡遭教会谴责的三位一体神学论著（1121 年苏瓦松会议与 1140 年桑斯会议在明谷圣伯尔纳推动下两次判其命题异端）；三是晚年巅峰伦理名著《伦理学（认识你自己）》（Ethica / Scito te ipsum，约 1138–1139）与未完跨宗教对话《一位哲学家、一位犹太人与一位基督徒的对话》。",
       "source": "https://plato.stanford.edu/entries/abelard/",
+      "additionalSources": [
+        {
+          "label": "SEP · The Medieval Problem of Universals",
+          "url": "https://plato.stanford.edu/entries/universals-medieval/"
+        },
+        {
+          "label": "IEP · Peter Abelard",
+          "url": "https://iep.utm.edu/abelard/"
+        },
+        {
+          "label": "IEP · Abelard: Logic",
+          "url": "https://iep.utm.edu/abelard-logic/"
+        },
+        {
+          "label": "SEP · Medieval Theories of Conscience",
+          "url": "https://plato.stanford.edu/entries/conscience-medieval/"
+        }
+      ],
+      "corpus": {
+        "note": "《初学逻辑学》与《应请逻辑学》的标准拉丁批判版为 Bernhard Geyer 校订的 Peter Abaelards Philosophische Schriften（BGPTM 21, Münster 1919–1933），《解释篇评注》另有 Klaus Jacobi & Christian Strub 现代精校本（CCCM 206, 2010）；《辩证法》标准版为 L. M. de Rijk（Assen 1956/1970）；《是与非》标准批判版为 Blanche Boyer & Richard McKeon（University of Chicago Press 1976–1977）；《伦理学（认识你自己）》通行 David E. Luscombe 拉英对照精校本（Clarendon Press 1971）及 Rainer Ilgner 批判本（CCCM 190, 2001）。英译选集推荐 Paul Vincent Spade《Five Texts on the Mediaeval Problem of Universals》（Hackett 1994）与 Paul Vincent Spade 译《Ethical Writings》（Hackett 1995）。",
+        "references": [
+          {
+            "label": "SEP · Peter Abelard 主条目",
+            "url": "https://plato.stanford.edu/entries/abelard/"
+          },
+          {
+            "label": "The Logic Museum · Peter Abelard 逻辑原典与译文",
+            "url": "https://www.logicmuseum.com/wiki/Authors/Abelard"
+          },
+          {
+            "label": "The Latin Library · Peter Abelard 拉丁文典籍索引",
+            "url": "https://www.thelatinlibrary.com/abelard.html"
+          },
+          {
+            "label": "Fordham Medieval Sourcebook · Historia Calamitatum（《苦难史》全文）",
+            "url": "https://sourcebooks.fordham.edu/basis/abelard-histcal.asp"
+          }
+        ]
+      },
       "keywords": [
-        "唯名论/概念论",
+        "语词唯名论",
+        "共同状态（status）",
+        "命题所言（dictum）",
+        "由怀疑而探求",
+        "是与非158题",
         "意向伦理学",
-        "是与非"
+        "内在同意（consent）"
+      ],
+      "featuredWorkTitles": [
+        "初学逻辑学",
+        "是与非",
+        "伦理学（认识你自己）",
+        "辩证法"
       ],
       "themes": [
         {
           "id": "abelard:theme:universals",
-          "title": "共相批判与语词指称",
-          "guide": "反对“同一个本质实体同时存在于苏格拉底和柏拉图之中”的实在论，提出共相是具有普遍述谓功能的语词，凭借个体共享的客观“状态”（status）获得意义。",
+          "title": "共相批判、语词唯名论/概念论与客观“状态”（status）",
+          "guide": "直面波爱修留下的波菲利共相三问，阿伯拉尔以严密逻辑彻底瓦解了香浦的威廉的“本质同一论”与“无差别论”两种实在论，坚持世间实存者无一例外皆是个体（res）；共相只能是具有普遍述谓功能的有意义语词（vox/sermo），其指称的客观根基既非神秘实体，也不是空穴来风，而是众多同类个体共同处于的客观“状态”（status，如“成为人”这一非物之状况）。",
           "workIds": [
+            "abelard:work:logica",
+            "abelard:work:dialectica"
+          ]
+        },
+        {
+          "id": "abelard:theme:logic-semantics",
+          "title": "命题所言（dictum）、推论逻辑与语义革命",
+          "guide": "在评注《解释篇》与撰写《辩证法》时，阿伯拉尔将反实体化的唯名立场推进至整个语言与逻辑领域：命题的真假承担者与推理联结项不是外在事物也不是语词本身，而是非实体性的“命题所言”（dictum propositionis，即“苏格拉底在奔跑”这件事态）；借此他厘清了否定作用域、模态词“从言/从物”（de dicto / de re）之分与严格相关蕴涵逻辑。",
+          "workIds": [
+            "abelard:work:logica",
+            "abelard:work:dialectica",
+            "abelard:work:sic-et-non"
+          ]
+        },
+        {
+          "id": "abelard:theme:sic-et-non",
+          "title": "辩证怀疑、解释学准则与权威文本调和",
+          "guide": "在《是与非》中，阿伯拉尔不加武断裁决地并列了 158 个核心神学问题下教父与圣经文献里看似针锋相对的正反引文，并在著名的《序言》中系统提出校勘讹误、分辨撤回、考察语词多义与区分劝诫/律令等批判解释学规则，高扬“由怀疑而探求，由探求而得真理”的大学辩证精神，直接催生了十三世纪经院“大全”的问难体裁。",
+          "workIds": [
+            "abelard:work:sic-et-non",
             "abelard:work:logica"
           ]
         },
         {
           "id": "abelard:theme:intention-ethics",
-          "title": "意向伦理学与良心审查",
-          "guide": "在《伦理学》中论证外在行动本身在道德上是中性的，罪与德性完全取决于主体内心对所认知之善恶的“同意”（consent）。",
+          "title": "意向伦理学、内在“同意”与良心无知之辩",
+          "guide": "针对中世纪早期只按外在行为清单照表罚苦修的“忏悔手册”传统，阿伯拉尔在《伦理学（认识你自己）》中发起彻底的道德内化革命：外在行为本身在道德上是中性的，人的天然恶欲倾向亦非罪过；真正的罪唯在于理性主体对明知不当之事的“内在同意”（consensus），即对上帝的藐视——甚至推至“出自无知而真诚以为遵行神命的基督迫害者无罪”的惊世推论。",
           "workIds": [
             "abelard:work:ethics"
           ]
-        },
-        {
-          "id": "abelard:theme:sic-et-non",
-          "title": "辩证问难与权威调和",
-          "guide": "在《是与非》中并列教父文献里看似相互矛盾的 158 个神学命题而不强行裁决，催生了中世纪大学标准的辩证质询教学法。",
-          "workIds": [
-            "abelard:work:sic-et-non"
-          ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "abelard:theme:universals",
+          "to": "abelard:theme:logic-semantics",
+          "label": "语义拓展",
+          "note": "既已彻底拒绝把共相和抽象属性当作独立“事物”（res），阿伯拉尔必须用非实体化的语义理论重新解释整个命题与推理世界，由此催生了“命题所言”（dictum）与严格逻辑蕴涵学说。"
+        },
+        {
+          "from": "abelard:theme:logic-semantics",
+          "to": "abelard:theme:sic-et-non",
+          "label": "经文批判",
+          "note": "在逻辑评注中千锤百炼的词义辨析、语法作用域与语境区分工具，在《是与非》序言中转化为一整套拆解教父权威表面矛盾的精密文本解释学方法。"
+        },
+        {
+          "from": "abelard:theme:sic-et-non",
+          "to": "abelard:theme:intention-ethics",
+          "label": "内在转向",
+          "note": "敢于质疑机械权威、要求理性亲自辨别真伪的批判精神，在伦理领域自然落脚为对僵化外在苦修清单的全面反叛，把善恶法庭搬回理性主体的内在良心与意向之中。"
+        },
+        {
+          "from": "abelard:theme:universals",
+          "to": "abelard:theme:intention-ethics",
+          "label": "反实体化",
+          "note": "阿伯拉尔思想底层贯穿着一致的反实体化直觉：正如普遍性不附着在幽灵般的形而上实体中，道德善恶也绝不是附着在物理肢体动作上的物性，而只存在于理性主体的同意与意向。"
+        }
+      ],
       "works": [
         {
           "id": "abelard:work:logica",
           "title": "初学逻辑学",
-          "aliases": [],
+          "aliases": [
+            "Logica Ingredientibus",
+            "逻辑学导论",
+            "波菲利导论注疏"
+          ],
           "year": "约1115–1120",
-          "maturity": "guided",
-          "description": "围绕波菲利与亚里士多德逻辑文本展开犀利评注，系统阐述中世纪早期最具影响力的非实在论共相观。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "十二世纪拉丁逻辑学的巅峰评注集，因拉丁文开篇词“致初入逻辑学门径者”（Ingredientibus logicam）得名。全书依循波爱修传下的“旧逻辑”次序，逐一详注波菲利《导论》、亚里士多德《范畴篇》《解释篇》与波爱修《论论题差异》，以犀利归谬击溃实在论共相观，系统确立语词唯名论/概念论、“共同状态”（status）及“命题所言”（dictum）语义学说。",
+          "attribution": "约 1115–1120 年巴黎执教期间写成；后于约 1120–1124 年另撰续注《应请逻辑学》（Logica Nostrorum Petitioni Sociorum），进一步以带意义的“语词”（sermo）取代物理语音（vox）界定共相",
+          "edition": "Bernhard Geyer 批判版（BGPTM 21.1–3, Münster 1919–1927）；《波菲利评注》共相段英译 Paul Vincent Spade（Hackett 1994:26–56）",
+          "source": "https://www.logicmuseum.com/wiki/Authors/Abelard",
+          "catalog": "https://plato.stanford.edu/entries/abelard/",
+          "readingNote": {
+            "title": "全书导读：阿伯拉尔究竟是“唯名论者”还是“概念论者”？——读懂《初学逻辑学》绕开粗暴标签",
+            "summary": "阿伯拉尔既反对把共相当作独立“事物”（实在论），也反对早期老师洛色林把共相贬作纯粹“一阵吹过的语音气息”（flatus vocis），而是将语词述谓、心智抽象概念与客观非物之“状态”三者精密咬合。",
+            "location": "Logica Ingredientibus, Glosses on Porphyry（Geyer 1919:1–32）& Glosses on De Interpretatione（Geyer 1927:307–503）",
+            "closeReading": "精读本书须留意两大关键演进与澄清：1）**对波爱修与香浦的威廉的双重超越**：在《波菲利〈导论〉评注》中，阿伯拉尔逐条把香浦的威廉两代实在论驳得体无完肤，进而把波菲利三问扩展为**四问**（新增“倘若世上不再有一朵玫瑰存在，‘玫瑰’这一共相词是否仍有意义？”——并给出肯定回答，因其仍唤起心灵概念！）；2）**从 vox 到 sermo 的后期精炼**：在《初学逻辑学》中，他一度把共相称作“具有普遍述谓功能的语音”（vox）；很快他在续作《应请逻辑学》中意识到物理声波（vox）本身也是转瞬即逝的个别物理事件，于是改铸更具语义精准度的术语 **sermo**（经人类约定赋予普遍指称功能的有意义语词），奠定了严谨的语义唯名论范式。",
+            "sources": [
+              {
+                "label": "SEP · Peter Abelard §§2–3",
+                "url": "https://plato.stanford.edu/entries/abelard/"
+              },
+              {
+                "label": "SEP · The Medieval Problem of Universals §3",
+                "url": "https://plato.stanford.edu/entries/universals-medieval/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "abelard:work:logica:sec:refutation-realism",
+              "kind": "chapter",
+              "name": "《波菲利〈导论〉评注》前半·彻底清算香浦的威廉两种实在论",
+              "title": "《初学逻辑学·波菲利评注》前半·彻底清算香浦的威廉两种实在论",
+              "location": "Glossae super Porphyrium（Geyer 1919:10–16；Spade 1994:29–37）",
+              "text": "承接波爱修留下的波菲利共相三问，阿伯拉尔首先把矛头对准昔日业师**香浦的威廉**先后抛出的两版实在论。第一版**“本质同一论”**（Material Essence Realism）主张：同一份单一本质实体（如“动物”）完整存在于苏格拉底与一头驴之中，仅靠外附的偶性形式（理性 vs 非理性）区分彼此。阿伯拉尔给出致命反杀：若真是同一份数字上单一的实体同时存在于苏格拉底与驴子体内，那么**同一实体就在同一瞬间既拥有理性又拥有非理性——直接践踏非矛盾律**！威廉被迫退守第二版**“无差别论”**（Indifference Theory），声称苏格拉底与柏拉图各自拥有独立本质，但在“身为人类”这一点上彼此“无差别”。阿伯拉尔再次步步拆穿：要么所谓“无差别”仅是消极的“互不相同”的否定说法（那苏格拉底和石头在“都不是驴”上也无差别，荒谬！），要么仍暗中预设了某种共同实在东西，再度跌回本质同一的死胡同。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/universals-medieval/",
+              "readingNote": {
+                "title": "精读要点：“理性与非理性岂能同驻一物”——阿伯拉尔如何凭严苛的同一性逻辑终结早期极端实在论？",
+                "summary": "这场发生在巴黎圣母院讲堂上的师生激辩载入了《苦难史》，它向整个中世纪宣告：任何企图把“普遍性”硬塞进实在事物（res）内部的理论，终将撞上不可挽回的逻辑矛盾。",
+                "location": "Glossae super Porphyrium（Geyer 1919:10–16）；对照《苦难史》自述与威廉交锋",
+                "closeReading": "精读这两轮交锋能直观领略阿伯拉尔“铁锤辩证法”的威力：1）**对“本质同一论”的另一记重击（数量荒谬）**：如果苏格拉底身上的“人类本质”与柏拉图身上的“人类本质”实为同一个东西，那么当苏格拉底身在罗马、柏拉图身在雅典时，这同一个东西就既在罗马又不在罗马，且全人类加起来实质上只有一个实体、全部差别全降格为无关紧要的偶性；2）**一并扫除“集合论实在论”（Collective Realism）**：阿伯拉尔还顺手驳倒了把共相视作“全人类集合整体”的变体——如果共相是所有人的总合，那苏格拉底单人就只占全人类的一小片，不能说“苏格拉底是人”，且每当一人出生或死去，人类的本质就会不断改变；3）**结论的彻底性**：由此奠定阿伯拉尔本体论第一铁律——**没有任何事物（res）可以是普遍的；普遍性只属于语词的述谓功能。**",
+                "sources": [
+                  {
+                    "label": "SEP · The Medieval Problem of Universals §3.1",
+                    "url": "https://plato.stanford.edu/entries/universals-medieval/"
+                  },
+                  {
+                    "label": "IEP · Peter Abelard §2",
+                    "url": "https://iep.utm.edu/abelard/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "abelard:work:logica:sec:vox-sermo-status",
+              "kind": "chapter",
+              "name": "《波菲利〈导论〉评注》中后段·语词普遍述谓、“共同状态”（status）与心智抽象",
+              "title": "《初学逻辑学·波菲利评注》中后段·语词普遍述谓、“共同状态”（status）与心智抽象",
+              "location": "Glossae super Porphyrium（Geyer 1919:16–32；Spade 1994:37–56）",
+              "text": "彻底清除实在论后，阿伯拉尔正面回答共相何以有客观根据而不沦为空洞噪音：**共相本身是能够被正确述谓于多个个体的语词（vox / 后期作 sermo）**。但为何“人”这个词能同时真确地称呼苏格拉底和柏拉图，却不能称呼一头牛？阿伯拉尔抛出极富独创性的核心概念——**“状态”（status）**：苏格拉底与柏拉图并不共享任何叫做“人性”的第三件实体，但他们在**“是人”（esse hominem）这一客观“状态”**上彼此契合；而**“状态本身绝不是一件事物（non est res）”**，它只是个体自身本性所处的客观状况，充当语言命名者创立普遍语词的“共同原因”（communis causa）。在认识论层面，听见共相词时，人类心智借抽象聚焦于这组共同状态，构成一幅模糊而普遍的共通心象（communis et confusa imago）；由此，阿伯拉尔在回答波菲利三问之外更增添了第四问——即便最后一朵玫瑰凋零殆尽，“玫瑰”一词仍凭借心灵理解保有意义。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/abelard/",
+              "readingNote": {
+                "title": "精读要点：“成为人（esse hominem）不是一件东西，却是客观事实”——status 概念如何架起唯名论与科学客观性的桥梁？",
+                "summary": "阿伯拉尔用动词短语“是人”替代名词实体“人性”，在坚持世界只由个体构成的同时，依然守住了自然种类分类不是人类随心胡编的客观底线。",
+                "location": "Glossae super Porphyrium（Geyer 1919:19–21, 24–30；论 status 与“零玫瑰”第四问）",
+                "closeReading": "精读中后段须特别辨明三层精细区分：1）**“不是事物，也非纯粹虚无”的 status**：正如“不身处房屋之中”并不是一个藏在屋外的神秘物体，却真实地成立为甲乙二人的共同情形，“苏格拉底与柏拉图同样处于‘是人’的状态”正是无需增添任何额外形而上实体即可说明客观相似性的绝妙解法；2）**“模糊共通心象”与“上帝的理念蓝图”**：在解释心智如何理解共相时，阿伯拉尔区分了工匠胸中的清晰蓝图（比拟上帝心中的创世理念）与凡人感官经验抽象出的模糊共通意象（如心中浮现一幅既非特指这只也非特指那只的“狮子的草图”），从而同时安顿了经验抽象与神圣原型；3）**第四问的现代语义锋芒**：提出“玫瑰灭绝后‘没有玫瑰’这句话依然有意义且为真”，精准剥离了语词的**涵义（significatio）**与现实**指称物（nominatio）**，直接预告近代弗雷格的意义/指称区分。",
+                "sources": [
+                  {
+                    "label": "SEP · Peter Abelard §2.3",
+                    "url": "https://plato.stanford.edu/entries/abelard/"
+                  },
+                  {
+                    "label": "IEP · Peter Abelard §2",
+                    "url": "https://iep.utm.edu/abelard/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "abelard:work:logica:sec:de-interpretatione-dictum",
+              "kind": "chapter",
+              "name": "《解释篇评注》·命题所言（dictum）、模态“从言/从物”区分与语义结构",
+              "title": "《初学逻辑学·解释篇评注》·命题所言（dictum）、模态“从言/从物”区分与语义结构",
+              "location": "Glossae super Peri Hermeneias（Geyer 1927:365–370, 488–495；Jacobi & Strub 2010）",
+              "text": "在评注亚里士多德《解释篇》时，阿伯拉尔把自己的反实体化革命推向了命题与逻辑真理的核心：当我们说“苏格拉底在奔跑”为真，或者推出“如果苏格拉底是人，那么苏格拉底是动物”时，究竟是什么东西在承担真假与逻辑必然性？不是转瞬即逝的句子声波，不是人的主观念头，也不是苏格拉底本人（因为“如果苏格拉底不存在”在没有苏格拉底时依然可以参与真推论）。阿伯拉尔据此提出划时代的**“命题所言”（dictum propositionis）**概念——即句子所表达的“某物如此这般”的事态（如“苏格拉底是人”这件事），它如同共相的 status 一样**“根本不是一件事物”（nulla omnino res）**，却是逻辑必然性、真假评价与条件蕴涵的真正承担者。他更由此系统清晰化了模态句中**“从言”（de sensu / de dicto）与“从物”（de re）**的语法逻辑歧义（如“站着的人可能坐着”），令中世纪模态逻辑脱胎换骨。",
+              "editorialPassage": true,
+              "reference": "https://iep.utm.edu/abelard-logic/",
+              "readingNote": {
+                "title": "精读要点：从“命题所言”（dictum）到现代“命题/事态”（proposition / state of affairs）的跨越八百年先声",
+                "summary": "阿伯拉尔早在十二世纪就洞察到：逻辑规律谈论的既不是纸上墨迹，也不是大脑心理图像，更不是孤立物理对象，而是客观非物性的“命题内容”。",
+                "location": "Glossae super Peri Hermeneias（论 dictum propositionis、否定前置与模态 de sensu / de re）",
+                "closeReading": "精读《解释篇评注》的语义突破，能看到阿伯拉尔为何被当代逻辑史家公认为亚里士多德与弗雷格之间屈指可数的顶尖逻辑天才：1）**彻底区分“命题内容”（dictum）与“断言力”（force）**：在分析条件句“如果天在下雨，地面就湿”时，阿伯拉尔尖锐指出前后件本身并未被说话人断定为真，逻辑联结词连结的是两个未被断言的 *dicta*——这一洞见直到七百多年后才由弗雷格重新独立发现；2）**“站着的人可能坐着”的模态拆解**：按**从言（de dicto）**读法，“‘一个正站着的人同时在坐着’这件事是可能的”显然为假；按**从物（de re）**读法，“那个此刻恰好站着的人拥有坐下的潜能”显然为真——这种严密作用域分析迅速成为整个后期经院逻辑与当代模态逻辑的标配工具。",
+                "sources": [
+                  {
+                    "label": "IEP · Abelard: Logic",
+                    "url": "https://iep.utm.edu/abelard-logic/"
+                  },
+                  {
+                    "label": "SEP · Peter Abelard §3",
+                    "url": "https://plato.stanford.edu/entries/abelard/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "abelard:work:sic-et-non",
           "title": "是与非",
-          "aliases": [],
-          "year": "约1122",
-          "maturity": "guided",
-          "description": "汇集正反权威引文以训练批判性文本辨析，为经院哲学“问题—异议—答辩”体裁铺平道路。",
-          "readingNote": null,
-          "sections": []
+          "aliases": [
+            "Sic et Non",
+            "正与反"
+          ],
+          "year": "约1121–1126",
+          "maturity": "deep",
+          "description": "中世纪经院方法论与大学辩证教学法的奠基里程碑。全书汇编了 158 个涵盖教义、宇宙论与道德实践的重大神学难题，在每题之下冷静并列圣经与奥古斯丁、哲罗姆等历代教父看似截然对立的“是”（肯定）与“非”（否定）权威引文而不强作定论；著名的《序言》则系统总结历史批判解释学准则，高呼“由怀疑而探求，由探求而得真理”，为彼得·伦巴德《箴言四书》与阿奎那《神学大全》的“异议—答辩”体裁直接开路。",
+          "attribution": "约 1121–1126 年陆续编纂并经多次增补修订（早版约 150 余题，定本共 158 题）",
+          "edition": "序言及 158 题；标准批判版 Blanche Boyer & Richard McKeon（University of Chicago Press, 1976–1977）；《序言》拉英对照亦见多种中世纪选集",
+          "source": "https://www.thelatinlibrary.com/abelard.html",
+          "catalog": "https://plato.stanford.edu/entries/abelard/",
+          "readingNote": {
+            "title": "全书导读：《是与非》是在讽刺拆台基督教教父自相矛盾，还是在打造拯救权威的“辩证熔炉”？",
+            "summary": "十九世纪启蒙史家常把阿伯拉尔浪漫化为暗中拆穿教会的怀疑主义叛徒，实则《序言》写得清清楚楚：暴露表面矛盾的目的，是训练学生动用理性工具在表面分歧深处辨认统一真理。",
+            "location": "Sic et Non, Prologus & Quaestiones 1–158（Boyer & McKeon 1976:89–104 ff.）",
+            "closeReading": "准确把握《是与非》的历史定位，须平衡两种对立形象：1）**并非反信仰的怀疑论**：阿伯拉尔在《序言》严正声明，圣经正典的真实性不容置疑，倘若看似出现抵触，要么是传抄笔误或译文失真，要么是我们自己未能领会作者在不同语境中的微妙词义；2）**却确确实实是一场权威民主化的教育革命**：在阿伯拉尔之前，修道院神学往往视教父语录为只许背诵顺从的封闭圣谕；阿伯拉尔把 158 组“针尖对麦芒”的权威引文直接摊在年轻学生眼前且刻意留白不给标准答案，等于强迫每一位学习者亲自上手检验文本、分析词义、权衡理据——从此，“以辩论解疑”（quaestio disputata）取代机械背诵，成为了欧洲中世纪大学最核心的心智体操。",
+            "sources": [
+              {
+                "label": "SEP · Peter Abelard §1 & §5",
+                "url": "https://plato.stanford.edu/entries/abelard/"
+              },
+              {
+                "label": "SEP · Literary Forms of Medieval Philosophy",
+                "url": "https://plato.stanford.edu/entries/medieval-literary/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "abelard:work:sic-et-non:sec:prologue-hermeneutics",
+              "kind": "chapter",
+              "name": "序言前半·语词多义、文本校勘与权威分层的七项解释学准则",
+              "title": "《是与非》序言前半·语词多义、文本校勘与权威分层的七项解释学准则",
+              "location": "Sic et Non, Prologus 前半（Boyer & McKeon 1976:89–99）",
+              "text": "面对教父著作间令人目眩的表面冲突，阿伯拉尔在《序言》前半系统提出了一套极具现代文献学与语言学眼光的**批判解释学法则**：首先须警惕**语词多义与习惯变迁**——同一拉丁词在不同教父笔下甚至同一作者前后篇章中常指涉截然不同的涵义，而且教父为适应通俗听众常采用日常修辞而非严密哲学定义；其次须展开严格**版本校勘与真伪甄别**——查核抄写员是否漏字误抄、托名伪作是否混入圣哲名下、以及原著作者晚年是否曾公开**撤回修正**（如奥古斯丁晚年专著《订正录》）；再次须辨清文句究竟是在**转述他人观点**还是表达己见，以及指令究竟属于**普遍律令、弹性宽容还是特定情境劝告**；最后，当上述手段仍无法化解教父之间的实质分歧时，则须依据权威层级比较并**优先采信最具理性说服力者**——唯独圣经正典享有无谬地位，一切后续教父著作皆须接受审慎检视而非盲从。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/abelard/",
+              "readingNote": {
+                "title": "精读要点：从教父学“盲目引证”到历史语境化文献批判——阿伯拉尔如何赋予读者评判教父的合法权利？",
+                "summary": "他巧妙地引述奥古斯丁本人“除了正典圣经外，读者皆应以自由判断审阅我的书”的名言，用教父之矛打开了理性独立评判一切人类著作的合法大门。",
+                "location": "Sic et Non, Prologus（Boyer & McKeon 1976:89–99）",
+                "closeReading": "精读《序言》前半令人惊叹其规则的精密与前瞻：1）**语义优先于教条裁决**：阿伯拉尔指出，绝大多数神学争吵其实都是“用同一个词说着两回事”的语言误会——把《初学逻辑学》里锤炼出的歧义消解术搬进神学文献，瞬间化解了大量僵局；2）**正典圣经与教父权威的清醒切割**：此前教会习惯把历代教父言论与圣经混为一谈，阿伯拉尔明确划界——即便圣奥古斯丁与圣哲罗姆也是会笔误、会晚年自我修正的凡人，对他们的敬重绝不等于放弃读者的理性审察（甚至允许用更具公信力的理据修正单篇教父意见），这份历史批判意识直接预告了文艺复兴人文主义校勘学。",
+                "sources": [
+                  {
+                    "label": "SEP · Peter Abelard",
+                    "url": "https://plato.stanford.edu/entries/abelard/"
+                  },
+                  {
+                    "label": "SEP · Literary Forms of Medieval Philosophy",
+                    "url": "https://plato.stanford.edu/entries/medieval-literary/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "abelard:work:sic-et-non:sec:prologue-dubitando",
+              "kind": "chapter",
+              "name": "序言后段·“由怀疑而探求，由探求而得真理”（Dubitando）的辩证宣言",
+              "title": "《是与非》序言后段·“由怀疑而探求，由探求而得真理”（Dubitando）的辩证宣言",
+              "location": "Sic et Non, Prologus 末段（Boyer & McKeon 1976:103–104）",
+              "text": "《序言》结尾迸发出十二世纪学术觉醒最响亮的宣言：为何我把这么多看似自相矛盾的圣贤引文不加调和地直接并列呈现？正是为了激起青年读者追寻真理的**最大热情与敏锐洞察**！阿伯拉尔援引亚里士多德“善于设疑方能善求其解”的古训，铸就了响彻西方大学史的千古警句：**“持续而频繁的提问乃是智慧的第一把钥匙（Clavis sapientiae assidua seu frequens interrogatio）……因为正是通过怀疑，我们走向探求；而通过探求，我们洞见真理（Dubitando quippe ad inquisitionem venimus; inquirendo veritatem percipimus）。”**他甚至提醒信徒，连十二岁少年耶稣在圣殿中也是端坐律法博士中间“一面听、一面问”，以示范提问与思辨绝非傲慢不敬，而是通向真知的必由之路。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/abelard/",
+              "readingNote": {
+                "title": "精读要点：对比阿伯拉尔“方法论提问”与笛卡尔“普遍怀疑”——同样赞美怀疑，两者有何根本不同？",
+                "summary": "笛卡尔借恶魔假设推倒全部既有信念以寻觅“我思”这一孤立个人地基；阿伯拉尔的怀疑则是立足共同体文献传统内部，通过正反辩难逼出深层一致的对话式探求。",
+                "location": "Sic et Non, Prologus 末段（Boyer & McKeon 1976:103–104）",
+                "closeReading": "把《序言》末段放在思想史长河中对照，其精妙边界立刻凸显：1）**对“权威自足”守旧派的当头棒喝**：以明谷圣伯尔纳为代表的十二世纪修院保守派痛恨阿伯拉尔把神圣奥秘放上辩论席解剖，讥讽他“对天地间万事万物除了‘我不知道’之外无所不知”；然而正是阿伯拉尔这套“提问—质疑—辨析”的学术风气，奠定了巴黎大学与牛津大学的精神气质；2）**“辩证怀疑”而非“虚无怀疑”**：阿伯拉尔明确说明，怀疑不是目的而是通道——通过把最锋利的反方证据摆上台面，排除肤浅顺从与含糊折衷，读者收获的真理才不再是人云亦云的陈词滥调，而是经受过逻辑烈火淬炼的真知。",
+                "sources": [
+                  {
+                    "label": "IEP · Peter Abelard",
+                    "url": "https://iep.utm.edu/abelard/"
+                  },
+                  {
+                    "label": "SEP · Literary Forms of Medieval Philosophy",
+                    "url": "https://plato.stanford.edu/entries/medieval-literary/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "abelard:work:sic-et-non:sec:158-questions",
+              "kind": "chapter",
+              "name": "正文 158 题架构·从信仰理性、神圣全能到道德律令的正反并列训练场",
+              "title": "《是与非》正文 158 题架构·从信仰理性、神圣全能到道德律令的正反并列训练场",
+              "location": "Sic et Non, Quaestiones 1–158（如 Q.1 信仰与理性、Q.35 神圣全能、Q.117 上帝善恶、Q.155 谎言与自杀）",
+              "text": "正文全书依神学系统次序编排 **158 道辩题**，每一题均以标准经院问句“是否……，以及反面”（Quod… et contra）起首：第 1 题直奔核心——**“人类信仰究竟应由理性确立，还是不应凭理性佐证？”**前段列出圣经与奥古斯丁鼓励理性理解的引文，后段旋即摆出格里高利大教宗“凡由理性提供证明的信仰便无功德”的相反警句。全书依次纵贯**神圣属性与三位一体**（如第 35 题“上帝是否能做一切事”）、**创世、罪与恩典**、**基督论与圣事**，直至末尾的**实践伦理尖锐考题**（如第 154–158 题辩论“是否永远绝不可说谎”“何种情形下允许自杀或处决恶人”）。这套“先列反方、再列正方、逼出综合分辨”的体例，经门人彼得·伦巴德《箴言四书》加工后，在一百年后化作托马斯·阿奎那《神学大全》“异议—反证—正文解答—逐条答复”的标准经院架构。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/medieval-literary/",
+              "readingNote": {
+                "title": "精读要点：从《是与非》158 题到《神学大全》——经院“问题体”（Quaestio）是如何炼成的？",
+                "summary": "《是与非》刻意省去“作者裁决”而只保留正反材料，正是它把原始教父注疏正式推入了以辩证辨析为核心的成熟经院“问题体”。",
+                "location": "Sic et Non, Q.1, Q.35, Q.154–158（对照彼得·伦巴德《箴言四书》与阿奎那《神学大全》结构）",
+                "closeReading": "翻检 158 题的布局可发现两处与阿伯拉尔其余著作紧密呼应的脉络：1）**教义与逻辑的深度联动**：例如围绕上帝全能与预知（Q.35 等），正反教父看似各执一词，实际必须动用阿伯拉尔自己在《初学逻辑学》与《基督教神学》中精细区分的模态作用域才能解扣；2）**伦理末篇的自我铺垫**：书末多道关于“撒谎是否必为罪”“无心之失是否有罪”的尖锐对立引文，恰好预演了阿伯拉尔十余年后在《伦理学（认识你自己）》里彻底清算外在行为清单、转而聚焦内在意向与良心的理论大爆发。",
+                "sources": [
+                  {
+                    "label": "SEP · Literary Forms of Medieval Philosophy",
+                    "url": "https://plato.stanford.edu/entries/medieval-literary/"
+                  },
+                  {
+                    "label": "SEP · Peter Abelard",
+                    "url": "https://plato.stanford.edu/entries/abelard/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "abelard:work:ethics",
           "title": "伦理学（认识你自己）",
-          "aliases": [],
-          "year": "约1138",
+          "aliases": [
+            "Ethica",
+            "Scito te ipsum",
+            "Ethics: Know Yourself",
+            "认识你自己"
+          ],
+          "year": "约1138–1139",
+          "maturity": "deep",
+          "description": "中世纪伦理学史上最具颠覆性的“意向伦理学”名篇，副题直取德尔菲古训“认识你自己”（Scito te ipsum）。阿伯拉尔层层剥离心理癖好、天然恶欲、罪过与外在行为四重概念，雄辩论证外在肢体动作与行为结果在道德上皆属中性，罪的本质唯在于理性主体对不当之事的“内在同意”（即藐视上帝），并顺着这一彻底逻辑推导出震撼当时教会的“无知迫害基督者无罪论”。",
+          "attribution": "约 1138–1139 年晚年写成；原计划分两卷（卷一论罪与忏悔，卷二论善德），卷二仅写完开篇不久便因 1140 年桑斯会议风波与离世而中断未竟",
+          "edition": "卷一（26 节）及卷二残篇；David E. Luscombe 拉英对照批判版 Peter Abelard's Ethics（Clarendon Press 1971）；Rainer Ilgner 批判版（CCCM 190, 2001）；Paul Vincent Spade 英译（Hackett 1995）",
+          "source": "https://plato.stanford.edu/entries/abelard/",
+          "catalog": "https://iep.utm.edu/abelard/",
+          "readingNote": {
+            "title": "全书导读：为什么说阿伯拉尔比康德早了六百五十年，就在中世纪发起了第一场彻底的“动机与良心伦理革命”？",
+            "summary": "当十二世纪欧洲仍习惯对照《忏悔手册》按杀伤部位和行为次数机械折算苦修年限时，阿伯拉尔一针见血地宣告：上帝审察的不是外在行动清单，而是人心深处的意向与同意。",
+            "location": "Ethica (Scito te ipsum), Book I（Luscombe 1971:2–127）",
+            "closeReading": "精读《伦理学》须紧扣全书严丝合缝的四阶解剖，并澄清一桩常见误读：1）**不是道德相对主义！**：不少初学者误以为阿伯拉尔主张“只要你自我感觉良好，做什么都是善的”；恰恰相反，卷一第 12 节明确写明——**一项意向绝不因为“看起来好”就真的好，唯有它客观上确实合乎上帝的真实善旨（不是错把恶当善），这项意向才是善的**！阿伯拉尔只是严格区分了“客观上做错了事”与“主观上犯了应受谴责之罪（藐视上帝）”；2）**为什么“自我认识”是伦理前提？**：副题 *Scito te ipsum* 点破全书主旨——既然善恶法庭不在外在名声与礼仪动作，而隐匿在心灵对诱惑的细微“同意”瞬间，人唯有向内进行极其诚实的良心省察，才可能真正识别自己的罪与德。",
+            "sources": [
+              {
+                "label": "SEP · Peter Abelard §6",
+                "url": "https://plato.stanford.edu/entries/abelard/"
+              },
+              {
+                "label": "SEP · Medieval Theories of Conscience",
+                "url": "https://plato.stanford.edu/entries/conscience-medieval/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "abelard:work:ethics:sec:book1-vice-sin-consent",
+              "kind": "chapter",
+              "name": "卷一第 1–3 节·心灵癖好、恶欲倾向与罪之本质：“内在同意即藐视上帝”",
+              "title": "《伦理学（认识你自己）》卷一第 1–3 节·心灵癖好、恶欲倾向与罪之本质：“内在同意即藐视上帝”",
+              "location": "Scito te ipsum, Lib. I §§1–3（Luscombe 1971:2–23）",
+              "text": "开篇即用手术刀精准切开三个长期混为一谈的道德心理层次：**心灵癖好（vitium）**、**不良欲望（mala voluntas）**与真正的**罪（peccatum）**。天生脾气暴躁或易动淫念只是一种使人容易滑向恶的“癖好”（正如跛足是身体缺陷而非罪过），它本身反而是德性锤炼的战场——若没有待克服的剧烈诱惑，克己忍耐便无从赢得德性荣冠。同样，偶发的欲望冲动甚至生理愉悦也并非罪本身（如同饥肠辘辘者见邻人果园鲜果垂涎欲滴，或被迫处境下的自然趋避）。那么罪究竟藏身何处？阿伯拉尔在第 2–3 节立下震古烁今的核心定义：**罪绝不是有形之物，而是理性主体对明知不应当之事作出的“内在同意”（consensus）——即在内心做好了只要条件允许便付诸实施的决断，这种明知故违构成了对造物主的“藐视”（contemptus Dei）。**",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/abelard/",
+              "readingNote": {
+                "title": "精读要点：区分“生出念头/感受愉悦”与“理性同意”——阿伯拉尔如何替人类正常感官生命松绑？",
+                "summary": "他大胆推论连夫妻性爱与品尝美食时的天然肉体快感本身也毫无罪过，因为自然感受不受意志直接开关控制，唯有超越戒律界线的“意志同意”才负道德责任。",
+                "location": "Scito te ipsum, Lib. I §§1–3（尤其“饥民见果”与“肉体自然快感非罪”论证；Luscombe 1971:14–23）",
+                "closeReading": "精读前三节可见阿伯拉尔极具现代心理学敏锐度的洞见：1）**对极端禁欲苦行观的正面拆解**：当时严厉的修院道德家常把婚姻中的感官欢愉甚至吃佳肴时的愉悦统统斥为轻罪；阿伯拉尔犀利反诘——既然上帝造出果子的甘甜与人的味蕾，若连味蕾自然感到美味都算犯罪，岂非等于指责造物主设下无法逃脱的陷阱？2）**“同意”与“单纯愿望”之辨（“被迫杀主”案）**：卷一第 2 节举了一则经典案例——一名无辜奴仆遭凶残主人拔剑追杀，走投无路被迫反杀自卫；他心里满怀恐惧、绝不“愿意”杀人（无杀人欲望），却为了保命最终“同意”了不当杀戮（或者相反，一位极度渴望偷窃却因敬畏律法咬牙压住不肯同意者，虽有恶欲却无罪过），借此把道德归责精准锁定在理性主体的自由**同意**瞬间。",
+                "sources": [
+                  {
+                    "label": "SEP · Peter Abelard §6.1",
+                    "url": "https://plato.stanford.edu/entries/abelard/"
+                  },
+                  {
+                    "label": "IEP · Peter Abelard §5",
+                    "url": "https://iep.utm.edu/abelard/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "abelard:work:ethics:sec:book1-deed-indifference",
+              "kind": "chapter",
+              "name": "卷一第 4–10 节·外在行为的道德中性与意向评判原则",
+              "title": "《伦理学（认识你自己）》卷一第 4–10 节·外在行为的道德中性与意向评判原则",
+              "location": "Scito te ipsum, Lib. I §§4–10（Luscombe 1971:23–55）",
+              "text": "顺着“罪即内在同意”的前提，阿伯拉尔在第 4–10 节推出更具震撼力的推论：**外在行为（operatio）本身在道德上是完全中性的（indifferens）**，成败与否既不增加一分罪恶，也不增添一丝善德！他举出两则锋利思想实验：其一，**两位富人同样打算建济贫院**，甲顺利落成，乙却在动工前夕遭窃倾家荡产未能建成——在上帝眼里，难道钱财多寡与窃贼运气竟能决定乙的德性低于甲？其二，**两人合谋吊死同一名罪犯**，甲出于维护公义之爱，乙出于私仇嫉恨，外在动作丝毫不差，善恶却有天壤之别！反之，同样“交付圣子”的外在举动，父神出于大爱救世、基督出于顺服献身、犹大出于贪财出卖，动作同一而道德性质截然相反。至于世俗法庭为何惩罚既遂而非单纯意图？阿伯拉尔清醒分辨（第 7–8 节）：**人间法律因无法看透人心且须维护公共秩序威慑，才按外在恶果施罚**（如失手压死婴儿的穷母亲仍须受教会公开警戒以警后人），但切不可把世俗威慑刑罚混同于灵魂在上帝面前的真实道德罪责。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/abelard/",
+              "readingNote": {
+                "title": "精读要点：“道德运气”与“世俗刑法 vs 内在道德”的惊人预见",
+                "summary": "阿伯拉尔不仅比当代哲学早八百年直击“道德运气”（moral luck）难题，还极其冷静地划开了“公共司法的威慑必要性”与“道德良心的内在归责”。",
+                "location": "Scito te ipsum, Lib. I §§5–9（建济贫院案、双人绞刑案、失手压死婴儿的穷母案；Luscombe 1971:28–49）",
+                "closeReading": "精读第 4–10 节可捕捉两处极富张力的哲学锋芒：1）**对“建济贫院被盗”案的道德平等主义**：若外在达成结果能增加善德，那么腰缠万贯的大富豪就会仅凭荷包更鼓而比赤贫圣徒更有美德——阿伯拉尔直言这荒谬绝伦，正如康德在《道德形而上学奠基》第 1 章盛赞“善良意志哪怕因命运继母般的吝啬而一事无成，仍如宝石般凭自身熠熠生辉”；2）**“穷母压死怀中婴”的法治洞察（第 8 节）**：一名赤贫母亲冬夜为替幼子保暖将其搂在怀中，睡梦中意外压死婴儿；阿伯拉尔断定她在道德良心上毫无罪责（因全无害意与同意），却认可主教对其处以公开补赎——理由纯粹是**功利威慑性的**（警示其余母亲照看幼童切勿疏忽），这种对道德罪责与社会预防功能的冷静切割，足令后世法哲人击节叹赏。",
+                "sources": [
+                  {
+                    "label": "SEP · Peter Abelard §6.2",
+                    "url": "https://plato.stanford.edu/entries/abelard/"
+                  },
+                  {
+                    "label": "SEP · Medieval Theories of Conscience",
+                    "url": "https://plato.stanford.edu/entries/conscience-medieval/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "abelard:work:ethics:sec:book1-ignorance-conscience",
+              "kind": "chapter",
+              "name": "卷一第 11–14 节·无知与良心的极限检验：“钉死基督的迫害者有无罪责？”",
+              "title": "《伦理学（认识你自己）》卷一第 11–14 节·无知与良心的极限检验：“钉死基督的迫害者有无罪责？”",
+              "location": "Scito te ipsum, Lib. I §§11–14（Luscombe 1971:55–69）",
+              "text": "第 11–14 节将意向伦理学推到了令当时教会大为震惊的逻辑极限——这一推论直接招致 1140 年桑斯宗教会议对阿伯拉尔的严厉谴责。他先在第 12 节划清底线：**只有当意向客观上确实符合上帝善旨（而非仅仅主观自以为善），行动才称得上是“善”**；然而紧接着他追问：如果一个人陷入**无可归责的无知**（ignorantia），诚心诚意以为某件客观上极其可怕的事乃是上帝命令他必须履行的义务，那么他照此行事究竟有没有犯“藐视上帝之罪”？阿伯拉尔毅然拿出基督教世界最烫手的案例：**那些出于无知、真心相信自己在捍卫律法而钉死基督与司提反的迫害者！**他援引十字架上“父啊，赦免他们，因为他们所做的他们不晓得”大胆断定：**他们客观上酿成了弥天大祸，却并未犯下藐视上帝的道德之罪——相反，倘若他们当时明明深信上帝命令处决却违背良心将其放走，那倒真成了明知故犯的藐视上帝！**",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/conscience-medieval/",
+              "readingNote": {
+                "title": "精读要点：从“被迫害者无罪论”到“错误良心依然具有约束力”——阿伯拉尔如何逼出中世纪良心学说大转折？",
+                "summary": "尽管这一惊世论断在 1140 年遭桑斯会议明文判罪，一个世纪后，托马斯·阿奎那却在《神学大全》中谨慎接纳了它的核心洞见：违背真诚但错误的良心必然犯罪。",
+                "location": "Scito te ipsum, Lib. I §§12–14（Luscombe 1971:55–67；对照阿奎那 ST I–II, q.19, a.5–6）",
+                "closeReading": "细读第 11–14 节务必辨明阿伯拉尔绝没有说“钉死基督是一件善事”：1）**严格三分法解开误会**：阿伯拉尔精微地区分了三种道德评价——① **客观为善**（意向既真诚又符合真实神旨）、② **客观做错但主观免于道德罪责**（出于非自愿无知而真诚遵从错误良心，如迫害基督者所犯仅是广义过失而非“藐视上帝”之罪）、③ **主观有罪**（明知不当仍故意同意，或故意逃避求知之“可责无知”）；2）**历史逆转**：明谷圣伯尔纳在 1140 年痛斥阿伯拉尔为“替弑主凶手辩护的异端”，然而当良心自主性问题成为 13 世纪经院伦理焦点时，托马斯·阿奎那在《神学大全》I–II, q.19, a.5–6 几乎沿着阿伯拉尔铺出的轨道得出结论：任何意志只要违背自身理性良心的判断（哪怕良心判断客观有误）便必然构成罪过——唯有当无知本身源自本人的疏忽与恶念时，顺从错误良心才同样无法免责。",
+                "sources": [
+                  {
+                    "label": "SEP · Medieval Theories of Conscience §3",
+                    "url": "https://plato.stanford.edu/entries/conscience-medieval/"
+                  },
+                  {
+                    "label": "SEP · Peter Abelard §6.3",
+                    "url": "https://plato.stanford.edu/entries/abelard/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "abelard:work:dialectica",
+          "title": "辩证法",
+          "aliases": [
+            "Dialectica"
+          ],
+          "year": "约1117–1135",
           "maturity": "guided",
-          "description": "颠覆当时偏重外在忏悔与行为后果的道德传统，将内在意向与良心确立为道德评判的核心。",
-          "catalog": "https://plato.stanford.edu/entries/abelard/",
-          "readingNote": null,
+          "description": "阿伯拉尔脱离逐句注疏传统、以独立系统论著体裁写成的逻辑学巨著，也是西欧自波爱修以后首部全面重构形式逻辑的原创体系书。全书五编涵盖词项与范畴、直言命题与三段论、论题学与假言推论（条件句）、划分与定义等全部“旧逻辑”议题，首次系统提出要求前后件意义紧密关联的“相关蕴涵”理论并严密批判“从矛盾可推出一切”的古典假言律。",
+          "attribution": "约 1117–1135 年间历时多年写成并多次增订，现存唯一手稿缺失第一编前半与卷尾",
+          "edition": "五编体系本；L. M. de Rijk 标准拉丁批判版（Assen: Van Gorcum, 1956; 1970 修订二版）",
+          "source": "https://www.logicmuseum.com/wiki/Authors/Abelard",
+          "catalog": "https://iep.utm.edu/abelard-logic/",
+          "readingNote": {
+            "title": "导读提示：为何当代非经典逻辑学家把阿伯拉尔《辩证法》追认为“相关逻辑”与“次协调逻辑”的遥远先驱？",
+            "summary": "不同于现代经典逻辑把“如果 P 则 Q”简化为真值表上的实质蕴涵，阿伯拉尔坚持真条件句的前件意义必须在内含上“包含”后件，由此大胆拒绝了“假命题蕴涵任意命题”。",
+            "location": "Dialectica, Tractatus III（Topica & Hypotheticae, 尤其论 consequentia 完美蕴涵与矛盾爆炸律批判；de Rijk 1970:253–329）",
+            "closeReading": "在《辩证法》第三编讨论推论（consequentia）与论题规则时，阿伯拉尔提出了一套令 20 世纪逻辑学家拍案叫绝的严格条件句理论：1）**“意义包含”标准**：只有当后件的涵义（sensus）已经客观蕴含在前件涵义之中（如“若苏格拉底是人，则苏格拉底是动物”），而非仅仅因为前件碰巧永假或后件永真时，条件句才真正成立；2）**抵制“爆炸原则”（ex falso quodlibet）**：他直觉敏锐地反驳同代逻辑家凭“若苏格拉底是人又不是人，则苏格拉底是一块石头”之类的矛盾爆炸推导，论证相容的意义联结绝不允许任意胡说从矛盾中合法推出——尽管同时代巴黎学者阿尔贝里克后来发现阿伯拉尔自己的几条公理合在一起仍暗含矛盾，这场十二世纪围绕蕴涵逻辑的高峰攻防依然代表了拉丁中世纪形式逻辑的惊人高度。",
+            "sources": [
+              {
+                "label": "IEP · Abelard: Logic §5",
+                "url": "https://iep.utm.edu/abelard-logic/"
+              },
+              {
+                "label": "SEP · Peter Abelard §3",
+                "url": "https://plato.stanford.edu/entries/abelard/"
+              }
+            ]
+          },
           "sections": []
         }
       ]
@@ -805,60 +1229,500 @@ window.philosophyAtlasData = {
       "shortName": "安瑟伦",
       "latin": "Anselm of Canterbury",
       "aliases": [
-        "坎特伯雷的安瑟伦"
+        "坎特伯雷的安瑟伦",
+        "安瑟尔谟"
       ],
       "born": 1033,
       "died": 1109,
       "dates": "1033–1109",
       "era": "medieval",
       "domain": "religion",
-      "maturity": "catalog",
-      "summary": "早期经院辩证神学的奠基者。安瑟伦以“信仰寻求理解”为座右铭，在《宣讲》中提出哲学史上最具争议也最具生命力的纯先验“本体论论证”，从“不可设想比之更伟大者”的概念本身推出上帝必然存在。",
+      "maturity": "deep",
+      "summary": "被誉为“经院哲学之父”的十一世纪辩证神学家与哲学家。安瑟伦高举“信仰寻求理解”（fides quaerens intellectum）的方法论旗帜，在《独白》中不援圣经、单凭存在与善的等级推证最高本性；在《宣讲》第 2–4 章进一步凝练出轰动千年的纯先验“本体论论证”，从“不可设想比之更伟大者”的概念本身推出上帝必然实存，并与高尼罗展开逻辑史上首次“最完美失落之岛”攻防；晚年名著《上帝为何化身为人》则以严格“必然理据”重构基督教补赎救赎论。",
+      "scopeNote": "生于意大利北部奥斯塔贵族之家，青年游学法兰西后入诺曼底贝克修道院（Bec），师从著名辩证法家与神学家兰弗朗克，先后任副院长（1063）与院长（1078）。在贝克修院执教期间完成了绝大部分奠基性哲学著作：《独白》（1076）、《宣讲》（1077–1078，附高尼罗反驳及安瑟伦答辩）、语言逻辑对话《论语法家》（约 1080–1085）以及探讨真理、自由意志与恶的《论真理》《论自由选择》《论魔鬼的堕落》三篇对话（约 1080–1090）。1093 年出任英格兰坎特伯雷大主教，屡因教权独立问题与英王威廉二世、亨利一世激烈冲突并两度流亡；流亡意大利期间完成神学哲理巨著《上帝为何化身为人》（1095–1098），晚年著《论上帝的预知、预定、恩典与自由选择的和谐》（1107–1108）。",
       "source": "https://plato.stanford.edu/entries/anselm/",
+      "additionalSources": [
+        {
+          "label": "SEP · Ontological Arguments",
+          "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+        },
+        {
+          "label": "IEP · Anselm: Ontological Argument for God's Existence",
+          "url": "https://iep.utm.edu/anselm-ontological-argument/"
+        },
+        {
+          "label": "SEP · Divine Simplicity",
+          "url": "https://plato.stanford.edu/entries/divine-simplicity/"
+        },
+        {
+          "label": "The Latin Library · Anselm 拉丁原典索引",
+          "url": "https://www.thelatinlibrary.com/anselm.html"
+        }
+      ],
+      "corpus": {
+        "note": "当代学术界唯一通用的标准拉丁批判全集为 F. S. Schmitt 主编 6 卷本 S. Anselmi Cantuariensis Archiepiscopi Opera Omnia（Seckau / Rome / Edinburgh, 1938–1961，简称 Schmitt 版：《独白》《宣讲》及高尼罗往复辩论与三篇自由/真理对话入 Vol. I；《上帝为何化身为人》入 Vol. II）。权威英译全集/选集通行 Brian Davies & G. R. Evans 编注牛津世界经典版 Anselm of Canterbury: The Major Works（Oxford UP 1998）、Thomas Williams 译本（Hackett 2007）及 Jasper Hopkins & Herbert Richardson 全译本；中文通行傅乐安译《安瑟伦著作集》、浦立民等译《宣讲》《上帝为何化身为人》。",
+        "references": [
+          {
+            "label": "SEP · Anselm of Canterbury 主条目",
+            "url": "https://plato.stanford.edu/entries/anselm/"
+          },
+          {
+            "label": "Fordham Medieval Sourcebook · Proslogion（含高尼罗反驳与安瑟伦答辩）",
+            "url": "https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp"
+          },
+          {
+            "label": "Fordham Medieval Sourcebook · Monologion 全文",
+            "url": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp"
+          },
+          {
+            "label": "Fordham Medieval Sourcebook · Cur Deus Homo 全文",
+            "url": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp"
+          }
+        ]
+      },
       "keywords": [
+        "信仰寻求理解",
         "本体论论证",
-        "信仰寻求理解"
+        "存在等级论证",
+        "高尼罗失落之岛",
+        "补赎论",
+        "意志正当性",
+        "必然理据"
+      ],
+      "featuredWorkTitles": [
+        "独白",
+        "宣讲",
+        "上帝为何化身为人",
+        "论真理、论自由选择与论魔鬼的堕落"
       ],
       "themes": [
         {
+          "id": "anselm:theme:faith-reason",
+          "title": "“信仰寻求理解”与单凭必然理据的经院方法",
+          "guide": "继承奥古斯丁“我信，故我理解”（Credo ut intelligam）的沉思传统，安瑟伦将《宣讲》原题定为“信仰寻求理解”：理性并不凌驾或取代启示信仰，但在已然相信的基础上，思想者有责任不援引圣经权威、单凭严密的“必然理据”（rationes necessariae）从内部阐明上帝存在、三位一体与道成肉身的内在逻辑必然性。",
+          "workIds": [
+            "anselm:work:monologion",
+            "anselm:work:proslogion",
+            "anselm:work:cur-deus-homo",
+            "anselm:work:three-treatises"
+          ]
+        },
+        {
+          "id": "anselm:theme:degrees-of-being",
+          "title": "存在等级推证、最高本性与无中生有",
+          "guide": "在早期体系性长论《独白》中，安瑟伦完全不引经据典，从经验世界里善、伟大与存在的程度差异出发，借柏拉图式“分有”逻辑逐层推出必有一个凭自身（per se）而存在、绝对单纯且无中生有创造万物的最高本性，并通过人类心灵记忆、理智与爱的内在言说类比勾勒三位一体的理性结构。",
+          "workIds": [
+            "anselm:work:monologion"
+          ]
+        },
+        {
           "id": "anselm:theme:ontological-argument",
-          "title": "上帝存在的本体论论证",
-          "guide": "若“不可设想比之更伟大者”仅存在于理智中而不存在于现实中，我们就能设想一个同时在现实中存在的更伟大者，由此陷入矛盾。此论证引发从高尼罗、阿奎那到笛卡尔、康德的千年辩难。",
+          "title": "“不可设想比之更伟大者”本体论论证与高尼罗之辩",
+          "guide": "因不满《独白》论证链条过于繁复，安瑟伦在《宣讲》中苦苦求得“唯一自足的论证”（unum argumentum）：若“不可设想比之更伟大者”仅存于理智中而不在现实中存在，我们便能设想一个兼具现实存在的更伟大者，从而陷入自相矛盾；第 3 章更推进为“连设想其不存在也不可能”。此论引发从高尼罗“最完美海岛”、阿奎那到笛卡尔、莱布尼茨与康德的千年大辩难。",
           "workIds": [
             "anselm:work:proslogion"
           ]
         },
         {
-          "id": "anselm:theme:faith-reason",
-          "title": "信仰寻求理解与自由意志",
-          "guide": "主张理性论证不取代信仰，却能单凭必然理据阐明神圣属性与救赎的合理性。",
+          "id": "anselm:theme:justice-freedom-atonement",
+          "title": "意志正当性、自由选择与“补赎论”救赎逻辑",
+          "guide": "突破把自由简单等同于“既能行善也能作恶”的流行误解，安瑟伦将自由选择定义为“为了正当性自身而持守意志正当性的能力”，并区分趋向幸福与趋向正义两种根本意志冲动；在《上帝为何化身为人》中，他更借封建荣誉与秩序正义逻辑废除“向魔鬼付赎金”旧说，论证唯有同时身为无限上帝与有债之人的“神人”（Deus-Homo）方能完成人类亏欠上帝荣耀的补赎。",
           "workIds": [
-            "anselm:work:monologion",
-            "anselm:work:proslogion"
+            "anselm:work:cur-deus-homo",
+            "anselm:work:three-treatises"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "anselm:theme:faith-reason",
+          "to": "anselm:theme:degrees-of-being",
+          "label": "方法初试",
+          "note": "应贝克修道院修士恳请，《独白》率先践行“不引一句圣经权威、唯凭理性必然性”的方法论试验，以四重存在等级论证推导出至高神圣本性。"
+        },
+        {
+          "from": "anselm:theme:degrees-of-being",
+          "to": "anselm:theme:ontological-argument",
+          "label": "化繁为一",
+          "note": "安瑟伦在《宣讲》序言自述，回顾《独白》繁复交织的多重论证链后，立志寻觅一个本身即自给自足、无需其他前提辅助的“唯一论证”，由此诞生第 2–4 章本体论证明。"
+        },
+        {
+          "from": "anselm:theme:faith-reason",
+          "to": "anselm:theme:justice-freedom-atonement",
+          "label": "教义推证",
+          "note": "安瑟伦在《上帝为何化身为人》中把“唯凭理性”推向大胆极境：提出“暂且撇开基督不谈”（remoto Christo），单凭罪、正义与人类理性的必然逻辑推证道成肉身何以不可或缺。"
+        },
+        {
+          "from": "anselm:theme:ontological-argument",
+          "to": "anselm:theme:justice-freedom-atonement",
+          "label": "属性张力",
+          "note": "《宣讲》第 9–11 章已追问“至高公正的上帝何以又能慈悲宽恕罪人”；《上帝为何化身为人》正是以“非惩罚即补赎”的严密框架正面化解神圣正义与怜悯之间的深层张力。"
+        }
+      ],
       "works": [
         {
           "id": "anselm:work:monologion",
           "title": "独白",
-          "aliases": [],
+          "aliases": [
+            "Monologion",
+            "信仰理据沉思录"
+          ],
           "year": "1076",
-          "maturity": "guided",
-          "description": "不援引圣经权威，仅凭善与存在的等级推理探求最高本原的早期经院名篇。",
+          "maturity": "deep",
+          "description": "安瑟伦首部体系性哲学巨著，原题《关于信仰理据的沉思范例》。应修士请求，全书八十章完全不诉诸圣经权威，模拟一位仅凭自然理性默默自省的思想者，先由经验事物善、伟大与存在的程度差推证唯一最高本性的存在，继而系统论证无中生有创造、神圣单纯性与超越时空属性，并循奥古斯丁心灵类比阐明三位一体。",
+          "attribution": "1076 年写于贝克修道院，初稿寄呈老师兰弗朗克审阅，后因与《宣讲》配对改定现名《独白》（Monologion）",
+          "edition": "序言及 80 章；Schmitt 标准拉丁版 Opera Omnia I:1–87；英译 Davies & Evans（Oxford 1998:5–81）",
+          "source": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp",
           "catalog": "https://plato.stanford.edu/entries/anselm/",
-          "readingNote": null,
-          "sections": []
+          "readingNote": {
+            "title": "全书导读：没有《独白》的漫长攀登，就读不懂《宣讲》为何如此执着于“唯一论证”",
+            "summary": "不同于《宣讲》的纯先验一击，《独白》走的是从经验万象的善与存在等级向最高原因回溯的后验柏拉图主义进路，直接影响了托马斯·阿奎那的“第四路证明”。",
+            "location": "Monologion, Prologue & Chs. 1–80（Schmitt I:7–87）",
+            "closeReading": "全书呈现出一座逻辑极为严密的理性神学大厦：1）**序言的惊人承诺**：安瑟伦坦白写下“修士们要求我绝不用圣经权威压服读者，凡结论必以理性必然性使人信服”，同时声明凡与奥古斯丁《论三位一体》抵触之处绝非本意；2）**四重起步论证（第 1–4 章）**：由善、伟大、存在本身与存在尊严等级四路出击，一步步锁死“存在且仅存在一个凭自身而为至善至大者的最高本性”；3）**属性与创世演绎（第 5–28 章）**：严密区分“由某物所造”与“无中生有”（ex nihilo，强调“无”绝非某种原材料），证明最高本性必绝对单纯、不占空间且超越时间流逝；4）**圣言与三位一体（第 29–65 章）**：借鉴奥古斯丁心灵结构，论证最高本性借内在自我言说生发永恒“圣言”，并与之互爱流溢出圣灵。",
+            "sources": [
+              {
+                "label": "SEP · Anselm of Canterbury §2",
+                "url": "https://plato.stanford.edu/entries/anselm/"
+              },
+              {
+                "label": "Fordham Medieval Sourcebook · Monologion",
+                "url": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "anselm:work:monologion:sec:ch1-4-degrees-goodness",
+              "kind": "chapter",
+              "name": "第 1–4 章·“唯凭理性”的四重存在等级论证：从分有之善到至上本性",
+              "title": "《独白》第 1–4 章·“唯凭理性”的四重存在等级论证：从分有之善到至上本性",
+              "location": "Monologion, Prologue & Chs. 1–4（Schmitt I:7–18）",
+              "text": "假定世间存在一位从未听过福音或拒信启示的人，他单凭日常经验与理性能否发现上帝？第 1–4 章给出四条层层加固的柏拉图式后验路径：第 1 章从**善的多样性**切入——马匹之善、正义之善与有用之善虽各不相同，却共同分有“善”这一性质，因此必有一个**凭自身而善的至高之善**（per se bonum），一切他物皆因分有它才称为善；第 2 章以“伟大”（非空间尺寸，而是智性尊严）重演同一推演；第 3 章直击**存在本身**——凡存在者必有所凭以存在，既然多物不能互为存在原因、也不可能出自“无”，万有终须追溯到唯一**凭自身而存在者**；第 4 章由马高于木、人高于马的**存在尊严等级**指出，阶梯绝不能无限向上延伸，必在唯一不可超越的最高本性处封顶。",
+              "editorialPassage": true,
+              "reference": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp",
+              "readingNote": {
+                "title": "精读要点：从柏拉图理念分有到阿奎那“第四路证明”——《独白》前四章的隐含公理是什么？",
+                "summary": "安瑟伦把经验中“或多或少的善与存在”当作必须追溯到唯一终极源头的阶梯，其核心隐含前提是“凡凭他者而具备某完满属性者，皆低于凭自身而具备该属性者”。",
+                "location": "Monologion, Chs. 1–4（尤其 Ch. 3 存在因果与 Ch. 4 排除无限倒退）",
+                "closeReading": "精读前四章最值得玩味之处在于比较第 1、4 章与第 3 章的逻辑强度：1）**对柏拉图式实在论的强依赖**：现代逻辑学家常质疑第 1 章的“单一原因公理”——为什么许多好东西（一把锋利的刀和一颗仁慈的心）必须分享同一个至高之善，而不是各自满足不同的好标准？安瑟伦背后依托的正是奥古斯丁与波爱修《哲学的慰藉》卷三的古典形而上学共识，即“善”与“存在”同构可比；2）**第 3 章的严密归谬**：安瑟伦细致排除“甲造乙、乙造甲”的循环因果与“无中自生”，进而证明“凭自身而存在者”只能唯一而非复数（若有多个凭自身存在者，它们所共享的“凭自身存在之能力”又会成为更根本的唯一本原）；3）**与阿奎那《神学大全》第四路的血缘**：阿奎那虽在《神学大全》拒绝了《宣讲》的先验本体论证明，其著名的“第四路（由完满等级推证最高存在）”却与《独白》第 1–4 章一脉相承。",
+                "sources": [
+                  {
+                    "label": "SEP · Anselm of Canterbury §2.1",
+                    "url": "https://plato.stanford.edu/entries/anselm/"
+                  },
+                  {
+                    "label": "Fordham Medieval Sourcebook · Monologion Chs. 1–4",
+                    "url": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "anselm:work:monologion:sec:ch7-15-creation-attributes",
+              "kind": "chapter",
+              "name": "第 7–15 章·“无中生有”语义辨析、最高本性的单纯性与诸完满属性",
+              "title": "《独白》第 7–15 章·“无中生有”语义辨析、最高本性的单纯性与诸完满属性",
+              "location": "Monologion, Chs. 7–8, 15–17（Schmitt I:20–32）",
+              "text": "既已证成最高本性创造万有，第 7–8 章立即遭遇棘手的语义陷阱：说上帝**“从无中造出万物”（ex nihilo）**，难道是把“无”（nihil）当成一块隐形黏土加以塑形？安瑟伦展现出典型的经院语义辨析功力，细数“由无而生”的三种可能读法，澄清它绝不意味“无”是某种原材料，而仅意指**“万物并非由任何先在质料造成，且在受造之前原本并不存在”**（正如说某人“无故悲伤”并非说有个叫“无故”的东西让他悲伤）。继而在第 15–17 章，安瑟伦确立推演神圣属性的黄金判准：**凡是“是之比非之绝对更好”（quod melius est ipsum quam non ipsum）的一切纯完满性质**（如生命、智慧、公正、真、善），都必须归于最高本性；且因最高本性绝无组成部分，它并非“拥有”公正，而是**“它自身就是公正本身”**——由此奠定绝对的**神圣单纯性**。",
+              "editorialPassage": true,
+              "reference": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp",
+              "readingNote": {
+                "title": "精读要点：“是之比非之绝对更好”规则——《宣讲》本体论论证的“伟大性”标准早在《独白》第 15 章就已锻造完成",
+                "summary": "安瑟伦把相对优势（如“金子比铅贵但人不如金子则荒谬”）与无条件纯完满（如智慧、公正）严格剥离，为推演全部神圣属性提供了统一公式。",
+                "location": "Monologion, Ch. 8（辨析 ex nihilo）& Ch. 15–17（单纯性与绝对完满属性）",
+                "closeReading": "精读第 7–17 章能看到安瑟伦作为杰出逻辑语义学家的另一面：1）**消解量化词“无”的实体化幻觉（第 8 章）**：通过分析日常拉丁语里 *nihil* 的语法欺骗性，安瑟伦示范了如何借语言分析破除形而上学伪问题——这一思路几乎与当代分析哲学解散“无”（nothingness）的语法谬误如出一辙；2）**“正义而非有正义”（第 16–17 章）**：如果上帝只是“分有正义”，那正义就会高于上帝，破坏上帝作为最高本性的定义；因此上帝的一切属性在本体上全数合一，不存在“上帝实体 + 一堆附挂属性”的复合结构，这也直接衔接了《宣讲》第 5 章对“不可设想比之更伟大者必具备一切绝对更好属性”的演绎。",
+                "sources": [
+                  {
+                    "label": "SEP · Anselm of Canterbury §2.2",
+                    "url": "https://plato.stanford.edu/entries/anselm/"
+                  },
+                  {
+                    "label": "SEP · Divine Simplicity",
+                    "url": "https://plato.stanford.edu/entries/divine-simplicity/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "anselm:work:monologion:sec:ch29-65-word-trinity",
+              "kind": "chapter",
+              "name": "第 29–65 章·内在言说（locutio）、永恒圣言与三位一体之理性类比",
+              "title": "《独白》第 29–65 章·内在言说（locutio）、永恒圣言与三位一体之理性类比",
+              "location": "Monologion, Chs. 10, 29–36, 48–65（Schmitt I:24–25, 47–55, 63–77）",
+              "text": "如何单凭理性理解最高本性何以“三位一体”？安瑟伦先在第 10 章区分三种“言说”——发声说出的字词、心里默念的符号，以及工匠动手造物前在心智中直观事物的**自然普遍内在概念（locutio mentis）**。第 29–36 章据此论证：最高本性在创世之前即在自身理智中以完满内在言说构想万物并认识自身，这种对自身完满无缺的自我认识便是与最高本性同体共永的**圣言（Verbum / 子）**；继而在第 48–65 章，如同人类理性灵魂在**记忆、理智与爱**（直承奥古斯丁《论三位一体》卷九至十）的彼此涌流中构成统一镜像，最高本性与其圣言之间永恒对等的互爱便生发出与二者同质同尊的**爱（圣灵）**，从而以“同一本质内的源出关系”说明何以一神而三位。",
+              "editorialPassage": true,
+              "reference": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp",
+              "readingNote": {
+                "title": "精读要点：从奥古斯丁“心灵三一镜像”到经院语言哲学中的“自然概念”",
+                "summary": "安瑟伦把所有人类语言背后的共通心智表征称为“自然语词”，既借此架通三位一体神学，也为中世纪心灵语言（mental language）传统埋下重要伏笔。",
+                "location": "Monologion, Ch. 10（三重言说区分）& Chs. 64–67（理性认识最高本性的限度与类比镜像）",
+                "closeReading": "读至《独白》后半部尤其不可错过第 64–65 章极为清醒的**认识论自省**：尽管全书以惊人勇气试图“唯凭理性”推证三位一体，安瑟伦在第 64 章坦承人类有限理智根本无法像把握受造物那样直接穿透最高本性的不可言说之奥秘——我们借由人类灵魂这座“最接近上帝的镜子”（第 66–67 章）获得的不是对神性本质的穷尽直视，而是透过类比与必然理据所窥见的真实折射。这种既大胆动用逻辑推理、又敬畏神圣不可穷尽性的平衡姿态，恰恰是安瑟伦经院精神的真髓。",
+                "sources": [
+                  {
+                    "label": "SEP · Anselm of Canterbury §2.3",
+                    "url": "https://plato.stanford.edu/entries/anselm/"
+                  },
+                  {
+                    "label": "Fordham Medieval Sourcebook · Monologion",
+                    "url": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "anselm:work:proslogion",
           "title": "宣讲",
-          "aliases": [],
+          "aliases": [
+            "Proslogion",
+            "信仰寻求理解"
+          ],
           "year": "1077–1078",
+          "maturity": "deep",
+          "description": "西洋哲学史上最凝练也最具争议的短篇奇作。安瑟伦将原书题为《信仰寻求理解》，以向神祈祷沉思的优美文体，在第 2–4 章浓缩出影响千年的纯先验“本体论论证”——仅凭“不可设想比之更伟大者”这一定义本身推出上帝必然在现实中存在且不能被设想为不存在，并收录同时代修士高尼罗以“最完美失落之岛”发难的反驳及安瑟伦的犀利答辩。",
+          "attribution": "1077–1078 年撰于贝克修道院；后依安瑟伦本人嘱咐，抄本须将马尔穆捷修士高尼罗《代愚人辩》（Liber pro insipiente）与安瑟伦《答高尼罗》（Responsio）一并附刻于卷末流传",
+          "edition": "序言、26 章及附高尼罗往复辩论；Schmitt 标准拉丁版 Opera Omnia I:89–139；英译 Davies & Evans（Oxford 1998:82–122）；中文通行傅乐安、浦立民等译本",
+          "source": "https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp",
+          "catalog": "https://plato.stanford.edu/entries/anselm/",
+          "readingNote": {
+            "title": "全书导读：《宣讲》绝不只包含第 2–4 章几百字——全书 26 章是一场从“不可设想更伟大者”推出全部神圣属性的宏大祈祷沉思",
+            "summary": "安瑟伦把全书写成与上帝对话的“宣讲”（allocutio），先用“唯一论证”突破存在关隘，再用同一公式在后续 22 章里逐一推证全能、慈悲、永恒与超越可思之光。",
+            "location": "Proslogion, Prooemium, Chs. 1–26 & Gaunilo Exchange（Schmitt I:93–139）",
+            "closeReading": "精读《宣讲》须打破两项顽固的教科书成见：1）**《宣讲》并非无视信仰的纯世俗逻辑游戏**：第 1 章是一篇深情撼人的向上帝祈求光照的祷词，结尾铸就千古名言**“我绝非为了相信而寻求理解，而是为了理解而相信（Credo ut intelligam）”**；2）**第 15 章的惊人反转**：许多读者以为安瑟伦狂妄地宣称人类理性完全框定了上帝，却忘了他在第 15 章赫然写道——上帝不仅是“不可设想比之更伟大者”，而且是**“比所能设想的一切更为伟大者”（quiddam maius quam cogitari possit）**！因为若上帝不是比人类有限心智所能穷尽设想的一切还要伟大，我们反而能设想某种超出自身心智的更伟大者。正是这一辩证翻转，把《宣讲》推入了逻辑严密性与神秘敬畏感浑然交融的崇高境界。",
+            "sources": [
+              {
+                "label": "SEP · Anselm of Canterbury §3",
+                "url": "https://plato.stanford.edu/entries/anselm/"
+              },
+              {
+                "label": "SEP · Ontological Arguments",
+                "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "anselm:work:proslogion:sec:ch1-2-unum-argumentum",
+              "kind": "chapter",
+              "name": "序言与第 1–2 章·“信仰寻求理解”与本体论核心推证",
+              "title": "《宣讲》序言与第 1–2 章·“信仰寻求理解”与本体论核心推证",
+              "location": "Proslogion, Prooemium & Chs. 1–2（Schmitt I:93–102）",
+              "text": "序言交代全书缘起：安瑟伦遍寻一个单凭自身便足以证明上帝存在与至善的**“唯一论证”（unum argumentum）**，终于在绝望欲弃之际豁然贯通。第 1 章以“我信，故我理解”恳求开启理智后，第 2 章以震撼哲史的归谬法展开推证：我们相信上帝是**“不可设想比之更伟大者”（aliquid quo nihil maius cogitari possit）**。纵使《诗篇》中那位“心里说没有上帝的**愚人**”（insipiens）听见这句话，也明白其含义，故“不可设想比之更伟大者”至少**存在于他的理智中**（in intellectu，犹如画家动手前心里的画作）。然而，它绝不可能**仅仅**存在于理智中：因为倘若它只存于理智中，我们便可以设想它同时在**现实中存在**（in re），而同时在现实中存在比仅仅存在于理智中**更为伟大**；于是，那个原本“不可设想比之更伟大者”竟然变成了“可以设想比之更伟大者”，陷入彻底的逻辑矛盾！由此必得结论：它毫无疑问既存在于理智中，也存在于现实中。",
+              "editorialPassage": true,
+              "reference": "https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp",
+              "readingNote": {
+                "title": "精读要点：从“理智中存在”一跃跨入“现实中存在”——千年论战的真正火药桶究竟埋在哪一步？",
+                "summary": "安瑟伦这一步极简归谬像试金石般照出了西方哲学关于“存在究竟是不是一种属性/完满性”的全部根本分歧。",
+                "location": "Proslogion, Ch. 2（Schmitt I:101–102；对照阿奎那 ST I q.2 a.1 与康德 CPR A592/B620）",
+                "closeReading": "细拆第 2 章推证，历史上几乎所有重量级反驳都精准命中其中两处关节：1）**“现实存在是否让一物更伟大？”（康德式批判）**：安瑟伦明确预设“既在心中又在现实中存在”比“只在心中存在”更伟大；七百年后，康德在《纯粹理性批判·先验理想》给出经典一击——**“存在不是实在的谓词”**（一百个现实银币的概念内容绝不比一百个想象银币多出哪怕一个铜板，存在只是把概念连同其全部谓词一起实存于世的系词位置），因而把存在塞进定义里只是同语反复；2）**“定义本身能否被清晰理解？”（阿奎那与莱布尼茨式追问）**：托马斯·阿奎那在《神学大全》I, q.2, a.1 指出，并非人人听到“上帝”一词就承认它意指“不可设想更伟大者”，即便承认，概念中的推演也无法越过心智界限断言心外实存；而莱布尼茨在重审笛卡尔第五沉思的本体论证明时也提醒，必须先证明“最完满者”这一概念本身无内在矛盾（可能存在），否则论证尚不完备。",
+                "sources": [
+                  {
+                    "label": "SEP · Ontological Arguments §2",
+                    "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+                  },
+                  {
+                    "label": "IEP · Anselm: Ontological Argument",
+                    "url": "https://iep.utm.edu/anselm-ontological-argument/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "anselm:work:proslogion:sec:ch3-4-necessary-existence",
+              "kind": "chapter",
+              "name": "第 3–4 章·“不能设想其不存在”的模态跃升与辨析“愚人心里说”",
+              "title": "《宣讲》第 3–4 章·“不能设想其不存在”的模态跃升与辨析“愚人心里说”",
+              "location": "Proslogion, Chs. 3–4（Schmitt I:102–104）",
+              "text": "第 3 章将论证推进到更深的模态维度，被二十世纪哲学家（如马尔科姆、哈茨霍恩与普兰丁格）视作比第 2 章更具免疫力的**“模态本体论论证”**：我们完全可以设想某种**“不可能被设想为不存在”**的存在者，而这种必然存在者显然比任何**“可以被设想为不存在”**的偶然存在者更为伟大；因此，倘若“不可设想比之更伟大者”竟能被设想为不存在，那它就不再是“不可设想比之更伟大者”——矛盾！故上帝不仅事实上存在，而且**真实存在到根本不能被设想为不存在**，唯有上帝拥有此种绝对必然存在，其余一切受造物皆可被设想为不存在。第 4 章随即回应显见的反问：既然上帝不能被设想为不存在，愚人为何还能“在心里说没有上帝”？安瑟伦区分了**两种“思想”（cogitare）方式**：一是只机械念出**字词语音**（如嘴里念叨“火是水”），二是真正领会语词所指的**事物本质本身**——愚人只在第一种表层字面意义上说出了“没有上帝”，凡真正洞彻上帝本质之人绝无可能设想其不存在。",
+              "editorialPassage": true,
+              "reference": "https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp",
+              "readingNote": {
+                "title": "精读要点：第 3 章究竟是“第二个独立的模态证明”，还是第 2 章的深化延伸？",
+                "summary": "当代分析哲学围绕第 3 章爆发了热烈重估：它不再主张“单纯存在是完满性”，而是主张“必然存在（而非偶然存在）属于最高伟大性”，从而试图绕开康德对“存在非谓词”的经典封杀。",
+                "location": "Proslogion, Chs. 3–4（Schmitt I:102–104）",
+                "closeReading": "精读第 3–4 章能看清本体论论证为何历千年而不死：1）**现代模态逻辑的复活**：20 世纪哲学家诺曼·马尔科姆指出，康德虽驳倒了“存在本身是谓词”，却未驳倒“必然存在（独立不依赖他物、无始无终）高于偶然存在”这一模态层级；普兰丁格更利用 S5 模态逻辑推演“倘若一个具有最大伟大性（在所有可能世界中都存在）的存在者至少在某个可能世界中是可能的，那么它就在现实世界中必然存在”——不过批评者随即回击：我们凭什么在证明上帝存在前，先验断言这样一个必然存在者是“可能的”？2）**第 4 章的语义洞见**：安瑟伦对“想一个词”与“想词所指的事物本身”的敏锐划分，展现了他深厚的逻辑语言功底，也直接呼应他在《答高尼罗》中对概念理解边界的精密辩护。",
+                "sources": [
+                  {
+                    "label": "SEP · Anselm of Canterbury §3.2",
+                    "url": "https://plato.stanford.edu/entries/anselm/"
+                  },
+                  {
+                    "label": "SEP · Ontological Arguments §§4–5",
+                    "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "anselm:work:proslogion:sec:gaunilo-reply",
+              "kind": "chapter",
+              "name": "附《高尼罗代愚人辩》与《安瑟伦答辩》·“最完美失落之岛”攻防战",
+              "title": "《宣讲》附《高尼罗代愚人辩》与《安瑟伦答辩》·“最完美失落之岛”攻防战",
+              "location": "Gaunilonis Liber pro Insipiente §§1–8 & Anselmi Responsio §§1–10（Schmitt I:125–139）",
+              "text": "《宣讲》甫一传抄，法国马尔穆捷修道院年迈修士**高尼罗**便以一篇锋利短文《代愚人辩》向安瑟伦发难，核心推出哲学史上最著名的**类比归谬反例（§6）**：有人传说大洋深处有一座富饶胜过世间一切岛屿的**“失落之岛”**（比任何其他岛屿更完美的岛）；如果照搬安瑟伦的推理，既然我听懂了“比所有岛屿都更完美的岛”，它若不存在于现实中，任何一块真实荒岛岂不都比它更伟大？于是这座神话海岛竟单凭定义就被“证明”真实存在了！高尼罗直言，任何听众都会认为发此议论者简直是个大傻瓜。**安瑟伦《答高尼罗》**毫无愠怒，反倒盛赞高尼罗的锐利并嘱托后世务必把双方辩论合抄流传，继而以精准逻辑反击（§§1–3）：你的反例把我的公式篡改成了“比所有**既定同类物**（岛屿）更伟大者”，而一座海岛无论多么丰饶，本质上仍是受时空局限、可以被设想为不存在的偶然有限物；**唯有“不可设想比之更伟大者”这一绝对无上限概念**，因其既无开端亦无终结与局限，才能推出“不可设想其不存在”的必然实存。",
+              "editorialPassage": true,
+              "reference": "https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp",
+              "readingNote": {
+                "title": "精读要点：为何安瑟伦坚持认为“最完美海岛”的荒谬根本伤不到“不可设想比之更伟大者”？",
+                "summary": "这场十一世纪的修道院书信交锋堪称哲学史上最优雅的同行评审范本——安瑟伦直指“岛屿”这一有限概念本身就容不下无上限的“最大伟大性”。",
+                "location": "Pro Insipiente §6；Responsio §§1–4, 8（Schmitt I:128, 130–134, 137）",
+                "closeReading": "细读这场千年交锋，可见双方各自击中对方的要害：1）**安瑟伦对“最大海岛”概念内爆的揭露（《答辩》§3）**：凡属于空间有限体（如岛屿、骏马、数字）的东西，都没有内在的“最大上限”——无论一座岛多富饶，你总能再多加一棵椰子树或一里海岸线，因此“不可设想比之更完美的岛”本身就是一个自相矛盾的空概念；反观知识、善、力量与必然存在则具备无局限的纯完满顶点，故安瑟伦的逻辑独独适用于绝对至高者而不适用于海岛；2）**高尼罗另一记常被忽视的暗箭（§4–5）**：高尼罗还质疑，我们根本不像认识眼前的人那样认识上帝的本质，听到“不可设想比之更伟大者”时只是一串抽象字音，何以证明它真在理智中被清晰理解了？安瑟伦在《答辩》§8 巧妙回应：我们可以借**由低至高的等级类推**（从较小之善向上攀登至无上之善）真正形成这一概念的理智把握——从而悄悄把《独白》的等级思想重新接回《宣讲》之中。",
+                "sources": [
+                  {
+                    "label": "Fordham Medieval Sourcebook · Gaunilo & Anselm's Reply",
+                    "url": "https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp"
+                  },
+                  {
+                    "label": "SEP · Anselm of Canterbury §3.3",
+                    "url": "https://plato.stanford.edu/entries/anselm/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "anselm:work:cur-deus-homo",
+          "title": "上帝为何化身为人",
+          "aliases": [
+            "Cur Deus Homo",
+            "Why God Became Man"
+          ],
+          "year": "1095–1098",
+          "maturity": "deep",
+          "description": "西方基督教救赎论史上划时代的哲理对话录。安瑟伦与聪敏的门生博索展开步步紧逼的问答，果断宣布“暂且撇开基督不谈”（remoto Christo），彻底清算教父时期流行的“向魔鬼付赎金论”，单凭罪的本质、宇宙秩序正义与人的无限债负，系统建构起影响整个中世纪与宗教改革的“补赎论”（satisfaction theory），论证上帝化身为人并自愿受死何以具有严格的理性必然性。",
+          "attribution": "1095 年动笔于坎特伯雷，1098 年流亡意大利南部的卡普阿围城营地与圣萨尔瓦多修院定稿，全书分两卷",
+          "edition": "序言及两卷（卷一 25 章、卷二 22 章）；Schmitt 标准拉丁版 Opera Omnia II:37–133；英译 Davies & Evans（Oxford 1998:260–356）",
+          "source": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp",
+          "catalog": "https://plato.stanford.edu/entries/anselm/",
+          "readingNote": {
+            "title": "全书导读：《上帝为何化身为人》不是封闭的教内说教，而是安瑟伦用理性对话回应“非信徒最尖锐质疑”的巅峰之作",
+            "summary": "门生博索直言不讳地转述犹太教徒、穆斯林与理性批评者的诘难：“全能上帝为何不直接一句话赦免人类，反要降格受苦惨死在十字架上？”安瑟伦由此展开一场气势磅礴的必然理据推演。",
+            "location": "Cur Deus Homo, Preface, Lib. I Chs. 1–25 & Lib. II Chs. 1–22（Schmitt II:42–133）",
+            "closeReading": "读本书最须注意安瑟伦如何彻底改写了此前千年的救赎范式：1）**废除“魔鬼权利论”**：自奥利金、奥古斯丁以降，古代教父常把十字架解释成上帝向魔鬼支付赎金（甚至设“鱼钩诱饵”骗魔鬼吞下基督神性）以赎回堕落人类；安瑟伦在卷一第 7 章一举斥之为荒谬——魔鬼本是反叛的奴仆，对人类和上帝丝毫没有任何合法“权利”，救赎绝非上帝与魔鬼之间的交易，而是恢复**宇宙道德秩序的正义**；2）**“暂置基督不论”的方法论魄力**：序言声明全书先假装世上从未听闻基督其人，仅凭人性受造目的与罪的后果推导，最终必然推出“唯有神人合一者自愿献出无限价值的生命，人类才可能得救”；3）**后世回响与争论**：阿奎那高度吸收了安瑟伦的补赎结构，而 12 世纪的阿伯拉尔（在《罗马书注疏》中）则转而强调十字架重在以无限大爱唤醒人类内在悔改的“道德典范论”，形成基督教伦理史上两大经典对照。",
+            "sources": [
+              {
+                "label": "SEP · Anselm of Canterbury §5",
+                "url": "https://plato.stanford.edu/entries/anselm/"
+              },
+              {
+                "label": "Fordham Medieval Sourcebook · Cur Deus Homo",
+                "url": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "anselm:work:cur-deus-homo:sec:book1-honor-debt",
+              "kind": "chapter",
+              "name": "卷一前半·“暂置基督不论”、罪作为亏欠荣耀与“非惩罚即补赎”律",
+              "title": "《上帝为何化身为人》卷一前半·“暂置基督不论”、罪作为亏欠荣耀与“非惩罚即补赎”律",
+              "location": "Cur Deus Homo, Preface & Lib. I Chs. 7, 11–15（Schmitt II:42–43, 55–59, 68–73）",
+              "text": "在卷一第 7 章彻底否定魔鬼对人类拥有任何合法权利之后，安瑟伦在第 11–15 章直指问题的哲学核心：**什么是罪？为什么全能上帝不能仅凭一声宽恕令便一笔勾销罪过？**安瑟伦界定，一切理性受造物的全部意志本应顺服上帝旨意，这正是受造物亏欠造物主的“荣耀”；因此**“犯罪无非是不归还上帝所当得之物”**（non reddere Deo debitum）。如果上帝不经任何补偿或惩戒就凭空免罪，那么在宇宙道德秩序中，违法者与守法者、不义与正义就会落得同等下场，整个宇宙的合宜之美（pulchritudo ordinis）便告失序，这是违背上帝自身至高正义的。由此立起全书铁律：**一切罪过必循“非惩罚即补赎”（aut poena aut satisfactio）二择其一**——要么罪人承受公义惩罚，要么他不仅偿还原本夺走之物，还须额外奉上超过冒犯重量的**补赎**（satisfactio），以抚平对神圣荣耀的损伤。",
+              "editorialPassage": true,
+              "reference": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp",
+              "readingNote": {
+                "title": "精读要点：“上帝的荣耀并非虚荣自尊”——读懂安瑟伦“宇宙正义秩序”而非狭隘封建面子观",
+                "summary": "常见浅读把安瑟伦说成照搬封建领主“伤面子就得赔礼”的狭隘法理，但卷一第 15 章早已明言上帝自身完美无缺、丝毫不会受损，受损的实是宇宙秩序与人自身的存在归宿。",
+                "location": "Cur Deus Homo, Lib. I Chs. 11–15（尤其 Ch. 15 辨析上帝荣耀自身不可增减）",
+                "closeReading": "细读第 11–15 章须避开一大误读：1）**“荣耀”（honor）的本体论深度**：安瑟伦确实借用了中世纪罗马法与封建法中 *satisfactio*（补赎，而非现代新教后来演变的“代受刑罚”penal substitution！）的语汇，但他在第 15 章郑重澄清，没有任何受造物的悖逆能真正减损上帝自身的完满幸福；所谓“维护上帝荣耀”，实质上是维护万有按各自位分顺从至善的**客观正义秩序**——就像一个违抗自然律的病人最终摧毁的是自己的秩序与尊严；2）**补赎与惩罚的根本区别**：注意安瑟伦绝不是说“基督替人类挨了上帝暴怒的鞭子”（那是十六世纪以后刑罚替代论的改写）；恰恰相反，在安瑟伦的“非惩罚即补赎”公式里，**补赎正是为了避免惩罚而以甘心顺服献上的超额荣耀礼物**。",
+                "sources": [
+                  {
+                    "label": "SEP · Anselm of Canterbury §5",
+                    "url": "https://plato.stanford.edu/entries/anselm/"
+                  },
+                  {
+                    "label": "Fordham Medieval Sourcebook · Cur Deus Homo Book I",
+                    "url": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "anselm:work:cur-deus-homo:sec:book1-end-impossibility",
+              "kind": "chapter",
+              "name": "卷一第 20–25 章·罪的无限分量与人类无力自救的终极僵局",
+              "title": "《上帝为何化身为人》卷一第 20–25 章·罪的无限分量与人类无力自救的终极僵局",
+              "location": "Cur Deus Homo, Lib. I Chs. 20–25（Schmitt II:86–96）",
+              "text": "博索追问：人类能否靠日后痛悔行善、祷告斋戒与一生顺服来向神补赎？安瑟伦在卷一第 20–21 章抛出震撼人心的思想实验：倘若你面前摆着整个受造宇宙乃至无数个世界，只要你轻轻违背上帝旨意哪怕仅仅“瞥一眼”，便能拯救全部宇宙免于毁灭——你该不该犯这极微小的一罪？博索答曰“绝不该”，因为上帝的无限尊严胜过一切受造物之和！这便暴露出罪的惊人份量：**任何一桩违逆无限上帝的罪，其补赎价值都必须大于“除上帝以外的一切受造存在之和”**。更致命的是，人日后所能做到的一切善行、顺服与敬虔，本就是他作为受造物**当下原本就欠上帝的义务**，根本拿不出任何多余的“盈余”去抵偿旧债！卷一遂在第 25 章收束于一场冷酷绝境：人类既然连分毫旧债都无力偿还，单凭自身便彻底与得救无缘。",
+              "editorialPassage": true,
+              "reference": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp",
+              "readingNote": {
+                "title": "精读要点：“你所做的一切善行本来就已经欠着上帝”——安瑟伦如何锁死功德自救的后路？",
+                "summary": "卷一末尾那场关于“极小之罪 vs 整个宇宙”的思想实验，将人类伦理困境推至逻辑死角，从而把全书戏剧性地逼向卷二“神人合一”的唯一出口。",
+                "location": "Cur Deus Homo, Lib. I Ch. 21（Quanti ponderis sit peccatum）& Chs. 22–25",
+                "closeReading": "精读卷一第 21 章博索感叹“你把罪的分量说得太令我惊骇了”的名场面，可见安瑟伦步步封堵的严密推理：1）**“欠债无法用未来的本分义务抵销”**：正如一个已经欠下巨债的仆人，哪怕明天开始每天按时干活不偷懒，那也只是履行明天的本职，丝毫无法减少昨天欠下的本金；2）**“无法偿还并不免除责任”**：博索曾试探发问，既然人类因堕落彻底丧失了还债能力，无能为力岂非应当免责？安瑟伦在第 24 章严厉驳回——倘若一个仆人明知主人交代重任，却自己跳进无底深坑摔断双腿导致无法履职，这种自招的“无能”非但不能开脱罪责，反而正是他原初过犯的延续，由此把“人必须还债、却绝无能力还债”的悖论锁死到了极致。",
+                "sources": [
+                  {
+                    "label": "Fordham Medieval Sourcebook · Cur Deus Homo I.20–25",
+                    "url": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp"
+                  },
+                  {
+                    "label": "SEP · Anselm of Canterbury §5",
+                    "url": "https://plato.stanford.edu/entries/anselm/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "anselm:work:cur-deus-homo:sec:book2-god-man-satisfaction",
+              "kind": "chapter",
+              "name": "卷二·神人合一（Deus-Homo）的必然性与自愿献祭的超额补赎",
+              "title": "《上帝为何化身为人》卷二·神人合一（Deus-Homo）的必然性与自愿献祭的超额补赎",
+              "location": "Cur Deus Homo, Lib. II Chs. 6–7, 11, 14, 18–20（Schmitt II:101–103, 108–115, 126–132）",
+              "text": "卷二开篇即亮出全书题旨的必然解：既然上帝创世造人的崇高目的（使理性受造物共享永恒幸福）绝不会因人类堕落而落空，补赎就必须完成；然而，**唯有上帝有能力支付**大于全部受造物之和的无限补赎，**唯有作为亚当后裔的人类负有义务支付**这一债负——**因此，完成补赎者必然同时是完全的上帝与完全的人，即“神人”（Deus-Homo）！**更进一步（卷二第 11、14、18 章），神人基督因全然无罪，本不负有任何受死的义务（死仅是罪人的工价）；当他并非被迫、而是为了坚守真理与公义而**全然自愿地献出自己价值无限的生命**，这份无义务之赠礼就构成了超越全人类古往今来一切罪债的**超额功德**。上帝慈悲与正义遂在十字架上臻于完美和解：父神既未纵容罪恶，又将基督因无私献祭所赢得的无限奖赏转赠给与他血脉相连的受造人类。",
+              "editorialPassage": true,
+              "reference": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp",
+              "readingNote": {
+                "title": "精读要点：从“必然性”与“自由”的微妙辩证看基督受死何以既合乎理性必然又出于绝对自由？",
+                "summary": "安瑟伦在卷二第 17 章精妙区分“外在强制的必然”（necessitas praecedens）与“发自神圣信实与自由选择的后续必然”（necessitas sequens），破解了“必然救赎是否剥夺上帝自由”的终极追问。",
+                "location": "Cur Deus Homo, Lib. II Chs. 6–7, 11, 17–19（Schmitt II:101–102, 122–131）",
+                "closeReading": "精读卷二须留意两处与波爱修遥相呼应的精深论证：1）**两类必然性的模态区分（II.17）**：博索质问，既然你说上帝“必然”化身为人救赎人类，岂不把上帝绑在了宿命铁律上？安瑟伦借用自波爱修《哲学的慰藉》卷五的逻辑利器作答——上帝不受任何先在外部力量强迫（无“先在必然”），所谓必然乃是上帝既已自由立意造人至善、便永不背弃自身永恒良善品格的“后续必然”，这种不可动摇的信实非但不是自由的欠缺，反而是自由的最高完满；2）**“谁曾杀害无罪者”的终极价码（II.14）**：博索承认，宁可令无数世界毁灭也不能伤害无罪神人的生命——因此基督自愿交出这一生命所换得的正面道德价值，在逻辑上必然压倒并淹没宇宙间全部罪恶的负面分量，全书由此以博索心悦诚服的叹服圆满收束。",
+                "sources": [
+                  {
+                    "label": "SEP · Anselm of Canterbury §5",
+                    "url": "https://plato.stanford.edu/entries/anselm/"
+                  },
+                  {
+                    "label": "Fordham Medieval Sourcebook · Cur Deus Homo Book II",
+                    "url": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "anselm:work:three-treatises",
+          "title": "论真理、论自由选择与论魔鬼的堕落",
+          "aliases": [
+            "De Veritate, De Libertate Arbitrii, De Casu Diaboli",
+            "三篇对话录"
+          ],
+          "year": "约1080–1090",
           "maturity": "guided",
-          "description": "第二至四章提出著名的上帝存在本体论论证，并附收录同时代修士高尼罗“最完美海岛”反驳及安瑟伦的答辩。",
-          "readingNote": null,
+          "description": "安瑟伦在贝克修院执教期间相继撰写的姊妹篇哲理对话三部曲，共同构筑了中世纪最具独创性的真理观与意志自由学说：以“唯心智可觉察的正当性”（rectitudo）统一命题真理、行动真理与存在真理；将自由选择重新界定为持守正义而非任性犯罪的能力；并借天使堕落剖析“趋向自身福祉”（affectio commodi）与“趋向正义本身”（affectio iustitiae）的双重意志冲动。",
+          "attribution": "约 1080–1090 年师徒对话体写就；安瑟伦本人在《论真理》序言声明此三篇彼此衔接、宜按序连读",
+          "edition": "Schmitt 标准拉丁版 Opera Omnia I:169–276；英译 Davies & Evans（Oxford 1998:151–232）",
+          "source": "https://sourcebooks.fordham.edu/basis/anselm-intro.asp",
+          "catalog": "https://plato.stanford.edu/entries/anselm/",
+          "readingNote": {
+            "title": "导读提示：为什么安瑟伦说“能够犯罪不仅不是自由，反而会减损自由”？",
+            "summary": "这组三部曲以“正当性”（rectitudo）一根金线贯穿认识论与伦理学，其首创的“双重意志冲动论”两百年后成为邓斯·司各脱意志主义伦理学的直接源头。",
+            "location": "De Veritate Ch. 11–12；De Libertate Arbitrii Ch. 1–3；De Casu Diaboli Ch. 12–14（Schmitt I:191–196, 207–212, 251–258）",
+            "closeReading": "精读此三部曲可见安瑟伦绝非仅有本体论证明一位独门绝技：1）**“真理即正当性”**（《论真理》第 11 章）：一个陈述句为真，是因为它履行了表达实情的应有功用；一件事物为真，是因为它符合神圣理念的应然；一种意志为正义，则是为了正当性本身而持守正当性；2）**颠覆性的自由定义**（《论自由选择》第 1、3 章）：如果自由等于“能犯罪也能不犯罪”，那么永不能犯罪的上帝与善天使岂非最不自由？安瑟伦遂将自由选择重新定义为“为了正当性自身而持守意志正当性的能力”（potestas servandi rectitudinem voluntatis propter ipsam rectitudinem）；3）**“双冲动论”与自由抉择的诞生**（《论魔鬼的堕落》第 12–14 章）：倘若一个天使只有追求自身快乐的冲动（affectio commodi），他就会机械追利而无从自主；正是上帝同时赋予了“为正义本身爱正义”的第二冲动（affectio iustitiae），理性主体才首次获得克制私利或纵欲堕落的真实道德自由。",
+            "sources": [
+              {
+                "label": "SEP · Anselm of Canterbury §4",
+                "url": "https://plato.stanford.edu/entries/anselm/"
+              },
+              {
+                "label": "The Latin Library · Anselm",
+                "url": "https://www.thelatinlibrary.com/anselm.html"
+              }
+            ]
+          },
           "sections": []
         }
       ]
@@ -3264,76 +4128,528 @@ window.philosophyAtlasData = {
       "dates": "1126–1198",
       "era": "medieval",
       "domain": "metaphysics",
-      "maturity": "catalog",
-      "summary": "西方中世纪尊称的“大注疏家”。阿威罗伊一方面以长篇注疏将纯正亚里士多德哲学重新引入拉丁欧洲，一方面在《矛盾的矛盾》中正面反击安萨里，论证哲学证明与宗教律法出于同一真理、互不违背。",
+      "maturity": "deep",
+      "summary": "安达卢斯伊斯兰哲学的集大成者，拉丁中世纪尊为“大注疏家”。出身科尔多瓦法学家世家，兼任大法官与宫廷御医，阿威罗伊既在《决定性论文》中以教法裁定严格哲学论证与启示律法归于同一真理，又在《矛盾的矛盾》中逐条反击安萨里偶因论、同时清洗阿维森纳的新柏拉图附会以回归纯粹亚里士多德；其《〈论灵魂〉大注疏》提出的“全人类共享唯一分离质料理智”学说更在 13 世纪巴黎大学掀起震撼基督教经院界的阿威罗伊主义大论战。",
+      "scopeNote": "阿威罗伊 1126 年生于科尔多瓦马利克派法学家世家，1169 年起受穆瓦希德王朝哈里发阿布·雅各布·优素福资助，系统撰写亚里士多德著作的简注（Jawāmiʿ）、中注（Talkhīṣ）与逐句大注（Tafsīr / Sharḥ）三类注疏，并历任塞维利亚与科尔多瓦大法官。1179–1180 年集中完成《决定性论文》《教义证明方法揭秘》与《矛盾的矛盾》三部护教—论辩名著；约 1186 年定稿《〈论灵魂〉大注疏》，晚年一度因政治与教义风波被流放卢塞纳，后获平反并卒于马拉喀什。由于部分阿拉伯语原稿散佚，其核心大注疏（尤其是《〈论灵魂〉大注疏》）主要经 13 世纪迈克尔·斯科特的拉丁译本与中世纪希伯来译本存世并深刻塑造了拉丁经院哲学。",
       "source": "https://plato.stanford.edu/entries/ibn-rushd/",
+      "additionalSources": [
+        {
+          "label": "SEP · Ibn Rushd's Natural Philosophy",
+          "url": "https://plato.stanford.edu/entries/ibn-rushd-natural/"
+        },
+        {
+          "label": "SEP · Arabic and Islamic Metaphysics",
+          "url": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/"
+        },
+        {
+          "label": "SEP · Causation in Arabic and Islamic Thought",
+          "url": "https://plato.stanford.edu/entries/arabic-islamic-causation/"
+        },
+        {
+          "label": "SEP · Influence of Arabic and Islamic Philosophy on the Latin West",
+          "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/"
+        },
+        {
+          "label": "IEP · Ibn Rushd (Averroes)",
+          "url": "https://iep.utm.edu/ibn-rushd-averroes/"
+        }
+      ],
+      "corpus": {
+        "note": "阿威罗伊现存著作跨阿拉伯语、拉丁语与希伯来语三大文献传统：《决定性论文》（Faṣl al-Maqāl）阿拉伯文校本通行 George F. Hourani（Brill 1959）与 Charles E. Butterworth（BYU Press / Chicago UP 2001 阿英对照本）；《矛盾的矛盾》（Tahāfut al-Tahāfut）阿拉伯文权威校本为 Maurice Bouyges（Beirut 1930），英译通行 Simon Van den Bergh 两卷本（Gibb Memorial Trust 1954）；《〈论灵魂〉大注疏》阿拉伯原文已佚，标准拉丁校本为 F. Stuart Crawford（Mediaeval Academy of America 1953），权威英译为 Richard C. Taylor（Yale UP 2009）。中文有王太庆、马坚、张晓明、张卜天等选译与研究文献。",
+        "references": [
+          {
+            "label": "SEP · Ibn Rushd 主条目",
+            "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+          },
+          {
+            "label": "MuslimPhilosophy · Decisive Treatise（Hourani 英译全文）",
+            "url": "https://www.muslimphilosophy.com/ir/fasl.htm"
+          },
+          {
+            "label": "MuslimPhilosophy · Tahafut al-Tahafut（Van den Bergh 英译全文）",
+            "url": "https://www.muslimphilosophy.com/ir/tt/"
+          },
+          {
+            "label": "Yale UP · Long Commentary on the De Anima of Aristotle（Taylor 译本）",
+            "url": "https://yalebooks.yale.edu/book/9780300115871/long-commentary-on-the-de-anima-of-aristotle/"
+          }
+        ]
+      },
       "keywords": [
         "大注疏家",
-        "哲学与律法和谐",
-        "理智统一性"
+        "真理不与真理相矛盾",
+        "三类受众与寓言释义",
+        "自然因果与反偶因论",
+        "单一质料理智",
+        "拉丁阿威罗伊主义"
+      ],
+      "featuredWorkTitles": [
+        "决定性论文",
+        "矛盾的矛盾",
+        "〈论灵魂〉大注疏"
       ],
       "themes": [
         {
           "id": "averroes:theme:truth-harmony",
           "title": "哲学证明与启示律法的和谐",
-          "guide": "“真理不与真理相矛盾”——当经文字面与严格哲学证明冲突时，学者须依理性作寓言释义，但不可强求大众放弃形象信仰。",
+          "guide": "针对安萨里等人指控哲学家背离信仰的攻击，阿威罗伊以法学家身份宣布“真理不与真理相矛盾”：严格哲学论证（burhān）与宗教启示律法同源互补。凡经文字面与确证结论相抵之处，唯有具备论证能力者须依阿拉伯语规则作寓言释义（taʾwīl），同时严禁向只适于修辞形象信仰的民众公开隐秘释义，以免动摇共同体根基。",
           "workIds": [
             "averroes:work:decisive-treatise",
+            "averroes:work:al-kashf",
             "averroes:work:incoherence-incoherence"
           ]
         },
         {
           "id": "averroes:theme:causality-defense",
-          "title": "捍卫自然因果与大注疏传统",
-          "guide": "反击安萨里偶因论，指出否认事物具有稳定自然本性与因果效力，将彻底摧毁人类知识与科学本身。",
+          "title": "捍卫自然因果与反击偶因论",
+          "guide": "正面迎击安萨里在《哲学家的矛盾》第 17 题提出的艾什尔里派偶因论。阿威罗伊论证，每一受造物皆具稳定自然本性与特定现实行为——火之所以灼烧棉花并非单纯的习惯伴随，而是出于火的本质效能；一旦取消事物内在因果力，事物的定义、名称与人类全部科学认知都将土崩瓦解，甚至连借自然秩序认识造物主智慧的道路也会断绝。",
           "workIds": [
             "averroes:work:incoherence-incoherence",
-            "averroes:work:de-anima-commentary"
+            "averroes:work:metaphysics-commentary"
           ]
         },
         {
           "id": "averroes:theme:unity-of-intellect",
-          "title": "人类可能理智的统一性争议",
-          "guide": "诠释亚里士多德《论灵魂》时提出全人类共享唯一分离的“质料理智”，此说传入巴黎大学后震动拉丁经院界，引发阿奎那专著反驳。",
+          "title": "单一质料理智与理智统一性",
+          "guide": "在诠释亚里士多德《论灵魂》卷三关于“不受混合、纯属潜能”的理智时，阿威罗伊历经早晚期演变，最终在《大注疏》中得出震动中世纪的结论：能接收一切普遍可理智形式的“质料理智”绝非附着于个别肉体的官能，而是全人类共享的唯一永恒分离实体；个体借助各自想象表象与之结合而思维，由此引发阿奎那与巴黎经院界的猛烈论战。",
           "workIds": [
             "averroes:work:de-anima-commentary"
           ]
+        },
+        {
+          "id": "averroes:theme:aristotelian-purification",
+          "title": "清洗新柏拉图附会与回归纯粹亚里士多德",
+          "guide": "阿威罗伊认为安萨里之所以能抓住伊斯兰哲学家的把柄，很大程度上是因为法拉比与阿维森纳把新柏拉图式流溢论与“本质—存在实在区分”塞进了亚里士多德体系。他通过三类注疏与《矛盾的矛盾》逐一剥离这些非亚氏成分，以永恒天体推动、质形实体论与自然目的论重建严整的亚里士多德哲学。",
+          "workIds": [
+            "averroes:work:incoherence-incoherence",
+            "averroes:work:de-anima-commentary",
+            "averroes:work:metaphysics-commentary"
+          ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "averroes:theme:truth-harmony",
+          "to": "averroes:theme:causality-defense",
+          "label": "论证护法",
+          "note": "《决定性论文》先从教法原则确立哲学论证的合法地位，《矛盾的矛盾》随即进入实质形而上学与自然哲学战场，逐条粉碎安萨里对因果律与世界永恒的怀疑攻势。"
+        },
+        {
+          "from": "averroes:theme:aristotelian-purification",
+          "to": "averroes:theme:causality-defense",
+          "label": "双线清理",
+          "note": "阿威罗伊并非替阿维森纳全盘背书，而是先厘清阿维森纳流溢与“形式赠予者”学说偏离亚里士多德之处，再以纯正自然本性与四因体系稳固因果防线。"
+        },
+        {
+          "from": "averroes:theme:aristotelian-purification",
+          "to": "averroes:theme:unity-of-intellect",
+          "label": "文本推演",
+          "note": "沿着亚里士多德《论灵魂》“理智无器官、无混合”的字面逻辑贯彻到底，阿威罗伊放弃早期受伊本·巴哲影响的方案，最终把质料理智推向唯一分离实体的惊人定论。"
+        },
+        {
+          "from": "averroes:theme:unity-of-intellect",
+          "to": "averroes:theme:truth-harmony",
+          "label": "历史张力",
+          "note": "全人类共享唯一理智的推论似乎消解了个体灵魂死后赏罚的传统教义，正是这一张力让 13 世纪拉丁反对派误将阿威罗伊贴上“双重真理说”标签，尽管他本人坚信真理唯有一元。"
+        }
+      ],
       "works": [
         {
           "id": "averroes:work:decisive-treatise",
           "title": "决定性论文",
-          "aliases": [],
+          "aliases": [
+            "Faṣl al-Maqāl",
+            "论宗教与哲学关系的决定性论文"
+          ],
           "year": "约1179",
-          "maturity": "guided",
-          "description": "以法学家与哲学家双重身份论证研习哲学不仅是律法所允许，对具论证能力者甚至是宗教义务。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "阿威罗伊以马利克派大法官兼哲学家的双重身份写就的教法裁决书（fatwā）。全篇篇幅精悍却立意深远，依《古兰经》经文论证研习逻辑与哲学对具备理智禀赋者属于宗教义务，确立“真理不与真理相矛盾”的释经铁律，并依亚里士多德逻辑区分论证、辩证、修辞三类受众，为哲学在启示社会中的公共处境划定清晰边界。",
+          "attribution": "约 1179 年撰于安达卢斯，原名《阐明律法与智慧之关联的决定性论文》（Kitāb Faṣl al-Maqāl），常与《附录》（Ḍamīma）及《教义证明方法揭秘》合读",
+          "edition": "阿拉伯文校本 G. F. Hourani（Brill 1959）/ M. Mahdi；阿英对照本 Charles E. Butterworth（BYU Press 2001）；经典英译 Hourani（1961）",
+          "source": "https://www.muslimphilosophy.com/ir/fasl.htm",
+          "catalog": "https://plato.stanford.edu/entries/ibn-rushd/",
+          "readingNote": {
+            "title": "全书导读：不是“双重真理”，而是“同一真理的三种抵达层级”",
+            "summary": "拉丁中世纪常把阿威罗伊派曲解为宣称“哲学为真、神学为假”的双重真理说，实则《决定性论文》全文都在力证真理绝不分裂，分裂的只是不同人群接收真理的认知方式。",
+            "location": "Faṣl al-Maqāl §§1–65（Butterworth 2001: 1–32；Hourani 1961: 44–71）",
+            "closeReading": "全篇结构宛如一份严密法庭判决书，分为三大乐章：第一部分（§§1–15）援引《古兰经》多处召唤“省察存在物”的经文，把研究古希腊逻辑三段论类比于法学家运用教法类比推理（qiyās），推翻“逻辑系异教工具”的成见；第二部分（§§16–39）确立释经核心原则——若严格论证结论与经文字面冲突，须在阿拉伯语语义容许范围内作寓言释义（taʾwīl），并逐一回应安萨里对世界永恒、神知个别事物与肉身复活三项“叛教”指控；第三部分（§§40–65）提出三类受众理论，严厉批评凯拉姆神学家（尤其是艾什尔里派）以似是而非的辩证法向大众胡乱解经，指其才是撕裂信仰共同体的罪魁祸首。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Rushd §5",
+                "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+              },
+              {
+                "label": "MuslimPhilosophy · Decisive Treatise",
+                "url": "https://www.muslimphilosophy.com/ir/fasl.htm"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "averroes:work:decisive-treatise:sec:legal-obligation",
+              "kind": "chapter",
+              "name": "前半部·教法裁定：研习哲学与古人逻辑乃宗教义务",
+              "title": "《决定性论文》前半部·教法裁定：研习哲学与古人逻辑乃宗教义务",
+              "location": "Faṣl al-Maqāl §§1–15（Butterworth: 1–8；Hourani: 44–50）",
+              "text": "开篇即按伊斯兰法学（fiqh）五等行为分类发问：研习哲学与逻辑学在律法上究竟属于被禁止、被允许、被推荐还是**必须履行的义务**？阿威罗伊定义哲学不过是“以存在物指向造物主的视角考察万物”——越深刻认识受造技艺，就越深刻认识造物主。既然《古兰经》反复命令人“省察”（iʿtibār，如 59:2、7:185），而最完备的省察莫过于从已知推求未知的**证明三段论**（burhān），那么律法不仅允许、而且**命令**具备天赋与道德正派者先掌握逻辑工具，再进修自然学与形而上学。面对“亚里士多德等古人并非穆斯林”的责难，他以屠宰器具为喻：只要工具合乎效用，我们绝不因工匠信仰不同而弃之不用，反当择善吸收、去芜存菁，因为人类知识必须世代累积，绝无一人能闭门重造全部科学。",
+              "editorialPassage": true,
+              "reference": "https://www.muslimphilosophy.com/ir/fasl.htm",
+              "readingNote": {
+                "title": "精读要点：把“法学类比”无缝升级为“哲学论证”的修辞与法理巧思",
+                "summary": "阿威罗伊没有站在律法之外要求“学术自由”，而是直接以正统大法官口吻站在律法内部，把哲学定义为律法本身所要求的最高省察义务。",
+                "location": "Faṣl al-Maqāl §§1–15（省察与法学类比 §§3–7；借助古人遗产 §§8–14）",
+                "closeReading": "注意此处极具战略眼光的法理转折：1）保守派法学家并不排斥教法类比推理（qiyās fiqhī），阿威罗伊据此步步紧逼——既然无人因早期圣门弟子未编纂法学推理手册就指责法学系异端创新（bidʿa），那么系统钻研亚里士多德逻辑推理手册（qiyās ʿaqlī）就更理直气壮；2）针对“有人读哲学后走火入魔”的现实担忧，他以“喝水噎死人”作妙喻：若有人因资质欠缺、情欲支配或无明师指导而在研习哲学中迷失，那是偶发意外，绝不能据此禁止有能力者求知，正如同不会因有人呛水而禁止世人饮水；3）这也为后文严格限制哲学释义传播圈层埋下了伏笔。",
+                "sources": [
+                  {
+                    "label": "SEP · Ibn Rushd §5",
+                    "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+                  },
+                  {
+                    "label": "IEP · Ibn Rushd (Averroes)",
+                    "url": "https://iep.utm.edu/ibn-rushd-averroes/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "averroes:work:decisive-treatise:sec:truth-and-tawil",
+              "kind": "chapter",
+              "name": "中部·“真理不与真理相矛盾”与寓言释义（taʾwīl）准则",
+              "title": "《决定性论文》中部·“真理不与真理相矛盾”与寓言释义（taʾwīl）准则",
+              "location": "Faṣl al-Maqāl §§16–39（Butterworth: 8–22；Hourani: 50–61）",
+              "text": "确立哲学的宗教合法性后，阿威罗伊亮出全篇最耀眼的纲领命题：**“真理不会与真理相矛盾，相反它与真理彼此符合并互为见证。”**由此，凡严格哲学证明所达成的确切结论，绝不可能违背真正的启示律法。若某条经文的字面义（ẓāhir）与确证结论表面冲突，就必须依据阿拉伯语修辞惯例进行**寓言释义**（taʾwīl），将词语从本义引申至比喻义（正如经文中说上帝“坐于宝座”必非指肉身端坐）。接着他逐一化解安萨里在《哲学家的矛盾》末尾判哲学家“叛教”（kufr）的三条重罪：在“上帝知晓个别事物”问题上，他指出安萨里把神圣知识（原因性知识）误等同于人类被动受象的感性知识；在“世界永恒”问题上，指出经文字面并未明言世界生于纯无，哲学家与神学家不过是对“永恒”一词的命名分歧；在“理论问题是否存在共识（ijmāʿ）”上，他强调不同于实践法条，理论释义本就允许隐秘留白，因而不可轻率定罪。",
+              "editorialPassage": true,
+              "reference": "https://www.muslimphilosophy.com/ir/fasl.htm",
+              "readingNote": {
+                "title": "精读要点：阿威罗伊如何从教法内部瓦解安萨里的“叛教”判决？",
+                "summary": "这一段展示了阿威罗伊同时驾驭阿拉伯语修辞学、法理学“共识”（ijmāʿ）原则与哲学认识论的高超手腕。",
+                "location": "Faṣl al-Maqāl §§16–39（真理同一原则 §18；共识界限 §§20–24；驳安萨里三项叛教指控 §§25–38）",
+                "closeReading": "细读此处可把握三层精微逻辑：1）**对“共识”（ijmāʿ）范围的精准限定**：阿威罗伊指出，教法共识只能在全部合格学者意见均已公开且被如实传述的实践事务中成立，而在深奥理论经文上，连早期贤哲都认为存在不宜公开的隐义，故根本无法确证形成排斥释义的普遍共识——这釜底抽薪地取消了安萨里宣判哲学家叛教的法理依据；2）**“可宽恕的错误”类比**：法学家勤勉推求教法纵有判断失误尚且获一份奖赏，真正训练有素的哲学家在深奥形而上学中偶有失误亦属可宽恕之误，唯有外行妄解才构成罪责；3）注意此处释经规则与迈蒙尼德《迷途指津》的深刻呼应，以及数世纪后斯宾诺莎在《神学政治论》第 7 章对“以理性强解圣经”路线的彻底决裂。",
+                "sources": [
+                  {
+                    "label": "SEP · Ibn Rushd §5",
+                    "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+                  },
+                  {
+                    "label": "SEP · Arabic and Islamic Philosophy of Religion",
+                    "url": "https://plato.stanford.edu/entries/arabic-islamic-religion/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "averroes:work:decisive-treatise:sec:three-classes",
+              "kind": "chapter",
+              "name": "后半部·论证、辩证与修辞三类受众及释经传播禁令",
+              "title": "《决定性论文》后半部·论证、辩证与修辞三类受众及释经传播禁令",
+              "location": "Faṣl al-Maqāl §§40–65（Butterworth: 22–32；Hourani: 61–71）",
+              "text": "既然启示旨在引导**全人类**而非少数哲人走上正道，经文就必须同时照顾人类本性上分殊的三类信服路径（援引《古兰经》16:125 与亚里士多德逻辑体系）：其一为**论证类**（哲学家），唯借严密证明三段论方能确信；其二为**辩证类**（凯拉姆神学家），止步于普遍公认前提的论辩；其三为**修辞类**（绝大多数民众），凭借生动意象、比喻与情感感召而诚心信从。由此推出一条刚性政治—教育禁令：**严禁在面向大众的书籍中披露哲学寓言释义**。因为大众听闻“某经文字面并非实指”后，既无力领会背后的抽象论证，又丧失了赖以安身的形象信仰，必将堕入虚无与教派分裂。阿威罗伊据此反戈一击，痛斥艾什尔里派、穆尔太齐赖派乃至安萨里本人在公共读物中肆意散播辩证释义，反而破坏了“同乳异母的姐妹”——哲学与律法——原有的和谐秩序。",
+              "editorialPassage": true,
+              "reference": "https://www.muslimphilosophy.com/ir/fasl.htm",
+              "readingNote": {
+                "title": "精读要点：从“三类受众”看伊斯兰政治哲学的精英审慎与安萨里批判",
+                "summary": "阿威罗伊借医生与江湖郎中的比喻说明：律法宛如高明医师为普罗大众开出的保命良方，辩证神学家却四处散布“药方其实另有隐意”，终令病人拒药丧命。",
+                "location": "Faṣl al-Maqāl §§40–65（三类受众 §§40–46；禁止公开释义 §§47–58；医师比喻 §§59–64）",
+                "closeReading": "此处有两层值得深思的哲学史坐标：1）**对法拉比逻辑—政治传统的创造性转化**：亚里士多德《工具论》在阿拉伯传统中被扩展至包含《修辞学》与《诗学》，法拉比据此将宗教定位为哲学真理的想象性摹本，阿威罗伊则更进一步，把三类推理直接对接进伊斯兰教法管治架构，论证启示本身的奇迹正在于能用同一部文本同时喂养三类心灵；2）**批判矛头直指中间层**：阿威罗伊认为最危险的既不是只守字面的淳朴民众，也不是在秘传圈内严肃论证的哲学家，而是夹在中间、掌握半吊子辩证法却热衷在大众市场掀起教义论战的凯拉姆神学家（包括他指责“见人说人话”的安萨里），此一洞见后来也深刻回响在近代启蒙以前的隐微写作传统中。",
+                "sources": [
+                  {
+                    "label": "SEP · Ibn Rushd §5",
+                    "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+                  },
+                  {
+                    "label": "MuslimPhilosophy · Decisive Treatise",
+                    "url": "https://www.muslimphilosophy.com/ir/fasl.htm"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "averroes:work:incoherence-incoherence",
           "title": "矛盾的矛盾",
-          "aliases": [],
+          "aliases": [
+            "Tahāfut al-Tahāfut",
+            "自相矛盾的自相矛盾",
+            "哲学家之矛盾的矛盾"
+          ],
           "year": "约1180",
-          "maturity": "guided",
-          "description": "逐条回应安萨里《哲学家的矛盾》，大力捍卫自然因果律、世界永恒性与亚里士多德理智哲学。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "中世纪思想史上最震撼人心的跨世纪哲学对决。阿威罗伊逐段抄录安萨里《哲学家的矛盾》的全部二十个论题（十六项形而上学、四项自然学）并逐一反驳，一方面猛烈捍卫世界永恒创生与自然因果必然性，另一方面犀利指出安萨里所击中的许多软肋其实源于阿维森纳偏离亚里士多德的新柏拉图式混杂，借反驳完成了一场清理伊斯兰亚里士多德主义的哲学重塑。",
+          "attribution": "约 1180 年撰于安达卢斯，全书依安萨里《哲学家的矛盾》结构逐段引述并回应，共二十论题",
+          "edition": "阿拉伯文权威校本 Maurice Bouyges（Beirut 1930，按页码标引）；权威英译与注释本 Simon Van den Bergh（Gibb Memorial Trust 1954，两卷）",
+          "source": "https://www.muslimphilosophy.com/ir/tt/",
+          "catalog": "https://plato.stanford.edu/entries/ibn-rushd/",
+          "readingNote": {
+            "title": "全书导读：阿威罗伊并非阿维森纳的保镖，而是“双线作战”的亚里士多德重构者",
+            "summary": "读《矛盾的矛盾》切忌误以为阿威罗伊在替全部“哲学家”辩护——他往往先同意安萨里驳倒了阿维森纳，再把纯正亚里士多德推上擂台击溃安萨里。",
+            "location": "Tahāfut al-Tahāfut, Discussions 1–20（Bouyges: 1–588；Van den Bergh Vol. 1: 1–363）",
+            "closeReading": "全书分十六项形而上学论题与四项自然学论题，呈现出清晰的三方角力格局（安萨里 vs 阿维森纳 vs 亚里士多德/阿威罗伊）：1）在**第一论题**（世界永恒），阿威罗伊化解“永恒上帝何以在特定时刻创世”的悖论，以“永恒持续创生”概念超越无中生有与无因永恒的僵硬对立；2）在**第三至四论题**，他果断切割阿维森纳“一只能生一”的层层流溢与“本质/存在实在区分”，指出那不过是神学家与新柏拉图派的混血；3）在全书高潮**第十七论题**（因果与奇迹），他以著名的“火烧棉花”交锋直指安萨里偶因论的致命后果——若抹去事物内在因果效力，人类理性、语言定义乃至科学本身都将荡然无存。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Rushd §§3–4",
+                "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+              },
+              {
+                "label": "MuslimPhilosophy · Tahafut al-Tahafut",
+                "url": "https://www.muslimphilosophy.com/ir/tt/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "averroes:work:incoherence-incoherence:sec:disc1-eternity",
+              "kind": "chapter",
+              "name": "第一论题·世界永恒性与“永恒持续创生”之辩",
+              "title": "《矛盾的矛盾》第一论题·世界永恒性与“永恒持续创生”之辩",
+              "location": "Discussion 1（Bouyges: 3–118；Van den Bergh Vol. 1: 1–69）",
+              "text": "安萨里在第一论题集中炮轰哲学家的“世界永恒论”，反驳“永恒原因必生永恒结果”：他主张上帝的永恒意志本就具有**在毫无外在差别的情况下自主择定某一时刻创世**的特权（正如同人面对两颗完全相同的枣子也能任意先挑其一）。阿威罗伊逐层拆解此论：首先，枣子之喻根本不成立，因为饥饿者挑选任何一颗都能解饿，决定行动的是“止饥”而非枣子本身，但创世前根本不存在“先于时间的时间”可供区分“此时”与“彼时”；其次，把神圣意志等同于人类因匮乏而起意、受外物触发的有限选择，恰是粗鄙的拟人化。阿威罗伊进而提出**永恒持续创生**（ḥudūth dāʾim）观：世界并非脱离造物主独立自存的“死物”，而是永恒处于运动与生成之中、每一瞬间都以第一推动者为存在与运动根基的受造宇宙。",
+              "editorialPassage": true,
+              "reference": "https://www.muslimphilosophy.com/ir/tt/",
+              "readingNote": {
+                "title": "精读要点：“两颗枣子”与充足理由律的先声——为何永恒不等于无需造物主？",
+                "summary": "阿威罗伊通过区分“时间中的起点”与“本体论上的因果依赖”，指出永恒持续依附于造物主的世界比一次性造完就撇开不管的世界更彰显神圣全能。",
+                "location": "Discussion 1（Bouyges: 19–41, 80–97；Van den Bergh Vol. 1: 10–25, 48–58）",
+                "closeReading": "细读第一论题可发现两项深远的思想史线索：1）**对“无差别选择”的驳斥**：安萨里的“两颗同质枣子”（以及天球两极何以定于此处的空间类比）旨在捍卫超越理性约束的绝对神圣自由意志，而阿威罗伊反驳无理由的任意择定并非更高贵的自由而是非理性缺憾——这场交锋数百年后在莱布尼茨与克拉克关于时空绝对性与充足理由律的通信中几乎原样重演；2）**“创生”的双重语义**：阿威罗伊指出，木匠造完房子离开后房子仍可存立，此乃低阶的时间性制作；若世界每一刻的存在维系皆系于永恒第一原因，那么“永恒创生”比神学家想象的“时间中开端”更彻底地保证了世界对上帝的绝对依赖。",
+                "sources": [
+                  {
+                    "label": "SEP · Ibn Rushd §4",
+                    "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+                  },
+                  {
+                    "label": "SEP · Arabic and Islamic Metaphysics",
+                    "url": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "averroes:work:incoherence-incoherence:sec:disc3-4-emanation-avicenna",
+              "kind": "chapter",
+              "name": "第三至四论题·清理阿维森纳流溢附会与回归纯粹亚里士多德",
+              "title": "《矛盾的矛盾》第三至四论题·清理阿维森纳流溢附会与回归纯粹亚里士多德",
+              "location": "Discussions 3–4（Bouyges: 147–276；Van den Bergh Vol. 1: 87–164）",
+              "text": "安萨里在第三论题嘲讽哲学家既宣称上帝是“行动者”（fāʿil），又把创世描绘成太阳发光般的必然机械流出，更以“自绝对之一只能生一”原则构造出层层叠叠的十重天球理智流溢体系，直斥其纯属毫无根据的臆想。令人惊叹的是，阿威罗伊在此几乎**毫不留情地与阿维森纳划清界限**：他公开承认“一只能生一”与通过三元思辨逐级流溢天球、灵魂与天体的图景**根本不是亚里士多德的学说**，而是法拉比与阿维森纳受新柏拉图主义浸染而杜撰的漏洞，理当被安萨里击破。阿威罗伊重构真正的亚里士多德方案：第一本原并非如工匠般分步制造零件，亦非靠逐级降格衍生复多，而是作为永恒的**终极目的因与形式统一原理**，通过令诸天球理智爱慕并效法其完满秩序，使整个宇宙在多样差异中结为一个有机协调的整体。",
+              "editorialPassage": true,
+              "reference": "https://www.muslimphilosophy.com/ir/tt/",
+              "readingNote": {
+                "title": "精读要点：从“本质—存在区分”到“第一推动者”——阿威罗伊如何清洗伊斯兰哲学中的阿维森纳印记？",
+                "summary": "理解本段便看清了阿威罗伊在伊斯兰哲学史上的独特站位：他既反对艾什尔里派反理性神学，也坚决拒绝阿维森纳的本质主义与新柏拉图流溢论。",
+                "location": "Discussion 3（Bouyges: 173–195, 229–256；Van den Bergh Vol. 1: 103–117, 136–153）",
+                "closeReading": "精读第三至四论题需抓牢两条隐线：1）**批判阿维森纳的“存在作为偶性”**：阿威罗伊在《矛盾的矛盾》与《〈形而上学〉大注疏》中反复批评阿维森纳把“存在”视作附加于“本质”之上的外在偶性，指出“存在”即事物现实地是其所是（现实实体），若“存在”再是附加属性便会堕入无穷倒退；2）**重释“行动者”与神圣统一**：阿威罗伊反驳安萨里把“自由行动者”窄化为时间中犹豫抉择的人类意志，指出在第一本原那里，理智、知识与意愿彻底合一，宇宙万象的统一犹如统帅军令将全军不同兵种统合为单一秩序，既免于阿维森纳繁琐的流溢阶梯，又守住了宇宙的理性可知性。",
+                "sources": [
+                  {
+                    "label": "SEP · Arabic and Islamic Metaphysics",
+                    "url": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/"
+                  },
+                  {
+                    "label": "SEP · Ibn Rushd §4",
+                    "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "averroes:work:incoherence-incoherence:sec:disc17-causality",
+              "kind": "chapter",
+              "name": "第十七论题·反驳安萨里偶因论与捍卫自然因果必然性",
+              "title": "《矛盾的矛盾》第十七论题·反驳安萨里偶因论与捍卫自然因果必然性",
+              "location": "Discussion 17（Bouyges: 517–542；Van den Bergh Vol. 1: 316–333）",
+              "text": "面对全书最具哲学爆发力的第十七论题，安萨里提出震撼后世（甚至令学界常与休谟对照）的**偶因论**挑战：我们感官只看见火接触棉花时棉花变黑燃烧（“随之发生”，ʿindahu），却从未看见“由火引起”（bihi）；真正使棉花燃烧的是上帝在每一瞬间的直接造化，因而上帝完全可令火触棉花而不焚（从而为亚伯拉罕入火不伤等先知神迹留出空间）。阿威罗伊针锋相对地发动了认识论与本体论总反攻：第一，**否定必然因果即否定事物本质与定义**——每件事物之所以有其特定名称与实质形式，全凭其固有的特定行为与效能；若火不再具有灼烧本性、水不再解渴，那么世间一切皆可瞬间化为他物，词语与定义彻底失效；第二，**否定因果即毁灭全部人类知识与理性**——因为科学知识（ʿilm）的定义正是“通过原因认识事物”，取消原因就等于宣称理性本身无法认知任何真理，连神学家借宇宙秩序论证造物主智慧的根基也一并塌毁。",
+              "editorialPassage": true,
+              "reference": "https://www.muslimphilosophy.com/ir/tt/",
+              "readingNote": {
+                "title": "精读要点：火烧棉花之争——为何阿威罗伊说“取消原因就是取消理性本身”？",
+                "summary": "第十七论题不仅是一场神迹与自然律的宗教论辩，更是中世纪关于“事物有没有内在因果效能”还是“仅有恒常伴随”的巅峰认识论交锋。",
+                "location": "Discussion 17（Bouyges: 517–527；Van den Bergh Vol. 1: 316–323）",
+                "closeReading": "精读这段千古名辩需注意三处关键辨析：1）**对“习惯”（ʿāda）概念的犀利拆穿**：安萨里称自然规律不过是“上帝行事的习惯”或人类感官养成的习惯，阿威罗伊反诘——“习惯”本是带有被动性的有生命者反复习得的倾向，若归于永恒不变的上帝则亵渎神圣不变性，若归于无生命物体则根本就是“自然本性”（ṭabīʿa）的换汤不换药，若仅指人类主观心理则整个客观世界都成了幻象；2）**审慎对待神迹**：阿威罗伊并未粗暴否认先知神迹，而是指出真正伟大的神迹（如《古兰经》本身）属于启示与道德律法层面，无需用“把书变成马、令火不烧棉”的任意自然破坏来羞辱上帝赋予宇宙的恒常智慧；3）**区分第一因与次级因**：承认火灼棉花的次级因果效能丝毫不减损上帝主权，反倒彰显上帝所创自然秩序的精密与实在——这一“次级因果实在论”后来经托马斯·阿奎那《反异教大全》卷三第 69 章发扬光大，成为拉丁经院哲学的正统防线。",
+                "sources": [
+                  {
+                    "label": "SEP · Causation in Arabic and Islamic Thought §4",
+                    "url": "https://plato.stanford.edu/entries/arabic-islamic-causation/"
+                  },
+                  {
+                    "label": "SEP · Ibn Rushd's Natural Philosophy",
+                    "url": "https://plato.stanford.edu/entries/ibn-rushd-natural/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "averroes:work:de-anima-commentary",
           "title": "〈论灵魂〉大注疏",
           "aliases": [
-            "对《论灵魂》的大注疏"
+            "对《论灵魂》的大注疏",
+            "Commentarium Magnum in Aristotelis De Anima libros"
           ],
           "year": "约1186",
-          "maturity": "guided",
-          "description": "拉丁中世纪影响最深远的亚里士多德注疏之一，引发著名的“拉丁阿威罗伊主义”理智统一性大论战。",
-          "source": "https://revistas.ucm.es/index.php/ASHF/es/article/download/ASHF0505110065A/4708/5635",
+          "maturity": "deep",
+          "description": "阿威罗伊历时多年、三易其稿而成的灵魂与理智哲学巅峰注疏。阿拉伯原文已佚，凭借 13 世纪迈克尔·斯科特译出的拉丁文通行整个欧洲大学；其中卷三第 5 注与第 36 注系统确立“全人类共享唯一分离的质料理智”学说，成为引发巴黎大学 1270/1277 年谴责事件与托马斯·阿奎那专著反驳的震源。",
+          "attribution": "约 1186 年写成最终大注疏版本；阿拉伯语原稿已失，完整文本赖 13 世纪迈克尔·斯科特（Michael Scot）拉丁译本传世",
+          "edition": "拉丁文标准校本 F. Stuart Crawford（Mediaeval Academy of America 1953，卷三第 5 注 pp. 387–413、第 36 注 pp. 479–502）；权威英译 Richard C. Taylor（Yale UP 2009）",
+          "source": "https://yalebooks.yale.edu/book/9780300115871/long-commentary-on-the-de-anima-of-aristotle/",
           "catalog": "https://plato.stanford.edu/entries/ibn-rushd/",
-          "readingNote": null,
+          "additionalSources": [
+            {
+              "label": "UCM ASHF · Averroes's Long Commentary on De Anima 研究文献",
+              "url": "https://revistas.ucm.es/index.php/ASHF/es/article/download/ASHF0505110065A/4708/5635"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：阿威罗伊为何一步步走向“全人类只有一个质料理智”的惊世结论？",
+            "summary": "“单智论”（monopsychism）绝非阿威罗伊标新立异的狂想，而是他在简注、中注与大注三阶段反复权衡亚历山大与泰米斯提乌分歧后，对亚里士多德文本逻辑推演到极致的严密结果。",
+            "location": "Commentarium Magnum in De Anima, Book III, Comments 4–5, 18–20, 36（Crawford: 383–413, 437–454, 479–502；Taylor: 301–329, 349–363, 381–401）",
+            "closeReading": "理解这部巨著的钥匙在于把握阿威罗伊**早、中、晚三期理智论的演进**：1）早期《简注》（约 1158）追随安达卢斯前辈伊本·巴哲，把质料理智视为附着于人类想象力的某种可灭准备态（类似亚历山大）；2）中期《中注》（约 1174）转向强调理智的超越与非肉体性，但仍试图保留其与个体灵魂的结合；3）晚期《大注疏》（约 1186）彻底直面“普遍科学知识何以跨个体客观共享”与“质料必然个体化”的形而上学铁律——若质料理智落入每个肉体成为“此一特定存在物”（hoc aliquid），它就只能接收个别形式而失去接收一切普遍本质的能力！由此他毅然宣告质料理智与主动理智一样皆为全人类唯一的分离实体，同时以“双主体理论”和“理智结合（ittiṣāl）”艰难解释为何“正是我在思考”。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Rushd §2",
+                "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+              },
+              {
+                "label": "Yale UP · Long Commentary on the De Anima of Aristotle",
+                "url": "https://yalebooks.yale.edu/book/9780300115871/long-commentary-on-the-de-anima-of-aristotle/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "averroes:work:de-anima-commentary:sec:book3-comm5-material-intellect",
+              "kind": "chapter",
+              "name": "卷三第 5 注（上）·质料理智作为全人类唯一的永恒分离实体",
+              "title": "《〈论灵魂〉大注疏》卷三第 5 注（上）·质料理智作为全人类唯一的永恒分离实体",
+              "location": "Book III, Comment 5（注亚氏 De Anima III.4, 429a21–24；Crawford: 387–405；Taylor: 304–321）",
+              "text": "诠释亚里士多德《论灵魂》429a21–24 关于理智“除了是潜能之外别无本性，不与身体混合”的名句时，阿威罗伊提出了中世纪心理学最具爆炸性的命题：能接收一切普遍可理智形式的**质料理智**（intellectus materialis，即潜在理智）绝不是附着在肉体器官里的可毁灭能力，而是**永恒的、非肉体的、全人类在数量上唯一共享的分离实体**。他的核心论证直截了当：一切落入质料与肉体中的形式都会被质料**个体化**为具体的“此物”（hoc aliquid）；假若质料理智在张三与李四体内各有一份，那么张三脑中的“马”概念与李四脑中的“马”概念就会各自沦为私有的个别实体，既不再是真正普遍的科学本质，也无法解释师徒二人何以在教学中共享同一个普遍概念、甚至人类科学何以世代累积而不随个体死亡归零。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/ibn-rushd/",
+              "readingNote": {
+                "title": "精读要点：单智论背后的认识论硬核——“普遍知识客观性”与“个体灵魂不朽”的迎头相撞",
+                "summary": "阿威罗伊宁可承受神学风暴也要坚持质料理智的唯一性，是因为在他看来，只有剥离肉体个体化条件，才能保住普遍真理与跨主体科学交流的客观基础。",
+                "location": "Book III, Comm. 5（Crawford: 387–405；Taylor: 304–321；评亚历山大与泰米斯提乌）",
+                "closeReading": "细读卷三第 5 注前半部需把握三项关键细节：1）**对“第四类存在物”的本体论发明**：质料理智既非纯质料（否则无知觉能力），亦非具象形式（否则被既有性质遮蔽而无法通盘接收万象），而是居于理智阶梯最底层的纯粹接受性分离实体；2）**对前辈注疏家的综合扬弃**：阿威罗伊批评亚历山大把潜在理智降为肉体混合产生的可朽预备态（无法解释超越肉体的普遍抽象），又批评阿维森纳把个体理智灵魂看成脱离肉体仍无限增殖的复多非物质实体（违背亚氏“唯质料才导致同种个体复多”的个体化原则）；3）**13 世纪风暴**：巴黎艺学院大师布拉班特的西格尔等接受此说后，阿奎那在《论理智的统一性》中痛批该说把人降格为被外在理智借壳思考的墙面（“正如墙并不看见颜色，只是颜色所在的载体”），从而彻底拆毁个人道德责任与死后不朽。",
+                "sources": [
+                  {
+                    "label": "SEP · Ibn Rushd §2",
+                    "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+                  },
+                  {
+                    "label": "SEP · Arabic and Islamic Philosophy of Mind",
+                    "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "averroes:work:de-anima-commentary:sec:book3-comm5-individual-thinking",
+              "kind": "chapter",
+              "name": "卷三第 5 注（下）·“双主体”方案：共享理智如何实现个体思考",
+              "title": "《〈论灵魂〉大注疏》卷三第 5 注（下）·“双主体”方案：共享理智如何实现个体思考",
+              "location": "Book III, Comment 5（Crawford: 400–413；Taylor: 316–329）",
+              "text": "若全人类只有一个共用的质料理智，最致命的诘难立即扑面而来：为什么我说“**我**在思考”，而不是“那个共同理智在思考”？而且一旦张三学会了几何定理，为何远在天边的李四不会瞬间自动学会？为了回答这一难题，阿威罗伊在卷三第 5 注后半提出了极其精巧的**理论可理智物双主体说**（duo subiecta）：每一个现实被思考的普遍概念都同时依托两个主体——就其**存在与永恒真理性**而言，它依托于全人类唯一共享的质料理智；就其**被某一具体个人现实触发与领悟**而言，它则依托于张三或李四各自肉体内部由感觉与**思虑能力**（cogitativa）加工而成的**想象表象**（phantasmata / intentiones imaginatae）。正因每人脑中的想象表象各不相同，唯一分离理智通过与我此刻的想象表象发生即时**结合**（continuatio），才使普遍思维成为“我的”自主思考。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/ibn-rushd/",
+              "readingNote": {
+                "title": "精读要点：从“太阳照壁”到阿奎那“正是这个人在思考”的反击",
+                "summary": "双主体说是阿威罗伊为挽救个体认知主权所筑的最高防线，但它究竟成功连接了人与理智，还是反而暴露了外在拼接的裂缝？",
+                "location": "Book III, Comm. 5（Crawford: 400–413；Taylor: 316–329；并见 Comm. 20 论被动可朽理智）",
+                "closeReading": "精读此段须看清阿威罗伊的区分如何直接引出阿奎那的绝杀一击：1）阿威罗伊借视觉作类比——阳光照亮墙上的颜色并将颜色映入眼睛，在思维中，主动理智如同太阳，个人脑中的想象表象如同墙上的颜色，而全人类唯一的质料理智则如同接收颜色的眼睛；2）然而托马斯·阿奎那在《论理智的统一性》第 3 章敏锐抓住这个比喻的破绽反将一军：墙虽然承载了颜色，但**看见颜色的是眼睛而非墙**！同理，倘若个体仅仅提供想象表象而接收普遍概念的是外在的质料理智，那么个体人只是“被思考的对象仓库”而非“正在思考的主体”——这句“hic homo singularis intelligit”（正是这个具体的人在思考）成为经院心灵哲学史上最经典的论断之一；3）同时注意，阿威罗伊在此保留了属人个体可朽的**思虑能力**（vis cogitativa，又称被动理智），负责整理个别意象与实践判断，与永恒的分离理智分工协作。",
+                "sources": [
+                  {
+                    "label": "SEP · Ibn Rushd §2",
+                    "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+                  },
+                  {
+                    "label": "SEP · Thomas Aquinas",
+                    "url": "https://plato.stanford.edu/entries/aquinas/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "averroes:work:de-anima-commentary:sec:book3-comm36-agent-conjunction",
+              "kind": "chapter",
+              "name": "卷三第 36 注·主动理智光照、抽象与理智结合（ittiṣāl）",
+              "title": "《〈论灵魂〉大注疏》卷三第 36 注·主动理智光照、抽象与理智结合（ittiṣāl）",
+              "location": "Book III, Comment 36（注亚氏 De Anima III.7, 431b17–19；Crawford: 479–502；Taylor: 381–401）",
+              "text": "在全注疏最为深邃艰涩的卷三第 36 注中，阿威罗伊逐一检讨亚历山大、泰米斯提乌、法拉比与伊本·巴哲关于人类能否认识分离实体的百年公案，并勾勒出自己完整的**抽象与结合（ittiṣāl）理论**。他将**主动理智**（intellectus agens）同样确立为唯一永恒的分离实体，但彻底拒绝阿维森纳视之为向人脑灌输现成理念的“形式赠予者”：主动理智的作用恰如光线把潜在颜色变为现实可见之色，它照亮个体想象表象中的潜在共相，将其**抽象**转移为质料理智中的现实普遍知识。当哲人通过毕生钻研积累起日益完满的理论科学，主动理智不仅充当外在的动力因，更日益内化为人类心智的**形式因**——达到与分离主动理智的最高结合状态，这便是亚里士多德《尼各马可伦理学》卷十所盛赞的、人类今生所能臻至的终极理智幸福。",
+              "editorialPassage": true,
+              "reference": "https://yalebooks.yale.edu/book/9780300115871/long-commentary-on-the-de-anima-of-aristotle/",
+              "readingNote": {
+                "title": "精读要点：拒斥“天降理念”、坚持“经验抽象”——阿威罗伊与阿维森纳认识论的分水岭",
+                "summary": "尽管阿威罗伊把主动与质料两个理智都放到个体肉体之外，他在知识来源上却比阿维森纳更忠实于亚里士多德的经验抽象论。",
+                "location": "Book III, Comm. 36（Crawford: 479–502；Taylor: 381–401；并见 Comm. 18 论抽象与光照）",
+                "closeReading": "细读卷三第 36 注可厘清两大极易混淆的哲学史误解：1）**阿威罗伊 vs 阿维森纳的抽象观**：阿维森纳认为人类审视感性意象只是做“心理热身”，真正的可理智形式是由第十重天的主动理智从天上直接流溢进人心的；阿威罗伊坚决排斥这种带有柏拉图回忆论色彩的流溢认识论，坚持普遍概念是主动理智作用于感性表象后**真实抽象**出来的，没有感觉与想象便绝无人类理智认知；2）**晚年法拉比怀疑论的清算**：阿威罗伊在注 36 专门提及法拉比在已佚《〈尼各马可伦理学〉注疏》中竟视“与主动理智结合”为“老妇人童话”，并严正驳斥之——对阿威罗伊而言，如果人类理智不能经由科学研习在今生实现与主动理智的结合，那么自然界赋予人类求知潜能便沦为徒劳，这恰违背亚里士多德“自然不做徒劳之事”的第一原理。",
+                "sources": [
+                  {
+                    "label": "SEP · Ibn Rushd §2",
+                    "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+                  },
+                  {
+                    "label": "SEP · Arabic and Islamic Philosophy of Mind",
+                    "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "averroes:work:al-kashf",
+          "title": "教义证明方法揭秘",
+          "aliases": [
+            "Kitāb al-Kashf ʿan Manāhij al-Adilla",
+            "论宗教教义证明方法的揭秘"
+          ],
+          "year": "约1179–1180",
+          "maturity": "guided",
+          "description": "《决定性论文》的姊妹篇。阿威罗伊逐一检验艾什尔里派、穆尔太齐赖派、苏菲派与字面主义派关于上帝存在、独一性、属性、前定与正义的公共证明，痛斥凯拉姆神学家以晦涩失效的辩证推理误导民众，代之以忠实于《古兰经》字面而又暗合自然目的论的“眷顾论证”与“创造论证”。",
+          "attribution": "约 1179–1180 年紧接《决定性论文》写成，面向受过教育的穆斯林公共读者",
+          "edition": "阿拉伯文校本 M. J. Müller（1859）/ M. A. al-Jabri（1998）；英译 Ibrahim Najjar（Faith and Reason in Islam, Oneworld 2001）",
+          "catalog": "https://plato.stanford.edu/entries/ibn-rushd/",
+          "readingNote": {
+            "title": "导读提示：如何为普通信众建立既忠于经文又不违背理性的自然神学？",
+            "summary": "若说《决定性论文》确立了释经法理原则，《教义证明方法揭秘》便是阿威罗伊亲自示范“公共教义应如何正确讲授”的建设性样板。",
+            "location": "Kitāb al-Kashf, Chs. 1–5（上帝存在两路证明、属性、行动与前定问题）",
+            "closeReading": "书中阿威罗伊系统批判了凯拉姆神学用“原子与偶性暂时性”证明上帝存在的路线（认为既逻辑脆弱又超越民众理解力），代之以从《古兰经》提炼出的两条平易而坚实的目的论证明——**眷顾论证**（万物秩序合乎人类生存之需）与**创造论证**（无生命物不可能自发赋予生命与感知），由此为后世自然神学与宗教哲学提供了兼顾清晰性与哲学严谨性的典范。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Rushd §5",
+                "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+              }
+            ]
+          },
+          "sections": []
+        },
+        {
+          "id": "averroes:work:metaphysics-commentary",
+          "title": "〈形而上学〉大注疏",
+          "aliases": [
+            "Tafsīr mā baʿd al-ṭabīʿa",
+            "对《形而上学》的大注疏"
+          ],
+          "year": "约1190",
+          "maturity": "guided",
+          "description": "阿威罗伊晚年最重要的形而上学巨制，完整保存了阿拉伯原文并经迈克尔·斯科特译成拉丁文。全书以亚里士多德《形而上学》为核心，尤其在卷十二（Lambda）详尽阐释第一推动者作为纯粹现实的自我思想理智如何作为目的因与形式因统摄宇宙运动，同时系统清算阿维森纳的存在—本质区分与流溢论。",
+          "attribution": "晚年定稿（约 1190 年），阿拉伯语原稿与拉丁译本双轨传世",
+          "edition": "阿拉伯文权威校本 Maurice Bouyges（Beirut 1938–1952，三卷）；卷十二英译 Charles Genequand（Brill 1984）",
+          "catalog": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/",
+          "readingNote": {
+            "title": "导读提示：形而上学究竟以“存在之为存在”还是以“上帝”为学科主题？",
+            "summary": "卷十二（Lambda）与卷四（Gamma）的注疏深刻影响了邓斯·司各脱与阿奎那关于“自然哲学还是形而上学证明上帝存在”的百年论争。",
+            "location": "Tafsīr mā baʿd al-ṭabīʿa, Books Gamma, Zeta & Lambda（Bouyges Vol. 1–3）",
+            "closeReading": "不同于阿维森纳主张在形而上学内部凭“必然存在者/可能存在者”纯概念分析证明上帝存在，阿威罗伊在《〈形而上学〉大注疏》中坚持：唯有自然哲学通过永恒天体运动才能确证分离不动的推动者存在，形而上学则以此为既定前提进而探究其作为第一实体与纯粹理智的本质。这场“物理学进路 vs 本体论进路”的方法分歧直接塑造了 13–14 世纪拉丁经院哲学的形而上学版图。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Rushd §4",
+                "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+              },
+              {
+                "label": "SEP · Arabic and Islamic Metaphysics",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/"
+              }
+            ]
+          },
           "sections": []
         }
       ]
@@ -3344,65 +4660,462 @@ window.philosophyAtlasData = {
       "shortName": "伊本·西那",
       "latin": "Avicenna (Ibn Sina)",
       "aliases": [
-        "阿维森纳"
+        "阿维森纳",
+        "首席大师"
       ],
       "born": 975,
       "died": 1037,
       "dates": "约975–1037",
       "era": "medieval",
       "domain": "metaphysics",
-      "maturity": "catalog",
-      "summary": "中世纪最具原创力的体系哲学家与医学家。伊本·西那提出“本质与存在之分”与“必然存在者”证明，并以著名的“悬空之人”思想实验论证灵魂的自我意识独立于肉身感觉，同时深刻塑造了伊斯兰与拉丁经院形而上学。",
+      "maturity": "deep",
+      "summary": "古典伊斯兰哲学集大成者与享誉欧亚的医学大师（尊称“首席大师” al-Shaykh al-Raʾīs）。伊本·西那彻底重塑了亚里士多德第一哲学：确立“本质与存在之分”及“自身必然存在者”与“自身可能存在者”的模态二分，以“马性只是马性”奠定中世纪共相论战的三重存在框架，并借“悬空之人”思想实验在笛卡尔之前六百年论证灵魂对自我存在的无中介觉知；其思想横跨伊斯兰与拉丁经院双世界，同时激发了阿奎那、司各脱与安萨里的深层回响与激烈交锋。",
+      "scopeNote": "伊本·西那生于中亚布哈拉近郊阿夫沙纳（现代学界据其自传与弟子朱兹贾尼续传考订其生年约在 970–980 年间，历来多记 980 或约 975 年），十八岁便因治愈萨曼王朝苏丹而获准出入皇家图书馆，毕生在波斯诸宫廷担任医师与宰相，于颠沛流离与戎马行旅间著述逾百种。其著作体系以三大哲学总集为脊梁：鸿篇百科全书《治疗论》（al-Shifāʾ）、精简手边本《拯救论》（al-Najāt）与晚年格言体巅峰《指示与提醒》（al-Ishārāt wa-l-Tanbīhāt），外加统治欧亚医学界数百年的《医典》（al-Qānūn fī al-Ṭibb）。",
       "source": "https://plato.stanford.edu/entries/ibn-sina/",
+      "additionalSources": [
+        {
+          "label": "SEP · Ibn Sina's Metaphysics",
+          "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+        },
+        {
+          "label": "SEP · Ibn Sina's Logic",
+          "url": "https://plato.stanford.edu/entries/ibn-sina-logic/"
+        },
+        {
+          "label": "SEP · Ibn Sina's Natural Philosophy",
+          "url": "https://plato.stanford.edu/entries/ibn-sina-natural/"
+        },
+        {
+          "label": "IEP · Avicenna (Ibn Sina)",
+          "url": "https://iep.utm.edu/avicenna-ibn-sina/"
+        }
+      ],
+      "corpus": {
+        "note": "《治疗论》阿拉伯文标准校勘本由开罗委员会自 1952 年起出齐；其《形而上学卷》（Ilāhiyyāt）通行 Michael E. Marmura 阿英对照本《The Metaphysics of The Healing》（BYU Press 2005），《灵魂论卷》（Kitāb al-Nafs）通行 Fazlur Rahman 校勘本（Oxford UP 1959）及 12 世纪托莱多拉丁译本《Liber de anima》（Simone Van Riet 校勘，1968–1972）。《指示与提醒》通行 Sulaymān Dunyā 附纳西尔丁·图西注疏校勘本及 Shams C. Inati 三卷英译本（Columbia UP 等）。《拯救论》心理学卷通行 Rahman 英译；中文学术研究与节译可参王俊荣、陈中耀、吴天岳等学者的专题著述。",
+        "references": [
+          {
+            "label": "SEP · Ibn Sina (Avicenna) 主条目",
+            "url": "https://plato.stanford.edu/entries/ibn-sina/"
+          },
+          {
+            "label": "Ibn Sina (Avicenna): Website (MuslimPhilosophy.com)",
+            "url": "https://www.muslimphilosophy.com/sina/"
+          },
+          {
+            "label": "SEP · Influence of Arabic and Islamic Philosophy on the Latin West",
+            "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/"
+          },
+          {
+            "label": "SEP · Arabic and Islamic Metaphysics",
+            "url": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/"
+          }
+        ]
+      },
       "keywords": [
-        "本质与存在",
-        "必然存在者",
-        "悬空之人"
+        "本质与存在之分",
+        "自身必然存在者",
+        "马性只是马性",
+        "悬空之人",
+        "本体因果与流溢",
+        "真实者证明",
+        "理性神秘主义"
+      ],
+      "featuredWorkTitles": [
+        "治疗论",
+        "指示与提醒",
+        "拯救论",
+        "医典"
       ],
       "themes": [
         {
           "id": "avicenna:theme:essence-existence",
           "title": "本质与存在之分及必然存在者",
-          "guide": "除上帝外，一切受造物的“是什么”（本质）都不包含“实际存在”；唯有自身即必然存在者（Wajib al-Wujud）赋予一切偶然存在者以实在。",
+          "guide": "将“存在者”“物”“必然”确立为无需定义而直接铭刻于灵魂的原初概念，进而划出中世纪形而上学最具创造力的模态二分：除上帝外，一切事物的“本质”（māhiyya）皆不包含其现实“存在”（wujūd），仅是“自身可能的存在者”；唯独“自身必然存在者”（Wājib al-Wujūd）本质即存在，是一切可能物现实化的终极根源。",
           "workIds": [
             "avicenna:work:healing",
-            "avicenna:work:remarks"
+            "avicenna:work:remarks",
+            "avicenna:work:salvation"
+          ]
+        },
+        {
+          "id": "avicenna:theme:common-nature-causation",
+          "title": "共同本性、本体因果与宇宙流溢",
+          "guide": "以著名格言“马性自身只是马性”界定本质对普遍性与个别性的“无差异性”，奠定拉丁经院共相论战（阿奎那与司各脱）的共同起点；同时将亚里士多德动力因升格为持续维系受造物存在的形而上学“本体因”，借助必然三元流溢与第十理智“形式赋予者”构建严密有序的宇宙架构。",
+          "workIds": [
+            "avicenna:work:healing",
+            "avicenna:work:remarks",
+            "avicenna:work:canon-of-medicine"
           ]
         },
         {
           "id": "avicenna:theme:flying-man",
-          "title": "悬空之人与灵魂独立自知",
-          "guide": "设想一位被瞬间创生、悬于虚空且隔绝一切感官接触的人：他虽不知肢体存在，却仍直接确证“自我存在”——比笛卡尔早六百年预告心身二元论。",
+          "title": "悬空之人、灵魂实体性与内感官心理学",
+          "guide": "以震撼思想史的“悬空之人”思想实验证明：即便被彻底剥离一切感官接触与肢体感知，人依然能直接确证“自我”之存在，从而揭示理性灵魂是非物质的独立实体；同时建构精密的五内感官体系（尤以把握非感性意图的“估量力”wahm 与理智直觉 ḥads 著称），说明人类认识与先知启示的内在机制。",
           "workIds": [
             "avicenna:work:healing",
-            "avicenna:work:remarks"
+            "avicenna:work:remarks",
+            "avicenna:work:salvation"
+          ]
+        },
+        {
+          "id": "avicenna:theme:truthful-mysticism",
+          "title": "真实者证明与理性神秘主义",
+          "guide": "在晚年精粹《指示与提醒》中彻底脱离物理运动前提，从纯粹存在分析推演出著名的“真实者证明”（Burhān al-Ṣiddīqīn）；并在全书后三篇融通严密逻辑与灵性修持，把“知者”（ʿārif）借持续理智沉思摆脱肉身羁绊、直观必然存在者之美的精神阶梯纳入纯粹哲学视野。",
+          "workIds": [
+            "avicenna:work:remarks",
+            "avicenna:work:salvation"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "avicenna:theme:essence-existence",
+          "to": "avicenna:theme:common-nature-causation",
+          "label": "本体展开",
+          "note": "既然“本质”与“存在”在受造物中相分离，便须追问本质自身究竟处于何种状态（由此导出“马性只是马性”），以及自身可能者何以在当下每一刻都须由永恒“本体因”与必然流溢托举其存在。"
+        },
+        {
+          "from": "avicenna:theme:essence-existence",
+          "to": "avicenna:theme:truthful-mysticism",
+          "label": "证明提纯",
+          "note": "《治疗论》以原初概念和模态二分确立必然存在者，《指示与提醒》进一步滤去自然学辅线，将其浓缩为直指纯粹存在本体的“真实者证明”。"
+        },
+        {
+          "from": "avicenna:theme:common-nature-causation",
+          "to": "avicenna:theme:flying-man",
+          "label": "主动理智与灵魂",
+          "note": "宇宙流溢末端的主动理智（形式赋予者）既是月下界质料形式的泉源，也是人类非物质理性灵魂获取普遍真理的接口；“悬空之人”则从内在第一人称觉知反向确证灵魂的独立非物质性。"
+        },
+        {
+          "from": "avicenna:theme:flying-man",
+          "to": "avicenna:theme:truthful-mysticism",
+          "label": "知者升华",
+          "note": "既然灵魂是能借直觉捷径（ḥads）接通主动理智的非物质实体，其最高完满便在《指示与提醒》后三篇升华为“知者”超越感官欲求、直契必然存在者的理智喜悦与灵性直观。"
+        }
+      ],
       "works": [
         {
           "id": "avicenna:work:healing",
           "title": "治疗论",
           "aliases": [
             "医治论",
-            "Kitab al-Shifa"
+            "Kitab al-Shifa",
+            "治疗书"
           ],
           "year": "约1020–1027",
-          "maturity": "guided",
-          "description": "卷帙浩繁的哲学百科全书，涵盖逻辑、自然学、心理学（含“悬空之人”论证）与形而上学（本质与存在论）。",
-          "catalog": "https://plato.stanford.edu/entries/ibn-sina/",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "伊本·西那卷帙浩繁的哲学与科学百科全书（旨在“治疗”灵魂的无知），纵贯逻辑、自然学（含著名的《灵魂论》）、数学与形而上学四部二十二卷。全书并非逐字抄注亚里士多德，而是以恢弘原创力重建整座古典哲学大厦：本质与存在之分、必然存在者、共同本性无差异论、本体因果流溢与“悬空之人”思想实验皆在此臻于宏阔定型，并通过拉丁译本塑造了整个十三世纪欧洲经院哲学。",
+          "edition": "四部二十二卷（开罗校勘本）；形而上学卷（Ilāhiyyāt）通行 Michael E. Marmura 阿英对照本《The Metaphysics of The Healing》（BYU Press 2005）；灵魂论卷（Kitāb al-Nafs）通行 Fazlur Rahman 校勘本（Oxford UP 1959）",
+          "source": "https://www.muslimphilosophy.com/sina/",
+          "catalog": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/",
+          "additionalSources": [
+            {
+              "label": "SEP · Ibn Sina's Metaphysics",
+              "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+            },
+            {
+              "label": "SEP · Arabic and Islamic Psychology and Philosophy of Mind",
+              "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：中世纪伊斯兰与拉丁经院哲学的共同“母本”——如何抓住《治疗论》的两大核心卷？",
+            "summary": "虽然《治疗论》包罗二十二卷，但改写西方与伊斯兰思想史进程的两大高地无比清晰：自然学第六部《灵魂论》与压轴的《形而上学》十卷。",
+            "location": "Kitāb al-Shifāʾ: al-Ilāhiyyāt (Books I–X, Marmura 2005) & Kitāb al-Nafs (Books I–V, Rahman 1959)",
+            "closeReading": "进入《治疗论》时须把握伊本·西那对亚里士多德体系的三处革命性改写：1）**重定形而上学对象（Ilāhiyyāt I.1–2）**：依循法拉比启示，伊本·西那明确宣布“上帝的存在”并非形而上学的前提（任何科学不能预设自身对象的存在），而是形而上学待证明的最高**追求目标（maṭlūb）**，形而上学真正的主题是普遍的**“存在之为存在”**；2）**从“运动物理学”转向“存在形而上学”**：亚里士多德从物理运动推证第一推动者，伊本·西那则凭“本质/存在”与“必然/可能”的模态分析在纯粹形而上学内证明赋予万物存在的第一因，并由此重塑了动力因与宇宙流溢；3）**灵魂独立实体化（Kitāb al-Nafs）**：表面保留亚里士多德“灵魂是身体之第一完满”的形式定义，实则借“悬空之人”将理性灵魂确立为可以脱离身体独立永存的非物质实体，既成就其深邃心理学，也埋下了安萨里在《矛盾》第 18–20 题反攻的伏笔。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Sina's Metaphysics §1–3",
+                "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+              },
+              {
+                "label": "SEP · Ibn Sina §2–4",
+                "url": "https://plato.stanford.edu/entries/ibn-sina/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "avicenna:work:healing:sec:ilahiyyat-essence-necessary",
+              "kind": "chapter",
+              "name": "形而上学卷一第 5–6 章·原初概念、本质与存在及必然存在者",
+              "title": "《治疗论·形而上学》卷一第 5–6 章·原初概念、本质与存在及必然存在者",
+              "location": "Ilāhiyyāt I.5–6（Marmura 2005:22–34；原初概念 I.5；必然与可能二分 I.6）",
+              "text": "在卷一第 5 章，伊本·西那提出著名的**原初概念学说**：正如命题证明必须止步于不证自明的第一原理，概念定义也必须止步于无需更先在概念便可直接铭刻于灵魂的**原初概念**——**“存在者”（mawjūd）、“物”（shayʾ）与“必然”（ḍarūrī）**。其中“物”指向事物的“所是”或**本质**（māhiyya / ḥaqīqa），而“存在者”指向其现实**存在**（wujūd）：我可以完整理解“三角形”或“凤凰”的本质，却完全不知道它此刻是否存在于外部世界。据此，第 6 章划出撼动千年的模态二分：凡存在者要么是**自身必然存在者**（Wājib al-Wujūd bi-dhātihi，假设其不存在即导致逻辑矛盾），要么是**自身可能存在者**（Mumkin al-Wujūd bi-dhātihi，其本质对存在与不存在保持中性）。任何“自身可能者”只要现实存在，就必然是“借他因成为必然”（wājib bi-ghayrihi），唯有本质即存在、无任何外因的**自身必然存在者**才能为整个可能界奠基。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/",
+              "readingNote": {
+                "title": "精读要点：“存在者”与“物”的区分如何引爆了贯穿阿奎那、司各脱与迈蒙尼德的本体论革命？",
+                "summary": "亚里士多德从未把受造物的“本质”与“存在”当作两个需要外因黏合的维度；伊本·西那凭“自身可能／借他必然”的模态棱镜，首次让“万物为何存在而非一无所有”成为核心形而上学问题。",
+                "location": "Ilāhiyyāt I.5（Marmura 2005:22–29）；I.6（Marmura 2005:29–34）",
+                "closeReading": "精读卷一第 5–6 章须厘清两处学界高度强调的细微之处：1）**不要把伊本·西那简单读成“存在只是贴在本质外壳上的偶性”**：后来阿威罗伊与部分托马斯派曾批评伊本·西那把存在当成类似“白色”那样的普通偶性；其实伊本·西那在 I.5 与 V.1 中强调的是，存在虽**外在于本质定义本身**（拉丁译为 accidens 实指“逻辑上外附于定义者”而非九范畴里的物理偶性），但它绝不是先有一个悬空本质再贴上存在，而是任何受造物的现实存在都必须由外在本体因持续赐予；2）**“自身可能，借他必然”的微妙后果**：既然任何现实发生之事都必有其充分原因使它从可能转为必然，这意味着在伊本·西那的宇宙里，一切既成现实相对于其完整原因链都是**必然的**（包括宇宙从上帝必然流溢）——这既启发了斯宾诺莎式的必然论，也成为安萨里与司各脱坚决捍卫“神圣自由意志与偶然性”的头号靶标。",
+                "sources": [
+                  {
+                    "label": "SEP · Ibn Sina's Metaphysics §2–3",
+                    "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+                  },
+                  {
+                    "label": "SEP · Arabic and Islamic Metaphysics §3",
+                    "url": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "avicenna:work:healing:sec:ilahiyyat-common-nature",
+              "kind": "chapter",
+              "name": "形而上学卷五第 1–2 章·“马性只是马性”与共相的三重存在",
+              "title": "《治疗论·形而上学》卷五第 1–2 章·“马性只是马性”与共相的三重存在",
+              "location": "Ilāhiyyāt V.1–2（Marmura 2005:148–161；“马性只是马性” V.1 §§4–10）",
+              "text": "如何既避免柏拉图把“马的理念”悬置在天上的极端实在论，又避免把共相贬低为空洞声音的唯名论？伊本·西那在卷五第 1 章写下传诵整个中世纪的名言：**“马性自身只是马性”（equinitas est tantum equinitas）**。他精妙论证：仅就本质自身考察，“马性”既不是一也不是多、既不普遍也不个别、既不在心外个体中也不在人类理智中——如果“普遍性”属于马性的定义本身，那世上就绝不可能存在一匹个别的马；反之，如果“个别性”属于马性的定义，那世上就只能有一匹马！因此，本质存在三种考察方式：作为**自在纯粹本质**（对一多完全无差异）、作为**结合于质料与偶性的具体个别物**（心外实存），以及作为**被理智抽象出来可谓述众多个体的共相**（仅存于灵魂之中）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/",
+              "readingNote": {
+                "title": "精读要点：一句话奠定拉丁经院百年共相论战——从阿奎那《论存在者与本质》到司各脱的“共同本性”",
+                "summary": "“马性只是马性”把“本质自身的内容”同“本质的存在方式（普遍或个别）”一刀切开，成为十三世纪整个拉丁大学处理共相问题的标准母式。",
+                "location": "Ilāhiyyāt V.1（Marmura 2005:148–157）；V.2（Marmura 2005:157–161）",
+                "closeReading": "细读卷五第 1–2 章可清楚看到阿奎那与邓斯·司各脱如何沿着同一句伊本·西那名言走向分岔：1）**三重考察与严防实体化**：伊本·西那明确提醒，所谓“自在纯粹本质”绝不是悬浮在柏拉图理念界里的第三种神秘物体；现实中马性要么作为具体这匹马存在于外部，要么作为普遍概念存在于理智，但就逻辑与本体定义而言，其内涵本身独立于这两种存在附加条件；2）**阿奎那 vs 司各脱的继承分歧**：阿奎那在《论存在者与本质》第 3 章直接援引这一段落，坚持共同本质自身没有任何实在的“统一性”，统一性只在成为个体（数的一）或进入心智（共相的一）时才获得；而司各脱在《牛津评注》II d.3 p.1 q.1 则同样高举“马性只是马性”，却推进了一步——断言共同本性在物中先于心智便拥有“小于数的实在统一性”，由此引出了著名的“此性”个体化学说。",
+                "sources": [
+                  {
+                    "label": "SEP · Ibn Sina's Metaphysics §4",
+                    "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+                  },
+                  {
+                    "label": "SEP · The Medieval Problem of Universals §5–7",
+                    "url": "https://plato.stanford.edu/entries/universals-medieval/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "avicenna:work:healing:sec:ilahiyyat-first-cause-emanation",
+              "kind": "chapter",
+              "name": "形而上学卷八至卷九·第一因单纯性、本体因果与宇宙流溢",
+              "title": "《治疗论·形而上学》卷八至卷九·第一因单纯性、本体因果与宇宙流溢",
+              "location": "Ilāhiyyāt VIII.1–7 & IX.1–4（Marmura 2005:257–334；本质即存在 VIII.4；知识普遍方式 VIII.6；三元流溢 IX.4）",
+              "text": "卷八与卷九将全书推向神学与宇宙论顶峰。伊本·西那在卷八第 1–3 章证明本质因果链不可能无限倒退（强调真正的形而上学**本体动力因**不是造完房子即可离去的工匠，而是每一瞬间与结果**同时并存、持续维系其存在**的赋予者），随即于第 4–7 章确立自身必然存在者的绝对特性：它无本质与存在之分（其“所是”就是纯存在本身）、无属种无定义、绝对唯一且是纯善与纯理智。为维持神圣绝对单纯与不变性，卷八第 6 章提出引发轩然大波的命题——上帝**“以普遍方式知晓个别事物”**（从一切原因的永恒秩序中通晓日食等事件，而非随时间流转感知“此刻正在日食”）。卷九第 1–4 章则确立“自一仅生一”的永恒**三元流溢**法则：第一因思己生第一理智，第一理智凭三重沉思（思第一因、思自身借因必然、思自身本质可能）依次生出次级理智、天球灵魂与天球形体，直抵赋予月下界一切形式的第十理智——**形式赋予者**（Wāhib al-Ṣuwar）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/",
+              "readingNote": {
+                "title": "精读要点：为什么卷八与卷九成了安萨里《哲学家的矛盾》集中火力轰炸的三大核心靶场？",
+                "summary": "伊本·西那以极致严密的逻辑推导出了一个无懈可击的必然流溢宇宙，却也在“世界永恒”“上帝不知时间性个别”“自然必然因果”三点上与一神论自由创世观迎面相撞。",
+                "location": "Ilāhiyyāt VI.1–2（本体因与结果共存）；VIII.4–6（神圣单纯与知识）；IX.1, IX.4（世界永恒与三元流溢）",
+                "closeReading": "精读卷八至卷九务必把握两处里程碑式的哲学推进与一处致命神学张力：1）**“本体因”革新亚里士多德因果论（VI.1–2）**：自然学家眼中的动力因（如父亲生子）仅引发运动变化，父亡子仍存；但形而上学家考察的**真动力因**（本体因）持续赐予并维系受造物的存在，因果必然严格**同时并存**——正因为第一因永恒完满、无任何新起条件等待满足，宇宙作为其必然结果也便**永恒无时间开端**（非“时间上先无后有”，而是“本体上永远依赖上帝的永恒创造” ibdāʿ）；2）**为何安萨里怒斥其为异端？**在安萨里看来，永恒流溢剥夺了真主自由选择“何时创世”的主权意志，而“仅以普遍方式知晓个别”等于让真主不知晓某个信徒此刻的祈祷与悔改，于是《治疗论》卷八、卷九直接引爆了伊斯兰哲学史上最壮阔的《矛盾》与《矛盾的矛盾》三方百年大战。",
+                "sources": [
+                  {
+                    "label": "SEP · Ibn Sina's Metaphysics §3 & §5",
+                    "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+                  },
+                  {
+                    "label": "SEP · Causation in Arabic and Islamic Thought",
+                    "url": "https://plato.stanford.edu/entries/arabic-islamic-causation/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "avicenna:work:healing:sec:nafs-flying-man",
+              "kind": "chapter",
+              "name": "灵魂论卷一第 1 章与卷五第 7 章·“悬空之人”思想实验与灵魂非物质性",
+              "title": "《治疗论·灵魂论》卷一第 1 章与卷五第 7 章·“悬空之人”思想实验与灵魂非物质性",
+              "location": "Kitāb al-Nafs I.1 & V.7（Rahman 1959:15–16, 255–257；拉丁译本 Liber de anima I.1, V.7）",
+              "text": "为了向读者直指灵魂的本质独立于肉身，伊本·西那在《灵魂论》卷一第 1 章构想了哲学史上最负盛名的思想实验之一——**“悬空之人”**（al-insān al-ṭāʾir）：设想一个人瞬间以健全理智被造出，蒙蔽双眼、悬停于清澈虚空之中，四肢彼此分开互不碰触，连空气流动亦无从感知，彻底断绝一切外在感官与身体部位的觉察。试问，此人还会怀疑自己存在吗？伊本·西那断言：他绝不会怀疑**“自我（dhāt）之存在”**，却不会肯定自己拥有任何四肢、内脏、心脏或大脑——甚至在此时他若试图想象一只手，也不会把它想象成构成自己本质的部分。既然被肯定的“自我”与被怀疑、被排除的“身体一切部位”在认识上截然分离，就显明人的理性灵魂（自我）本质上是非物质的独立实体，而非肉体的质料组合。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/arabic-islamic-mind/",
+              "readingNote": {
+                "title": "精读要点：比笛卡尔“我思故我在”早六百年的思想实验——“悬空之人”究竟在证明什么？",
+                "summary": "切勿把“悬空之人”草率当成反怀疑论的认识论基础；在伊本·西那原著里，它首先是一枚“提醒／指示”（tanbīh），旨在唤醒读者直觉灵魂对自身存在的原初无中介自知。",
+                "location": "Kitāb al-Nafs I.1（引入灵魂实质）；V.7（重申灵魂统一与独立）；参《指示与提醒》Namat III Ch. 1",
+                "closeReading": "将“悬空之人”与笛卡尔《第二沉思》严谨对读，能辨出三层迷人异同：1）**论证定位不同**：笛卡尔借普遍怀疑与恶魔假说把“我思故我在”打造成重建整个科学知识大厦的阿基米德支点；伊本·西那并未怀疑外部世界存在，他特意称“悬空之人”为一则面向敏锐读者的**“提醒”（tanbīh）**，意在让人摆脱“灵魂不过是某种精细气体或肉体机能”的俗见，直接体认人类拥有一种**永恒持续、无须经由感官或表象中介的原始自我觉知**（shuʿūr bi-l-dhāt）；2）**严格的灵魂非物质证明在卷五第 2–4 章**：悬空之人唤醒直觉后，伊本·西那在卷五另行给出严格三段论证明——理性灵魂能够承载不可分割的普遍理智概念（若其居于可分割的物质器官如大脑，则单一概念也将被物理切割），故理性灵魂必非物质且不随肉体腐朽；3）**历史传播考证**：《灵魂论》拉丁译本虽在 12 世纪传入欧洲并影响奥弗涅的威廉等人，但目前尚无直接证据证明笛卡尔亲自读过该文本，故两家宜作结构性“对读”而非硬凑直接师承。",
+                "sources": [
+                  {
+                    "label": "SEP · Ibn Sina §3",
+                    "url": "https://plato.stanford.edu/entries/ibn-sina/"
+                  },
+                  {
+                    "label": "SEP · Arabic and Islamic Psychology and Philosophy of Mind §3",
+                    "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+                  },
+                  {
+                    "label": "IEP · Avicenna (Ibn Sina) §4",
+                    "url": "https://iep.utm.edu/avicenna-ibn-sina/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "avicenna:work:remarks",
           "title": "指示与提醒",
-          "aliases": [],
-          "year": "约1030",
+          "aliases": [
+            "Al-Isharat wa-l-Tanbihat",
+            "指点与提醒",
+            "提示与警戒"
+          ],
+          "year": "约1030–1034",
+          "maturity": "deep",
+          "description": "伊本·西那晚年最凝练、最具独创格调的哲学总成，摒弃了百科全书式的平铺直叙，改以充满启迪张力的格言体“指示”（ishāra）与“提醒”（tanbīh）引领读者自主推演。全书涵盖逻辑十通则与自然—形而上学十篇（Namat），不仅在第 4 篇铸就流传千古的“真实者证明”，更在最后三篇（第 8–10 篇）破天荒地将“知者（ʿārif）”的灵性修持与苏菲体验纳入理性哲学体系，成为后世东方伊斯兰照明派与萨德拉哲学注释不绝的经典母本。",
+          "edition": "逻辑 10 通则 + 哲学 10 篇（Namats I–X）；Sulaymān Dunyā 附纳西尔丁·图西注疏校勘本（开罗 1957–1960）；英译 Shams C. Inati 三卷本（Logic 1984; Ibn Sina and Mysticism 1996; Physics and Metaphysics 2014, Columbia UP）",
+          "source": "https://plato.stanford.edu/entries/ibn-sina/",
+          "catalog": "https://iep.utm.edu/avicenna-ibn-sina/",
+          "readingNote": {
+            "title": "全书导读：格言体背后的哲学深意——晚期伊本·西那究竟是背离了理性主义，还是把神秘主义“理性化”了？",
+            "summary": "《指示与提醒》的写作方式本身就是一种哲学筛选：作者故意只给出关键路标（指示）与破迷警语（提醒），把中间推演留给具备直觉悟性（ḥads）的读者自行打通。",
+            "location": "Al-Ishārāt wa-l-Tanbīhāt, Part II: Namats I–X（尤见 Namats III, IV & VIII–X）",
+            "closeReading": "全书哲学部分十篇布局严谨：第 1–3 篇论物理物体、天球方向与灵魂心理学（第 3 篇开篇即重提更精炼的“悬空之人”）；第 4–7 篇论形而上学核心——存在与原因（第 4 篇“真实者证明”）、创造永恒性（第 5 篇）、目的与神圣眷顾（第 6 篇）及灵魂抽象与复生（第 7 篇）；第 8–10 篇则罕见地转向“喜悦与幸福”“知者的阶梯（Maqāmāt al-ʿārifīn）”与“神迹之秘”。学界百年来争论晚期伊本·西那是否转向非理性“东方神秘主义”（如亨利·科尔宾所主张）；而迪米特里·古塔斯（Dimitri Gutas）等学者结合文本精读指出，第 8–10 篇从未抛弃亚里士多德三段论与主动理智心理学——相反，伊本·西那正是用自己成熟的**直觉（ḥads）与理智接合理论**，为苏菲苦修、灵性狂喜与先知奇迹提供了一套彻底**自然化、理性化**的哲学解释。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Sina §1 & §5",
+                "url": "https://plato.stanford.edu/entries/ibn-sina/"
+              },
+              {
+                "label": "IEP · Avicenna (Ibn Sina)",
+                "url": "https://iep.utm.edu/avicenna-ibn-sina/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "avicenna:work:remarks:sec:namat3-self-awareness",
+              "kind": "chapter",
+              "name": "第 3 篇·重述“悬空之人”、灵魂自知与理智直觉（ḥads）",
+              "title": "《指示与提醒》第 3 篇·重述“悬空之人”、灵魂自知与理智直觉（ḥads）",
+              "location": "Namat III（论陆地与天界灵魂），Chs. 1–12（Inati 2014:94–112）",
+              "text": "第 3 篇开篇以极为冷峻精悍的笔触重申“悬空之人”提醒：即使你在酣睡、酒醉或隔绝一切外界感官的绝境中，你的自我（dhāt）也从未有一瞬停止觉知自身；因此感知“我”的绝不是任何外感官或内感官器官，而是灵魂本身对自身的直接呈现。随后，伊本·西那在本篇集中阐发他整个认识论的王牌机制——**理智直觉**（ḥads）：所谓人类思考的推进，本质上是在三段论中寻觅联结大词与小词的**中项**（al-ḥadd al-awsaṭ）。普通人须苦苦思索检索记忆方能借主动理智悟出中项，但天资卓绝者凭借极度敏锐的直觉力（ḥads），几乎无须外师教导便能在电光石火间自发接通主动理智、洞穿全部中项链条——而达到此种“神圣理智”（al-ʿaql al-qudsī）最高极限之人，正是接受启示的先知。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/ibn-sina/",
+              "readingNote": {
+                "title": "精读要点：以“瞬间击中三段论中项（ḥads）”打通科学天才与先知启示",
+                "summary": "伊本·西那把法拉比侧重“想象力”的先知论进一步推向纯粹理智维度：先知首先是具备最高级“神圣直觉”的理智天才，在刹那间洞察所有证明的逻辑结构。",
+                "location": "Namat III, Ch. 1（重述悬空之人）；Chs. 9–12（五级理智与神圣直觉 ḥads）",
+                "closeReading": "精读第 3 篇应注意两处思想史上的重大推进：1）**与法拉比先知论的对照**：法拉比强调先知之所以能向民众传达启示，依赖主动理智向**想象力**溢流；伊本·西那虽也保留想象力象征机制，却在《治疗论》与《指示与提醒》第 3 篇突出**理论理智的最高直觉捷径（ḥads）**——牛顿或爱因斯坦式的科学灵光与先知的启示领悟处于同一人类理智潜能的光谱之上，只是先知凭“神圣理智”在顷刻间贯通从第一因到万物的全部中项，无须经由缓慢的书本学习；2）**“光之经文”（《古兰经》24:35）的哲学释义**：第 3 篇末，伊本·西那罕见地以壁龛、玻璃、明灯、橄榄油与火光逐一对应人类潜能理智、习得理智、神圣直觉与宇宙主动理智，成为伊斯兰经典释经哲学化的典范（后来安萨里在《光龛》中直接效法此喻）。",
+                "sources": [
+                  {
+                    "label": "SEP · Ibn Sina §3",
+                    "url": "https://plato.stanford.edu/entries/ibn-sina/"
+                  },
+                  {
+                    "label": "SEP · Arabic and Islamic Psychology and Philosophy of Mind §3",
+                    "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "avicenna:work:remarks:sec:namat4-truthful-proof",
+              "kind": "chapter",
+              "name": "第 4 篇·“真实者证明”：从纯粹存在推导必然存在者",
+              "title": "《指示与提醒》第 4 篇·“真实者证明”：从纯粹存在推导必然存在者",
+              "location": "Namat IV（论存在及其原因），Chs. 9–29（Inati 2014:123–132；命名“真实者”见 Ch. 29）",
+              "text": "第 4 篇凝铸了伊斯兰哲学史上声望最隆的上帝存在论证——**“真实者证明”**（Burhān al-Ṣiddīqīn）。伊本·西那刻意摒弃从物理运动（亚里士多德）或世界时间受造（凯拉姆神学）出发的间接路径，直言最高贵的证明只须凝视**“存在本身”**：无须借助任何经验细节，只要承认“有物存在”（哪怕只是你此刻的自我觉知），该存在者便必归属“自身必然”或“自身可能”两者之一。若它自身必然，则证明已然完成；若它自身可能，则将其连同引起它的全部可能存在者汇为一个**总集合**（jumla）。这个由全部可能存在者构成的整体本身依然是“自身可能者”（因其依赖其诸可能部分），故它绝不能由自身或集合内部的任何可能成员赋予存在——其外部必定存在一个绝非可能、唯凭自身必然实存的**自身必然存在者**！结尾第 29 章盛赞：这正是《古兰经》所言只凭“真理本身”见证真理的“真实者”（ṣiddīqūn）之路。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/",
+              "readingNote": {
+                "title": "精读要点：“真实者证明”究竟是本体论证明还是宇宙论证明？——一场跨越千年的逻辑辨析",
+                "summary": "它既不靠观察天体运动或时间开端，也不像安瑟伦仅凭“上帝定义”变出存在，而是以极简的“存在本身 + 可能总体必有外因”架构了介于两者之间的模态形而上学证明。",
+                "location": "Namat IV, Chs. 9–15（核心推演）；Chs. 16–28（唯一性与单纯性）；Ch. 29（真实者之名）",
+                "closeReading": "细读第 4 篇的证明链条须特别注意两项逻辑关键：1）**对“组合谬误”的预先拆招**：近代休谟与罗素曾质问宇宙论证明——“每个部分都有原因，凭什么整体也有原因？”伊本·西那早在千年之前就堵上了漏洞（Chs. 11–13）：他证明，一个由“自身可能者”组成的整体要么整体自身必然（但这不可能，因为整体的存在依赖于各个可不存在的部分，依赖于他者之物绝不可能是自身必然的），要么整体自身依然是可能的——而一个自身可能的整体既不能凭空存在，也不能以自己内部某个可能成员作全部整体的原因（否则该成员将先于自身并成为自身之因，陷入循环！），因此必然指向集合之外的自身必然存在者；2）**深远谱系**：该论证既滋养了后世伊斯兰莫拉·萨德拉的“存在实有论”，也借拉丁译本与迈蒙尼德深刻塑造了阿奎那“第三路”、司各脱模态证明以及莱布尼茨的充足理由律证明。",
+                "sources": [
+                  {
+                    "label": "SEP · Ibn Sina's Metaphysics §3",
+                    "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+                  },
+                  {
+                    "label": "IEP · Avicenna (Ibn Sina) §2.c",
+                    "url": "https://iep.utm.edu/avicenna-ibn-sina/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "avicenna:work:remarks:sec:namat8-10-knowers",
+              "kind": "chapter",
+              "name": "第 8–10 篇·喜悦、知者的灵性阶梯与理性神秘主义",
+              "title": "《指示与提醒》第 8–10 篇·喜悦、知者的灵性阶梯与理性神秘主义",
+              "location": "Namats VIII–X（Inati 1996:69–108；喜悦与幸福 Namat VIII；知者的阶梯 Namat IX；奇迹之秘 Namat X）",
+              "text": "全书最后三篇展开一场令人惊叹的哲学与灵性交响。第 8 篇先重塑“快乐”定义——快乐无非是每一种官能切中其最相契合之完满对象的直接觉知；感官欢愉受限于粗重肉体、转瞬即逝，唯有脱离质料束缚的**理智欢愉**（直观第一真理与宇宙秩序的永恒之美）方是至纯至高之福。第 9 篇进而细绘**“知者”（al-ʿārif）**迥异于单纯禁欲者（zāhid）与功利礼拜者（ʿābid）的灵性进阶：禁欲者与礼拜者仍在用今世克制换取来世报酬，宛如做生意；唯有**知者**纯粹为了真理自身之配得而渴慕必然存在者，历经立志（irāda）、炼心修持（riyāḍa）、刹那灵光闪烁（awqāt）、渐趋澄明定境（sakīna）直至最终抵达浑然忘我的**直观接合（wuṣūl）**——灵魂化作一面纤尘不染的明镜，与圣洁之境彼此映照。第 10 篇则运用强大灵魂的想象—意志作用，理性阐释知者长期辟谷、预知隐秘与施行异能的心理物理机制。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/ibn-sina/",
+              "readingNote": {
+                "title": "精读要点：把苏菲修持写进亚里士多德逻辑体系——“知者”为何比单纯苦行者更高一筹？",
+                "summary": "伊本·西那并非在晚年投向反智神秘主义，而是把苏菲灵修体验吸收为理性哲学沉思的最高完满形态：真知与挚爱在抵达第一真理处本是一体两面。",
+                "location": "Namat VIII, Chs. 1–18；Namat IX, Chs. 1–27（知者与禁欲者之别 Ch. 2；接合阶梯 Chs. 7–20）；Namat X",
+                "closeReading": "细读第 8–10 篇可见古典伊斯兰哲学中极富诗意与深度的精神维度：1）**对“交易式宗教伦理”的超克（Namat IX Ch. 2）**：伊本·西那对只求死后上天堂吃喝享乐的功利信仰作出含蓄而高贵的批判——真正的知者崇拜第一真理，并非因惧怕地狱火或贪恋乐园果，而是因为第一真理自身值得被爱与被知；这一高贵心志颇可与斯宾诺莎《伦理学》卷五的“对上帝的理智之爱”以及司各脱的“正义情感”隔空对照；2）**“神迹”的去神话化解释（Namat X）**：在面对知者绝食不饿、预见未来甚至以念力扰动外物等奇闻时，伊本·西那并不简单斥为荒诞，也不诉诸打破自然规律的奇诡神意，而是援引他严密的灵魂—身体交互因果论（既然普通人的想象怒气都能令身体发烧颤抖，高度纯粹强大的知者灵魂自然也能在更高程度上调动元素质料），彻底贯彻了哲学自然主义的一贯性。",
+                "sources": [
+                  {
+                    "label": "SEP · Ibn Sina §5",
+                    "url": "https://plato.stanford.edu/entries/ibn-sina/"
+                  },
+                  {
+                    "label": "Ibn Sina Website",
+                    "url": "https://www.muslimphilosophy.com/sina/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "avicenna:work:salvation",
+          "title": "拯救论",
+          "aliases": [
+            "Kitab al-Najat",
+            "拯救书"
+          ],
+          "year": "约1026–1027",
           "maturity": "guided",
-          "description": "晚年精炼哲思之作，集中展示必然存在论证、因果必然性与理智沉思的阶梯。",
-          "readingNote": null,
+          "description": "伊本·西那应门生请求亲自将庞大的《治疗论》精选改写而成的精炼哲学手边本，涵盖逻辑、自然学（尤为完整的《灵魂论》提要）、数学与形而上学四部。全书删繁就简、论证紧凑，其心理学卷与必然存在者证明段落在现代学术研究中一直是进入伊本·西那体系最清晰高效的入门标准文本。",
+          "edition": "M. T. Dānishpazhūh 阿拉伯文校勘本（德黑兰，1985）；心理学卷通行 Fazlur Rahman 英译注本《Avicenna's Psychology》（Oxford UP 1952）",
+          "source": "https://plato.stanford.edu/entries/ibn-sina/",
+          "catalog": "https://iep.utm.edu/avicenna-ibn-sina/",
+          "readingNote": {
+            "title": "导读提示：如何把《拯救论》当作通读《治疗论》的最佳路标与速查浓缩本？",
+            "summary": "《拯救论》保留了伊本·西那几乎全部核心理论骨架，并把《治疗论》中长达数百页的论辩压缩为纲目分明的条文，尤其心理学卷的 Rahman 译注堪称经典。",
+            "location": "Kitāb al-Najāt: Logic, Physics (Psychology II.6), Metaphysics",
+            "closeReading": "阅读《拯救论》时有两处特别值得留意：1）**与《治疗论》的互补性**：伊本·西那在编纂《拯救论》时大量直接裁剪复用自己早年短作与《治疗论》的核心章段，因此在“五内感官（常识、储象、想象、估量、记忆）”“灵魂不朽论证”与“必然存在者不可无限倒退”等关键议题上条理极度清晰，是读者对照《治疗论》复核论证步骤的绝佳案头本；2）**拉丁与希伯来传统之外的伊斯兰流通**：在伊朗与东伊斯兰经院教育传统中，《拯救论》长期与《指示与提醒》并列为必读哲学教材。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Sina",
+                "url": "https://plato.stanford.edu/entries/ibn-sina/"
+              },
+              {
+                "label": "IEP · Avicenna (Ibn Sina)",
+                "url": "https://iep.utm.edu/avicenna-ibn-sina/"
+              }
+            ]
+          },
+          "sections": []
+        },
+        {
+          "id": "avicenna:work:canon-of-medicine",
+          "title": "医典",
+          "aliases": [
+            "Al-Qanun fi al-Tibb",
+            "医学法典"
+          ],
+          "year": "约1012–1025",
+          "maturity": "guided",
+          "description": "中世纪伊斯兰与欧洲影响最深远的医学百科巨著，全五卷系统统合希波克拉底、盖伦体液论与亚里士多德自然哲学及临床观察。其卷二提出著名的“药物临床试验七项条件”（要求药物纯净、对单一病症测试、区分本质药效与偶发效应、记录剂量与重复验证），堪称前近代经验科学方法论的辉煌结晶，十二世纪译为拉丁文后统治欧洲大学医学院数百年。",
+          "edition": "全五卷（总论、单味药、局部病症、全身病症、复方药典）；12 世纪克雷莫纳的杰拉德拉丁译本（Canon medicinae）；现代研究参 Jon McGinnis《Avicenna》（Oxford UP 2010）与 SEP 自然哲学条目",
+          "source": "https://plato.stanford.edu/entries/ibn-sina-natural/",
+          "catalog": "https://plato.stanford.edu/entries/ibn-sina/",
+          "readingNote": {
+            "title": "导读提示：莫把“医学家阿维森纳”与“哲学家伊本·西那”割裂——《医典》中的经验方法论光芒",
+            "summary": "在伊本·西那眼里，医学是自然哲学的下游应用学科，他在《医典》卷二确立的药物试验七准则，直接与《治疗论·后分析篇》的科学“经验”（tajriba）理论严密呼应。",
+            "location": "Al-Qānūn fī al-Ṭibb, Book I（生理与哲学原理）& Book II, Tract 1, Ch. 2（药物试验七条件）",
+            "closeReading": "读《医典》的哲学价值至少有二：1）**对亚里士多德“单靠归纳无法得必然知识”的修正**：伊本·西那在逻辑学中把系统重复、排除干扰因子的受控**经验测试（tajriba）**提升为能够产出可靠因果规律的科学方法，而《医典》卷二关于药物须在人体而非仅动物身上验证、须排除伴随冷热质料、须核验恒常重复性的七大规则，正是这一经验认识论的临床样板；2）**身心交互观的实证基础**：作为一生行医的临床大家，伊本·西那深谙情绪（如相思脉象诊断）对躯体气血的真实作用，这使他在哲学上既坚持灵魂非物质，又细致研究了灵魂与身体体液之间的双向因果机制。",
+            "sources": [
+              {
+                "label": "SEP · Ibn Sina's Natural Philosophy",
+                "url": "https://plato.stanford.edu/entries/ibn-sina-natural/"
+              },
+              {
+                "label": "SEP · Ibn Sina's Logic",
+                "url": "https://plato.stanford.edu/entries/ibn-sina-logic/"
+              }
+            ]
+          },
           "sections": []
         }
       ]
@@ -4338,55 +6051,470 @@ window.philosophyAtlasData = {
       "dates": "1748–1832",
       "era": "modern",
       "domain": "ethics",
-      "maturity": "catalog",
-      "summary": "经典功利主义与现代激进法律改革的奠基者。边沁主张自然界将人类置于痛苦与快乐两位主宰之下，以“最大多数人的最大幸福”作为衡量道德与立法的唯一客观尺度，力主废除模糊自然法传统并推动普选、刑法理性化与动物福利。",
+      "maturity": "deep",
+      "summary": "经典功利主义、分析法实证主义与英国激进制度改革的奠基人。面对自然法空谈与英国普通法积弊，边沁以“苦乐两位主宰”和功利原则重塑道德与立法尺度，设计苦乐量化计算与罪刑比例律，将道德关怀突破理性界线延展至一切能感受苦痛的生命；同时以环形“全景敞视监狱”与反自然权利批判，展现出启蒙工具理性既追求透明改革又内含规训支配的复杂张力。",
+      "scopeNote": "出身伦敦律师世家，早年入牛津王后学院听布莱克斯通讲英国法即生强烈反感；1776 年匿名发表《政府片论》猛批布莱克斯通并点明休谟《人性论》对自己的启蒙；1780 年即已印成《道德与立法原理导论》初稿，因继续撰写续篇《法律总论》（生前未刊，1945/1970 年方陆续整理问世）而延至 1789 年正式出版；1787 年旅居俄国探望胞弟塞缪尔时草就《全景敞视监狱书简》（1791 年刊行并补两篇附言），此后近二十年奔走游说英国政府建狱未果，这段受挫经历促使他在 1809 年后彻底看清既得利益集团的“邪恶利益”（sinister interest），从早期寄望开明专制转向激进代议民主、普选、无记名投票与《宪法典》起草。法国大革命后写于 1795–1796 年的《无政府谬论》先经日内瓦编者艾蒂安·迪蒙节译为法文（1816），后于 1824 年始出英文本；逝后按遗嘱遗体防腐制为“自身遗像”（Auto-Icon）陈列于伦敦大学学院（UCL）。",
       "source": "https://plato.stanford.edu/entries/bentham/",
+      "additionalSources": [
+        {
+          "label": "SEP · The History of Utilitarianism",
+          "url": "https://plato.stanford.edu/entries/utilitarianism-history/"
+        },
+        {
+          "label": "SEP · Legal Positivism",
+          "url": "https://plato.stanford.edu/entries/legal-positivism/"
+        },
+        {
+          "label": "SEP · The Moral Status of Animals",
+          "url": "https://plato.stanford.edu/entries/moral-animal/"
+        },
+        {
+          "label": "IEP · Jeremy Bentham",
+          "url": "https://iep.utm.edu/jeremy-bentham/"
+        }
+      ],
+      "corpus": {
+        "note": "十九世纪通行全集为遗嘱执行人约翰·鲍林主编 11 卷本 The Works of Jeremy Bentham（Edinburgh, 1838–1843，简称 Bowring 版：《道德与立法原理导论》与《政府片论》入 Vol. 1，《无政府谬论》入 Vol. 2，《全景敞视监狱书简》及附言入 Vol. 4），但删改与编校瑕疵颇多。当代最高学术批判版为伦敦大学学院（UCL）边沁计划主持的多卷本 The Collected Works of Jeremy Bentham（简称 CW，牛津大学出版社 / UCL Press 陆续刊行）：其中《道德与立法原理导论》由 J. H. Burns 与 H. L. A. Hart 校订（1970；F. Rosen 增序 1996），《政府片论》由 Burns 与 Hart 校订（1977），《无政府谬论（踩高跷的胡话）》收于 Rights, Representation, and Reform（Philip Schofield 等校订，2002）。中文通行时殷弘译《道德与立法原理导论》、沈叔平译《政府片论》等。",
+        "references": [
+          {
+            "label": "SEP · Jeremy Bentham 主条目",
+            "url": "https://plato.stanford.edu/entries/bentham/"
+          },
+          {
+            "label": "Early Modern Texts · 边沁著作选（Jonathan Bennett 现代英译整理）",
+            "url": "https://www.earlymoderntexts.com/authors/bentham"
+          },
+          {
+            "label": "OLL · Jeremy Bentham 专题与鲍林版全集数字藏书",
+            "url": "https://oll.libertyfund.org/people/jeremy-bentham"
+          },
+          {
+            "label": "SEP · Legal Punishment",
+            "url": "https://plato.stanford.edu/entries/legal-punishment/"
+          }
+        ]
+      },
       "keywords": [
-        "最大幸福原则",
-        "苦乐计算",
+        "功利原则",
+        "苦乐计算法",
+        "罪刑比例",
+        "感知苦痛标准",
         "全景敞视监狱",
-        "法律改革"
+        "分析法实证主义",
+        "踩高跷的胡话"
+      ],
+      "featuredWorkTitles": [
+        "道德与立法原理导论",
+        "全景敞视监狱书简",
+        "无政府谬论",
+        "政府片论"
       ],
       "themes": [
         {
           "id": "bentham:theme:utility-calculus",
           "title": "功利原则与苦乐量化计算",
-          "guide": "摒弃诉诸自然权利或个人直觉的道德争论，主张从强度、持续性、确定性、广度等维度客观衡量行为后果带来的净快乐总和，且“每人算作一人，无人多于一人”。",
+          "guide": "摒弃诉诸自然法、禁欲主义或主观“同情与反感”的独断道德判断，边沁从“自然把人类置于痛苦与快乐两位主宰之下”出发，确立以行为趋向增减利益相关者净幸福为唯一客观准绳的功利原则，并提出涵盖强度、持续性、确定性、迫近性、丰饶性、纯粹性与广度的七维苦乐计算法，将道德与立法转化为可公度、可检验的理性核算。",
           "workIds": [
-            "bentham:work:morals-legislation"
+            "bentham:work:morals-legislation",
+            "bentham:work:fragment-on-government"
           ]
         },
         {
-          "id": "bentham:theme:law-panopticon",
-          "title": "成文法改革与全景敞视治理",
-          "guide": "批判晦涩习惯法与酷刑，设计通过透明监视与利益诱导规范行为的“全景敞视监狱”——两百年后成为福柯剖析现代规训权力的核心原型。",
+          "id": "bentham:theme:punishment-animal",
+          "title": "理性刑罚比例与感知苦痛界限",
+          "guide": "既然一切刑罚本身都是制造痛苦的恶，国家便不能凭复仇冲动施刑，而只能在刑罚可防止更大社会恶害的限度内精算动用；边沁据此界定四种“不宜施刑”情形与罪刑比例律。更富革命性的是，他顺着快乐与痛苦的经验根基，在《导论》第 17 章注脚中将道德地位判准从理性与语言下移至“感知苦痛的能力”，开启现代动物伦理先河。",
           "workIds": [
             "bentham:work:morals-legislation",
             "bentham:work:panopticon"
           ]
+        },
+        {
+          "id": "bentham:theme:law-panopticon",
+          "title": "法实证主义、成文法改革与全景敞视治理",
+          "guide": "针对英国普通法晦涩神秘、法官造法与酷刑流放的弊端，边沁严分“解说法理学”（法律是什么）与“评判法理学”（法律应当是什么），继承霍布斯主权命令论以推动全盘成文法典化（pannomion）；在监狱与公共机构改革中构想出以环形可见性不对称和公开账目监督为核心的“全景敞视监狱”，两个世纪后成为福柯剖析现代规训社会的核心原型。",
+          "workIds": [
+            "bentham:work:morals-legislation",
+            "bentham:work:panopticon",
+            "bentham:work:fragment-on-government",
+            "bentham:work:anarchical-fallacies"
+          ]
+        },
+        {
+          "id": "bentham:theme:rights-critique-democracy",
+          "title": "批判自然权利虚构与激进代议民主转向",
+          "guide": "在剖析法国 1789 年《人权宣言》的《无政府谬论》中，边沁以严苛的语言逻辑批判“先于政府而不可剥夺的自然权利”是“踩高跷的胡话”，断言真实权利只能是实在法的产物。随着游说全景敞视监狱屡遭权贵敷衍，晚年边沁洞察执政者追逐“邪恶利益”的制度根源，由早期开明改革论彻底转向普选、公开问责与宪政民主设计。",
+          "workIds": [
+            "bentham:work:fragment-on-government",
+            "bentham:work:anarchical-fallacies"
+          ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "bentham:theme:utility-calculus",
+          "to": "bentham:theme:punishment-animal",
+          "label": "立法推演",
+          "note": "苦乐主宰与七维计算法直接落地为刑事与伦理边界：既要求每一份刑罚的痛苦都必须以更大威慑收益为正当理由，又将一切能感受苦痛的动物纳入广度计算。"
+        },
+        {
+          "from": "bentham:theme:punishment-animal",
+          "to": "bentham:theme:law-panopticon",
+          "label": "制度落地",
+          "note": "反对流放酷刑并追求最低痛苦成本的威慑改造，催生出以空间光学与利益绑定替代肉体折磨的“全景敞视监狱”及系统成文法典方案。"
+        },
+        {
+          "from": "bentham:theme:utility-calculus",
+          "to": "bentham:theme:rights-critique-democracy",
+          "label": "批判武器",
+          "note": "一旦功利原则被奉为唯一可检验的政治正当性标准，脱离法律保障的“原始契约”与“天赋自然权利”便一律被剥去光环，斥为无从核实的法律虚构。"
+        },
+        {
+          "from": "bentham:theme:law-panopticon",
+          "to": "bentham:theme:rights-critique-democracy",
+          "label": "权力反转",
+          "note": "晚年边沁把全景敞视式的公开透明原则（publicity）反转指向统治者本身：唯有借舆论公开、定期改选与代议制衡，才能压制掌权者的“邪恶利益”。"
+        }
+      ],
       "works": [
         {
           "id": "bentham:work:morals-legislation",
           "title": "道德与立法原理导论",
-          "aliases": [],
+          "aliases": [
+            "An Introduction to the Principles of Morals and Legislation",
+            "IPML"
+          ],
           "year": "1789",
-          "maturity": "guided",
-          "description": "经典功利主义奠基作，开篇确立苦乐主宰与功利原则，系统设计苦乐计算法与理性刑罚体系。",
+          "maturity": "deep",
+          "description": "经典功利主义与现代功利刑法理论的奠基巨著。全书十七章原本作为一部庞大刑法典的总纲写就，开篇即以“痛苦与快乐两位主宰”确立功利原则，继而逐一拆解苦乐测量维度、行动意图与动机、不宜施刑的边界与罪刑比例律，并在终章注脚以“它们能否感受苦痛”改写西方动物伦理史。",
+          "attribution": "1780 年即已印成主体书稿，延至 1789 年补写序言与末章注脚正式出版，1823 年出修订版",
+          "edition": "全书 17 章；UCL 标准批判版 CW（J. H. Burns & H. L. A. Hart 校订，1970/1996）；鲍林版 Vol. 1；中文通行时殷弘译本",
           "source": "https://www.earlymoderntexts.com/assets/pdfs/bentham1780.pdf",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://oll.libertyfund.org/titles/bentham-an-introduction-to-the-principles-of-morals-and-legislation",
+          "readingNote": {
+            "title": "全书导读：《导论》不是闲谈个人幸福的伦理散文，而是一部为重造刑法典设计的精密“立法工程蓝图”",
+            "summary": "把握本书的关键在于看清它的法学雄心：边沁要为“法律与道德的科学”找到像牛顿力学一样客观可算的第一原理，用清晰定义取代法官随心所欲的专断。",
+            "location": "IPML, Preface & Chs. I–XVII（Burns & Hart 1996:1–300）",
+            "closeReading": "初学者常只截取第 1 章前几句与第 4 章的苦乐计算，却忽略了全书大半篇幅（第 7–16 章）都在极其繁密地分类人类行动、意识、意图、动机、犯罪后果与惩罚比例：1）前六章奠定心理与规范地基（功利原则、竞争性假原则、四重制裁、苦乐计算、苦乐种类与个体敏感度差异）；2）第 7–12 章构筑精密的行为归责理论，力证“世上没有天生的坏动机”——贪欲、愤怒或怜悯作为纯心理驱动皆属中性，善恶取决于特定处境下预期后果的好坏；3）第 13–17 章集中讨论刑罚经济学、罪行分类以及私人伦理与强制立法的界限。全书读完便会明白，边沁对后来约翰·密尔的启发与冲击（尤其是单纯量化取向引发的“质的功利主义”修正）全部根植于此。",
+            "sources": [
+              {
+                "label": "SEP · Jeremy Bentham §§2–4",
+                "url": "https://plato.stanford.edu/entries/bentham/"
+              },
+              {
+                "label": "OLL · An Introduction to the Principles of Morals and Legislation",
+                "url": "https://oll.libertyfund.org/titles/bentham-an-introduction-to-the-principles-of-morals-and-legislation"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "bentham:work:morals-legislation:sec:ch1-2-utility-principle",
+              "kind": "chapter",
+              "name": "第 1–2 章·苦乐两位主宰、功利原则与驳竞争性假原则",
+              "title": "《道德与立法原理导论》第 1–2 章·苦乐两位主宰、功利原则与驳竞争性假原则",
+              "location": "Ch. I §§1–14（Of the Principle of Utility）& Ch. II §§1–19（Of Principles Adverse to that of Utility）",
+              "text": "全书以哲学史上最具锋芒的开篇宣言破题：**“自然把人类置于两位至高主宰——痛苦与快乐——的统治之下。”**这两位主宰不仅决定我们事实上将会做什么，而且独一无二地指示我们应当做什么。据此确立的**功利原则**（principle of utility）根据每一行为增进还是减少相关各方幸福的倾向来赞许或反对之；而“共同体”并非超验有机体，只是构成它的**所有个体成员之和**（a fictitious body），共同体利益即全体成员利益的总和。第 2 章随即清算功利原则的两大对手：一是把痛苦本身当美德的**禁欲主义原则**（修道苦行与斯多葛清教），它在公共立法上彻底不可贯彻；二是伪装成“道德感”“常识”“自然法”或“正确理性”的**同情与反感原则**——边沁一针见血地揭穿，这些高贵名目不过是把说话人自己的个人好恶伪装成无需给理由的专制律令。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/bentham1780.pdf",
+              "readingNote": {
+                "title": "精读要点：从心理享乐主义到规范功利主义，以及为何“功利原则不能被直接证明”？",
+                "summary": "边沁清醒地指出，像几何公理一样，功利原则作为一切证明链条的起点本身无法由更根本的前提推出，但凡企图驳倒它的人却往往暗中已在动用它。",
+                "location": "IPML, Ch. I §§1–11（尤其 §4 共同体虚构体、§11 证明限度）& Ch. II §§11–18",
+                "closeReading": "精读前两章须辨明三个极易混淆的枢纽：1）**心理命题与规范命题的张力**：边沁既宣称人事实上永远受苦乐驱使（心理享乐主义），又要求立法者追求共同体总幸福（规范功利主义）；这并不自相矛盾，因为在边沁看来，正是因为普通个人只追求自身私利，才需要立法者巧妙借助赏罚制度（第 3 章的物理、政治、道德、宗教“四重制裁”）使私利与公益人为重合（artificial identification of interests）；2）**个人主义拆解国家神话**：第 1 章 §4 声明“共同体是虚构体”，彻底堵死了以抽象“国家荣耀”牺牲具体活人痛苦的通道；3）**为何猛批“道德直觉”与“自然法”**：在第 2 章 §14 的著名长注中，边沁把诉诸“道德感”“自然法”的学说全部归为“同情与反感原则”，指出它们没有外部公共判准，在政治上必然沦为独裁镇压异见的借口。",
+                "sources": [
+                  {
+                    "label": "SEP · Jeremy Bentham §2",
+                    "url": "https://plato.stanford.edu/entries/bentham/"
+                  },
+                  {
+                    "label": "SEP · The History of Utilitarianism §2.1",
+                    "url": "https://plato.stanford.edu/entries/utilitarianism-history/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "bentham:work:morals-legislation:sec:ch4-felicific-calculus",
+              "kind": "chapter",
+              "name": "第 4 章·苦乐计算法（七大维度）与立法量化尺度",
+              "title": "《道德与立法原理导论》第 4 章·苦乐计算法（七大维度）与立法量化尺度",
+              "location": "Ch. IV §§1–8（Value of a Lot of Pleasure or Pain, How to be Measured）",
+              "text": "既然立法者的唯一目标是最大化净快乐，快乐与痛苦就必须具备可比较的客观尺度。第 4 章据此提出著名的**苦乐计算法**（felicific calculus），列出衡量任意一份快乐或痛苦总值的七个维度：单就单个体验者而言，须考量**强度**（intensity）、**持续性**（duration）、**确定性或不确定性**（certainty）与**迫近性或遥远性**（propinquity）；若着眼于行为的后续连锁效应，则须增计**丰饶性**（fecundity，引发同类体验的概率）与**纯粹性**（purity，不夹杂相反体验的概率）；最后若涉及多名个体乃至整个共同体，还必须计入**广度**（extent），即受该行为影响的个体总数。汇总全体受影响者的快乐总值与痛苦总值并求净差，即得出该行为或法案善恶倾向的总体评价。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/bentham1780.pdf",
+              "readingNote": {
+                "title": "精读要点：边沁真的要求人人每天拿算盘做加减法吗？以及纯量化尺度为何招致密尔与罗尔斯的夹击？",
+                "summary": "边沁明言七维计算不是每次日常抉择前的机械算术，而是检验法律制度与公共政策优劣的理性框架；但“只算总量、不分高下、不看分配”也暴露出经典功利主义最深的两处软肋。",
+                "location": "IPML, Ch. IV §§2–6（对照 Ch. VI 个体敏感度差异）",
+                "closeReading": "精读第 4 章应注意三层辩难：1）**反漫画化澄清**：第 4 章 §6 边沁自己就写明，不必指望每次日常行动或司法判决前都严丝合缝地演练这套计算，但只要立法者时刻把它悬在视野里，算法越逼近它就越理性；2）**“质的缺席”与密尔的反叛**：边沁刻意把快乐视作同质的数量（后来在《奖赏原理》中留下一句名言：只要快乐总量相等，“推针游戏与诗歌一样好”），其目的原本是反贵族傲慢的平等主义，却使约翰·密尔在《功利主义》第 2 章中奋起区分“高级快乐”与“低级快乐”；3）**“聚合加总”与罗尔斯的批判**：七维算法把千百个体的苦乐加总成一张社会总账，这意味着若牺牲少数人的自由与痛苦能换来多数人更大的净快乐总和，该牺牲在逻辑上竟可能显得正当——这正是罗尔斯在《正义论》开篇痛斥功利主义“未能严肃对待人与人之间的区分”的核心靶标。",
+                "sources": [
+                  {
+                    "label": "SEP · Jeremy Bentham §2.3",
+                    "url": "https://plato.stanford.edu/entries/bentham/"
+                  },
+                  {
+                    "label": "SEP · Consequentialism",
+                    "url": "https://plato.stanford.edu/entries/consequentialism/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "bentham:work:morals-legislation:sec:ch13-14-punishment",
+              "kind": "chapter",
+              "name": "第 13–14 章·刑罚皆恶、不宜施刑四情形与罪刑比例律",
+              "title": "《道德与立法原理导论》第 13–14 章·刑罚皆恶、不宜施刑四情形与罪刑比例律",
+              "location": "Ch. XIII §§1–17（Cases Unmeet for Punishment）& Ch. XIV §§1–28（Of the Proportion between Punishments and Offences）",
+              "text": "第 13 章以冷峻命题立起现代功利刑法学基石：**“所有刑罚都是恶害（mischief）；一切刑罚就其本身而言都是恶。”**因此唯有当刑罚有望排除更大恶害（主要是防止未来再犯与威慑潜在犯罪人）时，它才获准存在。边沁据此划出四类**不宜施刑**的红线：无害可防的**毫无根据**之罚（如当事人事先自由同意）；无法对意志起威慑作用的**无效果**之罚（如溯及既往法、幼童、精神失常或醉酒失控者）；刑罚之痛重于罪行之害的**得不偿失**之罚；以及可用教育或民事手段更低廉预防的**无必要**之罚。第 14 章进而制定**罪刑比例律**：刑罚的预期痛苦必须恰好压过犯罪预期获利；在两种竞合罪行中，重罪之罚必须明显重于轻罪，诱导即便决意作恶者也选择伤害更小的恶行；同时严禁施加超过最低有效威慑所需的任何一分多余残酷。",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/bentham1780.pdf",
+              "readingNote": {
+                "title": "精读要点：彻底斩断“以眼还眼”报应论后，功利刑法带来哪些人道突破与潜在隐忧？",
+                "summary": "边沁以向前看的“威慑预防”全面取代向后看的“道义报应”，有力推动了废除苛刑、死刑与无受害者犯罪的近代刑法革命，却也留下了“可否惩罚无辜者以安抚骚乱”的尖锐难题。",
+                "location": "IPML, Ch. XIII §§1–2, 3–17；Ch. XIV Rules 1–13",
+                "closeReading": "对照康德的绝对报应刑论（在《道德形而上学》中主张即便明日社会解体也必须处死最后一个杀人犯）与贝卡里亚《论犯罪与刑罚》，第 13–14 章的思想坐标尤为清晰：1）**“表象痛苦大于实际痛苦”的威慑经济学**：边沁指出，对威慑公众真正起作用的是刑罚看起来有多可怕（apparent value），而实际落在犯人身上的折磨（real value）则是净社会成本，因而最理想的刑罚应最大化公开警示效果而最小化真实肉体折磨——这一思路直接通向《全景敞视监狱书简》；2）**四类红线的进步锋芒**：将双方自愿且不伤及第三人的私生活排除出“毫无根据”的刑罚范围，使边沁早在 1785 年未刊手稿中便激烈主张非刑事化同性性行为；3）**报应论者的反击**：若刑罚只问未来威慑效果，那么在极端情况下（如冤杀替罪羊能阻止全城暴动），单纯的功利算术似难以提供原则性禁令。",
+                "sources": [
+                  {
+                    "label": "SEP · Legal Punishment §4",
+                    "url": "https://plato.stanford.edu/entries/legal-punishment/"
+                  },
+                  {
+                    "label": "SEP · Jeremy Bentham §4.2",
+                    "url": "https://plato.stanford.edu/entries/bentham/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "bentham:work:morals-legislation:sec:ch17-sentience-limits",
+              "kind": "chapter",
+              "name": "第 17 章及注脚·私人伦理与立法界限：“它们能否感受苦痛？”",
+              "title": "《道德与立法原理导论》第 17 章及注脚·私人伦理与立法界限：“它们能否感受苦痛？”",
+              "location": "Ch. XVII §1（§4 note b, Of the Limits of the Penal Branch of Jurisprudence）",
+              "text": "终章系统界定**私人伦理**（劝导自我节制与仁爱的艺术）与**强制立法**（动用国家刑罚的界限）的疆界，重申凡法律介入会制造比原初恶害更大痛苦的私人失德领域，立法者皆须克制止步。就在讨论“谁的利益应被纳入普遍仁爱与法律保护圈”时，边沁在 §4 留下一条载入哲学史册的著名注脚：正如法国殖民地已开始承认肤色黝黑之人不应沦为奴主恣意折磨的物件，**“终有一天，动物界其余成员也将获得那些唯有暴政之手才曾剥夺的权利”**；决定一存在者是否配受道德与法律保护的界线，绝不是腿的数量、皮毛疏密或骶骨末端——**“问题不在于：它们能推理吗？也不在于：它们能说话吗？而在于：它们能感受苦痛吗？（Can they suffer?）”**",
+              "editorialPassage": true,
+              "reference": "https://www.earlymoderntexts.com/assets/pdfs/bentham1780.pdf",
+              "readingNote": {
+                "title": "精读要点：为何“能否感受苦痛”一举颠覆了从笛卡尔到康德的传统理性中心伦理学？",
+                "summary": "当笛卡尔把动物视作无灵魂自动机、康德仅把虐待动物算作“对人性的间接损害”时，边沁凭感受苦痛这一纯粹经验事实，首次赋予非人类动物独立的直接道德地位。",
+                "location": "IPML, Ch. XVII §1 n. b（1789 年增补长注；Burns & Hart 1996:282–283）",
+                "closeReading": "重读这条短短数百字的注脚，有三处细节值得细究：1）**对人类“边际情形”的反讽推演**：边沁紧接着一针见血地反问——一匹成年的马或狗，就理性与交流能力而言，远比出生一日、一周乃至一月的人类婴儿更为敏锐；若道德资格只绑在理性能力上，不仅动物遭殃，连婴儿与重度失智者也会跌出保护圈；2）**慎用“权利”一词的微妙语境**：边沁一贯斥责抽象的“自然权利”，所以他在这条注脚里说的是动物终将借法律改革获得实在的**法律保护权利**（禁止无谓虐待），而非主张动物享有不可侵犯的自然权——实际上他仍允许为了人类合理饮食或防卫而以无痛方式宰杀动物，但坚决斥责纵容虐待与斗兽取乐；3）**历史回响**：这条注脚在二十世纪经彼得·辛格《动物解放》高举重读，成为当代反物种歧视与感知中心主义（sentientism）伦理学的公认源头。",
+                "sources": [
+                  {
+                    "label": "SEP · The Moral Status of Animals",
+                    "url": "https://plato.stanford.edu/entries/moral-animal/"
+                  },
+                  {
+                    "label": "SEP · Jeremy Bentham §2",
+                    "url": "https://plato.stanford.edu/entries/bentham/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "bentham:work:panopticon",
           "title": "全景敞视监狱书简",
-          "aliases": [],
+          "aliases": [
+            "Panopticon; or, The Inspection-House",
+            "全景敞视建筑",
+            "圆形监狱"
+          ],
           "year": "1791",
+          "maturity": "deep",
+          "description": "启蒙功利理性转向空间与视觉治理技术的里程碑文献。书简源自边沁旅俄期间对其弟塞缪尔环形工场构想的哲学升华，提出由外环单人囚室与中央百叶瞭望塔构成的“全景敞视”建筑：以“可见但不可验知是否正在被看”的光学不对称取代锁链酷刑，并将其设计为可通用于监狱、工厂、医院、疯人院与学校的现代规训原型。",
+          "attribution": "1787 年撰于白俄罗斯克里切夫（21 封书简），1791 年在都柏林与伦敦正式刊行并附两篇长篇《附言》（Postscript I & II）",
+          "edition": "Letters I–XXI 及两篇 Postscripts；鲍林版 Vol. 4（pp. 37–172）；UCL 批判版相关卷 The Panopticon versus 'New South Wales'（Causer & Schofield, UCL Press 2022）",
+          "source": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-4",
+          "catalog": "https://plato.stanford.edu/entries/bentham/",
+          "readingNote": {
+            "title": "全书导读：边沁眼中的“人道高效改革机器”，何以在福柯笔下变成现代规训权力的冷峻寓言？",
+            "summary": "读《全景敞视监狱书简》切忌只凭二手转述将其当成单纯的反乌托邦恐怖屋——只有把边沁原初的反酷刑、公开问责意图与其中潜藏的全面监控逻辑并置对照，才能看清现代治理的双刃剑本质。",
+            "location": "Panopticon; or, The Inspection-House, Letters I–XXI & Postscripts（Bowring IV:37–172）",
+            "closeReading": "全书呈现的其实是一种极具悖论张力的现代性方案：1）**对 18 世纪阴暗瘟疫旧狱的激烈革新**：边沁亲眼目睹当时英国监狱臭气熏天、牢头索贿、男女老幼混关且流行把罪犯流放澳洲的残酷现实，因此他才满怀启蒙热情地构想出一座采光通风、无酷刑、强迫劳动挣薪并保障生计的建筑机器，在开篇甚至豪言它能“以史无前例的新模式获得驾驭心灵的心灵力量”；2）**被福柯刻意淡化却对边沁至关重要的“公众反监视”**：边沁在书简中反复强调，中央瞭望塔必须随时向任何普通公民、法官与议会委员敞开大门，让公众同样能全天候“俯视监视者”；3）**规训逻辑的不可逆溢出**：然而，当边沁信心满满地把这套监视架构顺手推广到济贫院、学校、工厂乃至医院时，福柯在《规训与惩罚》中敏锐击中的内核便暴露无遗——权力不再靠偶尔炫耀的血腥镇压运作，而是靠建筑几何与规范化时间表把自我审查精准植入每个人的神经日常。",
+            "sources": [
+              {
+                "label": "OLL · The Works of Jeremy Bentham, vol. 4 (Panopticon)",
+                "url": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-4"
+              },
+              {
+                "label": "SEP · Jeremy Bentham §5",
+                "url": "https://plato.stanford.edu/entries/bentham/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "bentham:work:panopticon:sec:letters-1-6-inspection",
+              "kind": "chapter",
+              "name": "第 1–6 书简·环形建筑、“无处不在的注视”与可见性不对称",
+              "title": "《全景敞视监狱书简》第 1–6 书简·环形建筑、“无处不在的注视”与可见性不对称",
+              "location": "Letters I–VI（Idea of the Inspection Principle；Plan & Essential Advantages；Bowring IV:39–46）",
+              "text": "前六封书简以简练的几何语言勾勒出**全景敞视原则**（Inspection Principle）的核心构造：建筑呈环形，外周分割为一间间彼此隔绝的单人房间，背窗采光透亮，内侧铁栅面向中庭；中心矗立着装有百叶窗与暗格的监控塔楼。由此制造出一种颠覆性的**光学不对称**——居于中心的监视者随时能将外环每个囚徒的一举一动尽收眼底，而被监视者却永远无从知晓此刻塔内究竟是否有人凝望自己。边沁坦率道出其心理杠杆：**既然不可能真正做到每一秒钟都在注视，次优却几乎等效的办法，就是让受监管者在每一瞬间都有理由相信自己正被注视。**这种“表面上的无所不在”（apparent omnipresence）令犯人主动内化纪律，从而大幅缩减狱警编制与暴虐体罚的必要性。",
+              "editorialPassage": true,
+              "reference": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-4",
+              "readingNote": {
+                "title": "精读要点：从“锁链与鞭笞”转向“灯光与百叶窗”——边沁如何以建筑物理学替代外在暴力？",
+                "summary": "全景敞视的核心发明不在高墙厚度，而在把“随时可能被看见”的不确定性转化为全天候自动运转的内在威慑。",
+                "location": "Letters II, V–VI（Bowring IV:40–46；对照福柯《规训与惩罚》第三部第 3 章）",
+                "closeReading": "精读这六封书简能直观体会边沁极致的功利工程思维：1）**成本与仁慈的双重宣称**：在边沁看来，只要监禁空间完全透明、无从合谋越狱，沉重的脚镣手铐与地下黑牢就失去了实用理由，囚犯既免受物理折磨又能呼吸新鲜空气，国家也省下巨额看守薪饷；2）**听觉管与全面透明的延伸**：书简中他甚至设想铺设从中央塔通往每间囚室的传声锡管，让典狱长无需迈出一步就能低声呵斥任何违规动作；3）**与福柯《规训与惩罚》的精确对接**：米歇尔·福柯正是在细读第 1–6 书简后，将这一建筑图解提炼为**“全景敞视主义”**（Panopticism）——权力彻底去人格化、自动化，不再取决于君主的暴怒，哪怕塔楼里站的是个好奇的路人或干脆空无一人，这套视线机器依然在被监视者心头源源不断地生产顺从。",
+                "sources": [
+                  {
+                    "label": "OLL · The Works of Jeremy Bentham, vol. 4 (Letters I–VI)",
+                    "url": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-4"
+                  },
+                  {
+                    "label": "SEP · Jeremy Bentham §5",
+                    "url": "https://plato.stanford.edu/entries/bentham/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "bentham:work:panopticon:sec:postscripts-publicity",
+              "kind": "chapter",
+              "name": "第 14–21 书简与两篇附言·利益绑定、多用途推广与公开透明监督",
+              "title": "《全景敞视监狱书简》第 14–21 书简与两篇附言·利益绑定、多用途推广与公开透明监督",
+              "location": "Letters XIV–XXI & Postscript II（Contract Management, Publicity, Schools/Hospitals/Manufactories；Bowring IV:48–66, 121–172）",
+              "text": "在后半部书简与 1791 年增写的《附言》中，边沁着力解决两大深层难题：**谁来监督典狱长？以及这套原理还能扩展到何处？**对前者，他设计了著名的**“责任与利益合流”**（duty and interest junction）承包制：由私人承包商（边沁甚至毛遂自荐）自负盈亏地经营监狱并分享犯人劳动产出，同时规定每有一名犯人病故承包商就必须缴纳高额罚金，从而迫使经营者出于逐利动机也必得善待犯人卫生健康；再叠加**“向全体公众开放参观与账目公开”**（publicity），令“公众舆论法庭”反过来无死角地监督典狱长。对后者，边沁在第 17–21 书简毫不讳言地将全景敞视模板一举推广至**工场、济贫院、医院、疯人院乃至儿童学校**，勾画出整套以效率、统计和可见性运转的现代福利与教育机构蓝图。",
+              "editorialPassage": true,
+              "reference": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-4",
+              "readingNote": {
+                "title": "精读要点：“公众监督监视者”与“把一切机构都变成全景敞视体”之间的深刻悖论",
+                "summary": "边沁试图用市场契约激励和新闻舆论公开来驯服典狱长专权，却因迷信透明计算的万能性，毫无保留地将监狱监视构型扩张进工厂、诊所与教室。",
+                "location": "Letters XIV–XXI（尤其 Letter XXI Schools）& Postscript II（Bowring IV:48–66, 125–134）",
+                "closeReading": "把后半部书简与晚年政治哲学合读，可见两处极具深意的历史回环：1）**“以私利制衡私利”的制度经济学**：边沁深不信任官僚出于抽象美德尽职尽责（他后来在《宪法典》中称此为“把责任与利益焊在一起”），但由承包商从囚犯劳动中牟利的方案也遭到同时代人与后世学者的尖锐批评——它极易把改造机构异化为追逐廉价强迫劳动的私营血汗工厂；2）**“公开性”（Publicity）的双重命运**：边沁后来确实把“全民注视统治者”的逆向全景敞视原则发展为代议民主的舆论监督理论（Public Opinion Tribunal），但在具体空间设计上，他将“无秘密、全记录、零闲散”当作普遍福祉直接移植到学校和济贫院，恰恰印证了现代理性化治理“解放与全面规训同源共生”的深层困境。",
+                "sources": [
+                  {
+                    "label": "OLL · The Works of Jeremy Bentham, vol. 4 (Panopticon)",
+                    "url": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-4"
+                  },
+                  {
+                    "label": "IEP · Jeremy Bentham",
+                    "url": "https://iep.utm.edu/jeremy-bentham/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "bentham:work:anarchical-fallacies",
+          "title": "无政府谬论",
+          "aliases": [
+            "Anarchical Fallacies",
+            "Nonsense upon Stilts",
+            "踩高跷的胡话"
+          ],
+          "year": "1795–1796/1816",
+          "maturity": "deep",
+          "description": "边沁对法国大革命 1789 年《人权与公民权宣言》逐条展开的锋利语义与法哲学批判。他借法实证主义立场斥责先于实在法且“不可剥夺的自然权利”不仅在概念上是自相矛盾的虚构——即“踩高跷的胡话”——而且在政治上赋予任何不满者以暴力反叛一切合法立法的借口。",
+          "attribution": "约 1795–1796 年以英文草成手稿（原题 Nonsense upon Stilts），1816 年先由艾蒂安·迪蒙编入法文《立法诡辩论》，1824 年始刊英译节本，1843 年收于鲍林版 Vol. 2",
+          "edition": "UCL 批判版 Rights, Representation, and Reform: Nonsense upon Stilts and Other Writings on the French Revolution（P. Schofield, C. Pease-Watkin & C. Blamires 校订，Oxford UP 2002）；鲍林版 Vol. 2（pp. 489–534）",
+          "source": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-2",
+          "catalog": "https://plato.stanford.edu/entries/bentham/",
+          "readingNote": {
+            "title": "全书导读：边沁批判法国《人权宣言》，是站在柏克式的保守立场上反对改革吗？",
+            "summary": "绝非如此！与拥护世袭贵族传统的埃德蒙·柏克截然不同，边沁痛击“自然权利”恰恰是为了用可落实、可核验的功利立法取代华而不实的革命修辞。",
+            "location": "Anarchical Fallacies, Preliminary Observations & Art. I–XVII（Bowring II:489–534；CW 2002:317–401）",
+            "closeReading": "把边沁这篇檄文与柏克《法国革命反思录》及沃斯通克拉夫特《人权辩护》并读，能立体展现 1790 年代“英国大革命论战”的第三极立场：1）边沁最初热烈欢迎法国革命并被国民公会授予荣誉公民称号，直到雅各宾恐怖爆发后才痛定思痛写下此文；2）他反感的绝不是言论自由、宗教宽容或废除特权（这些恰恰都是他终生鼓吹的改革目标），而是把这些本应通过具体成文法精巧设计的政治目标包装成“生而俱来、绝对无条件、高于任何法律”的自然权利；3）在法哲学史上，本文把休谟对“实然与应然”的区分推向极端：人们心里强烈“希望”拥有某项法律保护，并不意味着世界里已经客观挂着一份先于法律的“自然权利”——“渴望面包绝不等于面包本身”。",
+            "sources": [
+              {
+                "label": "OLL · The Works of Jeremy Bentham, vol. 2 (Anarchical Fallacies)",
+                "url": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-2"
+              },
+              {
+                "label": "SEP · Jeremy Bentham §4.1",
+                "url": "https://plato.stanford.edu/entries/bentham/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "bentham:work:anarchical-fallacies:sec:preliminary-nonsense-stilts",
+              "kind": "chapter",
+              "name": "总论与对《人权宣言》第 1–2 条批判·“自然权利是踩高跷的胡话”",
+              "title": "《无政府谬论》总论与对《人权宣言》第 1–2 条批判·“自然权利是踩高跷的胡话”",
+              "location": "Preliminary Observations & Art. I–II（Bowring II:496–502；CW 2002:322–330）",
+              "text": "面对 1789 年《人权宣言》第 1 条“人生来且始终自由并在权利上平等”与第 2 条“一切政治结合的目的在于保存人的自然的和不可动摇的权利”，边沁以外科手术般的语义分析逐字拆解：就事实而言，婴儿一出生便处于完全无助与依附状态，谈何“生来自由”？就法律而言，一切真实**权利**都是对应着法律义务与强制救济的法律造物，脱离法律谈“自然权利”，犹如谈论“没有父亲的儿子”或“干燥的冷水”。由此迸发出那句震动法哲学的判词：**“自然权利纯粹是胡话：天赋且不可剥夺的权利则是修辞胡话——踩在高跷上的胡话（nonsense upon stilts）。”**边沁痛斥，把应当争得的政治目标伪装成早已拥有的神圣自然权，只会煽动暴民随时宣布一切令其不满的实定法无效，将社会拖入恐怖无政府状态。",
+              "editorialPassage": true,
+              "reference": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-2",
+              "readingNote": {
+                "title": "精读要点：从法实证主义语义批判看“自然权利”与“道德理由”究竟错位在哪里？",
+                "summary": "边沁并不否认人有充分的功利理由去要求政府赋予公民自由与安全权利，但他坚决反对把“应该立法设立的权利”偷换成“已先于法律存在的神秘实体”。",
+                "location": "Anarchical Fallacies, Art. II（Bowring II:500–501）",
+                "closeReading": "精读这一名段须抓住边沁的两层杀招：1）**“饥饿不是面包”的范畴混淆批判**：边沁打了个极妙的比方——一个急需某项权利的理由，绝不等于该权利本身，就像饥饿是极其充分的求食理由，却不能把饥饿当成面包吞进肚子；正因《宣言》把“理应通过立法保障自由”写成“人天生已有不可剥夺的绝对自由”，反而掩盖了权利必须靠具体法庭、警察与程序成本逐项落实的艰苦现实；2）**“不可剥夺”（imprescriptible）的绝对主义悖论**：如果任何法律限制都被指控为侵犯“不可剥夺的自由与财产权”，那么连收税、征兵、逮捕杀人犯乃至设立公共道路都将沦为非法的暴政——一切文明政府的运转恰恰建立在为更大公共安全而合理界定与限制个体自由之上。",
+                "sources": [
+                  {
+                    "label": "SEP · Legal Positivism",
+                    "url": "https://plato.stanford.edu/entries/legal-positivism/"
+                  },
+                  {
+                    "label": "SEP · Human Rights",
+                    "url": "https://plato.stanford.edu/entries/rights-human/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "bentham:work:anarchical-fallacies:sec:legal-rights-security",
+              "kind": "chapter",
+              "name": "对《人权宣言》后续条款批判·实在法律权利与安全/平等的功利权衡",
+              "title": "《无政府谬论》对《人权宣言》后续条款批判·实在法律权利与安全/平等的功利权衡",
+              "location": "Examination of Art. III–XVII（尤其安全、反抗压迫与财产权条款；Bowring II:502–524）",
+              "text": "顺着《人权宣言》其余条款，边沁拆解了“反抗压迫权”“绝对言论自由”与“神圣财产权”背后的立法自相矛盾：例如《宣言》第 2 条刚把“自由、财产、安全、反抗压迫”奉为绝对不可侵犯的自然权，第 4、11、17 条却不得不接连补上“除法律规定情形外”的但书——边沁尖锐嘲讽，这无异于前脚高呼权利凌驾于法律之上，后脚又偷偷把裁量权全数交还给普通立法者。取而代之，边沁提出实在法应围绕**生计、富裕、平等与安全**四大从属功利目标精细权衡：其中**安全**（对合法预期与人身的稳定保障）居于优先地位，因为没有稳定法律预期，既无生产积累亦无真正自由；而任何权利冲突都须诉诸公开透明的功利辩论与选举问责，而非空喊神圣不可侵犯的口号。",
+              "editorialPassage": true,
+              "reference": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-2",
+              "readingNote": {
+                "title": "精读要点：彻底抛弃“自然权利”后，功利主义还能守住个人免受多数暴政吞噬的底线吗？",
+                "summary": "边沁把“安全”列为仅次于总功利的最高从属目标，并靠普选与舆论监督防范政府作恶，但这也凸显出功利权利始终具有“可依总体效用撤销”的条件性。",
+                "location": "Anarchical Fallacies, Art. IV–XVII（Bowring II:502–524）；对照边沁《民法典原理》四大从属目标",
+                "closeReading": "此处正好开启法哲学史上跨越两百年的核心论战：1）**边沁的现实洞见**：现代国际人权公约与宪法权利法案在实践中确实不得不附带各种“公共安全、公共卫生或比例原则”的限制条款，恰恰印证了边沁所言“不存在脱离制度权衡的零边界绝对权利”；2）**自由主义权利论者的强力反驳**：从密尔《功利主义》第 5 章对“权利作为社会理当强力保护的重大利益”的苦心修补，到当代德沃金（“权利作为王牌”）与罗尔斯（基本自由的词典式优先），批评者都追问边沁：如果少数人的言论或人身安全仅仅因为“大多数人觉得那样总体更满意”就可以合法取消，那么单靠功利计算而缺乏基本人权底线，终究难以抵御系统性的多数暴政。",
+                "sources": [
+                  {
+                    "label": "OLL · The Works of Jeremy Bentham, vol. 2",
+                    "url": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-2"
+                  },
+                  {
+                    "label": "SEP · Jeremy Bentham §4",
+                    "url": "https://plato.stanford.edu/entries/bentham/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "bentham:work:fragment-on-government",
+          "title": "政府片论",
+          "aliases": [
+            "A Fragment on Government",
+            "政府论断片"
+          ],
+          "year": "1776",
           "maturity": "guided",
-          "description": "提出环形透明监控建筑构想，展现启蒙功利理性向现代制度监控技术转化的复杂面向。",
-          "readingNote": null,
+          "description": "边沁一鸣惊人的首部公开著作，脱胎于对英国法学泰斗布莱克斯通《英国法释义》的长篇批注。全书以犀利明快的笔锋戳穿普通法崇古传统与“原始社会契约”虚构，首度将“最大多数人的最大幸福”奉为衡量政体优劣与臣民服从界限的根本公理，并严分“解说法理学”与“评判法理学”。",
+          "attribution": "1776 年匿名初版，1823 年边沁署名再版并补写长篇历史导言",
+          "edition": "UCL 标准批判版 A Comment on the Commentaries and A Fragment on Government（J. H. Burns & H. L. A. Hart 校订，1977/2008）；鲍林版 Vol. 1（pp. 221–295）；中文通行沈叔平译本",
+          "source": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-1",
+          "catalog": "https://plato.stanford.edu/entries/bentham/",
+          "readingNote": {
+            "title": "导读提示：为何边沁在《政府片论》中说读到休谟《人性论》时“眼上的鳞片顿时脱落”？",
+            "summary": "本书既是边沁宣告与自然法及社会契约论决裂的独立宣言，也清晰保存了他直接承接休谟效用论与霍布斯主权命令论的双重思想血脉。",
+            "location": "A Fragment on Government, Preface & Ch. I §§36–48（尤其 Ch. I §36 n. 论休谟《人性论》卷三；Bowring I:227–272）",
+            "closeReading": "细读《政府片论》有三处不可或缺的定位点：1）**序言的“两大法理学”划分**：边沁指出布莱克斯通把“解释现行法是什么”（expositorial jurisprudence）和“阿谀颂扬现行法多么完美”混为一谈，必须独立出立足功利原则的“评判法理学”（censorial jurisprudence）来大刀阔斧地改革恶法；2）**第 1 章对休谟的致敬与清算契约论**：边沁在著名注脚中追忆，正是读了休谟《人性论》卷三关于正义与效用的论证，才顿悟“原始契约”纯属无稽神话——公民服从政府不是因为祖先签过什么契约，而是因为“服从的益处大于反抗的恶害”；3）**政治社会与主权的实证定义**：承接霍布斯主权论，边沁以臣民对特定统治者的“习惯性服从”（habit of obedience）定义政治社会，为近代分析法实证主义（边沁—奥斯丁—哈特脉络）奠定最初基石。",
+            "sources": [
+              {
+                "label": "OLL · The Works of Jeremy Bentham, vol. 1 (Fragment on Government)",
+                "url": "https://oll.libertyfund.org/titles/bowring-the-works-of-jeremy-bentham-vol-1"
+              },
+              {
+                "label": "SEP · Jeremy Bentham §§1, 4",
+                "url": "https://plato.stanford.edu/entries/bentham/"
+              }
+            ]
+          },
           "sections": []
         }
       ]
@@ -4850,54 +6978,464 @@ window.philosophyAtlasData = {
       "dates": "约480–524",
       "era": "medieval",
       "domain": "religion",
-      "maturity": "catalog",
-      "summary": "“最后的罗马人与第一位经院哲学家”。波爱修将亚里士多德逻辑著作译注成拉丁文并开启中世纪共相之争；入狱待决之际写下的《哲学的慰藉》以永恒当下调和神圣预知与人类自由意志。",
+      "maturity": "deep",
+      "summary": "横跨古典晚古与拉丁中世纪的“最后的罗马人与第一位经院哲学家”。他立志把柏拉图与亚里士多德全集译为拉丁文并加以调和，虽因政争入狱受戮而未竟，其所留《波菲利〈导论〉》及《工具论》译注却垄断西欧六百年逻辑教育，并以“共相三问”引燃整个中世纪共相大论战；狱中绝笔《哲学的慰藉》以“永恒即对无限生命的同时完全占有”与条件必然性化解神圣预知与自由意志冲突，五篇《神学小册》更确立了“存在/所是”与“位格”等经院核心范畴。",
+      "scopeNote": "生于罗马显赫基督教贵族阿尼基乌斯氏族，精通希腊文古典哲学与数学四艺（最早系统提出 quadrivium“四艺”概念，著《算术导论》《音乐导论》）。在东哥特国王狄奥多里克朝历任执政官（510）与朝廷总管（Magister Officiorum，522），后因替被控通敌拜占庭的元老院同僚阿尔比努斯辩护而遭构陷叛国与行巫术罪，囚于帕维亚并于约 524/525 年遭处决。学术生涯分三大板块：一是以亚里士多德逻辑译注（《范畴篇》《解释篇》、波菲利《导论》及独立逻辑专著）为中世纪提供“旧逻辑”（Logica Vetus）文本基础；二是《神学小册集》（Opuscula Sacra，约 512–523），以严密亚里士多德逻辑与新柏拉图形而上学剖析三位一体、善与存在、基督位格问题；三是狱中绝笔《哲学的慰藉》（约 524），全书采“诗文交替体”（prosimetrum），竟然未显性引用一句圣经或基督名号，却成为中世纪注释最多、影响最广的哲学名篇。",
       "source": "https://plato.stanford.edu/entries/boethius/",
+      "additionalSources": [
+        {
+          "label": "SEP · The Medieval Problem of Universals",
+          "url": "https://plato.stanford.edu/entries/universals-medieval/"
+        },
+        {
+          "label": "SEP · Eternity in Christian Thought",
+          "url": "https://plato.stanford.edu/entries/eternity/"
+        },
+        {
+          "label": "SEP · Foreknowledge and Free Will",
+          "url": "https://plato.stanford.edu/entries/free-will-foreknowledge/"
+        },
+        {
+          "label": "IEP · Anicius Manlius Severinus Boethius",
+          "url": "https://iep.utm.edu/boethius/"
+        }
+      ],
+      "corpus": {
+        "note": "《哲学的慰藉》与五篇《神学小册》（Opuscula Theologica）的当代最高拉丁批判版为 Claudio Moreschini 校订的 Teubner/De Gruyter 版（2000/2005 修订）；经典拉英对照本为哈佛洛布古典丛书 LCL 74（H. F. Stewart, E. K. Rand & S. J. Tester 校译，1918 年初版已入公有领域）。《波菲利〈导论〉两部评注》标准拉丁版为 Samuel Brandt（CSEL 48, 1906），《解释篇两部评注》为 Karl Meiser（Teubner, 1877–1880）；《共相三问》英译通行 Paul Vincent Spade《Five Texts on the Mediaeval Problem of Universals》（Hackett 1994）。中文《哲学的慰藉》通行黄作、陈越、朱东华、王晓朝等译本。",
+        "references": [
+          {
+            "label": "SEP · Boethius 主条目",
+            "url": "https://plato.stanford.edu/entries/boethius/"
+          },
+          {
+            "label": "Project Gutenberg · The Theological Tractates and The Consolation of Philosophy（LCL 公有领域版）",
+            "url": "https://www.gutenberg.org/ebooks/13316"
+          },
+          {
+            "label": "OLL · The Consolation of Philosophy（H. R. James 英译 PDF）",
+            "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1178/Boethius_0543_EBk_v6.0.pdf"
+          },
+          {
+            "label": "The Logic Museum · Boethius 逻辑与评注文本库",
+            "url": "https://www.logicmuseum.com/wiki/Authors/Boethius"
+          }
+        ]
+      },
       "keywords": [
+        "共相三问",
+        "旧逻辑",
         "哲学的慰藉",
-        "永恒与预知",
-        "共相之争"
+        "命运之轮",
+        "天命与命运",
+        "神圣永恒",
+        "条件必然性",
+        "位格定义"
+      ],
+      "featuredWorkTitles": [
+        "波菲利《导论》评注与逻辑译注",
+        "哲学的慰藉",
+        "神学小册集"
       ],
       "themes": [
         {
+          "id": "boethius:theme:universals-logic",
+          "title": "共相三问、旧逻辑译注与拉丁哲学词汇奠基",
+          "guide": "借由翻译并双重评注波菲利《导论》与亚里士多德《范畴篇》《解释篇》，波爱修在希腊学术于西欧几近断绝的六世纪铸造了全套拉丁逻辑与形而上学核心术语；他在《波菲利〈导论〉第二评注》中展开波菲利悬而未决的“共相三问”，并给出承自阿芙罗狄西亚的亚历山大的抽象方案，直接引燃自阿伯拉尔至奥卡姆的千年共相之争。",
+          "workIds": [
+            "boethius:work:isagoge-commentary",
+            "boethius:work:theological-tractates"
+          ]
+        },
+        {
+          "id": "boethius:theme:fortune-highest-good",
+          "title": "命运之轮、虚假幸福批判与至善归神",
+          "guide": "身陷死牢、家破人亡之际，波爱修在《哲学的慰藉》卷一至卷三借哲学女神之口诊断自身失魂之病，指出变幻无常本就是“命运之轮”的固有本性，而财富、权位、名声与享乐皆属彼此割裂的虚假幸福；真正的完满幸福只能是不可分割的“至善”，且该至善在本体上与上帝本身完全同一。",
+          "workIds": [
+            "boethius:work:consolation",
+            "boethius:work:theological-tractates"
+          ]
+        },
+        {
           "id": "boethius:theme:eternity-freewill",
-          "title": "神圣永恒与人类自由意志",
-          "guide": "区分时间中的“绵延无尽”与超越时间的“永恒”（完整同时占有无限生命）：上帝在永恒当下“看见”而非“强迫”我们的自由选择。",
+          "title": "天命与命运之别、神圣永恒与人类自由意志",
+          "guide": "面对“既然全知上帝早已预见我的未来抉择，人类自由岂非空谈”的千古困局，波爱修先区分居于神圣理智中的单纯“天命”与展开于时间序列的“命运”，继而在卷五第 6 散文提出“永恒即对无限生命的同时完全占有”与“简单必然 vs 条件必然”的精妙区分：上帝从永恒当下直接“看见”我们的自由选择，并不强加因果必然。",
           "workIds": [
             "boethius:work:consolation"
           ]
         },
         {
-          "id": "boethius:theme:universals-logic",
-          "title": "共相问题与拉丁逻辑传承",
-          "guide": "评注波菲利《导论》时提出“属与种究竟独立实存还是仅存于心智”的三重追问，直接引燃整个中世纪经院哲学的共相大论战。",
+          "id": "boethius:theme:theological-ontology",
+          "title": "存在与所是之辨、三位一体关系与“位格”定义",
+          "guide": "五篇《神学小册》率先示范了以严密逻辑工具和公理方法处理基督教核心教义的“经院风格”：在《论三位一体》中用亚里士多德“关系”范畴解释三位何以不裂解神圣单纯性；在《论七公理》中提出“存在”（esse）与“所是者”（id quod est）之分（后世阿奎那亲撰评注）；在《驳欧提克斯》中将“位格”（persona）定格为“理性本性的个体实体”。",
           "workIds": [
+            "boethius:work:theological-tractates",
             "boethius:work:isagoge-commentary"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "boethius:theme:universals-logic",
+          "to": "boethius:theme:theological-ontology",
+          "label": "逻辑入神学",
+          "note": "波爱修将译注《范畴篇》与波菲利《导论》锻造出的实体、偶性、关系、属种与定义工具，直接引入《神学小册》用以澄清三位一体与基督二性一位的教义争端。"
+        },
+        {
+          "from": "boethius:theme:fortune-highest-good",
+          "to": "boethius:theme:eternity-freewill",
+          "label": "辩证升华",
+          "note": "在《哲学的慰藉》中，一旦确立“至善即上帝”，随即引爆更尖锐的神义论与自由难题：为何至善上帝治下好人受难？全知上帝的预见又如何不消灭人的自由？卷四与卷五正是对此逐层攀升的解答。"
+        },
+        {
+          "from": "boethius:theme:theological-ontology",
+          "to": "boethius:theme:fortune-highest-good",
+          "label": "善在合一",
+          "note": "《论七公理》证明受造物唯因分有至高第一善方得其善，这一新柏拉图式“存在与善同一”的形而上学支点，在《哲学的慰藉》卷三至卷四化作“恶乃无实存之匮乏”的哲学慰藉。"
+        },
+        {
+          "from": "boethius:theme:universals-logic",
+          "to": "boethius:theme:eternity-freewill",
+          "label": "模态支点",
+          "note": "卷五调和神圣预知与自由意志所依赖的“简单必然性 vs 条件必然性”工具，直接源自波爱修早年评注亚里士多德《解释篇》第 9 章“明日海战”未来偶然命题时锤炼出的模态逻辑。"
+        }
+      ],
       "works": [
         {
           "id": "boethius:work:isagoge-commentary",
           "title": "波菲利《导论》评注与逻辑译注",
-          "aliases": [],
+          "aliases": [
+            "In Isagogen Porphyrii Commenta",
+            "波菲利导论第二注疏",
+            "旧逻辑译注"
+          ],
           "year": "约508–520",
-          "maturity": "guided",
-          "description": "为早期中世纪拉丁世界保存了亚里士多德《范畴篇》《解释篇》与共相争论的核心文本基础。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "波爱修宏大“柏拉图—亚里士多德合译计划”中幸存下来的逻辑工程结晶。包括《波菲利〈导论〉》拉丁译本与两部详注、《范畴篇》与《解释篇》拉丁译注以及《论论题差异》等逻辑专论，在十二世纪新亚里士多德文本传入前，独力撑起整个拉丁中世纪的“旧逻辑”（Logica Vetus）课程与共相论争舞台。",
+          "attribution": "约 508–520 年陆续写成；含两版《波菲利〈导论〉评注》（先以对话体释维多利努斯旧译，后据波爱修本人重译本撰写更精深的《第二评注》）及两版《解释篇评注》",
+          "edition": "In Isagogen Porphyrii Commenta（Samuel Brandt 校订，CSEL 48, 1906）；In librum Aristotelis Peri hermeneias（Karl Meiser 校订，Teubner 1877–1880）；Spade 选译（1994）",
+          "source": "https://www.logicmuseum.com/wiki/Authors/Boethius",
+          "catalog": "https://plato.stanford.edu/entries/boethius/",
+          "readingNote": {
+            "title": "全书导读：为何一段区区数页的《波菲利〈导论〉第二评注》竟能牵动中世纪七百年的哲学大论战？",
+            "summary": "新柏拉图学者波菲利在《导论》开篇明智地把“属与种究竟如何存在”这三个烫手问题按下不表，波爱修却在《第二评注》中迎难而上给出精巧解答——而他的解答本身既埋下了实在论种子，也埋下了概念论与唯名论的伏笔。",
+            "location": "In Isagogen Porphyrii Commenta, editio secunda, Book I §§10–11（Brandt 1906:159–167）",
+            "closeReading": "理解波爱修在经院逻辑史上的枢纽地位，须把握两点历史实情：1）**六百年间的“逻辑独木桥”**：从公元 524 年波爱修遇害到 12 世纪中叶亚里士多德其余《工具论》重现西欧，拉丁世界几乎只靠波爱修翻译评注的《导论》《范畴篇》《解释篇》及其关于三段论与论题学的自撰教科书研习逻辑，后世沿用的 *substantia*（实体）、*accidens*（偶性）、*subiectum*（主词/主体）、*universale*（共相）、*contingens*（偶然）等拉丁哲学核心词汇，大半经他之手定型；2）**悬置柏拉图与亚里士多德之争的微妙收尾**：波爱修在《第二评注》里先借阿芙罗狄西亚的亚历山大之说提出温和抽象方案，却在段末特意补了一句“我此处遵从亚里士多德之见并非因我判定柏拉图错了，而是因为波菲利《导论》原是为亚里士多德《范畴篇》作序”——这句充满悬念的留白直接诱发了香浦的威廉与阿伯拉尔的针锋相对。",
+            "sources": [
+              {
+                "label": "SEP · Boethius §2",
+                "url": "https://plato.stanford.edu/entries/boethius/"
+              },
+              {
+                "label": "SEP · The Medieval Problem of Universals §2",
+                "url": "https://plato.stanford.edu/entries/universals-medieval/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "boethius:work:isagoge-commentary:sec:three-questions-universals",
+              "kind": "chapter",
+              "name": "《波菲利〈导论〉第二评注》卷一 §§10–11·共相三问与抽象解法",
+              "title": "《波菲利〈导论〉第二评注》卷一 §§10–11·共相三问与抽象解法",
+              "location": "In Isagogen Porphyrii Commenta (editio secunda), Lib. I §§10–11（CSEL 48:159–167）",
+              "text": "波菲利在《导论》开篇曾抛出三个高深难题并宣布暂不作答：① 属与种（如“动物”“人”）究竟是**独立实存的事物，还是仅存于纯粹理智概念之中**？② 若它们实存，究竟是**有形体的还是无形体的**？③ 若无形体，它们是**脱离可感物独立存在，还是寓于可感物之中并依附于可感物**？波爱修在《第二评注》中先以犀利归谬证明“共相绝不可能是单个实在事物”——因为任何实存之物在数量上必是“一”，绝不可能在同一时刻完整地为众多殊相共同拥有而不被割裂。但若共相只是理智虚构，岂不沦为虚假空想？波爱修借**抽象**（abstractio）化解困局：正如几何学家能将一条“线”从实体物体中抽离出来单独思考而不致作假，理智也能从众多相似个体（苏格拉底、柏拉图）中抽取出它们共享的**实质相似性**——因此，**属与种就其存在方式而言是可感与个别的，就其被理智思考的方式而言则是无形与普遍的**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/universals-medieval/",
+              "readingNote": {
+                "title": "精读要点：“同一本性在物中为个别、在心中为普遍”——波爱修如何既封杀极端实在论又保留知识客观性？",
+                "summary": "波爱修的“几何线条抽象类比”区分了“错误拼凑”（如臆造人马兽）与“合法分解抽象”（抽离共性），既拒绝了脱离个体的实在共相，也拒绝把共相贬为胡乱编造。",
+                "location": "In Isag. II, I.10–11（CSEL 48:161–167；Spade 1994:20–25）",
+                "closeReading": "细读 §§10–11 须抓住两处直接催生 12 世纪阿伯拉尔革命的细微裂缝：1）**反对“一物同时为众物所共有”的三重反证**：波爱修指出，共享之物要么像奴隶一样各分一部分（则每人不再是完整的人），要么像戏剧演出一样依次轮用（则不能同时构成众人的本质），要么像公共剧场一样人人同时观赏却不构成观看者的实体；既然属与种必须同时、完整、实质地构成每个个体，共相就不可能是某种独立的物理或形而上实体；2）**隐藏的含混点**：波爱修宣称“这同一个本性（similitudo）寓于个体中是单数的，被理智抽象后变成普遍的”，但究竟何谓个体间客观的“相似性”？阿伯拉尔在《初学逻辑学》中正是逐字抓住波爱修这几页评注，一边借波爱修的反证痛击香浦的威廉的实在论，一边进一步将“共同本质”彻底降维为非实体性的**“状态”（status）**与普遍述谓语词。",
+                "sources": [
+                  {
+                    "label": "SEP · The Medieval Problem of Universals §2",
+                    "url": "https://plato.stanford.edu/entries/universals-medieval/"
+                  },
+                  {
+                    "label": "SEP · Porphyry",
+                    "url": "https://plato.stanford.edu/entries/porphyry/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "boethius:work:isagoge-commentary:sec:organon-latin-terminology",
+              "kind": "chapter",
+              "name": "《范畴篇》《解释篇》译注与“旧逻辑”奠基·术语体系与未来偶然命题",
+              "title": "《波菲利〈导论〉评注与逻辑译注》·《范畴篇》《解释篇》译注、拉丁术语与未来偶然命题",
+              "location": "In Categorias Aristotelis；In Peri Hermeneias（editio secunda, 尤其 Lib. III 释第 9 章“明日海战”）",
+              "text": "在翻译并评注亚里士多德《范畴篇》与《解释篇》的过程中，波爱修完成了一项深刻塑造西方哲学语言的基础工程：他一反西塞罗偏重修辞优雅的意译传统，坚持**逐字精准对应希腊哲学概念**，为拉丁语系统铸造了实体、偶性、质料、形式、主词、谓词与模态等一整套标准化词汇，使拉丁语首次具备承担精密逻辑与形而上学推理的表达力。尤为关键的是在《解释篇第二评注》释第 9 章“明日是否发生海战”的经典长论中，波爱修系统剖析了**“真值确定性”与“因果必然性”**的差异，主张关于未来偶然事件的断言虽必一真一假，但其真假在事发前尚未“确定地”（definite）分配，以此保卫行动的偶然余地——这份对模态区分的精湛把控，正是他在狱中写就《哲学的慰藉》卷五的逻辑底稿。",
+              "editorialPassage": true,
+              "reference": "https://www.logicmuseum.com/wiki/Authors/Boethius",
+              "readingNote": {
+                "title": "精读要点：从“明日海战”到“论题学”——波爱修逻辑遗产如何为经院辩论术奠基？",
+                "summary": "波爱修不仅传递了亚里士多德，还把斯多葛派与西塞罗的假言三段论、论题学（Topica）整合进拉丁逻辑教材，造就了中世纪大学辩证法的基本武器库。",
+                "location": "In Peri Hermeneias II, Lib. III（Meiser 1880:185–250）；De Topicis Differentiis",
+                "closeReading": "读波爱修逻辑著作时常被忽略但极其关键的两点历史贡献：1）**语义三角（语词—心灵概念—事物）的定型**：在《解释篇评注》中，波爱修将亚里士多德开篇的语义关系定格为“口语符号首先指称心灵中的理解（intellectus），并经由理解指称事物”，这套语义框架后来成为阿伯拉尔、阿奎那与奥卡姆语言哲学的共同出发点；2）**《论论题差异》与经院论证规则**：除了亚里士多德直言三段论，波爱修还撰写了《论假言三段论》与《论论题差异》（De Topicis Differentiis），系统总结了“最大命题”（maximae propositiones）这一辩论公理工具，12 世纪的阿伯拉尔正是在评注波爱修《论论题差异》时建构起了自己极具现代色彩的蕴涵逻辑理论。",
+                "sources": [
+                  {
+                    "label": "SEP · Medieval Theories of the Categories",
+                    "url": "https://plato.stanford.edu/entries/medieval-categories/"
+                  },
+                  {
+                    "label": "SEP · Medieval Theories of the Syllogism",
+                    "url": "https://plato.stanford.edu/entries/medieval-syllogism/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "boethius:work:consolation",
           "title": "哲学的慰藉",
-          "aliases": [],
+          "aliases": [
+            "De Consolatione Philosophiae",
+            "The Consolation of Philosophy",
+            "哲学的安慰"
+          ],
           "year": "524",
-          "maturity": "guided",
-          "description": "狱中写就的诗文交替名著，借哲学女神之口抚慰命运无常之痛，并给出调和神圣预知与自由意志的经典论证。",
+          "maturity": "deep",
+          "description": "西方古典晚期最具震撼力的狱中哲理名著。在帕维亚铁窗待决的最后岁月中，波爱修以诗文交替的五卷对话，写下受冤囚徒与降临牢房的“哲学女神”层层剥离痛苦的辩证升华之路：从认清“命运之轮”的必然无常，攀升至勘破虚假幸福、证成“至善即上帝”与“恶乃无力”，终极落脚于借神圣“永恒”与条件必然性调和上帝全知与人类自由意志的千古名论。",
+          "attribution": "约 524 年写于帕维亚狱中待决之际，全书五卷，共 39 篇散文与 39 首韵诗交替编排",
+          "edition": "五卷诗文交替本（Prosa & Metrum）；标准拉丁批判版 Claudio Moreschini（Teubner/De Gruyter 2005）；洛布版 LCL 74（Stewart, Rand & Tester）；中文通行黄作、陈越、朱东华等译本",
           "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1178/Boethius_0543_EBk_v6.0.pdf",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://www.gutenberg.org/ebooks/14328",
+          "readingNote": {
+            "title": "全书导读：身为虔诚基督徒的波爱修，为何在临刑前的《哲学的慰藉》中竟对圣经与基督只字未提？",
+            "summary": "这不是信仰动摇，而是刻意的哲学方法论抉择：波爱修要检验，单凭苏格拉底、柏拉图、斯多葛与新柏拉图主义的纯粹人类理性，究竟能在绝境中为受苦灵魂提供多深的慰藉与真理。",
+            "location": "De Consolatione Philosophiae, Lib. I–V（Moreschini 2005:1–162）",
+            "closeReading": "全书是一部结构严密如交响乐的**哲学疗愈阶梯**（从低阶“温和药剂”逐步过渡到高阶“猛烈药剂”）：1）**卷一诊断**：囚徒自怜失忆，哲学女神驱逐只会助长悲情的诗艺缪斯，借三道考题查明病因——他虽记得世界由上帝掌管，却忘了“世界的终极目的”与“人自己的真正本质”；2）**卷二去执**：用斯多葛与修辞辩护驯服对财富、荣誉与“命运之轮”的留恋；3）**卷三登峰**：借柏拉图式辩证法与著名的卷三第 9 诗《永恒主宰颂》（*O qui perpetua*，直承柏拉图《蒂迈欧篇》）抵达“至善即唯一上帝”的高峰；4）**卷四神义与卷五自由**：正面迎战“恶人得意、善人受冤”与“全知预见消灭自由”两座终极险峰。尤其注意诗歌（Metra）并非文饰插曲，而是凝聚形而上学直觉与情感升华的核心枢纽。",
+            "sources": [
+              {
+                "label": "SEP · Boethius §6",
+                "url": "https://plato.stanford.edu/entries/boethius/"
+              },
+              {
+                "label": "Project Gutenberg · The Consolation of Philosophy",
+                "url": "https://www.gutenberg.org/ebooks/14328"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "boethius:work:consolation:sec:book1-2-fortune-wheel",
+              "kind": "chapter",
+              "name": "卷一至卷二·哲学女神驱逐缪斯、精神诊断与“命运之轮”",
+              "title": "《哲学的慰藉》卷一至卷二·哲学女神驱逐缪斯、精神诊断与“命运之轮”",
+              "location": "Lib. I, Prosa 1–6 & Lib. II, Prosa 1–8（尤其 I.6 精神诊断三问与 II.2 命运女神辩护辞）",
+              "text": "卷一开篇，憔悴待决的波爱修正在哀歌缪斯陪伴下悲叹无辜蒙冤，一位头顶苍穹、长袍下摆绣着希腊字母 **Π**（实践哲学）与上襟绣着 **Θ**（理论哲学）、中间以阶梯相连的庄严**哲学女神**降临囚室，断然斥走只会用甜蜜毒药加重失魂的诗艺缪斯。面对囚徒痛诉自己效法柏拉图“哲学家涉政以免恶人掌权”的教诲却换来死狱，女神在卷一第 6 散文以三问诊断其“失忆症”：你仍记得宇宙有神圣主宰，却忘了人究竟是什么、宇宙的终极目的何在。卷二随即施以第一味药剂——女神干脆替**命运女神**（Fortuna）开口辩护：财富、权位与名望本就是我随手借予又随时收回的玩物，**“流变无常恰恰是我恒定不变的本性”**；你既然曾自愿登上高速旋转的**命运之轮**（rota Fortunae），就没有理由在转到轮底时指责车轮停不下来，唯有转向你内心不可被外物夺走的自我主权，方能免于外在兴衰奴役。",
+              "editorialPassage": true,
+              "reference": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1178/Boethius_0543_EBk_v6.0.pdf",
+              "readingNote": {
+                "title": "精读要点：从“衣袍撕裂的哲学女神”到“逆境比顺境更诚实”的斯多葛式疗愈",
+                "summary": "哲学女神被各派狂徒撕扯却依然挺立的衣袍象征古典哲学的统一性，而卷二末尾“逆境揭穿伪友、显现真友”的反转则为卷三追求不可丧失的至善做好心理铺垫。",
+                "location": "Consolation, I.1（Π 与 Θ 阶梯长袍）, I.4（引柏拉图《理想国》）, I.6 & II.1–8",
+                "closeReading": "精读前两卷须留意三处极其精巧的象征与论证设计：1）**衣袍上 Π 到 Θ 的阶梯（I.1）**：下摆 Π（*praxis*）经阶梯通往上端 Θ（*theoria*），预告整部《慰藉》正是引导灵魂从悲痛失序的实践伦理逐步攀升至神圣永恒的理论沉思，而被撕碎带走的布片暗讽伊壁鸠鲁派与斯多葛派各执一端；2）**“幸福不在外物而在自足”（II.4–5）**：女神以苏格拉底式反问拆解世俗财富——宝石的闪耀属于石头而非佩戴者，黄金聚于一人便必夺自众人，真正属于你的善绝不可能像财宝一样被人劫走或因政变丧失；3）**逆境的启示价值（II.8）**：顺境用虚假甜蜜蒙蔽人心，逆境却用冷酷清醒教会人分辨谁是攀附权势的酒肉之交、谁是患难与共的挚友——因而从哲学眼光看，厄运竟比好运更能造福灵魂。",
+                "sources": [
+                  {
+                    "label": "SEP · Boethius §6.1",
+                    "url": "https://plato.stanford.edu/entries/boethius/"
+                  },
+                  {
+                    "label": "IEP · Boethius",
+                    "url": "https://iep.utm.edu/boethius/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "boethius:work:consolation:sec:book3-highest-good",
+              "kind": "chapter",
+              "name": "卷三（含第 9 诗 *O qui perpetua*）·驳五种残缺幸福与“至善即上帝”",
+              "title": "《哲学的慰藉》卷三（含第 9 诗 *O qui perpetua*）·驳五种残缺幸福与“至善即上帝”",
+              "location": "Lib. III, Prosa 1–12 & Metrum 9（O qui perpetua mundum ratione gubernas）",
+              "text": "卷三进入全书哲理的中央顶峰，直奔“何为真正幸福（beatitudo）”的核心追问。哲学女神把凡人汲汲营营的五大目标——**财富（求自足）、权位（求尊严）、王权（求力量）、声名（求显耀）与享乐（求喜乐）**——逐一剥皮：人们并非追求恶，而是把原本一体不可分割的完满幸福拆成了五块相互冲突的碎片（例如积攒财富反惹窃贼焦虑，大权在握却时刻防备刺客），结果追逐局部碎片反而失去整体。在著名的中心祷诗**卷三第 9 诗《永恒主宰颂》**（凝缩柏拉图《蒂迈欧篇》创世宇宙论的 28 行六步格杰作）之后，女神在卷三第 10 散文完成决定性形而上学跃升：既然世间一切残缺之善皆预设着完满无缺的**至善**，而没有任何事物能比万有本原更善，那么**完满幸福、至善与上帝本身在实体上彻底同一**——人唯有通过分有神圣至善（divinitas），方能抵达真正不可动摇的幸福。",
+              "editorialPassage": true,
+              "reference": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1178/Boethius_0543_EBk_v6.0.pdf",
+              "readingNote": {
+                "title": "精读要点：卷三第 9 诗《永恒主宰颂》与“由不完满推证至善”如何沟通柏拉图与经院神学？",
+                "summary": "卷三不仅以“残缺碎片论”优雅重构了亚里士多德与新柏拉图幸福观，其第 10 散文“万有皆趋向善与一”的论证更直接预示了安瑟伦《独白》的存在等级推证。",
+                "location": "Consolation, III.2–9（五种虚假幸福）, III.m9（《蒂迈欧篇》缩影）, III.10–12（至善与上帝同一）",
+                "closeReading": "精读卷三可把握三处思想史枢纽：1）**“卷三第 9 诗”的中世纪至尊地位**：全诗以“你以永恒理性统御世界，作为万有创造者令时间从永恒流淌，自身恒定不动却令万物运转”起笔，将柏拉图《蒂迈欧篇》的造物主（Demiurge）、世界灵魂与善的理念无缝熔入基督教一神宇宙观，整个中世纪竟涌现出数十部专门只注释这一首 28 行短诗的哲学专著；2）**“一”与“善”的互换（III.11）**：女神证明凡存在者只要解体分裂就即刻毁灭，故万有本能趋向维系统一，而“一”与“善”正是同一实体的两面；3）**“凡幸福者皆因分有而成神”（III.10）**：波爱修大胆借用新柏拉图与东方教父的“神化”（deification）语汇，同时谨守“本性上上帝唯一，人仅凭分有（participatione）成善”的本体边界。",
+                "sources": [
+                  {
+                    "label": "SEP · Boethius §6.2",
+                    "url": "https://plato.stanford.edu/entries/boethius/"
+                  },
+                  {
+                    "label": "SEP · Divine Simplicity",
+                    "url": "https://plato.stanford.edu/entries/divine-simplicity/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "boethius:work:consolation:sec:book4-providence-fate",
+              "kind": "chapter",
+              "name": "卷四·恶的无力性、“天命”（Providentia）与“命运”（Fatum）同心圆",
+              "title": "《哲学的慰藉》卷四·恶的无力性、“天命”（Providentia）与“命运”（Fatum）同心圆",
+              "location": "Lib. IV, Prosa 1–7（尤其 IV.2–4 恶人实乃无力、IV.6 天命与命运的同心圆车轮喻）",
+              "text": "卷三刚证成全善全能的上帝统御宇宙，囚徒在卷四开篇立即抛出最刺心的神义论反诘：**倘若至善主宰一切，为何世间仍有恶，且恶人偏偏高居庙堂、善人反遭囚杀？**哲学女神给出双层震耳解答：首先在卷四第 2–4 散文重演柏拉图《高尔吉亚篇》悖论——一切人本性上皆趋向善，恶人偏离至善与存在本身，实质上陷入了**本体论上的“无力”**（impotentia）与自我降格为兽类；恶人作恶不受惩罚反而是最大的不幸，因为公正惩戒恰是矫正灵魂病态的良药。其次在卷四第 6 散文，女神提出著名的**同心圆模型**厘清**天命**（Providentia）与**命运**（Fatum）之别：**天命**是驻守神圣理智高塔中单纯不动、一眼统摄全局的蓝图，如同静立不动的圆心；**命运**则是天命蓝图在时空流转中层层展开的因果链条，如同环绕圆心旋转的同心圆环——灵魂越贴近神圣圆心，越不受外在命运流转的摆布；而人间看似荒谬的顺逆遭遇，实皆是天命借命运之手对不同灵魂量身配制的试炼或药石。",
+              "editorialPassage": true,
+              "reference": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1178/Boethius_0543_EBk_v6.0.pdf",
+              "readingNote": {
+                "title": "精读要点：“离圆心越近，受命运摆布越少”——波爱修如何用几何同心圆收编宿命论？",
+                "summary": "命运并非凌驾于上帝之上的盲目星辰铁律，而是神圣天命在时间里的投影；由此，人的自由与尊严恰恰在于借理性向圆心靠拢。",
+                "location": "Consolation, IV.2–4（恶人无力与恶即非存在）& IV.6（Providentia 与 Fatum 之辨）",
+                "closeReading": "精读卷四须辨明两处极富穿透力的哲思：1）**对“恶即匮乏”（privatio boni）的严密化**：承接普罗提诺与奥古斯丁，波爱修并非闭眼否认酷刑与谋杀的现实痛苦，而是指出“恶”没有独立于善的肯定性本体根基——行恶不是能力的展露，而是灵魂理智与意志的瘫痪（就像跛足不是行走的能力而是行走能力的缺失），故“恶人能作恶”恰证明其软弱而非强大；2）**“一切命运都是好的”（IV.7）的震撼结论**：如果所有外在际遇最终皆由至善天命调度，那么凡临到善人或正在向善者身上的厄运皆是磨砺德性的工具，临到恶人身上的厄运则是警醒惩戒——卷四由此把全书从“抱怨命运不公”彻底推入卷五的终极决战：如果天命与命运织成了如此严密的因果天网，**人类自由意志还有立足之地吗？**",
+                "sources": [
+                  {
+                    "label": "SEP · Boethius §6.3",
+                    "url": "https://plato.stanford.edu/entries/boethius/"
+                  },
+                  {
+                    "label": "Project Gutenberg · The Consolation of Philosophy",
+                    "url": "https://www.gutenberg.org/ebooks/14328"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "boethius:work:consolation:sec:book5-eternity-freewill",
+              "kind": "chapter",
+              "name": "卷五（尤其第 6 散文）·神圣“永恒”定义、认识者模式原则与条件必然性",
+              "title": "《哲学的慰藉》卷五（尤其第 6 散文）·神圣“永恒”定义、认识者模式原则与条件必然性",
+              "location": "Lib. V, Prosa 3–6（尤其 V.4 认识者模式原则、V.6 永恒定义与两种必然性区分）",
+              "text": "卷五正面迎战哲学与神学史上最冷峻的二难推理：若上帝全知无误地预见我明日必做某事，那么该事必不能不发生；若它必然发生，我的**自由意志**与道德奖惩岂不化为泡影？哲学女神在卷五第 4–6 散文动用三把精密手术刀解开死结：第一，立起**“认识者模式原则”**——一切事物不是按被认识者自身的本性被认识，而是按**认识者的认知能力**被认识（感官、想象、理性与神圣直智逐级跃升）；第二，在卷五第 6 散文写下传诵千年的**永恒（aeternitas）经典定义**：**“永恒即是对无始无终之生命的同时而完满的占有”（interminabilis vitae tota simul et perfecta possessio）**，它绝非在时间线上无限拉长的“绵延无尽”（perpetuitas），而是站在时间之外、将过去现在未来一览无余地收摄于一个“永恒当下”的俯瞰；第三，区分**简单必然性**（如人皆有一死）与**条件必然性**（如“假如我此刻正看见你在行走，那么你正在行走必然为真”，但这丝毫不强迫你迈出脚步）。同理，上帝在永恒当下“看见”你自由作出的明日抉择，只赋予它“被看见即如此”的条件必然，而绝未剥夺你行动本性的自由偶然。",
+              "editorialPassage": true,
+              "reference": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1178/Boethius_0543_EBk_v6.0.pdf",
+              "readingNote": {
+                "title": "精读要点：“永恒当下”与“看人散步”类比，真的彻底解决了全知与自由的冲突吗？",
+                "summary": "波爱修把上帝的知识从“提前预测”（praevidentia）改写为“高处俯视”（providentia），奠定了从安瑟伦、阿奎那直至当代分析宗教哲学的“永恒论”主流解答。",
+                "location": "Consolation, V.4（认识者模式原则）& V.6（aeternitas 定义、简单必然 vs 条件必然；Moreschini 2005:155–162）",
+                "closeReading": "精读卷五第 6 散文应抓住三个决定性推进与一项后世悬案：1）**区分永恒（aeternitas）与绵延（perpetuitas）**：即便按柏拉图或亚里士多德假设宇宙在时间里无始无终，世界依然只能一秒接一秒地丧失过去、等待未来，绝无法“同时占有全部生命”；唯有上帝超越时间流逝，故其对未来的认识并非从“昨天”锁定“明天”，从而绕开了“过去不可改变故未来随之锁死”的宿命陷阱；2）**“马车夫与旁观者”类比**：正如站在山巅俯视赛马场不会强迫车手向左或向右拐弯，上帝从永恒高塔注视一切时间点也不对人的自由意志施加外力；3）**后世检视的张力**：托马斯·阿奎那在《神学大全》I, q.10 与 q.14 全盘吸纳了波爱修的永恒定义，但现代哲学家仍追问——如果上帝不仅在永恒中“观看”世界，而且还是创造并维系万有的第一因，那么“旁观者观看散步”的类比是否低估了神圣因果对人类意志的介入？这一追问至今仍在当代自由意志论战中回荡。",
+                "sources": [
+                  {
+                    "label": "SEP · Eternity in Christian Thought §3",
+                    "url": "https://plato.stanford.edu/entries/eternity/"
+                  },
+                  {
+                    "label": "SEP · Foreknowledge and Free Will §2.1",
+                    "url": "https://plato.stanford.edu/entries/free-will-foreknowledge/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "boethius:work:theological-tractates",
+          "title": "神学小册集",
+          "aliases": [
+            "Opuscula Sacra",
+            "Opuscula Theologica",
+            "Theological Tractates",
+            "神学短论集"
+          ],
+          "year": "约512–523",
+          "maturity": "deep",
+          "description": "波爱修以严密亚里士多德逻辑与新柏拉图公理方法撰写的五篇神学短论合集（其中《论三位一体》《论七公理》《驳欧提克斯与涅斯托里》影响尤为深远）。它首创以精准哲学分析辨析三位一体关系、受造物存在与善之区分、以及“位格”（persona）定义，被十二世纪沙特尔学派与十三世纪托马斯·阿奎那奉为反复评注的经院奠基文本。",
+          "attribution": "共五篇：I.《论三位一体》（De Trinitate）、II.《论父、子、圣灵能否就神性作实体述谓》、III.《论实体何以就其存在而善》（习称《论七公理》De Hebdomadibus）、IV.《论公教信仰》（作者归属曾有争议，今多肯定）、V.《驳欧提克斯与涅斯托里》（Contra Eutychen）",
+          "edition": "标准拉丁批判版 Claudio Moreschini（Teubner/De Gruyter 2005）；洛布拉英对照版 LCL 74（Stewart, Rand & Tester，1918 年初版已入公有领域）",
+          "source": "https://www.gutenberg.org/ebooks/13316",
+          "catalog": "https://plato.stanford.edu/entries/boethius/",
+          "readingNote": {
+            "title": "全书导读：五篇薄薄的《神学小册》如何直接催生了阿奎那的“存在与本质区分”与中世纪公理神学？",
+            "summary": "若说《逻辑译注》给了中世纪思维工具、《哲学的慰藉》给了中世纪心灵指南，五篇《神学小册》则直接示范了把哲学逻辑嫁接到基督教神学的“经院范式”。",
+            "location": "Opuscula Sacra I, III, V（Moreschini 2005:165–241；LCL 74:2–127）",
+            "closeReading": "中世纪拉丁哲学史上最耐人寻味的思想接力之一，就是托马斯·阿奎那一生仅亲手逐句评注过两部非亚里士多德、非伪狄奥尼修斯的独立哲学著作，而这两部恰好都是波爱修的《神学小册》——即《论三位一体》与《论七公理》！1）在《论三位一体》中，波爱修不仅确立了物理、数学与神学三门思辨科学的经典划分，更示范了如何用亚里士多德十范畴辨析“实体合一而关系有别”；2）在《论七公理》中，他罕见地模仿欧几里得几何先列出九条公理，借 *esse*（存在）与 *id quod est*（所是者）的差异破解“受造物如何既非绝对之善又就其存在而言是善的”难题；3）在《驳欧提克斯》中，他锤炼出的“位格”定义统治了整个拉丁哲学与法学传统逾千年。",
+            "sources": [
+              {
+                "label": "SEP · Boethius §5",
+                "url": "https://plato.stanford.edu/entries/boethius/"
+              },
+              {
+                "label": "Project Gutenberg · The Theological Tractates (LCL 74)",
+                "url": "https://www.gutenberg.org/ebooks/13316"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "boethius:work:theological-tractates:sec:de-trinitate",
+              "kind": "chapter",
+              "name": "《论三位一体》·思辨科学三分、十范畴入神性与“关系”区分位格",
+              "title": "《神学小册集·论三位一体》·思辨科学三分、十范畴入神性与“关系”区分位格",
+              "location": "De Trinitate（Opusculum I）, §§2–6（LCL 74:8–31）",
+              "text": "面对“父、子、圣灵各是上帝，何以不是三位上帝而是一位上帝”的逻辑尖刺，波爱修先在第 2 节确立思辨科学的三重分域——**自然哲学**（处理运动且不离质料的形式）、**数学**（抽象考察不离质料却不动的形式）与**神学**（沉思无质料亦无运动的纯粹形式），指明上帝是无任何质料与偶性复合的**纯形式与纯存在**。继而在第 4–6 节，他把亚里士多德《范畴篇》的**十范畴**逐一施用于上帝：当实体、数量、性质等内在范畴述谓神性时，它们因神圣单纯性而彼此同一（上帝之伟大即上帝本身）；唯有**“关系”**（ad aliquid）范畴本身既不增减事物实体，又能成立实在区分（如同“左与右”或“父与子”）。由此得出奠基性的经院定理：**“实体保守其一，关系繁衍其三”（Substantia continet unitatem, relatio multiplicat trinitatem）。**",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/13316",
+              "readingNote": {
+                "title": "精读要点：从奥古斯丁直觉到亚里士多德范畴分析——波爱修如何奠定经院神学的语言纪律？",
+                "summary": "波爱修在序言坦承继承奥古斯丁《论三位一体》的洞见，但他首次用系统化范畴论语法把“关系区分”改造成可严格推理的经院逻辑命题。",
+                "location": "De Trinitate, Preface & §§2, 4–6（Moreschini 2005:165–181）",
+                "closeReading": "精读本篇需注意两项深刻影响阿奎那与中世纪大学教育的遗产：1）**思辨科学三分法（§2）**：阿奎那著名的《评波爱修〈论三位一体〉》第 5–6 题（专论人类科学分科与抽象层级）正是逐句围绕本篇第 2 节展开的，确立了自然哲学、数学与形而上学/神学各自独特的方法论边界；2）**“纯形式”（forma sine materia）与数字差别的源头**：波爱修在第 1–2 节阐明，同类个体（如三个人）在数量上之所以相异，根源在于偶性（尤其是占据不同空间位置）；上帝既无质料亦无偶性，因此不能像三个并列的人那样按实体计数为“三个神”，三位之间的区分只能纯粹建立在源出关系之上。",
+                "sources": [
+                  {
+                    "label": "SEP · Boethius §5.1",
+                    "url": "https://plato.stanford.edu/entries/boethius/"
+                  },
+                  {
+                    "label": "SEP · Medieval Theories of the Categories",
+                    "url": "https://plato.stanford.edu/entries/medieval-categories/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "boethius:work:theological-tractates:sec:de-hebdomadibus",
+              "kind": "chapter",
+              "name": "《论七公理（实体何以善）》·公理演绎法与“存在”（esse）和“所是者”之辨",
+              "title": "《神学小册集·论七公理》·公理演绎法与“存在”（esse）和“所是者”（id quod est）之辨",
+              "location": "Quomodo Substantiae in eo quod sint bonae sint（De Hebdomadibus, Opusculum III）, 公理 I–IX 与正文（LCL 74:38–51）",
+              "text": "执事约翰来信请教一个极易导向泛神论的形而上学难题：**“实体既非实体性之善（即非上帝本身），何以单就其存在而言便是善的？”**因为若受造物凭实体本身为善，它就与上帝无异；若仅靠外在分有为善（如同白物分有白色），那它单就自身存在而言就不必是善的。波爱修破天荒地仿照几何学先立下**九条自明公理**，核心即第二条公理：**“存在（esse）与所是者（id quod est）不同”**——唯有绝对单纯的第一本原（上帝）其“存在”与“所是”完全合一，一切受造复合体则既有其所是，又领受其存在。波爱修随后做了一个精妙的思想实验：倘若在心智中暂且抽离第一至善，受造物即便仍是善的，其“善”与“存在”也会分道扬镳；**唯有因为受造物的整个存在本身就是直接从第一至善的意志流溢而来的，受造物才既“就其存在而言是善的”，又不等于“实体性至善本身”。**",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/13316",
+              "readingNote": {
+                "title": "精读要点：波爱修的“存在（esse）vs 所是者（id quod est）”等同于阿奎那的“存在实现 vs 本质”吗？",
+                "summary": "历史考证与阿奎那评注之间存在着饶有兴味的创造性转化：波爱修原初更偏向“抽象形式 vs 具体复合体”之分，阿奎那则借此跃升为存在实现（esse）与本质（essentia）的实在区分。",
+                "location": "De Hebdomadibus, Axioms II, VII–VIII & 思想实验段（LCL 74:40–49）",
+                "closeReading": "精读这篇仅一千余词却极其烧脑的杰作，可体会中世纪哲学的两重魅力：1）**公理化神学方法的先河**：波爱修在开篇仿欧几里得《几何原本》列举“公共概念”（communes animi conceptiones）作为推演前提，开创了中世纪公理演绎法传统（后来经沙特尔学派、里尔的阿兰一直回响到斯宾诺莎《伦理学》的几何顺序）；2）**阿奎那对波爱修的创造性诠释**：现代学者指出，波爱修在《论七公理》中用 *esse* 指的往往是使一物成其所是的“构成形式”（如人性），用 *id quod est* 指承载该形式的具体个体（如某个人）；而托马斯·阿奎那在《评波爱修〈论七公理〉》与《论存在者与本质》中，将这一对概念深化为**存在实现（actus essendi）与本质潜能**的形而上学根本区分，从而将波爱修的短论铸成了托马斯存在论的奠基石。",
+                "sources": [
+                  {
+                    "label": "SEP · Boethius §5.2",
+                    "url": "https://plato.stanford.edu/entries/boethius/"
+                  },
+                  {
+                    "label": "Project Gutenberg · The Theological Tractates (De Hebdomadibus)",
+                    "url": "https://www.gutenberg.org/ebooks/13316"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "boethius:work:theological-tractates:sec:contra-eutychen-persona",
+              "kind": "chapter",
+              "name": "《驳欧提克斯与涅斯托里》·“位格”（Persona）经典定义与基督二性之辨",
+              "title": "《神学小册集·驳欧提克斯与涅斯托里》·“位格”（Persona）经典定义与基督二性之辨",
+              "location": "Contra Eutychen et Nestorium（Opusculum V）, §§1–4（LCL 74:72–97）",
+              "text": "针对五至六世纪撕裂东西方教会的基督论争端——涅斯托里因承认基督兼具神人二性而滑向“两位格”，欧提克斯因坚持基督仅有一位格而滑向“单一本性”——波爱修指出双方病根皆在于混淆了**“本性”（natura）与“位格”（persona）**两个哲学概念。他先逐层剖析“本性”的四重含义，最终锁定与亚里士多德逻辑接轨的定义（“赋予每一事物独特构造的种差”）；继而在第 3 节排除偶性、无生命体与非理性动物后，铸就了西方思想史上最经久不衰的**位格（人格）经典定义**：**“位格是理性本性的个体实体”（Persona est naturae rationalis individua substantia）。**凭此严密区分，波爱修阐明基督身上“神性与人性两种完满本性毫不混淆地结合于唯一一个个体位格之中”，既粉碎了两个极端异端，也为中世纪与近代“人格”（person）概念立下千古基石。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/13316",
+              "readingNote": {
+                "title": "精读要点：从戏台“面具”（persona）到“理性本性的个体实体”——一个神学定义如何重塑西方“人格”观？",
+                "summary": "波爱修将原本指代罗马戏剧面具与法学角色的拉丁词 persona，彻底升华为兼具“个体独立性”与“理性自觉本性”的本体论核心范畴。",
+                "location": "Contra Eutychen, §3（LCL 74:84–93；对照阿奎那《神学大全》I, q.29, a.1）",
+                "closeReading": "细读第 3 节的推演逻辑，可见波爱修令人惊叹的术语雕琢功力：1）**层层排除法导出定义**：位格不能是偶性（不能说白色或奔跑是一个位格），故必为**实体**；不能是普遍共相（“人”作为种不是位格，唯有苏格拉底、西塞罗才是），故必为**个体实体**；又不能是石头、树木或牛马，故必限定为**理性本性**的个体实体；2）**从神学到现代伦理的长程回响**：托马斯·阿奎那在《神学大全》第一部第 29 题第 1 节直接以波爱修这一定义为全文核心标靶加以辩护与精密化（强调个体实体意指“凭自身独立存在且不可转让”）；到了近代，尽管洛克在《人类理智论》卷二第 27 章改用连续意识记忆重塑“人格同一性”，康德以道德自律重塑“人格尊严”，二者仍是在回应与改写波爱修留下的“个体理性实体”古典定义。",
+                "sources": [
+                  {
+                    "label": "SEP · Boethius §5.3",
+                    "url": "https://plato.stanford.edu/entries/boethius/"
+                  },
+                  {
+                    "label": "Project Gutenberg · The Theological Tractates (Contra Eutychen)",
+                    "url": "https://www.gutenberg.org/ebooks/13316"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -5611,20 +8149,68 @@ window.philosophyAtlasData = {
       "dates": "前106–前43",
       "era": "ancient",
       "domain": "politics",
-      "maturity": "catalog",
-      "summary": "罗马共和国最重要的政治哲学家与文化桥梁。西塞罗以优美拉丁文系统转译并评述希腊各派哲学，将斯多葛自然法、混合政体与公民义务融为一体，深刻塑造了奥古斯丁、文艺复兴人文主义与近代宪政思想。",
+      "maturity": "deep",
+      "summary": "罗马共和国晚期最具影响力的政治哲学家、演说家与拉丁哲学语言缔造者。西塞罗以新学园派温和怀疑论为方法，在共和国濒临崩解的危机时刻，先以《论共和国》与《论法律》熔铸罗马混合宪制与斯多葛普遍自然法，又在晚年以惊人速度用拉丁文写就希腊各派哲学对话总汇（《论善恶之极》《学园派论争录》《论神性》）及临终遗训《论义务》，确立了道义（honestum）与真有益（utile）的统一，深刻塑造了奥古斯丁、文艺复兴人文主义、格劳秀斯自然法与马基雅维利的反讽颠覆。",
+      "scopeNote": "西塞罗生于意大利阿尔皮努姆骑士阶层，早年赴雅典与罗德岛受业于新学园派菲洛、旧学园派安提奥库斯及斯多葛派波西多尼乌斯，前 63 年出任执政官并镇压喀提林阴谋。其哲学创作鲜明分为两波高峰：第一期（前 54–前 51）针对前三头政治架空元老院的宪政危机，仿效柏拉图体例撰成《论演说家》《论共和国》与未竟之《论法律》；第二期（前 45–前 44）则在凯撒独裁、爱女图莉娅早逝的绝境中，于短短两年内系统转译并批判评述希腊化诸派哲学（《霍尔滕修斯》[已佚]、《学园派论争录》《论善恶之极》《图斯库卢姆谈话录》《论神性》《论命运》），并在凯撒遇刺后起草讨伐安东尼《反腓力辞》的烽火间以《论义务》作为政治伦理绝笔，次年惨遭后三头清洗遇害。他不仅为西方创造了 qualitas（性质）、moralis（道德）、evidentia（明证）、humanitas（人文）等基础拉丁哲学术语，而且《论共和国》残稿历经中世纪仅存卷六《西庇阿之梦》（赖马克罗比乌斯评注传世），直至 1819–1820 年梵蒂冈图书馆重抄本重见天日方复现真容。",
       "source": "https://plato.stanford.edu/entries/cicero/",
+      "additionalSources": [
+        {
+          "label": "SEP · The Natural Law Tradition in Ethics",
+          "url": "https://plato.stanford.edu/entries/natural-law-ethics/"
+        },
+        {
+          "label": "SEP · Republicanism",
+          "url": "https://plato.stanford.edu/entries/republicanism/"
+        },
+        {
+          "label": "SEP · Stoicism",
+          "url": "https://plato.stanford.edu/entries/stoicism/"
+        },
+        {
+          "label": "IEP · Cicero",
+          "url": "https://iep.utm.edu/cicero-roman-philosopher/"
+        }
+      ],
+      "corpus": {
+        "note": "拉丁文标准校本通行牛津古典丛书（OCT，如 J. G. F. Powell 校《论共和国》《论法律》、L. D. Reynolds 校《论善恶之极》、M. Winterbottom 校《论义务》）及 Teubner 丛书；双语本通行洛布古典丛书（Loeb）西塞罗全集 29 卷。现代学术英译广泛采用剑桥政治思想史与伦理学经典本（James E. G. Zetzel 译《论共和国》《论法律》、Raphael Woolf 译《论善恶之极》、M. T. Griffin & E. M. Atkins 译《论义务》）；中文有王焕生、沈叔平、石敏敏、梁中和等全译本与研究著作。",
+        "references": [
+          {
+            "label": "SEP · Cicero 主条目",
+            "url": "https://plato.stanford.edu/entries/cicero/"
+          },
+          {
+            "label": "The Latin Library · Cicero《论共和国》拉丁原文",
+            "url": "https://www.thelatinlibrary.com/cicero/repub.shtml"
+          },
+          {
+            "label": "LacusCurtius · De Finibus（Rackham 洛布英译全文）",
+            "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Finibus/home.html"
+          },
+          {
+            "label": "LacusCurtius · De Officiis（Miller 洛布英译全文）",
+            "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/home.html"
+          }
+        ]
+      },
       "keywords": [
-        "自然法",
-        "共和国",
-        "公民义务",
-        "拉丁哲学语言"
+        "共和国与混合政体",
+        "普遍自然法",
+        "西庇阿之梦",
+        "高尚与有益统一",
+        "最高善三方对辩",
+        "学园温和怀疑论"
+      ],
+      "featuredWorkTitles": [
+        "论共和国",
+        "论法律",
+        "论善恶之极",
+        "论义务"
       ],
       "themes": [
         {
           "id": "cicero:theme:natural-law-republic",
           "title": "普遍自然法与共和国正义",
-          "guide": "主张“真正的法律是与自然一致的正确理性”，普适于一切民族与时代；国家（res publica）不是君主私产，而是基于法权共识与共同利益的公民共同体。",
+          "guide": "将希腊斯多葛宇宙理性与罗马法政经验熔铸为一体：共和国（res publica）不是君主或派系的私产，而是基于法权共识与共同利益结成的人民公产，其最佳守护者是兼具王政、贵族与民主因素的罗马混合政体；高于一切城邦成文法的则是普适永恒的“真正法律”——与自然一致的正确理性，违背自然法的恶法根本不配称为法律。",
           "workIds": [
             "cicero:work:de-re-publica",
             "cicero:work:de-legibus"
@@ -5632,61 +8218,598 @@ window.philosophyAtlasData = {
         },
         {
           "id": "cicero:theme:duties-honestum",
-          "title": "公共义务与道义优于功利",
-          "guide": "在《论义务》中剖析道义（honestum）与实用利益（utile）的冲突，论证真正持久的利益绝不可能违背正义与诚信。",
+          "title": "公共义务、四枢德与道义优于功利",
+          "guide": "针对罗马内战时期权贵为了权势财富肆意践踏信义的政治溃败，西塞罗在临终绝笔《论义务》中借四枢德（智慧、正义、刚毅、节制）重建公民伦理，强调诚信（fides）乃正义基石，并借“狮暴狐狡”与雷古卢斯守信等范例痛陈：凡违背高尚道义（honestum）者绝不可能是真正持久的有益（utile），暴君一旦毁灭人类共同体便失去受法律保护的资格。",
           "workIds": [
-            "cicero:work:de-officiis"
+            "cicero:work:de-officiis",
+            "cicero:work:de-re-publica"
+          ]
+        },
+        {
+          "id": "cicero:theme:highest-good-ethics",
+          "title": "最高善三方对辩与灵魂德性慰藉",
+          "guide": "系统检讨希腊化三大伦理学派关于人生终极目的（telos / finis）的百年争衡：驳斥伊壁鸠鲁派将美德降格为快乐工具的自相矛盾，欣赏斯多葛派从自我保存延伸至理性的“亲和论（oikeiōsis）”却质疑其否定身体善的词藻僵化，并在《论善恶之极》与《图斯库卢姆谈话录》中追问美德是否足以单独担保逆境中的灵魂幸福。",
+          "workIds": [
+            "cicero:work:de-finibus",
+            "cicero:work:tusculan-disputations"
           ]
         },
         {
           "id": "cicero:theme:academic-dialogue",
-          "title": "学园怀疑论与跨学派对话",
-          "guide": "以宽松怀疑论立场并置斯多葛、伊壁鸠鲁与逍遥学派论辩，为后世保存了大量希腊化哲学一手资料并创立拉丁哲学术语体系。",
+          "title": "学园温和怀疑论、多声部对话与拉丁哲学语言",
+          "guide": "反对任何盲从宗师的独断权威，西塞罗秉持新学园派（卡涅阿德斯、菲洛）正反双面论辩（in utramque partem）方法：人类虽难获斯多葛派宣称的绝对无误“把握性印象”，却完全可以凭借审慎权衡追随最具说服力的“盖然之理”（probabile）来行动；他借多声部对话体把全部希腊哲学成功植入拉丁语境，成为连接古代希腊与拉丁欧洲的头号桥梁。",
           "workIds": [
-            "cicero:work:de-finibus"
+            "cicero:work:de-finibus",
+            "cicero:work:academica",
+            "cicero:work:de-natura-deorum"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "cicero:theme:academic-dialogue",
+          "to": "cicero:theme:highest-good-ethics",
+          "label": "正反辨析",
+          "note": "《论善恶之极》正是新学园派“双面论辩”的典范演练：先让伊壁鸠鲁派、斯多葛派与旧学园派各自倾力申辩，再由西塞罗逐一诘难，在开放对照中权衡最具说服力的伦理图景。"
+        },
+        {
+          "from": "cicero:theme:highest-good-ethics",
+          "to": "cicero:theme:duties-honestum",
+          "label": "由理入行",
+          "note": "不同于讨论贤哲抽象最高善的《论善恶之极》，《论义务》将斯多葛与中期学园伦理拉回罗马公民的日常公共生活，把理论上的“高尚”转化为可践行的四枢德与公共责任。"
+        },
+        {
+          "from": "cicero:theme:natural-law-republic",
+          "to": "cicero:theme:duties-honestum",
+          "label": "法政贯通",
+          "note": "普遍自然法确立了全人类共享理性与法权的宇宙共同体，这正是《论义务》禁止以强权欺诈谋私、要求公民在危难中坚守诚信与公共利益的深层法理根基。"
+        },
+        {
+          "from": "cicero:theme:academic-dialogue",
+          "to": "cicero:theme:natural-law-republic",
+          "label": "审慎边界",
+          "note": "在《论法律》1.39 中西塞罗饶富意味地请“新学园派保持静默”——表明其学园怀疑论并非破坏城邦法治的虚无主义，而是以实践盖然理性主动护持自然法与共和宪政。"
+        }
+      ],
       "works": [
         {
           "id": "cicero:work:de-re-publica",
           "title": "论共和国",
-          "aliases": [],
+          "aliases": [
+            "De Re Publica",
+            "国家篇"
+          ],
           "year": "前54–前51",
-          "maturity": "guided",
-          "description": "以罗马宪政为典范阐发混合政体优势与公民公共精神，末卷“西庇阿之梦”歌颂为国尽责者的永恒归宿。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "罗马共和主义政治哲学的巅峰之作。六卷对话以小西庇阿（Scipio Aemilianus）与莱利乌斯等前贤为主角，既直面柏拉图《理想国》的抽象乌托邦传统，以罗马数百年历史演进成的混合政体替代哲王蓝图，又在卷三展开震撼后世的自然法与正义之辩，终以光辉璀璨的卷六《西庇阿之梦》把公民献身精神升华至宇宙永恒高度。",
+          "attribution": "前 54–前 51 年撰成，原六卷；中世纪除卷六《西庇阿之梦》（借马克罗比乌斯评注）及教会教父零星引文外全本失传，1819–1820 年红衣主教安杰洛·迈在梵蒂冈图书馆奥古斯丁《诗篇注疏》重抄本底层奇迹般发现约三分之一残卷",
+          "edition": "六卷（卷一、二较完整，卷三至五多残缺，卷六存《西庇阿之梦》）；拉丁文 OCT 校本 J. G. F. Powell（2006）；英译 James E. G. Zetzel（Cambridge UP 1999/2017）；公版英译见 Project Gutenberg #54161",
+          "source": "https://www.thelatinlibrary.com/cicero/repub.shtml",
+          "catalog": "https://plato.stanford.edu/entries/cicero/",
+          "additionalSources": [
+            {
+              "label": "Project Gutenberg · The Republic of Cicero（英译本）",
+              "url": "https://www.gutenberg.org/ebooks/54161"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：仿效柏拉图《理想国》，却把理想城邦从云端拉回罗马历史大地",
+            "summary": "西塞罗借小西庇阿之口直言：他不打算像柏拉图那样凭空捏造一座从未存在过的虚幻城邦，而是要从罗马几代公民集体淬炼的真实宪制中提炼最佳政体典范。",
+            "location": "De Re Publica, Books I–VI（卷一至二政体与历史、卷三至四正义与习俗、卷五政治家、卷六《西庇阿之梦》）",
+            "closeReading": "全书三组两两呼应的对话构建起宏阔的罗马政治宇宙：第一日（卷一至二）由小西庇阿提出“共和国即人民之公产”的经典定义，比较君主、贵族、民主三种纯粹政体各自的腐化周期，论证唯混合政体（执政官的王权、元老院的权威、公民大会的自由彼此制衡）方能稳固持久，并以罗马史实印证它并非一人天才设计而是世代经验累积（II.2）；第二日（卷三至四）直面菲卢斯转述卡涅阿德斯的现实主义挑衅（“治国必行不义”），由莱利乌斯以普遍自然法正面反击；第三日（卷五至六）刻画护国政治家（rector rei publicae）的德性典范，并以《西庇阿之梦》呼应柏拉图《理想国》末卷的“厄尔神话”，宣告真正拯救护持城邦的公民灵魂将在银河天界享有永恒归宿。",
+            "sources": [
+              {
+                "label": "SEP · Cicero §5.1",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              },
+              {
+                "label": "SEP · Ancient Political Philosophy",
+                "url": "https://plato.stanford.edu/entries/ancient-political/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "cicero:work:de-re-publica:sec:book1-2-mixed-constitution",
+              "kind": "chapter",
+              "name": "卷一至二·“共和国即人民之公产”与罗马混合政体论",
+              "title": "《论共和国》卷一至二·“共和国即人民之公产”与罗马混合政体论",
+              "location": "De Re Publica 1.39–71（共和国定义与三种政体分析）& 2.1–69（罗马混合宪制演进）",
+              "text": "卷一开篇驳斥伊壁鸠鲁派“隐居避世”劝诫后，小西庇阿在 1.39 铸就了西方政治哲学史上引用最广的共和国定义：**“共和国乃是人民的公产（res publica res populi）；而所谓人民，绝非以任何方式乌合而成的人群，而是由法权共识（iuris consensu）与共同利益的分享（utilitatis communione）联结而成的众多人群共同体。”**其首要凝聚力并非出于人类软弱，而是出于人类天生的社会群居本性。紧接着在 1.41–69 中，他承接波利比乌斯的政体循环论，剖析单一的君主制易滑向僭主制、贵族制易堕为寡头派阀、民主制易失控为暴民统治，并据此推举第四种**混合平衡政体**（1.45, 69）——执政官体现最高行政权威、元老院承载审慎远见、人民掌握自由与监督权，三力相互牵制而臻于“公平均衡”（aequabilitas）。卷二随即借老加图的名言强调，罗马混合宪制胜过斯巴达莱库古或柏拉图理想城邦之处，正在于它不是某位立法天才一时脑中臆造，而是无数代公民在历史实践中不断磨砺而成的活体制度（2.2, 21–22）。",
+              "editorialPassage": true,
+              "reference": "https://www.thelatinlibrary.com/cicero/repub.shtml",
+              "readingNote": {
+                "title": "精读要点：从“人民即法权共识”到奥古斯丁《上帝之城》第 19 卷的颠覆性诘问",
+                "summary": "1.39 的定义暗藏一把双刃政治利剑：一旦某政权沦为暴君或寡头私产、丧失“法权共识与公益”，它不仅是一个坏共和国，而是**根本不再是共和国**（3.43–45）！",
+                "location": "De Re Publica 1.39（res publica 定义）、1.45 & 69（混合政体）、2.2（罗马集体历史智慧）、3.43–45（僭主之下无共和国）",
+                "closeReading": "精读卷一至二须抓紧两条跨越千年的思想传承链：1）**对“合法性”而非仅“有效性”的宪政标尺**：西塞罗在 3.43 顺着 1.39 的逻辑推出震撼结论——在叙拉古僭主狄奥尼修斯或雅典三十僭主治下，城邦纵有宏伟城墙与军队，却根本不存在“共和国”，因为人民的公产已被劫夺为私产；2）**奥古斯丁《上帝之城》19.21 的著名狙击**：五百年后，奥古斯丁逐字援引小西庇阿的 1.39 定义并反戈一击——既然真正正义要求把上帝应得的敬拜归给真神，那么崇拜多神偶像的异教罗马其实从未拥有真正正义，按西塞罗自己的标准罗马从来就不是共和国！奥古斯丁随即把“法权共识”改写为“理性人群因共同热爱同一对象而结合”（19.24），开启了基督教政治现实主义；而马基雅维利与孟德斯鸠后来又重新发掘西塞罗的混合宪制与权力制衡精神。",
+                "sources": [
+                  {
+                    "label": "SEP · Cicero §5.1",
+                    "url": "https://plato.stanford.edu/entries/cicero/"
+                  },
+                  {
+                    "label": "SEP · Republicanism",
+                    "url": "https://plato.stanford.edu/entries/republicanism/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "cicero:work:de-re-publica:sec:book3-justice-natural-law",
+              "kind": "chapter",
+              "name": "卷三·卡涅阿德斯正义论辩与“真正法律即正确理性”",
+              "title": "《论共和国》卷三·卡涅阿德斯正义论辩与“真正法律即正确理性”",
+              "location": "De Re Publica 3.8–41（尤见 3.33 莱利乌斯自然法宣言，赖拉克坦提乌斯《神圣教义》6.8.6–9 完整保存）",
+              "text": "卷三上演了古代政治哲学最惊心动魄的正反交锋。菲卢斯首先极不情愿地扮演“恶魔辩护人”，重演新学园派大师卡涅阿德斯前 155 年出使罗马时震动元老院的著名演说：倘若正义是自然的，为何各国法律风俗千差万别？现实政治中，罗马帝国正是靠不断吞并弱邻才从蕞尔小邦跃居世界霸主，若真要恪守正义归还掠夺所得，罗马人只能退回茅草棚过赤贫生活——由此推出**“智慧（求利）与正义（守公）根本对立，无不义便无以治国”**（3.8–28）。紧接着莱利乌斯挺身驳斥，在 3.33 发出传诵两千年的西方自然法总宣言：**“真正的法律乃是与自然相一致的正确理性（vera lex recta ratio naturae congruens）；它遍及万物、恒常不变、永恒不朽。”**它以命令召人履责、以禁令止人作恶；无论是元老院决议还是公民大会投票，都无权废除或削减此法分毫；在罗马与雅典、在今日与后世，绝不会存在两种不同的自然法，而是由作为宇宙共同主宰的上帝制定并颁行的一部永恒不变之法，违背它的人无异于背叛自身人性。",
+              "editorialPassage": true,
+              "reference": "https://www.thelatinlibrary.com/cicero/repub.shtml",
+              "readingNote": {
+                "title": "精读要点：从卡涅阿德斯“海盗与亚历山大”到格劳秀斯与近代国际法",
+                "summary": "卷三虽然残缺，却因拉克坦提乌斯与奥古斯丁的珍贵摘引，完整保存了古代“强权即公理”现实主义与“普遍自然法”之间的终极对决。",
+                "location": "De Re Publica 3.24（海盗反诘亚历山大大帝）、3.33（自然法经典宣言）、3.34–37（正义战争与统治正当性）",
+                "closeReading": "细读卷三断片可把握两处极其深远的历史回响：1）**“海盗与亚历山大”的尖锐讽喻（3.24）**：被俘海盗反问亚历山大大帝“我凭一艘小船行劫叫海盗，你凭庞大舰队劫掠天下却叫统帅，我们究竟有何分别？”——奥古斯丁《上帝之城》4.4 后来直接引用这则典故说出名言“若无正义，王国岂不就是大型强盗团伙？”；2）**自然法与“正义战争”源头**：莱利乌斯不仅借 3.33 奠定了后来托马斯·阿奎那《神学大全》自然法论与格劳秀斯《战争与和平法》导论直接引证的文本母本，也在 3.34–35（连同《论义务》1.34–38）系统界定了**正义战争**（bellum iustum）原则——唯有为保卫信义与安全、且经正式宣战与索赔程序后发动的战争方属正当，这也是西方国际法理学的最早基石之一。",
+                "sources": [
+                  {
+                    "label": "SEP · The Natural Law Tradition in Ethics",
+                    "url": "https://plato.stanford.edu/entries/natural-law-ethics/"
+                  },
+                  {
+                    "label": "SEP · Cicero §5.1",
+                    "url": "https://plato.stanford.edu/entries/cicero/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "cicero:work:de-re-publica:sec:book6-somnium-scipionis",
+              "kind": "chapter",
+              "name": "卷六·《西庇阿之梦》：天球秩序、灵魂不朽与公民荣光",
+              "title": "《论共和国》卷六·《西庇阿之梦》：天球秩序、灵魂不朽与公民荣光",
+              "location": "De Re Publica 6.9–29（即《西庇阿之梦》Somnium Scipionis §§1–21）",
+              "text": "作为全书压轴，《西庇阿之梦》以宏伟壮丽的宇宙视野回答“忠贞的共和政治家若在人间遭遇忌妒、放逐甚至杀害，其坚守正义究竟有何归宿？”小西庇阿梦中升临银河星海，养祖父大西庇阿与生父保卢斯现身指引：俯瞰九重天球旋转奏响的**天体谐音**（6.18–19），显赫一时的罗马帝国在地球上不过是微不足道的沧海一粟，人间的虚荣声名跨越不了高加索山与恒河，更经不起岁月洪荒（6.20–25）。由此，大西庇阿揭晓宇宙终极慰藉：凡**保全、援助与壮大祖国者**，天界早为其备妥永恒安乐之所（6.13）；同时援引柏拉图《斐德罗篇》“自我运动者必不朽”论证（6.27–28），宣告驱动这具可朽躯体的真正“你”并非血肉而是神圣不朽的灵魂——唯有通过投身保卫城邦正义这一最高德性操练，灵魂方能在离身之际轻盈飞升，重返最初降临的星辰故乡。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/54161",
+              "readingNote": {
+                "title": "精读要点：从柏拉图“哲人沉思”到罗马“公民政治家的永恒不朽”",
+                "summary": "《西庇阿之梦》是整个中世纪欧洲阅读量最高的西塞罗文本之一，巧妙把柏拉图神秘主义灵魂观改造成激励共和公民献身公共事务的精神引擎。",
+                "location": "De Re Publica 6.13（爱国者永恒天国）、6.17–19（九重天球与天体音乐）、6.20–25（俯视地球破除世俗虚名）、6.26–29（灵魂自我运动不朽证明）",
+                "closeReading": "细读《西庇阿之梦》务必注意西塞罗对柏拉图《理想国》末卷“厄尔神话”的一处深刻“罗马式改写”：1）柏拉图把灵魂最高归宿留给脱离洞穴、纯粹观照理念的哲学沉思者；西塞罗却明确把最高神圣恩宠颁给**积极投身城邦公共治理、守护法律与自由的政治家**（6.13：“在尘世诸事中，最令执掌宇宙之至高神明喜悦的，莫过于依法结成的人类集会与共同体，即所谓城邦”），以此调和积极政治生活（vita activa）与超越宇宙视野之间的张力；2）由于新柏拉图主义者马克罗比乌斯（Macrobius，约公元 400 年）为《西庇阿之梦》撰写了详尽评注，该篇成为整个拉丁中世纪（从波爱修到但丁《神曲》）传递九重天球宇宙观与柏拉图灵魂不朽论的主要通道。",
+                "sources": [
+                  {
+                    "label": "SEP · Cicero §5.1",
+                    "url": "https://plato.stanford.edu/entries/cicero/"
+                  },
+                  {
+                    "label": "Project Gutenberg · The Republic of Cicero",
+                    "url": "https://www.gutenberg.org/ebooks/54161"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "cicero:work:de-legibus",
           "title": "论法律",
-          "aliases": [],
+          "aliases": [
+            "De Legibus",
+            "法律篇"
+          ],
           "year": "约前52",
-          "maturity": "guided",
-          "description": "系统阐明高于成文法的普遍理性自然法，奠定西方自然法与法理学传统基石。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "《论共和国》的直接姊妹篇。西塞罗仿照柏拉图《法律篇》将对话设定在故乡阿尔皮努姆乡间林荫下，与胞弟昆图斯、挚友阿提库斯共论法律的哲学根基与罗马理想宪政法典：卷一追本溯源确立普适永恒的理性自然法与全人类正义共同体，卷二与卷三则分别拟定融合罗马传统精神的宗教礼法与共和官制法典。",
+          "attribution": "约前 52 年动笔、未最终定稿即因内战搁笔，生前未正式刊行；原规划疑为五卷或六卷，今仅存卷一至卷三（卷三后部残缺）",
+          "edition": "现存三卷（卷一自然法哲学、卷二宗教法、卷三官制法）；拉丁文 OCT 校本 J. G. F. Powell（2006）；英译 James E. G. Zetzel（Cambridge UP 1999/2017）",
+          "source": "https://www.thelatinlibrary.com/cicero/leg.shtml",
+          "catalog": "https://plato.stanford.edu/entries/cicero/",
+          "readingNote": {
+            "title": "全书导读：拒绝把法学降格为“琐碎诉讼条文”，将法律直接锚定在人的理性本性之上",
+            "summary": "西塞罗在卷一开篇公开批评罗马传统法学家只知钻研《十二铜表法》与屋檐滴水官司，断言法学的真正源头必须从哲学深处关于人性的理解中汲取。",
+            "location": "De Legibus, Books I–III（卷一 1.16–63 自然法根基；卷二 2.8–14 恶法非法与宗教法；卷三 3.6–11 共和官制法典）",
+            "closeReading": "全书最震撼后世的理论飞跃集中在卷一与卷二开篇：1）西塞罗打破了“正义源于成文法或实用协议”的智者/伊壁鸠鲁传统，通过一条极其工整的三段论链条——**神人共有理性 → 正确理性即法律 → 共有法律即共有正义 → 全人类与神明构成一座统一的世界城邦（1.22–23）**——为西方自然法传统奠下牢不可破的理性本体论基石；2）他进一步推出近代宪政法治的先声命题：强盗团伙的规矩或暴君经由暴力强行通过的法案（哪怕经过表决）都根本不具有法律效力（1.42, 2.11–13），并立下洛克《政府论》逐字引用的经典宪政格言：**“人民的福祉应当是最高法律”（Salus populi suprema lex esto，3.8）**。",
+            "sources": [
+              {
+                "label": "SEP · Cicero §5.2",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              },
+              {
+                "label": "SEP · The Natural Law Tradition in Ethics",
+                "url": "https://plato.stanford.edu/entries/natural-law-ethics/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "cicero:work:de-legibus:sec:book1-natural-law",
+              "kind": "chapter",
+              "name": "卷一·自然法根源于神人共享理性与普遍正义共同体",
+              "title": "《论法律》卷一·自然法根源于神人共享理性与普遍正义共同体",
+              "location": "De Legibus 1.16–63（尤见 1.18–19 法律定义、1.22–33 神人共同体与人类平等、1.42–48 驳实证法约定论）",
+              "text": "卷一开篇即明确宣告：探寻正义的本源绝不能从裁判官告示或《十二铜表法》出发，而必须直探哲学最深处与人的本性（1.17）。西塞罗随即给出影响深远的**自然法定义**（1.18）：**“法律是植入自然之中的最高理性，它命令应当做之事并禁止相反之事；当此理性在人类心灵中确立并臻于完满时，便是法律。”**由此展开层层递进的宇宙法理推演（1.22–33）：人与神明之间首要的共同纽带便是**理性**；既然理性共通，那么“正确理性”即法律亦必共通；凡共享同一法律者必共享同一法权，故全人类与神明共同构成一座统一的宇宙城邦（civitas）。西塞罗更在 1.29–30 发出超越民族疆界的**人类本性平等**强音——一切民族虽习俗各异，却无一不具备理智、语言与辨别善恶之潜能，“世间绝无任何物种与自身同类如此相似，宛如人类彼此之间的相似”。据此他在 1.42–45 痛斥“凡国家成文法皆为正义”的极端实证主义：若暴君法令或民众投票就能把抢劫、通奸、伪造遗嘱定为合法，那无异于宣称“一纸表决就能把毒药变成良药”。",
+              "editorialPassage": true,
+              "reference": "https://www.thelatinlibrary.com/cicero/leg.shtml",
+              "readingNote": {
+                "title": "精读要点：从“人类理性平等”到格劳秀斯世俗自然法与近代人权源流",
+                "summary": "卷一第 18–48 节完成了自然法从希腊宇宙物理学向罗马普遍法理学的历史性转译，成为格劳秀斯、普芬道夫与洛克反复征引的头号古典权威。",
+                "location": "De Legibus 1.18–19（最高理性即法）、1.22–23（神人法权共同体）、1.29–32（全人类本性相似）、1.39（请新学园派静默）、1.42–45（驳暴力立法）",
+                "closeReading": "细读卷一须注意两处极富张力的哲学细节：1）**1.39“请卡涅阿德斯与新学园派保持静默”**：作为一生忠实于新学园怀疑论的西塞罗，为何在此罕见地恳求新学园派别来搅局？因为他深知当讨论触及维系城邦正义与公民信任的自然法根基时，无止境的认识论怀疑会撕碎共同体凝聚力——这生动展示了西塞罗“理论审慎怀疑、实践坚定护法”的罗马政治家品格；2）**连接格劳秀斯与近代国际法**：胡果·格劳秀斯在《战争与和平法》导论 §§6–11 明确承接西塞罗此处关于人类天生倾向社会协作与共享理性的论证，把原本植根于斯多葛神圣理性的自然法进一步推进为跨越宗教教派分裂的普遍国际法基石。",
+                "sources": [
+                  {
+                    "label": "SEP · Cicero §5.2",
+                    "url": "https://plato.stanford.edu/entries/cicero/"
+                  },
+                  {
+                    "label": "SEP · The Natural Law Tradition in Ethics",
+                    "url": "https://plato.stanford.edu/entries/natural-law-ethics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "cicero:work:de-legibus:sec:book2-3-roman-constitution",
+              "kind": "chapter",
+              "name": "卷二至三·“恶法非法”原则、宗教礼法与共和官制蓝图",
+              "title": "《论法律》卷二至三·“恶法非法”原则、宗教礼法与共和官制蓝图",
+              "location": "De Legibus 2.8–14（恶法非法与“双重祖国” 2.5）、2.19–22（宗教法典）& 3.6–11, 19–39（共和官制、Salus populi 与护民官之辩）",
+              "text": "卷二开篇（2.5）先以深情的“**双重祖国**”说（自然出生的乡土祖国阿尔皮努姆与依法享有公民权的政治祖国罗马）点明古典公民认同的普遍性，随即在 2.8–14 给出最斩钉截铁的**“恶法非法”**论断：正如江湖郎中开出的致命毒方绝不配称为医学处方，民众或独裁者制定的邪恶有害法令根本不是法律（例如前 58 年克洛狄乌斯强行流放西塞罗的针对性法令），因为法律本应是“正义与非正义的准绳”，其效力源于永恒理性而非一时强力。随后卷二拟定以“心灵纯洁胜于奢华祭品”为核心的公共宗教礼法（2.19–24），卷三则系统勾勒理想共和官制（3.6–11）：强调**“官吏乃是会说话的法律，法律乃是沉默的官吏”**（3.2），规定任期有限、同僚制衡、依法问责，并在 3.8 颁布流芳百世的执政最高戒律：**“人民的福祉应当是最高法律”（Salus populi suprema lex esto）**；后半部更就颇具争议的**平民护民官制**与**秘密投票法**展开兄弟交锋，西塞罗辩称设立护民官看似削弱元老院权威，实则通过给平民合法发声渠道而避免了更为惨烈的暴力动乱（3.23–25）。",
+              "editorialPassage": true,
+              "reference": "https://www.thelatinlibrary.com/cicero/leg.shtml",
+              "readingNote": {
+                "title": "精读要点：“人民福祉即最高法”与护民官制衡——西塞罗对近代宪政与洛克的直接馈赠",
+                "summary": "卷二至三不是枯燥的古罗马条文摘录，而是把卷一抽象自然法具体化为分权官制、司法问责与危机安全阀的古典宪政设计图。",
+                "location": "De Legibus 2.5（双重祖国）、2.11–13（毒药类比驳恶法）、3.2（官吏即活法律）、3.8（Salus populi suprema lex esto）、3.23–25（为护民官制辩护）",
+                "closeReading": "精读卷二至三可清晰辨识三项极具现代穿透力的制度洞见：1）**洛克《政府论》对 3.8 的直接援引**：约翰·洛克在《政府论（下篇）》§158 逐字引述西塞罗“Salus populi suprema lex”作为检验行政特权与立法信托的终极标尺——任何政府权力皆非统治者私产，唯以公共福祉为界限；2）**“禁止针对特定个人立法”（privata / privilegia，3.11, 44）**：西塞罗结合自身被政敌克洛狄乌斯借追溯性法案流放的惨痛经历，在法典中明确禁绝针对单个公民量身定做的惩罚性立法，这正是现代法治原则“法律一般性”与美国宪法禁止剥夺公权法案（Bill of Attainder）的古典先声；3）**护民官作为社会减压阀（3.23–25）**：面对弟弟昆图斯痛批护民官煽动民粹，西塞罗冷静反驳——没有合法领袖引导的民众怒火远比受制于十人同僚否决权的护民官更危险，这一现实主义制度眼光后来也深深启发了马基雅维利《李维史论》卷一对罗马护民官制的赞颂。",
+                "sources": [
+                  {
+                    "label": "SEP · Cicero §5.2",
+                    "url": "https://plato.stanford.edu/entries/cicero/"
+                  },
+                  {
+                    "label": "IEP · Cicero",
+                    "url": "https://iep.utm.edu/cicero-roman-philosopher/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "cicero:work:de-finibus",
           "title": "论善恶之极",
-          "aliases": [],
+          "aliases": [
+            "De Finibus Bonorum et Malorum",
+            "论至善与至恶"
+          ],
           "year": "前45",
-          "maturity": "guided",
-          "description": "以对话体系统比较并评析伊壁鸠鲁派、斯多葛派与柏拉图—亚里士多德传统关于最高善的争论。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "西方古代伦理学史最具系统性的比较对话巨著。西塞罗以五卷三组对话并置希腊化三大伦理劲旅——伊壁鸠鲁派（卷一至二）、斯多葛派（卷三至四）与安提奥库斯重构的旧学园—逍遥派（卷五）——围绕“什么是人生的终极之善（finis / telos）？”展开势均力敌的正面交锋，既是极佳的拉丁哲学杰作，更是现代研究伊壁鸠鲁与斯多葛伦理（尤其是亲和论 oikeiōsis）不可替代的一手文献宝库。",
+          "attribution": "前 45 年夏天撰成，献予马库斯·尤尼乌斯·布鲁图斯；全书五卷分设三处别墅场景与三组历史人物对话",
+          "edition": "五卷（卷一至二库迈别墅、卷三至四图斯库卢姆图书馆、卷五雅典学园）；拉丁文 OCT 校本 L. D. Reynolds（1998）；英译 Raphael Woolf（Cambridge UP 2001）& H. Rackham（Loeb 1914）",
+          "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Finibus/home.html",
+          "catalog": "https://plato.stanford.edu/entries/cicero/",
+          "additionalSources": [
+            {
+              "label": "The Latin Library · De Finibus 拉丁原文",
+              "url": "https://www.thelatinlibrary.com/cicero/fin.shtml"
+            },
+            {
+              "label": "Project Gutenberg · Academic Questions, De Finibus & Tusculan Disputations",
+              "url": "https://www.gutenberg.org/ebooks/29247"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：一部结构宛如交响乐的古代伦理学“三方擂台赛”",
+            "summary": "每组对话均严格遵循新学园派先“全力替对手立论”、再“逐条拆解其内在裂缝”的双面辩论结构，令读者一眼看透快乐、纯德性与综合完满三种人生观的优劣得失。",
+            "location": "De Finibus Bonorum et Malorum, Books I–V（1.1–5.96；Woolf 2001: 3–149）",
+            "closeReading": "全书结构高度工整且深具历史讽喻感：1）**第一回合（卷一至二）**：托尔夸图斯精辟阐发伊壁鸠鲁“无痛即至乐”的静态快乐论，西塞罗在卷二直击要害——用同一词“快乐”混同感官快感与无痛状态纯属文字戏法，且把德性降为换取快乐的工具根本无力解释人类为何甘愿为正义牺牲；2）**第二回合（卷三至四）**：小加图在图斯库卢姆满室藏书间系统呈现斯多葛**亲和论（oikeiōsis）**与“唯德是善、其余皆无所谓物”的严峻体系，西塞罗在卷四反问——既然你们又悄悄把健康、富足称作“受偏爱的无所谓物”，那与亚里士多德派把它们叫作“次要善”究竟除了发明新术语外有何实质差别？3）**第三回合（卷五）**：皮索在雅典学园林荫下代表安提奥库斯折衷提出“身心整全完善”说（德性虽占压倒首位，但彻底圆满的幸福仍需基本身体与外在条件），西塞罗则在末尾温和质疑：若外在苦难真属“恶”，那贤哲落入酷刑时岂非无法单凭德性保持幸福？全书在悬而未决的开放思辨中落幕，尽显新学园派风骨。",
+            "sources": [
+              {
+                "label": "SEP · Cicero §4.1",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              },
+              {
+                "label": "LacusCurtius · De Finibus",
+                "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Finibus/home.html"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "cicero:work:de-finibus:sec:book1-2-epicureanism",
+              "kind": "chapter",
+              "name": "卷一至二·托尔夸图斯陈述伊壁鸠鲁快乐论与西塞罗反驳",
+              "title": "《论善恶之极》卷一至二·托尔夸图斯陈述伊壁鸠鲁快乐论与西塞罗反驳",
+              "location": "De Finibus 1.1–72（托尔夸图斯辩护）& 2.1–119（西塞罗逐条驳难）",
+              "text": "卷一开篇西塞罗先慷慨反击“拉丁文贫乏不适于哲学写作”的偏见（1.1–10），随即请伊壁鸠鲁派托尔夸图斯在库迈别墅展开精彩辩护：依“摇篮论证”，一切生灵初生便本能追逐快乐、逃避痛苦，故**快乐乃最高善**（1.29–30）；但真正明智的快乐绝非纵欲享乐，而是“身体无痛（aponia）与灵魂无扰（ataraxia）”的**静态快乐**（1.37–41），节制、勇敢、正义与友爱之所以值得珍视，正是因为唯有德性才能消除恐惧焦虑、确保长久安宁（1.42–70）。卷二西塞罗发起凌厉反攻：第一，他在 2.6–19 戳破伊壁鸠鲁偷换概念——世人所谓“快乐”本指愉悦的感官活动（动态快乐），而“没有痛苦”只是中性的无痛状态，强行把二者混为一谈恰暴露体系自相矛盾；第二，若美德仅仅是换取私己快乐的工具，那么倘若某人在绝对无人知晓的密室里能靠背信弃义牟取巨利，伊壁鸠鲁派便拿不出任何内在理由劝阻他作恶（2.52–59），也完全无法解释托尔夸图斯自己的先祖为何宁可牺牲生命也要守护罗马公共荣誉（2.60–73）。",
+              "editorialPassage": true,
+              "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Finibus/home.html",
+              "readingNote": {
+                "title": "精读要点：静态快乐 vs 动态快乐、以及“德性只是快乐婢女”的伦理软肋",
+                "summary": "卷一至二不仅是现存最完整清晰的拉丁文伊壁鸠鲁伦理学文献，也精准命中了功利—享乐主义迄今最难回避的两大核心诘难。",
+                "location": "De Finibus 1.29–42（摇篮论证与静态快乐）、1.55–70（四药方与友爱）；2.6–19（批判两类快乐混同）、2.52–69（密室作恶与高尚荣誉）",
+                "closeReading": "精读卷一至二可重点体会西塞罗对伊壁鸠鲁的两处经典定位：1）**对“工具性德性”的致命追问（2.69）**：西塞罗借画师克律安忒斯的名画讽刺道——伊壁鸠鲁派让“高尚德性”像谦卑侍女一样团团围着端坐王座的“快乐女王”听候差遣，这彻底颠倒了人类道德体验的真相；真正吸引人类仰慕的并非精明算计后的舒适，而是不计个人得失的荣誉与高尚本身（honestum）；2）**公允保存对手精华**：尽管西塞罗在立场上猛烈批评伊壁鸠鲁远离政治的“隐居”态度，他在卷一借托尔夸图斯之口却把伊壁鸠鲁区分自然必要欲望与虚妄欲望、以及用友爱消解孤独恐惧的精义陈述得条分缕析、充满说服力——正因如此，近代从伽桑狄、托马斯·莫尔到托马斯·杰斐逊重估伊壁鸠鲁伦理时，《论善恶之极》卷一始终是必读文本。",
+                "sources": [
+                  {
+                    "label": "SEP · Epicurus §5",
+                    "url": "https://plato.stanford.edu/entries/epicurus/"
+                  },
+                  {
+                    "label": "SEP · Cicero §4.1",
+                    "url": "https://plato.stanford.edu/entries/cicero/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "cicero:work:de-finibus:sec:book3-4-stoicism",
+              "kind": "chapter",
+              "name": "卷三至四·小加图阐发斯多葛亲和论（oikeiōsis）与唯德是善之辩",
+              "title": "《论善恶之极》卷三至四·小加图阐发斯多葛亲和论（oikeiōsis）与唯德是善之辩",
+              "location": "De Finibus 3.1–76（小加图系统阐述斯多葛伦理）& 4.1–80（西塞罗批判斯多葛悖论）",
+              "text": "卷三堪称西方思想史保存最完整的斯多葛伦理学经典专论。西塞罗巧遇共和烈士小加图在图斯库卢姆图书馆手不释卷，遂请他系统阐述芝诺与克律西波斯的严密学说。小加图首先抛出**亲和论**（oikeiōsis / conciliatio，3.16–22）正面反驳伊壁鸠鲁的“摇篮论证”：婴儿初生时首要本能绝非追求快乐，而是对**自身存续与自然构造的自我亲和与保全**；随着理性成长，人逐渐领悟到“顺应自然、依理性内在融贯（homologia）而行”本身远比最初那些自然选择对象（如健康、食物）更为高贵，由此实现价值飞跃——**唯有德性（高尚 honestum）是唯一的善，唯有恶行是唯一的恶**，而生死、健康、财富全属既非善亦非恶的**“无所谓物”**（adiaphora），只是其中合乎自然者属于“受偏爱的”（proēgmena，3.50–54）；更在 3.62–68 把自我亲和向外扩展为父母爱子乃至对全人类的**社会亲和与世界公民正义**。卷四西塞罗则以敏锐的辨析力直指斯多葛体系的内在裂缝：你们一边声称健康、感官与生命根本不是“善”，一边又靠它们出发确立“合乎自然的起点”并把它们捧为“受偏爱者”——这岂不等于先把人脚下的阶梯抽掉、再悄悄换个生僻词偷运回来？归根结底，斯多葛派只不过是用更夸张奇特的术语重说了亚里士多德与旧学园派的老道理（4.19–23, 56–60）。",
+              "editorialPassage": true,
+              "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Finibus/home.html",
+              "readingNote": {
+                "title": "精读要点：斯多葛“亲和论”（oikeiōsis）如何打通自我保全与全人类正义？",
+                "summary": "卷三第 16–22 与 62–68 节是研究古代斯多葛伦理学的“罗塞塔石碑”，揭示了理性如何把生物本能升华为普世道德法则。",
+                "location": "De Finibus 3.16–22（个体亲和与理性飞跃）、3.50–58（受偏爱与受排斥的无所谓物）、3.62–68（社会亲和与世界城邦）；4.56–61（西塞罗批斯多葛偷换术语）",
+                "closeReading": "细读卷三至四可洞察西方伦理学史上两场历久弥新的大争论：1）**从自我保存跃向无条件义务（3.20–21）**：小加图打了个精妙比喻——人因朋友引荐结识了一位品格高尚的贵人，此后珍爱这位新友远远超过当初作介绍的朋友；同样，自然本能最初虽引导我们寻求健康食物，但一旦理性觉醒，理性本身的秩序与高尚便反客为主成为唯一绝对之善（此说后来直接启迪亚当·斯密《道德情操论》与康德对自然倾向和绝对道德法则的区分）；2）**“善”与“受偏爱者”究竟是本质差异还是文字游戏？（卷四）**：西塞罗借波利克莱图斯“两种尺子”的批评迫使后世反复追问——斯多葛派坚持美德与外在福祉属于不可通约的两种价值尺度（正如烛光在太阳下微不足道，3.45），究竟是捍卫了道德尊严的绝对纯净，还是脱离了人类作为有血有肉身心统一体的真实处境？",
+                "sources": [
+                  {
+                    "label": "SEP · Stoicism §5",
+                    "url": "https://plato.stanford.edu/entries/stoicism/"
+                  },
+                  {
+                    "label": "SEP · Cicero §4.1",
+                    "url": "https://plato.stanford.edu/entries/cicero/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "cicero:work:de-finibus:sec:book5-old-academy",
+              "kind": "chapter",
+              "name": "卷五·皮索转述安提奥库斯旧学园—逍遥派的“本性完满”综合",
+              "title": "《论善恶之极》卷五·皮索转述安提奥库斯旧学园—逍遥派的“本性完满”综合",
+              "location": "De Finibus 5.1–96（皮索在雅典学园的长篇阐述 5.9–74 与西塞罗的最终质询 5.75–96）",
+              "text": "卷五把舞台移至暮色苍茫的雅典柏拉图学园故址，由皮索系统阐发西塞罗早年恩师**阿斯卡隆的安提奥库斯**（Antiochus of Ascalon）融汇柏拉图旧学园与亚里士多德逍遥学派而成的“折衷综合论”。皮索指出，任何伦理体系若要免于斯多葛派那样否认肉体存在的偏狭，就必须如实承认**人是灵魂与身体的整全结合体**（5.34–37）：人类最高善在于“依照完满本性生活”，既以灵魂诸德（理智求知与公民实践德性）居于无可争辩的主导核心，也诚实承认健康、体格完好、无痛与基本外在条件属于虽居次位却真实存在的“身体之善”。尤为精妙的是，安提奥库斯在 5.71 & 81 试图兼得斯多葛的崇高与亚里士多德的通达，区分了**“幸福的生活”（vita beata）**与**“最幸福的生活”（vita beatissima）**：单凭德性已足以令贤哲即便身处困厄仍享有“幸福的生活”，而增添身体与外在诸善则使之成为“最幸福的生活”。面对这一煞费苦心的调和，西塞罗在全书压轴（5.77–86）露出新学园派犀利本色：只要你承认病痛、失明与贫穷是真正的“恶”，那么当这些“恶”堆积到酷刑程度时，怎能一面说贤哲正身陷重恶、一面又硬说他依然幸福？反倒是芝诺“唯德是善”虽苛刻却逻辑一贯！",
+              "editorialPassage": true,
+              "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Finibus/home.html",
+              "readingNote": {
+                "title": "精读要点：美德本身足以带来幸福吗？——卷五留下的开放式古典终极拷问",
+                "summary": "卷五把古代伦理学最核心的张力（德性自足性 vs 人的脆弱肉身处境）推向白热化，展现出西塞罗绝非人云亦云的“折衷抄录者”，而是极具逻辑穿透力的哲学裁判。",
+                "location": "De Finibus 5.34–40（身心整全本性）、5.55–65（人类天生求知与社会爱）、5.71 & 81（幸福 vs 最幸福之分）、5.77–95（西塞罗的逻辑反诘）",
+                "closeReading": "精读卷五时可从两处细节品出西塞罗的哲学匠心：1）**对人类“天生爱智”与“社会之爱”的动人刻画（5.48–66）**：皮索援引荷马《奥德赛》塞壬的歌声指出，真正诱惑奥德修斯的并非悦耳旋律，而是塞壬许诺赋予他**无所不知的求知欲**（5.49）——人类即便在孩提时代不求任何外在报酬也会为发现新事物而欣喜，正如人在社会中也天然怀有由家而邦、直至全人类共同体（caritas generis humani，5.65）的仁爱；2）**“幸福 vs 最幸福”的张力与开放收尾**：安提奥库斯试图挽救亚里士多德《尼各马可伦理学》卷一（1100b–1101a 普里阿摩斯厄运）留下的“德性是否足以保幸福”难题，西塞罗虽同情其对人性的全面体认，却毫不手软地揭穿其内在逻辑裂痕（而在紧接着撰写的《图斯库卢姆谈话录》卷五中，西塞罗面对爱女亡故与共和覆灭的个人剧痛，干脆转向以全副激情为“德性单独足以致幸福”作辩护），让读者在理性严谨与生命安顿之间亲身体验哲学的重量。",
+                "sources": [
+                  {
+                    "label": "SEP · Cicero §4.1",
+                    "url": "https://plato.stanford.edu/entries/cicero/"
+                  },
+                  {
+                    "label": "IEP · Cicero",
+                    "url": "https://iep.utm.edu/cicero-roman-philosopher/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "cicero:work:de-officiis",
           "title": "论义务",
-          "aliases": [],
+          "aliases": [
+            "De Officiis",
+            "论职责"
+          ],
           "year": "前44",
+          "maturity": "deep",
+          "description": "西塞罗生平最后一部哲学杰作，以致正在雅典求学的儿子马库斯的公开长信写于凯撒遇刺后的政治风暴之中。全书卷一至二承接中期斯多葛大师帕奈提乌（Panaetius）阐发四枢德构成的“高尚”（honestum）与赢得人心的“有益”（utile），卷三则独立迎击帕奈提乌未竟之题——深入解剖“高尚与有益似乎冲突”的道德困境，成为自教会教父安布罗斯、文艺复兴人文主义到休谟与康德长达两千年欧洲公共伦理的第一教科书，亦是马基雅维利《君主论》最直接的颠覆靶心。",
+          "attribution": "前 44 年 10–11 月仓促写就于流离奔波之中，献予儿子马库斯；卷一至二依循帕奈提乌《论适当行为》（已佚）但自由改写并融入罗马政治实例，卷三完全由西塞罗独立创撰",
+          "edition": "三卷（卷一 1.1–161 论高尚、卷二 2.1–90 论有益、卷三 3.1–121 论二者冲突）；拉丁文 OCT 校本 M. Winterbottom（1994）；权威英译 M. T. Griffin & E. M. Atkins（Cambridge UP 1991）& Walter Miller（Loeb 1913）",
+          "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/home.html",
+          "catalog": "https://plato.stanford.edu/entries/cicero/",
+          "additionalSources": [
+            {
+              "label": "The Latin Library · De Officiis 拉丁原文",
+              "url": "https://www.thelatinlibrary.com/cicero/off.shtml"
+            },
+            {
+              "label": "Project Gutenberg · De Officiis（Miller 英译全文）",
+              "url": "https://www.gutenberg.org/ebooks/47001"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：不是写给完美圣贤的空谈，而是写给动荡乱世公民的“中阶适当行为（officium）”指南",
+            "summary": "理解《论义务》必须读懂它背后惊心动魄的政治底色：书中的每一句斥责暴君、谴责毁约、歌颂诚信，都剑指刚遇刺的凯撒与正夺权肆虐的安东尼。",
+            "location": "De Officiis, Books I–III（1.1–3.121；Griffin & Atkins 1991: 1–147）",
+            "closeReading": "全书构架简明而极富实践爆发力：西塞罗开宗明义（1.8, 3.14）表明本书讨论的不是斯多葛派唯有罕见圣哲才能做到的“完美行为（katorthōma）”，而是凡受过教育、立志服务城邦的普通公民皆可践行的**“适当义务”（kathekon / officium）**。全书三卷环环相扣：卷一从人类理性与社会本性导出**四枢德**（求知智慧、社会正义与仁惠、刚毅大度、得体节制，并首创著名的“四重人格面具”persona 理论，1.107–115），在 1.41 留下鄙弃“狮暴狐狡”的千古名言；卷二扭转世俗权谋观，雄辩指出统治者真正的“有益”在于赢得公民爱戴与信任，靠恐怖统治者终必自焚（2.23–29）；卷三则以“商粮隐情”、“古格斯戒指”、战俘雷古卢斯宁死守信回返迦太基以及“诛杀暴君乃最崇高义举”（3.19, 32）等惊人案例，强力论证**一切违背高尚的所谓利益皆属自毁幻觉**。",
+            "sources": [
+              {
+                "label": "SEP · Cicero §4.2",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              },
+              {
+                "label": "LacusCurtius · De Officiis",
+                "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/home.html"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "cicero:work:de-officiis:sec:book1-honestum-virtues",
+              "kind": "chapter",
+              "name": "卷一·四枢德体系、诚信基石与斥“狮暴狐狡”（1.41）",
+              "title": "《论义务》卷一·四枢德体系、诚信基石与斥“狮暴狐狡”（1.41）",
+              "location": "De Officiis 1.11–45（四枢德与正义）、1.41（狮暴与狐狡）、1.107–121（四重人格角色论）",
+              "text": "卷一将全部高尚德性（honestum）归结为源于人类理性本性的**四大源泉（四枢德）**：辨明真理的**智慧**、维系人类共同体的**正义与仁惠**（被西塞罗尊为最光辉的“诸德之王”，1.20）、临危不屈的**刚毅大度**，以及合宜有度的**节制得体（decorum）**。在剖析正义的两条基本戒律——“既不主动侵害他人，又须制止不公侵害、共保公私财产”（1.20–23）——时，西塞罗确立了整个社会秩序的头号基石：**诚信（fides）即“言出必行、信守约定”**（1.23），即便对敌交战亦须恪守战法与誓言（1.34–40）。紧接着在 1.41，他发出震动文艺复兴政治思想史的著名警句：**“施加不义的方式唯有两途——暴力（vis）或欺诈（fraus）；欺诈犹如狐狸（vulpecula），暴力犹如狮子（leo）；二者皆与人之本性最为格格不入，而欺诈尤堪深恶痛绝。”**随后在 1.107–121 中，他又借帕奈提乌开创性地提出**“四重人格面具（personae）”**理论：人的具体道德义务须同时兼顾①全人类共有的理性人格、②个人独特的天性禀赋、③时代与际遇赋予的处境，以及④个人自由择定的职业生涯。",
+              "editorialPassage": true,
+              "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/home.html",
+              "readingNote": {
+                "title": "精读要点：从 1.41 “狮暴狐狡”到马基雅维利《君主论》第 18 章的正面颠覆",
+                "summary": "马基雅维利在《君主论》第 18 章教导新君主必须“兼效狐狸与狮子”，正是对着西塞罗《论义务》1.41 逐词唱出的一曲震碎古典伦理的惊天反调！",
+                "location": "De Officiis 1.20–23（正义双律与诚信）、1.34–40（战争法与对敌守信）、1.41（狮暴与狐狡）、1.107–115（四重 persona 理论）",
+                "closeReading": "精读卷一须把握两处影响现代伦理与政治的里程碑坐标：1）**马基雅维利对 1.41 的精准翻转**：西塞罗斥责狮子暴力与狐狸欺诈“最不配为人”，坚信唯有人性化的法律与诚信方能维系共和国；一千五百年后，马基雅维利在《君主论》第 18 章一针见血地反击：既然单靠法律（人的方式）在险恶世局中常不足以自保，君主就必须熟练运用野兽的方式——既做雄狮吓退豺狼，又做狐狸识破陷阱！这一直接文本交锋清晰划出了“古典公民德性政治”与“近代现实主义权术政治”的分水岭；2）**“四重人格”对个性伦理的解放（1.107–115）**：不同于刻板统一的道德模子，西塞罗强调连小加图在内战败局中自杀合乎其刚烈天性，而其他人却不必盲目效仿（1.112）——人必须在守住普遍人性尊严的前提下活出契合自身独特天性的得体之美，这为后世个体道德责任与职业伦理开辟了宽广空间。",
+                "sources": [
+                  {
+                    "label": "SEP · Cicero §4.2",
+                    "url": "https://plato.stanford.edu/entries/cicero/"
+                  },
+                  {
+                    "label": "SEP · Niccolò Machiavelli §2",
+                    "url": "https://plato.stanford.edu/entries/machiavelli/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "cicero:work:de-officiis:sec:book2-utile-glory",
+              "kind": "chapter",
+              "name": "卷二·真有益（utile）在于赢得爱戴与信任而非制造恐惧",
+              "title": "《论义务》卷二·真有益（utile）在于赢得爱戴与信任而非制造恐惧",
+              "location": "De Officiis 2.11–38（社会协作、爱戴胜于恐惧 2.23–29、真荣耀源于正义）& 2.73–85（保护私产与反激进免债）",
+              "text": "卷二直面人类对现实功利（utile）的关切：人世间一切最大福祉与最大灾祸皆不是来自天灾猛兽，而是来自**人与人彼此之间的协助或倾轧**（2.12–19）；因此，获取持久利益的最高法门便是赢得同胞发自内心的合作与支持。接着在 2.23–29 中，西塞罗以凯撒刚被刺杀的鲜血为前车之鉴，发出振聋发聩的政治忠告：**“维系权力最可靠的手段莫过于受人爱戴（diligi），而最拙劣的手段莫过于令人畏惧（metui）。”**因为“凡令人畏惧者，人皆恨之；凡为人所恨者，人皆欲其速亡”——暴君哪怕拥兵百万、遍布耳目，却终日生活在被刺杀的梦魇中，最终无一不身败名裂（2.23–26）。只有凭借公认的正义、审慎与诚实赢得公民信任与**真正荣耀**（2.31–43），才能享有稳固长久的威望。而在卷二后半（2.73–85），西塞罗又提出影响深远的私有财产保护论：人们设立国家与城邦的首要目的之一便是守护各自财产安全，故执政者须严防滥征重税、强行平均田产与任意废除债务等讨好民粹的毁约恶政。",
+              "editorialPassage": true,
+              "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/home.html",
+              "readingNote": {
+                "title": "精读要点：“受人爱戴胜于令人畏惧”与保护私产——再度与马基雅维利、洛克正面交汇",
+                "summary": "卷二 2.23–29 恰恰是马基雅维利《君主论》第 17 章著名命题“若爱戴与畏惧不能兼得，令民畏惧远比受民爱戴安全”的另一个直接反击标靶！",
+                "location": "De Officiis 2.23–29（爱戴 vs 恐惧与暴君覆灭）、2.31–43（信任与真荣耀）、2.73 & 78–84（城邦护产职责与反对废债均田）",
+                "closeReading": "细读卷二可发现两处塑造近代政治哲学的重磅文本锚点：1）**马基雅维利《君主论》第 17 章的镜像反驳**：西塞罗在 2.23–24 援引诗人恩尼乌斯名句“人所畏者，人必恨之”，断言恐怖统治必招灭顶之灾（并隐指刚刚遇刺的凯撒）；马基雅维利针锋相对地指出，民众的爱戴全系于民众喜怒无常的意愿、唯有利害相关时才忠心，而畏惧却系于君主牢牢握在手中的惩罚恐惧——只要君主懂得“令人畏惧而不致招人憎恨”（尤其不染指臣民财产与妻女），畏惧反而更可靠！2）**古典护产宪政的强音（2.73, 78）**：西塞罗明确反对罗马平民党人屡屡动用的废除债务与重新分配土地法案，称其动摇“人与人之间信用（fides）与契约安全”，直接瓦解共和国存立的根基——这种把财产权契约安全与法治正义紧密绑定的立场，后来经洛克与苏格兰启蒙（大卫·休谟在 1739 年致哈奇森信中直言“我愿从西塞罗《论义务》而非《人的全部责任》汲取我的德性清单”）深刻融入了近代自由宪政传统。",
+                "sources": [
+                  {
+                    "label": "SEP · Cicero §4.2",
+                    "url": "https://plato.stanford.edu/entries/cicero/"
+                  },
+                  {
+                    "label": "SEP · Niccolò Machiavelli §2",
+                    "url": "https://plato.stanford.edu/entries/machiavelli/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "cicero:work:de-officiis:sec:book3-honestum-vs-utile",
+              "kind": "chapter",
+              "name": "卷三·道义与功利的虚假冲突、雷古卢斯守信与暴君可诛论",
+              "title": "《论义务》卷三·道义与功利的虚假冲突、雷古卢斯守信与暴君可诛论",
+              "location": "De Officiis 3.11–39（总原则、暴君可诛 3.19 & 32、古格斯戒指 3.38）、3.50–67（罗德岛粮商辩）、3.99–115（雷古卢斯守信赴死）",
+              "text": "由于帕奈提乌生前未及动笔写完“当高尚与有益冲突时何去何从”，西塞罗在卷三独立扛起这一最具现实考验的难题，一举确立总则（3.11, 21–28）：**真正的高尚（honestum）与真正的有益（utile）绝无可能发生实质冲突**；凡以损人利己方式掠夺他人的行为，表面看似获利，实则从内部瓦解人类共同体的自然秩序——正如身体某器官若吸干邻近器官鲜血以自肥，终将导致整具身躯与自身一同毁灭（3.22）。沿着这一总则，他展开一系列传颂千古的道德决疑案例：其一，**暴君可诛论**（3.19, 32）——暴君已彻底斩断与人类社会的共同纽带，犹如危害机体的坏疽肢体，将其切除不仅不违正义，反属最高尚的公共义举（直指刺杀凯撒）；其二，借**古格斯隐身戒指**（3.38）与**罗德岛饥荒粮商隐瞒后续粮船到港之辩**（3.50–57），力斥“只要不撒谎就可以隐瞒关键真相牟暴利”的市侩诡辩；其三，压轴颂扬第一次布匿战争战俘**雷古卢斯**（3.99–115）——明知发誓必返迦太基等待自己的是酷刑死难，仍劝罗马元老院拒绝不利于国的换俘条款并履约返敌受刑，以生命证明违背誓言的苟活绝非“有益”。",
+              "editorialPassage": true,
+              "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Officiis/home.html",
+              "readingNote": {
+                "title": "精读要点：罗德岛粮商信息不对称之辩与“坏疽肢体”暴君论的双重回响",
+                "summary": "卷三展示了古代伦理决疑学（casuistry）的最高水准：从商业交易诚实披露义务到反抗僭政的终极正当性，每一案例都在迫使读者直面“原则 vs 生存算计”的极限考题。",
+                "location": "De Officiis 3.19 & 32（暴君如坏疽肢体）、3.21–28（有机体原则）、3.50–57（巴比伦第欧根尼 vs 安提帕特粮商之辩）、3.99–115（雷古卢斯誓言）",
+                "closeReading": "精读卷三可提炼两处跨时代经典交锋：1）**商业伦理的古典先河（3.50–57）**：罗德岛闹饥荒，一位亚历山大里亚粮商率先运粮抵达，明知身后还有大批粮船正驶来却可借瞒报卖出高价——斯多葛派学者巴比伦的第欧根尼认为“不违反民法且未撒谎便无须自报底牌”，其弟子安提帕特（及西塞罗本人）则严词反驳：既然全人类共享利益共同体，刻意利用他人无知牟取暴利就是违背自然法的隐蔽欺诈！这场交锋在近代商法、格劳秀斯《战争与和平法》与契约诚实信用原则中反复被征引；2）**“高尚即有益”的终极检验（雷古卢斯）与近代转向**：面对雷古卢斯的悲壮抉择，康德后来敏锐指出，西塞罗仍试图在某种崇高意义上说服人“守信也是对你最有益的”，而康德本人在回应加尔韦 1783 年《论义务》德译注本时撰写《道德形而上学奠基》，干脆彻底斩断义务与任何“有益/幸福”算计的纠缠，将道德律确立为纯粹无条件的定言命令。",
+                "sources": [
+                  {
+                    "label": "SEP · Cicero §4.2",
+                    "url": "https://plato.stanford.edu/entries/cicero/"
+                  },
+                  {
+                    "label": "IEP · Cicero",
+                    "url": "https://iep.utm.edu/cicero-roman-philosopher/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "cicero:work:academica",
+          "title": "学园派论争录",
+          "aliases": [
+            "Academica",
+            "学术问题"
+          ],
+          "year": "前45",
           "maturity": "guided",
-          "description": "西塞罗临终致子之作，探讨公民四枢德、诚信与公共责任，成为中世纪与近代欧洲最具影响力的伦理政治读本之一。",
-          "readingNote": null,
+          "description": "西塞罗认识论的核心代表作，详尽记录斯多葛派与新学园派（阿尔凯西劳、卡涅阿德斯、菲洛）围绕“是否存在绝对不可错的把握性印象（katalēptikē phantasia）”的经典攻防，并系统阐明西塞罗终身信奉的温和学园怀疑论：悬搁独断确信，依审慎权衡后的“盖然之理”（probabile）自由判断与行动。",
+          "attribution": "前 45 年两易其稿：初版两卷今存卷二《卢库卢斯》（Academica Priora / Lucullus），修订版四卷今仅存卷一残篇（Academica Posteriora / Varro）",
+          "edition": "标准拉丁本 Plasberg（Teubner）；权威英译 Charles Brittain（Cicero: On Academic Scepticism, Hackett 2006）",
+          "source": "https://www.thelatinlibrary.com/cicero/acad.shtml",
+          "catalog": "https://plato.stanford.edu/entries/cicero/",
+          "readingNote": {
+            "title": "导读提示：为什么学园怀疑论既不同于皮浪主义，又成了文艺复兴人文主义的理性盾牌？",
+            "summary": "《学园派论争录》以生动论辩表明，拒绝斯多葛独断确定性并不意味着瘫痪无为，反而保护了独立思考不被学派教条奴役的智识自由。",
+            "location": "Academica Priora (Lucullus) §§19–39, 64–111（把握性印象之争与 probabile 准则）",
+            "closeReading": "不同于塞克斯都皮浪主义连“盖然性”也一并悬搁，西塞罗在《卢库卢斯》§§99–105 阐发的卡涅阿德斯—菲洛路线允许智者依据清晰且未经反驳的“可信/盖然表象”（probabile / veri simile）作出审慎判断与公共抉择，同时随时准备在更强证据面前修正观点——这一谦逊审慎的认识论深刻启发了伊拉斯谟在《论自由意志》开篇对抗路德教条独断的学园怀疑论姿态，以及奥古斯丁早期对话《反学园派》的正面回应。",
+            "sources": [
+              {
+                "label": "SEP · Cicero §3",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              },
+              {
+                "label": "The Latin Library · Academica",
+                "url": "https://www.thelatinlibrary.com/cicero/acad.shtml"
+              }
+            ]
+          },
+          "sections": []
+        },
+        {
+          "id": "cicero:work:tusculan-disputations",
+          "title": "图斯库卢姆谈话录",
+          "aliases": [
+            "Tusculanae Disputationes",
+            "图斯库卢姆辩论集"
+          ],
+          "year": "前45",
+          "maturity": "guided",
+          "description": "爱女图莉娅早逝且共和国覆灭后，西塞罗在图斯库卢姆庄园写就的五卷灵魂疗愈哲学杰作。全书按五日谈话逐一迎击人类最深切的五重生存恐惧与困苦——轻视死亡、忍受肉体痛楚、缓解悲恸、平息其余激情，并最终高呼“美德本身足以保障幸福生活”。",
+          "attribution": "前 45 年夏秋撰于图斯库卢姆，献予布鲁图斯；全书五卷，采用师徒命题诘难体（schola）",
+          "edition": "五卷；拉丁文校本 M. Pohlenz（Teubner）；权威英译 Margaret Graver（Cicero on the Emotions, 卷三至四）& J. E. King（Loeb 1927）；公版英译 Project Gutenberg #14988",
+          "source": "https://www.gutenberg.org/ebooks/14988",
+          "catalog": "https://plato.stanford.edu/entries/cicero/",
+          "readingNote": {
+            "title": "导读提示：哲学作为“灵魂的医学”（medicina animi）",
+            "summary": "卷三开篇明确将哲学界定为治疗灵魂情欲疾苦的医术，其对悲痛与激情的斯多葛认知分析深刻影响了塞涅卡、蒙田与斯宾诺莎的情感理论。",
+            "location": "Tusculanae Disputationes, Books I–V（尤见 3.6 哲学即灵魂医学、4.11–22 激情四分法、5.1–121 德性自足论）",
+            "closeReading": "不同于《论善恶之极》中冷静挑剔斯多葛术语的批判者姿态，饱尝丧女与亡国双重剧痛的西塞罗在《图斯库卢姆谈话录》中把情感剖析为**错误价值判断引发的灵魂紊乱**（卷三至四），并在卷五以炽烈修辞论证纵使身处公牛酷刑之中，真正有德者依然保有不可剥夺的内在幸福；书末 5.10 盛赞苏格拉底“第一个把哲学从天上请回人间、安置于城邦与家庭之中”，更成为西方哲学史最广为传诵的经典评语。",
+            "sources": [
+              {
+                "label": "SEP · Cicero §4.1",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              },
+              {
+                "label": "The Latin Library · Tusculanae Disputationes",
+                "url": "https://www.thelatinlibrary.com/cicero/tusc.shtml"
+              }
+            ]
+          },
+          "sections": []
+        },
+        {
+          "id": "cicero:work:de-natura-deorum",
+          "title": "论神性",
+          "aliases": [
+            "De Natura Deorum",
+            "论神之本性"
+          ],
+          "year": "前45–前44",
+          "maturity": "guided",
+          "description": "西方自然神学与宗教哲学批判的经典对话蓝本。三卷分别由伊壁鸠鲁派韦莱乌斯（主张诸神居于世界间隙、毫不干涉人间）、斯多葛派巴尔布斯（以宏伟的宇宙目的论与设计论证歌颂神圣天意）及新学园派大祭司科塔（以锋利理性逐一拆解二派神学论证，却坚持维护城邦祖先宗教礼仪）三方论辩，成为休谟《自然宗教对话录》最直接的体裁与论证母本。",
+          "attribution": "前 45 年底至前 44 年初撰成，与《论占卜》《论命运》合称西塞罗“宗教哲学三部曲”",
+          "edition": "三卷；拉丁文校本 A. S. Pease（Harvard UP 1955–1958）；英译 P. G. Walsh（Oxford World's Classics 1997）& H. Rackham（Loeb 1933）",
+          "source": "https://www.thelatinlibrary.com/cicero/nd.shtml",
+          "catalog": "https://plato.stanford.edu/entries/cicero/",
+          "readingNote": {
+            "title": "导读提示：从巴尔布斯的“宇宙钟表/浑仪设计论”到休谟《自然宗教对话录》的隔空回响",
+            "summary": "卷二保存了古代最完备的宇宙设计论证，卷三则借科塔之口预演了针对神义论、恶之难题与机械宇宙类比的致命反击。",
+            "location": "De Natura Deorum, Books I–III（卷二 2.87–97 阿基米德天球仪设计论证；卷三 3.65–93 科塔论恶之难题与驳天意）",
+            "closeReading": "大卫·休谟在撰写《自然宗教对话录》时几乎全盘复刻了《论神性》的三人戏剧架构与结尾悬念：巴尔布斯在 2.88 质问“若把波西多尼乌斯制造的精密天球仪带到野蛮之地，谁会怀疑它是智慧造物？那宏大亿万倍的宇宙岂能源于原子偶然碰撞？”（即近代“钟表匠论证”的古典原型）；科塔则在卷三犀利反问“倘若神明既全善又关怀人间，为何良善义人常遭厄运、奸佞暴君却享尽荣华，而神明赐予人类的理性竟成了行凶作恶最致命的凶器？”全书末句西塞罗意味深长地判巴尔布斯的论述“更近于似真”，这种克制反讽的笔法连同论证锋芒一起被休谟精准继承下来。",
+            "sources": [
+              {
+                "label": "SEP · Cicero §3",
+                "url": "https://plato.stanford.edu/entries/cicero/"
+              },
+              {
+                "label": "The Latin Library · De Natura Deorum",
+                "url": "https://www.thelatinlibrary.com/cicero/nd.shtml"
+              }
+            ]
+          },
           "sections": []
         }
       ]
@@ -7861,48 +10984,281 @@ window.philosophyAtlasData = {
       "shortName": "波希米亚的伊丽莎白",
       "latin": "Princess Elisabeth of Bohemia",
       "aliases": [
-        "伊丽莎白公主"
+        "伊丽莎白公主",
+        "普法尔茨的伊丽莎白"
       ],
       "born": 1618,
       "died": 1680,
       "dates": "1618–1680",
       "era": "modern",
       "domain": "mind",
-      "maturity": "catalog",
-      "summary": "17 世纪最敏锐的心身问题批判者。她在与笛卡尔的著名哲学通信中直击二元论命门：毫无广延的纯思维灵魂究竟如何触碰并推动遵循接触力学规律的物质身体？同时她也在流亡逆境中发展出深沉的实践伦理反思。",
+      "maturity": "deep",
+      "summary": "17 世纪最具穿透力的心身问题批判者与实践伦理思想家。流亡海牙期间，她与笛卡尔展开历时七年的高水准哲学通信，开篇即直击实体二元论命门：毫无广延的纯思维灵魂如何通过机械接触推动广延身体？她继而在代数几何、自然哲学、塞涅卡伦理与马基雅维利政治评注中，揭示肉体病痛与现实处境对理性判断的深层制约，不仅直接催生笛卡尔《灵魂的激情》，更展现出独立而深沉的具身哲学立场。",
+      "scopeNote": "伊丽莎白生于海德堡，为“冬王”普法尔茨选帝侯腓特烈五世与英王詹姆斯一世之女伊丽莎白·斯图亚特的长女，自幼受流亡与三十年战争动荡洗礼，精通拉丁、希腊、法、德、英、荷多语（因博学获誉“希腊女士”La Grecque）。生前未出版体系专著，且曾婉拒皮埃尔·沙努公开其致笛卡尔信件的请求；其哲学遗存以 1643–1649 年与笛卡尔的 58 封往来书信（含伊丽莎白来信 26 封、笛卡尔复信 32 封）为核心——克莱塞利埃生前只印行了笛卡尔一方书信，伊丽莎白一方的 18 世纪抄本迟至 1879 年始由富歇·德·卡雷伊（Foucher de Careil）据荷兰罗森达尔馆藏首次刊布，后收入亚当—塔纳里标准版《笛卡尔全集》（AT）。晚年自 1667 年起出任德国威斯特伐利亚赫尔福德（Herford）新教帝国女修道院院长，以审慎治院并庇护拉巴迪派与贵格会等受迫害教派，留有 1676–1677 年与威廉·佩恩、罗伯特·巴克莱的宗教与良心通信。",
       "source": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
+      "additionalSources": [
+        {
+          "label": "Project Vox · Princess Elisabeth (1618–1680)",
+          "url": "https://projectvox.org/princess-elisabeth-1618-1680/"
+        },
+        {
+          "label": "SEP · Dualism",
+          "url": "https://plato.stanford.edu/entries/dualism/"
+        },
+        {
+          "label": "SEP · Descartes’ Ethics",
+          "url": "https://plato.stanford.edu/entries/descartes-ethics/"
+        },
+        {
+          "label": "SEP · 17th and 18th Century Theories of Emotions",
+          "url": "https://plato.stanford.edu/entries/emotions-17th18th/"
+        }
+      ],
+      "corpus": {
+        "note": "法文原件标准校本收入 Charles Adam & Paul Tannery 主编 Œuvres de Descartes（简称 AT，第 III–V 卷，1897–1913 / Vrin 再版），书信日期常同时并存荷兰格里高利新历（N.S.）与伊丽莎白偶用的儒略旧历（O.S.，相差十日，如 1643 年 5 月 6/16 日与 6 月 10/20 日）。当代学界权威英译与全编见 Lisa Shapiro 编注 The Correspondence between Princess Elisabeth of Bohemia and René Descartes（University of Chicago Press, 2007，完整收录双边 58 封通信并附赫尔福德时期与威廉·佩恩、罗伯特·巴克莱往来书简）；另有 Jonathan Bennett 现代英语全译版在线开放获取。",
+        "references": [
+          {
+            "label": "SEP · Elisabeth, Princess of Bohemia 主条目",
+            "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+          },
+          {
+            "label": "Project Vox · Princess Elisabeth 档案与书目",
+            "url": "https://projectvox.org/princess-elisabeth-1618-1680/"
+          },
+          {
+            "label": "Early Modern Texts · 笛卡尔与伊丽莎白通信全集（1643–1649）",
+            "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1643.pdf"
+          },
+          {
+            "label": "SEP · Descartes’ Physics",
+            "url": "https://plato.stanford.edu/entries/descartes-physics/"
+          }
+        ]
+      },
       "keywords": [
         "心身交互难题",
-        "与笛卡尔通信",
-        "德性与处境"
+        "机械动力因",
+        "具身理性",
+        "道德运气",
+        "热情定义",
+        "政治审慎"
+      ],
+      "featuredWorkTitles": [
+        "与笛卡尔的哲学通信",
+        "赫尔福德与贵格会书简"
       ],
       "themes": [
         {
           "id": "elisabeth:theme:interaction-problem",
-          "title": "心身因果交互反例",
-          "guide": "精准追问非广延心灵如何推动广延身体，迫使笛卡尔承认心身结合是不同于纯心与纯物的“第三种原始概念”，并直接催生了《灵魂的激情》。",
+          "title": "心身因果交互与机械论质询",
+          "guide": "针对笛卡尔在《第一哲学沉思集》中确立的实体二元论，伊丽莎白一针见血地指出：近代物理学将一切运动改变归结为物体间的接触、推挤与广延表面作用，毫无广延的非物质灵魂既无接触面亦无广延，究竟如何推动动物精气与身体运动？她坚决驳回笛卡尔借经院“重力”实有性质作比拟的回避策略，甚至直指病痛蒸气遮蔽理智的经验使人更易设想灵魂具有某种广延或物质性。",
+          "workIds": [
+            "elisabeth:work:correspondence"
+          ]
+        },
+        {
+          "id": "elisabeth:theme:natural-philosophy-math",
+          "title": "代数几何、自然哲学与具身理性",
+          "guide": "伊丽莎白绝非仅限于形而上质疑的贵族爱好者，而是深度掌握 17 世纪新科学的数学家与自然哲学家。她在 1643 年末运用单变量代数几何法解出阿波罗尼乌斯三圆相切难题，其简洁对称令笛卡尔叹服；1644 年笛卡尔将《哲学原理》献给她后，她又坦率批评书中关于磁力吸引与水银重度的机械假说，并终生坚持以严格动力因解释自然现象与人体疾病。",
           "workIds": [
             "elisabeth:work:correspondence"
           ]
         },
         {
           "id": "elisabeth:theme:virtue-adversity",
-          "title": "逆境处境与情感伦理",
-          "guide": "对照斯多葛塞涅卡的理想，坦诚指出肉体病痛与流亡悲剧真实制约着理智清明，质疑脱离具体境遇的纯粹意志自足说。",
+          "title": "逆境处境、道德运气与热情伦理",
+          "guide": "围绕 1645 年共读塞涅卡《论幸福生活》的伦理长信，伊丽莎白以流亡患病的切身处境挑战笛卡尔“只需善意决断即可获得德性与满足”的内在主义道德观。她指出肉体衰弱与外部厄运不仅妨碍善意兑现为实效，更会直接侵蚀人的推理清明；若缺乏预知行动全部后果的“无限科学”，德性便无法彻底免疫懊悔，她进而敦促笛卡尔“明确界定各种热情”，直接催生了《灵魂的激情》。",
           "workIds": [
             "elisabeth:work:correspondence"
           ]
+        },
+        {
+          "id": "elisabeth:theme:statecraft-toleration",
+          "title": "政治审慎、治国与宗教庇护",
+          "guide": "面对欧洲三十年战争与英国清教徒内战撕裂其王室家族的冷酷现实，伊丽莎白在 1646 年评点马基雅维利《君主论》的通信中，展现出超越抽象道德劝谕的政治现实感：她肯定马氏对失序邦国权谋的冷峻诊断，却指出其无法充当稳态良治的常法，并在 1649 年点破君主限时决断与哲人从容沉思在情感构造上的深刻张力；晚年主政赫尔福德女修道院时，她将审慎治理与宗教良心宽容付诸实践。",
+          "workIds": [
+            "elisabeth:work:correspondence",
+            "elisabeth:work:herford-quaker-letters"
+          ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "elisabeth:theme:interaction-problem",
+          "to": "elisabeth:theme:natural-philosophy-math",
+          "label": "方法一贯",
+          "note": "伊丽莎白之所以毫不留情地戳穿笛卡尔借经院“重力”类比心身作用的权宜之计，正因为她在数学与自然哲学上严格恪守新科学的机械动力因解释标准。"
+        },
+        {
+          "from": "elisabeth:theme:interaction-problem",
+          "to": "elisabeth:theme:virtue-adversity",
+          "label": "具身深化",
+          "note": "心身纠缠的形而上学疑难在 1645 年的伦理通信中进一步落实为肉身处境：既然发烧与忧郁能实质撼动灵魂的清晰思考，脱离身体与运气的纯意志自足说便难以为继。"
+        },
+        {
+          "from": "elisabeth:theme:virtue-adversity",
+          "to": "elisabeth:theme:statecraft-toleration",
+          "label": "实践外推",
+          "note": "由个人道德判断受限于有限知识与自利偏见出发，伊丽莎白自然转向公共政治领域，追问统治者在信息残缺、众欲交锋的乱世中如何凭借审慎维系和平。"
+        },
+        {
+          "from": "elisabeth:theme:natural-philosophy-math",
+          "to": "elisabeth:theme:statecraft-toleration",
+          "label": "知行张力",
+          "note": "她在晚年致笛卡尔信中敏锐指出沉思哲学与政治政务在时间压迫和情感机制上的冲突，最终在赫尔福德女修道院的长期治理中探寻治政、求知与良心宽容的平衡。"
+        }
+      ],
       "works": [
         {
           "id": "elisabeth:work:correspondence",
           "title": "与笛卡尔的哲学通信",
-          "aliases": [],
+          "aliases": [
+            "The Correspondence between Princess Elisabeth of Bohemia and René Descartes",
+            "笛卡尔—伊丽莎白通信集"
+          ],
           "year": "1643–1649",
+          "maturity": "deep",
+          "description": "17 世纪早期近代哲学最具思想密度的双边哲学通信（现存 58 封，伊丽莎白 26 封、笛卡尔 32 封）。从心身因果交互难题切入，历经代数几何与自然哲学交锋、塞涅卡《论幸福生活》伦理共读与热情生理学探讨，延伸至马基雅维利《君主论》与治国实践，既推动笛卡尔写就《灵魂的激情》，更清晰勾勒出伊丽莎白自身独立而犀利的哲学立场。",
+          "attribution": "1643 年 5 月至 1649 年 12 月往来书信；笛卡尔方书信由克莱塞利埃于 17 世纪刊行，伊丽莎白方抄本 1879 年由 Foucher de Careil 首次刊布，合编入 AT 第 III–V 卷",
+          "edition": "法文原件标准卷页：Adam & Tannery (AT) III–V；权威英译评注本：Lisa Shapiro (University of Chicago Press, 2007)；现代化英译本：Jonathan Bennett (Early Modern Texts)",
+          "source": "https://www.earlymoderntexts.com/assets/pdfs/descartes1643.pdf",
+          "catalog": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
+          "readingNote": {
+            "title": "全书导读：不只是“向笛卡尔提了一个好问题”——如何把伊丽莎白读成独立哲学家？",
+            "summary": "传统哲学史常把伊丽莎白缩减为 1643 年那封质疑二元论书信的注脚；通读七年通信可见，她在因果论、具身伦理与政治审慎上始终保持贯通一气的独立视角。",
+            "location": "AT III:660–695, IV:1–600 passim, V:45–452；Shapiro (2007): 59–184",
+            "closeReading": "研读这套通信集时应避免只从笛卡尔体系的“答疑附庸”视角切入，而要循着伊丽莎白四重连贯的推进线读出她的核心哲学关切：1）**1643 年春夏（心身交互）**：她以严格的机械动力因标准追问非广延心灵如何推动广延物体，迫使笛卡尔退向“心身结合的第三种原始概念”；2）**1643 年冬至 1644 年夏（数学与物理）**：她用单变量代数优雅求解阿波罗尼乌斯三圆题，又批评《哲学原理》磁力与水银解释；3）**1645–1646 年（塞涅卡、德性与热情）**：她结合自身病痛流亡经验，戳穿纯内在意志自足说，抛出“无限科学”与价值衡度难题，并要求笛卡尔系统界定热情；4）**1646–1649 年（马基雅维利与治国）**：她走出书斋，讨论不完美世界里的政治审慎与治理者和哲人的角色分化。正是在这四幕连续追问中，一位拒绝抽象教条、直面肉身与历史脆弱性的近代哲学家跃然纸上。",
+            "sources": [
+              {
+                "label": "SEP · Elisabeth, Princess of Bohemia §4",
+                "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+              },
+              {
+                "label": "Early Modern Texts · Correspondence (1643–1649)",
+                "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1643.pdf"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "elisabeth:work:correspondence:sec:1643-mind-body",
+              "kind": "chapter",
+              "name": "1643 年 5–7 月信·心身因果交互质询与驳经院“重力”类比",
+              "title": "《与笛卡尔的哲学通信》1643 年 5–7 月信·心身因果交互质询与驳经院“重力”类比",
+              "location": "1643 年 5 月 6/16 日（AT III:660–662；Shapiro 61–62）、6 月 10/20 日（AT III:684–685；Shapiro 68）与 7 月 1 日（AT IV:1–3；Shapiro 72–73）",
+              "text": "1643 年 5 月 6/16 日首封来信直切实体二元论要害：既然一切物体运动的决定皆依赖推挤者与被推者的物理接触、推动方式以及接触面的广延与形状，那么**纯粹非物质的灵魂（既无广延也无法与物体接触）究竟如何推动肉体的“动物精气”去完成自愿动作？**（AT III:661）。面对笛卡尔 5 月 21 日抛出“心身结合乃第三种原始概念”并援引经院哲学“重力（pesanteur）均匀散布于物体并向下拉动”作类比的回避答复，伊丽莎白在 6 月 10/20 日寸步不让地反击：笛卡尔本人在物理学中早已废除经院“实有性质”，如今怎能拿一个本身就不明晰且虚妄的旧概念来解释真实的心身作用？她继而举出身体病态蒸气瞬间紊乱推理能力的日常事实，大胆指出：**“我发现与其承认非物质之物能够推动物体并受物体推动，还不如把物质性与广延归于灵魂更容易理解。”**（AT III:685）",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
+              "readingNote": {
+                "title": "精读要点：伊丽莎白的反驳为什么比霍布斯与伽桑狄更具毁灭性？",
+                "summary": "她不靠外部唯物主义立场硬顶，而是直接用笛卡尔自己的机械物理学规则反戈一击，逼出了实体二元论最难自圆其说的内部裂口。",
+                "location": "AT III:660–662 (Shapiro 61–62), AT III:684–685 (Shapiro 68), AT IV:1–3 (Shapiro 72–73)",
+                "closeReading": "细读 1643 年这组奠基性交锋，须留意三处当代哲学史研究高度重视的细节：1）**因果异质性（heterogeneity）与接触力学**：伊丽莎白并非简单问“两件不同东西怎么互动”，而是精准瞄准笛卡尔新物理学的核心承诺——自然界只有动力因与接触传递；一旦剥去灵魂的一切广延属性，灵魂就根本没有可施力的物理抓手；2）**戳穿“重力”类比的自相矛盾（6 月 10/20 日）**：笛卡尔企图说明我们误把心身结合的原始经验错投射到落体上才构想出经院“重力”，伊丽莎白敏锐回击：用已被科学证明为虚假的经院形式因去比拟心身交互，恰恰证明心身交互在清晰理智中无法被说明；3）**非还原的具身张力（7 月 1 日）**：即便笛卡尔在 6 月 28 日劝她“别用理智而要用日常生活感官去体会心身结合”，伊丽莎白仍坚持追问身体失调何以削弱思维能力——她既不把思维粗暴还原为纯物质运动，也拒绝承认人类心灵在现实中能脱离肉身状况而独立运作，由此直接开启了近代心身因果难题（及马勒伯朗士偶因论、斯宾诺莎平行论、莱布尼茨前定和谐）的整个问题史。",
+                "sources": [
+                  {
+                    "label": "SEP · Elisabeth, Princess of Bohemia §4.2",
+                    "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+                  },
+                  {
+                    "label": "SEP · Dualism",
+                    "url": "https://plato.stanford.edu/entries/dualism/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "elisabeth:work:correspondence:sec:1643-44-math-physics",
+              "kind": "chapter",
+              "name": "1643 年 11 月–1644 年 8 月信·阿波罗尼乌斯三圆题与《哲学原理》物理批评",
+              "title": "《与笛卡尔的哲学通信》1643 年 11 月–1644 年 8 月信·阿波罗尼乌斯三圆题与《哲学原理》物理批评",
+              "location": "1643 年 11 月 21 日（AT IV:44–46；Shapiro 77–79）与 1644 年 8 月 1 日（AT IV:131–133；Shapiro 82–84）",
+              "text": "1643 年深秋，笛卡尔向伊丽莎白出了一道古典几何名题——**阿波罗尼乌斯三圆相切问题**（求作一圆同时与平面上三个已知圆相切），以测试代数解析几何的威力。伊丽莎白早年研习过斯唐皮翁（Stampioen）的代数教材，旋即交出仅用一个未知变量便完成求解的方案；尽管原稿今已佚失，但笛卡尔在 11 月回信中由衷赞叹她的解法比自己所用的多变量繁琐推演更具**对称性与透明性**（AT IV:45–46），并在次年将体系巨著《哲学原理》（1644）郑重题献给伊丽莎白，誉之为唯一透彻理解其全部数学与形而上学著作之人。然而伊丽莎白收到献本后毫无阿谀之词，在 1644 年 8 月 1 日的回信中直率批评《哲学原理》第四部关于**磁力螺旋微粒**与**水银重度**的机械假说，质疑其如何与地球自转及内部漩涡相协调，彰显出她一以贯之的严格自然哲学批判精神。",
+              "editorialPassage": true,
+              "reference": "https://projectvox.org/princess-elisabeth-1618-1680/",
+              "readingNote": {
+                "title": "精读要点：从三圆几何题到磁力质疑——为什么数学与物理学是读懂伊丽莎白的钥匙？",
+                "summary": "她对《哲学原理》的物理挑刺与此前对心身二元论的质询同出一源：她要求自然哲学的一切假说都必须经得起清晰数学构造与连贯动力因的检验。",
+                "location": "AT IV:37–50（1643 年 11 月三圆题往来）与 AT IV:131–133（1644 年 8 月 1 日评《哲学原理》）",
+                "closeReading": "这一组常被入门读物略过的书信对重新评估伊丽莎白的哲学地位至关重要：1）**对新科学的正面承诺**：正如丽莎·夏皮罗（Lisa Shapiro）指出，在自然哲学方法上伊丽莎白其实是彻底的“近代机械论者”——正因为她由衷信服通过代数几何与粒子运动（动力因）解释世界，她才在 1643 年无法容忍笛卡尔回退到经院“重力”实有性质，并在 1644 年连笛卡尔自己的漩涡磁力假说也照样审视；2）**破解“天才弟子”刻板印象**：笛卡尔在《哲学原理》献辞中高度称赞伊丽莎白将数学的明晰与形而上学的深邃集于一身；她随后还参与举荐莱顿大学数学教授范·斯霍滕（Frans van Schooten），并应英国数学家约翰·佩尔请求协助阐释笛卡尔《几何学》，且在笛卡尔逝世后依然致力于在德意志地区传播近代自然哲学。",
+                "sources": [
+                  {
+                    "label": "SEP · Elisabeth, Princess of Bohemia §4.3",
+                    "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+                  },
+                  {
+                    "label": "SEP · Descartes’ Physics",
+                    "url": "https://plato.stanford.edu/entries/descartes-physics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "elisabeth:work:correspondence:sec:1645-seneca-passions",
+              "kind": "chapter",
+              "name": "1645 年 5 月–1646 年 4 月信·塞涅卡《论幸福生活》、“无限科学”与热情定义",
+              "title": "《与笛卡尔的哲学通信》1645 年 5 月–1646 年 4 月信·塞涅卡《论幸福生活》、“无限科学”与热情定义",
+              "location": "1645 年 5 月 24 日（AT IV:208）、8 月 16 日（AT IV:269；Shapiro 100）、9 月 13 日（AT IV:288–290；Shapiro 110）与 1646 年 4 月 25 日（AT IV:404–406；Shapiro 134–136）",
+              "text": "1645 年春，伊丽莎白因家族流亡与英国内战噩耗缠绵低热，笛卡尔遂尝试“借医治灵魂来疗愈她的身体”（5 月 24 日，AT IV:208），提议共读罗马斯多葛哲人**塞涅卡的《论幸福生活》**。两人都很快嫌塞涅卡论述缺乏条理，笛卡尔于是系统阐发自身的新斯多葛伦理：只要坚定遵循理性判断去做自己认为最好之事，便拥有德性与免于懊悔的内在满足。伊丽莎白在 8 月 16 日与 9 月 13 日接连给出三记精准反诘：其一，疾病与肉体失调会直接削弱理性判断本身，连“正确运用理性”都受制于运气与处境（AT IV:269）；其二，凡人难免善意办错事，除非拥有预知一切行动后果的**“无限科学”**（une science infinie，AT IV:289），否则一旦酿成灾祸便不可能无动于衷、免于懊悔；其三，人们各怀气质与私利偏见，根本缺乏客观尺规去权衡诸善。在 9 月 13 日同一封信中，她正式敦促笛卡尔**“界定各种热情，以便更透彻地认识它们”**（AT IV:289），并指出经验表明某些热情并非理性之敌，反能助推合乎理性的行动——这直接催生了笛卡尔起草并于 1646 年 4 月呈交伊丽莎白审阅评论的《灵魂的激情》初稿（AT IV:404–406）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/descartes-ethics/",
+              "readingNote": {
+                "title": "精读要点：从“无限科学”反驳到《灵魂的激情》的真正助产士",
+                "summary": "伊丽莎白把亚里士多德的“道德运气”与古典斯多葛“德性—满足不可割裂”拧在一起，揭露了笛卡尔内在主义伦理的盲区，并把哲学引向激情生理学。",
+                "location": "AT IV:208, 269 (Shapiro 100), 288–290 (Shapiro 110), 404–406 (Shapiro 134–136)",
+                "closeReading": "精读 1645–1646 年伦理与激情书信可见伊丽莎白惊人的论辩纵深：1）**内在主义 vs 外在脆弱性**：笛卡尔企图用“尽力而为的良善意志”替人筑起一座免受命运打击的城堡；伊丽莎白却一针见血地指出，不仅行动的外部成败受命运摆布，连人类借以作出判断的身体器官与认知状态本身也暴露在疾病、悲伤与历史风暴之下，因此幸福绝非纯靠意志克制即可自给自足；2）**拒绝以形而上学安慰取代价值权衡**：当笛卡尔在 9 月 15 日搬出“上帝存在、灵魂不朽、宇宙宏大与个人乃社会一部分”四条形而上学真理来安抚她（AT IV:291–296），她旋即追问：承认万物全凭上帝安排怎能保住人的自由意志？强调灵魂不朽岂不反而诱人轻生？3）**《灵魂的激情》的思想共创者**：若无伊丽莎白 9 月 13 日要求精确界定激情并在 1646 年 4 月 25 日逐节质疑初稿中“生理迹象与内在情感何以错位”以及“如何实际驯化猛烈激情”，1649 年那部标志笛卡尔伦理转向的《灵魂的激情》便不会以今日之面貌问世。",
+                "sources": [
+                  {
+                    "label": "SEP · Elisabeth, Princess of Bohemia §4.4",
+                    "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+                  },
+                  {
+                    "label": "SEP · Descartes’ Ethics",
+                    "url": "https://plato.stanford.edu/entries/descartes-ethics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "elisabeth:work:correspondence:sec:1646-machiavelli-politics",
+              "kind": "chapter",
+              "name": "1646 年 4 月–1649 年 12 月信·评马基雅维利《君主论》与治国、哲学之张力",
+              "title": "《与笛卡尔的哲学通信》1646 年 4 月–1649 年 12 月信·评马基雅维利《君主论》与治国、哲学之张力",
+              "location": "1646 年 4 月 25 日（AT IV:406；Shapiro 135–136）、10 月 10 日（AT IV:519–522；Shapiro 143–147）与 1649 年 12 月 4 日（AT V:452；Shapiro 183–184）",
+              "text": "由“凡人如何在偏见与信息不全中权衡他人利益”的伦理困境出发，伊丽莎白在 1646 年 4 月 25 日请求笛卡尔阐述关于**公民生活的核心准则**（AT IV:406），并邀其品评**马基雅维利的《君主论》**。笛卡尔在 9 月复信中总体持道德保留立场，主张君主对正派盟友仍应坚守正义与信义（AT IV:486–493）；伊丽莎白则在 10 月 10 日给出了远为老练务实的独立判读（AT IV:519–522）：马基雅维利所刻画的本就是最难驾驭、充满觊觎与背叛的危乱新邦，其苛烈手段对在恶意充斥的现实中勉力止乱确有警示价值，尽管它并不足以指导已趋稳固的良政邦国；相反，若君主轻信抽象善意，往往反而招致无辜百姓遭殃。临近通信尾声，她在 1649 年 12 月 4 日（AT V:452）谈及瑞典女王克里斯蒂娜时进一步点破**“治国与治哲之间看似难以调和的冲突”**：统治者受制于紧迫决断压力与复杂政务羁绊，其心智节奏与情感结构天然不同于从容沉思的哲学家。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
+              "readingNote": {
+                "title": "精读要点：从流亡公主到赫尔福德院长——伊丽莎白独特的“现实审慎政治学”",
+                "summary": "面对马基雅维利，伊丽莎白既没有像笛卡尔那样靠天命与纯善意图乐观化解政治恶，也没有滑向无底线犬儒，而是探索“自然法在充满恶意的世界里如何落地”。",
+                "location": "AT IV:406 (25 Apr 1646), AT IV:519–522 (10 Oct 1646), AT V:452 (4 Dec 1649)",
+                "closeReading": "学界近年对伊丽莎白晚期政治书信的发掘，大大拓宽了她的思想版图：1）**与笛卡尔的政治分歧**：笛卡尔倾向把治国化约为私人德性的延伸并寄望天意佑善，而出身流亡王室、亲历威斯特伐利亚外交斡旋与英王查理一世（其舅父）被处决悲剧的伊丽莎白深知，政治场域是无数怀抱自利与激情的行动者彼此角力的险境，统治者必须在信息高度残缺且不容拖延的时刻为万民安危作出次优抉择；2）**治国与哲学的双栖探索（AT V:452）**：她敏锐观察到，政治责任要求统治者顺应公职节奏不断调校自身情感，难以享有笛卡尔《谈谈方法》所推崇的隐居清闲；耐人寻味的是，她在 1667 年就任赫尔福德帝国女修道院院长后，恰恰在一座战后残破却享有帝国直辖主权的邦域里，将审慎政务、理性探索与庇护宗教异见者融为一体，以亲身实践回应了早年向笛卡尔提出的政治难题。",
+                "sources": [
+                  {
+                    "label": "SEP · Elisabeth, Princess of Bohemia §4.5",
+                    "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+                  },
+                  {
+                    "label": "Project Vox · Princess Elisabeth (1618–1680)",
+                    "url": "https://projectvox.org/princess-elisabeth-1618-1680/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "elisabeth:work:herford-quaker-letters",
+          "title": "赫尔福德与贵格会书简",
+          "aliases": [
+            "Correspondence with William Penn and Robert Barclay",
+            "与威廉·佩恩、罗伯特·巴克莱通信"
+          ],
+          "year": "1676–1677",
           "maturity": "guided",
-          "description": "围绕心身交互机制、激情生理学、塞涅卡《论幸福生活》与政治现实展开的高水准近代哲学对话。",
+          "description": "伊丽莎白晚年出任威斯特伐利亚赫尔福德新教帝国女修道院院长期间，与来访的早期贵格会核心人物威廉·佩恩及神学家罗伯特·巴克莱往来留存的书信。虽篇幅精短、重心转向内在良心与信仰实践而非体系思辨，却生动印证了她在动荡德意志邦国中捍卫良心自由、公开庇护拉巴迪派与贵格会等受迫害教派的宗教宽容政治实践。",
+          "attribution": "1676–1677 年往来书简，现完整辑录于 Lisa Shapiro (2007) 编《波希米亚的伊丽莎白与笛卡尔通信集》附录",
+          "edition": "Lisa Shapiro 编注附录（University of Chicago Press, 2007）；早期刊本见 William Penn《欧洲纪行》（1694）",
+          "catalog": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
           "readingNote": null,
           "sections": []
         }
@@ -9637,60 +12993,481 @@ window.philosophyAtlasData = {
       "latin": "Al-Farabi",
       "aliases": [
         "阿尔法拉比",
-        "第二导师"
+        "第二导师",
+        "阿布·纳斯尔·法拉比"
       ],
       "born": 870,
       "died": 950,
       "dates": "约870–950",
       "era": "medieval",
       "domain": "religion",
-      "maturity": "catalog",
-      "summary": "伊斯兰哲学奠基人，被阿拉伯学术传统尊为仅次于亚里士多德的“第二导师”。法拉比融会柏拉图政治哲学、亚里士多德逻辑与新柏拉图主义宇宙流溢论，将先知启示与哲学理性纳入统一的“美德之城”架构。",
+      "maturity": "deep",
+      "summary": "古典伊斯兰哲学体系真正的奠基者，因精通亚里士多德逻辑与诸学规划而被阿拉伯世界尊为亚里士多德之后的“第二导师”（al-Muʿallim al-Thānī）。法拉比以严谨的逻辑—语言工具厘定知识谱系，融汇亚里士多德宇宙论与新柏拉图主义十重理智流溢体系，并借“主动理智”与“先知想象力”将柏拉图《理想国》哲学王转化为伊斯兰“美德之城”的先知—立法者，深刻塑造了伊本·西那、迈蒙尼德与阿威罗伊的哲学版图。",
+      "scopeNote": "法拉比约生于中亚法拉布（今哈萨克斯坦南部一带），青年移居巴格达，师从巴格达亚里士多德学派基督教逻辑学家尤哈纳·伊本·海兰与马塔，晚年辗转大马士革、开罗与阿勒颇哈姆丹王朝宫廷。其传世著作涵盖逻辑注疏、音乐理论（《音乐大全》）、学科规划（《科学分类论》）、认识论心理学（《理智论》）、形而上学短篇（《亚里士多德〈形而上学〉的宗旨》——直接点醒青年伊本·西那）及政治—宇宙论双璧（《美德之城居民的观点》与《政制论》）。学界对其归名作品如《两哲人意见和谐论》的真伪仍有审慎辨析。",
       "source": "https://plato.stanford.edu/entries/al-farabi/",
+      "additionalSources": [
+        {
+          "label": "SEP · al-Farabi's Metaphysics",
+          "url": "https://plato.stanford.edu/entries/al-farabi-metaphysics/"
+        },
+        {
+          "label": "SEP · al-Farabi's Psychology and Epistemology",
+          "url": "https://plato.stanford.edu/entries/al-farabi-psych/"
+        },
+        {
+          "label": "SEP · al-Farabi's Philosophy of Society and Religion",
+          "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+        },
+        {
+          "label": "SEP · al-Farabi's Philosophy of Logic and Language",
+          "url": "https://plato.stanford.edu/entries/al-farabi-logic/"
+        }
+      ],
+      "corpus": {
+        "note": "法拉比原著以阿拉伯文写成，现存核心文本多有权威现代校勘与英译本：《美德之城居民的观点》通行 Richard Walzer 阿拉伯文校勘、英译与长篇注疏本《Al-Farabi on the Perfect State》（Oxford UP 1985）；《科学分类论》通行 ʿUthmān Amīn 校勘本（开罗 1968），中世纪经克雷莫纳的杰拉德与贡迪萨利努斯译成拉丁文《De scientiis》深远影响拉丁大学学科分科；《理智论》通行 Maurice Bouyges 校勘本（1938）与 Jon McGinnis & David C. Reisman 英译（Hackett 2007）；《政制论》等政治文献通行 Muhsin Mahdi 与 Charles E. Butterworth 系列英译（Cornell UP）。",
+        "references": [
+          {
+            "label": "SEP · al-Farabi 主条目",
+            "url": "https://plato.stanford.edu/entries/al-farabi/"
+          },
+          {
+            "label": "al-Farabi's Website (MuslimPhilosophy.com)",
+            "url": "https://www.muslimphilosophy.com/farabi/"
+          },
+          {
+            "label": "SEP · Arabic and Islamic Psychology and Philosophy of Mind",
+            "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+          },
+          {
+            "label": "SEP · Arabic and Islamic Philosophy of Religion",
+            "url": "https://plato.stanford.edu/entries/arabic-islamic-religion/"
+          }
+        ]
+      },
       "keywords": [
         "第二导师",
+        "第一因流溢",
+        "主动理智",
+        "先知想象力",
         "美德之城",
-        "理智流溢"
+        "科学分类层级",
+        "获得理智"
+      ],
+      "featuredWorkTitles": [
+        "美德之城居民的观点",
+        "科学分类论",
+        "理智论",
+        "政制论"
       ],
       "themes": [
         {
-          "id": "farabi:theme:virtuous-city",
-          "title": "美德之城与先知政治哲学",
-          "guide": "仿效柏拉图《理想国》构建以实现共同幸福为目标的“美德之城”，论证最高立法者兼备哲学理性证明与向大众传达真理的先知想象力。",
+          "id": "farabi:theme:intellect-emanation",
+          "title": "第一因流溢与十重天球理智",
+          "guide": "将亚里士多德《形而上学》Λ 卷“自我思维的思维”与新柏拉图主义太一流溢体系严密嫁接：从绝对单纯、自足完满的“第一因”经由自我思考必然流溢出十重分离理智与对应天球；居于月下界之上的第十理智即“主动理智”，上承天界秩序、下统人类理智与自然形式的生成。",
           "workIds": [
+            "farabi:work:virtuous-city",
+            "farabi:work:letter-on-intellect",
+            "farabi:work:political-regime"
+          ]
+        },
+        {
+          "id": "farabi:theme:virtuous-city",
+          "title": "美德之城、先知想象力与政体谱系",
+          "guide": "以柏拉图《理想国》的整体有机城邦为蓝本，论证人类须在分工协作的“美德之城”中达成最高理智幸福（saʿāda）；第一统治者既借获得理智与主动理智接合把握哲学证明真理，又借高度完满的“想象力”将抽象真理转化为启示象征与律法，与追求享乐、财富或征服的各类“无知之城”构成鲜明对照。",
+          "workIds": [
+            "farabi:work:virtuous-city",
+            "farabi:work:political-regime"
+          ]
+        },
+        {
+          "id": "farabi:theme:sciences-logic",
+          "title": "逻辑工具、科学分类与宗教定位",
+          "guide": "在《科学分类论》中建立从语言学、广义八卷亚里士多德逻辑（纳入修辞学与诗学）、数学、自然学、形而上学到政治科学的完整知识阶梯；尤为深刻地把法学（fiqh）与凯拉姆辩证神学（kalām）归入政治科学之下的从属实践学科，确立“哲学凭证明把握本真、宗教凭象征教化大众”的经典范式。",
+          "workIds": [
+            "farabi:work:enumeration",
             "farabi:work:virtuous-city"
           ]
         },
         {
-          "id": "farabi:theme:intellect-emanation",
-          "title": "十重理智流溢与科学分类",
-          "guide": "结合新柏拉图主义流溢与亚里士多德天球论，说明人类理智如何与“主动理智”结合获得真知，并系统规划语言、逻辑与政治诸学科。",
+          "id": "farabi:theme:human-intellect",
+          "title": "人类理智的四重阶梯与灵魂完满",
+          "guide": "系统厘清亚里士多德《论灵魂》卷三以降聚讼纷纭的“理智”（ʿaql）六重用法，并将人类认知升华细分为“潜能理智—现实理智—获得理智”三阶进程：犹如阳光使潜在颜色变为现实可见，超越的主动理智照亮人类灵魂中的潜能理智，助其晋升为摆脱质料羁绊的获得理智并赢得理智不朽。",
           "workIds": [
-            "farabi:work:virtuous-city",
-            "farabi:work:enumeration"
+            "farabi:work:letter-on-intellect",
+            "farabi:work:virtuous-city"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "farabi:theme:sciences-logic",
+          "to": "farabi:theme:intellect-emanation",
+          "label": "方法攀升",
+          "note": "语言与逻辑确立普遍思维语法与严格证明规范，经由数学和自然学层层递进，最终通向以第一因流溢与分离理智为顶点的神圣科学（形而上学）。"
+        },
+        {
+          "from": "farabi:theme:intellect-emanation",
+          "to": "farabi:theme:human-intellect",
+          "label": "宇宙照亮心灵",
+          "note": "宇宙流溢阶梯最末端的第十理智（主动理智）恰是人类认知的超越光源，使月下界人类灵魂得以从潜能理智一路跃升至纯粹理智形态的“获得理智”。"
+        },
+        {
+          "from": "farabi:theme:human-intellect",
+          "to": "farabi:theme:virtuous-city",
+          "label": "先知—哲王合流",
+          "note": "当一个人不仅借获得理智与主动理智接合，而且主动理智进一步溢流至其完善的想象力时，哲学家便化身为能以象征和律法治理民众的先知—立法者，奠定“美德之城”的统治正当性。"
+        },
+        {
+          "from": "farabi:theme:sciences-logic",
+          "to": "farabi:theme:virtuous-city",
+          "label": "证明与象征分工",
+          "note": "《科学分类论》依据逻辑确定性区分证明、辩证、修辞与诗意模仿，这直接对应美德之城内部“少数哲人直契证明真理、多数公民经由宗教象征获得幸福”的政治教化结构。"
+        }
+      ],
       "works": [
         {
           "id": "farabi:work:virtuous-city",
           "title": "美德之城居民的观点",
-          "aliases": [],
+          "aliases": [
+            "Mabadi' Ara' Ahl al-Madina al-Fadila",
+            "德性之城居民意见原理",
+            "理想国居民观点书"
+          ],
           "year": "约940",
-          "maturity": "guided",
-          "description": "法拉比代表作，从第一因流溢宇宙论一直铺展至人类灵魂、先知启示与理想政治共同体结构。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "法拉比晚年最具代表性的体系巨著，全书六编十九章，从第一因的完满单纯性与十重天球理智流溢一路下贯至月下自然界、人类灵魂官能、主动理智与先知想象力，最终在最后两编展开“美德之城”与各类无知、邪恶、迷误城邦的政治—宗教图景，构建起天人同构的古典伊斯兰政治哲学范本。",
+          "edition": "六编十九章；Richard Walzer 阿拉伯文校勘、英译与评注本《Al-Farabi on the Perfect State》（Oxford UP 1985）；中译参照国内选译与相关研究译介",
+          "source": "https://www.muslimphilosophy.com/farabi/",
+          "catalog": "https://plato.stanford.edu/entries/al-farabi/",
+          "additionalSources": [
+            {
+              "label": "SEP · al-Farabi's Metaphysics",
+              "url": "https://plato.stanford.edu/entries/al-farabi-metaphysics/"
+            },
+            {
+              "label": "SEP · al-Farabi's Philosophy of Society and Religion",
+              "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：为何一部谈“城邦政治”的书，前三分之二却在讲上帝、天球、解剖学与梦境心理学？",
+            "summary": "法拉比把柏拉图《理想国》放进了宏大的亚里士多德—新柏拉图宇宙阶梯之中：唯有先弄清第一因如何统摄宇宙、心脏如何统摄身体、理智如何统摄灵魂，才能真正理解哲人—先知何以统摄美德之城。",
+            "location": "Mabādiʾ Ārāʾ Ahl al-Madīna al-Fāḍila, Sections I–VI / Chs. 1–19（Walzer 1985:56–329）",
+            "closeReading": "全书结构呈现严格的自上而下同构秩序：**第 1–3 章**确立第一因（上帝）的绝对唯一、无质料、自我思维与十重分离理智流溢；**第 4–9 章**下探质料、四元素与天球运动对月下界的生成治理；**第 10–14 章**转向人类身体与灵魂官能（营养、感觉、想象、理性、意欲），于第 13–14 章完成主动理智照亮理智并溢流至想象力的经典先知理论；**第 15–19 章**落脚政治与宗教——第 15 章将城邦比作以心脏为核心的健康人体，提出第一统治者十二项天资与“无知之城”诸类型，第 16 章辨析不同城邦居民灵魂的死后命运，第 17 章则以震撼思想史的笔法指出：哲学与宗教表达的是同一宇宙真理，只是前者用**严格证明**、后者用**象征模仿**（因此世间可有多种不同的真正德性宗教，却只有一种哲学真理）。",
+            "sources": [
+              {
+                "label": "SEP · al-Farabi's Philosophy of Society and Religion",
+                "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+              },
+              {
+                "label": "al-Farabi's Website",
+                "url": "https://www.muslimphilosophy.com/farabi/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "farabi:work:virtuous-city:sec:first-cause-emanation",
+              "kind": "chapter",
+              "name": "第 1–3 章·第一因的完满单纯性与十重理智流溢",
+              "title": "《美德之城居民的观点》第 1–3 章·第一因的完满单纯性与十重理智流溢",
+              "location": "Chs. 1–3（Walzer 1985:56–105；第一因 Ch. 1–2；次级流溢理智 Ch. 3）",
+              "text": "全书直奔宇宙顶点——**第一存在者即第一因**（al-Sabab al-Awwal）。法拉比论证，第一因毫无欠缺、无质料亦无形式分割，没有对立面亦无定义（因无属种可分），其本质就是纯粹现实的**理智、思维者与被思维者三者合一**（ʿaql, ʿāqil, maʿqūl）。尤为关键的是，万物并非出自第一因为了弥补某种匮乏而起的“外在目的”，而是从其充盈完满的存在中自然而必然地**流溢**（fayḍ）而出：第一因思考自身，便流溢出“第二存在者”（第一分离理智）；这第二存在者一方面思考第一因从而流溢出第三存在者，另一方面思考自身从而流溢出最外层天球。如此逐层推演，共流溢出九重天球与十重分离理智，直至居于月球天球之上的**第十理智——主动理智**（al-ʿaql al-faʿʿāl），圆满解答了“绝对单纯的一如何生出杂多宇宙”的新柏拉图难题。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/al-farabi-metaphysics/",
+              "readingNote": {
+                "title": "精读要点：从“一只能生一”到十重天球阶梯——伊斯兰流溢宇宙论的定型之作",
+                "summary": "法拉比以精密的双重思维机制（每重理智同时思考第一因与自身）巧妙协调了普罗提诺太一流溢、托勒密九重天球体系与亚里士多德永恒不动推动者。",
+                "location": "Ch. 1 §§1–6（第一因无对立无定义）；Ch. 2 §§1–5（流溢非为外在目的）；Ch. 3 §§1–10（十重理智序列）",
+                "closeReading": "细读第 1–3 章须留意三处关键理论创新及其引发的百年论战：1）**超越亚里士多德与普罗提诺的折中**：普罗提诺的“太一”高踞理智之上、不可言说；亚里士多德的第一推动者虽是“思维自身的思维”，却只作为目的因吸引天球而不赋予存在。法拉比将两者融为一炉——把第一因既保留为纯粹理智，又赋予它向万物赐予存在的流溢动力；2）**“必然永恒流溢”的隐伏火种**：在法拉比这里，流溢既不伴随时间先后、也不带拟人化的“自由犹豫”，第一因存在，宇宙便永恒必然地随之流溢——这一立场随后被伊本·西那接续强化为三元流溢（理智、天球灵魂、天球形体），也成为一个半世纪后安萨里在《哲学家的矛盾》第 1 题猛烈抨击“哲学家否定神圣自由创造”的首要靶子。",
+                "sources": [
+                  {
+                    "label": "SEP · al-Farabi's Metaphysics §3",
+                    "url": "https://plato.stanford.edu/entries/al-farabi-metaphysics/"
+                  },
+                  {
+                    "label": "SEP · al-Farabi §3",
+                    "url": "https://plato.stanford.edu/entries/al-farabi/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "farabi:work:virtuous-city:sec:active-intellect-prophecy",
+              "kind": "chapter",
+              "name": "第 13–14 章·人类理智、主动理智与先知想象力启示论",
+              "title": "《美德之城居民的观点》第 13–14 章·人类理智、主动理智与先知想象力启示论",
+              "location": "Chs. 13–14（Walzer 1985:196–227；主动理智与意愿 Ch. 13；想象力与预言 Ch. 14）",
+              "text": "在剖析完身体器官与感觉官能后，第 13 章聚焦人类**理性官能**的觉醒：生来处于潜在状态的人类理智犹如黑暗中的眼睛，唯有在宇宙第十理智——**主动理智**如阳光般的照耀下，才能将感官留下的意象转化为现实可理解的普遍原理（如几何公理、善恶第一原则与自然本质），进而借由理性抉择（ikhtiyār）迈向至高幸福。第 14 章则献出伊斯兰哲学史上最具原创性的**先知心理学**：居于感觉与理智之间的**想象力**（al-quwwa al-mutakhayyila）不仅能保存与重组感性意象，更拥有独特的**模仿与象征转换**能力（muḥākāh）。当某人的想象力臻于极致，便能在睡梦乃至清醒状态直接承接主动理智溢流而来的普遍真理与未来个别事件，并将抽象无形的理智实在转译为极度优美、震撼人心的感性异象与言辞——法拉比借此为**先知启示**（waḥy）给出了严密的哲学—心理学机制。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/al-farabi-psych/",
+              "readingNote": {
+                "title": "精读要点：先知不是放弃理性的狂迷者，而是同时打通“获得理智”与“完满想象力”的桥梁",
+                "summary": "法拉比以自然化的认识论机制打通了希腊理性心理学与伊斯兰启示先知观，既不贬低启示为编造寓言，也不将启示与哲学证明割裂为水火。",
+                "location": "Ch. 13 §§1–7（阳光比喻与主动理智）；Ch. 14 §§1–10（想象力模仿机制与清醒预言）；参 Ch. 15 §§8–10",
+                "closeReading": "精读第 13–14 章（须结合第 15 章第 8–10 节最高启示段互看）要分清两个层次的“预言”：1）**仅凭想象力接通主动理智的较低预言/占梦（Ch. 14）**：部分人理智尚未完满，单靠发达的想象力即可在梦境或清醒时接收有关当下与未来个别事件的象征预兆；2）**最高等级的立法先知启示（Ch. 15 §§8–10）**：真正的“美德之城”第一统治者必须**首先**在理论理智上攀升至“获得理智”并与主动理智接合（因此他本质上是完满的哲学家），**然后**其主动理智之光再向下溢流至他极度敏锐的想象力，使他能把玄奥形而上学真理化作民众听得懂、受感召的宗教律法、比喻与礼仪。这套先知理论后来被伊本·西那与犹太哲人迈蒙尼德在《迷途指津》卷二直接发扬光大。",
+                "sources": [
+                  {
+                    "label": "SEP · al-Farabi's Psychology and Epistemology §4–5",
+                    "url": "https://plato.stanford.edu/entries/al-farabi-psych/"
+                  },
+                  {
+                    "label": "SEP · Arabic and Islamic Psychology and Philosophy of Mind",
+                    "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "farabi:work:virtuous-city:sec:virtuous-ignorant-cities",
+              "kind": "chapter",
+              "name": "第 15–17 章·美德之城、无知城邦谱系与哲学—宗教关系",
+              "title": "《美德之城居民的观点》第 15–17 章·美德之城、无知城邦谱系与哲学—宗教关系",
+              "location": "Chs. 15–17（Walzer 1985:228–285；美德之城与无知城邦 Ch. 15；灵魂归宿 Ch. 16；哲学与宗教 Ch. 17）",
+              "text": "第 15 章以“人天生是政治动物、单凭一己之力无从实现生存与理智完满”破题，将**美德之城**（al-madīna al-fāḍila）比作由心脏统摄诸器官的完满有机体：全城公民按天资分工协作，共同奔赴灵魂的终极幸福（saʿāda）。其第一统治者须兼备体魄、领悟力、记忆力、爱真理、轻财货、重正义等十二项天资（当无完人同时兼备时，则由哲人、立法守护者与贤臣联合执政）。与美德之城相对立的则是四大偏离政体：**无知之城**（不知真幸福为何物，细分为仅求温饱的必需之城、唯利是图的卑劣之城、纵欲享乐之城、争名逐誉之城、以强凌弱的征服之城与无节制的民主之城）、**邪恶之城**（明知真幸福却行恶）、**变质之城**与**迷误之城**（统治者蓄意欺骗）。第 17 章进而点破全书最深远的见解：哲学通过**严格证明**直识宇宙与城邦真相，宗教（milla）则是以**象征模仿**向大众呈现同一真理的政治技艺。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/al-farabi-soc-rel/",
+              "readingNote": {
+                "title": "精读要点：从柏拉图《理想国》到“真理为一、象征为多”的多元宗教观",
+                "summary": "法拉比既忠实承接柏拉图按灵魂欲望划分退化政体的经典思路，又凭“宗教即哲学真理之地方性象征模仿”的命题，在中世纪罕见地为不同文化民族的善政宗教留出了哲学合法性。",
+                "location": "Ch. 15 §§1–19（美德之城与六类无知之城）；Ch. 16 §§1–10（不同居民死后命运）；Ch. 17 §§1–6（证明 vs 象征）",
+                "closeReading": "精读第 15–17 章应聚焦三项震撼中世纪的政治哲学特质：1）**对“灵魂归宿”的哲学化裁决（Ch. 16）**：美德之城居民死后灵魂脱离质料、彼此结合共享永增的理智喜悦；邪恶之城居民因知善行恶而陷于永恒痛苦；而**无知之城**居民的灵魂从未获得非物质理智形式，死后便随肉体一同彻底消散归无——这一“非普遍肉身复活”观与伊斯兰正统教义存在显明张力；2）**宗教多元与真理统一（Ch. 17）**：既然各民族的风俗、语言与最易感动的意象各不相同，因此完全可能同时存在多个制度和象征体系各异却同样良善的“美德宗教与美德城邦”，因为它们模仿的是同一个由证明哲学把握的宇宙秩序；3）**政治现实主义弹性（Ch. 15 §14）**：法拉比深知兼具十二德性的哲人—先知千载难逢，故设计出继承者六条件与“贤能共治”的次优制度方案。",
+                "sources": [
+                  {
+                    "label": "SEP · al-Farabi's Philosophy of Society and Religion §2–4",
+                    "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+                  },
+                  {
+                    "label": "SEP · Arabic and Islamic Philosophy of Religion",
+                    "url": "https://plato.stanford.edu/entries/arabic-islamic-religion/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "farabi:work:enumeration",
           "title": "科学分类论",
-          "aliases": [],
+          "aliases": [
+            "Ihsa' al-'Ulum",
+            "科学列举",
+            "诸学枚举"
+          ],
           "year": "约945",
+          "maturity": "deep",
+          "description": "古典伊斯兰世界影响最广的学科百科导论，全书精练分五章：语言学、逻辑学、数学、自然学与形而上学、政治科学（附法学与凯拉姆神学）。本书不仅确立了阿拉伯哲学界“八卷广义亚里士多德逻辑”的经典范式，更通过克雷莫纳的杰拉德与贡迪萨利努斯的十二世纪拉丁译本（De scientiis），直接塑造了中世纪欧洲大学人文学科与哲学课程体系。",
+          "edition": "全五章；ʿUthmān Amīn 阿拉伯文校勘本（开罗，1968 第三版）；拉丁古译本 De scientiis；英译选本见 Charles Butterworth《Alfarabi: The Political Writings, Vol. I》（第 5 章）与 McGinnis & Reisman《Classical Arabic Philosophy》",
+          "source": "https://plato.stanford.edu/entries/al-farabi-logic/",
+          "catalog": "https://plato.stanford.edu/entries/al-farabi/",
+          "readingNote": {
+            "title": "全书导读：一部不到百页的学科地图，如何悄悄改写了“哲学”与“神学／法学”的权力位次？",
+            "summary": "表面上《科学分类论》只是一份供学者检索的客观学科手册，实则它用看似平静的分类学不动声色地把逻辑奠定为普世语法，并把伊斯兰法学与凯拉姆神学安置在政治科学之下。",
+            "location": "Iḥṣāʾ al-ʿUlūm, Chs. 1–5（Amīn 1968:53–138）",
+            "closeReading": "阅读《科学分类论》切忌只把它当成书目清单，务必留意其三大架构深意：1）**回应巴格达著名的“语法学 vs 逻辑学”大辩论（932 年马塔与西拉菲之争）**：阿拉伯传统语法学家曾讽刺亚里士多德逻辑不过是希腊语的方言规则，法拉比在第 1–2 章妙笔化解——语法管辖**某一特定民族的语言表达**，逻辑则管辖**全人类共通的心灵可理解物与普遍推理规则**，二者互补而逻辑更具普世性；2）**“亚历山大里亚传统”的八卷工具论**：法拉比把亚里士多德的《修辞学》与《诗学》也正式编入逻辑学八部曲，按照推理确定性从证明（真知）→辩证→诡辩→修辞（说服）→诗学（想象激发）排成连续光谱；3）**第 5 章的惊人分类**：法拉比没有把凯拉姆神学放进第 4 章的“神圣科学（形而上学）”，而把它与法学一并置于第 5 章“政治科学”之下，借此明确界定神学只是护卫特定宗教律法的辩证技艺，而真正探究存在与第一因的最高理论科学归属哲学形而上学。",
+            "sources": [
+              {
+                "label": "SEP · al-Farabi's Philosophy of Logic and Language",
+                "url": "https://plato.stanford.edu/entries/al-farabi-logic/"
+              },
+              {
+                "label": "SEP · al-Farabi §2 & §5",
+                "url": "https://plato.stanford.edu/entries/al-farabi/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "farabi:work:enumeration:sec:language-logic",
+              "kind": "chapter",
+              "name": "第 1–2 章·语言学与八卷逻辑学的普遍语法定位",
+              "title": "《科学分类论》第 1–2 章·语言学与八卷逻辑学的普遍语法定位",
+              "location": "Chs. 1–2（Amīn 1968:53–91；语言学七分科 Ch. 1；逻辑学八分部 Ch. 2）",
+              "text": "第 1 章把每一民族的**语言学**系统拆为七大分支：单音词、复合语辞、单辞规律（形态）、复合规律（句法）、书写正字法、诵读法与韵律诗法。紧接着第 2 章以极具战略眼光的方式定位**逻辑学**：语法学提供纠正某一特定语言（如阿拉伯语或希腊语）用词失误的规则，逻辑学则提供规范人类**理智思维与一切语言共通推理**的普遍法则——“逻辑之于理智和概念，恰如语法之于语言和语辞”。法拉比继而将亚里士多德逻辑扩编为完整的**八部曲**：前导三部（《范畴篇》《解释篇》《前分析篇》）剖析概念、命题与三段论形式；核心五部（《后分析篇》《论题篇》《辩谬篇》《修辞学》《诗学》）分别主司严格证明、辩证论辩、识破谬误、公众说服与诗意想象，其中唯有《后分析篇》的**证明**（burhān）能产出绝对确然的科学知识。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/al-farabi-logic/",
+              "readingNote": {
+                "title": "精读要点：为什么法拉比坚持把《修辞学》与《诗学》也算进“逻辑学”？",
+                "summary": "这种“语境化的广义逻辑观”（Context Theory）成为整个伊斯兰古典哲学与迈蒙尼德、阿威罗伊沟通“精英哲学”与“大众宗教话语”的共同方法论底座。",
+                "location": "Iḥṣāʾ al-ʿUlūm, Ch. 1–2（尤其逻辑与语法类比及五种推理技艺分级）",
+                "closeReading": "精读前两章要看懂两个历史与理论纵深：1）**为希腊逻辑在伊斯兰世界赢得合法“身份证”**：10 世纪巴格达保守语文学家排斥逻辑学为异邦希腊语法，法拉比一方面赋予阿拉伯语言学独立崇高的起点地位（全书第一章就是语言学），另一方面把逻辑锚定在跨民族的“内在言语”（al-nuṭq al-dākhil）之上，彻底瓦解了“逻辑只是希腊语规则”的指责；2）**逻辑五艺与政治社会分层**：把修辞与诗学纳入逻辑学绝非误读亚里士多德，而是深谙社会沟通真相——科学真理只能由证明三段论发现，但大多数民众无法经历漫长的数学与形而上学训练，因此先知与政治家必须借助**修辞说服**与**诗意比喻（激发想象模仿）**将同一真理准确转译给公民共同体。",
+                "sources": [
+                  {
+                    "label": "SEP · al-Farabi's Philosophy of Logic and Language §2–3",
+                    "url": "https://plato.stanford.edu/entries/al-farabi-logic/"
+                  },
+                  {
+                    "label": "SEP · Arabic and Islamic Philosophy of Language and Logic",
+                    "url": "https://plato.stanford.edu/entries/arabic-islamic-language/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "farabi:work:enumeration:sec:math-physics-metaphysics",
+              "kind": "chapter",
+              "name": "第 3–4 章·数学、自然学与形而上学的三重探究",
+              "title": "《科学分类论》第 3–4 章·数学、自然学与形而上学的三重探究",
+              "location": "Chs. 3–4（Amīn 1968:93–123；数学七科 Ch. 3；自然学八部与神圣科学三部 Ch. 4）",
+              "text": "第 3 章将**数学**（taʿālīm）展开为七大分支——算术、几何、光学、天文学、音乐学、重力学与机械工程技艺（ḥiyal），且逐一区分其纯理论部与工匠应用部，展现古典阿拉伯科学高度重视数学与经验技术的传统。第 4 章并置**自然学**（al-ʿilm al-ṭabīʿī）与**神圣科学／形而上学**（al-ʿilm al-ilāhī）：自然学顺循亚里士多德自然哲学全书序列（《物理学》《论天》《论生灭》《气象学》《矿物植物动物论》与《论灵魂》），研究附着于质料、处于运动变化中的自然物体；而**形而上学**则严格分为三大主题部类：其一考察作为“存在者”本身及其普遍属性（本体论）；其二考察一切特殊理论科学（逻辑、数学、自然学）所借用的第一公理与基本原理；其三才攀升至无质料且不存于质料中的**非物质存在者**，层层上溯至绝对独一、赐予万物存在的**第一因**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/al-farabi-metaphysics/",
+              "readingNote": {
+                "title": "精读要点：第 4 章对形而上学“三大部类”的划界，如何成为伊本·西那悟道的钥匙？",
+                "summary": "法拉比精准廓清了后世聚讼千年的“形而上学究竟是存在论还是神学”之谜：形而上学以普遍存在者为首要对象，而以非物质第一因（自然神学）为其最高归宿。",
+                "location": "Iḥṣāʾ al-ʿUlūm, Ch. 4（神圣科学三部分）；参法拉比短文《亚里士多德〈形而上学〉的宗旨》（Aghrāḍ）",
+                "closeReading": "细读第 4 章后半段，即可立刻明白为何伊本·西那在自传里感叹“读了四十遍亚里士多德《形而上学》仍不知所云，直到在书摊花三迪拉姆买到法拉比的小册子才豁然开朗”：1）早期伊斯兰读者（如肯迪）往往把《形而上学》简单当成一本专讲真主创世的“伊斯兰神学书”，结果读到亚里士多德大篇幅讨论实体、潜能、数学对象和公理时满头雾水；2）法拉比在《科学分类论》第 4 章与《〈形而上学〉宗旨》中一针见血地指明，**“神圣科学”并不只谈神，而是先以“存在之为存在”涵盖一切存在者并为其下诸科学奠基，最后才将无质料存在者与第一因作为全书最高顶峰**——伊本·西那《治疗论·形而上学》卷一第 1–2 章正是顺此直接奠基。",
+                "sources": [
+                  {
+                    "label": "SEP · al-Farabi's Metaphysics §1–2",
+                    "url": "https://plato.stanford.edu/entries/al-farabi-metaphysics/"
+                  },
+                  {
+                    "label": "SEP · Ibn Sina's Metaphysics §1",
+                    "url": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "farabi:work:enumeration:sec:political-fiqh-kalam",
+              "kind": "chapter",
+              "name": "第 5 章·政治科学与法学、凯拉姆神学的从属地位",
+              "title": "《科学分类论》第 5 章·政治科学与法学、凯拉姆神学的从属地位",
+              "location": "Ch. 5（Amīn 1968:125–138；政治科学、法学 fiqh 与辩证神学 kalām）",
+              "text": "全书压轴的第 5 章将**政治科学**（al-ʿilm al-madanī）确立为探究人类有意愿的行动、品格德性与真假幸福之分，并辨明何种王道技艺与城邦制度方能引导公民实现真幸福的实践总学——其既包含普遍哲学原则，又要求统治者借助长期实践经验（taʿaqqul）因时因地制宜。令人拍案的是，法拉比紧随政治科学之后，直接把伊斯兰两大核心传统宗教学科——**法学（fiqh）**与**凯拉姆神学（kalām）**——安放在政治科学之下：法学负责从特定立法者已颁布的经训条文中类推演译出未明文规定的具体行为裁决；凯拉姆神学则负责运用辩证论辩、修辞甚至护教权术来捍卫特定宗教既定的观点与行动、驳斥异说。由此，哲学保留对普遍真理的终极裁判权，而特定宗教的法学与神学则是落实于具体历史共同体的从属实践技艺。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/al-farabi-soc-rel/",
+              "readingNote": {
+                "title": "精读要点：法拉比如何用一章分类学温和却彻底地“降维”了正统辩证神学（kalām）？",
+                "summary": "把凯拉姆神学移出“形而上学”而划归“政治科学”之下，并非轻蔑宗教社会功能，而是划清了“追求普世证明的哲学”与“护卫特定共同体信条的护教学”之方法边界。",
+                "location": "Iḥṣāʾ al-ʿUlūm, Ch. 5（Amīn 1968:130–138，尤见凯拉姆神学家五类护教策略的冷静剖析）",
+                "closeReading": "精读第 5 章后半段对凯拉姆神学家的冷峻刻画，可见法拉比非凡的洞察力与幽默感：1）他冷静罗列了当时凯拉姆护教派捍卫信仰的五种策略——有的宣称启示超越理性故不得质疑；有的把经文与感官和常识强行调和；有的只管抓对方学说的漏洞来反攻；更有甚者甚至认为只要是为了护教胜利，不惜动用谎言与诡辩也在所不惜！法拉比不动声色地把这五路悉数摆出，便让读者一眼看出凯拉姆本质上属于**辩证／修辞护教术**而非严格证明科学；2）这套“哲学居于普遍理论顶端、宗教法学与神学落实具体城邦治理”的定位，成为日后阿威罗伊《决定性论文》捍卫哲学独立地位的直接先导，也激发了安萨里以《哲学家的矛盾》反击哲学家越界的世纪大辩论。",
+                "sources": [
+                  {
+                    "label": "SEP · al-Farabi's Philosophy of Society and Religion §1 & §3",
+                    "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+                  },
+                  {
+                    "label": "SEP · al-Farabi §5",
+                    "url": "https://plato.stanford.edu/entries/al-farabi/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "farabi:work:letter-on-intellect",
+          "title": "理智论",
+          "aliases": [
+            "Risala fi al-'Aql",
+            "论理智",
+            "De intellectu"
+          ],
+          "year": "约930–945",
+          "maturity": "deep",
+          "description": "古典阿拉伯认识论与心灵哲学最具影响力的纲领性短论，12 世纪译为拉丁文《De intellectu》后深深震动阿尔伯特、阿奎那与拉丁阿威罗伊派。法拉比系统梳理“理智（ʿaql）”在日常、神学与亚里士多德诸经典中的六重含义，并以精微阶梯刻画人类理智从“潜能—现实—获得”跃升并与超越的“主动理智”接合的全过程。",
+          "edition": "Maurice Bouyges 阿拉伯文校勘本（贝鲁特，1938）；拉丁古译本 De intellectu（Étienne Gilson 1929 校刊）；英译 Jon McGinnis & David C. Reisman《Classical Arabic Philosophy》（Hackett 2007:68–78）",
+          "source": "https://plato.stanford.edu/entries/al-farabi-psych/",
+          "catalog": "https://plato.stanford.edu/entries/al-farabi/",
+          "readingNote": {
+            "title": "全篇导读：如何一举梳理亚里士多德《论灵魂》卷三留下的千年“主动理智”公案？",
+            "summary": "法拉比不仅把“理智”的六重词义拆解得清清楚楚，更将阿芙洛狄西亚的亚历山大以降的注疏传统定型为中世纪伊斯兰与拉丁经院共用的“四重理智”阶梯。",
+            "location": "Risāla fī l-ʿAql（Bouyges 1938:3–36；McGinnis & Reisman 2007:68–78）",
+            "closeReading": "这部不足万字的小书堪称中世纪认识论的“罗塞塔石碑”：1）**语义廓清（§§1–12）**：先剥离日常所谓“明智审慎”（实即亚里士多德《尼各马可伦理学》的实践智慧 phronēsis）、凯拉姆神学家口中含糊的“常识理性”以及《后分析篇》把握不证自明第一原理的先天官能；2）**四重理智架构（§§13–36）**：核心聚焦亚里士多德《论灵魂》III.4–5，系统阐明**潜能理智**（接收抽象形式的质料性预备）、**现实理智**（已吸纳可理解形式并能自思）、**获得理智**（完全脱离感性中介、反观纯粹抽象形式的顶峰）与超越于人类灵魂之外的**主动理智**四者之间的递进关系；3）**值得注意的宇宙论微调**：SEP 特别指出，在《理智论》末尾，法拉比赋予主动理智直接向月下质料颁布自然形式的宇宙职责（由天球运动作预备），为伊本·西那著名的“形式赋予者（Wāhib al-Ṣuwar）”学说直接铺平道路。",
+            "sources": [
+              {
+                "label": "SEP · al-Farabi's Psychology and Epistemology §1–3",
+                "url": "https://plato.stanford.edu/entries/al-farabi-psych/"
+              },
+              {
+                "label": "SEP · Arabic and Islamic Psychology and Philosophy of Mind",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "farabi:work:letter-on-intellect:sec:six-senses-intellect",
+              "kind": "chapter",
+              "name": "第 1–4 节·日常、神学与亚里士多德诸语境下的“理智”六义",
+              "title": "《理智论》第 1–4 节·日常、神学与亚里士多德诸语境下的“理智”六义",
+              "location": "Risāla fī l-ʿAql（Bouyges 1938 §§1–12；McGinnis & Reisman 2007:68–71）",
+              "text": "法拉比敏锐察觉到阿拉伯语中的“理智”（ʿaql）一词常在大众、神学家与哲学家之间混用滋生歧义，遂在开篇厘定其**六重严格语义**：其一是大众日常所谓“有理智的人”，其实指兼具道德品行与处事明断的**实践智慧**（《尼各马可伦理学》卷六之 taʿaqqul，绝非奸诈狡猾）；其二是凯拉姆神学家口中“理智所要求或禁止之事”，实指大众公认的**普遍意见**（mashhūrāt），往往与严格哲学理智相去甚远；其三是《后分析篇》中灵魂凭本性确知“整体大于部分”等**不证自明第一原理**的能力；其四是伦理学中经长期生活阅历养成的辨别善恶的实践直觉；其五则是全篇主角——《论灵魂》卷三的四重理智阶梯；其六是《形而上学》Λ 卷中作为宇宙最高第一因的**神圣第一理智**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/al-farabi-psych/",
+              "readingNote": {
+                "title": "精读要点：一笔温和却犀利的语词诊断——揭穿凯拉姆神学家所谓的“理性共识”",
+                "summary": "通过把同一词项按经典文本精准归位，法拉比既划清了理论理智与实践智慧的界限，又悄然将凯拉姆神学所倚仗的“理性”揭露为仅具辩证公认度的日常常识。",
+                "location": "Risāla fī l-ʿAql, §§1–12（Bouyges 1938:3–12）",
+                "closeReading": "精读这前四重语义的剖析，能鲜明体会法拉比作为“第二导师”的语义学功夫：1）**伦理实践理智的严正界定（§1, §4）**：法拉比特意反驳把“精明算计坏事”称作“有理智”的俗语——在亚里士多德意义上，精于谋恶叫“狡猾（dahāʾ）”，唯有朝向真正善目的的明智决断才配称理智；2）**暗贬凯拉姆的修辞妙招（§2）**：法拉比说神学家常自以为引用的是《后分析篇》里的第一理智，实则他们所凭据的不过是多数人习以为常的“公认意见”（亚里士多德《论题篇》所谓的 endoxa）；3）通过这一前置清场，法拉比把读者的视线精准收束到接下来最具形而上学深度的《论灵魂》理论理智阶梯。",
+                "sources": [
+                  {
+                    "label": "SEP · al-Farabi's Psychology and Epistemology §1",
+                    "url": "https://plato.stanford.edu/entries/al-farabi-psych/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "farabi:work:letter-on-intellect:sec:four-intellects-active",
+              "kind": "chapter",
+              "name": "第 5–6 节·潜能、现实、获得与主动理智的层级跃升",
+              "title": "《理智论》第 5–6 节·潜能、现实、获得与主动理智的层级跃升",
+              "location": "Risāla fī l-ʿAql（Bouyges 1938 §§13–36；McGinnis & Reisman 2007:71–78）",
+              "text": "在阐释亚里士多德《论灵魂》卷三时，法拉比将人类认知推向宇宙形而上学高度，严格区分四阶理智：**潜能理智**（al-ʿaql bi-l-quwwa）犹如等待塑形的蜡块，是灵魂中能够从感性质料里剥离并接纳普遍形式的预备能力；一旦它实际吸纳了抽象形式，可理解形式便与理智本身合而为一，晋升为**现实理智**（al-ʿaql bi-l-fiʿl）；当现实理智积累完备，能够不再依赖感官质料、转而把自身已掌握的纯粹理智形式乃至非物质分离理智作为直接思考对象时，它便跃升为人类认知的顶峰——**获得理智**（al-ʿaql al-mustafād）。驱动这一整场飞跃的超越引擎，正是永恒处于纯粹现实中的**主动理智**（al-ʿaql al-faʿʿāl）：正如太阳赐予眼睛视觉光亮并使物体潜在色彩变为现实可见，主动理智不断向人类潜能理智辐射理智之光；人类唯有臻于获得理智并与主动理智接合，方能在脱离肉体后赢得终极幸福。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/al-farabi-psych/",
+              "readingNote": {
+                "title": "精读要点：从“蜡块比喻”到“获得理智”——为什么亚里士多德短短半页《论灵魂》III.5 会引发中世纪跨文明论战？",
+                "summary": "法拉比将超越的主动理智确立为宇宙第十理智，而非每个人灵魂内部自带的私有零件，由此奠定了整个阿拉伯亚里士多德主义的认识论基调。",
+                "location": "Risāla fī l-ʿAql, §§13–36（蜡块比喻 §13；太阳与视觉比喻 §24–26；主动理智赋予自然形式 §28–31）",
+                "closeReading": "细读后半篇需注意三项思想史脉络的衔接：1）**外置化的“主动理智”**：亚里士多德《论灵魂》III.5 对“能造一切的理智”语焉不详，法拉比继承阿芙洛狄西亚的亚历山大注疏思路（但避开把主动理智直接等同于上帝），将其定位在宇宙流溢阶梯的最底层分离理智（第十理智）；2）**为何“获得理智”是质料与非质料世界的分水岭？**在潜能与现实理智阶段，人类仍需借助感官与想象从质料物体中抽取形式；唯有在**获得理智**层级，人类理智本身成了独立于质料的“纯粹形式”，充当联结人类灵魂与天界分离理智的接口——但法拉比晚年据传在失传的《尼各马可伦理学》注疏中一度怀疑凡人今生能否与主动理智完全合体，这一张力后来在伊本·巴哲与阿威罗伊那里掀起剧烈争辩；3）**拉丁西方的深远回响**：经由 12 世纪拉丁译本，阿奎那在《论理智的统一性》与《神学大全》中正是为反驳这种外置唯一主动理智说，才坚决主张每个人的灵魂内部各自拥有属于自己的主动理智。",
+                "sources": [
+                  {
+                    "label": "SEP · al-Farabi's Psychology and Epistemology §2–3",
+                    "url": "https://plato.stanford.edu/entries/al-farabi-psych/"
+                  },
+                  {
+                    "label": "SEP · Arabic and Islamic Psychology and Philosophy of Mind §2",
+                    "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "farabi:work:political-regime",
+          "title": "政制论",
+          "aliases": [
+            "Kitab al-Siyasa al-Madaniyya",
+            "存在物原理书",
+            "政治治理书"
+          ],
+          "year": "约942",
           "maturity": "guided",
-          "description": "系统界定语言学、逻辑、数学、自然学、形而上学与政治法学的关系，传入拉丁世界后深远影响中世纪大学学科体系。",
-          "readingNote": null,
+          "description": "又称《存在物原理书》（Mabādiʾ al-Mawjūdāt），是与《美德之城居民的观点》并肩而立的姊妹代表作。全书上半部以更精炼的“六重存在物原理”（第一因、次级分离理智、主动理智、灵魂、形式、质料）重构宇宙形而上学；下半部则大幅扩充对各类无知城邦、民主城邦多样性及良善城邦内部异见者“杂草（nawābit）”的深沉政治分析，被迈蒙尼德赞誉“字字皆如精纯细面”。",
+          "edition": "Fauzi M. Najjar 阿拉伯文校勘本（贝鲁特，1964）；英译 Charles E. Butterworth《Alfarabi: The Political Writings, Vol. II》（Cornell UP 2015）",
+          "source": "https://plato.stanford.edu/entries/al-farabi-soc-rel/",
+          "catalog": "https://plato.stanford.edu/entries/al-farabi/",
+          "readingNote": {
+            "title": "导读提示：为何迈蒙尼德在致译者信中特别向读者首推《政制论》？",
+            "summary": "相比《美德之城》，《政制论》略去了人体解剖学细节，却在“六重本体原理”的凝练度与对民主城邦、独行哲人（“杂草”）的复杂政治剖析上更胜一筹。",
+            "location": "Kitāb al-Siyāsa al-Madaniyya（Najjar 1964:31–107；Butterworth 2015）",
+            "closeReading": "将《政制论》与《美德之城》对读可见法拉比政治哲学最耐人寻味的一面：1）**对民主城邦的微妙评估**：在六类无知城邦中，法拉比虽批评民主城邦缺乏统一德性目标、鱼龙混杂，却极其敏锐地指出——恰因为民主城邦容许各种生活方式自由并存，它反而最有可能自发孕育出热爱真理的哲学家与演说家，从而成为在非理想现实中转向良政的沃土；2）**“杂草”（nawābit）概念**：意指生于美德之城却抱持异端或败坏动机的个体（而在堕落城邦中，少数坚守美德的孤独哲人反过来如同“异乡客”），这一意象深刻影响了西班牙伊斯兰哲人伊本·巴哲的《孤独者指南》与迈蒙尼德的隐微写作观。",
+            "sources": [
+              {
+                "label": "SEP · al-Farabi's Philosophy of Society and Religion §2",
+                "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+              },
+              {
+                "label": "SEP · al-Farabi",
+                "url": "https://plato.stanford.edu/entries/al-farabi/"
+              }
+            ]
+          },
           "sections": []
         }
       ]
@@ -11938,61 +15715,459 @@ window.philosophyAtlasData = {
       "shortName": "安萨里",
       "latin": "Al-Ghazali",
       "aliases": [
-        "加扎利"
+        "加扎利",
+        "伊斯兰的明证",
+        "阿布·哈米德·安萨里"
       ],
       "born": 1058,
       "died": 1111,
       "dates": "1058–1111",
       "era": "medieval",
       "domain": "religion",
-      "maturity": "catalog",
-      "summary": "伊斯兰凯拉姆神学与苏菲神秘主义的巅峰思想家。他在《哲学家的矛盾》中运用极其严密的哲学逻辑反击伊本·西那等人，并率先提出“火与棉花接触未必包含逻辑必然因果关系”的著名论证，提前数百年呼应休谟因果怀疑。",
+      "maturity": "deep",
+      "summary": "古典伊斯兰艾什尔里派凯拉姆神学、法理学与苏菲神秘主义的巅峰人物（尊号“伊斯兰的明证” Ḥujjat al-Islām）。安萨里并非反理性的保守狂热者，而是彻底吃透亚里士多德逻辑与伊本·西那哲学后，在《哲学家的矛盾》中以子之矛攻子之盾，逐一瓦解世界永恒论、神不知个别事物与自然必然因果论，率先以“火接触棉花未必必然燃烧”预演近代因果怀疑论；经历巴格达任教巅峰的彻底怀疑危机后，他在《迷误的拯救》与《宗教科学的复兴》中借苏菲直觉“品尝”重铸信仰与理性的平衡。",
+      "scopeNote": "安萨里生于波斯呼罗珊图斯，师从大儒朱韦尼，三十三岁即获塞尔柱权相尼扎姆·穆勒克延聘出任巴格达尼扎米耶学院首席教授。1094–1095 年间，他先后写成客观复述哲学家立场的《哲学家的意图》（Maqāṣid al-Falāsifa）与凌厉反击的《哲学家的矛盾》（Tahāfut al-Falāsifa）；1095 年底因剧烈灵性与认识危机突发失语，毅然辞去最高教席离京隐修十年，于大马士革、耶路撒冷与故乡写成四十卷本《宗教科学的复兴》（Iḥyāʾ ʿUlūm al-Dīn），晚年应邀复出内沙布尔并写成精神自传《迷误的拯救》（al-Munqidh min al-Ḍalāl）。需注意：拉丁中世纪因只译了缺失序言的《哲学家的意图》，曾数百年将“Algazel”误读为阿维森纳的追随者。",
       "source": "https://plato.stanford.edu/entries/al-ghazali/",
+      "additionalSources": [
+        {
+          "label": "SEP · Causation in Arabic and Islamic Thought",
+          "url": "https://plato.stanford.edu/entries/arabic-islamic-causation/"
+        },
+        {
+          "label": "SEP · Occasionalism",
+          "url": "https://plato.stanford.edu/entries/occasionalism/"
+        },
+        {
+          "label": "IEP · Al-Ghazali",
+          "url": "https://iep.utm.edu/al-ghazali/"
+        },
+        {
+          "label": "SEP · Arabic and Islamic Philosophy of Religion",
+          "url": "https://plato.stanford.edu/entries/arabic-islamic-religion/"
+        }
+      ],
+      "corpus": {
+        "note": "安萨里一生著述七十余部，跨足法学原理、亚里士多德逻辑教材（《知识的标准》Miʿyār al-ʿIlm）、凯拉姆神学（《信仰中道》）、哲学批判与苏菲灵修。《哲学家的矛盾》权威校勘与英译通行 Michael E. Marmura 阿英对照本《The Incoherence of the Philosophers》（BYU Press 2000 修订版）；《迷误的拯救》通行 Richard J. McCarthy 英译评注本《Freedom and Fulfillment》（1980 / 2000）与 W. Montgomery Watt 译本；《宗教科学的复兴》四十卷现由剑桥 Islamic Texts Society 陆续出齐分卷精译。国际学术在线文献库见 ghazali.org；中文学术研究与节译可参王俊荣、张志林、马明良等学者论著。",
+        "references": [
+          {
+            "label": "SEP · al-Ghazali 主条目",
+            "url": "https://plato.stanford.edu/entries/al-ghazali/"
+          },
+          {
+            "label": "Al-Ghazali's Website (ghazali.org 学术文献库)",
+            "url": "https://www.ghazali.org/"
+          },
+          {
+            "label": "ghazali.org · Tahafut al-Falasifa 专题页",
+            "url": "https://www.ghazali.org/books/tf/index.htm"
+          },
+          {
+            "label": "ghazali.org · Sufism & Ethics Oeuvre 目录",
+            "url": "https://www.ghazali.org/site/oeuvre-s.htm"
+          }
+        ]
+      },
       "keywords": [
         "因果必然性批判",
+        "火与棉花论证",
+        "偶因论与神圣习惯",
+        "世界前永恒批判",
+        "怀疑危机与神赐之光",
+        "四类求真者",
+        "苏菲品尝"
+      ],
+      "featuredWorkTitles": [
         "哲学家的矛盾",
-        "苏菲直觉"
+        "迷误的拯救",
+        "哲学家的意图",
+        "宗教科学的复兴"
       ],
       "themes": [
         {
           "id": "ghazali:theme:causality-critique",
-          "title": "自然因果必然性批判",
-          "guide": "我们观察到的只是“火接触棉花”与“棉花燃烧”相继发生，而非火自身必然引起燃烧；真正起决定作用的是上帝的持续创生意志（偶因论）。",
+          "title": "自然因果必然性批判与偶因论之辩",
+          "guide": "在《哲学家的矛盾》第 17 题直击亚里士多德—伊本·西那派的自然必然因果律，以“火接触棉花”论证自然因与果之间并不存在逻辑必然联结，人们所见只是上帝按其“习惯”（ʿāda）持续安排的恒常伴随；既捍卫了神圣自由与先知奇迹的逻辑可能，又保留审慎的次级因果备选说明，引发阿威罗伊反攻并遥呼休谟。",
           "workIds": [
             "ghazali:work:incoherence"
           ]
         },
         {
           "id": "ghazali:theme:limits-of-philosophy",
-          "title": "哲学理性的界限与精神确证",
-          "guide": "批判哲学家在世界永恒、神知个别事物等问题上的独断越界，并在精神危机后转向苏菲直接体验寻求不可动摇的真理确信。",
+          "title": "哲学理性越界批判与三项异端判准",
+          "guide": "秉持“先忠实复述再从内部拆解”的严密学风，一方面大力肯定数学与三段论逻辑的中立工具价值并将其引入正统伊斯兰教法与神学，另一方面在《哲学家的矛盾》中逐项证明法拉比与伊本·西那的二十项形而上学命题均未达到其自诩的严格证明标准，尤其就世界永恒、上帝不知个别事物与否认肉身复活三项定性为背离启示核心。",
           "workIds": [
             "ghazali:work:incoherence",
+            "ghazali:work:deliverance",
+            "ghazali:work:intentions"
+          ]
+        },
+        {
+          "id": "ghazali:theme:skepticism-sufi-certainty",
+          "title": "怀疑危机、四类求真者与苏菲“品尝”",
+          "guide": "在精神自传《迷误的拯救》中痛陈自己于事业顶峰遭遇的彻底怀疑危机——从动摇感官错觉一路怀疑至必然理性公理，最终凭非逻辑推演所得的“神赐之光”重获立足点；继而逐一权衡凯拉姆神学家、哲学家、伊斯玛仪派“权威教导派”与苏菲四路求真之道，断定唯有苏菲的直接灵性体验（“品尝” dhawq）方能通达超越言辞辩论的确信。",
+          "workIds": [
+            "ghazali:work:deliverance"
+          ]
+        },
+        {
+          "id": "ghazali:theme:revival-ethics",
+          "title": "宗教科学复兴、心性炼净与独一托靠",
+          "guide": "痛感沦为官禄争逐工具的僵化经院教法与口舌神学已失去灵魂生命力，遂于十年隐修间写成《宗教科学的复兴》四十卷，把苏菲内观修持、美德伦理与“独一与托靠”神学重新安放于逊尼正统律法框架之内，并在灵魂心理与宇宙秩序观中创造性暗含和转化了伊本·西那的诸多哲学概念。",
+          "workIds": [
+            "ghazali:work:revival",
             "ghazali:work:deliverance"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "ghazali:theme:limits-of-philosophy",
+          "to": "ghazali:theme:causality-critique",
+          "label": "核心破口",
+          "note": "拆穿哲学家二十项独断形而上学命题的决定性枢纽，正是在第 17 题斩断“自然因果具有逻辑必然性”这一核心预设，从而一举为自由创世、奇迹与肉身复活夺回逻辑可能空间。"
+        },
+        {
+          "from": "ghazali:theme:limits-of-philosophy",
+          "to": "ghazali:theme:skepticism-sufi-certainty",
+          "label": "危机转向",
+          "note": "彻底清点哲学与凯拉姆辩证理性的边界之后，安萨里深切体会到书本推理本身无力治愈灵魂对终极确信的焦渴，遂在 1095 年毅然抛弃巴格达显赫教席转向苏菲实践之路。"
+        },
+        {
+          "from": "ghazali:theme:causality-critique",
+          "to": "ghazali:theme:revival-ethics",
+          "label": "托靠实践",
+          "note": "既然宇宙间并无独立于真主之外自主施效的盲目自然力，一切现实效能终归于独一真主的持续创造与安排，这一形而上学洞见在《宗教科学的复兴》中化作“独一与托靠”的灵修伦理基石。"
+        },
+        {
+          "from": "ghazali:theme:skepticism-sufi-certainty",
+          "to": "ghazali:theme:revival-ethics",
+          "label": "体系落地",
+          "note": "《迷误的拯救》以自传体论证苏菲直觉“品尝”高于纯理论思辨，《宗教科学的复兴》则把这种个人灵性觉醒系统建设为涵盖外在礼法、日常习俗与内在心性净化的宏大教育体系。"
+        }
+      ],
       "works": [
         {
           "id": "ghazali:work:incoherence",
           "title": "哲学家的矛盾",
-          "aliases": [],
+          "aliases": [
+            "Tahafut al-Falasifa",
+            "哲学家的自相矛盾",
+            "哲学家的不一致"
+          ],
           "year": "1095",
-          "maturity": "guided",
-          "description": "逐项拆解伊斯兰新柏拉图—亚里士多德派二十项核心论题，第十七问的因果批判堪称中世纪认识论杰作，引发阿威罗伊专著反驳。",
+          "maturity": "deep",
+          "description": "伊斯兰哲学史上最具震撼力的辩证批判巨著，成书于安萨里巴格达执教巅峰。全书锁定法拉比与伊本·西那所代表的阿拉伯亚里士多德—新柏拉图主义，不诉诸盲目经文权威，而是严格采用哲学家自身标榜的逻辑证明标准，对十六项形而上学论题与四项自然学论题展开逐条拆解——其中第 1 题批判世界永恒论、第 13 题捍卫上帝知晓个别、第 17 题瓦解自然因果必然性、第 18–20 题审问灵魂与肉身复活，引发一个世纪后阿威罗伊撰写《矛盾的矛盾》逐段反击。",
+          "edition": "四篇序言、20 论题（形而上学 1–16 题 + 自然学 17–20 题）与结语；Michael E. Marmura 阿英对照评注本《The Incoherence of the Philosophers》（BYU Press 2000 修订版）",
+          "source": "https://www.ghazali.org/books/tf/index.htm",
           "catalog": "https://plato.stanford.edu/entries/al-ghazali/",
-          "readingNote": null,
-          "sections": []
+          "additionalSources": [
+            {
+              "label": "SEP · Causation in Arabic and Islamic Thought",
+              "url": "https://plato.stanford.edu/entries/arabic-islamic-causation/"
+            },
+            {
+              "label": "SEP · Occasionalism",
+              "url": "https://plato.stanford.edu/entries/occasionalism/"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：为什么安萨里在序言声明自己只做“拆墙手”而不急于建新房，并且公开为几何学与天文学辩护？",
+            "summary": "《哲学家的矛盾》不是反科学的宗教狂热檄文，而是一场极度冷静的内在逻辑清算：安萨里先明确排除数学、天文和纯逻辑，专挑哲学家把猜测伪装成“严格证明”的形而上学越界开火。",
+            "location": "Tahāfut al-Falāsifa, Prefaces, Discussions 1–20 & Conclusion（Marmura 2000:1–230）",
+            "closeReading": "进入《哲学家的矛盾》务必先读四篇序言与结尾结语，否则极易落入陈旧刻板印象：1）**精准划清论战靶心（序言）**：安萨里直言，那些蠢人竟以为攻击日食月食的天文计算就能保卫宗教，殊不知反驳无可辩驳的数学几何事实只会令智者耻笑宗教！他要打的绝非数学与逻辑（相反，他盛赞三段论逻辑是精确衡量思想的天平），而是法拉比与伊本·西那把未经证明的形而上学玄想（如十重理智流溢与世界永恒）包装成与几何定理同等确然的“证明”；2）**“纯批判”的战术自由**：安萨里声明本书不拘泥单一凯拉姆教派，只要能用对方自身的逻辑前提暴露其“自相矛盾（tahāfut）”即告胜利——因此他在第 17 题甚至同时允许偶因论与修正次级因果两种图景；3）**严分“异端（kufr）”与“标新（bidʿa）”（结语）**：全书 20 题中，安萨里仅就**世界永恒（第 1 题）、上帝不知个别事物（第 13 题）与否认肉身复活（第 20 题）**三项判定为根本违背伊斯兰基石的“不信（kufr）”，其余 17 题则仅视为可辩论的异说偏差。",
+            "sources": [
+              {
+                "label": "SEP · al-Ghazali §3–5",
+                "url": "https://plato.stanford.edu/entries/al-ghazali/"
+              },
+              {
+                "label": "ghazali.org · Tahafut al-Falasifa",
+                "url": "https://www.ghazali.org/books/tf/index.htm"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "ghazali:work:incoherence:sec:discussion-1-eternity",
+              "kind": "chapter",
+              "name": "第 1 题·批判世界前永恒论与神圣意志的永恒拣选",
+              "title": "《哲学家的矛盾》第 1 题·批判世界前永恒论与神圣意志的永恒拣选",
+              "location": "Discussion 1（Marmura 2000:12–46；尤其四项主要哲学论证之反驳）",
+              "text": "全书篇幅最宏大、交锋最激烈的第 1 题直指法拉比与伊本·西那的核心教条——**世界前永恒无时间开端**。哲学家诘难：若真主永恒不变且万物创生条件永恒齐备，为何真主偏偏在“某一时刻”而非更早创世？毕竟在世界尚未存在前，一切空虚时刻彼此毫无差别，没有任何理由能解释为何选此不选彼。安萨里祭出惊人的**自由意志拣选论**正面反击：哲学家之所以陷入困境，正是因为他们把“神圣意志”错当成受外在理由机械驱动的自然力；恰恰相反，**意志（irāda）的本质定义就是“能在两个完全无差别的相似选项中自主拣选其一”**——譬如饥渴之人面对两颗完全相同的椰枣，岂会因找不到差别而活活饿死？真主凭借永恒不变的自由意志，在永恒中即已决意让世界连同**时间本身**一起在恰当界点被创生；至于“创世之前”，不过是人类想象力的语言错觉，犹如追问“宇宙边界之外还有什么空间”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/al-ghazali/",
+              "readingNote": {
+                "title": "精读要点：从“两颗完全相同的椰枣”到“时间随宇宙同生”——一场提前六百年预演莱布尼茨与克拉克之争的辩论",
+                "summary": "安萨里既承接奥古斯丁式“时间随世界同创”的洞见，又犀利反击哲学家的“充足理由必然论”，捍卫了超越自然必然性的绝对自由意志概念。",
+                "location": "Discussion 1, First & Second Proofs（Marmura 2000:14–36；椰枣之喻 p. 23；时间与空间边界类比 pp. 31–36）",
+                "closeReading": "精读第 1 题能发现两处贯穿千年哲学史的思想奇观：1）**“布里丹之驴”的早产原型与反莱布尼茨充足理由律**：哲学家假定若两物完全等同则无法做出选择（后来莱布尼茨据此提出充足理由律与不可分辨者同一律）；安萨里却反问：天球运转为何偏偏选东向西而非西向东？两极为何偏偏定在此处而非彼处？既然哲学家自己的天球宇宙里都充满无法单凭纯粹必然性解释的对称破缺，便不得不承认**自由拣选的意志**远比机械流溢更能解释现实世界；2）**“创世之前无时间”的相对时空观**：哲学家以“上帝先于世界”必意味着有一段漫长空虚时间为难创世论，安萨里犀利指出，正如有限宇宙之外既无“外”亦无空虚空间，时间只是物体运动的度量，上帝先于世界是**本体地位的在先**而非时间长河里的等待——连后来在《矛盾的矛盾》中反驳他的阿威罗伊，也不得不对第 1 题的论证锋芒倍加敬畏。",
+                "sources": [
+                  {
+                    "label": "SEP · al-Ghazali §4",
+                    "url": "https://plato.stanford.edu/entries/al-ghazali/"
+                  },
+                  {
+                    "label": "IEP · Al-Ghazali §3.a",
+                    "url": "https://iep.utm.edu/al-ghazali/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ghazali:work:incoherence:sec:discussion-13-particulars",
+              "kind": "chapter",
+              "name": "第 13 题·反驳“上帝只以普遍方式知晓个别事物”",
+              "title": "《哲学家的矛盾》第 13 题·反驳“上帝只以普遍方式知晓个别事物”",
+              "location": "Discussion 13（Marmura 2000:134–143；尤见日食范例与关系变化论证）",
+              "text": "伊本·西那在《治疗论》卷八第 6 章中唯恐时间性变化污染上帝的永恒不变性，断言上帝不能像人一样感知“此刻正在发生的个别事件”，而只能“以普遍方式”知晓一切因果规律（如同天文学家通晓凡日月地成一线必生某类日食，却不知此刻天上究竟是否正在日食）。安萨里在第 13 题痛斥这一学说彻底掏空了伊斯兰一神论与先知启示的根基：倘若上帝只知普遍类属，上帝便根本不知道宰德究竟是信道还是叛教，甚至连**穆罕默德是否奉命传教**这样具体的历史事实都一无所知！为了破解哲学家的逻辑枷锁，安萨里给出极具现代分析哲学气质的反驳：对象从“尚未发生”变为“此刻发生”再变为“已然过去”，只是客体与永恒神知之间**外在关系（iḍāfa）的变更**，绝不意味着上帝自身内在知识本质发生了改变——正如某人从你右侧走到左侧，你的空间关系变了，你的身体本质丝毫未变。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/al-ghazali/",
+              "readingNote": {
+                "title": "精读要点：“你站在右边还是左边”——用外在关系变动化解神圣全知与永恒不变的古老悖论",
+                "summary": "安萨里敏锐识破伊本·西那把“认知对象的变化”误等同于“认知者本质的变化”，以“纯关系变化（Cambridge change）”捍卫了上帝对每一个具体人生与历史瞬间的亲切洞悉。",
+                "location": "Discussion 13（Marmura 2000:134–143；日食批判 pp. 136–139；左右关系之喻 pp. 140–142）",
+                "closeReading": "精读第 13 题值得对照三条中世纪思想脉络：1）**对伊本·西那的致命软肋打击**：伊本·西那其实非常希望说上帝“连微尘重量都无所不知”，于是巧借“普遍方式”打圆场；但安萨里毫不留情地用日食实例拆穿其文字游戏——知道“每逢甲乙丙条件齐备就会发生日食”与知道“此时此刻巴格达上空正在发生日食”完全是两回事（在当代语言哲学里即“非索引命题”无法替代“此刻/这一个”的索引知识）；2）**与西方经院哲学的呼应**：安萨里关于“外在关系改变不牵动实体自身改变”的经典论证（后来当代哲学称作“剑桥变化”），与托马斯·阿奎那在《神学大全》I q.14 中捍卫上帝借永恒直观通晓一切个别受造物的策略遥相呼应，足见其逻辑洞察力之精纯。",
+                "sources": [
+                  {
+                    "label": "SEP · al-Ghazali §4",
+                    "url": "https://plato.stanford.edu/entries/al-ghazali/"
+                  },
+                  {
+                    "label": "SEP · Arabic and Islamic Philosophy of Religion",
+                    "url": "https://plato.stanford.edu/entries/arabic-islamic-religion/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ghazali:work:incoherence:sec:discussion-17-causality",
+              "kind": "chapter",
+              "name": "第 17 题·火与棉花：自然因果必然性批判与偶因论",
+              "title": "《哲学家的矛盾》第 17 题·火与棉花：自然因果必然性批判与偶因论",
+              "location": "Discussion 17（Marmura 2000:166–177；火与棉花论证 pp. 166–170；两种立场与习惯法则 pp. 170–177）",
+              "text": "第 17 题以哲学史上光耀千秋的开篇名句破题：**“在习惯上被视为原因之物与被视为结果之物之间的联结，按我们看来绝非必然的（laysa ḍarūriyyan）。”** 喝水与解渴、进食与饱腹、火接触棉花与棉花化为黑灰，凡此类两件彼此独立的事物，肯定其一绝不逻辑蕴含肯定其二，否定其二亦绝无逻辑矛盾。针对哲学家坚称“火按自身本性必然烧毁棉花”，安萨里提出两步直击要害的反驳：**其一在认识论上**，感官观察所能证明的仅仅是燃烧发生**“于火接触之际”（ʿindahu）**，而绝非**“由火自身所致”（bihi）**——正如天生盲人骤然复明看见万物色彩，误以为色彩全凭阳光白昼造成，实则另有看不见的真实施动者；**其二在本体论上**，火是无生命无知觉的死物，真正的唯一施动者是上帝（或经由天使），世间规律只是上帝出于慈悯与智慧持续创造的**神圣习惯（ʿāda）**，使人类得以正常认知世界，同时为先知奇迹（如火窑不烧亚伯拉罕）留出毫无矛盾的可能空间。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/arabic-islamic-causation/",
+              "readingNote": {
+                "title": "精读要点：安萨里真是反科学的彻底偶因论者吗？——破解第 17 题中常被忽视的“第二因果理论”",
+                "summary": "第 17 题不仅以“观察只能见先后伴随”比休谟早六百年震撼认识论，更在后半段审慎区分了两种兼容奇迹的因果模型，打破了“安萨里扼杀伊斯兰科学”的粗糙神话。",
+                "location": "Discussion 17（Marmura 2000:166–177；反驳“书本变骏马”怪诞推论 pp. 170–172；第二因果路径 pp. 173–176）",
+                "closeReading": "精读第 17 题须牢牢掌握现代安萨里学界（如 Marmura、Frank Griffel、SEP）强调的三层深度：1）**“书本会不会突然变成骏马？”的精彩自辩（pp. 170–172）**：哲学家嘲笑说，若自然无必然规律，我离家时把书放在桌上，回家岂不该提防书本变成了一匹马或一个少年？安萨里从容回应：逻辑上这确实不自相矛盾，但上帝已在我们心中创造出对常规秩序稳定延续的**确然知识**，正如我们知道城里的国王不会突然无故把我们斩首一样，上帝只会在印证先知使命的极罕见奇迹中暂停习惯，绝不胡乱颠覆日常与科学认知；2）**“第二因果路径”（pp. 173–176）**：安萨里为了证明无论采纳哪种本体模型哲学家的必然论都站不住脚，竟主动给出一个**非偶因论的备选方案**——即便承认火确实拥有产生燃烧的自然秉性，只要承认这种秉性受上帝意志随时赐予或阻隔（如给棉花披上抗火特性或改变火的性质），奇迹依然可能！3）**与休谟及阿威罗伊的三方坐标**：阿威罗伊在《矛盾的矛盾》第 17 题反攻称“取消事物固有因果本性就是取消事物自身定义与一切科学知识”；而休谟则在彻底世俗化的经验论中重现了安萨里的逻辑分析，却以人类心理联想习惯取代了安萨里的“神圣习惯”。",
+                "sources": [
+                  {
+                    "label": "SEP · Causation in Arabic and Islamic Thought §4",
+                    "url": "https://plato.stanford.edu/entries/arabic-islamic-causation/"
+                  },
+                  {
+                    "label": "SEP · Occasionalism §2.1",
+                    "url": "https://plato.stanford.edu/entries/occasionalism/"
+                  },
+                  {
+                    "label": "SEP · al-Ghazali §5",
+                    "url": "https://plato.stanford.edu/entries/al-ghazali/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ghazali:work:incoherence:sec:discussions-18-20-soul-resurrection",
+              "kind": "chapter",
+              "name": "第 18–20 题与结语·灵魂实体证明批判、肉身复活与三项异端判准",
+              "title": "《哲学家的矛盾》第 18–20 题与结语·灵魂实体证明批判、肉身复活与三项异端判准",
+              "location": "Discussions 18–20 & Conclusion（Marmura 2000:178–226；灵魂证明 18–19 题；肉身复活 20 题；结语 pp. 225–226）",
+              "text": "全书最后三题直击伊本·西那心理学与来世论的要害。在第 18–19 题，安萨里并不反对“人类拥有不朽的精神灵魂”这一结论本身（他甚至认同启示教导灵魂独立于腐朽肉身），而是冷静展示哲学家号称“仅凭纯粹理性即可严格证明灵魂是非物质且永不毁灭”的十项论证（包括“单一理智概念不可寄居可分物质器官”及“悬空之人”式自知论证）皆存在逻辑漏洞，不足以脱离启示独立确立结论。第 20 题则火力全开，痛批哲学家把《古兰经》明文描绘的**肉身复活**（al-maʿād al-jismānī）与乐园火狱的感官苦乐统统寓言化为“只针对无知大众的粗俗比喻”，坚称唯有纯粹理智的灵魂来世。安萨里借助第 17 题已经打通的神圣全能逻辑反击：灵魂重返原有质料或新造相宜肉身绝无任何逻辑矛盾，既然启示字面毫无矛盾且明晰无疑，哲学家强行做寓言化曲解便属僭越，遂在结语将其与世界永恒、神不知个别并列为**三大不信之罪**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/al-ghazali/",
+              "readingNote": {
+                "title": "精读要点：一个极具戏剧性的思想史反讽——安萨里拆了伊本·西那的“理性证明”，却在后半生悄悄接纳了他的灵魂观",
+                "summary": "细读第 18–20 题方能理解安萨里精细的释经法则：凡启示字面不违背逻辑必然律者，必须按字面信受；唯有字面确含逻辑矛盾（如把上帝拟人化为有血肉之手）方许象征释义。",
+                "location": "Discussions 18–20（Marmura 2000:178–226；肉身复活与释经界线 pp. 208–224）",
+                "closeReading": "细读最后三题应把握两处极富深意的学术发现：1）**严格区分“结论为真”与“哲学证明成立”**：在第 18 题，安萨里公开承认“灵魂是非物质自存实体”并未违背宗教信仰，但他要打击的是哲学家“单凭纯理性就能彻底看穿灵魂与来世奥秘、无须启示指导”的傲慢；耐人寻味的是，他在隐修后撰写的《宗教科学的复兴》与《幸福的炼金术》中，反而大量吸收了伊本·西那的灵魂非物质性与理智喜悦学说，同时仍坚定持守肉身复活；2）**释经规则（qānūn al-taʾwīl）的正面交锋**：在安萨里看来，上帝让死尸起死回生并无逻辑矛盾（凭第 17 题已破除自然必然枷锁），因此哲学家无权擅自把复活经文改译成寓言——一个世纪后，阿威罗伊在《决定性论文》与《矛盾的矛盾》中恰恰从“释经法权归属于精通证明的哲学家”切入，围绕第 20 题与安萨里展开了惊心动魄的法理与哲学交锋。",
+                "sources": [
+                  {
+                    "label": "SEP · al-Ghazali §3–4",
+                    "url": "https://plato.stanford.edu/entries/al-ghazali/"
+                  },
+                  {
+                    "label": "IEP · Al-Ghazali §3.c",
+                    "url": "https://iep.utm.edu/al-ghazali/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "ghazali:work:deliverance",
           "title": "迷误的拯救",
-          "aliases": [],
+          "aliases": [
+            "Al-Munqidh min al-Dalal",
+            "救迷录",
+            "摆脱迷误"
+          ],
           "year": "约1108",
+          "maturity": "deep",
+          "description": "古典伊斯兰思想史上堪与奥古斯丁《忏悔录》及笛卡尔《谈谈方法》鼎足而立的精神与认识论自传。晚年复出教坛后，安萨里在书中娓娓道来自己从青年打破盲从（taqlīd）、陷入动摇感官与数学公理的彻底怀疑危机，到系统检阅凯拉姆神学家、哲学家、伊斯玛仪派权威教导派与苏菲四类求真者，最终因巴格达突发失语危机而舍弃世俗荣华、在苏菲“品尝”与先知之光中重寻确信的心路历程。",
+          "edition": "J. Salība & K. ʿAyyād 阿拉伯文校勘本；英译通行 Richard J. McCarthy《Freedom and Fulfillment》（Twayne 1980 / Fons Vitae 2000，标 §§1–168）与 W. Montgomery Watt《The Faith and Practice of Al-Ghazali》（1953）",
+          "source": "https://www.ghazali.org/site/oeuvre-s.htm",
+          "catalog": "https://iep.utm.edu/al-ghazali/",
+          "readingNote": {
+            "title": "全书导读：不要只把《迷误的拯救》当私人回忆录——它是一份精密的认识论路线图与苏菲正统化宣言",
+            "summary": "全书以“如何获得毫无怀疑余地的确然知识（ʿilm yaqīnī）”贯穿始终，借自我解剖完成了对 11 世纪伊斯兰世界全部主流知识权威的重新排序。",
+            "location": "Al-Munqidh min al-Ḍalāl（McCarthy §§1–168）",
+            "closeReading": "阅读《迷误的拯救》须穿透其真挚动人的自传笔法，看清背后的三层战略设计：1）**对“盲从传统（taqlīd）”的决绝告别**：安萨里自述幼年即察觉基督徒的孩子随父母信基督、犹太人的孩子随父母信犹太、穆斯林的孩子随父母信伊斯兰，故一旦产生反思，素朴的传统盲从便如碎玻璃般再难拼合，人必须亲身追寻不受丝毫动摇的确然真理；2）**逻辑与认识的阶梯结构**：全书依次经历“感官→必然理性→神赐之光”的初次脱困，再借“凯拉姆→哲学→权威派→苏菲”四路巡礼完成实证比选，最后上升至“高于理智之眼”的**先知之光**；3）**晚年复出的自我辩护**：写成此书时安萨里已应塞尔柱大臣之请重返内沙布尔任教，面对昔日隐修誓言与政敌诬告，本书既阐明自己并非退回追名逐利的旧我，也正式将温和守法的苏菲主义确立为振兴逊尼伊斯兰精神命脉的正统通道。",
+            "sources": [
+              {
+                "label": "SEP · al-Ghazali §1 & §6",
+                "url": "https://plato.stanford.edu/entries/al-ghazali/"
+              },
+              {
+                "label": "IEP · Al-Ghazali §1–2",
+                "url": "https://iep.utm.edu/al-ghazali/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "ghazali:work:deliverance:sec:skeptical-crisis",
+              "kind": "chapter",
+              "name": "第 1 节·寻求确然知识、怀疑危机与神赐之光",
+              "title": "《迷误的拯救》第 1 节·寻求确然知识、怀疑危机与神赐之光",
+              "location": "Al-Munqidh min al-Ḍalāl（McCarthy §§1–24）",
+              "text": "安萨里开宗明义确立了极严苛的**确然知识**（al-ʿilm al-yaqīnī）标准：对象必须如此彻底清晰地显露，以致连把拐杖变巨蛇的神迹都无法在心中唤起一丝怀疑。依此苛尺检视，**感官知识**率先坍塌：肉眼看星辰宛如一枚金币，几何计算却证明它远大于大地；眼见树影静止不动，稍顷却已悄然移位。他转而依托看似铁板钉钉的**必然理性公理**（如“十大于三”、矛盾律），却被感官反唇相讥：“你怎敢保证理性之上没有一种更高级的认知官能在等待着推翻理性？正如你在梦里对梦境坚信不疑，醒来才惊觉虚幻；也许整个今世清醒生活，相对于某种更高觉醒状态而言也不过是一场大梦！”由此安萨里堕入长达近两月的彻底怀疑深渊，并非靠编造新三段论自救（因为一切推论都须先预设第一公理），而是真主将一道**神赐之光**（nūr）投入他心房，才令理性必然原理重新恢复清晰可靠。",
+              "editorialPassage": true,
+              "reference": "https://iep.utm.edu/al-ghazali/",
+              "readingNote": {
+                "title": "精读要点：从“星辰如金币”“今世或是大梦”到“神赐之光”——比笛卡尔早五百年的怀疑实验",
+                "summary": "安萨里不仅以梦境论证一路推到怀疑数学与逻辑公理的极限，更极其敏锐地指出“理性公理无法被理性自身无循环地证明”，从而揭示了第一原理的基础性位置。",
+                "location": "Al-Munqidh min al-Ḍalāl（McCarthy §§8–24；星辰与树影 §§12–13；梦境反诘 §§15–18；神赐之光 §§20–23）",
+                "closeReading": "精读这段千古绝唱的怀疑自述，可对比笛卡尔《第一沉思》看清两处惊人巧合与关键分叉：1）**高度相似的怀疑阶梯**：从感官远近错觉（星辰如钱币 vs 笛卡尔远方高塔）升级到**梦境论证**（醒来推翻梦境，莫非更高觉醒将推翻清醒理智？），安萨里甚至同样把怀疑推进到了“十大于三”的数学算术公理；2）**截然不同的脱困机制**：笛卡尔试图凭“我思故我在”与良善上帝不欺骗的严密演绎走出怀疑；安萨里却极其冷峻地指出，凡三段论演绎本身都必须依托不证自明的第一原理，一旦第一原理本身遭到怀疑，靠逻辑推理去抢救第一原理必然陷入无穷循环——因此心灵重新信任第一原理绝不是“推出来”的，而是直接领受自真主赋予理智本性的**原初之光**（这一认识论洞见在现代反基础主义与基础信仰论视野中依然熠熠生辉）。",
+                "sources": [
+                  {
+                    "label": "IEP · Al-Ghazali §2",
+                    "url": "https://iep.utm.edu/al-ghazali/"
+                  },
+                  {
+                    "label": "SEP · al-Ghazali §2",
+                    "url": "https://plato.stanford.edu/entries/al-ghazali/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ghazali:work:deliverance:sec:four-seekers",
+              "kind": "chapter",
+              "name": "第 2 节·四类求真者评估与哲学六分科甄别",
+              "title": "《迷误的拯救》第 2 节·四类求真者评估与哲学六分科甄别",
+              "location": "Al-Munqidh min al-Ḍalāl（McCarthy §§25–80；凯拉姆 §§26–30；哲学六分科 §§31–59；权威教导派 §§60–80）",
+              "text": "走出怀疑危机后，安萨里把当时伊斯兰世界的求真阵营尽数归入四类并逐一亲自深入研判。**其一凯拉姆神学家**：虽忠实护卫正统信条免受异端侵扰，但他们往往直接借用论敌或经训的既定前提，不足以给寻求第一原理终极真相的灵魂提供彻底确信。**其二哲学家**：安萨里自述利用授课余暇两年自学通透哲学全貌，并公允将其拆为六科分别评判——**数学与逻辑学**本身严谨中立、无涉信仰对错（拒绝逻辑反而害人）；**自然学**如同医学研究自然物体，只须纠正其否认自然依存上帝的偏差；真正暗藏剧毒的是**形而上学**（尤其世界永恒、神不知个别与否认肉身复活三端）；至于**政治学与伦理学**，实则多借自先知经训与古代苏菲格言，反需提防读者因迷恋其道德金句而误吞形而上学毒药。**其三伊斯玛仪派“权威教导派”（Taʿlīmiyya）**：宣称唯靠无谬隐藏伊玛目方可识真理，安萨里则一针见血驳斥其遇新问题便支吾推诿、实已拥有作为先知明师的穆罕默德而无须另觅隐秘教主。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/al-ghazali/",
+              "readingNote": {
+                "title": "精读要点：公平到令人敬畏的“哲学六分科体检”——安萨里如何把亚里士多德逻辑正式迎入伊斯兰经学院？",
+                "summary": "安萨里既严厉拒斥把“有哲人说的话一律全盘封杀”的蠢笨卫道士，也警惕因爱慕数学严谨而盲目迷信哲学家形而上学权威的轻信青年。",
+                "location": "Al-Munqidh（McCarthy §§39–59，哲学六科评估；尤其数学双刃剑效应 §§41–44 与逻辑中立论 §§45–47）",
+                "closeReading": "精读第 2 节关于“哲学六分科”的精辟裁断，即可彻底扭转“安萨里是中世纪反理性主义者”的误传：1）**对数学与逻辑的双向警示**：他明确指出，数学与逻辑里没有任何一条定理与宗教冲突——危险在于**两类糊涂人**：一类是无知信徒，以为数学家都是异端便盲目抵制日食天文计算，结果反让聪明青年觉得伊斯兰建立在愚昧之上；另一类是轻率青年，见哲学家几何推算丝毫不差，便天真地以为他们的形而上学也同样无懈可击，从而盲目跟风轻视礼拜与启示！2）**“逻辑合法化”的历史功勋**：安萨里晚年干脆把亚里士多德三段论写进自己的法学原理名著《法学精义》（al-Mustaṣfā）导论，宣称“不懂逻辑者其学问不可信赖”——这一举措非但没有终结伊斯兰理性，反而使逻辑学成为此后八百年伊斯兰宗教学院的必修基础课。",
+                "sources": [
+                  {
+                    "label": "SEP · al-Ghazali §2–3",
+                    "url": "https://plato.stanford.edu/entries/al-ghazali/"
+                  },
+                  {
+                    "label": "IEP · Al-Ghazali §2",
+                    "url": "https://iep.utm.edu/al-ghazali/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ghazali:work:deliverance:sec:sufi-taste-prophecy",
+              "kind": "chapter",
+              "name": "第 3–4 节·巴格达弃教、苏菲“品尝”与先知启示的超越性",
+              "title": "《迷误的拯救》第 3–4 节·巴格达弃教、苏菲“品尝”与先知启示的超越性",
+              "location": "Al-Munqidh min al-Ḍalāl（McCarthy §§81–137；苏菲品尝 §§81–88；巴格达危机 §§89–98；高于理智的先知之眼 §§105–137）",
+              "text": "走完前三路后，安萨里将目光投向第四类求真者——**苏菲修士**。他立刻领悟到苏菲之道的独特本质：它绝不是单靠读书听课就能穷尽的理论知识，而必须经由**“品尝”（dhawq）与生命状态的真实转化**方能抵达——正如医生对“健康”与“醉酒”的定义倒背如流，与亲身康复或亲历微醺截然不同。自省在巴格达尼扎米耶学院声名显赫、门生三百却动机混杂着虚荣与名利后，安萨里陷入长达半年的撕裂煎熬，甚至在讲台上突发**失语、食不下咽**。1095 年底，他毅然散财托孤、微服离京，历经大马士革、耶路撒冷与麦加十年隐修。在苏菲澄明心境中，他终于切身体证：**人类认识不止感官与理智两层，在理智之上还开启着“先知之眼”**——正如理智能够看清感官盲区（星辰大小），先知启示亦能洞见纯理智无力单独抵达的灵性幽微与灵魂疗愈之方。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/al-ghazali/",
+              "readingNote": {
+                "title": "精读要点：“知醉酒之定义” vs “亲身微醺”——苏菲“品尝（dhawq）”与超越理智的认知阶梯",
+                "summary": "安萨里既没有抛弃理性去拥抱放纵无律的狂热神秘主义，也没有把宗教简化为冷冰冰的逻辑公式，而是以“感官→辨别→理智→先知品尝”四阶认知谱系完成了精神综合。",
+                "location": "Al-Munqidh（McCarthy §§83–85 醉酒之喻；§§93–98 失语弃教；§§108–125 认知四阶与先知灵医之喻）",
+                "closeReading": "精读最后两节须留心两处极具穿透力的认识论与伦理比喻：1）**对“理智之限”的温和类比（§§108–118）**：婴儿仅有触觉，长大渐开视觉、听觉，七岁后生出辨别力，成年后开显理性抽象力；若一个天生失明者断言世界绝无色彩，只因为他没有视觉器官，岂不可笑？同理，某些哲学家因未亲历先知与圣徒之灵性开启，便宣称凡超越抽象理智之境皆属虚妄，无异于以井蛙视角裁断天海；2）**“先知即心灵医师”的实用确证（§§126–137）**：普通人即使自己不是先知，如何确证先知所传礼拜与戒律真实有效？安萨里回答——无须像迷信者只盯着分海变蛇的奇事，而要像服药愈病的患者，亲自践行先知开出的礼拜、斋戒与治心良方，只要在生命实践里真正**品尝**到心灵由焦躁虚荣转为澄明安宁，便获得了无可摧毁的内在确证。",
+                "sources": [
+                  {
+                    "label": "SEP · al-Ghazali §6",
+                    "url": "https://plato.stanford.edu/entries/al-ghazali/"
+                  },
+                  {
+                    "label": "ghazali.org · Sufism & Ethics Oeuvre",
+                    "url": "https://www.ghazali.org/site/oeuvre-s.htm"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ghazali:work:intentions",
+          "title": "哲学家的意图",
+          "aliases": [
+            "Maqasid al-Falasifa",
+            "哲学家的宗旨"
+          ],
+          "year": "约1094",
           "maturity": "guided",
-          "description": "精神自传名作，记载安萨里经历彻底感官与理性怀疑危机后，在神学、哲学与苏菲修持之间寻求确信的心路历程。",
-          "readingNote": null,
+          "description": "安萨里撰写《哲学家的矛盾》前夕所作的导引性总述，依次简明精准地复述了伊本·西那与法拉比派的逻辑、形而上学与自然学体系。因十二世纪托莱多拉丁译本遗漏了安萨里表明“此书仅作客观转述以便随后予以驳斥”的序言与结语，中世纪欧洲经院哲学家（包括托马斯·阿奎那与阿尔伯特）竟长期将“Algazel”误当成阿维森纳的忠实门徒，酿成东西方思想交流史上一桩著名奇案。",
+          "edition": "Sulaymān Dunyā 阿拉伯文校勘本（开罗 1961）；拉丁古译本 Logica et philosophia Algazelis Arabis（J. T. Muckle 校勘，Toronto 1933）",
+          "source": "https://plato.stanford.edu/entries/al-ghazali/",
+          "catalog": "https://www.ghazali.org/",
+          "readingNote": {
+            "title": "导读提示：一部过于忠实的“对手说明书”，如何阴差阳错地把反阿维森纳斗士变成了拉丁世界的“阿维森纳代言人”？",
+            "summary": "《哲学家的意图》展示了安萨里极高的学术公允：在发动批判之前，先把对手的逻辑、形而上学与自然学写得比对手自己还清楚顺畅。",
+            "location": "Maqāṣid al-Falāsifa: Preface, Logic, Metaphysics, Physics",
+            "closeReading": "此书在思想史上有两重独特意义：1）**学术方法典范**：安萨里在原序中声明，若未吃透一家学派的深层理路便盲目斥责，无异于向黑夜胡乱射箭，故特将伊本·西那波斯文哲学概论《致阿莱的哲学书》（Dānishnāma）改写融通为流畅精练的阿拉伯文《意图》，再于紧随其后的《矛盾》中逐一拆解；2）**跨文明文本流传的吊诡**：贡迪萨利努斯在 12 世纪托莱多翻译此书为拉丁文时删去了头尾声明，而《哲学家的矛盾》直至 14 世纪才经阿威罗伊反驳本间接入欧，导致整个 13 世纪拉丁经院界读到“Algazel”时，完全把他当成了阿维森纳流溢形而上学的精简注释家来引用！",
+            "sources": [
+              {
+                "label": "SEP · al-Ghazali §3",
+                "url": "https://plato.stanford.edu/entries/al-ghazali/"
+              },
+              {
+                "label": "SEP · Influence of Arabic and Islamic Philosophy on the Latin West",
+                "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/"
+              }
+            ]
+          },
+          "sections": []
+        },
+        {
+          "id": "ghazali:work:revival",
+          "title": "宗教科学的复兴",
+          "aliases": [
+            "Ihya' 'Ulum al-Din",
+            "宗教学科的复兴"
+          ],
+          "year": "约1096–1105",
+          "maturity": "guided",
+          "description": "安萨里隐修十年间写就的四十卷传世巨著，被逊尼派伊斯兰文明尊为仅次于经典与圣训的精神百科。全书工整分为四编（礼仪、日常习俗、致毁恶习、得救美德）各十卷，旨在挽救日趋官僚化、形式化的外在教法学与口舌神学，把苏菲心性炼净、美德伦理与深邃的灵魂心理学重新嫁接回伊斯兰正统律法之中，其中第 21 卷《心灵之奇》与第 35 卷《独一与托靠》尤富哲学深度。",
+          "edition": "四编四十卷；剑桥 Islamic Texts Society 陆续出版权威分卷英译本（如 T. J. Winter 译《涵养灵魂》，David Burrell 译第 35 卷《Faith in Divine Unity and Trust in Divine Providence》）",
+          "source": "https://www.ghazali.org/",
+          "catalog": "https://www.ghazali.org/site/oeuvre-s.htm",
+          "readingNote": {
+            "title": "导读提示：为何当代学者发现《宗教科学的复兴》暗藏着安萨里对伊本·西那哲学最深沉的创造性吸纳？",
+            "summary": "表面上《复兴》是一部面向穆斯林日常礼仪与灵修的宏大伦理典籍，深层则蕴含着融合了亚里士多德中道美德伦理、伊本·西那心性心理学与神圣主权偶因论的宏阔世界观。",
+            "location": "Iḥyāʾ ʿUlūm al-Dīn, Quarters I–IV（尤见第 21 卷《心灵之奇》、第 22 卷《涵养灵魂》与第 35 卷《独一与托靠》）",
+            "closeReading": "读《复兴》可着重留意两座哲学高峰：1）**第 35 卷《独一与托靠》（Kitāb al-Tawḥīd wa-l-Tawakkul）**：安萨里在此提出震撼伊斯兰神学界、后来引发数百年论争的“**现有世界是最可能善的世界**”（laysa fī l-imkān abdaʿ mimmā kān）命题——颇令人联想到七百年后莱布尼茨的“最好可能世界”神正论，同时把真主独一施动者（偶因论／神圣主权）转化为信徒在尽人事之后将结果全然交托真主的心理自由；2）**第 21–22 卷的心灵与德性论**：安萨里娴熟借用柏拉图—亚里士多德的灵魂三分（理性、怒气、欲望）与四枢德中道理论，甚至吸收了伊本·西那关于“非物质灵魂镜照真理”的意象，将古典希腊哲学伦理与伊斯兰苏菲灵修融铸为浑然一体的文明典范。",
+            "sources": [
+              {
+                "label": "SEP · al-Ghazali §6–7",
+                "url": "https://plato.stanford.edu/entries/al-ghazali/"
+              },
+              {
+                "label": "Al-Ghazali's Website",
+                "url": "https://www.ghazali.org/"
+              }
+            ]
+          },
           "sections": []
         }
       ]
@@ -12067,48 +16242,415 @@ window.philosophyAtlasData = {
       "shortName": "格劳秀斯",
       "latin": "Hugo Grotius",
       "aliases": [
-        "胡果·格劳秀斯"
+        "胡果·格劳秀斯",
+        "胡果·德·赫罗特"
       ],
       "born": 1583,
       "died": 1645,
       "dates": "1583–1645",
       "era": "modern",
       "domain": "politics",
-      "maturity": "catalog",
-      "summary": "近代自然法与现代国际法的奠基人。面对宗教战争撕裂欧洲，格劳秀斯大胆提出“即使假设上帝不存在，自然法依然有效”，把自然法奠基于人的理性社会本性与自我保存权利，开启霍布斯、洛克与卢梭的近代权利政治学。",
+      "maturity": "deep",
+      "summary": "近代自然法与现代国际法体系的奠基人。面对三十年战争与教派流血撕裂欧洲，格劳秀斯在《战争与和平法》中驳斥卡涅阿德斯式道德怀疑论，将自然法奠基于人类固有的理性社会本性（appetitus societatis），并提出著名的“即便假设上帝不存在，自然法依然有效”命题；他推动“法权”（ius）转向个体可主张的主观道德资格，阐发公海自由、正当战争理由与战时人道节制，直接开启霍布斯、洛克与卢梭的近代权利政治学。",
+      "scopeNote": "格劳秀斯（荷兰语原名 Hugo de Groot）生于代尔夫特，11 岁入莱顿大学，15 岁获奥尔良大学法学博士。1604–1606 年受荷属东印度公司（VOC）委托撰写《捕获法评注》（De Jure Praedae），生前仅于 1609 年匿名抽印其中第 12 章即《海洋自由论》（全稿迟至 1864 年始在荷兰发现、1868 年初刊）。1618 年因卷入荷兰阿米尼乌斯派与正统加尔文派教政之争被判终身监禁于卢弗斯坦城堡，狱中撰成跨教派护教名作《论基督教之真谛》（荷兰语诗体 1622，拉丁语散文定本 1627）；1621 年藏身书箱越狱流亡巴黎，于 1625 年刊行毕生巨著《战争与和平法》（生前历经 1631、1632、1642 年多次大幅增修，1646 年遗本收入最后校订），晚年出任瑞典驻法大使直至逝世。",
       "source": "https://plato.stanford.edu/entries/grotius/",
+      "additionalSources": [
+        {
+          "label": "IEP · Hugo Grotius",
+          "url": "https://iep.utm.edu/grotius/"
+        },
+        {
+          "label": "SEP · Natural Law Theories",
+          "url": "https://plato.stanford.edu/entries/natural-law-theories/"
+        },
+        {
+          "label": "SEP · War",
+          "url": "https://plato.stanford.edu/entries/war/"
+        },
+        {
+          "label": "SEP · Sovereignty",
+          "url": "https://plato.stanford.edu/entries/sovereignty/"
+        }
+      ],
+      "corpus": {
+        "note": "拉丁文标准校勘本以 B. J. A. de Kanter-van Hettinga Tromp（1939，1993 年 R. Feenstra 增补）与 P. C. Molhuysen 版《战争与和平法》（De Jure Belli ac Pacis，含《导言》及三卷）为学界通行依据；《海洋自由论》（Mare Liberum）与《捕获法评注》拉丁底本分别见 H. G. Hamaker（1868）与 R. Feenstra（2009）校本。英译通行 Francis W. Kelsey（Carnegie Classics of International Law，1925）、Richard Tuck 编校 1738 年 Jean Barbeyrac 注译三卷本（Liberty Fund，2005）、David Armitage 编校 Richard Hakluyt 译《海洋自由论》（Liberty Fund，2004）及 Ralph Van Deman Magoffin 译本；中文通行何勤华等译《战争与和平法》、马忠法译《海洋自由论》。",
+        "references": [
+          {
+            "label": "SEP · Hugo Grotius 主条目",
+            "url": "https://plato.stanford.edu/entries/grotius/"
+          },
+          {
+            "label": "Project Gutenberg · The Rights of War and Peace（A. C. Campbell 英译）",
+            "url": "https://www.gutenberg.org/ebooks/46564"
+          },
+          {
+            "label": "Project Gutenberg · The Freedom of the Seas（Magoffin 英译）",
+            "url": "https://www.gutenberg.org/ebooks/75962"
+          },
+          {
+            "label": "Project Gutenberg · Traité de la Vérité de la Religion Chrétienne（法译本）",
+            "url": "https://www.gutenberg.org/ebooks/15739"
+          }
+        ]
+      },
       "keywords": [
         "自然法世俗化",
+        "自然社会性",
         "主观权利",
-        "国际法"
+        "公海自由",
+        "正义战争",
+        "战时节制"
+      ],
+      "featuredWorkTitles": [
+        "战争与和平法",
+        "海洋自由论",
+        "捕获法评注"
       ],
       "themes": [
         {
           "id": "grotius:theme:secular-natural-law",
           "title": "理性自然法与世俗正当性",
-          "guide": "为了在天主教与新教冲突之外重建普遍道德与法权底线，主张自然法植根于人类的社会性（appetitus societatis）与理性，不以特定教派神学为前提。",
+          "guide": "为终结宗教改革后天主教与新教各执启示诠释而引发的连年内战，格劳秀斯针对怀疑论者卡涅阿德斯“世间只有逐利强权而无自然正义”的挑战，主张自然法植根于人类理性的社会欲求（appetitus societatis）与正当理性命令；即便作一假想退步——设想上帝不存在——这套道德与法权底线依然凭人性本身具有约束力，从而为跨教派国际秩序奠定共通规范基石。",
           "workIds": [
-            "grotius:work:war-and-peace"
+            "grotius:work:war-and-peace",
+            "grotius:work:de-veritate"
           ]
         },
         {
           "id": "grotius:theme:subjective-rights-ius",
-          "title": "主观自然权利与国际法秩序",
-          "guide": "推动“法权”（ius）从客观正义秩序转向个体所拥有的“道德资格/权利”，并系统界定主权国家间战争正义、公海自由与条约信守原则。",
+          "title": "主观自然权利、财产与主权契约",
+          "guide": "推动古典“法权”（ius）概念发生决定性现代转折：从客观事物间的正当比例，转化为个体随身携带的道德资格（facultas），涵盖人身自由、私有财产所有权（dominium）与契约债权。格劳秀斯借原初共有到占有同意的演变解释财产与主权国家诞生，却也因将自由视作可处分的财产权而承认臣民可自愿让渡主权，由此引发后世卢梭的激烈抨击。",
           "workIds": [
-            "grotius:work:war-and-peace"
+            "grotius:work:war-and-peace",
+            "grotius:work:de-jure-praedae"
+          ]
+        },
+        {
+          "id": "grotius:theme:just-war-moderation",
+          "title": "正义战争、自然惩罚权与战时节制",
+          "guide": "既反对伊拉斯谟式绝对和平主义，又痛斥马基雅维利式战时无法无天，格劳秀斯将合法诉诸战争的正当理由（jus ad bellum）严限为自卫、追索失物与惩罚严重违背自然法之罪行；更在战时行为规范（jus in bello）中区分宽容暴力的外在万民法与合乎良知的内在正义，借“战时节制”（temperamenta belli）要求保全非战斗员并恪守敌我信约。",
+          "workIds": [
+            "grotius:work:war-and-peace",
+            "grotius:work:de-jure-praedae"
+          ]
+        },
+        {
+          "id": "grotius:theme:mare-liberum-commerce",
+          "title": "公海自由、国际通商与万民法",
+          "guide": "针对葡萄牙与西班牙凭教皇敕令及先占宣称垄断东印度航道与香料贸易的霸权主张，格劳秀斯论证浩瀚海洋如空气般流动无垠、无法被实际占有围圈，天然属于全人类共有物（res communis）。他同时提出各国间享有自然通商与航行权，既肯定了非基督教东印度土著王公的主权完整，也在客观上为荷兰商业扩张与武装护航提供了近代国际法辩护。",
+          "workIds": [
+            "grotius:work:mare-liberum",
+            "grotius:work:war-and-peace",
+            "grotius:work:de-jure-praedae"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "grotius:theme:secular-natural-law",
+          "to": "grotius:theme:subjective-rights-ius",
+          "label": "概念转向",
+          "note": "确立独立于教派神学的理性自然法后，格劳秀斯将抽象法理具体化为个体所拥有的“主观道德资格”（facultas），借占有、同意与信守契约推导出财产与主权架构。"
+        },
+        {
+          "from": "grotius:theme:subjective-rights-ius",
+          "to": "grotius:theme:just-war-moderation",
+          "label": "法权延伸",
+          "note": "既然个人与国家在缺乏共同裁判者的自然状态中享有生命、财产与自然惩罚权，正当战争便成为以武力救济权利受损的最后手段，但也因此必须受人道节制约束。"
+        },
+        {
+          "from": "grotius:theme:subjective-rights-ius",
+          "to": "grotius:theme:mare-liberum-commerce",
+          "label": "疆界划定",
+          "note": "私有财产的成立严格依赖可消耗性与物理占有边界，这一法权标准恰恰反向证明浩瀚流动的公海不可被任何帝国私占，从而确立了海洋自由原则。"
+        },
+        {
+          "from": "grotius:theme:mare-liberum-commerce",
+          "to": "grotius:theme:just-war-moderation",
+          "label": "帝国张力",
+          "note": "捍卫自由通商权在早期《捕获法评注》中直接服务于荷属东印度公司武力夺取葡萄牙商船的合法性辩护，揭示了近代自然权利与商业殖民扩张之间深刻的内在张力。"
+        }
+      ],
       "works": [
         {
           "id": "grotius:work:war-and-peace",
           "title": "战争与和平法",
-          "aliases": [],
+          "aliases": [
+            "De Jure Belli ac Pacis",
+            "战争与和平的法权"
+          ],
           "year": "1625",
+          "maturity": "deep",
+          "description": "近代自然法与现代国际法体系的奠基巨著。全书由著名的《导言》（Prolegomena）与三卷正文构成，在三十年战争的惨烈背景中系统驳斥道德怀疑论，界定主观自然权利、私有财产、主权国家、开战正当理由、战时人道节制以及条约信守原则。",
+          "attribution": "1625 年巴黎初版，生前经 1631、1632、1642 年持续增订，1646 年遗本收录作者最后修订",
+          "edition": "导言（§§1–61）与三卷正文；拉丁校本 B. J. A. de Kanter-van Hettinga Tromp / R. Feenstra (1993)；英译 Kelsey (1925) 与 Tuck 编 Barbeyrac 本 (Liberty Fund 2005)；中译何勤华等（上海人民出版社）",
+          "source": "https://www.gutenberg.org/ebooks/46564",
+          "catalog": "https://plato.stanford.edu/entries/grotius/",
+          "readingNote": {
+            "title": "全书导读：《战争与和平法》如何在宗教撕裂的欧洲废墟上搭起世俗国际法骨架？",
+            "summary": "全书并非零散战法汇编，而是沿着“自然法根基—权利与主权—开战正因—战时节制与和约”四层结构展开的严密法哲学体系。",
+            "location": "De Jure Belli ac Pacis, Prolegomena & Libri I–III（1625/1646）",
+            "closeReading": "阅读《战争与和平法》最宜先抓准其双线架构：1）**方法与规范根基（导言与卷一）**：格劳秀斯在导言借驳斥古代学园怀疑论者卡涅阿德斯，确立自然法不以狭隘利己或特定教派神学为转移，进而在卷一第 1 章剥离“法权”（ius）的客观与主观含义，把权利定义为属于个人的道德资格（facultas）；2）**权利清单与战争两翼（卷二与卷三）**：卷二几乎穷尽私法与公法的所有权利起源（自卫、原初共有到私有财产、契约、外交豁免、自然惩罚权），以此框定“何时可战”（jus ad bellum）；卷三则正面处理“战时可为何”（jus in bello），先如实交代万民法允许的残酷惯例，再于第 11–16 章大篇幅引入“战时节制”（temperamenta），以良知与人道收缩杀戮与劫掠范围，最后收束于信守诺言（fides）与缔结和平。",
+            "sources": [
+              {
+                "label": "SEP · Hugo Grotius §§2–5",
+                "url": "https://plato.stanford.edu/entries/grotius/"
+              },
+              {
+                "label": "IEP · Hugo Grotius",
+                "url": "https://iep.utm.edu/grotius/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "grotius:work:war-and-peace:sec:prolegomena-etiamsi",
+              "kind": "chapter",
+              "name": "导言 §§5–16·驳卡涅阿德斯、自然社会性与“即便假设上帝不存在”",
+              "title": "《战争与和平法》导言 §§5–16·驳卡涅阿德斯、自然社会性与“即便假设上帝不存在”",
+              "location": "Prolegomena §§5–16（1625/1646 标准节号）",
+              "text": "格劳秀斯一开篇便把古希腊怀疑论者**卡涅阿德斯**立为头号论敌：卡氏断言世上并无普遍自然法，一切生灵只循自然冲动追逐私利，所谓正义不过是人为权宜甚至愚蠢的自我牺牲（§5）。格劳秀斯援引斯多亚传统与西塞罗反击指出，人固然关心自我保存，但人区别于野兽的根本特质在于拥有理性的**社会欲求**（appetitus societatis）——即与同类和平有序共处的内在倾向（§6–8）。由此衍生出不侵占他人之物、归还所得、信守诺言（pacta sunt servanda）、赔偿损害与依法惩恶等核心自然法原则。第 11 节随即掷出震撼思想史的假言命题：**“即便我们退一步假定那若非极度渎神便绝不可假定之事——即上帝并不存在，或上帝毫不关切人类事务（etiamsi daremus non esse Deum）——上述自然法仍将在一定程度上有效。”**第 16 节进而点明，市民法之母是出于同意的契约义务，而同意的约束力本身源自自然法，故人性乃是市民法的“曾祖母”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/grotius/",
+              "readingNote": {
+                "title": "精读要点：etiamsi daremus 是宣告“无神论”，还是把自然法从教派神学争吵中解放出来？",
+                "summary": "格劳秀斯本人是虔诚的基督徒，提出“即便假设上帝不存在”绝非否定造物主，而是要论证自然法的客观理性效力独立于意志主义神令。",
+                "location": "Prolegomena §§5–16（尤 §6 appetitus societatis、§11 etiamsi daremus、§16 契约之母）",
+                "closeReading": "细读《导言》须辨清学界长期讨论的三处关键：1）**并非现代无神论，而是反神学意志主义**：格劳秀斯在紧接的第 12 节立刻补充，人之所以具备这种理性社会本性，归根结底仍应归功于上帝的自由创造；他真正反对的是认为“善恶仅取决于上帝任意颁布的命令”的神学意志论（如奥卡姆一脉），并继承了西班牙晚期经院学派（如苏亚雷斯、瓦斯克兹）将道德法则锚定在事物理性本性的路径，只不过他把这一论证提炼成了跨越天主教、新教乃至非基督教民族的世俗法理基石；2）**最小化的“薄”自然法**：格劳秀斯的社会欲求不是亚里士多德城邦追求崇高德性的厚重目的论，而是以不伤害、守契约、保全和平为核心的底线正义，这使他在直面卡涅阿德斯与蒙田怀疑论时站稳了脚跟；3）**开启近代契约论分岔**：霍布斯承接他直面自我保存与怀疑论的起点，却果断抽掉“自然社会性”前提；洛克与普芬道夫则沿着理性自然法与同意义务继续改造这一框架。",
+                "sources": [
+                  {
+                    "label": "SEP · Hugo Grotius §3 Natural Law",
+                    "url": "https://plato.stanford.edu/entries/grotius/"
+                  },
+                  {
+                    "label": "SEP · Natural Law Theories",
+                    "url": "https://plato.stanford.edu/entries/natural-law-theories/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "grotius:work:war-and-peace:sec:book1-ius-sovereignty",
+              "kind": "chapter",
+              "name": "卷一第 1、3 章·法权三重义、主观权利（Facultas）与主权可让渡争议",
+              "title": "《战争与和平法》卷一第 1、3 章·法权三重义、主观权利（Facultas）与主权可让渡争议",
+              "location": "Book I, Ch. 1 §§3–10 & Ch. 3 §§7–9（1625/1646）",
+              "text": "卷一第 1 章对拉丁核心词 **ius（法权/权利）** 作出影响深远的三重界分（I.1.3–9）：其一指客观上“不正义的反面”，即不违背理性共同体本性之事；其二指**附着于人格之上的主观道德品质**，再细分为严格可强制主张的**权能（facultas）**——包括对自身（自由）与他人的支配权、物权所有权（dominium）与契约债权——以及仅关涉分配相称而不可强制索取的**适宜性（aptitudo）**；其三则等同于约束行为的规则或法律（lex）。第 10 节正式界定**自然法是正当理性的命令（dictatum rectae rationis）**，它指明某行为因其契合或悖离理性社会本性而固有道德必然性或道德卑劣性，连上帝自身也不能将自然法之恶变为善，正如不能让二加二不等于四。然而进入第 3 章探讨最高权力（summa potestas）时，格劳秀斯竟沿用“自由如同可转让财产”的类比，主张正如个人为保命可自愿卖身为奴，整个民族亦可通过契约将主权永久且不可撤销地让渡给君主（I.3.8），并由此在 I.4 原则上排斥臣民的反抗权。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/rights/",
+              "readingNote": {
+                "title": "精读要点：从客观正义到“个体持有的权能（facultas）”——为何现代权利之父也会为专制主权辩护？",
+                "summary": "将自由理解为可像财产一样处分的主观权能，一面催生了近代个体权利话语，另一面却意外为“自愿为奴”与绝对君主制敞开了理论后门。",
+                "location": "Book I, Ch. 1 §§3–10（ius 三义与自然法定义）与 Ch. 3 §8（主权可让渡论）",
+                "closeReading": "这一对看似悖反的文本正是理解 17 世纪自然权利革命的关键枢纽：1）**严格正义与宽泛德性的剥离（I.1.4–8）**：格劳秀斯把亚里士多德的矫正正义压缩为保障 `facultas`（完满权利）的“履行正义”（iustitia expletrix），而把分配正义与仁慈降格为不具备强制诉讼力的 `aptitudo`（不完满适宜性），自此“权利”不再主要意味着城邦中的应得位置，而是个体不容他人侵犯的私人领地；2）**财产权化的自由观与绝对主义后果（I.3.8）**：因为把自由（libertas）视作一种属于主体的可处分财物（dominium），格劳秀斯顺理成章推论出人民可以像典卖田产一样把统治权彻底交给君主（以换取免遭屠戮或内乱的和平）；3）**卢梭的正面狙击**：近一个半世纪后，卢梭在《社会契约论》卷一第 2、4 章点名痛斥格劳秀斯“总以事实推导权利”，针锋相对地指出自由不同于外在财产，放弃自由即放弃做人的道德资格，任何奴役契约在法理上自始无效。",
+                "sources": [
+                  {
+                    "label": "SEP · Hugo Grotius §4 Political Philosophy",
+                    "url": "https://plato.stanford.edu/entries/grotius/"
+                  },
+                  {
+                    "label": "SEP · Sovereignty",
+                    "url": "https://plato.stanford.edu/entries/sovereignty/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "grotius:work:war-and-peace:sec:book2-property-punishment",
+              "kind": "chapter",
+              "name": "卷二第 1–2、20 章·原初共有、私有财产起源与自然惩罚权",
+              "title": "《战争与和平法》卷二第 1–2、20 章·原初共有、私有财产起源与自然惩罚权",
+              "location": "Book II, Ch. 1 §§1–3, Ch. 2 §§1–6 & Ch. 20 §§1–40（1625/1646）",
+              "text": "卷二系统盘点构成正当战争理由（causae belli）的三类权利侵害：自卫、追索失物与惩罚罪行（II.1.2）。第 2 章追踪财产起源：起初上帝将大地赠予全人类共同享用，形成无排他所有权的**原初共有**（communio）；随着人口繁衍、技艺发展与纷争滋生，人类借明示分割协议或默示承认先占（occupatio）建立了排他性**私有财产权（dominium）**。不过格劳秀斯仍保留了两项深刻限制：凡遭遇生死攸关的**极端紧急状况（ius necessitatis）**，原有共有权便短暂复活，饥饿者取用他人余粮不构成盗窃（II.2.6）；同时各国须容许无害通行（II.2.13）。第 20 章更抛出极具现代回响的**自然惩罚权（ius puniendi）**学说：在自然状态或无共同上级的主权国家之间，惩罚严重违背自然法之恶行并非受害国专利，任何自身清白的君主皆可代表人类共同体兴师问罪（II.20.40）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/property/",
+              "readingNote": {
+                "title": "精读要点：从“共有到私有”的契约难题，到自然惩罚权的双刃剑遗产",
+                "summary": "格劳秀斯的财产同意论逼出了洛克的劳动财产权革命，而其普遍自然惩罚权既孕育了现代人道干预理念，也曾被欧洲列强用于殖民扩张借口。",
+                "location": "Book II, Ch. 2 §§2–13（财产与紧急避险权）与 Ch. 20 §§3, 40（自然惩罚权）",
+                "closeReading": "精读卷二第 2 章与第 20 章可看清格劳秀斯在近代政治思想史中的两重深远影响：1）**对洛克《政府论》下篇第 5 章的直接刺激**：格劳秀斯与普芬道夫依赖“人类明示或默示同意”解释共有物如何变为私产，但在罗伯特·菲尔默讽刺“难道全球人类曾开会表决同意分地吗”之后，洛克在《政府论》下篇 §§25–32 刻意改用“劳动混入”取代普遍同意，绕开了格劳秀斯的契约瓶颈；不过洛克在第 2 章主张“自然状态中人人皆有执行自然法的惩罚权”（《政府论》下篇 §§7–13），则明显直承格劳秀斯 II.20 的自然惩罚权思路；2）**普遍管辖还是殖民利器（II.20.40）**：格劳秀斯允许君主惩罚域外食人、海盗与反自然暴行，看似开创了超越主权边界的人道干涉先河，但理查德·塔克（Richard Tuck）等学者敏锐指出，这条准则在 17 世纪同时充当了欧洲商业帝国指责美洲与亚洲部族违背自然法、进而合法武装介入的理论支点。",
+                "sources": [
+                  {
+                    "label": "SEP · Hugo Grotius §§4–5",
+                    "url": "https://plato.stanford.edu/entries/grotius/"
+                  },
+                  {
+                    "label": "SEP · Property and Ownership",
+                    "url": "https://plato.stanford.edu/entries/property/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "grotius:work:war-and-peace:sec:book3-temperamenta",
+              "kind": "chapter",
+              "name": "卷三第 1、11–16、25 章·战时法、人道节制（Temperamenta Belli）与信守条约",
+              "title": "《战争与和平法》卷三第 1、11–16、25 章·战时法、人道节制（Temperamenta Belli）与信守条约",
+              "location": "Book III, Ch. 1, Ch. 4, Ch. 11–16 & Ch. 25（1625/1646）",
+              "text": "面对三十年战争中屠城、虐俘与焦土劫掠的惨剧，格劳秀斯在卷三着力建构**战时法（jus in bello）**。他敏锐区分两层“允许”：按照各国习惯形成的**外在万民法（ius gentium）**，凡正式宣战的公开战争双方，其杀伤敌方臣民与掳掠财产在国际法形式上皆享免责（III.4），这解释了战争何以常沦为合法屠场；但在第 10–16 章，格劳秀斯笔锋陡转，转入**内在正义与战时节制（temperamenta belli）**，坚决申明“外在法律不予惩处，绝不等于道德良知允许”。他逐项列明必须赦免的对象——儿童、妇女、老者、神职人员、学者、手工业者、耕作农夫以及放下武器的投降战俘（III.11）——并主张尽量限制摧毁农田与神圣建筑（III.12）、节制掠夺与奴役战俘（III.13–14）。全书末章第 25 章以**信守诺言（fides）**收束：即便面对敌人乃至异教徒与暴君，缔结的停战协定与和约亦必须严格恪守，因为唯有信义尚存，战争才保留回归和平的门扉。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/war/",
+              "readingNote": {
+                "title": "精读要点：先承认残酷的“外在万民法”，再以“战时节制”步步收网——格劳秀斯现实主义的人道策略",
+                "summary": "格劳秀斯没有空喊废除战争，而是借区分形式合法（external justice）与良知正当（internal justice），把人道底线一点点嵌进主权国家的现实规则之中。",
+                "location": "Book III, Ch. 4（万民法战时免责）、Ch. 11（杀戮节制）、Ch. 12–16（财产与俘虏节制）与 Ch. 25（终结与信义）",
+                "closeReading": "读懂卷三的结构张力，便能化解后世对格劳秀斯“究竟是人道先驱还是战争辩护士”的尖锐分歧：1）**为何卷三前半（III.4–9）显得格外冷酷？**格劳秀斯清醒意识到，若在无世界政府状态下坚持只有“正义一方”才享有战时合法身份，交战双方必会互相把对方定性为“叛匪”而展开毫无底线的灭绝战；因此他先通过形式化的公开宣战（bellum solenne）赋予交战双方平等的万民法地位，先把无秩序厮杀框入法律程序；2）**“节制”（temperamenta）的真正分量**：紧接着在第 11–16 章，他几乎逐条推翻前半卷的形式放纵，以自然理性、荣誉感与基督教仁爱为依据，确立“区分战斗员与平民”和“军事必要性”两项核心原则——这正是后来《日内瓦公约》与现代国际人道法的思想源头；3）**作为和平枢纽的 fides（III.19–25）**：战争本身不是目的，和平才是终极归宿，若允许对战败者或异端背信弃义，人类就将永久锁死在无尽复仇之中。",
+                "sources": [
+                  {
+                    "label": "SEP · Hugo Grotius §5 Just War Doctrine",
+                    "url": "https://plato.stanford.edu/entries/grotius/"
+                  },
+                  {
+                    "label": "SEP · War",
+                    "url": "https://plato.stanford.edu/entries/war/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "grotius:work:mare-liberum",
+          "title": "海洋自由论",
+          "aliases": [
+            "Mare Liberum",
+            "The Free Sea",
+            "自由海论"
+          ],
+          "year": "1609",
+          "maturity": "deep",
+          "description": "现代海洋法与自由贸易法理的开山短论。原为格劳秀斯 1604–1606 年受荷属东印度公司委托所撰《捕获法评注》的第 12 章，1609 年匿名刊行于莱顿，逐条驳斥葡萄牙对东印度航道与香料贸易的排他垄断，确立公海属于全人类共有、各国享有航行与自由通商权的里程碑原则。",
+          "attribution": "1609 年莱顿 Elzevier 书局匿名初版，系未刊手稿《捕获法评注》第 12 章的修订单行本",
+          "edition": "共 13 章；拉丁校本 R. Feenstra (Brill 2009)；英译 Richard Hakluyt / David Armitage 编 (Liberty Fund 2004) 与 Ralph Van Deman Magoffin (1916)；中译马忠法（上海人民出版社）",
+          "source": "https://www.gutenberg.org/ebooks/75962",
+          "catalog": "https://plato.stanford.edu/entries/grotius/",
+          "readingNote": {
+            "title": "全书导读：一纸服务荷兰东印度公司的辩护状，何以奠定全人类的“公海自由”法则？",
+            "summary": "《海洋自由论》以敏锐的罗马法物权分类击碎了伊比利亚教皇分界垄断，同时也折射出近代自由贸易法理与欧洲海洋帝国竞争的双面性。",
+            "location": "Mare Liberum, Chs. I–XIII（1609）",
+            "closeReading": "理解《海洋自由论》绝不能脱离其具体的历史案情与法理飞跃：1603 年荷兰东印度公司船长范·海姆斯凯尔克在新加坡海峡俘获载满丝绸瓷器的葡萄牙巨舰“圣卡塔琳娜号”，引发公司内部门诺派股东关于“商业捕获是否违背基督教良知”的强烈道德抗议。年仅 21 岁的格劳秀斯应邀撰成《捕获法评注》，并于 1609 年荷西停战谈判前夕抽出第 12 章刊行。全书步步为营：前 4 章拆穿葡萄牙凭发现、教皇赠与或征服占领东印度主权的法理虚妄，反而援引西班牙经院学者维多利亚肯定东印度土著王公的独立主权；第 5–7 章祭出全书核心——依据物理不可占有性将海洋归入“万民共有物”（res communis）；第 8–13 章推导出万民自由通商权及以武力捍卫通商自由的正当性。该书随即激起苏格兰法学家威尔伍德与英国学者约翰·塞尔登（《闭海论》Mare Clausum，1635）的激烈反击，塑造了此后四百年的国际海洋法格局。",
+            "sources": [
+              {
+                "label": "SEP · Hugo Grotius §1.2 Works",
+                "url": "https://plato.stanford.edu/entries/grotius/"
+              },
+              {
+                "label": "Project Gutenberg · The Freedom of the Seas",
+                "url": "https://www.gutenberg.org/ebooks/75962"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "grotius:work:mare-liberum:sec:ch1-4-sovereignty-title",
+              "kind": "chapter",
+              "name": "第 1–4 章·驳发现权、教皇赠与与东印度土著主权承认",
+              "title": "《海洋自由论》第 1–4 章·驳发现权、教皇赠与与东印度土著主权承认",
+              "location": "Mare Liberum, Chs. I–IV（1609）",
+              "text": "格劳秀斯开宗明义立下万民法首条准则：**任何民族皆有自由前往他国并与之通商的权利**（第 1 章）。随后他逐一拆解葡萄牙封锁东印度航道的全部法理依据：第一，驳“发现权”（第 2 章）——罗马法上的先占仅适用于无主之地（res nullius），而爪哇、锡兰与马鲁古群岛早已拥有本土国王、法律与公民秩序，不仅非无主之地，且早在欧洲人到来前便与阿拉伯及亚洲商旅互通有无，所谓“发现”既虚假亦不能剥夺合法所有者的主权；第二，驳“教皇赠与”（第 3 章）——援引阿奎那与萨拉曼卡学派维多利亚、巴斯克斯的权威论断指出，教皇仅掌管精神事务而无权分割世俗尘世疆土，更无权把不属于自己的非基督教领土赠予葡萄牙（指 1493 年教皇亚历山大六世敕令与《托尔德西里亚斯条约》）；第三，驳“战争征服权”（第 4 章）——葡萄牙既未遭受东印度居民侵犯，便无正当开战理由，连拒绝改信基督教也不构成发动征服战争的合法借口。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/colonialism/",
+              "readingNote": {
+                "title": "精读要点：新教法学家为何频频援引西班牙天主教经院学派来承认亚洲土著主权？",
+                "summary": "格劳秀斯巧妙借用萨拉曼卡学派（维多利亚、巴斯克斯）的文本“以子之矛攻子之盾”，将主权与财产权彻底从基督教信仰资格中剥离。",
+                "location": "Mare Liberum, Ch. I（万民通商准则）、Ch. II（东印度非无主地）、Ch. III（教皇无世俗处置权）",
+                "closeReading": "细读第 1–4 章能体味格劳秀斯极具策略眼光又富理论突破的论证：1）**宗教与法权的彻底脱钩**：第 2 章明确引述托马斯·阿奎那与弗朗西斯科·德·维多利亚指出，“不信教（infidelity）并不能剥夺任何人依据自然法与人类法享有的公法主权与私法财产权”——爪哇与摩鹿加的穆斯林与异教徒统治者拥有与其欧洲同行同等的统治正当性；2）**反讽的论战艺术**：作为新教荷兰共和国的法学家，格劳秀斯在面对天主教西班牙—葡萄牙共主帝国时，几乎通篇援引天主教经院大师与西班牙本土法学权威，令对手在自身神学传统内部无从辩驳；3）**历史限度**：必须同时保持清醒——承认东印度王公的主权在格劳秀斯此处意在证明他们有权自由与荷兰签约通商，而当荷属东印度公司日后凭借排他性条约反过来强迫摩鹿加群岛交出香料垄断权时，这套“契约主权”逻辑又会被倒转服务于荷兰自身的新型殖民霸权。",
+                "sources": [
+                  {
+                    "label": "SEP · Colonialism",
+                    "url": "https://plato.stanford.edu/entries/colonialism/"
+                  },
+                  {
+                    "label": "Project Gutenberg · The Freedom of the Seas",
+                    "url": "https://www.gutenberg.org/ebooks/75962"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "grotius:work:mare-liberum:sec:ch5-7-res-communis",
+              "kind": "chapter",
+              "name": "第 5–7 章·公海共有物（Res Communis）与不可占有性论证",
+              "title": "《海洋自由论》第 5–7 章·公海共有物（Res Communis）与不可占有性论证",
+              "location": "Mare Liberum, Chs. V–VII（1609）",
+              "text": "第 5 章是全书最具哲学分量的核心篇章：格劳秀斯从财产的物理与法理生成条件出发，追问究竟何物能够从原初共有转化为排他私有（dominium）。他指出，凡能成为私有之物必须具备两项条件：其一，使用必然导致消耗或排斥他人同时使用（如食物、衣物与需耕作围栏的土地）；其二，该物在物理上能够被**实际占有（occupatio）**、固定边界并加以排他看管。依此双标准检验海洋，结论立判：广阔公海如空气与阳光一样流动不居、无边无际，船舶驶过不留痕迹、捕鱼航行亦不损及他人同等使用，既无法筑墙圈占，亦无排他消费之必要，因而天然且永恒地属于全人类的**共有物（res communis）**。第 6–7 章顺势驳倒葡萄牙以教皇特许或“长期时效取得（prescriptio）”独占航道的说法：时效制度仅适用于同一市民法管辖下的私产，绝不能用来在万民法领域窃取人类永恒共有之海洋。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/75962",
+              "readingNote": {
+                "title": "精读要点：从“流动不可圈占”到塞尔登《闭海论》的世纪交锋",
+                "summary": "格劳秀斯将财产权建立在“消耗性”与“物理边界占有”之上，但这一论证立刻引来主张海军实力即可控制近海的英国学者塞尔登针锋相对的反驳。",
+                "location": "Mare Liberum, Ch. V（财产起源与海洋共有性）与 Ch. VII（驳时效取得）",
+                "closeReading": "精读第 5–7 章须注意两条关键脉络：1）**对近代自然法物权论的铺路**：第 5 章关于“原初万物共有→因消耗与耕作逐步确立私有占有”的简要叙事，正是日后《战争与和平法》卷二第 2 章乃至洛克财产理论的直接雏形；格劳秀斯亦细心区分了可被岸边围垦管辖的狭小海湾、港口（后世“领海”概念萌芽）与广阔无垠的远洋公海；2）**《自由海论》vs《闭海论》**：英国正值斯图亚特王朝企图向在北海捕鲱鱼的荷兰渔船征税，遂由博学的约翰·塞尔登撰成《闭海论》（Mare Clausum，1618 年起草，1635 年奉查理一世之命刊行）反驳格劳秀斯：塞尔登指出海洋并非取之不尽（如珍珠与渔业资源可被枯竭），且依靠经纬度定位与强大舰队巡弋完全可以划定海上疆界实行排他管辖。这场自由海洋与海洋主权之争，最终促成了现代《联合国海洋法公约》在领海、专属经济区与公海之间的分层妥协。",
+                "sources": [
+                  {
+                    "label": "SEP · Hugo Grotius §1.2 Works",
+                    "url": "https://plato.stanford.edu/entries/grotius/"
+                  },
+                  {
+                    "label": "IEP · Hugo Grotius",
+                    "url": "https://iep.utm.edu/grotius/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "grotius:work:mare-liberum:sec:ch8-13-free-trade",
+              "kind": "chapter",
+              "name": "第 8–13 章·万民通商自由与武力护航的商业帝国张力",
+              "title": "《海洋自由论》第 8–13 章·万民通商自由与武力护航的商业帝国张力",
+              "location": "Mare Liberum, Chs. VIII–XIII（1609）",
+              "text": "确立公海共有后，第 8–12 章进一步将论证推进至**商业与贸易自由（ius commercii）**。格劳秀斯援引自然目的论指出，造物主刻意让不同气候与地域出产各异的物产与技艺，正是为了促使四海民族借互通有无缔结友好纽带；因此，自由交换既源于万民法也植根于自然法，任何国家强行垄断跨洋贸易、阻止第三方与自愿交易的东印度居民往来，都是对全人类共同自由的公然剥夺（第 8、12 章）。第 13 章由此得出颇具火药味的实践结语：既然荷兰人依法享有前往东印度航行与通商的绝对自然权利，那么当葡萄牙以炮舰强加阻挠时，荷兰无论处于和平、休战还是战争状态，皆有权诉诸**正当武力**自卫护商并追索战利赔偿——由此在法理上为荷属东印度公司在亚洲水域的武装贸易与海上捕获完成了全面辩护。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/grotius/",
+              "readingNote": {
+                "title": "精读要点：自由通商权的双面脸孔——反伊比利亚垄断与新型特许公司武装贸易",
+                "summary": "格劳秀斯把“阻挠自由通商”提升为可诉诸武力的自然法侵害，既打破了旧帝国封锁，也赋予跨国商业公司以准主权战争能力。",
+                "location": "Mare Liberum, Ch. VIII（万民通商权）、Ch. XII（反商业垄断）与 Ch. XIII（武力捍卫通商）",
+                "closeReading": "重读第 8–13 章能看到现代国际政治经济秩序诞生之初最耐人寻味的悖论：1）**从地理差异推导互利贸易伦理**：格劳秀斯借塞涅卡与利巴尼乌斯“自然让各地物产互补以促成人类友爱”的古典修辞，为现代全球自由贸易奠定了道德叙事（后来孟德斯鸠“温和商业”论与康德“世界公民普遍友善权”均与这一脉络相呼应）；2）**特许公司的准国家暴力权**：在格劳秀斯背后站立的并非无武装散商，而是获荷兰三级会议授予宣战、筑堡与缔约特权的荷属东印度公司（VOC）。他在第 13 章论证私人或商业团体在缺乏法庭的公海遭遇妨害时可直接行使其自然自卫与强制权，这使他实际上在国际法中打开了“武装贸易公司发动正当私战”的先例；而讽刺的是，当 1613–1615 年英荷殖民会议中英国代表反过来援引《海洋自由论》要求进入荷兰已独占的马鲁古香料群岛时，作为荷兰谈判代表的格劳秀斯本人不得不转而辩称，荷兰凭与土著王公签订的“自愿排他供货契约”享有合法优先权。",
+                "sources": [
+                  {
+                    "label": "SEP · Hugo Grotius §§1.1–1.2",
+                    "url": "https://plato.stanford.edu/entries/grotius/"
+                  },
+                  {
+                    "label": "SEP · Colonialism",
+                    "url": "https://plato.stanford.edu/entries/colonialism/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "grotius:work:de-jure-praedae",
+          "title": "捕获法评注",
+          "aliases": [
+            "De Jure Praedae Commentarius",
+            "论捕获法"
+          ],
+          "year": "1604–1606 / 1868",
           "maturity": "guided",
-          "description": "近代自然法与国际法开山巨著，在“导论”中驳斥道德怀疑论，系统论证普遍自然权利、私有财产起源、正义战争与国际条约约束力。",
+          "description": "格劳秀斯青年时期应荷属东印度公司委托撰写的法哲学长篇论著，旨在论证荷兰捕获葡萄牙商船“圣卡塔琳娜号”的合法性；其中第 12 章于 1609 年抽印为《海洋自由论》，其余 15 章手稿尘封两百余年，迟至 1864 年始在荷兰拍卖会重现、1868 年首次刊布全本，集中呈现了其早期以自我保存与个体自然惩罚权为核心的理论雏形。",
+          "attribution": "1604–1606 年成稿，生前未刊全本；1864 年发现遗稿，1868 年由 H. G. Hamaker 首刊于海牙",
+          "edition": "共 15 章（含“导论”九条规则与十三条法则）；英译 Gwladys L. Williams / Martine Julia van Ittersum 编 (Liberty Fund 2006)",
+          "catalog": "https://plato.stanford.edu/entries/grotius/",
+          "readingNote": null,
+          "sections": []
+        },
+        {
+          "id": "grotius:work:de-veritate",
+          "title": "论基督教之真谛",
+          "aliases": [
+            "De Veritate Religionis Christianae",
+            "基督教真理之证"
+          ],
+          "year": "1627",
+          "maturity": "guided",
+          "description": "格劳秀斯系狱卢弗斯坦城堡期间构思、流亡巴黎后以拉丁散文定稿的跨教派护教名著。面向远航海外的荷兰水手与饱受教派战火撕裂的欧洲读者，刻意淡化加尔文派、路德派与天主教之间的教义纷争，转以历史证据与自然理性论证基督教的道德简明性与普遍和平精神，17–18 世纪在欧洲译本与印次远超《战争与和平法》。",
+          "attribution": "初为 1622 年荷兰语长诗《基督教真理之证》（Bewijs van den waren godsdienst），1627 年改写为拉丁散文六卷定本",
+          "edition": "共六卷；1627 年莱顿拉丁初版；18 世纪法译本与 John Clarke 英译本广为流传",
+          "source": "https://www.gutenberg.org/ebooks/15739",
+          "catalog": "https://plato.stanford.edu/entries/grotius/",
           "readingNote": null,
           "sections": []
         }
@@ -20617,50 +25159,331 @@ window.philosophyAtlasData = {
       "shortName": "迈蒙尼德",
       "latin": "Moses Maimonides",
       "aliases": [
-        "摩西·迈蒙尼德"
+        "摩西·迈蒙尼德",
+        "拉姆巴姆（Rambam）",
+        "摩西·本·迈蒙"
       ],
       "born": 1138,
       "died": 1204,
       "dates": "1138–1204",
       "era": "medieval",
       "domain": "religion",
-      "maturity": "catalog",
-      "summary": "中世纪犹太哲学的最高权威。迈蒙尼德在《迷途指津》中致力于为精通亚里士多德哲学却困惑于圣经拟人化表述的读者化解张力，系统阐发“否定神学”，深刻影响了托马斯·阿奎那与斯宾诺莎。",
+      "maturity": "deep",
+      "summary": "中世纪犹太哲学与犹太律法学的最高权威。生于科尔多瓦而流寓埃及，兼具拉比法学家、宫廷御医与亚里士多德主义哲人三重身份；他在用犹太阿拉伯语写就的《迷途指津》中直面宗教信仰与理性科学之间的深层张力，系统建构彻底的“否定神学”，在世界创生与永恒之争中精妙界定人类理性的证明边界，并以理智流溢论重释先知、天意、恶与律法目的，深刻塑造了托马斯·阿奎那、斯宾诺莎与近代宗教哲学。",
+      "scopeNote": "迈蒙尼德 1138 年生于西班牙科尔多瓦（与阿威罗伊同城且仅小十二岁），1148 年因穆瓦希德王朝宗教迫害随家族流亡北非摩洛哥非斯，后经巴勒斯坦定居埃及福斯塔特（开罗），任阿尤布王朝萨拉丁宫廷御医及埃及犹太社群领袖（Nagid）。其一生著作横跨犹太教法与哲学两界：早年以犹太阿拉伯语撰成《密西拿注疏》（约 1168，其《先贤篇》导论即著名的伦理心理学名篇《八章论》）；中年以典雅拉比希伯来语编成十四卷巨制《托拉重述》（Mishneh Torah，1170–1180），首卷《知识之书》已将一神论与亚里士多德宇宙论铸入教法根基；晚年则以犹太阿拉伯语写成哲学巅峰《迷途指津》（Dalālat al-ḥāʾirīn，约 1190），旋即由撒母耳·伊本·提本译成希伯来文《Moreh Nevukhim》（1204）并经拉丁译本《Dux neutrorum》震撼拉丁经院学界。",
       "source": "https://plato.stanford.edu/entries/maimonides/",
+      "additionalSources": [
+        {
+          "label": "SEP · The Influence of Islamic Thought on Maimonides",
+          "url": "https://plato.stanford.edu/entries/maimonides-islamic/"
+        },
+        {
+          "label": "SEP · Divine Simplicity",
+          "url": "https://plato.stanford.edu/entries/divine-simplicity/"
+        },
+        {
+          "label": "SEP · Creation and Conservation",
+          "url": "https://plato.stanford.edu/entries/creation-conservation/"
+        },
+        {
+          "label": "IEP · Maimonides",
+          "url": "https://iep.utm.edu/maimonid/"
+        }
+      ],
+      "corpus": {
+        "note": "哲学主著《迷途指津》原文为希伯来字母拼写的犹太阿拉伯语（Dalālat al-ḥāʾirīn），标准校本为 Salomon Munk / Issachar Joel（Jerusalem 1931）；中世纪通行撒母耳·伊本·提本（Samuel ibn Tibbon）希伯来译本与拉丁译本 Dux neutrorum。现代英语学术界以 Shlomo Pines 精校直译本（University of Chicago Press 1963，附列奥·施特劳斯长篇导论）为唯一标准引用本，另通行 M. Friedländer 经典公版英译（1904）；中文有傅有德、李晋等译本与研究著作。法典《托拉重述》与伦理名篇《八章论》共同构成理解其哲学—教法体系的必读辅翼。",
+        "references": [
+          {
+            "label": "SEP · Maimonides 主条目",
+            "url": "https://plato.stanford.edu/entries/maimonides/"
+          },
+          {
+            "label": "SEP · The Influence of Islamic Thought on Maimonides",
+            "url": "https://plato.stanford.edu/entries/maimonides-islamic/"
+          },
+          {
+            "label": "Project Gutenberg · The Guide for the Perplexed（Friedländer 英译全文）",
+            "url": "https://www.gutenberg.org/ebooks/73584"
+          },
+          {
+            "label": "IEP · Maimonides 条目",
+            "url": "https://iep.utm.edu/maimonid/"
+          }
+        ]
+      },
       "keywords": [
         "迷途指津",
         "否定神学",
-        "理性与启示"
+        "创世与证明之限",
+        "先知理智—想象",
+        "理智天意与恶",
+        "律法理性目的"
+      ],
+      "featuredWorkTitles": [
+        "迷途指津",
+        "托拉重述",
+        "八章论"
       ],
       "themes": [
         {
           "id": "maimonides:theme:negative-theology",
-          "title": "否定神学与神圣超越性",
-          "guide": "任何肯定性谓词（如智慧、能力）用于上帝都隐含受造物的局限与复多；人越是通过“否定上帝不是什么”排除缺陷，就越接近对神圣单一性的真知。",
+          "title": "否定神学、神圣单一性与圣经释义",
+          "guide": "为化解精通哲学却困惑于圣经“神之手、神之怒”等拟人措辞的读者之迷惘，迈蒙尼德逐一辨析圣经多义词并确立严格的否定神学：上帝乃绝对单一的必然存在者，任何肯定性本质属性都会引入复多与受造局限；人只能通过“行动属性”认识神在自然中的作为，或通过不断“否定上帝不是什么”逼近真知，最高赞美归于沉默。",
+          "workIds": [
+            "maimonides:work:guide",
+            "maimonides:work:mishneh-torah"
+          ]
+        },
+        {
+          "id": "maimonides:theme:creation-prophecy",
+          "title": "创世论证明之限与先知理性",
+          "guide": "针对亚里士多德“世界永恒论”与《创世记》“无中生有”的正面撞击，迈蒙尼德敏锐划出人类理性的证明边界：亚里士多德对月下世界物理规律极为可靠，却未能严格演绎证明天体与宇宙永恒，由此为神圣自由意志创世与奇迹保留了理性空间；同时他承接法拉比传统，把先知阐释为理智与想象力俱臻完满者接收主动理智流溢的结果，而唯独摩西超越想象、纯以理智直契神谕。",
           "workIds": [
             "maimonides:work:guide"
           ]
         },
         {
-          "id": "maimonides:theme:creation-prophecy",
-          "title": "创世论限度与先知理性",
-          "guide": "指出亚里士多德的“世界永恒论”并未得到严格演绎证明，从而为启示创世论留出理性空间，并将先知理解为理智与想象力俱臻完善的立法者。",
+          "id": "maimonides:theme:providence-evil",
+          "title": "恶的根源、理智天意与约伯难题",
+          "guide": "回应“全善上帝何以容忍恶与义人受苦”的千古神义论难题，迈蒙尼德承接新柏拉图—亚里士多德思路，论证恶并非上帝创造的独立实体而是质料匮乏与人类无知恶行所致的缺失；进而在天意论中突破机械宿命与大众泛佑观，提出个体神圣护佑与人的理智现实化程度成正比，借《约伯记》揭示超越狭隘人类中心主义的宇宙视野。",
           "workIds": [
-            "maimonides:work:guide"
+            "maimonides:work:guide",
+            "maimonides:work:eight-chapters"
+          ]
+        },
+        {
+          "id": "maimonides:theme:law-perfection",
+          "title": "律法理性目的、德性中道与终极完善",
+          "guide": "拒绝把犹太教律法视作毫无理由的任意神圣命令，迈蒙尼德论证《托拉》全部诫命皆具双重理性目的——保障身体安宁与社会正义（外在福祉），并以此为阶梯培育灵魂的真理认知（内在福祉）；在《迷途指津》终章更将人类完善分为财富、体质、道德与理智四级，指向以认识上帝为根基而在人间效法神圣慈爱、公义与正直的实践归宿。",
+          "workIds": [
+            "maimonides:work:guide",
+            "maimonides:work:mishneh-torah",
+            "maimonides:work:eight-chapters"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "maimonides:theme:negative-theology",
+          "to": "maimonides:theme:creation-prophecy",
+          "label": "理性划界",
+          "note": "否定神学确立了人类语言与概念无法直指神圣本质；卷二将同一认识论谦逊推进至宇宙论，指出人类理智同样无法对“世界创生或永恒”给出绝对演绎证明。"
+        },
+        {
+          "from": "maimonides:theme:creation-prophecy",
+          "to": "maimonides:theme:providence-evil",
+          "label": "意志护佑",
+          "note": "只有当世界出于神圣意志而非机械永恒必然性被创造时，神圣天意与有目的的宇宙秩序才获得存立依据，继而引出对恶的本质与理智护佑等级的深入追问。"
+        },
+        {
+          "from": "maimonides:theme:providence-evil",
+          "to": "maimonides:theme:law-perfection",
+          "label": "实践归宿",
+          "note": "既然大多数苦难源于人类无知与放纵，且天意系于理智联结，神圣律法便通过涵养德性、清除偶像崇拜与引导哲学沉思，把人带往最高理智完善与效法神圣行动之路。"
+        },
+        {
+          "from": "maimonides:theme:negative-theology",
+          "to": "maimonides:theme:law-perfection",
+          "label": "行动效法",
+          "note": "既然人无法肯定地把握上帝的“本质属性”，却可以认识上帝治理万物的“行动属性”（慈爱、公义、正直），《迷途指津》末章遂将否定神学的终点转化为伦理政治上的效法神性（imitatio Dei）。"
+        }
+      ],
       "works": [
         {
           "id": "maimonides:work:guide",
           "title": "迷途指津",
-          "aliases": [],
+          "aliases": [
+            "Dalālat al-ḥāʾirīn",
+            "Moreh Nevukhim",
+            "困惑者指南"
+          ],
           "year": "约1190",
+          "maturity": "deep",
+          "description": "中世纪犹太哲学的巅峰巨著，以致弟子约瑟夫·本·犹大的书信体写成。全书分三卷共 177 章，专为既笃信《托拉》又受过严格逻辑与自然科学训练、因圣经字面与哲学理性冲突而陷入“迷途”的读者解惑；内容贯穿圣经隐喻释义、否定神学、创世与永恒之争、先知机制、恶与天意、律法理性目的及人类最高完善。",
+          "attribution": "约 1190 年以犹太阿拉伯语完稿于开罗，1204 年经撒母耳·伊本·提本译为希伯来文；作者在导言声明刻意采用“打散章节标题”的隐微写作法以防未受训练者误读",
+          "edition": "三卷共 177 章（卷一 76 章、卷二 48 章、卷三 54 章，含卷首导言与卷二 25 条前提）；阿拉伯原文校本 Munk–Joel（1931）；权威英译 Shlomo Pines（Chicago UP 1963）及公版译本 M. Friedländer（1904）",
+          "source": "https://www.gutenberg.org/ebooks/73584",
+          "catalog": "https://plato.stanford.edu/entries/maimonides/",
+          "readingNote": {
+            "title": "全书导读：为谁指津？《迷途指津》的双重读者、隐微章法与三卷宏图",
+            "summary": "迈蒙尼德在导言开门见山：本书既不写给只满足于字面信仰的民众，也不写给拒绝宗教的哲学家，而是写给夹在《托拉》与亚里士多德科学之间痛苦撕裂的“困惑者”。",
+            "location": "Guide of the Perplexed, Epistle Dedicatory, Introduction & Parts I–III（Pines: 3–638）",
+            "closeReading": "精读《迷途指津》必须先领会导言定下的“写作契约”：由于犹太传统禁止公开宣讲《创世记》“创世之工”（自然学）与《以西结书》“战车之工”（形而上学），迈蒙尼德坦承书中存在刻意安排的**七类矛盾**（尤其第五、七类），将深层哲理拆散埋入不同章节的“章首提示”之中，留待敏锐读者自行贯通（这一线索后来成为列奥·施特劳斯“隐微写作”诠释学的经典范本）。全书三卷层层递进：卷一破除圣经拟人化迷障，建立严格否定神学并清算凯拉姆神学偶因论；卷二直面亚里士多德宇宙论，辨明世界创生与先知机制；卷三转入《以西结书》异象、恶与天意、律法理性目的（taʿamei ha-mitzvot），最终以“王宫寓言”与四重人类完善合拢理论沉思与实践慈爱。",
+            "sources": [
+              {
+                "label": "SEP · Maimonides §§1–2",
+                "url": "https://plato.stanford.edu/entries/maimonides/"
+              },
+              {
+                "label": "Project Gutenberg · The Guide for the Perplexed",
+                "url": "https://www.gutenberg.org/ebooks/73584"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "maimonides:work:guide:sec:part1-negative-theology",
+              "kind": "chapter",
+              "name": "卷一第 1–76 章（核心第 50–60 章）·圣经隐喻解经与彻底否定神学",
+              "title": "《迷途指津》卷一第 1–76 章（核心第 50–60 章）·圣经隐喻解经与彻底否定神学",
+              "location": "Part I, Chs. 1–49（多义词辨析）& Chs. 50–60（属性与否定神学，Pines: 21–147）",
+              "text": "卷一前半（1–49 章）堪称一部精密的圣经语词词典：迈蒙尼德逐一剖析《希伯来圣经》中“形象”（tzelem）、“端坐”、“下降”、“眼目”等易生肉体联想的词项，证明它们皆属**同音多义词或比喻词**——所谓人按上帝的“形象”受造（I.1），指的绝非身形外貌，而是人类分享理智认识能力。清除粗糙拟人论后，卷一第 50–60 章进一步把刀锋指向更精致的哲学属性论：既然上帝是阿维森纳意义上绝对单一、本质即存在的必然存在者，就不可能承载任何附加于本质之上的**肯定性本质属性**，因为“上帝是智慧的、全能的”若按字面理解便暗示神性内部存在主体与属性的复合。他将神性谓词严格限定为两类：一类是借自然界结果反推的**行动属性**（如称神“仁慈”不过是说自然秩序如仁慈者所为，绝非指神有情绪变动）；另一类则是**否定属性**（I.58）——说上帝“活着、智慧、全能”，实则只是逐层排除“非死物、非无知、非无力”等一切受造缺陷。由此，人类越能从上帝身上剥离不配称的观念，就越接近真理，而对神圣本质的最高赞美只能归于《诗篇》65:2 的**沉默**（I.59）。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/73584",
+              "readingNote": {
+                "title": "精读要点：迈蒙尼德“纯同名异义”与阿奎那“类比言说”的世纪分岔",
+                "summary": "第 56–60 章把否定神学推至极限——宣布“存在”“智慧”用于上帝与用于受造物之间没有任何共同意义，只剩纯粹同名异义（equivocation）。",
+                "location": "Guide I.51–60（属性五分法 I.52；行动属性 I.54；纯同名异义 I.56；否定属性与船只比喻 I.58–60）",
+                "closeReading": "精读卷一第 56–60 章须抓牢两处核心枢纽：1）**I.60 的“船只比喻”**：一个人若不断排除了“船不是矿物、不是植物、不是动物、不是球体……”，虽未亲眼见过船的肯定定义，却已比误把船当成马的人远远更接近真理；迈蒙尼德据此回应“纯否定岂非让人一无所知”的质疑，说明每一重科学否定都在实质性地净化人类对上帝的认知；2）**引发阿奎那与斯宾诺莎的双向回应**：托马斯·阿奎那在《神学大全》I, q.13, a.2 & a.5 直接点名反驳“拉比摩西”，指出纯否定与纯同名异义会让一切关于上帝的肯定论证陷于语词 equivocation 谬误，遂以**类比言说**（analogia）修正之；而卷一前 49 章“凡违背理性者皆作寓言改写”的释经路线，则在数百年后遭到斯宾诺莎《神学政治论》第 7 章的猛烈抨击。",
+                "sources": [
+                  {
+                    "label": "SEP · Maimonides §3",
+                    "url": "https://plato.stanford.edu/entries/maimonides/"
+                  },
+                  {
+                    "label": "SEP · Divine Simplicity",
+                    "url": "https://plato.stanford.edu/entries/divine-simplicity/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "maimonides:work:guide:sec:part2-creation",
+              "kind": "chapter",
+              "name": "卷二第 13–25 章·创世三说、世界永恒证明之限与奇迹空间",
+              "title": "《迷途指津》卷二第 13–25 章·创世三说、世界永恒证明之限与奇迹空间",
+              "location": "Part II, Chs. 13–25（Pines: 281–330）",
+              "text": "在卷二开篇以 25 条亚里士多德物理学前提严密证明上帝存在、唯一与非肉体性之后，迈蒙尼德在第 13–25 章直面哲学与启示最尖锐的正面撞击——宇宙起源问题。他在 II.13 清晰列出三种立场：**摩西律法派**主张上帝凭自由意志从绝对虚无中创世（含时间本身）；**柏拉图派**（《蒂迈欧篇》）主张造物主依永恒原始质料塑造宇宙；**亚里士多德派**则坚持宇宙永恒无始、依不变自然必然性运转。迈蒙尼德在 II.25 作出震古烁今的声明：之所以拒绝把《创世记》强行寓意化来迁就永恒论，**并非因为经文字面无法改写**（毕竟卷一已把无数拟人经文成功寓意化），而是出于两条决定性理由——第一，**亚里士多德本人也并未严格演绎证明世界永恒**，他的论证至多只具盖然性（正如同在孤岛长大的少年无法靠现存成年人生理规律推翻胎儿曾处于母腹的事实，II.17）；第二，承认永恒机械必然性将彻底封死**奇迹与神圣自由立法**的可能，等于从根基上摧毁整部《托拉》。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/73584",
+              "readingNote": {
+                "title": "精读要点：“理性诚实”与天文学危机——为何迈蒙尼德说永恒论既未被证明，也未能被严格驳倒？",
+                "summary": "迈蒙尼德借当时托勒密本轮天文学与亚里士多德同心球物理学的深刻裂痕，敏锐指出人类对月上天界的认识存在结构性边界。",
+                "location": "Guide II.13–25（孤岛少年比喻 II.17；特殊化论证 II.19；天文学“真正困惑” II.24；拒斥寓意改写创世 II.25）",
+                "closeReading": "细读卷二第 13–25 章是把握迈蒙尼德“批判理性主义”精髓的关键：1）**II.24 的“真正的困惑”与谦逊科学观**：迈蒙尼德坦言，亚里士多德关于月下世界（地上物理学）的一切论断都已得到严密确证，但一旦仰望月上天界，亚氏同心球体系便与托勒密本轮偏心圆观测数据尖锐冲突；既然连行星轨道机制都未能确证，天界为何按此速度与方向旋转的“特殊化”（particularization，II.19）反倒更强烈指向一位具目的意愿的自由创世者；2）**托马斯·阿奎那的直接采纳**：阿奎那在《神学大全》I, q.46, a.2 几乎原封不动继承了迈蒙尼德的中间立场——既批评哲学家妄称证明了世界永恒，也批评神学家妄称靠理性证明了世界有始，断定“世界在时间中受造”唯凭信仰接受；3）现代学界（如列奥·施特劳斯等）亦常争论迈蒙尼德在隐微层面是否暗中倾向柏拉图说甚至亚氏永恒说，但文本表层的核心哲学贡献无可争议：划清“确证科学”与“越界独断”的边界。",
+                "sources": [
+                  {
+                    "label": "SEP · Maimonides §4",
+                    "url": "https://plato.stanford.edu/entries/maimonides/"
+                  },
+                  {
+                    "label": "SEP · Creation and Conservation",
+                    "url": "https://plato.stanford.edu/entries/creation-conservation/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "maimonides:work:guide:sec:part2-prophecy",
+              "kind": "chapter",
+              "name": "卷二第 32–48 章·先知本质、理智—想象双重流溢与摩西例外",
+              "title": "《迷途指津》卷二第 32–48 章·先知本质、理智—想象双重流溢与摩西例外",
+              "location": "Part II, Chs. 32–48（尤其 II.32, 35–38, 45；Pines: 360–412）",
+              "text": "迈蒙尼德在 II.32 首先区分了关于先知的三种观念：普通民众以为上帝可随心所欲挑中任何无知者（只要品行端正）令其说预言；哲学家则视先知为人类自然禀赋的极致完善——只要某人在道德、理智与想象三方面俱达巅峰，便**必然**成为先知；迈蒙尼德宣称《托拉》的立场与哲学家高度重合，仅保留一项神圣主权保留条款：即便某人具备全部自然条件，上帝仍可通过奇迹**阻止**其发预言（却绝不随意赋予无知愚人以先知之能）。接着在 II.36–37 中，他承接法拉比与阿维森纳的心理学给出著名定义：常规先知乃是神圣流溢经由**主动理智**先涌入**理性能力**、再溢及**想象能力**的产物——单靠理智流溢造就哲学家，单靠想象流溢造就政治家、立法者与占卜者，唯有**理智与想象双重充盈**才成就以象征异象与梦境转译形而上真理的先知。而在 II.35 他则将**摩西**悬置于一切先知之上：唯有摩西不借梦境、不经想象力滤镜，在清醒状态下纯以理智“口对口”直承神圣律法。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/73584",
+              "readingNote": {
+                "title": "精读要点：从法拉比“先知—哲王”到斯宾诺莎《神学政治论》的反转",
+                "summary": "迈蒙尼德把先知彻底“去神棍化”，将其奠基于严格的道德修养、哲学理智训练与卓越想象沟通力的自然阶梯之上。",
+                "location": "Guide II.32–48（先知三说 II.32；摩西四重独特性 II.35；双流溢机制 II.36–37；先知十一等级 II.45）",
+                "closeReading": "精读卷二先知论须辨明两项极富张力的思想史连接：1）**对法拉比与阿维森纳的深层吸收**：迈蒙尼德在致撒母耳·伊本·提本的信中盛赞法拉比著作“尽是精纯细面”，此处“理智 + 想象”双通道与将先知界定为向大众传达抽象真理的政治—道德立法者，正直接承袭法拉比《美德之城》的政治哲学构架；2）**斯宾诺莎的针锋颠覆**：数百年后，斯宾诺莎在《神学政治论》第 1–2 章正面拆解迈蒙尼德的先知学说——斯宾诺莎同意先知依赖高度发达的**想象力**，却毫不留情地砍掉了迈蒙尼德硬塞给先知的**哲学理智完善**，断言圣经先知（连同摩西在内）只是拥有炽烈虔诚与鲜活想象的道德劝善者，对自然哲学和几何真理往往一无所知，从而彻底割断了哲学与神学的联姻。",
+                "sources": [
+                  {
+                    "label": "SEP · Maimonides §5",
+                    "url": "https://plato.stanford.edu/entries/maimonides/"
+                  },
+                  {
+                    "label": "SEP · The Influence of Islamic Thought on Maimonides",
+                    "url": "https://plato.stanford.edu/entries/maimonides-islamic/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "maimonides:work:guide:sec:part3-providence-law",
+              "kind": "chapter",
+              "name": "卷三第 10–26、51–54 章·三重恶、理智天意、律法目的与终极完善",
+              "title": "《迷途指津》卷三第 10–26、51–54 章·三重恶、理智天意、律法目的与终极完善",
+              "location": "Part III, Chs. 10–24（恶、天意与约伯）、Chs. 25–49（律法理性目的）& Chs. 51–54（王宫寓言与终极完善，Pines: 438–638）",
+              "text": "卷三集中回应人类存在最切肤的三大实践与神义论难题。首先（III.10–12），迈蒙尼德论证恶并非上帝所造的实在物而是**善的匮乏**（privation），将人间苦难归为三类：源自身体生灭必然性的自然之恶（仅占极少）、人与人因权力私欲互相倾轧的暴力之恶、以及个人放纵情欲自招的祸患（后二者占压倒多数，皆属人祸而非天咎）。其次（III.17–23），他审视伊壁鸠鲁（纯偶然）、亚里士多德（只护物种不护个体）、艾什尔里派（片叶飘落皆由神意）与穆尔太齐赖派四种天意论后，提出独创的**理智天意论**：在月下世界，唯有具备理智的人类享有**个体天意**，且受护佑的深浅严格取决于其理智现实化并与神圣流溢保持联结的程度（III.51 更以著名的“**王宫寓言**”分疏人群接近君王的诸等级）。再次（III.25–49），他坚决反驳律法毫无缘由的任意意志论，系统阐明全部《托拉》诫命皆具清晰的**理性目的**——既安顿社会公义与身心健康，又通过历史化引导（如礼仪祭祀对古人习惯的渐进脱敏，III.32）根除偶像崇拜、树立真观念。终章（III.54）则把人类完善分为财富、体质、道德与**理智完善**四阶，但令人惊叹的是，最高理智认知并未停留在孤绝沉思，而是援引《耶利米书》9:22–23，要求真正认识上帝行动的智者在世间践行**慈爱、公义与正直**。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/73584",
+              "readingNote": {
+                "title": "精读要点：从“王宫寓言”到终章反转——沉思生活与实践慈爱的惊人合拢",
+                "summary": "全书最后四章构成迈蒙尼德哲学的桂冠：他既大胆提出最具智识精英色彩的“理智天意”，又在最后一页以伦理政治实践为哲学沉思加冕。",
+                "location": "Guide III.12（三重恶）、III.17–18（理智天意）、III.22–23（约伯记释义）、III.27–32（律法双重目的与历史调适）、III.51 & 54（王宫寓言与四重完善）",
+                "closeReading": "精读卷三可体会迈蒙尼德体系最耐人寻味的思想张力：1）**对《约伯记》的革命性解经（III.22–23）**：迈蒙尼德指出约伯开头虽“完全正直”却独缺“智慧”——当约伯误把财富、子孙与健康当成最高善时，便无法忍受义人遭殃；直到在旋风中领悟神圣天意与人类狭隘预期绝非同名，转而把握真正的理智认知，外在祸福才再也动摇不了其灵魂；2）**对律法史的惊人历史感（III.32）**：解释为何上帝不一步废除动物献祭而保留圣殿祭礼，他提出“神圣狡计”（gracious ruse）——人类本性无法骤然抛弃世代习惯，神遂借旧形式逐步转移崇拜对象至独一真神，这种历史演化眼光对后来维柯与启蒙宗教史观极具启发；3）**III.54 的终极综合**：既然第一卷已断定上帝的本质不可肯定言说、唯有行动属性可知，那么最高理智完善的自然结果就不是逃世独修，而是在人间社会效法上帝治理宇宙的慈爱、公义与正直。",
+                "sources": [
+                  {
+                    "label": "SEP · Maimonides §§6–8",
+                    "url": "https://plato.stanford.edu/entries/maimonides/"
+                  },
+                  {
+                    "label": "IEP · Maimonides",
+                    "url": "https://iep.utm.edu/maimonid/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "maimonides:work:mishneh-torah",
+          "title": "托拉重述",
+          "aliases": [
+            "Mishneh Torah",
+            "密西拿·托拉",
+            "强壮之手"
+          ],
+          "year": "1170–1180",
           "maturity": "guided",
-          "description": "以阿拉伯文写成的中世纪犹太哲学巅峰之作，系统探讨圣经隐喻释义、否定神学、创世与永恒、天命与恶以及人类理智完善。",
-          "source": "https://www.sefaria.org/Guide_for_the_Perplexed%2C_Part_1.58?lang=bi",
-          "readingNote": null,
+          "description": "十四卷本犹太教法典总集，以明晰典雅的拉比希伯来文写就。其开篇第一卷《知识之书》（Sefer ha-Madda）开创性地把“认识上帝存在与绝对非肉体性”、亚里士多德天球宇宙论与《伦理学》德性中道直接确立为犹太律法的首要宗教义务。",
+          "attribution": "1170–1180 年用拉比希伯来文写就于埃及，全书十四卷（又称 Yad ha-Chazakah《强壮之手》）",
+          "edition": "标准十四卷希伯来文本；《知识之书》英译 Moses Hyamson / Raymond L. Weiss & Charles E. Butterworth（Ethical Writings of Maimonides）",
+          "catalog": "https://plato.stanford.edu/entries/maimonides/",
+          "readingNote": {
+            "title": "导读提示：把哲学认识论写进宗教法典第一条的划时代创举",
+            "summary": "在《托拉重述·知识之书》中，迈蒙尼德直接将物理学与形而上学纳入“认识并爱上帝”的教法诫命，打通了大众律法生活与精英哲学沉思之间的隔墙。",
+            "location": "Mishneh Torah, Book I: Sefer ha-Madda（《托拉根基法》Chs. 1–4；《品格法》Chs. 1–7）",
+            "closeReading": "不同于许多教法学家只关注仪式与民事裁决，迈蒙尼德在全书第一卷《托拉根基法》开篇第一句便宣称：“根基中的根基、智慧的支柱，乃是**知道**有一第一存在者使一切存在物存在。”他紧接着在《品格法》中吸收亚里士多德“中道”伦理（仅在骄傲与愤怒两项上要求走向彻底谦卑与克制的极端），证明哲学真理与日常律法实践在其体系里本为一体两面。",
+            "sources": [
+              {
+                "label": "SEP · Maimonides §1",
+                "url": "https://plato.stanford.edu/entries/maimonides/"
+              }
+            ]
+          },
+          "sections": []
+        },
+        {
+          "id": "maimonides:work:eight-chapters",
+          "title": "八章论",
+          "aliases": [
+            "Shemonah Perakim",
+            "《先贤篇》注疏导论"
+          ],
+          "year": "约1168",
+          "maturity": "guided",
+          "description": "迈蒙尼德早年《密西拿注疏》中为《先贤篇》（Pirkei Avot）撰写的独立伦理心理学导论。全篇融汇亚里士多德《论灵魂》《尼各马可伦理学》与法拉比伦理观，以“灵魂医师”类比界定德性中道、情感治疗、理智统摄与人类道德自由意志。",
+          "attribution": "约 1168 年以犹太阿拉伯语写成，原为《密西拿注疏·先贤篇》序论，后作为独立伦理哲学名篇广为传抄",
+          "edition": "标准英译 Raymond L. Weiss & Charles E. Butterworth（Ethical Writings of Maimonides, Dover 1975）",
+          "catalog": "https://plato.stanford.edu/entries/maimonides/",
+          "readingNote": {
+            "title": "导读提示：中世纪版的“灵魂医学”与自由意志辩护",
+            "summary": "第八章对占星宿命论与凯拉姆神学决定论的猛烈反驳，为理解迈蒙尼德关于人类道德责任与神圣预知的张力提供了最明快的入门文本。",
+            "location": "Eight Chapters, Chs. 1–8（尤其 Ch. 4 德性中道与灵魂诊治、Ch. 8 自由意志与神圣预知）",
+            "closeReading": "迈蒙尼德借自己作为职业医师的经验，把道德教化类比为对症纠偏的灵魂医术：若某人已染吝啬恶习，短期内须矫枉过正偏向慷慨，待失衡归正再守中道。第 8 章则正面直击“上帝全知是否消灭人的选择自由”的经院难题，承接否定神学先声指出：神圣知识与神圣本质合一，与人类依赖外物获取的知识绝非同类，故不可拿人类预知逻辑去推翻人类的真实行动自由。",
+            "sources": [
+              {
+                "label": "SEP · Maimonides §7",
+                "url": "https://plato.stanford.edu/entries/maimonides/"
+              },
+              {
+                "label": "IEP · Maimonides",
+                "url": "https://iep.utm.edu/maimonid/"
+              }
+            ]
+          },
           "sections": []
         }
       ]
@@ -22477,60 +27300,456 @@ window.philosophyAtlasData = {
       "shortName": "孟德斯鸠",
       "latin": "Charles-Louis de Secondat, Baron de Montesquieu",
       "aliases": [
-        "查理·路易·孟德斯鸠"
+        "查理·路易·孟德斯鸠",
+        "孟德斯鸠男爵"
       ],
       "born": 1689,
       "died": 1755,
       "dates": "1689–1755",
       "era": "modern",
       "domain": "politics",
-      "maturity": "catalog",
-      "summary": "现代宪政分权学说与比较政治社会学的伟大奠基者。孟德斯鸠拒绝单一抽象的普适法典，在《论法的精神》中系统考察法律与政体、气候、商业及民风的深层关系，并提出“以权力制约权力”的三权分立宪政架构。",
+      "maturity": "deep",
+      "summary": "现代宪政分权学说与比较政治社会学的伟大奠基者。拒绝把政治简化为脱离历史土壤的单一抽象法典，孟德斯鸠先在《波斯人信札》以异域陌生化视角痛刺专制虚伪，继在《罗马盛衰原因论》发掘支配帝国兴亡的一般结构原因，终在毕生巨构《论法的精神》中统合三种政体原则、三权分立制衡、气候地理、民族“一般精神”与“温和商业”，为现代自由立宪与比较社会科学立下不朽基石。",
+      "scopeNote": "孟德斯鸠生于波尔多附近拉布雷德城堡的穿袍贵族世家，1716 年承袭叔父男爵爵位及波尔多高等法院院长职务，1726 年出售官职后于 1728–1731 年漫游奥地利、意大利、德国、荷兰与英国（留英近两年，深入考察英国议会制与普通法并获选皇家学会会员）。三大代表作均初采匿名境外刊行以规避法国书报审查：《波斯人信札》（1721 年阿姆斯特丹初版，1754 年增补定本共 161 封信）、《罗马盛衰原因论》（1734 年阿姆斯特丹初版，共 23 章）、《论法的精神》（1748 年日内瓦初版，全书六部三十一卷）；面对耶稣会与詹森派的联合围攻，他于 1750 年撰成《〈论法的精神〉辩护》，但该书仍于 1751 年被罗马教廷列入《禁书目录》。另有身后始刊的大量《随想录》（Mes Pensées）与游记笔记。",
       "source": "https://plato.stanford.edu/entries/montesquieu/",
+      "additionalSources": [
+        {
+          "label": "SEP · Constitutionalism",
+          "url": "https://plato.stanford.edu/entries/constitutionalism/"
+        },
+        {
+          "label": "SEP · Republicanism",
+          "url": "https://plato.stanford.edu/entries/republicanism/"
+        },
+        {
+          "label": "SEP · Enlightenment",
+          "url": "https://plato.stanford.edu/entries/enlightenment/"
+        },
+        {
+          "label": "Project Gutenberg · De l’esprit des lois（法文原著）",
+          "url": "https://www.gutenberg.org/ebooks/27573"
+        }
+      ],
+      "corpus": {
+        "note": "法文标准全集通行 Roger Caillois 编七星文库本 Œuvres complètes（Gallimard Bibliothèque de la Pléiade, 2 卷，1949–1951），以及牛津伏尔泰基金会与里昂高等师范学校联合推出的历史评注版 Œuvres complètes de Montesquieu。英译权威本以 Anne M. Cohler, Basia Carolyn Miller & Harold Samuel Stone 合译《论法的精神》（Cambridge UP, 1989，取代 18 世纪 Thomas Nugent 旧译）、David Lowenthal 译《罗马盛衰原因论》及 Margaret Mauldon 译《波斯人信札》（Oxford World's Classics）为学界通行；中文通行张雁深、许明龙、婉玲、罗大冈等译本。",
+        "references": [
+          {
+            "label": "SEP · Baron de Montesquieu 主条目",
+            "url": "https://plato.stanford.edu/entries/montesquieu/"
+          },
+          {
+            "label": "OLL PDF · The Spirit of Laws Vol. 1（Thomas Nugent 英译）",
+            "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/837/Montesquieu_0171-01_EBk_v6.0.pdf"
+          },
+          {
+            "label": "Project Gutenberg · Lettres persanes, tome I（法文原著）",
+            "url": "https://www.gutenberg.org/ebooks/30268"
+          },
+          {
+            "label": "Project Gutenberg · Lettres persanes, tome II（法文原著）",
+            "url": "https://www.gutenberg.org/ebooks/33856"
+          }
+        ]
+      },
       "keywords": [
         "三权分立",
         "政体原则",
-        "法律与风俗"
+        "政治自由",
+        "一般精神",
+        "温和商业",
+        "专制主义"
+      ],
+      "featuredWorkTitles": [
+        "论法的精神",
+        "波斯人信札",
+        "罗马盛衰原因论"
       ],
       "themes": [
         {
-          "id": "montesquieu:theme:separation-of-powers",
-          "title": "政治自由与三权分立制衡",
-          "guide": "“一切有权力的人都容易滥用权力，直到遇有界限之处。”唯有将立法、行政与司法权分立并相互制衡，才能守护公民免于恐惧的政治自由。",
+          "id": "montesquieu:theme:regimes-spirit",
+          "title": "三种政体原则与专制恐惧剖析",
+          "guide": "打破亚里士多德单纯按统治人数划分政体的古典范式，孟德斯鸠同时依据“性质”（谁掌权及如何掌权）与驱动运转的“原则”（人类核心激情）区分三种政体：依赖公民政治美德的共和制、以荣誉与中间权力为骨架构成的君主制，以及仅凭恐惧维系、摧毁一切法律与人性尊严的专制主义——终生对专制的深切警惧构成他全部政治哲学的核心底色。",
           "workIds": [
-            "montesquieu:work:spirit-of-laws"
+            "montesquieu:work:spirit-of-laws",
+            "montesquieu:work:persian-letters",
+            "montesquieu:work:romans"
           ]
         },
         {
-          "id": "montesquieu:theme:regimes-spirit",
-          "title": "三种政体原则与法律的社会处境",
-          "guide": "按性质与驱动原则区分共和制（美德）、君主制（荣誉）与专制（恐惧），揭示良法必须契合特定民族的地理、经济、宗教与习惯总和——即“法的精神”。",
+          "id": "montesquieu:theme:separation-of-powers",
+          "title": "政治自由与三权分立制衡",
+          "guide": "“一切有权力的人都容易滥用权力，直到遇有界限之处。”孟德斯鸠将政治自由重新界定为“在法律许可范围内行事的权利”以及公民彼此免于畏惧的心境安全；鉴于人性的权力扩张冲动，唯有借温和政制的宪法设计实现“以权力制约权力”，将立法、行政与独立司法三权分置并互为掣肘，方能把自由从统治者的偶然德性手中解放出来。",
           "workIds": [
             "montesquieu:work:spirit-of-laws",
-            "montesquieu:work:persian-letters"
+            "montesquieu:work:romans",
+            "montesquieu:work:defense"
+          ]
+        },
+        {
+          "id": "montesquieu:theme:climate-mores-commerce",
+          "title": "气候、一般精神、民风与温和商业",
+          "guide": "首创宏阔的比较法社会学视野，揭示法律并非凭空设计的抽象格言，而是深深嵌入气候地理、土壤农耕、宗教信仰、风俗习惯（mœurs）与“民族一般精神”的多维因果网络之中。他在批判酷刑与殖民奴隶制的同时，提出著名的“温和商业”（doux commerce）论断：跨国商贸、汇票信用与动产流动驯化了野蛮偏见，成为现代社会遏制君主专横的新型结构力量。",
+          "workIds": [
+            "montesquieu:work:spirit-of-laws",
+            "montesquieu:work:persian-letters",
+            "montesquieu:work:defense"
+          ]
+        },
+        {
+          "id": "montesquieu:theme:historical-causation",
+          "title": "历史一般原因与陌生化文化批判",
+          "guide": "在《波斯人信札》中借波斯旅人陌生化之眼拆解巴黎宫廷、教会权威与启蒙者自身暗藏的后宫专制；在《罗马盛衰原因论》中明确否定历史受盲目“命运”或孤立战役支配，主张每一个帝国的崛起与崩塌背后皆有深刻的一般道德原因与物理原因在持续起效，这一方法论自觉直接引领了近代历史社会学与托克维尔的比较政治分析。",
+          "workIds": [
+            "montesquieu:work:romans",
+            "montesquieu:work:persian-letters",
+            "montesquieu:work:spirit-of-laws"
           ]
         }
       ],
-      "themeRelations": [],
-      "works": [
+      "themeRelations": [
         {
-          "id": "montesquieu:work:persian-letters",
-          "title": "波斯人信札",
-          "aliases": [],
-          "year": "1721",
-          "maturity": "guided",
-          "description": "借两位波斯贵族游历巴黎的书信，以陌生化视角辛辣讽刺法国绝对君主制、宗教不宽容与社会虚饰。",
-          "readingNote": null,
-          "sections": []
+          "from": "montesquieu:theme:historical-causation",
+          "to": "montesquieu:theme:regimes-spirit",
+          "label": "类型提炼",
+          "note": "《波斯人信札》对后宫专制心理的文学解剖与《罗马盛衰原因论》对共和扩张机制的因果分析，共同沉淀为《论法的精神》的三种政体原则类型学。"
         },
+        {
+          "from": "montesquieu:theme:regimes-spirit",
+          "to": "montesquieu:theme:separation-of-powers",
+          "label": "制度防御",
+          "note": "既然古典共和美德极难在现代领土大国维系，而君主制稍有失衡便会滑向以恐惧立国的专制，保障公民安全的唯一出路便是建构以权力制衡权力的分权温和政制。"
+        },
+        {
+          "from": "montesquieu:theme:regimes-spirit",
+          "to": "montesquieu:theme:climate-mores-commerce",
+          "label": "语境展开",
+          "note": "法律不仅受政体性质与原则支配，还与气候、风俗礼仪、宗教及商业贸易交织成“法的精神”，立法者必须懂得区分须靠法律强制之事与宜借风俗涵养之事。"
+        },
+        {
+          "from": "montesquieu:theme:climate-mores-commerce",
+          "to": "montesquieu:theme:separation-of-powers",
+          "label": "社会支撑",
+          "note": "商业流动与汇票制度令专横君主难以肆意抄没财富，而独立的民情、荣誉传统与中间团体则是宪法分权条文不沦为一纸空文的真实社会护栏。"
+        }
+      ],
+      "works": [
         {
           "id": "montesquieu:work:spirit-of-laws",
           "title": "论法的精神",
-          "aliases": [],
+          "aliases": [
+            "De l'esprit des lois",
+            "法意"
+          ],
           "year": "1748",
-          "maturity": "guided",
-          "description": "启蒙政治哲学与比较法社会学巅峰巨著，其中第十一卷第六章关于英国宪制三权分立的分析直接塑造了美国宪法与现代法治架构。",
+          "maturity": "deep",
+          "description": "启蒙政治哲学与比较法社会学的巅峰巨构。全书耗时二十年写成，分六部三十一卷，从法的本质与三种政体原则出发，层层展开英国宪制三权分立、刑法宽仁、气候地理、反奴隶制、民族一般精神、温和商业、宗教宽容与法兰克封建法史，直接塑造了美国宪法与现代宪政法治架构。",
+          "attribution": "1748 年匿名初版于日内瓦，1750 年作者撰《辩护》回应神学攻击，1751 年仍遭罗马教廷列入《禁书目录》",
+          "edition": "共六部三十一卷；法文标准本 Pléiade 卷 II；英译 Anne M. Cohler 等 (Cambridge UP 1989)；中译张雁深（商务印书馆）、许明龙（商务印书馆）",
           "source": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/837/Montesquieu_0171-01_EBk_v6.0.pdf",
+          "catalog": "https://plato.stanford.edu/entries/montesquieu/",
+          "readingNote": {
+            "title": "全书导读：三十一卷浩瀚百科背后，究竟什么才是“法的精神”？",
+            "summary": "孟德斯鸠在卷一第 3 章已点破书名真义：“法的精神”既非单一自然法公理，也非无序的相对主义杂烩，而是法律与政体、气候、风俗、商业和宗教之间多重必然关系的总和。",
+            "location": "De l'esprit des lois, Parts I–VI, Books I–XXXI（1748）",
+            "closeReading": "初读《论法的精神》容易迷失在看似零散的三十一卷与数百篇短章之中，其实全书严密围绕六部骨架展开：1）**第一部（卷 1–8）**：界定法的必然关系与共和、君主、专制三大政体的性质、原则、教育法、民刑法与腐化规律；2）**第二部（卷 9–13）**：转入自由与安全，从国防联邦推进至最负盛名的卷 11 英国宪制三权分立、卷 12 刑事程序与公民安全自由及卷 13 赋税原则；3）**第三部（卷 14–19）**：探讨气候与土壤对法律、奴隶制（含卷 15 第 5 章震撼人心的反黑奴讽刺）和女性地位的影响，并在卷 19 归结出统摄一切的“民族一般精神”；4）**第四至五部（卷 20–26）**：分析“温和商业”、货币汇票、人口与宗教宽容，清晰划定神法、自然法、政治法与民法的管辖界限；5）**第六部（卷 27–31）**：回到立法艺术与罗马、法兰克封建法史，驳斥王权绝对主义的伪史叙事。通盘观之，审慎的温和（modération）与对专制的警惕正是贯通全书的灵魂。",
+            "sources": [
+              {
+                "label": "SEP · Baron de Montesquieu §4",
+                "url": "https://plato.stanford.edu/entries/montesquieu/"
+              },
+              {
+                "label": "Project Gutenberg · De l’esprit des lois",
+                "url": "https://www.gutenberg.org/ebooks/27573"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "montesquieu:work:spirit-of-laws:sec:books1-3-regimes",
+              "kind": "volume",
+              "name": "卷一至卷三·法的必然关系与三种政体的性质和原则",
+              "title": "《论法的精神》卷一至卷三·法的必然关系与三种政体的性质和原则",
+              "location": "Books I–III（尤 1.1, 1.3, 2.1–5, 3.1–11）",
+              "text": "卷一第 1 章开宗明义给出经典定义：**“从最广泛的意义来说，法是由事物的本性产生出来的必然关系。”**（1.1）人为制定法之前已存在客观的正义关系；但进入现实人类社会，各国法律又必须与特定政体、气候、生活方式、宗教和风俗相匹配——这些关系的总和便构成**“法的精神”**（1.3）。卷二与卷三随即重构政体分类学，区分决定政体结构的**性质（nature）**与驱动政体运转的人类激情**原则（principe）**（3.1）：**共和制**（含民主制与贵族制）由全体或部分人民掌权，其民主原则是热爱祖国与平等的**政治美德（vertu）**（3.3）；**君主制**由一人按既定成文法统治，并须依赖贵族、教会、高等法院等**中间从属权力**充当护渠，其原则是渴求特权与名声的**荣誉（honneur）**（2.4, 3.6–7）；**专制政体**则由一人凭反复无常的个人意志独断专行，抹平一切中间屏障，唯一驱动原则是令臣民瑟瑟发抖的**恐惧（crainte）**（2.5, 3.9）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/montesquieu/",
+              "readingNote": {
+                "title": "精读要点：从“荣誉的悖论”看孟德斯鸠为何认为现代大国无法简单模仿古希腊罗马共和国",
+                "summary": "古典民主制要求公民持续牺牲私利去成全公益（美德），而现代君主制则靠贵族各争名分与特权的“荣誉”在无意中牵制王权、成全公共秩序。",
+                "location": "Book I Ch. 1, 3；Book II Ch. 1, 4–5；Book III Ch. 3, 6–9",
+                "closeReading": "细读卷一至卷三须注意两处极易误解的概念：1）**“美德”（vertu）专指政治爱公而非私人道德**：孟德斯鸠在 1757 年版说明中刻意澄清，共和制所要求的 `vertu` 是对公共利益与法律平等的忘我热爱，它高度苛刻，只有在小国寡民、财富相对均等的古代城邦方能持久；2）**“荣誉”（honneur）的社会学妙用（3.7）**：孟德斯鸠犀利发现，君主制里的荣誉从哲学上看甚至带点“虚荣偏见”，人人都想出人头地，但正因贵族与法官珍视自身荣誉与阶层特权，才敢于抗拒国王违背惯例的卑鄙命令——“每个人以为自己奔向私人利益，实则奔向公共利益”；3）**对专制的绝对道德宣判（3.8–10, 5.14）**：尽管孟德斯鸠对不同气候与政体总体持温和比较态度，唯有面对专制主义时毫不妥协：专制如同野蛮人为了摘果子而砍倒果树，它连自身的稳定都无法维持，本质上就是反人性的政治腐败。",
+                "sources": [
+                  {
+                    "label": "SEP · Baron de Montesquieu §4.1 Forms of Government",
+                    "url": "https://plato.stanford.edu/entries/montesquieu/"
+                  },
+                  {
+                    "label": "SEP · Republicanism",
+                    "url": "https://plato.stanford.edu/entries/republicanism/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "montesquieu:work:spirit-of-laws:sec:book11-12-liberty",
+              "kind": "volume",
+              "name": "卷十一至十二·政治自由、英国宪制与三权分立制衡",
+              "title": "《论法的精神》卷十一至十二·政治自由、英国宪制与三权分立制衡",
+              "location": "Book XI（尤 11.3–4, 11.6《论英格兰政制》）& Book XII（12.1–4 公民安全与刑法）",
+              "text": "卷十一第 3–4 章彻底重塑了现代自由观：政治自由绝不是“想做什么就做什么”的放纵，而是**“做法律所许可的一切事情的权利”**（11.3）；但千古经验反复昭示：**“一切有权力的人都容易滥用权力，这是万古不易的经验……要防止滥用权力，就必须以权力制约权力（le pouvoir arrête le pouvoir）。”**（11.4）闻名世界的**卷十一第 6 章《论英格兰政制》**据此将国家权力三分：**立法权**、**有关国际法事项的执行权（行政权）**与**有关民法事项的执行权（司法权）**。如果立法与行政合于一身，或司法未从前二者彻底分立，自由便荡然无存——因为同一机构既制定暴虐法律又亲自执法裁断，臣民的生命与财产将沦为任人宰割的玩物。此外，孟德斯鸠将政治自由与公民内心的安全感紧扣在一起，故卷十二紧接着补上宪政的另一半柱石：**公正、公开且罪刑相称的刑事程序**（12.2），强调单靠宪法条文分权还不够，唯有废除思想言论入罪与滥用叛国罪，普通公民才真正享有免于恐惧的自由。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/constitutionalism/",
+              "readingNote": {
+                "title": "精读要点：从洛克“二权分立”到孟德斯鸠“独立司法”——三权分立为何是“分立且相互掣肘”？",
+                "summary": "孟德斯鸠并非机械把政府切成三个老死不相往来的孤岛，而是刻意把司法权从行政中独立出来，并让立法与行政借否决权与财权彼此咬合制衡。",
+                "location": "Book XI Ch. 4（以权力制约权力）、Ch. 6（英国宪制与三权制衡）；Book XII Ch. 2, 12（刑法与言论不入罪）",
+                "closeReading": "精读卷十一第 6 章与卷十二须辨明三点常被教材忽略的精微之处：1）**对洛克的决定性超越**：洛克《政府论》下篇第 12 章只分立法权、执行权与对外权，尚未把司法权单列出来；孟德斯鸠出身波尔多高等法院院长，深谙独立司法对保护公民免受行政迫害的致命重要性，因而首次将**司法权**确立为与立法、行政鼎足而三的独立分支，且力主由临时抽签组成的平民陪审团行使审判，令司法权成为“在某种意义上看不见、近乎为零的权力”（11.6），让人敬畏的是法官职务而非某个掌权者；2）**制衡（checks and balances）而非僵硬孤立**：立法分设贵族院与平民院相互节制，国王（行政）享有立法否决权却不得自行征税，议会掌握财政预算与大臣弹劾权却不得直接干涉具体审判——诸权力“因事物必然趋势被迫协同前行”；3）**历史影响**：麦迪逊在《联邦党人文集》第 47 篇尊称孟德斯鸠为三权分立的“神谕”，但同时纠正误读，强调孟德斯鸠所反对的是“全部权力集于一手”，而非各部门间必要的交叉制衡。",
+                "sources": [
+                  {
+                    "label": "SEP · Baron de Montesquieu §4.2 Liberty",
+                    "url": "https://plato.stanford.edu/entries/montesquieu/"
+                  },
+                  {
+                    "label": "SEP · Constitutionalism",
+                    "url": "https://plato.stanford.edu/entries/constitutionalism/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "montesquieu:work:spirit-of-laws:sec:books14-19-climate-spirit",
+              "kind": "volume",
+              "name": "卷十四至十九·气候地理、奴隶制反讽与民族“一般精神”",
+              "title": "《论法的精神》卷十四至十九·气候地理、奴隶制反讽与民族“一般精神”",
+              "location": "Books XIV–XIX（尤 14.1–5, 15.1–5《论黑人奴隶制》, 19.4–14《一般精神》）",
+              "text": "卷十四至十八开创了近代政治地理学与法律社会学，系统考察气温寒暑、湿度与岛屿平原地形如何借神经纤维张力影响各民族的脾性、勤惰与政体倾向（14.2）。然而孟德斯鸠绝非粗暴的“地理决定论者”：他明言**越是恶劣的气候，越需要良善的立法者以制度去矫正自然惰性**（14.5）。尤为震撼的是卷十五第 5 章《论黑人奴隶制》：在前面第 1–2 章正面宣告奴隶制既违背自然法也腐蚀主人与奴隶双方的道德之后，孟德斯鸠笔锋骤冷，装作殖民者的口吻大发反讽——“若要我替我们奴役黑人的权利辩护，我会说：欧洲人既已灭绝美洲土著，便不得不奴役非洲人开垦新土；不靠奴隶劳作，蔗糖岂不贵得离谱？他们肤色漆黑、鼻梁扁平，上帝怎会把明智的灵魂装进漆黑身躯？”——以锋利如刀的反语将跨大西洋奴隶贸易的贪婪与种族伪善剥得体无完肤。卷十九随即把全书诸变量统摄为**“民族的一般精神”（esprit général）**（19.4）：气候、宗教、法律、先例、风俗（mœurs）与礼仪共同铸就了一个民族的性格，审慎的立法者绝不可用粗暴法令去强行改易风俗，而应“用法律改法律，用风俗改风俗”（19.14）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/montesquieu/",
+              "readingNote": {
+                "title": "精读要点：驳“气候决定论”误解与卷十九“一般精神”对现代社会学的奠基",
+                "summary": "孟德斯鸠谈气候绝不是替暴政和奴隶制找自然借口，而是借多元因果图谱证明政治制度须扎根民族民情，并警示强制移风易俗必然酿成暴政。",
+                "location": "Book XIV Ch. 2, 5；Book XV Ch. 2, 5（反黑奴讽刺）；Book XIX Ch. 4, 14（一般精神与法俗之辨）",
+                "closeReading": "精读这一核心板块须注意三层深刻张力：1）**因果说明不等于道德辩护**：18 世纪以来不少人误指孟德斯鸠为“环境决定论者”，甚至被 19 世纪奴隶主断章取义；只要对照 14.5（良法抵御恶气候）与 15.5（辛辣反讽殖民蔗糖经济学与种族偏见），便知他正是用冷峻讽刺把“经济利益冒充自然法”的虚伪钉在耻辱柱上；2）**区分法律、风俗（mœurs）与礼仪（manières）（19.16）**：法律规范公民外部行为，风俗规范人之内在品行，礼仪规范社交仪表；彼得大帝强行下令剃胡须虽意图现代化却采取了专制手段，真正高明的改革者应借示范与风气渐变引导风俗；3）**直通卢梭与托克维尔的桥梁**：卢梭在《社会契约论》卷三（3.8）直接吸收了孟德斯鸠的气候与政体适配论，而托克维尔更在《论美国的民主》中将 `mœurs`（民情）与“一般精神”升华为理解民主自由能否免于多数暴政的核心概念。",
+                "sources": [
+                  {
+                    "label": "SEP · Baron de Montesquieu §4.3 Climate and Geography",
+                    "url": "https://plato.stanford.edu/entries/montesquieu/"
+                  },
+                  {
+                    "label": "OLL PDF · The Spirit of Laws",
+                    "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/837/Montesquieu_0171-01_EBk_v6.0.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "montesquieu:work:spirit-of-laws:sec:books20-25-commerce-religion",
+              "kind": "volume",
+              "name": "卷二十至二十五·“温和商业”（Doux Commerce）、汇票制衡与宗教宽容",
+              "title": "《论法的精神》卷二十至二十五·“温和商业”（Doux Commerce）、汇票制衡与宗教宽容",
+              "location": "Books XX–XXV（尤 20.1–2 温和商业、21.20 汇票治愈马基雅维利主义、25.9–13 宗教宽容）",
+              "text": "卷二十开篇便提出响彻现代政治经济学的**“温和商业”（doux commerce）**命题：“商业能治愈破坏性的偏见；几乎成了一条普遍规律：凡是有温和风俗之处，便有商业；凡是有商业之处，便有温和风俗。”（20.1）商业的自然效应在于导引和平，使彼此贸易的民族因互相依存而放弃赤裸征服（20.2）；尽管孟德斯鸠也清醒承认商业会使人斤斤计较、冲淡古典无私待客之道，但它远比野蛮劫掠更利于自由与安定。卷二十一第 20 章更给出惊艳的制度史洞见：中世纪遭迫害的犹太商人发明了**汇票（lettres de change）**，使巨额财富化为看不见的跨国信用流动，君主再也无法像往昔掠夺土地那样肆意没收商产——从此欧洲君主们被迫学会更明智地治国，**“人类开始从马基雅维利主义中痊愈，暴虐的政变大计从此既愚蠢又无利可图”**（21.20）。卷二十四至二十五则以温和政治视角审视宗教，借一位犹太少女控诉里斯本宗教裁判所火刑的沉痛抗议书（25.13），呼吁国家容忍既成多元信仰并严禁刑法沦为宗教迫害工具。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/enlightenment/",
+              "readingNote": {
+                "title": "精读要点：从“汇票治愈马基雅维利主义”看现代商业社会如何改写权力边界",
+                "summary": "孟德斯鸠没有靠说教劝君主行善，而是发现跨国资本与动产信用本身构成了一种逼迫绝对王权自我克制的现代结构约束。",
+                "location": "Book XX Ch. 1–2（doux commerce）；Book XXI Ch. 20（汇票与反马基雅维利主义）；Book XXV Ch. 9, 13（宽容与反裁判所）",
+                "closeReading": "这一组篇章令阿尔伯特·赫希曼（Albert Hirschman）在名著《欲望与利益》中将其奉为现代资本主义正当性论证的枢纽：1）**“利益”驯化“激情”**：面对马基雅维利时代君主为虚荣与征服欲肆意发动战争、巧取豪夺的困境，孟德斯鸠指出温和稳定的经济利益诉求能够压制暴烈无常的政治狂热；金融信用一旦形成跨国网络，专制掠夺就会立即引发资本外逃与财政枯竭，从而客观上护卫了宪政自由；2）**现代商业共和国 vs 古典尚武共和国**：通过对比雅典/斯巴达的军事美德与荷兰/英国的商业自由，孟德斯鸠清晰勾勒出“古代人的自由”与“现代人的自由”的分野（直接启发了休谟、亚当·斯密与邦雅曼·贡斯当）；3）**法域划界与宽容（卷 25–26）**：孟德斯鸠认为宗教关乎灵魂内在信念与劝善，刑法则仅惩罚损害公共安宁的外部罪行，凡以世俗刑罚强迫信仰者，不仅残忍而且注定制造虚伪与内乱。",
+                "sources": [
+                  {
+                    "label": "SEP · Baron de Montesquieu §§4.4–4.5",
+                    "url": "https://plato.stanford.edu/entries/montesquieu/"
+                  },
+                  {
+                    "label": "SEP · Enlightenment",
+                    "url": "https://plato.stanford.edu/entries/enlightenment/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "montesquieu:work:persian-letters",
+          "title": "波斯人信札",
+          "aliases": [
+            "Lettres persanes"
+          ],
+          "year": "1721",
+          "maturity": "deep",
+          "description": "法国启蒙书信体哲理小说的开山名作。借两位波斯贵族郁斯贝克与黎加游历路易十四晚年及摄政时期巴黎的 161 封往来书信，以局外人“陌生化”目光辛辣讽刺法国绝对王权、教会教条、财政投机与社交虚饰，同时以留在伊斯法罕的后宫崩塌悲剧作为暗线，深刻揭露启蒙知识分子自身潜藏的专制暴力与奴役的自我毁灭逻辑。",
+          "attribution": "1721 年匿名初版于阿姆斯特丹（150 封信），1754 年增订本扩至 161 封信并附作者《若干思考》",
+          "edition": "共 161 封信（1754 定本编号）；法文标准本 Pléiade 卷 I；英译 Margaret Mauldon (Oxford UP 2008)；中译罗大冈（人民文学出版社）",
+          "source": "https://www.gutenberg.org/ebooks/30268",
+          "catalog": "https://plato.stanford.edu/entries/montesquieu/",
+          "readingNote": {
+            "title": "全书导读：喜剧讽刺外壳下的双层悲剧——为什么郁斯贝克一边在巴黎高谈自由，一边在波斯维持残酷后宫？",
+            "summary": "《波斯人信札》绝非单纯的巴黎风俗漫画，其真正哲学深度在于“欧洲批判”与“波斯后宫崩塌”两条叙事线的残酷互文。",
+            "location": "Lettres persanes, Letters 1–161（1721/1754）",
+            "closeReading": "把《波斯人信札》仅仅当成轻快的启蒙讽刺读物会错失孟德斯鸠最深沉的政治洞见：全书编织了明暗双线——明线上，敏锐轻快的黎加与深沉善思的郁斯贝克抵达巴黎，用毫无先入之见的异邦之眼，把法国国王（“大魔术师”路易十四）、教皇、巴黎沙龙虚荣、约翰·劳纸币泡沫与经院神学争端剥得原形毕露（如第 24、37 封信），又在第 11–14 封信借“穴居人寓言”探讨自然正义与共和美德何以难以长存；暗线上，在巴黎大谈理性、正义与宗教宽容的哲学家郁斯贝克，自己却正是伊斯法罕后宫的铁腕暴君，依靠太监与恐惧囚禁着一群妻妾。当后宫在多年压迫中一步步走向失控、暴动并以爱妻罗克珊娜的第 161 封绝命控诉彻底炸裂时，孟德斯鸠一举击碎了“东方专制 vs 欧洲文明”的浅薄二分，证明专制是深埋于权力结构与人性支配欲中的普遍瘟疫。",
+            "sources": [
+              {
+                "label": "SEP · Baron de Montesquieu §3 The Persian Letters",
+                "url": "https://plato.stanford.edu/entries/montesquieu/"
+              },
+              {
+                "label": "Project Gutenberg · Lettres persanes, tome I",
+                "url": "https://www.gutenberg.org/ebooks/30268"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "montesquieu:work:persian-letters:sec:troglodytes-paris",
+              "kind": "chapter",
+              "name": "第 11–14、24、37 封信·穴居人寓言与陌生化视角下的巴黎专制讽刺",
+              "title": "《波斯人信札》第 11–14、24、37 封信·穴居人寓言与陌生化视角下的巴黎专制讽刺",
+              "location": "Lettres persanes, Letters 11–14（穴居人寓言）, 24（大魔术师国王与教皇）, 37（路易十四画像）",
+              "text": "第 11–14 封信嵌入著名的**穴居人寓言**（Troglodytes），正面回应霍布斯与曼德维尔关于人性自私的争论：第一代穴居人彻底抛弃正义与法律，人人奉行极端利己，结果旱灾与瘟疫袭来时彼此见死不救，全族覆灭（第 11 信）；幸存的两户仁善之家重建第二代穴居人社会，崇尚简朴、互助与公民美德，不设君主便享繁荣安宁（第 12–13 信）。然而第 14 信急转直下：随着人口富足，穴居人感到“美德的重担太沉重了”，竟请求推举一位国王来替自己承担法治责任——老长者含泪叹息，人民选择君主只因不愿再凭自觉行善，这正是孟德斯鸠后来“共和美德极难维持”论断的先声！随后抵达巴黎的黎加在第 24 封信戏称法国国王是“欧洲最厉害的魔术师”，能让臣民把废纸当真金、让民众为虚荣勋章赴汤蹈火，而更厉害的魔术师则是教皇（竟能让人相信三即是一、面包非面包）；第 37 封信中郁斯贝克则冷峻勾勒垂暮路易十四的深刻矛盾：既沉迷排场奢华又压榨国库，既宠信佞臣又艳羡东方专制。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/30268",
+              "readingNote": {
+                "title": "精读要点：从“穴居人厌倦美德”到异域陌生化——孟德斯鸠早期政治思想的完整蓝图",
+                "summary": "穴居人寓言既驳倒了“纯利己可自发维系社会”，也点破了“纯靠道德自觉的小国共和在富足膨胀后注定难以维系”，由此引出对法治与温和政制的追寻。",
+                "location": "Letters 11–14（穴居人兴衰）、Letter 24（巴黎“魔术师”）、Letter 37（路易十四专制倾向）",
+                "closeReading": "细读这组书信可以看到《论法的精神》几乎所有核心母题的早期萌芽：1）**穴居人寓言的双重批判（第 11–14 信）**：第一阶段狠狠驳斥了缺乏自然正义约束的赤裸利己主义（霍布斯式自然状态会自我毁灭）；第二阶段则冷静剖析了古典共和美德的脆弱性——一旦共同体脱离清贫匮乏、走向富庶繁华，依靠无私自律维持的“无王美德社会”就会令普通公民不堪重负，迫使人类寻找不依赖人人皆成圣贤的**成文法与制度约束**；2）**文化陌生化的认识论威力（第 24、30、37 信）**：通过让波斯人像观察奇风异俗般打量巴黎咖啡馆、天主教圣餐礼与太阳王宫廷，孟德斯鸠剥掉了法国旧制度习以为常的“神圣自然外衣”，让欧洲读者突然惊觉：自己嘲笑东方专制与迷信时，身处的法兰西宫廷早已染上同样的专横病症。",
+                "sources": [
+                  {
+                    "label": "SEP · Baron de Montesquieu §3",
+                    "url": "https://plato.stanford.edu/entries/montesquieu/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Lettres persanes, tome I",
+                    "url": "https://www.gutenberg.org/ebooks/30268"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "montesquieu:work:persian-letters:sec:seraglio-roxana",
+              "kind": "chapter",
+              "name": "后宫悲剧与第 161 封信·罗克珊娜的反抗与专制主义的内在崩塌",
+              "title": "《波斯人信札》后宫悲剧与第 161 封信·罗克珊娜的反抗与专制主义的内在崩塌",
+              "location": "Lettres persanes, Letters 147–161（尤第 161 封信罗克珊娜绝命书）",
+              "text": "当全书滑向尾声，巴黎沙龙的诙谐调侃骤然被伊斯法罕后宫的血腥悲剧撕碎。郁斯贝克久居欧洲九年，却始终凭远程密令与太监鞭笞严控家中女眷；一旦他下令清洗失序的后宫，长期被视为最温顺贞洁的宠妻**罗克珊娜**（Roxane）被当场捉住与真正所爱之人私会，爱人遭太监当场杀害，罗克珊娜服下烈性毒药并在临终之际写下震动全书的终篇**第 161 封信**。她直斥郁斯贝克的虚伪与狂妄：“你怎么会天真到以为，我生在世上只配崇拜你那一套任性怪癖？……不，我虽然活在奴役之中，却始终是自由的！我依照自然的法则改写了你的律法，我的精神永远保持独立！”这声控诉彻底撕下了哲学家郁斯贝克温和启蒙的面具——他在巴黎越是头头是道地批判绝对君主与宗教压迫，他自家后宫的彻底崩塌就越残酷地证明：**专制制度本身注定在恐惧、背叛与毁灭中从内部自我瓦解**。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/33856",
+              "readingNote": {
+                "title": "精读要点：为什么第 161 封信让《波斯人信札》升格为 18 世纪最冷峻的专制主义诊断书？",
+                "summary": "郁斯贝克的悲剧告诉读者，专制不仅毁灭被奴役者的生命，也让奴役者自身沦为多疑、残忍且一无所有的囚徒。",
+                "location": "Letters 147–161（后宫清洗与罗克珊娜终篇绝命信）",
+                "closeReading": "精读后宫终局线至少有三层深刻意涵：1）**专制权力的自我反噬**：郁斯贝克以为靠太监监守和严刑峻法就能在万里之外锁住绝对服从，结果太监借主子之威作福作威、妻妾因仇恨而彻底离心，连他最信任、自以为“发自内心爱戴自己”的罗克珊娜其实对他恨之入骨——这恰恰印证了孟德斯鸠在《论法的精神》中的核心判断：建立在恐惧之上的专制看似全能，实则最脆弱、最盲目；2）**自然法反抗暴政的女性强音**：罗克珊娜在第 161 信中明确以“自然的法则”（les lois de la nature）对抗主人强加的奴役律法，使整部小说在性别伦理与反奴役主题上达到惊人高度；3）**对启蒙理智自欺的警醒**：郁斯贝克不是愚昧暴君，而是博学多思的哲人，可他依然对自己身边的家内暴政视而不见——孟德斯鸠借此深沉提醒，仅靠口头启蒙观念远不足以消灭专制，必须从制度结构上根除不受制约的绝对支配关系。",
+                "sources": [
+                  {
+                    "label": "SEP · Baron de Montesquieu §3",
+                    "url": "https://plato.stanford.edu/entries/montesquieu/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Lettres persanes, tome II",
+                    "url": "https://www.gutenberg.org/ebooks/33856"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "montesquieu:work:romans",
+          "title": "罗马盛衰原因论",
+          "aliases": [
+            "Considérations sur les causes de la grandeur des Romains et de leur décadence",
+            "罗马盛衰原因思考"
+          ],
+          "year": "1734",
+          "maturity": "deep",
+          "description": "近代历史哲学与比较帝国史研究的典范之作。全书二十三章以冷静结构分析解剖罗马从弹丸城邦崛起为地中海霸主、又最终在帝国膨胀中腐朽崩溃的全过程，明确拒绝把兴衰归因于盲目“命运”或神迹，提出支配历史进程的一般道德与物理原因法则，同时成为《论法的精神》的直接方法论预演。",
+          "attribution": "1734 年匿名初版于阿姆斯特丹，1748 年重订增补",
+          "edition": "共 23 章；法文标准本 Pléiade 卷 II；英译 David Lowenthal (Hackett 1999)；中译婉玲（商务印书馆）",
+          "catalog": "https://plato.stanford.edu/entries/montesquieu/",
+          "readingNote": {
+            "title": "全书导读：不把罗马捧成盲目崇拜的圣像，而是解剖“何以伟大之因恰恰埋下毁灭之种”",
+            "summary": "孟德斯鸠打破文艺复兴以来把罗马共和国神化的习气，证明促成罗马向外无休止征服的制度引擎，最终正是摧毁罗马自由与帝国的致命毒药。",
+            "location": "Considérations sur les causes de la grandeur des Romains et de leur décadence, Chs. I–XXIII（1734）",
+            "closeReading": "本书在孟德斯鸠思想发展中起着承前启后的关键作用：1）**对马基雅维利《李维史论》的承接与翻转**：前 8 章承接马基雅维利，盛赞罗马平民与元老院的冲突活力、不断吸取外敌军事长处的务实机制与连年征战锻炼出的公民尚武精神；但第 9 章陡然揭破马基雅维利未及深挖的结构悖论——当罗马越过阿尔卑斯山与大海征服世界，专为紧凑城邦设计的共和机构便彻底超载，军队从公民民兵异化为效忠苏拉、凯撒个人的职业私兵，**罗马正是毁于它自己的伟大**；2）**摆脱波舒哀神学史观**：与路易十四宫廷主教波舒哀把罗马兴亡归结为天意神秘安排截然不同，第 18 章明确宣告“统治世界的不是命运”，而是持续作用的一般道德与物理原因——这一历史因果原则直接启发了吉本《罗马帝国衰亡史》与现代历史社会学。",
+            "sources": [
+              {
+                "label": "SEP · Baron de Montesquieu §2 Major Works",
+                "url": "https://plato.stanford.edu/entries/montesquieu/"
+              },
+              {
+                "label": "SEP · Enlightenment",
+                "url": "https://plato.stanford.edu/entries/enlightenment/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "montesquieu:work:romans:sec:ch1-9-expansion-ruin",
+              "kind": "chapter",
+              "name": "第 1–9 章·共和扩张机制与吞并帝国反噬自由的“双重衰败原因”",
+              "title": "《罗马盛衰原因论》第 1–9 章·共和扩张机制与吞并帝国反噬自由的“双重衰败原因”",
+              "location": "Considérations, Chs. I–IX（尤 Ch. VIII 党争和谐与 Ch. IX《罗马衰败的两大原因》）",
+              "text": "前 8 章剖析罗马共和国何以所向披靡：它从不因暂败求和、善于向强敌（从萨莫奈人到迦太基海军）虚心仿造精良武器与阵法、并将战利土地均分给自耕公民兵；而在第 8 章，孟德斯鸠沿袭马基雅维利指出，凡是拥有真正政治自由的国家都不可能死寂无声，罗马平民与贵族的合法纷争正如音乐中不谐和音彼此呼应，共同汇成自由共和国的**总体和谐**。然而**第 9 章《罗马衰败的两大原因》**笔锋直转，揭露这一扩张机器的宿命反噬：其一，**帝国疆域过度膨胀**——远征亚非迫使将领长期掌握重兵与行省财政，士兵不再是保卫家园的公民，而是只认苏拉、庞培与凯撒军饷的职业雇佣武装；其二，**意大利各邦普遍获授公民权后，罗马城失去了单一城邦的精神凝聚力**，涌入元老院与公民大会的庞杂人群令原有城市自治机制彻底失灵，党争遂由立法辩论蜕变为流血内战与军事独裁。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/montesquieu/",
+              "readingNote": {
+                "title": "精读要点：从“自由城邦”到“军事帝国”——为何共和制与无止境帝国扩张天生不相容？",
+                "summary": "罗马不是因为外敌太强或道德偶然败坏而丧失自由，而是因为城邦共和制的尺度极限被世界帝国的领土野心从内部撑破。",
+                "location": "Considérations, Ch. VIII（平民与贵族分歧）与 Ch. IX（帝国疆域与公民权扩张的双重反噬）",
+                "closeReading": "第 8–9 章不仅是对罗马史的经典诊断，更是 18 世纪欧美宪政辩论的直接教材：1）**对“小国共和”律的实证奠基**：孟德斯鸠由此总结出著名的政体尺度对应——共和国宜小、君主国宜中、大帝国极易坠入专制（后来系统写入《论法的精神》卷 8 第 16–20 章）；正是为了破解“大领土必毁共和”的孟德斯鸠魔咒，美国制宪者麦迪逊在《联邦党人文集》第 9–10 篇专门借联邦制与代议分权回应并升级了孟德斯鸠的命题；2）**告别崇古政治幻想**：孟德斯鸠特意通过罗马教训告诫欧洲同时代人，不要拿古罗马的军事尚武和对外征服当作现代国家的理想样板——现代自由国家的生命力不在于吞并邻邦，而在于温和宪制与互利商业。",
+                "sources": [
+                  {
+                    "label": "SEP · Baron de Montesquieu §2",
+                    "url": "https://plato.stanford.edu/entries/montesquieu/"
+                  },
+                  {
+                    "label": "SEP · Republicanism",
+                    "url": "https://plato.stanford.edu/entries/republicanism/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "montesquieu:work:romans:sec:ch18-general-causes",
+              "kind": "chapter",
+              "name": "第 18 章·驳“命运主宰世界”与历史的一般道德/物理原因",
+              "title": "《罗马盛衰原因论》第 18 章·驳“命运主宰世界”与历史的一般道德/物理原因",
+              "location": "Considérations, Ch. XVIII（1734）",
+              "text": "在追踪罗马帝国分裂、雇佣蛮族入伍与军政崩解之际，**第 18 章**凝练出孟德斯鸠历史哲学最著名的方法论宣言：**“统治世界的并不是命运（fortune）。问一问罗马人就知道了：当他们遵循某一恒定政略时，接连不断的都是胜利；而当他们改行另一套政略时，接连不断的便都是溃败。在每一个君主国与国家中，都存在着一些一般原因——或是道德的，或是物理的——正是它们促使国家兴起、维系或倾覆。一切偶然事件都受制于这些原因；如果一场战役的偶然失利毁灭了一个国家，那必然是因为早就存在着一种一般原因，使得这个国家注定会因区区一战之败而亡。一言以蔽之，决定大局的主流趋势会裹挟着全部细枝末节的偶发事件一并前行。”**",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/montesquieu/",
+              "readingNote": {
+                "title": "精读要点：“偶然战役毁灭国家”背后的结构因果论——近代历史社会学的破晓宣言",
+                "summary": "孟德斯鸠既告别了神学天意史观，也告别了把历史说成帝王奇闻与战场偶发的编年史习气，主张透过偶发表面挖掘深层制度与社会结构原因。",
+                "location": "Considérations, Ch. XVIII（一般道德原因与物理原因支配偶然事件）",
+                "closeReading": "第 18 章这短短数行在现代社会科学史上分量极重：1）**因果分层方法**：孟德斯鸠并非否认历史中存在偶然事件（如某场瘟疫、某位将领阵亡或某场败仗），而是区隔了**触发性的近因（偶然事件）**与**决定脆弱性的深层一般原因**——健康的罗马共和国在坎尼惨败损失数万主力后仍能迅速重整旗鼓击败汉尼拔，而肌体朽坏的晚期帝国却在一次边境溃败后轰然倒塌，差别正在于制度韧性与一般民情结构；2）**承前启后的社会学脉络**：雷蒙·阿隆在《社会学主要思潮》中把孟德斯鸠尊为社会学第一位奠基人，正是着眼于他将浩繁杂乱的历史现象还原为可把握的“一般原因”与类型规律——这一分析范式上承亚里士多德经验比较，下启托克维尔《旧制度与大革命》及现代比较历史社会学。",
+                "sources": [
+                  {
+                    "label": "SEP · Baron de Montesquieu §§2, 4",
+                    "url": "https://plato.stanford.edu/entries/montesquieu/"
+                  },
+                  {
+                    "label": "SEP · Enlightenment",
+                    "url": "https://plato.stanford.edu/entries/enlightenment/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "montesquieu:work:defense",
+          "title": "《论法的精神》辩护",
+          "aliases": [
+            "Défense de l'Esprit des lois"
+          ],
+          "year": "1750",
+          "maturity": "guided",
+          "description": "孟德斯鸠针对詹森派刊物《教会新闻》指责《论法的精神》宣扬斯宾诺莎自然神论、气候决定论与反基督教倾向所撰写的机智辩驳文本。全书分三部，逐条澄清自己考察自然原因绝非否定自由意志与神圣启示，清晰界定了政治法学家分析社会规律与神学家论争教义的学科边界，展现出高度克制却犀利反讽的启蒙辩术。",
+          "attribution": "1750 年日内瓦初版，回应 1749 年詹森派与耶稣会神学评论者的连番指控",
+          "edition": "共三部；法文标准本 Pléiade 卷 II",
+          "catalog": "https://plato.stanford.edu/entries/montesquieu/",
           "readingNote": null,
           "sections": []
         }
@@ -23110,62 +28329,517 @@ window.philosophyAtlasData = {
       "shortName": "奥卡姆的威廉",
       "latin": "William of Ockham",
       "aliases": [
-        "奥卡姆"
+        "奥卡姆",
+        "不可战胜博士"
       ],
       "born": 1287,
       "died": 1347,
       "dates": "约1287–1347",
       "era": "medieval",
       "domain": "religion",
-      "maturity": "catalog",
-      "summary": "晚期中世纪经院哲学的颠覆者与近代经验认识论先声。奥卡姆以彻底唯名论和简约原则（“如无必要，勿增实体”）扫清共相实体预设，强调对个别事物的直接“直观认识”，并在政治上捍卫世俗皇权独立于教宗干涉。",
+      "maturity": "deep",
+      "summary": "十四世纪最富颠覆力的方济各会逻辑学家、神学家与政治思想家。早年在牛津与伦敦期间，他以彻底唯名论、心理语言语义学和简约原则（“奥卡姆剃刀”）扫清司各脱的共同本性与形式区分，确立对个别实存的“直观认识”并借神圣“绝对权力／常规权力”凸显受造秩序的根本偶然性；1328 年因神贫论战流亡慕尼黑后，他全力转向政教哲学，批驳教宗绝对全权、捍卫世俗皇权独立与主观自然权利，开启近代经验论与宪政思想之先声。",
+      "scopeNote": "奥卡姆的学术生涯清晰地以 1328 年逃离阿维尼翁教廷为分水岭。前期（约 1317–1325）在牛津与伦敦写成神学与哲学巨著：《彼得·隆巴德〈语录〉卷一评注定本》（Ordinatio）与卷二至四《讲演记录》（Reportatio）、《亚里士多德〈工具论〉与〈物理学〉注疏》、系统逻辑杰作《逻辑大全》（Summa Logicae）以及汇总伦敦公开辩论的《自由辩论集》（Quodlibeta Septem）。后期（1328–1347）在神圣罗马皇帝路易四世庇护下的慕尼黑写成《九十日作》《论教宗权力的八个问题》《暴政简论》及鸿篇巨制《对话录》（Dialogus），由早期经院逻辑大师蜕变为欧洲最具影响力的教会限权与自然法论辩家。",
       "source": "https://plato.stanford.edu/entries/ockham/",
+      "additionalSources": [
+        {
+          "label": "IEP · William of Ockham",
+          "url": "https://iep.utm.edu/ockham/"
+        },
+        {
+          "label": "SEP · Medieval Theories of Terms",
+          "url": "https://plato.stanford.edu/entries/medieval-terms/"
+        },
+        {
+          "label": "SEP · Nominalism in Metaphysics",
+          "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/"
+        },
+        {
+          "label": "SEP · Medieval Political Philosophy",
+          "url": "https://plato.stanford.edu/entries/medieval-political/"
+        }
+      ],
+      "corpus": {
+        "note": "奥卡姆哲学与神学著作的权威校勘全集由美国圣博纳文图拉大学圣方济各研究院编纂出版，分《哲学全集》（Opera Philosophica, OPh, 7 卷, 1974–1988，卷一即《逻辑大全》）与《神学全集》（Opera Theologica, OTh, 10 卷, 1967–1986，卷九即《自由辩论集》）。政治著作由曼彻斯特大学出版社与英国学术院先后刊行《政治全集》（Opera Politica, 4 卷, H. S. Offler 等编），巨著《对话录》由英国学术院主持拉英对照评注版与在线全文库（John Kilcullen 等编）。《逻辑大全》与《自由辩论集》英译通行 Michael J. Loux、Alfred J. Freddoso & Francis E. Kelley 等译本；中译选介可参赵敦华、吴天岳与近年来国内中世纪哲学译丛。",
+        "references": [
+          {
+            "label": "SEP · William of Ockham 主条目",
+            "url": "https://plato.stanford.edu/entries/ockham/"
+          },
+          {
+            "label": "British Academy · William of Ockham's Dialogus 拉英评注在线库",
+            "url": "https://www.ockhamdialogus.net/"
+          },
+          {
+            "label": "IEP · William of Ockham",
+            "url": "https://iep.utm.edu/ockham/"
+          },
+          {
+            "label": "SEP · Mental Representation in Medieval Philosophy",
+            "url": "https://plato.stanford.edu/entries/representation-medieval/"
+          }
+        ]
+      },
       "keywords": [
-        "唯名论",
+        "彻底唯名论",
         "奥卡姆剃刀",
+        "心理语言",
+        "词项指代理论",
         "直观认识",
-        "政教分界"
+        "绝对权力与常规权力",
+        "政教分界与自然权利"
+      ],
+      "featuredWorkTitles": [
+        "逻辑大全",
+        "自由辩论集",
+        "对话录",
+        "论教宗权力的八个问题"
       ],
       "themes": [
         {
           "id": "ockham:theme:nominalism-razor",
-          "title": "彻底唯名论与简约原则",
-          "guide": "世间实际存在的唯有具体个别事物，共相只是心智或语言中用以指称相似个体的符号；以此大幅削减中世纪繁复的中间实体设定。",
+          "title": "彻底唯名论、概念符号与简约原则",
+          "guide": "断言心外世界只存在不可还原的具体个别事物，彻底否决柏拉图理念、阿奎那温和实在论乃至司各脱的“共同本性”与“形式区分”；遵循方法论简约原则（“无必要不预设多数”，后称奥卡姆剃刀），将共相归结为自然指意多个相似个体的心灵概念，并把亚里士多德十范畴的实在承诺压缩至仅个别实体与个别性质两类。",
+          "workIds": [
+            "ockham:work:summa-logicae",
+            "ockham:work:quodlibeta"
+          ]
+        },
+        {
+          "id": "ockham:theme:mental-language-supposition",
+          "title": "心理语言、词项指代与命题真值语义",
+          "guide": "将日常口语与书面文字从属于全人类共通、由自然因果形成的“心理语言”（oratio mentalis），并区分“绝对词项”与“内涵词项”；借人称指代、简单指代与质料指代的严密“指代理论”（suppositio），在绝不预设共相实体的前提下为全称命题、关系命题与亚里士多德三段论确立严谨真值条件。",
           "workIds": [
             "ockham:work:summa-logicae"
           ]
         },
         {
           "id": "ockham:theme:intuitive-cognition",
-          "title": "直观认识与神圣绝对大能",
-          "guide": "将知识的根基建立在对当下个别实存的直接“直观认识”上，同时追问上帝凭绝对大能是否能在无对象时引发类似印象，悄然预告笛卡尔怀疑论。",
+          "title": "直观与抽象认识、绝对权力与常规权力",
+          "guide": "挥动剃刀废除经院心理学冗余的“可感影像／理智影像”（species）中介，将经验偶然知识的根基立于心智对个别对象的直接“直观认识”；进而借助神圣“绝对权力”（逻辑无矛盾即可为）与“常规权力”（上帝已确立的自然与救恩法则）之别，剖析无对象直观与因果偶然性的极限问题，却坚持上帝不会借此欺骗自然秩序中的真判断。",
           "workIds": [
-            "ockham:work:summa-logicae",
-            "ockham:work:quodlibeta"
+            "ockham:work:quodlibeta",
+            "ockham:work:summa-logicae"
+          ]
+        },
+        {
+          "id": "ockham:theme:church-state-rights",
+          "title": "政教分界、教宗限权与主观自然权利",
+          "guide": "流亡慕尼黑期间系统反击教宗若望二十二世的“教宗绝对全权”（plenitudo potestatis）主张，论证教宗与大公会议皆可堕入异端，世俗皇权直接出自自然法与人民同意而非教宗恩赐；更从方济各会神贫论战中的“事实使用”与“使用权”之辨出发，结合三重自然法学说，锻造出以个体合法权能为核心的近代“主观权利”先声。",
+          "workIds": [
+            "ockham:work:dialogus",
+            "ockham:work:octo-quaestiones"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "ockham:theme:nominalism-razor",
+          "to": "ockham:theme:mental-language-supposition",
+          "label": "语义重构",
+          "note": "彻底清除了心外共相实体与多余范畴后，科学普遍命题何以成立、关系语词何以为真，全部转由“心理语言”符号机制与词项在命题中的“指代理论”承接解答。"
+        },
+        {
+          "from": "ockham:theme:nominalism-razor",
+          "to": "ockham:theme:intuitive-cognition",
+          "label": "认识论瘦身",
+          "note": "简约原则同样砍掉了横亘在主体与外物之间的“理智影像”和“共同本性”滤镜，使人类理智得以直接与当下实存的个别事物相遇，形成无中介的直观认识。"
+        },
+        {
+          "from": "ockham:theme:intuitive-cognition",
+          "to": "ockham:theme:church-state-rights",
+          "label": "个体与偶然性",
+          "note": "自然秩序与神圣救恩皆出于上帝自由意志的偶然设立而非封闭必然等级链——这种反实体化、重个体自由的视野延伸至政治领域，催生了基于自然衡平与被治者同意的限权政体观。"
+        },
+        {
+          "from": "ockham:theme:mental-language-supposition",
+          "to": "ockham:theme:church-state-rights",
+          "label": "法权语义剖析",
+          "note": "奥卡姆在慕尼黑政教论战中屡屡动用逻辑语义分析工具，拆解“教会”“全权”“所有权”等抽象集体名词，防止论敌把抽象制度词项实体化为凌驾个体良知与权利的专断霸权。"
+        }
+      ],
       "works": [
         {
           "id": "ockham:work:summa-logicae",
           "title": "逻辑大全",
-          "aliases": [],
+          "aliases": [
+            "Summa Logicae",
+            "逻辑总论"
+          ],
           "year": "约1323",
-          "maturity": "guided",
-          "description": "系统建立中世纪词项指代理论与唯名论语义学，彻底改写逻辑学与形而上学的边界。",
-          "source": "https://scholarworks.iu.edu/dspace/bitstream/handle/2022/18966/OCKHAM.pdf?isAllowed=y&sequence=1",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "奥卡姆最系统的逻辑与语义学杰作，分“词项论”“命题论”“推理与证明论”三部。全书以心理语言为根基、以指代理论为枢纽、以唯名论与简约原则重铸亚里士多德《工具论》全部议题，不仅彻底改写了中世纪共相论战与范畴学说，也预告了当代分析哲学的语言转向与本体论节俭纲领。",
+          "edition": "全三部（Partes I–III，第 3 部再分四篇）；圣方济各研究院校勘本 Opera Philosophica I（P. Boehner, G. Gál & S. Brown 编，1974）；英译 Michael J. Loux（Part I, 1974）与 Alfred J. Freddoso & Henry Schuurman（Part II, 1980）",
+          "source": "https://plato.stanford.edu/entries/ockham/",
+          "catalog": "https://plato.stanford.edu/entries/medieval-terms/",
+          "additionalSources": [
+            {
+              "label": "SEP · Medieval Theories of Terms",
+              "url": "https://plato.stanford.edu/entries/medieval-terms/"
+            },
+            {
+              "label": "SEP · Medieval Theories of the Categories",
+              "url": "https://plato.stanford.edu/entries/medieval-categories/"
+            },
+            {
+              "label": "SEP · Medieval Theories of the Syllogism",
+              "url": "https://plato.stanford.edu/entries/medieval-syllogism/"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：如何用一套纯粹的“符号指代逻辑”把臃肿的经院形而上学削成极简本体论？",
+            "summary": "《逻辑大全》绝非干巴巴的规则手册，而是一场以语义学重写本体论的哲学革命：奥卡姆证明，只要弄懂词项在命题中如何指代个体，就完全不必为形容词、关系词和共相虚构神秘实体。",
+            "location": "Summa Logicae, Partes I–III（OPh I:1–845）",
+            "closeReading": "全书三部环环相扣：**第 1 部（词项论，77 章）**从书写、口语与心理三层词项出发，借第 10 章“绝对词项 vs 内涵词项”拆解抽象名词，于第 14–17 章集中击溃包括司各脱在内的诸种共相实在论，于第 40–62 章将亚里士多德十范畴削减为仅实体与性质两类心外实在，并在第 63–77 章筑起中世纪最精严的“指代理论”；**第 2 部（命题论，37 章）**直接用指代给出直言、模态、过去/未来时态命题的真值条件（“S 是 P”为真，当且仅当 S 与 P 指代同一个个体）；**第 3 部（推理论）**则系统覆盖直言与模态三段论、科学证明、一般推论（consequentiae）与谬误辨析。切记：奥卡姆并非宣称“共相只是嘴里发出的声音（flatus vocis）”，而是主张共相是**心灵中自然表意的真实概念行动**（成熟期“理智行动说”）。",
+            "sources": [
+              {
+                "label": "SEP · William of Ockham §2–3",
+                "url": "https://plato.stanford.edu/entries/ockham/"
+              },
+              {
+                "label": "SEP · Medieval Theories of Terms",
+                "url": "https://plato.stanford.edu/entries/medieval-terms/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "ockham:work:summa-logicae:sec:mental-language-terms",
+              "kind": "chapter",
+              "name": "第 1 部第 1–13 章·心理语言、自然符号与绝对／内涵词项",
+              "title": "《逻辑大全》第 1 部第 1–13 章·心理语言、自然符号与绝对／内涵词项",
+              "location": "Summa Logicae I, cc. 1–13（OPh I:7–47；心理语言 cc. 1–3；绝对与内涵词项 c. 10）",
+              "text": "开篇援引波爱修对亚里士多德《解释篇》的注疏，将词项与命题划分为**书写、口说与心理**（scriptus, prolatus, conceptus）三个层级：文字从属于语音，语音凭社会约定（ad placitum）从属于心灵中的**心理语言**（oratio mentalis）；而心理词项本身不靠人为约定，是在心智与外物直接接触时**自然表意**（naturaliter significat）的普遍思维符号，一切民族的心灵共享这套底层逻辑语法。随后第 10 章立下极富威力的**绝对词项**（terminus absolutus）与**内涵词项**（terminus connotativus）之分：“人”“白度”等绝对词项直接平等地指意各自所指的个别事物，并无名义定义；而“白的”“父亲”“因果”“相似”等内涵词项则一边首要指意某主体、一边附带暗示另一物或某种状态，须借**名义定义**（definitio quid nominis）展开，从而揭穿人们把内涵词项误当成独立实体的语言幻觉。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/ockham/",
+              "readingNote": {
+                "title": "精读要点：从“心理语言”到“内涵词项名义定义”——奥卡姆如何提前六百年实践逻辑分析？",
+                "summary": "这套看似技术性的词项分类，实则是奥卡姆拆解经院实在论与冗余范畴的手术刀：很多被当作独立实体的“关系”与“属性”，经名义定义还原后瞬间烟消云散。",
+                "location": "Summa Logicae I, c. 1（三层语言）；c. 10（绝对 vs 内涵词项）；c. 12（第一与第二意向）",
+                "closeReading": "精读前 13 章须注意三项核心思想史亮点：1）**告别“心灵图像（fictum）”转向“理智行动（intellectio）”**：早年在《牛津评注》初稿中，奥卡姆一度设想概念是心灵制造出的纯意向客体（fictum）；但在《逻辑大全》（I c.12）与《自由辩论集》中，他毅然用剃刀连 fictum 也一并削去，主张概念本身就是灵魂中实在发生的一个个别“理智认识行动”（qualitas animae）；2）**内涵词项与现代分析哲学**：诸如“白人”或“因果关系”并不指称实体之外的神秘“关系物”，名义定义将其翻译为关于具体实体与具体性质的逻辑陈述，其思路直逼罗素摹状词理论与当代哲学家福多（Jerry Fodor）的“思维语言假说”；3）**心理语言的精简特征**：奥卡姆指出心理语言只保留影响命题真值的语法特征（名词、动词、助词、数、格等），剔除口语中纯属装饰的同义词与词性变格。",
+                "sources": [
+                  {
+                    "label": "SEP · William of Ockham §2.1–2.2",
+                    "url": "https://plato.stanford.edu/entries/ockham/"
+                  },
+                  {
+                    "label": "SEP · Mental Representation in Medieval Philosophy §6",
+                    "url": "https://plato.stanford.edu/entries/representation-medieval/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ockham:work:summa-logicae:sec:universals-nominalism",
+              "kind": "chapter",
+              "name": "第 1 部第 14–17、40–51 章·共相唯名论、批司各脱与范畴精简",
+              "title": "《逻辑大全》第 1 部第 14–17、40–51 章·共相唯名论、批司各脱与范畴精简",
+              "location": "Summa Logicae I, cc. 14–17（OPh I:47–62）；I, cc. 40–51（OPh I:111–171）",
+              "text": "第 14–17 章向一切形式的共相实在论发动总攻：奥卡姆指出，心外存在的一切事物本身**必然在数上是一（即个别事物）**，根本无须再问“何种原则使它个体化”。如果心外真有某项单一共相同时内在于苏格拉底与柏拉图，那么当苏格拉底受谴责而柏拉图得救、或上帝毁灭苏格拉底时，同一共相将同时既存在又被毁灭、既受罚又蒙恩，陷入赤裸的逻辑矛盾。第 16 章更是正面锁定**邓斯·司各脱**的“共同本性”与“形式区分”：只要两个外延可被相反谓词区分，它们就绝不可能在受造物中实在同一——司各脱的“小于数的统一性”纯属自相矛盾的虚构。据此，第 40–51 章重解亚里士多德《范畴篇》，断言十范畴不是十种分立的心外实体类别，而是十类不同的词项表意方式；现实世界中真正独立存在的绝对物，唯有个别**实体**与个别**性质**（如个别白度与热），数量、关系、位置等皆是内涵词项。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/universals-medieval/",
+              "readingNote": {
+                "title": "精读要点：奥卡姆唯名论为何直击司各脱，以及“亚里士多德本人其实也是唯名论者”的大胆辩护",
+                "summary": "奥卡姆既不把共相变成空洞废话，也不把亚里士多德扫地出门，而是以极度严厉的矛盾律把“个体之外别无实在”贯彻到底。",
+                "location": "Summa Logicae I, c. 15（反实在论诸证）；c. 16（专驳司各脱）；c. 44（数量）；c. 49–51（关系）",
+                "closeReading": "细读这组章节需澄清两项经久流传的误解：1）**奥卡姆并不是“极端唯名论”（把共相说成无客观根据的任意标签）**：两个白物之所以同被心灵概念“白”所指意，并非出于人类随心所欲的贴标签，而是因为这两个个别白度之间本身具有客观的**相似性**，这种相似性不需要一个第三者“共相白性”来解释——两个白对象本身就足够构成“它们彼此相似”的真值使者；2）**“奥卡姆剃刀”的真实语境**：奥卡姆在《逻辑大全》I c.12 与范畴章节中反复援引“用更少便能做到之事，用更多去做便是徒劳”（Frustra fit per plura quod potest fieri per pauciora），他并不否认上帝可以凭绝对权力多造实体，而是坚持在**哲学解释与本体论承诺**上，凡单凭实体与性质即可真切解释的现象（如空间伸展、因果关系、运动），绝不可再凭空增设独立“数量物”或“关系物”。",
+                "sources": [
+                  {
+                    "label": "SEP · The Medieval Problem of Universals §8",
+                    "url": "https://plato.stanford.edu/entries/universals-medieval/"
+                  },
+                  {
+                    "label": "SEP · Medieval Theories of the Categories §4",
+                    "url": "https://plato.stanford.edu/entries/medieval-categories/"
+                  },
+                  {
+                    "label": "SEP · Nominalism in Metaphysics",
+                    "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ockham:work:summa-logicae:sec:supposition-truth",
+              "kind": "chapter",
+              "name": "第 1 部第 63–77 章与第 2 部第 2–4 章·词项指代理论与命题真值条件",
+              "title": "《逻辑大全》第 1 部第 63–77 章与第 2 部第 2–4 章·词项指代理论与命题真值条件",
+              "location": "Summa Logicae I, cc. 63–77（OPh I:193–238）；II, cc. 2–4（OPh I:249–266）",
+              "text": "废除心外共相之后，人们立刻质问：“‘人是一个种（species）’与‘所有人都会死’岂不都成了假话？”奥卡姆借精细的**指代理论**（suppositio，词项在命题语境中“替何物站立”）给出完美解答，将指代严分三类：**人称指代**（suppositio personalis）指词项代表其正常指意的具体个体（如“所有人都会死”中“人”指代苏格拉底、柏拉图等每一个体）；**简单指代**（suppositio simplex）在奥卡姆笔下彻底改写了实在论传统——它不再指代什么心外共相本性，而直接指代心灵中的那个**普遍概念本身**（如“人是一个种”意即“人”这一心理概念在逻辑分类上属于种词项）；**质料指代**（suppositio materialis）则指代语音或书面字形本身（如“‘人’是一个单音节词”）。借此他在第 2 部确立了极简的真值规则：一个肯定直言命题为真，无须任何“本质内属”，只需主词与谓词**指代同一个别事物**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/medieval-terms/",
+              "readingNote": {
+                "title": "精读要点：重写“简单指代”如何让唯名论完胜“科学只研究普遍者”的古典难题",
+                "summary": "实在论者总以“科学命题谈论种属而非具体个人”来逼迫唯名论就范，奥卡姆则以“简单指代指向心理概念、人称指代指向具体个体”的巧妙分流化解了千年困局。",
+                "location": "Summa Logicae I, c. 64（三种指代划分）；cc. 70–74（人称指代的下降规则）；II, cc. 2–4（真值条件）",
+                "closeReading": "精读指代理论可重点体会两处极其现代的逻辑洞察：1）**改造“简单指代”的哲学含金量**：像彼得·希斯帕努斯和瓦尔特·伯利等实在论逻辑学家认为，“人是一个种”里的“人”以简单指代指向“人性这一普遍实体”；奥卡姆反击，若此说为真，“苏格拉底是人”就会推出“苏格拉底是一个种”！而一旦将简单指代重新定义为**不带表意功能地指代心理概念自身**，既忠实保留了“人是一个种”为真，又彻底杜绝了共相实在化；2）**“向个体下降”（descensus ad singularia）规则（I cc.70–74）**：奥卡姆把全称、特称与混淆人称指代系统化为与逻辑合取（且）、析取（或）对应的单称命题展开规则，在没有现代量词符号的时代，已然构建出一套近乎等价于一阶谓词逻辑量化展开的语义机制。",
+                "sources": [
+                  {
+                    "label": "SEP · William of Ockham §3.2–3.3",
+                    "url": "https://plato.stanford.edu/entries/ockham/"
+                  },
+                  {
+                    "label": "SEP · Medieval Theories of Terms §4",
+                    "url": "https://plato.stanford.edu/entries/medieval-terms/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "ockham:work:quodlibeta",
           "title": "自由辩论集",
-          "aliases": [],
+          "aliases": [
+            "Quodlibeta Septem",
+            "七卷自由辩论集",
+            "自由问答集"
+          ],
           "year": "约1322–1325",
+          "maturity": "deep",
+          "description": "汇集奥卡姆在伦敦方济各会学院主持的七组公开自由辩论（后于阿维尼翁修订定稿），共 178 题。全书节奏明快、直击要害，集中呈现奥卡姆最成熟的认识论、自然哲学与神学思想：直观与抽象认识的严密区分、上帝“绝对权力”与“常规权力”的界碑、对“无对象直观”的精妙剖析，以及将剃刀原则施用于动力因果与关系范畴的经典论证。",
+          "attribution": "1322–1324 年辩论于伦敦方济各会学院，1324–1325 年在阿维尼翁等候教廷审查期间修订编定",
+          "edition": "七卷（Quodlibeta I–VII），圣方济各研究院校勘本 Opera Theologica IX（J. C. Wey 编，1980）；英译 Alfred J. Freddoso & Francis E. Kelley《Quodlibetal Questions》（Yale UP 1991 两卷本）",
+          "source": "https://iep.utm.edu/ockham/",
+          "catalog": "https://plato.stanford.edu/entries/ockham/",
+          "readingNote": {
+            "title": "全书导读：为什么想读懂最成熟、最锐利的奥卡姆，绕不开《自由辩论集》？",
+            "summary": "相比篇幅浩繁的《语录评注》，《自由辩论集》诞生于奥卡姆哲学成熟顶点，诸多早期立场（如放弃 fictum 概念论、澄清无对象直观的判断机制）皆在此定型。",
+            "location": "Quodlibeta Septem I–VII（OTh IX:1–786；Freddoso & Kelley 1991）",
+            "closeReading": "由于自由辩论面向听众即席发问，全书 178 题横跨神学、形而上学、心理学、伦理学与物理学，读时宜按专题主线切入：1）**认识论主线**聚焦 Quodl. I q.13、V q.5 与 VI q.6，看奥卡姆如何定义直观认识并回应对“神圣欺骗／怀疑论”的诘难；2）**神圣大能主线**必读 Quodl. VI q.1，厘清极易被后世曲解的“绝对权力 vs 常规权力”——它们绝非上帝口袋里两套交替使用的权力，而是“上帝在逻辑上原本能够做的一切”与“上帝自由承诺并一贯施行的现实法则”之间的区分；3）**剃刀与因果主线**紧盯 Quodl. IV q.1 与 VI q.12，观察奥卡姆如何只用“一物存在或呈现即随之出现他物”来界定动力因，同时剔除多余的“因果关系实体”。",
+            "sources": [
+              {
+                "label": "SEP · William of Ockham §4–5",
+                "url": "https://plato.stanford.edu/entries/ockham/"
+              },
+              {
+                "label": "IEP · William of Ockham §3–4",
+                "url": "https://iep.utm.edu/ockham/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "ockham:work:quodlibeta:sec:intuitive-abstractive",
+              "kind": "chapter",
+              "name": "卷一第 13 题与卷五第 5 题·直观认识与抽象认识的界定",
+              "title": "《自由辩论集》卷一第 13 题与卷五第 5 题·直观认识与抽象认识的界定",
+              "location": "Quodlibet I, q. 13（OTh IX:72–78）；Quodlibet V, q. 5（OTh IX:495–500）",
+              "text": "奥卡姆一扫经院心理学把感官与理智割裂、在心灵与外物间堆砌“可感影像／理智影像”（species）的繁琐惯例，于卷一第 13 题直言：理智本身同样能够**直接、首要地认识个别事物**，而一切关于偶然事实的明证知识皆奠基于**直观认识**（notitia intuitiva）。在卷五第 5 题中，他精炼地以“认知功能”而非“对象是否在场”来区隔两种简单认知：**直观认识**是使理智借此能够明证地判断“该物此刻存在”（若其存在）或“该物此刻不存在”（若其不存在），并知晓其当下偶然属性（如“苏格拉底此刻是白的”）的认知；而**抽象认识**（notitia abstractiva）则彻底抽离对象的实存与否，既不能凭之明证地断定对象存在，也不能明证地断定其不存在（例如回忆已逝友人或构想金座大山）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/ockham/",
+              "readingNote": {
+                "title": "精读要点：废除“影像（species）”中介与直接实在论——奥卡姆并非近代表象主义的始作俑者",
+                "summary": "通过把直观认识定义为与个别对象直接相遇而触发真判断的认知行动，奥卡姆既为自然经验科学奠定个体基础，也避免了“观念帷幕”把心灵封锁在内部图像中。",
+                "location": "Quodlibet I, q. 13（个别认知）；Quodlibet V, q. 5（直观与抽象区分）；参 Reportatio II, qq. 12–13",
+                "closeReading": "细读这两题须辨明奥卡姆与司各脱及笛卡尔的双重距离：1）**为何删去司各脱保留的 species？**司各脱虽已区分直观与抽象认识，但在抽象认识与记忆中仍保留“理智影像”作媒介；奥卡姆按剃刀原则反问：一个不在场的物体既可通过自然因果（光、感官、直观行为）在灵魂中直接留下**习惯（habitus）**以供日后抽象回忆，再在对象与心灵之间夹塞一层看不见的“影像复制品”纯属画蛇添足，反而会遮蔽外物本身；2）**直接实在论底色**：直观认识不是“先看脑中图像再猜外面有没有物”，而就是灵魂直接指向外部个体本身的认知行动，正因这一因果直接性，奥卡姆主张经验科学的起点绝非空洞共相，而是可反复核验的具体单称观察命题。",
+                "sources": [
+                  {
+                    "label": "SEP · William of Ockham §4.1",
+                    "url": "https://plato.stanford.edu/entries/ockham/"
+                  },
+                  {
+                    "label": "SEP · Mental Representation in Medieval Philosophy §6",
+                    "url": "https://plato.stanford.edu/entries/representation-medieval/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ockham:work:quodlibeta:sec:potentia-absoluta",
+              "kind": "chapter",
+              "name": "卷六第 1、6 题·绝对权力、常规权力与无对象直观之辨",
+              "title": "《自由辩论集》卷六第 1、6 题·绝对权力、常规权力与无对象直观之辨",
+              "location": "Quodlibet VI, q. 1（OTh IX:585–589）；Quodlibet VI, q. 6（OTh IX:604–607）",
+              "text": "卷六第 1 题系统澄清了晚期中世纪最具爆炸力的神学区分：**上帝的绝对权力**（potentia absoluta）与**常规权力**（potentia ordinata）。奥卡姆明确警示，这绝不意味着上帝拥有两种彼此冲突的权力，好像上帝有时守法、有时违规；实则上帝只有一种权力，“绝对权力”仅指上帝在不违背逻辑矛盾律的前提下**原则上能够做的一切**，“常规权力”则指上帝按自己自由立定的自然秩序与救恩律法**实际意愿去做的事**。卷六第 6 题随即以此叩击认识论极限：既然外部对象与心灵中的直观认知是两件**实在相异的绝对物**，上帝凭绝对权力能否在毁灭该对象后仍单独维系心灵中对它的直观认识？奥卡姆回答“可以”——但他紧接着给出令人拍案的防怀疑论转折：倘若上帝果真超自然地引发对**不存在之物**的直观认识，该直观按本性只会令理智明证地判断**“该物并不存在”**，绝不会迫使理智把不存在之物错判为存在！",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/ockham/",
+              "readingNote": {
+                "title": "精读要点：把奥卡姆简单贴成“笛卡尔式恶魔怀疑论鼻祖”为何是严重的思想史误读？",
+                "summary": "奥卡姆确实打开了“上帝大能可以脱离外物单独维系心理状态”的思辨闸门，但他本人竭力区分“超自然直觉非存在”与“引发虚假信念”，坚守自然秩序的认识可靠度。",
+                "location": "Quodlibet VI, q. 1（绝对/常规权力）；q. 6（无对象直观）；参 Quodlibet V, q. 5",
+                "closeReading": "精读卷六第 1、6 题能一眼识破旧哲学史教科书里广为流传的“奥卡姆怀疑论神话”：1）**对“无对象直观”的严密防线**：在自然秩序（常规权力）下，直观认识必须由实存对象本身引发，故必然导向“对象存在”的真判断；即便上帝凭绝对权力在无对象时直接造成该直观认知（例如先知看见尚未出现的异象，或上帝抹去星辰却保留视觉行动），按直观认识的定义，理智此时看到的恰恰是“某物不在场”的明证真判断，而非虚假幻觉；2）**真正的怀疑论隐患在哪里？**奥卡姆在别处（如 Quodl. V q.5）确实承认上帝凭绝对权力也可以直接制造一个错误的“信念／同意行为”，只是那已不再叫明证的“直观认识”——恰是这个逻辑缺口，后来经由沙特雷的瓦尔特、奥特雷库尔的尼古拉不断发酵，最终在三个世纪后借笛卡尔《第一哲学沉思集》中“全能欺骗者”假设彻底引爆近代认识论危机。",
+                "sources": [
+                  {
+                    "label": "SEP · William of Ockham §4.1–4.2",
+                    "url": "https://plato.stanford.edu/entries/ockham/"
+                  },
+                  {
+                    "label": "IEP · William of Ockham §4",
+                    "url": "https://iep.utm.edu/ockham/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ockham:work:quodlibeta:sec:razor-causality",
+              "kind": "chapter",
+              "name": "卷四第 1 题与卷六第 12 题·奥卡姆剃刀、动力因与关系去实体化",
+              "title": "《自由辩论集》卷四第 1 题与卷六第 12 题·奥卡姆剃刀、动力因与关系去实体化",
+              "location": "Quodlibet IV, q. 1（OTh IX:293–301）；Quodlibet VI, q. 12（OTh IX:629–632）；参 Quodlibet II, q. 1",
+              "text": "经院自然哲学常将“因果联结”想象为附着于原因与结果之间的某种神秘“因果关系实体”（relatio realis）或流动传递的“影响物”（influentia）。奥卡姆在卷四第 1 题中给出极具经验主义锋芒的**动力因定义**：所谓动力因，无非是**“只要它存在或在场，便随之自然出现另一物”**（illud ad cuius esse sive praesentiam sequitur aliud）；由于原因与结果是两件实在相异的绝对物，我们绝不能单凭对原因的先验概念分析就逻辑推导出必然结果，而必须借助反复的**经验观察与对照排除**（如观察到有火则热、无火则不热）方可确认自然因果。卷六第 12 题进而直接挥起**奥卡姆剃刀**剖析动力因果关系本身：除了火、木柴以及木柴中新生出的热这些个别实体与绝对性质之外，根本无须在它们之间额外预设一个名叫“因果性”的独立小实体（res）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/ockham/",
+              "readingNote": {
+                "title": "精读要点：从“经验恒常伴随”到“剃刀削关系”——奥卡姆与休谟之间的深刻异同",
+                "summary": "奥卡姆提前四百年以经验观察和逻辑偶然性重塑因果认知，却依然坚定承认自然物拥有真实的次级因果效能，而非彻底偶因论或休谟式心理习惯论。",
+                "location": "Quodlibet IV, q. 1（动力因定义）；Quodlibet VI, q. 12（因果关系非独立实体）；参 Ordinatio Prol. q. 2",
+                "closeReading": "精读本节应牢记两点精细区分：1）**批“关系实体”，并非否认“关系事实”**：说“因果关系不是一项独立于因果双方的 res”，并不是说世界是一盘毫无联系的散沙，而是说“火引起热”这一命题之所以为真，其全部实在根据就在于火、热以及热在火在场时真实生起的事实，无须再虚构一条看不见的“关系胶水”；2）**奥卡姆不是偶因论者（区别于安萨里与奥特雷库尔）**：虽然上帝凭绝对权力随时可以阻断火烧木柴（例如圣经中火窑未伤三青年），但在常规自然秩序下，奥卡姆明确承认火确实拥有引发热的真实自然因果能力，只是人类无法单靠先天演绎、而必须靠控制变量的经验归纳（类似后世密尔求同求异法的雏形）去发现这些自然规律。",
+                "sources": [
+                  {
+                    "label": "SEP · William of Ockham §4.3 & §5",
+                    "url": "https://plato.stanford.edu/entries/ockham/"
+                  },
+                  {
+                    "label": "IEP · William of Ockham §3",
+                    "url": "https://iep.utm.edu/ockham/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ockham:work:dialogus",
+          "title": "对话录",
+          "aliases": [
+            "Dialogus",
+            "Dialogus inter magistrum et discipulum",
+            "关于教宗与皇帝权力的对话录"
+          ],
+          "year": "约1334–1346",
+          "maturity": "deep",
+          "description": "奥卡姆流亡慕尼黑期间以“师徒问答”体裁倾力撰写的庞大政治—教会法哲学巨著（未完成三部曲）。面对教宗若望二十二世与本笃十二世对神贫教义和世俗皇权的强势干预，奥卡姆借“老师”客观列举各方意见的辩证笔法，系统论证教宗可错论、信徒个体良知对抗异端教宗的权利、帝国权力独立于教廷的合法性，以及著名的“三重自然法”与政治衡平原则。",
+          "attribution": "流亡巴伐利亚慕尼黑期间分阶段写作，全书计划三部（第 3 部计划九篇，仅完成前两篇），通篇以匿名“老师（Magister）与学生（Discipulus）”问答展开",
+          "edition": "英国学术院（British Academy）Auctores Britannici Medii Aevi 评注本与在线拉英对照全本（John Kilcullen, George Knysh, Volker Leppin 等编）",
+          "source": "https://www.ockhamdialogus.net/",
+          "catalog": "https://plato.stanford.edu/entries/medieval-political/",
+          "readingNote": {
+            "title": "全书导读：为何奥卡姆在《对话录》里刻意隐藏“老师”的唯一立场，却写出了中世纪最具颠覆性的宪政蓝本？",
+            "summary": "以“只列举各派理由、请读者自行分辨真理”的客观辩证体例，《对话录》既规避了独断论陷阱，又为宗教改革的教宗可错论与近代自然法契约论埋下了丰厚火种。",
+            "location": "1 Dialogus（7 卷）；2 Dialogus；3.1 Dialogus（4 卷）& 3.2 Dialogus（3 卷）",
+            "closeReading": "阅读《对话录》须先识破其独特修辞策略与三部架构：1）**“老师不替学生做决定”的写法**：学生要求老师不要直接宣布己见，而把正反各方论证都忠实摆上台面，以免读者因作者权威而非理据盲从——这一写法看似中立，实则每当触及教宗全权论时，反驳论证总是绵密犀利、直抵要害；2）**三部核心议题**：第 1 部（1 Dial.）彻底重塑“何为异端”与“谁能审判异端教宗”，打破教廷自我裁判的闭环；第 2 部直斥若望二十二世关于死后荣福直观的争议言论；第 3 部第 1 篇与第 2 篇（3.1 & 3.2 Dial.）则将焦点转向教会宪政与罗马帝国权力，于 3.2 Dial. 卷三第 6 章给出影响深远的“三重自然法”理论，把政府、私有财产与法律正当性全部回溯至自然理性与共同体同意。",
+            "sources": [
+              {
+                "label": "British Academy · Ockham's Dialogus 评注在线库",
+                "url": "https://www.ockhamdialogus.net/"
+              },
+              {
+                "label": "SEP · William of Ockham §7",
+                "url": "https://plato.stanford.edu/entries/ockham/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "ockham:work:dialogus:sec:papal-fallibility",
+              "kind": "chapter",
+              "name": "第 1 部卷五至卷六·教宗可错论、异端判准与教会代表性",
+              "title": "《对话录》第 1 部卷五至卷六·教宗可错论、异端判准与教会代表性",
+              "location": "1 Dialogus, Books 5–6（英国学术院评注版）",
+              "text": "面对教廷“教宗决断即普世教会无误真理”的强硬主张，奥卡姆在《对话录》第 1 部卷五至卷六展开系统拆解。他论证，**真教会**并非某个高踞神坛的抽象法人机构或罗马教廷官僚集团，按唯名论视野看，教会归根结底是由**一切真实持守正信的个别基督徒**所组成的共同体。因此，不仅教宗个人可能堕入顽固异端，连由主教们组成的**大公会议**（General Council）在历史上也曾犯错并无绝对无误保障；若教宗公然违背圣经明文与普世公认信条，任何有能力的基督徒——包括世俗君主、学者乃至普通信徒——皆有权也有义务公开揭露、抵制并经由合适程序予以罢黜，甚至在极端危机下，正统信仰哪怕仅靠一位普通女性（如昔日十字架下的圣母）或一名受洗婴孩也能得以延续。",
+              "editorialPassage": true,
+              "reference": "https://www.ockhamdialogus.net/",
+              "readingNote": {
+                "title": "精读要点：当唯名论遭遇教会法——“教会无非是个别信徒之和”的激进宪政后果",
+                "summary": "奥卡姆打破了“教宗—大公会议”垄断真理解释权的制度神话，把信仰护卫权分散回具备良知与理性判断的全体信徒共同体，直通后世公会议运动与宗教改革。",
+                "location": "1 Dialogus, Book 5, cc. 1–35（谁可能犯错）；Book 6, cc. 1–100（罢黜异端教宗的程序）",
+                "closeReading": "细读第 1 部卷五至卷六可见奥卡姆早期逻辑思想与晚期政治思想的隐秘血脉：1）**反集体实体化**：教廷法学家将教会与教宗职权神圣化为凌驾于个别成员之上的神秘整体，奥卡姆却坚持集体只是由真实个体构成的集合，故无所谓独立于具体信徒之外永不犯错的官僚机关；2）**区别于马西利乌斯与公会议至上论**：奥卡姆既反对教宗绝对专制，也没有像某些激进公会议派那样把“绝对无误”简单从教宗手里转交给大公会议——他清醒地看到任何人类代表机构都可能被收买或误导，因而把最终护栏置于圣经、普世共识与危机时刻个体挺身而出的**合法反抗权**；3）**历史回响**：马丁·路德年轻时深受奥卡姆派熏陶，并在莱比锡辩论中公开质疑教宗与大公会议皆可出错，其思想脉络正可上溯至此。",
+                "sources": [
+                  {
+                    "label": "British Academy · Ockham's Dialogus",
+                    "url": "https://www.ockhamdialogus.net/"
+                  },
+                  {
+                    "label": "SEP · Medieval Political Philosophy §5",
+                    "url": "https://plato.stanford.edu/entries/medieval-political/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ockham:work:dialogus:sec:imperial-independence",
+              "kind": "chapter",
+              "name": "第 3 部第 1–2 篇·世俗皇权独立、限权牧职与被治者同意",
+              "title": "《对话录》第 3 部第 1–2 篇·世俗皇权独立、限权牧职与被治者同意",
+              "location": "3.1 Dialogus, Book 1；3.2 Dialogus, Books 1–2（英国学术院评注版）",
+              "text": "针对教廷坚称“世俗皇权系由教宗代理基督授予、教宗在属灵与世俗两界皆握有绝对全权（plenitudo potestatis）”的教皇至上论，奥卡姆在第 3 部展开有力反驳。他强调，基督福音本质上是**“自由之律法”**而非奴役之轭：教宗职权仅限于关乎灵魂得救的属灵牧养与教导，绝无权随意剥夺信徒或世俗君主固有的财产与自由权利，否则基督徒反而比旧约奴仆活得更加卑屈。相应地，罗马帝国的合法世俗统治权在基督降生之前即已存在（基督本人亦曾顺服凯撒缴税），其正当性并非来自教宗加冕授权，而是直接源自**自然法、历史演进与人民的自由同意**（consensus populi）；即便在极端紧急状态下教宗或皇帝可以临时介入对方辖区以救危局，那也纯属例外的紧急衡平（casualiter），而非日常常态管辖权。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/ockham/",
+              "readingNote": {
+                "title": "精读要点：从“福音是自由之律法”到世俗国家自主性——中世纪政教二元论的宪政转化",
+                "summary": "奥卡姆既不鼓吹君主神权专制，也不屈从教皇神权专制，而是以“服务共同善”和“不侵害既有权利”同时为教会与世俗皇权划出宪法边界。",
+                "location": "3.1 Dialogus, Book 1, cc. 1–17（教会最佳政体与福音自由）；3.2 Dialogus, Book 1, cc. 18–27（皇权起源与人民同意）",
+                "closeReading": "精读第 3 部前两篇须避免把奥卡姆简单归为“皇帝御用文人”：1）**对皇权同样设限**：在 3.2 Dial. 中，皇帝的权力虽不来自教宗，却绝不是无限专断的——君主之设只为维护共同善（bonum commune）、惩恶扬善，一旦皇帝践踏自然法与臣民既有权利，共同体便有权纠偏甚至废黜；2）**“常态（regulariter）”与“偶发紧急（casualiter）”的精妙区分**：奥卡姆极具政治现实感，承认常规分权体制面对突发崩溃时不能坐视不管（例如无世俗执法者时教会可临时维持秩序，教廷陷于异端瘫痪时皇帝可协助召集公会议），但坚决防止把危机时的例外干预偷换成常态的“绝对全权”——这一思维方式极具现代紧急状态法与分权制衡精神。",
+                "sources": [
+                  {
+                    "label": "SEP · William of Ockham §7",
+                    "url": "https://plato.stanford.edu/entries/ockham/"
+                  },
+                  {
+                    "label": "British Academy · Ockham's Dialogus",
+                    "url": "https://www.ockhamdialogus.net/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ockham:work:dialogus:sec:natural-rights-equity",
+              "kind": "chapter",
+              "name": "第 3 部第 2 篇卷三第 6 章·三重自然法、私有产权与政治衡平",
+              "title": "《对话录》第 3 部第 2 篇卷三第 6 章·三重自然法、私有产权与政治衡平",
+              "location": "3.2 Dialogus, Book 3, Ch. 6（英国学术院评注版；参《九十日作》与《暴政简论》III.7–14）",
+              "text": "在追问罗马人民究竟凭何种法律拥有选举教宗与立君之权时，奥卡姆借“老师”之口提出流芳后世的**三重自然法**（ius naturale）分类：第一重是符合永不谬误之自然理性的**绝对不可变自然法**（如不可偷盗、不可说谎），任何世俗或教会权威皆无权豁免；第二重是原初无罪状态下的**自然衡平法**，在此状态下一切大地资源归人类共有、无人奴役他人，直至人类堕落之后方因现实需要而容许划分私有财产与设立统治权；第三重则是**预设条件的推论自然法**（ex suppositione），即在预设了既定历史制度或紧急情境的前提下（如既已存在私有产权或暴政威胁），由自然理性必然推得的权利与义务（如归还寄存物、暴力自卫与建立合宜政体）。正是在此框架下，奥卡姆把罗马法的客观“法（ius）”推进为个体所享有的**合法权能（potestas licita）**，奠定了近代主观自然权利理论的基石。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/medieval-political/",
+              "readingNote": {
+                "title": "精读要点：从客观自然秩序到个体“合法权能”——奥卡姆在近代人权谱系中的关键枢纽",
+                "summary": "三重自然法巧妙解释了为何原初“万物共有、人人自由”的自然法竟然能合法地生出私有制、国家与契约政府，又为穷人在极端危难中保留了不可剥夺的生存使用权。",
+                "location": "3.2 Dialogus, Book 3, Ch. 6（三重自然法）；参《九十日作》（Opus nonaginta dierum）cc. 2, 61–65",
+                "closeReading": "细读卷三第 6 章（并结合奥卡姆在《九十日作》中对“事实使用”与“使用权”的辨析）可见其对近代政治哲学的深远馈赠：1）**解释社会制度的历史弹性**：第二重自然法守住了“原初自由与共有”的批判准绳，第三重“条件自然法”则说明，人类堕落后借共同同意创设的产权与政府既非神圣不可更改的永恒实体，也非毫无理性约束的强盗分赃，只要服务于共同善便具备自然法效力，但一旦情境剧变仍受第二重自然衡平制约；2）**主观权利的诞生**：在反驳若望二十二世“吃面包必然拥有面包所有权”的论战中，奥卡姆界定“自然使用权（ius utendi naturale）”是人凭自然所享有的**合法行使某行动的权能（potestas licita）**——它属于个体主体本身，即便放弃了可诉讼的民事所有权（dominium），人在危急饥馑中依自然法仍保有维持生命的不可让渡使用权，由此成为格劳秀斯与洛克自然权利论的重要先声。",
+                "sources": [
+                  {
+                    "label": "British Academy · Ockham's Dialogus",
+                    "url": "https://www.ockhamdialogus.net/"
+                  },
+                  {
+                    "label": "SEP · Medieval Political Philosophy §4–5",
+                    "url": "https://plato.stanford.edu/entries/medieval-political/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ockham:work:octo-quaestiones",
+          "title": "论教宗权力的八个问题",
+          "aliases": [
+            "Octo quaestiones de potestate papae",
+            "八问"
+          ],
+          "year": "约1340–1341",
           "maturity": "guided",
-          "description": "涵盖直观与抽象认识区分、自然因果偶然性及意志自由等关键论题的晚期经院名著。",
-          "readingNote": null,
+          "description": "奥卡姆慕尼黑时期应皇帝路易四世阵营所托撰写的八篇政教法权专题论辩，结构较《对话录》更为紧凑明晰。全书逐一剖析精神权力与世俗权力可否归于同一人、世俗皇权是否源于教宗、何为最佳政体（比较绝对王权与受法律制约的温和王权）以及德意志选帝侯选举即具合法皇权等核心宪政问题。",
+          "edition": "Opera Politica I（H. S. Offler 校勘，Manchester UP 1974 修订版）；英译选本见 A. S. McGrade & John Kilcullen《A Letter to the Friars Minor and Other Writings》（Cambridge UP 1995）",
+          "source": "https://plato.stanford.edu/entries/ockham/",
+          "catalog": "https://plato.stanford.edu/entries/medieval-political/",
+          "readingNote": {
+            "title": "导读提示：第 1 问与第 3 问——理解奥卡姆“温和限权政体”与政教分立最凝练的入门窗口",
+            "summary": "相较于百万言级别的《对话录》，《八问》以高度浓缩的经院问答体例正面回应了 14 世纪帝国与教廷争锋的全部法权焦灼点。",
+            "location": "Octo quaestiones de potestate papae, qq. 1–8（OPol I:13–217；尤见 q. 1 & q. 3）",
+            "closeReading": "全书八问中，**第 1 问**正面论证精神最高权力与世俗最高权力在常态下绝不应合并于一人之手（以免世俗政务腐化属灵牧职或神权吞噬公民自由）；**第 2 问**与**第 8 问**着力证明皇帝之权来自选帝侯代表人民的选举与上帝的普遍眷顾，绝无须等待教宗加冕批准方具法律效力；**第 3 问**借评注亚里士多德《政治学》系统权衡不同王权形态，清晰显露奥卡姆更推崇“受自然法、成文法与臣民权利制约”而非不受约束的专制主权。全书虽同样采取“列举各方观点”的谨慎体例，但立场脉络远比《对话录》集中，极适合与《对话录》互参。",
+            "sources": [
+              {
+                "label": "SEP · William of Ockham §7",
+                "url": "https://plato.stanford.edu/entries/ockham/"
+              },
+              {
+                "label": "SEP · Medieval Political Philosophy",
+                "url": "https://plato.stanford.edu/entries/medieval-political/"
+              }
+            ]
+          },
           "sections": []
         }
       ]
@@ -24974,45 +30648,257 @@ window.philosophyAtlasData = {
       "dates": "204–270",
       "era": "ancient",
       "domain": "metaphysics",
-      "maturity": "catalog",
-      "summary": "新柏拉图主义的伟大创立者。普罗提诺将柏拉图对话与亚里士多德理智论熔为一炉，建构出“太一 → 理智 → 灵魂 → 质料”的流溢与回归层级体系，成为奥古斯丁与伊斯兰哲学共同的形而上学母体。",
+      "maturity": "deep",
+      "summary": "晚期古代最具创造力的形而上学家与新柏拉图主义奠基人。普罗提诺自称不过是柏拉图的忠实诠释者，实则将柏拉图《理想国》“超越存在的善”、《巴门尼德篇》的“一”与亚里士多德自我思维理智熔为一炉，建构出“太一 → 理智 → 灵魂 → 感性世界与质料”的双活动流溢与回归层级体系；他对内在美、灵魂未降部分、时间本质与“恶即质料匮乏”的深刻阐发，经由拉丁与阿拉伯双轨成为奥古斯丁、法拉比、阿维森纳乃至文艺复兴与德国观念论共同的思想母体。",
+      "scopeNote": "普罗提诺约 204/205 年生于罗马帝国统治下的埃及，28 岁起在亚历山大里亚追随阿莫尼乌斯·萨卡斯（Ammonius Saccas）研习哲学十一年；243 年随罗马皇帝戈尔狄安三世东征波斯以访东方智慧，兵败后辗转至罗马设帐讲学（244–269），深受元老院贵族与皇帝加里恩努斯礼遇。据大弟子波菲利（Porphyry）所撰《普罗提诺传》（Vita Plotini）记载，普罗提诺直至近五十岁（253 年）方应门人请求动笔，且因目疾写完从不重读修订；其生前所作 54 篇专题论文由波菲利在约 301 年打乱写作时序、按“伦理与自然 → 宇宙与灵魂 → 理智 → 太一”的上升主题编为六组、每组九篇，定名《九章集》（Enneades），并附完整写作编年表。此外，《九章集》卷四至六的阿拉伯节译本在中世纪长期以托名《亚里士多德神学》（Theologia Aristotelis）流传，深刻塑造了整个伊斯兰哲学的新柏拉图底色。",
       "source": "https://plato.stanford.edu/entries/plotinus/",
+      "additionalSources": [
+        {
+          "label": "SEP · Neoplatonism",
+          "url": "https://plato.stanford.edu/entries/neoplatonism/"
+        },
+        {
+          "label": "SEP · The Problem of Evil",
+          "url": "https://plato.stanford.edu/entries/evil/"
+        },
+        {
+          "label": "IEP · Plotinus",
+          "url": "https://iep.utm.edu/plotinus/"
+        },
+        {
+          "label": "Project Gutenberg · Plotinos: Complete Works Vol. 1（Guthrie 英译）",
+          "url": "https://www.gutenberg.org/ebooks/42930"
+        }
+      ],
+      "corpus": {
+        "note": "希腊文标准校本为 Paul Henry 与 Hans-Rudolf Schwyzer 合作编订的 Plotini Opera（Editio Maior 1951–1973；牛津古典丛书 Editio Minor 三卷 1964–1982，简称 H–S¹ / H–S²），学界统一按“九章集卷号.篇号.章号.行数”（如 VI.9 [9].1.1–10，方括号为波菲利编年篇号）引证。权威现代英译并行两套：A. H. Armstrong 洛布古典丛书七卷希英对照本（Harvard UP 1966–1988）与 Lloyd P. Gerson 主编剑桥单卷全译本（Cambridge UP 2018），公版通行 Stephen MacKenna 与 Kenneth Sylvan Guthrie 译本；中文有石敏敏《九章集》全译本（中国社会科学出版社）。",
+        "references": [
+          {
+            "label": "SEP · Plotinus 主条目",
+            "url": "https://plato.stanford.edu/entries/plotinus/"
+          },
+          {
+            "label": "Project Gutenberg · Plotinos: Complete Works Vol. 1（含 I.6、VI.9 等）",
+            "url": "https://www.gutenberg.org/ebooks/42930"
+          },
+          {
+            "label": "Project Gutenberg · Plotinos: Complete Works Vol. 2",
+            "url": "https://www.gutenberg.org/ebooks/42931"
+          },
+          {
+            "label": "Project Gutenberg · Plotinos: Complete Works Vol. 4（含 III.7、V.3、I.8 等）",
+            "url": "https://www.gutenberg.org/ebooks/42933"
+          }
+        ]
+      },
       "keywords": [
-        "太一",
-        "流溢",
-        "理智与灵魂"
+        "太一与超存在",
+        "双活动流溢",
+        "理智自我观照",
+        "灵魂未降部分",
+        "内在美与雕琢自我",
+        "恶作为质料匮乏"
+      ],
+      "featuredWorkTitles": [
+        "九章集"
       ],
       "themes": [
         {
           "id": "plotinus:theme:the-one",
-          "title": "太一与流溢层级",
-          "guide": "万物的终极源头是超越存在与思想的绝对单一“太一”；它如太阳辐射光芒般丰盈满溢，依次生成包含诸理念的“理智”（Nous）与赋予世界生命的“灵魂”。",
+          "title": "太一、超存在与否定神学源头",
+          "guide": "针对亚里士多德把第一本原停留在“思想思想自身”的理智层面，普罗提诺指出任何思维皆内含能思与所思的二元对立，绝非终极单纯；万物的第一本原必须是超越存在、超越形式、超越一切谓词言说的绝对单纯“太一”（即善本身），它不因匮乏而创造，而是一切存在的无尽源泉与灵魂超越概念直契的终极归宿。",
+          "workIds": [
+            "plotinus:work:enneads"
+          ]
+        },
+        {
+          "id": "plotinus:theme:intellect-emanation",
+          "title": "双活动流溢与理智自我认识",
+          "guide": "为解释绝对单纯的太一何以无损自身却涌现复多宇宙，普罗提诺创立“双活动说”（内在活动与外在活动）：太一如火散发热、如太阳辐射光芒般自然外溢未定型的潜能，后者回眸观照太一（回返 epistrophē）遂定型为包含全部柏拉图理念的“理智”（Nous）；理智与诸理念并非外在分离，而是“可理智者不在理智之外”的永恒自我观照整体。",
           "workIds": [
             "plotinus:work:enneads"
           ]
         },
         {
           "id": "plotinus:theme:return-beauty",
-          "title": "灵魂回归、内在美与恶的缺失",
-          "guide": "美不在外在对称而在形式对质料的照亮；恶并非独立实体，而是远离太一之光的匮乏，哲学的最高归宿是灵魂向内回返与太一合一。",
+          "title": "内在美、灵魂上升与“独对独”回归",
+          "guide": "批驳斯多葛派把美简约为外在“各部分对称与悦目色彩”的形式主义，普罗提诺论证感官之美实乃内在形式（理智之光）克服质料幽暗的闪耀；由此，美不是令灵魂沉溺肉身的陷阱，而是唤醒灵魂转向内在、不断凿除多余感官附着（“雕琢自己的雕像”）、沿着美善阶梯重返理智并最终与太一“独对独”合一的归乡路标。",
+          "workIds": [
+            "plotinus:work:enneads"
+          ]
+        },
+        {
+          "id": "plotinus:theme:soul-time-evil",
+          "title": "灵魂下降、时间即灵魂生命与恶作为质料匮乏",
+          "guide": "在反击诺斯替派“厌世诅咒物质世界为恶神所造”的双轨论战中，普罗提诺既肯定感性宇宙是理智世界的优美摹本、并大胆主张人类灵魂的最高部分从未真正降入肉体，又将时间重新定义为世界灵魂展开永恒的“灵魂之生命”，最终把“原初之恶”定位为流溢之光彻底熄灭处的纯质料——即绝对缺乏形式与善的“匮乏”（sterēsis），而非对抗善的独立实体。",
           "workIds": [
             "plotinus:work:enneads"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "plotinus:theme:the-one",
+          "to": "plotinus:theme:intellect-emanation",
+          "label": "满溢派生",
+          "note": "太一因绝对丰盈而不假意志算计地溢出外在活动，这一外溢经由向源头“回返观照”而凝结为作为第一复多整体的理智（Nous），构成了新柏拉图宇宙“流出—回返”的根本节律。"
+        },
+        {
+          "from": "plotinus:theme:intellect-emanation",
+          "to": "plotinus:theme:soul-time-evil",
+          "label": "层级下延",
+          "note": "理智的永恒观照进一步外溢生成“灵魂”，灵魂把永恒理智展演为历时绵延的感性世界与时间之流，直至流溢光芒在最底层耗尽而显出作为纯粹匮乏的质料与恶。"
+        },
+        {
+          "from": "plotinus:theme:soul-time-evil",
+          "to": "plotinus:theme:return-beauty",
+          "label": "觉醒转向",
+          "note": "灵魂虽因“僭妄”（tolma）与照管肉体而陷入遗忘和质料染污，但因其最高部分始终驻留理智界，故能借感性之美唤醒记忆、辨认恶只是善的缺失，踏上向内净化的上升之路。"
+        },
+        {
+          "from": "plotinus:theme:return-beauty",
+          "to": "plotinus:theme:the-one",
+          "label": "终极合一",
+          "note": "灵魂依德性净化、经由理智观照超越一切概念与语言分殊，最终甩脱一切“他者”而在“独对独的飞翔”中与超越存在的太一直接合一，完成流溢与回归的宇宙闭环。"
+        }
+      ],
       "works": [
         {
           "id": "plotinus:work:enneads",
           "title": "九章集",
-          "aliases": [],
-          "year": "约253–270",
-          "maturity": "guided",
-          "description": "新柏拉图主义核心经典，涵盖美、灵魂下降、时间与永恒、天命与恶，以及超越言说的太一沉思。",
-          "attribution": "由弟子波菲利按主题编为六部、每部九篇",
-          "source": "https://ccel.org/ccel/plotinus/enneads.toc.html",
-          "readingNote": null,
-          "sections": []
+          "aliases": [
+            "Enneades",
+            "九篇集"
+          ],
+          "year": "约253–270（约301编定）",
+          "maturity": "deep",
+          "description": "普罗提诺唯一传世全集，亦是新柏拉图主义的奠基圣典。弟子波菲利将师父 253–270 年间撰写的 54 篇专题论著按形而上上升秩序编为六卷、每卷九篇：卷一论伦理、美与恶，卷二至三论感性宇宙、天命与时间，卷四论灵魂及其下降，卷五论理智与三原始本体，卷六论存在范畴、自由意志与超越存在的太一。",
+          "attribution": "普罗提诺口授与手稿原著，由弟子波菲利（Porphyry）于约 301 年按主题系统编次为六组九篇，并冠以《普罗提诺传》附全集写作编年表",
+          "edition": "六卷共 54 篇；希腊文标准本 Henry–Schwyzer（OCT 1964–1982）；权威英译 A. H. Armstrong（Loeb 七卷本）& Lloyd P. Gerson 主编（Cambridge UP 2018）；公版英译 K. S. Guthrie（Project Gutenberg 四卷）",
+          "source": "https://www.gutenberg.org/ebooks/42930",
+          "catalog": "https://plato.stanford.edu/entries/plotinus/",
+          "readingNote": {
+            "title": "全书导读：如何阅读《九章集》——波菲利“主题上升序”与普罗提诺“原始写作序”的双重视角",
+            "summary": "《九章集》既非按时间排列，也非机械百科全书，而是波菲利精心设计的一部引导灵魂从感性伦理攀登至太一合一的精神修行阶梯。",
+            "location": "Enneades I–VI（54 treatises；Henry–Schwyzer OCT Vols. 1–3；波菲利编年表见 Vita Plotini 4–6）",
+            "closeReading": "进入《九章集》最容易迷失在繁复的古希腊文辩证追问中，掌握两把钥匙即可豁然开朗：1）**波菲利的六卷教学设计**：卷一（人、德性、美、恶）先助读者从日常感性处境觉醒，卷二至三清理自然世界与诺斯替派误解，卷四聚焦灵魂居中枢纽，卷五阐明理智与三原始本体，卷六最终抵达作为万物归宿的太一（VI.9 压轴）；2）**普罗提诺的真实写作脉络**：事实上，他开笔最早的作品恰是极富感染力的《论美》（I.6 [1]）、《论灵魂下降》（IV.8 [6]）、《论善或太一》（VI.9 [9]）与《论三原始本体》（V.1 [10]），而晚年名篇如《论时间与永恒》（III.7 [45]）、《论认知本体》（V.3 [49]）与《论恶的本质与来源》（I.8 [51]）则以愈发严密的逻辑重铸早年洞见，全书思想内核始终高度一贯。",
+            "sources": [
+              {
+                "label": "SEP · Plotinus §§1–2",
+                "url": "https://plato.stanford.edu/entries/plotinus/"
+              },
+              {
+                "label": "Project Gutenberg · Plotinos: Complete Works Vol. 1",
+                "url": "https://www.gutenberg.org/ebooks/42930"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "plotinus:work:enneads:sec:one-beyond-being",
+              "kind": "chapter",
+              "name": "VI.9 [9]·《论善或太一》：超越存在与思维的绝对本原及“独对独”合一",
+              "title": "《九章集》VI.9 [9]·《论善或太一》：超越存在与思维的绝对本原及“独对独”合一",
+              "location": "Ennead VI.9 [编年#9], Chs. 1–11（H–S² Vol. 3: 271–291；Armstrong Vol. 7: 302–345）",
+              "text": "波菲利刻意将这篇早期名篇置为全书压轴，作为整个哲学生涯的终极峰顶。开篇第一句便道破全书存在论第一铁律：**“一切存在者唯凭‘一’而成其为存在者”**——军队、合唱团、船只、房屋乃至健康身体，一旦丧失统一性即刻瓦解归无（VI.9.1）。然而凡物所分有的统一性皆非绝对纯粹之“一”，就连包含全部柏拉图理念的宇宙**理智**（Nous）也因同时包含“能思者”与“所思理念”而潜藏复多（VI.9.2）。因此，普罗提诺将柏拉图《理想国》509b“超越存在（epekeina tēs ousias）的善”与《巴门尼德篇》第一假设的绝对之“一”融为一体，宣告终极本原**太一**既非任何特定存在者，亦无形式、界限、数量或思维，不可用任何肯定谓词界定（“我们言说它不是什么，却不言说它是什么”，V.3.14；VI.9.3–6）。既然概念话语永远自带主客裂隙，灵魂抵达太一的终极之道只能是不断舍弃一切概念与他物（“拿走一切”，aphele panta），如神庙内殿中的静观者般实现**“独者向独者的飞翔”**（phygē monou pros monon，VI.9.11）。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/42930",
+              "readingNote": {
+                "title": "精读要点：从柏拉图《巴门尼德篇》第一假设到西方否定神学的奠基",
+                "summary": "VI.9 并非神秘主义的理性弃权，而是以极端严密的“统一性先于复多”形而上学逻辑，把理性推至自身界限后再向超概念合一敞开。",
+                "location": "VI.9 [9].1–4（存在即统一与太一超存在）、VI.9.6（太一不思想亦非无知）、VI.9.9–11（中心圆喻与“独对独的飞翔”）",
+                "closeReading": "细读 VI.9 须谨防两大常见误解：1）**太一并非“空洞的零”或“低级无意识”**：普罗提诺在 VI.9.6（及后来的 V.6、VI.7.37–40）专门反击亚里士多德派的质问——太一不“思考”，绝非像石头那样匮乏认知能力，而是因为思维是寻求并把握他者的活动，太一自身已然绝对完满自足，故超越主客二分的思维（拥有一种“超理智的单纯直觉”）；2）**“独对独”不是反社会冷漠**：VI.9.9 以圆心与半径为喻指出，万物其实从未在空间上与太一隔断，每个灵魂的圆心本就与太一圆心重合，只是被感官欲望的喧嚣牵向外围；当人剥离繁杂执念、回归内在核心时，太一无需从远方降临，它本就“始终临在”，人只要转过身来便能亲证。",
+                "sources": [
+                  {
+                    "label": "SEP · Plotinus §2",
+                    "url": "https://plato.stanford.edu/entries/plotinus/"
+                  },
+                  {
+                    "label": "SEP · Neoplatonism",
+                    "url": "https://plato.stanford.edu/entries/neoplatonism/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "plotinus:work:enneads:sec:hypostases-intellect",
+              "kind": "chapter",
+              "name": "V.1 [10] 与 V.3 [49]·三原始本体、双活动流溢与理智自我认识",
+              "title": "《九章集》V.1 [10] 与 V.3 [49]·三原始本体、双活动流溢与理智自我认识",
+              "location": "Ennead V.1 [编年#10], Chs. 1–12 & V.3 [编年#49], Chs. 1–17（H–S² Vol. 2: 185–204, 207–234）",
+              "text": "V.1 开篇以痛惜之语发问：本属神圣高贵的灵魂何以竟遗忘了父辈源头？它随即系统铺陈新柏拉图主义的核心骨架构——**三原始本体（hypostases）：太一、理智（Nous）与灵魂（Psychē）**。为破解“绝对不变、绝对单纯的太一何以生出万物却不损耗自身”的千古难题，普罗提诺在 V.1.6 与 V.4.2 提出精妙的**双活动学说**：凡完满实在皆同时具备“属于自身本质的内在活动”与自然伴随其溢出的“外在活动”，正如火在自身燃烧时必然向外散发热量、太阳驻留不动却永不止息地辐射光芒。太一溢出的未定型潜能随即**回眸观照**太一（回返），在凝视中自我界定、分化并充盈为永恒的**理智**（Nous）与一切柏拉图理念；理智再以同样方式溢出**灵魂**，由灵魂将永恒理智展演为生生不息的感性世界。晚期巨制 V.3 则直面塞克斯都·恩披里柯式的怀疑论挑战（“部分不能认识整体，故严格自我认识不可能”），雄辩论证在第二本体**理智**那里，能思主体、思维活动与所思理念完全同一（V.3.5，“可理智者不在理智之外”，V.5），从而在永恒不变的直观中达成了无懈可击的真实自我认识，并再次重申唯有**太一**超越连自我认识也隐含的“能思/所思”二元性（V.3.10–14）。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/42933",
+              "readingNote": {
+                "title": "精读要点：驳亚里士多德、答怀疑论与“流溢”隐喻的严格去物理化",
+                "summary": "V.1 与 V.3 联手展示了普罗提诺如何既吸收亚里士多德“思想思想自身”的理智观，又将其降格为第二本体以守卫太一的绝对单纯。",
+                "location": "V.1 [10].6–8（太阳光芒喻、双活动与柏拉图《巴门尼德篇》三阶对应）；V.3 [49].5, 10–14（答塞克斯都自我认识悖论与理智即存在）",
+                "closeReading": "精读这两篇体系中枢文献需留意三处哲学锋芒：1）**流溢（emanation）绝非物理流水或时间事件**：普罗提诺反复强调太阳与光芒的比喻只是权宜之计——太一、理智与灵魂之间没有先后时间差，也没有物质减少或空间流出，而是永恒的**本体论因果依赖秩序**；2）**回应怀疑论的认识论大翻转（V.3.5 & V.5.1）**：若真理（诸理念）如普通柏拉图主义者设想的那样外在于理智，那么理智便只能得到真理的“副本”或“印象”，永远逃不出塞克斯都式怀疑论的质问！普罗提诺干脆宣布“理念内在于理智、理智即其所思之存在”，一举将本体论与认识论熔为一体，这也深刻影响了黑格尔对“主体即实体”与绝对观念的构想；3）**三本体与柏拉图文本的对接（V.1.8）**：普罗提诺明确将太一、理智、灵魂对应于《巴门尼德篇》的前三个“一”的假设（纯粹之一、一—多、一与多），奠定了整个新柏拉图主义诠释柏拉图的范式。",
+                "sources": [
+                  {
+                    "label": "SEP · Plotinus §§3–4",
+                    "url": "https://plato.stanford.edu/entries/plotinus/"
+                  },
+                  {
+                    "label": "IEP · Plotinus",
+                    "url": "https://iep.utm.edu/plotinus/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "plotinus:work:enneads:sec:beauty-soul-descent",
+              "kind": "chapter",
+              "name": "I.6 [1] 与 IV.8 [6]·《论美》与灵魂下降：内在形式、未降部分与雕琢自我",
+              "title": "《九章集》I.6 [1] 与 IV.8 [6]·《论美》与灵魂下降：内在形式、未降部分与雕琢自我",
+              "location": "Ennead I.6 [编年#1], Chs. 1–9 & IV.8 [编年#6], Chs. 1–8（H–S² Vol. 1: 92–104；Vol. 2: 162–173）",
+              "text": "作为普罗提诺执笔的第一篇论著，**《论美》（I.6）**一出手便掀翻了支配希腊化时代（尤其是斯多葛派）的“美即各部分对称和谐与悦目色彩”的经典定义：若美仅源于各部分对称，那么单纯无部件的阳光、黄金、星光、单音乃至纯粹的德性与真理岂非皆不可言美？何况同一张比例不变的脸孔，生时动人、死后却令人战栗！普罗提诺指出，物体之所以美，全在于它**分有了来自理智与灵魂的“形式”（eidos）**，形式克服并照亮了无定形的质料幽暗（I.6.2–3）。当灵魂凝视外在之美时，实则是认出了与自身同源的内在光辉；因而哲学修习不是逃向异地，而是**“闭上肉眼，唤醒人人都拥有却罕有人动用的内在之眼”**，像雕刻家永不停息地凿去石块多余糙面、打磨光洁一样**“雕琢你自己的雕像”**（I.6.8–9）。而在**《论灵魂降入肉体》（IV.8）**中，他更化解了柏拉图《斐多篇》“肉体是灵魂牢狱”与《蒂迈欧篇》“世界灵魂优美治理宇宙”的经典矛盾：灵魂下降既源于宇宙丰盈秩序的必然照料，亦带有个体渴望独自主宰局部肉体的“僭妄”（tolma）；然而普罗提诺在 IV.8.8 冒天下之大不韪地提出独创学说——**人类灵魂并非整体堕落，我们的最高部分始终“未曾下降”，永远驻留在理智界沉思诸理念**，只是肉体喧嚣令我们平日察觉不到它的静默临在。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/42930",
+              "readingNote": {
+                "title": "精读要点：“雕琢自己的雕像”与震撼后期新柏拉图主义的“未降灵魂”学说",
+                "summary": "I.6 开创了西方从外在形式对称转向“内在精神照亮质料”的美学革命，IV.8 则以“灵魂未降部分”为人类自我救赎奠定了本体论锚点。",
+                "location": "I.6 [1].1–2（驳对称说）、I.6.8–9（奥德修斯归乡喻与“雕琢雕像”）；IV.8 [6].1（亲历离身觉醒体验）、IV.8.8（灵魂未降部分）",
+                "closeReading": "细读这两篇早年名作可发现普罗提诺极富个体生命温度的哲思：1）**对古典美学的范式跃迁（I.6）**：普罗提诺并未贬低感性美，而是把它定位为灵魂回归的跳板——他借用《奥德赛》奥德修斯逃离喀耳刻与卡吕普索诱惑而奔赴故乡的寓言（I.6.8），告诫人不可如水仙少年纳喀索斯般扑向水中倒影（物质美）而溺亡，而要顺着光线回溯光源，这深刻启发了奥古斯丁《忏悔录》卷十“向内转向”以及文艺复兴费奇诺与米开朗琪罗的艺术美学；2）**“未降灵魂”引发的后世分歧（IV.8.8）**：普罗提诺坦言自己“与众人意见相左”，坚持灵魂顶端始终与理智相连（故人凭自身哲学净化即可唤醒内在神性、无需外在魔法救赎）；但后来的杨布利柯与普罗克洛坚决反对此说，认为若灵魂顶端永恒观照理智，人何以还会痛苦与作恶？他们遂转向借助宗教通神术（theurgy）求得拯救——这场分歧亦恰与基督教奥古斯丁的恩典论形成鲜明对照。",
+                "sources": [
+                  {
+                    "label": "SEP · Plotinus §5",
+                    "url": "https://plato.stanford.edu/entries/plotinus/"
+                  },
+                  {
+                    "label": "IEP · Plotinus",
+                    "url": "https://iep.utm.edu/plotinus/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "plotinus:work:enneads:sec:evil-matter-time",
+              "kind": "chapter",
+              "name": "I.8 [51] 与 III.7 [45]·恶作为质料纯粹匮乏与时间作为“灵魂的生命”",
+              "title": "《九章集》I.8 [51] 与 III.7 [45]·恶作为质料纯粹匮乏与时间作为“灵魂的生命”",
+              "location": "Ennead I.8 [编年#51], Chs. 1–15 & III.7 [编年#45], Chs. 1–13（H–S² Vol. 1: 109–127, 336–358）",
+              "text": "两篇晚年巨制深刻塑造了西方神义论与时间哲学。在**《论恶的本质与来源》（I.8）**中，普罗提诺面临双面夹击：一方面必须抵御诺斯替派将物质宇宙诅咒为邪恶造物主产物的二元论（见 II.9《驳诺斯替派》），另一方面又必须解释在一个源自绝对至善“太一”的宇宙中，恶究竟从何而来。他给出的惊人解答是：恶不是与善平起平坐的独立力量，而是**绝对的匮乏（sterēsis）与无定形（非存在）**；流溢之光由太一而理智、由理智而灵魂逐级减弱，直至最底端再无能力产生任何形式，那个作为“一切光明耗尽之边界”的底层承载者便是**质料**（原初之恶，I.8.3–7）。灵魂本身并非恶，唯当它怯懦软弱、沉溺并与黑暗无度的质料纠缠时才沾染道德之恶（次级之恶，I.8.4, 14）。而在**《论永恒与时间》（III.7）**中，普罗提诺逐一驳倒亚里士多德“时间是运动的数”与斯多葛派“时间是运动的绵延”等外在物理定义，把柏拉图《蒂迈欧篇》37d“时间是永恒的运动形象”推向内在化巅峰：**永恒**是理智处于整全当下的统一生命，而**时间**则是躁动不宁的**灵魂**无力一次性整全拥抱永恒、逐一相继展开生命活动时自我延展出来的产物——简言之，**“时间是灵魂在从一种生命状态迈向另一种状态之运动中的生命”**（III.7.11）。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/42933",
+              "readingNote": {
+                "title": "精读要点：奥古斯丁《忏悔录》卷七与卷十一的直接思想母本",
+                "summary": "“恶是善的匮乏”与“时间是灵魂之延展”这两座拉丁中世纪哲学丰碑，在普罗提诺 I.8 与 III.7 中皆已铸就雏形并展现更幽微的本体论差异。",
+                "location": "I.8 [51].3–7（原初之恶即纯质料与非存在）、I.8.14（灵魂软弱与恶）；III.7 [45].3–5（永恒作为理智之生命）、III.7.11（时间作为灵魂之生命）",
+                "closeReading": "对照普罗提诺与奥古斯丁，最能看清晚期古代向基督教哲学的微妙转折：1）**“恶即匮乏”的隐蔽分岔（I.8 vs《忏悔录》卷七）**：奥古斯丁读到“柏拉图派的书”后如释重负，借“恶不是实体而是善的匮乏（privatio boni）”彻底摆脱摩尼教物质善恶二元论；但奥古斯丁把质料本身也归为上帝从无中所造的“低级之善”，将恶的源头完全压在自由意志的背离之上；而普罗提诺在 I.8 却仍将流溢末端的纯质料称作“原初之恶”与“绝对匮乏”，保留了一丝柏拉图传统对质料黑暗的形而上警觉（这也导致学界长期争论纯质料本身究竟是否由太一间接生成）；2）**时间从物理向心灵的内转（III.7 vs《忏悔录》卷十一）**：普罗提诺在 III.7.9 敏锐追问“若是运动的数，那时间本身究竟是什么？”，进而将时间锚定在**世界灵魂**的生命绵延里；奥古斯丁随后在《忏悔录》11.26 将之进一步主体化为个体心灵的“延展（distentio animi）”——过去是记忆、当下是注意、未来是期待，由此开启了从奥古斯丁到胡塞尔、海德格尔的内时间意识传统。",
+                "sources": [
+                  {
+                    "label": "SEP · Plotinus §§5–6",
+                    "url": "https://plato.stanford.edu/entries/plotinus/"
+                  },
+                  {
+                    "label": "SEP · The Problem of Evil",
+                    "url": "https://plato.stanford.edu/entries/evil/"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -29003,49 +34889,471 @@ window.philosophyAtlasData = {
       "latin": "John Duns Scotus",
       "aliases": [
         "精微博士",
-        "司各脱"
+        "司各脱",
+        "约翰·邓斯·司各脱"
       ],
       "born": 1266,
       "died": 1308,
       "dates": "约1266–1308",
       "era": "medieval",
       "domain": "religion",
-      "maturity": "catalog",
-      "summary": "以论证极度精密著称的“精微博士”。司各脱打破阿奎那的“存在类比说”，提出“存在单义性”为独立形而上学奠基，以“此性”（haecceitas）解释个体的不可还原独特性，并大力捍卫意志高于理智的自由决定能力。",
+      "maturity": "deep",
+      "summary": "方济各会最具原创力的形而上学家，因论证严密纤细被尊为“精微博士”（Doctor Subtilis）。在 1277 年巴黎大谴责与托马斯主义兴起的双重合流中，司各脱打破阿奎那与根特的亨利的存在类比说，确立“存在单义性”作为独立第一哲学的基石；借助“形式区分”与“此性”（haecceitas）重塑温和实在论与个体化原理，并以“共时偶然性”和意志优先论彻底革新中世纪的自由、模态与神圣创造学说。",
+      "scopeNote": "司各脱生于苏格兰邓斯，先后就学并任教于牛津、巴黎与科隆，四十二岁英年早逝，故多部鸿篇未能最终定稿。对彼得·隆巴德《语录》的评注存有早晚三套系统：牛津初讲笔记《讲演录》（Lectura）、亲手修订备印但未竟的定本《牛津评注》（Ordinatio，旧称 Opus Oxoniense）及巴黎讲授记录《巴黎记录》（Reportatio Parisiensis）。此外，《第一原理篇》（De primo principio）系晚年据《牛津评注》卷一第 2 区分提纯改写的独立形而上学专论；《亚里士多德〈形而上学〉疑难问答》与《自由辩论问答集》则分别集中体现其潜能理论、直观认识与伦理意志学说。",
       "source": "https://plato.stanford.edu/entries/duns-scotus/",
+      "additionalSources": [
+        {
+          "label": "IEP · John Duns Scotus",
+          "url": "https://iep.utm.edu/john-duns-scotus/"
+        },
+        {
+          "label": "SEP · Medieval Theories of Haecceity",
+          "url": "https://plato.stanford.edu/entries/medieval-haecceity/"
+        },
+        {
+          "label": "SEP · Medieval Theories of Analogy",
+          "url": "https://plato.stanford.edu/entries/analogy-medieval/"
+        },
+        {
+          "label": "SEP · Medieval Theories of Modality",
+          "url": "https://plato.stanford.edu/entries/modality-medieval/"
+        }
+      ],
+      "corpus": {
+        "note": "司各脱拉丁文标准校勘本分两大系列：神学著作（《牛津评注》卷 1–14 与《讲演录》卷 16–21）由罗马司各脱委员会编纂《梵蒂冈评注本》（Opera Omnia, Editio Vaticana, 1950–2013）；哲学著作（《逻辑问答》《形而上学疑难问答》等）由圣方济各研究院编纂《圣博纳文图拉哲学全集》（Opera Philosophica, 5 卷, 1997–2006）。《第一原理篇》通行 Allan B. Wolter 拉英对照校勘本（1966 / 1982 修订，Hackett 1983）；《自由辩论问答集》通行 Felix Alluntis 与 Wolter 合译《God and Creatures》（Princeton UP 1975）。中译选本可参雷思温、陈越骅、吴天岳等学者的专题译注与研究。",
+        "references": [
+          {
+            "label": "SEP · John Duns Scotus 主条目",
+            "url": "https://plato.stanford.edu/entries/duns-scotus/"
+          },
+          {
+            "label": "Hackett · Treatise on the First Principle (Wolter)",
+            "url": "https://hackettpublishing.com/treatise-on-the-first-principle"
+          },
+          {
+            "label": "Aristotelophile · 司各脱《牛津评注》拉英译本合集",
+            "url": "https://www.aristotelophile.com/current.htm"
+          },
+          {
+            "label": "SEP · Theological Voluntarism",
+            "url": "https://plato.stanford.edu/entries/voluntarism-theological/"
+          }
+        ]
+      },
       "keywords": [
         "存在单义性",
-        "此性（个体化）",
-        "意志优先"
+        "形式区分",
+        "共同本性",
+        "此性个体化",
+        "共时偶然性",
+        "意志优先",
+        "本质有序因果"
+      ],
+      "featuredWorkTitles": [
+        "牛津评注（Ordinatio）",
+        "第一原理篇",
+        "亚里士多德〈形而上学〉疑难问答",
+        "自由辩论问答集"
       ],
       "themes": [
         {
           "id": "scotus:theme:univocity-being",
-          "title": "存在单义性与第一哲学",
-          "guide": "主张“存在”一词用于上帝和受造物时共享同一核心概念（单义性），否则一切以受造物经验为起点的自然神学推理都将陷入语词歧义。",
+          "title": "存在单义性与独立第一哲学",
+          "guide": "直面根特的亨利与阿奎那的“存在类比说”，司各脱论证：“存在”作为最原初概念必须以严格相同的逻辑含义（单义性）同时谓述上帝与受造物，否则任何从受造物推证上帝的三段论都将犯四词项谬误；神与受造物之别不在“存在”概念本身，而在“无限”与“有限”的内在强度模式。",
           "workIds": [
-            "scotus:work:ordinatio"
+            "scotus:work:ordinatio",
+            "scotus:work:de-primo-principio",
+            "scotus:work:questions-metaphysics"
+          ]
+        },
+        {
+          "id": "scotus:theme:formal-distinction-nature",
+          "title": "共同本性与形式区分",
+          "guide": "承接并深化伊本·西那“马性只是马性”的洞见，主张先于心智抽象，实在物中即存在具有“小于数的统一性”的共同本性（natura communis），作为科学普遍知识的实在根基；又创立介于实在区分与理性区分之间的“形式区分”，既维持神圣单纯性与个体实体统一，又保障诸本质形式与神圣属性在物中的客观界别。",
+          "workIds": [
+            "scotus:work:ordinatio",
+            "scotus:work:questions-metaphysics"
           ]
         },
         {
           "id": "scotus:theme:haecceitas-will",
-          "title": "此性个体化与意志自由优先",
-          "guide": "反驳“质料决定个体化”，提出每个个体皆拥有独一无二的肯定性形式原则——“此性”；同时强调意志不是被理智善恶判断机械驱动的奴仆，而具备自我决定自由。",
+          "title": "此性个体化、意志优先与共时偶然性",
+          "guide": "逐一驳倒托马斯主义“定量质料个体化”与否定性个体化诸说，提出每一受造个体皆由不可复制的肯定性终极实体——“此性”（haecceitas）将共同本性收缩为“这一个”；同时将意志界定为面向对立面的自由“理性潜能”，借“共时偶然性”与安瑟伦式双情感学说捍卫意志不为理智善恶判断所强制的自我决定能力。",
           "workIds": [
-            "scotus:work:ordinatio"
+            "scotus:work:ordinatio",
+            "scotus:work:questions-metaphysics",
+            "scotus:work:quodlibet"
+          ]
+        },
+        {
+          "id": "scotus:theme:first-principle-cognition",
+          "title": "无限第一原理证明与直观认识",
+          "guide": "超越亚里士多德从物理运动出发的证明局限，在纯粹模态形而上学中区分“本质有序”与“偶性有序”因果链，循动力因、目的因与崇高性的“三重首要性”严格推证无限第一存在者并润色安瑟伦本体论论证；在认识论上批驳神圣光照论，率先系统界定面向当下实存的“直观认识”与抽离实存的“抽象认识”。",
+          "workIds": [
+            "scotus:work:ordinatio",
+            "scotus:work:de-primo-principio",
+            "scotus:work:quodlibet"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "scotus:theme:univocity-being",
+          "to": "scotus:theme:first-principle-cognition",
+          "label": "语义奠基",
+          "note": "唯有确立“存在”对无限上帝与有限受造物的单义概念，形而上学方能脱离物理学束缚与概念歧义，以本质有序因果与模态论证严格推证无限第一原理。"
+        },
+        {
+          "from": "scotus:theme:univocity-being",
+          "to": "scotus:theme:formal-distinction-nature",
+          "label": "本体细化",
+          "note": "单义存在覆盖实在界的一切肯定实在，却要求精密刻画同一实体内部诸属性与本质层级的关系，由此催生“形式区分”与实在论意义上的“共同本性”。"
+        },
+        {
+          "from": "scotus:theme:formal-distinction-nature",
+          "to": "scotus:theme:haecceitas-will",
+          "label": "个体收缩",
+          "note": "既然共同本性在物中先于心智便拥有微弱的真实统一性，就必须解释它如何收缩为不可复现的个体，从而引出与共同本性形式相异的“此性”。"
+        },
+        {
+          "from": "scotus:theme:first-principle-cognition",
+          "to": "scotus:theme:haecceitas-will",
+          "label": "创造自由",
+          "note": "在《第一原理篇》与《牛津评注》中，无限第一存在者并非以必然流溢产出宇宙，而是以自由意志引发一切偶然性；共时偶然性由此把神圣创造与人类意志自由纳入同一模态框架。"
+        }
+      ],
       "works": [
         {
           "id": "scotus:work:ordinatio",
           "title": "牛津评注（Ordinatio）",
-          "aliases": [],
+          "aliases": [
+            "Ordinatio",
+            "Opus Oxoniense",
+            "牛津讲义",
+            "彼得·隆巴德〈语录〉牛津定本评注"
+          ],
           "year": "约1300–1308",
+          "maturity": "deep",
+          "description": "司各脱对彼得·隆巴德《语录》四卷的鸿篇定本评注（旧称《牛津著作》），汇聚了他在牛津和巴黎修订的全部核心思辨：从存在单义性与神圣光照批判，到形式区分、无限存在者证明、共同本性与“此性”个体化，再到共时偶然性与意志优先伦理学，堪称晚期经院形而上学的巅峰之作。",
+          "attribution": "司各脱亲手据早期牛津讲稿（Lectura）修订备印之定本，未及全书完稿而卒，部分缺失区分（如 I d.39）由梵蒂冈编者据《讲演录》与《巴黎记录》补校",
+          "edition": "四卷（Libri I–IV），梵蒂冈评注本 Editio Vaticana 卷 1–14（1950–2013）；拉英选译见 Allan B. Wolter《Philosophical Writings》（Hackett 1987）与 Peter Simpson 译本",
+          "source": "https://www.aristotelophile.com/current.htm",
+          "catalog": "https://plato.stanford.edu/entries/duns-scotus/",
+          "additionalSources": [
+            {
+              "label": "SEP · John Duns Scotus",
+              "url": "https://plato.stanford.edu/entries/duns-scotus/"
+            },
+            {
+              "label": "IEP · John Duns Scotus",
+              "url": "https://iep.utm.edu/john-duns-scotus/"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：为何一部神学教科书评注竟成了西方独立形而上学的分水岭？",
+            "summary": "《牛津评注》表面沿袭彼得·隆巴德《语录》的四卷神学架构（上帝、创造、道成肉身、圣事），实则在逐题辨析中重写了西方存在论、模态逻辑与个体化哲学。",
+            "location": "Ordinatio, Prologus & Libri I–IV（Editio Vaticana, Vols. I–XIV）",
+            "closeReading": "进入《牛津评注》须先把握其三层结构与独特文风：1）**文本层级**：司各脱习惯先极其忠实地重构论敌（尤其是巴黎大师根特的亨利与阿奎那）的最强论证，再以精密的区分与反证逐层剥离，故初读极易迷失在反驳链中，务必紧盯“我回应道（Respondeo）”之后的正面立场；2）**四大枢纽坐标**：卷一第 2 区分立“无限存在证明”与“形式区分”，卷一第 3 区分立“存在单义性”与“批神圣光照论”，卷一第 39 区分（附录 A）立“共时偶然性”，卷二第 3 区分立“共同本性与此性”；3）**历史分水岭**：正是在《牛津评注》里，形而上学从托马斯式的“存在活动（esse）类比等级”转向以“单义存在者”与“逻辑可能域”为对象的近代本体论先声，深刻回响于苏亚雷斯、莱布尼茨、皮尔士与德勒兹。",
+            "sources": [
+              {
+                "label": "SEP · John Duns Scotus §1–2",
+                "url": "https://plato.stanford.edu/entries/duns-scotus/"
+              },
+              {
+                "label": "Aristotelophile · Ordinatio 译本",
+                "url": "https://www.aristotelophile.com/current.htm"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "scotus:work:ordinatio:sec:univocity-being",
+              "kind": "chapter",
+              "name": "卷一第 3 区分第 1 部·存在单义性与批神圣光照论",
+              "title": "《牛津评注》卷一第 3 区分第 1 部·存在单义性与批神圣光照论",
+              "location": "Ordinatio I, d. 3, p. 1, qq. 1–4（Ed. Vat. III:1–200；核心单义性论证 qq. 1–2, nn. 26–55）",
+              "text": "针对根特的亨利与托马斯主义传统关于“存在”仅能类比谓述上帝与受造物的立场，司各脱在卷一第 3 区分提出振聋发聩的**存在单义性**（univocatio entis）学说。他以语义判准界定“单义概念”：其统一性足以令同一命题同时肯定与否定它产生矛盾，且足以充当三段论中项而不致堕入四词项谬误。据此他给出著名的**“确知而存疑”论证**：人可以完全确定上帝是“存在者”，却同时怀疑其究竟是有限还是无限、是受造还是非受造；既然“被确知的概念”不可能等同于“被怀疑的概念”，存在概念本身便必然独立于有限与无限，对神与受造物保持严格同一。随后在第 4 问中，他严厉批判奥古斯丁派的神圣光照论，指出若无自然理智自身对基本原则的确定把握，诉诸变幻莫测的特殊光照反而会让人类知识陷入怀疑主义深渊。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/duns-scotus/",
+              "readingNote": {
+                "title": "精读要点：存在单义性绝非“把上帝拉低为受造物同类”，而是用“内在模式”重写神人鸿沟",
+                "summary": "许多读者误以为司各脱的“单义性”把上帝和石头塞进同一个属（genus），实则司各脱严格区分“属种差”与“内在强度模式”，并借此拯救了自然神学的逻辑有效性。",
+                "location": "Ordinatio I, d. 3, p. 1, qq. 1–2, nn. 26–55；q. 4, nn. 202–270；参 I, d. 8, p. 1, q. 3",
+                "closeReading": "细读卷一第 3 区分需紧扣三项精微分辨：1）**对类比论的致命一击**：亨利主张人对上帝与受造物拥有两个虽相似却本质不同的“存在”概念，只是因极其相近而被心灵混为一谈；司各脱反诘，若凡由受造物经验抽象出的概念都不含真正适用于上帝的单义核心，那么一切从受造物出发推证上帝的形而上学三段论都隐含歧义，人类今生将对上帝一无所知；2）**单义性不等于“属”（I d.8 q.3）**：上帝与受造物不共享某个更高“属”，因为“无限”与“有限”并非外加于“存在”之上的种差，而是类似“光亮之强弱程度”的**内在模式**（modus intrinsecus），它们把同一单义存在限定为绝对迥异的本体域；3）**拒斥光照论（q.4）**：司各脱认为凭自然理智即可通过命题词项关系自明地确知第一原理、归纳律与自身内在行动，不再需要亨利式的额外“非受造之光”，标志着中世纪方济各会认识论的重大转向。",
+                "sources": [
+                  {
+                    "label": "SEP · John Duns Scotus §2.1 & §3.2",
+                    "url": "https://plato.stanford.edu/entries/duns-scotus/"
+                  },
+                  {
+                    "label": "SEP · Medieval Theories of Analogy §6",
+                    "url": "https://plato.stanford.edu/entries/analogy-medieval/"
+                  },
+                  {
+                    "label": "SEP · Divine Illumination §6",
+                    "url": "https://plato.stanford.edu/entries/illumination/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "scotus:work:ordinatio:sec:formal-distinction",
+              "kind": "chapter",
+              "name": "卷一第 2、8 区分·形式区分与神圣单纯性",
+              "title": "《牛津评注》卷一第 2、8 区分·形式区分与神圣单纯性",
+              "location": "Ordinatio I, d. 2, p. 2, qq. 1–4（Ed. Vat. II:349–366）；I, d. 8, p. 1, q. 4（Ed. Vat. IV:230–279）",
+              "text": "经院哲学一向只承认两种区分：可彼此独立分离之物间的**实在区分**（distinctio realis），以及仅仅源于人类理智不同考察角度的**理性区分**（distinctio rationis）。然而，若上帝的理智与意志、善与公义仅是人脑构造的理性区分，神圣诸属性在神自身之内便失去真实差异，甚至使“智慧自身就是意志”荒谬地成立；反之，若将它们视为实在区分的部件，又会撕裂上帝的绝对单纯性。司各脱遂于卷一第 2、8 区分创立著名的**先于心智之形式区分**（distinctio formalis a parte rei）：上帝的诸属性（以及受造物中的属与种差、共同本性与此性）在现实上完全同一于单一实体而不可分离，但在先于任何人类思考的**形式定义（ratio formalis）**层面，彼此的界定互不包含——正因如此，它们既不构成复合物件，又为真命题提供客观实在根据。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/duns-scotus/",
+              "readingNote": {
+                "title": "精读要点：司各脱最富争议的“精微手术刀”——为何奥卡姆视之为最大靶子？",
+                "summary": "形式区分试图在“纯粹语言构造”与“实体物理拼装”之间辟出一条客观的中间通道，既是司各脱体系的粘合剂，也成为奥卡姆挥刀砍向实在论的首要箭垛。",
+                "location": "Ordinatio I, d. 2, p. 2, qq. 1–4, nn. 388–410；I, d. 8, p. 1, q. 4, nn. 191–218",
+                "closeReading": "理解形式区分需辨明司各脱早晚期的细微调适及其逻辑后果：1）**三层区分谱系**：实在区分允许两物至少借神圣大能彼此分离（如质料与形式）；理性区分只在心智运作后才出现；而**形式非同一性**（non-identitas formalis）既发生于“物的一侧”（ex natura rei），又不蕴含实体组合或分离可能——正如一块无限白光同时拥有“无限的亮度”与“无限的穿透力”，并不因可定义不同而裂成两物；2）**从神学到受造物本体论的扩散**：形式区分最初用于捍卫三位一体与神圣属性，随后被司各脱广泛用于解析受造灵魂的诸官能、实体中的属差结构以及“共同本性”与“此性”的结合；3）**招致奥卡姆反击的逻辑死穴**：奥卡姆在《逻辑大全》与《牛津评注》中步步紧逼，坚持“不可分之同物不能同时既被肯定又被否定”（矛盾律）——凡非纯粹理性区分者必属实在区分，由此彻底封杀了司各脱的中间地带（除极少数教义特例如三位一体外）。",
+                "sources": [
+                  {
+                    "label": "SEP · John Duns Scotus §2.2",
+                    "url": "https://plato.stanford.edu/entries/duns-scotus/"
+                  },
+                  {
+                    "label": "SEP · The Medieval Problem of Universals §7",
+                    "url": "https://plato.stanford.edu/entries/universals-medieval/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "scotus:work:ordinatio:sec:haecceitas-individuation",
+              "kind": "chapter",
+              "name": "卷二第 3 区分第 1 部·共同本性与“此性”个体化",
+              "title": "《牛津评注》卷二第 3 区分第 1 部·共同本性与“此性”个体化",
+              "location": "Ordinatio II, d. 3, p. 1, qq. 1–6（Ed. Vat. VII:391–516；共同本性 q.1；此性 qq.5–6）",
+              "text": "在经院哲学关于“何物使苏格拉底成为独一无二的这个个体”的经典论战中，司各脱展开六问连环推理。第 1 问援引伊本·西那“马性自身只是马性”的命题指出：**共同本性**（natura communis，如人性）自身既非个体也非严格逻辑共相，但在物中先于心智即拥有一种**“小于数的统一性”**（unitas minor unitate numerali），否则两匹马的相似性便沦为空洞错觉。第 2–5 问逐一否决了“凭否定（不可分性）”“凭现实存在”“凭偶性数量”以及托马斯·阿奎那“凭定量质料”实现个体化的方案——因为质料与数量本身同样是可复现的普遍属性，且无法解释无质料天使何以可同属多种。第 6 问遂亮出正面答案：每一受造实体皆包含一个与共同本性呈**形式区分**的终极肯定性个体差——后世称作**此性**（haecceitas），它把可共通的本性收缩为不可复制、不可再分的“这一个”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/medieval-haecceity/",
+              "readingNote": {
+                "title": "精读要点：“此性”不是再添一条可描述的属性，而是赋予个体终极尊严的非质性实在",
+                "summary": "司各脱既反对把个体降格为共相的“质料次品”（托马斯主义困境），又拒绝彻底唯名论，由此在西方哲学史首次把个体性提升为肯定的形而上学完满。",
+                "location": "Ordinatio II, d. 3, p. 1, q. 1, nn. 30–34；q. 6, nn. 169–191",
+                "closeReading": "精读卷二第 3 区分须厘清三处极易混淆的要点：1）**驳阿奎那的“定量质料”说（q.4）**：阿奎那认为质料承载着空间维度量才把同种形式区隔为多个个体，但司各脱尖锐指出，偶性（数量）在本体上后于实体，岂能让“后在的偶性”去奠定“先在实体”的个体性？何况若两个天使共享同一种类，没有质料将根本无法区分；2）**“此性”的非质性特征（q.6）**：此性绝不是“高个子、塌鼻子、生于雅典”这类性质清单的叠加——即便两个双胞胎或两滴水拥有全部相同的质性特征，它们仍因各自独有的“此性”而彼此相异；3）**术语考证与深远回响**：司各脱在《牛津评注》中更常使用“个体差”（differentia individualis）或“终极实体实在”（ultima realitas entis），“haecceitas”一词偶见于《形而上学问答》并经后学发扬；近代皮尔士的“第二性（thisness）”与德勒兹的“事件个体化”均明确致敬此论。",
+                "sources": [
+                  {
+                    "label": "SEP · Medieval Theories of Haecceity §2",
+                    "url": "https://plato.stanford.edu/entries/medieval-haecceity/"
+                  },
+                  {
+                    "label": "SEP · John Duns Scotus §2.3",
+                    "url": "https://plato.stanford.edu/entries/duns-scotus/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "scotus:work:ordinatio:sec:will-synchronic-contingency",
+              "kind": "chapter",
+              "name": "卷一第 39 区分与卷二第 6 区分·共时偶然性、意志优先与双情感",
+              "title": "《牛津评注》卷一第 39 区分与卷二第 6 区分·共时偶然性、意志优先与双情感",
+              "location": "Ordinatio I, d. 39, qq. 1–5（Ed. Vat. VI 附录 A:401–444，据 Lectura I d.39 校补）；Ordinatio II, d. 6, q. 2（Ed. Vat. VIII:34–59）",
+              "text": "古代希腊与伊斯兰流溢哲学多将“必然”等同于“永恒恒常”，把“偶然”仅仅理解为“随时间前后变易”（历时偶然），以致亚里士多德甚至得出“当某事正在发生时，它即必然发生”的困境。司各脱在卷一第 39 区分完成模态哲学史上的惊人革命，提出**共时偶然性**（contingentia synchronica）：一个意志在**同一个时刻 t** 实际意愿 A 的同时，在同一时刻（并非等到下一刻）便拥有意愿非 A 的真实潜能——并非说 A 与非 A 可同时成真，而是逻辑上在 t 刻完全可能发生相反抉择；正是神圣意志的这种共时自由，使世界摆脱必然流溢而真正成为偶然受造界。在卷二第 6 区分第 2 问，司各脱承袭安瑟伦，区分意志内禀的**利益情感**（affectio commodi，自然趋乐避苦）与**正义情感**（affectio iustitiae，按事物自身价值去爱），证明意志能够凭正义情感节制自利欲望，独立于理智的善恶判定而自由自我决定。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/modality-medieval/",
+              "readingNote": {
+                "title": "精读要点：从“时间上的可能”到“共时的可能世界”——司各脱如何重塑自由意志与现代模态语义",
+                "summary": "共时偶然性与意志优先论并非宣扬毫无理性的任性，而是将自由彻底从自然必然性与理智决定论中解放出来，成为莱布尼茨“可能世界”与现代模态逻辑的远程源头。",
+                "location": "Lectura / Ordinatio I, d. 39, nn. 45–60；Ordinatio II, d. 6, q. 2, nn. 49–58；参《形而上学问答》IX, q. 15",
+                "closeReading": "精读本节应牢牢把握两大理论突破：1）**打破“充实原则”（Principle of Plenitude）**：自亚里士多德至阿维森纳，凡在无穷时间内永不实现的可能性往往被视作不可能；司各脱在 I d.39 中以“**自然先后顺序**（instans naturae）”拆解了同一物理时间瞬间的结构——在逻辑先在的一步里，意志面对 A 与非 A 完全敞开，故即便在现实世界里某事始终如此，其反面依然构成一个自洽的“替代可能状态”，这就从根基上动摇了阿维森纳式宇宙必然论，并预演了莱布尼茨的可能世界语义学；2）**“正义情感”与康德义务论的远程遥呼**：阿奎那认为人在清晰看见最高善时意志必然趋之，司各脱却借安瑟伦的双情感论指出，若人只有“利益情感”（哪怕追求最高幸福），本质上仍是高级的自然必然趋向；唯有超越自身利害、纯粹因善自身之配得而爱的“正义情感”，才使意志成为真正的自由德性主体。",
+                "sources": [
+                  {
+                    "label": "SEP · Medieval Theories of Modality §5",
+                    "url": "https://plato.stanford.edu/entries/modality-medieval/"
+                  },
+                  {
+                    "label": "SEP · John Duns Scotus §4–5",
+                    "url": "https://plato.stanford.edu/entries/duns-scotus/"
+                  },
+                  {
+                    "label": "SEP · Theological Voluntarism §2.1",
+                    "url": "https://plato.stanford.edu/entries/voluntarism-theological/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "scotus:work:de-primo-principio",
+          "title": "第一原理篇",
+          "aliases": [
+            "De primo principio",
+            "Tractatus de primo principio",
+            "论第一原理"
+          ],
+          "year": "约1305–1308",
+          "maturity": "deep",
+          "description": "司各脱晚年撰写的最精炼、最严密的独立自然神学专论，全书以向“主我们的上帝”的简短祈祷起笔，旋即以近乎欧几里得几何公理化的推演风格，借本质有序因果、三重首要性、模态转化与无限性论证，系统证明唯一、单纯、全知、自由且无限的第一存在者，堪称中世纪理性神学的登峰造极之作。",
+          "attribution": "司各脱晚年（多半在巴黎或科隆时期）亲自编纂，第 3–4 章大量吸收并提纯自《牛津评注》I d.2 p.1 qq.1–2",
+          "edition": "全四章；Allan B. Wolter 拉英对照修订校勘本（Franciscan Herald Press 1982 / Hackett 1983）；德文对照本 Wolfgang Kluxen（WBG 1974）",
+          "source": "https://hackettpublishing.com/treatise-on-the-first-principle",
+          "catalog": "https://plato.stanford.edu/entries/duns-scotus/",
+          "readingNote": {
+            "title": "全书导读：中世纪理性神学最精密的“几何证明”——为何司各脱坚决拒绝从物理运动出发？",
+            "summary": "不同于阿奎那《神学大全》“五路”立足于经验观察到的运动与生成，司各脱把证明完全建立在必然的模态前提（“某种本性可能被产生”）与本质有序结构之上。",
+            "location": "De primo principio, Chs. 1–4（Wolter §§1.1–4.96）",
+            "closeReading": "全书四章结构如精密咬合的钟表齿轮：**第 1–2 章**完全不谈上帝，只以严格公理推导存在者之间的“本质有序”关系网络（动力因、目的因、质料因、形式因与崇高秩序），建立诸如“本质有序链绝不可能循环、绝不可能无限倒退”的十六条定理；**第 3 章**仅凭一个无法被任何哲学家否认的模态起点——“某物有可能被动力产生（aliqua natura est effectibilis）”——便严密推出必定现实存在着居于动力、目的与崇高“三重首要性”的同一第一本性；**第 4 章**进而层层推证该第一存在者必具理智、自由意志、绝对单纯性、内在无限性与唯一性，并顺手给出对安瑟伦《宣讲》本体论论证的著名“润色”。全书完美体现了司各脱“把形而上学从物理学里解放出来”的纲领。",
+            "sources": [
+              {
+                "label": "Hackett · Treatise on the First Principle",
+                "url": "https://hackettpublishing.com/treatise-on-the-first-principle"
+              },
+              {
+                "label": "SEP · John Duns Scotus §2.4",
+                "url": "https://plato.stanford.edu/entries/duns-scotus/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "scotus:work:de-primo-principio:sec:essential-order",
+              "kind": "chapter",
+              "name": "第 1–2 章·本质有序与偶性有序的因果秩序定理",
+              "title": "《第一原理篇》第 1–2 章·本质有序与偶性有序的因果秩序定理",
+              "location": "De primo principio, Chs. 1–2（Wolter §§1.1–2.50）",
+              "text": "为了避开亚里士多德世界永恒论可能允许“祖父生父、父生子”无限回溯的攻击，司各脱在开篇两章严格划分两类因果链：**偶性有序**（per accidens）链条中，前因只负责触发后因的产生，后因一旦存在便不再依赖前因持续起作用（如父逝后子仍能生育），这种历时链条在逻辑上甚至可以无限延伸；而在**本质有序**（per se）因果链中，次级原因在**当下施行因果作用的每一刻**都必须同步依赖更高原因的支托，且各层级原因分属不同实在等级、同时协同运作。司各脱继而系统证明：本质有序关系具有非自反性、非对称性与传递性，其全体依赖于不可循环、必然收敛于顶端的**第一因**，且整个“偶性有序”的无限世代链本身作为一个依赖性整体，也必须本质有序地依附于一个超越该链条的永恒第一原因。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/duns-scotus/",
+              "readingNote": {
+                "title": "精读要点：彻底绕开“宇宙有没有时间开端”之争的因果拓扑学",
+                "summary": "通过把焦点从“历史先后接力”转向“当下同步本体依存”，司各脱使上帝存在证明对宇宙永恒论或时间有限论完全免疫。",
+                "location": "De primo principio, Ch. 1 §§1.1–1.15；Ch. 2 §§2.1–2.50（尤其动力因本质有序三特征，参 Ch. 3 §3.11）",
+                "closeReading": "细读前两章可见司各脱如何吸收伊本·西那《治疗论》与阿奎那，又在逻辑严谨度上大幅超越前人：1）**三种本质有序差异**：在典型表述（Ch. 3 §3.11）中，本质有序因果有三大标志——后因在“施行因果作用本身”上依赖前因、前因与后因属于不同层级之因果性（前者更完满）、全部原因必须**同时并存运作**；2）**即便世界永恒，依然需要第一因**：即使“无穷多代父母依次繁衍”在时间上没有起点，每一代父母之所以此刻能持续存在并生育，整个不断更迭的偶然链条本身就需要一个不属于该链条的持续本体支撑者；3）这套“本质有序（依存）”分析直接将中世纪宇宙论证明从脆弱的古代天球物理学剥离出来，转化为纯粹的模态—依存形而上学。",
+                "sources": [
+                  {
+                    "label": "SEP · John Duns Scotus §2.4",
+                    "url": "https://plato.stanford.edu/entries/duns-scotus/"
+                  },
+                  {
+                    "label": "Hackett · Treatise on the First Principle",
+                    "url": "https://hackettpublishing.com/treatise-on-the-first-principle"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "scotus:work:de-primo-principio:sec:triple-primacy",
+              "kind": "chapter",
+              "name": "第 3 章·动力、目的与崇高性的三重首要性及模态证明",
+              "title": "《第一原理篇》第 3 章·动力、目的与崇高性的三重首要性及模态证明",
+              "location": "De primo principio, Ch. 3（Wolter §§3.1–3.61）",
+              "text": "第 3 章是全书存在证明的引擎。司各脱刻意不用偶然经验前提（“某物实际被产生了”），而改用必然的模态前提：**“某种本性有可能被产生（effectibilis）”**——因为某物偶然存在即蕴含其被产生在逻辑上可能。由此出发，他循五步推进：首先，既然被产生可能，能产生他物的**可造因**（effectivum）也必可能；其次，在本质有序链中既无循环亦无无限倒退，故必定存在某种**不可能被他物产生**的**第一可造因**；再次，最关键的模态飞跃在于：**如果这个第一可造因“可能存在”，它就必定“现实存在”**——因为一个本质上不能由他物产生者，倘若此刻并不现实存在，便永远没有任何原因能使它从无变有，从而陷入“既可能又不可能”的矛盾！司各脱随即用对称步骤推出第一目的因与最崇高存在者，并证明这**三重首要性必然合归于同一绝对第一本性**。",
+              "editorialPassage": true,
+              "reference": "https://iep.utm.edu/john-duns-scotus/",
+              "readingNote": {
+                "title": "精读要点：从“可能被造”跃向“必然实存”——中世纪最严密的模态宇宙论证明",
+                "summary": "司各脱敏锐避开从偶然事实直接推必然结论的逻辑短板，以“凡不受他因所生者，只要可能存在便必现实存在”的模态法则架起桥梁。",
+                "location": "De primo principio, Ch. 3, Conclusiones 1–16（Wolter §§3.4–3.61）",
+                "closeReading": "精读第 3 章须逐一检验其核心推演节点：1）**为何必须改用模态前提（§3.6）？**亚里士多德《后分析篇》要求严格科学证明的前提必须是必然命题；“此树此刻存在”只是偶然事实，而“存在某种可能被产生的本性”却在一切可能世界中必然为真；2）**“可能即现实”的模态跃升（Conclusio 3, §§3.18–3.21）**：现代模态逻辑（S5 公理系统）称之为“若可能必然存在，则必然存在”。司各脱的表述极其朴素而犀利：无因的第一因不可能靠他物获得存在，也不可能靠“无”获得存在，因此若它不存在，它就是根本不可能存在的；既然先前已证明它可能存在，故它不仅现实存在，而且**凭自身必然存在**（ex se necesse esse）；3）**三重首要性的合一（§§3.41–3.61）**：第一动力因不可能为高于自身的目的而行动，故它必是终极目的因，且因无任何原因能超越它而必为最崇高者。",
+                "sources": [
+                  {
+                    "label": "SEP · John Duns Scotus §2.4",
+                    "url": "https://plato.stanford.edu/entries/duns-scotus/"
+                  },
+                  {
+                    "label": "IEP · John Duns Scotus §2.b",
+                    "url": "https://iep.utm.edu/john-duns-scotus/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "scotus:work:de-primo-principio:sec:infinity-simplicity-will",
+              "kind": "chapter",
+              "name": "第 4 章·无限性、神圣意志自由与安瑟伦论证的润色",
+              "title": "《第一原理篇》第 4 章·无限性、神圣意志自由与安瑟伦论证的润色",
+              "location": "De primo principio, Ch. 4（Wolter §§4.1–4.96；意志自由 §§4.15–4.35；无限性与润色安瑟伦 §§4.47–4.68）",
+              "text": "确立第一本性存在后，第 4 章将其推进为基督教一神论所崇拜的**无限且自由的人格神**。针对阿维森纳式“第一因必然流溢出宇宙”的新柏拉图主义决定论，司各脱以简洁而凌厉的归谬法发难：既然世界中确实存在**偶然事件**（本来可以不发生之事），如果第一因按自然必然性行动，由必然原因经必然环节推出的一切结果必皆必然，宇宙中将毫无偶然可言；因此，第一因必兼具**理智与自由意志**，唯有凭意志的自由抉择方能在万物根源处引入偶然性。继而，他借“无穷可理解对象同时呈现于神圣理智”与“完满性无任何外在限制”论证第一存在者具有**内在无限性**（infinitas intensiva）与**绝对唯一性**，并在 §4.65 对安瑟伦《宣讲》的本体论论证加以著名的**“润色”（coloratio）**：只要补证“最崇高的可设想存在者”在逻辑上**无矛盾且可能**，其现实存在便随之必然确立。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/duns-scotus/",
+              "readingNote": {
+                "title": "精读要点：为什么“无限性”而非“单纯性”或“存在本身”成了司各脱眼中最恰当的上帝概念？",
+                "summary": "本章既是司各脱与阿维森纳必然流溢论的正面决战，也是对安瑟伦本体论论证的经典补强——四百年后莱布尼茨补证笛卡尔本体论论证的思路竟与此如出一辙。",
+                "location": "De primo principio, Ch. 4, §§4.15–4.20（偶然性证意志）；§§4.47–4.68（无限性与 coloratio）",
+                "closeReading": "细读第 4 章可发现两处贯通古今哲学史的闪光点：1）**对安瑟伦的“润色”（§4.65）**：高尼罗与阿奎那曾质疑，仅凭“不可设想更伟大者”的定义并不能保证其不自相矛盾（正如“最大自然数”看似可想实则矛盾）。司各脱补上一句限定——“凡可无矛盾地设想而无更伟大者”——并借前文第 3 章与无限性论证表明“无限存在者”确实没有逻辑矛盾（因为“存在”与“无限”互不排斥），进而导出其必然实存；莱布尼茨后来批笛卡尔未先证明“最完满者可能”并试图补证，正是沿着司各脱的这条轨道前进；2）**“无限存在者”取代阿奎那“自存的存在本身”**：司各脱认为，在所有今生自然理性能够构造的上帝概念中，**“无限存在者”（ens infinitum）**最为简洁完备，因为它以单义的“存在”为底色，又以“无限”这一内在强度模式一步将上帝与一切有限受造物彻底区隔。",
+                "sources": [
+                  {
+                    "label": "SEP · John Duns Scotus §2.4",
+                    "url": "https://plato.stanford.edu/entries/duns-scotus/"
+                  },
+                  {
+                    "label": "SEP · Theological Voluntarism",
+                    "url": "https://plato.stanford.edu/entries/voluntarism-theological/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "scotus:work:questions-metaphysics",
+          "title": "亚里士多德〈形而上学〉疑难问答",
+          "aliases": [
+            "Quaestiones super libros Metaphysicorum Aristotelis",
+            "形而上学问答"
+          ],
+          "year": "约1297–1308",
           "maturity": "guided",
-          "description": "司各脱对彼得·隆巴德《语录》的鸿篇评注，集中展现存在单义性、无限存在证明、此性个体化与意志优先论。",
-          "readingNote": null,
+          "description": "司各脱横跨整个学术生涯陆续修订的亚里士多德《形而上学》前九卷问答集。尤其卷九第 15 问关于“自然潜能与理性潜能”的经典辨析，以最凝练的方式论证唯有意志才是真正能够自我决定朝向相反结果（自由）的理性潜能，而理智本身反而归属受对象驱动的“自然潜能”。",
+          "attribution": "涵盖《形而上学》卷一至卷九（卷十、十二部分未收录），圣方济各研究院《哲学全集》卷 3–4 校勘，显现早晚期思想演进痕迹",
+          "edition": "Opera Philosophica III–IV（R. Andrews 等校勘，1997）；英译 Girard J. Etzkorn & Allan B. Wolter《Questions on the Metaphysics of Aristotle》（2 卷，1997–1998）",
+          "source": "https://plato.stanford.edu/entries/duns-scotus/",
+          "catalog": "https://iep.utm.edu/john-duns-scotus/",
+          "readingNote": {
+            "title": "导读提示：卷九第 15 问——为何司各脱把“理智”划归自然必然、唯独把“意志”留给理性自由？",
+            "summary": "该书虽系评注体裁，却处处突破亚里士多德原意：尤其卷七第 13 问论个体化与卷九第 15 问论意志自由，是与《牛津评注》互证的关键姊妹文本。",
+            "location": "Quaestiones super libros Metaphysicorum, esp. VII q. 13 & IX q. 15（OPh IV:675–699）",
+            "closeReading": "在卷九第 15 问中，司各脱创造性地颠覆了亚里士多德《形而上学》Θ 卷第 2 章的原初划分：亚里士多德将“理性潜能”理解为能产出对立效果的技术或知识（如医术既能治病也能下毒），司各脱却尖锐指出，**理智面对充分证据时只能必然同意真理，因此理智在运作机制上其实属于“自然潜能”**——唯有**意志**既能选择甲、又能选择乙、还能悬搁不选，是整个存在界唯一真正的自由**理性潜能**。此外，卷七第 13 问与《牛津评注》II d.3 呼应，罕见地直接使用 *haecceitas* 一词刻画个体化原则，是追踪司各脱思想演变不可或缺的文献。",
+            "sources": [
+              {
+                "label": "SEP · John Duns Scotus §4.1",
+                "url": "https://plato.stanford.edu/entries/duns-scotus/"
+              },
+              {
+                "label": "IEP · John Duns Scotus §4",
+                "url": "https://iep.utm.edu/john-duns-scotus/"
+              }
+            ]
+          },
+          "sections": []
+        },
+        {
+          "id": "scotus:work:quodlibet",
+          "title": "自由辩论问答集",
+          "aliases": [
+            "Quaestiones quodlibetales",
+            "Quodlibet",
+            "巴黎自由辩论集"
+          ],
+          "year": "约1306–1307",
+          "maturity": "guided",
+          "description": "司各脱在巴黎大学担任神学硕士期间主持的唯一一次大型公开自由辩论定稿，共 21 题。其第 6、13 题对“直观认识与抽象认识”给出了最成熟的界定，第 16、18 题则系统探讨自由与必然的兼容、道德行为善恶的构成条件，对后继者奥卡姆产生了直接而深远的激发。",
+          "edition": "21 题（Vivès 版卷 25–26，Noone & Roberts 现代校勘推进中）；英译 Felix Alluntis & Allan B. Wolter《God and Creatures: The Quodlibetal Questions》（Princeton UP 1975）",
+          "source": "https://plato.stanford.edu/entries/duns-scotus/",
+          "catalog": "https://iep.utm.edu/john-duns-scotus/",
+          "readingNote": {
+            "title": "导读提示：晚期巴黎定本中的“直观认识”定义——直接开启奥卡姆认识论的枢纽文本",
+            "summary": "司各脱在自由辩论第 6、13 题中明确把认识分为直接把握当下实存对象的“直观认识”与无关于对象是否在场的“抽象认识”，奠定了 14 世纪经验认识论的核心术语框架。",
+            "location": "Quodlibet, qq. 6, 13, 16, 18（Alluntis & Wolter 1975）",
+            "closeReading": "全书 21 题中，第 1–13 题聚焦神圣本质、三位一体与受造物认识论，第 14–21 题聚焦神圣大能、意志自由与伦理行动。其中第 6 题与第 13 题尤为关键：司各脱指出，**直观认识**（cognitio intuitiva）以对象当下实存与在场为直接动机，使人不仅在感官上、也在理智上能直接把握具体事物的存在；而**抽象认识**（cognitio abstractiva）则抽离实存与否，仅把握对象的本质内容。奥卡姆随后正是从司各脱这一对概念出发，彻底砍掉多余的“理智影像”并追问无对象直观的极限问题。",
+            "sources": [
+              {
+                "label": "SEP · John Duns Scotus §3.3",
+                "url": "https://plato.stanford.edu/entries/duns-scotus/"
+              },
+              {
+                "label": "SEP · Mental Representation in Medieval Philosophy §5",
+                "url": "https://plato.stanford.edu/entries/representation-medieval/"
+              }
+            ]
+          },
           "sections": []
         }
       ]
@@ -29132,53 +35440,381 @@ window.philosophyAtlasData = {
       "shortName": "塞克斯都·恩披里柯",
       "latin": "Sextus Empiricus",
       "aliases": [
-        "塞克斯都"
+        "塞克斯都",
+        "塞克斯图斯·恩披里柯"
       ],
       "born": 160,
       "died": 210,
       "dates": "约160–约210",
       "era": "ancient",
       "domain": "epistemology",
-      "maturity": "catalog",
-      "summary": "古代皮浪主义怀疑论最完整的保存者与系统阐述者。他通过“十论式”与“阿格里帕五论式”瓦解一切独断论知识宣称，其著作在 16 世纪译成拉丁文后直接引爆蒙田、笛卡尔与休谟的近代认识论危机。",
+      "maturity": "deep",
+      "summary": "古代皮浪主义怀疑论最系统、最完整的保存者与阐释者，身兼经验派医师与哲学家。他在《皮浪主义纲要》与《反学者》中全面梳理并重构了以“等力对立（isostheneia）→ 悬搁判断（epochē）→ 不动心（ataraxia）”为节律的怀疑实践，借埃奈西德穆十论式与阿格里帕五论式逐一瓦解斯多葛派、伊壁鸠鲁派与亚里士多德派对真理标准、指示记号、因果与自然善恶的独断宣称；16 世纪拉丁译本的刊行更直接引爆了蒙田、笛卡尔、培尔与休谟的近代欧洲“皮浪主义危机”。",
+      "scopeNote": "塞克斯都生平细节留存甚少，活跃于公元 2 世纪末至 3 世纪初，绰号“恩披里柯”（Empiricus，意为“经验派”）表明其归属古代医学的经验学派（或一度亲近方法学派），并很可能在雅典、亚历山大里亚或罗马执教行医。其现存希腊文著作全部围绕皮浪主义怀疑论展开，主要包括两大部分：一是三卷本简明体系总纲《皮浪主义纲要》（Pyrrhoniae Hypotyposes，简称 PH）；二是传统合编为十一卷的巨著《反学者》（Adversus Mathematicos，简称 M），学界已考定它实由两部独立著作拼接而成——前六卷（M I–VI，《反诸学科教授》）针对语法、修辞、几何、算术、占星与音乐六门专门技艺，后五卷（M VII–XI，《反独断论者》）则对应并大幅扩写 PH 卷二至三，分攻逻辑学、自然学与伦理学。1562 年亨利·埃蒂安首次出版 PH 拉丁译本、1569 年让蒂安·埃尔韦出版 M 拉丁译本后，塞克斯都成为塑造近代早期认识论革命的关键催化剂。",
       "source": "https://plato.stanford.edu/entries/sextus-empiricus/",
+      "additionalSources": [
+        {
+          "label": "SEP · Ancient Skepticism",
+          "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+        },
+        {
+          "label": "SEP · Skepticism",
+          "url": "https://plato.stanford.edu/entries/skepticism/"
+        },
+        {
+          "label": "SEP · Pyrrho",
+          "url": "https://plato.stanford.edu/entries/pyrrho/"
+        },
+        {
+          "label": "IEP · Ancient Greek Skepticism",
+          "url": "https://iep.utm.edu/ancient-greek-skepticism/"
+        }
+      ],
+      "corpus": {
+        "note": "希腊文标准校本为 Hermann Mutschmann 与 Jürgen Mau 编订的 Teubner 全集三卷本（含索引卷，1912–1961）；双语通行 R. G. Bury 洛布古典丛书四卷本（Harvard UP 1933–1949：卷一 PH、卷二 M VII–VIII、卷三 M IX–X 与 XI、卷四 M I–VI）。现代英语学术界以 Julia Annas 与 Jonathan Barnes 译注本 Outlines of Scepticism（Cambridge UP 1994/2000）以及 Richard Bett 译注的 Against the Ethicists / Against the Logicians / Against the Physicists / Against Those in the Disciplines（Oxford / Cambridge UP）为标准；中文有包利民等《皮浪学说纲要》译本。",
+        "references": [
+          {
+            "label": "SEP · Sextus Empiricus 主条目",
+            "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+          },
+          {
+            "label": "SEP · Ancient Skepticism",
+            "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+          },
+          {
+            "label": "Wabash College · Outlines of Pyrrhonism 选译讲义 PDF",
+            "url": "https://persweb.wabash.edu/facstaff/helmang/phi109-01-1011F/phi10901handouts/sextusempiricus.pdf"
+          },
+          {
+            "label": "Project Gutenberg · Sextus Empiricus and Greek Scepticism（含 PH 卷一英译）",
+            "url": "https://www.gutenberg.org/ebooks/17556"
+          }
+        ]
+      },
       "keywords": [
-        "悬置判断",
-        "论式",
-        "不动心"
+        "等力对立",
+        "悬搁判断",
+        "不动心",
+        "十论式与阿格里帕五论式",
+        "真理标准与指示记号",
+        "四重生活准则"
+      ],
+      "featuredWorkTitles": [
+        "皮浪主义纲要",
+        "反学者"
       ],
       "themes": [
         {
           "id": "sextus:theme:epoche",
-          "title": "等价对立、悬置判断与不动心",
-          "guide": "面对任何关于事物隐秘本质的独断主张，怀疑论者总能找到同等有力的反面论证，从而自然步入悬置判断（epoche），并意外获得灵魂的宁静（ataraxia）。",
+          "title": "等力对立、悬搁判断与不动心",
+          "guide": "塞克斯都严格区分三种哲学立场：宣称已找到真理的“独断论者”、断定真理不可知的“学园派”（负独断论），以及持续探询的真正“怀疑论者”。皮浪主义者不主张任何肯定或否定教条，而是凭借将任意命题与等值反命题对置（isostheneia）的技艺进入悬搁判断（epochē），并如“影随形”般意外收获远离独断焦虑的心灵宁静（ataraxia）。",
+          "workIds": [
+            "sextus:work:outlines",
+            "sextus:work:against-mathematicians"
+          ]
+        },
+        {
+          "id": "sextus:theme:agrippa-modes",
+          "title": "埃奈西德穆十论式与阿格里帕五论式",
+          "guide": "为系统诱导悬搁判断，塞克斯都汇编了两套威力递进的论证工具箱：源于埃奈西德穆的“十论式”从动物差异、感官冲突、情境变动与风俗分歧瓦解感性显现的客观确定性；更具形式逻辑摧毁力的“阿格里帕五论式”则以分歧、相对、无穷倒退、循环论证与独断假设五环锁死一切知识辩护，铸就现代认识论“阿格里帕三难困境”的古典原型。",
           "workIds": [
             "sextus:work:outlines"
           ]
         },
         {
-          "id": "sextus:theme:agrippa-modes",
-          "title": "阿格里帕五论式与证明困境",
-          "guide": "系统总结无穷后退、循环论证与独断假设三重证明绝境，成为当代认识论“明希豪森三难困境”的古典原型。",
+          "id": "sextus:theme:criterion-sign-cause",
+          "title": "真理标准、指示记号与因果独断批判",
+          "guide": "将怀疑技艺精准射向希腊化哲学（尤其是斯多葛派与伊壁鸠鲁派）的三大核心柱石：若宣称拥有“真理标准”，如何无循环地证明该标准可靠？若主张凭可见现象推知隐秘本质的“指示记号”，记号与被指者如何同时被认识？若把“原因”与“结果”强行实体化，它们在时间上究竟先于、同时还是后于彼此？由此层层逼出悬搁判断。",
           "workIds": [
-            "sextus:work:outlines"
+            "sextus:work:outlines",
+            "sextus:work:against-mathematicians"
+          ]
+        },
+        {
+          "id": "sextus:theme:practical-life-disciplines",
+          "title": "四重生活准则与反诸学科独断论",
+          "guide": "针对独断论者“悬搁判断会导致瘫痪无法行动（apraxia 诘难）”的反复攻讦，塞克斯都以“显现（phainomena）作为实践标准”作出经典回应：怀疑论者不带独断信念地顺应自然指引、情感迫促、习俗法律与技艺传授过好日常人生；而在《反学者》中，他更将治疗性拆解推广至语法、修辞、几何、占星、音乐与伦理“生活技艺”，只批其自命洞悉隐秘本质的傲慢。",
+          "workIds": [
+            "sextus:work:outlines",
+            "sextus:work:against-mathematicians"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "sextus:theme:epoche",
+          "to": "sextus:theme:agrippa-modes",
+          "label": "方法武装",
+          "note": "怀疑论并非泛泛表态“我不确定”，而是通过十论式与阿格里帕五论式这套可重复施行的程序化论证武器，把任何具体主张推向等力对立与悬搁判断。"
+        },
+        {
+          "from": "sextus:theme:agrippa-modes",
+          "to": "sextus:theme:criterion-sign-cause",
+          "label": "精准爆破",
+          "note": "PH 卷二至三与 M VII–XI 正是把五论式中的“无穷倒退—循环—独断假设”逻辑刀锋逐一刺入真理标准、指示记号、三段论证明与自然因果的核心战场。"
+        },
+        {
+          "from": "sextus:theme:epoche",
+          "to": "sextus:theme:practical-life-disciplines",
+          "label": "生活辩护",
+          "note": "全面悬搁信念如何不致于让人寸步难行？塞克斯都借“显现”与四重日常准则证明：放弃关于事物隐秘本性的独断执念，非但无碍正常行动，反使生活更轻盈从容。"
+        },
+        {
+          "from": "sextus:theme:criterion-sign-cause",
+          "to": "sextus:theme:practical-life-disciplines",
+          "label": "治疗解脱",
+          "note": "拆解逻辑标准、因果实体与“自然之善恶”的最终用意并非卖弄破坏，而是如仁慈医师对症下药，借消除“追逐绝对善、逃避绝对恶”的狂热焦虑而抵达不动心与适度承受。"
+        }
+      ],
       "works": [
         {
           "id": "sextus:work:outlines",
           "title": "皮浪主义纲要",
           "aliases": [
-            "皮浪学说纲要"
+            "皮浪学说纲要",
+            "Pyrrhoniae Hypotyposes"
           ],
           "year": "约200",
-          "maturity": "guided",
-          "description": "三卷古代怀疑主义总览，首卷详述皮浪主义原则与诸论式，后两卷逐一拆解斯多葛与亚里士多德派的逻辑、自然学与伦理学。",
+          "maturity": "deep",
+          "description": "古代皮浪主义怀疑论最精炼、影响最深远的三卷本总纲。卷一界定怀疑论的本质、目的、四重生活准则、怀疑论短语以及十论式、五论式等核心方法；卷二与卷三则将这套方法逐项应用于哲学三大部门——逻辑学、自然学与伦理学，以精辟紧凑的攻防瓦解一切独断体系。",
+          "attribution": "约公元 200 年以希腊文撰成，简称 PH；1562 年亨利·埃蒂安（Henri Estienne）首次译为拉丁文刊行，直接震撼近代欧洲哲学界",
+          "edition": "三卷（PH I.1–241、II.1–259、III.1–281）；希腊文校本 Mutschmann–Mau（Teubner）；权威英译 Julia Annas & Jonathan Barnes（Cambridge UP 2000）及 R. G. Bury（Loeb Vol. 1）",
           "source": "https://persweb.wabash.edu/facstaff/helmang/phi109-01-1011F/phi10901handouts/sextusempiricus.pdf",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://plato.stanford.edu/entries/sextus-empiricus/",
+          "readingNote": {
+            "title": "全书导读：《皮浪主义纲要》不是另一套“知识论教条”，而是一种哲学疗法",
+            "summary": "塞克斯都在卷一开篇与全书末尾都刻意采用医学隐喻：怀疑论短语犹如“连同自身一起排出体外的泻药”，用完即止，绝不固化成新的“一切皆不可知”教条。",
+            "location": "PH I.1–241, II.1–259, III.1–281（Annas & Barnes 2000: 3–216）",
+            "closeReading": "理解《皮浪主义纲要》须跳出近代笛卡尔式的“书斋怀疑实验”框架，把握三项古典特质：1）**探询（skepsis）即生活方式**：塞克斯都在 PH I.1–4 把古代哲学一分为三——独断论者（亚里士多德、伊壁鸠鲁、斯多葛）自称已找到真理，学园派（克利托马库斯、卡涅阿德斯）却独断地宣告真理不可把握，唯有皮浪派继续开放探询；2）**“画家阿佩莱斯掷海绵”寓言（PH I.28–29）**：怀疑论者最初其实和独断论者一样想靠辨明真假求得安宁，却因论据势均力敌而陷入悬搁，不料安宁竟如画家绝望掷出调色海绵反而恰好画出马口泡沫般“如影随形”降临；3）**PH III.280–281 的仁爱医师结语**：塞克斯都坦言怀疑论者之所以有时故意使用力量较弱的论证，正如同医生针对轻症病人只用温和药剂，一切论证皆为治愈人类“轻率独断”（propeteia）之病。",
+            "sources": [
+              {
+                "label": "SEP · Sextus Empiricus §§1–3",
+                "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+              },
+              {
+                "label": "Project Gutenberg · Sextus Empiricus and Greek Scepticism",
+                "url": "https://www.gutenberg.org/ebooks/17556"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "sextus:work:outlines:sec:book1-definition-ataraxia",
+              "kind": "chapter",
+              "name": "卷一第 1–34 节·怀疑论定义、等力对立、悬搁判断与四重生活准则",
+              "title": "《皮浪主义纲要》卷一第 1–34 节·怀疑论定义、等力对立、悬搁判断与四重生活准则",
+              "location": "PH I.1–34（尤见 I.8–12 定义、I.21–24 四重生活准则、I.25–30 不动心与阿佩莱斯喻）",
+              "text": "卷一开篇给出皮浪主义的经典定义：怀疑论是一种**将显现之物与思考之物以一切可能方式互相对置的能力**（dynamis antithetikē）；借由对立双方在说服力上的**等力平衡**（isostheneia），我们首先步入**悬搁判断**（epochē，既不肯定亦不否定事物隐秘本性），随后便在观念之事上自然臻于**不动心**（ataraxia），在不可避免的饥寒痛楚中则达致**适度承受**（metriopatheia，I.8–10, 25–30）。针对“若怀疑论者拒绝一切独断信念（dogma），岂不寸步难行、与草木无异？”的致命反驳，塞克斯都在 I.21–24 确立了著名的**实践四重准则**：怀疑论者虽不判断蜜糖“本性上”是否甜美，却从不推翻当下“显得甜”的被动**显现**（phainomena），并在日常生活中不带独断执念地依循四重指引——**自然的引导**（凭感官与思维之自然能力）、**情感的迫促**（饿则食、渴则饮）、**习俗与法律的传统**（以虔诚为善、不敬为恶）以及**技艺的传授**（如医生行医）。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/17556",
+              "readingNote": {
+                "title": "精读要点：当代学界热议的“乡野怀疑论 vs 都会怀疑论”——皮浪派究竟有没有日常信念？",
+                "summary": "PH I.13–24 关于“信念（dogma）的双重含义”与“不带信念地生活（adoxastōs）”引发了伯尼特、弗雷德与巴恩斯等当代古代哲学家的著名大辩论。",
+                "location": "PH I.13–15（信念之辨）、I.19–24（显现与四重生活准则）、I.28–30（阿佩莱斯掷海绵喻与适度承受）",
+                "closeReading": "精读卷一前 34 节务必厘清两大深层问题：1）**“乡村派”与“都会派”诠释之争**：塞克斯都究竟只悬搁哲学家关于“不可见隐秘实在”（如原子、虚空、自然善恶）的理论独断（都会派读法，如 Michael Frede），还是连日常关于外物真实状态的普通信念也一并悬搁、仅被动顺随感官显现（乡野派读法，如 Jonathan Barnes 与 Myles Burnyeat）？文本中 I.13 对“被迫同意显现”与“同意非显现科学命题”的微妙区分让两派各执一词；2）**与近代休谟的对照**：塞克斯都与休谟同样拒绝用理性证明日常习俗，但休谟在《人类理解研究》第 12 节批评皮浪主义会导致行动瘫痪而主张退守温和怀疑；实际上塞克斯都早在 I.23–24 就已用“自然、情感、习俗、技艺”四重准则预演了依靠日常惯习生活而非依靠形而上确证的实践智慧。",
+                "sources": [
+                  {
+                    "label": "SEP · Sextus Empiricus §§2–3",
+                    "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+                  },
+                  {
+                    "label": "SEP · Ancient Skepticism §4",
+                    "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "sextus:work:outlines:sec:book1-modes",
+              "kind": "chapter",
+              "name": "卷一第 35–186 节·埃奈西德穆十论式与阿格里帕五论式",
+              "title": "《皮浪主义纲要》卷一第 35–186 节·埃奈西德穆十论式与阿格里帕五论式",
+              "location": "PH I.35–163（十论式）、I.164–177（阿格里帕五论式）、I.178–179（两论式）",
+              "text": "为了使怀疑论者面对任何独断主张都能迅速构造出势均力敌的反面论证，塞克斯都在卷一系统保存了古代怀疑论的两套王牌论式。其一是归于埃奈西德穆的**十论式**（I.35–163），从感知主体与对象关系全面展示显现的相对性：不同动物感官构造迥异、人类个体体质与偏好各殊、同一人的视听触嗅彼此矛盾、清醒与梦境或健康与病态状态变动、距离与视角改变表象（如远方方塔显圆）、混杂环境、分量组成、普遍相对性、常见与罕见之习惯差异，乃至各民族迥异的法律、风俗与神话信仰（第十论式）。然而更具普遍逻辑杀伤力的则是晚期怀疑论者凝练的**阿格里帕五论式**（I.164–177）：先以**分歧**（diaphōria）与**相对性**（pros ti）表明某命题绝非不证自明、亟须辩护；一旦独断论者试图提供理由，立即被锁死在**无穷倒退**（每个前提又需新前提）、**循环论证**（A 证 B、B 又反过来证 A）与**任意假设**（干脆武断设定一个未经证明的起点）三重绝境之中。",
+              "editorialPassage": true,
+              "reference": "https://persweb.wabash.edu/facstaff/helmang/phi109-01-1011F/phi10901handouts/sextusempiricus.pdf",
+              "readingNote": {
+                "title": "精读要点：阿格里帕五论式如何演化为横跨两千年的认识论“明希豪森三难困境”？",
+                "summary": "若说十论式主要攻击感官直觉与文化习俗的客观性，阿格里帕五论式则直接切入“理性辩护结构本身”，成为人类认识论史上最难撼动的逻辑铁钳。",
+                "location": "PH I.36–163（十论式总纲与细目）；PH I.164–177（阿格里帕五论式：分歧、无穷倒退、相对、假设、循环）",
+                "closeReading": "精读这一经典段落需抓紧三层思想史脉络：1）**从五论式到“两论式”（I.178–179）**：塞克斯都随后还给出更极简的浓缩版——凡物要么凭自身被把握（但无休止分歧表明无物不证自明），要么凭他物被把握（立即陷入无穷倒退或循环论证）；2）**直通当代认识论三大流派**：近代以来几乎所有知识辩护理论都在回应阿格里帕三难——**基础主义**（如笛卡尔我思）试图为“假设”找到绝对自明起点，**融贯论**试图把“循环”改造成宏大信念网络，**无限主义**则硬吞“无穷倒退”——至今仍无一派能彻底封死塞克斯都的追问；3）**蒙田与黑格尔的双向挪用**：蒙田在《雷蒙·塞邦德辩护》中大段直译塞克斯都十论式（尤其是动物与风俗差异）摧毁人类傲慢；黑格尔则在 1802 年《怀疑主义与哲学的关系》中盛赞阿格里帕五论式是对知性有限思维最彻底的否定辩证法，并将之锻造成《精神现象学》“自我完成的怀疑主义”阶梯。",
+                "sources": [
+                  {
+                    "label": "SEP · Sextus Empiricus §4",
+                    "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+                  },
+                  {
+                    "label": "SEP · Ancient Skepticism §4.2",
+                    "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "sextus:work:outlines:sec:book2-logic-criterion-sign",
+              "kind": "chapter",
+              "name": "卷二·驳逻辑独断论：真理标准难题、指示记号与证明循环",
+              "title": "《皮浪主义纲要》卷二·驳逻辑独断论：真理标准难题、指示记号与证明循环",
+              "location": "PH II.14–79（真理标准）、II.97–133（记号二分与驳指示记号）、II.134–204（证明与三段论循环）",
+              "text": "卷二正式把五论式的逻辑利刃刺入独断哲学（尤其是斯多葛派）最自豪的堡垒——逻辑学与认识论。首先在**真理标准**之争中（II.18–20），塞克斯都抛出震古烁今的**标准问题**（problem of the criterion）：各派对“什么是真理标准”（感觉、理智、斯多葛“把握性印象”还是两者结合）众说纷纭；要裁决哪套标准为真，必须先有一条已被确证的标准；而要确证那条标准，又须仰赖已被确证的证明，由此在“标准需证明、证明需标准”之间陷入无解循环（diallelos）。其次在**记号论**（II.97–103）中，他作出极为精细的区分：怀疑论者乐于接受日常经验关联中的**提醒性记号**（hypomnēstikon，如见烟忆火、见疤知伤），只猛烈拆解独断论者赖以从可见表象偷渡到不可见隐秘实在（如从皮肤出汗推知“不可见微孔”、从身体运动推知“灵魂实体”）的**指示性记号**（endeiktikon）。再次在**三段论批判**（II.195–204）中，他直指亚里士多德经典三段论（“凡人皆死，苏格拉底是人，故苏格拉底必死”）实则隐藏窃取论题的循环——若不先确知苏格拉底在内的每个个体必死，如何能确立“凡人皆死”的普遍大前提？",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/sextus-empiricus/",
+              "readingNote": {
+                "title": "精读要点：“标准之轮”与三段论窃取论题——从塞克斯都直抵蒙田、密尔与当代认识论",
+                "summary": "PH 卷二短短数章几乎预演了近代全部核心认识论疑难：真理标准的循环、不可观测实体的推理合法性，以及演绎三段论是否产生新知。",
+                "location": "PH II.20（标准与证明的循环）、II.100–102（提醒性记号 vs 指示性记号）、II.195–197（驳归纳与三段论循环）",
+                "closeReading": "精读卷二可清晰识别三颗引爆近代哲学的定时炸弹：1）**“真理标准”与蒙田《塞邦德辩护》的“车轮论证”**：蒙田几乎一字不差地重述 PH II.20（要判断表象需要裁判工具，要验证工具又需要证明，要验证证明又需要工具——就此陷入打转），直接逼出笛卡尔在《第一哲学沉思集》中寻找不假外求的“我思”与上帝担保（乃至同样招致阿尔诺指责的“笛卡尔循环”）；2）**两种记号与经验医学立场**：塞克斯都承认“提醒性记号”恰反映其经验派医师身份——医师凭过往并发经验见脉象开药，无需假托解剖之外的隐秘“气质/原子微孔”形而上学；这一划界也遥遥呼应近代科学哲学对可观察规律与不可观察理论实体的争论；3）**对演绎三段论的批判（II.195–197）**：这正是 19 世纪约翰·斯图亚特·密尔在《逻辑体系》卷二第 3 章提出“一切三段论皆隐含循环（petitio principii）”的直接古典先声。",
+                "sources": [
+                  {
+                    "label": "SEP · Sextus Empiricus §5",
+                    "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+                  },
+                  {
+                    "label": "SEP · Ancient Skepticism §4.3",
+                    "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "sextus:work:outlines:sec:book3-cause-ethics",
+              "kind": "chapter",
+              "name": "卷三·驳自然学因果独断与“自然之善恶”伦理幻觉",
+              "title": "《皮浪主义纲要》卷三·驳自然学因果独断与“自然之善恶”伦理幻觉",
+              "location": "PH III.13–29（因果悖论）、III.168–238（驳自然善恶与伦理宁静）",
+              "text": "卷三把怀疑之镜转向自然学与伦理学两大核心领域。在**自然学**部分，除剖析上帝、运动、时间与生成概念的内部矛盾外，塞克斯都重点炮轰“原因”（aition）的独断概念（III.13–29）：首先，“原因”与“结果”是彼此相对的概念，无法离开结果先构想原因，亦无法离开原因先构想结果；其次，从时间关系追问，原因究竟是**先于、同时还是后于**结果存在？若原因先于结果，则在结果尚未存在时它还不是“某结果的原因”；若同时存在，则无从分辨究竟谁产生了谁；至于后于结果更属荒谬。由此他并不武断宣称“不存在因果”，而是令对立论证等力平衡、步入悬搁。在**伦理学**部分（III.168–238），他以更具人文关怀的笔触指出，世人一切焦灼、贪婪与恐惧的真正病根，恰在于深信世间存在**“本性上绝对的善”与“本性上绝对的恶”**——谁相信财富或名誉本性上是善，未得时便备受折磨，既得时又终日惶恐失去；谁看穿一切所谓善恶不过因民族、法俗与处境而异（再次征引各地迥异的葬俗与伦理规约，III.198–234），放下对绝对善恶的执着，纵使遭受肉体病痛亦不额外叠加“我正在遭受绝对之恶”的精神折磨，从而收获皮浪式的清明宁静。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/sextus-empiricus/",
+              "readingNote": {
+                "title": "精读要点：从塞克斯都因果时间悖论到“无绝对善恶信念反而减轻痛苦”的伦理治疗",
+                "summary": "PH 卷三既构成了近代因果怀疑论（尤其是休谟）的重要前史，又以最直白的方式展示了皮浪怀疑论归根结底是一门追求内心安宁的伦理治疗学。",
+                "location": "PH III.17–28（原因的相对性与时间三难）；III.179–187（自然善恶之驳与焦虑机制）；III.235–238（怀疑论者的轻盈生活）",
+                "closeReading": "精读卷三可把握两处极其深刻的对读坐标：1）**因果批判的异同（塞克斯都 vs 休谟）**：不同于休谟立足于“经验中看不见必然联系印象”的认识论/心理学质疑，塞克斯都的因果批判（III.25–28）首先抓住“原因/结果”概念的逻辑相对性与时间先后悖论，同时在 III.17 也明确列出支持因果存在的常识与医学论据以形成**等力对立**——须牢记皮浪主义绝不等于“否定因果的负独断论”；2）**为什么“没有绝对善恶观”不会让人沦为道德冷血？**：面对“若不信暴政本性上是恶，岂非会顺从暴君？”的尖锐追问，塞克斯都在 PH III.235–238 与 M XI.162–166 坦陈，怀疑论者虽不持形而上善恶教条，却依然受制于自己所属共同体的法律、教养与自然同情习惯，面对暴君逼迫时自会依循既有品性抉择，甚至因免于“受苦即绝对灾祸”的过度恐慌而表现得比满口崇高教条的独断论者更加镇定。",
+                "sources": [
+                  {
+                    "label": "SEP · Sextus Empiricus §§5–6",
+                    "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+                  },
+                  {
+                    "label": "IEP · Ancient Greek Skepticism",
+                    "url": "https://iep.utm.edu/ancient-greek-skepticism/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "sextus:work:against-mathematicians",
+          "title": "反学者",
+          "aliases": [
+            "Adversus Mathematicos",
+            "反教授",
+            "反独断论者"
+          ],
+          "year": "约200",
+          "maturity": "deep",
+          "description": "传统合编为十一卷的塞克斯都大型论辩总集，现代文献学已明辨其包含两部相对独立的作品：前六卷（M I–VI《反诸学科教授》）针对语法、修辞、几何、算术、占星与音乐六门专门学科的理论自负；后五卷（M VII–XI《反独断论者》）则以远超《皮浪主义纲要》的篇幅与一手引文深度，逐一围剿逻辑学家、自然学家与伦理学家，为后世保存了大量珍贵的前苏格拉底与希腊化哲学残篇。",
+          "attribution": "传统拉丁题名 Adversus Mathematicos（简称 M）合收十一卷：实为 M I–VI（《反诸学科教授》）与 M VII–XI（《反独断论者》，一般导论卷已佚）两部作品之合编",
+          "edition": "十一卷（M I–VI 与 M VII–XI）；希腊文校本 Mutschmann–Mau（Teubner）；双语通行 R. G. Bury（Loeb Vols. 2–4）；现代权威学术英译 Richard Bett（Cambridge / Oxford UP 系列四卷）",
+          "source": "https://plato.stanford.edu/entries/sextus-empiricus/",
+          "catalog": "https://plato.stanford.edu/entries/skepticism-ancient/",
+          "readingNote": {
+            "title": "全书导读：不只是“纲要的扩写”——为什么《反学者》是研究希腊化哲学不可或缺的宝库？",
+            "summary": "《反学者》不仅保存了比 PH 更详尽严密的论证交锋，更因其翔实引述斯多葛、伊壁鸠鲁与新学园派原话而成为重建失传希腊化哲学的头号史料库。",
+            "location": "Adversus Mathematicos I–VI（反六艺）& VII–XI（反逻辑、自然与伦理独断论者）",
+            "closeReading": "阅读《反学者》须先厘清其文献结构与学术价值：1）**两部分的不同标靶**：M I–VI（《反诸学科教授》）并不反对实用的识字、算账或演奏，而是精准拆穿“语法学、几何学、占星术、乐理学”自诩拥有严密普遍理论原理的学科傲慢（例如 M I 区分有用的识字技艺 grammatistikē 与虚妄的理论语法学 grammatikē）；M VII–XI 则对应并大幅拓展了 PH 卷二至三，其中 M VII–VIII（《反逻辑学家》）几乎完整呈现了斯多葛派克律西波斯与学园派卡涅阿德斯之间关于“把握性印象”的巅峰攻防；2）**晚年微妙张力**：学界（如 Richard Bett）注意到 M XI（《反伦理学家》）部分段落似乎显露接近早期皮浪主义“直言并无本性之善恶”的较强表述，与 PH III 更严格的悬搁姿态形成饶有趣味的文献分层对照。",
+            "sources": [
+              {
+                "label": "SEP · Sextus Empiricus §§1, 5–7",
+                "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+              },
+              {
+                "label": "SEP · Ancient Skepticism",
+                "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "sextus:work:against-mathematicians:sec:m1-6-professors",
+              "kind": "chapter",
+              "name": "卷一至六（M I–VI）·《反诸学科教授》：六艺理论根基的逐一拆解",
+              "title": "《反学者》卷一至六（M I–VI）·《反诸学科教授》：六艺理论根基的逐一拆解",
+              "location": "M I（反语法）、M II（反修辞）、M III（反几何）、M IV（反算术）、M V（反占星）、M VI（反音乐）",
+              "text": "在独立成篇的《反诸学科教授》（M I–VI）中，塞克斯都把怀疑技艺从抽象哲学殿堂带入古希腊罗马通识教育（enkyklios paideia）的六大专门领域：**语法、修辞、几何、算术、占星与音乐**。他明确表态，自己绝非像伊壁鸠鲁派那样出于轻视文化而全面排斥技艺，也绝不反对生活中切合实用的读写计算（M I.49–54）；他真正瞄准的是各类“教授”自命掌握了普遍客观法则与不可动摇第一原理的独断企图。例如，在**《反语法学家》**（M I）中，他力证语言规范纯属民众共同习惯（synētheia）而非什么自然必然“类比法则”；在**《反几何学家》**（M III）中，他以严厉的认识论锋芒质疑“无部分之点”“无宽度之线”既无法凭感官经验感知，也无法凭无矛盾假设确立（M III.1–64）；在**《反占星学家》**（M V）中，他则以精准的天文观测误差、双胞胎同生异命与战死沙场者生辰各异等经验反例，干脆利落地粉碎了星辰宿命决定论。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/sextus-empiricus/",
+              "readingNote": {
+                "title": "精读要点：从“反对理论语法”到“质疑几何点线公设”——塞克斯都的实用主义底色",
+                "summary": "M I–VI 揭示了皮浪主义绝非反智虚无，而是极具分辨力地划开了“服务生活的经验技艺”与“假借科学之名的形而上虚构”。",
+                "location": "M I.49–54, 176–240（实用识字 vs 理论语法、语言惯习论）；M III.1–64（驳几何假设法与点线定义）；M V.65–106（驳占星宿命）",
+                "closeReading": "细读 M I–VI 可捕捉两处常被哲学史忽略的惊人洞见：1）**对几何学“假设法”的早熟批判（M III.1–17）**：面对几何学家辩称“点、线、面只是作为起点‘假设’下来的”，塞克斯都祭出阿格里帕“假设论式”犀利反驳——若未加证明的假设就能充当真理基石，那对手只需提出完全相反的假设便拥有同等效力，且“假设一件事物为真”丝毫不能使实际上不存在的东西变成真的（这遥遥呼应了近代经验论者如贝克莱、休谟对无限可分几何抽象的怀疑）；2）**语言作为生活惯习（M I.176–240）**：塞克斯都反对亚历山大里亚语法学家用呆板“规则”凌驾于活生生的日常说话习惯之上，主张衡量词句妥当与否的唯一准绳是日常沟通的共同习俗——这一观念在二十世纪晚期维特根斯坦的日常语言转向中获得了跨越千年的回响。",
+                "sources": [
+                  {
+                    "label": "SEP · Sextus Empiricus §7",
+                    "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+                  },
+                  {
+                    "label": "SEP · Ancient Skepticism",
+                    "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "sextus:work:against-mathematicians:sec:m7-8-logicians",
+              "kind": "chapter",
+              "name": "卷七至八（M VII–VIII）·《反逻辑学家》：真理标准、把握性印象与证明攻防",
+              "title": "《反学者》卷七至八（M VII–VIII）·《反逻辑学家》：真理标准、把握性印象与证明攻防",
+              "location": "M VII（《反逻辑学家》卷一：真理标准，§§27–446）& M VIII（卷二：真、记号与证明，§§1–481）",
+              "text": "《反逻辑学家》两卷是古代认识论论辩的最高峰。在 **M VII** 中，塞克斯都先以详尽的哲学史笔法梳理从前苏格拉底（色诺芬尼、赫拉克利特、巴门尼德、普罗泰戈拉、德谟克利特）直到柏拉图、亚里士多德、伊壁鸠鲁与斯多葛派关于**真理标准**的百年纷争（M VII.46–260），再集中全力迎战斯多葛派最精锐的知识论基石——**把握性印象**（katalēptikē phantasia，即“源自实在对象、精确摹写对象、且绝不可能源自非实在对象的清晰印象”，M VII.247–252, 401–435）。塞克斯都征引并深化新学园派卡涅阿德斯的经典反例（狂人赫拉克勒斯误杀妻儿、梦境逼真、双胞胎与两枚完全相同的鸡蛋），证明**不存在任何内在特征能绝对区分真印象与极度逼真的假印象**。**M VIII** 继而向“真/真理”、指示记号与演绎证明发起总攻，并在著名结尾以**“攀登后踢翻梯子”**与**“连自身一同排出的泻药”**两个经典比喻回应“若你证明了不存在证明，岂非自相矛盾？”的逻辑反噬（M VIII.479–481）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/sextus-empiricus/",
+              "readingNote": {
+                "title": "精读要点：从“踢翻梯子”到笛卡尔梦境论证——M VII–VIII 在哲学史上的绵长回响",
+                "summary": "维特根斯坦《逻辑哲学论》6.54 著名的“爬上梯子后扔掉梯子”隐喻，其最早的古典源头正是塞克斯都《反逻辑学家》M VIII.481！",
+                "location": "M VII.247–260, 401–435（斯多葛把握性印象与不可分辨假象）；M VIII.463–481（反驳“自相矛盾”指控与梯子/泻药喻）",
+                "closeReading": "精读 M VII–VIII 务必留意两处闪耀哲学史的经典节点：1）**对“把握性印象”的不可分辨性攻击（M VII.402–410）**：斯多葛派试图以某种“自带不可错印记的清晰表象”封死怀疑论，但塞克斯都指出，梦者与发狂者在当下感到的清晰与确信程度丝毫不亚于清醒者，而且连后来斯多葛派自己也不得不给定义加上“除非存在障碍”的妥协补丁——这场关于“主观明晰能否担保客观实在”的辩论，直接铸就了笛卡尔《第一沉思》的疯癫与梦境怀疑；2）**“自我取消”（peritropē）与梯子隐喻（M VIII.480–481）**：当独断论者得意洋洋地反唇相讥“既然你论证‘不存在证明’，你的论证本身若是证明便自打耳光”，塞克斯都从容应答：反证明论证就像烧尽木柴后连自身也一同熄灭的火焰、或人攀上高处后一脚踢翻的梯子——它无需作为永恒教条存留，只要把独断论的“证明”一同拉下神坛即告功德圆满。",
+                "sources": [
+                  {
+                    "label": "SEP · Sextus Empiricus §5",
+                    "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+                  },
+                  {
+                    "label": "SEP · Ancient Skepticism §3–4",
+                    "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "sextus:work:against-mathematicians:sec:m9-11-physicists-ethicists",
+              "kind": "chapter",
+              "name": "卷九至十一（M IX–XI）·《反自然学家与反伦理学家》：神性、因果与“生活技艺”之幻",
+              "title": "《反学者》卷九至十一（M IX–XI）·《反自然学家与反伦理学家》：神性、因果与“生活技艺”之幻",
+              "location": "M IX–X（《反自然学家》：神、因果、物体、空间、运动与时间）& M XI（《反伦理学家》：善恶与生活技艺，§§1–257）",
+              "text": "《反自然学家》（M IX–X）详尽检讨古代神学与物理学根基：在关于**神是否存在**的著名长篇论辩（M IX.13–194）中，塞克斯都一边忠实记录斯多葛派宇宙设计论与普遍共识论，一边完整保存卡涅阿德斯的连锁推论（sorites）反驳与恶之难题（若神既全能又全善，为何世间充满恶？），使双方旗鼓相当，同时申明怀疑论者在日常礼仪中顺应传统敬神，唯悬搁关于神圣本质的独断断言；继而逐一拆解能动因果、物体接触、空间、运动与时间（保存了大量芝诺悖论与第奥多鲁斯·克罗努斯的论证）。压轴的**《反伦理学家》（M XI）**则以雷霆万钧之势反击一切声称能教导“幸福生活技艺”（technē peri ton bion，尤指斯多葛与伊壁鸠鲁学派）的独断哲学：若某物在本性上是绝对的善或恶，就应当像火对一切人皆热、雪对一切人皆冷一样对全人类产生一致效应（M XI.68–78）；既然世人对善恶聚讼纷纭，任何标榜传授“人生必胜法门”的独断伦理学非但不能带来安宁，反而凭借无尽欲望与恐惧不断制造新的痛苦。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/sextus-empiricus/",
+              "readingNote": {
+                "title": "精读要点：从卡涅阿德斯神学悖论到 M XI 对“人生教条学派”的彻底解毒",
+                "summary": "M IX 保存的古代无神论与设计论交锋成为休谟《自然宗教对话录》的重要灵感来源，而 M XI 则把怀疑论的实践旨归推至最锋利的境界。",
+                "location": "M IX.49–194（论神与卡涅阿德斯反驳）；M XI.68–78（火热雪冷类比驳自然善恶）、M XI.110–167（焦虑诊断与暴君难题）、M XI.168–257（驳“生活技艺”）",
+                "closeReading": "精读 M IX–XI 可重点体会两项珍贵遗产：1）**火热雪冷类比（M XI.69–71）**：塞克斯都区分“客观自然性质”与“主观相对评价”——火烧灼一切可燃物、雪令一切正常感官觉冷，而所谓财富、荣耀、快乐乃至哲学家标榜的某项德性却令此人狂喜、令彼人厌恶，由此动摇了客观固有价值的独断基石；2）**M XI 的独特文献面貌**：相较于 PH III 严格坚持“对于是否存在自然善恶，怀疑论者悬搁判断”，M XI 中段（如 XI.118, 140）屡次显得像在直接主张“没有什么东西在本性上是善或恶”——现代研究者（如 Richard Bett）据此推测 M XI 保留了较早阶段（接近皮浪与埃奈西德穆）的强版本怀疑论素材，这也使并置精读 PH III 与 M XI 成为洞察古代皮浪主义内部演变的绝佳窗口。",
+                "sources": [
+                  {
+                    "label": "SEP · Sextus Empiricus §6",
+                    "url": "https://plato.stanford.edu/entries/sextus-empiricus/"
+                  },
+                  {
+                    "label": "SEP · Ancient Skepticism §4.4",
+                    "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -30509,49 +37145,388 @@ window.philosophyAtlasData = {
       "shortName": "维柯",
       "latin": "Giambattista Vico",
       "aliases": [
-        "詹巴蒂斯塔·维柯"
+        "詹巴蒂斯塔·维柯",
+        "维科"
       ],
       "born": 1668,
       "died": 1744,
       "dates": "1668–1744",
       "era": "modern",
       "domain": "politics",
-      "maturity": "catalog",
-      "summary": "近代历史哲学与文化人类学的先驱奇才。当整个欧洲沉醉于笛卡尔几何理性时，维柯逆流提出“真理即创造”（verum factum）：自然由上帝创造，唯有历史、语言、神话与制度是人类亲手创造的，因而人能真正从内部理解历史科学。",
+      "maturity": "deep",
+      "summary": "近代历史哲学、人文诠释学与文化人类学的先驱奇才。当欧洲思想界倾倒于笛卡尔几何分析方法时，维柯逆流而上，在《论最古老的意大利人的智慧》中提出“真理即创造”（verum ipsum factum），进而在《新科学》中宣告：自然界由上帝造就，唯有语言、神话、法律与制度构成的“民政世界”出自人类之手，故人类得以从心灵演变内部科学理解历史；他以“诗性智慧”、三时代循环与“反思的野蛮”重塑了现代人对历史与文化的认知。",
+      "scopeNote": "维柯毕生栖居那不勒斯，自 1699 年起长期担任那不勒斯大学修辞学教授，1723 年竞聘民法教席落选后反而倾力完成平生巨构。早期重要著作包括就职讲演增订本《论我们时代的研究方法》（1709，旨在增补培根学术图谱并捍卫人文修辞教育）与仅完成形而上学卷的拉丁文论著《论最古老的意大利人的智慧》（1710），以及《普遍法权》（1720–1722）。核心代表作《新科学》（Scienza Nuova）生前历经三次巨幅改写：1725 年初版（第一版，常称 SN 1725）、1730 年第二版（改组为五卷并添卷首寓意版画），以及逝世当年问世的 1744 年第三版定本（SN 1744，共 1112 节，学界通称标准本）；另有应邀撰写并续补的《维柯自传》（1728 / 1731），自陈以柏拉图、塔西佗、培根与格劳秀斯为“四大宗师”。",
       "source": "https://plato.stanford.edu/entries/vico/",
+      "additionalSources": [
+        {
+          "label": "IEP · Giambattista Vico",
+          "url": "https://iep.utm.edu/vico/"
+        },
+        {
+          "label": "SEP · Philosophy of History and Historiography",
+          "url": "https://plato.stanford.edu/entries/history/"
+        },
+        {
+          "label": "Project Gutenberg · Croce, The Philosophy of Giambattista Vico",
+          "url": "https://www.gutenberg.org/ebooks/52814"
+        },
+        {
+          "label": "Project Gutenberg · Michelet 法译《历史哲学原理》（新科学选译）",
+          "url": "https://www.gutenberg.org/ebooks/43307"
+        }
+      ],
+      "corpus": {
+        "note": "意大利文权威校本长期以 Fausto Nicolini 编 Laterza 出版社八卷本 Opere 为基准——学界通行引注《新科学》1744 年第三版（SN 1744）即采用 Nicolini 编定的连续节号 §§1–1112（现代新校本见 Andrea Battistini 编 Mondadori 两卷本 Opere, 1990）。英译经典见 Thomas Goddard Bergin & Max Harold Fisch 合译《新科学》第三版全本（Cornell UP, 1948/1984，保留 Nicolini 节号）、L. M. Palmer 译《论最古老的意大利人的智慧》（Cornell UP, 1988）、Elio Gianturco 译《论我们时代的研究方法》（Cornell UP, 1990）及 Fisch & Bergin 译《维柯自传》；中文通行朱光潜经典译本《新科学》（人民文学出版社/商务印书馆）与张小勇等译本。",
+        "references": [
+          {
+            "label": "SEP · Giambattista Vico 主条目",
+            "url": "https://plato.stanford.edu/entries/vico/"
+          },
+          {
+            "label": "Cornell UP · The New Science of Giambattista Vico（Bergin & Fisch 译本）",
+            "url": "https://www.cornellpress.cornell.edu/book/9780801492655/the-new-science-of-giambattista-vico/"
+          },
+          {
+            "label": "Cornell UP · The Autobiography of Giambattista Vico（Fisch & Bergin 译本）",
+            "url": "https://www.cornellpress.cornell.edu/book/9780801490880/the-autobiography-of-giambattista-vico/"
+          },
+          {
+            "label": "Cornell UP · On the Study Methods of Our Time（Gianturco 译本）",
+            "url": "https://www.cornellpress.cornell.edu/book/9780801497780/on-the-study-methods-of-our-time/"
+          }
+        ]
+      },
       "keywords": [
         "真理即创造",
-        "新科学",
         "诗性智慧",
-        "历史循环"
+        "想象共相",
+        "共通感",
+        "理想永恒历史",
+        "反思的野蛮"
+      ],
+      "featuredWorkTitles": [
+        "新科学",
+        "论最古老的意大利人的智慧",
+        "论我们时代的研究方法"
       ],
       "themes": [
         {
           "id": "vico:theme:verum-factum",
           "title": "“真理即创造”与反笛卡尔认识论",
-          "guide": "批判笛卡尔把清晰几何直观当作唯一真理标准而贬低历史与修辞；人只能彻底理解自己所创造之物，因而“民政世界”的历史文化比自然界更具内在可理解性。",
+          "guide": "正面挑战笛卡尔以“清晰明白的几何直观”作为唯一真理判准的独断。维柯借拉丁语词源提出“真与造互换”（verum et factum convertuntur）：唯创造者能彻底洞察事物的生成原因；自然由上帝造就，人类充其量只获外在表象，但数学公设与全部语言、法律、历史构成的“民政世界”出自人类之手，因而人文历史科学具有不亚于甚至超越自然物理的内在确定性。",
+          "workIds": [
+            "vico:work:de-antiquissima",
+            "vico:work:new-science",
+            "vico:work:study-methods"
+          ]
+        },
+        {
+          "id": "vico:theme:humanistic-topica",
+          "title": "修辞论题学、共通感与才智",
+          "guide": "批评现代教育迷信笛卡尔批判分析而过早扼杀青年的记忆、想象与修辞辨析能力。维柯重申人文传统中的论题学（topica）、实践审慎（prudentia）与社群判断力“共通感”（sensus communis），强调人类借以联结殊异事物、开创新意的创造力不是僵化三段论推演，而是敏锐综合的“才智”（ingenium），这一脉络在 20 世纪被伽达默尔确立为精神科学诠释学的奠基石。",
+          "workIds": [
+            "vico:work:study-methods",
+            "vico:work:de-antiquissima",
+            "vico:work:autobiography"
+          ]
+        },
+        {
+          "id": "vico:theme:poetic-wisdom",
+          "title": "诗性智慧、想象共相与“真正的荷马”",
+          "guide": "破除启蒙学者以当代抽象理性去倒推上古文明的“学者自负”。维柯揭示早期先民并无哲学概念，而是凭借充沛感官与具象隐喻构造世界（诗性智慧）：雷鸣即朱庇特发怒，勇武即阿喀琉斯——这种“想象共相”（universali fantastici）正是神话、礼仪与原始法权的真正母体，而荷马史诗亦非孤立哲人的寓言创作，而是英雄时代整个希腊民族集体吟唱的口述历史。",
           "workIds": [
             "vico:work:new-science"
           ]
         },
         {
-          "id": "vico:theme:poetic-wisdom",
-          "title": "诗性智慧与民族历史三阶段",
-          "guide": "揭示早期人类并非靠抽象哲学而是靠隐喻、神话与仪式理解世界（诗性智慧），各民族皆历经神权、英雄与平民理性三时代并面临“复归”循环。",
+          "id": "vico:theme:corso-ricorso",
+          "title": "理想永恒历史、天命护理与“反思的野蛮”",
+          "guide": "将哲学的“真理”与语文学考证的“确凿事实”结为同盟，勾勒各民族共同经历的神权时代、英雄时代与平民理性时代三重演进进程（corso）。维柯同时以“目的异化”诠释天命护理（provvidenza）如何把人类狭隘私欲引导成公义制度，却冷峻警告：当高度理性的文明滑向唯利是图、诡辩孤立的“反思的野蛮”（barbarie della riflessione），社会将在内部瓦解并坠入历史复归（ricorso）。",
           "workIds": [
-            "vico:work:new-science"
+            "vico:work:new-science",
+            "vico:work:autobiography"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "vico:theme:humanistic-topica",
+          "to": "vico:theme:verum-factum",
+          "label": "认识论升华",
+          "note": "在《论我们时代的研究方法》为人文修辞、共通感与实践审慎辩护的基础上，《论最古老的意大利人的智慧》将反笛卡尔立场提炼为“真理即创造”的严密认识论公理。"
+        },
+        {
+          "from": "vico:theme:verum-factum",
+          "to": "vico:theme:poetic-wisdom",
+          "label": "历史转向",
+          "note": "《新科学》把“真理即创造”的领地从抽象几何推向人类亲手建构的民政历史，发现打开上古历史大门的钥匙恰恰在于破译前理性时代的“诗性智慧”与想象共相。"
+        },
+        {
+          "from": "vico:theme:poetic-wisdom",
+          "to": "vico:theme:corso-ricorso",
+          "label": "演进律展开",
+          "note": "由感官隐喻逐步演化出英雄礼法与平等理性，这正是各民族语言、法权与政体同步经历神权—英雄—平民三阶段并面向“历史复归”的理想永恒进程。"
+        },
+        {
+          "from": "vico:theme:humanistic-topica",
+          "to": "vico:theme:corso-ricorso",
+          "label": "危机呼应",
+          "note": "片面崇拜冷冰冰的几何分析、轻弃共通感与社群纽带的现代理智偏执，在晚年《新科学》结语中被诊断为足以摧毁成熟文明的“反思的野蛮”。"
+        }
+      ],
       "works": [
         {
           "id": "vico:work:new-science",
           "title": "新科学",
-          "aliases": [],
-          "year": "1725 / 1744",
+          "aliases": [
+            "Scienza Nuova",
+            "关于各民族共同本性的新科学原理"
+          ],
+          "year": "1725 / 1730 / 1744",
+          "maturity": "deep",
+          "description": "近代历史哲学、比较神话学与文化社会学的奠基巨著。历经 1725 年初版、1730 年重组与 1744 年第三版定稿，维柯将哲学思辨与语文学考证融为一炉，借“真理即创造”和“诗性智慧”揭示各民族共同演进的“理想永恒历史”，并破天荒地将荷马还原为古代希腊民族的集体诗性人格。",
+          "attribution": "1725 年初版（SN 1725），1730 年大幅改组为五卷第二版，1744 年临终定稿第三版（SN 1744，学界引注通行基准）",
+          "edition": "卷首寓意图解与五卷正文加结语（Nicolini 标准节号 §§1–1112）；英译 Bergin & Fisch (Cornell UP 1984)；中译朱光潜（商务印书馆）",
+          "source": "https://www.cornellpress.cornell.edu/book/9780801492655/the-new-science-of-giambattista-vico/",
+          "catalog": "https://plato.stanford.edu/entries/vico/",
+          "readingNote": {
+            "title": "全书导读：《新科学》为何敢称“新”？——哲学与语文学的伟大联姻",
+            "summary": "维柯反对把历史拆成互不往来的抽象哲学与琐碎史料，他用“哲学观真理、语文学察确凿事实”打造出一门与近代物理学并驾齐驱的历史科学。",
+            "location": "Scienza Nuova (1744), Idea of the Work & Books I–V + Conclusion（§§1–1112）",
+            "closeReading": "初读《新科学》常觉其体例奇特——既有仿几何学公理的 114 条“要素”，又充斥词源考据与神话掌故。把握全书只需紧扣五卷递进脉络：1）**卷一（原则建立，§§1–360）**：以年表、公理与原则立起地基，揭穿“民族自负”与“学者自负”，借 §331 宣布人类自己创造了民政世界，并指出宗教、婚姻与丧葬三项制度构成一切文明的共通基岩；2）**卷二（诗性智慧，§§361–779）**：占全书近半篇幅的理论心脏，说明原始人类用肉身感官和隐喻思维创造神话、语言、家庭、法权与政治；3）**卷三（发现真正的荷马，§§780–914）**：以荷马问题作为检验新方法的试金石；4）**卷四与卷五（进程与复归，§§915–1112）**：把语言、文字、法律与政体统一归入神权—英雄—平民三时代循环，最后在 §1106 留下关于“反思的野蛮”的千古警世箴言。",
+            "sources": [
+              {
+                "label": "SEP · Giambattista Vico §3 The New Science",
+                "url": "https://plato.stanford.edu/entries/vico/"
+              },
+              {
+                "label": "IEP · Giambattista Vico",
+                "url": "https://iep.utm.edu/vico/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "vico:work:new-science:sec:book1-principles",
+              "kind": "volume",
+              "name": "卷一《原则的建立》§§114–360·“真理即创造”、两大自负与人类三项普遍制度",
+              "title": "《新科学》卷一《原则的建立》§§114–360·“真理即创造”、两大自负与人类三项普遍制度",
+              "location": "Book I, Section II（Elements §§114–329）& Section III–IV（Principles & Method §§330–360, 尤 §331–349）",
+              "text": "卷一首先借 114 条公理揭破阻碍历史认识的**两大自负**：**“民族自负”**（各民族竞相夸称自家起源最古，§125）与**“学者自负”**（学者总误以为自己熟知的抽象哲学早就为远古先民所拥有，§127），并批评格劳秀斯、塞尔登与普芬道夫等自然法大师将成熟理性强行投射给洪荒人类（§§318, 329）。随即，**§331** 迸发出照亮全书的黑夜明光：**“这个民政世界确实是由人类自己创造的，因此它的原则必然可以而且应当在我们人类心灵自身的各种演变（modificazioni）中去寻找。”**哲学家们耗尽心血研究唯有造物主方能洞悉的自然界，却忽视了最可供人类真正认识的自身历史世界！据此，维柯指出全球彼此隔绝的民族虽习俗各异，却无一例外共有三项**普遍永恒的人类制度**：信仰神明（宗教）、庄严婚配（婚姻）与埋葬先人（丧葬）（§§332–333），而哲学与语文学的结合将从这些制度中发掘出支配万邦的共通心理辞典（§§138–140, 342–349）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/vico/",
+              "readingNote": {
+                "title": "精读要点：从 §331 看维柯如何把“真理即创造”从数学课堂搬进人类历史剧场",
+                "summary": "哲学求普遍必然之“真”（verum），语文学查人类自由意志造就之“确”（certum）；唯有二者合流，历史才不再是偶然掌故堆砌，而成为严格科学。",
+                "location": "SN 1744 §§125–127（两大自负）、§§138–140（哲学与语文学）、§§331–333（核心原则与三制度）、§349",
+                "closeReading": "细读卷一须牢牢把握三处核心思想机制：1）**对近代自然法学派的“历史化”改造**：格劳秀斯虽是维柯尊奉的“四大宗师”之一，但维柯严厉指出自然法大师们犯了典型的“学者自负”——以为洪荒时期的自然人一上来就具备平等理性与契约意识；真实自然法其实是从迷信恐惧与英雄习惯里一步步历史演化出来的；2）**“真”（verum）与“确”（certum）的辩证（§§138–140）**：以往哲学家只看抽象理性而轻视历史事实，语文学家只啃典籍铭文而欠缺普遍原理；维柯的新科学要求用哲学洞察事实背后的必然人性演变，用语文学确证哲学推演的历史真实；3）**深远回响**：马克思在《资本论》第一卷第 15 章著名脚注中公开引述 §331 精髓（“人类史同自然史的区别在于，人类史是我们自己制造的，而自然史不是我们制造的”），将其转化为构建批判技术史与唯物史观的认识论灵感。",
+                "sources": [
+                  {
+                    "label": "SEP · Giambattista Vico §3",
+                    "url": "https://plato.stanford.edu/entries/vico/"
+                  },
+                  {
+                    "label": "SEP · Philosophy of History and Historiography",
+                    "url": "https://plato.stanford.edu/entries/history/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "vico:work:new-science:sec:book2-poetic-wisdom",
+              "kind": "volume",
+              "name": "卷二《诗性智慧》§§361–779·想象共相、雷鸣朱庇特与隐喻逻辑",
+              "title": "《新科学》卷二《诗性智慧》§§361–779·想象共相、雷鸣朱庇特与隐喻逻辑",
+              "location": "Book II（Poetic Wisdom §§361–779，尤 §§374–385, 404–409）",
+              "text": "占全书篇幅最大的卷二彻底推翻了“神话是古代哲人为教化愚民而编造的精巧寓言”这一流传千年的偏见。维柯指出，大洪水之后游荡于莽林中的原始巨人迟钝粗野、理性尚未萌发，却拥有极其强健的感官与惊人的**想象力（fantasia）**（§§374–376）。当苍穹首次电闪雷鸣，受惊的先民把整个天空想象成一个因暴怒而发出咆哮的巨大活体——**朱庇特**由此诞生（§§377–379）；敬畏迫使他们停止滥交、携伴躲入洞穴，从而催生了宗教、羞耻感、婚姻、家族与定居农耕。原始先民因此是天生的“神学诗人”：他们不会使用抽象类概念（理智共相），而是通过具象人格化的**想象共相（universali fantastici）**把握世界——阿喀琉斯就是一切勇武英雄的原型，奥德修斯就是一切机智谋略的化身（§403）；同样，**隐喻、转喻与提喻**绝非文人卖弄的修辞点缀，而是原始人类借自身肉体投射理解宇宙（如山脚、河口、天怒）的根本认知模式（§§404–409）。",
+              "editorialPassage": true,
+              "reference": "https://iep.utm.edu/vico/",
+              "readingNote": {
+                "title": "精读要点：“想象共相”为什么是打开整部《新科学》的“万能钥匙”？",
+                "summary": "维柯坦言自己耗费二十年心血才克服现代人的思维习惯，真正领悟到先民不是“拙劣的哲学家”，而是用诗意具象建构整套生活世界的创造者。",
+                "location": "SN 1744 §§34, 374–385（诗性形而上学与雷鸣朱庇特）、§§400–409（诗性逻辑与隐喻）",
+                "closeReading": "理解卷二需紧扣两项突破性洞见：1）**人因无知而以己度物（§180, §405）**：现代理性通过抽象剥离感性去定义自然，而原始诗性形而上学恰恰相反——人越不理解某事物，越倾向把自身肉体器官与激情投射进去，把无生命自然化作活生生的神灵；因此“诗性逻辑”并非对客观世界的歪曲，而是人类心灵借以从野蛮恐惧中建起秩序与意义的原初理性；2）**“诗性”贯穿一切制度**：卷二不仅讨论诗性逻辑，还依次展开诗性道德、诗性经济（家长制与保护人制度）、诗性政治（贵族英雄城邦）、诗性地理与诗性宇宙，意味着法律、国家与社会分层最初都诞生于庄严的象征仪式与神话叙事之中——这种把语言、神话与制度视作有机整体的“文化历史主义”，深刻预告了赫尔德、浪漫派、卡西尔《符号形式哲学》与现代结构人类学。",
+                "sources": [
+                  {
+                    "label": "SEP · Giambattista Vico §3",
+                    "url": "https://plato.stanford.edu/entries/vico/"
+                  },
+                  {
+                    "label": "IEP · Giambattista Vico",
+                    "url": "https://iep.utm.edu/vico/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "vico:work:new-science:sec:book3-true-homer",
+              "kind": "volume",
+              "name": "卷三《发现真正的荷马》§§780–914·作为希腊民族集体诗性人物的荷马",
+              "title": "《新科学》卷三《发现真正的荷马》§§780–914·作为希腊民族集体诗性人物的荷马",
+              "location": "Book III（Discovery of the True Homer §§780–914，尤 §§780–809, 873–890）",
+              "text": "卷三把卷二的“想象共相”学说付诸一场惊世骇俗的古典语文学革命。自柏拉图与普鲁塔克以来，西方传统始终把荷马神化为博通深奥哲理的绝世个人诗人；维柯却细查《伊利亚特》与《奥德赛》文本内部无法掩盖的粗犷残酷、诸神市井争吵、多地区方言混杂以及两部史诗间明显的时代风俗落差（§§780–805），断然指出荷马绝无可能是一位怀揣抽象玄思的哲人。恰恰相反，**真正的荷马根本不是某一个历史个体，而是一个“想象共相”或英雄诗性人物——即古代希腊民族自身在英雄时代借无数盲人游吟诗人（rhapsodes）之口世代传唱集体历史的总化身（§873）**。正因如此，古代各希腊城邦才争相自称是荷马故乡（因为每一城邦都在史诗里认出了自家祖先的吟唱与方言），而荷马失明的传说也恰与民间游吟艺人凭惊人记忆口耳相传的习俗相互印证（§871）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/vico/",
+              "readingNote": {
+                "title": "精读要点：比沃尔夫早半个世纪破解“荷马问题”——为何《荷马史诗》不是失败的哲学，而是最高的史料？",
+                "summary": "拆掉“哲人荷马”的神坛并非贬低荷马，而是把荷马归还给英雄时代的活历史，并颠覆了“哲学成熟度越高诗歌就越伟大”的启蒙线性史观。",
+                "location": "SN 1744 §§780–809（驳荷马玄奥智慧）、§§873–879（荷马即希腊民族集体诗性人物）、§§902–904",
+                "closeReading": "卷三在古典学史与美学史上具有双重里程碑意义：1）**开启现代“荷马问题”研究**：维柯以历史语言学与文化演化论拆解单一作者神话，比德国古典学家 F. A. 沃尔夫《荷马导论》（1795）早整整半个世纪，连沃尔夫后来都撰专文致敬维柯；2）**历史不可逆的艺术审美洞见（§821, §896）**：维柯借阿喀琉斯代表早年炽热狂暴的《伊利亚特》、奥德修斯代表晚年机巧反思的《奥德赛》，提出了一个震惊启蒙时代的观点——真正崇高的史诗只能诞生于想象力浑厚、抽象概念尚未干涸的英雄时代，因此**高度理性的文明在科学法权上进步了，在伟大史诗创造力上却必然伴随不可挽回的丧失**。这种拒斥“一切文化维度同步进步”的敏锐眼光，正是以赛亚·伯林将维柯奉为“反启蒙多元化先驱”的核心依据。",
+                "sources": [
+                  {
+                    "label": "SEP · Giambattista Vico §§1, 3",
+                    "url": "https://plato.stanford.edu/entries/vico/"
+                  },
+                  {
+                    "label": "Cornell UP · The New Science of Giambattista Vico",
+                    "url": "https://www.cornellpress.cornell.edu/book/9780801492655/the-new-science-of-giambattista-vico/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "vico:work:new-science:sec:books4-5-corso-ricorso",
+              "kind": "volume",
+              "name": "卷四至卷五与结语 §§915–1112·三时代进程、天命护理与“反思的野蛮”",
+              "title": "《新科学》卷四至卷五与结语 §§915–1112·三时代进程、天命护理与“反思的野蛮”",
+              "location": "Book IV（§§915–1045）、Book V（§§1046–1096）& Conclusion（§§1097–1112，尤 §1106, §1108）",
+              "text": "卷四全景勾勒各民族在时间中必然经历的**三时代进程（corso）**：**神权时代**（神明凭兆头与神谕统治、使用象形神圣符号）、**英雄时代**（贵族以出身与武勇凌驾平民、使用纹章隐喻与严苛字面法权）以及**人的时代**（理性觉醒、承认人人本性平等、使用通俗字母文字、以理性衡平立法并建立自由平民共和国或仁慈君主国，§§915–979）。维柯在结语盛赞**天命护理（provvidenza）**的奇妙作用：人类本出于凶残、贪婪与野心各自逐利，却在无意间借社会机制将其转化为国防、商业与政治秩序（§132, §1108）。然而卷五与 **§1106** 随即敲响振聋发聩的警钟：一旦步入高度理性化的人的时代，腐化便会滋生出比洪荒时期“感官的野蛮”更加阴险可怕的**“反思的野蛮”（barbarie della riflessione）**——人们口吐温雅辞令却心怀阴谋算计，在繁华都市的拥挤人群中陷入彻底的精神孤寂，彼此像恶毒野兽般拆台吞噬；至此天命只得借内战、外族征服或文明崩解令其重返粗朴虔诚的新开端，展开如中世纪封建时代重演英雄时代一般的**历史复归（ricorso）**（§§1046–1056, 1106）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/vico/",
+              "readingNote": {
+                "title": "精读要点：从“目的异化”到“反思的野蛮”——维柯的循环论是宿命悲观，还是现代性预警？",
+                "summary": "维柯以天命引导私欲成公善预告了黑格尔“理性的狡计”，却不像进步主义那样相信历史直线抵达终点，而是把极端原子化与狡猾冷漠视作文明自毁的临界点。",
+                "location": "SN 1744 §§915–979（三时代对应谱系）、§§1046–1056（中世纪复归）、§1106（反思的野蛮）、§1108（天命与私欲转化）",
+                "closeReading": "精读卷四、卷五及结语最宜辨明两项极易被简化的命题：1）**天命护理与“非意图后果”**：维柯反复强调天命护理并非靠奇迹外力强行干预历史，而是通过人类自身激情与制度互动的“自然途径”运作——这既呼应曼德维尔与亚当·斯密的“看不见的手”，更直接先于黑格尔的“理性的狡计”；但与启蒙单线乐观论不同，维柯坚称理性本身不能自动维系共同体；2）**“感官的野蛮”vs“反思的野蛮”（§1106）**：洪荒粗野虽凶猛却坦直尚武，尚能凭敬畏与荣誉缔结信任；而过度启蒙、脱离宗教敬畏与共通感的“反思的野蛮”以高度发达的工具理智掩饰彻底的自我中心，把法律与言辞变成坑害亲友的凶器。正因如此，维柯的 `ricorso`（复归）并非机械原地打转，而是在揭示任何文明若丧失社群凝聚力与敬畏底线，都可能从理性的巅峰陡然跌回新的野蛮。",
+                "sources": [
+                  {
+                    "label": "SEP · Giambattista Vico §3",
+                    "url": "https://plato.stanford.edu/entries/vico/"
+                  },
+                  {
+                    "label": "IEP · Giambattista Vico",
+                    "url": "https://iep.utm.edu/vico/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "vico:work:de-antiquissima",
+          "title": "论最古老的意大利人的智慧",
+          "aliases": [
+            "De antiquissima Italorum sapientia",
+            "论从拉丁语词源发掘最古老的意大利人的智慧"
+          ],
+          "year": "1710",
+          "maturity": "deep",
+          "description": "维柯早期最具原创性的拉丁文形而上学与认识论论著（原规划含形而上学、物理学、伦理学三卷，仅刊行第一卷《形而上学卷》）。借剖析拉丁语中 verum（真）与 factum（造）同义的词源线索，首次系统提出“真理即创造”公理以狙击笛卡尔“我思”基础主义，并借“形而上学点”“努力（conatus）”与“才智（ingenium）”重构物理生成与人类创造力理论。",
+          "attribution": "1710 年那不勒斯初版，仅完成第一卷《形而上学卷》（Liber metaphysicus），1711–1712 年维柯并撰《两篇答辩》回应《意大利文人杂志》匿名批评",
+          "edition": "《形而上学卷》共八章；英译 L. M. Palmer (Cornell UP 1988) 与 Jason Taylor 译、Robert Miner 导言拉英对照本 (Yale UP 2010)",
+          "catalog": "https://plato.stanford.edu/entries/vico/",
+          "readingNote": {
+            "title": "全书导读：从拉丁语词源劈开笛卡尔主义铁幕——《新科学》之前的认识论实验室",
+            "summary": "本书虽仍保留了维柯后来在《新科学》中放弃的“古代意大利深奥哲人智慧”假说，却正是在这里锻造出奠基其毕生思想的 verum-factum 公理与 ingenium 概念。",
+            "location": "De antiquissima Italorum sapientia, Liber metaphysicus, Chs. I–VIII（1710）",
+            "closeReading": "阅读这部 1710 年的早期杰作，关键在于看出它与 1744 年《新科学》之间“破”与“立”的演变：1）**一脉相承的认识论核心**：第 1 章首次将“真与造互换”（verum et factum convertuntur）铸成反击笛卡尔“我思故我在”的利剑，指出怀疑论者并非不意识到自己在思考（那是意识 conscientia，不是科学 scientia），而是不知道思维得以生成的内在原因；2）**向历史转向前的过渡形态**：此时维柯尚未发现“民政历史世界”才是人类创造力的最大舞台，他仍主要以几何学与实验物理学作为人类构造知识的典范，且一度误以为拉丁语里藏着古代伊特鲁里亚与爱奥尼亚哲人的玄奥形而上学（这恰恰是他在《新科学》里亲手清算的“学者自负”！）。正因如此，把本书与《新科学》对读，能清晰追踪一位大师如何自我超越、最终跃入历史哲学新大陆。",
+            "sources": [
+              {
+                "label": "SEP · Giambattista Vico §2 Early Works",
+                "url": "https://plato.stanford.edu/entries/vico/"
+              },
+              {
+                "label": "IEP · Giambattista Vico",
+                "url": "https://iep.utm.edu/vico/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "vico:work:de-antiquissima:sec:ch1-verum-factum",
+              "kind": "chapter",
+              "name": "第 1 章《论真与造》·真理即创造（Verum Factum）与驳笛卡尔“我思”",
+              "title": "《论最古老的意大利人的智慧》第 1 章《论真与造》·真理即创造（Verum Factum）与驳笛卡尔“我思”",
+              "location": "Liber metaphysicus, Ch. I §§1–4（1710）",
+              "text": "第 1 章开篇从古代拉丁人将 **verum（真）** 与 **factum（已造之物）** 互换使用的语言习惯切入，确立全书第一原理：**“真理正是被创造出来的东西”（verum esse ipsum factum）**（I.1）。由此衍生出神人知识划界：上帝是万物的第一创造者，掌握事物生成的全部内在要素，故唯上帝拥有立体完满的**理智洞见（intelligere）**；有限人类只能从外部拼凑自然界表面轮廓（cogitare），因此自然科学充其量是概然性的。相反，当人类在心智中借点、线、面自主构作**几何学与算术**时，人便如同几何世界的造物主，能够按生成法则进行严格证明——**“我们之所以能证明几何真理，乃是因为我们创造了它们”**（I.2）。以此为剑，维柯直刺笛卡尔《沉思集》基石（I.4）：笛卡尔以为“我思故我在”击溃了怀疑论，但怀疑论者从未否认自己拥有思维的**意识（conscientia）**；他们否认的是人能借此获得关于自身存在原因的**科学知识（scientia）**——因为我并非创造出我自己的原因！",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/vico/",
+              "readingNote": {
+                "title": "精读要点：区分“意识（conscientia）”与“科学（scientia）”——维柯击中笛卡尔基础主义的致命一枪",
+                "summary": "即使我清清楚楚感到自己在思想，这种主观明证性也只证明了一件心理事实，绝不等于洞悉了思维主体如何生成的因果真理。",
+                "location": "De antiquissima, Ch. I §§1–4（verum-factum、几何构造与驳笛卡尔“我思”）",
+                "closeReading": "精读第 1 章可清晰辨识维柯反笛卡尔认识论的独创锋芒：1）**把“科学”重新定义为“生成原因之知”（per causas）**：维柯借亚里士多德与霍布斯的“发生定义”传统，把知识标准从笛卡尔静观式的“清晰明白表象”（心理确定性）扭转为动力式的“动手构造法则”；2）**精准拆解笛卡尔“我思”**：维柯指出，即便普劳图斯喜剧里糊涂的奴隶索西亚也能清楚意识到自己在思考、在存在，但这只是无须证明的日常意识（conscientia），而不是洞悉生成机制的科学（scientia）；若连心灵自身如何构成、心灵与肉体如何交感都无法靠内省构造出来，笛卡尔把“我思”当作全部科学第一原理便成了空壳；3）**通向实验科学与历史科学的双轨**：维柯并非反对实验科学——恰恰相反，他赞赏培根与伽利略式的实验，因为在可控实验里人类至少局部“仿造”了自然过程；而当他十余年后意识到整个文明史正是人类集体亲手造就的巨型作品时，`verum-factum` 便瞬间爆发出创立现代历史哲学的惊人威力。",
+                "sources": [
+                  {
+                    "label": "SEP · Giambattista Vico §2",
+                    "url": "https://plato.stanford.edu/entries/vico/"
+                  },
+                  {
+                    "label": "IEP · Giambattista Vico",
+                    "url": "https://iep.utm.edu/vico/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "vico:work:de-antiquissima:sec:ch4-7-conatus-ingenium",
+              "kind": "chapter",
+              "name": "第 4、7 章·形而上学点、努力（Conatus）与人类创造才智（Ingenium）",
+              "title": "《论最古老的意大利人的智慧》第 4、7 章·形而上学点、努力（Conatus）与人类创造才智（Ingenium）",
+              "location": "Liber metaphysicus, Ch. IV §§1–3（形而上学点与努力）& Ch. VII §§1–5（官能、才智与论题法）",
+              "text": "为了架通不可分割的形而上神圣本源与无限可分的广延物理世界之间的鸿沟，第 4 章提出了著名的**“形而上学点”（puncta metaphysica）**与**“努力”（conatus）**学说。维柯既拒绝把物质简单等同于呆板几何广延的笛卡尔物理学，又反对伊壁鸠鲁式机械原子论，主张在广延物体之前存在着非广延的动力潜能——即作为运动开端与内在趋向的 `conatus`（努力/微动），它如几何点生出线条般把神圣的生成活力传导进运动变化之中（IV.1–2）。第 7 章随即转向人类心灵的创造官能，极力推崇被理性主义学派贬低的**才智（ingenium）**与**记忆/想象**：不同于仅仅检验既有前提是否无矛盾的批判分析（critica），`ingenium` 是发现遥远殊异事物之间隐秘相似性并加以综合联结的敏锐能力（VII.4）。维柯断言，**才智是人类一切技艺、隐喻、几何发明与科学发现的真正母体**，而培养才智的摇篮正是广涉诸般论点与语境的古典**论题学（topica）**。",
+              "editorialPassage": true,
+              "reference": "https://iep.utm.edu/vico/",
+              "readingNote": {
+                "title": "精读要点：从物理动力 conatus 到伦理克制与创造才智 ingenium 的思想伏笔",
+                "summary": "早期形而上学中的“努力”与“才智”并非死掉的旧概念，它们在后来的《新科学》里脱胎换骨，分别演变为道德自我克制与原始诗性隐喻的源泉。",
+                "location": "De antiquissima, Ch. IV（puncta metaphysica & conatus）与 Ch. VII（ingenium、topica 与 critica 之辨）",
+                "closeReading": "细读第 4 章与第 7 章能看到维柯早期与晚期体系之间极为迷人的概念变形：1）**从“形而上学点”到莱布尼茨式活力论共鸣**：维柯借古希腊埃利亚学派芝诺之名构想非广延的动力点与 `conatus`，与莱布尼茨几乎同时期批判笛卡尔“物质即惰性广延”、以单子与活力重建动力学有着惊人的时代共鸣；更关键的是，到了《新科学》（§340, §388），维柯将 `conatus` 彻底移入人类道德世界，指代雷鸣惊醒后原始巨人抑制兽欲、开启人类自由意志的精神努力；2）**论题学（topica）先于批判学（critica）（VII.5）**：维柯犀利指出，笛卡尔式的逻辑批判只能对“已经找到的命题”做真伪筛查，却根本教不会人如何发现新问题、提出新假设；正如自然先让孩子长出想象与记忆而后才发育抽象推理，教育与学术必须先借 `topica` 磨砺发现相似性的 `ingenium`，否则冷酷的分析批判只会让头脑变得贫瘠干枯。",
+                "sources": [
+                  {
+                    "label": "SEP · Giambattista Vico §2",
+                    "url": "https://plato.stanford.edu/entries/vico/"
+                  },
+                  {
+                    "label": "IEP · Giambattista Vico",
+                    "url": "https://iep.utm.edu/vico/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "vico:work:study-methods",
+          "title": "论我们时代的研究方法",
+          "aliases": [
+            "De nostri temporis studiorum ratione",
+            "论当今时代的学术研究方法"
+          ],
+          "year": "1709",
           "maturity": "guided",
-          "description": "近代历史哲学奠基巨著，将语文学、神话学、法学与哲学熔为一炉，探寻支配各民族兴衰演变的“理想永恒历史”。",
+          "description": "维柯 1708 年 10 月在那不勒斯大学开学典礼所作拉丁文讲演的增订刊本（1709）。旨在增补弗朗西斯·培根的学术图谱，系统比较古今治学方法之得失：在肯定近代科学仪具与分析优势的同时，严正警示笛卡尔几何法独霸教育将摧毁公民生活赖以运转的“共通感”（sensus communis）、实践审慎（prudentia）、修辞雄辩与历史想象，20 世纪被伽达默尔《真理与方法》奉为人文诠释学复兴的经典源头。",
+          "attribution": "1708 年 10 月 18 日开学讲演，1709 年大幅增订刊行于那不勒斯",
+          "edition": "共 15 节；英译 Elio Gianturco (Cornell UP 1990)",
+          "source": "https://www.cornellpress.cornell.edu/book/9780801497780/on-the-study-methods-of-our-time/",
+          "catalog": "https://plato.stanford.edu/entries/vico/",
+          "readingNote": null,
+          "sections": []
+        },
+        {
+          "id": "vico:work:autobiography",
+          "title": "维柯自传",
+          "aliases": [
+            "Vita di Giambattista Vico scritta da se medesimo",
+            "詹巴蒂斯塔·维柯自传"
+          ],
+          "year": "1728 / 1731",
+          "maturity": "guided",
+          "description": "近代首部系统以第三人称思想史笔法写成的哲学家自传。应威尼斯学者波尔基亚伯爵之邀撰写，1728 年首刊并由维柯于 1731 年续补至《新科学》第二版问世，以反笛卡尔《谈谈方法》的自觉姿态，如实追溯自身由经院哲学、柏拉图主义、塔西佗史学、培根归纳法与格劳秀斯自然法（“四大宗师”）一步步蜕变为《新科学》创始人的漫长学术历程。",
+          "attribution": "1725 年写定初稿（1728 年刊），1731 年自撰续篇补述至 1730 年代初",
+          "edition": "英译 Max Harold Fisch & Thomas Goddard Bergin (Cornell UP 1944/1963)；中译陆晓光（生活·读书·新知三联书店）",
+          "source": "https://www.cornellpress.cornell.edu/book/9780801490880/the-autobiography-of-giambattista-vico/",
+          "catalog": "https://plato.stanford.edu/entries/vico/",
           "readingNote": null,
           "sections": []
         }
@@ -30570,67 +37545,556 @@ window.philosophyAtlasData = {
       "dates": "1694–1778",
       "era": "modern",
       "domain": "politics",
-      "maturity": "catalog",
-      "summary": "18 世纪欧洲启蒙运动的旗手与公共良心。伏尔泰向法语世界大力引介洛克经验主义与牛顿物理学，终生以犀利讽刺与司法平反行动痛击宗教狂热、司法酷刑与莱布尼茨式廉价乐观主义。",
+      "maturity": "deep",
+      "summary": "18 世纪欧洲启蒙运动的旗手、“公共哲人”（philosophe）典范与时代良心。早年流亡英国后，伏尔泰以《哲学通信》向欧陆大力引介英国宗教宽容、洛克经验主义与牛顿实验物理学，并与夏特莱侯爵夫人协力撼动笛卡尔漩涡物理学的独尊地位；1755 年里斯本大地震后，他借《老实人》彻底击碎莱布尼茨式形而上学乐观主义，晚年更定居费尔内以《论宽容》与《哲学辞典》直面卡拉斯冤案，高呼“粉碎卑鄙”，把哲学化作捍卫理性、司法公正与良心自由的公共行动。",
+      "scopeNote": "原名弗朗索瓦-马利·阿鲁埃，生于巴黎，早年以悲剧与史诗成名，1726 年遭贵族罗昂骑士羞辱并被关入巴士底狱后流亡英国（1726–1729），由此转向启蒙哲学批评：1733 年先在伦敦刊行英文版《英国书简》，1734 年法文定本《哲学通信》（增补第 25 封评帕斯卡信）旋即遭巴黎高等法院下令焚毁。1734–1749 年与卓越女物理学家、数学家艾米莉·杜·夏特莱侯爵夫人（Émilie du Châtelet）长居西雷庄园深度研习牛顿力学与莱布尼茨哲学，合议并刊行《牛顿哲学原理》（1738，后屡次增订）。1750–1753 年应普鲁士腓特烈大帝之邀驻留柏林，决裂后于 1755 年迁居日内瓦近郊及法瑞边境费尔内庄园（“费尔内族长”）；里斯本大地震（1755）激发其写就《里斯本灾难诗》（1756）与不朽哲理小说《老实人》（1759），1762 年起倾力为图卢兹新教徒让·卡拉斯冤案奔走平反，相继撰成《论宽容》（1763）与便携批判百科《哲学辞典》（1764 初版，后不断扩编并入《百科全书问题》）。",
       "source": "https://plato.stanford.edu/entries/voltaire/",
+      "additionalSources": [
+        {
+          "label": "SEP · Enlightenment",
+          "url": "https://plato.stanford.edu/entries/enlightenment/"
+        },
+        {
+          "label": "SEP · Toleration",
+          "url": "https://plato.stanford.edu/entries/toleration/"
+        },
+        {
+          "label": "SEP · Émilie du Châtelet",
+          "url": "https://plato.stanford.edu/entries/emilie-du-chatelet/"
+        },
+        {
+          "label": "SEP · Newton’s Philosophy",
+          "url": "https://plato.stanford.edu/entries/newton-philosophy/"
+        }
+      ],
+      "corpus": {
+        "note": "法文终极权威批判全集为牛津大学伏尔泰基金会（Voltaire Foundation）历经半个世纪编纂出齐的 205 卷本 Œuvres complètes de Voltaire（OCV，1968–2022，取代 19 世纪 Louis Moland 52 卷旧版），涵盖著作、剧本、史学与近两万封书信（Theodore Besterman 编定本）。英译通行 John Leigh / Prudence L. Steiner 译《哲学通信》（Hackett）、Theo Cuffe / Roger Pearson 译《老实人》、Brian Masters / Simon Harvey 编《论宽容》（Cambridge UP）及 Peter Gay / Theodore Besterman 译《哲学辞典》；中文通行高达观、傅雷、徐继曾、梁守锵、王燕生等译本。",
+        "references": [
+          {
+            "label": "SEP · Voltaire 主条目",
+            "url": "https://plato.stanford.edu/entries/voltaire/"
+          },
+          {
+            "label": "Project Gutenberg · Letters on England（英译全文）",
+            "url": "https://www.gutenberg.org/ebooks/2445"
+          },
+          {
+            "label": "Project Gutenberg · Candide（英译全文）",
+            "url": "https://www.gutenberg.org/ebooks/19942"
+          },
+          {
+            "label": "Project Gutenberg · Toleration and other essays（含《论宽容》英译）",
+            "url": "https://www.gutenberg.org/ebooks/64858"
+          },
+          {
+            "label": "Project Gutenberg · Voltaire's Philosophical Dictionary（英译本）",
+            "url": "https://www.gutenberg.org/ebooks/18569"
+          }
+        ]
+      },
       "keywords": [
-        "启蒙公共知识分子",
         "宗教宽容",
-        "反独断乐观主义"
+        "自然神论",
+        "牛顿实验哲学",
+        "反乐观主义",
+        "司法平反",
+        "公共哲人"
+      ],
+      "featuredWorkTitles": [
+        "哲学通信",
+        "老实人",
+        "论宽容",
+        "哲学辞典"
       ],
       "themes": [
         {
-          "id": "voltaire:theme:enlightenment-tolerance",
-          "title": "宗教宽容与反狂热压迫",
-          "guide": "痛斥以神明之名施加的异端迫害与司法酷刑，主张宽容是有限理性人类彼此共存的自然法底线。",
+          "id": "voltaire:theme:empirical-newtonianism",
+          "title": "洛克经验论、牛顿科学与反体系形而上学",
+          "guide": "针对法国学界根深蒂固的笛卡尔先天观念与以太漩涡宇宙论，伏尔泰以英国经验科学为杠杆掀起思想革命：他盛赞培根为实验哲学之父、推崇洛克谦逊审视人类理智界限（乃至激赏“思维物质”假说），并在与夏特莱侯爵夫人协作中将牛顿万有引力与光学计算引入法语世界，主张“无形而上空想的经验科学”——只测量自然现象规律，不杜撰无法验证的实体神话。",
           "workIds": [
             "voltaire:work:letters-english",
-            "voltaire:work:treatise-tolerance"
+            "voltaire:work:elements-newton",
+            "voltaire:work:philosophical-dictionary"
           ]
         },
         {
           "id": "voltaire:theme:anti-optimism",
-          "title": "讽刺形而上学乐观主义与实验理性",
-          "guide": "面对里斯本大地震的惨剧，借《老实人》嘲讽“一切皆在最佳可能世界中安排妥当”的空谈，呼吁“耕耘我们自己的园地”。",
+          "title": "反形而上学乐观主义、恶的问题与实践耕耘",
+          "guide": "直面 1755 年里斯本大地震的惨绝人寰以及七年战争与殖民奴役的残酷现实，伏尔泰与莱布尼茨“最佳可能世界”及蒲柏“凡存在的皆合理”彻底决裂。他拒斥任何用宇宙和谐空谈粉饰具体痛苦的神义论，也反对帕斯卡式把人贬入原罪绝望的厌世悲观，借《老实人》终句“必须耕耘我们自己的园地”号召人类放弃玄虚争吵，投身切实减轻人间疾苦的日常劳作与社会改良。",
           "workIds": [
             "voltaire:work:candide",
-            "voltaire:work:letters-english"
+            "voltaire:work:letters-english",
+            "voltaire:work:philosophical-dictionary"
+          ]
+        },
+        {
+          "id": "voltaire:theme:enlightenment-tolerance",
+          "title": "宗教宽容、司法平反与“粉碎卑鄙”",
+          "guide": "伏尔泰将后半生献给一场以笔代剑的公共正义战役（名言 Écrasez l’infâme，“粉碎那卑鄙之物”——直指宗教狂热、迷信与司法暴政）。从礼赞伦敦证券交易所多元教派和平交易，到亲自为遭车裂冤杀的图卢兹新教徒让·卡拉斯、西尔旺与拉巴尔骑士翻案，他论证易谬有限的人类唯有互恕彼此的弱点与偏见，才能恪守宽容这一自然法第一律。",
+          "workIds": [
+            "voltaire:work:treatise-tolerance",
+            "voltaire:work:letters-english",
+            "voltaire:work:philosophical-dictionary"
+          ]
+        },
+        {
+          "id": "voltaire:theme:deism-public-critique",
+          "title": "自然神论、批判史学与公共哲人实践",
+          "guide": "伏尔泰并非无神论者，而是坚定的自然神论者（有神论者）：他从宇宙精妙秩序推断存在一位“大钟表匠”造物主，并认为道德善恶普世共通（公正、仁爱、不害人），但彻底拒斥一切宣称垄断神谕、引发教派屠杀的启示教条与教会特权。他首创短小犀利的便携哲理小说与《哲学辞典》，使哲学走出晦涩学院讲堂，化为塑造欧洲公共舆论的锐利武器。",
+          "workIds": [
+            "voltaire:work:philosophical-dictionary",
+            "voltaire:work:treatise-tolerance",
+            "voltaire:work:candide"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "voltaire:theme:empirical-newtonianism",
+          "to": "voltaire:theme:anti-optimism",
+          "label": "反体系贯通",
+          "note": "正因信守洛克对人类理性界限的谦卑审视与牛顿拒斥臆测假说的经验原则，伏尔泰决然拒斥莱布尼茨用先验形而上学为现实灾祸强作“最佳世界”辩护。"
+        },
+        {
+          "from": "voltaire:theme:empirical-newtonianism",
+          "to": "voltaire:theme:enlightenment-tolerance",
+          "label": "认识论奠基",
+          "note": "有限且易谬的经验理性决定了没有任何个人或教会手握绝对无误的神学真理，这为反抗异端迫害、主张宗教多元共存提供了坚实的认识论前提。"
+        },
+        {
+          "from": "voltaire:theme:anti-optimism",
+          "to": "voltaire:theme:enlightenment-tolerance",
+          "label": "实践转向",
+          "note": "《老实人》结语“耕耘自己的园地”并非逃避政治的独善其身——短短三年后，伏尔泰便将之兑现为震惊全欧的卡拉斯冤案平反运动与《论宽容》的疾呼。"
+        },
+        {
+          "from": "voltaire:theme:enlightenment-tolerance",
+          "to": "voltaire:theme:deism-public-critique",
+          "label": "武器升级",
+          "note": "由具体司法冤案的辩护推进至全面思想清扫，《哲学辞典》以自然神论的普世道德常识为尺规，逐条拆解迷信、狂热与旧制度法律的合法性基础。"
+        }
+      ],
       "works": [
         {
           "id": "voltaire:work:letters-english",
           "title": "哲学通信",
           "aliases": [
-            "英国书简"
+            "Lettres philosophiques",
+            "英国书简",
+            "Letters Concerning the English Nation"
           ],
           "year": "1734",
-          "maturity": "guided",
-          "description": "盛赞英国宗教宽容、议会制度、洛克经验哲学与牛顿自然哲学，点燃法国启蒙思想之火。",
-          "source": "https://www.stephenhicks.org/wp-content/uploads/2023/08/Voltaire-Letters-on-England-text-full.pdf",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "点燃法国启蒙运动的第一把火炬。写于伏尔泰流亡英国之后，借 25 封机智辛辣的书信系统评介英国贵格会与宗教多元、议会宪政与商业荣誉、接种天花疫苗、培根与洛克经验论、牛顿万有引力以及莎士比亚戏剧，并在压轴第 25 封信正面挑战帕斯卡《思想录》的原罪悲观观，出版后旋即遭巴黎高等法院下令公开焚毁。",
+          "attribution": "1733 年伦敦先出英文版《英国书简》（24 封信），1734 年鲁昂秘密印行法文版《哲学通信》（增补第 25 封评帕斯卡信）",
+          "edition": "共 25 封信；法文标准本 OCV Vol. 6A；英译 John Leigh / Prudence L. Steiner (Hackett 2007)；中译高达观等（上海人民出版社）",
+          "source": "https://www.gutenberg.org/ebooks/2445",
+          "catalog": "https://plato.stanford.edu/entries/voltaire/",
+          "additionalSources": [
+            {
+              "label": "Stephen Hicks Archive · Letters on England 完整英译 PDF",
+              "url": "https://www.stephenhicks.org/wp-content/uploads/2023/08/Voltaire-Letters-on-England-text-full.pdf"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：“法国启蒙的第一枚炸弹”——伏尔泰如何借赞美英国向法兰西旧制度全面宣战？",
+            "summary": "全书表面是旅英见闻录，实则步步暗讽法国：用商业宽容讽刺教派迫害，用洛克与牛顿击穿笛卡尔经院遗风，用现世尊严反击帕斯卡原罪悲观。",
+            "location": "Lettres philosophiques, Letters I–XXV（1734）",
+            "closeReading": "朗松称《哲学通信》是“扔向旧制度的第一枚炸弹”，其精妙布局体现于四重主题渐进：1）**宗教与社会制度（第 1–10 信）**：从看似古怪却和平朴素的贵格会起笔，经英国国教与长老会，在第 6 信“伦敦证券交易所”写下启蒙名段——多种教派共处反能化干戈为商贸和平，并盛赞英国议会限制王权与贵族尊商传统；2）**经验科学革命（第 11–17 信）**：从天花接种讲起，依次礼赞培根归纳法、洛克谦逊剖析人类理智（第 13 信因赞叹“思维物质”假说在法国引发轩然大波）与牛顿万有引力全面胜过笛卡尔以太漩涡（第 14–17 信）；3）**文学艺术与文化自由（第 18–24 信）**：评介莎士比亚、蒲柏与皇家学会；4）**压轴哲学对决（第 25 信）**：正面迎战 17 世纪法国最崇高的宗教天才帕斯卡，高调宣告启蒙时代对人性、现世幸福与社会协作的自信。",
+            "sources": [
+              {
+                "label": "SEP · Voltaire §§1.2–1.3",
+                "url": "https://plato.stanford.edu/entries/voltaire/"
+              },
+              {
+                "label": "Project Gutenberg · Letters on England",
+                "url": "https://www.gutenberg.org/ebooks/2445"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "voltaire:work:letters-english:sec:letters1-10-toleration-commerce",
+              "kind": "chapter",
+              "name": "第 1–10 封信·贵格会、伦敦证券交易所与宗教多元共处",
+              "title": "《哲学通信》第 1–10 封信·贵格会、伦敦证券交易所与宗教多元共处",
+              "location": "Lettres philosophiques, Letters I–X（尤第 6 信《论长老会教徒》与第 10 信《论商业》）",
+              "text": "伏尔泰刻意把全书开篇四封信献给在法国眼中离经叛道的**贵格会**——他们不设牧师、不施圣礼、拒绝起誓与佩剑参战，却凭借淳朴诚实与和平友爱在宾夕法尼亚建起繁荣公义的良政，无声讽刺了欧洲建制教会的繁文缛节与血腥争斗。**第 6 封信**随即推出启蒙史上最脍炙人口的宽容名画——**伦敦皇家证券交易所**：在这座“比许多宫廷更受尊敬的场所”，犹太人、穆斯林与基督徒彼此交易如同信奉同一宗教，唯独把破产失信者称作“异端”；散市之后，有人去犹太会堂，有人去洗礼教堂，人人各自心满意足离去。伏尔泰一锤定音：**“倘若英格兰只有一种宗教，它就将面临专制的危险；倘若有两种宗教，它们必将割断彼此的喉咙；但既然有三十种宗教，它们便在和平与幸福中共同生活！”**第 8–10 信顺势把这种宽容与英国议会宪政及商业荣誉连成一体：正是靠自由通商而非军功掠夺，英格兰市民才赢得财富与自由。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/2445",
+              "readingNote": {
+                "title": "精读要点：从“证券交易所多元论”看启蒙商业社会如何消解宗教战争",
+                "summary": "伏尔泰并不靠神学折中去说服各教派达成教义一致，而是借多元竞争与和平商业把狂热垄断拆解成无害的私人信仰选择。",
+                "location": "Letters I–IV（贵格会与佩恩）、Letter VI（证券交易所与三十种宗教）、Letters VIII–X（议会与商业）",
+                "closeReading": "细读第 1–10 封信能体察伏尔泰极为老辣的修辞策略与政治经济学视野：1）**对法国“一王一法一教”绝对主义的精准爆破**：1685 年路易十四废除《南特敕令》驱逐胡格诺派新教徒，令法国元气大伤；伏尔泰故意借夸赞英国“三十种教派和平共处”，戳破“宗教统一才能保国家安宁”的旧制度神话（后来麦迪逊在《联邦党人文集》第 51 篇论证“多元教派相互制衡最利宗教自由”即与此同调）；2）**商人与贵族的价值倒转（第 10 信）**：伏尔泰辛辣质问，究竟是浑身涂满香粉、整日在凡尔赛宫打听国王几点起床的骄傲贵族更有益于国家，还是把物资运往苏拉特与开罗、令英格兰海军称雄海上的勤勉商人更有贡献？这一诘问彻底动摇了旧制度以门第血统定尊卑的等级意识形态。",
+                "sources": [
+                  {
+                    "label": "SEP · Voltaire §§1.2, 2.1",
+                    "url": "https://plato.stanford.edu/entries/voltaire/"
+                  },
+                  {
+                    "label": "SEP · Toleration",
+                    "url": "https://plato.stanford.edu/entries/toleration/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "voltaire:work:letters-english:sec:letters12-17-locke-newton",
+              "kind": "chapter",
+              "name": "第 12–17 封信·培根、洛克“思维物质”假说与牛顿引力胜过笛卡尔漩涡",
+              "title": "《哲学通信》第 12–17 封信·培根、洛克“思维物质”假说与牛顿引力胜过笛卡尔漩涡",
+              "location": "Lettres philosophiques, Letters XII–XVII（尤第 12 信培根、第 13 信洛克、第 14 信笛卡尔与牛顿）",
+              "text": "第 12 封信热情礼赞弗朗西斯·培根为“实验哲学之父”，称其《新工具》宛如搭建大厦的脚手架。**第 13 封信《论洛克先生》**则是全书最触怒教会的哲学宣言：面对千百年来无数妄图空口撰写“灵魂罗曼史”的形而上学家，洛克如同一位严谨的解剖学家谦逊地写出“人类理智的真实历史”，从感官经验出发拒斥天赋观念；伏尔泰更兴致勃勃地放大了洛克《人类理智论》（IV.3.6）的著名揣测——既然人类根本不知道物质与灵魂的终极本质，那么**断言全能的上帝不能赋予有组织的物质以思维能力（“思维物质”，thinking matter）才是真正的傲慢渎神**！紧接着**第 14 封信**以传神笔触对比英法两座科学宇宙：一位法国人渡海来到伦敦，恍如进入另一颗星球——在巴黎宇宙填满笛卡尔假想的以太漩涡，在伦敦却空旷澄明；在巴黎引力靠看不见的推挤解释，在伦敦则遵循牛顿精确的数学定律。伏尔泰直言，笛卡尔虽是天才几何学家，其物理学却沦为一部“精巧的哲理小说”，唯有牛顿借观测、实验与计算揭示了自然真实规律。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/voltaire/",
+              "readingNote": {
+                "title": "精读要点：从“灵魂罗曼史”到“思维物质”——伏尔泰为何偏偏挑中洛克这一句来引爆论战？",
+                "summary": "伏尔泰借洛克的“思维物质”并非要走向霍尔巴赫式的无神论唯物主义，而是要借认识论上的谦卑怀疑彻底堵死神学家凭先验教条迫害科学的嘴。",
+                "location": "Letter XII（培根）、Letter XIII（洛克《人类理智论》IV.3.6 思维物质）、Letters XIV–XVII（笛卡尔漩涡 vs 牛顿引力与光学）",
+                "closeReading": "精读第 12–17 封信须把握两项极具 18 世纪科学史价值的脉络：1）**洛克“思维物质”的爆炸效应（第 13 信）**：洛克在《人类理智论》中原本极为谨慎地提出“上帝全能，或许能附加思维能力于物质”，伏尔泰却将这段审慎怀疑改造成痛击经院实体二元论与灵魂不朽教条的尖刀——他的立场与其说是独断唯物论，不如说是反独断的**认识论谦卑主义**：凡超出感官经验与数学检验的实体本质（无论灵魂还是引力本质），人类都应坦承“我不知道”；2）**开启法国“牛顿战争”（第 14–17 信）**：1730 年代初法兰西科学院仍由丰特内尔等笛卡尔派主导，斥责牛顿超距引力是“经院隐秘性质复活”；伏尔泰此信与他随后同夏特莱侯爵夫人合作完成的《牛顿哲学原理》（1738）在欧陆掀起舆论风暴，一举为牛顿力学与实验科学在法语世界赢得决定性胜利。",
+                "sources": [
+                  {
+                    "label": "SEP · Voltaire §§1.4, 2.3–2.5",
+                    "url": "https://plato.stanford.edu/entries/voltaire/"
+                  },
+                  {
+                    "label": "SEP · Newton’s Philosophy",
+                    "url": "https://plato.stanford.edu/entries/newton-philosophy/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "voltaire:work:letters-english:sec:letter25-pascal",
+              "kind": "chapter",
+              "name": "第 25 封信·《评帕斯卡〈思想录〉》：捍卫现世人性对抗原罪厌世观",
+              "title": "《哲学通信》第 25 封信·《评帕斯卡〈思想录〉》：捍卫现世人性对抗原罪厌世观",
+              "location": "Lettres philosophiques, Letter XXV《Sur les Pensées de M. Pascal》（1734，共 57 条批注）",
+              "text": "1734 年法文版压轴增补的**第 25 封信**，上演了近代法国思想史上最壮观的跨世纪正面交锋。伏尔泰坦承对天才帕斯卡怀有敬意，却毅然拔剑宣战：**“我敢站在全人类一边，来反对这位崇高的厌世者！”**面对帕斯卡《思想录》借人类伟大与悲惨的撕裂来论证“唯有原罪堕落与隐藏上帝方能解释人性矛盾”，伏尔泰逐条拆招：第一，人性充满欲望、不安与局限根本不是什么神秘堕落，而是受造物在宇宙中应有的自然位置——正如人有两只手而不是四只手，欲望与自爱正是驱动人类创造科学、法律、艺术与社会协作的健康引擎；第二，抨击帕斯卡把人爱社交与日常忙碌污名化为逃避死亡的“消遣”（divertissement），断言**人生来就是为了行动，正如火向上燃烧、石向下坠落**；第三，辛辣拆穿“帕斯卡赌注”把庄严信仰庸俗化为赌场投机押宝的荒谬，认为靠恐惧下注换来的绝非真诚理性。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/voltaire/",
+              "readingNote": {
+                "title": "精读要点：17 世纪奥古斯丁主义 vs 18 世纪启蒙人文主义的分水岭",
+                "summary": "伏尔泰并不否认人生充满苦难，但他坚决拒绝帕斯卡要求人类憎恶自身、把此岸生活贬低为待决死囚牢笼的宗教严酷感。",
+                "location": "Letter XXV（尤开头宣言、评帕斯卡赌注、评“消遣”与人性悖论各条）",
+                "closeReading": "把第 25 封信与帕斯卡《思想录》并置对读，几乎能一目了然地看清近代欧洲精神气象的剧变：1）**对“自爱”与现世文明的正名**：帕斯卡承袭奥古斯丁与詹森派，视人的自爱（amour-propre）为万恶之源，把世俗社会看作掩饰深渊的浮华幻影；伏尔泰则承袭洛克与英国商业人文传统，肯定适度的感官愉悦、自爱与社会交往乃文明进步的正常动因——正如他在批注中打趣，“读完帕斯卡，人甚至觉得自己活得太凄惨，但我瞧瞧巴黎，这里远不如帕斯卡想得那么悲惨”；2）**伏尔泰自身的早晚期张力**：值得注意的是，1734 年意气风发的伏尔泰在反驳帕斯卡时对现世生活尚带几分明快自信，待到 1755 年里斯本大地震后写下《老实人》，他对人间深重苦难的体察已远比青年时代冷峻沉重——然而即便在最深沉的幻灭里，他依然坚持走向行动（“耕耘园地”）而非退回帕斯卡的出世苦修。",
+                "sources": [
+                  {
+                    "label": "SEP · Voltaire §§1.3, 2.2",
+                    "url": "https://plato.stanford.edu/entries/voltaire/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Letters on England",
+                    "url": "https://www.gutenberg.org/ebooks/2445"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "voltaire:work:candide",
           "title": "老实人",
-          "aliases": [],
+          "aliases": [
+            "Candide, ou l'Optimisme",
+            "老实人，或乐观主义",
+            "憨第德"
+          ],
           "year": "1759",
-          "maturity": "guided",
-          "description": "以连环灾祸与辛辣幽默彻底粉碎空洞形而上学乐观主义的启蒙哲理小说典范。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "启蒙哲理小说的巅峰杰作。1755 年里斯本大地震、七年战争与卢梭《论天命信》多重冲击之下，伏尔泰以电光石火的讽刺节奏让天真青年老实人历经战乱、地震、火刑、殖民屠杀与人间骗局，彻底撕碎邦葛罗斯博士所念叨的莱布尼茨式“最佳可能世界”神义论空谈，终以“必须耕耘我们自己的园地”开启务实行动哲学。",
+          "attribution": "1759 年匿名初版于日内瓦（托名译自“拉尔夫博士德文遗稿”），旋即风靡全欧",
+          "edition": "共 30 章；法文标准本 OCV Vol. 48；英译 Roger Pearson / Theo Cuffe；中译傅雷经典译本（人民文学出版社）",
+          "source": "https://www.gutenberg.org/ebooks/19942",
+          "catalog": "https://plato.stanford.edu/entries/voltaire/",
+          "additionalSources": [
+            {
+              "label": "Project Gutenberg · Candide, ou l'optimisme（法文原著）",
+              "url": "https://www.gutenberg.org/ebooks/4650"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：《老实人》到底是在嘲笑莱布尼茨本人，还是嘲笑一切用宏大体系替苦难洗地的傲慢？",
+            "summary": "短短三十章像一台高速运转的思想粉碎机：接连砸碎了形而上学乐观主义、空想乌托邦逃避、犬儒彻底绝望，最后在小小菜园里为现代实践理性腾出立足之地。",
+            "location": "Candide, ou l'Optimisme, Chs. I–XXX（1759）",
+            "closeReading": "细读《老实人》切忌只停留在“讽刺莱布尼茨”的单一标签上：1）**复杂论战背景**：1755 年 11 月 1 日诸圣节早晨里斯本毁灭性大地震夺走数万无辜性命，伏尔泰写下沉痛的《里斯本灾难诗》质疑“一切皆善”；卢梭随于 1756 年致信伏尔泰辩护天命，反指灾难源头是人类自己建起高楼密聚城市，伏尔泰虽表面客套却在三年后以《老实人》作出最辛辣的哲学回击；2）**三重人物辩证**：书中的邦葛罗斯（Pangloss）代表执迷不悟的**先验乐观主义**（即便身染梅毒、挨绞刑也硬扯“充分理由律”）；半途同行的新摩尼教徒马丁（Martin）代表看穿世道却陷入瘫痪的**彻底悲观主义**；居中徘徊的老实人历经黄金国乌托邦与苏里南血腥黑奴的剧烈反差，终于在第 30 章摒弃二者，借土耳其老农的日常劳作道出务实担当的真谛。尽管伏尔泰笔下的邦葛罗斯刻意把莱布尼茨精妙的《神义论》漫画化了，但它提出的存在性拷问至今震耳发聩：面对无辜者的剧痛，任何高高在上的“全局最优”解释在道德上都是冷酷无耻的。",
+            "sources": [
+              {
+                "label": "SEP · Voltaire §§1.6, 2.3",
+                "url": "https://plato.stanford.edu/entries/voltaire/"
+              },
+              {
+                "label": "SEP · The Problem of Evil",
+                "url": "https://plato.stanford.edu/entries/evil/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "voltaire:work:candide:sec:ch1-6-lisbon-optimism",
+              "kind": "chapter",
+              "name": "第 1–6 章·邦葛罗斯的“最佳可能世界”、里斯本大地震与宗教裁判所火刑",
+              "title": "《老实人》第 1–6 章·邦葛罗斯的“最佳可能世界”、里斯本大地震与宗教裁判所火刑",
+              "location": "Candide, Chs. I–VI（威斯特伐利亚城堡、保加利亚屠杀、里斯本大地震与宗教火刑）",
+              "text": "第 1 章便在威斯特伐利亚男爵城堡里勾勒出神义论的绝妙漫画：家庭教师**邦葛罗斯博士**讲授“形而上—神学—宇宙—愚蠢学”，高调宣称“万物皆有原因与结果，我们生鼻子是为了架眼镜，所以在这个**一切可能世界中最美好的世界**里，一切必然都是为了最好”。然而老实人一旦被逐出城堡，立刻迎头撞上七年战争式的血腥屠杀（第 3 章，交战双方在废墟与尸堆上竟各自高唱感恩赞美诗！），继而在第 5 章随恩人雅克船长遭遇惊涛骇浪与 **1755 年里斯本大地震**——善良的再洗礼派雅克救人反溺亡，邦葛罗斯却拉住想去施救的老实人，一本正经论证“里斯本海湾本来就是为了让雅克淹死而造的”；地震吞没三万生灵，邦葛罗斯仍在瓦砾堆边向垂死灾民宣讲“充分理由律”。第 6 章荒诞达于极点：科英布拉大学的博士们判定，防止再震的绝妙良方是举办一场隆重的**宗教裁判所火刑（auto-da-fé）**，遂活活烧死数名“异端”、绞吊邦葛罗斯并鞭笞流血的老实人——结果同一天大地再度剧烈震动！",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/19942",
+              "readingNote": {
+                "title": "精读要点：从“自然恶”到“制度恶”——伏尔泰对神义论与宗教迷信的双重爆破",
+                "summary": "里斯本大地震戳破了自然界处处合目的的幻想，紧随其后的宗教火刑更证明：人类把天灾强解为天谴并大开杀戒，比地震本身更加荒谬邪恶。",
+                "location": "Candide, Ch. I（邦葛罗斯教条）、Ch. V（里斯本大地震与雅克溺亡）、Ch. VI（宗教裁判所火刑）",
+                "closeReading": "细读开篇六章可看清伏尔泰反驳“恶的问题”神义论的两把利刃：1）**对目的论诡辩的逻辑拆解**：邦葛罗斯把“鼻子为戴眼镜而生、石头为建城堡而生”的倒果为因当作证明，讽刺的正是沃尔夫—莱布尼茨庸俗化派别在面对一切现实灾难时总能事后硬编出“全局最优”借口的循环论证——这种理论看似无懈可击，实则因为无论发生多么惨绝人寰的罪行都能被它合理化，而在实践上丧失了辨别善恶与推动改革的一切动力；2）**天灾与人祸的残酷叠印（第 5–6 章）**：地震固然揭示了自然界对人类善恶的冷漠（好人雅克淹死、恶棍水手劫掠生还），但第 6 章的 `auto-da-fé` 更加触目惊心——真正令伏尔泰怒不可遏的，是教会权威把不可控的自然灾祸扭曲成恐吓民众、虐杀异见的意识形态工具。",
+                "sources": [
+                  {
+                    "label": "SEP · Voltaire §1.6",
+                    "url": "https://plato.stanford.edu/entries/voltaire/"
+                  },
+                  {
+                    "label": "SEP · The Problem of Evil",
+                    "url": "https://plato.stanford.edu/entries/evil/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "voltaire:work:candide:sec:ch17-19-eldorado-surinam",
+              "kind": "chapter",
+              "name": "第 17–19 章·黄金国自然神论乌托邦与苏里南断肢黑奴的残酷对照",
+              "title": "《老实人》第 17–19 章·黄金国自然神论乌托邦与苏里南断肢黑奴的残酷对照",
+              "location": "Candide, Chs. XVII–XIX（黄金国与苏里南遇断肢黑奴）",
+              "text": "第 17–18 章让饱经劫难的老实人与仆人卡甘博误入群山绝壁隔绝的**黄金国（Eldorado）**：这里孩童把金块与宝石当泥石踢着玩，没有法庭、监狱、神父与教派仇杀，人人只向唯一的造物主献上感恩而不必祈求私恩，宽宏睿智的国王热心资助科学宫并把一切公民视作平等兄弟——这正是伏尔泰笔下**自然神论与启蒙宽容的理想镜象**。然而讽刺的是，老实人竟因怀念居内贡德、且忍不住想携巨富回欧洲炫耀出人头地而执意离开（第 18 章），反衬出人类虚荣本性难以安居完美乌托邦。紧接着第 19 章，刚走出黄金国的二人便在荷属殖民地**苏里南**路旁撞见全书最令读者心碎的一幕：一名左腿右手俱被斩断的黑人奴隶赤身躺在地上——手指卷入甘蔗榨糖机就被砍手，试图逃跑就被斩腿——他平静地道出控诉欧洲殖民经济的千古痛语：**“这就是你们在欧洲吃糖所付出的代价！”**此刻，老实人终于热泪纵横，首次当众宣告放弃乐观主义：“啊，邦葛罗斯！你万万没想到有这种惨绝人寰的暴行！罢了，我终究不得不抛弃你的乐观主义——它简直是在我们身陷苦难时偏要硬说一切都好的发疯病！”",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/19942",
+              "readingNote": {
+                "title": "精读要点：为何“走出黄金国”立刻撞上“苏里南黑奴”？——伏尔泰对乌托邦与欧洲奴隶贸易的双重省思",
+                "summary": "黄金国标示了理性宽容的理想尺度，但人类不能永远躲在隔绝尘世的桃花源里；唯有直面“欧洲吃糖的血腥代价”，老实人才真正从盲目乐观中惊醒。",
+                "location": "Candide, Chs. XVII–XVIII（黄金国宗教与科学）、Ch. XIX（苏里南断肢黑奴与放弃乐观主义）",
+                "closeReading": "把第 17–18 章与第 19 章紧挨着精读，能看到伏尔泰极具震撼力的艺术与哲学结构：1）**黄金国为何不可久留？**伏尔泰显然将自己梦寐以求的自然神论（无教士、无教条、唯感恩上帝）、科学繁荣与消除宗教迫害全浓缩进了黄金国；但他没有让老实人定居于此，一方面调侃人天性好攀比炫耀、难以在人人平等无差别的国度久安，另一方面更表明**乌托邦只能充当批判现实的标尺，而不能成为逃避真实罪恶的退路**；2）**“蔗糖的代价”的启蒙觉醒（第 19 章）**：老实人之前挨过鞭打、见识过地震与屠杀，却仍嘴硬附和邦葛罗斯；唯独面对殖民奴隶制赤裸的制度性暴行（连奴隶主都是以“荷兰自由贸易”闻名的商人，且奴隶母亲还被教会教导“为白人效劳是光荣”），他才彻底撕掉乐观主义的遮羞布——这段话与孟德斯鸠《论法的精神》卷 15 第 5 章遥相呼应，共同构成了法国启蒙抨击奴隶贸易的最高强音。",
+                "sources": [
+                  {
+                    "label": "SEP · Voltaire §1.6",
+                    "url": "https://plato.stanford.edu/entries/voltaire/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Candide",
+                    "url": "https://www.gutenberg.org/ebooks/19942"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "voltaire:work:candide:sec:ch30-garden",
+              "kind": "chapter",
+              "name": "第 30 章·土耳其老农与“必须耕耘我们自己的园地”",
+              "title": "《老实人》第 30 章·土耳其老农与“必须耕耘我们自己的园地”",
+              "location": "Candide, Ch. XXX（全书终章）",
+              "text": "历经环球流离，老实人终于在君士坦丁堡近郊买下一座小小田庄，与容颜老去变得暴躁的居内贡德、老妪、马丁以及死里逃生的邦葛罗斯重聚。然而众人一闲下来便百无聊赖、互相抱怨，连去请教当地最负盛名的苦行僧“人为何受造、恶从何来”，也只换来一声怒斥“你管世上是善是恶干什么，闭嘴吧”并吃了一记闭门羹。归途上他们遇见一位在橘树荫下乘凉的**土耳其老农**：老人对伊斯坦布尔宫廷里宰相换了谁、谁被绞杀一概不问，只凭自己与儿女耕种二十亩果园，笑言**“劳作替我们驱走了三大祸害：无聊、恶习与贫困”**。老实人顿然大悟，回到田庄让各人依所长种菜、刺绣、做木工、烤糕点；当邦葛罗斯还想喋喋不休背诵一长串“倘若没挨鞭打、没经海难，怎能坐在这里吃蜜饯橘皮与开心果”的因果链条时，老实人平静却坚决地打断了全书最后的形而上空谈：**“您说得固然不错，但我们必须耕耘我们自己的园地（il faut cultiver notre jardin）。”**",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/voltaire/",
+              "readingNote": {
+                "title": "精读要点：“耕耘我们自己的园地”是犬儒退隐，还是启蒙实践理性的真正起点？",
+                "summary": "伏尔泰并非号召读者两耳不闻窗外事去当隐士，而是要求把消耗在玄虚神义论与空洞思辨上的精力，转化为力所能及、切实改善人间处境的具体行动。",
+                "location": "Candide, Ch. XXX（苦行僧闭门羹、土耳其老农与全书终句）",
+                "closeReading": "围绕全书终句的诠释，学界素有“政治退隐说”与“务实改良说”之争，结合伏尔泰生平与文本细节自见分晓：1）**超越两种形而上绝路**：全章同时否定了邦葛罗斯的盲目乐观空谈与马丁的“人注定在焦虑抽搐或无聊麻木之间摇摆”的绝望虚无，也拒绝了装腔作势的苦行僧神学；答案不在追问上帝为何允许恶存在，而在**承认理性有界，转而动手减少触手可及的恶**；2）**“园地”是集体协作而非孤僻独居**：细看第 30 章结尾，田庄里的每个人不再空等奇迹或彼此攀比，而是各尽所能合作劳作，连原本怨天尤人的居内贡德也成了出色糕点师——这正是对小规模文明互助共同体的朴素礼赞；3）**伏尔泰本人的后半生注脚**：写完《老实人》的伏尔泰恰在费尔内买下庄园，他不仅亲手植树开荒、兴办钟表丝绸作坊，更在随后十余年间把整个欧洲变成了他的“大园地”，接连为卡拉斯、西尔旺、拉巴尔冤案奋笔疾呼，亲身证明“耕耘园地”正是脚踏实地的公共启蒙实践。",
+                "sources": [
+                  {
+                    "label": "SEP · Voltaire §§1.6, 2.5",
+                    "url": "https://plato.stanford.edu/entries/voltaire/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Candide",
+                    "url": "https://www.gutenberg.org/ebooks/19942"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "voltaire:work:treatise-tolerance",
           "title": "论宽容",
-          "aliases": [],
+          "aliases": [
+            "Traité sur la tolérance",
+            "Traité sur la tolérance à l'occasion de la mort de Jean Calas",
+            "因让·卡拉斯之死而作的论宽容"
+          ],
           "year": "1763",
+          "maturity": "deep",
+          "description": "近代公共知识分子干预司法不公与捍卫良心自由的不朽经典。因图卢兹新教商人让·卡拉斯蒙冤惨遭车裂而写，伏尔泰结合严密案情还原、古今宽容史考辨与动人哲学雄辩，猛烈抨击宗教狂热对司法程序的毒害，最终于 1765 年促成法国王室枢密院正式撤销原判、恢复卡拉斯全家名誉，使宗教宽容与废除司法酷刑成为全欧公共议程。",
+          "attribution": "1763 年匿地印行，1765 年卡拉斯案平反后作者于再版增补第 25 章《后续与结语》",
+          "edition": "共 25 章；法文标准本 OCV Vol. 56C；英译 Simon Harvey 编 Brian Masters 译 (Cambridge UP 2000) 及 Joseph McCabe 译本；中译梁守锵（商务印书馆）",
+          "source": "https://www.gutenberg.org/ebooks/64858",
+          "catalog": "https://plato.stanford.edu/entries/voltaire/",
+          "readingNote": {
+            "title": "全书导读：一部为冤死者翻案的“公共辩护状”，如何升华为现代宽容哲学的宪法宣言？",
+            "summary": "伏尔泰巧妙融合新闻调查、法理反诘、历史考证与道德祈祷，证明不宽容既违背自然法也违背福音本义，更会把国家推向内乱与司法谋杀。",
+            "location": "Traité sur la tolérance, Chs. I–XXV（1763/1765）",
+            "closeReading": "与洛克偏重政教契约法理的《论宗教宽容》相比，伏尔泰的《论宽容》展现出截然不同的公共行动锋芒：1）**从活生生的具体冤案切入（第 1–3 章）**：全书不从抽象定义开讲，而直接把 1762 年 3 月 10 日图卢兹 68 岁老人让·卡拉斯被酷刑折断四肢、车裂绞死的惨状摆在全欧洲良心面前，逐条拆穿“老父为阻子改宗而勒死壮年长子”在物理事实与人情常理上的荒诞；2）**以子之矛攻子之盾的宽容史考据（第 4–21 章）**：伏尔泰广引古希腊罗马、中国儒家、犹太旧约乃至早期基督教圣经本身，指出反而是罗马帝国容忍多元信仰、基督教义宣讲温和仁爱，真正把欧洲拖入圣巴托罗缪大屠杀与宗教法庭火海的，是后世借神明名义揽权夺利的狂热教派；3）**普世自然法与终极祈祷（第 22–23 章）**：全书最终超越一案一时，确立宽容乃有限易谬人类彼此共存的自然法，并以感人至深的《向神祈祷文》向整个人类呼吁四海手足之谊。",
+            "sources": [
+              {
+                "label": "SEP · Voltaire §1.6",
+                "url": "https://plato.stanford.edu/entries/voltaire/"
+              },
+              {
+                "label": "SEP · Toleration",
+                "url": "https://plato.stanford.edu/entries/toleration/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "voltaire:work:treatise-tolerance:sec:ch1-6-calas-affair",
+              "kind": "chapter",
+              "name": "第 1–6 章·图卢兹卡拉斯冤案剖析与宗教狂热对司法程序的扭曲",
+              "title": "《论宽容》第 1–6 章·图卢兹卡拉斯冤案剖析与宗教狂热对司法程序的扭曲",
+              "location": "Traité sur la tolérance, Chs. I–VI（卡拉斯冤案始末、宗教不宽容的政治后果与反异端狂热）",
+              "text": "第 1 章冷静而沉痛地还原了 **1761–1762 年图卢兹卡拉斯冤案**：68 岁素以宽厚闻名的新教商人让·卡拉斯长子马克-安托万因受新教徒不得任律师等歧视法案压抑，在自家店铺悬梁自尽；然而恰逢图卢兹狂热天主教徒准备盛大纪念两百年前屠杀四千名胡格诺派的“凯旋节”，街头谣言瞬间沸腾，诬称卡拉斯全家因长子欲改信天主教而合谋勒死了亲生儿子。市政官与图卢兹高等法院在狂热民意裹挟下，无视年迈双亲体力上根本不可能制服身强力壮青年的显明事实，更无视家中尚有虔诚天主教女仆全程在场、连被冤杀者生前还长期资助已改宗天主教的次子等铁证，竟凭八比五多数判处老卡拉斯严刑拷打并施以残酷**车裂**，老人临死仍坚称清白且宽恕法官。第 2–6 章由此切中制度要害：正是剥夺新教徒公民权的不宽容恶法与秘密酷刑审讯程序，令流言化作合法谋杀；唯有理性哲学与公共舆论的监督，才能令狂热羞惭退却，还法国以真正的公民安宁与人口繁荣。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/64858",
+              "readingNote": {
+                "title": "精读要点：从卡拉斯冤案到贝卡利亚刑法改革——现代“公共知识分子”如何诞生？",
+                "summary": "伏尔泰借卡拉斯案证明，思想家的职责不止于书房推理，而是运用证据、出版与舆论动员，把隐藏在司法暗室里的狂热与酷刑暴露在欧洲阳光之下。",
+                "location": "Traité sur la tolérance, Ch. I（卡拉斯案实录）、Ch. IV（宽容是否有害国家）、Ch. VI（不宽容是否属自然法）",
+                "closeReading": "精读第 1–6 章可把握两重历史意义：1）**司法理性与废除酷刑的先锋战役**：伏尔泰敏锐看出，卡拉斯悲剧不仅是几个法官的昏庸，而是旧制度“秘密审理+刑讯逼供+有罪推定+宗教歧视法”的制度恶果；他在为卡拉斯、西尔旺与被残酷处决的青年拉巴尔骑士奔走之余，还热情撰写《论犯罪与刑罚评注》（1766）力挺意大利法学家贝卡利亚，成为欧洲废除刑讯逼供与思想入罪的头号推手；2）**第 6 章的法理铁律**：伏尔泰严正界定——凡基于人类共同本性者方为自然法，“己所不欲，勿施于人”乃人法根基；任何企图以“不信我的教条就该死”冒充自然法或人法者，本质上都是把食人野蛮人的“强权法”搬进了文明法庭。",
+                "sources": [
+                  {
+                    "label": "SEP · Voltaire §1.6",
+                    "url": "https://plato.stanford.edu/entries/voltaire/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Toleration and other essays",
+                    "url": "https://www.gutenberg.org/ebooks/64858"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "voltaire:work:treatise-tolerance:sec:ch22-23-universal-prayer",
+              "kind": "chapter",
+              "name": "第 22–23 章·普遍宽容作为自然法与《向神祈祷文》",
+              "title": "《论宽容》第 22–23 章·普遍宽容作为自然法与《向神祈祷文》",
+              "location": "Traité sur la tolérance, Ch. XXII《论普遍宽容》& Ch. XXIII《向神祈祷文》",
+              "text": "第 22 章把视野从欧洲天主教与新教之争猛然拉升至整颗星球：在浩瀚无垠的宇宙里，地球不过一粒微尘，基督徒仅占全球人口少数，难道我们竟要妄称土耳其人、中国人、暹罗人与美洲土著统统活该永堕地狱？伏尔泰庄严呼吁：**人类皆为同一造物主的子女，彼此皆是手足兄弟**，宽容不应局限于基督教内部，而须成为贯穿四海的**普遍宽容**。紧随其后的**第 23 章《向神祈祷文》**堪称启蒙文学与宗教哲学最动人的抒情丰碑：伏尔泰不再同人争辩，转而径直向“万有、万世与一切世界之上帝”祈祷——人类衣饰、语言、律法、风俗与神学意见之间的微小差别，在无限神明眼中何其渺小，愿这些微末差异永不再成为彼此憎恨、迫害与流血屠杀的信号！愿从暹罗到加利福尼亚、身穿白棉袍与黑毛呢的人们，在宇宙这颗小泥球上短暂相逢的须臾光阴里，永远互相帮扶、彼此宽容，而不是彼此撕咬毁灭。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/toleration/",
+              "readingNote": {
+                "title": "精读要点：从洛克“排除无神论与天主教”到伏尔泰的“普遍宽容”",
+                "summary": "借宇宙尺度上的谦卑视点，伏尔泰打碎了欧洲中心与教派本位的狭隘围墙，把宽容奠基在全人类共享的脆弱性、有限性与手足尊严之上。",
+                "location": "Traité sur la tolérance, Ch. XXII（普遍宽容与地球微尘视角）与 Ch. XXIII（向神祈祷文）",
+                "closeReading": "细读第 22–23 章能见出伏尔泰宽容理论超越前人的思想高度与内在限度：1）**较洛克更宽广的世界主义视野**：洛克《论宗教宽容》（1689）基于 17 世纪英国政局，仍明确把效忠罗马教皇的天主教徒与不信神圣誓言的无神论者排除在宽容范围之外；伏尔泰则以宇宙微尘视角呼吁跨越欧洲与亚非美的**普遍宽容**，甚至认为只要行为奉公守法，和平善良的异见者（乃至不煽动暴力的斯宾诺莎式哲人）同样不应受世俗刑罚；2）**宽容的边界**：伏尔泰并非主张“连迫害本身也要宽容”——他明确指出，唯独**不宽容与煽动流血的狂热**不能被放任，国家法律的铁腕必须只用来制止侵犯他人生命、财产与自由的实际暴行，而把思想与崇拜彻底交还给良心与上帝。",
+                "sources": [
+                  {
+                    "label": "SEP · Toleration",
+                    "url": "https://plato.stanford.edu/entries/toleration/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Toleration and other essays",
+                    "url": "https://www.gutenberg.org/ebooks/64858"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "voltaire:work:philosophical-dictionary",
+          "title": "哲学辞典",
+          "aliases": [
+            "Dictionnaire philosophique",
+            "袖珍哲学辞典"
+          ],
+          "year": "1764",
+          "maturity": "deep",
+          "description": "伏尔泰晚年亲手铸造的便携启蒙战书。不同于狄德罗等编纂的浩繁巨帙《百科全书》，伏尔泰刻意以轻巧可揣入衣袋的字母序短文集形式（1764 年初版 73 个词条，后屡经扩充），以锋利反讽、圣经历史考证与常识哲学逐条狙击宗教狂热、独断神学、酷刑恶法与专制偏见，是“粉碎卑鄙”战役最具传播力的思想武器。",
+          "attribution": "1764 年匿名初版《袖珍哲学辞典》（Dictionnaire philosophique portatif，73 条），1765–1769 年多次增订至 118 条；19 世纪编者常将《百科全书问题》等合编为大本《哲学辞典》",
+          "edition": "1764/1769 权威校本 OCV Vols. 35–36；英译 Peter Gay (1962) 与 Theodore Besterman (Penguin 1972)；中译王燕生（商务印书馆）",
+          "source": "https://www.gutenberg.org/ebooks/18569",
+          "catalog": "https://plato.stanford.edu/entries/voltaire/",
+          "readingNote": {
+            "title": "全书导读：为什么要把哲学装进“可放进口袋的小辞典”？",
+            "summary": "伏尔泰深知二十大卷对开本吓不倒教廷与暴君，真正能点燃整个欧洲客厅与街头思想变革的，是短小辛辣、随手可翻的字母序批判词条。",
+            "location": "Dictionnaire philosophique portatif（1764–1769）",
+            "closeReading": "阅读《哲学辞典》要懂得区分两个版本史事实与一项核心写作美学：1）**版本辨析**：伏尔泰生前亲自编定的原著是篇幅精悍的《袖珍哲学辞典》（1764 年仅 73 条，1769 年定名《按字母排列的理性》增至 118 条），后世许多通俗全译本把晚年另一部九卷巨作《百科全书问题》（1770–1772）及杂文混编进去，查考引用时需留意出处；2）**游击战式的启蒙文体**：按字母顺序将“宽容”“狂热”“有神论者”“自由”“法律”“奇迹”“平等”“战争”等词条错落排列，表面看似客观工具书，实则每一条都是精炼的思想手术刀——用日常常识拆穿神学绕口令，用历史对照揭穿宗教裁判所与专制恶法，在欢笑与惊愕中瓦解旧意识形态的威严。",
+            "sources": [
+              {
+                "label": "SEP · Voltaire §§1.6, 2",
+                "url": "https://plato.stanford.edu/entries/voltaire/"
+              },
+              {
+                "label": "Project Gutenberg · Voltaire's Philosophical Dictionary",
+                "url": "https://www.gutenberg.org/ebooks/18569"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "voltaire:work:philosophical-dictionary:sec:fanaticism-tolerance",
+              "kind": "chapter",
+              "name": "“狂热”与“宽容”词条·虚假良心诊断与易谬人类的相互宽恕",
+              "title": "《哲学辞典》“狂热”与“宽容”词条·虚假良心诊断与易谬人类的相互宽恕",
+              "location": "Dictionnaire philosophique, entries \"Fanatisme\"（狂热）& \"Tolérance\"（宽容）",
+              "text": "在**“狂热”（Fanatisme）**词条中，伏尔泰对这一毒害欧洲数百年的精神瘟疫作出犀利病理诊断：“狂热之于迷信，犹如谵妄之于高烧、暴怒之于愤怒”——当一个人深信自己听见了神启幻象、并理直气壮地把暗杀国王（如拉瓦亚克刺杀亨利四世）与屠杀异端当成侍奉上帝的善行时，宗教便异化成了令正常人沦为怪物的**“虚假良心”**；狂热比冷酷的谋财害命更可怕，因为行凶者毫不愧疚甚至自以为神圣，唯一能持续冷却并治愈这种致命高烧的解药正是冷静清醒的**哲学精神**。在相邻的**“宽容”（Tolérance）**词条开篇，伏尔泰写下流传最广的宽容定义：**“什么是宽容？它是人性应有的属性。我们全体都由脆弱与谬误铸就；让我们彼此宽恕各自的愚蠢吧——这就是自然法的第一条法则。”**他紧接着重申证券交易所多元法则，并借孔子与中国古史礼赞不以教条刀剑迫害良心的仁恕精神。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/18569",
+              "readingNote": {
+                "title": "精读要点：从“脆弱与谬误”推导出“自然法第一律”——伏尔泰式反狂热伦理的内核",
+                "summary": "狂热根源于自诩掌握绝对无误真理的傲慢；一旦诚实承认全人类皆易犯错，迫害他人的道德借口便瞬间瓦解。",
+                "location": "Dictionnaire philosophique, \"Fanatisme\" & \"Tolérance\"",
+                "closeReading": "并置细读这两个相生相克的词条，可以精准把握伏尔泰启蒙精神的本质：1）**对“狂热”的心理与政治双层解剖**：伏尔泰指出，绝大多数底层狂热分子是被精明掌权者煽动利用的盲目工具，而煽动者往往自己并不真信那些神话——因此启蒙的任务既在于用理性与反讽戳穿幕后编造神话的骗子，也在于借普及教育与法治阻断狂热向暴力的转化；2）**弱者平等主义的宽容基础**：“宽容”词条不诉诸深奥的先验契约或高不可攀的圣人德性，而诉诸人人皆能体认的常识事实——**易谬性（fallibility）**。正因你也错、我也错，谁若举起火把去烧死意见不同者，实际上都是在用自身同样可能出错的偏见去谋杀同类。这一论证直接奠定了后来约翰·斯图亚特·密尔《论自由》第 2 章思想自由辩护的第一块基石。",
+                "sources": [
+                  {
+                    "label": "SEP · Toleration",
+                    "url": "https://plato.stanford.edu/entries/toleration/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Voltaire's Philosophical Dictionary",
+                    "url": "https://www.gutenberg.org/ebooks/18569"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "voltaire:work:philosophical-dictionary:sec:theism-free-will-laws",
+              "kind": "chapter",
+              "name": "“有神论者”“自由”“法律”词条·自然神论底线与反独断道德常识",
+              "title": "《哲学辞典》“有神论者”“自由”“法律”词条·自然神论底线与反独断道德常识",
+              "location": "Dictionnaire philosophique, entries \"Théiste\"（有神论者）, \"Liberté\"（自由）& \"Lois\"（法律）",
+              "text": "在**“有神论者”（Théiste）**词条中，伏尔泰清晰勾勒出自己的自然神论信仰宣言：有神论者坚信存在一位至高、智慧、赏善罚恶的宇宙造物主，却谦卑承认凡人无从臆测上帝究竟如何运行与惩罚；他不隶属任何互相攻伐的宗派，因为一切真正宗教的核心道德律本就放之四海而皆准——**“敬神、行义、不害同胞、宽宥他人，这就是全人类共同的唯一宗教”**。在**“自由”（Liberté）**词条中，伏尔泰明确拒斥“无原因的任意意志自由”这一经院空谈，采纳洛克式相容论定义：**自由不是“想愿意什么就能愿意什么”，而是“拥有去做自己所愿意之事的能力”**，意志本身必然受当下最后的理智判断所推动。而在**“法律”（Lois）**与“公民法”词条中，他痛斥法国各省习惯法互相冲突、如同驿马每换一次马就要换一套法律的荒唐旧制，呼吁制定简明统一、保障人身财产自由、以公道而非王室特权与教派偏见为准绳的现代成文法典。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/voltaire/",
+              "readingNote": {
+                "title": "精读要点：为何伏尔泰坚决反对教会独断，却又与霍尔巴赫等无神论激进派划清界限？",
+                "summary": "对伏尔泰而言，去除一切神学教条的极简自然神论既能顺应牛顿宇宙的秩序感，又能为社会底线道德留住敬畏，同时彻底抽空教士阶层的寄生特权。",
+                "location": "Dictionnaire philosophique, \"Théiste\", \"Liberté\"（相容论自由）& \"Lois\"（法制统一改革）",
+                "closeReading": "精读这组基础哲学词条能纠正对伏尔泰“浅薄反宗教文人”的刻板成见：1）**自然神论的双面战线**：伏尔泰一生同时在两条战线作战——一面以雷霆讽刺扫荡教会迷信与启示排他性，另一面又在晚年公开批评霍尔巴赫《自然的体系》等激进无神论，坚持牛顿式的“钟表必有钟表匠”设计直觉，并留下了著名警句“即便上帝不存在，也有必要发明一个”（意在警示缺乏道德敬畏的统治者与社会风险）；2）**承接洛克的自由行动论（\"Liberté\"）**：伏尔泰顺着洛克《人类理智论》卷二第 21 章指出，所谓“无动机的绝对自由”毫无意义，真正的自由是行动不受外在强迫奴役的实践能力——由此他的哲学自由观顺理成章地无缝对接至人身保护、出版自由与废除农奴制的政治法治诉求（\"Lois\"）。",
+                "sources": [
+                  {
+                    "label": "SEP · Voltaire §§2.1, 2.4–2.5",
+                    "url": "https://plato.stanford.edu/entries/voltaire/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Voltaire's Philosophical Dictionary",
+                    "url": "https://www.gutenberg.org/ebooks/18569"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "voltaire:work:elements-newton",
+          "title": "牛顿哲学原理",
+          "aliases": [
+            "Éléments de la philosophie de Newton",
+            "牛顿哲学要义"
+          ],
+          "year": "1738",
           "maturity": "guided",
-          "description": "因卡拉斯冤案而写的公共辩护名著，将宗教自由与司法公正推上欧洲公共舆论中心。",
-          "source": "https://www.gutenberg.org/cache/epub/64858/pg64858-images.html",
+          "description": "伏尔泰在西雷庄园与法国杰出女数学物理学家艾米莉·杜·夏特莱侯爵夫人深度协作撰成的牛顿科学阐释巨著（1738 年初版，1740–1745 年屡次增补形而上学导论）。以明晰优雅的法语向欧洲大陆全面介绍牛顿的光学折射理论与万有引力天体力学，正面驳倒笛卡尔以太漩涡物理学，在 18 世纪欧陆“牛顿革命”的舆论胜利中居功至伟。",
+          "attribution": "1738 年阿姆斯特丹初版；西雷庄园时期与艾米莉·杜·夏特莱侯爵夫人（Émilie du Châtelet）共同研习实验与数学推演的结晶，初版卷首题献夏特莱夫人",
+          "edition": "1738 年初版及 1741/1745 年增订三部定本；法文标准本 OCV Vol. 15",
+          "catalog": "https://plato.stanford.edu/entries/emilie-du-chatelet/",
           "readingNote": null,
           "sections": []
         }
@@ -31127,43 +38591,412 @@ window.philosophyAtlasData = {
       "dates": "1759–1797",
       "era": "modern",
       "domain": "ethics",
-      "maturity": "catalog",
-      "summary": "现代女性主义哲学的伟大先驱。针对法国大革命人权宣言将女性排除在外的虚伪以及卢梭《爱弥儿》对女性顺从天性的设定，沃斯通克拉夫特雄辩地论证：女性展现的软弱与虚荣并非天性，而是匮乏理性教育的制度产物。",
+      "maturity": "deep",
+      "summary": "现代女性主义政治哲学与启蒙激进共和主义的奠基先驱。在 1790 年代“英国大革命论战”中，她先以《人权辩护》率先正面反击柏克对世袭等级与骑士风度的辩护；继而在《女权辩护》中直指法国革命制宪者与卢梭《爱弥儿》将女性排斥出公民理性的自相矛盾，雄辩论证所谓软弱虚荣的“女性天性”实为匮乏教育与依附婚姻的制度造物，要求以理性平等、男女同校公共教育及经济独立重建自由共和国。",
+      "scopeNote": "早年因家道中落先后任伴读、创办女子寄宿学校并担任爱尔兰贵族家庭女教师，亲身尝尽 18 世纪女性在教育与谋生上的结构困境；后结识伦敦激进出版人约瑟夫·约翰逊与理性异议派（理查德·普莱斯等人），成为专职撰稿人与书评人。1787 年初著《关于女儿教育的思考》，1790 年底仅用数周写成《人权辩护》率先迎战柏克《法国革命反思录》；1792 年初刊行代表作《女权辩护》（原拟续写第二部专论女性法律与政治地位而未竟）；1792 年底亲赴巴黎目睹法国革命风云并撰写《法国大革命历史与道德观》（1794）；1796 年出版畅销游记《瑞典、挪威与丹麦短居书简》；1797 年与哲学家威廉·戈德温结婚，产下女儿玛丽（即后来《弗兰肯斯坦》作者玛丽·雪莱）十余日后因产褥热早逝，戈德温次年整理出版其未完遗著小说《玛丽亚，或女性的冤屈》（1798）与《回忆录》。",
       "source": "https://plato.stanford.edu/entries/wollstonecraft/",
+      "additionalSources": [
+        {
+          "label": "SEP · Feminist Political Philosophy",
+          "url": "https://plato.stanford.edu/entries/feminism-political/"
+        },
+        {
+          "label": "SEP · Feminist Ethics",
+          "url": "https://plato.stanford.edu/entries/feminism-ethics/"
+        },
+        {
+          "label": "SEP · Edmund Burke",
+          "url": "https://plato.stanford.edu/entries/burke/"
+        },
+        {
+          "label": "Early Modern Texts · Mary Wollstonecraft 现代整理本",
+          "url": "https://www.earlymoderntexts.com/authors/wollstonecraft"
+        }
+      ],
+      "corpus": {
+        "note": "当代学术标准全集为 Janet Todd 与 Marilyn Butler 合编 7 卷本 The Works of Mary Wollstonecraft（Pickering & Chatto / New York UP, 1989：《人权辩护》与《女权辩护》收于 Vol. 5，《玛丽亚》收于 Vol. 1）。通行精校研究本包括剑桥政治思想史经典系列 A Vindication of the Rights of Men with A Vindication of the Rights of Woman（Sylvana Tomaselli 编注，Cambridge UP 1995）及牛津世界经典版（Janet Todd 编注）；Early Modern Texts 与 OLL、Project Gutenberg 提供公共领域全文。中文通行王蓁译《女权辩护》、杨丽等译《人权辩护·女权辩护》等。",
+        "references": [
+          {
+            "label": "SEP · Mary Wollstonecraft 主条目",
+            "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+          },
+          {
+            "label": "OLL · A Vindication of the Rights of Woman",
+            "url": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-woman"
+          },
+          {
+            "label": "OLL · A Vindication of the Rights of Men",
+            "url": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-men"
+          },
+          {
+            "label": "Project Gutenberg · Maria; Or, The Wrongs of Woman",
+            "url": "https://www.gutenberg.org/ebooks/134"
+          }
+        ]
+      },
       "keywords": [
         "女权辩护",
         "理性平等",
-        "公民教育"
+        "单一德性标准",
+        "批判苏菲教育",
+        "婚姻财产权",
+        "男女同校国民教育",
+        "反柏克保守主义"
+      ],
+      "featuredWorkTitles": [
+        "女权辩护",
+        "人权辩护",
+        "玛丽亚，或女性的冤屈"
       ],
       "themes": [
         {
-          "id": "wollstonecraft:theme:rational-equality",
-          "title": "理性平等与批判“女性天性论”",
-          "guide": "直指卢梭等人为男女设置双重德性标准的自相矛盾：如果德性建立在理性自主之上，剥夺女性的理性教育就是把她们贬为取悦男性的依附品。",
+          "id": "wollstonecraft:theme:natural-rights-burke",
+          "title": "驳柏克保守主义、自然权利与反世袭等级",
+          "guide": "在《人权辩护》中，沃斯通克拉夫特率先反击埃德蒙·柏克以“古老先例、崇敬偏见与贵族骑士风度”为法国旧制度辩护的保守立场，指出“先例”从来不能使暴政合法化，权利源于人类共享的理性与自然法；同时锋利揭穿柏克把美与软弱、崇高与威权绑定的性别化美学，揭示等级与财产垄断对底层民众的真实压迫。",
           "workIds": [
+            "wollstonecraft:work:rights-of-men",
             "wollstonecraft:work:rights-of-woman"
           ]
         },
         {
-          "id": "wollstonecraft:theme:republican-education",
-          "title": "平等教育与共和公民资格",
-          "guide": "主张男女同校的公共教育、经济独立与平等公民身份，论证没有家庭中的平等伙伴关系，就不可能建成真正自由的共和国。",
+          "id": "wollstonecraft:theme:rational-equality",
+          "title": "理性平等、单一德性与批判卢梭“女性天性论”",
+          "guide": "针对法国革命制宪者塔列朗拟将女孩排斥出公共学校以及卢梭《爱弥儿》卷五专为取悦男性而设的“苏菲式驯化教育”，沃斯通克拉夫特提出不可辩驳的道德哲学论证：如果德性只能建立在自主理性的自由选择之上，那么“德性并无性别之分”；剥夺女性的理性训练，实质上是把她们降格为精巧柔顺的感官玩物。",
           "workIds": [
-            "wollstonecraft:work:rights-of-woman"
+            "wollstonecraft:work:rights-of-woman",
+            "wollstonecraft:work:rights-of-men"
+          ]
+        },
+        {
+          "id": "wollstonecraft:theme:marriage-independence",
+          "title": "婚姻契约批判、财产权与女性经济公民独立",
+          "guide": "拒绝把性别压迫仅仅归咎于坏男人的私德，沃斯通克拉夫特敏锐切入经济依附与普通法“夫妻一体”（coverture）制度：当法律剥夺已婚女性的独立财产权与谋生职业，婚姻便沦为“合法卖淫”，迫使女性以矫饰顺从与阴谋狡黠换取生计。唯有保障女性拥有职业尊严、财产与公民代表权，婚姻才能从主奴支配升华为平等友谊。",
+          "workIds": [
+            "wollstonecraft:work:rights-of-woman",
+            "wollstonecraft:work:maria"
+          ]
+        },
+        {
+          "id": "wollstonecraft:theme:republican-education",
+          "title": "男女同校国民教育与共和公民德性",
+          "guide": "将共和主义“无支配即自由”（freedom as non-domination）理念彻底贯彻到家庭与学校之中：若家庭内部盛行丈夫专断与妻子狡黠周旋，就不可能培育出真正独立正直的共和国公民。沃斯通克拉夫特在《女权辩护》第 12 章据此设计了不分贫富与性别的公立走读学校方案，把平等公共教育确立为全面社会革命的枢纽。",
+          "workIds": [
+            "wollstonecraft:work:rights-of-woman",
+            "wollstonecraft:work:rights-of-men"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "wollstonecraft:theme:natural-rights-burke",
+          "to": "wollstonecraft:theme:rational-equality",
+          "label": "革命延伸",
+          "note": "在《人权辩护》以普遍理性击破贵族世袭等级后，沃斯通克拉夫特紧接着质问启蒙阵营本身：为何反抗君主专制的革命者却在家庭门口保留了男性对女性的“神圣君权”？"
+        },
+        {
+          "from": "wollstonecraft:theme:rational-equality",
+          "to": "wollstonecraft:theme:marriage-independence",
+          "label": "制度解剖",
+          "note": "单靠口头承认女性拥有理性还远远不够：只要婚姻法、财产权与体面职业继续向女性关闭，理性人格就必然在生存依附的锁链下枯萎变形。"
+        },
+        {
+          "from": "wollstonecraft:theme:marriage-independence",
+          "to": "wollstonecraft:theme:republican-education",
+          "label": "改革出路",
+          "note": "为彻底打破“缺乏教育→被迫依附婚姻→丧失公民独立”的恶性循环，男女同校、跨阶层走读的国民公共教育方案成为兼顾职业谋生与理智启蒙的根本制度出路。"
+        },
+        {
+          "from": "wollstonecraft:theme:natural-rights-burke",
+          "to": "wollstonecraft:theme:republican-education",
+          "label": "共和奠基",
+          "note": "反抗君权与反抗夫权共享同一共和自由内核——“不依附于任何人的任意意志”；公共教育既瓦解世袭等级傲慢，也锻造男女共治的公民德性。"
+        }
+      ],
       "works": [
         {
           "id": "wollstonecraft:work:rights-of-woman",
           "title": "女权辩护",
-          "aliases": [],
+          "aliases": [
+            "A Vindication of the Rights of Woman",
+            "为女权辩护"
+          ],
           "year": "1792",
+          "maturity": "deep",
+          "description": "现代女性主义政治与道德哲学的开山经典。面对法国大革命制宪报告把女性限制在家庭教育内的退步，以及卢梭等启蒙与礼仪作家把女性塑造成取悦男性附庸的流行教条，全书十三章以犀利的理性平等原则展开全面反击，把性别解放、婚姻改革与男女同校国民教育熔铸为一场“女性风尚的革命”。",
+          "attribution": "1792 年 1 月伦敦初版，同年推出修订二版；作者原计划撰写侧重法律权利的第二卷，因早逝未竟",
+          "edition": "献辞、导论及 13 章；Todd & Butler 全集 Vol. 5；剑桥政治思想史经典本（Sylvana Tomaselli 编注，1995）；中文通行王蓁等译本",
+          "source": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-woman",
+          "catalog": "https://www.gutenberg.org/ebooks/3420",
+          "additionalSources": [
+            {
+              "label": "Early Modern Texts · A Vindication of the Rights of Woman (PDF)",
+              "url": "https://www.earlymoderntexts.com/assets/pdfs/wollstonecraft1792.pdf"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：《女权辩护》绝非仅仅要求“女子读书识字”，而是一场直击启蒙双重标准的共和自由革命",
+            "summary": "读本书最须留意的是它的内在推演战略：沃斯通克拉夫特并不站在启蒙理性之外另起炉灶，而是用启蒙与共和主义自身奉为圭臬的“理性—德性—自由”三联柱，反戈一击戳穿男性启蒙者的自相矛盾。",
+            "location": "A Vindication of the Rights of Woman, Dedication & Chs. 1–13（Tomaselli 1995:65–294）",
+            "closeReading": "全书虽写作仓促、结构偶有重复，却贯穿着一条异常严密的哲学脉络：1）**先立普遍德性公理（献辞与第 1–4 章）**：在理性异议派神学与洛克联想心理学的基础上，论证人类一切真德性皆源自理性克制激情与独立判断，因此不可能存在一套男性的“自主德性”与另一套女性的“顺从德性”；2）**集中火力拆解父权教育意识形态（第 5–8 章）**：逐一解剖卢梭《爱弥儿》、福代斯布道集、格雷戈里《父亲给女儿们的遗训》如何联手把女性塑造成终生依附的感官玩偶；3）**转向制度、财产与公共教育重构（第 9–13 章）**：把女性从属地位与常备军、教士等级及世袭贵族等“非自然社会区分”并列，直指经济依附与封闭闺阁才是病根，并以男女同校国民教育收束全书。全书在 19 世纪直接启发了约翰·密尔《妇女的屈从地位》，在 20 世纪与波伏娃《第二性》形成纵深呼应。",
+            "sources": [
+              {
+                "label": "SEP · Mary Wollstonecraft §4",
+                "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+              },
+              {
+                "label": "OLL · A Vindication of the Rights of Woman",
+                "url": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-woman"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "wollstonecraft:work:rights-of-woman:sec:dedication-ch1-2-virtue",
+              "kind": "chapter",
+              "name": "致塔列朗献辞与第 1–2 章·理性无性别、单一德性与驳“女性顺从美德”",
+              "title": "《女权辩护》致塔列朗献辞与第 1–2 章·理性无性别、单一德性与驳“女性顺从美德”",
+              "location": "Dedicatory Letter to M. Talleyrand-Périgord；Ch. 1–2（Tomaselli 1995:67–108）",
+              "text": "书首献辞直面法国制宪会议代表塔列朗（其 1791 年《公共教育报告》仅向女孩开放至八岁的基础私塾）：沃斯通克拉夫特严辞质问，既然法国新宪法宣称人权建立在普遍理性之上，把占人口一半的女性排斥出公共教育与公民权利，岂非重演暴君凭武力压服臣民的旧戏？第 1–2 章随即构筑全书核心的**单一德性论证**：人类高于禽兽在于**理性**，通过理性克制冲动获得知识方能成就**德性**；若女性像男性一样拥有不朽的理性灵魂，德性就绝无男女双标之理。所谓温柔、顺从、娇弱与取悦他人的“女性特有美德”，根本不是美德，而是被刻意剥夺智识训练后养成的奴性；正如常备军士兵被军纪与炫耀制服驯化得只知盲从，中产阶层女性也在闺阁中被礼仪教条驯化成了只会用美貌与眼泪操弄主人的精致囚徒。",
+              "editorialPassage": true,
+              "reference": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-woman",
+              "readingNote": {
+                "title": "精读要点：“我并不希望女性拥有凌驾于男性之上的权力，而是希望她们拥有驾驭自身的权力”",
+                "summary": "这一经典警句精准界定了沃斯通克拉夫特的自由观：解放不是颠倒主奴位置，而是让每个理性存在者摆脱对他者任意意志的依附、实现道德自律。",
+                "location": "Ch. 2（On the Prevailing Opinion of a Sexual Character Discussed）& Ch. 4（Tomaselli 1995:87–108, 134）",
+                "closeReading": "精读开篇三节须抓住两处极其犀利的论证策略：1）**把“常备军”与“上流妇女”并列类比（第 2 章）**：当时英国共和派最痛恨腐化自由的常备军，沃斯通克拉夫特借用这一熟悉的政治修辞指出，士兵与贵族/中产女性所受的训练惊人相似——二者都被剥夺独立谋生与自主思考、沉迷于服饰仪态与浅薄礼节、只为取悦上级而活，从而一举证明女性的虚荣软弱绝非“生理天性”，而是**社会结构与早期联想习惯（呼应洛克《教育漫话》与《人类理智论》）**所塑造的畸形产物；2）**道德责任的两难逼问**：如果男性坚称女性天生缺乏理性而必须终生服从丈夫，那么就等于宣告女性不是完整道德主体、也无需为自身德行负责——男权论者一边剥夺女性理性工具，一边又苛责她们轻浮无德，实属彻头彻尾的逻辑自毁。",
+                "sources": [
+                  {
+                    "label": "SEP · Mary Wollstonecraft §4",
+                    "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+                  },
+                  {
+                    "label": "Early Modern Texts · Rights of Woman (Chs. 1–2)",
+                    "url": "https://www.earlymoderntexts.com/assets/pdfs/wollstonecraft1792.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "wollstonecraft:work:rights-of-woman:sec:ch5-critique-rousseau",
+              "kind": "chapter",
+              "name": "第 5 章第 1 节·正面驳斥卢梭《爱弥儿》“苏菲教育”与感性规训",
+              "title": "《女权辩护》第 5 章第 1 节·正面驳斥卢梭《爱弥儿》“苏菲教育”与感性规训",
+              "location": "Ch. 5 §1（Animadversions on Some of the Writers Who Have Rendered Women Objects of Pity, Bordering on Contempt；Tomaselli 1995:154–172）",
+              "text": "第 5 章第 1 节是思想史上最精彩的跨代正面交锋之一，锋芒直指沃斯通克拉夫特既钦佩其政治激进又深恶其性别专制的**卢梭**。在《爱弥儿》卷五中，卢梭一边为男孩爱弥儿精心设计了摆脱偏见、追寻真理的自主教育，一边却为女孩**苏菲**定下截然相反的法则：“女人专被造来取悦男人并受其征服”，因此女孩的整个教育必须围绕讨好男性、顺从权威、在乎舆论名声与从小压抑自身意志展开。沃斯通克拉夫特逐段引用并痛加剖析：卢梭竟公然主张“男孩须独立思考，女孩却应直接沿袭母亲与丈夫的宗教与意见”——这种为女性铺设的**“命运铁床”**彻底背叛了他自己在《社会契约论》高举的“服从自己为自己立的法才是自由”原则，反倒把狡诈奉承与感官魅惑塑造成女性在依附状态下唯一能动用的奴隶武器。",
+              "editorialPassage": true,
+              "reference": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-woman",
+              "readingNote": {
+                "title": "精读要点：从卢梭“爱弥儿与苏菲”到格雷戈里《遗训》——为何“过度感性化”（sensibility）是性别奴役的温柔陷阱？",
+                "summary": "沃斯通克拉夫特最痛心的发现是：18 世纪启蒙与感伤小说并没有用铁链锁住女性，而是通过赞美她们的脆弱、娇羞与“天然多情”，诱使她们主动把受奴役当成赞美。",
+                "location": "Ch. 5 §§1–3（逐条批驳卢梭《爱弥儿》卷五、福代斯与格雷戈里；Tomaselli 1995:154–189）",
+                "closeReading": "细读第 5 章需把握三处深层交锋：1）**戳穿卢梭“女孩天生爱玩洋娃娃”的假经验论**：卢梭辩称女孩从小爱打扮玩偶证明顺从取悦乃天性使然；沃斯通克拉夫特以敏锐的经验观察反击——被关在室内禁止奔跑游戏的小女孩除了模仿身旁母亲缝补装扮外别无他物可玩，把后天封闭环境逼出的偏好硬贴上“自然”标签，正是循环论证；2）**揭露“依附必然滋生阴谋”的权力辩证法**：卢梭其实承认苏菲会借眼泪、娇嗔与欲擒故纵暗中摆布爱弥儿，竟称之为两性巧妙互补；沃斯通克拉夫特犀利指出，这不过是暴君与宠妾之间彼此腐化的肮脏交易，绝无真爱与尊重可言；3）**延伸批判感伤主义**：本章后半段顺势批评苏格兰医生格雷戈里劝告女儿“即便健康聪慧也要假装虚弱无知以讨男人喜欢”，指出这种教导直接把虚假伪装制度化为女性的生存策略。",
+                "sources": [
+                  {
+                    "label": "SEP · Mary Wollstonecraft §4.2",
+                    "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+                  },
+                  {
+                    "label": "SEP · Feminist Political Philosophy",
+                    "url": "https://plato.stanford.edu/entries/feminism-political/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "wollstonecraft:work:rights-of-woman:sec:ch9-property-independence",
+              "kind": "chapter",
+              "name": "第 9 章·非自然等级之害、婚姻依附与女性经济及公民独立",
+              "title": "《女权辩护》第 9 章·非自然等级之害、婚姻依附与女性经济及公民独立",
+              "location": "Ch. 9（Of the Pernicious Effects Which Arise from the Unnatural Distinctions Established in Society；Tomaselli 1995:229–241）",
+              "text": "第 9 章将性别批判直接嵌入更宏阔的社会经济与政治结构分析，堪称全书最具激进锋芒的一章。沃斯通克拉夫特指出，世袭财富与非自然等级如同毒雾，同时腐化上位者的傲慢与下位者的谄媚——而**性别特权正是渗透每个家庭内部的世袭贵族制**。只要社会只给体面女性留下“嫁人求生”这一条窄路，婚姻就不可避免地堕落为**“合法卖淫”**；哪怕女性渴望成为合格的公民与贤明的母亲，缺乏经济独立与自主判断力的依附者既无法抵抗丈夫的荒唐专断，也无力教育出热爱自由的下一代。她由此大胆呼吁：女性必须拥有独立的**公民人格与法律保障**、可以体面行医、经商与务农等各类**谋生职业**，并且——尽管明知会让保守派捧腹大笑——**女性理应在议会与政府中拥有自己的政治代表，而不应被永远排除在她们必须服从的法律制定之外。**",
+              "editorialPassage": true,
+              "reference": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-woman",
+              "readingNote": {
+                "title": "精读要点：从“婚姻即友谊”到“女性政治代表权”——第 9 章如何超越单纯的母职贤妻论？",
+                "summary": "不少读者误以为沃斯通克拉夫特只在为“更有教养的家庭主妇”辩护，但第 9 章清晰证明，她早已将经济独立、职业开放与参政代表权确立为女性免于支配的硬性条件。",
+                "location": "Ch. 9（Tomaselli 1995:235–240；尤其女性从医、经商与议会代表权段落）",
+                "closeReading": "精读第 9 章能澄清现代女性主义研究对沃斯通克拉夫特的两大误解：1）**她的“理性母职”并非退守家庭**：沃斯通克拉夫特确实认为多数女性在现实中仍会承担妻子与母亲角色，但她一再强调，母职与公民义务绝不排斥独立职业——未婚女性与寡妇更迫切需要医生、助产士、农场主与商铺经营者等体面职业通道，而不是被迫充当受气家庭女教师或沦落街头；2）**“独立是一切美德的基石”的共和命题**：她一语道破，凡靠他人施舍衣食者，即便心怀善意也必然在人格上屈膝讨好（“没有人能从自己必须仰视并取悦的恩主面前守住完整尊严”），这一论断直接接通了现代共和主义关于**经济独立与无支配自由**的深刻洞见，并为晚年遗著《玛丽亚》对英国普通法“夫妻一体”财产掠夺的控诉埋下伏笔。",
+                "sources": [
+                  {
+                    "label": "SEP · Mary Wollstonecraft §§3–4",
+                    "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+                  },
+                  {
+                    "label": "SEP · Feminist Ethics",
+                    "url": "https://plato.stanford.edu/entries/feminism-ethics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "wollstonecraft:work:rights-of-woman:sec:ch12-national-education",
+              "kind": "chapter",
+              "name": "第 12 章·男女同校国民教育、打破闺阁封闭与共和公民养成",
+              "title": "《女权辩护》第 12 章·男女同校国民教育、打破闺阁封闭与共和公民养成",
+              "location": "Ch. 12（On National Education；Tomaselli 1995:250–274）",
+              "text": "为了把前文的道德与政治批判落实为切实可行的社会蓝图，第 12 章提出了一套超越时代的**公立国民教育**改革纲领。沃斯通克拉夫特双线批判当时英国两大弊政：一方面，封闭的男子寄宿公学滋生霸凌、虚伪与放荡；另一方面，狭隘的家庭闺阁私教令女孩困于虚荣攀比与闭塞短视。她由此主张设立由国家兴办的免费**公立走读学校**：儿童每日早出晚归，既保留健康的家庭亲情，又在公共校园中习得平等交往；**五至九岁期间不分贫富阶层、一律男女同校穿着统一朴素校服**，共同学习读写、算术、自然史、体育体操与苏格拉底式对话，九岁以后则依个人天赋而非性别或门第分流研习技艺、科学或政治历史。正是在朝夕相处、彼此切磋的平等童年同伴关系中，神秘化的两性诱惑才能退场，为日后建立在友谊与理性尊重之上的共和婚姻与公民社会奠定地基。",
+              "editorialPassage": true,
+              "reference": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-woman",
+              "readingNote": {
+                "title": "精读要点：为何沃斯通克拉夫特把“男女同校走读制”视作拆解两性神秘化与阶层偏见的双重杠杆？",
+                "summary": "她敏锐看到，只有把男孩和女孩从小放在同一片操场与同一间教室里平等切磋，才能彻底终结把女性视作神秘猎物或附属品的性别隔离文化。",
+                "location": "Ch. 12（On National Education；Tomaselli 1995:260–270）",
+                "closeReading": "细读第 12 章可捕捉沃斯通克拉夫特教育哲学中三处令人惊叹的前瞻洞见：1）**对卢梭孤立式“私塾导师制”的超越**：《爱弥儿》把男孩隔绝在庄园里由一位全能导师一对一雕琢，沃斯通克拉夫特反唇相讥——一个脱离同龄人公共群体、只在温顺仆人与导师包围下长大的孩子，永远学不会在平等公民中间抑制骄纵、学会互惠尊重；2）**体育锻炼与身体解放**：她坚决主张女孩与男孩一样每天在广阔操场上奔跑运动，一举打破把苍白病弱、紧身束胸当作“女性娇美”的审美毒害；3）**跨阶层共学与公民团结**：要求富家与贫家子女在初等阶段身穿相同朴素服装同堂受教，旨在趁世袭傲慢尚未在幼童心中扎根前便将其连根拔除，体现出她将阶级平等与性别平等融为一炉的彻底共和视野。",
+                "sources": [
+                  {
+                    "label": "SEP · Mary Wollstonecraft §2 & §4",
+                    "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+                  },
+                  {
+                    "label": "Project Gutenberg · A Vindication of the Rights of Woman",
+                    "url": "https://www.gutenberg.org/ebooks/3420"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "wollstonecraft:work:rights-of-men",
+          "title": "人权辩护",
+          "aliases": [
+            "A Vindication of the Rights of Men"
+          ],
+          "year": "1790",
+          "maturity": "deep",
+          "description": "率先正面迎战埃德蒙·柏克《法国革命反思录》的激进政治檄文，早于托马斯·潘恩《人权论》问世。全书以致柏克公开信的形式，锋利批驳柏克崇尚世袭传统、先例偏见与贵族骑士风度的保守政治美学，从自然权利、理性自主与财产正义出发捍卫法国革命初衷，同时已埋下两年后《女权辩护》的全部哲学母题。",
+          "attribution": "1790 年 11 月末匿名初版，同年 12 月署名再版并作修订",
+          "edition": "Todd & Butler 全集 Vol. 5；剑桥政治思想史经典本（Sylvana Tomaselli 编注，1995:1–64）",
+          "source": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-men",
+          "catalog": "https://www.gutenberg.org/ebooks/73917",
+          "readingNote": {
+            "title": "全书导读：读懂《人权辩护》，才能看清沃斯通克拉夫特绝非“只谈女性议题的单面作家”，而是完整意义上的现代政治哲学家",
+            "summary": "本书在短短一个月内以火山喷发般的激情写成，不仅确立了沃斯通克拉夫特反抗世袭特权与财产垄断的共和立场，更首创性地拆穿了保守派把“美”与“服从”捆绑的性别修辞。",
+            "location": "A Vindication of the Rights of Men（Tomaselli 1995:5–64）",
+            "closeReading": "把《人权辩护》与两年后的《女权辩护》连读，会发现两者原是一体两面的姐妹篇：1）**论战导火索**：1790 年 11 月 1 日柏克发表《法国革命反思录》，猛烈嘲讽伦敦理性异议派牧师理查德·普莱斯对法国大革命的欢呼，盛赞英国世袭宪制、既定偏见与“骑士时代”；二十八天后，身为普莱斯挚友的沃斯通克拉夫特即抛出本书迎头痛击；2）**三重层层递进的火力**：她先从洛克式自然权利出发斩断“古老先例即正当”的诡辩，再以手术刀剖开柏克早年《论崇高与美》中“男性崇高威严 vs 女性娇美柔弱”的美学成见如何被偷运进政治话语，最后将矛头直指英国长子继承制、圈地大地产、奴隶贸易与济贫惨状，逼问柏克为何对失势王后的丝绸裙摆挥泪如雨，却对千万被剥夺土地的饥饿穷人铁石心肠。",
+            "sources": [
+              {
+                "label": "SEP · Mary Wollstonecraft §3",
+                "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+              },
+              {
+                "label": "SEP · Edmund Burke",
+                "url": "https://plato.stanford.edu/entries/burke/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "wollstonecraft:work:rights-of-men:sec:natural-rights-reason",
+              "kind": "chapter",
+              "name": "前半部·反驳柏克“先例与偏见”崇拜：自然权利的理性根基",
+              "title": "《人权辩护》前半部·反驳柏克“先例与偏见”崇拜：自然权利的理性根基",
+              "location": "A Vindication of the Rights of Men, 前半（Tomaselli 1995:7–28）",
+              "text": "针对柏克将英国宪制与“先祖遗留的古老权利”奉为不容理性盘查的神圣遗产、甚至赞颂“未经反思的偏见”维系社会稳定，沃斯通克拉夫特针锋相对地给出了**人的出生权利**（birthright of man）定义：这种权利绝非泛黄羊皮纸上国王恩赐的特许状，而是**“凡与社会中他人自由相容的最大程度的公民与宗教自由，以及人人凭借作为理性存在者之天性而享有的尊严”**。她锋利反诘：如果单纯靠“自古以来如此”就能赋予一项制度合法性，那么暴政、奴隶贸易与猎巫审判岂不统统万岁？既然人的理性本身就是上帝赋予并随历史演进的能力，每一代活人都享有凭理性真理审视并重塑不义法律的权利，绝无义务向早已化作尘土的封建先例匍匐致敬。",
+              "editorialPassage": true,
+              "reference": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-men",
+              "readingNote": {
+                "title": "精读要点：以理性神学与洛克自然法双剑合璧，斩断“古老即合法”的保守主义锁链",
+                "summary": "沃斯通克拉夫特并不像边沁那样抛弃自然权利，而是将自然权利牢固锚定在“上帝不立任意暴政、一切正当法则必合乎普遍理性”的启蒙信念上。",
+                "location": "Rights of Men（Tomaselli 1995:7–15，权利定义与反先例论证）",
+                "closeReading": "精读本段可见她与同时代两位论敌的微妙三角关系：1）**对柏克的逻辑反杀**：柏克一边指责法国革命者背叛了祖宗传下来的自然秩序，一边却在 1688 年光荣革命问题上竭力辩解英国当年驱逐国王合乎先例——沃斯通克拉夫特一针见血地指出，柏克口中的“传统”不过是按当下贵族利益精心筛选的修辞魔术，倘若真要诉诸最古老先例，一切文明进步都将停摆；2）**对奴隶贸易的正面控诉**：就在拆穿英国《大宪章》神话的同时，她把目光投向当时英国议会仍竭力护卫的跨大西洋黑奴贸易，怒斥“用铁链贩卖活人的自由宪制”纯属虚伪；3）**与边沁《无政府谬论》的鲜明对照**：沃斯通克拉夫特坚守道德实在论与自然权利话语，认为恰恰是超越实定法的普遍权利底线，才给了被压迫者审判现行恶法的独立道德支点。",
+                "sources": [
+                  {
+                    "label": "OLL · A Vindication of the Rights of Men",
+                    "url": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-men"
+                  },
+                  {
+                    "label": "SEP · Mary Wollstonecraft §3",
+                    "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "wollstonecraft:work:rights-of-men:sec:sublime-beautiful-chivalry",
+              "kind": "chapter",
+              "name": "中段·拆解柏克“崇高与美”的性别政治修辞与骑士风度神话",
+              "title": "《人权辩护》中段·拆解柏克“崇高与美”的性别政治修辞与骑士风度神话",
+              "location": "A Vindication of the Rights of Men, 中段（Tomaselli 1995:28–48）",
+              "text": "全书最具原创哲学洞见的段落，在于沃斯通克拉夫特把柏克政治演说里的华丽感伤拉回到他早年美学名著《关于崇高与美观念起源的哲学探讨》加以对照剖解。柏克曾把**“崇高”**（sublime）等同于宏大、威严、令人敬畏的阳刚力量（进而映射君权、父权与正义），却把**“美”**（beautiful）定义为渺小、光滑、娇弱、顺从的阴柔特质（映射讨人怜爱的女性）。当柏克在《反思录》中痛哭“骑士时代已逝”、哀叹法国王后玛丽·安托瓦内特惨遭亵渎时，沃斯通克拉夫特一眼看破这出剧场悲情的政治伎俩：**柏克把受压迫者美化成柔弱无能的观赏品，用廉价怜悯取代平等正义**——一旦女性接受“渺小顺从才是美”的审美敕令，她们便在精神上自动沦为男性保护者的附庸，这正是两年后《女权辩护》全部性别分析的直接孕育点。",
+              "editorialPassage": true,
+              "reference": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-men",
+              "readingNote": {
+                "title": "精读要点：为什么说“审美范畴从来不是中立的”——沃斯通克拉夫特对政治性别化的先驱洞察",
+                "summary": "她比现当代女性主义早了两百年便发现：保守派用来捍卫等级统治的“柔美”与“骑士保护”修辞，本质上是通过把美与理性割裂开来，让屈从显得优雅动人。",
+                "location": "Rights of Men（Tomaselli 1995:45–48；直指柏克《论崇高与美》）",
+                "closeReading": "精读中段须体会两重犀利反转：1）**反击柏克对“理性冷酷”的指控**：柏克嘲讽革命哲学家只有冰冷算计而无高尚情感；沃斯通克拉夫特倒打一耙，指出柏克自己才是被戏剧化伤感蒙蔽双眼的“多愁善感演说家”——他对着华服王后流泪的感伤，恰好与他对凡尔赛宫外饥民与伦敦贫民窟的麻木不仁一体两面；2）**打破“敬畏 vs 怜爱”的二元美学**：她严正宣告，如果“真、善、美”真有内在统一，那么真正的美只能与健康、智慧、诚实与尊严相伴，凡把柔弱无知和刻意讨好标榜为女性之美的美学体系，本质上都是维护父权与贵族等级的意识形态工具。",
+                "sources": [
+                  {
+                    "label": "SEP · Mary Wollstonecraft §3",
+                    "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+                  },
+                  {
+                    "label": "SEP · Edmund Burke",
+                    "url": "https://plato.stanford.edu/entries/burke/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "wollstonecraft:work:rights-of-men:sec:property-poverty-republic",
+              "kind": "chapter",
+              "name": "后半部·清算长子继承制与大地产垄断：财产平等与真实自由",
+              "title": "《人权辩护》后半部·清算长子继承制与大地产垄断：财产平等与真实自由",
+              "location": "A Vindication of the Rights of Men, 后半（Tomaselli 1995:48–64）",
+              "text": "书末转向尖锐的政治经济学批判，直击柏克对“世袭财产神圣不可侵犯”的极端崇拜。沃斯通克拉夫特痛陈，英国的**长子继承制**（primogeniture）不仅把所有弟弟妹妹变成依附长兄的寄生者、把贵族女儿当成联姻筹码在婚姻市场上待价而沽，而且让大片肥沃土地被围成专供少数勋爵纵马打猎的荒芜猎场，把成千上万劳苦农人逼成依赖济贫法苟活的流民。她据此提出极具激进色彩的共和社会诊断：**“财产权的魔鬼从来都在侵犯人权的神圣殿堂”**——当极端贫富悬殊迫使穷人为了糊口出卖良心与选票、任凭富人凌驾法律之上，所谓“英国人的自由”不过是专属于地产主俱乐部的特权幻影；只有拆分大地产、鼓励小农耕作独立与废除腐败选区，平等公民德性才具备坚实的物质根基。",
+              "editorialPassage": true,
+              "reference": "https://oll.libertyfund.org/titles/wollstonecraft-a-vindication-of-the-rights-of-men",
+              "readingNote": {
+                "title": "精读要点：从批判“世袭财产垄断”看沃斯通克拉夫特为何既不是纯粹的古典自由放任派，也不是复古田园派",
+                "summary": "她承认勤劳劳动所得的合法财产保障个体独立，却猛烈抨击靠血统垄断与圈地剥夺维持的不劳而获世袭财富，主张将财产制度严格置于普遍公民自由之下。",
+                "location": "Rights of Men（Tomaselli 1995:23–25, 56–62；论长子继承制、狩猎法与荒地分垦）",
+                "closeReading": "对照洛克《政府论》下篇第 5 章与卢梭《论人类不平等的起源》，沃斯通克拉夫特在书末的立场清晰而独到：1）**对洛克劳动财产权的激进重释**：洛克原本已提出土地占有的合理边界，但在 18 世纪英国议会政治中，“财产权神圣”却成了贵族霸占公地与维护腐败选区的护身符；沃斯通克拉夫特尖锐质问，凭什么穷人偷一只野兔就被处以绞刑（《狩猎法》），而勋爵霸占大片可耕荒地任其杂草丛生却受法律嘉奖？2）**将家族内部不公与宏观阶级压迫贯通**：她敏锐看到长子继承制既是贵族政治垄断的经济引擎，也是逼迫贵族与乡绅女儿沦为“无产联姻货品”的家庭暴政根源，由此自然打通了《人权辩护》与《女权辩护》之间的理论通道。",
+                "sources": [
+                  {
+                    "label": "Project Gutenberg · A Vindication of the Rights of Men",
+                    "url": "https://www.gutenberg.org/ebooks/73917"
+                  },
+                  {
+                    "label": "SEP · Mary Wollstonecraft §3",
+                    "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "wollstonecraft:work:maria",
+          "title": "玛丽亚，或女性的冤屈",
+          "aliases": [
+            "Maria: or, The Wrongs of Woman",
+            "The Wrongs of Woman",
+            "女性的冤屈"
+          ],
+          "year": "1798",
           "maturity": "guided",
-          "description": "现代女性主义政治哲学开山宣言，将启蒙理性、共和自由与平等教育原则彻底贯彻到性别关系之中。",
-          "source": "https://www.britlit.org/pub/5v9vgtqk/release/5",
-          "readingNote": null,
+          "description": "沃斯通克拉夫特晚年未竟的哲学小说遗著，可被视作《女权辩护》未能写成的“法律与政治续篇”的文学化身。作品借遭贪婪丈夫非法囚入疯人院并剥夺财产与幼女的女主角玛丽亚，以及底层女看守杰迈玛的悲惨自述，冷峻控诉英国普通法“夫妻一体”（coverture）将已婚女性变为丈夫合法动产的制度暴力，并探索跨越阶层的女性互助与尊严抗争。",
+          "attribution": "1796–1797 年撰写未完，1798 年由丈夫威廉·戈德温整理遗稿并附多种拟议结局提纲编入《遗著集》刊行",
+          "edition": "Todd & Butler 全集 Vol. 1；Oxford World's Classics 版（Gary Kelly 编注）",
+          "source": "https://www.gutenberg.org/ebooks/134",
+          "catalog": "https://plato.stanford.edu/entries/wollstonecraft/",
+          "readingNote": {
+            "title": "导读提示：为何晚年沃斯通克拉夫特要借疯人院与法庭独白来补写《女权辩护》未尽的法律批判？",
+            "summary": "《玛丽亚》把《女权辩护》偏重中产阶级教育的视角大幅下沉至普通法婚姻制度与底层女性的生存绝境，展现出她思想临终前的深刻深化。",
+            "location": "Maria: or, The Wrongs of Woman, Preface, Ch. 5（杰迈玛自述）& Ch. 17（玛丽亚法庭陈词）",
+            "closeReading": "虽然只是未定稿遗作，全书有两处思想高度堪与《女权辩护》并肩：1）**对“夫妻一体”法理的正面起诉**：书中第 17 章玛丽亚写给法官的辩护书直白宣告，英国婚姻法“令妻子成为丈夫的绝对财产”，丈夫即便挥霍妻子嫁妆、企图出卖妻子肉体乃至将其强锁进疯人院，法律竟然依然偏向丈夫的“监护权”，由此将婚姻囚笼与精神病院直接叠合为一体隐喻；2）**突破阶层边界的女性团结**：不同于《女权辩护》主要呼吁中产女性觉醒，本书借饱受强暴、贫困、堕胎与监狱折磨的底层女看守杰迈玛（Jemima）的悲惨经历，揭示阶级压迫与性别压迫如何彼此叠加，使沃斯通克拉夫特成为近现代交叉性（intersectionality）意识的早期先声。",
+            "sources": [
+              {
+                "label": "SEP · Mary Wollstonecraft §5",
+                "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+              },
+              {
+                "label": "Project Gutenberg · Maria; Or, The Wrongs of Woman",
+                "url": "https://www.gutenberg.org/ebooks/134"
+              }
+            ]
+          },
           "sections": []
         }
       ]
@@ -31507,14 +39340,15 @@ window.philosophyAtlasData = {
       "fromPerson": "epicurus",
       "toPerson": "cicero",
       "fromNode": "epicurus:work:principal-doctrines:sec:tetrapharmakos",
-      "toNode": "cicero:work:de-finibus",
+      "toNode": "cicero:work:de-finibus:sec:book1-2-epicureanism",
       "type": "回应",
-      "note": "西塞罗在《论善恶之极》第一至二卷借伊壁鸠鲁派托尔夸图斯系统陈述静态快乐与“四药方”伦理学，随后站在斯多葛与学园派立场驳难其能否把美德仅仅当作快乐工具。",
+      "note": "西塞罗在《论善恶之极》第一至二卷借伊壁鸠鲁派托尔夸图斯系统陈述静态快乐与“四药方”伦理学，随后在卷二逐条驳难其混同动态愉悦与无痛状态、以及把美德降格为快乐工具能否抵御密室作恶的困境。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/epicurus/",
       "reference": {
-        "label": "西塞罗《论善恶之极》（De Finibus）卷一至卷二",
-        "kind": "primary"
+        "label": "西塞罗《论善恶之极》（De Finibus）卷一 1.29–70、卷二 2.6–69",
+        "kind": "primary",
+        "work": "论善恶之极"
       },
       "additionalReference": null
     },
@@ -31539,14 +39373,15 @@ window.philosophyAtlasData = {
       "fromPerson": "plato",
       "toPerson": "cicero",
       "fromNode": "plato:work:republic",
-      "toNode": "cicero:work:de-re-publica",
+      "toNode": "cicero:work:de-re-publica:sec:book1-2-mixed-constitution",
       "type": "承接",
-      "note": "西塞罗效仿柏拉图《理想国》与《法律篇》的对话体例撰写《论共和国》与《论法律》，但以罗马混合宪制与自然法传统替代哲学王理想，并把大量希腊哲学术语译成拉丁文。",
+      "note": "西塞罗效仿柏拉图《理想国》与《法律篇》的对话体例撰写《论共和国》与《论法律》，但在卷一至二明确以罗马世代演进的混合宪制与法权共识替代虚构哲学王蓝图，并在末卷《西庇阿之梦》仿“厄尔神话”赞颂爱国政治家的灵魂不朽。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/cicero/",
       "reference": {
-        "label": "西塞罗《论共和国》卷一、卷二 21–22、《论法律》卷一",
-        "kind": "primary"
+        "label": "西塞罗《论共和国》1.39–69、2.2、2.21–22、《论法律》卷一",
+        "kind": "primary",
+        "work": "论共和国"
       },
       "additionalReference": null
     },
@@ -31555,14 +39390,15 @@ window.philosophyAtlasData = {
       "fromPerson": "zeno-citium",
       "toPerson": "cicero",
       "fromNode": "zeno-citium:work:stoic-fragments",
-      "toNode": "cicero:work:de-officiis",
+      "toNode": "cicero:work:de-officiis:sec:book1-honestum-virtues",
       "type": "承接",
-      "note": "西塞罗虽自居温和学园怀疑论者，但在《论义务》与《论善恶之极》中高度采纳中期斯多亚派（帕奈提乌）的“高尚（honestum）即唯一真善”与世界公民自然法观。",
+      "note": "西塞罗虽秉持温和学园怀疑论，但在《论义务》卷一至三与《论善恶之极》卷三高度吸收自芝诺至帕奈提乌的斯多葛伦理核心——“高尚（honestum）即唯一真善”、四枢德、亲和论（oikeiōsis）与普遍世界公民自然法。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/cicero/",
       "reference": {
-        "label": "西塞罗《论义务》卷一 6–15、卷三 11–20",
-        "kind": "primary"
+        "label": "西塞罗《论义务》1.11–45、3.11–28；《论善恶之极》3.16–68",
+        "kind": "primary",
+        "work": "论义务"
       },
       "additionalReference": null
     },
@@ -31618,15 +39454,16 @@ window.philosophyAtlasData = {
       "id": "sextus-montaigne",
       "fromPerson": "sextus",
       "toPerson": "montaigne",
-      "fromNode": "sextus:work:outlines",
+      "fromNode": "sextus:work:outlines:sec:book1-modes",
       "toNode": "montaigne:work:essays:sec:sebond",
       "type": "承接",
-      "note": "1562 年塞克斯图斯《皮浪学说概要》拉丁译本问世后，蒙田精读全书并将其悬搁判断格言刻在书房横梁上，以《雷蒙·塞邦德辩护》引发近代欧洲“皮浪主义危机”。",
+      "note": "1562 年亨利·埃蒂安刊行塞克斯都《皮浪主义纲要》拉丁译本后，蒙田精读全书并将其悬搁判断短语刻在书房横梁上，在《雷蒙·塞邦德辩护》中大量转引十论式、阿格里帕五论式与“真理标准车轮论证”，直接引爆近代欧洲“皮浪主义危机”。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/montaigne/",
       "reference": {
-        "label": "蒙田《随笔集》2.12《雷蒙·塞邦德辩护》",
-        "kind": "primary"
+        "label": "蒙田《随笔集》2.12《雷蒙·塞邦德辩护》引述塞克斯都《皮浪主义纲要》PH I.35–177、II.20",
+        "kind": "primary",
+        "work": "随笔集"
       },
       "additionalReference": null
     },
@@ -31635,14 +39472,15 @@ window.philosophyAtlasData = {
       "fromPerson": "plato",
       "toPerson": "plotinus",
       "fromNode": "plato:work:parmenides:sec:eight-hypotheses",
-      "toNode": "plotinus:work:enneads",
+      "toNode": "plotinus:work:enneads:sec:one-beyond-being",
       "type": "承接",
-      "note": "普罗提诺把柏拉图《理想国》“超越存在的善”与《巴门尼德》关于“一”的推演综合为严密的新柏拉图主义体系，建立太一、理智、灵魂三本体流溢宇宙论。",
+      "note": "普罗提诺在《九章集》VI.9 与 V.1.8 中把柏拉图《理想国》509b“超越存在的善”与《巴门尼德篇》前三组关于“一”的辩证推演综合为严密的新柏拉图主义体系，确立太一、理智、灵魂三本体流溢宇宙论。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/plotinus/",
       "reference": {
-        "label": "普罗提诺《九章集》V.1.8、VI.9",
-        "kind": "primary"
+        "label": "普罗提诺《九章集》VI.9 [9].1–6、V.1 [10].8",
+        "kind": "primary",
+        "work": "九章集"
       },
       "additionalReference": null
     },
@@ -31651,14 +39489,15 @@ window.philosophyAtlasData = {
       "fromPerson": "aristotle",
       "toPerson": "plotinus",
       "fromNode": "aristotle:work:metaphysics:sec:lambda",
-      "toNode": "plotinus:work:enneads",
+      "toNode": "plotinus:work:enneads:sec:hypostases-intellect",
       "type": "回应",
-      "note": "普罗提诺吸收亚里士多德“思想思想自身”的理智观，但批评其把第一原理停留在包含主客二分的理智层面，坚持最高本原必须是绝对单纯、超越思维的“太一”。",
+      "note": "普罗提诺吸收亚里士多德《形而上学》卷十二“思想思想自身”的理智观并将其置于第二本体（Nous），但严厉批评亚氏把第一原理停留在仍含能思与所思二分的理智层面，坚持终极本原必须是绝对单纯、超越思维的“太一”。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/plotinus/",
       "reference": {
-        "label": "普罗提诺《九章集》V.6、VI.7.37–40",
-        "kind": "primary"
+        "label": "普罗提诺《九章集》V.1 [10].9、V.3 [49].10–14、V.6、VI.7.37–40",
+        "kind": "primary",
+        "work": "九章集"
       },
       "additionalReference": null
     },
@@ -31666,15 +39505,16 @@ window.philosophyAtlasData = {
       "id": "cicero-augustine",
       "fromPerson": "cicero",
       "toPerson": "augustine",
-      "fromNode": "cicero:work:de-re-publica",
-      "toNode": "augustine:work:confessions:sec:book1-3",
+      "fromNode": "cicero:work:de-re-publica:sec:book1-2-mixed-constitution",
+      "toNode": "augustine:work:city-of-god:sec:book19",
       "type": "承接",
-      "note": "奥古斯丁在《忏悔录》卷三追忆十九岁读到西塞罗《霍尔滕修斯》时被瞬间点燃对智慧的热爱；后来在《上帝之城》中又逐条检验西塞罗关于“共和国即共同正义之民”的定义。",
+      "note": "奥古斯丁十九岁读西塞罗《霍尔滕修斯》点燃求智之火（《忏悔录》3.4.7）；在《上帝之城》19.21 中则逐字检验西塞罗《论共和国》1.39“共和国即基于法权共识之人民公产”的定义，进而以“共同所爱”重铸政治共同体概念。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/augustine/",
       "reference": {
-        "label": "奥古斯丁《忏悔录》3.4.7、《上帝之城》19.21",
-        "kind": "primary"
+        "label": "奥古斯丁《上帝之城》19.21 & 24 引评西塞罗《论共和国》1.39；并见《忏悔录》3.4.7",
+        "kind": "primary",
+        "work": "上帝之城"
       },
       "additionalReference": null
     },
@@ -31682,15 +39522,16 @@ window.philosophyAtlasData = {
       "id": "plotinus-augustine",
       "fromPerson": "plotinus",
       "toPerson": "augustine",
-      "fromNode": "plotinus:work:enneads",
+      "fromNode": "plotinus:work:enneads:sec:evil-matter-time",
       "toNode": "augustine:work:confessions:sec:book7-8",
       "type": "承接",
-      "note": "奥古斯丁阅读新柏拉图派著作（“柏拉图派的书”）后，终于摆脱摩尼教物质二元论，领悟上帝作为非物质纯善实在、恶只是善的匮乏，奠定了拉丁基督教哲学的柏拉图底色。",
+      "note": "奥古斯丁在米兰读到新柏拉图派译本（“柏拉图派的书”，含普罗提诺《九章集》I.6、I.8、V.1 等）后，终于彻底摆脱摩尼教物质二元论，领悟上帝作为非物质纯善实在、恶只是善的匮乏，其《忏悔录》卷十一时间论亦深承 III.7。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/augustine/",
       "reference": {
-        "label": "奥古斯丁《忏悔录》7.9.13–7.12.18",
-        "kind": "primary"
+        "label": "奥古斯丁《忏悔录》7.9.13–7.12.18、11.26 对照普罗提诺《九章集》I.8、I.6、III.7",
+        "kind": "primary",
+        "work": "忏悔录"
       },
       "additionalReference": null
     },
@@ -31715,13 +39556,13 @@ window.philosophyAtlasData = {
       "fromPerson": "aristotle",
       "toPerson": "boethius",
       "fromNode": "aristotle:work:categories",
-      "toNode": "boethius:work:isagoge-commentary",
+      "toNode": "boethius:work:isagoge-commentary:sec:organon-latin-terminology",
       "type": "承接",
-      "note": "波爱修斯将亚里士多德《范畴篇》《解释篇》与波菲利《导论》译注成拉丁文，成为西欧中世纪早期长达六百年间几乎唯一的“旧逻辑”与共相问题源头。",
+      "note": "波爱修斯将亚里士多德《范畴篇》《解释篇》与波菲利《导论》译注成拉丁文，铸造实体、偶性、主词、偶然等标准拉丁哲学词汇，并借《解释篇第二评注》承接第 9 章“明日海战”模态难题，成为西欧中世纪早期长达六百年间几乎唯一的“旧逻辑”源头。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/boethius/",
       "reference": {
-        "label": "波爱修斯《波菲利导论第二注疏》",
+        "label": "波爱修斯《范畴篇评注》《解释篇第二评注》与《波菲利导论第二评注》",
         "kind": "primary"
       },
       "additionalReference": null
@@ -31731,13 +39572,13 @@ window.philosophyAtlasData = {
       "fromPerson": "augustine",
       "toPerson": "boethius",
       "fromNode": "augustine:work:free-choice:sec:book3",
-      "toNode": "boethius:work:consolation",
+      "toNode": "boethius:work:consolation:sec:book5-eternity-freewill",
       "type": "承接",
-      "note": "波爱修斯在《哲学的慰藉》卷五承接奥古斯丁对上帝永恒超越时间的洞见，提出“永恒是对无限生命的同时完全占有”，借此调和神圣预知与人类自由意志。",
+      "note": "波爱修斯在《哲学的慰藉》卷五承接奥古斯丁《论自由意志》卷三与《忏悔录》卷十一对神圣永恒超越时间的洞见，铸就“永恒即对无限生命的同时完全占有”的经典定义，并借条件必然性调和神圣预知与人类自由意志。",
       "main": false,
-      "source": "https://plato.stanford.edu/entries/boethius/",
+      "source": "https://plato.stanford.edu/entries/eternity/",
       "reference": {
-        "label": "波爱修斯《哲学的慰藉》卷五第 6 散文",
+        "label": "波爱修斯《哲学的慰藉》卷五第 6 散文 对照 奥古斯丁《论自由意志》卷三",
         "kind": "primary"
       },
       "additionalReference": null
@@ -31747,14 +39588,15 @@ window.philosophyAtlasData = {
       "fromPerson": "plato",
       "toPerson": "farabi",
       "fromNode": "plato:work:republic:sec:book5-7",
-      "toNode": "farabi:work:virtuous-city",
+      "toNode": "farabi:work:virtuous-city:sec:virtuous-ignorant-cities",
       "type": "承接",
-      "note": "法拉比将柏拉图《理想国》的哲学王构想与伊斯兰启示先知传统创造性结合，把德性之城的首领刻画为同时具备理性哲学直观与宗教象征表达能力的先知—立法者。",
+      "note": "法拉比在《美德之城居民的观点》第 15–17 章创造性转化柏拉图《理想国》的哲学王与城邦分工构想，将最高统治者刻画为同时借获得理智直契证明真理、又借完满想象力以宗教象征教化民众的先知—立法者，并仿效柏拉图退化政体论建立六类无知城邦谱系。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/al-farabi/",
       "reference": {
-        "label": "法拉比《德性之城居民意见原理》第 15 章",
-        "kind": "primary"
+        "label": "法拉比《美德之城居民的观点》第 15–17 章（Walzer 1985:228–285）对照柏拉图《理想国》卷五–七",
+        "kind": "primary",
+        "work": "美德之城居民的观点"
       },
       "additionalReference": null
     },
@@ -31763,14 +39605,15 @@ window.philosophyAtlasData = {
       "fromPerson": "aristotle",
       "toPerson": "farabi",
       "fromNode": "aristotle:work:de-anima:sec:book3-nous",
-      "toNode": "farabi:work:enumeration",
+      "toNode": "farabi:work:letter-on-intellect:sec:four-intellects-active",
       "type": "承接",
-      "note": "法拉比因系统注疏亚里士多德逻辑与科学分类而被伊斯兰传统尊为亚里士多德之后的“第二导师”，其主动理智与流溢框架直接开启了阿维森纳的形而上学。",
+      "note": "法拉比因系统阐发亚里士多德逻辑、科学分类与灵魂学而被伊斯兰世界尊为“第二导师”；其在《理智论》中对《论灵魂》卷三理智论作出经典四阶划分（潜能、现实、获得与超越的主动理智），直接奠定阿拉伯亚里士多德主义的认识论框架。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/al-farabi/",
       "reference": {
-        "label": "法拉比《科学列举》与《论理智》",
-        "kind": "primary"
+        "label": "法拉比《理智论》§§13–36（Bouyges 1938）与《科学分类论》第 2、4 章对照亚里士多德《论灵魂》III.4–5",
+        "kind": "primary",
+        "work": "理智论"
       },
       "additionalReference": null
     },
@@ -31778,15 +39621,16 @@ window.philosophyAtlasData = {
       "id": "farabi-avicenna",
       "fromPerson": "farabi",
       "toPerson": "avicenna",
-      "fromNode": "farabi:work:virtuous-city",
-      "toNode": "avicenna:work:healing",
+      "fromNode": "farabi:work:enumeration:sec:math-physics-metaphysics",
+      "toNode": "avicenna:work:healing:sec:ilahiyyat-essence-necessary",
       "type": "承接",
-      "note": "阿维森纳在自传中坦言曾四十遍读不懂亚里士多德《形而上学》，直到在集市偶得法拉比的《形而上学宗旨》方豁然开朗，并在此基础上创立本质/存在区分与必然存在者论证。",
+      "note": "伊本·西那在自传中坦言曾四十遍读不懂亚里士多德《形而上学》，直到购得法拉比《亚里士多德〈形而上学〉的宗旨》（与《科学分类论》第 4 章一脉相承）明白形而上学以“存在之为存在”为主题、以第一因为目标方才豁然开朗，并在此基础上创立本质/存在区分与必然存在者学说。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/ibn-sina/",
       "reference": {
-        "label": "阿维森纳自传与《治疗书·形而上学》卷一",
-        "kind": "primary"
+        "label": "伊本·西那自传与《治疗论·形而上学》I.1–2, I.5–6 对照法拉比《科学分类论》第 4 章及《〈形而上学〉宗旨》",
+        "kind": "primary",
+        "work": "治疗论"
       },
       "additionalReference": null
     },
@@ -31795,14 +39639,15 @@ window.philosophyAtlasData = {
       "fromPerson": "aristotle",
       "toPerson": "avicenna",
       "fromNode": "aristotle:work:metaphysics:sec:gamma",
-      "toNode": "avicenna:work:healing",
+      "toNode": "avicenna:work:healing:sec:ilahiyyat-essence-necessary",
       "type": "承接",
-      "note": "阿维森纳以“存在之为存在”重构亚里士多德形而上学，通过可能存在与必然存在的模态分析，把第一推动者推进为赋予万物存在的“必然存在者”。",
+      "note": "伊本·西那在《治疗论·形而上学》卷一以亚里士多德《形而上学》Γ 卷的“存在之为存在”确立第一哲学对象，进而借“本质与存在之分”及“自身必然／自身可能”模态分析，将亚里士多德的物理第一推动者升格为赋予万物存在的形而上学“自身必然存在者”。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/ibn-sina/",
       "reference": {
-        "label": "阿维森纳《治疗书·形而上学》1.5–1.6",
-        "kind": "primary"
+        "label": "伊本·西那《治疗论·形而上学》I.1–2, I.5–6（Marmura 2005:1–34）对照亚里士多德《形而上学》Γ 卷",
+        "kind": "primary",
+        "work": "治疗论"
       },
       "additionalReference": null
     },
@@ -31810,14 +39655,14 @@ window.philosophyAtlasData = {
       "id": "augustine-anselm",
       "fromPerson": "augustine",
       "toPerson": "anselm",
-      "fromNode": "augustine:work:on-trinity",
-      "toNode": "anselm:work:proslogion",
+      "fromNode": "augustine:work:on-trinity:sec:book9-10",
+      "toNode": "anselm:work:proslogion:sec:ch1-2-unum-argumentum",
       "type": "承接",
-      "note": "安瑟尔谟公开以奥古斯丁为思想模范，继承其“信仰寻求理解”与向内心寻真理的进路，在此基础上凝练出著名的“本体论证明”。",
+      "note": "安瑟伦在《独白》序言公开声明一切推论皆以奥古斯丁《论三位一体》为模范，既在《独白》借奥古斯丁心灵“记忆—理智—爱”三一镜像类比神圣内在言说，又在《宣讲》第 1–2 章高举“我信，故我理解”凝练出著名的本体论证明。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/anselm/",
       "reference": {
-        "label": "安瑟尔谟《独白》序言、《宣讲》第 1–2 章",
+        "label": "安瑟伦《独白》序言及第 48–67 章、《宣讲》第 1–2 章 对照 奥古斯丁《论三位一体》卷九至十",
         "kind": "primary"
       },
       "additionalReference": null
@@ -31826,15 +39671,16 @@ window.philosophyAtlasData = {
       "id": "avicenna-ghazali",
       "fromPerson": "avicenna",
       "toPerson": "ghazali",
-      "fromNode": "avicenna:work:healing",
-      "toNode": "ghazali:work:incoherence",
+      "fromNode": "avicenna:work:healing:sec:ilahiyyat-first-cause-emanation",
+      "toNode": "ghazali:work:incoherence:sec:discussion-17-causality",
       "type": "回应",
-      "note": "安萨里在《哲学家的自相矛盾》中精准瞄准阿维森纳与法拉比，就世界永恒、上帝不知个别事物与自然必然因果三点发难，以偶因论捍卫上帝主权并预演了近代因果怀疑论。",
+      "note": "安萨里先以《哲学家的意图》精准复述伊本·西那体系，继而在《哲学家的矛盾》中锁定其《治疗论·形而上学》的永恒必然流溢、上帝仅以普遍方式知晓个别与自然必然因果论逐项拆解，于第 17 题以“火与棉花”论证捍卫神圣主权与奇迹可能，预演近代因果怀疑论。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/al-ghazali/",
       "reference": {
-        "label": "安萨里《哲学家的自相矛盾》第 17 论题",
-        "kind": "primary"
+        "label": "安萨里《哲学家的矛盾》第 1、13、17、20 题（Marmura 2000）驳伊本·西那《治疗论·形而上学》VIII–IX",
+        "kind": "primary",
+        "work": "哲学家的矛盾"
       },
       "additionalReference": null
     },
@@ -31842,14 +39688,14 @@ window.philosophyAtlasData = {
       "id": "boethius-abelard",
       "fromPerson": "boethius",
       "toPerson": "abelard",
-      "fromNode": "boethius:work:isagoge-commentary",
-      "toNode": "abelard:work:logica",
+      "fromNode": "boethius:work:isagoge-commentary:sec:three-questions-universals",
+      "toNode": "abelard:work:logica:sec:vox-sermo-status",
       "type": "承接",
-      "note": "阿伯拉尔以波爱修斯注疏提出的“波菲利共相三问”为起点，逐一驳斥实在论，提出共相既非实在之物也非空洞语音、而是具有普遍指称意义的“语词”（sermo）的概念论/唯名论进路。",
+      "note": "阿伯拉尔在《初学逻辑学·波菲利评注》中以波爱修《第二评注》卷一 §§10–11 展开的“波菲利共相三问”与反实在论归谬为直接起点，先清算香浦的威廉两版实在论，进而提出共相是凭借个体客观“状态”（status）执行普遍述谓的语词（vox/sermo）。",
       "main": true,
-      "source": "https://plato.stanford.edu/entries/abelard/",
+      "source": "https://plato.stanford.edu/entries/universals-medieval/",
       "reference": {
-        "label": "阿伯拉尔《逻辑学导论》（Logica Ingredientibus）",
+        "label": "阿伯拉尔《初学逻辑学·波菲利评注》（Geyer 1919:10–32）对照 波爱修《波菲利〈导论〉第二评注》I.10–11",
         "kind": "primary"
       },
       "additionalReference": null
@@ -31858,15 +39704,16 @@ window.philosophyAtlasData = {
       "id": "ghazali-averroes",
       "fromPerson": "ghazali",
       "toPerson": "averroes",
-      "fromNode": "ghazali:work:incoherence",
-      "toNode": "averroes:work:incoherence-incoherence",
+      "fromNode": "ghazali:work:incoherence:sec:discussion-17-causality",
+      "toNode": "averroes:work:incoherence-incoherence:sec:disc17-causality",
       "type": "回应",
-      "note": "阿威罗伊撰写《矛盾的矛盾》逐段反驳安萨里，捍卫自然事物的稳定本性与因果必然性，断言否定自然因果最终将摧毁一切科学知识和对造物主的理性认识。",
+      "note": "阿威罗伊撰写《矛盾的矛盾》逐段反驳安萨里《哲学家的矛盾》，尤其在第 17 论题针锋驳斥其“火烧棉花”偶因论，力证否认自然事物的稳定本性与因果必然性将彻底摧毁事物定义、人类科学知识乃至借自然秩序认识造物主的根基。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/ibn-rushd/",
       "reference": {
-        "label": "阿威罗伊《矛盾的矛盾》第 17 论题",
-        "kind": "primary"
+        "label": "阿威罗伊《矛盾的矛盾》第 17 论题（Bouyges: 517–542；Van den Bergh Vol. 1: 316–333）",
+        "kind": "primary",
+        "work": "矛盾的矛盾"
       },
       "additionalReference": null
     },
@@ -31875,14 +39722,15 @@ window.philosophyAtlasData = {
       "fromPerson": "aristotle",
       "toPerson": "averroes",
       "fromNode": "aristotle:work:de-anima:sec:book3-nous",
-      "toNode": "averroes:work:de-anima-commentary",
+      "toNode": "averroes:work:de-anima-commentary:sec:book3-comm5-material-intellect",
       "type": "承接",
-      "note": "阿威罗伊为亚里士多德全集撰写大中小三类注疏，被拉丁经院界尊为“注疏家”；其“全人类共享唯一理智”的解释在 13 世纪巴黎大学掀起轩然大波。",
+      "note": "阿威罗伊为亚里士多德全集撰写简、中、大三类注疏，被拉丁中世纪尊为“大注疏家”；他在《〈论灵魂〉大注疏》卷三第 5 注把亚氏“理智不受混合、纯属潜能”贯彻到底，推出全人类共享唯一分离质料理智的震撼学说。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/ibn-rushd/",
       "reference": {
-        "label": "阿威罗伊《论灵魂大注疏》卷三第 5 注",
-        "kind": "primary"
+        "label": "阿威罗伊《〈论灵魂〉大注疏》卷三第 5 注（注亚氏 De Anima III.4, 429a21–24；Crawford: 387–413）",
+        "kind": "primary",
+        "work": "〈论灵魂〉大注疏"
       },
       "additionalReference": null
     },
@@ -31891,14 +39739,15 @@ window.philosophyAtlasData = {
       "fromPerson": "aristotle",
       "toPerson": "maimonides",
       "fromNode": "aristotle:work:metaphysics:sec:lambda",
-      "toNode": "maimonides:work:guide",
+      "toNode": "maimonides:work:guide:sec:part2-creation",
       "type": "承接",
-      "note": "迈蒙尼德高度敬重亚里士多德对月下世界的哲学论证，但在《迷途指津》中指出其“世界永恒论”并未得到严格证明，从而为犹太教创世启示保留理性空间。",
+      "note": "迈蒙尼德高度敬重亚里士多德对月下世界的哲学论证，但在《迷途指津》卷二第 13–25 章指出亚氏“世界永恒论”并未达成严格演绎证明，从而在理性边界之内为《托拉》自由意志创世与奇迹保留了合法空间。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/maimonides/",
       "reference": {
-        "label": "迈蒙尼德《迷途指津》卷二第 13–25 章",
-        "kind": "primary"
+        "label": "迈蒙尼德《迷途指津》卷二第 13–25 章（Pines: 281–330）",
+        "kind": "primary",
+        "work": "迷途指津"
       },
       "additionalReference": null
     },
@@ -31906,15 +39755,16 @@ window.philosophyAtlasData = {
       "id": "avicenna-maimonides",
       "fromPerson": "avicenna",
       "toPerson": "maimonides",
-      "fromNode": "avicenna:work:healing",
-      "toNode": "maimonides:work:guide",
+      "fromNode": "avicenna:work:healing:sec:ilahiyyat-essence-necessary",
+      "toNode": "maimonides:work:guide:sec:part1-negative-theology",
       "type": "承接",
-      "note": "迈蒙尼德采用阿维森纳必然存在者与可能存在者的模态区分论证上帝唯一与非物质性，并将其推向彻底的否定神学。",
+      "note": "迈蒙尼德承接阿维森纳“必然存在者/可能存在者”的模态区分及本质即存在的神圣单纯性论证，在《迷途指津》卷一第 51–60 章与卷二第 1 章将其进一步推向彻底的否定神学与纯同名异义论。",
       "main": false,
-      "source": "https://plato.stanford.edu/entries/maimonides/",
+      "source": "https://plato.stanford.edu/entries/maimonides-islamic/",
       "reference": {
-        "label": "迈蒙尼德《迷途指津》卷一第 51–60 章、卷二第 1 章",
-        "kind": "primary"
+        "label": "迈蒙尼德《迷途指津》卷一第 51–60 章、卷二第 1 章（第三证明）",
+        "kind": "primary",
+        "work": "迷途指津"
       },
       "additionalReference": null
     },
@@ -31922,14 +39772,14 @@ window.philosophyAtlasData = {
       "id": "anselm-aquinas",
       "fromPerson": "anselm",
       "toPerson": "aquinas",
-      "fromNode": "anselm:work:proslogion",
+      "fromNode": "anselm:work:proslogion:sec:ch1-2-unum-argumentum",
       "toNode": "aquinas:work:summa:sec:five-ways",
       "type": "回应",
-      "note": "阿奎那在《神学大全》I, q.2, a.1 与《反异教大全》1.10–11 中正面审视安瑟伦《宣讲》本体论证明，区分“就其自身自明”（quoad se）与“对我们自明”（quoad nos），驳斥由“最伟大概念”直接推出心外实存，转而确立五路后验推证。",
+      "note": "阿奎那在《神学大全》I, q.2, a.1 与《反异教大全》1.10–11 中正面审视安瑟伦《宣讲》第 2 章本体论证明，区分“就其自身自明”（quoad se）与“对我们自明”（quoad nos），驳斥由“不可设想更伟大者”的概念直接推出心外实存，转而确立五路后验推证。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/aquinas/",
       "reference": {
-        "label": "阿奎那《神学大全》I, q.2, a.1 ad 2、《反异教大全》1.10–11",
+        "label": "阿奎那《神学大全》I, q.2, a.1 ad 2、《反异教大全》1.10–11 对照 安瑟伦《宣讲》第 2 章",
         "kind": "primary"
       },
       "additionalReference": null
@@ -31970,15 +39820,16 @@ window.philosophyAtlasData = {
       "id": "avicenna-aquinas",
       "fromPerson": "avicenna",
       "toPerson": "aquinas",
-      "fromNode": "avicenna:work:healing",
+      "fromNode": "avicenna:work:healing:sec:ilahiyyat-essence-necessary",
       "toNode": "aquinas:work:on-being:sec:ch4-esse-essence",
       "type": "承接",
-      "note": "阿奎那早期名作《论存在者与本质》大量直接引述阿维森纳，借其本质与存在之区分阐明受造物存在得自分有、唯独上帝的本质即其纯粹“存在活动”（esse）。",
+      "note": "阿奎那早期名作《论存在者与本质》频频点名引述阿维森纳《治疗论·形而上学》I.5–6 与 V.1，直接借其本质与存在区分及“马性只是马性”的共同本质分析，阐明受造物存在得自分有、唯独上帝的本质即其纯粹“存在活动”（esse）。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/aquinas/",
       "reference": {
-        "label": "阿奎那《论存在者与本质》第 4 章",
-        "kind": "primary"
+        "label": "阿奎那《论存在者与本质》第 3–4 章引述伊本·西那《治疗论·形而上学》I.5–6, V.1",
+        "kind": "primary",
+        "work": "论存在者与本质"
       },
       "additionalReference": null
     },
@@ -31986,15 +39837,16 @@ window.philosophyAtlasData = {
       "id": "averroes-aquinas",
       "fromPerson": "averroes",
       "toPerson": "aquinas",
-      "fromNode": "averroes:work:de-anima-commentary",
+      "fromNode": "averroes:work:de-anima-commentary:sec:book3-comm5-material-intellect",
       "toNode": "aquinas:work:unity-of-intellect",
       "type": "回应",
-      "note": "针对巴黎拉丁阿威罗伊派，阿奎那撰写《反阿威罗伊派论理智统一性》，坚持“正是这个具体的人在思考”，论证个体灵魂自带理智能力与个人不朽。",
+      "note": "针对巴黎艺学院拉丁阿威罗伊派对《〈论灵魂〉大注疏》卷三第 5 注单智论的发挥，阿奎那专撰《论理智的统一性（反阿威罗伊派）》，以“正是这个具体的人在思考”（hic homo singularis intelligit）反驳双主体说，捍卫个体理智灵魂与个人不朽。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/aquinas/",
       "reference": {
-        "label": "阿奎那《论理智的统一性》第 3–4 章",
-        "kind": "primary"
+        "label": "阿奎那《论理智的统一性》第 3–4 章回应阿威罗伊《〈论灵魂〉大注疏》卷三第 5 注",
+        "kind": "primary",
+        "work": "论理智的统一性（反阿威罗伊派）"
       },
       "additionalReference": null
     },
@@ -32002,15 +39854,16 @@ window.philosophyAtlasData = {
       "id": "maimonides-aquinas",
       "fromPerson": "maimonides",
       "toPerson": "aquinas",
-      "fromNode": "maimonides:work:guide",
+      "fromNode": "maimonides:work:guide:sec:part1-negative-theology",
       "toNode": "aquinas:work:summa:sec:sacra-doctrina-analogy",
       "type": "回应",
-      "note": "阿奎那在《神学大全》讨论上帝属性与创世时屡次引述“拉比摩西”（迈蒙尼德），同意世界非永恒不能单靠哲学证明，但以“类比言说”修正其彻底的否定神学。",
+      "note": "阿奎那在《神学大全》讨论上帝名称、属性与创世永恒性时多次点名引述“拉比摩西”（迈蒙尼德）：他在世界创生不可演绎证明问题上深表赞同（I, q.46, a.2），但在神性谓词问题上以“类比言说”明确修正其彻底的否定神学与纯同名异义说（I, q.13, a.2 & a.5）。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/aquinas/",
       "reference": {
-        "label": "阿奎那《神学大全》I, q.13, a.2 & a.5；I, q.46, a.2",
-        "kind": "primary"
+        "label": "阿奎那《神学大全》I, q.13, a.2 & a.5；I, q.46, a.2 回应迈蒙尼德《迷途指津》I.56–60、II.13–25",
+        "kind": "primary",
+        "work": "神学大全"
       },
       "additionalReference": null
     },
@@ -32019,14 +39872,15 @@ window.philosophyAtlasData = {
       "fromPerson": "aquinas",
       "toPerson": "scotus",
       "fromNode": "aquinas:work:summa:sec:sacra-doctrina-analogy",
-      "toNode": "scotus:work:ordinatio",
+      "toNode": "scotus:work:ordinatio:sec:univocity-being",
       "type": "回应",
-      "note": "邓斯·司各脱系统挑战阿奎那的“存在类比”与理智优先立场，主张“存在”对上帝与受造物具有单义性，并以“此性”（haecceitas）与意志自由取代质料个体化原则。",
+      "note": "邓斯·司各脱在《牛津评注》卷一第 3 区分与卷二第 3 区分系统挑战阿奎那（及根特的亨利）的“存在类比说”“定量质料个体化”与理智优先立场，以“存在单义性”“此性”（haecceitas）与意志自由优先重塑晚期经院形而上学。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/duns-scotus/",
       "reference": {
-        "label": "司各脱《牛津讲义》（Ordinatio）I, d.3, p.1, q.1–3",
-        "kind": "primary"
+        "label": "司各脱《牛津评注》（Ordinatio）I, d.3, p.1, qq.1–3 & II, d.3, p.1, q.4 对照阿奎那《神学大全》I, q.13",
+        "kind": "primary",
+        "work": "牛津评注（Ordinatio）"
       },
       "additionalReference": null
     },
@@ -32034,15 +39888,16 @@ window.philosophyAtlasData = {
       "id": "scotus-ockham",
       "fromPerson": "scotus",
       "toPerson": "ockham",
-      "fromNode": "scotus:work:ordinatio",
-      "toNode": "ockham:work:summa-logicae",
+      "fromNode": "scotus:work:ordinatio:sec:haecceitas-individuation",
+      "toNode": "ockham:work:summa-logicae:sec:universals-nominalism",
       "type": "回应",
-      "note": "奥卡姆承接司各脱关于直观认知与上帝绝对权能的思路，却用著名的“奥卡姆剃刀”彻底削去司各脱的共同本性与形式区分，确立了纯粹个体存在的唯名论。",
+      "note": "奥卡姆承接司各脱关于直观认识与神圣自由大能的问题意识，却在《逻辑大全》第 1 部第 16 章正面点名挥动剃刀，以矛盾律彻底削去司各脱的“共同本性”“形式区分”与“此性”，确立心外唯有个别实体与个别性质的彻底唯名论。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/ockham/",
       "reference": {
-        "label": "奥卡姆《逻辑大全》I, cc.14–16",
-        "kind": "primary"
+        "label": "奥卡姆《逻辑大全》I, cc. 15–16（OPh I:50–57）专驳司各脱《牛津评注》II, d.3, p.1, qq.1–6",
+        "kind": "primary",
+        "work": "逻辑大全"
       },
       "additionalReference": null
     },
@@ -32101,14 +39956,14 @@ window.philosophyAtlasData = {
       "id": "cicero-machiavelli",
       "fromPerson": "cicero",
       "toPerson": "machiavelli",
-      "fromNode": "cicero:work:de-officiis",
+      "fromNode": "cicero:work:de-officiis:sec:book1-honestum-virtues",
       "toNode": "machiavelli:work:the-prince:sec:effectual-truth",
       "type": "回应",
-      "note": "马基雅维利在《君主论》第 15–18 章尖锐颠覆西塞罗《论义务》1.41 关于“狮子的暴力与狐狸的诡计皆最不配为人”的古典格言，宣称新君主为保全国家必须兼效狮狐，学会在必要时“不为善”。",
+      "note": "马基雅维利在《君主论》第 15–18 章逐条颠覆西塞罗《论义务》1.41“狮子的暴力与狐狸的诡计皆最不配为人”及 2.23–29“受人爱戴胜于令人畏惧”的古典格言，宣称新君主为保全国家必须兼效狮狐，学会在必要时“不为善”。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/machiavelli/",
       "reference": {
-        "label": "马基雅维利《君主论》第 15–18 章对照西塞罗《论义务》1.41",
+        "label": "马基雅维利《君主论》第 15–18 章对照西塞罗《论义务》1.41、2.23–29",
         "kind": "primary",
         "work": "君主论"
       },
@@ -32185,15 +40040,16 @@ window.philosophyAtlasData = {
       "id": "cicero-grotius",
       "fromPerson": "cicero",
       "toPerson": "grotius",
-      "fromNode": "cicero:work:de-legibus",
-      "toNode": "grotius:work:war-and-peace",
+      "fromNode": "cicero:work:de-legibus:sec:book1-natural-law",
+      "toNode": "grotius:work:war-and-peace:sec:prolegomena-etiamsi",
       "type": "承接",
-      "note": "格劳秀斯在《战争与和平法》中大量引述西塞罗与斯多亚自然法传统，把人的自然社会性（appetitus societatis）发展为脱离教派冲突的世俗国际法基础。",
+      "note": "格劳秀斯在《战争与和平法》导论及正义战争论中大量征引西塞罗《论法律》卷一、《论共和国》3.33 与《论义务》的自然法及人类社会倾向（appetitus societatis）学说，将其发展为超越教派冲突的近代国际法基石。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/grotius/",
       "reference": {
-        "label": "格劳秀斯《战争与和平法》导论 §§6–11",
-        "kind": "primary"
+        "label": "格劳秀斯《战争与和平法》导论 §§6–11、I.1–2 引述西塞罗《论法律》1.18–45 与《论义务》",
+        "kind": "primary",
+        "work": "战争与和平法"
       },
       "additionalReference": null
     },
@@ -32201,15 +40057,16 @@ window.philosophyAtlasData = {
       "id": "grotius-hobbes",
       "fromPerson": "grotius",
       "toPerson": "hobbes",
-      "fromNode": "grotius:work:war-and-peace",
+      "fromNode": "grotius:work:war-and-peace:sec:prolegomena-etiamsi",
       "toNode": "hobbes:work:de-cive:sec:libertas",
       "type": "回应",
-      "note": "霍布斯在《论公民》第一部与《利维坦》中吸收格劳秀斯把自然权利界定为自我保存权限的思路，但彻底否定了人天生倾向友爱合群的预设，改以恐惧与理性博弈推导出绝对主权。",
+      "note": "霍布斯在《论公民》第一部与《利维坦》中吸收格劳秀斯直面怀疑论、将自然权利奠基于自我保存权限的思路，但彻底否定了《战争与和平法》导言关于人天生倾向和平合群（appetitus societatis）的预设，改以自然恐惧与理性博弈推导出绝对主权。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/hobbes-moral/",
       "reference": {
-        "label": "霍布斯《论公民》第 1 章 §2、《利维坦》第 13–14 章",
-        "kind": "primary"
+        "label": "霍布斯《论公民》第 1 章 §2、《利维坦》第 13–14 章对照格劳秀斯《战争与和平法》导言 §§6–11",
+        "kind": "primary",
+        "work": "论公民"
       },
       "additionalReference": null
     },
@@ -32249,15 +40106,16 @@ window.philosophyAtlasData = {
       "id": "grotius-locke",
       "fromPerson": "grotius",
       "toPerson": "locke",
-      "fromNode": "grotius:work:war-and-peace",
+      "fromNode": "grotius:work:war-and-peace:sec:book2-property-punishment",
       "toNode": "locke:work:two-treatises:sec:ch2-4-state-of-nature",
       "type": "承接",
-      "note": "洛克在《政府论》下篇第 2–5 章关于自然法约束、自我防卫、私人财产权起源与自然惩罚权的论证中，直接承接并修正了格劳秀斯与普芬道夫的自然法传统。",
+      "note": "洛克在《政府论》下篇第 2–5 章关于自然状态人人享有执行自然法的自然惩罚权（§§7–13）与由原初共有演化出私有财产权的论证中，直接承接格劳秀斯《战争与和平法》卷二第 2、20 章的问题框架，并以“劳动混入”取代了格劳秀斯依赖人类普遍同意的财产起源说。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/locke-political/",
       "reference": {
-        "label": "洛克《政府论》下篇 §§4–14, §§25–51",
-        "kind": "primary"
+        "label": "洛克《政府论》下篇 §§4–14, §§25–51 对照格劳秀斯《战争与和平法》II.2 & II.20",
+        "kind": "primary",
+        "work": "政府论"
       },
       "additionalReference": null
     },
@@ -32298,14 +40156,15 @@ window.philosophyAtlasData = {
       "fromPerson": "descartes",
       "toPerson": "elisabeth",
       "fromNode": "descartes:work:meditations:sec:med6",
-      "toNode": "elisabeth:work:correspondence",
+      "toNode": "elisabeth:work:correspondence:sec:1643-mind-body",
       "type": "交往",
-      "note": "波希米亚的伊丽莎白公主在 1643 年致笛卡尔的书信中一针见血地追问：无广延的纯粹心灵究竟如何推动有广延的肉体？这场哲学通信直接促使笛卡尔撰写《灵魂的激情》。",
+      "note": "波希米亚的伊丽莎白公主在 1643 年 5 月与 6 月致笛卡尔的书信中直击《第六沉思》实体二元论命门，追问无广延的非物质心灵如何依机械接触规律推动广延身体，并驳回经院“重力”类比，迫使笛卡尔诉诸心身结合的“第三种原始概念”。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
       "reference": {
-        "label": "伊丽莎白致笛卡尔信（1643 年 5 月 16 日、6 月 20 日）",
-        "kind": "primary"
+        "label": "伊丽莎白致笛卡尔信（1643 年 5 月 6/16 日、6 月 10/20 日，AT III:660–662, 684–685；Shapiro 61–62, 68）",
+        "kind": "primary",
+        "work": "与笛卡尔的哲学通信"
       },
       "additionalReference": null
     },
@@ -32409,15 +40268,16 @@ window.philosophyAtlasData = {
       "id": "maimonides-spinoza",
       "fromPerson": "maimonides",
       "toPerson": "spinoza",
-      "fromNode": "maimonides:work:guide",
+      "fromNode": "maimonides:work:guide:sec:part1-negative-theology",
       "toNode": "spinoza:work:ttp:sec:scripture-faith",
       "type": "回应",
-      "note": "斯宾诺莎在《神学政治论》第 7 章点名批判迈蒙尼德把圣经寓意化以强行附会哲学真理的释经法，主张像研究自然一样以历史语文学方法独立解读圣经。",
+      "note": "斯宾诺莎在《神学政治论》第 7 章点名批驳迈蒙尼德在《迷途指津》卷一及 II.25 把圣经寓意化以强行附会哲学真理的释经路线，斥其等于把哲学家当成新教皇，主张代之以独立的历史语文学释经法；第 1–2 章亦正面拆解其“先知兼具哲学理智完善”学说。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/spinoza/",
       "reference": {
-        "label": "斯宾诺莎《神学政治论》第 7 章",
-        "kind": "primary"
+        "label": "斯宾诺莎《神学政治论》第 7 章（并见第 1–2 章）评迈蒙尼德《迷途指津》I.1–49、II.25、II.32–36",
+        "kind": "primary",
+        "work": "神学政治论"
       },
       "additionalReference": null
     },
@@ -32474,14 +40334,15 @@ window.philosophyAtlasData = {
       "fromPerson": "descartes",
       "toPerson": "vico",
       "fromNode": "descartes:work:discourse:sec:part1-2",
-      "toNode": "vico:work:new-science",
+      "toNode": "vico:work:new-science:sec:book1-principles",
       "type": "回应",
-      "note": "维科猛烈批判笛卡尔用几何清晰性贬低历史、修辞与人文想象，提出“真理即创造”（verum-factum）：自然是上帝所造，唯有语言、神话与制度组成的人类历史才能被人类真正理解。",
+      "note": "维柯先后在《论最古老的意大利人的智慧》第 1 章与《新科学》卷一猛烈批判笛卡尔用清晰几何方法贬低历史、修辞与人文想象，指出“我思”仅是心理意识而非科学原因之知，进而确立“真理即创造”（verum-factum）：自然由上帝所造，唯有语言、神话与制度构成的民政历史才能被人类从内部彻底理解。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/vico/",
       "reference": {
-        "label": "维科《新科学》§331",
-        "kind": "primary"
+        "label": "维柯《新科学》§331（1744）与《论最古老的意大利人的智慧》第 1 章（1710）",
+        "kind": "primary",
+        "work": "新科学"
       },
       "additionalReference": null
     },
@@ -32554,14 +40415,15 @@ window.philosophyAtlasData = {
       "fromPerson": "locke",
       "toPerson": "montesquieu",
       "fromNode": "locke:work:two-treatises:sec:ch7-14-consent-trust",
-      "toNode": "montesquieu:work:spirit-of-laws",
+      "toNode": "montesquieu:work:spirit-of-laws:sec:book11-12-liberty",
       "type": "承接",
-      "note": "孟德斯鸠在旅居英国期间考察宪制并吸收洛克《政府论》下篇第 11–12 章立法/执行分立原则，在《论法的精神》卷十一进一步确立立法、行政与独立司法三权分立制衡的经典模式。",
+      "note": "孟德斯鸠在旅居英国期间深入考察议会宪制，吸收并改造洛克《政府论》下篇第 11–12 章的立法与执行分立原则，在《论法的精神》卷十一第 6 章首次将独立司法权单列出来，确立立法、行政与司法三权分立相互制衡的经典宪政架构。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/montesquieu/",
       "reference": {
         "label": "孟德斯鸠《论法的精神》卷十一第 6 章对照洛克《政府论》下篇 §§134–148",
-        "kind": "primary"
+        "kind": "primary",
+        "work": "论法的精神"
       },
       "additionalReference": null
     },
@@ -32569,15 +40431,16 @@ window.philosophyAtlasData = {
       "id": "locke-voltaire",
       "fromPerson": "locke",
       "toPerson": "voltaire",
-      "fromNode": "locke:work:toleration:sec:church-state",
-      "toNode": "voltaire:work:letters-english",
+      "fromNode": "locke:work:essay:sec:book3-4-language-knowledge",
+      "toNode": "voltaire:work:letters-english:sec:letters12-17-locke-newton",
       "type": "承接",
-      "note": "伏尔泰流亡英国后写下《哲学通信》，热情把洛克的经验论（甚至大赞“思维物质”揣测）、政教分离与宗教宽容引入法国启蒙语境，用以冲击旧制度与教会独断权威。",
+      "note": "伏尔泰流亡英国后写下《哲学通信》第 13 封信，热情盛赞洛克《人类理智论》以解剖学家般的经验谦逊取代形而上学的“灵魂罗曼史”，并着力放大洛克第四卷关于上帝或许能赋予物质思维能力（“思维物质”）的揣测，用以撼动法国经院实体教条。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/voltaire/",
       "reference": {
-        "label": "伏尔泰《哲学通信》第 13 封信（论洛克）",
-        "kind": "primary"
+        "label": "伏尔泰《哲学通信》第 13 封信（1734）引述洛克《人类理智论》IV.3.6",
+        "kind": "primary",
+        "work": "哲学通信"
       },
       "additionalReference": null
     },
@@ -32586,14 +40449,15 @@ window.philosophyAtlasData = {
       "fromPerson": "pascal",
       "toPerson": "voltaire",
       "fromNode": "pascal:work:pensees:sec:disproportion-reed",
-      "toNode": "voltaire:work:letters-english",
+      "toNode": "voltaire:work:letters-english:sec:letter25-pascal",
       "type": "回应",
-      "note": "伏尔泰在《哲学通信》末篇《第 25 封信：评帕斯卡〈思想录〉》中公开应战帕斯卡原罪人类学与赌注论证，宣称“我敢站在人类一边反对这位崇高的厌世者”，开启法国启蒙对詹森派悲观宗教观的系统反攻。",
+      "note": "伏尔泰在《哲学通信》法文版压轴增补的《第 25 封信：评帕斯卡〈思想录〉》中公开迎战帕斯卡原罪人类学、“消遣”批判与赌注论证，宣称“我敢站在人类一边反对这位崇高的厌世者”，开启法国启蒙对詹森派悲观宗教观的系统反攻。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/voltaire/",
       "reference": {
-        "label": "伏尔泰《哲学通信》第 25 封信（1734）",
-        "kind": "primary"
+        "label": "伏尔泰《哲学通信》第 25 封信（1734，评帕斯卡《思想录》57 条批注）",
+        "kind": "primary",
+        "work": "哲学通信"
       },
       "additionalReference": null
     },
@@ -32602,14 +40466,15 @@ window.philosophyAtlasData = {
       "fromPerson": "leibniz",
       "toPerson": "voltaire",
       "fromNode": "leibniz:work:theodicy:sec:part2-3-best-world",
-      "toNode": "voltaire:work:candide",
+      "toNode": "voltaire:work:candide:sec:ch1-6-lisbon-optimism",
       "type": "回应",
-      "note": "1755 年里斯本大地震后，伏尔泰以辛辣讽刺小说《老实人》塑造整天念叨“这是一切可能世界中最美好的世界”的邦葛罗斯博士，猛烈嘲讽莱布尼茨《神义论》乐观全局最优化框架。",
+      "note": "1755 年里斯本大地震后，伏尔泰以辛辣哲理小说《老实人》塑造执迷不悟、整天念叨“这是一切可能世界中最美好的世界”的邦葛罗斯博士，借地震、海难与宗教火刑猛烈嘲讽莱布尼茨《神义论》及其沃尔夫派庸俗化的乐观最优化体系。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/voltaire/",
       "reference": {
-        "label": "伏尔泰《老实人》第 1、5、6 章对照莱布尼茨《神义论》§§167–204",
-        "kind": "primary"
+        "label": "伏尔泰《老实人》第 1、5、6 章（1759）对照莱布尼茨《神义论》§§167–204",
+        "kind": "primary",
+        "work": "老实人"
       },
       "additionalReference": null
     },
@@ -32713,15 +40578,16 @@ window.philosophyAtlasData = {
       "id": "montesquieu-rousseau",
       "fromPerson": "montesquieu",
       "toPerson": "rousseau",
-      "fromNode": "montesquieu:work:spirit-of-laws",
+      "fromNode": "montesquieu:work:spirit-of-laws:sec:books14-19-climate-spirit",
       "toNode": "rousseau:work:social-contract:sec:book3-government",
       "type": "承接",
-      "note": "卢梭在《社会契约论》卷三高度吸收孟德斯鸠关于气候、国土规模与政体形式相适应的政治社会学，同时坚持主权在民不可分割，只区分主权者与执行政府。",
+      "note": "卢梭在《社会契约论》卷三（尤 3.8）高度吸收孟德斯鸠《论法的精神》关于气候、国土规模、民风与政体形式相适配的比较政治社会学，同时坚持人民主权不可分割，仅区分主权者与执行政府。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/rousseau/",
       "reference": {
-        "label": "卢梭《社会契约论》3.1–3.8",
-        "kind": "primary"
+        "label": "卢梭《社会契约论》3.1–3.8 援引孟德斯鸠《论法的精神》气候与政体适配论",
+        "kind": "primary",
+        "work": "社会契约论"
       },
       "additionalReference": null
     },
@@ -32826,13 +40692,13 @@ window.philosophyAtlasData = {
       "fromPerson": "rousseau",
       "toPerson": "wollstonecraft",
       "fromNode": "rousseau:work:emile:sec:book5-sophie-citizenship",
-      "toNode": "wollstonecraft:work:rights-of-woman",
+      "toNode": "wollstonecraft:work:rights-of-woman:sec:ch5-critique-rousseau",
       "type": "回应",
-      "note": "沃斯通克拉夫特在《女权辩护》第 5 章猛烈抨击卢梭《爱弥儿》中专为取悦男性而设计的“苏菲式驯化教育”，主张理性无性别之分，女性应享有同等的公民与智力教育。",
+      "note": "沃斯通克拉夫特在《女权辩护》第 5 章第 1 节逐段引述并猛烈抨击卢梭《爱弥儿》卷五专为取悦男性而设的“苏菲式驯化教育”，斥其把女性强压上“命运铁床”，主张理性与德性无性别之分，女性应享有同等公民与智力教育。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/wollstonecraft/",
       "reference": {
-        "label": "沃斯通克拉夫特《女权辩护》第 5 章第 1 节",
+        "label": "沃斯通克拉夫特《女权辩护》第 5 章第 1 节 对照 卢梭《爱弥儿》卷五",
         "kind": "primary"
       },
       "additionalReference": null
@@ -32842,13 +40708,13 @@ window.philosophyAtlasData = {
       "fromPerson": "hume",
       "toPerson": "bentham",
       "fromNode": "hume:work:treatise:sec:book3-morals-justice",
-      "toNode": "bentham:work:morals-legislation",
+      "toNode": "bentham:work:morals-legislation:sec:ch1-2-utility-principle",
       "type": "承接",
-      "note": "边沁追忆阅读休谟《人性论》第三卷关于效用作为德性基础的论述时仿佛“眼上的鳞片掉落”，并以此为起点构建系统化的立法功利计算体系。",
+      "note": "边沁在《政府片论》第 1 章 §36 长注中追忆阅读休谟《人性论》卷三关于效用作为德性与正义基础的论述时仿佛“眼上的鳞片顿时脱落”，据此彻底抛弃“原始契约”虚构，并在《道德与立法原理导论》第 1–2 章将效用系统化为功利原则。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/bentham/",
       "reference": {
-        "label": "边沁《政府片论》序言注（1776）对照休谟《人性论》3.2.2",
+        "label": "边沁《政府片论》第 1 章 §36 注（1776）与《道德与立法原理导论》第 1 章 对照 休谟《人性论》3.2.2",
         "kind": "primary"
       },
       "additionalReference": null
@@ -33008,10 +40874,10 @@ window.philosophyAtlasData = {
       "id": "montesquieu-tocqueville",
       "fromPerson": "montesquieu",
       "toPerson": "tocqueville",
-      "fromNode": "montesquieu:work:spirit-of-laws",
+      "fromNode": "montesquieu:work:spirit-of-laws:sec:books14-19-climate-spirit",
       "toNode": "tocqueville:work:democracy-in-america:sec:equality-township",
       "type": "承接",
-      "note": "托克维尔在 1836 年致凯尔戈莱信中自称日常研读的三位导师之一便是孟德斯鸠；他将《论法的精神》关于民情、中间团体与权力制衡的分析框架移植到 19 世纪民主平等浪潮中，以乡镇自治与自由结社替代旧贵族屏障，警示“多数暴政”与温和专制。",
+      "note": "托克维尔在 1836 年致凯尔戈莱信中自称日常研读的三位导师之一便是孟德斯鸠；他将《论法的精神》关于民情（mœurs）、一般精神、中间团体与权力制衡的分析框架移植到 19 世纪民主平等浪潮中，以乡镇自治与自由结社替代旧贵族屏障，警示“多数暴政”与温和专制。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/montesquieu/",
       "reference": {
@@ -33058,14 +40924,14 @@ window.philosophyAtlasData = {
       "id": "bentham-mill",
       "fromPerson": "bentham",
       "toPerson": "mill",
-      "fromNode": "bentham:work:morals-legislation",
+      "fromNode": "bentham:work:morals-legislation:sec:ch4-felicific-calculus",
       "toNode": "mill:work:utilitarianism:sec:ch2-higher-pleasures",
       "type": "师承",
-      "note": "密尔自幼接受父亲詹姆斯·密尔与教父边沁的严格功利主义教育，青年精神危机后修正边沁纯数量快乐观，提出“宁做不满足的苏格拉底，不做满足的猪”的快乐质量区分。",
+      "note": "密尔自幼接受父亲詹姆斯·密尔与教父边沁的严格功利主义教育，青年精神危机后反思边沁《导论》第 4 章纯粹同质数量化的苦乐计算，在《功利主义》第 2 章提出“宁做不满足的苏格拉底，不做满足的猪”的快乐质量区分。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/mill/",
       "reference": {
-        "label": "密尔《功利主义》第 2 章（CW X:210–214）、《自传》第 5 章（CW I）",
+        "label": "密尔《功利主义》第 2 章（CW X:210–214）、《论边沁》（1838）与《自传》第 5 章",
         "kind": "primary"
       },
       "additionalReference": null
@@ -33091,15 +40957,15 @@ window.philosophyAtlasData = {
       "id": "wollstonecraft-mill",
       "fromPerson": "wollstonecraft",
       "toPerson": "mill",
-      "fromNode": "wollstonecraft:work:rights-of-woman",
+      "fromNode": "wollstonecraft:work:rights-of-woman:sec:dedication-ch1-2-virtue",
       "toNode": "mill:work:subjection-of-women:sec:ch1-subordination",
       "type": "承接",
-      "note": "密尔延续并推进了沃斯通克拉夫特以理性平等挑战男性家长制的自由主义女性观，在《妇女的屈从地位》中论证对女性的制度性压制同样扼杀了人类一半的才能与社会进步。",
+      "note": "尽管受 19 世纪舆论顾忌未在正文中直接点名，密尔经由英国激进自由主义与哈丽特·泰勒的思想圈承接并推进了沃斯通克拉夫特《女权辩护》拆解“女性天性”神话的理性平等论证，在《妇女的屈从地位》中系统揭露婚姻专制与制度压制如何扼杀人类一半才能。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/mill/",
       "reference": {
-        "label": "密尔《妇女的屈从地位》第 1、4 章（CW XXI:261–297, 326–340）",
-        "kind": "primary"
+        "label": "密尔《妇女的屈从地位》第 1、4 章（CW XXI:261–297, 326–340）对照 沃斯通克拉夫特《女权辩护》第 1–2 章",
+        "kind": "secondary"
       },
       "additionalReference": null
     },
@@ -34278,14 +42144,14 @@ window.philosophyAtlasData = {
       "id": "bentham-foucault",
       "fromPerson": "bentham",
       "toPerson": "foucault",
-      "fromNode": "bentham:work:panopticon",
+      "fromNode": "bentham:work:panopticon:sec:letters-1-6-inspection",
       "toNode": "foucault:work:discipline:sec:training",
       "type": "回应",
-      "note": "福柯在《规训与惩罚》第三部将边沁设计的环形“全景敞视监狱”（Panopticon）提炼为现代规训社会的建筑图解，说明非对称可见性如何使监视内化为被监视者的自我规训。",
+      "note": "福柯在《规训与惩罚》第三部第 3 章将边沁《全景敞视监狱书简》第 1–6 封设计的环形瞭望架构提炼为现代规训社会的“全景敞视主义”图解，剖析光学不对称与“不可验知是否被看”如何使监视自动内化为被监视者的自我规训。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/foucault/",
       "reference": {
-        "label": "福柯《规训与惩罚》第三部第 3 章「全景敞视主义」",
+        "label": "福柯《规训与惩罚》第三部第 3 章「全景敞视主义」对照 边沁《全景敞视监狱书简》第 1–6 书简",
         "kind": "primary"
       },
       "additionalReference": null
@@ -34754,14 +42620,14 @@ window.philosophyAtlasData = {
       "id": "dialogue-causality-ghazali-hume",
       "fromPerson": "ghazali",
       "toPerson": "hume",
-      "fromNode": "ghazali:theme:causality-critique",
-      "toNode": "hume:theme:causation-induction",
+      "fromNode": "ghazali:work:incoherence:sec:discussion-17-causality",
+      "toNode": "hume:work:enquiry-understanding:sec:sec7",
       "type": "对读",
-      "note": "跨越七百年的因果必然性批判对读：安萨里以“火与棉花接触未必燃烧”论证自然事件之间没有逻辑必然联系；休谟同样以台球碰撞指出人们观察到的只是先后恒常伴随而非神秘的必然联结力量。",
+      "note": "跨越六百年的因果必然性批判对读：安萨里在《哲学家的矛盾》第 17 题以“火接触棉花未必燃烧”揭明经验观察只见相继而不见逻辑必然联结，并以“神圣习惯”捍卫奇迹可能；休谟在《人类理解研究》第 4、7 节以台球碰撞得出高度平行的逻辑诊断，却将必然感归因于人类心理的联想习惯。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/occasionalism/",
       "reference": {
-        "label": "安萨里《哲学家的自相矛盾》第 17 论题 对读 休谟《人类理智研究》第 4、7 节",
+        "label": "安萨里《哲学家的矛盾》第 17 题（Marmura 2000:166–177）对读 休谟《人类理解研究》第 4、7 节",
         "kind": "secondary"
       },
       "additionalReference": null,
@@ -34873,14 +42739,14 @@ window.philosophyAtlasData = {
       "id": "dialogue-universals-ockham-quine",
       "fromPerson": "ockham",
       "toPerson": "quine",
-      "fromNode": "ockham:theme:nominalism-razor",
-      "toNode": "quine:theme:ontological-commitment",
+      "fromNode": "ockham:work:summa-logicae:sec:universals-nominalism",
+      "toNode": "quine:work:from-logical-point:sec:on-what-there-is",
       "type": "对读",
-      "note": "中世纪与当代唯名论经济原则对读：奥卡姆以“如无必要勿增实体”削去经院共相实在论；蒯因在《论何物存在》中同样偏爱“荒漠景观”的本体论节俭，但以数理科学不可或缺性为限度审慎界定本体论承诺。",
+      "note": "中世纪与当代本体论节俭原则对读：奥卡姆在《逻辑大全》I.14–16 以“无必要不预设多数”的简约剃刀削去经院共相实在论；蒯因在《论何物存在》中同样钟情“荒漠景观”的唯名论趣味，但以数理科学不可或缺性为界线审慎检讨抽象集合的本体论承诺。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/nominalism-metaphysics/",
       "reference": {
-        "label": "奥卡姆《逻辑大全》I.14–16 对读 蒯因《论何物存在》",
+        "label": "奥卡姆《逻辑大全》I, cc. 14–16（OPh I:47–57）对读 蒯因《论何物存在》",
         "kind": "secondary"
       },
       "additionalReference": null,
@@ -34929,7 +42795,7 @@ window.philosophyAtlasData = {
       "type": "对读",
       "note": "两代女性主义哲学经典的纵深对读：沃斯通克拉夫特在 18 世纪启蒙语境中呼吁平等理性教育与公民权利；波伏娃则在 20 世纪结合存在主义与现象学，进一步揭开女性在文化神话与身体经验中被建构为“绝对他者”的深层机制。",
       "main": false,
-      "source": "https://plato.stanford.edu/entries/feminism-topics/",
+      "source": "https://plato.stanford.edu/entries/feminism-political/",
       "reference": {
         "label": "沃斯通克拉夫特《女权辩护》 对读 波伏娃《第二性》",
         "kind": "secondary"
@@ -34959,13 +42825,13 @@ window.philosophyAtlasData = {
       "fromPerson": "hobbes",
       "toPerson": "bentham",
       "fromNode": "hobbes:work:leviathan:sec:ch17-18",
-      "toNode": "bentham:work:morals-legislation",
+      "toNode": "bentham:work:anarchical-fallacies:sec:preliminary-nonsense-stilts",
       "type": "承接",
-      "note": "边沁在开创近代分析法实证主义时直接继承了霍布斯把实在法严格界定为“主权者命令”而非模糊自然法的传统，并和奥斯丁一道借主权命令学说清除英国普通法神秘虚构。",
+      "note": "边沁开创近代分析法实证主义时直接继承霍布斯把实在法界定为主权者命令的传统，在《政府片论》《法律总论》及《无政府谬论》中据此彻底清除先于实在法的“自然权利”虚构，断定一切真实权利皆是实定法律与主权制裁的造物。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/legal-positivism/",
       "reference": {
-        "label": "边沁《法律总论》（Of Laws in General）与《政府片论》对照霍布斯《利维坦》第 18、26 章",
+        "label": "边沁《无政府谬论》总论与第 2 条评析、《政府片论》对照 霍布斯《利维坦》第 18、26 章",
         "kind": "primary"
       },
       "additionalReference": null
@@ -35503,15 +43369,16 @@ window.philosophyAtlasData = {
       "id": "scotus-deleuze",
       "fromPerson": "scotus",
       "toPerson": "deleuze",
-      "fromNode": "scotus:work:ordinatio",
+      "fromNode": "scotus:work:ordinatio:sec:univocity-being",
       "toNode": "deleuze:work:difference-and-repetition:sec:univocity-difference",
       "type": "承接",
-      "note": "德勒兹在《差异与重复》第 1 章明确尊约翰·邓斯·司各脱为“存在单义性”伟大谱系的第一位开创者，高度评价司各脱在《牛津评注》以单义“存在”击破托马斯主义类比等级链、并借“此性”（haecceitas）启发了德勒兹的个体化事件理论。",
+      "note": "德勒兹在《差异与重复》第 1 章明确尊约翰·邓斯·司各脱为西方“存在单义性”伟大谱系的第一位开创者，盛赞司各脱在《牛津评注》卷一第 3 区分击破托马斯主义类比等级链，并在《千高原》直接挪用其“此性”（haecceitas）构筑非主体化的事件个体化哲学。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/deleuze/",
       "reference": {
-        "label": "德勒兹《差异与重复》第 1 章（1968:57–61）与《千高原》高原 10 对照司各脱《牛津评注》",
-        "kind": "primary"
+        "label": "德勒兹《差异与重复》第 1 章（1968:57–61）与《千高原》高原 10 对照司各脱《牛津评注》I d.3 & II d.3",
+        "kind": "primary",
+        "work": "差异与重复"
       },
       "additionalReference": null
     },
@@ -35932,6 +43799,647 @@ window.philosophyAtlasData = {
       },
       "additionalReference": null,
       "label": "君主之道：有效权术 vs 基督教仁政"
+    },
+    {
+      "id": "grotius-rousseau",
+      "fromPerson": "grotius",
+      "toPerson": "rousseau",
+      "fromNode": "grotius:work:war-and-peace:sec:book1-ius-sovereignty",
+      "toNode": "rousseau:work:social-contract:sec:book1-pact",
+      "type": "回应",
+      "note": "卢梭在《社会契约论》卷一第 2、4 章点名痛斥格劳秀斯“一贯以事实推导权利”，严厉反驳《战争与和平法》卷一第 3 章关于个人可卖身为奴、整个民族亦可永久让渡主权给君主的论断，断言放弃自由即放弃做人的道德资格，任何奴役契约自始无效。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/grotius/",
+      "reference": {
+        "label": "卢梭《社会契约论》卷一第 2、4 章直驳格劳秀斯《战争与和平法》I.3.8",
+        "kind": "primary",
+        "work": "社会契约论"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "grotius-vico",
+      "fromPerson": "grotius",
+      "toPerson": "vico",
+      "fromNode": "grotius:work:war-and-peace:sec:prolegomena-etiamsi",
+      "toNode": "vico:work:new-science:sec:book1-principles",
+      "type": "回应",
+      "note": "维柯在《自传》中把格劳秀斯尊为启发其法哲学体系的“第四位宗师”，但在《新科学》卷一（§§318, 329, 394–395）针锋相对地批评格劳秀斯、塞尔登与普芬道夫犯了“学者自负”，误把成熟理性时代的自然法体系强加给洪荒初民，而忽视了自然法源自诗性神话与历史演化的真实过程。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/vico/",
+      "reference": {
+        "label": "维柯《新科学》§§318, 329, 394–395 与《维柯自传》（1728）评格劳秀斯",
+        "kind": "primary",
+        "work": "新科学"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "elisabeth-descartes-passions",
+      "fromPerson": "elisabeth",
+      "toPerson": "descartes",
+      "fromNode": "elisabeth:work:correspondence:sec:1645-seneca-passions",
+      "toNode": "descartes:work:passions:sec:part1-pineal",
+      "type": "回应",
+      "note": "在 1645 年共读塞涅卡的伦理通信中，伊丽莎白质疑纯意志内在自足说，并在 9 月 13 日信中正式敦促笛卡尔“界定各种热情，以便更透彻地认识它们”（AT IV:289），随后于 1646 年 4 月 25 日逐节评议笛卡尔呈阅的论文初稿，直接催生并塑造了笛卡尔 1649 年出版的《灵魂的激情》。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
+      "reference": {
+        "label": "伊丽莎白致笛卡尔信（1645 年 9 月 13 日，AT IV:289；1646 年 4 月 25 日，AT IV:404–406）",
+        "kind": "primary",
+        "work": "与笛卡尔的哲学通信"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "machiavelli-elisabeth",
+      "fromPerson": "machiavelli",
+      "toPerson": "elisabeth",
+      "fromNode": "machiavelli:work:the-prince:sec:effectual-truth",
+      "toNode": "elisabeth:work:correspondence:sec:1646-machiavelli-politics",
+      "type": "回应",
+      "note": "伊丽莎白于 1646 年 4 月请求笛卡尔阐发公民生活准则并品评《君主论》，继而在 10 月 10 日复信中提出独立于笛卡尔的审慎政治判读：肯定马基雅维利对失序乱邦中人性自利与权谋风险的冷峻揭示，同时指出其苛烈手段并不适用于已趋稳固的良政邦国。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
+      "reference": {
+        "label": "伊丽莎白致笛卡尔信（1646 年 10 月 10 日，AT IV:519–522；Shapiro 143–147）评《君主论》",
+        "kind": "primary",
+        "work": "与笛卡尔的哲学通信"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "bacon-vico",
+      "fromPerson": "bacon",
+      "toPerson": "vico",
+      "fromNode": "bacon:work:advancement-of-learning:sec:book2-globe-of-learning",
+      "toNode": "vico:work:new-science:sec:book1-principles",
+      "type": "承接",
+      "note": "维柯在《自传》中把弗朗西斯·培根列为“四大宗师”之一，不仅以《论我们时代的研究方法》（1709）自觉增补培根《论学术的增进》的知识图谱，更在《新科学》（§§163, 359, 499）明确把培根的实验归纳法从自然界拓展至人类制度、语言与民族历史领域。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/vico/",
+      "reference": {
+        "label": "维柯《论我们时代的研究方法》（1709）、《维柯自传》及《新科学》§§163, 359, 499",
+        "kind": "primary",
+        "work": "新科学"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "vico-marx",
+      "fromPerson": "vico",
+      "toPerson": "marx",
+      "fromNode": "vico:work:new-science:sec:book1-principles",
+      "toNode": "marx:work:capital:sec:surplus-value",
+      "type": "承接",
+      "note": "马克思在《资本论》第一卷第 15 章《机器和大工业》著名的工艺史脚注中明确援引维柯《新科学》“真理即创造”洞见——“如维柯所说的那样，人类史同自然史的区别在于，人类史是我们自己制造的，而自然史不是我们制造的”——用以倡议建立揭示社会生产关系与观念起源的批判技术史。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/vico/",
+      "reference": {
+        "label": "马克思《资本论》第一卷第 15 章第 1 节注 89（MEW 23:393）引述维柯",
+        "kind": "primary",
+        "work": "资本论（第一卷）"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "vico-gadamer",
+      "fromPerson": "vico",
+      "toPerson": "gadamer",
+      "fromNode": "vico:work:study-methods",
+      "toNode": "gadamer:work:truth-and-method:sec:play-aesthetic-truth",
+      "type": "承接",
+      "note": "伽达默尔在《真理与方法》第一部开头专节重估人文主义主导概念时，直接以维柯《论我们时代的研究方法》（1709）为思想支柱，阐发建基社群的“共通感”（sensus communis）、修辞论题学与实践审慎，以此对抗近代自然科学单一方法论对精神科学的垄断。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/vico/",
+      "reference": {
+        "label": "伽达默尔《真理与方法》第一部 I.1.2《共通感》（GW 1:24–29）阐释维柯《论我们时代的研究方法》",
+        "kind": "primary",
+        "work": "真理与方法"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "machiavelli-montesquieu",
+      "fromPerson": "machiavelli",
+      "toPerson": "montesquieu",
+      "fromNode": "machiavelli:work:discourses:sec:tumults-liberty",
+      "toNode": "montesquieu:work:romans:sec:ch1-9-expansion-ruin",
+      "type": "回应",
+      "note": "孟德斯鸠在《罗马盛衰原因论》第 8–9 章直接承接马基雅维利《李维史论》卷一第 4 章关于罗马平民与元老院分歧催生自由活力的洞见，却进一步揭示无止境帝国扩张反噬共和自由的结构悖论，并在《论法的精神》卷二十一第 20 章批判“马基雅维利主义”，主张商业与汇票信用治愈了君主暴虐政变之弊。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/montesquieu/",
+      "reference": {
+        "label": "孟德斯鸠《罗马盛衰原因论》第 8–9 章（1734）与《论法的精神》XXI.20（1748）",
+        "kind": "primary",
+        "work": "罗马盛衰原因论"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "bacon-voltaire",
+      "fromPerson": "bacon",
+      "toPerson": "voltaire",
+      "fromNode": "bacon:work:novum-organum:sec:book1-ants-spiders-bees",
+      "toNode": "voltaire:work:letters-english:sec:letters12-17-locke-newton",
+      "type": "承接",
+      "note": "伏尔泰在《哲学通信》第 12 封信《论培根勋爵》中热情将弗朗西斯·培根誉为“实验哲学之父”，称赞《新工具》率先指明了摆脱经院空谈、依靠观察实验探索自然的近代科学道路，并将之确立为牛顿革命的思想先驱。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/voltaire/",
+      "reference": {
+        "label": "伏尔泰《哲学通信》第 12 封信《论培根勋爵》（1734）",
+        "kind": "primary",
+        "work": "哲学通信"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "descartes-voltaire",
+      "fromPerson": "descartes",
+      "toPerson": "voltaire",
+      "fromNode": "descartes:work:principles:sec:part2-physics",
+      "toNode": "voltaire:work:letters-english:sec:letters12-17-locke-newton",
+      "type": "回应",
+      "note": "伏尔泰在《哲学通信》第 14 封信《论笛卡尔与牛顿》及《牛顿哲学原理》中，正面抨击笛卡尔《哲学原理》第二部排斥虚空、以以太漩涡推挤解释天体运行的先验物理学，将其讽刺为“精巧的哲理小说”，借此推动牛顿力学与实验科学在法语世界取代笛卡尔主义。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/voltaire/",
+      "reference": {
+        "label": "伏尔泰《哲学通信》第 14–15 封信（1734）与《牛顿哲学原理》（1738）",
+        "kind": "primary",
+        "work": "哲学通信"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "locke-voltaire-toleration",
+      "fromPerson": "locke",
+      "toPerson": "voltaire",
+      "fromNode": "locke:work:toleration:sec:church-state",
+      "toNode": "voltaire:work:treatise-tolerance:sec:ch22-23-universal-prayer",
+      "type": "承接",
+      "note": "伏尔泰继承洛克《论宗教宽容》把国家世俗职能与灵魂信仰事务分离、反对以刑罚强迫良心的核心法理，在《哲学通信》第 6 信与《论宽容》第 22–23 章进一步突破洛克对天主教徒与无神论者的保留，将宗教宽容推进为面向全人类易谬弱者的“普遍宽容”自然法。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/toleration/",
+      "reference": {
+        "label": "伏尔泰《论宽容》第 6、22–23 章（1763）与《哲学辞典》“宽容”词条对照洛克《论宗教宽容》",
+        "kind": "primary",
+        "work": "论宽容"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "rousseau-voltaire",
+      "fromPerson": "rousseau",
+      "toPerson": "voltaire",
+      "fromNode": "rousseau:work:inequality:sec:part2-property-alienation",
+      "toNode": "voltaire:work:candide:sec:ch1-6-lisbon-optimism",
+      "type": "交往",
+      "note": "1755 年卢梭寄赠《论人类不平等的起源》后，伏尔泰风趣却尖锐地回信戏称读之“令人恨不得四肢着地爬行”；次年卢梭又撰写《论天命信》反驳伏尔泰《里斯本灾难诗》，为天命秩序辩护并归咎于城市文明——伏尔泰的《老实人》（1759）正是对莱布尼茨与卢梭天命辩护的双重辛辣哲学回击。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/voltaire/",
+      "reference": {
+        "label": "伏尔泰 1755 年 8 月 30 日复卢梭信、卢梭 1756 年 8 月 18 日《论天命信》与伏尔泰《老实人》（1759）",
+        "kind": "primary",
+        "work": "老实人"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "plato-boethius",
+      "fromPerson": "plato",
+      "toPerson": "boethius",
+      "fromNode": "plato:work:timaeus",
+      "toNode": "boethius:work:consolation:sec:book3-highest-good",
+      "type": "承接",
+      "note": "波爱修在《哲学的慰藉》卷三第 9 散文直接具名引述“正如我的柏拉图在《蒂迈欧篇》中所言”，旋即以 28 行六步格名诗《永恒主宰颂》（卷三第 9 诗）浓缩《蒂迈欧篇》创世宇宙论，并借之将柏拉图“善的理念”铸成中世纪拉丁世界一神创世宇宙观的经典源头。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/boethius/",
+      "reference": {
+        "label": "波爱修《哲学的慰藉》卷三第 9 散文与第 9 诗（O qui perpetua）对照 柏拉图《蒂迈欧篇》27c–42e",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "boethius-anselm",
+      "fromPerson": "boethius",
+      "toPerson": "anselm",
+      "fromNode": "boethius:work:consolation:sec:book5-eternity-freewill",
+      "toNode": "anselm:work:cur-deus-homo:sec:book2-god-man-satisfaction",
+      "type": "承接",
+      "note": "安瑟伦不仅在逻辑写作中依托波爱修“旧逻辑”译注，更在《上帝为何化身为人》卷二第 17 章与晚年《和谐论》中直接承接波爱修《哲学的慰藉》卷五第 6 散文的永恒当下理论与“先在必然 vs 后续（条件）必然”模态区分，以保卫上帝与人的自由。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/anselm/",
+      "reference": {
+        "label": "安瑟伦《上帝为何化身为人》II.17、《和谐论》I.1–5 对照 波爱修《哲学的慰藉》V.6",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "boethius-aquinas",
+      "fromPerson": "boethius",
+      "toPerson": "aquinas",
+      "fromNode": "boethius:work:theological-tractates:sec:de-hebdomadibus",
+      "toNode": "aquinas:work:on-being:sec:ch4-esse-essence",
+      "type": "承接",
+      "note": "托马斯·阿奎那亲手逐句评注波爱修《论三位一体》与《论七公理》两篇神学小册，将波爱修《论七公理》中“存在（esse）与所是者（id quod est）不同”的公理转化为“存在实现与本质实在区分”的托马斯主义基石，并在《神学大全》直接采纳波爱修的“永恒”与“位格”经典定义。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/boethius/",
+      "reference": {
+        "label": "阿奎那《评波爱修〈论七公理〉》《评波爱修〈论三位一体〉》及《神学大全》I, q.10, a.1; I, q.29, a.1",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "anselm-descartes",
+      "fromPerson": "anselm",
+      "toPerson": "descartes",
+      "fromNode": "anselm:work:proslogion:sec:ch1-2-unum-argumentum",
+      "toNode": "descartes:work:meditations:sec:objections-replies",
+      "type": "回应",
+      "note": "笛卡尔在《第五沉思》重建由最完满概念推证上帝存在的先天论证后，神学家卡特鲁斯在《第一组反驳》中明确引述托马斯·阿奎那对安瑟伦《宣讲》论证的反驳向笛卡尔发难，促使笛卡尔在《第一组答辩》中正面回应安瑟伦—阿奎那争端并辨析“可能存在”与“必然存在”。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/ontological-arguments/",
+      "reference": {
+        "label": "笛卡尔《第一哲学沉思集·第一组反驳与答辩》（AT VII:98–99, 115–119）对照 安瑟伦《宣讲》第 2 章",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "anselm-kant",
+      "fromPerson": "anselm",
+      "toPerson": "kant",
+      "fromNode": "anselm:work:proslogion:sec:ch1-2-unum-argumentum",
+      "toNode": "kant:work:pure-critique:sec:ideal-god",
+      "type": "回应",
+      "note": "康德在《纯粹理性批判·先验理想》正式铸造“本体论证明”之名，直击自安瑟伦《宣讲》奠基、经笛卡尔与莱布尼茨传承的先天上帝存在证明传统，提出“存在显明不是实在谓词”与“一百枚现实银币”反例，宣告不能从纯概念分析中推出客体实存。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/ontological-arguments/",
+      "reference": {
+        "label": "康德《纯粹理性批判》A592–602 / B620–630 对照 安瑟伦《宣讲》第 2 章",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "abelard-aquinas",
+      "fromPerson": "abelard",
+      "toPerson": "aquinas",
+      "fromNode": "abelard:work:sic-et-non:sec:158-questions",
+      "toNode": "aquinas:work:summa:sec:sacra-doctrina-analogy",
+      "type": "承接",
+      "note": "阿伯拉尔在《是与非》中确立的“正反权威并列—语义辨析—辩证解疑”问难范式，经巴黎学者彼得·伦巴德《箴言四书》体系化后，成为托马斯·阿奎那《神学大全》“异议—反证—正文解答—逐条答复”标准经院结构的直接方法论源头；阿奎那在《神学大全》I–II, q.19 亦呼应了阿伯拉尔开启的“错误良心约束力”论辩。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/medieval-literary/",
+      "reference": {
+        "label": "阿伯拉尔《是与非》序言及 158 题 经 彼得·伦巴德《箴言四书》 承接至 阿奎那《神学大全》问题体结构",
+        "kind": "secondary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "locke-wollstonecraft",
+      "fromPerson": "locke",
+      "toPerson": "wollstonecraft",
+      "fromNode": "locke:work:essay:sec:book1-2-tabula-rasa",
+      "toNode": "wollstonecraft:work:rights-of-woman:sec:dedication-ch1-2-virtue",
+      "type": "承接",
+      "note": "沃斯通克拉夫特在《女权辩护》（尤其第 2、6、12 章）中直接汲取洛克《人类理智论》关于“观念联想”与后天习惯塑形心智的经验论心理学以及《教育漫话》的理性教养观，用以反驳先天“女性天性论”，并在《人权辩护》延续洛克反父权世袭的自然权利传统。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/wollstonecraft/",
+      "reference": {
+        "label": "沃斯通克拉夫特《女权辩护》第 2、6 章 对照 洛克《人类理智论》II.33 与《教育漫话》",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "bentham-marx",
+      "fromPerson": "bentham",
+      "toPerson": "marx",
+      "fromNode": "bentham:work:morals-legislation:sec:ch1-2-utility-principle",
+      "toNode": "marx:work:capital:sec:money-labor-power",
+      "type": "回应",
+      "note": "马克思在《资本论》第一卷第二篇第 6 章结尾讽刺劳动力买卖的流通领域是“自由、平等、财产与边沁”的伊甸园，继而在第七篇第 22 章（英译第 24 章）第 5 节长注中点名痛斥边沁为“庸人鼻祖”和“资产阶级常识的乏味学究神谕”，揭露功利主义将英国近代小商人的历史私利冒充为普遍人性尺度。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/bentham/",
+      "reference": {
+        "label": "马克思《资本论》第一卷第 6 章末（MEW 23:189–191）与第 22 章第 5 节注（MEW 23:636–637 n.63）",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "bentham-rawls",
+      "fromPerson": "bentham",
+      "toPerson": "rawls",
+      "fromNode": "bentham:work:morals-legislation:sec:ch4-felicific-calculus",
+      "toNode": "rawls:work:theory-of-justice:sec:reflective-equilibrium",
+      "type": "回应",
+      "note": "罗尔斯在《正义论》序言与第 1 编第 1 章 §5 明确将边沁、休谟、密尔与西季威克所代表的经典总合功利主义立为全书首要理论靶标，痛批边沁式跨人苦乐加总将单人理性选择放大为全社会唯一主体，“未能严肃对待人与人之间的区分”，从而可能为多数幸福牺牲个体基本自由。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/rawls/",
+      "reference": {
+        "label": "罗尔斯《正义论》序言与第 1 章 §5（1971:vii, 22–27）对照 边沁《道德与立法原理导论》第 1、4 章",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "dialogue-intention-abelard-kant",
+      "fromPerson": "abelard",
+      "toPerson": "kant",
+      "fromNode": "abelard:theme:intention-ethics",
+      "toNode": "kant:theme:categorical-imperative",
+      "type": "对读",
+      "note": "跨越六百五十年的西方动机伦理学双峰对读：阿伯拉尔在《伦理学（认识你自己）》中率先宣告外在结果中性、唯独理性主体对恶的“内在同意”与意向决定道德罪责；康德则在《道德形而上学奠基》中更进一步剥离一切神学奖励，以“出于义务的善良意志”与自律定言命令奠定近代义务论。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/abelard/",
+      "reference": {
+        "label": "阿伯拉尔《伦理学（认识你自己）》卷一 对读 康德《道德形而上学奠基》第 1 章",
+        "kind": "secondary"
+      },
+      "additionalReference": null,
+      "label": "动机伦理：内在同意 vs 善良意志"
+    },
+    {
+      "id": "avicenna-scotus",
+      "fromPerson": "avicenna",
+      "toPerson": "scotus",
+      "fromNode": "avicenna:work:healing:sec:ilahiyyat-common-nature",
+      "toNode": "scotus:work:ordinatio:sec:haecceitas-individuation",
+      "type": "承接",
+      "note": "邓斯·司各脱深受拉丁译本阿维森纳《治疗论·形而上学》塑造：他不仅在《牛津评注》序言与卷一沿用阿维森纳以“存在之为存在”界定形而上学及模态推证第一因的思路，更在卷二第 3 区分第 1 问明确援引阿维森纳卷五第 1 章“马性自身只是马性”（equinitas est tantum equinitas），将其推进为具有“小于数的实在统一性”的共同本性学说。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/duns-scotus/",
+      "reference": {
+        "label": "司各脱《牛津评注》II, d.3, p.1, q.1, nn.31–34 直接引述阿维森纳《治疗论·形而上学》V.1",
+        "kind": "primary",
+        "work": "牛津评注（Ordinatio）"
+      },
+      "additionalReference": {
+        "label": "SEP · Influence of Arabic and Islamic Philosophy on the Latin West",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/"
+      }
+    },
+    {
+      "id": "farabi-ghazali",
+      "fromPerson": "farabi",
+      "toPerson": "ghazali",
+      "fromNode": "farabi:work:virtuous-city:sec:first-cause-emanation",
+      "toNode": "ghazali:work:incoherence:sec:discussion-1-eternity",
+      "type": "回应",
+      "note": "安萨里在《哲学家的矛盾》导言明确点名法拉比与伊本·西那为伊斯兰世界最可靠的两位亚里士多德哲学阐释者，并从第 1 题起正面批判二人以第一因必然流溢取代神圣自由意志创世、主张世界前永恒的宇宙论立场。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/al-ghazali/",
+      "reference": {
+        "label": "安萨里《哲学家的矛盾》导言与第 1 题（Marmura 2000:4, 12–46）点名批判法拉比",
+        "kind": "primary",
+        "work": "哲学家的矛盾"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "farabi-maimonides",
+      "fromPerson": "farabi",
+      "toPerson": "maimonides",
+      "fromNode": "farabi:work:virtuous-city:sec:active-intellect-prophecy",
+      "toNode": "maimonides:work:guide:sec:part2-prophecy",
+      "type": "承接",
+      "note": "迈蒙尼德在致译者撒母耳·伊本·提本的著名书信（1199）中盛赞法拉比著作“尽是精纯细面”，并在《迷途指津》卷二第 32–40 章直接采纳法拉比《美德之城》关于主动理智同时流溢于人类理性与想象力以成就先知—立法者的政治心理学架构。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/maimonides-islamic/",
+      "reference": {
+        "label": "迈蒙尼德《致撒母耳·伊本·提本信》及《迷途指津》II.32–40 对照法拉比《美德之城》",
+        "kind": "primary",
+        "work": "迷途指津"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "aristotle-scotus",
+      "fromPerson": "aristotle",
+      "toPerson": "scotus",
+      "fromNode": "aristotle:work:metaphysics:sec:theta",
+      "toNode": "scotus:work:ordinatio:sec:will-synchronic-contingency",
+      "type": "回应",
+      "note": "司各脱在《亚里士多德〈形而上学〉疑难问答》卷九第 15 问与《牛津评注》卷一第 39 区分深刻改写亚里士多德《形而上学》Θ 卷潜能论：将受证据驱动的理智划归“自然潜能”，唯独把意志确立为面向对立面的自由“理性潜能”，并以“共时偶然性”打破亚里士多德历时必然模态观念。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/modality-medieval/",
+      "reference": {
+        "label": "司各脱《亚里士多德〈形而上学〉疑难问答》IX, q.15 与《牛津评注》I, d.39 评注并改写《形而上学》Θ 卷",
+        "kind": "primary",
+        "work": "牛津评注（Ordinatio）"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "aristotle-ockham",
+      "fromPerson": "aristotle",
+      "toPerson": "ockham",
+      "fromNode": "aristotle:work:categories",
+      "toNode": "ockham:work:summa-logicae:sec:universals-nominalism",
+      "type": "承接",
+      "note": "奥卡姆撰有亚里士多德《范畴篇》《解释篇》系统注疏，并在《逻辑大全》第 1 部第 40–51 章力主亚里士多德本人原意并非在心外设定十类独立实体，十范畴实为十种词项表意方式，借此以唯名论重释《范畴篇》并将真实本体精简为个别实体与个别性质。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/medieval-categories/",
+      "reference": {
+        "label": "奥卡姆《逻辑大全》I, cc. 40–51（OPh I:111–171）与《〈范畴篇〉注疏》（OPh II）",
+        "kind": "primary",
+        "work": "逻辑大全"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "anselm-scotus",
+      "fromPerson": "anselm",
+      "toPerson": "scotus",
+      "fromNode": "anselm:work:proslogion:sec:ch1-2-unum-argumentum",
+      "toNode": "scotus:work:de-primo-principio:sec:infinity-simplicity-will",
+      "type": "承接",
+      "note": "司各脱在《第一原理篇》第 4 章 §4.65 与《牛津评注》卷一第 2 区分公开“润色”（coloratio）安瑟伦《宣讲》的本体论论证，补入“无限最伟大存在者逻辑无矛盾且可能”的关键前提；另在《牛津评注》卷二第 6 区分直接继承安瑟伦《论魔鬼的堕落》的“利益情感／正义情感”双倾向自由意志论。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/duns-scotus/",
+      "reference": {
+        "label": "司各脱《第一原理篇》IV §4.65 与《牛津评注》II, d.6, q.2 承接安瑟伦《宣讲》与《论魔鬼的堕落》",
+        "kind": "primary",
+        "work": "第一原理篇"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "scotus-peirce",
+      "fromPerson": "scotus",
+      "toPerson": "peirce",
+      "fromNode": "scotus:work:ordinatio:sec:haecceitas-individuation",
+      "toNode": "peirce:work:harvard-monist-pragmaticism:sec:three-categories",
+      "type": "承接",
+      "note": "皮尔士在 1871 年评弗雷泽版贝克莱文集长评（CP 8.11–18）及 1903–1905 年实用方义论著作（CP 5.453, 1.405）中明确自命“司各脱式实在论者”，推崇司各脱的“共同本性”与“此性”（haecceitas），分别遥契其显象学中“第三性（实在普遍法则）”与“第二性（不可化约的当下此在）”。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/peirce/",
+      "reference": {
+        "label": "皮尔士 1871 年《弗雷泽版贝克莱书评》（CP 8.11–18）与《实用方义论的诸问题》（CP 5.453）",
+        "kind": "primary",
+        "work": "实用主义讲演与〈一元论者〉实用方义论系列"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "ockham-peirce",
+      "fromPerson": "ockham",
+      "toPerson": "peirce",
+      "fromNode": "ockham:work:summa-logicae:sec:universals-nominalism",
+      "toNode": "peirce:work:harvard-monist-pragmaticism:sec:what-pragmatism-is",
+      "type": "回应",
+      "note": "皮尔士在 1871 年贝克莱书评（CP 8.18–20）与 1905 年《一元论者》实用方义论系列（CP 5.423, 5.453）中点名批判奥卡姆开启了支配近代英语经验论的唯名论霸权，断言把普遍规律削减为心智符号将掏空反事实科学法则与公共探究的实在根基。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/peirce/",
+      "reference": {
+        "label": "皮尔士《弗雷泽版贝克莱书评》（CP 8.18–20）与《实用方义论的诸问题》（CP 5.423, 5.453）批奥卡姆唯名论",
+        "kind": "primary",
+        "work": "实用主义讲演与〈一元论者〉实用方义论系列"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "dialogue-self-avicenna-descartes",
+      "fromPerson": "avicenna",
+      "toPerson": "descartes",
+      "fromNode": "avicenna:work:healing:sec:nafs-flying-man",
+      "toNode": "descartes:work:meditations:sec:med2",
+      "type": "对读",
+      "note": "跨越六百年的灵魂自知思想实验对读：伊本·西那在《治疗论·灵魂论》以悬于虚空、隔绝一切感官的“悬空之人”提醒读者体认灵魂对自我存在的原始无中介觉知；笛卡尔则在《第二沉思》借普遍怀疑与恶魔假设以“我思故我在”立起近代知识论基石。因缺乏笛卡尔直读《灵魂论》拉丁译本的文献铁证，二者严格作结构性跨文明对读。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/arabic-islamic-mind/",
+      "reference": {
+        "label": "伊本·西那《治疗论·灵魂论》I.1（悬空之人）对读 笛卡尔《第一哲学沉思集》第二沉思",
+        "kind": "secondary"
+      },
+      "additionalReference": null,
+      "label": "自我觉知：悬空之人 vs 我思故我在"
+    },
+    {
+      "id": "avicenna-averroes",
+      "fromPerson": "avicenna",
+      "toPerson": "averroes",
+      "fromNode": "avicenna:work:healing:sec:ilahiyyat-first-cause-emanation",
+      "toNode": "averroes:work:incoherence-incoherence:sec:disc3-4-emanation-avicenna",
+      "type": "回应",
+      "note": "阿威罗伊在《矛盾的矛盾》第 3–4 论题及《〈形而上学〉大注疏》中反复点名批评阿维森纳把“存在”视作附加于“本质”的偶性、并引入“自一唯生一”的新柏拉图流溢阶梯，指出正是这些偏离纯正亚里士多德的附会给了安萨里可乘之机。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/",
+      "reference": {
+        "label": "阿威罗伊《矛盾的矛盾》第 3–4 论题（Bouyges: 173–256）及《〈形而上学〉大注疏》评阿维森纳《治疗论》",
+        "kind": "primary",
+        "work": "矛盾的矛盾"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "plotinus-avicenna",
+      "fromPerson": "plotinus",
+      "toPerson": "avicenna",
+      "fromNode": "plotinus:work:enneads:sec:hypostases-intellect",
+      "toNode": "avicenna:work:healing:sec:ilahiyyat-first-cause-emanation",
+      "type": "承接",
+      "note": "普罗提诺《九章集》卷四至六的阿拉伯节译本以托名《亚里士多德神学》（Uthūlūjiyā）流传于伊斯兰世界；阿维森纳不仅专门为其撰写批注（《公允书》残篇），更在《治疗论·形而上学》卷九第 4 章吸收其流溢宇宙观，建构“必然存在者→十重理智”的流溢秩序。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/arabic-islamic-metaphysics/",
+      "reference": {
+        "label": "阿维森纳《治疗论·形而上学》IX.4 及《〈亚里士多德神学〉注疏》（源自普罗提诺《九章集》IV–VI）",
+        "kind": "primary",
+        "work": "治疗论"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "sextus-descartes",
+      "fromPerson": "sextus",
+      "toPerson": "descartes",
+      "fromNode": "sextus:work:outlines:sec:book2-logic-criterion-sign",
+      "toNode": "descartes:work:meditations:sec:med1",
+      "type": "回应",
+      "note": "塞克斯都著作 16 世纪拉丁译本点燃欧洲皮浪主义危机后，笛卡尔在《第一哲学沉思集》第一沉思及《答辩》中正面迎战皮浪派的感官幻觉、梦境不可分辨性（M VII.402–410）与真理标准循环难题（PH II.20），力图以“普遍怀疑”借力打力找出不可动摇的“我思”基石。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/sextus-empiricus/",
+      "reference": {
+        "label": "笛卡尔《第一哲学沉思集》第一沉思、第二与第七组答辩回应皮浪怀疑论标准与梦境难题",
+        "kind": "primary",
+        "work": "第一哲学沉思集"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "sextus-hegel",
+      "fromPerson": "sextus",
+      "toPerson": "hegel",
+      "fromNode": "sextus:work:outlines:sec:book1-modes",
+      "toNode": "hegel:work:phenomenology:sec:master-slave",
+      "type": "回应",
+      "note": "黑格尔在 1802 年专论《怀疑主义与哲学的关系》中逐条剖析并高度评价塞克斯都《皮浪主义纲要》卷一的十论式与阿格里帕五论式，盛赞古代皮浪主义是对有限知性独断最彻底的辩证否定，并在《精神现象学》第 4 章将其铸为自我意识迈向自由的必经环节。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/sextus-empiricus/",
+      "reference": {
+        "label": "黑格尔《怀疑主义与哲学的关系》（1802）及《精神现象学》第 4 章 B.2 评塞克斯都 PH I.35–177",
+        "kind": "primary",
+        "work": "精神现象学"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "cicero-hume",
+      "fromPerson": "cicero",
+      "toPerson": "hume",
+      "fromNode": "cicero:work:de-natura-deorum",
+      "toNode": "hume:work:natural-religion:sec:parts1-5-design",
+      "type": "承接",
+      "note": "休谟《自然宗教对话录》直接效法西塞罗《论神性》的三方对话架构与结尾悬念，以斐罗对克林西斯设计论证的拆解隔空呼应学园派科塔对斯多葛派巴尔布斯的反击；此外休谟在 1739 年致哈奇森的信中亦明言自己从西塞罗《论义务》汲取德性清单。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/hume/",
+      "reference": {
+        "label": "休谟《自然宗教对话录》（效法西塞罗《论神性》）及 1739 年 9 月 17 日致弗朗西斯·哈奇森信",
+        "kind": "primary",
+        "work": "自然宗教对话录"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "cicero-locke",
+      "fromPerson": "cicero",
+      "toPerson": "locke",
+      "fromNode": "cicero:work:de-legibus:sec:book2-3-roman-constitution",
+      "toNode": "locke:work:two-treatises:sec:ch7-14-consent-trust",
+      "type": "承接",
+      "note": "洛克在《政府论（下篇）》§158 逐字援引西塞罗《论法律》3.8 经典格言“Salus populi suprema lex”（人民福祉乃最高法律）作为检验行政特权与政治信托的根本准绳，并在《教育漫话》§185 极力推荐精读西塞罗《论义务》以涵养公民德性与自然法观念。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/cicero/",
+      "reference": {
+        "label": "洛克《政府论（下篇）》§158 逐字引述西塞罗《论法律》3.8；并见《教育漫话》§185",
+        "kind": "primary",
+        "work": "政府论"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "cicero-erasmus",
+      "fromPerson": "cicero",
+      "toPerson": "erasmus",
+      "fromNode": "cicero:work:academica",
+      "toNode": "erasmus:work:free-will:sec:skeptical-preface",
+      "type": "承接",
+      "note": "伊拉斯谟亲自主持校订出版西塞罗《论义务》（1501/1520）与《图斯库卢姆谈话录》（1523），既在《基督教君主教育》中深度吸收其共和德性伦理，更在《论自由意志》（1524）导论明确借用西塞罗《学园派论争录》的温和怀疑审慎对抗路德的绝对教条断言。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/cicero/",
+      "reference": {
+        "label": "伊拉斯谟《论自由意志》导论（援引学园怀疑论）及校注本西塞罗《论义务》（1501/1520）",
+        "kind": "primary",
+        "work": "论自由意志"
+      },
+      "additionalReference": null
     }
   ],
   "traditions": [
