@@ -4,51 +4,279 @@
   "shortName": "毕达哥拉斯",
   "latin": "Pythagoras",
   "aliases": [
-    "萨摩斯的毕达哥拉斯"
+    "萨摩斯的毕达哥拉斯",
+    "Pythagoras of Samos"
   ],
   "born": -570,
   "died": -495,
   "dates": "约前570–约前495",
   "era": "ancient",
   "domain": "metaphysics",
-  "maturity": "catalog",
-  "summary": "集哲学学派、宗教共同体与数学传统于一身的早期思想核心。毕达哥拉斯及其追随者把数的比例和谐视为宇宙秩序与音乐律动的本质，并将哲学确立为净化灵魂的生活方式。",
+  "maturity": "deep",
+  "summary": "古希腊兼具宗教伦理共同体领袖与数理传统源头双重身份的传奇智者。他生于萨摩斯岛，迁居南意大利克罗顿后创立以灵魂净化与节制生活为核心的毕达哥拉斯社团。本人未留只字著作，现代史料批判严格区分“历史毕达哥拉斯”（核心为灵魂轮回与生活方式）与前 5 至前 4 世纪早期学派（菲洛劳斯、阿基塔斯）发展出的数理和谐与宇宙论，以及晚古新毕达哥拉斯派的神话附会；这一传统借音程整数比与“有限/无限”思想深刻塑造了柏拉图《斐多篇》《蒂迈欧篇》与西方数学化自然观。",
+  "scopeNote": "自沃尔特·布尔克特（Walter Burkert, 1962）与卡尔·霍夫曼（Carl Huffman）确立现代“毕达哥拉斯问题”批判方法以来，学界严守三层史料边界：① **历史毕达哥拉斯（前 6 世纪）**：本人未著书，最可靠的前柏拉图见证（色诺芬尼、赫拉克利特、恩培多克勒、希罗多德，收于 DK 14）证实其为灵魂轮回（metempsychosis）宣道者、礼仪戒律导师与精神共同体创立者，而非严格演绎数学家；② **早期毕达哥拉斯学派（前 5–前 4 世纪）**：菲洛劳斯（DK 44，首位著书者）系统提出“有限与无限”及数理和谐，阿基塔斯（DK 47）成为顶尖数学家与柏拉图挚友，亚里士多德《形而上学》A.5 所称“所谓毕达哥拉斯派”主要反映此期思想；③ **晚古新毕达哥拉斯派与伪书**（波菲利、扬布利柯《毕达哥拉斯传》等）：大量把柏拉图与亚里士多德哲学回溯附会到毕达哥拉斯本人名下。本条目严守此边界，绝不混同三层文献。",
   "source": "https://plato.stanford.edu/entries/pythagoras/",
+  "additionalSources": [
+    {
+      "label": "SEP · Pythagoreanism（Carl Huffman）",
+      "url": "https://plato.stanford.edu/entries/pythagoreanism/"
+    },
+    {
+      "label": "SEP · Philolaus（Carl Huffman）",
+      "url": "https://plato.stanford.edu/entries/philolaus/"
+    },
+    {
+      "label": "SEP · Archytas（Carl Huffman）",
+      "url": "https://plato.stanford.edu/entries/archytas/"
+    },
+    {
+      "label": "IEP · Pythagoras",
+      "url": "https://iep.utm.edu/pythagoras/"
+    }
+  ],
+  "corpus": {
+    "note": "毕达哥拉斯本人未留下任何传世著作。标准古代史料编目为 Diels-Kranz《前苏格拉底残篇》DK 14（毕达哥拉斯生平与早期见证）、DK 44（菲洛劳斯残篇与见证）、DK 47（阿基塔斯）及 DK 58（无名毕达哥拉斯派与听众派口诀 akousmata），另需参照亚里士多德《形而上学》A.5（985b23–986b8）与《论天》II.13。最新双语校勘本为 Laks & Most, Early Greek Philosophy, Vol. IV (2016)；现代权威史料考辨基石为 Walter Burkert, Lore and Science in Ancient Pythagoreanism (1972) 与 Carl Huffman 的菲洛劳斯、阿基塔斯专注。",
+    "references": [
+      {
+        "label": "SEP · Pythagoras 主条目（Carl Huffman）",
+        "url": "https://plato.stanford.edu/entries/pythagoras/"
+      },
+      {
+        "label": "SEP · Pythagoreanism（学派演变与文本边界）",
+        "url": "https://plato.stanford.edu/entries/pythagoreanism/"
+      },
+      {
+        "label": "SEP · Philolaus（首位著书的早期学派哲学家）",
+        "url": "https://plato.stanford.edu/entries/philolaus/"
+      },
+      {
+        "label": "SEP · Archytas（古典晚期数理高峰与柏拉图交游）",
+        "url": "https://plato.stanford.edu/entries/archytas/"
+      }
+    ]
+  },
   "keywords": [
-    "数",
-    "和谐",
-    "灵魂轮回"
+    "灵魂轮回",
+    "毕达哥拉斯生活方式",
+    "音程整数比",
+    "万物皆数",
+    "有限与无限",
+    "听众派与数学派"
+  ],
+  "featuredWorkTitles": [
+    "毕达哥拉斯早期见证与学派文献"
   ],
   "themes": [
     {
-      "id": "pythagoras:theme:number-harmony",
-      "title": "数理比例与宇宙和谐",
-      "guide": "从弦长整数比决定音程和谐出发，主张事物的可理解结构根植于限定与无定形的数理比例，开启西方数学化自然观的先河。",
+      "id": "pythagoras:theme:soul-way-of-life",
+      "title": "灵魂轮回与毕达哥拉斯生活方式",
+      "guide": "针对荷马传统中死后仅余虚弱阴影的灵魂观，历史毕达哥拉斯最确凿的核心教义是灵魂不朽与跨物种轮回（metempsychosis），并据此在南意大利克罗顿建立以缄默、友爱、饮食禁忌与日常自省为特征的“毕达哥拉斯生活方式”（柏拉图《理想国》600b 明言其以此传世）。",
       "workIds": [
         "pythagoras:work:tradition"
       ]
     },
     {
-      "id": "pythagoras:theme:soul-way-of-life",
-      "title": "灵魂轮回与哲学生活",
-      "guide": "相信灵魂不朽与转生轮回，通过节制、静观与数理研习净化灵魂，深刻影响了柏拉图《斐多篇》与《蒂迈欧篇》。",
+      "id": "pythagoras:theme:number-harmony",
+      "title": "音程整数比与“万物皆数”考辨",
+      "guide": "从单弦琴弦长的 1:2（八度）、2:3（五度）、3:4（四度）简单整数比决定悦耳和谐出发，早期毕达哥拉斯派将数理比例升华为洞悉宇宙本质的钥匙；亚里士多德《形而上学》A.5 详述该派认为“数之要素即万物之要素”，同时需严谨区分其与晚古数字神秘主义附会的界线。",
+      "workIds": [
+        "pythagoras:work:tradition"
+      ]
+    },
+    {
+      "id": "pythagoras:theme:limit-unlimited-cosmos",
+      "title": "有限与无限、十对立表与宇宙和谐",
+      "guide": "首位著书的早期学派成员菲洛劳斯（DK 44 B1–B6）论证宇宙万物皆由“限定者（perainonta）”与“无限定者（apeira）”借“和谐（harmonia）”拼合而成；亚里士多德另录学派部分成员的“十组对立表”（有限/无限居首）以及废除地球中心、以“中央火”与“对地”运转的天体和谐模型。",
+      "workIds": [
+        "pythagoras:work:tradition"
+      ]
+    },
+    {
+      "id": "pythagoras:theme:school-split-platonism",
+      "title": "听众派与数学派分流及柏拉图主义传承",
+      "guide": "毕达哥拉斯逝后，学派在坚守师门神秘口诀戒律的“听众派（akousmatikoi）”与专攻几何、音律、天文实证推演的“数学派（mathēmatikoi）”之间产生分流；经由菲洛劳斯及塔兰托政治家兼数学家阿基塔斯的中介，这一数理灵魂传统深刻铸造了柏拉图《斐多篇》《理想国》与《蒂迈欧篇》。",
       "workIds": [
         "pythagoras:work:tradition"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "pythagoras:theme:soul-way-of-life",
+      "to": "pythagoras:theme:number-harmony",
+      "label": "净化升华",
+      "note": "对灵魂净化与宇宙亲缘（万物生命相通）的宗教伦理追求，经由音律疗愈与“四数圣阵（tetraktys）”升华为对数理和谐秩序的哲学探求。"
+    },
+    {
+      "from": "pythagoras:theme:number-harmony",
+      "to": "pythagoras:theme:limit-unlimited-cosmos",
+      "label": "体系建构",
+      "note": "音程整数比所揭示的“比例造就和谐”，被菲洛劳斯与早期学派推进为以“有限/无限”二原则和数理秩序统摄整个宇宙与天体运行的形而上学。"
+    },
+    {
+      "from": "pythagoras:theme:soul-way-of-life",
+      "to": "pythagoras:theme:school-split-platonism",
+      "label": "学派分流",
+      "note": "历史毕达哥拉斯兼具宗教导师与智者双重遗产，最终催生了偏重口诀戒律的听众派与偏重数学科学推演的数学派之间的路线分化。"
+    },
+    {
+      "from": "pythagoras:theme:limit-unlimited-cosmos",
+      "to": "pythagoras:theme:school-split-platonism",
+      "label": "古典重塑",
+      "note": "早期学派的灵魂不朽、有限/无限原则及几何宇宙和谐经阿基塔斯等人传入雅典学园，深刻塑造了柏拉图《斐多篇》《斐莱布篇》与《蒂迈欧篇》。"
+    }
+  ],
   "works": [
     {
       "id": "pythagoras:work:tradition",
       "title": "毕达哥拉斯早期见证与学派文献",
-      "aliases": [],
-      "year": "前6–前5世纪（后世整理）",
-      "maturity": "guided",
-      "description": "记录早期毕达哥拉斯共同体的灵魂轮回教义、数理和谐论、宇宙秩序观与生活戒律。",
-      "attribution": "本人未著书，需区分早期证词与菲洛劳斯等后学归说",
-      "readingNote": null,
-      "sections": []
+      "aliases": [
+        "Early Pythagorean Testimonia and Fragments",
+        "毕达哥拉斯见证与学派残篇"
+      ],
+      "year": "前6–前4世纪（后世整理）",
+      "maturity": "deep",
+      "description": "严格按史料分层汇编的毕达哥拉斯核心见证与早期学派文献：涵盖前柏拉图时期关于历史毕达哥拉斯灵魂轮回与生活方式的一手证词（DK 14）、亚里士多德《形而上学》A.5 对“万物皆数”与十对立表的系统述评、菲洛劳斯“有限与无限”原话残篇（DK 44），以及听众派/数学派分流与柏拉图学园承继的文献脉络。",
+      "attribution": "历史毕达哥拉斯本人未著书；本条目严格区分早期见证（色诺芬尼、赫拉克利特、希罗多德、柏拉图、亚里士多德，DK 14）、早期学派著者（菲洛劳斯 DK 44、阿基塔斯 DK 47）与晚古新毕达哥拉斯派转述（波菲利、扬布利柯），不将后学或伪作归于本人",
+      "edition": "标准编号 DK 14（毕达哥拉斯）、DK 44（菲洛劳斯）、DK 47（阿基塔斯）、DK 58（早期学派）；权威评注本 Burkert (1972)、Huffman (1993, 2005) 与 Laks & Most, Early Greek Philosophy, Vol. IV (Loeb, 2016)",
+      "source": "https://plato.stanford.edu/entries/pythagoras/",
+      "catalog": "https://plato.stanford.edu/entries/pythagoreanism/",
+      "additionalSources": [
+        {
+          "label": "SEP · Philolaus",
+          "url": "https://plato.stanford.edu/entries/philolaus/"
+        },
+        {
+          "label": "SEP · Archytas",
+          "url": "https://plato.stanford.edu/entries/archytas/"
+        },
+        {
+          "label": "SEP · Aristotle's Metaphysics",
+          "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+        }
+      ],
+      "readingNote": {
+        "title": "文献导读：剥离千年传说之后，历史上的毕达哥拉斯究竟留下了什么？",
+        "summary": "勾股定理证明与完整数学哲学体系并非历史毕达哥拉斯本人的现成著作，但在剥除新毕达哥拉斯派附会后，他作为“哲学生活方式”开创者与早期数理宇宙观激发者的枢纽地位依然无可替代。",
+        "location": "DK 14（早期见证）；亚里士多德《形而上学》A.5 985b23–986b8；菲洛劳斯 DK 44 B1–B6；阿基塔斯 DK 47",
+        "closeReading": "理解“毕达哥拉斯文献”最大的学术功课，是识别古代“归名师祖（ipse dixit，“他亲自说”）”传统造成的史料叠压：1）**为何柏拉图与亚里士多德极为谨慎？** 柏拉图在全部对话中仅提过一次毕达哥拉斯之名（《理想国》600a–b），且只称赞他留下了一种令人敬仰的“生活方式”，只字未提其为数学家；亚里士多德更反复使用谨慎措辞**“所谓毕达哥拉斯派（hoi kaloumenoi Pythagoreioi）”**来指代前 5 世纪后半叶的数理宇宙论者（实指菲洛劳斯一辈），而几乎不把具体数学定理归于毕达哥拉斯本人；2）**晚古传说膨胀**：直到公元 3–4 世纪，新柏拉图主义者波菲利与扬布利柯才把柏拉图《蒂迈欧篇》的数学原理、欧几里得式演绎几何甚至整个哲学史都倒推归功于“神圣毕达哥拉斯”；3）**当代平衡定位**：即便勾股定理的严格公理证明与成熟数学物理学属于学派后人，毕达哥拉斯共同体将“灵魂命运—音律和谐—宇宙秩序（kosmos）”融为一体的原始冲动，依然是西方理性主义与数学哲学最重要的源头之一。",
+        "sources": [
+          {
+            "label": "SEP · Pythagoras §1–§2（The Pythagorean Question）",
+            "url": "https://plato.stanford.edu/entries/pythagoras/"
+          },
+          {
+            "label": "SEP · Pythagoreanism",
+            "url": "https://plato.stanford.edu/entries/pythagoreanism/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "pythagoras:work:tradition:sec:metempsychosis-bios",
+          "kind": "chapter",
+          "name": "DK 14 早期见证·灵魂轮回（Metempsychosis）与禁欲生活方式",
+          "title": "《毕达哥拉斯早期见证与学派文献》DK 14 早期见证·灵魂轮回（Metempsychosis）与禁欲生活方式",
+          "location": "DK 14 A8–A8a（波菲利引第凯阿尔科斯）；色诺芬尼 DK 21 B7；希罗多德《历史》II.123、IV.95；柏拉图《理想国》600a–b",
+          "text": "在全部前柏拉图一手见证中，关于历史毕达哥拉斯最确凿无疑的教义便是**灵魂轮回（metempsychosis）**。与他同时代的诗人哲学家**色诺芬尼**（DK 21 B7）留下了一则著名的讽刺诗见证：毕达哥拉斯途见有人痛打小狗，恻然劝阻道“住手，别打了！我听出它的哀嚎声，那是我一位友人的灵魂”。结合亚里士多德弟子第凯阿尔科斯的综述（DK 14 A8a）与希罗多德的记载，历史毕达哥拉斯的核心信念包含四端：灵魂不朽、灵魂会转入其他种类动物、宇宙事件按周期重演、以及**一切有生命者皆属亲缘（homogenea）**。基于此，他在南意大利克罗顿创立了兼具伦理净化与城邦影响力的社团，以**毕达哥拉斯生活方式（Pythagoreios tropos tou biou）**闻名于世——通过节制饮食、慎言缄默、记忆前世、每日省察以及高度互助的友爱共同体，使灵魂摆脱肉身污染与轮回之苦。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/pythagoras/",
+          "readingNote": {
+            "title": "精读要点：为何“哲学即生活方式”与“灵魂亲缘论”才是历史毕达哥拉斯最硬核的底色？",
+            "summary": "剔除后世神迹与数学附会后，前 5 世纪见证清晰勾勒出一位以灵魂不朽与生命伦理震动希腊世界的宗教—伦理改革者，他直接改变了希腊人对“灵魂（psychē）”的理解。",
+            "location": "色诺芬尼 DK 21 B7；赫拉克利特 DK 22 B40, B129；恩培多克勒 DK 31 B129；柏拉图《理想国》600a–b",
+            "closeReading": "研读早期见证时须留意三则互相印证（且态度截然不同）的同时代人证词：1）**敌对者的旁证最可信**：色诺芬尼嘲笑他认出小狗体内的友人灵魂，赫拉克利特则抨击他“博学多闻却行骗术（kakotechniē）”（DK 22 B129），恰好反证毕达哥拉斯生前确已凭借渊博见识、轮回教义与独特仪轨在希腊世界声名远播；2）**崇敬者的礼赞**：恩培多克勒（DK 31 B129）赞颂一位“掌握无尽心智财富、凝神便能洞察十世二十世万事”的非凡之人（古注多指毕达哥拉斯）；3）**豆类禁忌与纯洁仪式**：口诀（akousmata）中著名的“禁食蚕豆”“不可用铁拨火”等看似古怪的禁忌，连同对肉食的限制（早期见证在“完全素食”与“仅禁特定祭品部位”间有分歧），本质上都服务于灵魂纯洁化与生命亲缘伦理，这也为后来柏拉图《斐多篇》将哲学定义为“练习死亡、净化灵魂”埋下了深层种子。",
+            "sources": [
+              {
+                "label": "SEP · Pythagoras §3（Pythagoras in the Early Evidence）",
+                "url": "https://plato.stanford.edu/entries/pythagoras/"
+              },
+              {
+                "label": "SEP · Ancient Theories of Soul",
+                "url": "https://plato.stanford.edu/entries/ancient-soul/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "pythagoras:work:tradition:sec:harmonics-all-is-number",
+          "kind": "chapter",
+          "name": "亚里士多德《形而上学》A.5 见证·音程数学比例与“万物皆数”考辨",
+          "title": "《毕达哥拉斯早期见证与学派文献》亚里士多德《形而上学》A.5 见证·音程数学比例与“万物皆数”考辨",
+          "location": "亚里士多德《形而上学》A.5 985b23–986a21（DK 58 B4–B5）；参《论天》II.9 290b12–29（天体音乐）",
+          "text": "关于毕达哥拉斯学派最核心的哲学命题，现存最系统的一手见证来自**亚里士多德《形而上学》第一卷第 5 章（985b23–986a21）**。亚里士多德记载，最早专心研习数学并推进之的**“所谓毕达哥拉斯派”**在数的领域里培育成长，进而深信**“数的本原就是一切存在者的本原”**。促使他们迈出这一决定性飞跃的经验契机，首先是声学音律的发现：八度音程对应弦长比 **2:1**、纯五度对应 **3:2**、纯四度对应 **4:3**，而这四个构成基本谐和音程的整数（1、2、3、4）相加恰好等于被学派奉为神圣誓言的“十数圣阵”（tetraktys，1+2+3+4=10）。既然连看似无形流动的音乐和谐都能被简明整数比例完全规定，他们便断言整个苍穹皆是**“和谐与数”**（986a2），乃至构想高速运转的诸天体亦依距离比例奏出凡人习以为常而听不见的**“天体音乐”**（《论天》II.9）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/pythagoreanism/",
+          "readingNote": {
+            "title": "精读要点：学派究竟说的是“万物就是数”还是“万物摹仿数”？亚里士多德为何抓着这点狠批？",
+            "summary": "“万物皆数”是亚里士多德高度浓缩的概括，细查《形而上学》A.5–A.6 可发现他在“事物由数构成”与“事物摹仿数”之间交替表述，并借此批判学派混淆抽象数理与物理质料。",
+            "location": "亚里士多德《形而上学》A.5 985b23–986a21、A.6 987b10–14、N.3 1090a20–35（DK 58 B4–B5）",
+            "closeReading": "精读《形而上学》A.5 须留意三处史料辨伪与哲学关键：1）**铁匠铺音锤传说的证伪**：晚古扬布利柯流传毕达哥拉斯路过铁匠铺听不同重量铁锤敲出和谐音程的故事，现代声学实测早已证明锤重与音高并不呈简单线性整数比，真正可验证的是早期学派（如希帕索斯与菲洛劳斯）用铜盘厚度或单弦琴弦长测出的 1:2、2:3、3:4 比例；2）**“构成”还是“摹仿”的语义摇摆**：亚里士多德有时称该派主张万物“就是数”（质料与形式合一，如正义等于平方数 4、婚姻等于 5），有时在 A.6（987b11）又称万物“摹仿（mimēsis）数”以对比柏拉图的“分有（methexis）”，可见早期毕达哥拉斯派尚未像柏拉图那样将数学实体抽离为独立超验世界，而是视数为嵌在感官万物内部的比例结构；3）**无理数的震撼**：传说希帕索斯发现正方形边长与对角线（√2）不可公度，击碎了“一切量皆可表为整数比”的早期素朴信念，反而迫使希腊数学从算术转向以几何比例为主导（欧多克索斯与欧几里得《几何原本》卷五）。",
+            "sources": [
+              {
+                "label": "SEP · Pythagoreanism §2–§3",
+                "url": "https://plato.stanford.edu/entries/pythagoreanism/"
+              },
+              {
+                "label": "SEP · Aristotle's Metaphysics",
+                "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "pythagoras:work:tradition:sec:limit-opposites-philolaus",
+          "kind": "chapter",
+          "name": "菲洛劳斯 B1–B6 与《形而上学》A.5·有限与无限、十对立表及中央火宇宙",
+          "title": "《毕达哥拉斯早期见证与学派文献》菲洛劳斯 B1–B6 与《形而上学》A.5·有限与无限、十对立表及中央火宇宙",
+          "location": "菲洛劳斯 DK 44 B1–B6（斯托拜乌斯）；亚里士多德《形而上学》A.5 986a22–b8（十对立表）与《论天》II.13 293a18–b1（中央火）",
+          "text": "现存最早以文字成书的毕达哥拉斯学派文献，是与苏格拉底同时代的**菲洛劳斯（Philolaus of Croton, DK 44）**《论自然》残篇。他在开篇 **B1–B2** 确立了学派真正的形而上学基石：**“宇宙中的自然是由无限定者（apeira）与限定者（perainonta）和谐拼合而成的，整个宇宙及其中的一切皆如此。”**在 **B4** 与 **B6** 中他进一步说明，唯有万物拥有**数**方能被认识，而彼此异质的限定者（如边界、形态、比例）与无限定者（如连续质料、虚空、未定音高）绝非自然相容，必须经由**和谐（harmonia）**锁合才能形成有序宇宙。亚里士多德《形而上学》A.5（986a22–26）另记述了学派另一支（可能与阿尔克迈翁呼应）提出的**十组对立表**：**有限/无限、奇/偶、一/多、右/左、男/女、静/动、直/曲、明/暗、善/恶、正方/长方**；同时在宇宙结构上，菲洛劳斯破天荒地将地球移出宇宙中心，设想地球、太阳、月亮、五大行星与恒星天连同隐形的“对地（antichthōn）”（凑满圣数 10）一同环绕中心**“赫斯提亚圣火（中央火）”**运转（《论天》II.13）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/philolaus/",
+          "readingNote": {
+            "title": "精读要点：从“有限/无限”到“中央火”——菲洛劳斯如何把早期数理直觉锻造成严密宇宙论？",
+            "summary": "霍夫曼与布尔克特的考证证明，亚里士多德笔下最具哲学深度的“毕达哥拉斯派”形而上学正脱胎于菲洛劳斯 B1–B6，而非原始神话时代的毕达哥拉斯本人。",
+            "location": "菲洛劳斯 DK 44 B1、B2、B4、B6、B7；亚里士多德《形而上学》A.5 986a22–b8、《论天》II.13 293a18–b1",
+            "closeReading": "精读此节需把握三项极其重要的思想史枢纽：1）**“数”在菲洛劳斯体系中的认识论角色（B4）**：“一切被认识之物皆拥有数，因为没有数就不可能思想或认识任何东西。”菲洛劳斯并没有荒唐地宣称桌子由抽象数字搭成，而是指明宇宙由“限定者”给“无限定者”施以数理边界（恰如乐师按整数比例在连续的音高流中切出清晰音阶），从而使自然变得可理解；2）**十对立表的价值不对称**：十组对立并非平权并列，左列（有限、奇、一、静、明、善、正方）代表秩序与完满，右列（无限、偶、多、动、暗、恶、长方）代表涣散与未定，这种“形式/限定优于质料/无定”的本体论偏好深刻影响了柏拉图《斐莱布篇》与亚里士多德形质论；3）**非地心说的大胆突破**：尽管“中央火”与“对地”仍带有凑足圣数 10 的先验色彩（遭亚里士多德批评“削事实以就理论”），但其敢于打破“大地静止居中”的经验直觉，两千年后竟被哥白尼在《天体运行论》序言中引为地球运动的古典先驱！",
+            "sources": [
+              {
+                "label": "SEP · Philolaus §2–§4",
+                "url": "https://plato.stanford.edu/entries/philolaus/"
+              },
+              {
+                "label": "SEP · Pythagoreanism §3.2",
+                "url": "https://plato.stanford.edu/entries/pythagoreanism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "pythagoras:work:tradition:sec:akousmatikoi-plato-legacy",
+          "kind": "chapter",
+          "name": "听众派与数学派分流·阿基塔斯及对柏拉图《斐多》《蒂迈欧》的深远塑造",
+          "title": "《毕达哥拉斯早期见证与学派文献》听众派与数学派分流·阿基塔斯及对柏拉图《斐多》《蒂迈欧》的深远塑造",
+          "location": "DK 58 C（口诀与两派分流，经扬布利柯《毕达哥拉斯生活方式》81–88 传述）；阿基塔斯 DK 47 B1–B4；柏拉图《斐多篇》61d–67b、《蒂迈欧篇》31c–36d、53c–56c",
+          "text": "毕达哥拉斯去世后，早期共同体内部逐渐显露出两条既有亲缘又互相角力的路线（经亚里士多德佚作《论毕达哥拉斯派》与扬布利柯传述）：一派是**“听众派”（akousmatikoi）**，恪守口耳相传的简短格言与宗教禁戒（akousmata/symbola），以“何为最智慧？数；何为最美？和谐”及日常仪轨维系师门生活纯洁性；另一派是**“数学派”（mathēmatikoi）**，则把先师的和谐直觉推向严密推理科学，在公元前 4 世纪于塔兰托政治家兼杰出数学家**阿基塔斯（Archytas, DK 47）**手中登峰造极——他不仅率先用三维立体曲面交线解出著名的“倍立方问题”，更将**算术、几何、天文与音律**确立为“姊妹学科”（DK 47 B1，即后世中世纪“四艺”源头）。正是经由菲洛劳斯的弟子（《斐多篇》中的辛弥阿斯与刻贝斯）以及亲密挚友阿基塔斯（《第七封信》338c–350a），毕达哥拉斯传统全面涌入雅典学园，塑造了柏拉图笔下的灵魂轮回净化、哲学王的数学阶梯教育（《理想国》卷七），以及《蒂迈欧篇》中巨匠依音律比例调配世界灵魂、以几何直角三角形构筑四元素正多面体的宏伟宇宙蓝图。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/archytas/",
+          "readingNote": {
+            "title": "精读要点：从阿基塔斯的“四姊妹学科”到柏拉图的批判吸收——柏拉图是毕达哥拉斯派吗？",
+            "summary": "柏拉图虽在灵魂不朽、数学教育与几何宇宙论上深得毕达哥拉斯传统滋养，却始终保持批判距离：他在《斐多篇》驳斥了“灵魂即身体和谐”论，并在《理想国》卷七批评学派音律学过于沉溺感官弦音而未升向纯理智辩证法。",
+            "location": "阿基塔斯 DK 47 B1–B3；柏拉图《斐多篇》85e–95a、《理想国》530d–531c、《蒂迈欧篇》35a–36d, 53c–56c",
+            "closeReading": "评估毕达哥拉斯传统对柏拉图及后世西方哲学的塑造，须看清“承继”与“改造”的双重张力：1）**听众派与数学派之争的史料提醒**：布尔克特与霍夫曼提醒，两派互指对方为“冒牌门徒”的记载虽带有后世学派史的整饰，却真实反映了毕达哥拉斯遗产内部“宗教伦理践行”与“纯粹数理探索”的根本张力；2）**柏拉图与阿基塔斯的思想交锋**：柏拉图在《理想国》卷七（530d）直接援引阿基塔斯 B1“天文与音律乃姊妹学科”之说，但紧接着又温和批评毕达哥拉斯派只顾在可听见的琴弦上测量整数比，却不追问“哪些数本身是和谐的，以及为何如此”——柏拉图由此把数学安放在感官世界与“善之理念”之间的桥梁位置；3）**《蒂迈欧篇》的千年转渡**：借着柏拉图《蒂迈欧篇》把几何多面体与音乐比例写入宇宙创生神话，毕达哥拉斯派“自然之书由数学语言写成”的核心信念跨越中世纪，直接点燃了开普勒《宇宙的和谐》与伽利略近代科学革命的火炬。",
+            "sources": [
+              {
+                "label": "SEP · Archytas §2–§4",
+                "url": "https://plato.stanford.edu/entries/archytas/"
+              },
+              {
+                "label": "SEP · Plato's Timaeus",
+                "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

@@ -11,19 +11,81 @@
   "dates": "约前490–约前420",
   "era": "ancient",
   "domain": "epistemology",
-  "maturity": "catalog",
-  "summary": "希腊智者运动最具分量的代表人物。他以“人是万物的尺度”挑起认识论相对主义的经典论战，并从公共教化与城邦德性的角度论证政治技艺可以普遍传授。",
-  "source": "https://plato.stanford.edu/entries/sophists/",
+  "maturity": "deep",
+  "summary": "公元前 5 世纪希腊智者运动的首席代表与民主政治教育家。他生于色雷斯海滨城邦阿布德拉，长期活跃于伯里克利时期的雅典并受托为泛希腊殖民城邦图里伊起草法典。作为首位公开自称“智者（sophistēs）”并收费传授公民德性与公共演说的学者，他以“人是万物的尺度”（DK 80 B1）震撼古典认识论，以《论神》（DK 80 B4）立下西方不可知论先声，以“每件事皆有二对立论述”（DK 80 B6）锻造公共论辩之术，并在柏拉图《普罗泰戈拉篇》的普罗米修斯神话中为雅典民主制提供了罕见的正面哲学辩护。",
+  "scopeNote": "普罗泰戈拉的著作（第欧根尼·拉尔修 9.55 列举《真理》[又名《摧毁性论证》]、《论神》《对立论述》《论辩术》等十余种）已全部亡佚，今日仅存极少数逐字引文（核心即 DK 80 B1、B4、B6a/b）与后世二手转述。研究普罗泰戈拉须高度警觉文献来源的“论战滤镜”：最详尽的阐述见于敌手柏拉图的两篇对话——《泰阿泰德篇》（151e–179b，将“人是万物的尺度”与赫拉克利特流变论捆绑为“知识即知觉”并展开自反驳）与《普罗泰戈拉篇》（320c–328d，借“大演说”生动呈现其公民德性可教论，虽含柏拉图戏剧加工，却公认忠实反映了普罗泰戈拉的民主政治理论）；其余关键见证见于亚里士多德《形而上学》卷四（Γ.4–6）与《修辞学》、第欧根尼·拉尔修卷九（9.50–56）以及怀疑论者塞克斯都·恩披里柯《反学者》卷七与《皮浪主义纲要》卷一。",
+  "source": "https://plato.stanford.edu/entries/protagoras/",
+  "additionalSources": [
+    {
+      "label": "SEP · The Sophists",
+      "url": "https://plato.stanford.edu/entries/sophists/"
+    },
+    {
+      "label": "IEP · Protagoras",
+      "url": "https://iep.utm.edu/protagor/"
+    },
+    {
+      "label": "SEP · Plato on Knowledge in the Theaetetus",
+      "url": "https://plato.stanford.edu/entries/plato-theaetetus/"
+    },
+    {
+      "label": "SEP · Relativism",
+      "url": "https://plato.stanford.edu/entries/relativism/"
+    }
+  ],
+  "corpus": {
+    "note": "普罗泰戈拉原著已全部失传，标准残篇编号通行第尔斯—克兰茨《前苏格拉底残篇》（Die Fragmente der Vorsokratiker，简称 DK，第 80 章：DK 80 A1–30 见证、B1–12 残篇）以及洛布古典丛书最新权威汇编 André Laks & Glenn W. Most《早期希腊哲学》第八卷第 31 章（Early Greek Philosophy Vol. VIII: Sophists Part 1，Harvard UP 2016，简称 LM 31）。主要古代转述文本为柏拉图《泰阿泰德篇》《普罗泰戈拉篇》、第欧根尼·拉尔修《名哲言行录》9.50–56 与塞克斯都·恩披里柯《反学者》M VII.60–64。中文可参看汪子嵩等《希腊哲学史》第二卷及《古希腊罗马哲学》残篇选译。",
+    "references": [
+      {
+        "label": "SEP · Protagoras 主条目",
+        "url": "https://plato.stanford.edu/entries/protagoras/"
+      },
+      {
+        "label": "LacusCurtius · 第欧根尼·拉尔修卷九《普罗泰戈拉传》（Hicks 洛布英译全文）",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/9/Protagoras*.html"
+      },
+      {
+        "label": "MIT Classics · 柏拉图《普罗泰戈拉篇》（Jowett 英译全文）",
+        "url": "https://classics.mit.edu/Plato/protagoras.html"
+      },
+      {
+        "label": "MIT Classics · 柏拉图《泰阿泰德篇》（Jowett 英译全文）",
+        "url": "https://classics.mit.edu/Plato/theatu.html"
+      }
+    ]
+  },
   "keywords": [
     "人是万物的尺度",
-    "相对主义",
-    "公民技艺"
+    "相对主义与现象主义",
+    "神明不可知论",
+    "对立论述",
+    "普罗米修斯神话",
+    "公民德性可教"
+  ],
+  "featuredWorkTitles": [
+    "真理篇与智者传述（残篇）"
   ],
   "themes": [
     {
       "id": "protagoras:theme:measure",
       "title": "人是万物的尺度与相对主义",
-      "guide": "同一阵风对甲寒冷、对乙温暖，现象之真相对于感知者而成立——柏拉图在《泰阿泰德篇》中由此展开“知识即知觉”的深度反驳。",
+      "guide": "以《真理篇》开篇名言“人是万物的尺度”（DK 80 B1）打破前苏格拉底自然哲学追寻超越人类经验之绝对本质的独断传统：同一阵风对甲寒冷、对乙温暖，现象之真相对于感知主体或共同体而成立。这一命题既引来柏拉图《泰阿泰德篇》与亚里士多德《形而上学》的猛烈自反驳，也开启了西方认识论关于相对主义、现象主义与视角标准的持久争鸣。",
+      "workIds": [
+        "protagoras:work:truth"
+      ]
+    },
+    {
+      "id": "protagoras:theme:agnosticism-limits",
+      "title": "神明不可知论与人类认知界限",
+      "guide": "在《论神》开篇残篇（DK 80 B4）中，普罗泰戈拉既未武断宣称“诸神存在”，也未傲慢断言“诸神不存在”，而是以异常冷静的认识论谦卑指出“题材之晦暗”与“人生之短暂”构成人类认知的天然界限。这一悬搁超越神学臆测的理性边界意识，使他成为西方哲学史上首位有案可稽的严格不可知论者。",
+      "workIds": [
+        "protagoras:work:truth"
+      ]
+    },
+    {
+      "id": "protagoras:theme:dissoi-logoi-rhetoric",
+      "title": "对立论述（dissoi logoi）与公共辩术",
+      "guide": "针对城邦公民大会与陪审法庭中充满价值分歧的公共议事场景，普罗泰戈拉首倡“任何事务上都存在两个彼此对立的论述（dissoi logoi）”以及“使较弱的论证变成较强的论证”（DK 80 B6a–B6b）。在敌人眼中这是颠倒黑白的诡辩术，但在民主政治语境下，它实为训练公民从多维视角审慎听证、以更明智有益的公共理由说服同胞的修辞与辩证技艺。",
       "workIds": [
         "protagoras:work:truth"
       ]
@@ -31,24 +93,176 @@
     {
       "id": "protagoras:theme:civic-virtue",
       "title": "公民德性与可教性",
-      "guide": "主张政治与道德并非贵族天生的神秘禀赋，而是依托法律、礼俗与公共教育在城邦生活中习得的共同技艺。",
+      "guide": "面对传统贵族宣称“高贵品格天生靠血统遗传”与苏格拉底质疑“为何贤明政治家常教不出贤明儿子”的双重夹击，普罗泰戈拉在柏拉图《普罗泰戈拉篇》的“大演说”中借普罗米修斯与宙斯分配“敬畏（aidōs）”和“正义（dikē）”的神话，有力论证政治德性是全城邦公民共同分享、依托家庭、学校与法律持续教化而成的公共技艺，为古代民主制度奠定了珍贵的理论基石。",
       "workIds": [
         "protagoras:work:truth"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "protagoras:theme:measure",
+      "to": "protagoras:theme:agnosticism-limits",
+      "label": "尺度划界",
+      "note": "既然人类自身的经验与感知是衡量万物有无与性状的尺度，那么超出短暂人生经验范围的诸神本性自然无从裁断，“万物尺度”与“神明不可知论”在认识论上同根同源。"
+    },
+    {
+      "from": "protagoras:theme:measure",
+      "to": "protagoras:theme:dissoi-logoi-rhetoric",
+      "label": "多维成辩",
+      "note": "正因为不存在脱离具体主体与处境的单一独断视角，同一公共议题在不同公民眼中才呈现截然相反的面向，由此催生出“每件事皆有二对立论述”的公共辩术与修辞训练。"
+    },
+    {
+      "from": "protagoras:theme:dissoi-logoi-rhetoric",
+      "to": "protagoras:theme:civic-virtue",
+      "label": "以辩治邦",
+      "note": "智者的任务并非凭空宣称某种观点比另一种“更绝对为真”，而是像良医改变病人口感一样，借理性演说与公共教育将城邦共同体从有害状况引导向“更佳、更有益”的公民德性。"
+    },
+    {
+      "from": "protagoras:theme:agnosticism-limits",
+      "to": "protagoras:theme:civic-virtue",
+      "label": "转向人间",
+      "note": "悬搁关于诸神形貌与有无的不可解悬案，将哲学目光与城邦立法完全收回到人类共同生活的现实需求上——公民秩序不必依赖神秘神谕，而奠基于普遍分享的敬畏、正义与公共教育。"
+    }
+  ],
   "works": [
     {
       "id": "protagoras:work:truth",
       "title": "真理篇与智者传述（残篇）",
-      "aliases": [],
+      "aliases": [
+        "DK 80",
+        "Truth (Alētheia)",
+        "普罗泰戈拉残篇与传述（DK 80）"
+      ],
       "year": "约前440",
-      "maturity": "guided",
-      "description": "保存“人是万物的尺度”、神明不可知论以及关于城邦政治德性普遍分配的经典神话与论证。",
-      "attribution": "原著失传，核心命题见柏拉图《泰阿泰德篇》《普罗泰戈拉篇》与塞克斯都引述",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "集中整理并精读普罗泰戈拉现存全部核心残篇（DK 80 B1《真理篇》“人是万物的尺度”、B4《论神》不可知论、B6a–b 对立论述与强弱论证）以及柏拉图《普罗泰戈拉篇》“大演说”所保存的普罗米修斯神话与公民德性可教论。全篇严格区分原著逐字残篇与柏拉图、亚里士多德、塞克斯都的论战性二手转述。",
+      "attribution": "普罗泰戈拉原著（《真理》《论神》《对立论述》等）已全数散佚；现存文本仅余 DK 80 极少逐字残篇及柏拉图、亚里士多德、第欧根尼·拉尔修与塞克斯都·恩披里柯的二手传述",
+      "edition": "标准残篇汇编：H. Diels & W. Kranz, Die Fragmente der Vorsokratiker (DK 80)；最新权威双语校本：A. Laks & G. W. Most, Early Greek Philosophy Vol. VIII (Loeb, LM 31)；主要转述文本：Plato Theaetetus & Protagoras, Diogenes Laertius 9.50–56",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/9/Protagoras*.html",
+      "catalog": "https://plato.stanford.edu/entries/protagoras/",
+      "readingNote": {
+        "title": "全编导读：如何卸下“诡辩家”的柏拉图滤镜，公允评估普罗泰戈拉在古典哲学中的真正地位？",
+        "summary": "由于柏拉图取得了后世话语权的压倒性胜利，“智者（Sophist）”一词被永久污名化；回溯 DK 80 残篇与《普罗泰戈拉篇》可见，普罗泰戈拉实为严肃的认识论挑战者与雅典民主制最雄辩的哲学护法。",
+        "location": "DK 80 A1–30, B1, B4, B6a–b；LM 31；Plato Theaetetus 151e–179b & Protagoras 320c–328d；DL 9.50–56",
+        "closeReading": "精读普罗泰戈拉残篇与传述时，必须时刻绷紧两根历史辨析之弦：1）**警惕“柏拉图倒影”的误读**：普罗泰戈拉原著已全毁（晚古传闻雅典人因《论神》焚其书并逐之出境，DL 9.52，但现代史家对此传闻的真伪多存审慎怀疑），我们几乎只能从柏拉图与亚里士多德的批评现场拼凑其主张；值得庆幸的是，柏拉图虽在《泰阿泰德篇》极力摧毁相对主义，却仍在 166a–168c 替普罗泰戈拉写下极为公允犀利的“辩护词”，在《普罗泰戈拉篇》更赋予他长篇恢宏的“大演说”，令其正面伦理政治构想得以存世；2）**四条残篇之间的内在连贯性**：从 B1“人是万物的尺度”、B4“神明不可知”、B6“每件事皆有二对立论述”到普罗米修斯神话中的公民德性普遍分配，贯穿着一条清晰的思想主线——既然不存在超越人类经验与城邦实践的绝对神圣准绳，人就必须在有限生命里依托理性商谈、良善教育与城邦共识来维系公正而有益的共同生活。",
+        "sources": [
+          {
+            "label": "SEP · Protagoras §1–2",
+            "url": "https://plato.stanford.edu/entries/protagoras/"
+          },
+          {
+            "label": "SEP · The Sophists",
+            "url": "https://plato.stanford.edu/entries/sophists/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "protagoras:work:truth:sec:dk-b1-man-measure",
+          "kind": "chapter",
+          "name": "DK 80 B1·“人是万物的尺度”与相对主义/现象主义之争",
+          "title": "《真理篇与智者传述（残篇）》·DK 80 B1·“人是万物的尺度”与相对主义/现象主义之争",
+          "location": "DK 80 B1（《真理》开篇，见柏拉图《泰阿泰德》152a、塞克斯都 M VII.60、DL 9.51）；《泰阿泰德》152a–179b；亚里士多德《形而上学》Γ.4–6 (1007b18–1011b22)",
+          "text": "普罗泰戈拉《真理》（又题《摧毁性论证》）开篇留下古代哲学最广为人知的箴言（DK 80 B1）：**“人是万物的尺度：是存在者何以存在的尺度，也是不存在者何以不存在的尺度。”**柏拉图在《泰阿泰德篇》（152a–c）中以一阵吹来的风阐释此句：同一阵风对甲寒冷、对乙不冷，并非风本身有某种脱离感知的隐藏本性，而是**“事物向我显现为何，对我便是何；向你显现为何，对你便是何”**。柏拉图随即（170a–171c）发动著名的**“自反驳（peritropē）”**攻势：若人人皆为真理尺度，那么反对普罗泰戈拉的人认为“普罗泰戈拉错了”同样为真，于是普罗泰戈拉不得不承认自己的学说是假的！亚里士多德也在《形而上学》卷四直指此说将瓦解非矛盾律。然而在《泰阿泰德》166d–167d 的辩护中，普罗泰戈拉巧妙转进：虽无人比他人更“真”，却有智者如良医般能把人从有害的状态转变为**“更好、更有益（beltiō）”**的状态。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/theatu.html",
+          "readingNote": {
+            "title": "精读要点：DK 80 B1 中的“人（anthrōpos）”是指个体还是人类共同体？柏拉图的“自反驳”真击倒了相对主义吗？",
+            "summary": "“万物尺度”命题的三词（人、万物、是）在希腊原文中均极具多义性，学界围绕“个体感知相对主义”“文化共同体相对主义”与“实用现象主义”争论了两千多年。",
+            "location": "DK 80 B1；Plato Theaetetus 152a–c, 166a–167d, 170a–171c；Sextus Empiricus PH I.216–219 & M VII.60–64",
+            "closeReading": "精读 DK 80 B1 须辨析三层核心学术分歧：1）**“人”的三重解读**：① 柏拉图与塞克斯都采用的**个体感知相对主义**（每个人都是自身冷暖苦甜的最终裁判）；② 现代学者常讨论的**共同体/文化相对主义**（各城邦的习俗法律决定该邦何为公正与高尚，参见《泰阿泰德》167c、172a）；③ **物种人类中心主义**（以“人类”对抗神明或巴门尼德超越感官的纯存在）；2）**柏拉图“自反驳（peritropē）”的逻辑得失（171a–c）**：当代逻辑学家（如迈尔斯·伯尼特 Myles Burnyeat）指出，柏拉图的反驳有一个微妙跳步——严格来说，反对者只能使“普罗泰戈拉是错的”**“对反对者而言为真”**，而未必“绝对为真”；不过如果普罗泰戈拉既想宣称自己的相对主义具有普遍说服力、又想收取高额学费自称比外行更有智慧，他便不得不借助“更好/更有益（167b）”这一客观实用标准来为智者职业辩护，而“何为未来更有益”恰恰成了柏拉图在 177c–179b 击穿全局相对主义的真正突破口；3）**皮浪怀疑论的划界**：塞克斯都（PH I.216–219）明确声明皮浪派绝非普罗泰戈拉派，因为普罗泰戈拉独断地断言“所有表象皆真”，怀疑论者却对一切真相悬搁判断。",
+            "sources": [
+              {
+                "label": "SEP · Protagoras §3 The Man-Measure Doctrine",
+                "url": "https://plato.stanford.edu/entries/protagoras/"
+              },
+              {
+                "label": "SEP · Plato on Knowledge in the Theaetetus",
+                "url": "https://plato.stanford.edu/entries/plato-theaetetus/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "protagoras:work:truth:sec:dk-b4-agnosticism",
+          "kind": "chapter",
+          "name": "DK 80 B4·《论神》开篇与早期希腊不可知论",
+          "title": "《真理篇与智者传述（残篇）》·DK 80 B4·《论神》开篇与早期希腊不可知论",
+          "location": "DK 80 B4（《论神》开篇，见 DL 9.51–52、优西比乌《福音准备》14.3.7、西塞罗《论神性》1.63）",
+          "text": "普罗泰戈拉《论神》（*Peri theōn*）开篇的寥寥数语，被公认为西方哲学史上第一份严密清晰的**不可知论宣言**（DK 80 B4）：**“至于诸神，我既无从知晓他们存在，也无从知晓他们不存在，更无从知晓他们形貌如何；因为妨碍知晓此事的障碍甚多——既有问题本身的晦暗不明（adēlotēs），也有人类生命的短促有限。”**后世传记（DL 9.52；西塞罗《论神性》1.63）相传，雅典公民大会震怒于此言，下令驱逐普罗泰戈拉并在集市当众收缴焚毁其著作。然而细察文义可见，普罗泰戈拉绝非公开宣扬“无神论”的斗士，而是冷静地基于人类感官经验与寿命边界，拒绝在缺乏证据的领域作任何武断肯定或否定。",
+          "editorialPassage": true,
+          "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/9/Protagoras*.html",
+          "readingNote": {
+            "title": "精读要点：DK 80 B4 究竟是无神论伪装，还是“人是万物尺度”的严密认识论推论？",
+            "summary": "普罗泰戈拉对神明存否的悬搁判断，既延续了色诺芬尼批判拟人神观的启蒙脉络，更是 B1 经验尺度原则在超感官领域的必然延伸。",
+            "location": "DK 80 B4；DL 9.51–52；Plato Theaetetus 162d–e；Meno 91e（柏拉图笔下苏格拉底称普罗泰戈拉终生享有盛誉而终）",
+            "closeReading": "精读 DK 80 B4 需留意两项重要史实与哲学辨析：1）**“受审焚书说”的历史疑点**：尽管第欧根尼·拉尔修（9.52）与西塞罗记载普罗泰戈拉因《论神》遭雅典驱逐焚书，但柏拉图在《美诺篇》91e 却明确借苏格拉底之口说，普罗泰戈拉从事智者四十余年直至年近七十去世，“迄今一直享有崇高声望”；许多现代古典学家（如 Burnet、Guthrie）据此怀疑“受审焚书”极可能是后世依据苏格拉底与阿那克萨戈拉的遭遇添油加醋的传说；2）**与 B1“万物尺度”的深层呼应**：既然人类只能依据向自己显现的现象来裁断万物的有无与性质，而诸神既不直接呈现在凡人感官之前（“题材晦暗”），凡人有限的一生又不足以遍历全部经验（“人生短促”），那么关于诸神本体的一切独断论争便天然超出了人类知识边界——在《泰阿泰德篇》162d–e 中，柏拉图甚至借普罗泰戈拉之口嘲讽对手“别把诸神扯进哲学讨论里，不管他们存在与否我都已拒谈他们”，这恰恰彰显了智者运动将伦理政治建立在**世俗人类经验与共识**之上的划时代转向。",
+            "sources": [
+              {
+                "label": "SEP · Protagoras §4 Agnosticism",
+                "url": "https://plato.stanford.edu/entries/protagoras/"
+              },
+              {
+                "label": "IEP · Protagoras",
+                "url": "https://iep.utm.edu/protagor/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "protagoras:work:truth:sec:dk-b6-dissoi-logoi",
+          "kind": "chapter",
+          "name": "DK 80 B6a–B6b·“每件事皆有二对立论述”与“使较弱之理成强”的辩术争论",
+          "title": "《真理篇与智者传述（残篇）》·DK 80 B6a–B6b·“每件事皆有二对立论述”与“使较弱之理成强”的辩术争论",
+          "location": "DK 80 B6a（DL 9.51 首创每件事皆有二对立论述）、DK 80 B6b（亚里士多德《修辞学》2.24, 1402a23 使较弱之理成强）；对照阿里斯托芬《云》112–115 与匿名《双面论述》（Dissoi Logoi）",
+          "text": "第欧根尼·拉尔修 9.51 明确记载，普罗泰戈拉是希腊史上首位宣称**“关于任何事物，都存在两个彼此对立的论述（dyo logous antikeimenous）”**之人（DK 80 B6a），并以此开创了正反双边攻防的辩证与修辞训练法。而亚里士多德在《修辞学》2.24（1402a23）中引述了令普罗泰戈拉饱受千年争议的口号（DK 80 B6b）：他承诺教人**“使较弱的论证变成较强的论证（ton hēttō logon kreittō poiein）”**。在阿里斯托芬《云》的辛辣漫画与雅典保守派眼中，这无异于帮赖账者颠倒是非、把“不正义之理”粉饰成“正义之理”；然而在雅典民主法庭与公民大会的现实语境下，该技艺的本意是训练发言者洞察敌我双方的全部理据，在多数人偏见占上风时替原本处于劣势却更合理有益的主张赢得听众信服。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/protagoras/",
+          "readingNote": {
+            "title": "精读要点：“使较弱之理成强”究竟是无底线的诡辩教程，还是民主法庭不可或缺的“双向听证”艺术？",
+            "summary": "理解 DK 80 B6a–B6b 必须区分两种“弱”与“强”——是道德上的“邪恶胜过正义”，还是说服力上的“处于下风的良善理由击败占优的世俗偏见”。",
+            "location": "DK 80 B6a, B6b；DL 9.51–54；Aristotle Rhetoric 2.24 (1402a23–28)；Plato Theaetetus 167a–c",
+            "closeReading": "细读这组语言与修辞残篇，可见普罗泰戈拉在语言学与公共商谈史上的三重开创：1）**双向论辩（antilogikē / dissoi logoi）的认知价值**：在缺乏绝对客观裁决的城邦决策（如战争与和谈、法案废立）中，强迫学生同时为正反两方撰写最有力的辩词，是破除盲目独断、预判对手反驳的最佳思维体操——不仅希罗多德与修昔底德笔下的成对政治演说深蒙其泽，后世新学园派卡涅阿德斯“正反两日各辩正义”乃至近代法律对抗制审判皆可溯源于此；2）**“使弱理成强”的善意重构（《泰阿泰德》167a–c）**：希腊语 *hēttōn* 与 *kreittōn* 兼有“较弱/较强”与“较劣/较优”双重含义；若结合普罗泰戈拉把智者比作良医的辩护，他声称的并非“助恶害善”，而是改变病态听众对有益之理的抗拒，使原本在庸众眼里显得软弱无力的明智方案获得压倒性说服力；3）**语法与正名研究（orthoepeia）的先驱**：第欧根尼·拉尔修（9.53–54）与亚里士多德亦记述他率先区分了希腊语动词时态、名词词性（阳性、阴性、事物性）与祈祷、提问、回答、命令四种言语行为，堪称西方语言哲学的早期开拓者。",
+            "sources": [
+              {
+                "label": "SEP · Protagoras §5 Antilogic and Making the Weaker Argument Stronger",
+                "url": "https://plato.stanford.edu/entries/protagoras/"
+              },
+              {
+                "label": "SEP · The Sophists §3",
+                "url": "https://plato.stanford.edu/entries/sophists/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "protagoras:work:truth:sec:protagoras-great-speech",
+          "kind": "chapter",
+          "name": "柏拉图《普罗泰戈拉篇》大演说·普罗米修斯神话与公民德性可教论",
+          "title": "《真理篇与智者传述（残篇）》·柏拉图《普罗泰戈拉篇》大演说·普罗米修斯神话与公民德性可教论",
+          "location": "柏拉图《普罗泰戈拉篇》320c–328d（320c–322d 普罗米修斯与宙斯分配敬畏与正义神话；322d–328d 刑罚的威慑教化论与全民德性教育论证）",
+          "text": "面对苏格拉底在《普罗泰戈拉篇》（319a–320b）抛出的尖锐质疑——雅典公民大会讨论造船时只听专家，讨论城邦大政却人人皆可发言，且伯里克利等贤明政治家也教不好自己儿子，足见**政治德性不可教**——普罗泰戈拉发表了古代政治哲学史上光彩夺目的**“大演说”（320c–328d）**。前半以**普罗米修斯神话**破题：厄庇墨透斯误把毛皮利爪全部分给野兽，普罗米修斯虽盗来火种与工匠技艺救济赤裸的人类，人类却因缺乏群居之术而濒临内斗灭绝；宙斯唯恐人类覆亡，遂遣赫耳墨斯将**“敬畏/羞耻（aidōs）”**与**“正义（dikē）”**——不同于只赐给少数人的医术或木工——**平等分配给每一个人**（322c–d），凡完全缺失者便无法在城邦存活。后半随即以理性论证收束：人人都拥有公民德性的基本潜能，且从幼年保姆、诗乐教师到城邦法律的预防性惩戒，全社会无时无刻不在像教母语一样传授德性（323c–328c）；智者的价值，正是把这一共同基座推进得更清晰卓越。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/protagoras.html",
+          "readingNote": {
+            "title": "精读要点：为什么说普罗泰戈拉的“大演说”是留存至今最珍贵的古代雅典民主制哲学辩护？",
+            "summary": "古典大哲（柏拉图、亚里士多德）普遍对雅典直接民主心存疑虑，唯有透过柏拉图笔下普罗泰戈拉的“大演说”，我们才能读到民主平等参政权与预防性刑罚论的雄辩根基。",
+            "location": "Plato Protagoras 320c–322d（神话）, 323c–324c（非报复、面向未来的刑罚观）, 327a–328c（母语与吹笛之喻）",
+            "closeReading": "精读《普罗泰戈拉篇》320c–328d，三处深刻洞见格外耀眼：1）**对“民主专家难题”的绝妙化解（322c–323a）**：苏格拉底试图借“治国应像造船看病一样归专家”来动摇雅典民主根基；普罗泰戈拉机敏回击——工匠技艺只需少数专家分工即可，而维系城邦存续的“敬畏与正义”必须由**全体公民共同分享**，否则城邦根本无法存在；正因人人都已具备政治德性的基本份额，雅典人听取全体公民的政治意见才完全合乎理性；2）**“母语学习”与“吹笛城邦”的精妙类比（327a–328a）**：为何找不到专教德性的单一教师？正如找不到专教希腊母语的单一老师一样，因为整个城邦、家庭与成文法就是最大的德性学校！至于贤人之子有时不如父辈，好比全体国民都从小习笛时，大师之子若天赋平平也未必胜过普通人之子，却依然远胜毫无教化的野人；3）**现代预防性刑罚观的惊人先声（324a–c）**：普罗泰戈拉明确反对盲目向过去复仇的“野兽式惩罚”，主张理性刑罚着眼于未来——旨在矫治犯错者并威慑他人，这本身就是“德性可借教化习得”的最有力社会铁证。",
+            "sources": [
+              {
+                "label": "SEP · Protagoras §6 Ethics and Politics: The Great Speech",
+                "url": "https://plato.stanford.edu/entries/protagoras/"
+              },
+              {
+                "label": "MIT Classics · Plato Protagoras",
+                "url": "https://classics.mit.edu/Plato/protagoras.html"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

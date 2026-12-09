@@ -1127,45 +1127,275 @@ window.philosophyAtlasData = {
       "dates": "约前500–约前428",
       "era": "ancient",
       "domain": "metaphysics",
-      "maturity": "catalog",
-      "summary": "第一位在雅典传授自然哲学的思想家。他提出“万物之中皆有万物之份”解释质变，并首次引入纯粹、独立、具认知能力的“努斯”（理智）作为宇宙旋转与秩序的开端。",
+      "maturity": "deep",
+      "summary": "第一位将爱奥尼亚自然哲学带入雅典城邦的思想家，亦是伯里克利的挚友与导师。面对巴门尼德“存在不生不灭”的严格禁令，他以“万物之中皆有万物之份”与无限可分原理挽救营养转化与感性变化，宣布世间唯有混合与分离而无绝对生灭；更首次把纯粹不混、全知自主的“努斯（Nous，心灵）”与混杂物质彻底区隔，开启了宇宙旋涡动力学，也因未将努斯贯彻为目的论原因而引出柏拉图《斐多篇》与亚里士多德《形而上学》的经典清算。",
+      "scopeNote": "阿那克萨戈拉以清晰散文撰写《论自然》（原书可能仅一卷，柏拉图《申辩篇》26d 提及雅典市场上花一德拉克马即可买到）。现存 22 条公认原话残篇（DK 59 B1–B22，绝大多数由 6 世纪注疏家辛普利丘《亚里士多德〈物理学〉注》逐字引录）与丰富古代见证（DK 59 A1–A117，含柏拉图《斐多篇》97b–99d、亚里士多德《形而上学》A.3–A.4 与《论灵魂》I.2/III.4、希波吕托斯 A42 等）。本条目严格区分 DK 59 B 逐字残篇与 DK 59 A 见证（特别标明“同质体 homoiomerē”系亚里士多德的术语转述而非阿那克萨戈拉残篇原词）。",
       "source": "https://plato.stanford.edu/entries/anaxagoras/",
+      "additionalSources": [
+        {
+          "label": "IEP · Anaxagoras",
+          "url": "https://iep.utm.edu/anaxagoras/"
+        },
+        {
+          "label": "SEP · Presocratic Philosophy",
+          "url": "https://plato.stanford.edu/entries/presocratics/"
+        },
+        {
+          "label": "SEP · Parmenides",
+          "url": "https://plato.stanford.edu/entries/parmenides/"
+        },
+        {
+          "label": "SEP · Aristotle's Metaphysics",
+          "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+        }
+      ],
+      "corpus": {
+        "note": "阿那克萨戈拉现存散文残篇收录于 H. Diels & W. Kranz《前苏格拉底残篇》（DK 59 B1–B22 与 A1–A117）及 André Laks & Glenn W. Most《早期希腊哲学》（Loeb Classical Library Vol. VI / LCL 529, ANAXAG.）。英文权威专题校注本见 Patricia Curd《克拉佐门奈的阿那克萨戈拉：残篇与见证》（Anaxagoras of Clazomenae: Fragments and Testimonia, University of Toronto Press 2007）与 David Sider 希腊文校本；古代核心批评文献见柏拉图《斐多篇》97b–99d 及亚里士多德《形而上学》984b–985a、《论灵魂》III.4 429a18–20。",
+        "references": [
+          {
+            "label": "SEP · Anaxagoras 主条目",
+            "url": "https://plato.stanford.edu/entries/anaxagoras/"
+          },
+          {
+            "label": "IEP · Anaxagoras",
+            "url": "https://iep.utm.edu/anaxagoras/"
+          },
+          {
+            "label": "Curd · A Presocratics Reader (PDF)",
+            "url": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf"
+          },
+          {
+            "label": "MIT Classics · Plato, Phaedo (97b–99d)",
+            "url": "https://classics.mit.edu/Plato/phaedo.html"
+          }
+        ]
+      },
       "keywords": [
-        "努斯",
         "万物含于万物",
-        "自然天文学"
+        "努斯（Nous）",
+        "种子与同质体",
+        "混合与分离",
+        "斐多篇目的论批评",
+        "炽热巨石太阳说"
+      ],
+      "featuredWorkTitles": [
+        "论自然（残篇）"
       ],
       "themes": [
         {
-          "id": "anaxagoras:theme:nous",
-          "title": "努斯（理智）与宇宙秩序",
-          "guide": "不同于混杂的万物，“努斯”最为精微纯粹、独立自足，它启动宇宙旋涡并统筹万物分离，引来柏拉图与亚里士多德对目的论的深层追问。",
+          "id": "anaxagoras:theme:everything-in-everything",
+          "title": "种子说与万物互含",
+          "guide": "为解答“面包与水何以化为毛发与血肉”而不违反无中不能生有的存在律，阿那克萨戈拉提出极端精致的质料结构论：初始混沌中“万物齐聚”，任何细微部分都没有绝对最小值（无限可分），且除努斯外“万物之中皆有万物之份”，一物显现为何种形态取决于其内部占优势的成分。",
           "workIds": [
             "anaxagoras:work:on-nature"
           ]
         },
         {
-          "id": "anaxagoras:theme:everything-in-everything",
-          "title": "种子说与万物互含",
-          "guide": "为解释面包何以转化为血肉毛发而不违背巴门尼德禁令，主张世间任何事物都包含无限可分的各种成分，显现形态取决于占优势的部分。",
+          "id": "anaxagoras:theme:nous",
+          "title": "努斯（理智）与宇宙秩序",
+          "guide": "在万物彼此彻底渗透的混杂世界里，唯有“努斯（Nous，心灵/理智）”纯粹不混、独立自足且拥有关于一切的知识与最大力量。它从一处微点启动宇宙旋涡并不断向外扩散，驱使稠密湿冷与稀薄干热分离排序，首次将理智动因明确引入希腊自然哲学。",
+          "workIds": [
+            "anaxagoras:work:on-nature"
+          ]
+        },
+        {
+          "id": "anaxagoras:theme:mixture-change",
+          "title": "混合分离取代生灭与目的论之争",
+          "guide": "正面回应巴门尼德的存在禁令，在 DK 59 B17 宣告希腊人日常所称的“生成”实为既存成分的混合、“毁灭”实为既成整体的分离。然而他在启动旋涡后即交由机械物理规律自行演进，引发柏拉图《斐多篇》苏格拉底“大失所望”与亚里士多德“机械降神”之经典批评。",
+          "workIds": [
+            "anaxagoras:work:on-nature"
+          ]
+        },
+        {
+          "id": "anaxagoras:theme:epistemology-astronomy",
+          "title": "现象显现与去神化天文学",
+          "guide": "在认识论上提出“感官虽因迟钝无力辨别微细真相，但现象乃不可见者之显现（B21a）”，为从经验推知微观物质结构奠定方法论；在天文学上断定太阳只是“炽热的红热巨石”、月球上有山谷与借光反照且能正确解释日月食，遂在雅典招致“不敬神”起诉而流亡兰普萨库斯。",
           "workIds": [
             "anaxagoras:work:on-nature"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "anaxagoras:theme:mixture-change",
+          "to": "anaxagoras:theme:everything-in-everything",
+          "label": "本体奠基",
+          "note": "若要彻底取消绝对意义上的无中生有而只靠混合分离解释面包化血肉，就必须在质料本体上预设万物内部原本便含有一切成分之微份。"
+        },
+        {
+          "from": "anaxagoras:theme:everything-in-everything",
+          "to": "anaxagoras:theme:nous",
+          "label": "动因突破",
+          "note": "万物齐聚的初始混沌自身静止无序；唯独置身混合之外、纯粹独立的“努斯”才能作为外部推动者打破静止，启动分化万物的宇宙旋涡。"
+        },
+        {
+          "from": "anaxagoras:theme:nous",
+          "to": "anaxagoras:theme:epistemology-astronomy",
+          "label": "机械展开",
+          "note": "努斯引发的高速旋涡把沉重石块卷上高空并借摩擦烧得炽热——这使太阳与星辰被彻底还原为自然物理天体，彻底终结天体神祇崇拜。"
+        },
+        {
+          "from": "anaxagoras:theme:everything-in-everything",
+          "to": "anaxagoras:theme:epistemology-astronomy",
+          "label": "方法支撑",
+          "note": "由于万物微份低于感官分辨阈限（如雪中亦含微黑之水），阿那克萨戈拉必须提出“现象是不可见者的显现（B21a）”，以理性推论穿透感官局限。"
+        }
+      ],
       "works": [
         {
           "id": "anaxagoras:work:on-nature",
           "title": "论自然（残篇）",
-          "aliases": [],
+          "aliases": [
+            "Peri Physeōs",
+            "阿那克萨戈拉残篇（DK 59）"
+          ],
           "year": "约前460",
-          "maturity": "guided",
-          "description": "系统阐述万物互含原理、无限可分性与“努斯”宇宙动因，并主张太阳是炽热巨石而非神祇。",
-          "attribution": "散文残篇主要经辛普里丘斯《物理学注》保存（DK 59）",
+          "maturity": "deep",
+          "description": "雅典古典时代前夜最具哲学影响力的自然哲学散文残篇集。由辛普利丘等保存的 DK 59 B1–B22 完整呈现了“万物含于万物”、无限可分、“努斯（心灵）”启动宇宙旋涡、混合分离取代生灭，以及“现象乃不可见者之显现”与去神化天文学的严密理论构造。",
+          "attribution": "散文原话残篇主要由辛普利丘《物理学注》保存（DK 59 B1–B22），并辅以柏拉图、亚里士多德与希波吕托斯等 DK 59 A 见证",
+          "edition": "Diels-Kranz DK 59 B1–B22 & A1–A117；Laks-Most, Early Greek Philosophy Vol. VI (LCL 529, ANAXAG.)；Patricia Curd (Toronto 2007)",
           "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://plato.stanford.edu/entries/anaxagoras/",
+          "additionalSources": [
+            {
+              "label": "IEP · Anaxagoras",
+              "url": "https://iep.utm.edu/anaxagoras/"
+            },
+            {
+              "label": "MIT Classics · Aristotle, Metaphysics Book I (984b–985a)",
+              "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：回应巴门尼德的极致多元论，以及雅典哲学转向的直接导火索",
+            "summary": "阿那克萨戈拉既用最彻底的“万物互含 + 无限可分”模型捍卫了自然质变，又用“纯粹不混的努斯”撞开了西方心物区分与目的论争辩的大门。",
+            "location": "DK 59 B1–B22 & A42；Plato, Phaedo 97b–99d；Aristotle, Metaphysics A.3–4",
+            "closeReading": "读懂阿那克萨戈拉《论自然》需抓住两条彼此牵制的思想主轴：1）**对巴门尼德的极致保守式回应**：相比恩培多克勒仅设四种基本元素、原子论者将质料削减为无质原子，阿那克萨戈拉拒绝任何“从非 X 变出 X”的质变魔术（据 A46 提问“毛发怎能出自非毛发，血肉怎能出自非血肉？”），宁可设定无限多样的原始对立性质与“种子”永恒共存于每一微小微粒之中，凭借**无限可分性（B3）**与**优势显现原则（B12 结尾）**解释感性世界的多彩变幻；2）**雅典哲学的历史枢纽**：他将自然哲学带入伯里克利时代的雅典，直接震撼了青年苏格拉底——柏拉图《斐多篇》97b–99d 借苏格拉底回忆自己读完此书后因努斯未贯彻“朝向至善的目的论”而大失所望，转而开启“第二次航行”投身理念论；亚里士多德则在《形而上学》A.3 赞其如“醉汉群中的清醒者”，并在《论灵魂》III.4 直接化用其“努斯纯粹不混”来界定人类理智。",
+            "sources": [
+              {
+                "label": "SEP · Anaxagoras",
+                "url": "https://plato.stanford.edu/entries/anaxagoras/"
+              },
+              {
+                "label": "IEP · Anaxagoras",
+                "url": "https://iep.utm.edu/anaxagoras/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "anaxagoras:work:on-nature:sec:everything-in-everything",
+              "kind": "chapter",
+              "name": "DK 59 B1、B3、B4、B6 · “万物含于万物”、无限可分与种子/同质体",
+              "title": "《论自然（残篇）》DK 59 B1、B3、B4、B6 · “万物含于万物”、无限可分与种子/同质体",
+              "location": "DK 59 B1、B3、B4、B6、B10（辛普利丘《物理学注》155,26; 164,17; 34,21; 164,26）",
+              "text": "《论自然》开篇第一句便气势恢宏（DK 59 B1）：“**万物原本齐聚一处（homou panta chrēmata ēn）**，在数量与微细度上皆为无限……万物并聚之时，因微细之故，无一物清晰可辨。”为严守巴门尼德“存在不能无中生有”之戒律，阿那克萨戈拉推出三大联动公设：其一，**无限可分律（B3）**——“在微小者中绝无最小者，总有更小者存在，因为存在者不可能因切割而化为不存在”；其二，**万物互含律（B6、B11）**——“万物之中皆含万物之份（en panti pantos moira enesti）”，任何东西都无法被完全孤立析出；其三，**种子与优势显现律（B4、B12）**——原始混合包含万物之“种子（spermata）”，而一物当前呈现为黄金、面包还是血肉，只取决于其内部占比最多的成分。如此一来，人吃面包长出骨肉，只是面包里原本潜藏的骨肉微份析出聚集而已。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/anaxagoras/",
+              "readingNote": {
+                "title": "精读要点：“种子”到底是什么？为何说“同质体（homoiomerē）”其实是亚里士多德的术语标签？",
+                "summary": "当代前苏格拉底研究早已廓清：阿那克萨戈拉原话残篇只讲“万物/成分（chrēmata）”“对立性质”与“种子（spermata）”，“同质体”一词是亚里士多德用来概括其物质观的后期范畴。",
+                "location": "DK 59 B1, B3, B4, B6; Aristotle, Physics I.4 187a23–b7 & De Caelo III.3 302a28–b5 (DK 59 A43, A45)",
+                "closeReading": "精读本组残篇须把握两项极具学术含金量的辨析：1）**对立性质 vs. 实体质料的学界争论**：B4 既列举湿干、冷热、明暗等对立性质，又提到泥土与“无限多样的种子”。当代学者（如 Curd、Schofield、Vlastos）热议“万物含于万物”里的基本成分究竟是**对立力/性质**（冷热干湿等按不同配比合成骨肉），还是如亚里士多德所转述的**同质体（homoiomerē，即切割后部分与整体同质的金、骨、肉等）**——至少有一点明确：阿那克萨戈拉残篇从未出现 `homoiomerē` 一词，那是亚里士多德在《物理学》I.4 与《论天》III.3 为归类而套用的自创术语；2）**反击芝诺悖论的数学直觉（B3）**：B3 强调“大物与小物包含同等数量的份额”，并借无限可分取消“最小不可分微粒”，显示他已正面回应埃利亚的芝诺关于无限分割导致零体积的悖论。",
+                "sources": [
+                  {
+                    "label": "SEP · Anaxagoras §3",
+                    "url": "https://plato.stanford.edu/entries/anaxagoras/"
+                  },
+                  {
+                    "label": "IEP · Anaxagoras §2–3",
+                    "url": "https://iep.utm.edu/anaxagoras/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "anaxagoras:work:on-nature:sec:nous-vortex",
+              "kind": "chapter",
+              "name": "DK 59 B11–B14 · “努斯（Nous，心灵）”纯粹不混与宇宙漩涡启动",
+              "title": "《论自然（残篇）》DK 59 B11–B14 · “努斯（Nous，心灵）”纯粹不混与宇宙漩涡启动",
+              "location": "DK 59 B11、B12、B13、B14（辛普利丘《物理学注》164,22; 156,13–157,4; 300,31; 157,7）",
+              "text": "在长达二十余行的核心残篇 DK 59 B12 中，阿那克萨戈拉庄严刻画了唯一逃逸出“万物互含律”的最高原则——**努斯（Nous，心灵/理智）**：“其他一切事物皆分有万物之份，唯独**努斯无限、自主（autokrates），不与任何他物相混（memiktai oudeni chrēmati）**，独独自足而存。”为何努斯必须彻底不混？他给出了精妙的认知与支配论证：倘若努斯混杂了哪怕一丝他物，混入之物便会阻碍它，使它无法像纯粹独存时那样主宰一切；正因其“是一切事物中最精微、最纯粹者”，它才拥有关于万物的**全部知识（gnōmēn peri pantos pasan）**与**最大力量**，统筹一切具有灵魂的生命。正是努斯在混沌一点启动了**宇宙旋涡（perichōrēsis）**（B12、B13），旋转由小及大向外扩展，借离心力分离出稀薄炽热的以太与稠密湿冷的土石气云，使宇宙秩序得以展开。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/anaxagoras/",
+              "readingNote": {
+                "title": "精读要点：阿那克萨戈拉的“努斯”是完全非物质的精神实体吗？它如何启发了亚里士多德？",
+                "summary": "B12 把努斯说成“最精微、最纯粹之物”，说明它在空间中延展（B14 称其“存在于万物所在之处”），尚未达到柏拉图或笛卡尔式的纯非广延精神实体，但已确立了“认知者须不混于被认知者”的里程碑原则。",
+                "location": "DK 59 B11–B14; Aristotle, De Anima III.4 429a18–20",
+                "closeReading": "精读 B11–B14 需厘清两重哲学史坐标：1）**“纯粹不混”的深层理由**：B12 的推理同时服务于**宇宙支配**与**认识无蔽**——凡已带有某种特定质料颜色的镜子都会歪曲映象，唯有本身不混任何特定质料的努斯，才能毫无偏私地认识并统摄万物。约一百年后，亚里士多德在《论灵魂》III.4（429a18–20）明确点名援引阿那克萨戈拉：“既然理智思考万物，它正如阿那克萨戈拉所说必须是**不混的（amigē）**，以便主宰万物，也就是说，以便认识万物”；2）**半物质性与二元论门槛**：B12 仍用“最精微（leptotaton）”这类空间物理词汇描述努斯，B14 亦称努斯“至今仍存在于万物所在之处”，表明前苏格拉底思想尚未锻造出纯非空间“精神实体”的概念工具；尽管如此，把“有意识、能认识、施秩序的理智原则”从被动混沌物质中明确抽离，已让阿那克萨戈拉站上了古典心物二元论与理智神学的起点。",
+                "sources": [
+                  {
+                    "label": "SEP · Anaxagoras §4",
+                    "url": "https://plato.stanford.edu/entries/anaxagoras/"
+                  },
+                  {
+                    "label": "MIT Classics · Aristotle, On the Soul Book III (429a)",
+                    "url": "https://classics.mit.edu/Aristotle/soul.3.iii.html"
+                  },
+                  {
+                    "label": "SEP · Aristotle's Psychology §3.3",
+                    "url": "https://plato.stanford.edu/entries/aristotle-psychology/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "anaxagoras:work:on-nature:sec:mixing-teleology-critique",
+              "kind": "chapter",
+              "name": "DK 59 B17 与古代批评 · 混合分离取代生灭及《斐多篇》目的论之争",
+              "title": "《论自然（残篇）》DK 59 B17 与古代批评 · 混合分离取代生灭及《斐多篇》目的论之争",
+              "location": "DK 59 B17（辛普利丘《物理学注》163,18–24）；柏拉图《斐多篇》97b–99d；亚里士多德《形而上学》A.3–A.4（984b15–18, 985a18–21）",
+              "text": "在 DK 59 B17 中，阿那克萨戈拉以近乎宣言的笔调重写了希腊人的存在语言：“**希腊人关于生成（ginesthai）与毁灭（apollusthai）的说法并不正确；因为没有任何事物真正生成或毁灭，它们只是由业已存在的事物混合（symmisgetai）与分离（diakrinetai）而成**。因此，他们理应把生成正确地称作混合，把毁灭称作分离。”这套彻底消除“无中生有”的机械动力学虽完美恪守巴门尼德原则，却在古典雅典激起了最著名的哲学论争：柏拉图在《斐多篇》97b–99d 借苏格拉底之口回忆，自己听闻阿那克萨戈拉宣称“努斯安排并造成一切”时欣喜若狂，满心以为书里会解释大地扁圆或居中皆是“出于至善的最好安排”；谁料买书急读却大失所望——阿那克萨戈拉根本不诉诸努斯的善的目的，仍只用空气、以太、水等机械物理因素作解，宛如把“苏格拉底坐牢拒逃”归因于筋骨关节弯曲而非他对正义的理性抉择。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/phaedo.html",
+              "readingNote": {
+                "title": "精读要点：柏拉图与亚里士多德对阿那克萨戈拉“未用目的论”的批评，对阿那克萨戈拉本人公平吗？",
+                "summary": "两位雅典巨擘都从“目的因（至善）”标准批评他把努斯当作“机械降神”，却反过来映照出阿那克萨戈拉坚持“自然机制自律”的近代科学先驱气质。",
+                "location": "DK 59 B17; Plato, Phaedo 97b–99d; Aristotle, Metaphysics A.3–4 984b15–18 & 985a18–21",
+                "closeReading": "对照细读 B17、《斐多篇》97b–99d 与《形而上学》A.3–4，可见西方科学史上“机械论解释”与“目的论解释”的第一次正面大冲撞：1）**亚里士多德的双重评语**：他在《形而上学》A.3（984b15–18）盛赞阿那克萨戈拉引入努斯作宇宙秩序之因，宛如“在一群胡言乱语的醉汉中突然出现一位清醒的人”；但在 A.4（985a18–21）随即话锋一转，讽刺他仅把努斯当作戏剧里的**“机械降神（mēchanē）”**——唯有在自然原因束手无策时才把努斯拖上舞台充数，其余时候仍一律诉诸质料与机械碰撞；2）**替阿那克萨戈拉辩护的现代视角**：柏拉图在《斐多篇》的失望实质上是一场深刻的**范式分歧**——阿那克萨戈拉的目标本就是用最少的初始介入（努斯启动旋涡并赋予普遍规律）解释全部自然现象，避免每逢风雷日食就搬出神意目的论；这种“初始推动 + 普遍物理定律自行演进”的架构，竟与两千年后笛卡尔和牛顿的自然哲学范式遥相呼应。",
+                "sources": [
+                  {
+                    "label": "MIT Classics · Plato, Phaedo (97b–99d)",
+                    "url": "https://classics.mit.edu/Plato/phaedo.html"
+                  },
+                  {
+                    "label": "MIT Classics · Aristotle, Metaphysics Book I",
+                    "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+                  },
+                  {
+                    "label": "SEP · Anaxagoras §4–5",
+                    "url": "https://plato.stanford.edu/entries/anaxagoras/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "anaxagoras:work:on-nature:sec:phenomena-astronomy",
+              "kind": "chapter",
+              "name": "DK 59 B21、B21a 与 A42 · “现象乃不可见者之显现”与去神化天文学",
+              "title": "《论自然（残篇）》DK 59 B21、B21a 与 A42 · “现象乃不可见者之显现”与去神化天文学",
+              "location": "DK 59 B21、B21a（塞克斯都·恩披里柯《反逻辑学家》I.90, I.140）；DK 59 A42（希波吕托斯《驳异端》1.8.6–10）；柏拉图《申辩篇》26d",
+              "text": "阿那克萨戈拉的微观质料论引发一个尖锐的认识论质问：既然面包里藏着血肉、雪里藏着微黑，为何肉眼全然看不见？在 DK 59 B21 中他以色彩混合实验作答：若把极少量的黑颜料逐滴加入白颜料，视觉因“迟钝微弱（aphaurotēs）”根本察觉不出细微变化，尽管真实比例早已改变。但感官并非毫无用处——在 B21a 中他提出一句响彻古代科学方法论的名言：**“现象乃不可见者之显现（opsis adēlōn ta phainomena）”**（亦获德谟克利特赞赏）。正是凭由可见推知不可见的理性勇气，他在天文学上（DK 59 A42）做出震动雅典的断论：**太阳并非阿波罗神车，而是一块比伯罗奔尼撒半岛还要巨大的炽热红铁或巨石**；月球则由泥土构成、表面有山谷且借反射太阳光发亮，并首次给出月食（地影遮月）与日食（月遮太阳）的正确几何解释。",
+              "editorialPassage": true,
+              "reference": "https://iep.utm.edu/anaxagoras/",
+              "readingNote": {
+                "title": "精读要点：从“太阳是炽热巨石”到雅典不敬神审判——哲学自然主义与城邦宗教的首次正面冲突",
+                "summary": "B21a 确立了希腊经验推理的经典准则，而 A42 去神化天文学则让阿那克萨戈拉成为雅典民主政体下因思想罪受审流亡的先声。",
+                "location": "DK 59 B21, B21a; Hippolytus Ref. 1.8.6–10 (DK 59 A42); Plato, Apology 26d (DK 59 A35)",
+                "closeReading": "精读 B21/B21a 与 A42 须注意两层历史意义：1）**连接感觉经验与理论实体的方法桥梁**：巴门尼德把感官斥为虚妄之路，阿那克萨戈拉则走出一条温和的科学实在论道路——感官自身虽无力直视微观结构（B21），却是理性借以反推不可见机制的唯一经验窗口（B21a），例如他曾借“前 467 年爱戈斯波塔米陨石坠落”这一可见天象佐证天体实为炽热石块构成，又借塞住漏壶顶孔防止水流的空气实验证实虚空并不存在、看不见的空气实为有形物质（A68–A69）；2）**雅典的政治—宗教风暴**：伯里克利的政敌借狄奥佩特斯法案指控阿那克萨戈拉“不信神明并教授天象学说”，迫使其流亡兰普萨库斯终老。数十年后柏拉图《申辩篇》26d 写美勒托斯竟错把“太阳是石头、月亮是泥土”扣到苏格拉底头上，足见阿那克萨戈拉自然主义在雅典公共记忆中留下的震撼回响。",
+                "sources": [
+                  {
+                    "label": "SEP · Anaxagoras §5–6",
+                    "url": "https://plato.stanford.edu/entries/anaxagoras/"
+                  },
+                  {
+                    "label": "IEP · Anaxagoras §4–5",
+                    "url": "https://iep.utm.edu/anaxagoras/"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -1175,26 +1405,81 @@ window.philosophyAtlasData = {
       "shortName": "阿那克西曼德",
       "latin": "Anaximander",
       "aliases": [
-        "阿纳克西曼德"
+        "阿纳克西曼德",
+        "米利都的阿那克西曼德"
       ],
       "born": -610,
       "died": -546,
       "dates": "约前610–约前546",
       "era": "ancient",
       "domain": "metaphysics",
-      "maturity": "catalog",
-      "summary": "米利都学派最具抽象魄力的思想家。他指出具体元素相互克制，不能充当终极本原，转而提出不具特定性质的“无定者”（apeiron），并首次以几何对称性解释大地悬空不坠。",
+      "maturity": "deep",
+      "summary": "米利都学派最具理论魄力的思想家，亦是希腊第一位撰写散文自然论著、绘制世界地图并留下西方哲学最早原话残篇（DK 12 B1）的先驱。他直击泰勒斯“水说”的内在困境：任何特定元素若具有无限性都会吞噬其余对立物，故终极本原必须是不具限定性质的“无定者（apeiron）”。他更以“按时间秩序偿付不义”阐释宇宙均衡法则，以纯粹空间对称性破除大地需物理支撑的直觉，并提出生物自湿润环境演化而来的早期自然史猜想。",
+      "scopeNote": "阿那克西曼德所著散文论著（后世题为《论自然》）已散佚，现存唯一获学界普遍确认的逐字原话残篇为辛普利丘《物理学注》24,17–21（转引泰奥弗拉斯托《自然哲学家意见》）所保留的 DK 12 B1，其余思想皆经由亚里士多德（《物理学》III.4、《论天》II.13）、希波吕托斯（《驳异端》1.6）、伪普鲁塔克（《杂记》2）、埃提乌斯与肯索里努斯等 DK 12 A 见证传世。本条目严格区分唯一 B1 原话残篇与 A 类二手见证，绝不扩编伪造不存之分卷。",
       "source": "https://plato.stanford.edu/entries/presocratics/",
+      "additionalSources": [
+        {
+          "label": "IEP · Anaximander",
+          "url": "https://iep.utm.edu/anaximander/"
+        },
+        {
+          "label": "SEP · Principle of Sufficient Reason",
+          "url": "https://plato.stanford.edu/entries/sufficient-reason/"
+        },
+        {
+          "label": "SEP · Simplicius",
+          "url": "https://plato.stanford.edu/entries/simplicius/"
+        },
+        {
+          "label": "SEP · Doxography of Ancient Philosophy",
+          "url": "https://plato.stanford.edu/entries/doxography-ancient/"
+        }
+      ],
+      "corpus": {
+        "note": "阿那克西曼德是希腊最早以散文撰写宇宙论著作的哲学家（后世常称《论自然》Peri physeōs），也是古代最早绘制已知世界地图与立日晷测二至二分者之一。标准引证依据 H. Diels & W. Kranz《前苏格拉底残篇》（DK 12 A1–A30, B1–B5，其中仅 B1 为公认逐字核心残篇）及 André Laks & Glenn W. Most《早期希腊哲学》（Loeb Classical Library Vol. II / LCL 525, ANAXIM.）；经典专题研究见 Charles H. Kahn《阿那克西曼德与希腊宇宙论的起源》（Anaximander and the Origins of Greek Cosmology, 1960）。",
+        "references": [
+          {
+            "label": "SEP · Presocratic Philosophy",
+            "url": "https://plato.stanford.edu/entries/presocratics/"
+          },
+          {
+            "label": "IEP · Anaximander",
+            "url": "https://iep.utm.edu/anaximander/"
+          },
+          {
+            "label": "MIT Classics · Aristotle, Physics Book III (203b)",
+            "url": "https://classics.mit.edu/Aristotle/physics.3.iii.html"
+          },
+          {
+            "label": "MIT Classics · Aristotle, On the Heavens Book II (295b)",
+            "url": "https://classics.mit.edu/Aristotle/heavens.2.ii.html"
+          }
+        ]
+      },
       "keywords": [
-        "无定者",
-        "对称平衡",
-        "宇宙秩序"
+        "无定者（apeiron）",
+        "时间秩序与偿付不义",
+        "悬空大地",
+        "对称充足理由",
+        "对立分离",
+        "生物湿润演化"
+      ],
+      "featuredWorkTitles": [
+        "论自然（残篇与见证）"
       ],
       "themes": [
         {
           "id": "anaximander:theme:apeiron",
           "title": "无定者与对立生成",
-          "guide": "若本原是水或火等有限元素，其无限性将吞噬其余元素；万物必须生自无定形的“无定者”，并按时间秩序彼此偿还僭越。",
+          "guide": "针对泰勒斯以具体元素“水”作本原的缺陷，阿那克西曼德指出冷热、干湿等具体对立物彼此克制，若某一方无限则必将毁灭他者；因此万物唯有生自既无空间边界又无定性限定的“无定者（apeiron）”，经永恒运动分离出对立物而生成有序宇宙。",
+          "workIds": [
+            "anaximander:work:on-nature"
+          ]
+        },
+        {
+          "id": "anaximander:theme:cosmic-justice",
+          "title": "时间秩序与宇宙正义（DK 12 B1）",
+          "guide": "在西方哲学留存最早的散文原话（DK 12 B1）中，阿那克西曼德借城邦司法隐喻刻画自然规律：万物从何生成亦必复归于彼，诸对立物（如夏之炽热与冬之严寒）按“时间的裁定”彼此偿付过度僭越的不义罚款，将宇宙转化为受非人格正义法则支配的动态平衡体系。",
           "workIds": [
             "anaximander:work:on-nature"
           ]
@@ -1202,24 +1487,205 @@ window.philosophyAtlasData = {
         {
           "id": "anaximander:theme:cosmos-symmetry",
           "title": "宇宙对称与大地悬空",
-          "guide": "摒弃“大地浮于水上”的支撑预设，主张大地居于宇宙正中、与各方等距，因无任何理由偏向一侧而自然保持静止。",
+          "guide": "彻底抛弃“大地浮于水上”或“倚靠支柱”的朴素支撑预设，提出圆柱形大地居于宇宙几何正中、与周边天体火轮四面等距，因无任何理由偏向某一侧而自然悬空静止——这一推理被誉为思想史上最早的“对称性充足理由”论证。",
+          "workIds": [
+            "anaximander:work:on-nature"
+          ]
+        },
+        {
+          "id": "anaximander:theme:zoogony-nature",
+          "title": "自然气象与生物起源猜想",
+          "guide": "将去神话的自然解释贯彻至气象与生命史：雷电源自云层破裂与风气冲撞，而非宙斯霹雳；最早的生物在太阳蒸发湿润泥沼时裹于棘皮外壳中诞生，人类因婴儿期漫长无法独立存活，必曾寄生于鱼形水生生物体内发育成熟后才登陆繁衍。",
           "workIds": [
             "anaximander:work:on-nature"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "anaximander:theme:apeiron",
+          "to": "anaximander:theme:cosmic-justice",
+          "label": "法则化",
+          "note": "从无定者中分离出的冷热干湿诸对立物之所以不会永久吞并彼此，正是因为它们服从 DK 12 B1 所宣告的“按时间秩序相互偿付不义”的动态正义平衡。"
+        },
+        {
+          "from": "anaximander:theme:apeiron",
+          "to": "anaximander:theme:cosmos-symmetry",
+          "label": "几何展开",
+          "note": "无定者包围一切、不偏不倚的均匀背景，使宇宙不再需要一个“下方”的物理托底，从而在概念上解放出以几何等距维系悬空大地的革命性空间观。"
+        },
+        {
+          "from": "anaximander:theme:cosmic-justice",
+          "to": "anaximander:theme:cosmos-symmetry",
+          "label": "平衡同构",
+          "note": "时间维度上对立力量的交替偿付（季节与元素消长）与空间维度上大地居中的等距均势，共同体现阿那克西曼德以“理性均势（isonomia）”替代神明威权的宇宙观。"
+        },
+        {
+          "from": "anaximander:theme:apeiron",
+          "to": "anaximander:theme:zoogony-nature",
+          "label": "演化延伸",
+          "note": "既然天空星辰与气象风雷皆由冷热干湿的自然分离生成，生命与人类起源亦无需神明捏土造人，而是同一自然演化过程在湿润与日光作用下的延续。"
+        }
+      ],
       "works": [
         {
           "id": "anaximander:work:on-nature",
           "title": "论自然（残篇与见证）",
-          "aliases": [],
+          "aliases": [
+            "Peri Physeōs",
+            "阿那克西曼德残篇与见证（DK 12）"
+          ],
           "year": "约前550",
-          "maturity": "guided",
-          "description": "阐述“无定者”本原、冷热干湿对立分离的宇宙演化机制，以及生物自湿润环境演化而来的早期自然史假说。",
-          "attribution": "希腊最早散文哲学著作，现仅存辛普里丘斯引录的残篇及后世见证",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "西方最早的散文自然哲学论著遗存。现存唯一公认原话残篇（DK 12 B1）与亚里士多德、辛普利丘、希波吕托斯等古代见证，完整呈现出“无定者”本原论、时间正义法则、悬空圆柱大地与几何天轮模型，以及生物自湿润环境演化的自然史假说。",
+          "attribution": "希腊最早散文哲学著作；原书已佚，仅存辛普利丘转引的 DK 12 B1 原话残篇及 DK 12 A 古代见证",
+          "edition": "Diels-Kranz DK 12 A1–A30, B1；Laks-Most, Early Greek Philosophy Vol. II (LCL 525, ANAXIM.)；Kirk-Raven-Schofield 第 3 章",
+          "source": "https://classics.mit.edu/Aristotle/physics.3.iii.html",
+          "catalog": "https://iep.utm.edu/anaximander/",
+          "additionalSources": [
+            {
+              "label": "SEP · Presocratic Philosophy",
+              "url": "https://plato.stanford.edu/entries/presocratics/"
+            },
+            {
+              "label": "MIT Classics · Aristotle, On the Heavens Book II",
+              "url": "https://classics.mit.edu/Aristotle/heavens.2.ii.html"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：西方哲学第一句留存散文背后的“宇宙法治”革命",
+            "summary": "阿那克西曼德把米利都自然哲学推向第一次真正抽象化飞跃：他不仅以“无定者”超越可感单一元素，更首次用几何比例、司法正义与自然演化构建出一整套自洽的宇宙体系。",
+            "location": "DK 12 B1 & A9–A30；LM Vol. II (LCL 525) ANAXIM.",
+            "closeReading": "精读阿那克西曼德须把唯一原话残篇（DK 12 B1）与古代见证（DK 12 A9–A30）拼合成四重递进结构：1）**抽象本原的诞生（A9, A15）**：拒绝把水或火等具体物当作终极根基，创造出不可直感却为逻辑所必设的“无定者（apeiron）”；2）**自然规律的司法原型（B1）**：自然界不再受神明任意意志摆布，而由诸对立物“按时间秩序相互偿付不义”的平等法则统治；3）**空间革命（A11, A26）**：大地不再需要沉于海底或立于神肩，而是凭居中对称悬空于无边空间之内，开启了后世数理天文学的空间想象；4）**统一自然史（A10, A30）**：从宇宙火轮破裂到湿润泥沼孕育生命乃至人类祖先登陆，全盘采用一致的自然因果链条。这份思想格局使阿那克西曼德堪称古希腊第一位体系化的自然科学家。",
+            "sources": [
+              {
+                "label": "IEP · Anaximander",
+                "url": "https://iep.utm.edu/anaximander/"
+              },
+              {
+                "label": "SEP · Presocratic Philosophy §2.2",
+                "url": "https://plato.stanford.edu/entries/presocratics/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "anaximander:work:on-nature:sec:b1-cosmic-justice",
+              "kind": "chapter",
+              "name": "DK 12 B1 · “按时间秩序相互偿付不义的惩罚”——西方哲学最早原话",
+              "title": "《论自然（残篇与见证）》DK 12 B1 · “按时间秩序相互偿付不义的惩罚”——西方哲学最早原话",
+              "location": "DK 12 B1（辛普利丘《亚里士多德〈物理学〉注》24,13–21，转引泰奥弗拉斯托）",
+              "text": "公元 6 世纪新柏拉图主义注疏家辛普利丘转引泰奥弗拉斯托的记载，保存了西方哲学史上公认最早的散文原话（DK 12 B1）：“万物由之生成的东西，亦必按必然性复归毁灭于彼；因为**它们按时间的秩序（kata tēn tou chronou taxin），为各自的不义（adikia）相互偿付惩罚与赔偿**。”辛普利丘特意评注说阿那克西曼德此处“采用了颇具诗意的措辞”。这段惊人的句子并非表达宗教原罪论，而是以希腊城邦法庭的民事偿付比喻自然界冷与热、干与湿、昼与夜、夏与冬的交替消长：每当盛夏炽热过度扩张侵占寒冷领地，便构成对宇宙均势的“僭越（不义）”，随后必在时间法官的裁定下以冬寒退缩的方式予以偿还。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/simplicius/",
+              "readingNote": {
+                "title": "精读要点：B1 中的“不义”究竟指个体背离无定者的存在原罪，还是诸对立物彼此间的越界？",
+                "summary": "19 世纪尼采与海德格尔曾赋予 B1 浓厚的形而上学悲剧色彩，但现代语文学细读（尤其是“相互”allēlois 一词）表明它讲的是宇宙内部对立要素之间的动态正义平衡。",
+                "location": "Simplicius, In Phys. 24,13–21 (DK 12 A9 + B1)",
+                "closeReading": "精读 DK 12 B1 有三处决定性的文本细节：1）**引文起止界线**：现代学界（如 Kahn、KRS）普遍确认，至少“因为它们按时间的秩序为各自的不义相互偿付惩罚与赔偿”属于阿那克西曼德逐字原话，前半句“万物由之生成亦必复归于彼”则可能是泰奥弗拉斯托的转述与原话交织；2）**关键副词“相互（allēlois）”**：若“不义”是指个体从无定者中分化出来本身即罪孽（尼采在《希腊悲剧时代的哲学》与早期浪漫派常作此解），偿付对象理应是无定者，而不会是“相互（彼此之间）”。“相互”一词确凿证明：发生侵夺与赔偿的是**平等并立的诸对立物**（热与冷、干与湿），没有哪一方能永久独霸宇宙；3）**法律隐喻孕育自然律**：自然法则（nomos / dikē）最初正是从希腊城邦公共契约与司法正义的词汇中脱胎而出的。",
+                "sources": [
+                  {
+                    "label": "IEP · Anaximander §2",
+                    "url": "https://iep.utm.edu/anaximander/"
+                  },
+                  {
+                    "label": "SEP · Presocratic Philosophy §2.2",
+                    "url": "https://plato.stanford.edu/entries/presocratics/"
+                  },
+                  {
+                    "label": "SEP · Simplicius",
+                    "url": "https://plato.stanford.edu/entries/simplicius/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "anaximander:work:on-nature:sec:apeiron-arche",
+              "kind": "chapter",
+              "name": "DK 12 A9、A11、A15 · “无定者（apeiron）”本原论与对立分离",
+              "title": "《论自然（残篇与见证）》DK 12 A9、A11、A15 · “无定者（apeiron）”本原论与对立分离",
+              "location": "DK 12 A9（辛普利丘《物理学注》24,13–25）；DK 12 A11（希波吕托斯《驳异端》1.6.1–2）；DK 12 A15（亚里士多德《物理学》III.4 203b3–15）",
+              "text": "泰奥弗拉斯托称阿那克西曼德是首位使用“本原（archē）”一词命名世界根基的人，但他断然否定了泰勒斯以具体元素“水”为本原的方案。据亚里士多德《物理学》III.4（203b3–15，DK 12 A15）与 III.5（204b22–29）转述，他的核心推理极为犀利：水、火、土、气等具体元素彼此对立克制（水湿灭火、火热干水），**如果其中某一种具体元素是无限的，它早已将其他元素彻底吞噬殆尽**；况且“为了使生成永不枯竭”，万物之源必须无穷无尽。因此，本原只能是超越一切特定性质的**“无定者（to apeiron）”**——它无始无终、不朽不灭（希波吕托斯 A11 称其“永恒且永不衰老”）、“包围一切并掌管一切”，在永恒运动中把冷与热、湿与干等对立物“分离出来（apokrinesthai）”，构成周而复始的有序世界。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/physics.3.iii.html",
+              "readingNote": {
+                "title": "精读要点：“apeiron”究竟是空间上的“无限”、性质上的“无定”，还是两者的合一？",
+                "summary": "阿那克西曼德首次以纯逻辑反证法推导出不可直接感知的理论实体——这一步标志着哲学从感性经验质料跃向抽象理性建构。",
+                "location": "Aristotle, Physics III.4 203b3–15 (DK 12 A15) & III.5 204b22–29; Simplicius In Phys. 24,13–25 (DK 12 A9)",
+                "closeReading": "精读无定者（apeiron）见证需辨清三层学术争论：1）**词义双重性**：希腊词 `apeiron`（a- 否定前缀 + peras 边界/界限）既指空间与时间上的“无边无际”，又指内部性质上的“无固定规定性（既非水亦非火）”，正是因为缺乏内部限定界线，它才能作为中立母体公平孕育一切对立物；2）**“分离（apokrisis）”而非质变**：与后来阿那克西美尼用“气之稀散与凝聚”解释元素转化不同，阿那克西曼德更强调对立物（冷热、干湿）从无定者中“分离析出”，这为后来阿那克萨戈拉的“万物分离”留下了早期思想伏笔；3）**“无定者即神圣”（A15）**：亚里士多德指出阿那克西曼德称无定者“不死不灭、包围并掌管一切，故此即为神圣（to theion）”，这标志希腊神学开始脱离荷马人格神而与宇宙终极自然原则合流。",
+                "sources": [
+                  {
+                    "label": "MIT Classics · Aristotle, Physics Book III",
+                    "url": "https://classics.mit.edu/Aristotle/physics.3.iii.html"
+                  },
+                  {
+                    "label": "IEP · Anaximander §2",
+                    "url": "https://iep.utm.edu/anaximander/"
+                  },
+                  {
+                    "label": "SEP · Presocratic Philosophy §2.2",
+                    "url": "https://plato.stanford.edu/entries/presocratics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "anaximander:work:on-nature:sec:suspended-earth",
+              "kind": "chapter",
+              "name": "DK 12 A11、A26 · 悬空大地、天体火轮与对称充足理由雏形",
+              "title": "《论自然（残篇与见证）》DK 12 A11、A26 · 悬空大地、天体火轮与对称充足理由雏形",
+              "location": "DK 12 A26（亚里士多德《论天》II.13 295b10–16）；DK 12 A10–A11（伪普鲁塔克《杂记》2；希波吕托斯《驳异端》1.6.3–5）",
+              "text": "科学史家常将阿那克西曼德的大地模型誉为人类历史上最具颠覆性的空间概念革命之一。针对泰勒斯“大地浮于水上”所引发的“水又靠何物承托”之无穷追问，亚里士多德在《论天》II.13（295b10–16，DK 12 A26）记载阿那克西曼德给出了惊人的解答：**大地不受任何外物支撑，凭空悬于宇宙正中**；“因为处于中心并与周边各方保持等距（homoiotēs）的事物，绝无理由向上移动而非向下或向四周移动，又不可能同时朝相反方向运动，故必然保持静止。”希波吕托斯（A11）与伪普鲁塔克（A10）补充了他的几何宇宙图景：大地呈宽为高三倍的鼓状圆柱体，人类居于其顶面；外围环绕由浓雾包裹的巨大火轮（比例据称依次为地球直径的 9、18、27 倍），火轮上的透气孔即是人类所见的星辰、月亮与太阳，孔口开合则导致月相盈亏与日月食。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/heavens.2.ii.html",
+              "readingNote": {
+                "title": "精读要点：从“向上/向下”绝对方向到几何等距——这为何是“充足理由律”的最早闪现？",
+                "summary": "阿那克西曼德不仅解放了大地的底部空间，使太阳得以在夜晚从大地“下方”绕行，更首次用纯粹的逻辑对称性（无偏向理由）取代了直观的物理支撑。",
+                "location": "Aristotle, De Caelo II.13 295b10–16 (DK 12 A26); Hippolytus, Ref. 1.6.3–5 (DK 12 A11)",
+                "closeReading": "细读 DK 12 A26 与 A11 可见三项深远突破：1）**充足理由律与对称论证的先声**：两千多年后莱布尼茨正式定名的“充足理由律”在此已有清晰雏形——没有不对称的充分原因，物体便不能破坏对称而偏向任何一侧。亚里士多德虽在《论天》295b16–296a23 以“饥渴等距者岂不饿死（后世布里丹之驴的原型）”和“火置中心也该静止”反驳他，却恰恰印证了该论证纯属理性推理；2）**“下坠”直觉的相对化**：放弃“下方必有托底”意味着空间不再存在宇宙统一的绝对“下方”，天体得以围绕大地作完整 360 度圆周运行；3）**数理宇宙模型的开端**：以圆柱 3:1 比例及火轮 9/18/27 整数倍数刻画宇宙尺度，首次尝试用统一几何结构把握整个天球，直接通向后世毕达哥拉斯派与柏拉图《斐多篇》108e–109a（苏格拉底明确借用这一等距悬空论证说明球形大地居中静止）。",
+                "sources": [
+                  {
+                    "label": "MIT Classics · Aristotle, On the Heavens Book II",
+                    "url": "https://classics.mit.edu/Aristotle/heavens.2.ii.html"
+                  },
+                  {
+                    "label": "SEP · Principle of Sufficient Reason §1",
+                    "url": "https://plato.stanford.edu/entries/sufficient-reason/"
+                  },
+                  {
+                    "label": "IEP · Anaximander §3",
+                    "url": "https://iep.utm.edu/anaximander/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "anaximander:work:on-nature:sec:zoogony",
+              "kind": "chapter",
+              "name": "DK 12 A10、A11、A30 · 生物起源与人类自然演化猜想",
+              "title": "《论自然（残篇与见证）》DK 12 A10、A11、A30 · 生物起源与人类自然演化猜想",
+              "location": "DK 12 A10（伪普鲁塔克《杂记》2）；DK 12 A11（希波吕托斯《驳异端》1.6.6）；DK 12 A30（埃提乌斯 5.19.4；肯索里努斯《论生日》4.7；普鲁塔克《席间谈》730e）",
+              "text": "阿那克西曼德不仅用风气撕裂云层来自然化解释雷电（A11、A23），更将非神话的演化视角推展至生命与人类起源。据埃提乌斯（5.19.4）、肯索里努斯（4.7）与伪普鲁塔克（《杂记》2，DK 12 A10、A30）等多重见证，他主张**最早的生物是在太阳蒸腾原始湿润泥沼时于水中诞生的**，起初全身包裹着带刺的树皮状硬壳；随着年岁增长，它们登上较干燥的陆地，外壳干裂剥落，随即转入另一种陆地生活方式。针对人类起源，他提出一项极具洞察力的经验推理：其他动物生下不久便能自行觅食，唯独人类婴儿需要漫长的哺乳与照料，因此**最初的人类绝不可能以现今这种脆弱形态独立存活**；相反，人类必曾孕育在形似鲨鱼的水生鱼类体内，直至发育到足以自食其力时才破腹登岸。",
+              "editorialPassage": true,
+              "reference": "https://iep.utm.edu/anaximander/",
+              "readingNote": {
+                "title": "精读要点：阿那克西曼德是“达尔文前驱”吗？如何准确评价古代自然演化猜想？",
+                "summary": "他并未提出基于变异与自然选择的现代进化论，但其“从人类婴儿脆弱性反推物种形态变迁”的推理展示了惊人的经验观察力与统一自然史意识。",
+                "location": "Pseudo-Plutarch Strom. 2 (DK 12 A10); Hippolytus 1.6.6 (DK 12 A11); Aëtius 5.19.4 & Censorinus 4.7 (DK 12 A30)",
+                "closeReading": "解读 DK 12 A10 与 A30 应把握“既不夸大、亦不低估”的学术分寸：1）**避免把古代自然发生说硬贴成达尔文主义**：阿那克西曼德设想的是湿润大地在阳光加热下自发产生裹壳原始生物（与古代“自然发生”观念相近），且鱼形宿主更像是保护胚胎成长的过渡胎囊，而非跨越千万年的基因突变与物种分支演化；2）**其真正震撼之处在于彻底的历史化与自然化问题意识**：他拒绝接受“人类自古即如此由神一次性造出”的静态创世图景，敏锐抓住“人类漫长幼年期”这一生物学事实作为经验前提，运用反证法推导出**生命必曾经历从水生到陆生、从异形宿主到现代人体的环境适应过渡**——这种把地球干化过程与生命形态变迁紧密相连的思维方式，使希腊自然哲学早在前 6 世纪便已萌发“自然史”的雏形。",
+                "sources": [
+                  {
+                    "label": "IEP · Anaximander §5",
+                    "url": "https://iep.utm.edu/anaximander/"
+                  },
+                  {
+                    "label": "SEP · Presocratic Philosophy §2.2",
+                    "url": "https://plato.stanford.edu/entries/presocratics/"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -9746,59 +10212,272 @@ window.philosophyAtlasData = {
       "shortName": "德谟克利特",
       "latin": "Democritus",
       "aliases": [
-        "阿布德拉的德谟克利特"
+        "阿布德拉的德谟克利特",
+        "Democritus of Abdera"
       ],
       "born": -460,
       "died": -370,
       "dates": "约前460–约前370",
       "era": "ancient",
       "domain": "metaphysics",
-      "maturity": "catalog",
-      "summary": "古代原子论的集大成者。他与留基伯大胆承认“虚空”的存在，认为万物由无数不可分割的原子在虚空中碰撞结合而成，并率先提出颜色、滋味只是感官“约定”，实在唯有原子与虚空。",
+      "maturity": "deep",
+      "summary": "古代原子论的集大成者，与前辈留基伯共同铸就了西方机械自然哲学的古典范式。为回应巴门尼德“无中不能生有、非存在不可存在”的铁律，他把永恒不变的实在化为无数不可分割的“原子（atomon）”，又大胆赋予“虚空（kenon）”以实在性，仅凭形状、秩序与位置在机械漩涡中的碰撞重组解释无限宇宙的生成；他率先区分感官“约定”与客观“实在”，并以节制适度、免于焦虑的“心灵欢愉（euthymia）”奠定了自然主义伦理学的先声。",
+      "scopeNote": "德谟克利特生于色雷斯海岸的阿布德拉，比苏格拉底略年轻却常被传统归入前苏格拉底自然哲学传统，传称周游埃及、巴比伦且享高寿。后世罗马编目家色拉绪洛斯曾将他名下涵盖物理、数学、音乐、伦理与语言学的数十部著作整理为十三组四联剧，然而全部整书均已失传；更重要的是，自亚里士多德起，古代学说志往往把先驱**留基伯（Leucippus, DK 67）**与**德谟克利特（DK 68）**合传，两人关于原子基本原理的归属（如《大世界系统》多归留基伯、《小世界系统》归德谟克利特）难以彻底剥离。本条目严格依据 DK 68 A 组见证与 B 组残篇（兼明留基伯 DK 67 合传边界），绝不伪造已佚整书。",
       "source": "https://plato.stanford.edu/entries/democritus/",
+      "additionalSources": [
+        {
+          "label": "SEP · Leucippus",
+          "url": "https://plato.stanford.edu/entries/leucippus/"
+        },
+        {
+          "label": "SEP · Ancient Atomism",
+          "url": "https://plato.stanford.edu/entries/atomism-ancient/"
+        },
+        {
+          "label": "SEP · Primary and Secondary Qualities in Early Modern Philosophy",
+          "url": "https://plato.stanford.edu/entries/qualities-prim-sec/"
+        },
+        {
+          "label": "SEP · Ancient Ethical Theory",
+          "url": "https://plato.stanford.edu/entries/ethics-ancient/"
+        }
+      ],
+      "corpus": {
+        "note": "通行编目为 Diels-Kranz《前苏格拉底残篇》DK 67（留基伯）与 DK 68（德谟克利特：A1–A169 古代见证，B0a–B309 残篇，其中约二百余条伦理格言经斯托拜乌斯与“德谟克拉底斯箴言集”保存，部分真伪在学界仍有细致甄别）。权威双语研究本包括 C. C. W. Taylor, The Atomists: Leucippus and Democritus (1999) 及最新洛布古典丛书 Laks & Most, Early Greek Philosophy, Vol. VII (2016), Atomists。中文通行汪子嵩等《希腊哲学史》第一卷及苗力田主编《古希腊哲学》所收原子论残篇译文。",
+        "references": [
+          {
+            "label": "SEP · Democritus 主条目（Sylvia Berryman）",
+            "url": "https://plato.stanford.edu/entries/democritus/"
+          },
+          {
+            "label": "SEP · Ancient Atomism（Sylvia Berryman）",
+            "url": "https://plato.stanford.edu/entries/atomism-ancient/"
+          },
+          {
+            "label": "SEP · Leucippus（Sylvia Berryman）",
+            "url": "https://plato.stanford.edu/entries/leucippus/"
+          }
+        ]
+      },
       "keywords": [
         "原子与虚空",
-        "机械必然",
-        "约定与实在"
+        "埃利亚回应",
+        "机械漩涡必然性",
+        "影象感知论",
+        "约定与实在",
+        "心灵欢愉"
+      ],
+      "featuredWorkTitles": [
+        "大世界系统与伦理残篇"
       ],
       "themes": [
         {
           "id": "democritus:theme:atoms-void",
-          "title": "原子与虚空的机械自然观",
-          "guide": "既保留巴门尼德式的永恒不变实体（微小原子），又引入虚空为运动让出空间，以纯机械碰撞而非神圣目的解释宇宙生成。",
+          "title": "原子与虚空对埃利亚禁令的破局",
+          "guide": "直面巴门尼德与芝诺关于“非存在不存在”“无限分割导致悖论”的双重夹击，留基伯与德谟克利特既为每一颗微小原子保留了巴门尼德式不生不灭、充实不可分的属性，又大胆宣布“虚空（无）”并不比“充实（有）”更不实在，以纯几何的形状、秩序与位置差异还原世间万象。",
+          "workIds": [
+            "democritus:work:atomism"
+          ]
+        },
+        {
+          "id": "democritus:theme:vortex-necessity",
+          "title": "机械漩涡、无限世界与无目的必然性",
+          "guide": "拒斥阿那克萨戈拉的“努斯（心智）”与柏拉图、亚里士多德的神圣目的论，原子论主张宇宙绝非为任何善好目的而设计：无数原子在无限虚空中因碰撞反弹自然卷起机械漩涡（dinē），同类相聚形成无数兴灭更替的世界，一切生成皆循机械必然性（anankē）展开。",
           "workIds": [
             "democritus:work:atomism"
           ]
         },
         {
           "id": "democritus:theme:convention-reality",
-          "title": "感官约定与理性真知",
-          "guide": "名言“甜是约定，苦是约定，热是约定，冷是约定，颜色是约定；实在唯有原子与虚空”，提前两千年预告近代第一性与第二性之分。",
+          "title": "影象感知、“约定 vs 实在”与真假二知",
+          "guide": "借物体表面持续脱落的原子薄膜“影象（eidōla）”撞击感官来解释视觉与认知，由此推导出惊世骇俗的认识论鸿沟：甜苦冷热与色彩只是感官互动的“约定（nomōi）”，真正实在的唯有原子与虚空（B9、B125）；感官仅提供“暗昧之知”，唯理智方能穿透表象获得“合法之知”（B11）。",
           "workIds": [
             "democritus:work:atomism"
           ]
         },
         {
           "id": "democritus:theme:cheerfulness",
-          "title": "节制与心灵欢愉",
-          "guide": "伦理残篇主张幸福不在于外物占有，而在于灵魂的适度、节制与免于焦虑的“欢愉”（euthymia），启发伊壁鸠鲁伦理学。",
+          "title": "节制欢愉（Euthymia）与城邦政治伦理",
+          "guide": "伦理残篇不诉诸来世赏罚或神意威吓，而是将人生至善定为灵魂平稳安宁、节制适度的“欢愉（euthymia）”或“安泰（euestō）”（B3、B191）；强调内在羞耻与自我律己胜过畏惧法律，在政治上珍视民主城邦的自由与公民和谐（B251–B252），直接开启伊壁鸠鲁伦理学先河。",
           "workIds": [
             "democritus:work:atomism"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "democritus:theme:atoms-void",
+          "to": "democritus:theme:vortex-necessity",
+          "label": "宇宙展开",
+          "note": "确立不可分原子与虚空的本体前提后，原子论无需神明或目的因，仅靠碰撞反冲与漩涡分选即可自然推出无限宇宙的机械生成。"
+        },
+        {
+          "from": "democritus:theme:atoms-void",
+          "to": "democritus:theme:convention-reality",
+          "label": "认识论推论",
+          "note": "既然客观实在只有无色无味的几何原子与虚空，感官呈现的甜苦色彩便必然退居“约定”层面，从而引出“影象”机制与暗昧/合法二知之辨。"
+        },
+        {
+          "from": "democritus:theme:convention-reality",
+          "to": "democritus:theme:cheerfulness",
+          "label": "祛魅导引",
+          "note": "洞穿感官表象与对死后冥府的虚妄恐惧，正是引导灵魂摆脱过度欲望摇摆、回归节制与平稳“欢愉（euthymia）”的理智基础。"
+        },
+        {
+          "from": "democritus:theme:vortex-necessity",
+          "to": "democritus:theme:cheerfulness",
+          "label": "宿命张力",
+          "note": "机械必然性支配整个自然界与灵魂原子，这与伦理残篇呼唤自主克制、以教化重塑本性（B33）之间构成微妙张力，也是后世伊壁鸠鲁引入“原子偏斜”的直接动因。"
+        }
+      ],
       "works": [
         {
           "id": "democritus:work:atomism",
           "title": "大世界系统与伦理残篇",
-          "aliases": [],
+          "aliases": [
+            "Great World-System and Ethical Fragments",
+            "原子论与伦理残篇",
+            "小世界系统与论欢愉残篇"
+          ],
           "year": "约前420",
-          "maturity": "guided",
-          "description": "勾勒古代原子论的物理学、认识论区分以及节制欢愉的实践伦理。",
-          "attribution": "原著宏富却已散佚，主要经亚里士多德、泰奥弗拉斯托斯与斯托拜乌斯保存（DK 68）",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "汇集古代原子论的物理学、认识论与实践伦理核心文献。涵盖原子与虚空对埃利亚学派的本体破局、机械漩涡与无目的必然性宇宙论、影象流出感知机制与“约定 vs 实在”的认识论张力，以及以心灵欢愉与城邦民主为核心的伦理残篇。",
+          "attribution": "留基伯（《大世界系统》多归其名下，DK 67）与德谟克利特（《小世界系统》《论准则》《论欢愉》等，DK 68）原著均已散佚；物理学与感知论主要经亚里士多德、泰奥弗拉斯托斯、塞克斯都与辛普利丘见证（A 组）保存，认识论与伦理格言主要经塞克斯都、盖伦、斯托拜乌斯保存（B 组）",
+          "edition": "标准编号 DK 67（留基伯）与 DK 68（德谟克利特）；权威校注本 C. C. W. Taylor (1999) 与 Laks & Most, Early Greek Philosophy, Vol. VII (Loeb, 2016)",
+          "source": "https://plato.stanford.edu/entries/democritus/",
+          "catalog": "https://plato.stanford.edu/entries/atomism-ancient/",
+          "additionalSources": [
+            {
+              "label": "SEP · Leucippus",
+              "url": "https://plato.stanford.edu/entries/leucippus/"
+            },
+            {
+              "label": "SEP · Ancient Skepticism（德谟克利特与怀疑论渊源）",
+              "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+            }
+          ],
+          "readingNote": {
+            "title": "文献导读：如何理清留基伯合传、亚里士多德转述与德谟克利特伦理残篇的文本边界？",
+            "summary": "德谟克利特生前著述等身却无一完整传世，解读时既须辨明物理见证中留基伯与德谟克利特的合传脉络，也须审慎检验斯托拜乌斯所录大批伦理箴言如何与原子物理学相契。",
+            "location": "DK 67 A–B；DK 68 A1, A37, A47, A66, A135；B3, B6–B11, B125, B171, B191, B251–B252",
+            "closeReading": "进入德谟克利特精读前须掌握三点文本背景：1）**留基伯与德谟克利特的合传传统**：亚里士多德在《形而上学》A.4（985b4）与《论生灭》I.8（325a23）中常将“留基伯与他的同伴德谟克利特”并举，学界通常视留基伯提出原子与虚空的基础纲领（及唯一明确归其名下的 DK 67 B2 必然性残篇），而德谟克利特将其全面拓展至宇宙学、光学、生物学、认识论与伦理政治全领域；2）**物理依赖 A 组见证、伦理依赖 B 组残篇的不对称**：柏拉图在全部对话中对德谟克利特只字不提，反而由亚里士多德及其高徒泰奥弗拉斯托斯（《论感觉》）为原子论物理学留下了最系统、虽然带有批判立场的见证；3）**历史长波影响**：其物理学经伊壁鸠鲁与卢克莱修改造复兴于 17 世纪机械论科学革命，其“约定 vs 实在”直接预告伽利略与洛克的第一/第二性质之分，马克思的博士论文更专论《德谟克利特的自然哲学和伊壁鸠鲁的自然哲学的差别》。",
+            "sources": [
+              {
+                "label": "SEP · Democritus §1–§2",
+                "url": "https://plato.stanford.edu/entries/democritus/"
+              },
+              {
+                "label": "SEP · Ancient Atomism",
+                "url": "https://plato.stanford.edu/entries/atomism-ancient/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "democritus:work:atomism:sec:atoms-void-eleatic",
+              "kind": "chapter",
+              "name": "A37 与《论生灭》见证·原子与虚空对埃利亚存在论的破局",
+              "title": "《大世界系统与伦理残篇》A37 与《论生灭》见证·原子与虚空对埃利亚存在论的破局",
+              "location": "DK 68 A37（辛普利丘引亚里士多德《论德谟克利特》）；亚里士多德《论生灭》I.8 325a23–b5 与《形而上学》A.4 985b4–20",
+              "text": "亚里士多德在《论生灭》I.8（325a23–b5）一针见血地指出，原子论诞生于对埃利亚学派的正面接招。巴门尼德与麦里梭宣称“若无虚空则不可能运动，而虚空即非存在，故存在唯一不动”，留基伯与德谟克利特既尊重“真正存在者不生不灭、无质变、无内部空隙”的埃利亚标准，又祭出惊人的概念反转：他们称充实的**原子（atomon，不可切割者）**为“有（den）”，称**虚空（kenon）**为“无（mēden）”，却宣称**“有并不比无更加存在”**（ou mallon to den ē to mēden einai，见《形而上学》985b8、DK 68 B156）。据此，每一颗微小原子皆如一座微缩的巴门尼德球体，坚固永恒、绝无内在裂痕；而虚空作为真实存在的空隙间隔，既划清了无数原子的边界，也为它们永恒位移、碰撞、缠结提供了空间。按亚里士多德 A37 与《形而上学》见证，原子本身毫无色彩冷热，彼此仅凭**形状（rhysmos，如 A 与 N）、秩序（diathigē，如 AN 与 NA）与位置（tropē，如 Z 与 N）**三项几何差异，便足以化生万千复合体。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/democritus/",
+              "readingNote": {
+                "title": "精读要点：德谟克利特的原子是“物理不可分”还是“数学不可分”？",
+                "summary": "通过把唯一不变存在“打碎成无穷多颗原子”并把虚空合法化，原子论以极简本体论一次性回应了巴门尼德的不生不灭禁令与芝诺的无限分割悖论。",
+                "location": "亚里士多德《论生灭》I.8 325a23–b5、《形而上学》A.4 985b4–20；DK 68 A37、B156",
+                "closeReading": "精读此见证须辨清两项关键学理争议：1）**“不可分（atomon）”的双重含义**：学界长期争论德谟克利特的原子究竟只是因绝对坚固、内部不含虚空而**物理上不可切割**（如费雷、柏瑞曼倾向此解，亦合《论生灭》325a29），还是连**几何概念上也不可再分**以避开芝诺 B1–B2 悖论（如弗拉斯托斯、萨德利所论）；但可以确定的是，在德谟克利特笔下原子不仅拥有无穷多样的形状（带钩、圆滑、棱角等），理论上甚至可以有很大尺寸（A47），这与后来伊壁鸠鲁限制原子形状种类并引入“最小理论部分”形成鲜明对照；2）**“虚空”的革命意义**：在巴门尼德把“非存在”等同于绝对虚无后，原子论首次把“非物体性的空旷空间”从逻辑虚无中解救出来，成为近代牛顿绝对空间观念的远古先声。",
+                "sources": [
+                  {
+                    "label": "SEP · Democritus §2（Atomist Doctrine）",
+                    "url": "https://plato.stanford.edu/entries/democritus/"
+                  },
+                  {
+                    "label": "SEP · Ancient Atomism §2",
+                    "url": "https://plato.stanford.edu/entries/atomism-ancient/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "democritus:work:atomism:sec:vortex-necessity",
+              "kind": "chapter",
+              "name": "留基伯 B2 与 A1/A47/A66·机械漩涡、必然性与多重宇宙生成",
+              "title": "《大世界系统与伦理残篇》留基伯 B2 与 A1/A47/A66·机械漩涡、必然性与多重宇宙生成",
+              "location": "DK 67 B2（留基伯《论努斯》）；DK 68 A1（第欧根尼 IX.44–45）、A40（希波吕托斯）、A47、A66–A69",
+              "text": "留基伯唯一确凿传世的原话残篇（DK 67 B2）奠定了早期原子论的因果铁律：**“没有任何事物无缘无故地发生，一切皆出于理据与必然性（ek logou te kai hyp' anankēs）。”**德谟克利特彻底承袭并展开了这套无目的机械宇宙学（DK 68 A1、A40、A66）：在无限虚空中，无数原子自永恒以来便持续运动、彼此撞击反弹；当大批原子在某片区域汇聚碰撞，便自发卷起一场巨大的**宇宙漩涡（dinē）**。在漩涡筛选作用下，“同类趋向同类”（DK 68 B164，恰如海浪将圆卵石与长卵石分别冲聚在沙滩不同地带，或筛子将扁豆、大麦与小麦自然分堆），笨重迟缓的大原子沉聚中心结成大地，轻捷圆滑的小原子被挤向外缘化为天火与星辰。由此生成的并非唯一神圣宇宙，而是无数大小各异、有的无日月、有的无水木、不断诞生又碰撞毁灭的**无限世界（apeiroi kosmoi）**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/democritus/",
+              "readingNote": {
+                "title": "精读要点：亚里士多德为何一方面指责原子论“听任偶然”，一方面又指责它“只讲必然”？",
+                "summary": "原子论中“必然（anankē）”与“自发/偶然（automaton）”看似矛盾，实则共同指向同一靶子——彻底驱逐宇宙生成中的神圣意图与目的因。",
+                "location": "DK 67 B2；DK 68 A1、A40、A66–A69、B164（对照亚里士多德《物理学》II.4 196a24–35 与《形而上学》A.4 985b19）",
+                "closeReading": "理解原子论的机械论特质须辨析三处要点：1）**“必然”与“偶然”的真实兼容**：亚里士多德在《物理学》II.4 批评德谟克利特把天体漩涡归于“自发/偶然”（automaton），并非指原子论主张无因随机，而是按亚里士多德的目的论标准，凡**不为了某种善好目的（telos）**而发生的过程都叫“偶然”；在德谟克利特自己看来，每一颗原子的撞击轨迹完全由先前的机械碰撞与形状严格决定（即必然性），既无神灵设计，也无神秘外力；2）**与伊壁鸠鲁的重量下落之别**：据阿埃提乌斯等见证（A47），德谟克利特尚未像伊壁鸠鲁那样把“自上而下的绝对重力坠落”当作原子的原生运动，原子的永恒震荡与碰撞并无绝对上下方向，只在漩涡内部才分出向心与离心；3）**哲学史的分水岭**：这套取消目的论的解释纲领遭到柏拉图《蒂迈欧篇》与亚里士多德目的论自然哲学的全面压制，却在两千年后成为伽利略、笛卡尔与波义耳近代机械论物理学的思想远祖。",
+                "sources": [
+                  {
+                    "label": "SEP · Democritus §3（Cosmology and Causation）",
+                    "url": "https://plato.stanford.edu/entries/democritus/"
+                  },
+                  {
+                    "label": "SEP · Leucippus",
+                    "url": "https://plato.stanford.edu/entries/leucippus/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "democritus:work:atomism:sec:eidola-epistemology",
+              "kind": "chapter",
+              "name": "B6–B11、B125 与 A135·影象感知论、“约定 vs 实在”与暗昧/合法二知",
+              "title": "《大世界系统与伦理残篇》B6–B11、B125 与 A135·影象感知论、“约定 vs 实在”与暗昧/合法二知",
+              "location": "DK 68 B6–B11（塞克斯都 M VII.135–140）、B125（盖伦《论医学经验》）、A135（泰奥弗拉斯托斯《论感觉》49–83）",
+              "text": "既然宇宙唯有无色无味的原子与虚空，我们为何能看见红花、尝到蜂蜜之甜？据泰奥弗拉斯托斯《论感觉》（A135）详述，德谟克利特以纯物理接触解释一切感知：万物表面不断脱落极细微的原子薄膜**“影象”（eidōla）**，在空气中压印变形后撞入眼睛与灵魂中圆滑迅捷的火性原子，遂产生视觉；甜味源于圆润适中的原子轻抚舌面，酸涩苦味则源于尖锐带钩的原子撕扯口腔。由此，德谟克利特在 **B9** 与 **B125** 写下震动古今的名言：**“按约定（nomōi）有甜，按约定有苦，按约定有热、有冷、有颜色；但在实在（eteēi）中，唯有原子与虚空。”**在 **B11** 中，他随之划出两种认识：视觉、听觉、嗅觉、味觉与触觉皆属**“暗昧之知”（skotiē gnōmē）**；当感官因对象过于细微而失效时，唯有凭借更精微器官切入原子层面的理智判断，方为**“合法之知”（gnēsiē gnōmē）**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/democritus/",
+              "readingNote": {
+                "title": "精读要点：“可怜的心智，你从我们这里取得证据，却要推翻我们？”——德谟克利特是怀疑论者吗？",
+                "summary": "盖伦所存 B125 精彩呈现了感官对理智的反唇相讥：如果原子论彻底剥夺了感官的真实性，依赖感官现象建立的原子论本身又岂能幸免？",
+                "location": "DK 68 B6–B11（塞克斯都 M VII.135–140）、B117（真理在深渊）、B125（盖伦）、A135（泰奥弗拉斯托斯）",
+                "closeReading": "精读德谟克利特认识论最精彩处，在于他本人早已清醒地察觉到机械还原论的内在悖论：1）**B125 的戏剧性自嘲**：德谟克利特先借理智宣告甜苦色彩皆属约定、唯有原子与虚空实在，紧接着却让**感官开口反击理智**：“可怜的心智（talaina phren），你从我们这里借取证据，却反过来想推翻我们？你的推翻正是你自己的倾覆！”这表明德谟克利特绝非天真的教条还原论者，而是比近代哲学家早两千年便触及了“科学实在论如何依赖经验表象自我证成”的难题；2）**并非彻底皮浪怀疑论**：尽管塞克斯都·恩披里柯极力征引 B6–B10 与 B117（“我们其实一无所知，因为真理深藏在深渊之中”）把德谟克利特拉入怀疑论阵营，B11 的“合法之知”明确肯定了理智从感官现象推知底层原子结构的能力；3）**近代回响**：B9/B125 将颜色滋味降为感官相互作用的产物、仅将几何形状与运动保留给客观实在，直接成为伽利略《试金者》与洛克《人类理智论》卷二第 8 章“第一性质与第二性质”区分的古典源头。",
+                "sources": [
+                  {
+                    "label": "SEP · Democritus §4（Epistemology and Perception）",
+                    "url": "https://plato.stanford.edu/entries/democritus/"
+                  },
+                  {
+                    "label": "SEP · Primary and Secondary Qualities",
+                    "url": "https://plato.stanford.edu/entries/qualities-prim-sec/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "democritus:work:atomism:sec:euthymia-politics",
+              "kind": "chapter",
+              "name": "B3、B171、B191 与 B251–B252·心灵欢愉、内在律己与民主城邦",
+              "title": "《大世界系统与伦理残篇》B3、B171、B191 与 B251–B252·心灵欢愉、内在律己与民主城邦",
+              "location": "DK 68 B3、B33、B171、B191、B244、B251–B252、B264（斯托拜乌斯《选集》保存）",
+              "text": "与传统把唯物论歪曲为粗鄙享乐主义的成见相反，德谟克利特遗留的大批伦理残篇展现出一种克己、清醒而温和的人文气度。在传为《论欢愉》开篇的 **B3** 与长段核心残篇 **B191** 中，他确立人生最高境界为**“欢愉”（euthymia）**：它源自**“享乐的适度与生活的匀称（symmetriē）”**，因为过度与不足都会在灵魂中掀起剧烈震荡，令心灵失衡焦躁；人们不应嫉妒权贵富豪，而应常思比自己更困苦者并量力而行。在 **B171** 中他点破幸福之所在：**“幸福（eudaimoniē）不住在牛羊之中，也不住在黄金之中；灵魂才是命运守护神（daimōn）的居所。”**他提倡“在独处时比在众人面前更懂得自我敬畏”（B244、B264），认为教化能重塑人的第二本性（B33），并在政治上留下古代难得的民主赞歌：**“民主制下的贫穷，胜过君主们所谓幸福的奴役，恰如自由胜过奴役。”**（B251）",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/democritus/",
+              "readingNote": {
+                "title": "精读要点：德谟克利特的伦理学与原子物理学究竟有没有内在联系？",
+                "summary": "学界曾长期争论德谟克利特的伦理格言是否只是与原子物理学无关的日常格言集，但从 B191 的“灵魂剧烈运动”与 B33 的“重塑构型”可见，二者存在深刻的隐秘呼应。",
+                "location": "DK 68 B3、B33、B171、B191、B244、B251–B252、B264、B297",
+                "closeReading": "细读德谟克利特伦理残篇需把握两层学术洞察：1）**物理学与伦理学的隐秘桥梁**：弗拉斯托斯等学者敏锐指出，B191 描述过度与不足造成灵魂“剧烈运动（megalas kinēsias）”从而丧失欢愉，B33 称教化“重塑人（metarhythmizei，与原子的形状/构型 rhysmos 同源）并借此造就本性”，可见在德谟克利特眼中，灵魂的宁静欢愉在物理底层正对应着灵魂原子运动节奏的匀称谐调；此外，B297 指出许多人因不了解身体终将解体、编造死后受罚神话而终生惶恐，已直接预告了伊壁鸠鲁“以原子物理学消除死亡恐惧”的疗法；2）**独立于神意的内在良知与城邦意识**：德谟克利特不仅把“灵魂自尊”（B264：纵使无人知晓亦不作恶）确立为道德准绳，而且不同于后世退隐花园的伊壁鸠鲁，他高度重视城邦公共事务（B252：“城邦治理良好乃最大支柱，城邦安则万事安”），为古典希腊自然主义公民伦理留下了独特范本。",
+                "sources": [
+                  {
+                    "label": "SEP · Democritus §5（Ethics and Politics）",
+                    "url": "https://plato.stanford.edu/entries/democritus/"
+                  },
+                  {
+                    "label": "SEP · Epicurus",
+                    "url": "https://plato.stanford.edu/entries/epicurus/"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -11277,19 +11956,65 @@ window.philosophyAtlasData = {
       "dates": "约前494–约前434",
       "era": "ancient",
       "domain": "metaphysics",
-      "maturity": "catalog",
-      "summary": "回应巴门尼德挑战的多元自然哲学家。他主张水、火、土、气“四根”本身不生不灭，宇宙中一切生成与毁灭不过是四根在“爱”（结合）与“争”（分离）两种宇宙力量支配下的聚散循环。",
+      "maturity": "deep",
+      "summary": "西西里阿克拉加斯集自然哲学家、六音步哲理诗人、医师与宗教净化先知于一身的奇才。为回应巴门尼德“存在不生不灭”的严苛论证，他首创永恒不变的“四根”（火、气、水、土）作为质料根基，并将动力因明确分离为“爱（结合）”与“争（分离）”两大宇宙力量，描绘宇宙在圆球统一与完全分裂之间周期循环；同时以“流射孔道”与“同类相知”建立早期感知生理学，又在《净化篇》以堕落精灵轮回与禁绝血祭素食戒律呼应宇宙之爱。",
+      "scopeNote": "恩培多克勒以荷马式六音步史诗体写作，传世原话残篇高达约 450 行（DK 31 B1–B153），在前苏格拉底诸家中存诗最丰。传统文献（如第欧根尼·拉尔修）多将其诗分为自然哲学诗《论自然》（Peri physeōs）与宗教净化诗《净化篇》（Katharmoi），然而 1994 年鉴定、1999 年由 Alain Martin 与 Oliver Primavesi 校勘发表的**斯特拉斯堡纸草本**（P. Strasb. gr. Inv. 1665–1666，含约 74 行残诗，直接衔接 DK 31 B17 等物理诗句并融入精灵哀叹母题）极大动摇了“两诗彻底割裂”的旧见，促使现代学界重新审视其宇宙物理学与灵魂净化伦理的内在统一。本条目严格区分 DK 31 B 原诗残篇、斯特拉斯堡纸草新证与 DK 31 A 古代见证。",
       "source": "https://plato.stanford.edu/entries/empedocles/",
+      "additionalSources": [
+        {
+          "label": "IEP · Empedocles",
+          "url": "https://iep.utm.edu/empedocles/"
+        },
+        {
+          "label": "SEP · Presocratic Philosophy",
+          "url": "https://plato.stanford.edu/entries/presocratics/"
+        },
+        {
+          "label": "SEP · Parmenides",
+          "url": "https://plato.stanford.edu/entries/parmenides/"
+        },
+        {
+          "label": "SEP · Aristotle's Natural Philosophy",
+          "url": "https://plato.stanford.edu/entries/aristotle-natphil/"
+        }
+      ],
+      "corpus": {
+        "note": "恩培多克勒原诗残篇标准引证见 H. Diels & W. Kranz《前苏格拉底残篇》（DK 31 B1–B153 与 A1–A98）、André Laks & Glenn W. Most《早期希腊哲学》（Loeb Classical Library Vol. V / LCL 528, EMP.），以及 Alain Martin & Oliver Primavesi《斯特拉斯堡恩培多克勒纸草本》（L'Empédocle de Strasbourg, De Gruyter 1999）。经典英译注疏参见 Brad Inwood《恩培多克勒诗篇》（The Poem of Empedocles, Toronto 2001 修订版）与 M. R. Wright 校注本；古代评述核心见亚里士多德《形而上学》A.3–A.4、《物理学》II.8 198b29–32 与《论灵魂》I.2 404b8–15。",
+        "references": [
+          {
+            "label": "SEP · Empedocles 主条目",
+            "url": "https://plato.stanford.edu/entries/empedocles/"
+          },
+          {
+            "label": "IEP · Empedocles",
+            "url": "https://iep.utm.edu/empedocles/"
+          },
+          {
+            "label": "Curd · A Presocratics Reader (PDF)",
+            "url": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf"
+          },
+          {
+            "label": "MIT Classics · Aristotle, Physics Book II (198b)",
+            "url": "https://classics.mit.edu/Aristotle/physics.2.ii.html"
+          }
+        ]
+      },
       "keywords": [
-        "四根说",
-        "爱与争",
-        "宇宙循环"
+        "四根说（火气水土）",
+        "爱（Philotes）与争（Neikos）",
+        "斯特拉斯堡纸草本",
+        "同类相知与流射孔道",
+        "偶合存续生物演化",
+        "堕落精灵与素食戒律"
+      ],
+      "featuredWorkTitles": [
+        "论自然与净化篇（残篇）"
       ],
       "themes": [
         {
           "id": "empedocles:theme:four-roots",
           "title": "四根说与聚散生成",
-          "guide": "保留巴门尼德“无中不能生有”的原则，同时以四种永恒不变的基本元素按不同比例混合，挽救了感性世界的多样与变化。",
+          "guide": "严格遵守巴门尼德“存在不能无中生有、亦不能归于乌有”的本体论禁令，恩培多克勒提出火、气、水、土“四根（rhizōmata）”永恒不生不灭；感性世界纷繁的物种与质变犹如画家用少数颜料按不同比例调色，实质只是四根的混合与拆解。",
           "workIds": [
             "empedocles:work:on-nature"
           ]
@@ -11297,24 +12022,206 @@ window.philosophyAtlasData = {
         {
           "id": "empedocles:theme:love-strife",
           "title": "爱与争的宇宙循环",
-          "guide": "将动力因从质料中分离出来：爱使异质结合为统一圆球，争使整体分裂为万物，宇宙在两极之间周期往复。",
+          "guide": "首次将宇宙动力因与被动质料明确分立：“爱（Philotes/Philia）”促使异质四根融合为至美无争的“神圣圆球（Sphairos）”，“争（Neikos）”则将圆球撕裂使四根彼此隔绝；现实有生命的世界恰恰诞生于爱与争此消彼长、交替主导的中间过渡阶段。",
+          "workIds": [
+            "empedocles:work:on-nature"
+          ]
+        },
+        {
+          "id": "empedocles:theme:perception-zoogony",
+          "title": "同类相知感知论与生物演化雏形",
+          "guide": "以四根流射（aporrhoai）与感官孔道（poroi）的几何契合解释视觉（B84 提灯喻）及诸感官，提出“以土知土、以水知水”的“同类相知”认识论（B109）；在生物起源上设想孤立肢体偶然拼合，唯有构造适宜生存者得以存续繁衍，引发亚里士多德《物理学》II.8 对非目的论演化的著名论辩。",
+          "workIds": [
+            "empedocles:work:on-nature"
+          ]
+        },
+        {
+          "id": "empedocles:theme:daimon-purification",
+          "title": "堕落精灵轮回、素食戒律与两诗统一之争",
+          "guide": "在《净化篇》（B112、B115、B136–B139）中宣告因听信“争”而沾染杀戮或伪誓的精灵（daimōn）须在元素与万物肉身间流放轮回三万季，进而严厉痛斥血祭与食肉；斯特拉斯堡纸草本的新证据更揭示，这种向“爱”回归的伦理净化与四根宇宙循环原本休戚相通。",
           "workIds": [
             "empedocles:work:on-nature"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "empedocles:theme:four-roots",
+          "to": "empedocles:theme:love-strife",
+          "label": "动力驱动",
+          "note": "火、气、水、土四根自身永恒不变，无法单凭自身解释万物何以聚合与离散，必须引入外在于四根的“爱”与“争”作为双向宇宙动力。"
+        },
+        {
+          "from": "empedocles:theme:love-strife",
+          "to": "empedocles:theme:perception-zoogony",
+          "label": "生命展开",
+          "note": "只有在“爱”与“争”拉锯相持的宇宙中间阶段，四根才得以按特定比例拼合为骨肉肢体与有知觉的生物；在绝对统一或彻底分裂两极均无凡俗生命。"
+        },
+        {
+          "from": "empedocles:theme:four-roots",
+          "to": "empedocles:theme:perception-zoogony",
+          "label": "生理同构",
+          "note": "因为感官与外物同样由四根按比例构成，外物微粒流射方能穿过对应孔道，成就“以土知土、以爱知爱”的同类相知机制。"
+        },
+        {
+          "from": "empedocles:theme:love-strife",
+          "to": "empedocles:theme:daimon-purification",
+          "label": "伦理神学呼应",
+          "note": "物理宇宙中的“争”正是导致精灵沾染杀戮、流放轮回的道德灾源；拒绝血祭与食肉的净化戒律，实质上是人类在伦理实践上顺应宇宙之“爱”的复归之路。"
+        }
+      ],
       "works": [
         {
           "id": "empedocles:work:on-nature",
           "title": "论自然与净化篇（残篇）",
-          "aliases": [],
+          "aliases": [
+            "On Nature and Purifications",
+            "Peri Physeōs & Katharmoi",
+            "恩培多克勒残篇（DK 31）"
+          ],
           "year": "约前450",
-          "maturity": "guided",
-          "description": "融合四元素宇宙演化、感官流射知觉论与灵魂净化伦理的宏大哲理诗残篇。",
-          "attribution": "两部诗体著作的残篇（DK 31），近年斯特拉斯堡纸草进一步补充了原文",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "西方古代最宏伟的哲理诗残篇群，涵盖“四根说”（火气水土）、“爱与争”宇宙周期循环、孔道流射感知生理学、孤立肢体偶然拼合的生物演化假说，以及堕落精灵轮回与素食戒律。近年斯特拉斯堡纸草本的发现更重塑了学界对其自然哲学与宗教净化统一性的理解。",
+          "attribution": "六音步诗体残篇（DK 31 B1–B153）；传统分署《论自然》与《净化篇》两诗，斯特拉斯堡纸草本（1999 刊布）显示两类主题交织紧密，是否实为一诗仍在学界热烈讨论",
+          "edition": "Diels-Kranz DK 31 B1–B153 & A1–A98；Laks-Most Vol. V (LCL 528, EMP.)；Martin & Primavesi《斯特拉斯堡恩培多克勒纸草本》(1999)；Brad Inwood (Toronto 2001)",
+          "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
+          "catalog": "https://plato.stanford.edu/entries/empedocles/",
+          "additionalSources": [
+            {
+              "label": "IEP · Empedocles",
+              "url": "https://iep.utm.edu/empedocles/"
+            },
+            {
+              "label": "MIT Classics · Aristotle, Metaphysics Book I (984a–985a)",
+              "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+            }
+          ],
+          "readingNote": {
+            "title": "全书导读：斯特拉斯堡纸草本如何改写“科学物理学家 vs. 神秘净化先知”的旧分裂图景？",
+            "summary": "恩培多克勒曾长期被后世撕裂成“理性自然科学家”与“奥尔甫斯—毕达哥拉斯神秘教徒”两个互不相干的人格，但 1999 年刊布的斯特拉斯堡纸草本正推动学界重建其思想的深层统一。",
+            "location": "DK 31 B6, B8, B17, B26, B57–B61, B84, B109, B112, B115；P. Strasb. gr. Inv. 1665–1666",
+            "closeReading": "精读恩培多克勒残篇必须紧盯一项改变当代前苏格拉底研究格局的重大出土文献——**斯特拉斯堡纸草本（P. Strasb. gr. Inv. 1665–1666）**：1）**纸草本的新证据**：这份公元 1–2 世纪的希腊纸草卷原本被做成铜箔花冠内衬保存在斯特拉斯堡图书馆，1994 年经 Alain Martin 辨认出是恩培多克勒失传原诗，1999 年与 Oliver Primavesi 合出校注本。其中组段 a 直接紧接《论自然》最核心的宇宙论残篇 **DK 31 B17** 之后续写约 30 余行，甚至在物理循环叙述中赫然出现“我们（hēmeis）汇入统一”以及类似《净化篇》B139 痛悔食肉罪行的哀叹诗句（组段 d）；2）**重构思想整体性**：无论恩培多克勒写了一首总诗还是两首姊妹诗，如今都很难再把“四根 + 爱争物理学”与“精灵轮回 + 禁杀净化伦理”割裂为早晚期矛盾——在他的宇宙观里，正是同一股“争”撕裂了神圣圆球并驱使堕落精灵沾染鲜血，而认识四根规律与践行素食仁爱，归根结底是人类回归宇宙之“爱”的双重阶梯。",
+            "sources": [
+              {
+                "label": "SEP · Empedocles §1–2",
+                "url": "https://plato.stanford.edu/entries/empedocles/"
+              },
+              {
+                "label": "IEP · Empedocles §1",
+                "url": "https://iep.utm.edu/empedocles/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "empedocles:work:on-nature:sec:four-roots",
+              "kind": "chapter",
+              "name": "DK 31 B6、B8–B12、B17 · “四根说”（火气水土）与按比例混成",
+              "title": "《论自然与净化篇（残篇）》DK 31 B6、B8–B12、B17 · “四根说”（火气水土）与按比例混成",
+              "location": "DK 31 B6、B8、B9、B11、B12、B17、B23（辛普利丘、普鲁塔克、埃提乌斯引录）",
+              "text": "面对巴门尼德断言“存在既不能由非存在产生、亦不能归于毁灭”的铁律，恩培多克勒选择全盘接受这一本体论底线（DK 31 B11–B12：“无物能从绝不存在者中生成，存在者亦绝无可能彻底毁灭”），却巧妙将唯一的“存在”扩充为**四种永恒不灭的基本元素——“万物之四根（tessara pantōn rhizōmata）”**。在 B6 中他以四位神名诗意指称火、气、水、土：“听吧，首先记住万物四根：闪耀的宙斯、赋予生命的赫拉、埃多纽斯，以及以泪水润泽凡人泉源的涅斯提斯。”随后在 B8 中宣告：**“一切有死之物皆无真正的诞生（physis），亦无毁灭性的死亡终结；有的只是混合（mixis）以及混合者的交换离析。”**他在 B23 与 B96 中更借画家用几种基本颜料调出树木、男女、飞禽走兽的精妙比喻，说明骨头、血肉等万物多样性皆源于四根按精确整数比例（如骨为二水、二土、四火）的调和。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/empedocles/",
+              "readingNote": {
+                "title": "精读要点：恩培多克勒为何在理性自然学里用“宙斯、赫拉”等神名来称呼四根？",
+                "summary": "他把巴门尼德“单一不动存在”的永恒属性分授给四种元素，奠定了此后统治西方与伊斯兰世界两千余年的“四元素说”，并在比例混合中埋下定量化学思维的萌芽。",
+                "location": "DK 31 B6, B8, B12, B23, B96; Aristotle, Metaphysics A.3 984a8–11",
+                "closeReading": "细读四根说残篇须注意三点关键细节：1）**哲学史影响最深远的物质框架**：此前米利都派只推崇单一元素（水或气），赫拉克利特突出火，而恩培多克勒首次把**火、气（常称 aithēr）、水、土**并列为平等且不可相互转化的终极四根（后经柏拉图《蒂迈欧篇》几何化与亚里士多德《论生成与毁灭》质性化，成为古典与中世纪自然哲学的共同底盘）；2）**神名 B6 的古代注疏分歧**：涅斯提斯（西西里水神）代表水几无争议，但赫拉与埃多纽斯究竟谁对应土、谁对应气，从古代注疏家起就有两派解读；更深层的意义在于，恩培多克勒以神名宣告四根各具神圣永恒性，却已不再是荷马式反复无常的人格神；3）**比例配方（B96、B98）**：他大胆尝试用量化比例（骨为 2:2:4，血与肉近乎 1:1:1:1 均等混合）解释生理组织差异，开启了从定性思辨向定量构成的早期跨越。",
+                "sources": [
+                  {
+                    "label": "SEP · Empedocles §3.1",
+                    "url": "https://plato.stanford.edu/entries/empedocles/"
+                  },
+                  {
+                    "label": "IEP · Empedocles §2",
+                    "url": "https://iep.utm.edu/empedocles/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "empedocles:work:on-nature:sec:love-strife-cycle",
+              "kind": "chapter",
+              "name": "DK 31 B17、B26–B35 · “爱（Philotes）”与“争（Neikos）”的宇宙循环动力学",
+              "title": "《论自然与净化篇（残篇）》DK 31 B17、B26–B35 · “爱（Philotes）”与“争（Neikos）”的宇宙循环动力学",
+              "location": "DK 31 B17（含斯特拉斯堡纸草组段 a 续行）、B26、B27–B29、B35（辛普利丘《物理学注》158,1–159,26）",
+              "text": "若四根各自永恒不变，是什么驱使它们时而结合、时而分离？恩培多克勒在 DK 31 B17 与 B26 中确立了“双重大道”的宇宙循环律：“我将讲述一则双重的故事：有时它从多增长为单一，有时又从单一分化成众多的事物……如此永恒循环永无止息。”驱动这一往复的，是与四根平等且独立的两大宇宙动力——**爱（Philotes / Philia，又称阿佛洛狄忒）**与**争（Neikos）**。当“爱”占据绝对统治时，四根彻底交融无间，化为浑圆寂静、四面均等、毫无争执的**神圣圆球（Sphairos，B27–B29）**；待约定的时间期满（B30），“争”从外围涌入震撼圆球四肢，迫使异质分离、同类相聚，直至四根完全隔绝为四大纯层；随后“爱”再次由中心发力反攻（B35），开启下一轮由多归于一的聚合。正是在**爱增争减**与**争增爱减**这两个中间过渡阶段，才诞生出天地日月与有死生灵的繁复世界。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/empedocles/",
+              "readingNote": {
+                "title": "精读要点：“双重宇宙演化（double zoogony）”之争与亚里士多德对“动力因分裂”的评价",
+                "summary": "恩培多克勒不仅将动力因从质料中正式抽离，更提出“同一套元素与力量在宇宙周期中必然反复生成又毁灭两次生命世界”的震撼对称模型。",
+                "location": "DK 31 B17, B26, B27–B35; P. Strasb. a(i)–a(ii); Aristotle, Metaphysics A.4 984b32–985a31",
+                "closeReading": "细读本节可抓住学界最核心的两大问题：1）**对称“双重生灭”论辩（B17, 3–5）**：B17 明确说“有死之物的诞生与消亡皆是双重的：一则因万物聚合而生又因聚合推进而毁，另则因万物分离而长又因分离彻底而散”。20 世纪学界曾激烈争论一个宇宙周期里究竟只有一次还是两次生物创生，而**斯特拉斯堡纸草本组段 a** 提供了偏向“对称双宇宙演化”的强劲文本支持——即从圆球走向完全分裂（争增）和从完全分裂回归圆球（爱增）的两条半程，各会孕育形态迥异的生物阶段；2）**亚里士多德的褒贬（《形而上学》A.4 985a21–31）**：亚里士多德赞扬恩培多克勒首次分设善与恶两种相反的运动原因（爱致合、争致离），但也敏锐指出其逻辑摇摆：在宇宙生成中，“爱”把整体揉成一团反而毁灭了具体万物（实为分离个体），“争”拆散圆球却使火气水土各自聚集成群（实为聚合同类）。",
+                "sources": [
+                  {
+                    "label": "SEP · Empedocles §3.2–3.3",
+                    "url": "https://plato.stanford.edu/entries/empedocles/"
+                  },
+                  {
+                    "label": "MIT Classics · Aristotle, Metaphysics Book I",
+                    "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "empedocles:work:on-nature:sec:perception-zoogony",
+              "kind": "chapter",
+              "name": "DK 31 B57–B61、B84、B89、B109 · “同类相知”感知生理学与生物演化雏形",
+              "title": "《论自然与净化篇（残篇）》DK 31 B57–B61、B84、B89、B109 · “同类相知”感知生理学与生物演化雏形",
+              "location": "DK 31 B57–B61、B84、B89、B109（亚里士多德《论感觉》437b23–438a5、《论灵魂》I.2 404b8–15、《物理学》II.8 198b29–32）",
+              "text": "作为西西里医学传统的重要奠基者，恩培多克勒把四根物理学严密延伸至感知机制与生命起源。在感知论上，他主张万物皆不断发出微细**流射（aporrhoai，B89）**，恰好契合各感官中尺寸相配的**孔道（poroi）**（故听觉不辨颜色、视觉不闻声音）；在著名的 **B84“风暴提灯喻”** 中，他把眼睛比作薄角质灯罩护卫的火光，阐释眼内火与外物光流相遇成视；并在 **B109** 留下名句：**“我们以土认识土，以水认识水，以神圣以太认识以太，以毁灭之火认识火，以爱认识爱，以悲惨之争认识争。”**他更认为**环绕心脏的血液**因四根混合最为均匀而成为人类思考的器官（B105）。在生物起源（B57–B61）上，他设想在爱的渐强阶段，大地先冒出无颈头颅、无肩孤臂与孤眼，继而偶然拼合出“牛首人身”“人首牛身”等畸形复合体——凡结构失调者尽数灭绝，唯有**恰巧合宜存续与繁衍的有机组合**才留存下来。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/physics.2.ii.html",
+              "readingNote": {
+                "title": "精读要点：从“牛首人身”偶然淘汰到亚里士多德《物理学》II.8 对自然目的论的经典保卫战",
+                "summary": "恩培多克勒既借“流射与孔道”开启了西方感官生理机制研究，又因提出“无设计目的的偶然拼合与适者存续”而成为亚里士多德确立自然目的论时的首要辩驳对手。",
+                "location": "DK 31 B57–B61, B84, B105, B109; Aristotle, Physics II.8 198b29–32 & De Anima I.2 404b8–15",
+                "closeReading": "细读本节可见恩培多克勒在认知史与生物学史上的双重震撼：1）**“同类相知”的认识论与生理学（B105、B109）**：柏拉图在《美诺篇》76c–d 专门借苏格拉底介绍恩培多克勒关于颜色系“与视觉孔道相称的流射”之定义，亚里士多德在《论灵魂》I.2（404b8–15）引录 B109 并评析其以物质同构解释认知的思路（同时追问：若思考全凭心脏血液均匀混合四根，何以解释概念抽象与灵魂统一？）；2）**古代版“自然选择”与目的论论争（B57–B61）**：达尔文在《物种起源》第 4 版卷首《历史概要》中曾特意提及亚里士多德《物理学》II.8 198b29–32 所转述的这一机制——恩培多克勒认为前牙锐利适于撕咬、臼齿宽平适于研磨并非出于“神意设计”，而是偶然组合中“恰似合乎目的者得以存续，不合者灭绝（如牛首人身）”。尽管他设想的是独立器官直接拼装而非物种渐变遗传，但这种彻底拒绝目的设计的自然筛选思路，使他成为西方反目的论生物学传统的远祖。",
+                "sources": [
+                  {
+                    "label": "MIT Classics · Aristotle, Physics Book II (198b)",
+                    "url": "https://classics.mit.edu/Aristotle/physics.2.ii.html"
+                  },
+                  {
+                    "label": "MIT Classics · Aristotle, On the Soul Book I (404b)",
+                    "url": "https://classics.mit.edu/Aristotle/soul.1.i.html"
+                  },
+                  {
+                    "label": "SEP · Empedocles §4–5",
+                    "url": "https://plato.stanford.edu/entries/empedocles/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "empedocles:work:on-nature:sec:purifications-daimon",
+              "kind": "chapter",
+              "name": "《净化篇》DK 31 B112、B115、B136–B139 · 堕落精灵轮回与素食戒律",
+              "title": "《论自然与净化篇（残篇）》DK 31 B112、B115、B136–B139 · 堕落精灵轮回与素食戒律",
+              "location": "DK 31 B112、B115、B117、B128、B136–B139（希波吕托斯《驳异端》7.29；普鲁塔克；塞克斯都·恩披里柯）",
+              "text": "与冷峻剖析四根流射的自然哲学诗形成强烈张力，《净化篇》开篇（DK 31 B112）便响起宛如先知降临的庄严宣告：恩培多克勒向家乡阿克拉加斯公民致意，自称“我如今在你们中间行走，已是不死之神而非凡人”。在核心残篇 **B115** 中，他揭示“必然性的古老谕令”：凡有**精灵（daimōn）**因听信狂暴之“争”而以杀戮玷污双手或发下伪誓，必遭诸神放逐，**远离福佑者三万季**，辗转投生于各种有死生命形态，在大气、大海、大地与烈日之间遭四根相互抛弃厌弃——“如今我亦是其中一名流放者与逃亡者，因曾信赖疯狂之争”（B117 更自述曾化作少年、少女、灌木、飞鸟与跃出海面的无声之鱼）。由此，他在 **B136–B139** 发出撕心裂肺的伦理控诉：动物体内寄居着我们亲人或转世精灵，传统血祭无异于“父亲亲手宰杀改头换面的亲生儿子并吞食其肉”，故唯有彻底**戒绝杀戮、禁绝血祭与食肉**，方能洗净罪孽、重返神圣之“爱”。",
+              "editorialPassage": true,
+              "reference": "https://iep.utm.edu/empedocles/",
+              "readingNote": {
+                "title": "精读要点：精灵（daimōn）在四根物理学里究竟是什么？为什么说两诗其实构成一体？",
+                "summary": "B115 与 B137 将毕达哥拉斯式轮回素食伦理直接锚定在“爱与争”的宇宙戏剧之中，显示恩培多克勒并非分裂的神秘主义者，而是追求宇宙论与拯救论合一的整体思想家。",
+                "location": "DK 31 B112, B115, B117, B128, B136–B139; P. Strasb. ensemble d",
+                "closeReading": "精读《净化篇》残篇须破解困扰学界百年的“精灵悖论”：1）**精灵与四根的关系**：如果一切复合物终将在宇宙循环中瓦解，这个跨越三万季不断转世的“精灵（daimōn）”难道是独立于四根之外的不朽实体吗？当代主流诠释（如 Primavesi、Curd 等）指出，精灵未必是柏拉图式纯非物质灵魂，而可能是**长期凝聚的“爱”之份额或四根与爱结合的持久复合物**（它在“争”的时期沦落流放，直至宇宙重归圆球才再度融入一体）；2）**伦理实践的宇宙意义**：B128 描绘远古黄金时代人们不祭祀战神阿瑞斯、唯独以画作、没药与蜂蜜礼敬女王阿佛洛狄忒（即“爱”），绝无牛血沾染祭坛；这表明 B136–B139 的素食与反血祭戒律并非孤立的宗教禁忌，而是把“对抗宇宙之争、扩充宇宙之爱”直接落实为城邦仪礼与日常饮食的彻底伦理实践。",
+                "sources": [
+                  {
+                    "label": "SEP · Empedocles §6",
+                    "url": "https://plato.stanford.edu/entries/empedocles/"
+                  },
+                  {
+                    "label": "IEP · Empedocles §5",
+                    "url": "https://iep.utm.edu/empedocles/"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -18716,51 +19623,272 @@ window.philosophyAtlasData = {
       "shortName": "赫拉克利特",
       "latin": "Heraclitus",
       "aliases": [
-        "以弗所的赫拉克利特"
+        "以弗所的赫拉克利特",
+        "Heraclitus of Ephesus",
+        "晦涩者"
       ],
       "born": -540,
       "died": -480,
       "dates": "约前540–约前480",
       "era": "ancient",
       "domain": "metaphysics",
-      "maturity": "catalog",
-      "summary": "以深邃格言著称的古典辩证思想先驱。赫拉克利特既揭示万物如川流般持续变动，更强调一切冲突对立背后存在着普遍而隐微的理性尺度——“逻各斯”（Logos）。",
+      "maturity": "deep",
+      "summary": "以深邃隐晦的格言警句著称的古典过程思想与对立统一先驱。赫拉克利特出身小亚细亚以弗所王族，传称辞让祭司王位而独思，将著作献于阿尔忒弥斯神庙。他绝非后世脸谱化误解的“纯粹混乱流变论者”，恰恰相反，他揭示河水奔流正是河道保持同一的条件，弓弦反向拉扯方成和谐，宇宙则是按严格度量燃灭的“永恒活火”，一切变动深处贯穿着普遍而隐微的公共理性尺度——“逻各斯”（Logos），深刻塑造了斯多亚学派、黑格尔与尼采。",
+      "scopeNote": "赫拉克利特生平多夹杂后世戏谑传说（如第欧根尼·拉尔修《名哲言行录》卷九称其隐居山林、被称为“哭泣的哲学家”与“晦涩者”），历史核心仅可确信其活跃于前 6 世纪末至前 5 世纪初的以弗所。据第欧根尼记载，他曾将一部散文箴言集存放于阿尔忒弥斯神庙，后世按惯例题为《论自然》，今仅存约一百余条原话残篇（DK 22 B1–B126，部分真伪有争议）及柏拉图、亚里士多德、塞克斯都、希波吕托斯与亚历山大的克莱门特等人的见证（DK 22 A1–A23）；本条目严守残篇与见证边界，不伪造原书章节结构。",
       "source": "https://plato.stanford.edu/entries/heraclitus/",
+      "additionalSources": [
+        {
+          "label": "IEP · Heraclitus",
+          "url": "https://iep.utm.edu/heraclit/"
+        },
+        {
+          "label": "SEP · Process Philosophy",
+          "url": "https://plato.stanford.edu/entries/process-philosophy/"
+        },
+        {
+          "label": "SEP · Stoicism",
+          "url": "https://plato.stanford.edu/entries/stoicism/"
+        },
+        {
+          "label": "SEP · Plato's Cratylus",
+          "url": "https://plato.stanford.edu/entries/plato-cratylus/"
+        }
+      ],
+      "corpus": {
+        "note": "通行编目采用 Diels-Kranz《前苏格拉底残篇》DK 22（A 见证与 B 残篇，按引录者字母序排列，不代表原书先后）；现代主题重排与重要评注本包括 G. S. Kirk (1954)、M. Marcovich (1967)、Charles H. Kahn (The Art and Thought of Heraclitus, 1979) 以及最新洛布双语校勘本 Laks & Most, Early Greek Philosophy, Vol. III (2016), Heraclitus（LM 区分生平 P、学说 D 与接受 R）。中文通行汪子嵩等《希腊哲学史》第一卷与苗力田主编《古希腊哲学》所收残篇译文。",
+        "references": [
+          {
+            "label": "SEP · Heraclitus 主条目（Daniel W. Graham）",
+            "url": "https://plato.stanford.edu/entries/heraclitus/"
+          },
+          {
+            "label": "IEP · Heraclitus（Daniel W. Graham）",
+            "url": "https://iep.utm.edu/heraclit/"
+          },
+          {
+            "label": "SEP · Plato on Rhetoric and Flux（Cratylus）",
+            "url": "https://plato.stanford.edu/entries/plato-cratylus/"
+          }
+        ]
+      },
       "keywords": [
         "逻各斯",
-        "流变",
-        "对立统一"
+        "河流流变",
+        "对立统一",
+        "逆向和谐",
+        "永恒活火",
+        "灵魂深邃"
+      ],
+      "featuredWorkTitles": [
+        "赫拉克利特残篇"
       ],
       "themes": [
         {
           "id": "heraclitus:theme:logos",
-          "title": "逻各斯与隐微秩序",
-          "guide": "“逻各斯”既是世界的客观理性规律，也是人应当倾听的公共真理；多数人虽身处其中，却活在各自的私密幻梦里。",
+          "title": "普遍逻各斯与沉睡众生批判",
+          "guide": "针对博学多闻却不解其义的赫西俄德、毕达哥拉斯与盲从习俗的大众，赫拉克利特宣告“逻各斯（Logos）”既是支配万物运转的客观宇宙法则，也是贯通众人的公共秩序；醒者共处同一个世界，多数人却虽日日与之相逢，仍恍如梦呓般活在私密偏见里。",
           "workIds": [
             "heraclitus:work:fragments"
           ]
         },
         {
           "id": "heraclitus:theme:flux-opposites",
-          "title": "流变、活火与对立统一",
-          "guide": "世界是一团按尺度燃烧与熄灭的永恒活火；弓与竖琴的张力证明，对立面的冲突并非毁灭，而是维系整体和谐的根源。",
+          "title": "流变、河流辨析与对立统一",
+          "guide": "“万物流变”并非否认一切稳定，恰恰相反，B12 揭示正因新水不断涌入，同一条河流才得以存续。生与死、醒与睡、上坡与下坡、海水于鱼为净于人为毒，看似水火不容的对立面实则像弓与竖琴的拉弦一样，在对峙张力中构成远胜显见和谐的“隐微和谐”。",
+          "workIds": [
+            "heraclitus:work:fragments"
+          ]
+        },
+        {
+          "id": "heraclitus:theme:everliving-fire",
+          "title": "永恒活火与有度量的宇宙周期",
+          "guide": "突破米利都学派寻找静止物质基质的做法，赫拉克利特将“世界秩序（kosmos）”喻为一团无人神创造、按严格度量（metra）燃起又熄灭的“永恒活火”（B30）；万物与火彼此交换，犹如货物与黄金等值流转（B90），火正是平衡流变与尺度的动态象征。",
+          "workIds": [
+            "heraclitus:work:fragments"
+          ]
+        },
+        {
+          "id": "heraclitus:theme:soul-depth",
+          "title": "灵魂深邃性与节制城邦伦理",
+          "guide": "赫拉克利特将宇宙物理学与内在灵魂论打通：灵魂具有如此深邃且能够自我增长的逻各斯，走遍每条道路也找不到它的边界（B45、B115）；干燥明澈的灵魂最智慧最高贵（B118），人须守护城邦公共法律犹如守护城墙（B44），因为性格（ēthos）本身就是人的命运守护神（B119）。",
           "workIds": [
             "heraclitus:work:fragments"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "heraclitus:theme:logos",
+          "to": "heraclitus:theme:flux-opposites",
+          "label": "隐微结构",
+          "note": "普遍逻各斯并非外在于变化的死板条文，它恰恰体现为河流持续换水以保同一、以及对立双方在冲突张力中维持的隐微和谐。"
+        },
+        {
+          "from": "heraclitus:theme:flux-opposites",
+          "to": "heraclitus:theme:everliving-fire",
+          "label": "宇宙具象",
+          "note": "对立转化与流变恒常在宇宙学层面凝结为“永恒活火”：火永远在燃烧与熄灭之间按严格度量转化万物，既非死寂不变，也非无序失控。"
+        },
+        {
+          "from": "heraclitus:theme:everliving-fire",
+          "to": "heraclitus:theme:soul-depth",
+          "label": "物理贯心",
+          "note": "宇宙活火的明暗干湿循环同样贯穿人体灵魂——醉酒令灵魂湿浊迷糊，清醒节制则令灵魂干燥如火焰般澄明，与宇宙逻各斯同频。"
+        },
+        {
+          "from": "heraclitus:theme:logos",
+          "to": "heraclitus:theme:soul-depth",
+          "label": "内在回应",
+          "note": "认识普遍逻各斯的门径不在堆砌零碎见闻，而在“探求自身”（B101），唤醒灵魂深处那能够自我增长的深邃逻各斯（B45、B115）。"
+        }
+      ],
       "works": [
         {
           "id": "heraclitus:work:fragments",
           "title": "赫拉克利特残篇",
-          "aliases": [],
+          "aliases": [
+            "Fragments of Heraclitus",
+            "论自然（赫拉克利特残篇）"
+          ],
           "year": "约前500",
-          "maturity": "guided",
-          "description": "围绕逻各斯、永恒活火、河流之喻、对立统一与灵魂深邃性展开的凝练哲学残篇集。",
-          "attribution": "原著传为《论自然》，今存约一百余条格言残篇（Diels-Kranz 编号）",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "西方哲学史上最富神谕张力与语言密度的格言残篇集。百余条残存警句围绕普遍逻各斯、河流流变、对立统一、永恒活火以及灵魂与城邦法律展开，以刻意制造的双关语与修辞张力迫使读者摆脱浅薄常识，体悟隐藏在冲突变动背后的深层秩序。",
+          "attribution": "赫拉克利特原著（传称献于以弗所阿尔忒弥斯神庙，后世称《论自然》）已散佚，现存约 110–120 条残篇（DK 22 B1–B126）及大量古代见证（DK 22 A1–A23），须严格甄别原话与柏拉图、斯多亚派及基督教教父的引述改写",
+          "edition": "标准编号 DK 22 A/B（Diels-Kranz）；权威评注本 Kirk (1954)、Kahn (1979)；最新洛布双语校勘本 Laks & Most, Early Greek Philosophy, Vol. III (2016)",
+          "source": "https://plato.stanford.edu/entries/heraclitus/",
+          "catalog": "https://iep.utm.edu/heraclit/",
+          "additionalSources": [
+            {
+              "label": "SEP · Process Philosophy",
+              "url": "https://plato.stanford.edu/entries/process-philosophy/"
+            },
+            {
+              "label": "SEP · Ancient Theories of Soul",
+              "url": "https://plato.stanford.edu/entries/ancient-soul/"
+            }
+          ],
+          "readingNote": {
+            "title": "残篇导读：赫拉克利特的“晦涩”是故弄玄虚，还是对“自然爱隐藏”的修辞模拟？",
+            "summary": "赫拉克利特特意效仿德尔斐阿波罗神谕“既不说出也不隐瞒，而是给出征兆”（B93），用精巧的语序双关迫使读者亲自解谜，正如自然秩序本身隐藏在感官表象背后。",
+            "location": "DK 22 B1–B126（重点精读 B1–B2, B8, B12, B30, B45, B49a, B50–B53, B60, B90–B91, B115）",
+            "closeReading": "阅读《赫拉克利特残篇》极易掉入两大后世滤镜陷阱：1）**柏拉图的“极端流变”滤镜**：柏拉图在《克拉底鲁篇》与《泰阿泰德篇》中经由克拉底鲁转述，把赫拉克利特塑造成“一切瞬间彻底瓦解、连名字都站不住脚”的激进流变论者，以反衬理念的永恒不变；但回归 B1、B12、B30 原文就会发现，赫拉克利特最看重的其实是贯穿流变的**尺度（metra）与逻各斯（logos）**；2）**斯多亚派的“宇宙大火（ekpyrōsis）”滤镜**：早期斯多亚哲学家（芝诺、克莱安忒斯）将 B30 的“永恒活火”改铸为定期焚毁整个宇宙再重生的周期性大火，但 B30 原文强调宇宙“按度量燃起、按度量熄灭”，许多现代学者（如柯克、卡恩）指出这更可能是宇宙内部各元素彼此此消彼长的恒常平衡，而非全盘焚灭重建。",
+            "sources": [
+              {
+                "label": "SEP · Heraclitus §1–§2",
+                "url": "https://plato.stanford.edu/entries/heraclitus/"
+              },
+              {
+                "label": "IEP · Heraclitus",
+                "url": "https://iep.utm.edu/heraclit/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "heraclitus:work:fragments:sec:logos-awakening",
+              "kind": "chapter",
+              "name": "B1、B2 与 B50·普遍逻各斯、公共世界与批判沉睡众生",
+              "title": "《赫拉克利特残篇》B1、B2 与 B50·普遍逻各斯、公共世界与批判沉睡众生",
+              "location": "DK 22 B1（塞克斯都 M VII.132；亚里士多德《修辞学》1407b11）、B2（塞克斯都 M VII.133）、B50（希波吕托斯）",
+              "text": "据亚里士多德与塞克斯都见证，DK 22 B1 是赫拉克利特著作的开篇宣言：**“尽管这逻各斯（logos）永恒如是，世人在听闻之前与初闻之后都茫然不解；万物虽皆按此逻各斯生成，他们却宛如毫无经验之辈……”**他冷峻地解剖世人的日常盲目：人们醒着做出的事全然不自知，恰似睡去后忘却所为。紧接其后的 B2 进一步揭示真理的公共性：**“因此应当追随那普遍共通者（xynos）；然而尽管逻各斯是共通的，多数人却仿佛各自拥有私密的见解而活。”**在 B50 中，他更要求读者剥离个人崇拜，直面法则本身：**“不要听从我，而要听从逻各斯；承认万物为一，便是智慧。”**",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/heraclitus/",
+              "readingNote": {
+                "title": "精读要点：什么是赫拉克利特的 Logos？为何既不能译成单纯“话语”，也不能照搬基督教“道”？",
+                "summary": "B1–B2 与 B50 赋予 logos 一词前所未有的哲学纵深：它同时指赫拉克利特说出的理性说明、客观贯通宇宙的比例法则，以及醒者共享的公共世界秩序。",
+                "location": "DK 22 B1、B2、B50（对照 B40 斥博学、B89 醒者共处一界、B107 蛮野灵魂误读感官）",
+                "closeReading": "精读此组残篇须抓住三处精微细节：1）**B1 的刻意句法双关**：亚里士多德在《修辞学》III.5（1407b11–18）吐槽 B1 里“永恒（aei）”一词不知该修饰前面的“这逻各斯永恒存在”，还是后面的“世人永恒不解”；现代注家（如卡恩）指出这绝非文笔笨拙，而是赫拉克利特有意为之的“双挂结构”，一语道破逻各斯的永恒常驻与世人的顽固沉睡互为映照；2）**批判博学（polymathiē）与感官幼稚**：在 B40 与 B107 中，他抨击赫西俄德、毕达哥拉斯“博学不能教人明智”，指出眼睛和耳朵对拥有“蛮野灵魂”的人反而是坏见证——并非否定感官（B55 恰恰珍视眼耳所学），而是强调没有理解逻各斯的洞察力，感官信息便沦为乱码；3）**公共世界 vs 私人幻梦**：B89（经普鲁塔克保存）称“醒着的人共有同一个世界，睡着的人则各自退回私人世界”，直接把认识论的真假与伦理政治的公共性绑定在一起。",
+                "sources": [
+                  {
+                    "label": "SEP · Heraclitus §3（Flux and Logos）",
+                    "url": "https://plato.stanford.edu/entries/heraclitus/"
+                  },
+                  {
+                    "label": "IEP · Heraclitus §3",
+                    "url": "https://iep.utm.edu/heraclit/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "heraclitus:work:fragments:sec:river-flux",
+              "kind": "chapter",
+              "name": "B12、B49a 与 B91·河流残篇真伪辨析与“流变维持同一”",
+              "title": "《赫拉克利特残篇》B12、B49a 与 B91·河流残篇真伪辨析与“流变维持同一”",
+              "location": "DK 22 B12（阿利乌斯·狄底穆斯/克莱安忒斯）、B49a（荷马寓意者赫拉克利特）、B91（普鲁塔克；参柏拉图《克拉底鲁篇》402a）",
+              "text": "世人最耳熟能详的“人不能两次踏入同一条河流”其实并非最可靠的原句，而是综合了三条来源迥异的“河流残篇”。当代语文学普遍公认 **DK 22 B12** 最接近赫拉克利特的爱奥尼亚方言原话：**“踏入同一条河流的人，涌向他们的是各不相同、又各不相同的水流。”**（potamoisi toisin autoisin embainousin hetera kai hetera hydata epirrei）。相比之下，柏拉图《克拉底鲁篇》（402a）与普鲁塔克所引 **B91**（“不能两次踏入同一条河流”）已偏向强调无物常驻；至于 **B49a**（“我们踏入又不踏入同一条河流，我们存在又不存在”），则更可能是后世修辞家把河流隐喻进一步悖论化的改写。细读 B12 便会发现惊人反转：它并非否认“同一条河流”的存在，而是指明**河流恰恰依赖水流持续更新才得以保持为同一条河**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/heraclitus/",
+              "readingNote": {
+                "title": "精读要点：从赫拉克利特到克拉底鲁——为何“大麦饮料（kykeōn）不搅动就会分离”是河流残篇的最佳注脚？",
+                "summary": "辨析 B12、B91 与 B49a 的文本层级，能够彻底扭转将赫拉克利特等同于虚无流变论的千年误读：对他而言，持续流变正是动态结构的存续前提。",
+                "location": "DK 22 B12、B49a、B91；对照 B125（大麦调酒）与亚里士多德《形而上学》Γ.5 1010a10–15（克拉底鲁）",
+                "closeReading": "精读河流残篇需对照三处关键证据：1）**B12 与 B125 的结构同构**：在 B125 中赫拉克利特说“连大麦饮料（kykeōn，由酒、大麦粉与奶酪混制）如果不加搅动就会分离瓦解”，与 B12 相互印证——正如河流不流便成死潭、饮品不搅便会沉淀解体，动态过程并非同一性的破坏者，而是**更高层级秩序得以持存的必要条件**；2）**柏拉图与克拉底鲁的激进化改写**：亚里士多德在《形而上学》Γ.5（1010a10–15）记载，赫拉克利特的激进信徒**克拉底鲁**甚至批评老师说“人连一次也无法踏入同一条河流”，最终认为一切言语皆失实而只肯动动手指头；柏拉图在《泰阿泰德篇》（152d–183c）批判的正是这种摧毁一切谓词稳定性的极端流变论；3）**哲学史回响**：把“变化本身即实在的深层结构”发扬光大的思路，在现代过程哲学（怀特海）与德勒兹差异哲学中激起了强烈共鸣。",
+                "sources": [
+                  {
+                    "label": "SEP · Heraclitus §3.1（The Flux Doctrine）",
+                    "url": "https://plato.stanford.edu/entries/heraclitus/"
+                  },
+                  {
+                    "label": "SEP · Plato's Theaetetus",
+                    "url": "https://plato.stanford.edu/entries/plato-theaetetus/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "heraclitus:work:fragments:sec:unity-of-opposites",
+              "kind": "chapter",
+              "name": "B8、B51、B53 与 B60·对立统一、战争为父与弓弦逆向和谐",
+              "title": "《赫拉克利特残篇》B8、B51、B53 与 B60·对立统一、战争为父与弓弦逆向和谐",
+              "location": "DK 22 B8（亚里士多德《尼各马可伦理学》1155b4）、B51（希波吕托斯）、B53（希波吕托斯）、B60（希波吕托斯）",
+              "text": "赫拉克利特反复以精辟例证打破人们把对立面视为孤立死敌的呆板二分。在 **B60** 中，他指出**“上行之路与下行之路是同一条路”**；在 **B8**（亚里士多德转述）与 **B51** 中，他揭示**“人们不理解，相互分歧者如何与自身相协：这是一种逆向拉扯的和谐（palintropos/palintonos harmoniē），恰似弓与竖琴”**——若没有木臂与弓弦朝相反方向的持续对抗，既射不出箭，也拨不出乐音（B54 更直言“隐微的和谐胜过显见的和谐”）。在 **B53** 与 **B80** 中，他把这种张力推向宇宙与社会法则的高度：**“战争（Polemos）是万物之父，亦是万物之王，它使一些人显为神明、一些人显为凡人，使一些人成为奴隶、一些人成为自由人”**，并断言“争斗即正义（dikē），万物皆依争斗与必然性而生”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/heraclitus/",
+              "readingNote": {
+                "title": "精读要点：赫拉克利特真的违背了亚里士多德的“非矛盾律”吗？",
+                "summary": "亚里士多德在《形而上学》Γ.3 指责赫拉克利特把善恶、生死混为一谈而违背非矛盾律，但细查 B60、B61 与 B51 可见，他阐明的是关系视角相对性、动态依存与交替转化，而非逻辑胡言。",
+                "location": "DK 22 B8、B51、B53、B54、B60、B61、B80（对照亚里士多德《形而上学》Γ.3 1005b23–25）",
+                "closeReading": "分析赫拉克利特“对立统一”须避免笼统套用后世术语，至少可区分出四种具体类型：1）**同一载体在不同视角下的相对对立**：如 B60 上坡路与下坡路、B61 海水“最纯净也最污浊——于鱼可饮且保命，于人不可饮且致命”；2）**对立双方互为存在条件的相互依存**：如 B111“疾病使健康变得甘甜美好，饥饿衬出饱足，劳顿衬出安息”；3）**时间中的循环交替**：如 B88“生与死、醒与睡、少与老在同一事物中，前者转变为后者，后者复转变为前者”；4）**结构张力的共同支撑**：如 B51 弓与竖琴的拉弦张力，且“弓”在希腊语中为 `biós`，与“生命”（`bíos`）拼写相同仅重音有别（B48：“弓的名字是生命，它的功用却是死亡”）。可见他并非宣称“同一时间同一方面 A 是非 A”，而是揭示动态整体依赖张力维系；黑格尔后来盛赞《逻辑学》里无一条赫拉克利特命题未被纳入，正是看中了这种内在否定的动力视角。",
+                "sources": [
+                  {
+                    "label": "SEP · Heraclitus §4（Unity of Opposites）",
+                    "url": "https://plato.stanford.edu/entries/heraclitus/"
+                  },
+                  {
+                    "label": "SEP · Hegel's Dialectics",
+                    "url": "https://plato.stanford.edu/entries/hegel-dialectics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "heraclitus:work:fragments:sec:fire-cosmos-soul",
+              "kind": "chapter",
+              "name": "B30、B90 与 B45、B115·永恒活火的宇宙周期与深邃灵魂",
+              "title": "《赫拉克利特残篇》B30、B90 与 B45、B115·永恒活火的宇宙周期与深邃灵魂",
+              "location": "DK 22 B30（克莱门特《杂记》V.104）、B90（普鲁塔克）、B45（第欧根尼 IX.7）、B115（斯托拜乌斯）",
+              "text": "在宇宙论核心残篇 **DK 22 B30** 中，赫拉克利特写下希腊哲学史上首个明确以 `kosmos` 指称宇宙秩序的宣言：**“这同一而共通于万物的世界秩序，非任何神明亦非任何凡人所造，它过去、现在、将来永远是一团永恒的活火（pyr aeizōon），按度量燃起，按度量熄灭。”**在 **B90** 中，他以经济交换阐明元素循环的等价守恒：**“万物与火相交换，火亦与万物相交换，犹如货物换取黄金、黄金换取货物。”**（B31 细述火→海→土与水蒸气的双向转化）。这一宇宙火性直接贯通他的灵魂观：**B45** 惊叹**“即使走遍每一条道路，你也找不到灵魂的边界，因为它的逻各斯如此深邃”**；**B115** 补充**“属于灵魂的，是一个能够自我增长的逻各斯”**。灵魂越干燥明澈便越接近活火与智慧（B118），溺于湿浊享乐则是灵魂之死（B36、B117）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/heraclitus/",
+              "readingNote": {
+                "title": "精读要点：“火”是泰勒斯式质料本原，还是象征恒常交换度量的“黄金标准”？",
+                "summary": "B30 与 B90 把火从单一物质元素提升为动态守恒法则的象征，而 B45 与 B115 则破天荒开启了西方将灵魂理解为“具有深邃内在理智空间”的心理哲学传统。",
+                "location": "DK 22 B30、B31、B36、B45、B90、B115、B117–B118",
+                "closeReading": "精读宇宙活火与灵魂残篇需辨析两处重要转折：1）**亚里士多德归类的局限与 B90 黄金比喻的真意**：亚里士多德《形而上学》A.3 将赫拉克利特简单归入“以火为质料本原”的伊奥尼亚自然派，但 B90 的“黄金—货物”隐喻表明，火并不同于黄金作为原料铸成万物，而是充当一切自然转换的**等价交换尺度与价值枢纽**；火本身必须不断消耗与转化才成其为“活火”，正因为始终处于严格计量（metra）的动态交换之中，太阳“不会逾越它的尺度，否则正义的侍女复仇女神必将缉拿它”（B94）；2）**灵魂观的历史跃升**：荷马史诗中的 `psychē` 只是死后离体的苍白游魂，赫拉克利特在 B45 与 B115 中首次将 `psychē` 确立为活生生的认知、道德与自我反思中心，且兼具物理热气属性与深不可测的逻各斯潜能；这一宇宙活火—理性灵魂的同构观，两百年后被基提翁的芝诺直接吸收，化为斯多亚学派“工匠之火（pyr technikon）”与宇宙“气（pneuma）”的基石。",
+                "sources": [
+                  {
+                    "label": "SEP · Heraclitus §5–§6（Cosmology & Psychology）",
+                    "url": "https://plato.stanford.edu/entries/heraclitus/"
+                  },
+                  {
+                    "label": "SEP · Stoicism",
+                    "url": "https://plato.stanford.edu/entries/stoicism/"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -25494,26 +26622,83 @@ window.philosophyAtlasData = {
       "shortName": "马可·奥勒留",
       "latin": "Marcus Aurelius",
       "aliases": [
-        "奥勒留"
+        "奥勒留",
+        "马可·奥勒留·安东尼"
       ],
       "born": 121,
       "died": 180,
       "dates": "121–180",
       "era": "ancient",
       "domain": "ethics",
-      "maturity": "catalog",
-      "summary": "罗马五贤帝之末与晚期斯多葛最负盛名的践行者。他在戎马军旅与瘟疫危机中写下从未打算出版的日记《沉思录》，以冷峻而慈悲的笔调不断提醒自己克制傲慢、直面流逝、恪守理性公民义务。",
+      "maturity": "deep",
+      "summary": "罗马“五贤帝”之末与晚期斯多葛哲学最负盛名的实践者。在长达十年的日耳曼边疆苦战、安东尼大瘟疫、亲人早夭与部将叛乱的多重劫难中，他用希腊文写下生前从未打算出版、原无正式书名的私人灵修札记《沉思录》（后世题作《致自己》）。全书将爱比克泰德的印象判断纪律、赫拉克利特的流变宇宙观与罗马元首的公职担当融为一炉，借“内在城堡”、理性共同体与命运之爱，将斯多葛哲学凝练为直面权势腐蚀与必死命运的日常精神操练。",
+      "scopeNote": "马可·奥勒留生于罗马元老院显赫家族，少时受哈德良赏识，由养父安东尼·庇护立为继承人，161 年即位为罗马皇帝（初期与卢基乌斯·维鲁斯共治，169 年后独掌大权直至 180 年病逝于多瑙河前线）。青少年时代随修辞大师弗朗托（Fronto）研习拉丁演说，但经斯多葛导师鲁斯提库斯引介爱比克泰德《谈话录》后毅然由修辞转向哲学。《沉思录》十二卷（约作于 170–180 年马科曼尼战争军营间）本是他仅供自我警醒的零散笔记，原稿并无标题，更非系统哲学论文；中世纪几近湮灭，赖拜占庭抄本与 1559 年苏黎世初印本侥幸存世，另有与弗朗托的早期往来书信残篇于 1815 年重抄本中重见天日，成为考证其早年思想转向的珍贵一手材料。",
       "source": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "additionalSources": [
+        {
+          "label": "SEP · Stoicism",
+          "url": "https://plato.stanford.edu/entries/stoicism/"
+        },
+        {
+          "label": "SEP · Epictetus",
+          "url": "https://plato.stanford.edu/entries/epictetus/"
+        },
+        {
+          "label": "IEP · Marcus Aurelius",
+          "url": "https://iep.utm.edu/marcus/"
+        },
+        {
+          "label": "SEP · Cosmopolitanism",
+          "url": "https://plato.stanford.edu/entries/cosmopolitanism/"
+        }
+      ],
+      "corpus": {
+        "note": "希腊文标准校本通行 Joachim Dalfen 的 Teubner 精校本（Ad se ipsum libri XII，1979/1987），较早亦通行 A. S. L. Farquharson（Oxford 1944 两卷本，附详尽笺注）与 J. H. Leopold（OCT 1908）；法文权威研究与校译以皮埃尔·阿多（Pierre Hadot）的 Budé 校本与名著《内在城堡》（La Citadelle intérieure）为里程碑。现代英文通行 Robin Hard 译、Christopher Gill 导论与详注的牛津世界经典版（Oxford World's Classics 2011，附弗朗托书信选译）及 C. R. Haines 洛布双语本；中文通行何怀宏、梁实秋、徐进夫等译本。",
+        "references": [
+          {
+            "label": "SEP · Marcus Aurelius 主条目",
+            "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+          },
+          {
+            "label": "MIT Classics · Meditations（George Long 英译全文）",
+            "url": "https://classics.mit.edu/Antoninus/meditations.html"
+          },
+          {
+            "label": "Project Gutenberg · Meditations 电子全文",
+            "url": "https://www.gutenberg.org/ebooks/2680"
+          },
+          {
+            "label": "IEP · Marcus Aurelius",
+            "url": "https://iep.utm.edu/marcus/"
+          }
+        ]
+      },
       "keywords": [
         "沉思录",
-        "自我审视",
-        "宇宙共同体"
+        "内在城堡",
+        "精神操练",
+        "理性共同体",
+        "无常与流变",
+        "命运之爱"
+      ],
+      "featuredWorkTitles": [
+        "沉思录",
+        "致弗朗托书简"
       ],
       "themes": [
         {
           "id": "marcus-aurelius:theme:spiritual-exercises",
           "title": "军旅自省与无常观照",
-          "guide": "把哲学当成贴身的精神操练：以拆解事物质料、俯瞰宇宙宏大尺度的方式，消解名利执念、愤怒与对死亡的恐惧。",
+          "guide": "马可·奥勒留绝不把哲学当成炫耀辩才的书斋理论，而是将其化为每日反复默诵、反复书写的“精神操练（askēsis）”。他以严苛的还原法剥去紫色帝袍、美酒盛宴与赫赫战功的虚幻光环，又借“从高处俯瞰”的宇宙视角观看帝国兴衰与芸芸众生，在日耳曼寒夜军营中反复洗刷名利执念、愤恨与傲慢。",
+          "workIds": [
+            "marcus-aurelius:work:meditations",
+            "marcus-aurelius:work:fronto-letters"
+          ]
+        },
+        {
+          "id": "marcus-aurelius:theme:inner-citadel-impressions",
+          "title": "内在城堡、印象剥离与指导原则",
+          "guide": "深度内化爱比克泰德的印象纪律，马可·奥勒留提出“内在城堡”与“指导原则（hēgemonikon）”的自足性：外在事件与他人的恶意皆无法触碰灵魂核心，真正伤害我们的唯有自身强加于表象之上的价值判断。只需撤回虚假评判、如实说出事物的物理本相，人便可随时退入任何外力攻不破的内在静谧堡垒。",
           "workIds": [
             "marcus-aurelius:work:meditations"
           ]
@@ -25521,24 +26706,200 @@ window.philosophyAtlasData = {
         {
           "id": "marcus-aurelius:theme:cosmopolis",
           "title": "理性城邦与公共职责",
-          "guide": "“于蜂群无益者，于蜜蜂亦无益”——即使周围充满背叛与庸碌，人仍应以共同理性和慈悲履行为宇宙城邦服务的职责。",
+          "guide": "与某些遁世隐修不同，马可·奥勒留的斯多葛修养始终牢牢锚定在人类社会与帝国公职之上。在他看来，一切理性存在者同属一座宏大的宇宙城邦（Cosmopolis），“于蜂群无益者，于蜜蜂亦无益”。即便每日须面对背信、愚昧与忘恩负义之人，也应视其为因无知而迷途的同胞，以正义、宽仁与坚定履责来维系公共善。",
+          "workIds": [
+            "marcus-aurelius:work:meditations",
+            "marcus-aurelius:work:fronto-letters"
+          ]
+        },
+        {
+          "id": "marcus-aurelius:theme:amor-fati-mortality",
+          "title": "顺应宇宙流变与直面必死命运",
+          "guide": "反复援引赫拉克利特“万物皆流”的宇宙图景，马可·奥勒留既不否认生命如朝露浮尘的脆弱，也不因“是天意还是原子”的形而上存疑而动摇德性立场。他主张将一切不可控的际遇视作宇宙大织机为你量身编织的命运之线，把途中的阻碍转化为行动的燃料，最终像一颗熟透的橄榄般怀着感恩从容落向大地。",
           "workIds": [
             "marcus-aurelius:work:meditations"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "marcus-aurelius:theme:spiritual-exercises",
+          "to": "marcus-aurelius:theme:inner-citadel-impressions",
+          "label": "向内筑垒",
+          "note": "每日军旅自省与剥离表象的操练，核心目标正是锻炼灵魂的“指导原则”，使之不受感官幻象与外在贬损摆布，筑成随时可归返的“内在城堡”。"
+        },
+        {
+          "from": "marcus-aurelius:theme:inner-citadel-impressions",
+          "to": "marcus-aurelius:theme:cosmopolis",
+          "label": "由己及群",
+          "note": "“内在城堡”绝非自私孤立的避风港：唯有内心不再被虚荣与怨恨劫持，统治者与公民才能以清明克制的慈悲服务人类共同体，切戒“凯撒化”的权力腐化。"
+        },
+        {
+          "from": "marcus-aurelius:theme:spiritual-exercises",
+          "to": "marcus-aurelius:theme:amor-fati-mortality",
+          "label": "宇宙化境",
+          "note": "借“高处俯瞰”与自然分解练习看透万物瞬息流变，进而将对衰老与死亡的畏惧转化为对宇宙整体秩序的欣然接纳与命运之爱。"
+        },
+        {
+          "from": "marcus-aurelius:theme:cosmopolis",
+          "to": "marcus-aurelius:theme:amor-fati-mortality",
+          "label": "整体归属",
+          "note": "个体既是人类城邦的一员，更是宇宙自然有机体的细胞；接受自身死亡与际遇，本质上如同履行公民职责一样，都是为了整体的和谐运转而乐意配合。"
+        }
+      ],
       "works": [
         {
           "id": "marcus-aurelius:work:meditations",
           "title": "沉思录",
           "aliases": [
             "自省录",
-            "Meditations"
+            "Meditations",
+            "Ta eis heauton"
           ],
           "year": "170–180",
+          "maturity": "deep",
+          "description": "十二卷希腊文私人哲学灵修札记，写于多瑙河前线军旅与帝国晚年危机之间。原稿并无正式标题，更从未拟定出版，后世抄本始题作《致自己》（Ta eis heauton）。全书以近乎残酷的坦诚、冷峻的物理拆解与深沉的仁慈自语，熔铸爱比克泰德的三大操练纲领、赫拉克利特流变观与罗马皇帝的克己担当，堪称西方思想史上最罕见的“最高权力者的自我解剖”。",
+          "attribution": "马可·奥勒留生前仅供自我警醒的私人希腊文笔记，原无书名，未拟出版；16 世纪始刊行传世，现行分卷（十二卷）系后人整理编排",
+          "edition": "十二卷（卷 1 师承感恩清单，卷 2–12 零散自省札记）；希腊文精校本 Joachim Dalfen (Teubner 1987)；英译注本 Robin Hard & Christopher Gill (Oxford World's Classics 2011) / C. R. Haines (Loeb)",
+          "source": "https://classics.mit.edu/Antoninus/meditations.html",
+          "catalog": "https://plato.stanford.edu/entries/marcus-aurelius/",
+          "readingNote": {
+            "title": "全书导读：《沉思录》不是杂乱悲观的皇帝日记，而是按爱比克泰德“三重纪律”反复操演的活体斯多葛手册",
+            "summary": "理解这部原无标题、从未打算公诸于世的私人笔记，关键在于看破“文字重复”的假象——重复恰恰是精神操练（askēsis）的核心机制，旨在让哲学原则在危机瞬间脱口而出、化为本能。",
+            "location": "Ta eis heauton I–XII（卷 1 独立成篇，卷 2 标“写于格兰河畔夸迪人领地”，卷 3 标“写于卡尔农图姆”）",
+            "closeReading": "皮埃尔·阿多（Pierre Hadot）在《内在城堡》中彻底扭转了近代读者对《沉思录》的两种误读——既非厌世抑郁的私人哀叹，亦非漫无章法的随感拼贴：1）**私人写作的独特文体**：马可·奥勒留不是在向大众布道，而是在戎马倥偬、瘟疫肆虐、防备权力使自己“凯撒化（6.30）”的生死紧绷中，用第二人称不断命令和唤醒自己；2）**隐含其间的三重斯多葛纪律**：全书看似反复咀嚼同类主题，实则严密对应爱比克泰德《谈话录》卷三的三大操练——**同意的纪律**（剥离主观附加判断，守卫指导原则）、**欲望的纪律**（顺应宇宙流变与命运安排）以及**冲动/行动的纪律**（以正义与慈悲服务理性共同体）；3）**“天意抑或原子”的务实伦理底气**：他多次自问“宇宙究竟由神圣天意支配，还是纯属伊壁鸠鲁式的原子碰撞？”（如 4.3、6.10、9.28），随即证明无论哪种宇宙论为真，唯有在当下守护理性德性与同胞之爱才是人唯一合宜的活法。",
+            "sources": [
+              {
+                "label": "SEP · Marcus Aurelius §2–4",
+                "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+              },
+              {
+                "label": "MIT Classics · Meditations",
+                "url": "https://classics.mit.edu/Antoninus/meditations.html"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "marcus-aurelius:work:meditations:sec:book1-debts-notebook",
+              "kind": "volume",
+              "name": "卷 1·师承感恩清单与无标题私人灵修札记性质",
+              "title": "《沉思录》卷 1·师承感恩清单与无标题私人灵修札记性质",
+              "location": "Meditations 1.1–17（1.7 感谢鲁斯提库斯赠爱比克泰德笔记，1.14 感谢塞维鲁斯的平等法治理想，1.16 养父安东尼·庇护典范，1.17 感恩诸神）",
+              "text": "与后十一卷零散的战地自省截然不同，卷 1 是一篇结构完整、充满深情的**“德性师承感恩录”**（学者多推测写于晚年，置于全卷之首）。马可·奥勒留以极为克制的清单体，逐一追念从祖父、生父、母亲到十七位家人、导师、养父与诸神赋予自己的品格馈赠：向祖父学温和克怒（1.1），向母亲学虔敬与简朴（1.3），特别在 **1.7 铭谢斯多葛导师鲁斯提库斯**劝其弃绝浮夸修辞、慷慨借出**爱比克泰德《谈话录》**笔记；在 **1.14** 追念塞维鲁斯赋予他“法律面前人人平等、尊重臣民自由”的共和宪政理念；在 **1.16** 以全卷最长篇幅细细描摹养父安东尼·庇护稳重、不尚虚荣、耐心听谏的治国典范。正因为这部笔记原无标题、生前从未拟出版，卷 1 的私密感恩既非阿谀歌颂，而是皇帝为自己立下的一张终身道德参照表。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Antoninus/meditations.html",
+              "readingNote": {
+                "title": "精读要点：为什么卷 1 的“感恩清单”是读懂整部《沉思录》私密性质与伦理底色的总钥匙？",
+                "summary": "卷 1 以活生生的亲友与师长替代抽象的斯多葛贤人空壳，揭示了马可·奥勒留的哲学修炼从来根植于具体的共同体滋养与自我鞭策。",
+                "location": "Meditations 1.7, 1.11（弗朗托揭露贵族无情）, 1.14, 1.16, 1.17",
+                "closeReading": "细读卷 1 可发现三处极易被忽略的深意：1）**对权力异化的提前预警（1.11 & 1.16）**：在感谢昔日修辞导师弗朗托时（1.11），他记下的不是华丽辞藻，而是弗朗托让他看清“专制权力带来的猜忌、虚伪与所谓贵族阶层常缺乏真正亲情（astorgia）”；随后他在 1.16 把安东尼·庇护刻画为“不用近卫仪仗装点威严、肯为微末政务细心斟酌”的活典范，实质是时刻对照养父以防自己坠入暴君习气；2）**爱比克泰德的决定性转折（1.7）**：由一位元老院哲学导师把曾为罗马奴隶的爱比克泰德讲记递到帝国储君手中，构成了古代思想史上最动人的思想交接，直接奠定了全书此后十一卷的核心话语；3）**私人笔记的非公开属性**：正因全书本是写给自己看的私密操练（后世抄本始冠以 *Ta eis heauton*《致自己》），我们才得以窥见他在 1.17 坦率庆幸“没有在修辞与诡辩上走得太远，也没有虚度于空洞三段论”，这种不加修饰的自我诚实正是全书历久弥新的根本魅力。",
+                "sources": [
+                  {
+                    "label": "SEP · Marcus Aurelius §1–2",
+                    "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+                  },
+                  {
+                    "label": "MIT Classics · Meditations Book I",
+                    "url": "https://classics.mit.edu/Antoninus/meditations.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "marcus-aurelius:work:meditations:sec:books2-4-inner-citadel-flux",
+              "kind": "volume",
+              "name": "卷 2–4·“内在城堡”、赫拉克利特流变宇宙与拆解表象",
+              "title": "《沉思录》卷 2–4·“内在城堡”、赫拉克利特流变宇宙与拆解表象",
+              "location": "Meditations 2.1（晨间预演遇恶人）、2.17（生命一瞬与河流）、3.11（物理拆解定义）、4.3（退回内在自我）、4.43 & 4.46（赫拉克利特流变）",
+              "text": "卷 2 至卷 4 写于多瑙河边疆军营，直面孤独、敌意与死亡阴影，确立了全书最核心的心灵自救技法。卷 2 开篇（2.1）便进行著名的**“晨间预演”**：清早即告诫自己今日必将遭遇多管闲事、忘恩负义、傲慢诡诈之人，他们之所以如此只因不辨善恶，而你与他们同享神圣理性血脉，故不应发怒也不可能真正被他们伤害。面对令人沉溺的虚荣与感官诱惑，他操练冷峻的**物理拆解法**（3.11；后见 6.13）：美酒不过发酵的葡萄汁，帝国紫袍不过贝类血染就的羊毛，借如实描述事物的质料与因果来瞬间熄灭虚假欲望。在 **4.3** 中，他更道出千古名喻：人们四处寻觅海滨或山林避世，其实最静谧无扰的退隐处就在自己灵魂深处——那座随时可步入整顿的**“内在城堡”**（另见 8.48）；同时频频援引赫拉克利特（4.43、4.46），观照万物如激流奔逝，提醒自己一切皆系于判断：“撤去‘我受了伤’的判断，伤害本身便荡然无存”（4.7）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Antoninus/meditations.html",
+              "readingNote": {
+                "title": "精读要点：如何理解“内在城堡”与“拆解表象”？它们会不会导致对生活的虚无冷漠？",
+                "summary": "马可·奥勒留的“物理还原”与“内在退隐”并非教人蔑视生命、逃离责任，而是先用冷水浇灭傲慢与焦虑的幻象，再带着清醒力量重返日常事务。",
+                "location": "Meditations 2.1, 2.17, 3.11, 4.3, 4.7, 4.41（引爱比克泰德“背负尸体的微弱灵魂”）, 4.46（引赫拉克利特）",
+                "closeReading": "细读卷 2 至卷 4 须把握两套相辅相成的斯多葛认知操练：1）**客观表象（phantasia katalēptikē）的严格修习（3.11, 4.7）**：斯多葛派认为，真正令灵魂翻涌的不是事实本身，而是我们在纯粹物理事实之上悄悄叠加的“这太可怕了”“这太风光了”等主观价值标签；马可·奥勒留把豪华宴席拆解成动物尸骸、把肉体称作借爱比克泰德之口说的“背负尸体的微弱灵魂”（4.41），目的是剥去世俗价值的伪装，将真正的尊严收归于理性抉择本身；2）**“内在退隐”不是隐居逃世（4.3）**：他在 4.3 明确写道，步入内在圣殿只须片刻“更新自己”，立刻带着重获的平和与不怨天尤人的心气回到眼前的政务与同胞中去——这正是他区别于遁世犬儒或纯粹个人主义的精微之处；3）**赫拉克利特流变观的治疗作用（4.43, 4.46）**：既然时间如急流卷走一切帝王将相与赞美非议，紧抓一瞬荣辱便荒唐可笑，唯有当下的公正行动具有永恒价值。",
+                "sources": [
+                  {
+                    "label": "SEP · Marcus Aurelius §3–4",
+                    "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+                  },
+                  {
+                    "label": "SEP · Heraclitus",
+                    "url": "https://plato.stanford.edu/entries/heraclitus/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "marcus-aurelius:work:meditations:sec:books5-8-cosmopolis-duty",
+              "kind": "volume",
+              "name": "卷 5–8·理性共同体、“蜂群与蜜蜂”及帝国公职伦理",
+              "title": "《沉思录》卷 5–8·理性共同体、“蜂群与蜜蜂”及帝国公职伦理",
+              "location": "Meditations 5.1（晨起履职）、5.20（障碍化为道路）、6.30（切戒凯撒化）、6.44（我的城邦是罗马也是世界）、6.54（蜂群与蜜蜂）、7.9（万物相连神圣纽带）、8.48（无激情理智即城堡）",
+              "text": "卷 5 至卷 8 集中展现了一位帝国统治者如何在日复一日的繁剧政务与人际背叛中坚守**社会理性与公职伦理**。卷 5 开篇（5.1）以极其亲切幽默的自责直击懒惰：清晨不想离开温暖被窝时便反问自己——“难道我生来就是为了躲在毯子里取暖，而不像蚂蚁、蜜蜂、群鸟那样各尽天职？”面对他人阻挠，**5.20** 写下千古警句：理性行动若遇阻碍，便可将其纳入自身轨道，**“阻挡行动之物反而推进了行动，挡在路上的障碍本身成了道路”**。卷 6 更深刻融合了罗马政治身份与斯多葛世界主义：**“作为安东尼，我的城邦与祖国是罗马；作为人，则是整个世界”**（6.44），并立下著名整体论法则：**“凡对蜂群无益者，对蜜蜂亦无益”**（6.54）。在 6.30 中，他更以罕见的权力自觉严厉警告自己**“切勿被凯撒化（mē apokaisarōthēs），切勿染上紫袍之毒”**，务要保持质朴、仁慈、严守正义且善待误入歧途的同胞（7.22、8.59）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Antoninus/meditations.html",
+              "readingNote": {
+                "title": "精读要点：从“切戒凯撒化”到“蜂群与蜜蜂”——马可·奥勒留如何破解哲学沉思与帝国治权的冲突？",
+                "summary": "在柏拉图“哲学王”梦想罕见照进现实的时刻，马可·奥勒留没有幻想一夜建成乌托邦，而是以“务实小步推进、宽仁教化同胞、严防自我腐化”的克制政治伦理履行公职。",
+                "location": "Meditations 5.1, 5.20, 6.30, 6.44, 6.54, 7.9, 7.22, 8.48, 8.59",
+                "closeReading": "精读卷 5 至卷 8 可把握马可·奥勒留政治与社会伦理的三重核心：1）**双重公民身份的和谐（6.44 & 6.54）**：对早期斯多葛的“世界城邦（Cosmopolis）”而言，个体不是孤立原子，而是像同一躯体的手脚（2.1）或同一蜂群的蜜蜂（6.54）般彼此依存；因此马可·奥勒留既以全人类福祉为终极尺规，又把当下罗马帝国的法度与边防职责当作落实普遍义务的具体岗位；2）**“切戒凯撒化（6.30）”的反权力自觉**：在缺乏现代宪政制衡的绝对帝制下，皇帝唯一能倚仗的防线就是每日以严苛的自我监督对抗阿谀奉承与绝对权力滋生的傲慢残忍；3）**非理想化的行动韧性（5.20 & 8.59）**：他在 9.29 亦清醒自戒“不要指望柏拉图式的理想国，能前进哪怕一小步便应知足”，而面对犯错的部属与政敌，他给出的法则是“若能教导则教导之，若不能则宽容之”（8.59）——始终以理性“附带保留条件（hypexairesis）”行事，既竭尽全力又随时接纳结果，令一切阻障反成淬炼德性的火炉（5.20）。",
+                "sources": [
+                  {
+                    "label": "SEP · Marcus Aurelius §4–5",
+                    "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+                  },
+                  {
+                    "label": "SEP · Cosmopolitanism",
+                    "url": "https://plato.stanford.edu/entries/cosmopolitanism/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "marcus-aurelius:work:meditations:sec:books9-12-fate-mortality",
+              "kind": "volume",
+              "name": "卷 9–12·拥抱命运织网、化障碍为道路与从容离场",
+              "title": "《沉思录》卷 9–12·拥抱命运织网、化障碍为道路与从容离场",
+              "location": "Meditations 9.29（不妄求柏拉图理想国）、10.1（灵魂何时才能纯一自由）、10.16（莫再空谈何为好人，去做一个好人）、11.34–38（引爱比克泰德）、12.36（戏剧谢幕与离场）",
+              "text": "晚年最后四卷洋溢着直面死期逼近的澄澈宁静与**命运之爱**。马可·奥勒留以宏大而温润的意象接纳宇宙秩序——“大自然啊，凡你时节所结之果皆于我为佳；万物自你而来，存于你中，复归于你”（4.23；9.1–3 进论违逆自然即是不义）；他在 **10.16** 厉声斩断一切学院清谈：**“不要再争论一个好人应当是什么样子了，直接去成为一个好人！”** 卷 11 密集抄录并化用爱比克泰德关于吻别稚子时默念“明日或死”与守卫自由意志的格言（11.34–38），将理性警醒推进至极致。全书终章 **12.36** 堪称古典哲学最感人的谢幕词：人生如一场由宇宙神圣导演安排的戏剧，演满五幕还是只演三幕皆由导演决定，公民不必抱怨“我尚未演完”，因为决定全剧完整性的正是那位安排你登台者——**“那么便怀着平和之心离去吧，因为遣散你的那一位亦怀着平和之心。”**",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Antoninus/meditations.html",
+              "readingNote": {
+                "title": "精读要点：从“熟透的橄榄”到“三幕即谢幕的演员”——马可·奥勒留如何把死亡焦虑转化为感恩离场？",
+                "summary": "卷 9 至卷 12 揭示了斯多葛死亡观的终极秘密：不畏死不是靠灵魂不朽的彼岸许诺，而是领悟个体生命本是宇宙自然循环中一次完整而丰沛的馈赠。",
+                "location": "Meditations 4.48（熟透的橄榄）, 9.29, 10.6, 10.16, 11.34–38, 12.23, 12.36",
+                "closeReading": "细读收官四卷需体会三层极为深刻的思想意境：1）**不依赖来世奖惩的死亡坦然**：与柏拉图《斐多篇》或基督教来世论不同，马可·奥勒留对死后灵魂是消散还是转化为宇宙元素持开放态度（如 4.21、8.58、12.5），他指出无论死后是彻底无知觉还是另一种存在，皆合乎宇宙自然规律，故如一颗熟透的橄榄落地时赞美哺育自己的大地与枝干（4.48），毫无怨怼；2）**从容离场的戏剧隐喻（12.36）**：这一隐喻直接呼应爱比克泰德《手册》§17 与塞涅卡 Ep. 77.20，将生命价值从“长度焦虑”彻底移回“当下每一幕的德性完成度”；3）**命运之爱与能动担当的平衡**：马可·奥勒留式的接纳命运（后来由尼采以“Amor Fati”重新赋予现代回响，但立场迥异）绝非被动宿命论——它在“尚未发生之事”上倾注全部理性公职努力（10.16），仅在“业已发生的宇宙定局”前以温和感恩的姿态顺应整体，堪称古典实践哲学的绝唱。",
+                "sources": [
+                  {
+                    "label": "SEP · Marcus Aurelius §3 & §6",
+                    "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+                  },
+                  {
+                    "label": "MIT Classics · Meditations Book XII",
+                    "url": "https://classics.mit.edu/Antoninus/meditations.html"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "marcus-aurelius:work:fronto-letters",
+          "title": "致弗朗托书简",
+          "aliases": [
+            "Correspondence with Fronto",
+            "弗朗托通信集"
+          ],
+          "year": "139–166",
           "maturity": "guided",
-          "description": "十二卷希腊文私人哲学札记，融合爱比克泰德的判断纪律、赫拉克利特的流变观与罗马帝国治理者的沉静担当。",
+          "description": "青年储君马可·奥勒留与其拉丁修辞导师马尔库斯·科尔内利乌斯·弗朗托之间的往来书信残篇（1815 年由安杰洛·迈在米兰与梵蒂冈重抄本中发现）。书信真实记录了马可·奥勒留的日常亲情、病痛、宫廷政务，以及他约在 25 岁时从迷恋拉丁演说辞藻转向追随鲁斯提库斯与爱比克泰德研习斯多葛哲学的思想剧变，为对照阅读《沉思录》提供了珍贵的一手早年档案。",
+          "attribution": "1815 年从羊皮纸重抄本发掘刊世，文本多有残缺，由马可·奥勒留与弗朗托双方往来信件组成",
+          "edition": "拉丁原文据 M. P. J. van den Hout (Teubner 1988)；双语本 C. R. Haines (Loeb 1919–1920)；选译见 Robin Hard & Christopher Gill (Oxford World's Classics 2011)",
+          "source": "https://plato.stanford.edu/entries/marcus-aurelius/",
+          "catalog": "https://iep.utm.edu/marcus/",
           "readingNote": null,
           "sections": []
         }
@@ -28850,51 +30211,272 @@ window.philosophyAtlasData = {
       "shortName": "巴门尼德",
       "latin": "Parmenides",
       "aliases": [
-        "埃利亚的巴门尼德"
+        "埃利亚的巴门尼德",
+        "Parmenides of Elea"
       ],
       "born": -515,
       "died": -450,
       "dates": "约前515–约前450",
       "era": "ancient",
       "domain": "metaphysics",
-      "maturity": "catalog",
-      "summary": "西方本体论与演绎论证的真正奠基者。巴门尼德严格区分“真理之路”与“意见之路”，以严密逻辑论证“存在者存在，非存在者不可思想亦不可言说”，迫使此后全部自然哲学重新解释变化。",
+      "maturity": "deep",
+      "summary": "古希腊埃利亚学派的奠基者，也是西方存在论与严格演绎论证的开山鼻祖。他在六步格残篇诗《论自然》中借女神之口划清“真理之路”与“凡人意见之路”，从“存在者存在，非存在者不可思想亦不可言说”出发，纯凭逻辑必然性推导出真正存在者不生不灭、连续单一、不动无变且完满如球，迫使恩培多克勒、阿那克萨戈拉、原子论者乃至柏拉图和亚里士多德重构整个自然哲学与形而上学。",
+      "scopeNote": "巴门尼德生平见于柏拉图《巴门尼德篇》与第欧根尼·拉尔修《名哲言行录》卷九，据载曾为南意大利城邦埃利亚立法。他仅存一部未题名（后世通称《论自然》）的六步格史诗体残篇，约 150–160 行经由塞克斯都·恩披里柯、辛普利丘与普罗克洛等人保存。现存文本严格区分 DK 28 B1–B19 原诗残篇（B 组）与亚里士多德、泰奥弗拉斯托斯等人的转述见证（A 组）；本条目所有细读均严守残篇诗文本，不伪造后世不存之整书。",
       "source": "https://plato.stanford.edu/entries/parmenides/",
+      "additionalSources": [
+        {
+          "label": "IEP · Parmenides",
+          "url": "https://iep.utm.edu/parmenid/"
+        },
+        {
+          "label": "SEP · Presocratic Philosophy",
+          "url": "https://plato.stanford.edu/entries/presocratics/"
+        },
+        {
+          "label": "SEP · Plato's Parmenides",
+          "url": "https://plato.stanford.edu/entries/plato-parmenides/"
+        },
+        {
+          "label": "SEP · Monism",
+          "url": "https://plato.stanford.edu/entries/monism/"
+        }
+      ],
+      "corpus": {
+        "note": "通行原文编目采用 Hermann Diels 与 Walther Kranz 主编《前苏格拉底残篇》（Die Fragmente der Vorsokratiker, DK 28，分 A 见证与 B 残篇），现代最新双语校勘本为 André Laks 与 Glenn W. Most 主编洛布古典丛书《早期希腊哲学》（Early Greek Philosophy, LM 卷 V, Parmenides D1–D62；其中 LM 将 DK B2 与 B3 合并为连续单元 D6）。权威英译与注释本包括 A. H. Coxon、David Gallop 与 John Palmer；中文通行汪子嵩等《希腊哲学史》第一卷及苗力田主编《古希腊哲学》所收残篇译文。",
+        "references": [
+          {
+            "label": "SEP · Parmenides 主条目（John Palmer）",
+            "url": "https://plato.stanford.edu/entries/parmenides/"
+          },
+          {
+            "label": "IEP · Parmenides 残篇与论证评述",
+            "url": "https://iep.utm.edu/parmenid/"
+          },
+          {
+            "label": "SEP · Doxography of Ancient Philosophy（古代学说志与残篇流传）",
+            "url": "https://plato.stanford.edu/entries/doxography-ancient/"
+          }
+        ]
+      },
       "keywords": [
-        "存在",
         "真理之路",
-        "逻辑演绎"
+        "意见之路",
+        "思与存在同一",
+        "非存在禁令",
+        "存在四重标志",
+        "埃利亚一元论"
+      ],
+      "featuredWorkTitles": [
+        "论自然（残篇诗）"
       ],
       "themes": [
         {
-          "id": "parmenides:theme:being",
-          "title": "存在之统一与不变",
-          "guide": "从“只能思想存在者”出发，推演出真正的存在必然不生不灭、完整单一、不可分割且永恒不变，直接挑战感官呈现的多样与流变。",
+          "id": "parmenides:theme:truth-opinion",
+          "title": "真理之路与凡人意见之划界",
+          "guide": "针对米利都学派与日常感官经验轻信生灭变化的思维惯性，巴门尼德借女神启示在理性可证的“真理（Alētheia）”与流变无据的“凡人意见（Doxa）”之间划出不可逾越的认识论鸿沟，确立以“逻各斯（理性检验）”而非耳目习惯作为评判实在的最高法庭。",
           "workIds": [
             "parmenides:work:on-nature"
           ]
         },
         {
-          "id": "parmenides:theme:truth-opinion",
-          "title": "真理之路与意见之路",
-          "guide": "首次在哲学史上划清基于必然理性推演的“真理”与依赖感官流变的“凡人意见”，奠定理性主义与柏拉图理念论的源头。",
+          "id": "parmenides:theme:thought-being",
+          "title": "思与存在同一及“非存在”禁令",
+          "guide": "巴门尼德断言探究的唯一可行路径是“存在者存在且不可能不存在”（B2），并指出“思想与存在是同一的”（B3）。因为绝对的“非存在”既无从认识也无法指称，一切把“存在”与“非存在”混为一谈的“双头凡人”式生灭学说都在起点上自相矛盾。",
+          "workIds": [
+            "parmenides:work:on-nature"
+          ]
+        },
+        {
+          "id": "parmenides:theme:being",
+          "title": "存在之统一、连续与永恒不变",
+          "guide": "从“非存在禁令”与充足理由原则出发，B8 严密推导出真正存在者（to eon）的四重必然标志：不生不灭、整体连续不可分割、在必然性锁链中静止不动、以及各向均衡完满如浑圆球体。这一论证首次以纯粹演绎取代了发生学式的自然叙事。",
+          "workIds": [
+            "parmenides:work:on-nature"
+          ]
+        },
+        {
+          "id": "parmenides:theme:doxa-cosmology",
+          "title": "意见之路与光暗二元宇宙论",
+          "guide": "女神在 B8.50 宣告“可信的真理之言至此终结”，却仍用诗歌后半部系统讲述由“光（火）”与“夜”两重形态构成的感官宇宙、天体环带与胚胎生成，并明言这是“欺骗性的言辞秩序”，引发学界关于其旨在揭示凡人错误根源还是提供“最佳现象模型”的长久争论。",
           "workIds": [
             "parmenides:work:on-nature"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "parmenides:theme:truth-opinion",
+          "to": "parmenides:theme:thought-being",
+          "label": "方法奠基",
+          "note": "序诗划出真理与意见的双轨框架后，B2–B3 立即给出区分二者的核心判准：唯有“存在”可供思想与言说，“非存在”则从逻辑起点就被封死。"
+        },
+        {
+          "from": "parmenides:theme:thought-being",
+          "to": "parmenides:theme:being",
+          "label": "逻辑推演",
+          "note": "一旦排除了“非存在”与混同存在/非存在的第三条路，B8 便以环环相扣的反证链条逐一推演出存在者的不生不灭、不可分、不动与完满。"
+        },
+        {
+          "from": "parmenides:theme:being",
+          "to": "parmenides:theme:doxa-cosmology",
+          "label": "层级张力",
+          "note": "严格演绎出的绝对不变存在与感官所见的多彩流变宇宙形成剧烈反差，迫使女神在后半部以“欺骗性秩序”说明凡人命名二元形态的宇宙图景。"
+        },
+        {
+          "from": "parmenides:theme:truth-opinion",
+          "to": "parmenides:theme:doxa-cosmology",
+          "label": "显像诊断",
+          "note": "按照序诗 B1.28–32 的承诺，真正贯通真理的青年不仅要知道圆融不动的真谛，还须洞悉凡人意见为何虽无真信却能“遍布一切、看似可信”。"
+        }
+      ],
       "works": [
         {
           "id": "parmenides:work:on-nature",
           "title": "论自然（残篇诗）",
-          "aliases": [],
+          "aliases": [
+            "On Nature",
+            "Περὶ φύσεως",
+            "巴门尼德残篇诗"
+          ],
           "year": "约前475",
-          "maturity": "guided",
-          "description": "借女神启示阐明唯一可行的“存在”推演之路，以逻辑必然性拒斥虚空与无中生有，彻底改写古典希腊形而上学议程。",
-          "attribution": "六步格哲理诗，现存序诗、真理之路主体及意见之路残篇（DK 28）",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "西方哲学史上首部以严密逻辑演绎构筑存在论的六步格哲理诗。全诗借青年乘战车穿越昼夜之门聆听女神启示的宏阔框架，系统展开“真理之路”对存在者必然属性的推证与“意见之路”对光暗二元宇宙的剖析，彻底改写了整个古典希腊形而上学与自然哲学的议程。",
+          "attribution": "巴门尼德本人所作六步格诗，原无题名，后世统称《论自然》；现存约 150 余行原诗残篇（DK 28 B1–B19 / LM D4–D62），主要经塞克斯都·恩披里柯与辛普利丘引录保存，另附古代见证（DK 28 A1–A54）",
+          "edition": "标准校勘编号 DK 28 A/B（Diels-Kranz）；最新英希对照本 Laks & Most, Early Greek Philosophy, Vol. V (Loeb, 2016)；经典注本 Coxon (2009) 与 Palmer (2009)",
+          "source": "https://plato.stanford.edu/entries/parmenides/",
+          "catalog": "https://iep.utm.edu/parmenid/",
+          "additionalSources": [
+            {
+              "label": "SEP · Presocratic Philosophy（巴门尼德与埃利亚学派）",
+              "url": "https://plato.stanford.edu/entries/presocratics/"
+            },
+            {
+              "label": "SEP · Plato's Parmenides",
+              "url": "https://plato.stanford.edu/entries/plato-parmenides/"
+            }
+          ],
+          "readingNote": {
+            "title": "全诗导读：为何巴门尼德要用荷马史诗韵律来写西方最早的逻辑演绎？",
+            "summary": "《论自然》将神圣启示的史诗体裁与冷峻严密的归谬推演熔于一炉，标志古希腊思想从“追溯宇宙起源的叙事”跃迁至“拷问存在必然条件的逻辑论证”。",
+            "location": "DK 28 B1–B19（LM 卷 V, Parmenides D4–D62）",
+            "closeReading": "阅读巴门尼德残篇诗时须把握三个关键结构特征：1）**史诗权威的哲学转化**：B1 借太阳少女引路、正义女神（Dikē）掌钥与无名女神授道，看似沿袭赫西俄德《神谱》的启示传统，但女神随即明确要求青年“用理性（logos）检验我所说出的激烈驳斥”（B7.5–6），可见权威的最终根据不是神谕本身，而是论证自身的逻辑必然性；2）**文本保存的严重不均衡**：我们几乎完整保留了序诗（B1，经塞克斯都保存）与真理之路的核心长篇（B8，经辛普利丘在《〈物理学〉注》中逐字抄录以防失传），而意见之路仅余零散残篇（B9–B19）与 A 组学说志转述；3）**历史转折点**：B8 设下的“无中不能生有、有不能归于无”铁律，令此后所有自然哲学家都无法再沿袭早期伊奥尼亚单一本原直接质变的旧路。",
+            "sources": [
+              {
+                "label": "SEP · Parmenides §1–§2",
+                "url": "https://plato.stanford.edu/entries/parmenides/"
+              },
+              {
+                "label": "IEP · Parmenides",
+                "url": "https://iep.utm.edu/parmenid/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "parmenides:work:on-nature:sec:proem-revelation",
+              "kind": "chapter",
+              "name": "B1 序诗·太阳少女战车、昼夜之门与女神的双重承诺",
+              "title": "《论自然》B1 序诗·太阳少女战车、昼夜之门与女神的双重承诺",
+              "location": "DK 28 B1.1–32（LM D4；经塞克斯都《反数学家》VII.111 与辛普利丘保存）",
+              "text": "全诗开篇（DK 28 B1）以第一人称叙述一位青年（kouros）乘着骏马牵引的疾驰战车，由太阳神之女（Heliades）掀开面纱引路，驶离“夜之居所”迈向光明，抵达那扇矗立在昼夜交界之处的宏伟石门。掌握因果报应双钥的**正义女神（Dikē）**经少女柔声劝说后拉开铜栓，将青年迎入深渊般的门扉之外。门后的无名女神握住青年的右手，宣告引领他至此的绝非恶运，而是“天道与正义”（themis te dikē te），并许诺向他揭示一切：其一是**“圆融真理那不可动摇之心”**（alētheiēs eukykleos atremes ētor），其二是**“全无真实确信的凡人意见”**（brotōn doxas），同时还将令他理解这些看似可信的显象何以必须遍布宇宙万物。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/parmenides/",
+              "readingNote": {
+                "title": "精读要点：序诗是纯粹文学装饰，还是认识论跃迁的隐喻地图？",
+                "summary": "B1 通过超越凡人日常行迹的昼夜之门意象，标示哲学探究必须跳出日常感官的对立二元，站到纯粹理性的全景视点审视真理与显象。",
+                "location": "DK 28 B1.1–32（重点在 B1.11–14 昼夜之门与 B1.28–32 双重主题纲领）",
+                "closeReading": "学界对 B1 的方向与象征历来有精微辨析：1）**上升还是下降？** 传统读法依据“离开夜之居所奔向光明”（B1.9–10）将其视为从蒙昧上升至启蒙，而沃尔特·布尔克特等学者对照赫西俄德《神谱》746–757 指出，“昼夜之门”实乃通往冥府深处的宇宙边界，暗示一种类似奥尔甫斯秘仪的下行启示（katabasis）；无论升降，共同点都在于离开凡人“习常踏足之路”（B1.27）；2）**为何必须兼学真理与意见？** B1.31–32 是残篇校勘最富争议的两行，女神明言即使意见本身并无“真信”（pistis alēthēs），仍须学会“显象何以必须以可接受的方式存在并贯通万物”，为后半部宇宙论埋下结构伏笔；3）**文本保存提醒**：B1.1–30 主要由塞克斯都·恩披里柯（M VII.111）作为寓言样本保存，其将马喻为灵魂冲动、女神喻为理性属于晚期希腊化附会，细读时须剥离后世寓言化改写。",
+                "sources": [
+                  {
+                    "label": "SEP · Parmenides §2（The Proem）",
+                    "url": "https://plato.stanford.edu/entries/parmenides/"
+                  },
+                  {
+                    "label": "IEP · Parmenides §2",
+                    "url": "https://iep.utm.edu/parmenid/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "parmenides:work:on-nature:sec:two-ways-thought-being",
+              "kind": "chapter",
+              "name": "B2–B3 与 B6–B7·两条探究之路、“思与存在同一”及斥“双头凡人”",
+              "title": "《论自然》B2–B3 与 B6–B7·两条探究之路、“思与存在同一”及斥“双头凡人”",
+              "location": "DK 28 B2、B3、B6、B7（LM D6–D8；普罗克洛、克莱门特、辛普利丘与柏拉图《智者篇》保存）",
+              "text": "女神在 B2 提出唯一可供思想把握的两条探究之路：第一条是**“它存在，且不可能不存在”**（hopōs estin te kai hōs ouk esti mē einai），此乃随伴真理的信服之路；第二条是**“它不存在，且必然不存在”**，女神断言此路完全不可探寻，因为“你既不能认识那不存在者，也不能言说它”。紧接其后的 B3 凝练点破根由：**“因为可思想者与可存在者是同一的”**（to gar auto noein estin te kai einai）。在 B6–B7 中，女神进一步警告青年远离第三条歧途——那群一无所知、茫然徘徊的**“双头凡人”**（dikranoi），他们把“存在与非存在视为同一又非同一”，听任盲目之眼与轰鸣之耳的习惯驱使，陷入万事万物“往复折返”的混乱，却不知唯有凭**理性（logos）**严苛裁断方能穿透迷障。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/parmenides/",
+              "readingNote": {
+                "title": "精读要点：B2 省略的主语究竟是什么？“思与存在同一”是否等于唯心论？",
+                "summary": "巴门尼德在 B2–B3 中确立的是思想对实在的语义—存在论约束，而非近代主观唯心论；B6 对“双头凡人”的抨击则成为后世考证其与赫拉克利特交锋的关键证据。",
+                "location": "DK 28 B2.1–8、B3、B6.1–9、B7.1–6（LM 将 B2 与 B3 合并为 D6）",
+                "closeReading": "精读此组残篇须辨明三处核心难点：1）**B2 中 `esti`（存在/是）的句法争议**：原句没有明写主语，传统诠释（如欧文）主张指“任何可供探究或思想的对象”，模态诠释（如帕尔默）则强调 B2 区分的是“必然存在”与“必然不存在”两种模态方式，进而对应真理与谬误；2）**切勿将 B3 误读为贝克莱式“存在即被感知”**：按照希腊语法，B3 更接近“凡可被真实思想之物与凡可存在之物乃同一回事”，意在堵死“思想一个虚无对象”的可能，是理性实在论而非主观观念论；3）**B6.8–9 与赫拉克利特的关系**：句中“往复折返之途”（palintropos keleuthos）与赫拉克利特 B51 的“逆向和谐”用词高度呼应，但巴门尼德所斥“双头凡人”实则囊括一切混同存在与非存在的常识生灭观，并非仅针对某一位宿敌；柏拉图后来在《智者篇》（237a, 241d）中公开引用 B7.1–2 并实行“弑父”，正是为了破解此处的非存在禁令。",
+                "sources": [
+                  {
+                    "label": "SEP · Parmenides §3（The Ways of Inquiry）",
+                    "url": "https://plato.stanford.edu/entries/parmenides/"
+                  },
+                  {
+                    "label": "SEP · Plato's Parmenides",
+                    "url": "https://plato.stanford.edu/entries/plato-parmenides/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "parmenides:work:on-nature:sec:signs-of-being",
+              "kind": "chapter",
+              "name": "B8.1–49·存在者的四重标志：不生不灭、不可分、不动与完满如球",
+              "title": "《论自然》B8.1–49·存在者的四重标志：不生不灭、不可分、不动与完满如球",
+              "location": "DK 28 B8.1–49（LM D8.6–54；辛普利丘《〈物理学〉注》145.1–146.25 完整抄录）",
+              "text": "排除“非存在”之后，唯一留存的道路唯余“它存在”（hōs estin）。女神在 B8.1–49 沿此路标示出**存在者（to eon）**的四重必然标志（sēmata）：第一，**不生不灭**（B8.5–21）——它既不可能从“非存在”中诞生（既不可思议，且有何必然理由促使其早些或晚些无中生有？），亦不可能从“存在”中生出自身之外的别物；它从未“曾经是”也不会“将是”，因为它是“此刻全体同时存在，唯一而连续”。第二，**连续不可分**（B8.22–25）——存在处处均质饱满，绝无“多一点存在”或“少一点存在”的裂隙，故存在者紧贴存在者。第三，**不动无变**（B8.26–33）——强大必然性（Anankē）将其锁固在界限之内，既无生灭，亦无位移与欠缺。第四，**完满如球**（B8.42–49）——既然具备终极边界，它必如浑圆球体般自中心向四周处处等量均衡，毫无盈亏。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/parmenides/",
+              "readingNote": {
+                "title": "精读要点：西方哲学史上首次出现“充足理由原则”与严密一元论之争",
+                "summary": "B8.1–49 是整个前苏格拉底哲学最具爆炸力的逻辑演绎，不仅首次运用了“何以此时而非彼时”的充足理由论证，也触发了“数量一元论 vs 述谓一元论”的当代诠释大战。",
+                "location": "DK 28 B8.5–21（不生不灭）、B8.22–25（连续）、B8.26–33（不动）、B8.42–49（如球完满）",
+                "closeReading": "细读 B8 需重点拆解三层论证结构：1）**B8.9–10 的充足理由雏形**：“若从无中起始，有何必然迫使其稍晚或稍早生长？”这不仅否定“无中生有”，更以对称性排除了无根据的时间起点；2）**“浑圆球体”是字面空间球还是完满性比喻？** 原文写作“酷似（enalinkion）浑圆之球体”（B8.43），多数注家指出此处意在强调存在在本体论上处处自足均衡、无任何脆弱欠缺之处，而非赋予其经验物理边界（否则麦里梭将批评其外必有空间）；3）**三种现代诠释路径**：传统**严格数量一元论**（如巴恩斯）认为世间只存在唯一静止实体；帕特里夏·柯德提出的**述谓一元论**主张每个真正基本实体都须唯一具备单一本质；约翰·帕尔默的**模态诠释**则认为 B8 刻画的是“必然存在者”而非抹杀整个经验世界。无论采何种读法，B8 均直接迫使恩培多克勒、阿那克萨戈拉与原子论者改以“永恒元素的聚散”来保全变化。",
+                "sources": [
+                  {
+                    "label": "SEP · Parmenides §4（What Is）",
+                    "url": "https://plato.stanford.edu/entries/parmenides/"
+                  },
+                  {
+                    "label": "SEP · Monism",
+                    "url": "https://plato.stanford.edu/entries/monism/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "parmenides:work:on-nature:sec:way-of-doxa",
+              "kind": "chapter",
+              "name": "B8.50–B19·意见之路、光暗二元命名与宇宙论残篇",
+              "title": "《论自然》B8.50–B19·意见之路、光暗二元命名与宇宙论残篇",
+              "location": "DK 28 B8.50–61、B9–B19（LM D8.55–D62；辛普利丘、普鲁塔克、泰奥弗拉斯托斯保存）",
+              "text": "在 B8.50，女神断然收束真理之言，转而讲述凡人的意见，并坦承以下言辞乃**“欺骗性的秩序”**（kosmon emōn epeōn apatēlon）。凡人错在为感官世界确立了**两种对立形态（morphai）**来命名——轻盈温和、处处自同的**天火之光（Phōs）**与沉重致密、茫然无知的**暗夜（Nyx）**——而不知“其中之一本不该被单独立名”（B8.54）。然而在 B9–B19 残存诗行与 A 组见证中，女神依然借光与夜的均等混合构建了一套精密的经验宇宙论：宇宙由层层嵌套的火环与暗环（stephanai）组成，居中的女神掌管爱欲与万物交合（B12–B13）；月亮借反射太阳之光在夜间漫游（B14–B15，据称巴门尼德最早正确说明月光源自太阳且地球呈球形）；人类认知则取决于肢体中光与夜混合的比例（B16）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/parmenides/",
+              "readingNote": {
+                "title": "精读要点：既然意见是“欺骗性的”，巴门尼德为何花费全诗大篇幅讲宇宙论？",
+                "summary": "B8.50–B19 并非前后矛盾的草率拼接，而是巴门尼德展示“即便最优秀的感官宇宙学也仍根植于二元命名误区”的诊断书，同时意外包含领先时代的天文洞见。",
+                "location": "DK 28 B8.50–61（二元错误根源）、B12–B16（宇宙环带、月光反射与身体混合认知）",
+                "closeReading": "理解“意见之路”在全诗中的地位需厘清两项关键问题：1）**B8.54 的句法歧义**：“其中之一不该命名”既可解作“凡人不该把非存在伪装成第二种形态与存在并列”，也可解作“凡人不该把单一实在拆成对立二者”，二者都揭示了凡人宇宙论的根本谬误——将真实存在强行二元化，因而必然落入流变与虚妄；2）**为何仍要提供“最佳版本”的意见宇宙论？** 女神在 B8.60–61 解释道：“我将这整套看似恰当的秩序（diakosmos eoikōs）全盘告知于你，免得将来有任何凡人的见解压过你。”这表明巴门尼德对当时伊奥尼亚与毕达哥拉斯派天文学了如指掌（如 B14–B15 识别月光借日、A40a 识别晨星昏星同一），既在经验层面提供当时最整饬的自然解释，又在本体论层面冷静划定其终究只是次级、非必然的显象之学，直接启发柏拉图《蒂迈欧篇》将宇宙论定性为“可信之言（eikōs logos）”。",
+                "sources": [
+                  {
+                    "label": "SEP · Parmenides §5（The Cosmology）",
+                    "url": "https://plato.stanford.edu/entries/parmenides/"
+                  },
+                  {
+                    "label": "SEP · Plato's Timaeus",
+                    "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -31451,19 +33033,81 @@ window.philosophyAtlasData = {
       "dates": "约前490–约前420",
       "era": "ancient",
       "domain": "epistemology",
-      "maturity": "catalog",
-      "summary": "希腊智者运动最具分量的代表人物。他以“人是万物的尺度”挑起认识论相对主义的经典论战，并从公共教化与城邦德性的角度论证政治技艺可以普遍传授。",
-      "source": "https://plato.stanford.edu/entries/sophists/",
+      "maturity": "deep",
+      "summary": "公元前 5 世纪希腊智者运动的首席代表与民主政治教育家。他生于色雷斯海滨城邦阿布德拉，长期活跃于伯里克利时期的雅典并受托为泛希腊殖民城邦图里伊起草法典。作为首位公开自称“智者（sophistēs）”并收费传授公民德性与公共演说的学者，他以“人是万物的尺度”（DK 80 B1）震撼古典认识论，以《论神》（DK 80 B4）立下西方不可知论先声，以“每件事皆有二对立论述”（DK 80 B6）锻造公共论辩之术，并在柏拉图《普罗泰戈拉篇》的普罗米修斯神话中为雅典民主制提供了罕见的正面哲学辩护。",
+      "scopeNote": "普罗泰戈拉的著作（第欧根尼·拉尔修 9.55 列举《真理》[又名《摧毁性论证》]、《论神》《对立论述》《论辩术》等十余种）已全部亡佚，今日仅存极少数逐字引文（核心即 DK 80 B1、B4、B6a/b）与后世二手转述。研究普罗泰戈拉须高度警觉文献来源的“论战滤镜”：最详尽的阐述见于敌手柏拉图的两篇对话——《泰阿泰德篇》（151e–179b，将“人是万物的尺度”与赫拉克利特流变论捆绑为“知识即知觉”并展开自反驳）与《普罗泰戈拉篇》（320c–328d，借“大演说”生动呈现其公民德性可教论，虽含柏拉图戏剧加工，却公认忠实反映了普罗泰戈拉的民主政治理论）；其余关键见证见于亚里士多德《形而上学》卷四（Γ.4–6）与《修辞学》、第欧根尼·拉尔修卷九（9.50–56）以及怀疑论者塞克斯都·恩披里柯《反学者》卷七与《皮浪主义纲要》卷一。",
+      "source": "https://plato.stanford.edu/entries/protagoras/",
+      "additionalSources": [
+        {
+          "label": "SEP · The Sophists",
+          "url": "https://plato.stanford.edu/entries/sophists/"
+        },
+        {
+          "label": "IEP · Protagoras",
+          "url": "https://iep.utm.edu/protagor/"
+        },
+        {
+          "label": "SEP · Plato on Knowledge in the Theaetetus",
+          "url": "https://plato.stanford.edu/entries/plato-theaetetus/"
+        },
+        {
+          "label": "SEP · Relativism",
+          "url": "https://plato.stanford.edu/entries/relativism/"
+        }
+      ],
+      "corpus": {
+        "note": "普罗泰戈拉原著已全部失传，标准残篇编号通行第尔斯—克兰茨《前苏格拉底残篇》（Die Fragmente der Vorsokratiker，简称 DK，第 80 章：DK 80 A1–30 见证、B1–12 残篇）以及洛布古典丛书最新权威汇编 André Laks & Glenn W. Most《早期希腊哲学》第八卷第 31 章（Early Greek Philosophy Vol. VIII: Sophists Part 1，Harvard UP 2016，简称 LM 31）。主要古代转述文本为柏拉图《泰阿泰德篇》《普罗泰戈拉篇》、第欧根尼·拉尔修《名哲言行录》9.50–56 与塞克斯都·恩披里柯《反学者》M VII.60–64。中文可参看汪子嵩等《希腊哲学史》第二卷及《古希腊罗马哲学》残篇选译。",
+        "references": [
+          {
+            "label": "SEP · Protagoras 主条目",
+            "url": "https://plato.stanford.edu/entries/protagoras/"
+          },
+          {
+            "label": "LacusCurtius · 第欧根尼·拉尔修卷九《普罗泰戈拉传》（Hicks 洛布英译全文）",
+            "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/9/Protagoras*.html"
+          },
+          {
+            "label": "MIT Classics · 柏拉图《普罗泰戈拉篇》（Jowett 英译全文）",
+            "url": "https://classics.mit.edu/Plato/protagoras.html"
+          },
+          {
+            "label": "MIT Classics · 柏拉图《泰阿泰德篇》（Jowett 英译全文）",
+            "url": "https://classics.mit.edu/Plato/theatu.html"
+          }
+        ]
+      },
       "keywords": [
         "人是万物的尺度",
-        "相对主义",
-        "公民技艺"
+        "相对主义与现象主义",
+        "神明不可知论",
+        "对立论述",
+        "普罗米修斯神话",
+        "公民德性可教"
+      ],
+      "featuredWorkTitles": [
+        "真理篇与智者传述（残篇）"
       ],
       "themes": [
         {
           "id": "protagoras:theme:measure",
           "title": "人是万物的尺度与相对主义",
-          "guide": "同一阵风对甲寒冷、对乙温暖，现象之真相对于感知者而成立——柏拉图在《泰阿泰德篇》中由此展开“知识即知觉”的深度反驳。",
+          "guide": "以《真理篇》开篇名言“人是万物的尺度”（DK 80 B1）打破前苏格拉底自然哲学追寻超越人类经验之绝对本质的独断传统：同一阵风对甲寒冷、对乙温暖，现象之真相对于感知主体或共同体而成立。这一命题既引来柏拉图《泰阿泰德篇》与亚里士多德《形而上学》的猛烈自反驳，也开启了西方认识论关于相对主义、现象主义与视角标准的持久争鸣。",
+          "workIds": [
+            "protagoras:work:truth"
+          ]
+        },
+        {
+          "id": "protagoras:theme:agnosticism-limits",
+          "title": "神明不可知论与人类认知界限",
+          "guide": "在《论神》开篇残篇（DK 80 B4）中，普罗泰戈拉既未武断宣称“诸神存在”，也未傲慢断言“诸神不存在”，而是以异常冷静的认识论谦卑指出“题材之晦暗”与“人生之短暂”构成人类认知的天然界限。这一悬搁超越神学臆测的理性边界意识，使他成为西方哲学史上首位有案可稽的严格不可知论者。",
+          "workIds": [
+            "protagoras:work:truth"
+          ]
+        },
+        {
+          "id": "protagoras:theme:dissoi-logoi-rhetoric",
+          "title": "对立论述（dissoi logoi）与公共辩术",
+          "guide": "针对城邦公民大会与陪审法庭中充满价值分歧的公共议事场景，普罗泰戈拉首倡“任何事务上都存在两个彼此对立的论述（dissoi logoi）”以及“使较弱的论证变成较强的论证”（DK 80 B6a–B6b）。在敌人眼中这是颠倒黑白的诡辩术，但在民主政治语境下，它实为训练公民从多维视角审慎听证、以更明智有益的公共理由说服同胞的修辞与辩证技艺。",
           "workIds": [
             "protagoras:work:truth"
           ]
@@ -31471,24 +33115,176 @@ window.philosophyAtlasData = {
         {
           "id": "protagoras:theme:civic-virtue",
           "title": "公民德性与可教性",
-          "guide": "主张政治与道德并非贵族天生的神秘禀赋，而是依托法律、礼俗与公共教育在城邦生活中习得的共同技艺。",
+          "guide": "面对传统贵族宣称“高贵品格天生靠血统遗传”与苏格拉底质疑“为何贤明政治家常教不出贤明儿子”的双重夹击，普罗泰戈拉在柏拉图《普罗泰戈拉篇》的“大演说”中借普罗米修斯与宙斯分配“敬畏（aidōs）”和“正义（dikē）”的神话，有力论证政治德性是全城邦公民共同分享、依托家庭、学校与法律持续教化而成的公共技艺，为古代民主制度奠定了珍贵的理论基石。",
           "workIds": [
             "protagoras:work:truth"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "protagoras:theme:measure",
+          "to": "protagoras:theme:agnosticism-limits",
+          "label": "尺度划界",
+          "note": "既然人类自身的经验与感知是衡量万物有无与性状的尺度，那么超出短暂人生经验范围的诸神本性自然无从裁断，“万物尺度”与“神明不可知论”在认识论上同根同源。"
+        },
+        {
+          "from": "protagoras:theme:measure",
+          "to": "protagoras:theme:dissoi-logoi-rhetoric",
+          "label": "多维成辩",
+          "note": "正因为不存在脱离具体主体与处境的单一独断视角，同一公共议题在不同公民眼中才呈现截然相反的面向，由此催生出“每件事皆有二对立论述”的公共辩术与修辞训练。"
+        },
+        {
+          "from": "protagoras:theme:dissoi-logoi-rhetoric",
+          "to": "protagoras:theme:civic-virtue",
+          "label": "以辩治邦",
+          "note": "智者的任务并非凭空宣称某种观点比另一种“更绝对为真”，而是像良医改变病人口感一样，借理性演说与公共教育将城邦共同体从有害状况引导向“更佳、更有益”的公民德性。"
+        },
+        {
+          "from": "protagoras:theme:agnosticism-limits",
+          "to": "protagoras:theme:civic-virtue",
+          "label": "转向人间",
+          "note": "悬搁关于诸神形貌与有无的不可解悬案，将哲学目光与城邦立法完全收回到人类共同生活的现实需求上——公民秩序不必依赖神秘神谕，而奠基于普遍分享的敬畏、正义与公共教育。"
+        }
+      ],
       "works": [
         {
           "id": "protagoras:work:truth",
           "title": "真理篇与智者传述（残篇）",
-          "aliases": [],
+          "aliases": [
+            "DK 80",
+            "Truth (Alētheia)",
+            "普罗泰戈拉残篇与传述（DK 80）"
+          ],
           "year": "约前440",
-          "maturity": "guided",
-          "description": "保存“人是万物的尺度”、神明不可知论以及关于城邦政治德性普遍分配的经典神话与论证。",
-          "attribution": "原著失传，核心命题见柏拉图《泰阿泰德篇》《普罗泰戈拉篇》与塞克斯都引述",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "集中整理并精读普罗泰戈拉现存全部核心残篇（DK 80 B1《真理篇》“人是万物的尺度”、B4《论神》不可知论、B6a–b 对立论述与强弱论证）以及柏拉图《普罗泰戈拉篇》“大演说”所保存的普罗米修斯神话与公民德性可教论。全篇严格区分原著逐字残篇与柏拉图、亚里士多德、塞克斯都的论战性二手转述。",
+          "attribution": "普罗泰戈拉原著（《真理》《论神》《对立论述》等）已全数散佚；现存文本仅余 DK 80 极少逐字残篇及柏拉图、亚里士多德、第欧根尼·拉尔修与塞克斯都·恩披里柯的二手传述",
+          "edition": "标准残篇汇编：H. Diels & W. Kranz, Die Fragmente der Vorsokratiker (DK 80)；最新权威双语校本：A. Laks & G. W. Most, Early Greek Philosophy Vol. VIII (Loeb, LM 31)；主要转述文本：Plato Theaetetus & Protagoras, Diogenes Laertius 9.50–56",
+          "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/9/Protagoras*.html",
+          "catalog": "https://plato.stanford.edu/entries/protagoras/",
+          "readingNote": {
+            "title": "全编导读：如何卸下“诡辩家”的柏拉图滤镜，公允评估普罗泰戈拉在古典哲学中的真正地位？",
+            "summary": "由于柏拉图取得了后世话语权的压倒性胜利，“智者（Sophist）”一词被永久污名化；回溯 DK 80 残篇与《普罗泰戈拉篇》可见，普罗泰戈拉实为严肃的认识论挑战者与雅典民主制最雄辩的哲学护法。",
+            "location": "DK 80 A1–30, B1, B4, B6a–b；LM 31；Plato Theaetetus 151e–179b & Protagoras 320c–328d；DL 9.50–56",
+            "closeReading": "精读普罗泰戈拉残篇与传述时，必须时刻绷紧两根历史辨析之弦：1）**警惕“柏拉图倒影”的误读**：普罗泰戈拉原著已全毁（晚古传闻雅典人因《论神》焚其书并逐之出境，DL 9.52，但现代史家对此传闻的真伪多存审慎怀疑），我们几乎只能从柏拉图与亚里士多德的批评现场拼凑其主张；值得庆幸的是，柏拉图虽在《泰阿泰德篇》极力摧毁相对主义，却仍在 166a–168c 替普罗泰戈拉写下极为公允犀利的“辩护词”，在《普罗泰戈拉篇》更赋予他长篇恢宏的“大演说”，令其正面伦理政治构想得以存世；2）**四条残篇之间的内在连贯性**：从 B1“人是万物的尺度”、B4“神明不可知”、B6“每件事皆有二对立论述”到普罗米修斯神话中的公民德性普遍分配，贯穿着一条清晰的思想主线——既然不存在超越人类经验与城邦实践的绝对神圣准绳，人就必须在有限生命里依托理性商谈、良善教育与城邦共识来维系公正而有益的共同生活。",
+            "sources": [
+              {
+                "label": "SEP · Protagoras §1–2",
+                "url": "https://plato.stanford.edu/entries/protagoras/"
+              },
+              {
+                "label": "SEP · The Sophists",
+                "url": "https://plato.stanford.edu/entries/sophists/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "protagoras:work:truth:sec:dk-b1-man-measure",
+              "kind": "chapter",
+              "name": "DK 80 B1·“人是万物的尺度”与相对主义/现象主义之争",
+              "title": "《真理篇与智者传述（残篇）》·DK 80 B1·“人是万物的尺度”与相对主义/现象主义之争",
+              "location": "DK 80 B1（《真理》开篇，见柏拉图《泰阿泰德》152a、塞克斯都 M VII.60、DL 9.51）；《泰阿泰德》152a–179b；亚里士多德《形而上学》Γ.4–6 (1007b18–1011b22)",
+              "text": "普罗泰戈拉《真理》（又题《摧毁性论证》）开篇留下古代哲学最广为人知的箴言（DK 80 B1）：**“人是万物的尺度：是存在者何以存在的尺度，也是不存在者何以不存在的尺度。”**柏拉图在《泰阿泰德篇》（152a–c）中以一阵吹来的风阐释此句：同一阵风对甲寒冷、对乙不冷，并非风本身有某种脱离感知的隐藏本性，而是**“事物向我显现为何，对我便是何；向你显现为何，对你便是何”**。柏拉图随即（170a–171c）发动著名的**“自反驳（peritropē）”**攻势：若人人皆为真理尺度，那么反对普罗泰戈拉的人认为“普罗泰戈拉错了”同样为真，于是普罗泰戈拉不得不承认自己的学说是假的！亚里士多德也在《形而上学》卷四直指此说将瓦解非矛盾律。然而在《泰阿泰德》166d–167d 的辩护中，普罗泰戈拉巧妙转进：虽无人比他人更“真”，却有智者如良医般能把人从有害的状态转变为**“更好、更有益（beltiō）”**的状态。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/theatu.html",
+              "readingNote": {
+                "title": "精读要点：DK 80 B1 中的“人（anthrōpos）”是指个体还是人类共同体？柏拉图的“自反驳”真击倒了相对主义吗？",
+                "summary": "“万物尺度”命题的三词（人、万物、是）在希腊原文中均极具多义性，学界围绕“个体感知相对主义”“文化共同体相对主义”与“实用现象主义”争论了两千多年。",
+                "location": "DK 80 B1；Plato Theaetetus 152a–c, 166a–167d, 170a–171c；Sextus Empiricus PH I.216–219 & M VII.60–64",
+                "closeReading": "精读 DK 80 B1 须辨析三层核心学术分歧：1）**“人”的三重解读**：① 柏拉图与塞克斯都采用的**个体感知相对主义**（每个人都是自身冷暖苦甜的最终裁判）；② 现代学者常讨论的**共同体/文化相对主义**（各城邦的习俗法律决定该邦何为公正与高尚，参见《泰阿泰德》167c、172a）；③ **物种人类中心主义**（以“人类”对抗神明或巴门尼德超越感官的纯存在）；2）**柏拉图“自反驳（peritropē）”的逻辑得失（171a–c）**：当代逻辑学家（如迈尔斯·伯尼特 Myles Burnyeat）指出，柏拉图的反驳有一个微妙跳步——严格来说，反对者只能使“普罗泰戈拉是错的”**“对反对者而言为真”**，而未必“绝对为真”；不过如果普罗泰戈拉既想宣称自己的相对主义具有普遍说服力、又想收取高额学费自称比外行更有智慧，他便不得不借助“更好/更有益（167b）”这一客观实用标准来为智者职业辩护，而“何为未来更有益”恰恰成了柏拉图在 177c–179b 击穿全局相对主义的真正突破口；3）**皮浪怀疑论的划界**：塞克斯都（PH I.216–219）明确声明皮浪派绝非普罗泰戈拉派，因为普罗泰戈拉独断地断言“所有表象皆真”，怀疑论者却对一切真相悬搁判断。",
+                "sources": [
+                  {
+                    "label": "SEP · Protagoras §3 The Man-Measure Doctrine",
+                    "url": "https://plato.stanford.edu/entries/protagoras/"
+                  },
+                  {
+                    "label": "SEP · Plato on Knowledge in the Theaetetus",
+                    "url": "https://plato.stanford.edu/entries/plato-theaetetus/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "protagoras:work:truth:sec:dk-b4-agnosticism",
+              "kind": "chapter",
+              "name": "DK 80 B4·《论神》开篇与早期希腊不可知论",
+              "title": "《真理篇与智者传述（残篇）》·DK 80 B4·《论神》开篇与早期希腊不可知论",
+              "location": "DK 80 B4（《论神》开篇，见 DL 9.51–52、优西比乌《福音准备》14.3.7、西塞罗《论神性》1.63）",
+              "text": "普罗泰戈拉《论神》（*Peri theōn*）开篇的寥寥数语，被公认为西方哲学史上第一份严密清晰的**不可知论宣言**（DK 80 B4）：**“至于诸神，我既无从知晓他们存在，也无从知晓他们不存在，更无从知晓他们形貌如何；因为妨碍知晓此事的障碍甚多——既有问题本身的晦暗不明（adēlotēs），也有人类生命的短促有限。”**后世传记（DL 9.52；西塞罗《论神性》1.63）相传，雅典公民大会震怒于此言，下令驱逐普罗泰戈拉并在集市当众收缴焚毁其著作。然而细察文义可见，普罗泰戈拉绝非公开宣扬“无神论”的斗士，而是冷静地基于人类感官经验与寿命边界，拒绝在缺乏证据的领域作任何武断肯定或否定。",
+              "editorialPassage": true,
+              "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/9/Protagoras*.html",
+              "readingNote": {
+                "title": "精读要点：DK 80 B4 究竟是无神论伪装，还是“人是万物尺度”的严密认识论推论？",
+                "summary": "普罗泰戈拉对神明存否的悬搁判断，既延续了色诺芬尼批判拟人神观的启蒙脉络，更是 B1 经验尺度原则在超感官领域的必然延伸。",
+                "location": "DK 80 B4；DL 9.51–52；Plato Theaetetus 162d–e；Meno 91e（柏拉图笔下苏格拉底称普罗泰戈拉终生享有盛誉而终）",
+                "closeReading": "精读 DK 80 B4 需留意两项重要史实与哲学辨析：1）**“受审焚书说”的历史疑点**：尽管第欧根尼·拉尔修（9.52）与西塞罗记载普罗泰戈拉因《论神》遭雅典驱逐焚书，但柏拉图在《美诺篇》91e 却明确借苏格拉底之口说，普罗泰戈拉从事智者四十余年直至年近七十去世，“迄今一直享有崇高声望”；许多现代古典学家（如 Burnet、Guthrie）据此怀疑“受审焚书”极可能是后世依据苏格拉底与阿那克萨戈拉的遭遇添油加醋的传说；2）**与 B1“万物尺度”的深层呼应**：既然人类只能依据向自己显现的现象来裁断万物的有无与性质，而诸神既不直接呈现在凡人感官之前（“题材晦暗”），凡人有限的一生又不足以遍历全部经验（“人生短促”），那么关于诸神本体的一切独断论争便天然超出了人类知识边界——在《泰阿泰德篇》162d–e 中，柏拉图甚至借普罗泰戈拉之口嘲讽对手“别把诸神扯进哲学讨论里，不管他们存在与否我都已拒谈他们”，这恰恰彰显了智者运动将伦理政治建立在**世俗人类经验与共识**之上的划时代转向。",
+                "sources": [
+                  {
+                    "label": "SEP · Protagoras §4 Agnosticism",
+                    "url": "https://plato.stanford.edu/entries/protagoras/"
+                  },
+                  {
+                    "label": "IEP · Protagoras",
+                    "url": "https://iep.utm.edu/protagor/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "protagoras:work:truth:sec:dk-b6-dissoi-logoi",
+              "kind": "chapter",
+              "name": "DK 80 B6a–B6b·“每件事皆有二对立论述”与“使较弱之理成强”的辩术争论",
+              "title": "《真理篇与智者传述（残篇）》·DK 80 B6a–B6b·“每件事皆有二对立论述”与“使较弱之理成强”的辩术争论",
+              "location": "DK 80 B6a（DL 9.51 首创每件事皆有二对立论述）、DK 80 B6b（亚里士多德《修辞学》2.24, 1402a23 使较弱之理成强）；对照阿里斯托芬《云》112–115 与匿名《双面论述》（Dissoi Logoi）",
+              "text": "第欧根尼·拉尔修 9.51 明确记载，普罗泰戈拉是希腊史上首位宣称**“关于任何事物，都存在两个彼此对立的论述（dyo logous antikeimenous）”**之人（DK 80 B6a），并以此开创了正反双边攻防的辩证与修辞训练法。而亚里士多德在《修辞学》2.24（1402a23）中引述了令普罗泰戈拉饱受千年争议的口号（DK 80 B6b）：他承诺教人**“使较弱的论证变成较强的论证（ton hēttō logon kreittō poiein）”**。在阿里斯托芬《云》的辛辣漫画与雅典保守派眼中，这无异于帮赖账者颠倒是非、把“不正义之理”粉饰成“正义之理”；然而在雅典民主法庭与公民大会的现实语境下，该技艺的本意是训练发言者洞察敌我双方的全部理据，在多数人偏见占上风时替原本处于劣势却更合理有益的主张赢得听众信服。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/protagoras/",
+              "readingNote": {
+                "title": "精读要点：“使较弱之理成强”究竟是无底线的诡辩教程，还是民主法庭不可或缺的“双向听证”艺术？",
+                "summary": "理解 DK 80 B6a–B6b 必须区分两种“弱”与“强”——是道德上的“邪恶胜过正义”，还是说服力上的“处于下风的良善理由击败占优的世俗偏见”。",
+                "location": "DK 80 B6a, B6b；DL 9.51–54；Aristotle Rhetoric 2.24 (1402a23–28)；Plato Theaetetus 167a–c",
+                "closeReading": "细读这组语言与修辞残篇，可见普罗泰戈拉在语言学与公共商谈史上的三重开创：1）**双向论辩（antilogikē / dissoi logoi）的认知价值**：在缺乏绝对客观裁决的城邦决策（如战争与和谈、法案废立）中，强迫学生同时为正反两方撰写最有力的辩词，是破除盲目独断、预判对手反驳的最佳思维体操——不仅希罗多德与修昔底德笔下的成对政治演说深蒙其泽，后世新学园派卡涅阿德斯“正反两日各辩正义”乃至近代法律对抗制审判皆可溯源于此；2）**“使弱理成强”的善意重构（《泰阿泰德》167a–c）**：希腊语 *hēttōn* 与 *kreittōn* 兼有“较弱/较强”与“较劣/较优”双重含义；若结合普罗泰戈拉把智者比作良医的辩护，他声称的并非“助恶害善”，而是改变病态听众对有益之理的抗拒，使原本在庸众眼里显得软弱无力的明智方案获得压倒性说服力；3）**语法与正名研究（orthoepeia）的先驱**：第欧根尼·拉尔修（9.53–54）与亚里士多德亦记述他率先区分了希腊语动词时态、名词词性（阳性、阴性、事物性）与祈祷、提问、回答、命令四种言语行为，堪称西方语言哲学的早期开拓者。",
+                "sources": [
+                  {
+                    "label": "SEP · Protagoras §5 Antilogic and Making the Weaker Argument Stronger",
+                    "url": "https://plato.stanford.edu/entries/protagoras/"
+                  },
+                  {
+                    "label": "SEP · The Sophists §3",
+                    "url": "https://plato.stanford.edu/entries/sophists/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "protagoras:work:truth:sec:protagoras-great-speech",
+              "kind": "chapter",
+              "name": "柏拉图《普罗泰戈拉篇》大演说·普罗米修斯神话与公民德性可教论",
+              "title": "《真理篇与智者传述（残篇）》·柏拉图《普罗泰戈拉篇》大演说·普罗米修斯神话与公民德性可教论",
+              "location": "柏拉图《普罗泰戈拉篇》320c–328d（320c–322d 普罗米修斯与宙斯分配敬畏与正义神话；322d–328d 刑罚的威慑教化论与全民德性教育论证）",
+              "text": "面对苏格拉底在《普罗泰戈拉篇》（319a–320b）抛出的尖锐质疑——雅典公民大会讨论造船时只听专家，讨论城邦大政却人人皆可发言，且伯里克利等贤明政治家也教不好自己儿子，足见**政治德性不可教**——普罗泰戈拉发表了古代政治哲学史上光彩夺目的**“大演说”（320c–328d）**。前半以**普罗米修斯神话**破题：厄庇墨透斯误把毛皮利爪全部分给野兽，普罗米修斯虽盗来火种与工匠技艺救济赤裸的人类，人类却因缺乏群居之术而濒临内斗灭绝；宙斯唯恐人类覆亡，遂遣赫耳墨斯将**“敬畏/羞耻（aidōs）”**与**“正义（dikē）”**——不同于只赐给少数人的医术或木工——**平等分配给每一个人**（322c–d），凡完全缺失者便无法在城邦存活。后半随即以理性论证收束：人人都拥有公民德性的基本潜能，且从幼年保姆、诗乐教师到城邦法律的预防性惩戒，全社会无时无刻不在像教母语一样传授德性（323c–328c）；智者的价值，正是把这一共同基座推进得更清晰卓越。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/protagoras.html",
+              "readingNote": {
+                "title": "精读要点：为什么说普罗泰戈拉的“大演说”是留存至今最珍贵的古代雅典民主制哲学辩护？",
+                "summary": "古典大哲（柏拉图、亚里士多德）普遍对雅典直接民主心存疑虑，唯有透过柏拉图笔下普罗泰戈拉的“大演说”，我们才能读到民主平等参政权与预防性刑罚论的雄辩根基。",
+                "location": "Plato Protagoras 320c–322d（神话）, 323c–324c（非报复、面向未来的刑罚观）, 327a–328c（母语与吹笛之喻）",
+                "closeReading": "精读《普罗泰戈拉篇》320c–328d，三处深刻洞见格外耀眼：1）**对“民主专家难题”的绝妙化解（322c–323a）**：苏格拉底试图借“治国应像造船看病一样归专家”来动摇雅典民主根基；普罗泰戈拉机敏回击——工匠技艺只需少数专家分工即可，而维系城邦存续的“敬畏与正义”必须由**全体公民共同分享**，否则城邦根本无法存在；正因人人都已具备政治德性的基本份额，雅典人听取全体公民的政治意见才完全合乎理性；2）**“母语学习”与“吹笛城邦”的精妙类比（327a–328a）**：为何找不到专教德性的单一教师？正如找不到专教希腊母语的单一老师一样，因为整个城邦、家庭与成文法就是最大的德性学校！至于贤人之子有时不如父辈，好比全体国民都从小习笛时，大师之子若天赋平平也未必胜过普通人之子，却依然远胜毫无教化的野人；3）**现代预防性刑罚观的惊人先声（324a–c）**：普罗泰戈拉明确反对盲目向过去复仇的“野兽式惩罚”，主张理性刑罚着眼于未来——旨在矫治犯错者并威慑他人，这本身就是“德性可借教化习得”的最有力社会铁证。",
+                "sources": [
+                  {
+                    "label": "SEP · Protagoras §6 Ethics and Politics: The Great Speech",
+                    "url": "https://plato.stanford.edu/entries/protagoras/"
+                  },
+                  {
+                    "label": "MIT Classics · Plato Protagoras",
+                    "url": "https://classics.mit.edu/Plato/protagoras.html"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -31498,51 +33294,279 @@ window.philosophyAtlasData = {
       "shortName": "毕达哥拉斯",
       "latin": "Pythagoras",
       "aliases": [
-        "萨摩斯的毕达哥拉斯"
+        "萨摩斯的毕达哥拉斯",
+        "Pythagoras of Samos"
       ],
       "born": -570,
       "died": -495,
       "dates": "约前570–约前495",
       "era": "ancient",
       "domain": "metaphysics",
-      "maturity": "catalog",
-      "summary": "集哲学学派、宗教共同体与数学传统于一身的早期思想核心。毕达哥拉斯及其追随者把数的比例和谐视为宇宙秩序与音乐律动的本质，并将哲学确立为净化灵魂的生活方式。",
+      "maturity": "deep",
+      "summary": "古希腊兼具宗教伦理共同体领袖与数理传统源头双重身份的传奇智者。他生于萨摩斯岛，迁居南意大利克罗顿后创立以灵魂净化与节制生活为核心的毕达哥拉斯社团。本人未留只字著作，现代史料批判严格区分“历史毕达哥拉斯”（核心为灵魂轮回与生活方式）与前 5 至前 4 世纪早期学派（菲洛劳斯、阿基塔斯）发展出的数理和谐与宇宙论，以及晚古新毕达哥拉斯派的神话附会；这一传统借音程整数比与“有限/无限”思想深刻塑造了柏拉图《斐多篇》《蒂迈欧篇》与西方数学化自然观。",
+      "scopeNote": "自沃尔特·布尔克特（Walter Burkert, 1962）与卡尔·霍夫曼（Carl Huffman）确立现代“毕达哥拉斯问题”批判方法以来，学界严守三层史料边界：① **历史毕达哥拉斯（前 6 世纪）**：本人未著书，最可靠的前柏拉图见证（色诺芬尼、赫拉克利特、恩培多克勒、希罗多德，收于 DK 14）证实其为灵魂轮回（metempsychosis）宣道者、礼仪戒律导师与精神共同体创立者，而非严格演绎数学家；② **早期毕达哥拉斯学派（前 5–前 4 世纪）**：菲洛劳斯（DK 44，首位著书者）系统提出“有限与无限”及数理和谐，阿基塔斯（DK 47）成为顶尖数学家与柏拉图挚友，亚里士多德《形而上学》A.5 所称“所谓毕达哥拉斯派”主要反映此期思想；③ **晚古新毕达哥拉斯派与伪书**（波菲利、扬布利柯《毕达哥拉斯传》等）：大量把柏拉图与亚里士多德哲学回溯附会到毕达哥拉斯本人名下。本条目严守此边界，绝不混同三层文献。",
       "source": "https://plato.stanford.edu/entries/pythagoras/",
+      "additionalSources": [
+        {
+          "label": "SEP · Pythagoreanism（Carl Huffman）",
+          "url": "https://plato.stanford.edu/entries/pythagoreanism/"
+        },
+        {
+          "label": "SEP · Philolaus（Carl Huffman）",
+          "url": "https://plato.stanford.edu/entries/philolaus/"
+        },
+        {
+          "label": "SEP · Archytas（Carl Huffman）",
+          "url": "https://plato.stanford.edu/entries/archytas/"
+        },
+        {
+          "label": "IEP · Pythagoras",
+          "url": "https://iep.utm.edu/pythagoras/"
+        }
+      ],
+      "corpus": {
+        "note": "毕达哥拉斯本人未留下任何传世著作。标准古代史料编目为 Diels-Kranz《前苏格拉底残篇》DK 14（毕达哥拉斯生平与早期见证）、DK 44（菲洛劳斯残篇与见证）、DK 47（阿基塔斯）及 DK 58（无名毕达哥拉斯派与听众派口诀 akousmata），另需参照亚里士多德《形而上学》A.5（985b23–986b8）与《论天》II.13。最新双语校勘本为 Laks & Most, Early Greek Philosophy, Vol. IV (2016)；现代权威史料考辨基石为 Walter Burkert, Lore and Science in Ancient Pythagoreanism (1972) 与 Carl Huffman 的菲洛劳斯、阿基塔斯专注。",
+        "references": [
+          {
+            "label": "SEP · Pythagoras 主条目（Carl Huffman）",
+            "url": "https://plato.stanford.edu/entries/pythagoras/"
+          },
+          {
+            "label": "SEP · Pythagoreanism（学派演变与文本边界）",
+            "url": "https://plato.stanford.edu/entries/pythagoreanism/"
+          },
+          {
+            "label": "SEP · Philolaus（首位著书的早期学派哲学家）",
+            "url": "https://plato.stanford.edu/entries/philolaus/"
+          },
+          {
+            "label": "SEP · Archytas（古典晚期数理高峰与柏拉图交游）",
+            "url": "https://plato.stanford.edu/entries/archytas/"
+          }
+        ]
+      },
       "keywords": [
-        "数",
-        "和谐",
-        "灵魂轮回"
+        "灵魂轮回",
+        "毕达哥拉斯生活方式",
+        "音程整数比",
+        "万物皆数",
+        "有限与无限",
+        "听众派与数学派"
+      ],
+      "featuredWorkTitles": [
+        "毕达哥拉斯早期见证与学派文献"
       ],
       "themes": [
         {
-          "id": "pythagoras:theme:number-harmony",
-          "title": "数理比例与宇宙和谐",
-          "guide": "从弦长整数比决定音程和谐出发，主张事物的可理解结构根植于限定与无定形的数理比例，开启西方数学化自然观的先河。",
+          "id": "pythagoras:theme:soul-way-of-life",
+          "title": "灵魂轮回与毕达哥拉斯生活方式",
+          "guide": "针对荷马传统中死后仅余虚弱阴影的灵魂观，历史毕达哥拉斯最确凿的核心教义是灵魂不朽与跨物种轮回（metempsychosis），并据此在南意大利克罗顿建立以缄默、友爱、饮食禁忌与日常自省为特征的“毕达哥拉斯生活方式”（柏拉图《理想国》600b 明言其以此传世）。",
           "workIds": [
             "pythagoras:work:tradition"
           ]
         },
         {
-          "id": "pythagoras:theme:soul-way-of-life",
-          "title": "灵魂轮回与哲学生活",
-          "guide": "相信灵魂不朽与转生轮回，通过节制、静观与数理研习净化灵魂，深刻影响了柏拉图《斐多篇》与《蒂迈欧篇》。",
+          "id": "pythagoras:theme:number-harmony",
+          "title": "音程整数比与“万物皆数”考辨",
+          "guide": "从单弦琴弦长的 1:2（八度）、2:3（五度）、3:4（四度）简单整数比决定悦耳和谐出发，早期毕达哥拉斯派将数理比例升华为洞悉宇宙本质的钥匙；亚里士多德《形而上学》A.5 详述该派认为“数之要素即万物之要素”，同时需严谨区分其与晚古数字神秘主义附会的界线。",
+          "workIds": [
+            "pythagoras:work:tradition"
+          ]
+        },
+        {
+          "id": "pythagoras:theme:limit-unlimited-cosmos",
+          "title": "有限与无限、十对立表与宇宙和谐",
+          "guide": "首位著书的早期学派成员菲洛劳斯（DK 44 B1–B6）论证宇宙万物皆由“限定者（perainonta）”与“无限定者（apeira）”借“和谐（harmonia）”拼合而成；亚里士多德另录学派部分成员的“十组对立表”（有限/无限居首）以及废除地球中心、以“中央火”与“对地”运转的天体和谐模型。",
+          "workIds": [
+            "pythagoras:work:tradition"
+          ]
+        },
+        {
+          "id": "pythagoras:theme:school-split-platonism",
+          "title": "听众派与数学派分流及柏拉图主义传承",
+          "guide": "毕达哥拉斯逝后，学派在坚守师门神秘口诀戒律的“听众派（akousmatikoi）”与专攻几何、音律、天文实证推演的“数学派（mathēmatikoi）”之间产生分流；经由菲洛劳斯及塔兰托政治家兼数学家阿基塔斯的中介，这一数理灵魂传统深刻铸造了柏拉图《斐多篇》《理想国》与《蒂迈欧篇》。",
           "workIds": [
             "pythagoras:work:tradition"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "pythagoras:theme:soul-way-of-life",
+          "to": "pythagoras:theme:number-harmony",
+          "label": "净化升华",
+          "note": "对灵魂净化与宇宙亲缘（万物生命相通）的宗教伦理追求，经由音律疗愈与“四数圣阵（tetraktys）”升华为对数理和谐秩序的哲学探求。"
+        },
+        {
+          "from": "pythagoras:theme:number-harmony",
+          "to": "pythagoras:theme:limit-unlimited-cosmos",
+          "label": "体系建构",
+          "note": "音程整数比所揭示的“比例造就和谐”，被菲洛劳斯与早期学派推进为以“有限/无限”二原则和数理秩序统摄整个宇宙与天体运行的形而上学。"
+        },
+        {
+          "from": "pythagoras:theme:soul-way-of-life",
+          "to": "pythagoras:theme:school-split-platonism",
+          "label": "学派分流",
+          "note": "历史毕达哥拉斯兼具宗教导师与智者双重遗产，最终催生了偏重口诀戒律的听众派与偏重数学科学推演的数学派之间的路线分化。"
+        },
+        {
+          "from": "pythagoras:theme:limit-unlimited-cosmos",
+          "to": "pythagoras:theme:school-split-platonism",
+          "label": "古典重塑",
+          "note": "早期学派的灵魂不朽、有限/无限原则及几何宇宙和谐经阿基塔斯等人传入雅典学园，深刻塑造了柏拉图《斐多篇》《斐莱布篇》与《蒂迈欧篇》。"
+        }
+      ],
       "works": [
         {
           "id": "pythagoras:work:tradition",
           "title": "毕达哥拉斯早期见证与学派文献",
-          "aliases": [],
-          "year": "前6–前5世纪（后世整理）",
-          "maturity": "guided",
-          "description": "记录早期毕达哥拉斯共同体的灵魂轮回教义、数理和谐论、宇宙秩序观与生活戒律。",
-          "attribution": "本人未著书，需区分早期证词与菲洛劳斯等后学归说",
-          "readingNote": null,
-          "sections": []
+          "aliases": [
+            "Early Pythagorean Testimonia and Fragments",
+            "毕达哥拉斯见证与学派残篇"
+          ],
+          "year": "前6–前4世纪（后世整理）",
+          "maturity": "deep",
+          "description": "严格按史料分层汇编的毕达哥拉斯核心见证与早期学派文献：涵盖前柏拉图时期关于历史毕达哥拉斯灵魂轮回与生活方式的一手证词（DK 14）、亚里士多德《形而上学》A.5 对“万物皆数”与十对立表的系统述评、菲洛劳斯“有限与无限”原话残篇（DK 44），以及听众派/数学派分流与柏拉图学园承继的文献脉络。",
+          "attribution": "历史毕达哥拉斯本人未著书；本条目严格区分早期见证（色诺芬尼、赫拉克利特、希罗多德、柏拉图、亚里士多德，DK 14）、早期学派著者（菲洛劳斯 DK 44、阿基塔斯 DK 47）与晚古新毕达哥拉斯派转述（波菲利、扬布利柯），不将后学或伪作归于本人",
+          "edition": "标准编号 DK 14（毕达哥拉斯）、DK 44（菲洛劳斯）、DK 47（阿基塔斯）、DK 58（早期学派）；权威评注本 Burkert (1972)、Huffman (1993, 2005) 与 Laks & Most, Early Greek Philosophy, Vol. IV (Loeb, 2016)",
+          "source": "https://plato.stanford.edu/entries/pythagoras/",
+          "catalog": "https://plato.stanford.edu/entries/pythagoreanism/",
+          "additionalSources": [
+            {
+              "label": "SEP · Philolaus",
+              "url": "https://plato.stanford.edu/entries/philolaus/"
+            },
+            {
+              "label": "SEP · Archytas",
+              "url": "https://plato.stanford.edu/entries/archytas/"
+            },
+            {
+              "label": "SEP · Aristotle's Metaphysics",
+              "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+            }
+          ],
+          "readingNote": {
+            "title": "文献导读：剥离千年传说之后，历史上的毕达哥拉斯究竟留下了什么？",
+            "summary": "勾股定理证明与完整数学哲学体系并非历史毕达哥拉斯本人的现成著作，但在剥除新毕达哥拉斯派附会后，他作为“哲学生活方式”开创者与早期数理宇宙观激发者的枢纽地位依然无可替代。",
+            "location": "DK 14（早期见证）；亚里士多德《形而上学》A.5 985b23–986b8；菲洛劳斯 DK 44 B1–B6；阿基塔斯 DK 47",
+            "closeReading": "理解“毕达哥拉斯文献”最大的学术功课，是识别古代“归名师祖（ipse dixit，“他亲自说”）”传统造成的史料叠压：1）**为何柏拉图与亚里士多德极为谨慎？** 柏拉图在全部对话中仅提过一次毕达哥拉斯之名（《理想国》600a–b），且只称赞他留下了一种令人敬仰的“生活方式”，只字未提其为数学家；亚里士多德更反复使用谨慎措辞**“所谓毕达哥拉斯派（hoi kaloumenoi Pythagoreioi）”**来指代前 5 世纪后半叶的数理宇宙论者（实指菲洛劳斯一辈），而几乎不把具体数学定理归于毕达哥拉斯本人；2）**晚古传说膨胀**：直到公元 3–4 世纪，新柏拉图主义者波菲利与扬布利柯才把柏拉图《蒂迈欧篇》的数学原理、欧几里得式演绎几何甚至整个哲学史都倒推归功于“神圣毕达哥拉斯”；3）**当代平衡定位**：即便勾股定理的严格公理证明与成熟数学物理学属于学派后人，毕达哥拉斯共同体将“灵魂命运—音律和谐—宇宙秩序（kosmos）”融为一体的原始冲动，依然是西方理性主义与数学哲学最重要的源头之一。",
+            "sources": [
+              {
+                "label": "SEP · Pythagoras §1–§2（The Pythagorean Question）",
+                "url": "https://plato.stanford.edu/entries/pythagoras/"
+              },
+              {
+                "label": "SEP · Pythagoreanism",
+                "url": "https://plato.stanford.edu/entries/pythagoreanism/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "pythagoras:work:tradition:sec:metempsychosis-bios",
+              "kind": "chapter",
+              "name": "DK 14 早期见证·灵魂轮回（Metempsychosis）与禁欲生活方式",
+              "title": "《毕达哥拉斯早期见证与学派文献》DK 14 早期见证·灵魂轮回（Metempsychosis）与禁欲生活方式",
+              "location": "DK 14 A8–A8a（波菲利引第凯阿尔科斯）；色诺芬尼 DK 21 B7；希罗多德《历史》II.123、IV.95；柏拉图《理想国》600a–b",
+              "text": "在全部前柏拉图一手见证中，关于历史毕达哥拉斯最确凿无疑的教义便是**灵魂轮回（metempsychosis）**。与他同时代的诗人哲学家**色诺芬尼**（DK 21 B7）留下了一则著名的讽刺诗见证：毕达哥拉斯途见有人痛打小狗，恻然劝阻道“住手，别打了！我听出它的哀嚎声，那是我一位友人的灵魂”。结合亚里士多德弟子第凯阿尔科斯的综述（DK 14 A8a）与希罗多德的记载，历史毕达哥拉斯的核心信念包含四端：灵魂不朽、灵魂会转入其他种类动物、宇宙事件按周期重演、以及**一切有生命者皆属亲缘（homogenea）**。基于此，他在南意大利克罗顿创立了兼具伦理净化与城邦影响力的社团，以**毕达哥拉斯生活方式（Pythagoreios tropos tou biou）**闻名于世——通过节制饮食、慎言缄默、记忆前世、每日省察以及高度互助的友爱共同体，使灵魂摆脱肉身污染与轮回之苦。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/pythagoras/",
+              "readingNote": {
+                "title": "精读要点：为何“哲学即生活方式”与“灵魂亲缘论”才是历史毕达哥拉斯最硬核的底色？",
+                "summary": "剔除后世神迹与数学附会后，前 5 世纪见证清晰勾勒出一位以灵魂不朽与生命伦理震动希腊世界的宗教—伦理改革者，他直接改变了希腊人对“灵魂（psychē）”的理解。",
+                "location": "色诺芬尼 DK 21 B7；赫拉克利特 DK 22 B40, B129；恩培多克勒 DK 31 B129；柏拉图《理想国》600a–b",
+                "closeReading": "研读早期见证时须留意三则互相印证（且态度截然不同）的同时代人证词：1）**敌对者的旁证最可信**：色诺芬尼嘲笑他认出小狗体内的友人灵魂，赫拉克利特则抨击他“博学多闻却行骗术（kakotechniē）”（DK 22 B129），恰好反证毕达哥拉斯生前确已凭借渊博见识、轮回教义与独特仪轨在希腊世界声名远播；2）**崇敬者的礼赞**：恩培多克勒（DK 31 B129）赞颂一位“掌握无尽心智财富、凝神便能洞察十世二十世万事”的非凡之人（古注多指毕达哥拉斯）；3）**豆类禁忌与纯洁仪式**：口诀（akousmata）中著名的“禁食蚕豆”“不可用铁拨火”等看似古怪的禁忌，连同对肉食的限制（早期见证在“完全素食”与“仅禁特定祭品部位”间有分歧），本质上都服务于灵魂纯洁化与生命亲缘伦理，这也为后来柏拉图《斐多篇》将哲学定义为“练习死亡、净化灵魂”埋下了深层种子。",
+                "sources": [
+                  {
+                    "label": "SEP · Pythagoras §3（Pythagoras in the Early Evidence）",
+                    "url": "https://plato.stanford.edu/entries/pythagoras/"
+                  },
+                  {
+                    "label": "SEP · Ancient Theories of Soul",
+                    "url": "https://plato.stanford.edu/entries/ancient-soul/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "pythagoras:work:tradition:sec:harmonics-all-is-number",
+              "kind": "chapter",
+              "name": "亚里士多德《形而上学》A.5 见证·音程数学比例与“万物皆数”考辨",
+              "title": "《毕达哥拉斯早期见证与学派文献》亚里士多德《形而上学》A.5 见证·音程数学比例与“万物皆数”考辨",
+              "location": "亚里士多德《形而上学》A.5 985b23–986a21（DK 58 B4–B5）；参《论天》II.9 290b12–29（天体音乐）",
+              "text": "关于毕达哥拉斯学派最核心的哲学命题，现存最系统的一手见证来自**亚里士多德《形而上学》第一卷第 5 章（985b23–986a21）**。亚里士多德记载，最早专心研习数学并推进之的**“所谓毕达哥拉斯派”**在数的领域里培育成长，进而深信**“数的本原就是一切存在者的本原”**。促使他们迈出这一决定性飞跃的经验契机，首先是声学音律的发现：八度音程对应弦长比 **2:1**、纯五度对应 **3:2**、纯四度对应 **4:3**，而这四个构成基本谐和音程的整数（1、2、3、4）相加恰好等于被学派奉为神圣誓言的“十数圣阵”（tetraktys，1+2+3+4=10）。既然连看似无形流动的音乐和谐都能被简明整数比例完全规定，他们便断言整个苍穹皆是**“和谐与数”**（986a2），乃至构想高速运转的诸天体亦依距离比例奏出凡人习以为常而听不见的**“天体音乐”**（《论天》II.9）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/pythagoreanism/",
+              "readingNote": {
+                "title": "精读要点：学派究竟说的是“万物就是数”还是“万物摹仿数”？亚里士多德为何抓着这点狠批？",
+                "summary": "“万物皆数”是亚里士多德高度浓缩的概括，细查《形而上学》A.5–A.6 可发现他在“事物由数构成”与“事物摹仿数”之间交替表述，并借此批判学派混淆抽象数理与物理质料。",
+                "location": "亚里士多德《形而上学》A.5 985b23–986a21、A.6 987b10–14、N.3 1090a20–35（DK 58 B4–B5）",
+                "closeReading": "精读《形而上学》A.5 须留意三处史料辨伪与哲学关键：1）**铁匠铺音锤传说的证伪**：晚古扬布利柯流传毕达哥拉斯路过铁匠铺听不同重量铁锤敲出和谐音程的故事，现代声学实测早已证明锤重与音高并不呈简单线性整数比，真正可验证的是早期学派（如希帕索斯与菲洛劳斯）用铜盘厚度或单弦琴弦长测出的 1:2、2:3、3:4 比例；2）**“构成”还是“摹仿”的语义摇摆**：亚里士多德有时称该派主张万物“就是数”（质料与形式合一，如正义等于平方数 4、婚姻等于 5），有时在 A.6（987b11）又称万物“摹仿（mimēsis）数”以对比柏拉图的“分有（methexis）”，可见早期毕达哥拉斯派尚未像柏拉图那样将数学实体抽离为独立超验世界，而是视数为嵌在感官万物内部的比例结构；3）**无理数的震撼**：传说希帕索斯发现正方形边长与对角线（√2）不可公度，击碎了“一切量皆可表为整数比”的早期素朴信念，反而迫使希腊数学从算术转向以几何比例为主导（欧多克索斯与欧几里得《几何原本》卷五）。",
+                "sources": [
+                  {
+                    "label": "SEP · Pythagoreanism §2–§3",
+                    "url": "https://plato.stanford.edu/entries/pythagoreanism/"
+                  },
+                  {
+                    "label": "SEP · Aristotle's Metaphysics",
+                    "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "pythagoras:work:tradition:sec:limit-opposites-philolaus",
+              "kind": "chapter",
+              "name": "菲洛劳斯 B1–B6 与《形而上学》A.5·有限与无限、十对立表及中央火宇宙",
+              "title": "《毕达哥拉斯早期见证与学派文献》菲洛劳斯 B1–B6 与《形而上学》A.5·有限与无限、十对立表及中央火宇宙",
+              "location": "菲洛劳斯 DK 44 B1–B6（斯托拜乌斯）；亚里士多德《形而上学》A.5 986a22–b8（十对立表）与《论天》II.13 293a18–b1（中央火）",
+              "text": "现存最早以文字成书的毕达哥拉斯学派文献，是与苏格拉底同时代的**菲洛劳斯（Philolaus of Croton, DK 44）**《论自然》残篇。他在开篇 **B1–B2** 确立了学派真正的形而上学基石：**“宇宙中的自然是由无限定者（apeira）与限定者（perainonta）和谐拼合而成的，整个宇宙及其中的一切皆如此。”**在 **B4** 与 **B6** 中他进一步说明，唯有万物拥有**数**方能被认识，而彼此异质的限定者（如边界、形态、比例）与无限定者（如连续质料、虚空、未定音高）绝非自然相容，必须经由**和谐（harmonia）**锁合才能形成有序宇宙。亚里士多德《形而上学》A.5（986a22–26）另记述了学派另一支（可能与阿尔克迈翁呼应）提出的**十组对立表**：**有限/无限、奇/偶、一/多、右/左、男/女、静/动、直/曲、明/暗、善/恶、正方/长方**；同时在宇宙结构上，菲洛劳斯破天荒地将地球移出宇宙中心，设想地球、太阳、月亮、五大行星与恒星天连同隐形的“对地（antichthōn）”（凑满圣数 10）一同环绕中心**“赫斯提亚圣火（中央火）”**运转（《论天》II.13）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/philolaus/",
+              "readingNote": {
+                "title": "精读要点：从“有限/无限”到“中央火”——菲洛劳斯如何把早期数理直觉锻造成严密宇宙论？",
+                "summary": "霍夫曼与布尔克特的考证证明，亚里士多德笔下最具哲学深度的“毕达哥拉斯派”形而上学正脱胎于菲洛劳斯 B1–B6，而非原始神话时代的毕达哥拉斯本人。",
+                "location": "菲洛劳斯 DK 44 B1、B2、B4、B6、B7；亚里士多德《形而上学》A.5 986a22–b8、《论天》II.13 293a18–b1",
+                "closeReading": "精读此节需把握三项极其重要的思想史枢纽：1）**“数”在菲洛劳斯体系中的认识论角色（B4）**：“一切被认识之物皆拥有数，因为没有数就不可能思想或认识任何东西。”菲洛劳斯并没有荒唐地宣称桌子由抽象数字搭成，而是指明宇宙由“限定者”给“无限定者”施以数理边界（恰如乐师按整数比例在连续的音高流中切出清晰音阶），从而使自然变得可理解；2）**十对立表的价值不对称**：十组对立并非平权并列，左列（有限、奇、一、静、明、善、正方）代表秩序与完满，右列（无限、偶、多、动、暗、恶、长方）代表涣散与未定，这种“形式/限定优于质料/无定”的本体论偏好深刻影响了柏拉图《斐莱布篇》与亚里士多德形质论；3）**非地心说的大胆突破**：尽管“中央火”与“对地”仍带有凑足圣数 10 的先验色彩（遭亚里士多德批评“削事实以就理论”），但其敢于打破“大地静止居中”的经验直觉，两千年后竟被哥白尼在《天体运行论》序言中引为地球运动的古典先驱！",
+                "sources": [
+                  {
+                    "label": "SEP · Philolaus §2–§4",
+                    "url": "https://plato.stanford.edu/entries/philolaus/"
+                  },
+                  {
+                    "label": "SEP · Pythagoreanism §3.2",
+                    "url": "https://plato.stanford.edu/entries/pythagoreanism/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "pythagoras:work:tradition:sec:akousmatikoi-plato-legacy",
+              "kind": "chapter",
+              "name": "听众派与数学派分流·阿基塔斯及对柏拉图《斐多》《蒂迈欧》的深远塑造",
+              "title": "《毕达哥拉斯早期见证与学派文献》听众派与数学派分流·阿基塔斯及对柏拉图《斐多》《蒂迈欧》的深远塑造",
+              "location": "DK 58 C（口诀与两派分流，经扬布利柯《毕达哥拉斯生活方式》81–88 传述）；阿基塔斯 DK 47 B1–B4；柏拉图《斐多篇》61d–67b、《蒂迈欧篇》31c–36d、53c–56c",
+              "text": "毕达哥拉斯去世后，早期共同体内部逐渐显露出两条既有亲缘又互相角力的路线（经亚里士多德佚作《论毕达哥拉斯派》与扬布利柯传述）：一派是**“听众派”（akousmatikoi）**，恪守口耳相传的简短格言与宗教禁戒（akousmata/symbola），以“何为最智慧？数；何为最美？和谐”及日常仪轨维系师门生活纯洁性；另一派是**“数学派”（mathēmatikoi）**，则把先师的和谐直觉推向严密推理科学，在公元前 4 世纪于塔兰托政治家兼杰出数学家**阿基塔斯（Archytas, DK 47）**手中登峰造极——他不仅率先用三维立体曲面交线解出著名的“倍立方问题”，更将**算术、几何、天文与音律**确立为“姊妹学科”（DK 47 B1，即后世中世纪“四艺”源头）。正是经由菲洛劳斯的弟子（《斐多篇》中的辛弥阿斯与刻贝斯）以及亲密挚友阿基塔斯（《第七封信》338c–350a），毕达哥拉斯传统全面涌入雅典学园，塑造了柏拉图笔下的灵魂轮回净化、哲学王的数学阶梯教育（《理想国》卷七），以及《蒂迈欧篇》中巨匠依音律比例调配世界灵魂、以几何直角三角形构筑四元素正多面体的宏伟宇宙蓝图。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/archytas/",
+              "readingNote": {
+                "title": "精读要点：从阿基塔斯的“四姊妹学科”到柏拉图的批判吸收——柏拉图是毕达哥拉斯派吗？",
+                "summary": "柏拉图虽在灵魂不朽、数学教育与几何宇宙论上深得毕达哥拉斯传统滋养，却始终保持批判距离：他在《斐多篇》驳斥了“灵魂即身体和谐”论，并在《理想国》卷七批评学派音律学过于沉溺感官弦音而未升向纯理智辩证法。",
+                "location": "阿基塔斯 DK 47 B1–B3；柏拉图《斐多篇》85e–95a、《理想国》530d–531c、《蒂迈欧篇》35a–36d, 53c–56c",
+                "closeReading": "评估毕达哥拉斯传统对柏拉图及后世西方哲学的塑造，须看清“承继”与“改造”的双重张力：1）**听众派与数学派之争的史料提醒**：布尔克特与霍夫曼提醒，两派互指对方为“冒牌门徒”的记载虽带有后世学派史的整饰，却真实反映了毕达哥拉斯遗产内部“宗教伦理践行”与“纯粹数理探索”的根本张力；2）**柏拉图与阿基塔斯的思想交锋**：柏拉图在《理想国》卷七（530d）直接援引阿基塔斯 B1“天文与音律乃姊妹学科”之说，但紧接着又温和批评毕达哥拉斯派只顾在可听见的琴弦上测量整数比，却不追问“哪些数本身是和谐的，以及为何如此”——柏拉图由此把数学安放在感官世界与“善之理念”之间的桥梁位置；3）**《蒂迈欧篇》的千年转渡**：借着柏拉图《蒂迈欧篇》把几何多面体与音乐比例写入宇宙创生神话，毕达哥拉斯派“自然之书由数学语言写成”的核心信念跨越中世纪，直接点燃了开普勒《宇宙的和谐》与伽利略近代科学革命的火炬。",
+                "sources": [
+                  {
+                    "label": "SEP · Archytas §2–§4",
+                    "url": "https://plato.stanford.edu/entries/archytas/"
+                  },
+                  {
+                    "label": "SEP · Plato's Timaeus",
+                    "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -35371,20 +37395,68 @@ window.philosophyAtlasData = {
       "dates": "约前4–65",
       "era": "ancient",
       "domain": "ethics",
-      "maturity": "catalog",
-      "summary": "罗马帝国初期最具文学感染力的斯多葛哲学家与政治家。塞涅卡通过大量通信与论说，直面权势无常、时间流逝、愤怒与死亡焦虑，将斯多葛哲学转化为日常心灵修炼的实用智慧，深刻影响蒙田与近代人文主义。",
+      "maturity": "deep",
+      "summary": "罗马帝国初期最具文学力量与心理洞察的斯多葛哲学家、政治家与悲剧作家。他身处卡利古拉、克劳狄乌斯与尼禄三朝的宫廷险境，将早期希腊斯多葛严密的理性体系化为贴近血肉处境的精神治疗术：在《论愤怒》中剖析“前激情”与理智同意的心理机制，在《论生命之短暂》与《道德书简》里重塑时间意识、人类平等观与日常习死之道，并在《论幸福生活》直面“身居巨富而谈德性自足”的尖锐张力，深刻塑造了蒙田、笛卡尔、伊丽莎白公主与当代自我伦理反思。",
+      "scopeNote": "塞涅卡生于西班牙科尔杜巴（今科尔多瓦）骑士世家，人称“小塞涅卡”以区别于其父修辞学家老塞涅卡。前 41 年因宫廷政争流放科西嘉八年，前 49 年被阿格里皮娜召回任少年尼禄之师；54–62 年尼禄亲政前期实际掌理政务并作《论宽仁》《论幸福生活》；62 年失宠隐退后，在生命最后三年（62–65）集中写就代表作《自然问题》与 124 封《致卢基里乌斯道德书简》，65 年因卷入皮索刺杀案遭尼禄赐死而从容割脉自尽。其现存哲学著述包括 12 卷《对话录》（实为道德论文，含《论愤怒》《论生命之短暂》《论幸福生活》《论心灵宁静》《论天意》等）、《论宽仁》《论施惠》《自然问题》及《道德书简》，另有 8 部真作拉丁悲剧传世；须注意其作品带有鲜明罗马修辞书信与实践治疗色彩，且常在“隐退沉思”与“宫廷参政”的紧张中反复权衡。",
       "source": "https://plato.stanford.edu/entries/seneca/",
+      "additionalSources": [
+        {
+          "label": "SEP · Stoicism",
+          "url": "https://plato.stanford.edu/entries/stoicism/"
+        },
+        {
+          "label": "IEP · Seneca",
+          "url": "https://iep.utm.edu/seneca/"
+        },
+        {
+          "label": "SEP · Elisabeth, Princess of Bohemia",
+          "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+        },
+        {
+          "label": "SEP · Michel de Montaigne",
+          "url": "https://plato.stanford.edu/entries/montaigne/"
+        }
+      ],
+      "corpus": {
+        "note": "拉丁文标准校本通行牛津古典丛书（OCT：L. D. Reynolds 校《对话录》1977 年版与《道德书简》两卷本 1965 年版；H. M. Hine 校《自然问题》Teubner 版）；双语本通行洛布古典丛书（Loeb）塞涅卡全集（R. M. Gummere 译《道德书简》三卷、J. W. Basore 译《道德论文》三卷）。现代权威学术英译以芝加哥大学出版社《小塞涅卡全集》（Complete Works of Lucius Annaeus Seneca，E. Asmis / S. Bartsch / M. C. Nussbaum 主编，含 M. Graver & A. A. Long 译《道德书简》、R. A. Kaster 译《论愤怒》等）为标杆；中文通行赵又春、吴欲波、徐奕春等译本。",
+        "references": [
+          {
+            "label": "SEP · Seneca 主条目",
+            "url": "https://plato.stanford.edu/entries/seneca/"
+          },
+          {
+            "label": "The Latin Library · 塞涅卡拉丁文全集索引",
+            "url": "https://www.thelatinlibrary.com/sen.html"
+          },
+          {
+            "label": "University of Chicago Press · 小塞涅卡全集学术英译丛书",
+            "url": "https://press.uchicago.edu/ucp/books/series/CWLAS.html"
+          },
+          {
+            "label": "Project Gutenberg · 塞涅卡《小对话录与论宽仁》（Stewart 英译本）",
+            "url": "https://www.gutenberg.org/ebooks/64576"
+          }
+        ]
+      },
       "keywords": [
         "道德书简",
-        "时间与生命",
-        "愤怒控制",
-        "斯多葛实践"
+        "时间与生命自主",
+        "愤怒与前激情",
+        "德性自足与御财",
+        "奴隶人性平等",
+        "日常习死"
+      ],
+      "featuredWorkTitles": [
+        "致卢基里乌斯道德书简",
+        "论愤怒",
+        "论生命之短暂",
+        "论幸福生活"
       ],
       "themes": [
         {
           "id": "seneca:theme:time-finitude",
           "title": "时间短促与生命自主",
-          "guide": "人生并非天生短暂，而是被盲目追逐虚荣与拖延挥霍殆尽；唯有当下清醒地为哲学与德性而活，人才能真正占有自己的时间。",
+          "guide": "直面古今人共同的“人生苦短”哀叹，塞涅卡尖锐指出：自然赋予我们的生命并不短促，而是我们将其大量挥霍在追逐权势、取悦他人与无休止的拖延之中。时间是唯一不可追回的个人财产，唯有摆脱“忙碌者（occupati）”的异化节奏，在当下清醒地夺回自己（vindica te tibi），在闲暇中与古今智者对话，人才能把短暂一生延展为丰盈自主的存在。",
           "workIds": [
             "seneca:work:brevity-of-life",
             "seneca:work:moral-letters"
@@ -35393,42 +37465,485 @@ window.philosophyAtlasData = {
         {
           "id": "seneca:theme:anger-equanimity",
           "title": "愤怒剖析与心灵稳固",
-          "guide": "把愤怒界定为短暂的疯狂，剖析激情如何在理智默认下失控，提倡每日晚间自省以守护内心清明与宽容。",
+          "guide": "针对亚里士多德与逍遥学派主张“适度愤怒可为勇气助力”的流行观念，塞涅卡把愤怒界定为“短暂的疯狂”与彻底反理性的毁灭冲动。他精细区分不由自主的生理惊颤“前激情（propatheia）”与理智自愿交出控制权的“同意（assensus）”，说明激情虽非本能宿命，却一旦放纵便无法踩停，因此须以预防性理性审辨、宫廷忍耐与每日睡前自省守护心灵清明。",
           "workIds": [
             "seneca:work:on-anger",
+            "seneca:work:on-clemency",
             "seneca:work:moral-letters"
+          ]
+        },
+        {
+          "id": "seneca:theme:virtue-happiness-wealth",
+          "title": "德性自足、幸福生活与外物处境",
+          "guide": "围绕“何谓幸福生活（vita beata）”与罗马精英的现实困境，塞涅卡一方面严辨斯多葛与伊壁鸠鲁的根本分界——唯独合乎理性的德性本身是善，快乐至多是德性行动附带的副产物；另一方面正面回应政敌对他“身拥万贯家财却宣讲安贫”的伪善攻讦，申明财富属于“优先无所谓物”：贤人并非必须赤贫，而是能够驾驭财富而不被财富奴役，随时准备失之泰然。",
+          "workIds": [
+            "seneca:work:happy-life",
+            "seneca:work:moral-letters",
+            "seneca:work:natural-questions"
+          ]
+        },
+        {
+          "id": "seneca:theme:care-of-self-death",
+          "title": "自我操练、人类平等与直面死亡",
+          "guide": "在晚年退出尼禄宫廷后的哲思通信中，塞涅卡将斯多葛教义彻底化为一套日常精神修炼：以书信对话作彼此的道德镜鉴，以第 47 封信震撼罗马蓄奴社会、宣告奴隶与主人同源同命且真正的奴役存于放纵欲望的灵魂内部，并以“日日习死（meditatio mortis）”消解对死亡的畏惧——衡量人生价值的是德性质量而非年岁长短，而在极端屈辱之下，理性仍保有从容离场的终极自由。",
+          "workIds": [
+            "seneca:work:moral-letters",
+            "seneca:work:brevity-of-life",
+            "seneca:work:natural-questions"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "seneca:theme:anger-equanimity",
+          "to": "seneca:theme:time-finitude",
+          "label": "治心护时",
+          "note": "愤怒、焦虑与野心正是吞噬生命时间的最大黑洞；唯有先截断失控激情对理智的劫持，人才能摆脱庸碌事务缠身，真正支配属于自己的当下。"
+        },
+        {
+          "from": "seneca:theme:time-finitude",
+          "to": "seneca:theme:care-of-self-death",
+          "label": "向死澄明",
+          "note": "对生命短暂与不可逆流逝的警醒，在晚年《道德书简》中进一步深化为“每一天皆是一生缩影”的日常习死操练，把时间意识升华为直面死亡的坦然自由。"
+        },
+        {
+          "from": "seneca:theme:virtue-happiness-wealth",
+          "to": "seneca:theme:care-of-self-death",
+          "label": "处境检验",
+          "note": "《论幸福生活》在权位鼎盛时论证德性不依赖外在富贵，《道德书简》则在政治失势与死期逼近的晚年，以亲身退隐与平等友爱验证“内在自由超越命运浮沉”的承诺。"
+        },
+        {
+          "from": "seneca:theme:anger-equanimity",
+          "to": "seneca:theme:virtue-happiness-wealth",
+          "label": "伦理根基",
+          "note": "对愤怒的彻底根除建立在斯多葛价值论之上：正因为外在荣辱、得失与伤害皆属“无所谓物”，理智才不必把冒犯判作真正之恶，从而在根源上断绝暴怒与复仇冲动。"
+        }
+      ],
       "works": [
         {
           "id": "seneca:work:on-anger",
           "title": "论愤怒",
-          "aliases": [],
+          "aliases": [
+            "De ira",
+            "On Anger"
+          ],
           "year": "约41–52",
-          "maturity": "guided",
-          "description": "三卷道德论文，驳斥亚里士多德“适度愤怒有益”之说，系统分析愤怒的心理机制与克制之道。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "古典世界对愤怒心理学最系统、最具穿透力的三卷本专著。塞涅卡目睹卡利古拉暴政下权贵动辄暴怒杀戮的惨剧，正面驳斥亚里士多德“适度愤怒有益”的传统，精细剖解前激情与理智同意的转化链条，并给出从家庭教养到晚间自省的完整情绪治理方案。",
+          "attribution": "收录于塞涅卡《对话录》（Dialogi）卷三至五，致其长兄诺瓦图斯（后改名伽利奥）；成书跨度约在 41 年流放前后至 52 年间",
+          "edition": "三卷本（De ira I–III）；拉丁原文据 L. D. Reynolds (OCT 1977)；现代权威英译 Robert A. Kaster (Chicago UP 2010) / John M. Cooper & J. F. Procopé (Cambridge UP 1995)",
+          "source": "https://www.thelatinlibrary.com/sen/sen.ira1.shtml",
+          "catalog": "https://plato.stanford.edu/entries/seneca/",
+          "readingNote": {
+            "title": "全书导读：为什么塞涅卡坚持愤怒只能“连根拔除”，绝不能“适度利用”？",
+            "summary": "全书围绕一场古典道德心理学核心交锋展开：面对亚里士多德派把愤怒当作正义义愤与勇气燃料的辩护，塞涅卡揭示愤怒的本质是理智自愿纵身跃下悬崖的不可逆失控。",
+            "location": "De ira I–III（卷一定义与反亚里士多德，卷二心理三阶段，卷三临床预防与晚间自省）",
+            "closeReading": "阅读《论愤怒》可清晰把握三卷的层递结构与罗马帝国政治底色：1）**卷一（价值与边界）**：塞涅卡直指暴君卡利古拉式的残忍并非遥远异类，而是人把“我受了不公伤害且必须报复”当成理所当然后的必然滑坡，因此驳斥逍遥派的“适度激情（metriopatheia）”学说；2）**卷二（心理学巅峰）**：回应“既然愤怒常突发于瞬间，岂非无法由理性控制”的反诘，塞涅卡作出影响深远的**三阶段区分**——第一冲击只是不由自主的“前激情（propatheia）”，尚未构成愤怒；唯当理智作出第二阶段的同意判断，愤怒才正式生成并坠入第三阶段的彻底狂乱；3）**卷三（日常疗法）**：从识别易怒诱因、延迟反应、调整宫廷人际期望，一路写到流传千古的**塞克斯提乌斯睡前自省法**，将高冷的早期斯多葛认知理论落成普通人可反复操演的静心技艺。",
+            "sources": [
+              {
+                "label": "SEP · Seneca §4 Emotions",
+                "url": "https://plato.stanford.edu/entries/seneca/"
+              },
+              {
+                "label": "The Latin Library · De Ira Liber I",
+                "url": "https://www.thelatinlibrary.com/sen/sen.ira1.shtml"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "seneca:work:on-anger:sec:book1-against-aristotle",
+              "kind": "volume",
+              "name": "卷一·愤怒即短暂疯狂与驳亚里士多德适度愤怒论",
+              "title": "《论愤怒》卷一·愤怒即短暂疯狂与驳亚里士多德适度愤怒论",
+              "location": "De ira 1.1–21（核心见 1.1.2 短暂疯狂定义、1.7–8 跳崖譬喻、1.9 & 1.17 驳亚里士多德）",
+              "text": "卷一开篇即以冷峻的临床白描勾勒盛怒者的面容——双眼充血、嘴唇颤抖、呼吸急促、语无伦次，据此将愤怒界定为**“短暂的疯狂（brevis insania）”**（1.1.2）与不计自身毁灭的复仇欲求。塞涅卡随即将火力集中于亚里士多德与逍遥学派的核心辩护：后者认为适度的愤怒是“德性的磨刀石”，若目睹至亲遭屠戮或城邦遇袭而不愤怒，人便会显得怯懦麻木。塞涅卡针锋相对地反驳：第一，正义与勇敢本就足以凭冷静理性履行保护与惩戒职责，借助愤怒无异于雇佣随时反噬主人的狂暴雇佣兵（1.9–12）；第二，**愤怒不存在可控的“中道”**——理性一旦交出缰绳，就如同纵身跳下悬崖的人无法在半空决定落到一半便停住（1.7.4）。因此对待愤怒的唯一良策不是修剪节制，而是在入口处将其彻底拒之门外。",
+              "editorialPassage": true,
+              "reference": "https://www.thelatinlibrary.com/sen/sen.ira1.shtml",
+              "readingNote": {
+                "title": "精读要点：“跳崖譬喻”如何区分斯多葛的“无激情（apatheia）”与亚里士多德的“适度激情（metriopatheia）”？",
+                "summary": "两派的分歧不在“该不该反抗不公”，而在于“捍卫正义究竟需不需要靠发怒来点火”以及人类理智能否在情绪燃起后保持刹车权。",
+                "location": "De ira 1.7.2–4, 1.9.1–4, 1.12.1–5, 1.17.1–7",
+                "closeReading": "细读卷一与亚里士多德《尼各马可伦理学》的暗中交锋，须辨清两层易混之处：1）**斯多葛并非倡导冷血麻木**：面对“父亲被杀、母亲遭辱，好人难道不该愤怒？”（1.12.1）的尖锐质问，塞涅卡斩钉截铁地回答——好人当然会挺身护亲并依法惩凶，但驱动他的是**义务、孝爱与正义（pietas）**，而非失控的怒火；愤怒非但不能让人更勇敢，反而会在紧要关头蒙蔽判断、令战士或法官失去准星；2）**激情不是理性的外部动物，而是理性自身的病变**：早期斯多葛（如克律西波）坚持心灵是一元的，愤怒不是非理性兽性压倒理性，而是理性自己把“报复冒犯”错判为最高之善；正因如此，塞涅卡才用“坠崖”（1.7.4）形容愤怒的动力学——你在悬崖边尚有绝对自由止步，一旦跨出一步同意了愤怒的判断，重力就会接管一切，所谓“适度发怒”在心理机制上恰是自相矛盾。",
+                "sources": [
+                  {
+                    "label": "SEP · Seneca §4",
+                    "url": "https://plato.stanford.edu/entries/seneca/"
+                  },
+                  {
+                    "label": "The Latin Library · De Ira Liber I",
+                    "url": "https://www.thelatinlibrary.com/sen/sen.ira1.shtml"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "seneca:work:on-anger:sec:book2-propatheia-assent",
+              "kind": "volume",
+              "name": "卷二·前激情（propatheia）、理智同意与三阶段心理学",
+              "title": "《论愤怒》卷二·前激情（propatheia）、理智同意与三阶段心理学",
+              "location": "De ira 2.1–4（核心为三阶段情绪发生学与 propatheia 辨析）、2.18–21（儿童防怒教育）",
+              "text": "卷二直面斯多葛认知情感论最棘手的质疑：既然人常在突遭冒犯、听见惨剧或目睹戏剧悲情时瞬间心跳加速、面红耳赤，愤怒岂非先于思考的本能冲动？塞涅卡在 2.1–4 祭出古典心理学史上极具里程碑意义的**三阶段分析**：**第一动向**是受外界表象撞击引发的生理预反应（即**前激情**，*propatheia* / *primus motus*），如骤遇惊雷时的战栗、听闻悲剧时的落泪或乍觉受辱时的血涌，它们不受意志支配，连斯多葛贤人也会经历，但**尚不是愤怒**；**第二动向**则是理智主动介入，向“我确实遭受了不当伤害，且我理当施以报复”这一复合判断给出**同意（assensus）**——唯有经过这一步，愤怒才真正诞生；**第三动向**则是激情彻底脱缰、连理智本身也无法收回的狂暴失控。由此，塞涅卡既承认身体的自然脆弱，又牢牢保住了人对激情诞生的道德责任。",
+              "editorialPassage": true,
+              "reference": "https://www.thelatinlibrary.com/sen/sen.ira2.shtml",
+              "readingNote": {
+                "title": "精读要点：什么是“前激情（propatheia）”？它为何拯救了斯多葛情感理论的现实可信度？",
+                "summary": "区分“不由自主的初起惊动”与“理智背书后的正式激情”，既化解了“斯多葛贤人是木石”的嘲讽，也精准指明了情绪自控的真正窗口期。",
+                "location": "De ira 2.2.1–6, 2.3.1–5, 2.4.1–2",
+                "closeReading": "卷二第 1 至 4 章堪称当代情绪哲学与认知行为疗法（CBT）反复回溯的古典经典：1）**双重判断构成愤怒**：塞涅卡精细拆解出第二阶段理智同意包含两个命题——不仅相信“我受到了不公正伤害（opinio iniuriae）”，还进一步认同“报复是恰当且必须的（oportet vindicari）”（2.1.4）；若只意识到对方行为有错，却不认为报复是善，则只会引发冷静纠偏而不会燃起怒火；2）**前激情的身体合法性（2.2）**：读到苏格拉底受难时眼眶湿润、初登讲台时紧张发抖、骤见兵刃时本能退缩，都不违背贤人德性，因为它们只是“心灵在表象撞击下的阴影与前奏”，尚未获得理性批准；3）**防微杜渐的实践意义**：情绪干预的黄金时刻恰恰卡在第一动向与第二动向的缝隙间——此时尚未坠崖，只要习惯性地悬搁同意、查验表象，即可在愤怒成形前将其悄然消解。",
+                "sources": [
+                  {
+                    "label": "SEP · Seneca §4",
+                    "url": "https://plato.stanford.edu/entries/seneca/"
+                  },
+                  {
+                    "label": "The Latin Library · De Ira Liber II",
+                    "url": "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "seneca:work:on-anger:sec:book3-evening-examen",
+              "kind": "volume",
+              "name": "卷三·日常预防、宫廷险境克制与睡前自我审察",
+              "title": "《论愤怒》卷三·日常预防、宫廷险境克制与睡前自我审察",
+              "location": "De ira 3.1–43（核心见 3.12 延迟疗法、3.14–15 宫廷暴君案例、3.36 塞克斯提乌斯睡前自省）",
+              "text": "卷三从心理分析转向切实可行的情绪治疗学。塞涅卡首先强调预防胜于补救：认清自身气质弱点、避免在饥饿疲惫时陷入争执、远离琐碎傲慢的社交攀比、绝不轻信背后谗言，并提出对治怒火最朴素却最有效的药方——**“延迟（mora）”**（3.12.4），强迫自己暂缓回击与惩罚，直到最初的灼热退去。面对帝国臣民在暴君面前随时可能丧命的残酷现实，他以波斯臣子普瑞克萨斯佩斯等骇人案例告诫宫廷人物如何以沉着隐忍保全尊严（3.14–15）。全卷最动人的段落落在 3.36：塞涅卡记述自己效法罗马哲人塞克斯提乌斯，每晚熄灯就寝、妻子静默之后，在内心法庭逐一复盘白日言行——**“今天我治好了哪一项恶习？抵御了哪一种过错？在哪一点上变得更好？”**——以温和而不姑息的每日自审代替对他人严苛的怒斥。",
+              "editorialPassage": true,
+              "reference": "https://www.thelatinlibrary.com/sen/sen.ira3.shtml",
+              "readingNote": {
+                "title": "精读要点：从“睡前内心法庭”到现代人的自我照顾——塞涅卡为什么把愤怒治成了自我认知功课？",
+                "summary": "3.36 的晚间自省不是自我折磨的负罪忏悔，而是以冷静行政官式的清晰复盘，将对外界的暴躁指责转化为对自身边界的温和校准。",
+                "location": "De ira 3.12.4–7, 3.26–28（人皆有过的宽容）, 3.36.1–4（每日晚间自省）",
+                "closeReading": "精读卷三可发现塞涅卡极具人间温度的伦理转向：1）**对人类脆弱的共同体谅（3.26–28）**：易怒往往源于过度自恋与盲目期待他人完美；塞涅卡提醒，与其因奴仆失手或同僚傲慢而咆哮，不如反躬自问“我们自己岂非也常犯错？”，把愤怒降格为面对世事常态的冷静耐性；2）**3.36 晚间自省的非惩罚性质**：晚期福柯在《主体解释学》与《自我技术》中专程细读 3.36，敏锐指出塞涅卡在熄灯后的自我盘点并不是基督教式的“揭发隐藏罪恶、惩罚堕落自我”，而是像一位宽厚而精明的账房或建筑师，核对今天哪些地方言辞过激、何以招致无谓摩擦，并对自己说“这次我原谅你，下次注意莫再重演”——通过这种日复一日的温和回看，人得以在喧嚣权欲中建立稳定的内在秩序，终结以暴制暴的恶循环。",
+                "sources": [
+                  {
+                    "label": "The Latin Library · De Ira Liber III",
+                    "url": "https://www.thelatinlibrary.com/sen/sen.ira3.shtml"
+                  },
+                  {
+                    "label": "SEP · Michel Foucault",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "seneca:work:brevity-of-life",
           "title": "论生命之短暂",
-          "aliases": [],
+          "aliases": [
+            "De brevitate vitae",
+            "On the Shortness of Life"
+          ],
           "year": "约49",
-          "maturity": "guided",
-          "description": "以犀利笔触批判忙碌虚耗的人生，呼吁走出事务缠身，在哲学沉思中与古今智者对话。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "古典哲学探讨时间、忙碌异化与真正闲暇（otium）的不朽名篇。塞涅卡致信掌管罗马粮食供应的岳父保利努斯，以犀利讽刺剖析权贵与庸众如何将大把年华白白拱手让人，并阐发唯有在哲学沉思中统摄过去、现在与未来，才能跳脱“存活多年却从未真正生活”的困局。",
+          "attribution": "收录于塞涅卡《对话录》（Dialogi）卷十，致罗马粮政长官保利努斯（Paulinus）；作于约 49 年（结束流放返抵罗马前后）",
+          "edition": "共 20 章；拉丁原文据 L. D. Reynolds (OCT 1977)；英译 Gareth D. Williams (Cambridge UP 2003) / C. D. N. Costa (Penguin)",
+          "source": "https://www.thelatinlibrary.com/sen/sen.brevita.shtml",
+          "catalog": "https://plato.stanford.edu/entries/seneca/",
+          "readingNote": {
+            "title": "全书导读：《论生命之短暂》不只是“珍惜时间”的励志散文，而是一场时间主权革命",
+            "summary": "塞涅卡尖锐区分“生物意义的久活（diu esse）”与“自主意义的生活（diu vivere）”，揭露罗马精英看似体面的繁忙公私事务实为出卖时间主权的精致奴役。",
+            "location": "De brevitate vitae §§1–20（§§1–9 批判忙碌者与拖延，§§10–20 三维时间与哲学闲暇）",
+            "closeReading": "全篇二十章篇幅精悍却结构严密，读时须避开“时间管理效率手册”的浅层误解：1）**对“效率崇拜”的根本颠覆**：塞涅卡痛批的“忙碌者（occupati）”恰恰包含大量日程排满、精于社交、甚至埋首琐碎考据的精英——他们不是懒惰虚度，而是把全部生命拿去换取外在头衔、他人脸色与虚妄未来，结果“活得最忙，却活得最少”；2）**三维时间的哲学重构（§§10–15）**：唯有哲人能够坦然回望无愧的过去、专注掌控当下并淡然预见未来，从而把有限寿数延展为与苏格拉底、芝诺、伊壁鸠鲁共享的永恒时代；3）**历史处境的微妙反讽**：本文劝诫高官保利努斯及时引退以享哲学闲暇，然而短短数年后，塞涅卡自己却深度卷入尼禄朝廷政务，直至 62 年方得退隐——这段人生张力反而令全篇关于“谁真正占有自己”的诘问愈显沉痛真实。",
+            "sources": [
+              {
+                "label": "SEP · Seneca",
+                "url": "https://plato.stanford.edu/entries/seneca/"
+              },
+              {
+                "label": "The Latin Library · De Brevitate Vitae",
+                "url": "https://www.thelatinlibrary.com/sen/sen.brevita.shtml"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "seneca:work:brevity-of-life:sec:wasted-time-occupati",
+              "kind": "chapter",
+              "name": "第 1–9 章·人生并非短暂而是虚耗与“忙碌者”病理",
+              "title": "《论生命之短暂》第 1–9 章·人生并非短暂而是虚耗与“忙碌者”病理",
+              "location": "De brevitate vitae §§1–9（核心见 1.3–4 虚耗命题、3.1 吝惜钱财却挥霍时间、7.3 久活非真活、9.1 拖延乃生命最大浪费）",
+              "text": "开篇即反转世俗抱怨：**“并非我们拥有的时间太短，而是我们浪费的时间太多。”**（1.3）塞涅卡以辛辣的资产隐喻刺痛读者：人们为了寸土田产动辄拔剑相向，却毫不在意把最宝贵、最不可复制的时间大把奉送给冷漠的权贵、无聊的宴饮、冗长的诉讼乃至无休止的怨恨（3.1–3）。即使权倾天下的奥古斯都与声名显赫的西塞罗，也在漫长政争中屡屡哀叹身不由己、渴望一丝属于自己的退休安宁（4–5）。由此，塞涅卡一针见血地区分了**“久活”**与**“真正活着”**：一个被狂风在原地吹打多年的水手不能说完成了一次漫长航行，只是被颠簸了许久；同样，许多白发苍苍的**“忙碌者（occupati）”**只是在世上存续了八十年，真正为自己而活的岁月却寥寥无几，甚至把生活永远推迟到“等五十岁退休之后”，浑然不觉**“拖延（procrastinatio）正是生命最大的浪费”**（9.1）。",
+              "editorialPassage": true,
+              "reference": "https://www.thelatinlibrary.com/sen/sen.brevita.shtml",
+              "readingNote": {
+                "title": "精读要点：塞涅卡笔下的“忙碌者（occupati）”为什么涵盖了看似勤勉甚至钻研学问的人？",
+                "summary": "区分“真生活”与“虚耗”的标尺不是忙或闲、辛苦或享乐，而是行动是否出于自主的理性目的，还是沦为受他人视线与外在虚荣牵引的被动消耗。",
+                "location": "De brevitate vitae 1.3–4, 2.2–4, 3.1–5, 7.3–10, 9.1–3",
+                "closeReading": "细读前九章需留意塞涅卡层层递进的病理诊断：1）**双向异化的时间流失**：人不仅因纵欲怠惰虚度光阴，更常因看似体面的野心、讨好大人物、执着于名利回报而丧失时间主权；当你的喜怒与日程完全取决于他人脸色时，你的时间实际上归他人所有；2）**“终生学习如何生活，更要终生学习如何面对死亡”（7.3）**：塞涅卡坦言，唯有生活本身是最难的技艺，人们愿意花数年拜师学艺，却以为“活着”无师自通、可随时留待晚年再开始——结果临终才惊觉把仅存的残渣留给了德性；3）**对未来幻觉的拆穿（9.1）**：把希望寄托于“明天开始真正生活”等于放弃唯一确定握在手中的“今天”，这种对时间有限性的冷峻体认，在 20 世纪海德格尔关于“常人沉沦”与“向死而在”的分析中仍能听见遥远回响。",
+                "sources": [
+                  {
+                    "label": "The Latin Library · De Brevitate Vitae",
+                    "url": "https://www.thelatinlibrary.com/sen/sen.brevita.shtml"
+                  },
+                  {
+                    "label": "IEP · Seneca",
+                    "url": "https://iep.utm.edu/seneca/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "seneca:work:brevity-of-life:sec:leisure-dialogue-sages",
+              "kind": "chapter",
+              "name": "第 10–20 章·三维时间、真正闲暇（otium）与古今哲人共处",
+              "title": "《论生命之短暂》第 10–20 章·三维时间、真正闲暇（otium）与古今哲人共处",
+              "location": "De brevitate vitae §§10–20（核心见 10.2–6 三维时间结构、12–13 伪闲暇批判、14–15 与古今智者结为同代人、18–20 劝保利努斯退隐）",
+              "text": "第 10 章展开全篇最具哲学深度的**三维时间分析**：生命分为过去、现在与未来三段——现在短暂易逝，未来晦暗莫测，唯独**过去**是命运再也无法夺走的稳固领地（10.2）。然而忙碌者既不敢回望充满懊悔与丑态的过去，又因焦灼筹算而抓不住当下，于是其生命便如漏底的容器般瞬间清空。第 12–13 章进一步剥去“伪闲暇”的伪装：沉迷于精美青铜器、精细理发、球戏或炫耀“尤利西斯究竟航行了多少天”等无益琐碎考据，同样只是“游手好闲的忙碌（desidiosa occupatio）”。唯有献身哲学沉思的人享有真正的**闲暇（otium）**（14–15）：他能够随时拜访苏格拉底、柏拉图、芝诺、伊壁鸠鲁与德谟克利特——这些最宽厚的“主人”永不闭门谢客，也不索取谄媚，而将全部古今时代的智慧汇聚于哲人一身，使短暂凡身得以拥抱近乎无限的时间广度。",
+              "editorialPassage": true,
+              "reference": "https://www.thelatinlibrary.com/sen/sen.brevita.shtml",
+              "readingNote": {
+                "title": "精读要点：从“唯独过去不可被命运夺走”到“跨时代精神共同体”",
+                "summary": "哲学闲暇绝非脱离世界的百无聊赖，而是通过无愧回忆稳固过去、借经典对话打破肉身寿命边界的主动精神扩展。",
+                "location": "De brevitate vitae 10.2–6, 12.1–9, 13.1–9, 14.1–5, 15.1–5",
+                "closeReading": "细读后半篇可见塞涅卡对罗马文化价值体系的精妙重估：1）**重塑罗马人的 *otium*（闲暇）观念**：传统罗马贵族鄙视远离元老院政务的 *otium*，视之为懒散逸乐；塞涅卡反手用 12–13 章猛批奢侈消遣与炫学考据，把“闲暇”从享乐主义与学究气中解放出来，证明献身智慧与灵魂整顿的哲学沉思才是最高阶的“积极生活”；2）**为什么“过去”是唯一安稳的财产（10.2–4）**：这取决于良知清白——只有活得坦荡无愧的人，才能像重温宝藏般随时召唤往昔岁月；凡被私欲与怨恨驱动者，过去只是一连串不愿直视的伤疤，迫使他们不断用新刺激掩盖旧空虚；3）**人文主义阅读观的先声（14–15）**：将阅读经典比作跨越生死挑选“精神父母”与终身挚友，这一动人意象后来直接滋养了彼特拉克、马基雅维利（《致韦托里信》夜换朝服与古人对话）及蒙田的书斋伦理。",
+                "sources": [
+                  {
+                    "label": "The Latin Library · De Brevitate Vitae",
+                    "url": "https://www.thelatinlibrary.com/sen/sen.brevita.shtml"
+                  },
+                  {
+                    "label": "SEP · Seneca",
+                    "url": "https://plato.stanford.edu/entries/seneca/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "seneca:work:moral-letters",
           "title": "致卢基里乌斯道德书简",
-          "aliases": [],
+          "aliases": [
+            "Epistulae morales ad Lucilium",
+            "道德书简",
+            "Moral Letters to Lucilius"
+          ],
+          "year": "62–65",
+          "maturity": "deep",
+          "description": "塞涅卡晚年退隐后写给友人、西西里财政官卢基里乌斯的 124 封哲学通信（分 20 卷）。全书以亲切对话体融汇斯多葛伦理学、日常心理自省与优雅犀利的拉丁格言，由浅入深地引领读者从珍惜时间、节制物欲、善待奴隶走向直面疾病、逆境与死亡的内在自由，是西方“随笔”与“自我书信写作”传统的源头典范。",
+          "attribution": "62 年退出尼禄朝廷后至 65 年赐死前陆续撰成并编集流传；名为致卢基里乌斯的私人通信，实为面向后世读者的自觉哲学教育文本",
+          "edition": "现存 20 卷共 124 封（Ep. 1–124）；拉丁原文据 L. D. Reynolds (OCT 1965)；权威英译 Margaret Graver & A. A. Long (Chicago UP 2015) / R. M. Gummere (Loeb)",
+          "source": "https://www.thelatinlibrary.com/sen/seneca.ep1.shtml",
+          "catalog": "https://plato.stanford.edu/entries/seneca/",
+          "readingNote": {
+            "title": "全书导读：《道德书简》如何借“渐进式书信治疗”重塑古典哲学写作形式？",
+            "summary": "124 封信并非零散格言拼盘，而是一套精心设计的精神成长课程：由简短警句与日常境遇起步，逐步引入严密的斯多葛价值论、自然哲学与形而上学辨析。",
+            "location": "Epistulae morales ad Lucilium I–XX（Ep. 1–124；早期 Ep. 1–29 多引伊壁鸠鲁，中后期趋向长篇体系论证）",
+            "closeReading": "通读《道德书简》最忌将其拆成鸡汤金句，而要看清塞涅卡精密的教学编排与文学策略：1）**从“初学者”到“同行者”的渐进设计**：前 29 封篇幅短小、几乎封封以一句伊壁鸠鲁格言作结，借这位非斯多葛对手的安贫静心箴言帮尚在官场浮沉的卢基里乌斯站稳脚跟；自第 33 封起，塞涅卡主动停止“投喂现成警句”，督促友人自己独立思考与系统研读，后半部书信遂扩展为探讨灵魂、善之本性、德性统一与柏拉图式理念（如 Ep. 58、65、120–124）的宏阔论文；2）**“互为病友”的谦逊姿态**：塞涅卡反复申明自己并非完美的斯多葛贤人，只是同在病房里的年长病友，与友人交流刚刚亲测有效的药方（Ep. 27.1）；3）**深远后世影响**：这种从日常散步、晕船、喧闹澡堂与年老体衰切入重大哲学命题的书信随笔风格，直接催生了蒙田《随笔集》与晚期福柯关于“自我写作（écriture de soi）”的经典研究。",
+            "sources": [
+              {
+                "label": "SEP · Seneca §1 & §3",
+                "url": "https://plato.stanford.edu/entries/seneca/"
+              },
+              {
+                "label": "University of Chicago Press · Complete Works of Seneca",
+                "url": "https://press.uchicago.edu/ucp/books/series/CWLAS.html"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "seneca:work:moral-letters:sec:ep1-12-time-epicurian",
+              "kind": "chapter",
+              "name": "第 1–12 封·夺回自身时间、阅读节制与巧借伊壁鸠鲁格言",
+              "title": "《致卢基里乌斯道德书简》第 1–12 封·夺回自身时间、阅读节制与巧借伊壁鸠鲁格言",
+              "location": "Ep. 1（夺回自己与珍惜时间）、Ep. 2（阅读消化与“进入敌营侦察”）、Ep. 7（远离人群与角斗场）、Ep. 12（衰老的甘甜与日日完满）",
+              "text": "书简集第一卷开宗明义，第一句便响起响亮的行动号角：**“我的卢基里乌斯，把你自己夺回自己手中（vindica te tibi）！”**（Ep. 1.1）塞涅卡指出，人每天都在死去——凡已逝去的时间皆已归属于死亡，唯有用心护持每一个当下小时，才不致受制于不可控的明天。第 2 封反对浮泛猎奇的“多读”与漂泊旅行，强调“无处不在等于无处安身”，主张精读少数大师并反复咀嚼消化，同时首次在信尾赠予伊壁鸠鲁箴言“欢愉的贫穷乃体面之事”，幽默辩称自己步入伊壁鸠鲁营地**“不是作为逃兵，而是作为侦察兵”**（Ep. 2.5），因为凡真理皆属人类公产。第 7 封痛陈观看血腥角斗场对灵魂的隐秘毒化，劝人退回自身与少数良友；第 12 封则以自家老屋与老仆的衰朽为喻，反观衰老自带的从容余韵，叮嘱友人每晚入睡前皆可坦然宣告：“我已活完一生。”",
+              "editorialPassage": true,
+              "reference": "https://www.thelatinlibrary.com/sen/seneca.ep1.shtml",
+              "readingNote": {
+                "title": "精读要点：身为正统斯多葛的塞涅卡，为什么在书简卷一到卷三频频引用“宿敌”伊壁鸠鲁？",
+                "summary": "塞涅卡借开放的“真理公有观”打破门户狭隘，在引导初学者摆脱物欲焦虑的起步阶段，巧妙吸纳伊壁鸠鲁的简约生活智慧，同时暗中埋下斯多葛公职与德性立场。",
+                "location": "Ep. 1.1–5, Ep. 2.2–6, Ep. 7.1–8, Ep. 12.6–9",
+                "closeReading": "细读卷一（Ep. 1–12）可捕捉三项贯通全书的精微主题：1）**“夺回自己”的罗马法隐喻（Ep. 1.1）**：拉丁动词 *vindicare* 原指罗马法中“主张所有权、为遭非法奴役者主张自由身份”；塞涅卡开篇第一词就暗示，多数看似显赫的自由公民其实在时间与心灵上沦为他物奴隶，哲学的首要任务就是替自我提起“解放之诉”；2）**门户开放而不失根基（Ep. 2.5, Ep. 8.8, Ep. 12.11）**：他向卢基里乌斯展示，真正的斯多葛不盲从权威口号（Ep. 33 亦申明“前辈是我们的向导而非主人”），凡有助于节制欲望、安顿内心的真知皆可为我所用，但到了核心价值论上，他随后便会清晰划出斯多葛“德性即善”与伊壁鸠鲁“快乐即善”的不可逾越界线；3）**把每一天活成一个完整闭环（Ep. 12.8–9）**：若一个人能随时满足地说“我已活过”，那明天便不再是焦灼透支的债主，而成了命运额外馈赠的纯利润。",
+                "sources": [
+                  {
+                    "label": "The Latin Library · Epistulae Morales Liber I",
+                    "url": "https://www.thelatinlibrary.com/sen/seneca.ep1.shtml"
+                  },
+                  {
+                    "label": "SEP · Seneca §3.2",
+                    "url": "https://plato.stanford.edu/entries/seneca/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "seneca:work:moral-letters:sec:ep47-slaves-humanity",
+              "kind": "chapter",
+              "name": "第 47 封·“他们是奴隶？不，他们是人”与内在奴役批判",
+              "title": "《致卢基里乌斯道德书简》第 47 封·“他们是奴隶？不，他们是人”与内在奴役批判",
+              "location": "Ep. 47.1–21（核心见 47.1 同源人性宣告、47.10 同一种子与同一天空、47.17 无人不是灵魂的奴隶）",
+              "text": "第 47 封是古典拉丁文献中关于人道与平等最震撼人心的篇章。听闻卢基里乌斯与家中奴隶亲切共处，塞涅卡欣然赞许，并以排比句连环叩击罗马蓄奴贵族的傲慢：**“‘他们是奴隶。’不，他们是人。‘他们是奴隶。’不，他们是同屋而居的伙伴。‘他们是奴隶。’不，他们是卑微的朋友。‘他们是奴隶。’不，他们是同受命运支配的难友。”**（Ep. 47.1）他厉声谴责罗马宴席上主人对侍酒与切肉奴仆的凌辱、噤声与任意鞭笞，提醒道：你所轻蔑的奴隶与你出自同一生命种子，仰望同一片天空，同样呼吸、生活、死去；命运一朝翻转，昔日显贵沦为阶下囚的例子比比皆是（47.10–12）。全信终局更彻底翻转了主奴名分——法律意义上的奴役不过是偶然境遇，**真正的奴役是自愿臣服于贪欲、色欲、野心与恐惧**，故而“请以你希望上司待你的方式去对待下属”（47.11, 17）。",
+              "editorialPassage": true,
+              "reference": "https://www.thelatinlibrary.com/sen/seneca.ep5.shtml",
+              "readingNote": {
+                "title": "精读要点：塞涅卡第 47 封信是现代废奴宣言，还是斯多葛内在伦理的慈悲与历史局限？",
+                "summary": "必须准确把握第 47 封的双重面相：它在伦理人格上彻底打破了亚里士多德“自然奴隶论”的血统等级，却并未在制度层面主张废除罗马奴隶制。",
+                "location": "Ep. 47.1, 47.10–11, 47.13–17（并可参看 De beneficiis 3.18–28 论奴隶可向主人施恩）",
+                "closeReading": "精读 Ep. 47 时须警惕两种极端简化，方能体察其真正的哲学史分量：1）**对亚里士多德“自然奴隶论”的正面瓦解**：亚里士多德在《政治学》卷一论证部分人生而理性残缺、天然适合为奴，塞涅卡则承继斯多葛普遍理性与世界公民传统，宣称所有人在宇宙法下血脉同源、理性能力平等（另在《论施惠》3.20 明确断言“身体可被买卖，灵魂永属自主，故奴隶能以德性向主人施惠”）；2）**斯多葛“黄金律”的古典版本（47.11）**：以“推己及人”与“赢得敬爱而非恐惧”（47.18）取代严酷压迫，在 1 世纪罗马蓄奴暴政（如元老佩达尼乌斯遇害后 400 名家奴遭连坐处死案）背景下已极具道德勇气；3）**历史边界的诚实辨识**：正因斯多葛把法律身份视为“无所谓物”、把自由归于灵魂内部，塞涅卡呼吁的是善待与尊重而非政治废奴革命——这恰恰折射出古代伦理平等与现代制度平权之间的关键历史鸿沟。",
+                "sources": [
+                  {
+                    "label": "The Latin Library · Epistulae Morales Liber V (Ep. 47)",
+                    "url": "https://www.thelatinlibrary.com/sen/seneca.ep5.shtml"
+                  },
+                  {
+                    "label": "SEP · Seneca §3",
+                    "url": "https://plato.stanford.edu/entries/seneca/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "seneca:work:moral-letters:sec:ep24-70-death-freedom",
+              "kind": "chapter",
+              "name": "第 24、26、70、77 封·日常习死（meditatio mortis）、生命质量与“敞开之门”",
+              "title": "《致卢基里乌斯道德书简》第 24、26、70、77 封·日常习死（meditatio mortis）、生命质量与“敞开之门”",
+              "location": "Ep. 24.18–21（每日皆死）、Ep. 26.8–10（学死即学自由）、Ep. 70.4–16（活得好而非活得久与“敞开之门”）、Ep. 77.20（戏剧譬喻）",
+              "text": "面对随时降临的暴君敕令与衰老病痛，死亡准备成为《道德书简》反复回响的深沉母题。塞涅卡在第 24 封破除“死亡遥在生命尽头”的错觉，指出死亡并非突如其来的单次灾难，而是一个自出生即持续进行的过程，最后一口气只是滴尽沙漏的最后一粒沙（Ep. 24.20）。在第 26 封，他借伊壁鸠鲁格言展开斯多葛式的**日常习死（meditatio mortis）**：**“学会死亡的人，便忘记了如何做奴隶”**（Ep. 26.10），因为一切暴君的威吓归根结底都倚仗人对死亡的恐惧。到了第 70 与 77 封，他更提出惊世骇俗的理性准则：**“重要的不是活得久，而是活得好（non quam diu, sed quam bene）”**——生命如同戏剧，不在篇幅长短而在演得是否漂亮（Ep. 77.20）；若绝症、痴呆或彻底丧失尊严的暴政已使德性生活不再可能，自然已为人留下一扇**“敞开之门（patet exitus）”**（Ep. 70.14–16），即经审慎理性衡量的合宜离场（*eulogos exagogē*）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/seneca/",
+              "readingNote": {
+                "title": "精读要点：塞涅卡谈“习死”与“敞开之门”是悲观厌世吗？为什么它对蒙田影响至深？",
+                "summary": "反复思索死亡并非病态迷恋毁灭，而是剥夺暴政与厄运勒索人心的筹码；塞涅卡对自愿离场同样设下严苛理性边界，痛斥怯懦轻生与轻率模仿。",
+                "location": "Ep. 24.18–25, Ep. 26.8–10, Ep. 70.4–6 & 14–16, Ep. 77.20",
+                "closeReading": "精读这组死亡书简时必须准确区分斯多葛的**“理性离场”**与情绪化轻生：1）**反“死亡贪欲（libido moriendi）”的明确警戒（Ep. 24.25）**：塞涅卡绝非鼓吹厌世自毁——他严厉批评因一时疲倦、无聊或逃避责任而求死的怯懦念头，并曾以自己年轻时因体弱念及老父悲痛而忍痛活下去为例（Ep. 78.2），证明留世承担亲友与公共职责本身即是勇敢；2）**“学会死才能学会活”的解放逻辑（Ep. 26.10）**：只有提前直视最坏的结局、摘掉死亡戴着的可怕面具（Ep. 24.13），人才能在强权威逼下挺直脊梁，不再为了苟活而出卖良知——公元 65 年塞涅卡接获尼禄赐死令时效法苏格拉底从容辞世，正是这一思想的终极印证；3）**蒙田的继承与转向**：蒙田在《随笔集》卷一第 20 篇《哲学即学习死亡》中大片化用塞涅卡这几封书简，但到了晚年卷三第 12–13 篇，蒙田又温和地修正了塞涅卡的紧绷戒备，认为普通农夫在顺应自然本能中同样能安然赴死。",
+                "sources": [
+                  {
+                    "label": "SEP · Seneca §3 & §6",
+                    "url": "https://plato.stanford.edu/entries/seneca/"
+                  },
+                  {
+                    "label": "SEP · Michel de Montaigne",
+                    "url": "https://plato.stanford.edu/entries/montaigne/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "seneca:work:happy-life",
+          "title": "论幸福生活",
+          "aliases": [
+            "De vita beata",
+            "On the Happy Life"
+          ],
+          "year": "约58",
+          "maturity": "deep",
+          "description": "塞涅卡出任尼禄首席辅政大臣期间撰成的 28 章道德论文，上半篇系统界定“顺应自然、唯德是善”的斯多葛幸福观并批驳伊壁鸠鲁快乐主义，下半篇则正面回应政敌关于“哲人坐拥巨富是否言行伪善”的猛烈攻讦，阐明财富作为“优先无所谓物”的驾驭之道。1645 年笛卡尔与波希米亚公主伊丽莎白曾专程共读评议本书，直接触发了近代道德心理学与激情论的重要转向。",
+          "attribution": "收录于塞涅卡《对话录》（Dialogi）卷七，致其兄伽利奥（Gallio）；现存文本在第 28 章末尾处残缺",
+          "edition": "共 28 章（末章残）；拉丁原文据 L. D. Reynolds (OCT 1977)；英译 John Davie (Oxford World's Classics 2007) / J. W. Basore (Loeb)",
+          "source": "https://www.thelatinlibrary.com/sen/sen.vita.shtml",
+          "catalog": "https://plato.stanford.edu/entries/seneca/",
+          "readingNote": {
+            "title": "全书导读：从罗马宫廷的“财富辩护”到 1645 年笛卡尔与伊丽莎白公主的思想交锋",
+            "summary": "《论幸福生活》既是塞涅卡剖析斯多葛与伊壁鸠鲁幸福观分野的简明纲要，也是西方伦理学史上关于“崇高理想与物质财富张力”最著名的自我辩护文本。",
+            "location": "De vita beata §§1–28（§§1–16 顺应自然与驳快乐论，§§17–28 哲人与财富之辩）",
+            "closeReading": "精读本书需要同时置入两重历史现场：1）**罗马 58 年的政治危机现场**：当时告密者苏伊利乌斯（Suillius）在元老院公开攻击塞涅卡口谈清贫却身聚三亿塞斯特提乌斯巨资（塔西佗《编年史》13.42）；全书后半篇（§§17–28）正是塞涅卡不避锋芒的哲学回应——他坦承自己尚未成圣，仅是在通往德性的路上行进的凡人（§17.3），同时据早期斯多葛“优先无所谓物（proēgmena）”学说区分“占有财富”与“沦为财富奴隶”；2）**1645 年近代哲学转折现场**：笛卡尔见流亡患病的波希米亚公主伊丽莎白深陷忧郁，于 1645 年 7 月提议共读《论幸福生活》（AT IV:252）；不料两人细读后均感塞涅卡论证松散、未清析说明肉身病痛与热情对理性的制约——伊丽莎白借此反诘笛卡尔式新斯多葛“意志自足论”，并直接促成了《灵魂的激情》的诞生。",
+            "sources": [
+              {
+                "label": "The Latin Library · De Vita Beata",
+                "url": "https://www.thelatinlibrary.com/sen/sen.vita.shtml"
+              },
+              {
+                "label": "SEP · Elisabeth, Princess of Bohemia §4.4",
+                "url": "https://plato.stanford.edu/entries/elisabeth-bohemia/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "seneca:work:happy-life:sec:virtue-vs-pleasure",
+              "kind": "chapter",
+              "name": "第 1–16 章·顺应自然、德性唯一善与驳伊壁鸠鲁快乐论",
+              "title": "《论幸福生活》第 1–16 章·顺应自然、德性唯一善与驳伊壁鸠鲁快乐论",
+              "location": "De vita beata §§1–16（核心见 1.1–2 众人都愿幸福却盲从群羊、3.3 顺应自然定义、7–9 德性与快乐之辨、15.7 顺从神即自由）",
+              "text": "塞涅卡起笔即指出人类最普遍的悖论：人人都渴望幸福生活，却像彼此推挤的羊群一样盲目尾随世俗舆论，结果越是急奔越偏离正途（1.1–3）。真正幸福的生活必定**“合乎自身本性（rerum naturae assentiri）”**（3.3）——即由健全、勇敢、自由的理性主宰心灵，以**唯独德性（virtus / honestum）为最高善**，既不为命运恩赐所眩惑，也不为灾祸所击垮（4.2–5）。第 7–13 章正面交锋伊壁鸠鲁派：塞涅卡一方面公正地为伊壁鸠鲁本人辩护，承认其原初教导简朴节制而非纵欲（13.1），另一方面却严厉指出“将快乐与德性并列或令德性服事快乐”在逻辑上极其危险——**快乐绝非耕作德性的目的或报酬，而只是顺带绽放在麦田里的野花**（9.1–2）。真正的自由在于心悦诚服地顺应宇宙理性秩序：**“顺从神，即是自由（Deo parere libertas est）”**（15.7）。",
+              "editorialPassage": true,
+              "reference": "https://www.thelatinlibrary.com/sen/sen.vita.shtml",
+              "readingNote": {
+                "title": "精读要点：“麦田里的野花”如何精准划清斯多葛幸福论与快乐主义的界线？",
+                "summary": "塞涅卡并不否定德性生活伴随着深沉喜悦，但他坚决拒绝把喜悦本身设为行动目标，因为一旦目标沦为感受快感，人就会在逆境与剧痛中交出道德底线。",
+                "location": "De vita beata 3.3–4, 4.2–5, 7.1–4, 9.1–4, 13.1–5, 15.1–7",
+                "closeReading": "细读前半篇（§§1–16）值得对照两处经典哲学对话：1）**对伊壁鸠鲁的“同情式批判”（§§12–13）**：塞涅卡不像许多罗马道德家那样把伊壁鸠鲁污名化为放荡酒徒，他坦言伊壁鸠鲁的快乐原是“克己清静的无痛之乐”；但他犀利指出，即便如此，“快乐”这一名号天然容易被放纵者借作堕落挡箭牌，而且只要把任何主观感受当作至善，德性就丧失了无条件尊严——麦田是为了收获粮食（德性）而耕种，花朵（快乐）可以令人赏心悦目，却绝非耕种的理由（9.1–2）；2）**1645 年笛卡尔与伊丽莎白公主的再审视**：笛卡尔于 1645 年 8 月 4 日信（AT IV:263–267）评论这几章时认为，塞涅卡把“顺应自然”说得过于含混，因而将其改写为“坚定运用理性、满足于德性带来的心灵慰藉”；伊丽莎白则敏锐反驳：当身体疾病与外部灾变直接干扰理性判断时，纯靠内在德性根本无法担保无懈可击的幸福，从而把古代斯多葛命题推向了近代心身与道德运气论战。",
+                "sources": [
+                  {
+                    "label": "The Latin Library · De Vita Beata",
+                    "url": "https://www.thelatinlibrary.com/sen/sen.vita.shtml"
+                  },
+                  {
+                    "label": "SEP · Descartes’ Ethics",
+                    "url": "https://plato.stanford.edu/entries/descartes-ethics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "seneca:work:happy-life:sec:sage-and-wealth",
+              "kind": "chapter",
+              "name": "第 17–28 章·回应伪善指责、优先无所谓物与哲人如何御财",
+              "title": "《论幸福生活》第 17–28 章·回应伪善指责、优先无所谓物与哲人如何御财",
+              "location": "De vita beata §§17–28（核心见 17.3–4 我并非贤人只是行路者、21–22 优先无所谓物与财富施展空间、26.1 财富在贤人手中为仆在愚人手中为主）",
+              "text": "第 17 章画风陡转，塞涅卡模拟政敌的辛辣质问：“你口口声声讲德性自足、轻视外物，为何却坐拥豪宅庄园、佳酿满窖？”他首先放下身段作出诚实自剖：**“我并非贤人，也决不为了取悦恶意者而自诩为贤人；对我而言，每天减损一点恶习、斥责一点过失便已足够。”**（17.3–4）紧接着他从正统斯多葛价值论反守为攻：财富、健康与名望虽非真正的“善”，却属于合乎自然偏好的**“优先无所谓物（commoda / proēgmena）”**（22.4）——贤人不迷恋财富，却更愿拥有它，就像好水手更愿乘顺风而非逆风行船；财富反而为慷慨、节制与扶危济困提供了比赤贫更广阔的德性舞台（22.1–3）。归根结底，**“财富在贤人之处处于仆役地位，在愚人之处处于主宰地位”**（26.1）：关键不在于是否拥有，而在于当命运明日将其悉数收回时，你是否仍能不失尊严、纹丝不动。",
+              "editorialPassage": true,
+              "reference": "https://www.thelatinlibrary.com/sen/sen.vita.shtml",
+              "readingNote": {
+                "title": "精读要点：塞涅卡的“御财论”是严密的斯多葛义理辩护，还是显贵哲人的精致托词？",
+                "summary": "后半篇将斯多葛“优先无所谓物”与现实政治伦理的张力暴露无遗——它雄辩地证明了“理想不因践行者不完美而失效”，却也留下了难以彻底平息的道德审视。",
+                "location": "De vita beata 17.3–4, 21.1–4, 22.1–5, 24.1–5, 26.1–4",
+                "closeReading": "细读后半篇（§§17–28）应同时看清其哲学锐度与历史反讽：1）**破除“诉诸人身（ad hominem）”的逻辑陷阱（§§17–20）**：塞涅卡反击的核心论点极富说服力——医生自己生病并不意味着他的医方无效，尚未登上峰顶的登山者依然有资格指出哪条路通向山巅；若只准完美无瑕的圣人谈论德性，那世间将再无任何向善的典范与追求；2）**“风帆与水手”类比（22.1–3）**：承接基提翁的芝诺与克律西波关于“优先无所谓物”的学说，塞涅卡阐明德性是“如何运用材料”的技艺，财富就像顺风或充足的画布，本身无善恶，却可被明智者化作慷慨惠民（*liberalitas*）的善举（§24）；3）**无法回避的伦理余问**：正如古今史家（从狄奥·卡西乌斯到当代学者米丽亚姆·格里芬）所追问的，当财富来源与尼禄暴政的盘剥难以彻底切割时，“心不执著”是否足以消解外在共谋的道德重负？这一张力恰使塞涅卡成为检视“知识分子与权力”永恒困境的鲜活标本。",
+                "sources": [
+                  {
+                    "label": "The Latin Library · De Vita Beata",
+                    "url": "https://www.thelatinlibrary.com/sen/sen.vita.shtml"
+                  },
+                  {
+                    "label": "SEP · Seneca §1 & §3",
+                    "url": "https://plato.stanford.edu/entries/seneca/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "seneca:work:on-clemency",
+          "title": "论宽仁",
+          "aliases": [
+            "De clementia",
+            "On Mercy"
+          ],
+          "year": "55–56",
+          "maturity": "guided",
+          "description": "献给年方十八岁新君尼禄的罗马帝国“君主镜鉴”（现存一卷及第二卷残篇），试图在元首专制已成定局的现实中以斯多葛伦理驯化皇权。塞涅卡把君主比作帝国之“灵魂”与良医，精准区分出于理性克制的“宽仁（clementia）”与盲目感情用事的“怜悯（misericordia）”，论证仁慈不仅符合人性尊严，更是确保君主自身安危的最坚固盾牌。",
+          "attribution": "成书于 55–56 年尼禄登基之初；全书原拟三卷，今存卷一全篇与卷二前七章",
+          "edition": "拉丁原文据 Susanna Braund 校注本 (Oxford UP 2009) / Loeb *Moral Essays* Vol. I；英译 Robert A. Kaster (Chicago UP 2010)",
+          "source": "https://www.thelatinlibrary.com/sen/sen.clem.shtml",
+          "catalog": "https://plato.stanford.edu/entries/seneca/",
+          "readingNote": null,
+          "sections": []
+        },
+        {
+          "id": "seneca:work:natural-questions",
+          "title": "自然问题",
+          "aliases": [
+            "Naturales quaestiones",
+            "Natural Questions"
+          ],
           "year": "62–65",
           "maturity": "guided",
-          "description": "124 封经典哲学通信，围绕时间、友谊、贫富、逆境与直面死亡展开温和而犀利的斯多葛精神操练。",
+          "description": "塞涅卡晚年退隐后致卢基里乌斯的八卷本自然哲学巨著，也是现存最完整的拉丁文斯多葛物理学文本。全书考察雷电、陨星、尼罗河泛滥、气象、风、地震与彗星等自然奇观，不仅展现审慎的经验观测与科学怀疑精神，更贯穿伦理旨归：揭示宇宙乃神圣理性贯通的有序整体，从而解除人类对雷霆地震的迷信恐惧，并以宇宙宏观视角照见尘世野心的渺小。",
+          "attribution": "约 62–65 年间撰成；流传抄本中各卷次序有异，现代学界多按 H. M. Hine 校订次序编排",
+          "edition": "拉丁原文据 Harry M. Hine (Teubner 1996)；英译 Harry M. Hine (Chicago UP 2010) / T. H. Corcoran (Loeb)",
+          "source": "https://www.thelatinlibrary.com/sen/sen.qn1.shtml",
+          "catalog": "https://plato.stanford.edu/entries/seneca/",
           "readingNote": null,
           "sections": []
         }
@@ -35831,19 +38346,65 @@ window.philosophyAtlasData = {
       "dates": "约前470–前399",
       "era": "ancient",
       "domain": "ethics",
-      "maturity": "catalog",
-      "summary": "西方伦理哲学的精神原点。苏格拉底将哲学目光从天体自然拉回人间城邦与灵魂关怀，以不懈的诘问法揭露伪知，宣称“未经省察的人生不值得过”，并以坦然赴死为哲学生活立下永恒典范。",
+      "maturity": "deep",
+      "summary": "西方伦理哲学与批判理性传统的精神原点。他一生述而不作，在雅典集市与广场上将哲学目光从天体自然拉回人间城邦与“灵魂照料”，以毫不妥协的诘问法（elenchus）剥落政客、诗人与智者的虚假自满，宣告“未经省察的人生不值得过”。面对不敬神明与腐化青年的死刑指控，他既拒绝以放弃哲学使命换取活命，又在狱中恪守不以恶报恶的守法原则从容饮鸩，不仅开启了柏拉图与亚里士多德的古典高峰，更成为犬儒派、斯多葛派、克尔凯郭尔与尼采反复叩问的永恒原型。",
+      "scopeNote": "研读苏格拉底必须首先直面哲学史上著名的“苏格拉底问题（Socratic Problem）”：苏格拉底本人未留下任何文字著作，我们唯有通过四重差异显著的古代见证加以交叉重建——① **阿里斯托芬《云》（前 423 年）**：生前唯一同时代喜剧讽刺，将其漫画化为在“思想所”研究自然现象并教人颠倒黑白的诡辩智者（柏拉图《申辩》18b–19c 特意澄清此一误解）；② **柏拉图早期对话**（《申辩》《克里同》《欧绪弗洛》《拉凯斯》《卡尔米德》《普罗泰戈拉》《高尔吉亚》等）：塑造出追问普遍定义、坚持自知无知与伦理理智主义的辩证诘问者（但柏拉图中晚期对话中的“苏格拉底”已逐渐成为柏拉图自身理念论与国家论的代言人）；③ **色诺芬《回忆苏格拉底》《家政论》《申辩》**：侧重展现其虔敬守法、注重实践自制（enkrateia）与助人向善的可靠公民导师形象；④ **亚里士多德见证**（《形而上学》A.6 987b1–4、M.4 1078b17–30 与《尼各马可伦理学》VII.2）：将“归纳论证与伦理普遍定义”明确归于历史上的苏格拉底，并把“将理念分离独立存在”划归柏拉图。",
       "source": "https://plato.stanford.edu/entries/socrates/",
+      "additionalSources": [
+        {
+          "label": "SEP · Plato’s Shorter Ethical Works",
+          "url": "https://plato.stanford.edu/entries/plato-ethics-shorter/"
+        },
+        {
+          "label": "IEP · Socrates",
+          "url": "https://iep.utm.edu/socrates/"
+        },
+        {
+          "label": "SEP · Weakness of Will",
+          "url": "https://plato.stanford.edu/entries/weakness-will/"
+        },
+        {
+          "label": "SEP · Plato’s Ethics: An Overview",
+          "url": "https://plato.stanford.edu/entries/plato-ethics/"
+        }
+      ],
+      "corpus": {
+        "note": "因苏格拉底述而不作，核心一手见证文本分属柏拉图与色诺芬文集：柏拉图早期对话标准希腊文校本为牛津古典丛书新校第一卷（E. A. Duke et al., OCT 1995，采用斯蒂芬努斯标准页码），权威英译通行 John M. Cooper 主编《柏拉图全集》（Hackett 1997）及 G. M. A. Grube 译《苏格拉底的最后时日》；色诺芬《回忆苏格拉底》（Memorabilia）标准希腊文校本为 E. C. Marchant (OCT)，英译通行 Amy L. Bonnette (Cornell UP) 与 E. C. Marchant / O. J. Todd (Loeb)。中文通行王晓朝、吴飞、刘小枫编注《柏拉图对话》及吴永泉译《回忆苏格拉底》。",
+        "references": [
+          {
+            "label": "SEP · Socrates 主条目",
+            "url": "https://plato.stanford.edu/entries/socrates/"
+          },
+          {
+            "label": "MIT Classics · 柏拉图《申辩》（Jowett 英译全文）",
+            "url": "https://classics.mit.edu/Plato/apology.html"
+          },
+          {
+            "label": "MIT Classics · 柏拉图《克里同》（Jowett 英译全文）",
+            "url": "https://classics.mit.edu/Plato/crito.html"
+          },
+          {
+            "label": "Project Gutenberg · 色诺芬《回忆苏格拉底》（Dakyns 英译全文）",
+            "url": "https://www.gutenberg.org/ebooks/1177"
+          }
+        ]
+      },
       "keywords": [
+        "苏格拉底问题",
         "诘问法",
+        "自知无知",
         "德性即知识",
-        "自知无知"
+        "精灵声音",
+        "公民守法"
+      ],
+      "featuredWorkTitles": [
+        "苏格拉底早期见证（柏拉图与色诺芬记述）"
       ],
       "themes": [
         {
           "id": "socrates:theme:elenchus",
           "title": "诘问法与自知无知",
-          "guide": "通过追问“虔诚/勇敢/正义究竟是什么”并揭示对话者信念内部的自相矛盾，瓦解未经检验的意见，把承认无知确立为真探究的起点。",
+          "guide": "从德尔斐神谕“无人比苏格拉底更有智慧”出发，苏格拉底以“是什么（ti esti）”之问逐一检验雅典政客、诗人与工匠的道德自信。通过诘问法（elenchus）揭示对话者信念集合内部的自相矛盾，使其陷入困惑（aporia），从而清除傲慢伪知；唯有在“自知其无知”的清澈谦卑中，真正的哲学探究才得以启程。",
           "workIds": [
             "socrates:work:socratic-dialogues"
           ]
@@ -35851,7 +38412,7 @@ window.philosophyAtlasData = {
         {
           "id": "socrates:theme:virtue-knowledge",
           "title": "德性即知识与灵魂关怀",
-          "guide": "提出“无人明知为恶而故意作恶”，认为真正的善在于灵魂的完善而非财富名声，德性归根结底是对何为真正之善的明晰认识。",
+          "guide": "把人类最高关切从财富、名望与权势彻底转向“使灵魂尽可能趋于完善”，苏格拉底提出极具震撼力的伦理理智主义：诸德性（勇敢、节制、虔诚、正义）归根结底统一于对何为真正之善恶的知识；由此推出著名的“苏格拉底悖论”——无人明知某事为恶而仍故意选择作恶，所谓“意志软弱（akrasia）”本质上是对善恶尺度的无知误算。",
           "workIds": [
             "socrates:work:socratic-dialogues"
           ]
@@ -35859,24 +38420,183 @@ window.philosophyAtlasData = {
         {
           "id": "socrates:theme:civic-duty",
           "title": "法律义务与哲学家的良心",
-          "guide": "面对雅典法庭的不公判决，既拒绝放弃哲学诘问使命，又在《克里同篇》中拒绝越狱，展现出个人道德自律与城邦法治的深沉张力。",
+          "guide": "前 399 年雅典民主法庭判处苏格拉底死刑，将“哲学家良心”与“城邦政治权威”的永恒冲突推至顶峰：在《申辩》中他断然宣告即便豁免死刑也绝不停止哲学盘问，并听从神秘“精灵声音（daimonion）”远离腐败政争；在《克里同》中却又恪守“绝不以恶报恶”与公民默示契约，拒绝越狱逃生，以生命守护法治与道德自律的双向尊严。",
+          "workIds": [
+            "socrates:work:socratic-dialogues"
+          ]
+        },
+        {
+          "id": "socrates:theme:socratic-problem-practice",
+          "title": "苏格拉底问题与多重见证中的实践节制",
+          "guide": "苏格拉底本人述而不作，后世认识他全赖多重棱镜的折射：相较于阿里斯托芬《云》的喜剧恶搞与柏拉图对话中锐利悬疑的逻辑辩证，色诺芬《回忆苏格拉底》呈现出一幅更贴近日常城邦生活的实践画卷——高度强调身体与欲望的自制（enkrateia）、安贫自足与有益友人的实用智慧，正是这一支脉深刻影响了犬儒派与基提翁的芝诺。",
           "workIds": [
             "socrates:work:socratic-dialogues"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "socrates:theme:elenchus",
+          "to": "socrates:theme:virtue-knowledge",
+          "label": "破伪立善",
+          "note": "诘问法绝非为了羞辱对手或制造虚无怀疑：既然恶行源于把虚假外物误认作善，唯有借不断盘问瓦解伪知、照见自身无知，灵魂才能真正迈向“德性即知识”的觉醒。"
+        },
+        {
+          "from": "socrates:theme:virtue-knowledge",
+          "to": "socrates:theme:civic-duty",
+          "label": "知行一贯",
+          "note": "“行不义比受不义更伤害灵魂”正是“灵魂关怀高于肉体存续”的直接推论——由此苏格拉底宁可接受不公死刑，也绝不借越狱报复城邦法律而毁伤自身正义。"
+        },
+        {
+          "from": "socrates:theme:elenchus",
+          "to": "socrates:theme:civic-duty",
+          "label": "牛虻张力",
+          "note": "正因苏格拉底自命为刺醒雅典这匹庞大迟钝骏马的“牛虻”，持续在公共场所质疑当权者与城邦成见，才触发民主派的深深猜忌，将哲学探究与政治忠诚的冲突推上法庭。"
+        },
+        {
+          "from": "socrates:theme:socratic-problem-practice",
+          "to": "socrates:theme:virtue-knowledge",
+          "label": "多镜对照",
+          "note": "将柏拉图早期对话的理智主义（以知识否定意志软弱）与色诺芬《回忆苏格拉底》的实践自制（enkrateia）相互对读，方能看清历史上苏格拉底思想的丰满维度与后世各派的分途继承。"
+        }
+      ],
       "works": [
         {
           "id": "socrates:work:socratic-dialogues",
           "title": "苏格拉底早期见证（柏拉图与色诺芬记述）",
-          "aliases": [],
+          "aliases": [
+            "Socratic Testimonia",
+            "柏拉图早期对话与色诺芬《回忆苏格拉底》"
+          ],
           "year": "前399–前380",
-          "maturity": "guided",
-          "description": "涵盖《申辩》《克里同》《欧绪弗洛》等核心记述，呈现苏格拉底的辩证诘问、伦理理智主义与从容赴死的哲学实践。",
-          "attribution": "苏格拉底本人述而不作，主要经柏拉图早期对话、色诺芬《回忆苏格拉底》与亚里士多德传述重建",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "汇聚重构历史苏格拉底哲学的四组核心早期见证——柏拉图《申辩》《欧绪弗洛》《普罗泰戈拉》《美诺》《克里同》以及色诺芬《回忆苏格拉底》（并对照阿里斯托芬《云》与亚里士多德传述）。严格恪守“述而不作”的文献边界，系统精读苏格拉底的诘问法与自知无知、德性即知识与否定意志软弱、精灵声音与公民守法，以及色诺芬笔下的实践节制。",
+          "attribution": "苏格拉底本人述而不作；现存文本全系弟子柏拉图、色诺芬以及同时代喜剧家阿里斯托芬与后辈亚里士多德的二手记述与文学再创作",
+          "edition": "柏拉图早期对话据 E. A. Duke et al. (OCT 1995) 斯蒂芬努斯标准页码；色诺芬《回忆苏格拉底》据 E. C. Marchant (OCT) / Bonnette 英译本；对照阿里斯托芬《云》与亚里士多德《形而上学》A.6, M.4",
+          "source": "https://classics.mit.edu/Plato/apology.html",
+          "catalog": "https://plato.stanford.edu/entries/socrates/",
+          "readingNote": {
+            "title": "全编导读：如何穿过柏拉图、色诺芬与阿里斯托芬三面“哈哈镜”，逼近历史上的苏格拉底？",
+            "summary": "研究苏格拉底无法直接翻开“苏格拉底全集”，而必须像史学家一样交叉比对不同见证者的立场与修辞意图，在张力与重合处辨认他真正的思想革命。",
+            "location": "Plato Apology, Euthyphro, Crito, Protagoras, Meno；Xenophon Memorabilia I–IV；Aristophanes Clouds；Aristotle Metaph. A.6 & M.4",
+            "closeReading": "现代古典学（自施莱尔马赫至格雷戈里·弗拉斯托斯 Gregory Vlastos）处理“苏格拉底问题”形成了三条基本共识：1）**为何阿里斯托芬《云》不可尽信却又不能忽视**：前 423 年上演的《云》是苏格拉底在世时的唯一文献，它把苏格拉底画成同时搞自然哲学又收学费教“强词夺理”的智者，虽然显系把当时所有雅典新知识分子的特征杂糅在他一人身上，却真实解释了为何二十四年后雅典陪审团如此轻易相信“不敬神、腐化青年”的古老流言（《申辩》18c–19c）；2）**柏拉图早期对话与中晚期对话的划界**：亚里士多德（《形而上学》987b1–4, 1078b17–30）明确指出，历史苏格拉底只专注伦理领域、追问普遍定义，并未像柏拉图那样把普遍“理念（Forms）”分离为独立实体；3）**色诺芬《回忆苏格拉底》的纠偏价值**：柏拉图赋予苏格拉底无与伦比的逻辑锋芒与讽刺艺术，而色诺芬则替我们保留了苏格拉底在雅典街头安贫克己、以实践自制（enkrateia）感召青年（如日后影响基提翁芝诺的第二卷！）的鲜活风貌。",
+            "sources": [
+              {
+                "label": "SEP · Socrates §2 The Socratic Problem",
+                "url": "https://plato.stanford.edu/entries/socrates/"
+              },
+              {
+                "label": "IEP · Socrates",
+                "url": "https://iep.utm.edu/socrates/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "socrates:work:socratic-dialogues:sec:apology-elenchus",
+              "kind": "chapter",
+              "name": "《申辩》与早期定义对话·诘问法（elenchus）、德尔斐神谕与自知无知",
+              "title": "《苏格拉底早期见证》·《申辩》与早期定义对话·诘问法（elenchus）、德尔斐神谕与自知无知",
+              "location": "柏拉图《申辩》20e–23b（德尔斐神谕与检验三类人）、29d–30b（照料灵魂）、30e（牛虻）、38a（未经省察的人生不值得过）；《欧绪弗洛》6e–11b",
+              "text": "在柏拉图《申辩》中，年逾七十的苏格拉底面对 501 人陪审团，将自己惹来杀身之祸的毕生事业追溯至一则**德尔斐神谕**：友人凯勒丰问阿波罗神“是否有人比苏格拉底更有智慧”，神谕答曰“无”（21a）。深知自己毫无大智慧的苏格拉底为“反证”神谕，遂遍访雅典的政治家、诗人与工匠，逐一以**诘问法（elenchus）**追问他们对正义、虔诚与美善的定义（如《欧绪弗洛》追问“虔诚究竟是因为神爱它才虔诚，还是因为它本身虔诚神才爱它”）。结果发现三类人皆自以为通晓人生根本大事，实则信念内部漏洞百出、自相矛盾。苏格拉底由此领悟神谕真意：**人类最高智慧恰在于“自知其无知”**（21d, 23b）。他于是甘当叮咬雅典骏马的**“牛虻”**（30e），劝诫公民莫把财富名誉置于灵魂德性之上，并在判死后留下千古名言：**“未经省察的人生不值得过（ho anexetastos bios ou biōtos anthrōpōi）”**（38a）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/apology.html",
+              "readingNote": {
+                "title": "精读要点：苏格拉底宣称“我一无所知”，究竟是谦虚的讽刺，还是逻辑严密的认知划分？",
+                "summary": "苏格拉底的“无知（agnoia）”并非彻底的怀疑论——他明确持有“行不义必伤灵魂”等坚定道德信念，所否认的是拥有完美无瑕的“专家级定义知识”。",
+                "location": "Plato Apology 21b–d, 23a–b, 29b, 38a；Euthyphro 6e, 10a（欧绪弗洛困境）",
+                "closeReading": "细读《申辩》与早期定义对话（《欧绪弗洛》《拉凯斯》《卡尔米德》）须厘清两项核心机制：1）**诘问法（elenchus）的精确步骤**：对话者先提出一个核心道德定义命题 p（如“虔诚即神所喜爱者”）；苏格拉底再引导对方同意若干看似显然的辅助前提 q、r；随即推导出 q 与 r 合在一起蕴含“非 p”，从而迫使对话者面对自身信念系统的内在冲突（aporia）。诚如弗拉斯托斯指出，诘问法在纯逻辑上只证明了“p、q、r 不能同真”，却无法单靠否定便直接给出终极真理——然而在苏格拉底手中，它恰是清除虚妄自信的“灵魂手术”；2）**“无知”与“确信”的悖论化解（29b）**：他在《申辩》21d 宣称自己一无所知，却在 29b 斩钉截铁地说“我知道（oida）违背优于自己者并作恶是可耻的”；现代学者据此区分两种知识——苏格拉底缺乏的是像几何学家那样能无懈可击给出普遍本质定义的**“专家知识（epistēmē / technē）”**，却拥有历经无数轮诘问仍屹立不倒的**“辩证确信”**。",
+                "sources": [
+                  {
+                    "label": "SEP · Socrates §3.1–3.2",
+                    "url": "https://plato.stanford.edu/entries/socrates/"
+                  },
+                  {
+                    "label": "MIT Classics · Plato Apology",
+                    "url": "https://classics.mit.edu/Plato/apology.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "socrates:work:socratic-dialogues:sec:virtue-knowledge-akrasia",
+              "kind": "chapter",
+              "name": "《普罗泰戈拉》与《美诺》·德性即知识、否定意志软弱与无人故意作恶",
+              "title": "《苏格拉底早期见证》·《普罗泰戈拉》与《美诺》·德性即知识、否定意志软弱与无人故意作恶",
+              "location": "柏拉图《普罗泰戈拉》329c–333b（德性统一）、352a–358e（驳“被快乐征服”即否定 akrasia）；《美诺》77b–78b（无人欲求恶）、87c–89a（德性即知识）",
+              "text": "如果说诘问法是苏格拉底的方法论，那么**伦理理智主义（ethical intellectualism）**便是其最具颠覆性的实质主张。在柏拉图《普罗泰戈拉》（352a–358e）与《美诺》（77b–78b）中，苏格拉底公然挑战常人根深蒂固的直觉——人们常说自己“明明知道某事不好，却因管不住欲望而被快乐征服（即**意志软弱，akrasia**）”。苏格拉底反驳道：一切行动者所真正欲求的皆是自己认作“对自己真正有益之善”；没人会清醒地知道一件事将令自己痛苦毁灭却偏偏奔向它（《美诺》77d–78a）。所谓“被眼前快乐压倒”，实质是缺乏远近权衡的**“衡量技艺（metrētikē technē）”**，就像视觉错觉把近处小物体误看作比远处大物体更大（《普罗泰戈拉》356c–357e）。因此，**“无人明知为恶而故意作恶”**，一切恶行皆源于无知，而勇敢、节制、正义与虔诚等诸德性归根结底全都统一于一件事——**对真正善恶的明晰知识**。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/protagoras.html",
+              "readingNote": {
+                "title": "精读要点：苏格拉底真的相信“知道什么是善就一定能做到”吗？亚里士多德为何猛烈反击？",
+                "summary": "苏格拉底悖论在古典心灵哲学中投下了一枚重磅炸弹——它预设人类灵魂是彻底由理智驱动的统一体，而柏拉图中期与亚里士多德正是通过重构非理性欲望来反驳这一简化。",
+                "location": "Plato Protagoras 352b–358e, Meno 77b–78b；对照 Plato Republic IV 439e（灵魂三分）与 Aristotle NE VI.13 1144b17–30, VII.2 1145b21–27",
+                "closeReading": "精读这段伦理理智主义核心文本，需紧扣它在西方道德心理学史上的三重激荡：1）**“衡量技艺”与快乐主义的修辞策略（《普罗泰戈拉》353c–357e）**：苏格拉底在这里暂时借用大众的“善=最大长远快乐”前提来拆穿“被快乐征服”——如果你因贪吃小乐招致巨大病痛，那不是“被快乐打败”，而是“算错了账”（无知）；至于历史苏格拉底本人究竟是不是快乐主义者，学界普遍认为这只是归谬性的辩证前提，他在《高尔吉亚》中明确严批享乐主义；2）**柏拉图与亚里士多德的双重修正**：柏拉图在中期《理想国》卷四提出灵魂三分（理性、激情、欲望），承认非理性欲望可直接抗衡理性；亚里士多德更在《尼各马可伦理学》卷七第 2 章直斥苏格拉底否定意志软弱“公然违背明显现象（phainomena）”，又在卷六第 13 章指出苏格拉底把一切德性直接等同于理性知识（epistēmē）是错的，正确的说法应是“德性必然伴随实践智慧（phronēsis）”，且须靠习惯陶冶情感；3）**斯多葛学派的隔代回响**：尽管遭到亚里士多德批判，早期斯多葛（基提翁的芝诺与克律西波）却沿着苏格拉底一元理性灵魂之路走得更远，把一切失控激情彻底重构为理智自身的错误判断。",
+                "sources": [
+                  {
+                    "label": "SEP · Weakness of Will §2",
+                    "url": "https://plato.stanford.edu/entries/weakness-will/"
+                  },
+                  {
+                    "label": "SEP · Plato’s Shorter Ethical Works",
+                    "url": "https://plato.stanford.edu/entries/plato-ethics-shorter/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "socrates:work:socratic-dialogues:sec:crito-daimonion-law",
+              "kind": "chapter",
+              "name": "《克里同》与《申辩》·精灵声音（daimonion）、不以恶报恶与公民守法契约",
+              "title": "《苏格拉底早期见证》·《克里同》与《申辩》·精灵声音（daimonion）、不以恶报恶与公民守法契约",
+              "location": "柏拉图《申辩》31c–d & 40a–c（精灵声音）、29d（宁从神命不从人命）、32a–e（拒捕萨拉米斯的莱昂）；《克里同》49a–54d（绝不以恶报恶与法律拟人演说）",
+              "text": "苏格拉底的政治伦理展现出令后世震撼的双向锋芒。在《申辩》中，他提及伴随自己多年的神秘**“精灵声音（daimonion）”**（31c–d）：它从不命令他去做什么，只在他行将误入歧途（如卷入危险的党派政治）时发出**否定的劝阻**；他更举出自己曾冒死违抗三十僭主非法逮捕无辜者莱昂的铁证（32c–d），并当庭宣告若法庭以“从此停止哲学探究”为条件释放他，他宁可服从神命而不服从雅典人（29d）。然而在死刑前夜的《克里同》里，当老友克里同买通狱卒劝其越狱时，苏格拉底却断然拒绝：第一，他立下彻底颠覆希腊传统复仇观的绝对道德铁律——**“绝不应当行不义，即便遭受不义也绝不应当以不义报复不义”**（49b–d）；第二，他借拟人化的**“雅典法律（Nomoi）”**发声，论证公民既终生自愿留居雅典、享受法律抚育保护，便已与城邦缔结默示守法契约，面对不公判决只能“说服或服从”，而不可私自越狱摧毁法治根基（50a–54d）。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Plato/crito.html",
+              "readingNote": {
+                "title": "精读要点：《申辩》声称“拒从不义禁令”，《克里同》却坚持“绝不越狱”——两者自相矛盾吗？",
+                "summary": "《申辩》捍卫“绝不执行不义之令”的良心底线，《克里同》坚守“甘愿承受不公惩罚而不毁坏法治”的公民责任——二者共同奠定了西方公民不服从与法治伦理的经典框架。",
+                "location": "Plato Apology 29d, 31c–d, 32a–e, 40a–c；Crito 49a–e, 50a–52d",
+                "closeReading": "精读《申辩》与《克里同》之间的著名张力，可解锁西方政治哲学史上最深刻的一次辩论：1）**“服从良心”与“服从法律”何以并行不悖**：在三十僭主命他抓捕无辜公民莱昂时，服从命令将迫使苏格拉底亲自**行不义**（伤及自己灵魂），因此他公然拒从并做好赴死准备；相反，在《克里同》的狱中，法庭判决虽然冤枉了苏格拉底，但“接受死刑”只是**遭受不义**而非自己作恶，若为了保命而贿赂狱卒践踏城邦司法程序，反倒成了以不义报不义——“宁愿合法地承受冤屈，也绝不违法作恶”（这一逻辑后来深刻影响了梭罗、甘地与马丁·路德·金的和平公民不服从原则）；2）**“说服或服从（peithein ē poiein）”契约论的雏形（51b–52a）**：《克里同》借法律之口提出了西方历史上最早的默示社会契约论证，强调公民对法律负有比对父母更深的感恩与契约责任；3）**精灵声音（daimonion）与理性之关系**：苏格拉底在《申辩》40a–c 欣慰地注意到，整个受审与宣判过程中精灵声音竟一次也未阻拦他，由此借理性与宗教虔诚的双重确信坦然面对死亡。",
+                "sources": [
+                  {
+                    "label": "SEP · Socrates §3.3",
+                    "url": "https://plato.stanford.edu/entries/socrates/"
+                  },
+                  {
+                    "label": "MIT Classics · Plato Crito",
+                    "url": "https://classics.mit.edu/Plato/crito.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "socrates:work:socratic-dialogues:sec:xenophon-memorabilia",
+              "kind": "chapter",
+              "name": "色诺芬《回忆苏格拉底》·自制（enkrateia）、实践善与另一重历史见证",
+              "title": "《苏格拉底早期见证》·色诺芬《回忆苏格拉底》·自制（enkrateia）、实践善与另一重历史见证",
+              "location": "色诺芬《回忆苏格拉底》（Memorabilia）1.1–2（为虔敬与师德辩护）、1.5 & 4.5（自制即德性之基石）、2.1（赫拉克勒斯在岔路口寓言）、3.8–9（善即有益与德性即智慧）",
+              "text": "若只读柏拉图，极易遗漏古代世界另一幅极具历史分量的苏格拉底肖像——雅典将领兼史家**色诺芬**的《回忆苏格拉底》（*Memorabilia*，四卷）。全书开篇（1.1–2）以务实直白的史家笔法逐条反驳起诉书，证明苏格拉底严格遵行城邦祭祀、从不空谈天体玄思，更以身作则将青年引向节制与孝友。与柏拉图偏重抽象定义与逻辑悖论不同，色诺芬笔下的苏格拉底将**“自制（enkrateia）”**——即掌控饮食、情欲、睡眠与逸乐冲动的能力——高举为**“一切德性的基石”**（1.5.4；4.5.1–12）：唯独不受肉体欲望奴役的人才能真正自由、胜任公职并有益于朋友。卷二第 1 章更借智者普罗狄库斯的经典寓言**“赫拉克勒斯在岔路口”**，展现苏格拉底劝导享乐派弟子阿里斯提波弃绝柔弱逸乐、走上艰苦卓绝的德性之途——正是在雅典书店读到这一卷，年轻的基提翁的芝诺才毅然踏上了创立斯多葛学派的道路（DL 7.2–3）。",
+              "editorialPassage": true,
+              "reference": "https://www.gutenberg.org/ebooks/1177",
+              "readingNote": {
+                "title": "精读要点：色诺芬笔下的“实践导师苏格拉底”是庸俗化改写，还是补全历史真相的珍贵拼图？",
+                "summary": "20 世纪学界曾一度轻视色诺芬缺乏哲学深度，但近年研究重估了《回忆苏格拉底》的独立价值：它不仅揭示了苏格拉底日常德性操练的另一面，更是理解犬儒派与斯多葛派起源的关键桥梁。",
+                "location": "Xenophon Memorabilia 1.1.1–20, 1.5.1–6, 2.1.21–34, 3.8.1–7, 3.9.4–5, 4.5.1–12",
+                "closeReading": "对照阅读色诺芬《回忆苏格拉底》与柏拉图早期对话，能收获三项极佳的学术洞察：1）**理智主义 vs 实践自制的细微张力**：柏拉图《普罗泰戈拉》几乎把“意志软弱”全盘消解为认知失算，色诺芬则在 3.9.4–5 同样记录苏格拉底不区分智慧与节制，却又在 1.5 与 4.5 极其看重通过日常克苦锻炼去克服非理性欲望（*enkrateia*）——这说明历史上的苏格拉底既重视理性辨析，又以近乎斯巴达式的身体清苦自律（赤足行雪、粗衣淡饭）闻名雅典；2）**“善与美即合乎目的之有益”（3.8 & 4.6）**：色诺芬记述苏格拉底在答阿里斯提波时提出颇具功能主义色彩的观点——“粪筐若好用便是美的，金盾若无用便是丑的”，展现了他贴近工匠技艺的实用思维；3）**希腊化伦理学的真正源头**：早期犬儒派（安提斯泰尼、第欧根尼）与斯多葛派（芝诺、爱比克泰德）心目中的苏格拉底，恰恰高度融汇了色诺芬式的安贫自足（*autarkeia*）与柏拉图式的辩证刚毅。",
+                "sources": [
+                  {
+                    "label": "SEP · Socrates §2.2 Xenophon",
+                    "url": "https://plato.stanford.edu/entries/socrates/"
+                  },
+                  {
+                    "label": "Project Gutenberg · Xenophon Memorabilia",
+                    "url": "https://www.gutenberg.org/ebooks/1177"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -36321,19 +39041,65 @@ window.philosophyAtlasData = {
       "dates": "约前624–约前546",
       "era": "ancient",
       "domain": "metaphysics",
-      "maturity": "catalog",
-      "summary": "西方哲学传统公认的开端人物。泰勒斯摆脱神谱叙事，主张以单一自然质料（水）解释万物生成与大地承托，并开启了从自然内部追问普遍原理的理性探究。",
+      "maturity": "deep",
+      "summary": "小亚细亚爱奥尼亚米利都学派的开创者，亦被亚里士多德确立为西方自然哲学的首位奠基人。他并未留下传世亲笔著作，其学说全赖后世古代见证保存。泰勒斯打破赫西俄德式的神谱创世叙事，提出以单一自然质料“水”作为万物生灭背后的恒常本原，并以磁石吸铁论证灵魂是内在运动因，结合日食预测与几何实测，标志着人类从神话解释跨入以自然本身说明自然的理性探究门槛。",
+      "scopeNote": "泰勒斯本人未留存任何经核实的亲笔著作（Diels-Kranz 所录 DK 11 B1–B4 残篇均被学界判定为伪作或存疑），故本条目严格区分“亲笔原典”与“古代见证（Testimonia）”，绝不伪造不存之整书。全部精读围绕现存最可靠的 DK 11 A 见证展开，核心依据包括亚里士多德《形而上学》第一卷第 3 章（983b6–27）、《论天》第二卷第 13 章（294a28–33）、《论灵魂》第一卷第 2 与第 5 章（405a19–21, 411a7–8）、《政治学》第一卷第 11 章（1259a6–18），以及希罗多德《历史》1.74、柏拉图《泰阿泰德篇》174a、普罗克洛《欧几里得评注》（转引欧德摩斯《几何史》）与第欧根尼·拉尔修《名哲言行录》1.22–44。",
       "source": "https://plato.stanford.edu/entries/presocratics/",
+      "additionalSources": [
+        {
+          "label": "IEP · Thales of Miletus",
+          "url": "https://iep.utm.edu/thales/"
+        },
+        {
+          "label": "SEP · Doxography of Ancient Philosophy",
+          "url": "https://plato.stanford.edu/entries/doxography-ancient/"
+        },
+        {
+          "label": "SEP · Ancient Theories of Soul",
+          "url": "https://plato.stanford.edu/entries/ancient-soul/"
+        },
+        {
+          "label": "MacTutor · Thales of Miletus",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Thales/"
+        }
+      ],
+      "corpus": {
+        "note": "泰勒斯无传世著作（古代虽偶有《航海天文学》等托名记载，亚里士多德在《形而上学》A.3 与《论灵魂》I.2 中均以“据传”“人们说”审慎转述其说）。标准学术引证以 H. Diels & W. Kranz《前苏格拉底残篇》（Die Fragmente der Vorsokratiker, DK 11 A1–A23）与 André Laks & Glenn W. Most《早期希腊哲学》（Early Greek Philosophy, Loeb Classical Library Vol. II / LCL 525, THAL.）为准；经典注疏参考 G. S. Kirk, J. E. Raven & M. Schofield《前苏格拉底哲学家》（KRS）与 Patricia Curd《前苏格拉底读本》。",
+        "references": [
+          {
+            "label": "SEP · Presocratic Philosophy",
+            "url": "https://plato.stanford.edu/entries/presocratics/"
+          },
+          {
+            "label": "IEP · Thales of Miletus",
+            "url": "https://iep.utm.edu/thales/"
+          },
+          {
+            "label": "MIT Classics · Aristotle, Metaphysics Book I (983b)",
+            "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+          },
+          {
+            "label": "MIT Classics · Aristotle, On the Soul Book I (405a, 411a)",
+            "url": "https://classics.mit.edu/Aristotle/soul.1.i.html"
+          }
+        ]
+      },
       "keywords": [
-        "本原",
-        "水",
-        "自然解释"
+        "水为本原",
+        "自然主义转向",
+        "万物充满神灵",
+        "磁石灵魂说",
+        "前585年日食",
+        "几何比例实测"
+      ],
+      "featuredWorkTitles": [
+        "泰勒斯古代见证与传述"
       ],
       "themes": [
         {
           "id": "thales:theme:arche",
           "title": "万物本原与自然解释",
-          "guide": "泰勒斯追问纷繁变化背后恒常不变的根基，以“水”作为万物生成与维系的自然本原，标志从神话宇宙论向自然哲学的历史转折。",
+          "guide": "泰勒斯跳出荷马与赫西俄德诉诸神祇婚配与恩怨的创世叙事，首次在自然内部追问纷繁变化背后恒常不变的统一根基。他以“水”为万物生成与维系的质料本原，并主张大地浮于水上以解释地震等自然现象，将宇宙还原为可经观察与推论理解的统一自然秩序。",
           "workIds": [
             "thales:work:testimonia"
           ]
@@ -36341,24 +39107,173 @@ window.philosophyAtlasData = {
         {
           "id": "thales:theme:soul-motion",
           "title": "灵魂与运动因",
-          "guide": "借磁石吸铁的现象推论“万物充满神明”，将灵魂理解为引发运动的内在动力，为早期希腊自然学中质料与动力的统一埋下伏笔。",
+          "guide": "面对单一质料自身何以产生运动的隐忧，泰勒斯由磁石吸铁与琥珀引物等经验现象出发，推断“磁石有灵魂”乃至“万物充满神灵”。这种被后世称为“物活论”（hylozoism）的思路把灵魂界定为引发运动的内在动力，使质料与活力在早期希腊自然学中尚未割裂。",
+          "workIds": [
+            "thales:work:testimonia"
+          ]
+        },
+        {
+          "id": "thales:theme:geometry-astronomy",
+          "title": "日食预测、几何实测与理性论证门槛",
+          "guide": "泰勒斯将巴比伦天文观测记录与埃及土地丈量技术转化为追求普遍规律的理性探究：他据称预报了前 585 年日食、借影长比例测算金字塔高度与海上船距，并初步触及等腰三角形底角相等、直径平分圆等几何命题，为希腊哲学确立了从经验技艺跃向普遍证明的开端。",
           "workIds": [
             "thales:work:testimonia"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "thales:theme:arche",
+          "to": "thales:theme:soul-motion",
+          "label": "动力补足",
+          "note": "单凭“水”作为惰性质料难以说明万物何以自行变化；泰勒斯以磁石吸铁与“万物充满神灵”赋予自然质料内在的运动与生命活力。"
+        },
+        {
+          "from": "thales:theme:geometry-astronomy",
+          "to": "thales:theme:arche",
+          "label": "方法奠基",
+          "note": "把日食、地震与几何比例纳入可预测、可推演的自然规律框架，正是泰勒斯敢于摒弃神谱叙事、追问单一自然本原的认识前提。"
+        },
+        {
+          "from": "thales:theme:arche",
+          "to": "thales:theme:geometry-astronomy",
+          "label": "祛魅贯通",
+          "note": "万物共享同一自然根基的信念，使天象异变与大地构造不再是神明任意喜怒的征兆，而成为可借观察与推理把握的规律对象。"
+        }
+      ],
       "works": [
         {
           "id": "thales:work:testimonia",
           "title": "泰勒斯古代见证与传述",
-          "aliases": [],
-          "year": "前6世纪（后世转述）",
-          "maturity": "guided",
-          "description": "汇总亚里士多德、希罗多德与第欧根尼·拉尔修关于泰勒斯本原说、日食预测及几何测量的早期核心见证。",
-          "attribution": "本人未留存著作，主要见亚里士多德《形而上学》第一卷与《论灵魂》",
-          "readingNote": null,
-          "sections": []
+          "aliases": [
+            "Thales Testimonia (DK 11 A)",
+            "米利都的泰勒斯见证集"
+          ],
+          "year": "前6世纪（后世见证）",
+          "maturity": "deep",
+          "description": "全面汇整亚里士多德、希罗多德、柏拉图、普罗克洛与第欧根尼·拉尔修保存的泰勒斯古代见证（DK 11 A），涵盖“水为本原”宇宙论、磁石灵魂说与“万物充满神灵”命题，以及前 585 年日食预测、橄榄榨油机轶事与几何命题传述。",
+          "attribution": "本人无传世亲笔著作；全部可靠文本为后世古代见证（DK 11 A），严禁将后世托名残篇当作原书",
+          "edition": "Diels-Kranz DK 11 A1–A23（无可靠 B 残篇）；Laks-Most, Early Greek Philosophy Vol. II (LCL 525, THAL.)；Kirk-Raven-Schofield 第 2 章",
+          "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+          "catalog": "https://iep.utm.edu/thales/",
+          "additionalSources": [
+            {
+              "label": "SEP · Presocratic Philosophy",
+              "url": "https://plato.stanford.edu/entries/presocratics/"
+            },
+            {
+              "label": "Curd · A Presocratics Reader (PDF)",
+              "url": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf"
+            }
+          ],
+          "readingNote": {
+            "title": "文献导读：如何透过亚里士多德的“四因透镜”还原没有传世著作的泰勒斯？",
+            "summary": "泰勒斯没有任何可靠亲笔残篇流传，我们今天读到的“哲学之父”形象很大程度上经由亚里士多德的哲学史建构与古代学说史（doxography）筛选而来。",
+            "location": "DK 11 A1–A23；LM Vol. II (LCL 525) THAL. P/D/R",
+            "closeReading": "阅读泰勒斯见证时必须始终保持两层文献警觉：1）**严格区分 DK A 与 B**：Diels-Kranz 对前苏格拉底文献以 A 标“古代见证（转述）”、以 B 标“原话残篇”，而泰勒斯名下几乎全部可靠史料都属于 A 类二手记述，连亚里士多德在《形而上学》A.3 与《论灵魂》I.2 也频频用“据传”（phasi）表示自己并未读过泰勒斯亲笔著作；2）**剥离亚里士多德的概念回溯**：亚里士多德把泰勒斯塑造成“质料因哲学创始人”，并用自己成熟的“本原（archē）”“实体（ousia）”框架去归纳其“水说”；但即便扣除这层哲学史包装，泰勒斯以可观察的自然物替代人格神来追问世界统一根基、并用几何与周期规律说明天象大地的思想转向，仍无可争议地构成了西方自然哲学的真正起点。",
+            "sources": [
+              {
+                "label": "IEP · Thales of Miletus §1–2",
+                "url": "https://iep.utm.edu/thales/"
+              },
+              {
+                "label": "SEP · Doxography of Ancient Philosophy",
+                "url": "https://plato.stanford.edu/entries/doxography-ancient/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "thales:work:testimonia:sec:water-arche",
+              "kind": "chapter",
+              "name": "DK 11 A12、A14 · “水为本原（archē）”与自然主义转向",
+              "title": "《泰勒斯古代见证与传述》DK 11 A12、A14 · “水为本原（archē）”与自然主义转向",
+              "location": "DK 11 A12（亚里士多德《形而上学》A.3 983b6–27）；DK 11 A14（《论天》II.13 294a28–33）",
+              "text": "亚里士多德在《形而上学》第一卷第 3 章（983b20）明确将泰勒斯称为“这类（探求质料本原之）哲学的创始人”，记录其核心主张为**万物之本原（archē）是水**，并因此宣称**大地浮在水上**（《论天》294a28–33 更补充他如木块浮水般理解大地的静止，后世塞涅卡还转述他据此以水波晃动解释地震而非波塞冬震怒）。亚里士多德推测泰勒斯之所以选定水，是观察到一切生物的滋养皆呈湿润、热本身亦由湿气生成并赖之维系，且万物种子皆具湿润本性。这一命题的划时代意义不在结论本身，而在于它首次抛弃“神祇生殖谱系”，改以**可感、统一、内在的自然原则**回答“万物从何而来、又由何构成”。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+              "readingNote": {
+                "title": "精读要点：泰勒斯的“水”与近东创世神话里的“原始大洋”究竟差在哪里？",
+                "summary": "表面上巴比伦史诗与荷马“俄刻阿诺斯”也讲万物出于水，但泰勒斯的突破在于把水从人格神祇还原为贯穿当下一切事物的自然质料。",
+                "location": "Aristotle, Metaphysics A.3 983b6–27 (DK 11 A12); De Caelo II.13 294a28–33 (DK 11 A14)",
+                "closeReading": "细读 DK 11 A12 与 A14 须把握三处关键辨析：1）**神谱与自然学的根本分野**：荷马笔下的俄刻阿诺斯与泰西斯是可生育、可发怒的原始神，而泰勒斯的水是去人格化的自然要素——亚里士多德特意提醒，他推测泰勒斯基于“滋养与种子皆湿润”的经验观察立论，意味着该主张是**可被讨论、检验与反驳的理性假说**（事实上弟子阿那克西曼德旋即提出反驳）；2）**“浮于水上”的理论破绽**：亚里士多德在《论天》294a28–33 敏锐追问“若大地靠水托住，水又靠什么托住？”，这一无限倒退难题直接激发了阿那克西曼德“大地悬空”的几何突破；3）**术语审慎**：“archē”作为哲学专名更可能定型于阿那克西曼德或亚里士多德，泰勒斯本人的直觉重在“一切变化底下保持同一的源头与基底”。",
+                "sources": [
+                  {
+                    "label": "MIT Classics · Aristotle, Metaphysics Book I",
+                    "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+                  },
+                  {
+                    "label": "MIT Classics · Aristotle, On the Heavens Book II",
+                    "url": "https://classics.mit.edu/Aristotle/heavens.2.ii.html"
+                  },
+                  {
+                    "label": "IEP · Thales of Miletus §3",
+                    "url": "https://iep.utm.edu/thales/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "thales:work:testimonia:sec:soul-magnet",
+              "kind": "chapter",
+              "name": "DK 11 A22 · “万物充满神灵”与磁石灵魂说",
+              "title": "《泰勒斯古代见证与传述》DK 11 A22 · “万物充满神灵”与磁石灵魂说",
+              "location": "DK 11 A22（亚里士多德《论灵魂》I.2 405a19–21、I.5 411a7–8）；DK 11 A1（第欧根尼·拉尔修 1.24）",
+              "text": "若泰勒斯仅提出单一质料“水”，他便立刻面临“死寂质料如何自行运动变化”的难题。亚里士多德在《论灵魂》I.2（405a19–21）审慎转述：“据人们关于泰勒斯的记述来看，他也似乎把灵魂理解为某种**引发运动者（kinētikon ti）**，因为他曾说**磁石具有灵魂，因为它能使铁运动**。”第欧根尼·拉尔修（1.24）进一步补充他还以琥珀摩擦吸引轻物为例，推论无生命物体中同样蕴藏灵魂。紧接着在《论灵魂》I.5（411a7–8），亚里士多德将泰勒斯那句著名断语——**“万物充满神灵（panta plērē theōn）”**——直接与“灵魂混布于整个宇宙之中”相联系，显示泰勒斯尚未将“物质”与“动力/生命”割裂为二元对立。",
+              "editorialPassage": true,
+              "reference": "https://classics.mit.edu/Aristotle/soul.1.i.html",
+              "readingNote": {
+                "title": "精读要点：“万物充满神灵”是退回多神迷信，还是自然主义的“物活论”宣言？",
+                "summary": "泰勒斯并非在石块里安置奥林匹斯小神，而是以“灵魂即自发运动之因”解释自然界普遍存在的内在动力与秩序。",
+                "location": "Aristotle, De Anima I.2 405a19–21 & I.5 411a7–8 (DK 11 A22)",
+                "closeReading": "理解 DK 11 A22 需避免两种相反的时代错置：1）**不可将其误读为原始泛灵迷信**：泰勒斯的推论走的是典型的**经验归纳路径**——从“能自主引发运动者必具灵魂（生命原则）”出发，观察到看似僵死的磁石与琥珀竟能隔空牵动铁屑，于是把运动能力扩及整个自然界，使“神性/灵魂”内化为自然自身永不枯竭的动力源泉；2）**不可用近代笛卡尔机械论强套米利都自然学**：在恩培多克勒（爱与争）与阿那克萨戈拉（努斯）正式把“动力因”从“质料”中抽离之前，米利都早期自然哲学普遍持**物活论（hylozoism）**立场——基本自然质料本身便是鲜活、永恒、自我运动的；故“万物充满神灵”与“水为本原”非但毫不冲突，反而是同一自然观的两翼。",
+                "sources": [
+                  {
+                    "label": "MIT Classics · Aristotle, On the Soul Book I",
+                    "url": "https://classics.mit.edu/Aristotle/soul.1.i.html"
+                  },
+                  {
+                    "label": "SEP · Ancient Theories of Soul §2",
+                    "url": "https://plato.stanford.edu/entries/ancient-soul/"
+                  },
+                  {
+                    "label": "IEP · Thales of Miletus §5",
+                    "url": "https://iep.utm.edu/thales/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "thales:work:testimonia:sec:eclipse-geometry",
+              "kind": "chapter",
+              "name": "DK 11 A5、A10–A11、A20 · 日食预测、几何测量与理性论证门槛",
+              "title": "《泰勒斯古代见证与传述》DK 11 A5、A10–A11、A20 · 日食预测、几何测量与理性论证门槛",
+              "location": "DK 11 A5（希罗多德《历史》1.74）；DK 11 A10（亚里士多德《政治学》I.11 1259a6–18）；DK 11 A11 & A20（普罗克洛《欧几里得评注》65,3 & 352,14）",
+              "text": "除宇宙本原说外，古代见证集中勾勒了泰勒斯将自然规律运用于天文、几何与城邦实践的智者形象。希罗多德（《历史》1.74，DK 11 A5）记载他在吕底亚与米底交战前成功预告了**前 585 年 5 月 28 日的日食**（仅划定发生年份），迫使交战双方停战缔约；普罗克洛转引欧德摩斯《几何史》（DK 11 A11、A20），称泰勒斯游历埃及后把几何学引入希腊，借相似三角形与影长比例测算金字塔高度与海上船只距离，并确立了“直径平分圆”“等腰三角形底角相等”“对顶角相等”等基本定理。至于柏拉图《泰阿泰德篇》174a“仰望星空坠井”与亚里士多德《政治学》1259a（DK 11 A10）“预判丰收垄断橄榄榨油机”两则对照轶事，则折射出古典时代对理论沉思与实用智慧的双重想象。",
+              "editorialPassage": true,
+              "reference": "https://mathshistory.st-andrews.ac.uk/Biographies/Thales/",
+              "readingNote": {
+                "title": "精读要点：从埃及土地丈量到希腊普遍定理——泰勒斯真的用公理证明了几何定理吗？",
+                "summary": "现代科学史考证显示泰勒斯不太可能掌握现代意义上的精确日食预报或欧几里得公理证明，但他完成的是从“个案算术配方”向“一般空间规律”的关键跃迁。",
+                "location": "Herodotus 1.74 (DK 11 A5); Aristotle, Politics I.11 1259a6–18 (DK 11 A10); Proclus, In Euclidem (DK 11 A11, A20)",
+                "closeReading": "审慎研读这组见证能帮我们穿透后世神话化光环：1）**日食预测的历史边界（DK 11 A5）**：前 6 世纪小亚细亚尚无足以预测特定地点日全食的球面几何模型，学界普遍认为泰勒斯是利用巴比伦数百年积累的食周周期表（如 18 年沙罗周期或 223 个朔望月周期）推断当年可能发生日食，而其哲学意义在于宣告天象灾异服从可计算周期而非神明示警；2）**几何学质的飞跃（DK 11 A11, A20）**：古埃及与巴比伦数学长于具体土地面积与仓容的数值配方，而普罗克洛所引欧德摩斯强调泰勒斯“时而偏于一般，时而偏于经验直观”，恰恰说明他站在从**具体测绘经验**跨向**普遍几何关系（如一切等腰三角形皆底角相等）**的历史门槛上；3）**坠井与榨油机之辩（DK 11 A9–A10）**：这两则相反轶事共同奠定了“哲学家不以牟利为目的，却并非无力洞悉世务”的古典自我辩护范式。",
+                "sources": [
+                  {
+                    "label": "MacTutor · Thales of Miletus",
+                    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Thales/"
+                  },
+                  {
+                    "label": "IEP · Thales of Miletus §6–7",
+                    "url": "https://iep.utm.edu/thales/"
+                  },
+                  {
+                    "label": "SEP · Presocratic Philosophy §2.1",
+                    "url": "https://plato.stanford.edu/entries/presocratics/"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -39007,51 +41922,266 @@ window.philosophyAtlasData = {
       "shortName": "基提翁的芝诺",
       "latin": "Zeno of Citium",
       "aliases": [
-        "斯多葛学派创立者"
+        "斯多葛学派创立者",
+        "斯多亚学派创始人"
       ],
       "born": -334,
       "died": -262,
       "dates": "约前334–约前262",
       "era": "ancient",
       "domain": "ethics",
-      "maturity": "catalog",
-      "summary": "斯多葛学派的创立者。他在雅典彩绘柱廊讲学，将逻辑、自然学与伦理学整合为有机整体，提出“顺应自然（即理性）生活”，确立唯有德性本身是善、其余外物皆属无所谓（indifferents）的刚毅伦理。",
+      "maturity": "deep",
+      "summary": "斯多葛学派的创立者与希腊化体系哲学的奠基人。他生于塞浦路斯基提翁的腓尼基商贾之家，遇海难流落雅典后受色诺芬《回忆苏格拉底》感召，先后师从犬儒派克拉特斯、麦加拉派斯底尔波与学园派波勒蒙，约前 300 年在雅典彩绘柱廊（Stoa Poikile）独立开坛讲学。他首次将逻辑学、物理学与伦理学锻造成有机整体，以“把握性表象”锚定确定知识、以贯穿万物的“主动逻各斯与匠作之火”解释宇宙，并确立“顺应自然生活、唯有德性是善”的刚毅伦理与超越城邦壁垒的世界公民理想。",
+      "scopeNote": "基提翁的芝诺生前著述颇丰（第欧根尼·拉尔修卷七第 4 节列有《理想国》《论顺应自然的生活》《论冲动》《论激情》《论合宜行为》等近二十种书目），然而其全部原著均已散佚，无一完整传世。现代学术重建严格依托汉斯·冯·阿尼姆（Hans von Arnim）编纂的《早期斯多葛残篇集》第一卷（SVF I）以及朗与塞德利（Long & Sedley）《希腊化哲学家》所收二手见证与引文，主要见于第欧根尼·拉尔修《名哲言行录》卷七、西塞罗《学园派论争录》《论善恶之极》、斯托拜乌斯《选集》、普鲁塔克与塞克斯都·恩披里柯。研读时须谨慎区分芝诺本人的早期构想（如受犬儒派启发甚深的《理想国》与较简朴的“一致生活”定义）与后继学派领袖克莱安忒斯、克律西波的系统化扩展。",
       "source": "https://plato.stanford.edu/entries/stoicism/",
+      "additionalSources": [
+        {
+          "label": "IEP · Stoicism",
+          "url": "https://iep.utm.edu/stoicism/"
+        },
+        {
+          "label": "IEP · Stoic Philosophy of Mind",
+          "url": "https://iep.utm.edu/stoicmind/"
+        },
+        {
+          "label": "IEP · Stoic Ethics",
+          "url": "https://iep.utm.edu/stoiceth/"
+        },
+        {
+          "label": "SEP · Cosmopolitanism",
+          "url": "https://plato.stanford.edu/entries/cosmopolitanism/"
+        }
+      ],
+      "corpus": {
+        "note": "基提翁的芝诺无完整原著存世，标准残篇与见证汇编为 Hans von Arnim 编 Stoicorum Veterum Fragmenta（简称 SVF）第一卷（Zeno et Zenonis discipuli，Teubner 1905）；当代哲学研究通行 A. A. Long & D. N. Sedley 编注《希腊化哲学家》（The Hellenistic Philosophers，Cambridge UP 1987，简称 LS）与 Brad Inwood & L. P. Gerson 编译《希腊化哲学导读读本》（Hackett）；主要传记与学说综述来源为第欧根尼·拉尔修《名哲言行录》卷七（DL 7.1–160，T. Dorandi 剑桥校本 / R. D. Hicks 洛布双语本）。中文可参看马永翔等译《名哲言行录》、包利民与石敏敏相关希腊化哲学研究。",
+        "references": [
+          {
+            "label": "SEP · Stoicism 主条目",
+            "url": "https://plato.stanford.edu/entries/stoicism/"
+          },
+          {
+            "label": "LacusCurtius · 第欧根尼·拉尔修卷七《芝诺传》（Hicks 洛布英译全文）",
+            "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/7/Zeno*.html"
+          },
+          {
+            "label": "IEP · Stoicism",
+            "url": "https://iep.utm.edu/stoicism/"
+          },
+          {
+            "label": "IEP · Stoic Ethics",
+            "url": "https://iep.utm.edu/stoiceth/"
+          }
+        ]
+      },
       "keywords": [
+        "把握性表象",
+        "主动逻各斯",
+        "匠作之火",
         "顺应自然",
         "德性唯一善",
-        "世界公民"
+        "世界公民理想国"
+      ],
+      "featuredWorkTitles": [
+        "理想国与早期斯多葛残篇"
       ],
       "themes": [
         {
-          "id": "zeno-citium:theme:nature-virtue",
-          "title": "顺应自然与德性自足",
-          "guide": "宇宙由普遍理性（逻各斯）贯通，人的幸福不依赖财富、名声或际遇，而完全在于使自身理性与宇宙自然秩序相一致。",
+          "id": "zeno-citium:theme:impressions-passions",
+          "title": "把握性表象与情感克制",
+          "guide": "针对怀疑论对感官可靠性的挑战，芝诺以“把握性表象（phantasia katalēptikē）”作为真理标准，并用张开手掌到双手紧握拳头的著名譬喻阐明从印象、同意、把握到绝对稳固之知识（epistēmē）的四级阶梯；同时把一切失控激情诊断为理智的过度冲动与错误同意，从而奠定了斯多葛认识论与情感治理的统一根基。",
           "workIds": [
             "zeno-citium:work:stoic-fragments"
           ]
         },
         {
-          "id": "zeno-citium:theme:impressions-passions",
-          "title": "把握性表象与情感克制",
-          "guide": "将非理性激情诊断为对表象的错误理性同意，主张借明晰认识与审慎同意培育不动心与内在自由。",
+          "id": "zeno-citium:theme:logos-cosmic-fire",
+          "title": "主动逻各斯、匠作之火与决定论宇宙",
+          "guide": "吸收赫拉克利特的宇宙之火并改铸为严密的一元物质论，芝诺断言唯有物体能作用于他物或承受作用，将宇宙分解为无质的被动质料与贯穿一切的“主动原则”——即神圣理性（逻各斯）和充满生机的“匠作之火（pyr technikon）”。万物依严格因果命运链条生生不息，并在周期性宇宙大火（ekpyrōsis）后复归原初神火、重演新生。",
+          "workIds": [
+            "zeno-citium:work:stoic-fragments"
+          ]
+        },
+        {
+          "id": "zeno-citium:theme:nature-virtue",
+          "title": "顺应自然与德性唯一善",
+          "guide": "继承苏格拉底“德性即幸福之唯一充分条件”的刚毅立场，芝诺将人生终极目的（telos）界定为“和谐一致地生活”即“顺应自然（宇宙与人类理性）生活”。他严格划定三类价值：唯有德性本身是善、唯有恶行是恶，而健康、财富与生死等外物皆属“无所谓物（adiaphora）”，但又极富创造性地在其中区分“优先选择者”与“拒斥者”，从而调和犬儒派的激进苦行与现实伦理选择。",
+          "workIds": [
+            "zeno-citium:work:stoic-fragments"
+          ]
+        },
+        {
+          "id": "zeno-citium:theme:stoic-republic",
+          "title": "《理想国》与超越城邦的贤人共同体",
+          "guide": "青年时期深受犬儒师承影响，芝诺写下极具颠覆性的《理想国》（当时讥称其“写在狗尾巴上”），与柏拉图《理想国》的等级城邦针锋相对：他设想一个完全由贤人构成、不再受地域城邦割裂的理性共同体，废除神庙、法庭、体育馆、货币与血缘等级，唯有爱神（Eros）与共同理性维系公民间的平等友爱，为西方世界主义（Cosmopolitanism）点亮第一盏灯火。",
           "workIds": [
             "zeno-citium:work:stoic-fragments"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "zeno-citium:theme:impressions-passions",
+          "to": "zeno-citium:theme:nature-virtue",
+          "label": "理智护德",
+          "note": "只有在认识论上能清晰识别“把握性表象”、绝不向虚假价值表象轻率给出同意，人在伦理上才能根除失控激情，守住德性唯一善的内在不动心。"
+        },
+        {
+          "from": "zeno-citium:theme:logos-cosmic-fire",
+          "to": "zeno-citium:theme:nature-virtue",
+          "label": "宇宙奠基",
+          "note": "“顺应自然生活”之所以必然等同于合乎德性的理性生活，根源在于自然本身由神圣主动的“逻各斯”所贯通，人的理性正是宇宙逻各斯的分株。"
+        },
+        {
+          "from": "zeno-citium:theme:nature-virtue",
+          "to": "zeno-citium:theme:stoic-republic",
+          "label": "由德及邦",
+          "note": "当德性与普遍理性成为衡量人际归属的唯一尺度，传统城邦的血统、疆界、财富与强制司法便失去绝对权威，伦理自足自然推展出超越希腊与蛮族之分的贤人世界城邦。"
+        },
+        {
+          "from": "zeno-citium:theme:logos-cosmic-fire",
+          "to": "zeno-citium:theme:impressions-passions",
+          "label": "身心同质",
+          "note": "因为灵魂与外物同属物理实体，外界对象得以在灵魂的指导原则（hēgemonikon）上压印出真实的物理印痕（表象），使认识论与自然物理学严丝合缝。"
+        }
+      ],
       "works": [
         {
           "id": "zeno-citium:work:stoic-fragments",
           "title": "理想国与早期斯多葛残篇",
-          "aliases": [],
+          "aliases": [
+            "Zeno Fragments (SVF I)",
+            "早期斯多葛残篇（SVF I）",
+            "Politeia"
+          ],
           "year": "约前300",
-          "maturity": "guided",
-          "description": "勾勒超越城邦壁垒的世界公民理想、理性自然秩序与斯多葛伦理核心命题。",
-          "attribution": "原著散佚，主要经第欧根尼·拉尔修、普鲁塔克与西塞罗保存（SVF）",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "基提翁的芝诺现存全部思想见证与残篇的体系化精读入口，涵盖其逻辑认识论（把握性表象与手掌譬喻）、自然物理学（二原则与匠作之火）、伦理学（顺应自然与优先无所谓物）及极具激进色彩的政治残篇《理想国》。所有章节严格以 SVF I 与第欧根尼·拉尔修卷七、西塞罗、普鲁塔克、塞克斯都的二手传述为据，不伪造完整原著形态。",
+          "attribution": "芝诺全部原著已散佚，现存文本全系后世传述与残篇引文（SVF I，主要源自第欧根尼·拉尔修卷七、西塞罗、普鲁塔克、斯托拜乌斯与塞克斯都·恩披里柯）",
+          "edition": "标准残篇汇编：H. von Arnim, Stoicorum Veterum Fragmenta Vol. I (SVF I, 1905)；现代英译评注本：A. A. Long & D. N. Sedley, The Hellenistic Philosophers (1987)；传记主源：Diogenes Laertius Book VII",
+          "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/7/Zeno*.html",
+          "catalog": "https://plato.stanford.edu/entries/stoicism/",
+          "readingNote": {
+            "title": "全编导读：为何说芝诺把哲学塑造成“果园”或“活体”，且阅读残篇时绝不能混淆芝诺与后世斯多葛？",
+            "summary": "早期斯多葛将哲学比作围墙（逻辑）、土壤树木（自然学）与果实（伦理学）不可分割的果园，而辨读芝诺残篇的首要功课，是在二手转述中准确剥离出芝诺原初的开创性概念。",
+            "location": "SVF I 1–332；DL 7.1–160（哲学三分支譬喻见 DL 7.40）",
+            "closeReading": "进入基提翁的芝诺思想世界，必须先确立两项方法论自觉：1）**二手残篇的文献审慎**：与拥有大部头传世全集的塞涅卡或马可·奥勒留截然不同，我们今天看到的芝诺话语几乎全经由数百年后的敌友双边作者转引——包括友善的传记家第欧根尼·拉尔修、折衷的西塞罗，以及怀有论战敌意的怀疑论者塞克斯都与柏拉图派普鲁塔克；因此须结合 SVF I 编号与上下文辨别原意，不能把后世克律西波（SVF II–III）高度繁复的命题逻辑全盘倒推回芝诺；2）**三学科的有机整体性（DL 7.40）**：芝诺及其后继者常用“鸡蛋”（蛋壳=逻辑、蛋白=伦理、蛋黄=自然学，或互换）与“活体”（骨骼肌腱=逻辑、血肉=伦理、灵魂=自然学）来说明三部分彼此支撑——认识论确立不误的同意机制，物理学揭示宇宙即理性整体，伦理学与政治《理想国》则是这一理性的生命落脚点。",
+            "sources": [
+              {
+                "label": "SEP · Stoicism §1–2",
+                "url": "https://plato.stanford.edu/entries/stoicism/"
+              },
+              {
+                "label": "LacusCurtius · Diogenes Laertius VII (Zeno)",
+                "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/7/Zeno*.html"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "zeno-citium:work:stoic-fragments:sec:kataleptic-impression",
+              "kind": "chapter",
+              "name": "认识论残篇·“把握性表象”、同意机制与手掌—握拳譬喻",
+              "title": "《理想国与早期斯多葛残篇》认识论残篇·“把握性表象”、同意机制与手掌—握拳譬喻",
+              "location": "SVF I 58–66；西塞罗《学园派论争录》2.145（LS 41A）；塞克斯都《反学者》M VII 151–152, 248（LS 40E）；DL 7.46–54",
+              "text": "为确立无须依赖柏拉图超越理念即可获得的确定知识，芝诺在认识论上首创核心概念**“把握性表象（phantasia katalēptikē）”**（SVF I 59–61；Sextus M VII 248）：它是一种由真实存在之物生发、严格依照该物原貌压印在灵魂上、且**不可能由非存在之物产生**的明晰表象。据西塞罗《学园派论争录》2.145（SVF I 66）传述，芝诺曾当众以一套流传千古的**手掌譬喻**演示认知四级：首先伸展五指摊开手掌，说“这就是**表象（phantasia）**”；接着微曲手指，说“这就是**同意（synkatathesis）**”——它完全取决于心灵的理性自主；随后用力攥紧成拳，说“这就是**把握（katalēpsis）**”；最后用左手紧紧包覆握住右拳，宣告“这就是唯有贤人才能拥有的**知识（epistēmē）**”，坚不可摧，任何诡辩皆无法动摇。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/stoicism/",
+              "readingNote": {
+                "title": "精读要点：芝诺的“手掌譬喻”为何引爆了希腊化时代持续两百年的斯多葛—学园怀疑论大战？",
+                "summary": "芝诺既强调“同意”是心灵自主的把关动作，又声称某些表象自带无可伪造的清晰印记；这一雄心勃勃的“内在明证标准”立刻遭到新学园派阿凯西劳斯与卡涅阿德斯的精准狙击。",
+                "location": "SVF I 60–66；Cicero Acad. 2.77–78, 2.145；Sextus Empiricus M VII 151–157, 247–260",
+                "closeReading": "细读芝诺的认识论残篇可把握两重跨越两千年的思想枢轴：1）**同意（synkatathesis）的伦理潜能**：芝诺将表象的被动接收（摊掌）与心灵的主动确认（屈指）分开，这一区分后来直接成就了爱比克泰德的“控制二分法”与塞涅卡的“前激情”学说——我们无法阻止外界表象涌入视野，却牢牢握有“给或不给同意”的闸门，错误与激情皆源于向非把握性表象轻率点头；2）**学园怀疑论的致命追问**：阿凯西劳斯（约前 268 年执掌柏拉图学园）当即抓住“把握性表象”定义中的第三条——“绝不可能来自非存在之物”——反问芝诺：面对一对完全一模一样的双胞胎、两颗外观无异的鸡蛋，或逼真无比的梦境与疯狂幻觉，心灵凭什么能保证自己接到的不是与真表象毫无二致的假表象？（Cicero *Acad.* 2.77–78；Sextus M VII 154）。正是在这场围绕芝诺手掌的百年攻防中，古代怀疑论磨砺出了“悬搁判断（epochē）”的锋芒，也为近代笛卡尔第一沉思的梦境论证埋下伏笔。",
+                "sources": [
+                  {
+                    "label": "SEP · Stoicism §2.2",
+                    "url": "https://plato.stanford.edu/entries/stoicism/"
+                  },
+                  {
+                    "label": "SEP · Ancient Skepticism",
+                    "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "zeno-citium:work:stoic-fragments:sec:logos-creative-fire",
+              "kind": "chapter",
+              "name": "物理学残篇·主动与被动二原则、匠作之火与宇宙周期大火",
+              "title": "《理想国与早期斯多葛残篇》物理学残篇·主动与被动二原则、匠作之火与宇宙周期大火",
+              "location": "SVF I 85, 87, 98, 102, 120, 171；DL 7.134–136, 156；西塞罗《论神性》2.57–58（LS 44B, 46A, 53U）",
+              "text": "与柏拉图的理念二元论和伊壁鸠鲁的原子虚空论针锋相对，芝诺以彻底的**物体一元论**奠定斯多葛自然学：唯有具备广延的物体才能施加作用或承受作用（SVF I 90），故灵魂、德性与神本身皆为极其精微的物体。据第欧根尼·拉尔修 7.134（SVF I 85）记载，芝诺提出宇宙万物由两个不可分离的永恒原则构成：其一是无形无质的**被动原则（质料）**，其二是内在于质料、塑造万物的**主动原则——即神圣的逻各斯（Logos）**。深受赫拉克利特启发，芝诺将这一主动理性界定为富有生命与目的的**“匠作之火（pyr technikon）”**（SVF I 120, 171；DL 7.156），它不同于吞噬破坏的日常炉火，而是如种子般孕育滋长万物之生机热息。宇宙由此成为一个理性贯通、严密相连的活体有机秩序，按必然命运周期性地回归纯火——即**宇宙大火（ekpyrōsis）**（SVF I 98, 107）——随即依同一神圣逻各斯再度创生。",
+              "editorialPassage": true,
+              "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/7/Zeno*.html",
+              "readingNote": {
+                "title": "精读要点：为什么芝诺坚持“神与灵魂也是物体”，却绝不是伊壁鸠鲁式的机械唯物论？",
+                "summary": "芝诺的“物质论”是彻底有机论、目的论与泛神论的：他不把理性放逐到宇宙之外的抽象天界，而是让活生生的神圣逻各斯彻底渗透进每一寸质料内部。",
+                "location": "SVF I 85, 98, 102, 120, 171；DL 7.134–136, 142, 156；Cicero De natura deorum 2.57–58",
+                "closeReading": "细读芝诺的自然学残篇，可厘清三项深刻影响后世西方哲学的洞见：1）**对赫拉克利特的体系化改造**：赫拉克利特以“永恒活火”和“逻各斯”抒发宇宙对立统一，芝诺则将其改造成有严密因果结构、神圣天意（pronoia）与种子理性（spermatikoi logoi）的精密体系（后经克律西波进一步用火气交融的“普纽玛 pneuma”张力论完善）；2）**为何拒绝非物质实体**：承接柏拉图《智者篇》247e“凡存在者皆具作用或受作用之力”的测试，芝诺反过来推论，若灵魂或神是非物质的，便无法接触并推动肉体（这一论点竟在两千年后以惊人相似的逻辑重现于伊丽莎白公主对笛卡尔的质询中！）；3）**宇宙整体论与决定论的伦理归宿**：既然宇宙中没有偶然逃逸的“原子偏斜”，一切事件都编织在最善的理性命运之网中，顺从宇宙自然便成了理性存在者唯一合宜、也是唯一自由的归宿——这一思想在近代斯宾诺莎《伦理学》的“神即自然”中激起了遥远而深沉的回响。",
+                "sources": [
+                  {
+                    "label": "SEP · Stoicism §3",
+                    "url": "https://plato.stanford.edu/entries/stoicism/"
+                  },
+                  {
+                    "label": "LacusCurtius · Diogenes Laertius VII (Zeno)",
+                    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/7/Zeno*.html"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "zeno-citium:work:stoic-fragments:sec:virtue-indifferents",
+              "kind": "chapter",
+              "name": "伦理学残篇·“顺应自然生活”、德性唯一善与优先无所谓物",
+              "title": "《理想国与早期斯多葛残篇》伦理学残篇·“顺应自然生活”、德性唯一善与优先无所谓物",
+              "location": "SVF I 179–195, 205–212；DL 7.87, 101–107；斯托拜乌斯 2.75.11–76.8（LS 58A–B, 63B）；西塞罗《论善恶之极》3.16–68",
+              "text": "第欧根尼·拉尔修 7.2–3 记述了一段著名佳话：遇难登岸的芝诺在雅典书肆偶然听读色诺芬《回忆苏格拉底》卷二，深受震撼而寻师入道。受苏格拉底与犬儒派陶冶，芝诺在《论人的本性》中首次提出人生终极目的（telos）是**“和谐一致地生活（homologoumenōs zēn）”**，即**“顺应自然生活”**（SVF I 179；DL 7.87；Stobaeus 2.75.11）。他随之铸就斯多葛伦理学的铁律：**唯有德性（智慧、勇敢、节制、正义）本身是善，唯有恶行是恶**；至于生命、健康、财富、声誉及与之相对的疾病、贫穷、卑微，概属无法独自增减幸福的**“无所谓物（adiaphora）”**（SVF I 190；DL 7.101–104）。但芝诺并未停留在犬儒派彻底蔑视日常外物的极端立场，而是极具创见地在无所谓物中划出**“优先者（proēgmena，如健康与温饱）”**与**“拒斥者（apoproēgmena，如疾病与赤贫）”**（SVF I 191–195），确立了理性选择合宜行为（*kathēkon*）的现实准则。",
+              "editorialPassage": true,
+              "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/7/Zeno*.html",
+              "readingNote": {
+                "title": "精读要点：芝诺发明“优先无所谓物（proēgmena）”到底高明在哪里？为何遭到西塞罗和亚里士多德派嘲讽？",
+                "summary": "如果不区分“善”与“合乎自然的优先价值”，伦理人要么像犬儒派一样无视一切日常选择，要么像亚里士多德一样承认厄运足以毁掉幸福；芝诺的精妙二分正是为了守住双边阵地。",
+                "location": "SVF I 179, 190–195, 205–206；DL 7.87, 104–107；Cicero De finibus 3.50–54, 4.20–23",
+                "closeReading": "精读芝诺的伦理残篇需重点辨明两项极易引起误解的理论创举：1）**“优先无所谓物”如何破解行动瘫痪（SVF I 192–195）**：对手（如激进弟子希俄斯的阿里斯托）曾嘲讽“若健康和生病都无所谓，为何还要看病吃药？”芝诺解释道，健康虽不构成终极幸福的“善（agathon）”，却具有合乎自然本能的**“价值（axia）”**；因此理性行动者通常应优先选择健康、财富与履行家庭公民的**合宜行为（kathēkon）**，但只要德性（如正义与诚实）要求牺牲健康乃至生命时，一切优先物便须毫不犹豫地让位——犹如宫廷大臣虽位高于平民，在国王（德性）面前却同为臣属（Stobaeus 2.84.21）；2）**激情作为“违背自然、过度膨胀的冲动”（SVF I 205–206）**：芝诺把激情（悲伤、恐惧、贪欲、狂喜）界定为灵魂理智的失控震颤与过度冲动（如奔跑过快刹不住步），由此既为后来克律西波与塞涅卡的认知情感治疗铺平道路，也让西塞罗在《论善恶之极》卷四感慨斯多葛的精微术语既刚毅动人又常显苛刻。",
+                "sources": [
+                  {
+                    "label": "SEP · Stoicism §4",
+                    "url": "https://plato.stanford.edu/entries/stoicism/"
+                  },
+                  {
+                    "label": "IEP · Stoic Ethics",
+                    "url": "https://iep.utm.edu/stoiceth/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "zeno-citium:work:stoic-fragments:sec:republic-cosmopolis",
+              "kind": "chapter",
+              "name": "《理想国》残篇·废除圣殿、法庭与货币的贤人共同体",
+              "title": "《理想国与早期斯多葛残篇》·《理想国》残篇·废除圣殿、法庭与货币的贤人共同体",
+              "location": "SVF I 222, 262–268；DL 7.32–34；普鲁塔克《论亚历山大的命运与德性》329A–B（LS 67A）",
+              "text": "约前 300 年前后，芝诺写就早年最具争议的名篇**《理想国》（Politeia）**，直接向柏拉图《理想国》发起挑衅。据第欧根尼·拉尔修 7.32–34 与普鲁塔克转述（SVF I 262–268），芝诺在书中彻底拆除了传统希腊城邦的制度围墙：在他构想的理想共同体中，**唯独德性完满的贤人方称得上真正的公民、朋友与自由人**，一切愚人即便身居王位亦互为仇敌与奴隶；正因贤人皆以共同理性自律，城邦根本无需兴建神庙（工匠造物岂配称为神圣）、无需法庭与体育馆、无需用于交易和出国旅行的货币（DL 7.33），男女衣着不分、打破狭隘家族私有，并尊奉带来和谐与自由的**爱神（Eros）**为城邦守护神（SVF I 263）。普鲁塔克（329A–B）用一段传世名言概括其核心精神：人类不应再按城邦与部落各自划界、各守狭隘法度，而应当视所有人为同胞与邻人，如同在同一普遍法度牧养下共同栖息的群羊。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/cosmopolitanism/",
+              "readingNote": {
+                "title": "精读要点：芝诺的《理想国》是“全人类世界大同”，还是只限少数贤人的激进反制度乌托邦？",
+                "summary": "当代学者（如 Malcolm Schofield）通过细核残篇指出，必须审慎区分芝诺早期带犬儒色彩的“贤人共同体”与后期罗马斯多葛普及化的“全人类世界城邦”。",
+                "location": "SVF I 222, 262–268；DL 7.32–34, 7.121–131；Plutarch De Alexandri fort. 329A–B（LS 67A）",
+                "closeReading": "精读《理想国》残篇时须避开过度浪漫化，认清其中耐人寻味的思想演变：1）**针对柏拉图《理想国》的正面反转**：柏拉图用“哲学王—护卫者—生产者”三阶层分工和严格审查维系城邦正义；年轻的芝诺在犬儒师父克拉特斯影响下，干脆抽掉了强制国家机器本身——若居民全凭内在逻各斯行事，神庙、货币、监狱与城邦疆界便全成多余累赘，后世许多较温和的罗马斯多葛派学者甚至对这些过于激进的犬儒遗风（如共妻、废币与容许乱伦的辩论，DL 7.34）深感尴尬而刻意淡化；2）**普鲁塔克转述的历史折射（LS 67A）**：普鲁塔克那段著名的“同一群羊、同一普遍法”究竟是芝诺原话还是后世结合亚历山大帝国视野的概括，学界仍有争论；但毫无疑问，芝诺以“普遍理性与德性”取代“血统、城邦户籍与希腊/蛮族二分”的决定性突破，经由克律西波、西塞罗《论法律》与马可·奥勒留《沉思录》一路发扬，最终孕育出了西方自然法与世界公民（Cosmopolitanism）的宏阔传统。",
+                "sources": [
+                  {
+                    "label": "SEP · Cosmopolitanism §1",
+                    "url": "https://plato.stanford.edu/entries/cosmopolitanism/"
+                  },
+                  {
+                    "label": "LacusCurtius · Diogenes Laertius VII (Zeno 32–34)",
+                    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/7/Zeno*.html"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     },
@@ -39061,51 +42191,272 @@ window.philosophyAtlasData = {
       "shortName": "埃利亚的芝诺",
       "latin": "Zeno of Elea",
       "aliases": [
-        "芝诺"
+        "芝诺",
+        "Zeno"
       ],
       "born": -490,
       "died": -430,
       "dates": "约前490–约前430",
       "era": "ancient",
       "domain": "metaphysics",
-      "maturity": "catalog",
-      "summary": "巴门尼德的忠实辩护者与归谬辩证法大师。芝诺通过阿喀琉斯追龟、飞矢不动等著名悖论反击常识的多元与运动观，意外揭开了数学连续统与无限可分性的千年难题。",
+      "maturity": "deep",
+      "summary": "巴门尼德的亲传弟子、古代归谬辩证法的开山宗师。面对世人对巴门尼德“存在唯一不动”的嘲笑，芝诺并未正面重复师说，而是先姑且接受常识的“存在为多”与“运动真实”前提，借四十余则归谬论证将其逼入自相矛盾。他留下的反多残篇与二分法、阿喀琉斯追龟、飞矢不动、运动场四大运动悖论，不仅被亚里士多德尊为辩证法源头，更持续拷问着从微积分到现代时空连续统与超任务理论的数学哲学根基。",
+      "scopeNote": "芝诺生平主要见于柏拉图《巴门尼德篇》（约前 450 年随年迈的巴门尼德赴雅典会见青年苏格拉底）及第欧根尼·拉尔修《名哲言行录》卷九（记其反抗僭主遭酷刑不屈的逸闻）。其少年时代所撰散文体论著原书已佚，现存文献严格区分经辛普利丘在《〈物理学〉注》中逐字抄录的极少数原话残篇（DK 29 B1–B4）与经柏拉图、亚里士多德（《物理学》卷六、卷七）、第欧根尼等人保存的转述见证（DK 29 A1–A30）；本条目据此严格区分 B 组残篇与 A 组见证，绝不伪造存世整书。",
       "source": "https://plato.stanford.edu/entries/paradox-zeno/",
+      "additionalSources": [
+        {
+          "label": "SEP · Zeno of Elea（John Palmer）",
+          "url": "https://plato.stanford.edu/entries/zeno-elea/"
+        },
+        {
+          "label": "IEP · Zeno's Paradoxes",
+          "url": "https://iep.utm.edu/zenos-paradoxes/"
+        },
+        {
+          "label": "SEP · Supertasks",
+          "url": "https://plato.stanford.edu/entries/spacetime-supertasks/"
+        },
+        {
+          "label": "SEP · Continuity and Infinitesimals",
+          "url": "https://plato.stanford.edu/entries/continuity/"
+        }
+      ],
+      "corpus": {
+        "note": "通行编目为 Diels-Kranz《前苏格拉底残篇》DK 29（A 见证 A1–A30，B 原话残篇 B1–B4），最新洛布双语校勘本为 Laks & Most, Early Greek Philosophy, Vol. V (2016), Zeno。其中反“多”原话（B1–B3）主要保存于新柏拉图主义注家辛普利丘《亚里士多德〈物理学〉注》（139–141）；四大运动悖论（A25–A28）与谷粒悖论（A29）主要依赖亚里士多德《物理学》VI.2、VI.9（239b5–240a18）与 VII.5（250a19–22）的概述与反驳；论证总旨则由柏拉图《巴门尼德篇》127e–128e 提供最早的一手见证。",
+        "references": [
+          {
+            "label": "SEP · Zeno's Paradoxes（Nick Huggett）",
+            "url": "https://plato.stanford.edu/entries/paradox-zeno/"
+          },
+          {
+            "label": "SEP · Zeno of Elea（John Palmer）",
+            "url": "https://plato.stanford.edu/entries/zeno-elea/"
+          },
+          {
+            "label": "IEP · Zeno's Paradoxes",
+            "url": "https://iep.utm.edu/zenos-paradoxes/"
+          }
+        ]
+      },
       "keywords": [
-        "运动悖论",
-        "归谬法",
-        "连续与无限"
+        "归谬辩证法",
+        "反多元悖论",
+        "二分法与阿喀琉斯",
+        "飞矢不动",
+        "运动场悖论",
+        "时空连续统"
+      ],
+      "featuredWorkTitles": [
+        "关于运动与多的悖论（残篇与见证）"
       ],
       "themes": [
         {
-          "id": "zeno-elea:theme:motion-paradoxes",
-          "title": "运动悖论与时空无限分割",
-          "guide": "二分法、阿喀琉斯追龟与飞矢不动迫使人们直面：空间与时间究竟由无限可分的连续统还是离散最小单位构成？",
+          "id": "zeno-elea:theme:plurality-reductio",
+          "title": "多元论归谬与辩证法起源",
+          "guide": "针对嘲笑巴门尼德“存在唯一”的常识与多元论者，芝诺首创系统性归谬反证（reductio ad absurdum）：先暂且假设“事物为多”，再以大小（B1–B2）与数量（B3）两条进路推导出“既无体积又无限大”“既有限又无限”的荒谬结论，从而为老师反守为攻，被亚里士多德誉为辩证法的发明者。",
           "workIds": [
             "zeno-elea:work:paradoxes"
           ]
         },
         {
-          "id": "zeno-elea:theme:plurality-reductio",
-          "title": "多元论归谬与辩证法",
-          "guide": "先假设对手“事物为多”成立，再推导出“既无限小又无限大”的自相矛盾，成为亚里士多德所称的辩证论证发明者。",
+          "id": "zeno-elea:theme:motion-paradoxes",
+          "title": "运动四悖论与时空结构困境",
+          "guide": "经亚里士多德《物理学》VI.9 保存的二分法、阿喀琉斯追龟、飞矢不动与运动场四则悖论，被现代学界公认为一套夹击“时空结构”的双重钳形攻势：前两则摧毁“时空无限连续可分”假设，后两则摧毁“时空由不可分原子构成”假设，无论选哪一端，运动皆无立足之地。",
+          "workIds": [
+            "zeno-elea:work:paradoxes"
+          ]
+        },
+        {
+          "id": "zeno-elea:theme:place-perception",
+          "title": "地点无穷倒退与感官阈值悖论",
+          "guide": "除了多元与运动，芝诺还以“地点悖论”（若一切存在者皆在某地点中，地点自身若存在也须在另一地点中，以至无穷，DK 29 A24）与“谷粒悖论”（一斗粟米落地有声，单粒或其万分之一却无声，A29），暴露常识空间观与“部分累加必然线性反映于感官”假设的内在裂痕。",
+          "workIds": [
+            "zeno-elea:work:paradoxes"
+          ]
+        },
+        {
+          "id": "zeno-elea:theme:continuum-infinity",
+          "title": "潜无限、微积分与连续统千年回响",
+          "guide": "芝诺的诘难绝非廉价诡辩，而是逼出西方数理哲学数次飞跃的催化剂：亚里士多德为此区分“潜无限”与“实无限”，19 世纪柯西、魏尔斯特拉斯与康托尔以极限与集合论重构实数连续统，罗素借“在—在运动理论”重释瞬时速度，当代哲学家仍在“超任务”与量子离散时空框架下与他交锋。",
           "workIds": [
             "zeno-elea:work:paradoxes"
           ]
         }
       ],
-      "themeRelations": [],
+      "themeRelations": [
+        {
+          "from": "zeno-elea:theme:plurality-reductio",
+          "to": "zeno-elea:theme:motion-paradoxes",
+          "label": "归谬延伸",
+          "note": "先用反“多”归谬瓦解常识的复数实体假设，再借运动四悖论进一步封闭时空连续与离散两条退路，全面卫护巴门尼德不变唯一之存在。"
+        },
+        {
+          "from": "zeno-elea:theme:motion-paradoxes",
+          "to": "zeno-elea:theme:place-perception",
+          "label": "侧面合围",
+          "note": "运动预设空间地点与感官经验的可靠比例，地点无穷倒退与谷粒发声悖论则从空间本体与感官知觉两翼补刀，彻底动摇经验常识的可信度。"
+        },
+        {
+          "from": "zeno-elea:theme:plurality-reductio",
+          "to": "zeno-elea:theme:continuum-infinity",
+          "label": "测度追问",
+          "note": "B1–B2“无限多个零体积之和何以构成有限长度，无限多个正体积之和又何以不爆成无穷大”直接预告了现代测度论与不可数连续统的核心难题。"
+        },
+        {
+          "from": "zeno-elea:theme:motion-paradoxes",
+          "to": "zeno-elea:theme:continuum-infinity",
+          "label": "千年激荡",
+          "note": "从亚里士多德《物理学》VI.9 到微积分极限定义、罗素“在—在运动论”与当代“超任务”悖论，运动四悖论两千五百年来持续塑造着数学与物理哲学。"
+        }
+      ],
       "works": [
         {
           "id": "zeno-elea:work:paradoxes",
           "title": "关于运动与多的悖论（残篇与见证）",
-          "aliases": [],
+          "aliases": [
+            "Zeno's Paradoxes",
+            "芝诺悖论",
+            "反多元与反运动论证"
+          ],
           "year": "约前450",
-          "maturity": "guided",
-          "description": "以反证法系统质疑多元存在与空间运动的经典悖论汇编，持续激发从亚里士多德到现代实分析的深入回应。",
-          "attribution": "原著散佚，主要经柏拉图《巴门尼德篇》、亚里士多德《物理学》与辛普里丘斯保存",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "西方哲学史上最富穿透力的归谬悖论汇编。芝诺以反“多”原话残篇（DK 29 B1–B3）与反运动四大经典论证（二分法、阿喀琉斯追龟、飞矢不动、运动场）及谷粒悖论，系统揭露常识时空、无限分割与局部叠加概念的内在悖谬，深刻改写了古代物理学与现代数学基础。",
+          "attribution": "芝诺少年时所撰散文论著已散佚；现存极少数原话残篇（DK 29 B1–B4）经辛普利丘抄录保存，其余全部悖论经柏拉图《巴门尼德篇》、亚里士多德《物理学》及辛普利丘转述见证（DK 29 A1–A30）传世",
+          "edition": "标准编号 DK 29 A/B（Diels-Kranz）；最新英希双语本 Laks & Most, Early Greek Philosophy, Vol. V (Loeb, 2016)；经典分析见 Gregory Vlastos 与 Wesley Salmon 编论文集",
+          "source": "https://plato.stanford.edu/entries/paradox-zeno/",
+          "catalog": "https://plato.stanford.edu/entries/zeno-elea/",
+          "additionalSources": [
+            {
+              "label": "IEP · Zeno's Paradoxes",
+              "url": "https://iep.utm.edu/zenos-paradoxes/"
+            },
+            {
+              "label": "SEP · Aristotle's Natural Philosophy",
+              "url": "https://plato.stanford.edu/entries/aristotle-natphil/"
+            }
+          ],
+          "readingNote": {
+            "title": "文献导读：为什么不能把芝诺的悖论拆成零散脑筋急转弯？",
+            "summary": "一旦结合柏拉图《巴门尼德篇》的创作自白与现代“时空连续 vs 离散”矩阵，芝诺的各则悖论便显现为一套严密协同的埃利亚护教归谬体系。",
+            "location": "DK 29 B1–B4；DK 29 A12, A24–A29（柏拉图《巴门尼德篇》127e–128e；亚里士多德《物理学》VI.9, VII.5）",
+            "closeReading": "研读芝诺文献时须先确立两项文本与方法自觉：1）**严格区分 B 组原话与 A 组转述**：只有辛普利丘引录的 B1–B3 保留了芝诺近乎逐字的原话，而大名鼎鼎的四大运动悖论全部来自亚里士多德《物理学》VI.9 的浓缩复述（且亚里士多德在转述时已带入了自己的反驳框架），故解读时须谨防把亚里士多德的改写当成芝诺字面原意；2）**四悖论的系统配对假说**：法国学者保罗·塔纳里（Paul Tannery）等提出，运动四悖论恰好构成针对时空本质的穷举夹击——假设时空无限连续，则中“二分法”与“阿喀琉斯”之箭；假设时空由不可分微粒构成，则中“飞矢不动”与“运动场”之伏。虽有学者（如巴恩斯）质疑古代是否真存在完整的“离散时空派”，该结构仍精准点出了芝诺诘难的逻辑纵深。",
+            "sources": [
+              {
+                "label": "SEP · Zeno's Paradoxes §1–§3",
+                "url": "https://plato.stanford.edu/entries/paradox-zeno/"
+              },
+              {
+                "label": "SEP · Zeno of Elea",
+                "url": "https://plato.stanford.edu/entries/zeno-elea/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "zeno-elea:work:paradoxes:sec:plurality-b1-b3",
+              "kind": "chapter",
+              "name": "B1–B3 与《巴门尼德篇》见证·反“多”归谬论证与辩证护教",
+              "title": "《关于运动与多的悖论》B1–B3 与《巴门尼德篇》见证·反“多”归谬论证与辩证护教",
+              "location": "DK 29 B1–B3（辛普利丘《〈物理学〉注》139–141）；柏拉图《巴门尼德篇》127e–128e（DK 29 A12）",
+              "text": "柏拉图《巴门尼德篇》（128c–d）借芝诺之口阐明了整部著作的真实用意：有人讥笑巴门尼德“万有唯一”荒谬不堪，芝诺遂以牙还牙，证明倘若假设**“存在者为多”**，必将招致更为荒唐的自相矛盾。辛普利丘逐字抄录的三则核心原话残篇（DK 29 B1–B3）展示了这套锋利的归谬逻辑：按**数量论证（B3）**，若存在者为多，其总数首先必须不多不少恰好等于实际数目，因而是**有限的**；但任意两个分离存在者之间必有第三者将其隔开，依次类推，故总数又必然是**无限的**。按**体积论证（B1–B2）**，若把复数事物无限分割至不可再分的终极单位，这些单位因无厚度而体积为零，叠加再多总和仍为零（故**小至毫无大小**）；可一旦要求任何实在之物必有厚度和体积（否则加上它不会使他物变大，B2），则其自身又可分出凸出的前后部分，永无止境地包含无限个具正体积的部分，从而**大至无穷**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/zeno-elea/",
+              "readingNote": {
+                "title": "精读要点：B1–B2 为何直击现代测度论软肋，而不只是简单的“无限级数收敛”？",
+                "summary": "许多通俗读物以为只需搬出等比级数收敛即可轻松打发芝诺，却忽略了 B1–B2 触及的其实是“如何从无大小的点构造出有长度的线段”这一现代测度论核心问题。",
+                "location": "DK 29 B1–B3（辛普利丘《〈物理学〉注》139.18–19, 140.29–34, 141.2–8）；柏拉图《巴门尼德篇》127e–128e",
+                "closeReading": "拆解 B1–B3 需看清其两层精妙陷阱：1）**对“大至无穷”的现代回应与残留困难**：芝诺认为无限多个具有正大小的部分相加必然无限大，这一步骤在微积分中确可被收敛级数（如 1/2 + 1/4 + 1/8 + ... = 1）击破，只要各部分递减得足够快即可；2）**“小至为零”的真正杀伤力**：如果分割彻底进行到底，最终得到的是没有宽度的几何“点”，那么按勒贝格测度论，**可数无限多个零测度点之和依然严格等于零**，无法拼出任何正长度！现代数学唯有借助康托尔超穷集合论，承认实数线段由**不可数无穷（连续统基数）**个点构成且测度仅具可数可加性，方才勉强绕开芝诺设下的这重困境。此外，柏拉图《巴门尼德篇》后半部关于“一”的八组辩证演练，正是直接吸收并升华了芝诺这种“先立假设、穷推正反后果”的辩证方法。",
+                "sources": [
+                  {
+                    "label": "SEP · Zeno of Elea §3（Arguments Against Plurality）",
+                    "url": "https://plato.stanford.edu/entries/zeno-elea/"
+                  },
+                  {
+                    "label": "SEP · Continuity and Infinitesimals",
+                    "url": "https://plato.stanford.edu/entries/continuity/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "zeno-elea:work:paradoxes:sec:dichotomy-achilles",
+              "kind": "chapter",
+              "name": "二分法与阿喀琉斯追龟·无限步履的“超任务”难题",
+              "title": "《关于运动与多的悖论》二分法与阿喀琉斯追龟·无限步履的“超任务”难题",
+              "location": "DK 29 A25–A26；亚里士多德《物理学》VI.9 239b9–29（参 VI.2 233a21–31 与 VIII.8 263a4–b9）",
+              "text": "亚里士多德《物理学》VI.9 首先记述的两则运动悖论，矛头直指时空**无限可分**假设。第一则是**二分法（Dichotomy）**：奔跑者要抵达终点，必先抵达中点，再抵达剩余路程的一半，依此类推永无止境；或者倒推过来（累进式/退行式），在走完 1/2 之前必须先走完 1/4、1/8、1/16……因此他不仅永远到不了终点，甚至连第一步都无从迈出。第二则是更具戏剧性的**阿喀琉斯追龟（Achilles）**：荷马史诗中最敏捷的飞毛腿阿喀琉斯让动作迟缓的乌龟先爬一段距离；每当阿喀琉斯追至乌龟刚才所在之点，乌龟总已向前挪出一小段新距离，如此递推，追赶者必须先跨过无穷多个逐渐缩小的路段，因而永远追不上乌龟。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/paradox-zeno/",
+              "readingNote": {
+                "title": "精读要点：从亚里士多德“潜无限”到当代“超任务”——等比级数求和真的终结了追龟悖论吗？",
+                "summary": "亚里士多德区分“距离的无限分割”与“时间的无限分割”并在卷八引入“潜无限”予以回应；现代数学虽算出了追上时刻，却仍留下“物理上能否逐一完成无限个动作”的超任务难题。",
+                "location": "亚里士多德《物理学》VI.9 239b9–29、VI.2 233a21–31、VIII.8 263a4–b9",
+                "closeReading": "精读此二悖论须区分三个递进层次的回应：1）**亚里士多德的双重回应**：在《物理学》卷六他先指出，芝诺暗中拿“无限可分的空间”对比“有限不可分的时间”，其实有限时间同样可作无限比例分割；但到了卷八（263a15–b9），亚里士多德坦承前答仅属权宜之计，真正关键在于连续线段并非由“现实已切好的无限个片段”拼接而成，而是**潜无限（potentially infinite）**——连续运动一口气跨越整体，并不真正在每个中点停顿计数；2）**现代微积分的数学消解**：以等比级数 1/2 + 1/4 + 1/8 + ... = 1 及柯西极限定义，无穷多项正数之和完全可以收敛于有限时间；3）**当代哲学“超任务（Supertask）”重启**：即便数学总和有限，20 世纪詹姆斯·汤姆森以“汤姆森灯”追问——在有限时间内顺序完成无限个彼此独立的物理步骤是否逻辑自洽？由此可见，芝诺的幽灵在现代时空哲学中仍未散去。",
+                "sources": [
+                  {
+                    "label": "SEP · Zeno's Paradoxes §3.1–§3.2",
+                    "url": "https://plato.stanford.edu/entries/paradox-zeno/"
+                  },
+                  {
+                    "label": "SEP · Supertasks",
+                    "url": "https://plato.stanford.edu/entries/spacetime-supertasks/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "zeno-elea:work:paradoxes:sec:arrow-stadium",
+              "kind": "chapter",
+              "name": "飞矢不动与运动场悖论·瞬时静止与离散时空的崩溃",
+              "title": "《关于运动与多的悖论》飞矢不动与运动场悖论·瞬时静止与离散时空的崩溃",
+              "location": "DK 29 A27–A28；亚里士多德《物理学》VI.9 239b5–9、239b30–240a18",
+              "text": "若对手为逃避二分法而转向“时间由不可分的瞬间构成、空间由不可分的最小点构成”，芝诺立即祭出后两则杀招。第三则是**飞矢不动（The Arrow）**：凡在某一时刻恰好占据与自身等大空间的物体必处于静止状态；而一支飞行的箭在每一个“此刻（to nyn）”总是恰好占据与自身等大的空间；既然时间完全由一个个“此刻”组成，飞箭在每一瞬间都是静止的，故飞箭其实绝无运动。第四则是**运动场（The Stadium / 移动行列）**：三列等长等距的物体 A（静止）、B（向右）与 C（向左）以相同速率相向错身而过；结果 B 擦过 C 的单位数量恰好是擦过静止 A 的两倍，按芝诺的推演，这竟意味着**“一半时间等于一倍时间”**（239b35）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/paradox-zeno/",
+              "readingNote": {
+                "title": "精读要点：亚里士多德冤枉芝诺不懂相对速度了吗？罗素的“在—在运动论”如何解救飞矢？",
+                "summary": "亚里士多德批评运动场悖论混淆了相对速度与绝对速度，但若把该悖论放回“时空量子化（离散原子）”假设，芝诺的论证立刻恢复惊人威力；飞矢悖论则直逼“瞬时速度”概念的本质。",
+                "location": "亚里士多德《物理学》VI.9 239b5–9, 30–240a18（DK 29 A27–A28）",
+                "closeReading": "细读这两则悖论最忌轻率嘲笑古人粗心：1）**运动场悖论的复活**：亚里士多德指责芝诺误以为同速物体掠过运动物与掠过静止物耗时相同（忽略了相对速度翻倍）。但若按塔纳里与现代时空哲学家的重构——假定每一物体占一个**不可再分的空间原子**，每次跳动耗费一个**不可再分的时间原子**——则 B 相对 A 每移动一格，相对逆行的 C 就必须瞬间跳过两格；那么 B 与 C 必然在半个时间原子处交错，直接推翻了“时间原子不可再分”的前提！2）**飞矢不动与瞬时速度**：亚里士多德反驳称“时间不是由不可分的瞬间拼成的，在无延展的一瞬既谈不上运动也谈不上静止”；现代数学哲学家罗素则赞叹芝诺洞察到了静态瞬时快照的真相，并提出著名的**“在—在运动理论”（at-at theory）**：运动并非瞬间内部某种神秘的“动量推力”，无非是物体在连续的不同时刻处于不同空间位置的函数对应关系，瞬时速度只是位移对时间商的极限。",
+                "sources": [
+                  {
+                    "label": "SEP · Zeno's Paradoxes §3.3–§3.4",
+                    "url": "https://plato.stanford.edu/entries/paradox-zeno/"
+                  },
+                  {
+                    "label": "SEP · Bertrand Russell",
+                    "url": "https://plato.stanford.edu/entries/russell/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "zeno-elea:work:paradoxes:sec:millet-continuum-legacy",
+              "kind": "chapter",
+              "name": "谷粒悖论与后世反响·感官阈值、亚里士多德批判与现代数学重审",
+              "title": "《关于运动与多的悖论》谷粒悖论与后世反响·感官阈值、亚里士多德批判与现代数学重审",
+              "location": "DK 29 A29（亚里士多德《物理学》VII.5 250a19–22；辛普利丘《〈物理学〉注》1108.18–28 记芝诺与普罗泰戈拉对话）",
+              "text": "除了反多与反运动，亚里士多德《物理学》VII.5（250a19–22）与辛普利丘还保存了芝诺著名的**谷粒悖论（Millet Seed）**。辛普利丘将其戏剧化为芝诺对智者**普罗泰戈拉**的盘问：一斗（medimnos）粟米倒在地上会发出清晰声响，那么单单一粒粟米、乃至一粒粟米的万分之一落下时是否也发声？若答“无声”，可一斗粟米与单粒之间存在确定比例，那么成比例的声响究竟从何而来——无数个“无声”相加岂能变成“有声”？芝诺借此讽刺感官知觉根本不忠实于比例理性。亚里士多德在此精准点出芝诺的隐含谬误：整体合力能够推动空气越过听觉或力学**阈值**（恰如多人合力拉动一艘船），绝不意味着单个微粒独自就能按同等比例推动空气发声。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/zeno-elea/",
+              "readingNote": {
+                "title": "精读要点：从谷粒阈值的“合成谬误”到两千年微积分与量子时空的持续对话",
+                "summary": "谷粒悖论暴露了“整体属性必然线性下推至每一微元”的盲区，而整套芝诺悖论更成为西方哲学检验无限、连续与感官实在性的试金石。",
+                "location": "亚里士多德《物理学》VII.5 250a19–22（DK 29 A29）；参罗素《数学原则》与当代连续统讨论",
+                "closeReading": "把谷粒悖论与全套芝诺悖论合观，可见其在思想史上的双重启迪：1）**整体涌现与感知阈值**：辛普利丘记芝诺质问普罗泰戈拉，恰好戳中“人是万物的尺度”式感觉论的软肋——如果感知即真理，为何部分无声而整体有声？亚里士多德以“牵船比喻”（一个人拉不动整艘船，不等于十个人合拉也拉不动）区分了**阈值非线性效应**与**简单线性相加**，这在后世也呼应了莱布尼茨“微知觉”（petites perceptions，海浪声由无数不可闻的水滴微声汇聚）的认识论探索；2）**持久的数学哲学遗产**：尽管黑格尔曾将芝诺的运动矛盾奉为“客观辩证法”的先声、柏格森批评其将绵延时间空间化，罗素却盛赞芝诺的论证“无比精妙深刻”，指出只有在康托尔超穷集合论、魏尔斯特拉斯微积分严格化与当代测度论之后，人们才真正理解芝诺究竟逼出了多么深层的时空数学难题。",
+                "sources": [
+                  {
+                    "label": "SEP · Zeno of Elea §5（Other Paradoxes）",
+                    "url": "https://plato.stanford.edu/entries/zeno-elea/"
+                  },
+                  {
+                    "label": "SEP · Zeno's Paradoxes §4–§5",
+                    "url": "https://plato.stanford.edu/entries/paradox-zeno/"
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     }
@@ -39115,15 +42466,16 @@ window.philosophyAtlasData = {
       "id": "thales-anaximander",
       "fromPerson": "thales",
       "toPerson": "anaximander",
-      "fromNode": "thales:work:testimonia",
-      "toNode": "anaximander:work:on-nature",
+      "fromNode": "thales:work:testimonia:sec:water-arche",
+      "toNode": "anaximander:work:on-nature:sec:apeiron-arche",
       "type": "师承",
-      "note": "阿那克西曼德同属米利都学派，打破泰勒斯以具体“水”作本原的设想，进一步提出无定形的“阿派朗”（无定）作为万物生成与复归的根源。",
+      "note": "同属米利都学派的阿那克西曼德直接承接并反思泰勒斯“水为本原”的自然主义追问：他指出水等具体元素彼此克制，若无限则必将吞噬其余元素，故以无定形的“无定者（apeiron）”取代具体质料，并以悬空对称论证突破泰勒斯“大地浮于水上”的支撑预设。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/presocratics/",
       "reference": {
-        "label": "亚里士多德《物理学》187a20–26、辛普里丘残篇",
-        "kind": "primary"
+        "label": "辛普利丘《物理学注》24,13–25（DK 12 A9、B1）；亚里士多德《物理学》III.4 203b3–15 与《论天》II.13 294a28–295b16",
+        "kind": "primary",
+        "work": "论自然（残篇与见证）"
       },
       "additionalReference": null
     },
@@ -39131,79 +42483,96 @@ window.philosophyAtlasData = {
       "id": "pythagoras-plato",
       "fromPerson": "pythagoras",
       "toPerson": "plato",
-      "fromNode": "pythagoras:work:tradition",
+      "fromNode": "pythagoras:work:tradition:sec:akousmatikoi-plato-legacy",
       "toNode": "plato:work:timaeus",
       "type": "承接",
-      "note": "柏拉图在意大利南部接触毕达哥拉斯派学者阿尔库塔斯等人，深刻吸收了灵魂转世、数学和谐与几何结构构造宇宙的观念，尤见于《斐多》与《蒂迈欧》。",
+      "note": "柏拉图赴南意大利结交毕达哥拉斯派政治家兼数学家阿基塔斯（《第七封信》338c–350a），并在《理想国》卷七（530d）直接援引其“天文与音律乃姊妹学科”说，在《蒂迈欧篇》更借音律整数比例调配世界灵魂、以几何直角三角形构筑四元素正多面体宇宙。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/pythagoreanism/",
       "reference": {
-        "label": "《蒂迈欧》53c–56c、《斐多》61d–67b",
+        "label": "柏拉图《蒂迈欧篇》31c–36d、53c–56c；《第七封信》338c–350a",
         "kind": "primary"
       },
-      "additionalReference": null
+      "additionalReference": {
+        "label": "阿基塔斯 DK 47 B1；柏拉图《理想国》530d–531c",
+        "kind": "primary",
+        "url": "https://plato.stanford.edu/entries/archytas/"
+      }
     },
     {
       "id": "heraclitus-parmenides",
       "fromPerson": "heraclitus",
       "toPerson": "parmenides",
-      "fromNode": "heraclitus:work:fragments",
-      "toNode": "parmenides:work:on-nature",
+      "fromNode": "heraclitus:work:fragments:sec:unity-of-opposites",
+      "toNode": "parmenides:work:on-nature:sec:two-ways-thought-being",
       "type": "回应",
-      "note": "巴门尼德严厉批判将“存在”与“非存在”混为一谈的“双头凡人”，普遍被学界视为直指赫拉克利特的对立统一与万物流变学说。",
+      "note": "巴门尼德在《论自然》DK 28 B6.8–9 严厉斥责混同存在与非存在、宣称万物行于“往复折返之途（palintropos keleuthos）”的“双头凡人”，措辞与赫拉克利特 B51 弓弦“逆向和谐”高度呼应；学界虽审慎辨析其靶子亦涵盖一般常识生灭观，二者仍构成古希腊“对立流变 vs 不变存在”的决定性交锋。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/parmenides/",
       "reference": {
-        "label": "巴门尼德《论自然》DK B6、B8",
+        "label": "巴门尼德《论自然》DK 28 B6.4–9、B8 对照 赫拉克利特 DK 22 B51、B60",
         "kind": "primary"
       },
-      "additionalReference": null
+      "additionalReference": {
+        "label": "SEP · Parmenides §3 & Heraclitus §4",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/heraclitus/"
+      }
     },
     {
       "id": "heraclitus-zeno-citium",
       "fromPerson": "heraclitus",
       "toPerson": "zeno-citium",
-      "fromNode": "heraclitus:work:fragments",
-      "toNode": "zeno-citium:work:stoic-fragments",
+      "fromNode": "heraclitus:work:fragments:sec:fire-cosmos-soul",
+      "toNode": "zeno-citium:work:stoic-fragments:sec:logos-creative-fire",
       "type": "承接",
-      "note": "早期斯多亚学派直接吸收赫拉克利特的“逻各斯”与宇宙神圣之火学说，将其改铸为贯穿万物的理性气（pneuma）与周期性宇宙大火。",
+      "note": "基提翁的芝诺及早期斯多亚学派（克莱安忒斯专撰《赫拉克利特注》四卷）直接承接赫拉克利特 B1/B2 的普遍“逻各斯”与 B30/B90 的“永恒活火”，将其系统改造为贯穿宇宙的“工匠之火”、理性气（pneuma）与周期性宇宙大火（ekpyrōsis）。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/stoicism/",
       "reference": {
-        "label": "第欧根尼·拉尔修《名哲言行录》卷七、克莱安忒斯《宙斯颂》",
+        "label": "赫拉克利特 DK 22 B1、B30、B90；第欧根尼·拉尔修《名哲言行录》VII.134–142、174",
         "kind": "primary"
       },
-      "additionalReference": null
+      "additionalReference": {
+        "label": "SEP · Heraclitus §5 & Stoicism",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/heraclitus/"
+      }
     },
     {
       "id": "parmenides-zeno-elea",
       "fromPerson": "parmenides",
       "toPerson": "zeno-elea",
-      "fromNode": "parmenides:work:on-nature",
-      "toNode": "zeno-elea:work:paradoxes",
+      "fromNode": "parmenides:work:on-nature:sec:signs-of-being",
+      "toNode": "zeno-elea:work:paradoxes:sec:plurality-b1-b3",
       "type": "师承",
-      "note": "芝诺作为巴门尼德最亲近的弟子，撰写关于运动与多性的著名归谬悖论，正是为了反击嘲笑巴门尼德“存在唯一不动”的对手。",
+      "note": "柏拉图《巴门尼德篇》（127b–128e）明确见证芝诺作为巴门尼德最亲近的弟子，撰写关于“多”与“运动”的系统归谬悖论（DK 29 B1–B3、A25–A28），以反证假设“事物为多”更荒唐的方式回击对手，全力卫护先师 B8“存在唯一不变”之论。",
       "main": true,
-      "source": "https://plato.stanford.edu/entries/paradox-zeno/",
+      "source": "https://plato.stanford.edu/entries/zeno-elea/",
       "reference": {
-        "label": "柏拉图《巴门尼德》127b–128e",
+        "label": "柏拉图《巴门尼德篇》127b–128e；芝诺 DK 29 B1–B3",
         "kind": "primary"
       },
-      "additionalReference": null
+      "additionalReference": {
+        "label": "SEP · Zeno's Paradoxes",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/paradox-zeno/"
+      }
     },
     {
       "id": "parmenides-empedocles",
       "fromPerson": "parmenides",
       "toPerson": "empedocles",
-      "fromNode": "parmenides:work:on-nature",
-      "toNode": "empedocles:work:on-nature",
+      "fromNode": "parmenides:work:on-nature:sec:signs-of-being",
+      "toNode": "empedocles:work:on-nature:sec:four-roots",
       "type": "回应",
-      "note": "恩培多克勒接受巴门尼德“无中不能生有”的禁令，提出永恒不变的“四根”（水火土气）在爱与争的驱动下聚散，从而挽救感官世界的变化现象。",
+      "note": "恩培多克勒严格接受巴门尼德“存在既不能无中生有、亦不能归于乌有”的本体论禁令（DK 31 B8、B11–B12），但以永恒不灭的火、气、水、土“四根”替代唯一不动的存在，主张万物生灭不过是四根在“爱”与“争”驱动下的按比例混合与分离，从而挽救感性世界的多样变化。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/empedocles/",
       "reference": {
-        "label": "恩培多克勒残篇 DK B8–B17",
-        "kind": "primary"
+        "label": "恩培多克勒残篇 DK 31 B6、B8–B12、B17",
+        "kind": "primary",
+        "work": "论自然与净化篇（残篇）"
       },
       "additionalReference": null
     },
@@ -39211,15 +42580,16 @@ window.philosophyAtlasData = {
       "id": "parmenides-anaxagoras",
       "fromPerson": "parmenides",
       "toPerson": "anaxagoras",
-      "fromNode": "parmenides:work:on-nature",
-      "toNode": "anaxagoras:work:on-nature",
+      "fromNode": "parmenides:work:on-nature:sec:signs-of-being",
+      "toNode": "anaxagoras:work:on-nature:sec:mixing-teleology-critique",
       "type": "回应",
-      "note": "阿那克萨戈拉同样尊重巴门尼德不生不灭原则，以“万物皆含万物种子”和超然的“努斯”（心智）旋转分离来解释自然生成。",
+      "note": "阿那克萨戈拉正面恪守巴门尼德“存在不生不灭”原则，在 DK 59 B17 宣告希腊人所谓的“生成与毁灭”实为业已存在之物的“混合与分离”，并借“万物含于万物（B1、B6）”、无限可分（B3）与纯粹不混的“努斯（B12）”启动宇宙旋涡来解释营养转化与自然变化。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/anaxagoras/",
       "reference": {
-        "label": "阿那克萨戈拉残篇 DK B12、B17",
-        "kind": "primary"
+        "label": "阿那克萨戈拉残篇 DK 59 B1、B3、B6、B12、B17",
+        "kind": "primary",
+        "work": "论自然（残篇）"
       },
       "additionalReference": null
     },
@@ -39227,47 +42597,56 @@ window.philosophyAtlasData = {
       "id": "parmenides-democritus",
       "fromPerson": "parmenides",
       "toPerson": "democritus",
-      "fromNode": "parmenides:work:on-nature",
-      "toNode": "democritus:work:atomism",
+      "fromNode": "parmenides:work:on-nature:sec:signs-of-being",
+      "toNode": "democritus:work:atomism:sec:atoms-void-eleatic",
       "type": "回应",
-      "note": "德谟克利特与留基伯把巴门尼德唯一的永恒存在拆分为无数不可分的“原子”，并大胆赋予“虚空”（非存在）以实在性，使运动成为可能。",
+      "note": "亚里士多德《论生灭》I.8（325a23–b5）详述留基伯与德谟克利特如何正面破解巴门尼德 B8 的困局：把永恒不变、内部充实不可分的实在化为无数“原子”，又大胆宣布“虚空（无）”并不比“充实（有）”更不实在（DK 68 B156），使空间运动与复合物聚散成为可能。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/democritus/",
       "reference": {
-        "label": "亚里士多德《论生灭》325a23–b5",
+        "label": "亚里士多德《论生灭》I.8 325a23–b5、《形而上学》A.4 985b4–20；德谟克利特 DK 68 A37、B156",
         "kind": "primary"
       },
-      "additionalReference": null
+      "additionalReference": {
+        "label": "SEP · Ancient Atomism",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/atomism-ancient/"
+      }
     },
     {
       "id": "parmenides-plato",
       "fromPerson": "parmenides",
       "toPerson": "plato",
-      "fromNode": "parmenides:work:on-nature",
+      "fromNode": "parmenides:work:on-nature:sec:two-ways-thought-being",
       "toNode": "plato:work:parmenides:sec:two-worlds",
       "type": "承接",
-      "note": "柏拉图一方面在相论中继承巴门尼德“真存在永恒不变”的理想，另一方面在《巴门尼德》《智者》中公开“弑父”，论证非存在作为“相异”的可说性。",
+      "note": "柏拉图在理念论中深承巴门尼德“真存在永恒不变”的理想，却在《巴门尼德篇》（128e–136e）借年迈巴门尼德亲审相论，更在《智者篇》（237a、241d）逐字征引 B7.1–2 并宣布哲学“弑父”，以“相异（to heteron）”破解非存在禁令，为虚假陈述与理念通种论奠基。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/plato-parmenides/",
       "reference": {
-        "label": "柏拉图《智者》241d–259e、《巴门尼德》128e–135c",
+        "label": "柏拉图《智者篇》237a、241d–259e；《巴门尼德篇》128e–136e；巴门尼德 DK 28 B7",
         "kind": "primary"
       },
-      "additionalReference": null
+      "additionalReference": {
+        "label": "SEP · Parmenides §3",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/parmenides/"
+      }
     },
     {
       "id": "protagoras-plato",
       "fromPerson": "protagoras",
       "toPerson": "plato",
-      "fromNode": "protagoras:work:truth",
+      "fromNode": "protagoras:work:truth:sec:dk-b1-man-measure",
       "toNode": "plato:work:theaetetus:sec:perception-flux",
       "type": "回应",
-      "note": "柏拉图在《普罗泰戈拉》与《泰阿泰德》中系统检审“人是万物的尺度”相对主义，指出感觉相对论将取消知识与意见、专家与外行之分，最终自相矛盾。",
+      "note": "柏拉图在《泰阿泰德篇》（151e–179b）逐字引述并系统检审普罗泰戈拉“人是万物的尺度”（DK 80 B1），以“自反驳（peritropē）”与未来效用论证批驳感觉相对主义，同时在《普罗泰戈拉篇》320c–328d 保存并辩难其公民德性可教论。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/plato-theaetetus/",
       "reference": {
-        "label": "柏拉图《泰阿泰德》151e–179b",
-        "kind": "primary"
+        "label": "柏拉图《泰阿泰德篇》151e–179b、《普罗泰戈拉篇》320c–328d（引 DK 80 B1）",
+        "kind": "primary",
+        "work": "泰阿泰德篇"
       },
       "additionalReference": null
     },
@@ -39275,15 +42654,16 @@ window.philosophyAtlasData = {
       "id": "socrates-plato",
       "fromPerson": "socrates",
       "toPerson": "plato",
-      "fromNode": "socrates:work:socratic-dialogues",
+      "fromNode": "socrates:work:socratic-dialogues:sec:apology-elenchus",
       "toNode": "plato:work:apology",
       "type": "师承",
-      "note": "苏格拉底的诘问实践、德性即知识命题与从容赴死构成了柏拉图哲学的出发点，柏拉图在早中期对话中以苏格拉底为主角展开伦理与相论探索。",
+      "note": "苏格拉底的诘问法实践、自知无知、伦理普遍定义追问与从容赴死构成了柏拉图哲学的直接出发点；柏拉图在《申辩》《克里同》《欧绪弗洛》等早期对话中生动保存师尊形象，并在中晚期对话由此推进至超越理念论与《理想国》。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/socrates/",
       "reference": {
-        "label": "柏拉图《申辩》《美诺》《斐多》",
-        "kind": "primary"
+        "label": "柏拉图《申辩》20e–38a、《克里同》《美诺》《斐多》",
+        "kind": "primary",
+        "work": "苏格拉底的申辩"
       },
       "additionalReference": null
     },
@@ -39307,17 +42687,21 @@ window.philosophyAtlasData = {
       "id": "democritus-epicurus",
       "fromPerson": "democritus",
       "toPerson": "epicurus",
-      "fromNode": "democritus:work:atomism",
+      "fromNode": "democritus:work:atomism:sec:vortex-necessity",
       "toNode": "epicurus:work:letters:sec:herodotus",
       "type": "承接",
-      "note": "伊壁鸠鲁承接德谟克利特的原子与虚空物理学来破除对神明与死亡的恐惧，但加入原子的微小“偏斜”（clinamen），以打破严格决定论、保全人的自由选择。",
+      "note": "伊壁鸠鲁在《致希罗多德信》全面承接德谟克利特的原子与虚空物理学以祛除神罚与死亡恐惧，并在伦理上呼应其“欢愉（euthymia）”；但他为打破德谟克利特严格机械必然性（宿命）的束缚，加入重力下落、限制原子形状数并引入微小的“偏斜（clinamen）”以保全自由意志。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/epicurus/",
       "reference": {
-        "label": "伊壁鸠鲁《致希罗多德信》与卢克莱修《物性论》卷二 216–293",
+        "label": "伊壁鸠鲁《致希罗多德信》38–68；卢克莱修《物性论》II.216–293；德谟克利特 DK 68 A47、A66",
         "kind": "primary"
       },
-      "additionalReference": null
+      "additionalReference": {
+        "label": "SEP · Ancient Atomism §3",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/atomism-ancient/"
+      }
     },
     {
       "id": "epicurus-lucretius",
@@ -39356,15 +42740,16 @@ window.philosophyAtlasData = {
       "id": "socrates-zeno-citium",
       "fromPerson": "socrates",
       "toPerson": "zeno-citium",
-      "fromNode": "socrates:work:socratic-dialogues",
-      "toNode": "zeno-citium:work:stoic-fragments",
+      "fromNode": "socrates:work:socratic-dialogues:sec:xenophon-memorabilia",
+      "toNode": "zeno-citium:work:stoic-fragments:sec:virtue-indifferents",
       "type": "承接",
-      "note": "芝诺早年受色诺芬《回忆苏格拉底》与犬儒派影响转向哲学，将苏格拉底“唯独德性是真正的善、外物皆属无所谓之事”的伦理刚毅确立为斯多亚学派基石。",
+      "note": "第欧根尼·拉尔修卷七记载，遇海难流落雅典的芝诺在书肆听读色诺芬《回忆苏格拉底》卷二而深受震撼、由此寻师入道，并将苏格拉底“唯独德性是真正的善、外物皆属无所谓之事”的伦理刚毅与实践自制确立为斯多葛学派基石。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/stoicism/",
       "reference": {
-        "label": "第欧根尼·拉尔修《名哲言行录》卷七 2–3、101–105",
-        "kind": "primary"
+        "label": "第欧根尼·拉尔修《名哲言行录》7.2–3, 7.101–105；SVF I 190；色诺芬《回忆苏格拉底》卷二",
+        "kind": "primary",
+        "work": "理想国与早期斯多葛残篇"
       },
       "additionalReference": null
     },
@@ -39389,14 +42774,14 @@ window.philosophyAtlasData = {
       "id": "zeno-citium-cicero",
       "fromPerson": "zeno-citium",
       "toPerson": "cicero",
-      "fromNode": "zeno-citium:work:stoic-fragments",
+      "fromNode": "zeno-citium:work:stoic-fragments:sec:virtue-indifferents",
       "toNode": "cicero:work:de-officiis:sec:book1-honestum-virtues",
       "type": "承接",
-      "note": "西塞罗虽秉持温和学园怀疑论，但在《论义务》卷一至三与《论善恶之极》卷三高度吸收自芝诺至帕奈提乌的斯多葛伦理核心——“高尚（honestum）即唯一真善”、四枢德、亲和论（oikeiōsis）与普遍世界公民自然法。",
+      "note": "西塞罗虽秉持温和学园怀疑论，但在《论义务》卷一至三与《论善恶之极》卷三高度吸收自芝诺至帕奈提乌的斯多葛伦理核心——“高尚（honestum）即唯一真善”、四枢德、优先无所谓物、亲和论（oikeiōsis）与普遍世界公民自然法。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/cicero/",
       "reference": {
-        "label": "西塞罗《论义务》1.11–45、3.11–28；《论善恶之极》3.16–68",
+        "label": "西塞罗《论义务》1.11–45, 3.11–28；《论善恶之极》3.16–68；SVF I 190–195",
         "kind": "primary",
         "work": "论义务"
       },
@@ -39406,15 +42791,16 @@ window.philosophyAtlasData = {
       "id": "zeno-citium-seneca",
       "fromPerson": "zeno-citium",
       "toPerson": "seneca",
-      "fromNode": "zeno-citium:work:stoic-fragments",
-      "toNode": "seneca:work:moral-letters",
+      "fromNode": "zeno-citium:work:stoic-fragments:sec:virtue-indifferents",
+      "toNode": "seneca:work:happy-life:sec:virtue-vs-pleasure",
       "type": "承接",
-      "note": "塞涅卡继承早期斯多亚学派的理性自然观与情感批判（主张彻底根除而非节制愤怒），同时以书信与格言形式将其发展为贴近罗马政治险境的日常心理修养艺术。",
+      "note": "塞涅卡直接继承芝诺“顺应自然生活、唯有德性是善”与“优先无所谓物”的斯多葛核心纲领，并在《论幸福生活》《论愤怒》与《道德书简》中将其发展为贴近罗马宫廷险境的日常心理修养艺术，同时在 Ep. 33 申明前辈大师是向导而非盲从之主。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/seneca/",
       "reference": {
-        "label": "塞涅卡《论愤怒》卷一、《道德书简》第 33、76 封",
-        "kind": "primary"
+        "label": "塞涅卡《论幸福生活》3.3, 22.4；《论愤怒》卷一至二；《道德书简》第 33、76 封",
+        "kind": "primary",
+        "work": "论幸福生活"
       },
       "additionalReference": null
     },
@@ -39422,15 +42808,16 @@ window.philosophyAtlasData = {
       "id": "zeno-citium-epictetus",
       "fromPerson": "zeno-citium",
       "toPerson": "epictetus",
-      "fromNode": "zeno-citium:work:stoic-fragments",
+      "fromNode": "zeno-citium:work:stoic-fragments:sec:kataleptic-impression",
       "toNode": "epictetus:work:discourses:sec:book1-power",
       "type": "承接",
-      "note": "爱比克泰德直接承接早期斯多亚逻辑与印象同意学说，将其凝练为清晰刚毅的“控制二分法”——唯有自己的道德意愿（prohairesis）不可被任何暴君剥夺。",
+      "note": "爱比克泰德直接承接芝诺关于“表象（phantasia）”与自主“同意（synkatathesis）”的认识论区分，将其凝练为清晰刚毅的“控制二分法”——唯有如何运用表象与道德意愿（prohairesis）取决于我们，任何暴君皆不可剥夺。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/epictetus/",
       "reference": {
-        "label": "爱比克泰德《谈话录》卷一第 1 章、《手册》§1",
-        "kind": "primary"
+        "label": "爱比克泰德《谈话录》1.1, 1.17；《手册》§1；SVF I 60–66",
+        "kind": "primary",
+        "work": "谈话录"
       },
       "additionalReference": null
     },
@@ -39439,14 +42826,15 @@ window.philosophyAtlasData = {
       "fromPerson": "epictetus",
       "toPerson": "marcus-aurelius",
       "fromNode": "epictetus:work:discourses:sec:book3-topoi",
-      "toNode": "marcus-aurelius:work:meditations",
+      "toNode": "marcus-aurelius:work:meditations:sec:book1-debts-notebook",
       "type": "承接",
-      "note": "罗马皇帝马可·奥勒留少年时经由老师鲁斯提库斯获赠爱比克泰德《谈话录》，终生在《沉思录》中反复引述并操练这位曾为奴隶的哲学家的内心自由训诫。",
+      "note": "罗马皇帝马可·奥勒留在《沉思录》1.7 明确铭谢导师鲁斯提库斯慷慨借予爱比克泰德《谈话录》笔记，终生在军旅自省中围绕爱比克泰德的“三重操练纲领”（同意、欲望与冲动纪律）反复引述并实践这位曾为奴隶的哲人的内心自由训诫。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/marcus-aurelius/",
       "reference": {
-        "label": "马可·奥勒留《沉思录》1.7、4.41、11.34–38",
-        "kind": "primary"
+        "label": "马可·奥勒留《沉思录》1.7, 4.41, 11.34–38",
+        "kind": "primary",
+        "work": "沉思录"
       },
       "additionalReference": null
     },
@@ -42518,14 +45906,14 @@ window.philosophyAtlasData = {
       "id": "dialogue-being-parmenides-spinoza",
       "fromPerson": "parmenides",
       "toPerson": "spinoza",
-      "fromNode": "parmenides:theme:being",
-      "toNode": "spinoza:theme:deus-sive-natura",
+      "fromNode": "parmenides:work:on-nature:sec:signs-of-being",
+      "toNode": "spinoza:work:ethics:sec:part1",
       "type": "对读",
-      "note": "西方一元论的古今遥相呼应：巴门尼德凭借纯粹理性扣问得出“存在唯一、完整且不可分割”，斯宾诺莎则以几何公理证明宇宙中只能存在唯一无限实体“神即自然”，万事万物皆为其样态。",
+      "note": "西方实体一元论的古今遥相呼应：巴门尼德在 B8 凭借纯粹逻辑推演出“存在者不生不灭、连续单一、不可分割”，斯宾诺莎则在《伦理学》第一部以几何公理证明宇宙中只能存在唯一无限实体“神即自然”，但又借“属性与样态”为经验杂多留出内在位置。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/monism/",
       "reference": {
-        "label": "巴门尼德《论自然》DK B8 对读 斯宾诺莎《伦理学》第一部",
+        "label": "巴门尼德《论自然》DK 28 B8.1–49 对读 斯宾诺莎《伦理学》第一部命题 1–15",
         "kind": "secondary"
       },
       "additionalReference": null,
@@ -42535,14 +45923,14 @@ window.philosophyAtlasData = {
       "id": "dialogue-flux-heraclitus-deleuze",
       "fromPerson": "heraclitus",
       "toPerson": "deleuze",
-      "fromNode": "heraclitus:theme:flux-opposites",
-      "toNode": "deleuze:theme:difference-repetition",
+      "fromNode": "heraclitus:work:fragments:sec:unity-of-opposites",
+      "toNode": "deleuze:work:difference-and-repetition:sec:univocity-difference",
       "type": "对读",
-      "note": "生成哲学的跨时代对话：赫拉克利特以永恒活火与变动河流主张“斗争与差异乃万物之父”，德勒兹则在二十世纪打破同一性表象霸权，将“纯粹差异”与创造性重复确立为世界生成的根本动力。",
+      "note": "生成与差异哲学的跨时代对话：赫拉克利特以河流换水、永恒活火与弓弦张力阐明“争斗与差异乃动态和谐之源”，德勒兹则在《差异与重复》中打破表象同一性霸权，把不再从属于同一性的“纯粹差异”确立为世界生成的根本动力。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/process-philosophy/",
       "reference": {
-        "label": "赫拉克利特残篇 对读 德勒兹《差异与重复》",
+        "label": "赫拉克利特 DK 22 B12、B51、B53 对读 德勒兹《差异与重复》导论与第 1 章",
         "kind": "secondary"
       },
       "additionalReference": null,
@@ -44438,6 +47826,611 @@ window.philosophyAtlasData = {
         "label": "伊拉斯谟《论自由意志》导论（援引学园怀疑论）及校注本西塞罗《论义务》（1501/1520）",
         "kind": "primary",
         "work": "论自由意志"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "seneca-elisabeth",
+      "fromPerson": "seneca",
+      "toPerson": "elisabeth",
+      "fromNode": "seneca:work:happy-life:sec:virtue-vs-pleasure",
+      "toNode": "elisabeth:work:correspondence:sec:1645-seneca-passions",
+      "type": "回应",
+      "note": "1645 年夏笛卡尔提议与流亡患病的波希米亚公主伊丽莎白共读塞涅卡《论幸福生活》以慰藉身心；伊丽莎白在 1645 年 8 月 16 日与 9 月 13 日信中敏锐指出塞涅卡论述缺乏条理，并结合肉体病痛与人类缺乏“无限科学”的现实，有力反诘斯多葛式内在意志自足论，由此促成笛卡尔撰成《灵魂的激情》。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/elisabeth-bohemia/",
+      "reference": {
+        "label": "伊丽莎白致笛卡尔信 1645 年 8 月 16 日（AT IV:269）、9 月 13 日（AT IV:288–290）",
+        "kind": "primary",
+        "work": "与笛卡尔的哲学通信"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "seneca-descartes",
+      "fromPerson": "seneca",
+      "toPerson": "descartes",
+      "fromNode": "seneca:work:happy-life:sec:virtue-vs-pleasure",
+      "toNode": "descartes:work:passions:sec:part2-3-generosite",
+      "type": "回应",
+      "note": "笛卡尔在 1645 年 7 月至 9 月致伊丽莎白公主的系列书信中逐章评析塞涅卡《论幸福生活》，批评塞涅卡对“顺应自然”、德性与快乐之关系的界定过于松散含混，进而以清晰理性判断与“高尚宽宏（générosité）”重构近代新斯多葛道德哲学与激情学说。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/descartes-ethics/",
+      "reference": {
+        "label": "笛卡尔致伊丽莎白信 1645 年 7 月 21 日、8 月 4 日、8 月 18 日（AT IV:252–278）",
+        "kind": "primary",
+        "work": "灵魂的激情"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "seneca-montaigne",
+      "fromPerson": "seneca",
+      "toPerson": "montaigne",
+      "fromNode": "seneca:work:moral-letters:sec:ep24-70-death-freedom",
+      "toNode": "montaigne:work:essays:sec:experience",
+      "type": "承接",
+      "note": "蒙田在《随笔集》卷二第 10 篇《论书籍》与第 32 篇《为塞涅卡与普鲁塔克辩护》中盛赞塞涅卡《道德书简》为自己最贴身的床头读物，早期卷一第 20 篇大片化用塞涅卡“日常习死”格言，而晚年卷三第 13 篇《论经验》则由紧绷的斯多葛克己转向更宽柔和解的自然具身智慧。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/montaigne/",
+      "reference": {
+        "label": "蒙田《随笔集》I.20, II.10, II.32, III.13",
+        "kind": "primary",
+        "work": "随笔集"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "epicurus-seneca",
+      "fromPerson": "epicurus",
+      "toPerson": "seneca",
+      "fromNode": "epicurus:work:letters:sec:menoeceus",
+      "toNode": "seneca:work:moral-letters:sec:ep1-12-time-epicurian",
+      "type": "回应",
+      "note": "塞涅卡在《道德书简》第 1 至 29 封几乎每封皆摘引伊壁鸠鲁简约安贫的警句赠予友人，戏称“入敌营不为逃兵而为侦察兵”（Ep. 2.5）；同时在《论幸福生活》第 7–13 章严辨界线，既公正澄清伊壁鸠鲁绝非纵欲之徒，又坚决驳斥其将快乐而非德性立为最高善。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/seneca/",
+      "reference": {
+        "label": "塞涅卡《道德书简》Ep. 2.5, 8.8, 12.11；《论幸福生活》7–13 章",
+        "kind": "primary",
+        "work": "致卢基里乌斯道德书简"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "aristotle-seneca",
+      "fromPerson": "aristotle",
+      "toPerson": "seneca",
+      "fromNode": "aristotle:work:nicomachean-ethics:sec:book2-3",
+      "toNode": "seneca:work:on-anger:sec:book1-against-aristotle",
+      "type": "回应",
+      "note": "塞涅卡在《论愤怒》卷一第 9、17 章与卷三第 3 章点名驳斥亚里士多德及逍遥学派“适度愤怒（metriopatheia）可充当勇气磨刀石”的观点，以“跳崖譬喻”与理智同意学说论证愤怒一旦生成即不可控，唯有以冷静义务感取代怒火并将其连根拔除。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/seneca/",
+      "reference": {
+        "label": "塞涅卡《论愤怒》1.9.2, 1.17.1, 3.3.1；对照亚里士多德《尼各马可伦理学》II.7, IV.5",
+        "kind": "primary",
+        "work": "论愤怒"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "heraclitus-marcus-aurelius",
+      "fromPerson": "heraclitus",
+      "toPerson": "marcus-aurelius",
+      "fromNode": "heraclitus:work:fragments:sec:river-flux",
+      "toNode": "marcus-aurelius:work:meditations:sec:books2-4-inner-citadel-flux",
+      "type": "承接",
+      "note": "马可·奥勒留在《沉思录》4.46、6.42、7.9 与 9.28 中多次直接引述赫拉克利特关于“万物皆流如河”“元素循环相生”与“沉睡者亦参与宇宙劳作”的残篇，以此作为军旅自省中观照无常、消解名利执念与体认宇宙一体性的自然哲学根基。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "reference": {
+        "label": "马可·奥勒留《沉思录》4.43, 4.46, 6.42（引赫拉克利特 DK 22 B71–76）",
+        "kind": "primary",
+        "work": "沉思录"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "zeno-citium-sextus",
+      "fromPerson": "zeno-citium",
+      "toPerson": "sextus",
+      "fromNode": "zeno-citium:work:stoic-fragments:sec:kataleptic-impression",
+      "toNode": "sextus:work:against-mathematicians:sec:m7-8-logicians",
+      "type": "回应",
+      "note": "塞克斯都·恩披里柯在《反学者》卷七（M VII 151–157, 247–260）与《皮浪主义纲要》卷二详细保存并系统反驳芝诺与早期斯多葛的“把握性表象（phantasia katalēptikē）”真理标准，沿阿凯西劳斯与卡涅阿德斯传统追问心灵如何区分真表象与毫无二致的假表象。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/skepticism-ancient/",
+      "reference": {
+        "label": "塞克斯都·恩披里柯《反学者》M VII 151–157, 247–260；SVF I 59–61",
+        "kind": "primary",
+        "work": "反学者"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "protagoras-socrates",
+      "fromPerson": "protagoras",
+      "toPerson": "socrates",
+      "fromNode": "protagoras:work:truth:sec:protagoras-great-speech",
+      "toNode": "socrates:work:socratic-dialogues:sec:virtue-knowledge-akrasia",
+      "type": "回应",
+      "note": "在柏拉图《普罗泰戈拉篇》的戏剧交锋中，苏格拉底直面大智者普罗泰戈拉“公民德性依托习俗与公共教育普遍可教、诸德性彼此有别”的立场，通过追问德性的统一性与否定“意志软弱（akrasia）”提出针锋相对的伦理理智主义——德性归根结底是对真正善恶的衡量知识。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/protagoras/",
+      "reference": {
+        "label": "柏拉图《普罗泰戈拉篇》319a–333b, 352a–361d",
+        "kind": "primary",
+        "work": "苏格拉底早期见证（柏拉图与色诺芬记述）"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "protagoras-aristotle",
+      "fromPerson": "protagoras",
+      "toPerson": "aristotle",
+      "fromNode": "protagoras:work:truth:sec:dk-b1-man-measure",
+      "toNode": "aristotle:work:metaphysics:sec:gamma",
+      "type": "回应",
+      "note": "亚里士多德在《形而上学》卷四（Γ.4–6, 1007b18–1011b22）将普罗泰戈拉“人是万物的尺度”（DK 80 B1）列为动摇非矛盾律的主要相对主义靶子，论证若一切相互矛盾的表象皆同时为真，则一切词项失去确定指称、有意义的言说本身将陷入瓦解。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/protagoras/",
+      "reference": {
+        "label": "亚里士多德《形而上学》Γ.4–6 (1007b18–1011b22)；《修辞学》2.24 (1402a23)",
+        "kind": "primary",
+        "work": "形而上学"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "protagoras-sextus",
+      "fromPerson": "protagoras",
+      "toPerson": "sextus",
+      "fromNode": "protagoras:work:truth:sec:dk-b1-man-measure",
+      "toNode": "sextus:work:against-mathematicians:sec:m7-8-logicians",
+      "type": "回应",
+      "note": "塞克斯都·恩披里柯在《反学者》M VII.60–64 逐字保存普罗泰戈拉 DK 80 B1 残篇，又在《皮浪主义纲要》PH I.216–219 刻意划清皮浪怀疑论与普罗泰戈拉相对主义的界限：普罗泰戈拉独断宣称质料流变且一切表象皆真，皮浪派则对客观真相保持彻底悬搁。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/protagoras/",
+      "reference": {
+        "label": "塞克斯都·恩披里柯《反学者》M VII.60–64；《皮浪主义纲要》PH I.216–219",
+        "kind": "primary",
+        "work": "反学者"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "socrates-aristotle",
+      "fromPerson": "socrates",
+      "toPerson": "aristotle",
+      "fromNode": "socrates:work:socratic-dialogues:sec:virtue-knowledge-akrasia",
+      "toNode": "aristotle:work:nicomachean-ethics:sec:book6",
+      "type": "回应",
+      "note": "亚里士多德一方面在《形而上学》A.6 与 M.4 高度肯定苏格拉底开创伦理归纳论证与普遍定义追问之功，另一方面在《尼各马可伦理学》VI.13 与 VII.2 系统反驳苏格拉底“德性即知识”与“否定意志软弱（akrasia）”的过激理智主义，指出品格德性除实践智慧（phronēsis）外尚须习惯与情感陶冶。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/socrates/",
+      "reference": {
+        "label": "亚里士多德《尼各马可伦理学》VI.13 (1144b17–30), VII.2 (1145b21–27)；《形而上学》A.6 (987b1–4), M.4 (1078b17–30)",
+        "kind": "primary",
+        "work": "尼各马可伦理学"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "socrates-epictetus",
+      "fromPerson": "socrates",
+      "toPerson": "epictetus",
+      "fromNode": "socrates:work:socratic-dialogues:sec:crito-daimonion-law",
+      "toNode": "epictetus:work:discourses:sec:book4-freedom",
+      "type": "承接",
+      "note": "爱比克泰德在《谈话录》（1.29, 2.2, 4.1.159–169）与《手册》§53 中将苏格拉底尊为最接近理想贤人的活范本，反复征引《申辩》“阿尼图斯和梅勒托斯能杀死我，却不能伤害我”以及《克里同》坦然守法赴死的决断，以此印证任何暴君皆无法夺走人的道德意愿与内在自由。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/epictetus/",
+      "reference": {
+        "label": "爱比克泰德《谈话录》1.29.16–19, 4.1.159–169；《手册》§53（引柏拉图《申辩》30c–d、《克里同》43d）",
+        "kind": "primary",
+        "work": "谈话录"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "socrates-kierkegaard",
+      "fromPerson": "socrates",
+      "toPerson": "kierkegaard",
+      "fromNode": "socrates:work:socratic-dialogues:sec:apology-elenchus",
+      "toNode": "kierkegaard:work:postscript:sec:truth-is-subjectivity",
+      "type": "承接",
+      "note": "克尔凯郭尔以学位论文《论反讽概念：以苏格拉底为常照》起步，在《最后的非科学附言》中更将苏格拉底的“自知无知”、生存反讽与精神助产术树为“主观性即真理”与间接沟通的古典典范，借此针锋相对地刺穿黑格尔宏大客观体系的虚妄完成感。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/socrates/",
+      "reference": {
+        "label": "克尔凯郭尔《论反讽概念》（1841）；《最后的非科学附言》第 2 部第 2 篇第 2 章",
+        "kind": "primary",
+        "work": "最后的非科学附言"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "socrates-nietzsche",
+      "fromPerson": "socrates",
+      "toPerson": "nietzsche",
+      "fromNode": "socrates:work:socratic-dialogues:sec:apology-elenchus",
+      "toNode": "nietzsche:work:birth-of-tragedy:sec:socrates-tragic-wisdom",
+      "type": "回应",
+      "note": "尼采终生与苏格拉底展开既敬畏又尖锐的哲学搏斗：在《悲剧的诞生》第 11–15 节把苏格拉底诊断为以乐观辩证逻辑扼杀古希腊酒神悲剧精神的“理论人”原型，晚年更在《偶像的黄昏·苏格拉底问题》中以谱系学叩问其“理性=德性=幸福”公式背后的生命颓废症候。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/socrates/",
+      "reference": {
+        "label": "尼采《悲剧的诞生》§§11–15；《偶像的黄昏·苏格拉底问题》§§1–12",
+        "kind": "primary",
+        "work": "悲剧的诞生"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "zeno-elea-plato",
+      "fromPerson": "zeno-elea",
+      "toPerson": "plato",
+      "fromNode": "zeno-elea:work:paradoxes:sec:plurality-b1-b3",
+      "toNode": "plato:work:parmenides:sec:eight-hypotheses",
+      "type": "承接",
+      "note": "柏拉图在《巴门尼德篇》（127d–128e、135d–136e）不仅详录芝诺反“多”归谬论证，更借巴门尼德之口要求青年苏格拉底效法并拓展芝诺的方法——既考察“某物存在”的后果，也考察“某物不存在”的后果——直接铸成后半部关于“一”的八组辩证演练。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/plato-parmenides/",
+      "reference": {
+        "label": "柏拉图《巴门尼德篇》127d–128e、135d–137c；芝诺 DK 29 A12、B1–B3",
+        "kind": "primary"
+      },
+      "additionalReference": {
+        "label": "SEP · Zeno of Elea §2",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/zeno-elea/"
+      }
+    },
+    {
+      "id": "zeno-elea-aristotle",
+      "fromPerson": "zeno-elea",
+      "toPerson": "aristotle",
+      "fromNode": "zeno-elea:work:paradoxes:sec:dichotomy-achilles",
+      "toNode": "aristotle:work:physics",
+      "type": "回应",
+      "note": "亚里士多德在《物理学》VI.2、VI.9（239b5–240a18）、VII.5（250a19–22）与 VIII.8（263a4–b9）全面记录并逐一反驳芝诺四大运动悖论与谷粒悖论，并为此创立“潜无限 vs 实无限”及“连续统不可由无延展点拼成”的古典物理学基石。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/paradox-zeno/",
+      "reference": {
+        "label": "亚里士多德《物理学》VI.9 239b5–240a18、VII.5 250a19–22、VIII.8 263a4–b9",
+        "kind": "primary"
+      },
+      "additionalReference": {
+        "label": "SEP · Aristotle's Natural Philosophy",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/aristotle-natphil/"
+      }
+    },
+    {
+      "id": "zeno-elea-russell",
+      "fromPerson": "zeno-elea",
+      "toPerson": "russell",
+      "fromNode": "zeno-elea:work:paradoxes:sec:arrow-stadium",
+      "toNode": null,
+      "type": "回应",
+      "note": "罗素在《数学原则》（1903，第 42 章）与《我们关于外部世界的知识》（第 6 讲）高度盛赞芝诺的论证“无比精妙深刻”，借助康托尔超穷集合论与魏尔斯特拉斯连续统理论回应运动悖论，并由“飞矢不动”提出著名的“在—在运动理论（at-at theory）”。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/paradox-zeno/",
+      "reference": {
+        "label": "罗素《数学原则》Ch. XLII §§327–337；《我们关于外部世界的知识》Lecture VI",
+        "kind": "primary"
+      },
+      "additionalReference": {
+        "label": "SEP · Bertrand Russell",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/russell/"
+      }
+    },
+    {
+      "id": "heraclitus-plato",
+      "fromPerson": "heraclitus",
+      "toPerson": "plato",
+      "fromNode": "heraclitus:work:fragments:sec:river-flux",
+      "toNode": "plato:work:theaetetus:sec:perception-flux",
+      "type": "回应",
+      "note": "柏拉图在《克拉底鲁篇》（402a）与《泰阿泰德篇》（152d–160e、179d–183c）将赫拉克利特河流流变学说与普罗泰戈拉感觉相对主义联结解剖，论证若万物在一切方面皆瞬息流变，则语言命名与稳定知识皆将崩溃，借此反证永恒不变理念的必要。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/plato-theaetetus/",
+      "reference": {
+        "label": "柏拉图《泰阿泰德篇》152d–160e、179d–183c；《克拉底鲁篇》402a、439c–440d",
+        "kind": "primary"
+      },
+      "additionalReference": {
+        "label": "SEP · Heraclitus §3.1",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/heraclitus/"
+      }
+    },
+    {
+      "id": "heraclitus-aristotle",
+      "fromPerson": "heraclitus",
+      "toPerson": "aristotle",
+      "fromNode": "heraclitus:work:fragments:sec:unity-of-opposites",
+      "toNode": "aristotle:work:metaphysics:sec:gamma",
+      "type": "回应",
+      "note": "亚里士多德在《形而上学》第四卷（Γ.3 1005b23–25、Γ.5 1010a10–15、Γ.7 1012a24–26）捍卫非矛盾律作为存在之最确定原则时，反复将赫拉克利特的对立统一格言与克拉底鲁的极端流变论列为首要批判靶子。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/heraclitus/",
+      "reference": {
+        "label": "亚里士多德《形而上学》Γ.3 1005b23–25、Γ.5 1010a10–15、Γ.7 1012a24–26",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "heraclitus-hegel",
+      "fromPerson": "heraclitus",
+      "toPerson": "hegel",
+      "fromNode": "heraclitus:work:fragments:sec:unity-of-opposites",
+      "toNode": "hegel:work:logic:sec:doctrine-of-being",
+      "type": "承接",
+      "note": "黑格尔在《哲学史讲演录》卷一盛赞“没有一个赫拉克利特的命题，我没有纳入我的《逻辑学》中”，并在《大逻辑》存在论开篇将赫拉克利特对巴门尼德静止“纯有”的突破奉为“有—无—变易（Werden）”辩证法的历史起点。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/hegel-dialectics/",
+      "reference": {
+        "label": "黑格尔《逻辑学》第一卷第一章“变易”附释；《哲学史讲演录》卷一“赫拉克利特”",
+        "kind": "primary"
+      },
+      "additionalReference": {
+        "label": "SEP · Heraclitus",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/heraclitus/"
+      }
+    },
+    {
+      "id": "heraclitus-nietzsche",
+      "fromPerson": "heraclitus",
+      "toPerson": "nietzsche",
+      "fromNode": "heraclitus:work:fragments:sec:fire-cosmos-soul",
+      "toNode": "nietzsche:work:twilight-of-idols",
+      "type": "承接",
+      "note": "尼采从早期《希腊悲剧时代的哲学》（§§5–8）一直到晚期《偶像的黄昏》（“哲学中的理性”§2），始终尊奉赫拉克利特为唯一拒绝把“生成”诬陷为虚假幻象的高贵哲学家，并从其“儿童弈棋般的宇宙活火游戏”（DK 22 B52）中汲取肯定生命的悲剧智慧。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/nietzsche/",
+      "reference": {
+        "label": "尼采《偶像的黄昏》“哲学中的理性”§2；《希腊悲剧时代的哲学》§§5–8；赫拉克利特 DK 22 B30、B52",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "pythagoras-plato-phaedo",
+      "fromPerson": "pythagoras",
+      "toPerson": "plato",
+      "fromNode": "pythagoras:work:tradition:sec:metempsychosis-bios",
+      "toNode": "plato:work:phaedo:sec:harmony-objections",
+      "type": "回应",
+      "note": "柏拉图在《斐多篇》中以菲洛劳斯的门徒辛弥阿斯与刻贝斯为苏格拉底临终对谈者，既深刻吸收毕达哥拉斯派的灵魂不朽、轮回与净化伦理（61d–67b），又正面反驳辛弥阿斯所提“灵魂只是身体弦音和谐”的学派变体（85e–95a）。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/philolaus/",
+      "reference": {
+        "label": "柏拉图《斐多篇》61d–67b、85e–95a；毕达哥拉斯早期见证 DK 14 A8a",
+        "kind": "primary"
+      },
+      "additionalReference": {
+        "label": "SEP · Pythagoras §3",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/pythagoras/"
+      }
+    },
+    {
+      "id": "pythagoras-aristotle",
+      "fromPerson": "pythagoras",
+      "toPerson": "aristotle",
+      "fromNode": "pythagoras:work:tradition:sec:harmonics-all-is-number",
+      "toNode": "aristotle:work:metaphysics:sec:alpha",
+      "type": "回应",
+      "note": "亚里士多德在《形而上学》A.5（985b23–986b8）、A.8（989b29–990a32）与《论天》II.13 中留下关于“所谓毕达哥拉斯派”数理本原、十对立表与中央火宇宙的最系统一手述评，同时严厉批判其混淆抽象数学对象与物理运动质料、以先验圣数 10 强添“对地”。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/pythagoreanism/",
+      "reference": {
+        "label": "亚里士多德《形而上学》A.5 985b23–986b8、A.8 989b29–990a32；《论天》II.13 293a18–b1",
+        "kind": "primary"
+      },
+      "additionalReference": {
+        "label": "SEP · Aristotle's Metaphysics",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+      }
+    },
+    {
+      "id": "democritus-sextus",
+      "fromPerson": "democritus",
+      "toPerson": "sextus",
+      "fromNode": "democritus:work:atomism:sec:eidola-epistemology",
+      "toNode": "sextus:work:against-mathematicians:sec:m7-8-logicians",
+      "type": "承接",
+      "note": "塞克斯都·恩披里柯在《反数学家》VII.135–140 中逐字抄录保存了德谟克利特最关键的认识论残篇（DK 68 B6–B11），并在《皮浪主义纲要》I.213–214 细致辨析：原子论虽以“甜苦皆属约定”撼动感官独断，却仍独断宣称唯有原子与虚空实在，因而异于皮浪派悬搁判断。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/skepticism-ancient/",
+      "reference": {
+        "label": "塞克斯都《反数学家》VII.135–140、《皮浪主义纲要》I.213–214；德谟克利特 DK 68 B6–B11",
+        "kind": "primary"
+      },
+      "additionalReference": {
+        "label": "SEP · Democritus §4",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/democritus/"
+      }
+    },
+    {
+      "id": "democritus-locke",
+      "fromPerson": "democritus",
+      "toPerson": "locke",
+      "fromNode": "democritus:work:atomism:sec:eidola-epistemology",
+      "toNode": "locke:work:essay:sec:book2-ch8-qualities",
+      "type": "承接",
+      "note": "经由 17 世纪伽桑狄与波义耳复兴古代微粒—原子假说，洛克在《人类理智论》卷二第 8 章将德谟克利特 B9/B125“色味冷热皆属约定，实在唯有原子形状运动与虚空”的古典区分系统改铸为近代机械论认识论的“第一性质与第二性质”理论。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/qualities-prim-sec/",
+      "reference": {
+        "label": "德谟克利特 DK 68 B9、B125；洛克《人类理智论》卷二第 8 章 §§7–26",
+        "kind": "primary"
+      },
+      "additionalReference": {
+        "label": "SEP · Locke's Philosophy of Science",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/locke-philosophy-science/"
+      }
+    },
+    {
+      "id": "parmenides-heidegger",
+      "fromPerson": "parmenides",
+      "toPerson": "heidegger",
+      "fromNode": "parmenides:work:on-nature:sec:two-ways-thought-being",
+      "toNode": "heidegger:work:being-and-time:sec:seinsfrage-dasein",
+      "type": "回应",
+      "note": "海德格尔自《存在与时间》（§1、§6、§44）至 1942/43 年《巴门尼德》讲座，持续重释巴门尼德 B1 的“真理（alētheia，去蔽）”与 B3 的“思与存在同一”，既尊其为西方存在之问的源初开端，也诊断西方存在论如何由此逐步滑向遗忘存在论差异的现成实体化。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/heidegger/",
+      "reference": {
+        "label": "海德格尔《存在与时间》§§1, 6, 44；《巴门尼德》（GA 54）；巴门尼德 DK 28 B1、B3",
+        "kind": "primary"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "democritus-marx",
+      "fromPerson": "democritus",
+      "toPerson": "marx",
+      "fromNode": "democritus:work:atomism:sec:vortex-necessity",
+      "toNode": null,
+      "type": "回应",
+      "note": "青年马克思在 1841 年博士论文《德谟克利特的自然哲学和伊壁鸠鲁的自然哲学的差别》中细致比较两代原子论，批判传统把伊壁鸠鲁视为拙劣抄袭者的成见，指出德谟克利特偏向经验博学与严格机械必然性，而伊壁鸠鲁借“原子偏斜”彰显了自我意识的自由原则。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/democritus/",
+      "reference": {
+        "label": "马克思《德谟克利特的自然哲学和伊壁鸠鲁的自然哲学的差别》（1841，MEGA² I/1）",
+        "kind": "primary"
+      },
+      "additionalReference": {
+        "label": "SEP · Epicurus",
+        "kind": "secondary",
+        "url": "https://plato.stanford.edu/entries/epicurus/"
+      }
+    },
+    {
+      "id": "thales-aristotle",
+      "fromPerson": "thales",
+      "toPerson": "aristotle",
+      "fromNode": "thales:work:testimonia:sec:water-arche",
+      "toNode": "aristotle:work:metaphysics:sec:alpha",
+      "type": "回应",
+      "note": "亚里士多德在《形而上学》第一卷第 3 章（983b6–27）明确将主张“水为万物本原”的泰勒斯确立为西方自然哲学（质料因探究）的创始人，并在《论灵魂》I.2（405a19–21）与 I.5（411a7–8）专门辨析其“磁石有灵魂”及“万物充满神灵”的动力学推论。",
+      "main": false,
+      "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+      "reference": {
+        "label": "亚里士多德《形而上学》A.3 983b6–27（DK 11 A12）；并见《论灵魂》I.2 405a19–21、I.5 411a7–8（DK 11 A22）",
+        "kind": "primary",
+        "work": "形而上学"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "anaximander-aristotle",
+      "fromPerson": "anaximander",
+      "toPerson": "aristotle",
+      "fromNode": "anaximander:work:on-nature:sec:apeiron-arche",
+      "toNode": "aristotle:work:physics",
+      "type": "回应",
+      "note": "亚里士多德在《物理学》第三卷第 4–5 章（203b3–15, 204b22–29）详细评析阿那克西曼德“无定者（apeiron）”作为不死不灭、包围并掌管一切之神圣本原的逻辑依据，又在《论天》II.13（295b10–16）记录并反驳其凭几何等距论证大地悬空静止的对称推理。",
+      "main": false,
+      "source": "https://classics.mit.edu/Aristotle/physics.3.iii.html",
+      "reference": {
+        "label": "亚里士多德《物理学》III.4 203b3–15（DK 12 A15）；《论天》II.13 295b10–16（DK 12 A26）",
+        "kind": "primary",
+        "work": "物理学"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "anaxagoras-plato",
+      "fromPerson": "anaxagoras",
+      "toPerson": "plato",
+      "fromNode": "anaxagoras:work:on-nature:sec:mixing-teleology-critique",
+      "toNode": "plato:work:phaedo:sec:second-sailing",
+      "type": "回应",
+      "note": "柏拉图在《斐多篇》97b–99d 借苏格拉底之口详述阅读阿那克萨戈拉《论自然》的著名经历：他听闻“努斯（心灵）安排并造成一切”时满怀欣喜，却失望地发现阿那克萨戈拉仍只诉诸空气、以太与水等机械物理因素而不以“至善”作目的论解释，遂借此转入诉诸理念的“第二次航行”。",
+      "main": true,
+      "source": "https://classics.mit.edu/Plato/phaedo.html",
+      "reference": {
+        "label": "柏拉图《斐多篇》97b–99d 评阿那克萨戈拉“努斯”说；并见《申辩篇》26d 提及太阳巨石说",
+        "kind": "primary",
+        "work": "斐多篇"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "anaxagoras-aristotle",
+      "fromPerson": "anaxagoras",
+      "toPerson": "aristotle",
+      "fromNode": "anaxagoras:work:on-nature:sec:nous-vortex",
+      "toNode": "aristotle:work:metaphysics:sec:alpha",
+      "type": "回应",
+      "note": "亚里士多德在《形而上学》A.3（984b15–18）盛赞阿那克萨戈拉引入“努斯”作为宇宙秩序之因宛如“胡言乱语者中的清醒者”，但随即在 A.4（985a18–21）批评他把努斯当作戏台上的“机械降神”，仅在自然解释陷入绝境时才搬出来充数。",
+      "main": false,
+      "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+      "reference": {
+        "label": "亚里士多德《形而上学》A.3 984b15–18 与 A.4 985a18–21 评阿那克萨戈拉努斯学说",
+        "kind": "primary",
+        "work": "形而上学"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "anaxagoras-aristotle-nous",
+      "fromPerson": "anaxagoras",
+      "toPerson": "aristotle",
+      "fromNode": "anaxagoras:work:on-nature:sec:nous-vortex",
+      "toNode": "aristotle:work:de-anima:sec:book3-nous",
+      "type": "承接",
+      "note": "亚里士多德在《论灵魂》第三卷第 4 章（429a18–20）明确点名援引阿那克萨戈拉 DK 59 B12，借用“努斯必须纯粹不混（amigē）方能主宰并认识万物”的原理，将其转化为人类理智在思考一切可思形式之前自身不具任何特定现实性质的核心论证。",
+      "main": false,
+      "source": "https://classics.mit.edu/Aristotle/soul.3.iii.html",
+      "reference": {
+        "label": "亚里士多德《论灵魂》III.4 429a18–20 显名援引阿那克萨戈拉 DK 59 B12",
+        "kind": "primary",
+        "work": "论灵魂"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "empedocles-plato",
+      "fromPerson": "empedocles",
+      "toPerson": "plato",
+      "fromNode": "empedocles:work:on-nature:sec:four-roots",
+      "toNode": "plato:work:timaeus",
+      "type": "承接",
+      "note": "柏拉图在《美诺篇》76c–d 显名引述恩培多克勒“流射与感官孔道”的色觉理论，更在晚年宇宙论巨著《蒂迈欧篇》（31b–32c、53c–56c）直接承接其火、气、水、土四元素基本架构，并以正多面体几何结构将其重新数学化。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/empedocles/",
+      "reference": {
+        "label": "柏拉图《蒂迈欧篇》31b–32c、53c–56c 及《美诺篇》76c–d 引述恩培多克勒",
+        "kind": "primary",
+        "work": "蒂迈欧篇"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "empedocles-aristotle",
+      "fromPerson": "empedocles",
+      "toPerson": "aristotle",
+      "fromNode": "empedocles:work:on-nature:sec:love-strife-cycle",
+      "toNode": "aristotle:work:metaphysics:sec:alpha",
+      "type": "回应",
+      "note": "亚里士多德在《形而上学》A.3–A.4（984a8–11, 984b32–985a31）肯定恩培多克勒确立四元素与“爱/争”双重动因，同时剖析爱争在合离功能上的内在矛盾；又在《物理学》II.8（198b29–32）专门反驳其“牛首人身”偶然拼合存续说以确立自然目的论，并在《论灵魂》I.2（404b8–15）引述 B109“同类相知”。",
+      "main": false,
+      "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+      "reference": {
+        "label": "亚里士多德《形而上学》A.3–A.4（984a8–985a31）；《物理学》II.8 198b29–32；《论灵魂》I.2 404b8–15",
+        "kind": "primary",
+        "work": "形而上学"
       },
       "additionalReference": null
     }

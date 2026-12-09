@@ -70,9 +70,9 @@
 | **Batch 13** | 功利与早期女权 + 拉丁经院上：`bentham` 边沁、`wollstonecraft` 沃斯通克拉夫特、`boethius` 波爱修、`anselm` 安瑟伦、`abelard` 阿伯拉尔 | ✅ 已完成 | 5 人全数升至 `deep`，完成 14 部核心原著（+4 辅助）共 42 个章段、60 份 `readingNote` 及 12 条边升级 + 10 条新边（59/59 外链 HTTP 200，修复 2 处失效链接） |
 | **Batch 14** | 经院晚期与伊斯兰哲学上：`scotus` 邓斯·司各脱、`ockham` 奥卡姆的威廉、`farabi` 法拉比、`avicenna` 伊本·西那、`ghazali` 安萨里 | ✅ 已完成 | 5 人全数升至 `deep`，完成 12 部核心原著（+8 辅助）共 38 个章段、58 份 `readingNote` 及 13 条边升级 + 9 条新边（44/44 外链 HTTP 200） |
 | **Batch 15** | 伊斯兰—犹太下与晚古罗马：`averroes` 阿威罗伊、`maimonides` 迈蒙尼德、`plotinus` 普罗提诺、`sextus` 塞克斯都·恩披里柯、`cicero` 西塞罗 | ✅ 已完成 | 5 人全数升至 `deep`，完成 11 部核心原著（+7 辅助）共 35 个章段、53 份 `readingNote` 及 17 条边升级 + 8 条新边（59/59 外链 HTTP 200），并与 Batch 12/13/14 完成 7 条跨批边双端章段合拢 |
-| **Batch 16** | 罗马斯多葛与雅典智者/苏格拉底：`seneca` 塞涅卡、`marcus-aurelius` 马可·奥勒留、`zeno-citium` 基提翁的芝诺、`socrates` 苏格拉底、`protagoras` 普罗泰戈拉 | ⏳ 待开始 | — |
-| **Batch 17** | 埃利亚存在论与前苏格拉底上：`parmenides` 巴门尼德、`zeno-elea` 埃利亚的芝诺、`heraclitus` 赫拉克利特、`democritus` 德谟克利特、`pythagoras` 毕达哥拉斯 | ⏳ 待开始 | — |
-| **Batch 18** | 前苏格拉底自然哲学收官：`thales` 泰勒斯、`anaximander` 阿那克西曼德、`anaxagoras` 阿那克萨戈拉、`empedocles` 恩培多克勒 | ⏳ 待开始 | 4 人收官，102 位哲学家全员完成深度精读 |
+| **Batch 16** | 罗马斯多葛与雅典智者/苏格拉底：`seneca` 塞涅卡、`marcus-aurelius` 马可·奥勒留、`zeno-citium` 基提翁的芝诺、`socrates` 苏格拉底、`protagoras` 普罗泰戈拉 | ✅ 已完成 | 5 人全数升至 `deep`，完成 8 部核心原著（+3 辅助，含增补塞涅卡《论幸福生活》）共 26 个章段、34 份 `readingNote` 及 8 条边升级 + 14 条新边（48/48 外链 HTTP 200，补全 `seneca-elisabeth`） |
+| **Batch 17** | 埃利亚存在论与前苏格拉底上：`parmenides` 巴门尼德、`zeno-elea` 埃利亚的芝诺、`heraclitus` 赫拉克利特、`democritus` 德谟克利特、`pythagoras` 毕达哥拉斯 | ✅ 已完成 | 5 人全数升至 `deep`（严分 DK B 原话残篇与 A 见证），完成 5 部核心残篇聚合共 20 个章段、25 份 `readingNote` 及 11 条边升级 + 13 条新边（40/40 外链 HTTP 200） |
+| **Batch 18** | 前苏格拉底自然哲学收官：`thales` 泰勒斯、`anaximander` 阿那克西曼德、`anaxagoras` 阿那克萨戈拉、`empedocles` 恩培多克勒 | ✅ 已完成 | 4 人全数升至 `deep`（严分 DK B 原话与 A 见证），完成 4 部核心残篇聚合共 15 个章段、19 份 `readingNote` 及 3 条边升级 + 7 条新边（24/24 外链 HTTP 200），并与 Batch 16/17 双端合拢全部跨批边；**全站 102 / 102 位哲学家全员深度精读收官！** |
 
 ---
 

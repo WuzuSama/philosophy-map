@@ -4,59 +4,272 @@
   "shortName": "德谟克利特",
   "latin": "Democritus",
   "aliases": [
-    "阿布德拉的德谟克利特"
+    "阿布德拉的德谟克利特",
+    "Democritus of Abdera"
   ],
   "born": -460,
   "died": -370,
   "dates": "约前460–约前370",
   "era": "ancient",
   "domain": "metaphysics",
-  "maturity": "catalog",
-  "summary": "古代原子论的集大成者。他与留基伯大胆承认“虚空”的存在，认为万物由无数不可分割的原子在虚空中碰撞结合而成，并率先提出颜色、滋味只是感官“约定”，实在唯有原子与虚空。",
+  "maturity": "deep",
+  "summary": "古代原子论的集大成者，与前辈留基伯共同铸就了西方机械自然哲学的古典范式。为回应巴门尼德“无中不能生有、非存在不可存在”的铁律，他把永恒不变的实在化为无数不可分割的“原子（atomon）”，又大胆赋予“虚空（kenon）”以实在性，仅凭形状、秩序与位置在机械漩涡中的碰撞重组解释无限宇宙的生成；他率先区分感官“约定”与客观“实在”，并以节制适度、免于焦虑的“心灵欢愉（euthymia）”奠定了自然主义伦理学的先声。",
+  "scopeNote": "德谟克利特生于色雷斯海岸的阿布德拉，比苏格拉底略年轻却常被传统归入前苏格拉底自然哲学传统，传称周游埃及、巴比伦且享高寿。后世罗马编目家色拉绪洛斯曾将他名下涵盖物理、数学、音乐、伦理与语言学的数十部著作整理为十三组四联剧，然而全部整书均已失传；更重要的是，自亚里士多德起，古代学说志往往把先驱**留基伯（Leucippus, DK 67）**与**德谟克利特（DK 68）**合传，两人关于原子基本原理的归属（如《大世界系统》多归留基伯、《小世界系统》归德谟克利特）难以彻底剥离。本条目严格依据 DK 68 A 组见证与 B 组残篇（兼明留基伯 DK 67 合传边界），绝不伪造已佚整书。",
   "source": "https://plato.stanford.edu/entries/democritus/",
+  "additionalSources": [
+    {
+      "label": "SEP · Leucippus",
+      "url": "https://plato.stanford.edu/entries/leucippus/"
+    },
+    {
+      "label": "SEP · Ancient Atomism",
+      "url": "https://plato.stanford.edu/entries/atomism-ancient/"
+    },
+    {
+      "label": "SEP · Primary and Secondary Qualities in Early Modern Philosophy",
+      "url": "https://plato.stanford.edu/entries/qualities-prim-sec/"
+    },
+    {
+      "label": "SEP · Ancient Ethical Theory",
+      "url": "https://plato.stanford.edu/entries/ethics-ancient/"
+    }
+  ],
+  "corpus": {
+    "note": "通行编目为 Diels-Kranz《前苏格拉底残篇》DK 67（留基伯）与 DK 68（德谟克利特：A1–A169 古代见证，B0a–B309 残篇，其中约二百余条伦理格言经斯托拜乌斯与“德谟克拉底斯箴言集”保存，部分真伪在学界仍有细致甄别）。权威双语研究本包括 C. C. W. Taylor, The Atomists: Leucippus and Democritus (1999) 及最新洛布古典丛书 Laks & Most, Early Greek Philosophy, Vol. VII (2016), Atomists。中文通行汪子嵩等《希腊哲学史》第一卷及苗力田主编《古希腊哲学》所收原子论残篇译文。",
+    "references": [
+      {
+        "label": "SEP · Democritus 主条目（Sylvia Berryman）",
+        "url": "https://plato.stanford.edu/entries/democritus/"
+      },
+      {
+        "label": "SEP · Ancient Atomism（Sylvia Berryman）",
+        "url": "https://plato.stanford.edu/entries/atomism-ancient/"
+      },
+      {
+        "label": "SEP · Leucippus（Sylvia Berryman）",
+        "url": "https://plato.stanford.edu/entries/leucippus/"
+      }
+    ]
+  },
   "keywords": [
     "原子与虚空",
-    "机械必然",
-    "约定与实在"
+    "埃利亚回应",
+    "机械漩涡必然性",
+    "影象感知论",
+    "约定与实在",
+    "心灵欢愉"
+  ],
+  "featuredWorkTitles": [
+    "大世界系统与伦理残篇"
   ],
   "themes": [
     {
       "id": "democritus:theme:atoms-void",
-      "title": "原子与虚空的机械自然观",
-      "guide": "既保留巴门尼德式的永恒不变实体（微小原子），又引入虚空为运动让出空间，以纯机械碰撞而非神圣目的解释宇宙生成。",
+      "title": "原子与虚空对埃利亚禁令的破局",
+      "guide": "直面巴门尼德与芝诺关于“非存在不存在”“无限分割导致悖论”的双重夹击，留基伯与德谟克利特既为每一颗微小原子保留了巴门尼德式不生不灭、充实不可分的属性，又大胆宣布“虚空（无）”并不比“充实（有）”更不实在，以纯几何的形状、秩序与位置差异还原世间万象。",
+      "workIds": [
+        "democritus:work:atomism"
+      ]
+    },
+    {
+      "id": "democritus:theme:vortex-necessity",
+      "title": "机械漩涡、无限世界与无目的必然性",
+      "guide": "拒斥阿那克萨戈拉的“努斯（心智）”与柏拉图、亚里士多德的神圣目的论，原子论主张宇宙绝非为任何善好目的而设计：无数原子在无限虚空中因碰撞反弹自然卷起机械漩涡（dinē），同类相聚形成无数兴灭更替的世界，一切生成皆循机械必然性（anankē）展开。",
       "workIds": [
         "democritus:work:atomism"
       ]
     },
     {
       "id": "democritus:theme:convention-reality",
-      "title": "感官约定与理性真知",
-      "guide": "名言“甜是约定，苦是约定，热是约定，冷是约定，颜色是约定；实在唯有原子与虚空”，提前两千年预告近代第一性与第二性之分。",
+      "title": "影象感知、“约定 vs 实在”与真假二知",
+      "guide": "借物体表面持续脱落的原子薄膜“影象（eidōla）”撞击感官来解释视觉与认知，由此推导出惊世骇俗的认识论鸿沟：甜苦冷热与色彩只是感官互动的“约定（nomōi）”，真正实在的唯有原子与虚空（B9、B125）；感官仅提供“暗昧之知”，唯理智方能穿透表象获得“合法之知”（B11）。",
       "workIds": [
         "democritus:work:atomism"
       ]
     },
     {
       "id": "democritus:theme:cheerfulness",
-      "title": "节制与心灵欢愉",
-      "guide": "伦理残篇主张幸福不在于外物占有，而在于灵魂的适度、节制与免于焦虑的“欢愉”（euthymia），启发伊壁鸠鲁伦理学。",
+      "title": "节制欢愉（Euthymia）与城邦政治伦理",
+      "guide": "伦理残篇不诉诸来世赏罚或神意威吓，而是将人生至善定为灵魂平稳安宁、节制适度的“欢愉（euthymia）”或“安泰（euestō）”（B3、B191）；强调内在羞耻与自我律己胜过畏惧法律，在政治上珍视民主城邦的自由与公民和谐（B251–B252），直接开启伊壁鸠鲁伦理学先河。",
       "workIds": [
         "democritus:work:atomism"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "democritus:theme:atoms-void",
+      "to": "democritus:theme:vortex-necessity",
+      "label": "宇宙展开",
+      "note": "确立不可分原子与虚空的本体前提后，原子论无需神明或目的因，仅靠碰撞反冲与漩涡分选即可自然推出无限宇宙的机械生成。"
+    },
+    {
+      "from": "democritus:theme:atoms-void",
+      "to": "democritus:theme:convention-reality",
+      "label": "认识论推论",
+      "note": "既然客观实在只有无色无味的几何原子与虚空，感官呈现的甜苦色彩便必然退居“约定”层面，从而引出“影象”机制与暗昧/合法二知之辨。"
+    },
+    {
+      "from": "democritus:theme:convention-reality",
+      "to": "democritus:theme:cheerfulness",
+      "label": "祛魅导引",
+      "note": "洞穿感官表象与对死后冥府的虚妄恐惧，正是引导灵魂摆脱过度欲望摇摆、回归节制与平稳“欢愉（euthymia）”的理智基础。"
+    },
+    {
+      "from": "democritus:theme:vortex-necessity",
+      "to": "democritus:theme:cheerfulness",
+      "label": "宿命张力",
+      "note": "机械必然性支配整个自然界与灵魂原子，这与伦理残篇呼唤自主克制、以教化重塑本性（B33）之间构成微妙张力，也是后世伊壁鸠鲁引入“原子偏斜”的直接动因。"
+    }
+  ],
   "works": [
     {
       "id": "democritus:work:atomism",
       "title": "大世界系统与伦理残篇",
-      "aliases": [],
+      "aliases": [
+        "Great World-System and Ethical Fragments",
+        "原子论与伦理残篇",
+        "小世界系统与论欢愉残篇"
+      ],
       "year": "约前420",
-      "maturity": "guided",
-      "description": "勾勒古代原子论的物理学、认识论区分以及节制欢愉的实践伦理。",
-      "attribution": "原著宏富却已散佚，主要经亚里士多德、泰奥弗拉斯托斯与斯托拜乌斯保存（DK 68）",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "汇集古代原子论的物理学、认识论与实践伦理核心文献。涵盖原子与虚空对埃利亚学派的本体破局、机械漩涡与无目的必然性宇宙论、影象流出感知机制与“约定 vs 实在”的认识论张力，以及以心灵欢愉与城邦民主为核心的伦理残篇。",
+      "attribution": "留基伯（《大世界系统》多归其名下，DK 67）与德谟克利特（《小世界系统》《论准则》《论欢愉》等，DK 68）原著均已散佚；物理学与感知论主要经亚里士多德、泰奥弗拉斯托斯、塞克斯都与辛普利丘见证（A 组）保存，认识论与伦理格言主要经塞克斯都、盖伦、斯托拜乌斯保存（B 组）",
+      "edition": "标准编号 DK 67（留基伯）与 DK 68（德谟克利特）；权威校注本 C. C. W. Taylor (1999) 与 Laks & Most, Early Greek Philosophy, Vol. VII (Loeb, 2016)",
+      "source": "https://plato.stanford.edu/entries/democritus/",
+      "catalog": "https://plato.stanford.edu/entries/atomism-ancient/",
+      "additionalSources": [
+        {
+          "label": "SEP · Leucippus",
+          "url": "https://plato.stanford.edu/entries/leucippus/"
+        },
+        {
+          "label": "SEP · Ancient Skepticism（德谟克利特与怀疑论渊源）",
+          "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+        }
+      ],
+      "readingNote": {
+        "title": "文献导读：如何理清留基伯合传、亚里士多德转述与德谟克利特伦理残篇的文本边界？",
+        "summary": "德谟克利特生前著述等身却无一完整传世，解读时既须辨明物理见证中留基伯与德谟克利特的合传脉络，也须审慎检验斯托拜乌斯所录大批伦理箴言如何与原子物理学相契。",
+        "location": "DK 67 A–B；DK 68 A1, A37, A47, A66, A135；B3, B6–B11, B125, B171, B191, B251–B252",
+        "closeReading": "进入德谟克利特精读前须掌握三点文本背景：1）**留基伯与德谟克利特的合传传统**：亚里士多德在《形而上学》A.4（985b4）与《论生灭》I.8（325a23）中常将“留基伯与他的同伴德谟克利特”并举，学界通常视留基伯提出原子与虚空的基础纲领（及唯一明确归其名下的 DK 67 B2 必然性残篇），而德谟克利特将其全面拓展至宇宙学、光学、生物学、认识论与伦理政治全领域；2）**物理依赖 A 组见证、伦理依赖 B 组残篇的不对称**：柏拉图在全部对话中对德谟克利特只字不提，反而由亚里士多德及其高徒泰奥弗拉斯托斯（《论感觉》）为原子论物理学留下了最系统、虽然带有批判立场的见证；3）**历史长波影响**：其物理学经伊壁鸠鲁与卢克莱修改造复兴于 17 世纪机械论科学革命，其“约定 vs 实在”直接预告伽利略与洛克的第一/第二性质之分，马克思的博士论文更专论《德谟克利特的自然哲学和伊壁鸠鲁的自然哲学的差别》。",
+        "sources": [
+          {
+            "label": "SEP · Democritus §1–§2",
+            "url": "https://plato.stanford.edu/entries/democritus/"
+          },
+          {
+            "label": "SEP · Ancient Atomism",
+            "url": "https://plato.stanford.edu/entries/atomism-ancient/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "democritus:work:atomism:sec:atoms-void-eleatic",
+          "kind": "chapter",
+          "name": "A37 与《论生灭》见证·原子与虚空对埃利亚存在论的破局",
+          "title": "《大世界系统与伦理残篇》A37 与《论生灭》见证·原子与虚空对埃利亚存在论的破局",
+          "location": "DK 68 A37（辛普利丘引亚里士多德《论德谟克利特》）；亚里士多德《论生灭》I.8 325a23–b5 与《形而上学》A.4 985b4–20",
+          "text": "亚里士多德在《论生灭》I.8（325a23–b5）一针见血地指出，原子论诞生于对埃利亚学派的正面接招。巴门尼德与麦里梭宣称“若无虚空则不可能运动，而虚空即非存在，故存在唯一不动”，留基伯与德谟克利特既尊重“真正存在者不生不灭、无质变、无内部空隙”的埃利亚标准，又祭出惊人的概念反转：他们称充实的**原子（atomon，不可切割者）**为“有（den）”，称**虚空（kenon）**为“无（mēden）”，却宣称**“有并不比无更加存在”**（ou mallon to den ē to mēden einai，见《形而上学》985b8、DK 68 B156）。据此，每一颗微小原子皆如一座微缩的巴门尼德球体，坚固永恒、绝无内在裂痕；而虚空作为真实存在的空隙间隔，既划清了无数原子的边界，也为它们永恒位移、碰撞、缠结提供了空间。按亚里士多德 A37 与《形而上学》见证，原子本身毫无色彩冷热，彼此仅凭**形状（rhysmos，如 A 与 N）、秩序（diathigē，如 AN 与 NA）与位置（tropē，如 Z 与 N）**三项几何差异，便足以化生万千复合体。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/democritus/",
+          "readingNote": {
+            "title": "精读要点：德谟克利特的原子是“物理不可分”还是“数学不可分”？",
+            "summary": "通过把唯一不变存在“打碎成无穷多颗原子”并把虚空合法化，原子论以极简本体论一次性回应了巴门尼德的不生不灭禁令与芝诺的无限分割悖论。",
+            "location": "亚里士多德《论生灭》I.8 325a23–b5、《形而上学》A.4 985b4–20；DK 68 A37、B156",
+            "closeReading": "精读此见证须辨清两项关键学理争议：1）**“不可分（atomon）”的双重含义**：学界长期争论德谟克利特的原子究竟只是因绝对坚固、内部不含虚空而**物理上不可切割**（如费雷、柏瑞曼倾向此解，亦合《论生灭》325a29），还是连**几何概念上也不可再分**以避开芝诺 B1–B2 悖论（如弗拉斯托斯、萨德利所论）；但可以确定的是，在德谟克利特笔下原子不仅拥有无穷多样的形状（带钩、圆滑、棱角等），理论上甚至可以有很大尺寸（A47），这与后来伊壁鸠鲁限制原子形状种类并引入“最小理论部分”形成鲜明对照；2）**“虚空”的革命意义**：在巴门尼德把“非存在”等同于绝对虚无后，原子论首次把“非物体性的空旷空间”从逻辑虚无中解救出来，成为近代牛顿绝对空间观念的远古先声。",
+            "sources": [
+              {
+                "label": "SEP · Democritus §2（Atomist Doctrine）",
+                "url": "https://plato.stanford.edu/entries/democritus/"
+              },
+              {
+                "label": "SEP · Ancient Atomism §2",
+                "url": "https://plato.stanford.edu/entries/atomism-ancient/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "democritus:work:atomism:sec:vortex-necessity",
+          "kind": "chapter",
+          "name": "留基伯 B2 与 A1/A47/A66·机械漩涡、必然性与多重宇宙生成",
+          "title": "《大世界系统与伦理残篇》留基伯 B2 与 A1/A47/A66·机械漩涡、必然性与多重宇宙生成",
+          "location": "DK 67 B2（留基伯《论努斯》）；DK 68 A1（第欧根尼 IX.44–45）、A40（希波吕托斯）、A47、A66–A69",
+          "text": "留基伯唯一确凿传世的原话残篇（DK 67 B2）奠定了早期原子论的因果铁律：**“没有任何事物无缘无故地发生，一切皆出于理据与必然性（ek logou te kai hyp' anankēs）。”**德谟克利特彻底承袭并展开了这套无目的机械宇宙学（DK 68 A1、A40、A66）：在无限虚空中，无数原子自永恒以来便持续运动、彼此撞击反弹；当大批原子在某片区域汇聚碰撞，便自发卷起一场巨大的**宇宙漩涡（dinē）**。在漩涡筛选作用下，“同类趋向同类”（DK 68 B164，恰如海浪将圆卵石与长卵石分别冲聚在沙滩不同地带，或筛子将扁豆、大麦与小麦自然分堆），笨重迟缓的大原子沉聚中心结成大地，轻捷圆滑的小原子被挤向外缘化为天火与星辰。由此生成的并非唯一神圣宇宙，而是无数大小各异、有的无日月、有的无水木、不断诞生又碰撞毁灭的**无限世界（apeiroi kosmoi）**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/democritus/",
+          "readingNote": {
+            "title": "精读要点：亚里士多德为何一方面指责原子论“听任偶然”，一方面又指责它“只讲必然”？",
+            "summary": "原子论中“必然（anankē）”与“自发/偶然（automaton）”看似矛盾，实则共同指向同一靶子——彻底驱逐宇宙生成中的神圣意图与目的因。",
+            "location": "DK 67 B2；DK 68 A1、A40、A66–A69、B164（对照亚里士多德《物理学》II.4 196a24–35 与《形而上学》A.4 985b19）",
+            "closeReading": "理解原子论的机械论特质须辨析三处要点：1）**“必然”与“偶然”的真实兼容**：亚里士多德在《物理学》II.4 批评德谟克利特把天体漩涡归于“自发/偶然”（automaton），并非指原子论主张无因随机，而是按亚里士多德的目的论标准，凡**不为了某种善好目的（telos）**而发生的过程都叫“偶然”；在德谟克利特自己看来，每一颗原子的撞击轨迹完全由先前的机械碰撞与形状严格决定（即必然性），既无神灵设计，也无神秘外力；2）**与伊壁鸠鲁的重量下落之别**：据阿埃提乌斯等见证（A47），德谟克利特尚未像伊壁鸠鲁那样把“自上而下的绝对重力坠落”当作原子的原生运动，原子的永恒震荡与碰撞并无绝对上下方向，只在漩涡内部才分出向心与离心；3）**哲学史的分水岭**：这套取消目的论的解释纲领遭到柏拉图《蒂迈欧篇》与亚里士多德目的论自然哲学的全面压制，却在两千年后成为伽利略、笛卡尔与波义耳近代机械论物理学的思想远祖。",
+            "sources": [
+              {
+                "label": "SEP · Democritus §3（Cosmology and Causation）",
+                "url": "https://plato.stanford.edu/entries/democritus/"
+              },
+              {
+                "label": "SEP · Leucippus",
+                "url": "https://plato.stanford.edu/entries/leucippus/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "democritus:work:atomism:sec:eidola-epistemology",
+          "kind": "chapter",
+          "name": "B6–B11、B125 与 A135·影象感知论、“约定 vs 实在”与暗昧/合法二知",
+          "title": "《大世界系统与伦理残篇》B6–B11、B125 与 A135·影象感知论、“约定 vs 实在”与暗昧/合法二知",
+          "location": "DK 68 B6–B11（塞克斯都 M VII.135–140）、B125（盖伦《论医学经验》）、A135（泰奥弗拉斯托斯《论感觉》49–83）",
+          "text": "既然宇宙唯有无色无味的原子与虚空，我们为何能看见红花、尝到蜂蜜之甜？据泰奥弗拉斯托斯《论感觉》（A135）详述，德谟克利特以纯物理接触解释一切感知：万物表面不断脱落极细微的原子薄膜**“影象”（eidōla）**，在空气中压印变形后撞入眼睛与灵魂中圆滑迅捷的火性原子，遂产生视觉；甜味源于圆润适中的原子轻抚舌面，酸涩苦味则源于尖锐带钩的原子撕扯口腔。由此，德谟克利特在 **B9** 与 **B125** 写下震动古今的名言：**“按约定（nomōi）有甜，按约定有苦，按约定有热、有冷、有颜色；但在实在（eteēi）中，唯有原子与虚空。”**在 **B11** 中，他随之划出两种认识：视觉、听觉、嗅觉、味觉与触觉皆属**“暗昧之知”（skotiē gnōmē）**；当感官因对象过于细微而失效时，唯有凭借更精微器官切入原子层面的理智判断，方为**“合法之知”（gnēsiē gnōmē）**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/democritus/",
+          "readingNote": {
+            "title": "精读要点：“可怜的心智，你从我们这里取得证据，却要推翻我们？”——德谟克利特是怀疑论者吗？",
+            "summary": "盖伦所存 B125 精彩呈现了感官对理智的反唇相讥：如果原子论彻底剥夺了感官的真实性，依赖感官现象建立的原子论本身又岂能幸免？",
+            "location": "DK 68 B6–B11（塞克斯都 M VII.135–140）、B117（真理在深渊）、B125（盖伦）、A135（泰奥弗拉斯托斯）",
+            "closeReading": "精读德谟克利特认识论最精彩处，在于他本人早已清醒地察觉到机械还原论的内在悖论：1）**B125 的戏剧性自嘲**：德谟克利特先借理智宣告甜苦色彩皆属约定、唯有原子与虚空实在，紧接着却让**感官开口反击理智**：“可怜的心智（talaina phren），你从我们这里借取证据，却反过来想推翻我们？你的推翻正是你自己的倾覆！”这表明德谟克利特绝非天真的教条还原论者，而是比近代哲学家早两千年便触及了“科学实在论如何依赖经验表象自我证成”的难题；2）**并非彻底皮浪怀疑论**：尽管塞克斯都·恩披里柯极力征引 B6–B10 与 B117（“我们其实一无所知，因为真理深藏在深渊之中”）把德谟克利特拉入怀疑论阵营，B11 的“合法之知”明确肯定了理智从感官现象推知底层原子结构的能力；3）**近代回响**：B9/B125 将颜色滋味降为感官相互作用的产物、仅将几何形状与运动保留给客观实在，直接成为伽利略《试金者》与洛克《人类理智论》卷二第 8 章“第一性质与第二性质”区分的古典源头。",
+            "sources": [
+              {
+                "label": "SEP · Democritus §4（Epistemology and Perception）",
+                "url": "https://plato.stanford.edu/entries/democritus/"
+              },
+              {
+                "label": "SEP · Primary and Secondary Qualities",
+                "url": "https://plato.stanford.edu/entries/qualities-prim-sec/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "democritus:work:atomism:sec:euthymia-politics",
+          "kind": "chapter",
+          "name": "B3、B171、B191 与 B251–B252·心灵欢愉、内在律己与民主城邦",
+          "title": "《大世界系统与伦理残篇》B3、B171、B191 与 B251–B252·心灵欢愉、内在律己与民主城邦",
+          "location": "DK 68 B3、B33、B171、B191、B244、B251–B252、B264（斯托拜乌斯《选集》保存）",
+          "text": "与传统把唯物论歪曲为粗鄙享乐主义的成见相反，德谟克利特遗留的大批伦理残篇展现出一种克己、清醒而温和的人文气度。在传为《论欢愉》开篇的 **B3** 与长段核心残篇 **B191** 中，他确立人生最高境界为**“欢愉”（euthymia）**：它源自**“享乐的适度与生活的匀称（symmetriē）”**，因为过度与不足都会在灵魂中掀起剧烈震荡，令心灵失衡焦躁；人们不应嫉妒权贵富豪，而应常思比自己更困苦者并量力而行。在 **B171** 中他点破幸福之所在：**“幸福（eudaimoniē）不住在牛羊之中，也不住在黄金之中；灵魂才是命运守护神（daimōn）的居所。”**他提倡“在独处时比在众人面前更懂得自我敬畏”（B244、B264），认为教化能重塑人的第二本性（B33），并在政治上留下古代难得的民主赞歌：**“民主制下的贫穷，胜过君主们所谓幸福的奴役，恰如自由胜过奴役。”**（B251）",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/democritus/",
+          "readingNote": {
+            "title": "精读要点：德谟克利特的伦理学与原子物理学究竟有没有内在联系？",
+            "summary": "学界曾长期争论德谟克利特的伦理格言是否只是与原子物理学无关的日常格言集，但从 B191 的“灵魂剧烈运动”与 B33 的“重塑构型”可见，二者存在深刻的隐秘呼应。",
+            "location": "DK 68 B3、B33、B171、B191、B244、B251–B252、B264、B297",
+            "closeReading": "细读德谟克利特伦理残篇需把握两层学术洞察：1）**物理学与伦理学的隐秘桥梁**：弗拉斯托斯等学者敏锐指出，B191 描述过度与不足造成灵魂“剧烈运动（megalas kinēsias）”从而丧失欢愉，B33 称教化“重塑人（metarhythmizei，与原子的形状/构型 rhysmos 同源）并借此造就本性”，可见在德谟克利特眼中，灵魂的宁静欢愉在物理底层正对应着灵魂原子运动节奏的匀称谐调；此外，B297 指出许多人因不了解身体终将解体、编造死后受罚神话而终生惶恐，已直接预告了伊壁鸠鲁“以原子物理学消除死亡恐惧”的疗法；2）**独立于神意的内在良知与城邦意识**：德谟克利特不仅把“灵魂自尊”（B264：纵使无人知晓亦不作恶）确立为道德准绳，而且不同于后世退隐花园的伊壁鸠鲁，他高度重视城邦公共事务（B252：“城邦治理良好乃最大支柱，城邦安则万事安”），为古典希腊自然主义公民伦理留下了独特范本。",
+            "sources": [
+              {
+                "label": "SEP · Democritus §5（Ethics and Politics）",
+                "url": "https://plato.stanford.edu/entries/democritus/"
+              },
+              {
+                "label": "SEP · Epicurus",
+                "url": "https://plato.stanford.edu/entries/epicurus/"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

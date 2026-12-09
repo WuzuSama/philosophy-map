@@ -4,51 +4,272 @@
   "shortName": "埃利亚的芝诺",
   "latin": "Zeno of Elea",
   "aliases": [
-    "芝诺"
+    "芝诺",
+    "Zeno"
   ],
   "born": -490,
   "died": -430,
   "dates": "约前490–约前430",
   "era": "ancient",
   "domain": "metaphysics",
-  "maturity": "catalog",
-  "summary": "巴门尼德的忠实辩护者与归谬辩证法大师。芝诺通过阿喀琉斯追龟、飞矢不动等著名悖论反击常识的多元与运动观，意外揭开了数学连续统与无限可分性的千年难题。",
+  "maturity": "deep",
+  "summary": "巴门尼德的亲传弟子、古代归谬辩证法的开山宗师。面对世人对巴门尼德“存在唯一不动”的嘲笑，芝诺并未正面重复师说，而是先姑且接受常识的“存在为多”与“运动真实”前提，借四十余则归谬论证将其逼入自相矛盾。他留下的反多残篇与二分法、阿喀琉斯追龟、飞矢不动、运动场四大运动悖论，不仅被亚里士多德尊为辩证法源头，更持续拷问着从微积分到现代时空连续统与超任务理论的数学哲学根基。",
+  "scopeNote": "芝诺生平主要见于柏拉图《巴门尼德篇》（约前 450 年随年迈的巴门尼德赴雅典会见青年苏格拉底）及第欧根尼·拉尔修《名哲言行录》卷九（记其反抗僭主遭酷刑不屈的逸闻）。其少年时代所撰散文体论著原书已佚，现存文献严格区分经辛普利丘在《〈物理学〉注》中逐字抄录的极少数原话残篇（DK 29 B1–B4）与经柏拉图、亚里士多德（《物理学》卷六、卷七）、第欧根尼等人保存的转述见证（DK 29 A1–A30）；本条目据此严格区分 B 组残篇与 A 组见证，绝不伪造存世整书。",
   "source": "https://plato.stanford.edu/entries/paradox-zeno/",
+  "additionalSources": [
+    {
+      "label": "SEP · Zeno of Elea（John Palmer）",
+      "url": "https://plato.stanford.edu/entries/zeno-elea/"
+    },
+    {
+      "label": "IEP · Zeno's Paradoxes",
+      "url": "https://iep.utm.edu/zenos-paradoxes/"
+    },
+    {
+      "label": "SEP · Supertasks",
+      "url": "https://plato.stanford.edu/entries/spacetime-supertasks/"
+    },
+    {
+      "label": "SEP · Continuity and Infinitesimals",
+      "url": "https://plato.stanford.edu/entries/continuity/"
+    }
+  ],
+  "corpus": {
+    "note": "通行编目为 Diels-Kranz《前苏格拉底残篇》DK 29（A 见证 A1–A30，B 原话残篇 B1–B4），最新洛布双语校勘本为 Laks & Most, Early Greek Philosophy, Vol. V (2016), Zeno。其中反“多”原话（B1–B3）主要保存于新柏拉图主义注家辛普利丘《亚里士多德〈物理学〉注》（139–141）；四大运动悖论（A25–A28）与谷粒悖论（A29）主要依赖亚里士多德《物理学》VI.2、VI.9（239b5–240a18）与 VII.5（250a19–22）的概述与反驳；论证总旨则由柏拉图《巴门尼德篇》127e–128e 提供最早的一手见证。",
+    "references": [
+      {
+        "label": "SEP · Zeno's Paradoxes（Nick Huggett）",
+        "url": "https://plato.stanford.edu/entries/paradox-zeno/"
+      },
+      {
+        "label": "SEP · Zeno of Elea（John Palmer）",
+        "url": "https://plato.stanford.edu/entries/zeno-elea/"
+      },
+      {
+        "label": "IEP · Zeno's Paradoxes",
+        "url": "https://iep.utm.edu/zenos-paradoxes/"
+      }
+    ]
+  },
   "keywords": [
-    "运动悖论",
-    "归谬法",
-    "连续与无限"
+    "归谬辩证法",
+    "反多元悖论",
+    "二分法与阿喀琉斯",
+    "飞矢不动",
+    "运动场悖论",
+    "时空连续统"
+  ],
+  "featuredWorkTitles": [
+    "关于运动与多的悖论（残篇与见证）"
   ],
   "themes": [
     {
-      "id": "zeno-elea:theme:motion-paradoxes",
-      "title": "运动悖论与时空无限分割",
-      "guide": "二分法、阿喀琉斯追龟与飞矢不动迫使人们直面：空间与时间究竟由无限可分的连续统还是离散最小单位构成？",
+      "id": "zeno-elea:theme:plurality-reductio",
+      "title": "多元论归谬与辩证法起源",
+      "guide": "针对嘲笑巴门尼德“存在唯一”的常识与多元论者，芝诺首创系统性归谬反证（reductio ad absurdum）：先暂且假设“事物为多”，再以大小（B1–B2）与数量（B3）两条进路推导出“既无体积又无限大”“既有限又无限”的荒谬结论，从而为老师反守为攻，被亚里士多德誉为辩证法的发明者。",
       "workIds": [
         "zeno-elea:work:paradoxes"
       ]
     },
     {
-      "id": "zeno-elea:theme:plurality-reductio",
-      "title": "多元论归谬与辩证法",
-      "guide": "先假设对手“事物为多”成立，再推导出“既无限小又无限大”的自相矛盾，成为亚里士多德所称的辩证论证发明者。",
+      "id": "zeno-elea:theme:motion-paradoxes",
+      "title": "运动四悖论与时空结构困境",
+      "guide": "经亚里士多德《物理学》VI.9 保存的二分法、阿喀琉斯追龟、飞矢不动与运动场四则悖论，被现代学界公认为一套夹击“时空结构”的双重钳形攻势：前两则摧毁“时空无限连续可分”假设，后两则摧毁“时空由不可分原子构成”假设，无论选哪一端，运动皆无立足之地。",
+      "workIds": [
+        "zeno-elea:work:paradoxes"
+      ]
+    },
+    {
+      "id": "zeno-elea:theme:place-perception",
+      "title": "地点无穷倒退与感官阈值悖论",
+      "guide": "除了多元与运动，芝诺还以“地点悖论”（若一切存在者皆在某地点中，地点自身若存在也须在另一地点中，以至无穷，DK 29 A24）与“谷粒悖论”（一斗粟米落地有声，单粒或其万分之一却无声，A29），暴露常识空间观与“部分累加必然线性反映于感官”假设的内在裂痕。",
+      "workIds": [
+        "zeno-elea:work:paradoxes"
+      ]
+    },
+    {
+      "id": "zeno-elea:theme:continuum-infinity",
+      "title": "潜无限、微积分与连续统千年回响",
+      "guide": "芝诺的诘难绝非廉价诡辩，而是逼出西方数理哲学数次飞跃的催化剂：亚里士多德为此区分“潜无限”与“实无限”，19 世纪柯西、魏尔斯特拉斯与康托尔以极限与集合论重构实数连续统，罗素借“在—在运动理论”重释瞬时速度，当代哲学家仍在“超任务”与量子离散时空框架下与他交锋。",
       "workIds": [
         "zeno-elea:work:paradoxes"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "zeno-elea:theme:plurality-reductio",
+      "to": "zeno-elea:theme:motion-paradoxes",
+      "label": "归谬延伸",
+      "note": "先用反“多”归谬瓦解常识的复数实体假设，再借运动四悖论进一步封闭时空连续与离散两条退路，全面卫护巴门尼德不变唯一之存在。"
+    },
+    {
+      "from": "zeno-elea:theme:motion-paradoxes",
+      "to": "zeno-elea:theme:place-perception",
+      "label": "侧面合围",
+      "note": "运动预设空间地点与感官经验的可靠比例，地点无穷倒退与谷粒发声悖论则从空间本体与感官知觉两翼补刀，彻底动摇经验常识的可信度。"
+    },
+    {
+      "from": "zeno-elea:theme:plurality-reductio",
+      "to": "zeno-elea:theme:continuum-infinity",
+      "label": "测度追问",
+      "note": "B1–B2“无限多个零体积之和何以构成有限长度，无限多个正体积之和又何以不爆成无穷大”直接预告了现代测度论与不可数连续统的核心难题。"
+    },
+    {
+      "from": "zeno-elea:theme:motion-paradoxes",
+      "to": "zeno-elea:theme:continuum-infinity",
+      "label": "千年激荡",
+      "note": "从亚里士多德《物理学》VI.9 到微积分极限定义、罗素“在—在运动论”与当代“超任务”悖论，运动四悖论两千五百年来持续塑造着数学与物理哲学。"
+    }
+  ],
   "works": [
     {
       "id": "zeno-elea:work:paradoxes",
       "title": "关于运动与多的悖论（残篇与见证）",
-      "aliases": [],
+      "aliases": [
+        "Zeno's Paradoxes",
+        "芝诺悖论",
+        "反多元与反运动论证"
+      ],
       "year": "约前450",
-      "maturity": "guided",
-      "description": "以反证法系统质疑多元存在与空间运动的经典悖论汇编，持续激发从亚里士多德到现代实分析的深入回应。",
-      "attribution": "原著散佚，主要经柏拉图《巴门尼德篇》、亚里士多德《物理学》与辛普里丘斯保存",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "西方哲学史上最富穿透力的归谬悖论汇编。芝诺以反“多”原话残篇（DK 29 B1–B3）与反运动四大经典论证（二分法、阿喀琉斯追龟、飞矢不动、运动场）及谷粒悖论，系统揭露常识时空、无限分割与局部叠加概念的内在悖谬，深刻改写了古代物理学与现代数学基础。",
+      "attribution": "芝诺少年时所撰散文论著已散佚；现存极少数原话残篇（DK 29 B1–B4）经辛普利丘抄录保存，其余全部悖论经柏拉图《巴门尼德篇》、亚里士多德《物理学》及辛普利丘转述见证（DK 29 A1–A30）传世",
+      "edition": "标准编号 DK 29 A/B（Diels-Kranz）；最新英希双语本 Laks & Most, Early Greek Philosophy, Vol. V (Loeb, 2016)；经典分析见 Gregory Vlastos 与 Wesley Salmon 编论文集",
+      "source": "https://plato.stanford.edu/entries/paradox-zeno/",
+      "catalog": "https://plato.stanford.edu/entries/zeno-elea/",
+      "additionalSources": [
+        {
+          "label": "IEP · Zeno's Paradoxes",
+          "url": "https://iep.utm.edu/zenos-paradoxes/"
+        },
+        {
+          "label": "SEP · Aristotle's Natural Philosophy",
+          "url": "https://plato.stanford.edu/entries/aristotle-natphil/"
+        }
+      ],
+      "readingNote": {
+        "title": "文献导读：为什么不能把芝诺的悖论拆成零散脑筋急转弯？",
+        "summary": "一旦结合柏拉图《巴门尼德篇》的创作自白与现代“时空连续 vs 离散”矩阵，芝诺的各则悖论便显现为一套严密协同的埃利亚护教归谬体系。",
+        "location": "DK 29 B1–B4；DK 29 A12, A24–A29（柏拉图《巴门尼德篇》127e–128e；亚里士多德《物理学》VI.9, VII.5）",
+        "closeReading": "研读芝诺文献时须先确立两项文本与方法自觉：1）**严格区分 B 组原话与 A 组转述**：只有辛普利丘引录的 B1–B3 保留了芝诺近乎逐字的原话，而大名鼎鼎的四大运动悖论全部来自亚里士多德《物理学》VI.9 的浓缩复述（且亚里士多德在转述时已带入了自己的反驳框架），故解读时须谨防把亚里士多德的改写当成芝诺字面原意；2）**四悖论的系统配对假说**：法国学者保罗·塔纳里（Paul Tannery）等提出，运动四悖论恰好构成针对时空本质的穷举夹击——假设时空无限连续，则中“二分法”与“阿喀琉斯”之箭；假设时空由不可分微粒构成，则中“飞矢不动”与“运动场”之伏。虽有学者（如巴恩斯）质疑古代是否真存在完整的“离散时空派”，该结构仍精准点出了芝诺诘难的逻辑纵深。",
+        "sources": [
+          {
+            "label": "SEP · Zeno's Paradoxes §1–§3",
+            "url": "https://plato.stanford.edu/entries/paradox-zeno/"
+          },
+          {
+            "label": "SEP · Zeno of Elea",
+            "url": "https://plato.stanford.edu/entries/zeno-elea/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "zeno-elea:work:paradoxes:sec:plurality-b1-b3",
+          "kind": "chapter",
+          "name": "B1–B3 与《巴门尼德篇》见证·反“多”归谬论证与辩证护教",
+          "title": "《关于运动与多的悖论》B1–B3 与《巴门尼德篇》见证·反“多”归谬论证与辩证护教",
+          "location": "DK 29 B1–B3（辛普利丘《〈物理学〉注》139–141）；柏拉图《巴门尼德篇》127e–128e（DK 29 A12）",
+          "text": "柏拉图《巴门尼德篇》（128c–d）借芝诺之口阐明了整部著作的真实用意：有人讥笑巴门尼德“万有唯一”荒谬不堪，芝诺遂以牙还牙，证明倘若假设**“存在者为多”**，必将招致更为荒唐的自相矛盾。辛普利丘逐字抄录的三则核心原话残篇（DK 29 B1–B3）展示了这套锋利的归谬逻辑：按**数量论证（B3）**，若存在者为多，其总数首先必须不多不少恰好等于实际数目，因而是**有限的**；但任意两个分离存在者之间必有第三者将其隔开，依次类推，故总数又必然是**无限的**。按**体积论证（B1–B2）**，若把复数事物无限分割至不可再分的终极单位，这些单位因无厚度而体积为零，叠加再多总和仍为零（故**小至毫无大小**）；可一旦要求任何实在之物必有厚度和体积（否则加上它不会使他物变大，B2），则其自身又可分出凸出的前后部分，永无止境地包含无限个具正体积的部分，从而**大至无穷**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/zeno-elea/",
+          "readingNote": {
+            "title": "精读要点：B1–B2 为何直击现代测度论软肋，而不只是简单的“无限级数收敛”？",
+            "summary": "许多通俗读物以为只需搬出等比级数收敛即可轻松打发芝诺，却忽略了 B1–B2 触及的其实是“如何从无大小的点构造出有长度的线段”这一现代测度论核心问题。",
+            "location": "DK 29 B1–B3（辛普利丘《〈物理学〉注》139.18–19, 140.29–34, 141.2–8）；柏拉图《巴门尼德篇》127e–128e",
+            "closeReading": "拆解 B1–B3 需看清其两层精妙陷阱：1）**对“大至无穷”的现代回应与残留困难**：芝诺认为无限多个具有正大小的部分相加必然无限大，这一步骤在微积分中确可被收敛级数（如 1/2 + 1/4 + 1/8 + ... = 1）击破，只要各部分递减得足够快即可；2）**“小至为零”的真正杀伤力**：如果分割彻底进行到底，最终得到的是没有宽度的几何“点”，那么按勒贝格测度论，**可数无限多个零测度点之和依然严格等于零**，无法拼出任何正长度！现代数学唯有借助康托尔超穷集合论，承认实数线段由**不可数无穷（连续统基数）**个点构成且测度仅具可数可加性，方才勉强绕开芝诺设下的这重困境。此外，柏拉图《巴门尼德篇》后半部关于“一”的八组辩证演练，正是直接吸收并升华了芝诺这种“先立假设、穷推正反后果”的辩证方法。",
+            "sources": [
+              {
+                "label": "SEP · Zeno of Elea §3（Arguments Against Plurality）",
+                "url": "https://plato.stanford.edu/entries/zeno-elea/"
+              },
+              {
+                "label": "SEP · Continuity and Infinitesimals",
+                "url": "https://plato.stanford.edu/entries/continuity/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "zeno-elea:work:paradoxes:sec:dichotomy-achilles",
+          "kind": "chapter",
+          "name": "二分法与阿喀琉斯追龟·无限步履的“超任务”难题",
+          "title": "《关于运动与多的悖论》二分法与阿喀琉斯追龟·无限步履的“超任务”难题",
+          "location": "DK 29 A25–A26；亚里士多德《物理学》VI.9 239b9–29（参 VI.2 233a21–31 与 VIII.8 263a4–b9）",
+          "text": "亚里士多德《物理学》VI.9 首先记述的两则运动悖论，矛头直指时空**无限可分**假设。第一则是**二分法（Dichotomy）**：奔跑者要抵达终点，必先抵达中点，再抵达剩余路程的一半，依此类推永无止境；或者倒推过来（累进式/退行式），在走完 1/2 之前必须先走完 1/4、1/8、1/16……因此他不仅永远到不了终点，甚至连第一步都无从迈出。第二则是更具戏剧性的**阿喀琉斯追龟（Achilles）**：荷马史诗中最敏捷的飞毛腿阿喀琉斯让动作迟缓的乌龟先爬一段距离；每当阿喀琉斯追至乌龟刚才所在之点，乌龟总已向前挪出一小段新距离，如此递推，追赶者必须先跨过无穷多个逐渐缩小的路段，因而永远追不上乌龟。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/paradox-zeno/",
+          "readingNote": {
+            "title": "精读要点：从亚里士多德“潜无限”到当代“超任务”——等比级数求和真的终结了追龟悖论吗？",
+            "summary": "亚里士多德区分“距离的无限分割”与“时间的无限分割”并在卷八引入“潜无限”予以回应；现代数学虽算出了追上时刻，却仍留下“物理上能否逐一完成无限个动作”的超任务难题。",
+            "location": "亚里士多德《物理学》VI.9 239b9–29、VI.2 233a21–31、VIII.8 263a4–b9",
+            "closeReading": "精读此二悖论须区分三个递进层次的回应：1）**亚里士多德的双重回应**：在《物理学》卷六他先指出，芝诺暗中拿“无限可分的空间”对比“有限不可分的时间”，其实有限时间同样可作无限比例分割；但到了卷八（263a15–b9），亚里士多德坦承前答仅属权宜之计，真正关键在于连续线段并非由“现实已切好的无限个片段”拼接而成，而是**潜无限（potentially infinite）**——连续运动一口气跨越整体，并不真正在每个中点停顿计数；2）**现代微积分的数学消解**：以等比级数 1/2 + 1/4 + 1/8 + ... = 1 及柯西极限定义，无穷多项正数之和完全可以收敛于有限时间；3）**当代哲学“超任务（Supertask）”重启**：即便数学总和有限，20 世纪詹姆斯·汤姆森以“汤姆森灯”追问——在有限时间内顺序完成无限个彼此独立的物理步骤是否逻辑自洽？由此可见，芝诺的幽灵在现代时空哲学中仍未散去。",
+            "sources": [
+              {
+                "label": "SEP · Zeno's Paradoxes §3.1–§3.2",
+                "url": "https://plato.stanford.edu/entries/paradox-zeno/"
+              },
+              {
+                "label": "SEP · Supertasks",
+                "url": "https://plato.stanford.edu/entries/spacetime-supertasks/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "zeno-elea:work:paradoxes:sec:arrow-stadium",
+          "kind": "chapter",
+          "name": "飞矢不动与运动场悖论·瞬时静止与离散时空的崩溃",
+          "title": "《关于运动与多的悖论》飞矢不动与运动场悖论·瞬时静止与离散时空的崩溃",
+          "location": "DK 29 A27–A28；亚里士多德《物理学》VI.9 239b5–9、239b30–240a18",
+          "text": "若对手为逃避二分法而转向“时间由不可分的瞬间构成、空间由不可分的最小点构成”，芝诺立即祭出后两则杀招。第三则是**飞矢不动（The Arrow）**：凡在某一时刻恰好占据与自身等大空间的物体必处于静止状态；而一支飞行的箭在每一个“此刻（to nyn）”总是恰好占据与自身等大的空间；既然时间完全由一个个“此刻”组成，飞箭在每一瞬间都是静止的，故飞箭其实绝无运动。第四则是**运动场（The Stadium / 移动行列）**：三列等长等距的物体 A（静止）、B（向右）与 C（向左）以相同速率相向错身而过；结果 B 擦过 C 的单位数量恰好是擦过静止 A 的两倍，按芝诺的推演，这竟意味着**“一半时间等于一倍时间”**（239b35）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/paradox-zeno/",
+          "readingNote": {
+            "title": "精读要点：亚里士多德冤枉芝诺不懂相对速度了吗？罗素的“在—在运动论”如何解救飞矢？",
+            "summary": "亚里士多德批评运动场悖论混淆了相对速度与绝对速度，但若把该悖论放回“时空量子化（离散原子）”假设，芝诺的论证立刻恢复惊人威力；飞矢悖论则直逼“瞬时速度”概念的本质。",
+            "location": "亚里士多德《物理学》VI.9 239b5–9, 30–240a18（DK 29 A27–A28）",
+            "closeReading": "细读这两则悖论最忌轻率嘲笑古人粗心：1）**运动场悖论的复活**：亚里士多德指责芝诺误以为同速物体掠过运动物与掠过静止物耗时相同（忽略了相对速度翻倍）。但若按塔纳里与现代时空哲学家的重构——假定每一物体占一个**不可再分的空间原子**，每次跳动耗费一个**不可再分的时间原子**——则 B 相对 A 每移动一格，相对逆行的 C 就必须瞬间跳过两格；那么 B 与 C 必然在半个时间原子处交错，直接推翻了“时间原子不可再分”的前提！2）**飞矢不动与瞬时速度**：亚里士多德反驳称“时间不是由不可分的瞬间拼成的，在无延展的一瞬既谈不上运动也谈不上静止”；现代数学哲学家罗素则赞叹芝诺洞察到了静态瞬时快照的真相，并提出著名的**“在—在运动理论”（at-at theory）**：运动并非瞬间内部某种神秘的“动量推力”，无非是物体在连续的不同时刻处于不同空间位置的函数对应关系，瞬时速度只是位移对时间商的极限。",
+            "sources": [
+              {
+                "label": "SEP · Zeno's Paradoxes §3.3–§3.4",
+                "url": "https://plato.stanford.edu/entries/paradox-zeno/"
+              },
+              {
+                "label": "SEP · Bertrand Russell",
+                "url": "https://plato.stanford.edu/entries/russell/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "zeno-elea:work:paradoxes:sec:millet-continuum-legacy",
+          "kind": "chapter",
+          "name": "谷粒悖论与后世反响·感官阈值、亚里士多德批判与现代数学重审",
+          "title": "《关于运动与多的悖论》谷粒悖论与后世反响·感官阈值、亚里士多德批判与现代数学重审",
+          "location": "DK 29 A29（亚里士多德《物理学》VII.5 250a19–22；辛普利丘《〈物理学〉注》1108.18–28 记芝诺与普罗泰戈拉对话）",
+          "text": "除了反多与反运动，亚里士多德《物理学》VII.5（250a19–22）与辛普利丘还保存了芝诺著名的**谷粒悖论（Millet Seed）**。辛普利丘将其戏剧化为芝诺对智者**普罗泰戈拉**的盘问：一斗（medimnos）粟米倒在地上会发出清晰声响，那么单单一粒粟米、乃至一粒粟米的万分之一落下时是否也发声？若答“无声”，可一斗粟米与单粒之间存在确定比例，那么成比例的声响究竟从何而来——无数个“无声”相加岂能变成“有声”？芝诺借此讽刺感官知觉根本不忠实于比例理性。亚里士多德在此精准点出芝诺的隐含谬误：整体合力能够推动空气越过听觉或力学**阈值**（恰如多人合力拉动一艘船），绝不意味着单个微粒独自就能按同等比例推动空气发声。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/zeno-elea/",
+          "readingNote": {
+            "title": "精读要点：从谷粒阈值的“合成谬误”到两千年微积分与量子时空的持续对话",
+            "summary": "谷粒悖论暴露了“整体属性必然线性下推至每一微元”的盲区，而整套芝诺悖论更成为西方哲学检验无限、连续与感官实在性的试金石。",
+            "location": "亚里士多德《物理学》VII.5 250a19–22（DK 29 A29）；参罗素《数学原则》与当代连续统讨论",
+            "closeReading": "把谷粒悖论与全套芝诺悖论合观，可见其在思想史上的双重启迪：1）**整体涌现与感知阈值**：辛普利丘记芝诺质问普罗泰戈拉，恰好戳中“人是万物的尺度”式感觉论的软肋——如果感知即真理，为何部分无声而整体有声？亚里士多德以“牵船比喻”（一个人拉不动整艘船，不等于十个人合拉也拉不动）区分了**阈值非线性效应**与**简单线性相加**，这在后世也呼应了莱布尼茨“微知觉”（petites perceptions，海浪声由无数不可闻的水滴微声汇聚）的认识论探索；2）**持久的数学哲学遗产**：尽管黑格尔曾将芝诺的运动矛盾奉为“客观辩证法”的先声、柏格森批评其将绵延时间空间化，罗素却盛赞芝诺的论证“无比精妙深刻”，指出只有在康托尔超穷集合论、魏尔斯特拉斯微积分严格化与当代测度论之后，人们才真正理解芝诺究竟逼出了多么深层的时空数学难题。",
+            "sources": [
+              {
+                "label": "SEP · Zeno of Elea §5（Other Paradoxes）",
+                "url": "https://plato.stanford.edu/entries/zeno-elea/"
+              },
+              {
+                "label": "SEP · Zeno's Paradoxes §4–§5",
+                "url": "https://plato.stanford.edu/entries/paradox-zeno/"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

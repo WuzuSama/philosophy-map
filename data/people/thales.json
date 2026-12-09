@@ -11,19 +11,65 @@
   "dates": "约前624–约前546",
   "era": "ancient",
   "domain": "metaphysics",
-  "maturity": "catalog",
-  "summary": "西方哲学传统公认的开端人物。泰勒斯摆脱神谱叙事，主张以单一自然质料（水）解释万物生成与大地承托，并开启了从自然内部追问普遍原理的理性探究。",
+  "maturity": "deep",
+  "summary": "小亚细亚爱奥尼亚米利都学派的开创者，亦被亚里士多德确立为西方自然哲学的首位奠基人。他并未留下传世亲笔著作，其学说全赖后世古代见证保存。泰勒斯打破赫西俄德式的神谱创世叙事，提出以单一自然质料“水”作为万物生灭背后的恒常本原，并以磁石吸铁论证灵魂是内在运动因，结合日食预测与几何实测，标志着人类从神话解释跨入以自然本身说明自然的理性探究门槛。",
+  "scopeNote": "泰勒斯本人未留存任何经核实的亲笔著作（Diels-Kranz 所录 DK 11 B1–B4 残篇均被学界判定为伪作或存疑），故本条目严格区分“亲笔原典”与“古代见证（Testimonia）”，绝不伪造不存之整书。全部精读围绕现存最可靠的 DK 11 A 见证展开，核心依据包括亚里士多德《形而上学》第一卷第 3 章（983b6–27）、《论天》第二卷第 13 章（294a28–33）、《论灵魂》第一卷第 2 与第 5 章（405a19–21, 411a7–8）、《政治学》第一卷第 11 章（1259a6–18），以及希罗多德《历史》1.74、柏拉图《泰阿泰德篇》174a、普罗克洛《欧几里得评注》（转引欧德摩斯《几何史》）与第欧根尼·拉尔修《名哲言行录》1.22–44。",
   "source": "https://plato.stanford.edu/entries/presocratics/",
+  "additionalSources": [
+    {
+      "label": "IEP · Thales of Miletus",
+      "url": "https://iep.utm.edu/thales/"
+    },
+    {
+      "label": "SEP · Doxography of Ancient Philosophy",
+      "url": "https://plato.stanford.edu/entries/doxography-ancient/"
+    },
+    {
+      "label": "SEP · Ancient Theories of Soul",
+      "url": "https://plato.stanford.edu/entries/ancient-soul/"
+    },
+    {
+      "label": "MacTutor · Thales of Miletus",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Thales/"
+    }
+  ],
+  "corpus": {
+    "note": "泰勒斯无传世著作（古代虽偶有《航海天文学》等托名记载，亚里士多德在《形而上学》A.3 与《论灵魂》I.2 中均以“据传”“人们说”审慎转述其说）。标准学术引证以 H. Diels & W. Kranz《前苏格拉底残篇》（Die Fragmente der Vorsokratiker, DK 11 A1–A23）与 André Laks & Glenn W. Most《早期希腊哲学》（Early Greek Philosophy, Loeb Classical Library Vol. II / LCL 525, THAL.）为准；经典注疏参考 G. S. Kirk, J. E. Raven & M. Schofield《前苏格拉底哲学家》（KRS）与 Patricia Curd《前苏格拉底读本》。",
+    "references": [
+      {
+        "label": "SEP · Presocratic Philosophy",
+        "url": "https://plato.stanford.edu/entries/presocratics/"
+      },
+      {
+        "label": "IEP · Thales of Miletus",
+        "url": "https://iep.utm.edu/thales/"
+      },
+      {
+        "label": "MIT Classics · Aristotle, Metaphysics Book I (983b)",
+        "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+      },
+      {
+        "label": "MIT Classics · Aristotle, On the Soul Book I (405a, 411a)",
+        "url": "https://classics.mit.edu/Aristotle/soul.1.i.html"
+      }
+    ]
+  },
   "keywords": [
-    "本原",
-    "水",
-    "自然解释"
+    "水为本原",
+    "自然主义转向",
+    "万物充满神灵",
+    "磁石灵魂说",
+    "前585年日食",
+    "几何比例实测"
+  ],
+  "featuredWorkTitles": [
+    "泰勒斯古代见证与传述"
   ],
   "themes": [
     {
       "id": "thales:theme:arche",
       "title": "万物本原与自然解释",
-      "guide": "泰勒斯追问纷繁变化背后恒常不变的根基，以“水”作为万物生成与维系的自然本原，标志从神话宇宙论向自然哲学的历史转折。",
+      "guide": "泰勒斯跳出荷马与赫西俄德诉诸神祇婚配与恩怨的创世叙事，首次在自然内部追问纷繁变化背后恒常不变的统一根基。他以“水”为万物生成与维系的质料本原，并主张大地浮于水上以解释地震等自然现象，将宇宙还原为可经观察与推论理解的统一自然秩序。",
       "workIds": [
         "thales:work:testimonia"
       ]
@@ -31,24 +77,173 @@
     {
       "id": "thales:theme:soul-motion",
       "title": "灵魂与运动因",
-      "guide": "借磁石吸铁的现象推论“万物充满神明”，将灵魂理解为引发运动的内在动力，为早期希腊自然学中质料与动力的统一埋下伏笔。",
+      "guide": "面对单一质料自身何以产生运动的隐忧，泰勒斯由磁石吸铁与琥珀引物等经验现象出发，推断“磁石有灵魂”乃至“万物充满神灵”。这种被后世称为“物活论”（hylozoism）的思路把灵魂界定为引发运动的内在动力，使质料与活力在早期希腊自然学中尚未割裂。",
+      "workIds": [
+        "thales:work:testimonia"
+      ]
+    },
+    {
+      "id": "thales:theme:geometry-astronomy",
+      "title": "日食预测、几何实测与理性论证门槛",
+      "guide": "泰勒斯将巴比伦天文观测记录与埃及土地丈量技术转化为追求普遍规律的理性探究：他据称预报了前 585 年日食、借影长比例测算金字塔高度与海上船距，并初步触及等腰三角形底角相等、直径平分圆等几何命题，为希腊哲学确立了从经验技艺跃向普遍证明的开端。",
       "workIds": [
         "thales:work:testimonia"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "thales:theme:arche",
+      "to": "thales:theme:soul-motion",
+      "label": "动力补足",
+      "note": "单凭“水”作为惰性质料难以说明万物何以自行变化；泰勒斯以磁石吸铁与“万物充满神灵”赋予自然质料内在的运动与生命活力。"
+    },
+    {
+      "from": "thales:theme:geometry-astronomy",
+      "to": "thales:theme:arche",
+      "label": "方法奠基",
+      "note": "把日食、地震与几何比例纳入可预测、可推演的自然规律框架，正是泰勒斯敢于摒弃神谱叙事、追问单一自然本原的认识前提。"
+    },
+    {
+      "from": "thales:theme:arche",
+      "to": "thales:theme:geometry-astronomy",
+      "label": "祛魅贯通",
+      "note": "万物共享同一自然根基的信念，使天象异变与大地构造不再是神明任意喜怒的征兆，而成为可借观察与推理把握的规律对象。"
+    }
+  ],
   "works": [
     {
       "id": "thales:work:testimonia",
       "title": "泰勒斯古代见证与传述",
-      "aliases": [],
-      "year": "前6世纪（后世转述）",
-      "maturity": "guided",
-      "description": "汇总亚里士多德、希罗多德与第欧根尼·拉尔修关于泰勒斯本原说、日食预测及几何测量的早期核心见证。",
-      "attribution": "本人未留存著作，主要见亚里士多德《形而上学》第一卷与《论灵魂》",
-      "readingNote": null,
-      "sections": []
+      "aliases": [
+        "Thales Testimonia (DK 11 A)",
+        "米利都的泰勒斯见证集"
+      ],
+      "year": "前6世纪（后世见证）",
+      "maturity": "deep",
+      "description": "全面汇整亚里士多德、希罗多德、柏拉图、普罗克洛与第欧根尼·拉尔修保存的泰勒斯古代见证（DK 11 A），涵盖“水为本原”宇宙论、磁石灵魂说与“万物充满神灵”命题，以及前 585 年日食预测、橄榄榨油机轶事与几何命题传述。",
+      "attribution": "本人无传世亲笔著作；全部可靠文本为后世古代见证（DK 11 A），严禁将后世托名残篇当作原书",
+      "edition": "Diels-Kranz DK 11 A1–A23（无可靠 B 残篇）；Laks-Most, Early Greek Philosophy Vol. II (LCL 525, THAL.)；Kirk-Raven-Schofield 第 2 章",
+      "source": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+      "catalog": "https://iep.utm.edu/thales/",
+      "additionalSources": [
+        {
+          "label": "SEP · Presocratic Philosophy",
+          "url": "https://plato.stanford.edu/entries/presocratics/"
+        },
+        {
+          "label": "Curd · A Presocratics Reader (PDF)",
+          "url": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf"
+        }
+      ],
+      "readingNote": {
+        "title": "文献导读：如何透过亚里士多德的“四因透镜”还原没有传世著作的泰勒斯？",
+        "summary": "泰勒斯没有任何可靠亲笔残篇流传，我们今天读到的“哲学之父”形象很大程度上经由亚里士多德的哲学史建构与古代学说史（doxography）筛选而来。",
+        "location": "DK 11 A1–A23；LM Vol. II (LCL 525) THAL. P/D/R",
+        "closeReading": "阅读泰勒斯见证时必须始终保持两层文献警觉：1）**严格区分 DK A 与 B**：Diels-Kranz 对前苏格拉底文献以 A 标“古代见证（转述）”、以 B 标“原话残篇”，而泰勒斯名下几乎全部可靠史料都属于 A 类二手记述，连亚里士多德在《形而上学》A.3 与《论灵魂》I.2 也频频用“据传”（phasi）表示自己并未读过泰勒斯亲笔著作；2）**剥离亚里士多德的概念回溯**：亚里士多德把泰勒斯塑造成“质料因哲学创始人”，并用自己成熟的“本原（archē）”“实体（ousia）”框架去归纳其“水说”；但即便扣除这层哲学史包装，泰勒斯以可观察的自然物替代人格神来追问世界统一根基、并用几何与周期规律说明天象大地的思想转向，仍无可争议地构成了西方自然哲学的真正起点。",
+        "sources": [
+          {
+            "label": "IEP · Thales of Miletus §1–2",
+            "url": "https://iep.utm.edu/thales/"
+          },
+          {
+            "label": "SEP · Doxography of Ancient Philosophy",
+            "url": "https://plato.stanford.edu/entries/doxography-ancient/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "thales:work:testimonia:sec:water-arche",
+          "kind": "chapter",
+          "name": "DK 11 A12、A14 · “水为本原（archē）”与自然主义转向",
+          "title": "《泰勒斯古代见证与传述》DK 11 A12、A14 · “水为本原（archē）”与自然主义转向",
+          "location": "DK 11 A12（亚里士多德《形而上学》A.3 983b6–27）；DK 11 A14（《论天》II.13 294a28–33）",
+          "text": "亚里士多德在《形而上学》第一卷第 3 章（983b20）明确将泰勒斯称为“这类（探求质料本原之）哲学的创始人”，记录其核心主张为**万物之本原（archē）是水**，并因此宣称**大地浮在水上**（《论天》294a28–33 更补充他如木块浮水般理解大地的静止，后世塞涅卡还转述他据此以水波晃动解释地震而非波塞冬震怒）。亚里士多德推测泰勒斯之所以选定水，是观察到一切生物的滋养皆呈湿润、热本身亦由湿气生成并赖之维系，且万物种子皆具湿润本性。这一命题的划时代意义不在结论本身，而在于它首次抛弃“神祇生殖谱系”，改以**可感、统一、内在的自然原则**回答“万物从何而来、又由何构成”。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+          "readingNote": {
+            "title": "精读要点：泰勒斯的“水”与近东创世神话里的“原始大洋”究竟差在哪里？",
+            "summary": "表面上巴比伦史诗与荷马“俄刻阿诺斯”也讲万物出于水，但泰勒斯的突破在于把水从人格神祇还原为贯穿当下一切事物的自然质料。",
+            "location": "Aristotle, Metaphysics A.3 983b6–27 (DK 11 A12); De Caelo II.13 294a28–33 (DK 11 A14)",
+            "closeReading": "细读 DK 11 A12 与 A14 须把握三处关键辨析：1）**神谱与自然学的根本分野**：荷马笔下的俄刻阿诺斯与泰西斯是可生育、可发怒的原始神，而泰勒斯的水是去人格化的自然要素——亚里士多德特意提醒，他推测泰勒斯基于“滋养与种子皆湿润”的经验观察立论，意味着该主张是**可被讨论、检验与反驳的理性假说**（事实上弟子阿那克西曼德旋即提出反驳）；2）**“浮于水上”的理论破绽**：亚里士多德在《论天》294a28–33 敏锐追问“若大地靠水托住，水又靠什么托住？”，这一无限倒退难题直接激发了阿那克西曼德“大地悬空”的几何突破；3）**术语审慎**：“archē”作为哲学专名更可能定型于阿那克西曼德或亚里士多德，泰勒斯本人的直觉重在“一切变化底下保持同一的源头与基底”。",
+            "sources": [
+              {
+                "label": "MIT Classics · Aristotle, Metaphysics Book I",
+                "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+              },
+              {
+                "label": "MIT Classics · Aristotle, On the Heavens Book II",
+                "url": "https://classics.mit.edu/Aristotle/heavens.2.ii.html"
+              },
+              {
+                "label": "IEP · Thales of Miletus §3",
+                "url": "https://iep.utm.edu/thales/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "thales:work:testimonia:sec:soul-magnet",
+          "kind": "chapter",
+          "name": "DK 11 A22 · “万物充满神灵”与磁石灵魂说",
+          "title": "《泰勒斯古代见证与传述》DK 11 A22 · “万物充满神灵”与磁石灵魂说",
+          "location": "DK 11 A22（亚里士多德《论灵魂》I.2 405a19–21、I.5 411a7–8）；DK 11 A1（第欧根尼·拉尔修 1.24）",
+          "text": "若泰勒斯仅提出单一质料“水”，他便立刻面临“死寂质料如何自行运动变化”的难题。亚里士多德在《论灵魂》I.2（405a19–21）审慎转述：“据人们关于泰勒斯的记述来看，他也似乎把灵魂理解为某种**引发运动者（kinētikon ti）**，因为他曾说**磁石具有灵魂，因为它能使铁运动**。”第欧根尼·拉尔修（1.24）进一步补充他还以琥珀摩擦吸引轻物为例，推论无生命物体中同样蕴藏灵魂。紧接着在《论灵魂》I.5（411a7–8），亚里士多德将泰勒斯那句著名断语——**“万物充满神灵（panta plērē theōn）”**——直接与“灵魂混布于整个宇宙之中”相联系，显示泰勒斯尚未将“物质”与“动力/生命”割裂为二元对立。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/soul.1.i.html",
+          "readingNote": {
+            "title": "精读要点：“万物充满神灵”是退回多神迷信，还是自然主义的“物活论”宣言？",
+            "summary": "泰勒斯并非在石块里安置奥林匹斯小神，而是以“灵魂即自发运动之因”解释自然界普遍存在的内在动力与秩序。",
+            "location": "Aristotle, De Anima I.2 405a19–21 & I.5 411a7–8 (DK 11 A22)",
+            "closeReading": "理解 DK 11 A22 需避免两种相反的时代错置：1）**不可将其误读为原始泛灵迷信**：泰勒斯的推论走的是典型的**经验归纳路径**——从“能自主引发运动者必具灵魂（生命原则）”出发，观察到看似僵死的磁石与琥珀竟能隔空牵动铁屑，于是把运动能力扩及整个自然界，使“神性/灵魂”内化为自然自身永不枯竭的动力源泉；2）**不可用近代笛卡尔机械论强套米利都自然学**：在恩培多克勒（爱与争）与阿那克萨戈拉（努斯）正式把“动力因”从“质料”中抽离之前，米利都早期自然哲学普遍持**物活论（hylozoism）**立场——基本自然质料本身便是鲜活、永恒、自我运动的；故“万物充满神灵”与“水为本原”非但毫不冲突，反而是同一自然观的两翼。",
+            "sources": [
+              {
+                "label": "MIT Classics · Aristotle, On the Soul Book I",
+                "url": "https://classics.mit.edu/Aristotle/soul.1.i.html"
+              },
+              {
+                "label": "SEP · Ancient Theories of Soul §2",
+                "url": "https://plato.stanford.edu/entries/ancient-soul/"
+              },
+              {
+                "label": "IEP · Thales of Miletus §5",
+                "url": "https://iep.utm.edu/thales/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "thales:work:testimonia:sec:eclipse-geometry",
+          "kind": "chapter",
+          "name": "DK 11 A5、A10–A11、A20 · 日食预测、几何测量与理性论证门槛",
+          "title": "《泰勒斯古代见证与传述》DK 11 A5、A10–A11、A20 · 日食预测、几何测量与理性论证门槛",
+          "location": "DK 11 A5（希罗多德《历史》1.74）；DK 11 A10（亚里士多德《政治学》I.11 1259a6–18）；DK 11 A11 & A20（普罗克洛《欧几里得评注》65,3 & 352,14）",
+          "text": "除宇宙本原说外，古代见证集中勾勒了泰勒斯将自然规律运用于天文、几何与城邦实践的智者形象。希罗多德（《历史》1.74，DK 11 A5）记载他在吕底亚与米底交战前成功预告了**前 585 年 5 月 28 日的日食**（仅划定发生年份），迫使交战双方停战缔约；普罗克洛转引欧德摩斯《几何史》（DK 11 A11、A20），称泰勒斯游历埃及后把几何学引入希腊，借相似三角形与影长比例测算金字塔高度与海上船只距离，并确立了“直径平分圆”“等腰三角形底角相等”“对顶角相等”等基本定理。至于柏拉图《泰阿泰德篇》174a“仰望星空坠井”与亚里士多德《政治学》1259a（DK 11 A10）“预判丰收垄断橄榄榨油机”两则对照轶事，则折射出古典时代对理论沉思与实用智慧的双重想象。",
+          "editorialPassage": true,
+          "reference": "https://mathshistory.st-andrews.ac.uk/Biographies/Thales/",
+          "readingNote": {
+            "title": "精读要点：从埃及土地丈量到希腊普遍定理——泰勒斯真的用公理证明了几何定理吗？",
+            "summary": "现代科学史考证显示泰勒斯不太可能掌握现代意义上的精确日食预报或欧几里得公理证明，但他完成的是从“个案算术配方”向“一般空间规律”的关键跃迁。",
+            "location": "Herodotus 1.74 (DK 11 A5); Aristotle, Politics I.11 1259a6–18 (DK 11 A10); Proclus, In Euclidem (DK 11 A11, A20)",
+            "closeReading": "审慎研读这组见证能帮我们穿透后世神话化光环：1）**日食预测的历史边界（DK 11 A5）**：前 6 世纪小亚细亚尚无足以预测特定地点日全食的球面几何模型，学界普遍认为泰勒斯是利用巴比伦数百年积累的食周周期表（如 18 年沙罗周期或 223 个朔望月周期）推断当年可能发生日食，而其哲学意义在于宣告天象灾异服从可计算周期而非神明示警；2）**几何学质的飞跃（DK 11 A11, A20）**：古埃及与巴比伦数学长于具体土地面积与仓容的数值配方，而普罗克洛所引欧德摩斯强调泰勒斯“时而偏于一般，时而偏于经验直观”，恰恰说明他站在从**具体测绘经验**跨向**普遍几何关系（如一切等腰三角形皆底角相等）**的历史门槛上；3）**坠井与榨油机之辩（DK 11 A9–A10）**：这两则相反轶事共同奠定了“哲学家不以牟利为目的，却并非无力洞悉世务”的古典自我辩护范式。",
+            "sources": [
+              {
+                "label": "MacTutor · Thales of Miletus",
+                "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Thales/"
+              },
+              {
+                "label": "IEP · Thales of Miletus §6–7",
+                "url": "https://iep.utm.edu/thales/"
+              },
+              {
+                "label": "SEP · Presocratic Philosophy §2.1",
+                "url": "https://plato.stanford.edu/entries/presocratics/"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

@@ -11,19 +11,65 @@
   "dates": "约前494–约前434",
   "era": "ancient",
   "domain": "metaphysics",
-  "maturity": "catalog",
-  "summary": "回应巴门尼德挑战的多元自然哲学家。他主张水、火、土、气“四根”本身不生不灭，宇宙中一切生成与毁灭不过是四根在“爱”（结合）与“争”（分离）两种宇宙力量支配下的聚散循环。",
+  "maturity": "deep",
+  "summary": "西西里阿克拉加斯集自然哲学家、六音步哲理诗人、医师与宗教净化先知于一身的奇才。为回应巴门尼德“存在不生不灭”的严苛论证，他首创永恒不变的“四根”（火、气、水、土）作为质料根基，并将动力因明确分离为“爱（结合）”与“争（分离）”两大宇宙力量，描绘宇宙在圆球统一与完全分裂之间周期循环；同时以“流射孔道”与“同类相知”建立早期感知生理学，又在《净化篇》以堕落精灵轮回与禁绝血祭素食戒律呼应宇宙之爱。",
+  "scopeNote": "恩培多克勒以荷马式六音步史诗体写作，传世原话残篇高达约 450 行（DK 31 B1–B153），在前苏格拉底诸家中存诗最丰。传统文献（如第欧根尼·拉尔修）多将其诗分为自然哲学诗《论自然》（Peri physeōs）与宗教净化诗《净化篇》（Katharmoi），然而 1994 年鉴定、1999 年由 Alain Martin 与 Oliver Primavesi 校勘发表的**斯特拉斯堡纸草本**（P. Strasb. gr. Inv. 1665–1666，含约 74 行残诗，直接衔接 DK 31 B17 等物理诗句并融入精灵哀叹母题）极大动摇了“两诗彻底割裂”的旧见，促使现代学界重新审视其宇宙物理学与灵魂净化伦理的内在统一。本条目严格区分 DK 31 B 原诗残篇、斯特拉斯堡纸草新证与 DK 31 A 古代见证。",
   "source": "https://plato.stanford.edu/entries/empedocles/",
+  "additionalSources": [
+    {
+      "label": "IEP · Empedocles",
+      "url": "https://iep.utm.edu/empedocles/"
+    },
+    {
+      "label": "SEP · Presocratic Philosophy",
+      "url": "https://plato.stanford.edu/entries/presocratics/"
+    },
+    {
+      "label": "SEP · Parmenides",
+      "url": "https://plato.stanford.edu/entries/parmenides/"
+    },
+    {
+      "label": "SEP · Aristotle's Natural Philosophy",
+      "url": "https://plato.stanford.edu/entries/aristotle-natphil/"
+    }
+  ],
+  "corpus": {
+    "note": "恩培多克勒原诗残篇标准引证见 H. Diels & W. Kranz《前苏格拉底残篇》（DK 31 B1–B153 与 A1–A98）、André Laks & Glenn W. Most《早期希腊哲学》（Loeb Classical Library Vol. V / LCL 528, EMP.），以及 Alain Martin & Oliver Primavesi《斯特拉斯堡恩培多克勒纸草本》（L'Empédocle de Strasbourg, De Gruyter 1999）。经典英译注疏参见 Brad Inwood《恩培多克勒诗篇》（The Poem of Empedocles, Toronto 2001 修订版）与 M. R. Wright 校注本；古代评述核心见亚里士多德《形而上学》A.3–A.4、《物理学》II.8 198b29–32 与《论灵魂》I.2 404b8–15。",
+    "references": [
+      {
+        "label": "SEP · Empedocles 主条目",
+        "url": "https://plato.stanford.edu/entries/empedocles/"
+      },
+      {
+        "label": "IEP · Empedocles",
+        "url": "https://iep.utm.edu/empedocles/"
+      },
+      {
+        "label": "Curd · A Presocratics Reader (PDF)",
+        "url": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf"
+      },
+      {
+        "label": "MIT Classics · Aristotle, Physics Book II (198b)",
+        "url": "https://classics.mit.edu/Aristotle/physics.2.ii.html"
+      }
+    ]
+  },
   "keywords": [
-    "四根说",
-    "爱与争",
-    "宇宙循环"
+    "四根说（火气水土）",
+    "爱（Philotes）与争（Neikos）",
+    "斯特拉斯堡纸草本",
+    "同类相知与流射孔道",
+    "偶合存续生物演化",
+    "堕落精灵与素食戒律"
+  ],
+  "featuredWorkTitles": [
+    "论自然与净化篇（残篇）"
   ],
   "themes": [
     {
       "id": "empedocles:theme:four-roots",
       "title": "四根说与聚散生成",
-      "guide": "保留巴门尼德“无中不能生有”的原则，同时以四种永恒不变的基本元素按不同比例混合，挽救了感性世界的多样与变化。",
+      "guide": "严格遵守巴门尼德“存在不能无中生有、亦不能归于乌有”的本体论禁令，恩培多克勒提出火、气、水、土“四根（rhizōmata）”永恒不生不灭；感性世界纷繁的物种与质变犹如画家用少数颜料按不同比例调色，实质只是四根的混合与拆解。",
       "workIds": [
         "empedocles:work:on-nature"
       ]
@@ -31,24 +77,206 @@
     {
       "id": "empedocles:theme:love-strife",
       "title": "爱与争的宇宙循环",
-      "guide": "将动力因从质料中分离出来：爱使异质结合为统一圆球，争使整体分裂为万物，宇宙在两极之间周期往复。",
+      "guide": "首次将宇宙动力因与被动质料明确分立：“爱（Philotes/Philia）”促使异质四根融合为至美无争的“神圣圆球（Sphairos）”，“争（Neikos）”则将圆球撕裂使四根彼此隔绝；现实有生命的世界恰恰诞生于爱与争此消彼长、交替主导的中间过渡阶段。",
+      "workIds": [
+        "empedocles:work:on-nature"
+      ]
+    },
+    {
+      "id": "empedocles:theme:perception-zoogony",
+      "title": "同类相知感知论与生物演化雏形",
+      "guide": "以四根流射（aporrhoai）与感官孔道（poroi）的几何契合解释视觉（B84 提灯喻）及诸感官，提出“以土知土、以水知水”的“同类相知”认识论（B109）；在生物起源上设想孤立肢体偶然拼合，唯有构造适宜生存者得以存续繁衍，引发亚里士多德《物理学》II.8 对非目的论演化的著名论辩。",
+      "workIds": [
+        "empedocles:work:on-nature"
+      ]
+    },
+    {
+      "id": "empedocles:theme:daimon-purification",
+      "title": "堕落精灵轮回、素食戒律与两诗统一之争",
+      "guide": "在《净化篇》（B112、B115、B136–B139）中宣告因听信“争”而沾染杀戮或伪誓的精灵（daimōn）须在元素与万物肉身间流放轮回三万季，进而严厉痛斥血祭与食肉；斯特拉斯堡纸草本的新证据更揭示，这种向“爱”回归的伦理净化与四根宇宙循环原本休戚相通。",
       "workIds": [
         "empedocles:work:on-nature"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "empedocles:theme:four-roots",
+      "to": "empedocles:theme:love-strife",
+      "label": "动力驱动",
+      "note": "火、气、水、土四根自身永恒不变，无法单凭自身解释万物何以聚合与离散，必须引入外在于四根的“爱”与“争”作为双向宇宙动力。"
+    },
+    {
+      "from": "empedocles:theme:love-strife",
+      "to": "empedocles:theme:perception-zoogony",
+      "label": "生命展开",
+      "note": "只有在“爱”与“争”拉锯相持的宇宙中间阶段，四根才得以按特定比例拼合为骨肉肢体与有知觉的生物；在绝对统一或彻底分裂两极均无凡俗生命。"
+    },
+    {
+      "from": "empedocles:theme:four-roots",
+      "to": "empedocles:theme:perception-zoogony",
+      "label": "生理同构",
+      "note": "因为感官与外物同样由四根按比例构成，外物微粒流射方能穿过对应孔道，成就“以土知土、以爱知爱”的同类相知机制。"
+    },
+    {
+      "from": "empedocles:theme:love-strife",
+      "to": "empedocles:theme:daimon-purification",
+      "label": "伦理神学呼应",
+      "note": "物理宇宙中的“争”正是导致精灵沾染杀戮、流放轮回的道德灾源；拒绝血祭与食肉的净化戒律，实质上是人类在伦理实践上顺应宇宙之“爱”的复归之路。"
+    }
+  ],
   "works": [
     {
       "id": "empedocles:work:on-nature",
       "title": "论自然与净化篇（残篇）",
-      "aliases": [],
+      "aliases": [
+        "On Nature and Purifications",
+        "Peri Physeōs & Katharmoi",
+        "恩培多克勒残篇（DK 31）"
+      ],
       "year": "约前450",
-      "maturity": "guided",
-      "description": "融合四元素宇宙演化、感官流射知觉论与灵魂净化伦理的宏大哲理诗残篇。",
-      "attribution": "两部诗体著作的残篇（DK 31），近年斯特拉斯堡纸草进一步补充了原文",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "西方古代最宏伟的哲理诗残篇群，涵盖“四根说”（火气水土）、“爱与争”宇宙周期循环、孔道流射感知生理学、孤立肢体偶然拼合的生物演化假说，以及堕落精灵轮回与素食戒律。近年斯特拉斯堡纸草本的发现更重塑了学界对其自然哲学与宗教净化统一性的理解。",
+      "attribution": "六音步诗体残篇（DK 31 B1–B153）；传统分署《论自然》与《净化篇》两诗，斯特拉斯堡纸草本（1999 刊布）显示两类主题交织紧密，是否实为一诗仍在学界热烈讨论",
+      "edition": "Diels-Kranz DK 31 B1–B153 & A1–A98；Laks-Most Vol. V (LCL 528, EMP.)；Martin & Primavesi《斯特拉斯堡恩培多克勒纸草本》(1999)；Brad Inwood (Toronto 2001)",
+      "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
+      "catalog": "https://plato.stanford.edu/entries/empedocles/",
+      "additionalSources": [
+        {
+          "label": "IEP · Empedocles",
+          "url": "https://iep.utm.edu/empedocles/"
+        },
+        {
+          "label": "MIT Classics · Aristotle, Metaphysics Book I (984a–985a)",
+          "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：斯特拉斯堡纸草本如何改写“科学物理学家 vs. 神秘净化先知”的旧分裂图景？",
+        "summary": "恩培多克勒曾长期被后世撕裂成“理性自然科学家”与“奥尔甫斯—毕达哥拉斯神秘教徒”两个互不相干的人格，但 1999 年刊布的斯特拉斯堡纸草本正推动学界重建其思想的深层统一。",
+        "location": "DK 31 B6, B8, B17, B26, B57–B61, B84, B109, B112, B115；P. Strasb. gr. Inv. 1665–1666",
+        "closeReading": "精读恩培多克勒残篇必须紧盯一项改变当代前苏格拉底研究格局的重大出土文献——**斯特拉斯堡纸草本（P. Strasb. gr. Inv. 1665–1666）**：1）**纸草本的新证据**：这份公元 1–2 世纪的希腊纸草卷原本被做成铜箔花冠内衬保存在斯特拉斯堡图书馆，1994 年经 Alain Martin 辨认出是恩培多克勒失传原诗，1999 年与 Oliver Primavesi 合出校注本。其中组段 a 直接紧接《论自然》最核心的宇宙论残篇 **DK 31 B17** 之后续写约 30 余行，甚至在物理循环叙述中赫然出现“我们（hēmeis）汇入统一”以及类似《净化篇》B139 痛悔食肉罪行的哀叹诗句（组段 d）；2）**重构思想整体性**：无论恩培多克勒写了一首总诗还是两首姊妹诗，如今都很难再把“四根 + 爱争物理学”与“精灵轮回 + 禁杀净化伦理”割裂为早晚期矛盾——在他的宇宙观里，正是同一股“争”撕裂了神圣圆球并驱使堕落精灵沾染鲜血，而认识四根规律与践行素食仁爱，归根结底是人类回归宇宙之“爱”的双重阶梯。",
+        "sources": [
+          {
+            "label": "SEP · Empedocles §1–2",
+            "url": "https://plato.stanford.edu/entries/empedocles/"
+          },
+          {
+            "label": "IEP · Empedocles §1",
+            "url": "https://iep.utm.edu/empedocles/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "empedocles:work:on-nature:sec:four-roots",
+          "kind": "chapter",
+          "name": "DK 31 B6、B8–B12、B17 · “四根说”（火气水土）与按比例混成",
+          "title": "《论自然与净化篇（残篇）》DK 31 B6、B8–B12、B17 · “四根说”（火气水土）与按比例混成",
+          "location": "DK 31 B6、B8、B9、B11、B12、B17、B23（辛普利丘、普鲁塔克、埃提乌斯引录）",
+          "text": "面对巴门尼德断言“存在既不能由非存在产生、亦不能归于毁灭”的铁律，恩培多克勒选择全盘接受这一本体论底线（DK 31 B11–B12：“无物能从绝不存在者中生成，存在者亦绝无可能彻底毁灭”），却巧妙将唯一的“存在”扩充为**四种永恒不灭的基本元素——“万物之四根（tessara pantōn rhizōmata）”**。在 B6 中他以四位神名诗意指称火、气、水、土：“听吧，首先记住万物四根：闪耀的宙斯、赋予生命的赫拉、埃多纽斯，以及以泪水润泽凡人泉源的涅斯提斯。”随后在 B8 中宣告：**“一切有死之物皆无真正的诞生（physis），亦无毁灭性的死亡终结；有的只是混合（mixis）以及混合者的交换离析。”**他在 B23 与 B96 中更借画家用几种基本颜料调出树木、男女、飞禽走兽的精妙比喻，说明骨头、血肉等万物多样性皆源于四根按精确整数比例（如骨为二水、二土、四火）的调和。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/empedocles/",
+          "readingNote": {
+            "title": "精读要点：恩培多克勒为何在理性自然学里用“宙斯、赫拉”等神名来称呼四根？",
+            "summary": "他把巴门尼德“单一不动存在”的永恒属性分授给四种元素，奠定了此后统治西方与伊斯兰世界两千余年的“四元素说”，并在比例混合中埋下定量化学思维的萌芽。",
+            "location": "DK 31 B6, B8, B12, B23, B96; Aristotle, Metaphysics A.3 984a8–11",
+            "closeReading": "细读四根说残篇须注意三点关键细节：1）**哲学史影响最深远的物质框架**：此前米利都派只推崇单一元素（水或气），赫拉克利特突出火，而恩培多克勒首次把**火、气（常称 aithēr）、水、土**并列为平等且不可相互转化的终极四根（后经柏拉图《蒂迈欧篇》几何化与亚里士多德《论生成与毁灭》质性化，成为古典与中世纪自然哲学的共同底盘）；2）**神名 B6 的古代注疏分歧**：涅斯提斯（西西里水神）代表水几无争议，但赫拉与埃多纽斯究竟谁对应土、谁对应气，从古代注疏家起就有两派解读；更深层的意义在于，恩培多克勒以神名宣告四根各具神圣永恒性，却已不再是荷马式反复无常的人格神；3）**比例配方（B96、B98）**：他大胆尝试用量化比例（骨为 2:2:4，血与肉近乎 1:1:1:1 均等混合）解释生理组织差异，开启了从定性思辨向定量构成的早期跨越。",
+            "sources": [
+              {
+                "label": "SEP · Empedocles §3.1",
+                "url": "https://plato.stanford.edu/entries/empedocles/"
+              },
+              {
+                "label": "IEP · Empedocles §2",
+                "url": "https://iep.utm.edu/empedocles/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "empedocles:work:on-nature:sec:love-strife-cycle",
+          "kind": "chapter",
+          "name": "DK 31 B17、B26–B35 · “爱（Philotes）”与“争（Neikos）”的宇宙循环动力学",
+          "title": "《论自然与净化篇（残篇）》DK 31 B17、B26–B35 · “爱（Philotes）”与“争（Neikos）”的宇宙循环动力学",
+          "location": "DK 31 B17（含斯特拉斯堡纸草组段 a 续行）、B26、B27–B29、B35（辛普利丘《物理学注》158,1–159,26）",
+          "text": "若四根各自永恒不变，是什么驱使它们时而结合、时而分离？恩培多克勒在 DK 31 B17 与 B26 中确立了“双重大道”的宇宙循环律：“我将讲述一则双重的故事：有时它从多增长为单一，有时又从单一分化成众多的事物……如此永恒循环永无止息。”驱动这一往复的，是与四根平等且独立的两大宇宙动力——**爱（Philotes / Philia，又称阿佛洛狄忒）**与**争（Neikos）**。当“爱”占据绝对统治时，四根彻底交融无间，化为浑圆寂静、四面均等、毫无争执的**神圣圆球（Sphairos，B27–B29）**；待约定的时间期满（B30），“争”从外围涌入震撼圆球四肢，迫使异质分离、同类相聚，直至四根完全隔绝为四大纯层；随后“爱”再次由中心发力反攻（B35），开启下一轮由多归于一的聚合。正是在**爱增争减**与**争增爱减**这两个中间过渡阶段，才诞生出天地日月与有死生灵的繁复世界。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/empedocles/",
+          "readingNote": {
+            "title": "精读要点：“双重宇宙演化（double zoogony）”之争与亚里士多德对“动力因分裂”的评价",
+            "summary": "恩培多克勒不仅将动力因从质料中正式抽离，更提出“同一套元素与力量在宇宙周期中必然反复生成又毁灭两次生命世界”的震撼对称模型。",
+            "location": "DK 31 B17, B26, B27–B35; P. Strasb. a(i)–a(ii); Aristotle, Metaphysics A.4 984b32–985a31",
+            "closeReading": "细读本节可抓住学界最核心的两大问题：1）**对称“双重生灭”论辩（B17, 3–5）**：B17 明确说“有死之物的诞生与消亡皆是双重的：一则因万物聚合而生又因聚合推进而毁，另则因万物分离而长又因分离彻底而散”。20 世纪学界曾激烈争论一个宇宙周期里究竟只有一次还是两次生物创生，而**斯特拉斯堡纸草本组段 a** 提供了偏向“对称双宇宙演化”的强劲文本支持——即从圆球走向完全分裂（争增）和从完全分裂回归圆球（爱增）的两条半程，各会孕育形态迥异的生物阶段；2）**亚里士多德的褒贬（《形而上学》A.4 985a21–31）**：亚里士多德赞扬恩培多克勒首次分设善与恶两种相反的运动原因（爱致合、争致离），但也敏锐指出其逻辑摇摆：在宇宙生成中，“爱”把整体揉成一团反而毁灭了具体万物（实为分离个体），“争”拆散圆球却使火气水土各自聚集成群（实为聚合同类）。",
+            "sources": [
+              {
+                "label": "SEP · Empedocles §3.2–3.3",
+                "url": "https://plato.stanford.edu/entries/empedocles/"
+              },
+              {
+                "label": "MIT Classics · Aristotle, Metaphysics Book I",
+                "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "empedocles:work:on-nature:sec:perception-zoogony",
+          "kind": "chapter",
+          "name": "DK 31 B57–B61、B84、B89、B109 · “同类相知”感知生理学与生物演化雏形",
+          "title": "《论自然与净化篇（残篇）》DK 31 B57–B61、B84、B89、B109 · “同类相知”感知生理学与生物演化雏形",
+          "location": "DK 31 B57–B61、B84、B89、B109（亚里士多德《论感觉》437b23–438a5、《论灵魂》I.2 404b8–15、《物理学》II.8 198b29–32）",
+          "text": "作为西西里医学传统的重要奠基者，恩培多克勒把四根物理学严密延伸至感知机制与生命起源。在感知论上，他主张万物皆不断发出微细**流射（aporrhoai，B89）**，恰好契合各感官中尺寸相配的**孔道（poroi）**（故听觉不辨颜色、视觉不闻声音）；在著名的 **B84“风暴提灯喻”** 中，他把眼睛比作薄角质灯罩护卫的火光，阐释眼内火与外物光流相遇成视；并在 **B109** 留下名句：**“我们以土认识土，以水认识水，以神圣以太认识以太，以毁灭之火认识火，以爱认识爱，以悲惨之争认识争。”**他更认为**环绕心脏的血液**因四根混合最为均匀而成为人类思考的器官（B105）。在生物起源（B57–B61）上，他设想在爱的渐强阶段，大地先冒出无颈头颅、无肩孤臂与孤眼，继而偶然拼合出“牛首人身”“人首牛身”等畸形复合体——凡结构失调者尽数灭绝，唯有**恰巧合宜存续与繁衍的有机组合**才留存下来。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/physics.2.ii.html",
+          "readingNote": {
+            "title": "精读要点：从“牛首人身”偶然淘汰到亚里士多德《物理学》II.8 对自然目的论的经典保卫战",
+            "summary": "恩培多克勒既借“流射与孔道”开启了西方感官生理机制研究，又因提出“无设计目的的偶然拼合与适者存续”而成为亚里士多德确立自然目的论时的首要辩驳对手。",
+            "location": "DK 31 B57–B61, B84, B105, B109; Aristotle, Physics II.8 198b29–32 & De Anima I.2 404b8–15",
+            "closeReading": "细读本节可见恩培多克勒在认知史与生物学史上的双重震撼：1）**“同类相知”的认识论与生理学（B105、B109）**：柏拉图在《美诺篇》76c–d 专门借苏格拉底介绍恩培多克勒关于颜色系“与视觉孔道相称的流射”之定义，亚里士多德在《论灵魂》I.2（404b8–15）引录 B109 并评析其以物质同构解释认知的思路（同时追问：若思考全凭心脏血液均匀混合四根，何以解释概念抽象与灵魂统一？）；2）**古代版“自然选择”与目的论论争（B57–B61）**：达尔文在《物种起源》第 4 版卷首《历史概要》中曾特意提及亚里士多德《物理学》II.8 198b29–32 所转述的这一机制——恩培多克勒认为前牙锐利适于撕咬、臼齿宽平适于研磨并非出于“神意设计”，而是偶然组合中“恰似合乎目的者得以存续，不合者灭绝（如牛首人身）”。尽管他设想的是独立器官直接拼装而非物种渐变遗传，但这种彻底拒绝目的设计的自然筛选思路，使他成为西方反目的论生物学传统的远祖。",
+            "sources": [
+              {
+                "label": "MIT Classics · Aristotle, Physics Book II (198b)",
+                "url": "https://classics.mit.edu/Aristotle/physics.2.ii.html"
+              },
+              {
+                "label": "MIT Classics · Aristotle, On the Soul Book I (404b)",
+                "url": "https://classics.mit.edu/Aristotle/soul.1.i.html"
+              },
+              {
+                "label": "SEP · Empedocles §4–5",
+                "url": "https://plato.stanford.edu/entries/empedocles/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "empedocles:work:on-nature:sec:purifications-daimon",
+          "kind": "chapter",
+          "name": "《净化篇》DK 31 B112、B115、B136–B139 · 堕落精灵轮回与素食戒律",
+          "title": "《论自然与净化篇（残篇）》DK 31 B112、B115、B136–B139 · 堕落精灵轮回与素食戒律",
+          "location": "DK 31 B112、B115、B117、B128、B136–B139（希波吕托斯《驳异端》7.29；普鲁塔克；塞克斯都·恩披里柯）",
+          "text": "与冷峻剖析四根流射的自然哲学诗形成强烈张力，《净化篇》开篇（DK 31 B112）便响起宛如先知降临的庄严宣告：恩培多克勒向家乡阿克拉加斯公民致意，自称“我如今在你们中间行走，已是不死之神而非凡人”。在核心残篇 **B115** 中，他揭示“必然性的古老谕令”：凡有**精灵（daimōn）**因听信狂暴之“争”而以杀戮玷污双手或发下伪誓，必遭诸神放逐，**远离福佑者三万季**，辗转投生于各种有死生命形态，在大气、大海、大地与烈日之间遭四根相互抛弃厌弃——“如今我亦是其中一名流放者与逃亡者，因曾信赖疯狂之争”（B117 更自述曾化作少年、少女、灌木、飞鸟与跃出海面的无声之鱼）。由此，他在 **B136–B139** 发出撕心裂肺的伦理控诉：动物体内寄居着我们亲人或转世精灵，传统血祭无异于“父亲亲手宰杀改头换面的亲生儿子并吞食其肉”，故唯有彻底**戒绝杀戮、禁绝血祭与食肉**，方能洗净罪孽、重返神圣之“爱”。",
+          "editorialPassage": true,
+          "reference": "https://iep.utm.edu/empedocles/",
+          "readingNote": {
+            "title": "精读要点：精灵（daimōn）在四根物理学里究竟是什么？为什么说两诗其实构成一体？",
+            "summary": "B115 与 B137 将毕达哥拉斯式轮回素食伦理直接锚定在“爱与争”的宇宙戏剧之中，显示恩培多克勒并非分裂的神秘主义者，而是追求宇宙论与拯救论合一的整体思想家。",
+            "location": "DK 31 B112, B115, B117, B128, B136–B139; P. Strasb. ensemble d",
+            "closeReading": "精读《净化篇》残篇须破解困扰学界百年的“精灵悖论”：1）**精灵与四根的关系**：如果一切复合物终将在宇宙循环中瓦解，这个跨越三万季不断转世的“精灵（daimōn）”难道是独立于四根之外的不朽实体吗？当代主流诠释（如 Primavesi、Curd 等）指出，精灵未必是柏拉图式纯非物质灵魂，而可能是**长期凝聚的“爱”之份额或四根与爱结合的持久复合物**（它在“争”的时期沦落流放，直至宇宙重归圆球才再度融入一体）；2）**伦理实践的宇宙意义**：B128 描绘远古黄金时代人们不祭祀战神阿瑞斯、唯独以画作、没药与蜂蜜礼敬女王阿佛洛狄忒（即“爱”），绝无牛血沾染祭坛；这表明 B136–B139 的素食与反血祭戒律并非孤立的宗教禁忌，而是把“对抗宇宙之争、扩充宇宙之爱”直接落实为城邦仪礼与日常饮食的彻底伦理实践。",
+            "sources": [
+              {
+                "label": "SEP · Empedocles §6",
+                "url": "https://plato.stanford.edu/entries/empedocles/"
+              },
+              {
+                "label": "IEP · Empedocles §5",
+                "url": "https://iep.utm.edu/empedocles/"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

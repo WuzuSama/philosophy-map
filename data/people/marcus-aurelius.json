@@ -4,26 +4,83 @@
   "shortName": "马可·奥勒留",
   "latin": "Marcus Aurelius",
   "aliases": [
-    "奥勒留"
+    "奥勒留",
+    "马可·奥勒留·安东尼"
   ],
   "born": 121,
   "died": 180,
   "dates": "121–180",
   "era": "ancient",
   "domain": "ethics",
-  "maturity": "catalog",
-  "summary": "罗马五贤帝之末与晚期斯多葛最负盛名的践行者。他在戎马军旅与瘟疫危机中写下从未打算出版的日记《沉思录》，以冷峻而慈悲的笔调不断提醒自己克制傲慢、直面流逝、恪守理性公民义务。",
+  "maturity": "deep",
+  "summary": "罗马“五贤帝”之末与晚期斯多葛哲学最负盛名的实践者。在长达十年的日耳曼边疆苦战、安东尼大瘟疫、亲人早夭与部将叛乱的多重劫难中，他用希腊文写下生前从未打算出版、原无正式书名的私人灵修札记《沉思录》（后世题作《致自己》）。全书将爱比克泰德的印象判断纪律、赫拉克利特的流变宇宙观与罗马元首的公职担当融为一炉，借“内在城堡”、理性共同体与命运之爱，将斯多葛哲学凝练为直面权势腐蚀与必死命运的日常精神操练。",
+  "scopeNote": "马可·奥勒留生于罗马元老院显赫家族，少时受哈德良赏识，由养父安东尼·庇护立为继承人，161 年即位为罗马皇帝（初期与卢基乌斯·维鲁斯共治，169 年后独掌大权直至 180 年病逝于多瑙河前线）。青少年时代随修辞大师弗朗托（Fronto）研习拉丁演说，但经斯多葛导师鲁斯提库斯引介爱比克泰德《谈话录》后毅然由修辞转向哲学。《沉思录》十二卷（约作于 170–180 年马科曼尼战争军营间）本是他仅供自我警醒的零散笔记，原稿并无标题，更非系统哲学论文；中世纪几近湮灭，赖拜占庭抄本与 1559 年苏黎世初印本侥幸存世，另有与弗朗托的早期往来书信残篇于 1815 年重抄本中重见天日，成为考证其早年思想转向的珍贵一手材料。",
   "source": "https://plato.stanford.edu/entries/marcus-aurelius/",
+  "additionalSources": [
+    {
+      "label": "SEP · Stoicism",
+      "url": "https://plato.stanford.edu/entries/stoicism/"
+    },
+    {
+      "label": "SEP · Epictetus",
+      "url": "https://plato.stanford.edu/entries/epictetus/"
+    },
+    {
+      "label": "IEP · Marcus Aurelius",
+      "url": "https://iep.utm.edu/marcus/"
+    },
+    {
+      "label": "SEP · Cosmopolitanism",
+      "url": "https://plato.stanford.edu/entries/cosmopolitanism/"
+    }
+  ],
+  "corpus": {
+    "note": "希腊文标准校本通行 Joachim Dalfen 的 Teubner 精校本（Ad se ipsum libri XII，1979/1987），较早亦通行 A. S. L. Farquharson（Oxford 1944 两卷本，附详尽笺注）与 J. H. Leopold（OCT 1908）；法文权威研究与校译以皮埃尔·阿多（Pierre Hadot）的 Budé 校本与名著《内在城堡》（La Citadelle intérieure）为里程碑。现代英文通行 Robin Hard 译、Christopher Gill 导论与详注的牛津世界经典版（Oxford World's Classics 2011，附弗朗托书信选译）及 C. R. Haines 洛布双语本；中文通行何怀宏、梁实秋、徐进夫等译本。",
+    "references": [
+      {
+        "label": "SEP · Marcus Aurelius 主条目",
+        "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+      },
+      {
+        "label": "MIT Classics · Meditations（George Long 英译全文）",
+        "url": "https://classics.mit.edu/Antoninus/meditations.html"
+      },
+      {
+        "label": "Project Gutenberg · Meditations 电子全文",
+        "url": "https://www.gutenberg.org/ebooks/2680"
+      },
+      {
+        "label": "IEP · Marcus Aurelius",
+        "url": "https://iep.utm.edu/marcus/"
+      }
+    ]
+  },
   "keywords": [
     "沉思录",
-    "自我审视",
-    "宇宙共同体"
+    "内在城堡",
+    "精神操练",
+    "理性共同体",
+    "无常与流变",
+    "命运之爱"
+  ],
+  "featuredWorkTitles": [
+    "沉思录",
+    "致弗朗托书简"
   ],
   "themes": [
     {
       "id": "marcus-aurelius:theme:spiritual-exercises",
       "title": "军旅自省与无常观照",
-      "guide": "把哲学当成贴身的精神操练：以拆解事物质料、俯瞰宇宙宏大尺度的方式，消解名利执念、愤怒与对死亡的恐惧。",
+      "guide": "马可·奥勒留绝不把哲学当成炫耀辩才的书斋理论，而是将其化为每日反复默诵、反复书写的“精神操练（askēsis）”。他以严苛的还原法剥去紫色帝袍、美酒盛宴与赫赫战功的虚幻光环，又借“从高处俯瞰”的宇宙视角观看帝国兴衰与芸芸众生，在日耳曼寒夜军营中反复洗刷名利执念、愤恨与傲慢。",
+      "workIds": [
+        "marcus-aurelius:work:meditations",
+        "marcus-aurelius:work:fronto-letters"
+      ]
+    },
+    {
+      "id": "marcus-aurelius:theme:inner-citadel-impressions",
+      "title": "内在城堡、印象剥离与指导原则",
+      "guide": "深度内化爱比克泰德的印象纪律，马可·奥勒留提出“内在城堡”与“指导原则（hēgemonikon）”的自足性：外在事件与他人的恶意皆无法触碰灵魂核心，真正伤害我们的唯有自身强加于表象之上的价值判断。只需撤回虚假评判、如实说出事物的物理本相，人便可随时退入任何外力攻不破的内在静谧堡垒。",
       "workIds": [
         "marcus-aurelius:work:meditations"
       ]
@@ -31,24 +88,200 @@
     {
       "id": "marcus-aurelius:theme:cosmopolis",
       "title": "理性城邦与公共职责",
-      "guide": "“于蜂群无益者，于蜜蜂亦无益”——即使周围充满背叛与庸碌，人仍应以共同理性和慈悲履行为宇宙城邦服务的职责。",
+      "guide": "与某些遁世隐修不同，马可·奥勒留的斯多葛修养始终牢牢锚定在人类社会与帝国公职之上。在他看来，一切理性存在者同属一座宏大的宇宙城邦（Cosmopolis），“于蜂群无益者，于蜜蜂亦无益”。即便每日须面对背信、愚昧与忘恩负义之人，也应视其为因无知而迷途的同胞，以正义、宽仁与坚定履责来维系公共善。",
+      "workIds": [
+        "marcus-aurelius:work:meditations",
+        "marcus-aurelius:work:fronto-letters"
+      ]
+    },
+    {
+      "id": "marcus-aurelius:theme:amor-fati-mortality",
+      "title": "顺应宇宙流变与直面必死命运",
+      "guide": "反复援引赫拉克利特“万物皆流”的宇宙图景，马可·奥勒留既不否认生命如朝露浮尘的脆弱，也不因“是天意还是原子”的形而上存疑而动摇德性立场。他主张将一切不可控的际遇视作宇宙大织机为你量身编织的命运之线，把途中的阻碍转化为行动的燃料，最终像一颗熟透的橄榄般怀着感恩从容落向大地。",
       "workIds": [
         "marcus-aurelius:work:meditations"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "marcus-aurelius:theme:spiritual-exercises",
+      "to": "marcus-aurelius:theme:inner-citadel-impressions",
+      "label": "向内筑垒",
+      "note": "每日军旅自省与剥离表象的操练，核心目标正是锻炼灵魂的“指导原则”，使之不受感官幻象与外在贬损摆布，筑成随时可归返的“内在城堡”。"
+    },
+    {
+      "from": "marcus-aurelius:theme:inner-citadel-impressions",
+      "to": "marcus-aurelius:theme:cosmopolis",
+      "label": "由己及群",
+      "note": "“内在城堡”绝非自私孤立的避风港：唯有内心不再被虚荣与怨恨劫持，统治者与公民才能以清明克制的慈悲服务人类共同体，切戒“凯撒化”的权力腐化。"
+    },
+    {
+      "from": "marcus-aurelius:theme:spiritual-exercises",
+      "to": "marcus-aurelius:theme:amor-fati-mortality",
+      "label": "宇宙化境",
+      "note": "借“高处俯瞰”与自然分解练习看透万物瞬息流变，进而将对衰老与死亡的畏惧转化为对宇宙整体秩序的欣然接纳与命运之爱。"
+    },
+    {
+      "from": "marcus-aurelius:theme:cosmopolis",
+      "to": "marcus-aurelius:theme:amor-fati-mortality",
+      "label": "整体归属",
+      "note": "个体既是人类城邦的一员，更是宇宙自然有机体的细胞；接受自身死亡与际遇，本质上如同履行公民职责一样，都是为了整体的和谐运转而乐意配合。"
+    }
+  ],
   "works": [
     {
       "id": "marcus-aurelius:work:meditations",
       "title": "沉思录",
       "aliases": [
         "自省录",
-        "Meditations"
+        "Meditations",
+        "Ta eis heauton"
       ],
       "year": "170–180",
+      "maturity": "deep",
+      "description": "十二卷希腊文私人哲学灵修札记，写于多瑙河前线军旅与帝国晚年危机之间。原稿并无正式标题，更从未拟定出版，后世抄本始题作《致自己》（Ta eis heauton）。全书以近乎残酷的坦诚、冷峻的物理拆解与深沉的仁慈自语，熔铸爱比克泰德的三大操练纲领、赫拉克利特流变观与罗马皇帝的克己担当，堪称西方思想史上最罕见的“最高权力者的自我解剖”。",
+      "attribution": "马可·奥勒留生前仅供自我警醒的私人希腊文笔记，原无书名，未拟出版；16 世纪始刊行传世，现行分卷（十二卷）系后人整理编排",
+      "edition": "十二卷（卷 1 师承感恩清单，卷 2–12 零散自省札记）；希腊文精校本 Joachim Dalfen (Teubner 1987)；英译注本 Robin Hard & Christopher Gill (Oxford World's Classics 2011) / C. R. Haines (Loeb)",
+      "source": "https://classics.mit.edu/Antoninus/meditations.html",
+      "catalog": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "readingNote": {
+        "title": "全书导读：《沉思录》不是杂乱悲观的皇帝日记，而是按爱比克泰德“三重纪律”反复操演的活体斯多葛手册",
+        "summary": "理解这部原无标题、从未打算公诸于世的私人笔记，关键在于看破“文字重复”的假象——重复恰恰是精神操练（askēsis）的核心机制，旨在让哲学原则在危机瞬间脱口而出、化为本能。",
+        "location": "Ta eis heauton I–XII（卷 1 独立成篇，卷 2 标“写于格兰河畔夸迪人领地”，卷 3 标“写于卡尔农图姆”）",
+        "closeReading": "皮埃尔·阿多（Pierre Hadot）在《内在城堡》中彻底扭转了近代读者对《沉思录》的两种误读——既非厌世抑郁的私人哀叹，亦非漫无章法的随感拼贴：1）**私人写作的独特文体**：马可·奥勒留不是在向大众布道，而是在戎马倥偬、瘟疫肆虐、防备权力使自己“凯撒化（6.30）”的生死紧绷中，用第二人称不断命令和唤醒自己；2）**隐含其间的三重斯多葛纪律**：全书看似反复咀嚼同类主题，实则严密对应爱比克泰德《谈话录》卷三的三大操练——**同意的纪律**（剥离主观附加判断，守卫指导原则）、**欲望的纪律**（顺应宇宙流变与命运安排）以及**冲动/行动的纪律**（以正义与慈悲服务理性共同体）；3）**“天意抑或原子”的务实伦理底气**：他多次自问“宇宙究竟由神圣天意支配，还是纯属伊壁鸠鲁式的原子碰撞？”（如 4.3、6.10、9.28），随即证明无论哪种宇宙论为真，唯有在当下守护理性德性与同胞之爱才是人唯一合宜的活法。",
+        "sources": [
+          {
+            "label": "SEP · Marcus Aurelius §2–4",
+            "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+          },
+          {
+            "label": "MIT Classics · Meditations",
+            "url": "https://classics.mit.edu/Antoninus/meditations.html"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "marcus-aurelius:work:meditations:sec:book1-debts-notebook",
+          "kind": "volume",
+          "name": "卷 1·师承感恩清单与无标题私人灵修札记性质",
+          "title": "《沉思录》卷 1·师承感恩清单与无标题私人灵修札记性质",
+          "location": "Meditations 1.1–17（1.7 感谢鲁斯提库斯赠爱比克泰德笔记，1.14 感谢塞维鲁斯的平等法治理想，1.16 养父安东尼·庇护典范，1.17 感恩诸神）",
+          "text": "与后十一卷零散的战地自省截然不同，卷 1 是一篇结构完整、充满深情的**“德性师承感恩录”**（学者多推测写于晚年，置于全卷之首）。马可·奥勒留以极为克制的清单体，逐一追念从祖父、生父、母亲到十七位家人、导师、养父与诸神赋予自己的品格馈赠：向祖父学温和克怒（1.1），向母亲学虔敬与简朴（1.3），特别在 **1.7 铭谢斯多葛导师鲁斯提库斯**劝其弃绝浮夸修辞、慷慨借出**爱比克泰德《谈话录》**笔记；在 **1.14** 追念塞维鲁斯赋予他“法律面前人人平等、尊重臣民自由”的共和宪政理念；在 **1.16** 以全卷最长篇幅细细描摹养父安东尼·庇护稳重、不尚虚荣、耐心听谏的治国典范。正因为这部笔记原无标题、生前从未拟出版，卷 1 的私密感恩既非阿谀歌颂，而是皇帝为自己立下的一张终身道德参照表。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Antoninus/meditations.html",
+          "readingNote": {
+            "title": "精读要点：为什么卷 1 的“感恩清单”是读懂整部《沉思录》私密性质与伦理底色的总钥匙？",
+            "summary": "卷 1 以活生生的亲友与师长替代抽象的斯多葛贤人空壳，揭示了马可·奥勒留的哲学修炼从来根植于具体的共同体滋养与自我鞭策。",
+            "location": "Meditations 1.7, 1.11（弗朗托揭露贵族无情）, 1.14, 1.16, 1.17",
+            "closeReading": "细读卷 1 可发现三处极易被忽略的深意：1）**对权力异化的提前预警（1.11 & 1.16）**：在感谢昔日修辞导师弗朗托时（1.11），他记下的不是华丽辞藻，而是弗朗托让他看清“专制权力带来的猜忌、虚伪与所谓贵族阶层常缺乏真正亲情（astorgia）”；随后他在 1.16 把安东尼·庇护刻画为“不用近卫仪仗装点威严、肯为微末政务细心斟酌”的活典范，实质是时刻对照养父以防自己坠入暴君习气；2）**爱比克泰德的决定性转折（1.7）**：由一位元老院哲学导师把曾为罗马奴隶的爱比克泰德讲记递到帝国储君手中，构成了古代思想史上最动人的思想交接，直接奠定了全书此后十一卷的核心话语；3）**私人笔记的非公开属性**：正因全书本是写给自己看的私密操练（后世抄本始冠以 *Ta eis heauton*《致自己》），我们才得以窥见他在 1.17 坦率庆幸“没有在修辞与诡辩上走得太远，也没有虚度于空洞三段论”，这种不加修饰的自我诚实正是全书历久弥新的根本魅力。",
+            "sources": [
+              {
+                "label": "SEP · Marcus Aurelius §1–2",
+                "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+              },
+              {
+                "label": "MIT Classics · Meditations Book I",
+                "url": "https://classics.mit.edu/Antoninus/meditations.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "marcus-aurelius:work:meditations:sec:books2-4-inner-citadel-flux",
+          "kind": "volume",
+          "name": "卷 2–4·“内在城堡”、赫拉克利特流变宇宙与拆解表象",
+          "title": "《沉思录》卷 2–4·“内在城堡”、赫拉克利特流变宇宙与拆解表象",
+          "location": "Meditations 2.1（晨间预演遇恶人）、2.17（生命一瞬与河流）、3.11（物理拆解定义）、4.3（退回内在自我）、4.43 & 4.46（赫拉克利特流变）",
+          "text": "卷 2 至卷 4 写于多瑙河边疆军营，直面孤独、敌意与死亡阴影，确立了全书最核心的心灵自救技法。卷 2 开篇（2.1）便进行著名的**“晨间预演”**：清早即告诫自己今日必将遭遇多管闲事、忘恩负义、傲慢诡诈之人，他们之所以如此只因不辨善恶，而你与他们同享神圣理性血脉，故不应发怒也不可能真正被他们伤害。面对令人沉溺的虚荣与感官诱惑，他操练冷峻的**物理拆解法**（3.11；后见 6.13）：美酒不过发酵的葡萄汁，帝国紫袍不过贝类血染就的羊毛，借如实描述事物的质料与因果来瞬间熄灭虚假欲望。在 **4.3** 中，他更道出千古名喻：人们四处寻觅海滨或山林避世，其实最静谧无扰的退隐处就在自己灵魂深处——那座随时可步入整顿的**“内在城堡”**（另见 8.48）；同时频频援引赫拉克利特（4.43、4.46），观照万物如激流奔逝，提醒自己一切皆系于判断：“撤去‘我受了伤’的判断，伤害本身便荡然无存”（4.7）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Antoninus/meditations.html",
+          "readingNote": {
+            "title": "精读要点：如何理解“内在城堡”与“拆解表象”？它们会不会导致对生活的虚无冷漠？",
+            "summary": "马可·奥勒留的“物理还原”与“内在退隐”并非教人蔑视生命、逃离责任，而是先用冷水浇灭傲慢与焦虑的幻象，再带着清醒力量重返日常事务。",
+            "location": "Meditations 2.1, 2.17, 3.11, 4.3, 4.7, 4.41（引爱比克泰德“背负尸体的微弱灵魂”）, 4.46（引赫拉克利特）",
+            "closeReading": "细读卷 2 至卷 4 须把握两套相辅相成的斯多葛认知操练：1）**客观表象（phantasia katalēptikē）的严格修习（3.11, 4.7）**：斯多葛派认为，真正令灵魂翻涌的不是事实本身，而是我们在纯粹物理事实之上悄悄叠加的“这太可怕了”“这太风光了”等主观价值标签；马可·奥勒留把豪华宴席拆解成动物尸骸、把肉体称作借爱比克泰德之口说的“背负尸体的微弱灵魂”（4.41），目的是剥去世俗价值的伪装，将真正的尊严收归于理性抉择本身；2）**“内在退隐”不是隐居逃世（4.3）**：他在 4.3 明确写道，步入内在圣殿只须片刻“更新自己”，立刻带着重获的平和与不怨天尤人的心气回到眼前的政务与同胞中去——这正是他区别于遁世犬儒或纯粹个人主义的精微之处；3）**赫拉克利特流变观的治疗作用（4.43, 4.46）**：既然时间如急流卷走一切帝王将相与赞美非议，紧抓一瞬荣辱便荒唐可笑，唯有当下的公正行动具有永恒价值。",
+            "sources": [
+              {
+                "label": "SEP · Marcus Aurelius §3–4",
+                "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+              },
+              {
+                "label": "SEP · Heraclitus",
+                "url": "https://plato.stanford.edu/entries/heraclitus/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "marcus-aurelius:work:meditations:sec:books5-8-cosmopolis-duty",
+          "kind": "volume",
+          "name": "卷 5–8·理性共同体、“蜂群与蜜蜂”及帝国公职伦理",
+          "title": "《沉思录》卷 5–8·理性共同体、“蜂群与蜜蜂”及帝国公职伦理",
+          "location": "Meditations 5.1（晨起履职）、5.20（障碍化为道路）、6.30（切戒凯撒化）、6.44（我的城邦是罗马也是世界）、6.54（蜂群与蜜蜂）、7.9（万物相连神圣纽带）、8.48（无激情理智即城堡）",
+          "text": "卷 5 至卷 8 集中展现了一位帝国统治者如何在日复一日的繁剧政务与人际背叛中坚守**社会理性与公职伦理**。卷 5 开篇（5.1）以极其亲切幽默的自责直击懒惰：清晨不想离开温暖被窝时便反问自己——“难道我生来就是为了躲在毯子里取暖，而不像蚂蚁、蜜蜂、群鸟那样各尽天职？”面对他人阻挠，**5.20** 写下千古警句：理性行动若遇阻碍，便可将其纳入自身轨道，**“阻挡行动之物反而推进了行动，挡在路上的障碍本身成了道路”**。卷 6 更深刻融合了罗马政治身份与斯多葛世界主义：**“作为安东尼，我的城邦与祖国是罗马；作为人，则是整个世界”**（6.44），并立下著名整体论法则：**“凡对蜂群无益者，对蜜蜂亦无益”**（6.54）。在 6.30 中，他更以罕见的权力自觉严厉警告自己**“切勿被凯撒化（mē apokaisarōthēs），切勿染上紫袍之毒”**，务要保持质朴、仁慈、严守正义且善待误入歧途的同胞（7.22、8.59）。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Antoninus/meditations.html",
+          "readingNote": {
+            "title": "精读要点：从“切戒凯撒化”到“蜂群与蜜蜂”——马可·奥勒留如何破解哲学沉思与帝国治权的冲突？",
+            "summary": "在柏拉图“哲学王”梦想罕见照进现实的时刻，马可·奥勒留没有幻想一夜建成乌托邦，而是以“务实小步推进、宽仁教化同胞、严防自我腐化”的克制政治伦理履行公职。",
+            "location": "Meditations 5.1, 5.20, 6.30, 6.44, 6.54, 7.9, 7.22, 8.48, 8.59",
+            "closeReading": "精读卷 5 至卷 8 可把握马可·奥勒留政治与社会伦理的三重核心：1）**双重公民身份的和谐（6.44 & 6.54）**：对早期斯多葛的“世界城邦（Cosmopolis）”而言，个体不是孤立原子，而是像同一躯体的手脚（2.1）或同一蜂群的蜜蜂（6.54）般彼此依存；因此马可·奥勒留既以全人类福祉为终极尺规，又把当下罗马帝国的法度与边防职责当作落实普遍义务的具体岗位；2）**“切戒凯撒化（6.30）”的反权力自觉**：在缺乏现代宪政制衡的绝对帝制下，皇帝唯一能倚仗的防线就是每日以严苛的自我监督对抗阿谀奉承与绝对权力滋生的傲慢残忍；3）**非理想化的行动韧性（5.20 & 8.59）**：他在 9.29 亦清醒自戒“不要指望柏拉图式的理想国，能前进哪怕一小步便应知足”，而面对犯错的部属与政敌，他给出的法则是“若能教导则教导之，若不能则宽容之”（8.59）——始终以理性“附带保留条件（hypexairesis）”行事，既竭尽全力又随时接纳结果，令一切阻障反成淬炼德性的火炉（5.20）。",
+            "sources": [
+              {
+                "label": "SEP · Marcus Aurelius §4–5",
+                "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+              },
+              {
+                "label": "SEP · Cosmopolitanism",
+                "url": "https://plato.stanford.edu/entries/cosmopolitanism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "marcus-aurelius:work:meditations:sec:books9-12-fate-mortality",
+          "kind": "volume",
+          "name": "卷 9–12·拥抱命运织网、化障碍为道路与从容离场",
+          "title": "《沉思录》卷 9–12·拥抱命运织网、化障碍为道路与从容离场",
+          "location": "Meditations 9.29（不妄求柏拉图理想国）、10.1（灵魂何时才能纯一自由）、10.16（莫再空谈何为好人，去做一个好人）、11.34–38（引爱比克泰德）、12.36（戏剧谢幕与离场）",
+          "text": "晚年最后四卷洋溢着直面死期逼近的澄澈宁静与**命运之爱**。马可·奥勒留以宏大而温润的意象接纳宇宙秩序——“大自然啊，凡你时节所结之果皆于我为佳；万物自你而来，存于你中，复归于你”（4.23；9.1–3 进论违逆自然即是不义）；他在 **10.16** 厉声斩断一切学院清谈：**“不要再争论一个好人应当是什么样子了，直接去成为一个好人！”** 卷 11 密集抄录并化用爱比克泰德关于吻别稚子时默念“明日或死”与守卫自由意志的格言（11.34–38），将理性警醒推进至极致。全书终章 **12.36** 堪称古典哲学最感人的谢幕词：人生如一场由宇宙神圣导演安排的戏剧，演满五幕还是只演三幕皆由导演决定，公民不必抱怨“我尚未演完”，因为决定全剧完整性的正是那位安排你登台者——**“那么便怀着平和之心离去吧，因为遣散你的那一位亦怀着平和之心。”**",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Antoninus/meditations.html",
+          "readingNote": {
+            "title": "精读要点：从“熟透的橄榄”到“三幕即谢幕的演员”——马可·奥勒留如何把死亡焦虑转化为感恩离场？",
+            "summary": "卷 9 至卷 12 揭示了斯多葛死亡观的终极秘密：不畏死不是靠灵魂不朽的彼岸许诺，而是领悟个体生命本是宇宙自然循环中一次完整而丰沛的馈赠。",
+            "location": "Meditations 4.48（熟透的橄榄）, 9.29, 10.6, 10.16, 11.34–38, 12.23, 12.36",
+            "closeReading": "细读收官四卷需体会三层极为深刻的思想意境：1）**不依赖来世奖惩的死亡坦然**：与柏拉图《斐多篇》或基督教来世论不同，马可·奥勒留对死后灵魂是消散还是转化为宇宙元素持开放态度（如 4.21、8.58、12.5），他指出无论死后是彻底无知觉还是另一种存在，皆合乎宇宙自然规律，故如一颗熟透的橄榄落地时赞美哺育自己的大地与枝干（4.48），毫无怨怼；2）**从容离场的戏剧隐喻（12.36）**：这一隐喻直接呼应爱比克泰德《手册》§17 与塞涅卡 Ep. 77.20，将生命价值从“长度焦虑”彻底移回“当下每一幕的德性完成度”；3）**命运之爱与能动担当的平衡**：马可·奥勒留式的接纳命运（后来由尼采以“Amor Fati”重新赋予现代回响，但立场迥异）绝非被动宿命论——它在“尚未发生之事”上倾注全部理性公职努力（10.16），仅在“业已发生的宇宙定局”前以温和感恩的姿态顺应整体，堪称古典实践哲学的绝唱。",
+            "sources": [
+              {
+                "label": "SEP · Marcus Aurelius §3 & §6",
+                "url": "https://plato.stanford.edu/entries/marcus-aurelius/"
+              },
+              {
+                "label": "MIT Classics · Meditations Book XII",
+                "url": "https://classics.mit.edu/Antoninus/meditations.html"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "marcus-aurelius:work:fronto-letters",
+      "title": "致弗朗托书简",
+      "aliases": [
+        "Correspondence with Fronto",
+        "弗朗托通信集"
+      ],
+      "year": "139–166",
       "maturity": "guided",
-      "description": "十二卷希腊文私人哲学札记，融合爱比克泰德的判断纪律、赫拉克利特的流变观与罗马帝国治理者的沉静担当。",
+      "description": "青年储君马可·奥勒留与其拉丁修辞导师马尔库斯·科尔内利乌斯·弗朗托之间的往来书信残篇（1815 年由安杰洛·迈在米兰与梵蒂冈重抄本中发现）。书信真实记录了马可·奥勒留的日常亲情、病痛、宫廷政务，以及他约在 25 岁时从迷恋拉丁演说辞藻转向追随鲁斯提库斯与爱比克泰德研习斯多葛哲学的思想剧变，为对照阅读《沉思录》提供了珍贵的一手早年档案。",
+      "attribution": "1815 年从羊皮纸重抄本发掘刊世，文本多有残缺，由马可·奥勒留与弗朗托双方往来信件组成",
+      "edition": "拉丁原文据 M. P. J. van den Hout (Teubner 1988)；双语本 C. R. Haines (Loeb 1919–1920)；选译见 Robin Hard & Christopher Gill (Oxford World's Classics 2011)",
+      "source": "https://plato.stanford.edu/entries/marcus-aurelius/",
+      "catalog": "https://iep.utm.edu/marcus/",
       "readingNote": null,
       "sections": []
     }

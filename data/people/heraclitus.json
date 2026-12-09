@@ -4,51 +4,272 @@
   "shortName": "赫拉克利特",
   "latin": "Heraclitus",
   "aliases": [
-    "以弗所的赫拉克利特"
+    "以弗所的赫拉克利特",
+    "Heraclitus of Ephesus",
+    "晦涩者"
   ],
   "born": -540,
   "died": -480,
   "dates": "约前540–约前480",
   "era": "ancient",
   "domain": "metaphysics",
-  "maturity": "catalog",
-  "summary": "以深邃格言著称的古典辩证思想先驱。赫拉克利特既揭示万物如川流般持续变动，更强调一切冲突对立背后存在着普遍而隐微的理性尺度——“逻各斯”（Logos）。",
+  "maturity": "deep",
+  "summary": "以深邃隐晦的格言警句著称的古典过程思想与对立统一先驱。赫拉克利特出身小亚细亚以弗所王族，传称辞让祭司王位而独思，将著作献于阿尔忒弥斯神庙。他绝非后世脸谱化误解的“纯粹混乱流变论者”，恰恰相反，他揭示河水奔流正是河道保持同一的条件，弓弦反向拉扯方成和谐，宇宙则是按严格度量燃灭的“永恒活火”，一切变动深处贯穿着普遍而隐微的公共理性尺度——“逻各斯”（Logos），深刻塑造了斯多亚学派、黑格尔与尼采。",
+  "scopeNote": "赫拉克利特生平多夹杂后世戏谑传说（如第欧根尼·拉尔修《名哲言行录》卷九称其隐居山林、被称为“哭泣的哲学家”与“晦涩者”），历史核心仅可确信其活跃于前 6 世纪末至前 5 世纪初的以弗所。据第欧根尼记载，他曾将一部散文箴言集存放于阿尔忒弥斯神庙，后世按惯例题为《论自然》，今仅存约一百余条原话残篇（DK 22 B1–B126，部分真伪有争议）及柏拉图、亚里士多德、塞克斯都、希波吕托斯与亚历山大的克莱门特等人的见证（DK 22 A1–A23）；本条目严守残篇与见证边界，不伪造原书章节结构。",
   "source": "https://plato.stanford.edu/entries/heraclitus/",
+  "additionalSources": [
+    {
+      "label": "IEP · Heraclitus",
+      "url": "https://iep.utm.edu/heraclit/"
+    },
+    {
+      "label": "SEP · Process Philosophy",
+      "url": "https://plato.stanford.edu/entries/process-philosophy/"
+    },
+    {
+      "label": "SEP · Stoicism",
+      "url": "https://plato.stanford.edu/entries/stoicism/"
+    },
+    {
+      "label": "SEP · Plato's Cratylus",
+      "url": "https://plato.stanford.edu/entries/plato-cratylus/"
+    }
+  ],
+  "corpus": {
+    "note": "通行编目采用 Diels-Kranz《前苏格拉底残篇》DK 22（A 见证与 B 残篇，按引录者字母序排列，不代表原书先后）；现代主题重排与重要评注本包括 G. S. Kirk (1954)、M. Marcovich (1967)、Charles H. Kahn (The Art and Thought of Heraclitus, 1979) 以及最新洛布双语校勘本 Laks & Most, Early Greek Philosophy, Vol. III (2016), Heraclitus（LM 区分生平 P、学说 D 与接受 R）。中文通行汪子嵩等《希腊哲学史》第一卷与苗力田主编《古希腊哲学》所收残篇译文。",
+    "references": [
+      {
+        "label": "SEP · Heraclitus 主条目（Daniel W. Graham）",
+        "url": "https://plato.stanford.edu/entries/heraclitus/"
+      },
+      {
+        "label": "IEP · Heraclitus（Daniel W. Graham）",
+        "url": "https://iep.utm.edu/heraclit/"
+      },
+      {
+        "label": "SEP · Plato on Rhetoric and Flux（Cratylus）",
+        "url": "https://plato.stanford.edu/entries/plato-cratylus/"
+      }
+    ]
+  },
   "keywords": [
     "逻各斯",
-    "流变",
-    "对立统一"
+    "河流流变",
+    "对立统一",
+    "逆向和谐",
+    "永恒活火",
+    "灵魂深邃"
+  ],
+  "featuredWorkTitles": [
+    "赫拉克利特残篇"
   ],
   "themes": [
     {
       "id": "heraclitus:theme:logos",
-      "title": "逻各斯与隐微秩序",
-      "guide": "“逻各斯”既是世界的客观理性规律，也是人应当倾听的公共真理；多数人虽身处其中，却活在各自的私密幻梦里。",
+      "title": "普遍逻各斯与沉睡众生批判",
+      "guide": "针对博学多闻却不解其义的赫西俄德、毕达哥拉斯与盲从习俗的大众，赫拉克利特宣告“逻各斯（Logos）”既是支配万物运转的客观宇宙法则，也是贯通众人的公共秩序；醒者共处同一个世界，多数人却虽日日与之相逢，仍恍如梦呓般活在私密偏见里。",
       "workIds": [
         "heraclitus:work:fragments"
       ]
     },
     {
       "id": "heraclitus:theme:flux-opposites",
-      "title": "流变、活火与对立统一",
-      "guide": "世界是一团按尺度燃烧与熄灭的永恒活火；弓与竖琴的张力证明，对立面的冲突并非毁灭，而是维系整体和谐的根源。",
+      "title": "流变、河流辨析与对立统一",
+      "guide": "“万物流变”并非否认一切稳定，恰恰相反，B12 揭示正因新水不断涌入，同一条河流才得以存续。生与死、醒与睡、上坡与下坡、海水于鱼为净于人为毒，看似水火不容的对立面实则像弓与竖琴的拉弦一样，在对峙张力中构成远胜显见和谐的“隐微和谐”。",
+      "workIds": [
+        "heraclitus:work:fragments"
+      ]
+    },
+    {
+      "id": "heraclitus:theme:everliving-fire",
+      "title": "永恒活火与有度量的宇宙周期",
+      "guide": "突破米利都学派寻找静止物质基质的做法，赫拉克利特将“世界秩序（kosmos）”喻为一团无人神创造、按严格度量（metra）燃起又熄灭的“永恒活火”（B30）；万物与火彼此交换，犹如货物与黄金等值流转（B90），火正是平衡流变与尺度的动态象征。",
+      "workIds": [
+        "heraclitus:work:fragments"
+      ]
+    },
+    {
+      "id": "heraclitus:theme:soul-depth",
+      "title": "灵魂深邃性与节制城邦伦理",
+      "guide": "赫拉克利特将宇宙物理学与内在灵魂论打通：灵魂具有如此深邃且能够自我增长的逻各斯，走遍每条道路也找不到它的边界（B45、B115）；干燥明澈的灵魂最智慧最高贵（B118），人须守护城邦公共法律犹如守护城墙（B44），因为性格（ēthos）本身就是人的命运守护神（B119）。",
       "workIds": [
         "heraclitus:work:fragments"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "heraclitus:theme:logos",
+      "to": "heraclitus:theme:flux-opposites",
+      "label": "隐微结构",
+      "note": "普遍逻各斯并非外在于变化的死板条文，它恰恰体现为河流持续换水以保同一、以及对立双方在冲突张力中维持的隐微和谐。"
+    },
+    {
+      "from": "heraclitus:theme:flux-opposites",
+      "to": "heraclitus:theme:everliving-fire",
+      "label": "宇宙具象",
+      "note": "对立转化与流变恒常在宇宙学层面凝结为“永恒活火”：火永远在燃烧与熄灭之间按严格度量转化万物，既非死寂不变，也非无序失控。"
+    },
+    {
+      "from": "heraclitus:theme:everliving-fire",
+      "to": "heraclitus:theme:soul-depth",
+      "label": "物理贯心",
+      "note": "宇宙活火的明暗干湿循环同样贯穿人体灵魂——醉酒令灵魂湿浊迷糊，清醒节制则令灵魂干燥如火焰般澄明，与宇宙逻各斯同频。"
+    },
+    {
+      "from": "heraclitus:theme:logos",
+      "to": "heraclitus:theme:soul-depth",
+      "label": "内在回应",
+      "note": "认识普遍逻各斯的门径不在堆砌零碎见闻，而在“探求自身”（B101），唤醒灵魂深处那能够自我增长的深邃逻各斯（B45、B115）。"
+    }
+  ],
   "works": [
     {
       "id": "heraclitus:work:fragments",
       "title": "赫拉克利特残篇",
-      "aliases": [],
+      "aliases": [
+        "Fragments of Heraclitus",
+        "论自然（赫拉克利特残篇）"
+      ],
       "year": "约前500",
-      "maturity": "guided",
-      "description": "围绕逻各斯、永恒活火、河流之喻、对立统一与灵魂深邃性展开的凝练哲学残篇集。",
-      "attribution": "原著传为《论自然》，今存约一百余条格言残篇（Diels-Kranz 编号）",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "西方哲学史上最富神谕张力与语言密度的格言残篇集。百余条残存警句围绕普遍逻各斯、河流流变、对立统一、永恒活火以及灵魂与城邦法律展开，以刻意制造的双关语与修辞张力迫使读者摆脱浅薄常识，体悟隐藏在冲突变动背后的深层秩序。",
+      "attribution": "赫拉克利特原著（传称献于以弗所阿尔忒弥斯神庙，后世称《论自然》）已散佚，现存约 110–120 条残篇（DK 22 B1–B126）及大量古代见证（DK 22 A1–A23），须严格甄别原话与柏拉图、斯多亚派及基督教教父的引述改写",
+      "edition": "标准编号 DK 22 A/B（Diels-Kranz）；权威评注本 Kirk (1954)、Kahn (1979)；最新洛布双语校勘本 Laks & Most, Early Greek Philosophy, Vol. III (2016)",
+      "source": "https://plato.stanford.edu/entries/heraclitus/",
+      "catalog": "https://iep.utm.edu/heraclit/",
+      "additionalSources": [
+        {
+          "label": "SEP · Process Philosophy",
+          "url": "https://plato.stanford.edu/entries/process-philosophy/"
+        },
+        {
+          "label": "SEP · Ancient Theories of Soul",
+          "url": "https://plato.stanford.edu/entries/ancient-soul/"
+        }
+      ],
+      "readingNote": {
+        "title": "残篇导读：赫拉克利特的“晦涩”是故弄玄虚，还是对“自然爱隐藏”的修辞模拟？",
+        "summary": "赫拉克利特特意效仿德尔斐阿波罗神谕“既不说出也不隐瞒，而是给出征兆”（B93），用精巧的语序双关迫使读者亲自解谜，正如自然秩序本身隐藏在感官表象背后。",
+        "location": "DK 22 B1–B126（重点精读 B1–B2, B8, B12, B30, B45, B49a, B50–B53, B60, B90–B91, B115）",
+        "closeReading": "阅读《赫拉克利特残篇》极易掉入两大后世滤镜陷阱：1）**柏拉图的“极端流变”滤镜**：柏拉图在《克拉底鲁篇》与《泰阿泰德篇》中经由克拉底鲁转述，把赫拉克利特塑造成“一切瞬间彻底瓦解、连名字都站不住脚”的激进流变论者，以反衬理念的永恒不变；但回归 B1、B12、B30 原文就会发现，赫拉克利特最看重的其实是贯穿流变的**尺度（metra）与逻各斯（logos）**；2）**斯多亚派的“宇宙大火（ekpyrōsis）”滤镜**：早期斯多亚哲学家（芝诺、克莱安忒斯）将 B30 的“永恒活火”改铸为定期焚毁整个宇宙再重生的周期性大火，但 B30 原文强调宇宙“按度量燃起、按度量熄灭”，许多现代学者（如柯克、卡恩）指出这更可能是宇宙内部各元素彼此此消彼长的恒常平衡，而非全盘焚灭重建。",
+        "sources": [
+          {
+            "label": "SEP · Heraclitus §1–§2",
+            "url": "https://plato.stanford.edu/entries/heraclitus/"
+          },
+          {
+            "label": "IEP · Heraclitus",
+            "url": "https://iep.utm.edu/heraclit/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "heraclitus:work:fragments:sec:logos-awakening",
+          "kind": "chapter",
+          "name": "B1、B2 与 B50·普遍逻各斯、公共世界与批判沉睡众生",
+          "title": "《赫拉克利特残篇》B1、B2 与 B50·普遍逻各斯、公共世界与批判沉睡众生",
+          "location": "DK 22 B1（塞克斯都 M VII.132；亚里士多德《修辞学》1407b11）、B2（塞克斯都 M VII.133）、B50（希波吕托斯）",
+          "text": "据亚里士多德与塞克斯都见证，DK 22 B1 是赫拉克利特著作的开篇宣言：**“尽管这逻各斯（logos）永恒如是，世人在听闻之前与初闻之后都茫然不解；万物虽皆按此逻各斯生成，他们却宛如毫无经验之辈……”**他冷峻地解剖世人的日常盲目：人们醒着做出的事全然不自知，恰似睡去后忘却所为。紧接其后的 B2 进一步揭示真理的公共性：**“因此应当追随那普遍共通者（xynos）；然而尽管逻各斯是共通的，多数人却仿佛各自拥有私密的见解而活。”**在 B50 中，他更要求读者剥离个人崇拜，直面法则本身：**“不要听从我，而要听从逻各斯；承认万物为一，便是智慧。”**",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/heraclitus/",
+          "readingNote": {
+            "title": "精读要点：什么是赫拉克利特的 Logos？为何既不能译成单纯“话语”，也不能照搬基督教“道”？",
+            "summary": "B1–B2 与 B50 赋予 logos 一词前所未有的哲学纵深：它同时指赫拉克利特说出的理性说明、客观贯通宇宙的比例法则，以及醒者共享的公共世界秩序。",
+            "location": "DK 22 B1、B2、B50（对照 B40 斥博学、B89 醒者共处一界、B107 蛮野灵魂误读感官）",
+            "closeReading": "精读此组残篇须抓住三处精微细节：1）**B1 的刻意句法双关**：亚里士多德在《修辞学》III.5（1407b11–18）吐槽 B1 里“永恒（aei）”一词不知该修饰前面的“这逻各斯永恒存在”，还是后面的“世人永恒不解”；现代注家（如卡恩）指出这绝非文笔笨拙，而是赫拉克利特有意为之的“双挂结构”，一语道破逻各斯的永恒常驻与世人的顽固沉睡互为映照；2）**批判博学（polymathiē）与感官幼稚**：在 B40 与 B107 中，他抨击赫西俄德、毕达哥拉斯“博学不能教人明智”，指出眼睛和耳朵对拥有“蛮野灵魂”的人反而是坏见证——并非否定感官（B55 恰恰珍视眼耳所学），而是强调没有理解逻各斯的洞察力，感官信息便沦为乱码；3）**公共世界 vs 私人幻梦**：B89（经普鲁塔克保存）称“醒着的人共有同一个世界，睡着的人则各自退回私人世界”，直接把认识论的真假与伦理政治的公共性绑定在一起。",
+            "sources": [
+              {
+                "label": "SEP · Heraclitus §3（Flux and Logos）",
+                "url": "https://plato.stanford.edu/entries/heraclitus/"
+              },
+              {
+                "label": "IEP · Heraclitus §3",
+                "url": "https://iep.utm.edu/heraclit/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "heraclitus:work:fragments:sec:river-flux",
+          "kind": "chapter",
+          "name": "B12、B49a 与 B91·河流残篇真伪辨析与“流变维持同一”",
+          "title": "《赫拉克利特残篇》B12、B49a 与 B91·河流残篇真伪辨析与“流变维持同一”",
+          "location": "DK 22 B12（阿利乌斯·狄底穆斯/克莱安忒斯）、B49a（荷马寓意者赫拉克利特）、B91（普鲁塔克；参柏拉图《克拉底鲁篇》402a）",
+          "text": "世人最耳熟能详的“人不能两次踏入同一条河流”其实并非最可靠的原句，而是综合了三条来源迥异的“河流残篇”。当代语文学普遍公认 **DK 22 B12** 最接近赫拉克利特的爱奥尼亚方言原话：**“踏入同一条河流的人，涌向他们的是各不相同、又各不相同的水流。”**（potamoisi toisin autoisin embainousin hetera kai hetera hydata epirrei）。相比之下，柏拉图《克拉底鲁篇》（402a）与普鲁塔克所引 **B91**（“不能两次踏入同一条河流”）已偏向强调无物常驻；至于 **B49a**（“我们踏入又不踏入同一条河流，我们存在又不存在”），则更可能是后世修辞家把河流隐喻进一步悖论化的改写。细读 B12 便会发现惊人反转：它并非否认“同一条河流”的存在，而是指明**河流恰恰依赖水流持续更新才得以保持为同一条河**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/heraclitus/",
+          "readingNote": {
+            "title": "精读要点：从赫拉克利特到克拉底鲁——为何“大麦饮料（kykeōn）不搅动就会分离”是河流残篇的最佳注脚？",
+            "summary": "辨析 B12、B91 与 B49a 的文本层级，能够彻底扭转将赫拉克利特等同于虚无流变论的千年误读：对他而言，持续流变正是动态结构的存续前提。",
+            "location": "DK 22 B12、B49a、B91；对照 B125（大麦调酒）与亚里士多德《形而上学》Γ.5 1010a10–15（克拉底鲁）",
+            "closeReading": "精读河流残篇需对照三处关键证据：1）**B12 与 B125 的结构同构**：在 B125 中赫拉克利特说“连大麦饮料（kykeōn，由酒、大麦粉与奶酪混制）如果不加搅动就会分离瓦解”，与 B12 相互印证——正如河流不流便成死潭、饮品不搅便会沉淀解体，动态过程并非同一性的破坏者，而是**更高层级秩序得以持存的必要条件**；2）**柏拉图与克拉底鲁的激进化改写**：亚里士多德在《形而上学》Γ.5（1010a10–15）记载，赫拉克利特的激进信徒**克拉底鲁**甚至批评老师说“人连一次也无法踏入同一条河流”，最终认为一切言语皆失实而只肯动动手指头；柏拉图在《泰阿泰德篇》（152d–183c）批判的正是这种摧毁一切谓词稳定性的极端流变论；3）**哲学史回响**：把“变化本身即实在的深层结构”发扬光大的思路，在现代过程哲学（怀特海）与德勒兹差异哲学中激起了强烈共鸣。",
+            "sources": [
+              {
+                "label": "SEP · Heraclitus §3.1（The Flux Doctrine）",
+                "url": "https://plato.stanford.edu/entries/heraclitus/"
+              },
+              {
+                "label": "SEP · Plato's Theaetetus",
+                "url": "https://plato.stanford.edu/entries/plato-theaetetus/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "heraclitus:work:fragments:sec:unity-of-opposites",
+          "kind": "chapter",
+          "name": "B8、B51、B53 与 B60·对立统一、战争为父与弓弦逆向和谐",
+          "title": "《赫拉克利特残篇》B8、B51、B53 与 B60·对立统一、战争为父与弓弦逆向和谐",
+          "location": "DK 22 B8（亚里士多德《尼各马可伦理学》1155b4）、B51（希波吕托斯）、B53（希波吕托斯）、B60（希波吕托斯）",
+          "text": "赫拉克利特反复以精辟例证打破人们把对立面视为孤立死敌的呆板二分。在 **B60** 中，他指出**“上行之路与下行之路是同一条路”**；在 **B8**（亚里士多德转述）与 **B51** 中，他揭示**“人们不理解，相互分歧者如何与自身相协：这是一种逆向拉扯的和谐（palintropos/palintonos harmoniē），恰似弓与竖琴”**——若没有木臂与弓弦朝相反方向的持续对抗，既射不出箭，也拨不出乐音（B54 更直言“隐微的和谐胜过显见的和谐”）。在 **B53** 与 **B80** 中，他把这种张力推向宇宙与社会法则的高度：**“战争（Polemos）是万物之父，亦是万物之王，它使一些人显为神明、一些人显为凡人，使一些人成为奴隶、一些人成为自由人”**，并断言“争斗即正义（dikē），万物皆依争斗与必然性而生”。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/heraclitus/",
+          "readingNote": {
+            "title": "精读要点：赫拉克利特真的违背了亚里士多德的“非矛盾律”吗？",
+            "summary": "亚里士多德在《形而上学》Γ.3 指责赫拉克利特把善恶、生死混为一谈而违背非矛盾律，但细查 B60、B61 与 B51 可见，他阐明的是关系视角相对性、动态依存与交替转化，而非逻辑胡言。",
+            "location": "DK 22 B8、B51、B53、B54、B60、B61、B80（对照亚里士多德《形而上学》Γ.3 1005b23–25）",
+            "closeReading": "分析赫拉克利特“对立统一”须避免笼统套用后世术语，至少可区分出四种具体类型：1）**同一载体在不同视角下的相对对立**：如 B60 上坡路与下坡路、B61 海水“最纯净也最污浊——于鱼可饮且保命，于人不可饮且致命”；2）**对立双方互为存在条件的相互依存**：如 B111“疾病使健康变得甘甜美好，饥饿衬出饱足，劳顿衬出安息”；3）**时间中的循环交替**：如 B88“生与死、醒与睡、少与老在同一事物中，前者转变为后者，后者复转变为前者”；4）**结构张力的共同支撑**：如 B51 弓与竖琴的拉弦张力，且“弓”在希腊语中为 `biós`，与“生命”（`bíos`）拼写相同仅重音有别（B48：“弓的名字是生命，它的功用却是死亡”）。可见他并非宣称“同一时间同一方面 A 是非 A”，而是揭示动态整体依赖张力维系；黑格尔后来盛赞《逻辑学》里无一条赫拉克利特命题未被纳入，正是看中了这种内在否定的动力视角。",
+            "sources": [
+              {
+                "label": "SEP · Heraclitus §4（Unity of Opposites）",
+                "url": "https://plato.stanford.edu/entries/heraclitus/"
+              },
+              {
+                "label": "SEP · Hegel's Dialectics",
+                "url": "https://plato.stanford.edu/entries/hegel-dialectics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "heraclitus:work:fragments:sec:fire-cosmos-soul",
+          "kind": "chapter",
+          "name": "B30、B90 与 B45、B115·永恒活火的宇宙周期与深邃灵魂",
+          "title": "《赫拉克利特残篇》B30、B90 与 B45、B115·永恒活火的宇宙周期与深邃灵魂",
+          "location": "DK 22 B30（克莱门特《杂记》V.104）、B90（普鲁塔克）、B45（第欧根尼 IX.7）、B115（斯托拜乌斯）",
+          "text": "在宇宙论核心残篇 **DK 22 B30** 中，赫拉克利特写下希腊哲学史上首个明确以 `kosmos` 指称宇宙秩序的宣言：**“这同一而共通于万物的世界秩序，非任何神明亦非任何凡人所造，它过去、现在、将来永远是一团永恒的活火（pyr aeizōon），按度量燃起，按度量熄灭。”**在 **B90** 中，他以经济交换阐明元素循环的等价守恒：**“万物与火相交换，火亦与万物相交换，犹如货物换取黄金、黄金换取货物。”**（B31 细述火→海→土与水蒸气的双向转化）。这一宇宙火性直接贯通他的灵魂观：**B45** 惊叹**“即使走遍每一条道路，你也找不到灵魂的边界，因为它的逻各斯如此深邃”**；**B115** 补充**“属于灵魂的，是一个能够自我增长的逻各斯”**。灵魂越干燥明澈便越接近活火与智慧（B118），溺于湿浊享乐则是灵魂之死（B36、B117）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/heraclitus/",
+          "readingNote": {
+            "title": "精读要点：“火”是泰勒斯式质料本原，还是象征恒常交换度量的“黄金标准”？",
+            "summary": "B30 与 B90 把火从单一物质元素提升为动态守恒法则的象征，而 B45 与 B115 则破天荒开启了西方将灵魂理解为“具有深邃内在理智空间”的心理哲学传统。",
+            "location": "DK 22 B30、B31、B36、B45、B90、B115、B117–B118",
+            "closeReading": "精读宇宙活火与灵魂残篇需辨析两处重要转折：1）**亚里士多德归类的局限与 B90 黄金比喻的真意**：亚里士多德《形而上学》A.3 将赫拉克利特简单归入“以火为质料本原”的伊奥尼亚自然派，但 B90 的“黄金—货物”隐喻表明，火并不同于黄金作为原料铸成万物，而是充当一切自然转换的**等价交换尺度与价值枢纽**；火本身必须不断消耗与转化才成其为“活火”，正因为始终处于严格计量（metra）的动态交换之中，太阳“不会逾越它的尺度，否则正义的侍女复仇女神必将缉拿它”（B94）；2）**灵魂观的历史跃升**：荷马史诗中的 `psychē` 只是死后离体的苍白游魂，赫拉克利特在 B45 与 B115 中首次将 `psychē` 确立为活生生的认知、道德与自我反思中心，且兼具物理热气属性与深不可测的逻各斯潜能；这一宇宙活火—理性灵魂的同构观，两百年后被基提翁的芝诺直接吸收，化为斯多亚学派“工匠之火（pyr technikon）”与宇宙“气（pneuma）”的基石。",
+            "sources": [
+              {
+                "label": "SEP · Heraclitus §5–§6（Cosmology & Psychology）",
+                "url": "https://plato.stanford.edu/entries/heraclitus/"
+              },
+              {
+                "label": "SEP · Stoicism",
+                "url": "https://plato.stanford.edu/entries/stoicism/"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

@@ -4,51 +4,266 @@
   "shortName": "基提翁的芝诺",
   "latin": "Zeno of Citium",
   "aliases": [
-    "斯多葛学派创立者"
+    "斯多葛学派创立者",
+    "斯多亚学派创始人"
   ],
   "born": -334,
   "died": -262,
   "dates": "约前334–约前262",
   "era": "ancient",
   "domain": "ethics",
-  "maturity": "catalog",
-  "summary": "斯多葛学派的创立者。他在雅典彩绘柱廊讲学，将逻辑、自然学与伦理学整合为有机整体，提出“顺应自然（即理性）生活”，确立唯有德性本身是善、其余外物皆属无所谓（indifferents）的刚毅伦理。",
+  "maturity": "deep",
+  "summary": "斯多葛学派的创立者与希腊化体系哲学的奠基人。他生于塞浦路斯基提翁的腓尼基商贾之家，遇海难流落雅典后受色诺芬《回忆苏格拉底》感召，先后师从犬儒派克拉特斯、麦加拉派斯底尔波与学园派波勒蒙，约前 300 年在雅典彩绘柱廊（Stoa Poikile）独立开坛讲学。他首次将逻辑学、物理学与伦理学锻造成有机整体，以“把握性表象”锚定确定知识、以贯穿万物的“主动逻各斯与匠作之火”解释宇宙，并确立“顺应自然生活、唯有德性是善”的刚毅伦理与超越城邦壁垒的世界公民理想。",
+  "scopeNote": "基提翁的芝诺生前著述颇丰（第欧根尼·拉尔修卷七第 4 节列有《理想国》《论顺应自然的生活》《论冲动》《论激情》《论合宜行为》等近二十种书目），然而其全部原著均已散佚，无一完整传世。现代学术重建严格依托汉斯·冯·阿尼姆（Hans von Arnim）编纂的《早期斯多葛残篇集》第一卷（SVF I）以及朗与塞德利（Long & Sedley）《希腊化哲学家》所收二手见证与引文，主要见于第欧根尼·拉尔修《名哲言行录》卷七、西塞罗《学园派论争录》《论善恶之极》、斯托拜乌斯《选集》、普鲁塔克与塞克斯都·恩披里柯。研读时须谨慎区分芝诺本人的早期构想（如受犬儒派启发甚深的《理想国》与较简朴的“一致生活”定义）与后继学派领袖克莱安忒斯、克律西波的系统化扩展。",
   "source": "https://plato.stanford.edu/entries/stoicism/",
+  "additionalSources": [
+    {
+      "label": "IEP · Stoicism",
+      "url": "https://iep.utm.edu/stoicism/"
+    },
+    {
+      "label": "IEP · Stoic Philosophy of Mind",
+      "url": "https://iep.utm.edu/stoicmind/"
+    },
+    {
+      "label": "IEP · Stoic Ethics",
+      "url": "https://iep.utm.edu/stoiceth/"
+    },
+    {
+      "label": "SEP · Cosmopolitanism",
+      "url": "https://plato.stanford.edu/entries/cosmopolitanism/"
+    }
+  ],
+  "corpus": {
+    "note": "基提翁的芝诺无完整原著存世，标准残篇与见证汇编为 Hans von Arnim 编 Stoicorum Veterum Fragmenta（简称 SVF）第一卷（Zeno et Zenonis discipuli，Teubner 1905）；当代哲学研究通行 A. A. Long & D. N. Sedley 编注《希腊化哲学家》（The Hellenistic Philosophers，Cambridge UP 1987，简称 LS）与 Brad Inwood & L. P. Gerson 编译《希腊化哲学导读读本》（Hackett）；主要传记与学说综述来源为第欧根尼·拉尔修《名哲言行录》卷七（DL 7.1–160，T. Dorandi 剑桥校本 / R. D. Hicks 洛布双语本）。中文可参看马永翔等译《名哲言行录》、包利民与石敏敏相关希腊化哲学研究。",
+    "references": [
+      {
+        "label": "SEP · Stoicism 主条目",
+        "url": "https://plato.stanford.edu/entries/stoicism/"
+      },
+      {
+        "label": "LacusCurtius · 第欧根尼·拉尔修卷七《芝诺传》（Hicks 洛布英译全文）",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/7/Zeno*.html"
+      },
+      {
+        "label": "IEP · Stoicism",
+        "url": "https://iep.utm.edu/stoicism/"
+      },
+      {
+        "label": "IEP · Stoic Ethics",
+        "url": "https://iep.utm.edu/stoiceth/"
+      }
+    ]
+  },
   "keywords": [
+    "把握性表象",
+    "主动逻各斯",
+    "匠作之火",
     "顺应自然",
     "德性唯一善",
-    "世界公民"
+    "世界公民理想国"
+  ],
+  "featuredWorkTitles": [
+    "理想国与早期斯多葛残篇"
   ],
   "themes": [
     {
-      "id": "zeno-citium:theme:nature-virtue",
-      "title": "顺应自然与德性自足",
-      "guide": "宇宙由普遍理性（逻各斯）贯通，人的幸福不依赖财富、名声或际遇，而完全在于使自身理性与宇宙自然秩序相一致。",
+      "id": "zeno-citium:theme:impressions-passions",
+      "title": "把握性表象与情感克制",
+      "guide": "针对怀疑论对感官可靠性的挑战，芝诺以“把握性表象（phantasia katalēptikē）”作为真理标准，并用张开手掌到双手紧握拳头的著名譬喻阐明从印象、同意、把握到绝对稳固之知识（epistēmē）的四级阶梯；同时把一切失控激情诊断为理智的过度冲动与错误同意，从而奠定了斯多葛认识论与情感治理的统一根基。",
       "workIds": [
         "zeno-citium:work:stoic-fragments"
       ]
     },
     {
-      "id": "zeno-citium:theme:impressions-passions",
-      "title": "把握性表象与情感克制",
-      "guide": "将非理性激情诊断为对表象的错误理性同意，主张借明晰认识与审慎同意培育不动心与内在自由。",
+      "id": "zeno-citium:theme:logos-cosmic-fire",
+      "title": "主动逻各斯、匠作之火与决定论宇宙",
+      "guide": "吸收赫拉克利特的宇宙之火并改铸为严密的一元物质论，芝诺断言唯有物体能作用于他物或承受作用，将宇宙分解为无质的被动质料与贯穿一切的“主动原则”——即神圣理性（逻各斯）和充满生机的“匠作之火（pyr technikon）”。万物依严格因果命运链条生生不息，并在周期性宇宙大火（ekpyrōsis）后复归原初神火、重演新生。",
+      "workIds": [
+        "zeno-citium:work:stoic-fragments"
+      ]
+    },
+    {
+      "id": "zeno-citium:theme:nature-virtue",
+      "title": "顺应自然与德性唯一善",
+      "guide": "继承苏格拉底“德性即幸福之唯一充分条件”的刚毅立场，芝诺将人生终极目的（telos）界定为“和谐一致地生活”即“顺应自然（宇宙与人类理性）生活”。他严格划定三类价值：唯有德性本身是善、唯有恶行是恶，而健康、财富与生死等外物皆属“无所谓物（adiaphora）”，但又极富创造性地在其中区分“优先选择者”与“拒斥者”，从而调和犬儒派的激进苦行与现实伦理选择。",
+      "workIds": [
+        "zeno-citium:work:stoic-fragments"
+      ]
+    },
+    {
+      "id": "zeno-citium:theme:stoic-republic",
+      "title": "《理想国》与超越城邦的贤人共同体",
+      "guide": "青年时期深受犬儒师承影响，芝诺写下极具颠覆性的《理想国》（当时讥称其“写在狗尾巴上”），与柏拉图《理想国》的等级城邦针锋相对：他设想一个完全由贤人构成、不再受地域城邦割裂的理性共同体，废除神庙、法庭、体育馆、货币与血缘等级，唯有爱神（Eros）与共同理性维系公民间的平等友爱，为西方世界主义（Cosmopolitanism）点亮第一盏灯火。",
       "workIds": [
         "zeno-citium:work:stoic-fragments"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "zeno-citium:theme:impressions-passions",
+      "to": "zeno-citium:theme:nature-virtue",
+      "label": "理智护德",
+      "note": "只有在认识论上能清晰识别“把握性表象”、绝不向虚假价值表象轻率给出同意，人在伦理上才能根除失控激情，守住德性唯一善的内在不动心。"
+    },
+    {
+      "from": "zeno-citium:theme:logos-cosmic-fire",
+      "to": "zeno-citium:theme:nature-virtue",
+      "label": "宇宙奠基",
+      "note": "“顺应自然生活”之所以必然等同于合乎德性的理性生活，根源在于自然本身由神圣主动的“逻各斯”所贯通，人的理性正是宇宙逻各斯的分株。"
+    },
+    {
+      "from": "zeno-citium:theme:nature-virtue",
+      "to": "zeno-citium:theme:stoic-republic",
+      "label": "由德及邦",
+      "note": "当德性与普遍理性成为衡量人际归属的唯一尺度，传统城邦的血统、疆界、财富与强制司法便失去绝对权威，伦理自足自然推展出超越希腊与蛮族之分的贤人世界城邦。"
+    },
+    {
+      "from": "zeno-citium:theme:logos-cosmic-fire",
+      "to": "zeno-citium:theme:impressions-passions",
+      "label": "身心同质",
+      "note": "因为灵魂与外物同属物理实体，外界对象得以在灵魂的指导原则（hēgemonikon）上压印出真实的物理印痕（表象），使认识论与自然物理学严丝合缝。"
+    }
+  ],
   "works": [
     {
       "id": "zeno-citium:work:stoic-fragments",
       "title": "理想国与早期斯多葛残篇",
-      "aliases": [],
+      "aliases": [
+        "Zeno Fragments (SVF I)",
+        "早期斯多葛残篇（SVF I）",
+        "Politeia"
+      ],
       "year": "约前300",
-      "maturity": "guided",
-      "description": "勾勒超越城邦壁垒的世界公民理想、理性自然秩序与斯多葛伦理核心命题。",
-      "attribution": "原著散佚，主要经第欧根尼·拉尔修、普鲁塔克与西塞罗保存（SVF）",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "基提翁的芝诺现存全部思想见证与残篇的体系化精读入口，涵盖其逻辑认识论（把握性表象与手掌譬喻）、自然物理学（二原则与匠作之火）、伦理学（顺应自然与优先无所谓物）及极具激进色彩的政治残篇《理想国》。所有章节严格以 SVF I 与第欧根尼·拉尔修卷七、西塞罗、普鲁塔克、塞克斯都的二手传述为据，不伪造完整原著形态。",
+      "attribution": "芝诺全部原著已散佚，现存文本全系后世传述与残篇引文（SVF I，主要源自第欧根尼·拉尔修卷七、西塞罗、普鲁塔克、斯托拜乌斯与塞克斯都·恩披里柯）",
+      "edition": "标准残篇汇编：H. von Arnim, Stoicorum Veterum Fragmenta Vol. I (SVF I, 1905)；现代英译评注本：A. A. Long & D. N. Sedley, The Hellenistic Philosophers (1987)；传记主源：Diogenes Laertius Book VII",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/7/Zeno*.html",
+      "catalog": "https://plato.stanford.edu/entries/stoicism/",
+      "readingNote": {
+        "title": "全编导读：为何说芝诺把哲学塑造成“果园”或“活体”，且阅读残篇时绝不能混淆芝诺与后世斯多葛？",
+        "summary": "早期斯多葛将哲学比作围墙（逻辑）、土壤树木（自然学）与果实（伦理学）不可分割的果园，而辨读芝诺残篇的首要功课，是在二手转述中准确剥离出芝诺原初的开创性概念。",
+        "location": "SVF I 1–332；DL 7.1–160（哲学三分支譬喻见 DL 7.40）",
+        "closeReading": "进入基提翁的芝诺思想世界，必须先确立两项方法论自觉：1）**二手残篇的文献审慎**：与拥有大部头传世全集的塞涅卡或马可·奥勒留截然不同，我们今天看到的芝诺话语几乎全经由数百年后的敌友双边作者转引——包括友善的传记家第欧根尼·拉尔修、折衷的西塞罗，以及怀有论战敌意的怀疑论者塞克斯都与柏拉图派普鲁塔克；因此须结合 SVF I 编号与上下文辨别原意，不能把后世克律西波（SVF II–III）高度繁复的命题逻辑全盘倒推回芝诺；2）**三学科的有机整体性（DL 7.40）**：芝诺及其后继者常用“鸡蛋”（蛋壳=逻辑、蛋白=伦理、蛋黄=自然学，或互换）与“活体”（骨骼肌腱=逻辑、血肉=伦理、灵魂=自然学）来说明三部分彼此支撑——认识论确立不误的同意机制，物理学揭示宇宙即理性整体，伦理学与政治《理想国》则是这一理性的生命落脚点。",
+        "sources": [
+          {
+            "label": "SEP · Stoicism §1–2",
+            "url": "https://plato.stanford.edu/entries/stoicism/"
+          },
+          {
+            "label": "LacusCurtius · Diogenes Laertius VII (Zeno)",
+            "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/7/Zeno*.html"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "zeno-citium:work:stoic-fragments:sec:kataleptic-impression",
+          "kind": "chapter",
+          "name": "认识论残篇·“把握性表象”、同意机制与手掌—握拳譬喻",
+          "title": "《理想国与早期斯多葛残篇》认识论残篇·“把握性表象”、同意机制与手掌—握拳譬喻",
+          "location": "SVF I 58–66；西塞罗《学园派论争录》2.145（LS 41A）；塞克斯都《反学者》M VII 151–152, 248（LS 40E）；DL 7.46–54",
+          "text": "为确立无须依赖柏拉图超越理念即可获得的确定知识，芝诺在认识论上首创核心概念**“把握性表象（phantasia katalēptikē）”**（SVF I 59–61；Sextus M VII 248）：它是一种由真实存在之物生发、严格依照该物原貌压印在灵魂上、且**不可能由非存在之物产生**的明晰表象。据西塞罗《学园派论争录》2.145（SVF I 66）传述，芝诺曾当众以一套流传千古的**手掌譬喻**演示认知四级：首先伸展五指摊开手掌，说“这就是**表象（phantasia）**”；接着微曲手指，说“这就是**同意（synkatathesis）**”——它完全取决于心灵的理性自主；随后用力攥紧成拳，说“这就是**把握（katalēpsis）**”；最后用左手紧紧包覆握住右拳，宣告“这就是唯有贤人才能拥有的**知识（epistēmē）**”，坚不可摧，任何诡辩皆无法动摇。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/stoicism/",
+          "readingNote": {
+            "title": "精读要点：芝诺的“手掌譬喻”为何引爆了希腊化时代持续两百年的斯多葛—学园怀疑论大战？",
+            "summary": "芝诺既强调“同意”是心灵自主的把关动作，又声称某些表象自带无可伪造的清晰印记；这一雄心勃勃的“内在明证标准”立刻遭到新学园派阿凯西劳斯与卡涅阿德斯的精准狙击。",
+            "location": "SVF I 60–66；Cicero Acad. 2.77–78, 2.145；Sextus Empiricus M VII 151–157, 247–260",
+            "closeReading": "细读芝诺的认识论残篇可把握两重跨越两千年的思想枢轴：1）**同意（synkatathesis）的伦理潜能**：芝诺将表象的被动接收（摊掌）与心灵的主动确认（屈指）分开，这一区分后来直接成就了爱比克泰德的“控制二分法”与塞涅卡的“前激情”学说——我们无法阻止外界表象涌入视野，却牢牢握有“给或不给同意”的闸门，错误与激情皆源于向非把握性表象轻率点头；2）**学园怀疑论的致命追问**：阿凯西劳斯（约前 268 年执掌柏拉图学园）当即抓住“把握性表象”定义中的第三条——“绝不可能来自非存在之物”——反问芝诺：面对一对完全一模一样的双胞胎、两颗外观无异的鸡蛋，或逼真无比的梦境与疯狂幻觉，心灵凭什么能保证自己接到的不是与真表象毫无二致的假表象？（Cicero *Acad.* 2.77–78；Sextus M VII 154）。正是在这场围绕芝诺手掌的百年攻防中，古代怀疑论磨砺出了“悬搁判断（epochē）”的锋芒，也为近代笛卡尔第一沉思的梦境论证埋下伏笔。",
+            "sources": [
+              {
+                "label": "SEP · Stoicism §2.2",
+                "url": "https://plato.stanford.edu/entries/stoicism/"
+              },
+              {
+                "label": "SEP · Ancient Skepticism",
+                "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "zeno-citium:work:stoic-fragments:sec:logos-creative-fire",
+          "kind": "chapter",
+          "name": "物理学残篇·主动与被动二原则、匠作之火与宇宙周期大火",
+          "title": "《理想国与早期斯多葛残篇》物理学残篇·主动与被动二原则、匠作之火与宇宙周期大火",
+          "location": "SVF I 85, 87, 98, 102, 120, 171；DL 7.134–136, 156；西塞罗《论神性》2.57–58（LS 44B, 46A, 53U）",
+          "text": "与柏拉图的理念二元论和伊壁鸠鲁的原子虚空论针锋相对，芝诺以彻底的**物体一元论**奠定斯多葛自然学：唯有具备广延的物体才能施加作用或承受作用（SVF I 90），故灵魂、德性与神本身皆为极其精微的物体。据第欧根尼·拉尔修 7.134（SVF I 85）记载，芝诺提出宇宙万物由两个不可分离的永恒原则构成：其一是无形无质的**被动原则（质料）**，其二是内在于质料、塑造万物的**主动原则——即神圣的逻各斯（Logos）**。深受赫拉克利特启发，芝诺将这一主动理性界定为富有生命与目的的**“匠作之火（pyr technikon）”**（SVF I 120, 171；DL 7.156），它不同于吞噬破坏的日常炉火，而是如种子般孕育滋长万物之生机热息。宇宙由此成为一个理性贯通、严密相连的活体有机秩序，按必然命运周期性地回归纯火——即**宇宙大火（ekpyrōsis）**（SVF I 98, 107）——随即依同一神圣逻各斯再度创生。",
+          "editorialPassage": true,
+          "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/7/Zeno*.html",
+          "readingNote": {
+            "title": "精读要点：为什么芝诺坚持“神与灵魂也是物体”，却绝不是伊壁鸠鲁式的机械唯物论？",
+            "summary": "芝诺的“物质论”是彻底有机论、目的论与泛神论的：他不把理性放逐到宇宙之外的抽象天界，而是让活生生的神圣逻各斯彻底渗透进每一寸质料内部。",
+            "location": "SVF I 85, 98, 102, 120, 171；DL 7.134–136, 142, 156；Cicero De natura deorum 2.57–58",
+            "closeReading": "细读芝诺的自然学残篇，可厘清三项深刻影响后世西方哲学的洞见：1）**对赫拉克利特的体系化改造**：赫拉克利特以“永恒活火”和“逻各斯”抒发宇宙对立统一，芝诺则将其改造成有严密因果结构、神圣天意（pronoia）与种子理性（spermatikoi logoi）的精密体系（后经克律西波进一步用火气交融的“普纽玛 pneuma”张力论完善）；2）**为何拒绝非物质实体**：承接柏拉图《智者篇》247e“凡存在者皆具作用或受作用之力”的测试，芝诺反过来推论，若灵魂或神是非物质的，便无法接触并推动肉体（这一论点竟在两千年后以惊人相似的逻辑重现于伊丽莎白公主对笛卡尔的质询中！）；3）**宇宙整体论与决定论的伦理归宿**：既然宇宙中没有偶然逃逸的“原子偏斜”，一切事件都编织在最善的理性命运之网中，顺从宇宙自然便成了理性存在者唯一合宜、也是唯一自由的归宿——这一思想在近代斯宾诺莎《伦理学》的“神即自然”中激起了遥远而深沉的回响。",
+            "sources": [
+              {
+                "label": "SEP · Stoicism §3",
+                "url": "https://plato.stanford.edu/entries/stoicism/"
+              },
+              {
+                "label": "LacusCurtius · Diogenes Laertius VII (Zeno)",
+                "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/7/Zeno*.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "zeno-citium:work:stoic-fragments:sec:virtue-indifferents",
+          "kind": "chapter",
+          "name": "伦理学残篇·“顺应自然生活”、德性唯一善与优先无所谓物",
+          "title": "《理想国与早期斯多葛残篇》伦理学残篇·“顺应自然生活”、德性唯一善与优先无所谓物",
+          "location": "SVF I 179–195, 205–212；DL 7.87, 101–107；斯托拜乌斯 2.75.11–76.8（LS 58A–B, 63B）；西塞罗《论善恶之极》3.16–68",
+          "text": "第欧根尼·拉尔修 7.2–3 记述了一段著名佳话：遇难登岸的芝诺在雅典书肆偶然听读色诺芬《回忆苏格拉底》卷二，深受震撼而寻师入道。受苏格拉底与犬儒派陶冶，芝诺在《论人的本性》中首次提出人生终极目的（telos）是**“和谐一致地生活（homologoumenōs zēn）”**，即**“顺应自然生活”**（SVF I 179；DL 7.87；Stobaeus 2.75.11）。他随之铸就斯多葛伦理学的铁律：**唯有德性（智慧、勇敢、节制、正义）本身是善，唯有恶行是恶**；至于生命、健康、财富、声誉及与之相对的疾病、贫穷、卑微，概属无法独自增减幸福的**“无所谓物（adiaphora）”**（SVF I 190；DL 7.101–104）。但芝诺并未停留在犬儒派彻底蔑视日常外物的极端立场，而是极具创见地在无所谓物中划出**“优先者（proēgmena，如健康与温饱）”**与**“拒斥者（apoproēgmena，如疾病与赤贫）”**（SVF I 191–195），确立了理性选择合宜行为（*kathēkon*）的现实准则。",
+          "editorialPassage": true,
+          "reference": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/7/Zeno*.html",
+          "readingNote": {
+            "title": "精读要点：芝诺发明“优先无所谓物（proēgmena）”到底高明在哪里？为何遭到西塞罗和亚里士多德派嘲讽？",
+            "summary": "如果不区分“善”与“合乎自然的优先价值”，伦理人要么像犬儒派一样无视一切日常选择，要么像亚里士多德一样承认厄运足以毁掉幸福；芝诺的精妙二分正是为了守住双边阵地。",
+            "location": "SVF I 179, 190–195, 205–206；DL 7.87, 104–107；Cicero De finibus 3.50–54, 4.20–23",
+            "closeReading": "精读芝诺的伦理残篇需重点辨明两项极易引起误解的理论创举：1）**“优先无所谓物”如何破解行动瘫痪（SVF I 192–195）**：对手（如激进弟子希俄斯的阿里斯托）曾嘲讽“若健康和生病都无所谓，为何还要看病吃药？”芝诺解释道，健康虽不构成终极幸福的“善（agathon）”，却具有合乎自然本能的**“价值（axia）”**；因此理性行动者通常应优先选择健康、财富与履行家庭公民的**合宜行为（kathēkon）**，但只要德性（如正义与诚实）要求牺牲健康乃至生命时，一切优先物便须毫不犹豫地让位——犹如宫廷大臣虽位高于平民，在国王（德性）面前却同为臣属（Stobaeus 2.84.21）；2）**激情作为“违背自然、过度膨胀的冲动”（SVF I 205–206）**：芝诺把激情（悲伤、恐惧、贪欲、狂喜）界定为灵魂理智的失控震颤与过度冲动（如奔跑过快刹不住步），由此既为后来克律西波与塞涅卡的认知情感治疗铺平道路，也让西塞罗在《论善恶之极》卷四感慨斯多葛的精微术语既刚毅动人又常显苛刻。",
+            "sources": [
+              {
+                "label": "SEP · Stoicism §4",
+                "url": "https://plato.stanford.edu/entries/stoicism/"
+              },
+              {
+                "label": "IEP · Stoic Ethics",
+                "url": "https://iep.utm.edu/stoiceth/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "zeno-citium:work:stoic-fragments:sec:republic-cosmopolis",
+          "kind": "chapter",
+          "name": "《理想国》残篇·废除圣殿、法庭与货币的贤人共同体",
+          "title": "《理想国与早期斯多葛残篇》·《理想国》残篇·废除圣殿、法庭与货币的贤人共同体",
+          "location": "SVF I 222, 262–268；DL 7.32–34；普鲁塔克《论亚历山大的命运与德性》329A–B（LS 67A）",
+          "text": "约前 300 年前后，芝诺写就早年最具争议的名篇**《理想国》（Politeia）**，直接向柏拉图《理想国》发起挑衅。据第欧根尼·拉尔修 7.32–34 与普鲁塔克转述（SVF I 262–268），芝诺在书中彻底拆除了传统希腊城邦的制度围墙：在他构想的理想共同体中，**唯独德性完满的贤人方称得上真正的公民、朋友与自由人**，一切愚人即便身居王位亦互为仇敌与奴隶；正因贤人皆以共同理性自律，城邦根本无需兴建神庙（工匠造物岂配称为神圣）、无需法庭与体育馆、无需用于交易和出国旅行的货币（DL 7.33），男女衣着不分、打破狭隘家族私有，并尊奉带来和谐与自由的**爱神（Eros）**为城邦守护神（SVF I 263）。普鲁塔克（329A–B）用一段传世名言概括其核心精神：人类不应再按城邦与部落各自划界、各守狭隘法度，而应当视所有人为同胞与邻人，如同在同一普遍法度牧养下共同栖息的群羊。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/cosmopolitanism/",
+          "readingNote": {
+            "title": "精读要点：芝诺的《理想国》是“全人类世界大同”，还是只限少数贤人的激进反制度乌托邦？",
+            "summary": "当代学者（如 Malcolm Schofield）通过细核残篇指出，必须审慎区分芝诺早期带犬儒色彩的“贤人共同体”与后期罗马斯多葛普及化的“全人类世界城邦”。",
+            "location": "SVF I 222, 262–268；DL 7.32–34, 7.121–131；Plutarch De Alexandri fort. 329A–B（LS 67A）",
+            "closeReading": "精读《理想国》残篇时须避开过度浪漫化，认清其中耐人寻味的思想演变：1）**针对柏拉图《理想国》的正面反转**：柏拉图用“哲学王—护卫者—生产者”三阶层分工和严格审查维系城邦正义；年轻的芝诺在犬儒师父克拉特斯影响下，干脆抽掉了强制国家机器本身——若居民全凭内在逻各斯行事，神庙、货币、监狱与城邦疆界便全成多余累赘，后世许多较温和的罗马斯多葛派学者甚至对这些过于激进的犬儒遗风（如共妻、废币与容许乱伦的辩论，DL 7.34）深感尴尬而刻意淡化；2）**普鲁塔克转述的历史折射（LS 67A）**：普鲁塔克那段著名的“同一群羊、同一普遍法”究竟是芝诺原话还是后世结合亚历山大帝国视野的概括，学界仍有争论；但毫无疑问，芝诺以“普遍理性与德性”取代“血统、城邦户籍与希腊/蛮族二分”的决定性突破，经由克律西波、西塞罗《论法律》与马可·奥勒留《沉思录》一路发扬，最终孕育出了西方自然法与世界公民（Cosmopolitanism）的宏阔传统。",
+            "sources": [
+              {
+                "label": "SEP · Cosmopolitanism §1",
+                "url": "https://plato.stanford.edu/entries/cosmopolitanism/"
+              },
+              {
+                "label": "LacusCurtius · Diogenes Laertius VII (Zeno 32–34)",
+                "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diogenes_Laertius/Lives_of_the_Eminent_Philosophers/7/Zeno*.html"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

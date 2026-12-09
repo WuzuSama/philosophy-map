@@ -4,26 +4,81 @@
   "shortName": "阿那克西曼德",
   "latin": "Anaximander",
   "aliases": [
-    "阿纳克西曼德"
+    "阿纳克西曼德",
+    "米利都的阿那克西曼德"
   ],
   "born": -610,
   "died": -546,
   "dates": "约前610–约前546",
   "era": "ancient",
   "domain": "metaphysics",
-  "maturity": "catalog",
-  "summary": "米利都学派最具抽象魄力的思想家。他指出具体元素相互克制，不能充当终极本原，转而提出不具特定性质的“无定者”（apeiron），并首次以几何对称性解释大地悬空不坠。",
+  "maturity": "deep",
+  "summary": "米利都学派最具理论魄力的思想家，亦是希腊第一位撰写散文自然论著、绘制世界地图并留下西方哲学最早原话残篇（DK 12 B1）的先驱。他直击泰勒斯“水说”的内在困境：任何特定元素若具有无限性都会吞噬其余对立物，故终极本原必须是不具限定性质的“无定者（apeiron）”。他更以“按时间秩序偿付不义”阐释宇宙均衡法则，以纯粹空间对称性破除大地需物理支撑的直觉，并提出生物自湿润环境演化而来的早期自然史猜想。",
+  "scopeNote": "阿那克西曼德所著散文论著（后世题为《论自然》）已散佚，现存唯一获学界普遍确认的逐字原话残篇为辛普利丘《物理学注》24,17–21（转引泰奥弗拉斯托《自然哲学家意见》）所保留的 DK 12 B1，其余思想皆经由亚里士多德（《物理学》III.4、《论天》II.13）、希波吕托斯（《驳异端》1.6）、伪普鲁塔克（《杂记》2）、埃提乌斯与肯索里努斯等 DK 12 A 见证传世。本条目严格区分唯一 B1 原话残篇与 A 类二手见证，绝不扩编伪造不存之分卷。",
   "source": "https://plato.stanford.edu/entries/presocratics/",
+  "additionalSources": [
+    {
+      "label": "IEP · Anaximander",
+      "url": "https://iep.utm.edu/anaximander/"
+    },
+    {
+      "label": "SEP · Principle of Sufficient Reason",
+      "url": "https://plato.stanford.edu/entries/sufficient-reason/"
+    },
+    {
+      "label": "SEP · Simplicius",
+      "url": "https://plato.stanford.edu/entries/simplicius/"
+    },
+    {
+      "label": "SEP · Doxography of Ancient Philosophy",
+      "url": "https://plato.stanford.edu/entries/doxography-ancient/"
+    }
+  ],
+  "corpus": {
+    "note": "阿那克西曼德是希腊最早以散文撰写宇宙论著作的哲学家（后世常称《论自然》Peri physeōs），也是古代最早绘制已知世界地图与立日晷测二至二分者之一。标准引证依据 H. Diels & W. Kranz《前苏格拉底残篇》（DK 12 A1–A30, B1–B5，其中仅 B1 为公认逐字核心残篇）及 André Laks & Glenn W. Most《早期希腊哲学》（Loeb Classical Library Vol. II / LCL 525, ANAXIM.）；经典专题研究见 Charles H. Kahn《阿那克西曼德与希腊宇宙论的起源》（Anaximander and the Origins of Greek Cosmology, 1960）。",
+    "references": [
+      {
+        "label": "SEP · Presocratic Philosophy",
+        "url": "https://plato.stanford.edu/entries/presocratics/"
+      },
+      {
+        "label": "IEP · Anaximander",
+        "url": "https://iep.utm.edu/anaximander/"
+      },
+      {
+        "label": "MIT Classics · Aristotle, Physics Book III (203b)",
+        "url": "https://classics.mit.edu/Aristotle/physics.3.iii.html"
+      },
+      {
+        "label": "MIT Classics · Aristotle, On the Heavens Book II (295b)",
+        "url": "https://classics.mit.edu/Aristotle/heavens.2.ii.html"
+      }
+    ]
+  },
   "keywords": [
-    "无定者",
-    "对称平衡",
-    "宇宙秩序"
+    "无定者（apeiron）",
+    "时间秩序与偿付不义",
+    "悬空大地",
+    "对称充足理由",
+    "对立分离",
+    "生物湿润演化"
+  ],
+  "featuredWorkTitles": [
+    "论自然（残篇与见证）"
   ],
   "themes": [
     {
       "id": "anaximander:theme:apeiron",
       "title": "无定者与对立生成",
-      "guide": "若本原是水或火等有限元素，其无限性将吞噬其余元素；万物必须生自无定形的“无定者”，并按时间秩序彼此偿还僭越。",
+      "guide": "针对泰勒斯以具体元素“水”作本原的缺陷，阿那克西曼德指出冷热、干湿等具体对立物彼此克制，若某一方无限则必将毁灭他者；因此万物唯有生自既无空间边界又无定性限定的“无定者（apeiron）”，经永恒运动分离出对立物而生成有序宇宙。",
+      "workIds": [
+        "anaximander:work:on-nature"
+      ]
+    },
+    {
+      "id": "anaximander:theme:cosmic-justice",
+      "title": "时间秩序与宇宙正义（DK 12 B1）",
+      "guide": "在西方哲学留存最早的散文原话（DK 12 B1）中，阿那克西曼德借城邦司法隐喻刻画自然规律：万物从何生成亦必复归于彼，诸对立物（如夏之炽热与冬之严寒）按“时间的裁定”彼此偿付过度僭越的不义罚款，将宇宙转化为受非人格正义法则支配的动态平衡体系。",
       "workIds": [
         "anaximander:work:on-nature"
       ]
@@ -31,24 +86,205 @@
     {
       "id": "anaximander:theme:cosmos-symmetry",
       "title": "宇宙对称与大地悬空",
-      "guide": "摒弃“大地浮于水上”的支撑预设，主张大地居于宇宙正中、与各方等距，因无任何理由偏向一侧而自然保持静止。",
+      "guide": "彻底抛弃“大地浮于水上”或“倚靠支柱”的朴素支撑预设，提出圆柱形大地居于宇宙几何正中、与周边天体火轮四面等距，因无任何理由偏向某一侧而自然悬空静止——这一推理被誉为思想史上最早的“对称性充足理由”论证。",
+      "workIds": [
+        "anaximander:work:on-nature"
+      ]
+    },
+    {
+      "id": "anaximander:theme:zoogony-nature",
+      "title": "自然气象与生物起源猜想",
+      "guide": "将去神话的自然解释贯彻至气象与生命史：雷电源自云层破裂与风气冲撞，而非宙斯霹雳；最早的生物在太阳蒸发湿润泥沼时裹于棘皮外壳中诞生，人类因婴儿期漫长无法独立存活，必曾寄生于鱼形水生生物体内发育成熟后才登陆繁衍。",
       "workIds": [
         "anaximander:work:on-nature"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "anaximander:theme:apeiron",
+      "to": "anaximander:theme:cosmic-justice",
+      "label": "法则化",
+      "note": "从无定者中分离出的冷热干湿诸对立物之所以不会永久吞并彼此，正是因为它们服从 DK 12 B1 所宣告的“按时间秩序相互偿付不义”的动态正义平衡。"
+    },
+    {
+      "from": "anaximander:theme:apeiron",
+      "to": "anaximander:theme:cosmos-symmetry",
+      "label": "几何展开",
+      "note": "无定者包围一切、不偏不倚的均匀背景，使宇宙不再需要一个“下方”的物理托底，从而在概念上解放出以几何等距维系悬空大地的革命性空间观。"
+    },
+    {
+      "from": "anaximander:theme:cosmic-justice",
+      "to": "anaximander:theme:cosmos-symmetry",
+      "label": "平衡同构",
+      "note": "时间维度上对立力量的交替偿付（季节与元素消长）与空间维度上大地居中的等距均势，共同体现阿那克西曼德以“理性均势（isonomia）”替代神明威权的宇宙观。"
+    },
+    {
+      "from": "anaximander:theme:apeiron",
+      "to": "anaximander:theme:zoogony-nature",
+      "label": "演化延伸",
+      "note": "既然天空星辰与气象风雷皆由冷热干湿的自然分离生成，生命与人类起源亦无需神明捏土造人，而是同一自然演化过程在湿润与日光作用下的延续。"
+    }
+  ],
   "works": [
     {
       "id": "anaximander:work:on-nature",
       "title": "论自然（残篇与见证）",
-      "aliases": [],
+      "aliases": [
+        "Peri Physeōs",
+        "阿那克西曼德残篇与见证（DK 12）"
+      ],
       "year": "约前550",
-      "maturity": "guided",
-      "description": "阐述“无定者”本原、冷热干湿对立分离的宇宙演化机制，以及生物自湿润环境演化而来的早期自然史假说。",
-      "attribution": "希腊最早散文哲学著作，现仅存辛普里丘斯引录的残篇及后世见证",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "西方最早的散文自然哲学论著遗存。现存唯一公认原话残篇（DK 12 B1）与亚里士多德、辛普利丘、希波吕托斯等古代见证，完整呈现出“无定者”本原论、时间正义法则、悬空圆柱大地与几何天轮模型，以及生物自湿润环境演化的自然史假说。",
+      "attribution": "希腊最早散文哲学著作；原书已佚，仅存辛普利丘转引的 DK 12 B1 原话残篇及 DK 12 A 古代见证",
+      "edition": "Diels-Kranz DK 12 A1–A30, B1；Laks-Most, Early Greek Philosophy Vol. II (LCL 525, ANAXIM.)；Kirk-Raven-Schofield 第 3 章",
+      "source": "https://classics.mit.edu/Aristotle/physics.3.iii.html",
+      "catalog": "https://iep.utm.edu/anaximander/",
+      "additionalSources": [
+        {
+          "label": "SEP · Presocratic Philosophy",
+          "url": "https://plato.stanford.edu/entries/presocratics/"
+        },
+        {
+          "label": "MIT Classics · Aristotle, On the Heavens Book II",
+          "url": "https://classics.mit.edu/Aristotle/heavens.2.ii.html"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：西方哲学第一句留存散文背后的“宇宙法治”革命",
+        "summary": "阿那克西曼德把米利都自然哲学推向第一次真正抽象化飞跃：他不仅以“无定者”超越可感单一元素，更首次用几何比例、司法正义与自然演化构建出一整套自洽的宇宙体系。",
+        "location": "DK 12 B1 & A9–A30；LM Vol. II (LCL 525) ANAXIM.",
+        "closeReading": "精读阿那克西曼德须把唯一原话残篇（DK 12 B1）与古代见证（DK 12 A9–A30）拼合成四重递进结构：1）**抽象本原的诞生（A9, A15）**：拒绝把水或火等具体物当作终极根基，创造出不可直感却为逻辑所必设的“无定者（apeiron）”；2）**自然规律的司法原型（B1）**：自然界不再受神明任意意志摆布，而由诸对立物“按时间秩序相互偿付不义”的平等法则统治；3）**空间革命（A11, A26）**：大地不再需要沉于海底或立于神肩，而是凭居中对称悬空于无边空间之内，开启了后世数理天文学的空间想象；4）**统一自然史（A10, A30）**：从宇宙火轮破裂到湿润泥沼孕育生命乃至人类祖先登陆，全盘采用一致的自然因果链条。这份思想格局使阿那克西曼德堪称古希腊第一位体系化的自然科学家。",
+        "sources": [
+          {
+            "label": "IEP · Anaximander",
+            "url": "https://iep.utm.edu/anaximander/"
+          },
+          {
+            "label": "SEP · Presocratic Philosophy §2.2",
+            "url": "https://plato.stanford.edu/entries/presocratics/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "anaximander:work:on-nature:sec:b1-cosmic-justice",
+          "kind": "chapter",
+          "name": "DK 12 B1 · “按时间秩序相互偿付不义的惩罚”——西方哲学最早原话",
+          "title": "《论自然（残篇与见证）》DK 12 B1 · “按时间秩序相互偿付不义的惩罚”——西方哲学最早原话",
+          "location": "DK 12 B1（辛普利丘《亚里士多德〈物理学〉注》24,13–21，转引泰奥弗拉斯托）",
+          "text": "公元 6 世纪新柏拉图主义注疏家辛普利丘转引泰奥弗拉斯托的记载，保存了西方哲学史上公认最早的散文原话（DK 12 B1）：“万物由之生成的东西，亦必按必然性复归毁灭于彼；因为**它们按时间的秩序（kata tēn tou chronou taxin），为各自的不义（adikia）相互偿付惩罚与赔偿**。”辛普利丘特意评注说阿那克西曼德此处“采用了颇具诗意的措辞”。这段惊人的句子并非表达宗教原罪论，而是以希腊城邦法庭的民事偿付比喻自然界冷与热、干与湿、昼与夜、夏与冬的交替消长：每当盛夏炽热过度扩张侵占寒冷领地，便构成对宇宙均势的“僭越（不义）”，随后必在时间法官的裁定下以冬寒退缩的方式予以偿还。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/simplicius/",
+          "readingNote": {
+            "title": "精读要点：B1 中的“不义”究竟指个体背离无定者的存在原罪，还是诸对立物彼此间的越界？",
+            "summary": "19 世纪尼采与海德格尔曾赋予 B1 浓厚的形而上学悲剧色彩，但现代语文学细读（尤其是“相互”allēlois 一词）表明它讲的是宇宙内部对立要素之间的动态正义平衡。",
+            "location": "Simplicius, In Phys. 24,13–21 (DK 12 A9 + B1)",
+            "closeReading": "精读 DK 12 B1 有三处决定性的文本细节：1）**引文起止界线**：现代学界（如 Kahn、KRS）普遍确认，至少“因为它们按时间的秩序为各自的不义相互偿付惩罚与赔偿”属于阿那克西曼德逐字原话，前半句“万物由之生成亦必复归于彼”则可能是泰奥弗拉斯托的转述与原话交织；2）**关键副词“相互（allēlois）”**：若“不义”是指个体从无定者中分化出来本身即罪孽（尼采在《希腊悲剧时代的哲学》与早期浪漫派常作此解），偿付对象理应是无定者，而不会是“相互（彼此之间）”。“相互”一词确凿证明：发生侵夺与赔偿的是**平等并立的诸对立物**（热与冷、干与湿），没有哪一方能永久独霸宇宙；3）**法律隐喻孕育自然律**：自然法则（nomos / dikē）最初正是从希腊城邦公共契约与司法正义的词汇中脱胎而出的。",
+            "sources": [
+              {
+                "label": "IEP · Anaximander §2",
+                "url": "https://iep.utm.edu/anaximander/"
+              },
+              {
+                "label": "SEP · Presocratic Philosophy §2.2",
+                "url": "https://plato.stanford.edu/entries/presocratics/"
+              },
+              {
+                "label": "SEP · Simplicius",
+                "url": "https://plato.stanford.edu/entries/simplicius/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "anaximander:work:on-nature:sec:apeiron-arche",
+          "kind": "chapter",
+          "name": "DK 12 A9、A11、A15 · “无定者（apeiron）”本原论与对立分离",
+          "title": "《论自然（残篇与见证）》DK 12 A9、A11、A15 · “无定者（apeiron）”本原论与对立分离",
+          "location": "DK 12 A9（辛普利丘《物理学注》24,13–25）；DK 12 A11（希波吕托斯《驳异端》1.6.1–2）；DK 12 A15（亚里士多德《物理学》III.4 203b3–15）",
+          "text": "泰奥弗拉斯托称阿那克西曼德是首位使用“本原（archē）”一词命名世界根基的人，但他断然否定了泰勒斯以具体元素“水”为本原的方案。据亚里士多德《物理学》III.4（203b3–15，DK 12 A15）与 III.5（204b22–29）转述，他的核心推理极为犀利：水、火、土、气等具体元素彼此对立克制（水湿灭火、火热干水），**如果其中某一种具体元素是无限的，它早已将其他元素彻底吞噬殆尽**；况且“为了使生成永不枯竭”，万物之源必须无穷无尽。因此，本原只能是超越一切特定性质的**“无定者（to apeiron）”**——它无始无终、不朽不灭（希波吕托斯 A11 称其“永恒且永不衰老”）、“包围一切并掌管一切”，在永恒运动中把冷与热、湿与干等对立物“分离出来（apokrinesthai）”，构成周而复始的有序世界。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/physics.3.iii.html",
+          "readingNote": {
+            "title": "精读要点：“apeiron”究竟是空间上的“无限”、性质上的“无定”，还是两者的合一？",
+            "summary": "阿那克西曼德首次以纯逻辑反证法推导出不可直接感知的理论实体——这一步标志着哲学从感性经验质料跃向抽象理性建构。",
+            "location": "Aristotle, Physics III.4 203b3–15 (DK 12 A15) & III.5 204b22–29; Simplicius In Phys. 24,13–25 (DK 12 A9)",
+            "closeReading": "精读无定者（apeiron）见证需辨清三层学术争论：1）**词义双重性**：希腊词 `apeiron`（a- 否定前缀 + peras 边界/界限）既指空间与时间上的“无边无际”，又指内部性质上的“无固定规定性（既非水亦非火）”，正是因为缺乏内部限定界线，它才能作为中立母体公平孕育一切对立物；2）**“分离（apokrisis）”而非质变**：与后来阿那克西美尼用“气之稀散与凝聚”解释元素转化不同，阿那克西曼德更强调对立物（冷热、干湿）从无定者中“分离析出”，这为后来阿那克萨戈拉的“万物分离”留下了早期思想伏笔；3）**“无定者即神圣”（A15）**：亚里士多德指出阿那克西曼德称无定者“不死不灭、包围并掌管一切，故此即为神圣（to theion）”，这标志希腊神学开始脱离荷马人格神而与宇宙终极自然原则合流。",
+            "sources": [
+              {
+                "label": "MIT Classics · Aristotle, Physics Book III",
+                "url": "https://classics.mit.edu/Aristotle/physics.3.iii.html"
+              },
+              {
+                "label": "IEP · Anaximander §2",
+                "url": "https://iep.utm.edu/anaximander/"
+              },
+              {
+                "label": "SEP · Presocratic Philosophy §2.2",
+                "url": "https://plato.stanford.edu/entries/presocratics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "anaximander:work:on-nature:sec:suspended-earth",
+          "kind": "chapter",
+          "name": "DK 12 A11、A26 · 悬空大地、天体火轮与对称充足理由雏形",
+          "title": "《论自然（残篇与见证）》DK 12 A11、A26 · 悬空大地、天体火轮与对称充足理由雏形",
+          "location": "DK 12 A26（亚里士多德《论天》II.13 295b10–16）；DK 12 A10–A11（伪普鲁塔克《杂记》2；希波吕托斯《驳异端》1.6.3–5）",
+          "text": "科学史家常将阿那克西曼德的大地模型誉为人类历史上最具颠覆性的空间概念革命之一。针对泰勒斯“大地浮于水上”所引发的“水又靠何物承托”之无穷追问，亚里士多德在《论天》II.13（295b10–16，DK 12 A26）记载阿那克西曼德给出了惊人的解答：**大地不受任何外物支撑，凭空悬于宇宙正中**；“因为处于中心并与周边各方保持等距（homoiotēs）的事物，绝无理由向上移动而非向下或向四周移动，又不可能同时朝相反方向运动，故必然保持静止。”希波吕托斯（A11）与伪普鲁塔克（A10）补充了他的几何宇宙图景：大地呈宽为高三倍的鼓状圆柱体，人类居于其顶面；外围环绕由浓雾包裹的巨大火轮（比例据称依次为地球直径的 9、18、27 倍），火轮上的透气孔即是人类所见的星辰、月亮与太阳，孔口开合则导致月相盈亏与日月食。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Aristotle/heavens.2.ii.html",
+          "readingNote": {
+            "title": "精读要点：从“向上/向下”绝对方向到几何等距——这为何是“充足理由律”的最早闪现？",
+            "summary": "阿那克西曼德不仅解放了大地的底部空间，使太阳得以在夜晚从大地“下方”绕行，更首次用纯粹的逻辑对称性（无偏向理由）取代了直观的物理支撑。",
+            "location": "Aristotle, De Caelo II.13 295b10–16 (DK 12 A26); Hippolytus, Ref. 1.6.3–5 (DK 12 A11)",
+            "closeReading": "细读 DK 12 A26 与 A11 可见三项深远突破：1）**充足理由律与对称论证的先声**：两千多年后莱布尼茨正式定名的“充足理由律”在此已有清晰雏形——没有不对称的充分原因，物体便不能破坏对称而偏向任何一侧。亚里士多德虽在《论天》295b16–296a23 以“饥渴等距者岂不饿死（后世布里丹之驴的原型）”和“火置中心也该静止”反驳他，却恰恰印证了该论证纯属理性推理；2）**“下坠”直觉的相对化**：放弃“下方必有托底”意味着空间不再存在宇宙统一的绝对“下方”，天体得以围绕大地作完整 360 度圆周运行；3）**数理宇宙模型的开端**：以圆柱 3:1 比例及火轮 9/18/27 整数倍数刻画宇宙尺度，首次尝试用统一几何结构把握整个天球，直接通向后世毕达哥拉斯派与柏拉图《斐多篇》108e–109a（苏格拉底明确借用这一等距悬空论证说明球形大地居中静止）。",
+            "sources": [
+              {
+                "label": "MIT Classics · Aristotle, On the Heavens Book II",
+                "url": "https://classics.mit.edu/Aristotle/heavens.2.ii.html"
+              },
+              {
+                "label": "SEP · Principle of Sufficient Reason §1",
+                "url": "https://plato.stanford.edu/entries/sufficient-reason/"
+              },
+              {
+                "label": "IEP · Anaximander §3",
+                "url": "https://iep.utm.edu/anaximander/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "anaximander:work:on-nature:sec:zoogony",
+          "kind": "chapter",
+          "name": "DK 12 A10、A11、A30 · 生物起源与人类自然演化猜想",
+          "title": "《论自然（残篇与见证）》DK 12 A10、A11、A30 · 生物起源与人类自然演化猜想",
+          "location": "DK 12 A10（伪普鲁塔克《杂记》2）；DK 12 A11（希波吕托斯《驳异端》1.6.6）；DK 12 A30（埃提乌斯 5.19.4；肯索里努斯《论生日》4.7；普鲁塔克《席间谈》730e）",
+          "text": "阿那克西曼德不仅用风气撕裂云层来自然化解释雷电（A11、A23），更将非神话的演化视角推展至生命与人类起源。据埃提乌斯（5.19.4）、肯索里努斯（4.7）与伪普鲁塔克（《杂记》2，DK 12 A10、A30）等多重见证，他主张**最早的生物是在太阳蒸腾原始湿润泥沼时于水中诞生的**，起初全身包裹着带刺的树皮状硬壳；随着年岁增长，它们登上较干燥的陆地，外壳干裂剥落，随即转入另一种陆地生活方式。针对人类起源，他提出一项极具洞察力的经验推理：其他动物生下不久便能自行觅食，唯独人类婴儿需要漫长的哺乳与照料，因此**最初的人类绝不可能以现今这种脆弱形态独立存活**；相反，人类必曾孕育在形似鲨鱼的水生鱼类体内，直至发育到足以自食其力时才破腹登岸。",
+          "editorialPassage": true,
+          "reference": "https://iep.utm.edu/anaximander/",
+          "readingNote": {
+            "title": "精读要点：阿那克西曼德是“达尔文前驱”吗？如何准确评价古代自然演化猜想？",
+            "summary": "他并未提出基于变异与自然选择的现代进化论，但其“从人类婴儿脆弱性反推物种形态变迁”的推理展示了惊人的经验观察力与统一自然史意识。",
+            "location": "Pseudo-Plutarch Strom. 2 (DK 12 A10); Hippolytus 1.6.6 (DK 12 A11); Aëtius 5.19.4 & Censorinus 4.7 (DK 12 A30)",
+            "closeReading": "解读 DK 12 A10 与 A30 应把握“既不夸大、亦不低估”的学术分寸：1）**避免把古代自然发生说硬贴成达尔文主义**：阿那克西曼德设想的是湿润大地在阳光加热下自发产生裹壳原始生物（与古代“自然发生”观念相近），且鱼形宿主更像是保护胚胎成长的过渡胎囊，而非跨越千万年的基因突变与物种分支演化；2）**其真正震撼之处在于彻底的历史化与自然化问题意识**：他拒绝接受“人类自古即如此由神一次性造出”的静态创世图景，敏锐抓住“人类漫长幼年期”这一生物学事实作为经验前提，运用反证法推导出**生命必曾经历从水生到陆生、从异形宿主到现代人体的环境适应过渡**——这种把地球干化过程与生命形态变迁紧密相连的思维方式，使希腊自然哲学早在前 6 世纪便已萌发“自然史”的雏形。",
+            "sources": [
+              {
+                "label": "IEP · Anaximander §5",
+                "url": "https://iep.utm.edu/anaximander/"
+              },
+              {
+                "label": "SEP · Presocratic Philosophy §2.2",
+                "url": "https://plato.stanford.edu/entries/presocratics/"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

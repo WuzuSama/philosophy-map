@@ -11,45 +11,275 @@
   "dates": "约前500–约前428",
   "era": "ancient",
   "domain": "metaphysics",
-  "maturity": "catalog",
-  "summary": "第一位在雅典传授自然哲学的思想家。他提出“万物之中皆有万物之份”解释质变，并首次引入纯粹、独立、具认知能力的“努斯”（理智）作为宇宙旋转与秩序的开端。",
+  "maturity": "deep",
+  "summary": "第一位将爱奥尼亚自然哲学带入雅典城邦的思想家，亦是伯里克利的挚友与导师。面对巴门尼德“存在不生不灭”的严格禁令，他以“万物之中皆有万物之份”与无限可分原理挽救营养转化与感性变化，宣布世间唯有混合与分离而无绝对生灭；更首次把纯粹不混、全知自主的“努斯（Nous，心灵）”与混杂物质彻底区隔，开启了宇宙旋涡动力学，也因未将努斯贯彻为目的论原因而引出柏拉图《斐多篇》与亚里士多德《形而上学》的经典清算。",
+  "scopeNote": "阿那克萨戈拉以清晰散文撰写《论自然》（原书可能仅一卷，柏拉图《申辩篇》26d 提及雅典市场上花一德拉克马即可买到）。现存 22 条公认原话残篇（DK 59 B1–B22，绝大多数由 6 世纪注疏家辛普利丘《亚里士多德〈物理学〉注》逐字引录）与丰富古代见证（DK 59 A1–A117，含柏拉图《斐多篇》97b–99d、亚里士多德《形而上学》A.3–A.4 与《论灵魂》I.2/III.4、希波吕托斯 A42 等）。本条目严格区分 DK 59 B 逐字残篇与 DK 59 A 见证（特别标明“同质体 homoiomerē”系亚里士多德的术语转述而非阿那克萨戈拉残篇原词）。",
   "source": "https://plato.stanford.edu/entries/anaxagoras/",
+  "additionalSources": [
+    {
+      "label": "IEP · Anaxagoras",
+      "url": "https://iep.utm.edu/anaxagoras/"
+    },
+    {
+      "label": "SEP · Presocratic Philosophy",
+      "url": "https://plato.stanford.edu/entries/presocratics/"
+    },
+    {
+      "label": "SEP · Parmenides",
+      "url": "https://plato.stanford.edu/entries/parmenides/"
+    },
+    {
+      "label": "SEP · Aristotle's Metaphysics",
+      "url": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+    }
+  ],
+  "corpus": {
+    "note": "阿那克萨戈拉现存散文残篇收录于 H. Diels & W. Kranz《前苏格拉底残篇》（DK 59 B1–B22 与 A1–A117）及 André Laks & Glenn W. Most《早期希腊哲学》（Loeb Classical Library Vol. VI / LCL 529, ANAXAG.）。英文权威专题校注本见 Patricia Curd《克拉佐门奈的阿那克萨戈拉：残篇与见证》（Anaxagoras of Clazomenae: Fragments and Testimonia, University of Toronto Press 2007）与 David Sider 希腊文校本；古代核心批评文献见柏拉图《斐多篇》97b–99d 及亚里士多德《形而上学》984b–985a、《论灵魂》III.4 429a18–20。",
+    "references": [
+      {
+        "label": "SEP · Anaxagoras 主条目",
+        "url": "https://plato.stanford.edu/entries/anaxagoras/"
+      },
+      {
+        "label": "IEP · Anaxagoras",
+        "url": "https://iep.utm.edu/anaxagoras/"
+      },
+      {
+        "label": "Curd · A Presocratics Reader (PDF)",
+        "url": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf"
+      },
+      {
+        "label": "MIT Classics · Plato, Phaedo (97b–99d)",
+        "url": "https://classics.mit.edu/Plato/phaedo.html"
+      }
+    ]
+  },
   "keywords": [
-    "努斯",
     "万物含于万物",
-    "自然天文学"
+    "努斯（Nous）",
+    "种子与同质体",
+    "混合与分离",
+    "斐多篇目的论批评",
+    "炽热巨石太阳说"
+  ],
+  "featuredWorkTitles": [
+    "论自然（残篇）"
   ],
   "themes": [
     {
-      "id": "anaxagoras:theme:nous",
-      "title": "努斯（理智）与宇宙秩序",
-      "guide": "不同于混杂的万物，“努斯”最为精微纯粹、独立自足，它启动宇宙旋涡并统筹万物分离，引来柏拉图与亚里士多德对目的论的深层追问。",
+      "id": "anaxagoras:theme:everything-in-everything",
+      "title": "种子说与万物互含",
+      "guide": "为解答“面包与水何以化为毛发与血肉”而不违反无中不能生有的存在律，阿那克萨戈拉提出极端精致的质料结构论：初始混沌中“万物齐聚”，任何细微部分都没有绝对最小值（无限可分），且除努斯外“万物之中皆有万物之份”，一物显现为何种形态取决于其内部占优势的成分。",
       "workIds": [
         "anaxagoras:work:on-nature"
       ]
     },
     {
-      "id": "anaxagoras:theme:everything-in-everything",
-      "title": "种子说与万物互含",
-      "guide": "为解释面包何以转化为血肉毛发而不违背巴门尼德禁令，主张世间任何事物都包含无限可分的各种成分，显现形态取决于占优势的部分。",
+      "id": "anaxagoras:theme:nous",
+      "title": "努斯（理智）与宇宙秩序",
+      "guide": "在万物彼此彻底渗透的混杂世界里，唯有“努斯（Nous，心灵/理智）”纯粹不混、独立自足且拥有关于一切的知识与最大力量。它从一处微点启动宇宙旋涡并不断向外扩散，驱使稠密湿冷与稀薄干热分离排序，首次将理智动因明确引入希腊自然哲学。",
+      "workIds": [
+        "anaxagoras:work:on-nature"
+      ]
+    },
+    {
+      "id": "anaxagoras:theme:mixture-change",
+      "title": "混合分离取代生灭与目的论之争",
+      "guide": "正面回应巴门尼德的存在禁令，在 DK 59 B17 宣告希腊人日常所称的“生成”实为既存成分的混合、“毁灭”实为既成整体的分离。然而他在启动旋涡后即交由机械物理规律自行演进，引发柏拉图《斐多篇》苏格拉底“大失所望”与亚里士多德“机械降神”之经典批评。",
+      "workIds": [
+        "anaxagoras:work:on-nature"
+      ]
+    },
+    {
+      "id": "anaxagoras:theme:epistemology-astronomy",
+      "title": "现象显现与去神化天文学",
+      "guide": "在认识论上提出“感官虽因迟钝无力辨别微细真相，但现象乃不可见者之显现（B21a）”，为从经验推知微观物质结构奠定方法论；在天文学上断定太阳只是“炽热的红热巨石”、月球上有山谷与借光反照且能正确解释日月食，遂在雅典招致“不敬神”起诉而流亡兰普萨库斯。",
       "workIds": [
         "anaxagoras:work:on-nature"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "anaxagoras:theme:mixture-change",
+      "to": "anaxagoras:theme:everything-in-everything",
+      "label": "本体奠基",
+      "note": "若要彻底取消绝对意义上的无中生有而只靠混合分离解释面包化血肉，就必须在质料本体上预设万物内部原本便含有一切成分之微份。"
+    },
+    {
+      "from": "anaxagoras:theme:everything-in-everything",
+      "to": "anaxagoras:theme:nous",
+      "label": "动因突破",
+      "note": "万物齐聚的初始混沌自身静止无序；唯独置身混合之外、纯粹独立的“努斯”才能作为外部推动者打破静止，启动分化万物的宇宙旋涡。"
+    },
+    {
+      "from": "anaxagoras:theme:nous",
+      "to": "anaxagoras:theme:epistemology-astronomy",
+      "label": "机械展开",
+      "note": "努斯引发的高速旋涡把沉重石块卷上高空并借摩擦烧得炽热——这使太阳与星辰被彻底还原为自然物理天体，彻底终结天体神祇崇拜。"
+    },
+    {
+      "from": "anaxagoras:theme:everything-in-everything",
+      "to": "anaxagoras:theme:epistemology-astronomy",
+      "label": "方法支撑",
+      "note": "由于万物微份低于感官分辨阈限（如雪中亦含微黑之水），阿那克萨戈拉必须提出“现象是不可见者的显现（B21a）”，以理性推论穿透感官局限。"
+    }
+  ],
   "works": [
     {
       "id": "anaxagoras:work:on-nature",
       "title": "论自然（残篇）",
-      "aliases": [],
+      "aliases": [
+        "Peri Physeōs",
+        "阿那克萨戈拉残篇（DK 59）"
+      ],
       "year": "约前460",
-      "maturity": "guided",
-      "description": "系统阐述万物互含原理、无限可分性与“努斯”宇宙动因，并主张太阳是炽热巨石而非神祇。",
-      "attribution": "散文残篇主要经辛普里丘斯《物理学注》保存（DK 59）",
+      "maturity": "deep",
+      "description": "雅典古典时代前夜最具哲学影响力的自然哲学散文残篇集。由辛普利丘等保存的 DK 59 B1–B22 完整呈现了“万物含于万物”、无限可分、“努斯（心灵）”启动宇宙旋涡、混合分离取代生灭，以及“现象乃不可见者之显现”与去神化天文学的严密理论构造。",
+      "attribution": "散文原话残篇主要由辛普利丘《物理学注》保存（DK 59 B1–B22），并辅以柏拉图、亚里士多德与希波吕托斯等 DK 59 A 见证",
+      "edition": "Diels-Kranz DK 59 B1–B22 & A1–A117；Laks-Most, Early Greek Philosophy Vol. VI (LCL 529, ANAXAG.)；Patricia Curd (Toronto 2007)",
       "source": "https://www.fhs.unizg.hr/_download/repository/Curd%2C_A_Presocratics_Reader.pdf",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://plato.stanford.edu/entries/anaxagoras/",
+      "additionalSources": [
+        {
+          "label": "IEP · Anaxagoras",
+          "url": "https://iep.utm.edu/anaxagoras/"
+        },
+        {
+          "label": "MIT Classics · Aristotle, Metaphysics Book I (984b–985a)",
+          "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+        }
+      ],
+      "readingNote": {
+        "title": "全书导读：回应巴门尼德的极致多元论，以及雅典哲学转向的直接导火索",
+        "summary": "阿那克萨戈拉既用最彻底的“万物互含 + 无限可分”模型捍卫了自然质变，又用“纯粹不混的努斯”撞开了西方心物区分与目的论争辩的大门。",
+        "location": "DK 59 B1–B22 & A42；Plato, Phaedo 97b–99d；Aristotle, Metaphysics A.3–4",
+        "closeReading": "读懂阿那克萨戈拉《论自然》需抓住两条彼此牵制的思想主轴：1）**对巴门尼德的极致保守式回应**：相比恩培多克勒仅设四种基本元素、原子论者将质料削减为无质原子，阿那克萨戈拉拒绝任何“从非 X 变出 X”的质变魔术（据 A46 提问“毛发怎能出自非毛发，血肉怎能出自非血肉？”），宁可设定无限多样的原始对立性质与“种子”永恒共存于每一微小微粒之中，凭借**无限可分性（B3）**与**优势显现原则（B12 结尾）**解释感性世界的多彩变幻；2）**雅典哲学的历史枢纽**：他将自然哲学带入伯里克利时代的雅典，直接震撼了青年苏格拉底——柏拉图《斐多篇》97b–99d 借苏格拉底回忆自己读完此书后因努斯未贯彻“朝向至善的目的论”而大失所望，转而开启“第二次航行”投身理念论；亚里士多德则在《形而上学》A.3 赞其如“醉汉群中的清醒者”，并在《论灵魂》III.4 直接化用其“努斯纯粹不混”来界定人类理智。",
+        "sources": [
+          {
+            "label": "SEP · Anaxagoras",
+            "url": "https://plato.stanford.edu/entries/anaxagoras/"
+          },
+          {
+            "label": "IEP · Anaxagoras",
+            "url": "https://iep.utm.edu/anaxagoras/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "anaxagoras:work:on-nature:sec:everything-in-everything",
+          "kind": "chapter",
+          "name": "DK 59 B1、B3、B4、B6 · “万物含于万物”、无限可分与种子/同质体",
+          "title": "《论自然（残篇）》DK 59 B1、B3、B4、B6 · “万物含于万物”、无限可分与种子/同质体",
+          "location": "DK 59 B1、B3、B4、B6、B10（辛普利丘《物理学注》155,26; 164,17; 34,21; 164,26）",
+          "text": "《论自然》开篇第一句便气势恢宏（DK 59 B1）：“**万物原本齐聚一处（homou panta chrēmata ēn）**，在数量与微细度上皆为无限……万物并聚之时，因微细之故，无一物清晰可辨。”为严守巴门尼德“存在不能无中生有”之戒律，阿那克萨戈拉推出三大联动公设：其一，**无限可分律（B3）**——“在微小者中绝无最小者，总有更小者存在，因为存在者不可能因切割而化为不存在”；其二，**万物互含律（B6、B11）**——“万物之中皆含万物之份（en panti pantos moira enesti）”，任何东西都无法被完全孤立析出；其三，**种子与优势显现律（B4、B12）**——原始混合包含万物之“种子（spermata）”，而一物当前呈现为黄金、面包还是血肉，只取决于其内部占比最多的成分。如此一来，人吃面包长出骨肉，只是面包里原本潜藏的骨肉微份析出聚集而已。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/anaxagoras/",
+          "readingNote": {
+            "title": "精读要点：“种子”到底是什么？为何说“同质体（homoiomerē）”其实是亚里士多德的术语标签？",
+            "summary": "当代前苏格拉底研究早已廓清：阿那克萨戈拉原话残篇只讲“万物/成分（chrēmata）”“对立性质”与“种子（spermata）”，“同质体”一词是亚里士多德用来概括其物质观的后期范畴。",
+            "location": "DK 59 B1, B3, B4, B6; Aristotle, Physics I.4 187a23–b7 & De Caelo III.3 302a28–b5 (DK 59 A43, A45)",
+            "closeReading": "精读本组残篇须把握两项极具学术含金量的辨析：1）**对立性质 vs. 实体质料的学界争论**：B4 既列举湿干、冷热、明暗等对立性质，又提到泥土与“无限多样的种子”。当代学者（如 Curd、Schofield、Vlastos）热议“万物含于万物”里的基本成分究竟是**对立力/性质**（冷热干湿等按不同配比合成骨肉），还是如亚里士多德所转述的**同质体（homoiomerē，即切割后部分与整体同质的金、骨、肉等）**——至少有一点明确：阿那克萨戈拉残篇从未出现 `homoiomerē` 一词，那是亚里士多德在《物理学》I.4 与《论天》III.3 为归类而套用的自创术语；2）**反击芝诺悖论的数学直觉（B3）**：B3 强调“大物与小物包含同等数量的份额”，并借无限可分取消“最小不可分微粒”，显示他已正面回应埃利亚的芝诺关于无限分割导致零体积的悖论。",
+            "sources": [
+              {
+                "label": "SEP · Anaxagoras §3",
+                "url": "https://plato.stanford.edu/entries/anaxagoras/"
+              },
+              {
+                "label": "IEP · Anaxagoras §2–3",
+                "url": "https://iep.utm.edu/anaxagoras/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "anaxagoras:work:on-nature:sec:nous-vortex",
+          "kind": "chapter",
+          "name": "DK 59 B11–B14 · “努斯（Nous，心灵）”纯粹不混与宇宙漩涡启动",
+          "title": "《论自然（残篇）》DK 59 B11–B14 · “努斯（Nous，心灵）”纯粹不混与宇宙漩涡启动",
+          "location": "DK 59 B11、B12、B13、B14（辛普利丘《物理学注》164,22; 156,13–157,4; 300,31; 157,7）",
+          "text": "在长达二十余行的核心残篇 DK 59 B12 中，阿那克萨戈拉庄严刻画了唯一逃逸出“万物互含律”的最高原则——**努斯（Nous，心灵/理智）**：“其他一切事物皆分有万物之份，唯独**努斯无限、自主（autokrates），不与任何他物相混（memiktai oudeni chrēmati）**，独独自足而存。”为何努斯必须彻底不混？他给出了精妙的认知与支配论证：倘若努斯混杂了哪怕一丝他物，混入之物便会阻碍它，使它无法像纯粹独存时那样主宰一切；正因其“是一切事物中最精微、最纯粹者”，它才拥有关于万物的**全部知识（gnōmēn peri pantos pasan）**与**最大力量**，统筹一切具有灵魂的生命。正是努斯在混沌一点启动了**宇宙旋涡（perichōrēsis）**（B12、B13），旋转由小及大向外扩展，借离心力分离出稀薄炽热的以太与稠密湿冷的土石气云，使宇宙秩序得以展开。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/anaxagoras/",
+          "readingNote": {
+            "title": "精读要点：阿那克萨戈拉的“努斯”是完全非物质的精神实体吗？它如何启发了亚里士多德？",
+            "summary": "B12 把努斯说成“最精微、最纯粹之物”，说明它在空间中延展（B14 称其“存在于万物所在之处”），尚未达到柏拉图或笛卡尔式的纯非广延精神实体，但已确立了“认知者须不混于被认知者”的里程碑原则。",
+            "location": "DK 59 B11–B14; Aristotle, De Anima III.4 429a18–20",
+            "closeReading": "精读 B11–B14 需厘清两重哲学史坐标：1）**“纯粹不混”的深层理由**：B12 的推理同时服务于**宇宙支配**与**认识无蔽**——凡已带有某种特定质料颜色的镜子都会歪曲映象，唯有本身不混任何特定质料的努斯，才能毫无偏私地认识并统摄万物。约一百年后，亚里士多德在《论灵魂》III.4（429a18–20）明确点名援引阿那克萨戈拉：“既然理智思考万物，它正如阿那克萨戈拉所说必须是**不混的（amigē）**，以便主宰万物，也就是说，以便认识万物”；2）**半物质性与二元论门槛**：B12 仍用“最精微（leptotaton）”这类空间物理词汇描述努斯，B14 亦称努斯“至今仍存在于万物所在之处”，表明前苏格拉底思想尚未锻造出纯非空间“精神实体”的概念工具；尽管如此，把“有意识、能认识、施秩序的理智原则”从被动混沌物质中明确抽离，已让阿那克萨戈拉站上了古典心物二元论与理智神学的起点。",
+            "sources": [
+              {
+                "label": "SEP · Anaxagoras §4",
+                "url": "https://plato.stanford.edu/entries/anaxagoras/"
+              },
+              {
+                "label": "MIT Classics · Aristotle, On the Soul Book III (429a)",
+                "url": "https://classics.mit.edu/Aristotle/soul.3.iii.html"
+              },
+              {
+                "label": "SEP · Aristotle's Psychology §3.3",
+                "url": "https://plato.stanford.edu/entries/aristotle-psychology/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "anaxagoras:work:on-nature:sec:mixing-teleology-critique",
+          "kind": "chapter",
+          "name": "DK 59 B17 与古代批评 · 混合分离取代生灭及《斐多篇》目的论之争",
+          "title": "《论自然（残篇）》DK 59 B17 与古代批评 · 混合分离取代生灭及《斐多篇》目的论之争",
+          "location": "DK 59 B17（辛普利丘《物理学注》163,18–24）；柏拉图《斐多篇》97b–99d；亚里士多德《形而上学》A.3–A.4（984b15–18, 985a18–21）",
+          "text": "在 DK 59 B17 中，阿那克萨戈拉以近乎宣言的笔调重写了希腊人的存在语言：“**希腊人关于生成（ginesthai）与毁灭（apollusthai）的说法并不正确；因为没有任何事物真正生成或毁灭，它们只是由业已存在的事物混合（symmisgetai）与分离（diakrinetai）而成**。因此，他们理应把生成正确地称作混合，把毁灭称作分离。”这套彻底消除“无中生有”的机械动力学虽完美恪守巴门尼德原则，却在古典雅典激起了最著名的哲学论争：柏拉图在《斐多篇》97b–99d 借苏格拉底之口回忆，自己听闻阿那克萨戈拉宣称“努斯安排并造成一切”时欣喜若狂，满心以为书里会解释大地扁圆或居中皆是“出于至善的最好安排”；谁料买书急读却大失所望——阿那克萨戈拉根本不诉诸努斯的善的目的，仍只用空气、以太、水等机械物理因素作解，宛如把“苏格拉底坐牢拒逃”归因于筋骨关节弯曲而非他对正义的理性抉择。",
+          "editorialPassage": true,
+          "reference": "https://classics.mit.edu/Plato/phaedo.html",
+          "readingNote": {
+            "title": "精读要点：柏拉图与亚里士多德对阿那克萨戈拉“未用目的论”的批评，对阿那克萨戈拉本人公平吗？",
+            "summary": "两位雅典巨擘都从“目的因（至善）”标准批评他把努斯当作“机械降神”，却反过来映照出阿那克萨戈拉坚持“自然机制自律”的近代科学先驱气质。",
+            "location": "DK 59 B17; Plato, Phaedo 97b–99d; Aristotle, Metaphysics A.3–4 984b15–18 & 985a18–21",
+            "closeReading": "对照细读 B17、《斐多篇》97b–99d 与《形而上学》A.3–4，可见西方科学史上“机械论解释”与“目的论解释”的第一次正面大冲撞：1）**亚里士多德的双重评语**：他在《形而上学》A.3（984b15–18）盛赞阿那克萨戈拉引入努斯作宇宙秩序之因，宛如“在一群胡言乱语的醉汉中突然出现一位清醒的人”；但在 A.4（985a18–21）随即话锋一转，讽刺他仅把努斯当作戏剧里的**“机械降神（mēchanē）”**——唯有在自然原因束手无策时才把努斯拖上舞台充数，其余时候仍一律诉诸质料与机械碰撞；2）**替阿那克萨戈拉辩护的现代视角**：柏拉图在《斐多篇》的失望实质上是一场深刻的**范式分歧**——阿那克萨戈拉的目标本就是用最少的初始介入（努斯启动旋涡并赋予普遍规律）解释全部自然现象，避免每逢风雷日食就搬出神意目的论；这种“初始推动 + 普遍物理定律自行演进”的架构，竟与两千年后笛卡尔和牛顿的自然哲学范式遥相呼应。",
+            "sources": [
+              {
+                "label": "MIT Classics · Plato, Phaedo (97b–99d)",
+                "url": "https://classics.mit.edu/Plato/phaedo.html"
+              },
+              {
+                "label": "MIT Classics · Aristotle, Metaphysics Book I",
+                "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+              },
+              {
+                "label": "SEP · Anaxagoras §4–5",
+                "url": "https://plato.stanford.edu/entries/anaxagoras/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "anaxagoras:work:on-nature:sec:phenomena-astronomy",
+          "kind": "chapter",
+          "name": "DK 59 B21、B21a 与 A42 · “现象乃不可见者之显现”与去神化天文学",
+          "title": "《论自然（残篇）》DK 59 B21、B21a 与 A42 · “现象乃不可见者之显现”与去神化天文学",
+          "location": "DK 59 B21、B21a（塞克斯都·恩披里柯《反逻辑学家》I.90, I.140）；DK 59 A42（希波吕托斯《驳异端》1.8.6–10）；柏拉图《申辩篇》26d",
+          "text": "阿那克萨戈拉的微观质料论引发一个尖锐的认识论质问：既然面包里藏着血肉、雪里藏着微黑，为何肉眼全然看不见？在 DK 59 B21 中他以色彩混合实验作答：若把极少量的黑颜料逐滴加入白颜料，视觉因“迟钝微弱（aphaurotēs）”根本察觉不出细微变化，尽管真实比例早已改变。但感官并非毫无用处——在 B21a 中他提出一句响彻古代科学方法论的名言：**“现象乃不可见者之显现（opsis adēlōn ta phainomena）”**（亦获德谟克利特赞赏）。正是凭由可见推知不可见的理性勇气，他在天文学上（DK 59 A42）做出震动雅典的断论：**太阳并非阿波罗神车，而是一块比伯罗奔尼撒半岛还要巨大的炽热红铁或巨石**；月球则由泥土构成、表面有山谷且借反射太阳光发亮，并首次给出月食（地影遮月）与日食（月遮太阳）的正确几何解释。",
+          "editorialPassage": true,
+          "reference": "https://iep.utm.edu/anaxagoras/",
+          "readingNote": {
+            "title": "精读要点：从“太阳是炽热巨石”到雅典不敬神审判——哲学自然主义与城邦宗教的首次正面冲突",
+            "summary": "B21a 确立了希腊经验推理的经典准则，而 A42 去神化天文学则让阿那克萨戈拉成为雅典民主政体下因思想罪受审流亡的先声。",
+            "location": "DK 59 B21, B21a; Hippolytus Ref. 1.8.6–10 (DK 59 A42); Plato, Apology 26d (DK 59 A35)",
+            "closeReading": "精读 B21/B21a 与 A42 须注意两层历史意义：1）**连接感觉经验与理论实体的方法桥梁**：巴门尼德把感官斥为虚妄之路，阿那克萨戈拉则走出一条温和的科学实在论道路——感官自身虽无力直视微观结构（B21），却是理性借以反推不可见机制的唯一经验窗口（B21a），例如他曾借“前 467 年爱戈斯波塔米陨石坠落”这一可见天象佐证天体实为炽热石块构成，又借塞住漏壶顶孔防止水流的空气实验证实虚空并不存在、看不见的空气实为有形物质（A68–A69）；2）**雅典的政治—宗教风暴**：伯里克利的政敌借狄奥佩特斯法案指控阿那克萨戈拉“不信神明并教授天象学说”，迫使其流亡兰普萨库斯终老。数十年后柏拉图《申辩篇》26d 写美勒托斯竟错把“太阳是石头、月亮是泥土”扣到苏格拉底头上，足见阿那克萨戈拉自然主义在雅典公共记忆中留下的震撼回响。",
+            "sources": [
+              {
+                "label": "SEP · Anaxagoras §5–6",
+                "url": "https://plato.stanford.edu/entries/anaxagoras/"
+              },
+              {
+                "label": "IEP · Anaxagoras §4–5",
+                "url": "https://iep.utm.edu/anaxagoras/"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

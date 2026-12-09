@@ -4,51 +4,272 @@
   "shortName": "巴门尼德",
   "latin": "Parmenides",
   "aliases": [
-    "埃利亚的巴门尼德"
+    "埃利亚的巴门尼德",
+    "Parmenides of Elea"
   ],
   "born": -515,
   "died": -450,
   "dates": "约前515–约前450",
   "era": "ancient",
   "domain": "metaphysics",
-  "maturity": "catalog",
-  "summary": "西方本体论与演绎论证的真正奠基者。巴门尼德严格区分“真理之路”与“意见之路”，以严密逻辑论证“存在者存在，非存在者不可思想亦不可言说”，迫使此后全部自然哲学重新解释变化。",
+  "maturity": "deep",
+  "summary": "古希腊埃利亚学派的奠基者，也是西方存在论与严格演绎论证的开山鼻祖。他在六步格残篇诗《论自然》中借女神之口划清“真理之路”与“凡人意见之路”，从“存在者存在，非存在者不可思想亦不可言说”出发，纯凭逻辑必然性推导出真正存在者不生不灭、连续单一、不动无变且完满如球，迫使恩培多克勒、阿那克萨戈拉、原子论者乃至柏拉图和亚里士多德重构整个自然哲学与形而上学。",
+  "scopeNote": "巴门尼德生平见于柏拉图《巴门尼德篇》与第欧根尼·拉尔修《名哲言行录》卷九，据载曾为南意大利城邦埃利亚立法。他仅存一部未题名（后世通称《论自然》）的六步格史诗体残篇，约 150–160 行经由塞克斯都·恩披里柯、辛普利丘与普罗克洛等人保存。现存文本严格区分 DK 28 B1–B19 原诗残篇（B 组）与亚里士多德、泰奥弗拉斯托斯等人的转述见证（A 组）；本条目所有细读均严守残篇诗文本，不伪造后世不存之整书。",
   "source": "https://plato.stanford.edu/entries/parmenides/",
+  "additionalSources": [
+    {
+      "label": "IEP · Parmenides",
+      "url": "https://iep.utm.edu/parmenid/"
+    },
+    {
+      "label": "SEP · Presocratic Philosophy",
+      "url": "https://plato.stanford.edu/entries/presocratics/"
+    },
+    {
+      "label": "SEP · Plato's Parmenides",
+      "url": "https://plato.stanford.edu/entries/plato-parmenides/"
+    },
+    {
+      "label": "SEP · Monism",
+      "url": "https://plato.stanford.edu/entries/monism/"
+    }
+  ],
+  "corpus": {
+    "note": "通行原文编目采用 Hermann Diels 与 Walther Kranz 主编《前苏格拉底残篇》（Die Fragmente der Vorsokratiker, DK 28，分 A 见证与 B 残篇），现代最新双语校勘本为 André Laks 与 Glenn W. Most 主编洛布古典丛书《早期希腊哲学》（Early Greek Philosophy, LM 卷 V, Parmenides D1–D62；其中 LM 将 DK B2 与 B3 合并为连续单元 D6）。权威英译与注释本包括 A. H. Coxon、David Gallop 与 John Palmer；中文通行汪子嵩等《希腊哲学史》第一卷及苗力田主编《古希腊哲学》所收残篇译文。",
+    "references": [
+      {
+        "label": "SEP · Parmenides 主条目（John Palmer）",
+        "url": "https://plato.stanford.edu/entries/parmenides/"
+      },
+      {
+        "label": "IEP · Parmenides 残篇与论证评述",
+        "url": "https://iep.utm.edu/parmenid/"
+      },
+      {
+        "label": "SEP · Doxography of Ancient Philosophy（古代学说志与残篇流传）",
+        "url": "https://plato.stanford.edu/entries/doxography-ancient/"
+      }
+    ]
+  },
   "keywords": [
-    "存在",
     "真理之路",
-    "逻辑演绎"
+    "意见之路",
+    "思与存在同一",
+    "非存在禁令",
+    "存在四重标志",
+    "埃利亚一元论"
+  ],
+  "featuredWorkTitles": [
+    "论自然（残篇诗）"
   ],
   "themes": [
     {
-      "id": "parmenides:theme:being",
-      "title": "存在之统一与不变",
-      "guide": "从“只能思想存在者”出发，推演出真正的存在必然不生不灭、完整单一、不可分割且永恒不变，直接挑战感官呈现的多样与流变。",
+      "id": "parmenides:theme:truth-opinion",
+      "title": "真理之路与凡人意见之划界",
+      "guide": "针对米利都学派与日常感官经验轻信生灭变化的思维惯性，巴门尼德借女神启示在理性可证的“真理（Alētheia）”与流变无据的“凡人意见（Doxa）”之间划出不可逾越的认识论鸿沟，确立以“逻各斯（理性检验）”而非耳目习惯作为评判实在的最高法庭。",
       "workIds": [
         "parmenides:work:on-nature"
       ]
     },
     {
-      "id": "parmenides:theme:truth-opinion",
-      "title": "真理之路与意见之路",
-      "guide": "首次在哲学史上划清基于必然理性推演的“真理”与依赖感官流变的“凡人意见”，奠定理性主义与柏拉图理念论的源头。",
+      "id": "parmenides:theme:thought-being",
+      "title": "思与存在同一及“非存在”禁令",
+      "guide": "巴门尼德断言探究的唯一可行路径是“存在者存在且不可能不存在”（B2），并指出“思想与存在是同一的”（B3）。因为绝对的“非存在”既无从认识也无法指称，一切把“存在”与“非存在”混为一谈的“双头凡人”式生灭学说都在起点上自相矛盾。",
+      "workIds": [
+        "parmenides:work:on-nature"
+      ]
+    },
+    {
+      "id": "parmenides:theme:being",
+      "title": "存在之统一、连续与永恒不变",
+      "guide": "从“非存在禁令”与充足理由原则出发，B8 严密推导出真正存在者（to eon）的四重必然标志：不生不灭、整体连续不可分割、在必然性锁链中静止不动、以及各向均衡完满如浑圆球体。这一论证首次以纯粹演绎取代了发生学式的自然叙事。",
+      "workIds": [
+        "parmenides:work:on-nature"
+      ]
+    },
+    {
+      "id": "parmenides:theme:doxa-cosmology",
+      "title": "意见之路与光暗二元宇宙论",
+      "guide": "女神在 B8.50 宣告“可信的真理之言至此终结”，却仍用诗歌后半部系统讲述由“光（火）”与“夜”两重形态构成的感官宇宙、天体环带与胚胎生成，并明言这是“欺骗性的言辞秩序”，引发学界关于其旨在揭示凡人错误根源还是提供“最佳现象模型”的长久争论。",
       "workIds": [
         "parmenides:work:on-nature"
       ]
     }
   ],
-  "themeRelations": [],
+  "themeRelations": [
+    {
+      "from": "parmenides:theme:truth-opinion",
+      "to": "parmenides:theme:thought-being",
+      "label": "方法奠基",
+      "note": "序诗划出真理与意见的双轨框架后，B2–B3 立即给出区分二者的核心判准：唯有“存在”可供思想与言说，“非存在”则从逻辑起点就被封死。"
+    },
+    {
+      "from": "parmenides:theme:thought-being",
+      "to": "parmenides:theme:being",
+      "label": "逻辑推演",
+      "note": "一旦排除了“非存在”与混同存在/非存在的第三条路，B8 便以环环相扣的反证链条逐一推演出存在者的不生不灭、不可分、不动与完满。"
+    },
+    {
+      "from": "parmenides:theme:being",
+      "to": "parmenides:theme:doxa-cosmology",
+      "label": "层级张力",
+      "note": "严格演绎出的绝对不变存在与感官所见的多彩流变宇宙形成剧烈反差，迫使女神在后半部以“欺骗性秩序”说明凡人命名二元形态的宇宙图景。"
+    },
+    {
+      "from": "parmenides:theme:truth-opinion",
+      "to": "parmenides:theme:doxa-cosmology",
+      "label": "显像诊断",
+      "note": "按照序诗 B1.28–32 的承诺，真正贯通真理的青年不仅要知道圆融不动的真谛，还须洞悉凡人意见为何虽无真信却能“遍布一切、看似可信”。"
+    }
+  ],
   "works": [
     {
       "id": "parmenides:work:on-nature",
       "title": "论自然（残篇诗）",
-      "aliases": [],
+      "aliases": [
+        "On Nature",
+        "Περὶ φύσεως",
+        "巴门尼德残篇诗"
+      ],
       "year": "约前475",
-      "maturity": "guided",
-      "description": "借女神启示阐明唯一可行的“存在”推演之路，以逻辑必然性拒斥虚空与无中生有，彻底改写古典希腊形而上学议程。",
-      "attribution": "六步格哲理诗，现存序诗、真理之路主体及意见之路残篇（DK 28）",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "西方哲学史上首部以严密逻辑演绎构筑存在论的六步格哲理诗。全诗借青年乘战车穿越昼夜之门聆听女神启示的宏阔框架，系统展开“真理之路”对存在者必然属性的推证与“意见之路”对光暗二元宇宙的剖析，彻底改写了整个古典希腊形而上学与自然哲学的议程。",
+      "attribution": "巴门尼德本人所作六步格诗，原无题名，后世统称《论自然》；现存约 150 余行原诗残篇（DK 28 B1–B19 / LM D4–D62），主要经塞克斯都·恩披里柯与辛普利丘引录保存，另附古代见证（DK 28 A1–A54）",
+      "edition": "标准校勘编号 DK 28 A/B（Diels-Kranz）；最新英希对照本 Laks & Most, Early Greek Philosophy, Vol. V (Loeb, 2016)；经典注本 Coxon (2009) 与 Palmer (2009)",
+      "source": "https://plato.stanford.edu/entries/parmenides/",
+      "catalog": "https://iep.utm.edu/parmenid/",
+      "additionalSources": [
+        {
+          "label": "SEP · Presocratic Philosophy（巴门尼德与埃利亚学派）",
+          "url": "https://plato.stanford.edu/entries/presocratics/"
+        },
+        {
+          "label": "SEP · Plato's Parmenides",
+          "url": "https://plato.stanford.edu/entries/plato-parmenides/"
+        }
+      ],
+      "readingNote": {
+        "title": "全诗导读：为何巴门尼德要用荷马史诗韵律来写西方最早的逻辑演绎？",
+        "summary": "《论自然》将神圣启示的史诗体裁与冷峻严密的归谬推演熔于一炉，标志古希腊思想从“追溯宇宙起源的叙事”跃迁至“拷问存在必然条件的逻辑论证”。",
+        "location": "DK 28 B1–B19（LM 卷 V, Parmenides D4–D62）",
+        "closeReading": "阅读巴门尼德残篇诗时须把握三个关键结构特征：1）**史诗权威的哲学转化**：B1 借太阳少女引路、正义女神（Dikē）掌钥与无名女神授道，看似沿袭赫西俄德《神谱》的启示传统，但女神随即明确要求青年“用理性（logos）检验我所说出的激烈驳斥”（B7.5–6），可见权威的最终根据不是神谕本身，而是论证自身的逻辑必然性；2）**文本保存的严重不均衡**：我们几乎完整保留了序诗（B1，经塞克斯都保存）与真理之路的核心长篇（B8，经辛普利丘在《〈物理学〉注》中逐字抄录以防失传），而意见之路仅余零散残篇（B9–B19）与 A 组学说志转述；3）**历史转折点**：B8 设下的“无中不能生有、有不能归于无”铁律，令此后所有自然哲学家都无法再沿袭早期伊奥尼亚单一本原直接质变的旧路。",
+        "sources": [
+          {
+            "label": "SEP · Parmenides §1–§2",
+            "url": "https://plato.stanford.edu/entries/parmenides/"
+          },
+          {
+            "label": "IEP · Parmenides",
+            "url": "https://iep.utm.edu/parmenid/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "parmenides:work:on-nature:sec:proem-revelation",
+          "kind": "chapter",
+          "name": "B1 序诗·太阳少女战车、昼夜之门与女神的双重承诺",
+          "title": "《论自然》B1 序诗·太阳少女战车、昼夜之门与女神的双重承诺",
+          "location": "DK 28 B1.1–32（LM D4；经塞克斯都《反数学家》VII.111 与辛普利丘保存）",
+          "text": "全诗开篇（DK 28 B1）以第一人称叙述一位青年（kouros）乘着骏马牵引的疾驰战车，由太阳神之女（Heliades）掀开面纱引路，驶离“夜之居所”迈向光明，抵达那扇矗立在昼夜交界之处的宏伟石门。掌握因果报应双钥的**正义女神（Dikē）**经少女柔声劝说后拉开铜栓，将青年迎入深渊般的门扉之外。门后的无名女神握住青年的右手，宣告引领他至此的绝非恶运，而是“天道与正义”（themis te dikē te），并许诺向他揭示一切：其一是**“圆融真理那不可动摇之心”**（alētheiēs eukykleos atremes ētor），其二是**“全无真实确信的凡人意见”**（brotōn doxas），同时还将令他理解这些看似可信的显象何以必须遍布宇宙万物。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/parmenides/",
+          "readingNote": {
+            "title": "精读要点：序诗是纯粹文学装饰，还是认识论跃迁的隐喻地图？",
+            "summary": "B1 通过超越凡人日常行迹的昼夜之门意象，标示哲学探究必须跳出日常感官的对立二元，站到纯粹理性的全景视点审视真理与显象。",
+            "location": "DK 28 B1.1–32（重点在 B1.11–14 昼夜之门与 B1.28–32 双重主题纲领）",
+            "closeReading": "学界对 B1 的方向与象征历来有精微辨析：1）**上升还是下降？** 传统读法依据“离开夜之居所奔向光明”（B1.9–10）将其视为从蒙昧上升至启蒙，而沃尔特·布尔克特等学者对照赫西俄德《神谱》746–757 指出，“昼夜之门”实乃通往冥府深处的宇宙边界，暗示一种类似奥尔甫斯秘仪的下行启示（katabasis）；无论升降，共同点都在于离开凡人“习常踏足之路”（B1.27）；2）**为何必须兼学真理与意见？** B1.31–32 是残篇校勘最富争议的两行，女神明言即使意见本身并无“真信”（pistis alēthēs），仍须学会“显象何以必须以可接受的方式存在并贯通万物”，为后半部宇宙论埋下结构伏笔；3）**文本保存提醒**：B1.1–30 主要由塞克斯都·恩披里柯（M VII.111）作为寓言样本保存，其将马喻为灵魂冲动、女神喻为理性属于晚期希腊化附会，细读时须剥离后世寓言化改写。",
+            "sources": [
+              {
+                "label": "SEP · Parmenides §2（The Proem）",
+                "url": "https://plato.stanford.edu/entries/parmenides/"
+              },
+              {
+                "label": "IEP · Parmenides §2",
+                "url": "https://iep.utm.edu/parmenid/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "parmenides:work:on-nature:sec:two-ways-thought-being",
+          "kind": "chapter",
+          "name": "B2–B3 与 B6–B7·两条探究之路、“思与存在同一”及斥“双头凡人”",
+          "title": "《论自然》B2–B3 与 B6–B7·两条探究之路、“思与存在同一”及斥“双头凡人”",
+          "location": "DK 28 B2、B3、B6、B7（LM D6–D8；普罗克洛、克莱门特、辛普利丘与柏拉图《智者篇》保存）",
+          "text": "女神在 B2 提出唯一可供思想把握的两条探究之路：第一条是**“它存在，且不可能不存在”**（hopōs estin te kai hōs ouk esti mē einai），此乃随伴真理的信服之路；第二条是**“它不存在，且必然不存在”**，女神断言此路完全不可探寻，因为“你既不能认识那不存在者，也不能言说它”。紧接其后的 B3 凝练点破根由：**“因为可思想者与可存在者是同一的”**（to gar auto noein estin te kai einai）。在 B6–B7 中，女神进一步警告青年远离第三条歧途——那群一无所知、茫然徘徊的**“双头凡人”**（dikranoi），他们把“存在与非存在视为同一又非同一”，听任盲目之眼与轰鸣之耳的习惯驱使，陷入万事万物“往复折返”的混乱，却不知唯有凭**理性（logos）**严苛裁断方能穿透迷障。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/parmenides/",
+          "readingNote": {
+            "title": "精读要点：B2 省略的主语究竟是什么？“思与存在同一”是否等于唯心论？",
+            "summary": "巴门尼德在 B2–B3 中确立的是思想对实在的语义—存在论约束，而非近代主观唯心论；B6 对“双头凡人”的抨击则成为后世考证其与赫拉克利特交锋的关键证据。",
+            "location": "DK 28 B2.1–8、B3、B6.1–9、B7.1–6（LM 将 B2 与 B3 合并为 D6）",
+            "closeReading": "精读此组残篇须辨明三处核心难点：1）**B2 中 `esti`（存在/是）的句法争议**：原句没有明写主语，传统诠释（如欧文）主张指“任何可供探究或思想的对象”，模态诠释（如帕尔默）则强调 B2 区分的是“必然存在”与“必然不存在”两种模态方式，进而对应真理与谬误；2）**切勿将 B3 误读为贝克莱式“存在即被感知”**：按照希腊语法，B3 更接近“凡可被真实思想之物与凡可存在之物乃同一回事”，意在堵死“思想一个虚无对象”的可能，是理性实在论而非主观观念论；3）**B6.8–9 与赫拉克利特的关系**：句中“往复折返之途”（palintropos keleuthos）与赫拉克利特 B51 的“逆向和谐”用词高度呼应，但巴门尼德所斥“双头凡人”实则囊括一切混同存在与非存在的常识生灭观，并非仅针对某一位宿敌；柏拉图后来在《智者篇》（237a, 241d）中公开引用 B7.1–2 并实行“弑父”，正是为了破解此处的非存在禁令。",
+            "sources": [
+              {
+                "label": "SEP · Parmenides §3（The Ways of Inquiry）",
+                "url": "https://plato.stanford.edu/entries/parmenides/"
+              },
+              {
+                "label": "SEP · Plato's Parmenides",
+                "url": "https://plato.stanford.edu/entries/plato-parmenides/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "parmenides:work:on-nature:sec:signs-of-being",
+          "kind": "chapter",
+          "name": "B8.1–49·存在者的四重标志：不生不灭、不可分、不动与完满如球",
+          "title": "《论自然》B8.1–49·存在者的四重标志：不生不灭、不可分、不动与完满如球",
+          "location": "DK 28 B8.1–49（LM D8.6–54；辛普利丘《〈物理学〉注》145.1–146.25 完整抄录）",
+          "text": "排除“非存在”之后，唯一留存的道路唯余“它存在”（hōs estin）。女神在 B8.1–49 沿此路标示出**存在者（to eon）**的四重必然标志（sēmata）：第一，**不生不灭**（B8.5–21）——它既不可能从“非存在”中诞生（既不可思议，且有何必然理由促使其早些或晚些无中生有？），亦不可能从“存在”中生出自身之外的别物；它从未“曾经是”也不会“将是”，因为它是“此刻全体同时存在，唯一而连续”。第二，**连续不可分**（B8.22–25）——存在处处均质饱满，绝无“多一点存在”或“少一点存在”的裂隙，故存在者紧贴存在者。第三，**不动无变**（B8.26–33）——强大必然性（Anankē）将其锁固在界限之内，既无生灭，亦无位移与欠缺。第四，**完满如球**（B8.42–49）——既然具备终极边界，它必如浑圆球体般自中心向四周处处等量均衡，毫无盈亏。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/parmenides/",
+          "readingNote": {
+            "title": "精读要点：西方哲学史上首次出现“充足理由原则”与严密一元论之争",
+            "summary": "B8.1–49 是整个前苏格拉底哲学最具爆炸力的逻辑演绎，不仅首次运用了“何以此时而非彼时”的充足理由论证，也触发了“数量一元论 vs 述谓一元论”的当代诠释大战。",
+            "location": "DK 28 B8.5–21（不生不灭）、B8.22–25（连续）、B8.26–33（不动）、B8.42–49（如球完满）",
+            "closeReading": "细读 B8 需重点拆解三层论证结构：1）**B8.9–10 的充足理由雏形**：“若从无中起始，有何必然迫使其稍晚或稍早生长？”这不仅否定“无中生有”，更以对称性排除了无根据的时间起点；2）**“浑圆球体”是字面空间球还是完满性比喻？** 原文写作“酷似（enalinkion）浑圆之球体”（B8.43），多数注家指出此处意在强调存在在本体论上处处自足均衡、无任何脆弱欠缺之处，而非赋予其经验物理边界（否则麦里梭将批评其外必有空间）；3）**三种现代诠释路径**：传统**严格数量一元论**（如巴恩斯）认为世间只存在唯一静止实体；帕特里夏·柯德提出的**述谓一元论**主张每个真正基本实体都须唯一具备单一本质；约翰·帕尔默的**模态诠释**则认为 B8 刻画的是“必然存在者”而非抹杀整个经验世界。无论采何种读法，B8 均直接迫使恩培多克勒、阿那克萨戈拉与原子论者改以“永恒元素的聚散”来保全变化。",
+            "sources": [
+              {
+                "label": "SEP · Parmenides §4（What Is）",
+                "url": "https://plato.stanford.edu/entries/parmenides/"
+              },
+              {
+                "label": "SEP · Monism",
+                "url": "https://plato.stanford.edu/entries/monism/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "parmenides:work:on-nature:sec:way-of-doxa",
+          "kind": "chapter",
+          "name": "B8.50–B19·意见之路、光暗二元命名与宇宙论残篇",
+          "title": "《论自然》B8.50–B19·意见之路、光暗二元命名与宇宙论残篇",
+          "location": "DK 28 B8.50–61、B9–B19（LM D8.55–D62；辛普利丘、普鲁塔克、泰奥弗拉斯托斯保存）",
+          "text": "在 B8.50，女神断然收束真理之言，转而讲述凡人的意见，并坦承以下言辞乃**“欺骗性的秩序”**（kosmon emōn epeōn apatēlon）。凡人错在为感官世界确立了**两种对立形态（morphai）**来命名——轻盈温和、处处自同的**天火之光（Phōs）**与沉重致密、茫然无知的**暗夜（Nyx）**——而不知“其中之一本不该被单独立名”（B8.54）。然而在 B9–B19 残存诗行与 A 组见证中，女神依然借光与夜的均等混合构建了一套精密的经验宇宙论：宇宙由层层嵌套的火环与暗环（stephanai）组成，居中的女神掌管爱欲与万物交合（B12–B13）；月亮借反射太阳之光在夜间漫游（B14–B15，据称巴门尼德最早正确说明月光源自太阳且地球呈球形）；人类认知则取决于肢体中光与夜混合的比例（B16）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/parmenides/",
+          "readingNote": {
+            "title": "精读要点：既然意见是“欺骗性的”，巴门尼德为何花费全诗大篇幅讲宇宙论？",
+            "summary": "B8.50–B19 并非前后矛盾的草率拼接，而是巴门尼德展示“即便最优秀的感官宇宙学也仍根植于二元命名误区”的诊断书，同时意外包含领先时代的天文洞见。",
+            "location": "DK 28 B8.50–61（二元错误根源）、B12–B16（宇宙环带、月光反射与身体混合认知）",
+            "closeReading": "理解“意见之路”在全诗中的地位需厘清两项关键问题：1）**B8.54 的句法歧义**：“其中之一不该命名”既可解作“凡人不该把非存在伪装成第二种形态与存在并列”，也可解作“凡人不该把单一实在拆成对立二者”，二者都揭示了凡人宇宙论的根本谬误——将真实存在强行二元化，因而必然落入流变与虚妄；2）**为何仍要提供“最佳版本”的意见宇宙论？** 女神在 B8.60–61 解释道：“我将这整套看似恰当的秩序（diakosmos eoikōs）全盘告知于你，免得将来有任何凡人的见解压过你。”这表明巴门尼德对当时伊奥尼亚与毕达哥拉斯派天文学了如指掌（如 B14–B15 识别月光借日、A40a 识别晨星昏星同一），既在经验层面提供当时最整饬的自然解释，又在本体论层面冷静划定其终究只是次级、非必然的显象之学，直接启发柏拉图《蒂迈欧篇》将宇宙论定性为“可信之言（eikōs logos）”。",
+            "sources": [
+              {
+                "label": "SEP · Parmenides §5（The Cosmology）",
+                "url": "https://plato.stanford.edu/entries/parmenides/"
+              },
+              {
+                "label": "SEP · Plato's Timaeus",
+                "url": "https://plato.stanford.edu/entries/plato-timaeus/"
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
