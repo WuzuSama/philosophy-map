@@ -4,7 +4,8 @@
   "shortName": "卢卡奇",
   "latin": "György Lukács",
   "aliases": [
-    "卢卡奇"
+    "卢卡奇",
+    "乔治·卢卡奇"
   ],
   "born": 1885,
   "died": 1971,
@@ -12,82 +13,476 @@
   "era": "twentieth",
   "domain": "politics",
   "maturity": "deep",
-  "summary": "西方马克思主义的奠基人。卢卡奇把马克思的商品拜物教分析与马克斯·韦伯的合理化理论熔为一炉，提出“物化”概念与总体性辩证法，开启了以意识形态批判和文化分析为核心的西方马学传统。",
+  "summary": "西方马克思主义哲学传统的奠基人。早年受齐美尔、韦伯与新康德主义熏陶，在《小说理论》中以“先验的无家可归”诊断现代意义分裂；1918 年加入匈牙利共产党后写成《历史与阶级意识》，创造性地把马克思商品拜物教分析与韦伯合理化社会学熔铸为“物化”理论与总体性辩证法；晚年经 1967 年再版序言自我清算早期黑格尔式唯心倾向，转向以“劳动目的性设定”为轴心的《关于社会存在的本体论》。",
+  "scopeNote": "卢卡奇思想跨越前马克思主义美学、二十世纪二十年代革命辩证法、三五十年代现实主义文艺理论与晚年社会本体论四个阶段：① **早年悲剧与形式美学期（1908–1918）**：《心灵与形式》（1911）及《小说理论》（1916 刊、1920 成书，1962 年补序）以“形式/生命”张力和浪漫反资本主义立论；② **经典西方马克思主义转向期（1918–1928）**：论文集《历史与阶级意识》（1923，收录 1919–1922 年各篇，另有生前未刊辩护手稿《尾随主义与辩证法》约 1925）、《列宁》（1924）及因遭共产国际批判而转向妥协的《勃鲁姆提纲》（1928）；③ **苏联流亡与现实主义美学/反非理性主义期（1930–1956）**：《青年黑格尔》（1948 刊）、《理性的毁灭》（1954）与《历史小说》（1955），因政治气候与哲学反思转持列宁式反映论并严苛划分“辩证法 vs 资产阶级非理性主义”；④ **布达佩斯晚年本体论重构期（1957–1971）**：亲撰《〈历史与阶级意识〉1967 年新版序言》厘清对象化与异化，并留下逝后出版的巨著《关于社会存在的本体论》（1984–1986 德文完全本），孕育出阿格妮丝·赫勒等“布达佩斯学派”。",
   "source": "https://plato.stanford.edu/entries/lukacs/",
+  "additionalSources": [
+    {
+      "label": "SEP · Critical Theory (Frankfurt School)",
+      "url": "https://plato.stanford.edu/entries/critical-theory/"
+    },
+    {
+      "label": "SEP · Karl Marx",
+      "url": "https://plato.stanford.edu/entries/marx/"
+    },
+    {
+      "label": "SEP · Theodor W. Adorno",
+      "url": "https://plato.stanford.edu/entries/adorno/"
+    },
+    {
+      "label": "Marxists Internet Archive · Georg Lukács Archive",
+      "url": "https://www.marxists.org/archive/lukacs/index.htm"
+    }
+  ],
+  "corpus": {
+    "note": "德文标准汇编为 Luchterhand 出版社刊行的 17 卷本《卢卡奇全集》（Georg Lukács Werke，简称 GW，1962–1986，含未收全的早期德文稿与书信）：《历史与阶级意识》收于 GW 2（附 1967 年新版序言）；《青年黑格尔》收于 GW 8；《理性的毁灭》收于 GW 9；《审美特性》收于 GW 11–12；遗著《关于社会存在的本体论》分两卷收于 GW 13–14（含前论 Prolegomena）。《小说理论》通行 Cassirer 1920 初版与 Luchterhand 单行本（含 1962 年序）。英译通行 Anna Bostock 译《小说理论》（Merlin / MIT Press 1971）、Rodney Livingstone 译《历史与阶级意识》（Merlin / MIT Press 1971）及 David Fernbach 译《社会存在本体论》三卷选本（Merlin 1978–1980）；中文通行杜章智等译《历史与阶级意识》、燕宏远/李耕译《小说理论》、王玖兴译《青年黑格尔》与白锡堃等译《关于社会存在的本体论》。",
+    "references": [
+      {
+        "label": "SEP · Georg (György) Lukács 主条目",
+        "url": "https://plato.stanford.edu/entries/lukacs/"
+      },
+      {
+        "label": "Marxists.org · History and Class Consciousness (1923/1967)",
+        "url": "https://www.marxists.org/archive/lukacs/works/history/index.htm"
+      },
+      {
+        "label": "Marxists.org · The Theory of the Novel (1916/1920)",
+        "url": "https://www.marxists.org/archive/lukacs/works/theory-novel/index.htm"
+      },
+      {
+        "label": "Marxists.org · Lenin: A Study in the Unity of his Thought (1924)",
+        "url": "https://www.marxists.org/archive/lukacs/works/1924/lenin/index.htm"
+      }
+    ]
+  },
+  "keywords": [
+    "物化",
+    "总体性辩证法",
+    "商品拜物教",
+    "资产阶级二律背反",
+    "先验无家可归",
+    "对象化与异化",
+    "劳动目的性设定"
+  ],
   "featuredWorkTitles": [
-    "历史与阶级意识"
+    "小说理论",
+    "历史与阶级意识",
+    "关于社会存在的本体论"
   ],
   "themes": [
     {
       "id": "lukacs:theme:reification",
-      "title": "物化现象与资产阶级意识二律背反",
-      "guide": "在发达商品社会中，人与人的社会关系不仅在交换中表现为物与物的关系，更渗透进工厂分工、科层法制与哲学主客体分裂，造成全社会的“物化”意识。",
+      "title": "物化结构、合理化与资产阶级意识二律背反",
+      "guide": "将马克思《资本论》商品拜物教分析与韦伯工具合理化、齐美尔货币哲学相贯通，论证商品形式不仅扭曲经济分配，更扩张为支配现代工厂分工、科层行政与成文法制的全社会“对象性形式”。由此，近代哲学自康德“物自体”至黑格尔绝对精神始终无法弥合的主客裂隙与形式—内容二律背反，实质上是思想在“物化第二自然”面前的静观无力。",
       "workIds": [
         "lukacs:work:history-class-consciousness"
       ]
     },
     {
       "id": "lukacs:theme:totality",
-      "title": "总体性辩证法与无产阶级视角",
-      "guide": "正统马克思主义的精髓在于以辩证总体性把握历史过程；唯有处于商品化最底端又作为劳动主体的无产阶级，才可能突破孤立事实崇拜而实现主客体统一的历史自我意识。",
+      "title": "总体性辩证法、无产阶级立场与革命组织",
+      "guide": "针对第二国际实证主义与自然辩证法将马克思主义贬为机械决定论“社会学”的倾向，卢卡奇宣称“正统马克思主义专指方法上的辩证总体性”——唯有把孤立“事实”放回生成变化的历史总体中介之中才能突破拜物教假象。处于商品化最底端又作为劳动创造者的无产阶级，一旦经由先锋政党组织中介将潜在阶级意识转化为自为实践，便能担纲历史“同一主客体”。",
       "workIds": [
         "lukacs:work:history-class-consciousness"
       ]
     },
     {
       "id": "lukacs:theme:aesthetics-ontology",
-      "title": "小说理论与现实主义美学",
-      "guide": "早期从“先验的无家可归”诊断现代小说的形式史；后期倡导批判现实主义美学并晚年撰写《关于社会存在的本体论》。",
+      "title": "小说形式史、黑格尔辩证法重构与现实主义美学",
+      "guide": "前期《小说理论》对比古希腊史诗“整全封闭文明”与现代“被神遗弃世界”，借“先验的无家可归”与反讽机制梳理长篇小说的历史类型学；三十年代起清算早年激进唯心色彩后，卢卡奇转而借助斯密与黑格尔“对象化”研究写作《青年黑格尔》，倡导透过典型人物揭示社会历史总体动向的批判现实主义美学，并在《理性的毁灭》中极富争议地将尼采至海德格尔归入“非理性主义”谱系。",
       "workIds": [
         "lukacs:work:theory-of-novel",
+        "lukacs:work:young-hegel",
+        "lukacs:work:destruction-of-reason"
+      ]
+    },
+    {
+      "id": "lukacs:theme:social-being-ontology",
+      "title": "1967 年自我批判与社会存在本体论",
+      "guide": "晚年重审 1923 年名著时，卢卡奇在《1967 年新版序言》严厉反省当年将黑格尔式“对象化/外化”混同于资本主义历史“异化”且缺失“劳动”范畴的理论失误。在遗著《关于社会存在的本体论》中，他区分无机界、有机界与社会存在三层实在，论证人类“劳动”作为有意识的“目的性设定”如何撬动自然因果链条，成为一切语言、制度、价值与异化扬弃的本体论原型。",
+      "workIds": [
+        "lukacs:work:history-class-consciousness",
         "lukacs:work:social-being"
       ]
+    }
+  ],
+  "themeRelations": [
+    {
+      "from": "lukacs:theme:aesthetics-ontology",
+      "to": "lukacs:theme:reification",
+      "label": "历史化转换",
+      "note": "《小说理论》以“形式与生命撕裂”“第二自然”哀悼现代性意义失落；《历史与阶级意识》随即把这一美学—生存诊断落地为资本主义商品交换造就的“物化”社会病理。"
+    },
+    {
+      "from": "lukacs:theme:reification",
+      "to": "lukacs:theme:totality",
+      "label": "方法出路",
+      "note": "既然物化把流变社会过程切割为僵硬孤立事实并锁死资产阶级理性二律背反，突破口便只能在于方法上的“总体性辩证法”与结构上被迫越出直接性的“无产阶级立场”。"
+    },
+    {
+      "from": "lukacs:theme:totality",
+      "to": "lukacs:theme:social-being-ontology",
+      "label": "晚年纠偏",
+      "note": "1923 年将无产阶级高举为“历史同一主客体”潜藏着废除一切客观性的费希特式唯心隐患；晚年卢卡奇在 1967 序言与《社会存在本体论》中改以“劳动目的性设定”锚定主客辩证。"
+    },
+    {
+      "from": "lukacs:theme:aesthetics-ontology",
+      "to": "lukacs:theme:social-being-ontology",
+      "label": "本体奠基",
+      "note": "三四十年代《青年黑格尔》对黑格尔政治经济学阅读与劳动外化的挖掘，为晚年系统区分黑格尔“逻辑主义体系”与“真正过程本体论”提供了关键桥梁。"
     }
   ],
   "works": [
     {
       "id": "lukacs:work:theory-of-novel",
       "title": "小说理论",
-      "aliases": [],
+      "aliases": [
+        "Die Theorie des Romans",
+        "The Theory of the Novel"
+      ],
       "year": "1916/1920",
-      "maturity": "guided",
-      "description": "转向马克思主义前的美学名作，对比古希腊史诗的整全世界与现代小说在意义离散时代寻找总体的悲剧处境。",
-      "readingNote": null,
-      "sections": []
-    },
-    {
-      "id": "lukacs:work:history-class-consciousness",
-      "title": "历史与阶级意识",
-      "aliases": [],
-      "year": "1923",
       "maturity": "deep",
-      "description": "西方马克思主义开山之作，核心长文《物化与无产阶级意识》深刻影响了法兰克福学派与二十世纪社会批判理论。",
-      "source": "https://www.marxists.org/archive/lukacs/works/history/hcc05.htm",
-      "readingNote": null,
+      "description": "卢卡奇转向马克思主义前最重要的历史哲学与文体美学名作，副题《对大史诗形式的哲学历史考察》。全书在第一次世界大战的绝望氛围中写就，先对比古希腊荷马史诗“星空即地图”的整全文明与现代意义离散世界，将现代小说界定为“被神遗弃的世界之史诗”，进而从心灵与现实的不对称裂隙推导出“抽象理想主义”与“幻灭浪漫主义”两大现代小说形式类型。",
+      "attribution": "1914–1915 年海德堡时期撰写，1916 年初刊于《美学与一般艺术学杂志》，1920 年出单行本，1962 年加写著名再版序言",
+      "edition": "两部共九章（Part I Chs. 1–5; Part II Chs. 1–4）及 1962 年新版序言；Luchterhand 单行本；英译 Anna Bostock (Merlin 1971)",
+      "source": "https://www.marxists.org/archive/lukacs/works/theory-novel/index.htm",
+      "catalog": "https://plato.stanford.edu/entries/lukacs/",
+      "readingNote": {
+        "title": "全书导读：为什么一部讨论《堂吉诃德》与《情感教育》的文学理论，会成为整个西方马克思主义的问题起点？",
+        "summary": "卢卡奇从黑格尔美学“艺术形式即世界观历史形态的凝结”出发，把“小说何以取代史诗”改写为“现代人为何再也无法在现成制度中感到在家”的现代性诊断。",
+        "location": "Die Theorie des Romans, Vorwort (1962) & Teile I–II（1916/1920）",
+        "closeReading": "精读本书必须同时读透 1916 年文本本体与 1962 年回溯序言的双重张力：1）1914 年一战爆发触发了卢卡奇对“无可救药的欧洲现代文明”的深沉绝望，书中所称“第二自然”（由冰冷社会惯例与国家机器堆砌、却像死寂墓石般压在人心上的异己世界）直接奠定了后来《历史与阶级意识》“物化”理论的感性底稿——只不过当时他尚在康德伦理与黑格尔历史哲学之间摇摆，只能寄望陀思妥耶夫斯基式的“新时代来临”突破孤绝；2）在著名的 1962 年序言中，晚年卢卡奇虽坦承该书属“浪漫反资本主义”唯心美学，却又反唇相讥战后法兰克福学派（尤其阿多诺）宛如舒舒服服住进“深渊大旅馆”（Grand Hotel Abyss）——每晚一边享用美食音乐、一边优雅沉思绝望而拒不投身现实变革。",
+        "sources": [
+          {
+            "label": "SEP · Georg Lukács §2.3",
+            "url": "https://plato.stanford.edu/entries/lukacs/"
+          },
+          {
+            "label": "Marxists.org · The Theory of the Novel (1962 Preface & Text)",
+            "url": "https://www.marxists.org/archive/lukacs/works/theory-novel/preface.htm"
+          }
+        ]
+      },
       "sections": [
         {
-          "id": "lukacs:work:history-class-consciousness:sec:reification-analysis",
+          "id": "lukacs:work:theory-of-novel:sec:integrated-homelessness",
           "kind": "chapter",
-          "name": "物化现象与合理化计算",
-          "title": "《历史与阶级意识》物化现象与合理化计算",
-          "location": "《物化与无产阶级意识》第1节",
-          "text": "卢卡奇从商品拜物教出发，结合泰勒制分工与韦伯的科层计算分析，揭示工人乃至思想者如何在可量化、碎片化的机械系统中沦为冷漠旁观的客体。",
+          "name": "第 1 部第 1–3 章·整全文明、“先验的无家可归”与“第二自然”",
+          "title": "《小说理论》第 1 部第 1–3 章·整全文明、“先验的无家可归”与“第二自然”",
+          "location": "Part I Chs. 1–3（Bostock 1971:29–69）",
+          "text": "开篇即以诗哲合一的笔法勾勒“幸福时代”的古希腊史诗世界：“繁星闪耀的苍穹是一切可能行进路径的地图，星光把道路照亮。”在彼**整全文明**中，主体的内在灵魂与外在城邦伦理、本质与实存尚未撕裂，生命的意义就内在于生活本身，因此史诗英雄从不孤军奋战，他的命运即是共同体的命运。反观现代世界，康德把人抛入“应该”与“实存”的鸿沟，历史沦为失去了内在向导的离散场域，现代人陷入**先验的无家可归**（transzendentale Obdachlosigkeit）——人所栖居的现代法律、职业与习俗不再是心魂家园，而凝固为僵硬冷漠的**第二自然**（zweite Natur）。小说由此成为“无神时代（被上帝遗弃的世界）的史诗”：英雄不再天生拥有意义，只能以孤独“问题个人”（problematisches Individuum）的姿态踏上寻找失落总体的漫长漫游。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://www.marxists.org/archive/lukacs/works/theory-novel/ch01.htm",
+          "readingNote": {
+            "title": "精读要点：区分“浪漫怀旧希腊”的表层修辞与“第二自然”的现代性批判潜能",
+            "summary": "卢卡奇在 1962 年序言曾自批此书带着浓厚的黑格尔—席勒式理想化古希腊色彩，但“第二自然”与“形式必须反讽自我”的洞察却直击现代性核心。",
+            "location": "Part I Chs. 1–2 & Ch. 5（Bostock 1971:29–69, 84–93）",
+            "closeReading": "细读第 1 部要抓住两层关键转折：1）**史诗 vs 小说的“传记形式”与“反讽”**：古希腊史诗既无始亦无终、靠宇宙神意织就完整挂毯；现代小说既无法依托现成社会提供总体性，只好借个体主角的一生（传记形式）强行拼起世界边界，又必须借作者的**反讽**（Ironie）不断戳破主角妄图以主观理想硬塞世界的自欺——反讽既是现代作者的自我克制，也是在神隐时代仍能瞥见客观意义缺席的唯一透镜；2）**从“第二自然”到《历史与阶级意识》**：在 Ch. 2（p. 62–64），卢卡奇把现代人造习惯制度比作“死去的墓冢”，人造的东西反过来像不可抗拒的自然规律统治人——五年后他在马克思商品拜物教里认出了这具“第二自然”的真实经济骨架。",
+            "sources": [
+              {
+                "label": "Marxists.org · Ch. 1 Integrated Civilisations",
+                "url": "https://www.marxists.org/archive/lukacs/works/theory-novel/ch01.htm"
+              },
+              {
+                "label": "Marxists.org · Ch. 2 Philosophy of the History of Forms",
+                "url": "https://www.marxists.org/archive/lukacs/works/theory-novel/ch02.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lukacs:work:theory-of-novel:sec:abstract-idealism-disillusion",
+          "kind": "chapter",
+          "name": "第 2 部·“抽象理想主义”与“幻灭浪漫主义”的形式类型学",
+          "title": "《小说理论》第 2 部·“抽象理想主义”与“幻灭浪漫主义”的形式类型学",
+          "location": "Part II Chs. 1–4（Bostock 1971:97–153）",
+          "text": "既然现代小说的内在动力是主体灵魂与外在世界的不匹配，第 2 部据此将十九世纪以前的小说划分为两大不对称类型。第一型为**抽象理想主义**（der abstrakte Idealismus），以塞万提斯《堂吉诃德》和巴尔扎克为典范：主人公的灵魂比外部世界“狭窄”却又执拗狂热，他把大脑里固化的骑士信条或野心绝对化，不管不顾地向庸俗而复杂的社会猛冲，在滑稽惨败中反向照亮理想与现实的惨烈脱节。第二型为**幻灭的浪漫主义**（die Desillusionsromantik），在福楼拜《情感教育》达至顶峰：灵魂比现实更“宽广”、更敏感丰盈，面对无可渗透的世俗机械秩序干脆放弃外部行动，缩回孤立的内心记忆与虚无哀愁；而**时间**在《情感教育》中首次跃升为真正的小说结构原则——不再带来成就，而是借冷酷流逝让一切理想无声风化。书末展望歌德《威廉·迈斯特》的勉强妥协及托尔斯泰、陀思妥耶夫斯基能否越出小说框格、重返新史诗的悬问。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/archive/lukacs/works/theory-novel/index.htm",
+          "readingNote": {
+            "title": "精读要点：从“时间如何取代情节成为主角”看福楼拜与现代小说的哲学转向",
+            "summary": "“抽象理想主义”尚能靠堂吉诃德愚蠢而高贵的行动推开叙事，“幻灭浪漫主义”却发现外部社会已密不透风，唯有借绵延耗损的“时间”见证主体沦落。",
+            "location": "Part II Chs. 1–3（Bostock 1971:97–131；尤其 Ch. 3 论《情感教育》与时间）",
+            "closeReading": "第 2 部 Ch. 3 对福楼拜《情感教育》的分析被本雅明、阿多诺与杰姆逊（Fredric Jameson）奉为现代文学理论高峰：1）在巴尔扎克笔下，社会还残留着冒险家可搏击的隙缝；到 1848 年革命挫败后的福楼拜那里，一切浪漫激情皆在平庸日常和官僚时间里悄然磨损，“没有高潮、只有漫长失望的时间本身”成了文学形式；2）对照卢卡奇后来 1930 年代《历史小说》与批判现实主义论，可见他在青年与晚年之间的深刻连贯与裂变——青年卢卡奇把陀思妥耶夫斯基当作超越小说形式的“新世界先声”，中年马克思主义卢卡奇则更推崇巴尔扎克与托马斯·曼式客观揭示社会阶级动力的现实主义，反倒严厉批评晚期现代主义（如卡夫卡早期或乔伊斯）沉溺碎片而放弃总体视角。",
+            "sources": [
+              {
+                "label": "SEP · Georg Lukács §2.3",
+                "url": "https://plato.stanford.edu/entries/lukacs/"
+              },
+              {
+                "label": "Marxists.org · Theory of the Novel Index",
+                "url": "https://www.marxists.org/archive/lukacs/works/theory-novel/index.htm"
+              }
+            ]
+          }
         }
       ]
     },
     {
+      "id": "lukacs:work:history-class-consciousness",
+      "title": "历史与阶级意识",
+      "aliases": [
+        "Geschichte und Klassenbewußtsein",
+        "History and Class Consciousness"
+      ],
+      "year": "1923",
+      "maturity": "deep",
+      "description": "二十世纪西方马克思主义的开山经典，副题《马克思主义辩证法研究》。全书汇集卢卡奇 1919 至 1922 年间撰写并修订的八篇论文，在马克思《1844 年经济学哲学手稿》尚未面世的时代，单凭重读《资本论》商品拜物教与黑格尔哲学，石破天惊地铸造出“物化”“总体性”“阶级意识赋格”等核心范畴，既遭 1924 年共产国际点名批判，又直接催生了法兰克福批判理论与当代立场认识论。",
+      "attribution": "1919–1922 年所撰八篇独立论文经大幅修订结集而成（1923 年柏林 Malik 出版社初版；1967 年作者亲撰重要新版序言后重刊于 GW 2）",
+      "edition": "1967 年序、1922 年初版序及八篇正文；GW 2；英译 Rodney Livingstone (Merlin / MIT Press 1971)",
+      "source": "https://www.marxists.org/archive/lukacs/works/history/index.htm",
+      "catalog": "https://plato.stanford.edu/entries/lukacs/",
+      "readingNote": {
+        "title": "全书导读：在《1844 年手稿》尚未出土的 1923 年，卢卡奇如何“用黑格尔读活《资本论》”？",
+        "summary": "全书不是体系专著而是带有明显内部演进的八篇论文合集：既猛烈反击第二国际“把马克思主义变成实证经济学定律”的庸俗化，又在 1967 年遭作者本人严肃反思。",
+        "location": "Geschichte und Klassenbewußtsein, GW 2（1967 Preface ix–xl; Text 1–342）",
+        "closeReading": "阅读《历史与阶级意识》须防一概而论的静态理解，重点把握三重历史语境：1）全书各篇写作跨越卢卡奇从卢森堡式群众自发论向列宁式先锋党组织论摸索的四年（1919《什么是正统马克思主义？》至 1922《组织问题方法论》），并非铁板一块；2）全书于 1924 年遭季诺维也夫在共产国际五大公开点名谴责为“修正主义唯心论”，卢卡奇此后长期禁止重版，直到 1967 年才借新版长序全面辨析得失；3）其理论生命力在欧美持久发酵：阿多诺、霍克海默与马尔库塞在 1923 年“马克思主义工作周”即受其震动，连后来反对“同一主客体”的法兰克福学派与女性主义立场认识论（standpoint theory）皆以该书为对话起点。",
+        "sources": [
+          {
+            "label": "SEP · Georg Lukács §3 & §4.1",
+            "url": "https://plato.stanford.edu/entries/lukacs/"
+          },
+          {
+            "label": "Marxists.org · History and Class Consciousness Index",
+            "url": "https://www.marxists.org/archive/lukacs/works/history/index.htm"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "lukacs:work:history-class-consciousness:sec:orthodox-marxism",
+          "kind": "chapter",
+          "name": "第 1 篇《什么是正统马克思主义？》·方法论与总体性辩证法",
+          "title": "《历史与阶级意识》第 1 篇《什么是正统马克思主义？》·方法论与总体性辩证法",
+          "location": "第 1 篇（1919/1922；Livingstone 1971:1–26；尤注 6 评恩格斯）",
+          "text": "开卷首篇即掷出思想史名言：假设最新研究推翻了马克思的每一条具体经济或历史论断，一个严肃的“正统”马克思主义者依然可以毫无保留地接受，因为**马克思主义中的“正统”仅仅指涉方法**——即作为历史生成过程的唯物辩证法。正是在著名的脚注 6 与正文中，卢卡奇把批判矛头指向恩格斯《反杜林论》与第二国际的“自然辩证法”传统：辩证法的决胜要素在于**主客体相互作用、理论与实践的统一以及部分与整体的历史中介**；如果像恩格斯那样将辩证法套用到缺乏自觉主客互动的无机自然界，并把工业实验当作“实践”范本，反而会滑回机械实证观察。真正区分马克思主义与资产阶级科学（包括经济学与实证社会学）的，不是经济动机优先性，而是**总体性（Totalität）范畴对“孤立事实拜物教”的统治**。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/archive/lukacs/works/history/orthodox.htm",
+          "readingNote": {
+            "title": "精读要点：为什么崇拜“赤裸裸的客观事实”本身就是最精致的资产阶级意识形态？",
+            "summary": "孤立抽离历史生成过程的“客观事实”（比如当前工资率、股市行情、科层数据）之所以看似中立自然，恰因它抹掉了造就它的整个社会关系总过程。",
+            "location": "What is Orthodox Marxism?（Livingstone 1971:1–26；尤其 pp. 1–10 论事实与总体性）",
+            "closeReading": "细读首篇需抓紧两处理论锋芒：1）**“正统即方法”不是折衷主义**：卢卡奇并非鼓励抛弃马克思《资本论》的具体剥削分析，而是要打破第二国际把历史唯物主义变成类似达尔文进化论或天文学公式的“铁律宿命论”（若资本主义必然自动崩溃，革命主体意识就成了多余配件）；2）**历史史上极具爆炸性的注 6（对恩格斯的批判）**：卢卡奇指出，恩格斯把自然界里的量变质变、否定之否定当作一切辩证法的母本，又在《费尔巴哈论》里把“工业和实验”当成驳倒康德物自体的“实践”，实则工业实验恰恰是最纯正的静观态度（只控制孤立变量以顺从自然必然性），与工人阶级突破社会全体系异化的革命实践迥然不同——这一论断直接开启了此后一百年“马克思 vs 恩格斯”的西方马克思主义大论战。",
+            "sources": [
+              {
+                "label": "Marxists.org · What is Orthodox Marxism?",
+                "url": "https://www.marxists.org/archive/lukacs/works/history/orthodox.htm"
+              },
+              {
+                "label": "SEP · Georg Lukács §3.3",
+                "url": "https://plato.stanford.edu/entries/lukacs/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lukacs:work:history-class-consciousness:sec:reification-analysis",
+          "kind": "chapter",
+          "name": "第 5 篇第 1–2 节·物化现象、合理化计算与资产阶级思想二律背反",
+          "title": "《历史与阶级意识》第 5 篇第 1–2 节·物化现象、合理化计算与资产阶级思想二律背反",
+          "location": "《物化与无产阶级意识》第 1–2 节（Livingstone 1971:83–149）",
+          "text": "作为全书心脏长文的前两部，卢卡奇从马克思《资本论》第一卷第一章“商品拜物教”出发，追问当**商品形式不再只是局部现象而成为整个社会的普遍主导范畴**时发生了什么：客观上，工业流水线（泰勒制）与韦伯揭示的可计算科层体制，将昔日有机的劳动过程拆碎为可精确测算、彼此孤立的原子工序与形式成文法条；主观上，不仅工人的劳动力和心理资质变成了可被出卖的异己“物件”，连思想者也被驯化为面对“物化第二自然”铁律束手无策的**静观（Kontemplation）旁观者**。第 2 节据此展开思想史上最震撼的唯物主义哲学史解剖——**资产阶级思想的二律背反**：从笛卡尔、斯宾诺莎到康德的“物自体（Ding an sich）”与费希特、黑格尔的奔突，近代理性主义一方面高傲宣布“只有我们自己形式建构的才算理性知识”，另一方面却在遭遇无法被数学形式吞尽的“质性内容”与社会危机总规律时彻底撞墙，只能要么把内容贬为不可知物自体，要么借费希特个体伦理意志或席勒审美游戏虚幻弥补。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/archive/lukacs/works/history/hcc05.htm",
+          "readingNote": {
+            "title": "精读要点：从康德“物自体”到危机失控——为什么局部越高度精密合理，整体就越彻底非理性？",
+            "summary": "物化社会最诡异的悖论是“局部极限可计算性”与“整体不可知性”共生：每座工厂、每条法律都精准如钟表，整个市场与危机却如狂暴天灾般无人可控。",
+            "location": "Reification I (pp. 83–110) & II. Antinomies of Bourgeois Thought (pp. 110–149)",
+            "closeReading": "精读第 1–2 节务必打通经济、法学与纯哲学认识论三层结构：1）**新康德主义“对象性形式（Gegenständlichkeitsform）”的社会历史化**：卢卡奇保留了康德“经验由范畴形式综合”的先验洞见，但指出支配资本主义体验的根本范畴不是永恒人类知性，而是历史性的**商品价值形式**；2）**部分合理性 vs 总体非理性（pp. 98–110）**：资产阶级经济学和形式实证法学只能研究“局部系统在假定前提不变下的可计算规律”，一旦追问这些前提（如财产制度或周期性大萧条）本身的社会历史生成，它们就不得不将其排除在科学门外——这与康德面对自在内容界限而停步在“物自体”完全同构；3）**为何黑格尔走得最近却仍跌落神话？**第 2 节末指出黑格尔发现了“主体—客体在具体历史过程里互相产生”，却因为找不到现实历史主体而编造了凌驾人间的“世界精神”（Weltgeist）。",
+            "sources": [
+              {
+                "label": "Marxists.org · The Phenomenon of Reification",
+                "url": "https://www.marxists.org/archive/lukacs/works/history/hcc05.htm"
+              },
+              {
+                "label": "Marxists.org · Antinomies of Bourgeois Thought",
+                "url": "https://www.marxists.org/archive/lukacs/works/history/lukacs1.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lukacs:work:history-class-consciousness:sec:proletariat-standpoint",
+          "kind": "chapter",
+          "name": "第 5 篇第 3 节与第 8 篇·无产阶级立场、同一主客体与组织中介",
+          "title": "《历史与阶级意识》第 5 篇第 3 节与第 8 篇·无产阶级立场、同一主客体与组织中介",
+          "location": "《物化与无产阶级意识》第 3 节（1971:149–222）与第 8 篇（295–342）",
+          "text": "面对资产阶级思想在理论和现实中双双困在“直接性”牢笼，第 3 节追问突破物化认识论的阶级立足点究竟何在。资本家与工人同样身处商品世界，但**资产阶级在结构上乐意安居于商品表层直接性中**（把利润与市场等价看作自然赐予而自以为自由）；反之，**无产阶级**作为将自身活生生时间出卖为商品的特殊客体，其生存本身即为物化痛苦的活体见证——当工人意识到自己的劳动力正是价值与社会总关系的活源泉，同时又是这个被物化客体的创造者时，无产阶级便拥有了**从内部刺穿直接性假象的认识论优势**，有望升华为克服主客撕裂的**历史同一主客体（das identische Subjekt-Objekt der Geschichte）**。然而“赋格班级意识”（zugerechnetes Klassenbewußtsein，由历史处境客观推导出的应有认识）绝非自发涌现，第 8 篇《组织问题的方法论》遂以列宁式革命政党为不可或缺的中介环节，防堵工人心理陷入经济主义短视与盲动幻想。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/archive/lukacs/works/history/hcc07_1.htm",
+          "readingNote": {
+            "title": "精读要点：“赋格意识”不是替工人包办独裁的借口，也潜藏着把党等同于绝对精神的危险张力",
+            "summary": "卢卡奇严厉区分工人“实际经验心理意识”与“从社会结构总体位置客观赋予的阶级意识”，这一洞见既开启当代立场认识论，也引发了最持久的哲学批评。",
+            "location": "The Standpoint of the Proletariat (1971:149–222) & Class Consciousness (46–82)",
+            "closeReading": "细读第 3 节与第 8 篇（及第 3 篇《阶级意识》）须注意两项重大哲学争议：1）**对当代立场认识论（Standpoint Epistemology）的深远启发**：如弗雷德里克·詹姆逊与女权主义哲学家南希·哈特索克指出，卢卡奇绝不是说“穷人天生每句话都比富人正确”，而是论证受压迫者的结构性位置迫使他们若想改善处境就必须看穿支撑压迫体系的隐秘整体结构；2）**“同一主客体”的哲学越界隐患**：阿多诺（《否定的辩证法》）、默洛-庞蒂与后来的卢卡奇自己都发现，一旦宣称无产阶级（进而变成代表无产阶级的先锋党）就是历史中消除一切客体异质性的“同一主客体”，不仅在哲理上倒退回黑格尔绝对观念论与费希特主观唯心论，在政治上也极易为党凌驾于真实工人经验之上的唯意志替代主义开路。",
+            "sources": [
+              {
+                "label": "Marxists.org · The Standpoint of the Proletariat",
+                "url": "https://www.marxists.org/archive/lukacs/works/history/hcc07_1.htm"
+              },
+              {
+                "label": "SEP · Georg Lukács §3.2 & §4.1",
+                "url": "https://plato.stanford.edu/entries/lukacs/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lukacs:work:history-class-consciousness:sec:preface-1967",
+          "kind": "chapter",
+          "name": "1967 年新版序言·对象化与异化的界分及早期唯心倾向的自我批判",
+          "title": "《历史与阶级意识》1967 年新版序言·对象化与异化的界分及早期唯心倾向的自我批判",
+          "location": "1967 年新版序言（GW 2:11–41；Livingstone 1971:ix–xl）",
+          "text": "沉寂四十余年后，年逾八旬的卢卡奇在允许全集重印之际亲自写下长达三十余页的《1967 年序言》，对青年名著展开既珍视又毫不留情的哲学解剖。他承认 1923 年著作在反击第二国际宿命论、重新聚焦马克思“异化/物化”概念方面具有划时代预见力（甚至在 1930 年首次读到刚出土的《1844 年手稿》时曾深受震撼）；然而全书犯下了三重相互关联的根本偏差：第一，**“比黑格尔还要黑格尔”**地试图靠革命主体消灭一切外在客观性；第二，受黑格尔《精神现象学》误导，将人类任何生产性活动都必需的**对象化（Vergegenständlichung）与外化（Entäußerung）混同于特定历史剥削条件下的异化（Entfremdung）**——仿佛只要人在世上制造出一件作品或社会制度就是堕落；第三，全书致命地**缺失“劳动”作为人与自然物质变换基础的本体论范畴**，从而悬空了主客体之间的客观辩证。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/archive/lukacs/works/history/lukacs67.htm",
+          "readingNote": {
+            "title": "精读要点：如何辨别《1967 序言》中哪些是迫于冷战政治风向的“违心检讨”，哪些是直击要害的“真哲学反思”？",
+            "summary": "不能因为该序言包含顺应东欧官方话语的套话（如自责低估列宁反映论），就抹杀“区分对象化与异化”这一救活晚年马克思主义本体论的精准一刀。",
+            "location": "Preface to the New Edition (1967), Livingstone pp. ix–xl（尤 xxii–xxvi）",
+            "closeReading": "对照 1967 年序言（尤其 p. xxiii–xxv）与《1844 年经济学哲学手稿》及晚年《社会存在本体论》，可清晰剥离两层价值：1）**外在政治表态层面**：序言对所谓“20 年代弥赛亚式宗派主义”的政治检讨，以及把反映论说成天经地义的几处段落，明显残留着几十年莫斯科意识形态压力烙印（学者如 Löwy 与 López 曾质疑卢卡奇对青年自己的自我否定走过了头）；2）**不可替代的哲学澄清层面**：倘若像 1923 年那样把一切“对象性”本身都等同于该被革命彻底收回主体怀抱的“物化”，那岂不是连共产主义社会的公共法律、技术机器和艺术作品都要一起消灭、退回赤裸的主体全能幻想？1967 序言精准点明“只有当对象化了的社会形式使人的本质与其存在陷入冲突时才发生异化”——这直接为同时撰写的《社会存在本体论》扫清了地基。",
+            "sources": [
+              {
+                "label": "Marxists.org · 1967 Preface to History and Class Consciousness",
+                "url": "https://www.marxists.org/archive/lukacs/works/history/lukacs67.htm"
+              },
+              {
+                "label": "SEP · Georg Lukács §4.1",
+                "url": "https://plato.stanford.edu/entries/lukacs/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "lukacs:work:young-hegel",
+      "title": "青年黑格尔：关于辩证法和经济学的关系",
+      "aliases": [
+        "Der junge Hegel",
+        "The Young Hegel"
+      ],
+      "year": "1948",
+      "maturity": "guided",
+      "description": "卢卡奇 1938 年莫斯科完成、1948 年正式出版的哲学史巨著，颠覆将青年黑格尔浪漫化为“非理性主义神学家”的狄尔泰传统。全书细考伯尔尼、法兰克福与耶拿手稿，揭示黑格尔恰因深入研读詹姆斯·斯图亚特与亚当·斯密政治经济学，才在“需要、劳动与外化”的现实社会矛盾中铸造出辩证法，但最终又在《精神现象学》里将劳动外化与异化重新吞回绝对观念。",
+      "edition": "四大部分；GW 8；英译 Rodney Livingstone (Merlin 1975)",
+      "source": "https://plato.stanford.edu/entries/lukacs/",
+      "readingNote": {
+        "title": "导读提示：为什么流亡莫斯科的卢卡奇要花十年写一本厚厚的《青年黑格尔》？",
+        "summary": "表面是考证 1800 年前后的青年黑格尔，实则是用哲学史实证方式回答“黑格尔辩证法从何而来”，暗中捍卫马克思主义与德国古典哲学的理性亲缘、抵制法西斯与日丹诺夫教条。",
+        "location": "Der junge Hegel（1938/1948；GW 8）",
+        "closeReading": "在 1930–1940 年代纳粹学者与苏联部分教条派双双把黑格尔或划为神秘主义或划为德意志国家主义先驱的夹缝中，卢卡奇依托刚刚公开的《耶拿体系草稿》与《1844 年手稿》证明：黑格尔之所以能跳出康德与费希特的主观反思僵局，正因为他把英国古典政治经济学中的“市民社会矛盾”与“工具—劳动中介”引进了德国哲学（见第 3 部论“绝对伦理与市民社会”及第 4 部论《精神现象学》“外化”概念的二重性）。",
+        "sources": [
+          {
+            "label": "SEP · Georg Lukács §4.2",
+            "url": "https://plato.stanford.edu/entries/lukacs/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "lukacs:work:destruction-of-reason",
+      "title": "理性的毁灭",
+      "aliases": [
+        "Die Zerstörung der Vernunft",
+        "The Destruction of Reason"
+      ],
+      "year": "1954",
+      "maturity": "guided",
+      "description": "卢卡奇争议最烈却又绕不过去的巨型意识形态批判史，副题《非理性主义从谢林到希特勒的道路》。他试图运用“内在批判”追踪德国哲学何以在十九至二十世纪逐步堕入纳粹法西斯主义的思想土壤，把谢林晚期、叔本华、克尔凯郭尔、尼采、狄尔泰、斯宾格勒直到海德格尔串成一条“资产阶级非理性主义”防线，虽在批判海德格尔非历史性方面颇具洞见，却因冷战教条粗暴将一切非马克思主义哲学一网打尽而饱受批评。",
+      "edition": "七章及《跋》（1954 年柏林 Aufbau 初版；GW 9）",
+      "source": "https://plato.stanford.edu/entries/lukacs/",
+      "readingNote": {
+        "title": "导读提示：怎样客观评估《理性的毁灭》这部被乔治·利希特海姆称为“卢卡奇写得最糟的书”？",
+        "summary": "全书一方面敏锐拷问哲学家的抽象“生命/直觉/命运”话语如何被历史政治危机挪用，另一方面却在冷战《跋》里把罗素、维特根斯坦与实用主义也统统判为替帝国主义效劳，教条主义痕迹极重。",
+        "location": "Die Zerstörung der Vernunft（GW 9；1954）",
+        "closeReading": "SEP 指出不可简单全盘否定或全盘照收此书：其中对十九世纪德国从 1848 年革命挫败到帝国主义扩张的意识形态氛围、以及对海德格尔把“历史性”抽离阶级社会矛盾的尖锐剖析，其实与阿多诺《本真性的行话》多有暗合；然而卢卡奇以“唯物辩证法 vs 资产阶级非理性主义”二元大棒粗暴抹平克尔凯郭尔、尼采与现代分析哲学的思想复杂性，不仅丧失早期文本的细腻穿透，也暴露了他在冷战斯大林晚期话语下的重大哲学倒退。",
+        "sources": [
+          {
+            "label": "SEP · Georg Lukács §4.2",
+            "url": "https://plato.stanford.edu/entries/lukacs/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
       "id": "lukacs:work:social-being",
       "title": "关于社会存在的本体论",
-      "aliases": [],
+      "aliases": [
+        "Zur Ontologie des gesellschaftlichen Seins",
+        "The Ontology of Social Being"
+      ],
       "year": "1971/1984",
-      "maturity": "guided",
-      "description": "晚年宏篇，以劳动作为目的性设定为枢纽，重建马克思主义的社会存在本体论基础。",
-      "attribution": "遗稿整理出版",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "卢卡奇晚年倾注最后心血的宏大未定稿体系巨著（1964–1971 撰于布达佩斯）。面对认识论中心主义在当代马克思主义与实证科学中的危机，他呼吁哲学重返历史过程的“本体论”地基：区分无机、有机与社会三个层累进化的存在领域，先清理黑格尔与马克思的本体论原则，进而在第二部系统阐发“劳动”“再生产”“观念之物与意识形态”以及“异化”四大核心问题丛。",
+      "attribution": "晚年遗稿整理出版：1964–1971 年撰写未及最终定稿，1970 年代起先行单刊部分英德文本，1984–1986 年完整收入 Luchterhand 版 GW 13–14（含后补《导论 Prolegomena》）",
+      "edition": "前论《导论》（Prolegomena）与两大部分（Teil I 思想史清理；Teil II 四大问题丛：劳动、再生产、观念之物与意识形态、异化）；GW 13–14；英译 David Fernbach (Merlin 1978–1980 三卷)",
+      "source": "https://plato.stanford.edu/entries/lukacs/",
+      "catalog": "https://www.marxists.org/archive/lukacs/index.htm",
+      "readingNote": {
+        "title": "全书导读：晚年卢卡奇为什么要抛开单纯的“认识论”，重启一部“社会存在本体论”？",
+        "summary": "只要仍停留在“主观意识如何反映客观世界”的认识论提问方式，马克思主义就会在实证论与主观唯心论之间来回打转；唯有先追问“人类社会这种存在究竟如何借劳动生成”，认识、价值与自由才落到实地。",
+        "location": "Zur Ontologie des gesellschaftlichen Seins（GW 13–14）",
+        "closeReading": "本书虽行文繁冗重复且明显受限於晚年未能全面追踪当代英美与欧陆新哲学进展，但战略眼光极为宏大：1）通过把一切存在界定为“不可逆转的历史过程复合体”，它正面迎击哈特曼（Nicolai Hartmann）与海德格尔式非历史本体论，又挣脱苏联教科书把物质世界缩成几条死板公式的“辩证唯物论教条”；2）第二部把“劳动”放在“再生产、意识形态、异化”之前作为发端，使主体意识、语言规范与道德选择不再是飘浮在经济基础之上的神秘“副现象”，而是被纳入人类通过劳动改变自然与自我的实在本体结构中；3）末章《异化》重拾人性潜能全面发展理想，成为卢卡奇留给布达佩斯学派民主社会主义伦理学的最后遗嘱。",
+        "sources": [
+          {
+            "label": "SEP · Georg Lukács §4.3",
+            "url": "https://plato.stanford.edu/entries/lukacs/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "lukacs:work:social-being:sec:hegel-marx-layers",
+          "kind": "chapter",
+          "name": "第 1 部·存在的三个层次与黑格尔“逻辑主义 vs 真正本体论”",
+          "title": "《关于社会存在的本体论》第 1 部·存在的三个层次与黑格尔“逻辑主义 vs 真正本体论”",
+          "location": "Teil I Chs. 3–4（GW 13:469–695；Fernbach 1978 Vols. 1–2）",
+          "text": "第 1 部（尤其探讨黑格尔与马克思的第 3–4 章）立起全书两道本体论骨架。首先，世界实在呈现出从**无机存在**、**有机生命**到**社会存在（gesellschaftliches Sein）**的三层渐次跃迁结构：高层次绝对以低层次物质规律为前提条件而不可悬空脱离，却又生发出无法还原为物理化学或纯生物学的全新社会规定性——而且在三个层次中，表面看似凝固的“物体”实质上皆是相互纠缠、不可逆转的**过程（Prozeß）与时间历史性**。其次，卢卡奇以精准的外科手术剖开黑格尔体系内部的撕裂：一方面是极具穿透力的**黑格尔“真正本体论”**（抓住了社会矛盾动态与辩证否定中介），另一方面却被**黑格尔“逻辑主义（Logizismus）”**（强行把逻辑概念范畴的推演顺序凌驾于现实存在进程之上、强造同一主客体）窒息；唯有马克思把历史社会生产恢复为根基，才完成了向过程本体论的彻底转换。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/lukacs/",
+          "readingNote": {
+            "title": "精读要点：从“逻辑主义压倒本体论”看晚年卢卡奇如何自省青年时代的黑格尔主义遗留",
+            "summary": "一旦概念逻辑压过真实历史本体，哲学就会误以为思想体系能预先替复杂偶然的历史算好终点——黑格尔如此，1923 年版《历史与阶级意识》亦曾不自觉滑入此坑。",
+            "location": "Hegels falsche und echte Ontologie (GW 13:469–558); Marxsche Ontologie (559–695)",
+            "closeReading": "精读第 1 部黑格尔章与马克思章，可清楚看见晚年卢卡奇如何跟青年自己完成理论闭环：1）黑格尔之所以不得不把理性实体化为吞没差异的“逻辑学”，正因为德国工业滞后使他看不清市民社会通过现实物质劳动实现转化的途径，只好在头脑概念里“提前和解”；2）马克思确立的不是什么“排除意识能动性的唯物质决定论”，而是一种承认“在复杂过程复合体中既有必然主导倾向、又容许不同局部交互作用与非同时性”的开放历史本体论。",
+            "sources": [
+              {
+                "label": "SEP · Georg Lukács §4.2–4.3",
+                "url": "https://plato.stanford.edu/entries/lukacs/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lukacs:work:social-being:sec:labour-teleology",
+          "kind": "chapter",
+          "name": "第 2 部第 1 篇《劳动》·目的性设定作为社会实践与价值生成原型",
+          "title": "《关于社会存在的本体论》第 2 部第 1 篇《劳动》·目的性设定作为社会实践与价值生成原型",
+          "location": "Teil II Ch. 1 Die Arbeit（GW 14:9–180；Fernbach 1980 Vol. 3）",
+          "text": "第 2 部首章《劳动》是晚年卢卡奇最具独创性的哲学贡献。与严格遵循盲目因果律的无机和有机自然不同，唯有进入社会存在领域，才随着人类的**劳动（Arbeit）**首次诞生出真正的**目的性设定（teleologische Setzung）**：工匠在挥斧之前先在观念中设定制造石斧或房屋的理想目的，仔细甄选探索物理自然因果链中的合适材料与力学路径，在**各种可能替代方案（Alternativen）**中做出抉择并将其投入自然界启动新的因果连锁。正因目的可能达成也可能失败，人类世界第一次真正诞生出客观的**“成功/失败”“有价值/无价值”规范尺度**！在此原型之上，语言与社会制度进一步演进为“**间接目的性设定**”——不再直接劈砍木石，而是旨在促使他人去共同行动与协作，但归根到底仍不能脱离劳动的物质中介，同时人类通过这种社会性自我塑造把“人”真正从类存在（Gattungswesen）中解放出来。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/lukacs/",
+          "readingNote": {
+            "title": "精读要点：“目的性设定”如何既拒绝宗教/黑格尔式的宇宙总目的论，又驳倒机械决定论？",
+            "summary": "历史和宇宙本身并没有预设神意目的地；人类“目的性”严格只存在于一个个有意识改变自然材料、并在替代方案之间做选择的有限社会实践（劳动）之中。",
+            "location": "Die Arbeit (GW 14:9–180；尤其 teleologische Setzung 12–65；间接目的性设定 165–176)",
+            "closeReading": "细读《劳动》章要抓住两项深层辩证：1）**因果性 vs 目的论的新型共存**：马克思在《资本论》第五章曾用“最蹩脚的建筑师比最灵巧的蜜蜂高明在于预先在头脑中建好房子”来刻画劳动；卢卡奇据此将黑格尔当年局限在宇宙精神里的“目的论”彻底拉回地面——人绝不可能违背自然因果律（恰恰相反，人越深入认识客观因果律就越能把自然力“安插”进自己的目的方案里）；2）**语言、制度、异化与“个人主体重返视野”**：随“间接目的性设定”扩展为政治权力、文化意识形态与劳动分工，人类固然极大拓展了类能力（species-capacities），却也可能因社会体制僵化而把个体压扁成只能片面应付专门职能的“单一特殊性个人”（GW 14:530）——故《社会存在本体论》晚年呼唤克服异化必须结合社会结构民主改造与个体完整人格的主动觉醒。",
+            "sources": [
+              {
+                "label": "SEP · Georg Lukács §4.3",
+                "url": "https://plato.stanford.edu/entries/lukacs/"
+              },
+              {
+                "label": "Marxists.org · Georg Lukács Archive",
+                "url": "https://www.marxists.org/archive/lukacs/index.htm"
+              }
+            ]
+          }
+        }
+      ]
     }
-  ],
-  "themeRelations": []
+  ]
 }

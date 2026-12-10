@@ -1034,7 +1034,8 @@ window.philosophyAtlasData = {
       "shortName": "阿尔都塞",
       "latin": "Louis Althusser",
       "aliases": [
-        "阿图塞"
+        "阿图塞",
+        "路易·阿图塞"
       ],
       "born": 1918,
       "died": 1990,
@@ -1042,77 +1043,488 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "politics",
       "maturity": "deep",
-      "summary": "法国结构主义马克思主义代表人物。阿尔都塞反对把马克思人道主义化与黑格尔化，提出青年与成熟马克思之间的“认识论断裂”、多元决定结构因果观以及著名的“意识形态国家机器”与主体“询唤”理论。",
+      "summary": "法国结构主义马克思主义的灵魂人物与巴黎高等师范学院三十余载的思想导师。针对赫鲁晓夫秘密报告后欧洲左翼重回《1844 年手稿》把马克思人本主义化的潮流，阿尔都塞在论文集《保卫马克思》与合著《读〈资本论〉》中运用巴什拉“认识论断裂”和斯宾诺莎内在因果性，揭橥“多元决定”“征候阅读法”与“理论反人道主义”；继而在《意识形态和意识形态国家机器》提出意识形态借物质仪式把个人“询唤”为主体的划时代机制，晚年更反思自身“理论主义”偏差并转向“偶然相遇唯物主义”。",
+      "scopeNote": "研读阿尔都塞必须细密辨明其生前介入性短篇结集、师友合著讨论班以及九十年代后大批出土的遗稿全本之间的文本差异：① **早年天主教—黑格尔时期（1946–1959）**：二战战俘营归来在巴什拉指导下写成硕士论文《黑格尔思想中的内容》（1947），1948 年入法国共产党并留任巴黎高师教职（培育福柯、德里达、巴迪欧、布迪厄等），1959 年出版《孟德斯鸠：政治与历史》；② **经典结构主义介入期（1961–1965）**：论文集《保卫马克思》（1965，汇集 1960–1965 年七篇单篇论文与导言《今天》）与集体合著《读〈资本论〉》（1965 年高师讨论班五人合撰两卷初版；1968 年缩编本仅存阿尔都塞与巴里巴尔两篇）；③ **五月风暴前后理论自我修正与国家/意识形态期（1967–1976）**：先后出版《哲学与科学家的自发哲学》（1967 讲义，1974 刊）、《列宁与哲学》（1968）、节选自未刊书稿《论资本主义的再生产》的长文《意识形态和意识形态国家机器》（1970），以及清算“理论主义偏差”的《自我批评材料》（1974）与《亚眠答辩》（1975）；④ **晚期“偶然相遇唯物主义”遗稿期（1978–1986）**：1980 年悲剧与长期住院后撰《马克思在其限度内》（1978）及《相遇唯物主义的地下潜流》（1982，1994 年遗稿面世）。",
       "source": "https://plato.stanford.edu/entries/althusser/",
+      "additionalSources": [
+        {
+          "label": "SEP · Karl Marx",
+          "url": "https://plato.stanford.edu/entries/marx/"
+        },
+        {
+          "label": "SEP · Baruch Spinoza",
+          "url": "https://plato.stanford.edu/entries/spinoza/"
+        },
+        {
+          "label": "SEP · Michel Foucault",
+          "url": "https://plato.stanford.edu/entries/foucault/"
+        },
+        {
+          "label": "Marxists Internet Archive · Louis Althusser Archive",
+          "url": "https://www.marxists.org/reference/archive/althusser/index.htm"
+        }
+      ],
+      "corpus": {
+        "note": "法文版生前主著多由 François Maspero（“Théorie”丛书）或 Hachette、PUF 出版；1990 年逝世后大量遗稿入藏 IMEC 档案库，由 Stock/IMEC 与 PUF 陆续整理推出《哲学与政治著作集》（Écrits philosophiques et politiques, 两卷 1994–1995）、完整手稿本《论再生产》（Sur la reproduction, PUF 1995）、《马基雅维利与我们》及早期/晚期全集文本。英译通行 Ben Brewster 译《保卫马克思》（For Marx, Verso 2005）、《读〈资本论〉》（1968 年双作者缩编本与 2016 年 Verso 五人完全版）、《列宁与哲学》（NLB / Monthly Review）、Grahame Lock 译《自我批评文集》（1976）及 G. M. Goshgarian 译《论资本主义的再生产》（Verso 2014）与《相遇的哲学》（Verso 2006）。中文通行顾良译《保卫马克思》、李其庆/冯文光译《读〈资本论〉》与陈越编《哲学与政治：阿尔都塞读本》。",
+        "references": [
+          {
+            "label": "SEP · Louis Althusser 主条目",
+            "url": "https://plato.stanford.edu/entries/althusser/"
+          },
+          {
+            "label": "Marxists.org · For Marx (1965 论文集全文)",
+            "url": "https://www.marxists.org/reference/archive/althusser/1965/index.htm"
+          },
+          {
+            "label": "Marxists.org · Reading Capital (1968 英文缩编本)",
+            "url": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/index.htm"
+          },
+          {
+            "label": "Marxists.org · Ideology and Ideological State Apparatuses (1970)",
+            "url": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm"
+          }
+        ]
+      },
+      "keywords": [
+        "认识论断裂",
+        "多元决定",
+        "征候阅读法",
+        "结构因果性",
+        "意识形态国家机器",
+        "主体询唤",
+        "偶然相遇唯物主义"
+      ],
       "featuredWorkTitles": [
         "保卫马克思",
+        "读《资本论》",
         "意识形态和意识形态国家机器"
       ],
       "themes": [
         {
           "id": "althusser:theme:epistemological-break",
-          "title": "认识论断裂与多元决定",
-          "guide": "认为马克思在 1845 年后与早期费尔巴哈式人本异化话语决裂，创立了历史唯物主义科学；社会结构并非经济单因决定的简单表现，而是经济、政治与意识形态“多元决定”的复杂整体。",
+          "title": "认识论断裂、征候阅读与多元决定",
+          "guide": "针对将《1844 年手稿》人道主义异化观奉为马克思主义真谛的思潮，阿尔都塞借巴什拉“认识论断裂”判定马克思在 1845 年《德意志意识形态》发生根本“总问题（problématique）”跃迁，告别费尔巴哈人本意识形态而开创历史唯物主义科学。进而提出反黑格尔式单因表达矛盾的“多元决定”及通过文本沉默与错位破译隐含哲学架构的“征候阅读法”。",
           "workIds": [
             "althusser:work:for-marx",
             "althusser:work:reading-capital"
           ]
         },
         {
+          "id": "althusser:theme:structural-causality",
+          "title": "理论反人道主义、结构因果性与生产方式再生产",
+          "guide": "在《读〈资本论〉》与《保卫马克思》第 7 章，阿尔都塞确立“理论上的反人道主义”，批判将历史视为“人或阶级的自我外化与复归”的经验主义与历史主义（包括萨特、葛兰西和早年卢卡奇）。受斯宾诺莎“内在因果性”启发，提出“在场于其效果之中的结构因果性”——社会是由经济、政治与意识形态等相对自主实践构成的不平衡复杂结构，经济仅“归根到底起决定作用”，但具体历史情势存在主导结构。",
+          "workIds": [
+            "althusser:work:reading-capital",
+            "althusser:work:for-marx"
+          ]
+        },
+        {
           "id": "althusser:theme:isa-interpellation",
-          "title": "意识形态国家机器与主体询唤",
-          "guide": "统治生产关系的再生产不仅依靠警察军队等镇压机器，更依靠学校、家庭、教会与媒体等意识形态国家机器；意识形态通过日常仪式“询唤”（interpellation）具体个人，使其自发认同自己为自由主体。",
+          "title": "意识形态国家机器、物质实践与主体询唤",
+          "guide": "着眼于资本主义如何不断再生产出顺从现有秩序的劳动力与生产关系，阿尔都塞在 1970 年名篇扩展葛兰西的洞见：国家不仅依仗警察法庭军队等单一公共暴力机构（镇压性国家机器 RSA），更仰赖学校、家庭、教会、工会与传媒等多元“意识形态国家机器”（ISA）。意识形态不是头脑里的虚假幻影，而是嵌入物质仪式并借助“喂，那个人！”的询唤机制把具体个人生产为自我认同的“自由主体”。",
           "workIds": [
             "althusser:work:ideology-isa"
           ]
+        },
+        {
+          "id": "althusser:theme:self-criticism-aleatory",
+          "title": "反“理论主义”自我批评与偶然相遇唯物主义",
+          "guide": "面对五月风暴的实践冲击与党内外批其陷入学院式科学主义的质疑，阿尔都塞在七十年代《自我批评材料》与《亚眠答辩》公开检讨早年将科学与意识形态绝对割裂的“理论主义偏差”，重新把哲学界定为“理论领域中的阶级斗争”；八十年代晚年遗稿更抛弃一切历史目的论和必然规律，钩沉一条从伊壁鸠鲁、卢克莱修、马基雅维利直通斯宾诺莎的“偶然相遇唯物主义”地下潜流。",
+          "workIds": [
+            "althusser:work:self-criticism",
+            "althusser:work:encounter-materialism"
+          ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "althusser:theme:epistemological-break",
+          "to": "althusser:theme:structural-causality",
+          "label": "逻辑展开",
+          "note": "一旦在文本阅读上划清 1845 年的认识论断裂并揭示《资本论》隐含的哲学总问题，社会结构便必须摆脱“人类本质主体表现”的黑格尔框架，转用斯宾诺莎式结构因果性与“无主体过程”重述。"
+        },
+        {
+          "from": "althusser:theme:structural-causality",
+          "to": "althusser:theme:isa-interpellation",
+          "label": "转向再生产",
+          "note": "结构不能仅仅在共时截面被静态分析，必须不断再生产自身条件；由此阿尔都塞借“意识形态国家机器”与拉康式“主体询唤”，从制度与主体构成层面补齐上层建筑如何服务生产关系再生产的微观机制。"
+        },
+        {
+          "from": "althusser:theme:epistemological-break",
+          "to": "althusser:theme:self-criticism-aleatory",
+          "label": "自我清算",
+          "note": "早期将马克思早期与晚期、科学与意识形态截然二分的做法带有斯宾诺莎式纯理论主义孤傲；七八十年代阿尔都塞亲自拆解这一僵硬边界，先提出“哲学即理论阶级斗争”，最终转向彻底反对任何先验结构决定论的“偶然相遇”。"
+        },
+        {
+          "from": "althusser:theme:isa-interpellation",
+          "to": "althusser:theme:self-criticism-aleatory",
+          "label": "向政治偶然敞开",
+          "note": "《意识形态国家机器》因显出“主体毫无逃脱缝隙”的宿命悲观色而饱受朗西埃等学生质疑；晚期对马基雅维利“遇合与形势（conjuncture）”和偶然相遇的重读，正是试图重新找回打破封闭再生产的历史断裂契机。"
         }
       ],
       "works": [
         {
           "id": "althusser:work:for-marx",
           "title": "保卫马克思",
-          "aliases": [],
+          "aliases": [
+            "Pour Marx",
+            "For Marx"
+          ],
           "year": "1965",
-          "maturity": "guided",
-          "description": "系统提出认识论断裂、理论反人道主义与“矛盾与多元决定”概念，在战后欧洲马克思主义阵营掀起持久论战。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "震动二十世纪六十年代欧洲思想界的理论干预文集（1965 年由 François Maspero 结集出版）。全书在苏共二十大之后法国共产党内外激烈围绕“马克思究竟是存在主义人道主义者还是历史科学奠基人”的政治—理论论战中诞生，系统提出“认识论断裂”“总问题”“矛盾与多元决定”“理论实践”及“理论反人道主义”等核心命题。",
+          "attribution": "论文集：收录 1960–1965 年发表于《思想》（La Pensée）、《新批评》等刊的七篇论文，卷首冠以 1965 年 3 月撰写的总序/导言《今天》（Aujourd'hui）；1967 年英文版另附《致英文读者》序言",
+          "edition": "导言与七章论文（Ch. 1 费尔巴哈哲学宣言；Ch. 2 论青年马克思；Ch. 3 矛盾与多元决定；Ch. 4 皮科洛剧院：贝托拉齐与布莱希特；Ch. 5 马克思《1844 年手稿》；Ch. 6 论唯物辩证法；Ch. 7 马克思主义和人道主义）；Maspero 1965；英译 Ben Brewster (NLB/Verso)",
+          "source": "https://www.marxists.org/reference/archive/althusser/1965/index.htm",
+          "catalog": "https://plato.stanford.edu/entries/althusser/",
+          "readingNote": {
+            "title": "全书导读：为什么一部由单篇报刊论文拼成的《保卫马克思》，需要读懂它的“双重战线”语境？",
+            "summary": "阿尔都塞在 1965 年序言《今天》开宗明义交代全书的政论靶子：同时迎击苏式教条僵化与借“青年马克思异化人道主义”向资产阶级自由主义投诚的右翼修正潮流。",
+            "location": "Pour Marx, Aujourd'hui (Introduction) & Chs. 1–7（1965；Brewster 2005:21–247）",
+            "closeReading": "因为本书并非从头推演到底的教科书专著，而是一系列按时间顺次推进的战术论文（1960–1965），阅读时必须抓住两条贯穿线：1）**对法共二战后理论匮乏的痛切反省**：导言《今天》坦承法国马克思主义者在五六十年代一度被迫要在“苏共冷战教条主义（如日丹诺夫两分法）”与“萨特存在主义/天主教式人本社会主义”之间二选一；阿尔都塞恰恰试图通过重铸严谨的理论概念，在两者之外开拓“科学的历史唯物主义”第三极；2）**“理论实践”概念的伏笔与隐患**：第 6 章为了替理论探讨争取不被党官僚随意压制的自主权，把科学理论抬高为拥有自身内部检验标准的“理论实践”，虽然一时激昂解放了青年知识分子，却也种下了他日后在《自我批评材料》中检讨的“理论主义”病根。",
+            "sources": [
+              {
+                "label": "SEP · Louis Althusser §3",
+                "url": "https://plato.stanford.edu/entries/althusser/"
+              },
+              {
+                "label": "Marxists.org · For Marx Contents",
+                "url": "https://www.marxists.org/reference/archive/althusser/1965/index.htm"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "althusser:work:for-marx:sec:young-marx-break",
+              "kind": "chapter",
+              "name": "第 2、5 章·“总问题”与 1845 年马克思思想中的认识论断裂",
+              "title": "《保卫马克思》第 2、5 章·“总问题”与 1845 年马克思思想中的认识论断裂",
+              "location": "Ch. 2《论青年马克思》（1961）与 Ch. 5《马克思〈1844 年手稿〉》（1962）",
+              "text": "1961 年发表的《论青年马克思》引爆全书第一波震荡。阿尔都塞直斥当时把青年马克思《1844 年手稿》当作“揭示成熟《资本论》全部奥秘的真实核心”的做法是纯粹的**目的论历史主义幻觉**（把晚期概念回溯塞进早期文本里“寻找萌芽”）。他借鉴法国科学史大师加斯东·巴什拉的**认识论断裂（coupure épistémologique）**与雅克·马丁（Jacques Martin）提出的**总问题（problématique）**概念：决定一篇文本性质的不是作者零散使用了哪些字眼，而是支配其提问、遮蔽和回答的深层潜在理论结构。据此重排马克思思想断代：1840–1844 年间的马克思仍完全栖居在**黑格尔—费尔巴哈人本学意识形态总问题**之内（围绕“人的类的本质异化与复归”运思）；直到 1845 年撰写《关于费尔巴哈的提纲》与《德意志意识形态》，马克思才发生彻底决裂（经 1845–1857 年漫长过渡成熟为《资本论》），抛弃一切“人性本质”前提，以“生产关系—生产力—社会形态”开辟全新科学大陆。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/althusser/1961/young-marx.htm",
+              "readingNote": {
+                "title": "精读要点：“1845 年断裂”并不是简单说马克思“突然聪明了”，而是两套完全无法通约的提问系统之切换",
+                "summary": "许多批驳者拿“成熟《资本论》里明明也用‘拜物教’和‘异化’词”来反驳阿尔都塞；但阿尔都塞的核心论点不在于词汇查重，而在于整个理论构架的根本转移。",
+                "location": "On the Young Marx (1961) & The '1844 Manuscripts' (1962)（Brewster 2005:49–86, 153–160）",
+                "closeReading": "精读第 2、5 章务必把握两处最犀利的方法论破除：1）**反对“在早期文本里摘金句”的拆解式阅读**：如果把《1844 年手稿》撕成“这里一句黑格尔唯心残余、那里一句未来唯物主义胚胎”来拼贴，就永远看不出《手稿》自身其实有着无比严整统一（却非马克思主义）的费尔巴哈人本逻辑——哪怕把“人的类本质”换成“感性劳动”，只要历史动力学仍被设想为“人的本质自我丧失又终将完满收回”，它在哲学结构上依然没走出德国古典观念论；2）**《关于费尔巴哈的提纲》第 6 条作为断裂宣言**：阿尔都塞把“人的本质在其现实性上是一切社会关系的总和”视为斩断抽象人性论的界碑（注：他在晚年 1978 年《马克思在其限度内》也坦率承认黑格尔逻辑和异化概念在《资本论》里确实从未彻底清除干净）。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · On the Young Marx (1961)",
+                    "url": "https://www.marxists.org/reference/archive/althusser/1961/young-marx.htm"
+                  },
+                  {
+                    "label": "SEP · Louis Althusser §3.1",
+                    "url": "https://plato.stanford.edu/entries/althusser/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "althusser:work:for-marx:sec:overdetermination",
+              "kind": "chapter",
+              "name": "第 3 章·“矛盾与多元决定”：非黑格尔式的社会复杂整体",
+              "title": "《保卫马克思》第 3 章·“矛盾与多元决定”：非黑格尔式的社会复杂整体",
+              "location": "Ch. 3《矛盾与多元决定》（1962 年 12 月原刊《思想》第 106 期；Brewster 2005:87–128）",
+              "text": "针对马克思自称“将黑格尔辩证法颠倒过来”的著名比喻，第 3 章尖锐指出：绝不能仅仅把黑格尔的“绝对精神”换成“经济物质基础”而原封不动照搬那套单线因果辩证法！因为黑格尔体系的实质是把社会历史简化为某个**单一内在原则的表现性总体**（社会一切政治、宗教与艺术都只是同一时代精神的投影镜像），所有矛盾都只是单一基本矛盾的虚幻表层。阿尔都塞转而从弗洛伊德精神分析借用**多元决定（surdétermination / overdetermination）**范畴，并用列宁 1917 年分析“为何革命竟首先爆发在帝国主义链条最薄弱一环的俄国”为例：一场真正的历史断裂从来不是“经济生产力 vs 生产关系”单极矛盾成熟后的孤立爆炸，而是经济剥削、封建专制、帝国主义战争危机与农民问题等多重、异质、发展极不平衡的矛盾恰好在某一特定**历史情势（conjuncture）**互相叠加融汇（融合为破裂统一体）的结果——**“归根到底由经济起决定作用”，但“经济决定作用的孤独时刻从始至终永远不会到来”**，上层建筑自始至终在积极构成历史矛盾本身。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/althusser/1962/overdetermination.htm",
+              "readingNote": {
+                "title": "精读要点：“归根到底起决定作用的孤独时刻永远不会到来”——如何理解结构马克思主义的反还原论精髓？",
+                "summary": "历史现实中从来不存在剥光政治法律意识形态之后赤裸裸独立运转的“纯经济因素”；经济之所以在“归根到底（in the last instance）”起决定作用，是通过决定哪个非经济层级在当下阶段担纲主导来体现的。",
+                "location": "Contradiction and Overdetermination (1962)（Brewster 2005:87–128；尤 111–116）",
+                "closeReading": "细读第 3 章与后附《附录（评恩格斯晚年历史合力书信）》能看出阿尔都塞的精妙攻防：1）**对黑格尔“表现整体”的致命打击**：在黑格尔《历史哲学》里，古罗马的法律、战争、道德全都只是“罗马精神”这颗简单内核的展开，所以时间上一切同时代现象都受同一本质支配；在阿尔都塞重铸的马克思“有主导结构的复杂整体”里，各层级（经济、政治、宗教、思想）有各自迥异的**不平衡发展时间表**，它们相互制约（多元决定）而非彼此还原；2）**为什么“纯经济决定”连一秒钟都没有过？**（2005:113）：哪怕在最直接的劳资经济斗争里，工人的组织、契约法律框架、宗教或阶级意识话语全都在同一瞬间共同铸造着那次冲突——换言之，恩格斯晚年“平行四边形合力”虽善良却仍假定存在独立纯净的个人经济意志起点，而多元决定则揭示每一种要素自始就是被整体结构共同塑形的。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · Contradiction and Overdetermination (1962)",
+                    "url": "https://www.marxists.org/reference/archive/althusser/1962/overdetermination.htm"
+                  },
+                  {
+                    "label": "SEP · Louis Althusser §3.4",
+                    "url": "https://plato.stanford.edu/entries/althusser/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "althusser:work:for-marx:sec:materialist-dialectic-humanism",
+              "kind": "chapter",
+              "name": "第 6–7 章·“三种普遍性”理论实践与“马克思主义和人道主义”",
+              "title": "《保卫马克思》第 6–7 章·“三种普遍性”理论实践与“马克思主义和人道主义”",
+              "location": "Ch. 6《论唯物辩证法》（1963）与 Ch. 7《马克思主义和人道主义》（1964）",
+              "text": "第 6 章系统阐发科学知识如何生产：批评一切把“原始赤裸事实”与“抽象思维提炼”对立的经验主义神话，将理论认识拆解为三种**普遍性（Généralités I, II, III）**的加工转化——理论家从不接触未经中介的“纯净现实”，而是用现存理论生产工具（G II）去改造既有的意识形态或前科学观念材料（G I），从而生产出具有科学概念结构的新知识产品（G III）。紧接着第 7 章《马克思主义和人道主义》投下全书最具争议的重磅宣言：就严格的科学认识而言，**马克思主义是“理论上的反人道主义”（antihumanisme théorique）**——正如自然科学的诞生必须先驱逐拟人化“自然目的”幻觉一样，历史科学唯有彻底清除“抽象人性本质、自由主体创造历史”等资产阶级哲学人道主义范畴，方能建立关于社会形态与阶级斗争的客观知识；与此同时，阿尔都塞敏锐区分了“作为意识形态实践的人道主义”（如战后社会主义国家号召“一切为了人”的政治动员口号仍具现实意识形态效力）与“作为科学认识前提的理论反人道主义”，正面迎击萨特在《辩证理性批判》中把“人类实践”当成一切结构总根源的哲学立场。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/althusser/1964/marxism-humanism.htm",
+              "readingNote": {
+                "title": "精读要点：彻底辨清“理论反人道主义”——绝不等于在伦理或政治上鼓吹冷血蔑视人的生命",
+                "summary": "这是二十世纪哲学史上遭误解最深的术语之一：“理论反人道主义”是针对“以抽象不变人性解释社会历史因果”的认识论禁令，而不是政治上的反人道暴虐。",
+                "location": "On the Materialist Dialectic (1963) & Marxism and Humanism (1964)（Brewster 2005:161–247）",
+                "closeReading": "精读第 6–7 章要厘清两点关键区分与后续修正：1）**为什么“人”在科学历史观里不是解释起点而是被解释的结果？**：在古典自由主义和费尔巴哈人本主义里，“人天生渴望自由与交换”被当作解释社会与国家为何存在的终极原因；而《资本论》的革命性恰好在于证明——“资本家”与“自由出卖劳动力的法律个人主体”本身都是资本主义生产方式和法权关系塑造出来的“功能担纲者（Träger）”；2）**“理论（科学）vs 意识形态”的后来修正**：在 1963–1964 年此文阶段，阿尔都塞仍以为科学知识（G III）全凭自身内部规则就能彻底净空意识形态（G I），还由此把苏共“一切为了人”冷峻降格为无产阶级可用可弃的“实践意识形态”；这一高傲二分在三年后即遭他自己检讨修正。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · On the Materialist Dialectic (1963)",
+                    "url": "https://www.marxists.org/reference/archive/althusser/1963/unevenness.htm"
+                  },
+                  {
+                    "label": "Marxists.org · Marxism and Humanism (1964)",
+                    "url": "https://www.marxists.org/reference/archive/althusser/1964/marxism-humanism.htm"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "althusser:work:reading-capital",
           "title": "读《资本论》",
-          "aliases": [],
+          "aliases": [
+            "Lire le Capital",
+            "Reading Capital"
+          ],
           "year": "1965",
-          "maturity": "guided",
-          "description": "倡导“征候阅读法”重读《资本论》，揭示文本沉默处潜藏的结构因果关系与生产方式再生产逻辑。",
-          "attribution": "与巴里巴尔、朗西埃、马舍雷等合著",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "二十世纪哲学与政治经济学重释史上的里程碑合著。1965 年阿尔都塞带领巴黎高师青年哲学学者召开《资本论》集体研讨班，力图剥离黑格尔历史主义与古典经验主义覆膜，从马克思政治经济学著作的缝隙中提炼出隐而不显的辩证唯物主义科学方法（“征候阅读法”与“结构因果性”）。",
+          "attribution": "集体讨论班合著：1965 年 Maspero 初版两卷本由路易·阿尔都塞与学生艾蒂安·巴里巴尔（Étienne Balibar）、罗歇·埃斯塔布莱（Roger Establet）、皮埃尔·马舍雷（Pierre Macherey）、雅克·朗西埃（Jacques Rancière）五人合撰；1968 年修订缩编版仅保留阿尔都塞的两部分与巴里巴尔的一部专论",
+          "edition": "1965 年两卷全本 / 1968 年阿尔都塞—巴里巴尔修订合辑本（含阿尔都塞两部、巴里巴尔《论历史唯物主义的基本概念》）；Verso 2016 年出版英文五人完整译本",
+          "source": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/index.htm",
+          "catalog": "https://plato.stanford.edu/entries/althusser/",
+          "readingNote": {
+            "title": "全书导读：为什么 1965 年五人合著到 1968 年缩编成双人本？——高师研讨班的分道扬镳与结构主义转向",
+            "summary": "理解《读〈资本论〉》不能只盯着阿尔都塞一人：巴里巴尔替历史唯物主义补全了核心结构范畴，而原本参与合著的朗西埃不久便因反叛“理论精英导师制”与阿尔都塞决裂。",
+            "location": "Lire le Capital（1965 年五人初版两卷；1968 年阿尔都塞与巴里巴尔缩编版）",
+            "closeReading": "阅读本书版本沿革对理解战后法国思想史至关重要：1965 年讨论班除阿尔都塞执笔的导论性第 1 部与长篇第 2 部外，年轻学生各自贡献了极具才华的专题——朗西埃探讨《1844 年手稿》到《资本论》的批判转型与拜物教，马舍雷剖析马克思如何从古典经济学价值论的逻辑缺口破局，埃斯塔布莱探讨第一卷全书总体结构，而巴里巴尔则承担最艰巨的“生产方式结构要素组合与历史过渡”总体形式化构建。1968 年重新缩编时由于篇幅与政治分歧删去另三人篇章（朗西埃在 1974 年写就著名的《阿尔都塞的教训》严厉批判导师的学院权威主义），直到半世纪后五人初版全貌才重获完整英文出版。",
+            "sources": [
+              {
+                "label": "SEP · Louis Althusser §3.1–3.2",
+                "url": "https://plato.stanford.edu/entries/althusser/"
+              },
+              {
+                "label": "Marxists.org · Reading Capital (1968 Edition)",
+                "url": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/index.htm"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "althusser:work:reading-capital:sec:symptomatic-reading",
+              "kind": "chapter",
+              "name": "第 1 部《从〈资本论〉到马克思的哲学》·否定天真阅读与“征候阅读法”",
+              "title": "《读〈资本论〉》第 1 部《从〈资本论〉到马克思的哲学》·否定天真阅读与“征候阅读法”",
+              "location": "Part I（1965/1968；Brewster pp. 13–69）",
+              "text": "阿尔都塞开篇便向所有自以为“直接读懂文本字面意思”的天真经验主义阅读观宣战——无论是把《资本论》当作纯粹经济学、史学还是黑格尔哲学注脚，都犯了“把阅读当成用透明眼睛直接摘取纸面上现成矿石”的错误。效法马克思当年在《资本论》里剖析亚当·斯密与大卫·李嘉图（古典经济学家甚至已经用“劳动时间决定价值”写出了答案，却对“自己无意中把‘劳动力’错叫成‘劳动的价值’”那个核心概念空白视而不见），阿尔都塞汲取斯宾诺莎《神学政治论》历史解经学与弗洛伊德—拉康精神分析，铸造出**征候阅读法**（lecture symptomale）：这种阅读同步追踪同一文本中的两篇文字——第一篇显白流畅，第二篇则通过第一篇语句突然陷入的沉默、自相矛盾、概念滑动与逻辑缺席（“看得见的盲区”）暴露出来。马克思在《资本论》中虽未亲手写出一部哲学专论，但其经济学文本的断裂处恰好作为**“征候”**指明了那套崭新的历史唯物主义哲学总问题。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/ch01.htm",
+              "readingNote": {
+                "title": "精读要点：从“没有无辜的阅读”看阿尔都塞如何同时颠覆“客观主义读者”与“作者意图霸权”",
+                "summary": "征候阅读法既不是随心所欲的乱解，也不是替作者补全遗漏字句的崇拜注疏，而是把任何文本的“看不见之处（invisible）”定位为它自身理论视野（problematic）内部结构生成的必然边界。",
+                "location": "From Capital to Marx's Philosophy §§1–19（Brewster pp. 13–69；斯密例析 §§8–10）",
+                "closeReading": "细读第 1 部有两处哲学转折极易惊艳读者：1）**“看不见并非眼神粗心，而是由看得见的视野所必然制造的暗区”**：为什么斯密和李嘉图死活看不见自己眼前明明写出来的“剩余价值”概念？阿尔都塞论证那不是智力疏忽，而是古典经济学的概念总问题只允许看到“劳动的交换价格”，一旦涉及“劳动力商品”，整座古典市场和谐大厦就会崩塌——所以视野本身就自带结构性盲区；2）**阅读行为本身的“罪责”自觉**：既然连阿尔都塞自己也没有站在纯洁真空中读马克思，那么用斯宾诺莎、拉康与法国科学史概念去打开《资本论》就必须公开承认自己所居的哲学视角，而非假装自己是马克思腹中蛔虫。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · From Capital to Marx's Philosophy",
+                    "url": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/ch01.htm"
+                  },
+                  {
+                    "label": "SEP · Louis Althusser §3.1",
+                    "url": "https://plato.stanford.edu/entries/althusser/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "althusser:work:reading-capital:sec:structural-causality",
+              "kind": "chapter",
+              "name": "第 2 部《〈资本论〉的对象》·斯宾诺莎“结构因果性”与反历史主义",
+              "title": "《读〈资本论〉》第 2 部《〈资本论〉的对象》·斯宾诺莎“结构因果性”与反历史主义",
+              "location": "Part II（1965/1968；Brewster pp. 71–198；尤 Chs. 5 & 9 论历史时间与因果性）",
+              "text": "第 2 部正面追问马克思在《资本论》里创造的全新理论对象究竟何以运转，进而系统清算自卢卡奇、科尔施到葛兰西、萨特的“历史主义（historicism）”。历史主义的通病在于把历史时间压缩成一条均匀流淌的**共时切面（coupe d'essence）**——仿佛只要横切某一历史年份，政治、经济、艺术与科学全都表达着同一时代本质。阿尔都塞指出，社会各自主实践拥有**参差错落的自身历史时间**（时间的多重性与“残存/超前”错位）。为取代机械论的**传递因果性**（台球 A 撞击 B 的线形外在因果）与黑格尔的**表现因果性**（单一精神内核外化为全体部分），阿尔都塞在第 9 节正式引入源自**斯宾诺莎“内在因果性”（causa immanens）**的核心范畴——**结构因果性（causalité structurale）**（德文术语 *Darstellung*，“舞台表现/上演”）：整体结构不是躲在台后操纵木偶的神秘作者，也不是某个孤立本质部分，它**仅仅且完全地“在场于其效果之中”**——正是生产关系、价值形式与政治法权结构的整体配置关系，决定了各个经济要素各自扮演什么功能。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/ch02.htm",
+              "readingNote": {
+                "title": "精读要点：从“斯宾诺莎的内在神（Deus sive Natura）”到“结构即效果之总和”——阿尔都塞为何甘愿自承“斯宾诺莎主义者”？",
+                "summary": "在 1974 年《自我批评材料》中阿尔都塞坦然承认：为了彻底清洗黑格尔主义的目的论与表现总体，自己当年不得不“借道斯宾诺莎”完成了思想上的脱胎换骨。",
+                "location": "The Object of Capital, Ch. 5 (历史主义批判 119–144) & Ch. 9 (马克思巨大理论革命 182–193)",
+                "closeReading": "精读第 2 部第 5、9 章要掌握两项最难能可贵的理论澄清：1）**对葛兰西“绝对历史主义”的尖锐致敬兼批评**（Ch. 5, pp. 119–139）：阿尔都塞敬重葛兰西提出政治领导权，却警告一旦像葛兰西 Q11 那样把马克思主义称为“绝对历史主义”并把哲学与科学知识统统消融回当下政治实践世界观，就再也没有客观科学尺度去识别政治战略本身是否被意识形态遮蔽了；2）**从“结构在场于其效果”看权力与异化的再定位**：既然没有先于结构的关系原子（如先验自由个人），也没有凌驾于世界之外的“历史目的”，那么资本主义就不是人性堕落的插曲，而是一套靠自身再生产效应维持的客观关系网络。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · The Object of Capital",
+                    "url": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/ch02.htm"
+                  },
+                  {
+                    "label": "SEP · Baruch Spinoza",
+                    "url": "https://plato.stanford.edu/entries/spinoza/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "althusser:work:reading-capital:sec:balibar-reproduction",
+              "kind": "chapter",
+              "name": "第 3 部（巴里巴尔撰）·《论历史唯物主义的基本概念》：组合、再生产与过渡",
+              "title": "《读〈资本论〉》第 3 部（巴里巴尔撰）·《论历史唯物主义的基本概念》：组合、再生产与过渡",
+              "location": "Part III（艾蒂安·巴里巴尔撰；1968 缩编版 pp. 199–308）",
+              "text": "作为全书体系建构收官部分的第 3 部由阿尔都塞门生与主要合著者**艾蒂安·巴里巴尔（Étienne Balibar）**执笔，旨在为《资本论》提炼一套可普遍应用于各历史形态的严格概念语法。巴里巴尔把一切“生产方式”形式化为三大要素（劳动者、生产资料、非劳动者）围绕两类关系（所有权关系与实际占有关系）所形成的可变**“组合”（Verbindung / combination）**：由此既消除了把“经济”看作纯粹技术物料的庸俗生产力决定论，也解释了为何从封建农奴制向资本主义过渡时，单纯的货币积累（原始积累）若未遇到脱离土地的人身自由劳动力这一独立条件汇合便无法形成工业资本。最关键的是第 3 章提出**“社会形态转变的非延续性断裂与再生产（reproduction）”**：社会结构的同一性就是再生产本身的连续功能，而从一种生产方式向另一种生产方式过渡的“过渡阶段”，自身也构成具有独特双重结构律的时期——这一再生产分析直接触发了阿尔都塞随后《论资本主义的再生产》与《意识形态国家机器》的深入推进。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/index.htm",
+              "readingNote": {
+                "title": "精读要点：区分巴里巴尔“静态结构组合论”的后世反思——为什么不能把历史变革缩水成抽象矩阵的自动切换？",
+                "summary": "巴里巴尔此文把结构主义马克思主义推向极致几何美学高度，却因几乎完全抽空阶级斗争的偶然政治实践而在随后遭到自我修正与历史学派（如 E. P. 汤普森）猛烈炮轰。",
+                "location": "On the Basic Concepts of Historical Materialism（1968；Brewster pp. 199–308）",
+                "closeReading": "把巴里巴尔此篇作为合著关键组成来精读，能清晰揭示结构马克思主义最闪亮也最脆弱的两面：1）**对“原始积累并非资本主义内部和平自然长出”的卓越重构**：巴里巴尔精确提炼《资本论》第 1 卷第 24 章的逻辑——高利贷商人货币、失去土地的流民与行会瓦解各有互不隶属的来源，是历史偶然暴力将这三股离散因素强行“组合”在一起才点燃资本生产方式（这竟然直接孕育出晚年阿尔都塞的“相遇唯物主义”！）；2）**结构形式主义的边界**：英国马克思主义史学家 E. P. 汤普森在《理论的贫困》（1978）曾痛斥此篇把活生生工人抗争降格为“结构自动齿轮”（orrery），巴里巴尔本人七十年代以后也大幅转向更加重视群众斗争、公民平等自由（égaliberté）与意识形态的动态政治哲学。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · Reading Capital (1968 Index)",
+                    "url": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/index.htm"
+                  },
+                  {
+                    "label": "SEP · Louis Althusser §3.5",
+                    "url": "https://plato.stanford.edu/entries/althusser/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "althusser:work:ideology-isa",
           "title": "意识形态和意识形态国家机器",
-          "aliases": [],
+          "aliases": [
+            "Idéologie et appareils idéologiques d'État",
+            "Ideology and Ideological State Apparatuses"
+          ],
           "year": "1970",
           "maturity": "deep",
-          "description": "影响深远的政治与文化理论名篇，阐明意识形态具有物质实践存在形式，并借警察街角呼喊“喂，那个人！”说明意识形态如何将个人询唤为主体。",
+          "description": "二十世纪文化研究、国家理论与主体性哲学引用率最高的划时代长文，副题《研究笔记》。文章从“一个社会若想持续存在，必须每时每刻在生产的同时再生产自身生产条件（包括劳动力技能与对统治秩序的顺从）”这一看似平实却直插心脏的问题出发，接续并重构葛兰西的领导权思考，首次系统划分镇压性国家机器（RSA）与意识形态国家机器（ISA），并提出“意识形态具有物质存在”“意识形态把个人询唤为主体”的著名理论。",
+          "attribution": "1969 年撰于长篇手稿《论资本主义的再生产》（Sur la reproduction，直到 1995 年始由 PUF 全本遗稿出版）；1970 年 6 月删节抽印发表于《思想》（La Pensée 第 151 期），后收入《列宁与哲学及其他论文集》（1971）",
+          "edition": "1970 年《思想》刊本两大部分（上：再生产与 RSA/ISA；下：论意识形态，附 1970 年 4 月后记）；完整书稿见 Sur la reproduction (PUF 1995 / Verso 2014)",
           "source": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm",
-          "readingNote": null,
+          "catalog": "https://plato.stanford.edu/entries/althusser/",
+          "readingNote": {
+            "title": "全篇导读：为什么必须记住 1970 年单篇论文只是 1969 年全书稿《论再生产》的“抽印摘要版”？",
+            "summary": "许多文化理论家只拿后半段“警察喊一声‘喂，你！’”当万金油，却漏掉了原手稿里大篇幅剖析法制、工会罢工和阶级对抗的政治上下文，误以为阿尔都塞写了个毫无反抗空间的封闭铁桶。",
+            "location": "La Pensée 151 (1970):3–38；Sur la reproduction (1995/2014)",
+            "closeReading": "对照 1970 年节选刊本与 1995 年完整出土的《论资本主义的再生产》原稿（含 1970 年 4 月《后记》），才能避免两种重大误判：1）**1970 年刊本为何删掉了关于阶级斗争和工会大篇幅讨论？**：1969 年初稿本来是一部接续五月风暴后局势、试图用无产阶级长期阶级斗争去改造 ISA 内部战线的政治干预书；阿尔都塞在 1970 年抽出最紧凑的理论骨架发表时，虽然加写了著名的《后记》（明确宣告“意识形态国家机器不是统治阶级一言堂，而恰恰是阶级斗争厮杀的场所和战利品”），但因为全书前半关于法律、家庭与政党的制度分析被隐去，读来才显得格外功能主义化；2）**“再生产视角”对传统“经济基础—上层建筑隐喻”的超越**：古典空间大楼隐喻只是“描述性比喻”，唯有追问“明天工人为何还会自觉走进车间而不造反”，国家暴力与文化教育机制才首次获得了实在运转必然性。",
+            "sources": [
+              {
+                "label": "Marxists.org · Ideology and ISAs (1970)",
+                "url": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm"
+              },
+              {
+                "label": "SEP · Louis Althusser §4.2",
+                "url": "https://plato.stanford.edu/entries/althusser/"
+              }
+            ]
+          },
           "sections": [
+            {
+              "id": "althusser:work:ideology-isa:sec:rsa-isa-reproduction",
+              "kind": "chapter",
+              "name": "上半部·生产条件再生产与“镇压性 / 意识形态国家机器”之辨",
+              "title": "《意识形态和意识形态国家机器》上半部·生产条件再生产与“镇压性 / 意识形态国家机器”之辨",
+              "location": "1970 年刊本前半部（La Pensée 151:3–21）",
+              "text": "阿尔都塞以《资本论》第 2 卷资本再生产表式切入：工人在工资中仅获得了吃穿住养育下一代（物质再生产）的费用，却还必须在技能和**顺从纪律上被持续模塑**（对既定统治意识形态的服从）。为揭明这一再生产由谁完成，他把马克思主义国家理论从单纯暴力镇压推向双翼结构：（1）单一集中、公开隶属公共领域的**镇压性国家机器（RSA）**——政府、行政、军队、警察、法庭、监狱，主要靠暴力与强制运转；（2）多元分散、表面跨越所谓“公私界限”的**意识形态国家机器（ISAs）**——宗教（中世纪主导 ISA）、**学校教育体系（当代成熟资本主义最核心的压倒性 ISA！）**、家庭、法律、政党、工会、传媒与文化文艺，主要靠意识形态运转（辅以隐蔽处分）。阿尔都塞点破：哪怕在形式自由民主政体下，学校早在幼年就以“中立知识传播”的温柔面目按阶级分工将整代青年分流并灌输敬畏秩序的习惯，远比街头警察更深地稳固着国家权力。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm",
+              "readingNote": {
+                "title": "精读要点：为什么阿尔都塞一方面盛赞葛兰西、另一方面却在公私边界上重写了葛兰西？",
+                "summary": "传统自由主义认为“教会、学校、家庭属于自由私域，唯有政府警察才是国家”；阿尔都塞借葛兰西之助指出，在统治阶级国家权力眼里，“公与私”的法律划线本来就是资产阶级法权自己划出来的统治分工。",
+                "location": "RSA vs ISAs；学校作为当代主导意识形态机器（La Pensée 151:10–21）",
+                "closeReading": "精读上半部务必抓紧两处理论锐度：1）**没有纯粹“不压迫”的意识形态机器，也没有纯粹“无意识形态”的暴力机器**：阿尔都塞特意强调二者并非非此即彼的机械二分——军队和警察内部同样依赖高度爱国荣誉意识形态运转（次要层面），学校与教会内部同样保有开除、惩罚、驱逐（绝罚）的微弱规训镇压手段；真正决定归属的是**“主要以暴力还是主要以意识形态发挥效能”**；2）**学校 ISA 在当代取代教会 ISA 的历史论断**：过去中世纪教会独占全社会价值解释与识字权，当代义务教育把全体儿童每天强制关在教室里长达十数年，表面吹捧自身是“无阶级、世俗、平等的上升阶梯”，实则精准把工农后代送回流水线体力岗位、把少数精英送入技术管理与统治层（这一论断直接接通皮埃尔·布迪厄同年的教育社会学经典《再生产》）。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · Ideology and ISAs (1970)",
+                    "url": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm"
+                  },
+                  {
+                    "label": "SEP · Louis Althusser §4.2",
+                    "url": "https://plato.stanford.edu/entries/althusser/"
+                  }
+                ]
+              }
+            },
             {
               "id": "althusser:work:ideology-isa:sec:interpellation",
               "kind": "chapter",
-              "name": "意识形态把个人询唤为主体",
-              "title": "《意识形态和意识形态国家机器》意识形态把个人询唤为主体",
-              "location": "下半部「论意识形态」",
-              "text": "阿尔都塞反驳意识形态只是“虚假观念”的旧说，指出它嵌入制度仪式中，通过询唤机制让个体在转身应答的瞬间自以为自由选择，实则自愿臣服于既有社会秩序。",
+              "name": "下半部《论意识形态》·物质实践存在、主体“询唤”与大/小主体镜像",
+              "title": "《意识形态和意识形态国家机器》下半部《论意识形态》·物质实践存在、主体“询唤”与大/小主体镜像",
+              "location": "1970 年刊本下半部《关于一般意识形态》（La Pensée 151:21–38）",
+              "text": "下半部提出两项彻底改写二十世纪文化与主体理论的惊世命题。命题一：**“意识形态表象着个人与其现实生存条件的想象性关系”**（注意：并非扭曲现实本身，而是表象着人如何想象自己与现实处境打交道）；命题二：**“意识形态具有一种物质的（而非观念幽灵式的）存在”**——即像帕斯卡著名赌注格言那样，“跪下动嘴祷告，你自然就会信”：意识形态总是嵌在教堂礼拜、学校升旗、课堂考试与体育赛场等具体物质仪式的身体操演里。进而提出全篇巅峰机制——**“意识形态把个人询唤（interpeller）为主体”**：犹如街头警察在背后大喊一句**“喂，那个人！”**，路人本能一愣然后回头应答“是我？”的那个一百八十度转身瞬间，抽象生物个体便自动踏入了预先备好的社会主体位置，通过**误认（méconnaissance）**而深信“我是自由自主发出行动和良心抉择的中心主体”，实则心甘情愿地**既成为行动主体（subject）、又成为臣服于大写的唯一绝对大主体（Subject，如上帝、国家、科学或历史）的顺民（subjected）**。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm",
+              "readingNote": {
+                "title": "精读要点：从帕斯卡“跪下祷告”与拉康“镜像阶段”看“询唤”的当代批判威力与局限",
+                "summary": "个人“向来已经是主体（always-already subjects）”——甚至早在婴儿出生前，名字、性别与家族期待就早已像大网一样先行把位置替她/他备好了。",
+                "location": "On Ideology: Theses I–II, Interpellation & Speculary Structure（La Pensée 151:21–35）",
+                "closeReading": "精读下半部须贯通三条深远思想回响：1）**对“先有独立个人、后有洗脑”时间序列的彻底拆解**：警察街头呼喊只是为了说明方便而做的“时间线性舞台演出”，在真实社会里不存在“先未被任何意识形态涂染的纯净自然人再突然被喊成主体”——婴儿还没落地就带着姓氏、性别规范与法律户籍降生，故阿尔都塞写下“个人向来已经是主体”（同构于拉康的先在“大他者”符号界）；2）**大主体（Subject）与小主体（subject）的双重镜像对称（speculary structure）**：借基督教上帝对摩西说“我是自有永有的”（以自己之名呼唤每个谦卑教徒）说明意识形态必须塑造一个中心参照权威（神/祖国/自我实现市场），让每个卑微个体在镜中彼此互认并相互担保服从；3）**后结构主义对本篇的接力与突破**：福柯在《主体与权力》与《性史》接过“主体是被权力生产出来的”核心洞见，但拒斥以国家机构为中心且带有“科学 vs 意识形态误认”预设的意识形态概念；巴特勒则在《身体的重要性》与《权力的精神生活》借“失灵或错位的询唤（转过身却拒不按既定性别名号应答）”从“询唤”内部劈开了颠覆性酷儿反抗空间。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · Ideology and ISAs (1970)",
+                    "url": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm"
+                  },
+                  {
+                    "label": "SEP · Louis Althusser §4.2",
+                    "url": "https://plato.stanford.edu/entries/althusser/"
+                  }
+                ]
+              }
             }
           ]
+        },
+        {
+          "id": "althusser:work:self-criticism",
+          "title": "自我批评论文集",
+          "aliases": [
+            "Éléments d'autocritique",
+            "Essays in Self-Criticism"
+          ],
+          "year": "1974–1975",
+          "maturity": "guided",
+          "description": "汇集阿尔都塞 1972–1975 年间深刻检讨六十年代自身理论立场的代表作（以 1974 年法国版单行本《自我批评材料》为核心，英文 1976 年合编本《自我批评论文集》兼收 1973 年《答约翰·刘易斯》与 1975 年博士答辩讲演《在哲学中成为马克思主义者容易吗？（亚眠答辩）》）。他坦率承认《保卫马克思》与《读〈资本论〉》犯了“把科学与意识形态的区分简化成理性主义‘真理 vs 错误’对立”的“理论主义偏差”，重新把哲学界定为“归根到底在理论领域进行的阶级斗争”。",
+          "attribution": "1972–1975 年自我批评与论战单篇结集（法文原刊于 Hachette 1974 及 La Pensée 1975；英文 1976 年由 NLB 汇印为 Essays in Self-Criticism）",
+          "edition": "法文单行本 Éléments d'autocritique (Hachette 1974) 等；英译 Grahame Lock (NLB/Verso 1976)",
+          "source": "https://plato.stanford.edu/entries/althusser/",
+          "readingNote": {
+            "title": "导读提示：为什么阿尔都塞自我批判了“理论主义”，却死守“历史是无主体无目的的过程”与“哲学中的斯宾诺莎路线”？",
+            "summary": "这次自我批评不是向人道主义对手低头认错（《答约翰·刘易斯》反而更尖锐地立起“人民群众创造历史，而不是自由人性创造历史”的论点），而是把哲学从高居政治之上的“科学之科学”宝座拉回阶级战壕。",
+            "location": "Éléments d'autocritique (1974) & Soutenance d'Amiens (1975)",
+            "closeReading": "读《自我批评论文集》能看到阿尔都塞最迷人的自我拆解：在《自我批评材料》中他坦承，当年为了肃清黑格尔幽灵而跑去“借道斯宾诺莎”虽然居功至伟，却在无意间用冷静抽象的“认识论断裂”代替了现实的阶级斗争与政治危机；而在 1975 年极具可读性的《亚眠答辩》中，他更借“无主体无目的的过程”正面回答传统哲学家的围攻，宣布马克思与弗洛伊德共同完成了对“大写的我思中心主体”的去中心化哥白尼革命。",
+            "sources": [
+              {
+                "label": "SEP · Louis Althusser §4.1 & §4.4",
+                "url": "https://plato.stanford.edu/entries/althusser/"
+              }
+            ]
+          },
+          "sections": []
+        },
+        {
+          "id": "althusser:work:encounter-materialism",
+          "title": "相遇唯物主义的地下潜流",
+          "aliases": [
+            "Le courant souterrain du matérialisme de la rencontre",
+            "Philosophy of the Encounter"
+          ],
+          "year": "1982/1994",
+          "maturity": "guided",
+          "description": "阿尔都塞 1982 年重创后写下的最激进、也最富争议的晚期哲学遗稿（1994 年始由 Stock/IMEC 编入《哲学与政治著作集》第 1 卷面世）。该篇毅然甩掉无论是结构决定论还是辩证目的论的“充足理由律”与“历史必然性”包袱，勾沉一条自德谟克利特、伊壁鸠鲁“原子微偏斜（clinamen）”与卢克莱修、经过马基雅维利与斯宾诺莎直到维特根斯坦和德里达的地下哲学暗河——宣告世界与历史归根到底诞生于虚空中纯粹偶然的“相遇（rencontre）”及这种相遇一旦“成势（prise）”所凝固成的暂时必然。",
+          "attribution": "晚年未刊遗稿：1982 年撰写，生前未发表，1994 年首次收入法文《哲学与政治著作集》第 1 卷（Stock/IMEC）",
+          "edition": "Écrits philosophiques et politiques, Tome 1 (1994:539–579)；英译 G. M. Goshgarian 收入 Philosophy of the Encounter: Later Writings 1978–1987 (Verso 2006)",
+          "source": "https://plato.stanford.edu/entries/althusser/",
+          "readingNote": {
+            "title": "导读提示：晚年“偶然唯物主义”究竟是推翻了六十年代“结构主义”，还是把早年“多元决定”逻辑推到了极端？",
+            "summary": "当一切先验结构规律与黑格尔式宿命终点都被拆穿后，唯一剩下的不是虚无混乱，而是马基雅维利“在特定无根基的虚空历史时刻，看哪些偶然要素终于咬合咬死在一起”的政治奇遇。",
+            "location": "Le courant souterrain du matérialisme de la rencontre（1982/1994）",
+            "closeReading": "近年（包括巴迪欧、巴里巴尔与当代左翼思潮）重估阿尔都塞晚年遗稿时发现一条惊人的内在伏线：1965 年《读〈资本论〉》第 3 部其实早已论及资本主义诞生是游离资金与失地流民“互不预定的凑巧聚合”，而非封建主义肚子里必生资本的宿命；1982 年此篇只是把这一直觉彻底提升为反抗全部西方“根源—目的（Origin-Telos）”形而上学总传统的普遍存在论——即哪怕今天看起来铁板一块的社会必然规律（如资本主义），也不过是一场偶然“原子雨倾斜碰撞”侥幸咬合维持的脆弱事实，有朝一日同样可能在一场新的政治相遇中突然解体。",
+            "sources": [
+              {
+                "label": "SEP · Louis Althusser §5",
+                "url": "https://plato.stanford.edu/entries/althusser/"
+              }
+            ]
+          },
+          "sections": []
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "anaxagoras",
@@ -17093,55 +17505,430 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "politics",
       "maturity": "deep",
-      "summary": "意大利马克思主义思想家与政治活动家。在法西斯监狱中写就的《狱中札记》里，葛兰西打破经济决定论，系统阐述了市民社会中的“文化领导权”（霸权）、有机知识分子与“阵地战”理论，深刻塑造了当代政治与文化研究。",
+      "summary": "意大利马克思主义政治哲学巨擘、意大利共产党创始人之一。青年时期投身都灵《新秩序》与工厂委员会自治运动，并在被捕前夕撰成《南方问题若干论纲》探讨工农联盟与知识分子功能；1926 年遭法西斯当局长期囚禁后，他在恶劣健康条件下留下三千页《狱中札记》与大量《狱中书信》，彻底突破经济决定论，提出“整合国家（政治社会+市民社会）”“文化领导权（霸权）”“有机知识分子”“阵地战”“消极革命”与“实践哲学”等核心概念，重塑了当代政治哲学与文化研究。",
+      "scopeNote": "研读葛兰西必须以 1926 年 11 月被墨索里尼法西斯政权逮捕为界，严密衔接狱前实践、狱中隐晦编撰及战后多版本刊行史：① **都灵时期与建党实践（1915–1926）**：自语言学系辍学投身《前进报》与《人民呼声》评论，1917 年发表《反对〈资本论〉的革命》欢呼十月革命打破机械阶段论；1919–1920 年主编《新秩序》（L'Ordine Nuovo）理论化都灵工厂委员会；1921 年参与创立意大利共产党并任总书记，1926 年与陶里亚蒂合拟《里昂提纲》，入狱前夕留下未完名篇《南方问题若干论纲》；② **狱中札记（1929–1935）**：自 1929 年获准在图里（Turi）及后续福尔米亚诊所的笔记本上共写下 29 册笔记（另有 4 册翻译笔记），为防法西斯狱方审查而采用“实践哲学”（指代马克思主义）、“伊里奇”（指代列宁）、“近代君主”（指代革命政党）等暗语体系；③ **战后出版史的关键区分**：1948–1951 年由陶里亚蒂与菲利斯·普拉托内按“历史唯物主义”“知识分子”“马基雅维利”等六大专题拆拼出版的旧选本掩盖了写作先后与思想修订脉络；直至 1975 年瓦伦蒂诺·杰拉塔纳（Valentino Gerratana）在 Einaudi 出版社推出四卷本《狱中札记》批判版（按原始笔记本编号 Q1–Q29 与段落 § 还原早期草稿 A 文本、单稿 B 文本与重写定稿 C 文本），学界才得以精确追溯葛兰西概念的演进层次。",
       "source": "https://plato.stanford.edu/entries/gramsci/",
+      "additionalSources": [
+        {
+          "label": "SEP · Niccolò Machiavelli",
+          "url": "https://plato.stanford.edu/entries/machiavelli/"
+        },
+        {
+          "label": "SEP · Karl Marx",
+          "url": "https://plato.stanford.edu/entries/marx/"
+        },
+        {
+          "label": "Marxists Internet Archive · Antonio Gramsci Archive",
+          "url": "https://www.marxists.org/archive/gramsci/index.htm"
+        }
+      ],
+      "corpus": {
+        "note": "《狱中札记》（Quaderni del carcere）意大利文唯一权威学术基准本为 Valentino Gerratana 编注的 1975 年 Einaudi 四卷批判版（全书按 Q1–Q29 笔记本号及各笔记内部 § 段落号引用，如 Q11 §12、Q13 §17；第 1 卷收 Q1–Q5，第 2 卷收 Q6–Q11，第 3 卷收 Q12–Q29，第 4 卷为校勘异文与索引）。英译最广通行 Quintin Hoare 与 Geoffrey Nowell-Smith 编选的 Selections from the Prison Notebooks（Lawrence & Wishart 1971，简称 SPN）及 Derek Boothman 补选 Further Selections from the Prison Notebooks（1995，简称 FSPN），哥伦比亚大学出版社另由 Joseph A. Buttigieg 依 Gerratana 本推出多卷本全译（前八册已出）。中文通行人民出版社《葛兰西文选》及中国社会科学出版社曹雷雨等译本（并逐步采用 Q 编号对照）。",
+        "references": [
+          {
+            "label": "SEP · Antonio Gramsci 主条目",
+            "url": "https://plato.stanford.edu/entries/gramsci/"
+          },
+          {
+            "label": "Marxists.org · Prison Notebooks 目录索引",
+            "url": "https://www.marxists.org/archive/gramsci/prison_notebooks/index.htm"
+          },
+          {
+            "label": "Marxists.org · Notebook 11 (Q11 哲学导论全文索引)",
+            "url": "https://www.marxists.org/archive/gramsci/prison_notebooks/11/index.htm"
+          },
+          {
+            "label": "Selections from the Prison Notebooks (Hoare & Nowell-Smith 1971 PDF)",
+            "url": "https://files.libcom.org/files/Gramsci%20-%20Selections%20from%20the%20Prison%20Notebooks.pdf"
+          }
+        ]
+      },
+      "keywords": [
+        "文化领导权",
+        "整合国家",
+        "有机知识分子",
+        "阵地战",
+        "实践哲学",
+        "消极革命",
+        "历史集团"
+      ],
       "featuredWorkTitles": [
+        "《新秩序》与早期政治文选",
         "狱中札记"
       ],
       "themes": [
         {
           "id": "gramsci:theme:hegemony",
-          "title": "文化领导权与市民社会",
-          "guide": "统治阶级维持秩序不仅依赖国家暴力机器的强制，更依靠在学校、教会、媒体等市民社会机构中塑造常识与道德认同，从而赢得被统治者的“积极同意”。",
+          "title": "文化领导权、整合国家与阵地战",
+          "guide": "打破把国家窄化为暴力机器的传统观点，葛兰西在 Q6 §88 与 Q13 §17 将“整合国家”定义为“政治社会 + 市民社会”，即“披着强制铠甲的领导权”。与市民社会脆弱的俄国东方不同，西方发达资本主义以学校、教会、报刊与社团织就了坚固的“市民社会堑壕”，故变革不能靠一举夺权的“运动战”，而必先经由漫长而严密的意识形态与制度“阵地战”赢得被统治者积极同意。",
           "workIds": [
-            "gramsci:work:prison-notebooks"
+            "gramsci:work:prison-notebooks",
+            "gramsci:work:southern-question"
           ]
         },
         {
           "id": "gramsci:theme:intellectuals",
-          "title": "有机知识分子与实践哲学",
-          "guide": "每个新兴社会群体都会培养出组织其经济与文化自我意识的“有机知识分子”；在西方发达市民社会中，社会变革须经由长期争取文化阵地的“阵地战”而非单纯突袭式的“运动战”。",
+          "title": "有机知识分子、常识批判与实践哲学",
+          "guide": "在 Q12 §1 提出“一切人都是知识分子，但并非所有人在社会中都担负知识分子的职能”，区分依附旧时代貌似独立实则保守的“传统知识分子”（如克罗齐与教士）和随新兴经济阶级诞生的“有机知识分子”。Q11 进一步将马克思主义铸造为“实践哲学”，反对布哈林机械实证“社会学手册”，主张通过批判剖析普通大众碎片化的“常识”来唤醒内嵌其中的“良识”。",
           "workIds": [
+            "gramsci:work:prison-notebooks",
+            "gramsci:work:prison-letters"
+          ]
+        },
+        {
+          "id": "gramsci:theme:modern-prince",
+          "title": "现代君主、历史集团与消极革命",
+          "guide": "在 Q13 §1 中创造性重释马基雅维利《君主论》，把“现代君主”确立为能够克服狭隘行会主义经济利益、围绕“民族—人民集体意志”缔造新道德与文化秩序的革命政党与“历史集团”；并以“消极革命”概念剖析意大利复兴运动（Risorgimento）及法西斯主义如何借助自上而下渐进改良与吸纳反对派精英，在不发动底层群众的前提下完成体制巩固。",
+          "workIds": [
+            "gramsci:work:prison-notebooks",
+            "gramsci:work:southern-question"
+          ]
+        },
+        {
+          "id": "gramsci:theme:councils-fordism",
+          "title": "工厂委员会民主与福特制生产合理化",
+          "guide": "从早年《新秩序》时期寄望都灵熟练技术工人依托“工厂委员会”直接掌控生产技术并演化为无产阶级自我治理雏形，到晚期狱中 Q22 冷静检视美国主义与福特制生产线：葛兰西敏锐洞察现代资本主义如何将泰勒制流水线的高工资激励与清教式私人生活纪律捆绑，借以在车间根部重塑工人的肉体习惯与“非反思自动化”，构成霸权深入生产基底的最新形态。",
+          "workIds": [
+            "gramsci:work:l-ordine-nuovo",
             "gramsci:work:prison-notebooks"
           ]
         }
       ],
+      "themeRelations": [
+        {
+          "from": "gramsci:theme:councils-fordism",
+          "to": "gramsci:theme:hegemony",
+          "label": "战略转向",
+          "note": "1920 年都灵工人占领工厂运动失败与墨索里尼法西斯上台，迫使葛兰西深刻反省单纯依托生产车间的局部自治何以不敌资产阶级国家与市民社会的双重防线，催生领导权与阵地战理论。"
+        },
+        {
+          "from": "gramsci:theme:hegemony",
+          "to": "gramsci:theme:intellectuals",
+          "label": "组织中介",
+          "note": "领导权不会凭空降落到市民社会中，必须依赖“有机知识分子”作为经济群体与政治国家之间的“连接官员”，并借由介入学校、语言、宗教与“常识”把分散经验凝结为一致世界观。"
+        },
+        {
+          "from": "gramsci:theme:intellectuals",
+          "to": "gramsci:theme:modern-prince",
+          "label": "集体现身",
+          "note": "零散的有机知识分子需要一个能够凝聚“知识分子与大众”有机联系的集体中心——Q13 把马基雅维利的个人君主转化为承担智力与道德改革使命的“现代君主”（革命政党）。"
+        },
+        {
+          "from": "gramsci:theme:hegemony",
+          "to": "gramsci:theme:modern-prince",
+          "label": "正反对照",
+          "note": "真正的霸权建设借历史集团与民族—人民集体意志发动从属阶级自下而上参与；而缺少雅各宾式群众动员的“消极革命”，则是支配集团在领导权危机时实施的自保反制。"
+        }
+      ],
       "works": [
+        {
+          "id": "gramsci:work:l-ordine-nuovo",
+          "title": "《新秩序》与早期政治文选",
+          "aliases": [
+            "L'Ordine Nuovo",
+            "反对《资本论》的革命",
+            "新秩序"
+          ],
+          "year": "1917–1921",
+          "maturity": "deep",
+          "description": "汇集葛兰西入狱前在都灵工人运动高峰期撰写的代表性政论与报刊社论（包括 1917 年刊于《前进报》的《反对〈资本论〉的革命》及 1919–1920 年与陶里亚蒂、塔斯卡、泰拉奇尼合办《新秩序》周刊期间围绕工厂委员会、工会与工人国家雏形发表的纲领短文）。这些激昂文章不仅在十月革命冲击下率先挑战第二国际经济决定论，也直陈“经济生产现场中的工人自主联合”如何成为新型民主制度胚胎。",
+          "attribution": "报刊文章选编：《前进报》（Avanti!）与都灵《新秩序》（L'Ordine Nuovo，1919 年创刊）时期著作",
+          "edition": "意文 Einaudi 版 L'Ordine Nuovo 1919–1920；英译 Quintin Hoare 编 Selections from Political Writings (1910–1920)（Lawrence & Wishart 1977，简称 SPWI）",
+          "source": "https://www.marxists.org/archive/gramsci/index.htm",
+          "catalog": "https://plato.stanford.edu/entries/gramsci/",
+          "readingNote": {
+            "title": "全编导读：为什么说 1917–1920 年的都灵报人葛兰西，已经悄悄埋下了《狱中札记》几乎所有主题的种子？",
+            "summary": "许多读本把葛兰西割裂成“早期唯意志论工团派”和“晚期稳健狱中理论家”；其实从 1917 年反对实证版《资本论》到 1919 年构想工厂委员会，“自觉集体意志”与“自下而上的生产民主”始终一脉相承。",
+            "location": "SPWI (1910–1920): pp. 34–37, 65–124；PPW (Bellamy 1994)",
+            "closeReading": "阅读《新秩序》时期文章要看清两点历史张力：1）**对“经济主义”的早期决裂**：《反对〈资本论〉的革命》绝非拒绝马克思思想本身，而是痛斥意大利社会党改良派把《资本论》当作“俄国必须乖乖等资本主义彻底成熟后才准发生革命”的护身符——葛兰西提出布尔什维克正是“活着的历史意志对机械规律的胜利”；2）**工厂委员会 vs 传统官僚工会**：在《工人民主》（1919 年 6 月）中，他指出工会与政党都是在资产阶级议会和契约市场地面上与雇主讨价还价的器官，唯有跨厂际、涵盖全员的工厂委员会（类似俄国苏维埃）才能锻造工人作为“生产者而非受雇商品”的主体尊严。",
+            "sources": [
+              {
+                "label": "SEP · Antonio Gramsci §1.2 & §2",
+                "url": "https://plato.stanford.edu/entries/gramsci/"
+              },
+              {
+                "label": "Marxists.org · Antonio Gramsci Archive",
+                "url": "https://www.marxists.org/archive/gramsci/index.htm"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "gramsci:work:l-ordine-nuovo:sec:revolution-against-capital",
+              "kind": "chapter",
+              "name": "1917 年 12 月《反对〈资本论〉的革命》·驳经济宿命论",
+              "title": "《〈新秩序〉与早期政治文选》1917 年 12 月《反对〈资本论〉的革命》·驳经济宿命论",
+              "location": "Avanti!（1917 年 12 月 24 日；SPWI:34–37）",
+              "text": "俄国十月革命爆发仅数周后，年方二十六岁的葛兰西写下这篇震动意大利左翼的短评，开篇即以极其锋利的反讽宣告：布尔什维克革命恰是一场**“反对卡尔·马克思《资本论》的革命”**。在落后农业占主导、资产阶级民主阶段尚未充分展开的俄国，按照意大利社会党与第二国际正统教义对《资本论》所做的“自然主义、实证主义化误读”，社会主义革命原本绝无可能提前爆发。葛兰西犀利指出：真正死去的是把唯物史观扭曲为“社会演化数学宿命”的机械马克思主义，而列宁和布尔什维克活学活用了马克思哲学中最深层的**历史主动性与集体社会意志**——经由世界大战的残酷锤炼，工人与农民的实践自觉跃过了资本主义阶段论预先画好的时间表。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/gramsci/1917/12/revolution-against-capital.htm",
+              "readingNote": {
+                "title": "精读要点：从克罗齐“唯心主义影响”的质疑到葛兰西对“积极历史意志”的一贯坚持",
+                "summary": "当时不少正统派批评此文带有意大利新黑格尔派（如克罗齐与秦梯利）的唯意志论印记；但葛兰西并非鼓吹空想蛮干，而是论证战争已经压缩并摧毁了资产阶级常规演进秩序。",
+                "location": "The Revolution Against 'Capital'（SPWI:34–37；参见 PPW:39–42）",
+                "closeReading": "对照 1917 年此文与十五年后《狱中札记》Q11 批判布哈林《通俗手册》，会发现惊人的理论连贯性：1）早年葛兰西虽仍用较浓的“理念与集体意志”语言（如“他们不是马克思主义者，而是靠自身生命体验活出了马克思主义思想内核”），但核心靶子与晚年完全一致——反对把历史规律当成某种不顾人的认知与动员、会自动替你完成任务的冷冰冰物理定律；2）文中也敏锐预见到俄国革命者面临着“在贫困废墟上接手政治权力而缺少成熟生产基础”的巨大集体主义重担。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · The Revolution Against 'Capital'",
+                    "url": "https://www.marxists.org/archive/gramsci/1917/12/revolution-against-capital.htm"
+                  },
+                  {
+                    "label": "SEP · Antonio Gramsci §2.1",
+                    "url": "https://plato.stanford.edu/entries/gramsci/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "gramsci:work:l-ordine-nuovo:sec:workers-democracy",
+              "kind": "chapter",
+              "name": "1919 年 6 月《工人民主》·工厂委员会与新型工人国家胚胎",
+              "title": "《〈新秩序〉与早期政治文选》1919 年 6 月《工人民主》·工厂委员会与新型工人国家胚胎",
+              "location": "L'Ordine Nuovo（1919 年 6 月 21 日，与陶里亚蒂合署；SPWI:65–68）",
+              "text": "面对一战后都灵菲亚特（FIAT）等现代重工业厂区风起云涌的罢工与占厂浪潮，葛兰西在《工人民主》发出纲领性设问：**“无产阶级国家在社会何处已经悄悄萌芽？”**他认为，传统社会党与改良派工会只是立足于资本主义劳动契约市场之内、力图替雇佣劳动力争取更高价格的商业防御组织，绝无法直接蜕变为社会主义国家机关。真正的国家胚胎必须扎根在现代大工业的车间现场——将原本只负责劳资琐碎申诉的工厂“内部委员会”（commissioni interne）改组为全体工人在每座车间直接选举产生的**工厂委员会**（Consigli di fabbrica），连结机械师、技术员与普通劳工，学习协同统筹整个工厂与街区生产技术流程，使生产者真正成为自身社会合作关系的主人。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/gramsci/1919/06/workers-democracy.htm",
+              "readingNote": {
+                "title": "精读要点：从“工厂委员会自治”到“现代君主先锋党”——1920 年败局如何迫使葛兰西重写战略？",
+                "summary": "1920 年 9 月都灵大罢工因局限于北部工业区、缺乏农村农民与全国政党联动而被孤立绞杀，这一惨痛教训成为理解《狱中札记》全部转向的关键钥匙。",
+                "location": "Workers' Democracy（SPWI:65–68）及 1919–1920《工会与委员会》诸文（SPWI:98–124）",
+                "closeReading": "把 1919 年《工人民主》放进 1920–1926 年的意大利政治史里读能消除两种单面化错觉：1）早年葛兰西对“基层生产者自治民主”的信赖并非凭空浪漫——都灵技术工人在占领厂房期间确实在没有老板的情况下维持生产；2）正因亲历“光靠北方先进工厂单兵突进根本敌不过北方资本家联合南方地主国家暴力”，葛兰西随后才创建意共（1921）、起草《里昂提纲》与《南方问题若干论纲》（1926），并在狱中深刻提出只有把生产领域的组织力、全国政党的战略中心以及赢取南方农民和知识分子同意的“文化领导权”结合，革命才能走出孤岛。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · Workers' Democracy (1919)",
+                    "url": "https://www.marxists.org/archive/gramsci/1919/06/workers-democracy.htm"
+                  },
+                  {
+                    "label": "SEP · Antonio Gramsci §2.2",
+                    "url": "https://plato.stanford.edu/entries/gramsci/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "gramsci:work:southern-question",
+          "title": "南方问题若干论纲",
+          "aliases": [
+            "Alcuni temi della quistione meridionale",
+            "Some Aspects of the Southern Question"
+          ],
+          "year": "1926/1930",
+          "maturity": "guided",
+          "description": "葛兰西被墨索里尼政府逮捕前几周（1926 年 10 月）赶写而未最终完稿的里程碑长文，1930 年首次刊于巴黎流亡刊物《工人国家》。文章全面总结意共《里昂提纲》路线，首次把列宁意义上的“无产阶级领导权（egemonia）”从纯政治联盟推进到社会文化心理结构层面：深刻剖析北方工业资本与南方大地主依靠南方知识分子（尤其哲学家贝内代托·克罗齐与福图纳托）搭建起的“农业历史集团”如何剥削并分化农民，提出北方工人必须放弃种族歧视与行会私利，主动承担全民族被压迫群众的领导权。",
+          "attribution": "1926 年 10 月撰于罗马被捕前夕（未完稿），1930 年首次发表于《工人国家》（Lo Stato Operaio）",
+          "edition": "意文 Einaudi 本；英译 Quintin Hoare 编 SPWII:441–462；另有 PPW:313–337",
+          "source": "https://plato.stanford.edu/entries/gramsci/",
+          "readingNote": {
+            "title": "导读提示：为什么《南方问题若干论纲》是从早年工厂委员会理论迈向《狱中札记》的决定性枢纽？",
+            "summary": "在这篇写于囚禁前夕的未完文本里，日后《狱中札记》的四大支柱——“领导权”“历史集团”“传统知识分子 vs 有机知识分子”“克罗齐角色”——已悉数破土而出。",
+            "location": "Alcuni temi della quistione meridionale（1926；SPWII:441–462）",
+            "closeReading": "精读此篇最震撼之处在于葛兰西对“南方为什么陷入依附贫困、农民为何一再追随反动牧师与地主”的文化—社会结构解析：北方布尔乔亚长期向北方工人灌输“南方是拖累工业进步的寄生虫”偏见，而南方中小资产阶级知识分子充当大地主与农民之间的基层传话人（律师、村长、教士），高层则由那不勒斯的克罗齐提供精致自由主义哲学掩护，锁死南北人民汇流的可能。葛兰西据此要求无产阶级在物质与意识形态上主动为农民问题牺牲局部经济特权，为狱中领导权学说奠下最具体的历史样本。",
+            "sources": [
+              {
+                "label": "SEP · Antonio Gramsci §2.3 & §3.1",
+                "url": "https://plato.stanford.edu/entries/gramsci/"
+              }
+            ]
+          },
+          "sections": []
+        },
         {
           "id": "gramsci:work:prison-notebooks",
           "title": "狱中札记",
-          "aliases": [],
+          "aliases": [
+            "Quaderni del carcere",
+            "Prison Notebooks"
+          ],
           "year": "1929–1935/1948–1951",
           "maturity": "deep",
-          "description": "二十世纪马克思主义政治理论最具创见的文献之一，围绕霸权、市民社会、知识分子、马基雅维利与“现代君主”、福特制及历史集团展开系统思考。",
-          "attribution": "1929–1935 年狱中撰写，战后整理出版",
-          "source": "https://files.libcom.org/files/Gramsci%20-%20Selections%20from%20the%20Prison%20Notebooks.pdf",
-          "readingNote": null,
+          "description": "二十世纪马克思主义政治哲学与文化理论最宏富的遗产。1929 年起在法西斯监狱与重病折磨中陆续写成 29 册笔记本（约三千页手稿），围绕整合国家、文化领导权、阵地战、有机知识分子、常识批判、现代君主、消极革命及福特制展开纵横交织的笔记式思考；1948–1951 年初以六卷专题选编面世，1975 年经杰拉塔纳四卷批判版彻底还原各册（Q1–Q29）原始撰写与修订脉络。",
+          "attribution": "1929–1935 年狱中撰写（使用避开狱方审查的加密术语）；1948–1951 年战后六卷主题选编本问世；1975 年 Einaudi 推出杰拉塔纳四卷本批判版",
+          "edition": "Gerratana 1975 批判版 Q1–Q29（Einaudi 四卷，NUE 164）；英译通行 SPN (1971) / FSPN (1995) 及 Buttigieg 全译本",
+          "source": "https://www.marxists.org/archive/gramsci/prison_notebooks/index.htm",
+          "catalog": "https://plato.stanford.edu/entries/gramsci/",
+          "readingNote": {
+            "title": "全书导读：为什么读《狱中札记》绝不能脱离杰拉塔纳 1975 年批判版的 Q 编号与“修订重写”脉络？",
+            "summary": "战后最初流布的专题汇编把葛兰西不同年份、不同语境的残篇拼接在一起，制造出他拥有某种固定不变体系的假象；唯有依据 Q 编号重读其笔记本层累结构，方能看清概念如何在思考中逐年推进。",
+            "location": "Quaderni del carcere (Gerratana ed. 1975), Vols. 1–4（Q1–Q29）；SPN (1971)",
+            "closeReading": "精读《狱中札记》须掌握三重文献指南：1）**三类文本的辨识（A、B、C 文本）**：葛兰西最初在杂记本（如 Q1–Q8）草拟初步批注（A 文本），1932 年后病况恶化，他集中重编出专门“专题笔记本”（如 Q10 评克罗齐、Q11 实践哲学、Q12 知识分子、Q13 马基雅维利政治学、Q22 美国主义与福特制），将早期 A 文本大幅删改精炼为定稿（C 文本），另有只写一次的 B 文本——Gerratana 1975 版首次完整还原这层动态历史；2）**防审查密码辞典**：由于法西斯监狱严禁马克思主义违禁品，葛兰西被迫改用“实践哲学”（filosofia della prassi）指称马克思主义，“伊里奇”指列宁，“文化世界观的领袖权/方向”细密延伸“领导权”（egemonia）；3）**核心贯穿线**：无论是谈方言语法、福特汽车流水线还是意大利复兴史，所有问题皆围绕同一个轴心旋转——被统治群体如何摆脱“支离破碎的从属常识”，锻造足以承接并重塑现代文明的自主领导权。",
+            "sources": [
+              {
+                "label": "SEP · Antonio Gramsci §3 & §4",
+                "url": "https://plato.stanford.edu/entries/gramsci/"
+              },
+              {
+                "label": "Marxists.org · Prison Notebooks Index",
+                "url": "https://www.marxists.org/archive/gramsci/prison_notebooks/index.htm"
+              },
+              {
+                "label": "SPN (1971 PDF, Hoare & Nowell-Smith)",
+                "url": "https://files.libcom.org/files/Gramsci%20-%20Selections%20from%20the%20Prison%20Notebooks.pdf"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "gramsci:work:prison-notebooks:sec:hegemony-civil-society",
               "kind": "chapter",
-              "name": "强制与同意：市民社会中的领导权",
-              "title": "《狱中札记》强制与同意：市民社会中的领导权",
-              "location": "札记第12–13册选段",
-              "text": "葛兰西把完整国家界定为“政治社会加市民社会”，即披着强制铠甲的领导权；说明为何在拥有坚固市民社会堑壕的西方国家，革命必须先在思想与文化层面赢得大众同意。",
+              "name": "Q6 §88, Q7 §16, Q13 §17·整合国家、领导权与东西方阵地战",
+              "title": "《狱中札记》Q6 §88, Q7 §16, Q13 §17·整合国家、领导权与东西方阵地战",
+              "location": "Gerratana Q6 §88、Q7 §16、Q13 §17（SPN:12, 238–247, 263）",
+              "text": "针对把国家仅仅等同于政府内阁、军队与警察（即狭义**政治社会**）的自由主义夜警国家观及庸俗经济决定论，葛兰西在 Q6 §88 立下经典界定：**“国家 = 政治社会 + 市民社会，换言之，即披着强制铠甲的领导权”**——这种涵盖学校、教会、工会、报纸与家庭风俗的总体统治网被称为**整合国家**（Stato integrale）。正常时期统治阶级并不主要靠刺刀镇压，而是通过在市民社会组织道德、文化与生活方式上的积极**同意**（领导权/霸权，egemonia）来维持秩序；唯有在同意破产的危机时刻，强制铁甲才赤裸登场。由此导出 Q7 §16 著名的战略对比：在 1917 年的**东方**（俄国），国家政权是一切，市民社会“原始而胶状”，故布尔什维克得以靠正面突袭夺取冬宫（**运动战**）；而在**西方**发达资本主义国家，国家只是前沿那一道战壕，其后耸立着市民社会纵横交错的坚固堡垒与堑壕体系，任何危机若无先行的**阵地战**（在文化、教育与民间社团中持久夺取心理认同和反霸权阵地）都将一击即溃。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://www.marxists.org/archive/gramsci/prison_notebooks/state_civil/index.htm",
+              "readingNote": {
+                "title": "精读要点：澄清对“市民社会”与“阵地战”的两种流行曲解（自由派美化 vs 议会改良主义）",
+                "summary": "葛兰西绝不把市民社会浪漫化为“纯洁反抗国家权力的自由绿洲”，也不认为阵地战可以永远取代政治决断与对国家暴力机器的应对。",
+                "location": "Q6 §88 (1931); Q7 §16 (1930–1931); Q13 §17 (1932–1934)（SPN:220–247）",
+                "closeReading": "精读此组笔记须警惕佩里·安德森在名文《葛兰西的二律背反》中指出的复杂张力，并澄清两点误读：1）**市民社会不是独立于国家之外的第三方花园**：在黑格尔、早期马克思及部分当代 NGO 话语中，市民社会往往被看成与国家对立的私人领域；葛兰西有时在笔记本里把政治社会与市民社会做方法论区分，有时又强调“市民社会本来就是整合国家的一部分”（且充当“伦理国家/教育者”），正因为资产阶级靠民间文化教育“自发”塑造顺从，才比赤裸警察更加坚固；2）**“阵地战”不等于放弃对抗的温和议会改良**：军事史上的阵地战仍是决定胜负的残酷战争，只是胜负取决于在危机总爆发前能否先在市民社会瓦解旧政权道德合法性、建立全新历史集团。",
+                "sources": [
+                  {
+                    "label": "SEP · Antonio Gramsci §3.1–3.2",
+                    "url": "https://plato.stanford.edu/entries/gramsci/"
+                  },
+                  {
+                    "label": "Marxists.org · State and Civil Society",
+                    "url": "https://www.marxists.org/archive/gramsci/prison_notebooks/state_civil/index.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "gramsci:work:prison-notebooks:sec:intellectuals-education",
+              "kind": "chapter",
+              "name": "Q12 §§1–3·有机知识分子、传统知识分子与统一学校",
+              "title": "《狱中札记》Q12 §§1–3·有机知识分子、传统知识分子与统一学校",
+              "location": "Gerratana Q12 §§1–3（1932；SPN:5–43）",
+              "text": "Q12 开篇 §1 彻底重塑了西方社会学对“知识分子”的狭隘理解：不能按“是否从事抽象书斋脑力劳动”来界定知识分子（因为哪怕最粗笨的体力劳动也包含最低限度的智力判断），而应从整个社会关系网络的“组织与连接功能”来定位——**“一切人都是知识分子……但并非所有人在社会中都担负知识分子的职能。”**葛兰西据此做出著名的二分：每一兴起中的基本经济阶级都会连带催生出自己的**有机知识分子**（例如现代工厂工程师、企业管理者、技师与经济学家），负责替本阶级赋予生产与社会领导权的同质性和自觉；而像神职人员、古老学院人文教授、乡绅律师等则看似超然独立于现存阶级之上、仿佛只忠于永恒精神传统，实则是昔日历史生产方式的遗留——**传统知识分子**。任何新兴集团若想成功建立领导权，不仅须从自己实践内部锻造有机知识分子，还必须竭力同化并改造传统知识分子。§2 进而批评墨索里尼教育改革用“职业专科分流”过早把工农子弟锁死在体力轨道，倡导兼具人文通识与劳动技艺的**统一学校（scuola unica）**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/gramsci/",
+              "readingNote": {
+                "title": "精读要点：为什么说“公司技术主管和程序员”恰恰最符合葛兰西笔下的有机知识分子？",
+                "summary": "日常汉语一提“知识分子”只想到作家教授，而葛兰西恰恰点明：最核心的资产阶级有机知识分子正是替资本运转和国家科层提供技术理性背书的专业管理阶层。",
+                "location": "Q12 §§1–3（1932；SPN:5–23 论知识分子形成；SPN:26–43 论教育）",
+                "closeReading": "精读 Q12 要抓住两层核心洞察：1）**“哲学家坐在书斋里不等于超脱阶级”**：葛兰西特别解剖了如克罗齐那类传统知识分子的自我幻觉——他们越是自诩“站在世俗党派斗争之上守护纯粹真理”，他们那种去阶级化的高雅美学与历史叙事在客观上就越能替现存统治结构充当柔性的精神缓冲垫；2）**《统一学校》的民主激进意涵（Q12 §2）**：针对“穷人孩子学实用技能好找工作、精英孩子学拉丁文和哲学”的假关怀，葛兰西犀利指出早期职业分流是赤裸的阶级世袭固化——真正的民主教育必须让所有劳动阶级子女获得成为潜在“统治者/公民立法者”的全人格人文—科学底蕴。",
+                "sources": [
+                  {
+                    "label": "SEP · Antonio Gramsci §3.3",
+                    "url": "https://plato.stanford.edu/entries/gramsci/"
+                  },
+                  {
+                    "label": "SPN (1971 PDF, pp. 5–43)",
+                    "url": "https://files.libcom.org/files/Gramsci%20-%20Selections%20from%20the%20Prison%20Notebooks.pdf"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "gramsci:work:prison-notebooks:sec:philosophy-of-praxis",
+              "kind": "chapter",
+              "name": "Q11 §§12–35·实践哲学、常识与“良识”及对布哈林的批判",
+              "title": "《狱中札记》Q11 §§12–35·实践哲学、常识与“良识”及对布哈林的批判",
+              "location": "Gerratana Q11 §§12–35（1932–1933；SPN:323–472）",
+              "text": "Q11《哲学研究导论》是葛兰西哲学深度最高的一册笔记。§12 先破除“哲学是高深学院专学”的成见，揭示每个普通人都因使用语言、信奉民间宗教、遵循习俗而潜含一套关于世界的“自发哲学”；但普通从属群体的**常识（senso comune）**是杂乱、拼凑且自我矛盾的——既包含顺从宿命与权威迷信的毒素，又往往在底层劳作经验中闪耀着切实的**良识（buon senso，健康核心）**，而“矛盾意识”恰使群众停留在思想被别人引导的被动状态。紧接着在 §§13–35，葛兰西严厉清算**布哈林**《历史唯物主义理论通俗手册》中的“庸俗唯物主义”：布哈林妄图仿照自然科学实证社会学，把历史抽炼成独立于人的活动之外的机械因果进化铁律，不仅阉割了辩证法、落回形而上学“物自体”崇拜，更把理论与大众活生生经验彻底割裂。作为替代，葛兰西发展安东尼奥·拉布里奥拉的命名，将马克思主义定位为**“实践哲学”（filosofia della prassi）**——一种“绝对的历史主义”与“绝对的世俗化”，即在不断改造常识、把理论与群众行动拧成历史合力的过程中自证其真理性。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/gramsci/prison_notebooks/11/index.htm",
+              "readingNote": {
+                "title": "精读要点：如何理解葛兰西对“客观实在”的重新界定——“客观”等于人类历史地达成的主体间普遍性吗？",
+                "summary": "葛兰西在 Q11 既批判布哈林式把客观性等同于“没有人的纯粹物理石头”，又谨慎避开主观随意相对主义，提出了颇具实践哲思的“客观即历史普遍同意”。",
+                "location": "Q11 §12（SPN:323–343）; §§13–35 对布哈林通俗手册批判（SPN:419–472）",
+                "closeReading": "细读 Q11 必须留意两处极深邃的哲理辨析：1）**对英语“Common Sense”与意语“Senso Comune”的译义警示**：英语常把 Common Sense 当作值得夸赞的“健全常理”，而在葛兰西这里，*senso comune* 是历史积淀下来的“大众盲从成见（往往混杂迷信与过时哲学渣滓）”，真正具有批判芽苗的实用判断力他另称为 *buon senso*（良识）；批判理论不能居高临下嘲笑大众“愚昧”，而要深入 *senso comune* 内部剥出 *buon senso* 并提升其一致性；2）**“客观即人为普遍（humanly objective = historically subjective）”**（Q11 §17 / §37, SPN:445–446）：脱离一切人类感知、语言与生产实践去谈“上帝视角下的外在物体自在性质”纯属神学残余；所谓科学客观规律，正是在东西南北全人类通过生产、实验与语言验证而共同达到的“历史上普遍的主体间性”。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · Notebook 11 (Q11 Index)",
+                    "url": "https://www.marxists.org/archive/gramsci/prison_notebooks/11/index.htm"
+                  },
+                  {
+                    "label": "SEP · Antonio Gramsci §3.4–3.5",
+                    "url": "https://plato.stanford.edu/entries/gramsci/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "gramsci:work:prison-notebooks:sec:modern-prince-passive-rev",
+              "kind": "chapter",
+              "name": "Q13 §1, Q15 §§11, 62, Q10 II §61·“现代君主”与“消极革命”",
+              "title": "《狱中札记》Q13 §1, Q15 §§11, 62, Q10 II §61·“现代君主”与“消极革命”",
+              "location": "Gerratana Q13 §1（SPN:125–133）; Q15 §§11, 62 & Q10 II §61（SPN:105–120）",
+              "text": "Q13《关于马基雅维利政治的短札》§1 以思想史上罕见的气魄，把文艺复兴《君主论》解读为用“活生生政治神话”在分裂的意大利土地上唤醒**民族—人民集体意志**（volontà collettiva nazional-popolare）的行动纲领。然而在当代大工业与大众民主时代，个人独裁英雄不再可能承担缔造新国家的使命——**“现代君主”（il moderno Principe）只能是一个有机组织起来的政治政党**，它必须充当现代“雅各宾派”，既扎根阶级生产秩序又主动超越单一行业私利、兼负知识与道德改革使命，将经济基础与文化上层建筑锻造为一个不可分割的**历史集团**（blocco storico）。与这种动员底层群众的激进改革相对，葛兰西借意大利史学家文琴佐·库奥科的术语，在 Q15 与 Q10 中铸造出极具解释力的反面概念——**消极革命（rivoluzione passiva）**：当支配集团遭遇严重结构危机却又不允许底层发动类似法国大革命的翻天巨变时，往往通过自上而下的国家官僚改革、技术现代化与暗中吸纳反对派领袖（如 19 世纪意大利加富尔统一建国与 20 世纪法西斯主义公司国家制），在“不变中有变、以改良消解革命”的复辟—革新中保住既得支配权。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/gramsci/prison_notebooks/modern_prince/index.htm",
+              "readingNote": {
+                "title": "精读要点：从“意大利复兴运动为什么没有土地革命”到法西斯主义——“消极革命”的当代解释力",
+                "summary": "加富尔和温和派用巧妙的政治收编（trasformismo）瓦解了马志尼与加里波第激进派，建成了统一意大利王国却不敢动员南方农民分地，种下日后法西斯滋生的结构恶果。",
+                "location": "Q13 §1 (Modern Prince, SPN:125–133); Q15 §§11, 62 & Q19 (Risorgimento & Passive Revolution, SPN:52–120)",
+                "closeReading": "精读此组笔记宜抓紧两组互文脉络：1）**如何辩证评估“现代君主”中的集中与民主？**：Q13 与 Q14 中的葛兰西显然继承了列宁《怎么办？》以来对革命党严密纪律的重视（主张普通基层党员、坚强领导核心与中间骨干“三要素”的有机结合，甚至坦言新哲学在群众初段往往以“信仰”形式立足），但同时他又严厉区别“有机民主集中制”（来自底层的推动力与上层指令不断双向调适）与“官僚集中制”（死板发号施令而令全党腐朽僵化，SPN:188–190）；2）**“消极革命”作为世界近代史总范畴**：在 Q10 II §61 与 Q15 中，葛兰西反批克罗齐只歌颂 1815–1914 年欧洲“自由理性和平演进”却遮蔽暴力压迫，指出即便法西斯社团国家甚至 1929 年危机后的“福特制经济规划”，也都在不同程度上属于资本主义为绕开无产阶级革命而实施的“消极革命”。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · The Modern Prince",
+                    "url": "https://www.marxists.org/archive/gramsci/prison_notebooks/modern_prince/index.htm"
+                  },
+                  {
+                    "label": "SEP · Antonio Gramsci §3.2 & §3.6",
+                    "url": "https://plato.stanford.edu/entries/gramsci/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "gramsci:work:prison-notebooks:sec:americanism-fordism",
+              "kind": "chapter",
+              "name": "Q22 §§1–15·《美国主义与福特制》：生产现场的新型霸权",
+              "title": "《狱中札记》Q22 §§1–15·《美国主义与福特制》：生产现场的新型霸权",
+              "location": "Gerratana Q22 §§1–15（1934；SPN:279–318）",
+              "text": "如果说早年《新秩序》还带有欧洲人文主义对生产者的浪漫期待，狱中后期专册 Q22《美国主义与福特制》则展现了葛兰西面对现代美国大规模泰勒制—福特制装配线工业时极其冷峻的政治经济学洞察。在美国，资本没有欧洲贵族与教士那种沉重传统寄生官僚包袱，得以顺畅推动彻底的生产合理化；福特制不仅依靠时间拆解使工人沦为“受训大猩猩”式精准动作零件，更巧妙利用**高工资（五美元日薪）**与企业监查员强制推行的**禁酒、稳固一夫一妻家庭、清教式克己节欲**，把道德规训直接焊进肌肉神经系统！由此葛兰西发出那句穿透二十世纪全部管理学与社会理论的论断：**在高度工业化的美国，“领导权直接诞生于工厂内部”**——不像欧洲需要繁复的传统知识分子和教会意识形态兜底，现代流水线本身就是一台生产温顺、高效且自愿合作的新型人类主体的强力装置。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/gramsci/",
+              "readingNote": {
+                "title": "精读要点：为什么葛兰西既绝不站在浪漫封建美学立场上咒骂福特制，又警惕它把人训成“不思考的机器”？",
+                "summary": "在面对美国工业效率冲击时，葛兰西冷静分辨出“技术机械化协作对废除落后懒散寄生阶层的进步面向”与“垄断资本通过道德管教把肌肉自动化变相统治灵魂的阶级压迫”。",
+                "location": "Q22 §§1–15（1934；SPN:279–318，尤其 §§1, 10–13 论“受训大猩猩”与高工资）",
+                "closeReading": "精读 Q22 可一举打通葛兰西与阿多诺《启蒙辩证法》、马尔库塞《单向度的人》及福柯《规训与惩罚》的内在对话：1）**对身体与性道德的政治经济学剖析（Q22 §10–11）**：为什么福特公司派调查员上门查工人家里是不是喝醉、乱交？绝不是资本家突发道德洁癖，而是高强度高速流水线绝不容许工人第二天宿醉或精力涣散——生产方式要求整套私人生活、性伦理与休闲时间必须彻底配合机器再生产节拍；2）**“肉体机械化能否解放头脑？”的辩证悬念**：葛兰西引用“受训大猩猩”反讽泰勒自己的粗俗比喻后，反而提出一种冷峻观察——一旦手指动作完全熟稔自动化，工人大脑反而不再被繁琐手工技巧占满，有可能腾出思考空间去认清自身受剥削的处境（当然前提是不被高工资消费主义麻醉）。",
+                "sources": [
+                  {
+                    "label": "SEP · Antonio Gramsci §3.3",
+                    "url": "https://plato.stanford.edu/entries/gramsci/"
+                  },
+                  {
+                    "label": "SPN (1971 PDF, Americanism and Fordism pp. 279–318)",
+                    "url": "https://files.libcom.org/files/Gramsci%20-%20Selections%20from%20the%20Prison%20Notebooks.pdf"
+                  }
+                ]
+              }
             }
           ]
+        },
+        {
+          "id": "gramsci:work:prison-letters",
+          "title": "狱中书信",
+          "aliases": [
+            "Lettere dal carcere",
+            "Letters from Prison"
+          ],
+          "year": "1926–1937/1947",
+          "maturity": "guided",
+          "description": "葛兰西十年监禁期间致妻妹塔尼娅·舒赫特、妻子尤莉娅、两个儿子、母亲及挚友皮耶罗·斯拉法（经济学家）的近五百封私人书简。1947 年率先在意大利面世并获维亚雷焦文学奖，虽受限于狱警审阅而极少直接讨论党派路线，却如实记录了他如何从克罗齐历史哲学 critique、比较文学、语言学与儿子教育点滴中一步步构思出《狱中札记》蓝图，并以钢铁意志抵抗孤独与肉体崩溃。",
+          "attribution": "1926–1937 年写于狱中，1947 年初版，后经 Santucci 等修订增补",
+          "edition": "意文 Santucci 编版（Sellerio / Einaudi）；英译 Frank Rosengarten 两卷全译本 Letters from Prison (Columbia UP 1994) 及 Hamish Henderson 选译本",
+          "source": "https://plato.stanford.edu/entries/gramsci/",
+          "readingNote": {
+            "title": "导读提示：为什么要把《狱中书信》与《狱中札记》交叉对读？",
+            "summary": "许多《狱中札记》里晦涩残缺的论证动机——尤其是为什么选择“意大利知识分子”“克罗齐”和“民粹通俗小说”作切入口——都在他致塔尼娅和斯拉法的私人信件里写得一清二楚。",
+            "location": "Lettere dal carcere（1947；尤 1927 年 3 月 19 日致塔尼娅、1931–1932 年评克罗齐诸信）",
+            "closeReading": "在 1927 年 3 月 19 日致塔尼娅的著名信中，葛兰西写下在铁窗绝境里想要立下一项“*für ewig*（面向永恒的、不受日常新闻流逝吞没的）大计划”，列出了包括意大利知识分子史、比较语言学与民间通俗戏剧在内的四大课题；而在 1932 年由塔尼娅转达给剑桥经济学家挚友斯拉法的一系列关于贝内代托·克罗齐的信件中，他更像打草稿一样提前演练了 Q10 与 Q11 的核心批判（揭示克罗齐用“自由宗教”替资产阶级立宪统治编织“知识分子护教论”）。书信中的“理智的悲观主义，意志的乐观主义”（原引自罗曼·罗兰、屡屡化作格言自勉）更是理解其全部实践哲学心理底色的钥匙。",
+            "sources": [
+              {
+                "label": "SEP · Antonio Gramsci §1.5 & §3",
+                "url": "https://plato.stanford.edu/entries/gramsci/"
+              }
+            ]
+          },
+          "sections": []
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "grotius",
@@ -25725,7 +26512,8 @@ window.philosophyAtlasData = {
       "shortName": "卢卡奇",
       "latin": "György Lukács",
       "aliases": [
-        "卢卡奇"
+        "卢卡奇",
+        "乔治·卢卡奇"
       ],
       "born": 1885,
       "died": 1971,
@@ -25733,84 +26521,478 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "politics",
       "maturity": "deep",
-      "summary": "西方马克思主义的奠基人。卢卡奇把马克思的商品拜物教分析与马克斯·韦伯的合理化理论熔为一炉，提出“物化”概念与总体性辩证法，开启了以意识形态批判和文化分析为核心的西方马学传统。",
+      "summary": "西方马克思主义哲学传统的奠基人。早年受齐美尔、韦伯与新康德主义熏陶，在《小说理论》中以“先验的无家可归”诊断现代意义分裂；1918 年加入匈牙利共产党后写成《历史与阶级意识》，创造性地把马克思商品拜物教分析与韦伯合理化社会学熔铸为“物化”理论与总体性辩证法；晚年经 1967 年再版序言自我清算早期黑格尔式唯心倾向，转向以“劳动目的性设定”为轴心的《关于社会存在的本体论》。",
+      "scopeNote": "卢卡奇思想跨越前马克思主义美学、二十世纪二十年代革命辩证法、三五十年代现实主义文艺理论与晚年社会本体论四个阶段：① **早年悲剧与形式美学期（1908–1918）**：《心灵与形式》（1911）及《小说理论》（1916 刊、1920 成书，1962 年补序）以“形式/生命”张力和浪漫反资本主义立论；② **经典西方马克思主义转向期（1918–1928）**：论文集《历史与阶级意识》（1923，收录 1919–1922 年各篇，另有生前未刊辩护手稿《尾随主义与辩证法》约 1925）、《列宁》（1924）及因遭共产国际批判而转向妥协的《勃鲁姆提纲》（1928）；③ **苏联流亡与现实主义美学/反非理性主义期（1930–1956）**：《青年黑格尔》（1948 刊）、《理性的毁灭》（1954）与《历史小说》（1955），因政治气候与哲学反思转持列宁式反映论并严苛划分“辩证法 vs 资产阶级非理性主义”；④ **布达佩斯晚年本体论重构期（1957–1971）**：亲撰《〈历史与阶级意识〉1967 年新版序言》厘清对象化与异化，并留下逝后出版的巨著《关于社会存在的本体论》（1984–1986 德文完全本），孕育出阿格妮丝·赫勒等“布达佩斯学派”。",
       "source": "https://plato.stanford.edu/entries/lukacs/",
+      "additionalSources": [
+        {
+          "label": "SEP · Critical Theory (Frankfurt School)",
+          "url": "https://plato.stanford.edu/entries/critical-theory/"
+        },
+        {
+          "label": "SEP · Karl Marx",
+          "url": "https://plato.stanford.edu/entries/marx/"
+        },
+        {
+          "label": "SEP · Theodor W. Adorno",
+          "url": "https://plato.stanford.edu/entries/adorno/"
+        },
+        {
+          "label": "Marxists Internet Archive · Georg Lukács Archive",
+          "url": "https://www.marxists.org/archive/lukacs/index.htm"
+        }
+      ],
+      "corpus": {
+        "note": "德文标准汇编为 Luchterhand 出版社刊行的 17 卷本《卢卡奇全集》（Georg Lukács Werke，简称 GW，1962–1986，含未收全的早期德文稿与书信）：《历史与阶级意识》收于 GW 2（附 1967 年新版序言）；《青年黑格尔》收于 GW 8；《理性的毁灭》收于 GW 9；《审美特性》收于 GW 11–12；遗著《关于社会存在的本体论》分两卷收于 GW 13–14（含前论 Prolegomena）。《小说理论》通行 Cassirer 1920 初版与 Luchterhand 单行本（含 1962 年序）。英译通行 Anna Bostock 译《小说理论》（Merlin / MIT Press 1971）、Rodney Livingstone 译《历史与阶级意识》（Merlin / MIT Press 1971）及 David Fernbach 译《社会存在本体论》三卷选本（Merlin 1978–1980）；中文通行杜章智等译《历史与阶级意识》、燕宏远/李耕译《小说理论》、王玖兴译《青年黑格尔》与白锡堃等译《关于社会存在的本体论》。",
+        "references": [
+          {
+            "label": "SEP · Georg (György) Lukács 主条目",
+            "url": "https://plato.stanford.edu/entries/lukacs/"
+          },
+          {
+            "label": "Marxists.org · History and Class Consciousness (1923/1967)",
+            "url": "https://www.marxists.org/archive/lukacs/works/history/index.htm"
+          },
+          {
+            "label": "Marxists.org · The Theory of the Novel (1916/1920)",
+            "url": "https://www.marxists.org/archive/lukacs/works/theory-novel/index.htm"
+          },
+          {
+            "label": "Marxists.org · Lenin: A Study in the Unity of his Thought (1924)",
+            "url": "https://www.marxists.org/archive/lukacs/works/1924/lenin/index.htm"
+          }
+        ]
+      },
+      "keywords": [
+        "物化",
+        "总体性辩证法",
+        "商品拜物教",
+        "资产阶级二律背反",
+        "先验无家可归",
+        "对象化与异化",
+        "劳动目的性设定"
+      ],
       "featuredWorkTitles": [
-        "历史与阶级意识"
+        "小说理论",
+        "历史与阶级意识",
+        "关于社会存在的本体论"
       ],
       "themes": [
         {
           "id": "lukacs:theme:reification",
-          "title": "物化现象与资产阶级意识二律背反",
-          "guide": "在发达商品社会中，人与人的社会关系不仅在交换中表现为物与物的关系，更渗透进工厂分工、科层法制与哲学主客体分裂，造成全社会的“物化”意识。",
+          "title": "物化结构、合理化与资产阶级意识二律背反",
+          "guide": "将马克思《资本论》商品拜物教分析与韦伯工具合理化、齐美尔货币哲学相贯通，论证商品形式不仅扭曲经济分配，更扩张为支配现代工厂分工、科层行政与成文法制的全社会“对象性形式”。由此，近代哲学自康德“物自体”至黑格尔绝对精神始终无法弥合的主客裂隙与形式—内容二律背反，实质上是思想在“物化第二自然”面前的静观无力。",
           "workIds": [
             "lukacs:work:history-class-consciousness"
           ]
         },
         {
           "id": "lukacs:theme:totality",
-          "title": "总体性辩证法与无产阶级视角",
-          "guide": "正统马克思主义的精髓在于以辩证总体性把握历史过程；唯有处于商品化最底端又作为劳动主体的无产阶级，才可能突破孤立事实崇拜而实现主客体统一的历史自我意识。",
+          "title": "总体性辩证法、无产阶级立场与革命组织",
+          "guide": "针对第二国际实证主义与自然辩证法将马克思主义贬为机械决定论“社会学”的倾向，卢卡奇宣称“正统马克思主义专指方法上的辩证总体性”——唯有把孤立“事实”放回生成变化的历史总体中介之中才能突破拜物教假象。处于商品化最底端又作为劳动创造者的无产阶级，一旦经由先锋政党组织中介将潜在阶级意识转化为自为实践，便能担纲历史“同一主客体”。",
           "workIds": [
             "lukacs:work:history-class-consciousness"
           ]
         },
         {
           "id": "lukacs:theme:aesthetics-ontology",
-          "title": "小说理论与现实主义美学",
-          "guide": "早期从“先验的无家可归”诊断现代小说的形式史；后期倡导批判现实主义美学并晚年撰写《关于社会存在的本体论》。",
+          "title": "小说形式史、黑格尔辩证法重构与现实主义美学",
+          "guide": "前期《小说理论》对比古希腊史诗“整全封闭文明”与现代“被神遗弃世界”，借“先验的无家可归”与反讽机制梳理长篇小说的历史类型学；三十年代起清算早年激进唯心色彩后，卢卡奇转而借助斯密与黑格尔“对象化”研究写作《青年黑格尔》，倡导透过典型人物揭示社会历史总体动向的批判现实主义美学，并在《理性的毁灭》中极富争议地将尼采至海德格尔归入“非理性主义”谱系。",
           "workIds": [
             "lukacs:work:theory-of-novel",
+            "lukacs:work:young-hegel",
+            "lukacs:work:destruction-of-reason"
+          ]
+        },
+        {
+          "id": "lukacs:theme:social-being-ontology",
+          "title": "1967 年自我批判与社会存在本体论",
+          "guide": "晚年重审 1923 年名著时，卢卡奇在《1967 年新版序言》严厉反省当年将黑格尔式“对象化/外化”混同于资本主义历史“异化”且缺失“劳动”范畴的理论失误。在遗著《关于社会存在的本体论》中，他区分无机界、有机界与社会存在三层实在，论证人类“劳动”作为有意识的“目的性设定”如何撬动自然因果链条，成为一切语言、制度、价值与异化扬弃的本体论原型。",
+          "workIds": [
+            "lukacs:work:history-class-consciousness",
             "lukacs:work:social-being"
           ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "lukacs:theme:aesthetics-ontology",
+          "to": "lukacs:theme:reification",
+          "label": "历史化转换",
+          "note": "《小说理论》以“形式与生命撕裂”“第二自然”哀悼现代性意义失落；《历史与阶级意识》随即把这一美学—生存诊断落地为资本主义商品交换造就的“物化”社会病理。"
+        },
+        {
+          "from": "lukacs:theme:reification",
+          "to": "lukacs:theme:totality",
+          "label": "方法出路",
+          "note": "既然物化把流变社会过程切割为僵硬孤立事实并锁死资产阶级理性二律背反，突破口便只能在于方法上的“总体性辩证法”与结构上被迫越出直接性的“无产阶级立场”。"
+        },
+        {
+          "from": "lukacs:theme:totality",
+          "to": "lukacs:theme:social-being-ontology",
+          "label": "晚年纠偏",
+          "note": "1923 年将无产阶级高举为“历史同一主客体”潜藏着废除一切客观性的费希特式唯心隐患；晚年卢卡奇在 1967 序言与《社会存在本体论》中改以“劳动目的性设定”锚定主客辩证。"
+        },
+        {
+          "from": "lukacs:theme:aesthetics-ontology",
+          "to": "lukacs:theme:social-being-ontology",
+          "label": "本体奠基",
+          "note": "三四十年代《青年黑格尔》对黑格尔政治经济学阅读与劳动外化的挖掘，为晚年系统区分黑格尔“逻辑主义体系”与“真正过程本体论”提供了关键桥梁。"
         }
       ],
       "works": [
         {
           "id": "lukacs:work:theory-of-novel",
           "title": "小说理论",
-          "aliases": [],
+          "aliases": [
+            "Die Theorie des Romans",
+            "The Theory of the Novel"
+          ],
           "year": "1916/1920",
-          "maturity": "guided",
-          "description": "转向马克思主义前的美学名作，对比古希腊史诗的整全世界与现代小说在意义离散时代寻找总体的悲剧处境。",
-          "readingNote": null,
-          "sections": []
-        },
-        {
-          "id": "lukacs:work:history-class-consciousness",
-          "title": "历史与阶级意识",
-          "aliases": [],
-          "year": "1923",
           "maturity": "deep",
-          "description": "西方马克思主义开山之作，核心长文《物化与无产阶级意识》深刻影响了法兰克福学派与二十世纪社会批判理论。",
-          "source": "https://www.marxists.org/archive/lukacs/works/history/hcc05.htm",
-          "readingNote": null,
+          "description": "卢卡奇转向马克思主义前最重要的历史哲学与文体美学名作，副题《对大史诗形式的哲学历史考察》。全书在第一次世界大战的绝望氛围中写就，先对比古希腊荷马史诗“星空即地图”的整全文明与现代意义离散世界，将现代小说界定为“被神遗弃的世界之史诗”，进而从心灵与现实的不对称裂隙推导出“抽象理想主义”与“幻灭浪漫主义”两大现代小说形式类型。",
+          "attribution": "1914–1915 年海德堡时期撰写，1916 年初刊于《美学与一般艺术学杂志》，1920 年出单行本，1962 年加写著名再版序言",
+          "edition": "两部共九章（Part I Chs. 1–5; Part II Chs. 1–4）及 1962 年新版序言；Luchterhand 单行本；英译 Anna Bostock (Merlin 1971)",
+          "source": "https://www.marxists.org/archive/lukacs/works/theory-novel/index.htm",
+          "catalog": "https://plato.stanford.edu/entries/lukacs/",
+          "readingNote": {
+            "title": "全书导读：为什么一部讨论《堂吉诃德》与《情感教育》的文学理论，会成为整个西方马克思主义的问题起点？",
+            "summary": "卢卡奇从黑格尔美学“艺术形式即世界观历史形态的凝结”出发，把“小说何以取代史诗”改写为“现代人为何再也无法在现成制度中感到在家”的现代性诊断。",
+            "location": "Die Theorie des Romans, Vorwort (1962) & Teile I–II（1916/1920）",
+            "closeReading": "精读本书必须同时读透 1916 年文本本体与 1962 年回溯序言的双重张力：1）1914 年一战爆发触发了卢卡奇对“无可救药的欧洲现代文明”的深沉绝望，书中所称“第二自然”（由冰冷社会惯例与国家机器堆砌、却像死寂墓石般压在人心上的异己世界）直接奠定了后来《历史与阶级意识》“物化”理论的感性底稿——只不过当时他尚在康德伦理与黑格尔历史哲学之间摇摆，只能寄望陀思妥耶夫斯基式的“新时代来临”突破孤绝；2）在著名的 1962 年序言中，晚年卢卡奇虽坦承该书属“浪漫反资本主义”唯心美学，却又反唇相讥战后法兰克福学派（尤其阿多诺）宛如舒舒服服住进“深渊大旅馆”（Grand Hotel Abyss）——每晚一边享用美食音乐、一边优雅沉思绝望而拒不投身现实变革。",
+            "sources": [
+              {
+                "label": "SEP · Georg Lukács §2.3",
+                "url": "https://plato.stanford.edu/entries/lukacs/"
+              },
+              {
+                "label": "Marxists.org · The Theory of the Novel (1962 Preface & Text)",
+                "url": "https://www.marxists.org/archive/lukacs/works/theory-novel/preface.htm"
+              }
+            ]
+          },
           "sections": [
             {
-              "id": "lukacs:work:history-class-consciousness:sec:reification-analysis",
+              "id": "lukacs:work:theory-of-novel:sec:integrated-homelessness",
               "kind": "chapter",
-              "name": "物化现象与合理化计算",
-              "title": "《历史与阶级意识》物化现象与合理化计算",
-              "location": "《物化与无产阶级意识》第1节",
-              "text": "卢卡奇从商品拜物教出发，结合泰勒制分工与韦伯的科层计算分析，揭示工人乃至思想者如何在可量化、碎片化的机械系统中沦为冷漠旁观的客体。",
+              "name": "第 1 部第 1–3 章·整全文明、“先验的无家可归”与“第二自然”",
+              "title": "《小说理论》第 1 部第 1–3 章·整全文明、“先验的无家可归”与“第二自然”",
+              "location": "Part I Chs. 1–3（Bostock 1971:29–69）",
+              "text": "开篇即以诗哲合一的笔法勾勒“幸福时代”的古希腊史诗世界：“繁星闪耀的苍穹是一切可能行进路径的地图，星光把道路照亮。”在彼**整全文明**中，主体的内在灵魂与外在城邦伦理、本质与实存尚未撕裂，生命的意义就内在于生活本身，因此史诗英雄从不孤军奋战，他的命运即是共同体的命运。反观现代世界，康德把人抛入“应该”与“实存”的鸿沟，历史沦为失去了内在向导的离散场域，现代人陷入**先验的无家可归**（transzendentale Obdachlosigkeit）——人所栖居的现代法律、职业与习俗不再是心魂家园，而凝固为僵硬冷漠的**第二自然**（zweite Natur）。小说由此成为“无神时代（被上帝遗弃的世界）的史诗”：英雄不再天生拥有意义，只能以孤独“问题个人”（problematisches Individuum）的姿态踏上寻找失落总体的漫长漫游。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://www.marxists.org/archive/lukacs/works/theory-novel/ch01.htm",
+              "readingNote": {
+                "title": "精读要点：区分“浪漫怀旧希腊”的表层修辞与“第二自然”的现代性批判潜能",
+                "summary": "卢卡奇在 1962 年序言曾自批此书带着浓厚的黑格尔—席勒式理想化古希腊色彩，但“第二自然”与“形式必须反讽自我”的洞察却直击现代性核心。",
+                "location": "Part I Chs. 1–2 & Ch. 5（Bostock 1971:29–69, 84–93）",
+                "closeReading": "细读第 1 部要抓住两层关键转折：1）**史诗 vs 小说的“传记形式”与“反讽”**：古希腊史诗既无始亦无终、靠宇宙神意织就完整挂毯；现代小说既无法依托现成社会提供总体性，只好借个体主角的一生（传记形式）强行拼起世界边界，又必须借作者的**反讽**（Ironie）不断戳破主角妄图以主观理想硬塞世界的自欺——反讽既是现代作者的自我克制，也是在神隐时代仍能瞥见客观意义缺席的唯一透镜；2）**从“第二自然”到《历史与阶级意识》**：在 Ch. 2（p. 62–64），卢卡奇把现代人造习惯制度比作“死去的墓冢”，人造的东西反过来像不可抗拒的自然规律统治人——五年后他在马克思商品拜物教里认出了这具“第二自然”的真实经济骨架。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · Ch. 1 Integrated Civilisations",
+                    "url": "https://www.marxists.org/archive/lukacs/works/theory-novel/ch01.htm"
+                  },
+                  {
+                    "label": "Marxists.org · Ch. 2 Philosophy of the History of Forms",
+                    "url": "https://www.marxists.org/archive/lukacs/works/theory-novel/ch02.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "lukacs:work:theory-of-novel:sec:abstract-idealism-disillusion",
+              "kind": "chapter",
+              "name": "第 2 部·“抽象理想主义”与“幻灭浪漫主义”的形式类型学",
+              "title": "《小说理论》第 2 部·“抽象理想主义”与“幻灭浪漫主义”的形式类型学",
+              "location": "Part II Chs. 1–4（Bostock 1971:97–153）",
+              "text": "既然现代小说的内在动力是主体灵魂与外在世界的不匹配，第 2 部据此将十九世纪以前的小说划分为两大不对称类型。第一型为**抽象理想主义**（der abstrakte Idealismus），以塞万提斯《堂吉诃德》和巴尔扎克为典范：主人公的灵魂比外部世界“狭窄”却又执拗狂热，他把大脑里固化的骑士信条或野心绝对化，不管不顾地向庸俗而复杂的社会猛冲，在滑稽惨败中反向照亮理想与现实的惨烈脱节。第二型为**幻灭的浪漫主义**（die Desillusionsromantik），在福楼拜《情感教育》达至顶峰：灵魂比现实更“宽广”、更敏感丰盈，面对无可渗透的世俗机械秩序干脆放弃外部行动，缩回孤立的内心记忆与虚无哀愁；而**时间**在《情感教育》中首次跃升为真正的小说结构原则——不再带来成就，而是借冷酷流逝让一切理想无声风化。书末展望歌德《威廉·迈斯特》的勉强妥协及托尔斯泰、陀思妥耶夫斯基能否越出小说框格、重返新史诗的悬问。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/lukacs/works/theory-novel/index.htm",
+              "readingNote": {
+                "title": "精读要点：从“时间如何取代情节成为主角”看福楼拜与现代小说的哲学转向",
+                "summary": "“抽象理想主义”尚能靠堂吉诃德愚蠢而高贵的行动推开叙事，“幻灭浪漫主义”却发现外部社会已密不透风，唯有借绵延耗损的“时间”见证主体沦落。",
+                "location": "Part II Chs. 1–3（Bostock 1971:97–131；尤其 Ch. 3 论《情感教育》与时间）",
+                "closeReading": "第 2 部 Ch. 3 对福楼拜《情感教育》的分析被本雅明、阿多诺与杰姆逊（Fredric Jameson）奉为现代文学理论高峰：1）在巴尔扎克笔下，社会还残留着冒险家可搏击的隙缝；到 1848 年革命挫败后的福楼拜那里，一切浪漫激情皆在平庸日常和官僚时间里悄然磨损，“没有高潮、只有漫长失望的时间本身”成了文学形式；2）对照卢卡奇后来 1930 年代《历史小说》与批判现实主义论，可见他在青年与晚年之间的深刻连贯与裂变——青年卢卡奇把陀思妥耶夫斯基当作超越小说形式的“新世界先声”，中年马克思主义卢卡奇则更推崇巴尔扎克与托马斯·曼式客观揭示社会阶级动力的现实主义，反倒严厉批评晚期现代主义（如卡夫卡早期或乔伊斯）沉溺碎片而放弃总体视角。",
+                "sources": [
+                  {
+                    "label": "SEP · Georg Lukács §2.3",
+                    "url": "https://plato.stanford.edu/entries/lukacs/"
+                  },
+                  {
+                    "label": "Marxists.org · Theory of the Novel Index",
+                    "url": "https://www.marxists.org/archive/lukacs/works/theory-novel/index.htm"
+                  }
+                ]
+              }
             }
           ]
         },
         {
+          "id": "lukacs:work:history-class-consciousness",
+          "title": "历史与阶级意识",
+          "aliases": [
+            "Geschichte und Klassenbewußtsein",
+            "History and Class Consciousness"
+          ],
+          "year": "1923",
+          "maturity": "deep",
+          "description": "二十世纪西方马克思主义的开山经典，副题《马克思主义辩证法研究》。全书汇集卢卡奇 1919 至 1922 年间撰写并修订的八篇论文，在马克思《1844 年经济学哲学手稿》尚未面世的时代，单凭重读《资本论》商品拜物教与黑格尔哲学，石破天惊地铸造出“物化”“总体性”“阶级意识赋格”等核心范畴，既遭 1924 年共产国际点名批判，又直接催生了法兰克福批判理论与当代立场认识论。",
+          "attribution": "1919–1922 年所撰八篇独立论文经大幅修订结集而成（1923 年柏林 Malik 出版社初版；1967 年作者亲撰重要新版序言后重刊于 GW 2）",
+          "edition": "1967 年序、1922 年初版序及八篇正文；GW 2；英译 Rodney Livingstone (Merlin / MIT Press 1971)",
+          "source": "https://www.marxists.org/archive/lukacs/works/history/index.htm",
+          "catalog": "https://plato.stanford.edu/entries/lukacs/",
+          "readingNote": {
+            "title": "全书导读：在《1844 年手稿》尚未出土的 1923 年，卢卡奇如何“用黑格尔读活《资本论》”？",
+            "summary": "全书不是体系专著而是带有明显内部演进的八篇论文合集：既猛烈反击第二国际“把马克思主义变成实证经济学定律”的庸俗化，又在 1967 年遭作者本人严肃反思。",
+            "location": "Geschichte und Klassenbewußtsein, GW 2（1967 Preface ix–xl; Text 1–342）",
+            "closeReading": "阅读《历史与阶级意识》须防一概而论的静态理解，重点把握三重历史语境：1）全书各篇写作跨越卢卡奇从卢森堡式群众自发论向列宁式先锋党组织论摸索的四年（1919《什么是正统马克思主义？》至 1922《组织问题方法论》），并非铁板一块；2）全书于 1924 年遭季诺维也夫在共产国际五大公开点名谴责为“修正主义唯心论”，卢卡奇此后长期禁止重版，直到 1967 年才借新版长序全面辨析得失；3）其理论生命力在欧美持久发酵：阿多诺、霍克海默与马尔库塞在 1923 年“马克思主义工作周”即受其震动，连后来反对“同一主客体”的法兰克福学派与女性主义立场认识论（standpoint theory）皆以该书为对话起点。",
+            "sources": [
+              {
+                "label": "SEP · Georg Lukács §3 & §4.1",
+                "url": "https://plato.stanford.edu/entries/lukacs/"
+              },
+              {
+                "label": "Marxists.org · History and Class Consciousness Index",
+                "url": "https://www.marxists.org/archive/lukacs/works/history/index.htm"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "lukacs:work:history-class-consciousness:sec:orthodox-marxism",
+              "kind": "chapter",
+              "name": "第 1 篇《什么是正统马克思主义？》·方法论与总体性辩证法",
+              "title": "《历史与阶级意识》第 1 篇《什么是正统马克思主义？》·方法论与总体性辩证法",
+              "location": "第 1 篇（1919/1922；Livingstone 1971:1–26；尤注 6 评恩格斯）",
+              "text": "开卷首篇即掷出思想史名言：假设最新研究推翻了马克思的每一条具体经济或历史论断，一个严肃的“正统”马克思主义者依然可以毫无保留地接受，因为**马克思主义中的“正统”仅仅指涉方法**——即作为历史生成过程的唯物辩证法。正是在著名的脚注 6 与正文中，卢卡奇把批判矛头指向恩格斯《反杜林论》与第二国际的“自然辩证法”传统：辩证法的决胜要素在于**主客体相互作用、理论与实践的统一以及部分与整体的历史中介**；如果像恩格斯那样将辩证法套用到缺乏自觉主客互动的无机自然界，并把工业实验当作“实践”范本，反而会滑回机械实证观察。真正区分马克思主义与资产阶级科学（包括经济学与实证社会学）的，不是经济动机优先性，而是**总体性（Totalität）范畴对“孤立事实拜物教”的统治**。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/lukacs/works/history/orthodox.htm",
+              "readingNote": {
+                "title": "精读要点：为什么崇拜“赤裸裸的客观事实”本身就是最精致的资产阶级意识形态？",
+                "summary": "孤立抽离历史生成过程的“客观事实”（比如当前工资率、股市行情、科层数据）之所以看似中立自然，恰因它抹掉了造就它的整个社会关系总过程。",
+                "location": "What is Orthodox Marxism?（Livingstone 1971:1–26；尤其 pp. 1–10 论事实与总体性）",
+                "closeReading": "细读首篇需抓紧两处理论锋芒：1）**“正统即方法”不是折衷主义**：卢卡奇并非鼓励抛弃马克思《资本论》的具体剥削分析，而是要打破第二国际把历史唯物主义变成类似达尔文进化论或天文学公式的“铁律宿命论”（若资本主义必然自动崩溃，革命主体意识就成了多余配件）；2）**历史史上极具爆炸性的注 6（对恩格斯的批判）**：卢卡奇指出，恩格斯把自然界里的量变质变、否定之否定当作一切辩证法的母本，又在《费尔巴哈论》里把“工业和实验”当成驳倒康德物自体的“实践”，实则工业实验恰恰是最纯正的静观态度（只控制孤立变量以顺从自然必然性），与工人阶级突破社会全体系异化的革命实践迥然不同——这一论断直接开启了此后一百年“马克思 vs 恩格斯”的西方马克思主义大论战。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · What is Orthodox Marxism?",
+                    "url": "https://www.marxists.org/archive/lukacs/works/history/orthodox.htm"
+                  },
+                  {
+                    "label": "SEP · Georg Lukács §3.3",
+                    "url": "https://plato.stanford.edu/entries/lukacs/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "lukacs:work:history-class-consciousness:sec:reification-analysis",
+              "kind": "chapter",
+              "name": "第 5 篇第 1–2 节·物化现象、合理化计算与资产阶级思想二律背反",
+              "title": "《历史与阶级意识》第 5 篇第 1–2 节·物化现象、合理化计算与资产阶级思想二律背反",
+              "location": "《物化与无产阶级意识》第 1–2 节（Livingstone 1971:83–149）",
+              "text": "作为全书心脏长文的前两部，卢卡奇从马克思《资本论》第一卷第一章“商品拜物教”出发，追问当**商品形式不再只是局部现象而成为整个社会的普遍主导范畴**时发生了什么：客观上，工业流水线（泰勒制）与韦伯揭示的可计算科层体制，将昔日有机的劳动过程拆碎为可精确测算、彼此孤立的原子工序与形式成文法条；主观上，不仅工人的劳动力和心理资质变成了可被出卖的异己“物件”，连思想者也被驯化为面对“物化第二自然”铁律束手无策的**静观（Kontemplation）旁观者**。第 2 节据此展开思想史上最震撼的唯物主义哲学史解剖——**资产阶级思想的二律背反**：从笛卡尔、斯宾诺莎到康德的“物自体（Ding an sich）”与费希特、黑格尔的奔突，近代理性主义一方面高傲宣布“只有我们自己形式建构的才算理性知识”，另一方面却在遭遇无法被数学形式吞尽的“质性内容”与社会危机总规律时彻底撞墙，只能要么把内容贬为不可知物自体，要么借费希特个体伦理意志或席勒审美游戏虚幻弥补。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/lukacs/works/history/hcc05.htm",
+              "readingNote": {
+                "title": "精读要点：从康德“物自体”到危机失控——为什么局部越高度精密合理，整体就越彻底非理性？",
+                "summary": "物化社会最诡异的悖论是“局部极限可计算性”与“整体不可知性”共生：每座工厂、每条法律都精准如钟表，整个市场与危机却如狂暴天灾般无人可控。",
+                "location": "Reification I (pp. 83–110) & II. Antinomies of Bourgeois Thought (pp. 110–149)",
+                "closeReading": "精读第 1–2 节务必打通经济、法学与纯哲学认识论三层结构：1）**新康德主义“对象性形式（Gegenständlichkeitsform）”的社会历史化**：卢卡奇保留了康德“经验由范畴形式综合”的先验洞见，但指出支配资本主义体验的根本范畴不是永恒人类知性，而是历史性的**商品价值形式**；2）**部分合理性 vs 总体非理性（pp. 98–110）**：资产阶级经济学和形式实证法学只能研究“局部系统在假定前提不变下的可计算规律”，一旦追问这些前提（如财产制度或周期性大萧条）本身的社会历史生成，它们就不得不将其排除在科学门外——这与康德面对自在内容界限而停步在“物自体”完全同构；3）**为何黑格尔走得最近却仍跌落神话？**第 2 节末指出黑格尔发现了“主体—客体在具体历史过程里互相产生”，却因为找不到现实历史主体而编造了凌驾人间的“世界精神”（Weltgeist）。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · The Phenomenon of Reification",
+                    "url": "https://www.marxists.org/archive/lukacs/works/history/hcc05.htm"
+                  },
+                  {
+                    "label": "Marxists.org · Antinomies of Bourgeois Thought",
+                    "url": "https://www.marxists.org/archive/lukacs/works/history/lukacs1.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "lukacs:work:history-class-consciousness:sec:proletariat-standpoint",
+              "kind": "chapter",
+              "name": "第 5 篇第 3 节与第 8 篇·无产阶级立场、同一主客体与组织中介",
+              "title": "《历史与阶级意识》第 5 篇第 3 节与第 8 篇·无产阶级立场、同一主客体与组织中介",
+              "location": "《物化与无产阶级意识》第 3 节（1971:149–222）与第 8 篇（295–342）",
+              "text": "面对资产阶级思想在理论和现实中双双困在“直接性”牢笼，第 3 节追问突破物化认识论的阶级立足点究竟何在。资本家与工人同样身处商品世界，但**资产阶级在结构上乐意安居于商品表层直接性中**（把利润与市场等价看作自然赐予而自以为自由）；反之，**无产阶级**作为将自身活生生时间出卖为商品的特殊客体，其生存本身即为物化痛苦的活体见证——当工人意识到自己的劳动力正是价值与社会总关系的活源泉，同时又是这个被物化客体的创造者时，无产阶级便拥有了**从内部刺穿直接性假象的认识论优势**，有望升华为克服主客撕裂的**历史同一主客体（das identische Subjekt-Objekt der Geschichte）**。然而“赋格班级意识”（zugerechnetes Klassenbewußtsein，由历史处境客观推导出的应有认识）绝非自发涌现，第 8 篇《组织问题的方法论》遂以列宁式革命政党为不可或缺的中介环节，防堵工人心理陷入经济主义短视与盲动幻想。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/lukacs/works/history/hcc07_1.htm",
+              "readingNote": {
+                "title": "精读要点：“赋格意识”不是替工人包办独裁的借口，也潜藏着把党等同于绝对精神的危险张力",
+                "summary": "卢卡奇严厉区分工人“实际经验心理意识”与“从社会结构总体位置客观赋予的阶级意识”，这一洞见既开启当代立场认识论，也引发了最持久的哲学批评。",
+                "location": "The Standpoint of the Proletariat (1971:149–222) & Class Consciousness (46–82)",
+                "closeReading": "细读第 3 节与第 8 篇（及第 3 篇《阶级意识》）须注意两项重大哲学争议：1）**对当代立场认识论（Standpoint Epistemology）的深远启发**：如弗雷德里克·詹姆逊与女权主义哲学家南希·哈特索克指出，卢卡奇绝不是说“穷人天生每句话都比富人正确”，而是论证受压迫者的结构性位置迫使他们若想改善处境就必须看穿支撑压迫体系的隐秘整体结构；2）**“同一主客体”的哲学越界隐患**：阿多诺（《否定的辩证法》）、默洛-庞蒂与后来的卢卡奇自己都发现，一旦宣称无产阶级（进而变成代表无产阶级的先锋党）就是历史中消除一切客体异质性的“同一主客体”，不仅在哲理上倒退回黑格尔绝对观念论与费希特主观唯心论，在政治上也极易为党凌驾于真实工人经验之上的唯意志替代主义开路。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · The Standpoint of the Proletariat",
+                    "url": "https://www.marxists.org/archive/lukacs/works/history/hcc07_1.htm"
+                  },
+                  {
+                    "label": "SEP · Georg Lukács §3.2 & §4.1",
+                    "url": "https://plato.stanford.edu/entries/lukacs/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "lukacs:work:history-class-consciousness:sec:preface-1967",
+              "kind": "chapter",
+              "name": "1967 年新版序言·对象化与异化的界分及早期唯心倾向的自我批判",
+              "title": "《历史与阶级意识》1967 年新版序言·对象化与异化的界分及早期唯心倾向的自我批判",
+              "location": "1967 年新版序言（GW 2:11–41；Livingstone 1971:ix–xl）",
+              "text": "沉寂四十余年后，年逾八旬的卢卡奇在允许全集重印之际亲自写下长达三十余页的《1967 年序言》，对青年名著展开既珍视又毫不留情的哲学解剖。他承认 1923 年著作在反击第二国际宿命论、重新聚焦马克思“异化/物化”概念方面具有划时代预见力（甚至在 1930 年首次读到刚出土的《1844 年手稿》时曾深受震撼）；然而全书犯下了三重相互关联的根本偏差：第一，**“比黑格尔还要黑格尔”**地试图靠革命主体消灭一切外在客观性；第二，受黑格尔《精神现象学》误导，将人类任何生产性活动都必需的**对象化（Vergegenständlichung）与外化（Entäußerung）混同于特定历史剥削条件下的异化（Entfremdung）**——仿佛只要人在世上制造出一件作品或社会制度就是堕落；第三，全书致命地**缺失“劳动”作为人与自然物质变换基础的本体论范畴**，从而悬空了主客体之间的客观辩证。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/archive/lukacs/works/history/lukacs67.htm",
+              "readingNote": {
+                "title": "精读要点：如何辨别《1967 序言》中哪些是迫于冷战政治风向的“违心检讨”，哪些是直击要害的“真哲学反思”？",
+                "summary": "不能因为该序言包含顺应东欧官方话语的套话（如自责低估列宁反映论），就抹杀“区分对象化与异化”这一救活晚年马克思主义本体论的精准一刀。",
+                "location": "Preface to the New Edition (1967), Livingstone pp. ix–xl（尤 xxii–xxvi）",
+                "closeReading": "对照 1967 年序言（尤其 p. xxiii–xxv）与《1844 年经济学哲学手稿》及晚年《社会存在本体论》，可清晰剥离两层价值：1）**外在政治表态层面**：序言对所谓“20 年代弥赛亚式宗派主义”的政治检讨，以及把反映论说成天经地义的几处段落，明显残留着几十年莫斯科意识形态压力烙印（学者如 Löwy 与 López 曾质疑卢卡奇对青年自己的自我否定走过了头）；2）**不可替代的哲学澄清层面**：倘若像 1923 年那样把一切“对象性”本身都等同于该被革命彻底收回主体怀抱的“物化”，那岂不是连共产主义社会的公共法律、技术机器和艺术作品都要一起消灭、退回赤裸的主体全能幻想？1967 序言精准点明“只有当对象化了的社会形式使人的本质与其存在陷入冲突时才发生异化”——这直接为同时撰写的《社会存在本体论》扫清了地基。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · 1967 Preface to History and Class Consciousness",
+                    "url": "https://www.marxists.org/archive/lukacs/works/history/lukacs67.htm"
+                  },
+                  {
+                    "label": "SEP · Georg Lukács §4.1",
+                    "url": "https://plato.stanford.edu/entries/lukacs/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "lukacs:work:young-hegel",
+          "title": "青年黑格尔：关于辩证法和经济学的关系",
+          "aliases": [
+            "Der junge Hegel",
+            "The Young Hegel"
+          ],
+          "year": "1948",
+          "maturity": "guided",
+          "description": "卢卡奇 1938 年莫斯科完成、1948 年正式出版的哲学史巨著，颠覆将青年黑格尔浪漫化为“非理性主义神学家”的狄尔泰传统。全书细考伯尔尼、法兰克福与耶拿手稿，揭示黑格尔恰因深入研读詹姆斯·斯图亚特与亚当·斯密政治经济学，才在“需要、劳动与外化”的现实社会矛盾中铸造出辩证法，但最终又在《精神现象学》里将劳动外化与异化重新吞回绝对观念。",
+          "edition": "四大部分；GW 8；英译 Rodney Livingstone (Merlin 1975)",
+          "source": "https://plato.stanford.edu/entries/lukacs/",
+          "readingNote": {
+            "title": "导读提示：为什么流亡莫斯科的卢卡奇要花十年写一本厚厚的《青年黑格尔》？",
+            "summary": "表面是考证 1800 年前后的青年黑格尔，实则是用哲学史实证方式回答“黑格尔辩证法从何而来”，暗中捍卫马克思主义与德国古典哲学的理性亲缘、抵制法西斯与日丹诺夫教条。",
+            "location": "Der junge Hegel（1938/1948；GW 8）",
+            "closeReading": "在 1930–1940 年代纳粹学者与苏联部分教条派双双把黑格尔或划为神秘主义或划为德意志国家主义先驱的夹缝中，卢卡奇依托刚刚公开的《耶拿体系草稿》与《1844 年手稿》证明：黑格尔之所以能跳出康德与费希特的主观反思僵局，正因为他把英国古典政治经济学中的“市民社会矛盾”与“工具—劳动中介”引进了德国哲学（见第 3 部论“绝对伦理与市民社会”及第 4 部论《精神现象学》“外化”概念的二重性）。",
+            "sources": [
+              {
+                "label": "SEP · Georg Lukács §4.2",
+                "url": "https://plato.stanford.edu/entries/lukacs/"
+              }
+            ]
+          },
+          "sections": []
+        },
+        {
+          "id": "lukacs:work:destruction-of-reason",
+          "title": "理性的毁灭",
+          "aliases": [
+            "Die Zerstörung der Vernunft",
+            "The Destruction of Reason"
+          ],
+          "year": "1954",
+          "maturity": "guided",
+          "description": "卢卡奇争议最烈却又绕不过去的巨型意识形态批判史，副题《非理性主义从谢林到希特勒的道路》。他试图运用“内在批判”追踪德国哲学何以在十九至二十世纪逐步堕入纳粹法西斯主义的思想土壤，把谢林晚期、叔本华、克尔凯郭尔、尼采、狄尔泰、斯宾格勒直到海德格尔串成一条“资产阶级非理性主义”防线，虽在批判海德格尔非历史性方面颇具洞见，却因冷战教条粗暴将一切非马克思主义哲学一网打尽而饱受批评。",
+          "edition": "七章及《跋》（1954 年柏林 Aufbau 初版；GW 9）",
+          "source": "https://plato.stanford.edu/entries/lukacs/",
+          "readingNote": {
+            "title": "导读提示：怎样客观评估《理性的毁灭》这部被乔治·利希特海姆称为“卢卡奇写得最糟的书”？",
+            "summary": "全书一方面敏锐拷问哲学家的抽象“生命/直觉/命运”话语如何被历史政治危机挪用，另一方面却在冷战《跋》里把罗素、维特根斯坦与实用主义也统统判为替帝国主义效劳，教条主义痕迹极重。",
+            "location": "Die Zerstörung der Vernunft（GW 9；1954）",
+            "closeReading": "SEP 指出不可简单全盘否定或全盘照收此书：其中对十九世纪德国从 1848 年革命挫败到帝国主义扩张的意识形态氛围、以及对海德格尔把“历史性”抽离阶级社会矛盾的尖锐剖析，其实与阿多诺《本真性的行话》多有暗合；然而卢卡奇以“唯物辩证法 vs 资产阶级非理性主义”二元大棒粗暴抹平克尔凯郭尔、尼采与现代分析哲学的思想复杂性，不仅丧失早期文本的细腻穿透，也暴露了他在冷战斯大林晚期话语下的重大哲学倒退。",
+            "sources": [
+              {
+                "label": "SEP · Georg Lukács §4.2",
+                "url": "https://plato.stanford.edu/entries/lukacs/"
+              }
+            ]
+          },
+          "sections": []
+        },
+        {
           "id": "lukacs:work:social-being",
           "title": "关于社会存在的本体论",
-          "aliases": [],
+          "aliases": [
+            "Zur Ontologie des gesellschaftlichen Seins",
+            "The Ontology of Social Being"
+          ],
           "year": "1971/1984",
-          "maturity": "guided",
-          "description": "晚年宏篇，以劳动作为目的性设定为枢纽，重建马克思主义的社会存在本体论基础。",
-          "attribution": "遗稿整理出版",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "卢卡奇晚年倾注最后心血的宏大未定稿体系巨著（1964–1971 撰于布达佩斯）。面对认识论中心主义在当代马克思主义与实证科学中的危机，他呼吁哲学重返历史过程的“本体论”地基：区分无机、有机与社会三个层累进化的存在领域，先清理黑格尔与马克思的本体论原则，进而在第二部系统阐发“劳动”“再生产”“观念之物与意识形态”以及“异化”四大核心问题丛。",
+          "attribution": "晚年遗稿整理出版：1964–1971 年撰写未及最终定稿，1970 年代起先行单刊部分英德文本，1984–1986 年完整收入 Luchterhand 版 GW 13–14（含后补《导论 Prolegomena》）",
+          "edition": "前论《导论》（Prolegomena）与两大部分（Teil I 思想史清理；Teil II 四大问题丛：劳动、再生产、观念之物与意识形态、异化）；GW 13–14；英译 David Fernbach (Merlin 1978–1980 三卷)",
+          "source": "https://plato.stanford.edu/entries/lukacs/",
+          "catalog": "https://www.marxists.org/archive/lukacs/index.htm",
+          "readingNote": {
+            "title": "全书导读：晚年卢卡奇为什么要抛开单纯的“认识论”，重启一部“社会存在本体论”？",
+            "summary": "只要仍停留在“主观意识如何反映客观世界”的认识论提问方式，马克思主义就会在实证论与主观唯心论之间来回打转；唯有先追问“人类社会这种存在究竟如何借劳动生成”，认识、价值与自由才落到实地。",
+            "location": "Zur Ontologie des gesellschaftlichen Seins（GW 13–14）",
+            "closeReading": "本书虽行文繁冗重复且明显受限於晚年未能全面追踪当代英美与欧陆新哲学进展，但战略眼光极为宏大：1）通过把一切存在界定为“不可逆转的历史过程复合体”，它正面迎击哈特曼（Nicolai Hartmann）与海德格尔式非历史本体论，又挣脱苏联教科书把物质世界缩成几条死板公式的“辩证唯物论教条”；2）第二部把“劳动”放在“再生产、意识形态、异化”之前作为发端，使主体意识、语言规范与道德选择不再是飘浮在经济基础之上的神秘“副现象”，而是被纳入人类通过劳动改变自然与自我的实在本体结构中；3）末章《异化》重拾人性潜能全面发展理想，成为卢卡奇留给布达佩斯学派民主社会主义伦理学的最后遗嘱。",
+            "sources": [
+              {
+                "label": "SEP · Georg Lukács §4.3",
+                "url": "https://plato.stanford.edu/entries/lukacs/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "lukacs:work:social-being:sec:hegel-marx-layers",
+              "kind": "chapter",
+              "name": "第 1 部·存在的三个层次与黑格尔“逻辑主义 vs 真正本体论”",
+              "title": "《关于社会存在的本体论》第 1 部·存在的三个层次与黑格尔“逻辑主义 vs 真正本体论”",
+              "location": "Teil I Chs. 3–4（GW 13:469–695；Fernbach 1978 Vols. 1–2）",
+              "text": "第 1 部（尤其探讨黑格尔与马克思的第 3–4 章）立起全书两道本体论骨架。首先，世界实在呈现出从**无机存在**、**有机生命**到**社会存在（gesellschaftliches Sein）**的三层渐次跃迁结构：高层次绝对以低层次物质规律为前提条件而不可悬空脱离，却又生发出无法还原为物理化学或纯生物学的全新社会规定性——而且在三个层次中，表面看似凝固的“物体”实质上皆是相互纠缠、不可逆转的**过程（Prozeß）与时间历史性**。其次，卢卡奇以精准的外科手术剖开黑格尔体系内部的撕裂：一方面是极具穿透力的**黑格尔“真正本体论”**（抓住了社会矛盾动态与辩证否定中介），另一方面却被**黑格尔“逻辑主义（Logizismus）”**（强行把逻辑概念范畴的推演顺序凌驾于现实存在进程之上、强造同一主客体）窒息；唯有马克思把历史社会生产恢复为根基，才完成了向过程本体论的彻底转换。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/lukacs/",
+              "readingNote": {
+                "title": "精读要点：从“逻辑主义压倒本体论”看晚年卢卡奇如何自省青年时代的黑格尔主义遗留",
+                "summary": "一旦概念逻辑压过真实历史本体，哲学就会误以为思想体系能预先替复杂偶然的历史算好终点——黑格尔如此，1923 年版《历史与阶级意识》亦曾不自觉滑入此坑。",
+                "location": "Hegels falsche und echte Ontologie (GW 13:469–558); Marxsche Ontologie (559–695)",
+                "closeReading": "精读第 1 部黑格尔章与马克思章，可清楚看见晚年卢卡奇如何跟青年自己完成理论闭环：1）黑格尔之所以不得不把理性实体化为吞没差异的“逻辑学”，正因为德国工业滞后使他看不清市民社会通过现实物质劳动实现转化的途径，只好在头脑概念里“提前和解”；2）马克思确立的不是什么“排除意识能动性的唯物质决定论”，而是一种承认“在复杂过程复合体中既有必然主导倾向、又容许不同局部交互作用与非同时性”的开放历史本体论。",
+                "sources": [
+                  {
+                    "label": "SEP · Georg Lukács §4.2–4.3",
+                    "url": "https://plato.stanford.edu/entries/lukacs/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "lukacs:work:social-being:sec:labour-teleology",
+              "kind": "chapter",
+              "name": "第 2 部第 1 篇《劳动》·目的性设定作为社会实践与价值生成原型",
+              "title": "《关于社会存在的本体论》第 2 部第 1 篇《劳动》·目的性设定作为社会实践与价值生成原型",
+              "location": "Teil II Ch. 1 Die Arbeit（GW 14:9–180；Fernbach 1980 Vol. 3）",
+              "text": "第 2 部首章《劳动》是晚年卢卡奇最具独创性的哲学贡献。与严格遵循盲目因果律的无机和有机自然不同，唯有进入社会存在领域，才随着人类的**劳动（Arbeit）**首次诞生出真正的**目的性设定（teleologische Setzung）**：工匠在挥斧之前先在观念中设定制造石斧或房屋的理想目的，仔细甄选探索物理自然因果链中的合适材料与力学路径，在**各种可能替代方案（Alternativen）**中做出抉择并将其投入自然界启动新的因果连锁。正因目的可能达成也可能失败，人类世界第一次真正诞生出客观的**“成功/失败”“有价值/无价值”规范尺度**！在此原型之上，语言与社会制度进一步演进为“**间接目的性设定**”——不再直接劈砍木石，而是旨在促使他人去共同行动与协作，但归根到底仍不能脱离劳动的物质中介，同时人类通过这种社会性自我塑造把“人”真正从类存在（Gattungswesen）中解放出来。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/lukacs/",
+              "readingNote": {
+                "title": "精读要点：“目的性设定”如何既拒绝宗教/黑格尔式的宇宙总目的论，又驳倒机械决定论？",
+                "summary": "历史和宇宙本身并没有预设神意目的地；人类“目的性”严格只存在于一个个有意识改变自然材料、并在替代方案之间做选择的有限社会实践（劳动）之中。",
+                "location": "Die Arbeit (GW 14:9–180；尤其 teleologische Setzung 12–65；间接目的性设定 165–176)",
+                "closeReading": "细读《劳动》章要抓住两项深层辩证：1）**因果性 vs 目的论的新型共存**：马克思在《资本论》第五章曾用“最蹩脚的建筑师比最灵巧的蜜蜂高明在于预先在头脑中建好房子”来刻画劳动；卢卡奇据此将黑格尔当年局限在宇宙精神里的“目的论”彻底拉回地面——人绝不可能违背自然因果律（恰恰相反，人越深入认识客观因果律就越能把自然力“安插”进自己的目的方案里）；2）**语言、制度、异化与“个人主体重返视野”**：随“间接目的性设定”扩展为政治权力、文化意识形态与劳动分工，人类固然极大拓展了类能力（species-capacities），却也可能因社会体制僵化而把个体压扁成只能片面应付专门职能的“单一特殊性个人”（GW 14:530）——故《社会存在本体论》晚年呼唤克服异化必须结合社会结构民主改造与个体完整人格的主动觉醒。",
+                "sources": [
+                  {
+                    "label": "SEP · Georg Lukács §4.3",
+                    "url": "https://plato.stanford.edu/entries/lukacs/"
+                  },
+                  {
+                    "label": "Marxists.org · Georg Lukács Archive",
+                    "url": "https://www.marxists.org/archive/lukacs/index.htm"
+                  }
+                ]
+              }
+            }
+          ]
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "machiavelli",
@@ -26919,77 +28101,525 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "politics",
       "maturity": "deep",
-      "summary": "法兰克福学派第一代重要代表人物。马尔库塞将黑格尔辩证法、马克思异化批判与弗洛伊德精神分析结合起来，剖析发达工业社会如何以消费丰裕和技术理性制造“虚假需要”，把现代人驯化为丧失否定与批判维度的“单向度的人”。",
+      "summary": "法兰克福学派第一代最具实践政治感与大众影响力的批判理论家。早年曾赴弗莱堡追随海德格尔试图结合现象学与马克思主义，因 1932 年《1844 年手稿》问世与纳粹政变彻底决裂，赴美流亡期间写就《理性与革命》替黑格尔否定辩证法正名；战后以《爱欲与文明》重构弗洛伊德本能论、区分“基本压抑”与“额外压抑”；六十年代更凭借《单向度的人》与《压抑性容忍》剖析消费丰裕与技术合理性制造的“舒适不自由”，成为新左派“大拒绝”与女性主义、生态政治的重要精神导师。",
+      "scopeNote": "马尔库塞思想从魏玛德国跨越大西洋直抵战后冷战美国及 1968 年全球学潮，呈现一以贯之的“寻找未被物化体系吞并的激进主体性”主线：① **弗莱堡现象学马克思主义期（1922–1932）**：1922 年博士论文《德国艺术家小说》初涉审美疏离；1928–1932 年在胡塞尔与海德格尔门下完成教授资格论文《黑格尔本体论与历史性理论基础》（1932，因政治转向未获海氏批准），同时率先书评刚出土的马克思《1844 年手稿》（《历史唯物主义奠基的新文献》，1932），随即痛斥海德格尔“此在”抽空阶级苦难的“伪具体性”而转入法兰克福社会研究所；② **流亡纽约与华府情报部门时期（1933–1951）**：发表《文化的肯定性特征》（1937）并在美出版首部英文巨著《理性与革命》（1941），期间（1942–1950）长期在美战略情报局（OSS）参与纳粹德国意识形态分析；③ **战后发达工业社会批判与乌托邦三部曲（1955–1969）**：在布兰迪斯大学与加州大学圣地亚哥分校任教期间先后出版《爱欲与文明》（1955，1966 年增写政治序言）、《单向度的人》（1964）、《压抑性容忍》（1965）及《论解放》（1969）；④ **晚年审美自律与女性主义对话（1970–1979）**：1974 年发表《马克思主义与女性主义》，临终前完成反拨教条阶级还原论的《艺术的永恒性 / 审美之维》（1977 德文初版、1978 英文扩订版）。",
       "source": "https://plato.stanford.edu/entries/marcuse/",
+      "additionalSources": [
+        {
+          "label": "SEP · Critical Theory (Frankfurt School)",
+          "url": "https://plato.stanford.edu/entries/critical-theory/"
+        },
+        {
+          "label": "SEP · Martin Heidegger",
+          "url": "https://plato.stanford.edu/entries/heidegger/"
+        },
+        {
+          "label": "SEP · Sigmund Freud",
+          "url": "https://plato.stanford.edu/entries/freud/"
+        },
+        {
+          "label": "Official Herbert Marcuse Archive (marcuse.org)",
+          "url": "https://www.marcuse.org/herbert/index.html"
+        }
+      ],
+      "corpus": {
+        "note": "马尔库塞文献呈德英双语并流特征：早期《黑格尔本体论与历史性理论基础》（1932）与晚年《艺术的永恒性》（1977，即《审美之维》原型）以德文撰写，流亡后主著《理性与革命》（1941）、《爱欲与文明》（1955）、《单向度的人》（1964）及《论解放》（1969）均以英文首发于美国（Beacon Press / Oxford UP）。全集方面，德文 Suhrkamp 出版社自 1978 年起陆续出版 9 卷本 Schriften（1999 年修订合集），英文界则由 Douglas Kellner 主编 Routledge 六卷本《马尔库塞全集》（Collected Papers of Herbert Marcuse, 1998–2014）补全大批未刊手稿与海德格尔式马克思主义早期文献。中文通行程志民等译《理性与革命》、黄勇/薛民译《爱欲与文明》、刘继译《单向度的人》与朱正琳等译《审美之维》。",
+        "references": [
+          {
+            "label": "SEP · Herbert Marcuse 主条目",
+            "url": "https://plato.stanford.edu/entries/marcuse/"
+          },
+          {
+            "label": "Marxists.org · Herbert Marcuse Archive",
+            "url": "https://www.marxists.org/reference/archive/marcuse/index.htm"
+          },
+          {
+            "label": "Marcuse.org · One-Dimensional Man (在线选章)",
+            "url": "https://www.marcuse.org/herbert/pubs/64onedim/odmcontents.html"
+          },
+          {
+            "label": "Marxists.org · Reason and Revolution (1941)",
+            "url": "https://www.marxists.org/reference/archive/marcuse/works/reason/index.htm"
+          }
+        ]
+      },
+      "keywords": [
+        "单向度社会",
+        "虚假需要",
+        "额外压抑",
+        "操作原则",
+        "压抑性容忍",
+        "技术合理性",
+        "大拒绝"
+      ],
       "featuredWorkTitles": [
+        "理性与革命：黑格尔与社会理论的兴起",
+        "爱欲与文明",
         "单向度的人",
-        "爱欲与文明"
+        "审美之维"
       ],
       "themes": [
         {
+          "id": "marcuse:theme:hegel-negative-dialectics",
+          "title": "否定理性、黑格尔辩证法与实证主义批判",
+          "guide": "历经海德格尔现象学幻灭与重读马克思《1844 年手稿》后，马尔库塞在《理性与革命》确立批判理论的哲学基底：真正的理性在实质上是否定性的（“二维度思维”），它始终以自由潜能审判并否定不合理的既成现实。由此他一方面剥除极权主义对黑格尔《法哲学》的曲解，另一方面炮轰从孔德延续到现代分析哲学的“实证主义”顺从既定事实秩序的保守共谋。",
+          "workIds": [
+            "marcuse:work:reason-and-revolution"
+          ]
+        },
+        {
           "id": "marcuse:theme:eros-repression",
-          "title": "额外压抑与爱欲解放",
-          "guide": "区分文明生存所需的基本压抑与阶级统治强加的“额外压抑”，认为现代生产力已提供克服异化劳动、实现非压抑性审美文明的历史潜能。",
+          "title": "额外压抑、操作原则与非压抑性文明潜能",
+          "guide": "拒绝弗洛伊德把文明等同于永恒本能苦行压抑的悲观结论，在《爱欲与文明》将“现实原则”历史化：当下的压抑实为特定阶级统治与异化劳动所强加的“操作原则”及多余的“额外压抑”。在高度自动化与物质丰裕足以消解生存稀缺的当代，人为维持稀缺焦虑反而是政治控制的意识形态；打通“Logos 与 Eros”的“满足的理性”正依托俄耳甫斯与纳西索斯原型展开。",
           "workIds": [
             "marcuse:work:eros-and-civilization"
           ]
         },
         {
           "id": "marcuse:theme:one-dimensional",
-          "title": "技术理性与单向度社会",
-          "guide": "发达工业社会通过大众消费、操作主义语言与“压抑性容忍”吸纳一切反对力量，使否定现状的批判思维和替代性历史想象逐渐萎缩。",
+          "title": "技术理性、单向度社会与压抑性容忍",
+          "guide": "发达工业社会最可怕的控制并非暴力高压，而是借商品消费满足、操作主义日常语言与“压抑性去升华”让受压迫者发自内心认同体制，将超越现状的否定张力压缩为平面的“单向度思维”。技术与机器绝非价值中立的空壳，而内嵌着统治阶级的目的设计；《压抑性容忍》进一步揭破在极度不平等媒体结构中抽象“言论中立”如何替压迫者护航。",
           "workIds": [
             "marcuse:work:one-dimensional-man",
-            "marcuse:work:reason-and-revolution"
+            "marcuse:work:reason-and-revolution",
+            "marcuse:work:repressive-tolerance"
           ]
+        },
+        {
+          "id": "marcuse:theme:great-refusal-aesthetics",
+          "title": "大拒绝、新感性与艺术自律的解放维度",
+          "guide": "面对工人阶级已被消费主义吸纳整合的现实，马尔库塞绝未沉入纯然悲观：他在《单向度的人》末章与《论解放》寄望社会边缘受排斥者、学生、反战与女性主义运动发动“大拒绝”并培育反抗侵略本能的“新感性”；晚年《审美之维》更力排正统马克思主义美学把艺术还原为阶级传声筒的教条，论证艺术借“审美形式”的自律疏离替人类守护不妥协的苦难记忆与解放乌托邦。",
+          "workIds": [
+            "marcuse:work:one-dimensional-man",
+            "marcuse:work:essay-on-liberation",
+            "marcuse:work:aesthetic-dimension"
+          ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "marcuse:theme:hegel-negative-dialectics",
+          "to": "marcuse:theme:one-dimensional",
+          "label": "当代落脚",
+          "note": "《理性与革命》从思想史阐明实证主义怎样阉割黑格尔—马克思的否定批判维度；二十余年后《单向度的人》直接在冷战美国消费文化、操作主义语言与分析哲学中诊断出“单向度实证思维”的全面胜利。"
+        },
+        {
+          "from": "marcuse:theme:eros-repression",
+          "to": "marcuse:theme:one-dimensional",
+          "label": "逆转与深化",
+          "note": "1955 年尚侧重自动化潜能如何解开额外压抑，1964 年却冷峻发现资本主义恰恰抢先用受控性宣泄（“压抑性去升华”）与虚假消费欲望把爱欲冲动重新收编为稳固统治的心理粘合剂。"
+        },
+        {
+          "from": "marcuse:theme:one-dimensional",
+          "to": "marcuse:theme:great-refusal-aesthetics",
+          "label": "突围路径",
+          "note": "既然常规议会选举、大众传媒与既有语言宇宙悉数封闭，“大拒绝”便只能依托未被单向度逻辑同化的边缘抗争主体、“新感性”身体转化及自律艺术的形式震荡来撬开裂缝。"
+        },
+        {
+          "from": "marcuse:theme:eros-repression",
+          "to": "marcuse:theme:great-refusal-aesthetics",
+          "label": "审美延展",
+          "note": "从《爱欲与文明》第 9 章借席勒审美教育构想非压抑文明，到《论解放》呼唤新感性与《审美之维》捍卫审美形式自律，美学始终是马尔库塞连接欲望解放与革命想象的关键桥梁。"
         }
       ],
       "works": [
         {
           "id": "marcuse:work:reason-and-revolution",
           "title": "理性与革命：黑格尔与社会理论的兴起",
-          "aliases": [],
+          "aliases": [
+            "Reason and Revolution",
+            "理性与革命"
+          ],
           "year": "1941",
-          "maturity": "guided",
-          "description": "为黑格尔辩证法的批判否定精神辩护，切断其与极权国家主义的错误关联，并梳理从黑格尔向马克思批判理论的过渡。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "马尔库塞赴美流亡后以英文写就的首部哲学与社会理论史巨著（1954 年增补跋、1960 年加写《关于辩证法的注记》序）。面对当时英美自由派与纳粹御用学者双双指认黑格尔为法西斯极权主义精神祖师的声浪，全书先细读黑格尔早期神学手稿、《精神现象学》《逻辑学》与《法哲学原理》，恢复“理性即否定既成事实的批判力量”真义，继而梳理黑格尔辩证法如何经马克思“哲学的扬弃”转化为历史唯物主义，并尖锐对峙孔德以降以“实证事实”取代批判的实证社会学传统。",
+          "edition": "两大部分（Part I 黑格尔哲学基础 Chs. 1–7；Part II 社会理论兴起：辩证社会理论基础 & 实证主义与社会学兴起；结论）；Oxford UP 1941 / Humanities Press 1954 / Beacon Press 1960",
+          "source": "https://www.marxists.org/reference/archive/marcuse/works/reason/index.htm",
+          "catalog": "https://plato.stanford.edu/entries/marcuse/",
+          "readingNote": {
+            "title": "全书导读：为什么在纳粹肆虐的 1941 年，马尔库塞迫切要用英文替“德意志黑格尔”洗刷极权恶名？",
+            "summary": "这本书绝非冷冰冰的学院哲学史导论，而是二战思想反击战：它揭示真正与法西斯威权合拍的不是黑格尔理性主义，恰恰是废除了批判否定理性、叫人俯首服从既定秩序的实证主义与非理性主义。",
+            "location": "Reason and Revolution, Parts I–II（1941；1960 Preface: A Note on Dialectic）",
+            "closeReading": "全书精髓集中体现在后来 1960 年再版时马尔库塞所补序言《关于辩证法的注记》：辩证思维的灵魂在于“否定性（negativity）”的力量——现实之所以在“合理性”意义上始终是不真实的（untrue），是因为事物既有的存在方式压抑和阻碍了它内在潜能的实现；哲学绝不是实证主义式的“对现有事实和日常用法的卑躬屈膝描述”，而恰是用未被实现的自由、理性概念去“否定”残酷现存秩序。把黑格尔《法哲学》硬说成鼓吹国家吞没个人的人，正是故意删掉了黑格尔必须经由“普遍理性法律”与市民社会矛盾中介的自由实质。",
+            "sources": [
+              {
+                "label": "SEP · Herbert Marcuse §3.3",
+                "url": "https://plato.stanford.edu/entries/marcuse/"
+              },
+              {
+                "label": "Marxists.org · Reason and Revolution",
+                "url": "https://www.marxists.org/reference/archive/marcuse/works/reason/index.htm"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "marcuse:work:reason-and-revolution:sec:hegel-negative-reason",
+              "kind": "chapter",
+              "name": "第 1 部第 4–6 章·黑格尔“否定理性”与《法哲学》反极权辩护",
+              "title": "《理性与革命》第 1 部第 4–6 章·黑格尔“否定理性”与《法哲学》反极权辩护",
+              "location": "Part I Chs. 4–6（Phenomenology, Logic, Political Philosophy; 1941:91–223）",
+              "text": "第 1 部着力把黑格尔从神秘唯心主义和“普鲁士反动国家崇拜者”的指控中剥离出来。马尔库塞指出黑格尔《逻辑学》与《精神现象学》的核心范畴不是死板体系闭环，而是**理性（Vernunft）与知性（Verstand）的对立**：知性安于把现成事物的静态划分和常识规则当成绝对真理，**理性则是一种否定性力量**——揭示一切既定有限事物内部潜藏着使其自我瓦解、迫使自己向更自由全体演进的矛盾。针对第 6 章争议最烈的《法哲学原理》，马尔库塞细致论证黑格尔之所以把国家立于充满贫富撕裂与盲目竞争的市民社会之上，本意是为了保卫以普遍法律为基础的个体理性自由，与纳粹依赖种族血统、非理性领袖魅力并彻底砸烂法治形式平等的极权统治水火不容。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/marcuse/works/reason/index.htm",
+              "readingNote": {
+                "title": "精读要点：从海德格尔式“历史性”到黑格尔“否定理性”——马尔库塞为何彻底告别了海德格尔？",
+                "summary": "1932 年教授资格论文时期马尔库塞尚用海德格尔存有论读黑格尔，而到 1941 年《理性与革命》时，他已把批判武器彻底转向“具体历史主体反对现存异化制度的辩证否定”。",
+                "location": "Part I Chs. 4–6（尤《法哲学》辨析与“凡现实的皆合理的”双刃含义）",
+                "closeReading": "对照第 1 部及他 1932–1934 年告别海德格尔的文献，能抓住两重深刻对比：1）**对“凡是现实的都是合理的”之经典辩护**：庸俗反动派拿这句话替普鲁士警察专制辩护，而黑格尔《逻辑学》中“现实性（Wirklichkeit）”绝不是随便路边存在的一堆既成事实（Existenz），而是“合乎自由与真理潜能的存在”——凡压制人的潜能的现存制度根本就不配称为“现实”；2）**黑格尔的真实限度**：马尔库塞在肯定黑格尔否定锋芒的同时，并未掩饰其保守倒退——一旦黑格尔在哲学体系终点宣布资产阶级宪政国家与绝对精神已然实现和解，他就过早给“否定的辩证法”画上了句号。",
+                "sources": [
+                  {
+                    "label": "SEP · Herbert Marcuse §3.1–3.3",
+                    "url": "https://plato.stanford.edu/entries/marcuse/"
+                  },
+                  {
+                    "label": "SEP · G.W.F. Hegel",
+                    "url": "https://plato.stanford.edu/entries/hegel/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "marcuse:work:reason-and-revolution:sec:social-theory-positivism",
+              "kind": "chapter",
+              "name": "第 2 部第 1–2 节·从“哲学之扬弃”到异化劳动，及与实证主义之对峙",
+              "title": "《理性与革命》第 2 部第 1–2 节·从“哲学之扬弃”到异化劳动，及与实证主义之对峙",
+              "location": "Part II Intro & Sections I–II（1941:251–388；马克思异化劳动 vs 孔德实证社会学）",
+              "text": "第 2 部描绘十九世纪思想史最具戏剧性的分岔路口：当黑格尔哲学的绝对理念和解破产后，社会理论分裂为两条水火不容的路径。路径一由青年**马克思**开辟：既然单纯在哲学头脑里宣称理性胜利无法消除市民社会的赤贫与雇佣奴役，就必须“通过实现哲学来扬弃哲学”——把黑格尔关于自由与异化的抽象思辨翻译为《1844 年手稿》与《资本论》的**异化劳动**批判及无产阶级革命实践，即只有改变经济生产关系，理性方能落地。路径二则由奥古斯特·**孔德**的**实证主义社会学**与施塔尔（Stahl）反革命政治学领衔：以“科学客观中立”“只观察可测量经验秩序”为名，将黑格尔式批判理性驱逐为危险形而上学，宣称社会必须顺从类似物理规律的“社会静力学秩序”——由此埋下了二十世纪技术官僚统治论与实证主义“一维顺从”的直接基因。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/marcuse/works/reason/marcuse2.htm",
+              "readingNote": {
+                "title": "精读要点：从“孔德实证社会学”到二十世纪“科学中立主义”——为何马尔库塞断定实证主义从诞生起就是反辩证的保守哲学？",
+                "summary": "孔德当年发明“社会学”一词的原初冲动，就是要用自然科学般的“必然社会规律”去熄灭法国大革命和社会主义思潮对现有财产制度的颠覆追问。",
+                "location": "Part II Intro (From Philosophy to Social Theory), I.4 (Marx: Alienated Labor) & II.2 (Comte)",
+                "closeReading": "精读第 2 部要注意两项极其前瞻的论断：1）**英语世界最早系统引介《1844 年手稿》的先驱地位**：在 1941 年英语学界几乎无人知道马克思早期手稿时，马尔库塞专章剖析“异化劳动”（II.I.4），强调马克思从未陷入冷酷经济唯物论，整个《资本论》价值规律剖析本质上是用经济概念展开的人类自我解放人本学；2）**“实证哲学（Positive Philosophy）”与“否定哲学（Negative Philosophy）”的世纪之战**：这组对照直接衔接后来《单向度的人》第 5–7 章——凡拒绝用“本应是的自由潜能”衡量“现有经验事实”的理论，表面标榜科学客观，实质上必然沦为替既得秩序做注脚的护教术。",
+                "sources": [
+                  {
+                    "label": "Marxists.org · From Philosophy to Social Theory",
+                    "url": "https://www.marxists.org/reference/archive/marcuse/works/reason/marcuse2.htm"
+                  },
+                  {
+                    "label": "SEP · Herbert Marcuse §3.2–3.3",
+                    "url": "https://plato.stanford.edu/entries/marcuse/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "marcuse:work:eros-and-civilization",
           "title": "爱欲与文明",
-          "aliases": [],
+          "aliases": [
+            "Eros and Civilization",
+            "爱欲与文明：对弗洛伊德的哲学探讨"
+          ],
           "year": "1955",
-          "maturity": "guided",
-          "description": "以马克思历史视角重释弗洛伊德文明悲观论，提出“操作原则”与“额外压抑”概念，勾勒艺术与游戏引领的非压抑性文明愿景。",
-          "source": "https://www.marxists.org/reference/archive/marcuse/works/eros-civilisation/ch01.htm",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "二十世纪将马克思与弗洛伊德深度综合最具雄心也最具爆炸力的理论经典（副题《对弗洛伊德的哲学探讨》，1966 年增补重要《政治序言》）。正面对峙弗洛伊德《文明及其不满》关于“文明必然以日趋残酷地压抑本能为代价”的悲观宿命论，马尔库塞借助“基本压抑 vs 额外压抑”“操作原则”与“俄耳甫斯—纳西索斯原型”，在自动化的现代生产力废墟上论证非压抑性审美文明的历史可能性，并在后记猛烈反击新弗洛伊德学派妥协派。",
+          "attribution": "源自 1950–1951 年华盛顿精神病学学院系列讲座；1955 年 Beacon Press 初版，1966 年作者增撰《政治序言》",
+          "edition": "导论、两大部分共 11 章及后记《批判新弗洛伊德修正主义》（附 1966 年政治序言）；Beacon Press 1955/1966",
+          "source": "https://www.marxists.org/reference/archive/marcuse/works/eros-civilisation/index.htm",
+          "catalog": "https://plato.stanford.edu/entries/marcuse/",
+          "readingNote": {
+            "title": "全书导读：全书正文几乎不提“马克思”名字，为什么学者仍公认它是一部彻底的马克思主义社会批判巨著？",
+            "summary": "正处于麦卡锡主义冷战高压时期的 1955 年美国，马尔库塞巧妙地把“资本主义剥削”“异化劳动”和“阶级统治”全盘内化翻铸进精神分析范畴里，把心理学本身变成了历史政治经济学。",
+            "location": "Eros and Civilization, Political Preface (1966), Parts I–II & Epilogue（1955）",
+            "closeReading": "阅读《爱欲与文明》必须同时握紧两端的历史视野：1）**向弗洛伊德“硬核本能论”致敬，反而炮轰弗洛姆等“社会派修正主义者”**（见书末 Epilogue）：弗洛伊德虽然政治保守，却死死咬住“文明建立在血淋淋的本能压抑与悲剧冲突上”不肯美化；反观当时流行的新弗洛伊德学派（霍妮、沙利文与老同事弗洛姆）一味高谈“培养健康人格适应社会爱与合作”，实质是劝病人在病态异化社会里自我修养顺从！；2）**1966 年《政治序言》的沉痛警醒**：十年后再序时马尔库塞坦言，单凭生产力富裕绝不会自动释放爱欲——相反，“丰裕社会”通过导弹军工、消费垃圾与电视轰炸让人们在压抑中感到惬意，把反抗潜能卷进了《单向度的人》的暗影。",
+            "sources": [
+              {
+                "label": "SEP · Herbert Marcuse §4",
+                "url": "https://plato.stanford.edu/entries/marcuse/"
+              },
+              {
+                "label": "Marxists.org · Eros and Civilization (1966 Preface)",
+                "url": "https://www.marxists.org/reference/archive/marcuse/works/eros-civilisation/preface.htm"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "marcuse:work:eros-and-civilization:sec:surplus-repression",
+              "kind": "chapter",
+              "name": "第 1 部第 2–4 章与第 6 章·“基本压抑”“额外压抑”与“操作原则”",
+              "title": "《爱欲与文明》第 1 部第 2–4 章与第 6 章·“基本压抑”“额外压抑”与“操作原则”",
+              "location": "Part I Chs. 2–4 & Part II Ch. 6（Beacon Press 1955:21–105, 129–139）",
+              "text": "第 1 部揭开弗洛伊德元心理学深处隐含的历史张力：弗洛伊德断言人类必须放弃**快乐原则**、屈从于严酷的**现实原则**（因物质匮乏而必须延宕满足、忍受苦工），否则文明就会崩塌。然而马尔库塞一针见血地指出，弗洛伊德把人类本能压抑当成了永恒生物铁律，错把历史上某一特定社会支配形态等同于普遍人性！据此在第 2 章提出全书最核心的双概念区分：（1）**基本压抑**（basic repression）——任何人类群体为了维系共同生存与起码合作而必需的适量本能节制；（2）**额外压抑**（surplus-repression）——由阶级支配和等级特权额外强加的过度性欲与肉体压榨。驱动当代额外压抑的，正是名为**操作原则**（performance principle）的资本主义现实原则形式：个体价值完全按其在冷酷竞争性商品生产体制中的效率输出排序，性欲被狭隘锁死在生殖器单一区域以便全身变成顺从的工具化劳动力；而第 6 章更指出，现代自动化早使“物质稀缺”成为过时的政治恐吓借口。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/marcuse/works/eros-civilisation/ch01.htm",
+              "readingNote": {
+                "title": "精读要点：操作原则如何让统治变成“非人格的行政管理”，并引发福柯“性压抑假说”之争？",
+                "summary": "父母与暴君的个人面孔逐渐隐退在公司KPI与官僚系统背后，“非人格化的超我”使人自发追求体系指派的欲望，这一洞见在二十年后遭遇了福柯的著名反诘。",
+                "location": "Ch. 2 (p. 35, 45–46), Ch. 4 (pp. 96–105 论超我非人格化) & Ch. 6 (pp. 129–139)",
+                "closeReading": "精读此组章节必理清两条二十世纪思想主线交锋：1）**超我不再需要暴君父亲（p. 98）**：在早年弗洛伊德那里，超我源于俄狄浦斯期对父亲权威的内化反叛；晚期资本主义通过精密专业分工、企业规章与消费广告消解了具体人格父亲权威，让“整个生产装置本身成了自动运转的匿名超我”；2）**与福柯《性史》第一卷的直接交锋**：1976 年福柯点名批马尔库塞（参见《权力的眼睛》p. 59 与《知识的意志》pp. 17–49），指称把权力想象成只会从上往下“审查压抑原始欲念”太过天真，其实权力正是通过不断诱导人谈论性、给快感命名分类来积极生产欲望——但平心而论，马尔库塞在《爱欲与文明》恰恰已深刻察觉制度如何主动塑造“一个人以为是自己想要的欲望”，并在《单向度的人》进一步提出“压抑性去升华”。",
+                "sources": [
+                  {
+                    "label": "SEP · Herbert Marcuse §4.2 & §4.4",
+                    "url": "https://plato.stanford.edu/entries/marcuse/"
+                  },
+                  {
+                    "label": "Marxists.org · Eros and Civilization Ch. 1",
+                    "url": "https://www.marxists.org/reference/archive/marcuse/works/eros-civilisation/ch01.htm"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "marcuse:work:eros-and-civilization:sec:orpheus-utopia",
+              "kind": "chapter",
+              "name": "第 2 部第 7–10 章·幻想、俄耳甫斯与纳西索斯原型及“满足的理性”",
+              "title": "《爱欲与文明》第 2 部第 7–10 章·幻想、俄耳甫斯与纳西索斯原型及“满足的理性”",
+              "location": "Part II Chs. 7–10（Beacon Press 1955:140–221；尤 Ch. 8 & Ch. 10）",
+              "text": "第 2 部由诊断跃入解放乌托邦的哲学建构。第 7 章《幻想与乌托邦》重估弗洛伊德心理结构中唯一拒绝向操作原则低头的**幻想（Phantasy）**功能：梦境、艺术与童话保存了“原初自我尚未被迫向工具劳动缴械”的幸福记忆，因而恰恰在现实主义眼里看似“不切实际的幻想”，掌握着比平庸日常事实更深的历史真理。第 8 章推出颠覆西方文明英雄谱系的文化原型对比：现代支配文明的图腾是忍受苦役、盗火征服自然的劳苦英雄**普罗米修斯**；而一种非压抑性文明则呼唤**俄耳甫斯（Orpheus）与纳西索斯（Narcissus）**——前者以竖琴歌声令暴戾自然与百兽归于和解静谧，后者并非浅薄自恋狂而是打破主体征服客体二元对抗、与万物镜像交融的沉思愉悦。经第 9 章借助康德第三批判与席勒《审美教育书简》奠定自由游戏形式后，第 10 章大胆构想一旦废除额外压抑、缩短异化劳动，受局限的狭义“性欲（sexuality）”将重新散播全身并升华为爱护整个世界与他人的广义**爱欲（Eros）**，使劳动自身转化为游戏，锻造出理性（Logos）与欲求（Eros）和解的**满足的理性（rationality of gratification）**。",
+              "editorialPassage": true,
+              "reference": "https://www.marxists.org/reference/archive/marcuse/works/eros-civilisation/index.htm",
+              "readingNote": {
+                "title": "精读要点：消除“泛性主义纵欲”误读——为什么马尔库塞说真正的“爱欲解放”反而会限制赤裸性攻击与占有欲？",
+                "summary": "他所提倡的绝非商业消费式的快感泛滥（那在《单向度的人》里反被痛斥为“压抑性去升华”），而是把被压缩在窄小生殖快感里的生命能量重新扩散为美感、友谊与非支配性创造力。",
+                "location": "Ch. 7 (140–158), Ch. 8 (159–171), Ch. 9 (172–196) & Ch. 10 (197–221)",
+                "closeReading": "精读第 8–10 章应抓紧两项关键哲理辨析：1）**“自我升华（self-sublimation）”vs 强制去升华（Ch. 10, pp. 206–215）**：传统文明要求压制感官快感才能产生崇高精神文化；马尔库塞逆转这一关系，指出只有当劳苦苦工不再消耗尽生命力、身体重新找回多形感官愉悦能力时，爱欲才会“自发升华”出持久的社会团结、审美创造乃至对死亡本能破坏力的驯化；2）**部分女性主义与后代批判理论对本书的反思**（参见 SEP §8）：部分女性主义学者批评第 1–3 章仍不加反思沿用弗洛伊德父权“原始部落杀父”神话、并在“男性化攻击 vs 女性化包容”二元隐喻中残存性别本质主义，而晚年马尔库塞本人也在 1974 年《马克思主义与女性主义》积极吸纳激进女权对自身前作的补充。",
+                "sources": [
+                  {
+                    "label": "SEP · Herbert Marcuse §4.3 & §4.5",
+                    "url": "https://plato.stanford.edu/entries/marcuse/"
+                  },
+                  {
+                    "label": "SEP · Sigmund Freud",
+                    "url": "https://plato.stanford.edu/entries/freud/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "marcuse:work:one-dimensional-man",
           "title": "单向度的人",
-          "aliases": [],
+          "aliases": [
+            "One-Dimensional Man",
+            "单向度的人：发达工业社会意识形态研究"
+          ],
           "year": "1964",
           "maturity": "deep",
-          "description": "20 世纪 60 年代影响最广的社会批判著作，诊断技术合理性、消费主义与实证主义思维如何共同封锁社会的变革维度。",
-          "source": "https://www.marxists.org/ebooks/marcuse/one-dimensional-man.pdf",
-          "readingNote": null,
+          "description": "二十世纪六十年代新左派运动影响最广泛深远的批判理论名著，副题《发达工业社会意识形态研究》。面对冷战高峰期东西方工业体制借助核威慑、大众消费与媒体洗脑缔造出的惊人“社会凝聚力”，全书从社会控制、语言封闭、技术合理性哲学根基一直解剖到替代性解放前景，指出原本应借“否定性批判维度”照亮历史潜能的人类精神已被削平为服从既定消费与管理秩序的“单向度存在”。",
+          "edition": "导论与三大部共十章（Part I Chs. 1–4；Part II Chs. 5–7；Part III Chs. 8–10）；Beacon Press 1964",
+          "source": "https://www.marcuse.org/herbert/pubs/64onedim/odmcontents.html",
+          "catalog": "https://www.marxists.org/ebooks/marcuse/one-dimensional-man.pdf",
+          "readingNote": {
+            "title": "全书导读：为什么说“单向度”并不意味着毫无矛盾的和谐，而是一场“理性自身与奴役合谋”的历史危机？",
+            "summary": "书首即坦承全书贯穿一条无解撕裂：一方是极其擅长通过高产消费“遏制质变”的庞然体制，另一方是早已孕育出彻底废除苦役的物质技术条件却遭封锁的解放潜能。",
+            "location": "One-Dimensional Man, Introduction & Parts I–III（1964:ix–xvii, 1–257）",
+            "closeReading": "全书三大部环环相扣、绝不能只停留在第 1 章“消费批判”的浅层印象：第 1 部解剖社会与政治层面的同化（虚假需要、两党同质化政治宇宙、性商品化与大众传播语言阉割）；第 2 部直捣更深层的思想史病灶——拆解现代科学操作主义（operationalism）与战后英美日常语言分析哲学（如赖尔与奥斯汀式只顾纠偏“日常正确用法”、把批判历史维度放逐为“范畴谬误”的思维方式），证明**技术合理性本身就是政治统治意识形态**；第 3 部则在表面绝望之底坚守“历史替代的契机”，提出唯有用颠覆性价值观重构科学技术的方向（而非砸毁机器），才可能由被排除在福利盛宴之外的边缘群体点燃“大拒绝”。",
+            "sources": [
+              {
+                "label": "SEP · Herbert Marcuse §5–7",
+                "url": "https://plato.stanford.edu/entries/marcuse/"
+              },
+              {
+                "label": "Marcuse.org · One-Dimensional Man Contents",
+                "url": "https://www.marcuse.org/herbert/pubs/64onedim/odmcontents.html"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "marcuse:work:one-dimensional-man:sec:false-needs",
               "kind": "chapter",
-              "name": "舒适的不自由与虚假需要",
-              "title": "《单向度的人》舒适的不自由与虚假需要",
-              "location": "第1章「控制的新形式」",
-              "text": "马尔库塞指出，发达工业社会并不单靠赤裸暴力维持秩序，而是通过广告、商品满足与看似多元的选择把社会控制内化为个体的“虚假需要”，使人乐于认同自身所受的奴役。",
+              "name": "导论与第 1 章·舒适的不自由与虚假需要",
+              "title": "《单向度的人》导论与第 1 章·舒适的不自由与虚假需要",
+              "location": "导论与第 1 章《控制的新形式》（Beacon Press 1964:1–18）",
+              "text": "全书开篇第一句即震耳发聩：**“一种舒适、平顺、合理、民主的不自由正统治着发达工业文明，这是技术进步的标志。”**与十九世纪血汗工厂的赤裸暴力不同，当代资本主义通过高度生产率源源不断向普通劳动者提供汽车、分期付款住宅、电视机与琳琅满目的货架“自由选择”，使阶级对抗的尖锐痛感被物质丰裕麻醉。马尔库塞据此提出**“真实需要”（true needs）与“虚假需要”（false needs）**的严峻区分：凡是特定社会权力利益从外部灌输给个体、目的在于延续辛劳、侵略性、痛苦与非正义的欲望（如无止境追逐换代商品、按照广告标准渴望消费与嫉妒攀比）皆属虚假需要；哪怕当事人觉得“这些就是我自己的意愿并从中获得了满足”，也无法证明其真理性——因为当奴隶连做主人的能力都被剥夺时，**“被灌输进内心的自由选择并未能废除主人或奴隶本身”**，人们仅仅是在自己的汽车与厨房设备里找到了被体制装配好的灵魂。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://www.marcuse.org/herbert/pubs/64onedim/odm1.html",
+              "readingNote": {
+                "title": "精读要点：谁有权替别人判断什么是“虚假需要”？直面“家长制精英主义”指控的深层回应",
+                "summary": "自由主义与后世学者常质疑“只有哲学家懂真实需要、大众全是被洗脑蠢货”暗含专制危险；马尔库塞第 1 章末尾其实正面回答了这个苛刻反问。",
+                "location": "Ch. 1 New Forms of Control（1964:4–12）",
+                "closeReading": "精读第 1 章关键在直面他自己承认的“循环悖论”（1964:6–8）：1）究竟由谁来裁定真假需要？马尔库塞并未把答案交给某个哲学王独裁者——他坦承**归根到底必须由个人自己来回答，但前提是他们真正挣脱了日复一日被广告、生存恐惧与信息垄断驯化的状态而获得了自主判断条件**！；2）在最低物质底线之上（充足的营养、衣物、住房与医疗是无须争议的绝对真实需要），批判理论并不是要替他人开出清教徒苦行清单，而是揭破所谓“消费者主权”神话：如果民众只能在十个几乎同质的汽车品牌和两个共享冷战军工底线的政党之间二选一，那并非自由，而是受控替代品的假自由。",
+                "sources": [
+                  {
+                    "label": "Marcuse.org · Ch. 1 New Forms of Control",
+                    "url": "https://www.marcuse.org/herbert/pubs/64onedim/odm1.html"
+                  },
+                  {
+                    "label": "SEP · Herbert Marcuse §5",
+                    "url": "https://plato.stanford.edu/entries/marcuse/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "marcuse:work:one-dimensional-man:sec:closed-discourse",
+              "kind": "chapter",
+              "name": "第 3–4 章·“压抑性去升华”与话语宇宙的封闭",
+              "title": "《单向度的人》第 3–4 章·“压抑性去升华”与话语宇宙的封闭",
+              "location": "Chs. 3–4（Beacon Press 1964:56–120）",
+              "text": "第 3 章剖析高层文化与性禁忌在当代遭遇的诡异宿命：**“压抑性去升华”（repressive desublimation）**。过去伟大艺术（如福楼拜或波德莱尔）之所以具有反叛颠覆力，正因它借高度升华的形式与丑陋现实保持刺痛的距离，成为指向“另一重生活”的不幸意识；当代社会不再禁止性感广告或先锋古典名著，而是把它们统统打成平价口袋书、性感消费品与商场背景音，用即时局部感官释放代替全面社会解放——表面“脱敏开放”，实则把最锋利的批判毒牙拔掉，令人丧失“不幸意识”。第 4 章《话语宇宙的封闭》追踪同一机制如何锁死公共语言：**操作主义（operationalism）与功能性缩略语**（如“自由世界”“防御性先发打击”“洁净核弹”）强行将概念含义缩窄为现存体制的固定操作流程；凡试图质疑“美国民主制度自身是否真正民主”的追问都会在语法上显得格格不入，矛盾对立词（如“洁净炸弹”）竟在日常新闻里和平共处，思想失去超越现存事实的“二元张力”。",
+              "editorialPassage": true,
+              "reference": "https://www.marcuse.org/herbert/pubs/64onedim/odm4.html",
+              "readingNote": {
+                "title": "精读要点：对比阿多诺“文化工业”与马尔库塞“压抑性去升华”——为什么今天“什么都能说、什么都能买”反而更难推翻秩序？",
+                "summary": "当色情、叛逆摇滚和马克思头像都能变成利润丰厚的货架商品，体制不再需要粗暴禁书，直接把否定姿态变成消费品本身。",
+                "location": "Ch. 3 (pp. 56–83) & Ch. 4 The Closing of the Universe of Discourse (pp. 84–120)",
+                "closeReading": "精读第 3–4 章会强烈感受到《单向度的人》在二十一世纪信息社会的惊人预见：1）**“脱敏开放反而巩固压抑”**：性解放若仅仅停留在提高消费刺激与把身体商品化，非但没有解放广义爱欲，反而缩小了爱欲的升华广度，使人更顺从于枯燥劳作后的廉价补偿快感；2）**“奥威尔式新话”的民主日常版（Ch. 4, pp. 87–104）**：不同于专制社会赤裸禁言，发达传媒把矛盾命题焊接成不可质疑的固定搭配词组，并借“个性化亲切称呼”（如广告直呼“你的报纸”“你的银行”）遮蔽结构鸿沟，甚至在民意调查与实证语言分析中消除“本质/现象”“应然/实然”的批判裂隙。",
+                "sources": [
+                  {
+                    "label": "Marcuse.org · Ch. 4 Closing of Universe of Discourse",
+                    "url": "https://www.marcuse.org/herbert/pubs/64onedim/odm4.html"
+                  },
+                  {
+                    "label": "SEP · Herbert Marcuse §5",
+                    "url": "https://plato.stanford.edu/entries/marcuse/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "marcuse:work:one-dimensional-man:sec:tech-rationality",
+              "kind": "chapter",
+              "name": "第 5–7 章·技术合理性、支配逻辑与单向度哲学批判",
+              "title": "《单向度的人》第 5–7 章·技术合理性、支配逻辑与单向度哲学批判",
+              "location": "Part II Chs. 5–7（Beacon Press 1964:123–199）",
+              "text": "第 2 部深入科学与哲学的认识论腹地，把全书的社会学观察升华为严密的哲学批判。针对流行信条“科技本身只是中立无辜的刀斧，好坏全看拿刀的人是谁”，第 6 章在胡塞尔与海德格尔“世界设计筹划”的启发下掷出惊世反论：**“技术的概念自身就是一种政治历史筹划，支配逻辑早已被设计进现代技术合理性（technological rationality）与科学方法论的形式架构内部。”**从伽利略将自然全面数学化、把目的价值剔除出科学真理域开始，自然与人类就一起被预设为纯粹可供量化测算、分解重组与控制支配的赤裸材料——因此当技术被当作客观中立的唯一标准时，“技术合理性本身已转变为政治统治的新型合法性意识形态”。第 5 章与第 7 章进而正面迎战当代分析哲学（尤维特根斯坦《哲学研究》式与牛津日常语言学派），斥责其把哲学自我阉割成只帮日常表达消除困惑的治疗师，等于公开向单向度日常语言缴械投降。",
+              "editorialPassage": true,
+              "reference": "https://www.marcuse.org/herbert/pubs/64onedim/odm6.html",
+              "readingNote": {
+                "title": "精读要点：从海德格尔《技术的追问》到哈贝马斯《作为“意识形态”的技术与科学》——科技本身真有阶级性或“支配先验”吗？",
+                "summary": "第 6 章构成了法兰克福学派内部最著名的“马尔库塞 vs 哈贝马斯”大论战核心：马尔库塞呼唤一种解放自然的“新科学/新技术”，哈贝马斯却指出人类劳动对自然的技术控制无法被沟通理性取代。",
+                "location": "Ch. 5 (123–143), Ch. 6 (144–169 论科技政治先验), Ch. 7 (170–199 评分析哲学)",
+                "closeReading": "精读第 2 部需掌握两大关键脉络：1）**对海德格尔“座架（Gestell）”的历史唯物主义改造（Ch. 6）**：马尔库塞借鉴了老师海德格尔关于现代科学先天把世界看成待摆布能源（Standing-reserve）的洞见，但拒绝海氏将其归因于某种神秘的“存在天命”，明确追究这种“以控制为前提的认知先验”如何与资本主义利润扩张、国家安全机器互相咬合；2）**1968 年哈贝马斯的针锋相对**：哈贝马斯在献给马尔库塞七十寿辰的《作为“意识形态”的技术与科学》中提出著名商榷——科学改造自然的工具规则根植于人类物种共同劳动的生存结构，并非某个历史阶级随手可换的意识形态；问题不在于“科学自身需要变成与花草聊天的新科学”，而在于避免技术工具规则侵入并殖民了本应靠民主商议解决的政治生活世界。",
+                "sources": [
+                  {
+                    "label": "Marcuse.org · Ch. 6 Technological Rationality",
+                    "url": "https://www.marcuse.org/herbert/pubs/64onedim/odm6.html"
+                  },
+                  {
+                    "label": "SEP · Herbert Marcuse §6",
+                    "url": "https://plato.stanford.edu/entries/marcuse/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "marcuse:work:one-dimensional-man:sec:great-refusal",
+              "kind": "chapter",
+              "name": "第 8–10 章·替代方案的契机、“解放的灾难”与大拒绝",
+              "title": "《单向度的人》第 8–10 章·替代方案的契机、“解放的灾难”与大拒绝",
+              "location": "Part III Chs. 8–10（Beacon Press 1964:203–257）",
+              "text": "第 3 部在高度压缩的反抗现实面前冷静评估转型微光。第 8 章强调真正的哲学批判必须恢复超越实证经验的历史**普遍概念**（如“人类”“美”“正义”——它们之所以具有力量，恰恰因为尚未被任何现存社会完全兑现）。第 9 章勾勒一旦社会真正走上“技术重建”（将科学技术从制造毁灭武器、浪费性消费品转向消除全球饥饿与劳役，重塑人类与自然非支配关系）时将会引发的制度震撼（“解放的灾难”——意指现有全部既得利益与虚假生活方式必将随之瓦解）。第 10 章结尾并不假装开出必胜药方：由于有组织的发达工业工人阶级在很大程度上已成既得体制的“保守协从者”，微弱的历史希望或许只能寄望在繁荣外围挣扎的**“被排斥者与局外人底层”（the substratum of the outcasts and outsiders）**——包括受种族压迫的少数族裔、被剥削的失业者与觉醒的知识反叛者——即便明知胜算渺茫，依然向这套整体性游戏发出彻底的**“大拒绝”（The Great Refusal）**，末尾援引瓦尔特·本雅明名言作结：“只是为了那些不抱希望的人，希望才赐予我们。”",
+              "editorialPassage": true,
+              "reference": "https://www.marcuse.org/herbert/pubs/64onedim/odm10.html",
+              "readingNote": {
+                "title": "精读要点：从“放弃传统工人阶级中心论”到 1968 年“新左派导师”的戏剧性历史回响",
+                "summary": "正统左派痛骂第 10 章“背叛无产阶级革命主体”，却恰恰是这段寄望边缘人、黑人民权与学生反抗的预言，在四年后 1968 年的巴黎五月风暴与美国反战学潮中被全面点燃。",
+                "location": "Ch. 8 (203–224), Ch. 9 (225–246) & Ch. 10 Conclusion (247–257)",
+                "closeReading": "精读结局三章有助于准确把握马尔库塞在二十世纪马克思主义史上的独特位置：1）**对“替代性历史主体”的现实主义转向**：马尔库塞绝非厌恶工人，他在第 10 章明确说明“从客观结构上看，被统治者依然掌握着维持或停摆庞大机器的潜在力量，只是这种潜在性遭虚假需要暂时封冻了”；当主要矛盾在消费中心暂时被安抚时，反抗就必然先在未被消费福祉收编的群体（种族隔离底层、殖民地民族解放阵线、拒绝沦为技术螺丝钉的青年）爆发；2）**“绝望中的希望”之伦理骨气**：末段引述本雅明对《亲和力》的评语，既拒斥廉价进步必胜论，也绝不投降，把批判理论确立为向不可能之可能坚守证词的抵抗实践。",
+                "sources": [
+                  {
+                    "label": "Marcuse.org · Ch. 10 Conclusion",
+                    "url": "https://www.marcuse.org/herbert/pubs/64onedim/odm10.html"
+                  },
+                  {
+                    "label": "SEP · Herbert Marcuse §7",
+                    "url": "https://plato.stanford.edu/entries/marcuse/"
+                  }
+                ]
+              }
             }
           ]
+        },
+        {
+          "id": "marcuse:work:repressive-tolerance",
+          "title": "压抑性容忍",
+          "aliases": [
+            "Repressive Tolerance"
+          ],
+          "year": "1965/1968",
+          "maturity": "guided",
+          "description": "收入马尔库塞与罗伯特·保罗·沃尔夫、巴林顿·摩尔合著文集《纯粹容忍批判》（1965，1968 年增补《后记》）的名篇。文章尖锐拷问自由主义言论自由神话：在财阀媒介垄断话语通道、制度不平等根深蒂固的社会里，“不加区分地对进步与反动、和平诉求与军国煽动赋予同等形式容忍”，实质上只是巩固既得暴政的“压抑性容忍”；要恢复容忍的解放本义，必须实行向受压迫反抗力量倾斜、同时撤回对系统性仇恨与暴力煽动之宽容的“鉴别性/解放性容忍”。",
+          "attribution": "论文收录于 Robert Paul Wolff, Barrington Moore Jr. & Herbert Marcuse 合著《纯粹容忍批判》（A Critique of Pure Tolerance, 1965；1968 年增补《后记》）",
+          "edition": "Beacon Press 1965/1968；后重印于 Douglas Kellner 编全集 Vol. 3",
+          "source": "https://www.marcuse.org/herbert/pubs/60spubs/65repressivetolerance.htm",
+          "readingNote": {
+            "title": "导读提示：为什么《压抑性容忍》成了马尔库塞生平遭遇自由派与保守派围攻最猛烈的政治名文？",
+            "summary": "自由派谴责他为“左翼思想审查与暴民堵嘴”开绿灯；而马尔库塞反问：在天天用电视与预算合法化越战燃烧弹的体制下，单靠对等辩论规则究竟是在保护言论自由，还是在保护压倒性的不对称宣传机器？",
+            "location": "Repressive Tolerance（1965:81–117；1968 Postscript:117–123）",
+            "closeReading": "读此文切忌断章取义而要把握其前提条件与严格张力：马尔库塞承认约翰·密尔《论自由》在推翻专制神权的十八世纪曾经是彻底进步的；问题在于当代“中立容忍”预设了一个实际上根本不存在的前提——“所有公民拥有大致平等的辨别信息能力与发声渠道”。当寡头传媒每天灌输战争合理性与消费盲从时，弱势群体发出的零星抗议与强权宣传享受“形式平等”，注定毫无还手之力；然而他在结尾呼吁撤回对右翼暴行宽容及提出“教育专政”隐患，也确实引发了包括哈贝马斯在内的学者对谁有权担任“鉴别审查者”的严重警惕。",
+            "sources": [
+              {
+                "label": "Marcuse.org · Repressive Tolerance (Full Text)",
+                "url": "https://www.marcuse.org/herbert/pubs/60spubs/65repressivetolerance.htm"
+              },
+              {
+                "label": "SEP · Herbert Marcuse §5",
+                "url": "https://plato.stanford.edu/entries/marcuse/"
+              }
+            ]
+          },
+          "sections": []
+        },
+        {
+          "id": "marcuse:work:essay-on-liberation",
+          "title": "论解放",
+          "aliases": [
+            "An Essay on Liberation"
+          ],
+          "year": "1969",
+          "maturity": "guided",
+          "description": "1968 年巴黎五月风暴与全球抗议浪潮激荡下的昂扬短论，被视为《单向度的人》的肯定性续篇。面对青年世代拒绝消费诱饵与殖民战争的“大拒绝”，马尔库塞提出社会彻底变革不仅要改换生产资料所有权，更必须在人的“生物性基质”（即感知、欲求与排斥暴虐的本能倾向）深处培育出一种以生命本能压倒侵略毁灭本能的“新感性”（the new sensibility），从而实现从审美解放向政治重建的跨越。",
+          "edition": "四章（序言、超越表现原则的生物基础、新感性、越轨亚文化与政治转型）；Beacon Press 1969",
+          "source": "https://www.marxists.org/reference/archive/marcuse/works/1969/essay-liberation.htm",
+          "readingNote": {
+            "title": "导读提示：为什么说 1969 年“新感性”既接续《爱欲与文明》，又直接通向马尔库塞晚年对女性主义与生态政治的拥抱？",
+            "summary": "如果在革命者自己的感知器官与男性气质里依然留存着对支配、竞争和暴力的崇拜，哪怕夺取了政权，旧统治模式仍会卷土重来——这就是《论解放》最犀利的告诫。",
+            "location": "An Essay on Liberation（1969；尤 Preface ix–x & Ch. 2 The New Sensibility）",
+            "closeReading": "本书虽篇幅精悍却完成了关键转折：在 1968 年后，马尔库塞不仅不再孤立地盼望边缘底层苦大仇深的造反，更从嬉皮反文化、生态意识与随后兴起的妇女解放运动中看到了“革命在欲望和感官层面的预先演练”（例如他 1974 年在斯坦福大学讲演《马克思主义与女性主义》，盛赞妇女解放运动是颠覆父权侵略性、以“接纳性与非暴力滋养”改造社会总体的最具潜质革命力量）。",
+            "sources": [
+              {
+                "label": "Marxists.org · An Essay on Liberation",
+                "url": "https://www.marxists.org/reference/archive/marcuse/works/1969/essay-liberation.htm"
+              },
+              {
+                "label": "SEP · Herbert Marcuse §7–8",
+                "url": "https://plato.stanford.edu/entries/marcuse/"
+              }
+            ]
+          },
+          "sections": []
+        },
+        {
+          "id": "marcuse:work:aesthetic-dimension",
+          "title": "审美之维",
+          "aliases": [
+            "The Aesthetic Dimension",
+            "Die Permanenz der Kunst",
+            "审美之维：马克思主义美学批判"
+          ],
+          "year": "1977/1978",
+          "maturity": "guided",
+          "description": "马尔库塞辞世前夕完成的压卷美学专著（1977 年德文版题为《艺术的永恒性：反对某种马克思主义美学》，1978 年英文版大幅扩写定名为《审美之维》）。全书反驳正统马克思主义美学将艺术生硬还原为阶级出身反映、要求文艺充当宣传鼓动工具的教条，提出“艺术品的激进政治潜能恰恰根植于其自身审美形式的自律疏离”，并惊人地替表面属于“资产阶级传统”的波德莱尔、歌德、拉辛与卡夫卡辩护，与老友阿多诺在彼岸殊途同归。",
+          "attribution": "1977 年以德文 Die Permanenz der Kunst 在慕尼黑 Hanser 出版社首发，1978 年作者亲自修订扩写为英文 The Aesthetic Dimension",
+          "edition": "五节正文及序言；Beacon Press 1978；Suhrkamp Schriften Bd. 9",
+          "source": "https://www.marcuse.org/herbert/pubs/70spubs/78InterviewAesthDim.htm",
+          "readingNote": {
+            "title": "导读提示：一生追求直接政治实践的马尔库塞，为什么临终却在《审美之维》高调捍卫“远离现实的自律艺术形式”？",
+            "summary": "他并没有退回“为艺术而艺术”的象牙塔，而是得出与阿多诺《美学理论》高度共振的结论：恰恰因为艺术不肯迁就既定现实语言，它的形式断裂才永远控诉着苦难与未曾兑现的幸福。",
+            "location": "The Aesthetic Dimension: Toward a Critique of Marxist Aesthetics（1978:ix–xiii, 1–73）",
+            "closeReading": "精读此压轴小书应注意两点精微之处：1）**对“社会主义现实主义”与“政治宣传艺术”的决绝告别**：即便是一出在阶级立场上完全正确的戏剧，只要它的语言和人物模式完全停留在日常平庸现实的规则内，就毫无革命力可言；相反，那些看似与街头革命毫无关系的经典悲剧或抒情诗，通过把爱欲、死亡、时间与孤独凝练为不可被既成社会吞噬的**审美形式（aesthetic form）**，反而保存了任何具体政治胜利都无法彻底抹平的人类深层创伤与超越渴望；2）**“艺术不能改变世界，但可以改变即将改变世界的人的意识与冲动”**（1978:32–33）——全书以对“内在于一切现实胜利之中的苦难记忆”的敬意画下马尔库塞哲学人生的句点。",
+            "sources": [
+              {
+                "label": "Marcuse.org · 1978 Interview on The Aesthetic Dimension",
+                "url": "https://www.marcuse.org/herbert/pubs/70spubs/78InterviewAesthDim.htm"
+              },
+              {
+                "label": "SEP · Herbert Marcuse §2",
+                "url": "https://plato.stanford.edu/entries/marcuse/"
+              }
+            ]
+          },
+          "sections": []
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "marx",
@@ -44718,12 +46348,13 @@ window.philosophyAtlasData = {
       "fromNode": "marx:work:capital:sec:fetishism",
       "toNode": "lukacs:work:history-class-consciousness:sec:reification-analysis",
       "type": "承接",
-      "note": "卢卡奇以《资本论》第一章“商品拜物教”为枢纽，将其拓展为覆盖整个现代工业社会分工、法律与哲学的“物化”诊断，在马克思早期手稿尚未发表前即预见性地重构了异化主题。",
+      "note": "卢卡奇以《资本论》第一卷第一章第 4 节“商品拜物教”为枢纽，将其拓展为覆盖整个现代工业分工、形式法制与认识论二律背反的“物化”诊断，在马克思《1844 年手稿》尚未出版前即预见性地重构了异化问题。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/lukacs/",
       "reference": {
-        "label": "卢卡奇《历史与阶级意识·物化与无产阶级意识》第 1 节",
-        "kind": "primary"
+        "label": "卢卡奇《历史与阶级意识·物化与无产阶级意识》第 1 节（Livingstone pp. 83–110）对照马克思《资本论》I（MEW 23:85–98）",
+        "kind": "primary",
+        "work": "历史与阶级意识"
       },
       "additionalReference": null
     },
@@ -44846,12 +46477,13 @@ window.philosophyAtlasData = {
       "fromNode": "marx:work:german-ideology:sec:ideology-ruling-class",
       "toNode": "gramsci:work:prison-notebooks:sec:hegemony-civil-society",
       "type": "承接",
-      "note": "葛兰西在《狱中札记》中以《关于费尔巴哈的提纲》为哲学基准（名之“实践哲学”），突破经济基础决定论的机械解读，深入开掘统治阶级观念与市民社会中的文化领导权（霸权）机制。",
+      "note": "葛兰西在《狱中札记》中以马克思《关于费尔巴哈的提纲》与《政治经济学批判序言》为基准（名之“实践哲学”），驳斥把意识形态当成单纯经济投影的庸俗唯物论，深入开掘市民社会中赢得同意的“文化领导权”与整合国家机制。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/gramsci/",
       "reference": {
-        "label": "葛兰西《狱中札记》关于历史集团与实践哲学札记对照《德意志意识形态》（MEW 3:5–7, 52–54）",
-        "kind": "primary"
+        "label": "葛兰西《狱中札记》Q6 §88、Q11 §12、Q13 §17 对照《德意志意识形态》（MEW 3:5–7, 52–54）",
+        "kind": "primary",
+        "work": "狱中札记"
       },
       "additionalReference": null
     },
@@ -44860,13 +46492,13 @@ window.philosophyAtlasData = {
       "fromPerson": "machiavelli",
       "toPerson": "gramsci",
       "fromNode": "machiavelli:work:the-prince:sec:fortuna-virtu",
-      "toNode": "gramsci:work:prison-notebooks",
+      "toNode": "gramsci:work:prison-notebooks:sec:modern-prince-passive-rev",
       "type": "承接",
-      "note": "葛兰西将马基雅维利奉为实践政治科学开创者，在《狱中札记》中专辟“关于马基雅维利、政治与现代国家的札记”（Q13 §1），将《君主论》第 25–26 章的行动召唤解读为唤醒“民族—人民集体意志”的政治神话，并据此提出“现代君主”即现代政党。",
+      "note": "葛兰西将马基雅维利奉为实践政治科学开创者，在《狱中札记》中专辟“关于马基雅维利政治的短札”（Q13 §1），将《君主论》第 25–26 章的行动召唤解读为唤醒“民族—人民集体意志”的政治神话，并据此提出“现代君主”即现代革命政党。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/gramsci/",
       "reference": {
-        "label": "葛兰西《狱中札记》Q13 §1 对照马基雅维利《君主论》第 25–26 章",
+        "label": "葛兰西《狱中札记》Q13 §1（SPN:125–133）对照马基雅维利《君主论》第 25–26 章",
         "kind": "primary",
         "work": "狱中札记"
       },
@@ -44924,15 +46556,16 @@ window.philosophyAtlasData = {
       "id": "heidegger-marcuse",
       "fromPerson": "heidegger",
       "toPerson": "marcuse",
-      "fromNode": "heidegger:work:being-and-time",
-      "toNode": "marcuse:work:reason-and-revolution",
+      "fromNode": "heidegger:work:being-and-time:sec:seinsfrage-dasein",
+      "toNode": "marcuse:work:reason-and-revolution:sec:hegel-negative-reason",
       "type": "师承",
-      "note": "马尔库塞 1928–1932 年在弗莱堡随海德格尔撰写教授资格论文，曾试图融合海德格尔此在历史性与马克思实践哲学，后因海德格尔拥护纳粹而决裂，转向黑格尔与法兰克福批判理论。",
+      "note": "马尔库塞 1928–1932 年在弗莱堡随海德格尔担任助教并撰写《黑格尔本体论与历史性理论基础》，曾试图以《存在与时间》此在历史性修补第二国际马克思主义；1932–1933 年因《1844 年手稿》问世与海德格尔拥护纳粹而彻底决裂，在《理性与革命》及后期访谈中批判海氏“此在”抽空阶级与劳动压迫、实为“伪具体性”。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/marcuse/",
       "reference": {
-        "label": "马尔库塞《海德格尔式马克思主义》文集与《理性与革命》",
-        "kind": "primary"
+        "label": "马尔库塞《历史唯物主义现象学论纲》（1928）、《黑格尔本体论》（1932）、《理性与革命》（1941）及 1977 年 Olafson 访谈",
+        "kind": "primary",
+        "work": "理性与革命：黑格尔与社会理论的兴起"
       },
       "additionalReference": null
     },
@@ -44941,14 +46574,15 @@ window.philosophyAtlasData = {
       "fromPerson": "freud",
       "toPerson": "marcuse",
       "fromNode": "freud:work:civilization-discontents",
-      "toNode": "marcuse:work:eros-and-civilization",
+      "toNode": "marcuse:work:eros-and-civilization:sec:surplus-repression",
       "type": "回应",
-      "note": "马尔库塞在《爱欲与文明》中正面改写弗洛伊德《文明及其不满》的悲观论断，引入“额外压抑”与“操作原则”的历史区分，论证在高度自动化社会中非压抑性文明并非空想。",
+      "note": "马尔库塞在《爱欲与文明》中正面改写弗洛伊德《文明及其不满》“文明必然加深压抑”的悲观论断，引入“基本压抑”与“额外压抑”及“操作原则”的历史区分，论证在当代丰裕生产力条件下“满足的理性”与非压抑性文明并非空想。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/marcuse/",
       "reference": {
-        "label": "马尔库塞《爱欲与文明》第 2 章",
-        "kind": "primary"
+        "label": "马尔库塞《爱欲与文明》第 1–2、6 章（Beacon Press 1955:11–54, 129–139）对照弗洛伊德《文明及其不满》",
+        "kind": "primary",
+        "work": "爱欲与文明"
       },
       "additionalReference": null
     },
@@ -45039,12 +46673,13 @@ window.philosophyAtlasData = {
       "fromNode": "lukacs:work:history-class-consciousness:sec:reification-analysis",
       "toNode": "adorno:work:dialectic-enlightenment:sec:culture-industry",
       "type": "承接",
-      "note": "卢卡奇的“物化”批判深刻启发了阿多诺与法兰克福学派对工具理性与文化工业的分析，但阿多诺拒绝卢卡奇把无产阶级抬升为历史同一主客体的做法，提出《否定的辩证法》。",
+      "note": "卢卡奇的“物化”与商品等价计算批判深刻启发了阿多诺与法兰克福学派对工具理性及文化工业的分析，但阿多诺在《否定的辩证法》拒绝卢卡奇把无产阶级抬升为历史同一主客体的做法，坚守“非同一者”。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/adorno/",
       "reference": {
-        "label": "阿多诺《否定的辩证法》第 2 部与《启蒙辩证法》",
-        "kind": "primary"
+        "label": "阿多诺《启蒙辩证法》（GS 3）与《否定的辩证法》第 2 部（GS 6:190–193）评卢卡奇物化论",
+        "kind": "primary",
+        "work": "否定的辩证法"
       },
       "additionalReference": null
     },
@@ -45069,14 +46704,15 @@ window.philosophyAtlasData = {
       "fromPerson": "hegel",
       "toPerson": "marcuse",
       "fromNode": "hegel:work:philosophy-of-right:sec:civil-society",
-      "toNode": "marcuse:work:reason-and-revolution",
+      "toNode": "marcuse:work:reason-and-revolution:sec:hegel-negative-reason",
       "type": "承接",
-      "note": "马尔库塞在《理性与革命》中系统厘清黑格尔批判市民社会撕裂的“否定哲学”与马克思社会理论的血脉联系，以此粉碎法西斯国家主义对黑格尔法哲学的歪曲征用。",
+      "note": "马尔库塞在《理性与革命》第 1 部系统厘清黑格尔《精神现象学》《逻辑学》与《法哲学原理》批判市民社会撕裂的“否定理性”与马克思社会理论的血脉联系，以此粉碎法西斯极权主义对黑格尔国家学说的歪曲征用。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/marcuse/",
       "reference": {
-        "label": "马尔库塞《理性与革命：黑格尔与社会理论的兴起》（1941）第 1 部第 6 章",
-        "kind": "primary"
+        "label": "马尔库塞《理性与革命：黑格尔与社会理论的兴起》（1941）第 1 部第 4–6 章",
+        "kind": "primary",
+        "work": "理性与革命：黑格尔与社会理论的兴起"
       },
       "additionalReference": null
     },
@@ -45309,14 +46945,15 @@ window.philosophyAtlasData = {
       "fromPerson": "marx",
       "toPerson": "althusser",
       "fromNode": "marx:work:capital",
-      "toNode": "althusser:work:for-marx",
+      "toNode": "althusser:work:for-marx:sec:young-marx-break",
       "type": "承接",
-      "note": "阿尔都塞以结构主义“征候阅读法”重读《资本论》，反对存在主义与人本主义化诠释，主张马克思在 1845 年后通过“认识论断裂”创立了无主体过程的历史唯物主义科学。",
+      "note": "阿尔都塞在《保卫马克思》与《读〈资本论〉》中运用“认识论断裂”和“征候阅读法”重读马克思思想史，反对将《1844 年手稿》人本异化观奉为全集核心，论证马克思在 1845 年后开辟了以结构性生产关系为对象的历史唯物主义科学。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/althusser/",
       "reference": {
-        "label": "阿尔都塞《保卫马克思》导论与《读《资本论》》",
-        "kind": "primary"
+        "label": "阿尔都塞《保卫马克思》第 2、5 章与《读〈资本论〉》第 1–2 部",
+        "kind": "primary",
+        "work": "保卫马克思"
       },
       "additionalReference": null
     },
@@ -45325,14 +46962,15 @@ window.philosophyAtlasData = {
       "fromPerson": "gramsci",
       "toPerson": "althusser",
       "fromNode": "gramsci:work:prison-notebooks:sec:hegemony-civil-society",
-      "toNode": "althusser:work:ideology-isa:sec:interpellation",
+      "toNode": "althusser:work:ideology-isa:sec:rsa-isa-reproduction",
       "type": "承接",
-      "note": "阿尔都塞盛赞葛兰西是少数敏锐察觉市民社会领导权机制的马克思主义者，在此基础上把学校、家庭、教会与媒体系统理论化为通过“询唤”生产主体的“意识形态国家机器”。",
+      "note": "阿尔都塞虽曾在《读〈资本论〉》第 5 章严厉批评葛兰西把哲学消融于“绝对历史主义”，但在 1970 年名篇中盛赞葛兰西是少数真正触及国家借助非暴力民间机构维持再生产之奥秘的马克思主义者，在此基础上建构了“镇压性 / 意识形态国家机器”之辨。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/althusser/",
       "reference": {
-        "label": "阿尔都塞《意识形态和意识形态国家机器》（1970）",
-        "kind": "primary"
+        "label": "阿尔都塞《意识形态和意识形态国家机器》（La Pensée 151:10–21）及《读〈资本论〉》Ch. 5",
+        "kind": "primary",
+        "work": "意识形态和意识形态国家机器"
       },
       "additionalReference": null
     },
@@ -45341,14 +46979,15 @@ window.philosophyAtlasData = {
       "fromPerson": "spinoza",
       "toPerson": "althusser",
       "fromNode": "spinoza:work:ethics:sec:part1",
-      "toNode": "althusser:work:reading-capital",
+      "toNode": "althusser:work:reading-capital:sec:structural-causality",
       "type": "承接",
-      "note": "阿尔都塞承认自己借用斯宾诺莎的“内在因果性”克服黑格尔式表现整体观，用“在场于其效果之中的结构因果性”阐释社会形态的多元决定。",
+      "note": "阿尔都塞公开承认借道斯宾诺莎的“内在因果性”（及《神学政治论》历史批判解经法）来克服黑格尔式表现整体观，用“在场于其效果之中的结构因果性”阐释《资本论》社会形态与多元决定。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/althusser/",
       "reference": {
-        "label": "阿尔都塞《自我批评材料》（1974）与《读《资本论》》",
-        "kind": "primary"
+        "label": "阿尔都塞《读〈资本论〉》第 2 部第 9 节与《自我批评材料》（1974）",
+        "kind": "primary",
+        "work": "读《资本论》"
       },
       "additionalReference": null
     },
@@ -47074,13 +48713,13 @@ window.philosophyAtlasData = {
       "fromPerson": "engels",
       "toPerson": "lukacs",
       "fromNode": "engels:work:dialectics-of-nature:sec:three-laws-motion",
-      "toNode": "lukacs:work:history-class-consciousness:sec:reification-analysis",
+      "toNode": "lukacs:work:history-class-consciousness:sec:orthodox-marxism",
       "type": "回应",
-      "note": "卢卡奇在《历史与阶级意识》（1923）《什么是正统马克思主义？》注 6 与《物化与无产阶级意识》中明确质疑恩格斯《反杜林论》与自然辩证法，指出辩证法的核心在于社会历史中的主客体互动，将之推广到无主体自然界并以工业实验替代历史实践会偏离马克思批判立场。",
+      "note": "卢卡奇在《历史与阶级意识》（1923）《什么是正统马克思主义？》注 6 与《物化与无产阶级意识》中明确质疑恩格斯《反杜林论》与《自然辩证法》，指出辩证法的核心在于社会历史中的主客体互动，将之推广到无主体自然界并以工业实验替代历史实践会偏离马克思批判立场。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/lukacs/",
       "reference": {
-        "label": "卢卡奇《历史与阶级意识》（1923）《什么是正统马克思主义？》注 6 与《物化与无产阶级意识》第二部分",
+        "label": "卢卡奇《历史与阶级意识》（1923）《什么是正统马克思主义？》注 6 与《物化》第 2 节",
         "kind": "primary",
         "work": "自然辩证法"
       },
@@ -48431,6 +50070,193 @@ window.philosophyAtlasData = {
         "label": "亚里士多德《形而上学》A.3–A.4（984a8–985a31）；《物理学》II.8 198b29–32；《论灵魂》I.2 404b8–15",
         "kind": "primary",
         "work": "形而上学"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "kant-lukacs",
+      "fromPerson": "kant",
+      "toPerson": "lukacs",
+      "fromNode": "kant:work:pure-critique:sec:antinomy",
+      "toNode": "lukacs:work:history-class-consciousness:sec:reification-analysis",
+      "type": "回应",
+      "note": "卢卡奇在《物化与无产阶级意识》第 2 节“资产阶级思想的二律背反”中把康德《纯粹理性批判》的“物自体（Ding an sich）”与形式—质料鸿沟解读为物化社会的最高哲学症候：知性主体在可计算形式边界之外遭遇无法穿透的盲目内容，恰折射了资本主义整体规律失控的现实。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/lukacs/",
+      "reference": {
+        "label": "卢卡奇《历史与阶级意识·物化与无产阶级意识》第 2 节（Livingstone pp. 110–149）评康德《纯粹理性批判》",
+        "kind": "primary",
+        "work": "历史与阶级意识"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "hegel-lukacs",
+      "fromPerson": "hegel",
+      "toPerson": "lukacs",
+      "fromNode": "hegel:work:phenomenology:sec:master-slave",
+      "toNode": "lukacs:work:history-class-consciousness:sec:proletariat-standpoint",
+      "type": "承接",
+      "note": "卢卡奇自《历史与阶级意识》经《青年黑格尔》（1948）直到《关于社会存在的本体论》第 1 部持续与黑格尔对话：肯定其把主体—客体对立置于历史具体过程中的辩证突破，同时拒斥其脱离具体物质劳动的“世界精神”与“逻辑主义”体系闭环，并在晚年改以“对象化与异化之别”重整其遗产。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/lukacs/",
+      "reference": {
+        "label": "卢卡奇《历史与阶级意识》（Livingstone pp. 142–149）、《青年黑格尔》（GW 8）与《社会存在本体论》（GW 13:469–558）",
+        "kind": "primary",
+        "work": "青年黑格尔：关于辩证法和经济学的关系"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "lenin-lukacs",
+      "fromPerson": "lenin",
+      "toPerson": "lukacs",
+      "fromNode": "lenin:work:what-is-to-be-done",
+      "toNode": "lukacs:work:history-class-consciousness:sec:proletariat-standpoint",
+      "type": "承接",
+      "note": "卢卡奇在《历史与阶级意识》末篇《组织问题的方法论》及 1924 年专论《列宁》中扬弃早年对卢森堡群众自发论的偏爱，吸纳列宁《怎么办？》先锋党组织中介理论，将党界定为把潜在“赋格阶级意识”转化为现实历史能动性的核心媒介。",
+      "main": false,
+      "source": "https://www.marxists.org/archive/lukacs/works/1924/lenin/index.htm",
+      "reference": {
+        "label": "卢卡奇《历史与阶级意识》第 8 篇（Livingstone pp. 295–342）与《列宁：其思想统一性研究》（1924）",
+        "kind": "primary",
+        "work": "历史与阶级意识"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "lukacs-habermas",
+      "fromPerson": "lukacs",
+      "toPerson": "habermas",
+      "fromNode": "lukacs:work:history-class-consciousness:sec:reification-analysis",
+      "toNode": "habermas:work:communicative-action:sec:colonization-lifeworld",
+      "type": "回应",
+      "note": "哈贝马斯在《交往行动理论》第 1 卷第 4 章专节剖析卢卡奇融合马克思与韦伯的“物化即合理化”诊断，指出卢卡奇受困于黑格尔“同一主客体”意识哲学而滑向历史总体幻象，遂在交往范式下将“物化”重构为金钱与权力系统对依赖语言共识的“生活世界的殖民化”。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/lukacs/",
+      "reference": {
+        "label": "哈贝马斯《交往行动理论》第 1 卷第 4 章「从卢卡奇到阿多诺」（1981:476–488；McCarthy pp. 355–365）",
+        "kind": "primary",
+        "work": "交往行动理论"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "lukacs-marcuse",
+      "fromPerson": "lukacs",
+      "toPerson": "marcuse",
+      "fromNode": "lukacs:work:history-class-consciousness:sec:reification-analysis",
+      "toNode": "marcuse:work:one-dimensional-man:sec:false-needs",
+      "type": "承接",
+      "note": "马尔库塞在 1928–1932 年早期论文中便借卢卡奇“物化”透视《资本论》异化主题，这一诊断贯穿《单向度的人》：商品形式与技术合理性使现代人在消费舒适中丧失超越既定实存的二维否定思维，甘愿在商品物化世界里认同自身所受奴役。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/marcuse/",
+      "reference": {
+        "label": "马尔库塞 1932 年《1844 年手稿》评述及《单向度的人》第 1、6 章对照卢卡奇《物化》篇",
+        "kind": "primary",
+        "work": "单向度的人"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "lenin-gramsci",
+      "fromPerson": "lenin",
+      "toPerson": "gramsci",
+      "fromNode": "lenin:work:state-and-revolution:sec:class-state-withering",
+      "toNode": "gramsci:work:prison-notebooks:sec:hegemony-civil-society",
+      "type": "承接",
+      "note": "葛兰西在《狱中札记》Q7 §35 高度评价“伊里奇（列宁）对领导权的理论建构与实践实现是一桩伟大的哲学（‘形而上学’）事件”，同时在 Q7 §16 冷静指出列宁十月革命的“运动战”仅适合市民社会原始脆弱的东方，西方必须转向围绕市民社会堑壕展开的“阵地战”。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/gramsci/",
+      "reference": {
+        "label": "葛兰西《狱中札记》Q7 §§16, 35；Q11 §12（SPN:236–239, 357, 365–366）",
+        "kind": "primary",
+        "work": "狱中札记"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "marcuse-habermas",
+      "fromPerson": "marcuse",
+      "toPerson": "habermas",
+      "fromNode": "marcuse:work:one-dimensional-man:sec:tech-rationality",
+      "toNode": "habermas:work:knowledge-interests",
+      "type": "回应",
+      "note": "1968 年哈贝马斯在献给马尔库塞七十寿辰的名文《作为“意识形态”的技术与科学》中，正面商榷《单向度的人》第 6 章“科学和技术合理性自身即政治支配筹划”的命题，反对另建“新科学”的浪漫设想，代之以“劳动（工具行动）”与“相互作用（交往行动）”的区分。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/marcuse/",
+      "reference": {
+        "label": "哈贝马斯《作为“意识形态”的技术与科学》（1968，Suhrkamp es 287）回应马尔库塞《单向度的人》第 6 章",
+        "kind": "primary",
+        "work": "认识与兴趣"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "marcuse-foucault",
+      "fromPerson": "marcuse",
+      "toPerson": "foucault",
+      "fromNode": "marcuse:work:eros-and-civilization:sec:surplus-repression",
+      "toNode": "foucault:work:will:sec:speech",
+      "type": "回应",
+      "note": "福柯在《性史》第一卷《知识的意志》与 1977 年访谈《真理与权力》中明确点名批评以马尔库塞为代表的“性压抑假说”，指出权力并非像超我那样仅仅消极压制或审查原始爱欲，而是通过话语煽动与科学分类积极生产欲望、知识与性主体。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/marcuse/",
+      "reference": {
+        "label": "福柯《性史·第一卷 知识的意志》第 1–2 部（1976:17–49）及《权力的眼睛》（1980:59）点名评马尔库塞",
+        "kind": "primary",
+        "work": "性史·第一卷 知识的意志"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "sartre-althusser",
+      "fromPerson": "sartre",
+      "toPerson": "althusser",
+      "fromNode": "sartre:work:critique-dialectical-reason:sec:method-praxis",
+      "toNode": "althusser:work:for-marx:sec:materialist-dialectic-humanism",
+      "type": "回应",
+      "note": "阿尔都塞在《保卫马克思》第 7 章与《读〈资本论〉》第 5 章猛烈批驳萨特《辩证理性批判》把历史总体还原为个人实践筹划与“主体总化”的存在主义马克思主义，竖起“理论反人道主义”与结构因果性大旗；萨特则于 1966 年《L'Arc》访谈反击结构主义在用系统静止图取代历史行动。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/althusser/",
+      "reference": {
+        "label": "阿尔都塞《保卫马克思》Ch. 7（1964）与《读〈资本论〉》Ch. 5 评萨特《辩证理性批判》（1960）",
+        "kind": "primary",
+        "work": "保卫马克思"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "lacan-althusser",
+      "fromPerson": "lacan",
+      "toPerson": "althusser",
+      "fromNode": "lacan:work:ecrits:sec:mirror-stage-essay",
+      "toNode": "althusser:work:ideology-isa:sec:interpellation",
+      "type": "承接",
+      "note": "阿尔都塞自 1964 年专论《弗洛伊德与拉康》起将精神分析“无意识与他者”引入结构马克思主义，进而在 1970 年名篇借拉康“镜像阶段”想象性误认与先在符号秩序重构了意识形态“询唤”及“大主体/小主体”镜像对称结构。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/althusser/",
+      "reference": {
+        "label": "阿尔都塞《弗洛伊德与拉康》（1964）及《意识形态和意识形态国家机器》（1970）引拉康镜像与主体理论",
+        "kind": "primary",
+        "work": "意识形态和意识形态国家机器"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "althusser-butler",
+      "fromPerson": "althusser",
+      "toPerson": "butler",
+      "fromNode": "althusser:work:ideology-isa:sec:interpellation",
+      "toNode": "butler:work:bodies-that-matter",
+      "type": "承接",
+      "note": "朱迪斯·巴特勒在《重要的身体》（1993）与《权力的精神生活》（1997）中专章重释阿尔都塞街头警察“询唤”场景：规范主体正是在“被呼喊—转身应答”的持续引述仪式中物质化成形，而呼喊落空或错位恰为性别规范的操演颠覆打开缝隙。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/althusser/",
+      "reference": {
+        "label": "巴特勒《重要的身体》导论与第 4 章、《权力的精神生活》第 4 章评阿尔都塞《意识形态国家机器》（1970）",
+        "kind": "primary",
+        "work": "重要的身体：论“性”的话语界限"
       },
       "additionalReference": null
     }

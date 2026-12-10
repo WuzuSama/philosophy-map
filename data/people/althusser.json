@@ -4,7 +4,8 @@
   "shortName": "阿尔都塞",
   "latin": "Louis Althusser",
   "aliases": [
-    "阿图塞"
+    "阿图塞",
+    "路易·阿图塞"
   ],
   "born": 1918,
   "died": 1990,
@@ -12,75 +13,486 @@
   "era": "twentieth",
   "domain": "politics",
   "maturity": "deep",
-  "summary": "法国结构主义马克思主义代表人物。阿尔都塞反对把马克思人道主义化与黑格尔化，提出青年与成熟马克思之间的“认识论断裂”、多元决定结构因果观以及著名的“意识形态国家机器”与主体“询唤”理论。",
+  "summary": "法国结构主义马克思主义的灵魂人物与巴黎高等师范学院三十余载的思想导师。针对赫鲁晓夫秘密报告后欧洲左翼重回《1844 年手稿》把马克思人本主义化的潮流，阿尔都塞在论文集《保卫马克思》与合著《读〈资本论〉》中运用巴什拉“认识论断裂”和斯宾诺莎内在因果性，揭橥“多元决定”“征候阅读法”与“理论反人道主义”；继而在《意识形态和意识形态国家机器》提出意识形态借物质仪式把个人“询唤”为主体的划时代机制，晚年更反思自身“理论主义”偏差并转向“偶然相遇唯物主义”。",
+  "scopeNote": "研读阿尔都塞必须细密辨明其生前介入性短篇结集、师友合著讨论班以及九十年代后大批出土的遗稿全本之间的文本差异：① **早年天主教—黑格尔时期（1946–1959）**：二战战俘营归来在巴什拉指导下写成硕士论文《黑格尔思想中的内容》（1947），1948 年入法国共产党并留任巴黎高师教职（培育福柯、德里达、巴迪欧、布迪厄等），1959 年出版《孟德斯鸠：政治与历史》；② **经典结构主义介入期（1961–1965）**：论文集《保卫马克思》（1965，汇集 1960–1965 年七篇单篇论文与导言《今天》）与集体合著《读〈资本论〉》（1965 年高师讨论班五人合撰两卷初版；1968 年缩编本仅存阿尔都塞与巴里巴尔两篇）；③ **五月风暴前后理论自我修正与国家/意识形态期（1967–1976）**：先后出版《哲学与科学家的自发哲学》（1967 讲义，1974 刊）、《列宁与哲学》（1968）、节选自未刊书稿《论资本主义的再生产》的长文《意识形态和意识形态国家机器》（1970），以及清算“理论主义偏差”的《自我批评材料》（1974）与《亚眠答辩》（1975）；④ **晚期“偶然相遇唯物主义”遗稿期（1978–1986）**：1980 年悲剧与长期住院后撰《马克思在其限度内》（1978）及《相遇唯物主义的地下潜流》（1982，1994 年遗稿面世）。",
   "source": "https://plato.stanford.edu/entries/althusser/",
+  "additionalSources": [
+    {
+      "label": "SEP · Karl Marx",
+      "url": "https://plato.stanford.edu/entries/marx/"
+    },
+    {
+      "label": "SEP · Baruch Spinoza",
+      "url": "https://plato.stanford.edu/entries/spinoza/"
+    },
+    {
+      "label": "SEP · Michel Foucault",
+      "url": "https://plato.stanford.edu/entries/foucault/"
+    },
+    {
+      "label": "Marxists Internet Archive · Louis Althusser Archive",
+      "url": "https://www.marxists.org/reference/archive/althusser/index.htm"
+    }
+  ],
+  "corpus": {
+    "note": "法文版生前主著多由 François Maspero（“Théorie”丛书）或 Hachette、PUF 出版；1990 年逝世后大量遗稿入藏 IMEC 档案库，由 Stock/IMEC 与 PUF 陆续整理推出《哲学与政治著作集》（Écrits philosophiques et politiques, 两卷 1994–1995）、完整手稿本《论再生产》（Sur la reproduction, PUF 1995）、《马基雅维利与我们》及早期/晚期全集文本。英译通行 Ben Brewster 译《保卫马克思》（For Marx, Verso 2005）、《读〈资本论〉》（1968 年双作者缩编本与 2016 年 Verso 五人完全版）、《列宁与哲学》（NLB / Monthly Review）、Grahame Lock 译《自我批评文集》（1976）及 G. M. Goshgarian 译《论资本主义的再生产》（Verso 2014）与《相遇的哲学》（Verso 2006）。中文通行顾良译《保卫马克思》、李其庆/冯文光译《读〈资本论〉》与陈越编《哲学与政治：阿尔都塞读本》。",
+    "references": [
+      {
+        "label": "SEP · Louis Althusser 主条目",
+        "url": "https://plato.stanford.edu/entries/althusser/"
+      },
+      {
+        "label": "Marxists.org · For Marx (1965 论文集全文)",
+        "url": "https://www.marxists.org/reference/archive/althusser/1965/index.htm"
+      },
+      {
+        "label": "Marxists.org · Reading Capital (1968 英文缩编本)",
+        "url": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/index.htm"
+      },
+      {
+        "label": "Marxists.org · Ideology and Ideological State Apparatuses (1970)",
+        "url": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm"
+      }
+    ]
+  },
+  "keywords": [
+    "认识论断裂",
+    "多元决定",
+    "征候阅读法",
+    "结构因果性",
+    "意识形态国家机器",
+    "主体询唤",
+    "偶然相遇唯物主义"
+  ],
   "featuredWorkTitles": [
     "保卫马克思",
+    "读《资本论》",
     "意识形态和意识形态国家机器"
   ],
   "themes": [
     {
       "id": "althusser:theme:epistemological-break",
-      "title": "认识论断裂与多元决定",
-      "guide": "认为马克思在 1845 年后与早期费尔巴哈式人本异化话语决裂，创立了历史唯物主义科学；社会结构并非经济单因决定的简单表现，而是经济、政治与意识形态“多元决定”的复杂整体。",
+      "title": "认识论断裂、征候阅读与多元决定",
+      "guide": "针对将《1844 年手稿》人道主义异化观奉为马克思主义真谛的思潮，阿尔都塞借巴什拉“认识论断裂”判定马克思在 1845 年《德意志意识形态》发生根本“总问题（problématique）”跃迁，告别费尔巴哈人本意识形态而开创历史唯物主义科学。进而提出反黑格尔式单因表达矛盾的“多元决定”及通过文本沉默与错位破译隐含哲学架构的“征候阅读法”。",
       "workIds": [
         "althusser:work:for-marx",
         "althusser:work:reading-capital"
       ]
     },
     {
+      "id": "althusser:theme:structural-causality",
+      "title": "理论反人道主义、结构因果性与生产方式再生产",
+      "guide": "在《读〈资本论〉》与《保卫马克思》第 7 章，阿尔都塞确立“理论上的反人道主义”，批判将历史视为“人或阶级的自我外化与复归”的经验主义与历史主义（包括萨特、葛兰西和早年卢卡奇）。受斯宾诺莎“内在因果性”启发，提出“在场于其效果之中的结构因果性”——社会是由经济、政治与意识形态等相对自主实践构成的不平衡复杂结构，经济仅“归根到底起决定作用”，但具体历史情势存在主导结构。",
+      "workIds": [
+        "althusser:work:reading-capital",
+        "althusser:work:for-marx"
+      ]
+    },
+    {
       "id": "althusser:theme:isa-interpellation",
-      "title": "意识形态国家机器与主体询唤",
-      "guide": "统治生产关系的再生产不仅依靠警察军队等镇压机器，更依靠学校、家庭、教会与媒体等意识形态国家机器；意识形态通过日常仪式“询唤”（interpellation）具体个人，使其自发认同自己为自由主体。",
+      "title": "意识形态国家机器、物质实践与主体询唤",
+      "guide": "着眼于资本主义如何不断再生产出顺从现有秩序的劳动力与生产关系，阿尔都塞在 1970 年名篇扩展葛兰西的洞见：国家不仅依仗警察法庭军队等单一公共暴力机构（镇压性国家机器 RSA），更仰赖学校、家庭、教会、工会与传媒等多元“意识形态国家机器”（ISA）。意识形态不是头脑里的虚假幻影，而是嵌入物质仪式并借助“喂，那个人！”的询唤机制把具体个人生产为自我认同的“自由主体”。",
       "workIds": [
         "althusser:work:ideology-isa"
       ]
+    },
+    {
+      "id": "althusser:theme:self-criticism-aleatory",
+      "title": "反“理论主义”自我批评与偶然相遇唯物主义",
+      "guide": "面对五月风暴的实践冲击与党内外批其陷入学院式科学主义的质疑，阿尔都塞在七十年代《自我批评材料》与《亚眠答辩》公开检讨早年将科学与意识形态绝对割裂的“理论主义偏差”，重新把哲学界定为“理论领域中的阶级斗争”；八十年代晚年遗稿更抛弃一切历史目的论和必然规律，钩沉一条从伊壁鸠鲁、卢克莱修、马基雅维利直通斯宾诺莎的“偶然相遇唯物主义”地下潜流。",
+      "workIds": [
+        "althusser:work:self-criticism",
+        "althusser:work:encounter-materialism"
+      ]
+    }
+  ],
+  "themeRelations": [
+    {
+      "from": "althusser:theme:epistemological-break",
+      "to": "althusser:theme:structural-causality",
+      "label": "逻辑展开",
+      "note": "一旦在文本阅读上划清 1845 年的认识论断裂并揭示《资本论》隐含的哲学总问题，社会结构便必须摆脱“人类本质主体表现”的黑格尔框架，转用斯宾诺莎式结构因果性与“无主体过程”重述。"
+    },
+    {
+      "from": "althusser:theme:structural-causality",
+      "to": "althusser:theme:isa-interpellation",
+      "label": "转向再生产",
+      "note": "结构不能仅仅在共时截面被静态分析，必须不断再生产自身条件；由此阿尔都塞借“意识形态国家机器”与拉康式“主体询唤”，从制度与主体构成层面补齐上层建筑如何服务生产关系再生产的微观机制。"
+    },
+    {
+      "from": "althusser:theme:epistemological-break",
+      "to": "althusser:theme:self-criticism-aleatory",
+      "label": "自我清算",
+      "note": "早期将马克思早期与晚期、科学与意识形态截然二分的做法带有斯宾诺莎式纯理论主义孤傲；七八十年代阿尔都塞亲自拆解这一僵硬边界，先提出“哲学即理论阶级斗争”，最终转向彻底反对任何先验结构决定论的“偶然相遇”。"
+    },
+    {
+      "from": "althusser:theme:isa-interpellation",
+      "to": "althusser:theme:self-criticism-aleatory",
+      "label": "向政治偶然敞开",
+      "note": "《意识形态国家机器》因显出“主体毫无逃脱缝隙”的宿命悲观色而饱受朗西埃等学生质疑；晚期对马基雅维利“遇合与形势（conjuncture）”和偶然相遇的重读，正是试图重新找回打破封闭再生产的历史断裂契机。"
     }
   ],
   "works": [
     {
       "id": "althusser:work:for-marx",
       "title": "保卫马克思",
-      "aliases": [],
+      "aliases": [
+        "Pour Marx",
+        "For Marx"
+      ],
       "year": "1965",
-      "maturity": "guided",
-      "description": "系统提出认识论断裂、理论反人道主义与“矛盾与多元决定”概念，在战后欧洲马克思主义阵营掀起持久论战。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "震动二十世纪六十年代欧洲思想界的理论干预文集（1965 年由 François Maspero 结集出版）。全书在苏共二十大之后法国共产党内外激烈围绕“马克思究竟是存在主义人道主义者还是历史科学奠基人”的政治—理论论战中诞生，系统提出“认识论断裂”“总问题”“矛盾与多元决定”“理论实践”及“理论反人道主义”等核心命题。",
+      "attribution": "论文集：收录 1960–1965 年发表于《思想》（La Pensée）、《新批评》等刊的七篇论文，卷首冠以 1965 年 3 月撰写的总序/导言《今天》（Aujourd'hui）；1967 年英文版另附《致英文读者》序言",
+      "edition": "导言与七章论文（Ch. 1 费尔巴哈哲学宣言；Ch. 2 论青年马克思；Ch. 3 矛盾与多元决定；Ch. 4 皮科洛剧院：贝托拉齐与布莱希特；Ch. 5 马克思《1844 年手稿》；Ch. 6 论唯物辩证法；Ch. 7 马克思主义和人道主义）；Maspero 1965；英译 Ben Brewster (NLB/Verso)",
+      "source": "https://www.marxists.org/reference/archive/althusser/1965/index.htm",
+      "catalog": "https://plato.stanford.edu/entries/althusser/",
+      "readingNote": {
+        "title": "全书导读：为什么一部由单篇报刊论文拼成的《保卫马克思》，需要读懂它的“双重战线”语境？",
+        "summary": "阿尔都塞在 1965 年序言《今天》开宗明义交代全书的政论靶子：同时迎击苏式教条僵化与借“青年马克思异化人道主义”向资产阶级自由主义投诚的右翼修正潮流。",
+        "location": "Pour Marx, Aujourd'hui (Introduction) & Chs. 1–7（1965；Brewster 2005:21–247）",
+        "closeReading": "因为本书并非从头推演到底的教科书专著，而是一系列按时间顺次推进的战术论文（1960–1965），阅读时必须抓住两条贯穿线：1）**对法共二战后理论匮乏的痛切反省**：导言《今天》坦承法国马克思主义者在五六十年代一度被迫要在“苏共冷战教条主义（如日丹诺夫两分法）”与“萨特存在主义/天主教式人本社会主义”之间二选一；阿尔都塞恰恰试图通过重铸严谨的理论概念，在两者之外开拓“科学的历史唯物主义”第三极；2）**“理论实践”概念的伏笔与隐患**：第 6 章为了替理论探讨争取不被党官僚随意压制的自主权，把科学理论抬高为拥有自身内部检验标准的“理论实践”，虽然一时激昂解放了青年知识分子，却也种下了他日后在《自我批评材料》中检讨的“理论主义”病根。",
+        "sources": [
+          {
+            "label": "SEP · Louis Althusser §3",
+            "url": "https://plato.stanford.edu/entries/althusser/"
+          },
+          {
+            "label": "Marxists.org · For Marx Contents",
+            "url": "https://www.marxists.org/reference/archive/althusser/1965/index.htm"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "althusser:work:for-marx:sec:young-marx-break",
+          "kind": "chapter",
+          "name": "第 2、5 章·“总问题”与 1845 年马克思思想中的认识论断裂",
+          "title": "《保卫马克思》第 2、5 章·“总问题”与 1845 年马克思思想中的认识论断裂",
+          "location": "Ch. 2《论青年马克思》（1961）与 Ch. 5《马克思〈1844 年手稿〉》（1962）",
+          "text": "1961 年发表的《论青年马克思》引爆全书第一波震荡。阿尔都塞直斥当时把青年马克思《1844 年手稿》当作“揭示成熟《资本论》全部奥秘的真实核心”的做法是纯粹的**目的论历史主义幻觉**（把晚期概念回溯塞进早期文本里“寻找萌芽”）。他借鉴法国科学史大师加斯东·巴什拉的**认识论断裂（coupure épistémologique）**与雅克·马丁（Jacques Martin）提出的**总问题（problématique）**概念：决定一篇文本性质的不是作者零散使用了哪些字眼，而是支配其提问、遮蔽和回答的深层潜在理论结构。据此重排马克思思想断代：1840–1844 年间的马克思仍完全栖居在**黑格尔—费尔巴哈人本学意识形态总问题**之内（围绕“人的类的本质异化与复归”运思）；直到 1845 年撰写《关于费尔巴哈的提纲》与《德意志意识形态》，马克思才发生彻底决裂（经 1845–1857 年漫长过渡成熟为《资本论》），抛弃一切“人性本质”前提，以“生产关系—生产力—社会形态”开辟全新科学大陆。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/althusser/1961/young-marx.htm",
+          "readingNote": {
+            "title": "精读要点：“1845 年断裂”并不是简单说马克思“突然聪明了”，而是两套完全无法通约的提问系统之切换",
+            "summary": "许多批驳者拿“成熟《资本论》里明明也用‘拜物教’和‘异化’词”来反驳阿尔都塞；但阿尔都塞的核心论点不在于词汇查重，而在于整个理论构架的根本转移。",
+            "location": "On the Young Marx (1961) & The '1844 Manuscripts' (1962)（Brewster 2005:49–86, 153–160）",
+            "closeReading": "精读第 2、5 章务必把握两处最犀利的方法论破除：1）**反对“在早期文本里摘金句”的拆解式阅读**：如果把《1844 年手稿》撕成“这里一句黑格尔唯心残余、那里一句未来唯物主义胚胎”来拼贴，就永远看不出《手稿》自身其实有着无比严整统一（却非马克思主义）的费尔巴哈人本逻辑——哪怕把“人的类本质”换成“感性劳动”，只要历史动力学仍被设想为“人的本质自我丧失又终将完满收回”，它在哲学结构上依然没走出德国古典观念论；2）**《关于费尔巴哈的提纲》第 6 条作为断裂宣言**：阿尔都塞把“人的本质在其现实性上是一切社会关系的总和”视为斩断抽象人性论的界碑（注：他在晚年 1978 年《马克思在其限度内》也坦率承认黑格尔逻辑和异化概念在《资本论》里确实从未彻底清除干净）。",
+            "sources": [
+              {
+                "label": "Marxists.org · On the Young Marx (1961)",
+                "url": "https://www.marxists.org/reference/archive/althusser/1961/young-marx.htm"
+              },
+              {
+                "label": "SEP · Louis Althusser §3.1",
+                "url": "https://plato.stanford.edu/entries/althusser/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "althusser:work:for-marx:sec:overdetermination",
+          "kind": "chapter",
+          "name": "第 3 章·“矛盾与多元决定”：非黑格尔式的社会复杂整体",
+          "title": "《保卫马克思》第 3 章·“矛盾与多元决定”：非黑格尔式的社会复杂整体",
+          "location": "Ch. 3《矛盾与多元决定》（1962 年 12 月原刊《思想》第 106 期；Brewster 2005:87–128）",
+          "text": "针对马克思自称“将黑格尔辩证法颠倒过来”的著名比喻，第 3 章尖锐指出：绝不能仅仅把黑格尔的“绝对精神”换成“经济物质基础”而原封不动照搬那套单线因果辩证法！因为黑格尔体系的实质是把社会历史简化为某个**单一内在原则的表现性总体**（社会一切政治、宗教与艺术都只是同一时代精神的投影镜像），所有矛盾都只是单一基本矛盾的虚幻表层。阿尔都塞转而从弗洛伊德精神分析借用**多元决定（surdétermination / overdetermination）**范畴，并用列宁 1917 年分析“为何革命竟首先爆发在帝国主义链条最薄弱一环的俄国”为例：一场真正的历史断裂从来不是“经济生产力 vs 生产关系”单极矛盾成熟后的孤立爆炸，而是经济剥削、封建专制、帝国主义战争危机与农民问题等多重、异质、发展极不平衡的矛盾恰好在某一特定**历史情势（conjuncture）**互相叠加融汇（融合为破裂统一体）的结果——**“归根到底由经济起决定作用”，但“经济决定作用的孤独时刻从始至终永远不会到来”**，上层建筑自始至终在积极构成历史矛盾本身。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/althusser/1962/overdetermination.htm",
+          "readingNote": {
+            "title": "精读要点：“归根到底起决定作用的孤独时刻永远不会到来”——如何理解结构马克思主义的反还原论精髓？",
+            "summary": "历史现实中从来不存在剥光政治法律意识形态之后赤裸裸独立运转的“纯经济因素”；经济之所以在“归根到底（in the last instance）”起决定作用，是通过决定哪个非经济层级在当下阶段担纲主导来体现的。",
+            "location": "Contradiction and Overdetermination (1962)（Brewster 2005:87–128；尤 111–116）",
+            "closeReading": "细读第 3 章与后附《附录（评恩格斯晚年历史合力书信）》能看出阿尔都塞的精妙攻防：1）**对黑格尔“表现整体”的致命打击**：在黑格尔《历史哲学》里，古罗马的法律、战争、道德全都只是“罗马精神”这颗简单内核的展开，所以时间上一切同时代现象都受同一本质支配；在阿尔都塞重铸的马克思“有主导结构的复杂整体”里，各层级（经济、政治、宗教、思想）有各自迥异的**不平衡发展时间表**，它们相互制约（多元决定）而非彼此还原；2）**为什么“纯经济决定”连一秒钟都没有过？**（2005:113）：哪怕在最直接的劳资经济斗争里，工人的组织、契约法律框架、宗教或阶级意识话语全都在同一瞬间共同铸造着那次冲突——换言之，恩格斯晚年“平行四边形合力”虽善良却仍假定存在独立纯净的个人经济意志起点，而多元决定则揭示每一种要素自始就是被整体结构共同塑形的。",
+            "sources": [
+              {
+                "label": "Marxists.org · Contradiction and Overdetermination (1962)",
+                "url": "https://www.marxists.org/reference/archive/althusser/1962/overdetermination.htm"
+              },
+              {
+                "label": "SEP · Louis Althusser §3.4",
+                "url": "https://plato.stanford.edu/entries/althusser/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "althusser:work:for-marx:sec:materialist-dialectic-humanism",
+          "kind": "chapter",
+          "name": "第 6–7 章·“三种普遍性”理论实践与“马克思主义和人道主义”",
+          "title": "《保卫马克思》第 6–7 章·“三种普遍性”理论实践与“马克思主义和人道主义”",
+          "location": "Ch. 6《论唯物辩证法》（1963）与 Ch. 7《马克思主义和人道主义》（1964）",
+          "text": "第 6 章系统阐发科学知识如何生产：批评一切把“原始赤裸事实”与“抽象思维提炼”对立的经验主义神话，将理论认识拆解为三种**普遍性（Généralités I, II, III）**的加工转化——理论家从不接触未经中介的“纯净现实”，而是用现存理论生产工具（G II）去改造既有的意识形态或前科学观念材料（G I），从而生产出具有科学概念结构的新知识产品（G III）。紧接着第 7 章《马克思主义和人道主义》投下全书最具争议的重磅宣言：就严格的科学认识而言，**马克思主义是“理论上的反人道主义”（antihumanisme théorique）**——正如自然科学的诞生必须先驱逐拟人化“自然目的”幻觉一样，历史科学唯有彻底清除“抽象人性本质、自由主体创造历史”等资产阶级哲学人道主义范畴，方能建立关于社会形态与阶级斗争的客观知识；与此同时，阿尔都塞敏锐区分了“作为意识形态实践的人道主义”（如战后社会主义国家号召“一切为了人”的政治动员口号仍具现实意识形态效力）与“作为科学认识前提的理论反人道主义”，正面迎击萨特在《辩证理性批判》中把“人类实践”当成一切结构总根源的哲学立场。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/althusser/1964/marxism-humanism.htm",
+          "readingNote": {
+            "title": "精读要点：彻底辨清“理论反人道主义”——绝不等于在伦理或政治上鼓吹冷血蔑视人的生命",
+            "summary": "这是二十世纪哲学史上遭误解最深的术语之一：“理论反人道主义”是针对“以抽象不变人性解释社会历史因果”的认识论禁令，而不是政治上的反人道暴虐。",
+            "location": "On the Materialist Dialectic (1963) & Marxism and Humanism (1964)（Brewster 2005:161–247）",
+            "closeReading": "精读第 6–7 章要厘清两点关键区分与后续修正：1）**为什么“人”在科学历史观里不是解释起点而是被解释的结果？**：在古典自由主义和费尔巴哈人本主义里，“人天生渴望自由与交换”被当作解释社会与国家为何存在的终极原因；而《资本论》的革命性恰好在于证明——“资本家”与“自由出卖劳动力的法律个人主体”本身都是资本主义生产方式和法权关系塑造出来的“功能担纲者（Träger）”；2）**“理论（科学）vs 意识形态”的后来修正**：在 1963–1964 年此文阶段，阿尔都塞仍以为科学知识（G III）全凭自身内部规则就能彻底净空意识形态（G I），还由此把苏共“一切为了人”冷峻降格为无产阶级可用可弃的“实践意识形态”；这一高傲二分在三年后即遭他自己检讨修正。",
+            "sources": [
+              {
+                "label": "Marxists.org · On the Materialist Dialectic (1963)",
+                "url": "https://www.marxists.org/reference/archive/althusser/1963/unevenness.htm"
+              },
+              {
+                "label": "Marxists.org · Marxism and Humanism (1964)",
+                "url": "https://www.marxists.org/reference/archive/althusser/1964/marxism-humanism.htm"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "althusser:work:reading-capital",
       "title": "读《资本论》",
-      "aliases": [],
+      "aliases": [
+        "Lire le Capital",
+        "Reading Capital"
+      ],
       "year": "1965",
-      "maturity": "guided",
-      "description": "倡导“征候阅读法”重读《资本论》，揭示文本沉默处潜藏的结构因果关系与生产方式再生产逻辑。",
-      "attribution": "与巴里巴尔、朗西埃、马舍雷等合著",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "二十世纪哲学与政治经济学重释史上的里程碑合著。1965 年阿尔都塞带领巴黎高师青年哲学学者召开《资本论》集体研讨班，力图剥离黑格尔历史主义与古典经验主义覆膜，从马克思政治经济学著作的缝隙中提炼出隐而不显的辩证唯物主义科学方法（“征候阅读法”与“结构因果性”）。",
+      "attribution": "集体讨论班合著：1965 年 Maspero 初版两卷本由路易·阿尔都塞与学生艾蒂安·巴里巴尔（Étienne Balibar）、罗歇·埃斯塔布莱（Roger Establet）、皮埃尔·马舍雷（Pierre Macherey）、雅克·朗西埃（Jacques Rancière）五人合撰；1968 年修订缩编版仅保留阿尔都塞的两部分与巴里巴尔的一部专论",
+      "edition": "1965 年两卷全本 / 1968 年阿尔都塞—巴里巴尔修订合辑本（含阿尔都塞两部、巴里巴尔《论历史唯物主义的基本概念》）；Verso 2016 年出版英文五人完整译本",
+      "source": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/index.htm",
+      "catalog": "https://plato.stanford.edu/entries/althusser/",
+      "readingNote": {
+        "title": "全书导读：为什么 1965 年五人合著到 1968 年缩编成双人本？——高师研讨班的分道扬镳与结构主义转向",
+        "summary": "理解《读〈资本论〉》不能只盯着阿尔都塞一人：巴里巴尔替历史唯物主义补全了核心结构范畴，而原本参与合著的朗西埃不久便因反叛“理论精英导师制”与阿尔都塞决裂。",
+        "location": "Lire le Capital（1965 年五人初版两卷；1968 年阿尔都塞与巴里巴尔缩编版）",
+        "closeReading": "阅读本书版本沿革对理解战后法国思想史至关重要：1965 年讨论班除阿尔都塞执笔的导论性第 1 部与长篇第 2 部外，年轻学生各自贡献了极具才华的专题——朗西埃探讨《1844 年手稿》到《资本论》的批判转型与拜物教，马舍雷剖析马克思如何从古典经济学价值论的逻辑缺口破局，埃斯塔布莱探讨第一卷全书总体结构，而巴里巴尔则承担最艰巨的“生产方式结构要素组合与历史过渡”总体形式化构建。1968 年重新缩编时由于篇幅与政治分歧删去另三人篇章（朗西埃在 1974 年写就著名的《阿尔都塞的教训》严厉批判导师的学院权威主义），直到半世纪后五人初版全貌才重获完整英文出版。",
+        "sources": [
+          {
+            "label": "SEP · Louis Althusser §3.1–3.2",
+            "url": "https://plato.stanford.edu/entries/althusser/"
+          },
+          {
+            "label": "Marxists.org · Reading Capital (1968 Edition)",
+            "url": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/index.htm"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "althusser:work:reading-capital:sec:symptomatic-reading",
+          "kind": "chapter",
+          "name": "第 1 部《从〈资本论〉到马克思的哲学》·否定天真阅读与“征候阅读法”",
+          "title": "《读〈资本论〉》第 1 部《从〈资本论〉到马克思的哲学》·否定天真阅读与“征候阅读法”",
+          "location": "Part I（1965/1968；Brewster pp. 13–69）",
+          "text": "阿尔都塞开篇便向所有自以为“直接读懂文本字面意思”的天真经验主义阅读观宣战——无论是把《资本论》当作纯粹经济学、史学还是黑格尔哲学注脚，都犯了“把阅读当成用透明眼睛直接摘取纸面上现成矿石”的错误。效法马克思当年在《资本论》里剖析亚当·斯密与大卫·李嘉图（古典经济学家甚至已经用“劳动时间决定价值”写出了答案，却对“自己无意中把‘劳动力’错叫成‘劳动的价值’”那个核心概念空白视而不见），阿尔都塞汲取斯宾诺莎《神学政治论》历史解经学与弗洛伊德—拉康精神分析，铸造出**征候阅读法**（lecture symptomale）：这种阅读同步追踪同一文本中的两篇文字——第一篇显白流畅，第二篇则通过第一篇语句突然陷入的沉默、自相矛盾、概念滑动与逻辑缺席（“看得见的盲区”）暴露出来。马克思在《资本论》中虽未亲手写出一部哲学专论，但其经济学文本的断裂处恰好作为**“征候”**指明了那套崭新的历史唯物主义哲学总问题。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/ch01.htm",
+          "readingNote": {
+            "title": "精读要点：从“没有无辜的阅读”看阿尔都塞如何同时颠覆“客观主义读者”与“作者意图霸权”",
+            "summary": "征候阅读法既不是随心所欲的乱解，也不是替作者补全遗漏字句的崇拜注疏，而是把任何文本的“看不见之处（invisible）”定位为它自身理论视野（problematic）内部结构生成的必然边界。",
+            "location": "From Capital to Marx's Philosophy §§1–19（Brewster pp. 13–69；斯密例析 §§8–10）",
+            "closeReading": "细读第 1 部有两处哲学转折极易惊艳读者：1）**“看不见并非眼神粗心，而是由看得见的视野所必然制造的暗区”**：为什么斯密和李嘉图死活看不见自己眼前明明写出来的“剩余价值”概念？阿尔都塞论证那不是智力疏忽，而是古典经济学的概念总问题只允许看到“劳动的交换价格”，一旦涉及“劳动力商品”，整座古典市场和谐大厦就会崩塌——所以视野本身就自带结构性盲区；2）**阅读行为本身的“罪责”自觉**：既然连阿尔都塞自己也没有站在纯洁真空中读马克思，那么用斯宾诺莎、拉康与法国科学史概念去打开《资本论》就必须公开承认自己所居的哲学视角，而非假装自己是马克思腹中蛔虫。",
+            "sources": [
+              {
+                "label": "Marxists.org · From Capital to Marx's Philosophy",
+                "url": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/ch01.htm"
+              },
+              {
+                "label": "SEP · Louis Althusser §3.1",
+                "url": "https://plato.stanford.edu/entries/althusser/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "althusser:work:reading-capital:sec:structural-causality",
+          "kind": "chapter",
+          "name": "第 2 部《〈资本论〉的对象》·斯宾诺莎“结构因果性”与反历史主义",
+          "title": "《读〈资本论〉》第 2 部《〈资本论〉的对象》·斯宾诺莎“结构因果性”与反历史主义",
+          "location": "Part II（1965/1968；Brewster pp. 71–198；尤 Chs. 5 & 9 论历史时间与因果性）",
+          "text": "第 2 部正面追问马克思在《资本论》里创造的全新理论对象究竟何以运转，进而系统清算自卢卡奇、科尔施到葛兰西、萨特的“历史主义（historicism）”。历史主义的通病在于把历史时间压缩成一条均匀流淌的**共时切面（coupe d'essence）**——仿佛只要横切某一历史年份，政治、经济、艺术与科学全都表达着同一时代本质。阿尔都塞指出，社会各自主实践拥有**参差错落的自身历史时间**（时间的多重性与“残存/超前”错位）。为取代机械论的**传递因果性**（台球 A 撞击 B 的线形外在因果）与黑格尔的**表现因果性**（单一精神内核外化为全体部分），阿尔都塞在第 9 节正式引入源自**斯宾诺莎“内在因果性”（causa immanens）**的核心范畴——**结构因果性（causalité structurale）**（德文术语 *Darstellung*，“舞台表现/上演”）：整体结构不是躲在台后操纵木偶的神秘作者，也不是某个孤立本质部分，它**仅仅且完全地“在场于其效果之中”**——正是生产关系、价值形式与政治法权结构的整体配置关系，决定了各个经济要素各自扮演什么功能。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/ch02.htm",
+          "readingNote": {
+            "title": "精读要点：从“斯宾诺莎的内在神（Deus sive Natura）”到“结构即效果之总和”——阿尔都塞为何甘愿自承“斯宾诺莎主义者”？",
+            "summary": "在 1974 年《自我批评材料》中阿尔都塞坦然承认：为了彻底清洗黑格尔主义的目的论与表现总体，自己当年不得不“借道斯宾诺莎”完成了思想上的脱胎换骨。",
+            "location": "The Object of Capital, Ch. 5 (历史主义批判 119–144) & Ch. 9 (马克思巨大理论革命 182–193)",
+            "closeReading": "精读第 2 部第 5、9 章要掌握两项最难能可贵的理论澄清：1）**对葛兰西“绝对历史主义”的尖锐致敬兼批评**（Ch. 5, pp. 119–139）：阿尔都塞敬重葛兰西提出政治领导权，却警告一旦像葛兰西 Q11 那样把马克思主义称为“绝对历史主义”并把哲学与科学知识统统消融回当下政治实践世界观，就再也没有客观科学尺度去识别政治战略本身是否被意识形态遮蔽了；2）**从“结构在场于其效果”看权力与异化的再定位**：既然没有先于结构的关系原子（如先验自由个人），也没有凌驾于世界之外的“历史目的”，那么资本主义就不是人性堕落的插曲，而是一套靠自身再生产效应维持的客观关系网络。",
+            "sources": [
+              {
+                "label": "Marxists.org · The Object of Capital",
+                "url": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/ch02.htm"
+              },
+              {
+                "label": "SEP · Baruch Spinoza",
+                "url": "https://plato.stanford.edu/entries/spinoza/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "althusser:work:reading-capital:sec:balibar-reproduction",
+          "kind": "chapter",
+          "name": "第 3 部（巴里巴尔撰）·《论历史唯物主义的基本概念》：组合、再生产与过渡",
+          "title": "《读〈资本论〉》第 3 部（巴里巴尔撰）·《论历史唯物主义的基本概念》：组合、再生产与过渡",
+          "location": "Part III（艾蒂安·巴里巴尔撰；1968 缩编版 pp. 199–308）",
+          "text": "作为全书体系建构收官部分的第 3 部由阿尔都塞门生与主要合著者**艾蒂安·巴里巴尔（Étienne Balibar）**执笔，旨在为《资本论》提炼一套可普遍应用于各历史形态的严格概念语法。巴里巴尔把一切“生产方式”形式化为三大要素（劳动者、生产资料、非劳动者）围绕两类关系（所有权关系与实际占有关系）所形成的可变**“组合”（Verbindung / combination）**：由此既消除了把“经济”看作纯粹技术物料的庸俗生产力决定论，也解释了为何从封建农奴制向资本主义过渡时，单纯的货币积累（原始积累）若未遇到脱离土地的人身自由劳动力这一独立条件汇合便无法形成工业资本。最关键的是第 3 章提出**“社会形态转变的非延续性断裂与再生产（reproduction）”**：社会结构的同一性就是再生产本身的连续功能，而从一种生产方式向另一种生产方式过渡的“过渡阶段”，自身也构成具有独特双重结构律的时期——这一再生产分析直接触发了阿尔都塞随后《论资本主义的再生产》与《意识形态国家机器》的深入推进。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/index.htm",
+          "readingNote": {
+            "title": "精读要点：区分巴里巴尔“静态结构组合论”的后世反思——为什么不能把历史变革缩水成抽象矩阵的自动切换？",
+            "summary": "巴里巴尔此文把结构主义马克思主义推向极致几何美学高度，却因几乎完全抽空阶级斗争的偶然政治实践而在随后遭到自我修正与历史学派（如 E. P. 汤普森）猛烈炮轰。",
+            "location": "On the Basic Concepts of Historical Materialism（1968；Brewster pp. 199–308）",
+            "closeReading": "把巴里巴尔此篇作为合著关键组成来精读，能清晰揭示结构马克思主义最闪亮也最脆弱的两面：1）**对“原始积累并非资本主义内部和平自然长出”的卓越重构**：巴里巴尔精确提炼《资本论》第 1 卷第 24 章的逻辑——高利贷商人货币、失去土地的流民与行会瓦解各有互不隶属的来源，是历史偶然暴力将这三股离散因素强行“组合”在一起才点燃资本生产方式（这竟然直接孕育出晚年阿尔都塞的“相遇唯物主义”！）；2）**结构形式主义的边界**：英国马克思主义史学家 E. P. 汤普森在《理论的贫困》（1978）曾痛斥此篇把活生生工人抗争降格为“结构自动齿轮”（orrery），巴里巴尔本人七十年代以后也大幅转向更加重视群众斗争、公民平等自由（égaliberté）与意识形态的动态政治哲学。",
+            "sources": [
+              {
+                "label": "Marxists.org · Reading Capital (1968 Index)",
+                "url": "https://www.marxists.org/reference/archive/althusser/1968/reading-capital/index.htm"
+              },
+              {
+                "label": "SEP · Louis Althusser §3.5",
+                "url": "https://plato.stanford.edu/entries/althusser/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "althusser:work:ideology-isa",
       "title": "意识形态和意识形态国家机器",
-      "aliases": [],
+      "aliases": [
+        "Idéologie et appareils idéologiques d'État",
+        "Ideology and Ideological State Apparatuses"
+      ],
       "year": "1970",
       "maturity": "deep",
-      "description": "影响深远的政治与文化理论名篇，阐明意识形态具有物质实践存在形式，并借警察街角呼喊“喂，那个人！”说明意识形态如何将个人询唤为主体。",
+      "description": "二十世纪文化研究、国家理论与主体性哲学引用率最高的划时代长文，副题《研究笔记》。文章从“一个社会若想持续存在，必须每时每刻在生产的同时再生产自身生产条件（包括劳动力技能与对统治秩序的顺从）”这一看似平实却直插心脏的问题出发，接续并重构葛兰西的领导权思考，首次系统划分镇压性国家机器（RSA）与意识形态国家机器（ISA），并提出“意识形态具有物质存在”“意识形态把个人询唤为主体”的著名理论。",
+      "attribution": "1969 年撰于长篇手稿《论资本主义的再生产》（Sur la reproduction，直到 1995 年始由 PUF 全本遗稿出版）；1970 年 6 月删节抽印发表于《思想》（La Pensée 第 151 期），后收入《列宁与哲学及其他论文集》（1971）",
+      "edition": "1970 年《思想》刊本两大部分（上：再生产与 RSA/ISA；下：论意识形态，附 1970 年 4 月后记）；完整书稿见 Sur la reproduction (PUF 1995 / Verso 2014)",
       "source": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm",
-      "readingNote": null,
+      "catalog": "https://plato.stanford.edu/entries/althusser/",
+      "readingNote": {
+        "title": "全篇导读：为什么必须记住 1970 年单篇论文只是 1969 年全书稿《论再生产》的“抽印摘要版”？",
+        "summary": "许多文化理论家只拿后半段“警察喊一声‘喂，你！’”当万金油，却漏掉了原手稿里大篇幅剖析法制、工会罢工和阶级对抗的政治上下文，误以为阿尔都塞写了个毫无反抗空间的封闭铁桶。",
+        "location": "La Pensée 151 (1970):3–38；Sur la reproduction (1995/2014)",
+        "closeReading": "对照 1970 年节选刊本与 1995 年完整出土的《论资本主义的再生产》原稿（含 1970 年 4 月《后记》），才能避免两种重大误判：1）**1970 年刊本为何删掉了关于阶级斗争和工会大篇幅讨论？**：1969 年初稿本来是一部接续五月风暴后局势、试图用无产阶级长期阶级斗争去改造 ISA 内部战线的政治干预书；阿尔都塞在 1970 年抽出最紧凑的理论骨架发表时，虽然加写了著名的《后记》（明确宣告“意识形态国家机器不是统治阶级一言堂，而恰恰是阶级斗争厮杀的场所和战利品”），但因为全书前半关于法律、家庭与政党的制度分析被隐去，读来才显得格外功能主义化；2）**“再生产视角”对传统“经济基础—上层建筑隐喻”的超越**：古典空间大楼隐喻只是“描述性比喻”，唯有追问“明天工人为何还会自觉走进车间而不造反”，国家暴力与文化教育机制才首次获得了实在运转必然性。",
+        "sources": [
+          {
+            "label": "Marxists.org · Ideology and ISAs (1970)",
+            "url": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm"
+          },
+          {
+            "label": "SEP · Louis Althusser §4.2",
+            "url": "https://plato.stanford.edu/entries/althusser/"
+          }
+        ]
+      },
       "sections": [
+        {
+          "id": "althusser:work:ideology-isa:sec:rsa-isa-reproduction",
+          "kind": "chapter",
+          "name": "上半部·生产条件再生产与“镇压性 / 意识形态国家机器”之辨",
+          "title": "《意识形态和意识形态国家机器》上半部·生产条件再生产与“镇压性 / 意识形态国家机器”之辨",
+          "location": "1970 年刊本前半部（La Pensée 151:3–21）",
+          "text": "阿尔都塞以《资本论》第 2 卷资本再生产表式切入：工人在工资中仅获得了吃穿住养育下一代（物质再生产）的费用，却还必须在技能和**顺从纪律上被持续模塑**（对既定统治意识形态的服从）。为揭明这一再生产由谁完成，他把马克思主义国家理论从单纯暴力镇压推向双翼结构：（1）单一集中、公开隶属公共领域的**镇压性国家机器（RSA）**——政府、行政、军队、警察、法庭、监狱，主要靠暴力与强制运转；（2）多元分散、表面跨越所谓“公私界限”的**意识形态国家机器（ISAs）**——宗教（中世纪主导 ISA）、**学校教育体系（当代成熟资本主义最核心的压倒性 ISA！）**、家庭、法律、政党、工会、传媒与文化文艺，主要靠意识形态运转（辅以隐蔽处分）。阿尔都塞点破：哪怕在形式自由民主政体下，学校早在幼年就以“中立知识传播”的温柔面目按阶级分工将整代青年分流并灌输敬畏秩序的习惯，远比街头警察更深地稳固着国家权力。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm",
+          "readingNote": {
+            "title": "精读要点：为什么阿尔都塞一方面盛赞葛兰西、另一方面却在公私边界上重写了葛兰西？",
+            "summary": "传统自由主义认为“教会、学校、家庭属于自由私域，唯有政府警察才是国家”；阿尔都塞借葛兰西之助指出，在统治阶级国家权力眼里，“公与私”的法律划线本来就是资产阶级法权自己划出来的统治分工。",
+            "location": "RSA vs ISAs；学校作为当代主导意识形态机器（La Pensée 151:10–21）",
+            "closeReading": "精读上半部务必抓紧两处理论锐度：1）**没有纯粹“不压迫”的意识形态机器，也没有纯粹“无意识形态”的暴力机器**：阿尔都塞特意强调二者并非非此即彼的机械二分——军队和警察内部同样依赖高度爱国荣誉意识形态运转（次要层面），学校与教会内部同样保有开除、惩罚、驱逐（绝罚）的微弱规训镇压手段；真正决定归属的是**“主要以暴力还是主要以意识形态发挥效能”**；2）**学校 ISA 在当代取代教会 ISA 的历史论断**：过去中世纪教会独占全社会价值解释与识字权，当代义务教育把全体儿童每天强制关在教室里长达十数年，表面吹捧自身是“无阶级、世俗、平等的上升阶梯”，实则精准把工农后代送回流水线体力岗位、把少数精英送入技术管理与统治层（这一论断直接接通皮埃尔·布迪厄同年的教育社会学经典《再生产》）。",
+            "sources": [
+              {
+                "label": "Marxists.org · Ideology and ISAs (1970)",
+                "url": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm"
+              },
+              {
+                "label": "SEP · Louis Althusser §4.2",
+                "url": "https://plato.stanford.edu/entries/althusser/"
+              }
+            ]
+          }
+        },
         {
           "id": "althusser:work:ideology-isa:sec:interpellation",
           "kind": "chapter",
-          "name": "意识形态把个人询唤为主体",
-          "title": "《意识形态和意识形态国家机器》意识形态把个人询唤为主体",
-          "location": "下半部「论意识形态」",
-          "text": "阿尔都塞反驳意识形态只是“虚假观念”的旧说，指出它嵌入制度仪式中，通过询唤机制让个体在转身应答的瞬间自以为自由选择，实则自愿臣服于既有社会秩序。",
+          "name": "下半部《论意识形态》·物质实践存在、主体“询唤”与大/小主体镜像",
+          "title": "《意识形态和意识形态国家机器》下半部《论意识形态》·物质实践存在、主体“询唤”与大/小主体镜像",
+          "location": "1970 年刊本下半部《关于一般意识形态》（La Pensée 151:21–38）",
+          "text": "下半部提出两项彻底改写二十世纪文化与主体理论的惊世命题。命题一：**“意识形态表象着个人与其现实生存条件的想象性关系”**（注意：并非扭曲现实本身，而是表象着人如何想象自己与现实处境打交道）；命题二：**“意识形态具有一种物质的（而非观念幽灵式的）存在”**——即像帕斯卡著名赌注格言那样，“跪下动嘴祷告，你自然就会信”：意识形态总是嵌在教堂礼拜、学校升旗、课堂考试与体育赛场等具体物质仪式的身体操演里。进而提出全篇巅峰机制——**“意识形态把个人询唤（interpeller）为主体”**：犹如街头警察在背后大喊一句**“喂，那个人！”**，路人本能一愣然后回头应答“是我？”的那个一百八十度转身瞬间，抽象生物个体便自动踏入了预先备好的社会主体位置，通过**误认（méconnaissance）**而深信“我是自由自主发出行动和良心抉择的中心主体”，实则心甘情愿地**既成为行动主体（subject）、又成为臣服于大写的唯一绝对大主体（Subject，如上帝、国家、科学或历史）的顺民（subjected）**。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm",
+          "readingNote": {
+            "title": "精读要点：从帕斯卡“跪下祷告”与拉康“镜像阶段”看“询唤”的当代批判威力与局限",
+            "summary": "个人“向来已经是主体（always-already subjects）”——甚至早在婴儿出生前，名字、性别与家族期待就早已像大网一样先行把位置替她/他备好了。",
+            "location": "On Ideology: Theses I–II, Interpellation & Speculary Structure（La Pensée 151:21–35）",
+            "closeReading": "精读下半部须贯通三条深远思想回响：1）**对“先有独立个人、后有洗脑”时间序列的彻底拆解**：警察街头呼喊只是为了说明方便而做的“时间线性舞台演出”，在真实社会里不存在“先未被任何意识形态涂染的纯净自然人再突然被喊成主体”——婴儿还没落地就带着姓氏、性别规范与法律户籍降生，故阿尔都塞写下“个人向来已经是主体”（同构于拉康的先在“大他者”符号界）；2）**大主体（Subject）与小主体（subject）的双重镜像对称（speculary structure）**：借基督教上帝对摩西说“我是自有永有的”（以自己之名呼唤每个谦卑教徒）说明意识形态必须塑造一个中心参照权威（神/祖国/自我实现市场），让每个卑微个体在镜中彼此互认并相互担保服从；3）**后结构主义对本篇的接力与突破**：福柯在《主体与权力》与《性史》接过“主体是被权力生产出来的”核心洞见，但拒斥以国家机构为中心且带有“科学 vs 意识形态误认”预设的意识形态概念；巴特勒则在《身体的重要性》与《权力的精神生活》借“失灵或错位的询唤（转过身却拒不按既定性别名号应答）”从“询唤”内部劈开了颠覆性酷儿反抗空间。",
+            "sources": [
+              {
+                "label": "Marxists.org · Ideology and ISAs (1970)",
+                "url": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm"
+              },
+              {
+                "label": "SEP · Louis Althusser §4.2",
+                "url": "https://plato.stanford.edu/entries/althusser/"
+              }
+            ]
+          }
         }
       ]
+    },
+    {
+      "id": "althusser:work:self-criticism",
+      "title": "自我批评论文集",
+      "aliases": [
+        "Éléments d'autocritique",
+        "Essays in Self-Criticism"
+      ],
+      "year": "1974–1975",
+      "maturity": "guided",
+      "description": "汇集阿尔都塞 1972–1975 年间深刻检讨六十年代自身理论立场的代表作（以 1974 年法国版单行本《自我批评材料》为核心，英文 1976 年合编本《自我批评论文集》兼收 1973 年《答约翰·刘易斯》与 1975 年博士答辩讲演《在哲学中成为马克思主义者容易吗？（亚眠答辩）》）。他坦率承认《保卫马克思》与《读〈资本论〉》犯了“把科学与意识形态的区分简化成理性主义‘真理 vs 错误’对立”的“理论主义偏差”，重新把哲学界定为“归根到底在理论领域进行的阶级斗争”。",
+      "attribution": "1972–1975 年自我批评与论战单篇结集（法文原刊于 Hachette 1974 及 La Pensée 1975；英文 1976 年由 NLB 汇印为 Essays in Self-Criticism）",
+      "edition": "法文单行本 Éléments d'autocritique (Hachette 1974) 等；英译 Grahame Lock (NLB/Verso 1976)",
+      "source": "https://plato.stanford.edu/entries/althusser/",
+      "readingNote": {
+        "title": "导读提示：为什么阿尔都塞自我批判了“理论主义”，却死守“历史是无主体无目的的过程”与“哲学中的斯宾诺莎路线”？",
+        "summary": "这次自我批评不是向人道主义对手低头认错（《答约翰·刘易斯》反而更尖锐地立起“人民群众创造历史，而不是自由人性创造历史”的论点），而是把哲学从高居政治之上的“科学之科学”宝座拉回阶级战壕。",
+        "location": "Éléments d'autocritique (1974) & Soutenance d'Amiens (1975)",
+        "closeReading": "读《自我批评论文集》能看到阿尔都塞最迷人的自我拆解：在《自我批评材料》中他坦承，当年为了肃清黑格尔幽灵而跑去“借道斯宾诺莎”虽然居功至伟，却在无意间用冷静抽象的“认识论断裂”代替了现实的阶级斗争与政治危机；而在 1975 年极具可读性的《亚眠答辩》中，他更借“无主体无目的的过程”正面回答传统哲学家的围攻，宣布马克思与弗洛伊德共同完成了对“大写的我思中心主体”的去中心化哥白尼革命。",
+        "sources": [
+          {
+            "label": "SEP · Louis Althusser §4.1 & §4.4",
+            "url": "https://plato.stanford.edu/entries/althusser/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "althusser:work:encounter-materialism",
+      "title": "相遇唯物主义的地下潜流",
+      "aliases": [
+        "Le courant souterrain du matérialisme de la rencontre",
+        "Philosophy of the Encounter"
+      ],
+      "year": "1982/1994",
+      "maturity": "guided",
+      "description": "阿尔都塞 1982 年重创后写下的最激进、也最富争议的晚期哲学遗稿（1994 年始由 Stock/IMEC 编入《哲学与政治著作集》第 1 卷面世）。该篇毅然甩掉无论是结构决定论还是辩证目的论的“充足理由律”与“历史必然性”包袱，勾沉一条自德谟克利特、伊壁鸠鲁“原子微偏斜（clinamen）”与卢克莱修、经过马基雅维利与斯宾诺莎直到维特根斯坦和德里达的地下哲学暗河——宣告世界与历史归根到底诞生于虚空中纯粹偶然的“相遇（rencontre）”及这种相遇一旦“成势（prise）”所凝固成的暂时必然。",
+      "attribution": "晚年未刊遗稿：1982 年撰写，生前未发表，1994 年首次收入法文《哲学与政治著作集》第 1 卷（Stock/IMEC）",
+      "edition": "Écrits philosophiques et politiques, Tome 1 (1994:539–579)；英译 G. M. Goshgarian 收入 Philosophy of the Encounter: Later Writings 1978–1987 (Verso 2006)",
+      "source": "https://plato.stanford.edu/entries/althusser/",
+      "readingNote": {
+        "title": "导读提示：晚年“偶然唯物主义”究竟是推翻了六十年代“结构主义”，还是把早年“多元决定”逻辑推到了极端？",
+        "summary": "当一切先验结构规律与黑格尔式宿命终点都被拆穿后，唯一剩下的不是虚无混乱，而是马基雅维利“在特定无根基的虚空历史时刻，看哪些偶然要素终于咬合咬死在一起”的政治奇遇。",
+        "location": "Le courant souterrain du matérialisme de la rencontre（1982/1994）",
+        "closeReading": "近年（包括巴迪欧、巴里巴尔与当代左翼思潮）重估阿尔都塞晚年遗稿时发现一条惊人的内在伏线：1965 年《读〈资本论〉》第 3 部其实早已论及资本主义诞生是游离资金与失地流民“互不预定的凑巧聚合”，而非封建主义肚子里必生资本的宿命；1982 年此篇只是把这一直觉彻底提升为反抗全部西方“根源—目的（Origin-Telos）”形而上学总传统的普遍存在论——即哪怕今天看起来铁板一块的社会必然规律（如资本主义），也不过是一场偶然“原子雨倾斜碰撞”侥幸咬合维持的脆弱事实，有朝一日同样可能在一场新的政治相遇中突然解体。",
+        "sources": [
+          {
+            "label": "SEP · Louis Althusser §5",
+            "url": "https://plato.stanford.edu/entries/althusser/"
+          }
+        ]
+      },
+      "sections": []
     }
-  ],
-  "themeRelations": []
+  ]
 }

@@ -73,7 +73,7 @@
 | **Batch 16** | 罗马斯多葛与雅典智者/苏格拉底：`seneca` 塞涅卡、`marcus-aurelius` 马可·奥勒留、`zeno-citium` 基提翁的芝诺、`socrates` 苏格拉底、`protagoras` 普罗泰戈拉 | ✅ 已完成 | 5 人全数升至 `deep`，完成 8 部核心原著（+3 辅助，含增补塞涅卡《论幸福生活》）共 26 个章段、34 份 `readingNote` 及 8 条边升级 + 14 条新边（48/48 外链 HTTP 200，补全 `seneca-elisabeth`） |
 | **Batch 17** | 埃利亚存在论与前苏格拉底上：`parmenides` 巴门尼德、`zeno-elea` 埃利亚的芝诺、`heraclitus` 赫拉克利特、`democritus` 德谟克利特、`pythagoras` 毕达哥拉斯 | ✅ 已完成 | 5 人全数升至 `deep`（严分 DK B 原话残篇与 A 见证），完成 5 部核心残篇聚合共 20 个章段、25 份 `readingNote` 及 11 条边升级 + 13 条新边（40/40 外链 HTTP 200） |
 | **Batch 18** | 前苏格拉底自然哲学收官：`thales` 泰勒斯、`anaximander` 阿那克西曼德、`anaxagoras` 阿那克萨戈拉、`empedocles` 恩培多克勒 | ✅ 已完成 | 4 人全数升至 `deep`（严分 DK B 原话与 A 见证），完成 4 部核心残篇聚合共 15 个章段、19 份 `readingNote` 及 3 条边升级 + 7 条新边（24/24 外链 HTTP 200），并与 Batch 16/17 双端合拢全部跨批边（至此 89 / 102 人完成高标准精读） |
-| **Batch 19** | 遗漏补齐·西方马克思主义与批判理论：`lukacs` 卢卡奇、`gramsci` 葛兰西、`marcuse` 马尔库塞、`althusser` 阿尔都塞 | ⏳ 待补齐 | 4 人（原旧骨架已标 `deep` 但仅有 1 节短文本、0 `readingNote`、0 `themeRelations`、0 `keywords`，待按 Batch 1–18 标准重写） |
+| **Batch 19** | 遗漏补齐·西方马克思主义与批判理论：`lukacs` 卢卡奇、`gramsci` 葛兰西、`marcuse` 马尔库塞、`althusser` 阿尔都塞 | ✅ 已完成 | 4 人全数按 Batch 1–18 标准全面重写，完成 11 部核心原著（+9 部辅助）共 31 个章段、51 份 `readingNote`、16 条 `themeRelations` 与 28 个原子级 `keywords`，升级 10 条既有边 + 新增 11 条一手证据边（59/59 外链 HTTP 200），补齐葛兰西 Q 编号/Gerratana 版、卢卡奇 1967 再版序言与阿尔都塞论文集/合著性质脉络（至此 93 / 102 人完成高标准精读） |
 | **Batch 20** | 遗漏补齐·精神分析、结构主义与女性主义：`freud` 弗洛伊德、`saussure` 索绪尔、`lacan` 拉康、`levi-strauss` 列维-斯特劳斯、`butler` 巴特勒 | ⏳ 待补齐 | 5 人（原旧骨架已标 `deep` 但仅 1–2 节短文本、0 `readingNote`、0 `themeRelations`、0 `keywords`，待按 Batch 1–18 标准重写） |
 | **Batch 21** | 遗漏补齐·古典/文艺复兴与分析/实用主义：`lucretius` 卢克莱修、`montaigne` 蒙田、`carnap` 卡尔纳普、`dewey` 杜威 | ⏳ 待补齐 | 4 人（原旧骨架已标 `deep` 但仅 1–3 节短文本、0 `readingNote`、0 `themeRelations`，收官即实现真正的 102 / 102 零缺口大满贯） |
 

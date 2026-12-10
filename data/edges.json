@@ -2255,12 +2255,13 @@
     "fromNode": "marx:work:capital:sec:fetishism",
     "toNode": "lukacs:work:history-class-consciousness:sec:reification-analysis",
     "type": "承接",
-    "note": "卢卡奇以《资本论》第一章“商品拜物教”为枢纽，将其拓展为覆盖整个现代工业社会分工、法律与哲学的“物化”诊断，在马克思早期手稿尚未发表前即预见性地重构了异化主题。",
+    "note": "卢卡奇以《资本论》第一卷第一章第 4 节“商品拜物教”为枢纽，将其拓展为覆盖整个现代工业分工、形式法制与认识论二律背反的“物化”诊断，在马克思《1844 年手稿》尚未出版前即预见性地重构了异化问题。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/lukacs/",
     "reference": {
-      "label": "卢卡奇《历史与阶级意识·物化与无产阶级意识》第 1 节",
-      "kind": "primary"
+      "label": "卢卡奇《历史与阶级意识·物化与无产阶级意识》第 1 节（Livingstone pp. 83–110）对照马克思《资本论》I（MEW 23:85–98）",
+      "kind": "primary",
+      "work": "历史与阶级意识"
     },
     "additionalReference": null
   },
@@ -2383,12 +2384,13 @@
     "fromNode": "marx:work:german-ideology:sec:ideology-ruling-class",
     "toNode": "gramsci:work:prison-notebooks:sec:hegemony-civil-society",
     "type": "承接",
-    "note": "葛兰西在《狱中札记》中以《关于费尔巴哈的提纲》为哲学基准（名之“实践哲学”），突破经济基础决定论的机械解读，深入开掘统治阶级观念与市民社会中的文化领导权（霸权）机制。",
+    "note": "葛兰西在《狱中札记》中以马克思《关于费尔巴哈的提纲》与《政治经济学批判序言》为基准（名之“实践哲学”），驳斥把意识形态当成单纯经济投影的庸俗唯物论，深入开掘市民社会中赢得同意的“文化领导权”与整合国家机制。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/gramsci/",
     "reference": {
-      "label": "葛兰西《狱中札记》关于历史集团与实践哲学札记对照《德意志意识形态》（MEW 3:5–7, 52–54）",
-      "kind": "primary"
+      "label": "葛兰西《狱中札记》Q6 §88、Q11 §12、Q13 §17 对照《德意志意识形态》（MEW 3:5–7, 52–54）",
+      "kind": "primary",
+      "work": "狱中札记"
     },
     "additionalReference": null
   },
@@ -2397,13 +2399,13 @@
     "fromPerson": "machiavelli",
     "toPerson": "gramsci",
     "fromNode": "machiavelli:work:the-prince:sec:fortuna-virtu",
-    "toNode": "gramsci:work:prison-notebooks",
+    "toNode": "gramsci:work:prison-notebooks:sec:modern-prince-passive-rev",
     "type": "承接",
-    "note": "葛兰西将马基雅维利奉为实践政治科学开创者，在《狱中札记》中专辟“关于马基雅维利、政治与现代国家的札记”（Q13 §1），将《君主论》第 25–26 章的行动召唤解读为唤醒“民族—人民集体意志”的政治神话，并据此提出“现代君主”即现代政党。",
+    "note": "葛兰西将马基雅维利奉为实践政治科学开创者，在《狱中札记》中专辟“关于马基雅维利政治的短札”（Q13 §1），将《君主论》第 25–26 章的行动召唤解读为唤醒“民族—人民集体意志”的政治神话，并据此提出“现代君主”即现代革命政党。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/gramsci/",
     "reference": {
-      "label": "葛兰西《狱中札记》Q13 §1 对照马基雅维利《君主论》第 25–26 章",
+      "label": "葛兰西《狱中札记》Q13 §1（SPN:125–133）对照马基雅维利《君主论》第 25–26 章",
       "kind": "primary",
       "work": "狱中札记"
     },
@@ -2461,15 +2463,16 @@
     "id": "heidegger-marcuse",
     "fromPerson": "heidegger",
     "toPerson": "marcuse",
-    "fromNode": "heidegger:work:being-and-time",
-    "toNode": "marcuse:work:reason-and-revolution",
+    "fromNode": "heidegger:work:being-and-time:sec:seinsfrage-dasein",
+    "toNode": "marcuse:work:reason-and-revolution:sec:hegel-negative-reason",
     "type": "师承",
-    "note": "马尔库塞 1928–1932 年在弗莱堡随海德格尔撰写教授资格论文，曾试图融合海德格尔此在历史性与马克思实践哲学，后因海德格尔拥护纳粹而决裂，转向黑格尔与法兰克福批判理论。",
+    "note": "马尔库塞 1928–1932 年在弗莱堡随海德格尔担任助教并撰写《黑格尔本体论与历史性理论基础》，曾试图以《存在与时间》此在历史性修补第二国际马克思主义；1932–1933 年因《1844 年手稿》问世与海德格尔拥护纳粹而彻底决裂，在《理性与革命》及后期访谈中批判海氏“此在”抽空阶级与劳动压迫、实为“伪具体性”。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/marcuse/",
     "reference": {
-      "label": "马尔库塞《海德格尔式马克思主义》文集与《理性与革命》",
-      "kind": "primary"
+      "label": "马尔库塞《历史唯物主义现象学论纲》（1928）、《黑格尔本体论》（1932）、《理性与革命》（1941）及 1977 年 Olafson 访谈",
+      "kind": "primary",
+      "work": "理性与革命：黑格尔与社会理论的兴起"
     },
     "additionalReference": null
   },
@@ -2478,14 +2481,15 @@
     "fromPerson": "freud",
     "toPerson": "marcuse",
     "fromNode": "freud:work:civilization-discontents",
-    "toNode": "marcuse:work:eros-and-civilization",
+    "toNode": "marcuse:work:eros-and-civilization:sec:surplus-repression",
     "type": "回应",
-    "note": "马尔库塞在《爱欲与文明》中正面改写弗洛伊德《文明及其不满》的悲观论断，引入“额外压抑”与“操作原则”的历史区分，论证在高度自动化社会中非压抑性文明并非空想。",
+    "note": "马尔库塞在《爱欲与文明》中正面改写弗洛伊德《文明及其不满》“文明必然加深压抑”的悲观论断，引入“基本压抑”与“额外压抑”及“操作原则”的历史区分，论证在当代丰裕生产力条件下“满足的理性”与非压抑性文明并非空想。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/marcuse/",
     "reference": {
-      "label": "马尔库塞《爱欲与文明》第 2 章",
-      "kind": "primary"
+      "label": "马尔库塞《爱欲与文明》第 1–2、6 章（Beacon Press 1955:11–54, 129–139）对照弗洛伊德《文明及其不满》",
+      "kind": "primary",
+      "work": "爱欲与文明"
     },
     "additionalReference": null
   },
@@ -2576,12 +2580,13 @@
     "fromNode": "lukacs:work:history-class-consciousness:sec:reification-analysis",
     "toNode": "adorno:work:dialectic-enlightenment:sec:culture-industry",
     "type": "承接",
-    "note": "卢卡奇的“物化”批判深刻启发了阿多诺与法兰克福学派对工具理性与文化工业的分析，但阿多诺拒绝卢卡奇把无产阶级抬升为历史同一主客体的做法，提出《否定的辩证法》。",
+    "note": "卢卡奇的“物化”与商品等价计算批判深刻启发了阿多诺与法兰克福学派对工具理性及文化工业的分析，但阿多诺在《否定的辩证法》拒绝卢卡奇把无产阶级抬升为历史同一主客体的做法，坚守“非同一者”。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/adorno/",
     "reference": {
-      "label": "阿多诺《否定的辩证法》第 2 部与《启蒙辩证法》",
-      "kind": "primary"
+      "label": "阿多诺《启蒙辩证法》（GS 3）与《否定的辩证法》第 2 部（GS 6:190–193）评卢卡奇物化论",
+      "kind": "primary",
+      "work": "否定的辩证法"
     },
     "additionalReference": null
   },
@@ -2606,14 +2611,15 @@
     "fromPerson": "hegel",
     "toPerson": "marcuse",
     "fromNode": "hegel:work:philosophy-of-right:sec:civil-society",
-    "toNode": "marcuse:work:reason-and-revolution",
+    "toNode": "marcuse:work:reason-and-revolution:sec:hegel-negative-reason",
     "type": "承接",
-    "note": "马尔库塞在《理性与革命》中系统厘清黑格尔批判市民社会撕裂的“否定哲学”与马克思社会理论的血脉联系，以此粉碎法西斯国家主义对黑格尔法哲学的歪曲征用。",
+    "note": "马尔库塞在《理性与革命》第 1 部系统厘清黑格尔《精神现象学》《逻辑学》与《法哲学原理》批判市民社会撕裂的“否定理性”与马克思社会理论的血脉联系，以此粉碎法西斯极权主义对黑格尔国家学说的歪曲征用。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/marcuse/",
     "reference": {
-      "label": "马尔库塞《理性与革命：黑格尔与社会理论的兴起》（1941）第 1 部第 6 章",
-      "kind": "primary"
+      "label": "马尔库塞《理性与革命：黑格尔与社会理论的兴起》（1941）第 1 部第 4–6 章",
+      "kind": "primary",
+      "work": "理性与革命：黑格尔与社会理论的兴起"
     },
     "additionalReference": null
   },
@@ -2846,14 +2852,15 @@
     "fromPerson": "marx",
     "toPerson": "althusser",
     "fromNode": "marx:work:capital",
-    "toNode": "althusser:work:for-marx",
+    "toNode": "althusser:work:for-marx:sec:young-marx-break",
     "type": "承接",
-    "note": "阿尔都塞以结构主义“征候阅读法”重读《资本论》，反对存在主义与人本主义化诠释，主张马克思在 1845 年后通过“认识论断裂”创立了无主体过程的历史唯物主义科学。",
+    "note": "阿尔都塞在《保卫马克思》与《读〈资本论〉》中运用“认识论断裂”和“征候阅读法”重读马克思思想史，反对将《1844 年手稿》人本异化观奉为全集核心，论证马克思在 1845 年后开辟了以结构性生产关系为对象的历史唯物主义科学。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/althusser/",
     "reference": {
-      "label": "阿尔都塞《保卫马克思》导论与《读《资本论》》",
-      "kind": "primary"
+      "label": "阿尔都塞《保卫马克思》第 2、5 章与《读〈资本论〉》第 1–2 部",
+      "kind": "primary",
+      "work": "保卫马克思"
     },
     "additionalReference": null
   },
@@ -2862,14 +2869,15 @@
     "fromPerson": "gramsci",
     "toPerson": "althusser",
     "fromNode": "gramsci:work:prison-notebooks:sec:hegemony-civil-society",
-    "toNode": "althusser:work:ideology-isa:sec:interpellation",
+    "toNode": "althusser:work:ideology-isa:sec:rsa-isa-reproduction",
     "type": "承接",
-    "note": "阿尔都塞盛赞葛兰西是少数敏锐察觉市民社会领导权机制的马克思主义者，在此基础上把学校、家庭、教会与媒体系统理论化为通过“询唤”生产主体的“意识形态国家机器”。",
+    "note": "阿尔都塞虽曾在《读〈资本论〉》第 5 章严厉批评葛兰西把哲学消融于“绝对历史主义”，但在 1970 年名篇中盛赞葛兰西是少数真正触及国家借助非暴力民间机构维持再生产之奥秘的马克思主义者，在此基础上建构了“镇压性 / 意识形态国家机器”之辨。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/althusser/",
     "reference": {
-      "label": "阿尔都塞《意识形态和意识形态国家机器》（1970）",
-      "kind": "primary"
+      "label": "阿尔都塞《意识形态和意识形态国家机器》（La Pensée 151:10–21）及《读〈资本论〉》Ch. 5",
+      "kind": "primary",
+      "work": "意识形态和意识形态国家机器"
     },
     "additionalReference": null
   },
@@ -2878,14 +2886,15 @@
     "fromPerson": "spinoza",
     "toPerson": "althusser",
     "fromNode": "spinoza:work:ethics:sec:part1",
-    "toNode": "althusser:work:reading-capital",
+    "toNode": "althusser:work:reading-capital:sec:structural-causality",
     "type": "承接",
-    "note": "阿尔都塞承认自己借用斯宾诺莎的“内在因果性”克服黑格尔式表现整体观，用“在场于其效果之中的结构因果性”阐释社会形态的多元决定。",
+    "note": "阿尔都塞公开承认借道斯宾诺莎的“内在因果性”（及《神学政治论》历史批判解经法）来克服黑格尔式表现整体观，用“在场于其效果之中的结构因果性”阐释《资本论》社会形态与多元决定。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/althusser/",
     "reference": {
-      "label": "阿尔都塞《自我批评材料》（1974）与《读《资本论》》",
-      "kind": "primary"
+      "label": "阿尔都塞《读〈资本论〉》第 2 部第 9 节与《自我批评材料》（1974）",
+      "kind": "primary",
+      "work": "读《资本论》"
     },
     "additionalReference": null
   },
@@ -4611,13 +4620,13 @@
     "fromPerson": "engels",
     "toPerson": "lukacs",
     "fromNode": "engels:work:dialectics-of-nature:sec:three-laws-motion",
-    "toNode": "lukacs:work:history-class-consciousness:sec:reification-analysis",
+    "toNode": "lukacs:work:history-class-consciousness:sec:orthodox-marxism",
     "type": "回应",
-    "note": "卢卡奇在《历史与阶级意识》（1923）《什么是正统马克思主义？》注 6 与《物化与无产阶级意识》中明确质疑恩格斯《反杜林论》与自然辩证法，指出辩证法的核心在于社会历史中的主客体互动，将之推广到无主体自然界并以工业实验替代历史实践会偏离马克思批判立场。",
+    "note": "卢卡奇在《历史与阶级意识》（1923）《什么是正统马克思主义？》注 6 与《物化与无产阶级意识》中明确质疑恩格斯《反杜林论》与《自然辩证法》，指出辩证法的核心在于社会历史中的主客体互动，将之推广到无主体自然界并以工业实验替代历史实践会偏离马克思批判立场。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/lukacs/",
     "reference": {
-      "label": "卢卡奇《历史与阶级意识》（1923）《什么是正统马克思主义？》注 6 与《物化与无产阶级意识》第二部分",
+      "label": "卢卡奇《历史与阶级意识》（1923）《什么是正统马克思主义？》注 6 与《物化》第 2 节",
       "kind": "primary",
       "work": "自然辩证法"
     },
@@ -5968,6 +5977,193 @@
       "label": "亚里士多德《形而上学》A.3–A.4（984a8–985a31）；《物理学》II.8 198b29–32；《论灵魂》I.2 404b8–15",
       "kind": "primary",
       "work": "形而上学"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "kant-lukacs",
+    "fromPerson": "kant",
+    "toPerson": "lukacs",
+    "fromNode": "kant:work:pure-critique:sec:antinomy",
+    "toNode": "lukacs:work:history-class-consciousness:sec:reification-analysis",
+    "type": "回应",
+    "note": "卢卡奇在《物化与无产阶级意识》第 2 节“资产阶级思想的二律背反”中把康德《纯粹理性批判》的“物自体（Ding an sich）”与形式—质料鸿沟解读为物化社会的最高哲学症候：知性主体在可计算形式边界之外遭遇无法穿透的盲目内容，恰折射了资本主义整体规律失控的现实。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/lukacs/",
+    "reference": {
+      "label": "卢卡奇《历史与阶级意识·物化与无产阶级意识》第 2 节（Livingstone pp. 110–149）评康德《纯粹理性批判》",
+      "kind": "primary",
+      "work": "历史与阶级意识"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hegel-lukacs",
+    "fromPerson": "hegel",
+    "toPerson": "lukacs",
+    "fromNode": "hegel:work:phenomenology:sec:master-slave",
+    "toNode": "lukacs:work:history-class-consciousness:sec:proletariat-standpoint",
+    "type": "承接",
+    "note": "卢卡奇自《历史与阶级意识》经《青年黑格尔》（1948）直到《关于社会存在的本体论》第 1 部持续与黑格尔对话：肯定其把主体—客体对立置于历史具体过程中的辩证突破，同时拒斥其脱离具体物质劳动的“世界精神”与“逻辑主义”体系闭环，并在晚年改以“对象化与异化之别”重整其遗产。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/lukacs/",
+    "reference": {
+      "label": "卢卡奇《历史与阶级意识》（Livingstone pp. 142–149）、《青年黑格尔》（GW 8）与《社会存在本体论》（GW 13:469–558）",
+      "kind": "primary",
+      "work": "青年黑格尔：关于辩证法和经济学的关系"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "lenin-lukacs",
+    "fromPerson": "lenin",
+    "toPerson": "lukacs",
+    "fromNode": "lenin:work:what-is-to-be-done",
+    "toNode": "lukacs:work:history-class-consciousness:sec:proletariat-standpoint",
+    "type": "承接",
+    "note": "卢卡奇在《历史与阶级意识》末篇《组织问题的方法论》及 1924 年专论《列宁》中扬弃早年对卢森堡群众自发论的偏爱，吸纳列宁《怎么办？》先锋党组织中介理论，将党界定为把潜在“赋格阶级意识”转化为现实历史能动性的核心媒介。",
+    "main": false,
+    "source": "https://www.marxists.org/archive/lukacs/works/1924/lenin/index.htm",
+    "reference": {
+      "label": "卢卡奇《历史与阶级意识》第 8 篇（Livingstone pp. 295–342）与《列宁：其思想统一性研究》（1924）",
+      "kind": "primary",
+      "work": "历史与阶级意识"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "lukacs-habermas",
+    "fromPerson": "lukacs",
+    "toPerson": "habermas",
+    "fromNode": "lukacs:work:history-class-consciousness:sec:reification-analysis",
+    "toNode": "habermas:work:communicative-action:sec:colonization-lifeworld",
+    "type": "回应",
+    "note": "哈贝马斯在《交往行动理论》第 1 卷第 4 章专节剖析卢卡奇融合马克思与韦伯的“物化即合理化”诊断，指出卢卡奇受困于黑格尔“同一主客体”意识哲学而滑向历史总体幻象，遂在交往范式下将“物化”重构为金钱与权力系统对依赖语言共识的“生活世界的殖民化”。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/lukacs/",
+    "reference": {
+      "label": "哈贝马斯《交往行动理论》第 1 卷第 4 章「从卢卡奇到阿多诺」（1981:476–488；McCarthy pp. 355–365）",
+      "kind": "primary",
+      "work": "交往行动理论"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "lukacs-marcuse",
+    "fromPerson": "lukacs",
+    "toPerson": "marcuse",
+    "fromNode": "lukacs:work:history-class-consciousness:sec:reification-analysis",
+    "toNode": "marcuse:work:one-dimensional-man:sec:false-needs",
+    "type": "承接",
+    "note": "马尔库塞在 1928–1932 年早期论文中便借卢卡奇“物化”透视《资本论》异化主题，这一诊断贯穿《单向度的人》：商品形式与技术合理性使现代人在消费舒适中丧失超越既定实存的二维否定思维，甘愿在商品物化世界里认同自身所受奴役。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/marcuse/",
+    "reference": {
+      "label": "马尔库塞 1932 年《1844 年手稿》评述及《单向度的人》第 1、6 章对照卢卡奇《物化》篇",
+      "kind": "primary",
+      "work": "单向度的人"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "lenin-gramsci",
+    "fromPerson": "lenin",
+    "toPerson": "gramsci",
+    "fromNode": "lenin:work:state-and-revolution:sec:class-state-withering",
+    "toNode": "gramsci:work:prison-notebooks:sec:hegemony-civil-society",
+    "type": "承接",
+    "note": "葛兰西在《狱中札记》Q7 §35 高度评价“伊里奇（列宁）对领导权的理论建构与实践实现是一桩伟大的哲学（‘形而上学’）事件”，同时在 Q7 §16 冷静指出列宁十月革命的“运动战”仅适合市民社会原始脆弱的东方，西方必须转向围绕市民社会堑壕展开的“阵地战”。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/gramsci/",
+    "reference": {
+      "label": "葛兰西《狱中札记》Q7 §§16, 35；Q11 §12（SPN:236–239, 357, 365–366）",
+      "kind": "primary",
+      "work": "狱中札记"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "marcuse-habermas",
+    "fromPerson": "marcuse",
+    "toPerson": "habermas",
+    "fromNode": "marcuse:work:one-dimensional-man:sec:tech-rationality",
+    "toNode": "habermas:work:knowledge-interests",
+    "type": "回应",
+    "note": "1968 年哈贝马斯在献给马尔库塞七十寿辰的名文《作为“意识形态”的技术与科学》中，正面商榷《单向度的人》第 6 章“科学和技术合理性自身即政治支配筹划”的命题，反对另建“新科学”的浪漫设想，代之以“劳动（工具行动）”与“相互作用（交往行动）”的区分。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/marcuse/",
+    "reference": {
+      "label": "哈贝马斯《作为“意识形态”的技术与科学》（1968，Suhrkamp es 287）回应马尔库塞《单向度的人》第 6 章",
+      "kind": "primary",
+      "work": "认识与兴趣"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "marcuse-foucault",
+    "fromPerson": "marcuse",
+    "toPerson": "foucault",
+    "fromNode": "marcuse:work:eros-and-civilization:sec:surplus-repression",
+    "toNode": "foucault:work:will:sec:speech",
+    "type": "回应",
+    "note": "福柯在《性史》第一卷《知识的意志》与 1977 年访谈《真理与权力》中明确点名批评以马尔库塞为代表的“性压抑假说”，指出权力并非像超我那样仅仅消极压制或审查原始爱欲，而是通过话语煽动与科学分类积极生产欲望、知识与性主体。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/marcuse/",
+    "reference": {
+      "label": "福柯《性史·第一卷 知识的意志》第 1–2 部（1976:17–49）及《权力的眼睛》（1980:59）点名评马尔库塞",
+      "kind": "primary",
+      "work": "性史·第一卷 知识的意志"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "sartre-althusser",
+    "fromPerson": "sartre",
+    "toPerson": "althusser",
+    "fromNode": "sartre:work:critique-dialectical-reason:sec:method-praxis",
+    "toNode": "althusser:work:for-marx:sec:materialist-dialectic-humanism",
+    "type": "回应",
+    "note": "阿尔都塞在《保卫马克思》第 7 章与《读〈资本论〉》第 5 章猛烈批驳萨特《辩证理性批判》把历史总体还原为个人实践筹划与“主体总化”的存在主义马克思主义，竖起“理论反人道主义”与结构因果性大旗；萨特则于 1966 年《L'Arc》访谈反击结构主义在用系统静止图取代历史行动。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/althusser/",
+    "reference": {
+      "label": "阿尔都塞《保卫马克思》Ch. 7（1964）与《读〈资本论〉》Ch. 5 评萨特《辩证理性批判》（1960）",
+      "kind": "primary",
+      "work": "保卫马克思"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "lacan-althusser",
+    "fromPerson": "lacan",
+    "toPerson": "althusser",
+    "fromNode": "lacan:work:ecrits:sec:mirror-stage-essay",
+    "toNode": "althusser:work:ideology-isa:sec:interpellation",
+    "type": "承接",
+    "note": "阿尔都塞自 1964 年专论《弗洛伊德与拉康》起将精神分析“无意识与他者”引入结构马克思主义，进而在 1970 年名篇借拉康“镜像阶段”想象性误认与先在符号秩序重构了意识形态“询唤”及“大主体/小主体”镜像对称结构。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/althusser/",
+    "reference": {
+      "label": "阿尔都塞《弗洛伊德与拉康》（1964）及《意识形态和意识形态国家机器》（1970）引拉康镜像与主体理论",
+      "kind": "primary",
+      "work": "意识形态和意识形态国家机器"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "althusser-butler",
+    "fromPerson": "althusser",
+    "toPerson": "butler",
+    "fromNode": "althusser:work:ideology-isa:sec:interpellation",
+    "toNode": "butler:work:bodies-that-matter",
+    "type": "承接",
+    "note": "朱迪斯·巴特勒在《重要的身体》（1993）与《权力的精神生活》（1997）中专章重释阿尔都塞街头警察“询唤”场景：规范主体正是在“被呼喊—转身应答”的持续引述仪式中物质化成形，而呼喊落空或错位恰为性别规范的操演颠覆打开缝隙。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/althusser/",
+    "reference": {
+      "label": "巴特勒《重要的身体》导论与第 4 章、《权力的精神生活》第 4 章评阿尔都塞《意识形态国家机器》（1970）",
+      "kind": "primary",
+      "work": "重要的身体：论“性”的话语界限"
     },
     "additionalReference": null
   }

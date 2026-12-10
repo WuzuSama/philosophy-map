@@ -12,75 +12,523 @@
   "era": "twentieth",
   "domain": "politics",
   "maturity": "deep",
-  "summary": "法兰克福学派第一代重要代表人物。马尔库塞将黑格尔辩证法、马克思异化批判与弗洛伊德精神分析结合起来，剖析发达工业社会如何以消费丰裕和技术理性制造“虚假需要”，把现代人驯化为丧失否定与批判维度的“单向度的人”。",
+  "summary": "法兰克福学派第一代最具实践政治感与大众影响力的批判理论家。早年曾赴弗莱堡追随海德格尔试图结合现象学与马克思主义，因 1932 年《1844 年手稿》问世与纳粹政变彻底决裂，赴美流亡期间写就《理性与革命》替黑格尔否定辩证法正名；战后以《爱欲与文明》重构弗洛伊德本能论、区分“基本压抑”与“额外压抑”；六十年代更凭借《单向度的人》与《压抑性容忍》剖析消费丰裕与技术合理性制造的“舒适不自由”，成为新左派“大拒绝”与女性主义、生态政治的重要精神导师。",
+  "scopeNote": "马尔库塞思想从魏玛德国跨越大西洋直抵战后冷战美国及 1968 年全球学潮，呈现一以贯之的“寻找未被物化体系吞并的激进主体性”主线：① **弗莱堡现象学马克思主义期（1922–1932）**：1922 年博士论文《德国艺术家小说》初涉审美疏离；1928–1932 年在胡塞尔与海德格尔门下完成教授资格论文《黑格尔本体论与历史性理论基础》（1932，因政治转向未获海氏批准），同时率先书评刚出土的马克思《1844 年手稿》（《历史唯物主义奠基的新文献》，1932），随即痛斥海德格尔“此在”抽空阶级苦难的“伪具体性”而转入法兰克福社会研究所；② **流亡纽约与华府情报部门时期（1933–1951）**：发表《文化的肯定性特征》（1937）并在美出版首部英文巨著《理性与革命》（1941），期间（1942–1950）长期在美战略情报局（OSS）参与纳粹德国意识形态分析；③ **战后发达工业社会批判与乌托邦三部曲（1955–1969）**：在布兰迪斯大学与加州大学圣地亚哥分校任教期间先后出版《爱欲与文明》（1955，1966 年增写政治序言）、《单向度的人》（1964）、《压抑性容忍》（1965）及《论解放》（1969）；④ **晚年审美自律与女性主义对话（1970–1979）**：1974 年发表《马克思主义与女性主义》，临终前完成反拨教条阶级还原论的《艺术的永恒性 / 审美之维》（1977 德文初版、1978 英文扩订版）。",
   "source": "https://plato.stanford.edu/entries/marcuse/",
+  "additionalSources": [
+    {
+      "label": "SEP · Critical Theory (Frankfurt School)",
+      "url": "https://plato.stanford.edu/entries/critical-theory/"
+    },
+    {
+      "label": "SEP · Martin Heidegger",
+      "url": "https://plato.stanford.edu/entries/heidegger/"
+    },
+    {
+      "label": "SEP · Sigmund Freud",
+      "url": "https://plato.stanford.edu/entries/freud/"
+    },
+    {
+      "label": "Official Herbert Marcuse Archive (marcuse.org)",
+      "url": "https://www.marcuse.org/herbert/index.html"
+    }
+  ],
+  "corpus": {
+    "note": "马尔库塞文献呈德英双语并流特征：早期《黑格尔本体论与历史性理论基础》（1932）与晚年《艺术的永恒性》（1977，即《审美之维》原型）以德文撰写，流亡后主著《理性与革命》（1941）、《爱欲与文明》（1955）、《单向度的人》（1964）及《论解放》（1969）均以英文首发于美国（Beacon Press / Oxford UP）。全集方面，德文 Suhrkamp 出版社自 1978 年起陆续出版 9 卷本 Schriften（1999 年修订合集），英文界则由 Douglas Kellner 主编 Routledge 六卷本《马尔库塞全集》（Collected Papers of Herbert Marcuse, 1998–2014）补全大批未刊手稿与海德格尔式马克思主义早期文献。中文通行程志民等译《理性与革命》、黄勇/薛民译《爱欲与文明》、刘继译《单向度的人》与朱正琳等译《审美之维》。",
+    "references": [
+      {
+        "label": "SEP · Herbert Marcuse 主条目",
+        "url": "https://plato.stanford.edu/entries/marcuse/"
+      },
+      {
+        "label": "Marxists.org · Herbert Marcuse Archive",
+        "url": "https://www.marxists.org/reference/archive/marcuse/index.htm"
+      },
+      {
+        "label": "Marcuse.org · One-Dimensional Man (在线选章)",
+        "url": "https://www.marcuse.org/herbert/pubs/64onedim/odmcontents.html"
+      },
+      {
+        "label": "Marxists.org · Reason and Revolution (1941)",
+        "url": "https://www.marxists.org/reference/archive/marcuse/works/reason/index.htm"
+      }
+    ]
+  },
+  "keywords": [
+    "单向度社会",
+    "虚假需要",
+    "额外压抑",
+    "操作原则",
+    "压抑性容忍",
+    "技术合理性",
+    "大拒绝"
+  ],
   "featuredWorkTitles": [
+    "理性与革命：黑格尔与社会理论的兴起",
+    "爱欲与文明",
     "单向度的人",
-    "爱欲与文明"
+    "审美之维"
   ],
   "themes": [
     {
+      "id": "marcuse:theme:hegel-negative-dialectics",
+      "title": "否定理性、黑格尔辩证法与实证主义批判",
+      "guide": "历经海德格尔现象学幻灭与重读马克思《1844 年手稿》后，马尔库塞在《理性与革命》确立批判理论的哲学基底：真正的理性在实质上是否定性的（“二维度思维”），它始终以自由潜能审判并否定不合理的既成现实。由此他一方面剥除极权主义对黑格尔《法哲学》的曲解，另一方面炮轰从孔德延续到现代分析哲学的“实证主义”顺从既定事实秩序的保守共谋。",
+      "workIds": [
+        "marcuse:work:reason-and-revolution"
+      ]
+    },
+    {
       "id": "marcuse:theme:eros-repression",
-      "title": "额外压抑与爱欲解放",
-      "guide": "区分文明生存所需的基本压抑与阶级统治强加的“额外压抑”，认为现代生产力已提供克服异化劳动、实现非压抑性审美文明的历史潜能。",
+      "title": "额外压抑、操作原则与非压抑性文明潜能",
+      "guide": "拒绝弗洛伊德把文明等同于永恒本能苦行压抑的悲观结论，在《爱欲与文明》将“现实原则”历史化：当下的压抑实为特定阶级统治与异化劳动所强加的“操作原则”及多余的“额外压抑”。在高度自动化与物质丰裕足以消解生存稀缺的当代，人为维持稀缺焦虑反而是政治控制的意识形态；打通“Logos 与 Eros”的“满足的理性”正依托俄耳甫斯与纳西索斯原型展开。",
       "workIds": [
         "marcuse:work:eros-and-civilization"
       ]
     },
     {
       "id": "marcuse:theme:one-dimensional",
-      "title": "技术理性与单向度社会",
-      "guide": "发达工业社会通过大众消费、操作主义语言与“压抑性容忍”吸纳一切反对力量，使否定现状的批判思维和替代性历史想象逐渐萎缩。",
+      "title": "技术理性、单向度社会与压抑性容忍",
+      "guide": "发达工业社会最可怕的控制并非暴力高压，而是借商品消费满足、操作主义日常语言与“压抑性去升华”让受压迫者发自内心认同体制，将超越现状的否定张力压缩为平面的“单向度思维”。技术与机器绝非价值中立的空壳，而内嵌着统治阶级的目的设计；《压抑性容忍》进一步揭破在极度不平等媒体结构中抽象“言论中立”如何替压迫者护航。",
       "workIds": [
         "marcuse:work:one-dimensional-man",
-        "marcuse:work:reason-and-revolution"
+        "marcuse:work:reason-and-revolution",
+        "marcuse:work:repressive-tolerance"
       ]
+    },
+    {
+      "id": "marcuse:theme:great-refusal-aesthetics",
+      "title": "大拒绝、新感性与艺术自律的解放维度",
+      "guide": "面对工人阶级已被消费主义吸纳整合的现实，马尔库塞绝未沉入纯然悲观：他在《单向度的人》末章与《论解放》寄望社会边缘受排斥者、学生、反战与女性主义运动发动“大拒绝”并培育反抗侵略本能的“新感性”；晚年《审美之维》更力排正统马克思主义美学把艺术还原为阶级传声筒的教条，论证艺术借“审美形式”的自律疏离替人类守护不妥协的苦难记忆与解放乌托邦。",
+      "workIds": [
+        "marcuse:work:one-dimensional-man",
+        "marcuse:work:essay-on-liberation",
+        "marcuse:work:aesthetic-dimension"
+      ]
+    }
+  ],
+  "themeRelations": [
+    {
+      "from": "marcuse:theme:hegel-negative-dialectics",
+      "to": "marcuse:theme:one-dimensional",
+      "label": "当代落脚",
+      "note": "《理性与革命》从思想史阐明实证主义怎样阉割黑格尔—马克思的否定批判维度；二十余年后《单向度的人》直接在冷战美国消费文化、操作主义语言与分析哲学中诊断出“单向度实证思维”的全面胜利。"
+    },
+    {
+      "from": "marcuse:theme:eros-repression",
+      "to": "marcuse:theme:one-dimensional",
+      "label": "逆转与深化",
+      "note": "1955 年尚侧重自动化潜能如何解开额外压抑，1964 年却冷峻发现资本主义恰恰抢先用受控性宣泄（“压抑性去升华”）与虚假消费欲望把爱欲冲动重新收编为稳固统治的心理粘合剂。"
+    },
+    {
+      "from": "marcuse:theme:one-dimensional",
+      "to": "marcuse:theme:great-refusal-aesthetics",
+      "label": "突围路径",
+      "note": "既然常规议会选举、大众传媒与既有语言宇宙悉数封闭，“大拒绝”便只能依托未被单向度逻辑同化的边缘抗争主体、“新感性”身体转化及自律艺术的形式震荡来撬开裂缝。"
+    },
+    {
+      "from": "marcuse:theme:eros-repression",
+      "to": "marcuse:theme:great-refusal-aesthetics",
+      "label": "审美延展",
+      "note": "从《爱欲与文明》第 9 章借席勒审美教育构想非压抑文明，到《论解放》呼唤新感性与《审美之维》捍卫审美形式自律，美学始终是马尔库塞连接欲望解放与革命想象的关键桥梁。"
     }
   ],
   "works": [
     {
       "id": "marcuse:work:reason-and-revolution",
       "title": "理性与革命：黑格尔与社会理论的兴起",
-      "aliases": [],
+      "aliases": [
+        "Reason and Revolution",
+        "理性与革命"
+      ],
       "year": "1941",
-      "maturity": "guided",
-      "description": "为黑格尔辩证法的批判否定精神辩护，切断其与极权国家主义的错误关联，并梳理从黑格尔向马克思批判理论的过渡。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "马尔库塞赴美流亡后以英文写就的首部哲学与社会理论史巨著（1954 年增补跋、1960 年加写《关于辩证法的注记》序）。面对当时英美自由派与纳粹御用学者双双指认黑格尔为法西斯极权主义精神祖师的声浪，全书先细读黑格尔早期神学手稿、《精神现象学》《逻辑学》与《法哲学原理》，恢复“理性即否定既成事实的批判力量”真义，继而梳理黑格尔辩证法如何经马克思“哲学的扬弃”转化为历史唯物主义，并尖锐对峙孔德以降以“实证事实”取代批判的实证社会学传统。",
+      "edition": "两大部分（Part I 黑格尔哲学基础 Chs. 1–7；Part II 社会理论兴起：辩证社会理论基础 & 实证主义与社会学兴起；结论）；Oxford UP 1941 / Humanities Press 1954 / Beacon Press 1960",
+      "source": "https://www.marxists.org/reference/archive/marcuse/works/reason/index.htm",
+      "catalog": "https://plato.stanford.edu/entries/marcuse/",
+      "readingNote": {
+        "title": "全书导读：为什么在纳粹肆虐的 1941 年，马尔库塞迫切要用英文替“德意志黑格尔”洗刷极权恶名？",
+        "summary": "这本书绝非冷冰冰的学院哲学史导论，而是二战思想反击战：它揭示真正与法西斯威权合拍的不是黑格尔理性主义，恰恰是废除了批判否定理性、叫人俯首服从既定秩序的实证主义与非理性主义。",
+        "location": "Reason and Revolution, Parts I–II（1941；1960 Preface: A Note on Dialectic）",
+        "closeReading": "全书精髓集中体现在后来 1960 年再版时马尔库塞所补序言《关于辩证法的注记》：辩证思维的灵魂在于“否定性（negativity）”的力量——现实之所以在“合理性”意义上始终是不真实的（untrue），是因为事物既有的存在方式压抑和阻碍了它内在潜能的实现；哲学绝不是实证主义式的“对现有事实和日常用法的卑躬屈膝描述”，而恰是用未被实现的自由、理性概念去“否定”残酷现存秩序。把黑格尔《法哲学》硬说成鼓吹国家吞没个人的人，正是故意删掉了黑格尔必须经由“普遍理性法律”与市民社会矛盾中介的自由实质。",
+        "sources": [
+          {
+            "label": "SEP · Herbert Marcuse §3.3",
+            "url": "https://plato.stanford.edu/entries/marcuse/"
+          },
+          {
+            "label": "Marxists.org · Reason and Revolution",
+            "url": "https://www.marxists.org/reference/archive/marcuse/works/reason/index.htm"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "marcuse:work:reason-and-revolution:sec:hegel-negative-reason",
+          "kind": "chapter",
+          "name": "第 1 部第 4–6 章·黑格尔“否定理性”与《法哲学》反极权辩护",
+          "title": "《理性与革命》第 1 部第 4–6 章·黑格尔“否定理性”与《法哲学》反极权辩护",
+          "location": "Part I Chs. 4–6（Phenomenology, Logic, Political Philosophy; 1941:91–223）",
+          "text": "第 1 部着力把黑格尔从神秘唯心主义和“普鲁士反动国家崇拜者”的指控中剥离出来。马尔库塞指出黑格尔《逻辑学》与《精神现象学》的核心范畴不是死板体系闭环，而是**理性（Vernunft）与知性（Verstand）的对立**：知性安于把现成事物的静态划分和常识规则当成绝对真理，**理性则是一种否定性力量**——揭示一切既定有限事物内部潜藏着使其自我瓦解、迫使自己向更自由全体演进的矛盾。针对第 6 章争议最烈的《法哲学原理》，马尔库塞细致论证黑格尔之所以把国家立于充满贫富撕裂与盲目竞争的市民社会之上，本意是为了保卫以普遍法律为基础的个体理性自由，与纳粹依赖种族血统、非理性领袖魅力并彻底砸烂法治形式平等的极权统治水火不容。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/marcuse/works/reason/index.htm",
+          "readingNote": {
+            "title": "精读要点：从海德格尔式“历史性”到黑格尔“否定理性”——马尔库塞为何彻底告别了海德格尔？",
+            "summary": "1932 年教授资格论文时期马尔库塞尚用海德格尔存有论读黑格尔，而到 1941 年《理性与革命》时，他已把批判武器彻底转向“具体历史主体反对现存异化制度的辩证否定”。",
+            "location": "Part I Chs. 4–6（尤《法哲学》辨析与“凡现实的皆合理的”双刃含义）",
+            "closeReading": "对照第 1 部及他 1932–1934 年告别海德格尔的文献，能抓住两重深刻对比：1）**对“凡是现实的都是合理的”之经典辩护**：庸俗反动派拿这句话替普鲁士警察专制辩护，而黑格尔《逻辑学》中“现实性（Wirklichkeit）”绝不是随便路边存在的一堆既成事实（Existenz），而是“合乎自由与真理潜能的存在”——凡压制人的潜能的现存制度根本就不配称为“现实”；2）**黑格尔的真实限度**：马尔库塞在肯定黑格尔否定锋芒的同时，并未掩饰其保守倒退——一旦黑格尔在哲学体系终点宣布资产阶级宪政国家与绝对精神已然实现和解，他就过早给“否定的辩证法”画上了句号。",
+            "sources": [
+              {
+                "label": "SEP · Herbert Marcuse §3.1–3.3",
+                "url": "https://plato.stanford.edu/entries/marcuse/"
+              },
+              {
+                "label": "SEP · G.W.F. Hegel",
+                "url": "https://plato.stanford.edu/entries/hegel/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "marcuse:work:reason-and-revolution:sec:social-theory-positivism",
+          "kind": "chapter",
+          "name": "第 2 部第 1–2 节·从“哲学之扬弃”到异化劳动，及与实证主义之对峙",
+          "title": "《理性与革命》第 2 部第 1–2 节·从“哲学之扬弃”到异化劳动，及与实证主义之对峙",
+          "location": "Part II Intro & Sections I–II（1941:251–388；马克思异化劳动 vs 孔德实证社会学）",
+          "text": "第 2 部描绘十九世纪思想史最具戏剧性的分岔路口：当黑格尔哲学的绝对理念和解破产后，社会理论分裂为两条水火不容的路径。路径一由青年**马克思**开辟：既然单纯在哲学头脑里宣称理性胜利无法消除市民社会的赤贫与雇佣奴役，就必须“通过实现哲学来扬弃哲学”——把黑格尔关于自由与异化的抽象思辨翻译为《1844 年手稿》与《资本论》的**异化劳动**批判及无产阶级革命实践，即只有改变经济生产关系，理性方能落地。路径二则由奥古斯特·**孔德**的**实证主义社会学**与施塔尔（Stahl）反革命政治学领衔：以“科学客观中立”“只观察可测量经验秩序”为名，将黑格尔式批判理性驱逐为危险形而上学，宣称社会必须顺从类似物理规律的“社会静力学秩序”——由此埋下了二十世纪技术官僚统治论与实证主义“一维顺从”的直接基因。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/marcuse/works/reason/marcuse2.htm",
+          "readingNote": {
+            "title": "精读要点：从“孔德实证社会学”到二十世纪“科学中立主义”——为何马尔库塞断定实证主义从诞生起就是反辩证的保守哲学？",
+            "summary": "孔德当年发明“社会学”一词的原初冲动，就是要用自然科学般的“必然社会规律”去熄灭法国大革命和社会主义思潮对现有财产制度的颠覆追问。",
+            "location": "Part II Intro (From Philosophy to Social Theory), I.4 (Marx: Alienated Labor) & II.2 (Comte)",
+            "closeReading": "精读第 2 部要注意两项极其前瞻的论断：1）**英语世界最早系统引介《1844 年手稿》的先驱地位**：在 1941 年英语学界几乎无人知道马克思早期手稿时，马尔库塞专章剖析“异化劳动”（II.I.4），强调马克思从未陷入冷酷经济唯物论，整个《资本论》价值规律剖析本质上是用经济概念展开的人类自我解放人本学；2）**“实证哲学（Positive Philosophy）”与“否定哲学（Negative Philosophy）”的世纪之战**：这组对照直接衔接后来《单向度的人》第 5–7 章——凡拒绝用“本应是的自由潜能”衡量“现有经验事实”的理论，表面标榜科学客观，实质上必然沦为替既得秩序做注脚的护教术。",
+            "sources": [
+              {
+                "label": "Marxists.org · From Philosophy to Social Theory",
+                "url": "https://www.marxists.org/reference/archive/marcuse/works/reason/marcuse2.htm"
+              },
+              {
+                "label": "SEP · Herbert Marcuse §3.2–3.3",
+                "url": "https://plato.stanford.edu/entries/marcuse/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "marcuse:work:eros-and-civilization",
       "title": "爱欲与文明",
-      "aliases": [],
+      "aliases": [
+        "Eros and Civilization",
+        "爱欲与文明：对弗洛伊德的哲学探讨"
+      ],
       "year": "1955",
-      "maturity": "guided",
-      "description": "以马克思历史视角重释弗洛伊德文明悲观论，提出“操作原则”与“额外压抑”概念，勾勒艺术与游戏引领的非压抑性文明愿景。",
-      "source": "https://www.marxists.org/reference/archive/marcuse/works/eros-civilisation/ch01.htm",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "二十世纪将马克思与弗洛伊德深度综合最具雄心也最具爆炸力的理论经典（副题《对弗洛伊德的哲学探讨》，1966 年增补重要《政治序言》）。正面对峙弗洛伊德《文明及其不满》关于“文明必然以日趋残酷地压抑本能为代价”的悲观宿命论，马尔库塞借助“基本压抑 vs 额外压抑”“操作原则”与“俄耳甫斯—纳西索斯原型”，在自动化的现代生产力废墟上论证非压抑性审美文明的历史可能性，并在后记猛烈反击新弗洛伊德学派妥协派。",
+      "attribution": "源自 1950–1951 年华盛顿精神病学学院系列讲座；1955 年 Beacon Press 初版，1966 年作者增撰《政治序言》",
+      "edition": "导论、两大部分共 11 章及后记《批判新弗洛伊德修正主义》（附 1966 年政治序言）；Beacon Press 1955/1966",
+      "source": "https://www.marxists.org/reference/archive/marcuse/works/eros-civilisation/index.htm",
+      "catalog": "https://plato.stanford.edu/entries/marcuse/",
+      "readingNote": {
+        "title": "全书导读：全书正文几乎不提“马克思”名字，为什么学者仍公认它是一部彻底的马克思主义社会批判巨著？",
+        "summary": "正处于麦卡锡主义冷战高压时期的 1955 年美国，马尔库塞巧妙地把“资本主义剥削”“异化劳动”和“阶级统治”全盘内化翻铸进精神分析范畴里，把心理学本身变成了历史政治经济学。",
+        "location": "Eros and Civilization, Political Preface (1966), Parts I–II & Epilogue（1955）",
+        "closeReading": "阅读《爱欲与文明》必须同时握紧两端的历史视野：1）**向弗洛伊德“硬核本能论”致敬，反而炮轰弗洛姆等“社会派修正主义者”**（见书末 Epilogue）：弗洛伊德虽然政治保守，却死死咬住“文明建立在血淋淋的本能压抑与悲剧冲突上”不肯美化；反观当时流行的新弗洛伊德学派（霍妮、沙利文与老同事弗洛姆）一味高谈“培养健康人格适应社会爱与合作”，实质是劝病人在病态异化社会里自我修养顺从！；2）**1966 年《政治序言》的沉痛警醒**：十年后再序时马尔库塞坦言，单凭生产力富裕绝不会自动释放爱欲——相反，“丰裕社会”通过导弹军工、消费垃圾与电视轰炸让人们在压抑中感到惬意，把反抗潜能卷进了《单向度的人》的暗影。",
+        "sources": [
+          {
+            "label": "SEP · Herbert Marcuse §4",
+            "url": "https://plato.stanford.edu/entries/marcuse/"
+          },
+          {
+            "label": "Marxists.org · Eros and Civilization (1966 Preface)",
+            "url": "https://www.marxists.org/reference/archive/marcuse/works/eros-civilisation/preface.htm"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "marcuse:work:eros-and-civilization:sec:surplus-repression",
+          "kind": "chapter",
+          "name": "第 1 部第 2–4 章与第 6 章·“基本压抑”“额外压抑”与“操作原则”",
+          "title": "《爱欲与文明》第 1 部第 2–4 章与第 6 章·“基本压抑”“额外压抑”与“操作原则”",
+          "location": "Part I Chs. 2–4 & Part II Ch. 6（Beacon Press 1955:21–105, 129–139）",
+          "text": "第 1 部揭开弗洛伊德元心理学深处隐含的历史张力：弗洛伊德断言人类必须放弃**快乐原则**、屈从于严酷的**现实原则**（因物质匮乏而必须延宕满足、忍受苦工），否则文明就会崩塌。然而马尔库塞一针见血地指出，弗洛伊德把人类本能压抑当成了永恒生物铁律，错把历史上某一特定社会支配形态等同于普遍人性！据此在第 2 章提出全书最核心的双概念区分：（1）**基本压抑**（basic repression）——任何人类群体为了维系共同生存与起码合作而必需的适量本能节制；（2）**额外压抑**（surplus-repression）——由阶级支配和等级特权额外强加的过度性欲与肉体压榨。驱动当代额外压抑的，正是名为**操作原则**（performance principle）的资本主义现实原则形式：个体价值完全按其在冷酷竞争性商品生产体制中的效率输出排序，性欲被狭隘锁死在生殖器单一区域以便全身变成顺从的工具化劳动力；而第 6 章更指出，现代自动化早使“物质稀缺”成为过时的政治恐吓借口。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/marcuse/works/eros-civilisation/ch01.htm",
+          "readingNote": {
+            "title": "精读要点：操作原则如何让统治变成“非人格的行政管理”，并引发福柯“性压抑假说”之争？",
+            "summary": "父母与暴君的个人面孔逐渐隐退在公司KPI与官僚系统背后，“非人格化的超我”使人自发追求体系指派的欲望，这一洞见在二十年后遭遇了福柯的著名反诘。",
+            "location": "Ch. 2 (p. 35, 45–46), Ch. 4 (pp. 96–105 论超我非人格化) & Ch. 6 (pp. 129–139)",
+            "closeReading": "精读此组章节必理清两条二十世纪思想主线交锋：1）**超我不再需要暴君父亲（p. 98）**：在早年弗洛伊德那里，超我源于俄狄浦斯期对父亲权威的内化反叛；晚期资本主义通过精密专业分工、企业规章与消费广告消解了具体人格父亲权威，让“整个生产装置本身成了自动运转的匿名超我”；2）**与福柯《性史》第一卷的直接交锋**：1976 年福柯点名批马尔库塞（参见《权力的眼睛》p. 59 与《知识的意志》pp. 17–49），指称把权力想象成只会从上往下“审查压抑原始欲念”太过天真，其实权力正是通过不断诱导人谈论性、给快感命名分类来积极生产欲望——但平心而论，马尔库塞在《爱欲与文明》恰恰已深刻察觉制度如何主动塑造“一个人以为是自己想要的欲望”，并在《单向度的人》进一步提出“压抑性去升华”。",
+            "sources": [
+              {
+                "label": "SEP · Herbert Marcuse §4.2 & §4.4",
+                "url": "https://plato.stanford.edu/entries/marcuse/"
+              },
+              {
+                "label": "Marxists.org · Eros and Civilization Ch. 1",
+                "url": "https://www.marxists.org/reference/archive/marcuse/works/eros-civilisation/ch01.htm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "marcuse:work:eros-and-civilization:sec:orpheus-utopia",
+          "kind": "chapter",
+          "name": "第 2 部第 7–10 章·幻想、俄耳甫斯与纳西索斯原型及“满足的理性”",
+          "title": "《爱欲与文明》第 2 部第 7–10 章·幻想、俄耳甫斯与纳西索斯原型及“满足的理性”",
+          "location": "Part II Chs. 7–10（Beacon Press 1955:140–221；尤 Ch. 8 & Ch. 10）",
+          "text": "第 2 部由诊断跃入解放乌托邦的哲学建构。第 7 章《幻想与乌托邦》重估弗洛伊德心理结构中唯一拒绝向操作原则低头的**幻想（Phantasy）**功能：梦境、艺术与童话保存了“原初自我尚未被迫向工具劳动缴械”的幸福记忆，因而恰恰在现实主义眼里看似“不切实际的幻想”，掌握着比平庸日常事实更深的历史真理。第 8 章推出颠覆西方文明英雄谱系的文化原型对比：现代支配文明的图腾是忍受苦役、盗火征服自然的劳苦英雄**普罗米修斯**；而一种非压抑性文明则呼唤**俄耳甫斯（Orpheus）与纳西索斯（Narcissus）**——前者以竖琴歌声令暴戾自然与百兽归于和解静谧，后者并非浅薄自恋狂而是打破主体征服客体二元对抗、与万物镜像交融的沉思愉悦。经第 9 章借助康德第三批判与席勒《审美教育书简》奠定自由游戏形式后，第 10 章大胆构想一旦废除额外压抑、缩短异化劳动，受局限的狭义“性欲（sexuality）”将重新散播全身并升华为爱护整个世界与他人的广义**爱欲（Eros）**，使劳动自身转化为游戏，锻造出理性（Logos）与欲求（Eros）和解的**满足的理性（rationality of gratification）**。",
+          "editorialPassage": true,
+          "reference": "https://www.marxists.org/reference/archive/marcuse/works/eros-civilisation/index.htm",
+          "readingNote": {
+            "title": "精读要点：消除“泛性主义纵欲”误读——为什么马尔库塞说真正的“爱欲解放”反而会限制赤裸性攻击与占有欲？",
+            "summary": "他所提倡的绝非商业消费式的快感泛滥（那在《单向度的人》里反被痛斥为“压抑性去升华”），而是把被压缩在窄小生殖快感里的生命能量重新扩散为美感、友谊与非支配性创造力。",
+            "location": "Ch. 7 (140–158), Ch. 8 (159–171), Ch. 9 (172–196) & Ch. 10 (197–221)",
+            "closeReading": "精读第 8–10 章应抓紧两项关键哲理辨析：1）**“自我升华（self-sublimation）”vs 强制去升华（Ch. 10, pp. 206–215）**：传统文明要求压制感官快感才能产生崇高精神文化；马尔库塞逆转这一关系，指出只有当劳苦苦工不再消耗尽生命力、身体重新找回多形感官愉悦能力时，爱欲才会“自发升华”出持久的社会团结、审美创造乃至对死亡本能破坏力的驯化；2）**部分女性主义与后代批判理论对本书的反思**（参见 SEP §8）：部分女性主义学者批评第 1–3 章仍不加反思沿用弗洛伊德父权“原始部落杀父”神话、并在“男性化攻击 vs 女性化包容”二元隐喻中残存性别本质主义，而晚年马尔库塞本人也在 1974 年《马克思主义与女性主义》积极吸纳激进女权对自身前作的补充。",
+            "sources": [
+              {
+                "label": "SEP · Herbert Marcuse §4.3 & §4.5",
+                "url": "https://plato.stanford.edu/entries/marcuse/"
+              },
+              {
+                "label": "SEP · Sigmund Freud",
+                "url": "https://plato.stanford.edu/entries/freud/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "marcuse:work:one-dimensional-man",
       "title": "单向度的人",
-      "aliases": [],
+      "aliases": [
+        "One-Dimensional Man",
+        "单向度的人：发达工业社会意识形态研究"
+      ],
       "year": "1964",
       "maturity": "deep",
-      "description": "20 世纪 60 年代影响最广的社会批判著作，诊断技术合理性、消费主义与实证主义思维如何共同封锁社会的变革维度。",
-      "source": "https://www.marxists.org/ebooks/marcuse/one-dimensional-man.pdf",
-      "readingNote": null,
+      "description": "二十世纪六十年代新左派运动影响最广泛深远的批判理论名著，副题《发达工业社会意识形态研究》。面对冷战高峰期东西方工业体制借助核威慑、大众消费与媒体洗脑缔造出的惊人“社会凝聚力”，全书从社会控制、语言封闭、技术合理性哲学根基一直解剖到替代性解放前景，指出原本应借“否定性批判维度”照亮历史潜能的人类精神已被削平为服从既定消费与管理秩序的“单向度存在”。",
+      "edition": "导论与三大部共十章（Part I Chs. 1–4；Part II Chs. 5–7；Part III Chs. 8–10）；Beacon Press 1964",
+      "source": "https://www.marcuse.org/herbert/pubs/64onedim/odmcontents.html",
+      "catalog": "https://www.marxists.org/ebooks/marcuse/one-dimensional-man.pdf",
+      "readingNote": {
+        "title": "全书导读：为什么说“单向度”并不意味着毫无矛盾的和谐，而是一场“理性自身与奴役合谋”的历史危机？",
+        "summary": "书首即坦承全书贯穿一条无解撕裂：一方是极其擅长通过高产消费“遏制质变”的庞然体制，另一方是早已孕育出彻底废除苦役的物质技术条件却遭封锁的解放潜能。",
+        "location": "One-Dimensional Man, Introduction & Parts I–III（1964:ix–xvii, 1–257）",
+        "closeReading": "全书三大部环环相扣、绝不能只停留在第 1 章“消费批判”的浅层印象：第 1 部解剖社会与政治层面的同化（虚假需要、两党同质化政治宇宙、性商品化与大众传播语言阉割）；第 2 部直捣更深层的思想史病灶——拆解现代科学操作主义（operationalism）与战后英美日常语言分析哲学（如赖尔与奥斯汀式只顾纠偏“日常正确用法”、把批判历史维度放逐为“范畴谬误”的思维方式），证明**技术合理性本身就是政治统治意识形态**；第 3 部则在表面绝望之底坚守“历史替代的契机”，提出唯有用颠覆性价值观重构科学技术的方向（而非砸毁机器），才可能由被排除在福利盛宴之外的边缘群体点燃“大拒绝”。",
+        "sources": [
+          {
+            "label": "SEP · Herbert Marcuse §5–7",
+            "url": "https://plato.stanford.edu/entries/marcuse/"
+          },
+          {
+            "label": "Marcuse.org · One-Dimensional Man Contents",
+            "url": "https://www.marcuse.org/herbert/pubs/64onedim/odmcontents.html"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "marcuse:work:one-dimensional-man:sec:false-needs",
           "kind": "chapter",
-          "name": "舒适的不自由与虚假需要",
-          "title": "《单向度的人》舒适的不自由与虚假需要",
-          "location": "第1章「控制的新形式」",
-          "text": "马尔库塞指出，发达工业社会并不单靠赤裸暴力维持秩序，而是通过广告、商品满足与看似多元的选择把社会控制内化为个体的“虚假需要”，使人乐于认同自身所受的奴役。",
+          "name": "导论与第 1 章·舒适的不自由与虚假需要",
+          "title": "《单向度的人》导论与第 1 章·舒适的不自由与虚假需要",
+          "location": "导论与第 1 章《控制的新形式》（Beacon Press 1964:1–18）",
+          "text": "全书开篇第一句即震耳发聩：**“一种舒适、平顺、合理、民主的不自由正统治着发达工业文明，这是技术进步的标志。”**与十九世纪血汗工厂的赤裸暴力不同，当代资本主义通过高度生产率源源不断向普通劳动者提供汽车、分期付款住宅、电视机与琳琅满目的货架“自由选择”，使阶级对抗的尖锐痛感被物质丰裕麻醉。马尔库塞据此提出**“真实需要”（true needs）与“虚假需要”（false needs）**的严峻区分：凡是特定社会权力利益从外部灌输给个体、目的在于延续辛劳、侵略性、痛苦与非正义的欲望（如无止境追逐换代商品、按照广告标准渴望消费与嫉妒攀比）皆属虚假需要；哪怕当事人觉得“这些就是我自己的意愿并从中获得了满足”，也无法证明其真理性——因为当奴隶连做主人的能力都被剥夺时，**“被灌输进内心的自由选择并未能废除主人或奴隶本身”**，人们仅仅是在自己的汽车与厨房设备里找到了被体制装配好的灵魂。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://www.marcuse.org/herbert/pubs/64onedim/odm1.html",
+          "readingNote": {
+            "title": "精读要点：谁有权替别人判断什么是“虚假需要”？直面“家长制精英主义”指控的深层回应",
+            "summary": "自由主义与后世学者常质疑“只有哲学家懂真实需要、大众全是被洗脑蠢货”暗含专制危险；马尔库塞第 1 章末尾其实正面回答了这个苛刻反问。",
+            "location": "Ch. 1 New Forms of Control（1964:4–12）",
+            "closeReading": "精读第 1 章关键在直面他自己承认的“循环悖论”（1964:6–8）：1）究竟由谁来裁定真假需要？马尔库塞并未把答案交给某个哲学王独裁者——他坦承**归根到底必须由个人自己来回答，但前提是他们真正挣脱了日复一日被广告、生存恐惧与信息垄断驯化的状态而获得了自主判断条件**！；2）在最低物质底线之上（充足的营养、衣物、住房与医疗是无须争议的绝对真实需要），批判理论并不是要替他人开出清教徒苦行清单，而是揭破所谓“消费者主权”神话：如果民众只能在十个几乎同质的汽车品牌和两个共享冷战军工底线的政党之间二选一，那并非自由，而是受控替代品的假自由。",
+            "sources": [
+              {
+                "label": "Marcuse.org · Ch. 1 New Forms of Control",
+                "url": "https://www.marcuse.org/herbert/pubs/64onedim/odm1.html"
+              },
+              {
+                "label": "SEP · Herbert Marcuse §5",
+                "url": "https://plato.stanford.edu/entries/marcuse/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "marcuse:work:one-dimensional-man:sec:closed-discourse",
+          "kind": "chapter",
+          "name": "第 3–4 章·“压抑性去升华”与话语宇宙的封闭",
+          "title": "《单向度的人》第 3–4 章·“压抑性去升华”与话语宇宙的封闭",
+          "location": "Chs. 3–4（Beacon Press 1964:56–120）",
+          "text": "第 3 章剖析高层文化与性禁忌在当代遭遇的诡异宿命：**“压抑性去升华”（repressive desublimation）**。过去伟大艺术（如福楼拜或波德莱尔）之所以具有反叛颠覆力，正因它借高度升华的形式与丑陋现实保持刺痛的距离，成为指向“另一重生活”的不幸意识；当代社会不再禁止性感广告或先锋古典名著，而是把它们统统打成平价口袋书、性感消费品与商场背景音，用即时局部感官释放代替全面社会解放——表面“脱敏开放”，实则把最锋利的批判毒牙拔掉，令人丧失“不幸意识”。第 4 章《话语宇宙的封闭》追踪同一机制如何锁死公共语言：**操作主义（operationalism）与功能性缩略语**（如“自由世界”“防御性先发打击”“洁净核弹”）强行将概念含义缩窄为现存体制的固定操作流程；凡试图质疑“美国民主制度自身是否真正民主”的追问都会在语法上显得格格不入，矛盾对立词（如“洁净炸弹”）竟在日常新闻里和平共处，思想失去超越现存事实的“二元张力”。",
+          "editorialPassage": true,
+          "reference": "https://www.marcuse.org/herbert/pubs/64onedim/odm4.html",
+          "readingNote": {
+            "title": "精读要点：对比阿多诺“文化工业”与马尔库塞“压抑性去升华”——为什么今天“什么都能说、什么都能买”反而更难推翻秩序？",
+            "summary": "当色情、叛逆摇滚和马克思头像都能变成利润丰厚的货架商品，体制不再需要粗暴禁书，直接把否定姿态变成消费品本身。",
+            "location": "Ch. 3 (pp. 56–83) & Ch. 4 The Closing of the Universe of Discourse (pp. 84–120)",
+            "closeReading": "精读第 3–4 章会强烈感受到《单向度的人》在二十一世纪信息社会的惊人预见：1）**“脱敏开放反而巩固压抑”**：性解放若仅仅停留在提高消费刺激与把身体商品化，非但没有解放广义爱欲，反而缩小了爱欲的升华广度，使人更顺从于枯燥劳作后的廉价补偿快感；2）**“奥威尔式新话”的民主日常版（Ch. 4, pp. 87–104）**：不同于专制社会赤裸禁言，发达传媒把矛盾命题焊接成不可质疑的固定搭配词组，并借“个性化亲切称呼”（如广告直呼“你的报纸”“你的银行”）遮蔽结构鸿沟，甚至在民意调查与实证语言分析中消除“本质/现象”“应然/实然”的批判裂隙。",
+            "sources": [
+              {
+                "label": "Marcuse.org · Ch. 4 Closing of Universe of Discourse",
+                "url": "https://www.marcuse.org/herbert/pubs/64onedim/odm4.html"
+              },
+              {
+                "label": "SEP · Herbert Marcuse §5",
+                "url": "https://plato.stanford.edu/entries/marcuse/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "marcuse:work:one-dimensional-man:sec:tech-rationality",
+          "kind": "chapter",
+          "name": "第 5–7 章·技术合理性、支配逻辑与单向度哲学批判",
+          "title": "《单向度的人》第 5–7 章·技术合理性、支配逻辑与单向度哲学批判",
+          "location": "Part II Chs. 5–7（Beacon Press 1964:123–199）",
+          "text": "第 2 部深入科学与哲学的认识论腹地，把全书的社会学观察升华为严密的哲学批判。针对流行信条“科技本身只是中立无辜的刀斧，好坏全看拿刀的人是谁”，第 6 章在胡塞尔与海德格尔“世界设计筹划”的启发下掷出惊世反论：**“技术的概念自身就是一种政治历史筹划，支配逻辑早已被设计进现代技术合理性（technological rationality）与科学方法论的形式架构内部。”**从伽利略将自然全面数学化、把目的价值剔除出科学真理域开始，自然与人类就一起被预设为纯粹可供量化测算、分解重组与控制支配的赤裸材料——因此当技术被当作客观中立的唯一标准时，“技术合理性本身已转变为政治统治的新型合法性意识形态”。第 5 章与第 7 章进而正面迎战当代分析哲学（尤维特根斯坦《哲学研究》式与牛津日常语言学派），斥责其把哲学自我阉割成只帮日常表达消除困惑的治疗师，等于公开向单向度日常语言缴械投降。",
+          "editorialPassage": true,
+          "reference": "https://www.marcuse.org/herbert/pubs/64onedim/odm6.html",
+          "readingNote": {
+            "title": "精读要点：从海德格尔《技术的追问》到哈贝马斯《作为“意识形态”的技术与科学》——科技本身真有阶级性或“支配先验”吗？",
+            "summary": "第 6 章构成了法兰克福学派内部最著名的“马尔库塞 vs 哈贝马斯”大论战核心：马尔库塞呼唤一种解放自然的“新科学/新技术”，哈贝马斯却指出人类劳动对自然的技术控制无法被沟通理性取代。",
+            "location": "Ch. 5 (123–143), Ch. 6 (144–169 论科技政治先验), Ch. 7 (170–199 评分析哲学)",
+            "closeReading": "精读第 2 部需掌握两大关键脉络：1）**对海德格尔“座架（Gestell）”的历史唯物主义改造（Ch. 6）**：马尔库塞借鉴了老师海德格尔关于现代科学先天把世界看成待摆布能源（Standing-reserve）的洞见，但拒绝海氏将其归因于某种神秘的“存在天命”，明确追究这种“以控制为前提的认知先验”如何与资本主义利润扩张、国家安全机器互相咬合；2）**1968 年哈贝马斯的针锋相对**：哈贝马斯在献给马尔库塞七十寿辰的《作为“意识形态”的技术与科学》中提出著名商榷——科学改造自然的工具规则根植于人类物种共同劳动的生存结构，并非某个历史阶级随手可换的意识形态；问题不在于“科学自身需要变成与花草聊天的新科学”，而在于避免技术工具规则侵入并殖民了本应靠民主商议解决的政治生活世界。",
+            "sources": [
+              {
+                "label": "Marcuse.org · Ch. 6 Technological Rationality",
+                "url": "https://www.marcuse.org/herbert/pubs/64onedim/odm6.html"
+              },
+              {
+                "label": "SEP · Herbert Marcuse §6",
+                "url": "https://plato.stanford.edu/entries/marcuse/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "marcuse:work:one-dimensional-man:sec:great-refusal",
+          "kind": "chapter",
+          "name": "第 8–10 章·替代方案的契机、“解放的灾难”与大拒绝",
+          "title": "《单向度的人》第 8–10 章·替代方案的契机、“解放的灾难”与大拒绝",
+          "location": "Part III Chs. 8–10（Beacon Press 1964:203–257）",
+          "text": "第 3 部在高度压缩的反抗现实面前冷静评估转型微光。第 8 章强调真正的哲学批判必须恢复超越实证经验的历史**普遍概念**（如“人类”“美”“正义”——它们之所以具有力量，恰恰因为尚未被任何现存社会完全兑现）。第 9 章勾勒一旦社会真正走上“技术重建”（将科学技术从制造毁灭武器、浪费性消费品转向消除全球饥饿与劳役，重塑人类与自然非支配关系）时将会引发的制度震撼（“解放的灾难”——意指现有全部既得利益与虚假生活方式必将随之瓦解）。第 10 章结尾并不假装开出必胜药方：由于有组织的发达工业工人阶级在很大程度上已成既得体制的“保守协从者”，微弱的历史希望或许只能寄望在繁荣外围挣扎的**“被排斥者与局外人底层”（the substratum of the outcasts and outsiders）**——包括受种族压迫的少数族裔、被剥削的失业者与觉醒的知识反叛者——即便明知胜算渺茫，依然向这套整体性游戏发出彻底的**“大拒绝”（The Great Refusal）**，末尾援引瓦尔特·本雅明名言作结：“只是为了那些不抱希望的人，希望才赐予我们。”",
+          "editorialPassage": true,
+          "reference": "https://www.marcuse.org/herbert/pubs/64onedim/odm10.html",
+          "readingNote": {
+            "title": "精读要点：从“放弃传统工人阶级中心论”到 1968 年“新左派导师”的戏剧性历史回响",
+            "summary": "正统左派痛骂第 10 章“背叛无产阶级革命主体”，却恰恰是这段寄望边缘人、黑人民权与学生反抗的预言，在四年后 1968 年的巴黎五月风暴与美国反战学潮中被全面点燃。",
+            "location": "Ch. 8 (203–224), Ch. 9 (225–246) & Ch. 10 Conclusion (247–257)",
+            "closeReading": "精读结局三章有助于准确把握马尔库塞在二十世纪马克思主义史上的独特位置：1）**对“替代性历史主体”的现实主义转向**：马尔库塞绝非厌恶工人，他在第 10 章明确说明“从客观结构上看，被统治者依然掌握着维持或停摆庞大机器的潜在力量，只是这种潜在性遭虚假需要暂时封冻了”；当主要矛盾在消费中心暂时被安抚时，反抗就必然先在未被消费福祉收编的群体（种族隔离底层、殖民地民族解放阵线、拒绝沦为技术螺丝钉的青年）爆发；2）**“绝望中的希望”之伦理骨气**：末段引述本雅明对《亲和力》的评语，既拒斥廉价进步必胜论，也绝不投降，把批判理论确立为向不可能之可能坚守证词的抵抗实践。",
+            "sources": [
+              {
+                "label": "Marcuse.org · Ch. 10 Conclusion",
+                "url": "https://www.marcuse.org/herbert/pubs/64onedim/odm10.html"
+              },
+              {
+                "label": "SEP · Herbert Marcuse §7",
+                "url": "https://plato.stanford.edu/entries/marcuse/"
+              }
+            ]
+          }
         }
       ]
+    },
+    {
+      "id": "marcuse:work:repressive-tolerance",
+      "title": "压抑性容忍",
+      "aliases": [
+        "Repressive Tolerance"
+      ],
+      "year": "1965/1968",
+      "maturity": "guided",
+      "description": "收入马尔库塞与罗伯特·保罗·沃尔夫、巴林顿·摩尔合著文集《纯粹容忍批判》（1965，1968 年增补《后记》）的名篇。文章尖锐拷问自由主义言论自由神话：在财阀媒介垄断话语通道、制度不平等根深蒂固的社会里，“不加区分地对进步与反动、和平诉求与军国煽动赋予同等形式容忍”，实质上只是巩固既得暴政的“压抑性容忍”；要恢复容忍的解放本义，必须实行向受压迫反抗力量倾斜、同时撤回对系统性仇恨与暴力煽动之宽容的“鉴别性/解放性容忍”。",
+      "attribution": "论文收录于 Robert Paul Wolff, Barrington Moore Jr. & Herbert Marcuse 合著《纯粹容忍批判》（A Critique of Pure Tolerance, 1965；1968 年增补《后记》）",
+      "edition": "Beacon Press 1965/1968；后重印于 Douglas Kellner 编全集 Vol. 3",
+      "source": "https://www.marcuse.org/herbert/pubs/60spubs/65repressivetolerance.htm",
+      "readingNote": {
+        "title": "导读提示：为什么《压抑性容忍》成了马尔库塞生平遭遇自由派与保守派围攻最猛烈的政治名文？",
+        "summary": "自由派谴责他为“左翼思想审查与暴民堵嘴”开绿灯；而马尔库塞反问：在天天用电视与预算合法化越战燃烧弹的体制下，单靠对等辩论规则究竟是在保护言论自由，还是在保护压倒性的不对称宣传机器？",
+        "location": "Repressive Tolerance（1965:81–117；1968 Postscript:117–123）",
+        "closeReading": "读此文切忌断章取义而要把握其前提条件与严格张力：马尔库塞承认约翰·密尔《论自由》在推翻专制神权的十八世纪曾经是彻底进步的；问题在于当代“中立容忍”预设了一个实际上根本不存在的前提——“所有公民拥有大致平等的辨别信息能力与发声渠道”。当寡头传媒每天灌输战争合理性与消费盲从时，弱势群体发出的零星抗议与强权宣传享受“形式平等”，注定毫无还手之力；然而他在结尾呼吁撤回对右翼暴行宽容及提出“教育专政”隐患，也确实引发了包括哈贝马斯在内的学者对谁有权担任“鉴别审查者”的严重警惕。",
+        "sources": [
+          {
+            "label": "Marcuse.org · Repressive Tolerance (Full Text)",
+            "url": "https://www.marcuse.org/herbert/pubs/60spubs/65repressivetolerance.htm"
+          },
+          {
+            "label": "SEP · Herbert Marcuse §5",
+            "url": "https://plato.stanford.edu/entries/marcuse/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "marcuse:work:essay-on-liberation",
+      "title": "论解放",
+      "aliases": [
+        "An Essay on Liberation"
+      ],
+      "year": "1969",
+      "maturity": "guided",
+      "description": "1968 年巴黎五月风暴与全球抗议浪潮激荡下的昂扬短论，被视为《单向度的人》的肯定性续篇。面对青年世代拒绝消费诱饵与殖民战争的“大拒绝”，马尔库塞提出社会彻底变革不仅要改换生产资料所有权，更必须在人的“生物性基质”（即感知、欲求与排斥暴虐的本能倾向）深处培育出一种以生命本能压倒侵略毁灭本能的“新感性”（the new sensibility），从而实现从审美解放向政治重建的跨越。",
+      "edition": "四章（序言、超越表现原则的生物基础、新感性、越轨亚文化与政治转型）；Beacon Press 1969",
+      "source": "https://www.marxists.org/reference/archive/marcuse/works/1969/essay-liberation.htm",
+      "readingNote": {
+        "title": "导读提示：为什么说 1969 年“新感性”既接续《爱欲与文明》，又直接通向马尔库塞晚年对女性主义与生态政治的拥抱？",
+        "summary": "如果在革命者自己的感知器官与男性气质里依然留存着对支配、竞争和暴力的崇拜，哪怕夺取了政权，旧统治模式仍会卷土重来——这就是《论解放》最犀利的告诫。",
+        "location": "An Essay on Liberation（1969；尤 Preface ix–x & Ch. 2 The New Sensibility）",
+        "closeReading": "本书虽篇幅精悍却完成了关键转折：在 1968 年后，马尔库塞不仅不再孤立地盼望边缘底层苦大仇深的造反，更从嬉皮反文化、生态意识与随后兴起的妇女解放运动中看到了“革命在欲望和感官层面的预先演练”（例如他 1974 年在斯坦福大学讲演《马克思主义与女性主义》，盛赞妇女解放运动是颠覆父权侵略性、以“接纳性与非暴力滋养”改造社会总体的最具潜质革命力量）。",
+        "sources": [
+          {
+            "label": "Marxists.org · An Essay on Liberation",
+            "url": "https://www.marxists.org/reference/archive/marcuse/works/1969/essay-liberation.htm"
+          },
+          {
+            "label": "SEP · Herbert Marcuse §7–8",
+            "url": "https://plato.stanford.edu/entries/marcuse/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "marcuse:work:aesthetic-dimension",
+      "title": "审美之维",
+      "aliases": [
+        "The Aesthetic Dimension",
+        "Die Permanenz der Kunst",
+        "审美之维：马克思主义美学批判"
+      ],
+      "year": "1977/1978",
+      "maturity": "guided",
+      "description": "马尔库塞辞世前夕完成的压卷美学专著（1977 年德文版题为《艺术的永恒性：反对某种马克思主义美学》，1978 年英文版大幅扩写定名为《审美之维》）。全书反驳正统马克思主义美学将艺术生硬还原为阶级出身反映、要求文艺充当宣传鼓动工具的教条，提出“艺术品的激进政治潜能恰恰根植于其自身审美形式的自律疏离”，并惊人地替表面属于“资产阶级传统”的波德莱尔、歌德、拉辛与卡夫卡辩护，与老友阿多诺在彼岸殊途同归。",
+      "attribution": "1977 年以德文 Die Permanenz der Kunst 在慕尼黑 Hanser 出版社首发，1978 年作者亲自修订扩写为英文 The Aesthetic Dimension",
+      "edition": "五节正文及序言；Beacon Press 1978；Suhrkamp Schriften Bd. 9",
+      "source": "https://www.marcuse.org/herbert/pubs/70spubs/78InterviewAesthDim.htm",
+      "readingNote": {
+        "title": "导读提示：一生追求直接政治实践的马尔库塞，为什么临终却在《审美之维》高调捍卫“远离现实的自律艺术形式”？",
+        "summary": "他并没有退回“为艺术而艺术”的象牙塔，而是得出与阿多诺《美学理论》高度共振的结论：恰恰因为艺术不肯迁就既定现实语言，它的形式断裂才永远控诉着苦难与未曾兑现的幸福。",
+        "location": "The Aesthetic Dimension: Toward a Critique of Marxist Aesthetics（1978:ix–xiii, 1–73）",
+        "closeReading": "精读此压轴小书应注意两点精微之处：1）**对“社会主义现实主义”与“政治宣传艺术”的决绝告别**：即便是一出在阶级立场上完全正确的戏剧，只要它的语言和人物模式完全停留在日常平庸现实的规则内，就毫无革命力可言；相反，那些看似与街头革命毫无关系的经典悲剧或抒情诗，通过把爱欲、死亡、时间与孤独凝练为不可被既成社会吞噬的**审美形式（aesthetic form）**，反而保存了任何具体政治胜利都无法彻底抹平的人类深层创伤与超越渴望；2）**“艺术不能改变世界，但可以改变即将改变世界的人的意识与冲动”**（1978:32–33）——全书以对“内在于一切现实胜利之中的苦难记忆”的敬意画下马尔库塞哲学人生的句点。",
+        "sources": [
+          {
+            "label": "Marcuse.org · 1978 Interview on The Aesthetic Dimension",
+            "url": "https://www.marcuse.org/herbert/pubs/70spubs/78InterviewAesthDim.htm"
+          },
+          {
+            "label": "SEP · Herbert Marcuse §2",
+            "url": "https://plato.stanford.edu/entries/marcuse/"
+          }
+        ]
+      },
+      "sections": []
     }
-  ],
-  "themeRelations": []
+  ]
 }
