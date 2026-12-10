@@ -12,17 +12,72 @@
   "era": "twentieth",
   "domain": "ethics",
   "maturity": "deep",
-  "summary": "当代最具影响力的性别理论家与政治伦理哲学家。承接波伏娃、福柯、奥斯汀言语行为理论与德里达解构思路，巴特勒在《性别麻烦》中提出“性别操演性”理论，论证性别并非内在稳定本质，而是通过规范约束下的反复言行表演所塑造的效果，并在后期拓展至身体脆弱性、可哀悼生命与非暴力集会伦理。",
+  "summary": "当代全球最具影响力的性别酷儿理论家与政治伦理哲学家。早年深耕二十世纪法国哲学对黑格尔的接收，随后熔铸波伏娃、福柯权力话语、奥斯汀言语行为理论、德里达“可引述性”与精神分析忧郁理论，在《性别麻烦》与《重要的身体》中颠覆“生理性别自然先在、社会性别后天附着”的传统二分，揭示“性别操演”乃规范约束下的反复物质化生产；21 世纪以来转向身处暴力框架下的“脆弱生命”“可哀悼性”、街头身体集会与激进非暴力伦理。",
+  "scopeNote": "巴特勒的学术思想鲜明呈示出从大陆哲学研究向酷儿颠覆、言语政治再到全球非暴力伦理的三次扩域：① **法国黑格尔主义研究起点（1987）**：博士论文改写出版之首著《欲望的主体：二十世纪法国哲学中的黑格尔主义反思》（1987，1999 再版），深入追踪科耶夫、伊波利特、萨特、拉康、德勒兹与福柯如何持续角力于黑格尔“欲望与承认”问题；② **性别操演、主体臣服与言说政治高峰期（1990–1997）**：1990 年凭《性别麻烦》（1999 年附极具价值的反思性再版序言）一举奠基酷儿理论；1993 年发表《重要的身体》回应“忽视肉体物质性”质疑并详释德里达可引述性与拉康阳具想象；1997 年同期推出讨论黑格尔/尼采/弗洛伊德/阿尔都塞询唤机制的《权力的精神生活》，及讨论仇恨言论与奥斯汀施为性言语的《易怒的言辞》（2000 年续著《安提戈涅的主张》重审亲属法则）；③ **后 9·11 脆弱性、伦理自我与街头集会政治期（2004 至今）**：接连推出《脆弱的生命》（2004）、《解除性别》（2004）、对话阿多诺与列维纳斯的《给出自己的说明》（2005）、《战争的框架》（2009）、哈佛大学发表转化的《走向集会操演理论》（2015）以及《非暴力的力量》（2020），将酷儿可居性追问拓展至跨国反战与平等互依政治。",
   "source": "https://plato.stanford.edu/entries/feminism-gender/",
+  "additionalSources": [
+    {
+      "label": "SEP · Continental Feminism（大陆女性主义与巴特勒专节）",
+      "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+    },
+    {
+      "label": "SEP · Feminist Perspectives on the Body（身体物质化与规范评析）",
+      "url": "https://plato.stanford.edu/entries/feminist-body/"
+    },
+    {
+      "label": "SEP · Feminist Perspectives on Power（主体臣服与赋权论）",
+      "url": "https://plato.stanford.edu/entries/feminist-power/"
+    },
+    {
+      "label": "SEP · Recognition（黑格尔承认理论在当代性别伦理中的转化）",
+      "url": "https://plato.stanford.edu/entries/recognition/"
+    },
+    {
+      "label": "UC Berkeley · Judith Butler 官方教席主页",
+      "url": "https://rhetoric.berkeley.edu/people/judith-butler/"
+    }
+  ],
+  "corpus": {
+    "note": "英文原著主要散见四大权威学术及左翼出版社：Routledge 刊行《性别麻烦》（1990；1999 十周年序言版）、《重要的身体》（1993；2011 Routledge Classics）与《易怒的言辞》（1997）；Stanford UP 刊行《权力的精神生活》（1997）；Verso 刊行《脆弱的生命》（2004）与《战争的框架》（2009）；Columbia UP 与 Fordham UP 分别刊行《欲望的主体》（1987）、《安提戈涅的主张》（2000）与《给出自己的说明》（2005）；Harvard UP 刊行《走向集会操演理论》（2015）。中文通行宋素凤译《性别麻烦》、郭劼/张生等译《权力的精神生活》《脆弱的生命》《战争的框架》及何磊/刘小枫等主编学术选译本。",
+    "references": [
+      {
+        "label": "SEP · Feminist Perspectives on Sex and Gender",
+        "url": "https://plato.stanford.edu/entries/feminism-gender/"
+      },
+      {
+        "label": "SEP · Continental Feminism",
+        "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+      },
+      {
+        "label": "SEP · Speech Acts（言语行为与操演性渊源）",
+        "url": "https://plato.stanford.edu/entries/speech-acts/"
+      },
+      {
+        "label": "UC Berkeley · Judith Butler Faculty Page",
+        "url": "https://rhetoric.berkeley.edu/people/judith-butler/"
+      }
+    ]
+  },
+  "keywords": [
+    "性别操演性",
+    "异性恋矩阵",
+    "身体物质化",
+    "可引述性与重新赋义",
+    "主体臣服与忧郁",
+    "脆弱性与可哀悼性",
+    "身体集会与非暴力伦理"
+  ],
   "featuredWorkTitles": [
-    "性别麻烦",
-    "脆弱的生命"
+    "性别麻烦：女性主义与身份的颠覆",
+    "重要的身体：论“性”的话语界限",
+    "脆弱的生命：哀悼与暴力的力量",
+    "战争的框架：生命何时可被哀悼？"
   ],
   "themes": [
     {
       "id": "butler:theme:performativity",
-      "title": "性别操演性与异性恋矩阵",
-      "guide": "不存在先于性别表达的内在“真实性别核心”；正如波伏娃所说女人是“变成”的，性别是在强制性规范下经由身体姿态、装扮与话语的不断重复“操演”出来的效果，而重复中的错位恰恰蕴含颠覆规范的可能。",
+      "title": "性别操演性、异性恋矩阵与主体颠覆",
+      "guide": "直击“生理性别（sex）自然不变、社会性别（gender）后天建构”的传统二元前提，巴特勒主张就连看似最纯粹的生物性别分类本身也是在话语规范（“异性恋矩阵”）下被生产出来的效果。借尼采“行为背后没有行为者”与奥斯汀施为性言语理论，指出性别并非由内在真我表现出来的，而是在强制性规范下借由姿态、言谈与服饰的风格化重复“操演”出的实体假象——戏仿错位恰在重复内部孕育颠覆潜能。",
       "workIds": [
         "butler:work:gender-trouble",
         "butler:work:bodies-that-matter"
@@ -30,20 +85,57 @@
     },
     {
       "id": "butler:theme:subjection-materiality",
-      "title": "身体物质化与主体臣服机制",
-      "guide": "澄清性别操演绝非“每天早上随心挑件衣服穿”的自由意志选择，而是规范权力使某些身体得以被承认为“有意义的身体”并同时排斥另一些身体的历史物质化过程。",
+      "title": "身体物质化、可引述性与主体臣服机制",
+      "guide": "针对将操演性曲解为“每日早上自由挑选性别戏服”的唯意志论误读，巴特勒在《重要的身体》与《权力的精神生活》详密辩明：性别操作受到极严厉的规范制裁与“贱斥域（abject）”排斥，是借由德里达式的持续“引述”（citationality）使某些身体获得物质合法性、另一些被放逐为不可见幽灵的长期历史化过程；主体的能动性恰恰诞生于被阿尔都塞式权力“询唤并臣服（assujettissement）”的痛苦折返之中。",
       "workIds": [
-        "butler:work:bodies-that-matter"
+        "butler:work:bodies-that-matter",
+        "butler:work:psychic-life-of-power"
       ]
     },
     {
       "id": "butler:theme:precarious-life",
-      "title": "脆弱性、可哀悼生命与非暴力伦理",
-      "guide": "肉身的相互依赖与易受伤性是全人类共享的基本境况，但政治框架人为分配了谁的生命“值得哀悼”、谁的生命被视作无足轻重；伦理与民主集会正建立在平等承认所有生命的脆弱性之上。",
+      "title": "脆弱性、框架认识论与可哀悼生命政治",
+      "guide": "“9·11”事件后，巴特勒转向思考为什么某些人群的死亡引发举国国丧与纪念碑，而另一些在战火和边境遭受剥夺的生命连死亡都无法被算作“损失”。她区分普遍肉身相互暴露的本体论“脆弱性”（precariousness）与政治制度人为分配的“易危性”（precarity），揭露视觉摄影与军事政治“框架”如何预先划定“谁算有资格被哀悼的人类”。",
       "workIds": [
         "butler:work:precarious-life",
         "butler:work:frames-of-war"
       ]
+    },
+    {
+      "id": "butler:theme:speech-assembly-nonviolence",
+      "title": "言辞重新赋义、街头身体集会与非暴力伦理",
+      "guide": "从《易怒的言辞》将德里达解构引入语言政治、论证仇恨侮辱词何以被受污名群体反手夺用（如“酷儿”一词的“重新赋义” resignification），到《走向集会操演理论》探讨广场街头并肩发抖的身体共聚本身即先于开口言说的集体操演政治要求，巴特勒最终建构起立基于众生互依而非自私个体主权的激进非暴力平等伦理。",
+      "workIds": [
+        "butler:work:excitable-speech",
+        "butler:work:assembly",
+        "butler:work:frames-of-war"
+      ]
+    }
+  ],
+  "themeRelations": [
+    {
+      "from": "butler:theme:performativity",
+      "to": "butler:theme:subjection-materiality",
+      "label": "深化辩正",
+      "note": "《性别麻烦》因变装（drag）隐喻遭误读为“轻飘飘的自由换装表演”；《重要的身体》与《权力的精神生活》随即补全规范强制下的物质化沉淀机制与精神内化伤口，把能动性钉回历史权力内部。"
+    },
+    {
+      "from": "butler:theme:subjection-materiality",
+      "to": "butler:theme:precarious-life",
+      "label": "存在论延展",
+      "note": "既然连个体身份都必须依靠他者言语与规范框架才得以维系成可理解的身体，人就自始至终暴露在他人之手下——“脆弱的生命”把这层语言依附性推广为战火与暴力下的政治互依伦理。"
+    },
+    {
+      "from": "butler:theme:precarious-life",
+      "to": "butler:theme:speech-assembly-nonviolence",
+      "label": "民主抗争转化",
+      "note": "政治制造的“易危性”与排斥并不只让人悲泣哀悼；当被划为“不可哀悼”的脆弱身体共同走上广场现身集会，脆弱性本身就化为抗议体制与要求可居生活（livable life）的操演力量。"
+    },
+    {
+      "from": "butler:theme:performativity",
+      "to": "butler:theme:speech-assembly-nonviolence",
+      "label": "概念扩域",
+      "note": "早期的“性别操演”借重奥斯汀施为语言和个体肢体反复；《易怒的言辞》与《集会理论》进一步把操演性从个体言辞拓展为复数肉身联合行动（plural performativity）。"
     }
   ],
   "works": [
@@ -51,57 +143,449 @@
       "id": "butler:work:gender-trouble",
       "title": "性别麻烦：女性主义与身份的颠覆",
       "aliases": [
-        "性别麻烦"
+        "性别麻烦",
+        "Gender Trouble: Feminism and the Subversion of Identity"
       ],
       "year": "1990",
       "maturity": "deep",
-      "description": "酷儿理论与当代性别哲学的里程碑，质疑传统女性主义预设统一“女性主体”的政治基础，系统提出性别操演性理论。",
-      "readingNote": null,
+      "description": "二十世纪末震动性别研究、女性主义与大陆哲学的分水岭经典（1990 年 Routledge 初版，1999 年十周年纪念版附极具反思性的重要新序言）。全书正面挑战以固定统一“女性主体”为前提的身份政治，融合波伏娃、列维-斯特劳斯、弗洛伊德、拉康与福柯，拆解“生理性别/社会性别”二分幻觉并系统创立“性别操演性”理论。",
+      "edition": "1990/1999 年新序与三章正文及结语；Routledge 1999 版（Ch. 1: 3–44; Ch. 2: 45–100; Ch. 3: 101–180）",
+      "source": "https://plato.stanford.edu/entries/feminism-gender/",
+      "catalog": "https://rhetoric.berkeley.edu/people/judith-butler/",
+      "readingNote": {
+        "title": "全书导读：巴特勒在 1999 年新序如何交代写作《性别麻烦》的政治初衷——让性别少一点恐怖，让边缘生命得以呼吸？",
+        "summary": "许多学术读者把该书读成抽象难懂的法国理论汇编，1999 年序言却坦率告白：此书生发自作者成长于八十年代美国酷儿社群时对“谁的性别算合乎正常人资格”的切肤焦灼。",
+        "location": "Gender Trouble（1999 Preface & Chs. 1–3; Routledge 1999:vii–xxviii, 3–189）",
+        "closeReading": "全书严密的三章布局呈现从“哲学主体系谱批判”到“结构/精神分析解码”再到“身体政治实践”的阶梯推进：第 1 章破题，质问如果女性主义的政治代表权必须建立在“女性有某种共同不变的核心本质”上，那就必然会重演白人中产异性恋女性对跨性别者、有色人种与女同性恋的二次排斥，且用波伏娃与福柯拆解“sex（前话语生理底板）”本就是“gender”的回溯投射；第 2 章深入虎穴，逐一解剖列维-斯特劳斯的乱伦禁忌与弗洛伊德、拉康隐含的“异性恋矩阵”与同性依恋禁止机制；第 3 章则穿过克里斯蒂娃、维蒂格（Monique Wittig）及福柯对双性人巴尔宾（Herculine Barbin）的阅读，在结语落实到借由变装（drag）的戏仿重复瓦解天然身份神话。",
+        "sources": [
+          {
+            "label": "SEP · Feminist Perspectives on Sex and Gender §3",
+            "url": "https://plato.stanford.edu/entries/feminism-gender/"
+          },
+          {
+            "label": "SEP · Continental Feminism §1 & §4",
+            "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+          }
+        ]
+      },
       "sections": [
+        {
+          "id": "butler:work:gender-trouble:sec:subjects-of-sex-gender",
+          "kind": "chapter",
+          "name": "第 1 章·批判“女性”统一主体与“生理性别/社会性别”幻觉",
+          "title": "《性别麻烦》第 1 章·批判“女性”统一主体与“生理性别/社会性别”幻觉",
+          "location": "Ch. 1 Subjects of Sex/Gender/Desire（Routledge 1999:3–44）",
+          "text": "第 1 章直指经典女性主义政治哲学最深藏的矛盾：如果女性主义以为必须先定义一个稳固统一的“女性主体”才能去争取平权代表，却忽视了**法律和政治语言从来不是中立反映现成主体，而是通过排除边界来秘密生产出它声称自己只是在保护的那个“主体”**（引用福柯“司法权力生产性”原则）。继而对“生理性别（sex）是自然白纸、社会性别（gender）是文化涂绘”的经典波伏娃式区分发出激进颠倒：**如果社会性别是借以赋予一切身体“男女归属”的文化话语装置，那么把生理性别标定为“前话语的自然底板”这一动作本身，恰恰就是社会性别政治制造出的最强悍幻觉——生理性别一直就已经是社会性别了！**（Routledge 1999:10–11）巴特勒由此破除“实体形而上学”（metaphysics of substance）：在性/性别/欲望被强制拧成一条线性因果链（即**强制性异性恋**规范）之前，根本不存在什么稳定居中的“男女本质核心”。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/feminism-gender/",
+          "readingNote": {
+            "title": "精读要点：从波伏娃“女人不是天生的”到巴特勒彻底取消“前话语自然生理性别”",
+            "summary": "许多读者把巴特勒第 1 章误读为“否认人体长着染色体会流血会生病”；其实她的靶子是“把生物解剖事实当成规定男女心理欲望单一归属的自然律法依据”。",
+            "location": "Ch. 1 §§i–vi（Routledge 1999:3–44；评波伏娃与伊里加雷 11–18；实体形而上学 22–34）",
+            "closeReading": "精读第 1 章须握紧两条精密的哲学辨析：1）**对波伏娃与伊里加雷的双重拆解（pp. 12–18）**：波伏娃虽喊出“变成女人”，但在《第二性》中仍不免预设了一位在文化之前“自由挑选或承受处境”的萨特式中性普适主体（这反而让伊里加雷质疑“中性人其实暗暗以男性为蓝本”）；巴特勒同时批判伊里加雷把阴性差异封神为语言之外绝对他者的危险，主张在“可理解性”的强制规则内部追查男女二分本身是怎么被造出来的；2）**尼采“行动背后没有行动者（there is no 'being' behind doing）”（p. 33）**：这是全书最著名的哲学移用——并没有一个本来躲在面具后面早已是“女人”或“男人”的灵魂在演戏，恰好是在日复一日的性别动作演出之中，人们事后倒果为因地幻构出了“一定有个内在本质性别在驱动这些行为”的实体错觉。",
+            "sources": [
+              {
+                "label": "SEP · Feminist Perspectives on Sex and Gender §3.3",
+                "url": "https://plato.stanford.edu/entries/feminism-gender/"
+              },
+              {
+                "label": "SEP · Simone de Beauvoir",
+                "url": "https://plato.stanford.edu/entries/beauvoir/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "butler:work:gender-trouble:sec:heterosexual-matrix",
+          "kind": "chapter",
+          "name": "第 2 章·“异性恋矩阵”：重审列维-斯特劳斯与弗洛伊德性别忧郁",
+          "title": "《性别麻烦》第 2 章·“异性恋矩阵”：重审列维-斯特劳斯与弗洛伊德性别忧郁",
+          "location": "Ch. 2 Prohibition, Psychoanalysis, and the Production of the Heterosexual Matrix（Routledge 1999:45–100）",
+          "text": "第 2 章深入解剖人类学结构主义与精神分析何以暗中把**异性恋矩阵**（heterosexual matrix——强制要求身体解剖、社会性别身份与异性性欲望三者严丝合缝对齐的文化网格）伪装成先于历史的超验法律。首先针对**列维-斯特劳斯**与**拉康**，指出他们把乱伦禁忌与“父之名/阳具象征”绝对神圣化，不仅压抑了一切可改变的亲属历史可能性，更悄悄藏起了一条甚至比乱伦禁忌更为古老、隐秘的“**对同性性依恋的禁忌**”！继而重读**弗洛伊德**《哀悼与忧郁》及《自我与本我》第 3 章（“自我是被抛弃爱欲对象的沉淀”）：在文化强制要求儿童必须无条件放弃对同性父母或同性的原初爱欲之后，由于这种丧失根本不允许被公开哀悼承认，孩子被迫把失去的那份同性爱欲吞入体内转化为僵硬的**同性性别认同**（男孩通过绝不允许哀悼自己曾爱过父亲的痛苦，反过来“变成像父亲那样的男人”）——稳定的男女“异性恋身份”，竟然是以普遍的**性别忧郁**（gender melancholy）为秘密黏合剂！",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/femapproach-continental/",
+          "readingNote": {
+            "title": "精读要点：为什么说传统的“异性恋男性气质”，其实是“从未获准哭出来的失去之爱”之忧郁墓碑？",
+            "summary": "巴特勒颠覆性地将弗洛伊德在《自我与本我》第 3 章轻描淡写放下的“正反双重俄狄浦斯情结”线索追到底，证明异性恋绝不是天性，而是对双性恋/同性依恋施以政治失忆的伤口。",
+            "location": "Ch. 2 §§i–v（Routledge 1999:45–100；列维-斯特劳斯与拉康 48–72；弗洛伊德忧郁 73–91）",
+            "closeReading": "精读第 2 章能够直接看透巴特勒与法国三大理论巨擘的深层交锋：1）**针对“象征律超验不可动摇论”的破壁**：拉康派常辩护说“阳具（Phallus）不是生物阴茎（penis），而是代表普遍匮乏的象征能指”；巴特勒锐利反问——只要这套象征律依旧规定男性必须“拥有”它而女性必须“成为”它、并且把任何僭越性别秩序的政治要求一概斥为“引起精神病（psychosis）的父之名崩溃”，象征律就依然在为现状父权异性恋提供免死金牌；2）**“禁令并不压抑早已存在的纯欲望，而是亲手生产出它所宣称禁止之物”（Ch. 2 §v, pp. 93–100）**：结合福柯对“压抑假说”的批判，指出把乱伦或同性恋描述为“在法律之前沉睡的野性天堂”同样是结构主义的自我神话——权力禁令恰恰在划定界线的同一刻制造了受禁止欲望的特定面貌。",
+            "sources": [
+              {
+                "label": "SEP · Continental Feminism §4",
+                "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+              },
+              {
+                "label": "SEP · Jacques Lacan §2.3",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              }
+            ]
+          }
+        },
         {
           "id": "butler:work:gender-trouble:sec:gender-performativity",
           "kind": "chapter",
-          "name": "性别作为反复操演的效果",
-          "title": "《性别麻烦：女性主义与身份的颠覆》性别作为反复操演的效果",
-          "location": "第1章、第3章第4节",
-          "text": "巴特勒借尼采“行为背后没有行为者”与言语行为理论，论证性别认同不是行动的原因，而是不断受规训的风格化身体重复所制造出来的实体假象。",
+          "name": "第 3 章与结语·福柯身体铭刻、变装戏仿与性别操演性",
+          "title": "《性别麻烦》第 3 章与结语·福柯身体铭刻、变装戏仿与性别操演性",
+          "location": "Ch. 3 §§ii, iv & Conclusion（Routledge 1999:119–189；尤 163–189）",
+          "text": "第 3 章第 2 节专门剖析**福柯**编辑出版的十九世纪法国双性人《埃尔居利娜·巴尔宾回忆录》，揭露福柯自身《性史》首卷与晚年随笔之间的细微矛盾——当福柯把巴尔宾被医学登记前那段雌雄同居时光浪漫化为“快乐的 limbo（无身份悬空乐土）”时，几乎忘了恰是规范语言本身创造了她的边缘悲剧。紧接着第 4 节《身体铭刻、操演颠覆》推出全书最负盛名的**性别操演性（gender performativity）**完整界定：性别既不是先在生物躯体的透明流露，也不是可一笔勾销的文字幻想，而是**“透过受规训的风格化身体重复动作（stylized repetition of acts）制造出来的持久化政治效果”**（Routledge 1999:179）。正如**变装（drag）**舞台表演所揭穿的那样：变装并不是对某个所谓“原版真实女人”的拙劣仿造；相反，变装恰恰暴露了一切日常自以为“正宗自然”的男女规范其实同样是在无原件拷贝中的模仿！全书结语呼吁以**颠覆性戏仿重复**从“必须依赖同一性主体才能反抗”的旧政治牢笼中解放出来。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/foucault/",
+          "readingNote": {
+            "title": "精读要点：彻底辨明“变装（drag）作为操演范本”与“每天早上挑件衣服换个新性别”之天壤之别",
+            "summary": "“变装”在《性别麻烦》里被用来撕破“正宗原版性别”的幻象——它说明“原本”自身就是一种模仿（a copy of a copy），绝不代表个体可以脱离规范惩罚随时自由发明性别。",
+            "location": "Ch. 3 §ii Foucault/Herculine (119–135); §iv Bodily Inscriptions (163–180); Conclusion (181–190)",
+            "closeReading": "细读第 3 章终段与 1999 年自省序言须避开当代大众消费文化常见误读：1）**操演（performativity）≠ 舞台随意表演（performance）**：在 1990 年初版里，“performative”这个词容易让人想起剧院演员下班可以卸妆；巴特勒在 1999 年序言（与 1993 年《重要的身体》）反复澄清：性别规范是出生时就被医学诊断“是个女孩！”那句施为性宣告强行降临在你身上的持续规训，你根本找不到“后台卸妆间”，颠覆只能在“既然不得不重复这套规范、就在不得不执行的重复过程中不小心歪斜、戏仿、使其失灵”的间隙中发生；2）**“变装并非天生就是激进革命的”**（1999 Preface xxii）：有些商业喜剧或厌女变装秀反而加固性别刻板印象；变装唯有在暴露出“解剖生理身体、性别认同与外在装扮之间原本就不存在必然对应”的那一瞬，才具有去自然化的哲学力量。",
+            "sources": [
+              {
+                "label": "SEP · Michel Foucault",
+                "url": "https://plato.stanford.edu/entries/foucault/"
+              },
+              {
+                "label": "SEP · Feminist Perspectives on Sex and Gender §3.3",
+                "url": "https://plato.stanford.edu/entries/feminism-gender/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "butler:work:bodies-that-matter",
       "title": "重要的身体：论“性”的话语界限",
-      "aliases": [],
+      "aliases": [
+        "Bodies That Matter: On the Discursive Limits of 'Sex'"
+      ],
       "year": "1993",
+      "maturity": "deep",
+      "description": "正面回应针对《性别麻烦》“忽视肉身痛感与物理物质性”排山倒海质疑的理论精作。书名英文双关“重要/算数的身体”与“物质化成形的身体（bodies that materialize）”，巴特勒融汇亚里士多德、柏拉图《蒂迈欧篇》、弗洛伊德、拉康及德里达的符号“可引述性”（citationality）与阿尔都塞询唤机制，有力阐明肉身“物质性”并非独立于权力的死硬砖块，而是规范历经长期强迫重复沉淀凝结的过程。",
+      "edition": "导论、两编共八章（Part I Chs. 1–4；Part II Chs. 5–8）；Routledge 1993（pp. 1–288）",
+      "source": "https://plato.stanford.edu/entries/feminist-body/",
+      "catalog": "https://rhetoric.berkeley.edu/people/judith-butler/",
+      "readingNote": {
+        "title": "全书导读：当批评者敲着桌子问“难道癌症、分娩和死肉身体也是话语编出来的吗？”，巴特勒究竟怎么答？",
+        "summary": "《重要的身体》导论开宗明义幽默地回击了这种“敲桌子实在论”质问：承认物理存在从不等于承认“我们用来判定某具身体属于合法男人/女人的规范性界线也是天然给定的”。",
+        "location": "Bodies That Matter, Preface & Introduction（Routledge 1993:ix–xii, 1–23）",
+        "closeReading": "读本书重点必须破除“话语建构＝用嘴把骨头吹出来”的荒唐稻草人：巴特勒在《导论》与第 1 章精细论证——没有一个人否认痛苦、死亡、生老病死的肉体实存；真正的关键在于，**任何指认与触摸身体材质的动作都不可能赤裸裸逃开语言和规范矩阵（即什么部位算性感、什么是“健康完整”器官、什么身体算“值得爱与重要 matter”）**！书中所设第 2 章（专拆拉康《阳具的意指》并推出“女同性恋阳具”挪用）、第 4 章（剖解酷儿纪录片《巴黎在燃烧》中的种族与阶级重演矛盾）以及第 8 章《批判性的酷儿》（融合德里达“可引述性”与阿尔都塞“询唤”解释“酷儿”一词如何由辱骂转为赋权），全都是为了把“操演性”彻底锚定回残酷的规范权力与排斥边缘之中。",
+        "sources": [
+          {
+            "label": "SEP · Feminist Perspectives on the Body",
+            "url": "https://plato.stanford.edu/entries/feminist-body/"
+          },
+          {
+            "label": "SEP · Feminist Perspectives on Sex and Gender §3",
+            "url": "https://plato.stanford.edu/entries/feminism-gender/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "butler:work:bodies-that-matter:sec:materialization-citationality",
+          "kind": "chapter",
+          "name": "导论与第 1 章·“物质化”、被排斥的“贱斥域”与德里达可引述性",
+          "title": "《重要的身体》导论与第 1 章·“物质化”、被排斥的“贱斥域”与德里达可引述性",
+          "location": "Introduction & Ch. 1 Bodies That Matter（Routledge 1993:1–55）",
+          "text": "针对把操演性看作唯心“语言随心造物”或“自由选衣柜”的批评，导论与第 1 章果断舍弃“社会建构论（仿佛有个抽象工匠在捏塑料）”一词，代之以动态过程概念——**物质化（materialization）**：即“随着时间推移不断重复而逐渐固定下来、最终呈现出‘边界、稳固性与表层物质感’之假象的规范权力过程”（Routledge 1993:9）。支撑这一过程的是**德里达**（《签名 事件 语境》）的符号**可引述性**（citationality / iterability）：当产房接生医生喊出“是个女孩！”时，他并非在客观描述一个物理既成事实，而是在把那个婴儿强行纳入一条漫长且必须不停重演的规范引述链条中；唯有不断依照既往性别规范进行“引述”，主体才获准成为有资格说话、有份量（matter）的“合法之人”。与此同时，这一合法性必然要制造出一片不可思议、令规范人类恶心并拒不承认的**“贱斥域”（abject，借克里斯蒂娃并政治化）**——作为维系“正常身体”边界所需的外部阴暗废墟。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/feminist-body/",
+          "readingNote": {
+            "title": "精读要点：从“产房里的一声喊叫”到“为什么需要不断重演规范正暴露了规范本身的脆弱？”",
+            "summary": "如果生理性别真是一块永不动摇的自然花岗岩，社会为什么需要从婴儿出生起、经由小学排队、婚姻法律直至老年装束，日复一日焦虑地逼着你去重复确认它？",
+            "location": "Introduction（1–23）& Ch. 1（27–55；重读柏拉图《蒂迈欧篇》chora 与亚里士多德质料/形式）",
+            "closeReading": "精读导论与第 1 章藏着极深的哲学史考古工夫：1）**重查“Matter（质料/物质）”一词在古希腊的性别政治史（Ch. 1, pp. 31–55）**：在拉丁语 *materia* 隐含“母体（mater）”之词源和柏拉图《蒂迈欧篇》“容受器（chora）”及亚里士多德“形式（男性主动理念）vs 质料（女性被动容器）”之间，“物质”从来就不是纯中性的物理哲学词汇，西方第一哲学一开始就把女性身体与不被赋予独立理念理性的原始质料捆绑在了一起；2）**“引述权力的二重性”**：任何法规之所以具有权威（哪怕产房医生的宣告），不靠医生个人像上帝一样的神奇意志，而靠他正在**引述**背后千万年积淀的习惯与法律惯例——恰恰因为权威必须依赖无限次被反复引述和拷贝才能存活，每一次重复在时间上的传递都必然带着发生错位、脱稿和变形（re-signification）的缝隙。",
+            "sources": [
+              {
+                "label": "SEP · Feminist Perspectives on the Body",
+                "url": "https://plato.stanford.edu/entries/feminist-body/"
+              },
+              {
+                "label": "SEP · Jacques Derrida",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "butler:work:bodies-that-matter:sec:lesbian-phallus-queer",
+          "kind": "chapter",
+          "name": "第 2、8 章·“女同性恋阳具”挪用与《批判性的酷儿》重塑询唤",
+          "title": "《重要的身体》第 2、8 章·“女同性恋阳具”挪用与《批判性的酷儿》重塑询唤",
+          "location": "Ch. 2 The Lesbian Phallus（57–91）& Ch. 8 Critically Queer（223–242）",
+          "text": "第 2 章正面交锋弗洛伊德《论自恋》《自我与本我》（身体自我）及拉康《镜像阶段》《阳具的意指》：既然拉康派再三宣称**阳具（Phallus）**绝不是肉体器官阴茎（penis），而是代表普遍缺失与意指能力的可转移象征能指，那么凭什么“阳具”恰恰总要和男性解剖阴茎死死绑定、永远剥夺女性及非规范性身体的象征占有权？巴特勒提出极具挑衅性的**“女同性恋阳具”（lesbian phallus）**概念——故意揭破阳具权威本就是一种可被替代、可在不同身体部位之间游移的“形态学想象投射”（morphological imaginary），借着悖论性接管阳具能指，把拉康的“特权固定能指”拉回可动摇的历史场域！终章第 8 章《批判性的酷儿》则重撰**阿尔都塞**的街头警察“询唤”场景（“喂，那个人！”）与德里达可引述性：当保守法庭或街头暴徒高喊带有羞辱与规训杀伤力的“Queer!”（怪胎/酷儿）去呼喊并钉死某个身体时，受斥者并没有发明新词汇，而是反身转身应答、接过这个原本带有伤疤的辱骂能指并倒转其历史用法——证明政治能动性恰恰诞生于对伤人呼喊的批判性二次引用之中。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/althusser/",
+          "readingNote": {
+            "title": "精读要点：从阿尔都塞街头警察“询唤”到“Queer”一词如何在伤痛历史上绝地翻盘",
+            "summary": "为什么在二十世纪末“Queer”这个曾经最毒辣的恐同脏话能转化为全世界最富批判锐气的理论与社会运动大旗？秘密全在于“语词可脱离最初恶意语境而发生重新赋义”。",
+            "location": "Ch. 2（57–91；身体痛苦与形态想象 59–65；拉康批判 72–91）& Ch. 8（223–242）",
+            "closeReading": "精读第 2、8 章能够最直观地把握巴特勒如何将最枯燥的语言哲学转化为炙热的生存抗争：1）**对拉康“阳具中心特权”的精准绝杀（Ch. 2, pp. 84–91）**：拉康在文章里一面说阳具只能借助自身“遮蔽”（veiled）才有效力、与生物阴茎无关，一面又把男性阉割焦虑建立在“仿佛真有块东西可能会被割掉”的视觉想象对照上；巴特勒直接把这句承诺推到极限——如果能指果真可脱离单一生理部位，那胳膊、眼神、手势乃至女同性恋欲望中的任何意指部位都可以夺用阳具之位，彻底拆穿“单一解剖特权能指”的神话；2）**“批判性的酷儿”的自我警醒（Ch. 8, pp. 227–230）**：巴特勒在全书结尾甚至预见到了“酷儿”一词日后本身也可能会退化为排斥跨性别、有色人种或老年人的僵硬新身份牌子，因此坚决强调“酷儿”永远应当保持为对任何身份闭合不断发起反问的临时批判场域。",
+            "sources": [
+              {
+                "label": "SEP · Louis Althusser §3.5",
+                "url": "https://plato.stanford.edu/entries/althusser/"
+              },
+              {
+                "label": "SEP · Jacques Lacan §2.3",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "butler:work:psychic-life-of-power",
+      "title": "权力的精神生活：臣服理论",
+      "aliases": [
+        "权力的精神生活",
+        "The Psychic Life of Power: Theories in Subjection"
+      ],
+      "year": "1997",
       "maturity": "guided",
-      "description": "回应针对《性别麻烦》忽视肉身物质性的批评，结合德里达“可引述性”阐明规范如何通过长期重复塑造身体的物质边界。",
-      "readingNote": null,
+      "description": "打通早期政治哲学、精神分析与后结构主体理论的核心枢钮专著（Stanford UP 1997）。系统追踪**臣服（subjection / assujettissement）**的根本悖论——主体何以不仅从外部遭到权力的压制，更在内里恰恰依靠对支配自身之权力的激情依恋才得以成形与存续。全书六章纵横重读黑格尔“苦恼意识”、尼采“负罪良心”、弗洛伊德“忧郁”与“超我”、福柯“灵魂作为身体监狱”以及阿尔都塞“主体询唤”。",
+      "edition": "导论与六章正文（Ch. 1 黑格尔主奴/苦恼意识; Ch. 2 尼采与弗洛伊德; Ch. 3 福柯与精神分析; Ch. 4 阿尔都塞询唤; Ch. 5 性别忧郁; Ch. 6 弗洛伊德社会性）；Stanford UP 1997",
+      "source": "https://plato.stanford.edu/entries/feminist-power/",
+      "readingNote": {
+        "title": "全书导读：如果权力的压力全在外面，人怎么会对支配自己的那套秩序产生了深沉的热情依恋？",
+        "summary": "这就是阿尔都塞“询唤”最难解的地方：为什么街上警察大喊一声“喂！”，路人就会心甘情愿自责般地转过身来回答？",
+        "location": "The Psychic Life of Power（Stanford UP 1997；尤 Ch. 4 评阿尔都塞 106–131）",
+        "closeReading": "精读此书第 1–4 章能彻底补全福柯与阿尔都塞留下的心理学黑箱：1）**福柯为何不谈心理内在性？**：福柯《规训与惩罚》宣称“灵魂是身体的监狱”，却避谈外部规训怎么变成了主体的自我惩罚热情；巴特勒借黑格尔《精神现象学》“主奴转为苦恼意识”、尼采《道德的谱系》与弗洛伊德《自我与本我》揭示——权力向内部折返转弯（the turn），把原初向外追寻承认与存活的婴儿依恋（passionate attachment）吸纳改造成自我良心的严苛审判；2）**第 4 章改写阿尔都塞“大主体/警察询唤”（pp. 106–131）**：阿尔都塞把路人转身画得几乎完美无缺（仿佛一喊就中），而巴特勒结合宗教召叫与良知悖论论证——人为了获得可承认的社会存在地位，宁可拥抱哪怕带有贬损性的罪责称呼（“是的，我就是那个犯错者/异性恋者/嫌疑人”），却也正因为这种重复折返依赖着心理能量的持续再投入，才可能出现“错答、拒绝转身或以幽灵身份反诘法律”的抵抗裂隙。",
+        "sources": [
+          {
+            "label": "SEP · Feminist Perspectives on Power",
+            "url": "https://plato.stanford.edu/entries/feminist-power/"
+          },
+          {
+            "label": "SEP · Louis Althusser §3.5",
+            "url": "https://plato.stanford.edu/entries/althusser/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "butler:work:excitable-speech",
+      "title": "易怒的言辞：操演性的政治",
+      "aliases": [
+        "Excitable Speech: A Politics of the Performative"
+      ],
+      "year": "1997",
+      "maturity": "guided",
+      "description": "将言语行为理论直接推入法律政治现场的代表作（Routledge 1997）。针对美国关于校园仇恨言论管制、同性恋从军禁令“不问不说”（Don't Ask, Don't Tell）及色情出版物审查的激烈法理交锋，巴特勒交手奥斯汀、德里达、阿尔都塞与布迪厄，拒绝依靠国家警察审查机器代管语言正义，主张在承认语言“伤人易怒性”（无任何主权者可垄断言语后果）的前提下，通过“反言辞”（counter-speech）与重新赋义展开抗争。",
+      "edition": "导论与四章；Routledge 1997",
+      "source": "https://plato.stanford.edu/entries/speech-acts/",
+      "readingNote": {
+        "title": "导读：为什么“语言确实能伤害人”，巴特勒却坚决反对赋予国家法庭以“言论定罪权”？",
+        "summary": "一旦承认某个侮辱词汇具有“只要说出口就自动达成铁定违法伤害”的绝对主权施为效力，法庭和保守势力反过来最先利用这把审查大刀剪掉边缘社群自己的反抗发声。",
+        "location": "Excitable Speech, Introduction & Chs. 1–4（Routledge 1997）",
+        "closeReading": "全书最犀利的理论贡献在于对**奥斯汀“以言行事（illocutionary）vs 以言取效（perlocutionary）”**以及**德里达《签名 事件 语境》“语境不可穷尽闭合”**的法理改造：1）某些进步法学家（如 Catharine MacKinnon）主张仇恨言论与色情出版如同老板直接开除员工一样，是即刻完成侵害行为的“以言行事”，因此应从宪法第一修正案保护中剔除；2）巴特勒借德里达反击道——没有一条词句能在脱离历史和未来语境流变的情况下保持固定毒药功能！每一句带有伤害历史的语词都是“**易怒的/可兴奋的（excitable）**”，既意味着它总能脱离说话者原本控制去伤人，也意味着它总能在新语境里被倒用、解毒并转化为刺向压迫者的武器（例如“不问不说”政策中军方荒谬地把一句自我告白“我是同性恋”硬算作直接性犯罪行为）。",
+        "sources": [
+          {
+            "label": "SEP · Speech Acts",
+            "url": "https://plato.stanford.edu/entries/speech-acts/"
+          },
+          {
+            "label": "SEP · Continental Feminism",
+            "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+          }
+        ]
+      },
       "sections": []
     },
     {
       "id": "butler:work:precarious-life",
       "title": "脆弱的生命：哀悼与暴力的力量",
       "aliases": [
-        "脆弱的生命"
+        "脆弱的生命",
+        "Precarious Life: The Powers of Mourning and Violence"
       ],
       "year": "2004",
-      "maturity": "guided",
-      "description": "在“9·11”后反思报复政治与审查，将身体脆弱性与公共哀悼转化为跨越国界与身份边界的伦理责任基础。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "二十一世纪政治伦理转折的代表性论文集（Verso 2004），回应“9·11”袭击后美国政府发动反恐战争、设立关塔那摩“无限期拘押”法外黑洞及国内舆论审查。巴特勒借助哀悼丧失体验中显现的“自我向他者彻底敞开”，结合列维纳斯“他者的面容”与阿伦特/阿甘本对主权与法律的反思，论证并非不可侵犯的自主男权主权，恰恰是全人类共享的肉身易受伤性与相互依赖才是反抗无休止暴力复仇的伦理根基。",
+      "edition": "序言与五章长文（1. 解释与开脱; 2. 暴力、哀悼、政治; 3. 无限期拘押; 4. 犹太人与公共批判风险; 5. 脆弱的生命）；Verso 2004（pp. 1–168）",
+      "source": "https://plato.stanford.edu/entries/recognition/",
+      "catalog": "https://rhetoric.berkeley.edu/people/judith-butler/",
+      "readingNote": {
+        "title": "全书导读：从“哀悼使人退缩私宅”到“哀悼恰恰揭穿我们从来就不是独立的个人原子”",
+        "summary": "当亲人逝去或大灾难降临时，哀伤之所以令你突然失语失控，是因为失去的他者根本不是身外一件丢失的家具，而是你之所以成其为“你”的那根关系神经已被生生撕断。",
+        "location": "Precarious Life（Verso 2004:1–151）",
+        "closeReading": "全书五篇文章紧扣“为什么悲痛往往被国家暴力强行拦截并迅速转铸为冷酷军事复仇？”展开：第 1 章直面当时美国主流传媒禁止讨论“恐怖袭击地缘政治成因”（任何试着理解历史渊源的人即刻遭骂为“替恐怖分子开脱”）；第 2 章《暴力、哀悼与政治》和第 5 章《脆弱的生命》构成全书哲学心脏——通过重构精神分析丧失感与列维纳斯“不可杀戮的他者面容”，把肉身互相依存、随时会因他人之手受伤受死这一令人战栗的共通“脆弱性”，提升为跨越国界与性别部落的第一政治原则；第 3 章《无限期拘押》则在与福柯“治理术”及阿甘本“例外状态”对话中，解剖行政官僚如何借恢复“小主权者（petty sovereigns）”生杀裁量权绕过法治，创造出被剥夺人权资格的非人幽灵群体。",
+        "sources": [
+          {
+            "label": "SEP · Recognition",
+            "url": "https://plato.stanford.edu/entries/recognition/"
+          },
+          {
+            "label": "SEP · Continental Feminism §1 & §3",
+            "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "butler:work:precarious-life:sec:mourning-vulnerability",
+          "kind": "chapter",
+          "name": "第 2 章《暴力、哀悼与政治》·丧失关系、他者构成与可哀悼性",
+          "title": "《脆弱的生命》第 2 章·丧失关系、他者构成与可哀悼性",
+          "location": "Ch. 2 Violence, Mourning, Politics（Verso 2004:19–49）",
+          "text": "在“9·11”废墟哀痛尚未落定、美国政府却迅速挥动复仇机器压制反思的时刻，第 2 章发出一声震动人心的提问：**为什么哀悼（mourning）绝不是软弱无用的私人伤感，反而藏着重建政治共同体的第一手经验真相？**巴特勒从失落创伤的现象学经验切入：当你失去所爱之人时，最令人错愕的并不是“我失去了一个外在对象”，而是你忽然茫然不知“如今剩下来的‘我’究竟是谁”——因为在关系之中，**“你”原本就已经参与构成了我自身的呼吸与边界；自我是被关系和丧失所“剥夺自我中心（dispossessed）”的**（Verso 2004:22–28）！既然肉身自出生起便无条件暴露在陌生他人的照料、触摸、凝视与潜在伤害之中，幻想凭坚固边界与导弹绝对封锁孤岛式主权本身即是病态妄想。章末更冷峻质问：“究竟谁算得上真正的人类？谁的生命被算作‘真实的生命’，而谁的葬礼和名字在报纸讣告栏上连半行都不允许存在（即所谓**可哀悼性分布的层级不平等**）？”",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/recognition/",
+          "readingNote": {
+            "title": "精读要点：自由主义政治哲学谈“我是我自己身体和财产的独立主人”；巴特勒却说“我们的身体自始至终都不纯粹属于自己”",
+            "summary": "从洛克式“自我所有权（self-ownership）”到酷儿与黑人艾滋病危机中争取的政治身体：既然政治上的身体暴露意味着公共依赖，把“人权”建立在孤立原子个人基础上注定会掩盖暴力分配。",
+            "location": "Ch. 2（Verso 2004:19–49；《讣告栏与国家可哀悼性》32–39）",
+            "closeReading": "精读第 2 章可见巴特勒如何将早年黑格尔承认理论、艾滋病抗争运动中的“Act Up 公共哀悼”（如把亲友骨灰撒在白宫草坪迫使国家正视被遗忘之死）和国际政治战争悲剧焊接在一起：1）**对自由主义“自主权利个人”的温和而致命的修正（pp. 24–27）**：在争取堕胎自主权或反对性暴力时，“我的身体属于我”当然是不可或缺的法律防线；然而作为第一哲学前提，“身体从来具有不可还原的**公共性**”（它从婴儿降生那一刻起就不得不托付给他人之手，死后也仍受公共礼仪或侮辱暴露影响）；2）**“去真实化”（derealization）的杀人机制（pp. 33–36）**：真正恐怖的战时暴力往往不是“大肆宣扬我们要屠杀这群活人”，而是先借媒体和官方话语彻底抹去敌方平民的姓名、面容和生平故事（将其“去真实化”为没有血肉、不可哀悼的影子）——既然他们从一开始就不算“真实活着的人”，杀戮也就不会被内心觉察为“谋杀”。",
+            "sources": [
+              {
+                "label": "SEP · Recognition",
+                "url": "https://plato.stanford.edu/entries/recognition/"
+              },
+              {
+                "label": "SEP · Feminist Perspectives on the Body",
+                "url": "https://plato.stanford.edu/entries/feminist-body/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "butler:work:precarious-life:sec:indefinite-detention-face",
+          "kind": "chapter",
+          "name": "第 3、5 章·“无限期拘押”、小主权者与列维纳斯“他者面容”伦理",
+          "title": "《脆弱的生命》第 3、5 章·“无限期拘押”、小主权者与列维纳斯“他者面容”伦理",
+          "location": "Ch. 3 Indefinite Detention（Verso 2004:50–100）& Ch. 5 Precarious Life（128–151）",
+          "text": "第 3 章剖析反恐战争时期关塔那摩基地等“无限期拘押”法外营地，借用**福柯**关于现代权力从“老式主权生杀权”转变为“行政管理**治理术**（governmentality）”的分析（并与阿甘本“赤裸生命”对话）：令人震骇的并不是简单倒退回中世纪国王专制，而是行政官员竟直接在**现代官僚治理程序（以行政法令悬置国际日内瓦公约与宪法审查）的机制内部，复活了由各级长官行使任意判断生杀剥夺权的“小主权者”（petty sovereigns）**！第 5 章《脆弱的生命》随即转向**列维纳斯**的“**他者面容**（the face）”伦理：他者的面容并不是一张供摄影机端详的五官照片，而是一种无声却无法回避的伦理呼号——同时揭露出“想要动手消灭他者的绝对诱惑”以及“绝对不可杀戮（Thou shalt not kill）”的道德禁忌本身。正是驻留在这种致命厌恶与护卫脆弱的极度张力中，人文学者、新闻媒介与普通公民才得以打破国家机器以“美化偶像或妖魔恶棍面孔”抹消面容的视觉战争。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/femapproach-continental/",
+          "readingNote": {
+            "title": "精读要点：从列维纳斯“我天生先于自己向陌生他者负有责任”，看巴特勒怎样改写“政治非暴力”",
+            "summary": "传统契约论说：“我没招你惹你，你不打我我就和平”；列维纳斯和巴特勒却说：“即使在我被他人威胁、甚至诱惑着想狠狠摧毁对方之前，他者生命自身的脆弱就已经把和平的责任加在了我肩上。”",
+            "location": "Ch. 3（50–100；福柯治理术与小主权者 56–67）& Ch. 5（128–151；列维纳斯面容 131–145）",
+            "closeReading": "精读第 3、5 章要注意两层紧贴当下政治的精准区别：1）**巴特勒修正福柯（Ch. 3, pp. 52–67）**：福柯曾倾向于把“主权律法模式”看成被近代“生命政治与治理术”逐渐淘汰的历史旧阶段；巴特勒敏锐证实，在反恐紧急状态中，治理术非但没有消灭主权，反而把“法律本身当成随时可以按行政方便拿起来停摆和使用的战术工具”，把未经审判的无限期监禁伪装成常规国家安全行政；2）**“面容”如何被政治海报彻底消解？（Ch. 5, pp. 141–147）**：列维纳斯自己有时甚至忽略了巴勒斯坦人的“面容”；巴特勒则把“面容”去神学化——无论是战时媒体高举“西方被解放女孩揭下面纱”的宣传胜利照，还是把敌首面部画成魔鬼通缉海报，二者虽然一美一丑，却都在用扁平的**偶像化视觉表象（effacement through representation）**杀死那张既令我惊惧又令我心悸的真实脆弱脸庞。",
+            "sources": [
+              {
+                "label": "SEP · Continental Feminism §3",
+                "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+              },
+              {
+                "label": "SEP · Emmanuel Levinas",
+                "url": "https://plato.stanford.edu/entries/levinas/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "butler:work:frames-of-war",
       "title": "战争的框架：生命何时可被哀悼？",
-      "aliases": [],
+      "aliases": [
+        "Frames of War: When Is Life Grievable?"
+      ],
       "year": "2009",
+      "maturity": "deep",
+      "description": "将“可哀悼性”深入推进至认识论“框架”与摄影美学的重大续著（Verso 2009，2010 年再版序）。如果说人类在存在论层面分享着普世肉身依赖，为何现实世界却残酷划出了“值得保护的生命”与“从一开始就仿佛从未真正活过的可弃人口”？巴特勒结合阿多诺、桑塔格与社会存在论，精细辨别普遍“脆弱性（precariousness）”与差异分配的政治“易危性（precarity）”，揭示“框架”如何一边悄悄裁决何者算生命、一边在跨界流转中隐含着自我揭破的裂隙。",
+      "edition": "导论与五章（1. 可生存性、脆弱性、情感; 2. 酷刑与摄影伦理; 3. 性政治、酷刑与世俗时间; 4. 以规范之名拒绝思考; 5. 非暴力的诉求）；Verso 2009（pp. 1–193）",
+      "source": "https://plato.stanford.edu/entries/femapproach-continental/",
+      "catalog": "https://plato.stanford.edu/entries/feminist-power/",
+      "readingNote": {
+        "title": "全书导读：一个“连出生后都不被视作可哀悼的生命”，甚至在死去之前就已经被先验框架宣判为“不可生存”",
+        "summary": "“可哀悼性”（grievability）并不是等人死掉以后才做的一场道德哀思，它是决定国家、医院与法律今天愿不愿意提供医疗、粮食与栖身庇护的**先在生存前提**。",
+        "location": "Frames of War, Introduction & Chs. 1–5（Verso 2009:1–184）",
+        "closeReading": "本书把巴特勒晚期从认识论向政治实践整合的理论推至高度严密之境：导论与第 1 章构建了完整的社会存在论基石——一切有机生命必须在持续的制度与生态网络支撑下才能存续（没有绝对脱离生态与社会条件的自足生命），由此将“认识论框架（frames）”定义为一整套决定了谁能被感受为会流泪疼痛的人、谁只被登记为一串冷冰冰战区“附带损害数字”的知觉规则；第 2–3 章借阿布格莱布监狱虐囚照（并与苏珊·桑塔格《关于他人的痛苦》细密商榷）以及西方大国如何用“我们保护酷儿自由，反衬伊斯兰社会野蛮落后”的“同性恋民族主义（homonationalism）时间观”为帝国入侵洗白；第 5 章更借助克莱因与本雅明正面界定非暴力绝不是温顺投降，而是直面内心杀意冲动却仍选择克制不杀的持续政治斗争。",
+        "sources": [
+          {
+            "label": "SEP · Continental Feminism §3 & §4",
+            "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+          },
+          {
+            "label": "SEP · Feminist Perspectives on Power",
+            "url": "https://plato.stanford.edu/entries/feminist-power/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "butler:work:frames-of-war:sec:grievable-life-frames",
+          "kind": "chapter",
+          "name": "导论与第 1 章·脆弱性/易危性之辨、社会存在论与认识论“框架”",
+          "title": "《战争的框架》导论与第 1 章·脆弱性/易危性之辨、社会存在论与认识论“框架”",
+          "location": "Introduction & Ch. 1 Survivability, Vulnerability, Affect（Verso 2009:1–62）",
+          "text": "巴特勒以极其冷冽精确的一组概念区分奠定全书总纲：**脆弱性**（precariousness）指一切活生生的生命共同分享的基本事实——生命从一开始就需要喂养、屋檐、气候条件与他人的照顾，任何生命都可能突然生病、受伤或被毁，因此**并不存在先脱离社会网络存在的独立个体本体论**；而**易危性**（precarity）则是一个纯粹的**政治诱发状态**（politically induced condition），指特定人群被制度性剥夺社会经济支持网络、刻意暴露在贫困、暴力、无国籍流离与死亡风险中却毫无救济。之所以同情与正义感竟然会选择性失灵，全赖**认识论框架（frames）**在发挥切割作用——正如画框一边框定焦距里的悲痛（如“我们的战士与婴儿”），一边无声把框外遭到轰炸的居民裁切为“恐怖分子屏蔽物或可忽略背景”。然而，框架和“操演规范”一样具有内在悖论：**为了让人不断相信这套战争界线是天然的，框架必须反复到处流传复制（framing），恰是在跨越语境流散（breaking out of the frame）的一瞬暴露了自身人造与伪善！**",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/social-ontology/",
+          "readingNote": {
+            "title": "精读要点：从“将完成时（future anterior）的哀悼”理解为什么“只有如果这个生命死掉将被哀悼，它今天才算真正活着”",
+            "summary": "巴特勒指出，“可哀悼性（grievability）”是一种先于生物存续的“社会先决条件”——凡是死后无人在意的族群，在生前也早已被剥夺了免于饥饿和轰炸的制度保底。",
+            "location": "Introduction（Verso 2009:1–32；尤将来完成时“would have been grieved” 14–15）& Ch. 1（33–62）",
+            "closeReading": "精读导论与第 1 章务必紧扣两项最具哲学穿透力的辨析：1）**对“单纯生命（mere life）”生物本位论的批判（Ch. 1, pp. 15–23）**：某些右翼反堕胎游说常以“只要有一颗受精卵细胞活着就属于神圣生命”做绝对政治武器，却往往对出生后陷入极度饥饿、贫困、枪击与战争难民营的儿童生命冷漠无情；巴特勒正由此痛陈——真正要紧的从来不是剥离一切生态社会托底条件去空谈“生命神圣”，而是建构令所有生命都具备可居条件、若失去便必被深深哀悼的**社会政治互依存在论**；2）**“情感（affect）”如何受框架调控？（pp. 34–54）**：我们总误以为愤怒或厌恶纯粹是个人生理荷尔蒙的直觉爆发，其实“看哪张脸令人动容流泪、看哪张脸让人本能感到威胁”恰恰早已过了一遍视觉框架与政治情感的预先排演。",
+            "sources": [
+              {
+                "label": "SEP · Social Ontology",
+                "url": "https://plato.stanford.edu/entries/social-ontology/"
+              },
+              {
+                "label": "SEP · Continental Feminism §3",
+                "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "butler:work:frames-of-war:sec:photography-nonviolence",
+          "kind": "chapter",
+          "name": "第 2、5 章·战地摄影、桑塔格之争与由依赖生发的非暴力诉求",
+          "title": "《战争的框架》第 2、5 章·战地摄影、桑塔格之争与由依赖生发的非暴力诉求",
+          "location": "Ch. 2 Torture and the Ethics of Photography（63–100）& Ch. 5 The Claim of Non-Violence（165–184）",
+          "text": "第 2 章与**苏珊·桑塔格**的《论摄影》及《关于他人的痛苦》展开细致商榷：桑塔格后期忧虑新闻摄影（哪怕意在反战）如果不配长篇叙事说明，往往只能提供审美震撼却无法替观众真正“解释”战争机制，且镜头总会潜藏猎奇。巴特勒尖锐指出，**照片自身就自带解释性框架在积极参与构成事件现实**——当美国政府要求媒体战地记者“嵌入部队随军采访”（embedded journalism）时，摄像机视角本身就被强行固定成美军瞄准镜的延展；相反，2004 年流传出来的阿布格莱布（Abu Ghraib）虐囚私照正因打破官方“嵌入审查框”而瞬间引爆全球良知震荡，且镜头里士兵带着笑脸的姿势本身就把“施虐者与相机共同建制暴力”这一框架一起拍进了证据链！终章第 5 章提出彻底不同于“纯洁反战道德理想主义”的**非暴力诉求**：绝非天真假装“只要好人本性良善就能拥抱世界和平”，恰恰是因为每个人在极度恐惧与遭受压迫时内心都沸腾着同样强烈的破坏欲（引弗洛伊德与克莱因），**非暴力才成为必须穿过愤怒诱惑而坚持的艰难挣扎（a struggle over aggression）**——即坚决否定“我可以靠把某些人从‘互相依赖的命运网’中抹去来确保自己绝对安全”的致命幻觉。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/femapproach-continental/",
+          "readingNote": {
+            "title": "精读要点：为什么巴特勒认为“非暴力”根本不是一种“纯洁善良的美德”，而是对抗自身报复狂怒的政治操守？",
+            "summary": "把“非暴力”神化为圣人毫无攻击冲动的纯洁天性，反而容易让我们陷入道德自恋；巴特勒主张，非暴力是在明知自己也有伤害他人的毁灭力量时，仍拒绝动用这种暴力抹平互依关系。",
+            "location": "Ch. 2（63–100；嵌入报道 64–66；阿布格莱布虐囚照 75–99）& Ch. 5（165–184）",
+            "closeReading": "精读这两章（并与巴特勒 2020 年专著《非暴力的力量》互参）可把握两个精妙节点：1）**针对“相机只负责拍图、文章才负责解释”的纠偏（Ch. 2, pp. 67–74）**：不仅军事“嵌入报道”控制着相框，而且任何一张战争照片本身就在实施“框架的反复执行”；当军方下达“销毁虐囚照以防损害国家尊严”命令时，正说明照片本身的传播流转（恰如前面“可引述性”）早已背叛了施虐者原先以为可控的战利品私密相框，成为反向控诉整台战争机器的铁证（正如反战诗歌关塔那摩囚犯诗集亦然）；2）**“以攻击对抗攻击”的本雅明式区分（Ch. 5, pp. 176–184）**：不是呼吁受害者在面对杀戮时闭眼挨打，而是严厉区分“出于自我保存和互依平等抵抗的政治抗争”与“把特定人群彻底排除在可哀悼人类之外的毁灭性暴力”。",
+            "sources": [
+              {
+                "label": "SEP · Continental Feminism §3",
+                "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+              },
+              {
+                "label": "UC Berkeley · Judith Butler",
+                "url": "https://rhetoric.berkeley.edu/people/judith-butler/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "butler:work:assembly",
+      "title": "走向集会操演理论",
+      "aliases": [
+        "Notes Toward a Performative Theory of Assembly"
+      ],
+      "year": "2015",
       "maturity": "guided",
-      "description": "剖析视觉与政治认识论框架如何差异化地分配“脆弱性”与“可哀悼性”，提出以平等相互依赖为基石的非暴力政治伦理。",
-      "readingNote": null,
+      "description": "将早年“语言—性别操演性”正式拓宽为“复数身体共聚与民主抗争政治”的晚期力作（Harvard UP 2015，扩充自 2011 年后回应全球占领广场与抗议浪潮之讲演）。当边缘贫困者、无证移民与酷儿社群失去媒体发声与选举话语权时，仅仅肉身走上街道相互肩并肩站立、“暴露各自易受伤的身体”本身，就已经构成一句无需开口言说的最高操演性政治声明——“我们依然在此拒绝被抹消”。",
+      "edition": "导论与六章（含性别政治与易危性、身体联盟与政治空间、批判阿伦特公私二分与对话阿多诺“受损生活”）；Harvard UP 2015",
+      "source": "https://rhetoric.berkeley.edu/people/judith-butler/",
+      "readingNote": {
+        "title": "全书导读：批判阿伦特将“物质温饱身体需要”逐出公共政治的古典界碑，并回应阿多诺“错误生活”命题",
+        "summary": "在阿伦特《人的境况》中，“公共广场公民只顾讲理行动，饥渴照料家务留在私人黑箱”；巴特勒反击：在当代街头抗议里，争取衣食住房庇护的脆弱身体本身正是政治发声的第一战场。",
+        "location": "Notes Toward a Performative Theory of Assembly（Harvard UP 2015；尤 Chs. 2–3, 6）",
+        "closeReading": "本书第 2–3 章与第 6 章集中体现了巴特勒晚年最圆融的学术综合力：1）**对阿伦特《人的境况》的批判性继承（Ch. 2–3）**：巴特勒高度肯定阿伦特提出的“复数性”与“显现空间”（唯有在复数他人之间显现才产生政治空间），却指出阿伦特过度硬把“生物学意义上的饥寒肉身与家政劳动”排除在崇高城邦言行之外——试想如果连人行道、医院、水电庇护所和肉体免于街头暴打都得不到公共保障，“站出来显现”的政治空间又如何撑得起来？街头占领集会在广场搭起帐篷、共同煮饭与互助医疗，恰好把“维持脆弱身体活下去的物质基础设施”变成了民主政治行动本体；2）**第 6 章回应阿多诺《最低限度的道德》第 18 节“错误的生活”**：借阿多诺在《道德哲学问题》的反问，说明个体虽不能凭独善其身过上正确生活，但通过承认自身依赖于“支撑可居世界的复数集会共同体”，脆弱肉身便能在错乱制度裂缝中共同搏出一个尚可存活、值得哀悼的民主空间。",
+        "sources": [
+          {
+            "label": "UC Berkeley · Judith Butler",
+            "url": "https://rhetoric.berkeley.edu/people/judith-butler/"
+          },
+          {
+            "label": "SEP · Hannah Arendt",
+            "url": "https://plato.stanford.edu/entries/arendt/"
+          }
+        ]
+      },
       "sections": []
     }
-  ],
-  "themeRelations": []
+  ]
 }

@@ -12,38 +12,125 @@
   "era": "twentieth",
   "domain": "mind",
   "maturity": "deep",
-  "summary": "法国结构主义精神分析大师。高举“回到弗洛伊德”旗帜，拉康把索绪尔语言学、列维-斯特劳斯结构人类学与黑格尔欲望辩证法引入精神分析，提出“无意识像语言一样构成”以及想象界、象征界、实在界三界拓扑，深刻重塑了当代主体理论。",
+  "summary": "法国精神分析哲学的枢纽思想家，常被称作“法国的弗洛伊德”。早年融汇精神病学、超现实主义与科耶夫的黑格尔主奴欲望课，提出瓦解统一自我幻象的“镜像阶段”；1950 年代高举“回到弗洛伊德”旗帜，借索绪尔与列维-斯特劳斯重塑出“无意识像语言一样构成”的象征界秩序；自《讨论班第七卷》与第十一卷起，其重心转向抗拒语言象征化的创伤“实在界”、凝视以及欲望成因“对象小 a”，晚年更用性化公式与波罗米结拓扑学深刻重塑了当代主体理论与欧陆政治哲学。",
+  "scopeNote": "拉康以口头教学为核心脉络，其文本载体远比一般哲学家更为特殊与分歧：① **早期精神病学与黑格尔—超现实主义吸收期（1926–1949）**：1932 年发表医学博士论文《论偏执狂精神病及其与人格的关系》（Seuil 2023 年另辑刊早年论文《早期文集》Premiers écrits），参与超现实主义圈并旁听科耶夫《精神现象学》讲演；1936 年马里安巴大会首提“镜像阶段”（手稿散佚），1949 年苏黎世大会定稿重写；② **“回到弗洛伊德”与象征界结构主义期（1953–1959）**：1953 年发表《罗马报告》并脱离巴黎精神分析学会（SPP），同年在圣安娜医院开启连续 27 卷的年度《讨论班》（Le Séminaire I–X），以索绪尔能指链、列维-斯特劳斯象征交换与“父之名”对抗英美自我心理学；③ **伦理转折、IPA“绝罚”与实在界凸显期（1959–1968）**：1959–1960 年《讨论班第七卷》重申“物（Das Ding）”与不可象征的享乐（jouissance）；1963 年因变长治疗时间遭国际精神分析学会（IPA）除名“绝罚”，遂迁往巴黎高等师范学院创立巴黎弗洛伊德学派（EFP）并开讲《第十一卷：四个基本概念》（1964），于 1966 年汇聚早中期高浓缩论文首刊九百页巨著《文集》（Écrits）；④ **晚期性化逻辑与波罗米结拓扑期（1969–1980）**：1969 年转赴先贤祠法学院授课，在《第十七卷：精神分析的反面》提出“四话语”，在《第二十卷：再临（Encore）》立起男女“性化公式”与“女人不存在”，晚年以三界互扣波罗米结与“圣状结”（sinthome，论乔伊斯）收束。另须注意《讨论班》多卷至今仍在整理之中，雅克-阿兰·米勒（Jacques-Alain Miller）主理的 Seuil 正统整理本（无注脚流畅编排）与民间速记（sténotypie / Staferla / ALI）传抄本之间长期存在删改与分句争议。",
   "source": "https://plato.stanford.edu/entries/lacan/",
+  "additionalSources": [
+    {
+      "label": "IEP · Sigmund Freud（精神分析临床与元心理学背景）",
+      "url": "https://iep.utm.edu/freud/"
+    },
+    {
+      "label": "SEP · Louis Althusser（结构马克思主义对拉康主体与询唤的借鉴）",
+      "url": "https://plato.stanford.edu/entries/althusser/"
+    },
+    {
+      "label": "SEP · Gilles Deleuze（《反俄狄浦斯》对拉康匮乏论的批判）",
+      "url": "https://plato.stanford.edu/entries/deleuze/"
+    },
+    {
+      "label": "SEP · Feminist Perspectives on Sex and Gender（巴特勒与法国女性主义评拉康）",
+      "url": "https://plato.stanford.edu/entries/feminism-gender/"
+    },
+    {
+      "label": "Éditions du Seuil（《文集》与《讨论班》法文正版出版社）",
+      "url": "https://www.seuil.com/"
+    }
+  ],
+  "corpus": {
+    "note": "拉康生前唯一公开发行的合集主著是 1966 年巴黎瑟伊出版社（Éditions du Seuil）版《文集》（Écrits，François Wahl 责编、Jacques-Alain Miller 编制术语索引，全书近九百页；后在 2001 年由 Miller 增编身后补集《其他文集》Autres écrits，收《罗马报告》外 1938–1977 年重要短论、序言与《电视》）。1953–1980 年连续 27 卷年度口授《讨论班》（Le Séminaire）由女婿 Miller 逐卷依据课堂速记整理在 Seuil（近期部分卷改由 La Martinière）出版（目前已出十余卷，包括 I–VIII, X–XI, XIV, XVI–XX, XXIII 等），而尚未官刊或对照的速记底稿流传于 Staferla 与 ALI 档案库。英文通行布鲁斯·芬克（Bruce Fink）全译本《文集》（Écrits: The First Complete Edition in English, W. W. Norton 2006，边栏保留 Seuil 1966 原版页码，全面纠正 Alan Sheridan 1977 年残缺旧选译本错漏），以及 Dennis Porter 译《讨论班第七卷》（Norton 1992）、Alan Sheridan 译《讨论班第十一卷》（Norton 1977）与 Fink 译《第二十卷》（Norton 1998）。中文通行褚孝泉译《拉康选集》（1966 年单卷节选风格）与近年陆续出版的各卷研讨班中译。",
+    "references": [
+      {
+        "label": "SEP · Jacques Lacan 主条目",
+        "url": "https://plato.stanford.edu/entries/lacan/"
+      },
+      {
+        "label": "IEP · Literary Theory §5–8（拉康与当代理论）",
+        "url": "https://iep.utm.edu/literary/"
+      },
+      {
+        "label": "Éditions du Seuil · 拉康《文集》与《讨论班》官方出版方",
+        "url": "https://www.seuil.com/"
+      }
+    ]
+  },
+  "keywords": [
+    "想象界象征界与实在界",
+    "镜像阶段与自我误认",
+    "能指优先性与大他者",
+    "物（Das Ding）与享乐",
+    "凝视与对象小 a",
+    "异化与分离",
+    "性化公式与父之名"
+  ],
   "featuredWorkTitles": [
     "文集",
-    "精神分析的四个基本概念"
+    "讨论班第七卷：精神分析的伦理学",
+    "讨论班第十一卷：精神分析的四个基本概念"
   ],
   "themes": [
     {
       "id": "lacan:theme:mirror-stage",
-      "title": "镜像阶段与自我的误认",
-      "guide": "婴儿在镜中首次认同完整统一的影像，借此形成的“自我”本质上建立在异化与想象性误认之上，瓦解了自律统一主体的幻象。",
+      "title": "镜像阶段、想象界与自我的结构性误认",
+      "guide": "与英美自我心理学把“自我（ego）”奉为理智适应现实的中立司令部截然相反，拉康在《镜像阶段》中揭示“自我”绝非透明自主的主体本源：早产失调的婴儿在镜中首次拥抱那具完整、统一却颠倒的外在形象，借由对外在完形的认同与对手竞争张力构建了自恋防卫的“我（moi）”。自我的核心功能从来不是认识真理，而是想象性的异化与误认（méconnaissance）。",
       "workIds": [
         "lacan:work:ecrits"
       ]
     },
     {
       "id": "lacan:theme:symbolic-unconscious",
-      "title": "象征界、能指链与大他者",
-      "guide": "“无意识像语言一样构成”，压抑的凝缩与移置对应隐喻与转喻；主体进入语言与法律的象征秩序时必然承受匮乏，其欲望始终是“大他者的欲望”。",
+      "title": "象征界、能指链、“大他者”与回到弗洛伊德",
+      "guide": "二十世纪五十年代拉康打响“回到弗洛伊德”旗帜，把索绪尔符号学、雅各布森音位修辞与列维-斯特劳斯亲属交换结构引入精神分析。他改写索绪尔图示为大写的能指居于所指之上（S/s），宣布“无意识像语言一样构成”——梦工作的凝缩与移置正对应隐喻替代与转喻滑动；人一旦开口说话便受制于先在的语言律法与“大他者”（A）象征秩序，由满溢需要裂变为无法完全言尽的“欲望（即大他者的欲望）”。",
       "workIds": [
         "lacan:work:ecrits",
-        "lacan:work:seminar-11"
+        "lacan:work:autres-ecrits"
       ]
     },
     {
       "id": "lacan:theme:real-object-a",
-      "title": "三界结构、实在界与对象小 a",
-      "guide": "后期着重探讨溢出语言象征化、引起创伤的“实在界”（Real），以及作为欲望永恒成因却永远无法占有的剩余物“对象小 a”。",
+      "title": "三界拓扑、实在界“物”、凝视与对象小 a",
+      "guide": "自《讨论班第七卷》与第十一卷起，拉康彻底反思早年“唯象征主义”之偏颇，将理论重心推进至溢出且撕裂一切语言符号化企图的创伤性“实在界”（Réel）。不论是《第七卷》中被原初排斥而驱动伦理悲剧的“物”（Das Ding），还是《第十一卷》从主体与大他者重叠裂隙掉落出来的剩余物“对象小 a”（如凝视与声音），实在界恰恰表现为符号网络内部无法被缝合的结构性死结与不可能之核。",
       "workIds": [
         "lacan:work:seminar-7",
-        "lacan:work:seminar-11"
+        "lacan:work:seminar-11",
+        "lacan:work:ecrits"
       ]
+    },
+    {
+      "id": "lacan:theme:sexuation-jouissance",
+      "title": "享乐经济学、性化公式与“不要在欲望上让步”",
+      "guide": "在跨越中晚期的伦理与性化探索中，拉康严格剥离违背快乐原则而直逼疼痛狂喜极限的“享乐（jouissance）”。在《第七卷》借索福克勒斯《安提戈涅》铸就超越功利福祉的欲望伦理准则；到《第二十卷：再临》更突破生理解剖二元论，借助一阶量词逻辑构造“男性全称有例外 vs 女性非全称（not-all）”的性化矩阵，区分受阉割限制的阳具享乐与无法言说的补充性女性/他者享乐。",
+      "workIds": [
+        "lacan:work:seminar-7",
+        "lacan:work:seminar-20",
+        "lacan:work:autres-ecrits"
+      ]
+    }
+  ],
+  "themeRelations": [
+    {
+      "from": "lacan:theme:mirror-stage",
+      "to": "lacan:theme:symbolic-unconscious",
+      "label": "秩序规训",
+      "note": "婴儿面向镜中影像建立的想象性二元自恋对立随时会爆发破坏性嫉妒，唯有第三方语言规则与“父之名”象征界介入才能打开主体间承认与言语通道。"
+    },
+    {
+      "from": "lacan:theme:symbolic-unconscious",
+      "to": "lacan:theme:real-object-a",
+      "label": "溢出转向",
+      "note": "早年假设能指链条足以穷尽无意识意义；从《第七卷》开始，拉康发现任何象征秩序在切割世界时必然留下不可被符号吞尽的创伤残余（Das Ding 与对象小 a），由是实在界取代象征界成为后半生核心。"
+    },
+    {
+      "from": "lacan:theme:real-object-a",
+      "to": "lacan:theme:sexuation-jouissance",
+      "label": "逻辑形式化",
+      "note": "面对难以言说的实在界享乐与大他者的根本匮乏（S(Ⱥ)），晚期拉康在《第二十卷》不再仅依赖悲剧神话或拓扑意象，而是诉诸逻辑数理量词形式化阐述“性化”与“没有性关系”。"
+    },
+    {
+      "from": "lacan:theme:symbolic-unconscious",
+      "to": "lacan:theme:sexuation-jouissance",
+      "label": "伦理重铸",
+      "note": "“无意识像语言一样构成”并非将人变成顺从社会法典的木偶——《第七卷》反过来追问主体如何穿过象征幻想与平庸善的安慰，承担起大他者缺失处的独特欲望伦理。"
     }
   ],
   "works": [
@@ -56,44 +143,344 @@
       ],
       "year": "1966",
       "maturity": "deep",
-      "description": "收录《作为我之功能形成者的镜像阶段》《无意识中文字的动因》等核心名篇，集中展示拉康的结构主义精神分析纲领。",
+      "description": "二十世纪法国结构主义与精神分析巅峰合集（近九百页）。经长期仅以年度研讨班口头授业后，拉康于 1966 年将自己自 1936 至 1966 年间最精炼、句法极具巴洛克张力的长篇论文与学术报告结集出版，涵盖《镜像阶段》《罗马报告》《无意识中文字的动因》《康德与萨德》及《主体的颠覆》等扛鼎之作。",
+      "attribution": "论文合集：收录拉康 1936–1966 年已刊与大会报告等 28 篇核心文稿（外加首篇 1955–1966《关于〈被窃的信〉的研讨班》及多篇串连短序）；1966 年由 François Wahl 促成于 Seuil 出版，Jacques-Alain Miller 编制著名《概念索引》",
+      "edition": "Seuil 1966 法文原版 pp. 1–924；Bruce Fink 英文全译本 Écrits（W. W. Norton 2006，边页精准标注 Seuil 原版页码 9–877）",
+      "source": "https://www.seuil.com/",
       "catalog": "https://plato.stanford.edu/entries/lacan/",
-      "readingNote": null,
+      "readingNote": {
+        "title": "全书导读：为什么拉康《文集》以极度晦涩的“巴洛克句法”写就？",
+        "summary": "拉康故意拒绝把精神分析写成清晰平滑的学术科普读物：正如他自称，“我的风格逼迫读者像在沙发上听见自己失言那样被迫停顿和重读”，让无意识的修辞阻断平滑想象。",
+        "location": "Écrits（Seuil 1966:9–877; Fink 2006:3–746）",
+        "closeReading": "切入近九百页的《文集》最妥当的读法是把握时间卷序而非死抠单句：1）开卷虽置放 1955 年写成、1966 年重定序的《关于〈被窃的信〉的研讨班》（演示纯能指链条的自动化逻辑如何支配爱伦·坡小说里的所有人物位置），紧接着其实按大致编年展开——从 1936/1949《镜像阶段》（想象界误认）、1953《罗马报告》（象征界宣言与回到弗洛伊德）、1957《文字的动因》（索绪尔公式倒转）、1960《主体的颠覆》（完整绘制双层“欲望图”）到 1963《康德与萨德》（从象征律揭开隐藏的超我施虐享乐）；2）必须警惕英文早期 Alan Sheridan 选译本（1977）仅收 9 篇且误译颇多，所有精读应当依据 Seuil 1966 原版页码或 Bruce Fink 2006 完整版。",
+        "sources": [
+          {
+            "label": "SEP · Jacques Lacan §1–2",
+            "url": "https://plato.stanford.edu/entries/lacan/"
+          },
+          {
+            "label": "Éditions du Seuil",
+            "url": "https://www.seuil.com/"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "lacan:work:ecrits:sec:mirror-stage-essay",
           "kind": "chapter",
-          "name": "镜像阶段",
-          "title": "《文集》镜像阶段",
-          "location": "1949 年苏黎世大会报告",
-          "text": "剖析 6 至 18 个月婴儿面对镜中完形影像的欣喜认同，指出主体的自我形象从一开始就是外在的、虚构的并潜藏异化张力。",
+          "name": "《镜像阶段》（1949）·碎片身体、完形认同与自我的误认",
+          "title": "《文集·镜像阶段》（1949）·碎片身体、完形认同与自我的误认",
+          "location": "Écrits（Seuil 1966:93–100; Fink 2006:75–81）",
+          "text": "该篇重撰于 1949 年苏黎世第十六届国际精神分析大会（1936 年马里安巴初稿因遭欧内斯特·琼斯打断且手稿散佚）。拉康援引比较动物心理学与婴儿运动神经学指出，人类婴儿在 6 至 18 个月大时仍处于严重早产的神经运动协调无能（**碎片化身体体验**），却比黑猩猩更早且执迷地认出镜子里那个直立、匀称、仿佛掌握着自主统一的整体人形影像。婴儿在欢愉 jubilation 中向这个外在二维完形（Gestalt）纵身认同，借此提前虚构出统一“**我（Je / moi）**”的视觉原型。拉康由此发出致命一击：**“自我”（ego）自诞生第一秒起就建立在结构性的外在异化与误认（méconnaissance）之上**——它是主体把自己错当成镜中完美他人的凝固盔甲，内蕴着“你或是我”（tu es cela / 对竞争对手的嫉妒与偏执攻击性）之想象界死结，彻底颠覆了将“坚强自我”视为治疗目标的美国自我心理学。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/lacan/",
+          "readingNote": {
+            "title": "精读要点：拉康在《镜像阶段》第一段便针对萨特与笛卡尔亮出了怎样的反意识主体立场？",
+            "summary": "文章开宗明义宣告镜像阶段体验“把我们直接置于一切出自‘我思’（cogito）的哲学之对立面”，矛头既指笛卡尔，也直指当年风靡巴黎的萨特《存在与虚无》。",
+            "location": "Le stade du miroir（Seuil 93–100; Fink 75–81）",
+            "closeReading": "精读这篇仅 7 页却震动半世纪的短文应看清三层细节：1）**“镜子”绝不限物理玻璃**：任何照护者（母亲）的微笑呼应、同龄幼童的对称姿态或文化视觉形象，皆构成了令婴儿确立自身整体性“理想自我”（Ideal-Ich）的镜像；2）**“我（moi）”与“主体（sujet / $）”的严格区分**：在 1949 年版中拉康虽仍用 Je，但在随后的研讨班里愈加把“自我（ego / moi）”牢牢钉死在虚假自恋“想象界”的客体地位，而真正的无意识主体则是不断被语言切割且与自我水火不容的“说话主体”；3）**对阿尔都塞与巴特勒的直接激发**：1964 年阿尔都塞撰写《弗洛伊德与拉康》专论吸收此篇，进而在《意识形态国家机器》构造出主体与上帝/国家“大主体”的镜像对称询唤模式；巴特勒在《重要的身体》第 2 章（“女同性恋阳具”）亦重审这一形态学想象如何构成性别化身体图景。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Lacan §2.2",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              },
+              {
+                "label": "SEP · Louis Althusser §3.5",
+                "url": "https://plato.stanford.edu/entries/althusser/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lacan:work:ecrits:sec:rome-discourse",
+          "kind": "chapter",
+          "name": "《罗马报告》（1953）·空言、满言、符号律与“回到弗洛伊德”",
+          "title": "《文集·精神分析中言语与语言的功能与场域》（罗马报告，1953）·空言、满言与符号律",
+          "location": "Fonction et champ de la parole et du langage en psychanalyse（Seuil 1966:237–322; Fink 2006:197–268）",
+          "text": "1953 年随脱离巴黎精神分析学会（SPP）、创立法国精神分析学会（SFP）而作的纲领性长文（俗称《罗马报告》），正式竖起“回到弗洛伊德”大旗。拉康严厉斥责当时国际学界把精神分析矮化为“医学适应技术或观察动物行为式本能冲动”，重申弗洛伊德在《梦的解析》《笑话》《日常心理病理学》中最核心的发现——**精神分析自始至终只有唯一的媒介：病人的言语（parole）**！据此他借索绪尔与海德格尔（及随后列维-斯特劳斯《亲属关系的基本结构》象征交换法则）界定：**人在诞生之前就已经被姓名、血缘与语言律法（父之名）所等待**；治疗的任务并非靠分析家给患者硬灌“现实适应教育”，而是引导患者穿过自我虚荣辩解的“**空言**”（parole vide），触及与自身历史真理及大他者符号契约重新结盟的“**满言**”（parole pleine），甚至用**变长/断句式会谈**（scansion）主动打断空洞自欺。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/lacan/",
+          "readingNote": {
+            "title": "精读要点：从“黑格尔主奴承认”转向“列维-斯特劳斯象征契约”——《罗马报告》的思想转型",
+            "summary": "正是 1953 年这份报告完成了拉康从早期强调视觉镜像（1930s–40s）到全面拥抱索绪尔语言与列维-斯特劳斯结构人类学（1950s）的关键飞跃。",
+            "location": "Fonction et champ（Seuil 237–322；空言与满言 247–259；符号律 276–289）",
+            "closeReading": "精读这篇近八十页的大报告须注意三点：1）**“词是事物的谋杀”（le mot est le meurtre de la chose，Seuil 319）**：直接呼应科耶夫与黑格尔，象征语言一旦命名了世界，就直接取消了万物那粗糙混沌的直接物质性，同时却让已逝去的过往得以进入永恒象征记忆（如大象只在“大象”一词中才真正在人世永存）；2）**为何“变长疗程”（variable-length session）会惹恼 IPA 直至十年后将拉康除名？**：传统 50 分钟整点下课令强迫症患者算准时间在最后两分钟才吐出关键内容并安全脱身；拉康故意在病人刚道破关键口误或能指停顿时突兀“断句”结束会谈，把“时间本身”变成了切断自恋空言的解释性标点；3）**早晚期“满言”定位的变化**：后期《文集》与《讨论班》越来越认识到根本不存在完美治愈一切裂痕的“全满之言”，真理只能“半说”（mi-dire）。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Lacan §1 & §2.1",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lacan:work:ecrits:sec:instance-of-letter",
+          "kind": "chapter",
+          "name": "《文字的动因》（1957）·颠覆索绪尔公式 $S/s$、隐喻与转喻",
+          "title": "《文集·无意识中文字的动因，或弗洛伊德以来的理性》（1957）·颠覆索绪尔与隐喻/转喻",
+          "location": "L'instance de la lettre dans l'inconscient（Seuil 1966:493–528; Fink 2006:412–441）",
+          "text": "这篇应巴黎高师文学系学生之邀所作的名篇，堪称结构主义精神分析最精密的方法论结晶。拉康将索绪尔《教程》中表示能指与所指和谐闭合的椭圆符号图彻底倒转并拆去外框与双向箭头，写下标志性公式 **$\\frac{S}{s}$**——大写的**能指**（Signifiant）悬于隔绝栏上方，小写且不断滑移的**所指**（signifié）被压抑在栏下！借两个一模一样却门牌写着“男”和“女”的双生厕所门漫画（“尿的隔离”），他幽默拆破能指从不忠实反映现成客观本质，反而是能指在物质层面的差异排版直接生产出了性别隔离的心理现实！随后结合雅各布森失语症研究，将弗洛伊德《梦的解析》第 6 章两大梦工作严格翻译为能指链的双重运算：**转喻（métonymie ＝ 移置）**是能指沿着句段水平链条永不停歇的邻接滑动（精准对应永远逃避真正满足对象、不断追逐下一个替身的**欲望**）；**隐喻（métaphore ＝ 凝缩）**则是一个能指跨越横杠替代另一个能指并强行劈出新意义火花（精准对应产生心理症状或“父之名”压抑机制的创造性瞬间）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/lacan/",
+          "readingNote": {
+            "title": "精读要点：拉康为什么敢于把索绪尔的“能指/所指并置”改成“能指绝对统治所指”？",
+            "summary": "在索绪尔那里意义好歹还有纸片正反两面粘连；在拉康这里，意义（所指）像沙子一样在横杠下不停漂移，偶尔才会被“缝合点”勉强钉住一瞬。",
+            "location": "L'instance de la lettre（Seuil 493–528；男/女门牌 499–500；隐喻/转喻公式 515–518）",
+            "closeReading": "精读这篇经典短论必须厘清三个极具杀伤力的公式：1）**对“我思故我在”的残酷戏仿（Seuil 517）**：“我在我不思考之处，故我思在我不在之处”（Je pense où je ne suis pas, donc je suis où je ne pense pas）——笛卡尔以为“思考的我”和“存在的我”严丝合缝重合；拉康证明真正代表我存在真相的无意识主体，恰恰藏在意识理智一不留神卡壳走神的口误、梦境和症状裂缝里；2）**“缝合点”（point de capiton）**：如果所有所指都在能指链下无限滑走，岂不是人人都陷入精神分裂妄想？正是借“缝合点”（就像家具匠在软垫正反面打扣把内衬钉死），关键主能指（如父之名或核心政治能指）暂时把漂流的意思链条向回锚定，造就看似稳定的人格秩序；3）**德里达后来的质疑（《真理的投递者》）**：德里达虽受拉康启发，却质疑他把能指和“文字（lettre）”之不可分割与完整到达目的地过度神圣化了。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Lacan §2.1 & §2.3",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              },
+              {
+                "label": "IEP · Literary Theory §5",
+                "url": "https://iep.utm.edu/literary/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lacan:work:ecrits:sec:subversion-subject",
+          "kind": "chapter",
+          "name": "《主体的颠覆》（1960）·“欲望图”、需要/要求/欲望与划杠主体",
+          "title": "《文集·主体的颠覆与弗洛伊德无意识中的欲望辩证法》（1960）·“欲望图”与划杠主体",
+          "location": "Subversion du sujet et dialectique du désir（Seuil 1966:793–827; Fink 2006:671–702）",
+          "text": "作于 1960 年鲁瓦约蒙（Royaumont）国际哲学家大会的这篇巅峰长文，正面把黑格尔《精神现象学》“自我意识与主奴辩证法”放在精神分析解剖台上彻底改造。拉康批判哲学史总以为“存在与知识”能在绝对知识中闭环和解，随即借由四步递进绘制了著名的双层**欲望图**（Graph of Desire）：人类婴儿最初只是生理**需要**（besoin，如饥渴求乳），但一经必须大哭叫喊着向大他者（父母/语言系统）开口求救，需要便瞬间被扭曲为面向爱的**要求**（demande——要求的不只是面包，更是要求大他者“无条件证明你爱我”）；纵使面包喂饱了物理饥饿，那永远无法被任何具体礼物填满的“无条件爱的残余”便溢裂为**欲望**（désir）！因为语言库（大他者 $A$）本身亦缺乏一个能担保整个语言体系真实可信的“大他者的大他者”（即 **$S(\\not{A})$**，大他者的匮乏能指），人类主体不可避免地成为被语言劈裂、永久承受存在匮乏的**划杠主体（$\\not{S}$）**，只能依凭幻想公式（$\\not{S} \\diamond a$）守住一缕欲望位置。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/lacan/",
+          "readingNote": {
+            "title": "精读要点：读懂拉康最著名却常被简化的口号——“人的欲望就是大他者的欲望”的双重语法",
+            "summary": "法文“le désir de l'homme est le désir de l'Autre”特意利用所有格的双关义：既指你“渴望大他者渴望你”，又指你“从大他者所在的位置借来并被规定了何谓值得渴望”。",
+            "location": "Subversion du sujet（Seuil 793–827；黑格尔批判 795–803；欲望图四阶 805–818）",
+            "closeReading": "精读这篇鲁瓦约蒙哲学对话录能直接看出拉康既师法黑格尔又彻底叛离黑格尔之处：1）**针对黑格尔“主奴和解”的截断**：科耶夫式黑格尔假定奴隶经过历史劳动终究能把主人的承认夺回并实现圆满“绝对知识”；拉康却指明，语言与无意识决定了欲望永远存在一道无法填平的结构差额（永远追问“大他者到底要我怎么样？Che vuoi?”），所以绝对知识不过是哲学家把自身想象性完整幻觉投射给历史的幻想；2）**需要（need）—要求（demand）—欲望（desire）三阶公式**：需求可以被具体食物满足，要求渴望无条件的爱（所以哪怕给你糖果你依然在闹），欲望则是“要求减去需求后剩下来的不可归零差额”，正是这个无法封口的空白驱动着人类的全部创造、焦虑与政治渴望。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Lacan §2.2–2.3",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "lacan:work:seminar-7",
       "title": "讨论班第七卷：精神分析的伦理学",
-      "aliases": [],
+      "aliases": [
+        "Le Séminaire, Livre VII: L'éthique de la psychanalyse",
+        "The Ethics of Psychoanalysis"
+      ],
       "year": "1959–1960/1986",
-      "maturity": "guided",
-      "description": "借索福克勒斯《安提戈涅》剖析超越功利计算的悲剧欲望伦理，提出名言“不要在你的欲望上让步”。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "拉康整个思想轨迹公认的重大转折之卷（1959–1960 年在圣安娜医院讲授，1986 年由米勒整理初版）。针对亚里士多德至善幸福论、功利主义“物尽其用”服务伦理以及康德纯形式绝对命令，拉康引入游离于符号语言之外的失落实在界核心“物”（Das Ding），拆解超越适度快乐原则的暴力过剩“享乐”（jouissance），并在压轴重读索福克勒斯《安提戈涅》时掷出震动当代伦理学的核心准则——“不要在你的欲望上让步”。",
+      "attribution": "年度口授讨论班整理本（1959–1960 学年圣安娜医院讲授，Jacques-Alain Miller 据速记校订，1986 年 Seuil 初版）",
+      "edition": "共二十四讲（1959 年 11 月–1960 年 7 月）；Seuil 1986 法文版；Dennis Porter 英译（W. W. Norton 1992:1–325）",
+      "source": "https://www.seuil.com/",
+      "catalog": "https://plato.stanford.edu/entries/lacan/",
+      "readingNote": {
+        "title": "全卷导读：为什么从《第七卷》起，“语言学结构主义者拉康”悄悄蜕变成了“实在界与悲剧伦理的思想家”？",
+        "summary": "整个五十年代拉康把一切无意识希望押在“能指替换与象征承认”上；而《第七卷》突然盯住了语言网络内部永远围着打转却绝对抓不住、一碰就令人毁灭的那块空心实在界“物”（Das Ding）。",
+        "location": "Seminar VII（Porter 1992:1–325）",
+        "closeReading": "全卷结构呈现严谨的三段式伦理爆破：前八讲（Chs. I–VIII）借弗洛伊德早年未刊手稿《科学心理学大纲》与康德《实践理性批判》发掘出“道德律”底下暗涌的“物”（Das Ding）与施虐享乐，彻底动摇“康德式义务毫无病理兴趣”的假象（日后发展为 1963《康德与萨德》）；中段（Chs. IX–XVI）重新定义**升华**（sublimation）并非高雅回避性欲，而是“把一个平凡经验对象抬举到‘物’的崇高空位”（如宫廷爱情诗将贵妇神化为不可触及的绝对冷峻他者）；最后六讲（Chs. XIX–XXIV）聚焦《安提戈涅》悲剧美学，向世俗安乐与心理适应主义宣战，追问分析家在面对病人绝望欲望时所担负的悲剧伦理。",
+        "sources": [
+          {
+            "label": "SEP · Jacques Lacan §1 & §2.4",
+            "url": "https://plato.stanford.edu/entries/lacan/"
+          },
+          {
+            "label": "Éditions du Seuil",
+            "url": "https://www.seuil.com/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "lacan:work:seminar-7:sec:das-ding-sublimation",
+          "kind": "chapter",
+          "name": "第 4–6, 9–12 讲·“物”（Das Ding）、道德律与享乐的深渊",
+          "title": "《讨论班第七卷》第 4–6, 9–12 讲·“物”（Das Ding）、道德律与享乐的深渊",
+          "location": "Chs. IV–VI（Porter 1992:43–86）& Chs. IX–XII（115–164）",
+          "text": "针对亚里士多德以来将伦理学简化为“寻找至善与适度幸福”的古典传统，拉康从弗洛伊德 1895 年手稿抽取出一个震撼哲学术语——**物（Das Ding / the Thing）**：不同于可以被语言特征辨认并彼此交换的世间普通对象（die Sache），Das Ding 是主体在诞生之初进入语言前便被结构性排斥的绝对他者与原初空白核心——它作为“从未真正拥有却永远被感官寻觅的失落客体”，迫使整套快乐原则一边用能指幻象环绕着它安全旋转（保持刚好不至于毁灭的距离），一边又隐隐在禁忌深渊中诱惑人越界。第 6 讲《论道德律》遂惊世骇俗地将康德《实践理性批判》与萨德侯爵并置：康德驱逐一切经验幸福与同情感受、只留下毫无内容却绝对强迫的普遍道德命令，其实正以纯形式法则的崇高面貌逼近了冷酷要求彻底牺牲世俗福祉的“物”与过剩**享乐**（jouissance——那种既令人快感爆裂又令人痛楚撕裂的逾越快感）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/lacan/",
+          "readingNote": {
+            "title": "精读要点：从“陶工制造花瓶”之喻看拉康如何界定艺术升华与实在界“虚无”的关系",
+            "summary": "陶工用泥土捏出一个花瓶，花瓶真正的用处和魅力并不在泥土墙壁本身，而在于它亲手围绕并雕琢出来的那个中央“虚空（emptiness）”。",
+            "location": "Chs. IV–VI（Das Ding & Moral Law, Porter 43–86）& Ch. IX（Porter 115–127）",
+            "closeReading": "精读本组讲次要注意三项核心概念精确区分：1）**快乐原则（Lustprinzip）vs 享乐（jouissance）**：人们常以为拉康讲“享受”就是开心；恰好相反！在拉康后期语义里，“快乐原则”恰好是一个用来限制刺激、保护主体的安全稳压阀（只容许适度欢愉），而“享乐（jouissance）”则是冲破这一阈值、在极度痛苦和狂迷越界中违逆自身利益的死驱力快感；2）**“花瓶围绕虚无创造意义”（Ch. IX, Porter 120–122）**：借鉴海德格尔《物》（Das Ding，壶中之空），拉康指出一切宗教、艺术与科学能指系统，归根到底都是在围绕着“物（Das Ding）”那不可填充的实在界空洞编织形式边缘；3）**《康德与萨德》的逻辑铺垫**：康德把病理学私欲全数扫地出门，恰似萨德的施虐主角宣布自己成了冷酷“自然破坏律”的无私纯工具——二者同样揭穿了超我道德律背后潜在的非人格暴虐。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Lacan §2.1 & §2.4",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lacan:work:seminar-7:sec:antigone-desire-ethics",
+          "kind": "chapter",
+          "name": "第 19–21, 24 讲·“生死两死之间”的安提戈涅与“不要在欲望上让步”",
+          "title": "《讨论班第七卷》第 19–21, 24 讲·“生死两死之间”的安提戈涅与“不要在欲望上让步”",
+          "location": "Chs. XIX–XXI（Porter 1992:243–287）& Ch. XXIV（311–325）",
+          "text": "全卷最震撼人心的华彩段落转向索福克勒斯悲剧《安提戈涅》。拉康否决把安提戈涅简单解读为“反对专制政治的传统宗教卫道士”——在城邦国王克瑞翁（代表世俗福祉计算与商品“服务”政治）的禁令面前，安提戈涅明明知晓反抗必死无疑且毫无现实功利收益，却执意要以尘土覆埋兄长波吕涅克斯的尸身。只因“兄弟不可再得，他是我的兄长（即那个在语言之外不可代替的纯粹存在事实）”，安提戈涅主动踏入了拉康著名的**“两死之间”（entre-deux-morts）**地带：肉体尚未停止呼吸，却已被彻底剥离一切世俗社会关系与活人名分而宣告“象征死亡”，在绝境坟墓口绽放出令观众既战栗又迷醉的纯粹悲剧光辉！第 24 讲《伦理学的悖论》据此立下精神分析唯一绝对的伦理诘问：**“你是否曾按照那居住在你之内的欲望行事？”**（As-tu agi conformément au désir qui t'habite?），揭露真正令人悔恨的罪责（faute）绝非触犯世俗规条，恰恰是出于怯懦舒适而在自己的欲望上做了让步（céder sur son désir）。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/lacan/",
+          "readingNote": {
+            "title": "精读要点：彻底辨明“不要在你的欲望上让步”绝不是鼓励纵欲或随心所欲消费",
+            "summary": "平庸大众消费与功利算计正属于“在欲望上让步”的怯懦妥协——安提戈涅的“不让步”指向的是甘愿付出象征死亡代价也绝不背叛存在根底的决绝。",
+            "location": "Chs. XIX–XXI（Porter 243–287）& Ch. XXIV（Porter 311–325，尤 314, 319–321）",
+            "closeReading": "精读第 19–24 讲在当代政治哲学（齐泽克、巴迪欧、巴特勒《安提戈涅的主张》）中激起巨大回响，须防两项常见误读：1）**“两死之间”（Porter 270–283）的精准内涵**：第一重死是生物肉体断气，第二重死是象征秩序里的抹除或安葬；悲剧英雄（及萨德笔下受尽永生苦刑的受难者）恰恰站在一死之后另一死尚未合拢的裂隙里，揭穿社会法则本身也只是建基在暴力排斥之上的虚妄；2）**“不要在欲望上让步”的悖论**：拉康从未替任何人颁布“放纵本能”的执照（欲望本身恰恰是受限于象征裂隙、与“轻易找东西消遣满足的需要/要求”死磕的对头），而是在警示无论左翼还是右翼治疗师（如美国自我心理学承诺“让你开心适应幸福生活”），任何以“社会和谐与现世幸福（service des biens）”安抚受苦者的承诺都是伦理背叛。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Lacan §2.4",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "lacan:work:seminar-11",
       "title": "讨论班第十一卷：精神分析的四个基本概念",
       "aliases": [
-        "精神分析的四个基本概念"
+        "精神分析的四个基本概念",
+        "Le Séminaire, Livre XI: Les quatre concepts fondamentaux de la psychanalyse"
       ],
       "year": "1964/1973",
+      "maturity": "deep",
+      "description": "拉康学术与理论生涯重大剧变的见证（1964 年开讲，1973 年由米勒最先整理刊行，成为《讨论班》系列问世的第一卷）。1963 年遭国际精神分析学会除名“绝罚”后，拉康自比被犹太会堂逐出的斯宾诺莎，移师巴黎高等师范学院并在阿尔都塞等大批年轻哲学学徒簇拥下重塑“无意识、重复、移情、驱力”四大基石，并深挖作为实在界视域陷阱的“凝视”及主体生成双机制“异化与分离”。",
+      "attribution": "年度口授讨论班整理本（1964 年 1–6 月巴黎高等师范学院讲授；Jacques-Alain Miller 校订于 1973 年 Seuil 首刊）",
+      "edition": "共二十讲；Seuil 1973 法文版；Alan Sheridan 英译（W. W. Norton 1977:1–290）",
+      "source": "https://www.seuil.com/",
+      "catalog": "https://plato.stanford.edu/entries/lacan/",
+      "readingNote": {
+        "title": "全卷导读：迁入巴黎高师与面对庞大年轻哲学听众后，拉康如何彻底革新自己？",
+        "summary": "从 1953–1963 在圣安娜医院面向临床医师讲课，转向 1964 年在高师面向阿尔都塞门生、福柯、德勒兹与巴迪欧一辈的哲学听众，拉康正式从临床弗洛伊德注疏者蜕变为自成体系的“拉康派”哲学巨擘。",
+        "location": "Seminar XI（Sheridan 1977:1–290）",
+        "closeReading": "全卷结构紧扣“断裂与重生”：第 1 讲《绝罚》冷静交代遭 IPA 剥夺资格后“精神分析究竟算不算一门科学”的根基叩问；第 2–5 讲借亚里士多德 *tyche*（随机撞见实在创伤的“遇合”）与 *automaton*（能指链机械重复）区分重铸“无意识与重复”；第 6–9 讲献给整个艺术史与视觉文化研究界影响深远的《眼与凝视的分裂》；第 10–15 讲剖析移情（作为“被预设知道的主体”）与“绕着对象小 a 转一圈又落空回返”的驱力回路；第 16–18 讲则以数学逻辑集合论图解主体的诞生物语——“异化”（要钱还是要命）与“分离”（在大他者匮乏裂缝中接过欲望）。",
+        "sources": [
+          {
+            "label": "SEP · Jacques Lacan §1 & §2.2",
+            "url": "https://plato.stanford.edu/entries/lacan/"
+          },
+          {
+            "label": "IEP · Literary Theory §5",
+            "url": "https://iep.utm.edu/literary/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "lacan:work:seminar-11:sec:four-concepts-gaze",
+          "kind": "chapter",
+          "name": "第 1–9 讲·“绝罚”、创伤遇合与“眼与凝视的分裂”",
+          "title": "《讨论班第十一卷》第 1–9 讲·“绝罚”、创伤遇合与“眼与凝视的分裂”",
+          "location": "Chs. I–IX（Sheridan 1977:1–119；尤其《图克与自动机》53–64；《眼与凝视》67–119）",
+          "text": "第 1–5 讲从被 IPA 逐出教会般的“绝罚”（excommunication）出发，打破把“无意识”误当成地窖里堆满本能潜流储藏室的图像，界定无意识具有**脉冲式的“开合张闭”时间结构**——只在滑移错漏中闪现即隐，而**实在界**正作为永远“总是落空却又重返同一地点”的创伤性随机撞击（*tyche*）撕开自动重复的符号网格。随后第 6–9 讲结合萨特“他人目光”与梅洛-庞蒂晚期《可见的与不可见的》，做出著名的**眼（eye）与凝视（gaze）的分裂**（Chs. VI–IX, Sheridan 67–119）：在笛卡尔透视几何学中，观看者仿佛站在金字塔顶点主宰一切视野；然而拉康以荷尔拜因名画《大使们》前景那团令人不安的斜向歪像（anamorphosis）为例——只有当你放弃正面俯瞰特权、侧身退走回望的一刹那，那团模糊污迹才显形为一颗逼视着你的**死人骷髅**！“**我看，只在一点上看；但在我的实存中，我四面八方都在被看着。**”（Sheridan 72）“凝视”根本不属于主体的眼睛，它是外在世界回望我、把我钉入画面成为一个被盯住之污点（tache）的**对象小 a**。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/lacan/",
+          "readingNote": {
+            "title": "精读要点：区分“萨特的他人注视”与“拉康把《大使们》歪像骷髅拆解为‘对象小 a’”",
+            "summary": "萨特笔下的目光还停留在另一个活人窥视我时产生的羞耻交互；拉康把凝视彻底去主体化——甚至一只漂浮海上的沙丁鱼罐头在阳光反光下也在“看着”年轻拉康，暴露了主体并非视野中心。",
+            "location": "Chs. VI–IX（Sheridan 67–119；沙丁鱼罐头 95；《大使们》85–90, 92）",
+            "closeReading": "精读第 6–9 讲可以清晰看清二十世纪法国视觉与空间理论的三代交接：1）**对梅洛-庞蒂与萨特的双重吸收改造**：拉康明确在 Ch. VI–VII 致敬刚刚去世的挚友梅洛-庞蒂遗著《可见的与不可见的》，称赞他揭破了“看见”远比主客几何光学更为原初的肉身世界缠绕，但拉康随即反问——梅洛-庞蒂仍旧保留了温柔诗意的互惠交融，却漏掉了驱力与阉割的那根锋利倒刺，即在看似完满视野里那一块彻底抗拒看清并直指我自身必死匮乏的**歪像盲点（凝视作为对象小 a）**；2）**从电影理论到当代视觉政治**：后世 Laura Mulvey、Joan Copjec 与齐泽克皆从此四讲汲取核心概念，须留意拉康本人的“凝视”首先不属于掌握权力的监控摄像头或男权主体（那属于萨特或福柯全景敞视），而是**视野之中反过来令观看者自身失衡颤栗的对象侧缺口**。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Lacan §2.1 & §2.4",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lacan:work:seminar-11:sec:alienation-separation",
+          "kind": "chapter",
+          "name": "第 16–17 讲·强迫选择 *vel*、象征异化与在匮乏裂缝中分离",
+          "title": "《讨论班第十一卷》第 16–17 讲·强迫选择 vel、象征异化与在匮乏裂缝中分离",
+          "location": "Chs. XVI–XVII（Sheridan 1977:203–229）",
+          "text": "在全卷逻辑学高峰第 16–17 讲，拉康彻底丢掉早年带黑格尔心理学色彩的叙事，改用集合论的相交椭圆模型刻画人类主体诞生的两大逻辑操作：**异化（aliénation）**与**分离（séparation）**。异化并非丧失了某个原本自足的纯净自我，而是一个由强迫逻辑连词 **vel** 支配的假选择，犹如强盗威胁“**要钱还是要命！**”（La bourse ou la vie!，Sheridan 212）：如果选钱，你连命带钱一起丢光；如果你选命，你只保住了一具被抽去钱包（意义被大他者剥夺）的残缺之命！同理，主体被迫进入“存在（being）”与“意义/大他者（meaning / Other）”之间的抉择：拒绝语言就会跌入疯癫无意义，接受语言进入象征界则必定丧失直接圆满“存在”，沦为被首个主能指 $S_1$ 劈成残缺且在意义链中隐没的**衰退主体（aphanisis）**。然而人并未死锁在象征奴役里——**分离**随即在两个集合的重叠**匮乏交集**处诞生：幼儿突然发觉表面全能的大他者（父母、语言、律法）自身也有吞吞吐吐无法回答“为什么要求我这样？”的裂缝与**大他者自身的匮乏**；主体恰恰把自己的必死匮乏叠映进大他者的缺失空洞中，借由认出大他者的不完整而抽身剥离出一丝属于自己的欲望空间与对象小 $a$。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/lacan/",
+          "readingNote": {
+            "title": "精读要点：为什么说拉康绝非“一切皆由大他者决定的绝望结构主义者”？——关键就在“分离（separation）”",
+            "summary": "许多批评者（包括早期部分马克思主义者或德勒兹《反俄狄浦斯》）只盯着第 16 讲的“象征异化”却看漏了第 17 讲的“分离”——大他者自己也是千疮百孔、残缺不全的。",
+            "location": "Ch. XVI Alienation (203–215) & Ch. XVII Separation / Aphanisis (216–229)",
+            "closeReading": "精读这两讲对于把握拉康与马克思、阿尔都塞及德勒兹的分际至关重要：1）**对马克思与自由主体的双重改写**：异化不是悲叹某个前语言的完整“原始真实自我”被异己社会拐跑了——在选入语言（$S_1 - S_2$）之前根本就没有主体存在，唯有进入异化的“缺损之选”，主体才第一次作为“缺少存在的一道空位”降生（“您的自由还是您的生命？”——选“自由”立刻被杀，选“生命”只活在无自由的奴役里）；2）**分离如何开启政治与伦理的主动性？**：儿童不再只问大他者“你想要我做什么（好去讨好你）？”，而是借着追问“他说这些话的同时到底**缺少**什么？如果我彻底消失了他会怎么样？”，刺破大他者全能假象，以此把主体自身从窒息性的母/社会要求吞并中撕裂解放出来；德勒兹与加塔利在《反俄狄浦斯》既吸收了这一无主体裂隙动力，又质疑拉康终究在“对象小 $a$”身上保留了缺失阴影。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Lacan §2.2–2.3",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              },
+              {
+                "label": "SEP · Gilles Deleuze",
+                "url": "https://plato.stanford.edu/entries/deleuze/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "lacan:work:seminar-20",
+      "title": "讨论班第二十卷：再临（Encore）",
+      "aliases": [
+        "Le Séminaire, Livre XX: Encore",
+        "On Feminine Sexuality: The Limits of Love and Knowledge"
+      ],
+      "year": "1972–1973/1975",
       "maturity": "guided",
-      "description": "系统重释无意识、重复、移情与驱力四大概念，并围绕“凝视”与“对象小 a”展开对实在界的深入分析。",
-      "readingNote": null,
+      "description": "拉康晚期转向数理逻辑形式化与女性主义大争辩的核心研讨班（1972–1973 年开讲于法学院，1975 年 Seuil 初版，英译 Bruce Fink 1998）。全卷以极富挑衅性的逻辑量词构造“性化公式”（formulas of sexuation），大胆提出“没有性关系（il n'y a pas de rapport sexuel）”“女人（作为全称普遍类）不存在（La femme n'existe pas）”，并以基督教神秘主义圣女特蕾莎塑像剖解溢出阳具能指统治的补充性“他者/女性享乐”。",
+      "attribution": "年度口授讨论班整理本（1972–1973 学年，Jacques-Alain Miller 校订于 1975 年 Seuil 刊行）",
+      "edition": "共十一讲；Seuil 1975 法文版；Bruce Fink 英译（W. W. Norton 1998）",
+      "source": "https://plato.stanford.edu/entries/lacan/",
+      "readingNote": {
+        "title": "全卷导读：如何不被挑衅性口号“女人不存在”与“没有性关系”彻底误导？",
+        "summary": "这两句震耳欲聋的断言绝不是否定生理女性的存在或肉体欢愉；拉康借助数理逻辑证明“一切欲望与语言皆无从写成完美互补和谐的二元比例公式”。",
+        "location": "Seminar XX Encore（1972–1973/1975; Chs. I, VI–VII 性化表）",
+        "closeReading": "读《再临》需用一阶谓词逻辑而非日常直觉去破译两张著名的“性化矩阵”（Table of Sexuation, Ch. VII）：1）**“男性立场（全称 + 至少一例例外）”**：左边全部受阉割法则（阳具能指 $\\Phi x$）制约，却正靠预设存在“至少一个不受阉割的原始神话父权例外”（$\\exists x \\neg \\Phi x$）才闭合为一套自欺封闭的“全称整体”（All）；2）**“女性立场（非全称 + 无例外）”**：右边没有任何存在者能逃出语言法则（不存在不受限制的“女皇例外”），却又绝不能全盘被阳具能指包圆——即处于逻辑上开放、不可总计的“**非全称（pas-tout / not-all）**”状态！正因为没有一个单一普遍的能指能统括“大写的女人（La femme）”，女人作为封闭本质类才“不存在”，这也赋予女性位置突破阳具有限享乐而触及无限补充享乐（与波罗米结拓扑）的颠覆潜能，并深刻影响了伊里加雷、克里斯蒂娃与巴特勒的激进性别论争。",
+        "sources": [
+          {
+            "label": "SEP · Jacques Lacan §2.3–2.4",
+            "url": "https://plato.stanford.edu/entries/lacan/"
+          },
+          {
+            "label": "SEP · Continental Feminism",
+            "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "lacan:work:autres-ecrits",
+      "title": "其他文集",
+      "aliases": [
+        "Autres écrits"
+      ],
+      "year": "2001",
+      "maturity": "guided",
+      "description": "拉康逝后二十年由米勒整理出版的重大书面文献补编（Seuil 2001，pp. 1–614），囊括未收入 1966 年《文集》之全部重要已刊论著：包括早年百科全书长文《家庭情结》（1938）、《战后英国精神病学》（1947）、结构转向期论《拉康致巴黎学生/弗洛伊德学派创立书》（1964），以及晚年极其深奥的《L'étourdit》（1972）、《电视》（Télévision, 1974）与论乔伊斯结（1975–1979）。",
+      "attribution": "身后书面文稿补编合集（收录 1938–1980 年单行小册、期刊序跋与访谈文本，Jacques-Alain Miller 编订，2001 年 Seuil 初版）",
+      "edition": "Seuil 2001 法文精装版（614 页）；英译散见 Norton 刊《Television: A Challenge to the Psychoanalytic Establishment》(1990) 等",
+      "source": "https://www.seuil.com/",
+      "readingNote": {
+        "title": "导读：补齐《文集》之外“早年出发点（1938）”与“晚年《电视》/拓扑学冲刺（1970s）”的两端拼图",
+        "summary": "若只读 1966 年《文集》，很容易停在“索绪尔结构主义者拉康”的定格画面；《其他文集》恰恰完整呈现他 1966 年以后向数学拓扑与实在界伦理纵深推进的十余年。",
+        "location": "Autres écrits（Seuil 2001:23–84 家庭情结；449–495 L'étourdit；509–545 电视）",
+        "closeReading": "此卷内两篇最值得哲学读者优先定位的坐标文稿是：1）**《家庭情结》（1938, pp. 23–84）**：当年拉康尚受迪尔凯姆社会学与科耶夫启发撰写给《法国百科全书》，早早从现代核心家庭父权衰落切入“自我与侵犯性”机制，预示了镜像阶段；2）**《电视》（1974, pp. 509–545）**：拉康面对法国电视台镜头用最凝练又最锐利的格言回应米勒提问（开篇即抛名句“我总是说出真理，只是无法说尽全部——因为词语根本不够用”），集中拆解精神分析“伦理即说清自身欲望”如何直面资本主义加速与科学物化。",
+        "sources": [
+          {
+            "label": "SEP · Jacques Lacan §1 & Bibliography",
+            "url": "https://plato.stanford.edu/entries/lacan/"
+          },
+          {
+            "label": "Éditions du Seuil",
+            "url": "https://www.seuil.com/"
+          }
+        ]
+      },
       "sections": []
     }
-  ],
-  "themeRelations": []
+  ]
 }

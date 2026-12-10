@@ -2061,14 +2061,15 @@
     "fromPerson": "nietzsche",
     "toPerson": "freud",
     "fromNode": "nietzsche:work:genealogy-of-morals:sec:essay2",
-    "toNode": "freud:work:civilization-discontents",
+    "toNode": "freud:work:civilization-discontents:sec:aggression-guilt",
     "type": "承接",
-    "note": "尼采在《道德的谱系》中关于本能受阻转向内心形成“内疚良知”的心理学洞察，深刻预告了弗洛伊德的超我与压抑学说；弗洛伊德坦言曾刻意晚读尼采以避免受其惊人相似直觉的干扰。",
+    "note": "尼采在《道德的谱系》第二篇中揭示动物性本能受阻转向内心啃噬自身形成“负罪良心”，与弗洛伊德在《文明及其不满》第 7 章阐述的攻击驱力内化为残酷“超我”高度同构；弗洛伊德在《自传研究》坦言早年曾刻意避读尼采以避免干扰其独立临床观察。",
     "main": false,
-    "source": "https://plato.stanford.edu/entries/freud/",
+    "source": "https://iep.utm.edu/freud/",
     "reference": {
-      "label": "弗洛伊德《自传研究》与《文明及其不满》第 7 章",
-      "kind": "primary"
+      "label": "弗洛伊德《文明及其不满》第 7 章（SE XXI:123–133）与《自传研究》（SE XX:59–60）对照尼采《道德的谱系》第二篇",
+      "kind": "primary",
+      "work": "文明及其不满"
     },
     "additionalReference": null
   },
@@ -2480,14 +2481,14 @@
     "id": "freud-marcuse",
     "fromPerson": "freud",
     "toPerson": "marcuse",
-    "fromNode": "freud:work:civilization-discontents",
+    "fromNode": "freud:work:civilization-discontents:sec:aggression-guilt",
     "toNode": "marcuse:work:eros-and-civilization:sec:surplus-repression",
     "type": "回应",
-    "note": "马尔库塞在《爱欲与文明》中正面改写弗洛伊德《文明及其不满》“文明必然加深压抑”的悲观论断，引入“基本压抑”与“额外压抑”及“操作原则”的历史区分，论证在当代丰裕生产力条件下“满足的理性”与非压抑性文明并非空想。",
+    "note": "马尔库塞在《爱欲与文明》中正面改写弗洛伊德《文明及其不满》第 5–8 章“文明必然加深压抑与罪疚”的悲观论断，引入“基本压抑”与“额外压抑”及“操作原则”的历史区分，论证在当代丰裕生产力条件下“满足的理性”与非压抑性文明并非空想。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/marcuse/",
     "reference": {
-      "label": "马尔库塞《爱欲与文明》第 1–2、6 章（Beacon Press 1955:11–54, 129–139）对照弗洛伊德《文明及其不满》",
+      "label": "马尔库塞《爱欲与文明》第 1–2、6 章（Beacon Press 1955:11–54, 129–139）对照弗洛伊德《文明及其不满》（SE XXI:106–145）",
       "kind": "primary",
       "work": "爱欲与文明"
     },
@@ -2514,14 +2515,15 @@
     "fromPerson": "freud",
     "toPerson": "lacan",
     "fromNode": "freud:work:interpretation-of-dreams:sec:dream-work",
-    "toNode": "lacan:work:ecrits",
+    "toNode": "lacan:work:ecrits:sec:instance-of-letter",
     "type": "承接",
-    "note": "拉康高举“回到弗洛伊德”旗帜，反击美国自我心理学对弗洛伊德的庸俗化，借语言学重释梦工作的凝缩与移置，确立“无意识像语言一样构成”的核心命题。",
+    "note": "拉康高举“回到弗洛伊德”旗帜，反击美国自我心理学对弗洛伊德的庸俗化，在《无意识中文字的动因》借索绪尔与雅各布森重释《梦的解析》第 6 章梦工作的凝缩与移置，确立“无意识像语言一样构成”及隐喻/转喻公式。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/lacan/",
     "reference": {
-      "label": "拉康《文集·无意识中文字的动因》（1957）",
-      "kind": "primary"
+      "label": "拉康《文集·无意识中文字的动因》（Seuil 1966:493–528; Fink 2006:412–441）对照弗洛伊德《梦的解析》第 6 章",
+      "kind": "primary",
+      "work": "文集"
     },
     "additionalReference": null
   },
@@ -2530,14 +2532,15 @@
     "fromPerson": "saussure",
     "toPerson": "lacan",
     "fromNode": "saussure:work:course-general-linguistics:sec:arbitrariness",
-    "toNode": "lacan:work:ecrits",
+    "toNode": "lacan:work:ecrits:sec:instance-of-letter",
     "type": "承接",
-    "note": "拉康颠覆索绪尔的符号公式，把大写的能指置于所指之上（S/s），强调意义并非固定对应单个所指，而是在能指链的不断滑动与隐喻/转喻置换中产生。",
+    "note": "拉康在《无意识中文字的动因》中彻底倒转索绪尔《普通语言学教程》的椭圆符号图式，把大写的能指置于隔绝栏上方的所指之上（S/s），论证意义并不绑定单个现成概念，而是在能指链的不断滑动、缝合与隐喻/转喻置换中生成。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/lacan/",
     "reference": {
-      "label": "拉康《文集·无意识中文字的动因》",
-      "kind": "primary"
+      "label": "拉康《文集·无意识中文字的动因》（Seuil 1966:497–518; Fink 2006:414–431）对照索绪尔《普通语言学教程》第 1 编第 1 章",
+      "kind": "primary",
+      "work": "文集"
     },
     "additionalReference": null
   },
@@ -2756,14 +2759,15 @@
     "fromPerson": "saussure",
     "toPerson": "levi-strauss",
     "fromNode": "saussure:work:course-general-linguistics:sec:linguistic-value",
-    "toNode": "levi-strauss:work:structural-anthropology",
+    "toNode": "levi-strauss:work:structural-anthropology:sec:phonology-kinship",
     "type": "承接",
-    "note": "列维-斯特劳斯经雅各布森引介将索绪尔的共时差异与音位对立方法整体移植到人类学，揭示亲属婚姻、图腾与神话同样如语言般由无意识二元结构构成。",
+    "note": "列维-斯特劳斯经雅各布森引介将索绪尔的共时差异系统与布拉格音位对立方法整体移植到人类学，在《结构人类学》第 2 章借“亲属原子”证明亲属称谓、婚姻与神话同样受无意识二元关系矩阵支配。",
     "main": true,
-    "source": "https://plato.stanford.edu/entries/structuralism/",
+    "source": "https://iep.utm.edu/philosophy-of-anthropology/",
     "reference": {
-      "label": "列维-斯特劳斯《结构人类学》第 2 章「语言学和人类学中的结构分析」",
-      "kind": "primary"
+      "label": "列维-斯特劳斯《结构人类学》第 2 章「语言学和人类学中的结构分析」（Basic Books 1963:31–54）对照索绪尔《普通语言学教程》第 2 编第 4 章",
+      "kind": "primary",
+      "work": "结构人类学"
     },
     "additionalReference": null
   },
@@ -2772,14 +2776,15 @@
     "fromPerson": "rousseau",
     "toPerson": "levi-strauss",
     "fromNode": "rousseau:work:inequality:sec:part1-state-of-nature",
-    "toNode": "levi-strauss:work:tristes-tropiques",
+    "toNode": "levi-strauss:work:tristes-tropiques:sec:rousseau-entropy",
     "type": "承接",
-    "note": "列维-斯特劳斯盛赞卢梭为“人文科学之父”，在《忧郁的热带》与纪念演讲中推崇卢梭通过同情与自我陌生化去理解异文化、反思现代文明代价的伦理眼光。",
+    "note": "列维-斯特劳斯推尊卢梭为“人文科学真正的奠基人”，在《忧郁的热带》第 38 章《一小杯朗姆酒》及 1962 年专题讲演中盛赞卢梭通过怜悯与自我陌生化去凝视他者、反思近代殖民文明代价的伦理眼光。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/rousseau/",
     "reference": {
-      "label": "列维-斯特劳斯《忧郁的热带》第 38 章、《卢梭：人文科学的奠基人》（1962）",
-      "kind": "primary"
+      "label": "列维-斯特劳斯《忧郁的热带》第 38 章（Weightman 1973:383–393）及《卢梭：人文科学的奠基人》（1962）",
+      "kind": "primary",
+      "work": "忧郁的热带"
     },
     "additionalReference": null
   },
@@ -3286,15 +3291,16 @@
     "id": "saussure-derrida",
     "fromPerson": "saussure",
     "toPerson": "derrida",
-    "fromNode": "saussure:work:course-general-linguistics:sec:arbitrariness",
+    "fromNode": "saussure:work:course-general-linguistics:sec:langue-parole-writing",
     "toNode": "derrida:work:grammatology:sec:end-of-book",
     "type": "回应",
-    "note": "德里达赞赏索绪尔揭示语言由纯粹差异构成，却在《论文字学》第 1 部第 2 章剖析索绪尔把书写贬为口语外在污染的矛盾，借“原初书写”与“延异”彻底解构西方语音中心主义。",
+    "note": "德里达高度肯定索绪尔揭示语言由纯粹差异构成，却在《论文字学》第 1 部第 2 章抓住《普通语言学教程》导论第 6 章“文字对语言的篡夺”展开解构，剖析其把书写贬为口语外在污染的矛盾，借“原初书写”与“延异”彻底解构西方语音中心主义。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/derrida/",
     "reference": {
-      "label": "德里达《论文字学》第 1 部第 2 章「语言学与文字学」对照索绪尔《普通语言学教程》导论第 6 章",
-      "kind": "primary"
+      "label": "德里达《论文字学》第 1 部第 2 章「语言学与文字学」（Minuit 1967:42–108）直批索绪尔《普通语言学教程》导论第 6 章",
+      "kind": "primary",
+      "work": "论文字学"
     },
     "additionalReference": null
   },
@@ -3309,8 +3315,9 @@
     "main": true,
     "source": "https://plato.stanford.edu/entries/feminism-gender/",
     "reference": {
-      "label": "巴特勒《性别麻烦》第 1 章第 2–3 节（1990）",
-      "kind": "primary"
+      "label": "巴特勒《性别麻烦》第 1 章第 2–3 节（Routledge 1999:11–18）与第 3 章第 4 节直承并推进波伏娃《第二性》",
+      "kind": "primary",
+      "work": "性别麻烦：女性主义与身份的颠覆"
     },
     "additionalReference": null
   },
@@ -3325,8 +3332,9 @@
     "main": true,
     "source": "https://plato.stanford.edu/entries/feminism-gender/",
     "reference": {
-      "label": "巴特勒《性别麻烦》第 3 章第 2 节（1990）与《权力的精神生活》（1997）对照福柯《知识的意志》",
-      "kind": "primary"
+      "label": "巴特勒《性别麻烦》第 3 章第 2 节（Routledge 1999:119–141）与《权力的精神生活》第 3 章（1997）对照福柯《知识的意志》",
+      "kind": "primary",
+      "work": "性别麻烦：女性主义与身份的颠覆"
     },
     "additionalReference": null
   },
@@ -3335,14 +3343,15 @@
     "fromPerson": "derrida",
     "toPerson": "butler",
     "fromNode": "derrida:work:writing-and-difference:sec:structure-sign-play",
-    "toNode": "butler:work:bodies-that-matter",
+    "toNode": "butler:work:bodies-that-matter:sec:materialization-citationality",
     "type": "承接",
-    "note": "巴特勒在《重要的身体》中承接德里达（包括《书写与差异》的去中心重复观及《签名 事件 语境》的符号“可引述性” citationality）论证，说明性别规范为何须靠不断重复来维系、又为何总在重复错位中暴露颠覆缝隙。",
+    "note": "巴特勒在《重要的身体》导论与第 1 章中承接德里达（包括《书写与差异》的去中心重复观及《签名 事件 语境》的符号“可引述性” citationality）论证，说明性别规范为何须靠反复引述来实现身体物质化、又为何总在重复错位中暴露颠覆缝隙。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/feminism-gender/",
     "reference": {
-      "label": "巴特勒《重要的身体》导论与第 8 章（1993）对照德里达《书写与差异》《哲学边缘》",
-      "kind": "primary"
+      "label": "巴特勒《重要的身体》导论与第 1、8 章（Routledge 1993:12–16, 224–227）对照德里达《书写与差异》《哲学边缘》",
+      "kind": "primary",
+      "work": "重要的身体：论“性”的话语界限"
     },
     "additionalReference": null
   },
@@ -4327,8 +4336,9 @@
     "main": false,
     "source": "https://plato.stanford.edu/entries/deleuze/",
     "reference": {
-      "label": "德勒兹、加塔利《反俄狄浦斯》第 1–2 章（1972）评弗洛伊德俄狄浦斯化与欲望匮乏观",
-      "kind": "primary"
+      "label": "德勒兹、加塔利《反俄狄浦斯》第 1–2 章（Minuit 1972）评弗洛伊德《梦的解析》《性学三论》的俄狄浦斯化与欲望匮乏观",
+      "kind": "primary",
+      "work": "反俄狄浦斯（资本主义与精神分裂第一卷）"
     },
     "additionalReference": null
   },
@@ -4502,15 +4512,15 @@
     "fromPerson": "brentano",
     "toPerson": "freud",
     "fromNode": "brentano:work:psychology:sec:consciousness-unity",
-    "toNode": "freud:work:interpretation-of-dreams:sec:dream-work",
+    "toNode": "freud:work:interpretation-of-dreams:sec:topography-primary-process",
     "type": "师承",
-    "note": "青年弗洛伊德 1874–1876 年在维也纳大学连续五个学期选修布伦塔诺哲学课，并在致西尔伯施泰因信中盛赞其才智；然而精神分析后来以“动力无意识”为核心立论，恰恰同布伦塔诺在《从经验立场看心理学》卷二第 2 章坚决否认无意识心理现象构成鲜明分岔。",
+    "note": "青年弗洛伊德 1874–1876 年在维也纳大学连续五个学期选修布伦塔诺哲学课，并在致西尔伯施泰因信中盛赞其才智；然而《梦的解析》第 7 章正式确立“动力无意识”为精神生活根基，恰恰同布伦塔诺《从经验立场看心理学》卷二第 2 章坚决否认无意识心理现象构成鲜明分岔。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/brentano/",
     "reference": {
-      "label": "弗洛伊德致爱德华·西尔伯施泰因书信（1875 年 3 月）对照布伦塔诺《从经验立场看心理学》卷二第 2 章",
+      "label": "弗洛伊德致爱德华·西尔伯施泰因书信（1875 年 3 月）及《梦的解析》第 7 章（SE V:610–621）对照布伦塔诺《从经验立场看心理学》卷二第 2 章",
       "kind": "primary",
-      "work": "从经验立场看心理学"
+      "work": "梦的解析"
     },
     "additionalReference": null
   },
@@ -6155,15 +6165,355 @@
     "fromPerson": "althusser",
     "toPerson": "butler",
     "fromNode": "althusser:work:ideology-isa:sec:interpellation",
-    "toNode": "butler:work:bodies-that-matter",
+    "toNode": "butler:work:bodies-that-matter:sec:lesbian-phallus-queer",
     "type": "承接",
-    "note": "朱迪斯·巴特勒在《重要的身体》（1993）与《权力的精神生活》（1997）中专章重释阿尔都塞街头警察“询唤”场景：规范主体正是在“被呼喊—转身应答”的持续引述仪式中物质化成形，而呼喊落空或错位恰为性别规范的操演颠覆打开缝隙。",
+    "note": "朱迪斯·巴特勒在《重要的身体》第 8 章《批判性的酷儿》（1993）与《权力的精神生活》第 4 章（1997）中专节重释阿尔都塞街头警察“询唤”场景：规范主体正是在“被呼喊—转身应答”的持续引述仪式中物质化成形，而“酷儿”一词对辱骂呼喊的反手挪用恰为颠覆打开缝隙。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/althusser/",
     "reference": {
-      "label": "巴特勒《重要的身体》导论与第 4 章、《权力的精神生活》第 4 章评阿尔都塞《意识形态国家机器》（1970）",
+      "label": "巴特勒《重要的身体》第 8 章（Routledge 1993:223–242）与《权力的精神生活》第 4 章（1997:106–131）评阿尔都塞《意识形态和意识形态国家机器》（1970）",
       "kind": "primary",
       "work": "重要的身体：论“性”的话语界限"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "schopenhauer-freud",
+    "fromPerson": "schopenhauer",
+    "toPerson": "freud",
+    "fromNode": "schopenhauer:work:world-as-will:sec:book4-suffering-denial",
+    "toNode": "freud:work:beyond-pleasure:sec:eros-death-drive",
+    "type": "回应",
+    "note": "弗洛伊德在《超越快乐原则》第 6 章（SE XVIII:49–50）明确承认“我们不知不觉驶进了叔本华哲学的港湾：对他而言死亡是生命真正的结果与旨归”；并在《精神分析运动史》与《自传研究》中坦承叔本华关于盲目生命意志、压抑（疯狂作为对记忆的抗拒）与性欲的哲学直觉同精神分析高度契合，只是他早年为保持临床独立而刻意迟读其全书。",
+    "main": false,
+    "source": "https://iep.utm.edu/freud/",
+    "reference": {
+      "label": "弗洛伊德《超越快乐原则》第 6 章（SE XVIII:49–50）及《精神分析运动史》（SE XIV:15–16）引叔本华《作为意志和表象的世界》",
+      "kind": "primary",
+      "work": "超越快乐原则"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "freud-sartre",
+    "fromPerson": "freud",
+    "toPerson": "sartre",
+    "fromNode": "freud:work:interpretation-of-dreams:sec:topography-primary-process",
+    "toNode": "sartre:work:being-and-nothingness:sec:bad-faith-waiter",
+    "type": "回应",
+    "note": "萨特在《存在与虚无》第 1 部第 2 章第 1 节专门批判弗洛伊德第一地形学的“心理稽查官（censeur）”模型，提出著名的审查官悖论——要拦截羞耻欲望就必须先认出并知道什么是该隐藏的，因而“无意识审查”仍暗暗预设了分裂自欺的透明意识；萨特并在第 4 部第 2 章另立“存在主义精神分析”以原始自由筹划替代无意识决定论。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/sartre/",
+    "reference": {
+      "label": "萨特《存在与虚无》第 1 部第 2 章第 1 节评弗洛伊德审查官机制，及第 4 部第 2 章「存在主义精神分析」",
+      "kind": "primary",
+      "work": "存在与虚无"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "freud-popper",
+    "fromPerson": "freud",
+    "toPerson": "popper",
+    "fromNode": "freud:work:interpretation-of-dreams:sec:wish-fulfillment",
+    "toNode": "popper:work:conjectures-refutations:sec:science-pseudo-science",
+    "type": "回应",
+    "note": "波普尔在《猜想与反驳》第 1 章《科学：猜想与反驳》（1963）中回顾 1919 年维也纳亲历，将弗洛伊德精神分析与阿德勒心理学树立为“总能通过免疫特设解释被一切相反临床事例证实、却无法列出任何可被证伪禁区”的伪科学典型，与爱因斯坦冒险预测日食光线偏折形成科学划界对照。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/popper/",
+    "reference": {
+      "label": "波普尔《猜想与反驳》第 1 章（1963:33–39）评弗洛伊德《梦的解析》与精神分析可证伪性",
+      "kind": "primary",
+      "work": "猜想与反驳"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "freud-adorno",
+    "fromPerson": "freud",
+    "toPerson": "adorno",
+    "fromNode": "freud:work:civilization-discontents:sec:aggression-guilt",
+    "toNode": "adorno:work:dialectic-enlightenment:sec:antisemitism",
+    "type": "承接",
+    "note": "阿多诺与霍克海默在《启蒙辩证法》第 5 章《反犹主义要素》与附论 I 及《权威人格》中深度征引弗洛伊德《文明及其不满》与《群体心理学与自我的分析》，揭示法西斯极权暴力如何利用现代个体压抑克制后积聚的攻击能量与“病态投射”煽动群众认同。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/adorno/",
+    "reference": {
+      "label": "霍克海默、阿多诺《启蒙辩证法》第 5 章（GS 3:192–234）与阿多诺《弗洛伊德理论与法西斯宣传模式》（1951）",
+      "kind": "primary",
+      "work": "启蒙辩证法"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "freud-habermas",
+    "fromPerson": "freud",
+    "toPerson": "habermas",
+    "fromNode": "freud:work:interpretation-of-dreams:sec:dream-work",
+    "toNode": "habermas:work:knowledge-interests",
+    "type": "回应",
+    "note": "哈贝马斯在《认识与兴趣》（1968）第 10–12 章专章剖析弗洛伊德《梦的解析》与临床元心理学，将精神分析树立为融合因果解释与深度解释学“自我反思”以解除系统性扭曲沟通的批判科学范例，同时批评弗洛伊德本人受十九世纪自然科学主义自我误解所蔽。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/habermas/",
+    "reference": {
+      "label": "哈贝马斯《认识与兴趣》第 10–12 章（Suhrkamp 1968:262–348）深度评析弗洛伊德精神分析方法论",
+      "kind": "primary",
+      "work": "认识与兴趣"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "freud-foucault",
+    "fromPerson": "freud",
+    "toPerson": "foucault",
+    "fromNode": "freud:work:three-essays",
+    "toNode": "foucault:work:will:sec:speech",
+    "type": "回应",
+    "note": "福柯在《性史第一卷：知识的意志》（1976）中彻底重估弗洛伊德：一方面肯定《性学三论》打破 19 世纪血缘退化精神病学的历史功绩，另一方面却批判精神分析在打破旧压抑假说的同时，反倒继承了中世纪基督教告解仪式并构筑出一套“通过医学权威听诊将性驱力话语全面征召入‘性装置’（dispositif de sexualité）”的新权力—知识技术。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/foucault/",
+    "reference": {
+      "label": "福柯《性史第一卷：知识的意志》第 1–4 部及第 5 部末尾（Gallimard 1976:70–75, 198–211）评弗洛伊德",
+      "kind": "primary",
+      "work": "性史·第一卷 知识的意志"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "freud-butler",
+    "fromPerson": "freud",
+    "toPerson": "butler",
+    "fromNode": "freud:work:ego-and-id:sec:superego-id-conflict",
+    "toNode": "butler:work:gender-trouble:sec:heterosexual-matrix",
+    "type": "承接",
+    "note": "巴特勒在《性别麻烦》第 2 章第 3 节《弗洛伊德与性别的忧郁》（1990）与《权力的精神生活》第 5 章（1997）中创造性地重读弗洛伊德《自我与本我》第 3 章（“自我是被抛弃对象倾注的沉淀”）及《哀悼与忧郁》，论证文化对同性依恋的禁止与无法哀悼如何内化凝结为稳固的异性恋性别认同。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/femapproach-continental/",
+    "reference": {
+      "label": "巴特勒《性别麻烦》第 2 章第 3 节（Routledge 1999:73–91）与《权力的精神生活》第 5 章重读弗洛伊德《自我与本我》第 3 章",
+      "kind": "primary",
+      "work": "性别麻烦：女性主义与身份的颠覆"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "saussure-merleau-ponty",
+    "fromPerson": "saussure",
+    "toPerson": "merleau-ponty",
+    "fromNode": "saussure:work:course-general-linguistics:sec:linguistic-value",
+    "toNode": "merleau-ponty:work:phenomenology-perception:sec:world-expression",
+    "type": "承接",
+    "note": "梅洛-庞蒂自 1940 年代末接任索邦讲座起率先把索绪尔《普通语言学教程》引入法国现象学界，在《符号》（1960《间接地语言与沉默之声》《论语言现象学》）与早期言语表达论对话，借索绪尔“意义在符号横向差异间隙中萌现”重塑具身表达与共在历史观。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/merleau-ponty/",
+    "reference": {
+      "label": "梅洛-庞蒂《符号》（Signes, Gallimard 1960:49–122）论索绪尔共时价值与“说话主体”，对照《知觉现象学》第 1 部第 6 章",
+      "kind": "primary",
+      "work": "知觉现象学"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hegel-lacan",
+    "fromPerson": "hegel",
+    "toPerson": "lacan",
+    "fromNode": "hegel:work:phenomenology:sec:master-slave",
+    "toNode": "lacan:work:ecrits:sec:subversion-subject",
+    "type": "承接",
+    "note": "1933–1939 年间拉康连续旁听亚历山大·科耶夫关于黑格尔《精神现象学》第 4 章的经典讲座，将其主奴生死承认辩证法与“欲望指向他者的欲望”熔铸为《镜像阶段》的想象对立与《罗马报告》《主体的颠覆》（1960）之主体欲望结构，同时拒绝黑格尔绝对知识闭环。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/lacan/",
+    "reference": {
+      "label": "拉康《文集·主体的颠覆与弗洛伊德无意识中的欲望辩证法》（Seuil 1966:795–803; Fink 2006:672–679）重读黑格尔《精神现象学》",
+      "kind": "primary",
+      "work": "文集"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "kant-lacan",
+    "fromPerson": "kant",
+    "toPerson": "lacan",
+    "fromNode": "kant:work:practical-critique:sec:analytic-fact",
+    "toNode": "lacan:work:seminar-7:sec:das-ding-sublimation",
+    "type": "回应",
+    "note": "拉康在《讨论班第七卷》第 6 讲《论道德律》（1959）与《文集》名篇《康德与萨德》（1963，Seuil 765–790）中正面解剖康德《实践理性批判》抽除一切经验病理快乐的绝对定言命令，指出形式普遍律令的无条件施令结构正与萨德式冷酷超我享乐构成隐秘同构。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/lacan/",
+    "reference": {
+      "label": "拉康《讨论班第七卷》第 6 讲（Porter 1992:71–84）及《文集·康德与萨德》（Seuil 1966:765–790; Fink 2006:645–668）评康德《实践理性批判》",
+      "kind": "primary",
+      "work": "讨论班第七卷：精神分析的伦理学"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "lacan-deleuze",
+    "fromPerson": "lacan",
+    "toPerson": "deleuze",
+    "fromNode": "lacan:work:seminar-11:sec:alienation-separation",
+    "toNode": "deleuze:work:anti-oedipus:sec:desiring-production",
+    "type": "回应",
+    "note": "德勒兹与加塔利在《反俄狄浦斯》（1972）第 1–2 章高度赞扬拉康在《文集》与《讨论班第十一卷》发现不隶属于统一自我的“部分对象（对象小 a）”与多向能指流动，却严厉批评拉康派终究又通过“父之名”“阉割”与“大他者匮乏”把能动欲望重新锁回缺失悲剧之内。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/deleuze/",
+    "reference": {
+      "label": "德勒兹、加塔利《反俄狄浦斯》第 1–2 章（Minuit 1972:34–38, 97–102）评拉康《文集》与《讨论班第十一卷》对象小 a 理论",
+      "kind": "primary",
+      "work": "反俄狄浦斯（资本主义与精神分裂第一卷）"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "lacan-butler",
+    "fromPerson": "lacan",
+    "toPerson": "butler",
+    "fromNode": "lacan:work:ecrits:sec:mirror-stage-essay",
+    "toNode": "butler:work:bodies-that-matter:sec:lesbian-phallus-queer",
+    "type": "回应",
+    "note": "巴特勒在《性别麻烦》第 2 章（1990）与《重要的身体》第 2 章《女同性恋阳具》（1993）中重审拉康《镜像阶段》与《阳具的意指》，质疑将“父之名”与“阳具”固定为先于历史的普遍象征能指特权，提出借助挪用与“形态学想象”解构阳具中心独占权。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/feminism-gender/",
+    "reference": {
+      "label": "巴特勒《重要的身体》第 2 章（Routledge 1993:57–91）与《性别麻烦》第 2 章第 2 节（1999:56–72）评拉康《文集》",
+      "kind": "primary",
+      "work": "重要的身体：论“性”的话语界限"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "levi-strauss-beauvoir",
+    "fromPerson": "levi-strauss",
+    "toPerson": "beauvoir",
+    "fromNode": "levi-strauss:work:elementary-structures:sec:reciprocity-exchange",
+    "toNode": "beauvoir:work:second-sex:sec:woman-as-other",
+    "type": "承接",
+    "note": "波伏娃在《第二性》（1949）出版前夕阅读了列维-斯特劳斯刚答辩通过的《亲属关系的基本结构》校样，不仅在《现代》杂志发表专篇书评，更在《第二性》卷一导言与第 2 编直引其“自我/他者”二元范畴与跨氏族交换妇女论据，揭示两性之间互惠对称契约何以单向失衡固化为男性主体与女性“绝对他者”。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/beauvoir/",
+    "reference": {
+      "label": "波伏娃《第二性》卷一导言（Gallimard 1949:16–20）及书评〈列维-斯特劳斯《亲属关系的基本结构》〉（Les Temps Modernes, 1949）",
+      "kind": "primary",
+      "work": "第二性"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "sartre-levi-strauss",
+    "fromPerson": "sartre",
+    "toPerson": "levi-strauss",
+    "fromNode": "sartre:work:critique-dialectical-reason:sec:series-fused-group",
+    "toNode": "levi-strauss:work:savage-mind:sec:history-dialectic-sartre",
+    "type": "回应",
+    "note": "列维-斯特劳斯在《野性的思维》（1962）压轴第 9 章《历史与辩证法》专门针对萨特《辩证理性批判》（1960）展开哲学大论战，拆穿把“历史辩证法”供奉为凌驾共时分析理性之上的欧洲中心历史神话，反称历史学亦只是一套有待结构解码的时间编码，宣示人文科学的终极使命在于“消解人”。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/sartre/",
+    "reference": {
+      "label": "列维-斯特劳斯《野性的思维》第 9 章「历史与辩证法」（Chicago 1966:245–269）逐节反驳萨特《辩证理性批判》",
+      "kind": "primary",
+      "work": "野性的思维"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "levi-strauss-derrida",
+    "fromPerson": "levi-strauss",
+    "toPerson": "derrida",
+    "fromNode": "levi-strauss:work:tristes-tropiques:sec:writing-lesson",
+    "toNode": "derrida:work:grammatology:sec:supplement",
+    "type": "回应",
+    "note": "德里达在《论文字学》（1967）第 2 部第 1–2 章长篇解构列维-斯特劳斯《忧郁的热带》第 28 章《书写课》，揭示南比克瓦拉部落早已严格存在的“禁止直呼私名”命名等级暴力本身就是原初书写政治，从而拆穿结构人类学家将罪恶全归咎于外来线性文字并怀旧纯真口语共同体的卢梭式罗曼蒂克幻象。",
+    "main": true,
+    "source": "https://plato.stanford.edu/entries/derrida/",
+    "reference": {
+      "label": "德里达《论文字学》第 2 部第 1–2 章「文字的暴力：从列维-斯特劳斯到卢梭」（Minuit 1967:149–202）评《忧郁的热带》第 28 章",
+      "kind": "primary",
+      "work": "论文字学"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "levi-strauss-derrida-play",
+    "fromPerson": "levi-strauss",
+    "toPerson": "derrida",
+    "fromNode": "levi-strauss:work:elementary-structures:sec:incest-nature-culture",
+    "toNode": "derrida:work:writing-and-difference:sec:structure-sign-play",
+    "type": "回应",
+    "note": "德里达在 1966 年巴尔的摩大会名篇《人文科学话语中的结构、符号与游戏》（收《书写与差异》第 10 章）以列维-斯特劳斯《亲属关系的基本结构》中“乱伦禁忌既普遍自然又受文化规范”的二元丑闻及《野性的思维》“修补匠”（bricoleur）为突破口，论证结构早已失去超验中心而步入去中心化符号的自由游戏。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/derrida/",
+    "reference": {
+      "label": "德里达《书写与差异·结构、符号与游戏》（Seuil 1967:409–428）细读列维-斯特劳斯《亲属关系》与《野性的思维》",
+      "kind": "primary",
+      "work": "书写与差异"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "hegel-butler",
+    "fromPerson": "hegel",
+    "toPerson": "butler",
+    "fromNode": "hegel:work:phenomenology:sec:master-slave",
+    "toNode": "butler:work:precarious-life:sec:mourning-vulnerability",
+    "type": "承接",
+    "note": "巴特勒以追踪黑格尔欲望与承认理论在法国二十世纪接收的《欲望的主体》（1987）步入哲学界，进而在《权力的精神生活》（1997）重释《精神现象学》第 4 章主奴辩证向“苦恼意识”之内化转折，并在《脆弱的生命》（2004）将黑格尔式互依承认结构推演为“唯有经由他者面容与丧失敞开才能成立的主体伦理”。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/recognition/",
+    "reference": {
+      "label": "巴特勒《欲望的主体》（1987）、《权力的精神生活》第 1 章（1997:31–62）及《脆弱的生命》第 2 章（2004:43–49）重读黑格尔《精神现象学》",
+      "kind": "primary",
+      "work": "脆弱的生命：哀悼与暴力的力量"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "levi-strauss-butler",
+    "fromPerson": "levi-strauss",
+    "toPerson": "butler",
+    "fromNode": "levi-strauss:work:elementary-structures:sec:incest-nature-culture",
+    "toNode": "butler:work:gender-trouble:sec:heterosexual-matrix",
+    "type": "回应",
+    "note": "巴特勒在《性别麻烦》第 2 章第 1 节《结构主义的批判性交换》（1990）与《安提戈涅的主张》（2000）中直指列维-斯特劳斯《亲属关系的基本结构》将“父权异性恋婚姻交换”与乱伦禁忌提升为先于历史政治的普遍自然/文化契约门槛，遮蔽了亲属律法本身在禁绝非规范性欲与重构家庭形态中的历史可塑性。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/feminism-gender/",
+    "reference": {
+      "label": "巴特勒《性别麻烦》第 2 章第 1 节（Routledge 1999:48–56）及《安提戈涅的主张》第 1–3 章（2000）评列维-斯特劳斯亲属结构律",
+      "kind": "primary",
+      "work": "性别麻烦：女性主义与身份的颠覆"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "arendt-butler",
+    "fromPerson": "arendt",
+    "toPerson": "butler",
+    "fromNode": "arendt:work:human-condition:sec:public-private",
+    "toNode": "butler:work:assembly",
+    "type": "回应",
+    "note": "巴特勒在《走向集会操演理论》（2015）第 2–3 章正面商榷汉娜·阿伦特《人的境况》第 2 章的公私领域划分：高度吸纳阿伦特“政治复数性与显现空间”洞见，同时批判其把维持肉身温饱、庇护与生存依赖的家政身体需要排斥出城邦公共行动之外的古典二分，论证脆弱身体共聚街头本身即是争生存权力的政治言行。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/arendt/",
+    "reference": {
+      "label": "巴特勒《走向集会操演理论》第 2–3 章（Harvard UP 2015:66–122）评阿伦特《人的境况》第 2 章",
+      "kind": "primary",
+      "work": "走向集会操演理论"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "adorno-butler",
+    "fromPerson": "adorno",
+    "toPerson": "butler",
+    "fromNode": "adorno:work:minima-moralia:sec:wrong-life",
+    "toNode": "butler:work:assembly",
+    "type": "回应",
+    "note": "巴特勒在《给出自己的说明》（2005）第 1–3 章、2012 年西奥多·阿多诺奖演说及《走向集会操演理论》第 6 章（2015）正面重释阿多诺《最低限度的道德》第 18 节“在错误的生活中不可能有正确的生活”，阐发受制于不公体制的脆弱主体如何既拒绝自我清白的道德自恋，又在集体团结互依中追问“在错误生活中何以过上值得哀悼的可居生活”。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/adorno/",
+    "reference": {
+      "label": "巴特勒《给出自己的说明》（2005:3–40, 101–136）及《走向集会操演理论》第 6 章（2015:193–218）评阿多诺《最低限度的道德》第 18 节",
+      "kind": "primary",
+      "work": "走向集会操演理论"
     },
     "additionalReference": null
   }

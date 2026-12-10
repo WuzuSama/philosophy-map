@@ -4,7 +4,8 @@
   "shortName": "索绪尔",
   "latin": "Ferdinand de Saussure",
   "aliases": [
-    "德·索绪尔"
+    "德·索绪尔",
+    "索绪尔"
   ],
   "born": 1857,
   "died": 1913,
@@ -12,63 +13,310 @@
   "era": "twentieth",
   "domain": "language",
   "maturity": "deep",
-  "summary": "现代结构语言学与符号学之父。索绪尔把语言视为由纯粹差异构成的共时系统，其能指/所指、语言/言语与任意性原则，直接催生了二十世纪人类学、精神分析与后结构主义的“语言学转向”。",
-  "source": "https://plato.stanford.edu/entries/structuralism/",
+  "summary": "现代结构语言学与欧洲符号学（sémiologie）奠基人。索绪尔早年以历史比较语言学天才名噪欧洲，晚年在日内瓦大学三轮讲授普通语言学，彻底推翻将语言看作“现成事物名称清单”的命名论传统。他把语言确立为由纯粹关系与差异编织的共时社会系统，其“能指/所指任意性”“语言/言语”“共时/历时”及句段/联想双轴，不仅重构了语言哲学，更直接引爆了二十世纪人文学科（人类学、精神分析与解构主义）的“结构主义革命”。",
+  "scopeNote": "研读索绪尔必须高度警惕“生前著作”与“身后讲义/出土手稿”之间的巨大文献落差：① **历史比较语言学早年天才期（1876–1891）**：21 岁在莱比锡出版轰动学界的《论印欧语元音的原始系统》（1879），仅凭内部系统空位推论预言了后来才在赫梯语中被考古证实的“喉音假说”，后赴巴黎高等研究实践学院任教十载；② **日内瓦普通语言学三轮授课（1907–1911）**：1891 年返乡任教日内瓦大学，生前深感一般语言学基础概念支离破碎而迟迟不肯动笔成书，仅在 1907、1908–1909 与 1910–1911 年讲授三次《普通语言学》；③ **身后讲义整理与二十世纪末手稿颠覆**：1916 年学生夏尔·巴利（Charles Bally）与阿尔贝·薛施蔼（Albert Séchehaye）参酌阿尔贝·里德林格（Albert Riedlinger）等笔记拼编成《普通语言学教程》（CLG），虽塑造了整整一个结构主义时代，却删削了原笔记的游移争辩（乃至全书最著名的末句“语言学的唯一真正对象是就语言本身而研究的语言”实乃编者补笔！）；直到 1957 年罗贝尔·戈代尔（Robert Godel）《手稿来源》、1968–1974 年鲁道夫·恩格勒（Rudolf Engler）多栏批判校勘版，尤其是 1996 年在日内瓦索绪尔故居橘园惊现大批亲笔手稿（2002 年刊为《普通语言学手稿》ELG），学界方重识索绪尔作为严密言语哲学家的真实立体面貌。",
+  "source": "https://plato.stanford.edu/entries/linguistics/",
+  "additionalSources": [
+    {
+      "label": "SEP · Word Meaning（词义与索绪尔任意性原则）",
+      "url": "https://plato.stanford.edu/entries/word-meaning/"
+    },
+    {
+      "label": "SEP · Peirce's Theory of Signs（皮尔士—索绪尔双范式对读）",
+      "url": "https://plato.stanford.edu/entries/peirce-semiotics/"
+    },
+    {
+      "label": "SEP · Jacques Derrida（德里达解构语音中心主义）",
+      "url": "https://plato.stanford.edu/entries/derrida/"
+    },
+    {
+      "label": "IEP · Literary Theory §5 Structuralism",
+      "url": "https://iep.utm.edu/literary/"
+    },
+    {
+      "label": "Bibliothèque de Genève（日内瓦公共大学图书馆手稿原藏机构）",
+      "url": "https://www.bge-geneve.ch/"
+    }
+  ],
+  "corpus": {
+    "note": "法文通行巴利与薛施蔼 1916 初版（Lausanne/Paris: Payot）之图利奥·德·毛罗（Tullio De Mauro）权威批判评注本（Payot 1972 起屡印，附详细考异注疏 pp. 319–495）；文献校勘基准为 Rudolf Engler 四卷对照版 Cours de linguistique générale: Édition critique（Harrassowitz 1968–1974）及 1996 年日内瓦橘园新出土手稿整理本 Écrits de linguistique générale（Simon Bouquet & Rudolf Engler 编，Gallimard 2002）。英译通行 Wade Baskin 经典初译（1959，确立 signifier / signified 标准译名）及 Roy Harris 学术新译（1983）。中文通行高名凯据巴利本译《普通语言学教程》（商务印书馆，附岑麒祥等审校与德·毛罗注译本对照）、屠友祥《第三次普通语言学教程》（康斯坦丁笔记译本）与张绍杰等译本。（注：SEP 原《Structuralism》条目现已撤下返回 404，哲学辞书线索现分布于《Philosophy of Linguistics》《Word Meaning》《Derrida》及 IEP《Literary Theory》中。）",
+    "references": [
+      {
+        "label": "SEP · Philosophy of Linguistics",
+        "url": "https://plato.stanford.edu/entries/linguistics/"
+      },
+      {
+        "label": "SEP · Word Meaning",
+        "url": "https://plato.stanford.edu/entries/word-meaning/"
+      },
+      {
+        "label": "Cercle Ferdinand de Saussure（索绪尔学会官方文献站）",
+        "url": "https://www.cercleferdinanddesaussure.org/"
+      },
+      {
+        "label": "Bibliothèque de Genève（索绪尔遗稿馆藏中心）",
+        "url": "https://www.bge-geneve.ch/"
+      }
+    ]
+  },
+  "keywords": [
+    "能指与所指",
+    "符号任意性",
+    "语言与言语",
+    "共时与历时",
+    "语言价值与纯粹差异",
+    "句段与联想关系",
+    "一般符号学"
+  ],
   "featuredWorkTitles": [
     "普通语言学教程"
   ],
   "themes": [
     {
       "id": "saussure:theme:sign",
-      "title": "符号任意性与能指/所指",
-      "guide": "语言符号并非贴在现成事物上的标签，而是音响形象（能指）与概念（所指）之间的任意结合；正是这种无自然动机的约定关系使符号系统具有高度自律性。",
+      "title": "符号任意性、二元构成与去命名论",
+      "guide": "语言绝不是先有现成概念和外在事物、再替它们贴上现成语音标签的命名册。索绪尔把语言符号界定为心理的“音响形象”（能指 signifiant）与“概念”（所指 signifié）不可分割的双面纸张，且二者的结合完全出于社会约定而非自然必然性（任意性），从而彻底切断了词义与自然物理相似性之间的依赖。",
       "workIds": [
-        "saussure:work:course-general-linguistics"
+        "saussure:work:course-general-linguistics",
+        "saussure:work:writings-general-linguistics"
       ]
     },
     {
       "id": "saussure:theme:system",
-      "title": "语言与言语、共时与差异系统",
-      "guide": "区分作为社会规范系统的语言（langue）与个人实际发声的言语（parole）；在共时横截面上，语言中只有差异而没有先在的肯定项。",
+      "title": "语言与言语、价值网与纯粹差异",
+      "guide": "言语活动庞杂混沌、兼跨物理生理与社会，索绪尔从中划出“语言（langue）”与“言语（parole）”的界碑，把作为共享社会规范与无意识符号制度的 langue 设为科学对象。在此系统中，任何单个符号并不预先携带孤立实质意义；它的价值全凭在共时网中与其他相邻项在“句段组合”与“联想聚合”两轴上的彼此排斥与差异界定。",
       "workIds": [
-        "saussure:work:course-general-linguistics"
+        "saussure:work:course-general-linguistics",
+        "saussure:work:memoire-vowels"
       ]
+    },
+    {
+      "id": "saussure:theme:diachrony-semiology",
+      "title": "共时/历时之辨与一般符号学构想",
+      "guide": "反驳十九世纪新语法学派将语言学缩减为语音演变考据史的做法，索绪尔区分横截的共时系统与纵贯的历时演变——正如象棋棋局的当下攻防全由棋盘现有格局决定，与棋子此前走过多少步毫无干系。他更预言语言学只是尚未诞生的一般符号学（sémiologie）之核心示范支脉，涵盖礼仪、信号与一切社会表意制度。",
+      "workIds": [
+        "saussure:work:course-general-linguistics",
+        "saussure:work:writings-general-linguistics"
+      ]
+    }
+  ],
+  "themeRelations": [
+    {
+      "from": "saussure:theme:sign",
+      "to": "saussure:theme:system",
+      "label": "结构必然",
+      "note": "正因为单个符号的能指与所指之间毫无自然内在理据（任意性），符号才能逃脱私自篡改并不得不完全依靠整个社会共时系统内部的差异网络来固定价值。"
+    },
+    {
+      "from": "saussure:theme:system",
+      "to": "saussure:theme:diachrony-semiology",
+      "label": "方法划界",
+      "note": "将“语言”界定为相互依赖的价值网，必然要求剥离历史语音变迁的干扰——共时平面上的系统平衡与历时轴上的盲目局部语音变化构成两套不可混同的法则。"
+    },
+    {
+      "from": "saussure:theme:sign",
+      "to": "saussure:theme:diachrony-semiology",
+      "label": "跨科泛化",
+      "note": "一旦语言脱离发声器官和具体指称物而被定义为纯形式差异约定，“能指/所指”原理便自然推广为囊括人类神话、礼仪与亲属规则的一般符号学蓝图。"
     }
   ],
   "works": [
     {
       "id": "saussure:work:course-general-linguistics",
       "title": "普通语言学教程",
-      "aliases": [],
+      "aliases": [
+        "Cours de linguistique générale",
+        "Course in General Linguistics"
+      ],
       "year": "1916",
       "maturity": "deep",
-      "description": "奠定现代语言学与结构主义方法论的经典讲义，系统阐述符号任意性、共时/历时区分以及语言价值的差异构成原则。",
-      "attribution": "学生巴利与薛施蔼据 1907–1911 年日内瓦讲课笔记整理编成",
-      "source": "https://fr.wikisource.org/wiki/Cours_de_linguistique_g%C3%A9n%C3%A9rale/Texte_entier",
-      "readingNote": null,
+      "description": "二十世纪结构主义思潮的绝对策源地。索绪尔在日内瓦的三度授课里系统推翻语言命名论与纯历史语文学霸权，相继奠定“语言/言语”“能指/所指”“共时/历时”与“句段/联想关系”四大理论支柱，提出名震思想界的论断：“在语言中只有差异，甚至没有肯定项。”",
+      "attribution": "讲义遗编：由门生夏尔·巴利（Charles Bally）与阿尔贝·薛施蔼（Albert Séchehaye）协同学者阿尔贝·里德林格，据 1907、1908–1909、1910–1911 年日内瓦大学三轮学生课堂笔记（非索绪尔亲笔书稿）于 1916 年身后整理编纂",
+      "edition": "导论七章及正文五编（Part I 一般原则；Part II 共时语言学；Part III 历时语言学；Part IV 地理语言学；Part V 回顾）；Payot De Mauro 评注版 / Engler 校勘版 CLG/E；英译 Baskin (1959) / Harris (1983)",
+      "source": "https://www.cercleferdinanddesaussure.org/",
+      "catalog": "https://plato.stanford.edu/entries/linguistics/",
+      "readingNote": {
+        "title": "全书导读：读《普通语言学教程》如何分辨“巴利—薛施蔼整理本”的几何清晰与索绪尔亲笔思想的微妙张力？",
+        "summary": "索绪尔生前极度焦虑“语言学尚无现成稳妥范畴可用”，1916 年整编本却以近乎几何公理的爽利口吻出世，这种落差构成了二十世纪手稿考据与后结构主义争论的焦点。",
+        "location": "Cours de linguistique générale, Introduction & Parties I–V（De Mauro 1972:13–317）",
+        "closeReading": "精读此书须具备双重文本意识：1）从思想史生效而言，正是 1916 年巴利与薛施蔼按“导论—一般原则—共时—历时”逻辑重排成的教科书体裁，赋予了雅各布森、列维-斯特劳斯、拉康、巴特与梅洛-庞蒂一套利落锋利的“结构主义方法论工具箱”；2）但自 1957 年戈代尔、1968 年恩格勒对比学生笔记（尤以第 3 轮课程笔记最为接近本真秩序：原演讲其实是先讲具体地域语史，再提炼符号和系统一般原则！）以及 1996 年橘园亲笔手稿现世后，学界证实编者把“语言 vs 言语”的相互纠缠硬化成了单向排斥，且把第 1 编第 1 章那幅著名的“树与马”小图从原笔记更微妙的哲思中简化了，甚至全书压轴名言也属编者加写——读《教程》正该从这些结构裂缝处逼近真实索绪尔。",
+        "sources": [
+          {
+            "label": "SEP · Philosophy of Linguistics",
+            "url": "https://plato.stanford.edu/entries/linguistics/"
+          },
+          {
+            "label": "Cercle Ferdinand de Saussure",
+            "url": "https://www.cercleferdinanddesaussure.org/"
+          }
+        ]
+      },
       "sections": [
+        {
+          "id": "saussure:work:course-general-linguistics:sec:langue-parole-writing",
+          "kind": "chapter",
+          "name": "导论第 3–6 章·语言（langue）vs 言语（parole）与文字的外在性",
+          "title": "《普通语言学教程》导论第 3–6 章·语言（langue）vs 言语（parole）与文字的外在性",
+          "location": "Introduction Chs. III–VI（De Mauro 1972:23–54; Baskin 1959:7–32）",
+          "text": "面对人类言语活动（langage）杂糅了空气声波振动、声带生理、个人随兴冲动与社会惯例的混杂面貌，导论第 3 章以果断的外科手术切出科学语言学的唯一核心对象——**语言（langue）**，以对抗个人临场实施的**言语（parole）**：语言是超越个人意志的社会制度与集体契约宝库，好比所有成员脑海里共同拷贝了一套无形辞典与语法规则；言语则是单个说话者在此时此地主动调动符码完成的个体表达（它不仅是社会性的执行场，更是日后推动语言暗中变异的动力通道）。随后第 3 章末预言了一门囊括社会一切表意系统的**符号学（sémiologie）**。而在第 6 章《文字对语言的再现》中，索绪尔竟以极严厉口吻警告：文字绝不是语言本体，它仅仅是记录口语声音的外在“衣服”，甚至把文字凭借拼写稳固性反过来改变语音的行为谴责为“文字篡夺了口语的自然角色（une usurpation）”——这一章后来遭到德里达《论文字学》致命的解构解剖。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/derrida/",
+          "readingNote": {
+            "title": "精读要点：第 6 章斥责文字“篡夺”口语，如何恰恰自己背叛了第 1 编与第 2 编的“纯形式非实质论”？",
+            "summary": "索绪尔一方面宣称语言符号毫无自然实质依赖、纯由形式差异构成，另一方面却在第 6 章猛批书写符号篡夺了口语的自然合法王座，露出西方“语音中心主义”破绽。",
+            "location": "Introduction Ch. III §3 (29–35 符号学) & Ch. VI (44–54 文字篡夺与拼写专横)",
+            "closeReading": "精读导论第 3–6 章要牢牢抓住这一思想史上的经典自相矛盾：1）**“语言并非实体而是形式”的激进承诺**：按照导论第 3–4 章，语言学的内在对象完全不受材质（声音震动还是手势线条）决定；2）**第 6 章的突然反悔（De Mauro 45–52）**：索绪尔却情绪激昂地批判“书面文字像照相底片取代真人脸庞一样迷住了语言学家”，仿佛语音才是与心灵思考亲密相连的自然在场，文字则是危险的外来寄生虫与拼写暴力（如法语拼写不发音字母导致读音畸变）。德里达在《论文字学》第 1 部第 2 章（《语言学与文字学》）正是抓住索绪尔在 Ch. VI 与 Ch. II 之间无法掩盖的自相矛盾，论证哪怕最初步的口语语音辨识，其内部早就依赖着类似文字的普遍**间隔、重复与踪迹（即“原初书写” archi-écriture）**。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Derrida §2–3",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              },
+              {
+                "label": "IEP · Literary Theory §5",
+                "url": "https://iep.utm.edu/literary/"
+              }
+            ]
+          }
+        },
         {
           "id": "saussure:work:course-general-linguistics:sec:arbitrariness",
           "kind": "chapter",
-          "name": "语言符号的性质与任意性",
-          "title": "《普通语言学教程》语言符号的性质与任意性",
-          "location": "第1编第1章",
-          "text": "索绪尔将符号界定为心理的音响形象（能指）与概念（所指）的二面统一体，并确立两条基本原则：能指与所指的联系是任意的，能指的展开具有时间上的线条性。",
+          "name": "第 1 编第 1–2 章·符号二元结构、任意性原则与不变/可变辩证",
+          "title": "《普通语言学教程》第 1 编第 1–2 章·符号二元结构、任意性原则与不变/可变辩证",
+          "location": "Partie I, Chs. I–II（De Mauro 1972:97–113; Baskin 1959:65–78）",
+          "text": "第 1 编第 1 章彻底破除“事物在先、语词随后贴牌”的命名论（nomenclature），将语言符号（signe）定义为两项纯粹心理项的紧致结合：概念与音响形象（并非空气里的物理噪音，而是听觉记忆心理印迹），并正式定名为**所指（signifié）**与**能指（signifiant）**。据此确立全书两大公理：第一，**符号任意性**（l'arbitraire du signe）——“sœur”（姐妹）这个念头与发出 s-ö-r 这串音串毫无任何自然内在牵连（否则全世界语言都会用同一个词），正因没有自然理据，一切语言（甚至连拟声词与感叹词）才彻底听凭社会历史约定（而在第 2 编 Ch. 6 又补充“相对任意性”即词缀派生理据限制）；第二，**能指的线条性**（linéarité）——与绘画可以同时展开多维视觉要素不同，语音能指只能在时间轴上逐个接续排列成一维链条。第 2 章揭示任意性导出的微妙悖论：正因为没有任何“理据”可以争辩（如为何叫“狗”不叫“猫”），个人无法凭空说服社会修改能指（**不可变性**），又恰恰因为能指与所指毫无天然死锁，语言在漫长岁月中反倒不断悄然漂移滑动（**可变性**）。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/word-meaning/",
+          "readingNote": {
+            "title": "精读要点：破除对“任意性”的三大误读——绝对不是“每个人可以随便改词义”",
+            "summary": "索绪尔刻意强调“任意（arbitraire）”不等于任由说话人自由挑选（libre choix），它反倒意味着能指在缺乏自然逻辑根据的情况下，毫无反抗余地地被强制捆绑在集体继承之上。",
+            "location": "Partie I Chs. I–II（De Mauro 97–113；尤论拟声词 101–102；不变/可变性 104–113）",
+            "closeReading": "精读第 1–2 章是辨别索绪尔与皮尔士及分析哲学差异的分水岭：1）**所指（signifié）是“概念”而非“现实外物”（référent）**：常见粗疏误解把所指当作桌椅等外在客观物理对象（即误把“任意性”看成“单词与物理实物的关系”）；索绪尔明确把外部物理事物排除在符号结构之外——符号连接的是**心理概念**与**心理听觉印记**（正因如此，不同语言甚至会对“概念本身”做出完全不同的切片，例如英文 sheep 对应法文 mouton 却与 mutton 切分不同！）；2）**与皮尔士三元符号学的本质对峙**：皮尔士在《符号学与逻辑文稿》中保留了“对象（Object）—符号（Representamen）—解释项（Interpretant）”与指涉事实的物理/逻辑“指示符”（index）及相似性“图像符”（icon）；索绪尔却以“心理二元闭环 + 社会继承约定”开创了欧陆语言中心符号学；3）**拉康的“倒转”伏笔**：拉康在《无意识中文字的动因》将索绪尔的“所指在上、能指在下”的椭圆简图彻底颠倒为大写的能指 $S$ 隔着一道抗拒的横杠悬于所指 $s$ 之上（$S/s$），取消了二者之间的一一闭合。",
+            "sources": [
+              {
+                "label": "SEP · Word Meaning §2",
+                "url": "https://plato.stanford.edu/entries/word-meaning/"
+              },
+              {
+                "label": "SEP · Peirce's Theory of Signs",
+                "url": "https://plato.stanford.edu/entries/peirce-semiotics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "saussure:work:course-general-linguistics:sec:synchrony-diachrony",
+          "kind": "chapter",
+          "name": "第 1 编第 3 章与第 3 编·共时态与历时态的彻底分离",
+          "title": "《普通语言学教程》第 1 编第 3 章与第 3 编·共时态与历时态的彻底分离",
+          "location": "Partie I Ch. III（De Mauro 1972:114–140）& Partie III（193–260）",
+          "text": "在十九世纪被德国“新语法学派”一统天下的历史比较语言学氛围中，第 1 编第 3 章投下方法论重磅炸弹——将“静力学（共时态 synchronie）”与“演化学（历时态 diachronie）”彻底剥离，甚至用几何十字轴宣告二者不可在同一门科学中混杂研究。共时轴关心同时并存的各个要素如何相互制约构成一套有意义的表达系统；历时轴则追踪跨越时间的单个要素孤立变化（如某条古高地德语辅音音变）。索绪尔抛出传世之喻——**一盘正在进行的国际象棋**（De Mauro 125–127）：一位中途走进棋室的观棋者，完全无需打听这盘棋先前走过哪几百步（历时过程），单靠凝视此刻棋盘上每一枚棋子的相对位置（共时态）就能彻底算清整局的胜负威力！更关键的是，历时语音变化原本盲目而局部（它从不怀着“我要完善语法体系”的故意去动某个音素），可一旦某个孤立局部滑变发生，整个共时棋盘便瞬间自动重算全部均衡，产生出令人目瞪口呆的新共时结构。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/linguistics/",
+          "readingNote": {
+            "title": "精读要点：为什么索绪尔坚称说话人只生活在“共时平面”里，而历史语文学家往往反而被词源欺骗？",
+            "summary": "日常说话者根本不需要知道某个现代英语单词源于拉丁语还是古诺尔斯语——词汇在此时此刻能够交流的意义，全凭今天并存的共时差异网络。",
+            "location": "Partie I Ch. III（De Mauro 114–140；植物茎剖面喻与象棋喻 125–127）",
+            "closeReading": "精读共时/历时之辨极易踩入“以为索绪尔厌恶历史”的误区，其实内里机制远为精深：1）**“不是没有历史，而是历史改变的方式是盲目的，体系重新获得秩序的方式则是共时的”**：如果因为一块小语音流变（比如德语 *fōt / fōti* 复数元音受后面 i 同化变成 *fēt*，后来末尾 i 又脱落），结果却在共时系统中凭空造出了 *foot / feet* 的元音交替复数法则！历时变化是偶然局部的物理声学偏移，却迫使共时体系整体重新编组利用这一新差异（De Mauro 120–122）；2）**结构人类学与历史主义冲突的种子**：当列维-斯特劳斯将这把“共时优先于历时”的方法手术刀搬去解剖亲属与神话体系，并在《野性的思维》第 9 章直接用以反击萨特《辩证理性批判》时，法语哲坛爆发了二十世纪最剧烈的“结构 vs 历史主体辩证法”大论战。",
+            "sources": [
+              {
+                "label": "SEP · Philosophy of Linguistics",
+                "url": "https://plato.stanford.edu/entries/linguistics/"
+              },
+              {
+                "label": "Cercle Ferdinand de Saussure",
+                "url": "https://www.cercleferdinanddesaussure.org/"
+              }
+            ]
+          }
         },
         {
           "id": "saussure:work:course-general-linguistics:sec:linguistic-value",
           "kind": "chapter",
-          "name": "语言的价值与纯粹差异",
-          "title": "《普通语言学教程》语言的价值与纯粹差异",
-          "location": "第2编第4章",
-          "text": "以象棋棋子为喻，说明一个词的意义并不源于孤立指称，而取决于它在同一共时系统中与其他词的邻接、对立和替换关系——在语言中只有差异。",
+          "name": "第 2 编第 4–5 章·语言价值、纯粹差异系统与句段/联想双轴",
+          "title": "《普通语言学教程》第 2 编第 4–5 章·语言价值、纯粹差异系统与句段/联想双轴",
+          "location": "Partie II, Chs. IV–V（De Mauro 1972:155–180; Baskin 1959:111–131）",
+          "text": "第 2 编第 4 章《语言的价值》是全书最富纯哲学光辉的巅峰段落。在未有语言介入之前，“思想只是一团混沌模糊的星云”，而声音也只是一片不定形的连续物质；语言就像大风吹过水面激起的波纹，在思想星云与声音泥淖之间同步切割出成对的价值切片（De Mauro 155–157）。仿照经济学商品交换价值（既能以 5 法郎换面包，又能对比 1 法郎和 10 法郎铜币），词的“**语言价值**”（valeur）绝不能只靠单独查看它脑内的“意指概念”来定，而全盘取决于它在整个词汇共时网中“所有和它相近的邻词都**不是它**”的反面划界（例如法文 *louer* 同时包揽英文 *rent* 与 *let*，英文 *mutton* 因迫于 *sheep* 并存而在餐桌界被切割出独特价值）。索绪尔据此立下二十世纪名言：**“在语言中只有差异（dans la langue il n'y a que des différences），甚至没有先在的肯定项”**（De Mauro 166）。紧接第 5 章把系统内符号的运作关系拆分为两条正交轴：在语流上前后相接的**句段关系**（rapports syntagmatiques，在场组合），以及在脑海记忆库中凭词根、词尾或语义同类潜在聚拢的**联想关系**（rapports associatifs，即后世雅各布森所称“聚合轴 paradigmatic”，不在场替换）。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/linguistics/",
+          "readingNote": {
+            "title": "精读要点：从“语言中只有差异”到“符号作为一个整体却是一个肯定事实”的最后反转",
+            "summary": "许多后结构主义导读只背诵前半句“只有差异”，却漏读了索绪尔同一页最后一段关于“整体符号之肯定项”与“对立（opposition）”的精细补充。",
+            "location": "Partie II Ch. IV（De Mauro 155–169，尤 pp. 166–169）& Ch. V（170–180）",
+            "closeReading": "精读第 4–5 章必须读清两处极其精细的辩证平衡，以免陷入粗浅“虚无主义能指狂欢”：1）**“只有差异”究竟适用于哪个层级？**（De Mauro 166–168）：若单独把“所指（概念）”拆开看，概念之间只有彼此划界而无实体；若单独把“能指（音素）”拆开看，音位之间也全靠不混淆的纯差异（p ≠ b）立身；**但当特定一个能指与特定一个所指结合为完整具体的“符号”时，索绪尔明确承认“我们就面对着一个在自身秩序内作为肯定项（fait positif）而存在的符号事实”，此时不再只谈消极差异，而谈两个完整符号之间的“对立”（opposition）**；2）**“横向句段 + 纵向联想”双轴的无穷思想史回响**：雅各布森直接将句段/联想双轴转化为修辞学的“换喻（邻近组合）vs 隐喻（相似替换）”与失语症分类；列维-斯特劳斯用“旋律历时排列 + 和声共时叠加”的乐谱矩阵分析神话；巴特则用这两轴拆解时装与饮食体系；梅洛-庞蒂也在《符号》中热情赞美这一“意义在符号间隙横向萌发”的模型。",
+            "sources": [
+              {
+                "label": "SEP · Philosophy of Linguistics",
+                "url": "https://plato.stanford.edu/entries/linguistics/"
+              },
+              {
+                "label": "SEP · Jacques Derrida §3",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              }
+            ]
+          }
         }
       ]
+    },
+    {
+      "id": "saussure:work:memoire-vowels",
+      "title": "论印欧语元音的原始系统",
+      "aliases": [
+        "Mémoire sur le système primitif des voyelles dans les langues indo-européennes"
+      ],
+      "year": "1879",
+      "maturity": "guided",
+      "description": "索绪尔年仅 21 岁在莱比锡发表的唯一一部生前公开出版专著（实际印行于 1878 年底，扉页标 1879）。他摒弃零敲碎打的孤立语音考证，破天荒将原始印欧语元音交替视作一套受系统均衡法则约束的代数矩阵，推导出两个在当时已知所有印欧语中音值已失传、仅留空白空位的抽象声学成分“声系数”（coefficients sonantiques），半世纪后竟在刚破译的赫梯语契形文字中被考古直接证实，史称“喉音理论”。",
+      "edition": "1879 年莱比锡 Teubner 初版（Recueil des publications scientifiques de F. de Saussure, 1922 重印）",
+      "source": "https://www.cercleferdinanddesaussure.org/",
+      "readingNote": {
+        "title": "导读：为什么早在《普通语言学教程》诞生前三十多年，索绪尔的青年语文学已蕴含“关系优先于实体”的纯粹结构思想？",
+        "summary": "索绪尔并未先从实体发声找到某个真实“喉音”，而是从元音长度和交替格子的系统对称空位反推“那里必然曾存在一个系统占位要素”。",
+        "location": "Mémoire sur le système primitif des voyelles（1879）",
+        "closeReading": "把 1879 年青年《备忘录》与 1916 年《教程》放在一起，就能消除“索绪尔早年搞历史语文学、晚年才突然发明结构主义”的错觉：1）在 1879 年书里，索绪尔处理的是典型历时比较课题，所用的工具却已是彻底的结构代数法——正如天文学家靠行星轨道扰动算出尚未被望远镜看到的海王星，他用结构空位“*A*”与“*O*”预测了未知音素的体系功能，而不急着猜测它当年在喉咙哪一点振动；2）1927 年波兰学者库里洛维奇（Jerzy Kuryłowicz）果然在刚出土的古代赫梯语中发现恰好吻合“*A*”位置的真实辅音 *ḫ*！这一跨越半个世纪的伟大实证预言，雄辩地展示了“纯粹关系结构”比感官声学实体更具穿透力。",
+        "sources": [
+          {
+            "label": "Cercle Ferdinand de Saussure",
+            "url": "https://www.cercleferdinanddesaussure.org/"
+          },
+          {
+            "label": "SEP · Philosophy of Linguistics",
+            "url": "https://plato.stanford.edu/entries/linguistics/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "saussure:work:writings-general-linguistics",
+      "title": "普通语言学手稿",
+      "aliases": [
+        "Écrits de linguistique générale",
+        "Writings in General Linguistics"
+      ],
+      "year": "2002",
+      "maturity": "guided",
+      "description": "二十世纪语言哲学与文献校勘学轰动性的出土遗编。1996 年在日内瓦索绪尔家族老宅橘园（l'Orangerie）意外发掘出一大批尘封的索绪尔亲笔手稿（包括拟撰《关于语言的双重本质》专著草稿），与日内瓦图书馆藏早期札记合编成卷，于 2002 年由西蒙·布凯（Simon Bouquet）与鲁道夫·恩格勒校订刊行，彻底修正了 1916 年讲义编本强加给索绪尔的僵化二分印象。",
+      "attribution": "1996 年日内瓦发现之索绪尔亲笔遗稿与日内瓦公共图书馆旧藏笔记合编；Simon Bouquet & Rudolf Engler 编订（2002）",
+      "edition": "Gallimard 2002 法文初版（含 De l'essence double du langage）；英译 Carol Sanders & Matthew Pires (Oxford UP 2006)",
+      "source": "https://www.bge-geneve.ch/",
+      "readingNote": {
+        "title": "导读：1996 年橘园手稿如何掀翻了把索绪尔当成“静态共时封闭教条创始人”的刻板印象？",
+        "summary": "亲笔草稿显示索绪尔本人远比他的学生编者更具哲学自省与辩证敏感——他反复强调语言与说话者实时阐释之间永不停歇的互构流动性。",
+        "location": "De l'essence double du langage, Écrits de linguistique générale（Gallimard 2002:15–88）",
+        "closeReading": "对照 2002 年《普通语言学手稿》（尤其第一部分《论语言的双重本质》）与 1916 年巴利编本，立刻能看清三处关键思想修正：1）**不是把“言语”踢出科学大门，而是“言语与语言在每一次话语事件里互为四重交叠”**：亲笔手稿表明索绪尔极度关注意义如何在具体语境（discourse / parole）中即席重造系统价值，并非一味冻结静止的共时晶体；2）**“四元对立”与价值的不确定性**：比起教科书式的二元切割，亲笔稿充满了对“一个孤立形式若脱开整个历史—语境意义网络便根本无法被同一认定”的激进现象学洞见；3）**拆穿 1916 年伪名言**：2002 年卷对照 Engler 笔记彻底坐实，1916 年版尾页那句被反复当作“纯结构主义宪法”的“语言学唯一的、真正的对象是就语言本身而为语言本身研究的语言”乃巴利和薛施蔼二人总结编造的收尾句，索绪尔亲笔原意其实更近于“没有主体的历史性意义阐释之流”。",
+        "sources": [
+          {
+            "label": "Bibliothèque de Genève（日内瓦手稿原藏馆）",
+            "url": "https://www.bge-geneve.ch/"
+          },
+          {
+            "label": "Cercle Ferdinand de Saussure",
+            "url": "https://www.cercleferdinanddesaussure.org/"
+          }
+        ]
+      },
+      "sections": []
     }
-  ],
-  "themeRelations": []
+  ]
 }

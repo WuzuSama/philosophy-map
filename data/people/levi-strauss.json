@@ -12,17 +12,72 @@
   "era": "twentieth",
   "domain": "language",
   "maturity": "deep",
-  "summary": "结构人类学创始人。列维-斯特劳斯把索绪尔与雅各布森的音位学方法引入人类学，揭示亲属婚姻交换、图腾分类与神话叙述背后普遍潜藏的二元对立与无意识心智结构，由此引发了 1960 年代席卷法国哲学界的结构主义思潮。",
-  "source": "https://plato.stanford.edu/entries/structuralism/",
+  "summary": "结构人类学创始人，二十世纪中期法国结构主义思潮的总开关。原本习哲学的列维-斯特劳斯经巴西原住民田野调查及流亡纽约时与罗马·雅各布森的合作，果断把索绪尔与布拉格学派的音位二元对立方法移植到亲属婚姻制度、图腾分类与南美神话之中；在《亲属关系的基本结构》《结构人类学》与《野性的思维》里，他系统推翻了殖民人类学的“前逻辑原始心态”偏见与萨特存在主义主体至上论，宣称人文科学的最终目标不是建构主体人，而是“消解人”，以揭示跨越文明的普遍无意识心智结构。",
+  "scopeNote": "列维-斯特劳斯横跨百年的著作脉络清晰展现结构方法从亲属制向神话学及文化批判的纵深演进：① **哲学训练、巴西田野与纽约结构流亡期（1935–1948）**：早年取得巴黎高师哲学教师资格后赴圣保罗大学任教，深入巴西亚马逊与马托格罗索采集博罗罗（Bororo）、卡杜维欧（Caduveo）与南比克瓦拉（Nambikwara）田野资料；二战流亡纽约期间在自由高等研究院结识罗马·雅各布森与超现实主义流亡艺术家，确立音位学人类学转向，1948 年答辩完成里程碑国家博士论文《亲属关系的基本结构》（1949 初版，1967 Mouton 增补二版序）；② **学术建制化与方法宣言期（1950–1962）**：撰 UNESCO 名篇《种族与历史》（1952）、旅纪哲思经典《忧郁的热带》（1955）、核心方法文集《结构人类学》（1958，1973 年另出《结构人类学 II》），并于 1959 年就任法兰西公学院首任“社会人类学讲席”，在 1962 年出版奠定“修补匠”方法并正面批驳萨特《辩证理性批判》的《野性的思维》；③ **巨型四卷本《神话学》（Mythologiques, 1964–1971）与晚年回响期（1973–2009）**：依次刊行《生食与熟食》（1964）、《从蜂蜜到烟灰》（1966）、《餐桌礼仪的起源》（1968）与《裸人》（1971），以音乐赋格结构横穿南北美洲 813 则神话及其千余变体，1973 年当选法兰西学术院院士，晚年继续写出《面具之道》《嫉妒的制陶女》及《看·听·读》等美学文化反思著作。",
+  "source": "https://iep.utm.edu/philosophy-of-anthropology/",
+  "additionalSources": [
+    {
+      "label": "Collège de France · 社会人类学讲席官方档案",
+      "url": "https://www.college-de-france.fr/fr/chaire/claude-levi-strauss-anthropologie-sociale-chaire-statutaire"
+    },
+    {
+      "label": "Académie française · 列维-斯特劳斯院士传记与著作表",
+      "url": "https://www.academie-francaise.fr/les-immortels/claude-levi-strauss"
+    },
+    {
+      "label": "SEP · Social Ontology（社会本体论与结构规则评析）",
+      "url": "https://plato.stanford.edu/entries/social-ontology/"
+    },
+    {
+      "label": "SEP · Jacques Derrida（德里达解构《忧郁的热带·书写课》）",
+      "url": "https://plato.stanford.edu/entries/derrida/"
+    },
+    {
+      "label": "IEP · Literary Theory §5 Structuralism",
+      "url": "https://iep.utm.edu/literary/"
+    }
+  ],
+  "corpus": {
+    "note": "法文权威原版以巴黎 Plon 出版社“人类地球”（Terre Humaine）等系列（《忧郁的热带》《结构人类学 I–II》《野性的思维》《神话学》四卷本）及 PUF / Mouton《亲属关系的基本结构》（1949 初版，1967 附新版长序修订本）为主，2008 年（百岁寿辰之际）伽利玛七星文库（Bibliothèque de la Pléiade）更打破生前惯例收录其《全集选辑》（Œuvres）。英译通行 James Harle Bell / John Richard von Sturmer / Rodney Needham 译《亲属关系的基本结构》（Beacon 1969）、John & Doreen Weightman 译《忧郁的热带》与《神话学》四卷、Claire Jacobson / Brooke Grundfest Schoepf 译《结构人类学》（Basic Books 1963）及 George Weidenfeld / Chicago UP 1966 版《野性的思维》。中文通行周昌忠、李幼蒸、陆晓光、王志明等译本。（注：SEP 原《Structuralism》词条现已下架返回 404，哲学百科基准请参 IEP《Philosophy of Anthropology》《Literary Theory》及法兰西公学院/学术院官方文献。）",
+    "references": [
+      {
+        "label": "IEP · Philosophy of Anthropology（结构主义人类学专节）",
+        "url": "https://iep.utm.edu/philosophy-of-anthropology/"
+      },
+      {
+        "label": "Collège de France · 社会人类学讲席",
+        "url": "https://www.college-de-france.fr/fr/chaire/claude-levi-strauss-anthropologie-sociale-chaire-statutaire"
+      },
+      {
+        "label": "Basic Books 1963 · Structural Anthropology 英译全文 PDF",
+        "url": "https://subpixel.space/uploads/Levi-Strauss_Claude_Structural_Anthropology_1963.pdf"
+      },
+      {
+        "label": "Yale OYC · Lecture 10 结构主义与列维-斯特劳斯讲义",
+        "url": "https://oyc.yale.edu/english/engl-300/lecture-10"
+      }
+    ]
+  },
+  "keywords": [
+    "乱伦禁忌与互惠交换",
+    "自然与文化之过渡",
+    "音位对立与亲属原子",
+    "野性的思维与修补匠",
+    "神话素与变换矩阵",
+    "人类学热力学熵增",
+    "消解主体与反历史主义"
+  ],
   "featuredWorkTitles": [
-    "野性的思维",
-    "结构人类学"
+    "亲属关系的基本结构",
+    "忧郁的热带",
+    "结构人类学",
+    "野性的思维"
   ],
   "themes": [
     {
       "id": "levi-strauss:theme:kinship-exchange",
-      "title": "乱伦禁忌与亲属交换结构",
-      "guide": "乱伦禁忌是自然向文化过渡的普遍枢纽：它不是单纯的否定禁令，而是迫使氏族之间建立互惠婚姻交换与社会联结的肯定规则。",
+      "title": "乱伦禁忌、自然向文化过渡与互惠婚姻交换",
+      "guide": "突破将亲属制简化为生物血缘传承或乱伦本能厌恶的旧人类学，列维-斯特劳斯与马塞尔·莫斯“礼物互惠论”汇流，把乱伦禁忌定位在自然普遍性与文化规范性的唯一交叉门槛上：它与其说是“禁止娶姐妹的否定禁令”，不如说是迫使氏族将姐妹/女儿赠送出去、从而把陌生群体粘合成社会联盟网络的肯定规则。",
       "workIds": [
         "levi-strauss:work:elementary-structures",
         "levi-strauss:work:structural-anthropology"
@@ -30,87 +85,451 @@
     },
     {
       "id": "levi-strauss:theme:savage-mind",
-      "title": "野性的思维与具体科学",
-      "guide": "驳斥把原始思维贬低为“前逻辑”的西方中心偏见，以“修补匠”（bricoleur）为喻，论证神话与图腾分类同样遵循严密的逻辑秩序，只是以感性具体意象而非抽象概念运作。",
+      "title": "野性的思维、修补匠与反历史主义人类学",
+      "guide": "针对列维-布留尔把土著心灵贬低为混沌情绪化“前逻辑思维”的欧洲中心偏见，《野性的思维》正名“未经驯化的具体科学”：如同手持旧料重组意义的“修补匠”（bricoleur），图腾分类以动植物感性差异编织严密的概念逻辑网；末章《历史与辩证法》更直面萨特《辩证理性批判》，反驳将欧洲“历史意识”拔高为绝对真理标准，主张把“人”重新熔解回自然物质与结构规律中。",
       "workIds": [
         "levi-strauss:work:savage-mind",
-        "levi-strauss:work:tristes-tropiques"
+        "levi-strauss:work:structural-anthropology"
       ]
     },
     {
       "id": "levi-strauss:theme:myth-analysis",
-      "title": "神话结构与去中心化的主体",
-      "guide": "神话并不表达某位孤立作者的心灵意图，而是通过跨部落的变换群不断调解生与熟、自然与文化等深层矛盾；不是人在思考神话，而是神话在人之中彼此思考。",
+      "title": "音位结构法、神话素矩阵与“神话在人之中思考”",
+      "guide": "把雅各布森揭示的语音最小差异对立（音位）移植为人类学共时方法论：从《结构人类学》将“舅权”归结为四项亲属原子并把俄狄浦斯神话排成历时/共时二维总谱，到《神话学》四卷横穿南美神话追踪“生与熟、蜂蜜与烟灰”之交响变换，揭示人类看似天马行空的幻想背后潜藏着不随个人意愿转移的无意识二元编码。",
       "workIds": [
         "levi-strauss:work:structural-anthropology",
         "levi-strauss:work:raw-and-cooked"
       ]
+    },
+    {
+      "id": "levi-strauss:theme:ethics-civilization",
+      "title": "忧郁的热带、卢梭之礼赞与殖民熵增批判",
+      "guide": "结构主义绝非冷酷无情的数学机械论；在《忧郁的热带》与纪念卢梭讲演中，列维-斯特劳斯将人类学视为怀抱深切忏悔的“熵增学（entropologie）”——西方工业单一文明正像单文化垃圾车抹平全球珍奇异文化与自然物种。唯有践行卢梭“把自我陌生化为他者、以最卑微他者的痛苦认出共同生命”的伦理眼光，人文科学才不至于沦为殖民统战帮凶。",
+      "workIds": [
+        "levi-strauss:work:tristes-tropiques",
+        "levi-strauss:work:savage-mind"
+      ]
+    }
+  ],
+  "themeRelations": [
+    {
+      "from": "levi-strauss:theme:kinship-exchange",
+      "to": "levi-strauss:theme:myth-analysis",
+      "label": "方法推广",
+      "note": "《亲属关系的基本结构》已把“女性交换”视作类似词汇流通的符号通信系统；《结构人类学》与《神话学》随之将同套音位结构规则系统推广到神话素矩阵与仪式象征网络。"
+    },
+    {
+      "from": "levi-strauss:theme:myth-analysis",
+      "to": "levi-strauss:theme:savage-mind",
+      "label": "认识论升华",
+      "note": "对图腾和神话结构的实证分解最终凝结为普遍心智哲学：《野性的思维》证明此类以感性二元对立构建分类秩序的“修补匠逻辑”乃是全人类大脑共通的底层结构，由此正面迎战萨特历史主体辩证法。"
+    },
+    {
+      "from": "levi-strauss:theme:ethics-civilization",
+      "to": "levi-strauss:theme:savage-mind",
+      "label": "去中心视点",
+      "note": "《忧郁的热带》中对西方单线文明优越感的沉痛自我怀疑与向卢梭的致敬，在《野性的思维》转换为严格的哲学原则——剥夺近代欧洲“历史进步主体”凌驾其他文化与自然之上的霸权。"
+    },
+    {
+      "from": "levi-strauss:theme:kinship-exchange",
+      "to": "levi-strauss:theme:ethics-civilization",
+      "label": "后世批判张力",
+      "note": "《亲属关系的基本结构》中围绕“男性交换女性以建立社会契约”及“无文字书写”的判断，一方面启发了波伏娃对女性他者化的历史追问，另一方面则招致德里达（《书写课》解构）与巴特勒（批异性恋矩阵）的持续拆解。"
     }
   ],
   "works": [
     {
       "id": "levi-strauss:work:elementary-structures",
       "title": "亲属关系的基本结构",
-      "aliases": [],
-      "year": "1949",
-      "maturity": "guided",
-      "description": "从互惠交换规则解析世界各民族的婚姻制度，确立结构人类学的研究范式。",
-      "catalog": "https://oyc.yale.edu/english/engl-300/lecture-10",
-      "readingNote": null,
-      "sections": []
+      "aliases": [
+        "Les Structures élémentaires de la parenté",
+        "The Elementary Structures of Kinship"
+      ],
+      "year": "1949/1967",
+      "maturity": "deep",
+      "description": "结构人类学的奠基纪念碑（1948 国家博士论文，1949 初版，1967 Mouton 版附重要新版序言）。纵览亚洲、澳洲与美洲大量交表婚（cross-cousin marriage）人种志数据，彻底推翻旧英美继嗣中心论，提出“联盟（alliance）”与“互惠交换”范式，揭示乱伦禁忌正是迫使氏族走出自然孤立、编织人类社会共同体的枢纽规则。",
+      "edition": "导论（Chs. I–II）、第 1 部《限定交换》、第 2 部《广义交换》及结语；PUF 1949 / Mouton 1967 修订版；英译 Bell/von Sturmer/Needham (Beacon 1969:1–541)",
+      "source": "https://oyc.yale.edu/english/engl-300/lecture-10",
+      "catalog": "https://iep.utm.edu/philosophy-of-anthropology/",
+      "readingNote": {
+        "title": "全书导读：为什么一部讨论“交表婚规则”的近六百页人类学专著，竟引爆了波伏娃、拉康与巴特勒的哲学革命？",
+        "summary": "列维-斯特劳斯用亲属婚姻的代数般数学对称向整个巴黎证明：最看似感性私密的性欲与血缘安排，实则受一套先于个体意识的无意识交换律法严密调度。",
+        "location": "Les Structures élémentaires de la parenté（Beacon 1969:3–51, 478–497）",
+        "closeReading": "虽然全书充斥繁复的澳洲八组婚姻分类与克钦山（Kachin）单向母方交表婚图谱，抓住开篇第 1–5 章与终章第 29 章即可掌握其震撼人心的哲学核心：1）他打破“生物决定论”（以为人们因天生厌恶近亲才禁止乱伦）与“社会学孤立还原”，以乱伦禁忌的唯一跨文化普遍性证明它恰恰是自然与文化相撞的第一道缝合扣；2）受莫斯《礼物》启示，将婚配确立为最高形式的礼物互惠流通——**交换的客体是女性，交换的主体则是氏族间的男性联盟**；波伏娃在《第二性》（1949）刊行前夜借阅本书校样后如获至宝，拉康在《罗马报告》（1953）径直将该书奉为象征秩序与父之名的支柱，而巴特勒则在《性别麻烦》第 2 章反过来追问这一结构图景预设的异性恋父权前见。",
+        "sources": [
+          {
+            "label": "IEP · Philosophy of Anthropology §3",
+            "url": "https://iep.utm.edu/philosophy-of-anthropology/"
+          },
+          {
+            "label": "SEP · Social Ontology §1",
+            "url": "https://plato.stanford.edu/entries/social-ontology/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "levi-strauss:work:elementary-structures:sec:incest-nature-culture",
+          "kind": "chapter",
+          "name": "第 1–3 章·自然与文化边界、“乱伦禁忌”及规则宇宙",
+          "title": "《亲属关系的基本结构》第 1–3 章·自然与文化边界、“乱伦禁忌”及规则宇宙",
+          "location": "Introduction Chs. I–III（Beacon 1969:3–41）",
+          "text": "开篇第 1–2 章直逼人文科学的根本谜题——自然界与人类文化秩序的精确分界究竟在哪里？列维-斯特劳斯提出一项极简的检验标准：凡是自发的、跨人群无例外普遍存在者归属“自然”（如呼吸、吞咽）；凡是依附特定社会历史且因族群而异、受规范约束者归属“文化”（如方言或饮食禁忌）。然而**乱伦禁忌（prohibition of incest）**偏偏同时身跨两端——它拥有自然一般的**绝对普遍性**（毫无人类族群允许直系乱伦），又自带文化独有的**规条任意性与强迫性**（各国各部落划定“谁属于不可娶的表亲、谁是首选姑表妹”的规矩截然不同！）。由此，乱伦禁忌并非生物退化厌恶（若本能天生排斥乱伦又何必动用严厉法律和死刑去禁止？），它是从自然状态跃入文化规则宇宙的**原初枢纽**——在自然界只规定人类必须繁殖，却没有指定该娶哪一族女性的空白之处，文化通过一条普遍的规范（“禁止内部占用，必须向外交换”）初次诞生。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/social-ontology/",
+          "readingNote": {
+            "title": "精读要点：德里达在《结构、符号与游戏》如何抓住“乱伦禁忌”捅破了经典结构主义的二元论底座？",
+            "summary": "列维-斯特劳斯自己苦心设立了“自然（普遍）vs 文化（规范）”的对立公理，却立刻发现自己最核心的基石——乱伦禁忌——本身既属于自然又属于文化，构成一个“无法被自身公理归类的丑闻”。",
+            "location": "Ch. I Nature and Culture & Ch. II The Problem of Incest（Beacon 1969:3–25）",
+            "closeReading": "精读第 1–2 章不仅能读懂人类学革命，更能直接预见 1966 年后结构主义的破壳时刻：1）**驳韦斯特马克（Westermarck）生物本能厌恶论与弗洛伊德《图腾与禁忌》历史弑父神话**：弗洛伊德企图用一宗史前杀父历史事件解释文明愧疚感之起源，列维-斯特劳斯敏锐反驳（Ch. XXIX）：那不过是用一个已经预设了嫉妒、罪疚和禁令的后世心理故事去解释禁令本身的诞生，陷入了循环论证——乱伦禁忌不是某天发生的一场历史事件，而是逻辑共时的结构前提；2）**德里达的解构点穴**：在 1966 年名篇《结构、符号与游戏》里，德里达盛赞列维-斯特劳斯在 Ch. I 坦承“自然/文化”二分被乱伦禁忌撕开的诚实态度——把一对不再成立的旧概念当成“工具”拿在手里一边拆一边用（bricolage）。",
+            "sources": [
+              {
+                "label": "SEP · Social Ontology §1",
+                "url": "https://plato.stanford.edu/entries/social-ontology/"
+              },
+              {
+                "label": "SEP · Jacques Derrida §3",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "levi-strauss:work:elementary-structures:sec:reciprocity-exchange",
+          "kind": "chapter",
+          "name": "第 5 章与终章·互惠原则、限定/广义交换与女性象征流通",
+          "title": "《亲属关系的基本结构》第 5 章与终章·互惠原则、限定/广义交换与女性象征流通",
+          "location": "Ch. V（Beacon 1969:52–68）& Ch. XXIX The Principles of Kinship（478–497）",
+          "text": "第 5 章《互惠原则》吸纳爱弥尔·迪尔凯姆与马塞尔·莫斯《礼物》的伟大洞见，将乱伦禁忌彻底从“消极恐吓禁令”倒转为“**积极的慷慨交换规则**”：我不娶自己姐妹，是为了把他让给邻村的男人，而条件是另一家族的女性得以嫁入我的氏族——正如巴布亚新几内亚土著对马林诺夫斯基说过的妙语：“娶自己的姐妹？那就像两口人各煮各自锅里的菜不和外人吃，岂不叫外戚笑掉大牙、永远孤立无援吗？”据此全书推演两大基本数学交换结构：**限定交换（restricted exchange）**是两个对称半偶族直接两两互换（A↔B）；**广义交换（generalized exchange）**则形成跨越三族以上的长链闭环（A 赠女予 B，B 赠女予 C，C 终回赠予 A），借由高度的风险与“信任信用”织就范围更庞大的社会整合网络。终章据此把婚姻类比为语言词汇与礼物：**“女性如同语言中的语词（signs），在集团之间往来循环，以确保社会自身的持续交往。”**（Beacon 1969:496）",
+          "editorialPassage": true,
+          "reference": "https://iep.utm.edu/philosophy-of-anthropology/",
+          "readingNote": {
+            "title": "精读要点：从“女性如同语词被交换”到盖尔·鲁宾、波伏娃与巴特勒的女性主义反击",
+            "summary": "当列维-斯特劳斯用冷峻结构数学把“妇女作为男性氏族交换的最高礼物”写成人类社会文化基石时，他无意间恰恰把父权交换体制的结构底牌彻底摊在了台面上。",
+            "location": "Ch. V（52–68）& Ch. XXIX（478–497；尤 496–497 语词与女性交换之著名类比）",
+            "closeReading": "终章末尾（p. 496）的著名声明极其值得带着后世女性主义的锐利反问细读：1）**列维-斯特劳斯的原初辩护**：他在 p. 496 末特别加注——不同于语言里没有任何情感意志的纯粹词符，女性永远既是“被交流的符号”，又是主动说话的“价值创造主体”；然而在他的模型架构中，能够启动“赠与和交换”缔约的主动一方终究被定位为父亲与兄弟组成的男性群体；2）**波伏娃与盖尔·鲁宾（Gayle Rubin）的双重回应**：波伏娃 1949 年《第二性》当即引用《亲属关系》证实女性在历史上从未成为与男性对等交换的主体（导致人类学二元他者性冻结成绝对他者）；鲁宾在 1975 年经典名篇《女人的交易》更是直接解剖弗洛伊德与列维-斯特劳斯，命名了“性别/性体制（sex/gender system）”——指出恰恰是“强制规定交换必须发生在异性、且主权在男性”的亲属结构制造了女性压迫与异性恋霸权（巴特勒在《性别麻烦》第 2 章第 1 节正由此接续展开）。",
+            "sources": [
+              {
+                "label": "SEP · Simone de Beauvoir",
+                "url": "https://plato.stanford.edu/entries/beauvoir/"
+              },
+              {
+                "label": "SEP · Feminist Perspectives on Sex and Gender",
+                "url": "https://plato.stanford.edu/entries/feminism-gender/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "levi-strauss:work:tristes-tropiques",
       "title": "忧郁的热带",
-      "aliases": [],
+      "aliases": [
+        "Tristes Tropiques"
+      ],
       "year": "1955",
-      "maturity": "guided",
-      "description": "融田野札记、旅行文学与文明反思于一体的经典，沉痛审视现代西方工业扩张对多元土著文化的抹平。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "二十世纪兼具文学抒情魅力与文明批判深度的哲学游记杰作。列维-斯特劳斯回望三十年代逃离欧洲晦暗学院、流亡南美亚马逊腹地追踪濒临消亡土著部落的历程，一开头即惊呼“我讨厌旅行和探险家”，痛陈西方现代工业文明犹如一场浩大“单文化垃圾风暴”正在窒息全球人文多样性，并借《书写课》反思文字权力的隐秘暴力，最终借卢梭重构人类学作为“人类自我审视与熵增挽歌”的伦理使命。",
+      "edition": "九卷四十章；Plon 1955 法文初版；英译 John & Doreen Weightman（1973）",
+      "source": "https://www.academie-francaise.fr/les-immortels/claude-levi-strauss",
+      "catalog": "https://iep.utm.edu/philosophy-of-anthropology/",
+      "readingNote": {
+        "title": "全书导读：为什么一部本应写田野冒险猎奇的游记，却通篇在反讽“人类学家的原罪”？",
+        "summary": "列维-斯特劳斯无比痛切地意识到：田野人类学家往往就像殖民主义先遣兵或灾难记录员——自己脚下踏进的恰恰是这片土著孤立生态行将溃散的前夜。",
+        "location": "Tristes Tropiques（Plon 1955；Weightman 1973:1–415）",
+        "closeReading": "读《忧郁的热带》切莫仅作散文名篇赏析，它内嵌着列维-斯特劳斯对现代性最沉重的哲学拷问：1）开篇第 1–4 章撕破十九世纪旅行文学的猎奇滤镜，指出当今已无所谓不受污染的“原生态异域”，热带的真正悲哀（triste）正在于白人殖民者留下的麻疹、塑料垃圾与单一化扩张已经铺满天涯；2）第 24–29 章详述与极简裸居的**南比克瓦拉人**（Nambikwara）相处片段，最核心者即第 28 章《书写课》（Leçon d'écriture）引发的“文字是否天然附庸剥削统治”哲学大公案；3）终卷第 38–40 章（《一小杯朗姆酒》《塔克西拉》等）把“人类学（anthropology）”重新拼写为研究文明走向热寂均质化的“**熵学**（entropologie）”，并立起卢梭作为人文科学最清醒的道德向导。",
+        "sources": [
+          {
+            "label": "Academie francaise · 列维-斯特劳斯档案",
+            "url": "https://www.academie-francaise.fr/les-immortels/claude-levi-strauss"
+          },
+          {
+            "label": "SEP · Jacques Derrida",
+            "url": "https://plato.stanford.edu/entries/derrida/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "levi-strauss:work:tristes-tropiques:sec:writing-lesson",
+          "kind": "chapter",
+          "name": "第 28 章《书写课》·无文字部落、线条涂鸦与文字权力之诞生",
+          "title": "《忧郁的热带》第 28 章《书写课》·无文字部落、线条涂鸦与文字权力之诞生",
+          "location": "Ch. XXVIII Leçon d'écriture（Weightman 1973:294–304）",
+          "text": "第 28 章记叙了一个令人灵魂震颤的田野插曲：在原本并不识字、甚至严守“禁止直呼他人私名”习俗的南比克瓦拉部落，列维-斯特劳斯向众人分发铅笔与练习本；部落大多数人只在纸上画下弯弯曲曲的线条，唯有极度聪敏的酋长立刻悟透了文字的真正秘密！在接下来的分配礼物仪式上，酋长竟手持划满无意义波浪线的纸张装模作样“念出”清单并逐一分派礼物，以此在族人面前炫耀自己掌握了白人神秘权威符号的特殊地位！列维-斯特劳斯据此得出一条极度冷峻的社会史假说：古代埃及、美索不达米亚与中国最初发明文字的根本动机，绝非为了吟诗抒情或提升纯洁智力，而恰恰是为了**造册统计、征收赋税、役使奴隶与强化中央权力统治**（Weightman 299–300）——“文字的首要功能似乎始终是便利对人的奴役。”",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/derrida/",
+          "readingNote": {
+            "title": "精读要点：德里达在《论文字学》第 2 部第 2 章为什么把《书写课》当作解构靶心？",
+            "summary": "列维-斯特劳斯自以为是在同情赞美“纯真、和平、未被书写暴政污染的口语无文字小共同体”，德里达却指出他恰恰掉进了卢梭式的“口语在场乡愁”陷阱。",
+            "location": "Ch. XXVIII（Weightman 294–304）对照 Derrida, Of Grammatology Part II Ch. 2",
+            "closeReading": "这一章已成为二十世纪人类学与解构哲学交锋最著名的标本：1）**列维-斯特劳斯对文字政治学（与劳工役使）的洞察确实深刻**：历史上线性字母与账簿文字的推广，确实极频繁地伴随着国家征兵、人口登记与帝国官僚集中化；2）**但德里达发现了决定性的文本内裂隙（《论文字学》第 2 部第 1–2 章）**：就在前一章里，列维-斯特劳斯自己明明如实记录了自己曾趁部落大人不在时，利用南比克瓦拉小女孩之间互相告密的嫉妒心“骗出了原本绝不许向陌生人吐露的私密本名”——德里达一针见血追问：既然在这座“纯洁无文字的伊甸园”内部本来就已经存在严格划分身份、禁止触犯和暴力保密的“命名系统（原初书写暴力）”，又怎能把一切等级邪恶单纯归罪于白人带来“外部纸笔文字”的那一瞬间呢？",
+            "sources": [
+              {
+                "label": "SEP · Jacques Derrida §3",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              },
+              {
+                "label": "SEP · Jean-Jacques Rousseau",
+                "url": "https://plato.stanford.edu/entries/rousseau/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "levi-strauss:work:tristes-tropiques:sec:rousseau-entropy",
+          "kind": "chapter",
+          "name": "第 38–40 章·礼赞卢梭“人文科学之父”与人类学“熵增学”",
+          "title": "《忧郁的热带》第 38–40 章·礼赞卢梭“人文科学之父”与人类学“熵增学”",
+          "location": "Chs. XXXVIII–XL（Weightman 1973:383–415；尤 Ch. XXXVIII《一小杯朗姆酒》）",
+          "text": "第 38 章《一小杯朗姆酒》正面直面“人类学家是否永远只是厌弃本国却又在外乡沦为殖民旁观者的矛盾怪胎？”这一痛切良知拷问（Ch. XXXVIII, Weightman 383–393）。列维-斯特劳斯高举“我们的导师和兄长”**让-雅克·卢梭**为“人文科学真正的奠基人”（后来在 1962 年专题讲演更全面阐发）：绝不是卢梭幻想回到原始丛林四脚爬行，而是卢梭在《论人类不平等的起源》中率先明白——**“要研究人类，必须学会从远处观照；要理解共同人性的底线，人必须先学会把自我陌生化，在他者身上重新认出自己”**！不存在完美无瑕的理想社会，但通过比照千万种具体他乡制度的微光，我们方能在对本国习俗的剥离中保持批判自由。终章第 40 章提出“**熵增学**”（entropologie）这一忧郁却澄澈的收束：宇宙从最初大爆炸起便朝热力学死寂趋同迈进，人类创造的每一种精致制度都在加速耗散能量，而人在沉入宇宙沉默前唯一高贵的姿态，便是凝视一只正在互舔梳理毛发的猫的眼神，或者在人类短暂的历史间隙里记录并珍惜这些濒危的差异美感。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/rousseau/",
+          "readingNote": {
+            "title": "精读要点：从卢梭的“怜悯（pitié）”到列维-斯特劳斯“跨主体同情”的结构主义根基",
+            "summary": "许多教科书把结构主义描绘成“冷血抹杀人性体验的代数游戏”；然而《忧郁的热带》第 38 章清楚地将列维-斯特劳斯的整个伦理底座钉死在卢梭式的“受苦者他者同情”上。",
+            "location": "Ch. XXXVIII Un petit verre de rhum（383–393）& Ch. XL（410–415）",
+            "closeReading": "精读终编这两节会彻底刷新对列维-斯特劳斯“反人道主义”的刻板理解：1）**为何他既批萨特的“人道主义”，又敬奉卢梭为师？**：列维-斯特劳斯批的是“将近代西方资产阶级自我中心理性捧为天地唯一主宰”的狭隘人本狂妄（所以他在《野性的思维》强调“人是自然之过客”）；而卢梭在他眼里恰好最早揭示了现代“自我”是病态比较与虚荣（amour-propre）的产物，唯有借由前反思的**“怜悯”（pitié，在一切受苦有情众生甚至动植物身上感到共同生命战栗）**，打破“我/他”“人/兽”的傲慢围墙，方才开创了不把研究对象当死物标本的现代民族志伦理；2）**对生态哲学与反殖民主义的提前呼应**：第 38–40 章把人类物种平等地置于生物圈演化热力学过程里，直接预见了当代人类世（Anthropocene）反思与后人类生态伦理。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Jacques Rousseau",
+                "url": "https://plato.stanford.edu/entries/rousseau/"
+              },
+              {
+                "label": "Collège de France · 列维-斯特劳斯讲席",
+                "url": "https://www.college-de-france.fr/fr/chaire/claude-levi-strauss-anthropologie-sociale-chaire-statutaire"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "levi-strauss:work:structural-anthropology",
       "title": "结构人类学",
-      "aliases": [],
+      "aliases": [
+        "Anthropologie structurale",
+        "Structural Anthropology"
+      ],
       "year": "1958",
-      "maturity": "guided",
-      "description": "集中阐述语言学音位方法如何迁移至亲属、神话与仪式分析的方法论论文集。",
+      "maturity": "deep",
+      "description": "二十世纪结构主义运动正式挂帅的理论纲领文集（Plon 1958，汇集作者 1944–1957 年十七篇经典方法论文章，包括 1945《语言学与人类学中的结构分析》、1949《象征的效能》、1952《社会结构》与 1955《神话的结构研究》；1973 年续出《结构人类学 II》）。全书系统论证人类学何以效法音位学越出经验表层事实、建造揭示无意识关系模型的抽象结构。",
+      "attribution": "理论论文集：选编 1944–1957 年分散发表于法美期刊的核心论文十七篇（分语言与亲属、社会组织、巫术与宗教、艺术与教育五编）",
+      "edition": "五编十七章；Plon 1958 法文版；英译 Claire Jacobson & Brooke Grundfest Schoepf (Basic Books 1963:1–410)",
       "source": "https://subpixel.space/uploads/Levi-Strauss_Claude_Structural_Anthropology_1963.pdf",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://iep.utm.edu/philosophy-of-anthropology/",
+      "readingNote": {
+        "title": "全书导读：结构到底是在“田野经验里面”，还是只存在“人类学家自己建构的数学模型里”？",
+        "summary": "在《结构人类学》中，列维-斯特劳斯小心翼翼地划清了“可观察的社会关系（social relations）”与“隐藏在背后的抽象结构模型（social structure）”之间决定性界线。",
+        "location": "Anthropologie structurale（1958; Basic Books 1963:31–54, 206–231, 277–323）",
+        "closeReading": "全书方法论灵魂集中在第 2 章（语言与亲属）、第 11 章（神话矩阵）与第 15 章《社会结构》（1952 年写给克鲁伯人类学百科全书会议的经典长文）：他在第 15 章明确驳斥拉德克利夫-布朗将“结构”等同于田野里看得见摸得着的真实人际互动网的经验论错误，指出结构从来属于**基于经验观察而又高度形式化的无意识模型（models）**；更有意思的是他在第 10 章《象征的效能》比较了库纳族萨满巫师唱诵驱魔歌替难产妇人疏通产道的过程与现代精神分析治疗，证明神话语言与身体生理症状之间如何通过共享符号表征达致共振治愈（该篇对拉康《罗马报告》和当代医学人类学影响深远）。",
+        "sources": [
+          {
+            "label": "Basic Books 1963 · Structural Anthropology 全文 PDF",
+            "url": "https://subpixel.space/uploads/Levi-Strauss_Claude_Structural_Anthropology_1963.pdf"
+          },
+          {
+            "label": "IEP · Philosophy of Anthropology §3",
+            "url": "https://iep.utm.edu/philosophy-of-anthropology/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "levi-strauss:work:structural-anthropology:sec:phonology-kinship",
+          "kind": "chapter",
+          "name": "第 2 章·借鉴音位学结构方法与“舅权”四项亲属原子",
+          "title": "《结构人类学》第 2 章·借鉴音位学结构方法与“舅权”四项亲属原子",
+          "location": "Ch. II L'analyse structurale en linguistique et en anthropologie（Basic Books 1963:31–54）",
+          "text": "写于 1945 年纽约时期的此篇被公认为法国结构主义的出生证明。列维-斯特劳斯高度称赞布拉格音位学大师特鲁别茨柯伊（N. Troubetzkoy）与罗马·雅各布森推动了类似现代原子物理学的革命——研究重点从有意识语言表面转移到**无意识语音基础设施**，且不再孤立考察单个实体元素，而是只关注它们之间的**对立关系系统**。据此他动手破解百年人类学界百思不解的**舅权（avunculate）谜团**（为何有的母系/父系社会里舅舅对外甥威严如暴君、父亲却温和宠溺，有的部族却恰恰相反？）：旧进化论错在仅盯住孤立“舅甥一对”猜想史前母系残余；列维-斯特劳斯则将其还原为由**四组二元对立关系捆绑而成的“最小亲属原子”**（兄弟/姐妹、夫/妻、父/子、舅/甥），且严格遵循一条符号守恒平衡律：**“舅甥关系之于兄妹关系，一如父子关系之于夫妻关系”**（即兄妹亲密则夫妻冷淡、父慈则舅严，反之亦然）——将社会制度彻底重写为类似音位矩阵的无意识平衡系统。",
+          "editorialPassage": true,
+          "reference": "https://subpixel.space/uploads/Levi-Strauss_Claude_Structural_Anthropology_1963.pdf",
+          "readingNote": {
+            "title": "精读要点：为什么说列维-斯特劳斯对“音位学方法”的改造，其实直接脱胎自“能指/所指任意性”带来的秩序要求？",
+            "summary": "亲属称谓（如“舅舅”“姑父”）好比语言中的音位，一个词到底承担慈爱保护者还是严格执法者的角色，不取决于生物血缘基因，而由其余三段关系的均衡位置反面决定。",
+            "location": "Ch. II（Basic Books 1963:31–54；特鲁别茨柯伊四原则 33；亲属原子 42–48）",
+            "closeReading": "精读第 2 章务必紧扣特鲁别茨柯伊的四条黄金准则（p. 33），因为后世二十年巴黎所有学科（巴特、阿尔都塞、拉康）的“结构主义方法”几乎都直接抄自这一页：① 从研究有意识的语言表象转向无意识基础设施；② 拒绝对孤立项进行因果描述，转为研究项与项之间的关系；③ 引入“系统”概念；④ 旨在发掘借归纳或演绎确立的普遍法则。列维-斯特劳斯在此聪明地避开了“简单照搬语音去硬套婚姻”的庸俗类比，指出不是词汇叫法决定心理态度，而是二者同步受制于一套底层的对称互惠矩阵。",
+            "sources": [
+              {
+                "label": "Basic Books 1963 · Ch. II 全文",
+                "url": "https://subpixel.space/uploads/Levi-Strauss_Claude_Structural_Anthropology_1963.pdf"
+              },
+              {
+                "label": "SEP · Philosophy of Linguistics",
+                "url": "https://plato.stanford.edu/entries/linguistics/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "levi-strauss:work:structural-anthropology:sec:structural-study-myth",
+          "kind": "chapter",
+          "name": "第 11 章《神话的结构研究》·神话素矩阵、管弦乐谱与矛盾调解",
+          "title": "《结构人类学》第 11 章《神话的结构研究》·神话素矩阵、管弦乐谱与矛盾调解",
+          "location": "Ch. XI The Structural Study of Myth（1955; Basic Books 1963:206–231）",
+          "text": "针对从荣格原型论到功能主义把神话解释成“原始人胡思乱想的诗意白日梦或统治者说教”的诸种偏见，列维-斯特劳斯在第 11 章指出神话最大的奇诡悖论在于：故事内容表面天马行空毫无常理，但同一则神话哪怕被翻译成千百种迥异语言在地球各个角落传唱，其内在结构神韵竟然丝毫不改（绝不同于一首高度依赖文字声韵的抒情诗）！据此，他将索绪尔的句段历时轴与联想共时轴叠合成一张**“管弦乐总谱”**（orchestral score）：若要按从左往右的顺序去读，你只能读到一条扁平的故事情节线；唯有像音乐指挥家那样同时**既沿横轴历时读故事、又把所有同构片段按纵列垂直归并成关系束（mythemes，即“神话素”）去读和声**，才能读懂神话！他亲自用四纵列分解古希腊**俄狄浦斯神话**（高估血缘：卡德摩斯找妹妹、俄狄浦斯娶母；低估血缘：斯巴达武士互杀、俄狄浦斯弑父；杀死大地怪物；脚部跛足象征大地土生障碍），证明神话思维的作用正是为人类文化不可解的根源矛盾（如“人究竟是从泥土单一冒出，还是由男女两性交合所生？”）提供一个逻辑上不断变换推演的中介缓解方案。",
+          "editorialPassage": true,
+          "reference": "https://subpixel.space/uploads/Levi-Strauss_Claude_Structural_Anthropology_1963.pdf",
+          "readingNote": {
+            "title": "精读要点：为什么说“弗洛伊德的俄狄浦斯解释，本身也是俄狄浦斯神话的又一个当代变体”？",
+            "summary": "列维-斯特劳斯在第 11 章掷出极具胆识的论断：根本不存在一个唯一“原始正宗原版”俄狄浦斯神话，所有后世重述（包括索福克勒斯悲剧与弗洛伊德精神分析）全部平等地构成同一套结构变换全集。",
+            "location": "Ch. XI（Basic Books 1963:206–231；管弦乐谱喻 212–213；俄狄浦斯表 214–217）",
+            "closeReading": "精读第 11 章可抓住两处极其振聋发聩的方法论倒置：1）**反对追寻“最古原版神话”的历史溯源癖**：语文学家常费尽心血寻找哪份纸草写本最接近最初希腊口传原型；列维-斯特劳斯却提出一条彻底现代的法则——“一则神话是由它迄今为止的所有变体总和界定的”（p. 217），因此哪怕弗洛伊德拿“男童恋母弑父”去分析古希腊戏剧，依然只是在重复同一套“如何处理土生单一性 vs 两性繁殖异质性”的古老结构编码；2）**四项对称比式 $F_x(a) : F_y(b) \\simeq F_x(b) : F_{a^{-1}}(y)$**（p. 228）：虽带有颇富争议的伪数学外观，但它意在刻画神话叙事如何靠角色与属性的不断反转扭转，在不解决现实矛盾的情况下象征性地“化解逻辑焦虑”。",
+            "sources": [
+              {
+                "label": "Basic Books 1963 · Ch. XI 全文",
+                "url": "https://subpixel.space/uploads/Levi-Strauss_Claude_Structural_Anthropology_1963.pdf"
+              },
+              {
+                "label": "IEP · Literary Theory §5",
+                "url": "https://iep.utm.edu/literary/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "levi-strauss:work:savage-mind",
       "title": "野性的思维",
-      "aliases": [],
+      "aliases": [
+        "La Pensée sauvage",
+        "The Savage Mind"
+      ],
       "year": "1962",
       "maturity": "deep",
-      "description": "捍卫具体分类思维的逻辑严密性，并在终章与萨特的历史主体哲学正面交锋，宣称人文科学的目标不是建构人，而是“消解人”。",
-      "readingNote": null,
+      "description": "列维-斯特劳斯最富纯哲学张力的杰作（1962 年紧随《今日图腾主义》刊行，献给刚猝逝的挚友梅洛-庞蒂）。书名法文“La Pensée sauvage”双关“三色堇（野生之花）”与“未经驯化开垦的心智”，绝非指“野蛮人的落后思维”，而是揭示人类心智共通的具象分类逻辑；压轴第 9 章《历史与辩证法》更与萨特《辩证理性批判》展开二十世纪法国思想史上最着名的正面交锋。",
+      "edition": "共九章（Ch. 1 具体科学; Chs. 2–8 图腾分类与时间; Ch. 9 历史与辩证法）；Plon 1962 法文版；Chicago UP 1966 英译本 pp. 1–269",
+      "source": "https://oyc.yale.edu/english/engl-300/lecture-10",
+      "catalog": "https://press.uchicago.edu/index.html",
+      "readingNote": {
+        "title": "全书导读：献给梅洛-庞蒂、又炮轰萨特——为什么《野性的思维》是法国从存在主义切换至结构主义的决战书？",
+        "summary": "本书出版的 1962 年成为法国哲坛的分水岭：昔日高举个人自由筹划、历史总体辩证法的萨特主义迅速退潮，让位于注重语言系统、客观分类矩阵与去中心结构的“思想新范式”。",
+        "location": "La Pensée sauvage（Plon 1962; Chicago 1966:1–269）",
+        "closeReading": "全书从两层维度筑起结构人类学的哲学尊严：前半部（Chs. 1–7）彻底拆除了殖民时代以来对“原住民迷信”的哲学歧视——他们对动植物极其细密的观察分类（绝不限于填饱肚子的实用功利），证明人类在石器时代就已经凭感性逻辑创造了伟大的新石器科学（如制陶、纺织、驯化与生态分类）；后半部（Chs. 8–9）则直捣西方哲学最引以为傲的历史自大狂，在第 9 章拆解“热社会 vs 冷社会”与历史连续时间幻觉，正面敲击萨特的“辩证理性”。特别留意本书封底（Plon 原版）印着一朵野生三色堇并题献“怀念莫里斯·梅洛-庞蒂”——列维-斯特劳斯在感性知觉逻辑深处正呼应了梅洛-庞蒂生前最后几年对索绪尔结构差异的推崇。",
+        "sources": [
+          {
+            "label": "IEP · Philosophy of Anthropology §3",
+            "url": "https://iep.utm.edu/philosophy-of-anthropology/"
+          },
+          {
+            "label": "Yale OYC · Lecture 10",
+            "url": "https://oyc.yale.edu/english/engl-300/lecture-10"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "levi-strauss:work:savage-mind:sec:bricolage",
           "kind": "chapter",
-          "name": "具体科学：修补匠与工程师",
-          "title": "《野性的思维》具体科学：修补匠与工程师",
-          "location": "第1章",
-          "text": "对比按抽象图纸制造专用工具的现代工程师与利用手头有限材料重新组合意义的“修补匠”，说明神话思维与现代科学是两种并行且各具严密性的认知模式。",
+          "name": "第 1 章《具体科学》·“修补匠”（bricoleur）与“工程师”对照",
+          "title": "《野性的思维》第 1 章《具体科学》·“修补匠”（bricoleur）与“工程师”对照",
+          "location": "Ch. I The Science of the Concrete（Chicago 1966:1–33；修补匠 16–33）",
+          "text": "第 1 章破除“早期人类只顾眼前求生填饱肚子、绝无求知兴趣”的功利进化谬误：正因对自然事物有着细致入微的秩序渴求，无数部落能准确叫出数百种甚至不可食用小草与甲虫的精准分类学名（“动物之所以重要，首先不是因为它们好吃（bonnes à manger），而是因为它们**好想（bonnes à penser）**！”）。列维-斯特劳斯据此提出二十世纪人文理论史上最具穿透力的比喻之一——将现代抽象科学比作**工程师**（l'ingénieur），把神话与图腾分类思维比作**修补匠**（le bricoleur）：工程师按既定设计图纸专门量身打造从零开始的精密工具与概念；而修补匠的百宝箱里永远只有有限、异质、曾经在旧用途里残留下来且随时准备重新挪用的现成材料碎片（“说不定某天用得上”）。神圣思维绝非原始劣等，而是与抽象概念逻辑并驾齐驱的另一种“**具体科学**”（science du concret），正如艺术家在“结构”与“偶然事件”之间拼合秩序。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://oyc.yale.edu/english/engl-300/lecture-10",
+          "readingNote": {
+            "title": "精读要点：从“修补匠”到德里达的“一切思想话语本质上都是修补匠”",
+            "summary": "列维-斯特劳斯原本用“工程师 vs 修补匠”平行礼赞两种截然不同的科学智力；而德里达立刻拆穿：世界上根本就没有能够跳出旧语言遗产从零制造绝对概念的“纯粹工程师”！",
+            "location": "Ch. I（Chicago 1966:16–33；艺术作为缩小模型 22–26）",
+            "closeReading": "精读第 1 章务必注意两层细微思想转折：1）**“新石器悖论”（Neolithic paradox, pp. 13–15）**：如果人类在古代真的只靠昏沉蒙昧的试错，为什么农业驯化、制陶、冶金和发酵等最难的文明技术恰恰几乎全部发明于新石器时代，之后数千年文明反而只是在此基础上坐享其成？这证明“野性具象逻辑”本就拥有不亚于现代科学的严谨观察力与实验热情；2）**德里达 1966 年对“工程师神话”的反讽追问**：在《结构、符号与游戏》中，德里达盛赞列维-斯特劳斯发明的 *bricolage* 概念，随即追问“那个据说可以完全不依赖既有历史语言工具、绝对从零设计出概念的‘工程师’，岂不恰恰也是修补匠自己编出来的一个神学幻想？”（故从康德、海德格尔到我们自身，人人都不得不在借用旧概念破旧立新中做着修补匠）。",
+            "sources": [
+              {
+                "label": "Yale OYC · Lecture 10",
+                "url": "https://oyc.yale.edu/english/engl-300/lecture-10"
+              },
+              {
+                "label": "SEP · Jacques Derrida §3",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "levi-strauss:work:savage-mind:sec:totem-classification",
+          "kind": "chapter",
+          "name": "第 2–4 章·图腾分类逻辑、差异同构隐喻与社会结构编码",
+          "title": "《野性的思维》第 2–4 章·图腾分类逻辑、差异同构隐喻与社会结构编码",
+          "location": "Chs. II–IV（Chicago 1966:35–133）",
+          "text": "承接同年小册《今日图腾主义》，第 2–4 章彻底瓦解十九世纪人类学家围绕“图腾”捏造的神秘崇拜幻想——好像荒野上的某氏族蠢到以为自己生理上真是袋鼠或老鹰的后代！列维-斯特劳斯指出所谓图腾制（totemism）甚至根本不存在什么独立神秘实体宗教，它本质上是**人类心智借自然界的感性差异去编码社会人群差异的普遍隐喻逻辑工具**。关键从不在于“A 族像熊”（那会沦为荒谬的实体等同），而在于“**自然界中熊物种与鹰物种之间的生态差异，同构于社会中 A 氏族与 B 氏族之间的社会婚姻边界差异**”（即 $A : B :: 熊 : 鹰$）。在此逻辑网络中，连“食禁”与印度“种姓制”（Ch. IV《图腾与种姓》）都被揭露为同一套分类矩阵的对称反转变体——图腾制宣称自然差异隐喻平等交换的外婚氏族，种姓制却假借职业与自然功能分割正当化彻底不平等的内婚隔离。",
+          "editorialPassage": true,
+          "reference": "https://iep.utm.edu/philosophy-of-anthropology/",
+          "readingNote": {
+            "title": "精读要点：从“实质认同（我就是鹰）”到“形式同构比（熊：鹰 :: A族：B族）”的哲学跃迁",
+            "summary": "为什么“野性思维”不是诗意的拟人混乱，而恰恰和莱布尼茨或布尔代数一样在严格操作着“差异之间的结构比例”？",
+            "location": "Ch. II The Logic of Totemic Classifications (35–74) & Ch. IV Totem and Caste (109–133)",
+            "closeReading": "细读第 2–4 章能够让人一目了然结构主义的核心思想方法——**去实体化与纯关系编码**：1）**“不是相似性（resemblance）造就了图腾，而是差异性（difference）造就了图腾”**：一个部落如果只选一种动物根本无法构成图腾体系，至少得有成双成组对照的自然物种（如水鸟 vs 陆禽、黑羽 vs 白羽），利用大自然的视觉现成分类标签来为不可见的社会制度（谁和谁不可通婚）刻上清晰界碑；2）**从图腾向种姓制的结构转换（Ch. IV, pp. 109–133）**：在澳洲图腾制里，各氏族拥有“文化上同质、自然图腾上异质”的虚构对等，因此必须互相交换女性；到了印度种姓制里，各群体被锁定在各自功能分工（文化分工互补）却拒绝跨界交换女性——两者恰如底片与正片般遵守同一组逻辑变换算子。",
+            "sources": [
+              {
+                "label": "IEP · Philosophy of Anthropology §3",
+                "url": "https://iep.utm.edu/philosophy-of-anthropology/"
+              },
+              {
+                "label": "SEP · Social Ontology",
+                "url": "https://plato.stanford.edu/entries/social-ontology/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "levi-strauss:work:savage-mind:sec:history-dialectic-sartre",
+          "kind": "chapter",
+          "name": "第 9 章《历史与辩证法》·迎战萨特、反对历史主义及“消解人”",
+          "title": "《野性的思维》第 9 章《历史与辩证法》·迎战萨特、反对历史主义及“消解人”",
+          "location": "Ch. IX History and Dialectic（Chicago 1966:245–269）",
+          "text": "压轴第 9 章（写作直接回应 1960 年萨特《辩证理性批判》）拉开了二十世纪六十年代结构主义全面反攻存在主义与历史主义的序幕。面对萨特高举“唯历史辩证实践为最高人类理性、而共时分析理智只是次等惰性工具”的哲学宣言，列维-斯特劳斯针锋相对：萨特口口声声要超越笛卡尔“我思”，实则不过把孤立个体意识的自由主权偷换放大成当代欧洲人的“我们思（historical cogito）”——依然把异于现代西方加速历史（“热社会”）的非西方“冷社会”贬成僵化缺乏能动性的外在背景！他甚至毫不客气地戳穿历史学的真容：**历史并非宇宙自我展开的客观铁律本体，它与任何图腾神话一样，只不过是靠一套带时间偏见的年份编码（先/后编目）去驯化杂乱事件的地方性神话叙事**！进而发出那句震彻巴黎学界的名言：**“我们相信人文科学的终极目标不是去建构人（constituer l'homme），而是去消解人（le dissoudre）”**（Chicago 1966:247）——把文化意识的泡沫重新拆解还原回生命与无机物质系统的深层客观法则之中。",
+          "editorialPassage": true,
+          "reference": "https://plato.stanford.edu/entries/sartre/",
+          "readingNote": {
+            "title": "精读要点：萨特与列维-斯特劳斯“辩证理性 vs 分析理性”论战究竟吵到了哪一块硬骨头上？",
+            "summary": "一方誓死捍卫“历史是由活生生受苦实践的人创造出来的不可逆意义过程”；另一方冷峻拆穿“人本身只是无意识结构短暂掠过的载体，所谓历史总体性不过是欧洲知识分子一厢情愿的神话投影”。",
+            "location": "Ch. IX（Chicago 1966:245–269；批萨特我思 248–256；消解人 247；历史编码神话 256–263）",
+            "closeReading": "精读第 9 章堪称解锁 1960 年代法国哲学格局（包括福柯《词与物》“人之死”与阿尔都塞《读〈资本论〉》“无主体历史过程”）的金钥匙：1）**对萨特“分析理性 vs 辩证理性”二分的拆解（pp. 245–247）**：萨特说研究蚂蚁窝和社会结构可以用冷冰冰的“分析理性”，唯独进入真正人类革命历史就必须跃升为“辩证理性”；列维-斯特劳斯反手一击——你所谓“辩证理性”绝不是一种神秘凌驾于逻辑之上的神圣天启，它只不过是分析理性自己在勇敢跨越自身边界、重构旧总体的奋力一跃，二者本质一脉相承；2）**“法国大革命”对于当代法国人就如同一则部落创始神话（pp. 253–254）**：当你在历史教科书里把 1789 年说成现代自由的必然发端时，你的心智运作其实跟澳洲土著吟唱祖先神话毫无分别！这一打击直接迫使萨特及后继欧陆学者全面反思“历史进步目的论”。",
+            "sources": [
+              {
+                "label": "SEP · Jean-Paul Sartre",
+                "url": "https://plato.stanford.edu/entries/sartre/"
+              },
+              {
+                "label": "IEP · Philosophy of Anthropology §3",
+                "url": "https://iep.utm.edu/philosophy-of-anthropology/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "levi-strauss:work:raw-and-cooked",
       "title": "生食与熟食（神话学第一卷）",
-      "aliases": [],
+      "aliases": [
+        "生食与熟食",
+        "Le Cru et le cuit",
+        "The Raw and the Cooked"
+      ],
       "year": "1964",
       "maturity": "guided",
-      "description": "四卷本《神话学》开篇，以音乐赋格结构分析南美印第安数百则神话的符号变换网络。",
-      "readingNote": null,
+      "description": "气势磅礴的四卷本《神话学》（Mythologiques, 1964–1971）开山卷。全书舍弃一切常规章节目录，而按古典音乐奏鸣曲、赋格、主题与变奏编排全书，从巴西博罗罗部落一则“偷食火鸦巢”核心参照神话出发，横贯南美各族上百则创世、火之起源与毒物神话，破译感性品质（生/熟/腐、噪音/寂静）如何充当概念符号在无意识深处演绎自然向文化的转化。",
+      "edition": "四卷本《神话学》第 1 卷（含著名《序曲》Ouverture 与乐章各部）；Plon 1964 法文版；英译 John & Doreen Weightman（1969）",
+      "source": "https://www.college-de-france.fr/fr/chaire/claude-levi-strauss-anthropologie-sociale-chaire-statutaire",
+      "readingNote": {
+        "title": "全书导读：为什么一部解析印第安部落神话的书，开篇大谈“抽象绘画”与“十二音音乐”？",
+        "summary": "著名《序曲》（Ouverture）以极精致的美学哲学挑明全书宣言：神话与音乐一样都是“抹除了时间的机器”，只有剥去具体感性内容方能看到结构变换的交响规律。",
+        "location": "Le Cru et le cuit, Ouverture（Plon 1964:9–40; Weightman 1969:1–32）",
+        "closeReading": "精读《生食与熟食》最核心的哲学入口就在长篇《序曲》（Ouverture, 1964:9–40）：1）**“不是人在思考神话，而是神话在不知不觉中借人彼此思考”**（Nous ne prétendons donc pas montrer comment les hommes pensent dans les mythes, mais comment les mythes se pensent dans les hommes, et à leur insu, p. 20）：这一石破天惊的名言彻底悬置了作者主体意图，将全部四卷本构想为一套跨部落神话变换系统自我映射的共鸣腔；2）**康德主义的“无先验主体的唯物康德主义”（p. 19）**：保罗·利科曾当面追问列维-斯特劳斯“你这套普遍人类心智结构岂不成了没有先验主体的康德哲学（un kantisme sans sujet transcendantal）？”——列维-斯特劳斯竟在《序曲》欣然受下这一评价，表明心智结构不必悬于超验灵魂，而直接编码在感性世界与人类神经感官的客观交锋之中！",
+        "sources": [
+          {
+            "label": "Collège de France · 列维-斯特劳斯讲席",
+            "url": "https://www.college-de-france.fr/fr/chaire/claude-levi-strauss-anthropologie-sociale-chaire-statutaire"
+          },
+          {
+            "label": "IEP · Literary Theory §5",
+            "url": "https://iep.utm.edu/literary/"
+          }
+        ]
+      },
       "sections": []
     }
-  ],
-  "themeRelations": []
+  ]
 }

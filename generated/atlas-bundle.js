@@ -8819,17 +8819,72 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "ethics",
       "maturity": "deep",
-      "summary": "当代最具影响力的性别理论家与政治伦理哲学家。承接波伏娃、福柯、奥斯汀言语行为理论与德里达解构思路，巴特勒在《性别麻烦》中提出“性别操演性”理论，论证性别并非内在稳定本质，而是通过规范约束下的反复言行表演所塑造的效果，并在后期拓展至身体脆弱性、可哀悼生命与非暴力集会伦理。",
+      "summary": "当代全球最具影响力的性别酷儿理论家与政治伦理哲学家。早年深耕二十世纪法国哲学对黑格尔的接收，随后熔铸波伏娃、福柯权力话语、奥斯汀言语行为理论、德里达“可引述性”与精神分析忧郁理论，在《性别麻烦》与《重要的身体》中颠覆“生理性别自然先在、社会性别后天附着”的传统二分，揭示“性别操演”乃规范约束下的反复物质化生产；21 世纪以来转向身处暴力框架下的“脆弱生命”“可哀悼性”、街头身体集会与激进非暴力伦理。",
+      "scopeNote": "巴特勒的学术思想鲜明呈示出从大陆哲学研究向酷儿颠覆、言语政治再到全球非暴力伦理的三次扩域：① **法国黑格尔主义研究起点（1987）**：博士论文改写出版之首著《欲望的主体：二十世纪法国哲学中的黑格尔主义反思》（1987，1999 再版），深入追踪科耶夫、伊波利特、萨特、拉康、德勒兹与福柯如何持续角力于黑格尔“欲望与承认”问题；② **性别操演、主体臣服与言说政治高峰期（1990–1997）**：1990 年凭《性别麻烦》（1999 年附极具价值的反思性再版序言）一举奠基酷儿理论；1993 年发表《重要的身体》回应“忽视肉体物质性”质疑并详释德里达可引述性与拉康阳具想象；1997 年同期推出讨论黑格尔/尼采/弗洛伊德/阿尔都塞询唤机制的《权力的精神生活》，及讨论仇恨言论与奥斯汀施为性言语的《易怒的言辞》（2000 年续著《安提戈涅的主张》重审亲属法则）；③ **后 9·11 脆弱性、伦理自我与街头集会政治期（2004 至今）**：接连推出《脆弱的生命》（2004）、《解除性别》（2004）、对话阿多诺与列维纳斯的《给出自己的说明》（2005）、《战争的框架》（2009）、哈佛大学发表转化的《走向集会操演理论》（2015）以及《非暴力的力量》（2020），将酷儿可居性追问拓展至跨国反战与平等互依政治。",
       "source": "https://plato.stanford.edu/entries/feminism-gender/",
+      "additionalSources": [
+        {
+          "label": "SEP · Continental Feminism（大陆女性主义与巴特勒专节）",
+          "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+        },
+        {
+          "label": "SEP · Feminist Perspectives on the Body（身体物质化与规范评析）",
+          "url": "https://plato.stanford.edu/entries/feminist-body/"
+        },
+        {
+          "label": "SEP · Feminist Perspectives on Power（主体臣服与赋权论）",
+          "url": "https://plato.stanford.edu/entries/feminist-power/"
+        },
+        {
+          "label": "SEP · Recognition（黑格尔承认理论在当代性别伦理中的转化）",
+          "url": "https://plato.stanford.edu/entries/recognition/"
+        },
+        {
+          "label": "UC Berkeley · Judith Butler 官方教席主页",
+          "url": "https://rhetoric.berkeley.edu/people/judith-butler/"
+        }
+      ],
+      "corpus": {
+        "note": "英文原著主要散见四大权威学术及左翼出版社：Routledge 刊行《性别麻烦》（1990；1999 十周年序言版）、《重要的身体》（1993；2011 Routledge Classics）与《易怒的言辞》（1997）；Stanford UP 刊行《权力的精神生活》（1997）；Verso 刊行《脆弱的生命》（2004）与《战争的框架》（2009）；Columbia UP 与 Fordham UP 分别刊行《欲望的主体》（1987）、《安提戈涅的主张》（2000）与《给出自己的说明》（2005）；Harvard UP 刊行《走向集会操演理论》（2015）。中文通行宋素凤译《性别麻烦》、郭劼/张生等译《权力的精神生活》《脆弱的生命》《战争的框架》及何磊/刘小枫等主编学术选译本。",
+        "references": [
+          {
+            "label": "SEP · Feminist Perspectives on Sex and Gender",
+            "url": "https://plato.stanford.edu/entries/feminism-gender/"
+          },
+          {
+            "label": "SEP · Continental Feminism",
+            "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+          },
+          {
+            "label": "SEP · Speech Acts（言语行为与操演性渊源）",
+            "url": "https://plato.stanford.edu/entries/speech-acts/"
+          },
+          {
+            "label": "UC Berkeley · Judith Butler Faculty Page",
+            "url": "https://rhetoric.berkeley.edu/people/judith-butler/"
+          }
+        ]
+      },
+      "keywords": [
+        "性别操演性",
+        "异性恋矩阵",
+        "身体物质化",
+        "可引述性与重新赋义",
+        "主体臣服与忧郁",
+        "脆弱性与可哀悼性",
+        "身体集会与非暴力伦理"
+      ],
       "featuredWorkTitles": [
-        "性别麻烦",
-        "脆弱的生命"
+        "性别麻烦：女性主义与身份的颠覆",
+        "重要的身体：论“性”的话语界限",
+        "脆弱的生命：哀悼与暴力的力量",
+        "战争的框架：生命何时可被哀悼？"
       ],
       "themes": [
         {
           "id": "butler:theme:performativity",
-          "title": "性别操演性与异性恋矩阵",
-          "guide": "不存在先于性别表达的内在“真实性别核心”；正如波伏娃所说女人是“变成”的，性别是在强制性规范下经由身体姿态、装扮与话语的不断重复“操演”出来的效果，而重复中的错位恰恰蕴含颠覆规范的可能。",
+          "title": "性别操演性、异性恋矩阵与主体颠覆",
+          "guide": "直击“生理性别（sex）自然不变、社会性别（gender）后天建构”的传统二元前提，巴特勒主张就连看似最纯粹的生物性别分类本身也是在话语规范（“异性恋矩阵”）下被生产出来的效果。借尼采“行为背后没有行为者”与奥斯汀施为性言语理论，指出性别并非由内在真我表现出来的，而是在强制性规范下借由姿态、言谈与服饰的风格化重复“操演”出的实体假象——戏仿错位恰在重复内部孕育颠覆潜能。",
           "workIds": [
             "butler:work:gender-trouble",
             "butler:work:bodies-that-matter"
@@ -8837,20 +8892,57 @@ window.philosophyAtlasData = {
         },
         {
           "id": "butler:theme:subjection-materiality",
-          "title": "身体物质化与主体臣服机制",
-          "guide": "澄清性别操演绝非“每天早上随心挑件衣服穿”的自由意志选择，而是规范权力使某些身体得以被承认为“有意义的身体”并同时排斥另一些身体的历史物质化过程。",
+          "title": "身体物质化、可引述性与主体臣服机制",
+          "guide": "针对将操演性曲解为“每日早上自由挑选性别戏服”的唯意志论误读，巴特勒在《重要的身体》与《权力的精神生活》详密辩明：性别操作受到极严厉的规范制裁与“贱斥域（abject）”排斥，是借由德里达式的持续“引述”（citationality）使某些身体获得物质合法性、另一些被放逐为不可见幽灵的长期历史化过程；主体的能动性恰恰诞生于被阿尔都塞式权力“询唤并臣服（assujettissement）”的痛苦折返之中。",
           "workIds": [
-            "butler:work:bodies-that-matter"
+            "butler:work:bodies-that-matter",
+            "butler:work:psychic-life-of-power"
           ]
         },
         {
           "id": "butler:theme:precarious-life",
-          "title": "脆弱性、可哀悼生命与非暴力伦理",
-          "guide": "肉身的相互依赖与易受伤性是全人类共享的基本境况，但政治框架人为分配了谁的生命“值得哀悼”、谁的生命被视作无足轻重；伦理与民主集会正建立在平等承认所有生命的脆弱性之上。",
+          "title": "脆弱性、框架认识论与可哀悼生命政治",
+          "guide": "“9·11”事件后，巴特勒转向思考为什么某些人群的死亡引发举国国丧与纪念碑，而另一些在战火和边境遭受剥夺的生命连死亡都无法被算作“损失”。她区分普遍肉身相互暴露的本体论“脆弱性”（precariousness）与政治制度人为分配的“易危性”（precarity），揭露视觉摄影与军事政治“框架”如何预先划定“谁算有资格被哀悼的人类”。",
           "workIds": [
             "butler:work:precarious-life",
             "butler:work:frames-of-war"
           ]
+        },
+        {
+          "id": "butler:theme:speech-assembly-nonviolence",
+          "title": "言辞重新赋义、街头身体集会与非暴力伦理",
+          "guide": "从《易怒的言辞》将德里达解构引入语言政治、论证仇恨侮辱词何以被受污名群体反手夺用（如“酷儿”一词的“重新赋义” resignification），到《走向集会操演理论》探讨广场街头并肩发抖的身体共聚本身即先于开口言说的集体操演政治要求，巴特勒最终建构起立基于众生互依而非自私个体主权的激进非暴力平等伦理。",
+          "workIds": [
+            "butler:work:excitable-speech",
+            "butler:work:assembly",
+            "butler:work:frames-of-war"
+          ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "butler:theme:performativity",
+          "to": "butler:theme:subjection-materiality",
+          "label": "深化辩正",
+          "note": "《性别麻烦》因变装（drag）隐喻遭误读为“轻飘飘的自由换装表演”；《重要的身体》与《权力的精神生活》随即补全规范强制下的物质化沉淀机制与精神内化伤口，把能动性钉回历史权力内部。"
+        },
+        {
+          "from": "butler:theme:subjection-materiality",
+          "to": "butler:theme:precarious-life",
+          "label": "存在论延展",
+          "note": "既然连个体身份都必须依靠他者言语与规范框架才得以维系成可理解的身体，人就自始至终暴露在他人之手下——“脆弱的生命”把这层语言依附性推广为战火与暴力下的政治互依伦理。"
+        },
+        {
+          "from": "butler:theme:precarious-life",
+          "to": "butler:theme:speech-assembly-nonviolence",
+          "label": "民主抗争转化",
+          "note": "政治制造的“易危性”与排斥并不只让人悲泣哀悼；当被划为“不可哀悼”的脆弱身体共同走上广场现身集会，脆弱性本身就化为抗议体制与要求可居生活（livable life）的操演力量。"
+        },
+        {
+          "from": "butler:theme:performativity",
+          "to": "butler:theme:speech-assembly-nonviolence",
+          "label": "概念扩域",
+          "note": "早期的“性别操演”借重奥斯汀施为语言和个体肢体反复；《易怒的言辞》与《集会理论》进一步把操演性从个体言辞拓展为复数肉身联合行动（plural performativity）。"
         }
       ],
       "works": [
@@ -8858,59 +8950,451 @@ window.philosophyAtlasData = {
           "id": "butler:work:gender-trouble",
           "title": "性别麻烦：女性主义与身份的颠覆",
           "aliases": [
-            "性别麻烦"
+            "性别麻烦",
+            "Gender Trouble: Feminism and the Subversion of Identity"
           ],
           "year": "1990",
           "maturity": "deep",
-          "description": "酷儿理论与当代性别哲学的里程碑，质疑传统女性主义预设统一“女性主体”的政治基础，系统提出性别操演性理论。",
-          "readingNote": null,
+          "description": "二十世纪末震动性别研究、女性主义与大陆哲学的分水岭经典（1990 年 Routledge 初版，1999 年十周年纪念版附极具反思性的重要新序言）。全书正面挑战以固定统一“女性主体”为前提的身份政治，融合波伏娃、列维-斯特劳斯、弗洛伊德、拉康与福柯，拆解“生理性别/社会性别”二分幻觉并系统创立“性别操演性”理论。",
+          "edition": "1990/1999 年新序与三章正文及结语；Routledge 1999 版（Ch. 1: 3–44; Ch. 2: 45–100; Ch. 3: 101–180）",
+          "source": "https://plato.stanford.edu/entries/feminism-gender/",
+          "catalog": "https://rhetoric.berkeley.edu/people/judith-butler/",
+          "readingNote": {
+            "title": "全书导读：巴特勒在 1999 年新序如何交代写作《性别麻烦》的政治初衷——让性别少一点恐怖，让边缘生命得以呼吸？",
+            "summary": "许多学术读者把该书读成抽象难懂的法国理论汇编，1999 年序言却坦率告白：此书生发自作者成长于八十年代美国酷儿社群时对“谁的性别算合乎正常人资格”的切肤焦灼。",
+            "location": "Gender Trouble（1999 Preface & Chs. 1–3; Routledge 1999:vii–xxviii, 3–189）",
+            "closeReading": "全书严密的三章布局呈现从“哲学主体系谱批判”到“结构/精神分析解码”再到“身体政治实践”的阶梯推进：第 1 章破题，质问如果女性主义的政治代表权必须建立在“女性有某种共同不变的核心本质”上，那就必然会重演白人中产异性恋女性对跨性别者、有色人种与女同性恋的二次排斥，且用波伏娃与福柯拆解“sex（前话语生理底板）”本就是“gender”的回溯投射；第 2 章深入虎穴，逐一解剖列维-斯特劳斯的乱伦禁忌与弗洛伊德、拉康隐含的“异性恋矩阵”与同性依恋禁止机制；第 3 章则穿过克里斯蒂娃、维蒂格（Monique Wittig）及福柯对双性人巴尔宾（Herculine Barbin）的阅读，在结语落实到借由变装（drag）的戏仿重复瓦解天然身份神话。",
+            "sources": [
+              {
+                "label": "SEP · Feminist Perspectives on Sex and Gender §3",
+                "url": "https://plato.stanford.edu/entries/feminism-gender/"
+              },
+              {
+                "label": "SEP · Continental Feminism §1 & §4",
+                "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+              }
+            ]
+          },
           "sections": [
+            {
+              "id": "butler:work:gender-trouble:sec:subjects-of-sex-gender",
+              "kind": "chapter",
+              "name": "第 1 章·批判“女性”统一主体与“生理性别/社会性别”幻觉",
+              "title": "《性别麻烦》第 1 章·批判“女性”统一主体与“生理性别/社会性别”幻觉",
+              "location": "Ch. 1 Subjects of Sex/Gender/Desire（Routledge 1999:3–44）",
+              "text": "第 1 章直指经典女性主义政治哲学最深藏的矛盾：如果女性主义以为必须先定义一个稳固统一的“女性主体”才能去争取平权代表，却忽视了**法律和政治语言从来不是中立反映现成主体，而是通过排除边界来秘密生产出它声称自己只是在保护的那个“主体”**（引用福柯“司法权力生产性”原则）。继而对“生理性别（sex）是自然白纸、社会性别（gender）是文化涂绘”的经典波伏娃式区分发出激进颠倒：**如果社会性别是借以赋予一切身体“男女归属”的文化话语装置，那么把生理性别标定为“前话语的自然底板”这一动作本身，恰恰就是社会性别政治制造出的最强悍幻觉——生理性别一直就已经是社会性别了！**（Routledge 1999:10–11）巴特勒由此破除“实体形而上学”（metaphysics of substance）：在性/性别/欲望被强制拧成一条线性因果链（即**强制性异性恋**规范）之前，根本不存在什么稳定居中的“男女本质核心”。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/feminism-gender/",
+              "readingNote": {
+                "title": "精读要点：从波伏娃“女人不是天生的”到巴特勒彻底取消“前话语自然生理性别”",
+                "summary": "许多读者把巴特勒第 1 章误读为“否认人体长着染色体会流血会生病”；其实她的靶子是“把生物解剖事实当成规定男女心理欲望单一归属的自然律法依据”。",
+                "location": "Ch. 1 §§i–vi（Routledge 1999:3–44；评波伏娃与伊里加雷 11–18；实体形而上学 22–34）",
+                "closeReading": "精读第 1 章须握紧两条精密的哲学辨析：1）**对波伏娃与伊里加雷的双重拆解（pp. 12–18）**：波伏娃虽喊出“变成女人”，但在《第二性》中仍不免预设了一位在文化之前“自由挑选或承受处境”的萨特式中性普适主体（这反而让伊里加雷质疑“中性人其实暗暗以男性为蓝本”）；巴特勒同时批判伊里加雷把阴性差异封神为语言之外绝对他者的危险，主张在“可理解性”的强制规则内部追查男女二分本身是怎么被造出来的；2）**尼采“行动背后没有行动者（there is no 'being' behind doing）”（p. 33）**：这是全书最著名的哲学移用——并没有一个本来躲在面具后面早已是“女人”或“男人”的灵魂在演戏，恰好是在日复一日的性别动作演出之中，人们事后倒果为因地幻构出了“一定有个内在本质性别在驱动这些行为”的实体错觉。",
+                "sources": [
+                  {
+                    "label": "SEP · Feminist Perspectives on Sex and Gender §3.3",
+                    "url": "https://plato.stanford.edu/entries/feminism-gender/"
+                  },
+                  {
+                    "label": "SEP · Simone de Beauvoir",
+                    "url": "https://plato.stanford.edu/entries/beauvoir/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "butler:work:gender-trouble:sec:heterosexual-matrix",
+              "kind": "chapter",
+              "name": "第 2 章·“异性恋矩阵”：重审列维-斯特劳斯与弗洛伊德性别忧郁",
+              "title": "《性别麻烦》第 2 章·“异性恋矩阵”：重审列维-斯特劳斯与弗洛伊德性别忧郁",
+              "location": "Ch. 2 Prohibition, Psychoanalysis, and the Production of the Heterosexual Matrix（Routledge 1999:45–100）",
+              "text": "第 2 章深入解剖人类学结构主义与精神分析何以暗中把**异性恋矩阵**（heterosexual matrix——强制要求身体解剖、社会性别身份与异性性欲望三者严丝合缝对齐的文化网格）伪装成先于历史的超验法律。首先针对**列维-斯特劳斯**与**拉康**，指出他们把乱伦禁忌与“父之名/阳具象征”绝对神圣化，不仅压抑了一切可改变的亲属历史可能性，更悄悄藏起了一条甚至比乱伦禁忌更为古老、隐秘的“**对同性性依恋的禁忌**”！继而重读**弗洛伊德**《哀悼与忧郁》及《自我与本我》第 3 章（“自我是被抛弃爱欲对象的沉淀”）：在文化强制要求儿童必须无条件放弃对同性父母或同性的原初爱欲之后，由于这种丧失根本不允许被公开哀悼承认，孩子被迫把失去的那份同性爱欲吞入体内转化为僵硬的**同性性别认同**（男孩通过绝不允许哀悼自己曾爱过父亲的痛苦，反过来“变成像父亲那样的男人”）——稳定的男女“异性恋身份”，竟然是以普遍的**性别忧郁**（gender melancholy）为秘密黏合剂！",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/femapproach-continental/",
+              "readingNote": {
+                "title": "精读要点：为什么说传统的“异性恋男性气质”，其实是“从未获准哭出来的失去之爱”之忧郁墓碑？",
+                "summary": "巴特勒颠覆性地将弗洛伊德在《自我与本我》第 3 章轻描淡写放下的“正反双重俄狄浦斯情结”线索追到底，证明异性恋绝不是天性，而是对双性恋/同性依恋施以政治失忆的伤口。",
+                "location": "Ch. 2 §§i–v（Routledge 1999:45–100；列维-斯特劳斯与拉康 48–72；弗洛伊德忧郁 73–91）",
+                "closeReading": "精读第 2 章能够直接看透巴特勒与法国三大理论巨擘的深层交锋：1）**针对“象征律超验不可动摇论”的破壁**：拉康派常辩护说“阳具（Phallus）不是生物阴茎（penis），而是代表普遍匮乏的象征能指”；巴特勒锐利反问——只要这套象征律依旧规定男性必须“拥有”它而女性必须“成为”它、并且把任何僭越性别秩序的政治要求一概斥为“引起精神病（psychosis）的父之名崩溃”，象征律就依然在为现状父权异性恋提供免死金牌；2）**“禁令并不压抑早已存在的纯欲望，而是亲手生产出它所宣称禁止之物”（Ch. 2 §v, pp. 93–100）**：结合福柯对“压抑假说”的批判，指出把乱伦或同性恋描述为“在法律之前沉睡的野性天堂”同样是结构主义的自我神话——权力禁令恰恰在划定界线的同一刻制造了受禁止欲望的特定面貌。",
+                "sources": [
+                  {
+                    "label": "SEP · Continental Feminism §4",
+                    "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+                  },
+                  {
+                    "label": "SEP · Jacques Lacan §2.3",
+                    "url": "https://plato.stanford.edu/entries/lacan/"
+                  }
+                ]
+              }
+            },
             {
               "id": "butler:work:gender-trouble:sec:gender-performativity",
               "kind": "chapter",
-              "name": "性别作为反复操演的效果",
-              "title": "《性别麻烦：女性主义与身份的颠覆》性别作为反复操演的效果",
-              "location": "第1章、第3章第4节",
-              "text": "巴特勒借尼采“行为背后没有行为者”与言语行为理论，论证性别认同不是行动的原因，而是不断受规训的风格化身体重复所制造出来的实体假象。",
+              "name": "第 3 章与结语·福柯身体铭刻、变装戏仿与性别操演性",
+              "title": "《性别麻烦》第 3 章与结语·福柯身体铭刻、变装戏仿与性别操演性",
+              "location": "Ch. 3 §§ii, iv & Conclusion（Routledge 1999:119–189；尤 163–189）",
+              "text": "第 3 章第 2 节专门剖析**福柯**编辑出版的十九世纪法国双性人《埃尔居利娜·巴尔宾回忆录》，揭露福柯自身《性史》首卷与晚年随笔之间的细微矛盾——当福柯把巴尔宾被医学登记前那段雌雄同居时光浪漫化为“快乐的 limbo（无身份悬空乐土）”时，几乎忘了恰是规范语言本身创造了她的边缘悲剧。紧接着第 4 节《身体铭刻、操演颠覆》推出全书最负盛名的**性别操演性（gender performativity）**完整界定：性别既不是先在生物躯体的透明流露，也不是可一笔勾销的文字幻想，而是**“透过受规训的风格化身体重复动作（stylized repetition of acts）制造出来的持久化政治效果”**（Routledge 1999:179）。正如**变装（drag）**舞台表演所揭穿的那样：变装并不是对某个所谓“原版真实女人”的拙劣仿造；相反，变装恰恰暴露了一切日常自以为“正宗自然”的男女规范其实同样是在无原件拷贝中的模仿！全书结语呼吁以**颠覆性戏仿重复**从“必须依赖同一性主体才能反抗”的旧政治牢笼中解放出来。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/foucault/",
+              "readingNote": {
+                "title": "精读要点：彻底辨明“变装（drag）作为操演范本”与“每天早上挑件衣服换个新性别”之天壤之别",
+                "summary": "“变装”在《性别麻烦》里被用来撕破“正宗原版性别”的幻象——它说明“原本”自身就是一种模仿（a copy of a copy），绝不代表个体可以脱离规范惩罚随时自由发明性别。",
+                "location": "Ch. 3 §ii Foucault/Herculine (119–135); §iv Bodily Inscriptions (163–180); Conclusion (181–190)",
+                "closeReading": "细读第 3 章终段与 1999 年自省序言须避开当代大众消费文化常见误读：1）**操演（performativity）≠ 舞台随意表演（performance）**：在 1990 年初版里，“performative”这个词容易让人想起剧院演员下班可以卸妆；巴特勒在 1999 年序言（与 1993 年《重要的身体》）反复澄清：性别规范是出生时就被医学诊断“是个女孩！”那句施为性宣告强行降临在你身上的持续规训，你根本找不到“后台卸妆间”，颠覆只能在“既然不得不重复这套规范、就在不得不执行的重复过程中不小心歪斜、戏仿、使其失灵”的间隙中发生；2）**“变装并非天生就是激进革命的”**（1999 Preface xxii）：有些商业喜剧或厌女变装秀反而加固性别刻板印象；变装唯有在暴露出“解剖生理身体、性别认同与外在装扮之间原本就不存在必然对应”的那一瞬，才具有去自然化的哲学力量。",
+                "sources": [
+                  {
+                    "label": "SEP · Michel Foucault",
+                    "url": "https://plato.stanford.edu/entries/foucault/"
+                  },
+                  {
+                    "label": "SEP · Feminist Perspectives on Sex and Gender §3.3",
+                    "url": "https://plato.stanford.edu/entries/feminism-gender/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "butler:work:bodies-that-matter",
           "title": "重要的身体：论“性”的话语界限",
-          "aliases": [],
+          "aliases": [
+            "Bodies That Matter: On the Discursive Limits of 'Sex'"
+          ],
           "year": "1993",
+          "maturity": "deep",
+          "description": "正面回应针对《性别麻烦》“忽视肉身痛感与物理物质性”排山倒海质疑的理论精作。书名英文双关“重要/算数的身体”与“物质化成形的身体（bodies that materialize）”，巴特勒融汇亚里士多德、柏拉图《蒂迈欧篇》、弗洛伊德、拉康及德里达的符号“可引述性”（citationality）与阿尔都塞询唤机制，有力阐明肉身“物质性”并非独立于权力的死硬砖块，而是规范历经长期强迫重复沉淀凝结的过程。",
+          "edition": "导论、两编共八章（Part I Chs. 1–4；Part II Chs. 5–8）；Routledge 1993（pp. 1–288）",
+          "source": "https://plato.stanford.edu/entries/feminist-body/",
+          "catalog": "https://rhetoric.berkeley.edu/people/judith-butler/",
+          "readingNote": {
+            "title": "全书导读：当批评者敲着桌子问“难道癌症、分娩和死肉身体也是话语编出来的吗？”，巴特勒究竟怎么答？",
+            "summary": "《重要的身体》导论开宗明义幽默地回击了这种“敲桌子实在论”质问：承认物理存在从不等于承认“我们用来判定某具身体属于合法男人/女人的规范性界线也是天然给定的”。",
+            "location": "Bodies That Matter, Preface & Introduction（Routledge 1993:ix–xii, 1–23）",
+            "closeReading": "读本书重点必须破除“话语建构＝用嘴把骨头吹出来”的荒唐稻草人：巴特勒在《导论》与第 1 章精细论证——没有一个人否认痛苦、死亡、生老病死的肉体实存；真正的关键在于，**任何指认与触摸身体材质的动作都不可能赤裸裸逃开语言和规范矩阵（即什么部位算性感、什么是“健康完整”器官、什么身体算“值得爱与重要 matter”）**！书中所设第 2 章（专拆拉康《阳具的意指》并推出“女同性恋阳具”挪用）、第 4 章（剖解酷儿纪录片《巴黎在燃烧》中的种族与阶级重演矛盾）以及第 8 章《批判性的酷儿》（融合德里达“可引述性”与阿尔都塞“询唤”解释“酷儿”一词如何由辱骂转为赋权），全都是为了把“操演性”彻底锚定回残酷的规范权力与排斥边缘之中。",
+            "sources": [
+              {
+                "label": "SEP · Feminist Perspectives on the Body",
+                "url": "https://plato.stanford.edu/entries/feminist-body/"
+              },
+              {
+                "label": "SEP · Feminist Perspectives on Sex and Gender §3",
+                "url": "https://plato.stanford.edu/entries/feminism-gender/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "butler:work:bodies-that-matter:sec:materialization-citationality",
+              "kind": "chapter",
+              "name": "导论与第 1 章·“物质化”、被排斥的“贱斥域”与德里达可引述性",
+              "title": "《重要的身体》导论与第 1 章·“物质化”、被排斥的“贱斥域”与德里达可引述性",
+              "location": "Introduction & Ch. 1 Bodies That Matter（Routledge 1993:1–55）",
+              "text": "针对把操演性看作唯心“语言随心造物”或“自由选衣柜”的批评，导论与第 1 章果断舍弃“社会建构论（仿佛有个抽象工匠在捏塑料）”一词，代之以动态过程概念——**物质化（materialization）**：即“随着时间推移不断重复而逐渐固定下来、最终呈现出‘边界、稳固性与表层物质感’之假象的规范权力过程”（Routledge 1993:9）。支撑这一过程的是**德里达**（《签名 事件 语境》）的符号**可引述性**（citationality / iterability）：当产房接生医生喊出“是个女孩！”时，他并非在客观描述一个物理既成事实，而是在把那个婴儿强行纳入一条漫长且必须不停重演的规范引述链条中；唯有不断依照既往性别规范进行“引述”，主体才获准成为有资格说话、有份量（matter）的“合法之人”。与此同时，这一合法性必然要制造出一片不可思议、令规范人类恶心并拒不承认的**“贱斥域”（abject，借克里斯蒂娃并政治化）**——作为维系“正常身体”边界所需的外部阴暗废墟。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/feminist-body/",
+              "readingNote": {
+                "title": "精读要点：从“产房里的一声喊叫”到“为什么需要不断重演规范正暴露了规范本身的脆弱？”",
+                "summary": "如果生理性别真是一块永不动摇的自然花岗岩，社会为什么需要从婴儿出生起、经由小学排队、婚姻法律直至老年装束，日复一日焦虑地逼着你去重复确认它？",
+                "location": "Introduction（1–23）& Ch. 1（27–55；重读柏拉图《蒂迈欧篇》chora 与亚里士多德质料/形式）",
+                "closeReading": "精读导论与第 1 章藏着极深的哲学史考古工夫：1）**重查“Matter（质料/物质）”一词在古希腊的性别政治史（Ch. 1, pp. 31–55）**：在拉丁语 *materia* 隐含“母体（mater）”之词源和柏拉图《蒂迈欧篇》“容受器（chora）”及亚里士多德“形式（男性主动理念）vs 质料（女性被动容器）”之间，“物质”从来就不是纯中性的物理哲学词汇，西方第一哲学一开始就把女性身体与不被赋予独立理念理性的原始质料捆绑在了一起；2）**“引述权力的二重性”**：任何法规之所以具有权威（哪怕产房医生的宣告），不靠医生个人像上帝一样的神奇意志，而靠他正在**引述**背后千万年积淀的习惯与法律惯例——恰恰因为权威必须依赖无限次被反复引述和拷贝才能存活，每一次重复在时间上的传递都必然带着发生错位、脱稿和变形（re-signification）的缝隙。",
+                "sources": [
+                  {
+                    "label": "SEP · Feminist Perspectives on the Body",
+                    "url": "https://plato.stanford.edu/entries/feminist-body/"
+                  },
+                  {
+                    "label": "SEP · Jacques Derrida",
+                    "url": "https://plato.stanford.edu/entries/derrida/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "butler:work:bodies-that-matter:sec:lesbian-phallus-queer",
+              "kind": "chapter",
+              "name": "第 2、8 章·“女同性恋阳具”挪用与《批判性的酷儿》重塑询唤",
+              "title": "《重要的身体》第 2、8 章·“女同性恋阳具”挪用与《批判性的酷儿》重塑询唤",
+              "location": "Ch. 2 The Lesbian Phallus（57–91）& Ch. 8 Critically Queer（223–242）",
+              "text": "第 2 章正面交锋弗洛伊德《论自恋》《自我与本我》（身体自我）及拉康《镜像阶段》《阳具的意指》：既然拉康派再三宣称**阳具（Phallus）**绝不是肉体器官阴茎（penis），而是代表普遍缺失与意指能力的可转移象征能指，那么凭什么“阳具”恰恰总要和男性解剖阴茎死死绑定、永远剥夺女性及非规范性身体的象征占有权？巴特勒提出极具挑衅性的**“女同性恋阳具”（lesbian phallus）**概念——故意揭破阳具权威本就是一种可被替代、可在不同身体部位之间游移的“形态学想象投射”（morphological imaginary），借着悖论性接管阳具能指，把拉康的“特权固定能指”拉回可动摇的历史场域！终章第 8 章《批判性的酷儿》则重撰**阿尔都塞**的街头警察“询唤”场景（“喂，那个人！”）与德里达可引述性：当保守法庭或街头暴徒高喊带有羞辱与规训杀伤力的“Queer!”（怪胎/酷儿）去呼喊并钉死某个身体时，受斥者并没有发明新词汇，而是反身转身应答、接过这个原本带有伤疤的辱骂能指并倒转其历史用法——证明政治能动性恰恰诞生于对伤人呼喊的批判性二次引用之中。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/althusser/",
+              "readingNote": {
+                "title": "精读要点：从阿尔都塞街头警察“询唤”到“Queer”一词如何在伤痛历史上绝地翻盘",
+                "summary": "为什么在二十世纪末“Queer”这个曾经最毒辣的恐同脏话能转化为全世界最富批判锐气的理论与社会运动大旗？秘密全在于“语词可脱离最初恶意语境而发生重新赋义”。",
+                "location": "Ch. 2（57–91；身体痛苦与形态想象 59–65；拉康批判 72–91）& Ch. 8（223–242）",
+                "closeReading": "精读第 2、8 章能够最直观地把握巴特勒如何将最枯燥的语言哲学转化为炙热的生存抗争：1）**对拉康“阳具中心特权”的精准绝杀（Ch. 2, pp. 84–91）**：拉康在文章里一面说阳具只能借助自身“遮蔽”（veiled）才有效力、与生物阴茎无关，一面又把男性阉割焦虑建立在“仿佛真有块东西可能会被割掉”的视觉想象对照上；巴特勒直接把这句承诺推到极限——如果能指果真可脱离单一生理部位，那胳膊、眼神、手势乃至女同性恋欲望中的任何意指部位都可以夺用阳具之位，彻底拆穿“单一解剖特权能指”的神话；2）**“批判性的酷儿”的自我警醒（Ch. 8, pp. 227–230）**：巴特勒在全书结尾甚至预见到了“酷儿”一词日后本身也可能会退化为排斥跨性别、有色人种或老年人的僵硬新身份牌子，因此坚决强调“酷儿”永远应当保持为对任何身份闭合不断发起反问的临时批判场域。",
+                "sources": [
+                  {
+                    "label": "SEP · Louis Althusser §3.5",
+                    "url": "https://plato.stanford.edu/entries/althusser/"
+                  },
+                  {
+                    "label": "SEP · Jacques Lacan §2.3",
+                    "url": "https://plato.stanford.edu/entries/lacan/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "butler:work:psychic-life-of-power",
+          "title": "权力的精神生活：臣服理论",
+          "aliases": [
+            "权力的精神生活",
+            "The Psychic Life of Power: Theories in Subjection"
+          ],
+          "year": "1997",
           "maturity": "guided",
-          "description": "回应针对《性别麻烦》忽视肉身物质性的批评，结合德里达“可引述性”阐明规范如何通过长期重复塑造身体的物质边界。",
-          "readingNote": null,
+          "description": "打通早期政治哲学、精神分析与后结构主体理论的核心枢钮专著（Stanford UP 1997）。系统追踪**臣服（subjection / assujettissement）**的根本悖论——主体何以不仅从外部遭到权力的压制，更在内里恰恰依靠对支配自身之权力的激情依恋才得以成形与存续。全书六章纵横重读黑格尔“苦恼意识”、尼采“负罪良心”、弗洛伊德“忧郁”与“超我”、福柯“灵魂作为身体监狱”以及阿尔都塞“主体询唤”。",
+          "edition": "导论与六章正文（Ch. 1 黑格尔主奴/苦恼意识; Ch. 2 尼采与弗洛伊德; Ch. 3 福柯与精神分析; Ch. 4 阿尔都塞询唤; Ch. 5 性别忧郁; Ch. 6 弗洛伊德社会性）；Stanford UP 1997",
+          "source": "https://plato.stanford.edu/entries/feminist-power/",
+          "readingNote": {
+            "title": "全书导读：如果权力的压力全在外面，人怎么会对支配自己的那套秩序产生了深沉的热情依恋？",
+            "summary": "这就是阿尔都塞“询唤”最难解的地方：为什么街上警察大喊一声“喂！”，路人就会心甘情愿自责般地转过身来回答？",
+            "location": "The Psychic Life of Power（Stanford UP 1997；尤 Ch. 4 评阿尔都塞 106–131）",
+            "closeReading": "精读此书第 1–4 章能彻底补全福柯与阿尔都塞留下的心理学黑箱：1）**福柯为何不谈心理内在性？**：福柯《规训与惩罚》宣称“灵魂是身体的监狱”，却避谈外部规训怎么变成了主体的自我惩罚热情；巴特勒借黑格尔《精神现象学》“主奴转为苦恼意识”、尼采《道德的谱系》与弗洛伊德《自我与本我》揭示——权力向内部折返转弯（the turn），把原初向外追寻承认与存活的婴儿依恋（passionate attachment）吸纳改造成自我良心的严苛审判；2）**第 4 章改写阿尔都塞“大主体/警察询唤”（pp. 106–131）**：阿尔都塞把路人转身画得几乎完美无缺（仿佛一喊就中），而巴特勒结合宗教召叫与良知悖论论证——人为了获得可承认的社会存在地位，宁可拥抱哪怕带有贬损性的罪责称呼（“是的，我就是那个犯错者/异性恋者/嫌疑人”），却也正因为这种重复折返依赖着心理能量的持续再投入，才可能出现“错答、拒绝转身或以幽灵身份反诘法律”的抵抗裂隙。",
+            "sources": [
+              {
+                "label": "SEP · Feminist Perspectives on Power",
+                "url": "https://plato.stanford.edu/entries/feminist-power/"
+              },
+              {
+                "label": "SEP · Louis Althusser §3.5",
+                "url": "https://plato.stanford.edu/entries/althusser/"
+              }
+            ]
+          },
+          "sections": []
+        },
+        {
+          "id": "butler:work:excitable-speech",
+          "title": "易怒的言辞：操演性的政治",
+          "aliases": [
+            "Excitable Speech: A Politics of the Performative"
+          ],
+          "year": "1997",
+          "maturity": "guided",
+          "description": "将言语行为理论直接推入法律政治现场的代表作（Routledge 1997）。针对美国关于校园仇恨言论管制、同性恋从军禁令“不问不说”（Don't Ask, Don't Tell）及色情出版物审查的激烈法理交锋，巴特勒交手奥斯汀、德里达、阿尔都塞与布迪厄，拒绝依靠国家警察审查机器代管语言正义，主张在承认语言“伤人易怒性”（无任何主权者可垄断言语后果）的前提下，通过“反言辞”（counter-speech）与重新赋义展开抗争。",
+          "edition": "导论与四章；Routledge 1997",
+          "source": "https://plato.stanford.edu/entries/speech-acts/",
+          "readingNote": {
+            "title": "导读：为什么“语言确实能伤害人”，巴特勒却坚决反对赋予国家法庭以“言论定罪权”？",
+            "summary": "一旦承认某个侮辱词汇具有“只要说出口就自动达成铁定违法伤害”的绝对主权施为效力，法庭和保守势力反过来最先利用这把审查大刀剪掉边缘社群自己的反抗发声。",
+            "location": "Excitable Speech, Introduction & Chs. 1–4（Routledge 1997）",
+            "closeReading": "全书最犀利的理论贡献在于对**奥斯汀“以言行事（illocutionary）vs 以言取效（perlocutionary）”**以及**德里达《签名 事件 语境》“语境不可穷尽闭合”**的法理改造：1）某些进步法学家（如 Catharine MacKinnon）主张仇恨言论与色情出版如同老板直接开除员工一样，是即刻完成侵害行为的“以言行事”，因此应从宪法第一修正案保护中剔除；2）巴特勒借德里达反击道——没有一条词句能在脱离历史和未来语境流变的情况下保持固定毒药功能！每一句带有伤害历史的语词都是“**易怒的/可兴奋的（excitable）**”，既意味着它总能脱离说话者原本控制去伤人，也意味着它总能在新语境里被倒用、解毒并转化为刺向压迫者的武器（例如“不问不说”政策中军方荒谬地把一句自我告白“我是同性恋”硬算作直接性犯罪行为）。",
+            "sources": [
+              {
+                "label": "SEP · Speech Acts",
+                "url": "https://plato.stanford.edu/entries/speech-acts/"
+              },
+              {
+                "label": "SEP · Continental Feminism",
+                "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+              }
+            ]
+          },
           "sections": []
         },
         {
           "id": "butler:work:precarious-life",
           "title": "脆弱的生命：哀悼与暴力的力量",
           "aliases": [
-            "脆弱的生命"
+            "脆弱的生命",
+            "Precarious Life: The Powers of Mourning and Violence"
           ],
           "year": "2004",
-          "maturity": "guided",
-          "description": "在“9·11”后反思报复政治与审查，将身体脆弱性与公共哀悼转化为跨越国界与身份边界的伦理责任基础。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "二十一世纪政治伦理转折的代表性论文集（Verso 2004），回应“9·11”袭击后美国政府发动反恐战争、设立关塔那摩“无限期拘押”法外黑洞及国内舆论审查。巴特勒借助哀悼丧失体验中显现的“自我向他者彻底敞开”，结合列维纳斯“他者的面容”与阿伦特/阿甘本对主权与法律的反思，论证并非不可侵犯的自主男权主权，恰恰是全人类共享的肉身易受伤性与相互依赖才是反抗无休止暴力复仇的伦理根基。",
+          "edition": "序言与五章长文（1. 解释与开脱; 2. 暴力、哀悼、政治; 3. 无限期拘押; 4. 犹太人与公共批判风险; 5. 脆弱的生命）；Verso 2004（pp. 1–168）",
+          "source": "https://plato.stanford.edu/entries/recognition/",
+          "catalog": "https://rhetoric.berkeley.edu/people/judith-butler/",
+          "readingNote": {
+            "title": "全书导读：从“哀悼使人退缩私宅”到“哀悼恰恰揭穿我们从来就不是独立的个人原子”",
+            "summary": "当亲人逝去或大灾难降临时，哀伤之所以令你突然失语失控，是因为失去的他者根本不是身外一件丢失的家具，而是你之所以成其为“你”的那根关系神经已被生生撕断。",
+            "location": "Precarious Life（Verso 2004:1–151）",
+            "closeReading": "全书五篇文章紧扣“为什么悲痛往往被国家暴力强行拦截并迅速转铸为冷酷军事复仇？”展开：第 1 章直面当时美国主流传媒禁止讨论“恐怖袭击地缘政治成因”（任何试着理解历史渊源的人即刻遭骂为“替恐怖分子开脱”）；第 2 章《暴力、哀悼与政治》和第 5 章《脆弱的生命》构成全书哲学心脏——通过重构精神分析丧失感与列维纳斯“不可杀戮的他者面容”，把肉身互相依存、随时会因他人之手受伤受死这一令人战栗的共通“脆弱性”，提升为跨越国界与性别部落的第一政治原则；第 3 章《无限期拘押》则在与福柯“治理术”及阿甘本“例外状态”对话中，解剖行政官僚如何借恢复“小主权者（petty sovereigns）”生杀裁量权绕过法治，创造出被剥夺人权资格的非人幽灵群体。",
+            "sources": [
+              {
+                "label": "SEP · Recognition",
+                "url": "https://plato.stanford.edu/entries/recognition/"
+              },
+              {
+                "label": "SEP · Continental Feminism §1 & §3",
+                "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "butler:work:precarious-life:sec:mourning-vulnerability",
+              "kind": "chapter",
+              "name": "第 2 章《暴力、哀悼与政治》·丧失关系、他者构成与可哀悼性",
+              "title": "《脆弱的生命》第 2 章·丧失关系、他者构成与可哀悼性",
+              "location": "Ch. 2 Violence, Mourning, Politics（Verso 2004:19–49）",
+              "text": "在“9·11”废墟哀痛尚未落定、美国政府却迅速挥动复仇机器压制反思的时刻，第 2 章发出一声震动人心的提问：**为什么哀悼（mourning）绝不是软弱无用的私人伤感，反而藏着重建政治共同体的第一手经验真相？**巴特勒从失落创伤的现象学经验切入：当你失去所爱之人时，最令人错愕的并不是“我失去了一个外在对象”，而是你忽然茫然不知“如今剩下来的‘我’究竟是谁”——因为在关系之中，**“你”原本就已经参与构成了我自身的呼吸与边界；自我是被关系和丧失所“剥夺自我中心（dispossessed）”的**（Verso 2004:22–28）！既然肉身自出生起便无条件暴露在陌生他人的照料、触摸、凝视与潜在伤害之中，幻想凭坚固边界与导弹绝对封锁孤岛式主权本身即是病态妄想。章末更冷峻质问：“究竟谁算得上真正的人类？谁的生命被算作‘真实的生命’，而谁的葬礼和名字在报纸讣告栏上连半行都不允许存在（即所谓**可哀悼性分布的层级不平等**）？”",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/recognition/",
+              "readingNote": {
+                "title": "精读要点：自由主义政治哲学谈“我是我自己身体和财产的独立主人”；巴特勒却说“我们的身体自始至终都不纯粹属于自己”",
+                "summary": "从洛克式“自我所有权（self-ownership）”到酷儿与黑人艾滋病危机中争取的政治身体：既然政治上的身体暴露意味着公共依赖，把“人权”建立在孤立原子个人基础上注定会掩盖暴力分配。",
+                "location": "Ch. 2（Verso 2004:19–49；《讣告栏与国家可哀悼性》32–39）",
+                "closeReading": "精读第 2 章可见巴特勒如何将早年黑格尔承认理论、艾滋病抗争运动中的“Act Up 公共哀悼”（如把亲友骨灰撒在白宫草坪迫使国家正视被遗忘之死）和国际政治战争悲剧焊接在一起：1）**对自由主义“自主权利个人”的温和而致命的修正（pp. 24–27）**：在争取堕胎自主权或反对性暴力时，“我的身体属于我”当然是不可或缺的法律防线；然而作为第一哲学前提，“身体从来具有不可还原的**公共性**”（它从婴儿降生那一刻起就不得不托付给他人之手，死后也仍受公共礼仪或侮辱暴露影响）；2）**“去真实化”（derealization）的杀人机制（pp. 33–36）**：真正恐怖的战时暴力往往不是“大肆宣扬我们要屠杀这群活人”，而是先借媒体和官方话语彻底抹去敌方平民的姓名、面容和生平故事（将其“去真实化”为没有血肉、不可哀悼的影子）——既然他们从一开始就不算“真实活着的人”，杀戮也就不会被内心觉察为“谋杀”。",
+                "sources": [
+                  {
+                    "label": "SEP · Recognition",
+                    "url": "https://plato.stanford.edu/entries/recognition/"
+                  },
+                  {
+                    "label": "SEP · Feminist Perspectives on the Body",
+                    "url": "https://plato.stanford.edu/entries/feminist-body/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "butler:work:precarious-life:sec:indefinite-detention-face",
+              "kind": "chapter",
+              "name": "第 3、5 章·“无限期拘押”、小主权者与列维纳斯“他者面容”伦理",
+              "title": "《脆弱的生命》第 3、5 章·“无限期拘押”、小主权者与列维纳斯“他者面容”伦理",
+              "location": "Ch. 3 Indefinite Detention（Verso 2004:50–100）& Ch. 5 Precarious Life（128–151）",
+              "text": "第 3 章剖析反恐战争时期关塔那摩基地等“无限期拘押”法外营地，借用**福柯**关于现代权力从“老式主权生杀权”转变为“行政管理**治理术**（governmentality）”的分析（并与阿甘本“赤裸生命”对话）：令人震骇的并不是简单倒退回中世纪国王专制，而是行政官员竟直接在**现代官僚治理程序（以行政法令悬置国际日内瓦公约与宪法审查）的机制内部，复活了由各级长官行使任意判断生杀剥夺权的“小主权者”（petty sovereigns）**！第 5 章《脆弱的生命》随即转向**列维纳斯**的“**他者面容**（the face）”伦理：他者的面容并不是一张供摄影机端详的五官照片，而是一种无声却无法回避的伦理呼号——同时揭露出“想要动手消灭他者的绝对诱惑”以及“绝对不可杀戮（Thou shalt not kill）”的道德禁忌本身。正是驻留在这种致命厌恶与护卫脆弱的极度张力中，人文学者、新闻媒介与普通公民才得以打破国家机器以“美化偶像或妖魔恶棍面孔”抹消面容的视觉战争。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/femapproach-continental/",
+              "readingNote": {
+                "title": "精读要点：从列维纳斯“我天生先于自己向陌生他者负有责任”，看巴特勒怎样改写“政治非暴力”",
+                "summary": "传统契约论说：“我没招你惹你，你不打我我就和平”；列维纳斯和巴特勒却说：“即使在我被他人威胁、甚至诱惑着想狠狠摧毁对方之前，他者生命自身的脆弱就已经把和平的责任加在了我肩上。”",
+                "location": "Ch. 3（50–100；福柯治理术与小主权者 56–67）& Ch. 5（128–151；列维纳斯面容 131–145）",
+                "closeReading": "精读第 3、5 章要注意两层紧贴当下政治的精准区别：1）**巴特勒修正福柯（Ch. 3, pp. 52–67）**：福柯曾倾向于把“主权律法模式”看成被近代“生命政治与治理术”逐渐淘汰的历史旧阶段；巴特勒敏锐证实，在反恐紧急状态中，治理术非但没有消灭主权，反而把“法律本身当成随时可以按行政方便拿起来停摆和使用的战术工具”，把未经审判的无限期监禁伪装成常规国家安全行政；2）**“面容”如何被政治海报彻底消解？（Ch. 5, pp. 141–147）**：列维纳斯自己有时甚至忽略了巴勒斯坦人的“面容”；巴特勒则把“面容”去神学化——无论是战时媒体高举“西方被解放女孩揭下面纱”的宣传胜利照，还是把敌首面部画成魔鬼通缉海报，二者虽然一美一丑，却都在用扁平的**偶像化视觉表象（effacement through representation）**杀死那张既令我惊惧又令我心悸的真实脆弱脸庞。",
+                "sources": [
+                  {
+                    "label": "SEP · Continental Feminism §3",
+                    "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+                  },
+                  {
+                    "label": "SEP · Emmanuel Levinas",
+                    "url": "https://plato.stanford.edu/entries/levinas/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "butler:work:frames-of-war",
           "title": "战争的框架：生命何时可被哀悼？",
-          "aliases": [],
+          "aliases": [
+            "Frames of War: When Is Life Grievable?"
+          ],
           "year": "2009",
+          "maturity": "deep",
+          "description": "将“可哀悼性”深入推进至认识论“框架”与摄影美学的重大续著（Verso 2009，2010 年再版序）。如果说人类在存在论层面分享着普世肉身依赖，为何现实世界却残酷划出了“值得保护的生命”与“从一开始就仿佛从未真正活过的可弃人口”？巴特勒结合阿多诺、桑塔格与社会存在论，精细辨别普遍“脆弱性（precariousness）”与差异分配的政治“易危性（precarity）”，揭示“框架”如何一边悄悄裁决何者算生命、一边在跨界流转中隐含着自我揭破的裂隙。",
+          "edition": "导论与五章（1. 可生存性、脆弱性、情感; 2. 酷刑与摄影伦理; 3. 性政治、酷刑与世俗时间; 4. 以规范之名拒绝思考; 5. 非暴力的诉求）；Verso 2009（pp. 1–193）",
+          "source": "https://plato.stanford.edu/entries/femapproach-continental/",
+          "catalog": "https://plato.stanford.edu/entries/feminist-power/",
+          "readingNote": {
+            "title": "全书导读：一个“连出生后都不被视作可哀悼的生命”，甚至在死去之前就已经被先验框架宣判为“不可生存”",
+            "summary": "“可哀悼性”（grievability）并不是等人死掉以后才做的一场道德哀思，它是决定国家、医院与法律今天愿不愿意提供医疗、粮食与栖身庇护的**先在生存前提**。",
+            "location": "Frames of War, Introduction & Chs. 1–5（Verso 2009:1–184）",
+            "closeReading": "本书把巴特勒晚期从认识论向政治实践整合的理论推至高度严密之境：导论与第 1 章构建了完整的社会存在论基石——一切有机生命必须在持续的制度与生态网络支撑下才能存续（没有绝对脱离生态与社会条件的自足生命），由此将“认识论框架（frames）”定义为一整套决定了谁能被感受为会流泪疼痛的人、谁只被登记为一串冷冰冰战区“附带损害数字”的知觉规则；第 2–3 章借阿布格莱布监狱虐囚照（并与苏珊·桑塔格《关于他人的痛苦》细密商榷）以及西方大国如何用“我们保护酷儿自由，反衬伊斯兰社会野蛮落后”的“同性恋民族主义（homonationalism）时间观”为帝国入侵洗白；第 5 章更借助克莱因与本雅明正面界定非暴力绝不是温顺投降，而是直面内心杀意冲动却仍选择克制不杀的持续政治斗争。",
+            "sources": [
+              {
+                "label": "SEP · Continental Feminism §3 & §4",
+                "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+              },
+              {
+                "label": "SEP · Feminist Perspectives on Power",
+                "url": "https://plato.stanford.edu/entries/feminist-power/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "butler:work:frames-of-war:sec:grievable-life-frames",
+              "kind": "chapter",
+              "name": "导论与第 1 章·脆弱性/易危性之辨、社会存在论与认识论“框架”",
+              "title": "《战争的框架》导论与第 1 章·脆弱性/易危性之辨、社会存在论与认识论“框架”",
+              "location": "Introduction & Ch. 1 Survivability, Vulnerability, Affect（Verso 2009:1–62）",
+              "text": "巴特勒以极其冷冽精确的一组概念区分奠定全书总纲：**脆弱性**（precariousness）指一切活生生的生命共同分享的基本事实——生命从一开始就需要喂养、屋檐、气候条件与他人的照顾，任何生命都可能突然生病、受伤或被毁，因此**并不存在先脱离社会网络存在的独立个体本体论**；而**易危性**（precarity）则是一个纯粹的**政治诱发状态**（politically induced condition），指特定人群被制度性剥夺社会经济支持网络、刻意暴露在贫困、暴力、无国籍流离与死亡风险中却毫无救济。之所以同情与正义感竟然会选择性失灵，全赖**认识论框架（frames）**在发挥切割作用——正如画框一边框定焦距里的悲痛（如“我们的战士与婴儿”），一边无声把框外遭到轰炸的居民裁切为“恐怖分子屏蔽物或可忽略背景”。然而，框架和“操演规范”一样具有内在悖论：**为了让人不断相信这套战争界线是天然的，框架必须反复到处流传复制（framing），恰是在跨越语境流散（breaking out of the frame）的一瞬暴露了自身人造与伪善！**",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/social-ontology/",
+              "readingNote": {
+                "title": "精读要点：从“将完成时（future anterior）的哀悼”理解为什么“只有如果这个生命死掉将被哀悼，它今天才算真正活着”",
+                "summary": "巴特勒指出，“可哀悼性（grievability）”是一种先于生物存续的“社会先决条件”——凡是死后无人在意的族群，在生前也早已被剥夺了免于饥饿和轰炸的制度保底。",
+                "location": "Introduction（Verso 2009:1–32；尤将来完成时“would have been grieved” 14–15）& Ch. 1（33–62）",
+                "closeReading": "精读导论与第 1 章务必紧扣两项最具哲学穿透力的辨析：1）**对“单纯生命（mere life）”生物本位论的批判（Ch. 1, pp. 15–23）**：某些右翼反堕胎游说常以“只要有一颗受精卵细胞活着就属于神圣生命”做绝对政治武器，却往往对出生后陷入极度饥饿、贫困、枪击与战争难民营的儿童生命冷漠无情；巴特勒正由此痛陈——真正要紧的从来不是剥离一切生态社会托底条件去空谈“生命神圣”，而是建构令所有生命都具备可居条件、若失去便必被深深哀悼的**社会政治互依存在论**；2）**“情感（affect）”如何受框架调控？（pp. 34–54）**：我们总误以为愤怒或厌恶纯粹是个人生理荷尔蒙的直觉爆发，其实“看哪张脸令人动容流泪、看哪张脸让人本能感到威胁”恰恰早已过了一遍视觉框架与政治情感的预先排演。",
+                "sources": [
+                  {
+                    "label": "SEP · Social Ontology",
+                    "url": "https://plato.stanford.edu/entries/social-ontology/"
+                  },
+                  {
+                    "label": "SEP · Continental Feminism §3",
+                    "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "butler:work:frames-of-war:sec:photography-nonviolence",
+              "kind": "chapter",
+              "name": "第 2、5 章·战地摄影、桑塔格之争与由依赖生发的非暴力诉求",
+              "title": "《战争的框架》第 2、5 章·战地摄影、桑塔格之争与由依赖生发的非暴力诉求",
+              "location": "Ch. 2 Torture and the Ethics of Photography（63–100）& Ch. 5 The Claim of Non-Violence（165–184）",
+              "text": "第 2 章与**苏珊·桑塔格**的《论摄影》及《关于他人的痛苦》展开细致商榷：桑塔格后期忧虑新闻摄影（哪怕意在反战）如果不配长篇叙事说明，往往只能提供审美震撼却无法替观众真正“解释”战争机制，且镜头总会潜藏猎奇。巴特勒尖锐指出，**照片自身就自带解释性框架在积极参与构成事件现实**——当美国政府要求媒体战地记者“嵌入部队随军采访”（embedded journalism）时，摄像机视角本身就被强行固定成美军瞄准镜的延展；相反，2004 年流传出来的阿布格莱布（Abu Ghraib）虐囚私照正因打破官方“嵌入审查框”而瞬间引爆全球良知震荡，且镜头里士兵带着笑脸的姿势本身就把“施虐者与相机共同建制暴力”这一框架一起拍进了证据链！终章第 5 章提出彻底不同于“纯洁反战道德理想主义”的**非暴力诉求**：绝非天真假装“只要好人本性良善就能拥抱世界和平”，恰恰是因为每个人在极度恐惧与遭受压迫时内心都沸腾着同样强烈的破坏欲（引弗洛伊德与克莱因），**非暴力才成为必须穿过愤怒诱惑而坚持的艰难挣扎（a struggle over aggression）**——即坚决否定“我可以靠把某些人从‘互相依赖的命运网’中抹去来确保自己绝对安全”的致命幻觉。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/femapproach-continental/",
+              "readingNote": {
+                "title": "精读要点：为什么巴特勒认为“非暴力”根本不是一种“纯洁善良的美德”，而是对抗自身报复狂怒的政治操守？",
+                "summary": "把“非暴力”神化为圣人毫无攻击冲动的纯洁天性，反而容易让我们陷入道德自恋；巴特勒主张，非暴力是在明知自己也有伤害他人的毁灭力量时，仍拒绝动用这种暴力抹平互依关系。",
+                "location": "Ch. 2（63–100；嵌入报道 64–66；阿布格莱布虐囚照 75–99）& Ch. 5（165–184）",
+                "closeReading": "精读这两章（并与巴特勒 2020 年专著《非暴力的力量》互参）可把握两个精妙节点：1）**针对“相机只负责拍图、文章才负责解释”的纠偏（Ch. 2, pp. 67–74）**：不仅军事“嵌入报道”控制着相框，而且任何一张战争照片本身就在实施“框架的反复执行”；当军方下达“销毁虐囚照以防损害国家尊严”命令时，正说明照片本身的传播流转（恰如前面“可引述性”）早已背叛了施虐者原先以为可控的战利品私密相框，成为反向控诉整台战争机器的铁证（正如反战诗歌关塔那摩囚犯诗集亦然）；2）**“以攻击对抗攻击”的本雅明式区分（Ch. 5, pp. 176–184）**：不是呼吁受害者在面对杀戮时闭眼挨打，而是严厉区分“出于自我保存和互依平等抵抗的政治抗争”与“把特定人群彻底排除在可哀悼人类之外的毁灭性暴力”。",
+                "sources": [
+                  {
+                    "label": "SEP · Continental Feminism §3",
+                    "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+                  },
+                  {
+                    "label": "UC Berkeley · Judith Butler",
+                    "url": "https://rhetoric.berkeley.edu/people/judith-butler/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "butler:work:assembly",
+          "title": "走向集会操演理论",
+          "aliases": [
+            "Notes Toward a Performative Theory of Assembly"
+          ],
+          "year": "2015",
           "maturity": "guided",
-          "description": "剖析视觉与政治认识论框架如何差异化地分配“脆弱性”与“可哀悼性”，提出以平等相互依赖为基石的非暴力政治伦理。",
-          "readingNote": null,
+          "description": "将早年“语言—性别操演性”正式拓宽为“复数身体共聚与民主抗争政治”的晚期力作（Harvard UP 2015，扩充自 2011 年后回应全球占领广场与抗议浪潮之讲演）。当边缘贫困者、无证移民与酷儿社群失去媒体发声与选举话语权时，仅仅肉身走上街道相互肩并肩站立、“暴露各自易受伤的身体”本身，就已经构成一句无需开口言说的最高操演性政治声明——“我们依然在此拒绝被抹消”。",
+          "edition": "导论与六章（含性别政治与易危性、身体联盟与政治空间、批判阿伦特公私二分与对话阿多诺“受损生活”）；Harvard UP 2015",
+          "source": "https://rhetoric.berkeley.edu/people/judith-butler/",
+          "readingNote": {
+            "title": "全书导读：批判阿伦特将“物质温饱身体需要”逐出公共政治的古典界碑，并回应阿多诺“错误生活”命题",
+            "summary": "在阿伦特《人的境况》中，“公共广场公民只顾讲理行动，饥渴照料家务留在私人黑箱”；巴特勒反击：在当代街头抗议里，争取衣食住房庇护的脆弱身体本身正是政治发声的第一战场。",
+            "location": "Notes Toward a Performative Theory of Assembly（Harvard UP 2015；尤 Chs. 2–3, 6）",
+            "closeReading": "本书第 2–3 章与第 6 章集中体现了巴特勒晚年最圆融的学术综合力：1）**对阿伦特《人的境况》的批判性继承（Ch. 2–3）**：巴特勒高度肯定阿伦特提出的“复数性”与“显现空间”（唯有在复数他人之间显现才产生政治空间），却指出阿伦特过度硬把“生物学意义上的饥寒肉身与家政劳动”排除在崇高城邦言行之外——试想如果连人行道、医院、水电庇护所和肉体免于街头暴打都得不到公共保障，“站出来显现”的政治空间又如何撑得起来？街头占领集会在广场搭起帐篷、共同煮饭与互助医疗，恰好把“维持脆弱身体活下去的物质基础设施”变成了民主政治行动本体；2）**第 6 章回应阿多诺《最低限度的道德》第 18 节“错误的生活”**：借阿多诺在《道德哲学问题》的反问，说明个体虽不能凭独善其身过上正确生活，但通过承认自身依赖于“支撑可居世界的复数集会共同体”，脆弱肉身便能在错乱制度裂缝中共同搏出一个尚可存活、值得哀悼的民主空间。",
+            "sources": [
+              {
+                "label": "UC Berkeley · Judith Butler",
+                "url": "https://rhetoric.berkeley.edu/people/judith-butler/"
+              },
+              {
+                "label": "SEP · Hannah Arendt",
+                "url": "https://plato.stanford.edu/entries/arendt/"
+              }
+            ]
+          },
           "sections": []
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "carnap",
@@ -16568,26 +17052,91 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "mind",
       "maturity": "deep",
-      "summary": "精神分析学派创始人。通过梦的解析、压抑机制与人格三部结构模型，弗洛伊德打破了笛卡尔以来将心灵等同于透明自我意识的现代预设，深刻影响了二十世纪哲学对主体、欲望与文明不满的思考。",
-      "source": "https://plato.stanford.edu/entries/freud/",
+      "summary": "精神分析学派创始人。出身维也纳神经医学与布伦塔诺哲学课堂，他以动力无意识、压抑防御、梦工作及爱欲与死驱力的冲突，彻底打破了笛卡尔以来将心灵等同于透明自我意识的近代主体预设。从早期“无意识—前意识—意识”第一地形学到晚期“本我—自我—超我”结构模型，弗洛伊德不仅揭露理智自我“在自己家中并非主人”，更以攻击驱力内化为超我罪疚感剖析现代文明的不满，深刻重塑了二十世纪现象学、批判理论、结构主义与女性主义哲学。",
+      "scopeNote": "弗洛伊德全集跨越半个世纪临床与理论自我推翻，必须严辨其理论演进阶段：① **维也纳前精神分析与神经医学过渡期（1874–1899）**：1874–1876 年选修布伦塔诺哲学课，后转入布吕克生理学实验室研究神经组织与失语症，1895 年与布洛伊尔（Josef Breuer）合著《歇斯底里研究》（SE 2），并草拟死后才刊出的《科学心理学大纲》（1895）；② **第一地形学与性学奠基期（1899/1900–1915）**：1899 年底出版（扉页标 1900）《梦的解析》、1901《日常生活的心理病理学》、1905《性学三论》与 1915《元心理学论文集》（《本能及其命运》《压抑》《无意识》，SE 14），确立“快乐原则 vs 现实原则”及性欲与自我保存双驱力；③ **1920 年代驱力转向与第二结构模型期（1920–1926）**：1920《超越快乐原则》因强迫性重复现象而突破单一快乐原则，改立“爱欲（Eros）vs 死驱力（Todestrieb）”，1923《自我与本我》建立“本我—自我—超我”三部结构模型；④ **晚期文化、宗教与人类学批判期（1927–1939）**：含《一个幻觉的未来》（1927）、《文明及其不满》（1930）与流亡伦敦前夕完成的遗著《摩西与一神教》（1939），反思群体攻击性与内化罪疚感的宿命张力。",
+      "source": "https://iep.utm.edu/freud/",
+      "additionalSources": [
+        {
+          "label": "SEP · Jacques Lacan（拉康重读弗洛伊德专论）",
+          "url": "https://plato.stanford.edu/entries/lacan/"
+        },
+        {
+          "label": "SEP · Critical Theory（批判理论与精神分析）",
+          "url": "https://plato.stanford.edu/entries/critical-theory/"
+        },
+        {
+          "label": "SEP · Franz Brentano（早年维也纳哲学师承）",
+          "url": "https://plato.stanford.edu/entries/brentano/"
+        },
+        {
+          "label": "SEP · Karl Popper（科学划界与可证伪性争论）",
+          "url": "https://plato.stanford.edu/entries/popper/"
+        },
+        {
+          "label": "Sigmund Freud Museum Vienna",
+          "url": "https://www.freud-museum.at/en/"
+        }
+      ],
+      "corpus": {
+        "note": "德文权威原版全集为伦敦 Imago 与法兰克福 S. Fischer 出版社联合刊行之 18 卷本《弗洛伊德全集》（Gesammelte Werke，简称 GW，1940–1968），以及带详细版本考异注疏的 11 卷《研究版》（Studienausgabe，S. Fischer 1969–1975）。英文标准全集为詹姆斯·斯特雷奇（James Strachey）携手安娜·弗洛伊德等编译之 24 卷本 The Standard Edition of the Complete Psychological Works of Sigmund Freud（简称 SE，London: Hogarth Press 1953–1974）：须特别留意 Strachey 将德文既有生物学定向亦有精神意涵的 Trieb（驱力）几乎一律译为带有固定生物反应色彩的 instinct（本能），并将 Es/Ich/Über-Ich 拉丁化为 Id/Ego/Super-Ego，长期引发拉康、拉普朗什与当代哲学的精准重译争辩。中文通行车文博、高觉敷、张唤民等译本（注：SEP 的弗洛伊德独立条目尚处待刊占位状态，故哲学辞书主参照 IEP《Sigmund Freud》权威专论）。",
+        "references": [
+          {
+            "label": "IEP · Sigmund Freud 主条目",
+            "url": "https://iep.utm.edu/freud/"
+          },
+          {
+            "label": "S. Fischer Verlag · Freud GW / Studienausgabe 德文原版",
+            "url": "https://www.fischerverlage.de/"
+          },
+          {
+            "label": "Project Gutenberg · The Interpretation of Dreams (Brill 1913 英译全文)",
+            "url": "https://www.gutenberg.org/ebooks/66048"
+          },
+          {
+            "label": "UPenn · Civilization and Its Discontents (Riviere 1930 英译全文)",
+            "url": "https://web.english.upenn.edu/~cavitch/pdf-library/Freud_Civilization.pdf"
+          }
+        ]
+      },
+      "keywords": [
+        "动力无意识",
+        "梦的工作",
+        "压抑与稽查",
+        "快乐原则与死驱力",
+        "本我自我与超我",
+        "儿童性欲与俄狄浦斯",
+        "超我罪疚感与文明"
+      ],
       "featuredWorkTitles": [
         "梦的解析",
+        "超越快乐原则",
+        "自我与本我",
         "文明及其不满"
       ],
       "themes": [
         {
           "id": "freud:theme:unconscious",
-          "title": "无意识、压抑与梦的运作",
-          "guide": "梦并非无意义的生理杂音，而是被压抑的欲望经由凝缩、移置与润饰后达成的伪装满足；失误与症状同样遵循这套无意识语法。",
+          "title": "动力无意识、压抑与梦的语法",
+          "guide": "针对布伦塔诺与笛卡尔把“心理的”等同于“意识到的”传统哲学教条，弗洛伊德论证心理生活绝大部分发生于自觉视野之外，且“无意识”并非沉睡的弱意识，而是遭主动排斥（压抑）却持续寻求发泄出口的动力系统。梦境、失言与神经症症状皆是在心理稽查防线下，通过凝缩、移置与形象化改写达成的妥协愿望满足。",
           "workIds": [
             "freud:work:interpretation-of-dreams",
-            "freud:work:three-essays"
+            "freud:work:metapsychology-papers"
+          ]
+        },
+        {
+          "id": "freud:theme:drives-metapsychology",
+          "title": "儿童性欲、快乐原则界限与爱欲/死驱力",
+          "guide": "弗洛伊德将人类欲望彻底去生殖中心化，指出“性（力比多）”在婴儿期即以多形倒错与自淫方式展开，而非成年后凭空降临。到 1920 年面对一战炮弹休克创伤梦与儿童重复丢弃游戏时，他突破早期单一快乐原则，假定一切生命深处皆潜伏着令有机体退回无机沉寂、驱动强迫重复与破坏冲动的“死驱力”（Todestrieb），与追求结合存续的“爱欲”（Eros）永久搏斗。",
+          "workIds": [
+            "freud:work:three-essays",
+            "freud:work:metapsychology-papers",
+            "freud:work:beyond-pleasure"
           ]
         },
         {
           "id": "freud:theme:psychic-apparatus",
-          "title": "本我、自我与超我结构",
-          "guide": "后期拓扑模型将心理装置划分为遵循快乐原则的本我、应对现实的自我以及内化权威与良知的超我，揭示主体内部的持久冲突。",
+          "title": "本我、自我与超我结构拓扑",
+          "guide": "发现就连施行“压抑与防御”的自我也同样在很大程度上处于无意识之中后，弗洛伊德在 1923 年放弃简单的意识/无意识两分，提出“本我—自我—超我”三维结构模型。自我是本我贴近知觉外皮所分化出的脆弱调解者，在驱力催逼、外部现实法则与因认同并扬弃俄狄浦斯对象而内化凝结的严苛“超我”三方夹击下苦苦维持平衡。",
           "workIds": [
             "freud:work:ego-and-id",
             "freud:work:beyond-pleasure"
@@ -16595,89 +17144,464 @@ window.philosophyAtlasData = {
         },
         {
           "id": "freud:theme:civilization",
-          "title": "驱力放弃与文明不满",
-          "guide": "文明秩序建立在对性与攻击驱力的持续压抑之上；转向内部的攻击性强化了超我的罪疚感，使人越文明越难获得单纯幸福。",
+          "title": "驱力放弃、内化罪疚与文明的不满",
+          "guide": "社会秩序绝非纯粹理性契约的自然果实，而要求个体持续克制性欲满足与原本指向他人的原初攻击冲动。文明巧夺天工的机制在于将外在惩罚权威内化为内心常驻的“超我”警察：攻击冲动越遭道德压制，反而越发借超我向自我施虐，制造出如影随形的无意识罪疚感与现代文明特有的抑郁焦灼。",
           "workIds": [
-            "freud:work:civilization-discontents"
+            "freud:work:civilization-discontents",
+            "freud:work:ego-and-id"
           ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "freud:theme:unconscious",
+          "to": "freud:theme:drives-metapsychology",
+          "label": "动力追源",
+          "note": "梦工作与症状妥协之所以必须绕开稽查执拗表现，根源在于背后不断寻求释放的性驱力能量；《性学三论》与《元心理学》正是为无意识语法补全驱力动力学基础。"
+        },
+        {
+          "from": "freud:theme:drives-metapsychology",
+          "to": "freud:theme:psychic-apparatus",
+          "label": "地形重组",
+          "note": "《超越快乐原则》揭露强迫性重复与死驱力的无声运转后，旧“意识/无意识”描述已不足以定位施行压抑的无意识防御机制，遂在《自我与本我》重构为“本我—自我—超我”三维冲突。"
+        },
+        {
+          "from": "freud:theme:psychic-apparatus",
+          "to": "freud:theme:civilization",
+          "label": "社会拓展",
+          "note": "个体内部借哀悼与抛弃原初爱欲对象而凝结的“超我”，在《文明及其不满》中被直接推进为文明抑制人类原初攻击性的核心文化机制与集体罪疚源泉。"
+        },
+        {
+          "from": "freud:theme:unconscious",
+          "to": "freud:theme:psychic-apparatus",
+          "label": "自我反思深化",
+          "note": "从“前意识与无意识之间的稽查边界”（第一地形学）转向“压抑施动者自我自身亦包含无意识抵抗”（第二结构模型），完成了对理性自我透明性的双重去中心。"
         }
       ],
       "works": [
         {
           "id": "freud:work:interpretation-of-dreams",
           "title": "梦的解析",
-          "aliases": [],
+          "aliases": [
+            "Die Traumdeutung",
+            "The Interpretation of Dreams"
+          ],
           "year": "1899/1900",
           "maturity": "deep",
-          "description": "精神分析的奠基之作，系统提出显梦与隐梦的区分、梦的伪装机制以及前意识与无意识的心理地形模型。",
-          "source": "https://en.wikisource.org/wiki/The_Interpretation_of_Dreams_(Freud)/Chapter_6",
-          "readingNote": null,
+          "description": "精神分析的奠基巨著（1899 年 11 月实际发行，出版社应弗洛伊德要求标为新世纪纪年 1900，全书后经八次重大增订）。弗洛伊德拒绝把梦贬为大脑皮层随机放电的生理碎屑或迷信预兆，宣布“释梦是通往心灵无意识活动的康庄大道”，系统提出显梦与隐梦之别、梦工作的四大编织法则，以及第 7 章里程碑式的心理地形与原发/继发过程理论。",
+          "edition": "全七章（共 8 版增订）；德文 GW II/III；英文 SE IV–V:1–627（Chs. 1–6 前半入 SE 4, Ch. 6 后半至 Ch. 7 入 SE 5）",
+          "source": "https://www.gutenberg.org/ebooks/66048",
+          "catalog": "https://iep.utm.edu/freud/",
+          "readingNote": {
+            "title": "全书导读：为什么一部讨论“做梦”的书，被视为与哥白尼、达尔文比肩的人类自我认识革命？",
+            "summary": "从看似荒唐碎裂的夜间梦境入手，弗洛伊德证明清醒理智只是心理装置的一小块表层，每一个“正常人”每晚都在亲身演示神经症妥协形成的同款机制。",
+            "location": "Die Traumdeutung（GW II/III; SE IV–V:1–627）",
+            "closeReading": "读《梦的解析》极易迷失在大量私人联想与例梦细节中，把握全书骨架应盯紧三层递进：1）第 1–4 章通过自剖 1895 年“伊玛打针之梦”推翻医学唯生理还原，确立核心命题“梦是被伪装起来的被压抑愿望之达成”（连焦灼噩梦也牵涉惩罚欲望或防御突破）；2）第 6 章整卷篇幅占全书三分之一，堪称全书技艺中心：详析梦工作如何利用“凝缩、移置、表现力考量与二度修饰”把隐秘欲望改写成连意识稽查官也一时认不出的拼贴戏；3）第 7 章则跳出具体释梦技巧，直击哲学核心——提出没有物理脑解剖定位、纯以信息传递与能量贯注界定的“心理装置”地形模型，以此在科学主义与哲学意识论之间开辟元心理学领地。",
+            "sources": [
+              {
+                "label": "IEP · Sigmund Freud §3",
+                "url": "https://iep.utm.edu/freud/"
+              },
+              {
+                "label": "Project Gutenberg · The Interpretation of Dreams (Brill 1913)",
+                "url": "https://www.gutenberg.org/ebooks/66048"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "freud:work:interpretation-of-dreams:sec:wish-fulfillment",
               "kind": "chapter",
-              "name": "梦是愿望的达成",
-              "title": "《梦的解析》梦是愿望的达成",
-              "location": "第3章",
-              "text": "弗洛伊德以自身“伊玛打针之梦”的分析为范例，论证看似荒诞的梦境实则指向某种受阻或被压抑的愿望，而梦的工作正是将隐念改写为可被意识容忍的视觉场景。",
+              "name": "第 2–4 章·“伊玛打针之梦”与愿望的伪装达成",
+              "title": "《梦的解析》第 2–4 章·“伊玛打针之梦”与愿望的伪装达成",
+              "location": "Chs. II–IV（SE IV:96–162; GW II/III:100–168）",
+              "text": "第 2 章一反传统把梦当成整体谜面的做法，主张通过**自由联想**（free association）把梦拆解成片段，逐一追索隐藏在记忆暗流中的心理意念；弗洛伊德并以自己 1895 年 7 月亲历的“**伊玛打针之梦**”作为第一宗完整范本，逐句破译梦境如何借调集三名医生诊治失误、曲折推卸医疗愧疚（实现“治疗失利非我之过”的潜藏愿望）。第 3–4 章随即归纳普遍命题：**“梦是一种（被压抑或受阻）愿望的达成”**（SE 4:121）；之所以绝大部分成人梦显得怪诞痛苦甚至违背自身明面意愿，正因心灵内部横亘着**心理稽查**（Zensur / censorship）防线——只有经过扭曲伪装、令意识监视者放松警惕的愿望，才能获准伪装成无害白日残余进入梦的舞台。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://iep.utm.edu/freud/",
+              "readingNote": {
+                "title": "精读要点：“焦虑梦”与“创伤梦”是否推翻了“一切梦都是愿望达成”？",
+                "summary": "这是读者第 4 章必遇的质疑，也是后来促使弗洛伊德本人修正整个驱力理论的关键裂缝。",
+                "location": "SE IV:106–162（伊玛之梦 SE IV:106–121；梦的扭曲 Ch. IV 134–162）",
+                "closeReading": "精读第 2–4 章时注意两条精准界线：1）**显梦（manifest content）与隐梦（latent dream-thoughts）的严格区分**：愿望达成不是说你在梦里直接吃蛋糕，而是指梦的“潜在核心动机”；甚至第 4 章提到的“反愿望梦”（例如故意让弗洛伊德自己难堪的梦），恰恰满足了“证明弗洛伊德释梦理论也有例外从而赢过医生”的暗中胜负欲；2）**焦虑梦与后来 1920 年的自我修正**：1900 年弗洛伊德勉强辩称焦虑梦仍源于“愿望冲动太赤裸导致前意识发出焦虑警报、稽查被迫中断睡眠”；直到一战后在《超越快乐原则》第 2 章直面不断惊醒的炮弹休克士兵创伤梦时，他才终于坦承此类重复重演灾难的梦无法再用“愿望达成”硬套，破除了早期理论的全包野心。",
+                "sources": [
+                  {
+                    "label": "IEP · Sigmund Freud §3",
+                    "url": "https://iep.utm.edu/freud/"
+                  },
+                  {
+                    "label": "SEP · Karl Popper（科学划界质疑）",
+                    "url": "https://plato.stanford.edu/entries/popper/"
+                  }
+                ]
+              }
             },
             {
               "id": "freud:work:interpretation-of-dreams:sec:dream-work",
               "kind": "chapter",
-              "name": "凝缩、移置与心理地形",
-              "title": "《梦的解析》凝缩、移置与心理地形",
-              "location": "第6–7章",
-              "text": "剖析梦工作如何通过凝缩与移置绕过心理稽查，并在第7章提出原发过程与继发过程的区分，为无意识的独立运作规律奠定理论模型。",
+              "name": "第 6 章·梦的工作：凝缩、移置、表现力与二度修饰",
+              "title": "《梦的解析》第 6 章·梦的工作：凝缩、移置、表现力与二度修饰",
+              "location": "Ch. VI（SE IV:277–338, SE V:339–508; GW II/III:283–512）",
+              "text": "第 6 章点破一个极易遭忽略的核心倒转：**“梦本身绝不是对隐念的自由创作，而是将隐念翻译并压缩进显梦图像的加工操作”**——即所谓**梦的工作（Traumarbeit）**。这一改写依赖四重机制：其一，**凝缩**（Verdichtung）：将数条互不相干的联想链条与人物特征叠合成一个复合混合意象（如“植物学专著之梦”将友人名字、植物标本与医学书压缩于一点）；其二，**移置**（Verschiebung）：故意把原本情绪最沉重的关键欲念调包转移到微不足道的琐碎细节上，从而令梦的重心彻底偏移、躲开稽查；其三，**对表现力的顾及**（Rücksicht auf Darstellbarkeit）：把抽象逻辑关联（“因为”“如果”“要么”）强制翻译为具体并列的视觉图像场面；其四，**二度修饰**（sekundäre Bearbeitung）：在临近苏醒时借意识逻辑强行给碎裂画面补全连贯故事外衣。这四大机制日后直接成为拉康提出“隐喻即凝缩、转喻即移置”的文本基石。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/lacan/",
+              "readingNote": {
+                "title": "精读要点：梦的工作“既不思考也不判断”，它只是一台精密的符号变形机",
+                "summary": "梦里面看似有“反驳”或“高深推理”的台词，其实全部原封不动搬自白天的隐念材料——梦工作本身只会做拼贴、位移与视觉转码。",
+                "location": "SE IV:277–310（凝缩与移置）；SE V:339–350, 488–508（表现力与二度修饰）",
+                "closeReading": "精读第 6 章是打通哲学、语言学与精神分析的关键一环：1）**反对“现成通用梦字典”的机械解码**：尽管 1914 年新版加写了“象征”（Symbolism）一节（SE V:350–404），弗洛伊德多次警告不能只靠固定象征表（如拐杖必指男根）替做梦者算命，每个梦符的真实意义必须交由做梦者自己的私人语言联结来解锁；2）**为何说“梦工作”就是最早的结构符号学雏形？**：梦在把“或者/如果”转译成同时出现的双人画面时，暴露出无意识本身不遵守亚里士多德矛盾律（可以同时既肯定又否定同一事物）；雅各布森与拉康随后精准识别出“凝缩—聚合轴隐喻”“移置—组合轴转喻”的双重修辞结构。",
+                "sources": [
+                  {
+                    "label": "IEP · Sigmund Freud §3",
+                    "url": "https://iep.utm.edu/freud/"
+                  },
+                  {
+                    "label": "SEP · Jacques Lacan §1–2",
+                    "url": "https://plato.stanford.edu/entries/lacan/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "freud:work:interpretation-of-dreams:sec:topography-primary-process",
+              "kind": "chapter",
+              "name": "第 7 章·心理地形模型、原发过程与“无意识的现实”",
+              "title": "《梦的解析》第 7 章·心理地形模型、原发过程与“无意识的现实”",
+              "location": "Ch. VII（SE V:509–621; GW II/III:513–626）",
+              "text": "第 7 章从著名“父亲，你难道没看见我在烧吗？”（小孩尸体梦）起笔，将梦的分析提升为普遍心灵哲学模型。弗洛伊德要求读者将心理装置（psychical apparatus）想象成一台带有镜头与透镜的复合光学仪器（各系统只是虚拟“心理场所”而非脑神经解刨点），确立著名的**第一地形学**：**无意识系统**（Ucs.）遵循**原发过程**（Primärvorgang），其能量可自由流动、随时通过最便捷联想路径实现“幻觉式愿望满足”且无视时间流逝与逻辑矛盾；**前意识—意识系统**（Pcs.–Cs.）则遵循**继发过程**（Sekundärvorgang），借由束缚能量与检验外部现实来延迟直接发泄、允许理性思维在试探中推进。由此，弗洛伊德在卷末提出震动哲学界的“**心理现实**”（psychische Realität）概念：无意识欲望拥有不可化约为物质事件或清醒谎言的独特真实效力。",
+              "editorialPassage": true,
+              "reference": "https://iep.utm.edu/freud/",
+              "readingNote": {
+                "title": "精读要点：从“光学镜头隐喻”到萨特“审查官悖论”——第一地形学的哲学张力",
+                "summary": "为什么第 7 章极力避免把无意识画在大脑皮层的某块解剖区域，却反而在逻辑上引出了“意识之外的另一个准主体”难题？",
+                "location": "SE V:509–621（尤其 §B 回归 533–549；§E 原发与继发过程 588–609；§F 意识 610–621）",
+                "closeReading": "精读第 7 章可对照哲学史上两位大师的直接挑战：1）**回应布伦塔诺与现象学意识哲学**：弗洛伊德明确指出，把意识当作“唯一知觉自己内在心理品质的特殊感官”（SE V:615），意味着大量极其复杂的判断、抑制与记忆改装完全能在缺乏意识觉察灯照亮的暗室里完成；2）**萨特在《存在与虚无》第 1 部第 2 章的著名诘难**：在第一地形学中，前意识与无意识之间站着一名“稽查官”。萨特尖锐反问——稽查官要拦住危险欲念，它自身既必须知晓什么该拦（意识透明性），又必须把这知识瞒着意识主体，这不是恰恰退回成拟人化的“两个小人自欺”了吗？正是这种早期机械拟人暗喻的局促，促使弗洛伊德后来在 1923 年改铸更具动力学张力的“本我—自我—超我”结构论。",
+                "sources": [
+                  {
+                    "label": "IEP · Sigmund Freud §3 & §7",
+                    "url": "https://iep.utm.edu/freud/"
+                  },
+                  {
+                    "label": "SEP · Franz Brentano",
+                    "url": "https://plato.stanford.edu/entries/brentano/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "freud:work:three-essays",
           "title": "性学三论",
-          "aliases": [],
+          "aliases": [
+            "Drei Abhandlungen zur Sexualtheorie",
+            "Three Essays on the Theory of Sexuality"
+          ],
           "year": "1905",
           "maturity": "guided",
-          "description": "提出儿童性欲与力比多发展阶段学说，打破将性等同于成年繁殖本能的传统观念。",
-          "readingNote": null,
+          "description": "精神分析与性别理论的革命性文本（1905 初版，1910–1924 多次重大增补）。全书分为《性变态》《幼儿性欲》与《青春期的转变》三篇：弗洛伊德毅然切断“性驱力（Sexualtrieb）”与生物生殖繁衍及异性恋目的之间的天然捆绑，提出性对象与性目的的偶然可分离性，以及婴儿期“多形倒错”的口唇、肛门与生殖器前驱力发展观。",
+          "edition": "三篇论文（含 1915 年增补前生殖器期等重要段落）；德文 GW V:27–145；英文 SE VII:125–245",
+          "source": "https://iep.utm.edu/freud/",
+          "readingNote": {
+            "title": "全书导读：为什么说《性学三论》既奠定了现代酷儿与反本质主义性别思路，又留下“菲勒斯中心”的争议？",
+            "summary": "第 1 篇打破“性变态＝退化畸形”的 19 世纪医学偏见，揭示所谓正常异性恋繁殖秩序反倒是需要漫长文化规训才能勉强搭就的脆弱成果。",
+            "location": "Drei Abhandlungen zur Sexualtheorie（SE VII:125–245; GW V:27–145）",
+            "closeReading": "精读第 1–2 篇的哲学震撼力在于两处根本瓦解：1）**“对象与目的的缝合断裂”**：在传统自然法与维多利亚精神病学眼里，性驱力天生注定像磁铁一样吸向“异性生殖器交合”；弗洛伊德却以大量倒错与恋物材料论证，驱力（Trieb）最初根本没有任何预定的“自然对象”（它只是依附在哺乳等生理需要上“倚靠性” *Anlehnung* 地萌发），因此异性恋本身如同同性恋一样，都是心理发展与社会禁令共同编织出来的复杂建构——这直接滋养了马尔库塞《爱欲与文明》、福柯《性史》与巴特勒《性别麻烦》；2）**晚期增订中的“男性气质一元论”局限**：自 1915–1923 年增补起（及随后专文《两性解剖差异的心理后果》），弗洛伊德逐渐把婴儿发育强行归结为“只有阳具是可见能指、女性通过阉割感转向男性”，这一转折后来招致霍妮、波伏娃、伊里加雷与巴特勒的持久批判。",
+            "sources": [
+              {
+                "label": "IEP · Sigmund Freud §4",
+                "url": "https://iep.utm.edu/freud/"
+              },
+              {
+                "label": "SEP · Feminist Perspectives on Sex and Gender",
+                "url": "https://plato.stanford.edu/entries/feminism-gender/"
+              }
+            ]
+          },
+          "sections": []
+        },
+        {
+          "id": "freud:work:metapsychology-papers",
+          "title": "元心理学论文集",
+          "aliases": [
+            "Metapsychologische Schriften",
+            "Papers on Metapsychology"
+          ],
+          "year": "1915",
+          "maturity": "guided",
+          "description": "1915 年一战炮火阴云下写就的纯理论结晶（原计划十二篇，生前仅刊五篇，最核心者为《驱力及其命运》《压抑》《无意识》与 1917 年刊出的《哀悼与忧郁》）。系统界定“心理与肉体交界处”的驱力四要素（压力、目的、对象、源泉）、原初压抑与继发压抑之别，以及从“地形、动力、经济”三重视角论证无意识的合法性。",
+          "edition": "五篇核心论文（含《哀悼与忧郁》）；德文 GW X:209–303, 427–446；英文 SE XIV:109–258",
+          "source": "https://iep.utm.edu/freud/",
+          "readingNote": {
+            "title": "导读：《无意识》与《哀悼与忧郁》何以成为连接欧陆存在论、阿尔都塞与巴特勒性别理论的枢纽？",
+            "summary": "1915 年论文集把临床经验彻底抽象为“没有时间、没有否定词、没有矛盾”的无意识哲学法则，并借“失去的对象落进自我投下阴影”解释了现代主体的忧郁构成。",
+            "location": "Triebe und Triebschicksale / Die Verdrängung / Das Unbewusste / Trauer und Melancholie（SE XIV:109–258）",
+            "closeReading": "聚焦此卷两篇极具哲学生命力的杰作：1）**《无意识》（SE XIV:159–215）**：提出真正意义上的精神分析元心理学判准——任何完整心理说明必须同时交代地形（位于哪个系统）、动力（哪些冲突力量博弈）与经济（快乐—不快乐能量分配）；尤为关键的是他指出“精神分析所谓的压抑机制只能运作在‘观念代表’（Vorstellungsrepräsentanz）上，情绪感受本身不能成为无意识”；2）**《哀悼与忧郁》（1917，SE XIV:237–258）**：区别健康面对丧失的“哀悼”与无法承认丧失、遂把失去爱欲对象的怨恨与认同整个吞回自我内部加以折磨的“忧郁”（“客体的阴影落在了自我之上”）；这一“靠内部吞噬失落对象以筑就自我人格”的机制，日后直接被巴特勒改写为“性别忧郁”理论。",
+            "sources": [
+              {
+                "label": "IEP · Sigmund Freud §3 & §5",
+                "url": "https://iep.utm.edu/freud/"
+              },
+              {
+                "label": "SEP · Jacques Lacan §2.4",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              }
+            ]
+          },
           "sections": []
         },
         {
           "id": "freud:work:beyond-pleasure",
           "title": "超越快乐原则",
-          "aliases": [],
+          "aliases": [
+            "Jenseits des Lustprinzips",
+            "Beyond the Pleasure Principle"
+          ],
           "year": "1920",
-          "maturity": "guided",
-          "description": "从战争创伤强迫性重复出发，修正单一快乐原则模型，提出生本能（爱欲）与死本能的对立。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "弗洛伊德中晚期思想大转向的划时代哲学文本（作于一战惨烈废墟与爱女索菲猝逝前后）。面对始终逼迫病人一再重历痛苦的战争创伤梦、移情强迫重复以及外孙“Fort-Da”线轴游戏，弗洛伊德毅然颠覆自己坚守二十年的“心灵唯受快乐原则支配”前提，提出比快乐原则更原始的“强迫性重复”与令人战栗的二元驱力假说——生驱力（爱欲 Eros）对抗死驱力（Todestrieb）。",
+          "edition": "全七章；德文 GW XIII:1–69；英文 SE XVIII:7–64",
+          "source": "https://iep.utm.edu/freud/",
+          "catalog": "https://www.fischerverlage.de/",
+          "readingNote": {
+            "title": "全书导读：为什么弗洛伊德自己把本书第 4–6 章称为“深思熟虑的思辨”（speculation）？",
+            "summary": "不同于临床病例报告，全书大胆跨越单细胞原生动物实验、生物死灭机制、伯拉图《会饮篇》雌雄同体神话与叔本华涅槃悲观论，在心理学边缘重构生命本体论。",
+            "location": "Jenseits des Lustprinzips（SE XVIII:7–64; GW XIII:3–69）",
+            "closeReading": "理解全书双面性格至关重要：前半部（第 1–3 章）立基于坚实却刺痛的临床观察——无论是反复重演噩梦的战壕神经症伤兵，还是移情中总爱重蹈覆辙陷入相同失败关系的人，都暴露出某种凌驾快乐原则之上的“恶魔般强迫重复”；后半部（第 4–7 章）则进入极富思辨色彩的元生物学推演：弗洛伊德设想一切驱力本质上都具有“保守回归过往状态”的冲动，既然生物体脱胎于死寂的无机物质，生命在根本上不过是一段被迫绕行的迂回插曲，“一切生命的最终目标是死亡”（SE XVIII:38）。这一既令经典自由主义心理学者骇然拒斥、又令拉康与德里达（《明信片》专篇解构《超越快乐原则》）奉若至宝的张力，标志着精神分析向哲学存在论的纵深跨越。",
+            "sources": [
+              {
+                "label": "IEP · Sigmund Freud §5",
+                "url": "https://iep.utm.edu/freud/"
+              },
+              {
+                "label": "SEP · Jacques Lacan §2.4",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "freud:work:beyond-pleasure:sec:trauma-fort-da",
+              "kind": "chapter",
+              "name": "第 1–3 章·战争创伤、“Fort-Da”线轴游戏与强迫性重复",
+              "title": "《超越快乐原则》第 1–3 章·战争创伤、“Fort-Da”线轴游戏与强迫性重复",
+              "location": "Chs. I–III（SE XVIII:7–23; GW XIII:3–22）",
+              "text": "第 1 章先沿用费希纳的稳定性假定，认为快乐原则归属于保持心灵兴奋水平尽可能低或恒定的机制，并受限于“现实原则”的延迟保护。然而第 2 章随即抛下两枚重磅反例：其一是**战争创伤神经症**患者夜复一夜在梦里原样重演爆炸瞬间并惊醒，这种毫无“愿望满足”可言的痛苦复现彻底击穿早期释梦公式；其二是弗洛伊德观察自己 18 个月大的外孙恩斯特反复玩的著名**“Fort-Da”（不见了—在这里）线轴游戏**（SE 18:14–17）：孩子毫不可惜地把心爱的木线轴甩过摇篮帘后大喊代表“离开（fort）”的“o-o-o”，有时甚至反复玩前半截把玩具丢走再偶尔拉回说“da”。弗洛伊德指出，孩子正是借符号音节与主动重复去接管“母亲突然离开”的被动创伤——将“任人宰割的被抛弃感”转化为“由我亲手发号施令让你滚开”的主动掌控，乃至于借此完成隐秘的复仇快感。第 3 章据此归纳出支配精神分析治疗难关的**强迫性重复**（Wiederholungszwang）：被压抑的过往不是作为记忆被冷静“回忆”，而是不由自主地在当下人生关系与移情里被迫一再“活演”出来。",
+              "editorialPassage": true,
+              "reference": "https://iep.utm.edu/freud/",
+              "readingNote": {
+                "title": "精读要点：“Fort-Da”游戏为何成为索绪尔之后拉康、德里达与巴特勒共同征引的哲学原场景？",
+                "summary": "一个尚未流利说话的幼儿用仅仅两个对立元音（o / a）与一根线轴完成了双重的飞跃：从肉身创伤进入差异性符号系统，又从绝对被动沦陷跃入语言主体的象征自救。",
+                "location": "Ch. II（SE XVIII:12–17; GW XIII:11–15）& Ch. III（SE XVIII:18–23）",
+                "closeReading": "细读“Fort-Da”与创伤重复必须抓住两处常遭浪漫化的哲学洞见：1）**语言诞生于“对象的缺席”**：如果母亲永远贴身在场无从失去，孩子绝不需要发明“o / a”的替代符号游戏；正是为了驯服那无法掌控的“缺席伤口”，人被迫借由二元差异音素（先被雅各布森和拉康盛赞为音位学在婴儿身上的现身）建立象征秩序，代价则是丧失与直接母体的浑然合一；2）**“为什么痛苦也会被主动强迫重复？”**弗洛伊德并非只发现孩子因为“拉回来（da）”才开心（实际上孩子把线轴丢掉“fort”的次数多得多！），这证明重复本身带有比追求表层舒适快乐更古老的原初冲动——把未经消化的突袭外部刺激（创伤）在事后一遍遍以焦虑预演重新“绑定”（Bindung），从而迟来地修复崩溃的心灵防线。",
+                "sources": [
+                  {
+                    "label": "IEP · Sigmund Freud §5",
+                    "url": "https://iep.utm.edu/freud/"
+                  },
+                  {
+                    "label": "SEP · Jacques Lacan §2.1–2.2",
+                    "url": "https://plato.stanford.edu/entries/lacan/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "freud:work:beyond-pleasure:sec:eros-death-drive",
+              "kind": "chapter",
+              "name": "第 4–7 章·创伤防盾、回归无机冲动与“爱欲 vs 死驱力”",
+              "title": "《超越快乐原则》第 4–7 章·创伤防盾、回归无机冲动与“爱欲 vs 死驱力”",
+              "location": "Chs. IV–VII（SE XVIII:24–64; GW XIII:23–69；叔本华引述 SE 18:49–50）",
+              "text": "第 4 章构造了一个高度形而上的生物—心理模型：生命体就像一颗悬浮在充满暴烈能量宇宙中的原生囊泡，为了存活必须把最外层牺牲硬化为抵御外袭的**刺激保护盾**（Reizschutz）；真正的“创伤”正是强大到撕裂防盾、令大量未经束缚的能量倾泻入内却来不及由焦虑事先武装整编的突袭。第 5–6 章随之提出极度惊世的**驱力保守性原理**：以往哲学总把“驱力”视作推动进步发展的生机泉源，弗洛伊德却反指一切有机驱力其实都是迫切想要退回曾经存在过之旧态的历史复辟冲动！既然无生命状态早于生命存在，那么藏在生命内部最深处的目标必定是回归绝对静止的无机消亡——即**死驱力（Todestrieb）**。第 6 章更坦承此推论“不知不觉把我们驶进了**叔本华**哲学的港湾”（SE 18:49–50），而生物繁衍与联合存续的冲动**爱欲（Eros）**则试图把分散个体结合为更大生命共同体，与沉默牵引万物滑回无生命静寂的死驱力展开永恒拉锯。第 7 章点破二者与快乐原则的微妙关系：快乐原则往往不仅不反抗死驱力，反而随时充当着竭力抹平一切烦躁张力、护送生命坠入寂灭的仆役。",
+              "editorialPassage": true,
+              "reference": "https://iep.utm.edu/freud/",
+              "readingNote": {
+                "title": "精读要点：区分“死驱力（Todestrieb）”的生物寂灭猜想与拉康/德勒兹后世哲学重铸",
+                "summary": "不能把弗洛伊德的“死驱力”庸俗理解为“人人都想拿刀自杀”；它真正指涉的是一种抗拒变化、在过剩张力面前甘愿退回零度静态的“涅槃惯性”，也是日后解释攻击与自我毁灭的总根。",
+                "location": "Chs. V–VII（SE XVIII:34–64; GW XIII:35–69）",
+                "closeReading": "精读第 5–7 章要辨明两项极容易混为一谈的理论脉络：1）**“涅槃原则（Nirvana principle）”与叔本华的共鸣与分岔**：弗洛伊德在第 6 章公开致敬叔本华宣称“死亡是生命真正的结果和目的”，且借助伯拉图《会饮篇》阿里斯托芬的“原初人被劈两半、渴求重新合二为一”神话赋予爱欲追求联合的形而上意义；区别在于叔本华主张人靠伦理苦行彻底否定生命意志进入无欲，而弗洛伊德则把爱欲结合与死驱力瓦解看成所有生命体无法摆脱的内在共生双极；2）**后世哲学对死驱力的激进改造**：安娜·弗洛伊德等美国自我心理学派大多拒绝甚至冷落“死驱力”思辨；相反，梅兰妮·克莱因把它落地为婴儿期原初施虐幻想，拉康在《讨论班第七卷》与第十一卷把它剥离生物学外衣、彻底重构为超越快乐原则、驱动符号循环与过剩享乐（jouissance）的象征机器内核，而德勒兹也在《差异与重复》第 2 章借此铸造第三种时间综合。",
+                "sources": [
+                  {
+                    "label": "IEP · Sigmund Freud §5",
+                    "url": "https://iep.utm.edu/freud/"
+                  },
+                  {
+                    "label": "SEP · Jacques Lacan §2.4",
+                    "url": "https://plato.stanford.edu/entries/lacan/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "freud:work:ego-and-id",
           "title": "自我与本我",
-          "aliases": [],
+          "aliases": [
+            "Das Ich und das Es",
+            "The Ego and the Id"
+          ],
           "year": "1923",
-          "maturity": "guided",
-          "description": "正式建立本我、自我与超我的结构模型，说明自我在现实、本能冲动与道德严苛要求之间的夹缝处境。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "弗洛伊德晚期结构理论（“第二地形学”）的纲领性短著（受格罗德克“本我 It”启发而又给予彻底重铸）。全书仅五章却完成精神分析核心架构的全面升级：由于在临床阻力中发现连实施压抑防御的“自我”同样深陷无意识，弗洛伊德确立“本我（Id）—自我（Ego）—超我（Super-Ego）”三元动力冲突结构，揭示了道德良心如何竟然脱胎自被放弃爱欲对象的内心沉降与死驱力转嫁。",
+          "edition": "全五章；德文 GW XIII:237–289；英文 SE XIX:12–66（正文 12–59）",
+          "source": "https://iep.utm.edu/freud/",
+          "catalog": "https://www.fischerverlage.de/",
+          "readingNote": {
+            "title": "全书导读：为什么“自我（Ego）”在 1923 年之后不仅不是全知管家，反倒像骑在烈马上的无助骑手？",
+            "summary": "这本书打破了将“自我”简单等同于清醒理性、将“本我”简单等同于低级兽欲的二元脸谱——“超我”和“自我”都深深扎根在无意识暗底之中。",
+            "location": "Das Ich und das Es（SE XIX:12–59; GW XIII:237–289）",
+            "closeReading": "读《自我与本我》必须推翻三项教科书常见图解误区：1）第 1–2 章证明“无意识”有描述意义与动力意义两种，甚至存在“既处于无意识之中又不是被压抑之本我”的部分——即来自**自我自身防卫抗拒与道德超我惩罚的无意识**，这使 1900 年“Cs / Pcs / Ucs”旧三层格子轰然重组；2）自我的诞生不是凭空降临，它本是本我贴近外部知觉世界的“表皮修改面”，且首先是一个“**身体性的自我**”（SE XIX:26：不仅指表面器官，更是肉身表层感觉的心理投射）；3）第 3–5 章对“超我”起源的剖析极具震撼性——超我绝非某种纯洁神圣的天赋康德式良知，而是幼儿不得不忍痛放弃俄狄浦斯式父母对象后，借“认同”（identification）将其形象内化并接管死驱力向内挥鞭的产物！",
+            "sources": [
+              {
+                "label": "IEP · Sigmund Freud §5",
+                "url": "https://iep.utm.edu/freud/"
+              },
+              {
+                "label": "S. Fischer Verlag · Freud Studienausgabe",
+                "url": "https://www.fischerverlage.de/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "freud:work:ego-and-id:sec:second-topography",
+              "kind": "chapter",
+              "name": "第 1–2 章·动力无意识、身体性自我与“本我”的分化",
+              "title": "《自我与本我》第 1–2 章·动力无意识、身体性自我与“本我”的分化",
+              "location": "Chs. I–II（SE XIX:13–27; GW XIII:239–255）",
+              "text": "第 1 章破题推翻“意识等同于心灵全部”的哲学惯性：在分析治疗中，患者往往根本意识不到自己正在顽强抵抗治疗师的解析——这证明**施行压抑与制造抗拒的力量恰恰源自“自我”，但自我本身对这股防御却处于无意识状态**！既然“无意识”不再只属于被压抑的欲望，第 2 章遂立起新的结构区分：**本我**（das Es，非人称的混沌驱力库）盲目遵从快乐原则冲撞奔涌，**自我**（das Ich）则是本我受到外部世界感官刺激长期改造后在其表面形成的一层薄皮——靠知觉系统把现实原则输入内部。弗洛伊德写下著名的“**骑手与马**”之喻（SE 19:25）：理性自我看似掌握方向缰绳，实则力量全来自胯下躁动难驯的本我野马，甚至往往被迫顺从马匹自己的去向还装作是自己在领路！他更精辟指出：**“自我首先是一个身体性的自我（ein körperliches Ich），它不仅是一个表面实体，而且是这个表面的投射。”**（SE 19:26）",
+              "editorialPassage": true,
+              "reference": "https://iep.utm.edu/freud/",
+              "readingNote": {
+                "title": "精读要点：从“自我首先是身体表面的投射”看拉康镜像阶段与巴特勒《重要的身体》之渊源",
+                "summary": "自我并不是一个悬置在肉体上方发号施令的纯精神点，它必须依附并映射出肉身感知边界的心理图景。",
+                "location": "Ch. I–II（SE XIX:13–27；骑手比喻 25；身体性自我与脚注 26–27）",
+                "closeReading": "精读第 1–2 章可注意两处被后世欧陆哲学反复深挖的文本枢纽：1）**“词表象（Wortvorstellungen）vs 物表象（Sachvorstellungen）”的意识机制**（SE XIX:20–23）：第 2 章追问一个原本无意识的念头究竟如何变为前意识并进入意识？弗洛伊德回答：必须依靠它与曾经听见过的**语言词语音迹（记忆残余）**重新联结！正因为思考需要依赖口语词语的外部听觉感知痕迹，语言成为连接混沌本我与自我反思的关键通道（这为拉康日后展开“能指主导无意识”提供了重要古典文本）；2）**1927 年英译本关于“身体性自我”的重要注释（SE XIX:26 n.1）**：心理的自我不仅受内在肉身疼痛刺激所界定，更仰赖他者眼光与触摸所勾画的皮肤表面心理映象（被阿诺德·安齐厄发展为“皮肤自我”，被巴特勒在《重要的身体》第 2 章援引以重铸形态学想象）。",
+                "sources": [
+                  {
+                    "label": "IEP · Sigmund Freud §3 & §5",
+                    "url": "https://iep.utm.edu/freud/"
+                  },
+                  {
+                    "label": "SEP · Jacques Lacan §2.2",
+                    "url": "https://plato.stanford.edu/entries/lacan/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "freud:work:ego-and-id:sec:superego-id-conflict",
+              "kind": "chapter",
+              "name": "第 3–5 章·“失去对象的沉淀”、超我形成与自我的三重奴役",
+              "title": "《自我与本我》第 3–5 章·“失去对象的沉淀”、超我形成与自我的三重奴役",
+              "location": "Chs. III–V（SE XIX:28–59; GW XIII:256–289）",
+              "text": "第 3 章揭晓人格中最高贵严肃的道德法庭——**超我（Über-Ich / 自我理想）**——如何出自一段最接地气的爱欲悲剧。借鉴早先《哀悼与忧郁》机制，弗洛伊德提出一个惊人论断：**“自我的性格正是被抛弃的对象倾注的沉淀（a precipitate of abandoned object-cathexes），它包含着这些对象选择的历史。”**（SE 19:29）当幼儿必须从双性恋式的俄狄浦斯欲望与依恋中撤退时，无法真正割舍失去的父亲或母亲对象，只好通过内向认同把严厉父母权威直接搬进心灵内部矗立为“超我”——既命令“你应当像父母这样”，又发出严苛禁令“你绝不许像父亲那样（僭越占有母亲）”。第 4–5 章进一步在驱力融合/解离（eros / death drive）下剖析最冷酷的心理悖论：由于俄狄浦斯爱欲被压抑升华、脱性化而削弱了中和力，**被剥离出来的大量纯破坏性死驱力干脆全部流向超我**，使超我对可怜的自我发出近乎虐待狂式的永不知足道德谴责！由此，自我被迫陷入“**一仆侍三主**”的夹缝奴役——同时受外部现实危险、本我无休止欲望以及残暴超我惩罚（表现为常人毫无自觉的“无意识罪疚感”）的三面撕扯（SE 19:56）。",
+              "editorialPassage": true,
+              "reference": "https://iep.utm.edu/freud/",
+              "readingNote": {
+                "title": "精读要点：为什么道德自律越严苛、克制越多的人，其“超我”的暴虐感反而往往越重？",
+                "summary": "因为超我拿来责骂自我的那股猛烈愤怒，根本不是别的，恰恰是你为了当好人而强行咽下去、未向外部释放的那份本我攻击驱力！",
+                "location": "Ch. III（SE XIX:28–39）& Ch. V（SE XIX:48–59；三主奴役 56）",
+                "closeReading": "精读第 3–5 章能瞬间打通尼采、康德批判与巴特勒性别论的三条思想脉络：1）**对康德“定言令式”的祛魅（与第 5 章及《受虐的经济问题》呼应）**：弗洛伊德敏锐看到，高高在上要求无条件服从的康德道德法则在心理发生学上正是严苛超我继承的变体——人顺从它时并非在享受理性自律的安宁，越压抑冲动，超我就越把那股未泄攻击力倒灌回来自残，造成越守规矩的人往往越觉有罪（如临床上“因罪疚感而犯罪的罪犯”）；2）**双性恋原初潜能与巴特勒的激进发掘（SE XIX:31–33）**：注意第 3 章明确承认存在“完整的正反双重俄狄浦斯情结”（既有爱母仇父又有爱父仇母），巴特勒在《性别麻烦》第 2 章正是紧咬这一段被主流精神分析故意淡化的“失落同性依恋忧郁沉淀”，论证稳定异性恋性别身份其实是建立在对同性悲哀被禁止哀悼的内化伤痕之上的。",
+                "sources": [
+                  {
+                    "label": "IEP · Sigmund Freud §5",
+                    "url": "https://iep.utm.edu/freud/"
+                  },
+                  {
+                    "label": "SEP · Feminist Perspectives on Sex and Gender",
+                    "url": "https://plato.stanford.edu/entries/feminism-gender/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "freud:work:civilization-discontents",
           "title": "文明及其不满",
-          "aliases": [],
+          "aliases": [
+            "Das Unbehagen in der Kultur",
+            "Civilization and Its Discontents"
+          ],
           "year": "1930",
-          "maturity": "guided",
-          "description": "从精神分析视角审视现代文明的代价，论证社会安全与文化成就必然以驱力克制和内化罪疚感为代价。",
+          "maturity": "deep",
+          "description": "弗洛伊德晚年社会政治哲学代表作（初拟题《文明中的不幸》，后定名“文化中的不适/不满”，成书于 1929 年经济大崩溃与欧洲法西斯暗涌前夜）。从回应罗曼·罗兰的宗教“大洋感”出发，剖析技术进步为何未增进人类幸福，揭示文明根基恰恰建立在强迫牺牲本能自由与调转人类原初攻击性对内惩罚的代价之上，铸就了深不可测的现代罪疚感困境。",
+          "edition": "全八章；德文 GW XIV:419–506；英文 SE XXI:59–145（正文 64–145）",
           "source": "https://web.english.upenn.edu/~cavitch/pdf-library/Freud_Civilization.pdf",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://iep.utm.edu/freud/",
+          "readingNote": {
+            "title": "全书导读：为什么说“爱你的邻人如同自己”这条最高道德戒律，恰恰暴露了人性的攻击深渊？",
+            "summary": "全书既是一次绝望的现代性文化悲观诊断，又是对乌托邦“消除私有制即可唤醒人性纯洁无私”天真幻想的冷峻警告。",
+            "location": "Das Unbehagen in der Kultur（SE XXI:64–145; GW XIV:421–506）",
+            "closeReading": "精读全书可抓住前后两半的紧扣布局：前四章重在“经济与快乐计算”——既然人类生活原初目标是趋乐避苦，为什么人类苦心建造的法律、科学“义肢之神”与都市安全网反倒令人压抑窒息？答案是文明以安全感换取了自由，要求大量性驱力“目标受阻的爱”去粘合庞大陌生人群体；后四章（Chs. V–VIII）则引入《超越快乐原则》的死驱力锋芒，彻底撕破温情脉脉的卢梭式善意幻想：人根本不是只需要温柔教化的善良生物，“人对人是狼”（Ch. V 援引普劳图斯/霍布斯格言），若要阻止社会在血腥暴力中自毁，文明只得动用“把外向攻击性逼回内部喂养超我”的酷烈机制，让每个人胸口都藏着一座时刻准备自我惩罚的军事占领区（Ch. VII）。",
+            "sources": [
+              {
+                "label": "IEP · Sigmund Freud §5 & §7",
+                "url": "https://iep.utm.edu/freud/"
+              },
+              {
+                "label": "UPenn · Civilization and Its Discontents (1930 PDF)",
+                "url": "https://web.english.upenn.edu/~cavitch/pdf-library/Freud_Civilization.pdf"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "freud:work:civilization-discontents:sec:oceanic-happiness",
+              "kind": "chapter",
+              "name": "第 1–4 章·“大洋感”、痛苦三来源与“义肢之神”的文明代价",
+              "title": "《文明及其不满》第 1–4 章·“大洋感”、痛苦三来源与“义肢之神”的文明代价",
+              "location": "Chs. I–IV（SE XXI:64–105; GW XIV:421–465）",
+              "text": "第 1 章始于作家罗曼·罗兰读罢弗洛伊德《一个幻觉的未来》后的来信异议：宗教真源或许不是逃避现实的父神祈求，而是一种浩瀚无边、浑然与万物一体的“**大洋感**”（ozeanisches Gefühl）。弗洛伊德冷峻地借古代罗马城层层叠压的遗迹（心灵史绝不轻易毁灭过去）回应道：那种看似玄妙的宇宙合一感，实质是婴儿尚在母亲怀抱、未能分化出自我边界与外部世界之**原初自恋**的遗痕（SE 21:66–72）。第 2–4 章转向“人类为何几乎不可能持续幸福”：由于生理感官本质上是靠瞬间反差产生快感（故痛苦比长久顺遂容易感受得多），人类始终遭三大痛苦来源挤压——自然界破坏、自身肉体衰老朽坏以及最刺痛人心的**人际关系**。虽然科学制造出轮船、电话与眼镜，把人变成了全副武装的“**义肢之神**”（Prothesengott, Ch. III, SE 21:91–92），但文明越要求成员超越家庭血缘、结成宏大秩序，就越必须课征严厉的“性驱力税”——强迫将爱欲导向普遍团结、单偶规范与科学艺术升华，而任何压抑都会留下未散的不满。",
+              "editorialPassage": true,
+              "reference": "https://web.english.upenn.edu/~cavitch/pdf-library/Freud_Civilization.pdf",
+              "readingNote": {
+                "title": "精读要点：从“罗马古城遗址隐喻”到“义肢之神”——弗洛伊德如何改写卢梭的“文明批判”？",
+                "summary": "与卢梭哀叹文明败坏天然纯朴不同，弗洛伊德清醒指出根本不存在能让我们心安理得回去的纯真“自然状态”——即便没有文明压抑，无序冲动与自然灾害同样会把人撕碎。",
+                "location": "Ch. I（SE XXI:64–73）& Chs. II–IV（74–105；义肢之神 91–92）",
+                "closeReading": "细读前四章最值得注意两处精微论证：1）**心灵与物理城市考古的根本异质（SE 21:69–71）**：在现实罗马，尼禄皇宫的旧地基被毁掉才能盖上文艺复兴教堂，同一个空间不能同时矗立两座完整建筑；可在无意识心灵考古层里，婴儿期被遗忘的原初自恋、恐怖幻想与成年理性建筑竟能在同一处并排存活、随时爆发——这既否决了神秘直觉，又深刻解释了为什么现代技术精英内心依然潜藏远古非理性恐惧；2）**“文化压抑”的双面性（对法兰克福学派的伏笔）**：弗洛伊德在 Ch. III（SE 21:95）冷静拆穿“把全部人间痛苦都归罪于现代城市文明”的浪漫乡愁，却同时承认现代西方在严格一夫一妻规范下对性驱力施予了过量非必要摧残——马尔库塞在《爱欲与文明》正是敏锐抓住了这一缝隙，把“维护共同生存的基本压抑”从“服务于特定阶级支配的额外压抑”剥离出来。",
+                "sources": [
+                  {
+                    "label": "IEP · Sigmund Freud §5",
+                    "url": "https://iep.utm.edu/freud/"
+                  },
+                  {
+                    "label": "SEP · Herbert Marcuse",
+                    "url": "https://plato.stanford.edu/entries/marcuse/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "freud:work:civilization-discontents:sec:aggression-guilt",
+              "kind": "chapter",
+              "name": "第 5–8 章·原初攻击性、攻击内化与“文明代价即罪疚感”",
+              "title": "《文明及其不满》第 5–8 章·原初攻击性、攻击内化与“文明代价即罪疚感”",
+              "location": "Chs. V–VIII（SE XXI:106–145; GW XIV:466–506）",
+              "text": "第 5 章撕开全书最凛冽的真相：为何哪怕给每个人分足物质面包，人类仍旧难以相亲相爱？因为从原初死驱力派生出来的**攻击性（Aggression）**乃是人类固有的、独立自主的原始禀赋，绝不是财产制度凭空捏造出来的副作用！据此弗洛伊德痛批福音戒律“爱你的邻人如同自己”违背心灵经济现实（人连“恨敌人”往往都比爱陌生邻人更自然），并冷静质疑苏联早期试图凭废除私有制一劳永逸根除攻击性的空想（SE 21:113）。第 6–8 章随之揭示文明用来锁死这头猛兽的终极绝招——既然无法在体外消灭攻击，**文明只好强迫这股攻击驱力掉转枪口射回主体自身，由心理内在机构“超我”接管全部暴虐能量，将其转化为日夜拷问自我的“良心”与道德审讯**！犹如战胜国在被征服城市驻扎守备部队一般（Ch. VII, SE 21:123–124），外在暴力戒律转变为内心**罪疚感**（Schuldgefühl）：最惊悚的悖论在于，人越是苦苦克制自己的攻击冲动、越是老实做个“模范圣徒”，超我手里掌握的可供发泄的残酷弹药就越猛烈，令人莫名背负沉重却无处伸冤的压抑焦灼。书末第 8 章写下著名的冷峻结论：**文明进步最沉重的代价，正是通过增高罪疚感（哪怕退化为半无意识的不安）来换取集体的相对安全，人类在爱欲与死驱力的巨神搏斗中前途未卜（1931 年版更补上一句对核与毁灭时代的预言尾声）。**",
+              "editorialPassage": true,
+              "reference": "https://web.english.upenn.edu/~cavitch/pdf-library/Freud_Civilization.pdf",
+              "readingNote": {
+                "title": "精读要点：从尼采《道德的谱系》第二篇到弗洛伊德与马尔库塞——“道德良心”为什么自带残酷血味？",
+                "summary": "并非道德天生反人性，而是用来压制“把别人踩碎”那股冲动的唯一武器，偏偏只能用同样的攻击能量去向自己开火——这解释了为什么最自诩道德洁癖的意识形态往往也最残暴。",
+                "location": "Ch. V（SE XXI:108–116）& Chs. VII–VIII（SE XXI:123–145；尼采契合度 123–133）",
+                "closeReading": "精读第 5–8 章堪称连接欧洲现代批判哲学最密集的交叉路口：1）**对尼采《道德的谱系》第 2 篇的临床兑现**：尼采早先凭历史谱系学直觉指出“负罪良心”诞生于原始野性本能被社会笼子逼回内心后咬伤自身；弗洛伊德尽管在《自传研究》坦言早年刻意避读尼采免受先入之见左右，第 7 章却以精密的驱力经济学论证了完全同构的循环——“外向攻击越受禁绝，超我向内施虐就越凶狠”，就连想攻击别人而没敢动手的“意图”，都会被全知超我当成既遂罪行加倍处罚（SE 21:125–128）；2）**马尔库塞《爱欲与文明》的正面挑战（1955）**：马尔库塞直指弗洛伊德把历史性的“操作原则（匮乏劳动统治）”误认为永恒生物学铁律，坚信一旦生产力解放使必要劳动缩至最低，爱欲可主动将死驱力化解在非压抑的创造升华里；3）**1931 年加写的那句绝笔尾声**：面对德国纳粹崛起的阴云，弗洛伊德特意在全书末句删改原气势高昂结尾，补入一句“如今人们已能轻易相互屠灭到不留一人……但谁又敢预言爱欲能否在最后关头战胜他那同样不朽的死敌呢？”",
+                "sources": [
+                  {
+                    "label": "IEP · Sigmund Freud §5",
+                    "url": "https://iep.utm.edu/freud/"
+                  },
+                  {
+                    "label": "SEP · Critical Theory",
+                    "url": "https://plato.stanford.edu/entries/critical-theory/"
+                  }
+                ]
+              }
+            }
+          ]
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "gadamer",
@@ -24540,38 +25464,125 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "mind",
       "maturity": "deep",
-      "summary": "法国结构主义精神分析大师。高举“回到弗洛伊德”旗帜，拉康把索绪尔语言学、列维-斯特劳斯结构人类学与黑格尔欲望辩证法引入精神分析，提出“无意识像语言一样构成”以及想象界、象征界、实在界三界拓扑，深刻重塑了当代主体理论。",
+      "summary": "法国精神分析哲学的枢纽思想家，常被称作“法国的弗洛伊德”。早年融汇精神病学、超现实主义与科耶夫的黑格尔主奴欲望课，提出瓦解统一自我幻象的“镜像阶段”；1950 年代高举“回到弗洛伊德”旗帜，借索绪尔与列维-斯特劳斯重塑出“无意识像语言一样构成”的象征界秩序；自《讨论班第七卷》与第十一卷起，其重心转向抗拒语言象征化的创伤“实在界”、凝视以及欲望成因“对象小 a”，晚年更用性化公式与波罗米结拓扑学深刻重塑了当代主体理论与欧陆政治哲学。",
+      "scopeNote": "拉康以口头教学为核心脉络，其文本载体远比一般哲学家更为特殊与分歧：① **早期精神病学与黑格尔—超现实主义吸收期（1926–1949）**：1932 年发表医学博士论文《论偏执狂精神病及其与人格的关系》（Seuil 2023 年另辑刊早年论文《早期文集》Premiers écrits），参与超现实主义圈并旁听科耶夫《精神现象学》讲演；1936 年马里安巴大会首提“镜像阶段”（手稿散佚），1949 年苏黎世大会定稿重写；② **“回到弗洛伊德”与象征界结构主义期（1953–1959）**：1953 年发表《罗马报告》并脱离巴黎精神分析学会（SPP），同年在圣安娜医院开启连续 27 卷的年度《讨论班》（Le Séminaire I–X），以索绪尔能指链、列维-斯特劳斯象征交换与“父之名”对抗英美自我心理学；③ **伦理转折、IPA“绝罚”与实在界凸显期（1959–1968）**：1959–1960 年《讨论班第七卷》重申“物（Das Ding）”与不可象征的享乐（jouissance）；1963 年因变长治疗时间遭国际精神分析学会（IPA）除名“绝罚”，遂迁往巴黎高等师范学院创立巴黎弗洛伊德学派（EFP）并开讲《第十一卷：四个基本概念》（1964），于 1966 年汇聚早中期高浓缩论文首刊九百页巨著《文集》（Écrits）；④ **晚期性化逻辑与波罗米结拓扑期（1969–1980）**：1969 年转赴先贤祠法学院授课，在《第十七卷：精神分析的反面》提出“四话语”，在《第二十卷：再临（Encore）》立起男女“性化公式”与“女人不存在”，晚年以三界互扣波罗米结与“圣状结”（sinthome，论乔伊斯）收束。另须注意《讨论班》多卷至今仍在整理之中，雅克-阿兰·米勒（Jacques-Alain Miller）主理的 Seuil 正统整理本（无注脚流畅编排）与民间速记（sténotypie / Staferla / ALI）传抄本之间长期存在删改与分句争议。",
       "source": "https://plato.stanford.edu/entries/lacan/",
+      "additionalSources": [
+        {
+          "label": "IEP · Sigmund Freud（精神分析临床与元心理学背景）",
+          "url": "https://iep.utm.edu/freud/"
+        },
+        {
+          "label": "SEP · Louis Althusser（结构马克思主义对拉康主体与询唤的借鉴）",
+          "url": "https://plato.stanford.edu/entries/althusser/"
+        },
+        {
+          "label": "SEP · Gilles Deleuze（《反俄狄浦斯》对拉康匮乏论的批判）",
+          "url": "https://plato.stanford.edu/entries/deleuze/"
+        },
+        {
+          "label": "SEP · Feminist Perspectives on Sex and Gender（巴特勒与法国女性主义评拉康）",
+          "url": "https://plato.stanford.edu/entries/feminism-gender/"
+        },
+        {
+          "label": "Éditions du Seuil（《文集》与《讨论班》法文正版出版社）",
+          "url": "https://www.seuil.com/"
+        }
+      ],
+      "corpus": {
+        "note": "拉康生前唯一公开发行的合集主著是 1966 年巴黎瑟伊出版社（Éditions du Seuil）版《文集》（Écrits，François Wahl 责编、Jacques-Alain Miller 编制术语索引，全书近九百页；后在 2001 年由 Miller 增编身后补集《其他文集》Autres écrits，收《罗马报告》外 1938–1977 年重要短论、序言与《电视》）。1953–1980 年连续 27 卷年度口授《讨论班》（Le Séminaire）由女婿 Miller 逐卷依据课堂速记整理在 Seuil（近期部分卷改由 La Martinière）出版（目前已出十余卷，包括 I–VIII, X–XI, XIV, XVI–XX, XXIII 等），而尚未官刊或对照的速记底稿流传于 Staferla 与 ALI 档案库。英文通行布鲁斯·芬克（Bruce Fink）全译本《文集》（Écrits: The First Complete Edition in English, W. W. Norton 2006，边栏保留 Seuil 1966 原版页码，全面纠正 Alan Sheridan 1977 年残缺旧选译本错漏），以及 Dennis Porter 译《讨论班第七卷》（Norton 1992）、Alan Sheridan 译《讨论班第十一卷》（Norton 1977）与 Fink 译《第二十卷》（Norton 1998）。中文通行褚孝泉译《拉康选集》（1966 年单卷节选风格）与近年陆续出版的各卷研讨班中译。",
+        "references": [
+          {
+            "label": "SEP · Jacques Lacan 主条目",
+            "url": "https://plato.stanford.edu/entries/lacan/"
+          },
+          {
+            "label": "IEP · Literary Theory §5–8（拉康与当代理论）",
+            "url": "https://iep.utm.edu/literary/"
+          },
+          {
+            "label": "Éditions du Seuil · 拉康《文集》与《讨论班》官方出版方",
+            "url": "https://www.seuil.com/"
+          }
+        ]
+      },
+      "keywords": [
+        "想象界象征界与实在界",
+        "镜像阶段与自我误认",
+        "能指优先性与大他者",
+        "物（Das Ding）与享乐",
+        "凝视与对象小 a",
+        "异化与分离",
+        "性化公式与父之名"
+      ],
       "featuredWorkTitles": [
         "文集",
-        "精神分析的四个基本概念"
+        "讨论班第七卷：精神分析的伦理学",
+        "讨论班第十一卷：精神分析的四个基本概念"
       ],
       "themes": [
         {
           "id": "lacan:theme:mirror-stage",
-          "title": "镜像阶段与自我的误认",
-          "guide": "婴儿在镜中首次认同完整统一的影像，借此形成的“自我”本质上建立在异化与想象性误认之上，瓦解了自律统一主体的幻象。",
+          "title": "镜像阶段、想象界与自我的结构性误认",
+          "guide": "与英美自我心理学把“自我（ego）”奉为理智适应现实的中立司令部截然相反，拉康在《镜像阶段》中揭示“自我”绝非透明自主的主体本源：早产失调的婴儿在镜中首次拥抱那具完整、统一却颠倒的外在形象，借由对外在完形的认同与对手竞争张力构建了自恋防卫的“我（moi）”。自我的核心功能从来不是认识真理，而是想象性的异化与误认（méconnaissance）。",
           "workIds": [
             "lacan:work:ecrits"
           ]
         },
         {
           "id": "lacan:theme:symbolic-unconscious",
-          "title": "象征界、能指链与大他者",
-          "guide": "“无意识像语言一样构成”，压抑的凝缩与移置对应隐喻与转喻；主体进入语言与法律的象征秩序时必然承受匮乏，其欲望始终是“大他者的欲望”。",
+          "title": "象征界、能指链、“大他者”与回到弗洛伊德",
+          "guide": "二十世纪五十年代拉康打响“回到弗洛伊德”旗帜，把索绪尔符号学、雅各布森音位修辞与列维-斯特劳斯亲属交换结构引入精神分析。他改写索绪尔图示为大写的能指居于所指之上（S/s），宣布“无意识像语言一样构成”——梦工作的凝缩与移置正对应隐喻替代与转喻滑动；人一旦开口说话便受制于先在的语言律法与“大他者”（A）象征秩序，由满溢需要裂变为无法完全言尽的“欲望（即大他者的欲望）”。",
           "workIds": [
             "lacan:work:ecrits",
-            "lacan:work:seminar-11"
+            "lacan:work:autres-ecrits"
           ]
         },
         {
           "id": "lacan:theme:real-object-a",
-          "title": "三界结构、实在界与对象小 a",
-          "guide": "后期着重探讨溢出语言象征化、引起创伤的“实在界”（Real），以及作为欲望永恒成因却永远无法占有的剩余物“对象小 a”。",
+          "title": "三界拓扑、实在界“物”、凝视与对象小 a",
+          "guide": "自《讨论班第七卷》与第十一卷起，拉康彻底反思早年“唯象征主义”之偏颇，将理论重心推进至溢出且撕裂一切语言符号化企图的创伤性“实在界”（Réel）。不论是《第七卷》中被原初排斥而驱动伦理悲剧的“物”（Das Ding），还是《第十一卷》从主体与大他者重叠裂隙掉落出来的剩余物“对象小 a”（如凝视与声音），实在界恰恰表现为符号网络内部无法被缝合的结构性死结与不可能之核。",
           "workIds": [
             "lacan:work:seminar-7",
-            "lacan:work:seminar-11"
+            "lacan:work:seminar-11",
+            "lacan:work:ecrits"
           ]
+        },
+        {
+          "id": "lacan:theme:sexuation-jouissance",
+          "title": "享乐经济学、性化公式与“不要在欲望上让步”",
+          "guide": "在跨越中晚期的伦理与性化探索中，拉康严格剥离违背快乐原则而直逼疼痛狂喜极限的“享乐（jouissance）”。在《第七卷》借索福克勒斯《安提戈涅》铸就超越功利福祉的欲望伦理准则；到《第二十卷：再临》更突破生理解剖二元论，借助一阶量词逻辑构造“男性全称有例外 vs 女性非全称（not-all）”的性化矩阵，区分受阉割限制的阳具享乐与无法言说的补充性女性/他者享乐。",
+          "workIds": [
+            "lacan:work:seminar-7",
+            "lacan:work:seminar-20",
+            "lacan:work:autres-ecrits"
+          ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "lacan:theme:mirror-stage",
+          "to": "lacan:theme:symbolic-unconscious",
+          "label": "秩序规训",
+          "note": "婴儿面向镜中影像建立的想象性二元自恋对立随时会爆发破坏性嫉妒，唯有第三方语言规则与“父之名”象征界介入才能打开主体间承认与言语通道。"
+        },
+        {
+          "from": "lacan:theme:symbolic-unconscious",
+          "to": "lacan:theme:real-object-a",
+          "label": "溢出转向",
+          "note": "早年假设能指链条足以穷尽无意识意义；从《第七卷》开始，拉康发现任何象征秩序在切割世界时必然留下不可被符号吞尽的创伤残余（Das Ding 与对象小 a），由是实在界取代象征界成为后半生核心。"
+        },
+        {
+          "from": "lacan:theme:real-object-a",
+          "to": "lacan:theme:sexuation-jouissance",
+          "label": "逻辑形式化",
+          "note": "面对难以言说的实在界享乐与大他者的根本匮乏（S(Ⱥ)），晚期拉康在《第二十卷》不再仅依赖悲剧神话或拓扑意象，而是诉诸逻辑数理量词形式化阐述“性化”与“没有性关系”。"
+        },
+        {
+          "from": "lacan:theme:symbolic-unconscious",
+          "to": "lacan:theme:sexuation-jouissance",
+          "label": "伦理重铸",
+          "note": "“无意识像语言一样构成”并非将人变成顺从社会法典的木偶——《第七卷》反过来追问主体如何穿过象征幻想与平庸善的安慰，承担起大他者缺失处的独特欲望伦理。"
         }
       ],
       "works": [
@@ -24584,46 +25595,346 @@ window.philosophyAtlasData = {
           ],
           "year": "1966",
           "maturity": "deep",
-          "description": "收录《作为我之功能形成者的镜像阶段》《无意识中文字的动因》等核心名篇，集中展示拉康的结构主义精神分析纲领。",
+          "description": "二十世纪法国结构主义与精神分析巅峰合集（近九百页）。经长期仅以年度研讨班口头授业后，拉康于 1966 年将自己自 1936 至 1966 年间最精炼、句法极具巴洛克张力的长篇论文与学术报告结集出版，涵盖《镜像阶段》《罗马报告》《无意识中文字的动因》《康德与萨德》及《主体的颠覆》等扛鼎之作。",
+          "attribution": "论文合集：收录拉康 1936–1966 年已刊与大会报告等 28 篇核心文稿（外加首篇 1955–1966《关于〈被窃的信〉的研讨班》及多篇串连短序）；1966 年由 François Wahl 促成于 Seuil 出版，Jacques-Alain Miller 编制著名《概念索引》",
+          "edition": "Seuil 1966 法文原版 pp. 1–924；Bruce Fink 英文全译本 Écrits（W. W. Norton 2006，边页精准标注 Seuil 原版页码 9–877）",
+          "source": "https://www.seuil.com/",
           "catalog": "https://plato.stanford.edu/entries/lacan/",
-          "readingNote": null,
+          "readingNote": {
+            "title": "全书导读：为什么拉康《文集》以极度晦涩的“巴洛克句法”写就？",
+            "summary": "拉康故意拒绝把精神分析写成清晰平滑的学术科普读物：正如他自称，“我的风格逼迫读者像在沙发上听见自己失言那样被迫停顿和重读”，让无意识的修辞阻断平滑想象。",
+            "location": "Écrits（Seuil 1966:9–877; Fink 2006:3–746）",
+            "closeReading": "切入近九百页的《文集》最妥当的读法是把握时间卷序而非死抠单句：1）开卷虽置放 1955 年写成、1966 年重定序的《关于〈被窃的信〉的研讨班》（演示纯能指链条的自动化逻辑如何支配爱伦·坡小说里的所有人物位置），紧接着其实按大致编年展开——从 1936/1949《镜像阶段》（想象界误认）、1953《罗马报告》（象征界宣言与回到弗洛伊德）、1957《文字的动因》（索绪尔公式倒转）、1960《主体的颠覆》（完整绘制双层“欲望图”）到 1963《康德与萨德》（从象征律揭开隐藏的超我施虐享乐）；2）必须警惕英文早期 Alan Sheridan 选译本（1977）仅收 9 篇且误译颇多，所有精读应当依据 Seuil 1966 原版页码或 Bruce Fink 2006 完整版。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Lacan §1–2",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              },
+              {
+                "label": "Éditions du Seuil",
+                "url": "https://www.seuil.com/"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "lacan:work:ecrits:sec:mirror-stage-essay",
               "kind": "chapter",
-              "name": "镜像阶段",
-              "title": "《文集》镜像阶段",
-              "location": "1949 年苏黎世大会报告",
-              "text": "剖析 6 至 18 个月婴儿面对镜中完形影像的欣喜认同，指出主体的自我形象从一开始就是外在的、虚构的并潜藏异化张力。",
+              "name": "《镜像阶段》（1949）·碎片身体、完形认同与自我的误认",
+              "title": "《文集·镜像阶段》（1949）·碎片身体、完形认同与自我的误认",
+              "location": "Écrits（Seuil 1966:93–100; Fink 2006:75–81）",
+              "text": "该篇重撰于 1949 年苏黎世第十六届国际精神分析大会（1936 年马里安巴初稿因遭欧内斯特·琼斯打断且手稿散佚）。拉康援引比较动物心理学与婴儿运动神经学指出，人类婴儿在 6 至 18 个月大时仍处于严重早产的神经运动协调无能（**碎片化身体体验**），却比黑猩猩更早且执迷地认出镜子里那个直立、匀称、仿佛掌握着自主统一的整体人形影像。婴儿在欢愉 jubilation 中向这个外在二维完形（Gestalt）纵身认同，借此提前虚构出统一“**我（Je / moi）**”的视觉原型。拉康由此发出致命一击：**“自我”（ego）自诞生第一秒起就建立在结构性的外在异化与误认（méconnaissance）之上**——它是主体把自己错当成镜中完美他人的凝固盔甲，内蕴着“你或是我”（tu es cela / 对竞争对手的嫉妒与偏执攻击性）之想象界死结，彻底颠覆了将“坚强自我”视为治疗目标的美国自我心理学。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/lacan/",
+              "readingNote": {
+                "title": "精读要点：拉康在《镜像阶段》第一段便针对萨特与笛卡尔亮出了怎样的反意识主体立场？",
+                "summary": "文章开宗明义宣告镜像阶段体验“把我们直接置于一切出自‘我思’（cogito）的哲学之对立面”，矛头既指笛卡尔，也直指当年风靡巴黎的萨特《存在与虚无》。",
+                "location": "Le stade du miroir（Seuil 93–100; Fink 75–81）",
+                "closeReading": "精读这篇仅 7 页却震动半世纪的短文应看清三层细节：1）**“镜子”绝不限物理玻璃**：任何照护者（母亲）的微笑呼应、同龄幼童的对称姿态或文化视觉形象，皆构成了令婴儿确立自身整体性“理想自我”（Ideal-Ich）的镜像；2）**“我（moi）”与“主体（sujet / $）”的严格区分**：在 1949 年版中拉康虽仍用 Je，但在随后的研讨班里愈加把“自我（ego / moi）”牢牢钉死在虚假自恋“想象界”的客体地位，而真正的无意识主体则是不断被语言切割且与自我水火不容的“说话主体”；3）**对阿尔都塞与巴特勒的直接激发**：1964 年阿尔都塞撰写《弗洛伊德与拉康》专论吸收此篇，进而在《意识形态国家机器》构造出主体与上帝/国家“大主体”的镜像对称询唤模式；巴特勒在《重要的身体》第 2 章（“女同性恋阳具”）亦重审这一形态学想象如何构成性别化身体图景。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Lacan §2.2",
+                    "url": "https://plato.stanford.edu/entries/lacan/"
+                  },
+                  {
+                    "label": "SEP · Louis Althusser §3.5",
+                    "url": "https://plato.stanford.edu/entries/althusser/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "lacan:work:ecrits:sec:rome-discourse",
+              "kind": "chapter",
+              "name": "《罗马报告》（1953）·空言、满言、符号律与“回到弗洛伊德”",
+              "title": "《文集·精神分析中言语与语言的功能与场域》（罗马报告，1953）·空言、满言与符号律",
+              "location": "Fonction et champ de la parole et du langage en psychanalyse（Seuil 1966:237–322; Fink 2006:197–268）",
+              "text": "1953 年随脱离巴黎精神分析学会（SPP）、创立法国精神分析学会（SFP）而作的纲领性长文（俗称《罗马报告》），正式竖起“回到弗洛伊德”大旗。拉康严厉斥责当时国际学界把精神分析矮化为“医学适应技术或观察动物行为式本能冲动”，重申弗洛伊德在《梦的解析》《笑话》《日常心理病理学》中最核心的发现——**精神分析自始至终只有唯一的媒介：病人的言语（parole）**！据此他借索绪尔与海德格尔（及随后列维-斯特劳斯《亲属关系的基本结构》象征交换法则）界定：**人在诞生之前就已经被姓名、血缘与语言律法（父之名）所等待**；治疗的任务并非靠分析家给患者硬灌“现实适应教育”，而是引导患者穿过自我虚荣辩解的“**空言**”（parole vide），触及与自身历史真理及大他者符号契约重新结盟的“**满言**”（parole pleine），甚至用**变长/断句式会谈**（scansion）主动打断空洞自欺。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/lacan/",
+              "readingNote": {
+                "title": "精读要点：从“黑格尔主奴承认”转向“列维-斯特劳斯象征契约”——《罗马报告》的思想转型",
+                "summary": "正是 1953 年这份报告完成了拉康从早期强调视觉镜像（1930s–40s）到全面拥抱索绪尔语言与列维-斯特劳斯结构人类学（1950s）的关键飞跃。",
+                "location": "Fonction et champ（Seuil 237–322；空言与满言 247–259；符号律 276–289）",
+                "closeReading": "精读这篇近八十页的大报告须注意三点：1）**“词是事物的谋杀”（le mot est le meurtre de la chose，Seuil 319）**：直接呼应科耶夫与黑格尔，象征语言一旦命名了世界，就直接取消了万物那粗糙混沌的直接物质性，同时却让已逝去的过往得以进入永恒象征记忆（如大象只在“大象”一词中才真正在人世永存）；2）**为何“变长疗程”（variable-length session）会惹恼 IPA 直至十年后将拉康除名？**：传统 50 分钟整点下课令强迫症患者算准时间在最后两分钟才吐出关键内容并安全脱身；拉康故意在病人刚道破关键口误或能指停顿时突兀“断句”结束会谈，把“时间本身”变成了切断自恋空言的解释性标点；3）**早晚期“满言”定位的变化**：后期《文集》与《讨论班》越来越认识到根本不存在完美治愈一切裂痕的“全满之言”，真理只能“半说”（mi-dire）。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Lacan §1 & §2.1",
+                    "url": "https://plato.stanford.edu/entries/lacan/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "lacan:work:ecrits:sec:instance-of-letter",
+              "kind": "chapter",
+              "name": "《文字的动因》（1957）·颠覆索绪尔公式 $S/s$、隐喻与转喻",
+              "title": "《文集·无意识中文字的动因，或弗洛伊德以来的理性》（1957）·颠覆索绪尔与隐喻/转喻",
+              "location": "L'instance de la lettre dans l'inconscient（Seuil 1966:493–528; Fink 2006:412–441）",
+              "text": "这篇应巴黎高师文学系学生之邀所作的名篇，堪称结构主义精神分析最精密的方法论结晶。拉康将索绪尔《教程》中表示能指与所指和谐闭合的椭圆符号图彻底倒转并拆去外框与双向箭头，写下标志性公式 **$\\frac{S}{s}$**——大写的**能指**（Signifiant）悬于隔绝栏上方，小写且不断滑移的**所指**（signifié）被压抑在栏下！借两个一模一样却门牌写着“男”和“女”的双生厕所门漫画（“尿的隔离”），他幽默拆破能指从不忠实反映现成客观本质，反而是能指在物质层面的差异排版直接生产出了性别隔离的心理现实！随后结合雅各布森失语症研究，将弗洛伊德《梦的解析》第 6 章两大梦工作严格翻译为能指链的双重运算：**转喻（métonymie ＝ 移置）**是能指沿着句段水平链条永不停歇的邻接滑动（精准对应永远逃避真正满足对象、不断追逐下一个替身的**欲望**）；**隐喻（métaphore ＝ 凝缩）**则是一个能指跨越横杠替代另一个能指并强行劈出新意义火花（精准对应产生心理症状或“父之名”压抑机制的创造性瞬间）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/lacan/",
+              "readingNote": {
+                "title": "精读要点：拉康为什么敢于把索绪尔的“能指/所指并置”改成“能指绝对统治所指”？",
+                "summary": "在索绪尔那里意义好歹还有纸片正反两面粘连；在拉康这里，意义（所指）像沙子一样在横杠下不停漂移，偶尔才会被“缝合点”勉强钉住一瞬。",
+                "location": "L'instance de la lettre（Seuil 493–528；男/女门牌 499–500；隐喻/转喻公式 515–518）",
+                "closeReading": "精读这篇经典短论必须厘清三个极具杀伤力的公式：1）**对“我思故我在”的残酷戏仿（Seuil 517）**：“我在我不思考之处，故我思在我不在之处”（Je pense où je ne suis pas, donc je suis où je ne pense pas）——笛卡尔以为“思考的我”和“存在的我”严丝合缝重合；拉康证明真正代表我存在真相的无意识主体，恰恰藏在意识理智一不留神卡壳走神的口误、梦境和症状裂缝里；2）**“缝合点”（point de capiton）**：如果所有所指都在能指链下无限滑走，岂不是人人都陷入精神分裂妄想？正是借“缝合点”（就像家具匠在软垫正反面打扣把内衬钉死），关键主能指（如父之名或核心政治能指）暂时把漂流的意思链条向回锚定，造就看似稳定的人格秩序；3）**德里达后来的质疑（《真理的投递者》）**：德里达虽受拉康启发，却质疑他把能指和“文字（lettre）”之不可分割与完整到达目的地过度神圣化了。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Lacan §2.1 & §2.3",
+                    "url": "https://plato.stanford.edu/entries/lacan/"
+                  },
+                  {
+                    "label": "IEP · Literary Theory §5",
+                    "url": "https://iep.utm.edu/literary/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "lacan:work:ecrits:sec:subversion-subject",
+              "kind": "chapter",
+              "name": "《主体的颠覆》（1960）·“欲望图”、需要/要求/欲望与划杠主体",
+              "title": "《文集·主体的颠覆与弗洛伊德无意识中的欲望辩证法》（1960）·“欲望图”与划杠主体",
+              "location": "Subversion du sujet et dialectique du désir（Seuil 1966:793–827; Fink 2006:671–702）",
+              "text": "作于 1960 年鲁瓦约蒙（Royaumont）国际哲学家大会的这篇巅峰长文，正面把黑格尔《精神现象学》“自我意识与主奴辩证法”放在精神分析解剖台上彻底改造。拉康批判哲学史总以为“存在与知识”能在绝对知识中闭环和解，随即借由四步递进绘制了著名的双层**欲望图**（Graph of Desire）：人类婴儿最初只是生理**需要**（besoin，如饥渴求乳），但一经必须大哭叫喊着向大他者（父母/语言系统）开口求救，需要便瞬间被扭曲为面向爱的**要求**（demande——要求的不只是面包，更是要求大他者“无条件证明你爱我”）；纵使面包喂饱了物理饥饿，那永远无法被任何具体礼物填满的“无条件爱的残余”便溢裂为**欲望**（désir）！因为语言库（大他者 $A$）本身亦缺乏一个能担保整个语言体系真实可信的“大他者的大他者”（即 **$S(\\not{A})$**，大他者的匮乏能指），人类主体不可避免地成为被语言劈裂、永久承受存在匮乏的**划杠主体（$\\not{S}$）**，只能依凭幻想公式（$\\not{S} \\diamond a$）守住一缕欲望位置。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/lacan/",
+              "readingNote": {
+                "title": "精读要点：读懂拉康最著名却常被简化的口号——“人的欲望就是大他者的欲望”的双重语法",
+                "summary": "法文“le désir de l'homme est le désir de l'Autre”特意利用所有格的双关义：既指你“渴望大他者渴望你”，又指你“从大他者所在的位置借来并被规定了何谓值得渴望”。",
+                "location": "Subversion du sujet（Seuil 793–827；黑格尔批判 795–803；欲望图四阶 805–818）",
+                "closeReading": "精读这篇鲁瓦约蒙哲学对话录能直接看出拉康既师法黑格尔又彻底叛离黑格尔之处：1）**针对黑格尔“主奴和解”的截断**：科耶夫式黑格尔假定奴隶经过历史劳动终究能把主人的承认夺回并实现圆满“绝对知识”；拉康却指明，语言与无意识决定了欲望永远存在一道无法填平的结构差额（永远追问“大他者到底要我怎么样？Che vuoi?”），所以绝对知识不过是哲学家把自身想象性完整幻觉投射给历史的幻想；2）**需要（need）—要求（demand）—欲望（desire）三阶公式**：需求可以被具体食物满足，要求渴望无条件的爱（所以哪怕给你糖果你依然在闹），欲望则是“要求减去需求后剩下来的不可归零差额”，正是这个无法封口的空白驱动着人类的全部创造、焦虑与政治渴望。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Lacan §2.2–2.3",
+                    "url": "https://plato.stanford.edu/entries/lacan/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "lacan:work:seminar-7",
           "title": "讨论班第七卷：精神分析的伦理学",
-          "aliases": [],
+          "aliases": [
+            "Le Séminaire, Livre VII: L'éthique de la psychanalyse",
+            "The Ethics of Psychoanalysis"
+          ],
           "year": "1959–1960/1986",
-          "maturity": "guided",
-          "description": "借索福克勒斯《安提戈涅》剖析超越功利计算的悲剧欲望伦理，提出名言“不要在你的欲望上让步”。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "拉康整个思想轨迹公认的重大转折之卷（1959–1960 年在圣安娜医院讲授，1986 年由米勒整理初版）。针对亚里士多德至善幸福论、功利主义“物尽其用”服务伦理以及康德纯形式绝对命令，拉康引入游离于符号语言之外的失落实在界核心“物”（Das Ding），拆解超越适度快乐原则的暴力过剩“享乐”（jouissance），并在压轴重读索福克勒斯《安提戈涅》时掷出震动当代伦理学的核心准则——“不要在你的欲望上让步”。",
+          "attribution": "年度口授讨论班整理本（1959–1960 学年圣安娜医院讲授，Jacques-Alain Miller 据速记校订，1986 年 Seuil 初版）",
+          "edition": "共二十四讲（1959 年 11 月–1960 年 7 月）；Seuil 1986 法文版；Dennis Porter 英译（W. W. Norton 1992:1–325）",
+          "source": "https://www.seuil.com/",
+          "catalog": "https://plato.stanford.edu/entries/lacan/",
+          "readingNote": {
+            "title": "全卷导读：为什么从《第七卷》起，“语言学结构主义者拉康”悄悄蜕变成了“实在界与悲剧伦理的思想家”？",
+            "summary": "整个五十年代拉康把一切无意识希望押在“能指替换与象征承认”上；而《第七卷》突然盯住了语言网络内部永远围着打转却绝对抓不住、一碰就令人毁灭的那块空心实在界“物”（Das Ding）。",
+            "location": "Seminar VII（Porter 1992:1–325）",
+            "closeReading": "全卷结构呈现严谨的三段式伦理爆破：前八讲（Chs. I–VIII）借弗洛伊德早年未刊手稿《科学心理学大纲》与康德《实践理性批判》发掘出“道德律”底下暗涌的“物”（Das Ding）与施虐享乐，彻底动摇“康德式义务毫无病理兴趣”的假象（日后发展为 1963《康德与萨德》）；中段（Chs. IX–XVI）重新定义**升华**（sublimation）并非高雅回避性欲，而是“把一个平凡经验对象抬举到‘物’的崇高空位”（如宫廷爱情诗将贵妇神化为不可触及的绝对冷峻他者）；最后六讲（Chs. XIX–XXIV）聚焦《安提戈涅》悲剧美学，向世俗安乐与心理适应主义宣战，追问分析家在面对病人绝望欲望时所担负的悲剧伦理。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Lacan §1 & §2.4",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              },
+              {
+                "label": "Éditions du Seuil",
+                "url": "https://www.seuil.com/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "lacan:work:seminar-7:sec:das-ding-sublimation",
+              "kind": "chapter",
+              "name": "第 4–6, 9–12 讲·“物”（Das Ding）、道德律与享乐的深渊",
+              "title": "《讨论班第七卷》第 4–6, 9–12 讲·“物”（Das Ding）、道德律与享乐的深渊",
+              "location": "Chs. IV–VI（Porter 1992:43–86）& Chs. IX–XII（115–164）",
+              "text": "针对亚里士多德以来将伦理学简化为“寻找至善与适度幸福”的古典传统，拉康从弗洛伊德 1895 年手稿抽取出一个震撼哲学术语——**物（Das Ding / the Thing）**：不同于可以被语言特征辨认并彼此交换的世间普通对象（die Sache），Das Ding 是主体在诞生之初进入语言前便被结构性排斥的绝对他者与原初空白核心——它作为“从未真正拥有却永远被感官寻觅的失落客体”，迫使整套快乐原则一边用能指幻象环绕着它安全旋转（保持刚好不至于毁灭的距离），一边又隐隐在禁忌深渊中诱惑人越界。第 6 讲《论道德律》遂惊世骇俗地将康德《实践理性批判》与萨德侯爵并置：康德驱逐一切经验幸福与同情感受、只留下毫无内容却绝对强迫的普遍道德命令，其实正以纯形式法则的崇高面貌逼近了冷酷要求彻底牺牲世俗福祉的“物”与过剩**享乐**（jouissance——那种既令人快感爆裂又令人痛楚撕裂的逾越快感）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/lacan/",
+              "readingNote": {
+                "title": "精读要点：从“陶工制造花瓶”之喻看拉康如何界定艺术升华与实在界“虚无”的关系",
+                "summary": "陶工用泥土捏出一个花瓶，花瓶真正的用处和魅力并不在泥土墙壁本身，而在于它亲手围绕并雕琢出来的那个中央“虚空（emptiness）”。",
+                "location": "Chs. IV–VI（Das Ding & Moral Law, Porter 43–86）& Ch. IX（Porter 115–127）",
+                "closeReading": "精读本组讲次要注意三项核心概念精确区分：1）**快乐原则（Lustprinzip）vs 享乐（jouissance）**：人们常以为拉康讲“享受”就是开心；恰好相反！在拉康后期语义里，“快乐原则”恰好是一个用来限制刺激、保护主体的安全稳压阀（只容许适度欢愉），而“享乐（jouissance）”则是冲破这一阈值、在极度痛苦和狂迷越界中违逆自身利益的死驱力快感；2）**“花瓶围绕虚无创造意义”（Ch. IX, Porter 120–122）**：借鉴海德格尔《物》（Das Ding，壶中之空），拉康指出一切宗教、艺术与科学能指系统，归根到底都是在围绕着“物（Das Ding）”那不可填充的实在界空洞编织形式边缘；3）**《康德与萨德》的逻辑铺垫**：康德把病理学私欲全数扫地出门，恰似萨德的施虐主角宣布自己成了冷酷“自然破坏律”的无私纯工具——二者同样揭穿了超我道德律背后潜在的非人格暴虐。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Lacan §2.1 & §2.4",
+                    "url": "https://plato.stanford.edu/entries/lacan/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "lacan:work:seminar-7:sec:antigone-desire-ethics",
+              "kind": "chapter",
+              "name": "第 19–21, 24 讲·“生死两死之间”的安提戈涅与“不要在欲望上让步”",
+              "title": "《讨论班第七卷》第 19–21, 24 讲·“生死两死之间”的安提戈涅与“不要在欲望上让步”",
+              "location": "Chs. XIX–XXI（Porter 1992:243–287）& Ch. XXIV（311–325）",
+              "text": "全卷最震撼人心的华彩段落转向索福克勒斯悲剧《安提戈涅》。拉康否决把安提戈涅简单解读为“反对专制政治的传统宗教卫道士”——在城邦国王克瑞翁（代表世俗福祉计算与商品“服务”政治）的禁令面前，安提戈涅明明知晓反抗必死无疑且毫无现实功利收益，却执意要以尘土覆埋兄长波吕涅克斯的尸身。只因“兄弟不可再得，他是我的兄长（即那个在语言之外不可代替的纯粹存在事实）”，安提戈涅主动踏入了拉康著名的**“两死之间”（entre-deux-morts）**地带：肉体尚未停止呼吸，却已被彻底剥离一切世俗社会关系与活人名分而宣告“象征死亡”，在绝境坟墓口绽放出令观众既战栗又迷醉的纯粹悲剧光辉！第 24 讲《伦理学的悖论》据此立下精神分析唯一绝对的伦理诘问：**“你是否曾按照那居住在你之内的欲望行事？”**（As-tu agi conformément au désir qui t'habite?），揭露真正令人悔恨的罪责（faute）绝非触犯世俗规条，恰恰是出于怯懦舒适而在自己的欲望上做了让步（céder sur son désir）。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/lacan/",
+              "readingNote": {
+                "title": "精读要点：彻底辨明“不要在你的欲望上让步”绝不是鼓励纵欲或随心所欲消费",
+                "summary": "平庸大众消费与功利算计正属于“在欲望上让步”的怯懦妥协——安提戈涅的“不让步”指向的是甘愿付出象征死亡代价也绝不背叛存在根底的决绝。",
+                "location": "Chs. XIX–XXI（Porter 243–287）& Ch. XXIV（Porter 311–325，尤 314, 319–321）",
+                "closeReading": "精读第 19–24 讲在当代政治哲学（齐泽克、巴迪欧、巴特勒《安提戈涅的主张》）中激起巨大回响，须防两项常见误读：1）**“两死之间”（Porter 270–283）的精准内涵**：第一重死是生物肉体断气，第二重死是象征秩序里的抹除或安葬；悲剧英雄（及萨德笔下受尽永生苦刑的受难者）恰恰站在一死之后另一死尚未合拢的裂隙里，揭穿社会法则本身也只是建基在暴力排斥之上的虚妄；2）**“不要在欲望上让步”的悖论**：拉康从未替任何人颁布“放纵本能”的执照（欲望本身恰恰是受限于象征裂隙、与“轻易找东西消遣满足的需要/要求”死磕的对头），而是在警示无论左翼还是右翼治疗师（如美国自我心理学承诺“让你开心适应幸福生活”），任何以“社会和谐与现世幸福（service des biens）”安抚受苦者的承诺都是伦理背叛。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Lacan §2.4",
+                    "url": "https://plato.stanford.edu/entries/lacan/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "lacan:work:seminar-11",
           "title": "讨论班第十一卷：精神分析的四个基本概念",
           "aliases": [
-            "精神分析的四个基本概念"
+            "精神分析的四个基本概念",
+            "Le Séminaire, Livre XI: Les quatre concepts fondamentaux de la psychanalyse"
           ],
           "year": "1964/1973",
+          "maturity": "deep",
+          "description": "拉康学术与理论生涯重大剧变的见证（1964 年开讲，1973 年由米勒最先整理刊行，成为《讨论班》系列问世的第一卷）。1963 年遭国际精神分析学会除名“绝罚”后，拉康自比被犹太会堂逐出的斯宾诺莎，移师巴黎高等师范学院并在阿尔都塞等大批年轻哲学学徒簇拥下重塑“无意识、重复、移情、驱力”四大基石，并深挖作为实在界视域陷阱的“凝视”及主体生成双机制“异化与分离”。",
+          "attribution": "年度口授讨论班整理本（1964 年 1–6 月巴黎高等师范学院讲授；Jacques-Alain Miller 校订于 1973 年 Seuil 首刊）",
+          "edition": "共二十讲；Seuil 1973 法文版；Alan Sheridan 英译（W. W. Norton 1977:1–290）",
+          "source": "https://www.seuil.com/",
+          "catalog": "https://plato.stanford.edu/entries/lacan/",
+          "readingNote": {
+            "title": "全卷导读：迁入巴黎高师与面对庞大年轻哲学听众后，拉康如何彻底革新自己？",
+            "summary": "从 1953–1963 在圣安娜医院面向临床医师讲课，转向 1964 年在高师面向阿尔都塞门生、福柯、德勒兹与巴迪欧一辈的哲学听众，拉康正式从临床弗洛伊德注疏者蜕变为自成体系的“拉康派”哲学巨擘。",
+            "location": "Seminar XI（Sheridan 1977:1–290）",
+            "closeReading": "全卷结构紧扣“断裂与重生”：第 1 讲《绝罚》冷静交代遭 IPA 剥夺资格后“精神分析究竟算不算一门科学”的根基叩问；第 2–5 讲借亚里士多德 *tyche*（随机撞见实在创伤的“遇合”）与 *automaton*（能指链机械重复）区分重铸“无意识与重复”；第 6–9 讲献给整个艺术史与视觉文化研究界影响深远的《眼与凝视的分裂》；第 10–15 讲剖析移情（作为“被预设知道的主体”）与“绕着对象小 a 转一圈又落空回返”的驱力回路；第 16–18 讲则以数学逻辑集合论图解主体的诞生物语——“异化”（要钱还是要命）与“分离”（在大他者匮乏裂缝中接过欲望）。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Lacan §1 & §2.2",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              },
+              {
+                "label": "IEP · Literary Theory §5",
+                "url": "https://iep.utm.edu/literary/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "lacan:work:seminar-11:sec:four-concepts-gaze",
+              "kind": "chapter",
+              "name": "第 1–9 讲·“绝罚”、创伤遇合与“眼与凝视的分裂”",
+              "title": "《讨论班第十一卷》第 1–9 讲·“绝罚”、创伤遇合与“眼与凝视的分裂”",
+              "location": "Chs. I–IX（Sheridan 1977:1–119；尤其《图克与自动机》53–64；《眼与凝视》67–119）",
+              "text": "第 1–5 讲从被 IPA 逐出教会般的“绝罚”（excommunication）出发，打破把“无意识”误当成地窖里堆满本能潜流储藏室的图像，界定无意识具有**脉冲式的“开合张闭”时间结构**——只在滑移错漏中闪现即隐，而**实在界**正作为永远“总是落空却又重返同一地点”的创伤性随机撞击（*tyche*）撕开自动重复的符号网格。随后第 6–9 讲结合萨特“他人目光”与梅洛-庞蒂晚期《可见的与不可见的》，做出著名的**眼（eye）与凝视（gaze）的分裂**（Chs. VI–IX, Sheridan 67–119）：在笛卡尔透视几何学中，观看者仿佛站在金字塔顶点主宰一切视野；然而拉康以荷尔拜因名画《大使们》前景那团令人不安的斜向歪像（anamorphosis）为例——只有当你放弃正面俯瞰特权、侧身退走回望的一刹那，那团模糊污迹才显形为一颗逼视着你的**死人骷髅**！“**我看，只在一点上看；但在我的实存中，我四面八方都在被看着。**”（Sheridan 72）“凝视”根本不属于主体的眼睛，它是外在世界回望我、把我钉入画面成为一个被盯住之污点（tache）的**对象小 a**。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/lacan/",
+              "readingNote": {
+                "title": "精读要点：区分“萨特的他人注视”与“拉康把《大使们》歪像骷髅拆解为‘对象小 a’”",
+                "summary": "萨特笔下的目光还停留在另一个活人窥视我时产生的羞耻交互；拉康把凝视彻底去主体化——甚至一只漂浮海上的沙丁鱼罐头在阳光反光下也在“看着”年轻拉康，暴露了主体并非视野中心。",
+                "location": "Chs. VI–IX（Sheridan 67–119；沙丁鱼罐头 95；《大使们》85–90, 92）",
+                "closeReading": "精读第 6–9 讲可以清晰看清二十世纪法国视觉与空间理论的三代交接：1）**对梅洛-庞蒂与萨特的双重吸收改造**：拉康明确在 Ch. VI–VII 致敬刚刚去世的挚友梅洛-庞蒂遗著《可见的与不可见的》，称赞他揭破了“看见”远比主客几何光学更为原初的肉身世界缠绕，但拉康随即反问——梅洛-庞蒂仍旧保留了温柔诗意的互惠交融，却漏掉了驱力与阉割的那根锋利倒刺，即在看似完满视野里那一块彻底抗拒看清并直指我自身必死匮乏的**歪像盲点（凝视作为对象小 a）**；2）**从电影理论到当代视觉政治**：后世 Laura Mulvey、Joan Copjec 与齐泽克皆从此四讲汲取核心概念，须留意拉康本人的“凝视”首先不属于掌握权力的监控摄像头或男权主体（那属于萨特或福柯全景敞视），而是**视野之中反过来令观看者自身失衡颤栗的对象侧缺口**。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Lacan §2.1 & §2.4",
+                    "url": "https://plato.stanford.edu/entries/lacan/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "lacan:work:seminar-11:sec:alienation-separation",
+              "kind": "chapter",
+              "name": "第 16–17 讲·强迫选择 *vel*、象征异化与在匮乏裂缝中分离",
+              "title": "《讨论班第十一卷》第 16–17 讲·强迫选择 vel、象征异化与在匮乏裂缝中分离",
+              "location": "Chs. XVI–XVII（Sheridan 1977:203–229）",
+              "text": "在全卷逻辑学高峰第 16–17 讲，拉康彻底丢掉早年带黑格尔心理学色彩的叙事，改用集合论的相交椭圆模型刻画人类主体诞生的两大逻辑操作：**异化（aliénation）**与**分离（séparation）**。异化并非丧失了某个原本自足的纯净自我，而是一个由强迫逻辑连词 **vel** 支配的假选择，犹如强盗威胁“**要钱还是要命！**”（La bourse ou la vie!，Sheridan 212）：如果选钱，你连命带钱一起丢光；如果你选命，你只保住了一具被抽去钱包（意义被大他者剥夺）的残缺之命！同理，主体被迫进入“存在（being）”与“意义/大他者（meaning / Other）”之间的抉择：拒绝语言就会跌入疯癫无意义，接受语言进入象征界则必定丧失直接圆满“存在”，沦为被首个主能指 $S_1$ 劈成残缺且在意义链中隐没的**衰退主体（aphanisis）**。然而人并未死锁在象征奴役里——**分离**随即在两个集合的重叠**匮乏交集**处诞生：幼儿突然发觉表面全能的大他者（父母、语言、律法）自身也有吞吞吐吐无法回答“为什么要求我这样？”的裂缝与**大他者自身的匮乏**；主体恰恰把自己的必死匮乏叠映进大他者的缺失空洞中，借由认出大他者的不完整而抽身剥离出一丝属于自己的欲望空间与对象小 $a$。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/lacan/",
+              "readingNote": {
+                "title": "精读要点：为什么说拉康绝非“一切皆由大他者决定的绝望结构主义者”？——关键就在“分离（separation）”",
+                "summary": "许多批评者（包括早期部分马克思主义者或德勒兹《反俄狄浦斯》）只盯着第 16 讲的“象征异化”却看漏了第 17 讲的“分离”——大他者自己也是千疮百孔、残缺不全的。",
+                "location": "Ch. XVI Alienation (203–215) & Ch. XVII Separation / Aphanisis (216–229)",
+                "closeReading": "精读这两讲对于把握拉康与马克思、阿尔都塞及德勒兹的分际至关重要：1）**对马克思与自由主体的双重改写**：异化不是悲叹某个前语言的完整“原始真实自我”被异己社会拐跑了——在选入语言（$S_1 - S_2$）之前根本就没有主体存在，唯有进入异化的“缺损之选”，主体才第一次作为“缺少存在的一道空位”降生（“您的自由还是您的生命？”——选“自由”立刻被杀，选“生命”只活在无自由的奴役里）；2）**分离如何开启政治与伦理的主动性？**：儿童不再只问大他者“你想要我做什么（好去讨好你）？”，而是借着追问“他说这些话的同时到底**缺少**什么？如果我彻底消失了他会怎么样？”，刺破大他者全能假象，以此把主体自身从窒息性的母/社会要求吞并中撕裂解放出来；德勒兹与加塔利在《反俄狄浦斯》既吸收了这一无主体裂隙动力，又质疑拉康终究在“对象小 $a$”身上保留了缺失阴影。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Lacan §2.2–2.3",
+                    "url": "https://plato.stanford.edu/entries/lacan/"
+                  },
+                  {
+                    "label": "SEP · Gilles Deleuze",
+                    "url": "https://plato.stanford.edu/entries/deleuze/"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "lacan:work:seminar-20",
+          "title": "讨论班第二十卷：再临（Encore）",
+          "aliases": [
+            "Le Séminaire, Livre XX: Encore",
+            "On Feminine Sexuality: The Limits of Love and Knowledge"
+          ],
+          "year": "1972–1973/1975",
           "maturity": "guided",
-          "description": "系统重释无意识、重复、移情与驱力四大概念，并围绕“凝视”与“对象小 a”展开对实在界的深入分析。",
-          "readingNote": null,
+          "description": "拉康晚期转向数理逻辑形式化与女性主义大争辩的核心研讨班（1972–1973 年开讲于法学院，1975 年 Seuil 初版，英译 Bruce Fink 1998）。全卷以极富挑衅性的逻辑量词构造“性化公式”（formulas of sexuation），大胆提出“没有性关系（il n'y a pas de rapport sexuel）”“女人（作为全称普遍类）不存在（La femme n'existe pas）”，并以基督教神秘主义圣女特蕾莎塑像剖解溢出阳具能指统治的补充性“他者/女性享乐”。",
+          "attribution": "年度口授讨论班整理本（1972–1973 学年，Jacques-Alain Miller 校订于 1975 年 Seuil 刊行）",
+          "edition": "共十一讲；Seuil 1975 法文版；Bruce Fink 英译（W. W. Norton 1998）",
+          "source": "https://plato.stanford.edu/entries/lacan/",
+          "readingNote": {
+            "title": "全卷导读：如何不被挑衅性口号“女人不存在”与“没有性关系”彻底误导？",
+            "summary": "这两句震耳欲聋的断言绝不是否定生理女性的存在或肉体欢愉；拉康借助数理逻辑证明“一切欲望与语言皆无从写成完美互补和谐的二元比例公式”。",
+            "location": "Seminar XX Encore（1972–1973/1975; Chs. I, VI–VII 性化表）",
+            "closeReading": "读《再临》需用一阶谓词逻辑而非日常直觉去破译两张著名的“性化矩阵”（Table of Sexuation, Ch. VII）：1）**“男性立场（全称 + 至少一例例外）”**：左边全部受阉割法则（阳具能指 $\\Phi x$）制约，却正靠预设存在“至少一个不受阉割的原始神话父权例外”（$\\exists x \\neg \\Phi x$）才闭合为一套自欺封闭的“全称整体”（All）；2）**“女性立场（非全称 + 无例外）”**：右边没有任何存在者能逃出语言法则（不存在不受限制的“女皇例外”），却又绝不能全盘被阳具能指包圆——即处于逻辑上开放、不可总计的“**非全称（pas-tout / not-all）**”状态！正因为没有一个单一普遍的能指能统括“大写的女人（La femme）”，女人作为封闭本质类才“不存在”，这也赋予女性位置突破阳具有限享乐而触及无限补充享乐（与波罗米结拓扑）的颠覆潜能，并深刻影响了伊里加雷、克里斯蒂娃与巴特勒的激进性别论争。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Lacan §2.3–2.4",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              },
+              {
+                "label": "SEP · Continental Feminism",
+                "url": "https://plato.stanford.edu/entries/femapproach-continental/"
+              }
+            ]
+          },
+          "sections": []
+        },
+        {
+          "id": "lacan:work:autres-ecrits",
+          "title": "其他文集",
+          "aliases": [
+            "Autres écrits"
+          ],
+          "year": "2001",
+          "maturity": "guided",
+          "description": "拉康逝后二十年由米勒整理出版的重大书面文献补编（Seuil 2001，pp. 1–614），囊括未收入 1966 年《文集》之全部重要已刊论著：包括早年百科全书长文《家庭情结》（1938）、《战后英国精神病学》（1947）、结构转向期论《拉康致巴黎学生/弗洛伊德学派创立书》（1964），以及晚年极其深奥的《L'étourdit》（1972）、《电视》（Télévision, 1974）与论乔伊斯结（1975–1979）。",
+          "attribution": "身后书面文稿补编合集（收录 1938–1980 年单行小册、期刊序跋与访谈文本，Jacques-Alain Miller 编订，2001 年 Seuil 初版）",
+          "edition": "Seuil 2001 法文精装版（614 页）；英译散见 Norton 刊《Television: A Challenge to the Psychoanalytic Establishment》(1990) 等",
+          "source": "https://www.seuil.com/",
+          "readingNote": {
+            "title": "导读：补齐《文集》之外“早年出发点（1938）”与“晚年《电视》/拓扑学冲刺（1970s）”的两端拼图",
+            "summary": "若只读 1966 年《文集》，很容易停在“索绪尔结构主义者拉康”的定格画面；《其他文集》恰恰完整呈现他 1966 年以后向数学拓扑与实在界伦理纵深推进的十余年。",
+            "location": "Autres écrits（Seuil 2001:23–84 家庭情结；449–495 L'étourdit；509–545 电视）",
+            "closeReading": "此卷内两篇最值得哲学读者优先定位的坐标文稿是：1）**《家庭情结》（1938, pp. 23–84）**：当年拉康尚受迪尔凯姆社会学与科耶夫启发撰写给《法国百科全书》，早早从现代核心家庭父权衰落切入“自我与侵犯性”机制，预示了镜像阶段；2）**《电视》（1974, pp. 509–545）**：拉康面对法国电视台镜头用最凝练又最锐利的格言回应米勒提问（开篇即抛名句“我总是说出真理，只是无法说尽全部——因为词语根本不够用”），集中拆解精神分析“伦理即说清自身欲望”如何直面资本主义加速与科学物化。",
+            "sources": [
+              {
+                "label": "SEP · Jacques Lacan §1 & Bibliography",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              },
+              {
+                "label": "Éditions du Seuil",
+                "url": "https://www.seuil.com/"
+              }
+            ]
+          },
           "sections": []
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "leibniz",
@@ -25792,17 +27103,72 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "language",
       "maturity": "deep",
-      "summary": "结构人类学创始人。列维-斯特劳斯把索绪尔与雅各布森的音位学方法引入人类学，揭示亲属婚姻交换、图腾分类与神话叙述背后普遍潜藏的二元对立与无意识心智结构，由此引发了 1960 年代席卷法国哲学界的结构主义思潮。",
-      "source": "https://plato.stanford.edu/entries/structuralism/",
+      "summary": "结构人类学创始人，二十世纪中期法国结构主义思潮的总开关。原本习哲学的列维-斯特劳斯经巴西原住民田野调查及流亡纽约时与罗马·雅各布森的合作，果断把索绪尔与布拉格学派的音位二元对立方法移植到亲属婚姻制度、图腾分类与南美神话之中；在《亲属关系的基本结构》《结构人类学》与《野性的思维》里，他系统推翻了殖民人类学的“前逻辑原始心态”偏见与萨特存在主义主体至上论，宣称人文科学的最终目标不是建构主体人，而是“消解人”，以揭示跨越文明的普遍无意识心智结构。",
+      "scopeNote": "列维-斯特劳斯横跨百年的著作脉络清晰展现结构方法从亲属制向神话学及文化批判的纵深演进：① **哲学训练、巴西田野与纽约结构流亡期（1935–1948）**：早年取得巴黎高师哲学教师资格后赴圣保罗大学任教，深入巴西亚马逊与马托格罗索采集博罗罗（Bororo）、卡杜维欧（Caduveo）与南比克瓦拉（Nambikwara）田野资料；二战流亡纽约期间在自由高等研究院结识罗马·雅各布森与超现实主义流亡艺术家，确立音位学人类学转向，1948 年答辩完成里程碑国家博士论文《亲属关系的基本结构》（1949 初版，1967 Mouton 增补二版序）；② **学术建制化与方法宣言期（1950–1962）**：撰 UNESCO 名篇《种族与历史》（1952）、旅纪哲思经典《忧郁的热带》（1955）、核心方法文集《结构人类学》（1958，1973 年另出《结构人类学 II》），并于 1959 年就任法兰西公学院首任“社会人类学讲席”，在 1962 年出版奠定“修补匠”方法并正面批驳萨特《辩证理性批判》的《野性的思维》；③ **巨型四卷本《神话学》（Mythologiques, 1964–1971）与晚年回响期（1973–2009）**：依次刊行《生食与熟食》（1964）、《从蜂蜜到烟灰》（1966）、《餐桌礼仪的起源》（1968）与《裸人》（1971），以音乐赋格结构横穿南北美洲 813 则神话及其千余变体，1973 年当选法兰西学术院院士，晚年继续写出《面具之道》《嫉妒的制陶女》及《看·听·读》等美学文化反思著作。",
+      "source": "https://iep.utm.edu/philosophy-of-anthropology/",
+      "additionalSources": [
+        {
+          "label": "Collège de France · 社会人类学讲席官方档案",
+          "url": "https://www.college-de-france.fr/fr/chaire/claude-levi-strauss-anthropologie-sociale-chaire-statutaire"
+        },
+        {
+          "label": "Académie française · 列维-斯特劳斯院士传记与著作表",
+          "url": "https://www.academie-francaise.fr/les-immortels/claude-levi-strauss"
+        },
+        {
+          "label": "SEP · Social Ontology（社会本体论与结构规则评析）",
+          "url": "https://plato.stanford.edu/entries/social-ontology/"
+        },
+        {
+          "label": "SEP · Jacques Derrida（德里达解构《忧郁的热带·书写课》）",
+          "url": "https://plato.stanford.edu/entries/derrida/"
+        },
+        {
+          "label": "IEP · Literary Theory §5 Structuralism",
+          "url": "https://iep.utm.edu/literary/"
+        }
+      ],
+      "corpus": {
+        "note": "法文权威原版以巴黎 Plon 出版社“人类地球”（Terre Humaine）等系列（《忧郁的热带》《结构人类学 I–II》《野性的思维》《神话学》四卷本）及 PUF / Mouton《亲属关系的基本结构》（1949 初版，1967 附新版长序修订本）为主，2008 年（百岁寿辰之际）伽利玛七星文库（Bibliothèque de la Pléiade）更打破生前惯例收录其《全集选辑》（Œuvres）。英译通行 James Harle Bell / John Richard von Sturmer / Rodney Needham 译《亲属关系的基本结构》（Beacon 1969）、John & Doreen Weightman 译《忧郁的热带》与《神话学》四卷、Claire Jacobson / Brooke Grundfest Schoepf 译《结构人类学》（Basic Books 1963）及 George Weidenfeld / Chicago UP 1966 版《野性的思维》。中文通行周昌忠、李幼蒸、陆晓光、王志明等译本。（注：SEP 原《Structuralism》词条现已下架返回 404，哲学百科基准请参 IEP《Philosophy of Anthropology》《Literary Theory》及法兰西公学院/学术院官方文献。）",
+        "references": [
+          {
+            "label": "IEP · Philosophy of Anthropology（结构主义人类学专节）",
+            "url": "https://iep.utm.edu/philosophy-of-anthropology/"
+          },
+          {
+            "label": "Collège de France · 社会人类学讲席",
+            "url": "https://www.college-de-france.fr/fr/chaire/claude-levi-strauss-anthropologie-sociale-chaire-statutaire"
+          },
+          {
+            "label": "Basic Books 1963 · Structural Anthropology 英译全文 PDF",
+            "url": "https://subpixel.space/uploads/Levi-Strauss_Claude_Structural_Anthropology_1963.pdf"
+          },
+          {
+            "label": "Yale OYC · Lecture 10 结构主义与列维-斯特劳斯讲义",
+            "url": "https://oyc.yale.edu/english/engl-300/lecture-10"
+          }
+        ]
+      },
+      "keywords": [
+        "乱伦禁忌与互惠交换",
+        "自然与文化之过渡",
+        "音位对立与亲属原子",
+        "野性的思维与修补匠",
+        "神话素与变换矩阵",
+        "人类学热力学熵增",
+        "消解主体与反历史主义"
+      ],
       "featuredWorkTitles": [
-        "野性的思维",
-        "结构人类学"
+        "亲属关系的基本结构",
+        "忧郁的热带",
+        "结构人类学",
+        "野性的思维"
       ],
       "themes": [
         {
           "id": "levi-strauss:theme:kinship-exchange",
-          "title": "乱伦禁忌与亲属交换结构",
-          "guide": "乱伦禁忌是自然向文化过渡的普遍枢纽：它不是单纯的否定禁令，而是迫使氏族之间建立互惠婚姻交换与社会联结的肯定规则。",
+          "title": "乱伦禁忌、自然向文化过渡与互惠婚姻交换",
+          "guide": "突破将亲属制简化为生物血缘传承或乱伦本能厌恶的旧人类学，列维-斯特劳斯与马塞尔·莫斯“礼物互惠论”汇流，把乱伦禁忌定位在自然普遍性与文化规范性的唯一交叉门槛上：它与其说是“禁止娶姐妹的否定禁令”，不如说是迫使氏族将姐妹/女儿赠送出去、从而把陌生群体粘合成社会联盟网络的肯定规则。",
           "workIds": [
             "levi-strauss:work:elementary-structures",
             "levi-strauss:work:structural-anthropology"
@@ -25810,89 +27176,453 @@ window.philosophyAtlasData = {
         },
         {
           "id": "levi-strauss:theme:savage-mind",
-          "title": "野性的思维与具体科学",
-          "guide": "驳斥把原始思维贬低为“前逻辑”的西方中心偏见，以“修补匠”（bricoleur）为喻，论证神话与图腾分类同样遵循严密的逻辑秩序，只是以感性具体意象而非抽象概念运作。",
+          "title": "野性的思维、修补匠与反历史主义人类学",
+          "guide": "针对列维-布留尔把土著心灵贬低为混沌情绪化“前逻辑思维”的欧洲中心偏见，《野性的思维》正名“未经驯化的具体科学”：如同手持旧料重组意义的“修补匠”（bricoleur），图腾分类以动植物感性差异编织严密的概念逻辑网；末章《历史与辩证法》更直面萨特《辩证理性批判》，反驳将欧洲“历史意识”拔高为绝对真理标准，主张把“人”重新熔解回自然物质与结构规律中。",
           "workIds": [
             "levi-strauss:work:savage-mind",
-            "levi-strauss:work:tristes-tropiques"
+            "levi-strauss:work:structural-anthropology"
           ]
         },
         {
           "id": "levi-strauss:theme:myth-analysis",
-          "title": "神话结构与去中心化的主体",
-          "guide": "神话并不表达某位孤立作者的心灵意图，而是通过跨部落的变换群不断调解生与熟、自然与文化等深层矛盾；不是人在思考神话，而是神话在人之中彼此思考。",
+          "title": "音位结构法、神话素矩阵与“神话在人之中思考”",
+          "guide": "把雅各布森揭示的语音最小差异对立（音位）移植为人类学共时方法论：从《结构人类学》将“舅权”归结为四项亲属原子并把俄狄浦斯神话排成历时/共时二维总谱，到《神话学》四卷横穿南美神话追踪“生与熟、蜂蜜与烟灰”之交响变换，揭示人类看似天马行空的幻想背后潜藏着不随个人意愿转移的无意识二元编码。",
           "workIds": [
             "levi-strauss:work:structural-anthropology",
             "levi-strauss:work:raw-and-cooked"
           ]
+        },
+        {
+          "id": "levi-strauss:theme:ethics-civilization",
+          "title": "忧郁的热带、卢梭之礼赞与殖民熵增批判",
+          "guide": "结构主义绝非冷酷无情的数学机械论；在《忧郁的热带》与纪念卢梭讲演中，列维-斯特劳斯将人类学视为怀抱深切忏悔的“熵增学（entropologie）”——西方工业单一文明正像单文化垃圾车抹平全球珍奇异文化与自然物种。唯有践行卢梭“把自我陌生化为他者、以最卑微他者的痛苦认出共同生命”的伦理眼光，人文科学才不至于沦为殖民统战帮凶。",
+          "workIds": [
+            "levi-strauss:work:tristes-tropiques",
+            "levi-strauss:work:savage-mind"
+          ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "levi-strauss:theme:kinship-exchange",
+          "to": "levi-strauss:theme:myth-analysis",
+          "label": "方法推广",
+          "note": "《亲属关系的基本结构》已把“女性交换”视作类似词汇流通的符号通信系统；《结构人类学》与《神话学》随之将同套音位结构规则系统推广到神话素矩阵与仪式象征网络。"
+        },
+        {
+          "from": "levi-strauss:theme:myth-analysis",
+          "to": "levi-strauss:theme:savage-mind",
+          "label": "认识论升华",
+          "note": "对图腾和神话结构的实证分解最终凝结为普遍心智哲学：《野性的思维》证明此类以感性二元对立构建分类秩序的“修补匠逻辑”乃是全人类大脑共通的底层结构，由此正面迎战萨特历史主体辩证法。"
+        },
+        {
+          "from": "levi-strauss:theme:ethics-civilization",
+          "to": "levi-strauss:theme:savage-mind",
+          "label": "去中心视点",
+          "note": "《忧郁的热带》中对西方单线文明优越感的沉痛自我怀疑与向卢梭的致敬，在《野性的思维》转换为严格的哲学原则——剥夺近代欧洲“历史进步主体”凌驾其他文化与自然之上的霸权。"
+        },
+        {
+          "from": "levi-strauss:theme:kinship-exchange",
+          "to": "levi-strauss:theme:ethics-civilization",
+          "label": "后世批判张力",
+          "note": "《亲属关系的基本结构》中围绕“男性交换女性以建立社会契约”及“无文字书写”的判断，一方面启发了波伏娃对女性他者化的历史追问，另一方面则招致德里达（《书写课》解构）与巴特勒（批异性恋矩阵）的持续拆解。"
         }
       ],
       "works": [
         {
           "id": "levi-strauss:work:elementary-structures",
           "title": "亲属关系的基本结构",
-          "aliases": [],
-          "year": "1949",
-          "maturity": "guided",
-          "description": "从互惠交换规则解析世界各民族的婚姻制度，确立结构人类学的研究范式。",
-          "catalog": "https://oyc.yale.edu/english/engl-300/lecture-10",
-          "readingNote": null,
-          "sections": []
+          "aliases": [
+            "Les Structures élémentaires de la parenté",
+            "The Elementary Structures of Kinship"
+          ],
+          "year": "1949/1967",
+          "maturity": "deep",
+          "description": "结构人类学的奠基纪念碑（1948 国家博士论文，1949 初版，1967 Mouton 版附重要新版序言）。纵览亚洲、澳洲与美洲大量交表婚（cross-cousin marriage）人种志数据，彻底推翻旧英美继嗣中心论，提出“联盟（alliance）”与“互惠交换”范式，揭示乱伦禁忌正是迫使氏族走出自然孤立、编织人类社会共同体的枢纽规则。",
+          "edition": "导论（Chs. I–II）、第 1 部《限定交换》、第 2 部《广义交换》及结语；PUF 1949 / Mouton 1967 修订版；英译 Bell/von Sturmer/Needham (Beacon 1969:1–541)",
+          "source": "https://oyc.yale.edu/english/engl-300/lecture-10",
+          "catalog": "https://iep.utm.edu/philosophy-of-anthropology/",
+          "readingNote": {
+            "title": "全书导读：为什么一部讨论“交表婚规则”的近六百页人类学专著，竟引爆了波伏娃、拉康与巴特勒的哲学革命？",
+            "summary": "列维-斯特劳斯用亲属婚姻的代数般数学对称向整个巴黎证明：最看似感性私密的性欲与血缘安排，实则受一套先于个体意识的无意识交换律法严密调度。",
+            "location": "Les Structures élémentaires de la parenté（Beacon 1969:3–51, 478–497）",
+            "closeReading": "虽然全书充斥繁复的澳洲八组婚姻分类与克钦山（Kachin）单向母方交表婚图谱，抓住开篇第 1–5 章与终章第 29 章即可掌握其震撼人心的哲学核心：1）他打破“生物决定论”（以为人们因天生厌恶近亲才禁止乱伦）与“社会学孤立还原”，以乱伦禁忌的唯一跨文化普遍性证明它恰恰是自然与文化相撞的第一道缝合扣；2）受莫斯《礼物》启示，将婚配确立为最高形式的礼物互惠流通——**交换的客体是女性，交换的主体则是氏族间的男性联盟**；波伏娃在《第二性》（1949）刊行前夜借阅本书校样后如获至宝，拉康在《罗马报告》（1953）径直将该书奉为象征秩序与父之名的支柱，而巴特勒则在《性别麻烦》第 2 章反过来追问这一结构图景预设的异性恋父权前见。",
+            "sources": [
+              {
+                "label": "IEP · Philosophy of Anthropology §3",
+                "url": "https://iep.utm.edu/philosophy-of-anthropology/"
+              },
+              {
+                "label": "SEP · Social Ontology §1",
+                "url": "https://plato.stanford.edu/entries/social-ontology/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "levi-strauss:work:elementary-structures:sec:incest-nature-culture",
+              "kind": "chapter",
+              "name": "第 1–3 章·自然与文化边界、“乱伦禁忌”及规则宇宙",
+              "title": "《亲属关系的基本结构》第 1–3 章·自然与文化边界、“乱伦禁忌”及规则宇宙",
+              "location": "Introduction Chs. I–III（Beacon 1969:3–41）",
+              "text": "开篇第 1–2 章直逼人文科学的根本谜题——自然界与人类文化秩序的精确分界究竟在哪里？列维-斯特劳斯提出一项极简的检验标准：凡是自发的、跨人群无例外普遍存在者归属“自然”（如呼吸、吞咽）；凡是依附特定社会历史且因族群而异、受规范约束者归属“文化”（如方言或饮食禁忌）。然而**乱伦禁忌（prohibition of incest）**偏偏同时身跨两端——它拥有自然一般的**绝对普遍性**（毫无人类族群允许直系乱伦），又自带文化独有的**规条任意性与强迫性**（各国各部落划定“谁属于不可娶的表亲、谁是首选姑表妹”的规矩截然不同！）。由此，乱伦禁忌并非生物退化厌恶（若本能天生排斥乱伦又何必动用严厉法律和死刑去禁止？），它是从自然状态跃入文化规则宇宙的**原初枢纽**——在自然界只规定人类必须繁殖，却没有指定该娶哪一族女性的空白之处，文化通过一条普遍的规范（“禁止内部占用，必须向外交换”）初次诞生。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/social-ontology/",
+              "readingNote": {
+                "title": "精读要点：德里达在《结构、符号与游戏》如何抓住“乱伦禁忌”捅破了经典结构主义的二元论底座？",
+                "summary": "列维-斯特劳斯自己苦心设立了“自然（普遍）vs 文化（规范）”的对立公理，却立刻发现自己最核心的基石——乱伦禁忌——本身既属于自然又属于文化，构成一个“无法被自身公理归类的丑闻”。",
+                "location": "Ch. I Nature and Culture & Ch. II The Problem of Incest（Beacon 1969:3–25）",
+                "closeReading": "精读第 1–2 章不仅能读懂人类学革命，更能直接预见 1966 年后结构主义的破壳时刻：1）**驳韦斯特马克（Westermarck）生物本能厌恶论与弗洛伊德《图腾与禁忌》历史弑父神话**：弗洛伊德企图用一宗史前杀父历史事件解释文明愧疚感之起源，列维-斯特劳斯敏锐反驳（Ch. XXIX）：那不过是用一个已经预设了嫉妒、罪疚和禁令的后世心理故事去解释禁令本身的诞生，陷入了循环论证——乱伦禁忌不是某天发生的一场历史事件，而是逻辑共时的结构前提；2）**德里达的解构点穴**：在 1966 年名篇《结构、符号与游戏》里，德里达盛赞列维-斯特劳斯在 Ch. I 坦承“自然/文化”二分被乱伦禁忌撕开的诚实态度——把一对不再成立的旧概念当成“工具”拿在手里一边拆一边用（bricolage）。",
+                "sources": [
+                  {
+                    "label": "SEP · Social Ontology §1",
+                    "url": "https://plato.stanford.edu/entries/social-ontology/"
+                  },
+                  {
+                    "label": "SEP · Jacques Derrida §3",
+                    "url": "https://plato.stanford.edu/entries/derrida/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "levi-strauss:work:elementary-structures:sec:reciprocity-exchange",
+              "kind": "chapter",
+              "name": "第 5 章与终章·互惠原则、限定/广义交换与女性象征流通",
+              "title": "《亲属关系的基本结构》第 5 章与终章·互惠原则、限定/广义交换与女性象征流通",
+              "location": "Ch. V（Beacon 1969:52–68）& Ch. XXIX The Principles of Kinship（478–497）",
+              "text": "第 5 章《互惠原则》吸纳爱弥尔·迪尔凯姆与马塞尔·莫斯《礼物》的伟大洞见，将乱伦禁忌彻底从“消极恐吓禁令”倒转为“**积极的慷慨交换规则**”：我不娶自己姐妹，是为了把他让给邻村的男人，而条件是另一家族的女性得以嫁入我的氏族——正如巴布亚新几内亚土著对马林诺夫斯基说过的妙语：“娶自己的姐妹？那就像两口人各煮各自锅里的菜不和外人吃，岂不叫外戚笑掉大牙、永远孤立无援吗？”据此全书推演两大基本数学交换结构：**限定交换（restricted exchange）**是两个对称半偶族直接两两互换（A↔B）；**广义交换（generalized exchange）**则形成跨越三族以上的长链闭环（A 赠女予 B，B 赠女予 C，C 终回赠予 A），借由高度的风险与“信任信用”织就范围更庞大的社会整合网络。终章据此把婚姻类比为语言词汇与礼物：**“女性如同语言中的语词（signs），在集团之间往来循环，以确保社会自身的持续交往。”**（Beacon 1969:496）",
+              "editorialPassage": true,
+              "reference": "https://iep.utm.edu/philosophy-of-anthropology/",
+              "readingNote": {
+                "title": "精读要点：从“女性如同语词被交换”到盖尔·鲁宾、波伏娃与巴特勒的女性主义反击",
+                "summary": "当列维-斯特劳斯用冷峻结构数学把“妇女作为男性氏族交换的最高礼物”写成人类社会文化基石时，他无意间恰恰把父权交换体制的结构底牌彻底摊在了台面上。",
+                "location": "Ch. V（52–68）& Ch. XXIX（478–497；尤 496–497 语词与女性交换之著名类比）",
+                "closeReading": "终章末尾（p. 496）的著名声明极其值得带着后世女性主义的锐利反问细读：1）**列维-斯特劳斯的原初辩护**：他在 p. 496 末特别加注——不同于语言里没有任何情感意志的纯粹词符，女性永远既是“被交流的符号”，又是主动说话的“价值创造主体”；然而在他的模型架构中，能够启动“赠与和交换”缔约的主动一方终究被定位为父亲与兄弟组成的男性群体；2）**波伏娃与盖尔·鲁宾（Gayle Rubin）的双重回应**：波伏娃 1949 年《第二性》当即引用《亲属关系》证实女性在历史上从未成为与男性对等交换的主体（导致人类学二元他者性冻结成绝对他者）；鲁宾在 1975 年经典名篇《女人的交易》更是直接解剖弗洛伊德与列维-斯特劳斯，命名了“性别/性体制（sex/gender system）”——指出恰恰是“强制规定交换必须发生在异性、且主权在男性”的亲属结构制造了女性压迫与异性恋霸权（巴特勒在《性别麻烦》第 2 章第 1 节正由此接续展开）。",
+                "sources": [
+                  {
+                    "label": "SEP · Simone de Beauvoir",
+                    "url": "https://plato.stanford.edu/entries/beauvoir/"
+                  },
+                  {
+                    "label": "SEP · Feminist Perspectives on Sex and Gender",
+                    "url": "https://plato.stanford.edu/entries/feminism-gender/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "levi-strauss:work:tristes-tropiques",
           "title": "忧郁的热带",
-          "aliases": [],
+          "aliases": [
+            "Tristes Tropiques"
+          ],
           "year": "1955",
-          "maturity": "guided",
-          "description": "融田野札记、旅行文学与文明反思于一体的经典，沉痛审视现代西方工业扩张对多元土著文化的抹平。",
-          "readingNote": null,
-          "sections": []
+          "maturity": "deep",
+          "description": "二十世纪兼具文学抒情魅力与文明批判深度的哲学游记杰作。列维-斯特劳斯回望三十年代逃离欧洲晦暗学院、流亡南美亚马逊腹地追踪濒临消亡土著部落的历程，一开头即惊呼“我讨厌旅行和探险家”，痛陈西方现代工业文明犹如一场浩大“单文化垃圾风暴”正在窒息全球人文多样性，并借《书写课》反思文字权力的隐秘暴力，最终借卢梭重构人类学作为“人类自我审视与熵增挽歌”的伦理使命。",
+          "edition": "九卷四十章；Plon 1955 法文初版；英译 John & Doreen Weightman（1973）",
+          "source": "https://www.academie-francaise.fr/les-immortels/claude-levi-strauss",
+          "catalog": "https://iep.utm.edu/philosophy-of-anthropology/",
+          "readingNote": {
+            "title": "全书导读：为什么一部本应写田野冒险猎奇的游记，却通篇在反讽“人类学家的原罪”？",
+            "summary": "列维-斯特劳斯无比痛切地意识到：田野人类学家往往就像殖民主义先遣兵或灾难记录员——自己脚下踏进的恰恰是这片土著孤立生态行将溃散的前夜。",
+            "location": "Tristes Tropiques（Plon 1955；Weightman 1973:1–415）",
+            "closeReading": "读《忧郁的热带》切莫仅作散文名篇赏析，它内嵌着列维-斯特劳斯对现代性最沉重的哲学拷问：1）开篇第 1–4 章撕破十九世纪旅行文学的猎奇滤镜，指出当今已无所谓不受污染的“原生态异域”，热带的真正悲哀（triste）正在于白人殖民者留下的麻疹、塑料垃圾与单一化扩张已经铺满天涯；2）第 24–29 章详述与极简裸居的**南比克瓦拉人**（Nambikwara）相处片段，最核心者即第 28 章《书写课》（Leçon d'écriture）引发的“文字是否天然附庸剥削统治”哲学大公案；3）终卷第 38–40 章（《一小杯朗姆酒》《塔克西拉》等）把“人类学（anthropology）”重新拼写为研究文明走向热寂均质化的“**熵学**（entropologie）”，并立起卢梭作为人文科学最清醒的道德向导。",
+            "sources": [
+              {
+                "label": "Academie francaise · 列维-斯特劳斯档案",
+                "url": "https://www.academie-francaise.fr/les-immortels/claude-levi-strauss"
+              },
+              {
+                "label": "SEP · Jacques Derrida",
+                "url": "https://plato.stanford.edu/entries/derrida/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "levi-strauss:work:tristes-tropiques:sec:writing-lesson",
+              "kind": "chapter",
+              "name": "第 28 章《书写课》·无文字部落、线条涂鸦与文字权力之诞生",
+              "title": "《忧郁的热带》第 28 章《书写课》·无文字部落、线条涂鸦与文字权力之诞生",
+              "location": "Ch. XXVIII Leçon d'écriture（Weightman 1973:294–304）",
+              "text": "第 28 章记叙了一个令人灵魂震颤的田野插曲：在原本并不识字、甚至严守“禁止直呼他人私名”习俗的南比克瓦拉部落，列维-斯特劳斯向众人分发铅笔与练习本；部落大多数人只在纸上画下弯弯曲曲的线条，唯有极度聪敏的酋长立刻悟透了文字的真正秘密！在接下来的分配礼物仪式上，酋长竟手持划满无意义波浪线的纸张装模作样“念出”清单并逐一分派礼物，以此在族人面前炫耀自己掌握了白人神秘权威符号的特殊地位！列维-斯特劳斯据此得出一条极度冷峻的社会史假说：古代埃及、美索不达米亚与中国最初发明文字的根本动机，绝非为了吟诗抒情或提升纯洁智力，而恰恰是为了**造册统计、征收赋税、役使奴隶与强化中央权力统治**（Weightman 299–300）——“文字的首要功能似乎始终是便利对人的奴役。”",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/derrida/",
+              "readingNote": {
+                "title": "精读要点：德里达在《论文字学》第 2 部第 2 章为什么把《书写课》当作解构靶心？",
+                "summary": "列维-斯特劳斯自以为是在同情赞美“纯真、和平、未被书写暴政污染的口语无文字小共同体”，德里达却指出他恰恰掉进了卢梭式的“口语在场乡愁”陷阱。",
+                "location": "Ch. XXVIII（Weightman 294–304）对照 Derrida, Of Grammatology Part II Ch. 2",
+                "closeReading": "这一章已成为二十世纪人类学与解构哲学交锋最著名的标本：1）**列维-斯特劳斯对文字政治学（与劳工役使）的洞察确实深刻**：历史上线性字母与账簿文字的推广，确实极频繁地伴随着国家征兵、人口登记与帝国官僚集中化；2）**但德里达发现了决定性的文本内裂隙（《论文字学》第 2 部第 1–2 章）**：就在前一章里，列维-斯特劳斯自己明明如实记录了自己曾趁部落大人不在时，利用南比克瓦拉小女孩之间互相告密的嫉妒心“骗出了原本绝不许向陌生人吐露的私密本名”——德里达一针见血追问：既然在这座“纯洁无文字的伊甸园”内部本来就已经存在严格划分身份、禁止触犯和暴力保密的“命名系统（原初书写暴力）”，又怎能把一切等级邪恶单纯归罪于白人带来“外部纸笔文字”的那一瞬间呢？",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Derrida §3",
+                    "url": "https://plato.stanford.edu/entries/derrida/"
+                  },
+                  {
+                    "label": "SEP · Jean-Jacques Rousseau",
+                    "url": "https://plato.stanford.edu/entries/rousseau/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "levi-strauss:work:tristes-tropiques:sec:rousseau-entropy",
+              "kind": "chapter",
+              "name": "第 38–40 章·礼赞卢梭“人文科学之父”与人类学“熵增学”",
+              "title": "《忧郁的热带》第 38–40 章·礼赞卢梭“人文科学之父”与人类学“熵增学”",
+              "location": "Chs. XXXVIII–XL（Weightman 1973:383–415；尤 Ch. XXXVIII《一小杯朗姆酒》）",
+              "text": "第 38 章《一小杯朗姆酒》正面直面“人类学家是否永远只是厌弃本国却又在外乡沦为殖民旁观者的矛盾怪胎？”这一痛切良知拷问（Ch. XXXVIII, Weightman 383–393）。列维-斯特劳斯高举“我们的导师和兄长”**让-雅克·卢梭**为“人文科学真正的奠基人”（后来在 1962 年专题讲演更全面阐发）：绝不是卢梭幻想回到原始丛林四脚爬行，而是卢梭在《论人类不平等的起源》中率先明白——**“要研究人类，必须学会从远处观照；要理解共同人性的底线，人必须先学会把自我陌生化，在他者身上重新认出自己”**！不存在完美无瑕的理想社会，但通过比照千万种具体他乡制度的微光，我们方能在对本国习俗的剥离中保持批判自由。终章第 40 章提出“**熵增学**”（entropologie）这一忧郁却澄澈的收束：宇宙从最初大爆炸起便朝热力学死寂趋同迈进，人类创造的每一种精致制度都在加速耗散能量，而人在沉入宇宙沉默前唯一高贵的姿态，便是凝视一只正在互舔梳理毛发的猫的眼神，或者在人类短暂的历史间隙里记录并珍惜这些濒危的差异美感。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/rousseau/",
+              "readingNote": {
+                "title": "精读要点：从卢梭的“怜悯（pitié）”到列维-斯特劳斯“跨主体同情”的结构主义根基",
+                "summary": "许多教科书把结构主义描绘成“冷血抹杀人性体验的代数游戏”；然而《忧郁的热带》第 38 章清楚地将列维-斯特劳斯的整个伦理底座钉死在卢梭式的“受苦者他者同情”上。",
+                "location": "Ch. XXXVIII Un petit verre de rhum（383–393）& Ch. XL（410–415）",
+                "closeReading": "精读终编这两节会彻底刷新对列维-斯特劳斯“反人道主义”的刻板理解：1）**为何他既批萨特的“人道主义”，又敬奉卢梭为师？**：列维-斯特劳斯批的是“将近代西方资产阶级自我中心理性捧为天地唯一主宰”的狭隘人本狂妄（所以他在《野性的思维》强调“人是自然之过客”）；而卢梭在他眼里恰好最早揭示了现代“自我”是病态比较与虚荣（amour-propre）的产物，唯有借由前反思的**“怜悯”（pitié，在一切受苦有情众生甚至动植物身上感到共同生命战栗）**，打破“我/他”“人/兽”的傲慢围墙，方才开创了不把研究对象当死物标本的现代民族志伦理；2）**对生态哲学与反殖民主义的提前呼应**：第 38–40 章把人类物种平等地置于生物圈演化热力学过程里，直接预见了当代人类世（Anthropocene）反思与后人类生态伦理。",
+                "sources": [
+                  {
+                    "label": "SEP · Jean-Jacques Rousseau",
+                    "url": "https://plato.stanford.edu/entries/rousseau/"
+                  },
+                  {
+                    "label": "Collège de France · 列维-斯特劳斯讲席",
+                    "url": "https://www.college-de-france.fr/fr/chaire/claude-levi-strauss-anthropologie-sociale-chaire-statutaire"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "levi-strauss:work:structural-anthropology",
           "title": "结构人类学",
-          "aliases": [],
+          "aliases": [
+            "Anthropologie structurale",
+            "Structural Anthropology"
+          ],
           "year": "1958",
-          "maturity": "guided",
-          "description": "集中阐述语言学音位方法如何迁移至亲属、神话与仪式分析的方法论论文集。",
+          "maturity": "deep",
+          "description": "二十世纪结构主义运动正式挂帅的理论纲领文集（Plon 1958，汇集作者 1944–1957 年十七篇经典方法论文章，包括 1945《语言学与人类学中的结构分析》、1949《象征的效能》、1952《社会结构》与 1955《神话的结构研究》；1973 年续出《结构人类学 II》）。全书系统论证人类学何以效法音位学越出经验表层事实、建造揭示无意识关系模型的抽象结构。",
+          "attribution": "理论论文集：选编 1944–1957 年分散发表于法美期刊的核心论文十七篇（分语言与亲属、社会组织、巫术与宗教、艺术与教育五编）",
+          "edition": "五编十七章；Plon 1958 法文版；英译 Claire Jacobson & Brooke Grundfest Schoepf (Basic Books 1963:1–410)",
           "source": "https://subpixel.space/uploads/Levi-Strauss_Claude_Structural_Anthropology_1963.pdf",
-          "readingNote": null,
-          "sections": []
+          "catalog": "https://iep.utm.edu/philosophy-of-anthropology/",
+          "readingNote": {
+            "title": "全书导读：结构到底是在“田野经验里面”，还是只存在“人类学家自己建构的数学模型里”？",
+            "summary": "在《结构人类学》中，列维-斯特劳斯小心翼翼地划清了“可观察的社会关系（social relations）”与“隐藏在背后的抽象结构模型（social structure）”之间决定性界线。",
+            "location": "Anthropologie structurale（1958; Basic Books 1963:31–54, 206–231, 277–323）",
+            "closeReading": "全书方法论灵魂集中在第 2 章（语言与亲属）、第 11 章（神话矩阵）与第 15 章《社会结构》（1952 年写给克鲁伯人类学百科全书会议的经典长文）：他在第 15 章明确驳斥拉德克利夫-布朗将“结构”等同于田野里看得见摸得着的真实人际互动网的经验论错误，指出结构从来属于**基于经验观察而又高度形式化的无意识模型（models）**；更有意思的是他在第 10 章《象征的效能》比较了库纳族萨满巫师唱诵驱魔歌替难产妇人疏通产道的过程与现代精神分析治疗，证明神话语言与身体生理症状之间如何通过共享符号表征达致共振治愈（该篇对拉康《罗马报告》和当代医学人类学影响深远）。",
+            "sources": [
+              {
+                "label": "Basic Books 1963 · Structural Anthropology 全文 PDF",
+                "url": "https://subpixel.space/uploads/Levi-Strauss_Claude_Structural_Anthropology_1963.pdf"
+              },
+              {
+                "label": "IEP · Philosophy of Anthropology §3",
+                "url": "https://iep.utm.edu/philosophy-of-anthropology/"
+              }
+            ]
+          },
+          "sections": [
+            {
+              "id": "levi-strauss:work:structural-anthropology:sec:phonology-kinship",
+              "kind": "chapter",
+              "name": "第 2 章·借鉴音位学结构方法与“舅权”四项亲属原子",
+              "title": "《结构人类学》第 2 章·借鉴音位学结构方法与“舅权”四项亲属原子",
+              "location": "Ch. II L'analyse structurale en linguistique et en anthropologie（Basic Books 1963:31–54）",
+              "text": "写于 1945 年纽约时期的此篇被公认为法国结构主义的出生证明。列维-斯特劳斯高度称赞布拉格音位学大师特鲁别茨柯伊（N. Troubetzkoy）与罗马·雅各布森推动了类似现代原子物理学的革命——研究重点从有意识语言表面转移到**无意识语音基础设施**，且不再孤立考察单个实体元素，而是只关注它们之间的**对立关系系统**。据此他动手破解百年人类学界百思不解的**舅权（avunculate）谜团**（为何有的母系/父系社会里舅舅对外甥威严如暴君、父亲却温和宠溺，有的部族却恰恰相反？）：旧进化论错在仅盯住孤立“舅甥一对”猜想史前母系残余；列维-斯特劳斯则将其还原为由**四组二元对立关系捆绑而成的“最小亲属原子”**（兄弟/姐妹、夫/妻、父/子、舅/甥），且严格遵循一条符号守恒平衡律：**“舅甥关系之于兄妹关系，一如父子关系之于夫妻关系”**（即兄妹亲密则夫妻冷淡、父慈则舅严，反之亦然）——将社会制度彻底重写为类似音位矩阵的无意识平衡系统。",
+              "editorialPassage": true,
+              "reference": "https://subpixel.space/uploads/Levi-Strauss_Claude_Structural_Anthropology_1963.pdf",
+              "readingNote": {
+                "title": "精读要点：为什么说列维-斯特劳斯对“音位学方法”的改造，其实直接脱胎自“能指/所指任意性”带来的秩序要求？",
+                "summary": "亲属称谓（如“舅舅”“姑父”）好比语言中的音位，一个词到底承担慈爱保护者还是严格执法者的角色，不取决于生物血缘基因，而由其余三段关系的均衡位置反面决定。",
+                "location": "Ch. II（Basic Books 1963:31–54；特鲁别茨柯伊四原则 33；亲属原子 42–48）",
+                "closeReading": "精读第 2 章务必紧扣特鲁别茨柯伊的四条黄金准则（p. 33），因为后世二十年巴黎所有学科（巴特、阿尔都塞、拉康）的“结构主义方法”几乎都直接抄自这一页：① 从研究有意识的语言表象转向无意识基础设施；② 拒绝对孤立项进行因果描述，转为研究项与项之间的关系；③ 引入“系统”概念；④ 旨在发掘借归纳或演绎确立的普遍法则。列维-斯特劳斯在此聪明地避开了“简单照搬语音去硬套婚姻”的庸俗类比，指出不是词汇叫法决定心理态度，而是二者同步受制于一套底层的对称互惠矩阵。",
+                "sources": [
+                  {
+                    "label": "Basic Books 1963 · Ch. II 全文",
+                    "url": "https://subpixel.space/uploads/Levi-Strauss_Claude_Structural_Anthropology_1963.pdf"
+                  },
+                  {
+                    "label": "SEP · Philosophy of Linguistics",
+                    "url": "https://plato.stanford.edu/entries/linguistics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "levi-strauss:work:structural-anthropology:sec:structural-study-myth",
+              "kind": "chapter",
+              "name": "第 11 章《神话的结构研究》·神话素矩阵、管弦乐谱与矛盾调解",
+              "title": "《结构人类学》第 11 章《神话的结构研究》·神话素矩阵、管弦乐谱与矛盾调解",
+              "location": "Ch. XI The Structural Study of Myth（1955; Basic Books 1963:206–231）",
+              "text": "针对从荣格原型论到功能主义把神话解释成“原始人胡思乱想的诗意白日梦或统治者说教”的诸种偏见，列维-斯特劳斯在第 11 章指出神话最大的奇诡悖论在于：故事内容表面天马行空毫无常理，但同一则神话哪怕被翻译成千百种迥异语言在地球各个角落传唱，其内在结构神韵竟然丝毫不改（绝不同于一首高度依赖文字声韵的抒情诗）！据此，他将索绪尔的句段历时轴与联想共时轴叠合成一张**“管弦乐总谱”**（orchestral score）：若要按从左往右的顺序去读，你只能读到一条扁平的故事情节线；唯有像音乐指挥家那样同时**既沿横轴历时读故事、又把所有同构片段按纵列垂直归并成关系束（mythemes，即“神话素”）去读和声**，才能读懂神话！他亲自用四纵列分解古希腊**俄狄浦斯神话**（高估血缘：卡德摩斯找妹妹、俄狄浦斯娶母；低估血缘：斯巴达武士互杀、俄狄浦斯弑父；杀死大地怪物；脚部跛足象征大地土生障碍），证明神话思维的作用正是为人类文化不可解的根源矛盾（如“人究竟是从泥土单一冒出，还是由男女两性交合所生？”）提供一个逻辑上不断变换推演的中介缓解方案。",
+              "editorialPassage": true,
+              "reference": "https://subpixel.space/uploads/Levi-Strauss_Claude_Structural_Anthropology_1963.pdf",
+              "readingNote": {
+                "title": "精读要点：为什么说“弗洛伊德的俄狄浦斯解释，本身也是俄狄浦斯神话的又一个当代变体”？",
+                "summary": "列维-斯特劳斯在第 11 章掷出极具胆识的论断：根本不存在一个唯一“原始正宗原版”俄狄浦斯神话，所有后世重述（包括索福克勒斯悲剧与弗洛伊德精神分析）全部平等地构成同一套结构变换全集。",
+                "location": "Ch. XI（Basic Books 1963:206–231；管弦乐谱喻 212–213；俄狄浦斯表 214–217）",
+                "closeReading": "精读第 11 章可抓住两处极其振聋发聩的方法论倒置：1）**反对追寻“最古原版神话”的历史溯源癖**：语文学家常费尽心血寻找哪份纸草写本最接近最初希腊口传原型；列维-斯特劳斯却提出一条彻底现代的法则——“一则神话是由它迄今为止的所有变体总和界定的”（p. 217），因此哪怕弗洛伊德拿“男童恋母弑父”去分析古希腊戏剧，依然只是在重复同一套“如何处理土生单一性 vs 两性繁殖异质性”的古老结构编码；2）**四项对称比式 $F_x(a) : F_y(b) \\simeq F_x(b) : F_{a^{-1}}(y)$**（p. 228）：虽带有颇富争议的伪数学外观，但它意在刻画神话叙事如何靠角色与属性的不断反转扭转，在不解决现实矛盾的情况下象征性地“化解逻辑焦虑”。",
+                "sources": [
+                  {
+                    "label": "Basic Books 1963 · Ch. XI 全文",
+                    "url": "https://subpixel.space/uploads/Levi-Strauss_Claude_Structural_Anthropology_1963.pdf"
+                  },
+                  {
+                    "label": "IEP · Literary Theory §5",
+                    "url": "https://iep.utm.edu/literary/"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "levi-strauss:work:savage-mind",
           "title": "野性的思维",
-          "aliases": [],
+          "aliases": [
+            "La Pensée sauvage",
+            "The Savage Mind"
+          ],
           "year": "1962",
           "maturity": "deep",
-          "description": "捍卫具体分类思维的逻辑严密性，并在终章与萨特的历史主体哲学正面交锋，宣称人文科学的目标不是建构人，而是“消解人”。",
-          "readingNote": null,
+          "description": "列维-斯特劳斯最富纯哲学张力的杰作（1962 年紧随《今日图腾主义》刊行，献给刚猝逝的挚友梅洛-庞蒂）。书名法文“La Pensée sauvage”双关“三色堇（野生之花）”与“未经驯化开垦的心智”，绝非指“野蛮人的落后思维”，而是揭示人类心智共通的具象分类逻辑；压轴第 9 章《历史与辩证法》更与萨特《辩证理性批判》展开二十世纪法国思想史上最着名的正面交锋。",
+          "edition": "共九章（Ch. 1 具体科学; Chs. 2–8 图腾分类与时间; Ch. 9 历史与辩证法）；Plon 1962 法文版；Chicago UP 1966 英译本 pp. 1–269",
+          "source": "https://oyc.yale.edu/english/engl-300/lecture-10",
+          "catalog": "https://press.uchicago.edu/index.html",
+          "readingNote": {
+            "title": "全书导读：献给梅洛-庞蒂、又炮轰萨特——为什么《野性的思维》是法国从存在主义切换至结构主义的决战书？",
+            "summary": "本书出版的 1962 年成为法国哲坛的分水岭：昔日高举个人自由筹划、历史总体辩证法的萨特主义迅速退潮，让位于注重语言系统、客观分类矩阵与去中心结构的“思想新范式”。",
+            "location": "La Pensée sauvage（Plon 1962; Chicago 1966:1–269）",
+            "closeReading": "全书从两层维度筑起结构人类学的哲学尊严：前半部（Chs. 1–7）彻底拆除了殖民时代以来对“原住民迷信”的哲学歧视——他们对动植物极其细密的观察分类（绝不限于填饱肚子的实用功利），证明人类在石器时代就已经凭感性逻辑创造了伟大的新石器科学（如制陶、纺织、驯化与生态分类）；后半部（Chs. 8–9）则直捣西方哲学最引以为傲的历史自大狂，在第 9 章拆解“热社会 vs 冷社会”与历史连续时间幻觉，正面敲击萨特的“辩证理性”。特别留意本书封底（Plon 原版）印着一朵野生三色堇并题献“怀念莫里斯·梅洛-庞蒂”——列维-斯特劳斯在感性知觉逻辑深处正呼应了梅洛-庞蒂生前最后几年对索绪尔结构差异的推崇。",
+            "sources": [
+              {
+                "label": "IEP · Philosophy of Anthropology §3",
+                "url": "https://iep.utm.edu/philosophy-of-anthropology/"
+              },
+              {
+                "label": "Yale OYC · Lecture 10",
+                "url": "https://oyc.yale.edu/english/engl-300/lecture-10"
+              }
+            ]
+          },
           "sections": [
             {
               "id": "levi-strauss:work:savage-mind:sec:bricolage",
               "kind": "chapter",
-              "name": "具体科学：修补匠与工程师",
-              "title": "《野性的思维》具体科学：修补匠与工程师",
-              "location": "第1章",
-              "text": "对比按抽象图纸制造专用工具的现代工程师与利用手头有限材料重新组合意义的“修补匠”，说明神话思维与现代科学是两种并行且各具严密性的认知模式。",
+              "name": "第 1 章《具体科学》·“修补匠”（bricoleur）与“工程师”对照",
+              "title": "《野性的思维》第 1 章《具体科学》·“修补匠”（bricoleur）与“工程师”对照",
+              "location": "Ch. I The Science of the Concrete（Chicago 1966:1–33；修补匠 16–33）",
+              "text": "第 1 章破除“早期人类只顾眼前求生填饱肚子、绝无求知兴趣”的功利进化谬误：正因对自然事物有着细致入微的秩序渴求，无数部落能准确叫出数百种甚至不可食用小草与甲虫的精准分类学名（“动物之所以重要，首先不是因为它们好吃（bonnes à manger），而是因为它们**好想（bonnes à penser）**！”）。列维-斯特劳斯据此提出二十世纪人文理论史上最具穿透力的比喻之一——将现代抽象科学比作**工程师**（l'ingénieur），把神话与图腾分类思维比作**修补匠**（le bricoleur）：工程师按既定设计图纸专门量身打造从零开始的精密工具与概念；而修补匠的百宝箱里永远只有有限、异质、曾经在旧用途里残留下来且随时准备重新挪用的现成材料碎片（“说不定某天用得上”）。神圣思维绝非原始劣等，而是与抽象概念逻辑并驾齐驱的另一种“**具体科学**”（science du concret），正如艺术家在“结构”与“偶然事件”之间拼合秩序。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://oyc.yale.edu/english/engl-300/lecture-10",
+              "readingNote": {
+                "title": "精读要点：从“修补匠”到德里达的“一切思想话语本质上都是修补匠”",
+                "summary": "列维-斯特劳斯原本用“工程师 vs 修补匠”平行礼赞两种截然不同的科学智力；而德里达立刻拆穿：世界上根本就没有能够跳出旧语言遗产从零制造绝对概念的“纯粹工程师”！",
+                "location": "Ch. I（Chicago 1966:16–33；艺术作为缩小模型 22–26）",
+                "closeReading": "精读第 1 章务必注意两层细微思想转折：1）**“新石器悖论”（Neolithic paradox, pp. 13–15）**：如果人类在古代真的只靠昏沉蒙昧的试错，为什么农业驯化、制陶、冶金和发酵等最难的文明技术恰恰几乎全部发明于新石器时代，之后数千年文明反而只是在此基础上坐享其成？这证明“野性具象逻辑”本就拥有不亚于现代科学的严谨观察力与实验热情；2）**德里达 1966 年对“工程师神话”的反讽追问**：在《结构、符号与游戏》中，德里达盛赞列维-斯特劳斯发明的 *bricolage* 概念，随即追问“那个据说可以完全不依赖既有历史语言工具、绝对从零设计出概念的‘工程师’，岂不恰恰也是修补匠自己编出来的一个神学幻想？”（故从康德、海德格尔到我们自身，人人都不得不在借用旧概念破旧立新中做着修补匠）。",
+                "sources": [
+                  {
+                    "label": "Yale OYC · Lecture 10",
+                    "url": "https://oyc.yale.edu/english/engl-300/lecture-10"
+                  },
+                  {
+                    "label": "SEP · Jacques Derrida §3",
+                    "url": "https://plato.stanford.edu/entries/derrida/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "levi-strauss:work:savage-mind:sec:totem-classification",
+              "kind": "chapter",
+              "name": "第 2–4 章·图腾分类逻辑、差异同构隐喻与社会结构编码",
+              "title": "《野性的思维》第 2–4 章·图腾分类逻辑、差异同构隐喻与社会结构编码",
+              "location": "Chs. II–IV（Chicago 1966:35–133）",
+              "text": "承接同年小册《今日图腾主义》，第 2–4 章彻底瓦解十九世纪人类学家围绕“图腾”捏造的神秘崇拜幻想——好像荒野上的某氏族蠢到以为自己生理上真是袋鼠或老鹰的后代！列维-斯特劳斯指出所谓图腾制（totemism）甚至根本不存在什么独立神秘实体宗教，它本质上是**人类心智借自然界的感性差异去编码社会人群差异的普遍隐喻逻辑工具**。关键从不在于“A 族像熊”（那会沦为荒谬的实体等同），而在于“**自然界中熊物种与鹰物种之间的生态差异，同构于社会中 A 氏族与 B 氏族之间的社会婚姻边界差异**”（即 $A : B :: 熊 : 鹰$）。在此逻辑网络中，连“食禁”与印度“种姓制”（Ch. IV《图腾与种姓》）都被揭露为同一套分类矩阵的对称反转变体——图腾制宣称自然差异隐喻平等交换的外婚氏族，种姓制却假借职业与自然功能分割正当化彻底不平等的内婚隔离。",
+              "editorialPassage": true,
+              "reference": "https://iep.utm.edu/philosophy-of-anthropology/",
+              "readingNote": {
+                "title": "精读要点：从“实质认同（我就是鹰）”到“形式同构比（熊：鹰 :: A族：B族）”的哲学跃迁",
+                "summary": "为什么“野性思维”不是诗意的拟人混乱，而恰恰和莱布尼茨或布尔代数一样在严格操作着“差异之间的结构比例”？",
+                "location": "Ch. II The Logic of Totemic Classifications (35–74) & Ch. IV Totem and Caste (109–133)",
+                "closeReading": "细读第 2–4 章能够让人一目了然结构主义的核心思想方法——**去实体化与纯关系编码**：1）**“不是相似性（resemblance）造就了图腾，而是差异性（difference）造就了图腾”**：一个部落如果只选一种动物根本无法构成图腾体系，至少得有成双成组对照的自然物种（如水鸟 vs 陆禽、黑羽 vs 白羽），利用大自然的视觉现成分类标签来为不可见的社会制度（谁和谁不可通婚）刻上清晰界碑；2）**从图腾向种姓制的结构转换（Ch. IV, pp. 109–133）**：在澳洲图腾制里，各氏族拥有“文化上同质、自然图腾上异质”的虚构对等，因此必须互相交换女性；到了印度种姓制里，各群体被锁定在各自功能分工（文化分工互补）却拒绝跨界交换女性——两者恰如底片与正片般遵守同一组逻辑变换算子。",
+                "sources": [
+                  {
+                    "label": "IEP · Philosophy of Anthropology §3",
+                    "url": "https://iep.utm.edu/philosophy-of-anthropology/"
+                  },
+                  {
+                    "label": "SEP · Social Ontology",
+                    "url": "https://plato.stanford.edu/entries/social-ontology/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "levi-strauss:work:savage-mind:sec:history-dialectic-sartre",
+              "kind": "chapter",
+              "name": "第 9 章《历史与辩证法》·迎战萨特、反对历史主义及“消解人”",
+              "title": "《野性的思维》第 9 章《历史与辩证法》·迎战萨特、反对历史主义及“消解人”",
+              "location": "Ch. IX History and Dialectic（Chicago 1966:245–269）",
+              "text": "压轴第 9 章（写作直接回应 1960 年萨特《辩证理性批判》）拉开了二十世纪六十年代结构主义全面反攻存在主义与历史主义的序幕。面对萨特高举“唯历史辩证实践为最高人类理性、而共时分析理智只是次等惰性工具”的哲学宣言，列维-斯特劳斯针锋相对：萨特口口声声要超越笛卡尔“我思”，实则不过把孤立个体意识的自由主权偷换放大成当代欧洲人的“我们思（historical cogito）”——依然把异于现代西方加速历史（“热社会”）的非西方“冷社会”贬成僵化缺乏能动性的外在背景！他甚至毫不客气地戳穿历史学的真容：**历史并非宇宙自我展开的客观铁律本体，它与任何图腾神话一样，只不过是靠一套带时间偏见的年份编码（先/后编目）去驯化杂乱事件的地方性神话叙事**！进而发出那句震彻巴黎学界的名言：**“我们相信人文科学的终极目标不是去建构人（constituer l'homme），而是去消解人（le dissoudre）”**（Chicago 1966:247）——把文化意识的泡沫重新拆解还原回生命与无机物质系统的深层客观法则之中。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/sartre/",
+              "readingNote": {
+                "title": "精读要点：萨特与列维-斯特劳斯“辩证理性 vs 分析理性”论战究竟吵到了哪一块硬骨头上？",
+                "summary": "一方誓死捍卫“历史是由活生生受苦实践的人创造出来的不可逆意义过程”；另一方冷峻拆穿“人本身只是无意识结构短暂掠过的载体，所谓历史总体性不过是欧洲知识分子一厢情愿的神话投影”。",
+                "location": "Ch. IX（Chicago 1966:245–269；批萨特我思 248–256；消解人 247；历史编码神话 256–263）",
+                "closeReading": "精读第 9 章堪称解锁 1960 年代法国哲学格局（包括福柯《词与物》“人之死”与阿尔都塞《读〈资本论〉》“无主体历史过程”）的金钥匙：1）**对萨特“分析理性 vs 辩证理性”二分的拆解（pp. 245–247）**：萨特说研究蚂蚁窝和社会结构可以用冷冰冰的“分析理性”，唯独进入真正人类革命历史就必须跃升为“辩证理性”；列维-斯特劳斯反手一击——你所谓“辩证理性”绝不是一种神秘凌驾于逻辑之上的神圣天启，它只不过是分析理性自己在勇敢跨越自身边界、重构旧总体的奋力一跃，二者本质一脉相承；2）**“法国大革命”对于当代法国人就如同一则部落创始神话（pp. 253–254）**：当你在历史教科书里把 1789 年说成现代自由的必然发端时，你的心智运作其实跟澳洲土著吟唱祖先神话毫无分别！这一打击直接迫使萨特及后继欧陆学者全面反思“历史进步目的论”。",
+                "sources": [
+                  {
+                    "label": "SEP · Jean-Paul Sartre",
+                    "url": "https://plato.stanford.edu/entries/sartre/"
+                  },
+                  {
+                    "label": "IEP · Philosophy of Anthropology §3",
+                    "url": "https://iep.utm.edu/philosophy-of-anthropology/"
+                  }
+                ]
+              }
             }
           ]
         },
         {
           "id": "levi-strauss:work:raw-and-cooked",
           "title": "生食与熟食（神话学第一卷）",
-          "aliases": [],
+          "aliases": [
+            "生食与熟食",
+            "Le Cru et le cuit",
+            "The Raw and the Cooked"
+          ],
           "year": "1964",
           "maturity": "guided",
-          "description": "四卷本《神话学》开篇，以音乐赋格结构分析南美印第安数百则神话的符号变换网络。",
-          "readingNote": null,
+          "description": "气势磅礴的四卷本《神话学》（Mythologiques, 1964–1971）开山卷。全书舍弃一切常规章节目录，而按古典音乐奏鸣曲、赋格、主题与变奏编排全书，从巴西博罗罗部落一则“偷食火鸦巢”核心参照神话出发，横贯南美各族上百则创世、火之起源与毒物神话，破译感性品质（生/熟/腐、噪音/寂静）如何充当概念符号在无意识深处演绎自然向文化的转化。",
+          "edition": "四卷本《神话学》第 1 卷（含著名《序曲》Ouverture 与乐章各部）；Plon 1964 法文版；英译 John & Doreen Weightman（1969）",
+          "source": "https://www.college-de-france.fr/fr/chaire/claude-levi-strauss-anthropologie-sociale-chaire-statutaire",
+          "readingNote": {
+            "title": "全书导读：为什么一部解析印第安部落神话的书，开篇大谈“抽象绘画”与“十二音音乐”？",
+            "summary": "著名《序曲》（Ouverture）以极精致的美学哲学挑明全书宣言：神话与音乐一样都是“抹除了时间的机器”，只有剥去具体感性内容方能看到结构变换的交响规律。",
+            "location": "Le Cru et le cuit, Ouverture（Plon 1964:9–40; Weightman 1969:1–32）",
+            "closeReading": "精读《生食与熟食》最核心的哲学入口就在长篇《序曲》（Ouverture, 1964:9–40）：1）**“不是人在思考神话，而是神话在不知不觉中借人彼此思考”**（Nous ne prétendons donc pas montrer comment les hommes pensent dans les mythes, mais comment les mythes se pensent dans les hommes, et à leur insu, p. 20）：这一石破天惊的名言彻底悬置了作者主体意图，将全部四卷本构想为一套跨部落神话变换系统自我映射的共鸣腔；2）**康德主义的“无先验主体的唯物康德主义”（p. 19）**：保罗·利科曾当面追问列维-斯特劳斯“你这套普遍人类心智结构岂不成了没有先验主体的康德哲学（un kantisme sans sujet transcendantal）？”——列维-斯特劳斯竟在《序曲》欣然受下这一评价，表明心智结构不必悬于超验灵魂，而直接编码在感性世界与人类神经感官的客观交锋之中！",
+            "sources": [
+              {
+                "label": "Collège de France · 列维-斯特劳斯讲席",
+                "url": "https://www.college-de-france.fr/fr/chaire/claude-levi-strauss-anthropologie-sociale-chaire-statutaire"
+              },
+              {
+                "label": "IEP · Literary Theory §5",
+                "url": "https://iep.utm.edu/literary/"
+              }
+            ]
+          },
           "sections": []
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "locke",
@@ -37578,7 +39308,8 @@ window.philosophyAtlasData = {
       "shortName": "索绪尔",
       "latin": "Ferdinand de Saussure",
       "aliases": [
-        "德·索绪尔"
+        "德·索绪尔",
+        "索绪尔"
       ],
       "born": 1857,
       "died": 1913,
@@ -37586,65 +39317,312 @@ window.philosophyAtlasData = {
       "era": "twentieth",
       "domain": "language",
       "maturity": "deep",
-      "summary": "现代结构语言学与符号学之父。索绪尔把语言视为由纯粹差异构成的共时系统，其能指/所指、语言/言语与任意性原则，直接催生了二十世纪人类学、精神分析与后结构主义的“语言学转向”。",
-      "source": "https://plato.stanford.edu/entries/structuralism/",
+      "summary": "现代结构语言学与欧洲符号学（sémiologie）奠基人。索绪尔早年以历史比较语言学天才名噪欧洲，晚年在日内瓦大学三轮讲授普通语言学，彻底推翻将语言看作“现成事物名称清单”的命名论传统。他把语言确立为由纯粹关系与差异编织的共时社会系统，其“能指/所指任意性”“语言/言语”“共时/历时”及句段/联想双轴，不仅重构了语言哲学，更直接引爆了二十世纪人文学科（人类学、精神分析与解构主义）的“结构主义革命”。",
+      "scopeNote": "研读索绪尔必须高度警惕“生前著作”与“身后讲义/出土手稿”之间的巨大文献落差：① **历史比较语言学早年天才期（1876–1891）**：21 岁在莱比锡出版轰动学界的《论印欧语元音的原始系统》（1879），仅凭内部系统空位推论预言了后来才在赫梯语中被考古证实的“喉音假说”，后赴巴黎高等研究实践学院任教十载；② **日内瓦普通语言学三轮授课（1907–1911）**：1891 年返乡任教日内瓦大学，生前深感一般语言学基础概念支离破碎而迟迟不肯动笔成书，仅在 1907、1908–1909 与 1910–1911 年讲授三次《普通语言学》；③ **身后讲义整理与二十世纪末手稿颠覆**：1916 年学生夏尔·巴利（Charles Bally）与阿尔贝·薛施蔼（Albert Séchehaye）参酌阿尔贝·里德林格（Albert Riedlinger）等笔记拼编成《普通语言学教程》（CLG），虽塑造了整整一个结构主义时代，却删削了原笔记的游移争辩（乃至全书最著名的末句“语言学的唯一真正对象是就语言本身而研究的语言”实乃编者补笔！）；直到 1957 年罗贝尔·戈代尔（Robert Godel）《手稿来源》、1968–1974 年鲁道夫·恩格勒（Rudolf Engler）多栏批判校勘版，尤其是 1996 年在日内瓦索绪尔故居橘园惊现大批亲笔手稿（2002 年刊为《普通语言学手稿》ELG），学界方重识索绪尔作为严密言语哲学家的真实立体面貌。",
+      "source": "https://plato.stanford.edu/entries/linguistics/",
+      "additionalSources": [
+        {
+          "label": "SEP · Word Meaning（词义与索绪尔任意性原则）",
+          "url": "https://plato.stanford.edu/entries/word-meaning/"
+        },
+        {
+          "label": "SEP · Peirce's Theory of Signs（皮尔士—索绪尔双范式对读）",
+          "url": "https://plato.stanford.edu/entries/peirce-semiotics/"
+        },
+        {
+          "label": "SEP · Jacques Derrida（德里达解构语音中心主义）",
+          "url": "https://plato.stanford.edu/entries/derrida/"
+        },
+        {
+          "label": "IEP · Literary Theory §5 Structuralism",
+          "url": "https://iep.utm.edu/literary/"
+        },
+        {
+          "label": "Bibliothèque de Genève（日内瓦公共大学图书馆手稿原藏机构）",
+          "url": "https://www.bge-geneve.ch/"
+        }
+      ],
+      "corpus": {
+        "note": "法文通行巴利与薛施蔼 1916 初版（Lausanne/Paris: Payot）之图利奥·德·毛罗（Tullio De Mauro）权威批判评注本（Payot 1972 起屡印，附详细考异注疏 pp. 319–495）；文献校勘基准为 Rudolf Engler 四卷对照版 Cours de linguistique générale: Édition critique（Harrassowitz 1968–1974）及 1996 年日内瓦橘园新出土手稿整理本 Écrits de linguistique générale（Simon Bouquet & Rudolf Engler 编，Gallimard 2002）。英译通行 Wade Baskin 经典初译（1959，确立 signifier / signified 标准译名）及 Roy Harris 学术新译（1983）。中文通行高名凯据巴利本译《普通语言学教程》（商务印书馆，附岑麒祥等审校与德·毛罗注译本对照）、屠友祥《第三次普通语言学教程》（康斯坦丁笔记译本）与张绍杰等译本。（注：SEP 原《Structuralism》条目现已撤下返回 404，哲学辞书线索现分布于《Philosophy of Linguistics》《Word Meaning》《Derrida》及 IEP《Literary Theory》中。）",
+        "references": [
+          {
+            "label": "SEP · Philosophy of Linguistics",
+            "url": "https://plato.stanford.edu/entries/linguistics/"
+          },
+          {
+            "label": "SEP · Word Meaning",
+            "url": "https://plato.stanford.edu/entries/word-meaning/"
+          },
+          {
+            "label": "Cercle Ferdinand de Saussure（索绪尔学会官方文献站）",
+            "url": "https://www.cercleferdinanddesaussure.org/"
+          },
+          {
+            "label": "Bibliothèque de Genève（索绪尔遗稿馆藏中心）",
+            "url": "https://www.bge-geneve.ch/"
+          }
+        ]
+      },
+      "keywords": [
+        "能指与所指",
+        "符号任意性",
+        "语言与言语",
+        "共时与历时",
+        "语言价值与纯粹差异",
+        "句段与联想关系",
+        "一般符号学"
+      ],
       "featuredWorkTitles": [
         "普通语言学教程"
       ],
       "themes": [
         {
           "id": "saussure:theme:sign",
-          "title": "符号任意性与能指/所指",
-          "guide": "语言符号并非贴在现成事物上的标签，而是音响形象（能指）与概念（所指）之间的任意结合；正是这种无自然动机的约定关系使符号系统具有高度自律性。",
+          "title": "符号任意性、二元构成与去命名论",
+          "guide": "语言绝不是先有现成概念和外在事物、再替它们贴上现成语音标签的命名册。索绪尔把语言符号界定为心理的“音响形象”（能指 signifiant）与“概念”（所指 signifié）不可分割的双面纸张，且二者的结合完全出于社会约定而非自然必然性（任意性），从而彻底切断了词义与自然物理相似性之间的依赖。",
           "workIds": [
-            "saussure:work:course-general-linguistics"
+            "saussure:work:course-general-linguistics",
+            "saussure:work:writings-general-linguistics"
           ]
         },
         {
           "id": "saussure:theme:system",
-          "title": "语言与言语、共时与差异系统",
-          "guide": "区分作为社会规范系统的语言（langue）与个人实际发声的言语（parole）；在共时横截面上，语言中只有差异而没有先在的肯定项。",
+          "title": "语言与言语、价值网与纯粹差异",
+          "guide": "言语活动庞杂混沌、兼跨物理生理与社会，索绪尔从中划出“语言（langue）”与“言语（parole）”的界碑，把作为共享社会规范与无意识符号制度的 langue 设为科学对象。在此系统中，任何单个符号并不预先携带孤立实质意义；它的价值全凭在共时网中与其他相邻项在“句段组合”与“联想聚合”两轴上的彼此排斥与差异界定。",
           "workIds": [
-            "saussure:work:course-general-linguistics"
+            "saussure:work:course-general-linguistics",
+            "saussure:work:memoire-vowels"
           ]
+        },
+        {
+          "id": "saussure:theme:diachrony-semiology",
+          "title": "共时/历时之辨与一般符号学构想",
+          "guide": "反驳十九世纪新语法学派将语言学缩减为语音演变考据史的做法，索绪尔区分横截的共时系统与纵贯的历时演变——正如象棋棋局的当下攻防全由棋盘现有格局决定，与棋子此前走过多少步毫无干系。他更预言语言学只是尚未诞生的一般符号学（sémiologie）之核心示范支脉，涵盖礼仪、信号与一切社会表意制度。",
+          "workIds": [
+            "saussure:work:course-general-linguistics",
+            "saussure:work:writings-general-linguistics"
+          ]
+        }
+      ],
+      "themeRelations": [
+        {
+          "from": "saussure:theme:sign",
+          "to": "saussure:theme:system",
+          "label": "结构必然",
+          "note": "正因为单个符号的能指与所指之间毫无自然内在理据（任意性），符号才能逃脱私自篡改并不得不完全依靠整个社会共时系统内部的差异网络来固定价值。"
+        },
+        {
+          "from": "saussure:theme:system",
+          "to": "saussure:theme:diachrony-semiology",
+          "label": "方法划界",
+          "note": "将“语言”界定为相互依赖的价值网，必然要求剥离历史语音变迁的干扰——共时平面上的系统平衡与历时轴上的盲目局部语音变化构成两套不可混同的法则。"
+        },
+        {
+          "from": "saussure:theme:sign",
+          "to": "saussure:theme:diachrony-semiology",
+          "label": "跨科泛化",
+          "note": "一旦语言脱离发声器官和具体指称物而被定义为纯形式差异约定，“能指/所指”原理便自然推广为囊括人类神话、礼仪与亲属规则的一般符号学蓝图。"
         }
       ],
       "works": [
         {
           "id": "saussure:work:course-general-linguistics",
           "title": "普通语言学教程",
-          "aliases": [],
+          "aliases": [
+            "Cours de linguistique générale",
+            "Course in General Linguistics"
+          ],
           "year": "1916",
           "maturity": "deep",
-          "description": "奠定现代语言学与结构主义方法论的经典讲义，系统阐述符号任意性、共时/历时区分以及语言价值的差异构成原则。",
-          "attribution": "学生巴利与薛施蔼据 1907–1911 年日内瓦讲课笔记整理编成",
-          "source": "https://fr.wikisource.org/wiki/Cours_de_linguistique_g%C3%A9n%C3%A9rale/Texte_entier",
-          "readingNote": null,
+          "description": "二十世纪结构主义思潮的绝对策源地。索绪尔在日内瓦的三度授课里系统推翻语言命名论与纯历史语文学霸权，相继奠定“语言/言语”“能指/所指”“共时/历时”与“句段/联想关系”四大理论支柱，提出名震思想界的论断：“在语言中只有差异，甚至没有肯定项。”",
+          "attribution": "讲义遗编：由门生夏尔·巴利（Charles Bally）与阿尔贝·薛施蔼（Albert Séchehaye）协同学者阿尔贝·里德林格，据 1907、1908–1909、1910–1911 年日内瓦大学三轮学生课堂笔记（非索绪尔亲笔书稿）于 1916 年身后整理编纂",
+          "edition": "导论七章及正文五编（Part I 一般原则；Part II 共时语言学；Part III 历时语言学；Part IV 地理语言学；Part V 回顾）；Payot De Mauro 评注版 / Engler 校勘版 CLG/E；英译 Baskin (1959) / Harris (1983)",
+          "source": "https://www.cercleferdinanddesaussure.org/",
+          "catalog": "https://plato.stanford.edu/entries/linguistics/",
+          "readingNote": {
+            "title": "全书导读：读《普通语言学教程》如何分辨“巴利—薛施蔼整理本”的几何清晰与索绪尔亲笔思想的微妙张力？",
+            "summary": "索绪尔生前极度焦虑“语言学尚无现成稳妥范畴可用”，1916 年整编本却以近乎几何公理的爽利口吻出世，这种落差构成了二十世纪手稿考据与后结构主义争论的焦点。",
+            "location": "Cours de linguistique générale, Introduction & Parties I–V（De Mauro 1972:13–317）",
+            "closeReading": "精读此书须具备双重文本意识：1）从思想史生效而言，正是 1916 年巴利与薛施蔼按“导论—一般原则—共时—历时”逻辑重排成的教科书体裁，赋予了雅各布森、列维-斯特劳斯、拉康、巴特与梅洛-庞蒂一套利落锋利的“结构主义方法论工具箱”；2）但自 1957 年戈代尔、1968 年恩格勒对比学生笔记（尤以第 3 轮课程笔记最为接近本真秩序：原演讲其实是先讲具体地域语史，再提炼符号和系统一般原则！）以及 1996 年橘园亲笔手稿现世后，学界证实编者把“语言 vs 言语”的相互纠缠硬化成了单向排斥，且把第 1 编第 1 章那幅著名的“树与马”小图从原笔记更微妙的哲思中简化了，甚至全书压轴名言也属编者加写——读《教程》正该从这些结构裂缝处逼近真实索绪尔。",
+            "sources": [
+              {
+                "label": "SEP · Philosophy of Linguistics",
+                "url": "https://plato.stanford.edu/entries/linguistics/"
+              },
+              {
+                "label": "Cercle Ferdinand de Saussure",
+                "url": "https://www.cercleferdinanddesaussure.org/"
+              }
+            ]
+          },
           "sections": [
+            {
+              "id": "saussure:work:course-general-linguistics:sec:langue-parole-writing",
+              "kind": "chapter",
+              "name": "导论第 3–6 章·语言（langue）vs 言语（parole）与文字的外在性",
+              "title": "《普通语言学教程》导论第 3–6 章·语言（langue）vs 言语（parole）与文字的外在性",
+              "location": "Introduction Chs. III–VI（De Mauro 1972:23–54; Baskin 1959:7–32）",
+              "text": "面对人类言语活动（langage）杂糅了空气声波振动、声带生理、个人随兴冲动与社会惯例的混杂面貌，导论第 3 章以果断的外科手术切出科学语言学的唯一核心对象——**语言（langue）**，以对抗个人临场实施的**言语（parole）**：语言是超越个人意志的社会制度与集体契约宝库，好比所有成员脑海里共同拷贝了一套无形辞典与语法规则；言语则是单个说话者在此时此地主动调动符码完成的个体表达（它不仅是社会性的执行场，更是日后推动语言暗中变异的动力通道）。随后第 3 章末预言了一门囊括社会一切表意系统的**符号学（sémiologie）**。而在第 6 章《文字对语言的再现》中，索绪尔竟以极严厉口吻警告：文字绝不是语言本体，它仅仅是记录口语声音的外在“衣服”，甚至把文字凭借拼写稳固性反过来改变语音的行为谴责为“文字篡夺了口语的自然角色（une usurpation）”——这一章后来遭到德里达《论文字学》致命的解构解剖。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/derrida/",
+              "readingNote": {
+                "title": "精读要点：第 6 章斥责文字“篡夺”口语，如何恰恰自己背叛了第 1 编与第 2 编的“纯形式非实质论”？",
+                "summary": "索绪尔一方面宣称语言符号毫无自然实质依赖、纯由形式差异构成，另一方面却在第 6 章猛批书写符号篡夺了口语的自然合法王座，露出西方“语音中心主义”破绽。",
+                "location": "Introduction Ch. III §3 (29–35 符号学) & Ch. VI (44–54 文字篡夺与拼写专横)",
+                "closeReading": "精读导论第 3–6 章要牢牢抓住这一思想史上的经典自相矛盾：1）**“语言并非实体而是形式”的激进承诺**：按照导论第 3–4 章，语言学的内在对象完全不受材质（声音震动还是手势线条）决定；2）**第 6 章的突然反悔（De Mauro 45–52）**：索绪尔却情绪激昂地批判“书面文字像照相底片取代真人脸庞一样迷住了语言学家”，仿佛语音才是与心灵思考亲密相连的自然在场，文字则是危险的外来寄生虫与拼写暴力（如法语拼写不发音字母导致读音畸变）。德里达在《论文字学》第 1 部第 2 章（《语言学与文字学》）正是抓住索绪尔在 Ch. VI 与 Ch. II 之间无法掩盖的自相矛盾，论证哪怕最初步的口语语音辨识，其内部早就依赖着类似文字的普遍**间隔、重复与踪迹（即“原初书写” archi-écriture）**。",
+                "sources": [
+                  {
+                    "label": "SEP · Jacques Derrida §2–3",
+                    "url": "https://plato.stanford.edu/entries/derrida/"
+                  },
+                  {
+                    "label": "IEP · Literary Theory §5",
+                    "url": "https://iep.utm.edu/literary/"
+                  }
+                ]
+              }
+            },
             {
               "id": "saussure:work:course-general-linguistics:sec:arbitrariness",
               "kind": "chapter",
-              "name": "语言符号的性质与任意性",
-              "title": "《普通语言学教程》语言符号的性质与任意性",
-              "location": "第1编第1章",
-              "text": "索绪尔将符号界定为心理的音响形象（能指）与概念（所指）的二面统一体，并确立两条基本原则：能指与所指的联系是任意的，能指的展开具有时间上的线条性。",
+              "name": "第 1 编第 1–2 章·符号二元结构、任意性原则与不变/可变辩证",
+              "title": "《普通语言学教程》第 1 编第 1–2 章·符号二元结构、任意性原则与不变/可变辩证",
+              "location": "Partie I, Chs. I–II（De Mauro 1972:97–113; Baskin 1959:65–78）",
+              "text": "第 1 编第 1 章彻底破除“事物在先、语词随后贴牌”的命名论（nomenclature），将语言符号（signe）定义为两项纯粹心理项的紧致结合：概念与音响形象（并非空气里的物理噪音，而是听觉记忆心理印迹），并正式定名为**所指（signifié）**与**能指（signifiant）**。据此确立全书两大公理：第一，**符号任意性**（l'arbitraire du signe）——“sœur”（姐妹）这个念头与发出 s-ö-r 这串音串毫无任何自然内在牵连（否则全世界语言都会用同一个词），正因没有自然理据，一切语言（甚至连拟声词与感叹词）才彻底听凭社会历史约定（而在第 2 编 Ch. 6 又补充“相对任意性”即词缀派生理据限制）；第二，**能指的线条性**（linéarité）——与绘画可以同时展开多维视觉要素不同，语音能指只能在时间轴上逐个接续排列成一维链条。第 2 章揭示任意性导出的微妙悖论：正因为没有任何“理据”可以争辩（如为何叫“狗”不叫“猫”），个人无法凭空说服社会修改能指（**不可变性**），又恰恰因为能指与所指毫无天然死锁，语言在漫长岁月中反倒不断悄然漂移滑动（**可变性**）。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/word-meaning/",
+              "readingNote": {
+                "title": "精读要点：破除对“任意性”的三大误读——绝对不是“每个人可以随便改词义”",
+                "summary": "索绪尔刻意强调“任意（arbitraire）”不等于任由说话人自由挑选（libre choix），它反倒意味着能指在缺乏自然逻辑根据的情况下，毫无反抗余地地被强制捆绑在集体继承之上。",
+                "location": "Partie I Chs. I–II（De Mauro 97–113；尤论拟声词 101–102；不变/可变性 104–113）",
+                "closeReading": "精读第 1–2 章是辨别索绪尔与皮尔士及分析哲学差异的分水岭：1）**所指（signifié）是“概念”而非“现实外物”（référent）**：常见粗疏误解把所指当作桌椅等外在客观物理对象（即误把“任意性”看成“单词与物理实物的关系”）；索绪尔明确把外部物理事物排除在符号结构之外——符号连接的是**心理概念**与**心理听觉印记**（正因如此，不同语言甚至会对“概念本身”做出完全不同的切片，例如英文 sheep 对应法文 mouton 却与 mutton 切分不同！）；2）**与皮尔士三元符号学的本质对峙**：皮尔士在《符号学与逻辑文稿》中保留了“对象（Object）—符号（Representamen）—解释项（Interpretant）”与指涉事实的物理/逻辑“指示符”（index）及相似性“图像符”（icon）；索绪尔却以“心理二元闭环 + 社会继承约定”开创了欧陆语言中心符号学；3）**拉康的“倒转”伏笔**：拉康在《无意识中文字的动因》将索绪尔的“所指在上、能指在下”的椭圆简图彻底颠倒为大写的能指 $S$ 隔着一道抗拒的横杠悬于所指 $s$ 之上（$S/s$），取消了二者之间的一一闭合。",
+                "sources": [
+                  {
+                    "label": "SEP · Word Meaning §2",
+                    "url": "https://plato.stanford.edu/entries/word-meaning/"
+                  },
+                  {
+                    "label": "SEP · Peirce's Theory of Signs",
+                    "url": "https://plato.stanford.edu/entries/peirce-semiotics/"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "saussure:work:course-general-linguistics:sec:synchrony-diachrony",
+              "kind": "chapter",
+              "name": "第 1 编第 3 章与第 3 编·共时态与历时态的彻底分离",
+              "title": "《普通语言学教程》第 1 编第 3 章与第 3 编·共时态与历时态的彻底分离",
+              "location": "Partie I Ch. III（De Mauro 1972:114–140）& Partie III（193–260）",
+              "text": "在十九世纪被德国“新语法学派”一统天下的历史比较语言学氛围中，第 1 编第 3 章投下方法论重磅炸弹——将“静力学（共时态 synchronie）”与“演化学（历时态 diachronie）”彻底剥离，甚至用几何十字轴宣告二者不可在同一门科学中混杂研究。共时轴关心同时并存的各个要素如何相互制约构成一套有意义的表达系统；历时轴则追踪跨越时间的单个要素孤立变化（如某条古高地德语辅音音变）。索绪尔抛出传世之喻——**一盘正在进行的国际象棋**（De Mauro 125–127）：一位中途走进棋室的观棋者，完全无需打听这盘棋先前走过哪几百步（历时过程），单靠凝视此刻棋盘上每一枚棋子的相对位置（共时态）就能彻底算清整局的胜负威力！更关键的是，历时语音变化原本盲目而局部（它从不怀着“我要完善语法体系”的故意去动某个音素），可一旦某个孤立局部滑变发生，整个共时棋盘便瞬间自动重算全部均衡，产生出令人目瞪口呆的新共时结构。",
+              "editorialPassage": true,
+              "reference": "https://plato.stanford.edu/entries/linguistics/",
+              "readingNote": {
+                "title": "精读要点：为什么索绪尔坚称说话人只生活在“共时平面”里，而历史语文学家往往反而被词源欺骗？",
+                "summary": "日常说话者根本不需要知道某个现代英语单词源于拉丁语还是古诺尔斯语——词汇在此时此刻能够交流的意义，全凭今天并存的共时差异网络。",
+                "location": "Partie I Ch. III（De Mauro 114–140；植物茎剖面喻与象棋喻 125–127）",
+                "closeReading": "精读共时/历时之辨极易踩入“以为索绪尔厌恶历史”的误区，其实内里机制远为精深：1）**“不是没有历史，而是历史改变的方式是盲目的，体系重新获得秩序的方式则是共时的”**：如果因为一块小语音流变（比如德语 *fōt / fōti* 复数元音受后面 i 同化变成 *fēt*，后来末尾 i 又脱落），结果却在共时系统中凭空造出了 *foot / feet* 的元音交替复数法则！历时变化是偶然局部的物理声学偏移，却迫使共时体系整体重新编组利用这一新差异（De Mauro 120–122）；2）**结构人类学与历史主义冲突的种子**：当列维-斯特劳斯将这把“共时优先于历时”的方法手术刀搬去解剖亲属与神话体系，并在《野性的思维》第 9 章直接用以反击萨特《辩证理性批判》时，法语哲坛爆发了二十世纪最剧烈的“结构 vs 历史主体辩证法”大论战。",
+                "sources": [
+                  {
+                    "label": "SEP · Philosophy of Linguistics",
+                    "url": "https://plato.stanford.edu/entries/linguistics/"
+                  },
+                  {
+                    "label": "Cercle Ferdinand de Saussure",
+                    "url": "https://www.cercleferdinanddesaussure.org/"
+                  }
+                ]
+              }
             },
             {
               "id": "saussure:work:course-general-linguistics:sec:linguistic-value",
               "kind": "chapter",
-              "name": "语言的价值与纯粹差异",
-              "title": "《普通语言学教程》语言的价值与纯粹差异",
-              "location": "第2编第4章",
-              "text": "以象棋棋子为喻，说明一个词的意义并不源于孤立指称，而取决于它在同一共时系统中与其他词的邻接、对立和替换关系——在语言中只有差异。",
+              "name": "第 2 编第 4–5 章·语言价值、纯粹差异系统与句段/联想双轴",
+              "title": "《普通语言学教程》第 2 编第 4–5 章·语言价值、纯粹差异系统与句段/联想双轴",
+              "location": "Partie II, Chs. IV–V（De Mauro 1972:155–180; Baskin 1959:111–131）",
+              "text": "第 2 编第 4 章《语言的价值》是全书最富纯哲学光辉的巅峰段落。在未有语言介入之前，“思想只是一团混沌模糊的星云”，而声音也只是一片不定形的连续物质；语言就像大风吹过水面激起的波纹，在思想星云与声音泥淖之间同步切割出成对的价值切片（De Mauro 155–157）。仿照经济学商品交换价值（既能以 5 法郎换面包，又能对比 1 法郎和 10 法郎铜币），词的“**语言价值**”（valeur）绝不能只靠单独查看它脑内的“意指概念”来定，而全盘取决于它在整个词汇共时网中“所有和它相近的邻词都**不是它**”的反面划界（例如法文 *louer* 同时包揽英文 *rent* 与 *let*，英文 *mutton* 因迫于 *sheep* 并存而在餐桌界被切割出独特价值）。索绪尔据此立下二十世纪名言：**“在语言中只有差异（dans la langue il n'y a que des différences），甚至没有先在的肯定项”**（De Mauro 166）。紧接第 5 章把系统内符号的运作关系拆分为两条正交轴：在语流上前后相接的**句段关系**（rapports syntagmatiques，在场组合），以及在脑海记忆库中凭词根、词尾或语义同类潜在聚拢的**联想关系**（rapports associatifs，即后世雅各布森所称“聚合轴 paradigmatic”，不在场替换）。",
               "editorialPassage": true,
-              "readingNote": null
+              "reference": "https://plato.stanford.edu/entries/linguistics/",
+              "readingNote": {
+                "title": "精读要点：从“语言中只有差异”到“符号作为一个整体却是一个肯定事实”的最后反转",
+                "summary": "许多后结构主义导读只背诵前半句“只有差异”，却漏读了索绪尔同一页最后一段关于“整体符号之肯定项”与“对立（opposition）”的精细补充。",
+                "location": "Partie II Ch. IV（De Mauro 155–169，尤 pp. 166–169）& Ch. V（170–180）",
+                "closeReading": "精读第 4–5 章必须读清两处极其精细的辩证平衡，以免陷入粗浅“虚无主义能指狂欢”：1）**“只有差异”究竟适用于哪个层级？**（De Mauro 166–168）：若单独把“所指（概念）”拆开看，概念之间只有彼此划界而无实体；若单独把“能指（音素）”拆开看，音位之间也全靠不混淆的纯差异（p ≠ b）立身；**但当特定一个能指与特定一个所指结合为完整具体的“符号”时，索绪尔明确承认“我们就面对着一个在自身秩序内作为肯定项（fait positif）而存在的符号事实”，此时不再只谈消极差异，而谈两个完整符号之间的“对立”（opposition）**；2）**“横向句段 + 纵向联想”双轴的无穷思想史回响**：雅各布森直接将句段/联想双轴转化为修辞学的“换喻（邻近组合）vs 隐喻（相似替换）”与失语症分类；列维-斯特劳斯用“旋律历时排列 + 和声共时叠加”的乐谱矩阵分析神话；巴特则用这两轴拆解时装与饮食体系；梅洛-庞蒂也在《符号》中热情赞美这一“意义在符号间隙横向萌发”的模型。",
+                "sources": [
+                  {
+                    "label": "SEP · Philosophy of Linguistics",
+                    "url": "https://plato.stanford.edu/entries/linguistics/"
+                  },
+                  {
+                    "label": "SEP · Jacques Derrida §3",
+                    "url": "https://plato.stanford.edu/entries/derrida/"
+                  }
+                ]
+              }
             }
           ]
+        },
+        {
+          "id": "saussure:work:memoire-vowels",
+          "title": "论印欧语元音的原始系统",
+          "aliases": [
+            "Mémoire sur le système primitif des voyelles dans les langues indo-européennes"
+          ],
+          "year": "1879",
+          "maturity": "guided",
+          "description": "索绪尔年仅 21 岁在莱比锡发表的唯一一部生前公开出版专著（实际印行于 1878 年底，扉页标 1879）。他摒弃零敲碎打的孤立语音考证，破天荒将原始印欧语元音交替视作一套受系统均衡法则约束的代数矩阵，推导出两个在当时已知所有印欧语中音值已失传、仅留空白空位的抽象声学成分“声系数”（coefficients sonantiques），半世纪后竟在刚破译的赫梯语契形文字中被考古直接证实，史称“喉音理论”。",
+          "edition": "1879 年莱比锡 Teubner 初版（Recueil des publications scientifiques de F. de Saussure, 1922 重印）",
+          "source": "https://www.cercleferdinanddesaussure.org/",
+          "readingNote": {
+            "title": "导读：为什么早在《普通语言学教程》诞生前三十多年，索绪尔的青年语文学已蕴含“关系优先于实体”的纯粹结构思想？",
+            "summary": "索绪尔并未先从实体发声找到某个真实“喉音”，而是从元音长度和交替格子的系统对称空位反推“那里必然曾存在一个系统占位要素”。",
+            "location": "Mémoire sur le système primitif des voyelles（1879）",
+            "closeReading": "把 1879 年青年《备忘录》与 1916 年《教程》放在一起，就能消除“索绪尔早年搞历史语文学、晚年才突然发明结构主义”的错觉：1）在 1879 年书里，索绪尔处理的是典型历时比较课题，所用的工具却已是彻底的结构代数法——正如天文学家靠行星轨道扰动算出尚未被望远镜看到的海王星，他用结构空位“*A*”与“*O*”预测了未知音素的体系功能，而不急着猜测它当年在喉咙哪一点振动；2）1927 年波兰学者库里洛维奇（Jerzy Kuryłowicz）果然在刚出土的古代赫梯语中发现恰好吻合“*A*”位置的真实辅音 *ḫ*！这一跨越半个世纪的伟大实证预言，雄辩地展示了“纯粹关系结构”比感官声学实体更具穿透力。",
+            "sources": [
+              {
+                "label": "Cercle Ferdinand de Saussure",
+                "url": "https://www.cercleferdinanddesaussure.org/"
+              },
+              {
+                "label": "SEP · Philosophy of Linguistics",
+                "url": "https://plato.stanford.edu/entries/linguistics/"
+              }
+            ]
+          },
+          "sections": []
+        },
+        {
+          "id": "saussure:work:writings-general-linguistics",
+          "title": "普通语言学手稿",
+          "aliases": [
+            "Écrits de linguistique générale",
+            "Writings in General Linguistics"
+          ],
+          "year": "2002",
+          "maturity": "guided",
+          "description": "二十世纪语言哲学与文献校勘学轰动性的出土遗编。1996 年在日内瓦索绪尔家族老宅橘园（l'Orangerie）意外发掘出一大批尘封的索绪尔亲笔手稿（包括拟撰《关于语言的双重本质》专著草稿），与日内瓦图书馆藏早期札记合编成卷，于 2002 年由西蒙·布凯（Simon Bouquet）与鲁道夫·恩格勒校订刊行，彻底修正了 1916 年讲义编本强加给索绪尔的僵化二分印象。",
+          "attribution": "1996 年日内瓦发现之索绪尔亲笔遗稿与日内瓦公共图书馆旧藏笔记合编；Simon Bouquet & Rudolf Engler 编订（2002）",
+          "edition": "Gallimard 2002 法文初版（含 De l'essence double du langage）；英译 Carol Sanders & Matthew Pires (Oxford UP 2006)",
+          "source": "https://www.bge-geneve.ch/",
+          "readingNote": {
+            "title": "导读：1996 年橘园手稿如何掀翻了把索绪尔当成“静态共时封闭教条创始人”的刻板印象？",
+            "summary": "亲笔草稿显示索绪尔本人远比他的学生编者更具哲学自省与辩证敏感——他反复强调语言与说话者实时阐释之间永不停歇的互构流动性。",
+            "location": "De l'essence double du langage, Écrits de linguistique générale（Gallimard 2002:15–88）",
+            "closeReading": "对照 2002 年《普通语言学手稿》（尤其第一部分《论语言的双重本质》）与 1916 年巴利编本，立刻能看清三处关键思想修正：1）**不是把“言语”踢出科学大门，而是“言语与语言在每一次话语事件里互为四重交叠”**：亲笔手稿表明索绪尔极度关注意义如何在具体语境（discourse / parole）中即席重造系统价值，并非一味冻结静止的共时晶体；2）**“四元对立”与价值的不确定性**：比起教科书式的二元切割，亲笔稿充满了对“一个孤立形式若脱开整个历史—语境意义网络便根本无法被同一认定”的激进现象学洞见；3）**拆穿 1916 年伪名言**：2002 年卷对照 Engler 笔记彻底坐实，1916 年版尾页那句被反复当作“纯结构主义宪法”的“语言学唯一的、真正的对象是就语言本身而为语言本身研究的语言”乃巴利和薛施蔼二人总结编造的收尾句，索绪尔亲笔原意其实更近于“没有主体的历史性意义阐释之流”。",
+            "sources": [
+              {
+                "label": "Bibliothèque de Genève（日内瓦手稿原藏馆）",
+                "url": "https://www.bge-geneve.ch/"
+              },
+              {
+                "label": "Cercle Ferdinand de Saussure",
+                "url": "https://www.cercleferdinanddesaussure.org/"
+              }
+            ]
+          },
+          "sections": []
         }
-      ],
-      "themeRelations": []
+      ]
     },
     {
       "id": "schelling",
@@ -46154,14 +48132,15 @@ window.philosophyAtlasData = {
       "fromPerson": "nietzsche",
       "toPerson": "freud",
       "fromNode": "nietzsche:work:genealogy-of-morals:sec:essay2",
-      "toNode": "freud:work:civilization-discontents",
+      "toNode": "freud:work:civilization-discontents:sec:aggression-guilt",
       "type": "承接",
-      "note": "尼采在《道德的谱系》中关于本能受阻转向内心形成“内疚良知”的心理学洞察，深刻预告了弗洛伊德的超我与压抑学说；弗洛伊德坦言曾刻意晚读尼采以避免受其惊人相似直觉的干扰。",
+      "note": "尼采在《道德的谱系》第二篇中揭示动物性本能受阻转向内心啃噬自身形成“负罪良心”，与弗洛伊德在《文明及其不满》第 7 章阐述的攻击驱力内化为残酷“超我”高度同构；弗洛伊德在《自传研究》坦言早年曾刻意避读尼采以避免干扰其独立临床观察。",
       "main": false,
-      "source": "https://plato.stanford.edu/entries/freud/",
+      "source": "https://iep.utm.edu/freud/",
       "reference": {
-        "label": "弗洛伊德《自传研究》与《文明及其不满》第 7 章",
-        "kind": "primary"
+        "label": "弗洛伊德《文明及其不满》第 7 章（SE XXI:123–133）与《自传研究》（SE XX:59–60）对照尼采《道德的谱系》第二篇",
+        "kind": "primary",
+        "work": "文明及其不满"
       },
       "additionalReference": null
     },
@@ -46573,14 +48552,14 @@ window.philosophyAtlasData = {
       "id": "freud-marcuse",
       "fromPerson": "freud",
       "toPerson": "marcuse",
-      "fromNode": "freud:work:civilization-discontents",
+      "fromNode": "freud:work:civilization-discontents:sec:aggression-guilt",
       "toNode": "marcuse:work:eros-and-civilization:sec:surplus-repression",
       "type": "回应",
-      "note": "马尔库塞在《爱欲与文明》中正面改写弗洛伊德《文明及其不满》“文明必然加深压抑”的悲观论断，引入“基本压抑”与“额外压抑”及“操作原则”的历史区分，论证在当代丰裕生产力条件下“满足的理性”与非压抑性文明并非空想。",
+      "note": "马尔库塞在《爱欲与文明》中正面改写弗洛伊德《文明及其不满》第 5–8 章“文明必然加深压抑与罪疚”的悲观论断，引入“基本压抑”与“额外压抑”及“操作原则”的历史区分，论证在当代丰裕生产力条件下“满足的理性”与非压抑性文明并非空想。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/marcuse/",
       "reference": {
-        "label": "马尔库塞《爱欲与文明》第 1–2、6 章（Beacon Press 1955:11–54, 129–139）对照弗洛伊德《文明及其不满》",
+        "label": "马尔库塞《爱欲与文明》第 1–2、6 章（Beacon Press 1955:11–54, 129–139）对照弗洛伊德《文明及其不满》（SE XXI:106–145）",
         "kind": "primary",
         "work": "爱欲与文明"
       },
@@ -46607,14 +48586,15 @@ window.philosophyAtlasData = {
       "fromPerson": "freud",
       "toPerson": "lacan",
       "fromNode": "freud:work:interpretation-of-dreams:sec:dream-work",
-      "toNode": "lacan:work:ecrits",
+      "toNode": "lacan:work:ecrits:sec:instance-of-letter",
       "type": "承接",
-      "note": "拉康高举“回到弗洛伊德”旗帜，反击美国自我心理学对弗洛伊德的庸俗化，借语言学重释梦工作的凝缩与移置，确立“无意识像语言一样构成”的核心命题。",
+      "note": "拉康高举“回到弗洛伊德”旗帜，反击美国自我心理学对弗洛伊德的庸俗化，在《无意识中文字的动因》借索绪尔与雅各布森重释《梦的解析》第 6 章梦工作的凝缩与移置，确立“无意识像语言一样构成”及隐喻/转喻公式。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/lacan/",
       "reference": {
-        "label": "拉康《文集·无意识中文字的动因》（1957）",
-        "kind": "primary"
+        "label": "拉康《文集·无意识中文字的动因》（Seuil 1966:493–528; Fink 2006:412–441）对照弗洛伊德《梦的解析》第 6 章",
+        "kind": "primary",
+        "work": "文集"
       },
       "additionalReference": null
     },
@@ -46623,14 +48603,15 @@ window.philosophyAtlasData = {
       "fromPerson": "saussure",
       "toPerson": "lacan",
       "fromNode": "saussure:work:course-general-linguistics:sec:arbitrariness",
-      "toNode": "lacan:work:ecrits",
+      "toNode": "lacan:work:ecrits:sec:instance-of-letter",
       "type": "承接",
-      "note": "拉康颠覆索绪尔的符号公式，把大写的能指置于所指之上（S/s），强调意义并非固定对应单个所指，而是在能指链的不断滑动与隐喻/转喻置换中产生。",
+      "note": "拉康在《无意识中文字的动因》中彻底倒转索绪尔《普通语言学教程》的椭圆符号图式，把大写的能指置于隔绝栏上方的所指之上（S/s），论证意义并不绑定单个现成概念，而是在能指链的不断滑动、缝合与隐喻/转喻置换中生成。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/lacan/",
       "reference": {
-        "label": "拉康《文集·无意识中文字的动因》",
-        "kind": "primary"
+        "label": "拉康《文集·无意识中文字的动因》（Seuil 1966:497–518; Fink 2006:414–431）对照索绪尔《普通语言学教程》第 1 编第 1 章",
+        "kind": "primary",
+        "work": "文集"
       },
       "additionalReference": null
     },
@@ -46849,14 +48830,15 @@ window.philosophyAtlasData = {
       "fromPerson": "saussure",
       "toPerson": "levi-strauss",
       "fromNode": "saussure:work:course-general-linguistics:sec:linguistic-value",
-      "toNode": "levi-strauss:work:structural-anthropology",
+      "toNode": "levi-strauss:work:structural-anthropology:sec:phonology-kinship",
       "type": "承接",
-      "note": "列维-斯特劳斯经雅各布森引介将索绪尔的共时差异与音位对立方法整体移植到人类学，揭示亲属婚姻、图腾与神话同样如语言般由无意识二元结构构成。",
+      "note": "列维-斯特劳斯经雅各布森引介将索绪尔的共时差异系统与布拉格音位对立方法整体移植到人类学，在《结构人类学》第 2 章借“亲属原子”证明亲属称谓、婚姻与神话同样受无意识二元关系矩阵支配。",
       "main": true,
-      "source": "https://plato.stanford.edu/entries/structuralism/",
+      "source": "https://iep.utm.edu/philosophy-of-anthropology/",
       "reference": {
-        "label": "列维-斯特劳斯《结构人类学》第 2 章「语言学和人类学中的结构分析」",
-        "kind": "primary"
+        "label": "列维-斯特劳斯《结构人类学》第 2 章「语言学和人类学中的结构分析」（Basic Books 1963:31–54）对照索绪尔《普通语言学教程》第 2 编第 4 章",
+        "kind": "primary",
+        "work": "结构人类学"
       },
       "additionalReference": null
     },
@@ -46865,14 +48847,15 @@ window.philosophyAtlasData = {
       "fromPerson": "rousseau",
       "toPerson": "levi-strauss",
       "fromNode": "rousseau:work:inequality:sec:part1-state-of-nature",
-      "toNode": "levi-strauss:work:tristes-tropiques",
+      "toNode": "levi-strauss:work:tristes-tropiques:sec:rousseau-entropy",
       "type": "承接",
-      "note": "列维-斯特劳斯盛赞卢梭为“人文科学之父”，在《忧郁的热带》与纪念演讲中推崇卢梭通过同情与自我陌生化去理解异文化、反思现代文明代价的伦理眼光。",
+      "note": "列维-斯特劳斯推尊卢梭为“人文科学真正的奠基人”，在《忧郁的热带》第 38 章《一小杯朗姆酒》及 1962 年专题讲演中盛赞卢梭通过怜悯与自我陌生化去凝视他者、反思近代殖民文明代价的伦理眼光。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/rousseau/",
       "reference": {
-        "label": "列维-斯特劳斯《忧郁的热带》第 38 章、《卢梭：人文科学的奠基人》（1962）",
-        "kind": "primary"
+        "label": "列维-斯特劳斯《忧郁的热带》第 38 章（Weightman 1973:383–393）及《卢梭：人文科学的奠基人》（1962）",
+        "kind": "primary",
+        "work": "忧郁的热带"
       },
       "additionalReference": null
     },
@@ -47379,15 +49362,16 @@ window.philosophyAtlasData = {
       "id": "saussure-derrida",
       "fromPerson": "saussure",
       "toPerson": "derrida",
-      "fromNode": "saussure:work:course-general-linguistics:sec:arbitrariness",
+      "fromNode": "saussure:work:course-general-linguistics:sec:langue-parole-writing",
       "toNode": "derrida:work:grammatology:sec:end-of-book",
       "type": "回应",
-      "note": "德里达赞赏索绪尔揭示语言由纯粹差异构成，却在《论文字学》第 1 部第 2 章剖析索绪尔把书写贬为口语外在污染的矛盾，借“原初书写”与“延异”彻底解构西方语音中心主义。",
+      "note": "德里达高度肯定索绪尔揭示语言由纯粹差异构成，却在《论文字学》第 1 部第 2 章抓住《普通语言学教程》导论第 6 章“文字对语言的篡夺”展开解构，剖析其把书写贬为口语外在污染的矛盾，借“原初书写”与“延异”彻底解构西方语音中心主义。",
       "main": true,
       "source": "https://plato.stanford.edu/entries/derrida/",
       "reference": {
-        "label": "德里达《论文字学》第 1 部第 2 章「语言学与文字学」对照索绪尔《普通语言学教程》导论第 6 章",
-        "kind": "primary"
+        "label": "德里达《论文字学》第 1 部第 2 章「语言学与文字学」（Minuit 1967:42–108）直批索绪尔《普通语言学教程》导论第 6 章",
+        "kind": "primary",
+        "work": "论文字学"
       },
       "additionalReference": null
     },
@@ -47402,8 +49386,9 @@ window.philosophyAtlasData = {
       "main": true,
       "source": "https://plato.stanford.edu/entries/feminism-gender/",
       "reference": {
-        "label": "巴特勒《性别麻烦》第 1 章第 2–3 节（1990）",
-        "kind": "primary"
+        "label": "巴特勒《性别麻烦》第 1 章第 2–3 节（Routledge 1999:11–18）与第 3 章第 4 节直承并推进波伏娃《第二性》",
+        "kind": "primary",
+        "work": "性别麻烦：女性主义与身份的颠覆"
       },
       "additionalReference": null
     },
@@ -47418,8 +49403,9 @@ window.philosophyAtlasData = {
       "main": true,
       "source": "https://plato.stanford.edu/entries/feminism-gender/",
       "reference": {
-        "label": "巴特勒《性别麻烦》第 3 章第 2 节（1990）与《权力的精神生活》（1997）对照福柯《知识的意志》",
-        "kind": "primary"
+        "label": "巴特勒《性别麻烦》第 3 章第 2 节（Routledge 1999:119–141）与《权力的精神生活》第 3 章（1997）对照福柯《知识的意志》",
+        "kind": "primary",
+        "work": "性别麻烦：女性主义与身份的颠覆"
       },
       "additionalReference": null
     },
@@ -47428,14 +49414,15 @@ window.philosophyAtlasData = {
       "fromPerson": "derrida",
       "toPerson": "butler",
       "fromNode": "derrida:work:writing-and-difference:sec:structure-sign-play",
-      "toNode": "butler:work:bodies-that-matter",
+      "toNode": "butler:work:bodies-that-matter:sec:materialization-citationality",
       "type": "承接",
-      "note": "巴特勒在《重要的身体》中承接德里达（包括《书写与差异》的去中心重复观及《签名 事件 语境》的符号“可引述性” citationality）论证，说明性别规范为何须靠不断重复来维系、又为何总在重复错位中暴露颠覆缝隙。",
+      "note": "巴特勒在《重要的身体》导论与第 1 章中承接德里达（包括《书写与差异》的去中心重复观及《签名 事件 语境》的符号“可引述性” citationality）论证，说明性别规范为何须靠反复引述来实现身体物质化、又为何总在重复错位中暴露颠覆缝隙。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/feminism-gender/",
       "reference": {
-        "label": "巴特勒《重要的身体》导论与第 8 章（1993）对照德里达《书写与差异》《哲学边缘》",
-        "kind": "primary"
+        "label": "巴特勒《重要的身体》导论与第 1、8 章（Routledge 1993:12–16, 224–227）对照德里达《书写与差异》《哲学边缘》",
+        "kind": "primary",
+        "work": "重要的身体：论“性”的话语界限"
       },
       "additionalReference": null
     },
@@ -48420,8 +50407,9 @@ window.philosophyAtlasData = {
       "main": false,
       "source": "https://plato.stanford.edu/entries/deleuze/",
       "reference": {
-        "label": "德勒兹、加塔利《反俄狄浦斯》第 1–2 章（1972）评弗洛伊德俄狄浦斯化与欲望匮乏观",
-        "kind": "primary"
+        "label": "德勒兹、加塔利《反俄狄浦斯》第 1–2 章（Minuit 1972）评弗洛伊德《梦的解析》《性学三论》的俄狄浦斯化与欲望匮乏观",
+        "kind": "primary",
+        "work": "反俄狄浦斯（资本主义与精神分裂第一卷）"
       },
       "additionalReference": null
     },
@@ -48595,15 +50583,15 @@ window.philosophyAtlasData = {
       "fromPerson": "brentano",
       "toPerson": "freud",
       "fromNode": "brentano:work:psychology:sec:consciousness-unity",
-      "toNode": "freud:work:interpretation-of-dreams:sec:dream-work",
+      "toNode": "freud:work:interpretation-of-dreams:sec:topography-primary-process",
       "type": "师承",
-      "note": "青年弗洛伊德 1874–1876 年在维也纳大学连续五个学期选修布伦塔诺哲学课，并在致西尔伯施泰因信中盛赞其才智；然而精神分析后来以“动力无意识”为核心立论，恰恰同布伦塔诺在《从经验立场看心理学》卷二第 2 章坚决否认无意识心理现象构成鲜明分岔。",
+      "note": "青年弗洛伊德 1874–1876 年在维也纳大学连续五个学期选修布伦塔诺哲学课，并在致西尔伯施泰因信中盛赞其才智；然而《梦的解析》第 7 章正式确立“动力无意识”为精神生活根基，恰恰同布伦塔诺《从经验立场看心理学》卷二第 2 章坚决否认无意识心理现象构成鲜明分岔。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/brentano/",
       "reference": {
-        "label": "弗洛伊德致爱德华·西尔伯施泰因书信（1875 年 3 月）对照布伦塔诺《从经验立场看心理学》卷二第 2 章",
+        "label": "弗洛伊德致爱德华·西尔伯施泰因书信（1875 年 3 月）及《梦的解析》第 7 章（SE V:610–621）对照布伦塔诺《从经验立场看心理学》卷二第 2 章",
         "kind": "primary",
-        "work": "从经验立场看心理学"
+        "work": "梦的解析"
       },
       "additionalReference": null
     },
@@ -50248,15 +52236,355 @@ window.philosophyAtlasData = {
       "fromPerson": "althusser",
       "toPerson": "butler",
       "fromNode": "althusser:work:ideology-isa:sec:interpellation",
-      "toNode": "butler:work:bodies-that-matter",
+      "toNode": "butler:work:bodies-that-matter:sec:lesbian-phallus-queer",
       "type": "承接",
-      "note": "朱迪斯·巴特勒在《重要的身体》（1993）与《权力的精神生活》（1997）中专章重释阿尔都塞街头警察“询唤”场景：规范主体正是在“被呼喊—转身应答”的持续引述仪式中物质化成形，而呼喊落空或错位恰为性别规范的操演颠覆打开缝隙。",
+      "note": "朱迪斯·巴特勒在《重要的身体》第 8 章《批判性的酷儿》（1993）与《权力的精神生活》第 4 章（1997）中专节重释阿尔都塞街头警察“询唤”场景：规范主体正是在“被呼喊—转身应答”的持续引述仪式中物质化成形，而“酷儿”一词对辱骂呼喊的反手挪用恰为颠覆打开缝隙。",
       "main": false,
       "source": "https://plato.stanford.edu/entries/althusser/",
       "reference": {
-        "label": "巴特勒《重要的身体》导论与第 4 章、《权力的精神生活》第 4 章评阿尔都塞《意识形态国家机器》（1970）",
+        "label": "巴特勒《重要的身体》第 8 章（Routledge 1993:223–242）与《权力的精神生活》第 4 章（1997:106–131）评阿尔都塞《意识形态和意识形态国家机器》（1970）",
         "kind": "primary",
         "work": "重要的身体：论“性”的话语界限"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "schopenhauer-freud",
+      "fromPerson": "schopenhauer",
+      "toPerson": "freud",
+      "fromNode": "schopenhauer:work:world-as-will:sec:book4-suffering-denial",
+      "toNode": "freud:work:beyond-pleasure:sec:eros-death-drive",
+      "type": "回应",
+      "note": "弗洛伊德在《超越快乐原则》第 6 章（SE XVIII:49–50）明确承认“我们不知不觉驶进了叔本华哲学的港湾：对他而言死亡是生命真正的结果与旨归”；并在《精神分析运动史》与《自传研究》中坦承叔本华关于盲目生命意志、压抑（疯狂作为对记忆的抗拒）与性欲的哲学直觉同精神分析高度契合，只是他早年为保持临床独立而刻意迟读其全书。",
+      "main": false,
+      "source": "https://iep.utm.edu/freud/",
+      "reference": {
+        "label": "弗洛伊德《超越快乐原则》第 6 章（SE XVIII:49–50）及《精神分析运动史》（SE XIV:15–16）引叔本华《作为意志和表象的世界》",
+        "kind": "primary",
+        "work": "超越快乐原则"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "freud-sartre",
+      "fromPerson": "freud",
+      "toPerson": "sartre",
+      "fromNode": "freud:work:interpretation-of-dreams:sec:topography-primary-process",
+      "toNode": "sartre:work:being-and-nothingness:sec:bad-faith-waiter",
+      "type": "回应",
+      "note": "萨特在《存在与虚无》第 1 部第 2 章第 1 节专门批判弗洛伊德第一地形学的“心理稽查官（censeur）”模型，提出著名的审查官悖论——要拦截羞耻欲望就必须先认出并知道什么是该隐藏的，因而“无意识审查”仍暗暗预设了分裂自欺的透明意识；萨特并在第 4 部第 2 章另立“存在主义精神分析”以原始自由筹划替代无意识决定论。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/sartre/",
+      "reference": {
+        "label": "萨特《存在与虚无》第 1 部第 2 章第 1 节评弗洛伊德审查官机制，及第 4 部第 2 章「存在主义精神分析」",
+        "kind": "primary",
+        "work": "存在与虚无"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "freud-popper",
+      "fromPerson": "freud",
+      "toPerson": "popper",
+      "fromNode": "freud:work:interpretation-of-dreams:sec:wish-fulfillment",
+      "toNode": "popper:work:conjectures-refutations:sec:science-pseudo-science",
+      "type": "回应",
+      "note": "波普尔在《猜想与反驳》第 1 章《科学：猜想与反驳》（1963）中回顾 1919 年维也纳亲历，将弗洛伊德精神分析与阿德勒心理学树立为“总能通过免疫特设解释被一切相反临床事例证实、却无法列出任何可被证伪禁区”的伪科学典型，与爱因斯坦冒险预测日食光线偏折形成科学划界对照。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/popper/",
+      "reference": {
+        "label": "波普尔《猜想与反驳》第 1 章（1963:33–39）评弗洛伊德《梦的解析》与精神分析可证伪性",
+        "kind": "primary",
+        "work": "猜想与反驳"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "freud-adorno",
+      "fromPerson": "freud",
+      "toPerson": "adorno",
+      "fromNode": "freud:work:civilization-discontents:sec:aggression-guilt",
+      "toNode": "adorno:work:dialectic-enlightenment:sec:antisemitism",
+      "type": "承接",
+      "note": "阿多诺与霍克海默在《启蒙辩证法》第 5 章《反犹主义要素》与附论 I 及《权威人格》中深度征引弗洛伊德《文明及其不满》与《群体心理学与自我的分析》，揭示法西斯极权暴力如何利用现代个体压抑克制后积聚的攻击能量与“病态投射”煽动群众认同。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/adorno/",
+      "reference": {
+        "label": "霍克海默、阿多诺《启蒙辩证法》第 5 章（GS 3:192–234）与阿多诺《弗洛伊德理论与法西斯宣传模式》（1951）",
+        "kind": "primary",
+        "work": "启蒙辩证法"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "freud-habermas",
+      "fromPerson": "freud",
+      "toPerson": "habermas",
+      "fromNode": "freud:work:interpretation-of-dreams:sec:dream-work",
+      "toNode": "habermas:work:knowledge-interests",
+      "type": "回应",
+      "note": "哈贝马斯在《认识与兴趣》（1968）第 10–12 章专章剖析弗洛伊德《梦的解析》与临床元心理学，将精神分析树立为融合因果解释与深度解释学“自我反思”以解除系统性扭曲沟通的批判科学范例，同时批评弗洛伊德本人受十九世纪自然科学主义自我误解所蔽。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/habermas/",
+      "reference": {
+        "label": "哈贝马斯《认识与兴趣》第 10–12 章（Suhrkamp 1968:262–348）深度评析弗洛伊德精神分析方法论",
+        "kind": "primary",
+        "work": "认识与兴趣"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "freud-foucault",
+      "fromPerson": "freud",
+      "toPerson": "foucault",
+      "fromNode": "freud:work:three-essays",
+      "toNode": "foucault:work:will:sec:speech",
+      "type": "回应",
+      "note": "福柯在《性史第一卷：知识的意志》（1976）中彻底重估弗洛伊德：一方面肯定《性学三论》打破 19 世纪血缘退化精神病学的历史功绩，另一方面却批判精神分析在打破旧压抑假说的同时，反倒继承了中世纪基督教告解仪式并构筑出一套“通过医学权威听诊将性驱力话语全面征召入‘性装置’（dispositif de sexualité）”的新权力—知识技术。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/foucault/",
+      "reference": {
+        "label": "福柯《性史第一卷：知识的意志》第 1–4 部及第 5 部末尾（Gallimard 1976:70–75, 198–211）评弗洛伊德",
+        "kind": "primary",
+        "work": "性史·第一卷 知识的意志"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "freud-butler",
+      "fromPerson": "freud",
+      "toPerson": "butler",
+      "fromNode": "freud:work:ego-and-id:sec:superego-id-conflict",
+      "toNode": "butler:work:gender-trouble:sec:heterosexual-matrix",
+      "type": "承接",
+      "note": "巴特勒在《性别麻烦》第 2 章第 3 节《弗洛伊德与性别的忧郁》（1990）与《权力的精神生活》第 5 章（1997）中创造性地重读弗洛伊德《自我与本我》第 3 章（“自我是被抛弃对象倾注的沉淀”）及《哀悼与忧郁》，论证文化对同性依恋的禁止与无法哀悼如何内化凝结为稳固的异性恋性别认同。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/femapproach-continental/",
+      "reference": {
+        "label": "巴特勒《性别麻烦》第 2 章第 3 节（Routledge 1999:73–91）与《权力的精神生活》第 5 章重读弗洛伊德《自我与本我》第 3 章",
+        "kind": "primary",
+        "work": "性别麻烦：女性主义与身份的颠覆"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "saussure-merleau-ponty",
+      "fromPerson": "saussure",
+      "toPerson": "merleau-ponty",
+      "fromNode": "saussure:work:course-general-linguistics:sec:linguistic-value",
+      "toNode": "merleau-ponty:work:phenomenology-perception:sec:world-expression",
+      "type": "承接",
+      "note": "梅洛-庞蒂自 1940 年代末接任索邦讲座起率先把索绪尔《普通语言学教程》引入法国现象学界，在《符号》（1960《间接地语言与沉默之声》《论语言现象学》）与早期言语表达论对话，借索绪尔“意义在符号横向差异间隙中萌现”重塑具身表达与共在历史观。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/merleau-ponty/",
+      "reference": {
+        "label": "梅洛-庞蒂《符号》（Signes, Gallimard 1960:49–122）论索绪尔共时价值与“说话主体”，对照《知觉现象学》第 1 部第 6 章",
+        "kind": "primary",
+        "work": "知觉现象学"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "hegel-lacan",
+      "fromPerson": "hegel",
+      "toPerson": "lacan",
+      "fromNode": "hegel:work:phenomenology:sec:master-slave",
+      "toNode": "lacan:work:ecrits:sec:subversion-subject",
+      "type": "承接",
+      "note": "1933–1939 年间拉康连续旁听亚历山大·科耶夫关于黑格尔《精神现象学》第 4 章的经典讲座，将其主奴生死承认辩证法与“欲望指向他者的欲望”熔铸为《镜像阶段》的想象对立与《罗马报告》《主体的颠覆》（1960）之主体欲望结构，同时拒绝黑格尔绝对知识闭环。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/lacan/",
+      "reference": {
+        "label": "拉康《文集·主体的颠覆与弗洛伊德无意识中的欲望辩证法》（Seuil 1966:795–803; Fink 2006:672–679）重读黑格尔《精神现象学》",
+        "kind": "primary",
+        "work": "文集"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "kant-lacan",
+      "fromPerson": "kant",
+      "toPerson": "lacan",
+      "fromNode": "kant:work:practical-critique:sec:analytic-fact",
+      "toNode": "lacan:work:seminar-7:sec:das-ding-sublimation",
+      "type": "回应",
+      "note": "拉康在《讨论班第七卷》第 6 讲《论道德律》（1959）与《文集》名篇《康德与萨德》（1963，Seuil 765–790）中正面解剖康德《实践理性批判》抽除一切经验病理快乐的绝对定言命令，指出形式普遍律令的无条件施令结构正与萨德式冷酷超我享乐构成隐秘同构。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/lacan/",
+      "reference": {
+        "label": "拉康《讨论班第七卷》第 6 讲（Porter 1992:71–84）及《文集·康德与萨德》（Seuil 1966:765–790; Fink 2006:645–668）评康德《实践理性批判》",
+        "kind": "primary",
+        "work": "讨论班第七卷：精神分析的伦理学"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "lacan-deleuze",
+      "fromPerson": "lacan",
+      "toPerson": "deleuze",
+      "fromNode": "lacan:work:seminar-11:sec:alienation-separation",
+      "toNode": "deleuze:work:anti-oedipus:sec:desiring-production",
+      "type": "回应",
+      "note": "德勒兹与加塔利在《反俄狄浦斯》（1972）第 1–2 章高度赞扬拉康在《文集》与《讨论班第十一卷》发现不隶属于统一自我的“部分对象（对象小 a）”与多向能指流动，却严厉批评拉康派终究又通过“父之名”“阉割”与“大他者匮乏”把能动欲望重新锁回缺失悲剧之内。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/deleuze/",
+      "reference": {
+        "label": "德勒兹、加塔利《反俄狄浦斯》第 1–2 章（Minuit 1972:34–38, 97–102）评拉康《文集》与《讨论班第十一卷》对象小 a 理论",
+        "kind": "primary",
+        "work": "反俄狄浦斯（资本主义与精神分裂第一卷）"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "lacan-butler",
+      "fromPerson": "lacan",
+      "toPerson": "butler",
+      "fromNode": "lacan:work:ecrits:sec:mirror-stage-essay",
+      "toNode": "butler:work:bodies-that-matter:sec:lesbian-phallus-queer",
+      "type": "回应",
+      "note": "巴特勒在《性别麻烦》第 2 章（1990）与《重要的身体》第 2 章《女同性恋阳具》（1993）中重审拉康《镜像阶段》与《阳具的意指》，质疑将“父之名”与“阳具”固定为先于历史的普遍象征能指特权，提出借助挪用与“形态学想象”解构阳具中心独占权。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/feminism-gender/",
+      "reference": {
+        "label": "巴特勒《重要的身体》第 2 章（Routledge 1993:57–91）与《性别麻烦》第 2 章第 2 节（1999:56–72）评拉康《文集》",
+        "kind": "primary",
+        "work": "重要的身体：论“性”的话语界限"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "levi-strauss-beauvoir",
+      "fromPerson": "levi-strauss",
+      "toPerson": "beauvoir",
+      "fromNode": "levi-strauss:work:elementary-structures:sec:reciprocity-exchange",
+      "toNode": "beauvoir:work:second-sex:sec:woman-as-other",
+      "type": "承接",
+      "note": "波伏娃在《第二性》（1949）出版前夕阅读了列维-斯特劳斯刚答辩通过的《亲属关系的基本结构》校样，不仅在《现代》杂志发表专篇书评，更在《第二性》卷一导言与第 2 编直引其“自我/他者”二元范畴与跨氏族交换妇女论据，揭示两性之间互惠对称契约何以单向失衡固化为男性主体与女性“绝对他者”。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/beauvoir/",
+      "reference": {
+        "label": "波伏娃《第二性》卷一导言（Gallimard 1949:16–20）及书评〈列维-斯特劳斯《亲属关系的基本结构》〉（Les Temps Modernes, 1949）",
+        "kind": "primary",
+        "work": "第二性"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "sartre-levi-strauss",
+      "fromPerson": "sartre",
+      "toPerson": "levi-strauss",
+      "fromNode": "sartre:work:critique-dialectical-reason:sec:series-fused-group",
+      "toNode": "levi-strauss:work:savage-mind:sec:history-dialectic-sartre",
+      "type": "回应",
+      "note": "列维-斯特劳斯在《野性的思维》（1962）压轴第 9 章《历史与辩证法》专门针对萨特《辩证理性批判》（1960）展开哲学大论战，拆穿把“历史辩证法”供奉为凌驾共时分析理性之上的欧洲中心历史神话，反称历史学亦只是一套有待结构解码的时间编码，宣示人文科学的终极使命在于“消解人”。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/sartre/",
+      "reference": {
+        "label": "列维-斯特劳斯《野性的思维》第 9 章「历史与辩证法」（Chicago 1966:245–269）逐节反驳萨特《辩证理性批判》",
+        "kind": "primary",
+        "work": "野性的思维"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "levi-strauss-derrida",
+      "fromPerson": "levi-strauss",
+      "toPerson": "derrida",
+      "fromNode": "levi-strauss:work:tristes-tropiques:sec:writing-lesson",
+      "toNode": "derrida:work:grammatology:sec:supplement",
+      "type": "回应",
+      "note": "德里达在《论文字学》（1967）第 2 部第 1–2 章长篇解构列维-斯特劳斯《忧郁的热带》第 28 章《书写课》，揭示南比克瓦拉部落早已严格存在的“禁止直呼私名”命名等级暴力本身就是原初书写政治，从而拆穿结构人类学家将罪恶全归咎于外来线性文字并怀旧纯真口语共同体的卢梭式罗曼蒂克幻象。",
+      "main": true,
+      "source": "https://plato.stanford.edu/entries/derrida/",
+      "reference": {
+        "label": "德里达《论文字学》第 2 部第 1–2 章「文字的暴力：从列维-斯特劳斯到卢梭」（Minuit 1967:149–202）评《忧郁的热带》第 28 章",
+        "kind": "primary",
+        "work": "论文字学"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "levi-strauss-derrida-play",
+      "fromPerson": "levi-strauss",
+      "toPerson": "derrida",
+      "fromNode": "levi-strauss:work:elementary-structures:sec:incest-nature-culture",
+      "toNode": "derrida:work:writing-and-difference:sec:structure-sign-play",
+      "type": "回应",
+      "note": "德里达在 1966 年巴尔的摩大会名篇《人文科学话语中的结构、符号与游戏》（收《书写与差异》第 10 章）以列维-斯特劳斯《亲属关系的基本结构》中“乱伦禁忌既普遍自然又受文化规范”的二元丑闻及《野性的思维》“修补匠”（bricoleur）为突破口，论证结构早已失去超验中心而步入去中心化符号的自由游戏。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/derrida/",
+      "reference": {
+        "label": "德里达《书写与差异·结构、符号与游戏》（Seuil 1967:409–428）细读列维-斯特劳斯《亲属关系》与《野性的思维》",
+        "kind": "primary",
+        "work": "书写与差异"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "hegel-butler",
+      "fromPerson": "hegel",
+      "toPerson": "butler",
+      "fromNode": "hegel:work:phenomenology:sec:master-slave",
+      "toNode": "butler:work:precarious-life:sec:mourning-vulnerability",
+      "type": "承接",
+      "note": "巴特勒以追踪黑格尔欲望与承认理论在法国二十世纪接收的《欲望的主体》（1987）步入哲学界，进而在《权力的精神生活》（1997）重释《精神现象学》第 4 章主奴辩证向“苦恼意识”之内化转折，并在《脆弱的生命》（2004）将黑格尔式互依承认结构推演为“唯有经由他者面容与丧失敞开才能成立的主体伦理”。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/recognition/",
+      "reference": {
+        "label": "巴特勒《欲望的主体》（1987）、《权力的精神生活》第 1 章（1997:31–62）及《脆弱的生命》第 2 章（2004:43–49）重读黑格尔《精神现象学》",
+        "kind": "primary",
+        "work": "脆弱的生命：哀悼与暴力的力量"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "levi-strauss-butler",
+      "fromPerson": "levi-strauss",
+      "toPerson": "butler",
+      "fromNode": "levi-strauss:work:elementary-structures:sec:incest-nature-culture",
+      "toNode": "butler:work:gender-trouble:sec:heterosexual-matrix",
+      "type": "回应",
+      "note": "巴特勒在《性别麻烦》第 2 章第 1 节《结构主义的批判性交换》（1990）与《安提戈涅的主张》（2000）中直指列维-斯特劳斯《亲属关系的基本结构》将“父权异性恋婚姻交换”与乱伦禁忌提升为先于历史政治的普遍自然/文化契约门槛，遮蔽了亲属律法本身在禁绝非规范性欲与重构家庭形态中的历史可塑性。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/feminism-gender/",
+      "reference": {
+        "label": "巴特勒《性别麻烦》第 2 章第 1 节（Routledge 1999:48–56）及《安提戈涅的主张》第 1–3 章（2000）评列维-斯特劳斯亲属结构律",
+        "kind": "primary",
+        "work": "性别麻烦：女性主义与身份的颠覆"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "arendt-butler",
+      "fromPerson": "arendt",
+      "toPerson": "butler",
+      "fromNode": "arendt:work:human-condition:sec:public-private",
+      "toNode": "butler:work:assembly",
+      "type": "回应",
+      "note": "巴特勒在《走向集会操演理论》（2015）第 2–3 章正面商榷汉娜·阿伦特《人的境况》第 2 章的公私领域划分：高度吸纳阿伦特“政治复数性与显现空间”洞见，同时批判其把维持肉身温饱、庇护与生存依赖的家政身体需要排斥出城邦公共行动之外的古典二分，论证脆弱身体共聚街头本身即是争生存权力的政治言行。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/arendt/",
+      "reference": {
+        "label": "巴特勒《走向集会操演理论》第 2–3 章（Harvard UP 2015:66–122）评阿伦特《人的境况》第 2 章",
+        "kind": "primary",
+        "work": "走向集会操演理论"
+      },
+      "additionalReference": null
+    },
+    {
+      "id": "adorno-butler",
+      "fromPerson": "adorno",
+      "toPerson": "butler",
+      "fromNode": "adorno:work:minima-moralia:sec:wrong-life",
+      "toNode": "butler:work:assembly",
+      "type": "回应",
+      "note": "巴特勒在《给出自己的说明》（2005）第 1–3 章、2012 年西奥多·阿多诺奖演说及《走向集会操演理论》第 6 章（2015）正面重释阿多诺《最低限度的道德》第 18 节“在错误的生活中不可能有正确的生活”，阐发受制于不公体制的脆弱主体如何既拒绝自我清白的道德自恋，又在集体团结互依中追问“在错误生活中何以过上值得哀悼的可居生活”。",
+      "main": false,
+      "source": "https://plato.stanford.edu/entries/adorno/",
+      "reference": {
+        "label": "巴特勒《给出自己的说明》（2005:3–40, 101–136）及《走向集会操演理论》第 6 章（2015:193–218）评阿多诺《最低限度的道德》第 18 节",
+        "kind": "primary",
+        "work": "走向集会操演理论"
       },
       "additionalReference": null
     }

@@ -12,26 +12,91 @@
   "era": "twentieth",
   "domain": "mind",
   "maturity": "deep",
-  "summary": "精神分析学派创始人。通过梦的解析、压抑机制与人格三部结构模型，弗洛伊德打破了笛卡尔以来将心灵等同于透明自我意识的现代预设，深刻影响了二十世纪哲学对主体、欲望与文明不满的思考。",
-  "source": "https://plato.stanford.edu/entries/freud/",
+  "summary": "精神分析学派创始人。出身维也纳神经医学与布伦塔诺哲学课堂，他以动力无意识、压抑防御、梦工作及爱欲与死驱力的冲突，彻底打破了笛卡尔以来将心灵等同于透明自我意识的近代主体预设。从早期“无意识—前意识—意识”第一地形学到晚期“本我—自我—超我”结构模型，弗洛伊德不仅揭露理智自我“在自己家中并非主人”，更以攻击驱力内化为超我罪疚感剖析现代文明的不满，深刻重塑了二十世纪现象学、批判理论、结构主义与女性主义哲学。",
+  "scopeNote": "弗洛伊德全集跨越半个世纪临床与理论自我推翻，必须严辨其理论演进阶段：① **维也纳前精神分析与神经医学过渡期（1874–1899）**：1874–1876 年选修布伦塔诺哲学课，后转入布吕克生理学实验室研究神经组织与失语症，1895 年与布洛伊尔（Josef Breuer）合著《歇斯底里研究》（SE 2），并草拟死后才刊出的《科学心理学大纲》（1895）；② **第一地形学与性学奠基期（1899/1900–1915）**：1899 年底出版（扉页标 1900）《梦的解析》、1901《日常生活的心理病理学》、1905《性学三论》与 1915《元心理学论文集》（《本能及其命运》《压抑》《无意识》，SE 14），确立“快乐原则 vs 现实原则”及性欲与自我保存双驱力；③ **1920 年代驱力转向与第二结构模型期（1920–1926）**：1920《超越快乐原则》因强迫性重复现象而突破单一快乐原则，改立“爱欲（Eros）vs 死驱力（Todestrieb）”，1923《自我与本我》建立“本我—自我—超我”三部结构模型；④ **晚期文化、宗教与人类学批判期（1927–1939）**：含《一个幻觉的未来》（1927）、《文明及其不满》（1930）与流亡伦敦前夕完成的遗著《摩西与一神教》（1939），反思群体攻击性与内化罪疚感的宿命张力。",
+  "source": "https://iep.utm.edu/freud/",
+  "additionalSources": [
+    {
+      "label": "SEP · Jacques Lacan（拉康重读弗洛伊德专论）",
+      "url": "https://plato.stanford.edu/entries/lacan/"
+    },
+    {
+      "label": "SEP · Critical Theory（批判理论与精神分析）",
+      "url": "https://plato.stanford.edu/entries/critical-theory/"
+    },
+    {
+      "label": "SEP · Franz Brentano（早年维也纳哲学师承）",
+      "url": "https://plato.stanford.edu/entries/brentano/"
+    },
+    {
+      "label": "SEP · Karl Popper（科学划界与可证伪性争论）",
+      "url": "https://plato.stanford.edu/entries/popper/"
+    },
+    {
+      "label": "Sigmund Freud Museum Vienna",
+      "url": "https://www.freud-museum.at/en/"
+    }
+  ],
+  "corpus": {
+    "note": "德文权威原版全集为伦敦 Imago 与法兰克福 S. Fischer 出版社联合刊行之 18 卷本《弗洛伊德全集》（Gesammelte Werke，简称 GW，1940–1968），以及带详细版本考异注疏的 11 卷《研究版》（Studienausgabe，S. Fischer 1969–1975）。英文标准全集为詹姆斯·斯特雷奇（James Strachey）携手安娜·弗洛伊德等编译之 24 卷本 The Standard Edition of the Complete Psychological Works of Sigmund Freud（简称 SE，London: Hogarth Press 1953–1974）：须特别留意 Strachey 将德文既有生物学定向亦有精神意涵的 Trieb（驱力）几乎一律译为带有固定生物反应色彩的 instinct（本能），并将 Es/Ich/Über-Ich 拉丁化为 Id/Ego/Super-Ego，长期引发拉康、拉普朗什与当代哲学的精准重译争辩。中文通行车文博、高觉敷、张唤民等译本（注：SEP 的弗洛伊德独立条目尚处待刊占位状态，故哲学辞书主参照 IEP《Sigmund Freud》权威专论）。",
+    "references": [
+      {
+        "label": "IEP · Sigmund Freud 主条目",
+        "url": "https://iep.utm.edu/freud/"
+      },
+      {
+        "label": "S. Fischer Verlag · Freud GW / Studienausgabe 德文原版",
+        "url": "https://www.fischerverlage.de/"
+      },
+      {
+        "label": "Project Gutenberg · The Interpretation of Dreams (Brill 1913 英译全文)",
+        "url": "https://www.gutenberg.org/ebooks/66048"
+      },
+      {
+        "label": "UPenn · Civilization and Its Discontents (Riviere 1930 英译全文)",
+        "url": "https://web.english.upenn.edu/~cavitch/pdf-library/Freud_Civilization.pdf"
+      }
+    ]
+  },
+  "keywords": [
+    "动力无意识",
+    "梦的工作",
+    "压抑与稽查",
+    "快乐原则与死驱力",
+    "本我自我与超我",
+    "儿童性欲与俄狄浦斯",
+    "超我罪疚感与文明"
+  ],
   "featuredWorkTitles": [
     "梦的解析",
+    "超越快乐原则",
+    "自我与本我",
     "文明及其不满"
   ],
   "themes": [
     {
       "id": "freud:theme:unconscious",
-      "title": "无意识、压抑与梦的运作",
-      "guide": "梦并非无意义的生理杂音，而是被压抑的欲望经由凝缩、移置与润饰后达成的伪装满足；失误与症状同样遵循这套无意识语法。",
+      "title": "动力无意识、压抑与梦的语法",
+      "guide": "针对布伦塔诺与笛卡尔把“心理的”等同于“意识到的”传统哲学教条，弗洛伊德论证心理生活绝大部分发生于自觉视野之外，且“无意识”并非沉睡的弱意识，而是遭主动排斥（压抑）却持续寻求发泄出口的动力系统。梦境、失言与神经症症状皆是在心理稽查防线下，通过凝缩、移置与形象化改写达成的妥协愿望满足。",
       "workIds": [
         "freud:work:interpretation-of-dreams",
-        "freud:work:three-essays"
+        "freud:work:metapsychology-papers"
+      ]
+    },
+    {
+      "id": "freud:theme:drives-metapsychology",
+      "title": "儿童性欲、快乐原则界限与爱欲/死驱力",
+      "guide": "弗洛伊德将人类欲望彻底去生殖中心化，指出“性（力比多）”在婴儿期即以多形倒错与自淫方式展开，而非成年后凭空降临。到 1920 年面对一战炮弹休克创伤梦与儿童重复丢弃游戏时，他突破早期单一快乐原则，假定一切生命深处皆潜伏着令有机体退回无机沉寂、驱动强迫重复与破坏冲动的“死驱力”（Todestrieb），与追求结合存续的“爱欲”（Eros）永久搏斗。",
+      "workIds": [
+        "freud:work:three-essays",
+        "freud:work:metapsychology-papers",
+        "freud:work:beyond-pleasure"
       ]
     },
     {
       "id": "freud:theme:psychic-apparatus",
-      "title": "本我、自我与超我结构",
-      "guide": "后期拓扑模型将心理装置划分为遵循快乐原则的本我、应对现实的自我以及内化权威与良知的超我，揭示主体内部的持久冲突。",
+      "title": "本我、自我与超我结构拓扑",
+      "guide": "发现就连施行“压抑与防御”的自我也同样在很大程度上处于无意识之中后，弗洛伊德在 1923 年放弃简单的意识/无意识两分，提出“本我—自我—超我”三维结构模型。自我是本我贴近知觉外皮所分化出的脆弱调解者，在驱力催逼、外部现实法则与因认同并扬弃俄狄浦斯对象而内化凝结的严苛“超我”三方夹击下苦苦维持平衡。",
       "workIds": [
         "freud:work:ego-and-id",
         "freud:work:beyond-pleasure"
@@ -39,87 +104,462 @@
     },
     {
       "id": "freud:theme:civilization",
-      "title": "驱力放弃与文明不满",
-      "guide": "文明秩序建立在对性与攻击驱力的持续压抑之上；转向内部的攻击性强化了超我的罪疚感，使人越文明越难获得单纯幸福。",
+      "title": "驱力放弃、内化罪疚与文明的不满",
+      "guide": "社会秩序绝非纯粹理性契约的自然果实，而要求个体持续克制性欲满足与原本指向他人的原初攻击冲动。文明巧夺天工的机制在于将外在惩罚权威内化为内心常驻的“超我”警察：攻击冲动越遭道德压制，反而越发借超我向自我施虐，制造出如影随形的无意识罪疚感与现代文明特有的抑郁焦灼。",
       "workIds": [
-        "freud:work:civilization-discontents"
+        "freud:work:civilization-discontents",
+        "freud:work:ego-and-id"
       ]
+    }
+  ],
+  "themeRelations": [
+    {
+      "from": "freud:theme:unconscious",
+      "to": "freud:theme:drives-metapsychology",
+      "label": "动力追源",
+      "note": "梦工作与症状妥协之所以必须绕开稽查执拗表现，根源在于背后不断寻求释放的性驱力能量；《性学三论》与《元心理学》正是为无意识语法补全驱力动力学基础。"
+    },
+    {
+      "from": "freud:theme:drives-metapsychology",
+      "to": "freud:theme:psychic-apparatus",
+      "label": "地形重组",
+      "note": "《超越快乐原则》揭露强迫性重复与死驱力的无声运转后，旧“意识/无意识”描述已不足以定位施行压抑的无意识防御机制，遂在《自我与本我》重构为“本我—自我—超我”三维冲突。"
+    },
+    {
+      "from": "freud:theme:psychic-apparatus",
+      "to": "freud:theme:civilization",
+      "label": "社会拓展",
+      "note": "个体内部借哀悼与抛弃原初爱欲对象而凝结的“超我”，在《文明及其不满》中被直接推进为文明抑制人类原初攻击性的核心文化机制与集体罪疚源泉。"
+    },
+    {
+      "from": "freud:theme:unconscious",
+      "to": "freud:theme:psychic-apparatus",
+      "label": "自我反思深化",
+      "note": "从“前意识与无意识之间的稽查边界”（第一地形学）转向“压抑施动者自我自身亦包含无意识抵抗”（第二结构模型），完成了对理性自我透明性的双重去中心。"
     }
   ],
   "works": [
     {
       "id": "freud:work:interpretation-of-dreams",
       "title": "梦的解析",
-      "aliases": [],
+      "aliases": [
+        "Die Traumdeutung",
+        "The Interpretation of Dreams"
+      ],
       "year": "1899/1900",
       "maturity": "deep",
-      "description": "精神分析的奠基之作，系统提出显梦与隐梦的区分、梦的伪装机制以及前意识与无意识的心理地形模型。",
-      "source": "https://en.wikisource.org/wiki/The_Interpretation_of_Dreams_(Freud)/Chapter_6",
-      "readingNote": null,
+      "description": "精神分析的奠基巨著（1899 年 11 月实际发行，出版社应弗洛伊德要求标为新世纪纪年 1900，全书后经八次重大增订）。弗洛伊德拒绝把梦贬为大脑皮层随机放电的生理碎屑或迷信预兆，宣布“释梦是通往心灵无意识活动的康庄大道”，系统提出显梦与隐梦之别、梦工作的四大编织法则，以及第 7 章里程碑式的心理地形与原发/继发过程理论。",
+      "edition": "全七章（共 8 版增订）；德文 GW II/III；英文 SE IV–V:1–627（Chs. 1–6 前半入 SE 4, Ch. 6 后半至 Ch. 7 入 SE 5）",
+      "source": "https://www.gutenberg.org/ebooks/66048",
+      "catalog": "https://iep.utm.edu/freud/",
+      "readingNote": {
+        "title": "全书导读：为什么一部讨论“做梦”的书，被视为与哥白尼、达尔文比肩的人类自我认识革命？",
+        "summary": "从看似荒唐碎裂的夜间梦境入手，弗洛伊德证明清醒理智只是心理装置的一小块表层，每一个“正常人”每晚都在亲身演示神经症妥协形成的同款机制。",
+        "location": "Die Traumdeutung（GW II/III; SE IV–V:1–627）",
+        "closeReading": "读《梦的解析》极易迷失在大量私人联想与例梦细节中，把握全书骨架应盯紧三层递进：1）第 1–4 章通过自剖 1895 年“伊玛打针之梦”推翻医学唯生理还原，确立核心命题“梦是被伪装起来的被压抑愿望之达成”（连焦灼噩梦也牵涉惩罚欲望或防御突破）；2）第 6 章整卷篇幅占全书三分之一，堪称全书技艺中心：详析梦工作如何利用“凝缩、移置、表现力考量与二度修饰”把隐秘欲望改写成连意识稽查官也一时认不出的拼贴戏；3）第 7 章则跳出具体释梦技巧，直击哲学核心——提出没有物理脑解剖定位、纯以信息传递与能量贯注界定的“心理装置”地形模型，以此在科学主义与哲学意识论之间开辟元心理学领地。",
+        "sources": [
+          {
+            "label": "IEP · Sigmund Freud §3",
+            "url": "https://iep.utm.edu/freud/"
+          },
+          {
+            "label": "Project Gutenberg · The Interpretation of Dreams (Brill 1913)",
+            "url": "https://www.gutenberg.org/ebooks/66048"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "freud:work:interpretation-of-dreams:sec:wish-fulfillment",
           "kind": "chapter",
-          "name": "梦是愿望的达成",
-          "title": "《梦的解析》梦是愿望的达成",
-          "location": "第3章",
-          "text": "弗洛伊德以自身“伊玛打针之梦”的分析为范例，论证看似荒诞的梦境实则指向某种受阻或被压抑的愿望，而梦的工作正是将隐念改写为可被意识容忍的视觉场景。",
+          "name": "第 2–4 章·“伊玛打针之梦”与愿望的伪装达成",
+          "title": "《梦的解析》第 2–4 章·“伊玛打针之梦”与愿望的伪装达成",
+          "location": "Chs. II–IV（SE IV:96–162; GW II/III:100–168）",
+          "text": "第 2 章一反传统把梦当成整体谜面的做法，主张通过**自由联想**（free association）把梦拆解成片段，逐一追索隐藏在记忆暗流中的心理意念；弗洛伊德并以自己 1895 年 7 月亲历的“**伊玛打针之梦**”作为第一宗完整范本，逐句破译梦境如何借调集三名医生诊治失误、曲折推卸医疗愧疚（实现“治疗失利非我之过”的潜藏愿望）。第 3–4 章随即归纳普遍命题：**“梦是一种（被压抑或受阻）愿望的达成”**（SE 4:121）；之所以绝大部分成人梦显得怪诞痛苦甚至违背自身明面意愿，正因心灵内部横亘着**心理稽查**（Zensur / censorship）防线——只有经过扭曲伪装、令意识监视者放松警惕的愿望，才能获准伪装成无害白日残余进入梦的舞台。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://iep.utm.edu/freud/",
+          "readingNote": {
+            "title": "精读要点：“焦虑梦”与“创伤梦”是否推翻了“一切梦都是愿望达成”？",
+            "summary": "这是读者第 4 章必遇的质疑，也是后来促使弗洛伊德本人修正整个驱力理论的关键裂缝。",
+            "location": "SE IV:106–162（伊玛之梦 SE IV:106–121；梦的扭曲 Ch. IV 134–162）",
+            "closeReading": "精读第 2–4 章时注意两条精准界线：1）**显梦（manifest content）与隐梦（latent dream-thoughts）的严格区分**：愿望达成不是说你在梦里直接吃蛋糕，而是指梦的“潜在核心动机”；甚至第 4 章提到的“反愿望梦”（例如故意让弗洛伊德自己难堪的梦），恰恰满足了“证明弗洛伊德释梦理论也有例外从而赢过医生”的暗中胜负欲；2）**焦虑梦与后来 1920 年的自我修正**：1900 年弗洛伊德勉强辩称焦虑梦仍源于“愿望冲动太赤裸导致前意识发出焦虑警报、稽查被迫中断睡眠”；直到一战后在《超越快乐原则》第 2 章直面不断惊醒的炮弹休克士兵创伤梦时，他才终于坦承此类重复重演灾难的梦无法再用“愿望达成”硬套，破除了早期理论的全包野心。",
+            "sources": [
+              {
+                "label": "IEP · Sigmund Freud §3",
+                "url": "https://iep.utm.edu/freud/"
+              },
+              {
+                "label": "SEP · Karl Popper（科学划界质疑）",
+                "url": "https://plato.stanford.edu/entries/popper/"
+              }
+            ]
+          }
         },
         {
           "id": "freud:work:interpretation-of-dreams:sec:dream-work",
           "kind": "chapter",
-          "name": "凝缩、移置与心理地形",
-          "title": "《梦的解析》凝缩、移置与心理地形",
-          "location": "第6–7章",
-          "text": "剖析梦工作如何通过凝缩与移置绕过心理稽查，并在第7章提出原发过程与继发过程的区分，为无意识的独立运作规律奠定理论模型。",
+          "name": "第 6 章·梦的工作：凝缩、移置、表现力与二度修饰",
+          "title": "《梦的解析》第 6 章·梦的工作：凝缩、移置、表现力与二度修饰",
+          "location": "Ch. VI（SE IV:277–338, SE V:339–508; GW II/III:283–512）",
+          "text": "第 6 章点破一个极易遭忽略的核心倒转：**“梦本身绝不是对隐念的自由创作，而是将隐念翻译并压缩进显梦图像的加工操作”**——即所谓**梦的工作（Traumarbeit）**。这一改写依赖四重机制：其一，**凝缩**（Verdichtung）：将数条互不相干的联想链条与人物特征叠合成一个复合混合意象（如“植物学专著之梦”将友人名字、植物标本与医学书压缩于一点）；其二，**移置**（Verschiebung）：故意把原本情绪最沉重的关键欲念调包转移到微不足道的琐碎细节上，从而令梦的重心彻底偏移、躲开稽查；其三，**对表现力的顾及**（Rücksicht auf Darstellbarkeit）：把抽象逻辑关联（“因为”“如果”“要么”）强制翻译为具体并列的视觉图像场面；其四，**二度修饰**（sekundäre Bearbeitung）：在临近苏醒时借意识逻辑强行给碎裂画面补全连贯故事外衣。这四大机制日后直接成为拉康提出“隐喻即凝缩、转喻即移置”的文本基石。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://plato.stanford.edu/entries/lacan/",
+          "readingNote": {
+            "title": "精读要点：梦的工作“既不思考也不判断”，它只是一台精密的符号变形机",
+            "summary": "梦里面看似有“反驳”或“高深推理”的台词，其实全部原封不动搬自白天的隐念材料——梦工作本身只会做拼贴、位移与视觉转码。",
+            "location": "SE IV:277–310（凝缩与移置）；SE V:339–350, 488–508（表现力与二度修饰）",
+            "closeReading": "精读第 6 章是打通哲学、语言学与精神分析的关键一环：1）**反对“现成通用梦字典”的机械解码**：尽管 1914 年新版加写了“象征”（Symbolism）一节（SE V:350–404），弗洛伊德多次警告不能只靠固定象征表（如拐杖必指男根）替做梦者算命，每个梦符的真实意义必须交由做梦者自己的私人语言联结来解锁；2）**为何说“梦工作”就是最早的结构符号学雏形？**：梦在把“或者/如果”转译成同时出现的双人画面时，暴露出无意识本身不遵守亚里士多德矛盾律（可以同时既肯定又否定同一事物）；雅各布森与拉康随后精准识别出“凝缩—聚合轴隐喻”“移置—组合轴转喻”的双重修辞结构。",
+            "sources": [
+              {
+                "label": "IEP · Sigmund Freud §3",
+                "url": "https://iep.utm.edu/freud/"
+              },
+              {
+                "label": "SEP · Jacques Lacan §1–2",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "freud:work:interpretation-of-dreams:sec:topography-primary-process",
+          "kind": "chapter",
+          "name": "第 7 章·心理地形模型、原发过程与“无意识的现实”",
+          "title": "《梦的解析》第 7 章·心理地形模型、原发过程与“无意识的现实”",
+          "location": "Ch. VII（SE V:509–621; GW II/III:513–626）",
+          "text": "第 7 章从著名“父亲，你难道没看见我在烧吗？”（小孩尸体梦）起笔，将梦的分析提升为普遍心灵哲学模型。弗洛伊德要求读者将心理装置（psychical apparatus）想象成一台带有镜头与透镜的复合光学仪器（各系统只是虚拟“心理场所”而非脑神经解刨点），确立著名的**第一地形学**：**无意识系统**（Ucs.）遵循**原发过程**（Primärvorgang），其能量可自由流动、随时通过最便捷联想路径实现“幻觉式愿望满足”且无视时间流逝与逻辑矛盾；**前意识—意识系统**（Pcs.–Cs.）则遵循**继发过程**（Sekundärvorgang），借由束缚能量与检验外部现实来延迟直接发泄、允许理性思维在试探中推进。由此，弗洛伊德在卷末提出震动哲学界的“**心理现实**”（psychische Realität）概念：无意识欲望拥有不可化约为物质事件或清醒谎言的独特真实效力。",
+          "editorialPassage": true,
+          "reference": "https://iep.utm.edu/freud/",
+          "readingNote": {
+            "title": "精读要点：从“光学镜头隐喻”到萨特“审查官悖论”——第一地形学的哲学张力",
+            "summary": "为什么第 7 章极力避免把无意识画在大脑皮层的某块解剖区域，却反而在逻辑上引出了“意识之外的另一个准主体”难题？",
+            "location": "SE V:509–621（尤其 §B 回归 533–549；§E 原发与继发过程 588–609；§F 意识 610–621）",
+            "closeReading": "精读第 7 章可对照哲学史上两位大师的直接挑战：1）**回应布伦塔诺与现象学意识哲学**：弗洛伊德明确指出，把意识当作“唯一知觉自己内在心理品质的特殊感官”（SE V:615），意味着大量极其复杂的判断、抑制与记忆改装完全能在缺乏意识觉察灯照亮的暗室里完成；2）**萨特在《存在与虚无》第 1 部第 2 章的著名诘难**：在第一地形学中，前意识与无意识之间站着一名“稽查官”。萨特尖锐反问——稽查官要拦住危险欲念，它自身既必须知晓什么该拦（意识透明性），又必须把这知识瞒着意识主体，这不是恰恰退回成拟人化的“两个小人自欺”了吗？正是这种早期机械拟人暗喻的局促，促使弗洛伊德后来在 1923 年改铸更具动力学张力的“本我—自我—超我”结构论。",
+            "sources": [
+              {
+                "label": "IEP · Sigmund Freud §3 & §7",
+                "url": "https://iep.utm.edu/freud/"
+              },
+              {
+                "label": "SEP · Franz Brentano",
+                "url": "https://plato.stanford.edu/entries/brentano/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "freud:work:three-essays",
       "title": "性学三论",
-      "aliases": [],
+      "aliases": [
+        "Drei Abhandlungen zur Sexualtheorie",
+        "Three Essays on the Theory of Sexuality"
+      ],
       "year": "1905",
       "maturity": "guided",
-      "description": "提出儿童性欲与力比多发展阶段学说，打破将性等同于成年繁殖本能的传统观念。",
-      "readingNote": null,
+      "description": "精神分析与性别理论的革命性文本（1905 初版，1910–1924 多次重大增补）。全书分为《性变态》《幼儿性欲》与《青春期的转变》三篇：弗洛伊德毅然切断“性驱力（Sexualtrieb）”与生物生殖繁衍及异性恋目的之间的天然捆绑，提出性对象与性目的的偶然可分离性，以及婴儿期“多形倒错”的口唇、肛门与生殖器前驱力发展观。",
+      "edition": "三篇论文（含 1915 年增补前生殖器期等重要段落）；德文 GW V:27–145；英文 SE VII:125–245",
+      "source": "https://iep.utm.edu/freud/",
+      "readingNote": {
+        "title": "全书导读：为什么说《性学三论》既奠定了现代酷儿与反本质主义性别思路，又留下“菲勒斯中心”的争议？",
+        "summary": "第 1 篇打破“性变态＝退化畸形”的 19 世纪医学偏见，揭示所谓正常异性恋繁殖秩序反倒是需要漫长文化规训才能勉强搭就的脆弱成果。",
+        "location": "Drei Abhandlungen zur Sexualtheorie（SE VII:125–245; GW V:27–145）",
+        "closeReading": "精读第 1–2 篇的哲学震撼力在于两处根本瓦解：1）**“对象与目的的缝合断裂”**：在传统自然法与维多利亚精神病学眼里，性驱力天生注定像磁铁一样吸向“异性生殖器交合”；弗洛伊德却以大量倒错与恋物材料论证，驱力（Trieb）最初根本没有任何预定的“自然对象”（它只是依附在哺乳等生理需要上“倚靠性” *Anlehnung* 地萌发），因此异性恋本身如同同性恋一样，都是心理发展与社会禁令共同编织出来的复杂建构——这直接滋养了马尔库塞《爱欲与文明》、福柯《性史》与巴特勒《性别麻烦》；2）**晚期增订中的“男性气质一元论”局限**：自 1915–1923 年增补起（及随后专文《两性解剖差异的心理后果》），弗洛伊德逐渐把婴儿发育强行归结为“只有阳具是可见能指、女性通过阉割感转向男性”，这一转折后来招致霍妮、波伏娃、伊里加雷与巴特勒的持久批判。",
+        "sources": [
+          {
+            "label": "IEP · Sigmund Freud §4",
+            "url": "https://iep.utm.edu/freud/"
+          },
+          {
+            "label": "SEP · Feminist Perspectives on Sex and Gender",
+            "url": "https://plato.stanford.edu/entries/feminism-gender/"
+          }
+        ]
+      },
+      "sections": []
+    },
+    {
+      "id": "freud:work:metapsychology-papers",
+      "title": "元心理学论文集",
+      "aliases": [
+        "Metapsychologische Schriften",
+        "Papers on Metapsychology"
+      ],
+      "year": "1915",
+      "maturity": "guided",
+      "description": "1915 年一战炮火阴云下写就的纯理论结晶（原计划十二篇，生前仅刊五篇，最核心者为《驱力及其命运》《压抑》《无意识》与 1917 年刊出的《哀悼与忧郁》）。系统界定“心理与肉体交界处”的驱力四要素（压力、目的、对象、源泉）、原初压抑与继发压抑之别，以及从“地形、动力、经济”三重视角论证无意识的合法性。",
+      "edition": "五篇核心论文（含《哀悼与忧郁》）；德文 GW X:209–303, 427–446；英文 SE XIV:109–258",
+      "source": "https://iep.utm.edu/freud/",
+      "readingNote": {
+        "title": "导读：《无意识》与《哀悼与忧郁》何以成为连接欧陆存在论、阿尔都塞与巴特勒性别理论的枢纽？",
+        "summary": "1915 年论文集把临床经验彻底抽象为“没有时间、没有否定词、没有矛盾”的无意识哲学法则，并借“失去的对象落进自我投下阴影”解释了现代主体的忧郁构成。",
+        "location": "Triebe und Triebschicksale / Die Verdrängung / Das Unbewusste / Trauer und Melancholie（SE XIV:109–258）",
+        "closeReading": "聚焦此卷两篇极具哲学生命力的杰作：1）**《无意识》（SE XIV:159–215）**：提出真正意义上的精神分析元心理学判准——任何完整心理说明必须同时交代地形（位于哪个系统）、动力（哪些冲突力量博弈）与经济（快乐—不快乐能量分配）；尤为关键的是他指出“精神分析所谓的压抑机制只能运作在‘观念代表’（Vorstellungsrepräsentanz）上，情绪感受本身不能成为无意识”；2）**《哀悼与忧郁》（1917，SE XIV:237–258）**：区别健康面对丧失的“哀悼”与无法承认丧失、遂把失去爱欲对象的怨恨与认同整个吞回自我内部加以折磨的“忧郁”（“客体的阴影落在了自我之上”）；这一“靠内部吞噬失落对象以筑就自我人格”的机制，日后直接被巴特勒改写为“性别忧郁”理论。",
+        "sources": [
+          {
+            "label": "IEP · Sigmund Freud §3 & §5",
+            "url": "https://iep.utm.edu/freud/"
+          },
+          {
+            "label": "SEP · Jacques Lacan §2.4",
+            "url": "https://plato.stanford.edu/entries/lacan/"
+          }
+        ]
+      },
       "sections": []
     },
     {
       "id": "freud:work:beyond-pleasure",
       "title": "超越快乐原则",
-      "aliases": [],
+      "aliases": [
+        "Jenseits des Lustprinzips",
+        "Beyond the Pleasure Principle"
+      ],
       "year": "1920",
-      "maturity": "guided",
-      "description": "从战争创伤强迫性重复出发，修正单一快乐原则模型，提出生本能（爱欲）与死本能的对立。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "弗洛伊德中晚期思想大转向的划时代哲学文本（作于一战惨烈废墟与爱女索菲猝逝前后）。面对始终逼迫病人一再重历痛苦的战争创伤梦、移情强迫重复以及外孙“Fort-Da”线轴游戏，弗洛伊德毅然颠覆自己坚守二十年的“心灵唯受快乐原则支配”前提，提出比快乐原则更原始的“强迫性重复”与令人战栗的二元驱力假说——生驱力（爱欲 Eros）对抗死驱力（Todestrieb）。",
+      "edition": "全七章；德文 GW XIII:1–69；英文 SE XVIII:7–64",
+      "source": "https://iep.utm.edu/freud/",
+      "catalog": "https://www.fischerverlage.de/",
+      "readingNote": {
+        "title": "全书导读：为什么弗洛伊德自己把本书第 4–6 章称为“深思熟虑的思辨”（speculation）？",
+        "summary": "不同于临床病例报告，全书大胆跨越单细胞原生动物实验、生物死灭机制、伯拉图《会饮篇》雌雄同体神话与叔本华涅槃悲观论，在心理学边缘重构生命本体论。",
+        "location": "Jenseits des Lustprinzips（SE XVIII:7–64; GW XIII:3–69）",
+        "closeReading": "理解全书双面性格至关重要：前半部（第 1–3 章）立基于坚实却刺痛的临床观察——无论是反复重演噩梦的战壕神经症伤兵，还是移情中总爱重蹈覆辙陷入相同失败关系的人，都暴露出某种凌驾快乐原则之上的“恶魔般强迫重复”；后半部（第 4–7 章）则进入极富思辨色彩的元生物学推演：弗洛伊德设想一切驱力本质上都具有“保守回归过往状态”的冲动，既然生物体脱胎于死寂的无机物质，生命在根本上不过是一段被迫绕行的迂回插曲，“一切生命的最终目标是死亡”（SE XVIII:38）。这一既令经典自由主义心理学者骇然拒斥、又令拉康与德里达（《明信片》专篇解构《超越快乐原则》）奉若至宝的张力，标志着精神分析向哲学存在论的纵深跨越。",
+        "sources": [
+          {
+            "label": "IEP · Sigmund Freud §5",
+            "url": "https://iep.utm.edu/freud/"
+          },
+          {
+            "label": "SEP · Jacques Lacan §2.4",
+            "url": "https://plato.stanford.edu/entries/lacan/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "freud:work:beyond-pleasure:sec:trauma-fort-da",
+          "kind": "chapter",
+          "name": "第 1–3 章·战争创伤、“Fort-Da”线轴游戏与强迫性重复",
+          "title": "《超越快乐原则》第 1–3 章·战争创伤、“Fort-Da”线轴游戏与强迫性重复",
+          "location": "Chs. I–III（SE XVIII:7–23; GW XIII:3–22）",
+          "text": "第 1 章先沿用费希纳的稳定性假定，认为快乐原则归属于保持心灵兴奋水平尽可能低或恒定的机制，并受限于“现实原则”的延迟保护。然而第 2 章随即抛下两枚重磅反例：其一是**战争创伤神经症**患者夜复一夜在梦里原样重演爆炸瞬间并惊醒，这种毫无“愿望满足”可言的痛苦复现彻底击穿早期释梦公式；其二是弗洛伊德观察自己 18 个月大的外孙恩斯特反复玩的著名**“Fort-Da”（不见了—在这里）线轴游戏**（SE 18:14–17）：孩子毫不可惜地把心爱的木线轴甩过摇篮帘后大喊代表“离开（fort）”的“o-o-o”，有时甚至反复玩前半截把玩具丢走再偶尔拉回说“da”。弗洛伊德指出，孩子正是借符号音节与主动重复去接管“母亲突然离开”的被动创伤——将“任人宰割的被抛弃感”转化为“由我亲手发号施令让你滚开”的主动掌控，乃至于借此完成隐秘的复仇快感。第 3 章据此归纳出支配精神分析治疗难关的**强迫性重复**（Wiederholungszwang）：被压抑的过往不是作为记忆被冷静“回忆”，而是不由自主地在当下人生关系与移情里被迫一再“活演”出来。",
+          "editorialPassage": true,
+          "reference": "https://iep.utm.edu/freud/",
+          "readingNote": {
+            "title": "精读要点：“Fort-Da”游戏为何成为索绪尔之后拉康、德里达与巴特勒共同征引的哲学原场景？",
+            "summary": "一个尚未流利说话的幼儿用仅仅两个对立元音（o / a）与一根线轴完成了双重的飞跃：从肉身创伤进入差异性符号系统，又从绝对被动沦陷跃入语言主体的象征自救。",
+            "location": "Ch. II（SE XVIII:12–17; GW XIII:11–15）& Ch. III（SE XVIII:18–23）",
+            "closeReading": "细读“Fort-Da”与创伤重复必须抓住两处常遭浪漫化的哲学洞见：1）**语言诞生于“对象的缺席”**：如果母亲永远贴身在场无从失去，孩子绝不需要发明“o / a”的替代符号游戏；正是为了驯服那无法掌控的“缺席伤口”，人被迫借由二元差异音素（先被雅各布森和拉康盛赞为音位学在婴儿身上的现身）建立象征秩序，代价则是丧失与直接母体的浑然合一；2）**“为什么痛苦也会被主动强迫重复？”**弗洛伊德并非只发现孩子因为“拉回来（da）”才开心（实际上孩子把线轴丢掉“fort”的次数多得多！），这证明重复本身带有比追求表层舒适快乐更古老的原初冲动——把未经消化的突袭外部刺激（创伤）在事后一遍遍以焦虑预演重新“绑定”（Bindung），从而迟来地修复崩溃的心灵防线。",
+            "sources": [
+              {
+                "label": "IEP · Sigmund Freud §5",
+                "url": "https://iep.utm.edu/freud/"
+              },
+              {
+                "label": "SEP · Jacques Lacan §2.1–2.2",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "freud:work:beyond-pleasure:sec:eros-death-drive",
+          "kind": "chapter",
+          "name": "第 4–7 章·创伤防盾、回归无机冲动与“爱欲 vs 死驱力”",
+          "title": "《超越快乐原则》第 4–7 章·创伤防盾、回归无机冲动与“爱欲 vs 死驱力”",
+          "location": "Chs. IV–VII（SE XVIII:24–64; GW XIII:23–69；叔本华引述 SE 18:49–50）",
+          "text": "第 4 章构造了一个高度形而上的生物—心理模型：生命体就像一颗悬浮在充满暴烈能量宇宙中的原生囊泡，为了存活必须把最外层牺牲硬化为抵御外袭的**刺激保护盾**（Reizschutz）；真正的“创伤”正是强大到撕裂防盾、令大量未经束缚的能量倾泻入内却来不及由焦虑事先武装整编的突袭。第 5–6 章随之提出极度惊世的**驱力保守性原理**：以往哲学总把“驱力”视作推动进步发展的生机泉源，弗洛伊德却反指一切有机驱力其实都是迫切想要退回曾经存在过之旧态的历史复辟冲动！既然无生命状态早于生命存在，那么藏在生命内部最深处的目标必定是回归绝对静止的无机消亡——即**死驱力（Todestrieb）**。第 6 章更坦承此推论“不知不觉把我们驶进了**叔本华**哲学的港湾”（SE 18:49–50），而生物繁衍与联合存续的冲动**爱欲（Eros）**则试图把分散个体结合为更大生命共同体，与沉默牵引万物滑回无生命静寂的死驱力展开永恒拉锯。第 7 章点破二者与快乐原则的微妙关系：快乐原则往往不仅不反抗死驱力，反而随时充当着竭力抹平一切烦躁张力、护送生命坠入寂灭的仆役。",
+          "editorialPassage": true,
+          "reference": "https://iep.utm.edu/freud/",
+          "readingNote": {
+            "title": "精读要点：区分“死驱力（Todestrieb）”的生物寂灭猜想与拉康/德勒兹后世哲学重铸",
+            "summary": "不能把弗洛伊德的“死驱力”庸俗理解为“人人都想拿刀自杀”；它真正指涉的是一种抗拒变化、在过剩张力面前甘愿退回零度静态的“涅槃惯性”，也是日后解释攻击与自我毁灭的总根。",
+            "location": "Chs. V–VII（SE XVIII:34–64; GW XIII:35–69）",
+            "closeReading": "精读第 5–7 章要辨明两项极容易混为一谈的理论脉络：1）**“涅槃原则（Nirvana principle）”与叔本华的共鸣与分岔**：弗洛伊德在第 6 章公开致敬叔本华宣称“死亡是生命真正的结果和目的”，且借助伯拉图《会饮篇》阿里斯托芬的“原初人被劈两半、渴求重新合二为一”神话赋予爱欲追求联合的形而上意义；区别在于叔本华主张人靠伦理苦行彻底否定生命意志进入无欲，而弗洛伊德则把爱欲结合与死驱力瓦解看成所有生命体无法摆脱的内在共生双极；2）**后世哲学对死驱力的激进改造**：安娜·弗洛伊德等美国自我心理学派大多拒绝甚至冷落“死驱力”思辨；相反，梅兰妮·克莱因把它落地为婴儿期原初施虐幻想，拉康在《讨论班第七卷》与第十一卷把它剥离生物学外衣、彻底重构为超越快乐原则、驱动符号循环与过剩享乐（jouissance）的象征机器内核，而德勒兹也在《差异与重复》第 2 章借此铸造第三种时间综合。",
+            "sources": [
+              {
+                "label": "IEP · Sigmund Freud §5",
+                "url": "https://iep.utm.edu/freud/"
+              },
+              {
+                "label": "SEP · Jacques Lacan §2.4",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "freud:work:ego-and-id",
       "title": "自我与本我",
-      "aliases": [],
+      "aliases": [
+        "Das Ich und das Es",
+        "The Ego and the Id"
+      ],
       "year": "1923",
-      "maturity": "guided",
-      "description": "正式建立本我、自我与超我的结构模型，说明自我在现实、本能冲动与道德严苛要求之间的夹缝处境。",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "弗洛伊德晚期结构理论（“第二地形学”）的纲领性短著（受格罗德克“本我 It”启发而又给予彻底重铸）。全书仅五章却完成精神分析核心架构的全面升级：由于在临床阻力中发现连实施压抑防御的“自我”同样深陷无意识，弗洛伊德确立“本我（Id）—自我（Ego）—超我（Super-Ego）”三元动力冲突结构，揭示了道德良心如何竟然脱胎自被放弃爱欲对象的内心沉降与死驱力转嫁。",
+      "edition": "全五章；德文 GW XIII:237–289；英文 SE XIX:12–66（正文 12–59）",
+      "source": "https://iep.utm.edu/freud/",
+      "catalog": "https://www.fischerverlage.de/",
+      "readingNote": {
+        "title": "全书导读：为什么“自我（Ego）”在 1923 年之后不仅不是全知管家，反倒像骑在烈马上的无助骑手？",
+        "summary": "这本书打破了将“自我”简单等同于清醒理性、将“本我”简单等同于低级兽欲的二元脸谱——“超我”和“自我”都深深扎根在无意识暗底之中。",
+        "location": "Das Ich und das Es（SE XIX:12–59; GW XIII:237–289）",
+        "closeReading": "读《自我与本我》必须推翻三项教科书常见图解误区：1）第 1–2 章证明“无意识”有描述意义与动力意义两种，甚至存在“既处于无意识之中又不是被压抑之本我”的部分——即来自**自我自身防卫抗拒与道德超我惩罚的无意识**，这使 1900 年“Cs / Pcs / Ucs”旧三层格子轰然重组；2）自我的诞生不是凭空降临，它本是本我贴近外部知觉世界的“表皮修改面”，且首先是一个“**身体性的自我**”（SE XIX:26：不仅指表面器官，更是肉身表层感觉的心理投射）；3）第 3–5 章对“超我”起源的剖析极具震撼性——超我绝非某种纯洁神圣的天赋康德式良知，而是幼儿不得不忍痛放弃俄狄浦斯式父母对象后，借“认同”（identification）将其形象内化并接管死驱力向内挥鞭的产物！",
+        "sources": [
+          {
+            "label": "IEP · Sigmund Freud §5",
+            "url": "https://iep.utm.edu/freud/"
+          },
+          {
+            "label": "S. Fischer Verlag · Freud Studienausgabe",
+            "url": "https://www.fischerverlage.de/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "freud:work:ego-and-id:sec:second-topography",
+          "kind": "chapter",
+          "name": "第 1–2 章·动力无意识、身体性自我与“本我”的分化",
+          "title": "《自我与本我》第 1–2 章·动力无意识、身体性自我与“本我”的分化",
+          "location": "Chs. I–II（SE XIX:13–27; GW XIII:239–255）",
+          "text": "第 1 章破题推翻“意识等同于心灵全部”的哲学惯性：在分析治疗中，患者往往根本意识不到自己正在顽强抵抗治疗师的解析——这证明**施行压抑与制造抗拒的力量恰恰源自“自我”，但自我本身对这股防御却处于无意识状态**！既然“无意识”不再只属于被压抑的欲望，第 2 章遂立起新的结构区分：**本我**（das Es，非人称的混沌驱力库）盲目遵从快乐原则冲撞奔涌，**自我**（das Ich）则是本我受到外部世界感官刺激长期改造后在其表面形成的一层薄皮——靠知觉系统把现实原则输入内部。弗洛伊德写下著名的“**骑手与马**”之喻（SE 19:25）：理性自我看似掌握方向缰绳，实则力量全来自胯下躁动难驯的本我野马，甚至往往被迫顺从马匹自己的去向还装作是自己在领路！他更精辟指出：**“自我首先是一个身体性的自我（ein körperliches Ich），它不仅是一个表面实体，而且是这个表面的投射。”**（SE 19:26）",
+          "editorialPassage": true,
+          "reference": "https://iep.utm.edu/freud/",
+          "readingNote": {
+            "title": "精读要点：从“自我首先是身体表面的投射”看拉康镜像阶段与巴特勒《重要的身体》之渊源",
+            "summary": "自我并不是一个悬置在肉体上方发号施令的纯精神点，它必须依附并映射出肉身感知边界的心理图景。",
+            "location": "Ch. I–II（SE XIX:13–27；骑手比喻 25；身体性自我与脚注 26–27）",
+            "closeReading": "精读第 1–2 章可注意两处被后世欧陆哲学反复深挖的文本枢纽：1）**“词表象（Wortvorstellungen）vs 物表象（Sachvorstellungen）”的意识机制**（SE XIX:20–23）：第 2 章追问一个原本无意识的念头究竟如何变为前意识并进入意识？弗洛伊德回答：必须依靠它与曾经听见过的**语言词语音迹（记忆残余）**重新联结！正因为思考需要依赖口语词语的外部听觉感知痕迹，语言成为连接混沌本我与自我反思的关键通道（这为拉康日后展开“能指主导无意识”提供了重要古典文本）；2）**1927 年英译本关于“身体性自我”的重要注释（SE XIX:26 n.1）**：心理的自我不仅受内在肉身疼痛刺激所界定，更仰赖他者眼光与触摸所勾画的皮肤表面心理映象（被阿诺德·安齐厄发展为“皮肤自我”，被巴特勒在《重要的身体》第 2 章援引以重铸形态学想象）。",
+            "sources": [
+              {
+                "label": "IEP · Sigmund Freud §3 & §5",
+                "url": "https://iep.utm.edu/freud/"
+              },
+              {
+                "label": "SEP · Jacques Lacan §2.2",
+                "url": "https://plato.stanford.edu/entries/lacan/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "freud:work:ego-and-id:sec:superego-id-conflict",
+          "kind": "chapter",
+          "name": "第 3–5 章·“失去对象的沉淀”、超我形成与自我的三重奴役",
+          "title": "《自我与本我》第 3–5 章·“失去对象的沉淀”、超我形成与自我的三重奴役",
+          "location": "Chs. III–V（SE XIX:28–59; GW XIII:256–289）",
+          "text": "第 3 章揭晓人格中最高贵严肃的道德法庭——**超我（Über-Ich / 自我理想）**——如何出自一段最接地气的爱欲悲剧。借鉴早先《哀悼与忧郁》机制，弗洛伊德提出一个惊人论断：**“自我的性格正是被抛弃的对象倾注的沉淀（a precipitate of abandoned object-cathexes），它包含着这些对象选择的历史。”**（SE 19:29）当幼儿必须从双性恋式的俄狄浦斯欲望与依恋中撤退时，无法真正割舍失去的父亲或母亲对象，只好通过内向认同把严厉父母权威直接搬进心灵内部矗立为“超我”——既命令“你应当像父母这样”，又发出严苛禁令“你绝不许像父亲那样（僭越占有母亲）”。第 4–5 章进一步在驱力融合/解离（eros / death drive）下剖析最冷酷的心理悖论：由于俄狄浦斯爱欲被压抑升华、脱性化而削弱了中和力，**被剥离出来的大量纯破坏性死驱力干脆全部流向超我**，使超我对可怜的自我发出近乎虐待狂式的永不知足道德谴责！由此，自我被迫陷入“**一仆侍三主**”的夹缝奴役——同时受外部现实危险、本我无休止欲望以及残暴超我惩罚（表现为常人毫无自觉的“无意识罪疚感”）的三面撕扯（SE 19:56）。",
+          "editorialPassage": true,
+          "reference": "https://iep.utm.edu/freud/",
+          "readingNote": {
+            "title": "精读要点：为什么道德自律越严苛、克制越多的人，其“超我”的暴虐感反而往往越重？",
+            "summary": "因为超我拿来责骂自我的那股猛烈愤怒，根本不是别的，恰恰是你为了当好人而强行咽下去、未向外部释放的那份本我攻击驱力！",
+            "location": "Ch. III（SE XIX:28–39）& Ch. V（SE XIX:48–59；三主奴役 56）",
+            "closeReading": "精读第 3–5 章能瞬间打通尼采、康德批判与巴特勒性别论的三条思想脉络：1）**对康德“定言令式”的祛魅（与第 5 章及《受虐的经济问题》呼应）**：弗洛伊德敏锐看到，高高在上要求无条件服从的康德道德法则在心理发生学上正是严苛超我继承的变体——人顺从它时并非在享受理性自律的安宁，越压抑冲动，超我就越把那股未泄攻击力倒灌回来自残，造成越守规矩的人往往越觉有罪（如临床上“因罪疚感而犯罪的罪犯”）；2）**双性恋原初潜能与巴特勒的激进发掘（SE XIX:31–33）**：注意第 3 章明确承认存在“完整的正反双重俄狄浦斯情结”（既有爱母仇父又有爱父仇母），巴特勒在《性别麻烦》第 2 章正是紧咬这一段被主流精神分析故意淡化的“失落同性依恋忧郁沉淀”，论证稳定异性恋性别身份其实是建立在对同性悲哀被禁止哀悼的内化伤痕之上的。",
+            "sources": [
+              {
+                "label": "IEP · Sigmund Freud §5",
+                "url": "https://iep.utm.edu/freud/"
+              },
+              {
+                "label": "SEP · Feminist Perspectives on Sex and Gender",
+                "url": "https://plato.stanford.edu/entries/feminism-gender/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "freud:work:civilization-discontents",
       "title": "文明及其不满",
-      "aliases": [],
+      "aliases": [
+        "Das Unbehagen in der Kultur",
+        "Civilization and Its Discontents"
+      ],
       "year": "1930",
-      "maturity": "guided",
-      "description": "从精神分析视角审视现代文明的代价，论证社会安全与文化成就必然以驱力克制和内化罪疚感为代价。",
+      "maturity": "deep",
+      "description": "弗洛伊德晚年社会政治哲学代表作（初拟题《文明中的不幸》，后定名“文化中的不适/不满”，成书于 1929 年经济大崩溃与欧洲法西斯暗涌前夜）。从回应罗曼·罗兰的宗教“大洋感”出发，剖析技术进步为何未增进人类幸福，揭示文明根基恰恰建立在强迫牺牲本能自由与调转人类原初攻击性对内惩罚的代价之上，铸就了深不可测的现代罪疚感困境。",
+      "edition": "全八章；德文 GW XIV:419–506；英文 SE XXI:59–145（正文 64–145）",
       "source": "https://web.english.upenn.edu/~cavitch/pdf-library/Freud_Civilization.pdf",
-      "readingNote": null,
-      "sections": []
+      "catalog": "https://iep.utm.edu/freud/",
+      "readingNote": {
+        "title": "全书导读：为什么说“爱你的邻人如同自己”这条最高道德戒律，恰恰暴露了人性的攻击深渊？",
+        "summary": "全书既是一次绝望的现代性文化悲观诊断，又是对乌托邦“消除私有制即可唤醒人性纯洁无私”天真幻想的冷峻警告。",
+        "location": "Das Unbehagen in der Kultur（SE XXI:64–145; GW XIV:421–506）",
+        "closeReading": "精读全书可抓住前后两半的紧扣布局：前四章重在“经济与快乐计算”——既然人类生活原初目标是趋乐避苦，为什么人类苦心建造的法律、科学“义肢之神”与都市安全网反倒令人压抑窒息？答案是文明以安全感换取了自由，要求大量性驱力“目标受阻的爱”去粘合庞大陌生人群体；后四章（Chs. V–VIII）则引入《超越快乐原则》的死驱力锋芒，彻底撕破温情脉脉的卢梭式善意幻想：人根本不是只需要温柔教化的善良生物，“人对人是狼”（Ch. V 援引普劳图斯/霍布斯格言），若要阻止社会在血腥暴力中自毁，文明只得动用“把外向攻击性逼回内部喂养超我”的酷烈机制，让每个人胸口都藏着一座时刻准备自我惩罚的军事占领区（Ch. VII）。",
+        "sources": [
+          {
+            "label": "IEP · Sigmund Freud §5 & §7",
+            "url": "https://iep.utm.edu/freud/"
+          },
+          {
+            "label": "UPenn · Civilization and Its Discontents (1930 PDF)",
+            "url": "https://web.english.upenn.edu/~cavitch/pdf-library/Freud_Civilization.pdf"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "freud:work:civilization-discontents:sec:oceanic-happiness",
+          "kind": "chapter",
+          "name": "第 1–4 章·“大洋感”、痛苦三来源与“义肢之神”的文明代价",
+          "title": "《文明及其不满》第 1–4 章·“大洋感”、痛苦三来源与“义肢之神”的文明代价",
+          "location": "Chs. I–IV（SE XXI:64–105; GW XIV:421–465）",
+          "text": "第 1 章始于作家罗曼·罗兰读罢弗洛伊德《一个幻觉的未来》后的来信异议：宗教真源或许不是逃避现实的父神祈求，而是一种浩瀚无边、浑然与万物一体的“**大洋感**”（ozeanisches Gefühl）。弗洛伊德冷峻地借古代罗马城层层叠压的遗迹（心灵史绝不轻易毁灭过去）回应道：那种看似玄妙的宇宙合一感，实质是婴儿尚在母亲怀抱、未能分化出自我边界与外部世界之**原初自恋**的遗痕（SE 21:66–72）。第 2–4 章转向“人类为何几乎不可能持续幸福”：由于生理感官本质上是靠瞬间反差产生快感（故痛苦比长久顺遂容易感受得多），人类始终遭三大痛苦来源挤压——自然界破坏、自身肉体衰老朽坏以及最刺痛人心的**人际关系**。虽然科学制造出轮船、电话与眼镜，把人变成了全副武装的“**义肢之神**”（Prothesengott, Ch. III, SE 21:91–92），但文明越要求成员超越家庭血缘、结成宏大秩序，就越必须课征严厉的“性驱力税”——强迫将爱欲导向普遍团结、单偶规范与科学艺术升华，而任何压抑都会留下未散的不满。",
+          "editorialPassage": true,
+          "reference": "https://web.english.upenn.edu/~cavitch/pdf-library/Freud_Civilization.pdf",
+          "readingNote": {
+            "title": "精读要点：从“罗马古城遗址隐喻”到“义肢之神”——弗洛伊德如何改写卢梭的“文明批判”？",
+            "summary": "与卢梭哀叹文明败坏天然纯朴不同，弗洛伊德清醒指出根本不存在能让我们心安理得回去的纯真“自然状态”——即便没有文明压抑，无序冲动与自然灾害同样会把人撕碎。",
+            "location": "Ch. I（SE XXI:64–73）& Chs. II–IV（74–105；义肢之神 91–92）",
+            "closeReading": "细读前四章最值得注意两处精微论证：1）**心灵与物理城市考古的根本异质（SE 21:69–71）**：在现实罗马，尼禄皇宫的旧地基被毁掉才能盖上文艺复兴教堂，同一个空间不能同时矗立两座完整建筑；可在无意识心灵考古层里，婴儿期被遗忘的原初自恋、恐怖幻想与成年理性建筑竟能在同一处并排存活、随时爆发——这既否决了神秘直觉，又深刻解释了为什么现代技术精英内心依然潜藏远古非理性恐惧；2）**“文化压抑”的双面性（对法兰克福学派的伏笔）**：弗洛伊德在 Ch. III（SE 21:95）冷静拆穿“把全部人间痛苦都归罪于现代城市文明”的浪漫乡愁，却同时承认现代西方在严格一夫一妻规范下对性驱力施予了过量非必要摧残——马尔库塞在《爱欲与文明》正是敏锐抓住了这一缝隙，把“维护共同生存的基本压抑”从“服务于特定阶级支配的额外压抑”剥离出来。",
+            "sources": [
+              {
+                "label": "IEP · Sigmund Freud §5",
+                "url": "https://iep.utm.edu/freud/"
+              },
+              {
+                "label": "SEP · Herbert Marcuse",
+                "url": "https://plato.stanford.edu/entries/marcuse/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "freud:work:civilization-discontents:sec:aggression-guilt",
+          "kind": "chapter",
+          "name": "第 5–8 章·原初攻击性、攻击内化与“文明代价即罪疚感”",
+          "title": "《文明及其不满》第 5–8 章·原初攻击性、攻击内化与“文明代价即罪疚感”",
+          "location": "Chs. V–VIII（SE XXI:106–145; GW XIV:466–506）",
+          "text": "第 5 章撕开全书最凛冽的真相：为何哪怕给每个人分足物质面包，人类仍旧难以相亲相爱？因为从原初死驱力派生出来的**攻击性（Aggression）**乃是人类固有的、独立自主的原始禀赋，绝不是财产制度凭空捏造出来的副作用！据此弗洛伊德痛批福音戒律“爱你的邻人如同自己”违背心灵经济现实（人连“恨敌人”往往都比爱陌生邻人更自然），并冷静质疑苏联早期试图凭废除私有制一劳永逸根除攻击性的空想（SE 21:113）。第 6–8 章随之揭示文明用来锁死这头猛兽的终极绝招——既然无法在体外消灭攻击，**文明只好强迫这股攻击驱力掉转枪口射回主体自身，由心理内在机构“超我”接管全部暴虐能量，将其转化为日夜拷问自我的“良心”与道德审讯**！犹如战胜国在被征服城市驻扎守备部队一般（Ch. VII, SE 21:123–124），外在暴力戒律转变为内心**罪疚感**（Schuldgefühl）：最惊悚的悖论在于，人越是苦苦克制自己的攻击冲动、越是老实做个“模范圣徒”，超我手里掌握的可供发泄的残酷弹药就越猛烈，令人莫名背负沉重却无处伸冤的压抑焦灼。书末第 8 章写下著名的冷峻结论：**文明进步最沉重的代价，正是通过增高罪疚感（哪怕退化为半无意识的不安）来换取集体的相对安全，人类在爱欲与死驱力的巨神搏斗中前途未卜（1931 年版更补上一句对核与毁灭时代的预言尾声）。**",
+          "editorialPassage": true,
+          "reference": "https://web.english.upenn.edu/~cavitch/pdf-library/Freud_Civilization.pdf",
+          "readingNote": {
+            "title": "精读要点：从尼采《道德的谱系》第二篇到弗洛伊德与马尔库塞——“道德良心”为什么自带残酷血味？",
+            "summary": "并非道德天生反人性，而是用来压制“把别人踩碎”那股冲动的唯一武器，偏偏只能用同样的攻击能量去向自己开火——这解释了为什么最自诩道德洁癖的意识形态往往也最残暴。",
+            "location": "Ch. V（SE XXI:108–116）& Chs. VII–VIII（SE XXI:123–145；尼采契合度 123–133）",
+            "closeReading": "精读第 5–8 章堪称连接欧洲现代批判哲学最密集的交叉路口：1）**对尼采《道德的谱系》第 2 篇的临床兑现**：尼采早先凭历史谱系学直觉指出“负罪良心”诞生于原始野性本能被社会笼子逼回内心后咬伤自身；弗洛伊德尽管在《自传研究》坦言早年刻意避读尼采免受先入之见左右，第 7 章却以精密的驱力经济学论证了完全同构的循环——“外向攻击越受禁绝，超我向内施虐就越凶狠”，就连想攻击别人而没敢动手的“意图”，都会被全知超我当成既遂罪行加倍处罚（SE 21:125–128）；2）**马尔库塞《爱欲与文明》的正面挑战（1955）**：马尔库塞直指弗洛伊德把历史性的“操作原则（匮乏劳动统治）”误认为永恒生物学铁律，坚信一旦生产力解放使必要劳动缩至最低，爱欲可主动将死驱力化解在非压抑的创造升华里；3）**1931 年加写的那句绝笔尾声**：面对德国纳粹崛起的阴云，弗洛伊德特意在全书末句删改原气势高昂结尾，补入一句“如今人们已能轻易相互屠灭到不留一人……但谁又敢预言爱欲能否在最后关头战胜他那同样不朽的死敌呢？”",
+            "sources": [
+              {
+                "label": "IEP · Sigmund Freud §5",
+                "url": "https://iep.utm.edu/freud/"
+              },
+              {
+                "label": "SEP · Critical Theory",
+                "url": "https://plato.stanford.edu/entries/critical-theory/"
+              }
+            ]
+          }
+        }
+      ]
     }
-  ],
-  "themeRelations": []
+  ]
 }
