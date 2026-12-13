@@ -247,14 +247,19 @@
     "fromNode": "epicurus:work:letters:sec:herodotus",
     "toNode": "lucretius:work:de-rerum-natura:sec:book1-2",
     "type": "承接",
-    "note": "罗马诗人卢克莱修尊伊壁鸠鲁为驱散宗教迷信黑暗的解放者，以六卷拉丁长诗《物性论》系统传译并艺术化呈现了伊壁鸠鲁的原子论与伦理安宁之道。",
+    "note": "《致希罗多德书》从无物生于无、物体与虚空讲起。卢克莱修把这些提纲展开成衣物晾干、雨水养活作物等可以跟随的推论。卷三开头又把自己写成循着前人足迹的追随者。这里的承接有学派归属和文本次序两方面的根据。",
     "main": true,
-    "source": "https://plato.stanford.edu/entries/lucretius/",
+    "source": "https://www.thelatinlibrary.com/lucretius/lucretius1.shtml",
     "reference": {
-      "label": "卢克莱修《物性论》卷一 62–79、卷三 1–30",
-      "kind": "primary"
+      "label": "《物性论》I.62–79、146–417，参《致希罗多德书》38–44",
+      "kind": "primary",
+      "url": "https://www.thelatinlibrary.com/lucretius/lucretius1.shtml"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "《物性论》III.1–30、1042，伊壁鸠鲁与追随者",
+      "kind": "primary",
+      "url": "https://www.thelatinlibrary.com/lucretius/lucretius3.shtml"
+    }
   },
   {
     "id": "epicurus-cicero",
@@ -382,15 +387,19 @@
     "fromNode": "sextus:work:outlines:sec:book1-modes",
     "toNode": "montaigne:work:essays:sec:sebond",
     "type": "承接",
-    "note": "1562 年亨利·埃蒂安刊行塞克斯都《皮浪主义纲要》拉丁译本后，蒙田精读全书并将其悬搁判断短语刻在书房横梁上，在《雷蒙·塞邦德辩护》中大量转引十论式、阿格里帕五论式与“真理标准车轮论证”，直接引爆近代欧洲“皮浪主义危机”。",
+    "note": "蒙田在为塞邦辩护时吸收了塞克斯都汇集的皮浪式论证。同一事物因动物、感官和处境而显得不同，若想裁定哪种显现更可靠，判准自身又要受检验。蒙田将这种困难引向判断者自己的资格，并把它放在自然理性与信仰的争论中。",
     "main": true,
-    "source": "https://plato.stanford.edu/entries/montaigne/",
+    "source": "https://fr.wikisource.org/wiki/Essais/Livre_II/Chapitre_12",
     "reference": {
-      "label": "蒙田《随笔集》2.12《雷蒙·塞邦德辩护》引述塞克斯都《皮浪主义纲要》PH I.35–177、II.20",
+      "label": "《随笔集》II.12，人与动物、判断工具与循环",
       "kind": "primary",
-      "work": "随笔集"
+      "url": "https://fr.wikisource.org/wiki/Essais/Livre_II/Chapitre_12"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "SEP · 蒙田，第 4 节，塞克斯都及怀疑论的两种读法",
+      "kind": "secondary",
+      "url": "https://plato.stanford.edu/entries/montaigne/"
+    }
   },
   {
     "id": "plato-plotinus",
@@ -1050,15 +1059,20 @@
     "toPerson": "descartes",
     "fromNode": "montaigne:work:essays:sec:sebond",
     "toNode": "descartes:work:meditations:sec:med1",
-    "type": "回应",
-    "note": "笛卡尔在《谈谈方法》与《第一沉思》中正视蒙田引爆的皮浪怀疑论挑战，主动将感官错觉与普遍怀疑推向极端，意在借“我思”找到连怀疑论者也无法动摇的阿基米德点。",
-    "main": true,
-    "source": "https://plato.stanford.edu/entries/descartes-epistemology/",
+    "type": "对读",
+    "note": "蒙田追问判断工具要靠什么校准，笛卡尔则在《第一沉思》中让感官与梦境的疑问逐步扩大。两人都把审查指向自己的信念，接下来却一人保留问句，一人要为确定性清理地基。这里比较两种用法，《第一沉思》未在这段论证中点名回应蒙田。",
+    "main": false,
+    "source": "https://fr.wikisource.org/wiki/Essais/Livre_II/Chapitre_12",
     "reference": {
-      "label": "笛卡尔《第一沉思》与《谈谈方法》第 4 部",
-      "kind": "primary"
+      "label": "蒙田《随笔集》II.12，篇末判准问题",
+      "kind": "primary",
+      "url": "https://fr.wikisource.org/wiki/Essais/Livre_II/Chapitre_12"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "SEP · 笛卡尔的知识论，参《第一沉思》AT VII 18–23",
+      "kind": "secondary",
+      "url": "https://plato.stanford.edu/entries/descartes-epistemology/"
+    }
   },
   {
     "id": "augustine-descartes",
@@ -1114,16 +1128,21 @@
     "fromPerson": "montaigne",
     "toPerson": "pascal",
     "fromNode": "montaigne:work:essays:sec:sebond",
-    "toNode": "pascal:work:pensees:sec:disproportion-reed",
+    "toNode": "pascal:work:entretien-sacy",
     "type": "回应",
-    "note": "帕斯卡自称在蒙田那里找到了关于人类理智傲慢与脆弱的最犀利诊断，但在《思想录》（L 131 / B 434、L 680）与《与萨西先生谈爱比克泰德和蒙田》中拒绝蒙田安逸自足的怀疑枕头，借助悲惨与伟大悖论把人逼向信仰决断。",
+    "note": "据方丹传下的谈话记录，帕斯卡把蒙田与爱比克泰德并置。蒙田擅长打击理性的自负，却可能让人安于无从确定。爱比克泰德强调人应该做什么，却容易高估人的力量。帕斯卡想借两人互相纠偏，再追问为什么人会同时具有这两方面。",
     "main": true,
-    "source": "https://plato.stanford.edu/entries/pascal/",
+    "source": "https://fr.wikisource.org/wiki/%C5%92uvres_de_Blaise_Pascal/Entretien_de_Pascal_avec_Saci/Texte",
     "reference": {
-      "label": "帕斯卡《思想录》L 131 / B 434、L 649 / B 62–65 及《与萨西先生谈话》",
-      "kind": "primary"
+      "label": "《与萨西先生谈爱比克泰德和蒙田》谈蒙田及两家得失，Gazier 编本",
+      "kind": "primary",
+      "url": "https://fr.wikisource.org/wiki/%C5%92uvres_de_Blaise_Pascal/Entretien_de_Pascal_avec_Saci/Texte"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "蒙田《随笔集》II.12",
+      "kind": "primary",
+      "url": "https://fr.wikisource.org/wiki/Essais/Livre_II/Chapitre_12"
+    }
   },
   {
     "id": "augustine-pascal",
@@ -2158,32 +2177,42 @@
     "fromPerson": "james",
     "toPerson": "dewey",
     "fromNode": "james:work:principles-psychology:sec:stream-of-thought",
-    "toNode": "dewey:work:experience-and-nature",
+    "toNode": "dewey:work:experience-and-nature:sec:method",
     "type": "承接",
-    "note": "杜威在《从绝对主义到实验主义》中坦言，詹姆斯《心理学原理》中意识流的生物功能主义视角彻底改变了自己的哲学方向，使他摆脱早期新黑格尔唯心论，将有机体与环境的交互探究发展为成熟的工具主义。",
+    "note": "杜威讲授过詹姆斯的《心理学原理》，也在《逻辑理论研究》中承认自己受惠于他。詹姆斯从连续的意识活动考察思维，杜威则从未经学科切分的经验出发，追问抽象分析能给原来的活动带来什么。图中两段显示这一方法联系，讲授及致谢见另载文献。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/dewey/",
     "reference": {
-      "label": "杜威《从绝对主义到实验主义》（1930, LW 5:157–158）评詹姆斯《心理学原理》（1890）",
-      "kind": "primary"
+      "label": "SEP · 杜威的生平与探究理论，参 1903 年《逻辑理论研究》",
+      "kind": "secondary",
+      "url": "https://plato.stanford.edu/entries/dewey/"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "杜威《经验与自然》1925 年版第一章",
+      "kind": "primary",
+      "url": "https://petergodfreysmith.com/wp-content/uploads/2015/08/Dewey-EN-1925-edition-chapter-1-scan-OCR.pdf"
+    }
   },
   {
     "id": "hegel-dewey",
     "fromPerson": "hegel",
     "toPerson": "dewey",
-    "fromNode": "hegel:work:phenomenology",
-    "toNode": "dewey:work:democracy-and-education",
+    "fromNode": "hegel",
+    "toNode": "dewey:work:experience-and-nature:sec:method",
     "type": "承接",
-    "note": "虽然杜威后来转向自然主义实用主义，但他始终承认黑格尔在自己思想中留下了“永久沉淀”——即拒绝主体与客体、个人与社会、目的与手段之间的僵硬二元割裂。",
+    "note": "杜威在《从绝对主义到实验主义》中回忆，黑格尔把主客体、物质与精神联系起来的做法令他深感解脱。后来他转向有机体和环境的相互作用，仍然反对把原来相联的经验切成难以重接的两半。这段回忆没有把启发限定在《精神现象学》的某一章。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/dewey/",
     "reference": {
-      "label": "杜威《从绝对主义到实验主义》（1930）",
-      "kind": "primary"
+      "label": "SEP · 杜威生平，引 1930 年自述，LW 5:153",
+      "kind": "secondary",
+      "url": "https://plato.stanford.edu/entries/dewey/"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "杜威《经验与自然》第一章，成熟期的经验方法",
+      "kind": "primary",
+      "url": "https://petergodfreysmith.com/wp-content/uploads/2015/08/Dewey-EN-1925-edition-chapter-1-scan-OCR.pdf"
+    }
   },
   {
     "id": "marx-lenin",
@@ -2417,46 +2446,57 @@
     "fromPerson": "frege",
     "toPerson": "carnap",
     "fromNode": "frege:work:begriffsschrift:sec:function-quantifier",
-    "toNode": "carnap:work:aufbau",
+    "toNode": "carnap:work:aufbau:sec:structure",
     "type": "师承",
-    "note": "卡尔纳普在耶拿大学连续修读弗雷格《概念文字》及逻辑课程，是弗雷格最杰出的亲传弟子；他在《世界的逻辑构造》与《意义与必然性》中系统继承弗雷格的谓词量词演算与涵义/指称思路（改铸为内涵/外延方法），成为逻辑经验主义形式语义学的引擎。",
+    "note": "卡尔纳普在耶拿听过弗雷格讲授概念文字和数学逻辑。《世界的逻辑构造》英译本序言回忆了这段学习。关系和量化的记号使“只交代对象怎样联系”能够成为一项具体的重建工作。图上两章展示这种工具怎样使用，听课事实另有序言和课程记录支持。",
     "main": true,
-    "source": "https://plato.stanford.edu/entries/carnap/",
+    "source": "https://www.phil.cmu.edu/projects/carnap/editorial/latex_pdf/1928-1e%20part1.pdf",
     "reference": {
-      "label": "卡尔纳普《知识自传》第 1 节与《意义与必然性》§28–30 对照弗雷格《概念文字》与《论涵义与指称》",
-      "kind": "primary"
+      "label": "卡尔纳普《世界的逻辑构造》英译本序言、§§10–16",
+      "kind": "primary",
+      "url": "https://www.phil.cmu.edu/projects/carnap/editorial/latex_pdf/1928-1e%20part1.pdf"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "SEP · 卡尔纳普 §2.1，弗雷格的课程",
+      "kind": "secondary",
+      "url": "https://plato.stanford.edu/entries/carnap/"
+    }
   },
   {
     "id": "wittgenstein-carnap",
     "fromPerson": "wittgenstein",
     "toPerson": "carnap",
-    "fromNode": "wittgenstein:work:tractatus:sec:logic-tautology",
-    "toNode": "carnap:work:elimination-metaphysics",
+    "fromNode": "wittgenstein:work:tractatus:sec:say-show",
+    "toNode": "carnap:work:elimination-metaphysics:sec:criterion",
     "type": "承接",
-    "note": "维也纳学派逐句精读《逻辑哲学论》，卡尔纳普深受其“逻辑命题是重言式、形而上学命题违背句法而无认知意义”观点的激发，将其改造为逻辑经验主义的可证实性原则与逻辑句法纲领。",
+    "note": "卡尔纳普在论文第 2 节把命题的意义与辨别真假的条件联系起来，明确提及维特根斯坦并引《逻辑哲学论》。他随后把这项要求变成检验科学术语和形而上学用语的步骤。两人对哲学能否另用理论语言讲清这些条件仍有距离。",
     "main": true,
-    "source": "https://plato.stanford.edu/entries/carnap/",
+    "source": "https://www.phil.cmu.edu/projects/carnap/editorial/latex_pdf/1932-1.pdf",
     "reference": {
-      "label": "卡尔纳普《知识自传》与《通过语言的逻辑分析清除形而上学》（1932）对照 TLP §§4.003, 6.1",
-      "kind": "primary"
+      "label": "《通过语言的逻辑分析清除形而上学》§2 及注释，参《逻辑哲学论》4.003、4.024、6.53",
+      "kind": "primary",
+      "url": "https://www.phil.cmu.edu/projects/carnap/editorial/latex_pdf/1932-1.pdf"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "SEP · 卡尔纳普 §2.4，维也纳与维特根斯坦",
+      "kind": "secondary",
+      "url": "https://plato.stanford.edu/entries/carnap/"
+    }
   },
   {
     "id": "heidegger-carnap",
     "fromPerson": "heidegger",
     "toPerson": "carnap",
     "fromNode": "heidegger:work:what-is-metaphysics",
-    "toNode": "carnap:work:elimination-metaphysics",
+    "toNode": "carnap:work:elimination-metaphysics:sec:nothing",
     "type": "回应",
-    "note": "卡尔纳普在 1932 年著名论文中直接摘引海德格尔 1929 年《什么是形而上学？》里的“无本身无化”作为违反逻辑句法的伪陈述典型，标志二十世纪分析哲学与欧陆哲学的标志性分野。",
+    "note": "卡尔纳普在第 5 节逐句摘出海德格尔讲演中追问“无”的一段，把普通否定句同“无”充当主语的句式并排分析。海德格尔要说明焦虑中存在者整体怎样显现，卡尔纳普则追问这样的说法是否给出了可判真假的条件。",
     "main": true,
-    "source": "https://plato.stanford.edu/entries/carnap/",
+    "source": "https://www.phil.cmu.edu/projects/carnap/editorial/latex_pdf/1932-1.pdf",
     "reference": {
-      "label": "卡尔纳普《通过语言的逻辑分析清除形而上学》第 5 节（1932）对照海德格尔 GA 9:114",
-      "kind": "primary"
+      "label": "卡尔纳普论文 §5 及所引海德格尔《什么是形而上学？》（1929）",
+      "kind": "primary",
+      "url": "https://www.phil.cmu.edu/projects/carnap/editorial/latex_pdf/1932-1.pdf"
     },
     "additionalReference": null
   },
@@ -2564,17 +2604,22 @@
     "id": "carnap-popper",
     "fromPerson": "carnap",
     "toPerson": "popper",
-    "fromNode": "carnap:work:aufbau",
-    "toNode": "popper:work:logic-scientific-discovery:sec:demarcation",
+    "fromNode": "carnap:work:elimination-metaphysics:sec:criterion",
+    "toNode": "popper:work:conjectures-refutations",
     "type": "回应",
-    "note": "波普尔虽与维也纳学派频繁切磋，却始终自居其“官方反对派”，在《科学发现的逻辑》中强烈反对卡尔纳普以可证实性和归纳概率来界定科学意义的做法。",
+    "note": "波普尔在《猜想与反驳》第 11 章专门回顾卡尔纳普几次修改意义标准的尝试。他接受区分科学与形而上学的任务，却反对由“不能接受经验反驳”直接推到“没有意义”。一条主张可以富于启发而仍不具科学理论的检验条件。",
     "main": true,
-    "source": "https://plato.stanford.edu/entries/popper/",
+    "source": "https://www.phil.cmu.edu/projects/carnap/editorial/latex_pdf/1932-1.pdf",
     "reference": {
-      "label": "波普尔《科学发现的逻辑》§§4–6、§10",
-      "kind": "primary"
+      "label": "卡尔纳普《清除形而上学》§§2、6，早期意义标准",
+      "kind": "primary",
+      "url": "https://www.phil.cmu.edu/projects/carnap/editorial/latex_pdf/1932-1.pdf"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "SEP · 波普尔的划界问题。直接回应见《猜想与反驳》第 11 章",
+      "kind": "secondary",
+      "url": "https://plato.stanford.edu/entries/popper/"
+    }
   },
   {
     "id": "lukacs-adorno",
@@ -2827,14 +2872,19 @@
     "fromNode": "carnap:work:meaning-and-necessity:sec:eso",
     "toNode": "quine:work:from-logical-point:sec:two-dogmas-essay",
     "type": "回应",
-    "note": "青年蒯因曾赴布拉格拜访卡尔纳普并奉其为最敬爱的导师，但在《经验论的两个教条》中对恩师的分析/综合二分与还原论发起决定性攻击，展开二十世纪分析哲学史上最著名的论战。",
+    "note": "蒯因在《经验论的两个教条》§6 直接讨论卡尔纳普接纳语言框架的办法。他同意，容许变量取类为值，可以按给科学带来的便利评价。分歧出在下一步。一次预测失败，并不独自指定该撤回哪条假说，保留什么、重写什么同样受简洁和少改动的考虑支配。蒯因认为，若不给纯靠语言规则成立的分析句和依赖经验的综合句划出绝对界线，就没有理由把两类选择判给两套截然不同的标准。卡尔纳普要保留的则是给定一套明确规则以后，在其中证明和选择这套规则的区别。",
     "main": true,
-    "source": "https://plato.stanford.edu/entries/quine/",
+    "source": "https://ditext.com/quine/quine.html",
     "reference": {
-      "label": "蒯因《经验论的两个教条》（1951）与卡尔纳普回应、二人通信集",
-      "kind": "primary"
+      "label": "蒯因《经验论的两个教条》§6，末段的框架争论",
+      "kind": "primary",
+      "url": "https://ditext.com/quine/quine.html"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "卡尔纳普《经验论、语义学与本体论》§II、§V",
+      "kind": "primary",
+      "url": "https://www.phil.cmu.edu/projects/carnap/editorial/latex_pdf/1950-1.pdf"
+    }
   },
   {
     "id": "russell-quine",
@@ -3976,17 +4026,23 @@
     "id": "dewey-quine",
     "fromPerson": "dewey",
     "toPerson": "quine",
-    "fromNode": "dewey:work:quest-for-certainty:sec:spectator-theory",
+    "fromNode": "dewey:work:experience-and-nature:sec:communication",
     "toNode": "quine:work:ontological-relativity:sec:inscrutability-relativity",
     "type": "承接",
-    "note": "蒯因在 1968 年哥伦比亚大学约翰·杜威讲座《本体论的相对性》开篇公开致敬杜威反基础主义自然主义，与杜威共同拒斥“意义博物馆神话”及超脱于科学探究之外的旁观者第一哲学，将意义与认识论彻底锚入物理—行为共同世界。",
+    "note": "蒯因在杜威讲座《本体论的相对性》开篇表明自己的自然主义立场，紧接着引用《经验与自然》论语言是多人相互作用的段落。他借此反对把意义想成私人心灵博物馆里的展品，继而追问公开的语言行为能否唯一确定指称。",
     "main": false,
-    "source": "https://plato.stanford.edu/entries/quine/",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Experience_and_nature_%28IA_experiencenature00dewe_0%29.pdf#page=194",
     "reference": {
-      "label": "蒯因《本体论的相对性及其他论文》第 2 章开篇（1969:26–29）",
-      "kind": "primary"
+      "label": "杜威《经验与自然》1925 年版第五章，第 178–180 页，指花与合作",
+      "kind": "primary",
+      "work": "经验与自然",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Experience_and_nature_%28IA_experiencenature00dewe_0%29.pdf#page=194"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "蒯因《本体论的相对性及其他论文》第二章第 26–28 页，注 1 引杜威第 179 页",
+      "kind": "primary",
+      "work": "本体论的相对性及其他论文"
+    }
   },
   {
     "id": "quine-rawls",
@@ -4715,15 +4771,15 @@
     "fromPerson": "guicciardini",
     "toPerson": "montaigne",
     "fromNode": "guicciardini:work:history-of-italy",
-    "toNode": "montaigne:work:essays",
+    "toNode": "montaigne:work:essays:sec:books",
     "type": "回应",
-    "note": "蒙田在《随笔集》卷二第 10 篇《论书籍》中专段评点圭恰迪尼《意大利史》，称赞其叙事勤谨诚实、不避忌讳，同时也犀利批评他几乎从不将人物动机归于美德或良心，总是倾向于往野心与私利（particulare）上揣度。",
+    "note": "蒙田把旧日写在圭恰迪尼书末的札记移入《论书籍》。他赞赏这位史家接近事件、叙事坦率，却怀疑一个总能从野心与私利说明决策的人，是否先把良知也能促成行动的可能性排除了。",
     "main": false,
-    "source": "https://www.treccani.it/enciclopedia/francesco-guicciardini/",
+    "source": "https://fr.wikisource.org/wiki/Essais/Livre_II/Chapitre_10",
     "reference": {
-      "label": "蒙田《随笔集》II.10《论书籍》评圭恰迪尼《意大利史》",
+      "label": "《随笔集》II.10，篇末评圭恰迪尼《意大利史》",
       "kind": "primary",
-      "work": "随笔集"
+      "url": "https://fr.wikisource.org/wiki/Essais/Livre_II/Chapitre_10"
     },
     "additionalReference": null
   },
@@ -5423,18 +5479,22 @@
     "id": "seneca-montaigne",
     "fromPerson": "seneca",
     "toPerson": "montaigne",
-    "fromNode": "seneca:work:moral-letters:sec:ep24-70-death-freedom",
-    "toNode": "montaigne:work:essays:sec:experience",
+    "fromNode": "seneca:work:moral-letters",
+    "toNode": "montaigne:work:essays:sec:death",
     "type": "承接",
-    "note": "蒙田在《随笔集》卷二第 10 篇《论书籍》与第 32 篇《为塞涅卡与普鲁塔克辩护》中盛赞塞涅卡《道德书简》为自己最贴身的床头读物，早期卷一第 20 篇大片化用塞涅卡“日常习死”格言，而晚年卷三第 13 篇《论经验》则由紧绷的斯多葛克己转向更宽柔和解的自然具身智慧。",
+    "note": "塞涅卡在第 26 封信中从伊壁鸠鲁的习死格言引出自由问题。蒙田在 I.20 沿用学会死亡便摆脱奴役的表述，又把练习安放在日常起居里。II.10 还直接评述了他反复阅读塞涅卡书信的理由。",
     "main": true,
-    "source": "https://plato.stanford.edu/entries/montaigne/",
+    "source": "https://fr.wikisource.org/wiki/Essais/Livre_I/Chapitre_20",
     "reference": {
-      "label": "蒙田《随笔集》I.20, II.10, II.32, III.13",
+      "label": "《随笔集》I.20，习死与自由，另参 II.10",
       "kind": "primary",
-      "work": "随笔集"
+      "url": "https://fr.wikisource.org/wiki/Essais/Livre_I/Chapitre_20"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "塞涅卡《致卢基里乌斯道德书简》第 26 封，§10",
+      "kind": "primary",
+      "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_26"
+    }
   },
   {
     "id": "epicurus-seneca",
@@ -6514,6 +6574,171 @@
       "label": "巴特勒《给出自己的说明》（2005:3–40, 101–136）及《走向集会操演理论》第 6 章（2015:193–218）评阿多诺《最低限度的道德》第 18 节",
       "kind": "primary",
       "work": "走向集会操演理论"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "heraclitus-lucretius",
+    "fromPerson": "heraclitus",
+    "toPerson": "lucretius",
+    "fromNode": "heraclitus:work:fragments:sec:fire-cosmos-soul",
+    "toNode": "lucretius:work:de-rerum-natura:sec:rivals",
+    "type": "回应",
+    "note": "卢克莱修首先点名赫拉克利特，质问仅凭火的疏密怎样得到性质各异的事物。若变化时火完全失去自身的性质，持久的基本成分又在哪里？这里记录的是卢克莱修对火本原说的批评。赫拉克利特残篇中火的尺度与交换，未必能由这一重述穷尽。",
+    "main": false,
+    "source": "https://www.thelatinlibrary.com/lucretius/lucretius1.shtml",
+    "reference": {
+      "label": "《物性论》I.635–711，参赫拉克利特 DK 22 B30、B90",
+      "kind": "primary",
+      "url": "https://www.thelatinlibrary.com/lucretius/lucretius1.shtml"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "empedocles-lucretius",
+    "fromPerson": "empedocles",
+    "toPerson": "lucretius",
+    "fromNode": "empedocles:work:on-nature:sec:four-roots",
+    "toNode": "lucretius:work:de-rerum-natura:sec:rivals",
+    "type": "回应",
+    "note": "卢克莱修先称颂恩培多克勒的故乡与诗才，再把他列入接受四种基本成分的自然哲学家。他问，若这些成分有我们熟悉的水火等性质，何以不会相互毁灭？诗歌的典范和物理学上的论敌在这里恰好是同一位作者。",
+    "main": false,
+    "source": "https://www.thelatinlibrary.com/lucretius/lucretius1.shtml",
+    "reference": {
+      "label": "《物性论》I.712–829，尤见 716–741，参恩培多克勒 DK 31 B6、B17",
+      "kind": "primary",
+      "url": "https://www.thelatinlibrary.com/lucretius/lucretius1.shtml"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "anaxagoras-lucretius",
+    "fromPerson": "anaxagoras",
+    "toPerson": "lucretius",
+    "fromNode": "anaxagoras:work:on-nature:sec:everything-in-everything",
+    "toNode": "lucretius:work:de-rerum-natura:sec:rivals",
+    "type": "回应",
+    "note": "卷一末段点名阿那克萨戈拉，追问食物如何长成血肉。如果用食物早已含有极小的血肉来解释，细小部分本身的可分与可坏又如何处理？卢克莱修以成分的排列差异回应。这段论战同阿那克萨戈拉残篇中“万物中有万物”的说法要分开读。",
+    "main": false,
+    "source": "https://www.thelatinlibrary.com/lucretius/lucretius1.shtml",
+    "reference": {
+      "label": "《物性论》I.830–920，参阿那克萨戈拉 DK 59 B6、B11",
+      "kind": "primary",
+      "url": "https://www.thelatinlibrary.com/lucretius/lucretius1.shtml"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "lucretius-montaigne",
+    "fromPerson": "lucretius",
+    "toPerson": "montaigne",
+    "fromNode": "lucretius:work:de-rerum-natura:sec:book3",
+    "toNode": "montaigne:work:essays:sec:death",
+    "type": "承接",
+    "note": "《物性论》让大自然询问，既已饱享人生，何不如宾客离席？蒙田在 I.20 篇末让大自然劝说读者，直接嵌入这一行拉丁诗。原诗把它放在灵魂可朽的证明之后，蒙田则把它接到如何不因惧死而受制于人的练习上。",
+    "main": true,
+    "source": "https://fr.wikisource.org/wiki/Essais/Livre_I/Chapitre_20",
+    "reference": {
+      "label": "蒙田《随笔集》I.20，篇末自然的劝说",
+      "kind": "primary",
+      "url": "https://fr.wikisource.org/wiki/Essais/Livre_I/Chapitre_20"
+    },
+    "additionalReference": {
+      "label": "卢克莱修《物性论》III.931–951，尤见第 938 行",
+      "kind": "primary",
+      "url": "https://www.thelatinlibrary.com/lucretius/lucretius3.shtml"
+    }
+  },
+  {
+    "id": "russell-carnap",
+    "fromPerson": "russell",
+    "toPerson": "carnap",
+    "fromNode": "russell:work:on-denoting:sec:definite-descriptions",
+    "toNode": "carnap:work:aufbau:sec:structure",
+    "type": "承接",
+    "note": "卡尔纳普在《世界的逻辑构造》序言中说明自己怎样经由罗素的工作认识到关系逻辑的力量，正文又专门借助限定描述。对于一个待构造的对象，可以研究含有其名称的整句如何改写，从而解除对这个名称必须直接对应某个原始对象的要求。",
+    "main": false,
+    "source": "https://www.phil.cmu.edu/projects/carnap/editorial/latex_pdf/1928-1e%20part1.pdf",
+    "reference": {
+      "label": "《世界的逻辑构造》英译本序言与 §§13–16，参罗素《论指称》的限定描述分析",
+      "kind": "primary",
+      "url": "https://www.phil.cmu.edu/projects/carnap/editorial/latex_pdf/1928-1e%20part1.pdf"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "frege-carnap-semantics",
+    "fromPerson": "frege",
+    "toPerson": "carnap",
+    "fromNode": "frege:work:sense-and-reference:sec:sinn-bedeutung",
+    "toNode": "carnap:work:meaning-and-necessity:sec:intension",
+    "type": "回应",
+    "note": "同一对象有不同的呈现方式，为什么一个等式能带来新知识？卡尔纳普在《意义与必然性》第三章明列弗雷格的方法，比较意义与指称、内涵与外延这两套区分，并考察间接语境怎样改变表达式的作用。此处是后来的理论回应，另有早年的师生关系。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/carnap/",
+    "reference": {
+      "label": "SEP · 卡尔纳普 §6.3，内涵语义学",
+      "kind": "secondary",
+      "url": "https://plato.stanford.edu/entries/carnap/"
+    },
+    "additionalReference": {
+      "label": "出版社目录 ·《意义与必然性》§§28–30",
+      "kind": "secondary",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/M/bo3638630.html"
+    }
+  },
+  {
+    "id": "quine-carnap-ontology",
+    "fromPerson": "quine",
+    "toPerson": "carnap",
+    "fromNode": "quine:work:from-logical-point:sec:on-what-there-is",
+    "toNode": "carnap:work:meaning-and-necessity:sec:eso",
+    "type": "回应",
+    "note": "卡尔纳普在《经验论、语义学与本体论》里提到蒯因关于约束变项的工作。句子“有人比苏格拉底高”不必叫出那个人的姓名，仍要求变量能取某个人为值，句子才可能为真。蒯因据此考察一个理论要求哪些东西存在。卡尔纳普承认引入能以数、性质或命题为值的变量是关键步骤，却要求把两件事分开。选择这样的表达工具，可以比较它的科学用途。在框架之外再问这整类对象是否有某种独立实在性，就得另行交代问题的判定条件。",
+    "main": false,
+    "source": "https://www.phil.cmu.edu/projects/carnap/editorial/latex_pdf/1950-1.pdf",
+    "reference": {
+      "label": "《经验论、语义学与本体论》§II 注 3，引蒯因《论何物存在》",
+      "kind": "primary",
+      "url": "https://www.phil.cmu.edu/projects/carnap/editorial/latex_pdf/1950-1.pdf"
+    },
+    "additionalReference": null
+  },
+  {
+    "id": "peirce-dewey",
+    "fromPerson": "peirce",
+    "toPerson": "dewey",
+    "fromNode": "peirce:work:fixation-belief:sec:doubt-belief-inquiry",
+    "toNode": "dewey:work:logic-inquiry:sec:problem",
+    "type": "承接",
+    "note": "杜威在约翰斯·霍普金斯大学上过皮尔士的逻辑课，后来在《逻辑思维的若干阶段》中沿用从真实疑问出发考察探究的进路。成熟期的杜威更强调，不确定性还要在情境本身中辨认。即使消除了心理上的不安，问题可能依然存在。",
+    "main": false,
+    "source": "https://plato.stanford.edu/entries/dewey/",
+    "reference": {
+      "label": "SEP · 杜威 §4.3，1900 年论文 MW 1:173 与皮尔士的探究论",
+      "kind": "secondary",
+      "url": "https://plato.stanford.edu/entries/dewey/"
+    },
+    "additionalReference": {
+      "label": "杜威《逻辑》VI，§§I–II",
+      "kind": "primary",
+      "url": "https://classes.matthewjbrown.net/teaching-files/pragmatism/dewey-logic2.pdf"
+    }
+  },
+  {
+    "id": "plato-dewey",
+    "fromPerson": "plato",
+    "toPerson": "dewey",
+    "fromNode": "plato:work:republic:sec:book2-4",
+    "toNode": "dewey:work:democracy-and-education:sec:democratic-ideal",
+    "type": "回应",
+    "note": "杜威在第七章第三节专门讨论柏拉图，承认按人的能力安排教育、使个人活动同社会需要相合这一洞见。他的异议落在分类上。若事先把能力繁多的人固定为少数几类，教育就会帮助已有的分工延续，难以让后来经验修正共同生活。",
+    "main": false,
+    "source": "https://www.gutenberg.org/files/852/852-h/852-h.htm",
+    "reference": {
+      "label": "《民主主义与教育》VII §3，The Platonic Educational Philosophy，参《理想国》卷二至四",
+      "kind": "primary",
+      "url": "https://www.gutenberg.org/files/852/852-h/852-h.htm"
     },
     "additionalReference": null
   }

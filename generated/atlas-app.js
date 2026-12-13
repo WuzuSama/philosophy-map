@@ -2867,11 +2867,31 @@
     return item;
   }
 
+  function appendInline(target, text) {
+    const source = String(text || "");
+    const pattern = /\*\*([^*\n]+?)\*\*/gu;
+    let last = 0;
+    for (const match of source.matchAll(pattern)) {
+      if (match.index > last) {
+        target.append(document.createTextNode(source.slice(last, match.index)));
+      }
+      target.append(element("strong", "", match[1]));
+      last = match.index + match[0].length;
+    }
+    if (last < source.length) {
+      target.append(document.createTextNode(source.slice(last)));
+    }
+  }
+
   function row(label, description, action, kind) {
     const item = button("", "result-row", action);
     item.append(element("strong", "", label));
     if (kind) item.append(element("small", "row-kind", kind));
-    if (description) item.append(element("small", "subline", description));
+    if (description) {
+      const sub = element("small", "subline");
+      appendInline(sub, description);
+      item.append(sub);
+    }
     return item;
   }
 
@@ -2887,12 +2907,23 @@
     return links.length ? group(title, links) : null;
   }
 
-  function readingNote(note) {
+  function paragraphs(text, className = "") {
+    return (text || "").split(/\r?\n\s*\r?\n/u)
+      .filter(part => part.trim())
+      .map(part => {
+        const node = element("p", className);
+        appendInline(node, part);
+        return node;
+      });
+  }
+
+  function readingNote(note, sectionLocation) {
     if (!note) return null;
-    const content = [];
-    if (note.summary) content.push(element("p", "", note.summary));
-    if (note.location) content.push(element("h4", "", note.location));
-    if (note.closeReading) content.push(element("p", "", note.closeReading));
+    const content = paragraphs(note.summary);
+    if (note.location && note.location !== sectionLocation) {
+      content.push(element("h4", "", note.location));
+    }
+    content.push(...paragraphs(note.closeReading));
     content.push(...note.sources.map(source => link(source.label, source.url)));
     return group(note.title || "阅读说明", content, "detail-section reading-note");
   }
@@ -2974,13 +3005,13 @@
       });
       const related = graph.edgesByNode.get(node.id).filter(edge => edge.kind === "history");
       add(element("p", "scope-tag", [person.latin, person.dates].join(" · ")),
-        person.summary && element("p", "intro-text", person.summary),
-        person.scopeNote && element("p", "intro-text", person.scopeNote),
+        ...paragraphs(person.summary, "intro-text"),
+        ...paragraphs(person.scopeNote, "intro-text"),
         locate(node.id, "定位到人物恒星系"),
         system.themes.length && group("核心问题", system.themes.map(theme => nodeRow(theme))),
         system.works.length && group("作品目录", system.works.map(work => nodeRow(work))),
         person.corpus && group("作品收录范围", [
-          ...(person.corpus.note ? [element("p", "", person.corpus.note)] : []),
+          ...paragraphs(person.corpus.note),
           ...person.corpus.references.map(({ label, url }) => link(label, url)),
         ]),
       );
@@ -2994,7 +3025,7 @@
     function renderTheme(node) {
       const { guide, workIds } = node.record;
       const neighbors = graph.edgesByNode.get(node.id).filter(edge => edge.kind === "theme-relation");
-      add(guide && element("p", "intro-text", guide), locate(node.id),
+      add(...paragraphs(guide, "intro-text"), locate(node.id),
         group("关联著作", workIds.map(id => nodeRow(graph.nodes.get(id)))),
         neighbors.length && group("与其他核心问题的关系", neighbors.map(edge => {
           const next = graph.nodes.get(edge.from === node.id ? edge.to : edge.from);
@@ -3010,7 +3041,7 @@
       const history = connected.filter(edge => edge.kind === "history");
       const scope = [work.year, maturityLabels[work.maturity], work.attribution].filter(Boolean).join(" · ");
       add(element("p", "scope-tag", scope),
-        work.description && element("p", "intro-text", work.description),
+        ...paragraphs(work.description, "intro-text"),
         work.edition && element("p", "source-line", work.edition),
         readingNote(work.readingNote),
         locate(node.id, sections.length ? "定位到著作与章段" : "定位到著作"),
@@ -3029,9 +3060,9 @@
       const work = graph.nodes.get(node.workId);
       const location = [section.location, work.record.edition].filter(Boolean).join(" · ");
       add(location && group("原著定位", [element("p", "", location)]),
-        section.text && group(section.editorialPassage ? "编者导读" : "", [element("p", "", section.text)]),
-        readingNote(section.readingNote),
-        section.note && element("p", "intro-text", section.note), locate(node.id),
+        section.text && group(section.editorialPassage ? "编者导读" : "", paragraphs(section.text)),
+        readingNote(section.readingNote, section.location),
+        ...paragraphs(section.note, "intro-text"), locate(node.id),
         refs("文本与版本", [{
           label: "原文或译本", url: section.reference || work.record.source || work.record.catalog,
         }]), group("所属著作", [nodeRow(work)]));
@@ -3045,7 +3076,7 @@
       const internalSummary = edge.kind === "theme-work"
         ? (fromNode?.record?.guide || toNode?.record?.description || "核心问题与代表著作之间的多对多关联。")
         : "";
-      add((edge.note || internalSummary) && element("p", "intro-text", edge.note || internalSummary),
+      add(...paragraphs(edge.note || internalSummary, "intro-text"),
         group("关系两端", endpoints),
         edge.kind === "history" && button("两端同屏", "control reader-launch", () => actions.fitEdge(edge)));
       if (edge.kind === "history") {

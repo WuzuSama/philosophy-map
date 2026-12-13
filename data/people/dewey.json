@@ -4,7 +4,8 @@
   "shortName": "杜威",
   "latin": "John Dewey",
   "aliases": [
-    "杜威"
+    "杜威",
+    "John Dewey"
   ],
   "born": 1859,
   "died": 1952,
@@ -12,7 +13,7 @@
   "era": "twentieth",
   "domain": "epistemology",
   "maturity": "deep",
-  "summary": "美国古典实用主义的集大成者。杜威把知识看作有机体在不确定处境中解决问题的实验探究工具，反对旁观者式的传统认识论，并将探究精神贯彻到民主共同体、公共教育与审美经验之中。",
+  "summary": "约翰·杜威是美国古典实用主义的代表人物，长期研究逻辑、教育、民主和艺术。他认为哲学把知识描写得太像观看了。假使世界已经各就各位，认识者只须站在外面，把原样准确地记下来，那么动手改变对象就容易被看成妨碍认识。可是做实验的人偏偏要改变温度、施加压力、重新安排材料，才能发现独自观看时看不见的联系。\n\n杜威从人和环境持续的相互作用出发。人凭习惯办事，行动在环境中产生后果，后果又改变人的能力和预期。一旦预期落空，原来的做法走不通，人就得观察困难在哪里，设想别的做法，推想会发生什么，再让实际后果检验设想。这是他所说的探究。观念在这个过程中起工具作用，能不能获得知识，要看它是否引导我们发现和检验了原先不清楚的关系。\n\n学校能否培养这种探究的能力，取决于学生能不能参与提出问题。民主能否运作，取决于决策者能不能从承担后果的人那里学到东西。艺术又让杜威看到，行动与感受有时会互相推动，形成一个本身就值得经历的完整过程。几项看似分散的事业，都从人怎样在自己参与改变的世界中学习开始。",
   "source": "https://plato.stanford.edu/entries/dewey/",
   "featuredWorkTitles": [
     "民主主义与教育",
@@ -21,87 +22,711 @@
   ],
   "themes": [
     {
-      "id": "dewey:theme:instrumentalism",
-      "title": "工具主义与实验探究逻辑",
-      "guide": "思维不是反映永恒实体的镜子，而是在受阻情境中形成假设、付诸实验并重建协调的行动过程；真理表现为“有保证的可断言性”。",
-      "workIds": [
-        "dewey:work:quest-for-certainty",
-        "dewey:work:experience-and-nature"
-      ]
-    },
-    {
       "id": "dewey:theme:experience",
-      "title": "自然主义经验与取消二元论",
-      "guide": "经验并非封闭在头脑内的主观感觉材料，而是有机体与环境持续交互的整体活动，由此消解心灵与自然、理论与实践、事实与价值的僵硬割裂。",
+      "title": "经验、自然与旁观者知识论",
+      "guide": "如果先把经验定义成心灵里的一组印象，就必须再解释印象怎样越过心灵，抵达外部对象。杜威的经验自然主义请人退回作出这个区分以前。木匠刨木，先遇到的是有纹理、会起刺、在某个方向容易刨动的木板。木板的阻力和手上受到的震动，同属一次实际发生的活动。\n\n当刨子突然卡住，才有理由分开检查是刀口变钝、木纹变向，还是自己用力不当。主体和对象的区分在调查中很有用。若一开始就把两者安置在互不相通的领域，反而难以解释人怎样借调整动作来发现木材的性质。杜威批评的旁观者知识论正是把最好的认识设想成对一个不受认识活动影响的对象的静观。",
       "workIds": [
         "dewey:work:experience-and-nature",
+        "dewey:work:quest-for-certainty",
         "dewey:work:art-as-experience"
       ]
     },
     {
-      "id": "dewey:theme:democracy",
-      "title": "民主生活方式与进步教育",
-      "guide": "民主不仅是投票制度，更是一种共同探究、自由交流与持续成长的社会生活方式，教育则是培养反思习惯与公民参与的核心场域。",
+      "id": "dewey:theme:instrumentalism",
+      "title": "反省思维与实验探究",
+      "guide": "一件事不合预期时，可以凭第一个顺眼的解释恢复安心，也可以问，若这个解释成立，还有哪些原先没留心的细节应当出现？杜威称后一种有意追查理由和后果的思考为反省思维。一个想法之所以能变成假说，在于它指出了下一步怎样观察，也让失败有机会显现。\n\n《我们怎样思维》从日常的猜测和迟疑讲起。晚年的《逻辑》又把问题推到情境本身。某条通路是否能走，有时尚无从决定。即使所有人都相信它能走，实际障碍也不会就此消失。探究要把原来混乱的条件整理到足以支持行动的地步。判断的根据由这些可以重新检查的步骤提供。",
       "workIds": [
-        "dewey:work:democracy-and-education"
+        "dewey:work:how-we-think",
+        "dewey:work:quest-for-certainty",
+        "dewey:work:logic-inquiry"
+      ]
+    },
+    {
+      "id": "dewey:theme:democracy",
+      "title": "生长、习惯与民主教育",
+      "guide": "学校常把成功理解成孩子终于达到成人预先规定的样子。杜威用“生长”提出另一项检验。完成一堂课以后，学生有了哪些从前做不到的观察和尝试，能不能在条件改变时重新组织做法？如果只在教师给出题型时才会作答，熟练可能伴随着依赖的加深。\n\n一种习惯既可以释放注意力，让人去处理更复杂的事情，也可以把人锁在一种反应里。要培养能继续学习的习惯，学生得接触别人的经验，有机会说出自己的困难并影响共同活动。民主教育因而和课程如何组织有关。班级即便讲授了所有关于民主的知识，日常活动却只许服从，也会养成同课堂宣讲相冲突的习惯。",
+      "workIds": [
+        "dewey:work:democracy-and-education",
+        "dewey:work:how-we-think",
+        "dewey:work:public-problems"
+      ]
+    },
+    {
+      "id": "dewey:theme:public",
+      "title": "间接后果与公众的形成",
+      "guide": "一笔交易由买卖双方签订，后果却可能落在没有到场的人身上。许多工厂的决定累积起来，改变一条河的水质或附近居民的生计。若这些间接后果严重而持久，需要共同照管，承受它们的人就构成杜威所说的公众。公众的范围要沿着后果去找，有时会跨出原来的行政边界。\n\n共同受影响不保证大家已经知道彼此的存在，甚至不保证有人认得出麻烦的共同来源。调查可以找出相隔甚远的决定怎样影响日常生活，公开交流则使分散的人有机会检验这份说明、提出遗漏的代价、组织代表。这个过程解释了为什么民主既需要专家，也需要能把自身处境说出来的公民。",
+      "workIds": [
+        "dewey:work:public-problems",
+        "dewey:work:democracy-and-education",
+        "dewey:work:logic-inquiry"
+      ]
+    },
+    {
+      "id": "dewey:theme:aesthetic",
+      "title": "行动、承受与审美经验",
+      "guide": "一段旋律的最后一个音，若单独敲出来，往往很难让人明白它为何恰到好处。此前的等待、反复和偏离仍然在听者的经验中起作用，最后一个音把这些尚未落定的趋向带到完成。杜威借此类经验区分单纯的停止和完成。\n\n艺术家每动一次笔，画面都给下一步动作带来新的可能或阻力。欣赏者也得随着线条、色调和节奏主动组织所见。杜威用“做”与“承受”来解释这两面的相互塑造。解出难题、进行一次充分的交谈也可能有这种完整性。艺术把日常活动中时常中断的关系发展得格外集中，使人能感受到一段活动怎样获得自己的形式。",
+      "workIds": [
+        "dewey:work:art-as-experience",
+        "dewey:work:experience-and-nature"
       ]
     }
   ],
   "works": [
     {
+      "id": "dewey:work:how-we-think",
+      "title": "我们怎样思维",
+      "aliases": [
+        "How We Think",
+        "我们如何思考",
+        "我们怎样思考"
+      ],
+      "year": "1910 年初版，1933 年改写",
+      "maturity": "deep",
+      "description": "为什么同一个孩子会为弄懂玩具的机关追问半天，却在课堂上只等教师给出答案？杜威在《我们怎样思维》中把培养思考习惯当作教育问题。孩子原已有好奇心、联想和猜测，学校可以使这些能力逐渐学会追查根据，也可以让孩子养成揣摩教师心意的习惯。\n\n第一章从日常语言里许多种“想”分出反省思维。脑中不断闪过画面是一种想，相信某个传闻也是一种想。反省要求把一个信念暂时留在待查的位置，主动考虑它依据什么，还会带来什么结论。第六章让读者在三件难度不同的事情上观察这种活动。",
+      "edition": "D. C. Heath 1910 年版，Project Gutenberg 37423。",
+      "source": "https://www.gutenberg.org/files/37423/37423-h/37423-h.htm",
+      "readingNote": {
+        "title": "误车、渡船与杯中气泡，能教给逻辑学什么？",
+        "summary": "赶路的人要想出准时赴约的办法，乘客要弄懂一根杆的用途，观察气泡的人要解释现象为什么随条件改变。三项任务的实际利害和技术要求相差很大。",
+        "location": "第一章、第六章，尤见第 68–78 页",
+        "closeReading": "赶时间的人不能只列出所有交通工具，他得把距离、可用时间和换乘位置配合起来。观察白杆的人同样得找到一个用途，使它的形状和位置都说得通。遇到杯中的气泡，还能有意改变条件，查看原先的解释是否经得住试验。科学探究把日常思考中已经出现的控制条件、比较后果做得更有系统。\n\n杜威由此分辨感到困难、确定疑难、提出可能解决办法、推演后果和继续观察检验等环节。回看一次思考可以分出这些作用，思考时却常在其间往返。一项新观察很可能把原问题整个改写。这里采用 1910 年初版，1933 年修订时有关反省活动的论述与编排有变化。",
+        "sources": [
+          {
+            "label": "1910 年版 · 全文",
+            "url": "https://www.gutenberg.org/files/37423/37423-h/37423-h.htm"
+          },
+          {
+            "label": "SEP · John Dewey",
+            "url": "https://plato.stanford.edu/entries/dewey/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "dewey:work:how-we-think:sec:ferry",
+          "kind": "chapter",
+          "name": "第六章·渡船上的白杆",
+          "title": "《我们怎样思维》第六章·渡船上的白杆",
+          "location": "How We Think (1910)，VI，The Analysis of a Complete Act of Thought，第 69–70 页第二例，参第 72 页",
+          "text": "每天乘渡船过河的人注意到，上层甲板向前伸出一根长长的白杆，末端有一颗镀金的球。颜色、形状和装饰全像旗杆，他起初也就这样相信了。接着几个细节开始碍眼。杆几乎横着，找不到升旗用的滑轮、环或绳索。船上另有两根竖直的杆，有时真挂着旗。\n\n如果一个人从未想到这是旗杆，白杆横着本来毫不奇怪。正因为有了“用来挂旗”的预期，横放才和预期冲突。杜威要分析的一次反省思维由此开始。乘客现在需要找一个解释，既说明它何以像旗杆，又容得下那些使旗杆说法为难的事实。\n\n会不会只是装饰？别的渡船乃至拖船上也有类似的杆，使这种猜想说服力减弱。会不会和无线电报有关？如果是，就还有一处更合适的位置，舵房顶上比这里高。乘客转而想到，这根杆会不会是给掌舵的人标示船头所指的方向？这个猜想第一次使他特别留心舵房里的视线。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/files/37423/37423-h/37423-h.htm",
+          "readingNote": {
+            "title": "同一个“横放”，怎样由反对的理由变成支持的理由？",
+            "summary": "换一个用途设想，应当看到的细节也跟着改变。若是挂旗，缺少竖直高度是一个困难。若要给人标示朝向，向前伸出的长度却成了优点。",
+            "location": "How We Think (1910)，VI，The Analysis of a Complete Act of Thought，第 69–70 页第二例，参第 72 页",
+            "closeReading": "从掌舵者的位置考虑，杆应当低于舵房，好让人看见。尖端若比根部略高，看起来便伸向前方很远。舵房靠近船头，驾驶员也确实需要近在眼前的方向参照。乘客重新观察这些位置关系，几项条件恰好能够相互配合。\n\n把这次思考只记成“仔细观察便能发现白杆的用途”，就丢掉了最重要的一步。若没有引导方向的假说，杆比舵房低只是无数可以抄进清单的细节之一。有了假说，才知道应当站到什么位置想象，哪些观察结果会使自己的猜想陷入困难。事实能筛选解释，解释也在筛选什么值得继续观察。\n\n这个结论仍然允许复查。找到设计图或询问驾驶员，也许还会发现别的用途。乘客所取得的进展是，他已经能把最初的一眼相似，换成几项别人也能核对的理由。杜威认为学校应该培养的，正是让一个想法走完这种考验的习惯。",
+            "sources": [
+              {
+                "label": "1910 年版 · 全文",
+                "url": "https://www.gutenberg.org/files/37423/37423-h/37423-h.htm"
+              },
+              {
+                "label": "SEP · John Dewey",
+                "url": "https://plato.stanford.edu/entries/dewey/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "dewey:work:democracy-and-education",
       "title": "民主主义与教育",
-      "aliases": [],
+      "aliases": [
+        "Democracy and Education",
+        "民主与教育"
+      ],
       "year": "1916",
-      "maturity": "guided",
-      "description": "杜威将其哲学总括为“教育的一般理论”，论证教育即经验的不断改组与生长，并与开放流动的民主社会互为条件。",
-      "catalog": "https://plato.stanford.edu/entries/dewey/",
-      "readingNote": null,
-      "sections": []
+      "maturity": "deep",
+      "description": "《民主主义与教育》从社会怎样延续自身开始。老一代会离开，年轻一代刚加入时既不懂语言，也不熟悉共同生活的规则。社会靠交流、模仿和共同活动把经验交给后来者。学校承担了其中一部分任务，却也因此遇到危险。专门为学习整理的符号和课本，可能逐渐与人们当初需要这些知识的活动脱节。\n\n杜威用生长来判断一次经验有没有教育价值，再用民主来追问哪种共同生活能让更多的人持续生长。书名里的两项由此相连。一个社会怎样分配参与、发言和选择的机会，也在决定人们能养成什么样的认识习惯。",
+      "edition": "Macmillan 1916 年版，按章与章内小节，Project Gutenberg 852。",
+      "source": "https://www.gutenberg.org/files/852/852-h/852-h.htm",
+      "readingNote": {
+        "title": "为什么训练有效，仍可能是教育上的失败？",
+        "summary": "第四章问训练给下一次学习留下了什么，第七章问学习者能和谁共享经验，第十一章追到课堂里一个动作怎样成为有意义的经验。",
+        "location": "第四章、第七章、第十一章",
+        "closeReading": "设想学生一起修整校园的一块积水地。教师给出每一步，学生照做，地面可以很快变干。另一种安排是让学生比较雨后不同位置的积水，测量坡度，询问使用这块地方的人，再提出改法。完成同一件事，学生在第二种安排里还有机会学会怎样发现一个值得解决的问题。这个例子把几章的判断标准放到一起。\n\n再问一步，谁负责测量、谁只负责搬运，方案失败后谁有机会解释原因？即便活动相当成功，如果这些位置永远固定，合作也可能只让一部分人越来越善于决定，让另一部分人越来越熟悉服从。因而，学校教会了什么，要同时看完成的作品、学生新取得的能力和他们之间形成的关系。",
+        "sources": [
+          {
+            "label": "全书 · Project Gutenberg",
+            "url": "https://www.gutenberg.org/files/852/852-h/852-h.htm"
+          },
+          {
+            "label": "SEP · John Dewey",
+            "url": "https://plato.stanford.edu/entries/dewey/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "dewey:work:democracy-and-education:sec:growth",
+          "kind": "chapter",
+          "name": "第四章·未成熟与可塑性",
+          "title": "《民主主义与教育》第四章·未成熟与可塑性",
+          "location": "Democracy and Education，IV，Education as Growth，§§1–3",
+          "text": "如果把成人当作完成品，所谓未成熟就只剩一张缺项清单。儿童不能独自谋生，判断经常变化，要反复求助，许多动作都不熟练。以这种观点办教育，最自然的目标就是让这些差距尽快消失。等孩子的行为和成人一样，教育也就可以停了。\n\n杜威把“还在生长”当作一种已经存在的能力，先看两种最容易被当成缺点的现象。人的幼儿长期依赖他人，却很早就会留心表情、发出请求、等待回应，并根据对方的反应改变做法。生活上不能自立，同主动进入他人的活动可以同时发生。若用完全不需要别人作为独立的标准，便会漏掉一个成人在分工社会中同样需要的本领。\n\n另一种能力是可塑性（plasticity）。蜡受了压力也会改变形状，孩子能做的还要多。他会把一次行动留下的后果带到下一次活动中，重新组合做法。正因为能从经验学习，他才有机会逐渐摆脱某些依赖。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/files/852/852-h/852-h.htm",
+          "readingNote": {
+            "title": "习惯怎样既能帮助生长，又能让生长停下？",
+            "summary": "一次成功的动作若没有留下任何倾向，人就得从头摸索。若留下的是无论条件如何都照原样再做一次的冲动，人又会被过去的成功困住。",
+            "location": "Democracy and Education，IV，Education as Growth，§§1–3",
+            "closeReading": "试想学会阅读的人。认字和断句已经熟练，不用逐笔辨认，注意力才可以移向作者的推论。遇到陌生的诗歌，这个人还能停下来重读，改变原来的停顿，察觉一句话有第二种读法。自动化的部分在这里为更细的判断腾出了余地。\n\n另一个人也能很流利地朗读，却在换了标点、语境和说话者之后仍用同一种腔调，无法说出意思哪里变了。熟练程度很高，经验却越来越难修改已有的反应。杜威对僵化习惯的担心就落在这里。\n\n于是“教育即生长”有了实际的检验办法。除了看今天能完成什么，还可以把任务略加改变，观察学生是否更能发现差异、借用过去的经验和求助于别人。成人也同样要接受这项检验。若他已经失去从新处境学习的能力，孩子在某些方面倒比他更有生长的余地。",
+            "sources": [
+              {
+                "label": "全书 · Project Gutenberg",
+                "url": "https://www.gutenberg.org/files/852/852-h/852-h.htm"
+              },
+              {
+                "label": "SEP · John Dewey",
+                "url": "https://plato.stanford.edu/entries/dewey/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "dewey:work:democracy-and-education:sec:democratic-ideal",
+          "kind": "chapter",
+          "name": "第七章·民主的两个尺度",
+          "title": "《民主主义与教育》第七章·民主的两个尺度",
+          "location": "Democracy and Education，VII，The Democratic Conception in Education，§§1–3，参 §5",
+          "text": "一群惯偷需要分工，懂得保守秘密，也会训练新成员遵守规则。若教育的意义仅在于使年轻人适应所属团体，这种训练完全可能非常成功。杜威故意从一个内部合作良好、外部危害明显的例子开始，逼我们说明究竟什么样的社会生活值得教育去延续。\n\n第一项尺度看成员在多大程度上自觉地分享多种利益。惯偷为了分赃和免于被捕可以通力合作，彼此的其他需要却很少有机会影响共同目标。一个表面安定的社会也可能如此。若少数人掌握计划、知识与闲暇，多数人只能执行命令，彼此虽有分工，经验的交换仍很贫乏。\n\n第二项尺度看这个团体和其他团体之间能否自由、充分地往来。成员在内部很平等，却只把外人当成敌人或工具，外部经验就很难促使他们更改成见。能否因接触不同生活而调整自己的习惯，关系到一个团体有没有继续学习的可能。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/files/852/852-h/852-h.htm",
+          "readingNote": {
+            "title": "为什么杜威赞赏柏拉图的教育构想，又要反对其中的分工？",
+            "summary": "本章第三节肯定《理想国》抓住了一个重要关系。个人能力能否发展，取决于社会给他什么工作和教育。社会是否安排得当，也取决于能否发现成员真正擅长什么。",
+            "location": "Democracy and Education，VII，The Democratic Conception in Education，§§1–3，参 §5",
+            "closeReading": "杜威的异议在于，柏拉图最后用少数几类社会职能收束了人身上极为繁多的能力。假如学校早早认定谁适合指挥、谁适合生产，此后便给他们完全不同的学习机会。等到成年，原先得到指挥训练的人果然更会作决定。这个结果究竟证明起初的分类正确，还是说明长期训练造就了差别？\n\n这是把两项尺度放回学校的一个检验。一个学生有没有机会听取别人的需要，参与拟订共同目标？他能否越过预先划给自己的位置，在另一种活动中发现新能力？若两个问题的答案都是否定的，学校便很难纠正最初的误判。\n\n杜威所说的民主是一种共同生活和交流经验的方式。投票能更换管理者，日常的教育安排却决定了人们有没有比较方案、表达经验和重新分配责任的能力。",
+            "sources": [
+              {
+                "label": "全书 · Project Gutenberg",
+                "url": "https://www.gutenberg.org/files/852/852-h/852-h.htm"
+              },
+              {
+                "label": "SEP · John Dewey",
+                "url": "https://plato.stanford.edu/entries/dewey/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "dewey:work:democracy-and-education:sec:doing",
+          "kind": "chapter",
+          "name": "第十一章·做与承受",
+          "title": "《民主主义与教育》第十一章·做与承受",
+          "location": "Democracy and Education，XI，Experience and Thinking，§§1–2",
+          "text": "孩子伸手去碰火焰，接着手指疼了。若只按钟表排列，有一个动作和一个稍后的变化。杜威提醒，一根木棍伸进火里也会发生物理变化。要解释孩子为什么能由这次经历学到什么，还得看他怎样把所承受的后果同自己刚才做的事接起来。\n\n一旦两者建立联系，下一次看见火焰，孩子所见的已经多了一项内容。眼前虽然还没有疼痛，火焰却带着接近它可能发生什么的预期。一个过去的后果开始指导眼前尚未做出的选择。杜威把这种主动尝试和承受回应的连接看作经验取得意义的关键。\n\n不过，知道“这样做很疼”和明白什么条件使它发生，还有距离。一个人可以凭多次尝试记住一条有效的做法，却说不清条件稍变时它还管不管用。反省思维从这里开始，把笼统的先后关系分解到足以预想新情形的程度。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/files/852/852-h/852-h.htm",
+          "readingNote": {
+            "title": "“做中学”为什么很容易只剩下“做”？",
+            "summary": "一项作业完全可以让人忙上一个下午，仍由别人包办全部观察和判断。衡量经验的教育价值，需要看学习者是否辨认出自己的处置与后来结果的联系。",
+            "location": "Democracy and Education，XI，Experience and Thinking，§§1–2",
+            "closeReading": "以种植为例。两个学生每天照表浇水，最后一盆长得好，另一盆却黄了。若教师直接宣布第二盆缺水，学生只要更换日程，活动便可继续。他们甚至可能碰巧把花养好，却没有弄清起初的两盆为何不同。\n\n若先请学生指出哪些结果与预期不符，再去看泥土的湿度、盆底的排水孔和日照条件，问题就变了。假如两盆给水相同却排水不同，再多浇一次水会怎样？学生要在两种相反的可能之间作判断，并决定下一次比较时应保留什么、改变什么。这里用一个课堂例子展开第十一章的区别。\n\n可供迁移到下一件事上的知识，来自这种追查。以后换了花盆、天气和植物，旧日程可能毫无用处，分清给了多少水与根部实际留下多少水的本领却仍然有用。杜威把思考放回活动中，给教师增加的工作正是设计能让这些联系显露的条件。",
+            "sources": [
+              {
+                "label": "全书 · Project Gutenberg",
+                "url": "https://www.gutenberg.org/files/852/852-h/852-h.htm"
+              },
+              {
+                "label": "SEP · John Dewey",
+                "url": "https://plato.stanford.edu/entries/dewey/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "dewey:work:experience-and-nature",
       "title": "经验与自然",
-      "aliases": [],
-      "year": "1925",
-      "maturity": "guided",
-      "description": "系统阐述杜威的经验自然主义形而上学，把人类意义、语言与价值重新安放进生物演化与社会互动的自然连续统之中。",
-      "source": "https://petergodfreysmith.com/wp-content/uploads/2015/08/Dewey-EN-1925-edition-chapter-1-scan-OCR.pdf",
-      "readingNote": null,
-      "sections": []
+      "aliases": [
+        "Experience and Nature"
+      ],
+      "year": "1925 年初版，1929 年修订",
+      "maturity": "deep",
+      "description": "哲学家可以把经验理解成只发生在心灵内部的感觉，再问它和外部自然有什么联系。自然科学也可以把物质的位置与运动列成一个完整的清单，随后发愁怎样从这张表里找出痛苦、美感和意义。杜威认为，这两条路在开头就各自删去了一些后来想方设法要找回的东西。\n\n《经验与自然》从人在自然中已经进行的活动开始。人遇到可以使用的工具、会突然改变的天气、值得珍惜的伙伴，才有理由进一步分析材料、规律、知觉和价值。分析取得的区分可以十分精确，问题在于它怎样回到原来的活动，帮助人辨认先前没有看清的联系。",
+      "edition": "据 Open Court 1925 年初版。第一章后有修订，第五章的指花例见初版第 178–180 页。",
+      "readingNote": {
+        "title": "从一块木头到一朵递给别人的花",
+        "summary": "第一章追问反思怎样从日常经验中取得题目和材料。第五章接着问，一件眼前的东西怎样取得能被两个人共同理解、能带到未来场合去使用的意义。",
+        "location": "第一章 Experience and Philosophic Method，参第五章 Nature, Communication and Meaning",
+        "closeReading": "木材的密度、强度、含水量是经过专门操作才测得的性质。知道这些关系，人对一段木料的直接经验也会变化。过去只觉得花纹好看，现在还可能一眼看出从哪一端下刀容易裂开。抽象研究重新进入熟练的知觉，经验与自然之间便没有一道需要事后跨越的鸿沟。\n\n沟通增加了另一个维度。人可以在自己尚未拿到木头之前，听懂同伴说的“递给我一块不会开裂的”。一个词让尚未实现的用途参与眼前的挑选。第五章从极简单的指示动作解释这种共同预期怎样可能。于是意义既保留了实际活动的来源，又能使人想到眼前还没有发生的事。",
+        "sources": [
+          {
+            "label": "1925 年版第一章扫描",
+            "url": "https://petergodfreysmith.com/wp-content/uploads/2015/08/Dewey-EN-1925-edition-chapter-1-scan-OCR.pdf"
+          },
+          {
+            "label": "1925 年初版 · 第五章指花例，第 178–180 页",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Experience_and_nature_%28IA_experiencenature00dewe_0%29.pdf#page=194"
+          },
+          {
+            "label": "SEP · John Dewey",
+            "url": "https://plato.stanford.edu/entries/dewey/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "dewey:work:experience-and-nature:sec:method",
+          "kind": "chapter",
+          "name": "第一章·经验怎样检验理论",
+          "title": "《经验与自然》第一章·经验怎样检验理论",
+          "location": "Experience and Nature (1925)，I，Experience and Philosophic Method，开篇关于经验方法与反思对象的讨论",
+          "text": "一截木头放在桌上，木匠看见可做榫头的余料，孩子拿它当小船，受过训练的人还会测定密度和含水量。假如哲学家宣布只有最后两项才是木头真正具有的性质，别的全是心灵添上去的，他已经把针对某一类问题挑出的答案，扩大成了木头全部实在的清单。\n\n杜威称我们在劳作、享受、受阻和交往中直接遇到的事物为初级经验中的对象。这里的“初级”不指婴儿最先接收的一团感觉。一个干了三十年木工的人摸一下木料便感到它不适合某项工作，这种熟练的、连着许多旧经验的感受，也可以直接发生。\n\n若两块摸着相似的木料在干燥后表现不同，就有理由把它们拆成可比较的性质，测量、记录、建立关系。经过这种专门反思才形成的对象，杜威称为次级经验中的对象。它们能揭示只凭手感发现不了的关系，哲学的危险恰在于忘了当初为什么要把这些关系单独抽出来。",
+          "editorialPassage": true,
+          "reference": "https://petergodfreysmith.com/wp-content/uploads/2015/08/Dewey-EN-1925-edition-chapter-1-scan-OCR.pdf",
+          "readingNote": {
+            "title": "为什么已经如此精确的分析还要返回经验？",
+            "summary": "杜威所谓指示法（denotative method）要求读者能够回到具体场合，辨认理论在说什么，检查它使哪些地方更清楚，哪些原有事实反遭遮蔽。",
+            "location": "Experience and Nature (1925)，I，Experience and Philosophic Method，开篇关于经验方法与反思对象的讨论",
+            "closeReading": "沿着木料的例子往回走。若测得的差异可以解释为什么一件家具在换季后开裂，工匠下次就能提前选材、留出余量。理论起初离开了“用起来顺不顺手”这样笼统的感受，结果却让人把过去只能含糊感觉到的困难分辨得更细。返回经验给了抽象工作一个可以失败、也可以改进的检验。\n\n另一种做法是先宣布只有能被力学公式表达的东西才算自然。等到要解释为什么会有人爱惜这件家具，困难便像是从物质世界突然跳到了另一个世界。杜威要查问的正是，排除使用、珍惜和失望的那一步有什么根据？为了量出密度可以暂时撇开它们，不能据此断定自然界里从未发生过这样的事。\n\n这也说明经验自然主义允许对直接经验提出批评。木匠可能看错，理论也可能挑错了变量。二者互相纠正，关键在于说清楚改变了哪些观察和操作，原有的疑难为什么因此得到解决。",
+            "sources": [
+              {
+                "label": "1925 年版第一章扫描",
+                "url": "https://petergodfreysmith.com/wp-content/uploads/2015/08/Dewey-EN-1925-edition-chapter-1-scan-OCR.pdf"
+              },
+              {
+                "label": "SEP · John Dewey",
+                "url": "https://plato.stanford.edu/entries/dewey/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "dewey:work:experience-and-nature:sec:communication",
+          "kind": "chapter",
+          "name": "第五章·意义怎样成为共同的",
+          "title": "《经验与自然》第五章·意义怎样成为共同的",
+          "location": "Experience and Nature (1925)，V，Nature, Communication and Meaning，第 168、178–180、186 页",
+          "text": "甲希望乙把一朵花递给他，便伸手指向花。乙看见了手指的动作，也许只把目光停在手上。再进一步，他顺着方向看见花，自己走过去闻了闻。两次都有身体反应，第二次甚至准确找到了目标。为什么甲仍会觉得乙没有听懂？\n\n杜威在第五章把共同理解所需的条件拆到这一步。乙得从甲正在做的事情来考虑眼前的花。他须预期自己拿起花之后，甲会怎样接过去，自己的动作能否把甲开始的事情接着做完。等到乙伸手取花，甲也会把他的动作看作愿意配合的表示，或者根据他的迟疑改变请求。双方各自在还没有完成的活动里，预先考虑了对方的位置。\n\n于是手指的运动有了超出运动本身的意义。花在这里也多了一项确定的关系，它是可以由乙拿起、交到甲手里、满足这次请求的东西。甲和乙看到它的角度不同，想拿到它的理由也可能不同，仍然能够理解同一个请求。",
+          "editorialPassage": true,
+          "readingNote": {
+            "title": "为什么语言能成为“工具的工具”？",
+            "summary": "单件工具让人借眼前材料取得一个结果。语言使两个人能把将要取得的结果拿出来讨论，分配动作，甚至在动手之前改变整套计划。",
+            "location": "Experience and Nature (1925)，V，Nature, Communication and Meaning，第 168、178–180、186 页",
+            "closeReading": "把场景稍加改动。乙说“那朵已经谢了”，甲改口请他拿旁边一朵。花还没有被摘下，两个人已经能设想一种结果、发现它不值得要、换掉共同的目标。手势和词语使未发生的后果在当前的决定中有了作用。这也是第五章从沟通进入思维问题的理由。\n\n这里还要防止一种过快的解释。假如乙听懂了却不肯递花，甲仍可能从他的回应中看出拒绝。理解的判据若只剩服从命令，就漏掉了拒绝和协商也能围绕同一个意义展开。重点在于双方能否把动作当作对共同处境有所表示，彼此预期、解释和修正。\n\n由此才能理解后来蒯因为什么在讨论语言的公共性质时引述杜威。要说明别人明白了一个词，人们会查他在什么场合怎样使用、怎样回应。无须先打开两个封闭的心灵，核对里面是否存着两幅完全相同的图像。",
+            "sources": [
+              {
+                "label": "1925 年初版 · 第五章指花例，第 178–180 页",
+                "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Experience_and_nature_%28IA_experiencenature00dewe_0%29.pdf#page=194"
+              },
+              {
+                "label": "杜威研究中心 ·《经验与自然》百年阅读指南，第 16–17 页",
+                "url": "https://deweycenter.siu.edu/_common/documents/en-guide.pdf"
+              },
+              {
+                "label": "SEP · John Dewey",
+                "url": "https://plato.stanford.edu/entries/dewey/"
+              }
+            ]
+          },
+          "reference": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Experience_and_nature_%28IA_experiencenature00dewe_0%29.pdf#page=194"
+        }
+      ],
+      "additionalSources": [
+        {
+          "label": "1925 年版第一章英文扫描",
+          "url": "https://petergodfreysmith.com/wp-content/uploads/2015/08/Dewey-EN-1925-edition-chapter-1-scan-OCR.pdf"
+        },
+        {
+          "label": "杜威研究中心 ·《经验与自然》百年阅读指南，第 16–17 页",
+          "url": "https://deweycenter.siu.edu/_common/documents/en-guide.pdf"
+        }
+      ],
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Experience_and_nature_%28IA_experiencenature00dewe_0%29.pdf"
+    },
+    {
+      "id": "dewey:work:public-problems",
+      "title": "公众及其问题",
+      "aliases": [
+        "The Public and Its Problems",
+        "公众及其诸问题",
+        "公众及其难题"
+      ],
+      "year": "1927",
+      "maturity": "deep",
+      "description": "工业、铁路和报纸能够把遥远地区的人牵连到一起，为什么与共同利益有关的事反而越来越难以共同决定？《公众及其问题》写在对大众判断能力深感怀疑的讨论中。杜威认真对待李普曼指出的难题。普通公民没有可能每天独自掌握现代社会所有复杂事务，选举也不会凭空带来这些知识。\n\n杜威从一个更早的问题开始。究竟哪些人构成某件事的公众？如果连他们怎样受到影响都查不出来，就不知道应当征求谁的经验，更说不清受委托的专家该为谁解决哪一个问题。",
+      "edition": "Henry Holt 1927 年版，按章及初版页码。",
+      "source": "https://www.gutenberg.org/files/71000/71000-h/71000-h.htm",
+      "additionalSources": [
+        {
+          "label": "SEP · 杜威的政治哲学",
+          "url": "https://plato.stanford.edu/entries/dewey-political/"
+        }
+      ],
+      "readingNote": {
+        "title": "从“大社会”到“大共同体”缺少了什么？",
+        "summary": "第一章从间接后果辨认公众。第四章追查公众为何难以看清自身，第五、六章则讨论调查、传播和地方交往怎样让分散的人取得共同判断的能力。",
+        "location": "第一章、第四至六章",
+        "closeReading": "铁路的运价可以改变远方农庄的收入。即使铁路、市场和农户已经在事实上紧密相连，农户也可能只知道今年比去年难过。杜威用“大社会”指向这种已经形成的广泛依存。它甚至可以在各方几乎不了解对方时运转。\n\n要形成“大共同体”，还需要让联系进入共同经验。有人调查运价怎样制定，有人说明不同地区实际承担的代价，报告还须用当事人能理解和质疑的方式传播。受影响的人才有机会认出共同处境，推举代表，要求改变。书中给地方交谈留下重要位置，因为在熟悉的场合，人可以把一项看似遥远的统计结果同切身处境核对，并听到另一种遭遇。",
+        "sources": [
+          {
+            "label": "1927 年版全文",
+            "url": "https://www.gutenberg.org/files/71000/71000-h/71000-h.htm"
+          },
+          {
+            "label": "SEP · 杜威的政治哲学",
+            "url": "https://plato.stanford.edu/entries/dewey-political/"
+          },
+          {
+            "label": "SEP · John Dewey",
+            "url": "https://plato.stanford.edu/entries/dewey/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "dewey:work:public-problems:sec:indirect",
+          "kind": "chapter",
+          "name": "第一章·间接后果与公众",
+          "title": "《公众及其问题》第一章·间接后果与公众",
+          "location": "The Public and Its Problems，I，Search for the Public，尤其第 12–17 页",
+          "text": "设想甲和乙谈一笔交易。价格高低、货物是否合用，首先由他们自己承受。即使两人从不商量，讨价还价也已经是社会性的活动。若到这里便把一切社会活动统称为公共事务，我们就无法解释为什么有些决定通常可以由当事人自己作出，另一些却要接受持续的公共监督。\n\n杜威从后果的去向着手。把例子扩大到一条河上游的许多交易。每家工厂和采购者都可以满意，生产带来的排放却顺水而下，改变许多从未坐在谈判桌前的人取得饮水、从事渔业的条件。后果越广泛、严重、持久，越需要有人专门查明、预防和照管。受这些间接后果影响而需要共同照管的人，构成这件事的公众。\n\n这里的直接和间接是就谁参加了原来那项交往而言。下游的损失可以比签约双方得到的利益更大，甚至很快就发生。把它叫作间接后果，并没有降低它的重要性。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/files/71000/71000-h/71000-h.htm",
+          "readingNote": {
+            "title": "有共同处境的人，为什么还会找不到自己的公众？",
+            "summary": "共同受影响是一层，知道自己和谁因何共同受影响又是一层。杜威用两者之间的距离解释为什么现代社会的公众可能长期处在未能组织起来的状态。",
+            "location": "The Public and Its Problems，I，Search for the Public，尤其第 12–17 页",
+            "closeReading": "下游各家起初可能分别归咎于天气、某个邻居或自家的设备。若没有水流记录、生产时间表和各地反复出现的报告，很难看出这些麻烦有一个共同来源。反过来，一旦查明流域之间的联系，原先以村界划分的处置范围便可能显得太小。问题划出的公众未必和现有的行政单位重合。\n\n长期照管又需要有人代表受影响者，保存记录、订立规则、执行决定。杜威从这些被委托的职务及其组织来说明国家的形成。这种解释给政治制度留下了一个检验办法。机构还在，原来的后果却可能已经改变，新的受影响者也可能一直没有代表。\n\n因此，先找出后果再辨认公众，和先宣布某件事天生只属私人、另一件天生归政府处理，会导向不同的调查。每当新的交通、生产或传播方式使后果换了去处，这项区分都值得重查。",
+            "sources": [
+              {
+                "label": "原书第一章",
+                "url": "https://www.gutenberg.org/files/71000/71000-h/71000-h.htm"
+              },
+              {
+                "label": "SEP · 杜威的政治哲学",
+                "url": "https://plato.stanford.edu/entries/dewey-political/"
+              },
+              {
+                "label": "SEP · John Dewey",
+                "url": "https://plato.stanford.edu/entries/dewey/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "dewey:work:public-problems:sec:experts",
+          "kind": "chapter",
+          "name": "第六章·穿鞋人和制鞋人",
+          "title": "《公众及其问题》第六章·穿鞋人和制鞋人",
+          "location": "The Public and Its Problems，VI，The Problem of Method，尤其第 203–209 页，参第五章",
+          "text": "鞋子夹脚，穿鞋人最清楚疼在哪里。要把鞋改好，制鞋师傅也许比他更知道怎样处理。杜威在第六章用这个比喻回答一个有力的主张。既然现代政治问题如此复杂，普通人又不可能人人成为专家，为什么不干脆把决定交给受过专门训练的人？\n\n比喻先承认了专业能力的差别。脚趾疼的人未必能说清是鞋楦、材料还是缝线出了问题。可是若师傅从未听见穿着者的报告，只按图纸宣布尺寸符合规格，他很可能连需要解决的问题都没有找对。一个只和同行交谈的专家集团，还可能把自身职业上的便利误认作所有人的利益。\n\n因此，民主讨论改变的不只是最后由谁投票。哪些处境被认作问题、调查优先收集什么证据、怎样算作改善，都要有受影响者参与。这个论点与第一章相接。公共事务的后果恰恰常常越过作决定的人，落在决策者平常看不见的地方。",
+          "editorialPassage": true,
+          "reference": "https://www.gutenberg.org/files/71000/71000-h/71000-h.htm",
+          "readingNote": {
+            "title": "把公众请回来，是否就能用多数票判断事实？",
+            "summary": "有人指出疼痛，首先建立了一件待解释的事实。它既不能靠制鞋师傅否认便消失，也没有独自指定正确的修补办法。",
+            "location": "The Public and Its Problems，VI，The Problem of Method，尤其第 203–209 页，参第五章",
+            "closeReading": "想象交通部门根据平均通勤时间判断一条新线路很成功。末班车取消后，上夜班的人却失去了回家的办法。受影响者的发言在这里改变了研究题目。仅查平均节省几分钟还不够，还要查哪些班次上的人因此根本无法出行。重新安排发车间隔和换乘，仍需要路线、车流与经费方面的专业调查。\n\n若报告只留在技术人员之间，上夜班的人无从核对计算有没有漏掉自己的处境。若讨论只许各人讲述遭遇，却没有办法查到共同成因，也很难知道该改哪里。杜威要求调查结果能够公开传播、接受当事人的质疑，再把遗漏的经验送回调查。\n\n这说明民主所需要的公民能力有一个可以理解的尺度。一个人未必要亲自完成整套技术分析，但应有机会弄懂方案会如何影响共同生活，并能使未被计算的后果真正进入下一轮决定。",
+            "sources": [
+              {
+                "label": "原书第六章",
+                "url": "https://www.gutenberg.org/files/71000/71000-h/71000-h.htm"
+              },
+              {
+                "label": "SEP · 杜威的政治哲学",
+                "url": "https://plato.stanford.edu/entries/dewey-political/"
+              },
+              {
+                "label": "SEP · John Dewey",
+                "url": "https://plato.stanford.edu/entries/dewey/"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "dewey:work:quest-for-certainty",
       "title": "确定性的寻求",
-      "aliases": [],
+      "aliases": [
+        "The Quest for Certainty",
+        "寻求确定性",
+        "确定性的追求"
+      ],
       "year": "1929",
       "maturity": "deep",
-      "description": "批判古希腊以来贬低行动、崇拜静观永恒的“旁观者知识论”，主张用近代实验科学的智能探究取代对绝对确定性的幻想。",
-      "readingNote": null,
+      "description": "人想过得安稳，偏偏行动之前无法把结果全握在手里。杜威在 1929 年的吉福德讲演中追问，这份对安全的需要怎样影响了西方哲学关于知识的理想。若劳动、制作和政治行动都可能失败，转去寻求某种永远不会改变的真理，便像是找到了一处不会失手的立足点。\n\n由此产生的知识等级很有吸引力。越能摆脱变化、身体和具体行动，知识似乎越纯粹可靠。麻烦在于，近代自然科学之所以不断取得可靠的结论，恰恰有赖于主动制造条件、校准仪器和重新进行实验。杜威用科学实践中的这个事实重新衡量哲学对确定性的要求。",
+      "edition": "1929 年吉福德讲演结集。所附英文节选仅含第二章，网页标题有误，以文内章名为准。",
+      "source": "https://www.marxists.org/reference/subject/philosophy/works/us/dewey.htm",
+      "readingNote": {
+        "title": "安全的愿望怎样改变了哲学家选择的研究对象？",
+        "summary": "若先认定真正的知识必须永不落空，就会偏爱不随时间改变的对象。再把这些对象视为最高的实在，实践事务自然就被放到只能容许意见和猜测的位置。",
+        "location": "第一至二章，重点为第二章",
+        "closeReading": "第二章追查这套等级如何形成。它给整本书留下一个难题。假如人只能认识本来就固定不变的东西，那么我们正在努力造成的结果，尤其是怎样的生活值得追求，就很难成为有根据的判断对象。伦理学要么去另找永恒不变的价值，要么只剩个人喜好的陈述。\n\n杜威把实验看成另一条出路。只要能考察一项安排将招致哪些后果，能比较这些后果对原有需要和其他活动的影响，人就有办法修正自己的目标。这个办法仍须承担选择的风险。它所能提高的是预见、纠错和合作的能力。这里以所附第二章原文重建问题，全书后续方向参照 SEP 对杜威的研究。",
+        "sources": [
+          {
+            "label": "第二章英文节选",
+            "url": "https://www.marxists.org/reference/subject/philosophy/works/us/dewey.htm"
+          },
+          {
+            "label": "SEP · John Dewey",
+            "url": "https://plato.stanford.edu/entries/dewey/"
+          }
+        ]
+      },
       "sections": [
         {
           "id": "dewey:work:quest-for-certainty:sec:spectator-theory",
           "kind": "chapter",
-          "name": "批判旁观者知识论",
-          "title": "《确定性的寻求》批判旁观者知识论",
-          "location": "第1、4章",
-          "text": "追溯西方哲学为何因恐惧变化与风险而把实在与永恒划等号，并指出真正的科学认知恰恰通过主动干预对象、检验后果来获得可靠控制。",
+          "name": "第二章·旁观者知识论",
+          "title": "《确定性的寻求》第二章·旁观者知识论",
+          "location": "The Quest for Certainty，II，Philosophy’s Search for the Immutable。参第一章关于旁观者的概括。",
+          "text": "一场戏开演，观众看得再认真也无须改变台上的情节。若把认识想成这样的观看，最好的观察者就该尽量让对象保持原样。观察中一旦加入自己的行动，人便有理由怀疑，看到的究竟是东西本来的面貌，还是自己造成的结果？这就是杜威批评的“旁观者知识论”背后的直觉。\n\n《确定性的寻求》第二章往前追到知识与信念的传统划分。我们说某件事只是相信，还给出错留有余地。若要求真正的知识排除这种余地，一次行动将来能否成功就很难成为知识，因为条件可能改变，目的也可能落空。于是最有资格被认识的东西，似乎必须永远保持它自身的样子。\n\n这套划分还改变了人对行动的评价。制作会使材料从一种状态变成另一种状态，政治安排也在影响尚未确定的生活。凡是有待人去做的事，恰好最需要可靠的预见，却被最严格的知识理想排除在外。",
           "editorialPassage": true,
-          "readingNote": null
+          "reference": "https://www.marxists.org/reference/subject/philosophy/works/us/dewey.htm",
+          "readingNote": {
+            "title": "实验者改变了对象，为什么有时反而知道得更多？",
+            "summary": "设想一根金属杆安静地放在桌上。只量一次，可以知道它此刻的长度。若要知道长度和温度的关系，恰好得有办法使温度发生变化，并且记录变了多少。",
+            "location": "The Quest for Certainty，II，Philosophy’s Search for the Immutable。参第一章关于旁观者的概括。",
+            "closeReading": "把同一根杆加热再冷却，控制其他条件，比较每次读数。实验者确实参与制造了结果，甚至必须能够说明自己的每一步干预。正因为别人知道改变了什么、保留了什么，他们才能重做、发现测量器也受热的干扰，或指出这个关系只在一段温度范围内成立。这是用一个实验例子说明杜威对静观理想的挑战。\n\n这里的客观性依赖一种特殊的约束。研究者不能只挑自己喜欢的结果，也得让不同的安排有机会产生同预期相反的证据。改变条件与任意编造结果之间的区别，就在于后果能不能反过来纠正行动者。\n\n从这个角度看，追求安全有了另一种方式。与其盼望先取得一种绝不会失败的保证，人可以调查哪些条件使失败更可能，怎样及早发现错误，怎样修改方案。哲学对确定性的批评由此回到人最初想要保护的实践生活。",
+            "sources": [
+              {
+                "label": "第二章英文节选",
+                "url": "https://www.marxists.org/reference/subject/philosophy/works/us/dewey.htm"
+              },
+              {
+                "label": "SEP · John Dewey",
+                "url": "https://plato.stanford.edu/entries/dewey/"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "dewey:work:art-as-experience",
       "title": "艺术即经验",
-      "aliases": [],
+      "aliases": [
+        "Art as Experience",
+        "艺术作为经验"
+      ],
       "year": "1934",
-      "maturity": "guided",
-      "description": "反对把艺术品孤立于博物馆展台，将审美经验还原为日常生命与环境节奏达到饱满完整状态的巅峰形态。",
+      "maturity": "deep",
+      "description": "把一幅画从墙上取下来收藏好，画布和颜料可以完整保存几十年。可是这幅画使观看者的目光怎样移动，哪里使人紧张，又在哪里让先前的线索突然有了联系，只有在一次实际的观看中才会发生。杜威把艺术产品和艺术作品在经验中所做的工作区别开来。\n\n《艺术即经验》从饮食、劳作、游戏和思考这些活动里寻找艺术形式的来源。连续活动中有时会出现一个具有独特节奏的整体，我们能记得“那一顿饭”“那一场谈话”。杜威想说明艺术怎样把这种可能发展到更充分、更可感受的程度。",
+      "edition": "1934 年初版。所附英文节选为第三章 Having an Experience。",
       "source": "https://people.wou.edu/~girodm/611/Dewey.pdf",
-      "readingNote": null,
-      "sections": []
+      "additionalSources": [
+        {
+          "label": "SEP · 杜威的美学",
+          "url": "https://plato.stanford.edu/entries/dewey-aesthetics/"
+        }
+      ],
+      "readingNote": {
+        "title": "感受怎样进入形式？",
+        "summary": "第三章把一段活动的连续性同它走向完成的方式放在一起考察。感情贯穿选择、等待和转折，影响哪些材料能在这一次经验中彼此联结。",
+        "location": "第三章 Having an Experience",
+        "closeReading": "听一段音乐时，若只保留当下这一声，刚才的节拍已经全然消失，就听不出现在的停顿究竟是延宕还是结束。若先前的节奏仍然支配着期待，停顿便能使人更强烈地感到下一声还没有到来。一时没有声音也可以推进经验。由此才能理解为什么形式既在实际排列里，也在知觉者维系和更新期待的活动里。\n\n创作同样如此。作者留下的痕迹会反过来要求他重看、删去或加强某个部分。作品最后具有的统一，有时正来自多次受阻和改动。杜威由此把艺术家的制作和观众的欣赏接起来，两边都要察觉每一处变化给整体带来了什么。",
+        "sources": [
+          {
+            "label": "第三章英文原文",
+            "url": "https://people.wou.edu/~girodm/611/Dewey.pdf"
+          },
+          {
+            "label": "SEP · 杜威的美学",
+            "url": "https://plato.stanford.edu/entries/dewey-aesthetics/"
+          },
+          {
+            "label": "SEP · John Dewey",
+            "url": "https://plato.stanford.edu/entries/dewey/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "dewey:work:art-as-experience:sec:consummation",
+          "kind": "chapter",
+          "name": "第三章·一段经验怎样完成",
+          "title": "《艺术即经验》第三章·一段经验怎样完成",
+          "location": "Art as Experience，III，Having an Experience，开头数段及滚石例",
+          "text": "有时从一项工作转向另一项工作，白天很忙，到了晚上却很难说哪一件事真正有过自己的开端和结尾。另一些时候，一场谈话、一次航行、一道想了很久终于解开的题，隔了几年还可以被单独指认。杜威用带有不定冠词的 an experience，指后一种可以说成“那一次”的完整经验。\n\n区别在于各部分怎样相继发生。谈话里的一个反问，使我们重新理解对方最初说的话，又决定接下来要澄清什么。到双方终于看清分歧所在时，开头的困惑也在这个结果里取得了位置。若刚说到一半就因有人催促而离开，活动同样停止了，却未必完成。\n\n杜威把前一种收束叫作完成（consummation）。在完成的时刻，人能感到前面的期待、尝试、犹豫和转折都已进入结果。一次悲剧性的经验也可以有这种统一。把完整等同于愉快，就会解释不了那些令人痛苦、却又如此清楚地形成一个整体的经历。",
+          "editorialPassage": true,
+          "reference": "https://people.wou.edu/~girodm/611/Dewey.pdf",
+          "readingNote": {
+            "title": "一块从山坡滚下来的石头，还缺什么才会有一次经验？",
+            "summary": "石头从某处开始，经过转弯、加速和碰撞，最后在低处停稳。旁观者完全能把这条路径画成有头有尾的曲线。杜威又要求我们做一个奇异的想象。",
+            "location": "Art as Experience，III，Having an Experience，开头数段及滚石例",
+            "closeReading": "设想石头关心自己正去往何处，会预期前面的落点，能感到一处阻碍是在延缓还是帮助自己，也能把先前经过的坡度和眼下的速度连起来。这样，终点便不仅是一个速度归零的位置，还能被经历为前面活动的完成。杜威用这个思想实验指出，外部次序要成为一次经验，还有赖于行动者怎样承受每一段路带来的改变。\n\n画家落下一笔，必须看这一笔怎样改变画面的轻重，容许所见改变下一笔。若只顾向前涂抹，没有给感受留下时间，动作会散成一串冲动。若不断受到刺激，却无机会回应，印象也难以组织起来。做与承受的节奏使各部分互相作用。\n\n同一道理适用于看画的人。知道画里有树、有河流、有桥，只得到一张物件表。沿着颜色、方向和间隔重新组织视线，感到某个转折怎样回应前面的期待，作品才在这一次观看中发生作用。",
+            "sources": [
+              {
+                "label": "第三章英文原文",
+                "url": "https://people.wou.edu/~girodm/611/Dewey.pdf"
+              },
+              {
+                "label": "SEP · 杜威的美学",
+                "url": "https://plato.stanford.edu/entries/dewey-aesthetics/"
+              },
+              {
+                "label": "SEP · John Dewey",
+                "url": "https://plato.stanford.edu/entries/dewey/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "dewey:work:logic-inquiry",
+      "title": "逻辑：探究的理论",
+      "aliases": [
+        "Logic: The Theory of Inquiry",
+        "逻辑学：探究的理论",
+        "探究理论"
+      ],
+      "year": "1938",
+      "maturity": "deep",
+      "description": "逻辑学通常会问，一旦有了这些前提，结论能不能有效地推出？杜威在这部晚年著作中还要追问，哪些材料后来有资格成为前提，一项猜测凭什么值得推演，得出一个形式上有效的结论以后，又怎样知道原来的问题已经得到解决？\n\n他从探究的实际进程研究逻辑。一个人起初也许只能说“这里有点不对”，后来才划定问题，取得证据，提出解释，安排检验。把许多探究相互比较，便能发现某些方法更容易暴露错误、引导复查。逻辑形式在这种处理材料的过程中取得自己的作用，随后也能成为规范新调查的工具。",
+      "edition": "Henry Holt 1938 年版。英文扫描为第六章 The Pattern of Inquiry，起于第 101 页。",
+      "source": "https://classes.matthewjbrown.net/teaching-files/pragmatism/dewey-logic2.pdf",
+      "readingNote": {
+        "title": "为什么把断言的资格放到探究的末端来考察？",
+        "summary": "杜威使用“有根据的可断言性”（warranted assertibility）来强调，判断能以什么资格交给别人使用，取决于它经过怎样的调查和考验。",
+        "location": "第六章，尤其 §§I–V",
+        "closeReading": "别人说“这座桥可以通行”，我们会问，他只是走到桥头看了一眼，还是检查了桥墩、桥面和当前负载？相同的句子可以有完全不同的证据处境。注明检查方法和条件，还能使后来的人知道水位变化后哪些地方需要复查。这是从探究来理解断言资格的一个例子。\n\n第六章把探究定义为对不确定情境的受控转化。读前半章可以留心何时才有一个明确的问题，读后半章则可观察事实和观念怎样彼此修正。与较早的《我们怎样思维》对读，还能看出晚年的强调所在，探究成功的标准必须包括现实条件之间的关系是否已被查清到足以支持下一步行动的程度。",
+        "sources": [
+          {
+            "label": "第六章英文扫描",
+            "url": "https://classes.matthewjbrown.net/teaching-files/pragmatism/dewey-logic2.pdf"
+          },
+          {
+            "label": "SEP · John Dewey",
+            "url": "https://plato.stanford.edu/entries/dewey/"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "dewey:work:logic-inquiry:sec:problem",
+          "kind": "chapter",
+          "name": "第六章·问题怎样成立",
+          "title": "《逻辑：探究的理论》第六章·问题怎样成立",
+          "location": "Logic: The Theory of Inquiry，VI，定义及 §§I–III，1938 年版第 104–110 页",
+          "text": "一座挤满人的礼堂里突然响起火警。原先坐着听讲、在过道行走、从门口进出都有现成的办法。现在同一条过道也许挤满了人，同一扇门能否通行还不知道。人们知道平面上的出口在哪里，却未必知道眼下怎样才能走出去。杜威用这件事说明什么叫“不确定情境”。\n\n把不确定完全解释为某个人心里的慌乱，会得出奇怪的结论。假使有人经过安慰恢复了自信，门外的阻碍却还在那里，原来的困难就算解决了吗？反过来，一个人可以尚未察觉风险，处境早已变得不能照常应付。不安是察觉困难的一种方式，困难还存在于尚未查清、彼此牵制的条件之中。\n\n这时候连问题本身都未完全确定。问“怎样使大家立刻安静”和问“出口的位置、火情和人群的分布使哪些行动成为可能”，会把调查引向不同的材料。第六章把形成问题单列为探究的一步，正因为最初引起迟疑的情境，还没有自动替人写好问题。",
+          "editorialPassage": true,
+          "reference": "https://classes.matthewjbrown.net/teaching-files/pragmatism/dewey-logic2.pdf",
+          "readingNote": {
+            "title": "怎样把一团困难变成可以调查的问题？",
+            "summary": "完全混沌的局面无法给人任何着手的地方。情境中已经相对确定的部分，使人有办法指明其余哪些联系仍待查清。",
+            "location": "Logic: The Theory of Inquiry，VI，定义及 §§I–III，1938 年版第 104–110 页",
+            "closeReading": "礼堂的例子里，建筑有某种布局，人群处在具体位置，火情也发生在特定地方。找出其中能够确认的条件，才知道哪项未知会实质改变对局面的判断。杜威把调查所得、可以用来限定问题的材料称为事实性的条件。一个细节是否值得先查，取决于它能在当前困难中发挥什么作用。\n\n例如要解释何以大家都停住脚步，知道过道很窄还不够。可能前方有障碍，也可能两股人流在相互阻挡。这两种可能要求不同的观察。正因如此，界定问题与设想答案常常交替发生。一个新发现有时直接排除某个答案，有时却使人意识到连问题都问错了。\n\n这也是杜威从探究角度评估教学的一项理由。教师把题目、已知量和未知量一并写在黑板上，学生固然可以练习求解，却已经跳过了实际调查中最难的一步，辨认究竟有什么事需要查明。",
+            "sources": [
+              {
+                "label": "第六章英文扫描",
+                "url": "https://classes.matthewjbrown.net/teaching-files/pragmatism/dewey-logic2.pdf"
+              },
+              {
+                "label": "SEP · John Dewey",
+                "url": "https://plato.stanford.edu/entries/dewey/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "dewey:work:logic-inquiry:sec:operations",
+          "kind": "chapter",
+          "name": "第六章·事实与假说的相互检验",
+          "title": "《逻辑：探究的理论》第六章·事实与假说的相互检验",
+          "location": "Logic: The Theory of Inquiry，VI，§§III–V，参 §VI 对常识与科学的比较",
+          "text": "研究者遇上难题，常听到一句劝告，先把事实弄清楚，再去想解释。杜威同意不能让成见替代观察，却还要问，在无数真实细节中，凭什么先记下这几项？如果连一个可能的解决方向都没有，就很难知道哪一项观察能使调查前进一步。\n\n他把观念理解为对可能后果的预期。一个念头刚冒出来时只是一项建议。研究者若把它当真试想，推演出“果真如此，还应该发现什么”，建议就开始指示可以执行的检查。推理在这里做的是把原来没有明说的后果展开，使假说有机会在原来促成它的材料以外接受考验。\n\n事实也有工作要做。原先发现的某个细节可以排除一项猜测，另一个细节却可能只在换了问题以后显出价值。杜威说事实与观念都具有操作性，指的是它们在探究中会改变接下去搜集、安排和判断材料的办法。",
+          "editorialPassage": true,
+          "reference": "https://classes.matthewjbrown.net/teaching-files/pragmatism/dewey-logic2.pdf",
+          "readingNote": {
+            "title": "假说引导人找证据，怎样避免只找到想看的东西？",
+            "summary": "把早年《我们怎样思维》的白杆例拿来试一试。若只因金色圆球像旗杆顶就决定它是旗杆，再去找更多相似的照片，猜想也引导了观察，却很难因此受到真正的检验。",
+            "location": "Logic: The Theory of Inquiry，VI，§§III–V，参 §VI 对常识与科学的比较",
+            "closeReading": "把猜想展开成可以出错的预期，情况就不同了。假如用途是挂旗，应当有安装旗子的办法。假如用途是标示船头朝向，从驾驶位置就应当能看清杆的末端。于是可以去查绳环、舵房高度、杆与视线的关系。没有绳环和低于舵房起先同样不起眼，现在却对不同假说有了不同分量。\n\n这里没有因为改变假说就把一根横杆说成竖杆。改变的是横放这件事在调查中能证明什么。原来使挂旗说难以成立的材料，和别的位置条件合在一起，恰能支持另一种解释。新解释还可以接受独立检查。\n\n第六章末比较常识与科学。日常探究在足以处理眼前事情时往往就能停下。科学为了使结果能用于更多场合，会进一步规定测量、记号和复查的条件。两者相通之处在于，最后留下的判断要能交代，哪些事实有机会迫使我们放弃最初的想法。",
+            "sources": [
+              {
+                "label": "第六章英文扫描",
+                "url": "https://classes.matthewjbrown.net/teaching-files/pragmatism/dewey-logic2.pdf"
+              },
+              {
+                "label": "早期例子 ·《我们怎样思维》第六章",
+                "url": "https://www.gutenberg.org/files/37423/37423-h/37423-h.htm"
+              },
+              {
+                "label": "SEP · John Dewey",
+                "url": "https://plato.stanford.edu/entries/dewey/"
+              }
+            ]
+          }
+        }
+      ]
     }
   ],
-  "themeRelations": []
+  "themeRelations": [
+    {
+      "from": "dewey:theme:experience",
+      "to": "dewey:theme:instrumentalism",
+      "label": "认识发生在行动里",
+      "note": "若观察者原已在情境中活动，改变一个条件就可能让某种关系显现。实验把这件事做得更严格，研究者说明改了什么、保留什么、结果怎样，别人因而可以重做和纠正。"
+    },
+    {
+      "from": "dewey:theme:instrumentalism",
+      "to": "dewey:theme:democracy",
+      "label": "把困难带进课堂",
+      "note": "为学生指定一套动作和一个正确答案，往往连最值得练习的部分也代劳了。让学生自己找出哪一步出了问题，原来学到的知识才成为选择下一步观察的工具。"
+    },
+    {
+      "from": "dewey:theme:democracy",
+      "to": "dewey:theme:public",
+      "label": "共同生活的条件",
+      "note": "共同作业使学生接触同伴眼中的后果。社会生活中的后果还会落到陌生人身上。只有找到让这些人表达经验的办法，教育培养的交流能力才有发挥公共作用的场合。"
+    },
+    {
+      "from": "dewey:theme:public",
+      "to": "dewey:theme:instrumentalism",
+      "label": "谁能提供证据",
+      "note": "受影响者能指出原有调查漏掉的损失，研究者能追踪普通人难以独自发现的因果联系。两边的信息相遇，连起初提出的问题都可能改变。这正是反省思维在公共事务中的一个实例。"
+    },
+    {
+      "from": "dewey:theme:experience",
+      "to": "dewey:theme:aesthetic",
+      "label": "从相互作用到完整经验",
+      "note": "人做出动作又接受环境的回应，可能因受阻而重新调查，也可能在一次次回应中让先前的努力取得完整形式。后一个可能把经验自然主义带到了审美问题。"
+    }
+  ],
+  "scopeNote": "杜威早年从黑格尔那里获得克服主客割裂的启发，后来更多借助生物学、心理学和实验科学阐释人与环境的连续性。这里以 1910 至 1938 年间的七部著作为线索，区分初版、修订本和晚年对探究逻辑的重述。",
+  "keywords": [
+    "实用主义",
+    "工具主义",
+    "实验主义",
+    "经验自然主义",
+    "旁观者知识论",
+    "不确定情境",
+    "探究",
+    "反省思维",
+    "做中学",
+    "生长",
+    "可塑性",
+    "公众",
+    "民主教育",
+    "审美经验",
+    "一个经验",
+    "完整经验",
+    "可断言性",
+    "有根据的可断言性",
+    "民主主义",
+    "间接后果",
+    "大共同体",
+    "初级经验",
+    "指示法",
+    "工具的工具",
+    "做与承受"
+  ],
+  "additionalSources": [
+    {
+      "label": "SEP · 杜威的政治哲学",
+      "url": "https://plato.stanford.edu/entries/dewey-political/"
+    },
+    {
+      "label": "SEP · 杜威的美学",
+      "url": "https://plato.stanford.edu/entries/dewey-aesthetics/"
+    }
+  ]
 }
