@@ -689,9 +689,6 @@
     const edges = new Map();
     const edgesByNode = new Map();
     const traditionById = new Map(data.traditions.map(tradition => [tradition.id, tradition]));
-    const domainByTradition = new Map(data.layouts.structure.domains.flatMap(domain =>
-      domain.traditionIds.map(id => [id, domain.id])));
-    const validDomains = new Set(data.layouts.structure.domains.map(domain => domain.id));
     const memberships = new Map(data.people.map(person => [person.id, []]));
 
     for (const tradition of data.traditions) {
@@ -725,9 +722,6 @@
       const traditions = memberships.get(person.id);
       const primaryId = traditions.find(member => member.primary).traditionId;
 
-      const domainId = (person.domain && validDomains.has(person.domain))
-        ? person.domain
-        : domainByTradition.get(primaryId);
       const internalEdges = [];
       function addInternalEdge(edge) {
         internalEdges.push(edge);
@@ -736,7 +730,7 @@
 
       systems.set(person.id, {
         root, themes, works, sectionsByWork, traditions, primaryId,
-        domainId, internalEdges, sections: Array.from(sectionsByWork.values()).flat(),
+        internalEdges, sections: Array.from(sectionsByWork.values()).flat(),
       });
 
       for (const theme of themes) {
@@ -848,7 +842,7 @@
 
     const overviewPositions = separateCircles(anchors, radii, 1.08, landmarks);
     const regions = Array.from(laneByTradition.keys(), id => ({
-      id, kind: "tradition", label: graph.traditionById.get(id).title,
+      id, label: graph.traditionById.get(id).title,
       personIds: Array.from(graph.systems.values()).filter(system => system.primaryId === id)
         .map(system => system.root.id),
     })).filter(region => region.personIds.length);
@@ -862,101 +856,21 @@
   })();
 
   __modules["src/engine/layout-structure.js"] = (() => {
-  const { completeLayout, createSystems, separateCircles } = __modules["src/engine/layout.js"];
-  const FIELD_WIDTH = 1220;
-  const FIELD_HEIGHT = 700;
-  const GOLDEN_ANGLE = Math.PI * (3 - Math.sqrt(5));
-
-  function placeTraditionMembers(members, center, spread) {
-    return members.map(({ root }, index) => {
-      const angle = index * GOLDEN_ANGLE;
-      const radius = spread * Math.sqrt(index);
-      return [root.id, { x: center.x + radius * Math.cos(angle), y: center.y + radius * Math.sin(angle) }];
-    });
-  }
-
+  const { completeLayout, createSystems, separateCircles, SYSTEM_CLEARANCE } = __modules["src/engine/layout.js"];
   function layoutStructure(graph, systems = createSystems(graph)) {
-    const { domains, landmarkAnchors = {} } = graph.data.layouts.structure;
+    const { overviewTargets } = graph.data.layouts.structure;
     const landmarks = new Set(graph.data.layouts.history.landmarkIds);
-
-    // Group people directly by their resolved domainId, then cluster by primary tradition inside each domain.
-    const membersByDomain = new Map(domains.map(domain => [domain.id, []]));
-    for (const system of graph.systems.values()) {
-      const bucket = membersByDomain.get(system.domainId);
-      if (bucket) bucket.push(system);
-    }
-
-    const domainAnchors = new Map();
-    const domainRadii = new Map();
-    const regions = [];
-    const subClusters = new Map();
-
-    const centralDomain = domains.reduce((largest, domain) => {
-      const count = membersByDomain.get(domain.id).length;
-      return count > largest.count ? { domain, count } : largest;
-    }, { domain: domains[0], count: 0 });
-
-    for (const domain of domains) {
-      const people = membersByDomain.get(domain.id);
-      const byTradition = new Map();
-      for (const system of people) {
-        const list = byTradition.get(system.primaryId) || [];
-        list.push(system);
-        byTradition.set(system.primaryId, list);
-      }
-      const traditions = Array.from(byTradition.entries(), ([id, members]) => ({ id, members }));
-      domainAnchors.set(domain.id, { x: FIELD_WIDTH * domain.center.x, y: FIELD_HEIGHT * domain.center.y });
-      const radius = 26 * Math.sqrt(Math.max(1, people.length));
-      domainRadii.set(domain.id, radius);
-
-      const centers = new Map();
-      const radii = new Map();
-      const inward = Math.atan2(centralDomain.domain.center.y - domain.center.y,
-        centralDomain.domain.center.x - domain.center.x);
-      traditions.sort((a, b) => Number(b.members.some(system => landmarks.has(system.root.id)))
-        - Number(a.members.some(system => landmarks.has(system.root.id)))
-        || b.members.length - a.members.length);
-      traditions.forEach(({ id, members }, index) => {
-        const angle = inward + index * GOLDEN_ANGLE;
-        const distance = traditions.length <= 1 ? 0 : radius * 0.64 * Math.sqrt((index + 0.35) / traditions.length);
-        centers.set(id, { x: Math.cos(angle) * distance, y: Math.sin(angle) * distance });
-        radii.set(id, 13 * Math.sqrt(members.length));
-      });
-      const separated = separateCircles(centers, radii);
-      subClusters.set(domain.id, { separated, byTradition });
-
-      regions.push({
-        id: domain.id, kind: "domain", label: domain.title,
-        personIds: people.map(system => system.root.id), radius,
-      });
-    }
-
-    const centers = separateCircles(domainAnchors, domainRadii, 1.15);
     const anchors = new Map();
     const radii = new Map();
-    for (const domain of domains) {
-      const center = centers.get(domain.id);
-      const { separated, byTradition } = subClusters.get(domain.id);
-      for (const [id, offset] of separated) {
-        const members = byTradition.get(id);
-        members.sort((a, b) => Number(landmarks.has(b.root.id)) - Number(landmarks.has(a.root.id))
-          || a.root.record.born - b.root.record.born);
-        const wider = (domain.id === "metaphysics" || domain.id === "politics") && members.length >= 5;
-        const points = placeTraditionMembers(members, { x: center.x + offset.x, y: center.y + offset.y }, wider ? 17 : 15);
-        for (const [personId, point] of points) {
-          anchors.set(personId, point);
-          radii.set(personId, landmarks.has(personId) ? 14 : 11);
-        }
-      }
+
+    for (const id of graph.systems.keys()) {
+      anchors.set(id, overviewTargets[id]);
+      radii.set(id, landmarks.has(id) ? 18 : 15);
     }
 
-    const anchorIds = new Set(Object.keys(landmarkAnchors).filter(id => anchors.has(id)));
-    for (const id of anchorIds) {
-      const { x, y } = landmarkAnchors[id];
-      anchors.set(id, { x: x * FIELD_WIDTH, y: y * FIELD_HEIGHT });
-    }
-    const overviewPositions = separateCircles(anchors, radii, 1.06, anchorIds);
-    return completeLayout(overviewPositions, systems, regions, { landmarkIds: landmarks });
+    // All targets can move to resolve overlaps, including landmarks.
+    const overviewPositions = separateCircles(anchors, radii, SYSTEM_CLEARANCE, landmarks);
+    return completeLayout(overviewPositions, systems, [], { landmarkIds: landmarks });
   }
 
   return { layoutStructure };
@@ -1014,15 +928,44 @@
     }, screen);
   }
 
+  // A new selection starts at the last displayed intensities, even mid-fade.
+  function createNebulaFade() {
+    let current = { weights: {}, focus: 0, animating: false };
+    let origin = current;
+    let target = [];
+    let start = 0;
+    return (ids, now, reducedMotion) => {
+      if (target !== ids) {
+        origin = current;
+        target = ids;
+        start = now;
+      } else if (!current.animating) {
+        return current;
+      }
+      const t = reducedMotion ? 1 : Math.min(1, (now - start) / 460);
+      const mix = t * t * (3 - 2 * t);
+      const weights = {};
+      for (const id of new Set([...Object.keys(origin.weights), ...ids])) {
+        const weight = (origin.weights[id] ?? 0) * (1 - mix) + (ids.includes(id) ? mix : 0);
+        if (weight > 0) weights[id] = weight;
+      }
+      const focus = origin.focus * (1 - mix) + (ids.length ? mix : 0);
+      current = { weights, focus, animating: t < 1 && (origin.focus > 0 || ids.length > 0) };
+      return current;
+    };
+  }
+
   function makeSnapshot({
+    nebulaBlend,
     graph, layout, state, camera, positionRoot, landmarks, orbit, routingMemory, now = performance.now(), transitionMix = state.value.transitionMix ?? 1,
   }) {
     const { pose, size, area } = camera;
-    const { mode, selected, region: activeRegion, filters, mainOnly, showDialogues } = state.value;
+    const { mode, selected, filters, mainOnly, showDialogues } = state.value;
     const level = semanticLevel(pose.zoom);
     const sysAlpha = systemReveal(pose.zoom);
     const secAlpha = sectionReveal(pose.zoom);
     const ovAlpha = overviewFade(pose.zoom);
+    const nebulaAlpha = ovAlpha * (mode === "structure" ? transitionMix : 1 - transitionMix);
     const scale = pose.zoom * pose.unit;
     const mixScale = expandMix(pose.zoom) * scale;
     const screen = { left: 0, top: 0, right: size.width, bottom: size.height };
@@ -1040,7 +983,7 @@
     const panel = state.value.panel.at(-1);
     const chaseId = graph.edges.has(selected) ? selected : panel?.kind === "relation" ? panel.id : null;
     const staticKey = JSON.stringify([mode, ...[pose.x, pose.y, pose.zoom, pose.unit].map(n => +n.toFixed(6)),
-      size.width, size.height, filters.era, filters.domain, filters.tradition, activeRegion, transitionMix]);
+      size.width, size.height, filters.era, filters.tradition, transitionMix, nebulaBlend]);
 
     function pointFor(node) {
       if (points.has(node.id)) return points.get(node.id);
@@ -1186,7 +1129,7 @@
         const pad = Math.max(28, Math.min(82, (region.radius || 24) * scale * 0.72));
         regions.push({
           ...region, center, rx: maxDx + pad, ry: maxDy + pad * 0.85,
-          reveal: ovAlpha, active: activeRegion === region.id,
+          reveal: ovAlpha, active: filters.tradition === region.id,
         });
       }
     }
@@ -1194,11 +1137,11 @@
     const ticks = ovAlpha > 0.01 ? layout.ticks.map(tick => ({ ...tick, reveal: ovAlpha, x: camera.project({ x: tick.x, y: 0 }).x }))
       .filter(tick => tick.x > 15 && tick.x < size.width - 15) : [];
 
-    return { mode, level, zoom: pose.zoom, pose, scale, size, area, ovAlpha, sysAlpha, secAlpha,
+    return { mode, level, zoom: pose.zoom, pose, scale, size, area, ovAlpha, sysAlpha, secAlpha, nebulaBlend, nebulaAlpha,
       nodes, edges, regions, orbits, ticks, staticKey, visibleSystems, remotes: Array.from(remotes.values()) };
   }
 
-  return { rootPosition, nodePosition, inside, makeSnapshot };
+  return { rootPosition, nodePosition, inside, createNebulaFade, makeSnapshot };
   })();
 
   __modules["src/engine/orbit.js"] = (() => {
@@ -1436,7 +1379,7 @@
 
     const listeners = new Set();
     let value = {
-      mode: "history", filters: { era: "", domain: "", tradition: "" }, region: "",
+      mode: "history", activeNebulae: [], filters: { era: "", tradition: "" },
       selected: null, hovered: null, panel: [], query: "", category: "person", indexPerson: "",
       indexQuery: "", traditionQuery: "",
       orbitEnabled: true, mainOnly: true, showDialogues: false,
@@ -1455,7 +1398,6 @@
       if (filtered.has(filters)) return filtered.get(filters);
       const systems = Array.from(graph.systems.values()).filter(system =>
         (!filters.era || system.root.record.era === filters.era)
-        && (!filters.domain || system.domainId === filters.domain)
         && (!filters.tradition || system.traditions.some(member => member.traditionId === filters.tradition)));
       filtered.set(filters, systems);
       return systems;
@@ -1510,8 +1452,7 @@
       get value() { return value; },
       subscribe(listener) { listeners.add(listener); },
       change, filterPeople, highlight, search,
-      setFilter(key, id) { change({ filters: { ...value.filters, [key]: id } }); },
-      clearFilters() { change({ filters: { era: "", domain: "", tradition: "" }, region: "" }); },
+      clearFilters() { change({ filters: { era: "", tradition: "" } }); },
       select(id, panel, nested = false, filters = value.filters) {
         change({ selected: id, filters, panel: nested ? [...value.panel, panel] : [panel] });
       },
@@ -1584,12 +1525,6 @@
     }
   }
 
-  function hexToRgb(hex) {
-    const clean = (hex || "#95adc9").replace("#", "");
-    const num = parseInt(clean.length === 3 ? clean.replace(/(.)/g, "$1$1") : clean, 16);
-    return [(num >> 16) & 255, (num >> 8) & 255, num & 255];
-  }
-
   function shortestAngleDelta(from, to) {
     let diff = ((to - from) % TAU + TAU) % TAU;
     if (diff > Math.PI) diff -= TAU;
@@ -1598,16 +1533,127 @@
 
   /* ==========================================================================
      Layer 1 — Static Sky Canvas (Zero Redraws During Steady Orbit!)
-     Baked Deep-Space Prussian Nebula + 2.5D Parallax Micro-Stars + Domain Clouds
+     Baked Deep-Space Prussian Nebula + 2.5D Parallax Micro-Stars + Tradition Clouds
      ========================================================================== */
 
-  function createStaticSkyCanvas(canvas, domains) {
+  function createNebulaLayer(atlas, redraw) {
+    const image = new Image();
+    image.decoding = "async";
+    let scheduled = false;
+    let paintObserver;
+    let loadedAt = null;
+    let lastMode;
+    let composite;
+    let focused;
+    let lastBlend;
+
+    function load(priority) {
+      if (loadedAt !== null) return;
+      if (priority === "high" || !image.src) image.fetchPriority = priority;
+      if (!image.src || (image.complete && !image.naturalWidth)) {
+        image.src = "generated/atlas-nebulae.webp?v=" + atlas.version;
+      }
+    }
+
+    function preloadWhenIdle() {
+      paintObserver?.disconnect();
+      if (image.src) return;
+      const preload = () => {
+        if (!image.src) load("low");
+      };
+      if (window.requestIdleCallback) {
+        window.requestIdleCallback(preload, { timeout: 1500 });
+      } else {
+        setTimeout(preload, 0);
+      }
+    }
+
+    function prepare(mode) {
+      if (mode === lastMode) return;
+      lastMode = mode;
+      if (mode === "structure") {
+        paintObserver?.disconnect();
+        load("high");
+      } else if (!scheduled) {
+        scheduled = true;
+        // Idle callbacks alone can run before the browser presents its first frame.
+        if (window.PerformanceObserver?.supportedEntryTypes?.includes("paint")) {
+          paintObserver = new PerformanceObserver(entries => {
+            if (entries.getEntriesByName("first-contentful-paint").length) preloadWhenIdle();
+          });
+          paintObserver.observe({ type: "paint", buffered: true });
+        } else {
+          requestAnimationFrame(preloadWhenIdle);
+        }
+      }
+    }
+
+    image.onload = () => {
+      loadedAt = performance.now();
+      if (lastMode === "structure") redraw();
+    };
+
+    function paint(canvas, weights) {
+      if (!canvas) {
+        canvas = document.createElement("canvas");
+        canvas.width = atlas.width;
+        canvas.height = atlas.height;
+      }
+      const ctx = canvas.getContext("2d");
+      const { tile, columns, sprites } = atlas;
+      ctx.clearRect(0, 0, atlas.width, atlas.height);
+      ctx.globalCompositeOperation = "screen";
+      for (const [id, { start, origins }] of Object.entries(sprites)) {
+        if (weights && !weights[id]) continue;
+        ctx.globalAlpha = weights ? weights[id] : 1;
+        for (const [i, offset] of origins.entries()) {
+          const sx = (start + i) % columns * tile;
+          const sy = Math.floor((start + i) / columns) * tile;
+          ctx.drawImage(image, sx, sy, tile, tile, offset % atlas.width, Math.floor(offset / atlas.width), tile, tile);
+        }
+      }
+      return canvas;
+    }
+    function draw(ctx, { nebulaAlpha, nebulaBlend, scale, size, pose }) {
+      if (loadedAt === null) return;
+      // Only allocate the composited sky when it first becomes visible.
+      composite ??= paint();
+      const fade = matchMedia("(prefers-reduced-motion: reduce)").matches
+        ? 1 : Math.min(1, (performance.now() - loadedAt) / 320);
+      if (fade < 1) redraw();
+      const opacity = nebulaAlpha * fade;
+      ctx.save();
+      ctx.translate(size.width / 2 + (atlas.left - pose.x) * scale, size.height / 2 + (atlas.top - pose.y) * scale);
+      ctx.scale(scale / atlas.scale, scale / atlas.scale);
+      ctx.globalCompositeOperation = "lighter";
+      ctx.globalAlpha = (0.77 - 0.68 * nebulaBlend.focus) * opacity;
+      ctx.drawImage(composite, 0, 0);
+      if (nebulaBlend !== lastBlend) {
+        lastBlend = nebulaBlend;
+        focused = nebulaBlend.focus ? paint(focused, nebulaBlend.weights) : null;
+      }
+      if (focused) {
+        ctx.globalAlpha = 0.94 * opacity;
+        ctx.drawImage(focused, 0, 0);
+      }
+      ctx.restore();
+    }
+
+    return { prepare, draw };
+  }
+
+  function createStaticSkyCanvas(canvas, atlas, invalidate) {
     let baked = null;
+    let stardust = null;
     let stars = [];
     let bakedWidth = 0;
     let bakedHeight = 0;
     let lastKey = "";
     let lastRatio = 0;
+    const nebulae = createNebulaLayer(atlas, () => {
+      lastKey = "";
+      invalidate();
+    });
 
     function seededRandom(initial) {
       let seed = initial >>> 0;
@@ -1615,6 +1661,37 @@
         seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
         return seed / 4294967296;
       };
+    }
+
+    function bakeStardust(width, height) {
+      const layer = document.createElement("canvas");
+      layer.width = width;
+      layer.height = height;
+      const ctx = layer.getContext("2d");
+      const rand = seededRandom(74295);
+      ctx.fillStyle = "rgba(1, 4, 13, 0.84)";
+      ctx.fillRect(0, 0, width, height);
+      const tones = ["#bedaee", "#91bcfa", "#ffdfb9", "#dcecff"];
+      for (let i = 0; i < width * height / 104; i++) {
+        const x = rand() * width;
+        const y = rand() * height;
+        const r = 0.25 + rand() ** 6;
+        ctx.globalAlpha = 0.25 + rand() * 0.48;
+        ctx.fillStyle = tones[i % tones.length];
+        ctx.fillRect(x, y, r, r);
+        if (i % 74 === 0) {
+          const radius = 5 + 10 * rand() ** 3;
+          const glow = ctx.createRadialGradient(x, y, 0, x, y, radius);
+          const tint = i % 3 ? "166,206,255" : "255,215,161";
+          glow.addColorStop(0, "#fff9ee");
+          glow.addColorStop(0.14, "rgba(" + tint + ",0.36)");
+          glow.addColorStop(0.45, "rgba(" + tint + ",0.10)");
+          glow.addColorStop(1, "rgba(" + tint + ",0)");
+          ctx.fillStyle = glow;
+          ctx.fillRect(x - radius, y - radius, radius * 2, radius * 2);
+        }
+      }
+      return layer;
     }
 
     function bake(width, height) {
@@ -1730,6 +1807,7 @@
       ctx.restore();
 
       baked = offscreen;
+      stardust = null;
 
       const nearRand = seededRandom(193847);
       const nearCount = Math.round(Math.min(160, Math.max(60, (width * height) / 12000)));
@@ -1743,6 +1821,7 @@
     }
 
     function render(snapshot) {
+      nebulae.prepare(snapshot.mode);
       const { width, height } = snapshot.size;
       const ratio = Math.min(devicePixelRatio || 1, 2);
       const key = snapshot.staticKey || "";
@@ -1768,6 +1847,13 @@
       const px = Math.max(-135, Math.min(135, -pose.x * 0.14));
       const py = Math.max(-135, Math.min(135, -pose.y * 0.14));
       ctx.drawImage(baked, (width - bakedWidth) / 2 + px, (height - bakedHeight) / 2 + py);
+      if (snapshot.nebulaAlpha > 0.001) {
+        stardust ??= bakeStardust(bakedWidth, bakedHeight);
+        ctx.globalAlpha = snapshot.nebulaAlpha;
+        ctx.drawImage(stardust, (width - bakedWidth) / 2 + px, (height - bakedHeight) / 2 + py);
+        ctx.globalAlpha = 1;
+        nebulae.draw(ctx, snapshot);
+      }
 
       // 2. Closer parallax micro-stars
       const wrap = (value, max) => ((value % max) + max) % max;
@@ -1784,14 +1870,13 @@
       }
       ctx.globalAlpha = 1;
 
-      // 3. Soft hardware-accelerated domain/tradition nebula glows
+      // 3. Tradition glows in history mode
       if (snapshot.regions.length) {
         for (const region of snapshot.regions) {
           const reveal = region.reveal ?? 1;
           if (reveal <= 0.01) continue;
-          const tone = domains.get(region.id)?.tone ?? "#9bb2cc";
-          const [r, g, b] = hexToRgb(tone);
-          const alpha = (region.active ? 0.22 : region.kind === "domain" ? 0.14 : 0.07) * reveal;
+          const [r, g, b] = [155, 178, 204];
+          const alpha = (region.active ? 0.22 : 0.07) * reveal;
           ctx.save();
           ctx.translate(region.center.x, region.center.y);
           ctx.scale(1, Math.max(0.45, Math.min(2.2, region.ry / Math.max(1, region.rx))));
@@ -2367,10 +2452,35 @@
      ========================================================================== */
 
   function createRenderer({
-    graph, viewport, skyStatic, skyDynamic, onNode, onEdge, onRegion, onHover, onPointer, onFocusNode, onBackground,
+    graph, viewport, skyStatic, skyDynamic, invalidate, onNode, onEdge, onRegion, onHover, onPointer, onFocusNode, onBackground,
   }) {
-    const domains = new Map(graph.data.layouts.structure.domains.map(domain => [domain.id, domain]));
-    const staticLayer = createStaticSkyCanvas(skyStatic, domains);
+    const staticLayer = createStaticSkyCanvas(skyStatic, graph.data.nebulaAtlas, invalidate);
+    const participants = new Map(graph.data.nebulae.map(band => [band.id, {
+      rgb: [1, 3, 5].map(i => parseInt(band.color.slice(i, i + 2), 16)),
+      nodes: new Set([...band.themeIds, ...band.themeIds.map(id => graph.nodes.get(id).personId)]),
+    }]));
+    const accents = new Map();
+    let lastWeights;
+
+    // Shade shared stars with all their selected colors, independent of click order.
+    function updateAccents(weights) {
+      if (lastWeights === weights) return;
+      lastWeights = weights;
+      accents.clear();
+      for (const [id, { rgb, nodes }] of participants) {
+        const weight = weights[id];
+        if (!weight) continue;
+        for (const nodeId of nodes) {
+          const accent = accents.get(nodeId) ?? { rgb: [0, 0, 0], total: 0 };
+          accent.total += weight;
+          for (let i = 0; i < 3; i++) accent.rgb[i] += rgb[i] * weight;
+          accents.set(nodeId, accent);
+        }
+      }
+      for (const accent of accents.values()) {
+        accent.color = "rgb(" + accent.rgb.map(c => Math.round(c / accent.total)).join(",") + ")";
+      }
+    }
     const dynamicLayer = createDynamicCanvas(skyDynamic);
 
     const zones = dom("div", "chart-zones");
@@ -2533,6 +2643,8 @@
 
     function syncNodes(snapshot) {
       const activeIds = new Set();
+      const { weights, focus } = snapshot.nebulaBlend;
+      updateAccents(weights);
       for (const node of snapshot.nodes) {
         activeIds.add(node.id);
         let entry = nodePool.get(node.id);
@@ -2558,7 +2670,22 @@
         }
 
         const reveal = node.reveal ?? 1;
-        const opacity = reveal.toFixed(3);
+        const accent = accents.get(node.id);
+        const intensity = node.kind === "person" ? snapshot.nebulaAlpha : 1;
+        const glow = accent && intensity > 0 ? accent.color : "";
+        if (entry.lastGlow !== glow) {
+          button.style.setProperty("--nebula", glow);
+          button.classList.toggle("in-nebula", Boolean(glow));
+          entry.lastGlow = glow;
+        }
+        const strength = accent ? Math.min(0.8, 0.44 * accent.total) * intensity : 0;
+        if (entry.lastStrength !== strength) {
+          button.style.setProperty("--nebula-strength", strength.toFixed(3));
+          entry.lastStrength = strength;
+        }
+        const related = accents.get(node.personId)?.total ?? 0;
+        const dim = node.highlighted || node.selected ? 0 : Math.max(0, focus - related);
+        const opacity = (reveal * (1 - 0.72 * snapshot.nebulaAlpha * dim)).toFixed(3);
         if (opacity !== entry.lastOpacity) {
           button.style.opacity = opacity;
           entry.lastOpacity = opacity;
@@ -2747,29 +2874,28 @@
       // 2. Dynamic Astrolabe + Unified Canvas Edges Layer
       const dynamicStatus = dynamicLayer.render(snapshot, options);
 
-      // 3. Region / Domain Celestial Inscriptions
+      // 3. Tradition labels
       const labelTraditions = snapshot.size.width < 840 ? compactTraditions : overviewTraditions;
       const shownRegions = snapshot.regions.filter(region => inside(region.center, snapshot.area, -28)
-        && (region.kind === "domain" || region.active || labelTraditions.has(region.id)));
+        && (region.active || labelTraditions.has(region.id)));
       const spreadLabels = [];
       for (const region of shownRegions) {
         const previous = spreadLabels.find(entry => Math.abs(entry.center.x - region.center.x) < 105
           && Math.abs(entry.center.y - region.center.y) < 30);
-        if (!previous || region.kind === "domain" || region.active) spreadLabels.push(region);
+        if (!previous || region.active) spreadLabels.push(region);
       }
 
       const regionBoxes = [];
       sync(zoneElements, spreadLabels, region => region.id, region => {
-        const button = dom("button", "zone-label" + (region.kind === "domain" ? " zone-domain" : ""));
+        const button = dom("button", "zone-label");
         button.type = "button";
         button.textContent = region.label;
-        button.addEventListener("click", () => onRegion(region.kind, region.id));
+        button.addEventListener("click", () => onRegion(region.id));
         zones.append(button);
         return button;
       }, (button, region) => {
-        button.style.setProperty("--tone", domains.get(region.id)?.tone ?? "#d6b26f");
         button.style.opacity = (region.reveal ?? 1).toFixed(3);
-        const y = Math.max(snapshot.area.top + 14, region.center.y - (region.kind === "domain" ? 36 : 28));
+        const y = Math.max(snapshot.area.top + 14, region.center.y - 28);
         placeGpu(button, region.center.x, y);
         button.setAttribute("aria-pressed", String(region.active));
         const w = Array.from(region.label).length * 13 + 12;
@@ -2844,6 +2970,67 @@
   const get = id => document.getElementById(id);
   const levelTitles = ["银河全景", "人物恒星系", "著作与章段"];
   const maturityLabels = { catalog: "目录", guided: "导读", deep: "细读" };
+  const researchHosts = new Map([
+    ["plato.stanford.edu", "研究资料（SEP）"],
+    ["iep.utm.edu", "研究资料（IEP）"],
+    ["projectvox.org", "研究资料"],
+    ["mathshistory.st-andrews.ac.uk", "研究资料"],
+    ["www.treccani.it", "研究资料"],
+    ["oyc.yale.edu", "研究资料"],
+    ["www.college-de-france.fr", "研究资料"],
+    ["www.academie-francaise.fr", "研究资料"],
+    ["www.cercleferdinanddesaussure.org", "研究资料"],
+    ["www.bge-geneve.ch", "研究资料"],
+    ["rhetoric.berkeley.edu", "研究资料"],
+  ]);
+  const editionHosts = new Set([
+    "cup.columbia.edu",
+    "hackettpublishing.com",
+    "link.springer.com",
+    "mitpress.mit.edu",
+    "nupress.northwestern.edu",
+    "press.uchicago.edu",
+    "teol.ku.dk",
+    "www.cornellpress.cornell.edu",
+    "www.fischerverlage.de",
+    "www.frommann-holzboog.de",
+    "www.klostermann.de",
+    "www.leseditionsdeminuit.fr",
+    "www.mohrsiebeck.com",
+    "www.seuil.com",
+    "www.suhrkamp.de",
+    "www.ucpress.edu",
+    "www.wiley.com",
+    "yalebooks.yale.edu",
+  ]);
+
+  function describeUrl(url, primaryLabel = "原文或译本") {
+    let host = "";
+    try {
+      host = new URL(url).hostname.toLowerCase();
+    } catch {
+      return { kind: "primary", label: primaryLabel };
+    }
+    if (researchHosts.has(host)) {
+      return { kind: "research", label: researchHosts.get(host) };
+    }
+    if (editionHosts.has(host)) {
+      return { kind: "edition", label: "版本与出版信息" };
+    }
+    return { kind: "primary", label: primaryLabel };
+  }
+
+  function catalogLabel(url) {
+    let host = "";
+    try {
+      host = new URL(url).hostname.toLowerCase();
+    } catch {
+      return "版本和目录";
+    }
+    if (host === "plato.stanford.edu") return "条目与目录（SEP）";
+    if (host === "iep.utm.edu") return "条目与目录（IEP）";
+    return "版本和目录";
+  }
 
   function element(tag, className, text) {
     const item = document.createElement(tag);
@@ -2903,7 +3090,13 @@
   }
 
   function refs(title, sources) {
-    const links = sources.filter(source => source?.url).map(({ label, url }) => link(label, url));
+    const seen = new Set();
+    const links = [];
+    for (const source of sources) {
+      if (!source?.url || seen.has(source.url)) continue;
+      seen.add(source.url);
+      links.push(link(source.label, source.url));
+    }
     return links.length ? group(title, links) : null;
   }
 
@@ -2945,8 +3138,6 @@
     const panel = get("reading-panel");
     const body = get("panel-body");
     const title = get("panel-title");
-    const domains = graph.data.layouts.structure.domains;
-    const domainById = new Map(domains.map(domain => [domain.id, domain]));
     const menuButtons = { search: get("open-search"), index: get("index-tab"), traditions: get("open-traditions") };
     const legend = get("map-legend");
     let panelTrigger;
@@ -3050,22 +3241,26 @@
         const rows = sections.filter(section => section.kind === kind).map(section => nodeRow(section));
         if (rows.length) add(group(kind === "volume" ? "原著分卷" : "章段导读", rows));
       }
-      add(history.length && group("作品中的历史关系", history.map(edgeRow)), refs("作品来源", [
-        { label: "原文或译本", url: work.source }, ...(work.additionalSources ?? []), { label: "版本和目录", url: work.catalog },
-      ]));
+      const workSources = [
+        work.source && { label: describeUrl(work.source, "原文或译本").label, url: work.source },
+        ...(work.additionalSources ?? []),
+        work.catalog && { label: catalogLabel(work.catalog), url: work.catalog },
+      ];
+      add(history.length && group("作品中的历史关系", history.map(edgeRow)), refs("作品来源", workSources));
     }
 
     function renderSection(node) {
       const section = node.record;
       const work = graph.nodes.get(node.workId);
       const location = [section.location, work.record.edition].filter(Boolean).join(" · ");
+      const refUrl = section.reference || work.record.source || work.record.catalog;
+      const refMeta = refUrl ? describeUrl(refUrl, "原文或译本") : null;
       add(location && group("原著定位", [element("p", "", location)]),
         section.text && group(section.editorialPassage ? "编者导读" : "", paragraphs(section.text)),
         readingNote(section.readingNote, section.location),
         ...paragraphs(section.note, "intro-text"), locate(node.id),
-        refs("文本与版本", [{
-          label: "原文或译本", url: section.reference || work.record.source || work.record.catalog,
-        }]), group("所属著作", [nodeRow(work)]));
+        refMeta && refs("文本与来源", [{ label: refMeta.label, url: refUrl }]),
+        group("所属著作", [nodeRow(work)]));
     }
 
     function renderRelation(edge) {
@@ -3080,9 +3275,32 @@
         group("关系两端", endpoints),
         edge.kind === "history" && button("两端同屏", "control reader-launch", () => actions.fitEdge(edge)));
       if (edge.kind === "history") {
-        add(refs("关系依据", [
-          { label: edge.reference.label, url: edge.reference.url || edge.source }, edge.additionalReference,
-        ]), element("p", "source-line", edge.reference.kind === "primary" ? "原始文献" : "研究文献"));
+        const shownUrls = new Set();
+        const items = [];
+        const appendRef = ref => {
+          if (!ref) return;
+          if (ref.url) {
+            shownUrls.add(ref.url);
+            items.push(link(ref.label, ref.url));
+          } else if (ref.label) {
+            items.push(element("p", "", ref.label));
+          }
+        };
+        appendRef(edge.reference);
+        appendRef(edge.additionalReference);
+        let sourceMeta = null;
+        if (edge.source && !shownUrls.has(edge.source)) {
+          sourceMeta = describeUrl(edge.source, "原文或译本");
+          items.push(link(sourceMeta.label, edge.source));
+        }
+        const primaryRef = edge.reference.kind === "primary";
+        let kindLine = primaryRef ? "所引文献：原始文献" : "所引文献：研究文献";
+        if (primaryRef && !edge.reference.url && sourceMeta && sourceMeta.kind !== "primary") {
+          kindLine += "（当前外链为研究资料）";
+        } else if (primaryRef && edge.reference.url && describeUrl(edge.reference.url).kind !== "primary") {
+          kindLine += "（当前外链为研究资料）";
+        }
+        add(items.length && group("关系依据", items), element("p", "source-line", kindLine));
       }
     }
 
@@ -3203,9 +3421,9 @@
 
     function nav(container, items, handler) {
       const buttons = new Map();
-      for (const { id, title, color } of items) {
+      for (const { id, title, color, question } of items) {
         const control = button(title, "era-chip", () => handler(id));
-        control.dataset.era = id;
+        if (question) control.setAttribute("aria-description", question);
         if (color) control.style.setProperty("--era", color);
         buttons.set(id, control);
         container.append(control);
@@ -3214,12 +3432,15 @@
     }
 
     const eraButtons = nav(get("era-nav"), [{ id: "", title: "全部时代" }, ...eras], actions.setEra);
-    const domainButtons = nav(get("structure-nav"), [{ id: "", title: "全部领域" },
-      ...domains.map(domain => ({ id: domain.id, title: domain.number + " " + domain.title, color: domain.tone }))], actions.setDomain);
+    const nebulaButtons = nav(get("nebula-nav"), [{ id: "", title: "全部星云" }, ...graph.data.nebulae], id => {
+      const active = new Set(state.value.activeNebulae);
+      if (!id) active.clear();
+      else if (!active.delete(id)) active.add(id);
+      state.change({ activeNebulae: [...active] });
+    });
 
     get("mode-history").addEventListener("click", () => actions.setMode("history"));
     get("mode-structure").addEventListener("click", () => actions.setMode("structure"));
-    get("domain-filter").addEventListener("click", actions.toggleDomainFilter);
     get("clear-school").addEventListener("click", () => actions.setTradition(""));
     get("empty-reset").addEventListener("click", actions.home);
     get("reset").addEventListener("click", actions.home);
@@ -3264,20 +3485,19 @@
 
     function update(next, before) {
       if (next.panel !== before?.panel) renderPanel(next.panel.at(-1), before?.panel.at(-1));
-      if (next.mode === before?.mode && next.filters === before.filters && next.region === before.region
+      if (next.mode === before?.mode && next.activeNebulae === before.activeNebulae && next.filters === before.filters
         && next.mainOnly === before.mainOnly && next.showDialogues === before.showDialogues
         && next.orbitEnabled === before.orbitEnabled) return;
       atlas.dataset.mode = next.mode;
       get("mode-history").setAttribute("aria-pressed", String(next.mode === "history"));
       get("mode-structure").setAttribute("aria-pressed", String(next.mode === "structure"));
       get("era-nav").hidden = next.mode !== "history";
-      get("structure-nav").hidden = next.mode !== "structure";
+      get("nebula-nav").hidden = next.mode !== "structure";
+      for (const [id, item] of nebulaButtons) {
+        const pressed = id ? next.activeNebulae.includes(id) : !next.activeNebulae.length;
+        item.setAttribute("aria-pressed", String(pressed));
+      }
       for (const [id, item] of eraButtons) item.setAttribute("aria-pressed", String(next.filters.era === id));
-      for (const [id, item] of domainButtons) item.setAttribute("aria-pressed", String(next.region === id));
-      const domainFilter = get("domain-filter");
-      domainFilter.hidden = next.mode !== "structure" || !domainById.has(next.region);
-      domainFilter.setAttribute("aria-pressed", String(Boolean(next.filters.domain)));
-      domainFilter.textContent = next.filters.domain ? "显示相邻领域" : "仅此领域";
       const tradition = graph.traditionById.get(next.filters.tradition);
       const clearSchool = get("clear-school");
       clearSchool.hidden = !tradition;
@@ -3331,7 +3551,7 @@
   const { layoutHistory } = __modules["src/engine/layout-history.js"];
   const { layoutStructure } = __modules["src/engine/layout-structure.js"];
   const { createOrbitController } = __modules["src/engine/orbit.js"];
-  const { makeSnapshot, nodePosition, rootPosition } = __modules["src/engine/scene.js"];
+  const { createNebulaFade, makeSnapshot, nodePosition, rootPosition } = __modules["src/engine/scene.js"];
   const { createState } = __modules["src/engine/state.js"];
   const { createRenderer } = __modules["src/ui/canvas-renderer.js"];
   const { createHud } = __modules["src/ui/hud.js"];
@@ -3350,6 +3570,7 @@
 
   const orbit = createOrbitController({ graph, reducedMotion });
   const routingMemory = createEdgeRoutingMemory();
+  const fadeNebulae = createNebulaFade();
 
   let frame = 0;
   let transition = null;
@@ -3415,7 +3636,9 @@
       activeHoveredEdge: state.value.hovered,
     });
 
+    const nebulaBlend = fadeNebulae(state.value.activeNebulae, now, reducedMotion());
     const snapshot = makeSnapshot({
+      nebulaBlend,
       graph, layout: layout(), state, camera, positionRoot, landmarks,
       orbit, routingMemory, now, transitionMix: transition ? transition.mix : 1,
     });
@@ -3427,7 +3650,7 @@
     const dynamicStatus = renderer.draw(snapshot, { now, astrolabeActive, explicitTarget });
     hud.updateCamera(snapshot);
 
-    if (moving || transition || orbitStatus.animating || dynamicStatus.animating || (wasMoving && !moving)) {
+    if (moving || transition || nebulaBlend.animating || orbitStatus.animating || dynamicStatus.animating || (wasMoving && !moving)) {
       invalidate();
     }
   }
@@ -3472,7 +3695,7 @@
   function home() {
     resetPhasesAtHome = true;
     state.close();
-    state.change({ selected: null, hovered: null });
+    state.change({ selected: null, hovered: null, activeNebulae: [] });
     state.clearFilters();
     measure();
     locateHome();
@@ -3569,7 +3792,6 @@
     const systems = ids.map(id => graph.systems.get(id));
     return {
       era: systems.every(system => system.root.record.era === filters.era) ? filters.era : "",
-      domain: systems.every(system => system.domainId === filters.domain) ? filters.domain : "",
       tradition: systems.every(system => system.traditions.some(member => member.traditionId === filters.tradition))
         ? filters.tradition : "",
     };
@@ -3658,26 +3880,14 @@
     fitPeople(state.filterPeople().map(system => system.root.id));
   }
 
-  function setDomain(id) {
-    state.change({ region: id, filters: { ...state.value.filters, domain: "" }, selected: null, hovered: null });
-    measure();
-    if (!id) return locateHome();
-    fitPeople(state.filterPeople().filter(system => system.domainId === id).map(system => system.root.id));
-  }
-
-  function toggleDomainFilter() {
-    state.setFilter("domain", state.value.filters.domain ? "" : state.value.region);
-  }
-
   function setTradition(id) {
     state.close();
     state.change({
       filters: { ...state.value.filters, tradition: id }, hovered: null,
-      selected: null, region: state.value.mode === "history" ? id : state.value.region,
+      selected: null,
     });
     measure();
     if (id) fitPeople(state.filterPeople().map(system => system.root.id));
-    else if (state.value.region) setDomain(state.value.region);
     else locateHome();
   }
 
@@ -3695,7 +3905,7 @@
         },
       };
     }
-    state.change({ mode, filters: { ...state.value.filters, era: "", domain: "" }, region: "", hovered: null });
+    state.change({ mode, activeNebulae: [], filters: { ...state.value.filters, era: "" }, hovered: null });
     measure();
     if (state.value.filters.tradition) fitPeople(state.filterPeople().map(system => system.root.id));
     else locateHome();
@@ -3812,18 +4022,18 @@
 
   const hud = createHud({
     graph, state, actions: {
-      selectNode, selectEdge, locateNode, fitEdge, setEra, setDomain, toggleDomainFilter,
+      selectNode, selectEdge, locateNode, fitEdge, setEra,
       setTradition, setMode, home, zoom, closePanel, backPanel,
     },
   });
 
   const renderer = createRenderer({
-    graph, viewport,
+    graph, viewport, invalidate,
     skyStatic: document.getElementById("sky-static"),
     skyDynamic: document.getElementById("sky-dynamic"),
     onNode: selectNode,
     onEdge: selectEdge,
-    onRegion: (kind, id) => kind === "domain" ? setDomain(id) : setTradition(id),
+    onRegion: setTradition,
     onHover: id => {
       if (state.value.hovered !== id) state.change({ hovered: id });
     },
@@ -3847,7 +4057,7 @@
   state.subscribe((next, before) => {
     hud.update(next, before);
     if (next.panel !== before.panel) measure();
-    if (next.mode !== before.mode || next.filters !== before.filters || next.region !== before.region
+    if (next.mode !== before.mode || next.activeNebulae !== before.activeNebulae || next.filters !== before.filters
       || next.selected !== before.selected || next.hovered !== before.hovered || next.mainOnly !== before.mainOnly
       || next.showDialogues !== before.showDialogues || next.orbitEnabled !== before.orbitEnabled
       || next.panel !== before.panel) invalidate();

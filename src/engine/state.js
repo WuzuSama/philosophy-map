@@ -25,7 +25,7 @@ export function createState(graph) {
 
   const listeners = new Set();
   let value = {
-    mode: "history", filters: { era: "", domain: "", tradition: "" }, region: "",
+    mode: "history", activeNebulae: [], filters: { era: "", tradition: "" },
     selected: null, hovered: null, panel: [], query: "", category: "person", indexPerson: "",
     indexQuery: "", traditionQuery: "",
     orbitEnabled: true, mainOnly: true, showDialogues: false,
@@ -44,7 +44,6 @@ export function createState(graph) {
     if (filtered.has(filters)) return filtered.get(filters);
     const systems = Array.from(graph.systems.values()).filter(system =>
       (!filters.era || system.root.record.era === filters.era)
-      && (!filters.domain || system.domainId === filters.domain)
       && (!filters.tradition || system.traditions.some(member => member.traditionId === filters.tradition)));
     filtered.set(filters, systems);
     return systems;
@@ -99,8 +98,7 @@ export function createState(graph) {
     get value() { return value; },
     subscribe(listener) { listeners.add(listener); },
     change, filterPeople, highlight, search,
-    setFilter(key, id) { change({ filters: { ...value.filters, [key]: id } }); },
-    clearFilters() { change({ filters: { era: "", domain: "", tradition: "" }, region: "" }); },
+    clearFilters() { change({ filters: { era: "", tradition: "" } }); },
     select(id, panel, nested = false, filters = value.filters) {
       change({ selected: id, filters, panel: nested ? [...value.panel, panel] : [panel] });
     },

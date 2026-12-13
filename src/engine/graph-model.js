@@ -12,9 +12,6 @@ export function createGraph(data) {
   const edges = new Map();
   const edgesByNode = new Map();
   const traditionById = new Map(data.traditions.map(tradition => [tradition.id, tradition]));
-  const domainByTradition = new Map(data.layouts.structure.domains.flatMap(domain =>
-    domain.traditionIds.map(id => [id, domain.id])));
-  const validDomains = new Set(data.layouts.structure.domains.map(domain => domain.id));
   const memberships = new Map(data.people.map(person => [person.id, []]));
 
   for (const tradition of data.traditions) {
@@ -48,9 +45,6 @@ export function createGraph(data) {
     const traditions = memberships.get(person.id);
     const primaryId = traditions.find(member => member.primary).traditionId;
 
-    const domainId = (person.domain && validDomains.has(person.domain))
-      ? person.domain
-      : domainByTradition.get(primaryId);
     const internalEdges = [];
     function addInternalEdge(edge) {
       internalEdges.push(edge);
@@ -59,7 +53,7 @@ export function createGraph(data) {
 
     systems.set(person.id, {
       root, themes, works, sectionsByWork, traditions, primaryId,
-      domainId, internalEdges, sections: Array.from(sectionsByWork.values()).flat(),
+      internalEdges, sections: Array.from(sectionsByWork.values()).flat(),
     });
 
     for (const theme of themes) {

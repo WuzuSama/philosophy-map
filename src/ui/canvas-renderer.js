@@ -54,12 +54,6 @@ function sync(cache, items, key, create, update) {
   }
 }
 
-function hexToRgb(hex) {
-  const clean = (hex || "#95adc9").replace("#", "");
-  const num = parseInt(clean.length === 3 ? clean.replace(/(.)/g, "$1$1") : clean, 16);
-  return [(num >> 16) & 255, (num >> 8) & 255, num & 255];
-}
-
 function shortestAngleDelta(from, to) {
   let diff = ((to - from) % TAU + TAU) % TAU;
   if (diff > Math.PI) diff -= TAU;
@@ -68,16 +62,127 @@ function shortestAngleDelta(from, to) {
 
 /* ==========================================================================
    Layer 1 — Static Sky Canvas (Zero Redraws During Steady Orbit!)
-   Baked Deep-Space Prussian Nebula + 2.5D Parallax Micro-Stars + Domain Clouds
+   Baked Deep-Space Prussian Nebula + 2.5D Parallax Micro-Stars + Tradition Clouds
    ========================================================================== */
 
-function createStaticSkyCanvas(canvas, domains) {
+function createNebulaLayer(atlas, redraw) {
+  const image = new Image();
+  image.decoding = "async";
+  let scheduled = false;
+  let paintObserver;
+  let loadedAt = null;
+  let lastMode;
+  let composite;
+  let focused;
+  let lastBlend;
+
+  function load(priority) {
+    if (loadedAt !== null) return;
+    if (priority === "high" || !image.src) image.fetchPriority = priority;
+    if (!image.src || (image.complete && !image.naturalWidth)) {
+      image.src = "generated/atlas-nebulae.webp?v=" + atlas.version;
+    }
+  }
+
+  function preloadWhenIdle() {
+    paintObserver?.disconnect();
+    if (image.src) return;
+    const preload = () => {
+      if (!image.src) load("low");
+    };
+    if (window.requestIdleCallback) {
+      window.requestIdleCallback(preload, { timeout: 1500 });
+    } else {
+      setTimeout(preload, 0);
+    }
+  }
+
+  function prepare(mode) {
+    if (mode === lastMode) return;
+    lastMode = mode;
+    if (mode === "structure") {
+      paintObserver?.disconnect();
+      load("high");
+    } else if (!scheduled) {
+      scheduled = true;
+      // Idle callbacks alone can run before the browser presents its first frame.
+      if (window.PerformanceObserver?.supportedEntryTypes?.includes("paint")) {
+        paintObserver = new PerformanceObserver(entries => {
+          if (entries.getEntriesByName("first-contentful-paint").length) preloadWhenIdle();
+        });
+        paintObserver.observe({ type: "paint", buffered: true });
+      } else {
+        requestAnimationFrame(preloadWhenIdle);
+      }
+    }
+  }
+
+  image.onload = () => {
+    loadedAt = performance.now();
+    if (lastMode === "structure") redraw();
+  };
+
+  function paint(canvas, weights) {
+    if (!canvas) {
+      canvas = document.createElement("canvas");
+      canvas.width = atlas.width;
+      canvas.height = atlas.height;
+    }
+    const ctx = canvas.getContext("2d");
+    const { tile, columns, sprites } = atlas;
+    ctx.clearRect(0, 0, atlas.width, atlas.height);
+    ctx.globalCompositeOperation = "screen";
+    for (const [id, { start, origins }] of Object.entries(sprites)) {
+      if (weights && !weights[id]) continue;
+      ctx.globalAlpha = weights ? weights[id] : 1;
+      for (const [i, offset] of origins.entries()) {
+        const sx = (start + i) % columns * tile;
+        const sy = Math.floor((start + i) / columns) * tile;
+        ctx.drawImage(image, sx, sy, tile, tile, offset % atlas.width, Math.floor(offset / atlas.width), tile, tile);
+      }
+    }
+    return canvas;
+  }
+  function draw(ctx, { nebulaAlpha, nebulaBlend, scale, size, pose }) {
+    if (loadedAt === null) return;
+    // Only allocate the composited sky when it first becomes visible.
+    composite ??= paint();
+    const fade = matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? 1 : Math.min(1, (performance.now() - loadedAt) / 320);
+    if (fade < 1) redraw();
+    const opacity = nebulaAlpha * fade;
+    ctx.save();
+    ctx.translate(size.width / 2 + (atlas.left - pose.x) * scale, size.height / 2 + (atlas.top - pose.y) * scale);
+    ctx.scale(scale / atlas.scale, scale / atlas.scale);
+    ctx.globalCompositeOperation = "lighter";
+    ctx.globalAlpha = (0.77 - 0.68 * nebulaBlend.focus) * opacity;
+    ctx.drawImage(composite, 0, 0);
+    if (nebulaBlend !== lastBlend) {
+      lastBlend = nebulaBlend;
+      focused = nebulaBlend.focus ? paint(focused, nebulaBlend.weights) : null;
+    }
+    if (focused) {
+      ctx.globalAlpha = 0.94 * opacity;
+      ctx.drawImage(focused, 0, 0);
+    }
+    ctx.restore();
+  }
+
+  return { prepare, draw };
+}
+
+function createStaticSkyCanvas(canvas, atlas, invalidate) {
   let baked = null;
+  let stardust = null;
   let stars = [];
   let bakedWidth = 0;
   let bakedHeight = 0;
   let lastKey = "";
   let lastRatio = 0;
+  const nebulae = createNebulaLayer(atlas, () => {
+    lastKey = "";
+    invalidate();
+  });
 
   function seededRandom(initial) {
     let seed = initial >>> 0;
@@ -85,6 +190,37 @@ function createStaticSkyCanvas(canvas, domains) {
       seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
       return seed / 4294967296;
     };
+  }
+
+  function bakeStardust(width, height) {
+    const layer = document.createElement("canvas");
+    layer.width = width;
+    layer.height = height;
+    const ctx = layer.getContext("2d");
+    const rand = seededRandom(74295);
+    ctx.fillStyle = "rgba(1, 4, 13, 0.84)";
+    ctx.fillRect(0, 0, width, height);
+    const tones = ["#bedaee", "#91bcfa", "#ffdfb9", "#dcecff"];
+    for (let i = 0; i < width * height / 104; i++) {
+      const x = rand() * width;
+      const y = rand() * height;
+      const r = 0.25 + rand() ** 6;
+      ctx.globalAlpha = 0.25 + rand() * 0.48;
+      ctx.fillStyle = tones[i % tones.length];
+      ctx.fillRect(x, y, r, r);
+      if (i % 74 === 0) {
+        const radius = 5 + 10 * rand() ** 3;
+        const glow = ctx.createRadialGradient(x, y, 0, x, y, radius);
+        const tint = i % 3 ? "166,206,255" : "255,215,161";
+        glow.addColorStop(0, "#fff9ee");
+        glow.addColorStop(0.14, "rgba(" + tint + ",0.36)");
+        glow.addColorStop(0.45, "rgba(" + tint + ",0.10)");
+        glow.addColorStop(1, "rgba(" + tint + ",0)");
+        ctx.fillStyle = glow;
+        ctx.fillRect(x - radius, y - radius, radius * 2, radius * 2);
+      }
+    }
+    return layer;
   }
 
   function bake(width, height) {
@@ -200,6 +336,7 @@ function createStaticSkyCanvas(canvas, domains) {
     ctx.restore();
 
     baked = offscreen;
+    stardust = null;
 
     const nearRand = seededRandom(193847);
     const nearCount = Math.round(Math.min(160, Math.max(60, (width * height) / 12000)));
@@ -213,6 +350,7 @@ function createStaticSkyCanvas(canvas, domains) {
   }
 
   function render(snapshot) {
+    nebulae.prepare(snapshot.mode);
     const { width, height } = snapshot.size;
     const ratio = Math.min(devicePixelRatio || 1, 2);
     const key = snapshot.staticKey || "";
@@ -238,6 +376,13 @@ function createStaticSkyCanvas(canvas, domains) {
     const px = Math.max(-135, Math.min(135, -pose.x * 0.14));
     const py = Math.max(-135, Math.min(135, -pose.y * 0.14));
     ctx.drawImage(baked, (width - bakedWidth) / 2 + px, (height - bakedHeight) / 2 + py);
+    if (snapshot.nebulaAlpha > 0.001) {
+      stardust ??= bakeStardust(bakedWidth, bakedHeight);
+      ctx.globalAlpha = snapshot.nebulaAlpha;
+      ctx.drawImage(stardust, (width - bakedWidth) / 2 + px, (height - bakedHeight) / 2 + py);
+      ctx.globalAlpha = 1;
+      nebulae.draw(ctx, snapshot);
+    }
 
     // 2. Closer parallax micro-stars
     const wrap = (value, max) => ((value % max) + max) % max;
@@ -254,14 +399,13 @@ function createStaticSkyCanvas(canvas, domains) {
     }
     ctx.globalAlpha = 1;
 
-    // 3. Soft hardware-accelerated domain/tradition nebula glows
+    // 3. Tradition glows in history mode
     if (snapshot.regions.length) {
       for (const region of snapshot.regions) {
         const reveal = region.reveal ?? 1;
         if (reveal <= 0.01) continue;
-        const tone = domains.get(region.id)?.tone ?? "#9bb2cc";
-        const [r, g, b] = hexToRgb(tone);
-        const alpha = (region.active ? 0.22 : region.kind === "domain" ? 0.14 : 0.07) * reveal;
+        const [r, g, b] = [155, 178, 204];
+        const alpha = (region.active ? 0.22 : 0.07) * reveal;
         ctx.save();
         ctx.translate(region.center.x, region.center.y);
         ctx.scale(1, Math.max(0.45, Math.min(2.2, region.ry / Math.max(1, region.rx))));
@@ -837,10 +981,35 @@ function createGlyphSvg(node) {
    ========================================================================== */
 
 export function createRenderer({
-  graph, viewport, skyStatic, skyDynamic, onNode, onEdge, onRegion, onHover, onPointer, onFocusNode, onBackground,
+  graph, viewport, skyStatic, skyDynamic, invalidate, onNode, onEdge, onRegion, onHover, onPointer, onFocusNode, onBackground,
 }) {
-  const domains = new Map(graph.data.layouts.structure.domains.map(domain => [domain.id, domain]));
-  const staticLayer = createStaticSkyCanvas(skyStatic, domains);
+  const staticLayer = createStaticSkyCanvas(skyStatic, graph.data.nebulaAtlas, invalidate);
+  const participants = new Map(graph.data.nebulae.map(band => [band.id, {
+    rgb: [1, 3, 5].map(i => parseInt(band.color.slice(i, i + 2), 16)),
+    nodes: new Set([...band.themeIds, ...band.themeIds.map(id => graph.nodes.get(id).personId)]),
+  }]));
+  const accents = new Map();
+  let lastWeights;
+
+  // Shade shared stars with all their selected colors, independent of click order.
+  function updateAccents(weights) {
+    if (lastWeights === weights) return;
+    lastWeights = weights;
+    accents.clear();
+    for (const [id, { rgb, nodes }] of participants) {
+      const weight = weights[id];
+      if (!weight) continue;
+      for (const nodeId of nodes) {
+        const accent = accents.get(nodeId) ?? { rgb: [0, 0, 0], total: 0 };
+        accent.total += weight;
+        for (let i = 0; i < 3; i++) accent.rgb[i] += rgb[i] * weight;
+        accents.set(nodeId, accent);
+      }
+    }
+    for (const accent of accents.values()) {
+      accent.color = "rgb(" + accent.rgb.map(c => Math.round(c / accent.total)).join(",") + ")";
+    }
+  }
   const dynamicLayer = createDynamicCanvas(skyDynamic);
 
   const zones = dom("div", "chart-zones");
@@ -1003,6 +1172,8 @@ export function createRenderer({
 
   function syncNodes(snapshot) {
     const activeIds = new Set();
+    const { weights, focus } = snapshot.nebulaBlend;
+    updateAccents(weights);
     for (const node of snapshot.nodes) {
       activeIds.add(node.id);
       let entry = nodePool.get(node.id);
@@ -1028,7 +1199,22 @@ export function createRenderer({
       }
 
       const reveal = node.reveal ?? 1;
-      const opacity = reveal.toFixed(3);
+      const accent = accents.get(node.id);
+      const intensity = node.kind === "person" ? snapshot.nebulaAlpha : 1;
+      const glow = accent && intensity > 0 ? accent.color : "";
+      if (entry.lastGlow !== glow) {
+        button.style.setProperty("--nebula", glow);
+        button.classList.toggle("in-nebula", Boolean(glow));
+        entry.lastGlow = glow;
+      }
+      const strength = accent ? Math.min(0.8, 0.44 * accent.total) * intensity : 0;
+      if (entry.lastStrength !== strength) {
+        button.style.setProperty("--nebula-strength", strength.toFixed(3));
+        entry.lastStrength = strength;
+      }
+      const related = accents.get(node.personId)?.total ?? 0;
+      const dim = node.highlighted || node.selected ? 0 : Math.max(0, focus - related);
+      const opacity = (reveal * (1 - 0.72 * snapshot.nebulaAlpha * dim)).toFixed(3);
       if (opacity !== entry.lastOpacity) {
         button.style.opacity = opacity;
         entry.lastOpacity = opacity;
@@ -1217,29 +1403,28 @@ export function createRenderer({
     // 2. Dynamic Astrolabe + Unified Canvas Edges Layer
     const dynamicStatus = dynamicLayer.render(snapshot, options);
 
-    // 3. Region / Domain Celestial Inscriptions
+    // 3. Tradition labels
     const labelTraditions = snapshot.size.width < 840 ? compactTraditions : overviewTraditions;
     const shownRegions = snapshot.regions.filter(region => inside(region.center, snapshot.area, -28)
-      && (region.kind === "domain" || region.active || labelTraditions.has(region.id)));
+      && (region.active || labelTraditions.has(region.id)));
     const spreadLabels = [];
     for (const region of shownRegions) {
       const previous = spreadLabels.find(entry => Math.abs(entry.center.x - region.center.x) < 105
         && Math.abs(entry.center.y - region.center.y) < 30);
-      if (!previous || region.kind === "domain" || region.active) spreadLabels.push(region);
+      if (!previous || region.active) spreadLabels.push(region);
     }
 
     const regionBoxes = [];
     sync(zoneElements, spreadLabels, region => region.id, region => {
-      const button = dom("button", "zone-label" + (region.kind === "domain" ? " zone-domain" : ""));
+      const button = dom("button", "zone-label");
       button.type = "button";
       button.textContent = region.label;
-      button.addEventListener("click", () => onRegion(region.kind, region.id));
+      button.addEventListener("click", () => onRegion(region.id));
       zones.append(button);
       return button;
     }, (button, region) => {
-      button.style.setProperty("--tone", domains.get(region.id)?.tone ?? "#d6b26f");
       button.style.opacity = (region.reveal ?? 1).toFixed(3);
-      const y = Math.max(snapshot.area.top + 14, region.center.y - (region.kind === "domain" ? 36 : 28));
+      const y = Math.max(snapshot.area.top + 14, region.center.y - 28);
       placeGpu(button, region.center.x, y);
       button.setAttribute("aria-pressed", String(region.active));
       const w = Array.from(region.label).length * 13 + 12;

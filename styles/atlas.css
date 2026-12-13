@@ -264,6 +264,23 @@ select:focus-visible,
   transform: scale(1.3);
 }
 
+.star-node.in-nebula .star-visual::before {
+  content: "";
+  position: absolute;
+  width: 68px;
+  height: 68px;
+  background: radial-gradient(closest-side, var(--nebula), transparent);
+  opacity: var(--nebula-strength);
+}
+
+.star-theme.in-nebula .star-name {
+  color: color-mix(in srgb, var(--nebula) 58%, white);
+}
+
+.star-theme .star-name {
+  transition: color 0.32s ease;
+}
+
 /* Floating pure typography labels */
 .star-label {
   position: absolute;
@@ -285,6 +302,10 @@ select:focus-visible,
 .star-node:hover .star-label,
 .star-node.is-picked .star-label {
   opacity: 1;
+}
+
+.atlas[data-mode="structure"][data-level="0"] .star-person .star-label {
+  text-shadow: 0 1px 2px #020610, 0 0 4px #020610, 0 0 9px #020610, 0 0 14px #020610;
 }
 
 .star-name {
@@ -345,7 +366,7 @@ select:focus-visible,
   color: #fff9eb;
 }
 
-/* Zone / Domain Celestial Inscriptions */
+/* Tradition labels */
 .zone-label {
   position: absolute;
   left: 0;
@@ -361,13 +382,6 @@ select:focus-visible,
   opacity: 0.8;
   transition: color 0.2s ease;
   white-space: nowrap;
-}
-
-.zone-label.zone-domain {
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  opacity: 0.92;
 }
 
 .zone-label:hover,
@@ -652,6 +666,26 @@ select:focus-visible,
 
 .era-nav[hidden] {
   display: none;
+}
+
+#nebula-nav .era-chip:not(:first-child)::before {
+  content: "";
+  display: inline-block;
+  margin: 0 6px 2px 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--era);
+  box-shadow: 0 0 8px var(--era);
+  transition: transform 0.28s ease, opacity 0.28s ease;
+}
+
+#nebula-nav .era-chip:not(:first-child)[aria-pressed="true"]::before {
+  transform: scale(1.35);
+}
+
+#nebula-nav:has(.era-chip:not(:first-child)[aria-pressed="true"]) .era-chip[aria-pressed="false"]::before {
+  opacity: 0.46;
 }
 
 .era-chip {

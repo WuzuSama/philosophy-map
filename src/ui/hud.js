@@ -5,6 +5,67 @@ import { eras, lineStyles } from "./canvas-renderer.js";
 const get = id => document.getElementById(id);
 const levelTitles = ["银河全景", "人物恒星系", "著作与章段"];
 const maturityLabels = { catalog: "目录", guided: "导读", deep: "细读" };
+const researchHosts = new Map([
+  ["plato.stanford.edu", "研究资料（SEP）"],
+  ["iep.utm.edu", "研究资料（IEP）"],
+  ["projectvox.org", "研究资料"],
+  ["mathshistory.st-andrews.ac.uk", "研究资料"],
+  ["www.treccani.it", "研究资料"],
+  ["oyc.yale.edu", "研究资料"],
+  ["www.college-de-france.fr", "研究资料"],
+  ["www.academie-francaise.fr", "研究资料"],
+  ["www.cercleferdinanddesaussure.org", "研究资料"],
+  ["www.bge-geneve.ch", "研究资料"],
+  ["rhetoric.berkeley.edu", "研究资料"],
+]);
+const editionHosts = new Set([
+  "cup.columbia.edu",
+  "hackettpublishing.com",
+  "link.springer.com",
+  "mitpress.mit.edu",
+  "nupress.northwestern.edu",
+  "press.uchicago.edu",
+  "teol.ku.dk",
+  "www.cornellpress.cornell.edu",
+  "www.fischerverlage.de",
+  "www.frommann-holzboog.de",
+  "www.klostermann.de",
+  "www.leseditionsdeminuit.fr",
+  "www.mohrsiebeck.com",
+  "www.seuil.com",
+  "www.suhrkamp.de",
+  "www.ucpress.edu",
+  "www.wiley.com",
+  "yalebooks.yale.edu",
+]);
+
+function describeUrl(url, primaryLabel = "原文或译本") {
+  let host = "";
+  try {
+    host = new URL(url).hostname.toLowerCase();
+  } catch {
+    return { kind: "primary", label: primaryLabel };
+  }
+  if (researchHosts.has(host)) {
+    return { kind: "research", label: researchHosts.get(host) };
+  }
+  if (editionHosts.has(host)) {
+    return { kind: "edition", label: "版本与出版信息" };
+  }
+  return { kind: "primary", label: primaryLabel };
+}
+
+function catalogLabel(url) {
+  let host = "";
+  try {
+    host = new URL(url).hostname.toLowerCase();
+  } catch {
+    return "版本和目录";
+  }
+  if (host === "plato.stanford.edu") return "条目与目录（SEP）";
+  if (host === "iep.utm.edu") return "条目与目录（IEP）";
+  return "版本和目录";
+}
 
 function element(tag, className, text) {
   const item = document.createElement(tag);
@@ -64,7 +125,13 @@ function group(title, items, className = "detail-section") {
 }
 
 function refs(title, sources) {
-  const links = sources.filter(source => source?.url).map(({ label, url }) => link(label, url));
+  const seen = new Set();
+  const links = [];
+  for (const source of sources) {
+    if (!source?.url || seen.has(source.url)) continue;
+    seen.add(source.url);
+    links.push(link(source.label, source.url));
+  }
   return links.length ? group(title, links) : null;
 }
 
@@ -106,8 +173,6 @@ export function createHud({ graph, state, actions }) {
   const panel = get("reading-panel");
   const body = get("panel-body");
   const title = get("panel-title");
-  const domains = graph.data.layouts.structure.domains;
-  const domainById = new Map(domains.map(domain => [domain.id, domain]));
   const menuButtons = { search: get("open-search"), index: get("index-tab"), traditions: get("open-traditions") };
   const legend = get("map-legend");
   let panelTrigger;
@@ -211,22 +276,26 @@ export function createHud({ graph, state, actions }) {
       const rows = sections.filter(section => section.kind === kind).map(section => nodeRow(section));
       if (rows.length) add(group(kind === "volume" ? "原著分卷" : "章段导读", rows));
     }
-    add(history.length && group("作品中的历史关系", history.map(edgeRow)), refs("作品来源", [
-      { label: "原文或译本", url: work.source }, ...(work.additionalSources ?? []), { label: "版本和目录", url: work.catalog },
-    ]));
+    const workSources = [
+      work.source && { label: describeUrl(work.source, "原文或译本").label, url: work.source },
+      ...(work.additionalSources ?? []),
+      work.catalog && { label: catalogLabel(work.catalog), url: work.catalog },
+    ];
+    add(history.length && group("作品中的历史关系", history.map(edgeRow)), refs("作品来源", workSources));
   }
 
   function renderSection(node) {
     const section = node.record;
     const work = graph.nodes.get(node.workId);
     const location = [section.location, work.record.edition].filter(Boolean).join(" · ");
+    const refUrl = section.reference || work.record.source || work.record.catalog;
+    const refMeta = refUrl ? describeUrl(refUrl, "原文或译本") : null;
     add(location && group("原著定位", [element("p", "", location)]),
       section.text && group(section.editorialPassage ? "编者导读" : "", paragraphs(section.text)),
       readingNote(section.readingNote, section.location),
       ...paragraphs(section.note, "intro-text"), locate(node.id),
-      refs("文本与版本", [{
-        label: "原文或译本", url: section.reference || work.record.source || work.record.catalog,
-      }]), group("所属著作", [nodeRow(work)]));
+      refMeta && refs("文本与来源", [{ label: refMeta.label, url: refUrl }]),
+      group("所属著作", [nodeRow(work)]));
   }
 
   function renderRelation(edge) {
@@ -241,9 +310,32 @@ export function createHud({ graph, state, actions }) {
       group("关系两端", endpoints),
       edge.kind === "history" && button("两端同屏", "control reader-launch", () => actions.fitEdge(edge)));
     if (edge.kind === "history") {
-      add(refs("关系依据", [
-        { label: edge.reference.label, url: edge.reference.url || edge.source }, edge.additionalReference,
-      ]), element("p", "source-line", edge.reference.kind === "primary" ? "原始文献" : "研究文献"));
+      const shownUrls = new Set();
+      const items = [];
+      const appendRef = ref => {
+        if (!ref) return;
+        if (ref.url) {
+          shownUrls.add(ref.url);
+          items.push(link(ref.label, ref.url));
+        } else if (ref.label) {
+          items.push(element("p", "", ref.label));
+        }
+      };
+      appendRef(edge.reference);
+      appendRef(edge.additionalReference);
+      let sourceMeta = null;
+      if (edge.source && !shownUrls.has(edge.source)) {
+        sourceMeta = describeUrl(edge.source, "原文或译本");
+        items.push(link(sourceMeta.label, edge.source));
+      }
+      const primaryRef = edge.reference.kind === "primary";
+      let kindLine = primaryRef ? "所引文献：原始文献" : "所引文献：研究文献";
+      if (primaryRef && !edge.reference.url && sourceMeta && sourceMeta.kind !== "primary") {
+        kindLine += "（当前外链为研究资料）";
+      } else if (primaryRef && edge.reference.url && describeUrl(edge.reference.url).kind !== "primary") {
+        kindLine += "（当前外链为研究资料）";
+      }
+      add(items.length && group("关系依据", items), element("p", "source-line", kindLine));
     }
   }
 
@@ -364,9 +456,9 @@ export function createHud({ graph, state, actions }) {
 
   function nav(container, items, handler) {
     const buttons = new Map();
-    for (const { id, title, color } of items) {
+    for (const { id, title, color, question } of items) {
       const control = button(title, "era-chip", () => handler(id));
-      control.dataset.era = id;
+      if (question) control.setAttribute("aria-description", question);
       if (color) control.style.setProperty("--era", color);
       buttons.set(id, control);
       container.append(control);
@@ -375,12 +467,15 @@ export function createHud({ graph, state, actions }) {
   }
 
   const eraButtons = nav(get("era-nav"), [{ id: "", title: "全部时代" }, ...eras], actions.setEra);
-  const domainButtons = nav(get("structure-nav"), [{ id: "", title: "全部领域" },
-    ...domains.map(domain => ({ id: domain.id, title: domain.number + " " + domain.title, color: domain.tone }))], actions.setDomain);
+  const nebulaButtons = nav(get("nebula-nav"), [{ id: "", title: "全部星云" }, ...graph.data.nebulae], id => {
+    const active = new Set(state.value.activeNebulae);
+    if (!id) active.clear();
+    else if (!active.delete(id)) active.add(id);
+    state.change({ activeNebulae: [...active] });
+  });
 
   get("mode-history").addEventListener("click", () => actions.setMode("history"));
   get("mode-structure").addEventListener("click", () => actions.setMode("structure"));
-  get("domain-filter").addEventListener("click", actions.toggleDomainFilter);
   get("clear-school").addEventListener("click", () => actions.setTradition(""));
   get("empty-reset").addEventListener("click", actions.home);
   get("reset").addEventListener("click", actions.home);
@@ -425,20 +520,19 @@ export function createHud({ graph, state, actions }) {
 
   function update(next, before) {
     if (next.panel !== before?.panel) renderPanel(next.panel.at(-1), before?.panel.at(-1));
-    if (next.mode === before?.mode && next.filters === before.filters && next.region === before.region
+    if (next.mode === before?.mode && next.activeNebulae === before.activeNebulae && next.filters === before.filters
       && next.mainOnly === before.mainOnly && next.showDialogues === before.showDialogues
       && next.orbitEnabled === before.orbitEnabled) return;
     atlas.dataset.mode = next.mode;
     get("mode-history").setAttribute("aria-pressed", String(next.mode === "history"));
     get("mode-structure").setAttribute("aria-pressed", String(next.mode === "structure"));
     get("era-nav").hidden = next.mode !== "history";
-    get("structure-nav").hidden = next.mode !== "structure";
+    get("nebula-nav").hidden = next.mode !== "structure";
+    for (const [id, item] of nebulaButtons) {
+      const pressed = id ? next.activeNebulae.includes(id) : !next.activeNebulae.length;
+      item.setAttribute("aria-pressed", String(pressed));
+    }
     for (const [id, item] of eraButtons) item.setAttribute("aria-pressed", String(next.filters.era === id));
-    for (const [id, item] of domainButtons) item.setAttribute("aria-pressed", String(next.region === id));
-    const domainFilter = get("domain-filter");
-    domainFilter.hidden = next.mode !== "structure" || !domainById.has(next.region);
-    domainFilter.setAttribute("aria-pressed", String(Boolean(next.filters.domain)));
-    domainFilter.textContent = next.filters.domain ? "显示相邻领域" : "仅此领域";
     const tradition = graph.traditionById.get(next.filters.tradition);
     const clearSchool = get("clear-school");
     clearSchool.hidden = !tradition;

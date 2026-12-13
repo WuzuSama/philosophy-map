@@ -124,117 +124,120 @@
     ]
   },
   "structure": {
-    "landmarkAnchors": {},
-    "domains": [
-      {
-        "id": "metaphysics",
-        "number": "01",
-        "title": "形而上学与存在",
-        "subtitle": "METAPHYSICS · ONTOLOGY",
-        "description": "追问存在、实体、自然生成、时间、宇宙秩序与世界基本结构的核心问题域。",
-        "tone": "#d9b77e",
-        "center": { "x": 0.48, "y": 0.48 },
-        "traditionIds": [
-          "presocratics-nature",
-          "eleatic",
-          "socratic-platonic",
-          "aristotelianism",
-          "neoplatonism"
-        ]
-      },
-      {
-        "id": "epistemology",
-        "number": "02",
-        "title": "认识论与科学哲学",
-        "subtitle": "EPISTEMOLOGY · SCIENCE",
-        "description": "考察知识的来源与根据、怀疑论挑战、先天条件、实验探究与科学范式演进。",
-        "tone": "#80bfd1",
-        "center": { "x": 0.48, "y": 0.16 },
-        "traditionIds": [
-          "sophists-rhetoric",
-          "ancient-skepticism",
-          "rationalism",
-          "empiricism",
-          "positivism-philosophy-of-science",
-          "pragmatism"
-        ]
-      },
-      {
-        "id": "language",
-        "number": "03",
-        "title": "逻辑、语言与解释",
-        "subtitle": "LOGIC · LANGUAGE · HERMENEUTICS",
-        "description": "聚焦数理逻辑、意义与指称、语言游戏、符号系统、历史解释与文本解构。",
-        "tone": "#9faee0",
-        "center": { "x": 0.80, "y": 0.22 },
-        "traditionIds": [
-          "analytic-philosophy"
-        ]
-      },
-      {
-        "id": "mind",
-        "number": "04",
-        "title": "心灵、意识与主体",
-        "subtitle": "MIND · CONSCIOUSNESS · SUBJECT",
-        "description": "探索心身问题、自我意识、意向性、身体知觉、无意识、生存处境与主体化机制。",
-        "tone": "#d4a2a4",
-        "center": { "x": 0.85, "y": 0.56 },
-        "traditionIds": [
-          "kant-german-idealism",
-          "phenomenology-hermeneutics",
-          "existentialism-life",
-          "psychoanalysis-poststructuralism"
-        ]
-      },
-      {
-        "id": "ethics",
-        "number": "05",
-        "title": "伦理、价值与生活",
-        "subtitle": "ETHICS · VALUE · ART OF LIVING",
-        "description": "围绕德性、幸福、义务、功利、价值重估、哲学生活与性别平等展开实践哲思。",
-        "tone": "#b6c38f",
-        "center": { "x": 0.67, "y": 0.84 },
-        "traditionIds": [
-          "atomism-epicureanism",
-          "stoicism",
-          "renaissance-humanism",
-          "feminist-philosophy"
-        ]
-      },
-      {
-        "id": "politics",
-        "number": "06",
-        "title": "政治、社会与历史",
-        "subtitle": "POLITICS · SOCIETY · HISTORY",
-        "description": "探讨正义、自然法、主权契约、分权自由、资本批判、公共领域与历史理解。",
-        "tone": "#d29b76",
-        "center": { "x": 0.24, "y": 0.78 },
-        "traditionIds": [
-          "republicanism-modern-politics",
-          "natural-law-contract",
-          "enlightenment-history",
-          "utilitarianism-liberalism",
-          "marxism",
-          "critical-theory"
-        ]
-      },
-      {
-        "id": "religion",
-        "number": "07",
-        "title": "宗教哲学与神学",
-        "subtitle": "RELIGION · THEOLOGY",
-        "description": "讨论上帝存在论证、创造与恶、信仰与理性权限、启示律法与否定神学。",
-        "tone": "#b8a0cf",
-        "center": { "x": 0.17, "y": 0.26 },
-        "traditionIds": [
-          "patristic-late-latin",
-          "islamic-philosophy",
-          "medieval-jewish",
-          "scholasticism",
-          "modern-religious-skepticism"
-        ]
-      }
-    ]
+    "overviewTargets": {
+      "comte": { "x": 44, "y": 182 },
+      "bacon": { "x": 108, "y": 120 },
+      "popper": { "x": 184, "y": 151 },
+      "kuhn": { "x": 144, "y": 207 },
+      "james": { "x": 208, "y": 29 },
+      "dewey": { "x": 278, "y": 84 },
+      "peirce": { "x": 311, "y": 21 },
+
+      "russell": { "x": 29, "y": 324 },
+      "frege": { "x": 97, "y": 379 },
+      "leibniz": { "x": 95, "y": 459 },
+      "wittgenstein": { "x": 6, "y": 406 },
+      "carnap": { "x": 77, "y": 253 },
+      "quine": { "x": 141, "y": 284 },
+      "ockham": { "x": 188, "y": 331 },
+      "abelard": { "x": 167, "y": 410 },
+      "scotus": { "x": 251, "y": 376 },
+
+      "maimonides": { "x": 257, "y": 229 },
+      "aquinas": { "x": 325, "y": 250 },
+      "avicenna": { "x": 339, "y": 326 },
+      "averroes": { "x": 320, "y": 160 },
+      "ghazali": { "x": 390, "y": 172 },
+
+      "thales": { "x": 65, "y": 566 },
+      "anaximander": { "x": 157, "y": 529 },
+      "empedocles": { "x": 216, "y": 582 },
+      "anaxagoras": { "x": 278, "y": 512 },
+      "pythagoras": { "x": 409, "y": 268 },
+      "zeno-elea": { "x": 405, "y": 530 },
+      "parmenides": { "x": 482, "y": 499 },
+      "aristotle": { "x": 475, "y": 407 },
+      "farabi": { "x": 410, "y": 366 },
+      "plato": { "x": 474, "y": 314 },
+      "plotinus": { "x": 490, "y": 237 },
+      "socrates": { "x": 565, "y": 331 },
+      "protagoras": { "x": 570, "y": 262 },
+
+      "boethius": { "x": 462, "y": 125 },
+      "anselm": { "x": 517, "y": 57 },
+      "augustine": { "x": 554, "y": 151 },
+      "descartes": { "x": 641, "y": 171 },
+      "elisabeth": { "x": 686, "y": 229 },
+      "montaigne": { "x": 690, "y": 50 },
+      "sextus": { "x": 742, "y": 111 },
+      "pascal": { "x": 623, "y": 67 },
+      "kierkegaard": { "x": 586, "y": 3 },
+
+      "berkeley": { "x": 849, "y": 41 },
+      "locke": { "x": 913, "y": 90 },
+      "voltaire": { "x": 1000, "y": 35 },
+      "hume": { "x": 817, "y": 170 },
+      "kant": { "x": 896, "y": 219 },
+      "fichte": { "x": 842, "y": 274 },
+      "hegel": { "x": 984, "y": 337 },
+      "schelling": { "x": 903, "y": 341 },
+      "spinoza": { "x": 668, "y": 516 },
+      "heraclitus": { "x": 535, "y": 592 },
+      "deleuze": { "x": 590, "y": 535 },
+      "nietzsche": { "x": 733, "y": 414 },
+      "schopenhauer": { "x": 805, "y": 386 },
+
+      "heidegger": { "x": 548, "y": 436 },
+      "brentano": { "x": 633, "y": 361 },
+      "husserl": { "x": 697, "y": 325 },
+      "merleau-ponty": { "x": 760, "y": 287 },
+      "gadamer": { "x": 634, "y": 461 },
+
+      "rawls": { "x": 982, "y": 190 },
+      "rousseau": { "x": 1055, "y": 141 },
+      "wollstonecraft": { "x": 1125, "y": 77 },
+      "mill": { "x": 1204, "y": 132 },
+      "bentham": { "x": 1268, "y": 81 },
+      "hobbes": { "x": 1151, "y": 184 },
+      "grotius": { "x": 1212, "y": 249 },
+      "cicero": { "x": 1295, "y": 267 },
+      "tocqueville": { "x": 1257, "y": 324 },
+      "montesquieu": { "x": 1320, "y": 393 },
+      "machiavelli": { "x": 1379, "y": 471 },
+      "guicciardini": { "x": 1464, "y": 419 },
+      "erasmus": { "x": 1363, "y": 584 },
+      "thomas-more": { "x": 1265, "y": 540 },
+
+      "epicurus": { "x": 1401, "y": 136 },
+      "democritus": { "x": 1368, "y": 59 },
+      "lucretius": { "x": 1467, "y": 110 },
+      "seneca": { "x": 1327, "y": 193 },
+      "zeno-citium": { "x": 1393, "y": 275 },
+      "epictetus": { "x": 1442, "y": 218 },
+      "marcus-aurelius": { "x": 1469, "y": 308 },
+
+      "habermas": { "x": 1044, "y": 244 },
+      "arendt": { "x": 1115, "y": 266 },
+      "vico": { "x": 1114, "y": 362 },
+      "marx": { "x": 1048, "y": 402 },
+      "engels": { "x": 1151, "y": 437 },
+      "lenin": { "x": 1108, "y": 497 },
+      "gramsci": { "x": 1160, "y": 608 },
+      "althusser": { "x": 1046, "y": 657 },
+      "lukacs": { "x": 1009, "y": 480 },
+      "adorno": { "x": 932, "y": 427 },
+      "marcuse": { "x": 824, "y": 650 },
+      "freud": { "x": 696, "y": 683 },
+      "lacan": { "x": 566, "y": 684 },
+      "saussure": { "x": 436, "y": 662 },
+      "levi-strauss": { "x": 335, "y": 686 },
+      "derrida": { "x": 364, "y": 601 },
+
+      "sartre": { "x": 772, "y": 486 },
+      "beauvoir": { "x": 843, "y": 497 },
+      "butler": { "x": 842, "y": 565 },
+      "foucault": { "x": 767, "y": 574 }
+    }
   },
   "catalogue": {
     "authorOrder": [

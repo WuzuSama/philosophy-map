@@ -11,21 +11,23 @@
 | [data/people/](../data/people/) | 每人一份 `<id>.json`，含问题、著作、章段和人物内部关系 |
 | [edges.json](../data/edges.json) | 跨人物的历史关系和问题对读 |
 | [traditions.json](../data/traditions.json) | 思想传统、成员身份和主归属 |
-| [layouts.json](../data/layouts.json) | 历史轨道、结构领域和索引排序 |
+| [layouts.json](../data/layouts.json) | 历史轨道、结构全景目标位置和索引排序 |
+| [nebulae.json](../data/nebulae.json) | 结构模式的问题、配色、核心问题引用和分支路径 |
+| [build-nebulae.mjs](../scripts/build-nebulae.mjs) | 从结构模式全景位置生成星云图集与拼合索引，用 `sharp` 将原尺寸 RGB 分块编码为 WebP，用 `zlib.crc32` 计算图集版本 |
 | [validate.mjs](../scripts/validate.mjs) | 读取数据、校验字段与引用。作为命令运行时还检查布局几何和端点解析 |
 | [build-data.mjs](../scripts/build-data.mjs) | 构建浏览器数据包和应用包 |
 | [index.html](../index.html) · [atlas.css](../styles/atlas.css) · [favicon.svg](../favicon.svg) | 页面骨架、样式和图标，直接供浏览器加载 |
 
-在仓库根目录按顺序运行以下命令。
+在仓库根目录首次构建或 [package-lock.json](../package-lock.json) 变化后先运行 `npm ci`。编码器是构建依赖，浏览器直接读取成品。日常构建和校验按顺序运行以下命令。
 
 ```powershell
 node scripts/build-data.mjs
 node scripts/validate.mjs
 ```
 
-1. `readAtlas()` 按文件名排序读取人物，合并为 `{ people, edges, traditions, layouts }`，再调用 `validateAtlas()`。JSON 必须是无 BOM 的 UTF-8，文件名与人物 ID 相同。
+1. `readAtlas()` 按文件名排序读取人物，合并为 `{ people, edges, traditions, layouts, nebulae }`，再调用 `validateAtlas()`。JSON 必须是无 BOM 的 UTF-8，文件名与人物 ID 相同。
 2. 数据包将结果赋给 `window.philosophyAtlasData`。程序包从 [src/main.js](../src/main.js) 递归收集依赖，转成自执行脚本，用 `vm.Script` 检查语法。当前打包器支持相对路径的静态具名导入和具名导出，拒绝循环依赖。引入外部包、默认导入或新的模块语法前要处理打包兼容性。
-3. 两份文件生成后分别经临时文件替换写入。页面按顺序以 `defer` 加载 [atlas-bundle.js](../generated/atlas-bundle.js) 和 [atlas-app.js](../generated/atlas-app.js)。两份产物都要与源码一致，严禁手改。
+3. 构建时将图集的世界范围、分块索引和版本写入数据包的 `nebulaAtlas`。页面按顺序以 `defer` 加载 [atlas-bundle.js](../generated/atlas-bundle.js) 和 [atlas-app.js](../generated/atlas-app.js)。[星云图集](../generated/atlas-nebulae.webp)采用质量 100 的有损 WebP。三份产物分别经临时文件替换写入，严禁手改。
 4. 单独运行校验命令才会调用 `validateGeometry()`。校验从源码重建图，无法单靠这一命令证明浏览器加载了最新产物。网页验收方式见 [AGENTS.md](../AGENTS.md)。
 
 ## 数据字段
@@ -36,7 +38,7 @@ node scripts/validate.mjs
 
 | 对象 | 字段 |
 | --- | --- |
-| 人物身份 | `id`、`name`、`shortName`、`latin`、`aliases[]`、`born`、`died`（可空）、`dates`、`era`、`domain?`、`color?` |
+| 人物身份 | `id`、`name`、`shortName`、`latin`、`aliases[]`、`born`、`died`（可空）、`dates`、`era`、`color?` |
 | 人物内容 | `summary`、`scopeNote?`、`maturity`、`source`、`additionalSources?[]`、`corpus?`、`keywords?[]`、`featuredWorkTitles?[]`、`themes[]`、`themeRelations[]`、`works[]` |
 | `corpus` | `note?`、`references[]` |
 | `themes[]` 项 | `id`、`title`、`guide`、`workIds[]`、`color?` |
@@ -76,10 +78,19 @@ node scripts/validate.mjs
 | --- | --- |
 | 传统 | `id`、`title`、`group`、`kind`、`description`、`source`、`aliases[]`、`members[]`。成员含 `personId`、`role`、`primary`。一个人可属于多个传统，恰有一个主传统 |
 | `history` | `tracks[]` 的每项有 `title` 与 `traditionIds[]`。轨道名与所含传统的 `group` 一致。另有 `landmarkIds[]`、`overviewTraditionIds[]`、`compactTraditionIds[]` |
-| `structure` | `domains[]` 包含 `id`、`number`、`title`、`subtitle`、`description`、`tone`、`center`、`traditionIds[]`。`landmarkAnchors` 的键限历史地标人物。锚点与中心的 `x`、`y` 均在 0 到 1 内 |
+| `structure` | `overviewTargets` 以人物 ID 为键，须覆盖全部人物且无多余键。目标位置采用世界坐标，`x`、`y` 为整数 |
+| 问题星云 | 每条含 `id`、`title`、`question`、`color`、`themeIds[]`、`paths[]`。每段路径含正数 `width` 和按走向排列的 `via[]`，至少两位不同的人物 |
 | `catalogue` | `authorOrder[]` 引用人物 ID，供索引排序 |
 
-两套布局都要各自把每个传统一次且仅一次映射到轨道或领域。人物的结构位置优先取有效的 `person.domain`，省略时取主传统所在领域。当前每人只计算一个 `domainId`。
+历史布局把每个传统一次且仅一次映射到一条轨道。两种模式都支持按思想传统筛选，时代筛选仅用于历史模式。
+
+结构全景按共同问题逐人编排。新增人物时，结合已有的问题、作品和争论，在 `overviewTargets` 中为其选择位置。所有人物均从目标位置参与全景避让，随后按星系实际包络计算展开位置。地标的位移权重较低，仍参与两次分离。
+
+每个核心问题至少被一条星云引用，每个人至少位于一条路径上。路径上的人物须有核心问题被该带引用。同一条带可有多条路径，共用锚点可形成分叉。构建时用全景避让后的位置插值，局部宽度和亮度随附近锚点及其相关问题数变化。星云按世界坐标投影，星尘使用远景视差。
+
+`activeNebulae` 存放点亮的星云 ID，空数组显示全部星云。高亮取所选各带 `themeIds` 对应的人物并集，包括路径外的成员。场景按当前亮度向新选择渐变，标签连点时从上一帧接续，系统开启减少动态效果时直接切换。交汇人物的光晕按各带亮度混色，星云随全景淡出，展开后仍为选中的核心问题标色。
+
+历史模式首次绘制内容后，渲染器在浏览器空闲时低优先级预载图集。缺少绘制通知时从下一帧调度。提前进入结构模式会直接发起或复用请求。仅在星云可见时合成图层，图集晚于视图到达时逐渐显现。
 
 ## 从数据到一帧画面
 
@@ -87,7 +98,7 @@ node scripts/validate.mjs
 | --- | --- |
 | [graph-model.js](../src/engine/graph-model.js) | `createGraph` 建立节点、人物星系、关系和反向索引。生成问题与著作、问题之间、著作与章段三种内部边，预计算跨人物关系的三级端点 |
 | [layout.js](../src/engine/layout.js) | 计算星系内相对位置、轨道和包络半径，分离根节点，返回全景及展开坐标 |
-| [layout-history.js](../src/engine/layout-history.js) · [layout-structure.js](../src/engine/layout-structure.js) | 分别计算时间与传统、问题领域与传统的布局，复用星系内部几何 |
+| [layout-history.js](../src/engine/layout-history.js) · [layout-structure.js](../src/engine/layout-structure.js) | 历史按时间与传统排布，结构读取人物全景目标位置。两者复用星系内部几何与根节点分离 |
 | [state.js](../src/engine/state.js) | 管理筛选、选中、悬停、读本栈、检索和关系高亮 |
 | [camera.js](../src/engine/camera.js) · [orbit.js](../src/engine/orbit.js) | 管理视野、安全区、运动插值、语义层级和公转角度 |
 | [scene.js](../src/engine/scene.js) · [edge-geometry.js](../src/engine/edge-geometry.js) | `makeSnapshot` 将空间坐标投影到屏幕，结合当前层级、可见性和路径计算产生一帧场景 |

@@ -21,7 +21,7 @@ async function readJson(path) {
 
 export async function readAtlas() {
   const files = (await readdir(new URL("people/", dataDirectory))).sort();
-  const [people, edges, traditions, layouts] = await Promise.all([
+  const [people, edges, traditions, layouts, nebulae] = await Promise.all([
     Promise.all(files.map(async file => {
       assert.match(file, /^[a-z0-9]+(?:-[a-z0-9]+)*\.json$/u, `Unexpected people file: ${file}`);
       const person = await readJson("people/" + file);
@@ -31,8 +31,9 @@ export async function readAtlas() {
     readJson("edges.json"),
     readJson("traditions.json"),
     readJson("layouts.json"),
+    readJson("nebulae.json"),
   ]);
-  return { people, edges, traditions, layouts };
+  return { people, edges, traditions, layouts, nebulae };
 }
 
 const hasText = value => Boolean(value?.trim());
@@ -61,7 +62,6 @@ const string = rule("a string", value => typeof value === "string");
 const text = rule("a nonempty string", value => typeof value === "string" && hasText(value));
 const boolean = rule("a boolean", value => typeof value === "boolean");
 const integer = rule("an integer", Number.isInteger);
-const fraction = rule("a number from 0 to 1", value => Number.isFinite(value) && value >= 0 && value <= 1);
 const id = rule("a lowercase kebab-case id", value => typeof value === "string" && /^[a-z0-9]+(?:-[a-z0-9]+)*$/u.test(value));
 const color = rule("a hex color", value => typeof value === "string" && /^#[\da-f]{6}$/iu.test(value));
 const url = rule("an HTTP(S) URL", value => {
@@ -97,7 +97,6 @@ const work = shape({
 const person = shape({
   id, name: text, shortName: text, latin: text, aliases: list(text), born: integer, died: nullable(integer),
   dates: text, era: oneOf("ancient", "medieval", "renaissance", "modern", "nineteenth", "twentieth"),
-  domain: optional(id),
   maturity, summary: string, scopeNote: optional(string), source: url, additionalSources: optional(sources),
   corpus: optional(shape({ note: optional(string), references: sources })),
   color: optional(color), keywords: optional(list(text)), featuredWorkTitles: optional(list(text)),
@@ -115,17 +114,14 @@ const tradition = shape({
   id, title: text, group: text, kind: text, description: text, source: url, aliases: list(text),
   members: list(shape({ personId: id, role: text, primary: boolean }), { nonempty: true }),
 });
+const layoutPoint = shape({ x: integer, y: integer });
 const layout = shape({
   history: shape({
     tracks: list(shape({ title: text, traditionIds: list(id, { nonempty: true }) }), { nonempty: true }),
     landmarkIds: list(id), overviewTraditionIds: list(id), compactTraditionIds: list(id),
   }),
   structure: shape({
-    landmarkAnchors: object,
-    domains: list(shape({
-      id, number: text, title: text, subtitle: text, description: text, tone: color,
-      center: shape({ x: fraction, y: fraction }), traditionIds: list(id, { nonempty: true }),
-    }), { nonempty: true }),
+    overviewTargets: object,
   }),
   catalogue: shape({ authorOrder: list(id) }),
 });
@@ -191,13 +187,37 @@ function validatePeople(people) {
   return ownerByNode;
 }
 
-export function validateAtlas({ people, edges, traditions, layouts }) {
+function validateNebulae(nebulae, people, ownerByNode) {
+  const width = rule("a positive width", value => Number.isFinite(value) && value > 0);
+  const path = shape({ width, via: list(id, { nonempty: true }) });
+  list(shape({
+    id, title: text, color, question: text, paths: list(path, { nonempty: true }),
+    themeIds: list(text, { nonempty: true }),
+  }), { nonempty: true })(nebulae, "nebulae.json");
+  unique(nebulae.map(band => band.id), "nebula ids");
+  const themes = new Set(people.flatMap(person => person.themes.map(theme => theme.id)));
+  const anchors = new Set();
+  for (const band of nebulae) {
+    references(band.themeIds, themes, band.id + ".themeIds");
+    const members = new Set(band.themeIds.map(id => ownerByNode.get(id)));
+    for (const { via } of band.paths) {
+      assert(via.length >= 2, band.id + ": a path needs two or more anchors");
+      references(via, members, band.id + ".via");
+      for (const id of via) anchors.add(id);
+    }
+  }
+  assert.deepEqual(anchors, new Set(people.map(person => person.id)), "Missing nebula anchors");
+  assert.deepEqual(new Set(nebulae.flatMap(band => band.themeIds)), themes, "Unmapped core questions");
+}
+
+export function validateAtlas({ people, edges, traditions, layouts, nebulae }) {
   list(person, { nonempty: true })(people, "people");
   list(edge)(edges, "edges.json");
   list(tradition, { nonempty: true })(traditions, "traditions.json");
   layout(layouts, "layouts.json");
 
   const ownerByNode = validatePeople(people);
+  validateNebulae(nebulae, people, ownerByNode);
   const peopleIds = new Set(people.map(person => person.id));
   unique(edges.map(edge => edge.id), "edge ids");
   for (const edge of edges) {
@@ -219,15 +239,8 @@ export function validateAtlas({ people, edges, traditions, layouts }) {
 
   const { history, structure, catalogue } = layouts;
   unique(history.tracks.map(track => track.title), "history track titles");
-  const domainIds = unique(structure.domains.map(domain => domain.id), "structure domain ids");
-  unique(structure.domains.map(domain => domain.number), "structure domain numbers");
-  for (const person of people) {
-    assert(!person.domain || domainIds.has(person.domain), `${person.id}: unknown structure domain ${person.domain}`);
-  }
-  for (const [name, groups] of [["history", history.tracks], ["structure", structure.domains]]) {
-    assert.deepEqual(unique(groups.flatMap(group => group.traditionIds), name + " traditions"), traditionIds,
-      name + " must map each tradition exactly once");
-  }
+  assert.deepEqual(unique(history.tracks.flatMap(track => track.traditionIds), "history traditions"), traditionIds,
+    "History must map each tradition exactly once");
   for (const track of history.tracks) {
     for (const traditionId of track.traditionIds) {
       assert.equal(traditionById.get(traditionId).group, track.title, `${traditionId}: history track group`);
@@ -236,9 +249,9 @@ export function validateAtlas({ people, edges, traditions, layouts }) {
   references(history.overviewTraditionIds, traditionIds, "history.overviewTraditionIds");
   references(history.compactTraditionIds, traditionIds, "history.compactTraditionIds");
   references(history.landmarkIds, peopleIds, "history.landmarkIds");
-  references(Object.keys(structure.landmarkAnchors), new Set(history.landmarkIds), "structure.landmarkAnchors");
-  for (const [id, point] of Object.entries(structure.landmarkAnchors)) {
-    shape({ x: fraction, y: fraction })(point, "structure.landmarkAnchors." + id);
+  assert.deepEqual(new Set(Object.keys(structure.overviewTargets)), peopleIds, "Structure overview needs one target per person");
+  for (const [id, point] of Object.entries(structure.overviewTargets)) {
+    layoutPoint(point, "structure.overviewTargets." + id);
   }
   references(catalogue.authorOrder, peopleIds, "catalogue.authorOrder");
 }

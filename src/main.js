@@ -8,7 +8,7 @@ import { boundsOf, createSystems, mixPoint } from "./engine/layout.js";
 import { layoutHistory } from "./engine/layout-history.js";
 import { layoutStructure } from "./engine/layout-structure.js";
 import { createOrbitController } from "./engine/orbit.js";
-import { makeSnapshot, nodePosition, rootPosition } from "./engine/scene.js";
+import { createNebulaFade, makeSnapshot, nodePosition, rootPosition } from "./engine/scene.js";
 import { createState } from "./engine/state.js";
 import { createRenderer } from "./ui/canvas-renderer.js";
 import { createHud } from "./ui/hud.js";
@@ -28,6 +28,7 @@ const layout = () => layouts[state.value.mode];
 
 const orbit = createOrbitController({ graph, reducedMotion });
 const routingMemory = createEdgeRoutingMemory();
+const fadeNebulae = createNebulaFade();
 
 let frame = 0;
 let transition = null;
@@ -93,7 +94,9 @@ function draw(now) {
     activeHoveredEdge: state.value.hovered,
   });
 
+  const nebulaBlend = fadeNebulae(state.value.activeNebulae, now, reducedMotion());
   const snapshot = makeSnapshot({
+    nebulaBlend,
     graph, layout: layout(), state, camera, positionRoot, landmarks,
     orbit, routingMemory, now, transitionMix: transition ? transition.mix : 1,
   });
@@ -105,7 +108,7 @@ function draw(now) {
   const dynamicStatus = renderer.draw(snapshot, { now, astrolabeActive, explicitTarget });
   hud.updateCamera(snapshot);
 
-  if (moving || transition || orbitStatus.animating || dynamicStatus.animating || (wasMoving && !moving)) {
+  if (moving || transition || nebulaBlend.animating || orbitStatus.animating || dynamicStatus.animating || (wasMoving && !moving)) {
     invalidate();
   }
 }
@@ -150,7 +153,7 @@ function locateHome(duration) {
 function home() {
   resetPhasesAtHome = true;
   state.close();
-  state.change({ selected: null, hovered: null });
+  state.change({ selected: null, hovered: null, activeNebulae: [] });
   state.clearFilters();
   measure();
   locateHome();
@@ -247,7 +250,6 @@ function filtersFor(ids) {
   const systems = ids.map(id => graph.systems.get(id));
   return {
     era: systems.every(system => system.root.record.era === filters.era) ? filters.era : "",
-    domain: systems.every(system => system.domainId === filters.domain) ? filters.domain : "",
     tradition: systems.every(system => system.traditions.some(member => member.traditionId === filters.tradition))
       ? filters.tradition : "",
   };
@@ -336,26 +338,14 @@ function setEra(id) {
   fitPeople(state.filterPeople().map(system => system.root.id));
 }
 
-function setDomain(id) {
-  state.change({ region: id, filters: { ...state.value.filters, domain: "" }, selected: null, hovered: null });
-  measure();
-  if (!id) return locateHome();
-  fitPeople(state.filterPeople().filter(system => system.domainId === id).map(system => system.root.id));
-}
-
-function toggleDomainFilter() {
-  state.setFilter("domain", state.value.filters.domain ? "" : state.value.region);
-}
-
 function setTradition(id) {
   state.close();
   state.change({
     filters: { ...state.value.filters, tradition: id }, hovered: null,
-    selected: null, region: state.value.mode === "history" ? id : state.value.region,
+    selected: null,
   });
   measure();
   if (id) fitPeople(state.filterPeople().map(system => system.root.id));
-  else if (state.value.region) setDomain(state.value.region);
   else locateHome();
 }
 
@@ -373,7 +363,7 @@ function setMode(mode) {
       },
     };
   }
-  state.change({ mode, filters: { ...state.value.filters, era: "", domain: "" }, region: "", hovered: null });
+  state.change({ mode, activeNebulae: [], filters: { ...state.value.filters, era: "" }, hovered: null });
   measure();
   if (state.value.filters.tradition) fitPeople(state.filterPeople().map(system => system.root.id));
   else locateHome();
@@ -490,18 +480,18 @@ if (edgeNav) {
 
 const hud = createHud({
   graph, state, actions: {
-    selectNode, selectEdge, locateNode, fitEdge, setEra, setDomain, toggleDomainFilter,
+    selectNode, selectEdge, locateNode, fitEdge, setEra,
     setTradition, setMode, home, zoom, closePanel, backPanel,
   },
 });
 
 const renderer = createRenderer({
-  graph, viewport,
+  graph, viewport, invalidate,
   skyStatic: document.getElementById("sky-static"),
   skyDynamic: document.getElementById("sky-dynamic"),
   onNode: selectNode,
   onEdge: selectEdge,
-  onRegion: (kind, id) => kind === "domain" ? setDomain(id) : setTradition(id),
+  onRegion: setTradition,
   onHover: id => {
     if (state.value.hovered !== id) state.change({ hovered: id });
   },
@@ -525,7 +515,7 @@ const renderer = createRenderer({
 state.subscribe((next, before) => {
   hud.update(next, before);
   if (next.panel !== before.panel) measure();
-  if (next.mode !== before.mode || next.filters !== before.filters || next.region !== before.region
+  if (next.mode !== before.mode || next.activeNebulae !== before.activeNebulae || next.filters !== before.filters
     || next.selected !== before.selected || next.hovered !== before.hovered || next.mainOnly !== before.mainOnly
     || next.showDialogues !== before.showDialogues || next.orbitEnabled !== before.orbitEnabled
     || next.panel !== before.panel) invalidate();

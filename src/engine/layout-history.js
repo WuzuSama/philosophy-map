@@ -59,7 +59,7 @@ export function layoutHistory(graph, systems = createSystems(graph)) {
 
   const overviewPositions = separateCircles(anchors, radii, 1.08, landmarks);
   const regions = Array.from(laneByTradition.keys(), id => ({
-    id, kind: "tradition", label: graph.traditionById.get(id).title,
+    id, label: graph.traditionById.get(id).title,
     personIds: Array.from(graph.systems.values()).filter(system => system.primaryId === id)
       .map(system => system.root.id),
   })).filter(region => region.personIds.length);

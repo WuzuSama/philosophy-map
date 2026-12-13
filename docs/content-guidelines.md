@@ -78,7 +78,7 @@ AI 可以提炼、归类、比较和转述已有讨论。对本次新增、改�
 
 1. **比较哪两处论证？** 图上的端点是[休谟](../data/people/hume.json)《人类理解研究》第四至五节和[康德](../data/people/kant.json)《纯粹理性批判》第二类比。它们告诉读者去哪里读两人的因果论证。
 2. **为什么可以写「回应」？** 记录另引《未来形而上学导论》序言 Ak. 4:260，作为康德谈到休谟的依据。两处论证讨论同一问题，本身不足以支持历史判断。
-3. **读者点开链接看到什么？** 此条的 `reference.url` 指向[康德回顾休谟的德文原页](https://korpora.org/Kant/aa04/260.html)，`additionalReference.url` 指向[第二类比的船例](https://korpora.org/Kant/aa03/169.html)。`source` 另存 SEP 专题。其他记录若未列引用地址，界面会回到 `source`，仍须核对标签和落点。见[路线图](roadmap.md)。
+3. **读者点开链接看到什么？** 此条的 `reference.url` 指向[康德回顾休谟的德文原页](https://korpora.org/Kant/aa04/260.html)，`additionalReference.url` 指向[第二类比的船例](https://korpora.org/Kant/aa03/169.html)。`source` 另存 SEP 专题。其他记录若未列引用地址，界面会将所引文献作为出处文字呈现，并把 `source` 外链按实际指向分别标出（如研究资料），后续再逐步核对并补齐原著链接。见[路线图](roadmap.md)。
 
 ## 交付一批内容前
 

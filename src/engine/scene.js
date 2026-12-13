@@ -50,15 +50,44 @@ function mayCross(a, b, leftRadius, rightRadius, screen, curvature) {
   }, screen);
 }
 
+// A new selection starts at the last displayed intensities, even mid-fade.
+export function createNebulaFade() {
+  let current = { weights: {}, focus: 0, animating: false };
+  let origin = current;
+  let target = [];
+  let start = 0;
+  return (ids, now, reducedMotion) => {
+    if (target !== ids) {
+      origin = current;
+      target = ids;
+      start = now;
+    } else if (!current.animating) {
+      return current;
+    }
+    const t = reducedMotion ? 1 : Math.min(1, (now - start) / 460);
+    const mix = t * t * (3 - 2 * t);
+    const weights = {};
+    for (const id of new Set([...Object.keys(origin.weights), ...ids])) {
+      const weight = (origin.weights[id] ?? 0) * (1 - mix) + (ids.includes(id) ? mix : 0);
+      if (weight > 0) weights[id] = weight;
+    }
+    const focus = origin.focus * (1 - mix) + (ids.length ? mix : 0);
+    current = { weights, focus, animating: t < 1 && (origin.focus > 0 || ids.length > 0) };
+    return current;
+  };
+}
+
 export function makeSnapshot({
+  nebulaBlend,
   graph, layout, state, camera, positionRoot, landmarks, orbit, routingMemory, now = performance.now(), transitionMix = state.value.transitionMix ?? 1,
 }) {
   const { pose, size, area } = camera;
-  const { mode, selected, region: activeRegion, filters, mainOnly, showDialogues } = state.value;
+  const { mode, selected, filters, mainOnly, showDialogues } = state.value;
   const level = semanticLevel(pose.zoom);
   const sysAlpha = systemReveal(pose.zoom);
   const secAlpha = sectionReveal(pose.zoom);
   const ovAlpha = overviewFade(pose.zoom);
+  const nebulaAlpha = ovAlpha * (mode === "structure" ? transitionMix : 1 - transitionMix);
   const scale = pose.zoom * pose.unit;
   const mixScale = expandMix(pose.zoom) * scale;
   const screen = { left: 0, top: 0, right: size.width, bottom: size.height };
@@ -76,7 +105,7 @@ export function makeSnapshot({
   const panel = state.value.panel.at(-1);
   const chaseId = graph.edges.has(selected) ? selected : panel?.kind === "relation" ? panel.id : null;
   const staticKey = JSON.stringify([mode, ...[pose.x, pose.y, pose.zoom, pose.unit].map(n => +n.toFixed(6)),
-    size.width, size.height, filters.era, filters.domain, filters.tradition, activeRegion, transitionMix]);
+    size.width, size.height, filters.era, filters.tradition, transitionMix, nebulaBlend]);
 
   function pointFor(node) {
     if (points.has(node.id)) return points.get(node.id);
@@ -222,7 +251,7 @@ export function makeSnapshot({
       const pad = Math.max(28, Math.min(82, (region.radius || 24) * scale * 0.72));
       regions.push({
         ...region, center, rx: maxDx + pad, ry: maxDy + pad * 0.85,
-        reveal: ovAlpha, active: activeRegion === region.id,
+        reveal: ovAlpha, active: filters.tradition === region.id,
       });
     }
   }
@@ -230,6 +259,6 @@ export function makeSnapshot({
   const ticks = ovAlpha > 0.01 ? layout.ticks.map(tick => ({ ...tick, reveal: ovAlpha, x: camera.project({ x: tick.x, y: 0 }).x }))
     .filter(tick => tick.x > 15 && tick.x < size.width - 15) : [];
 
-  return { mode, level, zoom: pose.zoom, pose, scale, size, area, ovAlpha, sysAlpha, secAlpha,
+  return { mode, level, zoom: pose.zoom, pose, scale, size, area, ovAlpha, sysAlpha, secAlpha, nebulaBlend, nebulaAlpha,
     nodes, edges, regions, orbits, ticks, staticKey, visibleSystems, remotes: Array.from(remotes.values()) };
 }

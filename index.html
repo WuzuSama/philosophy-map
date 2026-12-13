@@ -7,9 +7,9 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <meta name="description" content="在单张无界多尺度哲学星图中切换历史脉络与哲学结构，探索人物恒星系、核心问题、著作行星、原著章段与跨人物历史关系。">
   <title>西方思想史 · 哲学地图</title>
-  <link rel="stylesheet" href="styles/atlas.css?v=1">
-  <script defer src="generated/atlas-bundle.js?v=3"></script>
-  <script defer src="generated/atlas-app.js?v=3"></script>
+  <link rel="stylesheet" href="styles/atlas.css?v=3">
+  <script defer src="generated/atlas-bundle.js?v=5"></script>
+  <script defer src="generated/atlas-app.js?v=6"></script>
 </head>
 <body>
   <main class="atlas" id="atlas" data-level="0" data-mode="history">
@@ -44,13 +44,12 @@
             <button id="mode-structure" type="button" aria-pressed="false">结构</button>
           </div>
           <button id="open-traditions" type="button" class="control tradition-trigger" aria-controls="reading-panel" aria-expanded="false"><span class="cluster-icon" aria-hidden="true"></span>思想传统</button>
-          <button id="domain-filter" class="filter-chip" type="button" hidden></button>
           <button id="clear-school" class="filter-chip" type="button" hidden></button>
           <span id="scale-badge" class="scale-badge" aria-hidden="true">银河全景</span>
           <p id="map-count" class="map-count" aria-live="polite"></p>
         </div>
         <nav id="era-nav" class="era-nav" aria-label="切换历史时期"></nav>
-        <nav id="structure-nav" class="era-nav structure-nav" aria-label="切换哲学问题领域" hidden></nav>
+        <nav id="nebula-nav" class="era-nav" aria-label="问题星云，可多选" hidden></nav>
       </section>
       <p id="level-indicator" class="visually-hidden" aria-live="polite"></p>
     </div>
