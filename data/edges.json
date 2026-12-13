@@ -1558,14 +1558,19 @@
     "fromNode": "leibniz:work:new-essays:sec:book2-substance-identity",
     "toNode": "kant:work:pure-critique:sec:aesthetic",
     "type": "回应",
-    "note": "前批判时期的康德深受莱布尼茨—沃尔夫学派熏陶，但在《纯粹理性批判》“先验感性论”与“反思概念的歧义”中指出莱布尼茨把感性现象理智化，忽略了时间与空间作为独立于纯概念同一律之外的先天直观形式地位。",
+    "note": "把两滴水的一切内在性质设想得完全相同，还能凭什么数出两滴？康德在讨论反思概念的歧义时点名莱布尼茨，认为只比较概念会漏掉给出对象的感性条件。让水滴同时处在空间中的不同位置，就足以把它们区分开。争点落在空间能不能只从事物之间的关系来理解。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/kant/",
     "reference": {
-      "label": "康德《纯粹理性批判》A260/B316–A292/B349 对照莱布尼茨《人类理智新论》2.13 &《致克拉克信》",
-      "kind": "primary"
+      "label": "康德论莱布尼茨 · A270–271 / B326–327，AA 3:221",
+      "kind": "primary",
+      "url": "https://korpora.org/Kant/aa03/221.html"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "两滴水 · AA 3:217",
+      "kind": "primary",
+      "url": "https://korpora.org/Kant/aa03/217.html"
+    }
   },
   {
     "id": "locke-kant",
@@ -1574,30 +1579,40 @@
     "fromNode": "locke:work:essay:sec:book1-2-tabula-rasa",
     "toNode": "kant:work:pure-critique:sec:deduction",
     "type": "回应",
-    "note": "康德在《纯粹理性批判》先验演绎开篇（A86/B119）盛赞并批判洛克为“人类理解力的生理学”（仅追踪经验起源的事实问题 quid facti），指出经验发生学永远不能为先验范畴赢得客观普遍必然的合法性（法权问题 quid juris）。",
+    "note": "康德在先验演绎开头肯定洛克考察概念如何在经验中形成。即便能逐步追溯我们何时学会用一个概念，仍要另问，凭什么断定一切可能的经验对象都服从它？从获得概念的事实转向使用概念的权利，解释了康德为何还要为范畴写一篇演绎。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/kant/",
     "reference": {
-      "label": "康德《纯粹理性批判》A84–87 / B116–119（并参序言 Aix）对照洛克 EHU 1.2 & 2.1",
-      "kind": "primary"
+      "label": "康德论洛克 · A86–87 / B119，AA 3:100–101",
+      "kind": "primary",
+      "url": "https://korpora.org/Kant/aa03/100.html"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "事实与权利之分 · AA 3:99",
+      "kind": "primary",
+      "url": "https://korpora.org/Kant/aa03/099.html"
+    }
   },
   {
     "id": "berkeley-kant",
     "fromPerson": "berkeley",
     "toPerson": "kant",
     "fromNode": "berkeley:work:principles:sec:part1-1-33",
-    "toNode": "kant:work:pure-critique:sec:aesthetic",
+    "toNode": "kant:work:pure-critique:sec:refutation",
     "type": "回应",
-    "note": "为回击“先验观念论就是翻版贝克莱”的指责，康德在《纯粹理性批判》B 版“观念论的驳斥”（B274）及《未来形而上学导论》§13 严斥贝克莱为“独断观念论”，主张空间若被当成自在之物属性才必然沦为幻想，确立空间为先天直观形式方能确保外在物体的经验实在性。",
+    "note": "康德在《导论》附录回应初版书评，借与贝克莱的区别说明自己承认外部经验的实在性。到《纯粹理性批判》B274，他把自己所理解的贝克莱立场与笛卡尔式的怀疑分开。接下来从内在时间规定出发的反驳，主要对付后一种怀疑。读两端时，还须区分贝克莱自己的论证与康德对他的概括。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/kant/",
     "reference": {
-      "label": "康德《纯粹理性批判》B274、《未来形而上学导论》§13 注二–三（Ak. 4:289–293, 374–375）",
-      "kind": "primary"
+      "label": "康德《导论》附录 · AA 4:374",
+      "kind": "primary",
+      "url": "https://korpora.org/Kant/aa04/374.html"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "反驳观念论 · B274 起，AA 3:190",
+      "kind": "primary",
+      "url": "https://korpora.org/Kant/aa03/190.html"
+    }
   },
   {
     "id": "hume-kant",
@@ -1606,14 +1621,19 @@
     "fromNode": "hume:work:enquiry-understanding:sec:sec4-5",
     "toNode": "kant:work:pure-critique:sec:second-analogy",
     "type": "回应",
-    "note": "康德在《未来形而上学导论》序言中留下名言：正是大卫·休谟对因果必然性的质疑“打断了我的独断论迷梦”，直接催生了《纯粹理性批判》的先天综合判断与第二类比论证。",
+    "note": "休谟问，过去反复出现的先后，凭什么使我们预期下一次也如此？康德在《导论》序言明说休谟给了他提示。他在第二类比里改变了问题的方向。要把先后看见船的两个位置认作船本身的一次运动，是否已经得假定变化有规则？即使这个论证成立，哪一条规律支配眼前的事，仍要靠经验辨认。",
     "main": true,
     "source": "https://plato.stanford.edu/entries/kant-hume-causality/",
     "reference": {
-      "label": "康德《未来形而上学导论》序言 Ak. 4:260、《纯粹理性批判》B232–256",
-      "kind": "primary"
+      "label": "康德回顾休谟的提示 ·《导论》序言 AA 4:260",
+      "kind": "primary",
+      "url": "https://korpora.org/Kant/aa04/260.html"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "第二类比的船例 · A192 / B237，AA 3:169",
+      "kind": "primary",
+      "url": "https://korpora.org/Kant/aa03/169.html"
+    }
   },
   {
     "id": "rousseau-kant",
@@ -2758,14 +2778,19 @@
     "fromNode": "kant:work:judgment:sec:beautiful-taste",
     "toNode": "arendt:work:life-of-mind:sec:judging-kant",
     "type": "承接",
-    "note": "阿伦特晚年在新学院讲授《康德政治哲学讲义》，创造性地从《判断力批判》审美共通感与“设身处地为他人思考的宽广心胸”（§40）中提炼出其未竟的政治判断力理论。",
+    "note": "康德在《判断力批判》§40 要求判断者试着从别人的位置思考，同时保有自己的判断。阿伦特把这项要求带进政治领域，追问在立场不同的人之间怎样形成可以公开交流的意见。她生前未完成《精神生活》的判断卷。这里对读的是她留下的讲课材料，1982 年由贝纳整理出版。",
     "main": false,
     "source": "https://plato.stanford.edu/entries/arendt/",
     "reference": {
-      "label": "阿伦特《康德政治哲学讲义》（1970）与《精神生活》附录对照康德《判断力批判》§40（Ak. 5:293–296）",
-      "kind": "primary"
+      "label": "SEP · 阿伦特论判断与康德讲稿的版本",
+      "kind": "secondary",
+      "url": "https://plato.stanford.edu/entries/arendt/"
     },
-    "additionalReference": null
+    "additionalReference": {
+      "label": "康德《判断力批判》§40 · AA 5:294",
+      "kind": "primary",
+      "url": "https://korpora.org/Kant/aa05/294.html"
+    }
   },
   {
     "id": "sartre-beauvoir",
