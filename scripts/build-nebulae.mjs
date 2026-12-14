@@ -3,40 +3,74 @@ import sharp from "sharp";
 import { createGraph } from "../src/engine/graph-model.js";
 import { layoutStructure } from "../src/engine/layout-structure.js";
 
-// The spline passes through real stars. Local question mass swells the cloud,
-// while a narrowing interval separates clusters along longer spans.
-function pathsFor(band, graph, positions) {
-  const weights = new Map();
-  for (const id of band.themeIds) {
-    const owner = graph.nodes.get(id).personId;
-    weights.set(owner, (weights.get(owner) ?? 0) + 1);
+const segmentKey = (a, b) => a < b ? a + ":" + b : b + ":" + a;
+
+// Shared spans can run in opposite directions in different question paths.
+function indexSegments(bands) {
+  const segments = new Map();
+  for (const band of bands) {
+    for (const { via } of band.paths) {
+      for (let i = 1; i < via.length; i++) {
+        const key = segmentKey(via[i - 1], via[i]);
+        if (!segments.has(key)) segments.set(key, []);
+        const ids = segments.get(key);
+        if (!ids.includes(band.id)) ids.push(band.id);
+      }
+    }
   }
-  const anchors = new Set(band.paths.flatMap((path) => path.via));
+  return segments;
+}
+
+// Let the cloud widen around the people central to this question.
+function pathsFor(band, positions, segments) {
+  const core = new Set(band.coreIds);
+  const visits = new Map();
+  for (const { via } of band.paths) {
+    for (const id of via) visits.set(id, (visits.get(id) ?? 0) + 1);
+  }
   function knot(id, width) {
     const { x, y } = positions.get(id);
     let mass = 0;
-    for (const other of anchors) {
+    for (const other of core) {
       const p = positions.get(other);
-      mass += Math.sqrt(weights.get(other)) * Math.exp(-(square(x - p.x) + square(y - p.y)) / 15500);
+      mass += Math.exp(-(square(x - p.x) + square(y - p.y)) / 23000);
     }
-    return [x, y, width * (14 + 4.8 * mass), Math.sqrt(width) * (0.56 + 0.095 * mass)];
+    const density = 1 - Math.exp(-mass * 0.6);
+    return [x, y, width * (18 + 28 * density), Math.sqrt(width) * (0.47 + 0.57 * density)];
   }
   function tail([x, y, r], [a, b], id) {
     const distance = Math.max(1, Math.hypot(x - a, y - b));
-    const length = band.paths.filter((path) => path.via.includes(id)).length > 1 ? 27 : 106 + 1.15 * r;
+    const length = visits.get(id) > 1 ? 28 : 74 + 1.5 * r;
     return [x + ((x - a) * length) / distance, y + ((y - b) * length) / distance, r * 0.21, 0];
   }
   return band.paths.map(({ via, width }) => {
-    const points = via.map((id) => knot(id, width));
+    const points = via.map((id, i) => {
+      const point = knot(id, width);
+      if (!i || i === via.length - 1 || core.has(id) || visits.get(id) > 1) return point;
+      // Pull secondary bends toward the chord, keeping the star inside its cloud.
+      const a = positions.get(via[i - 1]);
+      const b = positions.get(via[i + 1]);
+      const dx = (a.x + b.x) / 2 - point[0];
+      const dy = (a.y + b.y) / 2 - point[1];
+      const pull = Math.min(0.65, 0.72 * point[2] / Math.max(1, Math.hypot(dx, dy)));
+      point[0] += pull * dx;
+      point[1] += pull * dy;
+      return point;
+    });
     const curve = [tail(points[0], points[1], via[0])];
     for (const [i, point] of points.entries()) {
       const [x, y, r, g] = point;
       if (i > 0) {
         const [a, b, s, f] = points[i - 1];
         const length = Math.hypot(x - a, y - b);
-        if (length > 116) {
-          const bend = 0.13 * Math.sin(x + y);
-          curve.push([(x + a) / 2 + (y - b) * bend, (y + b) / 2 - (x - a) * bend, (r + s) * 0.32, (g + f) * 0.36]);
+        const ids = segments.get(segmentKey(via[i - 1], via[i]));
+        if (ids.length > 1 || length > 190) {
+          const side = via[i - 1] < via[i] ? 1 : -1;
+          const bend = ids.length > 1
+            ? side * (2 * ids.indexOf(band.id) / (ids.length - 1) - 1) * Math.min(0.15, 24 / length)
+            : 0.09 * Math.sin(x + y);
+          curve.push([(x + a) / 2 + (y - b) * bend, (y + b) / 2 - (x - a) * bend,
+            (r + s) * (length > 190 ? 0.32 : 0.46), (g + f) * 0.42]);
         }
       }
       curve.push(point);
@@ -77,9 +111,25 @@ function field(x, y, r, n, decay) {
   return out;
 }
 // A shared, warped dust field gives different branches the same fine texture.
-function paintLayers(bands, graph, positions, frame) {
+function paintLayers(bands, positions, frame) {
+  const segments = indexSegments(bands);
   const { left, top, width: W, height: H, scale } = frame;
   const N = W * H;
+  // Preserve the turbulent margins, but keep the dust centered at each meeting.
+  const influence = new Float32Array(N);
+  const radius = 38 * scale;
+  for (const id of new Set(bands.flatMap(band => band.coreIds))) {
+    const { x, y } = positions.get(id);
+    const cx = (x - left) * scale;
+    const cy = (y - top) * scale;
+    for (let row = Math.floor(cy - radius); row <= cy + radius; row++) {
+      for (let col = Math.floor(cx - radius); col <= cx + radius; col++) {
+        const t = (square(col - cx) + square(row - cy)) / square(radius);
+        const i = row * W + col;
+        influence[i] = Math.max(influence[i], square(Math.max(0, 1 - t)));
+      }
+    }
+  }
   const step = 3,
     pad = 70,
     gw = Math.ceil((W / scale + 2 * pad) / step),
@@ -103,8 +153,9 @@ function paintLayers(bands, graph, positions, frame) {
       const g = field(y + 461 + 26 * b, x - 413 + 24 * a, 50, 6, 0.57);
       const h = field(u - 136, v + 485, 216, 4, 0.57);
       const fine = noise(x * 0.49, y * 0.49);
-      tx[j] = (x + 13 * ax + a * 8 + fine * 0.4 + pad - left - 60) / step;
-      ty[j] = (y + 12 * ay + b * 8 + noise(x * 0.6 + 86, y * 0.6) * 0.46 + pad - top - 100) / step;
+      const warp = 1 - 0.48 * influence[j];
+      tx[j] = (col / scale + pad + (13 * ax + a * 8) * warp + fine * 0.4) / step;
+      ty[j] = (row / scale + pad + (12 * ay + b * 8) * warp + noise(x * 0.6 + 86, y * 0.6) * 0.46) / step;
       light[j] = 0.98 * f + 0.62 * g + 0.15 * fine;
       dust[j] = 0.53 * h + 0.57 * g + 0.24 * b;
       tracer[j] = 0.71 * field(u + 11 * b, v + 14 * a, 28, 5, 0.55) + 0.46 * a + 0.09 * fine;
@@ -139,11 +190,11 @@ function paintLayers(bands, graph, positions, frame) {
       maxX = 0,
       minY = gh,
       maxY = 0;
-    for (const [ix, poly] of pathsFor(band, graph, positions).entries()) {
+    for (const [ix, poly] of pathsFor(band, positions, segments).entries()) {
       for (let [x, y, r, g, t] of sample(poly)) {
         const u = (x - left + pad) / step,
           v = (y - top + pad) / step;
-        r = (r / step) * (0.95 + 0.15 * Math.sin(22 * t + idx) + 0.075 * Math.sin(53 * t + ix));
+        r = (r / step) * (0.96 + 0.21 * Math.sin(13 * t + idx) + 0.09 * Math.sin(29 * t + ix));
         const h = 2.65 * r;
         const x0 = Math.max(0, Math.floor(u - h)),
           x1 = Math.min(gw, Math.ceil(u + h));
@@ -189,7 +240,7 @@ function paintLayers(bands, graph, positions, frame) {
           y = Math.floor(v),
           i = y * gw + x;
         const br = mix(mix(buf[i], buf[i + 1], u - x), mix(buf[i + gw], buf[i + gw + 1], u - x), v - y);
-        if (br < 0.003) continue;
+        if (br < 0.018) continue;
         const p = phase[i];
         const z = light[j],
           d = dust[j];
@@ -205,9 +256,11 @@ function paintLayers(bands, graph, positions, frame) {
           (0.33 + 0.67 * smooth(unit(1.16 + d * 1.12 + 0.15 * z))) *
           (0.45 + 0.55 * smooth(unit(1.21 + rift * 1.58)));
         const glow = br * (0.56 + 0.51 * Math.exp(z * 0.94) + 0.29 * rim) + 0.36 * ridge * face;
-        const signal = glow * scatter * (0.97 + 0.18 * Math.sin(p * 19 + idx * 14) + 0.08 * Math.cos(p * 48));
+        const signal = glow * Math.max(scatter, 0.48 * influence[j])
+          * (0.97 + 0.18 * Math.sin(p * 19 + idx * 14) + 0.08 * Math.cos(p * 48));
         const falloff = smooth(unit(Math.min(col - x0, x1 - col - 1, row - y0, y1 - row - 1) / (scale * 45)));
-        const l = Math.min(255, signal * 104) * falloff;
+        // Fade out the low-contrast skirt before encoding fine grain and stars.
+        const l = Math.min(255, signal * 104) * falloff * smooth(unit((br - 0.018) / 0.105));
         const grain = 1 + (rnd() - 0.5) * 0.12;
         const speck = rnd() < l * 0.00024 ? rnd() * Math.min(180, 1.5 * l) : 0;
         const white = Math.max(0, l / 103 - 0.96) * 0.21;
@@ -274,5 +327,5 @@ export function buildNebulae(data) {
   const width = Math.ceil((Math.max(...xs) + 200 - left) * scale);
   const height = Math.ceil((Math.max(...ys) + 200 - top) * scale);
   const frame = { left, top, width, height, scale };
-  return pack(paintLayers(data.nebulae, graph, positions, frame), frame);
+  return pack(paintLayers(data.nebulae, positions, frame), frame);
 }

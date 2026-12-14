@@ -3,16 +3,28 @@
     "id": "knowledge",
     "title": "认识",
     "color": "#7098ff",
-    "question": "我们凭什么相信自己知道？",
+    "coreIds": [
+      "bacon",
+      "popper",
+      "kuhn",
+      "peirce",
+      "sextus",
+      "descartes",
+      "locke",
+      "hume",
+      "kant",
+      "plato"
+    ],
     "paths": [
-      { "width": 1.06, "via": ["comte", "kuhn", "popper", "bacon"] },
-      { "width": 0.75, "via": ["popper", "dewey", "peirce"] },
-      { "width": 0.58, "via": ["dewey", "james", "peirce"] },
-      { "width": 0.54, "via": ["kuhn", "carnap", "quine", "ockham"] },
-      { "width": 0.62, "via": ["popper", "averroes", "plato", "protagoras", "socrates"] },
-      { "width": 1.13, "via": ["protagoras", "descartes", "sextus", "hume", "kant"] },
-      { "width": 0.69, "via": ["sextus", "montaigne"] },
-      { "width": 0.86, "via": ["hume", "berkeley", "locke", "voltaire"] }
+      { "width": 1.24, "via": ["comte", "bacon", "kuhn", "popper", "quine", "carnap"] },
+      { "width": 0.79, "via": ["quine", "ockham", "abelard", "peirce", "dewey", "james", "augustine"] },
+      { "width": 1.06, "via": ["augustine", "montaigne", "sextus", "locke", "hume", "kant"] },
+      { "width": 0.86, "via": ["descartes", "berkeley", "locke"] },
+      { "width": 0.65, "via": ["sextus", "voltaire", "mill"] },
+      { "width": 0.61, "via": ["russell", "wittgenstein", "carnap"] },
+      { "width": 0.64, "via": ["ghazali", "averroes", "anaxagoras", "plato"] },
+      { "width": 0.83, "via": ["plato", "socrates", "protagoras"] },
+      { "width": 0.61, "via": ["plato", "aristotle", "husserl", "descartes"] }
     ],
     "themeIds": [
       "comte:theme:three-stages",
@@ -70,22 +82,37 @@
       "democritus:theme:convention-reality",
       "vico:theme:verum-factum",
       "lenin:theme:hegelian-dialectics",
-      "althusser:theme:epistemological-break"
+      "althusser:theme:epistemological-break",
+      "augustine:theme:truth-certainty",
+      "ghazali:theme:skepticism-sufi-certainty",
+      "husserl:theme:epoche",
+      "pythagoras:theme:school-split-platonism",
+      "kant:theme:judgment-politics",
+      "husserl:theme:anti-psychologism",
+      "spinoza:theme:parallelism-knowledge",
+      "dewey:theme:democracy"
     ]
   },
   {
     "id": "language",
     "title": "语言",
     "color": "#61dbe7",
-    "question": "符号如何获得意义？",
+    "coreIds": [
+      "wittgenstein",
+      "russell",
+      "frege",
+      "peirce",
+      "saussure",
+      "derrida"
+    ],
     "paths": [
-      { "width": 1.05, "via": ["wittgenstein", "russell", "carnap", "quine", "ockham"] },
-      { "width": 1.14, "via": ["russell", "frege", "leibniz"] },
-      { "width": 0.88, "via": ["frege", "abelard", "ockham"] },
-      { "width": 0.58, "via": ["abelard", "derrida", "saussure", "lacan"] },
-      { "width": 0.96, "via": ["levi-strauss", "derrida", "saussure"] },
-      { "width": 0.52, "via": ["lacan", "foucault", "butler"] },
-      { "width": 0.55, "via": ["derrida", "heidegger", "gadamer"] }
+      { "width": 1.33, "via": ["wittgenstein", "russell", "frege", "peirce"] },
+      { "width": 0.96, "via": ["wittgenstein", "carnap", "quine", "ockham"] },
+      { "width": 0.74, "via": ["frege", "leibniz", "abelard", "boethius"] },
+      { "width": 0.65, "via": ["heidegger", "gadamer", "berkeley"] },
+      { "width": 1.12, "via": ["derrida", "saussure", "lacan"] },
+      { "width": 0.76, "via": ["saussure", "levi-strauss", "husserl", "merleau-ponty"] },
+      { "width": 0.53, "via": ["lacan", "butler", "foucault"] }
     ],
     "themeIds": [
       "peirce:theme:semiotics-fallibilism",
@@ -129,20 +156,31 @@
       "derrida:theme:logocentrism",
       "derrida:theme:differance",
       "butler:theme:speech-assembly-nonviolence",
-      "foucault:theme:knowledge"
+      "foucault:theme:knowledge",
+      "merleau-ponty:theme:expression-situated-freedom"
     ]
   },
   {
     "id": "being",
     "title": "存在",
     "color": "#e3b782",
-    "question": "存在意味着什么？",
+    "coreIds": [
+      "parmenides",
+      "heidegger",
+      "spinoza",
+      "deleuze",
+      "aristotle",
+      "avicenna",
+      "aquinas",
+      "scotus"
+    ],
     "paths": [
-      { "width": 1.09, "via": ["zeno-elea", "parmenides", "aristotle", "plato"] },
-      { "width": 0.86, "via": ["leibniz", "scotus", "avicenna", "aquinas"] },
-      { "width": 0.94, "via": ["avicenna", "aristotle", "heidegger", "brentano"] },
-      { "width": 0.65, "via": ["parmenides", "heidegger", "spinoza", "sartre"] },
-      { "width": 0.64, "via": ["sartre", "schopenhauer", "schelling", "hegel"] }
+      { "width": 1.09, "via": ["zeno-elea", "parmenides", "heidegger"] },
+      { "width": 1.19, "via": ["heidegger", "spinoza", "deleuze"] },
+      { "width": 1.08, "via": ["scotus", "avicenna", "plotinus", "plato", "aristotle"] },
+      { "width": 0.73, "via": ["leibniz", "frege", "quine", "scotus", "aquinas"] },
+      { "width": 0.66, "via": ["aristotle", "brentano", "descartes", "berkeley"] },
+      { "width": 0.76, "via": ["schopenhauer", "merleau-ponty", "sartre", "schelling", "hegel", "lukacs"] }
     ],
     "themeIds": [
       "peirce:theme:anti-cartesian-realism",
@@ -171,19 +209,33 @@
       "althusser:theme:self-criticism-aleatory",
       "lukacs:theme:social-being-ontology",
       "adorno:theme:negative-dialectics",
-      "sartre:theme:for-itself-freedom"
+      "sartre:theme:for-itself-freedom",
+      "berkeley:theme:immaterialism",
+      "plotinus:theme:the-one",
+      "deleuze:theme:difference-repetition",
+      "descartes:theme:doubt-cogito"
     ]
   },
   {
     "id": "transcendence",
     "title": "超越",
     "color": "#bf97ff",
-    "question": "有限的人如何理解无限？",
+    "coreIds": [
+      "plotinus",
+      "maimonides",
+      "aquinas",
+      "avicenna",
+      "anselm",
+      "augustine",
+      "pascal"
+    ],
     "paths": [
-      { "width": 1.14, "via": ["maimonides", "aquinas", "plotinus", "augustine", "anselm"] },
-      { "width": 0.83, "via": ["maimonides", "averroes", "ghazali", "boethius", "augustine"] },
-      { "width": 0.71, "via": ["augustine", "pascal", "kierkegaard"] },
-      { "width": 0.66, "via": ["plotinus", "pythagoras", "farabi", "avicenna"] }
+      { "width": 1.15, "via": ["maimonides", "aquinas", "avicenna", "anselm", "augustine", "pascal", "kierkegaard"] },
+      { "width": 0.96, "via": ["averroes", "aquinas", "plotinus", "farabi"] },
+      { "width": 0.66, "via": ["maimonides", "ghazali", "averroes"] },
+      { "width": 0.81, "via": ["avicenna", "scotus", "leibniz"] },
+      { "width": 0.54, "via": ["augustine", "descartes", "berkeley"] },
+      { "width": 0.62, "via": ["anselm", "boethius", "james"] }
     ],
     "themeIds": [
       "james:theme:religious-pluralism",
@@ -215,19 +267,35 @@
       "voltaire:theme:anti-optimism",
       "hume:theme:natural-religion",
       "fichte:theme:late-science-vocation",
-      "erasmus:theme:philosophy-of-christ"
+      "erasmus:theme:philosophy-of-christ",
+      "descartes:theme:clear-distinct-god",
+      "berkeley:theme:common-sense-god",
+      "boethius:theme:eternity-freewill",
+      "voltaire:theme:deism-public-critique"
     ]
   },
   {
     "id": "nature",
     "title": "生成",
     "color": "#61dab2",
-    "question": "万物如何生成和变化？",
+    "coreIds": [
+      "thales",
+      "anaximander",
+      "empedocles",
+      "anaxagoras",
+      "aristotle",
+      "heraclitus",
+      "deleuze",
+      "democritus",
+      "epicurus"
+    ],
     "paths": [
-      { "width": 1.14, "via": ["thales", "anaximander", "empedocles", "anaxagoras", "zeno-elea", "parmenides", "heraclitus", "deleuze"] },
-      { "width": 0.58, "via": ["anaxagoras", "aristotle"] },
-      { "width": 0.63, "via": ["heraclitus", "nietzsche", "schelling"] },
-      { "width": 0.76, "via": ["democritus", "epicurus", "lucretius"] }
+      { "width": 1.31, "via": ["thales", "anaximander", "empedocles", "pythagoras", "aristotle"] },
+      { "width": 0.96, "via": ["empedocles", "anaxagoras", "averroes", "ghazali"] },
+      { "width": 1.18, "via": ["parmenides", "heraclitus", "deleuze", "democritus", "epicurus", "lucretius"] },
+      { "width": 0.61, "via": ["zeno-elea", "parmenides"] },
+      { "width": 0.62, "via": ["lucretius", "zeno-citium", "marcus-aurelius"] },
+      { "width": 0.59, "via": ["epicurus", "hobbes"] }
     ],
     "themeIds": [
       "averroes:theme:causality-defense",
@@ -251,7 +319,6 @@
       "parmenides:theme:doxa-cosmology",
       "aristotle:theme:nature-soul",
       "descartes:theme:method-physics",
-      "kant:theme:judgment-politics",
       "schelling:theme:nature-identity",
       "heraclitus:theme:logos",
       "heraclitus:theme:flux-opposites",
@@ -272,11 +339,23 @@
     "id": "consciousness",
     "title": "意识",
     "color": "#f27e9b",
-    "question": "世界如何向我们显现？",
+    "coreIds": [
+      "avicenna",
+      "descartes",
+      "elisabeth",
+      "brentano",
+      "husserl",
+      "merleau-ponty",
+      "james",
+      "freud"
+    ],
     "paths": [
-      { "width": 1.1, "via": ["augustine", "descartes", "elisabeth", "merleau-ponty", "husserl", "brentano"] },
-      { "width": 0.67, "via": ["merleau-ponty", "hume", "berkeley"] },
-      { "width": 0.68, "via": ["husserl", "gadamer", "spinoza"] }
+      { "width": 1.19, "via": ["avicenna", "augustine", "descartes", "elisabeth", "merleau-ponty", "sartre"] },
+      { "width": 1.06, "via": ["aristotle", "brentano", "husserl", "merleau-ponty"] },
+      { "width": 0.81, "via": ["elisabeth", "berkeley", "locke", "hume", "kant"] },
+      { "width": 0.71, "via": ["dewey", "james", "leibniz", "avicenna"] },
+      { "width": 0.72, "via": ["husserl", "schopenhauer", "freud"] },
+      { "width": 0.57, "via": ["farabi", "plotinus", "avicenna", "aquinas"] }
     ],
     "themeIds": [
       "james:theme:stream-will-to-believe",
@@ -306,23 +385,40 @@
       "gadamer:theme:art-play-ontology",
       "lucretius:theme:perception",
       "zeno-citium:theme:impressions-passions",
-      "adorno:theme:aesthetic-theory"
+      "adorno:theme:aesthetic-theory",
+      "locke:theme:qualities-identity",
+      "sartre:theme:for-itself-freedom",
+      "kant:theme:transcendental-aesthetic",
+      "aristotle:theme:nature-soul",
+      "schopenhauer:theme:world-will-representation",
+      "freud:theme:unconscious"
     ]
   },
   {
     "id": "freedom",
     "title": "自由",
     "color": "#f2c879",
-    "question": "在怎样的条件下人是自由的？",
+    "coreIds": [
+      "augustine",
+      "spinoza",
+      "kant",
+      "rousseau",
+      "mill",
+      "fichte",
+      "schelling",
+      "hegel",
+      "sartre",
+      "beauvoir",
+      "epictetus"
+    ],
     "paths": [
-      { "width": 1.13, "via": ["spinoza", "sartre", "beauvoir"] },
-      { "width": 0.97, "via": ["sartre", "schelling", "fichte", "kant", "rousseau", "mill"] },
-      { "width": 0.76, "via": ["schelling", "hegel", "marx"] },
-      { "width": 0.6, "via": ["beauvoir", "marcuse"] },
-      { "width": 0.54, "via": ["scotus", "boethius", "anselm", "augustine"] },
-      { "width": 0.58, "via": ["hegel", "arendt", "rousseau"] },
-      { "width": 0.48, "via": ["arendt", "tocqueville", "machiavelli", "erasmus"] },
-      { "width": 0.68, "via": ["seneca", "epictetus", "lucretius"] }
+      { "width": 1.18, "via": ["sartre", "beauvoir", "schelling", "fichte", "kant", "rousseau", "wollstonecraft", "mill"] },
+      { "width": 0.83, "via": ["schelling", "hegel", "marx"] },
+      { "width": 0.71, "via": ["spinoza", "kant"] },
+      { "width": 0.75, "via": ["mill", "epicurus", "lucretius"] },
+      { "width": 0.76, "via": ["seneca", "epictetus"] },
+      { "width": 0.7, "via": ["scotus", "boethius", "anselm", "augustine"] },
+      { "width": 0.67, "via": ["hegel", "arendt", "tocqueville", "montesquieu", "machiavelli"] }
     ],
     "themeIds": [
       "scotus:theme:haecceitas-will",
@@ -351,20 +447,37 @@
       "sartre:theme:bad-faith",
       "beauvoir:theme:situated-freedom",
       "beauvoir:theme:ambiguity-ethics",
-      "beauvoir:theme:lived-gender-liberation"
+      "beauvoir:theme:lived-gender-liberation",
+      "epicurus:theme:atom-swerve",
+      "kierkegaard:theme:anxiety-despair",
+      "wollstonecraft:theme:marriage-independence",
+      "marcuse:theme:hegel-negative-dialectics",
+      "montesquieu:theme:separation-of-powers"
     ]
   },
   {
     "id": "self",
     "title": "自我",
     "color": "#8d87fe",
-    "question": "自我是如何形成的？",
+    "coreIds": [
+      "augustine",
+      "descartes",
+      "locke",
+      "hume",
+      "sartre",
+      "beauvoir",
+      "freud",
+      "lacan",
+      "butler"
+    ],
     "paths": [
-      { "width": 1.15, "via": ["lacan", "freud", "foucault", "butler", "beauvoir", "sartre", "nietzsche"] },
-      { "width": 0.69, "via": ["freud", "marcuse", "butler"] },
-      { "width": 0.64, "via": ["nietzsche", "heidegger"] },
-      { "width": 0.68, "via": ["kierkegaard", "pascal", "montaigne"] },
-      { "width": 0.78, "via": ["schelling", "hegel"] }
+      { "width": 1.06, "via": ["avicenna", "augustine", "descartes", "locke", "hume"] },
+      { "width": 0.67, "via": ["augustine", "montaigne", "pascal", "kierkegaard"] },
+      { "width": 0.66, "via": ["descartes", "husserl", "merleau-ponty", "sartre"] },
+      { "width": 1.09, "via": ["lacan", "freud", "nietzsche", "sartre", "beauvoir", "butler", "foucault"] },
+      { "width": 0.65, "via": ["freud", "marcuse", "foucault"] },
+      { "width": 0.56, "via": ["seneca", "epictetus", "marcus-aurelius"] },
+      { "width": 0.63, "via": ["butler", "althusser", "hegel", "fichte", "schelling"] }
     ],
     "themeIds": [
       "augustine:theme:inwardness-time",
@@ -376,7 +489,6 @@
       "hegel:theme:recognition-master-slave",
       "schelling:theme:identity-absolute",
       "deleuze:theme:immanence-rhizome",
-      "nietzsche:theme:tragedy-nihilism",
       "heidegger:theme:temporality",
       "rousseau:theme:natural-education",
       "marcus-aurelius:theme:spiritual-exercises",
@@ -384,7 +496,6 @@
       "freud:theme:unconscious",
       "freud:theme:drives-metapsychology",
       "freud:theme:psychic-apparatus",
-      "freud:theme:civilization",
       "lacan:theme:mirror-stage",
       "lacan:theme:real-object-a",
       "lacan:theme:sexuation-jouissance",
@@ -393,20 +504,43 @@
       "butler:theme:performativity",
       "butler:theme:subjection-materiality",
       "foucault:theme:conduct",
-      "foucault:theme:ethics"
+      "foucault:theme:ethics",
+      "descartes:theme:doubt-cogito",
+      "hume:theme:bundle-self",
+      "husserl:theme:intersubjectivity",
+      "fichte:theme:absolute-ego",
+      "merleau-ponty:theme:embodied-perception",
+      "avicenna:theme:flying-man",
+      "james:theme:stream-will-to-believe",
+      "seneca:theme:care-of-self-death",
+      "epictetus:theme:dichotomy-of-control",
+      "althusser:theme:isa-interpellation",
+      "nietzsche:theme:critique-metaphysics"
     ]
   },
   {
     "id": "good",
     "title": "幸福",
     "color": "#f79964",
-    "question": "怎样的生活值得过？",
+    "coreIds": [
+      "socrates",
+      "aristotle",
+      "epicurus",
+      "seneca",
+      "epictetus",
+      "marcus-aurelius",
+      "bentham",
+      "mill",
+      "schopenhauer",
+      "nietzsche"
+    ],
     "paths": [
-      { "width": 1.07, "via": ["bentham", "mill", "cicero", "seneca", "epicurus", "lucretius"] },
-      { "width": 0.99, "via": ["democritus", "epicurus", "epictetus", "marcus-aurelius"] },
-      { "width": 0.81, "via": ["cicero", "zeno-citium", "epictetus"] },
-      { "width": 0.68, "via": ["aristotle", "plato", "socrates", "protagoras"] },
-      { "width": 0.6, "via": ["nietzsche", "schopenhauer", "adorno"] }
+      { "width": 1.29, "via": ["democritus", "epicurus", "seneca", "zeno-citium", "epictetus", "marcus-aurelius"] },
+      { "width": 1.02, "via": ["lucretius", "epicurus", "mill", "bentham", "cicero"] },
+      { "width": 0.92, "via": ["aquinas", "plato", "aristotle", "socrates"] },
+      { "width": 0.87, "via": ["schopenhauer", "nietzsche", "freud"] },
+      { "width": 0.58, "via": ["montaigne", "sextus", "hume"] },
+      { "width": 0.57, "via": ["nietzsche", "beauvoir", "adorno"] }
     ],
     "themeIds": [
       "comte:theme:altruism-religion-humanity",
@@ -417,7 +551,6 @@
       "plato:theme:eros-soul",
       "socrates:theme:virtue-knowledge",
       "socrates:theme:socratic-problem-practice",
-      "protagoras:theme:civic-virtue",
       "boethius:theme:fortune-highest-good",
       "elisabeth:theme:virtue-adversity",
       "montaigne:theme:custom-tolerance",
@@ -425,7 +558,6 @@
       "sextus:theme:practical-life-disciplines",
       "hume:theme:sentiment-is-ought",
       "heraclitus:theme:soul-depth",
-      "nietzsche:theme:genealogy-morals",
       "nietzsche:theme:critique-metaphysics",
       "schopenhauer:theme:suffering-aesthetics-compassion",
       "schopenhauer:theme:compassion-ethics",
@@ -450,20 +582,34 @@
       "epictetus:theme:roles-providence",
       "marcus-aurelius:theme:inner-citadel-impressions",
       "marcus-aurelius:theme:cosmopolis",
-      "arendt:theme:banality-judgment",
-      "adorno:theme:damaged-life"
+      "adorno:theme:damaged-life",
+      "beauvoir:theme:ambiguity-ethics",
+      "foucault:theme:ethics",
+      "freud:theme:civilization",
+      "nietzsche:theme:tragedy-nihilism",
+      "epicurus:theme:canon-justice"
     ]
   },
   {
     "id": "justice",
     "title": "正义",
     "color": "#6dbdff",
-    "question": "共同生活的规则何以正当？",
+    "coreIds": [
+      "plato",
+      "rawls",
+      "rousseau",
+      "wollstonecraft",
+      "hobbes",
+      "grotius",
+      "kant",
+      "habermas"
+    ],
     "paths": [
-      { "width": 1.09, "via": ["locke", "rawls", "habermas", "arendt", "grotius", "cicero"] },
-      { "width": 0.97, "via": ["kant", "rawls", "rousseau", "wollstonecraft", "mill", "bentham"] },
-      { "width": 0.76, "via": ["voltaire", "rousseau", "hobbes", "grotius"] },
-      { "width": 0.65, "via": ["thomas-more", "erasmus"] }
+      { "width": 1.22, "via": ["kant", "rawls", "rousseau", "wollstonecraft", "hobbes", "grotius", "cicero"] },
+      { "width": 0.89, "via": ["mill", "bentham", "wollstonecraft", "habermas", "arendt"] },
+      { "width": 0.76, "via": ["locke", "voltaire", "rawls"] },
+      { "width": 0.68, "via": ["arendt", "thomas-more", "erasmus"] },
+      { "width": 0.82, "via": ["protagoras", "socrates", "plato", "farabi", "aristotle"] }
     ],
     "themeIds": [
       "plato:theme:justice-polis",
@@ -499,28 +645,42 @@
       "zeno-citium:theme:stoic-republic",
       "habermas:theme:discourse-democracy",
       "arendt:theme:rights-revolution",
-      "derrida:theme:justice-hospitality"
+      "derrida:theme:justice-hospitality",
+      "aquinas:theme:natural-law-virtue",
+      "aristotle:theme:politics-poetics",
+      "farabi:theme:virtuous-city",
+      "marcus-aurelius:theme:cosmopolis",
+      "arendt:theme:banality-judgment",
+      "bentham:theme:law-panopticon",
+      "protagoras:theme:civic-virtue",
+      "hobbes:theme:sovereign-contract"
     ]
   },
   {
     "id": "power",
     "title": "权力",
     "color": "#dc79d9",
-    "question": "支配如何塑造人的生活？",
+    "coreIds": [
+      "hobbes",
+      "machiavelli",
+      "montesquieu",
+      "tocqueville",
+      "arendt",
+      "marx",
+      "gramsci",
+      "foucault"
+    ],
     "paths": [
-      { "width": 0.81, "via": ["habermas", "arendt", "hobbes", "bentham"] },
-      { "width": 1.04, "via": ["arendt", "tocqueville", "montesquieu", "machiavelli", "guicciardini"] },
-      { "width": 0.75, "via": ["machiavelli", "thomas-more", "gramsci"] },
-      { "width": 1.07, "via": ["adorno", "lukacs", "lenin", "gramsci", "althusser"] },
-      { "width": 0.87, "via": ["althusser", "marcuse", "butler", "foucault"] }
+      { "width": 1.16, "via": ["hobbes", "tocqueville", "montesquieu", "machiavelli", "guicciardini"] },
+      { "width": 0.92, "via": ["rousseau", "habermas", "arendt", "tocqueville"] },
+      { "width": 1.08, "via": ["butler", "foucault", "althusser", "gramsci", "lenin", "engels", "marx"] },
+      { "width": 0.81, "via": ["foucault", "marcuse", "adorno", "lukacs", "marx"] },
+      { "width": 0.63, "via": ["marx", "hegel", "arendt"] }
     ],
     "themeIds": [
       "dewey:theme:public",
       "ockham:theme:church-state-rights",
-      "aristotle:theme:politics-poetics",
-      "farabi:theme:virtuous-city",
       "elisabeth:theme:statecraft-toleration",
-      "bentham:theme:law-panopticon",
       "hobbes:theme:sovereign-contract",
       "hobbes:theme:religion-commonwealth",
       "tocqueville:theme:equality-tyranny",
@@ -545,26 +705,37 @@
       "butler:theme:precarious-life",
       "foucault:theme:prison",
       "foucault:theme:sexuality",
-      "foucault:theme:government"
+      "foucault:theme:government",
+      "marx:theme:state-emancipation",
+      "engels:theme:working-class-state",
+      "nietzsche:theme:genealogy-morals",
+      "hegel:theme:recognition-master-slave",
+      "rousseau:theme:general-will",
+      "marx:theme:capital-fetishism"
     ]
   },
   {
     "id": "history",
     "title": "历史",
     "color": "#75d9ce",
-    "question": "人如何创造自己的历史？",
+    "coreIds": [
+      "vico",
+      "hegel",
+      "marx",
+      "lukacs",
+      "gramsci"
+    ],
     "paths": [
-      { "width": 1.11, "via": ["habermas", "hegel", "marx", "lukacs"] },
-      { "width": 1.06, "via": ["vico", "marx", "engels", "lenin", "gramsci"] },
-      { "width": 0.72, "via": ["lukacs", "althusser", "gramsci"] },
-      { "width": 0.54, "via": ["vico", "tocqueville", "montesquieu", "guicciardini"] }
+      { "width": 1.25, "via": ["vico", "marx", "lukacs", "hegel", "adorno"] },
+      { "width": 0.98, "via": ["marx", "engels", "lenin", "gramsci"] },
+      { "width": 0.71, "via": ["hegel", "habermas", "vico"] },
+      { "width": 0.68, "via": ["vico", "montesquieu", "guicciardini"] },
+      { "width": 0.63, "via": ["gramsci", "althusser", "foucault"] },
+      { "width": 0.62, "via": ["comte", "popper"] }
     ],
     "themeIds": [
       "comte:theme:social-statics-dynamics",
       "popper:theme:open-society",
-      "dewey:theme:democracy",
-      "pythagoras:theme:school-split-platonism",
-      "voltaire:theme:deism-public-critique",
       "hegel:theme:world-history",
       "gadamer:theme:prejudice-tradition",
       "gadamer:theme:fusion-horizons",
@@ -588,9 +759,12 @@
       "althusser:theme:structural-causality",
       "lukacs:theme:totality",
       "lukacs:theme:aesthetics-ontology",
-      "marcuse:theme:hegel-negative-dialectics",
-      "levi-strauss:theme:kinship-exchange",
-      "sartre:theme:dialectical-reason"
+      "sartre:theme:dialectical-reason",
+      "adorno:theme:dialectic-enlightenment",
+      "foucault:theme:knowledge",
+      "levi-strauss:theme:savage-mind",
+      "habermas:theme:public-sphere",
+      "levi-strauss:theme:kinship-exchange"
     ]
   }
 ]

@@ -191,8 +191,8 @@ function validateNebulae(nebulae, people, ownerByNode) {
   const width = rule("a positive width", value => Number.isFinite(value) && value > 0);
   const path = shape({ width, via: list(id, { nonempty: true }) });
   list(shape({
-    id, title: text, color, question: text, paths: list(path, { nonempty: true }),
-    themeIds: list(text, { nonempty: true }),
+    id, title: text, color, paths: list(path, { nonempty: true }),
+    themeIds: list(text, { nonempty: true }), coreIds: list(id, { nonempty: true }),
   }), { nonempty: true })(nebulae, "nebulae.json");
   unique(nebulae.map(band => band.id), "nebula ids");
   const themes = new Set(people.flatMap(person => person.themes.map(theme => theme.id)));
@@ -200,6 +200,8 @@ function validateNebulae(nebulae, people, ownerByNode) {
   for (const band of nebulae) {
     references(band.themeIds, themes, band.id + ".themeIds");
     const members = new Set(band.themeIds.map(id => ownerByNode.get(id)));
+    const onPath = new Set(band.paths.flatMap(path => path.via));
+    references(band.coreIds, onPath, band.id + ".coreIds");
     for (const { via } of band.paths) {
       assert(via.length >= 2, band.id + ": a path needs two or more anchors");
       references(via, members, band.id + ".via");

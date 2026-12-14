@@ -456,9 +456,8 @@ export function createHud({ graph, state, actions }) {
 
   function nav(container, items, handler) {
     const buttons = new Map();
-    for (const { id, title, color, question } of items) {
+    for (const { id, title, color } of items) {
       const control = button(title, "era-chip", () => handler(id));
-      if (question) control.setAttribute("aria-description", question);
       if (color) control.style.setProperty("--era", color);
       buttons.set(id, control);
       container.append(control);

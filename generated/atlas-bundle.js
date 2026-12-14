@@ -56741,412 +56741,412 @@ window.philosophyAtlasData = {
     "structure": {
       "overviewTargets": {
         "comte": {
-          "x": 44,
-          "y": 182
+          "x": 95,
+          "y": 401
         },
         "bacon": {
-          "x": 108,
-          "y": 120
-        },
-        "popper": {
-          "x": 184,
-          "y": 151
-        },
-        "kuhn": {
-          "x": 144,
-          "y": 207
-        },
-        "james": {
-          "x": 208,
-          "y": 29
-        },
-        "dewey": {
-          "x": 278,
-          "y": 84
-        },
-        "peirce": {
-          "x": 311,
-          "y": 21
-        },
-        "russell": {
-          "x": 29,
-          "y": 324
-        },
-        "frege": {
-          "x": 97,
-          "y": 379
-        },
-        "leibniz": {
-          "x": 95,
-          "y": 459
-        },
-        "wittgenstein": {
-          "x": 6,
-          "y": 406
-        },
-        "carnap": {
-          "x": 77,
-          "y": 253
-        },
-        "quine": {
-          "x": 141,
-          "y": 284
-        },
-        "ockham": {
-          "x": 188,
-          "y": 331
-        },
-        "abelard": {
-          "x": 167,
-          "y": 410
-        },
-        "scotus": {
-          "x": 251,
-          "y": 376
-        },
-        "maimonides": {
-          "x": 257,
-          "y": 229
-        },
-        "aquinas": {
-          "x": 325,
-          "y": 250
-        },
-        "avicenna": {
-          "x": 339,
-          "y": 326
-        },
-        "averroes": {
-          "x": 320,
-          "y": 160
-        },
-        "ghazali": {
-          "x": 390,
-          "y": 172
-        },
-        "thales": {
-          "x": 65,
-          "y": 566
-        },
-        "anaximander": {
-          "x": 157,
-          "y": 529
-        },
-        "empedocles": {
-          "x": 216,
-          "y": 582
-        },
-        "anaxagoras": {
-          "x": 278,
-          "y": 512
-        },
-        "pythagoras": {
-          "x": 409,
-          "y": 268
-        },
-        "zeno-elea": {
-          "x": 405,
-          "y": 530
-        },
-        "parmenides": {
-          "x": 482,
-          "y": 499
-        },
-        "aristotle": {
-          "x": 475,
+          "x": 15,
           "y": 407
         },
-        "farabi": {
-          "x": 410,
-          "y": 366
+        "popper": {
+          "x": 93,
+          "y": 309
         },
-        "plato": {
-          "x": 474,
-          "y": 314
+        "kuhn": {
+          "x": 3,
+          "y": 268
         },
-        "plotinus": {
-          "x": 490,
-          "y": 237
+        "james": {
+          "x": 389,
+          "y": 113
         },
-        "socrates": {
-          "x": 565,
-          "y": 331
+        "dewey": {
+          "x": 391,
+          "y": 0
         },
-        "protagoras": {
-          "x": 570,
-          "y": 262
+        "peirce": {
+          "x": 308,
+          "y": 48
         },
-        "boethius": {
-          "x": 462,
-          "y": 125
+        "russell": {
+          "x": 116,
+          "y": 48
         },
-        "anselm": {
-          "x": 517,
-          "y": 57
+        "frege": {
+          "x": 197,
+          "y": 112
         },
-        "augustine": {
-          "x": 554,
-          "y": 151
-        },
-        "descartes": {
-          "x": 641,
-          "y": 171
-        },
-        "elisabeth": {
-          "x": 686,
-          "y": 229
-        },
-        "montaigne": {
-          "x": 690,
-          "y": 50
-        },
-        "sextus": {
-          "x": 742,
-          "y": 111
-        },
-        "pascal": {
-          "x": 623,
-          "y": 67
-        },
-        "kierkegaard": {
-          "x": 586,
-          "y": 3
-        },
-        "berkeley": {
-          "x": 849,
-          "y": 41
-        },
-        "locke": {
-          "x": 913,
-          "y": 90
-        },
-        "voltaire": {
-          "x": 1000,
-          "y": 35
-        },
-        "hume": {
-          "x": 817,
-          "y": 170
-        },
-        "kant": {
-          "x": 896,
-          "y": 219
-        },
-        "fichte": {
-          "x": 842,
-          "y": 274
-        },
-        "hegel": {
-          "x": 984,
-          "y": 337
-        },
-        "schelling": {
-          "x": 903,
-          "y": 341
-        },
-        "spinoza": {
-          "x": 668,
-          "y": 516
-        },
-        "heraclitus": {
-          "x": 535,
-          "y": 592
-        },
-        "deleuze": {
-          "x": 590,
-          "y": 535
-        },
-        "nietzsche": {
-          "x": 733,
-          "y": 414
-        },
-        "schopenhauer": {
-          "x": 805,
-          "y": 386
-        },
-        "heidegger": {
-          "x": 548,
-          "y": 436
-        },
-        "brentano": {
-          "x": 633,
-          "y": 361
-        },
-        "husserl": {
-          "x": 697,
-          "y": 325
-        },
-        "merleau-ponty": {
-          "x": 760,
-          "y": 287
-        },
-        "gadamer": {
-          "x": 634,
-          "y": 461
-        },
-        "rawls": {
-          "x": 982,
-          "y": 190
-        },
-        "rousseau": {
-          "x": 1055,
-          "y": 141
-        },
-        "wollstonecraft": {
-          "x": 1125,
-          "y": 77
-        },
-        "mill": {
-          "x": 1204,
+        "leibniz": {
+          "x": 282,
           "y": 132
         },
-        "bentham": {
-          "x": 1268,
-          "y": 81
+        "wittgenstein": {
+          "x": 7,
+          "y": 111
         },
-        "hobbes": {
-          "x": 1151,
-          "y": 184
+        "carnap": {
+          "x": 98,
+          "y": 162
         },
-        "grotius": {
-          "x": 1212,
-          "y": 249
-        },
-        "cicero": {
-          "x": 1295,
-          "y": 267
-        },
-        "tocqueville": {
-          "x": 1257,
-          "y": 324
-        },
-        "montesquieu": {
-          "x": 1320,
-          "y": 393
-        },
-        "machiavelli": {
-          "x": 1379,
-          "y": 471
-        },
-        "guicciardini": {
-          "x": 1464,
-          "y": 419
-        },
-        "erasmus": {
-          "x": 1363,
-          "y": 584
-        },
-        "thomas-more": {
-          "x": 1265,
-          "y": 540
-        },
-        "epicurus": {
-          "x": 1401,
-          "y": 136
-        },
-        "democritus": {
-          "x": 1368,
-          "y": 59
-        },
-        "lucretius": {
-          "x": 1467,
-          "y": 110
-        },
-        "seneca": {
-          "x": 1327,
-          "y": 193
-        },
-        "zeno-citium": {
-          "x": 1393,
-          "y": 275
-        },
-        "epictetus": {
-          "x": 1442,
+        "quine": {
+          "x": 148,
           "y": 218
         },
-        "marcus-aurelius": {
-          "x": 1469,
-          "y": 308
+        "ockham": {
+          "x": 220,
+          "y": 285
         },
-        "habermas": {
-          "x": 1044,
-          "y": 244
+        "abelard": {
+          "x": 264,
+          "y": 213
         },
-        "arendt": {
-          "x": 1115,
-          "y": 266
+        "scotus": {
+          "x": 303,
+          "y": 305
         },
-        "vico": {
-          "x": 1114,
-          "y": 362
+        "maimonides": {
+          "x": 275,
+          "y": 474
         },
-        "marx": {
-          "x": 1048,
-          "y": 402
+        "aquinas": {
+          "x": 278,
+          "y": 395
         },
-        "engels": {
-          "x": 1151,
-          "y": 437
+        "avicenna": {
+          "x": 366,
+          "y": 381
         },
-        "lenin": {
-          "x": 1108,
-          "y": 497
+        "averroes": {
+          "x": 186,
+          "y": 424
         },
-        "gramsci": {
-          "x": 1160,
-          "y": 608
+        "ghazali": {
+          "x": 115,
+          "y": 502
         },
-        "althusser": {
-          "x": 1046,
-          "y": 657
+        "thales": {
+          "x": 11,
+          "y": 538
         },
-        "lukacs": {
-          "x": 1009,
-          "y": 480
+        "anaximander": {
+          "x": 57,
+          "y": 665
         },
-        "adorno": {
-          "x": 932,
-          "y": 427
+        "empedocles": {
+          "x": 168,
+          "y": 704
         },
-        "marcuse": {
-          "x": 824,
-          "y": 650
+        "anaxagoras": {
+          "x": 181,
+          "y": 595
         },
-        "freud": {
-          "x": 696,
-          "y": 683
+        "pythagoras": {
+          "x": 266,
+          "y": 624
         },
-        "lacan": {
-          "x": 566,
-          "y": 684
+        "zeno-elea": {
+          "x": 630,
+          "y": 44
         },
-        "saussure": {
-          "x": 436,
-          "y": 662
+        "parmenides": {
+          "x": 750,
+          "y": 90
         },
-        "levi-strauss": {
-          "x": 335,
-          "y": 686
-        },
-        "derrida": {
-          "x": 364,
-          "y": 601
-        },
-        "sartre": {
-          "x": 772,
-          "y": 486
-        },
-        "beauvoir": {
-          "x": 843,
-          "y": 497
-        },
-        "butler": {
-          "x": 842,
+        "aristotle": {
+          "x": 449,
           "y": 565
         },
+        "farabi": {
+          "x": 353,
+          "y": 621
+        },
+        "plato": {
+          "x": 358,
+          "y": 545
+        },
+        "plotinus": {
+          "x": 356,
+          "y": 470
+        },
+        "socrates": {
+          "x": 424,
+          "y": 631
+        },
+        "protagoras": {
+          "x": 538,
+          "y": 640
+        },
+        "boethius": {
+          "x": 441,
+          "y": 231
+        },
+        "anselm": {
+          "x": 413,
+          "y": 306
+        },
+        "augustine": {
+          "x": 518,
+          "y": 313
+        },
+        "descartes": {
+          "x": 594,
+          "y": 382
+        },
+        "elisabeth": {
+          "x": 688,
+          "y": 416
+        },
+        "montaigne": {
+          "x": 584,
+          "y": 228
+        },
+        "sextus": {
+          "x": 671,
+          "y": 239
+        },
+        "pascal": {
+          "x": 514,
+          "y": 156
+        },
+        "kierkegaard": {
+          "x": 520,
+          "y": 64
+        },
+        "berkeley": {
+          "x": 617,
+          "y": 312
+        },
+        "locke": {
+          "x": 698,
+          "y": 331
+        },
+        "voltaire": {
+          "x": 797,
+          "y": 276
+        },
+        "hume": {
+          "x": 837,
+          "y": 375
+        },
+        "kant": {
+          "x": 941,
+          "y": 391
+        },
+        "fichte": {
+          "x": 1051,
+          "y": 406
+        },
+        "hegel": {
+          "x": 1143,
+          "y": 478
+        },
+        "schelling": {
+          "x": 1049,
+          "y": 489
+        },
+        "spinoza": {
+          "x": 828,
+          "y": 155
+        },
+        "heraclitus": {
+          "x": 833,
+          "y": 21
+        },
+        "deleuze": {
+          "x": 904,
+          "y": 83
+        },
+        "nietzsche": {
+          "x": 843,
+          "y": 579
+        },
+        "schopenhauer": {
+          "x": 756,
+          "y": 593
+        },
+        "heidegger": {
+          "x": 701,
+          "y": 165
+        },
+        "brentano": {
+          "x": 553,
+          "y": 482
+        },
+        "husserl": {
+          "x": 643,
+          "y": 506
+        },
+        "merleau-ponty": {
+          "x": 736,
+          "y": 521
+        },
+        "gadamer": {
+          "x": 616,
+          "y": 146
+        },
+        "rawls": {
+          "x": 1003,
+          "y": 305
+        },
+        "rousseau": {
+          "x": 1093,
+          "y": 287
+        },
+        "wollstonecraft": {
+          "x": 1193,
+          "y": 275
+        },
+        "mill": {
+          "x": 1059,
+          "y": 201
+        },
+        "bentham": {
+          "x": 1161,
+          "y": 184
+        },
+        "hobbes": {
+          "x": 1303,
+          "y": 246
+        },
+        "grotius": {
+          "x": 1372,
+          "y": 184
+        },
+        "cicero": {
+          "x": 1294,
+          "y": 152
+        },
+        "tocqueville": {
+          "x": 1386,
+          "y": 365
+        },
+        "montesquieu": {
+          "x": 1479,
+          "y": 422
+        },
+        "machiavelli": {
+          "x": 1460,
+          "y": 529
+        },
+        "guicciardini": {
+          "x": 1469,
+          "y": 665
+        },
+        "erasmus": {
+          "x": 1478,
+          "y": 251
+        },
+        "thomas-more": {
+          "x": 1455,
+          "y": 327
+        },
+        "epicurus": {
+          "x": 1076,
+          "y": 111
+        },
+        "democritus": {
+          "x": 985,
+          "y": 52
+        },
+        "lucretius": {
+          "x": 1097,
+          "y": 18
+        },
+        "seneca": {
+          "x": 1200,
+          "y": 91
+        },
+        "zeno-citium": {
+          "x": 1337,
+          "y": 39
+        },
+        "epictetus": {
+          "x": 1441,
+          "y": 17
+        },
+        "marcus-aurelius": {
+          "x": 1477,
+          "y": 112
+        },
+        "habermas": {
+          "x": 1166,
+          "y": 364
+        },
+        "arendt": {
+          "x": 1275,
+          "y": 377
+        },
+        "vico": {
+          "x": 1327,
+          "y": 477
+        },
+        "marx": {
+          "x": 1239,
+          "y": 535
+        },
+        "engels": {
+          "x": 1334,
+          "y": 595
+        },
+        "lenin": {
+          "x": 1268,
+          "y": 643
+        },
+        "gramsci": {
+          "x": 1175,
+          "y": 710
+        },
+        "althusser": {
+          "x": 1084,
+          "y": 678
+        },
+        "lukacs": {
+          "x": 1166,
+          "y": 600
+        },
+        "adorno": {
+          "x": 1087,
+          "y": 561
+        },
+        "marcuse": {
+          "x": 917,
+          "y": 670
+        },
+        "freud": {
+          "x": 819,
+          "y": 697
+        },
+        "lacan": {
+          "x": 738,
+          "y": 682
+        },
+        "saussure": {
+          "x": 643,
+          "y": 688
+        },
+        "levi-strauss": {
+          "x": 658,
+          "y": 589
+        },
+        "derrida": {
+          "x": 553,
+          "y": 712
+        },
+        "sartre": {
+          "x": 820,
+          "y": 493
+        },
+        "beauvoir": {
+          "x": 913,
+          "y": 527
+        },
+        "butler": {
+          "x": 976,
+          "y": 596
+        },
         "foucault": {
-          "x": 767,
-          "y": 574
+          "x": 1005,
+          "y": 703
         }
       }
     },
@@ -57262,76 +57262,101 @@ window.philosophyAtlasData = {
       "id": "knowledge",
       "title": "认识",
       "color": "#7098ff",
-      "question": "我们凭什么相信自己知道？",
+      "coreIds": [
+        "bacon",
+        "popper",
+        "kuhn",
+        "peirce",
+        "sextus",
+        "descartes",
+        "locke",
+        "hume",
+        "kant",
+        "plato"
+      ],
       "paths": [
+        {
+          "width": 1.24,
+          "via": [
+            "comte",
+            "bacon",
+            "kuhn",
+            "popper",
+            "quine",
+            "carnap"
+          ]
+        },
+        {
+          "width": 0.79,
+          "via": [
+            "quine",
+            "ockham",
+            "abelard",
+            "peirce",
+            "dewey",
+            "james",
+            "augustine"
+          ]
+        },
         {
           "width": 1.06,
           "via": [
-            "comte",
-            "kuhn",
-            "popper",
-            "bacon"
-          ]
-        },
-        {
-          "width": 0.75,
-          "via": [
-            "popper",
-            "dewey",
-            "peirce"
-          ]
-        },
-        {
-          "width": 0.58,
-          "via": [
-            "dewey",
-            "james",
-            "peirce"
-          ]
-        },
-        {
-          "width": 0.54,
-          "via": [
-            "kuhn",
-            "carnap",
-            "quine",
-            "ockham"
-          ]
-        },
-        {
-          "width": 0.62,
-          "via": [
-            "popper",
-            "averroes",
-            "plato",
-            "protagoras",
-            "socrates"
-          ]
-        },
-        {
-          "width": 1.13,
-          "via": [
-            "protagoras",
-            "descartes",
+            "augustine",
+            "montaigne",
             "sextus",
+            "locke",
             "hume",
             "kant"
           ]
         },
         {
-          "width": 0.69,
+          "width": 0.86,
           "via": [
-            "sextus",
-            "montaigne"
+            "descartes",
+            "berkeley",
+            "locke"
           ]
         },
         {
-          "width": 0.86,
+          "width": 0.65,
           "via": [
-            "hume",
-            "berkeley",
-            "locke",
-            "voltaire"
+            "sextus",
+            "voltaire",
+            "mill"
+          ]
+        },
+        {
+          "width": 0.61,
+          "via": [
+            "russell",
+            "wittgenstein",
+            "carnap"
+          ]
+        },
+        {
+          "width": 0.64,
+          "via": [
+            "ghazali",
+            "averroes",
+            "anaxagoras",
+            "plato"
+          ]
+        },
+        {
+          "width": 0.83,
+          "via": [
+            "plato",
+            "socrates",
+            "protagoras"
+          ]
+        },
+        {
+          "width": 0.61,
+          "via": [
+            "plato",
+            "aristotle",
+            "husserl",
+            "descartes"
           ]
         }
       ],
@@ -57391,72 +57416,88 @@ window.philosophyAtlasData = {
         "democritus:theme:convention-reality",
         "vico:theme:verum-factum",
         "lenin:theme:hegelian-dialectics",
-        "althusser:theme:epistemological-break"
+        "althusser:theme:epistemological-break",
+        "augustine:theme:truth-certainty",
+        "ghazali:theme:skepticism-sufi-certainty",
+        "husserl:theme:epoche",
+        "pythagoras:theme:school-split-platonism",
+        "kant:theme:judgment-politics",
+        "husserl:theme:anti-psychologism",
+        "spinoza:theme:parallelism-knowledge",
+        "dewey:theme:democracy"
       ]
     },
     {
       "id": "language",
       "title": "语言",
       "color": "#61dbe7",
-      "question": "符号如何获得意义？",
+      "coreIds": [
+        "wittgenstein",
+        "russell",
+        "frege",
+        "peirce",
+        "saussure",
+        "derrida"
+      ],
       "paths": [
         {
-          "width": 1.05,
+          "width": 1.33,
           "via": [
             "wittgenstein",
             "russell",
+            "frege",
+            "peirce"
+          ]
+        },
+        {
+          "width": 0.96,
+          "via": [
+            "wittgenstein",
             "carnap",
             "quine",
             "ockham"
           ]
         },
         {
-          "width": 1.14,
+          "width": 0.74,
           "via": [
-            "russell",
             "frege",
-            "leibniz"
+            "leibniz",
+            "abelard",
+            "boethius"
           ]
         },
         {
-          "width": 0.88,
+          "width": 0.65,
           "via": [
-            "frege",
-            "abelard",
-            "ockham"
+            "heidegger",
+            "gadamer",
+            "berkeley"
           ]
         },
         {
-          "width": 0.58,
+          "width": 1.12,
           "via": [
-            "abelard",
             "derrida",
             "saussure",
             "lacan"
           ]
         },
         {
-          "width": 0.96,
+          "width": 0.76,
           "via": [
+            "saussure",
             "levi-strauss",
-            "derrida",
-            "saussure"
+            "husserl",
+            "merleau-ponty"
           ]
         },
         {
-          "width": 0.52,
+          "width": 0.53,
           "via": [
             "lacan",
-            "foucault",
-            "butler"
-          ]
-        },
-        {
-          "width": 0.55,
-          "via": [
-            "derrida",
-            "heidegger",
-            "gadamer"
+            "butler",
+            "foucault"
           ]
         }
       ],
@@ -57502,58 +57543,79 @@ window.philosophyAtlasData = {
         "derrida:theme:logocentrism",
         "derrida:theme:differance",
         "butler:theme:speech-assembly-nonviolence",
-        "foucault:theme:knowledge"
+        "foucault:theme:knowledge",
+        "merleau-ponty:theme:expression-situated-freedom"
       ]
     },
     {
       "id": "being",
       "title": "存在",
       "color": "#e3b782",
-      "question": "存在意味着什么？",
+      "coreIds": [
+        "parmenides",
+        "heidegger",
+        "spinoza",
+        "deleuze",
+        "aristotle",
+        "avicenna",
+        "aquinas",
+        "scotus"
+      ],
       "paths": [
         {
           "width": 1.09,
           "via": [
             "zeno-elea",
             "parmenides",
-            "aristotle",
-            "plato"
+            "heidegger"
           ]
         },
         {
-          "width": 0.86,
+          "width": 1.19,
           "via": [
-            "leibniz",
+            "heidegger",
+            "spinoza",
+            "deleuze"
+          ]
+        },
+        {
+          "width": 1.08,
+          "via": [
             "scotus",
             "avicenna",
+            "plotinus",
+            "plato",
+            "aristotle"
+          ]
+        },
+        {
+          "width": 0.73,
+          "via": [
+            "leibniz",
+            "frege",
+            "quine",
+            "scotus",
             "aquinas"
           ]
         },
         {
-          "width": 0.94,
+          "width": 0.66,
           "via": [
-            "avicenna",
             "aristotle",
-            "heidegger",
-            "brentano"
+            "brentano",
+            "descartes",
+            "berkeley"
           ]
         },
         {
-          "width": 0.65,
+          "width": 0.76,
           "via": [
-            "parmenides",
-            "heidegger",
-            "spinoza",
-            "sartre"
-          ]
-        },
-        {
-          "width": 0.64,
-          "via": [
-            "sartre",
             "schopenhauer",
+            "merleau-ponty",
+            "sartre",
             "schelling",
-            "hegel"
+            "hegel",
+            "lukacs"
           ]
         }
       ],
@@ -57584,50 +57646,78 @@ window.philosophyAtlasData = {
         "althusser:theme:self-criticism-aleatory",
         "lukacs:theme:social-being-ontology",
         "adorno:theme:negative-dialectics",
-        "sartre:theme:for-itself-freedom"
+        "sartre:theme:for-itself-freedom",
+        "berkeley:theme:immaterialism",
+        "plotinus:theme:the-one",
+        "deleuze:theme:difference-repetition",
+        "descartes:theme:doubt-cogito"
       ]
     },
     {
       "id": "transcendence",
       "title": "超越",
       "color": "#bf97ff",
-      "question": "有限的人如何理解无限？",
+      "coreIds": [
+        "plotinus",
+        "maimonides",
+        "aquinas",
+        "avicenna",
+        "anselm",
+        "augustine",
+        "pascal"
+      ],
       "paths": [
         {
-          "width": 1.14,
+          "width": 1.15,
           "via": [
             "maimonides",
             "aquinas",
-            "plotinus",
-            "augustine",
-            "anselm"
-          ]
-        },
-        {
-          "width": 0.83,
-          "via": [
-            "maimonides",
-            "averroes",
-            "ghazali",
-            "boethius",
-            "augustine"
-          ]
-        },
-        {
-          "width": 0.71,
-          "via": [
+            "avicenna",
+            "anselm",
             "augustine",
             "pascal",
             "kierkegaard"
           ]
         },
         {
+          "width": 0.96,
+          "via": [
+            "averroes",
+            "aquinas",
+            "plotinus",
+            "farabi"
+          ]
+        },
+        {
           "width": 0.66,
           "via": [
-            "plotinus",
-            "pythagoras",
-            "farabi",
-            "avicenna"
+            "maimonides",
+            "ghazali",
+            "averroes"
+          ]
+        },
+        {
+          "width": 0.81,
+          "via": [
+            "avicenna",
+            "scotus",
+            "leibniz"
+          ]
+        },
+        {
+          "width": 0.54,
+          "via": [
+            "augustine",
+            "descartes",
+            "berkeley"
+          ]
+        },
+        {
+          "width": 0.62,
+          "via": [
+            "anselm",
+            "boethius",
+            "james"
           ]
         }
       ],
@@ -57661,49 +57751,79 @@ window.philosophyAtlasData = {
         "voltaire:theme:anti-optimism",
         "hume:theme:natural-religion",
         "fichte:theme:late-science-vocation",
-        "erasmus:theme:philosophy-of-christ"
+        "erasmus:theme:philosophy-of-christ",
+        "descartes:theme:clear-distinct-god",
+        "berkeley:theme:common-sense-god",
+        "boethius:theme:eternity-freewill",
+        "voltaire:theme:deism-public-critique"
       ]
     },
     {
       "id": "nature",
       "title": "生成",
       "color": "#61dab2",
-      "question": "万物如何生成和变化？",
+      "coreIds": [
+        "thales",
+        "anaximander",
+        "empedocles",
+        "anaxagoras",
+        "aristotle",
+        "heraclitus",
+        "deleuze",
+        "democritus",
+        "epicurus"
+      ],
       "paths": [
         {
-          "width": 1.14,
+          "width": 1.31,
           "via": [
             "thales",
             "anaximander",
             "empedocles",
-            "anaxagoras",
-            "zeno-elea",
-            "parmenides",
-            "heraclitus",
-            "deleuze"
-          ]
-        },
-        {
-          "width": 0.58,
-          "via": [
-            "anaxagoras",
+            "pythagoras",
             "aristotle"
           ]
         },
         {
-          "width": 0.63,
+          "width": 0.96,
           "via": [
-            "heraclitus",
-            "nietzsche",
-            "schelling"
+            "empedocles",
+            "anaxagoras",
+            "averroes",
+            "ghazali"
           ]
         },
         {
-          "width": 0.76,
+          "width": 1.18,
           "via": [
+            "parmenides",
+            "heraclitus",
+            "deleuze",
             "democritus",
             "epicurus",
             "lucretius"
+          ]
+        },
+        {
+          "width": 0.61,
+          "via": [
+            "zeno-elea",
+            "parmenides"
+          ]
+        },
+        {
+          "width": 0.62,
+          "via": [
+            "lucretius",
+            "zeno-citium",
+            "marcus-aurelius"
+          ]
+        },
+        {
+          "width": 0.59,
+          "via": [
+            "epicurus",
+            "hobbes"
           ]
         }
       ],
@@ -57729,7 +57849,6 @@ window.philosophyAtlasData = {
         "parmenides:theme:doxa-cosmology",
         "aristotle:theme:nature-soul",
         "descartes:theme:method-physics",
-        "kant:theme:judgment-politics",
         "schelling:theme:nature-identity",
         "heraclitus:theme:logos",
         "heraclitus:theme:flux-opposites",
@@ -57750,33 +57869,71 @@ window.philosophyAtlasData = {
       "id": "consciousness",
       "title": "意识",
       "color": "#f27e9b",
-      "question": "世界如何向我们显现？",
+      "coreIds": [
+        "avicenna",
+        "descartes",
+        "elisabeth",
+        "brentano",
+        "husserl",
+        "merleau-ponty",
+        "james",
+        "freud"
+      ],
       "paths": [
         {
-          "width": 1.1,
+          "width": 1.19,
           "via": [
+            "avicenna",
             "augustine",
             "descartes",
             "elisabeth",
             "merleau-ponty",
-            "husserl",
-            "brentano"
+            "sartre"
           ]
         },
         {
-          "width": 0.67,
+          "width": 1.06,
           "via": [
-            "merleau-ponty",
+            "aristotle",
+            "brentano",
+            "husserl",
+            "merleau-ponty"
+          ]
+        },
+        {
+          "width": 0.81,
+          "via": [
+            "elisabeth",
+            "berkeley",
+            "locke",
             "hume",
-            "berkeley"
+            "kant"
           ]
         },
         {
-          "width": 0.68,
+          "width": 0.71,
+          "via": [
+            "dewey",
+            "james",
+            "leibniz",
+            "avicenna"
+          ]
+        },
+        {
+          "width": 0.72,
           "via": [
             "husserl",
-            "gadamer",
-            "spinoza"
+            "schopenhauer",
+            "freud"
+          ]
+        },
+        {
+          "width": 0.57,
+          "via": [
+            "farabi",
+            "plotinus",
+            "avicenna",
+            "aquinas"
           ]
         }
       ],
@@ -57808,36 +57965,48 @@ window.philosophyAtlasData = {
         "gadamer:theme:art-play-ontology",
         "lucretius:theme:perception",
         "zeno-citium:theme:impressions-passions",
-        "adorno:theme:aesthetic-theory"
+        "adorno:theme:aesthetic-theory",
+        "locke:theme:qualities-identity",
+        "sartre:theme:for-itself-freedom",
+        "kant:theme:transcendental-aesthetic",
+        "aristotle:theme:nature-soul",
+        "schopenhauer:theme:world-will-representation",
+        "freud:theme:unconscious"
       ]
     },
     {
       "id": "freedom",
       "title": "自由",
       "color": "#f2c879",
-      "question": "在怎样的条件下人是自由的？",
+      "coreIds": [
+        "augustine",
+        "spinoza",
+        "kant",
+        "rousseau",
+        "mill",
+        "fichte",
+        "schelling",
+        "hegel",
+        "sartre",
+        "beauvoir",
+        "epictetus"
+      ],
       "paths": [
         {
-          "width": 1.13,
-          "via": [
-            "spinoza",
-            "sartre",
-            "beauvoir"
-          ]
-        },
-        {
-          "width": 0.97,
+          "width": 1.18,
           "via": [
             "sartre",
+            "beauvoir",
             "schelling",
             "fichte",
             "kant",
             "rousseau",
+            "wollstonecraft",
             "mill"
           ]
         },
         {
-          "width": 0.76,
+          "width": 0.83,
           "via": [
             "schelling",
             "hegel",
@@ -57845,14 +58014,29 @@ window.philosophyAtlasData = {
           ]
         },
         {
-          "width": 0.6,
+          "width": 0.71,
           "via": [
-            "beauvoir",
-            "marcuse"
+            "spinoza",
+            "kant"
           ]
         },
         {
-          "width": 0.54,
+          "width": 0.75,
+          "via": [
+            "mill",
+            "epicurus",
+            "lucretius"
+          ]
+        },
+        {
+          "width": 0.76,
+          "via": [
+            "seneca",
+            "epictetus"
+          ]
+        },
+        {
+          "width": 0.7,
           "via": [
             "scotus",
             "boethius",
@@ -57861,28 +58045,13 @@ window.philosophyAtlasData = {
           ]
         },
         {
-          "width": 0.58,
+          "width": 0.67,
           "via": [
             "hegel",
             "arendt",
-            "rousseau"
-          ]
-        },
-        {
-          "width": 0.48,
-          "via": [
-            "arendt",
             "tocqueville",
-            "machiavelli",
-            "erasmus"
-          ]
-        },
-        {
-          "width": 0.68,
-          "via": [
-            "seneca",
-            "epictetus",
-            "lucretius"
+            "montesquieu",
+            "machiavelli"
           ]
         }
       ],
@@ -57913,55 +58082,94 @@ window.philosophyAtlasData = {
         "sartre:theme:bad-faith",
         "beauvoir:theme:situated-freedom",
         "beauvoir:theme:ambiguity-ethics",
-        "beauvoir:theme:lived-gender-liberation"
+        "beauvoir:theme:lived-gender-liberation",
+        "epicurus:theme:atom-swerve",
+        "kierkegaard:theme:anxiety-despair",
+        "wollstonecraft:theme:marriage-independence",
+        "marcuse:theme:hegel-negative-dialectics",
+        "montesquieu:theme:separation-of-powers"
       ]
     },
     {
       "id": "self",
       "title": "自我",
       "color": "#8d87fe",
-      "question": "自我是如何形成的？",
+      "coreIds": [
+        "augustine",
+        "descartes",
+        "locke",
+        "hume",
+        "sartre",
+        "beauvoir",
+        "freud",
+        "lacan",
+        "butler"
+      ],
       "paths": [
         {
-          "width": 1.15,
+          "width": 1.06,
+          "via": [
+            "avicenna",
+            "augustine",
+            "descartes",
+            "locke",
+            "hume"
+          ]
+        },
+        {
+          "width": 0.67,
+          "via": [
+            "augustine",
+            "montaigne",
+            "pascal",
+            "kierkegaard"
+          ]
+        },
+        {
+          "width": 0.66,
+          "via": [
+            "descartes",
+            "husserl",
+            "merleau-ponty",
+            "sartre"
+          ]
+        },
+        {
+          "width": 1.09,
           "via": [
             "lacan",
             "freud",
-            "foucault",
-            "butler",
-            "beauvoir",
+            "nietzsche",
             "sartre",
-            "nietzsche"
+            "beauvoir",
+            "butler",
+            "foucault"
           ]
         },
         {
-          "width": 0.69,
+          "width": 0.65,
           "via": [
             "freud",
             "marcuse",
-            "butler"
+            "foucault"
           ]
         },
         {
-          "width": 0.64,
+          "width": 0.56,
           "via": [
-            "nietzsche",
-            "heidegger"
+            "seneca",
+            "epictetus",
+            "marcus-aurelius"
           ]
         },
         {
-          "width": 0.68,
+          "width": 0.63,
           "via": [
-            "kierkegaard",
-            "pascal",
-            "montaigne"
-          ]
-        },
-        {
-          "width": 0.78,
-          "via": [
-            "schelling",
-            "hegel"
+            "butler",
+            "althusser",
+            "hegel",
+            "fichte",
+            "schelling"
           ]
         }
       ],
@@ -57975,7 +58183,6 @@ window.philosophyAtlasData = {
         "hegel:theme:recognition-master-slave",
         "schelling:theme:identity-absolute",
         "deleuze:theme:immanence-rhizome",
-        "nietzsche:theme:tragedy-nihilism",
         "heidegger:theme:temporality",
         "rousseau:theme:natural-education",
         "marcus-aurelius:theme:spiritual-exercises",
@@ -57983,7 +58190,6 @@ window.philosophyAtlasData = {
         "freud:theme:unconscious",
         "freud:theme:drives-metapsychology",
         "freud:theme:psychic-apparatus",
-        "freud:theme:civilization",
         "lacan:theme:mirror-stage",
         "lacan:theme:real-object-a",
         "lacan:theme:sexuation-jouissance",
@@ -57992,57 +58198,88 @@ window.philosophyAtlasData = {
         "butler:theme:performativity",
         "butler:theme:subjection-materiality",
         "foucault:theme:conduct",
-        "foucault:theme:ethics"
+        "foucault:theme:ethics",
+        "descartes:theme:doubt-cogito",
+        "hume:theme:bundle-self",
+        "husserl:theme:intersubjectivity",
+        "fichte:theme:absolute-ego",
+        "merleau-ponty:theme:embodied-perception",
+        "avicenna:theme:flying-man",
+        "james:theme:stream-will-to-believe",
+        "seneca:theme:care-of-self-death",
+        "epictetus:theme:dichotomy-of-control",
+        "althusser:theme:isa-interpellation",
+        "nietzsche:theme:critique-metaphysics"
       ]
     },
     {
       "id": "good",
       "title": "幸福",
       "color": "#f79964",
-      "question": "怎样的生活值得过？",
+      "coreIds": [
+        "socrates",
+        "aristotle",
+        "epicurus",
+        "seneca",
+        "epictetus",
+        "marcus-aurelius",
+        "bentham",
+        "mill",
+        "schopenhauer",
+        "nietzsche"
+      ],
       "paths": [
         {
-          "width": 1.07,
-          "via": [
-            "bentham",
-            "mill",
-            "cicero",
-            "seneca",
-            "epicurus",
-            "lucretius"
-          ]
-        },
-        {
-          "width": 0.99,
+          "width": 1.29,
           "via": [
             "democritus",
             "epicurus",
+            "seneca",
+            "zeno-citium",
             "epictetus",
             "marcus-aurelius"
           ]
         },
         {
-          "width": 0.81,
+          "width": 1.02,
           "via": [
-            "cicero",
-            "zeno-citium",
-            "epictetus"
+            "lucretius",
+            "epicurus",
+            "mill",
+            "bentham",
+            "cicero"
           ]
         },
         {
-          "width": 0.68,
+          "width": 0.92,
           "via": [
-            "aristotle",
+            "aquinas",
             "plato",
-            "socrates",
-            "protagoras"
+            "aristotle",
+            "socrates"
           ]
         },
         {
-          "width": 0.6,
+          "width": 0.87,
+          "via": [
+            "schopenhauer",
+            "nietzsche",
+            "freud"
+          ]
+        },
+        {
+          "width": 0.58,
+          "via": [
+            "montaigne",
+            "sextus",
+            "hume"
+          ]
+        },
+        {
+          "width": 0.57,
           "via": [
             "nietzsche",
-            "schopenhauer",
+            "beauvoir",
             "adorno"
           ]
         }
@@ -58056,7 +58293,6 @@ window.philosophyAtlasData = {
         "plato:theme:eros-soul",
         "socrates:theme:virtue-knowledge",
         "socrates:theme:socratic-problem-practice",
-        "protagoras:theme:civic-virtue",
         "boethius:theme:fortune-highest-good",
         "elisabeth:theme:virtue-adversity",
         "montaigne:theme:custom-tolerance",
@@ -58064,7 +58300,6 @@ window.philosophyAtlasData = {
         "sextus:theme:practical-life-disciplines",
         "hume:theme:sentiment-is-ought",
         "heraclitus:theme:soul-depth",
-        "nietzsche:theme:genealogy-morals",
         "nietzsche:theme:critique-metaphysics",
         "schopenhauer:theme:suffering-aesthetics-compassion",
         "schopenhauer:theme:compassion-ethics",
@@ -58089,52 +58324,75 @@ window.philosophyAtlasData = {
         "epictetus:theme:roles-providence",
         "marcus-aurelius:theme:inner-citadel-impressions",
         "marcus-aurelius:theme:cosmopolis",
-        "arendt:theme:banality-judgment",
-        "adorno:theme:damaged-life"
+        "adorno:theme:damaged-life",
+        "beauvoir:theme:ambiguity-ethics",
+        "foucault:theme:ethics",
+        "freud:theme:civilization",
+        "nietzsche:theme:tragedy-nihilism",
+        "epicurus:theme:canon-justice"
       ]
     },
     {
       "id": "justice",
       "title": "正义",
       "color": "#6dbdff",
-      "question": "共同生活的规则何以正当？",
+      "coreIds": [
+        "plato",
+        "rawls",
+        "rousseau",
+        "wollstonecraft",
+        "hobbes",
+        "grotius",
+        "kant",
+        "habermas"
+      ],
       "paths": [
         {
-          "width": 1.09,
-          "via": [
-            "locke",
-            "rawls",
-            "habermas",
-            "arendt",
-            "grotius",
-            "cicero"
-          ]
-        },
-        {
-          "width": 0.97,
+          "width": 1.22,
           "via": [
             "kant",
             "rawls",
             "rousseau",
             "wollstonecraft",
+            "hobbes",
+            "grotius",
+            "cicero"
+          ]
+        },
+        {
+          "width": 0.89,
+          "via": [
             "mill",
-            "bentham"
+            "bentham",
+            "wollstonecraft",
+            "habermas",
+            "arendt"
           ]
         },
         {
           "width": 0.76,
           "via": [
+            "locke",
             "voltaire",
-            "rousseau",
-            "hobbes",
-            "grotius"
+            "rawls"
           ]
         },
         {
-          "width": 0.65,
+          "width": 0.68,
           "via": [
+            "arendt",
             "thomas-more",
             "erasmus"
+          ]
+        },
+        {
+          "width": 0.82,
+          "via": [
+            "protagoras",
+            "socrates",
+            "plato",
+            "farabi",
+            "aristotle"
           ]
         }
       ],
@@ -58172,28 +58430,36 @@ window.philosophyAtlasData = {
         "zeno-citium:theme:stoic-republic",
         "habermas:theme:discourse-democracy",
         "arendt:theme:rights-revolution",
-        "derrida:theme:justice-hospitality"
+        "derrida:theme:justice-hospitality",
+        "aquinas:theme:natural-law-virtue",
+        "aristotle:theme:politics-poetics",
+        "farabi:theme:virtuous-city",
+        "marcus-aurelius:theme:cosmopolis",
+        "arendt:theme:banality-judgment",
+        "bentham:theme:law-panopticon",
+        "protagoras:theme:civic-virtue",
+        "hobbes:theme:sovereign-contract"
       ]
     },
     {
       "id": "power",
       "title": "权力",
       "color": "#dc79d9",
-      "question": "支配如何塑造人的生活？",
+      "coreIds": [
+        "hobbes",
+        "machiavelli",
+        "montesquieu",
+        "tocqueville",
+        "arendt",
+        "marx",
+        "gramsci",
+        "foucault"
+      ],
       "paths": [
         {
-          "width": 0.81,
+          "width": 1.16,
           "via": [
-            "habermas",
-            "arendt",
             "hobbes",
-            "bentham"
-          ]
-        },
-        {
-          "width": 1.04,
-          "via": [
-            "arendt",
             "tocqueville",
             "montesquieu",
             "machiavelli",
@@ -58201,40 +58467,49 @@ window.philosophyAtlasData = {
           ]
         },
         {
-          "width": 0.75,
+          "width": 0.92,
           "via": [
-            "machiavelli",
-            "thomas-more",
-            "gramsci"
+            "rousseau",
+            "habermas",
+            "arendt",
+            "tocqueville"
           ]
         },
         {
-          "width": 1.07,
+          "width": 1.08,
           "via": [
+            "butler",
+            "foucault",
+            "althusser",
+            "gramsci",
+            "lenin",
+            "engels",
+            "marx"
+          ]
+        },
+        {
+          "width": 0.81,
+          "via": [
+            "foucault",
+            "marcuse",
             "adorno",
             "lukacs",
-            "lenin",
-            "gramsci",
-            "althusser"
+            "marx"
           ]
         },
         {
-          "width": 0.87,
+          "width": 0.63,
           "via": [
-            "althusser",
-            "marcuse",
-            "butler",
-            "foucault"
+            "marx",
+            "hegel",
+            "arendt"
           ]
         }
       ],
       "themeIds": [
         "dewey:theme:public",
         "ockham:theme:church-state-rights",
-        "aristotle:theme:politics-poetics",
-        "farabi:theme:virtuous-city",
         "elisabeth:theme:statecraft-toleration",
-        "bentham:theme:law-panopticon",
         "hobbes:theme:sovereign-contract",
         "hobbes:theme:religion-commonwealth",
         "tocqueville:theme:equality-tyranny",
@@ -58259,28 +58534,40 @@ window.philosophyAtlasData = {
         "butler:theme:precarious-life",
         "foucault:theme:prison",
         "foucault:theme:sexuality",
-        "foucault:theme:government"
+        "foucault:theme:government",
+        "marx:theme:state-emancipation",
+        "engels:theme:working-class-state",
+        "nietzsche:theme:genealogy-morals",
+        "hegel:theme:recognition-master-slave",
+        "rousseau:theme:general-will",
+        "marx:theme:capital-fetishism"
       ]
     },
     {
       "id": "history",
       "title": "历史",
       "color": "#75d9ce",
-      "question": "人如何创造自己的历史？",
+      "coreIds": [
+        "vico",
+        "hegel",
+        "marx",
+        "lukacs",
+        "gramsci"
+      ],
       "paths": [
         {
-          "width": 1.11,
+          "width": 1.25,
           "via": [
-            "habermas",
-            "hegel",
+            "vico",
             "marx",
-            "lukacs"
+            "lukacs",
+            "hegel",
+            "adorno"
           ]
         },
         {
-          "width": 1.06,
+          "width": 0.98,
           "via": [
-            "vico",
             "marx",
             "engels",
             "lenin",
@@ -58288,29 +58575,40 @@ window.philosophyAtlasData = {
           ]
         },
         {
-          "width": 0.72,
+          "width": 0.71,
           "via": [
-            "lukacs",
-            "althusser",
-            "gramsci"
+            "hegel",
+            "habermas",
+            "vico"
           ]
         },
         {
-          "width": 0.54,
+          "width": 0.68,
           "via": [
             "vico",
-            "tocqueville",
             "montesquieu",
             "guicciardini"
+          ]
+        },
+        {
+          "width": 0.63,
+          "via": [
+            "gramsci",
+            "althusser",
+            "foucault"
+          ]
+        },
+        {
+          "width": 0.62,
+          "via": [
+            "comte",
+            "popper"
           ]
         }
       ],
       "themeIds": [
         "comte:theme:social-statics-dynamics",
         "popper:theme:open-society",
-        "dewey:theme:democracy",
-        "pythagoras:theme:school-split-platonism",
-        "voltaire:theme:deism-public-critique",
         "hegel:theme:world-history",
         "gadamer:theme:prejudice-tradition",
         "gadamer:theme:fusion-horizons",
@@ -58334,1122 +58632,1285 @@ window.philosophyAtlasData = {
         "althusser:theme:structural-causality",
         "lukacs:theme:totality",
         "lukacs:theme:aesthetics-ontology",
-        "marcuse:theme:hegel-negative-dialectics",
-        "levi-strauss:theme:kinship-exchange",
-        "sartre:theme:dialectical-reason"
+        "sartre:theme:dialectical-reason",
+        "adorno:theme:dialectic-enlightenment",
+        "foucault:theme:knowledge",
+        "levi-strauss:theme:savage-mind",
+        "habermas:theme:public-sphere",
+        "levi-strauss:theme:kinship-exchange"
       ]
     }
   ],
   "nebulaAtlas": {
-    "left": -194,
-    "top": -197,
-    "width": 2795,
-    "height": 1625,
+    "left": -197,
+    "top": -200,
+    "width": 2814,
+    "height": 1668,
     "scale": 1.5,
     "tile": 96,
-    "columns": 33,
+    "columns": 35,
     "sprites": {
-      "self": {
+      "good": {
         "start": 0,
         "origins": [
-          297260,
-          297356,
-          565580,
-          565676,
-          565772,
-          833996,
-          834092,
-          834188,
-          834284,
-          834380,
-          1102316,
-          1102412,
-          1102508,
-          1102604,
-          1907660,
-          1907756,
-          1907852,
-          1907948,
-          1908044,
-          2175596,
-          2175692,
-          2175788,
-          2175884,
-          2175980,
-          2176076,
-          2176172,
-          2176268,
-          2176364,
-          2176460,
-          2443724,
-          2443820,
-          2443916,
-          2444012,
-          2444108,
-          2444204,
-          2444300,
-          2444396,
-          2444492,
-          2444588,
-          2712044,
-          2712140,
-          2712236,
-          2712332,
-          2712428,
-          2712524,
-          2712620,
-          2712716,
-          2712812,
-          2980748,
-          2980844,
-          2980940,
-          2981036,
-          2981132,
-          3248780,
-          3248876,
-          3248972,
-          3249068,
-          3249164,
-          3249260,
-          3249356,
-          3249452,
-          3517004,
-          3517100,
-          3517196,
-          3517292,
-          3517388,
-          3517484,
-          3517580,
-          3517676,
-          3517772,
-          3785324,
-          3785420,
-          3785516,
-          3785612,
-          3785708,
-          3785804,
-          3785900,
-          3785996,
-          4053932,
-          4054028,
-          4054124
-        ]
-      },
-      "freedom": {
-        "start": 81,
-        "origins": [
-          724919,
-          725015,
-          726359,
-          993143,
-          993239,
-          993335,
-          994007,
-          994103,
-          994199,
-          994295,
-          994391,
-          994487,
-          994679,
-          1261367,
-          1261463,
-          1261559,
-          1261655,
-          1262039,
-          1262135,
-          1262231,
-          1262327,
-          1262423,
-          1262519,
-          1262615,
-          1262711,
-          1262807,
-          1262903,
-          1262999,
-          1263095,
-          1529591,
-          1529687,
-          1529783,
-          1529879,
-          1529975,
-          1530071,
-          1530263,
-          1530359,
-          1530455,
-          1530551,
-          1530647,
-          1530743,
-          1530839,
-          1530935,
-          1531031,
-          1531127,
-          1531223,
-          1531319,
-          1531415,
-          1797815,
-          1797911,
-          1798007,
-          1798295,
-          1798391,
-          1798583,
-          1798679,
-          1798775,
-          1798871,
-          1798967,
-          1799063,
-          1799159,
-          1799255,
-          1799351,
-          1799447,
-          1799543,
-          2066135,
-          2066231,
-          2066903,
-          2066999,
-          2067095,
-          2067191,
-          2067287,
-          2067383,
-          2067479,
-          2067575,
-          2067671,
-          2067767,
-          2334359,
-          2334455,
-          2335127,
-          2335223,
-          2335319,
-          2335415,
-          2335511,
-          2335607,
-          2335703,
-          2335991,
-          2336087,
-          2336183,
-          2602679,
-          2602775,
-          2603255,
-          2603351,
-          2603447,
-          2603543,
-          2603639,
-          2603735,
-          2603831,
-          2603927,
-          2604023,
-          2604119,
-          2604407,
-          2604503,
-          2871479,
-          2871575,
-          2871671,
-          2871767,
-          2871863,
-          2871959,
-          2872055,
-          2872151,
-          2872343,
-          2872439,
-          2872727,
-          2872823,
-          3139895,
-          3139991,
-          3140087,
-          3140183,
-          3140279,
-          3140375,
-          3141047,
-          3141143,
-          3408503,
-          3408599,
-          3408695,
-          3409367,
-          3676823,
-          3676919,
-          3945239
+          271993,
+          272089,
+          541849,
+          541945,
+          542041,
+          542137,
+          542233,
+          542329,
+          542425,
+          542521,
+          542617,
+          542713,
+          542809,
+          811993,
+          812089,
+          812185,
+          812281,
+          812377,
+          812473,
+          812569,
+          812665,
+          812761,
+          812857,
+          812953,
+          1082233,
+          1082329,
+          1082425,
+          1082521,
+          1082617,
+          1082713,
+          1082809,
+          1082905,
+          1083001,
+          1083097,
+          1083193,
+          1352473,
+          1352569,
+          1352665,
+          1352761,
+          1352857,
+          1352953,
+          1353049,
+          1353145,
+          1353241,
+          1353337,
+          1621849,
+          1621945,
+          1622041,
+          1622137,
+          1622617,
+          1622713,
+          1622809,
+          1622905,
+          1623001,
+          1623097,
+          1623193,
+          1623289,
+          1623385,
+          1623481,
+          1892185,
+          1892281,
+          1892377,
+          1892761,
+          1892857,
+          1892953,
+          1893049,
+          2161753,
+          2161849,
+          2162521,
+          2162617,
+          2162713,
+          2431897,
+          2431993,
+          2432089,
+          2432761,
+          2432857,
+          2702137,
+          2702233,
+          2702329,
+          2972281,
+          2972377,
+          2972473,
+          2972569,
+          2972857,
+          2972953,
+          2973049,
+          2973145,
+          2973241,
+          2973337,
+          2973433,
+          2973529,
+          3242425,
+          3242521,
+          3242617,
+          3242713,
+          3242905,
+          3243001,
+          3243097,
+          3243193,
+          3243289,
+          3243481,
+          3243577,
+          3243673,
+          3512665,
+          3512761,
+          3512857,
+          3513241,
+          3513337,
+          3513433,
+          3782809,
+          3782905,
+          3783385,
+          3783481,
+          3783577,
+          4053625
         ]
       },
       "nature": {
-        "start": 210,
+        "start": 115,
         "origins": [
-          513657,
-          513753,
-          513849,
-          781977,
-          782073,
-          782169,
-          782265,
-          1050297,
-          1050393,
-          1050489,
-          1050585,
-          1050681,
-          1050777,
-          1318713,
-          1318809,
-          1318905,
-          1319001,
-          1587129,
-          1854681,
-          1854777,
-          1854873,
-          2122233,
-          2122329,
-          2122425,
-          2122521,
-          2122809,
-          2122905,
-          2123001,
-          2123097,
-          2390169,
-          2390265,
-          2390361,
-          2390457,
-          2390553,
-          2390649,
-          2390745,
-          2390841,
-          2390937,
-          2391033,
-          2391129,
-          2391225,
-          2391321,
-          2658297,
-          2658393,
-          2658489,
-          2658585,
-          2658681,
-          2658777,
-          2658873,
-          2658969,
-          2659065,
-          2659161,
-          2659257,
-          2659353,
-          2659449,
-          2926521,
-          2926617,
-          2926713,
-          2926809,
-          2926905,
-          2927001,
-          2927097,
-          2927193,
-          2927289,
-          2927385,
-          2927481,
-          2927577,
-          2927673,
-          3194841,
-          3194937,
-          3195033,
-          3195129,
-          3195225,
-          3195321,
-          3195417,
-          3195513,
-          3195609,
-          3195705,
-          3195801,
-          3195897,
-          3463257,
-          3463353,
-          3463449,
-          3463545,
-          3463641,
-          3463737,
-          3463929,
-          3464025,
-          3464121,
-          3464217
-        ]
-      },
-      "justice": {
-        "start": 300,
-        "origins": [
-          387400,
-          387496,
-          655528,
-          655624,
-          655720,
-          655816,
-          655912,
-          656008,
-          656104,
-          656200,
-          656296,
-          656392,
-          923848,
-          923944,
-          924040,
-          924136,
-          924232,
-          924328,
-          924424,
-          924520,
-          924616,
-          1192168,
-          1192264,
-          1192360,
-          1192456,
-          1192552,
-          1192648,
-          1192744,
-          1192840,
-          1192936,
-          1460392,
-          1460488,
-          1460584,
-          1460680,
-          1460776,
-          1460872,
-          1460968,
-          1461064,
-          1461160,
-          1461256,
-          1728712,
-          1728808,
-          1728904,
-          1729000,
-          1729096,
-          1729192,
-          1729288,
-          1729384,
-          1729480,
-          1729576,
-          1729672,
-          1997032,
-          1997128,
-          1997224,
-          1997320,
-          1997416,
-          1997512,
-          1997608,
-          1997704,
-          1997800,
-          1997896,
-          1997992,
-          2265736,
-          2265832,
-          2265928,
-          2266024,
-          2266120,
-          2266216,
-          2802568,
-          2802664,
-          2802760,
-          2802856,
-          3070984,
-          3071080,
-          3071176,
-          3071272,
-          3339400,
-          3339496,
-          3339592,
-          3339688
-        ]
-      },
-      "power": {
-        "start": 380,
-        "origins": [
-          483005,
-          751133,
-          751229,
-          751325,
-          1019453,
-          1019549,
-          1019645,
-          1287581,
-          1287677,
-          1287773,
-          1287869,
-          1555613,
-          1555709,
-          1555805,
-          1555901,
-          1555997,
-          1556093,
-          1824029,
-          1824125,
-          1824221,
-          1824317,
-          1824413,
-          1824509,
-          1824605,
-          2092157,
-          2092253,
-          2092349,
-          2092445,
-          2092541,
-          2092637,
-          2092733,
-          2092829,
-          2092925,
-          2093021,
-          2093117,
-          2093213,
-          2093309,
-          2360477,
-          2360573,
-          2360669,
-          2360765,
-          2360861,
-          2360957,
-          2361053,
-          2361149,
-          2361245,
-          2361341,
-          2361437,
-          2361533,
-          2628701,
-          2628797,
-          2628893,
-          2628989,
-          2629085,
-          2629181,
-          2629277,
-          2629373,
-          2629469,
-          2629565,
-          2629661,
-          2629757,
-          2629853,
-          2896925,
-          2897021,
-          2897117,
-          2897213,
-          2897309,
-          2897405,
-          2897501,
-          2897597,
-          2897693,
-          2897789,
-          2897885,
-          2897981,
-          2898077,
-          3165149,
-          3165245,
-          3165341,
-          3165437,
-          3165533,
-          3165629,
-          3165725,
-          3165821,
-          3165917,
-          3166013,
-          3166109,
-          3433565,
-          3433661,
-          3433757,
-          3433853,
-          3433949,
-          3434045,
-          3434141,
-          3434237,
-          3434333,
-          3701981,
-          3702077,
-          3702173,
-          3702269,
-          3702365,
-          3702461,
-          3702557
-        ]
-      },
-      "consciousness": {
-        "start": 482,
-        "origins": [
-          448766,
-          716990,
-          717086,
-          984830,
-          984926,
-          985022,
-          985118,
-          985214,
-          985310,
-          985406,
-          1253054,
-          1253150,
-          1253246,
-          1253342,
-          1253438,
-          1253534,
-          1253630,
-          1253726,
-          1521470,
-          1521566,
-          1521662,
-          1521758,
-          1521854,
-          1521950,
-          1522046,
-          1789886,
-          1789982,
-          1790078,
-          1790174,
-          1790270,
-          2058110,
-          2058206,
-          2058302,
-          2058398,
-          2058494,
-          2058590,
-          2326430,
-          2326526,
-          2326622,
-          2326718,
-          2326814,
-          2326910,
-          2594750,
-          2594846,
-          2594942,
-          2595038,
-          2595134,
-          2863166,
-          2863262,
-          2863358,
-          2863454,
-          3131582,
-          3131678,
-          3131774,
-          3400094
+          325050,
+          325146,
+          594810,
+          594906,
+          595098,
+          595194,
+          595290,
+          595386,
+          595482,
+          595578,
+          595674,
+          595770,
+          595866,
+          595962,
+          864954,
+          865050,
+          865146,
+          865242,
+          865338,
+          865434,
+          865530,
+          865626,
+          865722,
+          865818,
+          865914,
+          866010,
+          866106,
+          866202,
+          866298,
+          1135290,
+          1135386,
+          1135482,
+          1135578,
+          1135674,
+          1135770,
+          1135866,
+          1135962,
+          1136058,
+          1136346,
+          1136442,
+          1136538,
+          1136634,
+          1405722,
+          1405818,
+          1405914,
+          1406010,
+          1406106,
+          1406202,
+          1406298,
+          1406682,
+          1406778,
+          1676250,
+          1676346,
+          1676442,
+          1676538,
+          1676634,
+          1946682,
+          1946778,
+          2484954,
+          2485050,
+          2485146,
+          2485242,
+          2485338,
+          2755098,
+          2755194,
+          2755290,
+          2755386,
+          2755482,
+          2755578,
+          2755674,
+          2755770,
+          2755866,
+          2755962,
+          3025146,
+          3025242,
+          3025338,
+          3025434,
+          3025530,
+          3025626,
+          3025722,
+          3025818,
+          3025914,
+          3026010,
+          3026106,
+          3295290,
+          3295386,
+          3295482,
+          3295578,
+          3295674,
+          3295770,
+          3295866,
+          3295962,
+          3296058,
+          3296154,
+          3296250,
+          3565434,
+          3565530,
+          3565626,
+          3565722,
+          3565818,
+          3565914,
+          3566010,
+          3566106,
+          3566202,
+          3566298,
+          3835674,
+          3835770,
+          3835866,
+          3835962,
+          3836058,
+          3836154,
+          3836250,
+          4105914,
+          4106010,
+          4106106,
+          4106202
         ]
       },
       "language": {
-        "start": 537,
+        "start": 231,
         "origins": [
-          1352991,
-          1353087,
-          1353183,
-          1353279,
-          1353375,
-          1621215,
-          1621311,
-          1621407,
-          1621503,
-          1621599,
-          1621695,
-          1621791,
-          1889535,
-          1889631,
-          1889727,
-          1889823,
-          1889919,
-          1890015,
-          1890111,
-          2157759,
-          2157855,
-          2157951,
-          2158047,
-          2158143,
-          2158239,
-          2158335,
-          2158431,
-          2426079,
-          2426175,
-          2426271,
-          2426367,
-          2426463,
-          2426559,
-          2426655,
-          2426751,
-          2427039,
-          2427135,
-          2427231,
-          2427327,
-          2694495,
-          2694591,
-          2694687,
-          2694783,
-          2694879,
-          2694975,
-          2695071,
-          2695359,
-          2695455,
-          2695551,
-          2695647,
-          2695743,
-          2962815,
-          2962911,
-          2963007,
-          2963103,
-          2963199,
-          2963295,
-          2963391,
-          2963487,
-          2963583,
-          2963679,
-          2964063,
-          2964159,
-          2964255,
-          2964351,
-          3231231,
-          3231327,
-          3231423,
-          3231519,
-          3231615,
-          3231711,
-          3231807,
-          3231903,
-          3231999,
-          3232095,
-          3232191,
-          3232287,
-          3232383,
-          3232479,
-          3232575,
-          3499743,
-          3499935,
-          3500031,
-          3500127,
-          3500223,
-          3500319,
-          3500415,
-          3500511,
-          3500607,
-          3768255,
-          3768351,
-          3768447,
-          3768543,
-          3768639,
-          3768735,
-          3768831,
-          4036671,
-          4036767,
-          4304991
+          515250,
+          515346,
+          515442,
+          515538,
+          515634,
+          515730,
+          515826,
+          785202,
+          785298,
+          785394,
+          785490,
+          785586,
+          785682,
+          785778,
+          785874,
+          785970,
+          1055346,
+          1055442,
+          1055538,
+          1055634,
+          1055730,
+          1055826,
+          1055922,
+          1056018,
+          1056114,
+          1325490,
+          1325586,
+          1325682,
+          1325778,
+          1325874,
+          1325970,
+          1326066,
+          1326162,
+          1326546,
+          1326642,
+          1326738,
+          1326834,
+          1595634,
+          1595730,
+          1595826,
+          1595922,
+          1596018,
+          1596114,
+          1596210,
+          1596306,
+          1596402,
+          1596498,
+          1596594,
+          1596690,
+          1596786,
+          1596882,
+          1866066,
+          1866162,
+          1866258,
+          1866354,
+          1866450,
+          1866546,
+          1866642,
+          1866738,
+          1866834,
+          2136306,
+          2136402,
+          2136498,
+          2136978,
+          2407122,
+          2677266,
+          2677362,
+          2677458,
+          2947410,
+          2947506,
+          2947602,
+          2947698,
+          3217458,
+          3217554,
+          3217650,
+          3217746,
+          3217842,
+          3217938,
+          3218034,
+          3218130,
+          3487506,
+          3487602,
+          3487698,
+          3487794,
+          3487890,
+          3487986,
+          3488082,
+          3488178,
+          3488274,
+          3757554,
+          3757650,
+          3757746,
+          3757842,
+          3757938,
+          3758034,
+          3758130,
+          3758418,
+          4027698,
+          4027794,
+          4027890,
+          4027986,
+          4028082,
+          4028562
         ]
       },
-      "good": {
-        "start": 636,
+      "consciousness": {
+        "start": 334,
         "origins": [
-          399041,
-          399137,
-          399233,
-          667169,
-          667265,
-          667361,
-          667457,
-          667553,
-          667649,
-          667745,
-          935489,
-          935585,
-          935681,
-          935777,
-          935873,
-          935969,
-          936065,
-          936161,
-          1202945,
-          1203809,
-          1203905,
-          1204001,
-          1204097,
-          1204193,
-          1204289,
-          1204385,
-          1204481,
-          1471169,
-          1471265,
-          1471361,
-          1472129,
-          1472225,
-          1472321,
-          1472417,
-          1472513,
-          1472609,
-          1472705,
-          1472801,
-          1739393,
-          1739489,
-          1739585,
-          1739681,
-          1740545,
-          1740641,
-          1740737,
-          1740833,
-          1740929,
-          1741025,
-          1741121,
-          2007713,
-          2007809,
-          2007905,
-          2008001,
-          2008289,
-          2008865,
-          2008961,
-          2009057,
-          2009153,
-          2009249,
-          2009345,
-          2009441,
-          2276033,
-          2276129,
-          2276225,
-          2276321,
-          2276417,
-          2276513,
-          2276609,
-          2276705,
-          2276801,
-          2276897,
-          2277281,
-          2277377,
-          2277473,
-          2277569,
-          2277665,
-          2544353,
-          2544449,
-          2544641,
-          2544737,
-          2544833,
-          2544929,
-          2545025,
-          2545121,
-          2545217,
-          2545889,
-          2545985,
-          2812673,
-          2812769
+          349771,
+          619819,
+          619915,
+          620011,
+          889963,
+          890059,
+          890155,
+          1160011,
+          1160107,
+          1160203,
+          1160299,
+          1430155,
+          1430251,
+          1430347,
+          1700299,
+          1700395,
+          1700491,
+          1700587,
+          1700683,
+          1970539,
+          1970635,
+          1970731,
+          1970827,
+          1970923,
+          1971019,
+          1971115,
+          1971211,
+          1971307,
+          2240587,
+          2240683,
+          2240779,
+          2240875,
+          2240971,
+          2241067,
+          2241163,
+          2241259,
+          2241355,
+          2241451,
+          2241547,
+          2241643,
+          2510635,
+          2510731,
+          2510827,
+          2510923,
+          2511019,
+          2511115,
+          2511211,
+          2511307,
+          2511403,
+          2511499,
+          2511595,
+          2511691,
+          2511787,
+          2511883,
+          2780971,
+          2781067,
+          2781163,
+          2781259,
+          2781355,
+          2781451,
+          2781547,
+          2781643,
+          2781739,
+          2781835,
+          2781931,
+          3051115,
+          3051211,
+          3051307,
+          3051403,
+          3051499,
+          3051595,
+          3051691,
+          3051787,
+          3051883,
+          3051979,
+          3321259,
+          3321355,
+          3321451,
+          3321547,
+          3321643,
+          3321739,
+          3321835,
+          3321931,
+          3322027,
+          3591403,
+          3591499,
+          3591979,
+          3592075,
+          3592171,
+          3592267,
+          3861547,
+          3861643,
+          3862219,
+          3862315,
+          3862411
         ]
       },
-      "history": {
-        "start": 725,
+      "self": {
+        "start": 429,
         "origins": [
-          1279139,
-          1279235,
-          1547267,
-          1547363,
-          1547459,
-          1547555,
-          1815587,
-          1815683,
-          1815779,
-          1815875,
-          1815971,
-          1816067,
-          1816163,
-          2083811,
-          2083907,
-          2084003,
-          2084099,
-          2084195,
-          2084291,
-          2084387,
-          2084483,
-          2084579,
-          2352131,
-          2352227,
-          2352323,
-          2352419,
-          2352515,
-          2352611,
-          2352707,
-          2352803,
-          2352899,
-          2352995,
-          2353091,
-          2353187,
-          2620547,
-          2620643,
-          2620739,
-          2620835,
-          2620931,
-          2621027,
-          2621123,
-          2621219,
-          2621315,
-          2621411,
-          2621507,
-          2888867,
-          2888963,
-          2889059,
-          2889155,
-          2889251,
-          2889347,
-          3157283,
-          3157379,
-          3157475,
-          3157571,
-          3157667,
-          3425603,
-          3425699,
-          3425795,
-          3425891,
-          3425987,
-          3694019,
-          3694115,
-          3694211
+          667957,
+          669301,
+          938101,
+          939061,
+          939157,
+          939253,
+          939349,
+          939445,
+          939541,
+          1208245,
+          1208341,
+          1209205,
+          1209301,
+          1209397,
+          1209493,
+          1209589,
+          1209685,
+          1478389,
+          1478485,
+          1479829,
+          1748437,
+          1748533,
+          1748629,
+          1748725,
+          1748821,
+          1748917,
+          2018389,
+          2018485,
+          2018581,
+          2018677,
+          2018773,
+          2018869,
+          2018965,
+          2019061,
+          2019157,
+          2288437,
+          2288533,
+          2288629,
+          2288725,
+          2288821,
+          2288917,
+          2289013,
+          2289109,
+          2289205,
+          2289301,
+          2289397,
+          2289493,
+          2289589,
+          2289685,
+          2558581,
+          2558677,
+          2558773,
+          2558869,
+          2558965,
+          2559061,
+          2559157,
+          2559253,
+          2559349,
+          2559445,
+          2559541,
+          2559637,
+          2559733,
+          2559829,
+          2559925,
+          2829205,
+          2829301,
+          2829397,
+          2829493,
+          2829589,
+          2829685,
+          2829781,
+          2829877,
+          2829973,
+          2830069,
+          3099541,
+          3099637,
+          3099733,
+          3099829,
+          3099925,
+          3100021,
+          3100117,
+          3100213,
+          3369589,
+          3369685,
+          3369781,
+          3369877,
+          3369973,
+          3370069,
+          3370165,
+          3370261,
+          3370357,
+          3639637,
+          3639733,
+          3639829,
+          3639925,
+          3640021,
+          3640117,
+          3640213,
+          3640309,
+          3640405,
+          3909877,
+          3909973,
+          3910069,
+          3910165,
+          3910261,
+          3910357,
+          3910453
         ]
       },
       "transcendence": {
-        "start": 789,
+        "start": 536,
         "origins": [
-          297179,
-          297275,
-          297371,
-          565499,
-          565595,
-          565691,
-          565787,
-          565883,
-          833723,
-          833819,
-          833915,
-          834011,
-          834107,
-          834203,
-          1101755,
-          1101851,
-          1101947,
-          1102043,
-          1102139,
-          1102235,
-          1102331,
-          1102427,
-          1102523,
-          1370075,
-          1370171,
-          1370267,
-          1370363,
-          1370459,
-          1370555,
-          1370651,
-          1370747,
-          1370843,
-          1638395,
-          1638491,
-          1638587,
-          1638683,
-          1638779,
-          1638875,
-          1638971,
-          1639067,
-          1906715,
-          1906811,
-          1906907,
-          1907003,
-          1907099,
-          1907195,
-          1907291,
-          1907387,
-          2175131,
-          2175227,
-          2175323,
-          2175419,
-          2175515,
-          2175611,
-          2443547,
-          2443643,
-          2443739
-        ]
-      },
-      "knowledge": {
-        "start": 846,
-        "origins": [
-          548204,
-          548300,
-          548396,
-          548492,
-          548588,
-          548972,
-          549068,
-          549164,
-          549260,
-          549356,
-          549452,
-          549548,
-          549644,
-          549740,
-          816332,
-          816428,
-          816524,
-          816620,
-          816716,
-          816812,
-          816908,
-          817292,
-          817388,
-          817484,
-          817580,
-          817676,
-          817772,
-          817868,
-          817964,
-          1084556,
-          1084652,
-          1084748,
-          1084844,
-          1084940,
-          1085036,
-          1085132,
-          1085228,
-          1085324,
-          1085516,
-          1085612,
-          1085708,
-          1085804,
-          1085900,
-          1085996,
-          1086092,
-          1086188,
-          1086284,
-          1352876,
-          1352972,
-          1353068,
-          1353164,
-          1353260,
-          1353356,
-          1353452,
-          1353548,
-          1353644,
-          1353740,
-          1353836,
-          1353932,
-          1354028,
-          1354124,
-          1354220,
-          1354316,
-          1354412,
-          1354508,
-          1621196,
-          1621292,
-          1621388,
-          1621484,
-          1621580,
-          1621676,
-          1621772,
-          1621868,
-          1621964,
-          1622060,
-          1622156,
-          1622252,
-          1622348,
-          1622444,
-          1622540,
-          1622636,
-          1622732,
-          1622828,
-          1889612,
-          1889708,
-          1889804,
-          1889900,
-          1889996,
-          1890092,
-          1890284,
-          1890380,
-          1890476,
-          1890572,
-          1890668,
-          1890764,
-          1890860,
-          1890956,
-          1891052,
-          1891148,
-          1891244,
-          2158028,
-          2158124,
-          2158220,
-          2158316,
-          2158604,
-          2158700,
-          2158796,
-          2158892,
-          2426540,
-          2426636,
-          2426732,
-          2427116,
-          2427212
+          501880,
+          501976,
+          771832,
+          772024,
+          772120,
+          1041784,
+          1041880,
+          1041976,
+          1042072,
+          1042168,
+          1042264,
+          1311928,
+          1312024,
+          1312120,
+          1312216,
+          1312312,
+          1312408,
+          1312504,
+          1582072,
+          1582168,
+          1582264,
+          1582360,
+          1582456,
+          1582552,
+          1582648,
+          1852216,
+          1852312,
+          1852408,
+          1852504,
+          1852600,
+          1852696,
+          1852792,
+          1852888,
+          2122360,
+          2122456,
+          2122552,
+          2122648,
+          2122744,
+          2122840,
+          2122936,
+          2392312,
+          2392408,
+          2392504,
+          2392600,
+          2392696,
+          2392792,
+          2392888,
+          2392984,
+          2393080,
+          2662456,
+          2662552,
+          2662648,
+          2662744,
+          2662840,
+          2662936,
+          2932600,
+          2932696,
+          2932792,
+          2932888,
+          2932984,
+          2933080,
+          3202936,
+          3203032,
+          3203128,
+          3203224,
+          3473176,
+          3473272,
+          3473368,
+          3743320,
+          3743416
         ]
       },
       "being": {
-        "start": 959,
+        "start": 606,
         "origins": [
-          1266856,
-          1266952,
-          1267048,
-          1267144,
-          1535080,
-          1535176,
-          1535272,
-          1535368,
-          1535464,
-          1803400,
-          1803496,
-          1803592,
-          1803688,
-          1803784,
-          1803976,
-          1804072,
-          1804360,
-          1804456,
-          2071624,
-          2071720,
-          2071816,
-          2071912,
-          2072008,
-          2072104,
-          2072200,
-          2072296,
-          2072392,
-          2072488,
-          2072584,
-          2072680,
-          2072776,
-          2072872,
-          2072968,
-          2339752,
-          2339848,
-          2339944,
-          2340040,
-          2340136,
-          2340232,
-          2340328,
-          2340424,
-          2340520,
-          2340616,
-          2340712,
-          2340808,
-          2340904,
-          2341000,
-          2341096,
-          2341192,
-          2607976,
-          2608072,
-          2608168,
-          2608264,
-          2608360,
-          2608456,
-          2608552,
-          2608648,
-          2608744,
-          2608840,
-          2608936,
-          2609032,
-          2609128,
-          2609224,
-          2876296,
-          2876392,
-          2876488,
-          2876680,
-          2876776,
-          2876872,
-          2876968,
-          2877064,
-          2877160,
-          2877256,
-          2877352,
-          2877448,
-          2877544,
-          3145000,
-          3145096,
-          3145192,
-          3145288,
-          3145384
+          515977,
+          516073,
+          516169,
+          516265,
+          516361,
+          516649,
+          516745,
+          786121,
+          786217,
+          786313,
+          786409,
+          786505,
+          786601,
+          786697,
+          786793,
+          786889,
+          1055785,
+          1055881,
+          1055977,
+          1056361,
+          1056457,
+          1056553,
+          1056649,
+          1056745,
+          1056841,
+          1056937,
+          1325833,
+          1325929,
+          1326025,
+          1326121,
+          1326217,
+          1326505,
+          1326601,
+          1326697,
+          1326793,
+          1326889,
+          1326985,
+          1327081,
+          1595977,
+          1596073,
+          1596169,
+          1596265,
+          1596745,
+          1596841,
+          1596937,
+          1597033,
+          1597129,
+          1597225,
+          1866121,
+          1866217,
+          1866313,
+          1866409,
+          1866505,
+          1866793,
+          1866889,
+          1866985,
+          1867177,
+          2136361,
+          2136457,
+          2136553,
+          2136649,
+          2136745,
+          2136937,
+          2137033,
+          2406505,
+          2406601,
+          2406697,
+          2406793,
+          2406889,
+          2406985,
+          2407081,
+          2407177,
+          2676745,
+          2676841,
+          2676937,
+          2677033,
+          2677129,
+          2677225,
+          2677513,
+          2677609,
+          2677705,
+          2677801,
+          2677897,
+          2677993,
+          2678089,
+          2946985,
+          2947081,
+          2947177,
+          2947273,
+          2947369,
+          2947561,
+          2947657,
+          2947753,
+          2947849,
+          2948041,
+          2948137,
+          2948233,
+          3217225,
+          3217321,
+          3217417,
+          3217801,
+          3218377,
+          3218473,
+          3487465,
+          3487945,
+          3488521,
+          3488617
+        ]
+      },
+      "freedom": {
+        "start": 713,
+        "origins": [
+          440833,
+          440929,
+          710977,
+          711073,
+          711265,
+          711361,
+          711457,
+          711553,
+          711649,
+          980737,
+          980833,
+          981121,
+          981217,
+          981313,
+          981409,
+          981505,
+          981601,
+          981697,
+          1250881,
+          1250977,
+          1251169,
+          1251265,
+          1251361,
+          1251457,
+          1251553,
+          1520449,
+          1521025,
+          1521121,
+          1521217,
+          1521313,
+          1521409,
+          1521505,
+          1521601,
+          1790401,
+          1790497,
+          1790593,
+          1790689,
+          1790785,
+          1791169,
+          1791265,
+          1791361,
+          1791457,
+          1791553,
+          1791649,
+          1791745,
+          2060449,
+          2060545,
+          2060641,
+          2060737,
+          2060833,
+          2060929,
+          2061025,
+          2061409,
+          2061505,
+          2061601,
+          2061697,
+          2061793,
+          2061889,
+          2061985,
+          2331361,
+          2331457,
+          2331553,
+          2331649,
+          2331745,
+          2331841,
+          2331937,
+          2332033,
+          2332129,
+          2332225,
+          2332321,
+          2332417,
+          2332513,
+          2601409,
+          2601505,
+          2601601,
+          2601697,
+          2601793,
+          2601889,
+          2601985,
+          2602081,
+          2602177,
+          2602273,
+          2602369,
+          2602561,
+          2602657,
+          2871649,
+          2871745,
+          2871841,
+          2871937,
+          2872033,
+          2872129,
+          2872225,
+          2872321,
+          2872417,
+          2872705,
+          2872801,
+          3141793,
+          3141889,
+          3141985,
+          3142081,
+          3142177,
+          3142273,
+          3142369,
+          3142465,
+          3142561,
+          3142657,
+          3142849,
+          3412129,
+          3412225,
+          3412321
+        ]
+      },
+      "knowledge": {
+        "start": 823,
+        "origins": [
+          616746,
+          616938,
+          617034,
+          617130,
+          886698,
+          886794,
+          886890,
+          887082,
+          887178,
+          887274,
+          1156746,
+          1156842,
+          1156938,
+          1157034,
+          1157130,
+          1157226,
+          1157322,
+          1157418,
+          1157514,
+          1426890,
+          1426986,
+          1427082,
+          1427178,
+          1427274,
+          1427370,
+          1427562,
+          1427658,
+          1427754,
+          1427850,
+          1427946,
+          1428042,
+          1428138,
+          1428330,
+          1428426,
+          1428522,
+          1428618,
+          1428714,
+          1696938,
+          1697034,
+          1697130,
+          1697226,
+          1697322,
+          1697418,
+          1697514,
+          1697802,
+          1697898,
+          1697994,
+          1698090,
+          1698186,
+          1698282,
+          1698378,
+          1698474,
+          1698570,
+          1698666,
+          1698762,
+          1967082,
+          1967178,
+          1967274,
+          1967370,
+          1967466,
+          1967562,
+          1967658,
+          1967946,
+          1968042,
+          1968138,
+          1968234,
+          1968330,
+          1968426,
+          1968522,
+          1968618,
+          2237226,
+          2237322,
+          2237418,
+          2237514,
+          2237610,
+          2237706,
+          2238090,
+          2238186,
+          2238282,
+          2238378,
+          2238474,
+          2238570,
+          2238666,
+          2238762,
+          2238858,
+          2238954,
+          2507466,
+          2507562,
+          2507658,
+          2507754,
+          2507850,
+          2508330,
+          2508426,
+          2508522,
+          2508618,
+          2508714,
+          2508810,
+          2508906,
+          2509002,
+          2509098,
+          2777610,
+          2777706,
+          2777802,
+          2777898,
+          2777994,
+          2778090,
+          2778186,
+          2778282,
+          2778378,
+          2778474,
+          2778570,
+          2778666,
+          2778954,
+          3047850,
+          3047946,
+          3048042,
+          3048138,
+          3048234,
+          3048330,
+          3048426,
+          3048522,
+          3048618,
+          3048714,
+          3048810,
+          3317994,
+          3318186,
+          3318282,
+          3318378,
+          3318474,
+          3318570,
+          3318666,
+          3318762,
+          3318858,
+          3588810,
+          3588906,
+          3589002,
+          3589098
+        ]
+      },
+      "power": {
+        "start": 960,
+        "origins": [
+          1288060,
+          1288156,
+          1288252,
+          1557916,
+          1558012,
+          1558204,
+          1558300,
+          1558396,
+          1558492,
+          1828060,
+          1828156,
+          1828252,
+          1828348,
+          1828444,
+          1828540,
+          1828636,
+          1828732,
+          2098300,
+          2098396,
+          2098492,
+          2098588,
+          2098684,
+          2098780,
+          2098876,
+          2098972,
+          2368540,
+          2368636,
+          2368732,
+          2368828,
+          2368924,
+          2369020,
+          2369116,
+          2638396,
+          2638684,
+          2638780,
+          2638876,
+          2638972,
+          2639068,
+          2639164,
+          2639260,
+          2908540,
+          2908636,
+          2908732,
+          2908828,
+          2908924,
+          2909020,
+          2909116,
+          2909212,
+          2909308,
+          2909404,
+          3178588,
+          3178684,
+          3178780,
+          3178876,
+          3178972,
+          3179068,
+          3179164,
+          3179260,
+          3179356,
+          3179452,
+          3179548,
+          3448732,
+          3448828,
+          3448924,
+          3449020,
+          3449116,
+          3449212,
+          3449308,
+          3449404,
+          3449500,
+          3449596,
+          3449692,
+          3718876,
+          3718972,
+          3719068,
+          3719164,
+          3719260,
+          3719356,
+          3719452,
+          3719644,
+          3719740,
+          3719836,
+          3989116,
+          3989212,
+          3989308,
+          3989404,
+          3989500,
+          3989884
+        ]
+      },
+      "justice": {
+        "start": 1048,
+        "origins": [
+          882849,
+          882945,
+          883041,
+          1152897,
+          1152993,
+          1153089,
+          1153185,
+          1153281,
+          1422753,
+          1422849,
+          1422945,
+          1423041,
+          1423137,
+          1423233,
+          1423329,
+          1423425,
+          1423521,
+          1423617,
+          1692609,
+          1692705,
+          1692801,
+          1692897,
+          1692993,
+          1693089,
+          1693185,
+          1693281,
+          1693377,
+          1693473,
+          1693569,
+          1693665,
+          1693761,
+          1962657,
+          1962753,
+          1962849,
+          1962945,
+          1963041,
+          1963137,
+          1963233,
+          1963329,
+          1963425,
+          1963521,
+          1963617,
+          1963713,
+          1963809,
+          1963905,
+          2232705,
+          2232801,
+          2232897,
+          2233089,
+          2233185,
+          2233281,
+          2233377,
+          2233473,
+          2233569,
+          2233665,
+          2233761,
+          2233857,
+          2233953,
+          2503233,
+          2503329,
+          2503425,
+          2503521,
+          2503617,
+          2503713,
+          2503809,
+          2503905,
+          2504001,
+          2772609,
+          2772801,
+          2773281,
+          2773377,
+          2773473,
+          3042657,
+          3042753,
+          3042849,
+          3042945,
+          3312801,
+          3312897,
+          3312993,
+          3313089,
+          3313185,
+          3313281,
+          3583041,
+          3583137,
+          3583233,
+          3583329,
+          3583425
+        ]
+      },
+      "history": {
+        "start": 1135,
+        "origins": [
+          1716912,
+          1987056,
+          1987152,
+          2257200,
+          2257296,
+          2258736,
+          2258832,
+          2258928,
+          2259024,
+          2259216,
+          2527344,
+          2527440,
+          2528784,
+          2528880,
+          2528976,
+          2529072,
+          2529168,
+          2529264,
+          2529360,
+          2529456,
+          2797488,
+          2798832,
+          2798928,
+          2799024,
+          2799120,
+          2799216,
+          2799312,
+          2799408,
+          2799504,
+          2799600,
+          3068976,
+          3069072,
+          3069168,
+          3069264,
+          3069360,
+          3069456,
+          3069552,
+          3069648,
+          3069744,
+          3339120,
+          3339216,
+          3339312,
+          3339408,
+          3339504,
+          3339600,
+          3339696,
+          3339792,
+          3339888,
+          3609168,
+          3609264,
+          3609360,
+          3609456,
+          3609552,
+          3609648,
+          3609744,
+          3609936,
+          3610032,
+          3879312,
+          3879408,
+          3879504,
+          3879600,
+          3879696,
+          3879792,
+          3880080,
+          3880176
         ]
       }
     },
-    "version": "9584f2ca"
+    "version": "40f73013"
   }
 };

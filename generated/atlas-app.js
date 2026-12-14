@@ -1602,7 +1602,8 @@
       const ctx = canvas.getContext("2d");
       const { tile, columns, sprites } = atlas;
       ctx.clearRect(0, 0, atlas.width, atlas.height);
-      ctx.globalCompositeOperation = "screen";
+      // Limit accumulated brightness in the panorama. A selection can still mix colors.
+      ctx.globalCompositeOperation = weights ? "screen" : "lighten";
       for (const [id, { start, origins }] of Object.entries(sprites)) {
         if (weights && !weights[id]) continue;
         ctx.globalAlpha = weights ? weights[id] : 1;
@@ -2455,10 +2456,19 @@
     graph, viewport, skyStatic, skyDynamic, invalidate, onNode, onEdge, onRegion, onHover, onPointer, onFocusNode, onBackground,
   }) {
     const staticLayer = createStaticSkyCanvas(skyStatic, graph.data.nebulaAtlas, invalidate);
-    const participants = new Map(graph.data.nebulae.map(band => [band.id, {
-      rgb: [1, 3, 5].map(i => parseInt(band.color.slice(i, i + 2), 16)),
-      nodes: new Set([...band.themeIds, ...band.themeIds.map(id => graph.nodes.get(id).personId)]),
-    }]));
+    const participants = new Map(graph.data.nebulae.map(band => {
+      const rgb = [1, 3, 5].map(i => parseInt(band.color.slice(i, i + 2), 16));
+      const nodes = new Map();
+      for (const id of band.themeIds) {
+        nodes.set(id, 1);
+        nodes.set(graph.nodes.get(id).personId, 0.54);
+      }
+      for (const path of band.paths) {
+        for (const id of path.via) nodes.set(id, 0.84);
+      }
+      for (const id of band.coreIds) nodes.set(id, 1.25);
+      return [band.id, { rgb, nodes }];
+    }));
     const accents = new Map();
     let lastWeights;
 
@@ -2468,9 +2478,9 @@
       lastWeights = weights;
       accents.clear();
       for (const [id, { rgb, nodes }] of participants) {
-        const weight = weights[id];
-        if (!weight) continue;
-        for (const nodeId of nodes) {
+        if (!weights[id]) continue;
+        for (const [nodeId, emphasis] of nodes) {
+          const weight = weights[id] * emphasis;
           const accent = accents.get(nodeId) ?? { rgb: [0, 0, 0], total: 0 };
           accent.total += weight;
           for (let i = 0; i < 3; i++) accent.rgb[i] += rgb[i] * weight;
@@ -2783,12 +2793,24 @@
       }
 
       for (const box of preOccupied) insertBox(box);
+      const structureOverview = snapshot.mode === "structure" && snapshot.level === 0;
+      if (structureOverview) {
+        // Keep captions clear of nearby stars, including those labelled later.
+        for (const node of snapshot.nodes) {
+          if (node.depth) continue;
+          const { x, y } = node.screen;
+          const radius = node.landmark ? 10 : 6;
+          insertBox({ left: x - radius, right: x + radius, top: y - radius, bottom: y + radius });
+        }
+      }
 
       const labelBounds = {
         left: snapshot.area.left,
         right: snapshot.area.right,
         top: snapshot.area.top,
-        bottom: snapshot.level === 0 ? Math.min(snapshot.area.bottom, snapshot.size.height - 96) : snapshot.area.bottom,
+        bottom: snapshot.level === 0 && !structureOverview
+          ? Math.min(snapshot.area.bottom, snapshot.size.height - 96)
+          : snapshot.area.bottom,
       };
       const priority = node => (node.selected ? 24 : 0) + (node.highlighted ? 12 : 0)
         + (node.kind === "person" ? (node.landmark ? 9 : 4) : node.depth === snapshot.level ? 6 : 2);
@@ -2818,9 +2840,16 @@
           [-(width / 2 + offset), -height / 2],
         ];
 
-        // Prefer previous successful quadrant first to prevent label hopping while orbiting!
+        if (structureOverview && !node.depth) {
+          for (const shift of [width * 0.16, -width * 0.16, width * 0.36, -width * 0.36]) {
+            candidates.push([shift, offset], [shift, -(offset + height)]);
+          }
+        }
+
+        // A diagonal placement may no longer exist after a level or mode change.
         const prevIdx = labelQuadrant.get(node.id) ?? 0;
-        const order = [prevIdx, 0, 1, 2, 3].filter((idx, pos, arr) => arr.indexOf(idx) === pos);
+        const order = candidates.map((_, idx) => idx);
+        if (prevIdx > 0 && prevIdx < order.length) order.unshift(...order.splice(prevIdx, 1));
 
         let placed = null;
         for (const idx of order) {
@@ -3421,9 +3450,8 @@
 
     function nav(container, items, handler) {
       const buttons = new Map();
-      for (const { id, title, color, question } of items) {
+      for (const { id, title, color } of items) {
         const control = button(title, "era-chip", () => handler(id));
-        if (question) control.setAttribute("aria-description", question);
         if (color) control.style.setProperty("--era", color);
         buttons.set(id, control);
         container.append(control);
