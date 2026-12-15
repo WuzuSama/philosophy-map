@@ -3,8 +3,10 @@ import { categories } from "../engine/state.js";
 import { eras, lineStyles } from "./canvas-renderer.js";
 
 const get = id => document.getElementById(id);
-const levelTitles = ["银河全景", "人物恒星系", "著作与章段"];
+const levelTitles = ["I · 银河全景", "II · 人物星仪", "III · 原著章段"];
+const eraLabelById = new Map(eras.map(e => [e.id, e.title]));
 const maturityLabels = { catalog: "目录", guided: "导读", deep: "细读" };
+
 const researchHosts = new Map([
   ["plato.stanford.edu", "研究资料（SEP）"],
   ["iep.utm.edu", "研究资料（IEP）"],
@@ -18,6 +20,7 @@ const researchHosts = new Map([
   ["www.bge-geneve.ch", "研究资料"],
   ["rhetoric.berkeley.edu", "研究资料"],
 ]);
+
 const editionHosts = new Set([
   "cup.columbia.edu",
   "hackettpublishing.com",
@@ -46,12 +49,8 @@ function describeUrl(url, primaryLabel = "原文或译本") {
   } catch {
     return { kind: "primary", label: primaryLabel };
   }
-  if (researchHosts.has(host)) {
-    return { kind: "research", label: researchHosts.get(host) };
-  }
-  if (editionHosts.has(host)) {
-    return { kind: "edition", label: "版本与出版信息" };
-  }
+  if (researchHosts.has(host)) return { kind: "research", label: researchHosts.get(host) };
+  if (editionHosts.has(host)) return { kind: "edition", label: "版本与出版信息" };
   return { kind: "primary", label: primaryLabel };
 }
 
@@ -94,25 +93,29 @@ function appendInline(target, text) {
   const pattern = /\*\*([^*\n]+?)\*\*/gu;
   let last = 0;
   for (const match of source.matchAll(pattern)) {
-    if (match.index > last) {
-      target.append(document.createTextNode(source.slice(last, match.index)));
-    }
+    if (match.index > last) target.append(document.createTextNode(source.slice(last, match.index)));
     target.append(element("strong", "", match[1]));
     last = match.index + match[0].length;
   }
-  if (last < source.length) {
-    target.append(document.createTextNode(source.slice(last)));
-  }
+  if (last < source.length) target.append(document.createTextNode(source.slice(last)));
 }
 
-function row(label, description, action, kind) {
-  const item = button("", "result-row", action);
-  item.append(element("strong", "", label));
-  if (kind) item.append(element("small", "row-kind", kind));
+function row(label, description, action, meta, onHover) {
+  const item = button("", "folio-row", action);
+  const head = element("span", "folio-row-head");
+  head.append(element("strong", "", label));
+  if (meta) head.append(element("small", "folio-row-meta", meta));
+  item.append(head);
   if (description) {
-    const sub = element("small", "subline");
+    const sub = element("small", "folio-row-sub");
     appendInline(sub, description);
     item.append(sub);
+  }
+  if (onHover) {
+    item.addEventListener("pointerenter", () => onHover(true));
+    item.addEventListener("pointerleave", () => onHover(false));
+    item.addEventListener("focus", () => onHover(true));
+    item.addEventListener("blur", () => onHover(false));
   }
   return item;
 }
@@ -157,7 +160,7 @@ function readingNote(note, sectionLocation) {
 }
 
 function field(placeholder, value, onInput) {
-  const label = element("label", "search-field");
+  const label = element("label", "folio-search-field");
   const input = element("input");
   input.type = "search";
   input.placeholder = placeholder;
@@ -173,22 +176,48 @@ export function createHud({ graph, state, actions }) {
   const panel = get("reading-panel");
   const body = get("panel-body");
   const title = get("panel-title");
-  const menuButtons = { search: get("open-search"), index: get("index-tab"), traditions: get("open-traditions") };
+  const subtitle = get("panel-subtitle");
+  const crumbs = get("panel-crumbs");
+  const menuButtons = { index: get("index-tab"), traditions: get("open-traditions") };
   const legend = get("map-legend");
-  let panelTrigger;
-  let lastLevel;
+  const rulerYears = get("ruler-years");
+  const searchModal = get("search-modal");
+  const searchInput = get("search-input");
+  const searchResults = get("search-results");
+  const openSearchBtn = get("open-search");
+  const instrumentsPopover = get("instruments-popover");
+  const instrumentsToggle = get("instruments-toggle");
+  const folioProgressBar = get("folio-progress-bar");
+  const zenToggle = get("zen-toggle");
+  const zenExit = get("zen-exit");
 
-  function nodeRow(node, owner = false) {
-    const { record } = node;
-    const sub = node.kind === "person" ? [record.latin, record.dates].join(" · ")
-      : [owner ? graph.nodes.get(node.personId).label : "", record.year ?? record.location].filter(Boolean).join(" · ");
-    const displayTitle = node.kind === "work" ? `《${node.label}》` : node.label;
-    return row(displayTitle, sub, () => actions.selectNode(node.id, true), nodeLabels[node.kind]);
-  }
+  let panelTrigger;
+  let lastLevel = -1;
+  let searchOpen = false;
+  let searchActiveIndex = -1;
+  let searchActionList = [];
+  let lastTicksKey = "";
 
   function displayNodeTitle(node) {
     if (!node) return "";
     return node.kind === "work" ? `《${node.label}》` : node.label;
+  }
+
+  function nodeRow(node, owner = false) {
+    const { record } = node;
+    const sub = node.kind === "person"
+      ? [record.latin, record.dates].filter(Boolean).join(" · ")
+      : [owner ? graph.nodes.get(node.personId).label : "", record.location || ""].filter(Boolean).join(" · ");
+    const rightMeta = node.kind === "work"
+      ? (record.year || maturityLabels[record.maturity] || "")
+      : nodeLabels[node.kind];
+    return row(
+      displayNodeTitle(node),
+      sub,
+      () => actions.selectNode(node.id, true),
+      rightMeta,
+      active => actions.onPreviewHover?.(active ? node.id : null),
+    );
   }
 
   function edgeTitle(edge) {
@@ -209,54 +238,87 @@ export function createHud({ graph, state, actions }) {
   }
 
   function edgeRow(edge) {
-    return row(edgeTitle(edge), edge.type, () => actions.selectEdge(edge.id, true));
+    return row(
+      edgeTitle(edge),
+      "",
+      () => actions.selectEdge(edge.id, true),
+      edge.type,
+      active => actions.onPreviewHover?.(active ? edge.id : null),
+    );
   }
 
   function add(...items) {
     body.append(...items.filter(Boolean));
   }
 
-  function locate(id, text = "在星图中定位") {
-    return button(text, "control reader-launch", () => actions.locateNode(id));
+  function actionBar(...buttons) {
+    const bar = element("div", "folio-actions");
+    bar.append(...buttons.filter(Boolean));
+    return bar;
+  }
+
+  function locateBtn(id, text = "在星图中定位") {
+    return button(text, "editorial-action", () => actions.locateNode(id));
+  }
+
+  function renderCrumbs(node) {
+    crumbs.replaceChildren();
+    if (!node || !node.depth) return;
+    const person = graph.nodes.get(node.personId);
+    const items = [person];
+    if (node.depth === 2 && node.workId) {
+      const work = graph.nodes.get(node.workId);
+      if (work) items.push(work);
+    }
+    items.forEach((item, idx) => {
+      if (idx > 0) crumbs.append(element("span", "crumb-sep", "›"));
+      crumbs.append(button(displayNodeTitle(item), "crumb-link", () => actions.selectNode(item.id, true)));
+    });
   }
 
   function renderPerson(node) {
     const person = node.record;
     const system = graph.systems.get(node.id);
-    const traditionChips = system.traditions.map(({ traditionId, role }) => {
+    const traditionLinks = system.traditions.map(({ traditionId, role }) => {
       const tradition = graph.traditionById.get(traditionId);
-      const item = button(tradition.title, "chip", () => actions.setTradition(traditionId));
-      item.append(element("span", "", role));
+      const item = button("", "tradition-link", () => actions.setTradition(traditionId));
+      item.append(element("span", "tradition-title", tradition.title));
+      if (role) item.append(element("small", "tradition-role", role));
       return item;
     });
     const related = graph.edgesByNode.get(node.id).filter(edge => edge.kind === "history");
-    add(element("p", "scope-tag", [person.latin, person.dates].join(" · ")),
-      ...paragraphs(person.summary, "intro-text"),
-      ...paragraphs(person.scopeNote, "intro-text"),
-      locate(node.id, "定位到人物恒星系"),
+    add(
+      ...paragraphs(person.summary, "prose"),
+      ...paragraphs(person.scopeNote, "prose prose-muted"),
+      actionBar(locateBtn(node.id, "定位星仪")),
       system.themes.length && group("核心问题", system.themes.map(theme => nodeRow(theme))),
-      system.works.length && group("作品目录", system.works.map(work => nodeRow(work))),
-      person.corpus && group("作品收录范围", [
-        ...paragraphs(person.corpus.note),
+      system.works.length && group("代表著作", system.works.map(work => nodeRow(work))),
+      person.corpus && group("典籍版本与收录", [
+        ...paragraphs(person.corpus.note, "prose-small"),
         ...person.corpus.references.map(({ label, url }) => link(label, url)),
       ]),
     );
-    const chips = element("div", "chips");
-    chips.append(...traditionChips);
-    add(group("思想传统", [chips]));
-    add(related.length && group("人物关系", related.map(edgeRow)),
-      refs("人物资料", [{ label: "人物参考资料", url: person.source }, ...(person.additionalSources ?? [])]));
+    const tradWrap = element("div", "tradition-list");
+    tradWrap.append(...traditionLinks);
+    add(
+      group("思想传统", [tradWrap]),
+      related.length && group("思想脉络与争论", related.map(edgeRow)),
+      refs("参考资料", [{ label: "人物条目与文献", url: person.source }, ...(person.additionalSources ?? [])]),
+    );
   }
 
   function renderTheme(node) {
     const { guide, workIds } = node.record;
     const neighbors = graph.edgesByNode.get(node.id).filter(edge => edge.kind === "theme-relation");
-    add(...paragraphs(guide, "intro-text"), locate(node.id),
+    add(
+      ...paragraphs(guide, "prose"),
+      actionBar(locateBtn(node.id, "定位问题星核")),
       group("关联著作", workIds.map(id => nodeRow(graph.nodes.get(id)))),
-      neighbors.length && group("与其他核心问题的关系", neighbors.map(edge => {
+      neighbors.length && group("内在问题张力", neighbors.map(edge => {
         const next = graph.nodes.get(edge.from === node.id ? edge.to : edge.from);
-        return row(edge.label + " · " + next.label, edge.note, () => actions.selectNode(next.id, true), "核心问题");
-      })));
+        return row(next.label, edge.note, () => actions.selectNode(next.id, true), edge.label);
+      })),
+    );
   }
 
   function renderWork(node) {
@@ -265,23 +327,23 @@ export function createHud({ graph, state, actions }) {
     const connected = graph.edgesByNode.get(node.id);
     const themeRows = connected.filter(edge => edge.kind === "theme-work").map(edge => nodeRow(graph.nodes.get(edge.from)));
     const history = connected.filter(edge => edge.kind === "history");
-    const scope = [work.year, maturityLabels[work.maturity], work.attribution].filter(Boolean).join(" · ");
-    add(element("p", "scope-tag", scope),
-      ...paragraphs(work.description, "intro-text"),
+    add(
+      ...paragraphs(work.description, "prose"),
       work.edition && element("p", "source-line", work.edition),
       readingNote(work.readingNote),
-      locate(node.id, sections.length ? "定位到著作与章段" : "定位到著作"),
-      themeRows.length && group("关联核心问题", themeRows));
+      actionBar(locateBtn(node.id, sections.length ? "展开著作与章段星仪" : "定位著作行星")),
+      themeRows.length && group("关联核心问题", themeRows),
+    );
     for (const kind of ["volume", "chapter"]) {
       const rows = sections.filter(section => section.kind === kind).map(section => nodeRow(section));
-      if (rows.length) add(group(kind === "volume" ? "原著分卷" : "章段导读", rows));
+      if (rows.length) add(group(kind === "volume" ? "原著分卷" : "原著章段", rows));
     }
     const workSources = [
       work.source && { label: describeUrl(work.source, "原文或译本").label, url: work.source },
       ...(work.additionalSources ?? []),
       work.catalog && { label: catalogLabel(work.catalog), url: work.catalog },
     ];
-    add(history.length && group("作品中的历史关系", history.map(edgeRow)), refs("作品来源", workSources));
+    add(history.length && group("著作中的历史对话", history.map(edgeRow)), refs("版本与来源", workSources));
   }
 
   function renderSection(node) {
@@ -290,12 +352,15 @@ export function createHud({ graph, state, actions }) {
     const location = [section.location, work.record.edition].filter(Boolean).join(" · ");
     const refUrl = section.reference || work.record.source || work.record.catalog;
     const refMeta = refUrl ? describeUrl(refUrl, "原文或译本") : null;
-    add(location && group("原著定位", [element("p", "", location)]),
-      section.text && group(section.editorialPassage ? "编者导读" : "", paragraphs(section.text)),
+    add(
+      location && group("原著定位", [element("p", "location-line", location)]),
+      section.text && group(section.editorialPassage ? "文本导读" : "原著节选", paragraphs(section.text, "prose")),
       readingNote(section.readingNote, section.location),
-      ...paragraphs(section.note, "intro-text"), locate(node.id),
+      ...paragraphs(section.note, "prose prose-muted"),
+      actionBar(locateBtn(node.id, "定位章段卫星")),
       refMeta && refs("文本与来源", [{ label: refMeta.label, url: refUrl }]),
-      group("所属著作", [nodeRow(work)]));
+      group("所属著作", [nodeRow(work)]),
+    );
   }
 
   function renderRelation(edge) {
@@ -306,9 +371,11 @@ export function createHud({ graph, state, actions }) {
     const internalSummary = edge.kind === "theme-work"
       ? (fromNode?.record?.guide || toNode?.record?.description || "核心问题与代表著作之间的多对多关联。")
       : "";
-    add(...paragraphs(edge.note || internalSummary, "intro-text"),
+    add(
+      ...paragraphs(edge.note || internalSummary, "prose"),
+      edge.kind === "history" && actionBar(button("两端同屏观照", "editorial-action", () => actions.fitEdge(edge))),
       group("关系两端", endpoints),
-      edge.kind === "history" && button("两端同屏", "control reader-launch", () => actions.fitEdge(edge)));
+    );
     if (edge.kind === "history") {
       const shownUrls = new Set();
       const items = [];
@@ -318,7 +385,7 @@ export function createHud({ graph, state, actions }) {
           shownUrls.add(ref.url);
           items.push(link(ref.label, ref.url));
         } else if (ref.label) {
-          items.push(element("p", "", ref.label));
+          items.push(element("p", "prose-small", ref.label));
         }
       };
       appendRef(edge.reference);
@@ -343,35 +410,18 @@ export function createHud({ graph, state, actions }) {
     target.replaceChildren(...(rows.length ? rows : [element("p", "empty-text", empty)]));
   }
 
-  function renderSearch() {
-    const result = element("div");
-    function draw(query) {
-      const matches = query.trim() ? state.search(query) : [];
-      const groups = categories.map(({ id, label }) => {
-        const rows = matches.filter(node => (node.depth === 2 ? "section" : node.kind) === id).slice(0, 10);
-        return rows.length ? group(label, rows.map(node => nodeRow(node, true)), "panel-group") : null;
-      }).filter(Boolean);
-      listResults(result, groups, query.trim() ? "没有找到匹配的条目。" : "输入姓名、别名、问题、著作或章段。");
-    }
-    body.append(field("搜索人物、问题、著作或章段", state.value.query, query => {
-      state.change({ query });
-      draw(query);
-    }), result);
-    draw(state.value.query);
-  }
-
   function renderIndex() {
     const controls = element("div", "index-categories");
     const scope = element("select", "scope-select");
     scope.setAttribute("aria-label", "按作者筛选索引");
     const people = state.search("", "person");
-    for (const [id, label] of [["", "全部作者"], ...people.map(node => [node.id, node.label])]) {
+    for (const [id, label] of [["", "全部哲学家"], ...people.map(node => [node.id, node.label])]) {
       const option = element("option", "", label);
       option.value = id;
       scope.append(option);
     }
     scope.value = state.value.indexPerson;
-    const result = element("div");
+    const result = element("div", "index-list");
     const tabs = categories.map(category => button(category.label, "index-category", () => {
       state.change({ category: category.id });
       draw();
@@ -387,26 +437,35 @@ export function createHud({ graph, state, actions }) {
       state.change({ indexPerson: scope.value });
       draw();
     });
-    add(controls, field("筛选索引", state.value.indexQuery, indexQuery => {
-      state.change({ indexQuery });
-      draw();
-    }), scope, result);
+    add(
+      controls,
+      field("筛选索引条目…", state.value.indexQuery, indexQuery => {
+        state.change({ indexQuery });
+        draw();
+      }),
+      scope,
+      result,
+    );
     draw();
   }
 
   function renderTraditions() {
-    const result = element("div");
+    const result = element("div", "index-list");
     function draw(query) {
       const groups = new Map();
       for (const tradition of graph.traditionById.values()) {
         if (![tradition.title, ...tradition.aliases].some(label => label.toLowerCase().includes(query.trim().toLowerCase()))) continue;
         if (!groups.has(tradition.group)) groups.set(tradition.group, []);
-        groups.get(tradition.group).push(row(tradition.title, tradition.kind + " · " + tradition.members.length + " 位人物",
-          () => actions.setTradition(tradition.id)));
+        groups.get(tradition.group).push(row(
+          tradition.title,
+          tradition.kind,
+          () => actions.setTradition(tradition.id),
+          tradition.members.length + " 人",
+        ));
       }
-      listResults(result, Array.from(groups, ([name, rows]) => group(name, rows, "panel-group")), "没有匹配的思想传统。");
+      listResults(result, Array.from(groups, ([name, rows]) => group(name, rows, "detail-section")), "没有匹配的思想传统。");
     }
-    add(field("筛选思想传统", state.value.traditionQuery, traditionQuery => {
+    add(field("筛选思想传统或学派…", state.value.traditionQuery, traditionQuery => {
       state.change({ traditionQuery });
       draw(traditionQuery);
     }), result);
@@ -415,10 +474,15 @@ export function createHud({ graph, state, actions }) {
 
   function renderPanel(entry, before) {
     const hadFocus = panel.contains(document.activeElement);
-    panel.dataset.open = String(Boolean(entry));
-    panel.inert = !entry;
-    for (const [kind, trigger] of Object.entries(menuButtons)) trigger.setAttribute("aria-expanded", String(entry?.kind === kind));
+    const isOpen = Boolean(entry);
+    panel.dataset.open = String(isOpen);
+    atlas.dataset.folio = String(isOpen);
+    panel.inert = !isOpen;
+    for (const [kind, trigger] of Object.entries(menuButtons)) {
+      trigger.setAttribute("aria-expanded", String(entry?.kind === kind));
+    }
     if (!entry) {
+      crumbs.replaceChildren();
       if (hadFocus) (panelTrigger?.isConnected ? panelTrigger : get("viewport")).focus({ preventScroll: true });
       return;
     }
@@ -427,18 +491,32 @@ export function createHud({ graph, state, actions }) {
     get("panel-back").hidden = state.value.panel.length < 2;
     const kicker = get("panel-kicker");
     kicker.hidden = true;
+    subtitle.hidden = true;
+    crumbs.replaceChildren();
     body.replaceChildren();
+
     if (entry.kind === "node") {
       const node = graph.nodes.get(entry.id);
-      title.textContent = node.kind === "work" ? `《${node.label}》` : node.label;
-      kicker.textContent = [node.depth && graph.nodes.get(node.personId).label, nodeLabels[node.kind]].filter(Boolean).join(" · ");
+      renderCrumbs(node);
+      title.textContent = displayNodeTitle(node);
+      if (node.kind === "person") {
+        kicker.textContent = ["人物", eraLabelById.get(node.record.era)].filter(Boolean).join(" · ");
+        subtitle.textContent = [node.record.latin, node.record.dates].filter(Boolean).join(" · ");
+        subtitle.hidden = !subtitle.textContent;
+      } else if (node.kind === "work") {
+        kicker.textContent = [graph.nodes.get(node.personId).label, "著作"].join(" · ");
+        subtitle.textContent = [node.record.year, maturityLabels[node.record.maturity], node.record.attribution].filter(Boolean).join(" · ");
+        subtitle.hidden = !subtitle.textContent;
+      } else {
+        kicker.textContent = [graph.nodes.get(node.personId).label, nodeLabels[node.kind]].filter(Boolean).join(" · ");
+      }
       kicker.hidden = false;
       ({ person: renderPerson, theme: renderTheme, work: renderWork, volume: renderSection, chapter: renderSection })[node.kind](node);
     } else if (entry.kind === "relation") {
       const edge = graph.edges.get(entry.id);
       title.textContent = edgeTitle(edge);
       if (edge.kind === "history") {
-        kicker.textContent = edge.type === "对读" ? "跨时代问题对读（非历史影响）" : `跨人物历史关系 · ${edge.type}`;
+        kicker.textContent = edge.type === "对读" ? "跨时代问题对读（非历史影响）" : `跨人物思想脉络 · ${edge.type}`;
       } else {
         const owner = graph.nodes.get(graph.nodes.get(edge.from)?.personId)?.label;
         const kindLabel = edge.kind === "theme-work" ? "问题与著作关联" : "核心问题关联";
@@ -447,120 +525,399 @@ export function createHud({ graph, state, actions }) {
       kicker.hidden = false;
       renderRelation(edge);
     } else {
-      title.textContent = { search: "搜索", index: "图谱索引", traditions: "思想传统" }[entry.kind];
-      ({ search: renderSearch, index: renderIndex, traditions: renderTraditions })[entry.kind]();
+      title.textContent = { index: "图谱索引", traditions: "思想传统" }[entry.kind] || "";
+      kicker.textContent = entry.kind === "index" ? "INDEX CATALOGUE" : "TRADITIONS & SCHOOLS";
+      kicker.hidden = false;
+      ({ index: renderIndex, traditions: renderTraditions })[entry.kind]?.();
     }
     body.scrollTop = 0;
+    if (folioProgressBar) folioProgressBar.style.transform = "scaleX(0)";
     (body.querySelector("input") ?? title).focus({ preventScroll: true });
   }
 
-  function nav(container, items, handler) {
-    const buttons = new Map();
-    for (const { id, title, color } of items) {
-      const control = button(title, "era-chip", () => handler(id));
-      if (color) control.style.setProperty("--era", color);
-      buttons.set(id, control);
-      container.append(control);
+  body.addEventListener("scroll", () => {
+    if (!folioProgressBar) return;
+    const max = body.scrollHeight - body.clientHeight;
+    const progress = max > 8 ? Math.min(1, Math.max(0, body.scrollTop / max)) : 0;
+    folioProgressBar.style.transform = `scaleX(${progress.toFixed(4)})`;
+  }, { passive: true });
+
+  /* ==========================================================================
+     Centered Library Command-Palette Search
+     ========================================================================== */
+
+  function setSearchOpen(open) {
+    searchOpen = Boolean(open);
+    searchModal.dataset.open = String(searchOpen);
+    searchModal.inert = !searchOpen;
+    openSearchBtn.setAttribute("aria-expanded", String(searchOpen));
+    if (searchOpen) {
+      closeInstruments();
+      searchInput.value = "";
+      state.change({ query: "" });
+      renderSearchResults("");
+      requestAnimationFrame(() => searchInput.focus());
+    } else {
+      get("viewport").focus({ preventScroll: true });
     }
-    return buttons;
   }
 
-  const eraButtons = nav(get("era-nav"), [{ id: "", title: "全部时代" }, ...eras], actions.setEra);
-  const nebulaButtons = nav(get("nebula-nav"), [{ id: "", title: "全部星云" }, ...graph.data.nebulae], id => {
-    const active = new Set(state.value.activeNebulae);
-    if (!id) active.clear();
-    else if (!active.delete(id)) active.add(id);
-    state.change({ activeNebulae: [...active] });
+  function updateActiveSearchItem(nextIdx) {
+    const items = searchResults.querySelectorAll(".search-item");
+    if (!items.length) {
+      searchActiveIndex = -1;
+      return;
+    }
+    searchActiveIndex = ((nextIdx % items.length) + items.length) % items.length;
+    items.forEach((el, idx) => {
+      el.classList.toggle("is-active", idx === searchActiveIndex);
+      if (idx === searchActiveIndex) el.scrollIntoView({ block: "nearest" });
+    });
+  }
+
+  function renderSearchResults(query) {
+    searchResults.replaceChildren();
+    searchActionList = [];
+    searchActiveIndex = -1;
+    const trimmed = query.trim();
+
+    if (!trimmed) {
+      const featuredPeople = ["augustine", "kant", "hume", "plato", "descartes", "nietzsche"]
+        .map(id => graph.nodes.get(id))
+        .filter(Boolean);
+      const featuredSection = element("div", "search-group");
+      featuredSection.append(element("div", "search-group-title", "推荐星仪入口"));
+      for (const node of featuredPeople) {
+        const idx = searchActionList.length;
+        const act = () => { setSearchOpen(false); actions.selectNode(node.id); };
+        searchActionList.push(act);
+        const btn = button("", "search-item", act);
+        btn.append(
+          element("span", "search-item-title", node.label),
+          element("span", "search-item-meta", `${node.record.latin} · ${node.record.dates}`),
+        );
+        btn.addEventListener("pointerenter", () => updateActiveSearchItem(idx));
+        featuredSection.append(btn);
+      }
+
+      const humeKant = graph.edges.get("hume-kant");
+      if (humeKant) {
+        const relSection = element("div", "search-group");
+        relSection.append(element("div", "search-group-title", "经典思想争论"));
+        const idx = searchActionList.length;
+        const act = () => {
+          setSearchOpen(false);
+          actions.selectEdge(humeKant.id);
+          actions.fitEdge(humeKant);
+        };
+        searchActionList.push(act);
+        const btn = button("", "search-item", act);
+        btn.append(
+          element("span", "search-item-title", edgeTitle(humeKant)),
+          element("span", "search-item-meta", "休谟《人类理解研究》→ 康德《纯粹理性批判》"),
+        );
+        btn.addEventListener("pointerenter", () => updateActiveSearchItem(idx));
+        relSection.append(btn);
+        searchResults.append(featuredSection, relSection);
+      } else {
+        searchResults.append(featuredSection);
+      }
+      updateActiveSearchItem(0);
+      return;
+    }
+
+    const matches = state.search(trimmed);
+    let total = 0;
+    for (const { id, label } of categories) {
+      const list = matches.filter(node => (node.depth === 2 ? "section" : node.kind) === id).slice(0, 7);
+      if (!list.length) continue;
+      total += list.length;
+      const sec = element("div", "search-group");
+      sec.append(element("div", "search-group-title", label));
+      for (const node of list) {
+        const idx = searchActionList.length;
+        const act = () => { setSearchOpen(false); actions.selectNode(node.id); };
+        searchActionList.push(act);
+        const meta = node.kind === "person"
+          ? [node.record.latin, node.record.dates].filter(Boolean).join(" · ")
+          : [graph.nodes.get(node.personId).label, node.record.year ?? node.record.location].filter(Boolean).join(" · ");
+        const btn = button("", "search-item", act);
+        btn.append(
+          element("span", "search-item-title", displayNodeTitle(node)),
+          element("span", "search-item-meta", meta),
+        );
+        btn.addEventListener("pointerenter", () => updateActiveSearchItem(idx));
+        sec.append(btn);
+      }
+      searchResults.append(sec);
+    }
+
+    if (!total) {
+      searchResults.append(element("p", "empty-text", "未在星图中找到匹配的哲学家、问题、著作或章段。"));
+    } else {
+      updateActiveSearchItem(0);
+    }
+  }
+
+  searchInput.addEventListener("input", () => {
+    state.change({ query: searchInput.value });
+    renderSearchResults(searchInput.value);
   });
 
+  searchInput.addEventListener("keydown", event => {
+    if (event.key === "ArrowDown") {
+      event.preventDefault();
+      updateActiveSearchItem(searchActiveIndex + 1);
+    } else if (event.key === "ArrowUp") {
+      event.preventDefault();
+      updateActiveSearchItem(searchActiveIndex - 1);
+    } else if (event.key === "Enter" && searchActiveIndex >= 0 && searchActionList[searchActiveIndex]) {
+      event.preventDefault();
+      searchActionList[searchActiveIndex]();
+    } else if (event.key === "Escape") {
+      event.preventDefault();
+      setSearchOpen(false);
+    }
+  });
+
+  openSearchBtn.addEventListener("click", () => setSearchOpen(!searchOpen));
+  get("search-close").addEventListener("click", () => setSearchOpen(false));
+  searchModal.addEventListener("click", event => {
+    if (event.target === searchModal) setSearchOpen(false);
+  });
+
+  /* ==========================================================================
+     Instruments Drawer & Zen Contemplation Mode
+     ========================================================================== */
+
+  function closeInstruments() {
+    if (!instrumentsPopover.hidden) {
+      instrumentsPopover.hidden = true;
+      instrumentsToggle.setAttribute("aria-expanded", "false");
+    }
+  }
+
+  instrumentsToggle.addEventListener("click", event => {
+    event.stopPropagation();
+    const nextOpen = instrumentsPopover.hidden;
+    instrumentsPopover.hidden = !nextOpen;
+    instrumentsToggle.setAttribute("aria-expanded", String(nextOpen));
+  });
+
+  document.addEventListener("pointerdown", event => {
+    if (!instrumentsPopover.hidden && !event.target.closest("#micrometer")) {
+      closeInstruments();
+    }
+  });
+
+  function setZen(enabled) {
+    const value = Boolean(enabled);
+    atlas.dataset.zen = String(value);
+    zenToggle.setAttribute("aria-pressed", String(value));
+    if (value) {
+      closeInstruments();
+      if (searchOpen) setSearchOpen(false);
+      if (state.value.panel.length) actions.closePanel();
+    }
+  }
+
+  zenToggle.addEventListener("click", () => setZen(atlas.dataset.zen !== "true"));
+  zenExit.addEventListener("click", () => setZen(false));
+
+  /* ==========================================================================
+     Bottom Frameless Vernier Era Strip & Problem Constellation Index
+     ========================================================================== */
+
+  const eraButtons = new Map();
+  const eraItems = [{ id: "", title: "全部", color: "#e8c682" }, ...eras.map(e => ({ id: e.id, title: e.short, color: e.color }))];
+  const eraNav = get("era-nav");
+  eraItems.forEach((item, idx) => {
+    if (idx > 0) eraNav.append(element("span", "strip-dot", "·"));
+    const btn = button(item.title, "strip-btn", () => actions.setEra(item.id));
+    btn.style.setProperty("--accent", item.color);
+    eraButtons.set(item.id, btn);
+    eraNav.append(btn);
+  });
+
+  const nebulaButtons = new Map();
+  const nebulaItems = [{ id: "", title: "全部", color: "#e8cf9d" }, ...graph.data.nebulae];
+  const nebulaNav = get("nebula-nav");
+  nebulaItems.forEach((item, idx) => {
+    if (idx > 0) nebulaNav.append(element("span", "strip-dot", "·"));
+    const btn = button(item.title, "strip-btn nebula-btn", () => {
+      const active = new Set(state.value.activeNebulae);
+      if (!item.id) active.clear();
+      else if (!active.delete(item.id)) active.add(item.id);
+      state.change({ activeNebulae: [...active] });
+    });
+    btn.style.setProperty("--accent", item.color);
+    nebulaButtons.set(item.id, btn);
+    nebulaNav.append(btn);
+  });
+
+  /* ==========================================================================
+     Wire Controls, Surface Toggle, Expandable Folio & Global Shortcuts
+     ========================================================================== */
+
+  get("brand-home").addEventListener("click", actions.home);
   get("mode-history").addEventListener("click", () => actions.setMode("history"));
   get("mode-structure").addEventListener("click", () => actions.setMode("structure"));
   get("clear-school").addEventListener("click", () => actions.setTradition(""));
   get("empty-reset").addEventListener("click", actions.home);
   get("reset").addEventListener("click", actions.home);
-  get("zoom-in").addEventListener("click", () => actions.zoom(1.42));
-  get("zoom-out").addEventListener("click", () => actions.zoom(1 / 1.42));
+  get("zoom-in").addEventListener("click", () => actions.zoom(1.45));
+  get("zoom-out").addEventListener("click", () => actions.zoom(1 / 1.45));
   get("line-switch").addEventListener("click", () => state.change({ mainOnly: !state.value.mainOnly }));
-  const orbitSwitch = get("orbit-switch");
-  if (orbitSwitch) {
-    orbitSwitch.addEventListener("click", () => state.change({ orbitEnabled: !state.value.orbitEnabled }));
-  }
-  const dialogueSwitch = get("dialogue-switch");
-  if (dialogueSwitch) {
-    dialogueSwitch.addEventListener("click", () => state.change({ showDialogues: !state.value.showDialogues }));
-  }
+  get("orbit-switch").addEventListener("click", () => state.change({ orbitEnabled: !state.value.orbitEnabled }));
+  get("dialogue-switch").addEventListener("click", () => state.change({ showDialogues: !state.value.showDialogues }));
   get("close-panel").addEventListener("click", actions.closePanel);
   get("panel-back").addEventListener("click", actions.backPanel);
 
-  // Reading sheet surface switcher (Classical Parchment / Night Ink)
+  // Obsidian Folio (default) / Archival Vellum surface toggle
   const surfaceButton = get("toggle-surface");
   function applySurface(surface) {
     panel.dataset.surface = surface;
-    surfaceButton.textContent = surface === "night" ? "纸页" : "夜墨";
-    try { localStorage.setItem("philosophy-atlas-surface", surface); } catch { /* ignore storage restrictions */ }
+    surfaceButton.textContent = surface === "parchment" ? "夜墨" : "宣纸";
+    try { localStorage.setItem("celestia-codex-surface", surface); } catch { /* ignore */ }
   }
   try {
-    const saved = localStorage.getItem("philosophy-atlas-surface");
-    if (saved === "night" || saved === "parchment") applySurface(saved);
-  } catch { /* ignore storage restrictions */ }
+    const saved = localStorage.getItem("celestia-codex-surface");
+    if (saved === "parchment" || saved === "night") applySurface(saved);
+  } catch { /* ignore */ }
   surfaceButton.addEventListener("click", () => {
-    applySurface(panel.dataset.surface === "night" ? "parchment" : "night");
+    applySurface(panel.dataset.surface === "parchment" ? "night" : "parchment");
   });
+
+  // Expandable reading folio width ("展卷" / "收卷")
+  const expandButton = get("toggle-expand");
+  expandButton.addEventListener("click", () => {
+    const next = panel.dataset.expanded !== "true";
+    panel.dataset.expanded = String(next);
+    expandButton.textContent = next ? "收卷" : "展卷";
+    actions.onLayoutChange?.();
+  });
+
   for (const [kind, trigger] of Object.entries(menuButtons)) {
-    trigger.addEventListener("click", () => state.value.panel.at(-1)?.kind === kind ? actions.closePanel() : state.show({ kind }));
+    trigger.addEventListener("click", () => {
+      closeInstruments();
+      if (state.value.panel.at(-1)?.kind === kind) actions.closePanel();
+      else state.show({ kind });
+    });
   }
+
   document.addEventListener("keydown", event => {
-    if (event.key === "Escape" && state.value.panel.length) actions.closePanel();
-    if (event.key === "/" && !event.ctrlKey && !event.metaKey && !event.target.closest?.("input,textarea,[contenteditable]")) {
+    const inField = Boolean(event.target.closest?.("input,textarea,select,[contenteditable]"));
+    if (event.key === "Escape") {
+      if (searchOpen) setSearchOpen(false);
+      else if (atlas.dataset.zen === "true") setZen(false);
+      else if (!instrumentsPopover.hidden) closeInstruments();
+      else if (state.value.panel.length) actions.closePanel();
+      return;
+    }
+    if (inField || event.ctrlKey || event.metaKey || event.altKey) return;
+    if (event.key === "/") {
       event.preventDefault();
-      state.show({ kind: "search" });
+      setSearchOpen(true);
+    } else if (event.key === "h" || event.key === "H") {
+      event.preventDefault();
+      setZen(atlas.dataset.zen !== "true");
     }
   });
 
   function update(next, before) {
-    if (next.panel !== before?.panel) renderPanel(next.panel.at(-1), before?.panel.at(-1));
-    if (next.mode === before?.mode && next.activeNebulae === before.activeNebulae && next.filters === before.filters
-      && next.mainOnly === before.mainOnly && next.showDialogues === before.showDialogues
+    if (next.panel !== before?.panel) {
+      if (next.panel.length && atlas.dataset.zen === "true") setZen(false);
+      renderPanel(next.panel.at(-1), before?.panel.at(-1));
+    }
+    if (next.mode === before?.mode
+      && next.activeNebulae === before.activeNebulae
+      && next.filters === before.filters
+      && next.mainOnly === before.mainOnly
+      && next.showDialogues === before.showDialogues
       && next.orbitEnabled === before.orbitEnabled) return;
+
     atlas.dataset.mode = next.mode;
     get("mode-history").setAttribute("aria-pressed", String(next.mode === "history"));
     get("mode-structure").setAttribute("aria-pressed", String(next.mode === "structure"));
-    get("era-nav").hidden = next.mode !== "history";
+    get("history-ruler").hidden = next.mode !== "history";
     get("nebula-nav").hidden = next.mode !== "structure";
+
     for (const [id, item] of nebulaButtons) {
       const pressed = id ? next.activeNebulae.includes(id) : !next.activeNebulae.length;
       item.setAttribute("aria-pressed", String(pressed));
     }
-    for (const [id, item] of eraButtons) item.setAttribute("aria-pressed", String(next.filters.era === id));
+    for (const [id, item] of eraButtons) {
+      item.setAttribute("aria-pressed", String(next.filters.era === id));
+    }
+
     const tradition = graph.traditionById.get(next.filters.tradition);
     const clearSchool = get("clear-school");
     clearSchool.hidden = !tradition;
-    clearSchool.textContent = tradition ? tradition.title + " ×" : "";
+    clearSchool.textContent = tradition ? `× ${tradition.title}` : "";
+
     const count = state.filterPeople().length;
-    get("map-count").textContent = count + " 位人物";
+    get("map-count").textContent = `收录 ${count} 位哲学家`;
     get("map-empty").hidden = Boolean(count);
-    get("line-switch").textContent = next.mainOnly ? "主线" : "全部关系";
-    get("line-switch").setAttribute("aria-pressed", String(!next.mainOnly));
-    if (dialogueSwitch) {
-      dialogueSwitch.setAttribute("aria-pressed", String(Boolean(next.showDialogues)));
-    }
-    if (orbitSwitch) {
-      const enabled = Boolean(next.orbitEnabled);
-      orbitSwitch.setAttribute("aria-pressed", String(enabled));
-      orbitSwitch.textContent = enabled ? "星仪运转" : "星仪静止";
-    }
+
+    const lineBtn = get("line-switch");
+    lineBtn.textContent = next.mainOnly ? "主线脉络" : "全部关系";
+    lineBtn.setAttribute("aria-pressed", String(!next.mainOnly));
+
+    const diagBtn = get("dialogue-switch");
+    diagBtn.setAttribute("aria-pressed", String(Boolean(next.showDialogues)));
+
+    const orbitBtn = get("orbit-switch");
+    orbitBtn.setAttribute("aria-pressed", String(Boolean(next.orbitEnabled)));
+    orbitBtn.textContent = next.orbitEnabled ? "星仪公转 · 开" : "星仪公转 · 静";
   }
 
-  function updateCamera({ level, zoom }) {
-    get("zoom-value").value = Math.round(zoom * 100) + "%";
+  function updateCamera(snapshot) {
+    const { level, zoom, ticks, ovAlpha, mode } = snapshot;
+    const zoomDisplay = zoom < 10 ? zoom.toFixed(1) + "×" : Math.round(zoom) + "×";
+    get("zoom-value").value = zoomDisplay;
+
+    // Update live projected century year ticks along the engraved brass vernier ruler
+    if (mode === "history" && ovAlpha > 0.02 && ticks.length) {
+      const box = rulerYears.getBoundingClientRect();
+      if (box.width > 40) {
+        let lastX = -Infinity;
+        const filtered = [];
+        for (const tick of ticks) {
+          const localX = tick.x - box.left;
+          if (localX < 24 || localX > box.width - 24) continue;
+          if (localX - lastX < 82) continue;
+          lastX = localX;
+          filtered.push({ label: tick.label, x: localX });
+        }
+        const key = filtered.map(t => `${t.label}:${Math.round(t.x)}`).join("|");
+        if (key !== lastTicksKey) {
+          lastTicksKey = key;
+          rulerYears.replaceChildren(...filtered.map(t => {
+            const span = element("span", "vernier-year", t.label);
+            span.style.left = t.x.toFixed(1) + "px";
+            return span;
+          }));
+        }
+      }
+    } else if (lastTicksKey) {
+      lastTicksKey = "";
+      rulerYears.replaceChildren();
+    }
+
     if (lastLevel === level) return;
     lastLevel = level;
     atlas.dataset.level = level;
     get("level-indicator").textContent = levelTitles[level];
-    const scaleBadge = get("scale-badge");
-    if (scaleBadge) scaleBadge.textContent = levelTitles[level];
-    const keys = [["师承", "师承"], ["承接", "承接"], ["回应", "回应"], ["交往", "交往"], ["对读", "问题对读"]];
-    if (level >= 1) keys.push(["theme-work", "问题与著作"], ["theme-relation", "相关问题"]);
+    get("scale-badge").textContent = levelTitles[level];
+
+    const keys = [
+      ["师承", "师承"],
+      ["承接", "承接"],
+      ["回应", "回应"],
+      ["交往", "交往"],
+      ["对读", "问题对读"],
+    ];
+    if (level >= 1) keys.push(["theme-work", "问题与著作"], ["theme-relation", "问题张力"]);
     if (level === 2) keys.push(["work-section", "原著章段"]);
     legend.replaceChildren(...keys.map(([key, label]) => {
       const item = element("span", "legend-item");

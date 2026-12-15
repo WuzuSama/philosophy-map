@@ -15,13 +15,14 @@ import { createHud } from "./ui/hud.js";
 
 const graph = createGraph(window.philosophyAtlasData);
 const geometries = createSystems(graph);
-const layouts = { history: layoutHistory(graph, geometries), structure: layoutStructure(graph, geometries) };
+const layouts = {
+  history: layoutHistory(graph, geometries),
+  structure: layoutStructure(graph, geometries),
+};
 const landmarks = new Set(graph.data.layouts.history.landmarkIds);
 const state = createState(graph);
 const viewport = document.getElementById("viewport");
 const edgeNav = document.getElementById("edge-navigator");
-const navigation = document.querySelector(".map-navigation");
-const footer = document.querySelector(".map-footer");
 const sheet = document.getElementById("reading-panel");
 const reducedMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 const layout = () => layouts[state.value.mode];
@@ -29,6 +30,10 @@ const layout = () => layouts[state.value.mode];
 const orbit = createOrbitController({ graph, reducedMotion });
 const routingMemory = createEdgeRoutingMemory();
 const fadeNebulae = createNebulaFade();
+
+const INTRO_MS = 1100;
+const MODE_TRANSITION_MS = 860;
+const introStart = performance.now();
 
 let frame = 0;
 let transition = null;
@@ -38,6 +43,7 @@ let lastSnapshot = null;
 let keyboardFocusId = null;
 let navEdgeId = null;
 let resetPhasesAtHome = false;
+let introDone = false;
 
 function invalidate() {
   if (!frame) frame = requestAnimationFrame(draw);
@@ -45,9 +51,26 @@ function invalidate() {
 
 const camera = createCamera(invalidate, { reducedMotion });
 
+function curvedMix(a, b, t, seed) {
+  const linear = mixPoint(a, b, t);
+  if (t <= 0 || t >= 1) return linear;
+  const dx = b.x - a.x;
+  const dy = b.y - a.y;
+  const len = Math.hypot(dx, dy);
+  if (len < 2) return linear;
+  const swirl = Math.sin(Math.PI * t) * Math.min(82, len * 0.14) * (seed >= 0.5 ? 1 : -1);
+  return {
+    x: linear.x - (dy / len) * swirl,
+    y: linear.y + (dx / len) * swirl,
+  };
+}
+
 function positionRoot(id, zoom) {
   const target = rootPosition(layout(), id, zoom);
-  return transition ? mixPoint(transition.origin(id, zoom), target, transition.mix) : target;
+  if (!transition) return target;
+  const from = transition.origin(id, zoom);
+  const seed = transition.seeds.get(id) ?? 0.5;
+  return curvedMix(from, target, transition.mix, seed);
 }
 
 function positionNode(node, zoom) {
@@ -75,10 +98,24 @@ function draw(now) {
   if (wasMoving && !moving) {
     orbit.unlockTransient("flight");
   }
+
+  let introMix = 1;
+  if (!introDone) {
+    if (reducedMotion()) {
+      introDone = true;
+    } else {
+      const p = Math.min(1, Math.max(0, (now - introStart) / INTRO_MS));
+      introMix = 1 - (1 - p) ** 3;
+      if (p >= 1) introDone = true;
+    }
+  }
+
   if (transition && semanticLevel(camera.pose.zoom) === 0) {
     transition.start ??= now;
-    const progress = Math.min(1, (now - transition.start) / 420);
-    transition.mix = progress * progress * (3 - 2 * progress);
+    const progress = Math.min(1, (now - transition.start) / MODE_TRANSITION_MS);
+    transition.mix = progress < 0.5
+      ? 4 * progress * progress * progress
+      : 1 - (-2 * progress + 2) ** 3 / 2;
     if (progress === 1) transition = null;
   } else if (transition?.start != null || transition && !moving) {
     transition = null;
@@ -90,47 +127,87 @@ function draw(now) {
   }
 
   const orbitStatus = orbit.step(now, {
-    layout: layout(), state, camera, visibleSystems: lastVisibleSystems,
+    layout: layout(),
+    state,
+    camera,
+    visibleSystems: lastVisibleSystems,
     activeHoveredEdge: state.value.hovered,
   });
+
+  // Smoothly co-orbit with a tracked work or section while its host planet continues gliding around its star!
+  if (!moving && !camera.isGestureActive() && orbitStatus.phaseChanged && tracked?.kind === "node") {
+    const trackedNode = graph.nodes.get(tracked.id);
+    if (trackedNode && trackedNode.depth >= 1) {
+      camera.follow(framedPositionForNode(trackedNode, camera.pose.zoom));
+    }
+  }
 
   const nebulaBlend = fadeNebulae(state.value.activeNebulae, now, reducedMotion());
   const snapshot = makeSnapshot({
     nebulaBlend,
-    graph, layout: layout(), state, camera, positionRoot, landmarks,
-    orbit, routingMemory, now, transitionMix: transition ? transition.mix : 1,
+    graph,
+    layout: layout(),
+    state,
+    camera,
+    positionRoot,
+    landmarks,
+    orbit,
+    routingMemory,
+    now,
+    transitionMix: transition ? transition.mix : 1,
   });
   lastVisibleSystems = snapshot.visibleSystems;
   lastSnapshot = snapshot;
 
   const astrolabeActive = Boolean(state.value.orbitEnabled) && !reducedMotion() && !document.hidden;
   const explicitTarget = resolveAstrolabeTarget(snapshot.level);
-  const dynamicStatus = renderer.draw(snapshot, { now, astrolabeActive, explicitTarget });
+  const dynamicStatus = renderer.draw(snapshot, { now, astrolabeActive, explicitTarget, introMix });
   hud.updateCamera(snapshot);
 
-  if (moving || transition || nebulaBlend.animating || orbitStatus.animating || dynamicStatus.animating || (wasMoving && !moving)) {
+  // Maintain gentle living cosmos scintillation & cosmic breath while visible (pauses immediately when hidden or reduced-motion)
+  const ambientAlive = !document.hidden && !reducedMotion();
+  if (ambientAlive || !introDone || moving || transition || nebulaBlend.animating || orbitStatus.animating || dynamicStatus.animating || (wasMoving && !moving)) {
     invalidate();
   }
+}
+
+function targetFolioObstruction(width, height) {
+  if (sheet.dataset.open !== "true" || sheet.inert) return null;
+  if (width <= 900) {
+    if (sheet.dataset.kind === "menu") {
+      return { left: 0, top: 86, right: width, bottom: height };
+    }
+    const h = Math.min(height * 0.46, 390);
+    return { left: 0, top: Math.max(86, height - h), right: width, bottom: height };
+  }
+  const folioW = sheet.dataset.expanded === "true"
+    ? Math.min(620, width * 0.5)
+    : Math.min(416, width - 32);
+  return {
+    left: Math.max(0, width - folioW),
+    top: 0,
+    right: width,
+    bottom: height,
+  };
 }
 
 function measure() {
   const width = viewport.clientWidth;
   const height = viewport.clientHeight;
-  const y = navigation.getBoundingClientRect().bottom;
-  const bottom = footer.getBoundingClientRect().top;
-  const top = Math.min(y + 12, height - 1);
-  const frameBox = { left: 18, top, right: width - 18, bottom: Math.max(top + 1, bottom - 20) };
-  sheet.style.setProperty("--panel-top", Math.ceil(top + 2) + "px");
-  sheet.style.setProperty("--panel-bottom", Math.ceil(Math.max(58, height - bottom + 12)) + "px");
-  const obstruction = sheet.inert ? null : {
-    left: sheet.offsetLeft, top: sheet.offsetTop, right: sheet.offsetLeft + sheet.offsetWidth,
-    bottom: sheet.offsetTop + sheet.offsetHeight,
+  const topPad = width < 840 ? 96 : 100;
+  const bottomPad = width < 840 ? 82 : 88;
+  const frameBox = {
+    left: 28,
+    top: topPad,
+    right: Math.max(29, width - 28),
+    bottom: Math.max(topPad + 1, height - bottomPad),
   };
+  const obstruction = targetFolioObstruction(width, height);
   camera.measure({ width, height }, frameBox, obstruction);
 }
 
 function overviewBounds() {
-  return boundsOf([...layout().overviewPositions.values()], 14);
+  return boundsOf([...layout().overviewPositions.values()], 22);
 }
 
 function baseUnit() {
@@ -140,14 +217,14 @@ function baseUnit() {
 function overviewUnit() {
   const bounds = overviewBounds();
   const unit = camera.fitUnit(bounds);
-  const hasSidePanel = camera.area.right - camera.area.left < viewport.clientWidth - 70;
+  const hasSidePanel = camera.area.right - camera.area.left < viewport.clientWidth - 90;
   return hasSidePanel ? camera.fitUnit(bounds, camera.area) : unit;
 }
 
 function locateHome(duration) {
   tracked = { kind: "home" };
   const bounds = overviewBounds();
-  camera.locate(() => centerOf(bounds), 1, overviewUnit(), duration);
+  camera.locate(() => centerOf(bounds), 1, overviewUnit(), duration, { arc: false });
 }
 
 function home() {
@@ -156,7 +233,7 @@ function home() {
   state.change({ selected: null, hovered: null, activeNebulae: [] });
   state.clearFilters();
   measure();
-  locateHome();
+  locateHome(740);
 }
 
 function clampZoom(value, min, max) {
@@ -171,9 +248,9 @@ function focusTier(node) {
 
 function personSystemZoom(personId, safeSpan, unit) {
   const geometry = geometries.get(personId);
-  const worldRadius = Math.max(9, geometry?.radius ?? 16);
-  const desiredRadiusPx = safeSpan * 0.35;
-  return clampZoom(desiredRadiusPx / Math.max(1e-4, worldRadius * unit), SYSTEM_FOCUS, 15.8);
+  const worldRadius = Math.max(9.5, geometry?.radius ?? 16);
+  const desiredRadiusPx = safeSpan * 0.325;
+  return clampZoom(desiredRadiusPx / Math.max(1e-4, worldRadius * unit), SYSTEM_FOCUS, 15.2);
 }
 
 function workSatelliteZoom(workNode, safeSpan, unit) {
@@ -181,8 +258,8 @@ function workSatelliteZoom(workNode, safeSpan, unit) {
   const orbitRing = geometry?.orbits.find(item => item.depth === 2 && item.nodeId === workNode.id);
   const satRadius = orbitRing?.radius ?? 3.4;
   const count = workNode.record.sections.length;
-  const desiredRingPx = Math.min(safeSpan * 0.34, Math.max(125, 100 + count * 22));
-  return clampZoom(desiredRingPx / Math.max(1e-4, satRadius * unit), 28, 66);
+  const desiredRingPx = Math.min(safeSpan * 0.30, Math.max(118, 94 + count * 20));
+  return clampZoom(desiredRingPx / Math.max(1e-4, satRadius * unit), 28, 62);
 }
 
 function idealNodeZoom(node) {
@@ -237,12 +314,25 @@ function lockFlightForNodes(nodes) {
   orbit.lockTransient("flight", personIds, workIds);
 }
 
+function framedPositionForNode(node, zoom) {
+  const target = positionNode(node, zoom);
+  // When focusing a section satellite, compose with subtle gravity toward its host work globe
+  // so both the chosen section AND its parent work horological astrolabe remain balanced in view
+  if (node.depth === 2 && node.workId) {
+    const parentWork = graph.nodes.get(node.workId);
+    if (parentWork) {
+      return mixPoint(target, positionNode(parentWork, zoom), 0.36);
+    }
+  }
+  return target;
+}
+
 function locateNode(id, duration, preserveHigher = false) {
   const node = graph.nodes.get(id);
   resetPhasesAtHome = false;
   lockFlightForNodes([node]);
   tracked = { kind: "node", id };
-  camera.locate(zoom => positionNode(node, zoom), nodeZoom(node, preserveHigher), baseUnit(), duration);
+  camera.locate(zoom => framedPositionForNode(node, zoom), nodeZoom(node, preserveHigher), baseUnit(), duration, { arc: true });
 }
 
 function filtersFor(ids) {
@@ -262,8 +352,10 @@ function selectNode(id, nested = false) {
   state.select(id, { kind: "node", id }, nested, filtersFor([node.personId]));
   measure();
   const preserveHigher = Boolean(
-    !previous
-    || (previous.personId === node.personId && focusTier(node) >= focusTier(previous)),
+    previous
+    && previous.personId === node.personId
+    && focusTier(node) === focusTier(previous)
+    && camera.pose.zoom <= idealNodeZoom(node) * 1.35,
   );
   locateNode(id, undefined, preserveHigher);
 }
@@ -282,8 +374,10 @@ function selectEdge(id, nested = false) {
     const distance = point => Math.hypot(center.x - point.x, center.y - point.y);
     const target = graph.nodes.get(distance(a) < distance(b) ? from : to);
     tracked = { kind: "edge-end", id: target.id, zoom: camera.pose.zoom };
-    camera.locate(zoom => positionNode(target, zoom), camera.pose.zoom);
-  } else locateNode(tracked.id);
+    camera.locate(zoom => positionNode(target, zoom), camera.pose.zoom, undefined, 580, { arc: false });
+  } else {
+    locateNode(tracked.id);
+  }
 }
 
 function fitEdge(edge, duration) {
@@ -297,37 +391,45 @@ function fitEdge(edge, duration) {
   for (const level of [2, 1, 0]) {
     const { from, to } = graph.resolveEdgeEndpoints(edge, level);
     if (level > Math.max(graph.nodes.get(from).depth, graph.nodes.get(to).depth)) continue;
-    const zoom = level === 0 ? 1 : level === 1 ? SYSTEM_ZOOM : SECTION_ZOOM;
+    if (level === 0) {
+      const points = [from, to].map(id => positionNode(graph.nodes.get(id), 1));
+      const box = boundsOf(points, 28);
+      const optimalZoom = clampZoom(camera.fitUnit(box, camera.area) / unit, 1.05, SYSTEM_ZOOM - 0.25);
+      const zoomedPoints = [from, to].map(id => positionNode(graph.nodes.get(id), optimalZoom));
+      fit = { point: centerOf(boundsOf(zoomedPoints, 16)), zoom: optimalZoom };
+      break;
+    }
+    const zoom = level === 1 ? SYSTEM_ZOOM : SECTION_ZOOM;
     const points = [from, to].map(id => positionNode(graph.nodes.get(id), zoom));
-    const box = boundsOf(points, 5);
+    const box = boundsOf(points, 7);
     fit = { point: centerOf(box), zoom };
     if ((box.right - box.left) * zoom * unit <= camera.area.right - camera.area.left
       && (box.bottom - box.top) * zoom * unit <= camera.area.bottom - camera.area.top) break;
   }
   tracked = { kind: "edge", edge };
-  camera.locate(() => fit.point, fit.zoom, unit, duration);
+  camera.locate(() => fit.point, fit.zoom, unit, duration, { arc: true });
 }
 
 function fitPeople(ids, duration) {
   if (!ids.length) return locateHome(duration);
   const unit = overviewUnit();
   const positions = ids.map(id => layout().overviewPositions.get(id));
-  const box = boundsOf(positions, 34);
+  const box = boundsOf(positions, 38);
   const zoom = Math.min(2.45, camera.fitUnit(box) / unit);
   tracked = { kind: "people", ids };
-  camera.locate(() => centerOf(box), zoom, unit, duration);
+  camera.locate(() => centerOf(box), zoom, unit, duration, { arc: false });
 }
 
-function refocus(duration) {
+function refocus(duration, { allowZoomAdapt = false } = {}) {
   if (!tracked) return invalidate();
-  if (tracked.kind === "node") return locateNode(tracked.id, duration, true);
+  if (tracked.kind === "node") return locateNode(tracked.id, duration, !allowZoomAdapt);
   if (tracked.kind === "people") return fitPeople(tracked.ids, duration);
   if (tracked.kind === "edge") return fitEdge(tracked.edge, duration);
   if (tracked.kind === "edge-end") {
     const { id, zoom } = tracked;
     const target = graph.nodes.get(id);
     lockFlightForNodes([target]);
-    return camera.locate(value => positionNode(target, value), zoom, baseUnit(), duration);
+    return camera.locate(value => positionNode(target, value), zoom, baseUnit(), duration, { arc: false });
   }
   locateHome(duration);
 }
@@ -341,7 +443,8 @@ function setEra(id) {
 function setTradition(id) {
   state.close();
   state.change({
-    filters: { ...state.value.filters, tradition: id }, hovered: null,
+    filters: { ...state.value.filters, tradition: id },
+    hovered: null,
     selected: null,
   });
   measure();
@@ -354,22 +457,30 @@ function setMode(mode) {
   if (!reducedMotion()) {
     const source = layout();
     const prior = transition;
+    const seeds = new Map();
+    let idx = 0;
+    for (const id of graph.systems.keys()) {
+      seeds.set(id, ((idx * 37) % 100) / 100);
+      idx++;
+    }
     transition = {
       start: null,
       mix: 0,
+      seeds,
       origin(id, zoom) {
         const position = rootPosition(source, id, zoom);
-        return prior ? mixPoint(prior.origin(id, zoom), position, prior.mix) : position;
+        if (!prior) return position;
+        return curvedMix(prior.origin(id, zoom), position, prior.mix, prior.seeds.get(id) ?? 0.5);
       },
     };
   }
   state.change({ mode, activeNebulae: [], filters: { ...state.value.filters, era: "" }, hovered: null });
   measure();
   if (state.value.filters.tradition) fitPeople(state.filterPeople().map(system => system.root.id));
-  else locateHome();
+  else locateHome(840);
 }
 
-function zoom(multiplier, screen = centerOf(camera.area), duration = 220) {
+function zoom(multiplier, screen = centerOf(camera.area), duration = 230) {
   resetPhasesAtHome = false;
   tracked = null;
   camera.zoomBy(multiplier, screen, (world, before, after) => {
@@ -389,10 +500,36 @@ function zoom(multiplier, screen = centerOf(camera.area), duration = 220) {
   }, duration);
 }
 
+function reflowForSafeArea(duration = 460) {
+  const prevArea = camera.area;
+  const prevCenter = centerOf(prevArea);
+  const prevSpan = Math.max(120, Math.min(prevArea.right - prevArea.left, prevArea.bottom - prevArea.top));
+  const worldFocus = camera.unproject(prevCenter);
+
+  measure();
+
+  if (tracked) {
+    refocus(duration, { allowZoomAdapt: true });
+    return;
+  }
+
+  const nextArea = camera.area;
+  const nextCenter = centerOf(nextArea);
+  const nextSpan = Math.max(120, Math.min(nextArea.right - nextArea.left, nextArea.bottom - nextArea.top));
+  const spanRatio = Math.max(0.74, Math.min(1.32, nextSpan / prevSpan));
+  const shifted = Math.hypot(nextCenter.x - prevCenter.x, nextCenter.y - prevCenter.y) > 4
+    || Math.abs(spanRatio - 1) > 0.04;
+  if (shifted) {
+    const nextZoom = clampZoom(camera.pose.zoom * Math.pow(spanRatio, 0.72), 0.9, MAX_ZOOM);
+    camera.locate(() => worldFocus, nextZoom, camera.pose.unit, duration, { arc: false });
+  } else {
+    invalidate();
+  }
+}
+
 function closePanel() {
   state.close();
-  measure();
-  refocus();
+  reflowForSafeArea(520);
 }
 
 function backPanel() {
@@ -406,12 +543,18 @@ function backPanel() {
     const target = graph.nodes.get(from);
     lockFlightForNodes([target]);
     tracked = { kind: "edge-end", id: from, zoom: camera.pose.zoom };
-    camera.locate(zoom => positionNode(target, zoom), camera.pose.zoom);
-  } else refocus();
+    camera.locate(zoom => positionNode(target, zoom), camera.pose.zoom, undefined, 580, { arc: false });
+  } else reflowForSafeArea(520);
+}
+
+function onLayoutChange() {
+  // Deterministic target safe-area computation lets the map smoothly glide and adapt zoom
+  // in parallel with the CSS folio width transition (no waiting for transition end!)
+  reflowForSafeArea(460);
 }
 
 /* ==========================================================================
-   Keyboard-Accessible Visible Edge Navigator (Preserves Full Edge A11y on Canvas)
+   Keyboard-Accessible Visible Edge Navigator
    ========================================================================== */
 
 function interactiveVisibleEdges() {
@@ -479,19 +622,37 @@ if (edgeNav) {
 }
 
 const hud = createHud({
-  graph, state, actions: {
-    selectNode, selectEdge, locateNode, fitEdge, setEra,
-    setTradition, setMode, home, zoom, closePanel, backPanel,
+  graph,
+  state,
+  actions: {
+    selectNode,
+    selectEdge,
+    locateNode,
+    fitEdge,
+    setEra,
+    setTradition,
+    setMode,
+    home,
+    zoom,
+    closePanel,
+    backPanel,
+    onLayoutChange,
+    onPreviewHover: id => {
+      if (state.value.hovered !== id) state.change({ hovered: id });
+    },
   },
 });
 
 const renderer = createRenderer({
-  graph, viewport, invalidate,
+  graph,
+  viewport,
+  invalidate,
+  reducedMotion,
   skyStatic: document.getElementById("sky-static"),
   skyDynamic: document.getElementById("sky-dynamic"),
-  onNode: selectNode,
-  onEdge: selectEdge,
-  onRegion: setTradition,
+  onNode: id => selectNode(id),
+  onEdge: id => selectEdge(id),
+  onRegion: id => setTradition(id),
   onHover: id => {
     if (state.value.hovered !== id) state.change({ hovered: id });
   },
@@ -523,14 +684,20 @@ state.subscribe((next, before) => {
 
 document.addEventListener("visibilitychange", () => {
   orbit.setHidden(document.hidden);
-  if (!document.hidden && state.value.orbitEnabled && systemReveal(camera.pose.zoom) > 0.05) {
-    invalidate();
-  }
+  if (!document.hidden) invalidate();
 });
 
 bindCameraInput(viewport, {
-  zoom, home,
+  zoom,
+  home,
   setGestureActive: camera.setGestureActive,
+  onInterrupt: () => {
+    introDone = true;
+    camera.stopMotion();
+  },
+  onDragRelease: (vx, vy) => {
+    camera.startInertia(vx, vy);
+  },
   pan(dx, dy) {
     resetPhasesAtHome = false;
     tracked = null;
@@ -540,11 +707,11 @@ bindCameraInput(viewport, {
 
 const resizing = new ResizeObserver(() => {
   measure();
-  refocus(0);
+  refocus(0, { allowZoomAdapt: true });
 });
 resizing.observe(viewport);
-resizing.observe(navigation);
-resizing.observe(footer);
+
 hud.update(state.value);
 measure();
-locateHome(0);
+tracked = { kind: "home" };
+camera.introSettle(overviewBounds(), overviewUnit());

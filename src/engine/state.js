@@ -100,7 +100,7 @@ export function createState(graph) {
     change, filterPeople, highlight, search,
     clearFilters() { change({ filters: { era: "", tradition: "" } }); },
     select(id, panel, nested = false, filters = value.filters) {
-      change({ selected: id, filters, panel: nested ? [...value.panel, panel] : [panel] });
+      change({ selected: id, hovered: null, filters, panel: nested ? [...value.panel, panel] : [panel] });
     },
     show(panel, nested = false) { change({ panel: nested ? [...value.panel, panel] : [panel] }); },
     back() {

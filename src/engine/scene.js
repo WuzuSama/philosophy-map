@@ -22,7 +22,7 @@ export function nodePosition(layout, node, root, zoom, orbit) {
   const delta = rotate(parent.x, parent.y, theta);
   if (node.depth === 2) {
     const local = rotate(offset.localX, offset.localY, theta + (orbit?.getWorkAngle(node.workId) ?? 0));
-    const reveal = 0.25 + 0.75 * sectionReveal(zoom);
+    const reveal = 0.22 + 0.78 * sectionReveal(zoom);
     delta.x += local.x * reveal;
     delta.y += local.y * reveal;
   }
@@ -40,17 +40,16 @@ function intersects(bounds, screen) {
     && bounds.bottom >= screen.top && bounds.top <= screen.bottom;
 }
 
-// The control point can bow beyond the endpoints by curvature times the chord.
-// Include each system envelope for tangent and outer-ring detours.
 function mayCross(a, b, leftRadius, rightRadius, screen, curvature) {
   const pad = Math.max(leftRadius, rightRadius) + curvature * Math.hypot(b.x - a.x, b.y - a.y) + 1;
   return intersects({
-    left: Math.min(a.x, b.x) - pad, right: Math.max(a.x, b.x) + pad,
-    top: Math.min(a.y, b.y) - pad, bottom: Math.max(a.y, b.y) + pad,
+    left: Math.min(a.x, b.x) - pad,
+    right: Math.max(a.x, b.x) + pad,
+    top: Math.min(a.y, b.y) - pad,
+    bottom: Math.max(a.y, b.y) + pad,
   }, screen);
 }
 
-// A new selection starts at the last displayed intensities, even mid-fade.
 export function createNebulaFade() {
   let current = { weights: {}, focus: 0, animating: false };
   let origin = current;
@@ -64,12 +63,12 @@ export function createNebulaFade() {
     } else if (!current.animating) {
       return current;
     }
-    const t = reducedMotion ? 1 : Math.min(1, (now - start) / 460);
+    const t = reducedMotion ? 1 : Math.min(1, (now - start) / 560);
     const mix = t * t * (3 - 2 * t);
     const weights = {};
     for (const id of new Set([...Object.keys(origin.weights), ...ids])) {
       const weight = (origin.weights[id] ?? 0) * (1 - mix) + (ids.includes(id) ? mix : 0);
-      if (weight > 0) weights[id] = weight;
+      if (weight > 0.001) weights[id] = weight;
     }
     const focus = origin.focus * (1 - mix) + (ids.length ? mix : 0);
     current = { weights, focus, animating: t < 1 && (origin.focus > 0 || ids.length > 0) };
@@ -79,10 +78,19 @@ export function createNebulaFade() {
 
 export function makeSnapshot({
   nebulaBlend,
-  graph, layout, state, camera, positionRoot, landmarks, orbit, routingMemory, now = performance.now(), transitionMix = state.value.transitionMix ?? 1,
+  graph,
+  layout,
+  state,
+  camera,
+  positionRoot,
+  landmarks,
+  orbit,
+  routingMemory,
+  now = performance.now(),
+  transitionMix = state.value.transitionMix ?? 1,
 }) {
   const { pose, size, area } = camera;
-  const { mode, selected, filters, mainOnly, showDialogues } = state.value;
+  const { mode, selected, hovered, filters, mainOnly, showDialogues } = state.value;
   const level = semanticLevel(pose.zoom);
   const sysAlpha = systemReveal(pose.zoom);
   const secAlpha = sectionReveal(pose.zoom);
@@ -93,6 +101,7 @@ export function makeSnapshot({
   const screen = { left: 0, top: 0, right: size.width, bottom: size.height };
   const scopedSystems = state.filterPeople();
   const { nodeIds, edgeIds } = state.highlight(level);
+  const hasFocus = Boolean(selected || hovered);
   const highlightedPeople = new Set();
   for (const id of nodeIds) highlightedPeople.add(graph.nodes.get(id).personId);
   const roots = new Map();
@@ -104,18 +113,33 @@ export function makeSnapshot({
   const remotes = new Map();
   const panel = state.value.panel.at(-1);
   const chaseId = graph.edges.has(selected) ? selected : panel?.kind === "relation" ? panel.id : null;
-  const staticKey = JSON.stringify([mode, ...[pose.x, pose.y, pose.zoom, pose.unit].map(n => +n.toFixed(6)),
-    size.width, size.height, filters.era, filters.tradition, transitionMix, nebulaBlend]);
+  const staticKey = JSON.stringify([
+    mode,
+    ...[pose.x, pose.y, pose.zoom, pose.unit].map(n => +n.toFixed(6)),
+    size.width,
+    size.height,
+    filters.era,
+    filters.tradition,
+    +transitionMix.toFixed(4),
+    nebulaBlend,
+  ]);
 
   function pointFor(node) {
     if (points.has(node.id)) return points.get(node.id);
     const root = roots.get(node.personId);
     const world = nodePosition(layout, node, root.world, pose.zoom, orbit);
     const point = {
-      ...node, world, screen: node.depth ? camera.project(world) : root.screen,
+      ...node,
+      world,
+      screen: node.depth ? camera.project(world) : root.screen,
+      rootScreen: root.screen,
+      systemRadius: root.radius,
       radius: root.geometry.points.get(node.id).radius,
       reveal: node.depth === 0 ? 1 : node.depth === 1 ? sysAlpha : secAlpha,
-      landmark: landmarks.has(node.personId), selected: selected === node.id, highlighted: nodeIds.has(node.id),
+      landmark: landmarks.has(node.personId),
+      selected: selected === node.id,
+      hovered: hovered === node.id,
+      highlighted: nodeIds.has(node.id),
     };
     points.set(node.id, point);
     return point;
@@ -130,13 +154,13 @@ export function makeSnapshot({
     roots.set(id, { world, screen: center, geometry, radius });
     const dx = Math.max(screen.left - center.x, 0, center.x - screen.right);
     const dy = Math.max(screen.top - center.y, 0, center.y - screen.bottom);
-    if (Math.hypot(dx, dy) > radius + 64 && !highlightedPeople.has(id)) continue;
+    if (Math.hypot(dx, dy) > radius + 72 && !highlightedPeople.has(id)) continue;
 
     const view = { personId: id, screen: center, radius, works: [], hasVisibleChildren: false };
     visibleSystems.push(view);
     function visit(node) {
       const point = pointFor(node);
-      if (inside(point.screen, screen, Math.min(28, point.radius * scale + 16))) {
+      if (inside(point.screen, screen, Math.min(36, point.radius * scale + 24))) {
         nodes.push(point);
         if (node.kind === "work" || node.depth === 2) view.hasVisibleChildren = true;
       }
@@ -154,9 +178,9 @@ export function makeSnapshot({
       const reveal = ring.depth === 1 ? sysAlpha : secAlpha;
       if (reveal <= 0.01) continue;
       const anchor = points.get(ring.nodeId);
-      const radius = ring.radius * expandMix(pose.zoom) * (ring.depth === 1 ? 1 : 0.25 + 0.75 * secAlpha);
-      if (!inside(anchor.screen, screen, radius * scale + 16)) continue;
-      orbits.push({ ...ring, radius, reveal, screen: anchor.screen });
+      const radius = ring.radius * expandMix(pose.zoom) * (ring.depth === 1 ? 1 : 0.22 + 0.78 * secAlpha);
+      if (!inside(anchor.screen, screen, radius * scale + 24)) continue;
+      orbits.push({ ...ring, radius, reveal, screen: anchor.screen, personId: id });
       if (ring.depth === 2) view.works.push({ workId: ring.nodeId, screen: anchor.screen, radius: radius * scale });
     }
   }
@@ -174,7 +198,9 @@ export function makeSnapshot({
   function guard(root, personId, endpoint) {
     if (endpoint === personId) return null;
     return {
-      ...root.screen, personId, r: root.geometry.points.get(personId).radius * scale + 8,
+      ...root.screen,
+      personId,
+      r: root.geometry.points.get(personId).radius * scale + 10,
       outerRingRadius: (root.geometry.workOrbitRadius || root.geometry.themeOrbitRadius) * mixScale,
     };
   }
@@ -194,8 +220,6 @@ export function makeSnapshot({
       const left = roots.get(edge.fromPerson);
       const right = roots.get(edge.toPerson);
       if (!left || !right) return;
-      // Endpoint interpolation stays inside each envelope. Allow the corresponding
-      // displacement of the quadratic control point before resolving fine endpoints.
       if (!mayCross(left.screen, right.screen, left.radius * 1.25, right.radius * 1.25, screen, 0.11)) return;
       a = historyPoint(edge, "from");
       b = historyPoint(edge, "to");
@@ -207,7 +231,16 @@ export function makeSnapshot({
       if (!a || !b || !mayCross(a, b, 0, 0, screen, 0.06)) return;
     }
     const geometry = buildEdgeGeometry({
-      edge, a, b, area, fromGuard, toGuard, highlighted, chaseMode: chaseId === edge.id, routingMemory, now,
+      edge,
+      a,
+      b,
+      area,
+      fromGuard,
+      toGuard,
+      highlighted,
+      chaseMode: chaseId === edge.id,
+      routingMemory,
+      now,
     });
     if (!intersects(geometry.bounds, screen)) return;
     const remote = history && highlighted && geometry.remotePoint;
@@ -217,7 +250,14 @@ export function makeSnapshot({
       : clipPolyline(geometry.polyline, box);
     if (!clipped) return;
     const item = {
-      edge, from, to, ...geometry, reveal, highlighted, selected: selected === edge.id,
+      edge,
+      from,
+      to,
+      ...geometry,
+      reveal,
+      highlighted,
+      selected: selected === edge.id,
+      hovered: hovered === edge.id,
       ...clipped,
     };
     edges.push(item);
@@ -239,7 +279,6 @@ export function makeSnapshot({
       const members = region.personIds.filter(id => roots.has(id)).map(id => roots.get(id).screen);
       if (!members.length) continue;
       const center = centroid(members);
-      // Compute soft elliptical cloud spread in O(n) without expensive per-frame convex hulls
       let maxDx = 38;
       let maxDy = 32;
       for (const m of members) {
@@ -250,15 +289,46 @@ export function makeSnapshot({
       }
       const pad = Math.max(28, Math.min(82, (region.radius || 24) * scale * 0.72));
       regions.push({
-        ...region, center, rx: maxDx + pad, ry: maxDy + pad * 0.85,
-        reveal: ovAlpha, active: filters.tradition === region.id,
+        ...region,
+        center,
+        rx: maxDx + pad,
+        ry: maxDy + pad * 0.85,
+        reveal: ovAlpha,
+        active: filters.tradition === region.id,
       });
     }
   }
 
-  const ticks = ovAlpha > 0.01 ? layout.ticks.map(tick => ({ ...tick, reveal: ovAlpha, x: camera.project({ x: tick.x, y: 0 }).x }))
-    .filter(tick => tick.x > 15 && tick.x < size.width - 15) : [];
+  const ticks = ovAlpha > 0.01
+    ? layout.ticks.map(tick => ({ ...tick, reveal: ovAlpha, x: camera.project({ x: tick.x, y: 0 }).x }))
+      .filter(tick => tick.x > 24 && tick.x < size.width - 24)
+    : [];
 
-  return { mode, level, zoom: pose.zoom, pose, scale, size, area, ovAlpha, sysAlpha, secAlpha, nebulaBlend, nebulaAlpha,
-    nodes, edges, regions, orbits, ticks, staticKey, visibleSystems, remotes: Array.from(remotes.values()) };
+  return {
+    mode,
+    level,
+    zoom: pose.zoom,
+    pose,
+    scale,
+    size,
+    area,
+    ovAlpha,
+    sysAlpha,
+    secAlpha,
+    nebulaBlend,
+    nebulaAlpha,
+    hasFocus,
+    selected,
+    hovered,
+    transitionMix,
+    now,
+    nodes,
+    edges,
+    regions,
+    orbits,
+    ticks,
+    staticKey,
+    visibleSystems,
+    remotes: Array.from(remotes.values()),
+  };
 }

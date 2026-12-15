@@ -53,7 +53,8 @@ export function createSystems(graph) {
     }
 
     place(root, { x: 0, y: 0 });
-    const themeRing = ring(themes.map(() => ({ clearance: 2.2 })), 6.5);
+    const minThemeR = themes.length >= 5 ? 10.6 : 9.4;
+    const themeRing = ring(themes.map(() => ({ clearance: 2.35 })), minThemeR);
     if (themes.length) orbits.push({ nodeId: root.id, depth: 1, radius: themeRing.radius });
     themes.forEach((theme, index) => place(theme, themeRing.points[index]));
 
@@ -69,7 +70,7 @@ export function createSystems(graph) {
         clearance: sections.length ? satellites.radius + glyphRadii.chapter + .6 : glyphRadii.work + .55 };
     }).sort((a, b) => a.angle - b.angle);
 
-    const outerRing = ring(planets, themeRing.radius + Math.max(0, ...planets.map(item => item.clearance)) + 2);
+    const outerRing = ring(planets, themeRing.radius + Math.max(0, ...planets.map(item => item.clearance)) + 2.2);
     if (works.length) orbits.push({ nodeId: root.id, depth: 1, radius: outerRing.radius });
     planets.forEach(({ work, sections, satellites }, index) => {
       const point = outerRing.points[index];

@@ -4,7 +4,7 @@
 
 ## 从源码到网页
 
-当前是静态网页，使用原生 JavaScript、Canvas、SVG 和 DOM。数据和程序随仓库一起交付，读图不需要后端服务。
+当前是静态网页，使用原生 JavaScript、WebGL2（带 2D Canvas 回退）、2D Canvas 和 DOM。数据和程序随仓库一起交付，读图不需要后端服务。
 
 | 入口 | 负责的内容 |
 | --- | --- |
@@ -13,7 +13,7 @@
 | [traditions.json](../data/traditions.json) | 思想传统、成员身份和主归属 |
 | [layouts.json](../data/layouts.json) | 历史轨道、结构全景目标位置和索引排序 |
 | [nebulae.json](../data/nebulae.json) | 结构模式的问题、配色、核心问题引用和分支路径 |
-| [build-nebulae.mjs](../scripts/build-nebulae.mjs) | 从结构模式全景位置生成星云图集与拼合索引，用 `sharp` 将原尺寸 RGB 分块编码为 WebP，用 `zlib.crc32` 计算图集版本 |
+| [build-nebulae.mjs](../scripts/build-nebulae.mjs) | 从结构模式全景位置生成 12 条独立星云图层及物理密度合成的 `panorama` 全景图层，用 `sharp` 将原尺寸 RGB 分块编码为 WebP，用 `zlib.crc32` 计算图集版本 |
 | [validate.mjs](../scripts/validate.mjs) | 读取数据、校验字段与引用。作为命令运行时还检查布局几何和端点解析 |
 | [build-data.mjs](../scripts/build-data.mjs) | 构建浏览器数据包和应用包 |
 | [index.html](../index.html) · [atlas.css](../styles/atlas.css) · [favicon.svg](../favicon.svg) | 页面骨架、样式和图标，直接供浏览器加载 |
@@ -90,7 +90,7 @@ node scripts/validate.mjs
 
 同一条带可有多条路径，共用锚点可形成分叉。构建以全景避让后的位置为准。核心人物、分叉点和路径首尾保留原位，其余中间控制点可向两侧邻居的中点偏移，偏移受局部带宽限制。局部宽度和亮度随本带核心人物的聚集程度变化。多条带经过同一对相邻人物时，按无向端点对识别共用段，让各色弧线在两人之间分开。星云按世界坐标投影，星尘使用远景视差。
 
-`activeNebulae` 存放点亮的星云 ID，空数组显示全部星云。全景以 `lighten` 合成各带，点亮的星云用 `screen` 混色。高亮取所选各带 `themeIds` 对应的人物并集，光晕按本带核心人物、其他路径人物、路径外相关人物分别加权。问题节点直接按标签点亮。场景按当前亮度向新选择渐变，标签连点时从上一帧接续，系统开启减少动态效果时直接切换。交汇人物的光晕按各带亮度混色，星云随全景淡出，展开后仍为选中的核心问题标色。
+`activeNebulae` 存放点亮的星云 ID，空数组显示全部星云。全开态直接加载构建期物理合成的 `nebulaAtlas.panorama` 全景图层，点亮单条或多条星云时用 `screen` 叠加对应 `sprites` 图层。高亮取所选各带 `themeIds` 对应的人物并集，光晕按本带核心人物、其他路径人物、路径外相关人物分别加权。问题节点直接按标签点亮。场景按当前亮度向新选择渐变，标签连点时从上一帧接续，系统开启减少动态效果时直接切换。交汇人物的光晕按各带亮度混色，星云随全景淡出，展开后仍为选中的核心问题标色。
 
 历史模式首次绘制内容后，渲染器在浏览器空闲时低优先级预载图集。缺少绘制通知时从下一帧调度。提前进入结构模式会直接发起或复用请求。仅在星云可见时合成图层，图集晚于视图到达时逐渐显现。
 
@@ -102,9 +102,9 @@ node scripts/validate.mjs
 | [layout.js](../src/engine/layout.js) | 计算星系内相对位置、轨道和包络半径，分离根节点，返回全景及展开坐标 |
 | [layout-history.js](../src/engine/layout-history.js) · [layout-structure.js](../src/engine/layout-structure.js) | 历史按时间与传统排布，结构读取人物全景目标位置。两者复用星系内部几何与根节点分离 |
 | [state.js](../src/engine/state.js) | 管理筛选、选中、悬停、读本栈、检索和关系高亮 |
-| [camera.js](../src/engine/camera.js) · [orbit.js](../src/engine/orbit.js) | 管理视野、安全区、运动插值、语义层级和公转角度 |
+| [camera.js](../src/engine/camera.js) · [orbit.js](../src/engine/orbit.js) | 管理视野、安全区、运动插值、语义层级、全层级连续公转与聚焦随动 |
 | [scene.js](../src/engine/scene.js) · [edge-geometry.js](../src/engine/edge-geometry.js) | `makeSnapshot` 将空间坐标投影到屏幕，结合当前层级、可见性和路径计算产生一帧场景 |
-| [canvas-renderer.js](../src/ui/canvas-renderer.js) | 两层 Canvas 共用一套场景坐标，配合 SVG 符号、DOM 按钮和标签完成绘制与交互 |
+| [cosmos-webgl.js](../src/ui/cosmos-webgl.js) · [celestial-identity.js](../src/ui/celestial-identity.js) · [canvas-renderer.js](../src/ui/canvas-renderer.js) | 分别负责 WebGL2 深空星海/星云/光学恒星渲染、确定性程序化星系视觉身份与月相天球贴图、以及 2D 精密星仪/连线/动态文字避让与 DOM 命中层 |
 | [hud.js](../src/ui/hud.js) · [main.js](../src/main.js) | 前者呈现导航、索引和读本，后者连接事件、相机、布局切换和渲染调度 |
 
 **端点与索引。** `resolveEdgeEndpoints` 对跨人物关系两端分别处理。第 0 层取人物，第 1 层把章段折回所属作品，其余保留，第 2 层取已知的最细节点。缺失端点回到人物。`edgesByNode` 索引各层端点。新增阅读入口时应复用索引，别复制关系记录。

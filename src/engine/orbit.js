@@ -37,10 +37,17 @@ export function createOrbitController({ graph, reducedMotion = () => false }) {
     const node = graph.nodes.get(id);
     if (!node) return;
     if (node.depth === 0 && allowPersonOrbit) return;
-    hardPeople.add(node.personId);
-    if (node.kind === "work") {
-      if (!allowWorkSatOrbit || !node.record.sections?.length) hardWorks.add(node.id);
+    // Allow works & expanded sections to keep moving smoothly along their parent person's orbit
+    // (the camera seamlessly co-orbits tracked works/sections, while hover immediately brakes for clicking!)
+    if (node.kind === "work" && allowWorkSatOrbit) {
+      if (!node.record.sections?.length) hardWorks.add(node.id);
+      return;
     }
+    if (node.depth === 2 && allowWorkSatOrbit) {
+      return;
+    }
+    hardPeople.add(node.personId);
+    if (node.kind === "work") hardWorks.add(node.id);
     if (node.workId) hardWorks.add(node.workId);
   }
 
@@ -139,17 +146,20 @@ export function createOrbitController({ graph, reducedMotion = () => false }) {
     }
 
     for (const system of visibleSystems) {
-      const { personId, screen: center, radius, works, hasVisibleChildren } = system;
-      if (!inside(center, screen, radius + 64)) continue;
+      const { personId, screen: center, radius, works } = system;
+      const anyWorkOnScreen = works.some(w => inside(w.screen, screen, 160));
+      if (!inside(center, screen, radius + 96) && !anyWorkOnScreen) continue;
       seenPeople.add(personId);
       const geometry = layout.systems.get(personId);
       const worldR = geometry.workOrbitRadius || geometry.themeOrbitRadius || 10;
-      const personOmega = Math.min(0.068, 9.5 / Math.max(1, worldR * scale)) * (1 - q);
-      const guard = !inside(center, camera.area) && (hasVisibleChildren || zoom >= 16);
+      // Continuous Keplerian motion across ALL zoom scales:
+      // smoothly transitions from 9.2 px/s at Level 1 to a dignified 5.0 px/s at Level 2 so works NEVER freeze when sections expand!
+      const targetPxPerSec = 9.2 * (1 - q) + 7.2 * q;
+      const personOmega = Math.min(0.068, targetPxPerSec / Math.max(1, worldR * scale));
       const hover = hoverPeople.has(personId);
       const factor = reading && !hardPeople.has(personId) && !hover ? 0.55 : 1;
       advance(personId, personAngles, personSpeedFactor, hover ? 0 : factor,
-        personOmega, hardPeople.has(personId) || guard);
+        personOmega, hardPeople.has(personId));
 
       for (const work of works) {
         const { workId } = work;
@@ -157,7 +167,10 @@ export function createOrbitController({ graph, reducedMotion = () => false }) {
         const satelliteR = geometry.workMeta.get(workId).satelliteRadius * sectionScale;
         const omega = Math.min(0.075, 5.5 / Math.max(1, satelliteR)) * q;
         const workHover = hover || hoverWorks.has(workId);
-        advance(workId, workAngles, workSpeedFactor, workHover ? 0 : factor,
+        // Gentle calm pace (0.45x) when reading a specific chapter so epicycles stay alive without distracting
+        const readingChild = panel?.kind === "node" && graph.nodes.get(panel.id)?.workId === workId;
+        const satFactor = workHover ? 0 : (readingChild ? 0.45 : factor);
+        advance(workId, workAngles, workSpeedFactor, satFactor,
           omega, hardWorks.has(workId));
       }
     }
