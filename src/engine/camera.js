@@ -289,9 +289,17 @@ export function bindCameraInput(viewport, {
     } : a;
   }
 
+  let viewportBox = null;
+  function refreshViewportBox() {
+    viewportBox = viewport.getBoundingClientRect();
+  }
+  const boxObserver = new ResizeObserver(refreshViewportBox);
+  boxObserver.observe(viewport);
+  window.addEventListener("scroll", refreshViewportBox, { passive: true });
+
   function local(event) {
-    const box = viewport.getBoundingClientRect();
-    return { x: event.clientX - box.left, y: event.clientY - box.top };
+    if (!viewportBox) refreshViewportBox();
+    return { x: event.clientX - viewportBox.left, y: event.clientY - viewportBox.top };
   }
 
   viewport.addEventListener("wheel", event => {

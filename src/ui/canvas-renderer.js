@@ -36,8 +36,70 @@ const GRID_CELL = 44;
 const TAU = Math.PI * 2;
 const dom = (tag, className) => Object.assign(document.createElement(tag), { className });
 
-function placeGpu(element, x, y) {
-  element.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) translate(-50%, -50%)`;
+let cachedPhaseShadeSprite = null;
+function getPhaseShadeSprite() {
+  if (cachedPhaseShadeSprite) return cachedPhaseShadeSprite;
+  const size = 192;
+  const cx = size / 2;
+  const cy = size / 2;
+  const radius = size * 0.48;
+  const off = document.createElement("canvas");
+  off.width = size;
+  off.height = size;
+  const octx = off.getContext("2d");
+
+  octx.save();
+  octx.beginPath();
+  octx.arc(cx, cy, radius, 0, TAU);
+  octx.clip();
+
+  // Normalized chiaroscuro phase shading lit from angle 0 (rotated per planet at draw time)
+  const sunX = cx + radius * 0.56;
+  const sunY = cy;
+  const shadowGrad = octx.createRadialGradient(sunX, sunY, radius * 0.18, cx, cy, radius * 1.32);
+  shadowGrad.addColorStop(0, "rgba(255, 250, 238, 0.16)");
+  shadowGrad.addColorStop(0.42, "rgba(0, 0, 0, 0)");
+  shadowGrad.addColorStop(0.72, "rgba(3, 5, 12, 0.72)");
+  shadowGrad.addColorStop(1, "rgba(2, 4, 10, 0.94)");
+  octx.fillStyle = shadowGrad;
+  octx.fillRect(0, 0, size, size);
+
+  const limbGrad = octx.createRadialGradient(cx + radius * 0.56 * 1.38, cy, radius * 0.04, cx + radius * 0.28, cy, radius * 0.85);
+  limbGrad.addColorStop(0, "rgba(246, 236, 214, 0.30)");
+  limbGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
+  octx.fillStyle = limbGrad;
+  octx.fillRect(0, 0, size, size);
+  octx.restore();
+
+  cachedPhaseShadeSprite = off;
+  return off;
+}
+
+let cachedSparkSprite = null;
+function getSparkSprite() {
+  if (cachedSparkSprite) return cachedSparkSprite;
+  const size = 32;
+  const half = size / 2;
+  const off = document.createElement("canvas");
+  off.width = size;
+  off.height = size;
+  const octx = off.getContext("2d");
+  const grad = octx.createRadialGradient(half, half, 0, half, half, half);
+  grad.addColorStop(0, "rgba(255, 248, 234, 0.82)");
+  grad.addColorStop(0.45, "rgba(240, 206, 142, 0.34)");
+  grad.addColorStop(1, "rgba(240, 206, 142, 0)");
+  octx.fillStyle = grad;
+  octx.fillRect(0, 0, size, size);
+  cachedSparkSprite = off;
+  return off;
+}
+
+let cumScratch = new Float32Array(256);
+function ensureCumScratch(len) {
+  if (cumScratch.length < len) {
+    cumScratch = new Float32Array(Math.max(len, cumScratch.length * 2));
+  }
+  return cumScratch;
 }
 
 function sync(cache, items, key, create, update) {
@@ -191,7 +253,7 @@ function samplePointAtDistance(polyline, cumLengths, totalLength, targetDist) {
   if (targetDist <= 0) return polyline[0];
   if (targetDist >= totalLength) return polyline[polyline.length - 1];
   let lo = 0;
-  let hi = cumLengths.length - 1;
+  let hi = polyline.length - 1;
   while (lo < hi - 1) {
     const mid = (lo + hi) >> 1;
     if (cumLengths[mid] <= targetDist) lo = mid;
@@ -222,24 +284,6 @@ function drawCurvedText(ctx, text, cx, cy, radius, centerAngle, spreadPerChar, a
     ctx.fillText(chars[i], 0, 0);
     ctx.restore();
   }
-  ctx.restore();
-}
-
-function drawArrowhead(ctx, arrow, color, alpha, width) {
-  if (!arrow?.show) return;
-  const { tipX, tipY, angle } = arrow;
-  const wing = 5.4;
-  ctx.save();
-  ctx.strokeStyle = color;
-  ctx.globalAlpha = alpha;
-  ctx.lineWidth = width;
-  ctx.lineCap = "round";
-  ctx.lineJoin = "round";
-  ctx.beginPath();
-  ctx.moveTo(tipX - wing * Math.cos(angle + 0.46), tipY - wing * Math.sin(angle + 0.46));
-  ctx.lineTo(tipX, tipY);
-  ctx.lineTo(tipX - wing * Math.cos(angle - 0.46), tipY - wing * Math.sin(angle - 0.46));
-  ctx.stroke();
   ctx.restore();
 }
 
@@ -447,45 +491,24 @@ function drawTexturedWorkPlanet(ctx, node, x, y, r, identity, patina, alpha, act
   // 1. Back half of whisper-thin translucent rings / armillary hoops
   drawPlanetRings(ctx, radius, ringStyle, tilt, patina, active, true, secAlpha);
 
-  // 2. Cached 192x192 nocturnal-mineral & copperplate engraved celestial sphere
+  // 2. Cached 192x192 nocturnal-mineral sphere + pre-baked chiaroscuro phase shading (zero per-frame clip/gradients!)
   const sprite = getPlanetSurfaceCanvas(node.id, identity);
-  ctx.save();
-  ctx.beginPath();
-  ctx.arc(0, 0, radius, 0, TAU);
-  ctx.clip();
-
-  // Deep space dark base so night hemisphere melts effortlessly into the void
-  ctx.fillStyle = "#050811";
-  ctx.fillRect(-radius, -radius, radius * 2, radius * 2);
-  ctx.drawImage(sprite, -radius, -radius, radius * 2, radius * 2);
+  const drawR = radius / 0.96;
+  ctx.drawImage(sprite, -drawR, -drawR, drawR * 2, drawR * 2);
 
   // Subtle translucent ring shadow cast across planet surface at high magnification
   if (ringStyle !== "none" && radius >= 15) {
     ctx.save();
     ctx.rotate(tilt);
-    ctx.fillStyle = "rgba(3, 5, 12, 0.28)";
-    ctx.fillRect(-radius * 1.1, radius * 0.04, radius * 2.2, radius * 0.12);
+    ctx.fillStyle = "rgba(3, 5, 12, 0.26)";
+    ctx.fillRect(-radius * 0.92, radius * 0.04, radius * 1.84, radius * 0.11);
     ctx.restore();
   }
 
-  // Authentic astronomical chiaroscuro phase shading (lit gibbous/crescent limb faces the philosopher's star;
-  // dark night hemisphere sinks seamlessly into cosmic velvet — zero flat cartoon ball!)
-  const sunX = Math.cos(lightAngle) * radius * 0.56;
-  const sunY = Math.sin(lightAngle) * radius * 0.56;
-  const shadowGrad = ctx.createRadialGradient(sunX, sunY, radius * 0.18, 0, 0, radius * 1.32);
-  shadowGrad.addColorStop(0, "rgba(255, 250, 238, 0.16)");
-  shadowGrad.addColorStop(0.42, "rgba(0, 0, 0, 0)");
-  shadowGrad.addColorStop(0.72, "rgba(3, 5, 12, 0.72)");
-  shadowGrad.addColorStop(1, "rgba(2, 4, 10, 0.94)");
-  ctx.fillStyle = shadowGrad;
-  ctx.fillRect(-radius, -radius, radius * 2, radius * 2);
-
-  // Delicate atmospheric Fresnel sheen strictly on the star-facing edge
-  const limbGrad = ctx.createRadialGradient(sunX * 1.38, sunY * 1.38, radius * 0.04, sunX * 0.5, sunY * 0.5, radius * 0.85);
-  limbGrad.addColorStop(0, rgba(archetype.rimRgb, 0.42));
-  limbGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
-  ctx.fillStyle = limbGrad;
-  ctx.fillRect(-radius, -radius, radius * 2, radius * 2);
+  // Authentic astronomical chiaroscuro phase shading via rotated pre-baked sprite
+  ctx.save();
+  ctx.rotate(lightAngle);
+  ctx.drawImage(getPhaseShadeSprite(), -drawR, -drawR, drawR * 2, drawR * 2);
   ctx.restore();
 
   // 3. Directional sunlit crescent rim arc (NEVER a cartoon 360° opaque white border around the night side!)
@@ -1119,33 +1142,52 @@ function createDynamicCanvas(canvas) {
      Restrained, Scale-Aware Precision Relation Lines & Stardust Pulses
      ========================================================================== */
 
-  function drawEdgePath(ctx, segments, style, alpha, lineWidth, haloAlpha, haloWidth, useCoreIvory) {
+  function drawEdgePath(ctx, segments, style, alpha, lineWidth, haloAlpha, haloWidth, useCoreIvory, dashState) {
     if (!traceSegments(ctx, segments)) return;
     if (haloAlpha > 0.005) {
-      ctx.save();
+      if (dashState.current !== null) {
+        ctx.setLineDash([]);
+        dashState.current = null;
+      }
       ctx.strokeStyle = style.color;
       ctx.globalAlpha = haloAlpha;
       ctx.lineWidth = haloWidth;
-      ctx.lineCap = "round";
-      ctx.lineJoin = "round";
       ctx.stroke();
-      ctx.restore();
     }
-    ctx.save();
+    const nextDash = style.dash || null;
+    if (dashState.current !== nextDash) {
+      ctx.setLineDash(nextDash || []);
+      dashState.current = nextDash;
+    }
     ctx.strokeStyle = useCoreIvory ? "#f8ebd0" : style.color;
     ctx.globalAlpha = alpha;
     ctx.lineWidth = lineWidth;
-    ctx.lineCap = "round";
-    ctx.lineJoin = "round";
-    if (style.dash) ctx.setLineDash(style.dash);
     ctx.stroke();
-    ctx.restore();
+  }
+
+  function drawEdgeArrow(ctx, arrow, color, alpha, width, dashState) {
+    if (!arrow?.show) return;
+    if (dashState.current !== null) {
+      ctx.setLineDash([]);
+      dashState.current = null;
+    }
+    const { tipX, tipY, angle } = arrow;
+    const wing = 5.4;
+    ctx.strokeStyle = color;
+    ctx.globalAlpha = alpha;
+    ctx.lineWidth = width;
+    ctx.beginPath();
+    ctx.moveTo(tipX - wing * Math.cos(angle + 0.46), tipY - wing * Math.sin(angle + 0.46));
+    ctx.lineTo(tipX, tipY);
+    ctx.lineTo(tipX - wing * Math.cos(angle - 0.46), tipY - wing * Math.sin(angle - 0.46));
+    ctx.stroke();
   }
 
   function drawStardustPulses(ctx, item, style, now, reducedMotion, scaleDamp) {
     if (reducedMotion || !item.polyline || item.polyline.length < 2) return;
     const pts = item.polyline;
-    const cum = new Float32Array(pts.length);
+    const cum = ensureCumScratch(pts.length);
+    cum[0] = 0;
     let total = 0;
     for (let i = 1; i < pts.length; i++) {
       total += Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y);
@@ -1160,6 +1202,7 @@ function createDynamicCanvas(canvas) {
     const count = isSpoke ? 1 : Math.max(1, Math.min(2, Math.ceil(total / spacing)));
     const phaseOffset = hash01(item.edge.id) * spacing;
     const baseDist = ((now * 0.001 * speed + phaseOffset) % spacing);
+    const spark = getSparkSprite();
 
     ctx.save();
     ctx.globalCompositeOperation = "lighter";
@@ -1175,21 +1218,16 @@ function createDynamicCanvas(canvas) {
         const pos = samplePointAtDistance(pts, cum, total, d);
         if (!pos) continue;
         const frac = 1 - s / steps;
-        const rad = (isSpoke ? 0.85 : 1.0) + frac * (isSpoke ? 1.2 : 1.7);
-        const grad = ctx.createRadialGradient(pos.x, pos.y, 0, pos.x, pos.y, rad * 2.2);
-        grad.addColorStop(0, `rgba(255, 248, 234, ${(0.76 * frac * frac * alpha).toFixed(3)})`);
-        grad.addColorStop(0.5, `rgba(240, 206, 142, ${(0.30 * frac * alpha).toFixed(3)})`);
-        grad.addColorStop(1, "rgba(240, 206, 142, 0)");
-        ctx.fillStyle = grad;
-        ctx.beginPath();
-        ctx.arc(pos.x, pos.y, rad * 2.2, 0, TAU);
-        ctx.fill();
+        const drawR = ((isSpoke ? 0.85 : 1.0) + frac * (isSpoke ? 1.2 : 1.7)) * 2.2;
+        ctx.globalAlpha = Math.min(1, frac * frac * alpha);
+        ctx.drawImage(spark, pos.x - drawR, pos.y - drawR, drawR * 2, drawR * 2);
       }
     }
 
     // Subtle delicate sparkling dust motes only on focused cross-person history arcs
     if (item.edge.kind === "history" && scaleDamp > 0.55) {
       const moteCount = Math.min(12, Math.floor(total / 48));
+      ctx.fillStyle = style.color;
       for (let m = 0; m < moteCount; m++) {
         const seed = hash01(item.edge.id + ":" + m);
         const dist = ((seed * total + now * 0.009) % total);
@@ -1197,7 +1235,6 @@ function createDynamicCanvas(canvas) {
         if (!pos) continue;
         const jitter = (seed - 0.5) * 6.5;
         const twinkle = 0.35 + 0.65 * Math.sin(now * 0.0035 + seed * 31.4);
-        ctx.fillStyle = style.color;
         ctx.globalAlpha = 0.40 * twinkle * alpha;
         ctx.beginPath();
         ctx.arc(pos.x + jitter * 0.55, pos.y - jitter * 0.45, 0.7 + seed * 0.65, 0, TAU);
@@ -1413,10 +1450,15 @@ function createDynamicCanvas(canvas) {
       alidadeOwner = null;
     }
 
-    // 4. Restrained, Scale-Aware Precision Edges (No More Blinding High-Zoom Beams!)
+    // 4. Restrained, Scale-Aware Precision Edges (Batched state, zero per-edge save/restore!)
     let hasEdgeFade = false;
     const focusedEdges = [];
     const dimAmbient = snapshot.hasFocus ? 0.42 : 1.0;
+
+    ctx.save();
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    const dashState = { current: null };
 
     for (const item of snapshot.edges) {
       if (item.fadeSegments && item.fadeAlpha > 0.01) hasEdgeFade = true;
@@ -1431,12 +1473,12 @@ function createDynamicCanvas(canvas) {
       const lw = isSpoke ? 0.62 : isHistory ? 0.72 : 0.68;
       if (baseAlpha <= 0.01) continue;
       if (item.fadeSegments && item.fadeAlpha > 0.01) {
-        drawEdgePath(ctx, item.fadeSegments, style, baseAlpha * item.fadeAlpha, lw, 0, 0, false);
-        drawEdgePath(ctx, item.segments, style, baseAlpha * (1 - item.fadeAlpha * 0.5), lw, 0, 0, false);
+        drawEdgePath(ctx, item.fadeSegments, style, baseAlpha * item.fadeAlpha, lw, 0, 0, false, dashState);
+        drawEdgePath(ctx, item.segments, style, baseAlpha * (1 - item.fadeAlpha * 0.5), lw, 0, 0, false, dashState);
       } else {
-        drawEdgePath(ctx, item.segments, style, baseAlpha, lw, 0, 0, false);
+        drawEdgePath(ctx, item.segments, style, baseAlpha, lw, 0, 0, false, dashState);
       }
-      drawArrowhead(ctx, item.arrow, style.color, baseAlpha, 0.8);
+      drawEdgeArrow(ctx, item.arrow, style.color, baseAlpha, 0.8, dashState);
     }
 
     // Focused edges: disciplined, crisp optical hierarchy by kind & zoom level
@@ -1455,21 +1497,18 @@ function createDynamicCanvas(canvas) {
       let useIvory;
 
       if (isSpoke) {
-        // Work->Section spoke: refined fine gold drafting line, never a thick laser!
         lineW = isExplicit ? 1.05 : 0.78;
         alpha = (isExplicit ? 0.78 : 0.44) * rev;
         haloAlpha = (isExplicit ? 0.14 : 0.05) * rev;
         haloW = isExplicit ? 2.8 : 1.8;
         useIvory = false;
       } else if (isHistory) {
-        // Cross-person history edge: luminous, delicate filament calibrated smoothly for both 5.4x and 66x
         lineW = isExplicit ? 1.38 : 1.15;
         alpha = (isExplicit ? 0.92 : 0.76) * rev * (isExplicit ? 1 : deepCalm);
         haloAlpha = (isExplicit ? 0.18 : 0.12) * rev * deepCalm;
         haloW = isExplicit ? 4.0 : 3.0;
         useIvory = isExplicit;
       } else {
-        // Internal theme-work / theme-relation
         lineW = isExplicit ? 1.15 : 0.92;
         alpha = (isExplicit ? 0.78 : 0.56) * rev * deepCalm;
         haloAlpha = (isExplicit ? 0.12 : 0.07) * rev * deepCalm;
@@ -1478,13 +1517,20 @@ function createDynamicCanvas(canvas) {
       }
 
       if (item.fadeSegments && item.fadeAlpha > 0.01) {
-        drawEdgePath(ctx, item.fadeSegments, style, alpha * item.fadeAlpha * 0.5, lineW * 0.85, 0, 0, false);
+        drawEdgePath(ctx, item.fadeSegments, style, alpha * item.fadeAlpha * 0.5, lineW * 0.85, 0, 0, false, dashState);
       }
-      drawEdgePath(ctx, item.segments, style, alpha, lineW, haloAlpha, haloW, useIvory);
-      drawArrowhead(ctx, item.arrow, useIvory ? "#f8ebd0" : style.color, alpha, Math.max(1.0, lineW));
+      drawEdgePath(ctx, item.segments, style, alpha, lineW, haloAlpha, haloW, useIvory, dashState);
+      drawEdgeArrow(ctx, item.arrow, useIvory ? "#f8ebd0" : style.color, alpha, Math.max(1.0, lineW), dashState);
+    }
+    ctx.restore();
 
-      // Gentle restrained stardust pulse only on history edges or explicitly focused spokes
+    // Gentle restrained stardust pulse only on history edges or explicitly focused spokes
+    for (const item of focusedEdges) {
+      const isSpoke = item.edge.kind === "work-section";
+      const isHistory = item.edge.kind === "history";
+      const isExplicit = item.selected || item.hovered;
       if (isHistory || (isSpoke && isExplicit)) {
+        const style = lineStyles[isHistory ? item.edge.type : item.edge.kind] ?? lineStyles.承接;
         drawStardustPulses(ctx, item, style, now, reducedMotion, isHistory ? deepCalm : 0.72);
       }
     }
@@ -1671,16 +1717,31 @@ export function createRenderer({
     return p;
   }
 
+  let viewportBox = null;
+  function refreshViewportBox() {
+    viewportBox = viewport.getBoundingClientRect();
+  }
+  const viewportBoxObserver = new ResizeObserver(refreshViewportBox);
+  viewportBoxObserver.observe(viewport);
+  window.addEventListener("scroll", refreshViewportBox, { passive: true });
+
   function localPoint(event) {
-    const box = viewport.getBoundingClientRect();
-    return { x: event.clientX - box.left, y: event.clientY - box.top };
+    if (!viewportBox) refreshViewportBox();
+    return { x: event.clientX - viewportBox.left, y: event.clientY - viewportBox.top };
   }
 
-  viewport.addEventListener("pointermove", event => {
-    const point = localPoint(event);
-    pointerPos = event.pointerType === "touch" ? null : point;
+  let pointerRaf = 0;
+  let pendingPointer = null;
+
+  function flushPointerMove() {
+    pointerRaf = 0;
+    const queued = pendingPointer;
+    pendingPointer = null;
+    if (!queued) return;
+    const { point, pointerType, onButton } = queued;
+    pointerPos = pointerType === "touch" ? null : point;
     onPointer?.(pointerPos);
-    if (event.target.closest("button")) {
+    if (onButton) {
       if (hoveredEdgeId) {
         hoveredEdgeId = null;
         viewport.classList.remove("is-edge-hover");
@@ -1695,9 +1756,23 @@ export function createRenderer({
       viewport.classList.toggle("is-edge-hover", Boolean(nextId));
       onHover(nextId);
     }
+  }
+
+  viewport.addEventListener("pointermove", event => {
+    pendingPointer = {
+      point: localPoint(event),
+      pointerType: event.pointerType,
+      onButton: Boolean(event.target.closest("button")),
+    };
+    if (!pointerRaf) pointerRaf = requestAnimationFrame(flushPointerMove);
   });
 
   viewport.addEventListener("pointerleave", () => {
+    pendingPointer = null;
+    if (pointerRaf) {
+      cancelAnimationFrame(pointerRaf);
+      pointerRaf = 0;
+    }
     pointerPos = null;
     onPointer?.(null);
     if (hoveredEdgeId) {
@@ -1730,6 +1805,7 @@ export function createRenderer({
   if (document.fonts?.ready) {
     document.fonts.ready.then(() => {
       labelCache.clear();
+      for (const entry of nodePool.values()) entry.subWidth = null;
       invalidate();
     });
   }
@@ -1976,6 +2052,7 @@ export function createRenderer({
       label,
       caption,
       sub,
+      subWidth: null,
       visible: true,
       lastText: caption.textContent,
       lastTransform: "",
@@ -2028,7 +2105,7 @@ export function createRenderer({
         entry.lastTransform = transform;
       }
 
-      const diameter = Math.round(computeHitDiameter(node, snapshot));
+      const diameter = Math.round(computeHitDiameter(node, snapshot) / 2) * 2;
       const sizeStr = diameter + "px";
       if (sizeStr !== entry.lastSize) {
         button.style.width = sizeStr;
@@ -2238,10 +2315,13 @@ export function createRenderer({
       const hasSub = entry.lastShowSub;
       let subW = 0;
       if (hasSub && entry.sub) {
-        const subFont = node.depth === 2
-          ? '400 10.5px "Noto Serif SC", "Source Han Serif SC", Georgia, serif'
-          : 'italic 10.5px "Cormorant Garamond", Georgia, serif';
-        subW = measureLinePx(entry.sub.textContent, subFont, 0.45) + 12;
+        if (entry.subWidth === null) {
+          const subFont = node.depth === 2
+            ? '400 10.5px "Noto Serif SC", "Source Han Serif SC", Georgia, serif'
+            : 'italic 10.5px "Cormorant Garamond", Georgia, serif';
+          entry.subWidth = measureLinePx(entry.sub.textContent, subFont, 0.45) + 12;
+        }
+        subW = entry.subWidth;
       }
       const width = Math.max(meta.width, subW);
       const height = meta.height + (hasSub ? 15 : 0);
@@ -2596,13 +2676,24 @@ export function createRenderer({
       button.textContent = region.label;
       button.addEventListener("click", () => onRegion(region.id));
       zones.append(button);
-      return button;
-    }, (button, region) => {
-      const fade = (region.reveal ?? 1) * (snapshot.hasFocus && !region.active ? 0.34 : 0.82);
-      button.style.opacity = fade.toFixed(3);
+      return { button, lastOpacity: "", lastTransform: "", lastActive: null, remove: () => button.remove() };
+    }, (entry, region) => {
+      const { button } = entry;
+      const fade = ((region.reveal ?? 1) * (snapshot.hasFocus && !region.active ? 0.34 : 0.82)).toFixed(3);
+      if (fade !== entry.lastOpacity) {
+        button.style.opacity = fade;
+        entry.lastOpacity = fade;
+      }
       const y = Math.max(snapshot.area.top + 18, region.center.y - 32);
-      placeGpu(button, region.center.x, y);
-      button.setAttribute("aria-pressed", String(region.active));
+      const transform = `translate3d(${region.center.x.toFixed(2)}px, ${y.toFixed(2)}px, 0) translate(-50%, -50%)`;
+      if (transform !== entry.lastTransform) {
+        button.style.transform = transform;
+        entry.lastTransform = transform;
+      }
+      if (region.active !== entry.lastActive) {
+        button.setAttribute("aria-pressed", String(region.active));
+        entry.lastActive = region.active;
+      }
       const w = Array.from(region.label).length * 14 + 14;
       regionBoxes.push({ left: region.center.x - w / 2, right: region.center.x + w / 2, top: y - 10, bottom: y + 10 });
     });
@@ -2651,10 +2742,14 @@ export function createRenderer({
       button.style.setProperty("--tone", nodeColor(node));
       button.addEventListener("click", () => onNode(node.id));
       beyond.append(button);
-      return button;
-    }, (button, item) => {
-      const dirEl = button.querySelector(".beyond-dir");
-      if (dirEl) dirEl.textContent = compassArrow(item.screen.x - areaCenterX, item.screen.y - areaCenterY);
+      return { button, dirEl: dir, lastDir: "", lastDisplay: "", lastTransform: "", remove: () => button.remove() };
+    }, (entry, item) => {
+      const { button, dirEl } = entry;
+      const nextDir = compassArrow(item.screen.x - areaCenterX, item.screen.y - areaCenterY);
+      if (nextDir !== entry.lastDir) {
+        dirEl.textContent = nextDir;
+        entry.lastDir = nextDir;
+      }
 
       const rawX = Math.max(safeLeft, Math.min(safeRight, item.screen.x));
       const rawY = Math.max(safeTop, Math.min(safeBottom, item.screen.y));
@@ -2671,7 +2766,6 @@ export function createRenderer({
         }
       }
       if (!chosen) {
-        // Overflow gracefully onto nearest vertical side edge if horizontal edge is full
         const sideX = rawX < areaCenterX ? safeLeft : safeRight;
         for (const s of [0, -1, 1, -2, 2, -3, 3, -4, 4]) {
           const cy = Math.max(safeTop + 26, Math.min(safeBottom - 26, rawY + s * 48));
@@ -2683,13 +2777,23 @@ export function createRenderer({
       }
 
       if (!chosen) {
-        button.style.display = "none";
+        if (entry.lastDisplay !== "none") {
+          button.style.display = "none";
+          entry.lastDisplay = "none";
+        }
         return;
       }
-      button.style.display = "";
+      if (entry.lastDisplay !== "") {
+        button.style.display = "";
+        entry.lastDisplay = "";
+      }
       placedRemotes.push(chosen);
       remoteBoxes.push({ left: chosen.x - 90, right: chosen.x + 90, top: chosen.y - 22, bottom: chosen.y + 22 });
-      placeGpu(button, chosen.x, chosen.y);
+      const transform = `translate3d(${chosen.x.toFixed(2)}px, ${chosen.y.toFixed(2)}px, 0) translate(-50%, -50%)`;
+      if (transform !== entry.lastTransform) {
+        button.style.transform = transform;
+        entry.lastTransform = transform;
+      }
     });
 
     // 5. Accessible Star Targets + Exact Measured Semantic Typography & Full All-Object Collision Grid
@@ -2702,8 +2806,16 @@ export function createRenderer({
 
     return {
       animating: dynamicStatus.animating || glStatus.animating,
+      pointerSettling: Boolean(glStatus.pointerSettling),
     };
   }
 
-  return { draw };
+  function drawAmbient(now) {
+    return cosmosWebGL.renderAmbient(now, {
+      reducedMotion: reducedMotion(),
+      pointer: pointerPos,
+    });
+  }
+
+  return { draw, drawAmbient, isSoftGpu: Boolean(cosmosWebGL.isSoftGpu) };
 }

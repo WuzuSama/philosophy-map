@@ -190,13 +190,29 @@ export function createHud({ graph, state, actions }) {
   const folioProgressBar = get("folio-progress-bar");
   const zenToggle = get("zen-toggle");
   const zenExit = get("zen-exit");
+  const zoomValueEl = get("zoom-value");
+  const levelIndicatorEl = get("level-indicator");
+  const scaleBadgeEl = get("scale-badge");
 
   let panelTrigger;
   let lastLevel = -1;
+  let lastZoomDisplay = "";
   let searchOpen = false;
   let searchActiveIndex = -1;
   let searchActionList = [];
   let lastTicksKey = "";
+  let rulerBox = { left: 0, width: 0 };
+
+  function measureRuler() {
+    if (!rulerYears) return;
+    const rect = rulerYears.getBoundingClientRect();
+    rulerBox = { left: rect.left, width: rect.width };
+  }
+  if (rulerYears && typeof ResizeObserver !== "undefined") {
+    const rulerObserver = new ResizeObserver(measureRuler);
+    rulerObserver.observe(rulerYears);
+  }
+  measureRuler();
 
   function displayNodeTitle(node) {
     if (!node) return "";
@@ -874,17 +890,20 @@ export function createHud({ graph, state, actions }) {
   function updateCamera(snapshot) {
     const { level, zoom, ticks, ovAlpha, mode } = snapshot;
     const zoomDisplay = zoom < 10 ? zoom.toFixed(1) + "×" : Math.round(zoom) + "×";
-    get("zoom-value").value = zoomDisplay;
+    if (zoomDisplay !== lastZoomDisplay) {
+      lastZoomDisplay = zoomDisplay;
+      zoomValueEl.value = zoomDisplay;
+    }
 
     // Update live projected century year ticks along the engraved brass vernier ruler
     if (mode === "history" && ovAlpha > 0.02 && ticks.length) {
-      const box = rulerYears.getBoundingClientRect();
-      if (box.width > 40) {
+      if (rulerBox.width <= 40) measureRuler();
+      if (rulerBox.width > 40) {
         let lastX = -Infinity;
         const filtered = [];
         for (const tick of ticks) {
-          const localX = tick.x - box.left;
-          if (localX < 24 || localX > box.width - 24) continue;
+          const localX = tick.x - rulerBox.left;
+          if (localX < 24 || localX > rulerBox.width - 24) continue;
           if (localX - lastX < 82) continue;
           lastX = localX;
           filtered.push({ label: tick.label, x: localX });
@@ -907,8 +926,8 @@ export function createHud({ graph, state, actions }) {
     if (lastLevel === level) return;
     lastLevel = level;
     atlas.dataset.level = level;
-    get("level-indicator").textContent = levelTitles[level];
-    get("scale-badge").textContent = levelTitles[level];
+    levelIndicatorEl.textContent = levelTitles[level];
+    scaleBadgeEl.textContent = levelTitles[level];
 
     const keys = [
       ["师承", "师承"],
