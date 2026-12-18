@@ -4,7 +4,10 @@
 // Zero cartoon colors, zero plastic icons, reproducible from stable IDs.
 
 const TAU = Math.PI * 2;
-const PLANET_SPRITE_LIMIT = 140;
+const PLANET_SPRITE_LIMIT = 260;
+const PLANET_CANVAS_SIZE = 196;
+const PLANET_DISC_RADIUS = 96;
+export const PLANET_SPRITE_DRAW_SCALE = PLANET_CANVAS_SIZE / (PLANET_DISC_RADIUS * 2);
 
 export function stableHash(str) {
   let h = 2166136261 >>> 0;
@@ -171,6 +174,10 @@ const PLANET_ARCHETYPES = [
 const personIdentityCache = new Map();
 const workIdentityCache = new Map();
 const planetTextureCache = new Map();
+const planetPhaseCache = new Map();
+const haloSpriteCache = new Map();
+const volumeMoonCache = new Map();
+const rgbaCache = new Map();
 
 export function getPersonIdentity(person, system) {
   let cached = personIdentityCache.get(person.id);
@@ -267,7 +274,11 @@ export function getWorkIdentity(work, person, workIndex = 0) {
   return cached;
 }
 
-// Lazily paint and cache a refined 192x192 nocturnal-mineral & copperplate stippled globe texture (LRU bounded)
+export function hasPlanetSurfaceCanvas(workId) {
+  return planetTextureCache.has(workId);
+}
+
+// Lazily paint and cache a refined 192x192 (padded to 196x196 for crisp AA) nocturnal-mineral & copperplate globe texture (LRU bounded)
 export function getPlanetSurfaceCanvas(workId, identity) {
   const existing = planetTextureCache.get(workId);
   if (existing) {
@@ -276,16 +287,22 @@ export function getPlanetSurfaceCanvas(workId, identity) {
     return existing;
   }
 
-  const size = 192;
+  const size = PLANET_CANVAS_SIZE;
   const cx = size / 2;
   const cy = size / 2;
-  const r = size * 0.48;
+  const r = PLANET_DISC_RADIUS * 0.96;
   const off = document.createElement("canvas");
   off.width = size;
   off.height = size;
   const ctx = off.getContext("2d");
   const rng = makeRng(identity.hash ^ 0x9e3779b9);
   const { archetype } = identity;
+
+  // Deep space dark base disc so the 0.96..1.0 rim matches original without per-frame ctx.clip()
+  ctx.fillStyle = "#050811";
+  ctx.beginPath();
+  ctx.arc(cx, cy, PLANET_DISC_RADIUS, 0, TAU);
+  ctx.fill();
 
   ctx.save();
   ctx.beginPath();
@@ -333,63 +350,72 @@ export function getPlanetSurfaceCanvas(workId, identity) {
 
   // 3. Archetype-specific antique astronomical texture detail
   if (archetype.engrave === "gold-filaments") {
-    // Whisper-fine antique gold mineral veins embedded in dark obsidian slate
+    ctx.strokeStyle = "rgba(242, 212, 148, 0.44)";
+    ctx.lineWidth = 1.05;
+    ctx.beginPath();
     for (let v = 0; v < 5; v++) {
       let vx = (rng() - 0.5) * r * 1.2;
       let vy = (rng() - 0.5) * r * 1.2;
-      ctx.beginPath();
       ctx.moveTo(vx, vy);
       for (let seg = 0; seg < 4; seg++) {
         vx += (rng() - 0.48) * r * 0.42;
         vy += (rng() - 0.48) * r * 0.42;
         ctx.lineTo(vx, vy);
       }
-      ctx.strokeStyle = "rgba(242, 212, 148, 0.44)";
-      ctx.lineWidth = 1.05;
-      ctx.stroke();
     }
+    ctx.stroke();
   } else if (archetype.engrave === "stipple-lunar") {
-    // Fine copperplate lunar stippling (hundreds of microscopic dust grains, no cartoon circles!)
+    const light = [];
+    const dark = [];
     for (let d = 0; d < 160; d++) {
       const a = rng() * TAU;
       const dist = Math.sqrt(rng()) * r * 0.96;
       const px = Math.cos(a) * dist;
       const py = Math.sin(a) * dist;
       const pr = 0.5 + rng() * 1.1;
-      ctx.fillStyle = d % 3 === 0 ? "rgba(255, 250, 240, 0.14)" : "rgba(12, 16, 26, 0.18)";
-      ctx.beginPath();
-      ctx.arc(px, py, pr, 0, TAU);
-      ctx.fill();
+      (d % 3 === 0 ? light : dark).push(px, py, pr);
     }
+    const drawDots = (list, style) => {
+      ctx.fillStyle = style;
+      ctx.beginPath();
+      for (let i = 0; i < list.length; i += 3) {
+        const px = list[i];
+        const py = list[i + 1];
+        const pr = list[i + 2];
+        ctx.moveTo(px + pr, py);
+        ctx.arc(px, py, pr, 0, TAU);
+      }
+      ctx.fill();
+    };
+    drawDots(dark, "rgba(12, 16, 26, 0.18)");
+    drawDots(light, "rgba(255, 250, 240, 0.14)");
   }
 
-  // 4. Antique Copperplate Curved Spherical Meridians & Equator (gives every Work globe timeless scholarly craft!)
+  // 4. Antique Copperplate Curved Spherical Meridians & Equator (batched into one stroke)
   const meridianAlpha = archetype.engrave === "ecliptic-lattice" ? 0.28 : 0.18;
   ctx.strokeStyle = `rgba(${archetype.rimRgb[0]}, ${archetype.rimRgb[1]}, ${archetype.rimRgb[2]}, ${meridianAlpha})`;
   ctx.lineWidth = 0.85;
-
-  // Curved longitude ellipses
+  ctx.beginPath();
   const count = identity.meridianCount;
   for (let m = 0; m < count; m++) {
     const frac = (m + 0.5) / count;
     const rx = Math.max(4, r * Math.sin(frac * Math.PI * 0.86));
-    ctx.beginPath();
+    ctx.moveTo(rx, 0);
     ctx.ellipse(0, 0, rx, r, 0, 0, TAU);
-    ctx.stroke();
   }
-  // Curved equatorial & tropic parallels
-  for (const lat of [-0.46, 0, 0.46]) {
-    const yLat = lat * r;
+  const lats = [-0.46, 0, 0.46];
+  for (let i = 0; i < lats.length; i++) {
+    const yLat = lats[i] * r;
     const chord = Math.sqrt(Math.max(1, r * r - yLat * yLat));
-    ctx.beginPath();
+    ctx.moveTo(chord, yLat);
     ctx.ellipse(0, yLat, chord, chord * 0.18, 0, 0, TAU);
-    ctx.stroke();
   }
+  ctx.stroke();
+
   if (archetype.engrave === "ecliptic-lattice") {
-    // Tilted antique ecliptic great circle
     ctx.save();
     ctx.rotate(0.41);
-    ctx.strokeStyle = `rgba(246, 220, 164, 0.26)`;
+    ctx.strokeStyle = "rgba(246, 220, 164, 0.26)";
     ctx.lineWidth = 0.95;
     ctx.beginPath();
     ctx.ellipse(0, 0, r, r * 0.28, 0, 0, TAU);
@@ -397,13 +423,18 @@ export function getPlanetSurfaceCanvas(workId, identity) {
     ctx.restore();
   }
 
-  // Subtle fine paper/mineral micro-grain across entire globe so it never feels like digital plastic
+  // Subtle fine paper/mineral micro-grain across entire globe (batched into 2 fillStyle states)
+  const grainLight = [];
+  const grainDark = [];
   for (let g = 0; g < 90; g++) {
     const a = rng() * TAU;
     const dist = Math.sqrt(rng()) * r * 0.98;
-    ctx.fillStyle = g % 2 ? "rgba(255, 250, 240, 0.08)" : "rgba(6, 10, 18, 0.12)";
-    ctx.fillRect(Math.cos(a) * dist, Math.sin(a) * dist, 1.1, 1.1);
+    (g % 2 ? grainLight : grainDark).push(Math.cos(a) * dist, Math.sin(a) * dist);
   }
+  ctx.fillStyle = "rgba(6, 10, 18, 0.12)";
+  for (let i = 0; i < grainDark.length; i += 2) ctx.fillRect(grainDark[i], grainDark[i + 1], 1.1, 1.1);
+  ctx.fillStyle = "rgba(255, 250, 240, 0.08)";
+  for (let i = 0; i < grainLight.length; i += 2) ctx.fillRect(grainLight[i], grainLight[i + 1], 1.1, 1.1);
 
   ctx.restore();
   ctx.restore();
@@ -416,6 +447,98 @@ export function getPlanetSurfaceCanvas(workId, identity) {
   return off;
 }
 
+// Per-archetype pre-baked chiaroscuro phase shading + exact archetype.rimRgb Fresnel limb (lit from angle 0, rotated at draw time)
+export function getPlanetPhaseCanvas(archetype) {
+  const cached = planetPhaseCache.get(archetype.id);
+  if (cached) return cached;
+
+  const size = PLANET_CANVAS_SIZE;
+  const cx = size / 2;
+  const cy = size / 2;
+  const radius = PLANET_DISC_RADIUS;
+  const off = document.createElement("canvas");
+  off.width = size;
+  off.height = size;
+  const ctx = off.getContext("2d");
+
+  ctx.save();
+  ctx.beginPath();
+  ctx.arc(cx, cy, radius, 0, TAU);
+  ctx.clip();
+
+  const sunX = radius * 0.56;
+  const shadowGrad = ctx.createRadialGradient(cx + sunX, cy, radius * 0.18, cx, cy, radius * 1.32);
+  shadowGrad.addColorStop(0, "rgba(255, 250, 238, 0.16)");
+  shadowGrad.addColorStop(0.42, "rgba(0, 0, 0, 0)");
+  shadowGrad.addColorStop(0.72, "rgba(3, 5, 12, 0.72)");
+  shadowGrad.addColorStop(1, "rgba(2, 4, 10, 0.94)");
+  ctx.fillStyle = shadowGrad;
+  ctx.fillRect(0, 0, size, size);
+
+  const limbGrad = ctx.createRadialGradient(cx + sunX * 1.38, cy, radius * 0.04, cx + sunX * 0.5, cy, radius * 0.85);
+  limbGrad.addColorStop(0, `rgba(${archetype.rimRgb[0]}, ${archetype.rimRgb[1]}, ${archetype.rimRgb[2]}, 0.42)`);
+  limbGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
+  ctx.fillStyle = limbGrad;
+  ctx.fillRect(0, 0, size, size);
+
+  ctx.restore();
+  planetPhaseCache.set(archetype.id, off);
+  return off;
+}
+
+export function getHaloSprite(key, innerRgb, innerAlpha, midStop, midRgb, midAlpha) {
+  const cached = haloSpriteCache.get(key);
+  if (cached) return cached;
+  const size = 96;
+  const half = size / 2;
+  const off = document.createElement("canvas");
+  off.width = size;
+  off.height = size;
+  const ctx = off.getContext("2d");
+  const grad = ctx.createRadialGradient(half, half, 0.5, half, half, half);
+  grad.addColorStop(0, rgba(innerRgb, innerAlpha));
+  grad.addColorStop(midStop, rgba(midRgb, midAlpha));
+  grad.addColorStop(1, "rgba(0, 0, 0, 0)");
+  ctx.fillStyle = grad;
+  ctx.fillRect(0, 0, size, size);
+  haloSpriteCache.set(key, off);
+  return off;
+}
+
+export function getVolumeMoonSprite(patina) {
+  const cached = volumeMoonCache.get(patina.id);
+  if (cached) return cached;
+  const size = 64;
+  const cx = size / 2;
+  const cy = size / 2;
+  const rad = 28;
+  const off = document.createElement("canvas");
+  off.width = size;
+  off.height = size;
+  const ctx = off.getContext("2d");
+  const grad = ctx.createRadialGradient(cx + rad * 0.48, cy, 0.4, cx, cy, rad * 1.25);
+  grad.addColorStop(0, "#fdf6e8");
+  grad.addColorStop(0.40, rgba(patina.mid, 0.86));
+  grad.addColorStop(0.76, "#161b2a");
+  grad.addColorStop(1, "#050811");
+  ctx.fillStyle = grad;
+  ctx.beginPath();
+  ctx.arc(cx, cy, rad, 0, TAU);
+  ctx.fill();
+  volumeMoonCache.set(patina.id, off);
+  return off;
+}
+
+export const VOLUME_MOON_DRAW_SCALE = 64 / 56;
+
 export function rgba(rgb, alpha) {
-  return `rgba(${rgb[0]}, ${rgb[1]}, ${rgb[2]}, ${alpha.toFixed(3)})`;
+  const q = alpha <= 0 ? 0 : alpha >= 1 ? 1000 : Math.round(alpha * 1000);
+  const key = ((rgb[0] * 256 + rgb[1]) * 256 + rgb[2]) * 1024 + q;
+  let str = rgbaCache.get(key);
+  if (str === undefined) {
+    if (rgbaCache.size > 4096) rgbaCache.clear();
+    str = `rgba(${rgb[0]}, ${rgb[1]}, ${rgb[2]}, ${(q * 0.001).toFixed(3)})`;
+    rgbaCache.set(key, str);
+  }
+  return str;
 }

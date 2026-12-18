@@ -24,7 +24,15 @@ const state = createState(graph);
 const viewport = document.getElementById("viewport");
 const edgeNav = document.getElementById("edge-navigator");
 const sheet = document.getElementById("reading-panel");
-const reducedMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+const reducedMotionQuery = typeof matchMedia === "function"
+  ? matchMedia("(prefers-reduced-motion: reduce)")
+  : null;
+let isReducedMotion = Boolean(reducedMotionQuery?.matches);
+reducedMotionQuery?.addEventListener?.("change", event => {
+  isReducedMotion = event.matches;
+  invalidate();
+});
+const reducedMotion = () => isReducedMotion;
 const layout = () => layouts[state.value.mode];
 
 const orbit = createOrbitController({ graph, reducedMotion });
@@ -36,6 +44,9 @@ const MODE_TRANSITION_MS = 860;
 const introStart = performance.now();
 
 let frame = 0;
+let dirtyTier = 0; // 0 = none, 1 = ambient (WebGL only), 2 = dynamic (WebGL + 2D), 3 = full
+let lastNearStar = false;
+let warmStarted = false;
 let transition = null;
 let tracked = null;
 let lastVisibleSystems = [];
@@ -45,8 +56,42 @@ let navEdgeId = null;
 let resetPhasesAtHome = false;
 let introDone = false;
 
+function scheduleFrame(tier) {
+  if (tier > dirtyTier) dirtyTier = tier;
+  if (!frame) frame = requestAnimationFrame(tickFrame);
+}
+
 function invalidate() {
-  if (!frame) frame = requestAnimationFrame(draw);
+  scheduleFrame(3);
+}
+
+function invalidateDynamic() {
+  scheduleFrame(2);
+}
+
+function invalidateAmbient() {
+  scheduleFrame(1);
+}
+
+function tickFrame(now) {
+  frame = 0;
+  const tier = dirtyTier;
+  dirtyTier = 0;
+  if (document.hidden) return;
+  if (tier >= 3 || !lastSnapshot) {
+    draw(now);
+    return;
+  }
+  const astrolabeActive = Boolean(state.value.orbitEnabled) && !isReducedMotion && !document.hidden;
+  const explicitTarget = resolveAstrolabeTarget(lastSnapshot.level);
+  const status = tier === 2
+    ? renderer.redrawDynamic(now, { astrolabeActive, explicitTarget, introMix: 1 })
+    : renderer.drawAmbient(now);
+  if (status?.animating) {
+    invalidateDynamic();
+  } else if (!document.hidden && (!isReducedMotion || status?.pointerSettling)) {
+    invalidateAmbient();
+  }
 }
 
 const camera = createCamera(invalidate, { reducedMotion });
@@ -92,7 +137,6 @@ function resolveAstrolabeTarget(level) {
 }
 
 function draw(now) {
-  frame = 0;
   const wasMoving = camera.isMoving();
   const moving = camera.tick(now);
   if (wasMoving && !moving) {
@@ -164,10 +208,20 @@ function draw(now) {
   const dynamicStatus = renderer.draw(snapshot, { now, astrolabeActive, explicitTarget, introMix });
   hud.updateCamera(snapshot);
 
-  // Maintain gentle living cosmos scintillation & cosmic breath while visible (pauses immediately when hidden or reduced-motion)
-  const ambientAlive = !document.hidden && !reducedMotion();
-  if (ambientAlive || !introDone || moving || transition || nebulaBlend.animating || orbitStatus.animating || dynamicStatus.animating || (wasMoving && !moving)) {
+  // Run full pipeline only while scene/orbit/labels/fades change; keep ambient cosmos at full native refresh rate when idle
+  const needsFull = !introDone || moving || Boolean(transition) || nebulaBlend.animating
+    || orbitStatus.animating || dynamicStatus.hasEdgeFade || dynamicStatus.labelsSettling || (wasMoving && !moving);
+  if (needsFull) {
     invalidate();
+  } else if (dynamicStatus.animating) {
+    invalidateDynamic();
+  } else if (!document.hidden && (!isReducedMotion || dynamicStatus.pointerSettling)) {
+    invalidateAmbient();
+  }
+
+  if (introDone && !warmStarted) {
+    warmStarted = true;
+    renderer.scheduleWarmup(() => !camera.isMoving() && !transition && !document.hidden);
   }
 }
 
@@ -485,12 +539,16 @@ function zoom(multiplier, screen = centerOf(camera.area), duration = 230) {
   tracked = null;
   camera.zoomBy(multiplier, screen, (world, before, after) => {
     let nearest;
-    let distance = Infinity;
-    for (const { root } of state.filterPeople()) {
+    let distanceSq = Infinity;
+    const people = state.filterPeople();
+    for (let i = 0; i < people.length; i++) {
+      const { root } = people[i];
       const point = positionRoot(root.id, before);
-      const gap = Math.hypot(world.x - point.x, world.y - point.y);
-      if (gap < distance) {
-        distance = gap;
+      const dx = world.x - point.x;
+      const dy = world.y - point.y;
+      const gapSq = dx * dx + dy * dy;
+      if (gapSq < distanceSq) {
+        distanceSq = gapSq;
         nearest = { id: root.id, point };
       }
     }
@@ -658,7 +716,19 @@ const renderer = createRenderer({
   },
   onPointer: point => {
     orbit.setPointer(point);
-    if (systemReveal(camera.pose.zoom) > 0.05 && state.value.orbitEnabled) invalidate();
+    if (systemReveal(camera.pose.zoom) > 0.05 && state.value.orbitEnabled) {
+      invalidate();
+      return;
+    }
+    if (lastSnapshot && lastSnapshot.level === 0) {
+      const nearStar = renderer.isNearLevel0Star(point);
+      if (nearStar || lastNearStar) {
+        lastNearStar = nearStar;
+        invalidateDynamic();
+      } else {
+        invalidateAmbient();
+      }
+    }
   },
   onFocusNode: id => {
     keyboardFocusId = id;
@@ -684,7 +754,15 @@ state.subscribe((next, before) => {
 
 document.addEventListener("visibilitychange", () => {
   orbit.setHidden(document.hidden);
-  if (!document.hidden) invalidate();
+  if (document.hidden) {
+    if (frame) {
+      cancelAnimationFrame(frame);
+      frame = 0;
+    }
+    dirtyTier = 0;
+  } else {
+    invalidate();
+  }
 });
 
 bindCameraInput(viewport, {

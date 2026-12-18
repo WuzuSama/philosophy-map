@@ -145,6 +145,7 @@ select:focus-visible,
   width: 100%;
   height: 100%;
   pointer-events: none;
+  contain: layout style;
 }
 
 .chart-zones { z-index: 2; }
@@ -189,6 +190,7 @@ select:focus-visible,
   pointer-events: auto;
   border-radius: 50%;
   outline: none;
+  contain: layout style size;
 }
 
 .star-node[hidden] { display: none; }
@@ -454,11 +456,15 @@ select:focus-visible,
   backdrop-filter: blur(8px);
   pointer-events: none;
   opacity: 0;
-  transition: opacity 0.18s ease;
+  visibility: hidden;
+  contain: layout style paint;
+  transition: opacity 0.18s ease, visibility 0s linear 0.18s;
 }
 
 .sky-whisper[data-visible="true"] {
   opacity: 1;
+  visibility: visible;
+  transition: opacity 0.18s ease, visibility 0s linear 0s;
 }
 
 .whisper-meta {
@@ -624,11 +630,13 @@ select:focus-visible,
   display: inline-flex;
   align-items: center;
   gap: 15px;
-  transition: opacity 0.45s ease, transform 0.45s ease, right 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+  --shift-x: 0px;
+  transform: translate3d(var(--shift-x), 0, 0);
+  transition: opacity 0.45s ease, transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .atlas[data-folio="true"] .top-nav {
-  right: calc(var(--folio-w) + var(--edge-x) + 6px);
+  --shift-x: calc(-1 * (var(--folio-w) + 6px));
 }
 
 .nav-link {
@@ -679,12 +687,17 @@ select:focus-visible,
 }
 
 .atlas[data-zen="true"] .masthead,
-.atlas[data-zen="true"] .top-nav,
-.atlas[data-zen="true"] .bottom-ruler,
-.atlas[data-zen="true"] .micrometer {
+.atlas[data-zen="true"] .bottom-ruler {
   opacity: 0 !important;
   pointer-events: none !important;
   transform: translateY(8px);
+}
+
+.atlas[data-zen="true"] .top-nav,
+.atlas[data-zen="true"] .micrometer {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transform: translate3d(var(--shift-x, 0px), 8px, 0);
 }
 
 .atlas[data-zen="true"] .zen-exit {
@@ -746,12 +759,13 @@ select:focus-visible,
   height: 15px;
   width: 100%;
   pointer-events: none;
+  contain: layout style;
 }
 
 .vernier-year {
   position: absolute;
+  left: 0;
   bottom: 0;
-  transform: translateX(-50%);
   font-family: var(--font-serif);
   font-size: 10.5px;
   letter-spacing: 0.06em;
@@ -878,11 +892,13 @@ select:focus-visible,
   flex-direction: column;
   align-items: flex-end;
   gap: 26px;
-  transition: opacity 0.4s ease, transform 0.4s ease, right 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+  --shift-x: 0px;
+  transform: translate3d(var(--shift-x), 0, 0);
+  transition: opacity 0.4s ease, transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .atlas[data-folio="true"] .micrometer {
-  right: calc(var(--folio-w) + var(--edge-x) + 8px);
+  --shift-x: calc(-1 * (var(--folio-w) + 8px));
 }
 
 .micrometer-bar {
@@ -1077,13 +1093,16 @@ select:focus-visible,
   background: rgba(2, 4, 10, 0.62);
   backdrop-filter: blur(6px);
   opacity: 0;
+  visibility: hidden;
   pointer-events: none;
-  transition: opacity 0.24s ease;
+  transition: opacity 0.24s ease, visibility 0s linear 0.24s;
 }
 
 .codex-search-backdrop[data-open="true"] {
   opacity: 1;
+  visibility: visible;
   pointer-events: auto;
+  transition: opacity 0.24s ease, visibility 0s linear 0s;
 }
 
 .codex-search {
@@ -1211,10 +1230,13 @@ select:focus-visible,
   display: flex;
   flex-direction: column;
   opacity: 0;
+  visibility: hidden;
   transform: translateX(24px);
   pointer-events: none;
+  contain: layout style;
   transition:
     opacity 0.30s ease,
+    visibility 0s linear 0.30s,
     transform 0.36s cubic-bezier(0.22, 1, 0.36, 1),
     width 0.34s cubic-bezier(0.22, 1, 0.36, 1),
     background 0.28s ease,
@@ -1230,18 +1252,23 @@ select:focus-visible,
   box-shadow: -28px 0 80px rgba(0, 0, 0, 0.68);
 }
 
-.folio[data-expanded="true"] {
-  --folio-w: min(620px, 50vw);
-}
-
-.atlas:has(.folio[data-expanded="true"][data-open="true"]) {
+.folio[data-expanded="true"],
+.atlas[data-folio-expanded="true"] {
   --folio-w: min(620px, 50vw);
 }
 
 .folio[data-open="true"] {
   opacity: 1;
+  visibility: visible;
   transform: translateX(0);
   pointer-events: auto;
+  transition:
+    opacity 0.30s ease,
+    visibility 0s linear 0s,
+    transform 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+    width 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+    background 0.28s ease,
+    color 0.28s ease;
 }
 
 /* Mitered Antique-Brass Bookplate Inner Hairline Frame */
@@ -1274,8 +1301,9 @@ select:focus-visible,
   border-width: 0 1px 1px 0;
 }
 
-/* Optional Archival Vellum Folio Surface */
+/* Optional Archival Vellum Folio Surface (100% opaque — skip redundant backdrop blur) */
 .folio[data-surface="parchment"] {
+  backdrop-filter: none;
   background:
     radial-gradient(rgba(124, 94, 52, 0.035) 1px, transparent 0),
     linear-gradient(175deg, #f6efe0 0%, #efe4ce 60%, #e7d9bf 100%);
@@ -1833,6 +1861,11 @@ select:focus-visible,
   flex-direction: column;
 }
 
+.index-list .folio-row {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 56px;
+}
+
 .empty-text {
   margin: 18px 0;
   font-size: 13px;
@@ -1872,9 +1905,12 @@ select:focus-visible,
     display: none;
   }
 
-  .atlas[data-folio="true"] .bottom-ruler,
-  .atlas[data-folio="true"] .micrometer {
+  .atlas[data-folio="true"] .bottom-ruler {
     right: var(--edge-x);
+  }
+
+  .atlas[data-folio="true"] .micrometer {
+    --shift-x: 0px;
   }
 
   .folio {

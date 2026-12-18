@@ -1,5 +1,5 @@
 import { expandMix, overviewFade, sectionReveal, semanticLevel, systemReveal } from "./camera.js";
-import { buildEdgeGeometry, clipPolyline } from "./edge-geometry.js";
+import { buildEdgeGeometry, clipPolyline, ensurePolyline } from "./edge-geometry.js";
 import { centroid, mixPoint } from "./layout.js";
 
 export function rootPosition(layout, id, zoom) {
@@ -41,13 +41,17 @@ function intersects(bounds, screen) {
 }
 
 function mayCross(a, b, leftRadius, rightRadius, screen, curvature) {
-  const pad = Math.max(leftRadius, rightRadius) + curvature * Math.hypot(b.x - a.x, b.y - a.y) + 1;
-  return intersects({
-    left: Math.min(a.x, b.x) - pad,
-    right: Math.max(a.x, b.x) + pad,
-    top: Math.min(a.y, b.y) - pad,
-    bottom: Math.max(a.y, b.y) + pad,
-  }, screen);
+  const dx = b.x - a.x;
+  const dy = b.y - a.y;
+  const pad = (leftRadius > rightRadius ? leftRadius : rightRadius) + curvature * Math.sqrt(dx * dx + dy * dy) + 1;
+  const maxX = a.x > b.x ? a.x : b.x;
+  if (maxX + pad < screen.left) return false;
+  const minX = a.x < b.x ? a.x : b.x;
+  if (minX - pad > screen.right) return false;
+  const maxY = a.y > b.y ? a.y : b.y;
+  if (maxY + pad < screen.top) return false;
+  const minY = a.y < b.y ? a.y : b.y;
+  return minY - pad <= screen.bottom;
 }
 
 export function createNebulaFade() {
@@ -106,6 +110,7 @@ export function makeSnapshot({
   for (const id of nodeIds) highlightedPeople.add(graph.nodes.get(id).personId);
   const roots = new Map();
   const points = new Map();
+  const visibleNodeById = new Map();
   const nodes = [];
   const orbits = [];
   const visibleSystems = [];
@@ -113,16 +118,6 @@ export function makeSnapshot({
   const remotes = new Map();
   const panel = state.value.panel.at(-1);
   const chaseId = graph.edges.has(selected) ? selected : panel?.kind === "relation" ? panel.id : null;
-  const staticKey = JSON.stringify([
-    mode,
-    ...[pose.x, pose.y, pose.zoom, pose.unit].map(n => +n.toFixed(6)),
-    size.width,
-    size.height,
-    filters.era,
-    filters.tradition,
-    +transitionMix.toFixed(4),
-    nebulaBlend,
-  ]);
 
   function pointFor(node) {
     if (points.has(node.id)) return points.get(node.id);
@@ -154,7 +149,8 @@ export function makeSnapshot({
     roots.set(id, { world, screen: center, geometry, radius });
     const dx = Math.max(screen.left - center.x, 0, center.x - screen.right);
     const dy = Math.max(screen.top - center.y, 0, center.y - screen.bottom);
-    if (Math.hypot(dx, dy) > radius + 72 && !highlightedPeople.has(id)) continue;
+    const reach = radius + 72;
+    if (dx * dx + dy * dy > reach * reach && !highlightedPeople.has(id)) continue;
 
     const view = { personId: id, screen: center, radius, works: [], hasVisibleChildren: false };
     visibleSystems.push(view);
@@ -162,6 +158,7 @@ export function makeSnapshot({
       const point = pointFor(node);
       if (inside(point.screen, screen, Math.min(36, point.radius * scale + 24))) {
         nodes.push(point);
+        visibleNodeById.set(node.id, point);
         if (node.kind === "work" || node.depth === 2) view.hasVisibleChildren = true;
       }
     }
@@ -247,7 +244,7 @@ export function makeSnapshot({
     const safeA = inside(a, area);
     const box = remote ? area : screen;
     const clipped = inside(a, box) && inside(b, box) ? { a, b, start: 0, end: 1 }
-      : clipPolyline(geometry.polyline, box);
+      : clipPolyline(ensurePolyline(geometry), box);
     if (!clipped) return;
     const item = {
       edge,
@@ -299,7 +296,7 @@ export function makeSnapshot({
     }
   }
 
-  const ticks = ovAlpha > 0.01
+  const ticks = mode === "history" && ovAlpha > 0.01
     ? layout.ticks.map(tick => ({ ...tick, reveal: ovAlpha, x: camera.project({ x: tick.x, y: 0 }).x }))
       .filter(tick => tick.x > 24 && tick.x < size.width - 24)
     : [];
@@ -323,11 +320,11 @@ export function makeSnapshot({
     transitionMix,
     now,
     nodes,
+    nodeById: visibleNodeById,
     edges,
     regions,
     orbits,
     ticks,
-    staticKey,
     visibleSystems,
     remotes: Array.from(remotes.values()),
   };

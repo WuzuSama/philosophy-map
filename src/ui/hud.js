@@ -191,12 +191,47 @@ export function createHud({ graph, state, actions }) {
   const zenToggle = get("zen-toggle");
   const zenExit = get("zen-exit");
 
+  const zoomValueEl = get("zoom-value");
+  const levelIndicatorEl = get("level-indicator");
+  const scaleBadgeEl = get("scale-badge");
+  const panelBackEl = get("panel-back");
+  const panelKickerEl = get("panel-kicker");
+  const modeHistoryEl = get("mode-history");
+  const modeStructureEl = get("mode-structure");
+  const historyRulerEl = get("history-ruler");
+  const nebulaNavEl = get("nebula-nav");
+  const clearSchoolEl = get("clear-school");
+  const mapCountEl = get("map-count");
+  const mapEmptyEl = get("map-empty");
+  const lineSwitchEl = get("line-switch");
+  const dialogueSwitchEl = get("dialogue-switch");
+  const orbitSwitchEl = get("orbit-switch");
+
   let panelTrigger;
   let lastLevel = -1;
+  let lastZoomDisplay = "";
   let searchOpen = false;
   let searchActiveIndex = -1;
   let searchActionList = [];
   let lastTicksKey = "";
+  let rulerBox = { left: 0, width: 0 };
+  let folioMaxScroll = -1;
+  const tickPool = [];
+
+  function measureRuler() {
+    if (!rulerYears) return;
+    const rect = rulerYears.getBoundingClientRect();
+    rulerBox = { left: rect.left, width: rect.width };
+  }
+  function measureFolioScroll() {
+    folioMaxScroll = Math.max(0, body.scrollHeight - body.clientHeight);
+  }
+  if (typeof ResizeObserver !== "undefined") {
+    if (rulerYears) new ResizeObserver(measureRuler).observe(rulerYears);
+    new ResizeObserver(measureFolioScroll).observe(body);
+  }
+  window.addEventListener("resize", measureRuler, { passive: true });
+  measureRuler();
 
   function displayNodeTitle(node) {
     if (!node) return "";
@@ -415,24 +450,104 @@ export function createHud({ graph, state, actions }) {
     const scope = element("select", "scope-select");
     scope.setAttribute("aria-label", "按作者筛选索引");
     const people = state.search("", "person");
+    const optFrag = document.createDocumentFragment();
     for (const [id, label] of [["", "全部哲学家"], ...people.map(node => [node.id, node.label])]) {
       const option = element("option", "", label);
       option.value = id;
-      scope.append(option);
+      optFrag.append(option);
     }
+    scope.append(optFrag);
     scope.value = state.value.indexPerson;
     const result = element("div", "index-list");
+    let currentNodes = [];
+    let hoveredIdx = -1;
+    let drawRaf = 0;
+
+    function rowIndex(event) {
+      const btn = event.target?.closest?.(".folio-row");
+      if (!btn || !result.contains(btn)) return -1;
+      const idx = Number(btn.dataset.idx);
+      return Number.isInteger(idx) ? idx : -1;
+    }
+
+    result.addEventListener("click", event => {
+      const idx = rowIndex(event);
+      if (idx >= 0 && currentNodes[idx]) actions.selectNode(currentNodes[idx].id, true);
+    });
+    result.addEventListener("pointerover", event => {
+      const idx = rowIndex(event);
+      if (idx === hoveredIdx) return;
+      hoveredIdx = idx;
+      actions.onPreviewHover?.(idx >= 0 && currentNodes[idx] ? currentNodes[idx].id : null);
+    });
+    result.addEventListener("pointerout", event => {
+      if (hoveredIdx < 0) return;
+      const next = event.relatedTarget?.closest?.(".folio-row");
+      if (next && result.contains(next)) return;
+      hoveredIdx = -1;
+      actions.onPreviewHover?.(null);
+    });
+    result.addEventListener("focusin", event => {
+      const idx = rowIndex(event);
+      if (idx >= 0 && currentNodes[idx]) actions.onPreviewHover?.(currentNodes[idx].id);
+    });
+    result.addEventListener("focusout", event => {
+      const next = event.relatedTarget?.closest?.(".folio-row");
+      if (!next || !result.contains(next)) actions.onPreviewHover?.(null);
+    });
+
     const tabs = categories.map(category => button(category.label, "index-category", () => {
       state.change({ category: category.id });
       draw();
     }));
     controls.append(...tabs);
+
     function draw() {
+      drawRaf = 0;
       const { category, indexPerson, indexQuery } = state.value;
       tabs.forEach((tab, i) => tab.setAttribute("aria-pressed", String(categories[i].id === category)));
-      const rows = state.search(indexQuery, category, indexPerson).map(node => nodeRow(node, !indexPerson));
-      listResults(result, rows, "没有符合条件的条目。");
+      currentNodes = state.search(indexQuery, category, indexPerson);
+      hoveredIdx = -1;
+      if (!currentNodes.length) {
+        result.replaceChildren(element("p", "empty-text", "没有符合条件的条目。"));
+        return;
+      }
+      const showOwner = !indexPerson;
+      const frag = document.createDocumentFragment();
+      for (let i = 0; i < currentNodes.length; i++) {
+        const node = currentNodes[i];
+        const { record } = node;
+        const item = document.createElement("button");
+        item.type = "button";
+        item.className = "folio-row";
+        item.dataset.idx = String(i);
+        const head = element("span", "folio-row-head");
+        head.append(element("strong", "", displayNodeTitle(node)));
+        const rightMeta = node.kind === "work"
+          ? (record.year || maturityLabels[record.maturity] || "")
+          : nodeLabels[node.kind];
+        if (rightMeta) head.append(element("small", "folio-row-meta", rightMeta));
+        item.append(head);
+        const subText = node.kind === "person"
+          ? (record.latin && record.dates ? `${record.latin} · ${record.dates}` : (record.latin || record.dates || ""))
+          : (showOwner
+            ? (record.location ? `${graph.nodes.get(node.personId).label} · ${record.location}` : graph.nodes.get(node.personId).label)
+            : (record.location || ""));
+        if (subText) {
+          const sub = element("small", "folio-row-sub");
+          appendInline(sub, subText);
+          item.append(sub);
+        }
+        frag.append(item);
+      }
+      result.replaceChildren(frag);
+      folioMaxScroll = -1;
     }
+
+    function scheduleDraw() {
+      if (!drawRaf) drawRaf = requestAnimationFrame(draw);
+    }
+
     scope.addEventListener("change", () => {
       state.change({ indexPerson: scope.value });
       draw();
@@ -441,7 +556,7 @@ export function createHud({ graph, state, actions }) {
       controls,
       field("筛选索引条目…", state.value.indexQuery, indexQuery => {
         state.change({ indexQuery });
-        draw();
+        scheduleDraw();
       }),
       scope,
       result,
@@ -477,6 +592,7 @@ export function createHud({ graph, state, actions }) {
     const isOpen = Boolean(entry);
     panel.dataset.open = String(isOpen);
     atlas.dataset.folio = String(isOpen);
+    atlas.dataset.folioExpanded = String(isOpen && panel.dataset.expanded === "true");
     panel.inert = !isOpen;
     for (const [kind, trigger] of Object.entries(menuButtons)) {
       trigger.setAttribute("aria-expanded", String(entry?.kind === kind));
@@ -488,12 +604,13 @@ export function createHud({ graph, state, actions }) {
     }
     if (!before) panelTrigger = document.activeElement;
     panel.dataset.kind = entry.kind === "node" || entry.kind === "relation" ? "reading" : "menu";
-    get("panel-back").hidden = state.value.panel.length < 2;
-    const kicker = get("panel-kicker");
+    panelBackEl.hidden = state.value.panel.length < 2;
+    const kicker = panelKickerEl;
     kicker.hidden = true;
     subtitle.hidden = true;
     crumbs.replaceChildren();
     body.replaceChildren();
+    folioMaxScroll = -1;
 
     if (entry.kind === "node") {
       const node = graph.nodes.get(entry.id);
@@ -537,8 +654,8 @@ export function createHud({ graph, state, actions }) {
 
   body.addEventListener("scroll", () => {
     if (!folioProgressBar) return;
-    const max = body.scrollHeight - body.clientHeight;
-    const progress = max > 8 ? Math.min(1, Math.max(0, body.scrollTop / max)) : 0;
+    if (folioMaxScroll < 0) measureFolioScroll();
+    const progress = folioMaxScroll > 8 ? Math.min(1, Math.max(0, body.scrollTop / folioMaxScroll)) : 0;
     folioProgressBar.style.transform = `scaleX(${progress.toFixed(4)})`;
   }, { passive: true });
 
@@ -793,7 +910,9 @@ export function createHud({ graph, state, actions }) {
   expandButton.addEventListener("click", () => {
     const next = panel.dataset.expanded !== "true";
     panel.dataset.expanded = String(next);
+    atlas.dataset.folioExpanded = String(panel.dataset.open === "true" && next);
     expandButton.textContent = next ? "收卷" : "展卷";
+    folioMaxScroll = -1;
     actions.onLayoutChange?.();
   });
 
@@ -837,10 +956,11 @@ export function createHud({ graph, state, actions }) {
       && next.orbitEnabled === before.orbitEnabled) return;
 
     atlas.dataset.mode = next.mode;
-    get("mode-history").setAttribute("aria-pressed", String(next.mode === "history"));
-    get("mode-structure").setAttribute("aria-pressed", String(next.mode === "structure"));
-    get("history-ruler").hidden = next.mode !== "history";
-    get("nebula-nav").hidden = next.mode !== "structure";
+    modeHistoryEl.setAttribute("aria-pressed", String(next.mode === "history"));
+    modeStructureEl.setAttribute("aria-pressed", String(next.mode === "structure"));
+    historyRulerEl.hidden = next.mode !== "history";
+    nebulaNavEl.hidden = next.mode !== "structure";
+    if (next.mode === "history") requestAnimationFrame(measureRuler);
 
     for (const [id, item] of nebulaButtons) {
       const pressed = id ? next.activeNebulae.includes(id) : !next.activeNebulae.length;
@@ -851,64 +971,93 @@ export function createHud({ graph, state, actions }) {
     }
 
     const tradition = graph.traditionById.get(next.filters.tradition);
-    const clearSchool = get("clear-school");
-    clearSchool.hidden = !tradition;
-    clearSchool.textContent = tradition ? `× ${tradition.title}` : "";
+    clearSchoolEl.hidden = !tradition;
+    clearSchoolEl.textContent = tradition ? `× ${tradition.title}` : "";
 
     const count = state.filterPeople().length;
-    get("map-count").textContent = `收录 ${count} 位哲学家`;
-    get("map-empty").hidden = Boolean(count);
+    mapCountEl.textContent = `收录 ${count} 位哲学家`;
+    mapEmptyEl.hidden = Boolean(count);
 
-    const lineBtn = get("line-switch");
-    lineBtn.textContent = next.mainOnly ? "主线脉络" : "全部关系";
-    lineBtn.setAttribute("aria-pressed", String(!next.mainOnly));
+    lineSwitchEl.textContent = next.mainOnly ? "主线脉络" : "全部关系";
+    lineSwitchEl.setAttribute("aria-pressed", String(!next.mainOnly));
 
-    const diagBtn = get("dialogue-switch");
-    diagBtn.setAttribute("aria-pressed", String(Boolean(next.showDialogues)));
+    dialogueSwitchEl.setAttribute("aria-pressed", String(Boolean(next.showDialogues)));
 
-    const orbitBtn = get("orbit-switch");
-    orbitBtn.setAttribute("aria-pressed", String(Boolean(next.orbitEnabled)));
-    orbitBtn.textContent = next.orbitEnabled ? "星仪公转 · 开" : "星仪公转 · 静";
+    orbitSwitchEl.setAttribute("aria-pressed", String(Boolean(next.orbitEnabled)));
+    orbitSwitchEl.textContent = next.orbitEnabled ? "星仪公转 · 开" : "星仪公转 · 静";
   }
 
   function updateCamera(snapshot) {
     const { level, zoom, ticks, ovAlpha, mode } = snapshot;
     const zoomDisplay = zoom < 10 ? zoom.toFixed(1) + "×" : Math.round(zoom) + "×";
-    get("zoom-value").value = zoomDisplay;
+    if (zoomDisplay !== lastZoomDisplay) {
+      lastZoomDisplay = zoomDisplay;
+      zoomValueEl.value = zoomDisplay;
+    }
 
-    // Update live projected century year ticks along the engraved brass vernier ruler
+    // Update live projected century year ticks using pooled spans & compositor-only transforms
     if (mode === "history" && ovAlpha > 0.02 && ticks.length) {
-      const box = rulerYears.getBoundingClientRect();
-      if (box.width > 40) {
+      if (rulerBox.width <= 40) measureRuler();
+      if (rulerBox.width > 40) {
         let lastX = -Infinity;
-        const filtered = [];
-        for (const tick of ticks) {
-          const localX = tick.x - box.left;
-          if (localX < 24 || localX > box.width - 24) continue;
+        let used = 0;
+        let key = "";
+        for (let i = 0; i < ticks.length; i++) {
+          const tick = ticks[i];
+          const localX = tick.x - rulerBox.left;
+          if (localX < 24 || localX > rulerBox.width - 24) continue;
           if (localX - lastX < 82) continue;
           lastX = localX;
-          filtered.push({ label: tick.label, x: localX });
+          key += `${tick.label}:${localX.toFixed(1)}|`;
+          let entry = tickPool[used];
+          if (!entry) {
+            const span = element("span", "vernier-year", "");
+            rulerYears.append(span);
+            entry = { span, text: "", x: "", hidden: false };
+            tickPool.push(entry);
+          }
+          if (entry.hidden) {
+            entry.span.style.display = "";
+            entry.hidden = false;
+          }
+          if (entry.text !== tick.label) {
+            entry.span.textContent = tick.label;
+            entry.text = tick.label;
+          }
+          const xStr = localX.toFixed(1);
+          if (entry.x !== xStr) {
+            entry.span.style.transform = `translate3d(${xStr}px, 0, 0) translateX(-50%)`;
+            entry.x = xStr;
+          }
+          used++;
         }
-        const key = filtered.map(t => `${t.label}:${Math.round(t.x)}`).join("|");
         if (key !== lastTicksKey) {
           lastTicksKey = key;
-          rulerYears.replaceChildren(...filtered.map(t => {
-            const span = element("span", "vernier-year", t.label);
-            span.style.left = t.x.toFixed(1) + "px";
-            return span;
-          }));
+          for (let i = used; i < tickPool.length; i++) {
+            const entry = tickPool[i];
+            if (!entry.hidden) {
+              entry.span.style.display = "none";
+              entry.hidden = true;
+            }
+          }
         }
       }
     } else if (lastTicksKey) {
       lastTicksKey = "";
-      rulerYears.replaceChildren();
+      for (let i = 0; i < tickPool.length; i++) {
+        const entry = tickPool[i];
+        if (!entry.hidden) {
+          entry.span.style.display = "none";
+          entry.hidden = true;
+        }
+      }
     }
 
     if (lastLevel === level) return;
     lastLevel = level;
     atlas.dataset.level = level;
-    get("level-indicator").textContent = levelTitles[level];
-    get("scale-badge").textContent = levelTitles[level];
+    levelIndicatorEl.textContent = levelTitles[level];
+    scaleBadgeEl.textContent = levelTitles[level];
 
     const keys = [
       ["师承", "师承"],

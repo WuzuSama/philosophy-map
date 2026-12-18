@@ -472,9 +472,20 @@
       } : a;
     }
 
+    let viewportBox = null;
+    function refreshViewportBox() {
+      viewportBox = viewport.getBoundingClientRect();
+    }
+    if (typeof ResizeObserver !== "undefined") {
+      const boxObserver = new ResizeObserver(refreshViewportBox);
+      boxObserver.observe(viewport);
+    }
+    window.addEventListener("scroll", refreshViewportBox, { passive: true });
+    window.addEventListener("resize", refreshViewportBox, { passive: true });
+
     function local(event) {
-      const box = viewport.getBoundingClientRect();
-      return { x: event.clientX - box.left, y: event.clientY - box.top };
+      if (!viewportBox) refreshViewportBox();
+      return { x: event.clientX - viewportBox.left, y: event.clientY - viewportBox.top };
     }
 
     viewport.addEventListener("wheel", event => {
@@ -574,46 +585,53 @@
   __modules["src/engine/edge-geometry.js"] = (() => {
   const TAU = Math.PI * 2;
   const FLATNESS = 0.35;
+  const FLATNESS_SQ = FLATNESS * FLATNESS;
   const FADE_MS = 220;
 
   const line = (a, b) => ({ type: "line", x1: a.x, y1: a.y, x2: b.x, y2: b.y });
   const inside = (p, box) => p.x >= box.left && p.x <= box.right && p.y >= box.top && p.y <= box.bottom;
   const angleTo = (a, b) => Math.atan2(b.y - a.y, b.x - a.x);
-  const middle = (a, b) => ({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 });
   const polar = (o, r, t) => ({ x: o.x + r * Math.cos(t), y: o.y + r * Math.sin(t) });
   const sweep = (start, end, side) => side * (((end - start) * side % TAU + TAU) % TAU);
 
-  function segmentDistance(p, a, b) {
-    const dx = b.x - a.x;
-    const dy = b.y - a.y;
+  function segmentDistanceSq(px, py, ax, ay, bx, by) {
+    const dx = bx - ax;
+    const dy = by - ay;
     const length2 = dx * dx + dy * dy;
-    const t = length2 ? Math.max(0, Math.min(1, ((p.x - a.x) * dx + (p.y - a.y) * dy) / length2)) : 0;
-    return Math.hypot(p.x - a.x - dx * t, p.y - a.y - dy * t);
+    const t = length2 ? Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / length2)) : 0;
+    const rx = px - ax - dx * t;
+    const ry = py - ay - dy * t;
+    return rx * rx + ry * ry;
   }
 
-  function sampleQuad(points, a, c, b) {
-    if (segmentDistance(c, a, b) <= FLATNESS) {
-      points.push(b);
+  function sampleQuad(points, ax, ay, cx, cy, bx, by) {
+    if (segmentDistanceSq(cx, cy, ax, ay, bx, by) <= FLATNESS_SQ) {
+      points.push({ x: bx, y: by });
       return;
     }
-    const left = middle(a, c);
-    const right = middle(c, b);
-    const split = middle(left, right);
-    sampleQuad(points, a, left, split);
-    sampleQuad(points, split, right, b);
+    const lx = (ax + cx) * 0.5;
+    const ly = (ay + cy) * 0.5;
+    const rx = (cx + bx) * 0.5;
+    const ry = (cy + by) * 0.5;
+    const sx = (lx + rx) * 0.5;
+    const sy = (ly + ry) * 0.5;
+    sampleQuad(points, ax, ay, lx, ly, sx, sy);
+    sampleQuad(points, sx, sy, rx, ry, bx, by);
   }
 
   function sample(segments, a) {
     const points = [a];
-    for (const s of segments) {
+    for (let sIdx = 0; sIdx < segments.length; sIdx++) {
+      const s = segments[sIdx];
       if (s.type === "quad") {
-        sampleQuad(points, points.at(-1), { x: s.cx, y: s.cy }, { x: s.x2, y: s.y2 });
+        const prev = points[points.length - 1];
+        sampleQuad(points, prev.x, prev.y, s.cx, s.cy, s.x2, s.y2);
       } else if (s.type === "arc") {
         const delta = sweep(s.start, s.end, s.anticlockwise ? -1 : 1);
         const step = 2 * Math.acos(Math.max(-1, 1 - FLATNESS / s.r));
         const count = Math.max(1, Math.ceil(Math.abs(delta) / step));
         for (let i = 1; i <= count; i++) {
-          const t = s.start + delta * i / count;
+          const t = s.start + (delta * i) / count;
           points.push({ x: s.cx + s.r * Math.cos(t), y: s.cy + s.r * Math.sin(t) });
         }
       } else {
@@ -623,10 +641,61 @@
     return points;
   }
 
+  function quadBounds(x1, y1, cx, cy, x2, y2) {
+    let left = x1 < x2 ? x1 : x2;
+    let right = x1 > x2 ? x1 : x2;
+    const dx = x1 - 2 * cx + x2;
+    if (dx) {
+      const tx = (x1 - cx) / dx;
+      if (tx > 0 && tx < 1) {
+        const mt = 1 - tx;
+        const ex = mt * mt * x1 + 2 * mt * tx * cx + tx * tx * x2;
+        if (ex < left) left = ex;
+        if (ex > right) right = ex;
+      }
+    }
+    let top = y1 < y2 ? y1 : y2;
+    let bottom = y1 > y2 ? y1 : y2;
+    const dy = y1 - 2 * cy + y2;
+    if (dy) {
+      const ty = (y1 - cy) / dy;
+      if (ty > 0 && ty < 1) {
+        const mt = 1 - ty;
+        const ey = mt * mt * y1 + 2 * mt * ty * cy + ty * ty * y2;
+        if (ey < top) top = ey;
+        if (ey > bottom) bottom = ey;
+      }
+    }
+    return { left, top, right, bottom };
+  }
+
+  function polylineBounds(polyline) {
+    let left = Infinity;
+    let top = Infinity;
+    let right = -Infinity;
+    let bottom = -Infinity;
+    for (let i = 0; i < polyline.length; i++) {
+      const p = polyline[i];
+      if (p.x < left) left = p.x;
+      if (p.y < top) top = p.y;
+      if (p.x > right) right = p.x;
+      if (p.y > bottom) bottom = p.y;
+    }
+    return { left: left - FLATNESS, top: top - FLATNESS, right: right + FLATNESS, bottom: bottom + FLATNESS };
+  }
+
+  function ensurePolyline(item) {
+    if (!item) return null;
+    if (!item.polyline && item.segments?.length) {
+      item.polyline = sample(item.segments, item.startPoint ?? { x: item.segments[0].x1, y: item.segments[0].y1 });
+    }
+    return item.polyline;
+  }
+
   function firstExit(points, area) {
     if (!area) return null;
     const forward = inside(points[0], area);
-    if (forward === inside(points.at(-1), area)) return null;
+    if (forward === inside(points[points.length - 1], area)) return null;
     const step = forward ? 1 : -1;
     let i = forward ? 0 : points.length - 1;
     let a = points[i];
@@ -674,18 +743,32 @@
   }
 
   // Guards are screen-space { personId, x, y, r, outerRingRadius }. Root endpoints omit the guard.
-  function obstacle(point, other, guard, sides, chase, polyline) {
+  function obstacle(point, other, guard, sides, chase, bounds, getPolyline) {
     if (!guard || !(guard.r > 0)) return null;
-    const d = Math.hypot(point.x - guard.x, point.y - guard.y);
-    if (d <= guard.r) return null;
+    const pdx = point.x - guard.x;
+    const pdy = point.y - guard.y;
+    const d2 = pdx * pdx + pdy * pdy;
+    if (d2 <= guard.r * guard.r) return null;
     let side = sides.get(guard.personId);
     const threshold = guard.r + (side ? 10 : 0);
-    let distance = segmentDistance(guard, point, other);
-    for (let i = 1; distance >= threshold && i < polyline.length; i++) {
-      distance = Math.min(distance, segmentDistance(guard, polyline[i - 1], polyline[i]));
+    if (guard.x + threshold < bounds.left || guard.x - threshold > bounds.right
+      || guard.y + threshold < bounds.top || guard.y - threshold > bounds.bottom) {
+      return null;
     }
-    if (distance >= threshold) return null;
-    const start = angleTo(guard, point);
+    const thresholdSq = threshold * threshold;
+    let distSq = segmentDistanceSq(guard.x, guard.y, point.x, point.y, other.x, other.y);
+    if (distSq >= thresholdSq) {
+      const polyline = getPolyline();
+      for (let i = 1; distSq >= thresholdSq && i < polyline.length; i++) {
+        const p0 = polyline[i - 1];
+        const p1 = polyline[i];
+        const cur = segmentDistanceSq(guard.x, guard.y, p0.x, p0.y, p1.x, p1.y);
+        if (cur < distSq) distSq = cur;
+      }
+    }
+    if (distSq >= thresholdSq) return null;
+    const d = Math.sqrt(d2);
+    const start = Math.atan2(pdy, pdx);
     const toward = angleTo(guard, other);
     side ??= Math.sin(toward - start) >= 0 ? 1 : -1;
     sides.set(guard.personId, side);
@@ -721,7 +804,7 @@
     // path is straight there, not an almost complete revolution of the circle.
     function passedTangent(point, bend, exit, otherPoint) {
       return bend && !bend.radial && Math.abs(sweep(bend.entry, exit, bend.side)) > Math.PI
-        && segmentDistance(bend.center, point, otherPoint) >= bend.r;
+        && segmentDistanceSq(bend.center.x, bend.center.y, point.x, point.y, otherPoint.x, otherPoint.y) >= bend.r * bend.r;
     }
     const end1 = left ? polar(u, left.r, exit1) : a;
     const end2 = right ? polar(v, right.r, exit2) : b;
@@ -739,22 +822,27 @@
   }) {
     const history = edge.kind === "history";
     const curve = history ? 0.11 : edge.kind === "theme-work" ? 0.06 : 0.04;
-    const cx = (a.x + b.x) / 2 - (b.y - a.y) * curve;
-    const cy = (a.y + b.y) / 2 + (b.x - a.x) * curve;
+    const cx = (a.x + b.x) * 0.5 - (b.y - a.y) * curve;
+    const cy = (a.y + b.y) * 0.5 + (b.x - a.x) * curve;
     let segments = [{ type: "quad", x1: a.x, y1: a.y, cx, cy, x2: b.x, y2: b.y }];
-    let polyline = sample(segments, a);
-    const length = Math.hypot(b.x - a.x, b.y - a.y);
+    let bounds = quadBounds(a.x, a.y, cx, cy, b.x, b.y);
+    let polyline = null;
+    const getPolyline = () => (polyline ??= sample(segments, a));
+    const dx = b.x - a.x;
+    const dy = b.y - a.y;
+    const lengthSq = dx * dx + dy * dy;
     let fadeSegments = null;
     let fadeAlpha = 0;
     let memory = routingMemory?.get(edge.id);
     if (history && (fromGuard || toGuard || memory)) {
       memory ??= { sides: new Map() };
       const sides = memory.sides;
-      const left = length > 36 && obstacle(a, b, fromGuard, sides, chaseMode, polyline);
-      const right = length > 36 && obstacle(b, a, toGuard, sides, chaseMode, polyline);
+      const left = lengthSq > 1296 && obstacle(a, b, fromGuard, sides, chaseMode, bounds, getPolyline);
+      const right = lengthSq > 1296 && obstacle(b, a, toGuard, sides, chaseMode, bounds, getPolyline);
       if (left || right) {
         segments = routed(a, b, left, right);
         polyline = sample(segments, a);
+        bounds = polylineBounds(polyline);
       }
       const active = new Set();
       if (left) active.add(fromGuard.personId);
@@ -779,49 +867,51 @@
       if (sides.size || fadeSegments) routingMemory?.set(edge.id, memory);
       else routingMemory?.delete(edge.id);
     }
-    // The true curve is within FLATNESS of these chords.
-    const bounds = { left: Infinity, top: Infinity, right: -Infinity, bottom: -Infinity };
-    for (const p of polyline) {
-      bounds.left = Math.min(bounds.left, p.x - FLATNESS);
-      bounds.top = Math.min(bounds.top, p.y - FLATNESS);
-      bounds.right = Math.max(bounds.right, p.x + FLATNESS);
-      bounds.bottom = Math.max(bounds.bottom, p.y + FLATNESS);
-    }
-    const last = segments.at(-1);
-    const tail = last.type === "quad" ? { x: last.cx, y: last.cy } : { x: last.x1, y: last.y1 };
-    const previousArc = segments.at(-2);
-    const radialLength = Math.hypot(tail.x - b.x, tail.y - b.y);
-    const angle = previousArc?.type === "arc" && radialLength < 1e-8
+    const last = segments[segments.length - 1];
+    const tailX = last.type === "quad" ? last.cx : last.x1;
+    const tailY = last.type === "quad" ? last.cy : last.y1;
+    const previousArc = segments.length >= 2 ? segments[segments.length - 2] : null;
+    const rdx = tailX - b.x;
+    const rdy = tailY - b.y;
+    const angle = previousArc?.type === "arc" && (rdx * rdx + rdy * rdy) < 1e-16
       ? previousArc.end + (previousArc.anticlockwise ? -1 : 1) * Math.PI / 2
-      : angleTo(tail, b);
+      : Math.atan2(b.y - tailY, b.x - tailX);
     const arrow = {
-      show: history && !["对读", "交往"].includes(edge.type) && (!area || inside(b, area)) && (highlighted || length > 36),
-      tipX: b.x - 10 * Math.cos(angle), tipY: b.y - 10 * Math.sin(angle), angle,
+      show: history && edge.type !== "对读" && edge.type !== "交往" && (!area || inside(b, area)) && (highlighted || lengthSq > 1296),
+      tipX: b.x - 10 * Math.cos(angle),
+      tipY: b.y - 10 * Math.sin(angle),
+      angle,
     };
-    return { segments, bounds, polyline, arrow, remotePoint: firstExit(polyline, area), fadeSegments, fadeAlpha };
+    const crossesArea = Boolean(area) && inside(a, area) !== inside(b, area);
+    const remotePoint = crossesArea ? firstExit(getPolyline(), area) : null;
+    return { segments, startPoint: a, bounds, polyline, arrow, remotePoint, fadeSegments, fadeAlpha };
   }
 
   function hitTestEdges(edges, x, y, tolerance = 7) {
-    const p = { x, y };
     let best = null;
-    let nearest = Infinity;
-    for (const item of edges) {
+    let nearestSq = Infinity;
+    const tolSq = tolerance * tolerance;
+    for (let e = 0; e < edges.length; e++) {
+      const item = edges[e];
       if (item.edge.kind === "work-section" || item.reveal <= 0.15 || (best?.highlighted && !item.highlighted)) continue;
-      const { bounds, polyline } = item;
+      const { bounds } = item;
       if (x < bounds.left - tolerance || x > bounds.right + tolerance
         || y < bounds.top - tolerance || y > bounds.bottom + tolerance) continue;
+      const polyline = ensurePolyline(item);
       for (let i = 1; i < polyline.length; i++) {
-        const distance = segmentDistance(p, polyline[i - 1], polyline[i]);
-        if (distance <= tolerance && (distance < nearest || (item.highlighted && !best?.highlighted))) {
+        const p0 = polyline[i - 1];
+        const p1 = polyline[i];
+        const distSq = segmentDistanceSq(x, y, p0.x, p0.y, p1.x, p1.y);
+        if (distSq <= tolSq && (distSq < nearestSq || (item.highlighted && !best?.highlighted))) {
           best = item;
-          nearest = distance;
+          nearestSq = distSq;
         }
       }
     }
     return best;
   }
 
-  return { clipPolyline, createEdgeRoutingMemory, buildEdgeGeometry, hitTestEdges };
+  return { ensurePolyline, clipPolyline, createEdgeRoutingMemory, buildEdgeGeometry, hitTestEdges };
   })();
 
   __modules["src/engine/graph-model.js"] = (() => {
@@ -1070,9 +1160,7 @@
   })();
 
   __modules["src/engine/scene.js"] = (() => {
-  const { expandMix, overviewFade, sectionReveal, semanticLevel, systemReveal } = __modules["src/engine/camera.js"];
-  const { buildEdgeGeometry, clipPolyline } = __modules["src/engine/edge-geometry.js"];
-  const { centroid, mixPoint } = __modules["src/engine/layout.js"];
+  const { expandMix, overviewFade, sectionReveal, semanticLevel, systemReveal } = __modules["src/engine/camera.js"];const { buildEdgeGeometry, clipPolyline, ensurePolyline } = __modules["src/engine/edge-geometry.js"];const { centroid, mixPoint } = __modules["src/engine/layout.js"];
   function rootPosition(layout, id, zoom) {
     return mixPoint(layout.overviewPositions.get(id), layout.expandedPositions.get(id), expandMix(zoom));
   }
@@ -1112,13 +1200,17 @@
   }
 
   function mayCross(a, b, leftRadius, rightRadius, screen, curvature) {
-    const pad = Math.max(leftRadius, rightRadius) + curvature * Math.hypot(b.x - a.x, b.y - a.y) + 1;
-    return intersects({
-      left: Math.min(a.x, b.x) - pad,
-      right: Math.max(a.x, b.x) + pad,
-      top: Math.min(a.y, b.y) - pad,
-      bottom: Math.max(a.y, b.y) + pad,
-    }, screen);
+    const dx = b.x - a.x;
+    const dy = b.y - a.y;
+    const pad = (leftRadius > rightRadius ? leftRadius : rightRadius) + curvature * Math.sqrt(dx * dx + dy * dy) + 1;
+    const maxX = a.x > b.x ? a.x : b.x;
+    if (maxX + pad < screen.left) return false;
+    const minX = a.x < b.x ? a.x : b.x;
+    if (minX - pad > screen.right) return false;
+    const maxY = a.y > b.y ? a.y : b.y;
+    if (maxY + pad < screen.top) return false;
+    const minY = a.y < b.y ? a.y : b.y;
+    return minY - pad <= screen.bottom;
   }
 
   function createNebulaFade() {
@@ -1177,6 +1269,7 @@
     for (const id of nodeIds) highlightedPeople.add(graph.nodes.get(id).personId);
     const roots = new Map();
     const points = new Map();
+    const visibleNodeById = new Map();
     const nodes = [];
     const orbits = [];
     const visibleSystems = [];
@@ -1184,16 +1277,6 @@
     const remotes = new Map();
     const panel = state.value.panel.at(-1);
     const chaseId = graph.edges.has(selected) ? selected : panel?.kind === "relation" ? panel.id : null;
-    const staticKey = JSON.stringify([
-      mode,
-      ...[pose.x, pose.y, pose.zoom, pose.unit].map(n => +n.toFixed(6)),
-      size.width,
-      size.height,
-      filters.era,
-      filters.tradition,
-      +transitionMix.toFixed(4),
-      nebulaBlend,
-    ]);
 
     function pointFor(node) {
       if (points.has(node.id)) return points.get(node.id);
@@ -1225,7 +1308,8 @@
       roots.set(id, { world, screen: center, geometry, radius });
       const dx = Math.max(screen.left - center.x, 0, center.x - screen.right);
       const dy = Math.max(screen.top - center.y, 0, center.y - screen.bottom);
-      if (Math.hypot(dx, dy) > radius + 72 && !highlightedPeople.has(id)) continue;
+      const reach = radius + 72;
+      if (dx * dx + dy * dy > reach * reach && !highlightedPeople.has(id)) continue;
 
       const view = { personId: id, screen: center, radius, works: [], hasVisibleChildren: false };
       visibleSystems.push(view);
@@ -1233,6 +1317,7 @@
         const point = pointFor(node);
         if (inside(point.screen, screen, Math.min(36, point.radius * scale + 24))) {
           nodes.push(point);
+          visibleNodeById.set(node.id, point);
           if (node.kind === "work" || node.depth === 2) view.hasVisibleChildren = true;
         }
       }
@@ -1318,7 +1403,7 @@
       const safeA = inside(a, area);
       const box = remote ? area : screen;
       const clipped = inside(a, box) && inside(b, box) ? { a, b, start: 0, end: 1 }
-        : clipPolyline(geometry.polyline, box);
+        : clipPolyline(ensurePolyline(geometry), box);
       if (!clipped) return;
       const item = {
         edge,
@@ -1370,7 +1455,7 @@
       }
     }
 
-    const ticks = ovAlpha > 0.01
+    const ticks = mode === "history" && ovAlpha > 0.01
       ? layout.ticks.map(tick => ({ ...tick, reveal: ovAlpha, x: camera.project({ x: tick.x, y: 0 }).x }))
         .filter(tick => tick.x > 24 && tick.x < size.width - 24)
       : [];
@@ -1394,11 +1479,11 @@
       transitionMix,
       now,
       nodes,
+      nodeById: visibleNodeById,
       edges,
       regions,
       orbits,
       ticks,
-      staticKey,
       visibleSystems,
       remotes: Array.from(remotes.values()),
     };
@@ -1751,7 +1836,10 @@
   // Zero cartoon colors, zero plastic icons, reproducible from stable IDs.
 
   const TAU = Math.PI * 2;
-  const PLANET_SPRITE_LIMIT = 140;
+  const PLANET_SPRITE_LIMIT = 260;
+  const PLANET_CANVAS_SIZE = 196;
+  const PLANET_DISC_RADIUS = 96;
+  const PLANET_SPRITE_DRAW_SCALE = PLANET_CANVAS_SIZE / (PLANET_DISC_RADIUS * 2);
 
   function stableHash(str) {
     let h = 2166136261 >>> 0;
@@ -1918,6 +2006,10 @@
   const personIdentityCache = new Map();
   const workIdentityCache = new Map();
   const planetTextureCache = new Map();
+  const planetPhaseCache = new Map();
+  const haloSpriteCache = new Map();
+  const volumeMoonCache = new Map();
+  const rgbaCache = new Map();
 
   function getPersonIdentity(person, system) {
     let cached = personIdentityCache.get(person.id);
@@ -2014,7 +2106,11 @@
     return cached;
   }
 
-  // Lazily paint and cache a refined 192x192 nocturnal-mineral & copperplate stippled globe texture (LRU bounded)
+  function hasPlanetSurfaceCanvas(workId) {
+    return planetTextureCache.has(workId);
+  }
+
+  // Lazily paint and cache a refined 192x192 (padded to 196x196 for crisp AA) nocturnal-mineral & copperplate globe texture (LRU bounded)
   function getPlanetSurfaceCanvas(workId, identity) {
     const existing = planetTextureCache.get(workId);
     if (existing) {
@@ -2023,16 +2119,22 @@
       return existing;
     }
 
-    const size = 192;
+    const size = PLANET_CANVAS_SIZE;
     const cx = size / 2;
     const cy = size / 2;
-    const r = size * 0.48;
+    const r = PLANET_DISC_RADIUS * 0.96;
     const off = document.createElement("canvas");
     off.width = size;
     off.height = size;
     const ctx = off.getContext("2d");
     const rng = makeRng(identity.hash ^ 0x9e3779b9);
     const { archetype } = identity;
+
+    // Deep space dark base disc so the 0.96..1.0 rim matches original without per-frame ctx.clip()
+    ctx.fillStyle = "#050811";
+    ctx.beginPath();
+    ctx.arc(cx, cy, PLANET_DISC_RADIUS, 0, TAU);
+    ctx.fill();
 
     ctx.save();
     ctx.beginPath();
@@ -2080,63 +2182,72 @@
 
     // 3. Archetype-specific antique astronomical texture detail
     if (archetype.engrave === "gold-filaments") {
-      // Whisper-fine antique gold mineral veins embedded in dark obsidian slate
+      ctx.strokeStyle = "rgba(242, 212, 148, 0.44)";
+      ctx.lineWidth = 1.05;
+      ctx.beginPath();
       for (let v = 0; v < 5; v++) {
         let vx = (rng() - 0.5) * r * 1.2;
         let vy = (rng() - 0.5) * r * 1.2;
-        ctx.beginPath();
         ctx.moveTo(vx, vy);
         for (let seg = 0; seg < 4; seg++) {
           vx += (rng() - 0.48) * r * 0.42;
           vy += (rng() - 0.48) * r * 0.42;
           ctx.lineTo(vx, vy);
         }
-        ctx.strokeStyle = "rgba(242, 212, 148, 0.44)";
-        ctx.lineWidth = 1.05;
-        ctx.stroke();
       }
+      ctx.stroke();
     } else if (archetype.engrave === "stipple-lunar") {
-      // Fine copperplate lunar stippling (hundreds of microscopic dust grains, no cartoon circles!)
+      const light = [];
+      const dark = [];
       for (let d = 0; d < 160; d++) {
         const a = rng() * TAU;
         const dist = Math.sqrt(rng()) * r * 0.96;
         const px = Math.cos(a) * dist;
         const py = Math.sin(a) * dist;
         const pr = 0.5 + rng() * 1.1;
-        ctx.fillStyle = d % 3 === 0 ? "rgba(255, 250, 240, 0.14)" : "rgba(12, 16, 26, 0.18)";
-        ctx.beginPath();
-        ctx.arc(px, py, pr, 0, TAU);
-        ctx.fill();
+        (d % 3 === 0 ? light : dark).push(px, py, pr);
       }
+      const drawDots = (list, style) => {
+        ctx.fillStyle = style;
+        ctx.beginPath();
+        for (let i = 0; i < list.length; i += 3) {
+          const px = list[i];
+          const py = list[i + 1];
+          const pr = list[i + 2];
+          ctx.moveTo(px + pr, py);
+          ctx.arc(px, py, pr, 0, TAU);
+        }
+        ctx.fill();
+      };
+      drawDots(dark, "rgba(12, 16, 26, 0.18)");
+      drawDots(light, "rgba(255, 250, 240, 0.14)");
     }
 
-    // 4. Antique Copperplate Curved Spherical Meridians & Equator (gives every Work globe timeless scholarly craft!)
+    // 4. Antique Copperplate Curved Spherical Meridians & Equator (batched into one stroke)
     const meridianAlpha = archetype.engrave === "ecliptic-lattice" ? 0.28 : 0.18;
     ctx.strokeStyle = `rgba(${archetype.rimRgb[0]}, ${archetype.rimRgb[1]}, ${archetype.rimRgb[2]}, ${meridianAlpha})`;
     ctx.lineWidth = 0.85;
-
-    // Curved longitude ellipses
+    ctx.beginPath();
     const count = identity.meridianCount;
     for (let m = 0; m < count; m++) {
       const frac = (m + 0.5) / count;
       const rx = Math.max(4, r * Math.sin(frac * Math.PI * 0.86));
-      ctx.beginPath();
+      ctx.moveTo(rx, 0);
       ctx.ellipse(0, 0, rx, r, 0, 0, TAU);
-      ctx.stroke();
     }
-    // Curved equatorial & tropic parallels
-    for (const lat of [-0.46, 0, 0.46]) {
-      const yLat = lat * r;
+    const lats = [-0.46, 0, 0.46];
+    for (let i = 0; i < lats.length; i++) {
+      const yLat = lats[i] * r;
       const chord = Math.sqrt(Math.max(1, r * r - yLat * yLat));
-      ctx.beginPath();
+      ctx.moveTo(chord, yLat);
       ctx.ellipse(0, yLat, chord, chord * 0.18, 0, 0, TAU);
-      ctx.stroke();
     }
+    ctx.stroke();
+
     if (archetype.engrave === "ecliptic-lattice") {
-      // Tilted antique ecliptic great circle
       ctx.save();
       ctx.rotate(0.41);
-      ctx.strokeStyle = `rgba(246, 220, 164, 0.26)`;
+      ctx.strokeStyle = "rgba(246, 220, 164, 0.26)";
       ctx.lineWidth = 0.95;
       ctx.beginPath();
       ctx.ellipse(0, 0, r, r * 0.28, 0, 0, TAU);
@@ -2144,13 +2255,18 @@
       ctx.restore();
     }
 
-    // Subtle fine paper/mineral micro-grain across entire globe so it never feels like digital plastic
+    // Subtle fine paper/mineral micro-grain across entire globe (batched into 2 fillStyle states)
+    const grainLight = [];
+    const grainDark = [];
     for (let g = 0; g < 90; g++) {
       const a = rng() * TAU;
       const dist = Math.sqrt(rng()) * r * 0.98;
-      ctx.fillStyle = g % 2 ? "rgba(255, 250, 240, 0.08)" : "rgba(6, 10, 18, 0.12)";
-      ctx.fillRect(Math.cos(a) * dist, Math.sin(a) * dist, 1.1, 1.1);
+      (g % 2 ? grainLight : grainDark).push(Math.cos(a) * dist, Math.sin(a) * dist);
     }
+    ctx.fillStyle = "rgba(6, 10, 18, 0.12)";
+    for (let i = 0; i < grainDark.length; i += 2) ctx.fillRect(grainDark[i], grainDark[i + 1], 1.1, 1.1);
+    ctx.fillStyle = "rgba(255, 250, 240, 0.08)";
+    for (let i = 0; i < grainLight.length; i += 2) ctx.fillRect(grainLight[i], grainLight[i + 1], 1.1, 1.1);
 
     ctx.restore();
     ctx.restore();
@@ -2163,18 +2279,117 @@
     return off;
   }
 
-  function rgba(rgb, alpha) {
-    return `rgba(${rgb[0]}, ${rgb[1]}, ${rgb[2]}, ${alpha.toFixed(3)})`;
+  // Per-archetype pre-baked chiaroscuro phase shading + exact archetype.rimRgb Fresnel limb (lit from angle 0, rotated at draw time)
+  function getPlanetPhaseCanvas(archetype) {
+    const cached = planetPhaseCache.get(archetype.id);
+    if (cached) return cached;
+
+    const size = PLANET_CANVAS_SIZE;
+    const cx = size / 2;
+    const cy = size / 2;
+    const radius = PLANET_DISC_RADIUS;
+    const off = document.createElement("canvas");
+    off.width = size;
+    off.height = size;
+    const ctx = off.getContext("2d");
+
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(cx, cy, radius, 0, TAU);
+    ctx.clip();
+
+    const sunX = radius * 0.56;
+    const shadowGrad = ctx.createRadialGradient(cx + sunX, cy, radius * 0.18, cx, cy, radius * 1.32);
+    shadowGrad.addColorStop(0, "rgba(255, 250, 238, 0.16)");
+    shadowGrad.addColorStop(0.42, "rgba(0, 0, 0, 0)");
+    shadowGrad.addColorStop(0.72, "rgba(3, 5, 12, 0.72)");
+    shadowGrad.addColorStop(1, "rgba(2, 4, 10, 0.94)");
+    ctx.fillStyle = shadowGrad;
+    ctx.fillRect(0, 0, size, size);
+
+    const limbGrad = ctx.createRadialGradient(cx + sunX * 1.38, cy, radius * 0.04, cx + sunX * 0.5, cy, radius * 0.85);
+    limbGrad.addColorStop(0, `rgba(${archetype.rimRgb[0]}, ${archetype.rimRgb[1]}, ${archetype.rimRgb[2]}, 0.42)`);
+    limbGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
+    ctx.fillStyle = limbGrad;
+    ctx.fillRect(0, 0, size, size);
+
+    ctx.restore();
+    planetPhaseCache.set(archetype.id, off);
+    return off;
   }
 
-  return { stableHash, getPersonIdentity, getWorkIdentity, getPlanetSurfaceCanvas, rgba };
+  function getHaloSprite(key, innerRgb, innerAlpha, midStop, midRgb, midAlpha) {
+    const cached = haloSpriteCache.get(key);
+    if (cached) return cached;
+    const size = 96;
+    const half = size / 2;
+    const off = document.createElement("canvas");
+    off.width = size;
+    off.height = size;
+    const ctx = off.getContext("2d");
+    const grad = ctx.createRadialGradient(half, half, 0.5, half, half, half);
+    grad.addColorStop(0, rgba(innerRgb, innerAlpha));
+    grad.addColorStop(midStop, rgba(midRgb, midAlpha));
+    grad.addColorStop(1, "rgba(0, 0, 0, 0)");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, size, size);
+    haloSpriteCache.set(key, off);
+    return off;
+  }
+
+  function getVolumeMoonSprite(patina) {
+    const cached = volumeMoonCache.get(patina.id);
+    if (cached) return cached;
+    const size = 64;
+    const cx = size / 2;
+    const cy = size / 2;
+    const rad = 28;
+    const off = document.createElement("canvas");
+    off.width = size;
+    off.height = size;
+    const ctx = off.getContext("2d");
+    const grad = ctx.createRadialGradient(cx + rad * 0.48, cy, 0.4, cx, cy, rad * 1.25);
+    grad.addColorStop(0, "#fdf6e8");
+    grad.addColorStop(0.40, rgba(patina.mid, 0.86));
+    grad.addColorStop(0.76, "#161b2a");
+    grad.addColorStop(1, "#050811");
+    ctx.fillStyle = grad;
+    ctx.beginPath();
+    ctx.arc(cx, cy, rad, 0, TAU);
+    ctx.fill();
+    volumeMoonCache.set(patina.id, off);
+    return off;
+  }
+
+  const VOLUME_MOON_DRAW_SCALE = 64 / 56;
+
+  function rgba(rgb, alpha) {
+    const q = alpha <= 0 ? 0 : alpha >= 1 ? 1000 : Math.round(alpha * 1000);
+    const key = ((rgb[0] * 256 + rgb[1]) * 256 + rgb[2]) * 1024 + q;
+    let str = rgbaCache.get(key);
+    if (str === undefined) {
+      if (rgbaCache.size > 4096) rgbaCache.clear();
+      str = `rgba(${rgb[0]}, ${rgb[1]}, ${rgb[2]}, ${(q * 0.001).toFixed(3)})`;
+      rgbaCache.set(key, str);
+    }
+    return str;
+  }
+
+  return { PLANET_SPRITE_DRAW_SCALE, stableHash, getPersonIdentity, getWorkIdentity, hasPlanetSurfaceCanvas, getPlanetSurfaceCanvas, getPlanetPhaseCanvas, getHaloSprite, getVolumeMoonSprite, VOLUME_MOON_DRAW_SCALE, rgba };
   })();
 
   __modules["src/ui/cosmos-webgl.js"] = (() => {
   const MAX_STARS = 1152;
   const INSTANCE_STRIDE = 10; // x, y, radius, r, g, b, intensity, spikes, phase, kind
+  const CLOUD_OVERSCAN = 1.6;
+  const CLOUD_STEP_SEC = 1.1;
+  const CLOUD_SLICES = 64;
+  const MICRO_SLICES = 24;
+  const CLOUD_RGB_SCALE = 1.5;
+  const MICRO_RGB_SCALE = 4.0;
+  const ATLAS_UPLOAD_STRIPS = 16;
 
-  const COSMOS_VS = `#version 300 es
+  const FULLSCREEN_VS = `#version 300 es
   precision highp float;
   const vec2 POS[3] = vec2[3](vec2(-1.0, -1.0), vec2(3.0, -1.0), vec2(-1.0, 3.0));
   out vec2 vUv;
@@ -2185,22 +2400,7 @@
   }
   `;
 
-  const COSMOS_FS = `#version 300 es
-  precision highp float;
-
-  in vec2 vUv;
-  out vec4 fragColor;
-
-  uniform vec2 uResolution;
-  uniform vec2 uCamera;
-  uniform vec3 uPointer;
-  uniform float uZoom;
-  uniform float uTime;
-  uniform float uNebulaAlpha;
-  uniform float uNebulaFocus;
-  uniform float uReveal;
-  uniform float uSecAlpha;
-
+  const NOISE_GLSL = `
   float hash12(vec2 p) {
     vec3 p3 = fract(vec3(p.xyx) * 0.1031);
     p3 += dot(p3, p3.yzx + 33.33);
@@ -2235,44 +2435,19 @@
     }
     return value;
   }
+  `;
 
-  vec3 starLayer(vec2 uv, float density, float parallax, float zoomDepth, float brightness, float seedOffset) {
-    float logZ = log(max(1.0, uZoom));
-    float scale = 1.0 + logZ * zoomDepth;
-    vec2 shift = vec2(uCamera.x, -uCamera.y) * parallax * 0.0014;
-    vec2 p = ((uv - 0.5) / scale + 0.5) * density + shift * density + seedOffset;
-    vec2 cell = floor(p);
-    vec2 f = fract(p) - 0.5;
-    vec2 rnd = hash22(cell);
-    float mag = hash12(cell + vec2(71.3, 19.7));
-
-    vec2 offset = (rnd - 0.5) * 0.72;
-    float d = length(f - offset);
-    float twinkle = 0.85 + 0.15 * sin(uTime * (0.65 + rnd.x * 1.35) + rnd.y * 62.83);
-    float threshold = step(0.75, mag);
-    float size = mix(0.020, 0.054, pow(mag, 4.0));
-    float core = smoothstep(size, 0.0, d) * pow(mag, 3.2);
-    float halo = exp(-d * 18.5) * 0.22 * pow(mag, 5.0);
-
-    vec3 tint = rnd.y < 0.28
-      ? vec3(1.00, 0.86, 0.66)
-      : (rnd.y < 0.56 ? vec3(0.74, 0.88, 1.00) : vec3(0.96, 0.94, 0.89));
-
-    return tint * (core + halo) * threshold * twinkle * brightness;
-  }
-
+  // Pass 1A: Exact 5-octave Milky Way FBM pre-lit additive RGB (scaled by 1.5x for precision) + darkRift*riverMask in A
+  // Dithered before RGBA8 write so gradients stay completely banding-free at half the memory bandwidth of RGBA16F.
+  const CLOUD_FIELD_FS = `#version 300 es
+  precision highp float;
+  in vec2 vUv;
+  out vec4 fragColor;
+  uniform vec4 uRect;
+  uniform float uTime;
+  ${NOISE_GLSL}
   void main() {
-    vec2 uv = vUv;
-    float aspect = uResolution.x / max(1.0, uResolution.y);
-    vec2 centered = (uv - 0.5) * vec2(aspect, 1.0);
-
-    // 1. Deep velvet obsidian-Prussian base sky
-    float radial = length(centered * vec2(0.74, 1.04));
-    vec3 abyss = mix(vec3(0.024, 0.042, 0.080), vec3(0.007, 0.011, 0.024), smoothstep(0.0, 1.08, radial));
-
-    // 2. Sculpted cosmic Milky Way river (dramatic sweeping curve, dark Great Rift & warm-to-cool dust)
-    float logZ = log(max(1.0, uZoom));
-    vec2 cloudUv = centered / (1.0 + logZ * 0.075) + vec2(uCamera.x, -uCamera.y) * 0.00018;
+    vec2 cloudUv = uRect.xy + vUv * uRect.zw;
     float riverCurve = sin(cloudUv.x * 1.48 - 0.42) * 0.19 - cloudUv.x * 0.10;
     float distToRiver = abs(cloudUv.y - riverCurve);
     float riverMask = exp(-distToRiver * distToRiver * 5.8);
@@ -2295,54 +2470,275 @@
 
     float ridge = smoothstep(0.49, 0.84, filaments) * smoothstep(0.34, 0.78, mist);
     float cloudDensity = (mist * 0.72 + ridge * 0.70) * (0.18 + 1.12 * riverMask);
-    float sculpted = cloudDensity * (1.0 - 0.72 * darkRift * riverMask);
+    float riftMask = darkRift * riverMask;
+    float sculpted = cloudDensity * (1.0 - 0.72 * riftMask);
 
-    // Recede ambient Milky Way in Structure mode so the sculpted problem nebulae own negative space
-    float ambientCloudStrength = mix(1.0, 0.16 - 0.08 * uNebulaFocus, uNebulaAlpha);
-    float zoomQuiet = mix(1.0, 0.44, smoothstep(1.2, 3.4, logZ));
+    vec3 cloudAdd = cloudColor * (sculpted * 0.48)
+      + vec3(0.95, 0.82, 0.58) * (ridge * riverMask * (1.0 - darkRift) * 0.15);
 
-    vec3 color = abyss;
-    color += cloudColor * sculpted * 0.48 * ambientCloudStrength * zoomQuiet;
-    color += vec3(0.95, 0.82, 0.58) * ridge * riverMask * (1.0 - darkRift) * 0.15 * ambientCloudStrength * zoomQuiet;
-    color *= 1.0 - darkRift * riverMask * 0.42 * ambientCloudStrength;
+    float d = (hash12(gl_FragCoord.xy + fract(uTime) * 13.0) - 0.5) / 255.0;
+    fragColor = vec4(clamp(cloudAdd * 1.5 + d, 0.0, 1.0), clamp(riftMask + d, 0.0, 1.0));
+  }
+  `;
 
-    // 3. Intimate Level 2 microscopic cosmic dust clouds (unfolds softly when entering Work/Section zoom!)
-    if (uSecAlpha > 0.01) {
-      vec2 microUv = centered * 2.4 + vec2(uCamera.x, -uCamera.y) * 0.0022;
-      float mWarp = fbm(microUv * 1.8 + vec2(4.1, 9.2));
-      float mDust = fbm(microUv * 3.4 + mWarp * 1.4);
-      float mRift = smoothstep(0.44, 0.76, fbm(microUv * 2.9 - mWarp * 1.2));
-      float mRadial = exp(-dot(centered, centered) * 1.35);
-      vec3 microTint = mix(vec3(0.09, 0.16, 0.28), vec3(0.30, 0.22, 0.13), smoothstep(0.3, 0.8, mDust));
-      color += microTint * mDust * (1.0 - 0.62 * mRift) * mRadial * 0.34 * uSecAlpha;
+  // Pass 1A-micro: Exact time-independent Level-2 microscopic dust pre-lit RGB (scaled by 4.0x for RGBA8 precision)
+  const MICRO_FIELD_FS = `#version 300 es
+  precision highp float;
+  in vec2 vUv;
+  out vec4 fragColor;
+  uniform vec4 uRect;
+  ${NOISE_GLSL}
+  void main() {
+    vec2 microUv = uRect.xy + vUv * uRect.zw;
+    float mWarp = fbm(microUv * 1.8 + vec2(4.1, 9.2));
+    float mDust = fbm(microUv * 3.4 + mWarp * 1.4);
+    float mRift = smoothstep(0.44, 0.76, fbm(microUv * 2.9 - mWarp * 1.2));
+    vec3 microTint = mix(vec3(0.09, 0.16, 0.28), vec3(0.30, 0.22, 0.13), smoothstep(0.3, 0.8, mDust));
+    vec3 microAdd = microTint * (mDust * (1.0 - 0.62 * mRift) * 0.34);
+    float d = (hash12(gl_FragCoord.xy) - 0.5) / 255.0;
+    fragColor = vec4(clamp(microAdd * 4.0 + d, 0.0, 1.0), 1.0);
+  }
+  `;
+
+  // Pass 1B VS: Interpolates centered coords and reprojected cloud/micro UVs in fixed-function hardware
+  const SKY_BASE_VS = `#version 300 es
+  precision highp float;
+  const vec2 POS[3] = vec2[3](vec2(-1.0, -1.0), vec2(3.0, -1.0), vec2(-1.0, 3.0));
+  uniform vec2 uAspectZoom; // aspect, invCloudZoom
+  uniform vec2 uCloudShift;
+  uniform vec2 uMicroShift;
+  uniform vec4 uCloudRectA;
+  uniform vec4 uCloudRectB;
+  uniform vec4 uMicroRect;
+  out vec2 vUv;
+  out vec2 vCentered;
+  out vec2 vUvA;
+  out vec2 vUvB;
+  out vec2 vUvM;
+  void main() {
+    vec2 p = POS[gl_VertexID];
+    vec2 uv = p * 0.5 + 0.5;
+    vec2 centered = (uv - 0.5) * vec2(uAspectZoom.x, 1.0);
+    vec2 cloudUv = centered * uAspectZoom.y + uCloudShift;
+    vec2 microUv = centered * 2.4 + uMicroShift;
+    vUv = uv;
+    vCentered = centered;
+    vUvA = (cloudUv - uCloudRectA.xy) * uCloudRectA.zw;
+    vUvB = (cloudUv - uCloudRectB.xy) * uCloudRectB.zw;
+    vUvM = (microUv - uMicroRect.xy) * uMicroRect.zw;
+    gl_Position = vec4(p, 0.0, 1.0);
+  }
+  `;
+
+  // Pass 1B FS: Ultra-lightweight full-res composite (zero trig/fbm, pure RGBA8 fetch + abyss/vignette/dither)
+  const SKY_BASE_FS = `#version 300 es
+  precision highp float;
+  in vec2 vUv;
+  in vec2 vCentered;
+  in vec2 vUvA;
+  in vec2 vUvB;
+  in vec2 vUvM;
+  out vec4 fragColor;
+
+  uniform sampler2D uCloudA;
+  uniform sampler2D uCloudB;
+  uniform sampler2D uMicroTex;
+  uniform vec3 uPointer;
+  uniform vec2 uAspectVec; // aspect, 1.0
+  uniform vec4 uGains; // cloudGain, riftGain, microGain, cloudMix
+  uniform vec2 uPost; // reveal, ditherSeed
+
+  float hash12(vec2 p) {
+    vec3 p3 = fract(vec3(p.xyx) * 0.1031);
+    p3 += dot(p3, p3.yzx + 33.33);
+    return fract((p3.x + p3.y) * p3.z);
+  }
+
+  void main() {
+    float radial = length(vCentered * vec2(0.74, 1.04));
+    vec3 abyss = mix(vec3(0.024, 0.042, 0.080), vec3(0.007, 0.011, 0.024), smoothstep(0.0, 1.08, radial));
+
+    vec4 fa = texture(uCloudA, vUvA);
+    vec4 f = uGains.w > 0.0001 ? mix(fa, texture(uCloudB, vUvB), uGains.w) : fa;
+    vec3 color = (abyss + f.rgb * uGains.x) * (1.0 - f.a * uGains.y);
+
+    if (uGains.z > 0.0005) {
+      float mRadial = exp(-dot(vCentered, vCentered) * 1.35);
+      color += texture(uMicroTex, vUvM).rgb * (mRadial * uGains.z);
     }
 
-    // 4. Multi-depth 3D parallax starfields + Level 2 ultra-fine micro-stardust + pointer optical lens
-    vec2 aspectUv = vec2(uv.x * aspect, uv.y);
-    vec3 starsFar = starLayer(aspectUv, 84.0, 0.04, 0.045, 0.54, 11.4);
-    vec3 starsMid = starLayer(aspectUv, 45.0, 0.11, 0.10, 0.80, 37.9);
-    vec3 starsNear = starLayer(aspectUv, 21.0, 0.22, 0.17, 0.96, 93.1);
-    vec3 dustMotes = starLayer(aspectUv, 11.0, 0.36, 0.24, 0.40, 151.7);
-    vec3 microStars = uSecAlpha > 0.01
-      ? starLayer(aspectUv, 128.0, 0.48, 0.32, 0.62 * uSecAlpha, 219.3)
-      : vec3(0.0);
+    if (uPointer.z > 0.0005) {
+      vec2 ptrDiff = (vUv - uPointer.xy) * uAspectVec;
+      float ptrLens = exp(-dot(ptrDiff, ptrDiff) * 28.0) * uPointer.z;
+      color += vec3(0.0276, 0.0240, 0.0168) * ptrLens;
+    }
 
-    vec2 ptrDiff = (uv - uPointer.xy) * vec2(aspect, 1.0);
-    float ptrLens = exp(-dot(ptrDiff, ptrDiff) * 28.0) * uPointer.z;
+    float vignette = (1.0 - smoothstep(0.50, 1.30, radial) * 0.48) * uPost.x;
+    float dither = (hash12(gl_FragCoord.xy + uPost.y) - 0.5) / 255.0;
+    fragColor = vec4(max(vec3(0.0), color * vignette + dither), 1.0);
+  }
+  `;
 
-    float dustBoost = 0.74 + 0.60 * riverMask * (1.0 - 0.42 * darkRift) + ptrLens * 0.52;
-    color += starsFar * dustBoost + starsMid * (1.0 + ptrLens * 0.34)
-      + starsNear * (1.0 + ptrLens * 0.28) + dustMotes * (1.0 + ptrLens * 0.60) + microStars;
-    color += vec3(0.92, 0.80, 0.56) * ptrLens * 0.030;
+  // Pass 1C: Pure-GPU instanced procedural background starfield (cell-clamped quads, algebraically identical to starLayer)
+  const BG_STAR_VS = `#version 300 es
+  precision highp float;
+  const vec2 QUAD[6] = vec2[6](
+    vec2(0.0, 0.0), vec2(1.0, 0.0), vec2(0.0, 1.0),
+    vec2(1.0, 0.0), vec2(1.0, 1.0), vec2(0.0, 1.0)
+  );
 
-    // 5. Observatory optical vignette + micro film dither
+  uniform ivec2 uGrid;
+  uniform int uCols;
+  uniform vec4 uLayer; // invDensity, brightness, seedOffset, scale
+  uniform vec4 uView; // invAspect, aspect, shiftX, shiftY
+  uniform vec4 uMod; // isFar, ptrBoost, time, reveal
+  uniform vec2 uCloudShift;
+  uniform float uInvCloudZoom;
+  uniform vec4 uCloudRectA;
+  uniform vec4 uCloudRectB;
+  uniform float uCloudMix;
+  uniform vec2 uPixelPad; // 1.0 physical px in cell-space (x, y)
+  uniform sampler2D uCloudA;
+  uniform sampler2D uCloudB;
+
+  out vec2 vLocal;
+  out vec2 vUv;
+  out vec3 vTint;
+  out vec4 vStar; // size, coreAmp, haloAmp, baseBoost
+
+  float hash12(vec2 p) {
+    vec3 p3 = fract(vec3(p.xyx) * 0.1031);
+    p3 += dot(p3, p3.yzx + 33.33);
+    return fract((p3.x + p3.y) * p3.z);
+  }
+
+  vec2 hash22(vec2 p) {
+    vec3 p3 = fract(vec3(p.xyx) * vec3(0.1031, 0.1030, 0.0973));
+    p3 += dot(p3, p3.yzx + 33.33);
+    return fract((p3.xx + p3.yz) * p3.zy);
+  }
+
+  void main() {
+    int id = gl_InstanceID;
+    int row = id / uCols;
+    int col = id - row * uCols;
+    vec2 cell = vec2(float(uGrid.x + col), float(uGrid.y + row));
+
+    float mag = hash12(cell + vec2(71.3, 19.7));
+    if (mag < 0.75) {
+      gl_Position = vec4(2.0, 2.0, 0.0, 1.0);
+      return;
+    }
+
+    vec2 rnd = hash22(cell);
+    vec2 center = cell + 0.5 + (rnd - 0.5) * 0.72;
+    float m2 = mag * mag;
+    float m4 = m2 * m2;
+    float size = mix(0.020, 0.054, m4);
+    float coreAmp = pow(mag, 3.2);
+    float haloAmp = 0.22 * m4 * mag;
+    float twinkle = 0.85 + 0.15 * sin(uMod.z * (0.65 + rnd.x * 1.35) + rnd.y * 62.83);
+
+    float maxGain = haloAmp * uLayer.y * (1.0 + uMod.y + uMod.x * 0.60);
+    float rHalo = maxGain > 0.00025 ? -log(0.00025 / maxGain) / 18.5 : 0.0;
+    vec2 extent = max(vec2(size) + uPixelPad * 1.5, vec2(rHalo) + uPixelPad);
+    vec2 pLo = max(cell, center - extent);
+    vec2 pHi = min(cell + 1.0, center + extent);
+    vec2 q = QUAD[gl_VertexID];
+    vec2 p = mix(pLo, pHi, q);
+
+    vec2 aspectUv = ((p - uLayer.z) * uLayer.x - uView.zw - 0.5) * uLayer.w + 0.5;
+    vec2 uv = vec2(aspectUv.x * uView.x, aspectUv.y);
+
+    float baseBoost = 1.0;
+    if (uMod.x > 0.5) {
+      vec2 cAspectUv = ((center - uLayer.z) * uLayer.x - uView.zw - 0.5) * uLayer.w + 0.5;
+      vec2 cCentered = vec2(cAspectUv.x - 0.5 * uView.y, cAspectUv.y - 0.5);
+      vec2 cCloudUv = cCentered * uInvCloudZoom + uCloudShift;
+      float rc = sin(cCloudUv.x * 1.48 - 0.42) * 0.19 - cCloudUv.x * 0.10;
+      float dr = abs(cCloudUv.y - rc);
+      float rm = exp(-dr * dr * 5.8);
+      float riftMask = texture(uCloudA, (cCloudUv - uCloudRectA.xy) * uCloudRectA.zw).a;
+      if (uCloudMix > 0.0001) {
+        float riftMaskB = texture(uCloudB, (cCloudUv - uCloudRectB.xy) * uCloudRectB.zw).a;
+        riftMask = mix(riftMask, riftMaskB, uCloudMix);
+      }
+      baseBoost = 0.74 + 0.60 * (rm - 0.42 * riftMask);
+    }
+
+    vec3 tint = rnd.y < 0.28
+      ? vec3(1.00, 0.86, 0.66)
+      : (rnd.y < 0.56 ? vec3(0.74, 0.88, 1.00) : vec3(0.96, 0.94, 0.89));
+
+    vLocal = p - center;
+    vUv = uv;
+    vTint = tint * (twinkle * uLayer.y * uMod.w);
+    vStar = vec4(size, coreAmp, haloAmp, baseBoost);
+    gl_Position = vec4(uv * 2.0 - 1.0, 0.0, 1.0);
+  }
+  `;
+
+  const BG_STAR_FS = `#version 300 es
+  precision highp float;
+  in vec2 vLocal;
+  in vec2 vUv;
+  in vec3 vTint;
+  in vec4 vStar;
+  out vec4 fragColor;
+
+  uniform vec3 uPointer;
+  uniform vec2 uOptics; // aspect, ptrBoost
+
+  void main() {
+    float d = length(vLocal);
+    float core = smoothstep(vStar.x, 0.0, d) * vStar.y;
+    float halo = exp(-d * 18.5) * vStar.z;
+    vec2 centered = (vUv - 0.5) * vec2(uOptics.x, 1.0);
+    float radial = length(centered * vec2(0.74, 1.04));
     float vignette = 1.0 - smoothstep(0.50, 1.30, radial) * 0.48;
-    color *= vignette * uReveal;
+    float boost = vStar.w;
+    if (uPointer.z > 0.0005 && uOptics.y > 0.0) {
+      vec2 ptrDiff = (vUv - uPointer.xy) * vec2(uOptics.x, 1.0);
+      boost += exp(-dot(ptrDiff, ptrDiff) * 28.0) * uPointer.z * uOptics.y;
+    }
+    fragColor = vec4(vTint * ((core + halo) * boost * vignette), 1.0);
+  }
+  `;
 
-    float dither = (hash12(gl_FragCoord.xy + fract(uTime) * 17.0) - 0.5) / 255.0;
-    color = max(vec3(0.0), color + dither);
+  // GPU 1:1 tile unpacker & exact weighted `screen` compositor for problem nebula atlas
+  const UNPACK_VS = `#version 300 es
+  precision highp float;
+  const vec2 QUAD[6] = vec2[6](
+    vec2(0.0, 0.0), vec2(1.0, 0.0), vec2(0.0, 1.0),
+    vec2(1.0, 0.0), vec2(1.0, 1.0), vec2(0.0, 1.0)
+  );
+  layout(location = 0) in vec4 aTile; // srcX, srcY, dstX, dstY
+  layout(location = 1) in float aWeight;
 
-    fragColor = vec4(color, 1.0);
+  uniform float uTileSize;
+  uniform vec2 uInvSrcSize;
+  uniform vec2 uInvDstSize;
+
+  out vec2 vSrcUv;
+  out float vWeight;
+
+  void main() {
+    vec2 q = QUAD[gl_VertexID];
+    vSrcUv = (aTile.xy + q * uTileSize) * uInvSrcSize;
+    vWeight = aWeight;
+    vec2 ndc = (aTile.zw + q * uTileSize) * uInvDstSize * 2.0 - 1.0;
+    gl_Position = vec4(ndc.x, ndc.y, 0.0, 1.0);
+  }
+  `;
+
+  const UNPACK_FS = `#version 300 es
+  precision highp float;
+  in vec2 vSrcUv;
+  in float vWeight;
+  out vec4 fragColor;
+  uniform sampler2D uAtlas;
+  void main() {
+    fragColor = vec4(texture(uAtlas, vSrcUv).rgb * vWeight, 1.0);
   }
   `;
 
@@ -2464,17 +2860,18 @@
 
   void main() {
     vec2 p = vLocal;
-    float r = length(p);
-    if (r > 1.0) discard;
+    float r2 = dot(p, p);
+    if (r2 > 1.0) discard;
+    float r = sqrt(r2);
 
     float edgeFade = smoothstep(1.0, 0.68, r);
 
     // Kind 3.0: Intimate Level-2 local planetary aureole / local dust veil
     if (vKind >= 2.5) {
-      float veil = exp(-r * r * 3.4) * edgeFade;
-      float innerRing = exp(-pow((r - 0.34) * 7.0, 2.0)) * 0.22;
-      vec3 col = vColor * (veil * 0.62 + innerRing);
-      fragColor = vec4(col * vIntensity, 1.0);
+      float veil = exp(-r2 * 3.4) * edgeFade;
+      float ir = (r - 0.34) * 7.0;
+      float innerRing = exp(-ir * ir) * 0.22;
+      fragColor = vec4(vColor * ((veil * 0.62 + innerRing) * vIntensity), 1.0);
       return;
     }
 
@@ -2489,10 +2886,9 @@
 
     // Kind 1.0: Volumetric nebula convergence corona
     if (vKind >= 0.9) {
-      float aura = exp(-r * r * 4.8) * edgeFade;
+      float aura = exp(-r2 * 4.8) * edgeFade;
       float core = exp(-r * 6.5) * 0.38;
-      vec3 col = vColor * (aura * 0.78 + core);
-      fragColor = vec4(col * vIntensity, 1.0);
+      fragColor = vec4(vColor * ((aura * 0.78 + core) * vIntensity), 1.0);
       return;
     }
 
@@ -2500,44 +2896,52 @@
     float pulse = 0.95 + 0.05 * sin(uTime * 1.35 + vPhase);
     float core = exp(-r * 21.5) * 1.62;
     float innerGlow = exp(-r * 7.2) * 0.46;
-    float corona = (0.030 / (r * r + 0.018) - 0.030 / 1.018) * edgeFade * 0.26;
+    float corona = (0.030 / (r2 + 0.018) - 0.030 / 1.018) * edgeFade * 0.26;
 
     float spikesTotal = 0.0;
     float airy = 0.0;
 
-    if (vKind > 0.38 && vKind < 0.62) {
-      // 6-ray crystalline star (0°, 60°, 120°)
-      float s0 = exp(-abs(p.y) * 74.0) * exp(-abs(p.x) * 3.4);
-      vec2 r60 = vec2(p.x * 0.5 - p.y * 0.866025, p.x * 0.866025 + p.y * 0.5);
-      vec2 r120 = vec2(-p.x * 0.5 - p.y * 0.866025, p.x * 0.866025 - p.y * 0.5);
-      float s60 = exp(-abs(r60.y) * 76.0) * exp(-abs(r60.x) * 3.8);
-      float s120 = exp(-abs(r120.y) * 76.0) * exp(-abs(r120.x) * 3.8);
-      spikesTotal = (s0 + s60 + s120) * 0.56 * vSpikes;
-    } else {
-      float spikeH = exp(-abs(p.y) * 70.0) * exp(-abs(p.x) * 3.1);
-      float spikeV = exp(-abs(p.x) * 70.0) * exp(-abs(p.y) * 3.1);
-      float primary = (spikeH + spikeV) * (vKind > 0.65 ? 0.46 : 0.72) * vSpikes;
+    if (vSpikes > 0.001) {
+      if (vKind > 0.38 && vKind < 0.62) {
+        // 6-ray crystalline star (0°, 60°, 120°); exp(-a)*exp(-b) === exp(-(a+b))
+        float s0 = exp(-abs(p.y) * 74.0 - abs(p.x) * 3.4);
+        vec2 r60 = vec2(p.x * 0.5 - p.y * 0.866025, p.x * 0.866025 + p.y * 0.5);
+        vec2 r120 = vec2(-p.x * 0.5 - p.y * 0.866025, p.x * 0.866025 - p.y * 0.5);
+        float s60 = exp(-abs(r60.y) * 76.0 - abs(r60.x) * 3.8);
+        float s120 = exp(-abs(r120.y) * 76.0 - abs(r120.x) * 3.8);
+        spikesTotal = (s0 + s60 + s120) * 0.56 * vSpikes;
+      } else {
+        float ax = abs(p.x);
+        float ay = abs(p.y);
+        float spikeH = exp(-ay * 70.0 - ax * 3.1);
+        float spikeV = exp(-ax * 70.0 - ay * 3.1);
+        float primary = (spikeH + spikeV) * (vKind > 0.65 ? 0.46 : 0.72) * vSpikes;
 
-      vec2 d45 = vec2(p.x + p.y, p.x - p.y) * 0.70710678;
-      float diag = (exp(-abs(d45.x) * 86.0) * exp(-abs(d45.y) * 4.8)
-        + exp(-abs(d45.y) * 86.0) * exp(-abs(d45.x) * 4.8));
-      float diagWeight = (vKind > 0.15 && vKind < 0.38) ? 0.44 : 0.20 * max(0.0, vSpikes - 0.45);
-      spikesTotal = primary + diag * diagWeight * vSpikes;
+        float diagWeight = (vKind > 0.15 && vKind < 0.38) ? 0.44 : 0.20 * max(0.0, vSpikes - 0.45);
+        if (diagWeight > 0.0005) {
+          vec2 d45 = abs(vec2(p.x + p.y, p.x - p.y)) * 0.70710678;
+          float diag = exp(-d45.x * 86.0 - d45.y * 4.8) + exp(-d45.y * 86.0 - d45.x * 4.8);
+          spikesTotal = primary + diag * diagWeight * vSpikes;
+        } else {
+          spikesTotal = primary;
+        }
+      }
     }
 
     if (vKind > 0.65) {
-      // Subtle concentric optical Airy diffraction rings
-      airy = exp(-pow((r - 0.24) * 30.0, 2.0)) * 0.20 + exp(-pow((r - 0.42) * 28.0, 2.0)) * 0.09;
-    } else {
-      airy = exp(-pow((r - 0.28) * 30.0, 2.0)) * 0.11 * max(0.0, vSpikes - 0.58);
+      float a1 = (r - 0.24) * 30.0;
+      float a2 = (r - 0.42) * 28.0;
+      airy = exp(-a1 * a1) * 0.20 + exp(-a2 * a2) * 0.09;
+    } else if (vSpikes > 0.58) {
+      float a1 = (r - 0.28) * 30.0;
+      airy = exp(-a1 * a1) * 0.11 * (vSpikes - 0.58);
     }
 
     vec3 ivoryCore = vec3(1.0, 0.985, 0.95);
-    vec3 col = vec3(0.0);
-    col += ivoryCore * (core + spikesTotal * 0.74);
-    col += vColor * (innerGlow + corona + spikesTotal * 0.48 + airy);
+    vec3 col = ivoryCore * (core + spikesTotal * 0.74)
+      + vColor * (innerGlow + corona + spikesTotal * 0.48 + airy);
 
-    fragColor = vec4(col * vIntensity * pulse * edgeFade, 1.0);
+    fragColor = vec4(col * (vIntensity * pulse * edgeFade), 1.0);
   }
   `;
 
@@ -2570,33 +2974,351 @@
     return program;
   }
 
-  function createNebulaTextures(gl, atlas, onReady) {
+  function makeTexture(gl, filter = gl.LINEAR) {
+    const tex = gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D, tex);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, filter);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, filter);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    return tex;
+  }
+
+  function scheduleIdle(fn, timeout = 1200) {
+    if (window.requestIdleCallback) window.requestIdleCallback(fn, { timeout });
+    else setTimeout(fn, 16);
+  }
+
+  function createNebulaTextures(gl, atlas, unpackProg, onReady) {
     const image = new Image();
     image.decoding = "async";
-    let scheduled = false;
+    const maxTexSize = gl.getParameter(gl.MAX_TEXTURE_SIZE) || 2048;
+
+    let loadScheduled = false;
+    let warmScheduled = false;
+    let decoded = false;
     let loadedAt = null;
     let lastMode = "";
+    let useGpuUnpack = false;
+    let atlasAllocated = false;
+    let atlasStrip = 0;
+    let atlasUploaded = false;
+    let baseUploaded = false;
+    let focusAllocated = false;
+    let hasFocusTex = false;
+    let lastBlend = null;
+    let imgW = 0;
+    let imgH = 0;
+    let stripCanvas = null;
+    let stripCtx = null;
+
+    // Fallback 2D canvases (only allocated if GPU MAX_TEXTURE_SIZE < atlas image or FBO fails)
     let baseCanvas = null;
     let focusCanvas = null;
-    let lastBlend = null;
 
-    function makeTexture() {
-      const tex = gl.createTexture();
-      gl.bindTexture(gl.TEXTURE_2D, tex);
-      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
-      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
-      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
-      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
-      return tex;
+    const atlasTex = makeTexture(gl, gl.NEAREST);
+    const baseTex = makeTexture(gl, gl.LINEAR);
+    const focusTex = makeTexture(gl, gl.LINEAR);
+    const baseFbo = gl.createFramebuffer();
+    const focusFbo = gl.createFramebuffer();
+
+    const uUnpack = {
+      atlas: gl.getUniformLocation(unpackProg, "uAtlas"),
+      tileSize: gl.getUniformLocation(unpackProg, "uTileSize"),
+      invSrc: gl.getUniformLocation(unpackProg, "uInvSrcSize"),
+      invDst: gl.getUniformLocation(unpackProg, "uInvDstSize"),
+    };
+
+    const TILE_STRIDE = 5; // srcX, srcY, dstX, dstY, weight
+    const spriteEntries = Object.entries(atlas.sprites);
+    let maxTileCount = atlas.panorama ? atlas.panorama.origins.length : 0;
+    let sumSpriteTiles = 0;
+    for (const [, spec] of spriteEntries) sumSpriteTiles += spec.origins.length;
+    maxTileCount = Math.max(maxTileCount, sumSpriteTiles, 1);
+
+    const tileData = new Float32Array(maxTileCount * TILE_STRIDE);
+    const tileVao = gl.createVertexArray();
+    const tileBuffer = gl.createBuffer();
+    gl.bindVertexArray(tileVao);
+    gl.bindBuffer(gl.ARRAY_BUFFER, tileBuffer);
+    gl.bufferData(gl.ARRAY_BUFFER, tileData.byteLength, gl.DYNAMIC_DRAW);
+    gl.enableVertexAttribArray(0);
+    gl.vertexAttribPointer(0, 4, gl.FLOAT, false, TILE_STRIDE * 4, 0);
+    gl.vertexAttribDivisor(0, 1);
+    gl.enableVertexAttribArray(1);
+    gl.vertexAttribPointer(1, 1, gl.FLOAT, false, TILE_STRIDE * 4, 16);
+    gl.vertexAttribDivisor(1, 1);
+    gl.bindVertexArray(null);
+
+    function packTiles(list) {
+      const { tile, columns, width } = atlas;
+      let count = 0;
+      for (let s = 0; s < list.length; s++) {
+        const { spec, weight } = list[s];
+        const { start, origins } = spec;
+        for (let i = 0; i < origins.length; i++) {
+          const offset = origins[i];
+          const idx = start + i;
+          const o = count * TILE_STRIDE;
+          tileData[o] = (idx % columns) * tile;
+          tileData[o + 1] = Math.floor(idx / columns) * tile;
+          tileData[o + 2] = offset % width;
+          tileData[o + 3] = Math.floor(offset / width);
+          tileData[o + 4] = weight;
+          count++;
+        }
+      }
+      return count;
     }
 
-    const baseTex = makeTexture();
-    const focusTex = makeTexture();
-    let baseUploaded = false;
-    let hasFocusTex = false;
+    function runGpuUnpack(fbo, tex, allocatedFlag, tileCount, screenBlend) {
+      if (!allocatedFlag) {
+        gl.bindTexture(gl.TEXTURE_2D, tex);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, atlas.width, atlas.height, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+        gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+        gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tex, 0);
+        if (gl.checkFramebufferStatus(gl.FRAMEBUFFER) !== gl.FRAMEBUFFER_COMPLETE) {
+          gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+          return false;
+        }
+      } else {
+        gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+      }
+
+      gl.disable(gl.SCISSOR_TEST);
+      gl.viewport(0, 0, atlas.width, atlas.height);
+      gl.clearColor(0, 0, 0, 0);
+      gl.clear(gl.COLOR_BUFFER_BIT);
+
+      if (tileCount > 0) {
+        if (screenBlend) {
+          // Exact algebraic equivalent of Canvas 2D globalCompositeOperation="screen" with globalAlpha=w:
+          // dst' = (src * w) * 1 + dst * (1 - src * w) = src*w + dst - src*w*dst
+          gl.enable(gl.BLEND);
+          gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_COLOR);
+        } else {
+          gl.disable(gl.BLEND);
+        }
+        gl.useProgram(unpackProg);
+        gl.activeTexture(gl.TEXTURE0);
+        gl.bindTexture(gl.TEXTURE_2D, atlasTex);
+        gl.uniform1i(uUnpack.atlas, 0);
+        gl.uniform1f(uUnpack.tileSize, atlas.tile);
+        gl.uniform2f(uUnpack.invSrc, 1 / imgW, 1 / imgH);
+        gl.uniform2f(uUnpack.invDst, 1 / atlas.width, 1 / atlas.height);
+        gl.bindVertexArray(tileVao);
+        gl.bindBuffer(gl.ARRAY_BUFFER, tileBuffer);
+        gl.bufferSubData(gl.ARRAY_BUFFER, 0, tileData.subarray(0, tileCount * TILE_STRIDE));
+        gl.drawArraysInstanced(gl.TRIANGLES, 0, 6, tileCount);
+        gl.bindVertexArray(null);
+      }
+      gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+      return true;
+    }
+
+    function paintCanvasFallback(canvas, weights) {
+      if (!canvas) {
+        canvas = document.createElement("canvas");
+        canvas.width = atlas.width;
+        canvas.height = atlas.height;
+      }
+      const ctx = canvas.getContext("2d");
+      const { tile, columns, panorama } = atlas;
+      ctx.clearRect(0, 0, atlas.width, atlas.height);
+
+      if (!weights && panorama) {
+        ctx.globalCompositeOperation = "source-over";
+        ctx.globalAlpha = 1;
+        for (let i = 0; i < panorama.origins.length; i++) {
+          const offset = panorama.origins[i];
+          const sx = ((panorama.start + i) % columns) * tile;
+          const sy = Math.floor((panorama.start + i) / columns) * tile;
+          ctx.drawImage(image, sx, sy, tile, tile, offset % atlas.width, Math.floor(offset / atlas.width), tile, tile);
+        }
+        return canvas;
+      }
+
+      ctx.globalCompositeOperation = "screen";
+      for (let s = 0; s < spriteEntries.length; s++) {
+        const [id, { start, origins }] = spriteEntries[s];
+        const w = weights ? weights[id] : 0.44;
+        if (!w) continue;
+        ctx.globalAlpha = w;
+        for (let i = 0; i < origins.length; i++) {
+          const offset = origins[i];
+          const sx = ((start + i) % columns) * tile;
+          const sy = Math.floor((start + i) / columns) * tile;
+          ctx.drawImage(image, sx, sy, tile, tile, offset % atlas.width, Math.floor(offset / atlas.width), tile, tile);
+        }
+      }
+      return canvas;
+    }
+
+    function uploadAtlasStep(allAtOnce) {
+      if (!decoded || atlasUploaded) return atlasUploaded;
+      if (!atlasAllocated) {
+        imgW = image.naturalWidth;
+        imgH = image.naturalHeight;
+        if (imgW <= maxTexSize && imgH <= maxTexSize && atlas.width <= maxTexSize && atlas.height <= maxTexSize) {
+          try {
+            gl.bindTexture(gl.TEXTURE_2D, atlasTex);
+            if (allAtOnce) {
+              gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, image);
+              useGpuUnpack = true;
+              atlasAllocated = true;
+              atlasUploaded = true;
+              return true;
+            }
+            gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, imgW, imgH, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+            useGpuUnpack = true;
+            atlasAllocated = true;
+            atlasStrip = 0;
+            return false;
+          } catch {
+            useGpuUnpack = false;
+            atlasAllocated = true;
+            atlasUploaded = true;
+            return true;
+          }
+        }
+        useGpuUnpack = false;
+        atlasAllocated = true;
+        atlasUploaded = true;
+        return true;
+      }
+
+      if (!useGpuUnpack) {
+        atlasUploaded = true;
+        return true;
+      }
+
+      const startY = Math.floor((atlasStrip * imgH) / ATLAS_UPLOAD_STRIPS);
+      const nextStrip = allAtOnce ? ATLAS_UPLOAD_STRIPS : Math.min(ATLAS_UPLOAD_STRIPS, atlasStrip + 1);
+      const endY = Math.floor((nextStrip * imgH) / ATLAS_UPLOAD_STRIPS);
+      const h = endY - startY;
+      if (h > 0) {
+        try {
+          if (allAtOnce && atlasStrip === 0) {
+            gl.bindTexture(gl.TEXTURE_2D, atlasTex);
+            gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, gl.RGBA, gl.UNSIGNED_BYTE, image);
+          } else {
+            if (!stripCanvas) {
+              stripCanvas = document.createElement("canvas");
+              stripCtx = stripCanvas.getContext("2d");
+            }
+            if (stripCanvas.width !== imgW || stripCanvas.height !== h) {
+              stripCanvas.width = imgW;
+              stripCanvas.height = h;
+            }
+            stripCtx.clearRect(0, 0, imgW, h);
+            stripCtx.drawImage(image, 0, startY, imgW, h, 0, 0, imgW, h);
+            gl.bindTexture(gl.TEXTURE_2D, atlasTex);
+            gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, startY, gl.RGBA, gl.UNSIGNED_BYTE, stripCanvas);
+          }
+        } catch {
+          useGpuUnpack = false;
+          atlasUploaded = true;
+          stripCanvas = null;
+          stripCtx = null;
+          return true;
+        }
+      }
+      atlasStrip = nextStrip;
+      if (atlasStrip >= ATLAS_UPLOAD_STRIPS) {
+        atlasUploaded = true;
+        stripCanvas = null;
+        stripCtx = null;
+      }
+      return atlasUploaded;
+    }
+
+    function ensureFocusAllocated() {
+      if (focusAllocated || !useGpuUnpack) return;
+      gl.bindTexture(gl.TEXTURE_2D, focusTex);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, atlas.width, atlas.height, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+      gl.bindFramebuffer(gl.FRAMEBUFFER, focusFbo);
+      gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, focusTex, 0);
+      const ok = gl.checkFramebufferStatus(gl.FRAMEBUFFER) === gl.FRAMEBUFFER_COMPLETE;
+      gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+      if (ok) focusAllocated = true;
+      else useGpuUnpack = false;
+    }
+
+    function ensureBaseReady() {
+      if (baseUploaded || !decoded) return baseUploaded;
+      if (!atlasUploaded) uploadAtlasStep(true);
+      if (useGpuUnpack) {
+        const list = atlas.panorama
+          ? [{ spec: atlas.panorama, weight: 1 }]
+          : spriteEntries.map(([, spec]) => ({ spec, weight: 0.44 }));
+        const count = packTiles(list);
+        const ok = runGpuUnpack(baseFbo, baseTex, false, count, !atlas.panorama);
+        if (ok) {
+          baseUploaded = true;
+          return true;
+        }
+        useGpuUnpack = false;
+      }
+      baseCanvas = paintCanvasFallback(baseCanvas, null);
+      gl.bindTexture(gl.TEXTURE_2D, baseTex);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, baseCanvas);
+      baseUploaded = true;
+      return true;
+    }
+
+    function updateFocus(weights) {
+      if (useGpuUnpack) {
+        const list = [];
+        for (let s = 0; s < spriteEntries.length; s++) {
+          const [id, spec] = spriteEntries[s];
+          const w = weights[id];
+          if (w > 0.001) list.push({ spec, weight: w });
+        }
+        const count = packTiles(list);
+        const ok = runGpuUnpack(focusFbo, focusTex, focusAllocated, count, true);
+        if (ok) {
+          focusAllocated = true;
+          hasFocusTex = count > 0;
+          return;
+        }
+        useGpuUnpack = false;
+      }
+      focusCanvas = paintCanvasFallback(focusCanvas, weights);
+      gl.bindTexture(gl.TEXTURE_2D, focusTex);
+      if (focusAllocated) {
+        gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, gl.RGBA, gl.UNSIGNED_BYTE, focusCanvas);
+      } else {
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, focusCanvas);
+        focusAllocated = true;
+      }
+      hasFocusTex = true;
+    }
+
+    function warmOnIdle() {
+      if (warmScheduled || !decoded) return;
+      warmScheduled = true;
+      const pump = () => {
+        if (!decoded) return;
+        if (!atlasUploaded) {
+          uploadAtlasStep(false);
+          scheduleIdle(pump, 1500);
+          return;
+        }
+        if (!baseUploaded) {
+          ensureBaseReady();
+          if (lastMode === "structure") onReady();
+          scheduleIdle(pump, 1500);
+          return;
+        }
+        if (!focusAllocated && useGpuUnpack) {
+          ensureFocusAllocated();
+        }
+      };
+      scheduleIdle(pump, 1500);
+    }
 
     function load(priority) {
-      if (loadedAt !== null) return;
+      if (decoded) return;
       if (priority === "high" || !image.src) image.fetchPriority = priority;
       if (!image.src || (image.complete && !image.naturalWidth)) {
         image.src = "generated/atlas-nebulae.webp?v=" + atlas.version;
@@ -2608,76 +3330,44 @@
       lastMode = mode;
       if (mode === "structure") {
         load("high");
-      } else if (!scheduled) {
-        scheduled = true;
-        const idle = () => { if (!image.src) load("low"); };
-        if (window.requestIdleCallback) window.requestIdleCallback(idle, { timeout: 1600 });
-        else setTimeout(idle, 400);
+      } else if (!loadScheduled) {
+        loadScheduled = true;
+        scheduleIdle(() => { if (!image.src) load("low"); }, 1600);
       }
     }
 
     image.onload = () => {
-      loadedAt = performance.now();
-      onReady();
+      const finish = () => {
+        decoded = true;
+        loadedAt = performance.now();
+        if (lastMode === "structure") {
+          onReady();
+        } else {
+          warmOnIdle();
+        }
+      };
+      if (typeof image.decode === "function") {
+        image.decode().then(finish, finish);
+      } else {
+        finish();
+      }
     };
 
-    function paintCanvas(canvas, weights) {
-      if (!canvas) {
-        canvas = document.createElement("canvas");
-        canvas.width = atlas.width;
-        canvas.height = atlas.height;
-      }
-      const ctx = canvas.getContext("2d");
-      const { tile, columns, sprites, panorama } = atlas;
-      ctx.clearRect(0, 0, atlas.width, atlas.height);
-
-      if (!weights && panorama) {
-        // Dedicated physics-synthesized 12-band panoramic nebula (pure jewel chroma + jet-black voids!)
-        ctx.globalCompositeOperation = "source-over";
-        ctx.globalAlpha = 1;
-        for (const [i, offset] of panorama.origins.entries()) {
-          const sx = (panorama.start + i) % columns * tile;
-          const sy = Math.floor((panorama.start + i) / columns) * tile;
-          ctx.drawImage(image, sx, sy, tile, tile, offset % atlas.width, Math.floor(offset / atlas.width), tile, tile);
-        }
-        return canvas;
-      }
-
-      ctx.globalCompositeOperation = "screen";
-      for (const [id, { start, origins }] of Object.entries(sprites)) {
-        if (weights && !weights[id]) continue;
-        ctx.globalAlpha = weights ? weights[id] : 0.44;
-        for (const [i, offset] of origins.entries()) {
-          const sx = (start + i) % columns * tile;
-          const sy = Math.floor((start + i) / columns) * tile;
-          ctx.drawImage(image, sx, sy, tile, tile, offset % atlas.width, Math.floor(offset / atlas.width), tile, tile);
-        }
-      }
-      return canvas;
-    }
-
-    function sync(nebulaBlend) {
-      if (loadedAt === null) return { ready: false, fade: 0 };
+    function sync(nebulaBlend, now, isReducedMotion) {
+      if (!decoded || loadedAt === null) return { ready: false, fade: 0 };
       if (!baseUploaded) {
-        baseCanvas = paintCanvas(baseCanvas, null);
-        gl.bindTexture(gl.TEXTURE_2D, baseTex);
-        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, baseCanvas);
-        baseUploaded = true;
+        ensureBaseReady();
+        if (!focusAllocated && useGpuUnpack) scheduleIdle(ensureFocusAllocated, 800);
       }
       if (nebulaBlend !== lastBlend) {
         lastBlend = nebulaBlend;
         if (nebulaBlend.focus > 0.001) {
-          focusCanvas = paintCanvas(focusCanvas, nebulaBlend.weights);
-          gl.bindTexture(gl.TEXTURE_2D, focusTex);
-          gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, focusCanvas);
-          hasFocusTex = true;
+          updateFocus(nebulaBlend.weights);
         } else {
           hasFocusTex = false;
         }
       }
-      const fade = matchMedia("(prefers-reduced-motion: reduce)").matches
-        ? 1
-        : Math.min(1, (performance.now() - loadedAt) / 420);
+      const fade = isReducedMotion ? 1 : Math.min(1, (now - loadedAt) / 420);
       return { ready: true, fade, baseTex, focusTex, hasFocusTex };
     }
 
@@ -2687,11 +3377,43 @@
   function createFallback2D(canvas, atlas, invalidate) {
     const img = new Image();
     let imgReady = false;
+    let cachedPanorama = null;
+    const ctx = canvas.getContext("2d");
+
     img.onload = () => {
       imgReady = true;
       invalidate();
     };
     img.src = "generated/atlas-nebulae.webp?v=" + atlas.version;
+
+    function getPanoramaCanvas() {
+      if (cachedPanorama) return cachedPanorama;
+      const off = document.createElement("canvas");
+      off.width = atlas.width;
+      off.height = atlas.height;
+      const octx = off.getContext("2d");
+      const { tile, columns, sprites, panorama } = atlas;
+      if (panorama) {
+        for (let i = 0; i < panorama.origins.length; i++) {
+          const offset = panorama.origins[i];
+          const sx = ((panorama.start + i) % columns) * tile;
+          const sy = Math.floor((panorama.start + i) / columns) * tile;
+          octx.drawImage(img, sx, sy, tile, tile, offset % atlas.width, Math.floor(offset / atlas.width), tile, tile);
+        }
+      } else {
+        octx.globalCompositeOperation = "screen";
+        for (const { start, origins } of Object.values(sprites)) {
+          for (let i = 0; i < origins.length; i++) {
+            const offset = origins[i];
+            const sx = ((start + i) % columns) * tile;
+            const sy = Math.floor((start + i) / columns) * tile;
+            octx.drawImage(img, sx, sy, tile, tile, offset % atlas.width, Math.floor(offset / atlas.width), tile, tile);
+          }
+        }
+      }
+      cachedPanorama = off;
+      return off;
+    }
 
     return {
       isWebGL: false,
@@ -2704,7 +3426,6 @@
           canvas.width = tw;
           canvas.height = th;
         }
-        const ctx = canvas.getContext("2d");
         ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
         const grad = ctx.createRadialGradient(width * 0.48, height * 0.48, 20, width * 0.5, height * 0.5, Math.max(width, height) * 0.72);
         grad.addColorStop(0, "#0b1426");
@@ -2719,14 +3440,7 @@
           ctx.globalAlpha = snapshot.nebulaAlpha * 0.62;
           ctx.translate(width / 2 + (atlas.left - snapshot.pose.x) * snapshot.scale, height / 2 + (atlas.top - snapshot.pose.y) * snapshot.scale);
           ctx.scale(snapshot.scale / atlas.scale, snapshot.scale / atlas.scale);
-          const { tile, columns, sprites } = atlas;
-          for (const { start, origins } of Object.values(sprites)) {
-            for (const [i, offset] of origins.entries()) {
-              const sx = (start + i) % columns * tile;
-              const sy = Math.floor((start + i) / columns) * tile;
-              ctx.drawImage(img, sx, sy, tile, tile, offset % atlas.width, Math.floor(offset / atlas.width), tile, tile);
-            }
-          }
+          ctx.drawImage(getPanoramaCanvas(), 0, 0);
           ctx.restore();
         }
 
@@ -2751,8 +3465,39 @@
         ctx.restore();
         return { animating: false };
       },
+      renderAmbient() {
+        return { animating: false };
+      },
     };
   }
+
+  function makeFieldRect(centerX, centerY, spanX, spanY) {
+    return {
+      minX: centerX - spanX * 0.5,
+      minY: centerY - spanY * 0.5,
+      spanX,
+      spanY,
+      invSpanX: 1 / spanX,
+      invSpanY: 1 / spanY,
+    };
+  }
+
+  function containsView(rect, minX, minY, maxX, maxY, padFrac = 0) {
+    const px = rect.spanX * padFrac;
+    const py = rect.spanY * padFrac;
+    return minX >= rect.minX + px
+      && maxX <= rect.minX + rect.spanX - px
+      && minY >= rect.minY + py
+      && maxY <= rect.minY + rect.spanY - py;
+  }
+
+  const STAR_LAYERS = [
+    { density: 84.0, parallax: 0.04, zoomDepth: 0.045, brightness: 0.54, seedOffset: 11.4, isFar: 1, ptrBoost: 0.52 },
+    { density: 45.0, parallax: 0.11, zoomDepth: 0.10, brightness: 0.80, seedOffset: 37.9, isFar: 0, ptrBoost: 0.34 },
+    { density: 21.0, parallax: 0.22, zoomDepth: 0.17, brightness: 0.96, seedOffset: 93.1, isFar: 0, ptrBoost: 0.28 },
+    { density: 11.0, parallax: 0.36, zoomDepth: 0.24, brightness: 0.40, seedOffset: 151.7, isFar: 0, ptrBoost: 0.60 },
+  ];
+  const MICRO_STAR_LAYER = { density: 128.0, parallax: 0.48, zoomDepth: 0.32, brightness: 0.62, seedOffset: 219.3, isFar: 0, ptrBoost: 0.0 };
 
   function createCosmosWebGL(canvas, atlas, invalidate) {
     let gl = null;
@@ -2771,17 +3516,29 @@
 
     if (!gl) return createFallback2D(canvas, atlas, invalidate);
 
-    let cosmosProg;
+    let cloudFieldProg;
+    let microFieldProg;
+    let skyBaseProg;
+    let bgStarProg;
+    let unpackProg;
     let nebulaProg;
     let starProg;
     try {
-      cosmosProg = createProgram(gl, COSMOS_VS, COSMOS_FS);
+      cloudFieldProg = createProgram(gl, FULLSCREEN_VS, CLOUD_FIELD_FS);
+      microFieldProg = createProgram(gl, FULLSCREEN_VS, MICRO_FIELD_FS);
+      skyBaseProg = createProgram(gl, SKY_BASE_VS, SKY_BASE_FS);
+      bgStarProg = createProgram(gl, BG_STAR_VS, BG_STAR_FS);
+      unpackProg = createProgram(gl, UNPACK_VS, UNPACK_FS);
       nebulaProg = createProgram(gl, NEBULA_VS, NEBULA_FS);
       starProg = createProgram(gl, STAR_VS, STAR_FS);
     } catch (err) {
       console.warn("WebGL2 shader setup fell back to 2D:", err);
       return createFallback2D(canvas, atlas, invalidate);
     }
+
+    // Use dithered, range-expanded RGBA8 for cloud & micro-dust fields (half the memory bandwidth of RGBA16F on iGPUs)
+    const cloudFmt = { internal: gl.RGBA8, format: gl.RGBA, type: gl.UNSIGNED_BYTE };
+    const microFmt = cloudFmt;
 
     const emptyVao = gl.createVertexArray();
     const starVao = gl.createVertexArray();
@@ -2808,18 +3565,45 @@
     }
     gl.bindVertexArray(null);
 
-    const uCosmos = {
-      res: gl.getUniformLocation(cosmosProg, "uResolution"),
-      cam: gl.getUniformLocation(cosmosProg, "uCamera"),
-      ptr: gl.getUniformLocation(cosmosProg, "uPointer"),
-      zoom: gl.getUniformLocation(cosmosProg, "uZoom"),
-      time: gl.getUniformLocation(cosmosProg, "uTime"),
-      nebAlpha: gl.getUniformLocation(cosmosProg, "uNebulaAlpha"),
-      nebFocus: gl.getUniformLocation(cosmosProg, "uNebulaFocus"),
-      reveal: gl.getUniformLocation(cosmosProg, "uReveal"),
-      secAlpha: gl.getUniformLocation(cosmosProg, "uSecAlpha"),
+    const uCloudField = {
+      rect: gl.getUniformLocation(cloudFieldProg, "uRect"),
+      time: gl.getUniformLocation(cloudFieldProg, "uTime"),
     };
-
+    const uMicroField = {
+      rect: gl.getUniformLocation(microFieldProg, "uRect"),
+    };
+    const uSkyBase = {
+      aspectZoom: gl.getUniformLocation(skyBaseProg, "uAspectZoom"),
+      cloudShift: gl.getUniformLocation(skyBaseProg, "uCloudShift"),
+      microShift: gl.getUniformLocation(skyBaseProg, "uMicroShift"),
+      cloudRectA: gl.getUniformLocation(skyBaseProg, "uCloudRectA"),
+      cloudRectB: gl.getUniformLocation(skyBaseProg, "uCloudRectB"),
+      microRect: gl.getUniformLocation(skyBaseProg, "uMicroRect"),
+      cloudA: gl.getUniformLocation(skyBaseProg, "uCloudA"),
+      cloudB: gl.getUniformLocation(skyBaseProg, "uCloudB"),
+      microTex: gl.getUniformLocation(skyBaseProg, "uMicroTex"),
+      ptr: gl.getUniformLocation(skyBaseProg, "uPointer"),
+      aspectVec: gl.getUniformLocation(skyBaseProg, "uAspectVec"),
+      gains: gl.getUniformLocation(skyBaseProg, "uGains"),
+      post: gl.getUniformLocation(skyBaseProg, "uPost"),
+    };
+    const uBgStar = {
+      grid: gl.getUniformLocation(bgStarProg, "uGrid"),
+      cols: gl.getUniformLocation(bgStarProg, "uCols"),
+      layer: gl.getUniformLocation(bgStarProg, "uLayer"),
+      view: gl.getUniformLocation(bgStarProg, "uView"),
+      mod: gl.getUniformLocation(bgStarProg, "uMod"),
+      cloudShift: gl.getUniformLocation(bgStarProg, "uCloudShift"),
+      invCloudZoom: gl.getUniformLocation(bgStarProg, "uInvCloudZoom"),
+      cloudRectA: gl.getUniformLocation(bgStarProg, "uCloudRectA"),
+      cloudRectB: gl.getUniformLocation(bgStarProg, "uCloudRectB"),
+      cloudMix: gl.getUniformLocation(bgStarProg, "uCloudMix"),
+      pixelPad: gl.getUniformLocation(bgStarProg, "uPixelPad"),
+      cloudA: gl.getUniformLocation(bgStarProg, "uCloudA"),
+      cloudB: gl.getUniformLocation(bgStarProg, "uCloudB"),
+      ptr: gl.getUniformLocation(bgStarProg, "uPointer"),
+      optics: gl.getUniformLocation(bgStarProg, "uOptics"),
+    };
     const uNebula = {
       res: gl.getUniformLocation(nebulaProg, "uResolution"),
       rect: gl.getUniformLocation(nebulaProg, "uRect"),
@@ -2828,19 +3612,271 @@
       time: gl.getUniformLocation(nebulaProg, "uTime"),
       boost: gl.getUniformLocation(nebulaProg, "uBoost"),
     };
-
     const uStar = {
       res: gl.getUniformLocation(starProg, "uResolution"),
       time: gl.getUniformLocation(starProg, "uTime"),
     };
 
-    const nebulae = createNebulaTextures(gl, atlas, invalidate);
+    function createSlot() {
+      const tex = makeTexture(gl, gl.LINEAR);
+      const fbo = gl.createFramebuffer();
+      return { tex, fbo, rect: null, time: 0, ready: false, slice: 0, baking: false };
+    }
+
+    let slotA = createSlot();
+    let slotB = createSlot();
+    let slotNext = createSlot();
+    let cloudW = 0;
+    let cloudH = 0;
+
+    let microSlot = null;
+    let microW = 0;
+    let microH = 0;
+
+    function allocateSlot(slot, w, h, fmt) {
+      gl.bindTexture(gl.TEXTURE_2D, slot.tex);
+      gl.texImage2D(gl.TEXTURE_2D, 0, fmt.internal, w, h, 0, fmt.format, fmt.type, null);
+      gl.bindFramebuffer(gl.FRAMEBUFFER, slot.fbo);
+      gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, slot.tex, 0);
+      gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+      slot.ready = false;
+      slot.baking = false;
+      slot.slice = 0;
+    }
+
+    function ensureCloudTargets(tw, th) {
+      const scale = Math.min(1, 1440 / Math.max(1, tw));
+      const nextW = Math.max(512, Math.round(tw * Math.min(0.62, scale)));
+      const nextH = Math.max(288, Math.round((th / Math.max(1, tw)) * nextW));
+      if (nextW === cloudW && nextH === cloudH) return;
+      cloudW = nextW;
+      cloudH = nextH;
+      allocateSlot(slotA, cloudW, cloudH, cloudFmt);
+      allocateSlot(slotB, cloudW, cloudH, cloudFmt);
+      allocateSlot(slotNext, cloudW, cloudH, cloudFmt);
+    }
+
+    function bakeCloudSlices(slot, sliceCount) {
+      const startY = Math.floor((slot.slice * cloudH) / CLOUD_SLICES);
+      const nextSlice = Math.min(CLOUD_SLICES, slot.slice + sliceCount);
+      const endY = Math.floor((nextSlice * cloudH) / CLOUD_SLICES);
+      const h = endY - startY;
+      if (h > 0) {
+        gl.bindFramebuffer(gl.FRAMEBUFFER, slot.fbo);
+        gl.viewport(0, 0, cloudW, cloudH);
+        gl.disable(gl.BLEND);
+        gl.enable(gl.SCISSOR_TEST);
+        gl.scissor(0, startY, cloudW, h);
+        gl.useProgram(cloudFieldProg);
+        gl.bindVertexArray(emptyVao);
+        gl.uniform4f(uCloudField.rect, slot.rect.minX, slot.rect.minY, slot.rect.spanX, slot.rect.spanY);
+        gl.uniform1f(uCloudField.time, slot.time);
+        gl.drawArrays(gl.TRIANGLES, 0, 3);
+        gl.disable(gl.SCISSOR_TEST);
+        gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+      }
+      slot.slice = nextSlice;
+      if (slot.slice >= CLOUD_SLICES) {
+        slot.ready = true;
+        slot.baking = false;
+      }
+    }
+
+    function startCloudBake(slot, rect, time, immediate = false) {
+      slot.rect = rect;
+      slot.time = time;
+      slot.slice = 0;
+      slot.ready = false;
+      slot.baking = true;
+      if (immediate) bakeCloudSlices(slot, CLOUD_SLICES);
+    }
+
+    function syncCloudFields(tw, th, aspect, camX, camY, invCloudZoom, elapsed, reducedMotion) {
+      ensureCloudTargets(tw, th);
+      const shiftX = camX * 0.00018;
+      const shiftY = -camY * 0.00018;
+      const viewSpanX = aspect * invCloudZoom;
+      const viewSpanY = invCloudZoom;
+      const vMinX = shiftX - viewSpanX * 0.5;
+      const vMaxX = shiftX + viewSpanX * 0.5;
+      const vMinY = shiftY - viewSpanY * 0.5;
+      const vMaxY = shiftY + viewSpanY * 0.5;
+      const targetRect = () => makeFieldRect(shiftX, shiftY, viewSpanX * CLOUD_OVERSCAN, viewSpanY * CLOUD_OVERSCAN);
+
+      const needA = !slotA.ready || !containsView(slotA.rect, vMinX, vMinY, vMaxX, vMaxY, 0.005)
+        || (reducedMotion && Math.abs(slotA.time - elapsed) > 0.001);
+      if (needA) {
+        const r = targetRect();
+        startCloudBake(slotA, r, elapsed, true);
+        slotB.ready = false;
+        slotB.baking = false;
+        slotNext.ready = false;
+        slotNext.baking = false;
+        if (!reducedMotion) {
+          startCloudBake(slotB, r, elapsed + CLOUD_STEP_SEC, false);
+          bakeCloudSlices(slotB, 1);
+        }
+        return { shiftX, shiftY, mix: 0 };
+      }
+
+      if (reducedMotion) {
+        return { shiftX, shiftY, mix: 0 };
+      }
+
+      // If camera zoomed far outside or panned out of slotB, invalidate slotB cleanly
+      if (slotB.ready && !containsView(slotB.rect, vMinX, vMinY, vMaxX, vMaxY, 0.005)) {
+        slotB.ready = false;
+        slotB.baking = false;
+      }
+
+      // First-run ramp: bake slotB strictly 1 slice/frame so GPU budget never spikes or enters a low-FPS feedback loop
+      if (!slotB.ready) {
+        if (!slotB.baking) {
+          startCloudBake(slotB, targetRect(), slotA.time + CLOUD_STEP_SEC, false);
+        }
+        bakeCloudSlices(slotB, 1);
+        if (slotB.ready && elapsed >= slotB.time) {
+          slotB.time = elapsed + 0.25;
+        }
+        if (!slotB.ready) return { shiftX, shiftY, mix: 0 };
+      }
+
+      // Advance slot window once elapsed reaches slotB.time and slotNext is ready
+      if (elapsed >= slotB.time && slotNext.ready && containsView(slotNext.rect, vMinX, vMinY, vMaxX, vMaxY, 0.005)) {
+        const recycled = slotA;
+        slotA = slotB;
+        slotB = slotNext;
+        if (slotB.time <= elapsed) slotB.time = elapsed + 0.25;
+        slotNext = recycled;
+        slotNext.ready = false;
+        slotNext.baking = false;
+      }
+
+      // Progressively bake slotNext strictly 1 slice/frame (~18k px, < 0.3ms on iGPU)
+      if (!slotNext.ready) {
+        if (!slotNext.baking) {
+          const nextTime = Math.max(slotB.time, elapsed) + CLOUD_STEP_SEC;
+          startCloudBake(slotNext, targetRect(), nextTime, false);
+        }
+        bakeCloudSlices(slotNext, 1);
+      }
+
+      const spanT = Math.max(1e-4, slotB.time - slotA.time);
+      const mix = Math.max(0, Math.min(1, (elapsed - slotA.time) / spanT));
+      return { shiftX, shiftY, mix };
+    }
+
+    function bakeMicroSlices(sliceCount) {
+      const startY = Math.floor((microSlot.slice * microH) / MICRO_SLICES);
+      const nextSlice = Math.min(MICRO_SLICES, microSlot.slice + sliceCount);
+      const endY = Math.floor((nextSlice * microH) / MICRO_SLICES);
+      const h = endY - startY;
+      if (h > 0) {
+        gl.bindFramebuffer(gl.FRAMEBUFFER, microSlot.fbo);
+        gl.viewport(0, 0, microW, microH);
+        gl.disable(gl.BLEND);
+        gl.enable(gl.SCISSOR_TEST);
+        gl.scissor(0, startY, microW, h);
+        gl.useProgram(microFieldProg);
+        gl.bindVertexArray(emptyVao);
+        gl.uniform4f(uMicroField.rect, microSlot.rect.minX, microSlot.rect.minY, microSlot.rect.spanX, microSlot.rect.spanY);
+        gl.drawArrays(gl.TRIANGLES, 0, 3);
+        gl.disable(gl.SCISSOR_TEST);
+        gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+      }
+      microSlot.slice = nextSlice;
+      if (microSlot.slice >= MICRO_SLICES) {
+        microSlot.ready = true;
+        microSlot.baking = false;
+      }
+    }
+
+    function syncMicroField(tw, th, aspect, camX, camY, zoom, secAlpha) {
+      const shiftX = camX * 0.0022;
+      const shiftY = -camY * 0.0022;
+      if (secAlpha <= 0.01 && zoom < 14) {
+        return { ready: false, shiftX, shiftY };
+      }
+      if (!microSlot) microSlot = createSlot();
+      const nextW = Math.max(448, Math.min(1280, Math.round(tw * 0.55)));
+      const nextH = Math.max(256, Math.round((th / Math.max(1, tw)) * nextW));
+      if (nextW !== microW || nextH !== microH) {
+        microW = nextW;
+        microH = nextH;
+        allocateSlot(microSlot, microW, microH, microFmt);
+      }
+      const viewSpanX = aspect * 2.4;
+      const viewSpanY = 2.4;
+      const vMinX = shiftX - viewSpanX * 0.5;
+      const vMaxX = shiftX + viewSpanX * 0.5;
+      const vMinY = shiftY - viewSpanY * 0.5;
+      const vMaxY = shiftY + viewSpanY * 0.5;
+
+      const valid = microSlot.rect && containsView(microSlot.rect, vMinX, vMinY, vMaxX, vMaxY, 0.01);
+      if (!valid) {
+        microSlot.rect = makeFieldRect(shiftX, shiftY, viewSpanX * CLOUD_OVERSCAN, viewSpanY * CLOUD_OVERSCAN);
+        microSlot.ready = false;
+        microSlot.baking = true;
+        microSlot.slice = 0;
+      }
+      if (!microSlot.ready) {
+        if (secAlpha > 0.01) {
+          // Complete immediately on first visible Level-2 frame so there is zero pop-in
+          bakeMicroSlices(MICRO_SLICES - microSlot.slice);
+        } else {
+          // Pre-warm gently while zooming through 14x..18x before secAlpha activates
+          bakeMicroSlices(1);
+        }
+      }
+      return { ready: microSlot.ready, shiftX, shiftY };
+    }
+
+    function drawStarLayerInstanced(layer, tw, th, aspect, invAspect, camX, camY, logZ, brightnessScale, elapsed, introMix) {
+      const brightness = layer.brightness * brightnessScale;
+      if (brightness <= 0.001) return;
+      const scale = 1.0 + logZ * layer.zoomDepth;
+      const invScale = 1.0 / scale;
+      const density = layer.density;
+      const shiftX = camX * layer.parallax * 0.0014;
+      const shiftY = -camY * layer.parallax * 0.0014;
+      const pMinX = (-0.5 * invScale + 0.5 + shiftX) * density + layer.seedOffset;
+      const pMaxX = ((aspect - 0.5) * invScale + 0.5 + shiftX) * density + layer.seedOffset;
+      const pMinY = (-0.5 * invScale + 0.5 + shiftY) * density + layer.seedOffset;
+      const pMaxY = (0.5 * invScale + 0.5 + shiftY) * density + layer.seedOffset;
+
+      const minCol = Math.floor(pMinX);
+      const maxCol = Math.floor(pMaxX);
+      const minRow = Math.floor(pMinY);
+      const maxRow = Math.floor(pMaxY);
+      const cols = maxCol - minCol + 1;
+      const rows = maxRow - minRow + 1;
+      const total = cols * rows;
+      if (total <= 0) return;
+
+      const padX = (aspect * invScale * density) / tw;
+      const padY = (invScale * density) / th;
+      gl.uniform2i(uBgStar.grid, minCol, minRow);
+      gl.uniform1i(uBgStar.cols, cols);
+      gl.uniform4f(uBgStar.layer, 1 / density, brightness, layer.seedOffset, scale);
+      gl.uniform4f(uBgStar.view, invAspect, aspect, shiftX, shiftY);
+      gl.uniform4f(uBgStar.mod, layer.isFar, layer.ptrBoost, elapsed, introMix);
+      gl.uniform2f(uBgStar.pixelPad, padX, padY);
+      gl.uniform2f(uBgStar.optics, aspect, layer.ptrBoost);
+      gl.drawArraysInstanced(gl.TRIANGLES, 0, 6, total);
+    }
+
+    const nebulae = createNebulaTextures(gl, atlas, unpackProg, invalidate);
     const startTime = performance.now();
     let smoothPtrX = 0.5;
     let smoothPtrY = 0.5;
     let smoothPtrA = 0;
+    let lastPtrTime = startTime;
+    let lastRenderSnap = null;
+    let lastStarCount = 0;
+    let lastIntroMix = 1;
+    let lastPointer = null;
 
-    function render(snapshot, starData, starCount, { now = performance.now(), reducedMotion = false, introMix = 1, pointer = null } = {}) {
+    function renderFrame(snapshot, starData, starCount, uploadStars, { now = performance.now(), reducedMotion = false, introMix = 1, pointer = null } = {}) {
       nebulae.prepare(snapshot.mode);
       const { width, height } = snapshot.size;
       const ratio = Math.min(devicePixelRatio || 1, 2);
@@ -2851,46 +3887,118 @@
         canvas.height = th;
       }
 
+      // Refresh-rate-normalized pointer optical lens easing (matches original 0.16/0.12/0.90 at 60 Hz)
+      const dt60 = Math.min(3, Math.max(0.05, ((now - lastPtrTime) / 1000) * 60));
+      lastPtrTime = now;
+      let pointerSettling = false;
       if (pointer && width > 1 && height > 1) {
         const tx = pointer.x / width;
         const ty = 1 - pointer.y / height;
-        smoothPtrX += (tx - smoothPtrX) * 0.16;
-        smoothPtrY += (ty - smoothPtrY) * 0.16;
-        smoothPtrA += (1 - smoothPtrA) * 0.12;
-      } else {
-        smoothPtrA *= 0.90;
+        const posK = 1 - Math.pow(0.84, dt60);
+        const alphaK = 1 - Math.pow(0.88, dt60);
+        const dx = tx - smoothPtrX;
+        const dy = ty - smoothPtrY;
+        smoothPtrX += dx * posK;
+        smoothPtrY += dy * posK;
+        smoothPtrA += (1 - smoothPtrA) * alphaK;
+        if (Math.abs(dx) > 0.0008 || Math.abs(dy) > 0.0008 || smoothPtrA < 0.995) pointerSettling = true;
+      } else if (smoothPtrA > 0.0005) {
+        smoothPtrA *= Math.pow(0.90, dt60);
+        pointerSettling = smoothPtrA > 0.0008;
+        if (!pointerSettling) smoothPtrA = 0;
       }
 
-      gl.viewport(0, 0, tw, th);
       const elapsed = reducedMotion ? 0 : (now - startTime) * 0.001;
+      const aspect = tw / Math.max(1, th);
+      const invAspect = 1 / aspect;
+      const camX = snapshot.pose.x;
+      const camY = snapshot.pose.y;
+      const zoom = snapshot.pose.zoom;
+      const logZ = Math.log(Math.max(1.0, zoom));
+      const invCloudZoom = 1.0 / (1.0 + logZ * 0.075);
+      const secAlpha = snapshot.secAlpha ?? 0;
 
-      // Pass 1: Deep Procedural Cosmos + Multi-Depth 3D Parallax Starfields + Level-2 Micro Cosmos
+      // Pass 1A: Progressive 5-octave Milky Way FBM field cache + lazy Level-2 micro-dust cache
+      const cloud = syncCloudFields(tw, th, aspect, camX, camY, invCloudZoom, elapsed, reducedMotion);
+      const micro = syncMicroField(tw, th, aspect, camX, camY, zoom, secAlpha);
+
+      const nebAlpha = snapshot.nebulaAlpha;
+      const nebFocus = snapshot.nebulaBlend.focus;
+      const ambientCloudStrength = 1.0 + ((0.16 - 0.08 * nebFocus) - 1.0) * nebAlpha;
+      const zt = Math.max(0, Math.min(1, (logZ - 1.2) / (3.4 - 1.2)));
+      const zoomQuiet = 1.0 + (0.44 - 1.0) * (zt * zt * (3 - 2 * zt));
+      const ditherSeed = (elapsed - Math.floor(elapsed)) * 17.0;
+
+      const cloudGain = (ambientCloudStrength * zoomQuiet) / CLOUD_RGB_SCALE;
+      const riftGain = 0.42 * ambientCloudStrength;
+      const microGain = (secAlpha > 0.01 && micro.ready) ? secAlpha / MICRO_RGB_SCALE : 0;
+
+      // Pass 1B: Ultra-lightweight full-res composite (VS-interpolated UVs, RGBA8 fetch, abyss/vignette/dither)
+      gl.viewport(0, 0, tw, th);
       gl.disable(gl.BLEND);
-      gl.useProgram(cosmosProg);
+      gl.useProgram(skyBaseProg);
       gl.bindVertexArray(emptyVao);
-      gl.uniform2f(uCosmos.res, tw, th);
-      gl.uniform2f(uCosmos.cam, snapshot.pose.x, snapshot.pose.y);
-      gl.uniform3f(uCosmos.ptr, smoothPtrX, smoothPtrY, smoothPtrA);
-      gl.uniform1f(uCosmos.zoom, snapshot.pose.zoom);
-      gl.uniform1f(uCosmos.time, elapsed);
-      gl.uniform1f(uCosmos.nebAlpha, snapshot.nebulaAlpha);
-      gl.uniform1f(uCosmos.nebFocus, snapshot.nebulaBlend.focus);
-      gl.uniform1f(uCosmos.reveal, introMix);
-      gl.uniform1f(uCosmos.secAlpha, snapshot.secAlpha ?? 0);
+      gl.activeTexture(gl.TEXTURE0);
+      gl.bindTexture(gl.TEXTURE_2D, slotA.tex);
+      gl.uniform1i(uSkyBase.cloudA, 0);
+      gl.activeTexture(gl.TEXTURE1);
+      gl.bindTexture(gl.TEXTURE_2D, slotB.ready ? slotB.tex : slotA.tex);
+      gl.uniform1i(uSkyBase.cloudB, 1);
+      const rectA = slotA.rect;
+      const rectB = slotB.ready ? slotB.rect : rectA;
+      gl.uniform2f(uSkyBase.aspectZoom, aspect, invCloudZoom);
+      gl.uniform2f(uSkyBase.cloudShift, cloud.shiftX, cloud.shiftY);
+      gl.uniform2f(uSkyBase.microShift, micro.shiftX, micro.shiftY);
+      gl.uniform4f(uSkyBase.cloudRectA, rectA.minX, rectA.minY, rectA.invSpanX, rectA.invSpanY);
+      gl.uniform4f(uSkyBase.cloudRectB, rectB.minX, rectB.minY, rectB.invSpanX, rectB.invSpanY);
+      if (microGain > 0) {
+        gl.activeTexture(gl.TEXTURE2);
+        gl.bindTexture(gl.TEXTURE_2D, microSlot.tex);
+        gl.uniform1i(uSkyBase.microTex, 2);
+        gl.uniform4f(uSkyBase.microRect, microSlot.rect.minX, microSlot.rect.minY, microSlot.rect.invSpanX, microSlot.rect.invSpanY);
+      } else {
+        gl.uniform1i(uSkyBase.microTex, 0);
+        gl.uniform4f(uSkyBase.microRect, 0, 0, 1, 1);
+      }
+      gl.uniform3f(uSkyBase.ptr, smoothPtrX, smoothPtrY, smoothPtrA);
+      gl.uniform2f(uSkyBase.aspectVec, aspect, 1.0);
+      gl.uniform4f(uSkyBase.gains, cloudGain, riftGain, microGain, cloud.mix);
+      gl.uniform2f(uSkyBase.post, introMix, ditherSeed);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
+
+      // Pass 1C: Pure-GPU instanced multi-depth 3D parallax starfields + Level-2 micro-stardust
+      gl.enable(gl.BLEND);
+      gl.blendFunc(gl.ONE, gl.ONE);
+      gl.useProgram(bgStarProg);
+      gl.bindVertexArray(emptyVao);
+      gl.uniform1i(uBgStar.cloudA, 0);
+      gl.uniform1i(uBgStar.cloudB, 1);
+      gl.uniform2f(uBgStar.cloudShift, cloud.shiftX, cloud.shiftY);
+      gl.uniform1f(uBgStar.invCloudZoom, invCloudZoom);
+      gl.uniform4f(uBgStar.cloudRectA, rectA.minX, rectA.minY, rectA.invSpanX, rectA.invSpanY);
+      gl.uniform4f(uBgStar.cloudRectB, rectB.minX, rectB.minY, rectB.invSpanX, rectB.invSpanY);
+      gl.uniform1f(uBgStar.cloudMix, cloud.mix);
+      gl.uniform3f(uBgStar.ptr, smoothPtrX, smoothPtrY, smoothPtrA);
+      for (let i = 0; i < STAR_LAYERS.length; i++) {
+        drawStarLayerInstanced(STAR_LAYERS[i], tw, th, aspect, invAspect, camX, camY, logZ, 1, elapsed, introMix);
+      }
+      if (secAlpha > 0.01) {
+        drawStarLayerInstanced(MICRO_STAR_LAYER, tw, th, aspect, invAspect, camX, camY, logZ, secAlpha, elapsed, introMix);
+      }
 
       // Pass 2: Volumetric Problem Nebulae (Harmonized Astrophotography Panorama vs Jewel-Chromatic Selection)
       let nebulaAnimating = false;
-      if (snapshot.nebulaAlpha > 0.002) {
-        const state = nebulae.sync(snapshot.nebulaBlend);
+      if (nebAlpha > 0.002) {
+        const state = nebulae.sync(snapshot.nebulaBlend, now, reducedMotion);
         if (state.ready) {
           if (state.fade < 1) nebulaAnimating = true;
-          const opacity = snapshot.nebulaAlpha * state.fade * introMix;
-          const worldLeft = width / 2 + (atlas.left - snapshot.pose.x) * snapshot.scale;
-          const worldTop = height / 2 + (atlas.top - snapshot.pose.y) * snapshot.scale;
+          const opacity = nebAlpha * state.fade * introMix;
+          const worldLeft = width / 2 + (atlas.left - camX) * snapshot.scale;
+          const worldTop = height / 2 + (atlas.top - camY) * snapshot.scale;
           const worldW = atlas.width * (snapshot.scale / atlas.scale);
           const worldH = atlas.height * (snapshot.scale / atlas.scale);
 
+          gl.viewport(0, 0, tw, th);
           gl.enable(gl.BLEND);
           gl.blendFunc(gl.ONE, gl.ONE);
           gl.useProgram(nebulaProg);
@@ -2900,8 +4008,7 @@
           gl.uniform1i(uNebula.tex, 0);
           gl.uniform1f(uNebula.time, elapsed);
 
-          // Dedicated physics-synthesized 12-band panoramic nebula (pure chroma + jet-black voids!)
-          const baseAlpha = (0.88 - 0.80 * snapshot.nebulaBlend.focus) * opacity;
+          const baseAlpha = (0.88 - 0.80 * nebFocus) * opacity;
           if (baseAlpha > 0.004) {
             gl.activeTexture(gl.TEXTURE0);
             gl.bindTexture(gl.TEXTURE_2D, state.baseTex);
@@ -2910,7 +4017,6 @@
             gl.drawArrays(gl.TRIANGLES, 0, 6);
           }
 
-          // Focused illuminated problem bands (e.g. 意识 + 自我) — pure authentic luminous chromatic drama!
           if (state.hasFocusTex) {
             gl.activeTexture(gl.TEXTURE0);
             gl.bindTexture(gl.TEXTURE_2D, state.focusTex);
@@ -2930,16 +4036,37 @@
         gl.bindVertexArray(starVao);
         gl.uniform2f(uStar.res, width, height);
         gl.uniform1f(uStar.time, elapsed);
-        gl.bindBuffer(gl.ARRAY_BUFFER, starBuffer);
-        gl.bufferSubData(gl.ARRAY_BUFFER, 0, starData.subarray(0, count * INSTANCE_STRIDE));
+        if (uploadStars && starData) {
+          gl.bindBuffer(gl.ARRAY_BUFFER, starBuffer);
+          gl.bufferSubData(gl.ARRAY_BUFFER, 0, starData.subarray(0, count * INSTANCE_STRIDE));
+        }
         gl.drawArraysInstanced(gl.TRIANGLES, 0, 6, count);
       }
 
       gl.bindVertexArray(null);
-      return { animating: nebulaAnimating };
+      return { animating: nebulaAnimating, pointerSettling };
     }
 
-    return { isWebGL: true, render };
+    function render(snapshot, starData, starCount, options = {}) {
+      lastRenderSnap = snapshot;
+      lastStarCount = starCount;
+      lastIntroMix = options.introMix ?? 1;
+      lastPointer = options.pointer ?? null;
+      return renderFrame(snapshot, starData, starCount, true, options);
+    }
+
+    function renderAmbient(now, { reducedMotion = false, pointer = lastPointer } = {}) {
+      if (!lastRenderSnap) return { animating: false, pointerSettling: false };
+      lastPointer = pointer;
+      return renderFrame(lastRenderSnap, null, lastStarCount, false, {
+        now,
+        reducedMotion,
+        introMix: lastIntroMix,
+        pointer,
+      });
+    }
+
+    return { isWebGL: true, render, renderAmbient };
   }
 
 
@@ -2947,11 +4074,7 @@
   })();
 
   __modules["src/ui/canvas-renderer.js"] = (() => {
-  const { hitTestEdges } = __modules["src/engine/edge-geometry.js"];
-  const { nodeLabels } = __modules["src/engine/graph-model.js"];
-  const { inside } = __modules["src/engine/scene.js"];
-  const { getPersonIdentity, getPlanetSurfaceCanvas, getWorkIdentity, rgba, stableHash } = __modules["src/ui/celestial-identity.js"];
-  const { createCosmosWebGL, INSTANCE_STRIDE, MAX_STARS } = __modules["src/ui/cosmos-webgl.js"];
+  const { ensurePolyline, hitTestEdges } = __modules["src/engine/edge-geometry.js"];const { nodeLabels } = __modules["src/engine/graph-model.js"];const { inside } = __modules["src/engine/scene.js"];const { getHaloSprite, getPersonIdentity, getPlanetPhaseCanvas, getPlanetSurfaceCanvas, getVolumeMoonSprite, getWorkIdentity, hasPlanetSurfaceCanvas, PLANET_SPRITE_DRAW_SCALE, rgba, stableHash, VOLUME_MOON_DRAW_SCALE } = __modules["src/ui/celestial-identity.js"];const { createCosmosWebGL, INSTANCE_STRIDE, MAX_STARS } = __modules["src/ui/cosmos-webgl.js"];
   const eras = [
     { id: "ancient", title: "古典时代", short: "古典", color: "#e8c682" },
     { id: "medieval", title: "晚古与中世纪", short: "中世纪", color: "#d8997e" },
@@ -2976,11 +4099,54 @@
   const NODE_CACHE_LIMIT = 280;
   const GRID_CELL = 44;
   const TAU = Math.PI * 2;
+  const RING_SHADOW_A0 = Math.asin(0.04);
+  const RING_SHADOW_A1 = Math.asin(0.16);
   const dom = (tag, className) => Object.assign(document.createElement(tag), { className });
 
-  function placeGpu(element, x, y) {
-    element.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) translate(-50%, -50%)`;
+  let sparkSprites = null;
+  function getSparkSprites() {
+    if (sparkSprites) return sparkSprites;
+    const size = 32;
+    const half = size / 2;
+    const steps = 5;
+    sparkSprites = new Array(steps);
+    for (let s = 0; s < steps; s++) {
+      const frac = 1 - s / steps;
+      const off = document.createElement("canvas");
+      off.width = size;
+      off.height = size;
+      const octx = off.getContext("2d");
+      const grad = octx.createRadialGradient(half, half, 0, half, half, half);
+      grad.addColorStop(0, `rgba(255, 248, 234, ${(0.76 * frac * frac).toFixed(4)})`);
+      grad.addColorStop(0.5, `rgba(240, 206, 142, ${(0.30 * frac).toFixed(4)})`);
+      grad.addColorStop(1, "rgba(240, 206, 142, 0)");
+      octx.fillStyle = grad;
+      octx.fillRect(0, 0, size, size);
+      sparkSprites[s] = off;
+    }
+    return sparkSprites;
   }
+
+  let cumScratch = new Float32Array(256);
+  function ensureCumScratch(len) {
+    if (cumScratch.length < len) {
+      cumScratch = new Float32Array(Math.max(len, cumScratch.length * 2));
+    }
+    return cumScratch;
+  }
+
+  const edgeSeedCache = new WeakMap();
+  function getEdgeSeeds(edge) {
+    let entry = edgeSeedCache.get(edge);
+    if (!entry) {
+      entry = { phase01: hash01(edge.id), motes: [] };
+      edgeSeedCache.set(edge, entry);
+    }
+    return entry;
+  }
+
+  const curvedTextCache = new Map();
+  const CURVED_TEXT_CACHE_LIMIT = 24;
 
   function sync(cache, items, key, create, update) {
     const remaining = new Set(cache.keys());
@@ -3020,9 +4186,13 @@
 
   const measureCanvas = document.createElement("canvas");
   const measureCtx = measureCanvas.getContext("2d");
+  let lastMeasureFont = "";
 
   function measureLinePx(text, font, letterSpacing = 0) {
-    measureCtx.font = font;
+    if (lastMeasureFont !== font) {
+      measureCtx.font = font;
+      lastMeasureFont = font;
+    }
     const base = measureCtx.measureText(text).width;
     const count = Array.from(text).length;
     return base + Math.max(0, count - 1) * letterSpacing;
@@ -3107,16 +4277,15 @@
      Precision Geometry & Celestial Drawing Primitives (HiDPI 2D Canvas)
      ========================================================================== */
 
-  function traceSegments(ctx, segments) {
-    if (!segments || !segments.length) return false;
-    ctx.beginPath();
+  function appendSegments(ctx, segments) {
     const first = segments[0];
     if (first.type === "arc") {
       ctx.moveTo(first.cx + first.r * Math.cos(first.start), first.cy + first.r * Math.sin(first.start));
     } else {
       ctx.moveTo(first.x1, first.y1);
     }
-    for (const s of segments) {
+    for (let i = 0; i < segments.length; i++) {
+      const s = segments[i];
       if (s.type === "quad") {
         ctx.quadraticCurveTo(s.cx, s.cy, s.x2, s.y2);
       } else if (s.type === "arc") {
@@ -3125,15 +4294,23 @@
         ctx.lineTo(s.x2, s.y2);
       }
     }
+  }
+
+  function traceSegments(ctx, segments) {
+    if (!segments || !segments.length) return false;
+    ctx.beginPath();
+    appendSegments(ctx, segments);
     return true;
   }
 
+  const sampleOut = { x: 0, y: 0 };
   function samplePointAtDistance(polyline, cumLengths, totalLength, targetDist) {
-    if (!polyline.length) return null;
+    const len = polyline.length;
+    if (!len) return null;
     if (targetDist <= 0) return polyline[0];
-    if (targetDist >= totalLength) return polyline[polyline.length - 1];
+    if (targetDist >= totalLength) return polyline[len - 1];
     let lo = 0;
-    let hi = cumLengths.length - 1;
+    let hi = len - 1;
     while (lo < hi - 1) {
       const mid = (lo + hi) >> 1;
       if (cumLengths[mid] <= targetDist) lo = mid;
@@ -3143,46 +4320,60 @@
     const t = (targetDist - cumLengths[lo]) / segLen;
     const a = polyline[lo];
     const b = polyline[hi];
-    return { x: a.x + (b.x - a.x) * t, y: a.y + (b.y - a.y) * t };
+    sampleOut.x = a.x + (b.x - a.x) * t;
+    sampleOut.y = a.y + (b.y - a.y) * t;
+    return sampleOut;
   }
 
   function drawCurvedText(ctx, text, cx, cy, radius, centerAngle, spreadPerChar, alpha, colorRgb = [226, 198, 144]) {
     if (!text || radius < 66 || alpha <= 0.02) return;
-    const chars = Array.from(text);
-    const totalAngle = (chars.length - 1) * spreadPerChar;
-    const start = centerAngle + totalAngle / 2;
-    ctx.save();
-    ctx.fillStyle = rgba(colorRgb, 0.62 * alpha);
-    ctx.font = `500 ${Math.min(10.5, Math.max(7.8, radius * 0.043)).toFixed(1)}px "Cormorant Garamond", Georgia, serif`;
-    ctx.textAlign = "center";
-    ctx.textBaseline = "middle";
-    for (let i = 0; i < chars.length; i++) {
-      const a = start - i * spreadPerChar;
-      ctx.save();
-      ctx.translate(cx + Math.cos(a) * radius, cy + Math.sin(a) * radius);
-      ctx.rotate(a - Math.PI / 2);
-      ctx.fillText(chars[i], 0, 0);
-      ctx.restore();
+    const dpr = Math.min(devicePixelRatio || 1, 2);
+    const qRadius = Math.round(radius * 2) * 0.5;
+    const qSpread = Math.round(spreadPerChar * 10000) / 10000;
+    const key = `${text}|${qRadius}|${qSpread}|${centerAngle.toFixed(3)}|${colorRgb[0]},${colorRgb[1]},${colorRgb[2]}|${dpr}`;
+    let cached = curvedTextCache.get(key);
+    if (!cached) {
+      const pad = 14;
+      const half = Math.ceil(qRadius + pad);
+      const size = half * 2;
+      const off = document.createElement("canvas");
+      off.width = Math.round(size * dpr);
+      off.height = Math.round(size * dpr);
+      const octx = off.getContext("2d");
+      octx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      octx.fillStyle = rgba(colorRgb, 0.62);
+      octx.font = `500 ${Math.min(10.5, Math.max(7.8, qRadius * 0.043)).toFixed(1)}px "Cormorant Garamond", Georgia, serif`;
+      octx.textAlign = "center";
+      octx.textBaseline = "middle";
+      const chars = Array.from(text);
+      const totalAngle = (chars.length - 1) * qSpread;
+      const start = centerAngle + totalAngle / 2;
+      for (let i = 0; i < chars.length; i++) {
+        const a = start - i * qSpread;
+        octx.save();
+        octx.translate(half + Math.cos(a) * qRadius, half + Math.sin(a) * qRadius);
+        octx.rotate(a - Math.PI / 2);
+        octx.fillText(chars[i], 0, 0);
+        octx.restore();
+      }
+      cached = { canvas: off, half, size };
+      curvedTextCache.set(key, cached);
+      if (curvedTextCache.size > CURVED_TEXT_CACHE_LIMIT) {
+        curvedTextCache.delete(curvedTextCache.keys().next().value);
+      }
     }
-    ctx.restore();
+    const prevAlpha = ctx.globalAlpha;
+    ctx.globalAlpha = prevAlpha * alpha;
+    ctx.drawImage(cached.canvas, cx - cached.half, cy - cached.half, cached.size, cached.size);
+    ctx.globalAlpha = prevAlpha;
   }
 
-  function drawArrowhead(ctx, arrow, color, alpha, width) {
-    if (!arrow?.show) return;
+  function appendArrowhead(ctx, arrow) {
     const { tipX, tipY, angle } = arrow;
     const wing = 5.4;
-    ctx.save();
-    ctx.strokeStyle = color;
-    ctx.globalAlpha = alpha;
-    ctx.lineWidth = width;
-    ctx.lineCap = "round";
-    ctx.lineJoin = "round";
-    ctx.beginPath();
     ctx.moveTo(tipX - wing * Math.cos(angle + 0.46), tipY - wing * Math.sin(angle + 0.46));
     ctx.lineTo(tipX, tipY);
     ctx.lineTo(tipX - wing * Math.cos(angle - 0.46), tipY - wing * Math.sin(angle - 0.46));
-    ctx.stroke();
-    ctx.restore();
   }
 
   function drawSolarPhotosphere(ctx, x, y, r, identity, alpha, time) {
@@ -3224,15 +4415,14 @@
     const rad = r * (active ? 1.14 : 0.96);
     const tint = active ? "#fff8e8" : (color || rgba(patina.bright, 0.84));
 
-    // 1. Ethereal soft photonic halo
-    const halo = ctx.createRadialGradient(0, 0, 0.5, 0, 0, rad * 1.65);
-    halo.addColorStop(0, rgba(patina.bright, active ? 0.34 : 0.20));
-    halo.addColorStop(0.55, rgba(patina.mid, active ? 0.12 : 0.06));
-    halo.addColorStop(1, "rgba(0, 0, 0, 0)");
-    ctx.fillStyle = halo;
-    ctx.beginPath();
-    ctx.arc(0, 0, rad * 1.65, 0, TAU);
-    ctx.fill();
+    // 1. Ethereal soft photonic halo (cached per patina & active state)
+    const halo = getHaloSprite(
+      `theme:${patina.id}:${active ? 1 : 0}`,
+      patina.bright, active ? 0.34 : 0.20,
+      0.55, patina.mid, active ? 0.12 : 0.06,
+    );
+    const haloR = rad * 1.65;
+    ctx.drawImage(halo, -haloR, -haloR, haloR * 2, haloR * 2);
 
     // 2. Razor-fine broken celestial coordinate crosshair filaments (sextant apsis intersection)
     const innerGap = Math.max(3.2, rad * 0.36);
@@ -3389,45 +4579,28 @@
     // 1. Back half of whisper-thin translucent rings / armillary hoops
     drawPlanetRings(ctx, radius, ringStyle, tilt, patina, active, true, secAlpha);
 
-    // 2. Cached 192x192 nocturnal-mineral & copperplate engraved celestial sphere
+    // 2. Cached nocturnal-mineral sphere + exact per-archetype rotated chiaroscuro sprite (zero per-frame clip/gradients)
     const sprite = getPlanetSurfaceCanvas(node.id, identity);
-    ctx.save();
-    ctx.beginPath();
-    ctx.arc(0, 0, radius, 0, TAU);
-    ctx.clip();
+    const drawSize = radius * 2 * PLANET_SPRITE_DRAW_SCALE;
+    const drawHalf = drawSize * 0.5;
+    ctx.drawImage(sprite, -drawHalf, -drawHalf, drawSize, drawSize);
 
-    // Deep space dark base so night hemisphere melts effortlessly into the void
-    ctx.fillStyle = "#050811";
-    ctx.fillRect(-radius, -radius, radius * 2, radius * 2);
-    ctx.drawImage(sprite, -radius, -radius, radius * 2, radius * 2);
-
-    // Subtle translucent ring shadow cast across planet surface at high magnification
+    // Subtle translucent ring shadow cast across planet surface at high magnification (exact circle-chord strip, no clip)
     if (ringStyle !== "none" && radius >= 15) {
       ctx.save();
       ctx.rotate(tilt);
       ctx.fillStyle = "rgba(3, 5, 12, 0.28)";
-      ctx.fillRect(-radius * 1.1, radius * 0.04, radius * 2.2, radius * 0.12);
+      ctx.beginPath();
+      ctx.arc(0, 0, radius, RING_SHADOW_A0, RING_SHADOW_A1);
+      ctx.arc(0, 0, radius, Math.PI - RING_SHADOW_A1, Math.PI - RING_SHADOW_A0);
+      ctx.closePath();
+      ctx.fill();
       ctx.restore();
     }
 
-    // Authentic astronomical chiaroscuro phase shading (lit gibbous/crescent limb faces the philosopher's star;
-    // dark night hemisphere sinks seamlessly into cosmic velvet — zero flat cartoon ball!)
-    const sunX = Math.cos(lightAngle) * radius * 0.56;
-    const sunY = Math.sin(lightAngle) * radius * 0.56;
-    const shadowGrad = ctx.createRadialGradient(sunX, sunY, radius * 0.18, 0, 0, radius * 1.32);
-    shadowGrad.addColorStop(0, "rgba(255, 250, 238, 0.16)");
-    shadowGrad.addColorStop(0.42, "rgba(0, 0, 0, 0)");
-    shadowGrad.addColorStop(0.72, "rgba(3, 5, 12, 0.72)");
-    shadowGrad.addColorStop(1, "rgba(2, 4, 10, 0.94)");
-    ctx.fillStyle = shadowGrad;
-    ctx.fillRect(-radius, -radius, radius * 2, radius * 2);
-
-    // Delicate atmospheric Fresnel sheen strictly on the star-facing edge
-    const limbGrad = ctx.createRadialGradient(sunX * 1.38, sunY * 1.38, radius * 0.04, sunX * 0.5, sunY * 0.5, radius * 0.85);
-    limbGrad.addColorStop(0, rgba(archetype.rimRgb, 0.42));
-    limbGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
-    ctx.fillStyle = limbGrad;
-    ctx.fillRect(-radius, -radius, radius * 2, radius * 2);
+    ctx.save();
+    ctx.rotate(lightAngle);
+    ctx.drawImage(getPlanetPhaseCanvas(archetype), -drawHalf, -drawHalf, drawSize, drawSize);
     ctx.restore();
 
     // 3. Directional sunlit crescent rim arc (NEVER a cartoon 360° opaque white border around the night side!)
@@ -3486,18 +4659,13 @@
     const rad = r * (active ? 1.16 : 0.96);
 
     if (kind === "volume") {
-      // Miniature Chiaroscuro Lunar Satellite (echoes parent Work globe — zero thick radio-button rings!)
-      const sx = Math.cos(lightAngle) * rad * 0.48;
-      const sy = Math.sin(lightAngle) * rad * 0.48;
-      const grad = ctx.createRadialGradient(sx, sy, 0.4, 0, 0, rad * 1.25);
-      grad.addColorStop(0, "#fdf6e8");
-      grad.addColorStop(0.40, rgba(patina.mid, 0.86));
-      grad.addColorStop(0.76, "#161b2a");
-      grad.addColorStop(1, "#050811");
-      ctx.fillStyle = grad;
-      ctx.beginPath();
-      ctx.arc(0, 0, rad, 0, TAU);
-      ctx.fill();
+      // Miniature Chiaroscuro Lunar Satellite (cached per patina, rotated to face parent Work globe)
+      const moon = getVolumeMoonSprite(patina);
+      const drawHalf = rad * VOLUME_MOON_DRAW_SCALE;
+      ctx.save();
+      ctx.rotate(lightAngle);
+      ctx.drawImage(moon, -drawHalf, -drawHalf, drawHalf * 2, drawHalf * 2);
+      ctx.restore();
 
       // Directional crescent lit edge facing the parent Work globe
       ctx.strokeStyle = active ? "#fff9ec" : rgba(patina.bright, 0.72);
@@ -3516,15 +4684,14 @@
         ctx.stroke();
       }
     } else {
-      // Precision Astronomical Star-Sight Node (replaces bulky CAD diamond square sticker!)
-      const halo = ctx.createRadialGradient(0, 0, 0.5, 0, 0, rad * 1.55);
-      halo.addColorStop(0, rgba(patina.bright, active ? 0.36 : 0.20));
-      halo.addColorStop(0.6, rgba(patina.accent, active ? 0.14 : 0.06));
-      halo.addColorStop(1, "rgba(0, 0, 0, 0)");
-      ctx.fillStyle = halo;
-      ctx.beginPath();
-      ctx.arc(0, 0, rad * 1.55, 0, TAU);
-      ctx.fill();
+      // Precision Astronomical Star-Sight Node (cached halo sprite per patina & active state)
+      const halo = getHaloSprite(
+        `sec:${patina.id}:${active ? 1 : 0}`,
+        patina.bright, active ? 0.36 : 0.20,
+        0.6, patina.accent, active ? 0.14 : 0.06,
+      );
+      const haloR = rad * 1.55;
+      ctx.drawImage(halo, -haloR, -haloR, haloR * 2, haloR * 2);
 
       // Broken precision concentric sighting ring + 4 diagonal engraved micrometer ticks
       const ringR = rad * 0.88;
@@ -3575,6 +4742,11 @@
      ========================================================================== */
 
   function createDynamicCanvas(canvas) {
+    const ctx = canvas.getContext("2d");
+    const edgeBatches = new Map();
+    const arrowBatches = new Map();
+    const minThemeRadiusByOwner = new Map();
+    const maxOuterRadiusByOwner = new Map();
     let dialAngle = 0;
     let reteAngle = 0;
     let subDialAngle = 0;
@@ -4061,85 +5233,89 @@
        Restrained, Scale-Aware Precision Relation Lines & Stardust Pulses
        ========================================================================== */
 
-    function drawEdgePath(ctx, segments, style, alpha, lineWidth, haloAlpha, haloWidth, useCoreIvory) {
+    function drawEdgePath(segments, style, alpha, lineWidth, haloAlpha, haloWidth, useCoreIvory, dashState) {
       if (!traceSegments(ctx, segments)) return;
       if (haloAlpha > 0.005) {
-        ctx.save();
+        if (dashState.current !== null) {
+          ctx.setLineDash([]);
+          dashState.current = null;
+        }
         ctx.strokeStyle = style.color;
         ctx.globalAlpha = haloAlpha;
         ctx.lineWidth = haloWidth;
-        ctx.lineCap = "round";
-        ctx.lineJoin = "round";
         ctx.stroke();
-        ctx.restore();
       }
-      ctx.save();
+      const nextDash = style.dash || null;
+      if (dashState.current !== nextDash) {
+        ctx.setLineDash(nextDash || []);
+        dashState.current = nextDash;
+      }
       ctx.strokeStyle = useCoreIvory ? "#f8ebd0" : style.color;
       ctx.globalAlpha = alpha;
       ctx.lineWidth = lineWidth;
-      ctx.lineCap = "round";
-      ctx.lineJoin = "round";
-      if (style.dash) ctx.setLineDash(style.dash);
       ctx.stroke();
-      ctx.restore();
     }
 
-    function drawStardustPulses(ctx, item, style, now, reducedMotion, scaleDamp) {
-      if (reducedMotion || !item.polyline || item.polyline.length < 2) return;
-      const pts = item.polyline;
-      const cum = new Float32Array(pts.length);
+    function drawStardustPulses(item, style, now, reducedMotion, scaleDamp) {
+      if (reducedMotion) return;
+      const pts = ensurePolyline(item);
+      if (!pts || pts.length < 2) return;
+      const cum = ensureCumScratch(pts.length);
+      cum[0] = 0;
       let total = 0;
       for (let i = 1; i < pts.length; i++) {
-        total += Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y);
+        const dx = pts[i].x - pts[i - 1].x;
+        const dy = pts[i].y - pts[i - 1].y;
+        total += Math.sqrt(dx * dx + dy * dy);
         cum[i] = total;
       }
       if (total < 32) return;
 
       const isSpoke = item.edge.kind === "work-section";
-      const alpha = (item.reveal ?? 1) * scaleDamp;
+      const alpha = Math.max(0, Math.min(1, (item.reveal ?? 1) * scaleDamp));
       const speed = isSpoke ? 46 : 68;
       const spacing = Math.max(170, Math.min(320, total * 0.65));
       const count = isSpoke ? 1 : Math.max(1, Math.min(2, Math.ceil(total / spacing)));
-      const phaseOffset = hash01(item.edge.id) * spacing;
+      const seeds = getEdgeSeeds(item.edge);
+      const phaseOffset = seeds.phase01 * spacing;
       const baseDist = ((now * 0.001 * speed + phaseOffset) % spacing);
+      const sprites = getSparkSprites();
 
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
+      ctx.globalAlpha = alpha;
 
       for (let k = 0; k < count; k++) {
         const head = baseDist + k * spacing;
         if (head > total) continue;
         const tailLen = Math.min(isSpoke ? 24 : 36, total * 0.24);
         const steps = 5;
-        for (let s = steps; s >= 0; s--) {
+        for (let s = steps - 1; s >= 0; s--) {
           const d = head - (s / steps) * tailLen;
           if (d < 0) continue;
           const pos = samplePointAtDistance(pts, cum, total, d);
           if (!pos) continue;
           const frac = 1 - s / steps;
-          const rad = (isSpoke ? 0.85 : 1.0) + frac * (isSpoke ? 1.2 : 1.7);
-          const grad = ctx.createRadialGradient(pos.x, pos.y, 0, pos.x, pos.y, rad * 2.2);
-          grad.addColorStop(0, `rgba(255, 248, 234, ${(0.76 * frac * frac * alpha).toFixed(3)})`);
-          grad.addColorStop(0.5, `rgba(240, 206, 142, ${(0.30 * frac * alpha).toFixed(3)})`);
-          grad.addColorStop(1, "rgba(240, 206, 142, 0)");
-          ctx.fillStyle = grad;
-          ctx.beginPath();
-          ctx.arc(pos.x, pos.y, rad * 2.2, 0, TAU);
-          ctx.fill();
+          const drawR = ((isSpoke ? 0.85 : 1.0) + frac * (isSpoke ? 1.2 : 1.7)) * 2.2;
+          ctx.drawImage(sprites[s], pos.x - drawR, pos.y - drawR, drawR * 2, drawR * 2);
         }
       }
 
       // Subtle delicate sparkling dust motes only on focused cross-person history arcs
       if (item.edge.kind === "history" && scaleDamp > 0.55) {
         const moteCount = Math.min(12, Math.floor(total / 48));
+        ctx.fillStyle = style.color;
         for (let m = 0; m < moteCount; m++) {
-          const seed = hash01(item.edge.id + ":" + m);
+          let seed = seeds.motes[m];
+          if (seed === undefined) {
+            seed = hash01(item.edge.id + ":" + m);
+            seeds.motes[m] = seed;
+          }
           const dist = ((seed * total + now * 0.009) % total);
           const pos = samplePointAtDistance(pts, cum, total, dist);
           if (!pos) continue;
           const jitter = (seed - 0.5) * 6.5;
           const twinkle = 0.35 + 0.65 * Math.sin(now * 0.0035 + seed * 31.4);
-          ctx.fillStyle = style.color;
           ctx.globalAlpha = 0.40 * twinkle * alpha;
           ctx.beginPath();
           ctx.arc(pos.x + jitter * 0.55, pos.y - jitter * 0.45, 0.7 + seed * 0.65, 0, TAU);
@@ -4157,6 +5333,7 @@
       accents = new Map(),
       pointer = null,
       graph,
+      workIndexById,
       leaderLines = [],
     } = {}) {
       const { width, height } = snapshot.size;
@@ -4180,7 +5357,6 @@
       }
 
       const timeSec = reducedMotion ? 0 : now * 0.001;
-      const ctx = canvas.getContext("2d");
       ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
       ctx.clearRect(0, 0, width, height);
 
@@ -4189,8 +5365,8 @@
 
       // 2. Hairline Orbits + 4-Cardinal Compass Ticks (Patina-matched per philosopher!)
       if (snapshot.orbits.length) {
-        const minThemeRadiusByOwner = new Map();
-        const maxOuterRadiusByOwner = new Map();
+        minThemeRadiusByOwner.clear();
+        maxOuterRadiusByOwner.clear();
         for (const orbit of snapshot.orbits) {
           if (orbit.depth === 1) {
             const prevMin = minThemeRadiusByOwner.get(orbit.nodeId);
@@ -4254,7 +5430,7 @@
       let reticleVisible = false;
       let alidadeSettling = false;
       let activeInstrument = null;
-      const nodeById = new Map(snapshot.nodes.map(node => [node.id, node]));
+      const nodeById = snapshot.nodeById ?? new Map(snapshot.nodes.map(node => [node.id, node]));
       let activeNode = explicitTarget ? nodeById.get(explicitTarget) : null;
 
       if (!activeNode && snapshot.sysAlpha > 0.45 && snapshot.visibleSystems.length) {
@@ -4296,7 +5472,7 @@
           const workNode = graph.nodes.get(workId);
           const personNode = graph.nodes.get(workNode.personId);
           const system = graph.systems.get(workNode.personId);
-          const workIndex = system.works.findIndex(w => w.id === workId);
+          const workIndex = workIndexById.get(workId) ?? 0;
           const personIdentity = getPersonIdentity(personNode.record, system);
           const workIdentity = getWorkIdentity(workNode.record, personNode.record, Math.max(0, workIndex));
           const satR = workOrbit.radius * snapshot.scale;
@@ -4355,12 +5531,20 @@
         alidadeOwner = null;
       }
 
-      // 4. Restrained, Scale-Aware Precision Edges (No More Blinding High-Zoom Beams!)
+      // 4. Restrained, Scale-Aware Precision Edges (Style-batched ambient strokes + single save/restore!)
       let hasEdgeFade = false;
       const focusedEdges = [];
       const dimAmbient = snapshot.hasFocus ? 0.42 : 1.0;
 
-      for (const item of snapshot.edges) {
+      edgeBatches.clear();
+      arrowBatches.clear();
+      ctx.save();
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      const dashState = { current: null };
+
+      for (let i = 0; i < snapshot.edges.length; i++) {
+        const item = snapshot.edges[i];
         if (item.fadeSegments && item.fadeAlpha > 0.01) hasEdgeFade = true;
         if (item.selected || item.highlighted) {
           focusedEdges.push(item);
@@ -4373,17 +5557,66 @@
         const lw = isSpoke ? 0.62 : isHistory ? 0.72 : 0.68;
         if (baseAlpha <= 0.01) continue;
         if (item.fadeSegments && item.fadeAlpha > 0.01) {
-          drawEdgePath(ctx, item.fadeSegments, style, baseAlpha * item.fadeAlpha, lw, 0, 0, false);
-          drawEdgePath(ctx, item.segments, style, baseAlpha * (1 - item.fadeAlpha * 0.5), lw, 0, 0, false);
-        } else {
-          drawEdgePath(ctx, item.segments, style, baseAlpha, lw, 0, 0, false);
+          drawEdgePath(item.fadeSegments, style, baseAlpha * item.fadeAlpha, lw, 0, 0, false, dashState);
+          drawEdgePath(item.segments, style, baseAlpha * (1 - item.fadeAlpha * 0.5), lw, 0, 0, false, dashState);
+        } else if (item.segments && item.segments.length) {
+          const qa = Math.round(baseAlpha * 200);
+          const key = `${style.color}|${lw}|${style.dash ? style.dash[0] : 0}|${qa}`;
+          let batch = edgeBatches.get(key);
+          if (!batch) {
+            batch = { color: style.color, lw, dash: style.dash || null, alpha: qa / 200, list: [] };
+            edgeBatches.set(key, batch);
+          }
+          batch.list.push(item.segments);
         }
-        drawArrowhead(ctx, item.arrow, style.color, baseAlpha, 0.8);
+        if (item.arrow?.show) {
+          const qa = Math.round(baseAlpha * 200);
+          const aKey = `${style.color}|${qa}`;
+          let aBatch = arrowBatches.get(aKey);
+          if (!aBatch) {
+            aBatch = { color: style.color, alpha: qa / 200, list: [] };
+            arrowBatches.set(aKey, aBatch);
+          }
+          aBatch.list.push(item.arrow);
+        }
+      }
+
+      for (const batch of edgeBatches.values()) {
+        if (dashState.current !== batch.dash) {
+          ctx.setLineDash(batch.dash || []);
+          dashState.current = batch.dash;
+        }
+        ctx.strokeStyle = batch.color;
+        ctx.globalAlpha = batch.alpha;
+        ctx.lineWidth = batch.lw;
+        ctx.beginPath();
+        for (let i = 0; i < batch.list.length; i++) {
+          appendSegments(ctx, batch.list[i]);
+        }
+        ctx.stroke();
+      }
+
+      if (arrowBatches.size) {
+        if (dashState.current !== null) {
+          ctx.setLineDash([]);
+          dashState.current = null;
+        }
+        ctx.lineWidth = 0.8;
+        for (const aBatch of arrowBatches.values()) {
+          ctx.strokeStyle = aBatch.color;
+          ctx.globalAlpha = aBatch.alpha;
+          ctx.beginPath();
+          for (let i = 0; i < aBatch.list.length; i++) {
+            appendArrowhead(ctx, aBatch.list[i]);
+          }
+          ctx.stroke();
+        }
       }
 
       // Focused edges: disciplined, crisp optical hierarchy by kind & zoom level
       const deepCalm = 1 - 0.30 * (snapshot.secAlpha ?? 0);
-      for (const item of focusedEdges) {
+      for (let i = 0; i < focusedEdges.length; i++) {
+        const item = focusedEdges[i];
         const style = lineStyles[item.edge.kind === "history" ? item.edge.type : item.edge.kind] ?? lineStyles.承接;
         const rev = item.reveal ?? 1;
         const isSpoke = item.edge.kind === "work-section";
@@ -4397,21 +5630,18 @@
         let useIvory;
 
         if (isSpoke) {
-          // Work->Section spoke: refined fine gold drafting line, never a thick laser!
           lineW = isExplicit ? 1.05 : 0.78;
           alpha = (isExplicit ? 0.78 : 0.44) * rev;
           haloAlpha = (isExplicit ? 0.14 : 0.05) * rev;
           haloW = isExplicit ? 2.8 : 1.8;
           useIvory = false;
         } else if (isHistory) {
-          // Cross-person history edge: luminous, delicate filament calibrated smoothly for both 5.4x and 66x
           lineW = isExplicit ? 1.38 : 1.15;
           alpha = (isExplicit ? 0.92 : 0.76) * rev * (isExplicit ? 1 : deepCalm);
           haloAlpha = (isExplicit ? 0.18 : 0.12) * rev * deepCalm;
           haloW = isExplicit ? 4.0 : 3.0;
           useIvory = isExplicit;
         } else {
-          // Internal theme-work / theme-relation
           lineW = isExplicit ? 1.15 : 0.92;
           alpha = (isExplicit ? 0.78 : 0.56) * rev * deepCalm;
           haloAlpha = (isExplicit ? 0.12 : 0.07) * rev * deepCalm;
@@ -4420,14 +5650,36 @@
         }
 
         if (item.fadeSegments && item.fadeAlpha > 0.01) {
-          drawEdgePath(ctx, item.fadeSegments, style, alpha * item.fadeAlpha * 0.5, lineW * 0.85, 0, 0, false);
+          drawEdgePath(item.fadeSegments, style, alpha * item.fadeAlpha * 0.5, lineW * 0.85, 0, 0, false, dashState);
         }
-        drawEdgePath(ctx, item.segments, style, alpha, lineW, haloAlpha, haloW, useIvory);
-        drawArrowhead(ctx, item.arrow, useIvory ? "#f8ebd0" : style.color, alpha, Math.max(1.0, lineW));
+        drawEdgePath(item.segments, style, alpha, lineW, haloAlpha, haloW, useIvory, dashState);
+        if (item.arrow?.show) {
+          if (dashState.current !== null) {
+            ctx.setLineDash([]);
+            dashState.current = null;
+          }
+          ctx.strokeStyle = useIvory ? "#f8ebd0" : style.color;
+          ctx.globalAlpha = alpha;
+          ctx.lineWidth = Math.max(1.0, lineW);
+          ctx.beginPath();
+          appendArrowhead(ctx, item.arrow);
+          ctx.stroke();
+        }
+      }
+      ctx.restore();
 
-        // Gentle restrained stardust pulse only on history edges or explicitly focused spokes
-        if (isHistory || (isSpoke && isExplicit)) {
-          drawStardustPulses(ctx, item, style, now, reducedMotion, isHistory ? deepCalm : 0.72);
+      let hasActivePulses = false;
+      if (!reducedMotion && focusedEdges.length) {
+        for (let i = 0; i < focusedEdges.length; i++) {
+          const item = focusedEdges[i];
+          const isSpoke = item.edge.kind === "work-section";
+          const isHistory = item.edge.kind === "history";
+          const isExplicit = item.selected || item.hovered;
+          if (isHistory || (isSpoke && isExplicit)) {
+            hasActivePulses = true;
+            const style = lineStyles[isHistory ? item.edge.type : item.edge.kind] ?? lineStyles.承接;
+            drawStardustPulses(item, style, now, reducedMotion, isHistory ? deepCalm : 0.72);
+          }
         }
       }
 
@@ -4506,8 +5758,8 @@
           const r = (9.2 + 2.6 * snapshot.sysAlpha) * (0.68 + 0.32 * reveal) * compact;
           drawFacetedThemeCrystal(ctx, x, y, r, accent?.color ?? node.record.color, personIdentity.patina, alpha, active);
         } else if (node.kind === "work") {
-          const workIndex = system.works.findIndex(w => w.id === node.id);
-          const workIdentity = getWorkIdentity(node.record, personNode.record, Math.max(0, workIndex));
+          const workIndex = workIndexById.get(node.id) ?? 0;
+          const workIdentity = getWorkIdentity(node.record, personNode.record, workIndex);
           const sections = system.sectionsByWork.get(node.id);
           const compact = node.systemRadius < 110 ? Math.max(0.54, node.systemRadius / 110) : 1;
           const baseR = node.maturity === "deep" ? 11.4 : node.maturity === "guided" ? 9.0 : 7.4;
@@ -4530,7 +5782,8 @@
       }
 
       return {
-        animating: (astrolabeActive && reticleVisible) || alidadeSettling || hasEdgeFade || (!reducedMotion && focusedEdges.length > 0),
+        animating: (astrolabeActive && reticleVisible) || alidadeSettling || hasEdgeFade || hasActivePulses,
+        hasEdgeFade,
         activeInstrument,
       };
     }
@@ -4550,6 +5803,25 @@
     const cosmosWebGL = createCosmosWebGL(skyStatic, graph.data.nebulaAtlas, invalidate);
     const dynamicLayer = createDynamicCanvas(skyDynamic);
     const starBuffer = new Float32Array(MAX_STARS * INSTANCE_STRIDE);
+
+    const workIndexById = new Map();
+    const warmupQueue = [];
+    const labelWarmupQueue = [];
+    const landmarkSet = new Set(graph.data.layouts.history.landmarkIds);
+    for (const system of graph.systems.values()) {
+      const priority = landmarkSet.has(system.root.id) ? 0 : 1;
+      for (let i = 0; i < system.works.length; i++) {
+        const workNode = system.works[i];
+        workIndexById.set(workNode.id, i);
+        warmupQueue.push({ work: workNode.record, person: system.root.record, index: i, priority });
+        labelWarmupQueue.push({ node: workNode, priority });
+      }
+      for (let i = 0; i < system.themes.length; i++) {
+        labelWarmupQueue.push({ node: system.themes[i], priority });
+      }
+    }
+    warmupQueue.sort((a, b) => a.priority - b.priority);
+    labelWarmupQueue.sort((a, b) => a.priority - b.priority);
 
     const participants = new Map(graph.data.nebulae.map(band => {
       const rgb = [1, 3, 5].map(i => parseInt(band.color.slice(i, i + 2), 16));
@@ -4596,13 +5868,29 @@
     const beyond = dom("div", "chart-beyond");
     const whisper = dom("div", "sky-whisper");
     whisper.setAttribute("aria-hidden", "true");
+    const whisperMeta = dom("div", "whisper-meta");
+    const whisperTitle = dom("div", "whisper-title");
+    const whisperExcerpt = dom("p", "whisper-excerpt");
+    whisper.append(whisperMeta, whisperTitle, whisperExcerpt);
     viewport.append(zones, stars, beyond, whisper);
 
     let lastSnapshot = null;
+    let lastDrawOptions = null;
     let hoveredEdgeId = null;
     let pointerPos = null;
     let lastLeaderLines = [];
+    let syncFrameId = 0;
+    let viewportBox = null;
     const phaseById = new Map();
+
+    function refreshViewportBox() {
+      viewportBox = viewport.getBoundingClientRect();
+    }
+    if (typeof ResizeObserver !== "undefined") {
+      new ResizeObserver(refreshViewportBox).observe(viewport);
+    }
+    window.addEventListener("scroll", refreshViewportBox, { passive: true });
+    window.addEventListener("resize", refreshViewportBox, { passive: true });
 
     function phaseFor(id) {
       let p = phaseById.get(id);
@@ -4614,15 +5902,23 @@
     }
 
     function localPoint(event) {
-      const box = viewport.getBoundingClientRect();
-      return { x: event.clientX - box.left, y: event.clientY - box.top };
+      if (!viewportBox) refreshViewportBox();
+      return { x: event.clientX - viewportBox.left, y: event.clientY - viewportBox.top };
     }
 
-    viewport.addEventListener("pointermove", event => {
-      const point = localPoint(event);
-      pointerPos = event.pointerType === "touch" ? null : point;
+    let pointerRaf = 0;
+    let pendingPointer = null;
+
+    function flushPointerMove() {
+      pointerRaf = 0;
+      const queued = pendingPointer;
+      pendingPointer = null;
+      if (!queued) return;
+      const { point, pointerType, onButton, dragging } = queued;
+      pointerPos = pointerType === "touch" ? null : point;
       onPointer?.(pointerPos);
-      if (event.target.closest("button")) {
+      if (dragging) return;
+      if (onButton) {
         if (hoveredEdgeId) {
           hoveredEdgeId = null;
           viewport.classList.remove("is-edge-hover");
@@ -4637,9 +5933,24 @@
         viewport.classList.toggle("is-edge-hover", Boolean(nextId));
         onHover(nextId);
       }
+    }
+
+    viewport.addEventListener("pointermove", event => {
+      pendingPointer = {
+        point: localPoint(event),
+        pointerType: event.pointerType,
+        onButton: Boolean(event.target.closest("button")),
+        dragging: Boolean(event.buttons & 1),
+      };
+      if (!pointerRaf) pointerRaf = requestAnimationFrame(flushPointerMove);
     });
 
     viewport.addEventListener("pointerleave", () => {
+      pendingPointer = null;
+      if (pointerRaf) {
+        cancelAnimationFrame(pointerRaf);
+        pointerRaf = 0;
+      }
       pointerPos = null;
       onPointer?.(null);
       if (hoveredEdgeId) {
@@ -4668,10 +5979,12 @@
     const zoneElements = new Map();
     const remoteElements = new Map();
 
-    // Re-measure all label widths once webfonts (Noto Serif SC / Cormorant Garamond) finish loading!
+    // Re-measure all label widths & cached curved inscriptions once webfonts finish loading!
     if (document.fonts?.ready) {
       document.fonts.ready.then(() => {
         labelCache.clear();
+        curvedTextCache.clear();
+        for (const entry of nodePool.values()) entry.subWidth = null;
         invalidate();
       });
     }
@@ -4687,7 +6000,8 @@
     }
 
     function displayLabel(node, level = 0) {
-      const cacheKey = `${node.id}:${level}`;
+      const bucket = node.kind === "person" ? (level >= 1 ? 1 : 0) : node.kind === "work" ? (level === 2 ? 2 : 0) : 0;
+      const cacheKey = `${node.id}:${bucket}`;
       let cached = labelCache.get(cacheKey);
       if (cached) return cached;
 
@@ -4836,8 +6150,8 @@
           const rad = active ? 25 : 17;
           push(x, y, rad, rgb[0], rgb[1], rgb[2], (active ? 0.64 : 0.34) * vis, 0, phase, 2.0);
         } else if (node.kind === "work") {
-          const workIndex = system.works.findIndex(w => w.id === node.id);
-          const workIdentity = getWorkIdentity(node.record, personNode.record, Math.max(0, workIndex));
+          const workIndex = workIndexById.get(node.id) ?? 0;
+          const workIdentity = getWorkIdentity(node.record, personNode.record, workIndex);
           const [ar, ag, ab] = workIdentity.archetype.aura;
           const isDeep = node.maturity === "deep";
           const secBoost = snapshot.secAlpha ?? 0;
@@ -4856,7 +6170,7 @@
       return count;
     }
 
-    function makeNodeEntry(node) {
+    function makeNodeEntry(node, level, deferLabel, fragment) {
       const button = dom("button", "star-node star-" + node.kind);
       button.type = "button";
       button.dataset.nodeId = node.id;
@@ -4866,13 +6180,16 @@
 
       const owner = graph.nodes.get(node.personId).label;
       button.setAttribute("aria-label", node.depth ? `${owner} · ${nodeLabels[node.kind]} · ${node.label}` : node.label);
-      const tone = nodeColor(node);
-      button.style.setProperty("--tone", tone);
+      button.style.setProperty("--tone", nodeColor(node));
 
       const label = dom("span", "star-label");
       label.setAttribute("aria-hidden", "true");
       const caption = dom("span", "star-name");
-      caption.textContent = displayLabel(node, 0).text;
+      let initialText = "";
+      if (!deferLabel) {
+        initialText = displayLabel(node, level).text;
+        caption.textContent = initialText;
+      }
       label.append(caption);
 
       let sub = null;
@@ -4912,16 +6229,18 @@
       button.addEventListener("pointerleave", () => onHover(null));
       button.addEventListener("focus", () => onFocusNode?.(node.id));
       button.addEventListener("blur", () => onFocusNode?.(null));
-      stars.append(button);
+      fragment.append(button);
       return {
         button,
         label,
         caption,
         sub,
+        subWidth: null,
         visible: true,
-        lastText: caption.textContent,
+        lastSeen: 0,
+        lastText: initialText,
         lastTransform: "",
-        lastSize: "",
+        lastDiameter: 0,
         lastOpacity: "",
         lastPointer: "",
         lastPicked: false,
@@ -4930,26 +6249,30 @@
         lastHasLabel: false,
         lastShowSub: false,
         lastGlow: "",
-        lastLx: "",
-        lastLy: "",
+        lastLabelTransform: "",
       };
     }
 
     function syncNodes(snapshot) {
-      const activeIds = new Set();
+      syncFrameId++;
       const { focus } = snapshot.nebulaBlend;
       const showPersonSubScale = snapshot.sysAlpha > 0.55;
       const showWorkSubScale = snapshot.secAlpha > 0.52;
+      let newFragment = null;
 
-      for (const node of snapshot.nodes) {
-        activeIds.add(node.id);
+      for (let i = 0; i < snapshot.nodes.length; i++) {
+        const node = snapshot.nodes[i];
+        const reveal = node.reveal ?? 1;
+        const active = node.selected || node.hovered || node.highlighted;
+        const deferLabel = reveal < 0.45 && !active;
+
         let entry = nodePool.get(node.id);
         if (!entry) {
-          entry = makeNodeEntry(node);
-        } else {
-          nodePool.delete(node.id);
+          if (!newFragment) newFragment = document.createDocumentFragment();
+          entry = makeNodeEntry(node, snapshot.level, deferLabel, newFragment);
+          nodePool.set(node.id, entry);
         }
-        nodePool.set(node.id, entry);
+        entry.lastSeen = syncFrameId;
 
         const { button, caption } = entry;
         if (!entry.visible) {
@@ -4958,36 +6281,42 @@
           entry.visible = true;
         }
 
-        const meta = displayLabel(node, snapshot.level);
-        if (meta.text !== entry.lastText) {
-          caption.textContent = meta.text;
-          entry.lastText = meta.text;
+        if (!deferLabel) {
+          const meta = displayLabel(node, snapshot.level);
+          if (meta.text !== entry.lastText) {
+            caption.textContent = meta.text;
+            entry.lastText = meta.text;
+          }
         }
 
-        const transform = `translate3d(${node.screen.x.toFixed(2)}px, ${node.screen.y.toFixed(2)}px, 0) translate(-50%, -50%)`;
+        const rawDiameter = Math.round(computeHitDiameter(node, snapshot));
+        const inTransition = (snapshot.sysAlpha > 0.01 && snapshot.sysAlpha < 0.99)
+          || (snapshot.secAlpha > 0.01 && snapshot.secAlpha < 0.99);
+        const diameter = !entry.lastDiameter || !inTransition || Math.abs(rawDiameter - entry.lastDiameter) >= 4
+          ? rawDiameter
+          : entry.lastDiameter;
+        if (diameter !== entry.lastDiameter) {
+          const sizeStr = diameter + "px";
+          button.style.width = sizeStr;
+          button.style.height = sizeStr;
+          entry.lastDiameter = diameter;
+        }
+
+        const half = diameter * 0.5;
+        const transform = `translate3d(${(node.screen.x - half).toFixed(2)}px, ${(node.screen.y - half).toFixed(2)}px, 0)`;
         if (transform !== entry.lastTransform) {
           button.style.transform = transform;
           entry.lastTransform = transform;
         }
 
-        const diameter = Math.round(computeHitDiameter(node, snapshot));
-        const sizeStr = diameter + "px";
-        if (sizeStr !== entry.lastSize) {
-          button.style.width = sizeStr;
-          button.style.height = sizeStr;
-          entry.lastSize = sizeStr;
-        }
-
-        const reveal = node.reveal ?? 1;
         const accent = accents.get(node.id);
-        const glow = accent && (node.kind === "theme" || snapshot.nebulaAlpha > 0.02) ? accent.color : "";
+        const glow = node.kind === "theme" && accent ? accent.color : "";
         if (entry.lastGlow !== glow) {
           button.style.setProperty("--nebula", glow);
           button.classList.toggle("in-nebula", Boolean(glow));
           entry.lastGlow = glow;
         }
 
-        const active = node.selected || node.hovered || node.highlighted;
         const related = accents.get(node.personId)?.total ?? 0;
         const nebDim = active ? 0 : Math.max(0, focus - related);
         const focusDim = snapshot.hasFocus && !active && snapshot.level === 0 ? 0.34 : 1;
@@ -5033,8 +6362,10 @@
         }
       }
 
-      for (const [id, entry] of nodePool) {
-        if (activeIds.has(id)) continue;
+      if (newFragment) stars.append(newFragment);
+
+      for (const entry of nodePool.values()) {
+        if (entry.lastSeen === syncFrameId) continue;
         if (entry.visible) {
           if (document.activeElement === entry.button) entry.button.blur();
           entry.button.hidden = true;
@@ -5048,9 +6379,15 @@
       }
 
       if (nodePool.size > NODE_CACHE_LIMIT) {
+        const stale = [];
         for (const [id, entry] of nodePool) {
-          if (nodePool.size <= NODE_CACHE_LIMIT) break;
-          if (activeIds.has(id) || document.activeElement === entry.button) continue;
+          if (entry.lastSeen === syncFrameId || document.activeElement === entry.button) continue;
+          stale.push([id, entry]);
+        }
+        stale.sort((a, b) => a[1].lastSeen - b[1].lastSeen);
+        const excess = nodePool.size - NODE_CACHE_LIMIT;
+        for (let i = 0; i < excess && i < stale.length; i++) {
+          const [id, entry] = stale[i];
           entry.button.remove();
           nodePool.delete(id);
           labelMemory.delete(id);
@@ -5058,19 +6395,23 @@
       }
     }
 
+    const grid = new Map();
     function labelNodes(snapshot, preOccupied, activeInstrument) {
-      const grid = new Map();
+      grid.clear();
       const leaders = [];
       const now = snapshot.now ?? performance.now();
+      let labelsSettling = false;
 
-      function insertBox(box) {
-        const minX = Math.floor((box.left - 5) / GRID_CELL);
-        const maxX = Math.floor((box.right + 5) / GRID_CELL);
-        const minY = Math.floor((box.top - 4) / GRID_CELL);
-        const maxY = Math.floor((box.bottom + 4) / GRID_CELL);
+      function insertRect(left, right, top, bottom) {
+        const box = { left, right, top, bottom };
+        const minX = Math.floor((left - 5) / GRID_CELL);
+        const maxX = Math.floor((right + 5) / GRID_CELL);
+        const minY = Math.floor((top - 4) / GRID_CELL);
+        const maxY = Math.floor((bottom + 4) / GRID_CELL);
         for (let gx = minX; gx <= maxX; gx++) {
+          const base = gx * 65536;
           for (let gy = minY; gy <= maxY; gy++) {
-            const key = gx * 65536 + gy;
+            const key = base + gy;
             let bucket = grid.get(key);
             if (!bucket) {
               bucket = [];
@@ -5081,28 +6422,36 @@
         }
       }
 
-      function overlaps(box) {
-        const minX = Math.floor((box.left - 5) / GRID_CELL);
-        const maxX = Math.floor((box.right + 5) / GRID_CELL);
-        const minY = Math.floor((box.top - 4) / GRID_CELL);
-        const maxY = Math.floor((box.bottom + 4) / GRID_CELL);
+      function overlapsRect(left, right, top, bottom) {
+        const rPad = right + 5;
+        const bPad = bottom + 4;
+        const minX = Math.floor((left - 5) / GRID_CELL);
+        const maxX = Math.floor(rPad / GRID_CELL);
+        const minY = Math.floor((top - 4) / GRID_CELL);
+        const maxY = Math.floor(bPad / GRID_CELL);
         for (let gx = minX; gx <= maxX; gx++) {
+          const base = gx * 65536;
           for (let gy = minY; gy <= maxY; gy++) {
-            const bucket = grid.get(gx * 65536 + gy);
+            const bucket = grid.get(base + gy);
             if (!bucket) continue;
-            for (const other of bucket) {
-              if (other.left < box.right + 5 && other.right + 5 > box.left
-                && other.top < box.bottom + 4 && other.bottom + 4 > box.top) return true;
+            for (let i = 0; i < bucket.length; i++) {
+              const other = bucket[i];
+              if (other.left < rPad && other.right + 5 > left
+                && other.top < bPad && other.bottom + 4 > top) return true;
             }
           }
         }
         return false;
       }
 
-      for (const box of preOccupied) insertBox(box);
+      for (let i = 0; i < preOccupied.length; i++) {
+        const box = preOccupied[i];
+        insertRect(box.left, box.right, box.top, box.bottom);
+      }
 
       // Reserve celestial cores (including planetary ring extents & Level-2 moons) so captions NEVER overlap bodies!
-      for (const node of snapshot.nodes) {
+      for (let i = 0; i < snapshot.nodes.length; i++) {
+        const node = snapshot.nodes[i];
         if ((node.reveal ?? 1) < 0.35) continue;
         const { x, y } = node.screen;
         let rx;
@@ -5123,42 +6472,47 @@
           rx = 12;
           ry = 12;
         }
-        insertBox({ left: x - rx, right: x + rx, top: y - ry, bottom: y + ry });
+        insertRect(x - rx, x + rx, y - ry, y + ry);
       }
 
       // Reserve focused history edge middle corridor so work titles stay clear of glowing stardust beams
-      for (const item of snapshot.edges) {
-        if ((item.selected || item.highlighted) && item.edge.kind === "history" && item.polyline?.length >= 5) {
-          const pts = item.polyline;
-          const start = Math.floor(pts.length * 0.26);
-          const end = Math.ceil(pts.length * 0.74);
-          const step = Math.max(1, Math.floor((end - start) / 5));
-          for (let i = start; i <= end; i += step) {
-            const p = pts[i];
-            insertBox({ left: p.x - 8, right: p.x + 8, top: p.y - 7, bottom: p.y + 7 });
+      for (let e = 0; e < snapshot.edges.length; e++) {
+        const item = snapshot.edges[e];
+        if ((item.selected || item.highlighted) && item.edge.kind === "history") {
+          const pts = ensurePolyline(item);
+          if (pts && pts.length >= 5) {
+            const start = Math.floor(pts.length * 0.26);
+            const end = Math.ceil(pts.length * 0.74);
+            const step = Math.max(1, Math.floor((end - start) / 5));
+            for (let i = start; i <= end; i += step) {
+              const p = pts[i];
+              insertRect(p.x - 8, p.x + 8, p.y - 7, p.y + 7);
+            }
           }
         }
       }
 
-      const labelBounds = {
-        left: snapshot.area.left + 8,
-        right: snapshot.area.right - 8,
-        top: snapshot.area.top + 6,
-        bottom: snapshot.area.bottom - (snapshot.level === 0 ? 18 : 8),
-      };
+      const boundLeft = snapshot.area.left + 8;
+      const boundRight = snapshot.area.right - 8;
+      const boundTop = snapshot.area.top + 6;
+      const boundBottom = snapshot.area.bottom - (snapshot.level === 0 ? 18 : 8);
 
-      const nodeById = new Map(snapshot.nodes.map(n => [n.id, n]));
+      const nodeById = snapshot.nodeById ?? new Map(snapshot.nodes.map(n => [n.id, n]));
 
-      const priority = node => (node.selected ? 56 : 0)
-        + (node.hovered ? 48 : 0)
-        + (node.highlighted && node.kind === "person" ? 44 : 0)
-        + (node.kind === "person" && snapshot.level >= 1 ? 38 : 0)
-        + (node.kind === "work" && snapshot.level === 2 && activeInstrument?.ownerId === node.id ? 46 : 0)
-        + (node.highlighted ? 22 : 0)
-        + (node.kind === "person" ? (node.landmark ? 12 : 5) : node.depth === snapshot.level ? 9 : 3);
-      const ordered = [...snapshot.nodes].sort((a, b) => priority(b) - priority(a));
+      const ranked = snapshot.nodes.map(node => ({
+        node,
+        score: (node.selected ? 56 : 0)
+          + (node.hovered ? 48 : 0)
+          + (node.highlighted && node.kind === "person" ? 44 : 0)
+          + (node.kind === "person" && snapshot.level >= 1 ? 38 : 0)
+          + (node.kind === "work" && snapshot.level === 2 && activeInstrument?.ownerId === node.id ? 46 : 0)
+          + (node.highlighted ? 22 : 0)
+          + (node.kind === "person" ? (node.landmark ? 12 : 5) : node.depth === snapshot.level ? 9 : 3),
+      }));
+      ranked.sort((a, b) => b.score - a.score);
 
-      for (const node of ordered) {
+      for (let rIdx = 0; rIdx < ranked.length; rIdx++) {
+        const node = ranked[rIdx].node;
         const entry = nodePool.get(node.id);
         if (!entry) continue;
         const { button } = entry;
@@ -5177,13 +6531,20 @@
         }
 
         const meta = displayLabel(node, snapshot.level);
+        if (meta.text !== entry.lastText) {
+          entry.caption.textContent = meta.text;
+          entry.lastText = meta.text;
+        }
         const hasSub = entry.lastShowSub;
         let subW = 0;
         if (hasSub && entry.sub) {
-          const subFont = node.depth === 2
-            ? '400 10.5px "Noto Serif SC", "Source Han Serif SC", Georgia, serif'
-            : 'italic 10.5px "Cormorant Garamond", Georgia, serif';
-          subW = measureLinePx(entry.sub.textContent, subFont, 0.45) + 12;
+          if (entry.subWidth === null) {
+            const subFont = node.depth === 2
+              ? '400 10.5px "Noto Serif SC", "Source Han Serif SC", Georgia, serif'
+              : 'italic 10.5px "Cormorant Garamond", Georgia, serif';
+            entry.subWidth = measureLinePx(entry.sub.textContent, subFont, 0.45) + 12;
+          }
+          subW = entry.subWidth;
         }
         const width = Math.max(meta.width, subW);
         const height = meta.height + (hasSub ? 15 : 0);
@@ -5290,39 +6651,55 @@
 
         // Smooth temporal hysteresis: keep previous slot sticky during slow orbit if still valid!
         const mem = labelMemory.get(node.id);
-        const orderedCandidates = [...candidates];
+        const halfW = width * 0.5;
+        let stickyIdx = -1;
         if (mem) {
-          const idx = orderedCandidates.findIndex(c => c[0] === mem.slotKey);
-          if (idx > 0) {
-            orderedCandidates.unshift(...orderedCandidates.splice(idx, 1));
+          for (let c = 0; c < candidates.length; c++) {
+            if (candidates[c][0] === mem.slotKey) {
+              stickyIdx = c;
+              break;
+            }
           }
         }
 
         let placed = null;
-        for (const [slotKey, lx, ly, needsLeader] of orderedCandidates) {
-          const box = {
-            left: x + lx - width / 2,
-            right: x + lx + width / 2,
-            top: y + ly,
-            bottom: y + ly + height,
-          };
-          if (inside({ x: box.left, y: box.top }, labelBounds)
-            && inside({ x: box.right, y: box.bottom }, labelBounds)
-            && !overlaps(box)) {
-            placed = { slotKey, lx, ly, box, needsLeader };
-            break;
+        const tryCandidate = cand => {
+          const lx = cand[1];
+          const ly = cand[2];
+          const left = x + lx - halfW;
+          const right = x + lx + halfW;
+          const top = y + ly;
+          const bottom = top + height;
+          if (left >= boundLeft && right <= boundRight && top >= boundTop && bottom <= boundBottom
+            && !overlapsRect(left, right, top, bottom)) {
+            placed = { slotKey: cand[0], lx, ly, left, right, top, bottom, needsLeader: cand[3] };
+            return true;
+          }
+          return false;
+        };
+
+        if (stickyIdx >= 0) tryCandidate(candidates[stickyIdx]);
+        if (!placed) {
+          for (let c = 0; c < candidates.length; c++) {
+            if (c === stickyIdx) continue;
+            if (tryCandidate(candidates[c])) break;
           }
         }
 
         if (!placed && (isExpandedHeroPerson || isHeroWork || (node.highlighted && node.kind === "person") || (node.highlighted && node.kind === "work" && snapshot.level === 1))) {
-          const [slotKey, lx, ly, needsLeader] = candidates[0];
-          const box = {
-            left: x + lx - width / 2,
-            right: x + lx + width / 2,
+          const cand = candidates[0];
+          const lx = cand[1];
+          const ly = cand[2];
+          placed = {
+            slotKey: cand[0],
+            lx,
+            ly,
+            left: x + lx - halfW,
+            right: x + lx + halfW,
             top: y + ly,
             bottom: y + ly + height,
+            needsLeader: cand[3],
           };
-          placed = { slotKey, lx, ly, box, needsLeader };
         }
 
         if (placed) {
@@ -5332,24 +6709,34 @@
           if (mem && mem.slotKey === placed.slotKey) {
             finalLx = mem.lx + (placed.lx - mem.lx) * 0.35;
             finalLy = mem.ly + (placed.ly - mem.ly) * 0.35;
+            if (Math.abs(placed.lx - finalLx) > 0.05 || Math.abs(placed.ly - finalLy) > 0.05) {
+              labelsSettling = true;
+            } else {
+              finalLx = placed.lx;
+              finalLy = placed.ly;
+            }
+            mem.lx = finalLx;
+            mem.ly = finalLy;
+            mem.switchedAt = now;
+          } else if (mem) {
+            mem.slotKey = placed.slotKey;
+            mem.lx = finalLx;
+            mem.ly = finalLy;
+            mem.switchedAt = now;
+          } else {
+            labelMemory.set(node.id, { slotKey: placed.slotKey, lx: finalLx, ly: finalLy, switchedAt: now });
           }
-          labelMemory.set(node.id, { slotKey: placed.slotKey, lx: finalLx, ly: finalLy, switchedAt: now });
 
           if (!entry.lastHasLabel) {
             button.classList.add("has-label");
             entry.lastHasLabel = true;
           }
-          const lxStr = finalLx.toFixed(1) + "px";
-          const lyStr = finalLy.toFixed(1) + "px";
-          if (lxStr !== entry.lastLx) {
-            button.style.setProperty("--lx", lxStr);
-            entry.lastLx = lxStr;
+          const labelTransform = `translate(calc(-50% + ${finalLx.toFixed(1)}px), ${finalLy.toFixed(1)}px)`;
+          if (labelTransform !== entry.lastLabelTransform) {
+            entry.label.style.transform = labelTransform;
+            entry.lastLabelTransform = labelTransform;
           }
-          if (lyStr !== entry.lastLy) {
-            button.style.setProperty("--ly", lyStr);
-            entry.lastLy = lyStr;
-          }
-          insertBox(placed.box);
+          insertRect(placed.left, placed.right, placed.top, placed.bottom);
 
           // Emit whisper-thin leader line anchored precisely to the nearest point on the label's bounding box!
           if (placed.needsLeader) {
@@ -5380,24 +6767,21 @@
           }
           if (node.selected || node.hovered) {
             const [, fallbackLx, fallbackLy] = candidates[0];
-            const lxStr = fallbackLx.toFixed(1) + "px";
-            const lyStr = fallbackLy.toFixed(1) + "px";
-            if (lxStr !== entry.lastLx) {
-              button.style.setProperty("--lx", lxStr);
-              entry.lastLx = lxStr;
-            }
-            if (lyStr !== entry.lastLy) {
-              button.style.setProperty("--ly", lyStr);
-              entry.lastLy = lyStr;
+            const labelTransform = `translate(calc(-50% + ${fallbackLx.toFixed(1)}px), ${fallbackLy.toFixed(1)}px)`;
+            if (labelTransform !== entry.lastLabelTransform) {
+              entry.label.style.transform = labelTransform;
+              entry.lastLabelTransform = labelTransform;
             }
           }
         }
       }
 
       lastLeaderLines = leaders;
+      return labelsSettling;
     }
 
     let lastWhisperKey = "";
+    let lastWhisperTransform = "";
     function updateWhisper(snapshot) {
       const hoveredId = snapshot.hovered;
       if (!hoveredId || !pointerPos || hoveredId === snapshot.selected) {
@@ -5415,10 +6799,12 @@
 
       const node = graph.nodes.get(hoveredId);
       if (node) {
-        const snapNode = snapshot.nodes.find(n => n.id === hoveredId);
+        const snapNode = snapshot.nodeById ? snapshot.nodeById.get(hoveredId) : snapshot.nodes.find(n => n.id === hoveredId);
         if (!snapNode) {
-          whisper.dataset.visible = "false";
-          lastWhisperKey = "";
+          if (lastWhisperKey) {
+            whisper.dataset.visible = "false";
+            lastWhisperKey = "";
+          }
           return;
         }
         anchor = { x: snapNode.screen.x, y: snapNode.screen.y };
@@ -5460,17 +6846,11 @@
 
       if (hoveredId !== lastWhisperKey) {
         lastWhisperKey = hoveredId;
-        whisper.replaceChildren();
-        const k = dom("div", "whisper-meta");
-        k.textContent = meta;
-        const t = dom("div", "whisper-title");
-        t.textContent = title;
-        whisper.append(k, t);
-        if (excerpt && excerpt !== "。") {
-          const p = dom("p", "whisper-excerpt");
-          p.textContent = excerpt;
-          whisper.append(p);
-        }
+        whisperMeta.textContent = meta;
+        whisperTitle.textContent = title;
+        const hasExcerpt = Boolean(excerpt && excerpt !== "。");
+        if (hasExcerpt) whisperExcerpt.textContent = excerpt;
+        whisperExcerpt.hidden = !hasExcerpt;
       }
 
       const boxW = 264;
@@ -5482,12 +6862,22 @@
       if (wy + boxH > snapshot.area.bottom - 14) wy = snapshot.area.bottom - boxH - 14;
       if (wy < snapshot.area.top + 12) wy = snapshot.area.top + 12;
 
-      whisper.style.transform = `translate3d(${wx.toFixed(1)}px, ${wy.toFixed(1)}px, 0)`;
-      whisper.dataset.visible = "true";
+      const transform = `translate3d(${wx.toFixed(1)}px, ${wy.toFixed(1)}px, 0)`;
+      if (transform !== lastWhisperTransform) {
+        whisper.style.transform = transform;
+        lastWhisperTransform = transform;
+      }
+      if (whisper.dataset.visible !== "true") whisper.dataset.visible = "true";
     }
 
     function draw(snapshot, options = {}) {
       lastSnapshot = snapshot;
+      lastDrawOptions = {
+        astrolabeActive: options.astrolabeActive,
+        explicitTarget: options.explicitTarget,
+        introMix: options.introMix ?? 1,
+      };
+      const isReduced = reducedMotion();
       const { weights } = snapshot.nebulaBlend;
       updateAccents(weights);
 
@@ -5495,18 +6885,19 @@
       const starCount = packStarInstances(snapshot);
       const glStatus = cosmosWebGL.render(snapshot, starBuffer, starCount, {
         now: options.now,
-        reducedMotion: reducedMotion(),
-        introMix: options.introMix ?? 1,
+        reducedMotion: isReduced,
+        introMix: lastDrawOptions.introMix,
         pointer: pointerPos,
       });
 
       // 2. Render HiDPI Unique Astrolabe / Level-2 Work Micro-Universe, 8-Archetype Textured Planets & Refined Edges
       const dynamicStatus = dynamicLayer.render(snapshot, {
         ...options,
-        reducedMotion: reducedMotion(),
+        reducedMotion: isReduced,
         accents,
         pointer: pointerPos,
         graph,
+        workIndexById,
         leaderLines: lastLeaderLines,
       });
 
@@ -5538,13 +6929,24 @@
         button.textContent = region.label;
         button.addEventListener("click", () => onRegion(region.id));
         zones.append(button);
-        return button;
-      }, (button, region) => {
-        const fade = (region.reveal ?? 1) * (snapshot.hasFocus && !region.active ? 0.34 : 0.82);
-        button.style.opacity = fade.toFixed(3);
+        return { button, lastOpacity: "", lastTransform: "", lastActive: null, remove: () => button.remove() };
+      }, (entry, region) => {
+        const { button } = entry;
+        const fade = ((region.reveal ?? 1) * (snapshot.hasFocus && !region.active ? 0.34 : 0.82)).toFixed(3);
+        if (fade !== entry.lastOpacity) {
+          button.style.opacity = fade;
+          entry.lastOpacity = fade;
+        }
         const y = Math.max(snapshot.area.top + 18, region.center.y - 32);
-        placeGpu(button, region.center.x, y);
-        button.setAttribute("aria-pressed", String(region.active));
+        const transform = `translate3d(${region.center.x.toFixed(2)}px, ${y.toFixed(2)}px, 0) translate(-50%, -50%)`;
+        if (transform !== entry.lastTransform) {
+          button.style.transform = transform;
+          entry.lastTransform = transform;
+        }
+        if (region.active !== entry.lastActive) {
+          button.setAttribute("aria-pressed", String(region.active));
+          entry.lastActive = region.active;
+        }
         const w = Array.from(region.label).length * 14 + 14;
         regionBoxes.push({ left: region.center.x - w / 2, right: region.center.x + w / 2, top: y - 10, bottom: y + 10 });
       });
@@ -5593,10 +6995,14 @@
         button.style.setProperty("--tone", nodeColor(node));
         button.addEventListener("click", () => onNode(node.id));
         beyond.append(button);
-        return button;
-      }, (button, item) => {
-        const dirEl = button.querySelector(".beyond-dir");
-        if (dirEl) dirEl.textContent = compassArrow(item.screen.x - areaCenterX, item.screen.y - areaCenterY);
+        return { button, dirEl: dir, lastDir: "", lastDisplay: "", lastTransform: "", remove: () => button.remove() };
+      }, (entry, item) => {
+        const { button, dirEl } = entry;
+        const nextDir = compassArrow(item.screen.x - areaCenterX, item.screen.y - areaCenterY);
+        if (nextDir !== entry.lastDir) {
+          dirEl.textContent = nextDir;
+          entry.lastDir = nextDir;
+        }
 
         const rawX = Math.max(safeLeft, Math.min(safeRight, item.screen.x));
         const rawY = Math.max(safeTop, Math.min(safeBottom, item.screen.y));
@@ -5625,38 +7031,125 @@
         }
 
         if (!chosen) {
-          button.style.display = "none";
+          if (entry.lastDisplay !== "none") {
+            button.style.display = "none";
+            entry.lastDisplay = "none";
+          }
           return;
         }
-        button.style.display = "";
+        if (entry.lastDisplay !== "") {
+          button.style.display = "";
+          entry.lastDisplay = "";
+        }
         placedRemotes.push(chosen);
         remoteBoxes.push({ left: chosen.x - 90, right: chosen.x + 90, top: chosen.y - 22, bottom: chosen.y + 22 });
-        placeGpu(button, chosen.x, chosen.y);
+        const transform = `translate3d(${chosen.x.toFixed(2)}px, ${chosen.y.toFixed(2)}px, 0) translate(-50%, -50%)`;
+        if (transform !== entry.lastTransform) {
+          button.style.transform = transform;
+          entry.lastTransform = transform;
+        }
       });
 
       // 5. Accessible Star Targets + Exact Measured Semantic Typography & Full All-Object Collision Grid
       syncNodes(snapshot);
       const instrumentBoxes = dynamicStatus.activeInstrument?.cardinalBoxes || [];
-      labelNodes(snapshot, [...regionBoxes, ...remoteBoxes, ...instrumentBoxes], dynamicStatus.activeInstrument);
+      const labelsSettling = labelNodes(snapshot, [...regionBoxes, ...remoteBoxes, ...instrumentBoxes], dynamicStatus.activeInstrument);
 
       // 6. Spatial Hover Whisper
       updateWhisper(snapshot);
 
       return {
         animating: dynamicStatus.animating || glStatus.animating,
+        hasEdgeFade: Boolean(dynamicStatus.hasEdgeFade),
+        labelsSettling,
+        pointerSettling: Boolean(glStatus.pointerSettling),
       };
     }
 
-    return { draw };
+    function redrawDynamic(now, options = {}) {
+      if (!lastSnapshot) return { animating: false, pointerSettling: false };
+      const isReduced = reducedMotion();
+      const glStatus = cosmosWebGL.renderAmbient(now, { reducedMotion: isReduced, pointer: pointerPos });
+      const dynamicStatus = dynamicLayer.render(lastSnapshot, {
+        ...lastDrawOptions,
+        ...options,
+        now,
+        reducedMotion: isReduced,
+        accents,
+        pointer: pointerPos,
+        graph,
+        workIndexById,
+        leaderLines: lastLeaderLines,
+      });
+      return {
+        animating: dynamicStatus.animating || glStatus.animating,
+        pointerSettling: Boolean(glStatus.pointerSettling),
+      };
+    }
+
+    function drawAmbient(now) {
+      return cosmosWebGL.renderAmbient(now, {
+        reducedMotion: reducedMotion(),
+        pointer: pointerPos,
+      });
+    }
+
+    function isNearLevel0Star(point) {
+      if (!point || !lastSnapshot || lastSnapshot.level !== 0) return false;
+      const nodes = lastSnapshot.nodes;
+      for (let i = 0; i < nodes.length; i++) {
+        const node = nodes[i];
+        if (node.kind !== "person" || node.selected || node.hovered) continue;
+        const dx = point.x - node.screen.x;
+        const dy = point.y - node.screen.y;
+        if (dx * dx + dy * dy < 4900) return true;
+      }
+      return false;
+    }
+
+    function scheduleWarmup(canRun) {
+      let planetCursor = 0;
+      let labelCursor = 0;
+      const step = deadline => {
+        if (planetCursor >= warmupQueue.length && labelCursor >= labelWarmupQueue.length) return;
+        if (canRun()) {
+          const start = performance.now();
+          while (performance.now() - start < 2.2) {
+            if (deadline && deadline.timeRemaining() < 2) break;
+            if (labelCursor < labelWarmupQueue.length) {
+              const node = labelWarmupQueue[labelCursor++].node;
+              displayLabel(node, 0);
+              if (node.kind === "work") displayLabel(node, 2);
+              continue;
+            }
+            if (planetCursor < warmupQueue.length) {
+              const item = warmupQueue[planetCursor++];
+              if (!hasPlanetSurfaceCanvas(item.work.id)) {
+                const identity = getWorkIdentity(item.work, item.person, item.index);
+                getPlanetSurfaceCanvas(item.work.id, identity);
+              }
+              continue;
+            }
+            break;
+          }
+        }
+        if (planetCursor < warmupQueue.length || labelCursor < labelWarmupQueue.length) {
+          if (window.requestIdleCallback) window.requestIdleCallback(step, { timeout: 2500 });
+          else setTimeout(() => step(null), 50);
+        }
+      };
+      if (window.requestIdleCallback) window.requestIdleCallback(step, { timeout: 2500 });
+      else setTimeout(() => step(null), 120);
+    }
+
+    return { draw, redrawDynamic, drawAmbient, isNearLevel0Star, scheduleWarmup };
   }
 
   return { eras, lineStyles, createRenderer };
   })();
 
   __modules["src/ui/hud.js"] = (() => {
-  const { nodeLabels } = __modules["src/engine/graph-model.js"];
-  const { categories } = __modules["src/engine/state.js"];
-  const { eras, lineStyles } = __modules["src/ui/canvas-renderer.js"];
+  const { nodeLabels } = __modules["src/engine/graph-model.js"];const { categories } = __modules["src/engine/state.js"];const { eras, lineStyles } = __modules["src/ui/canvas-renderer.js"];
   const get = id => document.getElementById(id);
   const levelTitles = ["I · 银河全景", "II · 人物星仪", "III · 原著章段"];
   const eraLabelById = new Map(eras.map(e => [e.id, e.title]));
@@ -5846,12 +7339,47 @@
     const zenToggle = get("zen-toggle");
     const zenExit = get("zen-exit");
 
+    const zoomValueEl = get("zoom-value");
+    const levelIndicatorEl = get("level-indicator");
+    const scaleBadgeEl = get("scale-badge");
+    const panelBackEl = get("panel-back");
+    const panelKickerEl = get("panel-kicker");
+    const modeHistoryEl = get("mode-history");
+    const modeStructureEl = get("mode-structure");
+    const historyRulerEl = get("history-ruler");
+    const nebulaNavEl = get("nebula-nav");
+    const clearSchoolEl = get("clear-school");
+    const mapCountEl = get("map-count");
+    const mapEmptyEl = get("map-empty");
+    const lineSwitchEl = get("line-switch");
+    const dialogueSwitchEl = get("dialogue-switch");
+    const orbitSwitchEl = get("orbit-switch");
+
     let panelTrigger;
     let lastLevel = -1;
+    let lastZoomDisplay = "";
     let searchOpen = false;
     let searchActiveIndex = -1;
     let searchActionList = [];
     let lastTicksKey = "";
+    let rulerBox = { left: 0, width: 0 };
+    let folioMaxScroll = -1;
+    const tickPool = [];
+
+    function measureRuler() {
+      if (!rulerYears) return;
+      const rect = rulerYears.getBoundingClientRect();
+      rulerBox = { left: rect.left, width: rect.width };
+    }
+    function measureFolioScroll() {
+      folioMaxScroll = Math.max(0, body.scrollHeight - body.clientHeight);
+    }
+    if (typeof ResizeObserver !== "undefined") {
+      if (rulerYears) new ResizeObserver(measureRuler).observe(rulerYears);
+      new ResizeObserver(measureFolioScroll).observe(body);
+    }
+    window.addEventListener("resize", measureRuler, { passive: true });
+    measureRuler();
 
     function displayNodeTitle(node) {
       if (!node) return "";
@@ -6070,24 +7598,104 @@
       const scope = element("select", "scope-select");
       scope.setAttribute("aria-label", "按作者筛选索引");
       const people = state.search("", "person");
+      const optFrag = document.createDocumentFragment();
       for (const [id, label] of [["", "全部哲学家"], ...people.map(node => [node.id, node.label])]) {
         const option = element("option", "", label);
         option.value = id;
-        scope.append(option);
+        optFrag.append(option);
       }
+      scope.append(optFrag);
       scope.value = state.value.indexPerson;
       const result = element("div", "index-list");
+      let currentNodes = [];
+      let hoveredIdx = -1;
+      let drawRaf = 0;
+
+      function rowIndex(event) {
+        const btn = event.target?.closest?.(".folio-row");
+        if (!btn || !result.contains(btn)) return -1;
+        const idx = Number(btn.dataset.idx);
+        return Number.isInteger(idx) ? idx : -1;
+      }
+
+      result.addEventListener("click", event => {
+        const idx = rowIndex(event);
+        if (idx >= 0 && currentNodes[idx]) actions.selectNode(currentNodes[idx].id, true);
+      });
+      result.addEventListener("pointerover", event => {
+        const idx = rowIndex(event);
+        if (idx === hoveredIdx) return;
+        hoveredIdx = idx;
+        actions.onPreviewHover?.(idx >= 0 && currentNodes[idx] ? currentNodes[idx].id : null);
+      });
+      result.addEventListener("pointerout", event => {
+        if (hoveredIdx < 0) return;
+        const next = event.relatedTarget?.closest?.(".folio-row");
+        if (next && result.contains(next)) return;
+        hoveredIdx = -1;
+        actions.onPreviewHover?.(null);
+      });
+      result.addEventListener("focusin", event => {
+        const idx = rowIndex(event);
+        if (idx >= 0 && currentNodes[idx]) actions.onPreviewHover?.(currentNodes[idx].id);
+      });
+      result.addEventListener("focusout", event => {
+        const next = event.relatedTarget?.closest?.(".folio-row");
+        if (!next || !result.contains(next)) actions.onPreviewHover?.(null);
+      });
+
       const tabs = categories.map(category => button(category.label, "index-category", () => {
         state.change({ category: category.id });
         draw();
       }));
       controls.append(...tabs);
+
       function draw() {
+        drawRaf = 0;
         const { category, indexPerson, indexQuery } = state.value;
         tabs.forEach((tab, i) => tab.setAttribute("aria-pressed", String(categories[i].id === category)));
-        const rows = state.search(indexQuery, category, indexPerson).map(node => nodeRow(node, !indexPerson));
-        listResults(result, rows, "没有符合条件的条目。");
+        currentNodes = state.search(indexQuery, category, indexPerson);
+        hoveredIdx = -1;
+        if (!currentNodes.length) {
+          result.replaceChildren(element("p", "empty-text", "没有符合条件的条目。"));
+          return;
+        }
+        const showOwner = !indexPerson;
+        const frag = document.createDocumentFragment();
+        for (let i = 0; i < currentNodes.length; i++) {
+          const node = currentNodes[i];
+          const { record } = node;
+          const item = document.createElement("button");
+          item.type = "button";
+          item.className = "folio-row";
+          item.dataset.idx = String(i);
+          const head = element("span", "folio-row-head");
+          head.append(element("strong", "", displayNodeTitle(node)));
+          const rightMeta = node.kind === "work"
+            ? (record.year || maturityLabels[record.maturity] || "")
+            : nodeLabels[node.kind];
+          if (rightMeta) head.append(element("small", "folio-row-meta", rightMeta));
+          item.append(head);
+          const subText = node.kind === "person"
+            ? (record.latin && record.dates ? `${record.latin} · ${record.dates}` : (record.latin || record.dates || ""))
+            : (showOwner
+              ? (record.location ? `${graph.nodes.get(node.personId).label} · ${record.location}` : graph.nodes.get(node.personId).label)
+              : (record.location || ""));
+          if (subText) {
+            const sub = element("small", "folio-row-sub");
+            appendInline(sub, subText);
+            item.append(sub);
+          }
+          frag.append(item);
+        }
+        result.replaceChildren(frag);
+        folioMaxScroll = -1;
       }
+
+      function scheduleDraw() {
+        if (!drawRaf) drawRaf = requestAnimationFrame(draw);
+      }
+
       scope.addEventListener("change", () => {
         state.change({ indexPerson: scope.value });
         draw();
@@ -6096,7 +7704,7 @@
         controls,
         field("筛选索引条目…", state.value.indexQuery, indexQuery => {
           state.change({ indexQuery });
-          draw();
+          scheduleDraw();
         }),
         scope,
         result,
@@ -6132,6 +7740,7 @@
       const isOpen = Boolean(entry);
       panel.dataset.open = String(isOpen);
       atlas.dataset.folio = String(isOpen);
+      atlas.dataset.folioExpanded = String(isOpen && panel.dataset.expanded === "true");
       panel.inert = !isOpen;
       for (const [kind, trigger] of Object.entries(menuButtons)) {
         trigger.setAttribute("aria-expanded", String(entry?.kind === kind));
@@ -6143,12 +7752,13 @@
       }
       if (!before) panelTrigger = document.activeElement;
       panel.dataset.kind = entry.kind === "node" || entry.kind === "relation" ? "reading" : "menu";
-      get("panel-back").hidden = state.value.panel.length < 2;
-      const kicker = get("panel-kicker");
+      panelBackEl.hidden = state.value.panel.length < 2;
+      const kicker = panelKickerEl;
       kicker.hidden = true;
       subtitle.hidden = true;
       crumbs.replaceChildren();
       body.replaceChildren();
+      folioMaxScroll = -1;
 
       if (entry.kind === "node") {
         const node = graph.nodes.get(entry.id);
@@ -6192,8 +7802,8 @@
 
     body.addEventListener("scroll", () => {
       if (!folioProgressBar) return;
-      const max = body.scrollHeight - body.clientHeight;
-      const progress = max > 8 ? Math.min(1, Math.max(0, body.scrollTop / max)) : 0;
+      if (folioMaxScroll < 0) measureFolioScroll();
+      const progress = folioMaxScroll > 8 ? Math.min(1, Math.max(0, body.scrollTop / folioMaxScroll)) : 0;
       folioProgressBar.style.transform = `scaleX(${progress.toFixed(4)})`;
     }, { passive: true });
 
@@ -6448,7 +8058,9 @@
     expandButton.addEventListener("click", () => {
       const next = panel.dataset.expanded !== "true";
       panel.dataset.expanded = String(next);
+      atlas.dataset.folioExpanded = String(panel.dataset.open === "true" && next);
       expandButton.textContent = next ? "收卷" : "展卷";
+      folioMaxScroll = -1;
       actions.onLayoutChange?.();
     });
 
@@ -6492,10 +8104,11 @@
         && next.orbitEnabled === before.orbitEnabled) return;
 
       atlas.dataset.mode = next.mode;
-      get("mode-history").setAttribute("aria-pressed", String(next.mode === "history"));
-      get("mode-structure").setAttribute("aria-pressed", String(next.mode === "structure"));
-      get("history-ruler").hidden = next.mode !== "history";
-      get("nebula-nav").hidden = next.mode !== "structure";
+      modeHistoryEl.setAttribute("aria-pressed", String(next.mode === "history"));
+      modeStructureEl.setAttribute("aria-pressed", String(next.mode === "structure"));
+      historyRulerEl.hidden = next.mode !== "history";
+      nebulaNavEl.hidden = next.mode !== "structure";
+      if (next.mode === "history") requestAnimationFrame(measureRuler);
 
       for (const [id, item] of nebulaButtons) {
         const pressed = id ? next.activeNebulae.includes(id) : !next.activeNebulae.length;
@@ -6506,64 +8119,93 @@
       }
 
       const tradition = graph.traditionById.get(next.filters.tradition);
-      const clearSchool = get("clear-school");
-      clearSchool.hidden = !tradition;
-      clearSchool.textContent = tradition ? `× ${tradition.title}` : "";
+      clearSchoolEl.hidden = !tradition;
+      clearSchoolEl.textContent = tradition ? `× ${tradition.title}` : "";
 
       const count = state.filterPeople().length;
-      get("map-count").textContent = `收录 ${count} 位哲学家`;
-      get("map-empty").hidden = Boolean(count);
+      mapCountEl.textContent = `收录 ${count} 位哲学家`;
+      mapEmptyEl.hidden = Boolean(count);
 
-      const lineBtn = get("line-switch");
-      lineBtn.textContent = next.mainOnly ? "主线脉络" : "全部关系";
-      lineBtn.setAttribute("aria-pressed", String(!next.mainOnly));
+      lineSwitchEl.textContent = next.mainOnly ? "主线脉络" : "全部关系";
+      lineSwitchEl.setAttribute("aria-pressed", String(!next.mainOnly));
 
-      const diagBtn = get("dialogue-switch");
-      diagBtn.setAttribute("aria-pressed", String(Boolean(next.showDialogues)));
+      dialogueSwitchEl.setAttribute("aria-pressed", String(Boolean(next.showDialogues)));
 
-      const orbitBtn = get("orbit-switch");
-      orbitBtn.setAttribute("aria-pressed", String(Boolean(next.orbitEnabled)));
-      orbitBtn.textContent = next.orbitEnabled ? "星仪公转 · 开" : "星仪公转 · 静";
+      orbitSwitchEl.setAttribute("aria-pressed", String(Boolean(next.orbitEnabled)));
+      orbitSwitchEl.textContent = next.orbitEnabled ? "星仪公转 · 开" : "星仪公转 · 静";
     }
 
     function updateCamera(snapshot) {
       const { level, zoom, ticks, ovAlpha, mode } = snapshot;
       const zoomDisplay = zoom < 10 ? zoom.toFixed(1) + "×" : Math.round(zoom) + "×";
-      get("zoom-value").value = zoomDisplay;
+      if (zoomDisplay !== lastZoomDisplay) {
+        lastZoomDisplay = zoomDisplay;
+        zoomValueEl.value = zoomDisplay;
+      }
 
-      // Update live projected century year ticks along the engraved brass vernier ruler
+      // Update live projected century year ticks using pooled spans & compositor-only transforms
       if (mode === "history" && ovAlpha > 0.02 && ticks.length) {
-        const box = rulerYears.getBoundingClientRect();
-        if (box.width > 40) {
+        if (rulerBox.width <= 40) measureRuler();
+        if (rulerBox.width > 40) {
           let lastX = -Infinity;
-          const filtered = [];
-          for (const tick of ticks) {
-            const localX = tick.x - box.left;
-            if (localX < 24 || localX > box.width - 24) continue;
+          let used = 0;
+          let key = "";
+          for (let i = 0; i < ticks.length; i++) {
+            const tick = ticks[i];
+            const localX = tick.x - rulerBox.left;
+            if (localX < 24 || localX > rulerBox.width - 24) continue;
             if (localX - lastX < 82) continue;
             lastX = localX;
-            filtered.push({ label: tick.label, x: localX });
+            key += `${tick.label}:${localX.toFixed(1)}|`;
+            let entry = tickPool[used];
+            if (!entry) {
+              const span = element("span", "vernier-year", "");
+              rulerYears.append(span);
+              entry = { span, text: "", x: "", hidden: false };
+              tickPool.push(entry);
+            }
+            if (entry.hidden) {
+              entry.span.style.display = "";
+              entry.hidden = false;
+            }
+            if (entry.text !== tick.label) {
+              entry.span.textContent = tick.label;
+              entry.text = tick.label;
+            }
+            const xStr = localX.toFixed(1);
+            if (entry.x !== xStr) {
+              entry.span.style.transform = `translate3d(${xStr}px, 0, 0) translateX(-50%)`;
+              entry.x = xStr;
+            }
+            used++;
           }
-          const key = filtered.map(t => `${t.label}:${Math.round(t.x)}`).join("|");
           if (key !== lastTicksKey) {
             lastTicksKey = key;
-            rulerYears.replaceChildren(...filtered.map(t => {
-              const span = element("span", "vernier-year", t.label);
-              span.style.left = t.x.toFixed(1) + "px";
-              return span;
-            }));
+            for (let i = used; i < tickPool.length; i++) {
+              const entry = tickPool[i];
+              if (!entry.hidden) {
+                entry.span.style.display = "none";
+                entry.hidden = true;
+              }
+            }
           }
         }
       } else if (lastTicksKey) {
         lastTicksKey = "";
-        rulerYears.replaceChildren();
+        for (let i = 0; i < tickPool.length; i++) {
+          const entry = tickPool[i];
+          if (!entry.hidden) {
+            entry.span.style.display = "none";
+            entry.hidden = true;
+          }
+        }
       }
 
       if (lastLevel === level) return;
       lastLevel = level;
       atlas.dataset.level = level;
-      get("level-indicator").textContent = levelTitles[level];
-      get("scale-badge").textContent = levelTitles[level];
+      levelIndicatorEl.textContent = levelTitles[level];
+      scaleBadgeEl.textContent = levelTitles[level];
 
       const keys = [
         ["师承", "师承"],
@@ -6590,17 +8232,7 @@
   })();
 
   __modules["src/main.js"] = (() => {
-  const { bindCameraInput, centerOf, createCamera, semanticLevel, systemReveal, SYSTEM_ZOOM, SECTION_ZOOM, SYSTEM_FOCUS, MAX_ZOOM } = __modules["src/engine/camera.js"];
-  const { createEdgeRoutingMemory } = __modules["src/engine/edge-geometry.js"];
-  const { createGraph } = __modules["src/engine/graph-model.js"];
-  const { boundsOf, createSystems, mixPoint } = __modules["src/engine/layout.js"];
-  const { layoutHistory } = __modules["src/engine/layout-history.js"];
-  const { layoutStructure } = __modules["src/engine/layout-structure.js"];
-  const { createOrbitController } = __modules["src/engine/orbit.js"];
-  const { createNebulaFade, makeSnapshot, nodePosition, rootPosition } = __modules["src/engine/scene.js"];
-  const { createState } = __modules["src/engine/state.js"];
-  const { createRenderer } = __modules["src/ui/canvas-renderer.js"];
-  const { createHud } = __modules["src/ui/hud.js"];
+  const { bindCameraInput, centerOf, createCamera, semanticLevel, systemReveal, SYSTEM_ZOOM, SECTION_ZOOM, SYSTEM_FOCUS, MAX_ZOOM } = __modules["src/engine/camera.js"];const { createEdgeRoutingMemory } = __modules["src/engine/edge-geometry.js"];const { createGraph } = __modules["src/engine/graph-model.js"];const { boundsOf, createSystems, mixPoint } = __modules["src/engine/layout.js"];const { layoutHistory } = __modules["src/engine/layout-history.js"];const { layoutStructure } = __modules["src/engine/layout-structure.js"];const { createOrbitController } = __modules["src/engine/orbit.js"];const { createNebulaFade, makeSnapshot, nodePosition, rootPosition } = __modules["src/engine/scene.js"];const { createState } = __modules["src/engine/state.js"];const { createRenderer } = __modules["src/ui/canvas-renderer.js"];const { createHud } = __modules["src/ui/hud.js"];
   const graph = createGraph(window.philosophyAtlasData);
   const geometries = createSystems(graph);
   const layouts = {
@@ -6612,7 +8244,15 @@
   const viewport = document.getElementById("viewport");
   const edgeNav = document.getElementById("edge-navigator");
   const sheet = document.getElementById("reading-panel");
-  const reducedMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reducedMotionQuery = typeof matchMedia === "function"
+    ? matchMedia("(prefers-reduced-motion: reduce)")
+    : null;
+  let isReducedMotion = Boolean(reducedMotionQuery?.matches);
+  reducedMotionQuery?.addEventListener?.("change", event => {
+    isReducedMotion = event.matches;
+    invalidate();
+  });
+  const reducedMotion = () => isReducedMotion;
   const layout = () => layouts[state.value.mode];
 
   const orbit = createOrbitController({ graph, reducedMotion });
@@ -6624,6 +8264,9 @@
   const introStart = performance.now();
 
   let frame = 0;
+  let dirtyTier = 0; // 0 = none, 1 = ambient (WebGL only), 2 = dynamic (WebGL + 2D), 3 = full
+  let lastNearStar = false;
+  let warmStarted = false;
   let transition = null;
   let tracked = null;
   let lastVisibleSystems = [];
@@ -6633,8 +8276,42 @@
   let resetPhasesAtHome = false;
   let introDone = false;
 
+  function scheduleFrame(tier) {
+    if (tier > dirtyTier) dirtyTier = tier;
+    if (!frame) frame = requestAnimationFrame(tickFrame);
+  }
+
   function invalidate() {
-    if (!frame) frame = requestAnimationFrame(draw);
+    scheduleFrame(3);
+  }
+
+  function invalidateDynamic() {
+    scheduleFrame(2);
+  }
+
+  function invalidateAmbient() {
+    scheduleFrame(1);
+  }
+
+  function tickFrame(now) {
+    frame = 0;
+    const tier = dirtyTier;
+    dirtyTier = 0;
+    if (document.hidden) return;
+    if (tier >= 3 || !lastSnapshot) {
+      draw(now);
+      return;
+    }
+    const astrolabeActive = Boolean(state.value.orbitEnabled) && !isReducedMotion && !document.hidden;
+    const explicitTarget = resolveAstrolabeTarget(lastSnapshot.level);
+    const status = tier === 2
+      ? renderer.redrawDynamic(now, { astrolabeActive, explicitTarget, introMix: 1 })
+      : renderer.drawAmbient(now);
+    if (status?.animating) {
+      invalidateDynamic();
+    } else if (!document.hidden && (!isReducedMotion || status?.pointerSettling)) {
+      invalidateAmbient();
+    }
   }
 
   const camera = createCamera(invalidate, { reducedMotion });
@@ -6680,7 +8357,6 @@
   }
 
   function draw(now) {
-    frame = 0;
     const wasMoving = camera.isMoving();
     const moving = camera.tick(now);
     if (wasMoving && !moving) {
@@ -6752,10 +8428,20 @@
     const dynamicStatus = renderer.draw(snapshot, { now, astrolabeActive, explicitTarget, introMix });
     hud.updateCamera(snapshot);
 
-    // Maintain gentle living cosmos scintillation & cosmic breath while visible (pauses immediately when hidden or reduced-motion)
-    const ambientAlive = !document.hidden && !reducedMotion();
-    if (ambientAlive || !introDone || moving || transition || nebulaBlend.animating || orbitStatus.animating || dynamicStatus.animating || (wasMoving && !moving)) {
+    // Run full pipeline only while scene/orbit/labels/fades change; keep ambient cosmos at full native refresh rate when idle
+    const needsFull = !introDone || moving || Boolean(transition) || nebulaBlend.animating
+      || orbitStatus.animating || dynamicStatus.hasEdgeFade || dynamicStatus.labelsSettling || (wasMoving && !moving);
+    if (needsFull) {
       invalidate();
+    } else if (dynamicStatus.animating) {
+      invalidateDynamic();
+    } else if (!document.hidden && (!isReducedMotion || dynamicStatus.pointerSettling)) {
+      invalidateAmbient();
+    }
+
+    if (introDone && !warmStarted) {
+      warmStarted = true;
+      renderer.scheduleWarmup(() => !camera.isMoving() && !transition && !document.hidden);
     }
   }
 
@@ -7073,12 +8759,16 @@
     tracked = null;
     camera.zoomBy(multiplier, screen, (world, before, after) => {
       let nearest;
-      let distance = Infinity;
-      for (const { root } of state.filterPeople()) {
+      let distanceSq = Infinity;
+      const people = state.filterPeople();
+      for (let i = 0; i < people.length; i++) {
+        const { root } = people[i];
         const point = positionRoot(root.id, before);
-        const gap = Math.hypot(world.x - point.x, world.y - point.y);
-        if (gap < distance) {
-          distance = gap;
+        const dx = world.x - point.x;
+        const dy = world.y - point.y;
+        const gapSq = dx * dx + dy * dy;
+        if (gapSq < distanceSq) {
+          distanceSq = gapSq;
           nearest = { id: root.id, point };
         }
       }
@@ -7246,7 +8936,19 @@
     },
     onPointer: point => {
       orbit.setPointer(point);
-      if (systemReveal(camera.pose.zoom) > 0.05 && state.value.orbitEnabled) invalidate();
+      if (systemReveal(camera.pose.zoom) > 0.05 && state.value.orbitEnabled) {
+        invalidate();
+        return;
+      }
+      if (lastSnapshot && lastSnapshot.level === 0) {
+        const nearStar = renderer.isNearLevel0Star(point);
+        if (nearStar || lastNearStar) {
+          lastNearStar = nearStar;
+          invalidateDynamic();
+        } else {
+          invalidateAmbient();
+        }
+      }
     },
     onFocusNode: id => {
       keyboardFocusId = id;
@@ -7272,7 +8974,15 @@
 
   document.addEventListener("visibilitychange", () => {
     orbit.setHidden(document.hidden);
-    if (!document.hidden) invalidate();
+    if (document.hidden) {
+      if (frame) {
+        cancelAnimationFrame(frame);
+        frame = 0;
+      }
+      dirtyTier = 0;
+    } else {
+      invalidate();
+    }
   });
 
   bindCameraInput(viewport, {
