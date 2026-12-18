@@ -51,7 +51,7 @@ function mayCross(a, b, leftRadius, rightRadius, screen, curvature) {
 }
 
 export function createNebulaFade() {
-  let current = { weights: {}, focus: 0, animating: false, targetIds: [], targetKey: "", mix: 1 };
+  let current = { weights: {}, focus: 0, animating: false };
   let origin = current;
   let target = [];
   let start = 0;
@@ -71,16 +71,7 @@ export function createNebulaFade() {
       if (weight > 0.001) weights[id] = weight;
     }
     const focus = origin.focus * (1 - mix) + (ids.length ? mix : 0);
-    const targetKey = ids.length ? [...ids].sort().join(",") : "";
-    current = {
-      weights,
-      originWeights: origin.weights,
-      targetIds: ids,
-      targetKey,
-      mix,
-      focus,
-      animating: t < 1 && (origin.focus > 0 || ids.length > 0),
-    };
+    current = { weights, focus, animating: t < 1 && (origin.focus > 0 || ids.length > 0) };
     return current;
   };
 }
@@ -122,6 +113,16 @@ export function makeSnapshot({
   const remotes = new Map();
   const panel = state.value.panel.at(-1);
   const chaseId = graph.edges.has(selected) ? selected : panel?.kind === "relation" ? panel.id : null;
+  const staticKey = JSON.stringify([
+    mode,
+    ...[pose.x, pose.y, pose.zoom, pose.unit].map(n => +n.toFixed(6)),
+    size.width,
+    size.height,
+    filters.era,
+    filters.tradition,
+    +transitionMix.toFixed(4),
+    nebulaBlend,
+  ]);
 
   function pointFor(node) {
     if (points.has(node.id)) return points.get(node.id);
@@ -326,6 +327,7 @@ export function makeSnapshot({
     regions,
     orbits,
     ticks,
+    staticKey,
     visibleSystems,
     remotes: Array.from(remotes.values()),
   };

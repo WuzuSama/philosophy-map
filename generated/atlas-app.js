@@ -472,17 +472,9 @@
       } : a;
     }
 
-    let viewportBox = null;
-    function refreshViewportBox() {
-      viewportBox = viewport.getBoundingClientRect();
-    }
-    const boxObserver = new ResizeObserver(refreshViewportBox);
-    boxObserver.observe(viewport);
-    window.addEventListener("scroll", refreshViewportBox, { passive: true });
-
     function local(event) {
-      if (!viewportBox) refreshViewportBox();
-      return { x: event.clientX - viewportBox.left, y: event.clientY - viewportBox.top };
+      const box = viewport.getBoundingClientRect();
+      return { x: event.clientX - box.left, y: event.clientY - box.top };
     }
 
     viewport.addEventListener("wheel", event => {
@@ -1078,7 +1070,9 @@
   })();
 
   __modules["src/engine/scene.js"] = (() => {
-  const { expandMix, overviewFade, sectionReveal, semanticLevel, systemReveal } = __modules["src/engine/camera.js"];const { buildEdgeGeometry, clipPolyline } = __modules["src/engine/edge-geometry.js"];const { centroid, mixPoint } = __modules["src/engine/layout.js"];
+  const { expandMix, overviewFade, sectionReveal, semanticLevel, systemReveal } = __modules["src/engine/camera.js"];
+  const { buildEdgeGeometry, clipPolyline } = __modules["src/engine/edge-geometry.js"];
+  const { centroid, mixPoint } = __modules["src/engine/layout.js"];
   function rootPosition(layout, id, zoom) {
     return mixPoint(layout.overviewPositions.get(id), layout.expandedPositions.get(id), expandMix(zoom));
   }
@@ -1128,7 +1122,7 @@
   }
 
   function createNebulaFade() {
-    let current = { weights: {}, focus: 0, animating: false, targetIds: [], targetKey: "", mix: 1 };
+    let current = { weights: {}, focus: 0, animating: false };
     let origin = current;
     let target = [];
     let start = 0;
@@ -1148,16 +1142,7 @@
         if (weight > 0.001) weights[id] = weight;
       }
       const focus = origin.focus * (1 - mix) + (ids.length ? mix : 0);
-      const targetKey = ids.length ? [...ids].sort().join(",") : "";
-      current = {
-        weights,
-        originWeights: origin.weights,
-        targetIds: ids,
-        targetKey,
-        mix,
-        focus,
-        animating: t < 1 && (origin.focus > 0 || ids.length > 0),
-      };
+      current = { weights, focus, animating: t < 1 && (origin.focus > 0 || ids.length > 0) };
       return current;
     };
   }
@@ -1199,6 +1184,16 @@
     const remotes = new Map();
     const panel = state.value.panel.at(-1);
     const chaseId = graph.edges.has(selected) ? selected : panel?.kind === "relation" ? panel.id : null;
+    const staticKey = JSON.stringify([
+      mode,
+      ...[pose.x, pose.y, pose.zoom, pose.unit].map(n => +n.toFixed(6)),
+      size.width,
+      size.height,
+      filters.era,
+      filters.tradition,
+      +transitionMix.toFixed(4),
+      nebulaBlend,
+    ]);
 
     function pointFor(node) {
       if (points.has(node.id)) return points.get(node.id);
@@ -1403,6 +1398,7 @@
       regions,
       orbits,
       ticks,
+      staticKey,
       visibleSystems,
       remotes: Array.from(remotes.values()),
     };
@@ -2189,120 +2185,19 @@
   }
   `;
 
-  // Pass 1A (Offscreen low-res FBO): Deep velvet sky + Milky Way FBM clouds + Level-2 micro dust
-  // Alpha channel packs riverMask * (1 - 0.42 * darkRift) so Pass 1B modulates far stars with zero FBM cost.
-  const CLOUD_FS = `#version 300 es
+  const COSMOS_FS = `#version 300 es
   precision highp float;
 
   in vec2 vUv;
   out vec4 fragColor;
 
-  uniform float uAspect;
-  uniform vec2 uCamera;
-  uniform float uZoom;
-  uniform float uTime;
-  uniform float uNebulaAlpha;
-  uniform float uNebulaFocus;
-  uniform float uSecAlpha;
-
-  float hash12(vec2 p) {
-    vec3 p3 = fract(vec3(p.xyx) * 0.1031);
-    p3 += dot(p3, p3.yzx + 33.33);
-    return fract((p3.x + p3.y) * p3.z);
-  }
-
-  float noise(vec2 p) {
-    vec2 i = floor(p);
-    vec2 f = fract(p);
-    vec2 u = f * f * (3.0 - 2.0 * f);
-    float a = hash12(i);
-    float b = hash12(i + vec2(1.0, 0.0));
-    float c = hash12(i + vec2(0.0, 1.0));
-    float d = hash12(i + vec2(1.0, 1.0));
-    return mix(mix(a, b, u.x), mix(c, d, u.x), u.y);
-  }
-
-  float fbm(vec2 p) {
-    float value = 0.0;
-    float amp = 0.54;
-    mat2 rot = mat2(0.80, -0.60, 0.60, 0.80);
-    for (int i = 0; i < 4; i++) {
-      value += amp * noise(p);
-      p = rot * p * 2.03 + vec2(17.1, 31.7);
-      amp *= 0.50;
-    }
-    return value;
-  }
-
-  void main() {
-    vec2 centered = (vUv - 0.5) * vec2(uAspect, 1.0);
-    float radial = length(centered * vec2(0.74, 1.04));
-    vec3 color = mix(vec3(0.024, 0.042, 0.080), vec3(0.007, 0.011, 0.024), smoothstep(0.0, 1.08, radial));
-
-    float logZ = log(max(1.0, uZoom));
-    vec2 cloudUv = centered / (1.0 + logZ * 0.075) + vec2(uCamera.x, -uCamera.y) * 0.00018;
-    float riverCurve = sin(cloudUv.x * 1.48 - 0.42) * 0.19 - cloudUv.x * 0.10;
-    float distToRiver = abs(cloudUv.y - riverCurve);
-    float riverMask = exp(-distToRiver * distToRiver * 5.8);
-
-    float ambientCloudStrength = mix(1.0, 0.16 - 0.08 * uNebulaFocus, uNebulaAlpha);
-    float zoomQuiet = mix(1.0, 0.44, smoothstep(1.2, 3.4, logZ));
-    float darkRift = 0.0;
-
-    if (ambientCloudStrength * zoomQuiet > 0.015) {
-      vec2 warp = vec2(
-        fbm(cloudUv * 2.1 + vec2(3.2, 1.7) + uTime * 0.0035),
-        fbm(cloudUv * 2.3 + vec2(8.7, 5.4) - uTime * 0.0028)
-      );
-      float mist = fbm(cloudUv * 3.1 + warp * 1.45);
-      float filaments = fbm(cloudUv * 6.8 - warp * 1.75);
-      darkRift = smoothstep(0.42, 0.72, fbm(cloudUv * 4.2 + warp * 1.25 + vec2(12.3, 4.1)));
-
-      float xMix = smoothstep(-0.76, 0.78, cloudUv.x);
-      vec3 warmDust = vec3(0.72, 0.45, 0.19);
-      vec3 midDust = vec3(0.17, 0.36, 0.59);
-      vec3 lateDust = vec3(0.32, 0.26, 0.50);
-      vec3 cloudColor = xMix < 0.52
-        ? mix(warmDust, midDust, smoothstep(0.0, 0.56, xMix))
-        : mix(midDust, lateDust, smoothstep(0.46, 1.0, xMix));
-
-      float ridge = smoothstep(0.49, 0.84, filaments) * smoothstep(0.34, 0.78, mist);
-      float cloudDensity = (mist * 0.72 + ridge * 0.70) * (0.18 + 1.12 * riverMask);
-      float sculpted = cloudDensity * (1.0 - 0.72 * darkRift * riverMask);
-
-      color += cloudColor * sculpted * 0.48 * ambientCloudStrength * zoomQuiet;
-      color += vec3(0.95, 0.82, 0.58) * ridge * riverMask * (1.0 - darkRift) * 0.15 * ambientCloudStrength * zoomQuiet;
-      color *= 1.0 - darkRift * riverMask * 0.42 * ambientCloudStrength;
-    }
-
-    if (uSecAlpha > 0.01) {
-      vec2 microUv = centered * 2.4 + vec2(uCamera.x, -uCamera.y) * 0.0022;
-      float mWarp = fbm(microUv * 1.8 + vec2(4.1, 9.2));
-      float mDust = fbm(microUv * 3.4 + mWarp * 1.4);
-      float mRift = smoothstep(0.44, 0.76, fbm(microUv * 2.9 - mWarp * 1.2));
-      float mRadial = exp(-dot(centered, centered) * 1.35);
-      vec3 microTint = mix(vec3(0.09, 0.16, 0.28), vec3(0.30, 0.22, 0.13), smoothstep(0.3, 0.8, mDust));
-      color += microTint * mDust * (1.0 - 0.62 * mRift) * mRadial * 0.34 * uSecAlpha;
-    }
-
-    float riverFactor = riverMask * (1.0 - 0.42 * darkRift);
-    fragColor = vec4(color, riverFactor);
-  }
-  `;
-
-  // Pass 1B (Full-res): Composite cached cloud texture + sharp multi-depth parallax starfields + pointer lens
-  const SKY_COMPOSITE_FS = `#version 300 es
-  precision highp float;
-
-  in vec2 vUv;
-  out vec4 fragColor;
-
-  uniform sampler2D uCloudTex;
   uniform vec2 uResolution;
   uniform vec2 uCamera;
   uniform vec3 uPointer;
   uniform float uZoom;
   uniform float uTime;
+  uniform float uNebulaAlpha;
+  uniform float uNebulaFocus;
   uniform float uReveal;
   uniform float uSecAlpha;
 
@@ -2318,60 +2213,129 @@
     return fract((p3.xx + p3.yz) * p3.zy);
   }
 
-  vec3 starLayer(vec2 uv, float density, float parallax, float zoomDepth, float brightness, float seedOffset, float logZ) {
+  float noise(vec2 p) {
+    vec2 i = floor(p);
+    vec2 f = fract(p);
+    vec2 u = f * f * (3.0 - 2.0 * f);
+    float a = hash12(i);
+    float b = hash12(i + vec2(1.0, 0.0));
+    float c = hash12(i + vec2(0.0, 1.0));
+    float d = hash12(i + vec2(1.0, 1.0));
+    return mix(mix(a, b, u.x), mix(c, d, u.x), u.y);
+  }
+
+  float fbm(vec2 p) {
+    float value = 0.0;
+    float amp = 0.52;
+    mat2 rot = mat2(0.80, -0.60, 0.60, 0.80);
+    for (int i = 0; i < 5; i++) {
+      value += amp * noise(p);
+      p = rot * p * 2.03 + vec2(17.1, 31.7);
+      amp *= 0.50;
+    }
+    return value;
+  }
+
+  vec3 starLayer(vec2 uv, float density, float parallax, float zoomDepth, float brightness, float seedOffset) {
+    float logZ = log(max(1.0, uZoom));
     float scale = 1.0 + logZ * zoomDepth;
     vec2 shift = vec2(uCamera.x, -uCamera.y) * parallax * 0.0014;
     vec2 p = ((uv - 0.5) / scale + 0.5) * density + shift * density + seedOffset;
     vec2 cell = floor(p);
-    float mag = hash12(cell + vec2(71.3, 19.7));
-    if (mag < 0.75) return vec3(0.0);
-
     vec2 f = fract(p) - 0.5;
     vec2 rnd = hash22(cell);
+    float mag = hash12(cell + vec2(71.3, 19.7));
+
     vec2 offset = (rnd - 0.5) * 0.72;
     float d = length(f - offset);
     float twinkle = 0.85 + 0.15 * sin(uTime * (0.65 + rnd.x * 1.35) + rnd.y * 62.83);
-    float m2 = mag * mag;
-    float m4 = m2 * m2;
-    float size = mix(0.020, 0.054, m4);
-    float core = smoothstep(size, 0.0, d) * (m2 * mag);
-    float halo = exp(-d * 18.5) * 0.22 * (m4 * mag);
+    float threshold = step(0.75, mag);
+    float size = mix(0.020, 0.054, pow(mag, 4.0));
+    float core = smoothstep(size, 0.0, d) * pow(mag, 3.2);
+    float halo = exp(-d * 18.5) * 0.22 * pow(mag, 5.0);
 
     vec3 tint = rnd.y < 0.28
       ? vec3(1.00, 0.86, 0.66)
       : (rnd.y < 0.56 ? vec3(0.74, 0.88, 1.00) : vec3(0.96, 0.94, 0.89));
 
-    return tint * (core + halo) * twinkle * brightness;
+    return tint * (core + halo) * threshold * twinkle * brightness;
   }
 
   void main() {
     vec2 uv = vUv;
     float aspect = uResolution.x / max(1.0, uResolution.y);
     vec2 centered = (uv - 0.5) * vec2(aspect, 1.0);
+
+    // 1. Deep velvet obsidian-Prussian base sky
     float radial = length(centered * vec2(0.74, 1.04));
+    vec3 abyss = mix(vec3(0.024, 0.042, 0.080), vec3(0.007, 0.011, 0.024), smoothstep(0.0, 1.08, radial));
 
-    vec4 cloudSample = texture(uCloudTex, uv);
-    vec3 color = cloudSample.rgb;
-    float riverFactor = cloudSample.a;
-
+    // 2. Sculpted cosmic Milky Way river (dramatic sweeping curve, dark Great Rift & warm-to-cool dust)
     float logZ = log(max(1.0, uZoom));
+    vec2 cloudUv = centered / (1.0 + logZ * 0.075) + vec2(uCamera.x, -uCamera.y) * 0.00018;
+    float riverCurve = sin(cloudUv.x * 1.48 - 0.42) * 0.19 - cloudUv.x * 0.10;
+    float distToRiver = abs(cloudUv.y - riverCurve);
+    float riverMask = exp(-distToRiver * distToRiver * 5.8);
+
+    vec2 warp = vec2(
+      fbm(cloudUv * 2.1 + vec2(3.2, 1.7) + uTime * 0.0035),
+      fbm(cloudUv * 2.3 + vec2(8.7, 5.4) - uTime * 0.0028)
+    );
+    float mist = fbm(cloudUv * 3.1 + warp * 1.45);
+    float filaments = fbm(cloudUv * 6.8 - warp * 1.75);
+    float darkRift = smoothstep(0.42, 0.72, fbm(cloudUv * 4.2 + warp * 1.25 + vec2(12.3, 4.1)));
+
+    float xMix = smoothstep(-0.76, 0.78, cloudUv.x);
+    vec3 warmDust = vec3(0.72, 0.45, 0.19);
+    vec3 midDust = vec3(0.17, 0.36, 0.59);
+    vec3 lateDust = vec3(0.32, 0.26, 0.50);
+    vec3 cloudColor = xMix < 0.52
+      ? mix(warmDust, midDust, smoothstep(0.0, 0.56, xMix))
+      : mix(midDust, lateDust, smoothstep(0.46, 1.0, xMix));
+
+    float ridge = smoothstep(0.49, 0.84, filaments) * smoothstep(0.34, 0.78, mist);
+    float cloudDensity = (mist * 0.72 + ridge * 0.70) * (0.18 + 1.12 * riverMask);
+    float sculpted = cloudDensity * (1.0 - 0.72 * darkRift * riverMask);
+
+    // Recede ambient Milky Way in Structure mode so the sculpted problem nebulae own negative space
+    float ambientCloudStrength = mix(1.0, 0.16 - 0.08 * uNebulaFocus, uNebulaAlpha);
+    float zoomQuiet = mix(1.0, 0.44, smoothstep(1.2, 3.4, logZ));
+
+    vec3 color = abyss;
+    color += cloudColor * sculpted * 0.48 * ambientCloudStrength * zoomQuiet;
+    color += vec3(0.95, 0.82, 0.58) * ridge * riverMask * (1.0 - darkRift) * 0.15 * ambientCloudStrength * zoomQuiet;
+    color *= 1.0 - darkRift * riverMask * 0.42 * ambientCloudStrength;
+
+    // 3. Intimate Level 2 microscopic cosmic dust clouds (unfolds softly when entering Work/Section zoom!)
+    if (uSecAlpha > 0.01) {
+      vec2 microUv = centered * 2.4 + vec2(uCamera.x, -uCamera.y) * 0.0022;
+      float mWarp = fbm(microUv * 1.8 + vec2(4.1, 9.2));
+      float mDust = fbm(microUv * 3.4 + mWarp * 1.4);
+      float mRift = smoothstep(0.44, 0.76, fbm(microUv * 2.9 - mWarp * 1.2));
+      float mRadial = exp(-dot(centered, centered) * 1.35);
+      vec3 microTint = mix(vec3(0.09, 0.16, 0.28), vec3(0.30, 0.22, 0.13), smoothstep(0.3, 0.8, mDust));
+      color += microTint * mDust * (1.0 - 0.62 * mRift) * mRadial * 0.34 * uSecAlpha;
+    }
+
+    // 4. Multi-depth 3D parallax starfields + Level 2 ultra-fine micro-stardust + pointer optical lens
     vec2 aspectUv = vec2(uv.x * aspect, uv.y);
-    vec3 starsFar = starLayer(aspectUv, 84.0, 0.04, 0.045, 0.54, 11.4, logZ);
-    vec3 starsMid = starLayer(aspectUv, 45.0, 0.11, 0.10, 0.80, 37.9, logZ);
-    vec3 starsNear = starLayer(aspectUv, 21.0, 0.22, 0.17, 0.96, 93.1, logZ);
-    vec3 dustMotes = starLayer(aspectUv, 11.0, 0.36, 0.24, 0.40, 151.7, logZ);
+    vec3 starsFar = starLayer(aspectUv, 84.0, 0.04, 0.045, 0.54, 11.4);
+    vec3 starsMid = starLayer(aspectUv, 45.0, 0.11, 0.10, 0.80, 37.9);
+    vec3 starsNear = starLayer(aspectUv, 21.0, 0.22, 0.17, 0.96, 93.1);
+    vec3 dustMotes = starLayer(aspectUv, 11.0, 0.36, 0.24, 0.40, 151.7);
     vec3 microStars = uSecAlpha > 0.01
-      ? starLayer(aspectUv, 128.0, 0.48, 0.32, 0.62 * uSecAlpha, 219.3, logZ)
+      ? starLayer(aspectUv, 128.0, 0.48, 0.32, 0.62 * uSecAlpha, 219.3)
       : vec3(0.0);
 
     vec2 ptrDiff = (uv - uPointer.xy) * vec2(aspect, 1.0);
-    float ptrLens = uPointer.z > 0.005 ? exp(-dot(ptrDiff, ptrDiff) * 28.0) * uPointer.z : 0.0;
+    float ptrLens = exp(-dot(ptrDiff, ptrDiff) * 28.0) * uPointer.z;
 
-    float dustBoost = 0.74 + 0.60 * riverFactor + ptrLens * 0.52;
+    float dustBoost = 0.74 + 0.60 * riverMask * (1.0 - 0.42 * darkRift) + ptrLens * 0.52;
     color += starsFar * dustBoost + starsMid * (1.0 + ptrLens * 0.34)
       + starsNear * (1.0 + ptrLens * 0.28) + dustMotes * (1.0 + ptrLens * 0.60) + microStars;
     color += vec3(0.92, 0.80, 0.56) * ptrLens * 0.030;
 
+    // 5. Observatory optical vignette + micro film dither
     float vignette = 1.0 - smoothstep(0.50, 1.30, radial) * 0.48;
     color *= vignette * uReveal;
 
@@ -2432,10 +2396,12 @@
     float lum = dot(tex, vec3(0.299, 0.587, 0.114));
     if (lum < 0.003) discard;
 
-    float drift = noise(vUv * 18.0 + vec2(uTime * 0.018, -uTime * 0.013));
-    float shimmer = 0.93 + 0.14 * drift;
+    // Living cosmic filament micro-shimmer (identical crystal-clear optics for both panorama & selected bands!)
+    float drift = noise(vUv * 16.0 + vec2(uTime * 0.018, -uTime * 0.013));
+    float fine = noise(vUv * 38.0 - vec2(uTime * 0.010, uTime * 0.016));
+    float shimmer = 0.91 + 0.12 * drift + 0.05 * fine;
 
-    vec3 col = tex * shimmer * uBoost;
+    vec3 col = pow(max(tex, vec3(0.0)), vec3(0.98)) * shimmer * uBoost;
     vec3 mapped = vec3(1.0) - exp(-col * 1.18);
     float peak = smoothstep(0.62, 0.96, lum);
     mapped += vec3(0.14, 0.11, 0.08) * peak * 0.12;
@@ -2498,17 +2464,15 @@
 
   void main() {
     vec2 p = vLocal;
-    float r2 = dot(p, p);
-    if (r2 > 1.0) discard;
-    float r = sqrt(r2);
+    float r = length(p);
+    if (r > 1.0) discard;
 
     float edgeFade = smoothstep(1.0, 0.68, r);
 
     // Kind 3.0: Intimate Level-2 local planetary aureole / local dust veil
     if (vKind >= 2.5) {
-      float veil = exp(-r2 * 3.4) * edgeFade;
-      float ir = (r - 0.34) * 7.0;
-      float innerRing = exp(-ir * ir) * 0.22;
+      float veil = exp(-r * r * 3.4) * edgeFade;
+      float innerRing = exp(-pow((r - 0.34) * 7.0, 2.0)) * 0.22;
       vec3 col = vColor * (veil * 0.62 + innerRing);
       fragColor = vec4(col * vIntensity, 1.0);
       return;
@@ -2525,55 +2489,53 @@
 
     // Kind 1.0: Volumetric nebula convergence corona
     if (vKind >= 0.9) {
-      float aura = exp(-r2 * 4.8) * edgeFade;
+      float aura = exp(-r * r * 4.8) * edgeFade;
       float core = exp(-r * 6.5) * 0.38;
       vec3 col = vColor * (aura * 0.78 + core);
       fragColor = vec4(col * vIntensity, 1.0);
       return;
     }
 
-    // Kind 0.0 .. 0.8: Crisp Astronomical Photonic Star Optics
+    // Kind 0.0 .. 0.8: Crisp Astronomical Photonic Star Optics (pinpoint incandescent heart + needle Fraunhofer rays!)
     float pulse = 0.95 + 0.05 * sin(uTime * 1.35 + vPhase);
     float core = exp(-r * 21.5) * 1.62;
     float innerGlow = exp(-r * 7.2) * 0.46;
-    float corona = (0.030 / (r2 + 0.018) - 0.030 / 1.018) * edgeFade * 0.26;
+    float corona = (0.030 / (r * r + 0.018) - 0.030 / 1.018) * edgeFade * 0.26;
 
     float spikesTotal = 0.0;
     float airy = 0.0;
 
-    if (vSpikes > 0.01) {
-      if (vKind > 0.38 && vKind < 0.62) {
-        float s0 = exp(-abs(p.y) * 74.0) * exp(-abs(p.x) * 3.4);
-        vec2 r60 = vec2(p.x * 0.5 - p.y * 0.866025, p.x * 0.866025 + p.y * 0.5);
-        vec2 r120 = vec2(-p.x * 0.5 - p.y * 0.866025, p.x * 0.866025 - p.y * 0.5);
-        float s60 = exp(-abs(r60.y) * 76.0) * exp(-abs(r60.x) * 3.8);
-        float s120 = exp(-abs(r120.y) * 76.0) * exp(-abs(r120.x) * 3.8);
-        spikesTotal = (s0 + s60 + s120) * 0.56 * vSpikes;
-      } else {
-        float spikeH = exp(-abs(p.y) * 70.0) * exp(-abs(p.x) * 3.1);
-        float spikeV = exp(-abs(p.x) * 70.0) * exp(-abs(p.y) * 3.1);
-        float primary = (spikeH + spikeV) * (vKind > 0.65 ? 0.46 : 0.72) * vSpikes;
+    if (vKind > 0.38 && vKind < 0.62) {
+      // 6-ray crystalline star (0°, 60°, 120°)
+      float s0 = exp(-abs(p.y) * 74.0) * exp(-abs(p.x) * 3.4);
+      vec2 r60 = vec2(p.x * 0.5 - p.y * 0.866025, p.x * 0.866025 + p.y * 0.5);
+      vec2 r120 = vec2(-p.x * 0.5 - p.y * 0.866025, p.x * 0.866025 - p.y * 0.5);
+      float s60 = exp(-abs(r60.y) * 76.0) * exp(-abs(r60.x) * 3.8);
+      float s120 = exp(-abs(r120.y) * 76.0) * exp(-abs(r120.x) * 3.8);
+      spikesTotal = (s0 + s60 + s120) * 0.56 * vSpikes;
+    } else {
+      float spikeH = exp(-abs(p.y) * 70.0) * exp(-abs(p.x) * 3.1);
+      float spikeV = exp(-abs(p.x) * 70.0) * exp(-abs(p.y) * 3.1);
+      float primary = (spikeH + spikeV) * (vKind > 0.65 ? 0.46 : 0.72) * vSpikes;
 
-        vec2 d45 = vec2(p.x + p.y, p.x - p.y) * 0.70710678;
-        float diag = (exp(-abs(d45.x) * 86.0) * exp(-abs(d45.y) * 4.8)
-          + exp(-abs(d45.y) * 86.0) * exp(-abs(d45.x) * 4.8));
-        float diagWeight = (vKind > 0.15 && vKind < 0.38) ? 0.44 : 0.20 * max(0.0, vSpikes - 0.45);
-        spikesTotal = primary + diag * diagWeight * vSpikes;
-      }
+      vec2 d45 = vec2(p.x + p.y, p.x - p.y) * 0.70710678;
+      float diag = (exp(-abs(d45.x) * 86.0) * exp(-abs(d45.y) * 4.8)
+        + exp(-abs(d45.y) * 86.0) * exp(-abs(d45.x) * 4.8));
+      float diagWeight = (vKind > 0.15 && vKind < 0.38) ? 0.44 : 0.20 * max(0.0, vSpikes - 0.45);
+      spikesTotal = primary + diag * diagWeight * vSpikes;
     }
 
     if (vKind > 0.65) {
-      float a1 = (r - 0.24) * 30.0;
-      float a2 = (r - 0.42) * 28.0;
-      airy = exp(-a1 * a1) * 0.20 + exp(-a2 * a2) * 0.09;
-    } else if (vSpikes > 0.58) {
-      float a1 = (r - 0.28) * 30.0;
-      airy = exp(-a1 * a1) * 0.11 * (vSpikes - 0.58);
+      // Subtle concentric optical Airy diffraction rings
+      airy = exp(-pow((r - 0.24) * 30.0, 2.0)) * 0.20 + exp(-pow((r - 0.42) * 28.0, 2.0)) * 0.09;
+    } else {
+      airy = exp(-pow((r - 0.28) * 30.0, 2.0)) * 0.11 * max(0.0, vSpikes - 0.58);
     }
 
     vec3 ivoryCore = vec3(1.0, 0.985, 0.95);
-    vec3 col = ivoryCore * (core + spikesTotal * 0.74)
-      + vColor * (innerGlow + corona + spikesTotal * 0.48 + airy);
+    vec3 col = vec3(0.0);
+    col += ivoryCore * (core + spikesTotal * 0.74);
+    col += vColor * (innerGlow + corona + spikesTotal * 0.48 + airy);
 
     fragColor = vec4(col * vIntensity * pulse * edgeFade, 1.0);
   }
@@ -2608,27 +2570,15 @@
     return program;
   }
 
-  function detectSoftwareRenderer(gl) {
-    try {
-      let renderer = gl.getParameter(gl.RENDERER) || "";
-      const dbg = gl.getExtension("WEBGL_debug_renderer_info");
-      if (dbg) {
-        const unmasked = gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL);
-        if (unmasked) renderer = `${renderer} ${unmasked}`;
-      }
-      return /swiftshader|llvmpipe|software|basic render|mesa offscreen|angle.*warp/i.test(renderer);
-    } catch {
-      return false;
-    }
-  }
-
   function createNebulaTextures(gl, atlas, onReady) {
     const image = new Image();
     image.decoding = "async";
     let scheduled = false;
     let loadedAt = null;
     let lastMode = "";
-    let scratchCanvas = null;
+    let baseCanvas = null;
+    let focusCanvas = null;
+    let lastBlend = null;
 
     function makeTexture() {
       const tex = gl.createTexture();
@@ -2641,15 +2591,9 @@
     }
 
     const baseTex = makeTexture();
-    let prevFocusTex = makeTexture();
-    let nextFocusTex = makeTexture();
-    const allocated = new WeakSet();
-
+    const focusTex = makeTexture();
     let baseUploaded = false;
-    let currentTargetKey = "";
-    let hasPrev = false;
-    let hasNext = false;
-    let lastMix = 1;
+    let hasFocusTex = false;
 
     function load(priority) {
       if (loadedAt !== null) return;
@@ -2677,17 +2621,18 @@
       onReady();
     };
 
-    function paintCanvas(weights) {
-      if (!scratchCanvas) {
-        scratchCanvas = document.createElement("canvas");
-        scratchCanvas.width = atlas.width;
-        scratchCanvas.height = atlas.height;
+    function paintCanvas(canvas, weights) {
+      if (!canvas) {
+        canvas = document.createElement("canvas");
+        canvas.width = atlas.width;
+        canvas.height = atlas.height;
       }
-      const ctx = scratchCanvas.getContext("2d");
+      const ctx = canvas.getContext("2d");
       const { tile, columns, sprites, panorama } = atlas;
       ctx.clearRect(0, 0, atlas.width, atlas.height);
 
       if (!weights && panorama) {
+        // Dedicated physics-synthesized 12-band panoramic nebula (pure jewel chroma + jet-black voids!)
         ctx.globalCompositeOperation = "source-over";
         ctx.globalAlpha = 1;
         for (const [i, offset] of panorama.origins.entries()) {
@@ -2695,89 +2640,45 @@
           const sy = Math.floor((panorama.start + i) / columns) * tile;
           ctx.drawImage(image, sx, sy, tile, tile, offset % atlas.width, Math.floor(offset / atlas.width), tile, tile);
         }
-        return scratchCanvas;
+        return canvas;
       }
 
       ctx.globalCompositeOperation = "screen";
       for (const [id, { start, origins }] of Object.entries(sprites)) {
-        const w = weights ? weights[id] : 0.44;
-        if (!w || w <= 0.001) continue;
-        ctx.globalAlpha = Math.min(1, w);
+        if (weights && !weights[id]) continue;
+        ctx.globalAlpha = weights ? weights[id] : 0.44;
         for (const [i, offset] of origins.entries()) {
           const sx = (start + i) % columns * tile;
           const sy = Math.floor((start + i) / columns) * tile;
           ctx.drawImage(image, sx, sy, tile, tile, offset % atlas.width, Math.floor(offset / atlas.width), tile, tile);
         }
       }
-      return scratchCanvas;
-    }
-
-    function uploadTexture(tex, canvas) {
-      gl.bindTexture(gl.TEXTURE_2D, tex);
-      if (allocated.has(tex)) {
-        gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, gl.RGBA, gl.UNSIGNED_BYTE, canvas);
-      } else {
-        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, canvas);
-        allocated.add(tex);
-      }
+      return canvas;
     }
 
     function sync(nebulaBlend) {
       if (loadedAt === null) return { ready: false, fade: 0 };
       if (!baseUploaded) {
-        uploadTexture(baseTex, paintCanvas(null));
+        baseCanvas = paintCanvas(baseCanvas, null);
+        gl.bindTexture(gl.TEXTURE_2D, baseTex);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, baseCanvas);
         baseUploaded = true;
       }
-
-      const targetKey = nebulaBlend.targetKey ?? "";
-      const targetIds = nebulaBlend.targetIds ?? [];
-      const mix = nebulaBlend.mix ?? 1;
-
-      // Only composite & upload when the user's target selection actually changes (0 uploads during the 560ms fade!)
-      if (targetKey !== currentTargetKey) {
-        if (hasPrev && hasNext && lastMix < 0.99 && nebulaBlend.originWeights) {
-          const hasOrigin = Object.keys(nebulaBlend.originWeights).length > 0;
-          if (hasOrigin) {
-            uploadTexture(prevFocusTex, paintCanvas(nebulaBlend.originWeights));
-            hasPrev = true;
-          } else {
-            hasPrev = false;
-          }
-        } else if (hasNext) {
-          const swapped = prevFocusTex;
-          prevFocusTex = nextFocusTex;
-          nextFocusTex = swapped;
-          hasPrev = true;
+      if (nebulaBlend !== lastBlend) {
+        lastBlend = nebulaBlend;
+        if (nebulaBlend.focus > 0.001) {
+          focusCanvas = paintCanvas(focusCanvas, nebulaBlend.weights);
+          gl.bindTexture(gl.TEXTURE_2D, focusTex);
+          gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, focusCanvas);
+          hasFocusTex = true;
         } else {
-          hasPrev = false;
+          hasFocusTex = false;
         }
-
-        if (targetIds.length > 0) {
-          const targetWeights = {};
-          for (const id of targetIds) targetWeights[id] = 1;
-          uploadTexture(nextFocusTex, paintCanvas(targetWeights));
-          hasNext = true;
-        } else {
-          hasNext = false;
-        }
-        currentTargetKey = targetKey;
       }
-
-      lastMix = mix;
-      if (mix >= 0.999) hasPrev = false;
-
       const fade = matchMedia("(prefers-reduced-motion: reduce)").matches
         ? 1
         : Math.min(1, (performance.now() - loadedAt) / 420);
-      return {
-        ready: true,
-        fade,
-        baseTex,
-        prevFocusTex,
-        nextFocusTex,
-        prevWeight: hasPrev ? Math.max(0, 1 - mix) : 0,
-        nextWeight: hasNext ? Math.min(1, mix) : 0,
-      };
+      return { ready: true, fade, baseTex, focusTex, hasFocusTex };
     }
 
     return { prepare, sync };
@@ -2786,46 +2687,17 @@
   function createFallback2D(canvas, atlas, invalidate) {
     const img = new Image();
     let imgReady = false;
-    let cachedPanorama = null;
     img.onload = () => {
       imgReady = true;
       invalidate();
     };
     img.src = "generated/atlas-nebulae.webp?v=" + atlas.version;
 
-    function getPanoramaCanvas() {
-      if (cachedPanorama) return cachedPanorama;
-      const off = document.createElement("canvas");
-      off.width = atlas.width;
-      off.height = atlas.height;
-      const octx = off.getContext("2d");
-      const { tile, columns, sprites, panorama } = atlas;
-      if (panorama) {
-        for (const [i, offset] of panorama.origins.entries()) {
-          const sx = (panorama.start + i) % columns * tile;
-          const sy = Math.floor((panorama.start + i) / columns) * tile;
-          octx.drawImage(img, sx, sy, tile, tile, offset % atlas.width, Math.floor(offset / atlas.width), tile, tile);
-        }
-      } else {
-        octx.globalCompositeOperation = "screen";
-        for (const { start, origins } of Object.values(sprites)) {
-          for (const [i, offset] of origins.entries()) {
-            const sx = (start + i) % columns * tile;
-            const sy = Math.floor((start + i) / columns) * tile;
-            octx.drawImage(img, sx, sy, tile, tile, offset % atlas.width, Math.floor(offset / atlas.width), tile, tile);
-          }
-        }
-      }
-      cachedPanorama = off;
-      return off;
-    }
-
     return {
       isWebGL: false,
-      isSoftGpu: true,
       render(snapshot, starData, starCount) {
         const { width, height } = snapshot.size;
-        const ratio = Math.min(devicePixelRatio || 1, 1.5);
+        const ratio = Math.min(devicePixelRatio || 1, 2);
         const tw = Math.round(width * ratio);
         const th = Math.round(height * ratio);
         if (canvas.width !== tw || canvas.height !== th) {
@@ -2844,10 +2716,17 @@
         if (imgReady && snapshot.nebulaAlpha > 0.01) {
           ctx.save();
           ctx.globalCompositeOperation = "lighter";
-          ctx.globalAlpha = snapshot.nebulaAlpha * 0.78;
+          ctx.globalAlpha = snapshot.nebulaAlpha * 0.62;
           ctx.translate(width / 2 + (atlas.left - snapshot.pose.x) * snapshot.scale, height / 2 + (atlas.top - snapshot.pose.y) * snapshot.scale);
           ctx.scale(snapshot.scale / atlas.scale, snapshot.scale / atlas.scale);
-          ctx.drawImage(getPanoramaCanvas(), 0, 0);
+          const { tile, columns, sprites } = atlas;
+          for (const { start, origins } of Object.values(sprites)) {
+            for (const [i, offset] of origins.entries()) {
+              const sx = (start + i) % columns * tile;
+              const sy = Math.floor((start + i) / columns) * tile;
+              ctx.drawImage(img, sx, sy, tile, tile, offset % atlas.width, Math.floor(offset / atlas.width), tile, tile);
+            }
+          }
           ctx.restore();
         }
 
@@ -2872,9 +2751,6 @@
         ctx.restore();
         return { animating: false };
       },
-      renderAmbient() {
-        return { animating: false };
-      },
     };
   }
 
@@ -2895,15 +2771,11 @@
 
     if (!gl) return createFallback2D(canvas, atlas, invalidate);
 
-    const isSoftGpu = detectSoftwareRenderer(gl);
-
-    let cloudProg;
-    let skyProg;
+    let cosmosProg;
     let nebulaProg;
     let starProg;
     try {
-      cloudProg = createProgram(gl, COSMOS_VS, CLOUD_FS);
-      skyProg = createProgram(gl, COSMOS_VS, SKY_COMPOSITE_FS);
+      cosmosProg = createProgram(gl, COSMOS_VS, COSMOS_FS);
       nebulaProg = createProgram(gl, NEBULA_VS, NEBULA_FS);
       starProg = createProgram(gl, STAR_VS, STAR_FS);
     } catch (err) {
@@ -2936,37 +2808,16 @@
     }
     gl.bindVertexArray(null);
 
-    // Offscreen low-res framebuffer for smooth Milky Way FBM clouds (95%+ pixel reduction!)
-    const cloudTex = gl.createTexture();
-    gl.bindTexture(gl.TEXTURE_2D, cloudTex);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
-    const cloudFbo = gl.createFramebuffer();
-    let cloudW = 0;
-    let cloudH = 0;
-    let lastCloud = null;
-
-    const uCloud = {
-      aspect: gl.getUniformLocation(cloudProg, "uAspect"),
-      cam: gl.getUniformLocation(cloudProg, "uCamera"),
-      zoom: gl.getUniformLocation(cloudProg, "uZoom"),
-      time: gl.getUniformLocation(cloudProg, "uTime"),
-      nebAlpha: gl.getUniformLocation(cloudProg, "uNebulaAlpha"),
-      nebFocus: gl.getUniformLocation(cloudProg, "uNebulaFocus"),
-      secAlpha: gl.getUniformLocation(cloudProg, "uSecAlpha"),
-    };
-
-    const uSky = {
-      cloudTex: gl.getUniformLocation(skyProg, "uCloudTex"),
-      res: gl.getUniformLocation(skyProg, "uResolution"),
-      cam: gl.getUniformLocation(skyProg, "uCamera"),
-      ptr: gl.getUniformLocation(skyProg, "uPointer"),
-      zoom: gl.getUniformLocation(skyProg, "uZoom"),
-      time: gl.getUniformLocation(skyProg, "uTime"),
-      reveal: gl.getUniformLocation(skyProg, "uReveal"),
-      secAlpha: gl.getUniformLocation(skyProg, "uSecAlpha"),
+    const uCosmos = {
+      res: gl.getUniformLocation(cosmosProg, "uResolution"),
+      cam: gl.getUniformLocation(cosmosProg, "uCamera"),
+      ptr: gl.getUniformLocation(cosmosProg, "uPointer"),
+      zoom: gl.getUniformLocation(cosmosProg, "uZoom"),
+      time: gl.getUniformLocation(cosmosProg, "uTime"),
+      nebAlpha: gl.getUniformLocation(cosmosProg, "uNebulaAlpha"),
+      nebFocus: gl.getUniformLocation(cosmosProg, "uNebulaFocus"),
+      reveal: gl.getUniformLocation(cosmosProg, "uReveal"),
+      secAlpha: gl.getUniformLocation(cosmosProg, "uSecAlpha"),
     };
 
     const uNebula = {
@@ -2988,81 +2839,11 @@
     let smoothPtrX = 0.5;
     let smoothPtrY = 0.5;
     let smoothPtrA = 0;
-    let adaptiveScale = isSoftGpu ? 0.75 : 1.0;
-    let slowFrames = 0;
-    let lastRenderSnap = null;
-    let lastStarCount = 0;
-    let lastIntroMix = 1;
-    let lastPointer = null;
 
-    function ensureCloudTarget(width, height) {
-      const scale = isSoftGpu ? 0.28 : 0.42;
-      const nextW = Math.max(160, Math.min(720, Math.round(width * scale)));
-      const nextH = Math.max(120, Math.min(480, Math.round(height * scale)));
-      if (nextW === cloudW && nextH === cloudH) return false;
-      cloudW = nextW;
-      cloudH = nextH;
-      gl.bindTexture(gl.TEXTURE_2D, cloudTex);
-      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, cloudW, cloudH, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
-      gl.bindFramebuffer(gl.FRAMEBUFFER, cloudFbo);
-      gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, cloudTex, 0);
-      gl.bindFramebuffer(gl.FRAMEBUFFER, null);
-      lastCloud = null;
-      return true;
-    }
-
-    function renderCloudPass(snapshot, elapsed, reducedMotion) {
-      const { width, height } = snapshot.size;
-      ensureCloudTarget(width, height);
-      const aspect = width / Math.max(1, height);
-      const secAlpha = snapshot.secAlpha ?? 0;
-      const nebAlpha = snapshot.nebulaAlpha;
-      const nebFocus = snapshot.nebulaBlend.focus;
-      const driftInterval = isSoftGpu ? 0.5 : 0.16;
-
-      const dirty = !lastCloud
-        || Math.abs(snapshot.pose.x - lastCloud.x) > 0.02
-        || Math.abs(snapshot.pose.y - lastCloud.y) > 0.02
-        || Math.abs(snapshot.pose.zoom - lastCloud.zoom) > 0.0005
-        || Math.abs(nebAlpha - lastCloud.nebAlpha) > 0.002
-        || Math.abs(nebFocus - lastCloud.nebFocus) > 0.002
-        || Math.abs(secAlpha - lastCloud.secAlpha) > 0.002
-        || (!reducedMotion && Math.abs(elapsed - lastCloud.time) >= driftInterval);
-
-      if (!dirty) return;
-
-      gl.bindFramebuffer(gl.FRAMEBUFFER, cloudFbo);
-      gl.viewport(0, 0, cloudW, cloudH);
-      gl.disable(gl.BLEND);
-      gl.useProgram(cloudProg);
-      gl.bindVertexArray(emptyVao);
-      gl.uniform1f(uCloud.aspect, aspect);
-      gl.uniform2f(uCloud.cam, snapshot.pose.x, snapshot.pose.y);
-      gl.uniform1f(uCloud.zoom, snapshot.pose.zoom);
-      gl.uniform1f(uCloud.time, elapsed);
-      gl.uniform1f(uCloud.nebAlpha, nebAlpha);
-      gl.uniform1f(uCloud.nebFocus, nebFocus);
-      gl.uniform1f(uCloud.secAlpha, secAlpha);
-      gl.drawArrays(gl.TRIANGLES, 0, 3);
-      gl.bindFramebuffer(gl.FRAMEBUFFER, null);
-
-      lastCloud = {
-        x: snapshot.pose.x,
-        y: snapshot.pose.y,
-        zoom: snapshot.pose.zoom,
-        nebAlpha,
-        nebFocus,
-        secAlpha,
-        time: elapsed,
-      };
-    }
-
-    function renderFrame(snapshot, starData, starCount, uploadStars, { now = performance.now(), reducedMotion = false, introMix = 1, pointer = null } = {}) {
-      const t0 = performance.now();
+    function render(snapshot, starData, starCount, { now = performance.now(), reducedMotion = false, introMix = 1, pointer = null } = {}) {
       nebulae.prepare(snapshot.mode);
       const { width, height } = snapshot.size;
-      const dprCap = isSoftGpu ? 0.75 : Math.min(devicePixelRatio || 1, 1.5);
-      const ratio = Math.max(0.7, dprCap * adaptiveScale);
+      const ratio = Math.min(devicePixelRatio || 1, 2);
       const tw = Math.max(1, Math.round(width * ratio));
       const th = Math.max(1, Math.round(height * ratio));
       if (canvas.width !== tw || canvas.height !== th) {
@@ -3070,45 +2851,35 @@
         canvas.height = th;
       }
 
-      let pointerSettling = false;
       if (pointer && width > 1 && height > 1) {
         const tx = pointer.x / width;
         const ty = 1 - pointer.y / height;
-        const dx = tx - smoothPtrX;
-        const dy = ty - smoothPtrY;
-        smoothPtrX += dx * 0.16;
-        smoothPtrY += dy * 0.16;
+        smoothPtrX += (tx - smoothPtrX) * 0.16;
+        smoothPtrY += (ty - smoothPtrY) * 0.16;
         smoothPtrA += (1 - smoothPtrA) * 0.12;
-        if (Math.abs(dx) > 0.002 || Math.abs(dy) > 0.002 || smoothPtrA < 0.98) pointerSettling = true;
-      } else if (smoothPtrA > 0.004) {
-        smoothPtrA *= 0.88;
-        pointerSettling = smoothPtrA > 0.008;
-        if (!pointerSettling) smoothPtrA = 0;
+      } else {
+        smoothPtrA *= 0.90;
       }
 
+      gl.viewport(0, 0, tw, th);
       const elapsed = reducedMotion ? 0 : (now - startTime) * 0.001;
 
-      // Pass 1A: Cached low-res Milky Way FBM clouds
-      renderCloudPass(snapshot, elapsed, reducedMotion);
-
-      // Pass 1B: Full-screen composite + crisp multi-depth parallax stars + pointer lens
-      gl.viewport(0, 0, tw, th);
+      // Pass 1: Deep Procedural Cosmos + Multi-Depth 3D Parallax Starfields + Level-2 Micro Cosmos
       gl.disable(gl.BLEND);
-      gl.useProgram(skyProg);
+      gl.useProgram(cosmosProg);
       gl.bindVertexArray(emptyVao);
-      gl.activeTexture(gl.TEXTURE0);
-      gl.bindTexture(gl.TEXTURE_2D, cloudTex);
-      gl.uniform1i(uSky.cloudTex, 0);
-      gl.uniform2f(uSky.res, tw, th);
-      gl.uniform2f(uSky.cam, snapshot.pose.x, snapshot.pose.y);
-      gl.uniform3f(uSky.ptr, smoothPtrX, smoothPtrY, smoothPtrA);
-      gl.uniform1f(uSky.zoom, snapshot.pose.zoom);
-      gl.uniform1f(uSky.time, elapsed);
-      gl.uniform1f(uSky.reveal, introMix);
-      gl.uniform1f(uSky.secAlpha, snapshot.secAlpha ?? 0);
+      gl.uniform2f(uCosmos.res, tw, th);
+      gl.uniform2f(uCosmos.cam, snapshot.pose.x, snapshot.pose.y);
+      gl.uniform3f(uCosmos.ptr, smoothPtrX, smoothPtrY, smoothPtrA);
+      gl.uniform1f(uCosmos.zoom, snapshot.pose.zoom);
+      gl.uniform1f(uCosmos.time, elapsed);
+      gl.uniform1f(uCosmos.nebAlpha, snapshot.nebulaAlpha);
+      gl.uniform1f(uCosmos.nebFocus, snapshot.nebulaBlend.focus);
+      gl.uniform1f(uCosmos.reveal, introMix);
+      gl.uniform1f(uCosmos.secAlpha, snapshot.secAlpha ?? 0);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
 
-      // Pass 2: Volumetric Problem Nebulae (Zero-stutter dual-texture crossfade!)
+      // Pass 2: Volumetric Problem Nebulae (Harmonized Astrophotography Panorama vs Jewel-Chromatic Selection)
       let nebulaAnimating = false;
       if (snapshot.nebulaAlpha > 0.002) {
         const state = nebulae.sync(snapshot.nebulaBlend);
@@ -3129,6 +2900,7 @@
           gl.uniform1i(uNebula.tex, 0);
           gl.uniform1f(uNebula.time, elapsed);
 
+          // Dedicated physics-synthesized 12-band panoramic nebula (pure chroma + jet-black voids!)
           const baseAlpha = (0.88 - 0.80 * snapshot.nebulaBlend.focus) * opacity;
           if (baseAlpha > 0.004) {
             gl.activeTexture(gl.TEXTURE0);
@@ -3138,27 +2910,18 @@
             gl.drawArrays(gl.TRIANGLES, 0, 6);
           }
 
-          const prevAlpha = state.prevWeight * 0.96 * opacity;
-          if (prevAlpha > 0.004) {
+          // Focused illuminated problem bands (e.g. 意识 + 自我) — pure authentic luminous chromatic drama!
+          if (state.hasFocusTex) {
             gl.activeTexture(gl.TEXTURE0);
-            gl.bindTexture(gl.TEXTURE_2D, state.prevFocusTex);
-            gl.uniform1f(uNebula.alpha, prevAlpha);
-            gl.uniform1f(uNebula.boost, 1.14);
-            gl.drawArrays(gl.TRIANGLES, 0, 6);
-          }
-
-          const nextAlpha = state.nextWeight * 0.96 * opacity;
-          if (nextAlpha > 0.004) {
-            gl.activeTexture(gl.TEXTURE0);
-            gl.bindTexture(gl.TEXTURE_2D, state.nextFocusTex);
-            gl.uniform1f(uNebula.alpha, nextAlpha);
+            gl.bindTexture(gl.TEXTURE_2D, state.focusTex);
+            gl.uniform1f(uNebula.alpha, 0.96 * opacity);
             gl.uniform1f(uNebula.boost, 1.14);
             gl.drawArrays(gl.TRIANGLES, 0, 6);
           }
         }
       }
 
-      // Pass 3: Instanced Optical Stars, Diffraction Archetypes, Nebula Coronas & Planetary Aureoles
+      // Pass 3: Instanced Physically-Inspired Optical Stars, Diffraction Archetypes, Nebula Coronas & Planetary Aureoles
       const count = Math.min(MAX_STARS, starCount);
       if (count > 0) {
         gl.enable(gl.BLEND);
@@ -3167,52 +2930,16 @@
         gl.bindVertexArray(starVao);
         gl.uniform2f(uStar.res, width, height);
         gl.uniform1f(uStar.time, elapsed);
-        if (uploadStars && starData) {
-          gl.bindBuffer(gl.ARRAY_BUFFER, starBuffer);
-          gl.bufferSubData(gl.ARRAY_BUFFER, 0, starData.subarray(0, count * INSTANCE_STRIDE));
-        }
+        gl.bindBuffer(gl.ARRAY_BUFFER, starBuffer);
+        gl.bufferSubData(gl.ARRAY_BUFFER, 0, starData.subarray(0, count * INSTANCE_STRIDE));
         gl.drawArraysInstanced(gl.TRIANGLES, 0, 6, count);
       }
 
       gl.bindVertexArray(null);
-
-      // Gentle adaptive resolution downgrade if WebGL submission itself is consistently slow
-      const elapsedMs = performance.now() - t0;
-      if (!isSoftGpu && adaptiveScale > 0.72) {
-        if (elapsedMs > 18) {
-          slowFrames++;
-          if (slowFrames >= 12) {
-            adaptiveScale = Math.max(0.72, adaptiveScale - 0.14);
-            slowFrames = 0;
-          }
-        } else {
-          slowFrames = Math.max(0, slowFrames - 1);
-        }
-      }
-
-      return { animating: nebulaAnimating, pointerSettling };
+      return { animating: nebulaAnimating };
     }
 
-    function render(snapshot, starData, starCount, options = {}) {
-      lastRenderSnap = snapshot;
-      lastStarCount = starCount;
-      lastIntroMix = options.introMix ?? 1;
-      lastPointer = options.pointer ?? null;
-      return renderFrame(snapshot, starData, starCount, true, options);
-    }
-
-    function renderAmbient(now, { reducedMotion = false, pointer = lastPointer } = {}) {
-      if (!lastRenderSnap) return { animating: false, pointerSettling: false };
-      lastPointer = pointer;
-      return renderFrame(lastRenderSnap, null, lastStarCount, false, {
-        now,
-        reducedMotion,
-        introMix: lastIntroMix,
-        pointer,
-      });
-    }
-
-    return { isWebGL: true, isSoftGpu, render, renderAmbient };
+    return { isWebGL: true, render };
   }
 
 
@@ -3220,7 +2947,11 @@
   })();
 
   __modules["src/ui/canvas-renderer.js"] = (() => {
-  const { hitTestEdges } = __modules["src/engine/edge-geometry.js"];const { nodeLabels } = __modules["src/engine/graph-model.js"];const { inside } = __modules["src/engine/scene.js"];const { getPersonIdentity, getPlanetSurfaceCanvas, getWorkIdentity, rgba, stableHash } = __modules["src/ui/celestial-identity.js"];const { createCosmosWebGL, INSTANCE_STRIDE, MAX_STARS } = __modules["src/ui/cosmos-webgl.js"];
+  const { hitTestEdges } = __modules["src/engine/edge-geometry.js"];
+  const { nodeLabels } = __modules["src/engine/graph-model.js"];
+  const { inside } = __modules["src/engine/scene.js"];
+  const { getPersonIdentity, getPlanetSurfaceCanvas, getWorkIdentity, rgba, stableHash } = __modules["src/ui/celestial-identity.js"];
+  const { createCosmosWebGL, INSTANCE_STRIDE, MAX_STARS } = __modules["src/ui/cosmos-webgl.js"];
   const eras = [
     { id: "ancient", title: "古典时代", short: "古典", color: "#e8c682" },
     { id: "medieval", title: "晚古与中世纪", short: "中世纪", color: "#d8997e" },
@@ -3247,70 +2978,8 @@
   const TAU = Math.PI * 2;
   const dom = (tag, className) => Object.assign(document.createElement(tag), { className });
 
-  let cachedPhaseShadeSprite = null;
-  function getPhaseShadeSprite() {
-    if (cachedPhaseShadeSprite) return cachedPhaseShadeSprite;
-    const size = 192;
-    const cx = size / 2;
-    const cy = size / 2;
-    const radius = size * 0.48;
-    const off = document.createElement("canvas");
-    off.width = size;
-    off.height = size;
-    const octx = off.getContext("2d");
-
-    octx.save();
-    octx.beginPath();
-    octx.arc(cx, cy, radius, 0, TAU);
-    octx.clip();
-
-    // Normalized chiaroscuro phase shading lit from angle 0 (rotated per planet at draw time)
-    const sunX = cx + radius * 0.56;
-    const sunY = cy;
-    const shadowGrad = octx.createRadialGradient(sunX, sunY, radius * 0.18, cx, cy, radius * 1.32);
-    shadowGrad.addColorStop(0, "rgba(255, 250, 238, 0.16)");
-    shadowGrad.addColorStop(0.42, "rgba(0, 0, 0, 0)");
-    shadowGrad.addColorStop(0.72, "rgba(3, 5, 12, 0.72)");
-    shadowGrad.addColorStop(1, "rgba(2, 4, 10, 0.94)");
-    octx.fillStyle = shadowGrad;
-    octx.fillRect(0, 0, size, size);
-
-    const limbGrad = octx.createRadialGradient(cx + radius * 0.56 * 1.38, cy, radius * 0.04, cx + radius * 0.28, cy, radius * 0.85);
-    limbGrad.addColorStop(0, "rgba(246, 236, 214, 0.30)");
-    limbGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
-    octx.fillStyle = limbGrad;
-    octx.fillRect(0, 0, size, size);
-    octx.restore();
-
-    cachedPhaseShadeSprite = off;
-    return off;
-  }
-
-  let cachedSparkSprite = null;
-  function getSparkSprite() {
-    if (cachedSparkSprite) return cachedSparkSprite;
-    const size = 32;
-    const half = size / 2;
-    const off = document.createElement("canvas");
-    off.width = size;
-    off.height = size;
-    const octx = off.getContext("2d");
-    const grad = octx.createRadialGradient(half, half, 0, half, half, half);
-    grad.addColorStop(0, "rgba(255, 248, 234, 0.82)");
-    grad.addColorStop(0.45, "rgba(240, 206, 142, 0.34)");
-    grad.addColorStop(1, "rgba(240, 206, 142, 0)");
-    octx.fillStyle = grad;
-    octx.fillRect(0, 0, size, size);
-    cachedSparkSprite = off;
-    return off;
-  }
-
-  let cumScratch = new Float32Array(256);
-  function ensureCumScratch(len) {
-    if (cumScratch.length < len) {
-      cumScratch = new Float32Array(Math.max(len, cumScratch.length * 2));
-    }
-    return cumScratch;
+  function placeGpu(element, x, y) {
+    element.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) translate(-50%, -50%)`;
   }
 
   function sync(cache, items, key, create, update) {
@@ -3464,7 +3133,7 @@
     if (targetDist <= 0) return polyline[0];
     if (targetDist >= totalLength) return polyline[polyline.length - 1];
     let lo = 0;
-    let hi = polyline.length - 1;
+    let hi = cumLengths.length - 1;
     while (lo < hi - 1) {
       const mid = (lo + hi) >> 1;
       if (cumLengths[mid] <= targetDist) lo = mid;
@@ -3495,6 +3164,24 @@
       ctx.fillText(chars[i], 0, 0);
       ctx.restore();
     }
+    ctx.restore();
+  }
+
+  function drawArrowhead(ctx, arrow, color, alpha, width) {
+    if (!arrow?.show) return;
+    const { tipX, tipY, angle } = arrow;
+    const wing = 5.4;
+    ctx.save();
+    ctx.strokeStyle = color;
+    ctx.globalAlpha = alpha;
+    ctx.lineWidth = width;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    ctx.beginPath();
+    ctx.moveTo(tipX - wing * Math.cos(angle + 0.46), tipY - wing * Math.sin(angle + 0.46));
+    ctx.lineTo(tipX, tipY);
+    ctx.lineTo(tipX - wing * Math.cos(angle - 0.46), tipY - wing * Math.sin(angle - 0.46));
+    ctx.stroke();
     ctx.restore();
   }
 
@@ -3702,24 +3389,45 @@
     // 1. Back half of whisper-thin translucent rings / armillary hoops
     drawPlanetRings(ctx, radius, ringStyle, tilt, patina, active, true, secAlpha);
 
-    // 2. Cached 192x192 nocturnal-mineral sphere + pre-baked chiaroscuro phase shading (zero per-frame clip/gradients!)
+    // 2. Cached 192x192 nocturnal-mineral & copperplate engraved celestial sphere
     const sprite = getPlanetSurfaceCanvas(node.id, identity);
-    const drawR = radius / 0.96;
-    ctx.drawImage(sprite, -drawR, -drawR, drawR * 2, drawR * 2);
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(0, 0, radius, 0, TAU);
+    ctx.clip();
+
+    // Deep space dark base so night hemisphere melts effortlessly into the void
+    ctx.fillStyle = "#050811";
+    ctx.fillRect(-radius, -radius, radius * 2, radius * 2);
+    ctx.drawImage(sprite, -radius, -radius, radius * 2, radius * 2);
 
     // Subtle translucent ring shadow cast across planet surface at high magnification
     if (ringStyle !== "none" && radius >= 15) {
       ctx.save();
       ctx.rotate(tilt);
-      ctx.fillStyle = "rgba(3, 5, 12, 0.26)";
-      ctx.fillRect(-radius * 0.92, radius * 0.04, radius * 1.84, radius * 0.11);
+      ctx.fillStyle = "rgba(3, 5, 12, 0.28)";
+      ctx.fillRect(-radius * 1.1, radius * 0.04, radius * 2.2, radius * 0.12);
       ctx.restore();
     }
 
-    // Authentic astronomical chiaroscuro phase shading via rotated pre-baked sprite
-    ctx.save();
-    ctx.rotate(lightAngle);
-    ctx.drawImage(getPhaseShadeSprite(), -drawR, -drawR, drawR * 2, drawR * 2);
+    // Authentic astronomical chiaroscuro phase shading (lit gibbous/crescent limb faces the philosopher's star;
+    // dark night hemisphere sinks seamlessly into cosmic velvet — zero flat cartoon ball!)
+    const sunX = Math.cos(lightAngle) * radius * 0.56;
+    const sunY = Math.sin(lightAngle) * radius * 0.56;
+    const shadowGrad = ctx.createRadialGradient(sunX, sunY, radius * 0.18, 0, 0, radius * 1.32);
+    shadowGrad.addColorStop(0, "rgba(255, 250, 238, 0.16)");
+    shadowGrad.addColorStop(0.42, "rgba(0, 0, 0, 0)");
+    shadowGrad.addColorStop(0.72, "rgba(3, 5, 12, 0.72)");
+    shadowGrad.addColorStop(1, "rgba(2, 4, 10, 0.94)");
+    ctx.fillStyle = shadowGrad;
+    ctx.fillRect(-radius, -radius, radius * 2, radius * 2);
+
+    // Delicate atmospheric Fresnel sheen strictly on the star-facing edge
+    const limbGrad = ctx.createRadialGradient(sunX * 1.38, sunY * 1.38, radius * 0.04, sunX * 0.5, sunY * 0.5, radius * 0.85);
+    limbGrad.addColorStop(0, rgba(archetype.rimRgb, 0.42));
+    limbGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
+    ctx.fillStyle = limbGrad;
+    ctx.fillRect(-radius, -radius, radius * 2, radius * 2);
     ctx.restore();
 
     // 3. Directional sunlit crescent rim arc (NEVER a cartoon 360° opaque white border around the night side!)
@@ -4353,52 +4061,33 @@
        Restrained, Scale-Aware Precision Relation Lines & Stardust Pulses
        ========================================================================== */
 
-    function drawEdgePath(ctx, segments, style, alpha, lineWidth, haloAlpha, haloWidth, useCoreIvory, dashState) {
+    function drawEdgePath(ctx, segments, style, alpha, lineWidth, haloAlpha, haloWidth, useCoreIvory) {
       if (!traceSegments(ctx, segments)) return;
       if (haloAlpha > 0.005) {
-        if (dashState.current !== null) {
-          ctx.setLineDash([]);
-          dashState.current = null;
-        }
+        ctx.save();
         ctx.strokeStyle = style.color;
         ctx.globalAlpha = haloAlpha;
         ctx.lineWidth = haloWidth;
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
         ctx.stroke();
+        ctx.restore();
       }
-      const nextDash = style.dash || null;
-      if (dashState.current !== nextDash) {
-        ctx.setLineDash(nextDash || []);
-        dashState.current = nextDash;
-      }
+      ctx.save();
       ctx.strokeStyle = useCoreIvory ? "#f8ebd0" : style.color;
       ctx.globalAlpha = alpha;
       ctx.lineWidth = lineWidth;
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      if (style.dash) ctx.setLineDash(style.dash);
       ctx.stroke();
-    }
-
-    function drawEdgeArrow(ctx, arrow, color, alpha, width, dashState) {
-      if (!arrow?.show) return;
-      if (dashState.current !== null) {
-        ctx.setLineDash([]);
-        dashState.current = null;
-      }
-      const { tipX, tipY, angle } = arrow;
-      const wing = 5.4;
-      ctx.strokeStyle = color;
-      ctx.globalAlpha = alpha;
-      ctx.lineWidth = width;
-      ctx.beginPath();
-      ctx.moveTo(tipX - wing * Math.cos(angle + 0.46), tipY - wing * Math.sin(angle + 0.46));
-      ctx.lineTo(tipX, tipY);
-      ctx.lineTo(tipX - wing * Math.cos(angle - 0.46), tipY - wing * Math.sin(angle - 0.46));
-      ctx.stroke();
+      ctx.restore();
     }
 
     function drawStardustPulses(ctx, item, style, now, reducedMotion, scaleDamp) {
       if (reducedMotion || !item.polyline || item.polyline.length < 2) return;
       const pts = item.polyline;
-      const cum = ensureCumScratch(pts.length);
-      cum[0] = 0;
+      const cum = new Float32Array(pts.length);
       let total = 0;
       for (let i = 1; i < pts.length; i++) {
         total += Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y);
@@ -4413,7 +4102,6 @@
       const count = isSpoke ? 1 : Math.max(1, Math.min(2, Math.ceil(total / spacing)));
       const phaseOffset = hash01(item.edge.id) * spacing;
       const baseDist = ((now * 0.001 * speed + phaseOffset) % spacing);
-      const spark = getSparkSprite();
 
       ctx.save();
       ctx.globalCompositeOperation = "lighter";
@@ -4429,16 +4117,21 @@
           const pos = samplePointAtDistance(pts, cum, total, d);
           if (!pos) continue;
           const frac = 1 - s / steps;
-          const drawR = ((isSpoke ? 0.85 : 1.0) + frac * (isSpoke ? 1.2 : 1.7)) * 2.2;
-          ctx.globalAlpha = Math.min(1, frac * frac * alpha);
-          ctx.drawImage(spark, pos.x - drawR, pos.y - drawR, drawR * 2, drawR * 2);
+          const rad = (isSpoke ? 0.85 : 1.0) + frac * (isSpoke ? 1.2 : 1.7);
+          const grad = ctx.createRadialGradient(pos.x, pos.y, 0, pos.x, pos.y, rad * 2.2);
+          grad.addColorStop(0, `rgba(255, 248, 234, ${(0.76 * frac * frac * alpha).toFixed(3)})`);
+          grad.addColorStop(0.5, `rgba(240, 206, 142, ${(0.30 * frac * alpha).toFixed(3)})`);
+          grad.addColorStop(1, "rgba(240, 206, 142, 0)");
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.arc(pos.x, pos.y, rad * 2.2, 0, TAU);
+          ctx.fill();
         }
       }
 
       // Subtle delicate sparkling dust motes only on focused cross-person history arcs
       if (item.edge.kind === "history" && scaleDamp > 0.55) {
         const moteCount = Math.min(12, Math.floor(total / 48));
-        ctx.fillStyle = style.color;
         for (let m = 0; m < moteCount; m++) {
           const seed = hash01(item.edge.id + ":" + m);
           const dist = ((seed * total + now * 0.009) % total);
@@ -4446,6 +4139,7 @@
           if (!pos) continue;
           const jitter = (seed - 0.5) * 6.5;
           const twinkle = 0.35 + 0.65 * Math.sin(now * 0.0035 + seed * 31.4);
+          ctx.fillStyle = style.color;
           ctx.globalAlpha = 0.40 * twinkle * alpha;
           ctx.beginPath();
           ctx.arc(pos.x + jitter * 0.55, pos.y - jitter * 0.45, 0.7 + seed * 0.65, 0, TAU);
@@ -4661,15 +4355,10 @@
         alidadeOwner = null;
       }
 
-      // 4. Restrained, Scale-Aware Precision Edges (Batched state, zero per-edge save/restore!)
+      // 4. Restrained, Scale-Aware Precision Edges (No More Blinding High-Zoom Beams!)
       let hasEdgeFade = false;
       const focusedEdges = [];
       const dimAmbient = snapshot.hasFocus ? 0.42 : 1.0;
-
-      ctx.save();
-      ctx.lineCap = "round";
-      ctx.lineJoin = "round";
-      const dashState = { current: null };
 
       for (const item of snapshot.edges) {
         if (item.fadeSegments && item.fadeAlpha > 0.01) hasEdgeFade = true;
@@ -4684,12 +4373,12 @@
         const lw = isSpoke ? 0.62 : isHistory ? 0.72 : 0.68;
         if (baseAlpha <= 0.01) continue;
         if (item.fadeSegments && item.fadeAlpha > 0.01) {
-          drawEdgePath(ctx, item.fadeSegments, style, baseAlpha * item.fadeAlpha, lw, 0, 0, false, dashState);
-          drawEdgePath(ctx, item.segments, style, baseAlpha * (1 - item.fadeAlpha * 0.5), lw, 0, 0, false, dashState);
+          drawEdgePath(ctx, item.fadeSegments, style, baseAlpha * item.fadeAlpha, lw, 0, 0, false);
+          drawEdgePath(ctx, item.segments, style, baseAlpha * (1 - item.fadeAlpha * 0.5), lw, 0, 0, false);
         } else {
-          drawEdgePath(ctx, item.segments, style, baseAlpha, lw, 0, 0, false, dashState);
+          drawEdgePath(ctx, item.segments, style, baseAlpha, lw, 0, 0, false);
         }
-        drawEdgeArrow(ctx, item.arrow, style.color, baseAlpha, 0.8, dashState);
+        drawArrowhead(ctx, item.arrow, style.color, baseAlpha, 0.8);
       }
 
       // Focused edges: disciplined, crisp optical hierarchy by kind & zoom level
@@ -4708,18 +4397,21 @@
         let useIvory;
 
         if (isSpoke) {
+          // Work->Section spoke: refined fine gold drafting line, never a thick laser!
           lineW = isExplicit ? 1.05 : 0.78;
           alpha = (isExplicit ? 0.78 : 0.44) * rev;
           haloAlpha = (isExplicit ? 0.14 : 0.05) * rev;
           haloW = isExplicit ? 2.8 : 1.8;
           useIvory = false;
         } else if (isHistory) {
+          // Cross-person history edge: luminous, delicate filament calibrated smoothly for both 5.4x and 66x
           lineW = isExplicit ? 1.38 : 1.15;
           alpha = (isExplicit ? 0.92 : 0.76) * rev * (isExplicit ? 1 : deepCalm);
           haloAlpha = (isExplicit ? 0.18 : 0.12) * rev * deepCalm;
           haloW = isExplicit ? 4.0 : 3.0;
           useIvory = isExplicit;
         } else {
+          // Internal theme-work / theme-relation
           lineW = isExplicit ? 1.15 : 0.92;
           alpha = (isExplicit ? 0.78 : 0.56) * rev * deepCalm;
           haloAlpha = (isExplicit ? 0.12 : 0.07) * rev * deepCalm;
@@ -4728,20 +4420,13 @@
         }
 
         if (item.fadeSegments && item.fadeAlpha > 0.01) {
-          drawEdgePath(ctx, item.fadeSegments, style, alpha * item.fadeAlpha * 0.5, lineW * 0.85, 0, 0, false, dashState);
+          drawEdgePath(ctx, item.fadeSegments, style, alpha * item.fadeAlpha * 0.5, lineW * 0.85, 0, 0, false);
         }
-        drawEdgePath(ctx, item.segments, style, alpha, lineW, haloAlpha, haloW, useIvory, dashState);
-        drawEdgeArrow(ctx, item.arrow, useIvory ? "#f8ebd0" : style.color, alpha, Math.max(1.0, lineW), dashState);
-      }
-      ctx.restore();
+        drawEdgePath(ctx, item.segments, style, alpha, lineW, haloAlpha, haloW, useIvory);
+        drawArrowhead(ctx, item.arrow, useIvory ? "#f8ebd0" : style.color, alpha, Math.max(1.0, lineW));
 
-      // Gentle restrained stardust pulse only on history edges or explicitly focused spokes
-      for (const item of focusedEdges) {
-        const isSpoke = item.edge.kind === "work-section";
-        const isHistory = item.edge.kind === "history";
-        const isExplicit = item.selected || item.hovered;
+        // Gentle restrained stardust pulse only on history edges or explicitly focused spokes
         if (isHistory || (isSpoke && isExplicit)) {
-          const style = lineStyles[isHistory ? item.edge.type : item.edge.kind] ?? lineStyles.承接;
           drawStardustPulses(ctx, item, style, now, reducedMotion, isHistory ? deepCalm : 0.72);
         }
       }
@@ -4928,31 +4613,16 @@
       return p;
     }
 
-    let viewportBox = null;
-    function refreshViewportBox() {
-      viewportBox = viewport.getBoundingClientRect();
-    }
-    const viewportBoxObserver = new ResizeObserver(refreshViewportBox);
-    viewportBoxObserver.observe(viewport);
-    window.addEventListener("scroll", refreshViewportBox, { passive: true });
-
     function localPoint(event) {
-      if (!viewportBox) refreshViewportBox();
-      return { x: event.clientX - viewportBox.left, y: event.clientY - viewportBox.top };
+      const box = viewport.getBoundingClientRect();
+      return { x: event.clientX - box.left, y: event.clientY - box.top };
     }
 
-    let pointerRaf = 0;
-    let pendingPointer = null;
-
-    function flushPointerMove() {
-      pointerRaf = 0;
-      const queued = pendingPointer;
-      pendingPointer = null;
-      if (!queued) return;
-      const { point, pointerType, onButton } = queued;
-      pointerPos = pointerType === "touch" ? null : point;
+    viewport.addEventListener("pointermove", event => {
+      const point = localPoint(event);
+      pointerPos = event.pointerType === "touch" ? null : point;
       onPointer?.(pointerPos);
-      if (onButton) {
+      if (event.target.closest("button")) {
         if (hoveredEdgeId) {
           hoveredEdgeId = null;
           viewport.classList.remove("is-edge-hover");
@@ -4967,23 +4637,9 @@
         viewport.classList.toggle("is-edge-hover", Boolean(nextId));
         onHover(nextId);
       }
-    }
-
-    viewport.addEventListener("pointermove", event => {
-      pendingPointer = {
-        point: localPoint(event),
-        pointerType: event.pointerType,
-        onButton: Boolean(event.target.closest("button")),
-      };
-      if (!pointerRaf) pointerRaf = requestAnimationFrame(flushPointerMove);
     });
 
     viewport.addEventListener("pointerleave", () => {
-      pendingPointer = null;
-      if (pointerRaf) {
-        cancelAnimationFrame(pointerRaf);
-        pointerRaf = 0;
-      }
       pointerPos = null;
       onPointer?.(null);
       if (hoveredEdgeId) {
@@ -5016,7 +4672,6 @@
     if (document.fonts?.ready) {
       document.fonts.ready.then(() => {
         labelCache.clear();
-        for (const entry of nodePool.values()) entry.subWidth = null;
         invalidate();
       });
     }
@@ -5263,7 +4918,6 @@
         label,
         caption,
         sub,
-        subWidth: null,
         visible: true,
         lastText: caption.textContent,
         lastTransform: "",
@@ -5316,7 +4970,7 @@
           entry.lastTransform = transform;
         }
 
-        const diameter = Math.round(computeHitDiameter(node, snapshot) / 2) * 2;
+        const diameter = Math.round(computeHitDiameter(node, snapshot));
         const sizeStr = diameter + "px";
         if (sizeStr !== entry.lastSize) {
           button.style.width = sizeStr;
@@ -5526,13 +5180,10 @@
         const hasSub = entry.lastShowSub;
         let subW = 0;
         if (hasSub && entry.sub) {
-          if (entry.subWidth === null) {
-            const subFont = node.depth === 2
-              ? '400 10.5px "Noto Serif SC", "Source Han Serif SC", Georgia, serif'
-              : 'italic 10.5px "Cormorant Garamond", Georgia, serif';
-            entry.subWidth = measureLinePx(entry.sub.textContent, subFont, 0.45) + 12;
-          }
-          subW = entry.subWidth;
+          const subFont = node.depth === 2
+            ? '400 10.5px "Noto Serif SC", "Source Han Serif SC", Georgia, serif'
+            : 'italic 10.5px "Cormorant Garamond", Georgia, serif';
+          subW = measureLinePx(entry.sub.textContent, subFont, 0.45) + 12;
         }
         const width = Math.max(meta.width, subW);
         const height = meta.height + (hasSub ? 15 : 0);
@@ -5887,24 +5538,13 @@
         button.textContent = region.label;
         button.addEventListener("click", () => onRegion(region.id));
         zones.append(button);
-        return { button, lastOpacity: "", lastTransform: "", lastActive: null, remove: () => button.remove() };
-      }, (entry, region) => {
-        const { button } = entry;
-        const fade = ((region.reveal ?? 1) * (snapshot.hasFocus && !region.active ? 0.34 : 0.82)).toFixed(3);
-        if (fade !== entry.lastOpacity) {
-          button.style.opacity = fade;
-          entry.lastOpacity = fade;
-        }
+        return button;
+      }, (button, region) => {
+        const fade = (region.reveal ?? 1) * (snapshot.hasFocus && !region.active ? 0.34 : 0.82);
+        button.style.opacity = fade.toFixed(3);
         const y = Math.max(snapshot.area.top + 18, region.center.y - 32);
-        const transform = `translate3d(${region.center.x.toFixed(2)}px, ${y.toFixed(2)}px, 0) translate(-50%, -50%)`;
-        if (transform !== entry.lastTransform) {
-          button.style.transform = transform;
-          entry.lastTransform = transform;
-        }
-        if (region.active !== entry.lastActive) {
-          button.setAttribute("aria-pressed", String(region.active));
-          entry.lastActive = region.active;
-        }
+        placeGpu(button, region.center.x, y);
+        button.setAttribute("aria-pressed", String(region.active));
         const w = Array.from(region.label).length * 14 + 14;
         regionBoxes.push({ left: region.center.x - w / 2, right: region.center.x + w / 2, top: y - 10, bottom: y + 10 });
       });
@@ -5953,14 +5593,10 @@
         button.style.setProperty("--tone", nodeColor(node));
         button.addEventListener("click", () => onNode(node.id));
         beyond.append(button);
-        return { button, dirEl: dir, lastDir: "", lastDisplay: "", lastTransform: "", remove: () => button.remove() };
-      }, (entry, item) => {
-        const { button, dirEl } = entry;
-        const nextDir = compassArrow(item.screen.x - areaCenterX, item.screen.y - areaCenterY);
-        if (nextDir !== entry.lastDir) {
-          dirEl.textContent = nextDir;
-          entry.lastDir = nextDir;
-        }
+        return button;
+      }, (button, item) => {
+        const dirEl = button.querySelector(".beyond-dir");
+        if (dirEl) dirEl.textContent = compassArrow(item.screen.x - areaCenterX, item.screen.y - areaCenterY);
 
         const rawX = Math.max(safeLeft, Math.min(safeRight, item.screen.x));
         const rawY = Math.max(safeTop, Math.min(safeBottom, item.screen.y));
@@ -5977,6 +5613,7 @@
           }
         }
         if (!chosen) {
+          // Overflow gracefully onto nearest vertical side edge if horizontal edge is full
           const sideX = rawX < areaCenterX ? safeLeft : safeRight;
           for (const s of [0, -1, 1, -2, 2, -3, 3, -4, 4]) {
             const cy = Math.max(safeTop + 26, Math.min(safeBottom - 26, rawY + s * 48));
@@ -5988,23 +5625,13 @@
         }
 
         if (!chosen) {
-          if (entry.lastDisplay !== "none") {
-            button.style.display = "none";
-            entry.lastDisplay = "none";
-          }
+          button.style.display = "none";
           return;
         }
-        if (entry.lastDisplay !== "") {
-          button.style.display = "";
-          entry.lastDisplay = "";
-        }
+        button.style.display = "";
         placedRemotes.push(chosen);
         remoteBoxes.push({ left: chosen.x - 90, right: chosen.x + 90, top: chosen.y - 22, bottom: chosen.y + 22 });
-        const transform = `translate3d(${chosen.x.toFixed(2)}px, ${chosen.y.toFixed(2)}px, 0) translate(-50%, -50%)`;
-        if (transform !== entry.lastTransform) {
-          button.style.transform = transform;
-          entry.lastTransform = transform;
-        }
+        placeGpu(button, chosen.x, chosen.y);
       });
 
       // 5. Accessible Star Targets + Exact Measured Semantic Typography & Full All-Object Collision Grid
@@ -6017,25 +5644,19 @@
 
       return {
         animating: dynamicStatus.animating || glStatus.animating,
-        pointerSettling: Boolean(glStatus.pointerSettling),
       };
     }
 
-    function drawAmbient(now) {
-      return cosmosWebGL.renderAmbient(now, {
-        reducedMotion: reducedMotion(),
-        pointer: pointerPos,
-      });
-    }
-
-    return { draw, drawAmbient, isSoftGpu: Boolean(cosmosWebGL.isSoftGpu) };
+    return { draw };
   }
 
   return { eras, lineStyles, createRenderer };
   })();
 
   __modules["src/ui/hud.js"] = (() => {
-  const { nodeLabels } = __modules["src/engine/graph-model.js"];const { categories } = __modules["src/engine/state.js"];const { eras, lineStyles } = __modules["src/ui/canvas-renderer.js"];
+  const { nodeLabels } = __modules["src/engine/graph-model.js"];
+  const { categories } = __modules["src/engine/state.js"];
+  const { eras, lineStyles } = __modules["src/ui/canvas-renderer.js"];
   const get = id => document.getElementById(id);
   const levelTitles = ["I · 银河全景", "II · 人物星仪", "III · 原著章段"];
   const eraLabelById = new Map(eras.map(e => [e.id, e.title]));
@@ -6224,29 +5845,13 @@
     const folioProgressBar = get("folio-progress-bar");
     const zenToggle = get("zen-toggle");
     const zenExit = get("zen-exit");
-    const zoomValueEl = get("zoom-value");
-    const levelIndicatorEl = get("level-indicator");
-    const scaleBadgeEl = get("scale-badge");
 
     let panelTrigger;
     let lastLevel = -1;
-    let lastZoomDisplay = "";
     let searchOpen = false;
     let searchActiveIndex = -1;
     let searchActionList = [];
     let lastTicksKey = "";
-    let rulerBox = { left: 0, width: 0 };
-
-    function measureRuler() {
-      if (!rulerYears) return;
-      const rect = rulerYears.getBoundingClientRect();
-      rulerBox = { left: rect.left, width: rect.width };
-    }
-    if (rulerYears && typeof ResizeObserver !== "undefined") {
-      const rulerObserver = new ResizeObserver(measureRuler);
-      rulerObserver.observe(rulerYears);
-    }
-    measureRuler();
 
     function displayNodeTitle(node) {
       if (!node) return "";
@@ -6924,20 +6529,17 @@
     function updateCamera(snapshot) {
       const { level, zoom, ticks, ovAlpha, mode } = snapshot;
       const zoomDisplay = zoom < 10 ? zoom.toFixed(1) + "×" : Math.round(zoom) + "×";
-      if (zoomDisplay !== lastZoomDisplay) {
-        lastZoomDisplay = zoomDisplay;
-        zoomValueEl.value = zoomDisplay;
-      }
+      get("zoom-value").value = zoomDisplay;
 
       // Update live projected century year ticks along the engraved brass vernier ruler
       if (mode === "history" && ovAlpha > 0.02 && ticks.length) {
-        if (rulerBox.width <= 40) measureRuler();
-        if (rulerBox.width > 40) {
+        const box = rulerYears.getBoundingClientRect();
+        if (box.width > 40) {
           let lastX = -Infinity;
           const filtered = [];
           for (const tick of ticks) {
-            const localX = tick.x - rulerBox.left;
-            if (localX < 24 || localX > rulerBox.width - 24) continue;
+            const localX = tick.x - box.left;
+            if (localX < 24 || localX > box.width - 24) continue;
             if (localX - lastX < 82) continue;
             lastX = localX;
             filtered.push({ label: tick.label, x: localX });
@@ -6960,8 +6562,8 @@
       if (lastLevel === level) return;
       lastLevel = level;
       atlas.dataset.level = level;
-      levelIndicatorEl.textContent = levelTitles[level];
-      scaleBadgeEl.textContent = levelTitles[level];
+      get("level-indicator").textContent = levelTitles[level];
+      get("scale-badge").textContent = levelTitles[level];
 
       const keys = [
         ["师承", "师承"],
@@ -6988,7 +6590,17 @@
   })();
 
   __modules["src/main.js"] = (() => {
-  const { bindCameraInput, centerOf, createCamera, semanticLevel, systemReveal, SYSTEM_ZOOM, SECTION_ZOOM, SYSTEM_FOCUS, MAX_ZOOM } = __modules["src/engine/camera.js"];const { createEdgeRoutingMemory } = __modules["src/engine/edge-geometry.js"];const { createGraph } = __modules["src/engine/graph-model.js"];const { boundsOf, createSystems, mixPoint } = __modules["src/engine/layout.js"];const { layoutHistory } = __modules["src/engine/layout-history.js"];const { layoutStructure } = __modules["src/engine/layout-structure.js"];const { createOrbitController } = __modules["src/engine/orbit.js"];const { createNebulaFade, makeSnapshot, nodePosition, rootPosition } = __modules["src/engine/scene.js"];const { createState } = __modules["src/engine/state.js"];const { createRenderer } = __modules["src/ui/canvas-renderer.js"];const { createHud } = __modules["src/ui/hud.js"];
+  const { bindCameraInput, centerOf, createCamera, semanticLevel, systemReveal, SYSTEM_ZOOM, SECTION_ZOOM, SYSTEM_FOCUS, MAX_ZOOM } = __modules["src/engine/camera.js"];
+  const { createEdgeRoutingMemory } = __modules["src/engine/edge-geometry.js"];
+  const { createGraph } = __modules["src/engine/graph-model.js"];
+  const { boundsOf, createSystems, mixPoint } = __modules["src/engine/layout.js"];
+  const { layoutHistory } = __modules["src/engine/layout-history.js"];
+  const { layoutStructure } = __modules["src/engine/layout-structure.js"];
+  const { createOrbitController } = __modules["src/engine/orbit.js"];
+  const { createNebulaFade, makeSnapshot, nodePosition, rootPosition } = __modules["src/engine/scene.js"];
+  const { createState } = __modules["src/engine/state.js"];
+  const { createRenderer } = __modules["src/ui/canvas-renderer.js"];
+  const { createHud } = __modules["src/ui/hud.js"];
   const graph = createGraph(window.philosophyAtlasData);
   const geometries = createSystems(graph);
   const layouts = {
@@ -7009,13 +6621,9 @@
 
   const INTRO_MS = 1100;
   const MODE_TRANSITION_MS = 860;
-  const AMBIENT_INTERVAL_MS = 66;
   const introStart = performance.now();
 
   let frame = 0;
-  let ambientTimer = 0;
-  let ambientRaf = 0;
-  let lastNearStar = false;
   let transition = null;
   let tracked = null;
   let lastVisibleSystems = [];
@@ -7025,40 +6633,8 @@
   let resetPhasesAtHome = false;
   let introDone = false;
 
-  function cancelAmbient() {
-    if (ambientTimer) {
-      clearTimeout(ambientTimer);
-      ambientTimer = 0;
-    }
-    if (ambientRaf) {
-      cancelAnimationFrame(ambientRaf);
-      ambientRaf = 0;
-    }
-  }
-
   function invalidate() {
-    cancelAmbient();
     if (!frame) frame = requestAnimationFrame(draw);
-  }
-
-  function ambientTick(now) {
-    ambientRaf = 0;
-    if (frame || document.hidden || reducedMotion() || renderer.isSoftGpu) return;
-    const status = renderer.drawAmbient(now);
-    scheduleAmbient(Boolean(status?.pointerSettling));
-  }
-
-  function scheduleAmbient(fast = false) {
-    if (frame || document.hidden || reducedMotion() || renderer.isSoftGpu) return;
-    cancelAmbient();
-    if (fast) {
-      ambientRaf = requestAnimationFrame(ambientTick);
-    } else {
-      ambientTimer = setTimeout(() => {
-        ambientTimer = 0;
-        if (!frame && !document.hidden) ambientRaf = requestAnimationFrame(ambientTick);
-      }, AMBIENT_INTERVAL_MS);
-    }
   }
 
   const camera = createCamera(invalidate, { reducedMotion });
@@ -7176,11 +6752,10 @@
     const dynamicStatus = renderer.draw(snapshot, { now, astrolabeActive, explicitTarget, introMix });
     hud.updateCamera(snapshot);
 
-    // Run full pipeline only while motion/orbit/pulses are active; when idle, step only the lightweight WebGL starlight at ~15fps
-    if (!introDone || moving || transition || nebulaBlend.animating || orbitStatus.animating || dynamicStatus.animating || (wasMoving && !moving)) {
+    // Maintain gentle living cosmos scintillation & cosmic breath while visible (pauses immediately when hidden or reduced-motion)
+    const ambientAlive = !document.hidden && !reducedMotion();
+    if (ambientAlive || !introDone || moving || transition || nebulaBlend.animating || orbitStatus.animating || dynamicStatus.animating || (wasMoving && !moving)) {
       invalidate();
-    } else {
-      scheduleAmbient(Boolean(dynamicStatus.pointerSettling));
     }
   }
 
@@ -7671,30 +7246,7 @@
     },
     onPointer: point => {
       orbit.setPointer(point);
-      if (systemReveal(camera.pose.zoom) > 0.05 && state.value.orbitEnabled) {
-        invalidate();
-        return;
-      }
-      if (lastSnapshot && lastSnapshot.level === 0) {
-        let nearStar = false;
-        if (point) {
-          for (const node of lastSnapshot.nodes) {
-            if (node.kind !== "person" || node.selected || node.hovered) continue;
-            const dx = point.x - node.screen.x;
-            const dy = point.y - node.screen.y;
-            if (dx * dx + dy * dy < 4900) {
-              nearStar = true;
-              break;
-            }
-          }
-        }
-        if (nearStar || lastNearStar) {
-          lastNearStar = nearStar;
-          invalidate();
-        } else if (!frame) {
-          scheduleAmbient(true);
-        }
-      }
+      if (systemReveal(camera.pose.zoom) > 0.05 && state.value.orbitEnabled) invalidate();
     },
     onFocusNode: id => {
       keyboardFocusId = id;
@@ -7720,15 +7272,7 @@
 
   document.addEventListener("visibilitychange", () => {
     orbit.setHidden(document.hidden);
-    if (document.hidden) {
-      if (frame) {
-        cancelAnimationFrame(frame);
-        frame = 0;
-      }
-      cancelAmbient();
-    } else {
-      invalidate();
-    }
+    if (!document.hidden) invalidate();
   });
 
   bindCameraInput(viewport, {

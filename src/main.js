@@ -33,13 +33,9 @@ const fadeNebulae = createNebulaFade();
 
 const INTRO_MS = 1100;
 const MODE_TRANSITION_MS = 860;
-const AMBIENT_INTERVAL_MS = 66;
 const introStart = performance.now();
 
 let frame = 0;
-let ambientTimer = 0;
-let ambientRaf = 0;
-let lastNearStar = false;
 let transition = null;
 let tracked = null;
 let lastVisibleSystems = [];
@@ -49,40 +45,8 @@ let navEdgeId = null;
 let resetPhasesAtHome = false;
 let introDone = false;
 
-function cancelAmbient() {
-  if (ambientTimer) {
-    clearTimeout(ambientTimer);
-    ambientTimer = 0;
-  }
-  if (ambientRaf) {
-    cancelAnimationFrame(ambientRaf);
-    ambientRaf = 0;
-  }
-}
-
 function invalidate() {
-  cancelAmbient();
   if (!frame) frame = requestAnimationFrame(draw);
-}
-
-function ambientTick(now) {
-  ambientRaf = 0;
-  if (frame || document.hidden || reducedMotion() || renderer.isSoftGpu) return;
-  const status = renderer.drawAmbient(now);
-  scheduleAmbient(Boolean(status?.pointerSettling));
-}
-
-function scheduleAmbient(fast = false) {
-  if (frame || document.hidden || reducedMotion() || renderer.isSoftGpu) return;
-  cancelAmbient();
-  if (fast) {
-    ambientRaf = requestAnimationFrame(ambientTick);
-  } else {
-    ambientTimer = setTimeout(() => {
-      ambientTimer = 0;
-      if (!frame && !document.hidden) ambientRaf = requestAnimationFrame(ambientTick);
-    }, AMBIENT_INTERVAL_MS);
-  }
 }
 
 const camera = createCamera(invalidate, { reducedMotion });
@@ -200,11 +164,10 @@ function draw(now) {
   const dynamicStatus = renderer.draw(snapshot, { now, astrolabeActive, explicitTarget, introMix });
   hud.updateCamera(snapshot);
 
-  // Run full pipeline only while motion/orbit/pulses are active; when idle, step only the lightweight WebGL starlight at ~15fps
-  if (!introDone || moving || transition || nebulaBlend.animating || orbitStatus.animating || dynamicStatus.animating || (wasMoving && !moving)) {
+  // Maintain gentle living cosmos scintillation & cosmic breath while visible (pauses immediately when hidden or reduced-motion)
+  const ambientAlive = !document.hidden && !reducedMotion();
+  if (ambientAlive || !introDone || moving || transition || nebulaBlend.animating || orbitStatus.animating || dynamicStatus.animating || (wasMoving && !moving)) {
     invalidate();
-  } else {
-    scheduleAmbient(Boolean(dynamicStatus.pointerSettling));
   }
 }
 
@@ -695,30 +658,7 @@ const renderer = createRenderer({
   },
   onPointer: point => {
     orbit.setPointer(point);
-    if (systemReveal(camera.pose.zoom) > 0.05 && state.value.orbitEnabled) {
-      invalidate();
-      return;
-    }
-    if (lastSnapshot && lastSnapshot.level === 0) {
-      let nearStar = false;
-      if (point) {
-        for (const node of lastSnapshot.nodes) {
-          if (node.kind !== "person" || node.selected || node.hovered) continue;
-          const dx = point.x - node.screen.x;
-          const dy = point.y - node.screen.y;
-          if (dx * dx + dy * dy < 4900) {
-            nearStar = true;
-            break;
-          }
-        }
-      }
-      if (nearStar || lastNearStar) {
-        lastNearStar = nearStar;
-        invalidate();
-      } else if (!frame) {
-        scheduleAmbient(true);
-      }
-    }
+    if (systemReveal(camera.pose.zoom) > 0.05 && state.value.orbitEnabled) invalidate();
   },
   onFocusNode: id => {
     keyboardFocusId = id;
@@ -744,15 +684,7 @@ state.subscribe((next, before) => {
 
 document.addEventListener("visibilitychange", () => {
   orbit.setHidden(document.hidden);
-  if (document.hidden) {
-    if (frame) {
-      cancelAnimationFrame(frame);
-      frame = 0;
-    }
-    cancelAmbient();
-  } else {
-    invalidate();
-  }
+  if (!document.hidden) invalidate();
 });
 
 bindCameraInput(viewport, {
